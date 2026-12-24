@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: laundry-pulley
 views:
   preview: { position: [1, -60, 55], target: [5, -5.8, 1], scale: 36, size: [1440, 960] }
   lab: { position: [5, -64, 44], target: [5, -5, 1.8], scale: 39, size: [1440, 790] }
 minutes: 15
 age: 7–12
+next: corner-cable
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 3 cm
+caption: 7 cm
 comparison: drawings/pulls.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

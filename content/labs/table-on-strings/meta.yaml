@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: table-on-strings
 views:
-  preview: { position: [27, -41, 28], target: [0, 0, 6], scale: 24, size: [1160, 680] }
-  lab: { position: [24, -45, 28], target: [0, 0, 6], scale: 40, size: [1160, 625] }
+  preview: { position: [18, -45, 26], target: [0, 0, 6], scale: 28, size: [1160, 680] }
+  lab: { position: [18, -45, 26], target: [0, 0, 6], scale: 44, size: [1160, 545] }
 minutes: 40
 age: 10–12
+next: teddys-chair
 difficulty: advanced
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: A · 12 cm / B · 13 cm
 comparison: drawings/compare.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

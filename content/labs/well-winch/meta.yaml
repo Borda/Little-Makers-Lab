@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: well-winch
 views:
   preview: { position: [24, -77, 41], target: [0, 0, 13], scale: 46, size: [1440, 1000] }
   lab: { position: [24, -77, 41], target: [0, 0, 13], scale: 68, size: [1440, 660] }
-minutes: 35
-age: 8–12
+minutes: 40
+age: 7–12
+next: rotating-crane
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 12 cm
 comparison: drawings/depths.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

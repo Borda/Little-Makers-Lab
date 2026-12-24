@@ -1,27 +1,45 @@
 title: Píšťala z lahve
-question: 🔮 Odhadni – Jak se změní tón, když kus hrdla zakryješ kartičkou?
+question: 🔮 Odhadni – Jak zahouká lahev, když jí zakryješ kus hrdla?
 materials:
-  - item: 🍼 Čistá pevná plastová lahev, 500 ml
-  - item: 📦 Otevřená krabička, 10 × 10 × 6 cm
-  - item: 📄 Tuhá kartička, 5 × 6 cm
+  - item: 🍼 1 prázdná plastová lahev
+    detail: 500 ml, umytá, bez víčka
+  - item: 📄 1 tuhá kartička
+    detail: 5 × 4 cm, z krabičky od čaje
 tools:
   - item: 📏 Pravítko, ✏️ tužka
-  - item: ✂️ Nůžky pro dospělého
+  - item: ✂️ Dětské nůžky
 steps:
-  - 🧑 Obkresli dno lahve na dně krabičky. Dospělý vystřihne otvor kousek za čárou. Obrať krabičku a zasuň lahev až na stůl.
-  - Foukej jemně šikmo přes bližší okraj. Rty se lahve nedotýkají. Vyber čistý tón pro loď.
-  - Na kartičce udělej čáru 5 mm od krátké hrany. Přilož ji od protější strany až po čáru u vnitřní hrany. Foukej stejně.
-  - ✅ Sundej kartičku a zkus původní tón. Porovnej výšku tónu. Když neuslyšíš čistý tón, zapiš pomlčku.
-rows: [Hrdlo, Tip, Tón]
-variants: [A volné, B zčásti kryté, A opět volné]
-reason: Proud z úst rozechvěje vzduch v hrdle. Menší otvor mění, jak rychle se vzduch chvěje, a tím mění výšku tónu. Otvor pomáhá určit tón i u okaríny.
-help: Vystřihněte otvor na stole. Každý používá vlastní lahev. Při závrati, kašli či nepohodlí přestaňte.
+  - ✂️ Vystřihni kartičku 5 × 4 cm. Narýsuj čáru 15 mm od delší hrany a kartičku podle ní ohni.
+  - Přilož okraj hrdla pod spodní ret. Foukej jemně přes otvor k protějšímu okraji, až lahev zahouká.
+  - Polož krátký díl na otvor na straně dál od úst. Dlouhý díl visí za hrdlem. Přidrž ho prstem.
+  - ✅ Houkni bez kartičky a hned potom s ní. Zní s ní výš, stejně, nebo níž? Zapiš to a dvakrát zopakuj. Mezi pokusy si oddechni. Motá se ti hlava? Přestaň.
+rows: [Pokus, Můj tip, Tón s kartičkou]
+variants: ["1.", "2.", "3."]
+reason: Dech rozkmitá vzduch v hrdle ven a dovnitř. Kartička otvor zúží, vzduch kmitá pomaleji, a tak je tón hlubší. Vyšel ti tip? I flétnista sníží tón, když rty zakryje větší kus otvoru. Zkus jinou lahev.
+help: Zkontrolujte čistou lahev a hladký okraj. Každý fouká do své. Při závrati, kašli či nepohodlí skončete.
 challenges:
-  - Ukaž otvor pro lodní signál.
-  - Znělo volné hrdlo zase stejně?
-  - Tipni tón při zakrytí o 2 mm víc. Foukej stejně.
-how: 🛠️ Usaď lahev
+  child: Slož z obou tónů lodní signál. Pozná kamarád poslepu, kdy je kartička na hrdle?
+  teen: Druhou kartičku ohni 10 mm od hrany. Tipni pořadí tří tónů a ověř ho.
+easier: Nech kartičku stranou. Zahouká ti lahev třikrát po sobě?
+next: Lahev odpověděla na dech. Odpoví struna na tvůj hlas?
+how: 🛠️ Připrav píšťalu
 test: 🧪 Porovnej tóny
 why: 💡 Pochop zvuk v hrdle
-improve: 🚀 Posuň kartičku
-gap: Zkoušky
+improve: 🚀 Vylepši houkání
+gap: Krátký díl
+construction:
+  - [
+      "Ohni kartičku",
+      "Vystřihni kartičku 5 × 4 cm. Narýsuj čáru 15 mm od delší hrany. Přilož k čáře pravítko a krátký díl podle něj ohni nahoru. Stojí krátký díl rovně jako zeď?",
+    ]
+  - [
+      "Najdi tón lahve",
+      "Drž lahev jednou rukou. Přilož okraj hrdla těsně pod spodní ret a spodek lahve kousek odkloň. Nech mezi rty malou štěrbinu a foukej jemně k protějšímu okraji. Pomalu lahev nakláněj. Kdy zahouká?",
+    ]
+  - [
+      "Zavěs kartičku",
+      "Polož krátký díl na otvor na straně dál od úst. Dlouhý díl přitlač prstem zezadu k hrdlu. U rtů nech volnou mezeru. Teď foukej stejně jako předtím.",
+    ]
+checks:
+  - ["Lahev jen syčí", "Dech míří dovnitř. Foukej víc přes otvor, k protějšímu okraji."]
+  - ["S kartičkou je ticho", "Na otvoru leží dlouhý díl. Otoč kartičku, ať je na něm krátký."]

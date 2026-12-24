@@ -4,8 +4,9 @@ cup_wall: 0.16
 cup_height: 6.7
 cup_floor: 0.23
 water_ml: 50
-ice_g: 15
+ice_g: 20
 probe_radius: 0.13
-probe_length: 6.7
-probe_above_floor: 1.55
+probe_length: 7
+probe_above_floor: 2
+handle: [5, 2, 0.8]
 tray: [19, 10.1]

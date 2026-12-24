@@ -1,22 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g stroke="#17394b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-<path d="M23 51h208l32-34h-208Z" fill="#62b8db" stroke="#17394b" stroke-width="3"/>
-<path d="M23 51h208v18h-208Z" fill="#62b8db" stroke="#17394b" stroke-width="3"/>
-<path d="M231 51l32-34v18l-32 34Z" fill="#62b8db" stroke="#17394b" stroke-width="3"/>
-<path d="M23 117h208l32-34h-208Z" fill="#b68e64" stroke="#17394b" stroke-width="3"/>
-<path d="M23 117h208v18h-208Z" fill="#b68e64" stroke="#17394b" stroke-width="3"/>
-<path d="M231 117l32-34v18l-32 34Z" fill="#b68e64" stroke="#17394b" stroke-width="3"/>
-<text x="331" y="47" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">9 × 3 cm</text>
-<text x="331" y="112" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">9 × 3 cm</text>
-<path d="M12 184h62l32-34h-62Z" fill="#f5cb4e" stroke="#17394b" stroke-width="3"/>
-<path d="M12 184h62v18h-62Z" fill="#f5cb4e" stroke="#17394b" stroke-width="3"/>
-<path d="M74 184l32-34v18l-32 34Z" fill="#f5cb4e" stroke="#17394b" stroke-width="3"/>
-<path d="M97 184h62l32-34h-62Z" fill="#f5cb4e" stroke="#17394b" stroke-width="3"/>
-<path d="M97 184h62v18h-62Z" fill="#f5cb4e" stroke="#17394b" stroke-width="3"/>
-<path d="M159 184l32-34v18l-32 34Z" fill="#f5cb4e" stroke="#17394b" stroke-width="3"/>
-<path d="M182 184h62l32-34h-62Z" fill="#76ae65" stroke="#17394b" stroke-width="3"/>
-<path d="M182 184h62v18h-62Z" fill="#76ae65" stroke="#17394b" stroke-width="3"/>
-<path d="M244 184l32-34v18l-32 34Z" fill="#76ae65" stroke="#17394b" stroke-width="3"/>
-<text x="339" y="182" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#18558b" stroke="none">3 × 3 cm</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two long slabs and three squares</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <path d="M28.0 82.0L199.0 82.0L199.0 68.7L28.0 68.7Z" fill="#62B8DB" stroke="#1F4E86" stroke-width="2.5"/>
+  <path d="M199.0 82.0L230.3 59.2L230.3 45.9L199.0 68.7Z" fill="#2F8FBC" stroke="#1F4E86" stroke-width="2.5"/>
+  <path d="M28.0 68.7L199.0 68.7L230.3 45.9L59.4 45.9Z" fill="#62B8DB" stroke="#1F4E86" stroke-width="2.5"/>
+  <path d="M28.0 128.0L199.0 128.0L199.0 114.7L28.0 114.7Z" fill="#B68E64" stroke="#6B3F22" stroke-width="2.5"/>
+  <path d="M199.0 128.0L230.3 105.2L230.3 91.9L199.0 114.7Z" fill="#936C4E" stroke="#6B3F22" stroke-width="2.5"/>
+  <path d="M28.0 114.7L199.0 114.7L230.3 91.9L59.4 91.9Z" fill="#B68E64" stroke="#6B3F22" stroke-width="2.5"/>
+  <path d="M28.0 174.0L85.0 174.0L85.0 160.7L28.0 160.7Z" fill="#F6CE55" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M85.0 174.0L116.3 151.2L116.3 137.9L85.0 160.7Z" fill="#DDA83A" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M28.0 160.7L85.0 160.7L116.3 137.9L59.4 137.9Z" fill="#F6CE55" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M105.9 174.0L162.9 174.0L162.9 160.7L105.9 160.7Z" fill="#F6CE55" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M162.9 174.0L194.2 151.2L194.2 137.9L162.9 160.7Z" fill="#DDA83A" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M105.9 160.7L162.9 160.7L194.2 137.9L137.2 137.9Z" fill="#F6CE55" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M183.8 174.0L240.8 174.0L240.8 160.7L183.8 160.7Z" fill="#76B068" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M240.8 174.0L272.1 151.2L272.1 137.9L240.8 160.7Z" fill="#4A8F54" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M183.8 160.7L240.8 160.7L272.1 137.9L215.1 137.9Z" fill="#76B068" stroke="#1F6B45" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M59.35 37L230.3 37M59.35 31L59.35 43M230.3 31L230.3 43" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="144.85" y="29" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">9 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M209 80L240.3 57.2M205.5 75.15L212.5 84.85M236.8 52.35L243.9 62.05" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="238" y="77" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M242 91.9L242 105.2M248 91.9L236 91.9M248 105.2L236 105.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="254" y="113" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">7 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M183.8 184L240.8 184M183.8 178L183.8 190M240.8 178L240.8 190" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="212.3" y="212" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M250.8 176L282.1 153.2M247.3 171.1L254.3 180.9M278.6 148.3L285.7 158.1" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="278.8" y="180" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+  </g>
 </svg>

@@ -4,12 +4,14 @@ Which way should roof tiles overlap to keep the paper underneath dry? This card 
 
 ## 💧 Family trial
 
-Use a rimmed tray on a stable indoor table. Prepare two smooth, unbroken 12 × 8 cm foil strips and six dry 6 × 6 cm paper towel squares. Ask an adult to steady the tray and hold the sides of the tiles clear of the water path. Follow the [family water guidance](../../guide/langs/en.md) and [HSE advice on spills](https://www.hse.gov.uk/cleaning/topics/slips.htm). Stop and dry spills immediately.
+Use a rimmed tray on a stable indoor table. Prepare two smooth, unbroken 12 × 8 cm foil strips and six dry 6 × 6 cm paper towel squares. Ask an adult to steady the tray. The child presses both tiles with one finger at the near end of the joint, 6 cm from the water path. Follow the [family water guidance](../../guide/langs/en.md) and [HSE advice on spills](https://www.hse.gov.uk/cleaning/topics/slips.htm). Stop and dry spills immediately.
 
 1. Prop up the same short end of the tray with a 6 cm block. Set the 12 cm edges across the slope. Centre the joint over one paper square. Predict which arrangement will keep it dry.
 2. In each of three rounds, try the uphill tile over the downhill one (A) and underneath it (B). Keep a 2 cm overlap, the same slope and the same dropper. A slowly tipped teaspoon is an alternative if it delivers separate drops. Use one tool throughout.
-3. Place ten drops at the centreline, 3 cm downhill from the top of the roof. After ten seconds lift the foil without spilling onto the paper. Record wet or dry. Wipe both faces of the foil and the tray and replace the paper for every test.
-4. Count dry squares for each arrangement. If the drops miss the joint, the tiles slip or water enters from the sides, reset and repeat with fresh paper. Identical results are possible. For the optional 3 cm overlap, centre the new joint and repeat with additional water and paper.
+3. Place ten drops on one spot at the centreline, 3 cm downhill from the top of the roof. Ten seconds after the last drop, press a napkin on the wet foil without rubbing. Then hold both tiles at the joint and lift them together. Record wet or dry. Wipe both faces of the foil and the tray and replace the paper for every test.
+4. Count dry squares for each arrangement. If the drops stop short of the joint or miss it, the tiles slip or water enters from the sides, reset and repeat with fresh paper. Identical results are possible. For the optional 3 cm overlap, centre the new joint and test both layer orders with two more papers and 20 more drops.
+
+Two faults have their own pictures. When the tiles slide apart, lay them again and hold the end of the joint. When the water runs off sideways, centre the block and smooth the foil. The finger hold replaces an adult holding the tiles. It has not been tried with real foil.
 
 The March 2025 draft of the [2024 Residential Code of New York State](https://dos.ny.gov/system/files/documents/2025/03/2024-rcnys-compressed.pdf) calls this overlap “shingle fashion”. The uphill tile covers the upper edge of the downhill tile so that water runs across the joint. The foil, paper indicator, dimensions, drop count and timing are our own tabletop design. Creases, surface wetting and drop size may affect the result.
 
@@ -30,6 +32,7 @@ Allow 25 minutes, about CZK 5–15 for foil, paper and water, and no new tools i
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Tent roof*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Tiled roof* and revise the trial instructions.
 - **v1.1** — Document overlapping roof layers using the New York residential code draft.
 - **v1.1** — Add a dry napkin for drops, reword the wet-paper steps and extend the overlap reason.

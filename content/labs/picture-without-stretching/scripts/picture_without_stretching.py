@@ -30,10 +30,10 @@ def assemble() -> None:
     if min(cell, radius, thickness) <= 0 or 2 * columns * cell >= 21 or 4 * rows * cell + 5.7 >= 29.7:
         raise ValueError("The grids must fit on one portrait A4 sheet with gaps for pencil labels")
 
-    paper = material("Drawing paper", (0.86, 0.83, 0.74), (13, 13, 10), 0.002)
-    table = material("Pale ash tabletop", (0.38, 0.48, 0.50), (0.8, 8, 8), 0.011)
+    paper = material("Drawing paper", (0.95, 0.94, 0.89), (13, 13, 10), 0.002)
+    table = material("Pale ash tabletop", (0.50, 0.31, 0.16), (0.8, 8, 8), 0.011)
     blue = material("Blue pencil", (0.023, 0.17, 0.29), (10, 10, 10), 0.002)
-    grid = material("Grey grid", (0.25, 0.34, 0.41), (10, 10, 10), 0.001)
+    grid = material("Grey grid", (0.10, 0.16, 0.22), (10, 10, 10), 0.001)
     edge = material("Ochre pencil outline", (0.29, 0.084, 0.018), (10, 10, 10), 0.001)
     yellow = material("Yellow pencil fill", (0.94, 0.53, 0.10), (16, 16, 16), 0.008)
     # The paper starts below the source so all three grids fit above the camera's lower edge.
@@ -67,14 +67,14 @@ def assemble() -> None:
 
         targets = [(x0 + x * cell * sx, top - y * cell * sy) for x, y in landmarks]
         start, end = targets[-2:]
-        plan_stroke("Sloping pencil line", start, end, z + 0.005, blue, width=0.073)
+        plan_stroke("Sloping pencil line", start, end, z + 0.005, blue, width=0.10)
         for column in range(columns + 1):
             x = x0 + column * cell * sx
-            plan_stroke("Grid column", (x, baseline), (x, top), z + 0.01, grid, width=0.030)
+            plan_stroke("Grid column", (x, baseline), (x, top), z + 0.01, grid, width=0.042)
         for row in range(rows + 1):
             y = top - row * cell * sy
-            plan_stroke("Grid row", (x0, y), (x0 + width, y), z + 0.01, grid, width=0.030)
-        marks = [flat_disc("Transfer point", (*point, z + 0.03), 0.067, 0.008, blue, sides=32) for point in targets]
+            plan_stroke("Grid row", (x0, y), (x0 + width, y), z + 0.01, grid, width=0.042)
+        marks = [flat_disc("Transfer point", (*point, z + 0.03), 0.13, 0.008, blue, sides=32) for point in targets]
         bpy.context.view_layer.update()
         (left, right), (bottom, upper), _ = mesh_bounds(ball)
         check_length("Left mark", marks[0].location.x, left)
@@ -96,5 +96,5 @@ def assemble() -> None:
         )
         baseline = top + (4.2 if sx == 1 else 1.5)
 
-    light((-10, -6, 24), (0, 0, 0), 3400, 20)
-    light((10, 6, 19), (0, 0, 0), 2200, 19)
+    light((-10, -6, 24), (0, 0, 0), 6200, 20)
+    light((10, 6, 19), (0, 0, 0), 3900, 19)

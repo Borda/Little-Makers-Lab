@@ -1,28 +1,54 @@
 title: Distance by footsteps
-question: 🔮 Predict – Will three step counts give the same distance?
+question: 🔮 Predict – How many cm off will you be if you measure a new route in steps?
 materials:
   - item: 🟨 Removable tape
+    detail: 6 pieces
     alternative: chalk
   - item: 📄 1 sheet of paper
 tools:
   - item: 📏 Tape measure
     detail: at least 5 m
   - item: ✏️ Pencil
+  - item: 🔢 Calculator
 steps:
-  - 🧑 Mark both ends of 5 m on level ground. Walk it twice at your usual pace. Count steps up to and including the first at or past the line.
-  - 🧑 An adult divides 1000 cm (that is 10 m) by the total steps on a calculator. Write your step length in whole cm.
-  - Pick and mark a straight stretch up to 5 m. Walk it 3 times alike and count steps. 🧑 The adult multiplies each count by the step length.
-  - ✅ Record each estimate in cm. Check with the tape. Which was closest?
+  - "On dry, level ground, tape a start. Put your toes to it. Take 10 normal steps. Tape at your front toe too."
+  - "Measure from tape to tape. 🧑 An adult checks the number. Cross out the last digit: 483 cm gives a 48 cm step. Write it on the paper."
+  - "Tape a new start and finish. On the paper, guess how many cm off you will be. Walk it 3×. Note steps."
+  - "✅ Write estimates: steps × step length. Measure the route. How many cm off is the best estimate?"
 rows: [Trial, Steps, Estimate (cm)]
 variants: ["1", "2", "3"]
-reason: Work out one step length from the whole walk, then multiply by the step count. Each step differs a little, so estimates differ. Hikers judge distance this way without a tape.
-help: Check rules and weather. Pick a dry spot away from traffic. If conditions change, try a clear hallway.
+reason: The calculator treats all steps as equal. Yours differ in length, though, and the last one may pass the finish. So the estimate is often a bit off. Was your guess right? Foresters use steps too.
+help: Check rules and weather. Pick a dry spot away from traffic. If conditions change, go to a clear hallway. Rewind the tape measure slowly.
 challenges:
-  - Call your step count at the finish.
-  - How many cm off was the best estimate?
-  - Guess the estimate with shorter steps. Keep the step value.
-how: 🛠️ Mark a stretch
+  child: Walk the route slowly, then briskly. How many steps do they differ by?
+  teen: Take shorter steps, but calculate with the old step length. Guess how many cm you will get. Check.
+easier: Count your steps from the door to the table. How many will it take to go back?
+next: Your step counts differ. Which one is in the middle?
+how: 🛠️ Measure your step
 why: 💡 Understand the difference
 test: 🧪 Compare estimates
-improve: 🚀 Improve the measurement
-gap: Measured stretch
+improve: 🚀 Improve measuring
+gap: Example step length
+construction:
+  - [
+      "Take 10 steps",
+      "Tear off a 🟨 tape about as long as two of your feet. Stick it across your path as the start. Put both toes right up to it. Set off. When your first foot lands, say “one”. Stop at “ten”.",
+    ]
+  - [
+      "Mark the tenth step",
+      "Keep your feet still. Squat down and stick the second 🟨 tape across, right in front of the toe of your front foot. Is your toe touching it?",
+    ]
+  - [
+      "Measure and cross out",
+      "Tape the beginning of the 📏 tape measure to the edge of the start where your toes were. Pull it to the second tape. Read all the centimetres at the edge your toe touched. 🧑 An adult checks the number. Without the last digit it is your step length.",
+    ]
+  - [
+      "Walk the new route",
+      "Stick the new finish about as far away as before. Write your guess. Stand with your toes at the start. Count the step that touches or passes the finish too. Write the number in row 1. Walk again from the start. On the 🔢 calculator, for example, 9 × 48 cm = 432 cm.",
+    ]
+checks:
+  - [
+      The tape measure does not reach the second tape,
+      "Stick a marker at 200 cm, for example. Measure the rest from it. Add both numbers.",
+    ]
+  - [You say “one” while still at the start, "Say “zero” at the start. Say “one” when your first foot lands."]

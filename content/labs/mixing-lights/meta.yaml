@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: mixing-lights
 views:
-  preview: { position: [3, -44, 23], target: [0, -13, 5], scale: 46, size: [1440, 880] }
-  lab: { position: [3, -47, 21], target: [0, -12, 4.7], scale: 53, size: [1440, 760] }
+  preview: { position: [3, -64, 32], target: [0, -8, 7.6], scale: 56, size: [1440, 880] }
+  lab: { position: [3, -64, 31], target: [0, -8, 7.8], scale: 62, size: [1440, 760] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: star-colours
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 20 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

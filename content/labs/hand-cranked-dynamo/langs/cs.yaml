@@ -1,38 +1,44 @@
 title: Dynamo na kliku
-question: 🔮 Odhadni – Jak se změní světlo, když zrychlíš kliku?
+question: 🔮 Odhadni – Jak se změní světlo svítilny, když zrychlíš kliku?
 materials:
   - item: 📄 Bílý papír
-    detail: čtverec 10 × 10 cm
+    detail: na terč 10 × 10 cm
   - item: 🟨 Lepicí páska
+  - item: ✏️ Tužka
 tools:
-  - item: 🔦 Svítilna na kliku (půjčená)
-    detail: přímý svit bez ukládání energie a regulace jasu
-  - item: 🧵 Složený ručník
-  - item: 🕒 Stopky, 📏 pravítko a ✏️ tužka
+  - item: 🔦 Půjčená svítilna na kliku
+    detail: svítí jen při točení
+  - item: 🛀 Ručník
+    detail: složený do výšky 6 cm
+  - item: 🕒 Stopky, 📏 pravítko 30 cm a ✂️ nůžky
 steps:
-  - "Namiř svítilnu na pódium podle obrázků. Vyber tempo a tipni jas pro každý řádek."
-  - 🧑 Dospělý měří čas. ⏳ Otoč třikrát za 6 s. Zapiš jas při otáčení a po zastavení.
-  - Nehýbej svítilnou ani místem odečtu. ⏳ Otoč šestkrát za 6 s. Zapiš jas.
-  - ✅ Piš 0 bez světla, 1 slabé, 2 jasné. Opakuj obě rychlosti. Stejné výsledky jsou shoda.
-rows: [Otáčky za 6 s, Můj tip, Jas]
+  - "Připrav svítilnu a papírový terč podle další strany. Zatemni pokoj, ale ať vidíš na psaní."
+  - "Jas piš číslem: 0 nesvítí, 1 slabě, 2 jasně, 3 velmi jasně. Zapiš tip pro každý řádek a pak jas, když klika stojí."
+  - "⏳ Počítej do šesti, číslo za sekundu, a otoč přitom 3×. Sleduj terč, zastav a zapiš jas."
+  - "Až terč zhasne, otoč při počítání 6×. Zapiš jas. ✅ Zopakuj obě tempa, piš vedle. Porovnej s tipem."
+rows: [Otáčky za 6 s, Můj tip, Jas terče]
 variants: ["0", "3", "6"]
-reason: Klika pohybuje magnetem vůči cívce, a tak vzniká napětí pro světlo. Rychlejší otáčení může zesílit svit. Podobně funguje dynamo na kole.
-help: Ověřte v návodu přímý svit bez zásoby a regulace. Jinak pokus vynechte. Držte pouzdro mimo kliku. Sledujte terč. Při drhnutí či posunu stop.
+reason: "Klika točí magnetem u cívky z drátu. Tím v cívce vzniká napětí, a proto svítilna svítí. Rychlejší pohyb dává větší napětí, takže může zářit víc. Sedí tvůj tip? Stejně svítí dynamo na kole."
+help: "Vyberte svítilnu, která podle návodu nemá akumulátor ani regulaci jasu. Jinak pokus vynechte. Svítilnu nerozebírejte. Nesviťte do očí."
+easier: "Jen toč a zastavuj. Kdy je na terči světlo a kdy ne?"
+next: "Kterým směrem roztočí proud motor?"
 challenges:
-  - "Ohlas jas při točení i po něm."
-  - "O kolik stupňů se tempa liší?"
-  - "Tipni jas po zastavení v obou tempech. Nehýbej lampou ani terčem."
+  child: "O kolik stupňů jasu se liší 3 a 6 otáček?"
+  teen: "Zkus 12 otáček za 6 s. Tip i jas připiš pod tabulku."
 how: 🛠️ Připrav svítilnu a terč
 test: 🧪 Porovnej jas
 why: 💡 Pochop dynamo
 improve: 🚀 Vylepši porovnání
 gap: Svítilna od terče
 construction:
-  - - Postav svítilnu
-    - Na suchém stole podlož svítilnu složeným ručníkem. Klika vyčnívá mimo ručník. 🧑 Dospělý přidržuje jen pevné pouzdro. Zkus jednu pomalou otáčku. Klika ani ruka nesmí narazit do stolu nebo ručníku.
-  - - Přilep papírový terč
-    - Postav svítilnu čelem ke stěně, 30 cm od ní. Obkresli páskou polohu ručníku. Přilep papír na stěnu v úrovni svítilny. Krátce otoč klikou a ověř, že světlo míří doprostřed. Uprav terč před měřením.
-  - - Označ místo pozorování
-    - Stůj vedle svítilny. Sleduj papír, svítilnu nepřekrývej. Označ si místo a nech v místnosti stejné světlo. Před každou zkouškou zkontroluj polohu ručníku i terče.
-  - - Otoč do rytmu
-    - Sleduj terč během prostředních dvou sekund. 🧑 Při třech otáčkách udává dospělý rytmus po dvou sekundách, při šesti po jedné. Znovu začni až po zastavení kliky. Svítí-li terč dál, ověř s dospělým typ svítilny a nepokračuj.
+  - - Polož svítilnu na ručník
+    - "Vyber suchý stůl u stěny. Slož ručník do výšky 6 cm a polož na něj svítilnu. Sklo svítilny míří ke stěně, klika přečnívá přes okraj ručníku. Pomalu jednou otoč. Klika ani prsty se nesmí dotknout stolu."
+  - - Přilep terč 30 cm od svítilny
+    - "Posuň ručník i se svítilnou tak, aby od skla ke stěně bylo 30 cm. Kraje ručníku označ páskou. Vystřihni z papíru čtverec 10 × 10 cm. To je terč. Přilep ho na stěnu ve výšce skla. Krátce zatoč. Světlo má mířit doprostřed."
+  - - Toč podle počítání
+    - "Podle stopek si nacvič počítání do šesti, číslo za sekundu. Jednou rukou přidrž svítilnu, druhou toč. Při 3 otáčkách trvá jedna otáčka dvě čísla, při 6 otáčkách jedno číslo. Nesviť nikomu do očí. Když klika drhne nebo svítilna klouže, přestaň."
+checks:
+  - - Terč svítí, i když klika stojí
+    - "Svítilna má zásobu energie. Pokus ukonči a půjč si jinou, bez akumulátoru."
+  - - Světlo míjí terč
+    - "Přelep terč tam, kam svítilna míří. Pak začni znovu od prvního řádku."

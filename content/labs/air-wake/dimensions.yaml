@@ -1,14 +1,16 @@
-# Centimetres. Model a common 330 mL can and an equal pair of thread telltales.
+# Centimetres. Model a common 330 mL can and an equal pair of threads.
+# The thread length hangs free below the tape. The thread height is the lower edge of that tape.
 can_diameter: 6.6
 can_height: 11.5
 edge_gap: 5
 thread_length: 3
+thread_under_tape: 1
 thread_height: 8
 pencil_height: 12
 pencil_radius: 0.35
 base_radius: 1.8
-base_height: 1.3
+base_height: 2
 fan_size: 15
 fan_thickness: 0.16
 fan_gap: 20
-fan_stroke: 5
+fan_stroke: 10

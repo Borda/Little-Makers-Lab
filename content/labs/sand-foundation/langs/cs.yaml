@@ -1,47 +1,67 @@
 title: Základ na písku
-question: 🔮 Odhadni – Na kterém základu se stejná věž zaboří nejhlouběji?
+question: 🔮 Odhadni – Na kterém základu se věž na jedné noze zaboří nejhlouběji?
 materials:
-  - item: 🏖️ 1,6 l čistého písku na hraní
-  - item: 📦 Tuhý karton a 🟨 páska
-  - item: 🍚 250 ml rýže
+  - item: 🏖️ Čistý suchý písek na hraní
+    detail: 1 600 ml
+  - item: 📦 Tuhý karton 12 × 10 cm a 🟨 páska
+  - item: 🍚 Rýže
+    detail: 250 ml
 tools:
-  - item: 🍽️ Miska
-    detail: 24 × 16 × 5 cm
-  - item: 🍼 Plastová dóza s víčkem
-    detail: 250 ml, rovné dno
-  - item: 📏 2 pravítka a ✂️ nůžky
+  - item: 🍽️ Vanička
+    detail: 24 × 16 × 5 cm
+  - item: 🗃️ Dóza s víčkem
+    detail: 250 ml, 7 cm široká
+  - item: 🧱 Kostka
+    detail: 2 × 2 × 2 cm
+  - item: 📏 Pravítko do 20 cm, ✂️ nůžky a ✏️ tužka
 steps:
-  - 🧑 S dospělým nasyp 4 cm písku. Urovnej ho bez pěchování.
-  - Zavři rýži do dózy. Vystřihni čtverce o straně 2, 4 a 6 cm.
-  - Vyber základ pro věž. Přilep čtverec na střed dna. Polož dózu na písek a po 10 s ji zvedni přímo vzhůru.
-  - ✅ Polož pravítko přes otisk. Druhým změř hloubku otisku. Malý dílek je 1 mm. Písek nakypři, urovnej a zkus další.
-rows: [Strana základu, Tip (mm), Hloubka (mm)]
-variants: [2 cm, 4 cm, 6 cm]
-reason: Širší základ rozloží stejnou váhu na víc zrnek, a tak se zaboří míň. Na sněhu to využívají sněžnice. Který otisk u tebe vyšel nejmělčí?
-help: Na stole zkontrolujte víčko a písek. Při prachu či náklonu dózy zastavte. Umyjte si ruce.
+  - 🧑 S dospělým nasyp 4 cm písku. Urovnej ho, ale nepěchuj. Práší se? Přestaň.
+  - Zavři rýži do dózy a zespodu přilep kostku. Narýsuj dva čtverce a proužek. 🧑 Dospělý je vystřihne.
+  - Polož věž nohou na písek. Dlaně měj blízko. Po ⏳ 10 s ji zvedni přímo nahoru.
+  - ✅ Změř otisk proužkem. Nakypři a urovnej písek. Pak přilep pod nohu čtverec a zkus to znovu.
+rows: [Základ, Tip (mm), Hloubka (mm)]
+variants: [2 cm · jen noha, 3 cm · čtverec, 6 cm · čtverec]
+reason: Věž tlačí pořád stejně. Širší základ rozdělí její tlak na víc zrnek, a tak zrnka uhnou míň. Vyšel ti tip? Na pískovišti zkus patu a pak celé chodidlo.
+help: Vystřihněte tuhý karton. Zkontrolujte písek a víčko. Při prachu nebo náklonu věže pokus zastavte. Nakonec si umyjte ruce.
 challenges:
-  - Nakresli, jaký otisk po věži čekáš. Porovnej ho s pískem.
-  - O kolik milimetrů se liší hloubky dvou otisků?
-  - Tipni rozdíl hloubek po 5 a 10 s. Písek vždy urovnej. Použij stejný základ i dózu.
-how: 🛠️ Připrav věž a základy
+  child: O kolik milimetrů je nejhlubší otisk hlubší než nejmělčí?
+  teen: Tipni hloubku pro čtverec 4 cm. Vystřihni ho a svůj tip ověř.
+easier: Zatlač do písku stejně prstem a pak dlaní. Co zajede hlouběji?
+next: Věž už stojí na písku. Ustojí tvoje stolička hrbol?
+how: 🛠️ Postav věž a zkus základy
 why: 💡 Pochop tlak na písek
 test: 🧪 Změř zaboření
 improve: 🚀 Vylepši základ
-gap: Vrstva písku
+gap: Šířka nohy
 construction:
   - [
-      "Připrav písek",
-      "🧑 S dospělým nasyp do misky na stole 4 cm písku. Stáhni povrch hranou pravítka bez tlačení. Druhým pravítkem ověř výšku u stěny. Když se práší, zastav.",
+      "Urovnej písek",
+      "🧑 S dospělým nasyp písek do vaničky na stole. Veď hranu pravítka po povrchu a netlač. Pravítkem u stěny ověř výšku 4 cm. Když se práší, přestaň.",
     ]
   - [
-      "Uzavři dózu",
-      "Nasyp do dózy s rovným dnem 250 ml rýže. Nasaď víčko. 🧑 Popros dospělého, aby zkontroloval, že víčko pevně drží. Při výměně základu nech rýži uvnitř.",
+      "Naplň dózu",
+      "Nasyp do dózy rýži až po okraj. Zavři víčko. Dózu nad stolem opatrně otoč. Nic se nesype? Rýži v ní nech po celý pokus.",
     ]
   - [
-      "Připrav tři základy",
-      "Vystřihni z téhož tuhého kartonu tři čtverce o straně 2, 4 a 6 cm. Zkontroluj pravítkem každou stranu. Na stole se žádný čtverec nesmí houpat.",
+      "Připrav díly",
+      "Narýsuj na karton čtverce o straně 6 cm a 3 cm. Přidej proužek 8 × 1 cm. 🧑 Dospělý díly vystřihne. Leží čtverce na stole rovně?",
     ]
   - [
-      "Připevni jeden čtverec",
-      "Stoč krátkou pásku lepidlem ven. Přitiskni ji mezi střed dna a střed nejmenšího čtverce. Zespodu ověř, že nikde nevyčnívá. Při náklonu dózy zastav. Pak zkus další základy.",
+      "Přilep nohu",
+      "Otoč dózu dnem nahoru. Stoč kousek pásky lepem ven a polož ho doprostřed dna. Přitiskni na něj kostku. To je noha věže. Drží, když dózu zvedneš?",
     ]
+  - [
+      "Postav věž",
+      "Nejdřív zkus věž bez čtverce. Otoč ji nohou dolů. Polož ji doprostřed písku a pusť. Dlaně nech blízko, kdyby se kácela. Netlač. Počkej 10 s. Pak ji zvedni přímo nahoru.",
+    ]
+  - [
+      "Změř otisk",
+      "Polož pravítko přes otisk na písek, ne na okraj vaničky. Proužek postav lehce na dno otisku. Udělej čárku u spodní hrany pravítka. Pak změř proužek od konce k čárce. Není otisk vidět? Zapiš 0.",
+    ]
+  - [
+      "Vyměň základ",
+      "Prsty nakypři písek až ke dnu a znovu ho urovnej. Otoč věž a přilep pod nohu čtverec 3 cm. Zopakuj kroky 5 a 6. Totéž zkus se čtvercem 6 cm. Nakonec si umyj ruce.",
+    ]
+checks:
+  - [Věž se kácí, "Posuň nohu přesně doprostřed dna. Urovnej písek a začni znovu."]
+  - [Dóza sedí na písku, "Odsyp půlku rýže. Pak změř všechny tři základy znovu."]

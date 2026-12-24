@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: dimming-display
 views:
-  preview: { position: [0, -13, 32], target: [0, 0, 3], scale: 24, size: [1440, 880] }
-  lab: { position: [0, -13, 32], target: [0, 0, 3], scale: 24, size: [1440, 760] }
+  preview: { position: [2, -19, 38], target: [1.2, 0.2, 0], scale: 37, size: [1440, 880] }
+  lab: { position: [2, -19, 38], target: [1.2, 0.2, 0], scale: 42, size: [1440, 760] }
 minutes: 15
 age: 7–12
+next: colours-in-clear-tape
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 45°
+caption: 60°
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

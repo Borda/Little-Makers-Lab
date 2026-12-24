@@ -1,29 +1,58 @@
 title: Klín pod knihou
-question: 🔮 Odhadni – Jak vysoko se zvedne okraj knihy, když zasuneš klín hlouběji?
+question: 🔮 Odhadni – O kolik se kniha zvedne, když klín zasuneš dvakrát hlouběji?
 materials:
-  - item: 📦 Tenký karton 18 × 14 cm
+  - item: 📦 Tenký karton 18 × 14 cm
     alternative: krabice od cereálií
-  - item: 🟨 Páska 14 cm
+  - item: 🟨 Páska 14 cm
 tools:
   - item: 📚 Malá lehká kniha
-    detail: užší než 14 cm
+    detail: užší než 14 cm
   - item: ✂️ Nůžky pro dospělého
-  - item: 📏 Pravítko s mm a ✏️ tužka
+  - item: 📏 Pravítko s mm a ✏️ tužka
 steps:
-  - 🧑 Vyznač karton. Dospělý ho vystřihne. Na delší straně označ 8 a 10 cm. ↪️ Přehni u značek. Volné hrany slep páskou.
-  - Na šikmé straně vyznač 2, 4 a 6 cm od špičky. Zapiš tipy v mm.
-  - "Vyber hranu knihy. Pod její střed zasuň klín po první čáru. Protější hranu nech na stole."
-  - ✅ Změř svislou mezeru u klínu v mm. Zapiš ji a zkus i další čáry.
+  - 🧑 Dospělý vystřihne karton. Narýsuj čáry 8 a 10 cm od kratšího kraje. ↪️ Ohni je. Volné hrany slep do špičky.
+  - Na šikmou stranu narýsuj čáry 2, 4 a 6 cm od špičky. Zapiš své tipy v mm.
+  - Jednou rukou přidrž vzdálený okraj knihy. Druhou zasuň klín k první čáře. Prsty nedávej do mezery.
+  - ✅ Změř mezeru mezi stolem a knihou v mm. Zapiš ji. Zkus i další čáry.
 rows: [Zasunutí, Tip (mm), Výška (mm)]
 variants: [2 cm, 4 cm, 6 cm]
-reason: Čím hlouběji klín zasuneš, tím vyšší část je pod okrajem knihy. Proto se okraj zvedne. Stejně srovnáš klínem viklavý stůl.
-help: Stříhejte vy. Na rovném stole držte prsty mimo mezeru. Při skluzu knihy či zborcení klínu zastavte.
+reason: Klín je od špičky k patě stále vyšší. Čím je hlouběji, tím vyšší část nese okraj knihy, a tak ho zvedne výš. Vyšel ti tip? Klín je i dveřní zarážka. Najdeš ji?
+help: Karton stříhejte vy. Na rovném stole držte prsty mimo mezeru. Při skluzu knihy či zborcení klínu zastavte.
 challenges:
-  - "Ukaž, při které čáře je mezera největší."
-  - "Porovnej krajní mezery v mm."
-  - "Z výšek na 4 a 6 cm odhadni výšku na 5 cm. Změř u téže hrany."
-how: 🛠️ Slož a zasuň klín
+  child: Zvedni okraj knihy přesně o 8 mm. Jak hluboko je klín teď?
+  teen: Z výšek u 4 a 6 cm odhadni výšku u 5 cm. Přidej čáru a ověř to.
+easier: Mladší pomocník tlačí klín. U každé čáry zavoláš „stop!“
+next: Klín zajel pod knihu. Teď po svahu vyjede autíčko.
+how: 🛠️ Slož a zasuň klín
 why: 💡 Pochop zdvih
 test: 🧪 Porovnej výšky
 improve: 🚀 Zkus další zasunutí
 gap: Zasunutí na obrázku
+construction:
+  - [
+      "Narýsuj dvě čáry",
+      "🧑 Dospělý vystřihne z rovné stěny krabice obdélník 18 × 14 cm. Polož ho delší stranou k sobě. Od levého kraje odměř nahoře i dole 8 a 10 cm. Spoj značky podle pravítka. Mezi čarami je úzký pruh 2 cm.",
+    ]
+  - [
+      "Ohni oba díly",
+      "Přilož pravítko k první čáře. Ohni podél něj velký díl nahoru. Stejně ohni druhý. Potkají se nahoře oba kraje?",
+    ]
+  - [
+      "Slep špičku",
+      "Polož klín na jeden velký díl. Srovnej volné hrany přesně na sebe. Přelep je páskou po celé šířce. Úzký pruh vzadu je pata klínu.",
+    ]
+  - [
+      "Označ hloubku",
+      "Otoč klín špičkou doleva. Přilož nulu pravítka ke špičce. Na šikmé straně označ 2, 4 a 6 cm. U každé značky narýsuj čáru přes celou šířku.",
+    ]
+  - [
+      "Zasuň klín",
+      "Polož zavřenou knihu na rovný stůl. Otoč klín špičkou ke středu jejího užšího okraje. Vzdálený okraj knihy přitlač ke stolu. Druhou rukou tlač do paty klínu. Zastav, až bude okraj knihy na první čáře. Prsty nedávej do mezery.",
+    ]
+  - [
+      "Změř mezeru",
+      "Postav pravítko na stůl vedle okraje knihy. Dívej se z výšky stolu. Kolik mm je od stolu ke spodku knihy? 💡 Nezačíná nula na kraji pravítka? Postav ke knize proužek kartonu, označ na něm výšku a změř proužek naležato.",
+    ]
+checks:
+  - ["Kniha ujíždí před klínem", "Přitlač její vzdálený okraj víc ke stolu. Klín tlač pomalu a rovně."]
+  - ["Klín se pod knihou prohýbá", "Přestaň tlačit. Narovnej klín, vezmi lehčí knihu a změř znovu všechny tři čáry."]

@@ -17,4 +17,13 @@ tube_od: 0.6
 tube_insertion: 0.6
 ball_diameter: 2
 start_gap: 3
-box: [6, 6, 3.2]
+challenge_ball: 1
+# Length, depth and height of the box, then the paper hand glued on it.
+box: [9, 6, 3.2]
+hand_length: 11.5
+finger_hang: 2.5
+finger_slit: 5.5
+wrist_width: 4.4
+# Width, face on the plunger and tail above the shaft.
+thumb: [2, 2, 3.5]
+card_thickness: 0.04

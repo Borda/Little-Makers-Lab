@@ -26,9 +26,10 @@ tower_gap: 8
 hook_height: 20
 bundle: 3
 river: [8, 21]
-boat_lane: 14.5
+boat_lane: 15
+boat_waits: -9
 cap: [3, 1.2]
-mast_length: 17.5
+mast_length: 19
 mast_radius: 0.35
 mast_embed: 0.5
 

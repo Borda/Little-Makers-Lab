@@ -1,4 +1,4 @@
-# Centimetres. Wet-front positions illustrate how to take a reading.
+# Centimetres.
 mug_radius: 4.5
 mug_height: 10.3
 wall: 0.25
@@ -6,6 +6,7 @@ water_depth: 2
 strip_width: 2
 strip_length: 14
 dip: 1
-example_marks: [2, 4, 6]
+# Lines 0 to 7 on the paper, 1 cm apart. Line 0 meets the water.
+lines: 8
+peg_bite: 0.9
 tray: [24, 19]
-ruler_length: 15

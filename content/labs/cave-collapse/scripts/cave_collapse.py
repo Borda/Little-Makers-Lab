@@ -31,13 +31,22 @@ def assemble() -> None:
     tape = material("Yellow masking tape", (0.95, 0.66, 0.12), (12, 16, 16), 0.008)
     kraft = material("Kraft pull box", (0.56, 0.38, 0.21), (11, 11, 8), 0.034)
     blocks = material("Wooden counters", (0.24, 0.60, 0.54), (0.9, 18, 12), 0.03)
-    travel = (support_depth + depth) / 2 + 1
+    support_y = (depth - support_depth) / 2
+    ink = material("Pencil", (0.03, 0.05, 0.08), (1, 1, 1), 0.0)
+    travel = depth + 1
     support = box(
         "Pull box under the roof",
-        (0, -2, support_height / 2),
+        (0, support_y, support_height / 2),
         (support_width, support_depth, support_height),
         kraft,
         0.045,
+    )
+    box(
+        "Pencil line at the roof edge",
+        (0, -depth / 2 - 0.06, support_height + 0.01),
+        (support_width - 0.2, 0.12, 0.03),
+        ink,
+        0.005,
     )
     for side in (-1, 1):
         x = side * (gap + book_width) / 2
@@ -50,7 +59,9 @@ def assemble() -> None:
             "Roof flap on support", (closed_x, 0, height + thickness / 2), (length, depth, thickness), card, 0.02
         )
         fixed_x = side * (gap / 2 + overlap / 2)
-        box("Tape over outer edge", (fixed_x, 0, height + thickness + 0.02), (overlap, depth, 0.04), tape, 0.02)
+        half = overlap / 2
+        box("Tape on card", (fixed_x + side * half / 2, 0, height + thickness + 0.02), (half, depth, 0.04), tape, 0.02)
+        box("Tape on book", (fixed_x + side * half * 1.5, 0, height + 0.05), (half, depth, 0.1), tape, 0.02)
         cube_size = d["cube"]
         box(
             "Surface load",

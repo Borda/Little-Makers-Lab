@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: rung-climber
 views:
   preview: { position: [22, -55, 39], target: [0, 0, 6], scale: 57, size: [1160, 680] }
   lab: { position: [22, -55, 39], target: [3, 0, 6], scale: 62, size: [1160, 580] }
-minutes: 75
+minutes: 90
 age: 10–12
+next: closing-door
 difficulty: advanced
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: A + B
 comparison: drawings/trials.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

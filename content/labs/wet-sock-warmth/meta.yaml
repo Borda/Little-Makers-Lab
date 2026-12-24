@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: wet-sock-warmth
 views:
-  preview: { position: [0, -75, 38], target: [0, 0, 8], scale: 46, size: [1440, 880] }
-  lab: { position: [0, -75, 34], target: [0, 0, 8], scale: 46, size: [1440, 760] }
+  preview: { position: [0, -75, 38], target: [0, 0, 10], scale: 58, size: [1440, 880] }
+  lab: { position: [0, -75, 34], target: [0, 0, 10], scale: 58, size: [1440, 760] }
 minutes: 35
-age: 6–12
+age: 7–12
+next: ground-mat
 difficulty: easy
 verification: geometry
 layout: card

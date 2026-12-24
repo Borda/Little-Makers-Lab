@@ -1,19 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96">
-  <title>Identify the horizontal pair on the box and compare it on a nearby and a more distant wall</title>
-  <path d="M4 4h80v67H4Z" fill="#efcfaa" stroke="#573e2e" stroke-width="2"/>
-  <path d="M116 4h80v67h-80ZM232 4h80v67h-80Z" fill="#203044" stroke="#152336" stroke-width="2"/>
-  <path d="M94 37h12m101 0h15" stroke="#2c5e70" stroke-width="3"/>
-  <path d="m104 32 7 5-7 5Zm115 0 7 5-7 5Z" fill="#2c5e70"/>
-  <g fill="#563921">
-    <circle cx="35" cy="42" r="2.8"/><circle cx="55" cy="42" r="2.8"/><circle cx="35" cy="22" r="2.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two rays leave one small light, pass through two holes and keep spreading towards a near and a far wall</title>
+  <rect x="0" y="0" width="400" height="100" rx="10" fill="#EFF6F9"/>
+  <rect x="52" y="27" width="112" height="68" rx="0" fill="#F4DAB0" stroke="#8F4A26" stroke-width="2.5"/>
+  <g data-symbol="supplies/torch" transform="translate(32 66) rotate(45) scale(0.62 0.62)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-45 32 32)">
+<path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M3.2 36H31.1V40.1H7Q3.5 40.1 3.2 36Z" fill="#DE9F2F"/>
+<path d="M30 23Q38 21 42 13H51V51H42Q38 43 30 41Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M30.9 37Q40 38.5 44.5 45.5H51V50.1H42.5Q38.5 42.3 30.9 40.2Z" fill="#2E968B"/>
+<ellipse cx="51" cy="32" rx="7.5" ry="19" fill="#B5EBE3" stroke="#0B5A55"/>
+<ellipse cx="51.5" cy="32" rx="5" ry="15" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.2"/>
+<rect x="13" y="27" width="11" height="5.5" rx="2.7" fill="#E84A3F" stroke="#9C2F22"/>
+<path d="M38 23Q41.5 21 43.5 17.5" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/torch -->
   </g>
-  <g fill="#ffe0a2" stroke="#dfa950" stroke-width="1">
-    <circle cx="142" cy="47" r="3.5"/><circle cx="170" cy="47" r="3.5"/><circle cx="142" cy="19" r="3.5"/>
-    <circle cx="248" cy="55" r="4.5"/><circle cx="294" cy="55" r="4.5"/><circle cx="248" cy="9" r="4.5"/>
+  <rect x="232" y="6" width="7" height="88" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="352" y="6" width="7" height="88" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M52 66L352 66.0" fill="none" stroke="#E0A021" stroke-width="2.5"/>
+  <rect x="161" y="63.5" width="6" height="5" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1"/>
+  <path d="M52 66L352 21.0" fill="none" stroke="#E0A021" stroke-width="2.5"/>
+  <rect x="161" y="46.7" width="6" height="5" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1"/>
+  <circle cx="232" cy="66" r="4" fill="#FFE7A3" stroke="#8A5A12" stroke-width="1.5"/>
+  <circle cx="232" cy="39" r="4" fill="#FFE7A3" stroke="#8A5A12" stroke-width="1.5"/>
+  <g data-role="dimension">
+    <path d="M250 66L250 39M244 66L256 66M244 39L256 39" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="0" y="0" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29"></text>
   </g>
-  <path d="M35 49v10m20-10v10M36 55h18" fill="none" stroke="#573e2e" stroke-width="1.8"/>
-  <path d="M142 54v10m28-10v10m-27-4h26m79 1v7m46-7v7m-45-3h44" fill="none" stroke="#faf2db" stroke-width="1.8"/>
-  <text x="44" y="91" fill="#203044" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle">3 cm</text>
-  <text x="156" y="91" fill="#203044" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle">10 cm</text>
-  <text x="272" y="91" fill="#203044" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle">30 cm</text>
+  <circle cx="352" cy="66" r="4" fill="#FFE7A3" stroke="#8A5A12" stroke-width="1.5"/>
+  <circle cx="352" cy="21" r="4" fill="#FFE7A3" stroke="#8A5A12" stroke-width="1.5"/>
+  <g data-role="dimension">
+    <path d="M370 66L370 21M364 66L376 66M364 21L376 21" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="0" y="0" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29"></text>
+  </g>
+  <circle cx="52" cy="66" r="4" fill="#FFE7A3" stroke="#8A5A12" stroke-width="1.5"/>
 </svg>

@@ -1,7 +1,9 @@
-# Centimetres. Measure from the pointed end along the lower centre crease.
+# Centimetres. Measure from the pointed nose along the lower edge.
 length: 29.7
 width: 21
-spine: 2
+body: 2
 paper_thickness: 0.012
-tack_diameter: 0.7
-positions: [4, 8, 12]
+ball_diameter: 1
+positions: [4, 12, 20]
+# Shortest clear length for two fingers between the second and the third mark.
+finger_room: 5

@@ -1,28 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="217" viewBox="0 0 480 217">
-  <title>Shallow warming bowl and two equal cups of water and sand with a probe thermometer</title>
-  <path data-map="hide" d="M56 157h375l27 30q5 14-17 14H39q-20 0-17-14Z" fill="#eee7ca" stroke="#8b8068" stroke-width="3"/>
-  <path d="M52 93h155l11 22v49q-2 14-28 15H64q-22-1-24-15v-48Z" fill="#79b8a7" stroke="#2f625d" stroke-width="3"/>
-  <path d="M52 93h155l11 22H40Z" fill="#bddee2" stroke="#2f625d" stroke-width="3"/>
-  <path d="M58 97h141l7 14H51Z" fill="#88c3e3" stroke="#2d6c86" stroke-width="1.8"/>
-  <path d="M65 103h57m23 2h48M49 121h160" fill="none" stroke="#e1f4ee" stroke-width="3" stroke-linecap="round"/>
-  <ellipse cx="273" cy="112" rx="33" ry="10" fill="#92709f" stroke="#543d70" stroke-width="3"/>
-  <path d="M237 78h73v100q-36 15-73 0Z" fill="#f3fbff"/>
-  <path d="M237 107h73v71q-36 15-73 0Z" fill="#9ad0e8"/>
-  <ellipse cx="273.5" cy="107" rx="36.5" ry="9" fill="#c6e8f4" stroke="#548ba9" stroke-width="2"/>
-  <path d="M237 78v100q37 15 73 0V78" fill="none" stroke="#4a6b80" stroke-width="3"/>
-  <ellipse cx="273.5" cy="78" rx="36.5" ry="9" fill="none" stroke="#4a6b80" stroke-width="3"/>
-  <path d="M246 90v68" fill="none" stroke="#f8fcff" stroke-width="3" stroke-linecap="round"/>
-  <path d="M273 48v96" stroke="#384c62" stroke-width="3" stroke-linecap="round"/>
-  <path d="M273 110v33" stroke="#68859d" stroke-width="2" stroke-linecap="round"/>
-  <rect x="235" y="34" width="77" height="16" rx="6" fill="#ffc85b" stroke="#76603b" stroke-width="2.5"/>
-  <rect x="246" y="38" width="30" height="8" rx="2" fill="#434a52"/>
-  <path d="M285 42h10" stroke="#836832" stroke-width="2" stroke-linecap="round"/>
-  <path d="M339 78h73v100q-36 15-73 0Z" fill="#f3fbff"/>
-  <path d="M339 137h73v41q-36 15-73 0Z" fill="#d2a463"/>
-  <ellipse cx="375.5" cy="137" rx="36.5" ry="9" fill="#ebc68a" stroke="#a57c45" stroke-width="2"/>
-  <path d="M339 78v100q37 15 73 0V78" fill="none" stroke="#4a6b80" stroke-width="3"/>
-  <path d="M349 91v72" fill="none" stroke="#f8fcff" stroke-width="3" stroke-linecap="round"/>
-  <path d="M361 140h2m12-7h2m10 4h2m6 16h2m-31 6h2m-12 10h2m30-2h2m10 8h2m-35-1h2" stroke="#99713e" stroke-width="2.8" stroke-linecap="round"/>
-  <path d="M336 73h79v10q-39 14-79 0Z" fill="#92709f" stroke="#543d70" stroke-width="2.5"/>
-  <ellipse cx="375.5" cy="73" rx="39.5" ry="9" fill="#bc9ac8" stroke="#543d70" stroke-width="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A bowl of warm water, two equal lidded cups of water and sand and a thermometer lying on a tray</title>
+  <path data-map="hide" d="M72 128H648L706 272Q708 288 690 288H30Q12 288 14 272Z" fill="#EEE7CA" stroke="#8B8068" stroke-width="3"/>
+  <path d="M52 112L62 214Q64 224 76 224H344Q356 224 358 214L368 112Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M366 124L357 214Q355 222 344 222H300Q338 200 344 124Z" fill="#2E968B"/>
+  <path d="M86 66H334L370 116H50Z" fill="#B5EBE3" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M96 76H324L348 108H72Z" fill="#8FD0F5" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M116 88H176M204 96H262" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M412 126V232q40 16 80 0V126Z" fill="#F4F8FA"/>
+  <path d="M412 152V232q40 16 80 0V152Z" fill="#8FD0F5"/>
+  <ellipse cx="452" cy="152" rx="40" ry="9" fill="#D2EEFB" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M412 126V232q40 16 80 0V126" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M408 120V130q44 18 88 0V120Z" fill="#A77BB5" stroke="#543D70" stroke-width="2.6"/>
+  <ellipse cx="452" cy="120" rx="44" ry="10" fill="#C5A3D0" stroke="#543D70" stroke-width="2.6"/>
+  <path d="M542 126V232q40 16 80 0V126Z" fill="#F4F8FA"/>
+  <path d="M542 182V232q40 16 80 0V182Z" fill="#DFA95F"/>
+  <ellipse cx="582" cy="182" rx="40" ry="9" fill="#EBC68A" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M542 126V232q40 16 80 0V126" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M557 204h1M577 212h1M598 201h1M567 226h1M604 223h1M587 230h1" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M538 120V130q44 18 88 0V120Z" fill="#A77BB5" stroke="#543D70" stroke-width="2.6"/>
+  <ellipse cx="582" cy="120" rx="44" ry="10" fill="#C5A3D0" stroke="#543D70" stroke-width="2.6"/>
+  <path d="M106 258H222" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <rect x="222" y="246" width="96" height="24" rx="7" fill="#FAC151" stroke="#8A5A12" stroke-width="2.6"/>
+  <rect x="234" y="251" width="46" height="14" rx="3" fill="#FFFFFF" stroke="#8A5A12" stroke-width="1.6"/>
 </svg>

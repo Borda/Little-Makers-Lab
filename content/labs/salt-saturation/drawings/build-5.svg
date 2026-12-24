@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" stroke-linecap="round" stroke-linejoin="round">
+  <title>Take the spoon out, wait 15 seconds and look at the bottom</title>
+  <path d="M60 184H210L230 230H40Z" fill="#4A6273" stroke="#153449" stroke-width="2.2"/>
+  <path d="M91.5 89.0V208A44.5 9.4 0 0 0 180.5 208V89.0Z" fill="#E6F1F6"/>
+  <ellipse cx="136" cy="89" rx="44.5" ry="9.4" fill="#F4FAFC" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M93.0 190.8V207A43.0 9.4 0 0 0 179.0 207V190.8Z" fill="#6FC0E0"/>
+  <ellipse cx="136" cy="190.8" rx="43" ry="9.4" fill="#A5DDF0" stroke="#1F4E86" stroke-width="1.92"/>
+  <path d="M91.5 89.0V208A44.5 9.4 0 0 0 180.5 208V89.0" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M91.5 89.0A44.5 9.4 0 0 0 180.5 89.0" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M101.7 111.1v28.9" fill="none" stroke="#FFFFFF" stroke-width="3.6"/>
+  <rect x="115" y="178" width="42" height="32" rx="8" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.4"/>
+  <text x="136" y="204" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">?</text>
+  <g data-symbol="sections/observe" transform="translate(232 52) scale(1.05 1.05)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
+  <path d="M206 72L160 104" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M160 104l13 -2M160 104l6 -12" fill="none" stroke="#066E69" stroke-width="4"/>
+  <g data-symbol="sections/clock" transform="translate(326 126) scale(1.05 1.05)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="28" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M59 34A27.1 27.1 0 0 1 11.5 49.7A30 30 0 0 0 59 34Z" fill="#2E968B"/>
+<path d="M8.2 26Q10.5 15.5 19.5 10.8" fill="none" stroke="#B5EBE3" stroke-width="2.2"/>
+<circle cx="32" cy="32" r="21.5" fill="#FFFAEF" stroke="#0B5A55"/>
+<path d="M32 14V15.5M50 32H48.5M32 50V48.5M14 32H15.5" fill="none" stroke="#2E968B" stroke-width="2.8"/>
+<path d="M32 32V21.5M32 32L41 37.4" fill="none" stroke="#153449" stroke-width="3.6"/>
+<circle cx="32" cy="32" r="3.2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+</g>
+<!-- end sections/clock -->
+  </g>
+  <text data-role="measure" x="326" y="196" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">15 s</text>
+</svg>

@@ -1,23 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 211 73">
-<ellipse cx="31" cy="28" rx="16" ry="9.6" fill="#e66d47" stroke="#233842" stroke-width="1.4"/>
-<ellipse cx="31" cy="28" rx="14" ry="8.4" fill="#f1faf9" stroke="none" stroke-width="1"/>
-<path d="M31 28L18 28" fill="none" stroke="#2873ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M18 28l8.00 -3.00l0.00 6.00Z" fill="#2873ac" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M31 28L44 28" fill="none" stroke="#2873ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M44 28l-8.00 3.00l0.00 -6.00Z" fill="#2873ac" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="31" y="70" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15" fill="#233842">8 cm</text>
-<ellipse cx="97" cy="28" rx="23" ry="13.8" fill="#34978e" stroke="#233842" stroke-width="1.4"/>
-<ellipse cx="97" cy="28" rx="21" ry="12.6" fill="#f1faf9" stroke="none" stroke-width="1"/>
-<path d="M97 28L77 28" fill="none" stroke="#2873ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M77 28l8.00 -3.00l0.00 6.00Z" fill="#2873ac" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M97 28L117 28" fill="none" stroke="#2873ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M117 28l-8.00 3.00l0.00 -6.00Z" fill="#2873ac" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="97" y="70" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15" fill="#233842">12 cm</text>
-<ellipse cx="173" cy="28" rx="30" ry="18" fill="#2873ac" stroke="#233842" stroke-width="1.4"/>
-<ellipse cx="173" cy="28" rx="28" ry="16.8" fill="#f1faf9" stroke="none" stroke-width="1"/>
-<path d="M173 28L146 28" fill="none" stroke="#2873ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M146 28l8.00 -3.00l0.00 6.00Z" fill="#2873ac" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M173 28L200 28" fill="none" stroke="#2873ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M200 28l-8.00 3.00l0.00 -6.00Z" fill="#2873ac" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="173" y="70" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15" fill="#233842">16 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 211 49" stroke-linecap="round" stroke-linejoin="round">
+  <title>Inner widths of the three openings</title>
+  <path d="M5.2 13.0A18.8 7.0 0 1 0 42.8 13.0A18.8 7.0 0 1 0 5.2 13.0Z" fill="#E66D47" stroke="#9C2F22" stroke-width="1.4"/>
+  <path d="M7.2 13.0A16.8 5.0 0 1 0 40.8 13.0A16.8 5.0 0 1 0 7.2 13.0Z" fill="#F1FAF9" stroke="#9C2F22" stroke-width="1"/>
+  <g data-role="dimension">
+    <path d="M7.2 28L40.8 28M7.2 25L7.2 31M40.8 25L40.8 31" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="24" y="46" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">8 cm</text>
+  </g>
+  <path d="M60.8 13.0A27.2 9.6 0 1 0 115.2 13.0A27.2 9.6 0 1 0 60.8 13.0Z" fill="#34978E" stroke="#0B5A55" stroke-width="1.4"/>
+  <path d="M62.8 13.0A25.2 7.6 0 1 0 113.2 13.0A25.2 7.6 0 1 0 62.8 13.0Z" fill="#F1FAF9" stroke="#0B5A55" stroke-width="1"/>
+  <g data-role="dimension">
+    <path d="M62.8 28L113.2 28M62.8 25L62.8 31M113.2 25L113.2 31" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="88" y="46" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">12 cm</text>
+  </g>
+  <path d="M132.4 13.0A35.6 12.1 0 1 0 203.6 13.0A35.6 12.1 0 1 0 132.4 13.0Z" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.4"/>
+  <path d="M134.4 13.0A33.6 10.1 0 1 0 201.6 13.0A33.6 10.1 0 1 0 134.4 13.0Z" fill="#F1FAF9" stroke="#1F4E86" stroke-width="1"/>
+  <g data-role="dimension">
+    <path d="M134.4 28L201.6 28M134.4 25L134.4 31M201.6 25L201.6 31" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="168" y="46" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">16 cm</text>
+  </g>
 </svg>

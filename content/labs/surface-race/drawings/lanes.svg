@@ -1,12 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 72" role="img">
-  <title>Use the same ramp on both surfaces and measure from the low edge</title>
-  <path d="M4 23H175M4 62H175M84 23V32m28-9v9m28-9v9m28-9v9" fill="none" stroke="#7b94a1" stroke-width="2"/>
-  <path d="M5 61H174v8H5Z" fill="#499d97"/>
-  <path d="m72 62 4-5m5 5 4-5m5 5 4-5m5 5 4-5m5 5 4-5m5 5 4-5m5 5 4-5m5 5 4-5m5 5 4-5m5 5 4-5m5 5 4-5" fill="none" stroke="#277570" stroke-width="1.9"/>
-  <path d="M8 23v-9l53 9Zm0 39v-9l53 9Z" fill="#dfb17a" stroke="#77593f" stroke-width="1.5"/>
-  <path d="M22 14l-5-7 12-1 8 10Zm0 39-5-7 12-1 8 10Z" fill="#e8743c" stroke="#6c3e33" stroke-width="1.2"/>
-  <path d="M20 14l14 3m-14 36 14 3" stroke="#263b4e" stroke-width="4" stroke-linecap="round"/>
-  <path d="M61 18v12m0 22v13m34-43h68m-8-4 8 4-8 4m-60 35h68m-8-4 8 4-8 4" fill="none" stroke="#265180" stroke-width="2"/>
-  <text x="77" y="12" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" text-anchor="middle" fill="#26465e">0 cm</text>
-  <text x="77" y="51" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" text-anchor="middle" fill="#26465e">0 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>A wheel stands on a hard floor; the same wheel presses down the pile of a carpet</title>
+  <rect x="2" y="2" width="195" height="100" rx="10" fill="#EFF6F9"/>
+  <rect x="203" y="2" width="195" height="100" rx="10" fill="#EFF6F9"/>
+  <rect x="12" y="76" width="175" height="18" rx="2" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M60 76V94M140 76V94" fill="none" stroke="#8F4A26" stroke-width="1.5"/>
+  <circle cx="92" cy="44.8" r="30" fill="#4A6273" stroke="#153449" stroke-width="2.4"/>
+  <path d="M108.5 26.2A24.9 24.9 0 0 1 83.0 67.9" fill="none" stroke="#2F4757" stroke-width="5"/>
+  <circle cx="92" cy="44.8" r="15" fill="#E6EEF2" stroke="#153449" stroke-width="1.8"/>
+  <circle cx="92" cy="44.8" r="3" fill="#4A6273" stroke="#153449" stroke-width="1.2"/>
+  <path d="M134 40L170 40M160.9 33.79L170 40L160.9 46.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="213" y="88" width="175" height="8" rx="2" fill="#2F8F86" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M217 87L219.5 66.0M222 87L224.5 66.0M227 87L229.5 66.0M232 87L234.5 66.0M237 87L239.5 66.0M242 87L244.5 66.0M247 87L249.5 66.0M252 87L254.5 66.0M257 87L259.5 66.0M262 87L264.5 66.0M267 87L269.5 70.6M272 87L274.5 76.4M277 87L279.5 80.0M282 87L284.5 82.3M287 87L287 83.6M292 87L292 84.0M297 87L297 83.6M302 87L302 82.3M307 87L307 80.0M312 87L312 76.4M317 87L317 70.6M322 87L322 66.0M327 87L327 66.0M332 87L332 66.0M337 87L337 66.0M342 87L342 66.0M347 87L347 66.0M352 87L352 66.0M357 87L357 66.0M362 87L362 66.0M367 87L367 66.0M372 87L372 66.0M377 87L377 66.0M382 87L382 66.0M387 87L387 66.0" fill="none" stroke="#2F8F86" stroke-width="3"/>
+  <circle cx="292" cy="52" r="30" fill="#4A6273" stroke="#153449" stroke-width="2.4"/>
+  <path d="M308.5 33.4A24.9 24.9 0 0 1 283.0 75.1" fill="none" stroke="#2F4757" stroke-width="5"/>
+  <circle cx="292" cy="52" r="15" fill="#E6EEF2" stroke="#153449" stroke-width="1.8"/>
+  <circle cx="292" cy="52" r="3" fill="#4A6273" stroke="#153449" stroke-width="1.2"/>
+  <path d="M334 40L370 40M360.9 33.79L370 40L360.9 46.21" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

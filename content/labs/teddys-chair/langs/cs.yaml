@@ -1,66 +1,83 @@
 title: Křeslo pro plyšáka
-question: 🔮 Odhadni – Jak hluboko klesne sedák se stejným plyšákem po vysunutí mřížky?
+question: 🔮 Odhadni – O kolik mm klesne sedák s mřížkou a o kolik bez ní?
 materials:
-  - item: 📦 Pevný a tenký karton
-    alternative: krabice
-  - item: 🟨 Papírová páska
+  - item: 📦 Pevný karton z krabice
+    detail: 3 díly velikosti A4
+  - item: 📦 Tenký karton od cereálií
+    detail: 13 × 12 cm
+  - item: 🟨 Papírová páska a 📄 papír
 tools:
   - item: 🧸 Malý plyšák
     detail: sed do 9 × 9 cm
   - item: 📏 Pravítko
-  - item: ✏️ Tužka
-  - item: ✂️ Nůžky
+    detail: 15 cm
+  - item: ✏️ Tužka a ✂️ nůžky
 steps:
-  - 🧑 Postav křeslo a mřížku podle obrázků.
-  - Tipni, kam sedák s plyšákem klesne. S mřížkou změř výšku rysky. Posaď plyšáka na obrys. Změř znovu.
-  - Sundej plyšáka a vysuň mřížku. Změř prázdný sedák.
-  - Posaď stejného plyšáka stejně jako předtím a změř výšku.
-rows: [Mřížka, Prázdný (mm), Zátěž (mm)]
-variants: [Vsunuta, Vytažena, Opakování]
-reason: Mřížka tlačí zespodu na sedák a nese část váhy do boků. Podobně drží příčky pod sedákem skutečné židle.
-help: Dohlédněte na střih. Zkoušejte na stole jen s hračkou. Sundejte ji, když se karton začne lámat.
+  - Postav křeslo podle návodu. 🧑 Dospělý ti pomůže s úzkými zářezy v mřížce. Zasuň mřížku.
+  - Zapiš své tipy. 📏 Pravítko postav na dno těsně k rysce. Přečti výšku prázdného sedáku v mm.
+  - Posaď 🧸 plyšáka na obrys. Přečti výšku znovu. Pokles v mm zapiš. Láme se karton? Hned plyšáka sundej.
+  - Sundej plyšáka a vytáhni mřížku. Změř pokles bez ní. Pak mřížku vrať a měř znovu.
+rows: [Mřížka, Můj tip (mm), Pokles (mm)]
+variants: [Uvnitř, Venku, Znovu uvnitř]
+reason: Volný sedák se pod plyšákem prohne. Mřížka ho zespodu podpírá a předá část váhy podpěrám u boků, takže klesne méně. Vyšel ti tip? Podívej se zespodu na židli. Co drží její sedák?
+help: Pomozte s pěti zářezy a dohlédněte na stříhání. Zkoušejte na stole jen s hračkou. Sundejte ji, když se karton začne lámat.
 challenges:
-  - Posaď diváka do „kina“. Ukaž, která část pod ním drží sedák.
-  - O kolik mm klesne sedák s mřížkou? O kolik bez ní?
-  - S mřížkou tipni pokles s plyšákem blíž k opěradlu. Plyšáka nejdřív sundej. Pak ho posaď blíž k opěradlu a změř u stejné rysky.
+  teen: S mřížkou tipni pokles, když plyšák sedí blíž k opěradlu. Přesaď ho a změř to u stejné rysky.
+easier: Mladší kamarád vybere plyšáka a bez pravítka hlásí, kdy sedí níž.
+next: Tíha stlačila sedák dolů. Teď zvedne most!
 how: 🛠️ Sestav křeslo
 why: 💡 Pochop mřížku
-test: 🧪 Změř výšku
+test: 🧪 Změř pokles
 improve: 🚀 Vylepši křeslo
 gap: Vnitřní šířka křesla
 construction:
   - [
-      "Díly křesla",
-      "🧑 Z pevného kartonu vystřihni dno a opěradlo, obojí 12 × 12 cm. Připrav dva boky 10 × 6 cm a dvě lišty 10 × 2 cm. Z tenkého kartonu vystřihni sedák 12 × 10 cm.",
+      "Vystřihni dno, opěradlo a sedák",
+      "Z pevného kartonu vystřihni dva čtverce 14 × 14 cm. Jeden je dno, druhý opěradlo. Z tenkého kartonu vystřihni sedák 13 × 12 cm.",
     ]
   - [
-      "Boky s patkami",
-      "Na každém boku ohni spodní 1 cm ven. Patky přilep shora ke dnu. Mezi boky nech 10 cm vpředu i vzadu. Pokud se boky sbíhají, posuň jednu patku.",
+      "Vystřihni boky a podpěry",
+      "Z pevného kartonu vystřihni dva boky 12 × 6 cm a dvě podpěry 12 × 7 cm. Podpěry můžeš obkreslit ze šablony. Čárkovaně narýsuj ohyby. Přejeď je podle pravítka tupým koncem tužky.",
     ]
   - [
-      "Lišty ve stejné výšce",
-      "Zezadu přilep opěradlo. Přehni lišty podélně napůl do L. Přilep je k vnitřním stěnám. Obě poličky míří dovnitř. Jejich horní hrany jsou 3 cm nad dnem.",
+      "Přilep boky",
+      "Na každém boku ohni 1 cm ven. To je patka. Přilep patky shora ke krajům dna. Mezi boky zbude 12 cm. Změř to vpředu i vzadu.",
     ]
   - [
-      "Volné čelo",
-      "Uprostřed přední hrany sedáku udělej rysku. Přilep sedák shora jen k bokům. Nad poličkami nech po celé délce 2 cm pro mřížku. Zepředu musí být vidět obě poličky.",
+      "Ohni podpěry",
+      "Ohni každou podpěru podle obou čar dolů. Vznikne dlouhá lavička. Je vysoká 3 cm a široká 1 cm. Stojí rovně na obou nohách?",
     ]
   - [
-      "Zářezy proti sobě",
-      "🧑 Z pevného kartonu vystřihni dvě příčky 9,8 × 2 cm a žebro 9,5 × 2 cm. Do příček udělej zářez shora uprostřed. Do žebra udělej zářezy zespodu 2,75 a 6,75 cm od stejného konce. Všechny jsou hluboké 1 cm a široké jako tloušťka kartonu.",
+      "Přilep podpěry k bokům",
+      "Postav jednu podpěru na dno a přisuň ji až k levému boku. Přilep ji k němu páskou. Druhou podpěru přilep stejně k pravému boku.",
+    ]
+  - [
+      "Přilep opěradlo",
+      "Nejdřív si utrhni dva kousky pásky. Postav opěradlo na dno těsně za boky. Jednou rukou ho drž. Druhou ho přilep k oběma bokům. Můžeš na něj nakreslit vzor.",
+    ]
+  - [
+      "Přilep sedák",
+      "Uprostřed předního kraje sedáku udělej rysku. Polož sedák na boky, rysku dopředu. Vpředu je delší kraj. Přelep ho na každém boku dvěma kousky pásky. Předek nech volný. Od podpěr k sedáku naměříš 2 cm.",
+    ]
+  - [
+      "Připrav mřížku",
+      "Z pevného kartonu vystřihni dvě příčky 116 × 20 mm (tady modré) a žebro 110 × 20 mm (červené). 🧑 Dospělý nastřihne zářezy hluboké 1 cm a široké jako hrana kartonu. Příčka má zářez přesně uprostřed, žebro 3 a 8 cm od kraje. Jazýček ohni a odstřihni.",
     ]
   - [
       "Spoj mřížku",
-      "Postav příčky zářezy nahoru. Spusť do nich žebro zářezy dolů. Vyčnívá žebro nad příčky? Zkontroluj hloubku zářezů. Když se karton mačká, 🧑 s dospělým zářez trochu rozšiř.",
+      "Postav obě příčky zářezem nahoru. Žebro drž zářezy dolů. Zatlač ho do obou příček až dolů. Horní hrany jsou teď stejně vysoko.",
     ]
   - [
-      "Zasuň po lištách",
-      "Od rysky zasuň konce příček na obě lišty směrem k opěradlu. Mřížka se má dotýkat sedáku. Pokud padá na dno, zkontroluj, že na lištách leží delší příčky. Pod nimi zůstane mezera.",
+      "Zasuň mřížku",
+      "Drž mřížku za přední konec žebra. Polož konce příček na obě podpěry a zasuň ji až k opěradlu. Mřížka leží na podpěrách a dotýká se sedáku.",
     ]
   - [
-      "Stejný divák",
-      "Obkresli sed plyšáka uprostřed sedáku. Změř u rysky výšku prázdného sedáku a pak s plyšákem. Sundej plyšáka. Vysuň mřížku k sobě. Pro druhé měření použij stejnou rysku i obrys.",
+      "Obkresli plyšáka",
+      "Posaď plyšáka doprostřed sedáku a obkresli ho tužkou. Sundej ho. Pokaždé ho posaď přesně na tento obrys. 💡 Pohne se ryska méně než o 2 mm i bez mřížky? Změř to znovu s těžším plyšákem.",
     ]
-craft_title: Sedák, lišty a žebra
+checks:
+  - ["Mřížka zvedá sedák", "Vytáhni ji. Zatlač žebro níž. Když to nejde, 🧑 dospělý prohloubí zářezy na 1 cm."]
+  - ["Mřížka se nedotýká sedáku", "Vytáhni ji. Na obě podpěry přilep stejný proužek kartonu a zkus ji znovu zasunout."]
+craft_title: Podpěry a mřížka
 craft_link: Šablona
-craft_hint: Sedák přenes na tenký karton i s ryskou. Lišty a žebra přenes na pevný karton. Zářezy mají šířku 2,5 mm. Uprav ji podle hrany svého kartonu.
+craft_hint: Vystřihni díly z papíru a obkresli je na pevný karton. Přerušované čáry jsou ohyby. Zářez udělej tak široký, jako je hrana tvého kartonu.

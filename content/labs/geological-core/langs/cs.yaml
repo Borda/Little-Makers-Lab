@@ -1,27 +1,30 @@
 title: Geologický vrt
 question: 🔮 Odhadni – Kde se pod modrým povrchem skrývá zelená?
 materials:
-  - item: 🟤 Měkká plastelína ve 4 barvách
-  - item: 🥤 3 čirá brčka
-    detail: 5 cm, průměr 10 mm
+  - item: 🟤 Měkká plastelína
+    detail: 4 barvy, kuličky 35 mm
+  - item: 🥤 4 kusy čirého brčka
+    detail: 5 cm, průměr 10 mm
   - item: 📄 1 list papíru
+    detail: A4
 tools:
   - item: 📏 Pravítko
-  - item: ✂️ Nůžky pro dospělého
-  - item: 🖍️ Pastelky
+  - item: ✂️ Nůžky
+  - item: 🌈 Pastelky
 steps:
-  - Vytvaruj modrý a hnědý plát podle obrázku, 2 žluté a 1 zelený čtverec 3 × 3 cm. Vše asi 7 mm silné.
-  - 🧑 Dospělý na papíře skryje čtverce v řadě mezi pláty. Modrý nahoru. Tipni A, B či C.
-  - 🧑 V A vtlač brčko kolmo až k papíru. Pootoč a vytáhni. Pro B a C vezmi nové kusy.
-  - ✅ Nakresli barvy jader v brčkách od modré vrstvy dolů. Vyšel ti tip? Vyber jádro do výstavy.
+  - Vymodeluj modrý a hnědý plát. Přidej 2 žluté čtverce a 1 zelený.
+  - Otoč se zády. 🧑 Dospělý schová čtverce mezi pláty a boky ovine papírem. Otoč se zpět a označ A, B, C. Tip označ křížkem v tabulce.
+  - Začni u křížku a drž model. Zatlač brčko kolmo až k papíru. Otoč jím a vytáhni. Ohne-li se, přestaň. Pokaždé vezmi nové.
+  - ✅ Nakresli barvy v brčkách od modré dolů. Sundej papír z boků. Kde ležela zelená?
 rows: [Vrt, Tip na zelenou, Barvy jádra]
-variants: [A · vlevo, B · uprostřed, C · vpravo]
-reason: Brčko vytáhne vrstvy v pořadí, v jakém leží. Jádro ukáže jen místo pod sebou, proto se před stavbou tunelu vrtá vícekrát.
-help: Použijte plastelínu dle věku. Hladce zkraťte brčko. Brčko do úst nepatří. Při ohnutí zastavte. Umyjte si ruce.
+variants: [A, B, C]
+reason: Brčko vyřízne váleček z vrstev přímo pod sebou, proto v něm leží ve stejném pořadí. Zelenou vytáhne jen vrt nad ní. Vyšel ti tip? Tak vyřízne vykrajovač i střed jablka.
+help: Předem nastříhejte brčko na 4 kusy a uhlaďte konce. Plastelínu vyberte podle věku. Po práci si umyjte ruce.
 challenges:
-  - Ukaž jádro se zelenou.
-  - Kde byla prostřední vrstva stejná?
-  - Tipni dvě shodná jádra. Spočítej stejné vrstvy ve dvojici.
+  child: Změř modrou ve všech brčkách. O kolik mm se liší?
+  teen: Vrtej čtvrtým brčkem na kraji zelené. Nejdřív nakresli svůj tip.
+easier: Mladší pomocník ukáže, kam vrtat, a hlásí barvy v brčku.
+next: Vrstvy už najdeš. Teď roztřiď zrnka podle velikosti!
 how: 🛠️ Postav model podloží
 why: 💡 Pochop, co ukazuje jádro
 test: 🧪 Vyzkoušej tři vrty
@@ -30,17 +33,16 @@ gap: Rozměry plátu
 construction:
   - [
       "Vytvaruj pět dílů",
-      "Z modré a hnědé plastelíny udělej dva pláty 9 × 3 cm. Přidej dva žluté čtverce a jeden zelený, každý 3 × 3 cm. Změř z boku, zda mají všechny díly asi 7 mm.",
+      "Rozehřej kuličky v dlaních a zploštni je. Udělej modrý a hnědý plát 9 × 3 cm, dva žluté čtverce a jeden zelený, 3 × 3 cm. Kraje zarovnej pravítkem. Změř z boku 7 mm. Trochu plastelíny ti zbude.",
     ]
   - [
-      "Připrav brčka a papír",
-      "🧑 Dospělý zkrátí tři brčka o průměru 10 mm na délku 5 cm a zkontroluje hladké konce. Polož na stůl papír. Brčka nech vedle něj. Nedávej je do úst.",
+      "Ustřihni proužek a otoč se",
+      "Podél delší strany papíru odstřihni proužek široký 2 cm. Zbytek přelož napůl a polož na stůl. Otoč se zády. 🧑 Dospělý na papír položí hnědý plát, čtverce v tajném pořadí a modrý plát. Boky ovine proužkem.",
     ]
   - [
-      "Nech schovat zelenou",
-      "🧑 Otoč se zády. Dospělý položí na papír hnědý plát. Na něj srovná čtverce bez mezer v tajném pořadí a zakryje je modrým plátem. Obrázek ukazuje jednu možnost.",
+      "Označ tři místa",
+      "Otoč se zpět a dívej se shora. Pastelkou rozděl modrý plát na tři díly po 3 cm. Doprostřed každého vtlač tečku a připiš A, B, C. Tady budeš vrtat. Brčko nepatří do úst.",
     ]
-  - [
-      "Najdi místa pro vrty",
-      "Dívej se shora. Tužkou rozděl modrý plát na tři díly po 3 cm. Doprostřed každého dej tečku A, B, C. Tipni, kde je zelená. 🧑 Vrtej s dospělým. Ohne-li se brčko, zastav.",
-    ]
+checks:
+  - ["Brčko se ohnulo", "Přestaň tlačit a vezmi čtvrté brčko. Drž ho níž, blíž k modrému plátu, a tlač rovně dolů."]
+  - ["V brčku chybí hnědá", "Brčko nedošlo až k papíru. Vrať ho do stejné díry, zatlač až k papíru a znovu jím otoč."]

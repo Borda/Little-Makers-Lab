@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 412" role="img" aria-labelledby="title">
-  <title id="title">Three toys at the ends of a branching question map</title>
-  <rect data-map="hide" width="760" height="412" rx="22" fill="#afc7c3"/>
-  <path d="M96 45 687 45 721 365 47 365Z" fill="#759b96"/>
-  <path d="M90 35H678L712 349H39Z" fill="#fff5d5" stroke="#365759" stroke-width="3"/>
-  <path d="M270 96 178 151V225m92-129 202 54m0 9-93 55v20m93-75 103 55v19" fill="none" stroke="#255267" stroke-width="5" stroke-linecap="round"/>
-  <path d="m166 213 12 16 12-16m177 9 12 16 12-16m172 0 12 16 12-16" fill="none" stroke="#255267" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M252 63q0-15 17-15 19 0 19 13 0 10-13 15-6 3-6 8m0 9v1m185 21q0-15 17-15 19 0 19 13 0 10-13 15-6 3-6 8m0 9v1" fill="none" stroke="#255267" stroke-width="5" stroke-linecap="round"/>
-  <ellipse cx="187" cy="320" rx="51" ry="12" fill="#e1c89d"/>
-  <circle cx="177" cy="282" r="44" fill="#d65828" stroke="#893517" stroke-width="3"/>
-  <path d="M145 286c0-25 16-39 34-39 7 0 15 3 19 8-29-2-42 14-53 31Z" fill="#fa9a58"/>
-  <path d="M338 265 360 245H418V307L396 325H338Z" fill="#41906c" stroke="#21543f" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m338 265 22-20h58l-22 20Z" fill="#84c395" stroke="#21543f" stroke-width="3"/>
-  <path d="M396 265 418 245V307L396 325Z" fill="#2b6e52" stroke="#21543f" stroke-width="3"/>
-  <path d="M511 276 534 253H635V299L612 322H511Z" fill="#387aab" stroke="#21486c" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m511 276 23-23h101l-23 23Z" fill="#84b7d7" stroke="#21486c" stroke-width="3"/>
-  <path d="M612 276 635 253V299L612 322Z" fill="#2e5e8a" stroke="#21486c" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 342" stroke-linecap="round" stroke-linejoin="round">
+  <title>A ball, a cube and a long block on a sheet with one question mark and two short arrows</title>
+  <rect data-map="hide" width="760" height="342" rx="22" fill="#afc7c3"/>
+  <path d="M96 32H687L721 322H47Z" fill="#759B96" stroke="none" stroke-width="0"/>
+  <path d="M90 22H678L712 306H39Z" fill="#FFF5D5" stroke="#4A6273" stroke-width="3"/>
+  <path d="M365 58C365 37 398 37 398 58C398 70 380 70 380 85M380 100v0.1" fill="none" stroke="#153449" stroke-width="7"/>
+  <path d="M345 106L290 142M290 142L296.2 127.3M290 142L306.0 142.2" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M415 106L470 142M470 142L454.0 142.2M470 142L463.8 127.3" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M100 276C120 262 210 262 232 272C240 284 120 288 100 276Z" fill="#E1C89D" stroke="none" stroke-width="0"/>
+  <circle cx="160" cy="226" r="54" fill="#D65A2D" stroke="#9C2F22" stroke-width="2.45455"/>
+  <path d="M154.6 270.3A45.9 45.9 0 0 0 204.3 220.6A59.4 59.4 0 0 1 154.6 270.3Z" fill="#B8431F" stroke="none" stroke-width="0"/>
+  <path d="M319.875 195.75l30.75 -30.75h92.25l-30.75 30.75Z" fill="#84C395" stroke="#1F6B45" stroke-width="3.075"/>
+  <path d="M412.125 195.75l30.75 -30.75v92.25l-30.75 30.75Z" fill="#2B6E52" stroke="#1F6B45" stroke-width="3.075"/>
+  <path d="M319.875 195.75h92.25v92.25h-92.25Z" fill="#41906C" stroke="#1F6B45" stroke-width="3.075"/>
+  <path d="M503.25 230.6l22.55 -22.55h143.5l-22.55 22.55Z" fill="#84B7D7" stroke="#1F4E86" stroke-width="1.91333"/>
+  <path d="M646.75 230.6l22.55 -22.55v57.4l-22.55 22.55Z" fill="#2E5E8A" stroke="#1F4E86" stroke-width="1.91333"/>
+  <path d="M503.25 230.6h143.5v57.4h-143.5Z" fill="#387AAB" stroke="#1F4E86" stroke-width="1.91333"/>
 </svg>

@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: pebble-rounding
 views:
-  preview: { position: [12, -30, 32], target: [0, 0, 1.8], scale: 27, size: [1440, 880] }
+  preview: { position: [12, -30, 32], target: [0, 0, 1.8], scale: 31, size: [1440, 880] }
   lab: { position: [8, -24, 29], target: [0, 0.6, 2.0], scale: 34, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: river-model
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 comparison: drawings/corner.svg
-caption: 0× · 30× · 60×
+caption: 0× · 50× · 100×

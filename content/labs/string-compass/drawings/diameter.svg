@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="350" height="104" viewBox="-55 0 350 104">
-  <title>Measure between the two crossings along a line through the centre</title>
-  <rect x="-45" y="4" width="330" height="96" rx="11" fill="#f3f6fa"/>
-  <circle cx="120" cy="52" r="42" fill="#ffffff" stroke="#55545a" stroke-width="2.2"/>
-  <path d="M79 52H161" stroke="#187a80" stroke-width="3.2"/>
-  <path d="m79 52 11-5v10zM161 52l-11-5v10z" fill="#187a80"/>
-  <path d="M78 44v16m84-16v16" stroke="#55545a" stroke-width="2"/>
-  <circle cx="120" cy="52" r="3.8" fill="#343640" stroke="#ffffff" stroke-width="1.3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 74" stroke-linecap="round" stroke-linejoin="round">
+  <title>One string length fits twice across each circle through its centre</title>
+  <rect x="0" y="0" width="330" height="74" rx="10" fill="#EFF6F9"/>
+  <circle cx="105" cy="37" r="17" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M88 37H105" fill="none" stroke="#8F4A26" stroke-width="4.5"/>
+  <path d="M105 37H122" fill="none" stroke="#E0952F" stroke-width="4.5"/>
+  <circle cx="105" cy="37" r="4" fill="#153449"/>
+  <circle cx="205" cy="37" r="34" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M171 37H205" fill="none" stroke="#8F4A26" stroke-width="4.5"/>
+  <path d="M205 37H239" fill="none" stroke="#E0952F" stroke-width="4.5"/>
+  <circle cx="205" cy="37" r="4" fill="#153449"/>
 </svg>

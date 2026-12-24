@@ -1,44 +1,47 @@
 title: Kresba potlesku
-question: 🔮 Odhadni – Který výkyv je největší?
+question: 🔮 Odhadni – Které ze tří tlesknutí bylo nejsilnější?
 materials:
-  - item: 📄 Graf na této stránce
+  - item: 📄 Tento list s grafem
+  - item: 📄 1 čistý papír
+    detail: na vlastní kresbu
 tools:
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
-  - item: 🧰 Telefon s nahráváním zvuku
-    detail: volitelně, půjčený
+  - item: 📏 1 pravítko
+    detail: s milimetry
+  - item: ✏️ 1 tužka
+  - item: 📱 1 telefon s nahráváním zvuku
+    detail: volitelně
 steps:
-  - Přiřaď jedno tlesknutí ke zvednutí opony. U stolu si prohlédni A, B a C. Tipni si, které tlesknutí bylo nejsilnější.
-  - 📏 Změř u každého největší výkyv od středové čáry nahoru nebo dolů.
-  - ✅ Zapiš pořadí od nejmenšího výkyvu (1) po největší (3). Sedí s tipem?
-  - 🧑 Vlastní graf? Tleskni 3× různě silně s pauzami z jednoho místa. Telefon nech ležet.
-rows: [Tlesknutí, Můj tip, Pořadí]
+  - "Tleskni jemně a pak silněji, dál od uší. Prohlédni si graf dole. Zapiš tip: 1 nejslabší, 3 nejsilnější."
+  - 📏 Přilož nulu na středovou čáru. Změř A k horní špičce a pak k dolní. Delší z délek je výkyv.
+  - ✅ Zapiš výkyv A. Stejně změř B a C. Které tlesknutí má největší výkyv?
+  - Volitelně 🧑 dospělý zapne v telefonu záznam s grafem. Polož ho. Tleskni 3× různě silně, s pauzami. Který výkyv je největší?
+rows: [Tlesknutí, Můj tip, Výkyv (mm)]
 variants: [A, B, C]
-reason: Silnější tlesknutí rozkmitá vzduch víc a mikrofon zachytí větší výkyv. U podobných tlesknutí proto silnější poznáš podle většího výkyvu.
-help: V tichu spusťte volitelný záznam s grafem. Tleskejte jemně a dál od uší. Pokud zvuk ruší, přestaňte.
+reason: Silnější tlesknutí rozkmitá vzduch víc, a proto mikrofon zapíše větší výkyv. Počítá se i dolů. Vyšel ti tip? Zašeptej do hlasové zprávy a pak promluv. Jak se vlna změní?
+help: Graf je kreslený příklad. Záznam pořiďte v tichu. Tleskejte jemně, dál od uší. Když zvuk ruší, přestaňte.
 challenges:
-  - Přejeď prstem od tlesku do ticha.
-  - O kolik mm se liší výkyvy A a C?
-  - Tipni, zda výkyv B leží mezi A a C. Změř ho v mm.
-how: 🛠️ Připrav si graf
+  child: O kolik mm je největší výkyv delší než nejmenší?
+  teen: Nakresli D se stejným výkyvem jako C, ale nahoru. Tipni, zda kamarád pozná, že jsou stejně silná.
+easier: Mladší pomocník jede prstem po grafu a u každé skupiny špiček tleskne.
+next: Zahraje pravítko silněji, když mu pomůže krabička?
+how: 🛠️ Změř tři tlesknutí
 why: 💡 Pochop zvukovou vlnu
-test: 🧪 Seřaď tlesknutí
+test: 🧪 Porovnej výkyvy
 improve: 🚀 Zkoumej graf dál
 gap: Tři tlesknutí
 construction:
   - [
-      "Najdi tři tlesknutí",
-      "Otevři stránku s tabulkou pro zápis. Polož ji rovně na stůl. Najdi nad písmeny A, B a C tři skupiny špiček. Připrav si tužku a pravítko.",
-    ]
-  - [
       "Najdi středovou čáru",
-      "Podívej se do mezer mezi tlesknutími. Tam vede záznam rovně. Sleduj tuhle čáru očima i přes špičky. Odtud budeš měřit každý výkyv.",
+      "Polož list s grafem rovně na stůl. V mezerách mezi tlesknutími vede záznam rovně. To je středová čára. Přejeď ji prstem od A až za C. Každé měření začíná na ní.",
     ]
   - [
-      "Přilož nulu",
-      "U A otoč pravítko kolmo ke středové čáře. Rysku 0 polož přesně na čáru. Stupnice míří nahoru. Posuň pravítko k horní špičce tak, aby zůstala vidět.",
+      "Změř nahoru",
+      "U A otoč pravítko tak, aby čísla rostla nahoru. Rysku 0 polož přesně na středovou čáru. Hranu posuň těsně k nejvyšší špičce. Čti mm u jejího vrcholu. Vychází ti asi 9 mm?",
     ]
   - [
-      "Otoč pravítko",
-      "Teď otoč pravítko stupnicí dolů. Vrať nulu na stejnou čáru a hranu posuň k dolní špičce. U každého písmene hledej delší z obou vzdáleností.",
+      "Změř dolů",
+      "Otoč pravítko, aby čísla rostla dolů. Rysku 0 vrať na středovou čáru. Hranu posuň k nejnižší špičce. Vychází ti asi 6 mm? Zapiš delší z obou délek, tedy 9 mm. Stejně změř B a C.",
     ]
+checks:
+  - ["Na čáře leží okraj pravítka", "Posuň pravítko, až na středové čáře leží ryska 0."]
+  - ["Měříš od špičky ke špičce", "Začni na středové čáře. Nahoru a dolů měř zvlášť."]

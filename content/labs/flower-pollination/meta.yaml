@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: flower-pollination
 views:
-  preview: { position: [8, -20, 42], target: [0, 0, 0], scale: 30, size: [1440, 880] }
-  lab: { position: [0, -9, 45], target: [0, 0, 0], scale: 29, size: [1440, 760] }
-minutes: 20
-age: 6–12
+  preview: { position: [0, -20, 42], target: [0, 0, 0], scale: 44, size: [1440, 880] }
+  lab: { position: [0, -9, 45], target: [0, 0, 0], scale: 45, size: [1440, 760] }
+minutes: 30
+age: 7–12
+next: pea-pod
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1×
 comparison: drawings/transfer.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
 craft: drawings/craft.svg

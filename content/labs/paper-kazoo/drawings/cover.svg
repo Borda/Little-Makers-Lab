@@ -1,27 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="355" viewBox="0 0 800 355">
-  <!-- Side elevation with a shallow view of the paper end. The vent centre is halfway along the tube. -->
-  <ellipse cx="432" cy="325" rx="317" ry="17" fill="#CBDDE6"/>
-  <g stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M118 83H718V323H118C80 323 80 83 118 83Z" fill="#E4A864"/>
-    <path d="M111 103H627V140H96Q101 114 111 103Z" stroke="none" fill="#F6C588"/>
-    <path d="M95 278H658V320H118Q102 310 95 278Z" stroke="none" fill="#C28548"/>
-    <path d="M279 84Q186 170 142 322M540 84Q446 170 402 322" fill="none" stroke="#996637" stroke-width="3"/>
-    <circle cx="418" cy="203" r="21" fill="#153449"/>
-    <path d="M402 215Q419 229 435 213" fill="none" stroke="#AA7138" stroke-width="5"/>
-    <!-- Gathered paper held against the tube at the narrow orange band. -->
-    <path d="M718 83L584 74L566 95L486 119L507 145L550 152L562 178L553 214L566 237L527 255L479 278L509 299L570 308L597 326L718 323Z" fill="#FFF6E0"/>
-    <path d="M564 95L677 113L486 119ZM550 152L657 145L562 178ZM566 237L659 225L527 255ZM479 278L656 270L509 299ZM570 308L680 298L597 326Z" fill="#CFBFAA" stroke="none"/>
-    <path d="M488 120L676 111M550 152L626 146M565 192L647 185M566 237L651 224M480 278L650 269M570 308L659 302" stroke="#806F61" stroke-width="3" fill="none"/>
-    <path d="M660 80C622 86 622 321 660 326L681 325C644 321 644 85 681 81Z" fill="#EA5429"/>
-    <path d="M662 91Q644 116 644 190" fill="none" stroke="#FFB577"/>
-    <ellipse cx="718" cy="203" rx="37" ry="120" fill="#FFFDF2"/>
-    <path d="M716 101Q674 204 717 305" stroke="#ECDDC0" stroke-width="6" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" stroke-linecap="round" stroke-linejoin="round">
+  <title>A cardboard tube with a hole halfway along its side and baking paper held over one end by a rubber band</title>
+  <ellipse cx="400.0" cy="317.0" rx="300.0" ry="12.0" fill="#D5E2E9"/>
+  <g transform="translate(178 212)">
+    <path d="M470.0 -94.0H0A28.2 94.0 0 0 0 0 94.0H470.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="3.6"/>
+    <path d="M-21.0 62.9L-19.8 67.0L-18.6 70.8L-17.3 74.4L-15.9 77.7L-14.5 80.7L-13.0 83.4L-11.5 85.9L-9.9 88.0L-8.3 89.8L-6.7 91.3L-5.0 92.5L-3.4 93.3L-1.7 93.8L-0.0 94.0L470.0 94.0L470.0 94.0L468.3 93.8L466.6 93.3L465.0 92.5L463.3 91.3L461.7 89.8L460.1 88.0L458.5 85.9L457.0 83.4L455.5 80.7L454.1 77.7L452.7 74.4L451.4 70.8L450.2 67.0L449.0 62.9Z" fill="#D3A066"/>
+    <path d="M56.4 94.0L58.2 91.6L60.3 84.7L63.0 73.5L66.6 58.6L71.3 40.8L77.2 20.9L84.6 -0.0L93.4 -20.9L103.5 -40.8L114.9 -58.6L127.4 -73.5L140.9 -84.7L154.9 -91.6L169.2 -94.0" fill="none" stroke="#8F4A26" stroke-width="1.98"/>
+    <path d="M277.3 94.0L279.1 91.6L281.2 84.7L283.9 73.5L287.5 58.6L292.2 40.8L298.1 20.9L305.5 -0.0L314.3 -20.9L324.4 -40.8L335.8 -58.6L348.3 -73.5L361.8 -84.7L375.8 -91.6L390.1 -94.0" fill="none" stroke="#8F4A26" stroke-width="1.98"/>
+    <path d="M470.0 -94.0H0A28.2 94.0 0 0 0 0 94.0H470.0" fill="none" stroke="#8F4A26" stroke-width="3.6"/>
+    <ellipse cx="210.1" cy="-44.1" rx="16.4" ry="14.5" fill="#5E2E18" stroke="#8F4A26" stroke-width="2.16"/>
+    <path d="M363.9 -102.9L367.2 -96.8L368.1 -95.2L366.9 -92.5L363.7 -88.9L358.5 -84.3L351.3 -78.7L341.7 -72.3L329.4 -65.1L313.6 -57.2L293.3 -48.6L276.0 -39.6L297.7 -30.1L313.8 -20.2L325.8 -10.2L334.7 -0.0L341.2 10.2L345.6 20.2L348.1 30.1L348.9 39.6L347.8 48.6L344.8 57.2L339.5 65.1L331.5 72.3L320.1 78.7L304.0 84.3L290.8 88.9L316.4 92.5L336.2 95.2L351.8 96.8L363.9 102.9L470.0 97.3V-97.3Z" fill="#FFFBEF" stroke="#4A6273" stroke-width="3.6"/>
+    <path d="M358.6 -80.7L355.0 -71.2L436.4 -78.7Z" fill="#E2DCC9"/>
+    <path d="M358.6 -80.7L436.4 -78.7" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M290.0 -45.7L288.1 -31.7L427.3 -42.6Z" fill="#E2DCC9"/>
+    <path d="M290.0 -45.7L427.3 -42.6" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M345.9 10.2L346.8 25.2L424.6 13.5Z" fill="#E2DCC9"/>
+    <path d="M345.9 10.2L424.6 13.5" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M348.0 59.9L351.1 71.2L431.2 62.5Z" fill="#E2DCC9"/>
+    <path d="M348.0 59.9L431.2 62.5" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M295.5 88.9L299.8 94.0L442.6 90.2Z" fill="#E2DCC9"/>
+    <path d="M295.5 88.9L442.6 90.2" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M423.0 -102.0L416.2 -99.4L409.7 -91.9L403.9 -79.7L399.1 -63.6L395.4 -44.3L393.2 -22.7L392.4 -0.0L393.2 22.7L395.4 44.3L399.1 63.6L403.9 79.7L409.7 91.9L416.2 99.4L423.0 102.0" fill="none" stroke="#9C2F22" stroke-width="21.54" stroke-linecap="butt"/>
+    <path d="M423.0 -102.0L416.2 -99.4L409.7 -91.9L403.9 -79.7L399.1 -63.6L395.4 -44.3L393.2 -22.7L392.4 -0.0L393.2 22.7L395.4 44.3L399.1 63.6L403.9 79.7L409.7 91.9L416.2 99.4L423.0 102.0" fill="none" stroke="#D95B46" stroke-width="17.58" stroke-linecap="butt"/>
+    <ellipse cx="470.0" cy="0.0" rx="29.2" ry="97.3" fill="#FFFBEF" stroke="#4A6273" stroke-width="3.6"/>
+    <path d="M456.8 -56.4Q446.5 0 456.8 56.4" fill="none" stroke="#E2DCC9" stroke-width="4.68"/>
   </g>
-  <g stroke="#066E69" stroke-linecap="round" stroke-width="8" fill="none">
-    <path d="M20 183Q34 203 20 223M38 169Q62 203 38 237M56 155Q89 203 56 251"/>
+  <path d="M153.1 160V80M388.1 152V80" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M153.1 72L388.1 72M153.1 62L153.1 82M388.1 62L388.1 82" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="270.601" y="52" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44">5 cm</text>
   </g>
-  <g stroke="#1C62A4" stroke-width="4" fill="none">
-    <path d="M118 72V19M418 173V19M118 45H202M334 45H418M135 35L118 45L135 55M401 35L418 45L401 55"/>
-  </g>
-  <text x="268" y="58" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="41">5 cm</text>
 </svg>

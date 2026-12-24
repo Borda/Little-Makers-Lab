@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="70" viewBox="0 0 240 70">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" stroke-linecap="round" stroke-linejoin="round">
   <title>Five sorted paper slips</title>
-  <rect data-map="hide" x="1" y="1" width="238" height="68" rx="8" fill="#284D62"/>
-  <path d="M22 18 L58 18 L55 59 L18 59 Z M62 18 L98 18 L96 59 L59 59 Z M102 18 L138 18 L137 59 L100 59 Z M142 18 L178 18 L178 59 L141 59 Z M182 18 L218 18 L219 59 L182 59 Z" fill="#153449"/>
-  <g stroke="#FFFFFF" stroke-width="1">
-    <path d="M22 14 L58 14 L55 55 L18 55 Z" fill="#FFFAEF"/>
-    <path d="M62 14 L98 14 L96 55 L59 55 Z" fill="#FFFAEF"/>
-    <path d="M102 14 L138 14 L137 55 L100 55 Z" fill="#FAC151"/>
-    <path d="M142 14 L178 14 L178 55 L141 55 Z" fill="#FFFAEF"/>
-    <path d="M182 14 L218 14 L219 55 L182 55 Z" fill="#FFFAEF"/>
-  </g>
-  <text x="38" y="41" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" text-anchor="middle" fill="#153449">45</text>
-  <text x="79" y="41" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" text-anchor="middle" fill="#153449">50</text>
-  <text x="119" y="41" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" text-anchor="middle" fill="#153449">55</text>
-  <text x="160" y="41" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" text-anchor="middle" fill="#153449">60</text>
-  <text x="200" y="41" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" text-anchor="middle" fill="#153449">65</text>
+  <rect data-map="hide" x="4" y="4" width="712" height="222" rx="20" fill="#3F6F86"/>
+  <rect x="38" y="40" width="116" height="150" rx="2" fill="#FFFAEF" stroke="#8F4A26" stroke-width="1.7"/>
+  <rect x="39.5" y="184" width="113" height="4.5" rx="0" fill="#EBDDBF"/>
+  <text data-role="reading" x="96" y="133" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="60">45</text>
+  <rect x="170" y="40" width="116" height="150" rx="2" fill="#FFFAEF" stroke="#8F4A26" stroke-width="1.7"/>
+  <rect x="171.5" y="184" width="113" height="4.5" rx="0" fill="#EBDDBF"/>
+  <text data-role="reading" x="228" y="133" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="60">50</text>
+  <rect x="302" y="40" width="116" height="150" rx="2" fill="#FFFAEF" stroke="#8F4A26" stroke-width="1.7"/>
+  <rect x="303.5" y="184" width="113" height="4.5" rx="0" fill="#EBDDBF"/>
+  <text data-role="reading" x="360" y="133" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="60">55</text>
+  <rect x="434" y="40" width="116" height="150" rx="2" fill="#FFFAEF" stroke="#8F4A26" stroke-width="1.7"/>
+  <rect x="435.5" y="184" width="113" height="4.5" rx="0" fill="#EBDDBF"/>
+  <text data-role="reading" x="492" y="133" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="60">60</text>
+  <rect x="566" y="40" width="116" height="150" rx="2" fill="#FFFAEF" stroke="#8F4A26" stroke-width="1.7"/>
+  <rect x="567.5" y="184" width="113" height="4.5" rx="0" fill="#EBDDBF"/>
+  <text data-role="reading" x="624" y="133" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="60">65</text>
 </svg>

@@ -1,25 +1,52 @@
 title: Map by landmarks
-question: 🔮 Predict – How many of 3 tries will hit the target before you turn the plan, and how many after?
+question: 🔮 Predict – How closely will your plan point to the target when you line up just two other points?
 materials:
   - item: 📄 1 sheet of paper
+    detail: A4
 tools:
-  - item: ✏️ Pencil
-    alternative: coloured pencil
+  - item: ✏️ Pencil, 📏 ruler
+    detail: at least 15 cm
+  - item: 🪑 Table
+    alternative: smooth floor
 steps:
-  - 🧑 The adult approves a spot indoors or at the campsite. Pick two fixed landmarks in different directions and a third as a destination.
-  - Draw them from above. Hold the plan flat at the station. 🧑 An adult turns it for you.
-  - Point to the target using the plan. 🔄 Align both landmarks, then point again.
-  - ✅ Does your hand point at the target? 🧑 An adult judges. Write + or – before and after turning. Use 3 different starting positions.
-rows: [Trial, Before, After]
-variants: ["1", "2", "3"]
-reason: An aligned plan lies the same way as the land, so every direction on paper also points to the real place. One landmark turns the plan; the second shows whether it fits.
+  - 🧑 An adult approves the place. Lay the 📄 paper on the table. Pick 2 fixed landmarks and a target in different directions, at least 2 m away.
+  - Make a ✏️ dot mid-paper. Keep the paper still. Rule lines from the dot to both landmarks and the target.
+  - "In every table row guess if the third line will hit the target (+) or miss (–). 🔄 Turn the plan a quarter turn."
+  - ✅ Turn the plan until two lines point at their landmarks again. Does the third point at the target? Write + or –. Do the other rows.
+rows: [Turn, My guess, Result]
+variants: [Quarter turn, Half turn, Eyes closed]
+reason: The lines on the paper all turn together. When two point at their landmarks again, the plan lies like the real place, so the third points to the target. Was your guess right? Try a zoo map.
 help: Check local rules and weather. Choose a site away from traffic and water. Move inside if the weather worsens.
 challenges:
-  - Draw your symbol for the target.
-  - How many pluses before and after the turn?
-  - Guess if a small turn helps. Try a small and big one from the same spot. Score + or –.
+  child: Turn the plan a little. How many fists at arm’s length lie between the third line and the target? And once lined up?
+  teen: Take the plan 4 steps sideways. Hold it flat, line up the first line. Where do the other two point? Guess and check.
+easier: Rule a line to just one landmark and the target. Then turn the plan and line it up.
+next: Your plan lies the right way. Now send a figure across.
 how: 🛠️ Draw the plan
 why: 💡 Understand direction
-test: 🧪 Compare hits
+test: 🧪 Find the way to the target
 improve: 🚀 Improve the plan
-gap: Landmark count
+gap: Landmarks and target at least
+construction:
+  - [
+      "Aim the ruler",
+      "Fixed landmarks do not move. Outdoors they can be a bench and a signpost, at home a door and a window. The target can be a tent or a chair. Lay the 📏 ruler with its edge across the dot. Bend down to the dot and look along the edge. Turn the ruler until the edge points at the first landmark.",
+    ]
+  - [
+      "Rule the line",
+      "Press down the ruler and the paper with one hand. With the other, run the ✏️ pencil along the edge from the dot outwards. Draw a sign for the landmark at the end of the line. Rule a line to the second landmark and to the target in the same way. Do three lines with signs lead from the dot?",
+    ]
+  - [
+      "Turn the plan",
+      "The dot stays in the middle of the table. Move the edge of the paper nearest you round. After a quarter turn it is at the side of the table, after a half turn it is opposite you. For the last row close your eyes and turn slowly while you count to five. Then look along the third line. What does it point at now?",
+    ]
+  - [
+      "Line up the plan",
+      "Turn the paper about the dot until the first line points at the first landmark. Do not look at the target. Does the second line point at the second landmark? Then let go of the paper. Lay the ruler on the third line and look along it from the dot outwards. What does it point at?",
+    ]
+checks:
+  - [
+      One line fits and the other points past,
+      "Put the dot back in the middle of the table. No help? Rule the lines again on the other side.",
+    ]
+  - [The lines do not start at the dot, "Rule them again on the other side. The ruler edge must cross the dot."]

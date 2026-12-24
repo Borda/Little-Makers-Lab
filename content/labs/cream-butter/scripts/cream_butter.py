@@ -1,9 +1,9 @@
 """Build the three matching cream tubs and check their fill and lid seating.
 
 Purpose: Give the illustrated opening a dimensioned representation of the three matching tubs
-    and show possible appearances of liquid cream, foam and butter in buttermilk.
+    with equal portions of cream before the child shakes them.
 Scope: Dimensions are in centimetres and portions in millilitres. The initial filled volume is
-    measured from the mesh. The foam and clumps provide visual references for observation only.
+    measured from the mesh. The result of the shaking stays out of the picture.
 Usage: Run make model cream-butter or make lab cream-butter from the repository root.
 Outputs: Add the tubs, lids, samples, table and lighting to the current Blender scene.
 Failure: Raise ValueError if the cream, cap sleeves or assembled tubs interfere.
@@ -14,6 +14,7 @@ from math import cos, isclose, pi, sin, tau
 
 import bmesh
 import bpy
+from liquids import clear_wall
 from studio import box, dimensions, light, material
 
 
@@ -64,23 +65,11 @@ def assemble() -> None:
         raise ValueError("The tubs need open mouths, a closed floor and fitted cap sleeves.")
 
     clear = material("Clear reusable plastic", (0.92, 0.98, 0.99), (6, 6, 6), 0.004, 0.12)
-    plastic = clear.node_tree
-    shader = plastic.nodes["Principled BSDF"]
-    shader.inputs["Transmission Weight"].default_value = 1
-    shader.inputs["IOR"].default_value = 1.45
-    # Preserve the highlights of a thin clear wall while keeping the samples readable through it.
-    see_through = plastic.nodes.new("ShaderNodeBsdfTransparent")
-    blend = plastic.nodes.new("ShaderNodeMixShader")
-    blend.inputs[0].default_value = 0.84
-    plastic.links.new(shader.outputs[0], blend.inputs[1])
-    plastic.links.new(see_through.outputs[0], blend.inputs[2])
-    plastic.links.new(blend.outputs[0], plastic.nodes["Material Output"].inputs["Surface"])
+    clear_wall(clear)
+    # The tub wall is thin, so most light passes straight through and the cream stays bright.
+    clear.node_tree.nodes["Math"].inputs[1].default_value = 0.65
     teal = material("Teal plastic", (0.052, 0.38, 0.39), (10, 10, 10), 0.01, 0.29)
-    cream = material("Cream", (0.95, 0.87, 0.65), (8, 8, 8), 0.005, 0.19)
-    foam = material("Whipped cream", (0.99, 0.91, 0.72), (19, 19, 20), 0.03, 0.6)
-    gold = material("Butter clumps", (0.95, 0.54, 0.085), (15, 15, 15), 0.04, 0.41)
-    buttermilk = material("Buttermilk", (0.59, 0.49, 0.34), (11, 11, 11), 0.005, 0.19)
-    buttermilk.node_tree.nodes["Principled BSDF"].inputs["Transmission Weight"].default_value = 0.2
+    cream = material("Cream", (1.0, 0.93, 0.76), (8, 8, 8), 0.005, 0.3)
     body_profile = [(outer - 0.10, 0), (outer, 0.16), (outer, rim), (r, rim), (r, floor)]
     cap_profile = [
         (cap_outer - 0.08, 0),
@@ -130,8 +119,6 @@ def assemble() -> None:
             sample.location.z - sample.dimensions.z / 2, floor, abs_tol=0.00001
         ):
             raise ValueError("Each cream portion must sit on its tub floor and clear the wall.")
-        if index != 0:
-            bpy.data.objects.remove(sample, do_unlink=True)
 
     gap = spacing - 2 * cap_outer - 0.10
     if min(*headrooms, *clearances, *overlaps, gap) <= 0 or any(not isclose(v, dose, abs_tol=0.04) for v in volumes):
@@ -141,38 +128,7 @@ def assemble() -> None:
         f"lid overlap {min(overlaps):.2f} cm; clearance between tubs at least {gap:.2f} cm"
     )
 
-    # The second and third tubs show possible later stages rather than measured yields.
-    _liquid("Illustrative whipped cream", 0, floor, depth * 1.35, fill_radius, foam)
-    liquid_depth = depth * 0.63
-    _liquid("Illustrative buttermilk", spacing, floor, liquid_depth, fill_radius, buttermilk)
-    for index in range(32):
-        a = index * 2.39996
-        radial = 2.0 * (index / 32) ** 0.5
-        size = 0.11 + 0.18 * (index % 7) / 6
-        bpy.ops.mesh.primitive_ico_sphere_add(
-            subdivisions=2,
-            radius=size,
-            location=(radial * cos(a), radial * sin(a), floor + depth * 1.35 - size * 0.24),
-        )
-        bpy.context.object.name = "Whipped cream bubble"
-        bpy.context.object.data.materials.append(foam)
-    for x, y, size in (
-        (-0.8, -1.02, 0.54),
-        (0.31, -1.0, 0.60),
-        (0.9, -0.5, 0.51),
-        (-0.6, 0.28, 0.67),
-        (0.56, 0.39, 0.61),
-    ):
-        bpy.ops.mesh.primitive_ico_sphere_add(
-            subdivisions=2, radius=size, location=(spacing + x, y, floor + liquid_depth + size * 0.22)
-        )
-        obj = bpy.context.object
-        obj.name = "Illustrative butter clump"
-        obj.scale = (1.3, 0.86, 0.74)
-        obj.rotation_euler.z = x
-        obj.data.materials.append(gold)
-
-    table = material("Slate blue worktop", (0.26, 0.36, 0.47), (8, 8, 10), 0.009)
+    table = material("Slate blue worktop", (0.36, 0.47, 0.58), (8, 8, 10), 0.009)
     box("Worktop", (0, 0, -0.45), (120, 110, 0.9), table, 0.06)
     light((-12, -9, 20), (0, 0, 2), 4350, 12)
     light((10, 9, 18), (0, 0, 3), 4900, 11)

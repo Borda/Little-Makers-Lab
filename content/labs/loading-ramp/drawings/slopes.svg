@@ -1,15 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="100" viewBox="0 0 500 100">
-  <g fill="none" stroke="#153449" stroke-linejoin="round" stroke-width="3">
-    <path d="M12 46H489" stroke="#AAD1DD" stroke-width="4"/>
-    <path d="M71 46V25H113V46ZM229 46V25H271V46ZM408 46V25H450V46Z" fill="#FFF4CC"/>
-    <path d="M71 35H113M229 35H271M408 35H450" stroke="#16847E"/>
-    <path d="M8 43L71 23L141 1M133 43L229 23L268 15M278 43L408 23L415 22" stroke-width="6"/>
-    <path d="M8 43L71 23M133 43L229 23M278 43L408 23" stroke="#FAC151" stroke-width="3"/>
-    <path d="M71 16V28M229 16V28M408 16V28" stroke="#1C62A4" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 100" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three ramps reach the same height</title>
+  <path d="M9 95H116.652" fill="none" stroke="#8FA3AE" stroke-width="4"/>
+  <rect x="75.0521" y="82.4" width="41.6" height="9.6" rx="2" fill="#066E69" stroke="#153449" stroke-width="2.5"/>
+  <rect x="76.6521" y="84.32" width="40" height="5.76" rx="0" fill="#FFF4CC" stroke="#153449" stroke-width="1.5"/>
+  <rect x="75.0521" y="72.8" width="41.6" height="9.6" rx="2" fill="#1C62A4" stroke="#153449" stroke-width="2.5"/>
+  <rect x="76.6521" y="74.72" width="40" height="5.76" rx="0" fill="#FFF4CC" stroke="#153449" stroke-width="1.5"/>
+  <path d="M14 91L75.0521 72.8h6.4" fill="none" stroke="#153449" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M10.4 80.55L71.45 61.35M8.6 74.83L12.2 86.28M69.65 55.63L73.25 67.08" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="42.5261" y="52" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">20 cm</text>
   </g>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="68" y="87">20 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="214" y="87">30 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="384" y="87">40 cm</text>
+  <path d="M145 95H285.66" fill="none" stroke="#8FA3AE" stroke-width="4"/>
+  <rect x="244.06" y="82.4" width="41.6" height="9.6" rx="2" fill="#066E69" stroke="#153449" stroke-width="2.5"/>
+  <rect x="245.66" y="84.32" width="40" height="5.76" rx="0" fill="#FFF4CC" stroke="#153449" stroke-width="1.5"/>
+  <rect x="244.06" y="72.8" width="41.6" height="9.6" rx="2" fill="#1C62A4" stroke="#153449" stroke-width="2.5"/>
+  <rect x="245.66" y="74.72" width="40" height="5.76" rx="0" fill="#FFF4CC" stroke="#153449" stroke-width="1.5"/>
+  <path d="M150 91L244.06 72.8h6.4" fill="none" stroke="#153449" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M147.6 80.24L241.7 61.04M146.4 74.36L148.8 86.12M240.5 55.16L242.9 66.92" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="195.03" y="52" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">30 cm</text>
+  </g>
+  <path d="M311 95H484.152" fill="none" stroke="#8FA3AE" stroke-width="4"/>
+  <rect x="442.552" y="82.4" width="41.6" height="9.6" rx="2" fill="#066E69" stroke="#153449" stroke-width="2.5"/>
+  <rect x="444.152" y="84.32" width="40" height="5.76" rx="0" fill="#FFF4CC" stroke="#153449" stroke-width="1.5"/>
+  <rect x="442.552" y="72.8" width="41.6" height="9.6" rx="2" fill="#1C62A4" stroke="#153449" stroke-width="2.5"/>
+  <rect x="444.152" y="74.72" width="40" height="5.76" rx="0" fill="#FFF4CC" stroke="#153449" stroke-width="1.5"/>
+  <path d="M316 91L442.552 72.8h6.4" fill="none" stroke="#153449" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M314.2 80.14L440.8 60.94M313.3 74.2L315.1 86.07M439.9 55L441.7 66.87" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="377.276" y="52" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">40 cm</text>
   </g>
 </svg>

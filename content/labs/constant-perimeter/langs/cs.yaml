@@ -1,29 +1,32 @@
 title: Plot se stejným obvodem
-question: 🔮 Odhadni – Který výběh je největší?
+question: 🔮 Odhadni – Do kterého výběhu z 16 cm plotu se vejde nejvíc políček?
 materials:
   - item: 🧶 Tenký nepružný provázek
     detail: 16 cm
   - item: 📄 1 kus papíru
-    detail: aspoň 10 × 8 cm
-    alternative: čtverečkovaný papír s políčky 1 cm
+    detail: 10 × 8 cm
+    alternative: i s políčky 1 cm
+  - item: 🟨 Papírová páska
+    detail: 4 kousky 1 × 1 cm
 tools:
   - item: 📏 Pravítko
     detail: aspoň 16 cm
   - item: ✏️ Tužka
   - item: ✂️ Nůžky pro dospělého
 steps:
-  - 📏 Na horní a dolní okraj udělej 9 čárek po 1 cm, na boky 7. Protější čárky spoj. Vznikne 6 řad po 8 čtverečcích.
-  - 🧑 Popros dospělého, ať ustřihne 16 cm provázku. Zapiš tipy na počet políček.
-  - Zvol králíka. Ohraď 2 × 6 polí po čarách. Konce přilož k sobě bez uzlu.
-  - ✅ Spočítej a zapiš políčka uvnitř. Se stejným provázkem zkus další tvary.
+  - 🧑 Popros dospělého, ať ustřihne provázek a papír.
+  - 📏 Od rohu papíru dělej na všech okrajích čárky po 1 cm. Protější čárky spoj. Zapiš tři tipy.
+  - 🟨 Začátek provázku přilep na křížení čar, 1 políčko od levého i dolního okraje. Veď ho 6 políček doprava, 2 nahoru, 6 zpět a 2 dolů. Rohy přilep.
+  - ✅ Konce se potkaly? Spočítej políčka uvnitř a zapiš je. Tři rohy odlep. Pro 3 × 5 jdi 5 doprava a 3 nahoru, pro 4 × 4 jdi 4 a 4.
 rows: [Řady × sloupce, Můj tip, Políček]
 variants: [2 × 6, 3 × 5, 4 × 4]
-reason: Obvod je délka plotu, obsah je počet políček uvnitř. V úzkém výběhu vedou dlouhé strany plotu těsně vedle sebe. Čím víc se výběh blíží čtverci, tím víc políček plot obejme.
-help: Doma u stolu přidržte rohy plotu. Při zamotání provázek pusťte. Uložte ho mimo dosah batolat.
+reason: Plot (obvod) zůstal stejně dlouhý, ale políček uvnitř (obsah) přibývalo. V úzkém výběhu jsou dlouhé strany těsně u sebe, a tak se mezi ně vejde málo políček. Vyšel ti tip? I úzký záhon má se stejným plotem méně místa než čtvercový.
+help: Doma u stolu ustřihněte provázek a papír. Při zamotání provázek pusťte. Uložte ho mimo dosah batolat.
 challenges:
-  - Komu patří tenhle výběh?
-  - O kolik políček se liší první a třetí výběh?
-  - Stejný plot, šířka 1 a 2. Tipni a počítej pole.
+  child: O kolik políček se liší první a třetí výběh?
+  teen: Po čarách postav výběh, který není obdélník. Tipni a počítej.
+easier: Postav jen první výběh a do každého políčka nakresli mrkev.
+next: V ohradě políčka spočítáš. Kolik jich zakryje tvoje ruka?
 how: 🛠️ Postav výběh pro králíka
 why: 💡 Pochop obsah
 test: 🧪 Vyzkoušej tři tvary

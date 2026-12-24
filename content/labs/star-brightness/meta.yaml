@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: star-brightness
 views:
-  preview: { position: [28, -95, 50], target: [0, 0, 7.5], scale: 45, size: [1440, 940] }
-  lab: { position: [21, -98, 48], target: [0, 0, 7.5], scale: 50, size: [1440, 800] }
+  preview: { position: [28, -95, 50], target: [-3.5, 0, 9], scale: 62, size: [1440, 940] }
+  lab: { position: [21, -98, 48], target: [-3.5, 0, 8.3], scale: 72, size: [1440, 608] }
 minutes: 15
 age: 7–12
+next: exoplanet-search
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 cm
+caption: 5 · 10 · 15 cm
 comparison: drawings/spots.svg

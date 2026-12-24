@@ -1,7 +1,7 @@
 """Build two examples of equal-area plant samples for the meadow frame activity.
 
 Purpose: Show the same string loop on a lawn and on the ground beneath a tree.
-Scope: Make two representations of plant cover and measure the final square cord meshes in
+Scope: Put a stick inside each corner, make two representations of plant cover and measure the final square cord meshes in
     centimetres. The stylised specimen shapes illustrate what to observe; their mix is an example.
 Usage: Run make model meadow-frame or make lab meadow-frame from the repository root.
 Outputs: Add the string, vegetation, textured ground and area lights to the shared studio. Report
@@ -15,7 +15,7 @@ from math import cos, isclose, pi, sin, tau
 from random import Random
 
 import bpy
-from geometry import mesh_object
+from geometry import mesh_object, smooth_cylinder
 from studio import box, dimensions, light, material
 
 
@@ -37,15 +37,16 @@ def _leaf(vertices, faces, x, y, angle, reach, width, rise, height=0.0):
             faces.append((j - 2, j - 1, j + 1, j))
 
 
-def _sample(name, center_x, side, margin, grass, broad, roundleaf, seed):
-    """Create distinct grass and broadleaf profiles using a reproducible layout."""
+def _sample(name, center_x, side, margin, grass, broad, roundleaf, fallen, seed):
+    """Create the same three kinds of plant in either sample, with fallen leaves under the tree."""
     rng = Random(seed)
     near = side / 2 - margin
     margins = []
     for mat, groups, blades, length, width, height in (
-        (grass, 220 if seed == 18 else 75, 4, 3.8, 0.29, 6.2),
+        (grass, 200 if seed == 18 else 110, 4, 3.8, 0.29, 6.2),
         (broad, 11, 6, 3.5, 1.85, 2.8),
-        (roundleaf, 8 if seed == 18 else 0, 5, 2.4, 1.12, 4.0),
+        (roundleaf, 8, 5, 2.4, 1.12, 4.0),
+        (fallen, 0 if seed == 18 else 14, 1, 5.5, 1.3, 1.6),
     ):
         if not groups:
             continue
@@ -67,18 +68,29 @@ def _sample(name, center_x, side, margin, grass, broad, roundleaf, seed):
 def assemble() -> None:
     """Place two copies of the reference square and check the sampled areas."""
     d = dimensions()
+    if not isclose(d["string_length"] - 2 * d["string_tail"], 4 * d["side"]):
+        raise ValueError("The string between the two end marks must go once around the square")
     side, spacing, diameter = d["side"], d["centre_spacing"], d["cord_diameter"]
     if spacing <= side + diameter or d["leaf_margin"] <= diameter:
         raise ValueError("The two squares need separate samples and room for the cord")
-    earth = material("Dark earth", (0.19, 0.115, 0.038), (0.6, 0.55, 1), 0.52)
-    moss = material("Short lawn", (0.18, 0.24, 0.046), (0.7, 0.9, 1), 0.48)
+    earth = material("Dark earth", (0.42, 0.27, 0.13), (0.6, 0.55, 1), 0.52)
+    moss = material("Short lawn", (0.36, 0.47, 0.13), (0.7, 0.9, 1), 0.48)
     cord = material("Coral cotton cord", (0.83, 0.14, 0.041), (8, 8, 13), 0.065)
     grass = material("Slender grass blades", (0.28, 0.43, 0.06), (3, 5, 3), 0.052)
     broad = material("Broad ground leaves", (0.10, 0.36, 0.065), (3, 6, 6), 0.085)
     roundleaf = material("Rounded leaves", (0.36, 0.53, 0.11), (4, 5, 4), 0.069)
+    fallen = material("Fallen dry leaves", (0.42, 0.17, 0.05), (4, 5, 4), 0.07)
+    wood = material("Round wooden sticks", (0.52, 0.29, 0.13), (3, 3, 9), 0.08)
     for name, center_x, ground, seed in (("Lawn", -spacing / 2, moss, 18), ("Under tree", spacing / 2, earth, 73)):
-        box(f"{name} terrain", (center_x, 0, -2), (spacing, side + 15, 4), ground, 0)
-        _sample(name, center_x, side, d["leaf_margin"], grass, broad, roundleaf, seed)
+        # The ground runs past the picture, so only the seam between the two spots shows.
+        outward = side if center_x > 0 else -side
+        box(f"{name} terrain", (center_x + outward / 2, 0, -2), (spacing + side, side * 3, 4), ground, 0)
+        _sample(name, center_x, side, d["leaf_margin"], grass, broad, roundleaf, fallen, seed)
+        inset = side / 2 - diameter / 2 - d["stick_diameter"] / 2
+        rise, sunk = d["stick_length"] - d["stick_depth"], d["stick_depth"]
+        for sx, sy in ((-1, -1), (1, -1), (1, 1), (-1, 1)):
+            place = (center_x + sx * inset, sy * inset, (rise - sunk) / 2)
+            smooth_cylinder(f"{name} stick {sx} {sy}", place, d["stick_diameter"] / 2, rise + sunk, wood, sides=24)
         data = bpy.data.curves.new(f"{name} string", "CURVE")
         data.dimensions = "3D"
         data.bevel_depth = diameter / 2

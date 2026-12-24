@@ -1,13 +1,17 @@
 model: syringe-spring
 views:
-  preview: { position: [-6, -44, 26], target: [-9, 3, 1], lens: 52, size: [1440, 880] }
-  lab: { position: [-6, -45, 22], target: [-9, 3, 1], lens: 55, size: [1440, 760] }
-minutes: 15
-age: 5–12
+  preview: { position: [-6, -44, 26], target: [-9, 1.5, 1], lens: 64, size: [1440, 880] }
+  lab: { position: [-6, -45, 22], target: [-9, 1.5, 1], lens: 68, size: [1440, 760] }
+minutes: 20
+age: 7–12
+next: glass-with-card
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 cm
 comparison: drawings/inside.svg
-version: v2.0
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
+version: v3.0

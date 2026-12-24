@@ -1,19 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="211" viewBox="0 0 400 211">
-  <!-- Oblique view of the first drop, with the pencil dot towards the viewer. -->
-  <rect data-map="hide" x="1" y="1" width="398" height="209" rx="14" fill="#D9F0F7"/>
-  <g fill="#B5DCE9">
-    <path d="M37 118L186 93L212 104L64 129ZM212 104L360 80L387 91L238 116Z"/>
-    <ellipse cx="212" cy="188" rx="56" ry="7"/>
-  </g>
-  <g stroke="#153449" stroke-width="2.1" stroke-linejoin="round">
-    <path d="M200 57L348 32L375 44L226.5 68.5Z" fill="#FFE098"/>
-    <path d="M173.5 46L226.5 68.5V189L173.5 166.5Z" fill="#F8AF30"/>
-    <path d="M174.5 47.6L198.5 57.5L174.5 102Z" fill="#D58C19" stroke="none"/>
-    <path d="M173.5 46L200 57L51.5 82L25 70.5Z" fill="#FFD171"/>
-  </g>
-  <ellipse cx="200" cy="81.5" rx="4" ry="7.5" transform="rotate(-12 200 81.5)" fill="#153449"/>
-  <g fill="none" stroke-linecap="round">
-    <path d="M203.5 169V143C203.5 132 195.7 127 195.7 138V177C195.7 188 205.5 192 207 181" stroke="#153449" stroke-width="3.1"/>
-    <path d="M203.5 169V143C203.5 132 195.7 127 195.7 138V177C195.7 188 205.5 192 207 181" stroke="#2B76BA" stroke-width="1.25"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 192" stroke-linecap="round" stroke-linejoin="round">
+  <title>A paper helicopter falling</title>
+  <rect data-map="hide" x="1" y="1" width="398" height="190" rx="14" fill="#D9F0F7"/>
+  <ellipse data-map="hide" cx="200" cy="180" rx="84" ry="7" fill="#B5DCE9"/>
+  <path d="M200.0 40.9L228.9 51.5L343.8 21.7L314.9 11.1Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M171.1 144.3L228.9 165.7L228.9 51.5L171.1 30.2Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M223.6 162.0L227.8 163.5L227.8 53.2L223.6 51.7Z" fill="#E3A32F"/>
+  <circle cx="200" cy="69.4049" r="5.1" fill="#153449"/>
+  <path d="M195.3 153.0L195.3 153.3L195.5 154.7L195.8 156.1L196.4 157.4L197.2 158.5L198.1 159.3L199.1 159.9L200.1 160.0L201.0 159.9L201.8 159.3L202.4 158.5L202.8 157.4L202.9 156.1L202.9 126.2L202.9 126.2L202.8 125.0L202.4 123.7L201.9 122.6L201.2 121.6L200.4 120.8L199.6 120.3L198.7 120.2L197.9 120.3L197.2 120.8L196.7 121.6L196.3 122.6L196.2 123.8L196.2 144.2" fill="none" stroke="#4A6273" stroke-width="3.4"/>
+  <path d="M195.3 153.0L195.3 153.3L195.5 154.7L195.8 156.1L196.4 157.4L197.2 158.5L198.1 159.3L199.1 159.9L200.1 160.0L201.0 159.9L201.8 159.3L202.4 158.5L202.8 157.4L202.9 156.1L202.9 126.2L202.9 126.2L202.8 125.0L202.4 123.7L201.9 122.6L201.2 121.6L200.4 120.8L199.6 120.3L198.7 120.2L197.9 120.3L197.2 120.8L196.7 121.6L196.3 122.6L196.2 123.8L196.2 144.2" fill="none" stroke="#C5D3DA" stroke-width="1.5"/>
+  <path d="M171.1 30.2L200.0 40.9L85.1 70.7L56.2 60.0Z" fill="#FFF1CC" stroke="#8A5A12" stroke-width="2.4"/>
 </svg>

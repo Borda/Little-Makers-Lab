@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: walk-through-card
 views:
-  preview: { position: [4, -26, 42], target: [0, 0, 0], scale: 48, size: [1440, 880] }
-  lab: { position: [3, -32, 41], target: [0, 0, 0], scale: 54, size: [1440, 760] }
+  preview: { position: [2, -26, 40], target: [0, 0, 0], scale: 42, size: [1440, 880] }
+  lab: { position: [2, -28, 40], target: [0, 0, 0], scale: 44, size: [1440, 760] }
 minutes: 35
-age: 8–12
+age: 7–12
+next: constant-perimeter
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A · B
+caption: B
 comparison: drawings/compare.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

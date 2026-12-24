@@ -1,14 +1,17 @@
-version: v3.0
+version: v4.0
 model: box-handle
 views:
-  preview: { position: [24, -45, 28], target: [0, 0, 4], scale: 45, size: [1440, 880] }
-  lab: { position: [24, -45, 28], target: [0, 0, 4], scale: 45, size: [1440, 760] }
+  preview: { position: [5, -22, 36], target: [0, 0, 0], scale: 34, size: [1440, 880] }
+  lab: { position: [2, -16, 40], target: [0, 0, 0], scale: 50, size: [1440, 600] }
 minutes: 35
-age: 10–12
+age: 7–12
+next: layered-cardboard
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 4 cm / 7 cm
+caption: 0 / 1
 comparison: drawings/compare.svg
-craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -31,25 +31,33 @@ def _check(label: str, actual: float, expected: float) -> None:
         raise ValueError(f"{label}: measured {actual:g} but expected {expected:g}")
 
 
-def _label(number, x, d, paper, ink):
-    """Align a paper label and its printed number with a column centre."""
+def _drawing(name, x, y, top, width, depth, colour):
+    """Lay one flat oval of the child's drawing on a paper slip."""
+    bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=0.5, depth=0.006, location=(x, y, top + 0.003))
+    oval = bpy.context.object
+    oval.name = name
+    oval.scale = (width, depth, 1)
+    oval.data.materials.append(colour)
+
+
+def _label(fruit, x, d, paper, colours):
+    """Align a paper slip and its drawn fruit with a column centre."""
     y = d["label_y"]
     depth = d["label_depth"]
     thickness = d["label_thickness"]
-    label = box(f"Paper label {number}", (x, y, thickness / 2), (d["label_width"], depth, thickness), paper, 0.012)
-    bpy.ops.object.text_add(location=(x, y, thickness + 0.002))
-    text = bpy.context.object
-    text.name = f"Ink {number}"
-    text.data.body = str(number)
-    text.data.align_x = "CENTER"
-    text.data.align_y = "CENTER"
-    text.data.size = 2.15
-    text.data.materials.append(ink)
+    label = box(f"Paper label {fruit}", (x, y, thickness / 2), (d["label_width"], depth, thickness), paper, 0.012)
+    if fruit == "lemon":
+        for side in (-1, 1):
+            _drawing("Lemon tip", x + side * 1.15, y, thickness, 0.65, 0.65, colours[fruit])
+    else:
+        box("Drawn stalk", (x + 0.1, y + 1.3, thickness + 0.003), (0.18, 0.8, 0.006), colours["stalk"], 0)
+    width, height = {"apple": (2.1, 2.1), "lemon": (2.4, 1.7), "plum": (1.6, 2.2)}[fruit]
+    _drawing(f"Drawn {fruit}", x, y, thickness + 0.002, width, height, colours[fruit])
     (left, right), (_, back), (base, _) = _bounds(label)
     _check("Label centre", (left + right) / 2, x)
     _check("Label rests on table", base, 0)
     if back >= -d["cube"] / 2:
-        raise ValueError(f"Paper label {number} overlaps its cube column")
+        raise ValueError(f"Paper label {fruit} overlaps its cube column")
     return left, right
 
 
@@ -80,9 +88,14 @@ def assemble() -> None:
     if pitch <= size:
         raise ValueError("Two adjacent columns must have a positive gap")
     wood = material("Sealed golden beech", (0.76, 0.42, 0.16), (0.65, 5, 7), 0.022)
-    paper = material("Ivory scrap paper", (0.96, 0.88, 0.65), (35, 35, 35), 0.005)
-    ink = material("Graphite", (0.018, 0.033, 0.05), (20, 20, 20), 0.002)
-    labels = [_label(number, x, d, paper, ink) for number, x in enumerate(centers, 1)]
+    paper = material("White scrap paper", (0.9, 0.9, 0.86), (35, 35, 35), 0.005)
+    colours = {
+        "apple": material("Red pencil on paper", (0.75, 0.05, 0.035), (35, 35, 35), 0.002),
+        "lemon": material("Yellow pencil on paper", (0.95, 0.58, 0.04), (35, 35, 35), 0.002),
+        "plum": material("Blue pencil on paper", (0.07, 0.2, 0.62), (35, 35, 35), 0.002),
+        "stalk": material("Brown pencil on paper", (0.22, 0.08, 0.03), (35, 35, 35), 0.002),
+    }
+    labels = [_label(fruit, x, d, paper, colours) for fruit, x in zip(("apple", "lemon", "plum"), centers, strict=True)]
     if any(right >= next_left for (_, right), (next_left, _) in pairwise(labels)):
         raise ValueError("Adjacent labels must have a positive gap")
 

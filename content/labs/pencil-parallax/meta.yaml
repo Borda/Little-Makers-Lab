@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: pencil-parallax
 views:
-  preview: { position: [78, -55, 60], target: [0, 63, 12], scale: 91, size: [1440, 880] }
-  lab: { position: [78, -55, 60], target: [0, 63, 12], scale: 91, size: [1440, 760] }
+  preview: { position: [48, -66, 44], target: [1, 62, 8.5], lens: 56, size: [1440, 880] }
+  lab: { position: [48, -66, 44], target: [1, 62, 8.5], lens: 56, size: [1440, 620] }
 minutes: 20
 age: 7–12
+next: bearing-crossing
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 90 cm
 comparison: drawings/sightlines.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

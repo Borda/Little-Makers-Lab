@@ -1,5 +1,5 @@
 title: Odkud se bere rosa
-question: 🔮 Odhadni – Najdeš ráno kapky i na trávě pod stolem?
+question: 🔮 Odhadni – Stůl stojí celou noc na trávě. Kde ráno najdeš kapky rosy?
 materials:
   - item: 📄 1 list papíru
     alternative: rub letáku
@@ -8,20 +8,22 @@ tools:
     detail: přes noc na trávě
   - item: ✏️ 1 tužka
 steps:
-  - Nakresli hranu stolu a tři kroužky na každé straně. Označ tip na první třpyt.
-  - 🧑 Večer postav s dospělým stůl na trávu. Ráno po noci bez deště a zalévání jdi k němu zase s dospělým. Zůstaň na suchu.
-  - Než na trávu zasvítí slunce, porovnej tři dvojice míst ve stejně vysoké trávě. Pod stolem i pod volným nebem hledej kapky stejně daleko od hrany stolu.
-  - ✅ Vidíš kapky? Do tabulky nakresli kapku, jinak nulu. Na mapce vytečkuj orosená místa. Vidíš hranici rosy? Obtáhni ji. Vyšel ti tip?
-rows: [Dvojice, Pod stolem, Před ním]
+  - Nakresli čáru jako hranu stolu, nad ni tři kroužky (místa pod stolem) a pod ni tři (místa před ním). Vybarvi ty, kde čekáš kapky.
+  - 🧑 Večer postav s dospělým stůl na trávu, půl metru od suché cesty. ⏳ Nech ho tam do rána.
+  - Vrať se s dospělým, než tam zasvítí slunce. Zůstaň na suché cestě. Hledej kapky dvě dlaně (25 cm) před hranou stolu a stejně daleko za ní.
+  - ✅ Začni dvojicí vlevo. Vidíš rosu? Nakresli do tabulky kapku, jinak nulu. Pak zkus další dvě. Vyšel ti tip? Bez rosy zkus jinou noc.
+rows: [Dvojice, Pod stolem, Před stolem]
 variants: [Vlevo, Uprostřed, Vpravo]
-reason: V noci tráva vyzařuje teplo do oblohy a chladne. Na chladném stéble se vodní pára ze vzduchu změní v kapky rosy. Stůl část tepla zadrží, takže pod ním je tráva teplejší a kapek bývá míň.
-help: Ověřte pravidla zahrady a počasí. Jděte s dítětem za světla. Když prší nebo to klouže, vraťte se domů.
+reason: V noci tráva vyzařuje teplo k obloze a chladne. Na studeném stéble se vodní pára změní v kapky. Stůl část tepla vrací, takže tráva pod ním chladne méně a kapek bývá míň. Čekal to tvůj tip? Rosí se tak i střecha auta.
+help: Ověřte pravidla zahrady. Zvolte jasnou noc bez větru, deště a zalévání. Jděte za světla. Prší, nebo to klouže? Vraťte se.
 challenges:
-  - Ukaž třpyt a svůj tip na mapce.
-  - Kolik dvojic má kapky jen na jedné straně?
-  - Tipni rosu za 15 min. Spočítej tatáž mokrá místa.
+  young: Na cestě si dřepni. Jak se změní třpyt trávy?
+  child: O kolik kapek se liší oba sloupce tabulky?
+  teen: Tipni rosu jen dlaň od hrany. Ověř a zakresli její hranici.
+easier: Najdi z cesty jednu kapku a ukaž ji dospělému.
+next: Jak studený je vzduch nad trávou?
 how: 🛠️ Postav si mapu z kroužků
 why: 💡 Pochop vznik rosy
 test: 🧪 Vyzkoušej tři dvojice
 improve: 🚀 Vylepši mapu rosy
-gap: Počet míst v každé řadě –
+gap: Počet kroužků v každé řadě –

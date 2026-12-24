@@ -1,7 +1,7 @@
 # Centimetres. An open box lies on a table with its open side towards the child.
 box: [15, 10, 10]
 wall: 0.3
-axle_height: 5
+axle_height: 4.5
 skewer_length: 20
 skewer_diameter: 0.3
 axle_hole: 0.5
@@ -9,25 +9,29 @@ skewer_left: 1.5
 roll_diameter: 4.5
 roll_range: [4.2, 4.8]
 roll_length: 10
-disc_thickness: 0.2
+disc_thickness: 0.05
 track_offset: 3
+# At the start row 1 faces the child, 45 degrees in front of the top. The top turns away from the child.
 first_row: 45
 bump_diameter: 0.7
 bump_length: 2
 straw_length: 20
 straw_diameter: 0.7
 straw_behind: 1
-pivot_height: 7.5
+pivot_height: 7
 pivot_hole: 0.9
 plate: [15, 9]
-plate_bottom: 6.5
+plate_bottom: 6
 notch: [1, 4]
 card: 0.05
-knob_diameter: 6
-knob_gap: 1
+knob_side: 5
+knob_gap: 0.5
+roof_gap: 0.2
 min_tip_rise: 2
 rest_share: 0.15
 render_turn: 45
+# The opening shows a program that is none of the three tests, so it gives no result away.
+render_program: [[B, 1], [A, 2]]
 programs:
   - [[A, 1], [B, 3]]
   - [[B, 2], [A, 3]]

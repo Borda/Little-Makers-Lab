@@ -1,28 +1,48 @@
 title: Mosaic without gaps
 question: 🔮 Predict – Which shapes will cover the card with no gaps?
 materials:
-  - item: 📄 4 strips in two colours
-    detail: 5 × 15 cm each
-  - item: 📦 Card
+  - item: 📄 2 papers in two colours
+    detail: 10 × 15 cm each
+  - item: 📄 Card
     detail: 10 × 15 cm
 tools:
-  - item: 📏 Ruler, pencil, 5 cm lid
-  - item: ✂️ Scissors for an adult
+  - item: 📏 Ruler, pencil
+  - item: 🧢 Round lid
+    detail: 5 cm (or a compass)
+  - item: ✂️ Children’s scissors
 steps:
-  - 🧑 Ask an adult to rule 5 × 5 cm squares on the card, and 3 squares or 3 lid circles per strip. Count the squares.
-  - 🧑 Ask an adult to cut out the circles and squares. Sort them by shape.
-  - Guess how many whole squares will be covered by your playhouse floor. Try 6 circles, then 6 squares.
-  - ✅ Record each count. 🧑 An adult cuts the squares corner to corner. Lay 12 triangles.
-rows: [Shape, My guess, Covered]
-variants: [1 · Circles, 2 · Squares, 3 · Triangles]
-reason: A circle has no corners, so gaps stay between circles. Squares and triangles meet along whole edges, and their corners fill a full turn. Bathroom tiles fit this way too.
-help: Cut out the shapes. Put the scissors away.
+  - Rule 5 × 5 cm boxes on the card and on both papers.
+  - Cut the papers into 12 squares. Trace the lid on 6 of them and cut out the circles. Keep the scraps.
+  - Guess how many boxes each shape will cover fully. Lay a circle in every box and write the number. Do the same with the squares.
+  - Cut the squares from corner to corner. Cover the boxes with triangles in your own pattern. ✅ Compare the numbers with your guesses.
+rows: [Shape, My guess, Boxes covered]
+variants: [6 circles, 6 squares, 12 triangles]
+reason: Was your guess right? A circle has no corners, so gaps stayed in the corners of the boxes. Squares and triangles meet along whole edges and their corners fill the blue ring, so nothing shows through. Floor tiles fit the same way.
+help: Cut the papers and card to 10 × 15 cm in advance. Stay near as the seated child cuts. Then put the scissors away.
+easier: A younger child lays ready-made circles and squares on the card and looks for holes.
+next: What will the three corners of one triangle make?
 challenges:
-  - Walk the floor with a finger. Find a gap.
-  - How many squares meet at a corner?
-  - Cover two squares with triangles. Turn one. Guess and count.
+  child: How many corner scraps fill the gaps around one circle? Guess, then fit them.
+  teen: From more paper, cut 8 matching triangles with no square corner. Guess whether they will fit with no gaps.
+construction:
+  - [
+      "Rule the boxes",
+      "Lay the card with a long side towards you. On both long sides, make marks 5 and 10 cm from the edge. On both short sides, make a mark 5 cm from the edge. Hold the ruler still and join opposite marks. You have 6 boxes. Rule both coloured papers the same way.",
+    ]
+  - [
+      "Cut up the papers",
+      "Sit down and cut exactly along the lines. Each paper makes 6 squares. 💡 Does a square stick out of its box on the card? Trim it to the line.",
+    ]
+  - [
+      "Make the circles",
+      "Take 3 squares of each colour. Put the lid in the middle, hold it and trace round it. Turn the paper slowly as you cut. Save the corner scraps for the 🚀 challenge. Try both the circles and the squares on the card before you go on.",
+    ]
+  - [
+      "Cut the squares in two",
+      "Rule a line on each square from one corner to the opposite corner and cut along it. Each box takes 2 triangles. 💡 Does the card show through, or do the triangles overlap? Turn them so their longest sides meet.",
+    ]
 how: 🛠️ Prepare the mosaic
 why: 💡 See how pieces fit
 test: 🧪 Test three shapes
 improve: 🚀 Improve the mosaic
-gap: Side of a square
+gap: Side of a box

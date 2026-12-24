@@ -1,6 +1,6 @@
 """Build the cut paper shapes and measure how the rim notches repeat.
 
-Purpose: Model how the same notch unfolds into 4, 6 and 12 repeats after 90°, 60° and 30° folded wedges.
+Purpose: Model how the same notch unfolds into 2, 4 and 6 repeats after folding to a half, a quarter and a sixth.
 Scope: Read centimetres from out/geometry.json and model the opened paper after each trial. A slight lift at each
     paper crease represents the material in the finished view and leaves the plan dimensions unchanged.
 Usage: Run make model snowflake-symmetry or make lab snowflake-symmetry from the repository root.

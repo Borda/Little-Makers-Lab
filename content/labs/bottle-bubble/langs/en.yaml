@@ -1,45 +1,66 @@
 title: Bubble on a bottle
-question: 🔮 Predict – Which way does the film bulge in warm hands?
+question: 🔮 Predict – Where will the film bulge when your hands warm the bottle?
 materials:
   - item: 🍼 3 matching rigid PET bottles
-    detail: empty, room temperature, uncapped
-  - item: 🧴 Bubble solution
+    detail: 500 ml, empty, room temperature, uncapped
+  - item: 🫧 Bubble solution
   - item: 💧 Cold water
 tools:
   - item: 🥣 Bowl, 🥏 saucer and 🍽️ tray
-  - item: 🥽 Safety goggles and ⏳ timer
+    detail: the whole bottle base fits in the bowl
+  - item: 🥽 Safety goggles and 🕒 timer
+  - item: ✏️ Pencil
 steps:
-  - 🧑 Wear goggles. On the tray, set a saucer of solution and a bowl with 3 cm of cold water.
-  - Before each test, dip the bottle mouth in solution and lift it upright.
-  - Leave one on the tray. Warm one in your hands without squeezing. Hold one by the neck in the bowl. Pick the trial where you expect the film to move first.
-  - ✅ Draw the film after 30 s. If it pops sooner, retry with a fresh film.
+  - 🧑 An adult pours 3 cm of cold water into the bowl and solution onto the saucer. Put on your goggles.
+  - Draw three guesses. Before each trial, dip the whole rim in the solution and turn the bottle over.
+  - Leave bottle 1 alone. Hold 2 in both hands, no squeezing. Press 3 down in the bowl by its neck.
+  - ✅ Watch each bottle mouth from the side for 30 s and draw the film. Has it popped? Dip again.
 rows: [Bottle, My guess, Film shape]
 variants: [1 · On the tray, 2 · In my hands, 3 · In water]
-reason: Warm air expands and pushes the film out. Air contracts as it cools.
-help: Supervise at the water tray. Keep solution away from eyes and mouths. Stop and wipe the tray if liquid spills.
+reason: Your hands warmed the air. It took up more room, so it pushed the film out. In water it cooled and shrank, so the film sank. Was your guess right? A balloon shrinks in the fridge too.
+help: Pour the solution and water. Stay close. Keep solution away from eyes and mouths. Stop and wipe up spills.
 challenges:
-  - Show the bulge with your hand.
-  - How many seconds till it moves?
-  - Guess the time with one hand. Renew the film. Do not squeeze.
+  young: Show with your hand how the film changes.
+  child: How many seconds till the film moves with one hand, and with two?
+  teen: Use lukewarm tap water in the bowl. Guess the shape and test it.
+easier: Try only bottles 1 and 2. Ask someone to count the time aloud.
+next: Air moved the film. What moves coloured water?
 how: 🛠️ Make a soap film
-why: 💡 Watch air expand
+why: 💡 Why the film moves
 test: 🧪 Watch the film
 improve: 🚀 Try a new test
 gap: Bottle capacity
 construction:
   - [
-      "Put on your goggles",
-      "🧑 With an adult, set out three matching rigid PET bottles. Leave them empty and uncapped at room temperature. Wear goggles and keep solution away from your eyes and mouth.",
-    ]
-  - [
-      "Arrange the tray",
-      "🧑 Put a saucer with a thin layer of solution on one side and a bowl with 3 cm of cold water on the other. With an adult, check that a bottle fits between them.",
+      "Set up the tray",
+      "🧑 An adult covers the base of the saucer with solution and pours 3 cm of cold water into the bowl. Put on your goggles. Stand bottle 1 on the tray between the saucer and the bowl. Leave bottles 2 and 3 beside it.",
     ]
   - [
       "Dip the whole rim",
-      "Turn the first bottle upside down. Lower it straight onto the saucer until the whole rim touches the solution. Lift without squeezing and turn the mouth upwards.",
+      "Hold bottle 1 near its base and turn its mouth down. Lower it straight onto the saucer. The whole rim must touch the solution. Lift it straight up.",
     ]
   - [
       "Look for the shiny film",
-      "Stand the first bottle on the tray. Can you see a shiny film all the way across the mouth? Dip again if it breaks. Dip the other bottles only just before their own trials.",
+      "Slowly turn the bottle mouth upwards. Can you see a shiny film all the way across the opening? If not, dip the rim again.",
+    ]
+  - [
+      "Watch bottle 1",
+      "Stand bottle 1 on the tray and let go. Start the timer. Watch the mouth for 30 s from the side, not from above. Draw the film shape in the table.",
+    ]
+  - [
+      "Hug bottle 2",
+      "Stand bottle 1 beside the tray. Dip the rim of bottle 2 and stand it on the tray. Wrap both hands around it. Hold it lightly so the plastic does not dent. Watch the film for 30 s and draw it.",
+    ]
+  - [
+      "Cool bottle 3",
+      "Stand bottle 2 beside the tray. Dip the rim of bottle 3 and stand it in the bowl. With two fingers on the neck, press it to the bottom so it does not float. Watch the film for 30 s and draw it. Wash your hands at the end.",
+    ]
+checks:
+  - [
+      "The mouth is empty",
+      "The film popped. Dip the whole rim again, lift the bottle slowly and turn it without a jerk.",
+    ]
+  - [
+      "The side of the bottle is dented",
+      "Your squeeze pushed the film out, not the warmth. Loosen your fingers, wait until the plastic springs back and start with a fresh film.",
     ]

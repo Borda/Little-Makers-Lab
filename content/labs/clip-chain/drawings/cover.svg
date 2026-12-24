@@ -1,13 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140">
-  <title>Three unhooked steel paper clips meeting end to end below the magnet and above a bowl</title>
-  <rect data-map="hide" width="300" height="140" rx="8" fill="#dbeaf3"/>
-  <ellipse cx="149" cy="126" rx="81" ry="9" fill="#bbd4e4"/>
-  <path d="M75 110q9 24 74 24t74-24Z" fill="#2c7883" stroke="#1b414c" stroke-width="1.8"/>
-  <ellipse cx="149" cy="111" rx="74" ry="17" fill="#92c8cb" stroke="#1b414c" stroke-width="1.8"/>
-  <ellipse cx="149" cy="112" rx="66" ry="12" fill="#4a8f94"/>
-  <path d="M149 53V44c0-6 10-6 10 0v15c0 5-10 5-10 0V47c0-4 6-4 6 0v9 M149 77V68c0-6 10-6 10 0v15c0 5-10 5-10 0V71c0-4 6-4 6 0v9 M149 101V92c0-6 10-6 10 0v15c0 5-10 5-10 0V95c0-4 6-4 6 0v9" fill="none" stroke="#354753" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M149 53V44c0-6 10-6 10 0v15c0 5-10 5-10 0V47c0-4 6-4 6 0v9 M149 77V68c0-6 10-6 10 0v15c0 5-10 5-10 0V71c0-4 6-4 6 0v9 M149 101V92c0-6 10-6 10 0v15c0 5-10 5-10 0V95c0-4 6-4 6 0v9" fill="none" stroke="#e9f1f5" stroke-width="1.0" stroke-linecap="round"/>
-  <path d="M125 19v13c0 11 55 11 55 0V19Z" fill="#b92e31" stroke="#69272e" stroke-width="1.8"/>
-  <ellipse cx="152.5" cy="19" rx="27.5" ry="8" fill="#e55446" stroke="#69272e" stroke-width="1.8"/>
-  <path d="M138 17q14-5 26-1" fill="none" stroke="#f69078" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three paper clips hanging end to end under a magnet in a box that stands open towards you</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="12" fill="#DBEAF3"/>
+  <rect data-map="hide" x="0" y="262" width="720" height="38" fill="#B9D0DE"/>
+  <g transform="translate(360 48) scale(1.37)">
+    <g>
+      <rect x="-145" y="-21.5" width="290" height="190" rx="3" fill="#C98F58" stroke="#8F4A26" stroke-width="2.4"/>
+      <rect x="-140" y="-16.5" width="280" height="180" rx="0" fill="#E9C79A" stroke="#8F4A26" stroke-width="1.4"/>
+      <path d="M-139 162H139V-15" fill="none" stroke="#B57A45" stroke-width="1.6"/>
+    </g>
+    <g>
+      <path d="M-60 10H60" fill="none" stroke="#153449" stroke-width="1.8"/>
+      <path d="M-60 50H60" fill="none" stroke="#153449" stroke-width="1.8"/>
+    </g>
+    <g>
+      <rect x="-22.5" y="-16.5" width="45" height="16.5" rx="4" fill="#DE4B3B" stroke="#9C2F22" stroke-width="1.8"/>
+      <path d="M-20 -3.2H20" fill="none" stroke="#B5372B" stroke-width="2.4"/>
+    </g>
+    <g>
+      <path d="M-46 -16.2H-24.4V0.6H24.4V-16.2H46" fill="none" stroke="#8A5A12" stroke-width="4.4"/>
+      <path d="M-45 -16.2H-24.4V0.6H24.4V-16.2H45" fill="none" stroke="#F6DF8B" stroke-width="2.4"/>
+    </g>
+    <g transform="translate(0 0)">
+      <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#4A6273" stroke-width="2.7"/>
+      <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#EDF3F6" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(0 30)">
+      <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#4A6273" stroke-width="2.7"/>
+      <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#EDF3F6" stroke-width="1.2"/>
+    </g>
+    <g transform="translate(0 60)">
+      <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#4A6273" stroke-width="2.7"/>
+      <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#EDF3F6" stroke-width="1.2"/>
+    </g>
+  </g>
 </svg>

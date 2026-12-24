@@ -1,26 +1,29 @@
 title: Brzdná dráha odrážedla
 question: 🔮 Odhadni – Kde zastavíš za čárou na asfaltu a kde na trávě?
 materials:
-  - item: 🖍️ Křída na chodník
+  - item: 🤍 Křída na chodník
+    detail: pestrá
 tools:
-  - item: Odrážedlo nebo kolo
+  - item: 🚲 Odrážedlo nebo kolo
     detail: tvoje vlastní
-  - item: Přilba a pevné zavřené boty
+  - item: 🪖 Přilba a 👟 pevné zavřené boty
   - item: 📏 Metr 5 m a 🍼 4 prázdné lahve
     alternative: 4 boty
 steps:
-  - 🧑 S dospělým najdi rovné suché místo bez aut a lidí. Nasaď si přilbu.
-  - 📏 Odměř 5 m. 🖍️ Nakresli start a čáru brzdy. Na jejich kraje postav 🍼 lahve.
-  - Od startu se 3× odraz a zvedni nohy. Na čáře zastav nohama, na kole zadní brzdou.
-  - Jdi od čáry k přednímu kolu pata-špička a počítej kroky. 🧑 Zopakuj na trávě a znovu na asfaltu.
+  - 🧑 S dospělým najdi rovné suché místo bez aut a lidí. Nasaď si přilbu a zapni ji.
+  - 🧑 Dospělý odměří 📏 5 m na asfaltu i trávě. Asfalt označ 🖍️ dvěma čarami, trávu 🍼 lahvemi. Metr ukliď.
+  - Přední kolo dej na start. Odraz se 3× a zvedni nohy. Na druhé čáře brzdi nohama, na kole jemně zadní brzdou.
+  - K přednímu kolu polož křídu. Od čáry k ní jdi pata–špička a počítej kroky. Pak jeď na trávě a znovu na asfaltu.
 rows: [Jízda, Můj tip, Dojezd (kroky)]
 variants: [Asfalt, Tráva, Asfalt znovu]
-reason: Boty se třou o zem (na kole brzda) a berou rychlost. Na trávě měkká zem kola brzdí. Vyšel ti tip? Proto se kočárek v písku tlačí ztěžka.
-help: Buďte u dítěte celou dobu. Jen rovina bez aut a svahů, přilba vždy. Ověřte pravidla místa a počasí. Za mokra, náledí nebo když jde někdo, končete. Kolo brzdit jen jemně zadní brzdou.
+reason: Boty (na kole brzda) se třou a berou ti rychlost. Na trávě kola brzdí i měkká zem. Vyšel ti tip? Zkus tlačit kočárek pískem.
+help: Buďte stále u dítěte. Jen rovina bez aut, přilba vždy. Ověřte pravidla místa a počasí. Za mokra, náledí nebo když někdo jde, končete. Kolo brzdit jemně zadní brzdou.
 challenges:
-  - "Ohlas počet kroků po zastavení."
-  - "Porovnej dojezdy v cm."
-  - "🧑 Týž start, přilba. Tipni a změř dojezd po 2 odrazech."
+  young: Nakresli křídou svůj příští cíl. Trefíš se?
+  child: Změř dojezdy v cm. O kolik se liší?
+  teen: Vyber jiné pevné boty, nebo 2 odrazy. Změř.
+easier: Mladší pomocník stojí u dospělého a na čáře volá „Stop!“
+next: Kam dojede kolo na jedno otočení?
 how: 🛠️ Připrav dráhu
 why: 💡 Pochop brzdění
 test: "🧪 Ohlas dojezd v cíli"
@@ -28,18 +31,33 @@ improve: 🚀 Vylepši pokus
 gap: Rozjezd
 construction:
   - [
-      "Vyber bezpečné místo",
-      "🧑 Dospělý je celou dobu s tebou. Najděte rovný suchý asfalt bez aut a vedle něj posekanou trávu. Je kolem volno a nikdo tam nejde? Nasaď si přilbu a pevné boty. Na kole s brzdami brzdi jen jemně zadní brzdou.",
+      "Nasaď si přilbu",
+      "🧑 Dospělý je celou dobu s tebou. Najděte rovný suchý asfalt bez aut a vedle něj posekanou trávu. Je kolem volno? Obuj si pevné zavřené boty. Nasaď si přilbu a zapni pásek pod bradou. Drží, když zatřeseš hlavou?",
     ]
   - [
-      "Vyznač dráhu na asfaltu",
-      "📏 Natáhni metr rovně na 5 m. 🖍️ Na začátku nakresli start, na konci čáru brzdy. Na kraje obou čar postav 🍼 lahve. Za čárou brzdy nech volno aspoň 5 m.",
+      "Odměřte dvě dráhy",
+      "🧑 Dospělý natáhne 📏 metr na 5 m, nejdřív na asfaltu, potom na trávě. Podrž začátek na místě. Za koncem každé dráhy nechte volno, aspoň 5 m. Po stranách stačí 2 m.",
     ]
   - [
-      "Vyznač dráhu na trávě",
-      "Na trávě křída není vidět. 📏 Odměř zase 5 m. Start a čáru brzdy označ jen 🍼 lahvemi. Je dráha stejně dlouhá a stejně rovná jako na asfaltu?",
+      "Označ start a čáru brzdy",
+      "Na asfaltu nakresli 🖍️ čáru u obou konců metru. Na trávě křída není vidět. Tam postav 🍼 lahve, dvě ke startu a dvě k čáře brzdy. Projedeš mezi nimi? Metr před jízdou ukliď a křídu si dej do kapsy.",
     ]
   - [
-      "Změř dojezd",
-      "Po zastavení nech kolo stát. Postav patu na čáru brzdy. Jdi pata-špička k přednímu kolu a počítej kroky. Dotkne se poslední krok kola? 🧑 Dospělý přiloží metr od čáry a přečte cm.",
+      "Rozjeď se",
+      "Postav přední kolo na start. Odraz se nohama třikrát. Pak obě nohy zvedni a jeď rovně. Nejde někdo před tebou? Kdyby ano, hned zastav.",
     ]
+  - [
+      "Zastav na čáře brzdy",
+      "Přední kolo je na čáře? Polož obě nohy na zem a brzdi podrážkami. Na kole brzdi jen jemně zadní brzdou. Popojedeš ještě kousek? To je tvůj dojezd.",
+    ]
+  - [
+      "Označ, kde stojíš",
+      "Slez a jednou rukou drž řídítka. Druhou rukou polož křídu na zem k přednímu kolu, tam, kde se dotýká země. Pak odrážedlo polož stranou. Křída zůstane ležet.",
+    ]
+  - [
+      "Spočítej kroky",
+      "Postav patu na čáru brzdy. Druhou patu dej těsně před špičku. Takhle jdi ke křídě a počítej. Skonči krokem, který ke křídě dosáhne. Počet zapiš. Pak jeď na trávě a potom znovu na asfaltu.",
+    ]
+checks:
+  - ["Zastavíš už před čárou", "Posuň start blíž, třeba na 3 m. Na asfaltu i na trávě stejně."]
+  - ["Mezi botami jsou mezery", "Začni znovu od čáry. Pata se vždy dotkne špičky."]

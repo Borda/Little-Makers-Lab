@@ -1,45 +1,52 @@
 title: Paper clip chain
-question: 🔮 Predict – Will the clips stay together when you move the magnet away?
+question: 🔮 Predict – How many clips will still hang when you pull the chain away?
 materials:
   - item: 📎 3 matching steel paper clips
     detail: 3 cm each
+  - item: 📦 Shoebox without its lid
+    detail: at least 28 × 18 × 10 cm inside
+  - item: 🟨 2 strips of sticky tape
+    detail: 15 cm each
 tools:
   - item: 🧲 1 large weak magnet
-    detail: in a sealed case
-  - item: 📏 Ruler and ✏️ pencil
-  - item: 🥣 Bowl under the chain
+    detail: in a sealed case, about 45 mm wide
+  - item: 📏 Ruler and ✂️ scissors
+  - item: 🖊️ 1 felt-tip pen
 steps:
-  - 🧑 The adult checks the case and holds the magnet above the bowl. Hang the clips end to end without hooking them.
-  - "Rebuild the chain each time. Use two clips if three won't hold. Pick a gap. Record guesses."
-  - Hold the top clip. Put the ruler's zero at its top. 🧑 The adult keeps the magnet touching or lifts it to 1 or 5 cm.
-  - ⏳ After 2 s, count the clips below the one you are holding. Write the count.
-rows: [Gap, My prediction, Count]
+  - 🧑 An adult checks the magnet case. Tape the magnet into the box. Draw lines 1 and 5 cm away.
+  - Stand the box up, magnet at the top. Hang the clips below it end to end. They touch but never hook. Third won't hold? Always use two.
+  - Write guesses. Hold the top clip by its sides. Slowly pull its top down to the line. For touching, don't pull.
+  - ✅ Wait ⏳ 2 s. Count the clips below the one you hold. Write it down. Rebuild the chain for each row.
+rows: [Gap, My guess, Count]
 variants: [Touching, 1 cm, 5 cm]
-reason: A magnet makes the clip beside it a magnet, which pulls the next. A far magnet pulls weakly, so clips drop.
-help: Supervise. No small or strong magnets. Damaged case or loose part? Stop. Nothing in mouths.
+reason: A magnet turns a clip into a small magnet, so it pulls the next. A far magnet pulls less, so the chain breaks more easily. Was your guess right? Steel doors turn magnetic too, so magnets stick.
+help: Supervise. No small or strong magnets. Cracked case, loose part? Stop. Nothing in mouths. Swallowed? Doctor at once.
+easier: Hang just two clips. Try touching and the 5 cm line.
+next: Magnets hold clips. Will they join a train or part it?
 challenges:
-  - "Call ‘held’ or ‘dropped’ after 2 s."
-  - "How many stayed up at each gap?"
-  - "Predict at 2 cm. Rebuild three times with an adult. Wait 2 s."
-how: 🛠️ Make a chain and move the magnet
-why: 💡 Understand what holds the clips
+  child: How far apart are the counts for touching and the 5 cm line?
+  teen: Add a 2 cm line. Guess the count and test it three times. Always the same?
+how: 🛠️ Make a chain and pull it away
+why: 💡 See what holds the clips
 test: 🧪 Count the hanging clips
 improve: 🚀 Improve the test
 gap: One clip
 construction:
   - [
-      "Compare the clips",
-      "Lay three steel clips side by side. Line up their ends with zero on your ruler. All three should reach 3 cm and have the same shape. Leave them closed.",
+      "Tape in the magnet",
+      "Try to lift a clip with one side of the magnet, then the other. Choose the side that pulls more. Lay the box with its opening up. Put the magnet at the middle of a longer wall, right down at the bottom. The chosen side faces into the box. Cut two 15 cm strips of tape. Run them side by side over the magnet and press them onto the wall.",
     ]
   - [
-      "Set out the bowl",
-      "🧑 Put the bowl in the middle of the table. An adult checks the case of the large weak magnet and holds it above the centre of the bowl. Leave room for the whole chain.",
+      "Draw two lines",
+      "Lay the ruler on the bottom of the box beside the magnet. Line up zero with the chosen side. Mark 1 cm and 5 cm with the pen. Then turn the ruler along the wall with the magnet. Draw a line at least 10 cm long at each mark.",
     ]
   - [
-      "Add the second clip",
-      "Touch one end of the first clip to the underside of the magnet and let go. Bring the second clip up to the bottom loop. Let the loops touch without hooking them together.",
+      "Stand up the box and hang the clips",
+      "Lift the wall with the magnet to the top. The opening now faces you. Touch one end of the first clip to the magnet and let go. Bring the end of the second clip up to it from below, then the third. The ends only touch. Look at the lines straight from the front.",
     ]
+checks:
   - [
-      "Check the chain",
-      "Add the third clip the same way. If it falls, keep just two. Gently pinch the sides of the top clip. The bottom of the chain should hang freely above the bowl.",
+      "The first clip fell",
+      "Tape the magnet with its other side facing down. The tape on it must lie smooth, without folds.",
     ]
+  - ["The clips are hooked", "Slip them apart. The end of the lower clip only touches the upper one."]

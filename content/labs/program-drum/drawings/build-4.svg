@@ -1,31 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<!-- Loose parts: the roll, two traced circles and the folded program sheet. -->
-<path d="M14 22H74V48H14Z" fill="#C98B55" stroke="#183650" stroke-width="3"/>
-<ellipse cx="74" cy="35" rx="6" ry="13" fill="#B0703F" stroke="#183650" stroke-width="2.5"/>
-<circle cx="28" cy="78" r="14" fill="#C98B55" stroke="#183650" stroke-width="2.5"/>
-<circle cx="62" cy="78" r="14" fill="#C98B55" stroke="#183650" stroke-width="2.5"/>
-<circle cx="28" cy="78" r="2.5" fill="#d9342b"/>
-<circle cx="62" cy="78" r="2.5" fill="#d9342b"/>
-<path d="M100 12H170V210H100Z" fill="#F6F1E0" stroke="#183650" stroke-width="3"/>
-<path d="M100 61.5H170M100 111H170M100 160.5H170M135 12V210" fill="none" stroke="#183650" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="124" y="44" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">A</text>
-<text x="153" y="44" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">B</text>
-<text x="107" y="30" text-anchor="middle" fill="#183650" font-family="sans-serif" font-size="13">4</text>
-<text x="107" y="80" text-anchor="middle" fill="#183650" font-family="sans-serif" font-size="13">3</text>
-<text x="107" y="130" text-anchor="middle" fill="#183650" font-family="sans-serif" font-size="13">2</text>
-<text x="107" y="180" text-anchor="middle" fill="#183650" font-family="sans-serif" font-size="13">1</text>
-<path d="M90 12v198m-5 0h10m-10 -198h10" fill="none" stroke="#1265b8" stroke-width="2.5"/>
-<text x="84" y="150" text-anchor="end" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">14 cm</text>
-<!-- The arrow leads to the finished drum with a circle on each end and the sheet wrapped round. -->
-<path d="M182 110H214M204 100L214 110L204 120" fill="none" stroke="#183650" stroke-width="3"/>
-<path d="M240 76H376V144H240Z" fill="#F6F1E0" stroke="#183650" stroke-width="3"/>
-<ellipse cx="240" cy="110" rx="12" ry="34" fill="#C98B55" stroke="#183650" stroke-width="3"/>
-<ellipse cx="376" cy="110" rx="12" ry="34" fill="#C98B55" stroke="#183650" stroke-width="3"/>
-<circle cx="376" cy="110" r="3" fill="#d9342b"/>
-<path d="M252 90H364M252 110H364M252 130H364M308 76V144" fill="none" stroke="#183650" stroke-width="2" stroke-dasharray="6 5"/>
-<path d="M240 76H376" fill="none" stroke="#183650" stroke-width="3"/>
-<path d="M246 98H262V122H246Z" fill="#ffd23f" fill-opacity="0.85" stroke="#925932" stroke-width="2"/>
-<path d="M354 98H370V122H354Z" fill="#ffd23f" fill-opacity="0.85" stroke="#925932" stroke-width="2"/>
-<text x="280" y="70" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">A</text>
-<text x="336" y="70" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="18">B</text>
+  <title>Mark both sides and the back of the open box</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <path d="M7.2 126.6L76.2 126.6L96.8 117.4L27.9 117.4Z" fill="#D9A066" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M29.2 116.0L95.5 116.0L95.5 72.8L29.2 72.8Z" fill="#B87D48" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M8.5 125.2L29.2 116.0L29.2 72.8L8.5 82.0Z" fill="#C78C55" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M8.5 125.2L74.8 125.2L95.5 116.0L29.2 116.0Z" fill="#C98F58" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M76.2 126.6L96.8 117.4L96.8 71.4L76.2 80.6Z" fill="#CC9159" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M7.2 80.6L76.2 80.6L96.8 71.4L27.9 71.4Z" fill="#E6B580" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M7.2 82.0L76.2 82.0L76.2 80.6L7.2 80.6Z" fill="#D9A066" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M7.2 126.6L8.5 126.6L8.5 80.6L7.2 80.6Z" fill="#D9A066" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M74.8 126.6L76.2 126.6L76.2 80.6L74.8 80.6Z" fill="#D9A066" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M7.2 126.6L76.2 126.6L76.2 125.2L7.2 125.2Z" fill="#D9A066" stroke="#8F4A26" stroke-width="2"/>
+  <circle cx="86.5" cy="101.3" r="4" fill="#153449"/>
+  <path d="M88 100L136 62M88 104L136 162" fill="none" stroke="#1C62A4" stroke-width="2"/>
+  <circle cx="88" cy="102" r="13" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <circle cx="88" cy="102" r="13" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <rect x="136" y="62" width="100" height="100" rx="1" fill="#D9A066" stroke="#8F4A26" stroke-width="2.5"/>
+  <circle cx="186" cy="117" r="5" fill="#153449"/>
+  <g data-role="dimension">
+    <path d="M136 117L180 117M136 111L136 123M180 111L180 123" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="166" y="105" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M186 124L186 162M192 124L180 124M192 162L180 162" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="186" y="192" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">45 mm</text>
+  </g>
+  <rect x="252" y="62" width="140" height="93.3" rx="1" fill="#D9A066" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M322.0 62.0L322.0 67.9M322.0 72.9L322.0 78.8M322.0 83.8L322.0 89.7M322.0 94.7L322.0 100.6M322.0 105.6L322.0 111.4M322.0 116.4L322.0 122.3M322.0 127.3L322.0 133.2M322.0 138.2L322.0 144.1M322.0 149.1L322.0 155.0" fill="none" stroke="#4A6273" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="294" cy="90" r="5" fill="#153449"/>
+  <circle cx="350" cy="90" r="5" fill="#153449"/>
+  <g data-role="dimension">
+    <path d="M294 78L322 78M294 72L294 84M322 72L322 84" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="290" y="50" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">3 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M322 78L350 78M322 72L322 84M350 72L350 84" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="354" y="50" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">3 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M350 97L350 155M356 97L344 97M356 155L344 155" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="352" y="182" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">7 cm</text>
+  </g>
 </svg>

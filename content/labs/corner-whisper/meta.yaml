@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: corner-whisper
 views:
-  preview: { position: [-130, -142, 165], target: [20, 20, 12], scale: 235, size: [1440, 680] }
-  lab: { position: [-130, -142, 165], target: [20, 20, 12], scale: 235, size: [1440, 680] }
+  preview: { position: [-170, -185, 150], target: [8, 8, 16], scale: 190, size: [1440, 650] }
+  lab: { position: [-170, -185, 150], target: [8, 8, 16], scale: 190, size: [1440, 650] }
 minutes: 20
 age: 7–12
+next: wall-echo
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 m
 comparison: drawings/paired-paths.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

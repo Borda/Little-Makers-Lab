@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 110" stroke-linecap="round" stroke-linejoin="round">
+  <title>Card turned a quarter</title>
+  <rect x="0" y="0" width="200" height="110" rx="10" fill="#EFF6F9"/>
+  <path d="M10 55H70M130 55H190" fill="none" stroke="#153449" stroke-width="5"/>
+  <g transform="translate(100 55) rotate(-90)">
+    <rect x="-30" y="-30" width="60" height="60" rx="1" fill="#FFCB62" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M-30 0H30" fill="none" stroke="#153449" stroke-width="5"/>
+    <path d="M-10.799999999999999 -10.200000000000001L9.75 0L-10.799999999999999 10.200000000000001Z" fill="#153449" stroke="#153449" stroke-width="2"/>
+    <path d="M10.5 -12.0V12.0" fill="none" stroke="#153449" stroke-width="5"/>
+    <path d="M-2.25 -14.7L4.500000000000001 -24.0M-0.8999999999999986 -22.5L4.500000000000001 -24.0L4.800000000000001 -18.0" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M8.25 -14.7L15.0 -24.0M9.600000000000001 -22.5L15.0 -24.0L15.3 -18.0" fill="none" stroke="#153449" stroke-width="3"/>
+  </g>
+</svg>

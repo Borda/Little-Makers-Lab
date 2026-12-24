@@ -3,44 +3,57 @@ question: 🔮 Odhadni – Co udělá mezera mezi záclonami, když do ní foukn
 materials:
   - item: 📄 1 list papíru A4
   - item: 📦 Tenká lepenka
-    detail: 18 × 14 cm
+    detail: 17 × 20 cm
   - item: 🟨 Páska
+    detail: 2× 6 cm
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko a ✏️ tužka
+  - item: 📚 Těžká kniha
 steps:
-  - 🧑 Dospělý ti uprostřed kraje lepenky vyznačí výřez 5 × 8 cm a vystřihne ho. Změř, že je široký 5 cm.
-  - ✂️ Ustřihni dva proužky 8 × 16 cm. Na krátkém konci každého ohni 1 cm.
-  - 🟨 Přilep ohyby shora vedle výřezu. 🧑 Dospělý drží rám vodorovně.
-  - ✅ Sleduj dolní okraje v klidu, při krátkém fouknutí shora do mezery a po ustálení. Zapiš, jak se mění mezera.
-
-rows: [Kdy, Můj tip, Mezera]
-variants: [A · Před, B · Při fouknutí, C · Po]
-reason: Rychlý proud v mezeře strhne vzduch s sebou pryč. Zvenku pak vzduch tlačí víc, a tak se záclony přiblíží. Proto stůj na nástupišti za čárou, když projíždí vlak.
-help: Vyznačte a vystřihněte výřez a držte rám u stolu. Pomozte s nůžkami. Přerušte pokus, pokud se odlepí papír.
+  - Vyznač doprostřed kratší hrany lepenky výřez 5 × 8 cm. 🧑 Dospělý ho vystřihne.
+  - ✂️ Ustřihni dvě papírové záclony 8 × 16 cm. Každé ohni nahoře 1 cm.
+  - Polož půlku lepenky na stůl a zatiž ji knihou. 🟨 Ohyby záclon přilep vedle výřezu.
+  - Zapiš tip. Krátce foukni shora do výřezu, jednou jemně (A) a po oddechu silně (B). ✅ Sleduj dolní okraje. Zapiš užší, stejná, nebo širší. Až se uklidní, zapiš C a dokresli obrázky.
+rows: [Pokus, Můj tip, Mezera]
+variants: [A · Jemně, B · Silně, C · V klidu potom]
+reason: Vyšel ti tip? Vzduch se v úzké mezeře zrychlí a tlačí na záclony slaběji než klidný vzduch zvenku. Ten je proto přitlačí k sobě. Foukni i mezi dva listy v rukou.
+help: Připravte lepenku 17 × 20 cm a vystřihněte výřez. Pohlídejte nůžky. Když se dítěti zatočí hlava, skončete.
 challenges:
-  - Ohlas z boku „otevírá“, či „zavírá“.
-  - Porovnej klidnou mezeru před a po.
-  - Tipni pohyb při fouknutí výš.
+  child: Změř mezeru dole v klidu před pokusem a po něm. O kolik se liší?
+  teen: Foukni stejně z 10 a z 20 cm nad lepenkou. Co se změní?
+easier: Záclony pověsí někdo starší. Ty foukej a hlas „otevírá“, nebo „zavírá“.
+next: Pohnul dech záclonami? Zkus, jak vysoko zvedne papírovou tašku.
 how: 🛠️ Zavěs záclony
 why: 💡 Pochop tlak vzduchu
-test: 🧪 Vyber, kam se pohnou závěsy
+test: 🧪 Tipni pohyb záclon
 improve: 🚀 Zkus víc
-gap: Šířka výřezu
+gap: Mezera mezi záclonami
 construction:
   - [
-      "Výřez do lepenky",
-      "🧑 Dospělý nechá na hraně dlouhé 18 cm na každém konci 6,5 cm. Mezi nimi vyznačí výřez široký 5 cm a hluboký 8 cm a vystřihne ho. Změř, že má výřez 5 cm.",
+      "Vyznač výřez",
+      "Na kratší hraně lepenky odměř 6 cm od každého rohu. Od obou značek veď čáru 8 cm dlouhou a konce spoj. 🧑 Dospělý výřez vystřihne.",
     ]
   - [
-      "Ohni proužky",
-      "Z listu A4 vystřihni dva stejné obdélníky 8 × 16 cm. Na každém přehni 1 cm podél krátké hrany do pravého úhlu. Zůstane viset 15 cm papíru.",
+      "Ustřihni záclony",
+      "Začni v rohu papíru A4. Narýsuj vedle sebe dva obdélníky 8 × 16 cm a vystřihni je. Přilož je na sebe. Jsou stejné?",
     ]
   - [
-      "Přilep ohyby",
-      "Zasuň proužky do výřezu. Ohyby polož na lepenku shora, levý doleva a pravý doprava. Přelep každý ohyb páskou po délce. Páska nesmí viset do mezery.",
+      "Ohni horní okraj",
+      "Na krátkém okraji odměř 1 cm a narýsuj čáru. Přilož k ní pravítko a okraj ohni do pravého úhlu. Stejně ohni druhou záclonu.",
     ]
   - [
-      "Nech je viset",
-      "🧑 Dospělý drží rám vodorovně asi 22 cm nad stolem. Počkej, až se papíry ustálí. Ověř, že visí vedle sebe 5 cm od sebe a nedotýkají se stolu. Tipni změnu při fouknutí z větší výšky. Nech rám vodorovně, ustal papír a foukni stejně krátce. Porovnej mezery.",
+      "Zatiž lepenku",
+      "Polož lepenku na stůl výřezem k sobě. Vysuň ji 10 cm přes hranu stolu. Na zadní půlku dej těžkou knihu. Drží lepenka rovně, když ji pustíš?",
     ]
+  - [
+      "Přilep záclonu",
+      "Nalep shora na ohyb 6 cm pásky. Kousek šířky nech přečnívat ven. Spusť záclonu výřezem dolů, až se ohyb opře o lepenku vedle výřezu. Přitlač pásku. Druhou záclonu přilep naproti, ohybem na druhou stranu.",
+    ]
+  - [
+      "Změř mezeru a foukni",
+      "Počkej, až se záclony uklidní. Dole mají být 5 cm od sebe. Stůj na zemi, skloň se nad výřez a jednou krátce foukni dolů. Dívej se přitom výřezem na dolní okraje záclon. Řádek C zapiš, až zase klidně visí. Odlepila se záclona nebo se ti točí hlava? Přestaň.",
+    ]
+checks:
+  - [Záclony visí šikmo a dotýkají se., Odlep pásku. Srovnej ohyb s hranou výřezu a přilep ho znovu.]
+  - [Lepenka padá přes hranu stolu., Polož těžkou knihu na zadní půlku lepenky.]

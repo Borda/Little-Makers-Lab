@@ -1,33 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <circle cx="51" cy="72" r="39" fill="#FAC151" stroke="#153449" stroke-width="2"/>
-  <circle cx="51" cy="72" r="3" fill="white" stroke="#153449" stroke-width="2"/>
-  <circle cx="74.4" cy="72" r="3" fill="white" stroke="#153449" stroke-width="2"/>
-  <path d="M51 24V37M74.4 24V37M51 30H74.4" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="63" y="23" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">1,5 cm</text>
-  <text x="51" y="136" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">Ø 5 cm</text>
-  <rect x="153" y="33" width="187" height="23.8" fill="#ED596B" stroke="#153449" stroke-width="2"/>
-  <circle cx="170" cy="45" r="3" fill="white" stroke="#153449" stroke-width="2"/>
-  <circle cx="323" cy="45" r="3" fill="white" stroke="#153449" stroke-width="2"/>
-  <text x="246" y="26" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">11 × 1,4 cm</text>
-  <text x="172" y="80" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">1 cm</text>
-  <text x="325" y="80" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">1 cm</text>
-  <path d="M153 59V65M170 59V65M153 62H170M323 59V65M340 59V65M323 62H340" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="153" y="116" width="153" height="23.8" fill="#1C62A4" stroke="#153449" stroke-width="2"/>
-  <circle cx="170" cy="128" r="3" fill="white" stroke="#153449" stroke-width="2"/>
-  <circle cx="229.5" cy="128" r="3" fill="white" stroke="#153449" stroke-width="2"/>
-  <circle cx="263.5" cy="128" r="3" fill="white" stroke="#153449" stroke-width="2"/>
-  <text x="230" y="108" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">9 × 1,4 cm</text>
-  <text x="130" y="165" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">1 cm</text>
-  <path d="M153 143V149M170 143V212M229.5 143V176M263.5 143V212M153 146H170M170 175H229.5M170 208H263.5" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="201" y="170" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">3,5 cm</text>
-  <text x="221" y="203" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">5,5 cm</text>
-  <circle cx="35" cy="162" r="8.5" fill="#BE884C" stroke="#153449" stroke-width="2"/>
-  <circle cx="60" cy="162" r="8.5" fill="#BE884C" stroke="#153449" stroke-width="2"/>
-  <circle cx="35" cy="186" r="8.5" fill="#BE884C" stroke="#153449" stroke-width="2"/>
-  <circle cx="60" cy="186" r="8.5" fill="#BE884C" stroke="#153449" stroke-width="2"/>
-  <circle cx="35" cy="162" r="1.6" fill="white" stroke="#153449" stroke-width="2"/>
-  <circle cx="60" cy="162" r="1.6" fill="white" stroke="#153449" stroke-width="2"/>
-  <circle cx="35" cy="186" r="1.6" fill="white" stroke="#153449" stroke-width="2"/>
-  <circle cx="60" cy="186" r="1.6" fill="white" stroke="#153449" stroke-width="2"/>
-  <text x="48" y="213" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">Ø 1 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226" stroke-linecap="round" stroke-linejoin="round">
+  <title>Glue the angle scale with its cross on B and its edge on the line</title>
+  <path d="M200.0 207.0L398.0 207.0L398.0 63.0L200.0 63.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M200.0 171.0H398.0" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M250.4 171.0H257.6M254.0 167.4V174.6" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M344.00 171.00L266.13 137.94A84.6 84.6 0 0 1 382.70 95.77L382.70 171.00Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M285.54 137.25A67.5 67.5 0 0 1 367.09 107.57" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M365.55 111.80L367.09 107.57M354.94 108.96L355.72 104.53M344.00 108.00L344.00 103.50M333.06 108.96L332.28 104.53M322.45 111.80L320.91 107.57M312.50 116.44L310.25 112.54M303.50 122.74L300.61 119.29M295.74 130.50L292.29 127.61M289.44 139.50L285.54 137.25" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M340.4 171.0H347.6M344.0 167.4V174.6" fill="none" stroke="#153449" stroke-width="2"/>
+  <text data-role="part" x="254" y="160" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <text data-role="part" x="370" y="199" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
+  <path d="M92.00 150.00L17.59 118.41A80.84 80.84 0 0 1 128.98 78.11L128.98 150.00Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M36.14 117.75A64.5 64.5 0 0 1 114.06 89.39" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M112.59 93.43L114.06 89.39M102.45 90.71L103.20 86.48M92.00 89.80L92.00 85.50M81.55 90.71L80.80 86.48M71.41 93.43L69.94 89.39M61.90 97.87L59.75 94.14M53.30 103.88L50.54 100.59M45.88 111.30L42.59 108.54M39.87 119.90L36.14 117.75" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M88.6 150.0H95.4M92.0 146.6V153.4" fill="none" stroke="#153449" stroke-width="2"/>
+  <g data-symbol="actions/glue" transform="translate(38 40) scale(0.8 0.8)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
+<path fill="none" d="M11 24L24 11M11 39L39 11M12 53L53 12M25 53L53 25M40 53L53 40" stroke="#3DB574" stroke-width="3.4"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="#FFFFFF"/>
+<path d="M44.4 31.5Q46.5 36 45.3 39A13.5 13.5 0 0 1 22.5 46.5Q33 48.5 39 42.5Q43.2 38 44.4 31.5Z" fill="#CDE6D6"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="none" stroke="#1F6B45"/>
+<path fill="none" d="M23.5 35Q24 31.5 26.4 27.8" stroke="#A9E5C3" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end actions/glue -->
+  </g>
+  <path d="M146 110L186 110M176.9 103.8L186 110L176.9 116.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g>
+    <circle cx="344" cy="171" r="11" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+    <circle cx="344" cy="171" r="11" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  </g>
 </svg>

@@ -1,27 +1,30 @@
 title: Geological core sample
-question: 🔮 Predict – Where is green under the blue?
+question: 🔮 Predict – Where is green hiding under the blue?
 materials:
-  - item: 🟤 Soft modelling clay in 4 colours
-  - item: 🥤 3 clear straws
+  - item: 🟤 Soft modelling clay
+    detail: 4 colours, 35 mm balls
+  - item: 🥤 4 pieces of clear straw
     detail: 5 cm long, Ø 10 mm
   - item: 📄 1 sheet of paper
+    detail: A4
 tools:
   - item: 📏 Ruler
-  - item: ✂️ Scissors for an adult
-  - item: 🖍️ Coloured pencils
+  - item: ✂️ Scissors
+  - item: 🌈 Coloured pencils
 steps:
-  - Make blue and brown slabs as shown, plus 2 yellow and 1 green square, 3 × 3 cm. All about 7 mm thick.
-  - 🧑 An adult hides the row of squares between the slabs on paper, blue up. Guess A, B or C.
-  - 🧑 At A, push straight to the paper, twist and lift. Use new straws at B and C.
-  - ✅ Draw each core’s colours from blue down. Was your guess right? Choose a display core.
+  - Shape a blue and a brown slab. Add 2 yellow squares and 1 green.
+  - Turn away. 🧑 An adult hides the squares between the slabs and wraps the sides in paper. Turn back. Mark A, B, C. Put a cross by your guess.
+  - Start at your cross and hold the model. Push the straw straight down to the paper. Turn and lift it. If it bends, stop. Use a new one each time.
+  - ✅ Draw the colours in the straws from blue down. Unwrap the sides. Where was green?
 rows: [Drill site, Guess for green, Core colours]
-variants: [A · left, B · middle, C · right]
-reason: The straw lifts layers in the order they lie. A core shows only the spot below it, so engineers drill many times.
-help: Use age-appropriate clay. Cut the straw smooth. Keep it out of mouths. Stop if it bends. Wash hands.
+variants: [A, B, C]
+reason: The straw cuts a cylinder from the layers right below it, so they stay in order. Only a hole above green brings it up. Was your guess right? You core an apple the same way.
+help: Cut the straw into 4 pieces beforehand and smooth the ends. Choose clay by age. Wash hands afterwards.
 challenges:
-  - Show the core with green.
-  - Where was the middle layer the same?
-  - Predict two matching cores. Count matching layers.
+  child: Measure blue in every straw. How many mm do they differ by?
+  teen: Drill with the fourth straw on the edge of green. First draw your guess.
+easier: A younger helper picks where to drill and calls out colours.
+next: You can find layers. Now sort grains by size!
 how: 🛠️ Build a model of the ground
 why: 💡 Read a core
 test: 🧪 Try three drill sites
@@ -30,17 +33,22 @@ gap: Slab size
 construction:
   - [
       "Shape five pieces",
-      "Make a blue and a brown slab, each 9 × 3 cm. Add two yellow and one green square, each 3 × 3 cm. Check from the side that all are about 7 mm thick.",
+      "Warm the balls in your hands and flatten them. Make a blue and a brown slab, 9 × 3 cm, two yellow squares and one green, 3 × 3 cm. Straighten the edges with a ruler. Measure 7 mm from the side. A little clay will be left over.",
     ]
   - [
-      "Prepare straws and paper",
-      "🧑 An adult cuts three 10 mm straws to 5 cm and smooths the ends. Lay paper on the table, straws beside it. Keep them out of your mouth.",
+      "Cut a strip and turn away",
+      "Cut a strip 2 cm wide along the long side of the paper. Fold the rest in half and lay it on the table. Turn away. 🧑 On the paper an adult stacks the brown slab, the squares in a secret order and the blue slab. They wrap the strip round the sides.",
     ]
   - [
-      "Hide the green square",
-      "🧑 Turn away. An adult puts the brown slab on the paper, the squares on it in a secret order with no gaps, and the blue slab on top. The picture shows one order.",
+      "Mark three spots",
+      "Turn back and look from above. Divide the blue slab into three 3 cm parts with a coloured pencil. Press a dot into the middle of each and write A, B, C. You will drill here. Keep straws out of your mouth.",
+    ]
+checks:
+  - [
+      "The straw has bent",
+      "Stop pushing and take the fourth straw. Hold it lower, closer to the blue slab, and push straight down.",
     ]
   - [
-      "Find the drilling sites",
-      "Look from above. Divide the blue slab into three 3 cm parts. Dot A, B and C in the middle of each. Guess where green is. 🧑 Drill with an adult. Stop if a straw bends.",
+      "Brown is missing from the straw",
+      "The straw did not reach the paper. Put it back in the same hole, push down to the paper and turn it again.",
     ]

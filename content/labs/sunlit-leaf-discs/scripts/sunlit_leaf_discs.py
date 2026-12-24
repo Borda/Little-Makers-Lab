@@ -162,9 +162,9 @@ def _leaf(d, cx, cy, finish, rib):
             x, y = i * pitch, j * pitch
             if abs(y) >= clear and abs(y) + margin <= half(x) and abs(x) <= length / 2 - margin:
                 count += 1
-    needed = d["discs_per_glass"]
-    if count < needed:
-        raise ValueError(f"One leaf gives {count} punch positions, {needed} needed")
+    needed = d["discs_cut"]
+    if 2 * count < needed or needed < 2 * d["discs_per_glass"]:
+        raise ValueError(f"Two leaves give {2 * count} punch positions, {needed} needed to fill both glasses")
     return leaf, count
 
 
@@ -188,7 +188,7 @@ def _syringe(d, x0, y, glass, plastic):
     disc = d["disc_diameter"]
     if not d["syringe_tip_bore"] < disc < 2 * r:
         raise ValueError("A disc must pass the open barrel but not the tip bore")
-    discs = d["discs_per_glass"] * 2 * pi * (disc / 2) ** 2 * d["disc_thickness"]
+    discs = d["discs_cut"] * pi * (disc / 2) ** 2 * d["disc_thickness"]
     room = d["syringe_ml"] - load - discs
     if room < 8:
         raise ValueError("Leave at least 8 ml of draw for the vacuum")
@@ -223,7 +223,7 @@ def assemble() -> None:
     shader = led.node_tree.nodes.get("Principled BSDF")
     shader.inputs["Emission Color"].default_value = (1, 0.96, 0.85, 1)
     shader.inputs["Emission Strength"].default_value = 18
-    table = material("Slate blue table", (0.095, 0.19, 0.29), (5, 5, 5), 0.013)
+    table = material("Slate blue table", (0.22, 0.38, 0.5), (5, 5, 5), 0.013)
 
     a, b = -d["spacing"] / 2, d["spacing"] / 2
     discs = []
@@ -232,8 +232,12 @@ def assemble() -> None:
         reach = _discs(d, cx, green)
         discs.append(reach)
     depth = level - d["wall"]
+    if not isclose(level, d["ruler_level"], abs_tol=0.05) or 2 * d["solution_ml"] > d["mix_ml"]:
+        raise ValueError(
+            f"The water stands {level:.2f} cm above the table or the jug holds too little for both glasses"
+        )
     print(
-        f"Two glasses, each {d['solution_ml']:g} ml of soda water {depth:.2f} cm deep in {capacity:.0f} ml, "
+        f"Two glasses, each {d['solution_ml']:g} ml of soda water {depth:.2f} cm deep in {capacity:.0f} ml, {level:.2f} cm above the table, "
         f"{d['discs_per_glass']} discs each lie within {max(discs):.2f} cm of the centre"
     )
 
@@ -255,6 +259,6 @@ def assemble() -> None:
     )
     box("Table", (0, 0, -1), (140, 130, 2), table, 0.1)
     target = (-5, 0, 10)
-    light((-30, -24, 30), target, 9000, 16)
-    light((16, 14, 26), target, 6500, 14)
+    light((-30, -24, 30), target, 17000, 16)
+    light((16, 14, 26), target, 12000, 14)
     light((20, -26, 12), target, 3000, 12)

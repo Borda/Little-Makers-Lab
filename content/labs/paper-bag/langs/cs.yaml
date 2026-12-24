@@ -1,44 +1,60 @@
 title: Papírová taška na jeden výdech
-question: 🔮 Odhadni – Ze které mezery se taška zvedne nejvýš?
+question: 🔮 Odhadni – Odkud zvedneš tašku nejvýš, z 2, 8, nebo 15 cm?
 materials:
-  - item: 📄 Lehká papírová taška
+  - item: 🛍️ Lehká papírová taška
     detail: 18 × 27 cm, se sklady
-  - item: 🟨 Páska
+  - item: 🟨 Páska a 📄 proužek čtvrtky
+    detail: 3 × 18 cm
 tools:
   - item: 📏 2 pravítka
     alternative: metr a pravítko
+  - item: 📦 Krabice
+    detail: vysoká aspoň 12 cm
+  - item: ✏️ Tužka a ✂️ nůžky
 steps:
-  - Doma bez průvanu polož tašku na bok. Spodní okraj otvoru přilep ke stolu.
-  - 🧑 Popros dospělého, ať drží horní okraj 4 cm nad stolem a pravítko svisle u dna tašky.
-  - Foukni jednou jemně do středu otvoru z 2 cm. Pak stejně z 8 cm a z 15 cm. Ústy se tašky nedotýkej.
-  - ✅ Zapiš největší výšku u dna. Mezi pokusy tašku polož naplocho.
-rows: [Od úst k otvoru, Můj tip (cm), Výška (cm)]
+  - Slož branku širokou 6 cm a vysokou 4 cm.
+  - Polož tašku na čistou podlahu. Dej branku do otvoru. Přilep patky i oba okraje otvoru.
+  - Přilep pravítko na krabici, nulou dolů. Postav ho vedle dna tašky.
+  - Lehni si a foukni jednou jemně do branky z 2 cm. Tašky se ústy nedotýkej. 🧑 Dospělý přečte výšku dna. ✅ Zapiš ji, tašku splácni a zkus 8 a 15 cm. Točí se ti hlava? Přestaň.
+rows: [Mezera od úst, Můj tip (cm), Výška (cm)]
 variants: [2 cm, 8 cm, 15 cm]
-reason: Proud z úst táhne s sebou i okolní vzduch, a tak do tašky vteče víc vzduchu, než kolik vydechneš. Z velké dálky se proud rozptýlí a otvor mine. Stejně táhne vzduch za sebou větrák.
-help: Použijte jen papír, držte ústí a odečítejte ze strany. Taška patří na stůl. Při závrati skončete.
+reason: Proud z úst táhne s sebou i okolní vzduch, a tak do tašky vteče víc vzduchu, než kolik vydechneš. Zdálky část proudu tašku mine. Vyšel ti tip? Vzduch strhává i větrák. Najdeš ho doma?
+help: Dívejte se vleže ze strany, kam až vystoupí dno tašky. Použijte jen papír, nikdy plast. Taška nepatří na hlavu. Při závrati skončete.
 challenges:
-  - Ohlas přiblížení k čárce.
-  - O kolik cm se liší dva nejbližší výsledky?
-  - Tipni výšku podruhé.
+  child: Najdi největší mezeru, ze které se taška ještě pohne. Kolik je to cm?
+  teen: Vyrob branku širokou jen 3 cm. Tipni tři nové výšky a změř je. Co se změnilo?
+easier: Drž otvor tašky rukou. Foukni zblízka a pak zdálky. Kdy poskočí víc?
+next: Dech zvedl tašku. Rozhýbe ťuknutí papírek?
 how: 🛠️ Připrav tašku
 why: 💡 Co vletělo do tašky?
 test: 🧪 Tipni výšku na pravítku
 improve: 🚀 Zpřesni pokus
-gap: Zkoušené mezery
+gap: Výška branky
 construction:
   - [
-      "Polož tašku na bok",
-      "Na stole bez průvanu rozlož lehkou papírovou tašku 18 × 27 cm. Otevřený konec otoč k sobě. Urovnej oba boční sklady a zkontroluj, že dno je zavřené.",
+      "Slož branku",
+      "Ustřihni proužek čtvrtky 3 × 18 cm. Od kraje si označ 2, 6, 12 a 16 cm. U 6 a 12 cm ohni nožky dolů. U 2 a 16 cm ohni patky ven. Stojí branka sama?",
     ]
   - [
-      "Přichyť spodní okraj",
-      "Nadzvedni horní okraj otvoru. Dvěma kousky pásky přilep spodní okraj ke stolu kousek od rohů. Zkus rozevřít oba boční sklady. Zůstaly volné?",
+      "Uvolni sklady",
+      "Tašku jednou celou rozevři. Pak ji zase splácni a urovnej boční sklady. Polož ji na čistou podlahu otvorem k sobě. Složené dno patří nahoru.",
     ]
   - [
-      "Nastav otvor",
-      "🧑 Dospělý přidrží horní okraj 4 cm nad stolem. U zavřeného dna postaví pravítko svisle, nulou na stůl. Zkontroluj, že se taška o pravítko neopírá.",
+      "Postav branku do otvoru",
+      "Jednou rukou nadzvedni horní okraj otvoru. Druhou postav branku doprostřed, na spodní stranu tašky. Srovnej ji s okrajem.",
     ]
   - [
-      "Odměř vzdálenost",
-      "Druhé pravítko polož vedle otvoru nulou u jeho kraje. Najdi 2, 8 a 15 cm směrem k sobě. U každé značky můžeš mířit na střed otvoru bez dotyku ústy. Vyber odstup a tipni tři výšky. Dospělý drží ústí v 4 cm. Vždy tašku polož naplocho a jemně foukni jednou.",
+      "Přilep okraje",
+      "Na každou patku dej kousek pásky. Přilep s ní i spodní okraj k podlaze. Třetí kousek ohni přes horní okraj a přilep ho k brance. Zůstaly boční sklady volné?",
     ]
+  - [
+      "Postav pravítko",
+      "Přilep pravítko svisle na krabici, nulou dolů. Postav krabici vedle dna tašky. Nech mezi nimi mezeru 1 cm, ať se taška může volně zvednout.",
+    ]
+  - [
+      "Odměř mezeru a foukni",
+      "Druhé pravítko polož před tašku, nulou k otvoru. Lehni si, bradu dej na podlahu a rty nastav na 2 cm. Foukni jednou jemně. 🧑 Dospělý přečte ze strany nejvyšší výšku dna. Zapiš ji. Splácni tašku u dna a v klidu se nadechni. Pak zkus 8 cm a 15 cm.",
+    ]
+checks:
+  - [Branka se naklání., Narovnej nožky a patky přilep znovu.]
+  - [Taška se opírá o pravítko., "Odsuň krabici, ať zbude mezera 1 cm. Foukni znovu."]

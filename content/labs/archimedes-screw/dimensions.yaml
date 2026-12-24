@@ -1,4 +1,4 @@
-# Centimetres. A 1.5 l PET bottle wound with clear tubing rests in a bowl on a tray, top end over a catch box; a cup measures the catch.
+# Centimetres. A 1.5 l PET bottle wound with clear tubing rests in a bowl on a tray, top end over a catch box with a card triangle behind it; a cup measures the catch.
 bottle_radius: 4.5
 foot: 0.7
 wall_start: 2
@@ -33,6 +33,8 @@ cup_height: 9
 cup_gap: 0.5
 catch: [16, 12]
 catch_height: 6
+# The card triangle taped upright to the far side of the box shows the tilt.
+guide: [14, 9.8]
 drip_sweep: 60
 tray: [44, 28]
 tray_rim: 2

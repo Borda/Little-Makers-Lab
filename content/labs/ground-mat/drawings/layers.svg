@@ -1,23 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="135" viewBox="0 0 500 135">
-  <defs>
-    <g id="bowl" stroke="#153449" stroke-width="3" stroke-linejoin="round">
-      <path d="M27 30H119L111 64H35Z" fill="#AFDDE7"/>
-      <path d="M48 44H64V61H48ZM77 44H93V61H77Z" fill="#E2F5FF" stroke="#5396B3" stroke-width="2.5"/>
-      <path d="M35 64H111" fill="none" stroke="#218B9C" stroke-width="6"/>
-      <rect x="23" y="24" width="99" height="8" rx="4" fill="#D4F1F4"/>
-    </g>
-  </defs>
-  <path d="M9 85H491V96H9Z" fill="#B7CCD3" stroke="#667A83" stroke-width="3"/>
-  <use xlink:href="#bowl" x="10" y="18"/>
-  <path d="M188 68H321V84H188Z" fill="#E6B473" stroke="#79562E" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M194 76l7-5 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-10 7 10 7-5" fill="none" stroke="#996533" stroke-width="2"/>
-  <use xlink:href="#bowl" x="180"/>
-  <path d="M359 68H491V84H359Z" fill="#F08C71" stroke="#813E2F" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M369 75h3m12 4h3m12-5h3m12 5h3m12-5h3m12 5h3m12-5h3m13 5h3" stroke="#B34B3A" stroke-width="3" stroke-linecap="round"/>
-  <use xlink:href="#bowl" x="351"/>
-  <g fill="#1C62A4">
-    <text x="83" y="130" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">A</text>
-    <text x="253" y="130" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
-    <text x="424" y="130" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">C</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 106" stroke-linecap="round" stroke-linejoin="round">
+  <title>The three bowls cut open from the side</title>
+  <rect x="5" y="66" width="490" height="11" rx="2" fill="#C3D3DA" stroke="#4A6273" stroke-width="2"/>
+  <path d="M49.2 28.8H160.8L154.6 66.0H55.4Z" fill="#DDF3F3" stroke="#0B5A55" stroke-width="2.5"/>
+  <rect x="72.8" y="34.2" width="29.8" height="29.8" rx="3" fill="#F2FAFD" stroke="#7FA9BF" stroke-width="2"/>
+  <rect x="107.5" y="34.2" width="29.8" height="29.8" rx="3" fill="#F2FAFD" stroke="#7FA9BF" stroke-width="2"/>
+  <rect x="47.3" y="24.5" width="115.3" height="5.6" rx="2" fill="#D9EEF1" stroke="#4A6273" stroke-width="2"/>
+  <rect x="188" y="53.6" width="124" height="12.4" rx="0" fill="#E6B473" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M190.5 56.1L197.9 63.5L205.4 56.1L212.8 63.5L220.2 56.1L227.7 63.5L235.1 56.1L242.6 63.5L250.0 56.1L257.4 63.5L264.9 56.1L272.3 63.5L279.8 56.1L287.2 63.5L294.6 56.1L302.1 63.5L309.5 56.1" fill="none" stroke="#8F4A26" stroke-width="1.6"/>
+  <path d="M194.2 16.4H305.8L299.6 53.6H200.4Z" fill="#DDF3F3" stroke="#0B5A55" stroke-width="2.5"/>
+  <rect x="217.8" y="21.8" width="29.8" height="29.8" rx="3" fill="#F2FAFD" stroke="#7FA9BF" stroke-width="2"/>
+  <rect x="252.5" y="21.8" width="29.8" height="29.8" rx="3" fill="#F2FAFD" stroke="#7FA9BF" stroke-width="2"/>
+  <rect x="192.3" y="12.1" width="115.3" height="5.6" rx="2" fill="#D9EEF1" stroke="#4A6273" stroke-width="2"/>
+  <rect x="333" y="53.6" width="124" height="12.4" rx="0" fill="#F08C71" stroke="#9C2F22" stroke-width="2"/>
+  <circle cx="339.2" cy="57.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="348.5" cy="62.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="357.8" cy="57.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="367.1" cy="62.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="376.4" cy="57.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="385.7" cy="62.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="395" cy="57.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="404.3" cy="62.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="413.6" cy="57.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="422.9" cy="62.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="432.2" cy="57.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="441.5" cy="62.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <circle cx="450.8" cy="57.3" r="2" fill="#FFE3DB" stroke="none" stroke-width="0"/>
+  <path d="M339.2 16.4H450.8L444.6 53.6H345.4Z" fill="#DDF3F3" stroke="#0B5A55" stroke-width="2.5"/>
+  <rect x="362.8" y="21.8" width="29.8" height="29.8" rx="3" fill="#F2FAFD" stroke="#7FA9BF" stroke-width="2"/>
+  <rect x="397.5" y="21.8" width="29.8" height="29.8" rx="3" fill="#F2FAFD" stroke="#7FA9BF" stroke-width="2"/>
+  <rect x="337.3" y="12.1" width="115.3" height="5.6" rx="2" fill="#D9EEF1" stroke="#4A6273" stroke-width="2"/>
+  <text data-role="part" x="105" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">A</text>
+  <text data-role="part" x="250" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
+  <text data-role="part" x="395" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">C</text>
 </svg>

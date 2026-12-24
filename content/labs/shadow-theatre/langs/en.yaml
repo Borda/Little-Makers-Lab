@@ -3,25 +3,27 @@ question: 🔮 Predict – How many ears will the bear’s shadow show if it tur
 materials:
   - item: 📄 1 thin sheet of white A4 paper
   - item: 🧸 1 sitting teddy
-    detail: about 10 cm
+    detail: about 10 cm
     alternative: toy rabbit
 tools:
   - item: 🔦 1 AA battery torch
     detail: with a wide beam
-  - item: 📏 30 cm ruler and ✏️ pencil
+  - item: 📏 30 cm ruler and ✏️ pencil
 steps:
-  - ↪️ Lay the paper sideways. Fold 4 cm at each end to a right angle. Stand the screen on a table in a dim room.
-  - 🧑 An adult lights the screen from 30 cm away. Leave the torch in place. Never aim at anyone’s eyes.
-  - 📏 Sit the bear between the torch and the screen, 8 cm from the paper. Look from the other side of the paper, where you see only the shadow.
-  - Choose how your teddy comes on stage. 🔄 Guess the ear count for each pose. Turn only the bear, in place. Count and record the ears in each shadow. Did the viewer guess the animal?
-rows: [To screen, My guess, Ears seen]
+  - ↪️ Lay the paper sideways. Fold over a palm-wide strip, about 6 cm, on the left and right.
+  - Open the strips like doors. Stand the screen on an indoor table. Does it stay up?
+  - 📏 Push the ruler to the screen from behind. Sit the bear on 8 cm, facing the paper. 🧑 In a dim room, an adult lights the paper from the ruler’s end. Don’t look into the light.
+  - Choose a pose and guess the ears. 🔄 Turn the bear on the spot. Sit facing the doors. How many ears?
+rows: [Bear, My guess, Ears in shadow]
 variants: [Facing it, Halfway, Sideways]
-reason: The bear blocks light. When one ear is behind the other, their shadows overlap. Which guesses were right?
-help: Check the battery cover. Switch off if the screen falls or the light dazzles.
+reason: The bear stops light, so a shadow forms behind it. Lined-up ears share one shadow. Were you right? When does a mug’s shadow lose its handle?
+help: Check the battery cover. Stop the torch rolling. Never shine it at eyes. Switch off if it dazzles or if the screen falls.
 challenges:
-  - Act out a greeting. Ask your audience to guess the animal from its shadow.
-  - Measure the shadow head's width. How many cm does it change when turned?
-  - Guess where the second ear will vanish. Start facing forward and turn in small steps. Keep the torch and gap fixed.
+  young: Hide another toy behind the screen. Who can name it from its shadow?
+  child: Measure the head’s width in the shadow. By how many cm do the facing and sideways views differ?
+  teen: Guess where the second ear vanishes. Start facing the screen. Turn bit by bit.
+easier: Start without the bear. What shadow can your hand make on the screen?
+next: What if the bear steps towards the torch?
 how: 🛠️ Build the theatre
 why: 💡 Understand the shadow
 test: 🧪 Test three poses
@@ -29,18 +31,32 @@ improve: 🚀 Improve the show
 gap: From torch lens to screen
 construction:
   - [
-      "Mark two folds",
-      "Lay the thin A4 sheet landscape. Mark 4 cm from each end along the top and bottom edges. Join the two marks on the left, then the two on the right.",
+      "Fold two strips",
+      "Lay the paper sideways. Put your palm on its left side. Fold over a strip that wide, about 6 cm. Rub the fold with a finger. Do the same on the right.",
     ]
   - [
-      "Stand the screen up",
-      "Fold both side strips up at right angles along the ruler. Stand the paper on its long edge with the flaps towards the audience. Let go to check it stands on its own.",
+      "Open the doors",
+      "Open both strips halfway, like doors. Stand the paper on the table on its long edge. Let go. Does the screen stand alone?",
     ]
   - [
-      "Make room for the torch",
-      "Measure 30 cm along the table from the centre of the screen away from the audience. The lens goes here. 🧑 An adult checks the battery cover and lays the torch facing the screen.",
+      "Push up the ruler",
+      "Go behind the screen, where there are no doors. Lay the ruler on the table with zero at the paper. Does it point from the middle of the screen straight to you?",
     ]
   - [
       "Seat the bear",
-      "Measure 8 cm from the screen towards the torch. Sit the bear here facing the screen, in line with the lens. 🧑 An adult shines the torch at the paper. Walk around to the other side of the paper. Can you see just the shadow? Switch off if dazzled or the screen falls.",
+      "Find number 8 on the ruler. Sit the bear on it, facing the paper. Leave the ruler under it. Is the bear sitting straight?",
     ]
+  - [
+      "Light the stage",
+      "🧑 An adult lays the torch with its lens at the end of the ruler and lights it in a dim room. Never look into the light. Can you see a shadow on the paper?",
+    ]
+  - [
+      "Turn and count",
+      "Write down your guess. Turn only the bear, still sitting on number 8. Walk around the table and sit in front of the doors. Count the ears in the shadow and write them down. Then try the next pose.",
+    ]
+checks:
+  - [
+      "The screen falls over",
+      "Open the doors only halfway, square to the screen. The whole bottom edge should rest on the table.",
+    ]
+  - ["You can hardly see the shadow", "Switch off the lamp and close the curtains. Then look again."]

@@ -62,7 +62,6 @@ def assemble() -> None:
     paper = material("Warm paper", (0.90, 0.80, 0.60), (17, 15, 20), 0.011)
     orange = material("Orange card", (0.97, 0.48, 0.10), (16, 16, 20), 0.009)
     violet = material("Felt-tip violet", (0.064, 0.026, 0.11), (20, 20, 20), 0.002)
-    teal = material("Arrow ink", (0.025, 0.22, 0.26), (18, 19, 20), 0.003)
     surface = material("Mauve tabletop", (0.24, 0.25, 0.36), (11, 12, 12), 0.010)
 
     width, depth = d["sheet_width"], d["sheet_depth"]
@@ -84,21 +83,19 @@ def assemble() -> None:
     for start, end in [
         ((-rail, y), (-6, y)),
         ((-rail, y), (-rail, near)),
-        ((-rail, near), (-0.55, near)),
+        ((-rail, near), (-0.5, near)),
         ((rail, y), (rail, near)),
-        ((rail, near), (0.55, near)),
-        ((-0.55, near - 0.56), (-0.55, near + 0.56)),
-        ((0.55, near - 0.34), (0.55, near + 0.34)),
-        ((-1.6, near - 0.76), (-0.94, near - 0.76)),
-        ((-1.27, near - 1.09), (-1.27, near - 0.43)),
-        ((0.95, near - 0.76), (1.61, near - 0.76)),
+        ((rail, near), (0.5, near)),
+        ((-0.5, near - 1), (-0.5, near + 1)),
+        ((0.5, near - 0.5), (0.5, near + 0.5)),
+        ((-1.95, near - 1.1), (-1.25, near - 1.1)),
+        ((-1.6, near - 1.45), (-1.6, near - 0.75)),
+        ((1.25, near - 1.1), (1.95, near - 1.1)),
     ]:
         plan_stroke("Circuit ink", start, end, z, violet)
     resistor = [(-6, y - 0.32), (-6, y + 0.32), (-4, y + 0.32), (-4, y - 0.32), (-6, y - 0.32)]
     for start, end in pairwise(resistor):
         plan_stroke("Resistor outline", start, end, z, violet)
-    for start in [(-3.55, y + 0.87), (-1.90, y + 1.19), (-1.90, y + 0.55)]:
-        plan_stroke("Trace toward LED", start, (-1.47, y + 0.87), z, teal, 0.12)
 
     tile = box("LED paper card", (x, y, sheet_top + height / 2), (size, size, height), orange, 0.022)
     triangle, a, b = _led(tile, d, sheet_top + height + 0.013, violet)

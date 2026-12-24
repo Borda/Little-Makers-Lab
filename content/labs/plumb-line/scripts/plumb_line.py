@@ -2,7 +2,7 @@
 
 Purpose: Check the supports and the clearance for a clay weight in a tabletop plumb-line experiment.
 Scope: Work in centimetres from the prepared dimensions. Model a rigid closed box, a straight straw and a
-    stationary vertical thread. Its lower knot sits at the centre of the clay. The model assumes equilibrium
+    stationary vertical thread. Its fold sits at the centre of the clay. The model assumes equilibrium
     and cannot establish how well the tape and knots hold or how quickly the weight settles.
 Usage: Run make model plumb-line or make render plumb-line from the project root.
 Outputs: Print the two gaps for each position and leave the upright house in the Blender scene.
@@ -18,7 +18,7 @@ from studio import box, dimensions, light, material
 
 
 def _facade(house, d):
-    """Draw pencil windows and a door on the cardboard front."""
+    """Draw pencil windows, a door and the two support marks on the cardboard front."""
     pencil = material("Graphite", (0.036, 0.041, 0.056), (19, 19, 19), 0.013)
     y = -d["depth"] / 2
 
@@ -35,6 +35,9 @@ def _facade(house, d):
         stroke(x, 3, 0.13, 6)
     stroke(0, 6, 3.93, 0.13)
     stroke(1.2, 2.8, 0.4, 0.2)
+    # The book reaches each of these marks at the bottom edge.
+    for side in (1, -1):
+        stroke(side * (d["width"] / 2 - d["overlap"]), 0.7, 0.16, 1.4)
 
 
 def _roof(house, d):
@@ -108,7 +111,7 @@ def _check_fit(d, house, straw, thread, ball, book, angle, thickness):
     x = sum(p.x for p in cord) / len(cord)
     check("Thread length", top - min(p.z for p in cord), d["drop"])
     check("Thread at straw tip", min((p - Vector((x, thread.location.y, top))).length for p in tube), 0)
-    check("Knot inside clay", (min(p.z for p in clay) + low) / 2, min(p.z for p in cord))
+    check("Thread fold inside clay", (min(p.z for p in clay) + low) / 2, min(p.z for p in cord))
     check("Ball centred", (min(p.x for p in clay) + max(p.x for p in clay)) / 2, x)
     clearance = min(p.dot(across) for p in clay) - right
     if clearance <= 0 or min(p.z for p in clay) <= thickness or low >= top:
@@ -154,6 +157,16 @@ def assemble() -> None:
     loop.name = "Thread wrapped around straw"
     loop.parent = house
     loop.data.materials.append(yarn)
+    bpy.ops.mesh.primitive_cylinder_add(
+        radius=d["straw_diameter"] / 2 + 0.12,
+        depth=0.8,
+        rotation=(0, pi / 2, 0),
+        location=(d["width"] / 2 + d["overhang"] - 0.3, straw.location.y, straw.location.z),
+    )
+    cuff = bpy.context.object
+    cuff.name = "Tape over the knot"
+    cuff.parent = house
+    cuff.data.materials.append(bpy.data.materials["Masking tape"])
     clay = material("Red clay", (0.76, 0.034, 0.012), (5, 5, 5), 0.031)
     bpy.ops.mesh.primitive_uv_sphere_add(radius=d["clay_diameter"] / 2)
     ball = bpy.context.object

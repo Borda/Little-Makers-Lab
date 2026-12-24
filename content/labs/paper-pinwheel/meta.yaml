@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: paper-pinwheel
 views:
-  preview: { position: [19, -75, 35], target: [0, 0, 9.5], scale: 35, size: [1440, 880] }
-  lab: { position: [18, -77, 32], target: [0, 0, 10.1], scale: 38, size: [1440, 760] }
+  preview: { position: [22, -72, 26], target: [0, 0, 16.5], scale: 33, size: [1440, 880] }
+  lab: { position: [22, -74, 25], target: [0, 0, 16.6], scale: 36, size: [1440, 760] }
 minutes: 25
 age: 7–12
+next: crank-propeller
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 20 cm
+caption: 12 × 12 cm
 comparison: drawings/directions.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

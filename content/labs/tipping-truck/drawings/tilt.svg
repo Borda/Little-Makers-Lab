@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 202">
-  <g stroke="#31546a" stroke-width="4" stroke-linejoin="round">
-    <rect x="26" y="137" width="265" height="44" rx="3" fill="#6ca9be" />
-    <rect x="356" y="137" width="265" height="44" rx="3" fill="#6ca9be" />
-    <path d="M238 137v-37h53v37m277 0v-37h53v37" fill="#6ca9be" />
-    <path d="M246 108h35v14h-35zm330 0h35v14h-35z" fill="#d9edf0" stroke="none" />
-  </g>
-  <g fill="#303744">
-    <circle cx="74" cy="166" r="11" /> <circle cx="254" cy="166" r="11" />
-    <circle cx="404" cy="166" r="11" /> <circle cx="584" cy="166" r="11" />
-  </g>
-  <g stroke="#805729" stroke-width="4" stroke-linejoin="round">
-    <path d="M27 137h196v-23h-9v14H27z" fill="#e9b46b" />
-    <path d="M357 137l164-82-9-18-8 4 5 10-156 78z" fill="#e9b46b" />
-  </g>
-  <g fill="#e9698a" stroke="#953f5c" stroke-width="4">
-    <rect x="100" y="111" width="45" height="16" rx="4" />
-    <path d="M406 100l40-20-7-13-40 20z" />
-  </g>
-  <g fill="#eab956" stroke="#7c6029" stroke-width="3">
-    <path d="M22 133h17v10H22zm330 0h17v10h-17z" />
-  </g>
-  <path d="M463 60l-20 10 3-10-23 23 32-5-10-3 20-10z" fill="#196698" />
-  <path d="M522 54h31m-4 0v126m0-126-7 12m7-12 7 12m-7 114-7-12m7 12 7-12" fill="none" stroke="#196698" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M12 184h296m35 0h290" fill="none" stroke="#435668" stroke-width="4" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 160" stroke-linecap="round" stroke-linejoin="round">
+  <title>The steeper the bed, the harder the weight pulls the load along it</title>
+  <path d="M40 156H610" fill="none" stroke="#B9CDD5" stroke-width="5"/>
+  <path d="M85.0 152.0L277.0 152.0L277.0 113.6L85.0 113.6Z" fill="#6BA8D6" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M238.6 113.6L277.0 113.6L277.0 70.4L238.6 70.4Z" fill="#6FC3B4" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M246.3 90.6L269.3 90.6L265.5 77.1L246.3 77.1Z" fill="#FFFFFF" stroke="#0B5A55" stroke-width="2.4"/>
+  <circle cx="115.72" cy="132.8" r="16.8" fill="#4A5B68" stroke="#153449" stroke-width="2.4"/>
+  <circle cx="115.72" cy="132.8" r="6.72" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.68"/>
+  <circle cx="246.28" cy="132.8" r="16.8" fill="#4A5B68" stroke="#153449" stroke-width="2.4"/>
+  <circle cx="246.28" cy="132.8" r="6.72" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.68"/>
+  <path d="M85.0 113.6L225.9 83.7L222.7 68.6L218.0 69.6L220.2 80.0L84.0 108.9Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M131.0 98.9L155.4 93.7L152.6 80.6L128.2 85.8Z" fill="#5FB0EA" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M155.4 93.7L177.9 88.9L175.1 75.8L152.6 80.6Z" fill="#F47C68" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M123.9 93.55L98.54 98.94M107.8 102.8L98.54 98.94L105.4 91.71" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M385.0 152.0L577.0 152.0L577.0 113.6L385.0 113.6Z" fill="#6BA8D6" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M538.6 113.6L577.0 113.6L577.0 70.4L538.6 70.4Z" fill="#6FC3B4" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M546.3 90.6L569.3 90.6L565.5 77.1L546.3 77.1Z" fill="#FFFFFF" stroke="#0B5A55" stroke-width="2.4"/>
+  <circle cx="415.72" cy="132.8" r="16.8" fill="#4A5B68" stroke="#153449" stroke-width="2.4"/>
+  <circle cx="415.72" cy="132.8" r="6.72" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.68"/>
+  <circle cx="546.28" cy="132.8" r="16.8" fill="#4A5B68" stroke="#153449" stroke-width="2.4"/>
+  <circle cx="546.28" cy="132.8" r="6.72" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.68"/>
+  <path d="M385.0 113.6L495.3 21.0L485.4 9.3L481.8 12.4L488.5 20.4L381.9 109.9Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M418.7 79.1L437.8 63.0L429.2 52.7L410.0 68.8Z" fill="#5FB0EA" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M437.8 63.0L455.5 48.2L446.8 37.9L429.2 52.7Z" fill="#F47C68" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M410 77.62L348.5 129.2M358.5 128.2L348.5 129.2L351.2 119.6" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

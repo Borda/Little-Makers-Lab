@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: measuring-pi
 views:
   preview: { position: [-8, -37, 46], target: [0, 0, 0.45], scale: 26, size: [1440, 880] }
   lab: { position: [0, -38, 42], target: [0, 0, 0.45], scale: 25, size: [1440, 760] }
-minutes: 20
-age: 10–12
+minutes: 30
+age: 7–12
+next: clay-sections
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 / 7 / 9 cm
 comparison: drawings/diameters.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

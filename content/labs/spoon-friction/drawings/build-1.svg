@@ -1,37 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M9 195H391" fill="none" stroke="#ABC6D1" stroke-width="5"/>
-  <g transform="translate(13 86) scale(1)">
-  <path d="M0 0H120V36H0Z" fill="#326F7F" stroke="#153449" stroke-width="3"/>
-  <path d="M7 6H114V30H7Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
-  <path d="M15 15H102M15 22H82" fill="none" stroke="#BCAA8F" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two equal book stacks with a measured gap</title>
+  <path d="M17.4 181.2L370.0 181.2L370.0 146.8L17.4 146.8Z" fill="#DCE7EC" stroke="none" stroke-width="1"/>
+  <path d="M125.8 176.0L151.6 150.2L151.6 115.8L125.8 141.6Z" fill="#275866" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M31.2 176.0L125.8 176.0L125.8 141.6L31.2 141.6Z" fill="#326F7F" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M35.5 170.0L121.5 170.0L121.5 147.6L35.5 147.6Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
+  <path d="M39.8 162.2H117.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M39.8 154.5H117.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M125.8 141.6L151.6 115.8L151.6 81.4L125.8 107.2Z" fill="#275866" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M31.2 141.6L125.8 141.6L125.8 107.2L31.2 107.2Z" fill="#326F7F" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M35.5 135.6L121.5 135.6L121.5 113.2L35.5 113.2Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
+  <path d="M39.8 127.8H117.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M39.8 120.1H117.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M125.8 107.2L151.6 81.4L151.6 47.0L125.8 72.8Z" fill="#275866" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M31.2 107.2L125.8 107.2L125.8 72.8L31.2 72.8Z" fill="#326F7F" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M35.5 101.2L121.5 101.2L121.5 78.8L35.5 78.8Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
+  <path d="M39.8 93.4H117.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M39.8 85.7H117.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M31.2 72.8L125.8 72.8L151.6 47.0L57.0 47.0Z" fill="#5B97A1" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M340.8 176.0L366.6 150.2L366.6 115.8L340.8 141.6Z" fill="#275866" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M246.2 176.0L340.8 176.0L340.8 141.6L246.2 141.6Z" fill="#326F7F" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M250.5 170.0L336.5 170.0L336.5 147.6L250.5 147.6Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
+  <path d="M254.8 162.2H332.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M254.8 154.5H332.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M340.8 141.6L366.6 115.8L366.6 81.4L340.8 107.2Z" fill="#275866" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M246.2 141.6L340.8 141.6L340.8 107.2L246.2 107.2Z" fill="#326F7F" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M250.5 135.6L336.5 135.6L336.5 113.2L250.5 113.2Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
+  <path d="M254.8 127.8H332.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M254.8 120.1H332.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M340.8 107.2L366.6 81.4L366.6 47.0L340.8 72.8Z" fill="#275866" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M246.2 107.2L340.8 107.2L340.8 72.8L246.2 72.8Z" fill="#326F7F" stroke="#153449" stroke-width="2.2704"/>
+  <path d="M250.5 101.2L336.5 101.2L336.5 78.8L250.5 78.8Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
+  <path d="M254.8 93.4H332.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M254.8 85.7H332.2" fill="none" stroke="#BCAA8F" stroke-width="1.5"/>
+  <path d="M246.2 72.8L340.8 72.8L366.6 47.0L272.0 47.0Z" fill="#5B97A1" stroke="#153449" stroke-width="2.2704"/>
+  <g data-role="dimension">
+    <path d="M125.8 196L246.2 196M125.8 190L125.8 202M246.2 190L246.2 202" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="186" y="223" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">14 cm</text>
   </g>
-  <g transform="translate(13 122) scale(1)">
-  <path d="M0 0H120V36H0Z" fill="#326F7F" stroke="#153449" stroke-width="3"/>
-  <path d="M7 6H114V30H7Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
-  <path d="M15 15H102M15 22H82" fill="none" stroke="#BCAA8F" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M238.2 72.8L238.2 176M244.2 72.8L232.2 72.8M244.2 176L232.2 176" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="191.2" y="118" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">12 cm</text>
   </g>
-  <g transform="translate(13 158) scale(1)">
-  <path d="M0 0H120V36H0Z" fill="#326F7F" stroke="#153449" stroke-width="3"/>
-  <path d="M7 6H114V30H7Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
-  <path d="M15 15H102M15 22H82" fill="none" stroke="#BCAA8F" stroke-width="2"/>
-  </g>
-  <g transform="translate(267 86) scale(1)">
-  <path d="M0 0H120V36H0Z" fill="#326F7F" stroke="#153449" stroke-width="3"/>
-  <path d="M7 6H114V30H7Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
-  <path d="M15 15H102M15 22H82" fill="none" stroke="#BCAA8F" stroke-width="2"/>
-  </g>
-  <g transform="translate(267 122) scale(1)">
-  <path d="M0 0H120V36H0Z" fill="#326F7F" stroke="#153449" stroke-width="3"/>
-  <path d="M7 6H114V30H7Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
-  <path d="M15 15H102M15 22H82" fill="none" stroke="#BCAA8F" stroke-width="2"/>
-  </g>
-  <g transform="translate(267 158) scale(1)">
-  <path d="M0 0H120V36H0Z" fill="#326F7F" stroke="#153449" stroke-width="3"/>
-  <path d="M7 6H114V30H7Z" fill="#F3E7C7" stroke="#153449" stroke-width="1"/>
-  <path d="M15 15H102M15 22H82" fill="none" stroke="#BCAA8F" stroke-width="2"/>
-  </g>
-  <path d="M133 80V52H267V80" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
-  <text x="200" y="40" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" text-anchor="middle" fill="#1C62A4">14 cm</text>
-  <text x="199" y="156" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" text-anchor="middle" fill="#1C62A4">12 cm</text>
-  <path d="M149 87H157V194H149" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
 </svg>

@@ -4,14 +4,16 @@ Which water bath lets a chocolate curl leave a smear? The [ice experiment](../me
 
 ## 🧪 Family trial
 
-On a level indoor table, use a small flat-bottomed metal bowl heavy enough to stay on the bottom of a larger bowl. An adult scrapes three similar thin curls from the same unfilled milk chocolate bar with a teaspoon. Keep them at room temperature. Use a fresh curl for each bath and start with clean, dry bowls and spoon at room temperature.
+On a level indoor table, use a small flat-bottomed metal bowl heavy enough to stay on the bottom of a larger bowl. The child scrapes three similar thin curls from an unfilled milk chocolate bar onto a plate with the edge of a teaspoon. Keep them at room temperature. An adult prepares the water in advance, lets the room-temperature water stand and pours the lukewarm bath.
 
-1. Put one curl in the small bowl. Stand it in the large bowl. An adult pours cool water around it to a depth of 1 cm measured from the inside floor of the large bowl. Start timing as the water reaches the small bowl.
-2. If available, borrow a water thermometer suitable for shallow immersion. An adult takes the starting reading between the bowls, clear of the walls and base. If the sensor needs deeper water, leave the temperature column blank and use the named baths.
-3. After two minutes, make one light stroke with the back of the spoon. Count a continuous brown streak as a smear. A curl sliding intact or breaking into dry crumbs counts as no smear. Use the same hand and pressure each time.
-4. Repeat with room-temperature water, then lukewarm water. Find the coolest tested bath that produced a smear. Keep all three results even if they agree. For the challenge change only the wait to one minute.
+1. Put one curl in the small bowl. Stand it in the large bowl. Pour cool water around it to a depth of 1 cm measured from the inside floor of the large bowl. Start timing when the depth is reached.
+2. After two minutes, make one light stroke with the back of the spoon. Count a continuous brown streak as a smear. A curl sliding intact or breaking into dry crumbs counts as no smear. Use the same hand and pressure each time.
+3. Empty the large bowl. Wipe the bowls and spoon dry and leave them for three minutes to return towards room temperature.
+4. Repeat with a fresh curl in room-temperature water, then in lukewarm water. Find the coolest tested bath that produced a smear. Keep all three results even if they agree. If no bath gives a smear, repeat all three with thinner curls and never with hotter water. For the older challenge change only the wait to one minute.
 
-The smear test samples three conditions. The water reading cannot establish the temperature inside the chocolate or pinpoint its melting point. Variations in thickness, pressure and cooling of the bath can affect the outcome. The 25-minute duration and ages 7–12 are estimates. Allow approximately CZK 5–20 for the chocolate and water used, assuming household or borrowed equipment. No purchase was priced.
+The scraping, three baths, waits and drying add up to about 25 minutes.
+
+The smear test samples three conditions. It cannot establish the temperature inside the chocolate or pinpoint its melting point. Variations in thickness, pressure and cooling of the bath can affect the outcome. The 25-minute duration and ages 7–12 are estimates. Allow approximately CZK 5–20 for the chocolate and water used, assuming household or borrowed equipment. No purchase was priced.
 
 ## 🛟 Precautions
 
@@ -31,13 +33,14 @@ The static model establishes fit only. Buoyancy, heat transfer, the smear test, 
 
 ## 🔬 Checked science
 
-- Chocolate softens because its fat, cocoa butter, melts, and chocolate melts at about the temperature of the mouth.[^1][^2] The source lists crystal forms that melt anywhere from 16 to 36 °C, so a curl can soften below mouth temperature and the water reading does not give an exact melting point.
+- Chocolate softens because its fat, cocoa butter, melts, and chocolate melts at about the temperature of the mouth.[^1][^2] The source lists crystal forms that melt anywhere from 16 to 36 °C, so a curl can soften below mouth temperature and the test does not give an exact melting point.
 - Cocoa butter forms several kinds of crystals that melt at different temperatures.[^3]
 - Metals are good heat conductors, so heat from the water bath passes through the metal bowl to the curl.[^4]
 - Hot tap water can scald a child in seconds, so the bath stays at most lukewarm and an adult checks it.[^5]
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Honey race*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Softening chocolate* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Softening chocolate* and update the supporting notes.
 - **v1.1** — Add checked-science sources for melting, cocoa butter, conduction and scald safety.

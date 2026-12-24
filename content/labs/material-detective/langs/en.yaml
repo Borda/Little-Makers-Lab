@@ -1,30 +1,32 @@
 title: Material detective
-question: 🔮 Predict – How many of six home things bend, pass light or soak up a drop?
+question: 🔮 Predict – How many of 6 home things bend, pass light or soak up a drop?
 materials:
-  - item: 🩶 Foil, 🎞️ bag, 🧵 cloth
+  - item: 🩶 Foil, 🎞️ bag, 🧵 cloth, 🧾 tissue, 📦 card, 🍼 bottle plastic
     detail: 5 × 12 cm
-  - item: 🧾 Tissue, 📦 card, 🔳 bottle plastic
-    detail: 5 × 12 cm
-  - item: 💧 A little water
+  - item: 💧 Water and 📄 white paper
+    detail: 15 × 20 cm
 tools:
   - item: 🔦 Torch and 🧴 dropper
     alternative: phone torch
-  - item: 🥏 Saucer and 🥛 cup
+  - item: 🥏 Saucer, 🥛 cup and ✏️ pencil
   - item: 🗃️ 3 shoeboxes
-    detail: window, towel, raincoat
+    alternative: 3 sheets of paper
+  - item: ✂️ Scissors, 📏 ruler, 🖊️ marker
 steps:
-  - Pick a window strip and guess counts. 📏 Press each strip flat with 5 cm overhanging. Which ends droop?
-  - 🔦 Cover the torch with a strip, light up. Look at the ceiling or white paper, never the torch. Is there a light patch? Try all 6.
-  - 🧑 An adult pours water. 🧴 Put one drop on from 1 cm high. ⏳ Count to 10. Did it vanish? Try all 6.
-  - 📦 Sort the strips into the boxes window, towel, raincoat. Fits two? Pick the better one. Count the results.
+  - Note three guesses. Do each test with all 6 strips. Put the line on the table edge and press the shorter end. Does the longer end hang down?
+  - 🔦 Lay a strip on the torch. Hold white paper above it. Look only at the paper. Is there a light patch?
+  - 🧑 An adult pours water. 🧴 Put one drop on a strip from 2 cm high. ⏳ Count to 10. Did it soak in?
+  - ✏️ Draw a window, towel and raincoat on the boxes. Sort the strips by the best job. No job? Leave it out.
 rows: [Test, My guess, How many of 6]
 variants: [Bends, Lets light through, Soaks up a drop]
-reason: Water soaks in when it wets fibres and fills gaps. Smooth plastic has none, so the drop stays on top. Light passes only through what does not stop it. Was your guess right?
-help: An adult cuts the strips and rounds the corners. Help with the water. No torch in eyes. Small bits not for under-3s.
+reason: Narrow gaps between tissue fibres pull water in, so the drop soaks in. A towel does the same. Light that a strip reflects or absorbs never reaches the paper. Was your guess right?
+help: An adult cuts strips and rounds the corners. Help with the water. No torch in eyes. Small bits not for under-3s.
 challenges:
-  - Show what you will use as a window.
-  - How many strips let light through?
-  - Pick two that hold a drop. Guess and test their dry bend.
+  young: Which strip will be a toy house window? Show why.
+  child: Which test did most strips pass? By how many?
+  teen: Fold a dry tissue once, then twice. Guess when the patch vanishes.
+easier: Start with just the tissue and foil. Where does the drop hide?
+next: You know what materials do. See what holds two strips.
 how: 🛠️ Try three tests
 why: 💡 Light and water
 test: 🧪 Note the results
@@ -33,17 +35,17 @@ gap: Things × tests
 construction:
   - [
       "Prepare six strips",
-      "🧑 An adult cuts a 5 × 12 cm strip from each thing and rounds the corners. Lay the strips in a row. Are they all the same size?",
+      "🧑 An adult cuts a 5 × 12 cm strip from each thing, the bottle one along its height. They round the corners. They draw a marker line 8 cm from one end. Lay the strips in a row. Are all the lines side by side?",
     ]
   - [
       "Try bending",
-      "📏 Lay a strip on the table with 7 cm on the table and 5 cm over the edge. Press it down with a finger at the edge. Does the end hang down or stick out straight?",
+      "Lay the line exactly on the table edge. Leave the longer end outside. Press the shorter end onto the table. Does the longer end hang down or stick out straight?",
     ]
   - [
       "Try light",
-      "🔦 Stand the torch with its light up. Cover the lens with a strip on all sides. Hold the strip down with a hand. Look at the ceiling or white paper above, never the torch. Is there a light patch?",
+      "🔦 Stand the torch in a dim place with its light up. Lay a phone flat. Cover the whole light with a strip. Hold the paper a little above it, at the same height each time. Look only at the paper, never into the torch. Is there a light patch on it?",
     ]
   - [
       "Try a drop",
-      "🥏 Lay a strip on the saucer. 🧴 Put one drop on it from 1 cm high. ⏳ Count to 10. Did the drop vanish? Dry the saucer and take the next strip.",
+      "🧴 Squeeze the dropper bulb, dip the tip in water and let go. Lay a strip on the 🥏 saucer, with the plastic curved like a bowl. Squeeze the bulb gently 2 cm above the strip. ⏳ Count to 10. Is the drop still on top? Dry the saucer for the next strip.",
     ]

@@ -1,27 +1,46 @@
 title: A mat under ice
-question: 🔮 Predict – Which mat best slows melting?
+question: "🔮 Predict – You put ice in three bowls: on a tray, on card and on foam. Which will hold the least water?"
 materials:
-  - item: 🧊 12 identical ice cubes, 6 per round
-    detail: from the same mould
-  - item: 📦 Corrugated card and 🧽 a piece of dry foam camping mat
-    detail: both 10 × 10 cm, about 1 cm thick
+  - item: 🧊 14 identical ice cubes
+    detail: 6 a round, 2 extra
+  - item: 📦 Corrugated card and 🧽 dry foam camping mat
+    detail: 10 × 10 cm, about 1 cm thick
+  - item: ⭐ 3 stickers and 🟨 tape
 tools:
-  - item: 🥣 3 identical lidded plastic bowls
-    detail: flat base about 8 cm
-  - item: 🍽️ Baking tray, teaspoon and 🕒 clock
+  - item: 🥣 3 identical plastic lidded bowls
+    detail: base 8 cm
+  - item: 🍽️ Baking tray
+    detail: at least 35 × 15 cm
+  - item: 🥄 Teaspoon, 🥛 mug and 🥏 plate
+  - item: 🕒 Timer, 🖊️ marker, 🧵 towel, ✂️ scissors
 steps:
-  - Set three bowls on a room-temperature tray. Put card under B, foam under C. Guess the coldest camp.
-  - 🧑 Put 2 ice cubes in each bowl. Close the lids. ⏳ Wait 15 min in the shade.
-  - 🧑 Take out the ice. ✅ Measure each bowl’s water in teaspoons, counting halves.
-  - Empty and dry the bowls and lids. Let them and the tray reach room temperature. Move each bowl with its mat to a new spot. Use fresh ice and dry mats.
-rows: [Mat, Round 1 (tsp), Round 2 (tsp)]
-variants: [A · None, B · Card, C · Foam]
-reason: A mat lets less heat pass from tray to ice. A camping mat slows heat loss from your sleeping bag to the ground.
-help: At home, help with ice and water. Dry spills. If all the ice in a bowl melts, repeat both rounds with less time.
+  - "Stand the bowls on the tray: A on metal, B on card, C on foam. Write guesses 1–3 in the table (1 = least)."
+  - Spoon 2 ice cubes into each bowl. Close the lids and start the timer. ⏳ Wait 20 minutes.
+  - 🧑 An adult lifts out the ice. ✅ Pour the water into the teaspoon. Write down full and half spoonfuls.
+  - Dry everything and let it warm for 10 minutes. Move bowls and mats one place on. Use fresh ice.
+construction:
+  - - Mark and set out the bowls
+    - Write A, B, C on 3 stickers with the marker and stick them on the bowls. Put the tray in the shade, away from heaters. Lay the card and foam on it. Stand bowl A on the bare tray, bowl B on the card, bowl C on the foam. Write your guesses in the table.
+  - - Add ice and close the bowls
+    - Pick up the ice cubes with the teaspoon, not your fingers. Put 2 in each bowl. Close all the lids at once and set the timer to 20 minutes. Do not open the lids while you wait.
+  - - Measure the water
+    - 🧑 An adult lifts the ice out of all the bowls onto the plate. Hold the teaspoon over the mug and slowly pour water into it from bowl A. Tip each full spoonful into the mug and count. The last may be only half. Write the number in the table. Then measure bowls B and C.
+  - - Swap places, measure again
+    - Dry the bowls, lids, tray and mats. ⏳ Wait 10 minutes for them to warm up. Put bowl A in the place of B, bowl B with its card in the place of C and bowl C with its foam in the place of A. Add fresh ice and repeat pictures 2 and 3.
+checks:
+  - - There is no ice in the bowl
+    - Freeze 12 new cubes. Start both rounds again and wait only 10 minutes.
+  - - The mat is wet
+    - Let it dry out completely. Then repeat the round with fresh ice.
+rows: [Bowl and guess, 1st (tsp), 2nd (tsp)]
+variants: [A · Tray, B · Card, C · Foam]
+reason: The tray is warmer than the ice and heats it. Card and foam full of air bubbles carry heat slowly, so the ice above them melts more slowly. Was your guess right? A camping mat also slows heat going from you into the cold ground.
+help: Cut the card and camping mat. Stack the card as high as the mat and tape it. Move only the ice to the plate. Wipe up spills.
 challenges:
-  - Point to a campsite with ice left.
-  - Was there least water in the same bowl twice?
-  - Guess the effect of two card layers. Measure teaspoons.
+  child: In round 1, how many teaspoons apart are the bowls with the most and the least water?
+  teen: Dry bowl C. Put card and foam under it. Guess, then measure teaspoons from 2 fresh cubes after 20 minutes.
+easier: Use only bowls A and B. Show where more ice is left.
+next: Your sleeping place is ready. Now light up a model tent!
 how: 🛠️ Set up the mats
 why: 💡 Understand insulation
 test: 🧪 Compare melting

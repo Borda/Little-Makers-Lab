@@ -1,44 +1,57 @@
 title: Reversing a motor
-question: 🔮 Predict – When will the motor reverse?
+question: 🔮 Predict – How does a toy car back up?
 materials:
-  - item: 📄 1 sheet of paper + scraps
+  - item: 📄 1 sheet of A4 paper
     alternative: back of a leaflet
+  - item: 📄 1 yellow paper 12 × 6 cm
+    alternative: white
 tools:
-  - item: ✏️ Pencil, 📏 ruler, ✂️ scissors
+  - item: ✏️ Pencil with eraser, 🌈 red coloured pencil
+  - item: 📏 Ruler, ✂️ scissors
   - item: 🔆 Borrowed AA kit (optional)
-    detail: guarded brushed motor with a direction indicator and a reversing switch
+    detail: guarded motor, direction indicator, switch
 steps:
-  - Copy the motor and battery. Cut 2 cards of 4 × 4 cm. Draw straight leads on A and crossed leads on B.
-  - "Pick a card for reverse. Predict directions for A–B–A. Insert each card and trace from +."
-  - Compare the arrows. 🧑 The adult runs the kit; the motor stops before each change.
-  - ✅ Record the direction with an arrow. Watch the direction indicator on the kit's guard. Look from the same side each time.
+  - Cut out two cards as the build shows. Draw straight lines on A, crossed on B, then a motor and battery.
+  - Fit card A. Run your finger from + along the line to the motor. Did it arrive on the left or right? Find the arrow in the key under 💡 and draw it in row 1.
+  - Write a guess in rows 2 and 3. Fit card B and trace from +. Then repeat with card A.
+  - ✅ Fill in the arrows. Which card is reverse? 🧑 An adult switches the kit once it stops. Look from the same side. It may start the other way from the key.
 rows: [Card, Guess, Direction]
-variants: [A · Straight, B · Swapped, C · A again]
-reason: A motor turns the way the current enters it. Swapped leads send the current the other way, so the motor turns back. That is how a battery car reverses. The first arrow is an example.
-help: Operate the kit yourself on a dry table with the guard on. No outlets. Switch off if faulty, warm or jammed.
+variants: [1 · Card A, 2 · Card B, 3 · Card A again]
+reason: With card B your finger reached the motor’s other side. So current runs backwards in the coil. The magnets push it back and the motor reverses. Were you right? Toy cars do this.
+help: Operate the kit yourself on a dry table with the guard on. No mains. Switch off if faulty, warm or jammed.
 challenges:
-  - "Show the arrow’s direction by hand."
-  - "How often did the direction change?"
-  - "Swap + and − on paper. Predict A and B. Trace from +."
+  child: Invent a card order. How many changes apart is it from A–B–A?
+  teen: Rub out + and − and swap them. Guess for A and B, then check.
+easier: A younger child runs a finger along the line from + to the motor.
+next: It goes both ways now. Set a whole car rolling!
 how: 🛠️ Build a paper circuit
 why: 💡 Understand the reversal
 test: 🧪 Try swapping the leads
-improve: 🚀 Improve the drawing
-gap: Opening for the leads card
+improve: 🚀 Try another order
+gap: Side of the card
 construction:
   - [
-      "Mark the card space",
-      "Draw the motor over the battery, + left. Leave a 4 × 4 cm square between. Two lines from above and two from below end on its edges.",
-    ]
-  - [
-      "Copy the line ends",
-      "Cut out two 4 × 4 cm squares. Place each in the drawing and mark where the lines meet its top and bottom edges. Check for four marks.",
+      "Cut out two cards",
+      "Draw two 4 × 4 cm squares on the yellow paper. On the top and bottom of each, make marks 1 cm from both corners. Cut out the squares.",
     ]
   - [
       "Draw the leads",
-      "On card A join marks directly above each other. On B join opposite marks diagonally. Leave a tiny break in one line at the crossing to show the other going through.",
+      "Write A on the first card and join the marks above each other, the left line in red. Write B on the second. Join the bottom left mark to the top right one in red. Draw the other line in pencil and break it at the crossing.",
     ]
   - [
-      "Fit card A",
-      "Match all four marks to the leads. The letter A should be upright. Lay card B beside it the same way up so you can swap cards without turning them.",
+      "Start the drawing",
+      "Fold the A4 sheet twice and cut off a quarter. Lay it with a long side towards you. Put card A left of the middle, letter upright. Draw around it. Draw short lines from the marks, two up and two down.",
+    ]
+  - [
+      "Add the motor and battery",
+      "At the top lines draw a circle with the letter M; this is the motor. Draw a battery between the bottom lines. Write + under the left line and − under the right one. Lay card B beside it.",
+    ]
+checks:
+  - [
+      "The lines on the card run sideways",
+      "Turn the card until its letter is upright. The lines then meet the drawing.",
+    ]
+  - [
+      "You are lost at the crossing",
+      "Go over the line from + in red and follow it straight. Rub out the other at the crossing.",
     ]

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: landmark-sketch
 views:
   preview: { position: [8, -39, 37], target: [0, 0, 2.7], scale: 45, size: [1440, 655] }
   lab: { position: [5, -42, 40], target: [0, 0, 2.7], scale: 45, size: [1440, 655] }
-minutes: 25
+minutes: 35
 age: 7–12
+next: landmark-map
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 1 / 2 / 3
+caption: 20 × 20 cm
 comparison: drawings/viewpoints.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,27 +1,28 @@
 # 👣 Distance by footsteps
 
-Measure a 5 m calibration stretch on a dry, level permitted site. A clear hallway works when there is room to walk past both ends. Check local rules and weather. Choose a place away from traffic, water and trip hazards. If conditions change, stop and go indoors. Remove the tape or chalk marks after the activity. Estimated cost for reused paper and removable tape is CZK 0–20. Borrow a tape measure that reaches both stretches or mark the test stretch so the one at hand will reach.
+Find the length of your own step, then measure a new route by walking it. Use a dry, level and permitted place away from traffic, water and trip hazards. A clear hallway works too. If conditions change, stop and go indoors. Remove the tape or chalk marks after the activity. Reused paper and removable tape cost about CZK 0–20. Borrow the tape measure and the calculator.
 
 ## 🧪 Calibrate and repeat
 
-For both calibration walks and all test trials, start with toes at the line. Count the first landing after the start as one and include the first footfall at or beyond the finish. Natural steps help keep the conversion comparable. An adult can help divide 10 m by the total calibration count. If the total is 20 steps, for example, use 0.50 m per step. Walk the same test stretch three times and record each estimated distance before measuring that stretch with the tape. A count to the first footfall beyond the line rounds the result to a whole step.
+Ten steps replace a division. The child measures ten steps in centimetres and crosses out the last digit, which gives one step in whole centimetres. This rounds down by less than 1 cm per step. The child reads and calculates alone. An adult checks one number.
+
+Both walks start with the toes against the near edge of the start tape. The first landing counts as one. The last counted step is the first one whose toe reaches or passes the near edge of the finish tape. Measure between the same near edges, so the tape measure and the toes use the same lines. A step count rounds the route to whole steps, so three walks can give the same number.
+
+Ten steps of an older child can be longer than a 5 m tape measure. The first fault box shows how to continue from a marker. Write the guess before the first walk and the estimates before measuring the new route.
 
 ## 📐 Geometry
 
-The [model](scripts/pace_distance.py) includes two lanes scaled 1:20. Start and finish tape marks span 25 cm and 30 cm for an example 5 m calibration and 6 m test. The mesh checks measure both spans and confirm that each demonstration step is off the previous footprint, every footprint stays inside its lane and the final footfalls reach the line. The scene displays the 10-step calibration and 12-step example only. Real step lengths, accuracy, print and child trials are pending.
-
-## 📚 Sources
-
-- [NC State Extension’s pacing exercise](https://content.ces.ncsu.edu/using-a-compass-and-pacing) counts a pair of steps as one pace. The family trial uses a shorter, level course and counts each footfall.
-- Site checks follow the [project's outdoor instructions](../../guide/langs/en.md#-taking-the-workshop-outside).
+The [model](scripts/pace_distance.py) shows two lanes at 1:20. In the first one, ten steps of 48 cm span 480 cm between the near edges of the tapes. The second route is 560 cm long. The check walks it with steps of 46, 48 and 52 cm, which take 13, 12 and 11 steps. It confirms that the last counted toe is the first one to reach the finish and that every footprint stays within the tapes without overlapping on its track. The opening shows the 48 cm steps. The page uses 483 cm as its example to show the crossed-out digit. Real step lengths, accuracy, print and child trials are pending.
 
 ## 🔬 Checked science
 
-- Step length equals a known distance divided by the number of steps, and distance equals steps times step length.[^1] The calculation uses the same unit for calibration and measurement.
-- A walker can estimate an unknown distance by counting their steps after measuring a representative step length on a known route.[^2] The source defines a pace as two steps. The card counts each step and uses the matching step length.
+- Walking can measure a distance.[^1] The page says that foresters do so.[^2]
+- The distance is the number of steps times the length of one step.[^3] The source counts a pair of steps as one pace. The card counts single steps and uses the length of a single step.
+- Uneven steps and a last step beyond the finish explain the difference in the estimate. The child sees both in the test, so they need no source.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Median vs mean*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Distance by footsteps* and revise the trial instructions.
 - Source step calibration for estimating distance.
 - **v1.2** — Replace inaccessible sources for *Distance by footsteps* and update the supporting notes.
@@ -29,6 +30,8 @@ The [model](scripts/pace_distance.py) includes two lanes scaled 1:20. Start and 
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Distance by footsteps* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Using a Compass and Pacing, NC State Extension. <https://content.ces.ncsu.edu/using-a-compass-and-pacing>. "Record the number of paces, and then multiply by the length of your pace." Fetched 2026-12-15.
+[^1]: Using a Compass and Pacing, NC State Extension. <https://content.ces.ncsu.edu/using-a-compass-and-pacing>. "Pacing is a simple method of measuring linear distance by walking. One pace equals two steps, beginning and ending on your dominant foot". Fetched 2026-12-24.
 
-[^2]: Using a Compass and Pacing, NC State Extension. <https://content.ces.ncsu.edu/using-a-compass-and-pacing>. "pacing is a simple means of measuring linear distance by walking." Fetched 2026-12-16.
+[^2]: Using a Compass and Pacing, NC State Extension. <https://content.ces.ncsu.edu/using-a-compass-and-pacing>. "A common use of pacing in forestry is to measure tree height." Fetched 2026-12-24.
+
+[^3]: Using a Compass and Pacing, NC State Extension. <https://content.ces.ncsu.edu/using-a-compass-and-pacing>. "Record the number of paces, and then multiply by the length of your pace." Fetched 2026-12-24.

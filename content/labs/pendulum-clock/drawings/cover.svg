@@ -1,32 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="740" height="320" viewBox="0 0 740 320">
-  <!-- Oblique view of the 20 cm trial. The horizontal and vertical axes use 10 units per centimetre. -->
-  <g stroke="#153449" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round">
-    <g id="table">
-      <path d="M66 83H656L721 40H131Z" fill="#87D1CE"/>
-      <path d="M66 83H656V113H66Z" fill="#359891"/>
-      <path d="M656 83L721 40V70L656 113Z" fill="#066E69"/>
-      <path d="M86 113H119V300Q110 306 101 300T86 300ZM598 113H631V300Q622 306 614 300T598 300Z" fill="#359891" stroke-width="3"/>
-      <path d="M119 113H133V292L119 300ZM631 113H645V292L631 300Z" fill="#066E69" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A clay ball on a string hangs from a board weighed down with two books</title>
+  <rect x="0" y="0" width="720" height="300" rx="10" fill="#EFF6F9"/>
+  <path d="M52.0 113.5L90.0 113.5L90.0 300.0L52.0 300.0Z" fill="#359891" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M584.0 113.5L622.0 113.5L622.0 300.0L584.0 300.0Z" fill="#359891" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M54.0 86.5L621.0 86.5L714.0 25.1L147.0 25.1Z" fill="#87D1CE" stroke="#0B5A55" stroke-width="1.8"/>
+  <rect x="54" y="86.5" width="567" height="27" rx="0" fill="#359891" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M621.0 86.5L714.0 25.1L714.0 52.1L621.0 113.5Z" fill="#066E69" stroke="#0B5A55" stroke-width="1.8"/>
+  <g>
+    <path d="M232.5 82.0L439.5 82.0L529.5 22.6L322.5 22.6Z" fill="#FAD69C" stroke="#8F4A26" stroke-width="1.8"/>
+    <path d="M232.5 96.4L439.5 96.4L439.5 82.0L232.5 82.0Z" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.8"/>
+    <path d="M439.5 96.4L529.5 37.0L529.5 22.6L439.5 82.0Z" fill="#CB8D4A" stroke="#8F4A26" stroke-width="1.8"/>
+  </g>
+  <path d="M336.0 82.0L364.5 63.2" fill="none" stroke="#1F4E86" stroke-width="2.6"/>
+  <g>
+    <g>
+      <path d="M253.5 45.6L348.0 45.6L402.0 10.0L307.5 10.0Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+      <path d="M253.5 68.1L348.0 68.1L348.0 45.6L253.5 45.6Z" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.8"/>
+      <path d="M348.0 68.1L402.0 32.5L402.0 10.0L348.0 45.6Z" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.8"/>
     </g>
-    <g id="board">
-      <path d="M215 78H445L545 12H315Z" fill="#FAD69C"/>
-      <path d="M215 78H445V94H215Z" fill="#E8AE69"/>
-      <path d="M445 78L545 12V28L445 94Z" fill="#CB8D4A"/>
-      <path d="M246 68L320 19M278 60L339 19M281 70L359 19M389 70L468 18M416 70L495 18M455 55L510 19" stroke="#E3AE70" stroke-width="3"/>
-      <path d="M330 78L387 41" stroke-width="5"/>
-      <path d="M300 78L307 73H367L360 78Z" fill="#FFDA55" stroke="#B67C14" stroke-width="3"/>
+    <path d="M349.8 59.8L400.8 26.1" fill="none" stroke="#4A6273" stroke-width="0.8"/>
+    <path d="M349.8 52.6L400.8 18.9" fill="none" stroke="#4A6273" stroke-width="0.8"/>
+  </g>
+  <g>
+    <g>
+      <path d="M366.0 45.6L460.5 45.6L514.5 10.0L420.0 10.0Z" fill="#8FCB7A" stroke="#1F6B45" stroke-width="1.8"/>
+      <path d="M366.0 68.1L460.5 68.1L460.5 45.6L366.0 45.6Z" fill="#5FA850" stroke="#1F6B45" stroke-width="1.8"/>
+      <path d="M460.5 68.1L514.5 32.5L514.5 10.0L460.5 45.6Z" fill="#FFFFFF" stroke="#1F6B45" stroke-width="1.8"/>
     </g>
-    <path d="M330 78V278" stroke-width="5"/>
-    <circle cx="330" cy="278" r="15" fill="#EF593A"/>
-    <path d="M322 275Q323 271 328 270" stroke="#FFD5BD"/>
-    <path d="M330 78L310 277M330 78L350 277" stroke-width="2.5" stroke-dasharray="6 7" opacity=".55"/>
-    <g stroke="#066E69" stroke-width="5">
-      <path d="M295 313L289 302L300 297M289 302Q330 315 371 302L360 297M371 302L365 313"/>
-    </g>
-    <g stroke="#1C62A4">
-      <path d="M350 78H380M448 78H486M354 278H486" stroke-width="2.5" stroke-dasharray="6 5"/>
-      <path d="M478 83V273M471 95L478 83L485 95M471 261L478 273L485 261"/>
+    <path d="M462.3 59.8L513.3 26.1" fill="none" stroke="#4A6273" stroke-width="0.8"/>
+    <path d="M462.3 52.6L513.3 18.9" fill="none" stroke="#4A6273" stroke-width="0.8"/>
+  </g>
+  <g>
+    <path d="M336.0 82.0L336.0 262.0" fill="none" stroke="#1F4E86" stroke-width="4"/>
+    <g>
+      <circle cx="336" cy="262" r="13.5" fill="#EF593A" stroke="#9C2F22" stroke-width="1.8"/>
+      <path d="M345.7 264.7Q343.4 271.7 336.0 272.1" fill="none" stroke="#CC4128" stroke-width="2.16"/>
     </g>
   </g>
-  <text x="492" y="188" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">20 cm</text>
+  <path d="M309.0 82.0L363.0 82.0L369.0 78.0L315.0 78.0Z" fill="#FFDA55" stroke="#8A5A12" stroke-width="1.5"/>
+  <g data-role="dimension">
+    <path d="M440 82L440 262M446 82L434 82M446 262L434 262" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="500" y="190" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">20 cm</text>
+  </g>
+  <path d="M354.0 262.0L359.6 262.0M364.6 262.0L370.2 262.0M375.2 262.0L380.9 262.0M385.9 262.0L391.5 262.0M396.5 262.0L402.1 262.0M407.1 262.0L412.8 262.0M417.8 262.0L423.4 262.0M428.4 262.0L434.0 262.0" fill="none" stroke="#1C62A4" stroke-width="1.4" stroke-linecap="butt"/>
+  <path d="M294 277.0Q336 296.0 378 277.0M296 289.0L293 276.0L307 275.0M376 289.0L379 276.0L365 275.0" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

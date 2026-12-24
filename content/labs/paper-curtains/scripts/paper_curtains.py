@@ -1,11 +1,11 @@
 """Model two hanging strips on the open frame and check the gap.
 
 Purpose: Check the supports, the continuous top folds, the free airflow path and a second hanging arrangement.
-Scope: Dimensions in centimetres describe a hand-held card frame and two paper strips. A second static pose
+Scope: Dimensions in centimetres describe a notched card and two paper strips. The card lies half on a table under a book. A second static pose
     moves the ends inward while preserving their surface length. The model contains no flow or force simulation.
 Usage: Run make model paper-curtains or make lab paper-curtains from the project root.
-Outputs: Add the frame, folded strips, tape and tabletop to the shared studio and report the measured gaps.
-Failure: Raise ValueError if the sheets or tape miss their seats, obstruct the opening or reach the table.
+Outputs: Add the card, folded strips, tape, book, table edge and floor to the shared studio and report the measured gaps.
+Failure: Raise ValueError if the sheets or tape miss their seats, obstruct the opening, touch the table edge or reach the floor.
 Used by: The Blender studio for the standalone lab, the air chapter and the illustrated book.
 """
 
@@ -87,7 +87,7 @@ def _check_fit(d, frame, strips, tape, shift):
         end = points[-1]
         tips.append(end.x)
         if end.z <= 0 or side * end.x <= d["paper_thickness"]:
-            raise ValueError("The loose sheets must clear the table and one another")
+            raise ValueError("The loose sheets must clear the floor and one another")
         frame_seat = bpy.context.scene.ray_cast(graph, (side * (width / 2 + d["fold"] / 2), mid_y, z - 1), (0, 0, 1))
         if not frame_seat[0] or frame_seat[4] != frame:
             raise ValueError("The fold does not sit on a side of the notch")
@@ -106,16 +106,22 @@ def _check_fit(d, frame, strips, tape, shift):
 
 
 def assemble() -> None:
-    """Hold the frame level and show the curtains at rest."""
+    """Rest half of the card on the table under a book and show the curtains at rest."""
     d = dimensions()
     inset = (d["frame_width"] - d["notch_width"]) / 2
     if not (0 < d["tape_length"] < d["strip_width"] <= d["notch_depth"] < d["frame_depth"]):
         raise ValueError("The strips and tape must lie within the length of the notch")
     if not 0 < d["fold"] < d["tape_width"] < inset or not 0 < d["posed_tip_shift"] < d["notch_width"] / 2:
         raise ValueError("The strip fold and tape must fit a side and leave space to move")
+    edge = d["frame_depth"] / 2 - d["overhang"]
+    clearance = edge - (d["notch_depth"] - d["frame_depth"] / 2)
+    seat = d["frame_depth"] / 2 - max(edge, d["book_y"] - d["book_depth"] / 2)
+    if clearance <= 0 or seat < d["min_book_seat"]:
+        raise ValueError("The notch must clear the table edge and the book must hold the back of the card")
+    print(f"Card overhang {d['overhang']:g} cm, notch to table edge {clearance:g} cm, book over card {seat:g} cm")
     card = material("Brown cereal-box card", (0.50, 0.29, 0.11), (8, 8, 22), 0.015)
     paper = material("Cream paper", (0.97, 0.79, 0.49), (32, 25, 16), 0.003)
-    tape_finish = material("Washi tape", (0.97, 0.44, 0.09), (13, 13, 13), 0.001)
+    tape_finish = material("Washi tape", (0.98, 0.68, 0.03), (13, 13, 13), 0.001)
     frame = _frame(d, card)
     tape = [
         box(
@@ -138,7 +144,17 @@ def assemble() -> None:
             for strip in strips:
                 bpy.data.objects.remove(strip, do_unlink=True)
 
+    under = d["frame_z"] - d["frame_thickness"]
     table = material("Blue tabletop", (0.045, 0.26, 0.38), (11, 11, 11), 0.012)
-    box("Table", (0, 0, -1), (220, 220, 2), table, 0)
-    for pos, power, size in [((-21, -25, 38), 12700, 25), ((25, -5, 28), 7700, 19)]:
-        light(pos, Vector((0, -1, 16)), power, size)
+    box("Table", (0, edge + 35, under - 2), (160, 70, 4), table, 0.2)
+    floor = material("Wooden floor", (0.55, 0.40, 0.25), (6, 6, 6), 0.012)
+    box("Floor", (0, 0, -1), (400, 400, 2), floor, 0)
+    size, height = (d["book_width"], d["book_depth"]), d["book_height"]
+    cover = material("Teal book cover", (0.03, 0.30, 0.34), (9, 9, 9), 0.01)
+    pages = material("White paper pages", (0.90, 0.87, 0.78), (4, 4, 60), 0.004)
+    base = d["frame_z"]
+    for low in (0, height - 0.2):
+        box("Book cover", (0, d["book_y"], base + low + 0.1), (*size, 0.2), cover, 0.04)
+    box("Book pages", (0, d["book_y"], base + height / 2), (size[0] - 0.6, size[1] - 0.6, height - 0.4), pages, 0.02)
+    for pos, power, spread in [((-21, -29, 88), 12700, 25), ((25, -9, 78), 7700, 19)]:
+        light(pos, Vector((0, -5, 66)), power, spread)

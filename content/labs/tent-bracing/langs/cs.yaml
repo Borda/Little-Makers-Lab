@@ -1,43 +1,59 @@
 title: Stan s kotvicím lankem
-question: 🔮 Odhadni – Který směr lanka nejlíp podrží stan při tahu z boku?
+question: 🔮 Odhadni – Kam přilepíš lanko, aby stan při tahu z boku zůstal na místě?
 materials:
-  - item: 📄 Tenký karton 20 × 12 cm
-  - item: 📦 Podklad 30 × 30 cm a 🟨 páska
-  - item: 🧶 Lanko 20 cm a ➰ gumička 4 cm
+  - item: 📦 Tenký karton 20 × 12 cm a 12 × 12 cm
+  - item: 📦 Podklad z kartonu 30 × 30 cm a 🟨 páska
+  - item: 🧶 Lanko 25 cm a ➰ gumička 8 cm
 tools:
   - item: 📏 Pravítko a ✏️ tužka
+  - item: ✂️ Nůžky
 steps:
-  - Přelož karton na šířku 10 cm. Přilep paty 12 cm od sebe a čelo dej do středu podkladu.
-  - Ke špičce u čela přilep lanko a gumičku. Označ kotvy B a C 13 cm od středu. Jednu vyber.
-  - 🧑 Při každém tahu dospělý natáhne gumičku bokem na délku 6 cm. Ty shora změř pravítkem, o kolik mm se špička posunula od středu podkladu.
-  - ✅ Zkus A bez kotvy, B a C s lankem přilepeným bez průvěsu. Před tahem stan srovnej. Opakuj.
-rows: [Kotva, 1. posun (mm), 2. posun (mm)]
-variants: [A · Bez kotvy, B · Bok, C · Čelo]
-reason: Lanko umí jen táhnout, ne tlačit. Když gumička táhne střechu do strany, zadrží ji lanko vedené proti tahu. Stejně drží stan šňůra u kolíku. Která kotva leží proti tahu gumičky?
-help: U stolu táhněte jemně a mimo obličej. Při trhání zastavte.
+  - Vystřihni střechu a podlahu. Přehni střechu napůl a její kratší hrany přilep k podlaze.
+  - Na přední špičku střechy přilep lanko a gumičku.
+  - Od středu podkladu vyznač 12 cm k B, C a D. Postav špičku nad střed a obkresli podlahu.
+  - Zapiš všechny tipy. A – lanko nech volné. Natáhni gumičku nad D, drž a roh u B označ tečkou. Vrať stan na obrys. Zkus totéž s lankem na B, pak na C. ✅ Změř mm od rohu obrysu k tečkám.
+rows: [Lanko, Můj tip (mm), Posun (mm)]
+variants: [A · Volné, B · Na značce B, C · Na značce C]
+reason: Lanko umí jen táhnout po své délce. Gumička táhne stan k D, lanko z B zpátky, a tak ho zadrží. Lanko z C míří napříč, proto tah nezachytí. Velký stan takhle drží šňůra ze strany, odkud fouká. Vyšel ti tip?
+help: Podklad ustřihněte vy. Gumičku natahujte jen k D a mimo obličej. Natrženou vyhoďte.
 challenges:
-  - Ukaž svou kotvu a napnuté lanko.
-  - O kolik mm se liší posuny B a C?
-  - Tipni posun při povolení lanka. Táhni stejně na 6 cm.
+  child: Vrať stan na obrys a zopakuj B i C. O kolik mm se liší jejich posuny?
+  teen: Vrať stan na obrys. U B povol lanko o 1 cm. Tipni nový posun a změř ho.
+easier: Postav stan s volným lankem, přitáhni ho gumičkou a ukaž, kam dojel.
+next: Stan už drží proti tahu. Teď schovej plamen.
 how: 🛠️ Slož stan
 why: 💡 Pochop tah lanka
 test: 🧪 Změř posun
 improve: 🚀 Vylepši kotvení
-gap: Vzdálenost mezi patami
+gap: Šířka podlahy
 construction:
   - [
-      "Přehni střechu",
-      "Přilož k sobě kratší hrany kartonu 20 × 12 cm. Uhlaď přehyb, zase ho rozevři a postav střechu. Každá strana měří od hřebene k patě 10 cm.",
+      "Vystřihni dva díly",
+      "Narýsuj střechu 20 × 12 cm a podlahu 12 × 12 cm a vystřihni je. Střechu přehni napůl, ať má každá strana 10 cm. Uhlaď přehyb a zase ho rozevři.",
     ]
   - [
-      "Upevni paty",
-      "Najdi střed podkladu 30 × 30 cm. Od něj odměř 6 cm vlevo i vpravo. Sem postav přední rohy. Obě paty přilep rovnoběžně 12 cm od sebe.",
+      "Přilep podlahu",
+      "Postav kratší hranu střechy na hranu podlahy. Přelep je zvenku páskou a zbytek pásky ohni pod podlahu. Druhou stranu přilep stejně.",
     ]
   - [
-      "Připevni oba konce",
-      "Na přední konec hřebene přilep konec lanka 20 cm a jednu stranu gumičky dlouhé 4 cm. Volné lanko veď doleva a gumičku doprava.",
+      "Připevni lanko a gumičku",
+      "Ustřihni 25 cm lanka. Jeho konec polož na přední špičku a přelep. Pásku provlékni i gumičkou, která volně ležící měří 8 cm. Lanko vede na jednu stranu, gumička na druhou.",
     ]
   - [
-      "Vyznač kotvy",
-      "Od středu odměř 13 cm doleva k B a 13 cm k sobě k C. Pro A nech lanko volné. U B nebo C přelep napnuté lanko přes značku. Špička zůstane nad středem.",
+      "Vyznač B, C a D",
+      "Podklad přilep ke stolu. Střed označ 15 cm od všech okrajů. Odměř od něj 12 cm k B na straně lanka, k D na straně gumičky a k C směrem k tobě. Značky popiš. Postav přední špičku nad střed. Podlahu obkresli.",
     ]
+  - [
+      "Natáhni a označ",
+      "Obličej měj stranou. Gumičku drž ve výšce špičky a pomalu táhni, až máš prsty nad D. ⏳ Drž a druhou rukou udělej tečku u předního rohu blíž k B. Gumičku pomalu povol a k tečce připiš A, B nebo C. Na obrázku je lanko volné.",
+    ]
+  - [
+      "Zkus B a C, pak měř",
+      "Vrať stan na obrys. Pro B a pak pro C polož lanko na značku tak, aby nebylo prověšené, a přelep ho. Před C odlep lanko z B. Špička zůstane nad středem. Po třetím tahu stan odsuň. Nulu pravítka přilož k rohu obrysu blíž k B a odečti mm ke každé tečce.",
+    ]
+checks:
+  - [
+      "Střecha se odlepila",
+      "Přitiskni hranu střechy k hraně podlahy. Přelep je delší páskou a ohni ji pod podlahu. Tah zopakuj.",
+    ]
+  - ["Stan se převrátil", "Postav stan na obrys. Gumičku drž ve výšce špičky, ne výš, a táhni pomaleji."]

@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: peg-switch
 views:
-  preview: { position: [-2, -16, 23], target: [0.1, 0, 0.6], scale: 18.4, size: [1440, 900] }
-  lab: { position: [-0.5, -17, 24], target: [0.1, -0.25, 0.6], scale: 19.3, size: [1440, 620] }
+  preview: { position: [-2, -16, 23], target: [0.6, 0.55, 0.6], scale: 18.4, size: [1440, 900] }
+  lab: { position: [-0.5, -17, 24], target: [0.6, 0.75, 0.6], scale: 20.3, size: [1440, 620] }
 minutes: 25
 age: 7–12
+next: conductivity-tester
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 × AA
 comparison: drawings/contact.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,29 +1,51 @@
 title: Ripples in mesh
-question: 🔮 Predict – How will the gaps between ripples change when you turn the mesh farther?
+question: 🔮 Predict – How do the gaps between dark bands change as you turn farther?
 materials:
-  - item: 🧵 2 pieces of the same plastic mesh
+  - item: 🥅 2 pieces of the same plastic mesh
     detail: 10 × 10 cm, regular holes
   - item: 📄 White A5 paper
     alternative: folded A4
+  - item: 🟨 Sticky tape
+    detail: 2 pieces, 3 cm each
 tools:
   - item: ✂️ Scissors for an adult
   - item: 📏 Ruler
   - item: ✏️ Pencil
 steps:
-  - 🧑 Ask an adult for two matching pieces of mesh. Match up their holes over white paper.
-  - Pick a band to watch. Mark the top corner on the right, then draw marks 1 cm and 2 cm below it. Write your guesses.
-  - Hold the top left corner. Turn the upper mesh's top right corner to each mark in turn.
-  - ✅ From above, measure and record the band spacing in the middle. Use a dash if there are no bands.
-rows: [Corner drop, Guess, Spacing (cm)]
+  - 🧑 An adult cuts out two squares of mesh. 🟨 Tape one to the paper by its bottom corners.
+  - Draw a mark beside the top right corner. Add two more, 1 cm and 2 cm below it. Write your guesses.
+  - Lay the second mesh exactly on the first. Hold the top left corner. Pull the right one to 1 cm, then 2 cm.
+  - ✅ At each mark, measure from the middle of one dark band to the next. No bands? Write a dash.
+rows: [Corner drop, My guess, Gap (mm)]
 variants: [0 cm, 1 cm, 2 cm]
-reason: Where threads overlap, more paper shows through. Light and dark areas form ripples.
-help: Cut pieces from a plastic window screen scrap. Replace any piece with a sharp edge. Work at a table in diffuse light.
+reason: Thread on thread lets in more light. Thread over a hole is dark. Turn more and these swap more often, so bands sit closer. Was your guess right? Try two layers of net curtain.
+help: Cut old window screen along its threads. Replace pieces with sharp edges. Work at a table, not in harsh light.
 challenges:
-  - Show where your wave goes.
-  - Compare band gaps at both marks.
-  - Guess the gap midway between marks. Turn and measure.
+  child: By how many mm do the gaps at 1 cm and 2 cm differ?
+  teen: Draw your own mark, at most 3 cm below the first. Guess the gap and measure it.
+easier: Just turn the mesh slowly and show where the bands float.
+next: Two patterns made a third. What if one spins?
 how: 🛠️ Set up the mesh
-why: 💡 Understand the ripples
-test: 🧪 Compare the bands
+why: 💡 Understand the bands
+test: 🧪 Compare the gaps
 improve: 🚀 Try more
 gap: Mesh side length
+construction:
+  - [
+      "Tape and mark",
+      "Look along the edges of the mesh. Is one sharp? Ask for another piece. Lay the mesh on the 📄 paper and tape its bottom corners. Leave the top ones free. Draw a mark beside the top right corner. Then add the others, each 1 cm lower. Do you have three marks?",
+    ]
+  - [
+      "Line up the threads",
+      "Lay the second mesh on the first, corner on corner. Shift it until thread lies on thread and the dark bands vanish. At the top right, the corner points to the first mark. That is 0 cm.",
+    ]
+  - [
+      "Turn, let go and measure",
+      "Hold the top left corner with a finger. With your other hand, pull the right corner down to the 1 cm mark and lift both hands. Look at the middle from above. Put the 📏 zero on the middle of a dark band and read where the middle of the next one is. Measure 2 cm the same way.",
+    ]
+checks:
+  - [
+      "You see bands at the first mark",
+      "The threads are not on top of each other yet. Turn the upper mesh until the bands vanish.",
+    ]
+  - ["The bands are crooked", "The upper mesh is lifting. Smooth it with your palm until it all lies on the lower one."]

@@ -3,7 +3,7 @@ question: 🔮 Predict – How many clips will the nail lift with 10 turns, and 
 materials:
   - item: 🔩 1 steel nail
     detail: 10 cm, not stainless
-  - item: ➰ Insulated bell wire
+  - item: 〰️ Insulated bell wire
     detail: 2 m, copper
   - item: 🔋 1 alkaline AA
     detail: 1.5 V, not rechargeable
@@ -13,22 +13,22 @@ tools:
   - item: 🔋 Holder for 1 AA with 2 leads
   - item: 📎 20 steel paper clips
     detail: 3 cm each
-  - item: 🥣 2 dishes
-  - item: ✂️ Wire strippers for the adult
-    alternative: scissors
+  - item: 🥣 2 non-metal dishes, 🗜️ wire cutters
+  - item: 🕒 Stopwatch, 📏 30 cm ruler, ✏️ pencil
 steps:
-  - 🟨 Tape the wire under the head, 30 cm from its end. Wind 10 turns to the point.
-  - "Put 20 clips in one dish. 🧑 An adult joins the short end to the holder. Predict."
-  - 🧑 An adult connects for up to 5 s. Lift clips over the empty dish. 🧑 They disconnect. Count.
-  - ⏳ Rest 1 min each time. Never reconnect it warm. Test 20 turns, then 10 again.
+  - 🟨 Tape the wire 2 cm from the point, short end 30 cm. Wind the long end 10 turns towards the head.
+  - 🧑 An adult joins the holder and leaves the circuit open. Put 20 clips in one dish. Write three guesses.
+  - Dip the point in the clips and say “now”. 🧑 An adult closes the circuit for 5 s at most. Carry the point over the empty dish. Write how many clips are in it.
+  - Return the clips. ⏳ Wait 1 min. Leave a warm battery off. Add 10 turns, test. Unwind 10, retest.
 rows: [Turns, My guess, Clips]
 variants: [10 turns, 20 turns, 10 again]
-reason: Current in the turns makes the nail a magnet. Each turn adds a field, so 20 turns pull harder. Was your guess right? Scrapyard cranes work so.
-help: Only 1 alkaline AA, never lithium or mains. Connect 5 s at most; unplug if it warms. Point away from faces. Clips from small children; phones, cards away.
+reason: Current in the wire makes the nail a magnet. Each turn adds pull, so 20 turns pull harder. Without current the clips drop. Did you guess it? Scrapyard cranes drop cars this way.
+help: Only 1 alkaline AA, never lithium or mains. Join 5 s at most; if warm, stop at once. Keep point off faces, clips from small children, magnet off phones, cards.
+easier: Try just 10 turns and watch when the clips drop.
+next: Current made a magnet. Can a magnet make current?
 challenges:
-  - "Call the crane’s load."
-  - "How many extra clips with 20 turns?"
-  - "Guess the gap between 10-turn lifts. Compare with 10 vs 20."
+  child: "How far apart are 10 and 20 turns? And the two tests with 10 turns?"
+  teen: "Choose another number of turns, 30 at most. Guess the load and test it."
 how: 🛠️ Build the electromagnet
 why: 💡 Understand the magnet
 test: 🧪 Test two numbers of turns
@@ -36,34 +36,39 @@ improve: 🚀 Improve the test
 gap: Number of turns
 construction:
   - [
-      "Prepare the wire",
-      "🧑 An adult strips 1 cm of insulation from both ends of the wire. Measure 30 cm from one end. 🟨 Tape the wire there to the nail, just under the head.",
+      "Tape the wire",
+      "🧑 An adult strips 1 cm at both ends of the wire. Measure 30 cm from one end. Lay the wire across the nail there. 🟨 Tape it on so that 2 cm of the point stays bare. Press the tape down all the way round with a finger.",
     ]
   - [
       "Wind 10 turns",
-      "Hold the nail by the head with the point away from you. Wrap the wire round the nail towards the point, each turn tight against the last, always the same way. Count to 10. Leave the rest of the wire loose.",
+      "Hold the nail near the head. Take the longer end of the wire. Wrap it round the nail right behind the tape. Go on towards the head, each turn tight against the last and always the same way. Count to 10. Leave the rest of the wire lying loose.",
     ]
   - [
-      "Connect the battery",
-      "🧑 An adult puts the battery in the holder matching + and −. The adult twists the shorter wire end with one holder lead and leaves the longer end 2 cm from the other lead.",
+      "Join the holder",
+      "🧑 An adult puts in the battery, matching + and −. The adult twists the bare end of the shorter wire with one holder lead. The other lead stays 2 cm from the longer wire end. The circuit is now open. Put the holder at least 20 cm from the nail.",
     ]
   - [
-      "Check the circuit",
-      "Do the turns lie side by side without crossing? Is the point bare? Is the holder at least 20 cm from the nail? Use the same battery in every trial. The circuit stays open. The adult closes it only briefly, never for long.",
+      "Carry the clips",
+      "Hold the nail near the head and dip the point in the clips. Say “now”. 🧑 Only an adult presses the bare ends together and counts aloud, to 5 at most. Meanwhile carry the point over the empty dish. 🧑 The adult parts the ends and the clips drop. If anything warms up, they part them at once.",
     ]
   - [
-      "Does the wire turn back?",
-      "Keep the circuit open. Find the first turn that crosses another or goes the other way. Unwind it and all the turns after it. Wind again in the original direction. Can you see ten turns sloping the same way?",
+      "Return the clips and wait",
+      "Write the number of clips in the table. Then put all 20 clips back in the first dish. ⏳ Wait at least 1 min each time the circuit has been opened. Is the battery still warm? Leave it disconnected until it cools.",
     ]
   - [
-      "Watch the time together",
-      "🧑 Only an adult closes the circuit, for at most 5 s. They disconnect at once if it warms up. Wait at least 1 min after every disconnection. Still warm? Leave the battery disconnected.",
+      "Add 10 turns",
+      "Change the turns only with the circuit open. Wind 10 more right behind the first ones, the same way towards the head. Test 20 turns. Return the clips, wait 1 min and unwind the last 10 turns. Test 10 turns again. After play an adult takes the battery out of the holder.",
+    ]
+checks:
+  - [
+      "The wire crosses itself",
+      "Keep the circuit open. Unwind the wire back to the place where it crosses. Wind it again, turn beside turn.",
     ]
   - [
-      "Still holding a clip?",
-      "Carry the clips on the point over the empty dish. 🧑 The adult disconnects within 5 s even if you are still moving. Count any stuck clip once. An adult takes it off. Put all 20 back in the first dish.",
+      "A clip hangs on without current",
+      "The nail has stayed slightly magnetic. Take the clip off and add it to the others in the dish.",
     ]
   - [
-      "Back to ten",
-      "With the circuit open, wind 10 more turns the same way towards the point. Test 20. With the circuit open, unwind the last 10. Test the first 10 again. Record the count in the last row.",
+      "The nail lifted nothing",
+      "🧑 An adult checks that bare metal touches, not the coloured coating. Then wait 1 min and try again.",
     ]

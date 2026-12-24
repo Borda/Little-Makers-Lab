@@ -1,27 +1,60 @@
 title: Máslo ze smetany
-question: 🔮 Odhadni – Kdy se objeví hrudky?
+question: 🔮 Odhadni – Jak se smetana změní za 5 minut třesení? A za 20?
 materials:
-  - item: 🥛 120 ml smetany ke šlehání
-    detail: pasterovaná, aspoň 35 % tuku
+  - item: 🥛 120 ml smetany ke šlehání
+    detail: z lednice, aspoň 35 % tuku, 40 ml navíc na výzvu
+  - item: 🧾 Papírové utěrky
 tools:
   - item: 🗃️ 3 stejné čiré plastové krabičky
-    detail: 120–150 ml, šroubovací víčka
-  - item: 🥄 Odměrka, 🕒 stopky, 🖊️ tužka
+    detail: 120–150 ml, šroubovací víčka
+  - item: 🫗 Odměrka (40 ml), 🕒 stopky, ✏️ tužka
 steps:
-  - 🧑 U stolu dej po 40 ml smetany do 3 krabiček. Pevně je zavři.
-  - První nech stát. Druhou třes až 5 min, třetí stejným tempem až 20 min.
-  - Ohlas, když vidíš první hrudku. Každou minutu se dívej skrz stěnu. Hrudky v tekutině? Zapiš čas a dál netřes.
-  - ✅ Zapiš u všech, jestli vidíš smetanu, pěnu, nebo hrudky v tekutině. Vyšel tip?
+  - Do každé krabičky nalij 40 ml smetany. Zašroubuj víčka. 🧑 Dospělý ověří, že drží.
+  - Zapiš tipy. Spusť 🕒 stopky. První krabička stojí. Druhou a třetí třes stejně, každou v jedné ruce.
+  - Každou minutu se podívej skrz stěnu. Po 5 min druhou odlož. Třetí třes dál. Bolí ruka? Teče víčko? Zastav.
+  - Vidíš hrudky v tekutině? Přestaň. Ve 20 min přestaň vždy. ✅ Zapiš, co vidíš. Nic neochutnávej.
 rows: [Třesení, Můj tip, Co vidím]
-variants: [Bez třesení, Až 5 min, Až 20 min]
-reason: Ve smetaně plavou drobné kapičky tuku. Při třesení do sebe narážejí a slepují se do hrudek másla. Tekutina kolem je podmáslí.
-help: Ověřte víčka, vystřídejte se. Při úniku nebo únavě zastavte. Při citlivosti na mléko vynechte. Bez ochutnávání.
+variants: [0 min, 5 min, Do 20 min]
+reason: Při třesení do sebe kapičky tuku ve smetaně narážejí, a tak se spojí v hrudku másla. Vyšel ti tip? Najdi na obalech, kolik tuku má smetana a kolik mléko.
+help: Třese dítě, vy ověřte víčka a hlídejte přestávky. Při citlivosti na mléko vynechte. Nic nejezte, vzorky vyhoďte.
 challenges:
-  - Ukaž, kdy se objevily první hrudky.
-  - V kolikáté minutě byly první hrudky?
-  - Tipni čas pro třetí dávku. Třes stejně. Při hrudkách přestaň.
-how: 🛠️ Rozděl smetanu
+  child: O kolik minut déle se třásla třetí krabička než druhá?
+  teen: Nech v umyté krabičce 40 ml smetany 30 min na stole. Tipni čas a třes ji stejně.
+easier: Mladší pomocník hlídá stopky a každou minutu zavolá „kouknout!“.
+next: Kapky tuku se spojily. Teď rozšlehej kapky oleje ve vodě.
+how: 🛠️ Rozděl a protřep smetanu
 why: 💡 Pochop, jak vzniká máslo
-test: 🧪 Porovnej vzorky
-improve: 🚀 Zkus měnit teplotu
-gap: Smetana ve vzorku
+test: 🧪 Porovnej krabičky
+improve: 🚀 Zkus jinou smetanu
+gap: Smetana v krabičce
+construction:
+  - [
+      "Odměř smetanu",
+      "Postav tři krabičky vedle sebe. Odměrku polož na stůl a nalij do ní smetanu po rysku 40 ml. Přelij ji do první krabičky. Stejně naplň druhou a třetí. Je smetana všude stejně vysoko?",
+    ]
+  - [
+      "Zavři víčka",
+      "Jednou rukou drž krabičku, druhou otáčej víčkem, dokud to jde. 🧑 Dospělý každou krabičku otočí dnem vzhůru. Neteče nikde nic? Zapiš do tabulky tři tipy: smetana, pěna, nebo hrudky?",
+    ]
+  - [
+      "Třes dvě naráz",
+      "První krabička zůstane stát. Vyber si písničku pro rytmus. Spusť 🕒 stopky. Vezmi druhou krabičku do jedné ruky a třetí do druhé. Třes oběma nahoru a dolů. Když si odpočineš, zastav i stopky.",
+    ]
+  - [
+      "Každou minutu se podívej",
+      "Přestaň na chvilku třást a podívej se skrz stěnu. Vidíš smetanu nebo pěnu? Třes dál. Plavou v tekutině žluté hrudky? S touhle krabičkou už netřes a zapiš minutu.",
+    ]
+  - [
+      "Po 5 minutách odlož druhou",
+      "Postav druhou krabičku vedle první. Už s ní netřes. Třetí třes dál ve stejném rytmu. Když tě ruka unaví, vezmi krabičku do druhé. Co slyšíš uvnitř?",
+    ]
+  - [
+      "Zastav a zapiš",
+      "Vidíš hrudky v tekutině? Přestaň třást a zastav stopky. Přestaň nejpozději ve 20. minutě, i když hrudky nevidíš. Postav krabičky vedle sebe. Ke každé zapiš nebo nakresli, co vidíš.",
+    ]
+checks:
+  - [Pěna drží u stěn, "Nevzdávej to, hrudky ještě přijít mohou. Odpočiň si a třes dál, nejdéle do 20. minuty."]
+  - [
+      Pod víčkem teče smetana,
+      "Přestaň třást a krabičku postav. Utři ji i ruce. 🧑 Dospělý víčko dotáhne, nebo krabičku vymění.",
+    ]

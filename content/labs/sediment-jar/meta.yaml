@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: sediment-jar
 views:
   preview: { position: [8, -54, 18], target: [0, 0, 4.8], scale: 21, size: [1440, 880] }
-  lab: { position: [5, -56, 14], target: [0, 0, 4.8], scale: 22.5, size: [1440, 760] }
+  lab: { position: [5, -56, 14], target: [0, 0, 4.8], scale: 27, size: [1440, 610] }
 minutes: 20
 age: 7–12
+next: river-model
 difficulty: easy
 verification: geometry
 layout: card

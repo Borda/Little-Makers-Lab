@@ -1,28 +1,65 @@
 title: Tangram cat
-question: 🔮 Predict – Will your cat be taller with its tail up or down?
+question: 🔮 Predict – The cat lowers its tail. What will that do to its height?
 materials:
   - item: 📄 1 piece of card, 12 × 12 cm
     alternative: flat box panel
+  - item: 📄 1 sheet of A4 paper
 tools:
   - item: 📏 Ruler
     detail: at least 20 cm
   - item: ✏️ Pencil and coloured pencils
   - item: ✂️ Scissors for an adult
 steps:
-  - 📏 Draw a 4 × 4 grid of 3 cm squares. Copy the bold lines from the square below.
-  - 🧑 Ask an adult to cut only on bold lines. Colour both sides of each piece.
-  - Name the cat. Guess each height. Build from left to right with all 7 pieces, edges touching and no overlaps.
-  - ✅ Measure from bottom to top as shown. Write each height next to your guess.
+  - 📏 On the card draw a 4 × 4 grid of 3 cm squares. Trace the bold lines as shown.
+  - 🧑 Ask an adult to cut only on bold lines. Colour the pieces, the tail on both sides.
+  - Build the cat from all 7 pieces. Join the edges with no overlaps. Write three height guesses. Slide the paper up to the paws.
+  - ✅ Lay the ruler along the ear, zero at the paper. Read the height. Flip the tail, slide the paper up, measure again. Last, build and measure the square.
 rows: [Shape, Guess (cm), Height (cm)]
-variants: [Tail up, Square, Tail down]
-reason: You only move the pieces; none is added or lost. So they always cover the same area, even when the height changes.
-help: Indoors at a table, fix stray lines before cutting. Put scissors away.
+variants: [Tail up, Tail down, Square]
+reason: The tail reaches below the paws, so the cat is taller. Did you guess it? You only move the pieces. They still make the square and cover as much table, like four books in a row or square.
+help: Cut a 12 × 12 cm square in advance. Fix stray lines before cutting. Then put the scissors away.
 challenges:
-  - Find the ears in the square.
-  - How much taller is one cat?
-  - Turn the cat outline a quarter turn. Guess its height, then measure.
+  child: How many centimetres apart are the two cats’ heights?
+  teen: Move just one piece to make the tallest cat. Guess, then measure.
+easier: A younger helper builds the cat from finished pieces, following the picture.
+next: No gaps in your cat. Can you pack a lunch box like that?
 how: 🛠️ Build a cat from seven pieces
 why: 💡 Understand area
 test: 🧪 Test three shapes
 improve: 🚀 Improve the puzzle
-gap: Side of one grid square
+gap: Straight edge of the ear
+construction:
+  - [
+      "Draw the grid",
+      "On each side of the square make marks at 3, 6 and 9 cm. Join opposite marks with a thin line along the ruler. You get 16 equal squares.",
+    ]
+  - [
+      "Trace the bold lines",
+      "Trace lines 1 to 5 firmly as shown. Start with line 1 from corner to corner. Count the squares for each of the others. Can you count 7 pieces?",
+    ]
+  - [
+      "Hand over to an adult",
+      "🧑 An adult cuts the square along the bold lines, not along the thin ones, then puts the scissors away. Count the pieces. There should be 7.",
+    ]
+  - [
+      "Colour the pieces",
+      "Colour the pieces like the cat at the top of the first page. Turn the tail over and colour its back the same. Soon you will flip it.",
+    ]
+  - [
+      "Build the cat",
+      "Start with the body from the three larger triangles. Add the yellow head and two orange ears. Last, slide the long edge of the tail against the purple piece. Leave no gaps.",
+    ]
+  - [
+      "Measure the height",
+      "Slide the long edge of the paper right up to the paws. Lay the ruler along the straight edge of the ear. Zero is at the paper’s edge. Read the number at the tip of the ear and write it down.",
+    ]
+  - [
+      "Flip the tail",
+      "Move the paper down. Flip the tail so that its top tip points down. Leave the other pieces where they are. Slide the paper straight up to the tip of the tail and measure again. Then build the square as shown on the first page and measure that too.",
+    ]
+checks:
+  - [
+      "There is a step at the tail",
+      "Put the long edge of the tail against the purple piece. Does it point the wrong way? Flip it.",
+    ]
+  - ["The ruler lies at a slant", "Line it up with the straight edge of the ear. Put zero back at the paper’s edge."]

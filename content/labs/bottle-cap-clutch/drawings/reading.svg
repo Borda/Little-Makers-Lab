@@ -1,10 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="111" viewBox="0 0 420 111">
-  <circle cx="112" cy="55" r="44" fill="#FFF5D5" stroke="#153449" stroke-width="3"/>
-  <circle cx="332" cy="55" r="44" fill="#FFF5D5" stroke="#153449" stroke-width="3"/>
-  <path d="M81 24L88 31M112 11V21M143 24L136 31M143 86L136 79M112 99V89M81 86L88 79M68 55H77M301 24L308 31M332 11V21M363 24L356 31M332 99V89M301 86L308 79M288 55H297M376 55H366" fill="none" stroke="#153449" stroke-width="3"/>
-  <path d="M137 55H156M348 71L362 86" fill="none" stroke="#1C62A4" stroke-width="5" stroke-linecap="round"/>
-  <path d="M168 48L160 55L168 62ZM388 48L380 55L388 62Z" fill="#153449"/>
-  <path d="M201 55H247M237 46L247 55L237 64" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="105" y="64" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">0°</text>
-  <text x="325" y="64" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">45°</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 8 500 135" stroke-linecap="round" stroke-linejoin="round">
+  <title>More washers press the two flat faces together harder</title>
+  <rect x="25" y="128" width="210" height="12.6" rx="0" fill="#D9A768" stroke="#8F4A26" stroke-width="2.2"/>
+  <rect x="123.3" y="107" width="3.4" height="21" rx="0" fill="#E4F1F6" stroke="#4A6273" stroke-width="2.2"/>
+  <rect x="133.4" y="107" width="3.4" height="21" rx="0" fill="#E4F1F6" stroke="#4A6273" stroke-width="2.2"/>
+  <rect x="46" y="100.7" width="168" height="6.3" rx="0" fill="#F9DE9B" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M96.4 75.5H163.6V100.7H159.8V79.7H100.2V100.7H96.4Z" fill="#EE7A68" stroke="#9C2F22" stroke-width="2.2"/>
+  <path d="M96.4 75.5H163.6V50.3H159.8V71.3H100.2V50.3H96.4Z" fill="#3FB3A6" stroke="#0B5A55" stroke-width="2.2"/>
+  <rect x="126.8" y="33.5" width="6.3" height="107.1" rx="0" fill="#EBC98B" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M96 75.5H164" fill="none" stroke="#FFD43B" stroke-width="4"/>
+  <path d="M114 47.3L114 67.3M119.1 59.87L114 67.3L108.9 59.87" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M146 47.3L146 67.3M151.1 59.87L146 67.3L140.9 59.87" fill="none" stroke="#066E69" stroke-width="4"/>
+  <text data-role="count" x="30" y="52" text-anchor="start" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">0 ×</text>
+  <rect x="275" y="128" width="210" height="12.6" rx="0" fill="#D9A768" stroke="#8F4A26" stroke-width="2.2"/>
+  <rect x="373.3" y="107" width="3.4" height="21" rx="0" fill="#E4F1F6" stroke="#4A6273" stroke-width="2.2"/>
+  <rect x="383.4" y="107" width="3.4" height="21" rx="0" fill="#E4F1F6" stroke="#4A6273" stroke-width="2.2"/>
+  <rect x="296" y="100.7" width="168" height="6.3" rx="0" fill="#F9DE9B" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M346.4 75.5H413.6V100.7H409.8V79.7H350.2V100.7H346.4Z" fill="#EE7A68" stroke="#9C2F22" stroke-width="2.2"/>
+  <path d="M346.4 75.5H413.6V50.3H409.8V71.3H350.2V50.3H346.4Z" fill="#3FB3A6" stroke="#0B5A55" stroke-width="2.2"/>
+  <rect x="354.8" y="67.1" width="50.4" height="4.2" rx="0" fill="#D5E0E7" stroke="#4A6273" stroke-width="1.3"/>
+  <rect x="354.8" y="62.9" width="50.4" height="4.2" rx="0" fill="#D5E0E7" stroke="#4A6273" stroke-width="1.3"/>
+  <rect x="354.8" y="58.7" width="50.4" height="4.2" rx="0" fill="#D5E0E7" stroke="#4A6273" stroke-width="1.3"/>
+  <rect x="354.8" y="54.5" width="50.4" height="4.2" rx="0" fill="#D5E0E7" stroke="#4A6273" stroke-width="1.3"/>
+  <rect x="354.8" y="50.3" width="50.4" height="4.2" rx="0" fill="#D5E0E7" stroke="#4A6273" stroke-width="1.3"/>
+  <rect x="354.8" y="46.1" width="50.4" height="4.2" rx="0" fill="#D5E0E7" stroke="#4A6273" stroke-width="1.3"/>
+  <rect x="376.9" y="33.5" width="6.3" height="107.1" rx="0" fill="#EBC98B" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M346 75.5H414" fill="none" stroke="#FFD43B" stroke-width="4"/>
+  <path d="M364 14.1L364 42.1M373.6 28.07L364 42.1L354.4 28.07" fill="none" stroke="#066E69" stroke-width="9"/>
+  <path d="M396 14.1L396 42.1M405.6 28.07L396 42.1L386.4 28.07" fill="none" stroke="#066E69" stroke-width="9"/>
+  <text data-role="count" x="280" y="52" text-anchor="start" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">6 ×</text>
 </svg>

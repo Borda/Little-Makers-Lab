@@ -6,7 +6,7 @@ Scope: Work in centimetres from dimensions.yaml as prepared by the shared studio
     knot as a point in the clay and reserve string for tying it. No forces or elapsed times are simulated.
 Usage: Run make model pendulum-clock or make render pendulum-clock from the repository root.
 Outputs: Print fit measurements and leave the middle pendulum hanging vertically in the Blender scene.
-Failure: Reject a short string, a changed release angle or contact with the furniture before publication.
+Failure: Reject a short string, a changed release distance or contact with the furniture before publication.
 Used by: The shared Blender studio for the activity and chapter artwork.
 """
 
@@ -34,6 +34,31 @@ def assemble() -> None:
     wall = material("Sky blue wall", (0.45, 0.73, 0.94), (8, 8, 8), 0.013)
     box("Backdrop", (0, 88, 0), (260, 2, 200), wall, 0)
     gold = material("Yellow tape", (1.0, 0.71, 0.016), (18, 18, 18), 0.004)
+    # Weigh the board down behind the table edge and leave a gap for the cord.
+    book_width, book_depth, book_height = d["book_size"]
+    paper = material("Paper", (0.93, 0.92, 0.88), (6, 6, 6), 0.01)
+    for name, side, colour in (("Blue", -1, (0.05, 0.27, 0.62)), ("Green", 1, (0.2, 0.5, 0.13))):
+        x = side * (d["book_gap"] + book_width) / 2
+        y = r + d["book_start"] + book_depth / 2
+        cover = material(f"{name} book", colour, (8, 8, 8), 0.01)
+        box(
+            f"{name} pages",
+            (x, y, -r + book_height / 2),
+            (book_width - 0.4, book_depth - 0.4, book_height - 0.4),
+            paper,
+            0,
+        )
+        for z in (0.1, book_height - 0.1):
+            box(f"{name} cover", (x, y, -r + z), (book_width, book_depth, 0.2), cover, 0.05)
+        box(
+            f"{name} spine",
+            (x, y - book_depth / 2 + 0.1, -r + book_height / 2),
+            (book_width, 0.2, book_height),
+            cover,
+            0.05,
+        )
+    if d["book_start"] <= d["overhang"] or d["book_gap"] + 2 * book_width > width:
+        raise ValueError("Keep the books above the table and within the board")
     # Bend a strip across the cord, leaving both tabs on the board.
     half = d["tape_length"] / 2
     profile = [(-half, -r), (-4 * r, -r), (-r, r), (r, r), (4 * r, -r), (half, -r)]
@@ -72,7 +97,7 @@ def assemble() -> None:
     check_length("Tape start", start, front)
     trials = list(zip(d["lengths"], d["offsets"], strict=True))
     for length, offset in (trials[0], trials[2], trials[1]):
-        check_length("Release at one tenth of the length", offset, length / 10)
+        check_length("Release one ball width aside", offset, d["clay_diameter"])
         tail.scale.z = d["string_length"] - d["knot_allowance"] - length
         tail.location.y = tail.scale.z / 2
         cord.scale.z = length

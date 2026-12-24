@@ -1,35 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
-  <rect x="4" y="4" width="712" height="372" rx="26" fill="#c5dae0" data-map="hide"/>
-  <g stroke="#667d83" stroke-width="2">
-    <path d="M66 70h178l-24 228H34z" fill="#e1cf9e"/>
-    <path d="M66 65h178l-24 226H34z" fill="#fff3cd"/>
-    <path d="M270 70h178l14 228H270z" fill="#e1cf9e"/>
-    <path d="M270 65h178l14 226H270z" fill="#fff3cd"/>
-    <path d="M476 70h178l34 228H478z" fill="#e1cf9e"/>
-    <path d="M476 65h178l34 226H478z" fill="#fff3cd"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Six pebbles on cards A, B and C beside a magnifier</title>
+  <rect x="4" y="4" width="712" height="292" rx="26" fill="#C5DAE0" stroke="none" stroke-width="0" data-map="hide"/>
+  <rect x="34" y="40" width="140" height="220" rx="5" fill="#FFF6DC" stroke="#8A5A12" stroke-width="1.7"/>
+  <text data-role="part" x="104" y="80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">A</text>
+  <g transform="translate(104 119) rotate(-4) scale(2.05)">
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="#8AA0AC" stroke="none" stroke-width="0"/>
+    <path d="M20 -3Q21 10 7 15Q-1 16.2 -3.8 15.1Q11 11 20 -3Z" fill="#6F8794" stroke="none" stroke-width="0"/>
+    <path d="M-17 -6Q-2 -5 12 -13" fill="none" stroke="#F8E7C0" stroke-width="3.4"/>
+    <path d="M-19 4Q2 5 20 -3" fill="none" stroke="#F8E7C0" stroke-width="3.4"/>
+    <path d="M-12 12Q5 12 17 6" fill="none" stroke="#F8E7C0" stroke-width="3.4"/>
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="none" stroke="#4A6273" stroke-width="0.829268"/>
   </g>
-  <text x="146" y="109" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" text-anchor="middle" fill="#17344a">A</text>
-  <text x="360" y="109" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" text-anchor="middle" fill="#17344a">B</text>
-  <text x="570" y="109" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" text-anchor="middle" fill="#17344a">C</text>
-  <g stroke="#32424c" stroke-width="2.5">
-    <path d="M93 133q27-18 50-16 29 6 40 33-4 18-21 27-48 18-79-6-10-12 10-38z" fill="#566873"/>
-    <path d="M77 217q46-36 80-19 27 16 24 48-29 31-79 20-37-15-25-49z" fill="#647b85"/>
-    <path d="M307 138q41-30 70-18 26 6 36 33-12 30-58 33-24 0-48-15-11-15 0-33z" fill="#ba7c60"/>
-    <path d="M318 225q29-32 58-26 39 5 42 39-12 23-45 30-35 3-56-16-8-12 1-27z" fill="#af674d"/>
-    <path d="M532 131q21-17 58-9 37 10 39 36-4 18-31 25-35 10-64-6-17-19-2-46z" fill="#6e8675"/>
-    <path d="M536 219q38-27 79-19 30 9 31 34-7 25-44 34-33 12-68-8-18-20 2-41z" fill="#7e8d70"/>
+  <g transform="translate(104 202) rotate(172) scale(1.9)">
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="#8AA0AC" stroke="none" stroke-width="0"/>
+    <path d="M20 -3Q21 10 7 15Q-1 16.2 -3.8 15.1Q11 11 20 -3Z" fill="#6F8794" stroke="none" stroke-width="0"/>
+    <path d="M-17 -6Q-2 -5 12 -13" fill="none" stroke="#F8E7C0" stroke-width="3.4"/>
+    <path d="M-19 4Q2 5 20 -3" fill="none" stroke="#F8E7C0" stroke-width="3.4"/>
+    <path d="M-12 12Q5 12 17 6" fill="none" stroke="#F8E7C0" stroke-width="3.4"/>
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="none" stroke="#4A6273" stroke-width="0.894737"/>
   </g>
-  <g fill="#e6c796">
-    <path d="M85 144q39 4 82-17l6 8q-48 23-92 17zM80 159q49 5 96-20l4 9q-49 27-99 18z"/>
-    <path d="M76 226q56 7 92-19l7 8q-57 32-101 20zM77 243q46 8 103-21l1 8q-51 26-101 21z"/>
+  <rect x="204" y="40" width="140" height="220" rx="5" fill="#FFF6DC" stroke="#8A5A12" stroke-width="1.7"/>
+  <text data-role="part" x="274" y="80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">B</text>
+  <g transform="translate(274 119) rotate(8) scale(2.05)">
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="#D08B69" stroke="none" stroke-width="0"/>
+    <path d="M20 -3Q21 10 7 15Q-1 16.2 -3.8 15.1Q11 11 20 -3Z" fill="#B87452" stroke="none" stroke-width="0"/>
+    <circle cx="-11" cy="-3" r="2.6" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="-3" cy="-10" r="2.2" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="7" cy="-8" r="2.8" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="13" cy="0" r="2.1" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="2" cy="1" r="2.8" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="-6" cy="8" r="2.4" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="6" cy="9" r="2" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="none" stroke="#8F4A26" stroke-width="0.829268"/>
   </g>
-  <g fill="#573e37" stroke="#f8d7aa" stroke-width="1">
-    <path d="m329 137 9-5 8 8-7 13-11-4zM350 154l8-5 11 8-3 11-11 1zM380 130l10 4 2 11-9 5-7-8zM321 164l8-4 7 7-4 8zM382 156l12-5 7 6-7 8-11 1zM341 218l11-6 7 10-5 10-11-2zM383 216l11 1 4 12-12 2-6-4zM321 238l10-4 8 12-6 8zM354 245l14-7 8 8-4 11-15 3zM398 239l9-2 2 9-10 7-5-5z"/>
+  <g transform="translate(274 202) rotate(190) scale(1.9)">
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="#D08B69" stroke="none" stroke-width="0"/>
+    <path d="M20 -3Q21 10 7 15Q-1 16.2 -3.8 15.1Q11 11 20 -3Z" fill="#B87452" stroke="none" stroke-width="0"/>
+    <circle cx="-11" cy="-3" r="2.6" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="-3" cy="-10" r="2.2" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="7" cy="-8" r="2.8" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="13" cy="0" r="2.1" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="2" cy="1" r="2.8" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="-6" cy="8" r="2.4" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <circle cx="6" cy="9" r="2" fill="#6E361C" stroke="none" stroke-width="0"/>
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="none" stroke="#8F4A26" stroke-width="0.894737"/>
   </g>
-  <g fill="none" stroke="#a8bd96" stroke-width="5" stroke-linecap="round">
-    <path d="M543 142q14-14 40-12M548 229q22-18 51-18"/>
+  <rect x="374" y="40" width="140" height="220" rx="5" fill="#FFF6DC" stroke="#8A5A12" stroke-width="1.7"/>
+  <text data-role="part" x="444" y="80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">C</text>
+  <g transform="translate(444 119) rotate(4) scale(2.05)">
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="#86AE92" stroke="none" stroke-width="0"/>
+    <path d="M20 -3Q21 10 7 15Q-1 16.2 -3.8 15.1Q11 11 20 -3Z" fill="#6C967A" stroke="none" stroke-width="0"/>
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="none" stroke="#1F6B45" stroke-width="0.829268"/>
   </g>
-  <path d="m405 327 94-16q17 0 17 10 1 13-13 15l-95 12z" fill="#166e68" stroke="#103c43" stroke-width="4"/>
-  <ellipse cx="371" cy="331" rx="56" ry="31" fill="#ddf3f5" stroke="#13565a" stroke-width="9"/>
-  <path d="M335 328q10-15 37-16" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(444 202) rotate(178) scale(1.9)">
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="#86AE92" stroke="none" stroke-width="0"/>
+    <path d="M20 -3Q21 10 7 15Q-1 16.2 -3.8 15.1Q11 11 20 -3Z" fill="#6C967A" stroke="none" stroke-width="0"/>
+    <path d="M-20 2Q-18 -13 -4 -16Q14 -17 20 -3Q21 10 7 15Q-13 18 -20 2Z" fill="none" stroke="#1F6B45" stroke-width="0.894737"/>
+  </g>
+  <g data-symbol="supplies/magnifier" transform="translate(612 146) rotate(45) scale(2.6 2.6)">
+<g transform="translate(-32 -32)">
+<g transform="rotate(-45 25 25) translate(25 25)" stroke-linejoin="round">
+<path d="M-3 20H3V29H-3Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M-5 28Q-5 26 -3 26H3Q5 26 5 28L5.8 44Q5.8 49 0 49Q-5.8 49 -5.8 44Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+<path d="M-4.1 28Q-4.1 26.9 -3 26.9H-1.6L-1.8 45Q-1.6 47 0 48.1Q-4.9 48 -4.9 44Z" fill="#DE9F2F"/>
+</g>
+<circle cx="25" cy="25" r="21" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+<path d="M44.9 27.5A20 20 0 0 1 10 38.4A24 24 0 0 0 44.9 27.5Z" fill="#2E968B"/>
+<circle cx="25" cy="25" r="15.5" fill="#D9EEF8" stroke="#0B5A55" stroke-width="1.7"/>
+<path d="M15.5 25Q16 17 23.5 15.3" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+</g>
+<!-- end supplies/magnifier -->
+  </g>
 </svg>

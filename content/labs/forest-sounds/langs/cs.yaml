@@ -1,28 +1,45 @@
 title: Zvuková mapa lesa
-question: 🔮 Odhadni – Uslyšíš víc různých zvuků zblízka, nebo z dálky?
+question: 🔮 Odhadni – Odkud uslyšíš víc různých zvuků, zblízka, nebo z dálky?
 materials:
-  - item: 📄 1 list papíru A5
-    alternative: půlka A4
+  - item: 📄 1 list papíru A4
 tools:
-  - item: ✏️ Tužka
-  - item: ⏳ Hodinky
-    alternative: tichý časovač
-  - item: 🥛 Podšálek, hrnek, víčko
+  - item: 🥛 Podšálek, hrnek
+    detail: asi 15 a 8 cm
+  - item: 📚 Tvrdá kniha pod papír
+  - item: 🕒 Hodinky nebo časovač, ✏️ tužka
 steps:
-  - Vymysli si značku pro známý zvuk. Doma obkresli podšálek, hrnek a víčko kolem stejného středu. Do středu dej tečku a nahoru šipku vpřed.
-  - 🧑 Zůstaň na okraji lesní cesty. Doma zkus totéž u zavřeného okna. Dívej se jedním směrem.
-  - ⏳ Po dobu 5 min kresli značky ve směru zvuku. Blízké dej k tečce, vzdálené k okraji.
-  - ✅ Stejný zvuk ze stejného místa označ jednou. Spočítej značky v každém pásmu.
-rows: [Pásmo, Můj tip, Značky]
-variants: [1 · Blízko, 2 · Střed, 3 · Daleko]
-reason: Zvuk slábne, čím dál letí. Zblízka slyšíš i šelest, z dálky jen hlasité zvuky.
-help: Ověřte pravidla a počasí. V silném větru nebo při bouřce zůstaňte doma. Zvířata nelákejte.
+  - Doprostřed papíru obkresli podšálek a do něj hrnek. Uprostřed udělej tečku, to jsi ty. Veď z ní šipku vpřed.
+  - Zapiš své tipy. 🧑 Dospělý stojí s tebou na okraji lesní cesty. Prší? Zkus to doma u zavřeného okna.
+  - ⏳ Dívej se po šipce a 5 min tiše poslouchej. Každému zvuku vymysli značku a nakresli ji tam, odkud zní.
+  - ✅ Stejný zvuk z jednoho místa kresli jen jednou. Po 5 min značky spočítej.
+rows: [Kde je značka, Můj tip, Počet]
+variants: [V malém kruhu, Mezi kruhy, Za velkým kruhem]
+reason: Zvuk se cestou rozprostře do větší plochy, a tak slábne. Šelest zmizí brzy, hlasitý zpěv až daleko. Vyšel ti tip? Odcházej od tikajících hodin. Kde tikot zmizí?
+help: Ověřte pravidla místa a počasí. Zůstaňte u dítěte. V silném větru nebo při bouřce buďte doma. Zvířata nelákejte.
 challenges:
-  - Ukaž na mapě, odkud byl známý zvuk.
-  - O kolik značek vyhrálo jedno pásmo?
-  - 🧑 Tipni počet zvuků zleva. Otoč se na místě a zkus dalších 5 min.
+  child: O kolik značek vyhrálo jedno místo na mapě?
+  teen: Tipni, kolik nových zvuků přibude za dalších 5 min. Jejich značky zakroužkuj.
+easier: Mladší dítě ukáže, odkud zvuk zní. Ty nakreslíš značku.
+next: Poznáš i se zavřenýma očima, odkud něco šustí?
 how: 🛠️ Nakresli mapu
-why: 💡 Pochop odhad
-test: 🧪 Porovnej pásma
+why: 💡 Pochop, kam zvuk doletí
+test: 🧪 Porovnej místa na mapě
 improve: 🚀 Vylepši pozorování
 gap: Čas poslechu
+construction:
+  - [
+      "Obkresli podšálek",
+      "Polož papír naležato. Podšálek dej doprostřed, jednou rukou ho drž a druhou ho obkresli. Hodí se každá kulatá věc širší než hrnek, která nepřečnívá přes papír.",
+    ]
+  - [
+      "Přidej hrnek a šipku",
+      "Postav hrnek doprostřed velkého kruhu a obkresli ho. Je mezera kolem všude podobná? Uprostřed udělej tečku. Od ní nakresli krátkou šipku nahoru. Skončí na malém kruhu.",
+    ]
+  - [
+      "Najdi směr",
+      "Polož mapu na knihu. Šipka míří tam, kam se díváš. Zpívá pták vpředu vpravo? Nakresli značku vpředu vpravo od tečky. Zůstaň na místě a mapu neotáčej. Když zesílí vítr nebo zahřmí, hned skonči.",
+    ]
+  - [
+      "Odhadni dálku",
+      "Zní to do 10 kroků od tebe? Kresli do malého kruhu. Je to dál, ale místo vidíš? Kresli mezi kruhy. Místo nevidíš? Kresli za velký kruh. Kroky jen odhadni, nikam nechoď.",
+    ]

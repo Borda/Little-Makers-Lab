@@ -9,41 +9,65 @@ materials:
   - item: 🍚 1 lžíce suché rýže
 tools:
   - item: 🖊️ 1 silný fix
+    detail: asi 2 cm
   - item: 🥄 1 polévková lžíce
-  - item: 🕒 Jedny stopky
-    alternative: počítej v duchu
+  - item: ✂️ Jedny nůžky
+  - item: 📏 1 pravítko
+    detail: 30 cm
 steps:
-  - 🧑 Zalep konec čtvercem alobalu a označ ho. Dlouhý kus zmačkej do válečku.
-  - Naviň váleček na fix. Spirálu stáhni, vlož do ruličky a roztáhni po délce.
-  - Vyber si déšť pro les nebo pro město. Vsyp rýži a zalep druhý konec. Tipni si časy. Vždy sesyp rýži k označenému konci.
-  - Zvedni označený konec z vodorovna a drž jako na obrázku. Zapiš vteřiny šumu.
-rows: [Sklon, Tip (s), Šum (s)]
-variants: [Mírně 30°, Strmě 60°, Svisle 90°]
-reason: Zrnka narážejí do závitů a šustí. Při menším sklonu padají pomaleji, takže šumí déle. Déšť ztichne, až se sesypou na druhý konec.
-help: U stolu pomozte zalepit konce. Rýži držte dál od batolat. Při úniku skončete.
+  - Ohni čtverec alobalu přes konec ruličky. 🧑 S dospělým ho oblep dokola. Vedle pásky nakresli tečku.
+  - Velký alobal zmačkej v dlouhého hada. Omotej ho 6× kolem fixu. Stáhni, roztáhni a zasuň do ruličky.
+  - Vyber si déšť – půl lžíce rýže na mrholení, celou na liják. Zalep druhý konec. 🧑 Dospělý zkusí, že nic nevypadne.
+  - Tipni si pořadí, 1 je nejdelší déšť. Sesyp rýži k tečce. Polož hůl, zvedni tečku a počítej od šustnutí do ticha. ✅ Zapiš pořadí.
+rows: [Sklon, Můj tip, Slyším]
+variants: [Šikmo 45°, Strmě 60°, Svisle 90°]
+reason: Zrnka ťukají do alobalu. Při menším sklonu je tíha táhne podél ruličky slaběji. Padají pomaleji, a proto šumí déle. Vyšel ti tip? Na které skluzavce jedeš nejpomaleji?
+help: Pomozte zalepit oba konce. Rýži držte dál od batolat. Při úniku skončete a ukliďte.
 challenges:
-  - Zahraj svůj déšť. Ohlas ticho.
-  - Třikrát změř šum při stejném sklonu.
-  - Který konec zní déle? Tipni. Při stejném sklonu časuj oba.
+  child: Při 45° počítej třikrát. O kolik se tvoje čísla liší?
+  teen: Zvedej tečku pomalu. Tipni a změř, v jaké výšce začne déšť.
+easier: Mladší dítě zavře oči a zvedne ruku, až déšť ztichne.
+next: Rýže zněla jako déšť. Co zní jako kroky ve sněhu?
 how: 🛠️ Sestav dešťovou hůl
 why: 💡 Pochop šumění
-test: 🧪 Změř délku šumu
+test: 🧪 Najdi nejdelší déšť
 improve: 🚀 Vylepši déšť
 gap: Délka ruličky
 construction:
   - [
-      "Označ první víčko",
-      "🧑 Udělej fixem tečku na čtverci alobalu 9 × 9 cm. S dospělým jím zakryj jeden konec ruličky tečkou ven. Ohnuté okraje oblep kolem dokola.",
+      "Nastříhej alobal",
+      "Odměř a odstřihni kus alobalu 60 × 30 cm. Pak vystřihni dva čtverce 9 × 9 cm. Tenký alobal se snadno protrhne, tak ho zatím nemačkej.",
     ]
   - [
-      "Naviň alobal",
-      "Dlouhý kus alobalu 60 × 30 cm zmačkej po délce do tenkého válečku. Oviň ho pětkrát kolem silného fixu. Stáhni spirálu z fixu.",
+      "Zavři první konec",
+      "Postav ruličku na stůl. Polož na ni čtverec a ohni okraje dolů. 🧑 S dospělým je oblep páskou kolem dokola. Hned pod pásku nakresli velkou tečku.",
     ]
   - [
-      "Roztáhni závity",
-      "Nech mezi závity mezery. Zasuň spirálu volným koncem ruličky až k tečce. Poslední závit přitáhni k sobě, aby spirála sahala od kraje ke kraji.",
+      "Vyrob hada",
+      "Polož velký alobal před sebe. Mačkej ho od obou dlouhých stran do středu. Vznikne dlouhý had, tenký jako tužka. Stiskni ho po celé délce.",
     ]
   - [
-      "Uzavři rýži uvnitř",
-      "🧑 Vsyp lžíci suché rýže (15 ml). S dospělým přelep druhý konec zbylým čtvercem jako ten první. Nad stolem hůl otoč. Pokud něco vypadne, skonči.",
+      "Omotej fix",
+      "Drž začátek hada na fixu palcem. Omotej ho kolem fixu 6×, závit vedle závitu. Pak fix vytáhni. Zbyla ti v ruce spirála?",
+    ]
+  - [
+      "Roztáhni a zasuň",
+      "Vezmi spirálu za oba konce a pomalu ji roztáhni. Je dlouhá jako rulička? Zasuň ji otevřeným koncem až na dno. Koukni dovnitř. Jsou závity po celé délce?",
+    ]
+  - [
+      "Nasyp rýži a zavři",
+      "Postav hůl tečkou dolů. Nasyp půl lžíce rýže, nebo celou. Zalep konec jako první. 🧑 Dospělý hůl nad stolem otočí. Vypadne zrnko? Skonči a ukliď ho.",
+    ]
+  - [
+      "Připrav a zvedni",
+      "Drž hůl tečkou dolů a zatřes, až je ticho. Polož ji naplocho. Druhý konec nech na stole. Konec s tečkou svižně zvedni asi 18 cm nad stůl, to je 45°. Počítej do ticha. Pro 60° ho zvedni 22 cm, pro 90° hůl postav.",
+    ]
+checks:
+  - [
+      "Z víčka padá rýže",
+      "Přestaň a ukliď zrnka. 🧑 Dospělý přelepí celé víčko páskou křížem. Hůl znovu otočte nad stolem.",
+    ]
+  - [
+      "Šustí jen u jednoho konce",
+      "Postav hůl tečkou dolů a odlep horní víčko. Vytáhni závity až k okraji. 🧑 S dospělým zavři novým čtvercem.",
     ]

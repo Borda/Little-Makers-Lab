@@ -1,46 +1,46 @@
 title: Výhled do mlhy
-question: 🔮 Odhadni – Přes kolik vrstev ještě poznáš všechny střechy?
+question: 🔮 Odhadni – Kolik průsvitných listů schová střechu nakresleného domku?
 materials:
-  - item: 📄 3 listy pauzovacího papíru A5
+  - item: 📄 3 listy pauzovacího papíru A4
     alternative: pečicí papír
-  - item: 📄 Bílá čtvrtka a karton A5
-  - item: 🟨 Lepicí páska
+  - item: 📄 Bílá čtvrtka A5
+    detail: 21 × 15 cm
 tools:
-  - item: 📚 2 knihy jako stojany
+  - item: ✏️ Tužka
+  - item: 🖊️ Tmavá fixa
   - item: 📏 Pravítko a ✂️ nůžky
-  - item: ✏️ Tužka a tmavá fixa
 steps:
-  - Nakresli tři stejné domy. Jeden fixou, druhý tužkou silně, třetí lehce. Vyber svůj dům.
-  - 🧑 Dospělý vystřihne okno 15 × 8 cm. Rám i domy přilep ke knihám 15 cm od sebe.
-  - Dívej se okénkem k domkům ze stejného místa a při stejném světle. Zkus 0, 1, 2 a 3 vrstvy mezi rámem a domky.
-  - ✅ Kdy poprvé přestaneš vidět střechu nebo stěnu každého domu? Zapiš počet vrstev nebo pomlčku. Zkus znovu od nuly.
-rows: [Dům, 1. vrstvy, 2. vrstvy]
-variants: [Fixa, Tmavá tužka, Světlá tužka]
-reason: Za pauzákem blednou obrysy. Venku světlo rozptylují kapičky ve vzduchu, a tak v mlze obrysy také blednou.
-help: Vystřihněte okno. Pozorujte u stolu mimo slunce. Padající rám znovu upevněte.
+  - Lehce nakresli tužkou tři stejné domky, široké 4 cm. První obtáhni fixou, druhý silně tužkou.
+  - Každý průsvitný list přelož napůl a rozstřihni podél přehybu. Máš 6 listů.
+  - Pod kolika listy zmizí která střecha? Zapiš tipy do tabulky.
+  - ✅ Polož na domky list, uhlaď ho a podívej se shora. Přidávej další. Když některá střecha zmizí, zapiš počet listů. Vidíš ji i pod šesti? Napiš pomlčku.
+rows: [Domek, Můj tip, Počet listů]
+variants: [Fixa, Silná tužka, Lehká tužka]
+reason: Bílý papír ti posílá do očí rozptýlené světlo. Každý list ho přidá i přes čáru, a tak čára splývá s papírem kolem. Vyšel ti tip? Venku rozptylují světlo kapičky mlhy, a proto v ní domy blednou.
+help: Dítě zvládne pokus samo. Najděte rovný stůl se světlem, ale mimo přímé slunce. Po stříhání ukliďte nůžky.
 challenges:
-  - Ukaž svou střechu v mlze.
-  - Zmizel v obou kolech stejný dům?
-  - Tipni mez zmizení. Zkus dva stejně tmavé domy různé velikosti.
-how: 🛠️ Postav domy a clonu
-why: 💡 Pochop viditelnost v mlze
-test: 🧪 Spočítej obrysy
+  child: Sundej všechny listy a zkus to znovu. O kolik listů se u každého domku liší obě kola?
+  teen: Na druhou stranu čtvrtky nakresli lehce dva domky. Druhý celý lehce vybarvi. Tipni počty listů a ověř je.
+easier: Mladší dítě přidává listy a po každém ukáže střechy, které ještě vidí.
+next: Papír ležel na domku. Co uvidíš, když obrázek odsuneš?
+how: 🛠️ Připrav domky a mlhu
+why: 💡 Pochop, proč domky blednou
+test: 🧪 Spočítej listy
 improve: 🚀 Vylepši pokus
-gap: Od clony k domům
+gap: Šířka domku
 construction:
   - [
       "Nakresli tři domky",
-      "Polož bílou čtvrtku na šířku. Nakresli doprostřed tři stejně velké domky vedle sebe. První obtáhni fixou, na druhý přitlač tužkou a třetí kresli lehce.",
+      "Polož bílou čtvrtku na šířku. Lehce na ni nakresli tužkou tři domky, široké 4 cm a vysoké 5 cm. První obtáhni fixou. Druhý obtáhni tužkou a přitlač. Třetí nech světlý.",
     ]
   - [
-      "Připrav okénko",
-      "🧑 Doprostřed kartonu A5 narýsuj obdélník 15 × 8 cm. Dospělý ho vystřihne. Přilož rám na kresbu. Vejdou se do okénka všechny tři domky celé?",
+      "Rozstřihni listy",
+      "Přelož průsvitný list tak, aby se kratší strany dotkly. Rozevři ho a rozstřihni podél přehybu. Stejně rozstřihni další dva. Z role pečicího papíru vystřihni 6 kusů podle čtvrtky.",
     ]
   - [
-      "Přilep stojany",
-      "Polož dvě knihy naplocho. K přední hraně každé přilep dole jeden list. Rám stojí 15 cm před domky. Domky otoč čelem k okénku a srovnej jejich střed s okénkem. Zepředu máš vidět všechny tři.",
+      "Uhlaď první list",
+      "Nejdřív zapiš tipy. Polož list na čtvrtku a srovnej okraje. Uhlaď ho dlaní od středu. Odtáhni ruku a podívej se shora. Stejně přidej dalších pět listů.",
     ]
-  - [
-      "Vyzkoušej clonu",
-      "Přilož pauzák na rám ze strany k domkům. Má se dotýkat rámu mezi okénkem a domky. Přichyť ho nahoře páskou. Zkus tak přiložit i další dva listy. Před začátkem všechny sundej.",
-    ]
+checks:
+  - [Papír se vlní, Uhlaď ho dlaní od středu k okrajům. Musí ležet na kresbě.]
+  - [Jeden domek kouká ven, Srovnej okraje listu a čtvrtky. List zakryje všechny tři domky.]

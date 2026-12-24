@@ -1,9 +1,17 @@
 # Centimetres.
-book_size: [15, 11, 4.5]
-book_count: 4
+book_size: [15, 11, 3.25]
+# four books under the ruler, one on top
+book_count: 5
 ruler_size: [30, 2.8, 0.3]
 overhang: 10
-thread_length: 10
+# free thread between the ruler edge and the ball, cut from 10 cm
+thread_length: 8
 ball_diameter: 1
-comb_size: [10, 0.45, 2.8]
+comb_length: 11
+comb_depth: 0.45
+spine_height: 0.9
+tooth_length: 2.5
+tooth_width: 0.2
+tooth_count: 25
+toothed_length: 8
 sample_gap: 1

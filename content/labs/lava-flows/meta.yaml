@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: lava-flows
 views:
   preview: { position: [4, -50, 59], target: [-3, 0, 2.5], scale: 50, size: [1440, 880] }
   lab: { position: [2, -54, 43], target: [-3, 0, 2.5], scale: 50, size: [1440, 670] }
-minutes: 20
+minutes: 25
 age: 7–12
+next: volcanic-ash
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 10 cm
 comparison: drawings/flow-distance.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

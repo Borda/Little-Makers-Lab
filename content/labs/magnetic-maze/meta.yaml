@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: magnetic-maze
 views:
-  preview: { position: [26, -60, 48], target: [0, -3, 2], lens: 53, size: [1440, 880] }
-  lab: { position: [18, -56, 49], target: [0, -3, 2], lens: 44, size: [1440, 700] }
-minutes: 25
+  preview: { position: [46, -46, 36], target: [1, -2, 2], lens: 53, size: [1440, 880] }
+  lab: { position: [46, -46, 36], target: [1, -2, 2], lens: 46, size: [1440, 700] }
+minutes: 40
 age: 7–12
+next: magnet-layers
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 26 × 24 cm
 comparison: drawings/paths.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

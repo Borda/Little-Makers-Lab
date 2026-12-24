@@ -1,9 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M95 32V81C95 114 171 114 171 81V32Z" fill="#50C4CC" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="133" cy="32" rx="38" ry="21" fill="#A4F2EF" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="133" cy="32" rx="31" ry="14" fill="#198794" stroke="#066E69" stroke-width="2"/>
-  <path d="M106 57V83" fill="none" stroke="#B8F4F4" stroke-width="6"/>
-  <path d="M92 81L95 73M101 68L109 64M117 61L126 60M135 59L144 60M152 62L161 65M167 69L173 76" fill="none" stroke="#313E9C" stroke-width="5" stroke-dasharray="6 6"/>
-  <path d="M92 81Q88 159 32 195M174 81Q178 155 307 181" fill="none" stroke="#313E9C" stroke-width="6"/>
-  <path d="M37 118L61 163M46 157L61 163L66 147M291 113L242 149M247 132L242 149L260 150" fill="none" stroke="#066E69" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 266" stroke-linecap="round" stroke-linejoin="round">
+  <title>Clip the string and the cuff together halfway along the right side</title>
+  <path d="M31.3 188.8L31.3 90.0L31.6 87.6L32.4 85.2L33.7 83.0L35.4 80.8L37.7 78.8L40.3 77.0L43.3 75.4L46.7 74.1L50.3 73.0L54.1 72.2L58.0 71.8L62.0 71.6L66.0 71.8L69.9 72.2L73.7 73.0L77.3 74.1L80.7 75.4L83.7 77.0L86.3 78.8L88.6 80.8L90.3 83.0L91.6 85.2L92.4 87.6L92.7 90.0L92.7 188.8" fill="none" stroke="#5A3A94" stroke-width="4.5"/>
+  <path d="M32.6 36.2V90.0A29.4 17.6 0 0 0 91.4 90.0V36.2Z" fill="#45B8AC"/>
+  <path d="M78.2 36.2V104.6A29.4 17.6 0 0 0 91.4 90.0V36.2Z" fill="#2E968B"/>
+  <path d="M32.6 36.2V90.0A29.4 17.6 0 0 0 91.4 90.0V36.2" fill="none" stroke="#0B5A55" stroke-width="2.4"/>
+  <ellipse cx="62.0" cy="36.2" rx="29.4" ry="17.6" fill="#B5EBE3" stroke="#0B5A55" stroke-width="2.4"/>
+  <ellipse cx="62.0" cy="38.8" rx="25.3" ry="14.1" fill="#2E968B" stroke="#0B5A55" stroke-width="1.4"/>
+  <path d="M41.4 58.3V88.2" fill="none" stroke="#B5EBE3" stroke-width="3.5"/>
+  <path d="M91.7 85.5L91.0 84.0L89.9 82.4L88.7 80.9L87.2 79.5M82.9 76.5L80.8 75.5L78.6 74.5L76.2 73.7L73.7 73.0M67.3 71.9L64.6 71.7L61.8 71.6L59.1 71.7L56.3 71.9M50.0 73.1L47.5 73.8L45.2 74.6L42.9 75.6L40.8 76.7M36.6 79.7L35.1 81.1L33.9 82.6L32.9 84.2L32.2 85.7" fill="none" stroke="#5A3A94" stroke-width="3"/>
+  <path d="M93.9 143.2Q93.9 152.0 114.5 152.0L132.1 152.0Q152.7 152.0 155.7 153.8L158.2 155.3Q161.1 157.0 161.1 160.6L161.1 163.6Q161.1 167.1 162.9 169.8L164.4 172.0Q166.2 174.7 170.3 175.6L173.8 176.3Q177.9 177.2 180.9 177.2L183.4 177.2Q186.3 177.2 190.4 176.3L194.0 175.6Q198.1 174.7 199.8 172.0L201.4 169.8Q203.1 167.1 203.1 156.5L203.1 147.5Q203.1 136.9 201.7 134.2L200.4 132.0Q198.9 129.3 194.5 128.4L190.7 127.7Q186.3 126.8 154.0 126.8L126.3 126.8Q93.9 126.8 93.9 135.6Z" fill="#F57D66"/>
+  <path d="M110.7 150.7Q110.7 151.5 119.5 151.5L145.7 151.5Q154.4 151.5 155.9 152.5L160.4 155.5Q162.0 156.5 162.0 158.3L162.0 163.8Q162.0 165.6 163.8 165.6L169.4 165.6Q171.2 165.6 171.2 163.0L171.2 155.1Q171.2 152.5 169.2 151.5L163.1 148.5Q161.1 147.5 151.0 147.5L120.8 147.5Q110.7 147.5 110.7 148.3Z" fill="#D95B46"/>
+  <path d="M173.7 164.1Q161.1 164.1 161.1 165.0L161.1 166.2Q161.1 167.1 162.6 169.4L164.6 172.4Q166.2 174.7 169.7 175.4L174.4 176.4Q177.9 177.2 180.4 177.2L183.8 177.2Q186.3 177.2 189.8 176.4L194.6 175.4Q198.1 174.7 199.6 172.4L201.6 169.4Q203.1 167.1 203.1 166.2L203.1 165.0Q203.1 164.1 190.5 164.1Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.76"/>
+  <path d="M171.2 132.1Q166.2 126.8 172.2 126.8L180.3 126.8Q186.3 126.8 190.1 127.5L195.1 128.6Q198.9 129.3 200.2 131.6L201.9 134.6Q203.1 136.9 203.1 140.7L203.1 145.7Q203.1 149.5 197.1 148.0L189.0 145.9Q183.0 144.4 177.9 139.1Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.76"/>
+  <path d="M93.9 143.2Q93.9 152.0 114.5 152.0L132.1 152.0Q152.7 152.0 155.7 153.8L158.2 155.3Q161.1 157.0 161.1 160.6L161.1 163.6Q161.1 167.1 162.9 169.8L164.4 172.0Q166.2 174.7 170.3 175.6L173.8 176.3Q177.9 177.2 180.9 177.2L183.4 177.2Q186.3 177.2 190.4 176.3L194.0 175.6Q198.1 174.7 199.8 172.0L201.4 169.8Q203.1 167.1 203.1 156.5L203.1 147.5Q203.1 136.9 201.7 134.2L200.4 132.0Q198.9 129.3 194.5 128.4L190.7 127.7Q186.3 126.8 154.0 126.8L126.3 126.8Q93.9 126.8 93.9 135.6Z" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
+  <path d="M93.9 148.6Q93.9 152.5 96.4 152.5L108.2 152.5Q110.7 152.5 110.7 148.6L110.7 130.2Q110.7 126.3 108.2 126.3L96.4 126.3Q93.9 126.3 93.9 130.2Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.76"/>
+  <path d="M98.1 147.0L106.5 147.0M98.1 139.4L106.5 139.4M98.1 131.8L106.5 131.8" fill="none" stroke="#8A5A12" stroke-width="1.54"/>
+  <rect x="47.3" y="138.888" width="50.4" height="3.024" rx="1" fill="#D3A066" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="47.3" y="134.722" width="50.4" height="3.024" rx="1" fill="#D3A066" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="47.3" y="129.682" width="50.4" height="5.04" rx="1" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
+  <circle cx="77.54" cy="138.216" r="4.2" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.8"/>
+  <circle cx="92.66" cy="136.032" r="18" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+  <circle cx="92.66" cy="136.032" r="18" fill="none" stroke="#1C62A4" stroke-width="3.4"/>
+  <path d="M92.7 118.0L288.0 13.8M105.3 123.4L265.8 96.0" fill="none" stroke="#1C62A4" stroke-width="1.8"/>
+  <circle cx="318" cy="66" r="60" fill="#FFFFFF" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M268 92H368" fill="none" stroke="#8FA9B3" stroke-width="3"/>
+  <path d="M325 72Q347 70 371 82V91H362Q347 82 325 82Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2.2"/>
+  <path d="M325 72Q333 71 341 73L340 82Q333 81 325 82Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M269 81H336V90H269Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M264 47L336 62V72H324L266 59Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <circle cx="319" cy="76.5" r="5" fill="#5A3A94" stroke="#3B2468" stroke-width="1.5"/>
+  <circle cx="296" cy="70" r="9" fill="#C5D3DB" stroke="#4A6273" stroke-width="2.4"/>
+  <circle cx="296" cy="70" r="3.4" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.5"/>
 </svg>

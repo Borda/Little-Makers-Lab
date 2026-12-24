@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: glacier-front
 views:
-  preview: { position: [4, -18, 50], target: [0, 0, 1], scale: 36, size: [1440, 880] }
-  lab: { position: [0, -19, 50], target: [0, 0, 1], scale: 36, size: [1440, 620] }
-minutes: 20
+  preview: { position: [4, -30, 43], target: [0, 0, 1], scale: 36, size: [1440, 880] }
+  lab: { position: [0, -30, 43], target: [0, 0, 1], scale: 36, size: [1440, 620] }
+minutes: 25
 age: 7–12
+next: sand-dunes
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 cm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

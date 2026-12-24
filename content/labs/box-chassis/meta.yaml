@@ -1,38 +1,18 @@
-version: v3.0
+version: v4.0
 model: box-chassis
 verification: geometry
 layout: card
 image: drawings/cover.svg
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
 views:
-  preview:
-    position:
-      - 24
-      - -28
-      - 17
-    target:
-      - 0
-      - 0
-      - 3
-    scale: 24
-    size:
-      - 1440
-      - 880
-  lab:
-    position:
-      - 24
-      - -28
-      - 17
-    target:
-      - 0
-      - 0
-      - 3
-    scale: 27
-    size:
-      - 1440
-      - 740
+  preview: { position: [24, 28, 17], target: [0, 0, 3], scale: 25, size: [1440, 880] }
+  lab: { position: [24, 28, 17], target: [0, 0, 3], scale: 26, size: [1440, 800] }
 age: 10–12
-minutes: 45
+next: rubber-band-car
+minutes: 60
 difficulty: advanced
 caption: 30 cm
 craft: drawings/craft.svg

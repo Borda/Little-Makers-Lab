@@ -1,14 +1,18 @@
 # 💧 Float controller
 
-A sealed bottle lifts one end of a rocking channel when the water in the left bowl rises. Test where the same one-teaspoon pour goes at 1 cm and 3 cm, then remove enough water to return to 1 cm and test again. Calibrate at 2 cm by shimming the support until the channel is level. This model explores the same feedback as a float valve in a tank, using a diverting channel in place of a shut-off. [Merrill float valve instructions](https://merrillmfg.com/pages/plastic-float-valve-installation)
+A closed bottle lifts one end of a rocking channel when the water under it rises. Children guess and test where the same teaspoon of water runs at 1 cm, at 3 cm and again at 1 cm, after scooping water out. The balance lies near 2 cm. The model shows the feedback of a float in a tank, with a channel that diverts the water in place of a valve that stops it.
 
 ## 📐 Geometry
 
-A 24 × 9 cm carton blank with 2 cm side folds forms a 5 cm channel. The static 1 cm and 3 cm poses lean by 7.18° in opposite directions and keep both pouring tips above their bowls. The lowest pose has 0.30 cm of floor clearance. The left tub has 1.2 cm of headroom at the highest level. Real shallow water trials are needed to check the float, hinge, threshold, reversibility and drainage. Physical construction, child and print trials remain pending.
+A 24 × 9 cm carton blank with 2 cm side folds forms a 5 cm wide channel. A 4 cm straw under its middle turns on an 8 cm skewer that is taped to a box 9 cm high, 5 cm wide and 8 cm deep. The bottle hangs 8 cm from the straw. `make model float-regulator` reports a lean of 7.18° in opposite directions at 1 cm and 3 cm and a level channel at 2 cm. In all positions both channel ends stay above their bowls. The bottle clears the floor by at least 0.16 cm, the channel clears the box by at least 0.29 cm and the rim stands 1.2 cm above the highest level.
+
+The model assumes that the bottle sinks about 0.6 cm into the water at balance, which suits a light bottle of roughly 9 g and 4.2 cm in diameter. A heavier bottle balances at a higher level. The second fault box corrects this with card under the bowl or the box. Real trials are needed for the float, the straw bearing, the switching depth and the drainage of small drops. Physical construction, child and print trials remain pending.
 
 ## 🧰 Materials and test site
 
-Use an empty capped drinks bottle and clean milk carton, a small rigid box and tape. Set the two 4.2 cm deep bowls in a shallow tray on a stable table. Estimated material cost with reused packaging is CZK 0–40. An adult helps cut and assists with the shallow water. Empty both bowls immediately after use.[^7]
+Use an empty capped drinks bottle, a clean milk carton, a small rigid box, a straw, a skewer and tape. The channel is cut along the opened carton. Its old creases should be pressed flat. The adult cuts the carton and the skewer in advance, so the child gets no pointed end. Set the two 4.2 cm deep flat-bottomed bowls in a tray on a stable table. A small jug laid on its side scoops water down to 1 cm. Estimated material cost with reused packaging is CZK 0–40. An adult stays by the shallow water. Empty both bowls immediately after use.[^7]
+
+There is no printed sheet. The channel is a plain rectangle with two folds, one line and one cross, and every length stands in the text and the pictures.
 
 ## 🔬 Checked science
 
@@ -19,6 +23,7 @@ Use an empty capped drinks bottle and clean milk carton, a small rigid box and t
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Tank level switch*. Set the time to 45 minutes instead of 35–45. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Two halves of the channel* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Float controller* and revise the trial heading.
 - **v1.1** — Replace inaccessible sources for *Float controller* and update the supporting notes.

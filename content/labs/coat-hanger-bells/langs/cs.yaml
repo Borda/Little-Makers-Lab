@@ -1,25 +1,58 @@
 title: Ramínkové zvony
-question: 🔮 Odhadni – Jak se změní zvuk ramínka, když se prsty dotkneš uší?
+question: 🔮 Odhadni – Co uslyšíš, když si zavřeš uši a ramínko ťukne do židle?
 materials:
-  - item: 🧶 2 bavlněné provázky po 60 cm
+  - item: 🧶 2 bavlněné provázky
+    detail: po 60 cm
 tools:
-  - item: 🪝 Nepoškozené potažené drátěné ramínko
-  - item: ✂️ Nůžky, 🥄 vařečka, ✏️ tužka
+  - item: 〰️ Drátěné ramínko, 💺 židle s opěradlem
+  - item: ✂️ Nůžky, 📏 metr, ✏️ tužka
 steps:
-  - 🧑 Přivaž provázek ke každému rohu spodní příčky. Každý volný konec sevři mezi palec a ukazovák.
-  - Nech ramínko viset nad stolem. Přibliž ukazováky ke kůži vedle ušních otvorů bez dotyku. 🧑 Dospělý lehce ťukne vařečkou na střed příčky.
-  - Nech ramínko doznít. Přilož ukazováky na stejná místa vedle otvorů. Otvory nech volné. 🧑 Zopakujte stejný ťuk.
-  - Každému zvuku dej jméno. ✅ Zapiš, jak zněl každý ťuk. Zkus 3 dvojice, druhou v opačném pořadí.
-rows: [Dvojice, Bez dotyku, S dotykem]
-variants: [1, 2, 3]
-reason: Ťuk rozchvěje kov. Provázky vedou chvění do prstů a k uchu. Dotykem stolu podobně zaslechneš tikání hodin.
-help: Nastříhejte provázky a ťukejte jen lehce. Provázky jen držte, bez omotávání. Prsty nepatří dovnitř uší. Při nepříjemném zvuku zastavte.
+  - Ustřihni 2 provázky po 60 cm. Ke každému rohu ramínka jeden přivaž dvěma uzly.
+  - Sevři volné konce prsty a zvedni ramínko. Háček se otočí dolů. Stoupni si vedle židle.
+  - Konce drž kousek od uší. Nakloň se, ať ramínko jednou lehce ťukne do opěradla. Počítej, dokud zvoní. Zapiš číslo.
+  - Prsty s provázkem zlehka přitiskni chlopně před ušima. Do uší nic nestrkej. Ťukni stejně a zapiš. ✅ Obojí zkus třikrát.
+rows: [Pokus, Volné uši, Zavřené uši]
+variants: [První, Druhý, Třetí]
+reason: Ťuknutí rozkmitá kov. K volným uším nese zvuk vzduch. K zavřeným vedou chvění provázky a prsty, takže zní jinak. Vyšel ti tip? Polož tikající hodiny na stůl a ucho na desku.
+help: Zkontrolujte hladký konec háčku. Provázky neomotávat kolem prstů ani krku, nic do uší. Při nepříjemném zvuku skončete. Pak provázky ukliďte.
 challenges:
-  - Zahraj zvuky hlasem. Kdy zněl který?
-  - Kolikrát se zvuk změnil?
-  - 🧑 Tipni rozdíl u rohu. Dospělý ťuká stejně. Uši nech volné.
-how: 🛠️ Připrav ramínko
+  child: Přivaž místo ramínka kovovou lžíci. Kam dopočítáš teď?
+  teen: Vyměň jen provázky, třeba za vlnu. Tipni si, co se změní, a třikrát to ověř.
+easier: Mladší dítě poslouchá zvony a vymýšlí, co mu připomínají. Uzly uvaž ty.
+next: Provázky nesly zvonění. Donesou i tvoje slova?
+how: 🛠️ Připrav zvony
 why: 💡 Sleduj cestu chvění
-test: 🧪 Porovnej zvuk
-improve: 🚀 Posuň místo ťuknutí
+test: 🧪 Počítej, jak dlouho zvoní
+improve: 🚀 Vyzkoušej jiné zvony
 gap: Délka každého provázku
+construction:
+  - [
+      Připrav provázky,
+      "Odměř 60 cm provázku a ustřihni ho. Polož ho vedle zbytku a ustřihni druhý stejně dlouhý. Leží oba konce u sebe?",
+    ]
+  - [
+      Přivaž oba rohy,
+      "Polož ramínko na stůl. Prostrč konec provázku rohem a oviň ho kolem dlouhé tyčky. Uvaž dva uzly na sobě a utáhni je. Stejně přivaž druhý roh. Drží uzly, když zatáhneš?",
+    ]
+  - [
+      Zvedni ramínko,
+      "Každý volný konec sevři mezi palec a ukazovák. Kolem prstů ho neomotávej. Zvedni ruce. Ramínko se otočí háčkem dolů a tak to má být. Visí dlouhá tyčka rovně?",
+    ]
+  - [
+      Ťukni s volnýma ušima,
+      "Stoupni si tak, aby mezi ramínkem a opěradlem zbylo 10 cm. Visí ramínko moc vysoko? Skrč se. Ruce drž 10 cm od uší. Nakloň se, jednou lehce ťukni a hned se narovnej. Od ťuknutí počítej. Skonči, až nic neslyšíš.",
+    ]
+  - [
+      Najdi chlopeň,
+      "Před otvorem ucha nahmatáš malou měkkou chlopeň. Na obrázku je žlutá. Zlehka ji přitiskni prsty, které drží provázek. Otvor se zavře. Dovnitř nikdy nic nestrkej. Stejně zavři druhé ucho.",
+    ]
+  - [
+      Ťukni se zavřenýma ušima,
+      "Obě chlopně drž zavřené. Nakloň se jako předtím, jednou lehce ťukni a hned se narovnej. Zase počítej, dokud zvuk slyšíš. Je zvuk nepříjemný? Dej ruce pryč a skonči.",
+    ]
+checks:
+  - [
+      Ramínko zůstalo u židle,
+      "Zvuk hned zmizí. Po ťuknutí se narovnej. Ramínko i provázky mají viset volně a nedotýkat se ani oblečení.",
+    ]
+  - [Dlouhá tyčka visí šikmo, "Jeden provázek je delší. Sevři ho prsty níž, až bude tyčka rovně."]

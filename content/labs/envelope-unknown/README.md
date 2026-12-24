@@ -1,20 +1,20 @@
 # ✉️ Mystery envelopes
 
-Ages 8–12 with an adult, about 30 minutes, challenging. Can a friend work out how many cards hide in one envelope when told only the total, with two loose cards added? The child cuts 20 cards from one A4 sheet, fills three envelopes with the same secret number, adds two loose cards and says the total. The friend guesses before the envelopes are opened. The lab fills the early-algebra gap in the chapter: an unknown quantity is found by undoing what is known. The nearest labs differ. [Missing bead](../missing-bead/README.md) finds one hidden counter by checking odd rows and columns, and [sharing string](../sharing-string/README.md) asks about divisors. Here the hidden number is the same in three places and the child reasons from one total.
+Ages 7–12 with an adult, about 30 minutes, challenging. Can a friend work out how many cards hide in one envelope when told only the total, with two loose cards added? The child cuts 20 cards from one A4 sheet, fills three envelopes with the same secret number, adds two loose cards and says the total. The friend guesses before the envelopes are opened. The lab fills the early-algebra gap in the chapter: an unknown quantity is found by undoing what is known. The nearest labs differ. [Missing bead](../missing-bead/README.md) finds one hidden counter by checking odd rows and columns, and [sharing string](../sharing-string/README.md) asks about divisors. Here the hidden number is the same in three places and the child reasons from one total.
 
 ## 🧪 Family trial
 
 Work at a table indoors. Provide three identical envelopes of at least 11 × 16 cm, one sheet of A4 paper, scissors, a 30 cm ruler and a pencil.
 
-1. Draw four columns and five rows of 5 cm on the A4 sheet and cut out 20 cards.
-2. The friend turns away. The hider puts the same number of cards, from 2 to 6, into each envelope and leaves two cards outside. An adult hides when the child plays alone.
-3. The hider counts all 20 or fewer cards, writes the total and says only that number.
+1. Mark 5 cm steps on all four edges of the A4 sheet, join them into four columns and five rows and cut out 20 cards. Two copies of the printed template give the same 20 cards.
+2. The friend turns away. The hider deals one card at a time into the three envelopes, for 2 to 6 rounds, and leaves two cards outside. An adult hides when the child plays alone.
+3. The hider counts all 20 or fewer cards, writes the total and says that number and that the envelopes match. The flaps stay unglued and the spare cards stay hidden.
 4. The friend writes a guess for one envelope, then the envelopes are opened and counted.
-5. Reset by collecting every card. Repeat with another number. The variable is the secret share. The three envelopes, the two loose cards and the cards stay the same.
+5. Reset by collecting every card. Swap roles and repeat with another number. The variable is the secret share. The three envelopes, the two loose cards and the cards stay the same.
 
 Records: the game, the total, and the guess next to the truth. The card does not say how to find the share. The reason names the cause: the loose cards are not in the envelopes, and what is left is three equal piles.
 
-**Sources.** The idea of finding an unknown through the same operations a child already uses to balance a sum follows work on early algebra: Carraher and Schliemann, "Early algebra and algebraic reasoning", in *Second Handbook of Research on Mathematics Teaching and Learning* (2007); Kieran, "Algebraic thinking in the early grades: What is it?", *The Mathematics Educator* 8(1) (2004). The envelope game is an original design for this book. No URL is cited because none was checked.
+**Design.** The envelope game is an original design for this book. The arithmetic behind it is sourced under Checked science.
 
 **Safety.** Paper edges can cut skin, so a child uses blunt-ended scissors with an adult nearby. Small paper pieces stay away from children under three.
 
@@ -26,15 +26,14 @@ Records: the game, the total, and the guess next to the truth. The card does not
 
 The [model](scripts/envelope_unknown.py) reads [centimetres](dimensions.yaml). Running `make model envelope-unknown` measured:
 
-| Check                                      | Result                                                                 |
-| ------------------------------------------ | ---------------------------------------------------------------------- |
-| Grid of cards on A4                        | 4 × 5 cards of 5 cm use 20 × 25 cm of the 21 × 29.7 cm sheet, 20 cards |
-| Card inside an envelope of 11.4 × 16.2 cm  | Inner width 10.6 cm leaves 5.6 cm beside a 5 cm card                   |
-| Totals with 3 envelopes and 2 loose cards  | Shares 2, 3, 4, 5 and 6 give 8, 11, 14, 17 and 20, each total unique   |
-| Four-envelope challenge with 3 loose cards | Shares 2, 3 and 4 give 11, 15 and 19 cards, within the 20 available    |
-| Envelope holding 4 cards                   | 0.072 cm thick, with a stack 0.048 cm thick                            |
-| Row of three envelopes                     | 40.6 cm wide with 3.2 cm between envelopes                             |
-| Two loose cards in front of the envelopes  | 3.1 cm clear of the envelope row                                       |
+| Check                                     | Result                                                                 |
+| ----------------------------------------- | ---------------------------------------------------------------------- |
+| Grid of cards on A4                       | 4 × 5 cards of 5 cm use 20 × 25 cm of the 21 × 29.7 cm sheet, 20 cards |
+| Card inside an envelope of 11.4 × 16.2 cm | Inner width 10.6 cm leaves 5.6 cm beside a 5 cm card                   |
+| Totals with 3 envelopes and 2 loose cards | Shares 2, 3, 4, 5 and 6 give 8, 11, 14, 17 and 20, each total unique   |
+| Envelope holding 4 cards                  | 0.072 cm thick, with a stack 0.048 cm thick                            |
+| Row of three envelopes                    | 40.6 cm wide with 3.2 cm between envelopes                             |
+| Two loose cards in front of the envelopes | 3.1 cm clear of the envelope row                                       |
 
 The checks establish static fit and arithmetic. They do not establish how a child cuts, counts or reasons. A physical trial, a blind reading and a child following the instructions are pending. No family results are recorded.
 
@@ -43,10 +42,11 @@ The checks establish static fit and arithmetic. They do not establish how a chil
 - Taking the same amount from both sides of a balanced sum keeps it balanced, so setting the two loose cards aside from the total leaves the envelope cards in balance.[^1]
 - Dividing both sides of a balanced sum by the same non-zero number keeps it balanced, so the cards in the envelopes split into three equal piles.[^2] The same source teaches this with identical envelopes that hide equal numbers of counters.
 - Small loose items, such as bits of paper cut from the cards, are kept away from children under three.[^5] The page speaks of small objects in general, not paper.
-- The card used to say a receipt gives a roll's price the same way. No source for that example was found, so it was replaced by a plain statement that mathematicians find unknowns this way.
+- The card used to say a receipt gives a roll's price. No source for that example was found, so it was replaced by plain arithmetic with invented prices: 14 − 2 = 12 crowns for three equal rolls, and 12 ÷ 3 = 4 crowns each. It makes no claim about real receipts or prices.
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Cipher wheel*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Ten cards per copy* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Mystery envelopes* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.

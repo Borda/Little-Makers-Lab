@@ -1,26 +1,29 @@
 title: Balance bike stopping distance
 question: 🔮 Predict – Where will you stop past the line on tarmac, and where on grass?
 materials:
-  - item: 🖍️ Pavement chalk
+  - item: 🤍 Pavement chalk
+    detail: bright
 tools:
-  - item: Balance bike or bicycle
+  - item: 🚲 Balance bike or bicycle
     detail: your own
-  - item: Helmet and sturdy closed shoes
-  - item: 📏 5 m tape, 🍼 4 bottles
+  - item: 🪖 Helmet and 👟 sturdy closed shoes
+  - item: 📏 5 m tape, 🍼 4 empty bottles
     alternative: 4 shoes
 steps:
-  - 🧑 With an adult, find a flat, dry place with no cars or people. Put on your helmet.
-  - 📏 Measure 5 m. 🖍️ Draw a start and a brake line. Stand a 🍼 bottle at each end of both.
-  - Push off 3 times from the start, then lift your feet. At the brake line stop with your feet, or on a bicycle the rear brake.
-  - Count heel-to-toe steps from the line to the front wheel. 🧑 Repeat on grass, then tarmac.
+  - 🧑 With an adult, find a flat, dry place with no cars or people. Put on your helmet and fasten it.
+  - 🧑 An adult measures 📏 5 m on tarmac and grass. Mark tarmac with 2 🖍️ lines, grass with 🍼 bottles. Put the tape away.
+  - Put the front wheel on the start. Push off 3× and lift your feet. At line two brake with your feet, on a bicycle gently with the rear brake.
+  - Lay the chalk by the front wheel. Count heel-to-toe steps to it from the line. Then ride on grass, then tarmac again.
 rows: [Ride, My guess, Stop (steps)]
 variants: [Tarmac, Grass, Tarmac again]
-reason: Shoes rub the ground (on a bicycle, the brake) and slow it. On grass the soft ground slows the wheels. Was your guess right? So do pushchairs in sand.
-help: Stay with the child. Flat, no cars or slopes, helmet always. Check rules and weather. Stop if wet, icy or anyone comes. Rear brake only, gently.
+reason: Shoes (on a bicycle, the brake) rub and take your speed. On grass, soft ground slows the wheels too. Good guess? Push a pushchair in sand.
+help: Stay with the child. Flat, no cars, helmet always. Check rules and weather. Stop if wet, icy or anyone comes. Rear brake only, gently.
 challenges:
-  - "Call the number of steps."
-  - "Compare both stops in cm."
-  - "🧑 Same start, helmet. Guess and measure after 2 pushes."
+  young: Chalk your next target. Do you hit it?
+  child: Measure the stops in cm. How far apart?
+  teen: Other sturdy shoes or 2 pushes? Measure.
+easier: A younger helper stands by the adult and calls “Stop!” at the line.
+next: How far does a wheel go in one turn?
 how: 🛠️ Set up the lanes
 why: 💡 Understand braking
 test: "🧪 Call your stopping distance"
@@ -28,18 +31,33 @@ improve: 🚀 Improve the test
 gap: Run-up
 construction:
   - [
-      "Choose a safe place",
-      "🧑 An adult stays with you the whole time. Find flat, dry tarmac with no cars and mown grass beside it. Is there free space all round and nobody coming? Put on your helmet and sturdy shoes. On a bicycle with brakes, brake gently with the rear brake only.",
+      "Put on your helmet",
+      "🧑 An adult stays with you the whole time. Find flat, dry tarmac with no cars and mown grass beside it. Is there free space all round? Put on sturdy closed shoes. Put on your helmet and fasten the strap under your chin. Does it stay put when you shake your head?",
     ]
   - [
-      "Mark the tarmac lane",
-      "📏 Lay the tape measure straight out to 5 m. 🖍️ Draw the start at one end and the brake line at the other. Stand a 🍼 bottle at each end of both lines. Leave at least 5 m free past the brake line.",
+      "Measure two lanes",
+      "🧑 An adult pulls the 📏 tape out to 5 m, first on the tarmac, then on the grass. Hold the start in place. Leave at least 5 m free past the end of each lane. At the sides 2 m is enough.",
     ]
   - [
-      "Mark the grass lane",
-      "Chalk does not show on grass. 📏 Measure 5 m again. Mark the start and the brake line with 🍼 bottles only. Is this lane as long and as flat as the tarmac one?",
+      "Mark start and brake line",
+      "On the tarmac draw a 🖍️ line at both ends of the tape. Chalk does not show on grass. Stand 🍼 bottles there, two at the start and two at the brake line. Can you ride between them? Put the tape away before you ride and the chalk in your pocket.",
     ]
   - [
-      "Measure the stop",
-      "Leave the bike where it stopped. Put your heel on the brake line. Walk heel to toe to the front wheel and count the steps. Does your last step touch the wheel? 🧑 An adult lays the tape from the line and reads the cm.",
+      "Set off",
+      "Put the front wheel on the start. Push off with your feet three times. Then lift both feet and ride straight. Is anyone in front of you? If so, stop at once.",
     ]
+  - [
+      "Stop at the brake line",
+      "Is the front wheel on the line? Put both feet on the ground and brake with your soles. On a bicycle brake only gently with the rear brake. Do you roll on a little? That is your stopping distance.",
+    ]
+  - [
+      "Mark where you stand",
+      "Get off and hold the handlebar with one hand. With the other hand lay the chalk on the ground by the front wheel, where it touches the ground. Then lay the bike aside. The chalk stays where it is.",
+    ]
+  - [
+      "Count the steps",
+      "Put your heel on the brake line. Put the other heel right in front of your toes. Walk to the chalk like this and count. End with the step that reaches the chalk. Write the number down. Then ride on the grass, and after that on the tarmac again.",
+    ]
+checks:
+  - ["You stop before the line", "Move the start closer, to 3 m for example. Do the same on tarmac and grass."]
+  - ["There are gaps between your shoes", "Start again from the line. Your heel always touches your toes."]

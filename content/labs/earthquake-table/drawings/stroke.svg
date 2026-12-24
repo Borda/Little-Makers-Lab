@@ -1,26 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 274">
-<path d="M83 133H101V224H146V241H83Z" fill="#ecc893" stroke="#735339" stroke-width="4"/>
-<path d="M254 26H272V224H317V241H254Z" fill="#ecc893" stroke="#735339" stroke-width="4"/>
-<path d="M70.00,133.00 70.00,241.00" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<path d="M70.00,133.00 81.00,133.00" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<path d="M70.00,241.00 81.00,241.00" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<path d="M240.00,26.00 240.00,241.00" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<path d="M240.00,26.00 252.00,26.00" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<path d="M240.00,241.00 252.00,241.00" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<text x="45" y="119" text-anchor="middle" fill="#195d8d" font-family="Noto Sans, sans-serif" font-weight="700" font-size="42">9 cm</text>
-<text x="174" y="53" text-anchor="middle" fill="#195d8d" font-family="Noto Sans, sans-serif" font-weight="700" font-size="42">18 cm</text>
-<text x="164" y="199" text-anchor="middle" fill="#195d8d" font-family="Noto Sans, sans-serif" font-weight="700" font-size="42">3 cm</text>
-<path d="M137.00,210.00 128.00,222.00" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<rect x="441" y="46" width="246" height="165" rx="4" fill="#c6935b" stroke="#735339" stroke-width="4"/>
-<path d="M526 125H555V148H526Z M595 125H624V148H595Z" fill="#f1d8a9" stroke="#735339" stroke-width="2"/>
-<path d="M522 127H529V149H522Z M552 127H559V149H552Z M591 127H598V149H591Z M621 127H628V149H621Z" fill="#3c82af"/>
-<path d="M526 125H555 M595 125H624" fill="none" stroke="#735339" stroke-width="5"/>
-<path d="M412 111H435V118H412Z M412 144H435V151H412Z M443 127H462V134H443Z" fill="#195d8d"/>
-<path d="M395.00,114.50 395.00,147.50" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<path d="M395.00,114.50 410.00,114.50" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<path d="M395.00,147.50 410.00,147.50" fill="none" stroke="#195d8d" stroke-width="3" stroke-linecap="round" />
-<text x="383" y="79" text-anchor="middle" fill="#195d8d" font-family="Noto Sans, sans-serif" font-weight="700" font-size="42">4 cm</text>
-<path d="M654.00,85.00 654.00,178.00" fill="none" stroke="#193d59" stroke-width="5" stroke-linecap="round" />
-<polygon points="644.00,97.00 654.00,78.00 664.00,97.00" fill="#193d59" stroke="#193d59" stroke-width="0" stroke-linejoin="round"/>
-<polygon points="644.00,167.00 654.00,186.00 664.00,167.00" fill="#193d59" stroke="#193d59" stroke-width="0" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 132" stroke-linecap="round" stroke-linejoin="round">
+  <title>The foot moves with the board while the tip stays behind</title>
+  <rect x="0" y="0" width="192" height="132" rx="10" fill="#EFF6F9"/>
+  <rect x="208" y="0" width="192" height="132" rx="10" fill="#EFF6F9"/>
+  <rect x="36" y="112" width="120" height="8" rx="1.5" fill="#E3B27A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M104.0 9.0L104.0 13.9M104.0 17.9L104.0 22.8M104.0 26.8L104.0 31.8M104.0 35.8L104.0 40.7M104.0 44.7L104.0 49.6M104.0 53.6L104.0 58.5M104.0 62.5L104.0 67.4M104.0 71.4L104.0 76.3M104.0 80.3L104.0 85.3M104.0 89.3L104.0 94.2M104.0 98.2L104.0 103.1M104.0 107.1L104.0 112.0" fill="none" stroke="#4A6273" stroke-width="1.6" stroke-linecap="butt"/>
+  <path d="M84 108.8H102C102 70.2 102 42.2 102 19H106.2C106.2 42.2 106.2 70.2 106.2 112H84Z" fill="#F6DDAE" stroke="#8F4A26" stroke-width="2.2"/>
+  <rect x="79" y="104.8" width="21" height="6.5" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M264.0 9.0L264.0 13.9M264.0 17.9L264.0 22.8M264.0 26.8L264.0 31.8M264.0 35.8L264.0 40.7M264.0 44.7L264.0 49.6M264.0 53.6L264.0 58.5M264.0 62.5L264.0 67.4M264.0 71.4L264.0 76.3M264.0 80.3L264.0 85.3M264.0 89.3L264.0 94.2M264.0 98.2L264.0 103.1M264.0 107.1L264.0 112.0" fill="none" stroke="#4A6273" stroke-width="1.6" stroke-linecap="butt"/>
+  <rect x="222" y="112" width="120" height="8" rx="1.5" fill="#E3B27A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M270 108.8H288C288 70.2 278.3 42.2 266.4 19H270.6C282.5 42.2 292.2 70.2 292.2 112H270Z" fill="#F6DDAE" stroke="#8F4A26" stroke-width="2.2"/>
+  <rect x="265" y="104.8" width="21" height="6.5" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M350 116L386 116M376.9 109.8L386 116L376.9 122.2" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

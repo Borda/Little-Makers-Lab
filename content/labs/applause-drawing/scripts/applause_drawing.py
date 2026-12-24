@@ -1,24 +1,23 @@
-"""Build the printed practice waveform and show the ruler used to read it.
+"""Build the printed card with three drawn claps and the ruler used to read them.
 
-Purpose: Give the lab a tabletop opening view of the phone-free activity. Show three illustrative claps on a single
-    graph with a visible centre line and common vertical scale.
-Scope: Read centimetres from out/geometry.json. Position the reference line, trace and ruler on dimensioned objects.
-    The spikes describe a drawing, with no simulation or audio recording in the scene.
+Purpose: Give the lab a tabletop opening view of the phone-free activity at its printed size. Show three drawn claps on
+    one centre line and check that the tallest upward tip belongs to a different clap than the largest swing.
+Scope: Read centimetres from out/geometry.json. Place the centre line, claps, letters and ruler on dimensioned objects.
+    The claps are drawn examples, with no simulation or audio recording in the scene.
 Usage: Run make model applause-drawing or make render applause-drawing at the repository root.
-Outputs: Populate the shared tabletop scene and print the trace heights, spacing and card size measured in Blender.
-Failure: Raise if any pulse or ruler overlaps the wrong area or if three distinct peak heights cannot be compared.
+Outputs: Populate the shared tabletop scene and print the swing of each clap measured in Blender.
+Failure: Raise if claps overlap, if swings differ by less than 2 mm or if the ruler covers a clap or a letter.
 Used by: The applause-drawing model and render workflow.
 """
 
 from itertools import pairwise
-from math import isclose
 
 import bpy
 from studio import box, dimensions, light, material
 
 
-def _ink(name, vertices, z, ink, width):
-    """Make a visible ink stroke across the card face."""
+def _ink(name: str, vertices: list[tuple], z: float, ink, width: float):
+    """Make a visible ink stroke across a flat face."""
     path = bpy.data.curves.new(name, "CURVE")
     path.dimensions = "3D"
     path.bevel_depth = width
@@ -33,63 +32,78 @@ def _ink(name, vertices, z, ink, width):
     return spline
 
 
-def assemble() -> None:
-    """Place the waveform, check the trace heights and fit a ruler beside it."""
-    d = dimensions()
-    length, depth, thickness = d["card"]
-    centres = d["pulse_centres"]
-    peaks = d["pulse_peaks"]
-    width = d["pulse_width"]
-    if len(centres) != 3 or len(set(peaks)) != 3 or not 0 < width < min(b - a for a, b in pairwise(centres)):
-        raise ValueError("The card needs three distinct, separated claps")
-    paper = material("Ivory graph card", (0.95, 0.88, 0.76), (33, 39, 61), 0.003)
-    card = box("Practice waveform card", (0, 0, thickness / 2), (length, depth, thickness), paper, 0.017)
-    axis_ink = material("Muted axis ink", (0.16, 0.26, 0.33), (40, 40, 40), 0)
-    trace_ink = material("Royal blue pen", (0.011, 0.16, 0.45), (42, 42, 42), 0)
-    grid_ink = material("Fine blue graph marks", (0.50, 0.58, 0.59), (40, 40, 40), 0)
-    card_top = max((card.matrix_world @ vertex.co).z for vertex in card.data.vertices)
-    line_end = length / 2 - 0.65
-    for level in (-2, -1, 1, 2):
-        _ink("Horizontal guide", [(-line_end, level), (line_end, level)], card_top, grid_ink, 0.017)
-    _ink("Centre line", [(-line_end, 0), (line_end, 0)], card_top, axis_ink, 0.028)
-    _ink("Time arrow", [(line_end - 0.32, 0.15), (line_end, 0), (line_end - 0.32, -0.15)], card_top, axis_ink, 0.028)
-    profile = [
-        (-0.5, 0),
-        (-0.36, 0.07),
-        (-0.27, -0.14),
-        (-0.19, 0.38),
-        (-0.10, -0.65),
-        (0, 1),
-        (0.10, -0.8),
-        (0.20, 0.48),
-        (0.30, -0.24),
-        (0.40, 0.11),
-        (0.50, 0),
-    ]
-    for name, middle, peak in zip(("A", "B", "C"), centres, peaks, strict=True):
-        vertices = [(middle + dx * width, height * peak) for dx, height in profile]
-        pulse = _ink(f"Clap {name}", vertices, card_top, trace_ink, 0.048)
-        measured = max(abs(point.co.y) for point in pulse.points)
-        if not 0 < measured < depth / 2 or not isclose(measured, peak, abs_tol=0.00001):
-            raise ValueError(f"Clap {name} has an invalid height on the card")
-        if max(abs(point.co.x) for point in pulse.points) >= line_end:
-            raise ValueError(f"Clap {name} passes beyond the axis")
-        print(f"Clap {name}: {measured:g} cm peak on the practice graph")
+def _letter(value: str, x: float, y: float, z: float, size: float, ink) -> float:
+    """Print a mark centred on a point and return its lowest edge."""
+    bpy.ops.object.text_add()
+    mark = bpy.context.object
+    mark.name = f"Mark {value}"
+    mark.data.body = value
+    mark.data.size = size
+    mark.data.offset = size * 0.035
+    mark.data.materials.append(ink)
+    bpy.ops.object.convert(target="MESH")
+    bpy.ops.object.origin_set(type="ORIGIN_GEOMETRY", center="BOUNDS")
+    mark.location = (x, y, z)
+    return y - mark.dimensions.y / 2
+
+
+def _draw_claps(d: dict, top: float) -> tuple[dict[str, tuple[float, float]], float]:
+    """Draw the claps and letters, then return each upward and downward reach and the lowest printed edge."""
+    axis_ink = material("Grey centre line ink", (0.03, 0.06, 0.10), (40, 40, 40), 0)
+    trace_ink = material("Violet clap ink", (0.07, 0.012, 0.24), (42, 42, 42), 0)
+    _ink("Centre line", [(0, 0), (d["line"], 0)], top, axis_ink, 0.02)
+    reach, ends, lowest = {}, [], 0.0
+    for start, (name, points) in zip(d["clap_starts"], d["claps"].items(), strict=True):
+        trace = _ink(f"Clap {name}", [(start + dx, height) for dx, height in points], top + 0.004, trace_ink, 0.036)
+        heights = [point.co.y for point in trace.points]
+        reach[name] = (max(heights), -min(heights))
+        ends.append((start, start + points[-1][0]))
+        lowest = min(
+            lowest, *heights, _letter(name, start + d["letter_right"], -d["letter_drop"], top + 0.004, 0.62, axis_ink)
+        )
+    if ends[0][0] < 0 or ends[-1][1] > d["line"] or any(b[0] - a[1] < 0.5 for a, b in pairwise(ends)):
+        raise ValueError("Leave a quiet gap around each clap on the centre line")
+    return reach, lowest
+
+
+def _place_ruler(d: dict, top: float) -> float:
+    """Lay the divided ruler on the card and return its far edge."""
     rx, ry, rz = d["ruler"]
     x, y = d["ruler_centre"]
-    maple = material("Golden maple ruler", (0.75, 0.43, 0.18), (6, 40, 40), 0.008)
-    ruler = box("Ruler", (x, y, rz / 2), (rx, ry, rz), maple, 0.04)
+    plastic = material("Blue plastic ruler", (0.10, 0.42, 0.78), (6, 40, 40), 0.004)
+    mark_ink = material("Navy division ink", (0.01, 0.05, 0.13), (40, 40, 40), 0)
+    ruler = box("Ruler", (x, y, top + rz / 2), (rx, ry, rz), plastic, 0.04)
     ruler_top = max((ruler.matrix_world @ vertex.co).z for vertex in ruler.data.vertices)
-    ruler_back = max((ruler.matrix_world @ vertex.co).y for vertex in ruler.data.vertices)
-    card_front = min((card.matrix_world @ vertex.co).y for vertex in card.data.vertices)
-    if ruler_back >= card_front or not isclose(ruler_top, rz, abs_tol=0.00001):
-        raise ValueError("Place the ruler on the table beside the card")
-    for tick in range(-55, 56):
-        tx = x + tick / 10
-        reach = 0.45 if tick % 10 == 0 else 0.28 if tick % 5 == 0 else 0.16
-        _ink("Ruler division", [(tx, ruler_back - 0.09), (tx, ruler_back - 0.09 - reach)], ruler_top, axis_ink, 0.009)
-    print(f"Card {length:g} x {depth:g} cm, ruler clears card by {card_front - ruler_back:.3f} cm")
+    far_edge = max((ruler.matrix_world @ vertex.co).y for vertex in ruler.data.vertices)
+    for tick in range(151):
+        tx = x - rx / 2 + 0.5 + tick / 10
+        length = 0.6 if tick % 10 == 0 else 0.45 if tick % 5 == 0 else 0.3
+        _ink("Ruler division", [(tx, far_edge - 0.05), (tx, far_edge - 0.05 - length)], ruler_top, mark_ink, 0.011)
+        if tick % 10 == 0:
+            _letter(str(tick // 10), tx, far_edge - 0.95, ruler_top + 0.002, 0.42, mark_ink)
+    return far_edge
+
+
+def assemble() -> None:
+    """Place the card, compare the drawn swings and lay a ruler below them."""
+    d = dimensions()
+    width, depth, top = d["sheet"]
+    paper = material("White paper card", (0.93, 0.92, 0.88), (33, 39, 61), 0.002)
+    box("Printed card", (width / 2 - d["graph_left"], depth / 2 - d["graph_above_edge"], top / 2), d["sheet"], paper, 0)
+    reach, lowest = _draw_claps(d, top)
+    swings = {name: max(both) for name, both in reach.items()}
+    for name, (up, down) in reach.items():
+        print(f"Clap {name}: {up * 10:.0f} mm up, {down * 10:.0f} mm down, swing {swings[name] * 10:.0f} mm")
+    ordered = sorted(swings.values())
+    if any(b - a < 0.199 for a, b in pairwise(ordered)):
+        raise ValueError("Swings must differ by at least 2 mm to be read with a ruler")
+    if max(swings, key=lambda name: swings[name]) == max(reach, key=lambda name: reach[name][0]):
+        raise ValueError("The largest swing should not belong to the highest tip")
+    gap = lowest - _place_ruler(d, top)
+    if gap <= 0:
+        raise ValueError("The ruler covers part of the graph")
+    print(f"Card {width:g} x {depth:g} cm, ruler {gap * 10:.0f} mm below the graph")
     desk = material("Blue-green worktop", (0.25, 0.47, 0.44), (8, 14, 12), 0.007)
     box("Table", (0, 0, -0.5), (95, 84, 1), desk, 0.14)
-    light((-13, -9, 16), (0, 0, 0), 1600, 14)
-    light((10, 6, 15), (0, 0, 0), 800, 9)
+    light((-14, 9, 13), (4, 0, 0), 2600, 9)
+    light((18, 8, 13), (4, 0, 0), 1300, 9)

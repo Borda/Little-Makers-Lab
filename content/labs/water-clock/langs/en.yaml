@@ -1,45 +1,64 @@
 title: Water clock
-question: 🔮 Predict – Which gap will be largest?
+question: 🔮 Predict – In which of the three minutes will the water level drop most?
 materials:
-  - item: 🥛 Clear plastic tub
-    detail: straight sides, Ø 11 × 14 cm
-  - item: 🟨 Tape and 💧 cold water
+  - item: 🗃️ Clear plastic tub
+    detail: straight, Ø 11 × 14 cm
+  - item: 🟨 Sticky tape, 💧 cold water
 tools:
-  - item: 🥣 2 l plastic bowl, sturdy 10 cm stand
-  - item: 🛠️ 2 mm drill bit for an adult
-  - item: 🕒 Stopwatch, 📏 ruler and 🖊️ marker
+  - item: 🥣 2 l plastic bowl, 🥛 cup, 🧽 cloth
+  - item: ✂️ Scissors, 📦 sturdy box
+    detail: 10 cm high
+  - item: 🛠️ Drill with a 2 mm bit
+    detail: for an adult
+  - item: 🕒 Stopwatch, 📏 ruler, 🖊️ marker
 steps:
-  - 🧑 Ask an adult for a hole 1 cm above the base. Tape it shut. On the stand, point the hole towards the bowl.
-  - Tape a vertical strip beside the hole. Fill to 11 cm and mark the level.
-  - 🧑 Signal the adult to uncover the hole. ⏳ Start the timer at the same time. Look level with the water. Mark it at 1, 2 and 3 min.
-  - 📏 Measure the vertical gap in mm between each pair of neighbouring marks. Check your guess.
+  - 🧑 An adult drills a hole 1 cm above the base. Tape it shut. Stand the tub at the edge of the box, hole over the bowl.
+  - Stick an upright strip of tape on the tub. Draw a line 11 cm up. Pour in water to about 1 cm above it.
+  - Peel the tape off the hole. When the water drops to the line, start the stopwatch. ⏳ After 1, 2 and 3 min, mark the level with a new line.
+  - 📏 Measure the gaps between neighbouring lines in mm. Compare them with your guess.
 rows: [Minute, Guess (mm), Drop (mm)]
 variants: [0–1, 1–2, 2–3]
-reason: A taller column of water pushes harder at the hole, so the water flows out faster at first.
-help: Work together at a table. Drill and smooth the hole. Stop and wipe up if water misses the bowl.
+reason: A taller column of water pushes harder at the hole, so water flows faster. So the level drops most at first. Was your guess right? Watch a leaky cup too.
+help: Stay at the table. Drill and smooth the hole. Wipe up spilt water at once.
 challenges:
-  - Point to the pair of marks closest together.
-  - How many millimetres do the first and last gaps differ by?
-  - Predict the first gap at a 6 cm fill depth. Seal the hole, fill to 6 cm and time another minute.
+  child: How many millimetres do the first and last gaps differ by?
+  teen: Tape the hole and refill. Time 2 min by the lines alone.
+easier: A younger helper watches the stopwatch and calls “now!” after each minute.
+next: This water ran by itself. Control it with a gate!
 how: 🛠️ Set up the clock
-why: 💡 Understand the flow
+why: 💡 Understand the push
 test: 🧪 Compare the minutes
 improve: 🚀 Improve the clock
 gap: Hole diameter
 construction:
   - [
-      "Mark the opening",
-      "Hold the ruler upright against the straight side of the container. Mark a dot 1 cm above the base. 🧑 An adult drills a 2 mm hole there and smooths the edges.",
+      "Mark the hole",
+      "Stand the tub on the table. Hold the ruler against it with zero at the bottom. Mark a dot 1 cm above the table. 🧑 An adult drills a 2 mm hole at the dot and smooths it.",
     ]
   - [
-      "Cover the opening",
-      "Dry the wall around the hole. Centre a short strip of tape over the hole on the outside. Press all around it. Leave one end loose so you can peel it off easily.",
+      "Tape the hole shut",
+      "Cut 8 cm of tape. Fold 1 cm over onto itself at one end. Now you have a tab. Dry the tub and stick the middle of the tape over the hole. Leave the tab loose and press the rest down firmly.",
     ]
   - [
-      "Aim the outlet",
-      "On a level table, place a sturdy 10 cm stand right beside the two-litre bowl. Set the container on the stand. Turn the taped hole towards the bowl, above its rim. Does it point into the bowl?",
+      "Stand the tub by the bowl",
+      "Push the bowl up to the box until they touch. Stand the tub at the edge of the box next to the bowl. Turn the taped hole to face over the bowl. The tab points towards you.",
     ]
   - [
-      "Mark the start",
-      "Stick a vertical tape strip beside the hole. With an adult, fill to a depth of 11 cm with cold water. Look at water level and draw the first line on the strip. Stop if it leaks.",
+      "Draw the start line",
+      "Cut a strip of tape almost as long as the tub is tall. Stick it upright on the side facing you. Stand the ruler beside it with zero at the bottom. Draw a line on the tape 11 cm up.",
     ]
+  - [
+      "Pour in the water",
+      "Pour in water with the cup. Stop about 1 cm above the line. Is it dry under the tub? Write three guesses in the table for how many mm the level will drop.",
+    ]
+  - [
+      "Let the water out",
+      "Hold the tub with one hand. With the other, pull the tab until the tape comes off. Is the water running into the bowl?",
+    ]
+  - [
+      "Time the minutes",
+      "Keep your eyes level with the water. When it drops to the line, start the stopwatch. After 1, 2 and 3 minutes, draw a new line at the water level. Leave the stopwatch running. After the third line, stand the tub in the bowl and measure the gaps.",
+    ]
+checks:
+  - ["Water misses the bowl", "Cover the hole with a finger. Push the bowl right up to the box and wipe up."]
+  - ["It drips under the tape", "Pour the water into the bowl. Dry the tub and cover the hole with new tape."]

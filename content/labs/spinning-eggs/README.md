@@ -1,6 +1,6 @@
 # 🥚 Mystery egg
 
-Ages 5–12 with an adult, about 20 minutes plus a few minutes of adult preparation. What happens when you spin an egg, stop it for a moment with a fingertip and let go? A raw egg and a hard-boiled egg look the same from outside. An adult boils one egg in advance, lets it cool and marks both with dots without saying which is which. The child spins one egg at a time on a plate, stops it for about one second and watches whether it starts turning again, then guesses which egg has liquid inside. The [geological core](../geological-core/README.md) shows layers that were drilled out. Here nothing is opened: the child infers the state of the inside from how the outside moves, as seismologists did for the Earth's core.
+Ages 7–12 with an adult, about 20 minutes plus a few minutes of adult preparation. What happens when you spin an egg, stop it for a moment with a fingertip and let go? A raw egg and a hard-boiled egg look the same from outside. An adult boils one egg in advance, lets it cool and marks both with dots without saying which is which. The child spins one egg at a time on a plate, stops it for about one second and watches whether it starts turning again, then guesses which egg has liquid inside. The [geological core](../geological-core/README.md) shows layers that were drilled out. Here nothing is opened: the child infers the state of the inside from how the outside moves, as seismologists did for the Earth's core.
 
 ## 🧪 Family trial
 
@@ -8,7 +8,7 @@ Use a table indoors. Provide two hen's eggs of the same size, a flat plate about
 
 1. An adult boils one egg for about 10 minutes, lets it cool, then marks one egg with one dot and the other with two dots. The adult does not say which is raw.
 2. The child lays the egg with one dot on its side in the middle of the plate. The other egg waits in the bowl.
-3. The child holds two fingertips on the sides of the egg and moves them quickly in opposite directions, then lets go.
+3. The child puts both index fingers on the egg, one at each end, moves them quickly in opposite directions, then lets go.
 4. The child touches the spinning egg from above, stops it, says "one" and lifts the finger. The child counts how long it keeps turning.
 5. Repeat with the egg with two dots, then repeat the first egg. Keep the plate, the place on the plate, the way of spinning and the stop time the same. The only difference between the trials is what is inside the shell.
 6. The adult cracks the egg the child calls raw into the bowl. Wash hands.
@@ -31,7 +31,7 @@ A shell that was held for a long time can stay stopped, so the touch is brief. T
 
 - When both eggs are stopped and released, the hard-cooked egg stays still and the raw egg starts spinning again.[^1]
 - The raw egg restarts because the liquid inside kept moving when the shell stopped, and it drags the shell along.[^2]
-- Earthquake shear waves are stopped by Earth's liquid outer core, which is how scientists know it is liquid.[^3] The egg only shows the idea that motion can reveal liquid, not how the core is built (simplified).
+- Background, not on the card: earthquake shear waves are stopped by Earth's liquid outer core, which is how scientists know it is liquid.[^3] The egg only shows the idea that motion can reveal liquid, not how the core is built (simplified).
 - A fresh egg with a clean, uncracked shell can still carry Salmonella.[^4]
 - After touching raw egg, wash hands, tools and surfaces with hot, soapy water.[^5]
 
@@ -54,6 +54,7 @@ The egg is a Hügelschäffer egg lying on its side. Both eggs carry their dots o
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Geological core sample*. Set the suggested age to 7–12 instead of 5–12. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Mystery egg* and revise the trial instructions.
 - **v1.0** — Introduce *Mystery egg* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

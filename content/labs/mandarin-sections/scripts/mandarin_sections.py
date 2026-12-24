@@ -1,8 +1,8 @@
-"""Arrange an opened mandarin and show two conditions of one isolated juice sac.
+"""Arrange an opened mandarin and show one isolated juice sac.
 
 Purpose: Model how an opened mandarin, plate and observation napkin sit on the same table.
 Scope: Illustrative centimetre geometry read through the shared studio. The remaining fruit has a gap where three
-    segments were removed. The cut-open segment carries visible juice sacs and the napkin shows a static wet mark.
+    segments were removed. The cut-open segment carries visible juice sacs and the dry napkin holds one whole sac.
 Usage: Run make model mandarin-sections or make lab mandarin-sections from the repository root.
 Outputs: Add the fruit, plate, napkin, sacs and lights to the scene and log their checked dimensions and clearances.
 Failure: Raise ValueError if any of the separated pieces touches another piece or overhangs its support.
@@ -114,18 +114,18 @@ def _segment(centre, d, opened, outer, juicy):
     obj = _rings("Open orange wedge" if opened else "Intact orange wedge", rows, outer)
     if opened:
         # Put the visible sacs on the exposed upper skin, leaving a membrane border.
-        for i in range(-4, 5):
+        for i in range(-2, 3):
             for j in range(-2, 3):
-                if abs(i) + abs(j) > 5:
+                if abs(i) + abs(j) > 3:
                     continue
-                x, y, z = point(i * 0.16 + j * 0.024, acos(j * 0.23))
-                short = 1 - abs(i) * 0.048
+                x, y, z = point(i * 0.3 + j * 0.05, acos(j * 0.3))
+                short = 1 - abs(i) * 0.1
                 _sac(
                     "Juice sac inside the opened wedge",
                     (x, y, z + d["sac_width"] * 0.13),
                     d["sac_length"] * short,
                     d["sac_width"] * (0.97 + 0.13 * cos(i + j)),
-                    -0.37 + i * 0.13,
+                    -0.37 + i * 0.2,
                     juicy[(i + j) % len(juicy)],
                 )
     return obj
@@ -139,12 +139,12 @@ def assemble() -> None:
     plate_c = d["plate_center"]
     ceramic = material("Sage ceramic", (0.61, 0.76, 0.66), (8, 8, 8), 0.008, 0.27)
     _plate(plate_c, plate_r, plate_h, ceramic)
-    pale = material("Mandarin membrane", (0.98, 0.45, 0.098), (10, 14, 14), 0.024, 0.48)
-    deep = material("Mandarin membrane in shade", (0.89, 0.275, 0.024), (9, 12, 12), 0.022, 0.53)
-    flesh = material("Opened orange flesh", (0.79, 0.28, 0.023), (12, 12, 12), 0.012, 0.35)
+    pale = material("Mandarin membrane", (0.96, 0.27, 0.02), (10, 14, 14), 0.024, 0.48)
+    deep = material("Mandarin membrane in shade", (0.86, 0.18, 0.01), (9, 12, 12), 0.022, 0.53)
+    flesh = material("Opened orange flesh", (0.7, 0.14, 0.008), (12, 12, 12), 0.012, 0.35)
     sacs = (
-        material("Juice sacs", (1.0, 0.48, 0.037), (15, 15, 15), 0.017, 0.29),
-        material("Dark orange juice sacs", (0.96, 0.355, 0.018), (15, 15, 15), 0.017, 0.29),
+        material("Juice sacs", (1.0, 0.33, 0.012), (15, 15, 15), 0.017, 0.29),
+        material("Dark orange juice sacs", (0.95, 0.24, 0.008), (15, 15, 15), 0.017, 0.29),
     )
     remaining = _remaining_fruit(d, (pale, deep, pale))
     wedges = [_segment(c, d, i == 2, flesh if i == 2 else pale, sacs) for i, c in enumerate(d["segment_positions"])]
@@ -177,22 +177,10 @@ def assemble() -> None:
     napkin_margin = nx - nw / 2 - (plate_c[0] + plate_r)
     sac_width = d["sac_width"]
     sac_length = d["sac_length"]
-    # The wet mark is an example of a post-press observation, separate from the intact sac.
-    dry = _sac(
-        "Intact isolated sac", (nx - 1.25, ny + 0.65, nh + sac_width * 0.41), sac_length, sac_width, -0.31, sacs[0]
-    )
-    damp = material("Wet napkin", (0.62, 0.43, 0.21), (16, 16, 16), 0.021)
-    mark = [
-        (
-            nx + 1.26 + 0.62 * cos(a * pi / 36) * (1 + 0.14 * sin(a * pi / 9)),
-            ny - 0.62 + 0.38 * sin(a * pi / 36),
-            nh + 0.003,
-        )
-        for a in range(72)
-    ]
-    _mesh("Visible juice spot", mark, [tuple(range(len(mark)))], damp)
-    if napkin_margin <= 0 or nw / 2 <= 1.26 + 0.71 or depth / 2 <= 0.65 + sac_length / 2:
-        raise ValueError("Plate and napkin must be separate, with both samples within the paper")
+    # The opening shows a whole sac only, so the picture never answers the question.
+    dry = _sac("Intact isolated sac", (nx, ny, nh + sac_width * 0.41), sac_length, sac_width, -0.31, sacs[0])
+    if napkin_margin <= 0 or min(nw, depth) <= sac_length:
+        raise ValueError("Plate and napkin must be separate, with the sac within the paper")
     if not isclose(dry.dimensions.x, sac_length, abs_tol=0.04):
         raise ValueError("Isolated sac has the wrong length")
     print(

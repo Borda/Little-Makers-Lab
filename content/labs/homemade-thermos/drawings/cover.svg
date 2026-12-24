@@ -10,6 +10,7 @@
       <path stroke="#52B4AA" stroke-width="4" d="M-47 21V39M-37 21V39M-27 21V39M-17 21V39M-7 21V39M3 21V39M13 21V39M23 21V39M33 21V39M43 21V39"/>
     </g>
   </defs>
+  <path data-map="hide" d="M90 240H640" fill="none" stroke="#B7C6CE" stroke-width="6" stroke-linecap="round"/>
   <use xlink:href="#bottle" x="250"/>
   <use xlink:href="#bottle" x="490"/>
   <g stroke-linejoin="round">
@@ -18,9 +19,9 @@
     <path d="M401 68V236 M411 68V236 M421 68V236 M431 68V236 M441 68V236 M451 68V236 M461 68V236 M471 68V236 M481 68V236 M491 68V236 M501 68V236 M511 68V236 M521 68V236 M531 68V236 M541 68V236 M551 68V236 M561 68V236 M571 68V236 M581 68V236" stroke="#712D1C" opacity=".34" stroke-width="2.5"/>
     <rect x="394" y="66" width="192" height="172" rx="8" fill="none" stroke="#153449" stroke-width="4"/>
   </g>
-  <g fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round">
+  <g data-role="dimension" fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round">
     <path d="M126 113H170M126 233H170"/>
     <path d="M141 118V228M132 132L141 118L150 132M132 214L141 228L150 214"/>
+    <text stroke="none" data-role="measure" x="126" y="185" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36" fill="#1C62A4">6 cm</text>
   </g>
-  <text x="126" y="185" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36" fill="#1C62A4">6 cm</text>
 </svg>

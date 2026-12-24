@@ -23,8 +23,8 @@ def _station(d):
     insertion = d["insertion"]
     bottom = height - insertion
     finishes = [
-        material("Tangerine clay", (0.76, 0.19, 0.06), (6, 6, 6), 0.024),
-        material("Viridian lacquer", (0.024, 0.37, 0.19), (9, 9, 9), 0.007, 0.4),
+        material("Tan clay", (0.60, 0.25, 0.10), (6, 6, 6), 0.024),
+        material("Golden lacquer", (0.93, 0.50, 0.05), (9, 9, 9), 0.007, 0.4),
         material("Aluminium ferrule", (0.63, 0.68, 0.67), (22, 22, 22), 0.003, 0.32),
         material("Rose eraser", (0.87, 0.27, 0.29), (16, 16, 16), 0.012),
     ]
@@ -59,9 +59,9 @@ def _background(d, height):
     """Tape a readable ruler across the face of the upper book."""
     distance, length = d["scale_distance"], d["scale_length"]
     page = material("Paper edges", (0.90, 0.80, 0.60), (0.2, 0.2, 21), 0.014)
-    ruler_finish = material("Yellow ruler", (0.94, 0.71, 0.10), (6, 6, 6), 0.004)
+    ruler_finish = material("Blue ruler", (0.12, 0.45, 0.83), (6, 6, 6), 0.004)
     ink = material("Etched navy marks", (0.017, 0.053, 0.085), (8, 8, 8), 0.002)
-    colors = [(0.19, 0.31, 0.54), (0.22, 0.29, 0.33), (0.62, 0.18, 0.13), (0.19, 0.43, 0.40)]
+    colors = [(0.19, 0.31, 0.54), (0.22, 0.29, 0.33), (0.19, 0.43, 0.40), (0.62, 0.18, 0.13)]
     thickness = (height + 1.4) / len(colors)
     for i, color in enumerate(colors):
         cover = material("Cloth cover", color, (17, 17, 17), 0.019)
@@ -76,6 +76,9 @@ def _background(d, height):
             0.08,
         )
     ruler = box("Fixed ruler", (0, distance + 0.1, height), (length + 0.6, 0.2, 2.8), ruler_finish, 0.05)
+    fixing = material("Ruler tape", (0.92, 0.80, 0.50), (20, 20, 20), 0.004)
+    for side in (-1, 1):
+        box("Ruler tape", (side * 12.5, distance - 0.05, height - 2.2), (1.8, 0.06, 3.6), fixing, 0)
     ticks = []
     for i in range(round(length) + 1):
         deep = 1.03 if i % 5 == 0 else 0.58
@@ -114,7 +117,7 @@ def assemble() -> None:
     near, far = ticks[0].location, ticks[-1].location
     if not isclose(far.x - near.x, length, abs_tol=0.00001):
         raise ValueError("The ruler marks do not span the intended distance")
-    table_tape = material("Ivory masking tape", (0.86, 0.77, 0.55), (20, 20, 20), 0.004)
+    table_tape = material("Yellow masking tape", (0.95, 0.68, 0.16), (20, 20, 20), 0.004)
     print(f"Pencil inserted {d['insertion']:.2f} cm; eraser and ruler centre at {top:.2f} cm")
     for station in (first, last, middle):
         box("Position tape", (0, station, 0.03), (5, 1.3, 0.06), table_tape, 0.07)
@@ -136,8 +139,8 @@ def assemble() -> None:
         if not isclose(shift, predicted, abs_tol=0.00001):
             raise ValueError(f"Shift differs from the similar-triangle check at {station:g} cm")
         print(f"Station {station:g} cm: readings {hits[0]:.2f}, {hits[1]:.2f} cm, shift {shift:.2f} cm")
-    table = material("Dusty violet worktop", (0.29, 0.29, 0.43), (7, 7, 7), 0.014)
-    edge = material("Powder lilac table edge", (0.39, 0.37, 0.53), (4, 4, 4), 0.009)
+    table = material("Pale birch worktop", (0.70, 0.55, 0.36), (7, 7, 7), 0.014)
+    edge = material("Birch table edge", (0.50, 0.33, 0.17), (4, 4, 4), 0.009)
     box("Table", (0, 56, -1.5), (118, 112, 3), table, 0.23)
     box("Front table edge", (0, 0, -0.75), (118, 0.22, 1.5), edge, 0.09)
     light((25, 16, 74), (0, 48, 7), 29000, 50)

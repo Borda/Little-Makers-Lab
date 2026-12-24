@@ -1,47 +1,59 @@
 title: Voda do kopce
-question: 🔮 Odhadni – Jak vysoko vystoupá barva za 5 minut?
+question: 🔮 Odhadni – Ke které čárce vyleze barva za 5 minut?
 materials:
-  - item: 🧻 Proužek papírové utěrky
+  - item: 🧾 Proužek bílé papírové utěrky
     detail: 2 × 14 cm
   - item: 💧 Studená voda a 🎨 potravinářská barva
-  - item: 🟨 Kousek pásky
 tools:
-  - item: 🥣 Čirý plastový hrnek asi 10 cm
+  - item: 🥛 Čirý plastový hrnek
+    detail: vysoký asi 10 cm
     alternative: čirý plastový kelímek
-  - item: 🍽️ Plastový tác a ✂️ nůžky
-  - item: 📏 Pravítko, ✏️ tužka, 🕒 stopky
+  - item: 🍽️ Plastový tác a 🧷 kolíček
+  - item: 📏 Pravítko, ✏️ tužka, ✂️ nůžky, 🕒 stopky
 steps:
-  - 🧑 Na tácu obarvi vodu v hrnku. Hladinu nech 2 cm nad dnem.
-  - 🧑 Přehni proužek přes okraj ven. Nech 1 cm ve vodě. Drž ohyb, než dospělý konec zvenku přilepí. Spusť stopky.
-  - 🧑 Dospělý hlásí 1, 3 a 5 min. Ukaž vršek barvy a dospělý tam dá tužkou tečku.
-  - 🧑 Dospělý změří a zapíše výšky v cm, u ohybu „okraj“. Porovnej s tipem.
+  - Ustřihni proužek. Udělej na něm tužkou 8 čárek po 1 cm. Očísluj je zdola 0 až 7.
+  - 🧑 S dospělým nalij do hrnku na tácu 2 cm vody a obarvi ji. Zapiš tipy.
+  - Ponoř proužek po čárku 0. Hned spusť stopky. Ohni papír přes okraj ven a připni ho.
+  - ⏳ Po 1, 3 a 5 min najdi nejvyšší čárku, na kterou barva dosáhla. Zapiš její číslo. Pak skonči.
 rows: [Čas, Tip (cm), Výška (cm)]
 variants: [1 min, 3 min, 5 min]
-reason: Voda se drží vláken a úzkými mezerami táhne další vodu vzhůru. Tak papírová utěrka nasaje rozlitou vodu.
-help: Důrazně doporučujeme vaši pomoc s vodou. Stříhejte, hlaste časy a zapisujte výšky. Rozlité utřete.
+reason: Voda se drží vláken papíru a úzkými mezerami táhne další vodu za sebou, a proto barva leze vzhůru. Vyšel ti tip? Dotkni se kapky na stole rohem ubrousku a sleduj ji!
+help: S vodou určitě pomozte. Při rozlití zastavte a utřete tác i stůl.
 challenges:
-  - Při hlášení času ukaž konec stezky.
-  - Který úsek mezi tečkami je nejdelší?
-  - Tipni cm na ubrousku. 🧑 Změřte po 3 min.
-how: 🛠️ Připrav papírový kopec
-why: 💡 Pochop vzlínání
-test: 🧪 Vyber barvu stezky
-improve: 🚀 Vylepši zkoušku
+  child: Porovnej časy 0–1, 1–3 a 3–5 min. Kdy barva povyrostla nejvíc?
+  teen: Vyber jiný savý papír, třeba ubrousek. Udělej stejné čárky a tipni výšku po 3 min.
+easier: Mladší pomocník sleduje barvu a zavolá, když se dotkne další čárky.
+next: Voda leze mezerami. Která utěrka jí pojme nejvíc?
+how: 🛠️ Postav papírový kopec
+why: 💡 Pochop, co táhne vodu
+test: 🧪 Změř cestu barvy
+improve: 🚀 Vylepši kopec
 gap: Hloubka vody
 construction:
   - [
-      "Připrav proužek",
-      "🧑 Na papírové utěrce odměř obdélník 2 × 14 cm. S dospělým ho vystřihni. Uhlaď proužek a nech ho suchý. Nachystej si kousek pásky širší než proužek.",
+      "Ustřihni proužek",
+      "📏 Na papírovou utěrku nakresli obdélník dlouhý 14 cm a široký 2 cm. ✂️ Vystřihni ho. Uhlaď proužek a nech ho suchý.",
+    ]
+  - [
+      "Nakresli čárky",
+      "Polož proužek vedle pravítka. Nula pravítka je u dolního konce. ✏️ První čárku udělej 1 cm od konce a napiš k ní 0. Další čárky dělej po 1 cm, až k číslu 7. Na tužku netlač, papír se snadno trhá.",
     ]
   - [
       "Obarvi vodu",
-      "🧑 Postav čirý hrnek na tác. S dospělým přidej do studené vody potravinářskou barvu. Změř výšku vody ode dna. Uprav ji na 2 cm. Připrav stopky.",
+      "Postav hrnek na tác. 🧑 S dospělým nalij 2 cm studené vody a přidej pár kapek barvy. Jemně hrnkem zakruž. Je barva všude stejná? Zapiš tři tipy.",
     ]
   - [
-      "Přehni proužek",
-      "Spusť jeden konec proužku do hrnku. Ponoř jen poslední 1 cm, aby se konec nedotýkal dna. Zbytek přehni přes okraj ven. Dlouhá část uvnitř má viset rovně.",
+      "Ponoř proužek",
+      "Drž proužek nahoře, čísly k sobě. U vzdálenější stěny hrnku ho spusť do vody. Zastav, když se hladina dotkne čárky 0. 🕒 Volnou rukou hned spusť stopky.",
     ]
   - [
-      "Přilep krátký konec",
-      "🧑 Přidrž ohyb prstem na okraji. Dospělý přelepí krátký konec zvenku napříč páskou. Páska drží na hrnku po obou stranách papíru. Pusť ohyb a spusť stopky. Dospělý přidrží pravítko s nulou u hladiny. Pro další kolo použijte stejně velký suchý proužek ubrousku. Ponořte zase 1 cm.",
+      "Ohni ho a připni",
+      "Horní konec ohni přes okraj ven. Jednou rukou ho drž. 🧷 Druhou nasaď na ohyb kolíček. Je čárka 0 pořád u hladiny? Když ne, povol kolíček a proužek posuň.",
     ]
+  - [
+      "Přečti výšku",
+      "⏳ Po 1, 3 a 5 min se podívej zepředu přes čirou stěnu. Najdi nejvyšší čárku, na kterou barva dosáhla. Obrázek je jen příklad, ukazuje čárku 3. Po 5 min skonči. Proužek usuš na tácu a schovej si ho.",
+    ]
+checks:
+  - ["Barva neleze nahoru", "Konec papíru visí nad vodou. Povol kolíček a spusť proužek po čárku 0. Stopky pusť znovu."]
+  - ["Barva je u kolíčku dřív než za 5 min", "Zapiš „okraj“ a čas ze stopek. Vyhrál rychlý papír!"]

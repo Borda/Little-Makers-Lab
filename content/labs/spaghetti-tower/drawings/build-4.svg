@@ -1,25 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <rect x="3" y="3" width="394" height="214" rx="12" fill="#F4F7FA"/>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <path d="M108 186L199 144L290 186Z" fill="none" stroke="#8298A6" stroke-width="2.5" />
-    <ellipse cx="108" cy="186" rx="13" ry="11" fill="#F57955" stroke="#A63E2D" stroke-width="3"/>
-    <path d="M103 181Q106 178 112 180" fill="none" stroke="#F8AD8E" stroke-width="2" />
-    <ellipse cx="199" cy="144" rx="13" ry="11" fill="#F57955" stroke="#A63E2D" stroke-width="3"/>
-    <path d="M194 139Q197 136 203 138" fill="none" stroke="#F8AD8E" stroke-width="2" />
-    <ellipse cx="290" cy="186" rx="13" ry="11" fill="#F57955" stroke="#A63E2D" stroke-width="3"/>
-    <path d="M285 181Q288 178 294 180" fill="none" stroke="#F8AD8E" stroke-width="2" />
-    <path d="M108 180L195 46" fill="none" stroke="#7E6223" stroke-width="6" />
-    <path d="M108 180L195 46" fill="none" stroke="#F6CC68" stroke-width="3" />
-    <path d="M199 138L199 43" fill="none" stroke="#7E6223" stroke-width="6" />
-    <path d="M199 138L199 43" fill="none" stroke="#F6CC68" stroke-width="3" />
-    <path d="M290 180L204 46" fill="none" stroke="#7E6223" stroke-width="6" />
-    <path d="M290 180L204 46" fill="none" stroke="#F6CC68" stroke-width="3" />
-    <ellipse cx="199" cy="44" rx="13" ry="11" fill="#F57955" stroke="#A63E2D" stroke-width="3"/>
-    <path d="M194 39Q197 36 203 38" fill="none" stroke="#F8AD8E" stroke-width="2" />
-    <path d="M108 199H290" fill="none" stroke="#8298A6" stroke-width="2" />
-    <path d="M183 34V22h4V30H211V22h4V34Z" fill="#38C2B2" stroke="#153449" stroke-width="2.5" />
-    <path d="M199 3L199 16M194 9L199 16L204 9" fill="none" stroke="#1C62A4" stroke-width="3" />
-    <path d="M162 210L170 216L183 203" fill="none" stroke="#066E69" stroke-width="3" />
-    <path d="M312 72L320 79L333 63" fill="none" stroke="#066E69" stroke-width="3" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Set three balls 10 cm apart, seen from above</title>
+  <rect x="3" y="3" width="394" height="214" rx="12" fill="#EFF6F9"/>
+  <path d="M200 34L125 164L275 164Z" fill="#D9EEE9"/>
+  <g data-role="dimension">
+    <path d="M181 23L106 153M186.2 26L175.8 20M111.2 156L100.8 150" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="88" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">10 cm</text>
   </g>
+  <g data-role="dimension">
+    <path d="M219 23L294 153M224.2 20L213.8 26M299.2 150L288.8 156" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="312" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M125 184L275 184M125 178L125 190M275 178L275 190" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="326" y="193" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">10 cm</text>
+  </g>
+  <circle cx="200" cy="34" r="15" fill="#45B8AC"/>
+  <path d="M210.6 23.4A15 15 0 0 1 189.4 44.6Q208.5 42.5 210.6 23.4Z" fill="#2E968B"/>
+  <circle cx="200" cy="34" r="15" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+  <path d="M191 32.5Q192.5 25.8 198.5 24.7" fill="none" stroke="#B5EBE3" stroke-width="1.8"/>
+  <circle cx="125" cy="164" r="15" fill="#45B8AC"/>
+  <path d="M135.6 153.4A15 15 0 0 1 114.4 174.6Q133.5 172.5 135.6 153.4Z" fill="#2E968B"/>
+  <circle cx="125" cy="164" r="15" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+  <path d="M116 162.5Q117.5 155.8 123.5 154.7" fill="none" stroke="#B5EBE3" stroke-width="1.8"/>
+  <circle cx="275" cy="164" r="15" fill="#45B8AC"/>
+  <path d="M285.6 153.4A15 15 0 0 1 264.4 174.6Q283.5 172.5 285.6 153.4Z" fill="#2E968B"/>
+  <circle cx="275" cy="164" r="15" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+  <path d="M266 162.5Q267.5 155.8 273.5 154.7" fill="none" stroke="#B5EBE3" stroke-width="1.8"/>
 </svg>

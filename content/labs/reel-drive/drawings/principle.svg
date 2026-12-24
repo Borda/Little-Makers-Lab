@@ -1,29 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220">
-  <!-- The two groove diameters share a scale. Both straightened paths have the same total length. -->
-  <g fill="#E9BE83" stroke="#153449" stroke-width="4">
-    <circle cx="224" cy="67" r="55"/>
-    <circle cx="224" cy="170" r="33"/>
-  </g>
-  <g fill="none" stroke="#066E69" stroke-width="9">
-    <circle cx="224" cy="67" r="44"/>
-    <circle cx="224" cy="170" r="22"/>
-  </g>
-  <g fill="#153449">
-    <circle cx="224" cy="67" r="5"/>
-    <circle cx="224" cy="170" r="5"/>
-  </g>
-  <g fill="none" stroke="#153449" stroke-width="5" stroke-linecap="round">
-    <path d="M224 16v14m0 112v14"/>
-  </g>
-  <g fill="none" stroke="#647883" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M322 67h49m-12-10 12 10-12 10m-37 93h49m-12-10 12 10-12 10"/>
-  </g>
-  <g fill="#80B6C5" stroke="#066E69" stroke-width="4">
-    <rect x="408" y="53" width="276.5" height="28" rx="6"/>
-    <rect x="408" y="156" width="138.25" height="28" rx="6"/>
-    <rect x="546.25" y="156" width="138.25" height="28" rx="6"/>
-  </g>
-  <g fill="none" stroke="#153449" stroke-width="5" stroke-linecap="round">
-    <path d="M408 48v38m276.5-38v38M408 151v38m138.25-38v38m138.25-38v38"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" stroke-linecap="round" stroke-linejoin="round">
+  <title>One long strip matches two short ones</title>
+  <circle cx="62" cy="58" r="52" fill="#E9BE83" stroke="#8F4A26" stroke-width="3"/>
+  <circle cx="62" cy="58" r="41.6" fill="none" stroke="#E16945" stroke-width="9"/>
+  <circle cx="62" cy="58" r="5" fill="#153449"/>
+  <path d="M136 58L176 58M166.9 51.79L176 58L166.9 64.21" fill="none" stroke="#153449" stroke-width="5"/>
+  <rect x="200" y="45" width="261.381" height="26" rx="2" fill="#E16945" stroke="#9C2F22" stroke-width="3"/>
+  <circle cx="62" cy="156" r="31.2" fill="#E9BE83" stroke="#8F4A26" stroke-width="3"/>
+  <circle cx="62" cy="156" r="20.8" fill="none" stroke="#E16945" stroke-width="9"/>
+  <circle cx="62" cy="156" r="5" fill="#153449"/>
+  <path d="M136 156L176 156M166.9 149.8L176 156L166.9 162.2" fill="none" stroke="#153449" stroke-width="5"/>
+  <rect x="200" y="143" width="130.69" height="26" rx="2" fill="#E16945" stroke="#9C2F22" stroke-width="3"/>
+  <rect x="330.69" y="143" width="130.69" height="26" rx="2" fill="#E16945" stroke="#9C2F22" stroke-width="3"/>
 </svg>

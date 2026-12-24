@@ -1,16 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="132" viewBox="0 0 500 132">
-  <!-- Three front views of the lock, measured from the tabletop. -->
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M37 68H104V84H37ZM216 51H283V84H216ZM395 34H462V84H395Z" fill="#87D8ED"/>
-    <path d="M37 68H104M216 51H283M395 34H462" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <path d="M57 60H84V70H57ZM236 43H263V53H236ZM415 26H442V36H415Z" stroke="#153449" stroke-width="3" fill="#FF8E35"/>
-    <path d="M35 9V85H106V9M214 9V85H285V9M393 9V85H464V9" fill="none" stroke="#153449" stroke-width="4"/>
-    <path d="M18 86H123M197 86H302M376 86H481" stroke="#153449" stroke-width="4"/>
-    <path d="M133 58H187L175 46M187 58L175 70M312 40H366L354 28M366 40L354 52" stroke="#066E69" stroke-width="6" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 146" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three water levels in the lock beside the fixed upper canal, left boats missing</title>
+  <path d="M4.5 103H159.2" fill="none" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M12.6 25.1V98A32.4 4.2 0 0 0 77.4 98V25.1A32.4 4.2 0 0 1 12.6 25.1Z" fill="#EAF4FA"/>
+  <ellipse cx="45" cy="25.1" rx="32.4" ry="4.2" fill="#F6FBFE"/>
+  <path d="M13.6 81.8V97A31.4 4.1 0 0 0 76.4 97V81.8A31.4 4.1 0 0 1 13.6 81.8Z" fill="#9BD2F0"/>
+  <ellipse cx="45" cy="81.8" rx="31.4" ry="4.1" fill="#C9E8FA" stroke="#1F4E86" stroke-width="1.68"/>
+  <path d="M12.6 25.1V98A32.4 4.2 0 0 0 77.4 98V25.1" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <ellipse cx="45" cy="25.1" rx="32.4" ry="4.2" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M71.7 35.6V90.7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M89.6 25.1V98A32.4 4.2 0 0 0 154.3 98V25.1A32.4 4.2 0 0 1 89.6 25.1Z" fill="#EAF4FA"/>
+  <ellipse cx="122" cy="25.1" rx="32.4" ry="4.2" fill="#F6FBFE"/>
+  <path d="M90.5 49.4V97A31.4 4.1 0 0 0 153.4 97V49.4A31.4 4.1 0 0 1 90.5 49.4Z" fill="#9BD2F0"/>
+  <ellipse cx="122" cy="49.4" rx="31.4" ry="4.1" fill="#C9E8FA" stroke="#1F4E86" stroke-width="1.68"/>
+  <path d="M109.8 41.7V51.4A12.1 1.6 0 0 0 134.1 51.4V41.7A12.1 1.6 0 0 1 109.8 41.7Z" fill="#FF9130" stroke="#9C2F22" stroke-width="1.92"/>
+  <path d="M109.8 49.4V51.4A12.1 1.6 0 0 0 134.1 51.4V49.4A12.1 1.6 0 0 1 109.8 49.4Z" fill="#C99A78"/>
+  <ellipse cx="122" cy="41.7" rx="12.1" ry="1.6" fill="#FFC078" stroke="#9C2F22" stroke-width="1.92"/>
+  <ellipse cx="122" cy="41.9" rx="9.7" ry="1.3" fill="#B5501A"/>
+  <path d="M89.6 25.1V98A32.4 4.2 0 0 0 154.3 98V25.1" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <ellipse cx="122" cy="25.1" rx="32.4" ry="4.2" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M148.7 35.6V90.7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M4.5 98L4.5 81.8M0.5 98L8.5 98M0.5 81.8L8.5 81.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="45" y="138" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">2 cm</text>
   </g>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="70" y="124">2 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="249" y="124">4 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="428" y="124">6 cm</text>
+  <path d="M172.5 103H327.2" fill="none" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M180.6 25.1V98A32.4 4.2 0 0 0 245.4 98V25.1A32.4 4.2 0 0 1 180.6 25.1Z" fill="#EAF4FA"/>
+  <ellipse cx="213" cy="25.1" rx="32.4" ry="4.2" fill="#F6FBFE"/>
+  <path d="M181.6 65.6V97A31.4 4.1 0 0 0 244.4 97V65.6A31.4 4.1 0 0 1 181.6 65.6Z" fill="#9BD2F0"/>
+  <ellipse cx="213" cy="65.6" rx="31.4" ry="4.1" fill="#C9E8FA" stroke="#1F4E86" stroke-width="1.68"/>
+  <path d="M180.6 25.1V98A32.4 4.2 0 0 0 245.4 98V25.1" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <ellipse cx="213" cy="25.1" rx="32.4" ry="4.2" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M239.7 35.6V90.7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M257.6 25.1V98A32.4 4.2 0 0 0 322.3 98V25.1A32.4 4.2 0 0 1 257.6 25.1Z" fill="#EAF4FA"/>
+  <ellipse cx="289.9" cy="25.1" rx="32.4" ry="4.2" fill="#F6FBFE"/>
+  <path d="M258.5 49.4V97A31.4 4.1 0 0 0 321.4 97V49.4A31.4 4.1 0 0 1 258.5 49.4Z" fill="#9BD2F0"/>
+  <ellipse cx="289.9" cy="49.4" rx="31.4" ry="4.1" fill="#C9E8FA" stroke="#1F4E86" stroke-width="1.68"/>
+  <path d="M277.8 41.7V51.4A12.1 1.6 0 0 0 302.1 51.4V41.7A12.1 1.6 0 0 1 277.8 41.7Z" fill="#FF9130" stroke="#9C2F22" stroke-width="1.92"/>
+  <path d="M277.8 49.4V51.4A12.1 1.6 0 0 0 302.1 51.4V49.4A12.1 1.6 0 0 1 277.8 49.4Z" fill="#C99A78"/>
+  <ellipse cx="289.9" cy="41.7" rx="12.1" ry="1.6" fill="#FFC078" stroke="#9C2F22" stroke-width="1.92"/>
+  <ellipse cx="289.9" cy="41.9" rx="9.7" ry="1.3" fill="#B5501A"/>
+  <path d="M257.6 25.1V98A32.4 4.2 0 0 0 322.3 98V25.1" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <ellipse cx="289.9" cy="25.1" rx="32.4" ry="4.2" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M316.7 35.6V90.7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M172.5 98L172.5 65.6M168.5 98L176.5 98M168.5 65.6L176.5 65.6" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="213" y="138" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">4 cm</text>
+  </g>
+  <path d="M340.5 103H495.2" fill="none" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M348.6 25.1V98A32.4 4.2 0 0 0 413.4 98V25.1A32.4 4.2 0 0 1 348.6 25.1Z" fill="#EAF4FA"/>
+  <ellipse cx="381" cy="25.1" rx="32.4" ry="4.2" fill="#F6FBFE"/>
+  <path d="M349.6 49.4V97A31.4 4.1 0 0 0 412.4 97V49.4A31.4 4.1 0 0 1 349.6 49.4Z" fill="#9BD2F0"/>
+  <ellipse cx="381" cy="49.4" rx="31.4" ry="4.1" fill="#C9E8FA" stroke="#1F4E86" stroke-width="1.68"/>
+  <path d="M348.6 25.1V98A32.4 4.2 0 0 0 413.4 98V25.1" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <ellipse cx="381" cy="25.1" rx="32.4" ry="4.2" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M407.7 35.6V90.7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M425.6 25.1V98A32.4 4.2 0 0 0 490.3 98V25.1A32.4 4.2 0 0 1 425.6 25.1Z" fill="#EAF4FA"/>
+  <ellipse cx="457.9" cy="25.1" rx="32.4" ry="4.2" fill="#F6FBFE"/>
+  <path d="M426.5 49.4V97A31.4 4.1 0 0 0 489.4 97V49.4A31.4 4.1 0 0 1 426.5 49.4Z" fill="#9BD2F0"/>
+  <ellipse cx="457.9" cy="49.4" rx="31.4" ry="4.1" fill="#C9E8FA" stroke="#1F4E86" stroke-width="1.68"/>
+  <path d="M445.8 41.7V51.4A12.1 1.6 0 0 0 470.1 51.4V41.7A12.1 1.6 0 0 1 445.8 41.7Z" fill="#FF9130" stroke="#9C2F22" stroke-width="1.92"/>
+  <path d="M445.8 49.4V51.4A12.1 1.6 0 0 0 470.1 51.4V49.4A12.1 1.6 0 0 1 445.8 49.4Z" fill="#C99A78"/>
+  <ellipse cx="457.9" cy="41.7" rx="12.1" ry="1.6" fill="#FFC078" stroke="#9C2F22" stroke-width="1.92"/>
+  <ellipse cx="457.9" cy="41.9" rx="9.7" ry="1.3" fill="#B5501A"/>
+  <path d="M425.6 25.1V98A32.4 4.2 0 0 0 490.3 98V25.1" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <ellipse cx="457.9" cy="25.1" rx="32.4" ry="4.2" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M484.7 35.6V90.7" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M340.5 98L340.5 49.4M336.5 98L344.5 98M336.5 49.4L344.5 49.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="381" y="138" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">6 cm</text>
   </g>
 </svg>

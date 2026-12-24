@@ -64,9 +64,9 @@ def _stack_tower(d: dict, x: float, storeys: int, radius: float, base: float, fi
         All parts of the tower, bottom first.
 
     Examples:
-        >>> parts = _stack_tower(d, 6, 3, 2.25, 0.4, (roll, card, blue))  # doctest: +SKIP
+        >>> parts = _stack_tower(d, 6, 3, 2.25, 0.4, (roll, card, tape))  # doctest: +SKIP
     """
-    roll, card, blue = finishes
+    roll, card, tape = finishes
     thickness, size = d["card_thickness"], d["floor_size"]
     tab_width, tab_length, tab_rise = d["ring_tape"]
     parts, top = [], base
@@ -78,9 +78,9 @@ def _stack_tower(d: dict, x: float, storeys: int, radius: float, base: float, fi
     # Each tape piece lies on the board and folds up the outside of the bottom ring, front and back.
     for sign in (-1, 1):
         flat = (x, sign * (radius + tab_length / 2), base + 0.008)
-        parts.append(box("Ring tape", flat, (tab_width, tab_length, 0.016), blue, 0))
+        parts.append(box("Ring tape", flat, (tab_width, tab_length, 0.016), tape, 0))
         rise = (x, sign * (radius + 0.008), base + tab_rise / 2)
-        parts.append(box("Ring tape", rise, (tab_width, 0.016, tab_rise), blue, 0))
+        parts.append(box("Ring tape", rise, (tab_width, 0.016, tab_rise), tape, 0))
     return parts
 
 
@@ -129,7 +129,7 @@ def _ring_towers(d: dict, base: float, finishes: tuple) -> None:
         ValueError: If a ring overhangs its floor or the two floors come too close.
 
     Examples:
-        >>> _ring_towers(d, 0.4, (roll, card, blue))  # doctest: +SKIP
+        >>> _ring_towers(d, 0.4, (roll, card, tape))  # doctest: +SKIP
     """
     per_roll, rolls = _roll_supply(d)
     size = d["floor_size"]
@@ -174,7 +174,7 @@ def assemble() -> None:
 
     kraft = material("Reclaimed corrugated card", (0.50, 0.26, 0.13), (11, 25, 16), 0.018)
     card = material("Cream cereal carton", (0.82, 0.70, 0.49), (22, 22, 22), 0.011)
-    blue = material("Blue masking tape", (0.028, 0.33, 0.59), (15, 15, 15), 0.009)
+    tape = material("Yellow masking tape", (0.95, 0.55, 0.07), (15, 15, 15), 0.009)
     floor = material("Slate blue floor", (0.12, 0.19, 0.25), (7, 7, 7), 0.015)
     roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
     box("Floor", (0, 0, -0.5), (220, 220, 1), floor, 0.1)
@@ -200,20 +200,20 @@ def assemble() -> None:
             raise ValueError("A tower does not reach its marked height")
         # A pair of narrow tape pieces straddles the edges of each folded foot.
         for edge in (base_left, base_right):
-            box("Foot tape", (edge, foot / 2, board_top + thickness + 0.008), (0.9, foot, 0.016), blue, 0)
+            box("Foot tape", (edge, foot / 2, board_top + thickness + 0.008), (0.9, foot, 0.016), tape, 0)
 
     track_x = -board.dimensions.x / 2 - 0.2
     stops = [
-        box("Floor mark", (track_x - 0.7, sign * stroke / 2, 0.009), (1.4, marker, 0.018), blue, 0) for sign in (-1, 1)
+        box("Floor mark", (track_x - 0.7, sign * stroke / 2, 0.009), (1.4, marker, 0.018), tape, 0) for sign in (-1, 1)
     ]
-    box("Board reference mark", (track_x + 0.65, 0, board_top + 0.008), (0.9, marker, 0.016), blue, 0)
+    box("Board reference mark", (track_x + 0.65, 0, board_top + 0.008), (0.9, marker, 0.016), tape, 0)
     if not isclose(stops[1].location.y - stops[0].location.y, stroke, abs_tol=1e-5):
         raise ValueError("The floor marks do not set the requested stroke")
     if marker >= stroke or any(mark.location.x + mark.dimensions.x / 2 >= -width / 2 for mark in stops):
         raise ValueError("The floor marks must be distinct and visible throughout the travel")
 
     # The optional ring towers replace the card towers on the same board, so they stay out of the opening render.
-    _ring_towers(d, board_top, (roll, card, blue))
+    _ring_towers(d, board_top, (roll, card, tape))
 
     light((-20, -14, 26), (0, 0, 7), 6100, 17)
     light((17, 15, 20), (0, 0, 7), 3400, 19)

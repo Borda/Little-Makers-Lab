@@ -1,8 +1,11 @@
-ruler: [30, 3, 0.4]
-stool: [24, 25, 20]
-handle: [28, 1.8, 1.6]
-head: [3.4, 9, 3.4]
-slope_degrees: 30
-tip: 29
+ruler: [30, 3, 0.3]
+stool: [20, 18, 20]
+spoon: [30, 1.2]
+bowl: [6, 4.6, 1.4]
+head: [8, 4]
+slope_degrees: 25
+handle_mark: 17
+head_centre: 27
 loop: 12
-supported_lengths: [2, 5, 8]
+loop_length: 11
+supported_lengths: [3, 7, 10]

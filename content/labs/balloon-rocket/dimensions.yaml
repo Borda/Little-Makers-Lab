@@ -11,8 +11,11 @@ straw_bore: 0.3
 cord_radius: 0.08
 widths: [15, 25]
 stretch: 1.15
-neck_radius: 0.7
+# The neck is twisted before the peg closes it.
+neck_radius: 0.4
 neck_length: 3
+peg_length: 7.2
+peg_grip: 1.5
 tape_length: 10
 tape_width: 2
 tape_offset: 3

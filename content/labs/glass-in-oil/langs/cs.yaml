@@ -1,27 +1,69 @@
 title: Sklo v oleji
-question: 🔮 Odhadni – Jak se změní obrys nádobky, když vodu vyměníš za olej?
+question: 🔮 Odhadni – Sklenice stojí ve vodě, oleji i vzduchu. Kde její okraj uvidíš nejhůř?
 materials:
-  - item: 💧 Voda a světlý rostlinný olej
-  - item: 📄 Bílý karton, fix
+  - item: 💧 Voda, 🍼 lahev světlého oleje
+    detail: od každého asi 150 ml
+  - item: 📄 Bílý papír
+    detail: 10 × 8 cm
+  - item: 🟨 Papírová páska, 🧾 ubrousky
 tools:
-  - item: 🥛 Čirá borosilikátová nádobka Ø 4 cm, výška 6 cm
-  - item: 📦 Čirá rovná nádoba 10 × 8 × 8 cm a tác
-  - item: 📏 Pravítko, utěrka
+  - item: 🥛 Malá sklenice z čirého varného skla
+    detail: 6 cm vysoká, Ø 4 cm
+    alternative: kádinka 50 ml
+  - item: 🥛 Čirá rovná nádoba
+    detail: 10 × 8 × 8 cm
+  - item: 🍽️ Tác, 🥛 2 hrnky, 🥄 lžička
+  - item: 📏 Pravítko, 🖊️ fix
 steps:
-  - Na tác postav velkou nádobu. Na karton nakresli pruhy a postav ho za ni.
-  - 🧑 Dospělý vloží malou nádobku. Naplní ji i okolí vodou do výšky 4 cm. Odstraní bubliny.
-  - Z boku hlídej vybraný okraj. U všech zapiš pod hladinou „jasný“, „slabý“ či „skrytý“. 🧑 Dospělý vylije, osuší a zkusí olej. Pohled neměň.
-  - ✅ Porovnej obrysy. Dospělý odklidí olej a umyje nádobky.
-rows: [Kde, Voda, Olej]
-variants: [Levý okraj, Pravý okraj, Dno]
-reason: Ve vhodném oleji prochází světlo do skla s menším ohybem a odrazem. Obrys zeslábne. Sklenici na stole také prozrazují odlesky.
-help: Dospělý zachází se sklem a utírá rozlitý olej. Použijte celé nádoby. Olej uložte do uzavřené PET lahve k odevzdání.
+  - Papír s pruhy přilep zezadu na nádobu. Dopředu dej 🟨 pásku s čárkami ve 2 a 4 cm.
+  - Postav sklenici doprostřed nádoby. Nalij vodu dovnitř i kolem ní, po čárku 2 cm.
+  - Zapiš tipy. Pomalu přilij olej dovnitř i kolem, po čárku 4 cm.
+  - ⏳ Počkej 2 minuty. Oči měj ve výšce oleje. ✅ Zapiš, zda okraj vidíš jasně, slabě, nebo vůbec.
+rows: [Kde, Můj tip, Okraj vidím]
+variants: [Ve vzduchu, V oleji, Ve vodě]
+reason: Ve vodě se světlo na skle ohne a kousek se odrazí, a tak vidíš okraj. Olej vede světlo skoro jako varné sklo, proto okraj zeslábne. Vyšel ti tip? Zkus najít ve vodě kostku ledu.
+help: Dejte jen nepoškozené sklo. Rozlitý olej klouže, hned ho utřete. Nakonec ho slijte do PET lahve k odevzdání.
 challenges:
-  - Hledej okraj ztraceného skla.
-  - Spočítej okraje v obou lázních.
-  - Tipni počet po přisunutí kartonu.
-how: 🛠️ Připrav nádobky
-test: 🧪 Porovnej obrysy
-why: 💡 Pochop slabý obrys
+  child: Změř pravítkem zvenku, jak vysoký kus sklenice je vidět nejhůř.
+  teen: Vyber čirou plastovou věc, třeba brčko. Tipni, kde zeslábne, a ponoř ji.
+easier: Mladší pomocník počítá lžičky a volá stop, když olej dosáhne k čárce.
+next: Sklo prozradil odlesk. Vykouzlí odlesk i ducha?
+how: 🛠️ Připrav sklenici
+test: 🧪 Porovnej tři patra
+why: 💡 Pochop slabý okraj
 improve: 🚀 Vylepši pokus
-gap: Výška obou hladin
+gap: Voda sahá do výšky
+construction:
+  - [
+      "Nakresli pruhy",
+      "Vezmi papír 10 × 8 cm. Na horním i dolním kraji udělej čárky ve 2, 4, 6 a 8 cm. Přilož pravítko a každé dvě čárky spoj tlustým pruhem. Máš čtyři pruhy?",
+    ]
+  - [
+      "Přilep papír dozadu",
+      "Papír přilož zvenku na zadní stěnu nádoby, pruhy k sobě. Dvěma kousky pásky ho přilep k hornímu okraji. Vidíš pruhy zepředu přes celou nádobu?",
+    ]
+  - [
+      "Označ výšky",
+      "Utrhni 5 cm 🟨 pásky a polož ji k pravítku. Konec pásky dej přesně k nule. Udělej čárky ve 2 cm a 4 cm. Přilep pásku zvenku na přední stěnu, nulou dolů. Postav nádobu na tác.",
+    ]
+  - [
+      "Nalij vodu",
+      "Do jednoho hrnku si připrav vodu, do druhého olej. Sklenici postav doprostřed. Dej do ní 3 lžičky vody. Z hrnku nalij vodu kolem ní, po čárku 2 cm. Je voda uvnitř stejně vysoko? Když ne, přidej po lžičkách.",
+    ]
+  - [
+      "Přidej olej",
+      "Nejdřív zapiš tipy. Do sklenice pomalu vlij 4 lžičky oleje. Z hrnku lij olej po stěně nádoby, po čárku 4 cm. Hladinu uvnitř dorovnej lžičkou. Zůstal olej nahoře?",
+    ]
+  - [
+      "Dívej se zepředu",
+      "⏳ Počkej 2 minuty, až bublinky zmizí. Skrč se, až máš oči ve výšce oleje. Sleduj levý okraj sklenice shora dolů. Ke každému patru zapiš: jasně, slabě, nebo vůbec. Co je na sklenici divného?",
+    ]
+checks:
+  - [
+      "Hladina uvnitř je jinde než venku",
+      "Přidej lžičkou tekutinu tam, kde je níž. Dorovnej vodu dřív, než přidáš olej.",
+    ]
+  - [
+      "Okraj je v oleji pořád jasný",
+      "Tahle sklenice je z jiného skla. Zapiš to, i to je objev. Zkus varné sklo s jednou stěnou.",
+    ]

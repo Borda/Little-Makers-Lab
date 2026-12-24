@@ -1,50 +1,66 @@
 title: Bottle cap opener
-question: 🔮 Predict – How many fingers turn the cap with a 4, 8 and 12 cm disc?
+question: 🔮 Predict – Which disc opens the bottle with the fewest fingers?
 materials:
-  - item: 🍼 Empty PET bottle + cap
+  - item: 🍼 Empty PET bottle with a cap
     detail: 0.5 l
-    alternative: loose cap
-  - item: 📦 Stiff card
-    detail: 28 × 13 cm
+  - item: 📦 Stiff card and 📄 template
+    detail: A4
   - item: 🟨 3 strips of tape
     detail: 13 cm
 tools:
-  - item: 📏 Compasses and ruler
-    alternative: string and pencil
   - item: ✂️ Scissors for the adult
-  - item: 🖊️ Marker and ✏️ pencil
+  - item: 🟩 Glue and 🖊️ marker
+  - item: 📏 Ruler
 steps:
-  - 🛠️ 🧑 An adult cuts 4, 8 and 12 cm discs. Measure the cap. 🧑 An adult draws a circle that wide on each disc and cuts 8 slits from centre to line. Fold the tabs up.
-  - 🧑 An adult closes the cap with two fingers. They mark its top and the neck below. Fit the 4 cm disc. 🟨 Tape the tabs round the cap.
-  - 🧑 An adult holds the bottle. Do the marks line up? Push anticlockwise on the rim from above with one fingertip. Add fingers until the cap moves.
-  - ✅ Note the count. Remove the disc. 🧑 An adult resets the cap to the mark. Try 8 and 12 cm.
+  - Glue the template to the card. 🧑 An adult cuts out the discs and 8 slits in each. Fold the tabs up.
+  - Close the cap with two fingers. Draw a mark over cap and neck. Push on the 4 cm disc. 🟨 Tape round the tabs.
+  - Guess the count. Hold the bottle. Rest a finger on top of the rim and push anticlockwise. Stuck? Add fingers until the cap moves.
+  - ✅ Note the count. Over five? Write 5+. Remove the disc. Tighten the cap back to the mark. Try 8 and 12 cm.
 rows: [Disc, My guess, Fingers]
 variants: [4 cm, 8 cm, 12 cm]
-reason: Further from the centre, the same push turns the cap more easily. Did you guess right? A steering wheel works like this.
-help: Cut the strap, discs and slits. Hold the bottle the same way each time. Keep caps away from toddlers.
+reason: On a big disc’s rim, your finger pushes further from the middle, so it turns the cap harder. Did you guess it? A steering wheel helps too. What wheel turns at home?
+help: Cut the discs, slits and cap strap. Keep caps away from toddlers.
 challenges:
-  - "Choose a signal for the first move."
-  - "Compare finger counts at 4 and 12 cm."
-  - "Guess the count further in. 🧑 Reset the marks."
+  child: Push the 12 cm disc closer to the middle. How many fingers now?
+  teen: Where on the 12 cm disc do you need as many fingers as on the 8 cm rim?
+easier: A younger helper watches the marks and calls “go!” when they part.
+next: Where must one block sit to lift two?
 how: 🛠️ Make the discs
 why: 💡 Understand the wheel
-test: "🧪 Watch the bottle marks"
+test: "🧪 Count your fingers"
 improve: 🚀 Improve the opener
 gap: Disc width
 construction:
   - [
-      "🧑 An adult cuts out the discs",
-      "🧑 An adult draws circles of 12, 8 and 4 cm on the card with compasses and cuts them out. Mark the middle of each disc. Are the edges smooth?",
+      "Glue the template to the card",
+      "📏 Measure the 5 × 5 cm square on the template. Spread glue on the card right into the corners. Lay the template on it with the discs facing up and smooth it with your hand. ⏳ Wait 5 minutes. Do all the corners hold?",
     ]
   - [
-      "Draw the cap circle",
-      "📏 Measure how wide the cap is with the ruler. 🧑 An adult draws a circle just as wide in the middle of each disc.",
+      "🧑 An adult cuts the discs",
+      "🧑 An adult cuts out three discs. They cut 8 slits in each, from the middle to the broken circle. Put the cap on the circle. Is the cap wider? 🧑 An adult lengthens the slits to its edge.",
     ]
   - [
-      "🧑 An adult cuts a star",
-      "🧑 An adult cuts 8 slits inside the circle, from the middle out to the line. Fold the tabs up. Do they all stand up?",
+      "Fold the tabs up",
+      "Lay the disc with the print facing up. Fold each of the 8 tabs up along the broken circle. Do they stand like a crown? Fold the tabs on the other two discs the same way.",
+    ]
+  - [
+      "Draw the mark",
+      "Close the cap with just two fingers so it is not too tight. 🖊️ Draw a mark from the middle of the cap over its edge and down onto the neck. It lets you close the cap the same way every time.",
     ]
   - [
       "Fit the disc",
-      "🧑 An adult closes the cap with two fingers. They mark a line from the top of the cap over its edge and another directly below on the neck. Push the 4 cm disc down over the cap until the tips of the tabs reach the top of the cap. 🟨 Wrap the tabs with tape. Does it hold firm?",
+      "Put the 4 cm disc on the cap, tabs up. Push it down until the tips reach the top edge of the cap. 🟨 Wrap all the tabs with tape. Turn the disc just a tiny bit. Does it hold the cap? Turn it back to the mark.",
     ]
+  - [
+      "Push, then return to the mark",
+      "Hold the bottle with one hand. With the other, push anticlockwise on top of the rim. Add more fingers along the rim. Have the marks parted? Stop pushing. Take off the tape and the disc. Tighten the cap until the marks meet again.",
+    ]
+checks:
+  - ["The disc turns but the cap does not", "The tape is loose. Wrap the tabs again, tightly. Then repeat the test."]
+  - [
+      "One finger is enough for every disc",
+      "Tighten the cap a little more and draw a new mark. Test all three discs again.",
+    ]
+craft_link: Template
+craft_title: Three discs
+craft_hint: Glue the whole sheet to the card first. An adult then cuts along the solid lines. The broken circle shows where to fold the tabs.

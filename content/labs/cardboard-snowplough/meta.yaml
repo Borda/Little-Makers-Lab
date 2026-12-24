@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: cardboard-snowplough
 views:
-  preview: { position: [4, -30, 26], target: [-8.7, -0.5, 2.15], scale: 25, size: [1440, 880] }
-  lab: { position: [3, -33, 24], target: [-8.7, -0.5, 2.5], scale: 25, size: [1440, 760] }
+  preview: { position: [2.9, -30, 26], target: [-9.8, -0.5, 1.9], scale: 27, size: [1440, 880] }
+  lab: { position: [1.9, -33, 24], target: [-9.8, -0.5, 1.9], scale: 27, size: [1440, 760] }
 minutes: 30
 age: 7–12
+next: glacier-front
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 6 cm
 comparison: drawings/angles.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,14 +1,14 @@
 """Build the air spring syringe on its towel and check the start, the push and the band marker.
 
-Purpose: Check that the seal starts at the 20 ml line, that a 2 cm push stays inside the barrel, that the tape
-    target and the rubber band marker fit, and that the ruler covers the reading.
+Purpose: Check that the seal starts at the 20 ml line, that a 2 cm push stays inside the barrel, that the
+    rubber band marker and the tape target fit on the plunger, and that the ruler covers the reading.
 Scope: Work in centimetres from the prepared geometry of a common 20 ml needle-free syringe. Treat the barrel as a
-    straight tube, the plunger rod as two crossed fins and the band as a ring that the flange pushes along the rod.
+    straight tube, the plunger rod as two crossed fins and the band as three rings that the flange pushes along the rod.
     Print an ideal estimate of the trapped air pressure and the push force with Boyle's law, and of how far water
     would give at the same force. Friction, leaks, rubber give, trapped bubbles and real thumb strength need a trial.
 Usage: Run make model syringe-spring or make render syringe-spring from the project root.
 Outputs: Print measurements and leave the air-filled syringe at the start on the towel in the shared studio.
-Failure: Reject a seal outside the barrel, a push beyond the scale, a band with no room on the rod, a ruler too
+Failure: Reject a seal outside the barrel, a push beyond the scale, a band and tape with no room on the rod, a ruler too
     short or a push force above the design limit.
 Used by: The studio for the air spring card and the chapter preview.
 """
@@ -30,7 +30,7 @@ def _close(label, measured, expected, tolerance=0.01):
         raise ValueError(f"{label}: measured {measured:.3f} cm, expected {expected:g} cm")
 
 
-def _lathe(name, rings, finish, *, centre=(0.0, 0.0, 0.0), axis="x", n=64):
+def _lathe(name, rings, finish, *, centre=(0.0, 0.0, 0.0), axis="x", n=64, smooth=True):
     """Spin a closed profile of (radius, position) pairs around the x or z axis through centre."""
     cx, cy, cz = centre
     vertices = []
@@ -48,7 +48,7 @@ def _lathe(name, rings, finish, *, centre=(0.0, 0.0, 0.0), axis="x", n=64):
     mesh.update()
     mesh.materials.append(finish)
     for face in mesh.polygons:
-        face.use_smooth = True
+        face.use_smooth = smooth
     obj = bpy.data.objects.new(name, mesh)
     bpy.context.collection.objects.link(obj)
     return obj
@@ -94,27 +94,29 @@ def _plunger(d, zc, front, black, white):
 
 def _check_travel(d, base, area, scale):
     """Check the start, the pushed pose and the band marker along the axis; return the rod end at the start."""
-    w = d["barrel_wall"]
     seal, push = d["seal_length"], d["push"]
     start = base + scale
     if start + seal > TOP - 0.3:
         raise ValueError("The seal must stay inside the barrel at the 20 ml line")
     pushed = start - push
-    tape_front = pushed - d["tape_width"]
-    if tape_front < base + w or pushed - base < 1:
-        raise ValueError("The 2 cm push and the tape must stay on the scale")
+    if pushed - base < 1:
+        raise ValueError("The 2 cm push must stay on the scale")
     rod_end = start + seal + d["rod_length"]
     exposed = rod_end - TOP
-    room = exposed - push - d["band_thickness"]
-    if room < 2 * d["plate_thickness"] + 3:
-        raise ValueError("The band needs room on the rod between the flange and the thumb plate after the push")
-    if d["fingertip"] <= d["tip_od"] or d["ruler"][0] < rod_end + d["plate_thickness"] - (base - w - d["tip_length"]):
+    room = exposed - d["band"][0] - push - d["tape_width"]
+    if room < 3:
+        raise ValueError("The band, the gap and the tape must leave 3 cm of rod free for the pushing hand")
+    if exposed - scale < d["band"][0]:
+        raise ValueError("The band must still fit on the rod when the plunger is fully in for filling")
+    if d["fingertip"] <= d["tip_od"] or d["ruler"][0] < rod_end + d["plate_thickness"] - (
+        base - d["barrel_wall"] - d["tip_length"]
+    ):
         raise ValueError("The fingertip must cover the tip and the syringe must fit along the ruler")
     v1 = d["start_ml"] - push * area
     print(
         f"Start: seal front at 20 ml, rod sticks out {exposed:.2f} cm past the flange. "
-        f"Push {push:g} cm: seal front at {v1:.2f} ml, tape {d['tape_width']:g} cm ahead of it, "
-        f"{room:.2f} cm of rod left between band and thumb plate."
+        f"Push {push:g} cm: the band meets the tape, seal front at {v1:.2f} ml. "
+        f"{room:.2f} cm of rod left between tape and thumb plate."
     )
     return v1, rod_end
 
@@ -135,26 +137,31 @@ def _estimates(d, area, v1):
 
 
 def _scene(d, zc, base, area, scale):
-    """Add the tape ring, band, scale marks, ruler, towel, bowl and table around the syringe."""
+    """Add the wound band, tape target, scale marks, ruler, towel, bowl and table around the syringe."""
     r, w = d["bore"] / 2, d["barrel_wall"]
     tape = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.004)
-    pushed = base + scale - d["push"]
-    rings = [(r + w + 0.005, pushed - d["tape_width"]), (r + w + 0.045, pushed - d["tape_width"])]
-    _lathe("Tape target", [*rings, (r + w + 0.045, pushed), (r + w + 0.005, pushed)], tape, centre=(0, 0, zc))
+    fin = d["rod_fin"][0] / 2
+    near = TOP + d["band"][0] + d["push"]
+    far = near + d["tape_width"]
+    rings = [(fin + 0.01, near), (fin + 0.06, near), (fin + 0.06, far), (fin + 0.01, far)]
+    _lathe("Tape target", rings, tape, centre=(0, 0, zc), n=4, smooth=False)
     ink = material("Scale ink", (0.02, 0.02, 0.02), (10, 10, 10), 0.001)
     for ml in range(int(d["start_ml"]) + 1):
         long = ml % 5 == 0
         box("Scale mark", (base + ml / area, 0, zc + r + w), (0.03, 0.8 if long else 0.45, 0.05), ink, 0)
-    half = d["band_thickness"] / 2
-    bpy.ops.mesh.primitive_torus_add(
-        major_radius=d["rod_fin"][0] / 2 + half,
-        minor_radius=half,
-        location=(TOP + half, 0, zc),
-        rotation=(0, pi / 2, 0),
-    )
-    band = bpy.context.object
-    band.name = "Rubber band"
-    band.data.materials.append(material("Red rubber band", (0.78, 0.06, 0.04), (20, 20, 20), 0.002, 0.5))
+    wound, turns = d["band"]
+    half = wound / turns / 2
+    red = material("Red rubber band", (0.78, 0.06, 0.04), (20, 20, 20), 0.002, 0.5)
+    for turn in range(turns):
+        bpy.ops.mesh.primitive_torus_add(
+            major_radius=fin + half,
+            minor_radius=half,
+            location=(TOP + half * (2 * turn + 1), 0, zc),
+            rotation=(0, pi / 2, 0),
+        )
+        band = bpy.context.object
+        band.name = "Rubber band"
+        band.data.materials.append(red)
     ftop = d["towel"][2]
     length, width, thick = d["ruler"]
     wood = material("Maple ruler", (0.9, 0.71, 0.37), (8, 24, 6), 0.008)

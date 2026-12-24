@@ -1,32 +1,44 @@
 title: Test lepených spojů
-question: 🔮 Odhadni – Který spoj tahem snáz povolí?
+question: 🔮 Odhadni – Zatáhneš za řetěz z papíru. Který spoj povolí první?
 materials:
-  - item: 📄 1 list papíru A4
+  - item: 📄 1 bílý papír
+    detail: 10 × 10 cm
+  - item: 📄 1 barevný papír
+    detail: 10 × 10 cm
   - item: 🟩 1 školní lepicí tyčinka
 tools:
-  - item: ✂️ Nůžky
+  - item: ✂️ Nůžky se zaoblenou špičkou
   - item: 📏 Pravítko
   - item: ✏️ Tužka
 steps:
-  - 🛠️ Podle návodu na další straně slep 3 páry proužků s přesahem ½, 1 a 2 cm. ⏳ Suš podle obalu.
-  - Vyber spoj pro ceduli. Najdi rysky 2 cm od každého spoje.
-  - Za rysky táhni sám, pomalu a rovně.
-  - ✅ Při natržení nebo před škubnutím přestaň. Co a jak snadno povolilo?
-rows: [Přesah, Můj tip, Co povolilo]
-variants: [½ cm, 1 cm, 2 cm]
-reason: Lepidlo drží jen tam, kde se dotýká papíru, a větší přesah má víc plochy. Praskl papír, nebo spoj? Stejně drží zalepená obálka.
-help: Dohlédněte na střih a pomalý tah u stolu mimo obličej.
+  - 🛠️ Vystřihni a označ 4 proužky (další strana). Zapiš tip – spoj, který povolí první, dostane 1, poslední 3.
+  - Slep řetěz podle další strany.
+  - Každý spoj hned po slepení přitiskni a ⏳ pomalu počítej do 5.
+  - Hned chyť oba konce. Na stole je pomalu a rovně táhni od sebe. ✅ Povolil spoj? Zapiš 1. Zkus i zbytek. Nejde to bez škubnutí? Přestaň a zapiš „drží“.
+rows: [Přesah, Můj tip, Pořadí]
+variants: [5 mm, 10 mm, 20 mm]
+reason: Všemi spoji jde stejný tah. Lepidlo drží jen tam, kde se dotýká obou papírů. Na menší ploše má každý kousek lepidla víc práce, proto spoj povolí snáz. Vyšel ti tip? Velká plocha pomáhá i široké klopě obálky.
+help: Dohlédněte na stříhání a pomalý tah na stole mimo obličej.
 challenges:
-  - Najdi trhlinku v ceduli.
-  - Kolikrát se trhal papír?
-  - Tipni poruchu u stejného nového spoje.
-how: 🛠️ Slep proužky
+  child: Slep a natáhni nový řetěz. Až povolí spoj, změř, o kolik mm papír ujel od zbylých čar.
+  teen: Slep spoje v jiném pořadí. Tipni výsledek a ověř ho.
+easier: Slep jen dva proužky s přesahem 5 mm a zkus je roztáhnout.
+next: Spoje už znáš. Kolik ohnutí vydrží samotný papír?
+how: 🛠️ Slep řetěz
 why: 💡 Pochop, co drží
 test: 🧪 Vyzkoušej spoje
 improve: 🚀 Vylepši porovnání
 gap: Šířka proužku
 construction:
-  - ["Narýsuj proužky", "Na kraji listu narýsuj vedle sebe 6 proužků 2 × 8 cm. Vystřihni je stejným směrem."]
-  - ["Vyznač přesahy", "Na konci tří proužků udělej čáru ½, 1 a 2 cm od kraje. Napiš k ní číslo."]
-  - ["Slep páry", "Natři lepidlo jen po čáru. Druhý proužek přilož až k čáře a pevně stiskni. ⏳ Suš podle obalu."]
-  - ["Vyznač úchopy", "Na obou proužcích udělej rysku 2 cm od spoje. Za rysky budeš táhnout."]
+  - ["Vystřihni proužky", "Na bílý i barevný papír narýsuj od rohu 2 proužky. Každý má 2 × 6 cm. Všechny 4 vystřihni."]
+  - [
+      "Vyznač přesahy",
+      "Na bílém proužku udělej čáru 5 mm od konce, na barevném 10 mm a na druhém bílém 20 mm. Čtvrtý nech bez čáry.",
+    ]
+  - [
+      "Slep řetěz",
+      "Konec s čárou 5 mm natři až k čáře. Přilož k ní barevný proužek koncem bez čáry. Stejně přilep druhý bílý proužek a nakonec ten bez čáry. Každý spoj přitiskni a ⏳ pomalu počítej do 5.",
+    ]
+checks:
+  - ["Proužek se odlupuje nahoru", "Slep nový řetěz. Táhni oba konce rovně po stole, ne vzhůru."]
+  - ["Papír se trhá a spoj drží", "Lepidlo už zaschlo. Slep nový řetěz a táhni hned po přitisknutí."]

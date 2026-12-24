@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: paper-columns
 views:
   preview: { position: [9, -94, 44], target: [0, 0, 11], scale: 50, size: [1440, 880] }
-  lab: { position: [9, -94, 44], target: [0, 0, 11], scale: 54, size: [1440, 760] }
+  lab: { position: [9, -94, 44], target: [0, 0, 10], scale: 58, size: [1440, 650] }
 minutes: 30
 age: 7–12
+next: spaghetti-tower
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 18 cm
 comparison: drawings/strips.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

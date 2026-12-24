@@ -1,16 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <rect x="3" y="3" width="394" height="214" rx="12" fill="#F4F7FA"/>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <rect x="75" y="13" width="187" height="187" rx="2" fill="#F4D6AE" stroke="#153449" stroke-width="3"/>
-    <path d="M169 24V184M99 143H239" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-dasharray="6 6"/>
-    <path d="M192 31H202M197 31V105M192 105H202" fill="none" stroke="#1C62A4" stroke-width="2" />
-    <path d="M192 105H202M197 105V143M192 143H202" fill="none" stroke="#1C62A4" stroke-width="2" />
-    <text x="236" y="77" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="26">8 cm</text><text x="231" y="125" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="26">4 cm</text><path d="M103 168V178M103 173H169M169 168V178" fill="none" stroke="#1C62A4" stroke-width="2" />
-    <path d="M169 168V178M169 173H235M235 168V178" fill="none" stroke="#1C62A4" stroke-width="2" />
-    <text x="130" y="195" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="26">7 cm</text><text x="205" y="195" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="26">7 cm</text><ellipse cx="169" cy="32" rx="12" ry="12" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-    <text x="169" y="42" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="26">A</text><ellipse cx="103" cy="143" rx="12" ry="12" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-    <text x="103" y="152" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="26">B</text><ellipse cx="235" cy="143" rx="12" ry="12" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-    <text x="235" y="152" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="26">C</text><ellipse cx="169" cy="105" rx="5" ry="5" fill="#066E69" stroke="#153449" stroke-width="3"/>
-    <text x="326" y="193" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="26">20 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Find the middle of a card 20 cm square</title>
+  <rect x="3" y="3" width="394" height="214" rx="12" fill="#EFF6F9"/>
+  <rect x="128" y="46" width="144" height="144" rx="1" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+  <g data-role="dimension">
+    <path d="M128 32L200 32M128 26L128 38M200 26L200 38" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="80" y="41" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M285 46L285 118M291 46L279 46M291 118L279 118" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="335" y="91" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M128 203L272 203M128 197L128 209M272 197L272 209" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="322" y="212" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">20 cm</text>
+  </g>
+  <circle cx="200" cy="118" r="4.5" fill="#4A6273"/>
+  <g data-symbol="supplies/pencil" transform="translate(203 115) scale(0.95 0.95)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
+</g>
+</g>
+<!-- end supplies/pencil -->
   </g>
 </svg>

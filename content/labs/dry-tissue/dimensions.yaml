@@ -1,13 +1,18 @@
 # Centimetres. Measure from the tub's outer bottom.
 tub_radius: 10
-tub_height: 12.2
+tub_height: 13.2
 wall: 0.2
-water_z: 11.2
+water_z: 10.2
 cup_rim_radius: 3.4
 cup_base_radius: 2.45
 cup_height: 5.8
 cup_wall: 0.08
 tissue_radius: 2.36
-tissue_depth: 1.15
-rim_z: 4.7
-tilted_degrees: 105
+tissue_depth: 2.4
+# Height of the opening centre in the straight dip and with the cup on its side.
+straight_rim_z: 3.6
+side_rim_z: 5.4
+side_degrees: 90
+# The cup waits on a towel beside the tub in the opening picture.
+cup_place: [-17.2, -1.5]
+towel: [13, 11, 0.3]

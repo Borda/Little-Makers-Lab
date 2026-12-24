@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: cup-telephone
 views:
   preview: { position: [8, -56, 49], target: [0, -0.5, 2.5], scale: 45, size: [1440, 880] }
   lab: { position: [1, -56, 49], target: [0, -0.5, 2.5], scale: 45, size: [1440, 560] }
 minutes: 20
 age: 7–12
+next: web-threads
 difficulty: easy
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 3 m
 comparison: drawings/string-shapes.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

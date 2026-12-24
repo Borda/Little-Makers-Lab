@@ -1,38 +1,44 @@
 title: Hand-cranked dynamo
-question: 🔮 Predict – How will the light change if you crank faster?
+question: 🔮 Predict – How will the torchlight change if you crank faster?
 materials:
   - item: 📄 White paper
-    detail: 10 × 10 cm square
+    detail: for a 10 × 10 cm target
   - item: 🟨 Sticky tape
+  - item: ✏️ Pencil
 tools:
-  - item: 🔦 Borrowed hand-cranked torch
-    detail: direct light, no storage or brightness control
-  - item: 🧵 Folded towel
-  - item: 🕒 Stopwatch, 📏 ruler and ✏️ pencil
+  - item: 🔦 Borrowed crank torch
+    detail: lit only by turning
+  - item: 🛀 Towel
+    detail: folded 6 cm high
+  - item: 🕒 Timer, 📏 30 cm ruler and ✂️ scissors
 steps:
-  - "Aim the torch at your stage as shown. Pick a pace. Predict brightness for each row."
-  - 🧑 An adult times you. ⏳ Turn 3 times in 6 s. Note brightness while turning and at rest.
-  - Keep the torch and your viewing spot fixed. ⏳ Turn 6 times in 6 s. Record brightness.
-  - ✅ Score 0 for no light, 1 for faint, 2 for bright. Repeat both rates. Mark ties.
-rows: [Turns in 6 s, My guess, Brightness]
+  - "Set up the torch and paper target as on the next page. Dim the room, but keep light to write."
+  - "Rate brightness: 0 none, 1 faint, 2 bright, 3 very bright. Write a guess for each row, then rate it with the crank still."
+  - "⏳ Count to six, one number a second, turning 3×. Watch the target, stop and note the brightness."
+  - "Once the target goes dark, turn 6× as you count. Note the brightness. ✅ Repeat both speeds, write numbers alongside. Compare with your guess."
+rows: [Turns in 6 s, My guess, Target brightness]
 variants: ["0", "3", "6"]
-reason: The crank moves a magnet past a coil, creating voltage for the light. A faster turn may brighten it. A bike dynamo works this way too.
-help: Check the manual for direct light with no storage or brightness control. Skip otherwise. Hold the case clear of the crank. Watch the target. Stop if it shifts or catches.
+reason: "The crank turns a magnet beside a coil of wire. This creates voltage in it, so the torch shines. Faster turning gives more voltage, so it may glow more. Were you right? Bike dynamos do this too."
+help: "Choose a torch whose manual shows no storage battery and no brightness control. Otherwise skip the test. Do not open the torch. Never shine it into eyes."
+easier: "Just turn and stop. When is there light on the target, and when not?"
+next: "Which way will current turn a motor?"
 challenges:
-  - "Call the brightness as you turn and stop."
-  - "How many levels apart are the paces?"
-  - "Predict the light after both stops. Keep lamp and target still."
+  child: "How many brightness levels apart are 3 and 6 turns?"
+  teen: "Try 12 turns in 6 s. Add your guess and the brightness below the table."
 how: 🛠️ Set up the torch and target
 test: 🧪 Compare brightness
 why: 💡 Understand the dynamo
 improve: 🚀 Improve the comparison
 gap: Torch from target
 construction:
-  - - Set up the torch
-    - Rest the torch on a folded towel on a dry table. The crank extends past the towel. 🧑 An adult holds only the fixed case. Try one slow turn. The crank and your hand must clear the table and towel.
-  - - Tape up the target
-    - Face the torch towards a wall, 30 cm away. Mark the towel position with tape. Tape the paper to the wall at torch height. Turn briefly to check that the beam hits the middle. Adjust the target before testing.
-  - - Mark the viewing spot
-    - Stand beside the torch. Look at the paper and keep the path clear. Mark your spot and keep the room lighting the same. Before each run check the position of the towel and target.
-  - - Turn to the count
-    - Watch the target during the middle two seconds. 🧑 For three turns the adult gives a beat every two seconds, for six turns every second. Start again only after the crank stops. If the patch stays lit, check the torch type with an adult and stop the test.
+  - - Rest the torch on the towel
+    - "Choose a dry table beside a wall. Fold the towel 6 cm high and lay the torch on it. The torch glass faces the wall and the crank sticks out past the edge of the towel. Make one slow turn. The crank and your fingers must not touch the table."
+  - - Tape the target 30 cm away
+    - "Slide the towel and torch until the glass is 30 cm from the wall. Mark the edges of the towel with tape. Cut a 10 × 10 cm square from the paper. This is the target. Tape it to the wall at the height of the glass. Turn briefly. The light should point to the middle."
+  - - Turn to your count
+    - "Use the timer to practise counting to six, one number a second. Steady the torch with one hand and turn with the other. For 3 turns, one turn lasts two numbers. For 6 turns, it lasts one number. Never shine the light into anyone’s eyes. If the crank catches or the torch slides, stop."
+checks:
+  - - The target stays lit while the crank is still
+    - "The torch has a store of energy. End the test and borrow another one, without a storage battery."
+  - - The light misses the target
+    - "Tape the target where the torch points. Then start again from the first row."

@@ -1,50 +1,50 @@
 title: Plán pokojíčku
-question: 🔮 Odhadni – Kolik polí dělí postel a stůl?
+question: 🔮 Odhadni – Kam až posuneš postel, než narazí do stolu?
 materials:
-  - item: 📄 1 papír na plánek
-    detail: 10 × 5 cm
-    alternative: rub letáku
-  - item: 📄 1 barevný ústřižek
-    detail: aspoň 4 × 2 cm
+  - item: 📄 1 čtverečkovaný papír
+    detail: A4, čtverečky 5 mm
+    alternative: šablona
+  - item: 🌈 1 pastelka
 tools:
-  - item: 📏 Pravítko s milimetry
+  - item: 📏 Pravítko
   - item: ✏️ Tužka
   - item: ✂️ Dětské nůžky
 steps:
-  - 📏 Nakresli naležato pokoj 8 × 4 cm. Vpravo nahoře přidej stůl 2,4 × 1,2 cm.
-  - Od stolu doleva nakresli podél horní stěny řadu 10 čtverečků o straně 2 mm.
-  - 🧑 Na ústřižek nakresli postel 4 × 1,8 cm. Pod dohledem ji vystřihni. Zapiš své tipy.
-  - ✅ Polož postel naležato do levého horního rohu. Posuň ji dvakrát o 1 cm doprava. Na začátku i po každém posunu zapiš počet polí ke stolu. Zakrývá postel kus stolu? Napiš křížek. Vyber obyvatele pokoje.
-rows: [Zleva, Můj tip, Volná pole]
-variants: [0 cm, 1 cm, 2 cm]
-reason: Seděl tvůj tip? Každé 2 mm na plánku znamenají 10 cm v pokoji. Jaká by byla mezera po prvním posunu?
-help: U stolu pomozte odečíst milimetry na pravítku a dohlédněte na stříhání vsedě. Když papír klouže, stříhání přerušte.
+  - 📏 Polož papír na šířku. Nahoře narýsuj pokoj 20 × 10 cm. Vpravo nahoře v pokoji nakresli stůl 6 × 3 cm.
+  - 🧑 Do pravého dolního rohu papíru narýsuj postel 10 × 4 cm. Vybarvi ji a pod dohledem vystřihni.
+  - Polož postel do levého horního rohu pokoje, delší stranou k horní stěně. Tipni a zapiš volná pole ke stolu po každém posunu.
+  - ✅ Spočítej pole mezi postelí a stolem. Posuň postel o 5 polí ke stolu a počítej znovu. Pak ještě o 5. Zakrývá stůl? Napiš křížek.
+rows: [Posun, Můj tip, Volná pole]
+variants: [0 polí, 5 polí, 10 polí]
+reason: Seděl tvůj tip? Posun o 5 polí ubral z mezery 5, z 8 zbyla 3. Plánek zmenšuje všechno stejně, proto je každé pole v pokoji 10 cm a mezera 30 cm. Stejně zmenšuje město mapa.
+help: Dohlédněte na stříhání vsedě u stolu. Když papír klouže, stříhání přerušte.
 challenges:
-  - Ohlas, kde má obyvatel nejvíc místa.
-  - Kolik polí měří postel na délku? Ověř to pravítkem.
-  - Od levého rohu posuň postel o 2 a 4 mm. Tipni a spočítej volná pole.
+  child: Otoč postel na výšku k levé stěně. O kolik polí je mezera ke stolu větší než na začátku?
+  teen: Změň délku postele. Tipni, o kolik polí ji posuneš ke stolu. Ověř to.
+easier: Vezmi šablonu. Vyber obyvatele pokoje a najdi mu pro postel nejlepší místo.
+next: Na dalším plánku zjisti, ke které studni to máš blíž.
 how: 🛠️ Postav pokoj na papíře
 why: 💡 Pochop měřítko
 test: 🧪 Vyzkoušej tři polohy
 improve: 🚀 Vylepši plánek
-gap: Měřítko plánku
+gap: Jedno pole znamená
 construction:
   - [
       "Narýsuj pokoj",
-      "Polož papír 10 × 5 cm na šířku. Uvnitř narýsuj obdélník 8 × 4 cm. Zkontroluj, že obě delší stěny měří stejně a vedou vodorovně. Nebo použij první plánek ze šablony. 💡 Nevychází ti počet polí? Počítej mezery mezi čárami, ne čáry.",
+      "Polož papír na šířku a začni kousek od horního okraje. Přidrž pravítko a veď čáry po linkách. Pokoj má 40 polí na délku a 20 polí na výšku.",
     ]
   - [
-      "Přidej pevný stůl",
-      "Od pravého horního rohu pokoje odměř doleva 24 mm a dolů 12 mm. Dokresli obdélník stolu. Dvě jeho strany leží přímo na stěnách pokoje.",
+      "Přidej stůl",
+      "Od pravého horního rohu pokoje odměř 6 cm doleva a 3 cm dolů. Dokresli dvě chybějící strany stolu. Stůl měří 12 × 6 polí.",
     ]
   - [
-      "Vyznač měřítko",
-      "Od levého okraje stolu odměř podél horní stěny 20 mm doleva. Nakresli tam proužek široký 2 mm. Rozděl ho po 2 mm na deset stejných čtverečků.",
+      "Vystřihni postel",
+      "🧑 Postel narýsuj až do rohu papíru, ať ti stačí dva střihy. Vybarvi ji. Pod dohledem stříhej přesně po čarách. Postel měří 20 × 8 polí. 💡 Končí postel uprostřed pole? Přeměř ji a přestřihni.",
     ]
   - [
-      "Přilož postel",
-      "🧑 Na barevný papír narýsuj postel 40 × 18 mm. Pod dohledem ji vystřihni. Polož ji do levého horního rohu pokoje delší stranou podél čtverečků. Nelep ji.",
+      "Posuň postel",
+      "Začni v levém horním rohu pokoje. Přitiskni postel prstem a posuň ji podél horní stěny, až se za ní odkryje 5 polí. Celá delší strana se pořád dotýká stěny. Volná pole ke stolu počítej v horní řadě.",
     ]
 craft_link: Šablona
-craft_title: "Pokoj a nábytek v měřítku 1 : 50"
-craft_hint: "Na plánku 1 posouvej jen postel. Červené rysky ukazují, kde začíná. Potom pod dohledem vystřihni i stůl a skříň. Na plánku 2 nech místo pro otevření dveří až k modré čáře. Na plánek 3 nakresli cestu ke stolu."
+craft_title: "Šablona pokoje a postele"
+craft_hint: "Šablona nahradí čtverečkovaný papír. Pokoj nestříhej, jen otoč list tak, aby stůl ležel vpravo nahoře. Vybarvi postel, pod dohledem ji vystřihni a pokračuj krokem 3. Červené rysky ukazují, kde postel začíná při každém posunu."

@@ -1,42 +1,50 @@
 title: Zásobníky tepla
-question: 🔮 Odhadni – Co vychladne rychleji, voda, nebo písek?
+question: 🔮 Odhadni – Slunce zašlo. Co vychladne dřív, voda, nebo písek?
 materials:
-  - item: 💧 100 g vody a 🏖️ 100 g suchého písku
-  - item: 💧 Vlažná voda na lázeň
+  - item: 🏖️ 100 g suchého písku
+  - item: 💧 1 litr vlažné vody
+    detail: 38 °C, ve džbánku
+  - item: 🧦 Pár stejných ponožek
+    detail: na výzvu
 tools:
-  - item: 🥛 2 stejné úzké kelímky s víčky
-    detail: asi 5 cm uvnitř
-  - item: 📏 Kuchyňská váha a 🌡️ vpichový teploměr
-  - item: 🥣 Miska, 🍽️ tác, 🧾 utěrka a ⏳ stopky
+  - item: 🥛 2 stejné kelímky s víčky
+    detail: 5 × 7 cm
+  - item: ⚖️ Kuchyňská váha a 🌡️ vpichový teploměr
+  - item: 🥣 Miska široká 20 cm, 🥄 lžička a 🍽️ tác
+  - item: 🧵 Utěrka, 🕒 stopky a ✏️ tužka
 steps:
-  - Vynuluj váhu s prázdným kelímkem. Odvaž 100 g vody. Stejně odvaž 100 g písku. Oba kelímky zakryj a dej do misky.
-  - 🧑 Dospělý přileje do misky 3 cm vody o 38 °C. Každé 2 min odklop víčka a změř teplotu. Vyndej kelímky při shodě nad 30 °C.
-  - Zvol zásobník. Osuš kelímky. Na tácu spusť stopky. Měř uprostřed a zakryj.
-  - ✅ Zapiš ustálené údaje hned, pak po 5 a 10 min od startu. Sondu vždy otři.
+  - Postav prázdný kelímek na váhu a vynuluj ji. Nasyp 100 g písku. Do druhého stejně odvaž 100 g vlažné vody. Zakryj je a dej do misky.
+  - 🧑 Dospělý přileje do misky 3 cm vody o 38 °C. ⏳ Každé 2 min promíchej písek a změř písek i vodu.
+  - Liší se údaje nejvýš o 1 °C? Vsaď na jeden kelímek. Osuš oba, postav je na tác a spusť stopky.
+  - ✅ Změř oba hned, po 5 a po 10 min. Zapiš údaje. Kelímek vždy zakryj a otři sondu.
 rows: [Čas, Voda (°C), Písek (°C)]
 variants: [Start, 5 min, 10 min]
-reason: Voda potřebuje na stejný ohřev víc tepla než písek. Víc ho drží a chladne pomaleji.
-help: Pomozte s vlažnou lázní a sondou. Stůl má být mimo průvan. Při rozlití zastavte a tác osušte.
+reason: Voda potřebuje na ohřátí víc tepla než stejně těžký písek. Má ho proto větší zásobu a chladne pomaleji. Vyšel ti tip? I moře vydává letní teplo ještě na podzim.
+help: Připravte vodu a změřte ji. Se špičatou sondou pomozte. Stůl má být mimo průvan. Při rozlití zastavte a tác osušte.
 challenges:
-  - Ohlas teplejší nádobu.
-  - O kolik °C vychladly?
-  - Tipni pokles po výměně. Zkus návod na str. 2.
+  child: O kolik °C klesl písek a o kolik voda? Porovnej poklesy.
+  teen: Obleč oba kelímky do ponožek. Tipni nový pokles. Pokus zopakuj.
+easier: Po 10 min obejmi dlaněmi oba zakryté kelímky. Který hřeje víc?
+next: Tady teplo mizelo. Který papír ho na slunci nasbírá víc?
 how: 🛠️ Připrav oba vzorky
-why: 💡 Pochop, jak voda ukládá teplo
+why: 💡 Pochop zásobník tepla
 test: 🧪 Změř chladnutí
 improve: 🚀 Vylepši porovnání
 gap: Hmotnost každého vzorku
 construction:
-  - ["Vynuluj váhu", "Postav prázdný kelímek na váhu. Stiskni nulování. Váha ukáže 0."]
   - [
-      "Odvaž vzorky",
-      "Nalévej vodu, až váha ukáže 100 g. Vynuluj váhu s druhým prázdným kelímkem. Nasyp do něj 100 g písku. Oba zakryj víčkem.",
+      "Odvaž písek",
+      "Postav na váhu prázdný kelímek, 5 cm široký a 7 cm vysoký. Stiskni nulování. Váha ukáže 0 g. Lžičkou přidávej suchý písek, až váha ukáže 100 g. Zakryj ho víčkem.",
     ]
   - [
-      "Ohřej v lázni",
-      "🧑 Postav oba kelímky do misky. Dospělý přileje 3 cm vody o 38 °C. Každé 2 min odklop jeden kelímek a změř teplotu uprostřed. Zakryj ho, otři sondu a změř druhý. Vyndej oba, až se údaje shodnou nad 30 °C.",
+      "Odvaž vodu a ohřej písek",
+      "Vynuluj váhu s druhým prázdným kelímkem. Nalij do něj ze džbánku 100 g vlažné vody a zakryj ho. Postav oba kelímky do misky. 🧑 Dospělý přileje 3 cm vody o 38 °C.",
     ]
   - [
-      "Spusť stopky",
-      "Osuš kelímky a postav je na tác. Spusť stopky. Měř uprostřed a hned zakryj. Sondu vždy otři. U výzvy obnov v lázni první teplotu, na tácu prohoď místa a znovu změř pokles za 10 min.",
+      "Vyrovnej teploty",
+      "⏳ Každé 2 min promíchej písek suchou lžičkou. Drž špičku sondy uprostřed písku, až se číslo přestane měnit. Otři sondu, změř stejně vodu a obě víčka vrať. Skonči, až se údaje liší nejvýš o 1 °C. Nejde to ani po 15 min? Dospělý vymění vodu v misce.",
+    ]
+  - [
+      "Měř chladnutí",
+      "Osuš kelímky, postav je na tác a stiskni stopky. Hned změř vodu a pak písek. Údaje zapiš do řádku Start. Po každém měření kelímek zakryj a otři sondu. Po 5 a 10 min měř ve stejném pořadí.",
     ]

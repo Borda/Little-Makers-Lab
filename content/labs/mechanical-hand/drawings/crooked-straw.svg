@@ -1,22 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="46mm" height="18mm" viewBox="0 0 230 90" fill="none" stroke="#153449" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M12 25H207Q220 25 220 45T207 65H12Q18 60 12 55T12 45T12 35T12 25Z" fill="#EBC38D"/>
-  <path d="M77 26V64M144 26V64" stroke-dasharray="4 5"/>
-  <path d="M5 45H65L90 32H130L156 45H210" stroke="#BC3B25" stroke-width="4"/>
-  <g transform="translate(45 45)">
-  <rect x="-20" y="-6" width="40" height="12" rx="2" fill="#29BCB1" stroke="#00736D"/>
-  <path d="M-17 -2H16" stroke="#B9F5EF"/>
-  <rect x="-6" y="-14" width="12" height="28" fill="#FFCE40" stroke="#966111" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 144" stroke-linecap="round" stroke-linejoin="round">
+  <title>One straw lies out of line</title>
+  <path d="M150.0 51.8V36.9q-11.8 -7 -23.6 0t-23.6 0t-23.6 0t-23.6 0q7 8.8 0 17.5t0 17.5t0 17.5t0 17.5q11.8 7 23.6 0t23.6 0t23.6 0t23.6 0V92.2H312.0V51.8H150.0Z" fill="#FFFAEF"/>
+  <path d="M150.0 51.8V36.9q-11.8 -7 -23.6 0t-23.6 0t-23.6 0t-23.6 0q7 8.8 0 17.5t0 17.5t0 17.5t0 17.5q11.8 7 23.6 0t23.6 0t23.6 0t23.6 0V92.2" fill="none" stroke="#8AA0AE" stroke-width="1.8"/>
+  <path d="M150.0 36.9V51.8H312.0V92.2H150.0V107.1" fill="none" stroke="#BC3B25" stroke-width="2.6"/>
+  <path d="M150.0 53.1L150.0 58.8M150.0 63.8L150.0 69.5M150.0 74.5L150.0 80.2M150.0 85.2L150.0 90.9" fill="none" stroke="#153449" stroke-width="2.2" stroke-linecap="butt"/>
+  <path d="M231.0 53.1L231.0 58.8M231.0 63.8L231.0 69.5M231.0 74.5L231.0 80.2M231.0 85.2L231.0 90.9" fill="none" stroke="#153449" stroke-width="2.2" stroke-linecap="butt"/>
+  <circle cx="82.5" cy="72" r="4.59" fill="#153449"/>
+  <path d="M82 72H126L174 59L207 69L255 72H301" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <g transform="translate(109.5 72)">
+    <rect x="-13.5" y="-6.75" width="27" height="13.5" rx="2" fill="#29BCB1" stroke="#0B5A55" stroke-width="2"/>
+    <path d="M-10.8 -2.7H10.8" fill="none" stroke="#B9F5EF" stroke-width="2"/>
+    <rect x="-6.48" y="-18.9" width="12.96" height="37.8" rx="0" fill="#FFCE40" stroke="#8A5A12" stroke-width="1.8"/>
   </g>
-  <g transform="translate(110 32)">
-  <rect x="-20" y="-6" width="40" height="12" rx="2" fill="#29BCB1" stroke="#00736D"/>
-  <path d="M-17 -2H16" stroke="#B9F5EF"/>
-  <rect x="-6" y="-14" width="12" height="28" fill="#FFCE40" stroke="#966111" stroke-width="1.5"/>
+  <g transform="translate(190.5 63.9) rotate(24)">
+    <rect x="-13.5" y="-6.75" width="27" height="13.5" rx="2" fill="#29BCB1" stroke="#0B5A55" stroke-width="2"/>
+    <path d="M-10.8 -2.7H10.8" fill="none" stroke="#B9F5EF" stroke-width="2"/>
+    <rect x="-6.48" y="-18.9" width="12.96" height="37.8" rx="0" fill="#FFCE40" stroke="#8A5A12" stroke-width="1.8"/>
   </g>
-  <g transform="translate(176 45)">
-  <rect x="-20" y="-6" width="40" height="12" rx="2" fill="#29BCB1" stroke="#00736D"/>
-  <path d="M-17 -2H16" stroke="#B9F5EF"/>
-  <rect x="-6" y="-14" width="12" height="28" fill="#FFCE40" stroke="#966111" stroke-width="1.5"/>
+  <g transform="translate(271.5 72)">
+    <rect x="-13.5" y="-6.75" width="27" height="13.5" rx="2" fill="#29BCB1" stroke="#0B5A55" stroke-width="2"/>
+    <path d="M-10.8 -2.7H10.8" fill="none" stroke="#B9F5EF" stroke-width="2"/>
+    <rect x="-6.48" y="-18.9" width="12.96" height="37.8" rx="0" fill="#FFCE40" stroke="#8A5A12" stroke-width="1.8"/>
   </g>
-  <circle cx="110" cy="32" r="28" stroke="#FFFFFF" stroke-width="7"/>
-  <circle cx="110" cy="32" r="28" stroke="#1C62A4" stroke-width="3"/>
+  <circle cx="301.2" cy="72" r="5.13" fill="#BC3B25" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M356 62l20 20m0 -20l-20 20" fill="none" stroke="#BC3B25" stroke-width="6"/>
 </svg>

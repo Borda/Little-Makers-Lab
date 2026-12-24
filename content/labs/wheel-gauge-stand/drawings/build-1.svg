@@ -1,9 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-<circle cx="199" cy="101" r="71" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<circle cx="199" cy="101" r="3" fill="#263947" stroke="#263947" stroke-width="2"/>
-<circle cx="213.2" cy="101" r="3" fill="#fbfbf6" stroke="#263947" stroke-width="2"/>
-<text x="191" y="130" fill="#263947" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle">A</text>
-<text x="227.2" y="130" fill="#263947" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle">B</text>
-<path d="M128 183v11m142 -11v11M128 190h142" fill="none" stroke="#1878a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="199" y="216" fill="#263947" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle">10 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Glue the whole printed sheet onto thin cardboard</title>
+  <rect x="224" y="14" width="156" height="192" rx="3" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="232" y="22" width="140" height="176" rx="2" fill="none" stroke="#D3A066" stroke-width="1.2"/>
+  <g transform="translate(20 28) rotate(-6 60 80)">
+    <rect x="0" y="0" width="129.2" height="163.4" rx="2" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+    <circle cx="48.64" cy="48.64" r="45.6" fill="#7DBBDD" stroke="#1F4E86" stroke-width="1.8"/>
+    <circle cx="48.64" cy="48.64" r="26.6" fill="#B9DDF0" stroke="#1F4E86" stroke-width="0.9"/>
+    <circle cx="48.64" cy="48.64" r="2.928" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.3"/>
+    <circle cx="63.84" cy="48.64" r="2.928" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.3"/>
+    <circle cx="48.64" cy="9.12" r="3.8" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.1"/>
+    <rect x="101.08" y="3.04" width="22.8" height="60.8" rx="0" fill="#FFFFFF" stroke="#8A5A12" stroke-width="1.4"/>
+    <rect x="101.08" y="48.64" width="22.8" height="7.6" rx="0" fill="#FAC151"/>
+    <rect x="101.08" y="33.44" width="22.8" height="7.6" rx="0" fill="#FAC151"/>
+    <rect x="101.08" y="18.24" width="22.8" height="7.6" rx="0" fill="#FAC151"/>
+    <rect x="101.08" y="3.04" width="22.8" height="7.6" rx="0" fill="#FAC151"/>
+    <rect x="101.08" y="3.04" width="22.8" height="60.8" rx="0" fill="none" stroke="#8A5A12" stroke-width="1.4"/>
+    <rect x="101.08" y="63.84" width="22.8" height="22.8" rx="0" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.4"/>
+    <path d="M3.0 106.4L86.6 106.4L86.6 119.7L79.0 125.4L86.6 131.1L86.6 144.4L3.0 144.4Z" fill="#8FD6AE" stroke="#1F6B45" stroke-width="1.6"/>
+  </g>
+  <path d="M172 110L212 110M202.9 103.8L212 110L202.9 116.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-symbol="actions/glue" transform="translate(302 110) scale(1.35 1.35)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
+<path fill="none" d="M11 24L24 11M11 39L39 11M12 53L53 12M25 53L53 25M40 53L53 40" stroke="#3DB574" stroke-width="3.4"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="#FFFFFF"/>
+<path d="M44.4 31.5Q46.5 36 45.3 39A13.5 13.5 0 0 1 22.5 46.5Q33 48.5 39 42.5Q43.2 38 44.4 31.5Z" fill="#CDE6D6"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="none" stroke="#1F6B45"/>
+<path fill="none" d="M23.5 35Q24 31.5 26.4 27.8" stroke="#A9E5C3" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end actions/glue -->
+  </g>
 </svg>

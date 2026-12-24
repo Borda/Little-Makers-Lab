@@ -3,25 +3,27 @@ question: 🔮 Odhadni – Kolik uší uvidíš ve stínu, když medvídka otoč
 materials:
   - item: 📄 1 list tenkého bílého papíru A4
   - item: 🧸 1 sedící medvídek
-    detail: asi 10 cm
+    detail: asi 10 cm
     alternative: zajíc
 tools:
   - item: 🔦 1 baterka na AA
     detail: se širokým kuželem
-  - item: 📏 Pravítko 30 cm a ✏️ tužka
+  - item: 📏 Pravítko 30 cm a ✏️ tužka
 steps:
-  - ↪️ Polož papír na šířku. Vlevo i vpravo ohni 4 cm široký pruh kolmo vzhůru. Plátno postav doma na stůl do přítmí.
-  - 🧑 Dospělý posvítí na plátno z 30 cm. Baterku nech ležet. Nikdy nesviť do očí.
-  - 📏 Posaď medvídka mezi baterku a plátno, 8 cm od papíru. Dívej se z druhé strany papíru, kde vidíš jen stín.
-  - Vyber, jak medvídek nastoupí. 🔄 Předem si tipni počet uší pro každou polohu. Otáčej jen medvídkem na místě. Zapiš, kolik uší ve stínu rozeznáš. Poznal divák zvíře?
-rows: [K plátnu, Můj tip, Uší ve stínu]
+  - ↪️ Papír polož na šířku. Vlevo i vpravo přehni pruh široký jako tvoje dlaň, asi 6 cm.
+  - Otevři pruhy jako dvířka a postav plátno doma na stůl. Stojí samo?
+  - 📏 Zezadu přisuň k plátnu pravítko. Na 8 cm posaď medvídka čelem k papíru. 🧑 Dospělý v přítmí posvítí z konce pravítka. Do světla se nedívej.
+  - Vyber první polohu a tipni si uši. 🔄 Otoč medvídka na místě. Sedni si před dvířka. Kolik uší má stín?
+rows: [Medvídek, Můj tip, Uší ve stínu]
 variants: [Čelem, Šikmo, Bokem]
-reason: Medvídek brání světlu v cestě k papíru. Když je jedno ucho za druhým, jejich stíny se překryjí. Kdy se tvůj tip splnil?
-help: Zkontrolujte kryt baterií. Při oslnění nebo pádu plátna baterku vypněte.
+reason: Medvídek zastaví světlo, proto za ním vznikne stín. Uši za sebou mají jeden společný. Vyšel ti tip? Kdy ze stínu zmizí ucho hrnku?
+help: Zkontrolujte kryt baterií. Baterku zajistěte proti kutálení. Nesviťte do očí. Při oslnění nebo pádu plátna zhasněte.
 challenges:
-  - Zahraj medvídkův pozdrav. Divák hádá zvíře podle stínu.
-  - Změř šířku stínu hlavy. O kolik cm se liší při otočení?
-  - Tipni natočení, při kterém zmizí druhé ucho. Začni čelem, otáčej po kouscích. Baterku ani vzdálenost neměň.
+  young: Schovej za plátno jinou hračku. Kdo ji pozná jen podle stínu?
+  child: Změř ve stínu šířku hlavy. O kolik cm se liší čelem a bokem?
+  teen: Tipni natočení, při kterém druhé ucho zmizí. Začni čelem a otáčej po kouscích.
+easier: Začni bez medvídka. Jaký stín vykouzlí na plátně tvoje ruka?
+next: Medvídek má stín. Co se stane, když popojde k baterce?
 how: 🛠️ Postav divadlo
 why: 💡 Pochop stín
 test: 🧪 Vyzkoušej tři polohy
@@ -29,18 +31,29 @@ improve: 🚀 Vylepši představení
 gap: Od sklíčka baterky k plátnu
 construction:
   - [
-      "Připrav dva ohyby",
-      "Polož tenký papír A4 na šířku. U horní i dolní hrany udělej značku 4 cm od každého konce. Spoj značky na levé straně a pak na pravé.",
+      "Přehni dva pruhy",
+      "Polož papír na šířku. Vlevo na něj polož dlaň. Tak široký pruh přehni, asi 6 cm. Přejeď ohyb prstem. Totéž udělej vpravo.",
     ]
   - [
-      "Postav plátno",
-      "Podél pravítka ohni oba krajní pruhy kolmo vzhůru. Postav papír na dlouhou hranu. Ohnuté boky míří k divákovi. Pusť plátno a ověř, že samo stojí.",
+      "Otevři dvířka",
+      "Otevři oba pruhy napůl, jako dvířka. Postav papír na dlouhou hranu na stůl. Pusť ho. Stojí plátno samo?",
     ]
   - [
-      "Místo pro baterku",
-      "Od středu plátna odměř po stole 30 cm směrem od diváka. Sem patří sklíčko baterky. 🧑 Dospělý zkontroluje kryt baterií a položí baterku sklíčkem k plátnu.",
+      "Přisuň pravítko",
+      "Jdi za plátno, kde nejsou dvířka. Polož pravítko na stůl nulou k papíru. Míří od středu plátna rovně k tobě?",
     ]
   - [
-      "Usaď medvídka",
-      "Od plátna odměř 8 cm k baterce. Sem posaď medvídka čelem k plátnu do řady se sklíčkem. 🧑 Dospělý rozsvítí směrem na papír. Přejdi na druhou stranu papíru. Vidíš jen stín? Při oslnění nebo pádu plátna hned zhasněte.",
+      "Posaď medvídka",
+      "Najdi na pravítku číslo 8. Posaď na něj medvídka čelem k papíru. Pravítko pod ním nech ležet. Sedí medvídek rovně?",
     ]
+  - [
+      "Rozsviť scénu",
+      "🧑 Dospělý položí baterku sklíčkem ke konci pravítka a v přítmí ji rozsvítí. Do světla se nedívej. Vidíš na papíře stín?",
+    ]
+  - [
+      "Otoč a počítej",
+      "Napiš si tip. Otoč jen medvídka, pořád sedí na čísle 8. Obejdi stůl a sedni si před dvířka. Spočítej uši ve stínu a zapiš je. Pak zkus další polohu.",
+    ]
+checks:
+  - ["Plátno padá", "Otevři dvířka jen napůl, kolmo k plátnu. Celá spodní hrana má ležet na stole."]
+  - ["Stín skoro není vidět", "Zhasni lampu a zatáhni závěsy. Potom se podívej znovu."]

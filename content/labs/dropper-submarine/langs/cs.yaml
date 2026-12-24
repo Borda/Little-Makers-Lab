@@ -1,49 +1,70 @@
 title: Ponorka s kapátkem
-question: 🔮 Odhadni – Kam popluje ponorka po stisku a povolení láhve?
+question: 🔮 Odhadni – Kam popluje ponorka, když stiskneš láhev a pak povolíš?
 materials:
   - item: 🧴 Měkké plastové kapátko
     detail: projde hrdlem
-  - item: 🔩 Matice na stopku
+  - item: ⚙️ Matice na stopku
     detail: musí držet natěsno
-  - item: 💧 Studená voda
+  - item: 💧 Studená voda a 🧾 papírové utěrky
 tools:
-  - item: 🧴 Pružná čirá PET láhev
+  - item: 🍼 Pružná čirá PET láhev
     detail: 1 l, s víčkem
-  - item: 🥣 Plastový kelímek a 🍽️ plastový tác
-  - item: ✂️ Nůžky pro dospělého
+  - item: 🥛 Plastový kelímek a 🍽️ plastový tác
+  - item: 📏 Pravítko, ✂️ nůžky a ✏️ tužka
 steps:
-  - 🧑 Dospělý nechá 1,5 cm stopky a nasadí matici. Zkontroluj volný otvor.
-  - Nasaj v kelímku tolik vody, aby balónek sotva vyčníval. Klesá? Vytlač kapku.
-  - Na tácu vlož kapátko do láhve stopkou dolů. Dolij po okraj a zavři.
-  - Zapiš tipy i směr v klidu, při krátkém stisku boků a hned po povolení. Zopakuj.
-
-rows: [Láhev, Tip, Směr]
+  - 🧑 Dospělý ustřihne stopku 15 mm pod balónkem. Nasuň na ni matici. Ponorka je hotová.
+  - Nasaj balónkem vodu z kelímku. Z hladiny má vykukovat jen vršek. Klesá ke dnu? Vytlač kapku.
+  - Na tácu naplň láhev vodou. Vlož ponorku maticí dolů. Dolij vodu po okraj a zavři víčko.
+  - Tipni si směr. Stiskni boky láhve, drž 3 s a povol. Nakresli šipky. Pak zkus jinou sílu stisku. Teče voda? Přestaň a utři ji.
+rows: [Láhev, Můj tip, Směr]
 variants: [V klidu, Při stisku, Po povolení]
-reason: Stisk zvýší tlak ve vodě a ten bublinu stlačí. Do kapátka vteče voda, kapátko ztěžkne a klesne. Po povolení bublina povolí a vytlačí vodu ven.
-help: U stolu stříhejte vy a hlídejte matici i víčko. Pokud láhev teče, pokus zastavte a utřete vodu.
+reason: Stisk zmenší bublinu v ponorce. Na její místo vteče voda, ponorka ztěžkne a klesne. Po povolení bublina vodu vytlačí. Vyšel ti tip? Zkus to i se zavřeným sáčkem kečupu, který sotva plave.
+help: Stopku stříhejte vy. Matici a víčko držte dál od batolat. Když láhev teče, pokus zastavte a utřete vodu.
 challenges:
-  - Sleduj ponorku prstem zvenku.
-  - Kolikrát se ponořila?
-  - Tipni hloubku po 1 a 2 s. Stisk stejný, mezitím vynoř.
+  child: Zastav ponorku v půlce láhve. Kolik vteřin tam vydrží?
+  teen: Vytlač z ponorky kapku. Tipni, jak silný stisk teď potřebuješ.
+easier: Mladší kapitán velí „ponor“ a „stop“. Ty mačkáš láhev.
+next: Ponorku nadnášela bublina. Umí si bublinu vyrobit i lístek špenátu?
 how: 🛠️ Připrav ponorku
 why: 💡 Pochop potápění
-test: 🧪 Vyber hloubku ponoru
+test: 🧪 Řiď ponorku
 improve: 🚀 Vylepši ponor
 gap: Objem láhve
 construction:
   - [
-      "Zatiž stopku",
-      "🧑 Dospělý zkrátí stopku kapátka na 1,5 cm a nasadí na ni matici. Společně ověřte, že matice drží pevně a že konec stopky z ní vyčnívá a je otevřený.",
+      "Zkrať stopku",
+      "Najdi na kapátku měkký balónek a tenkou stopku. Odměř 15 mm od balónku. 🧑 Dospělý tam stopku ustřihne. Zbytek vyhoď.",
     ]
   - [
-      "Vylaď ponor",
-      "V kelímku se studenou vodou zmáčkni balónek a pod hladinou ho pusť. Má vyčnívat jen špička balónku. Klesá ke dnu? Nad kelímkem vytlač kapku a zkus to znovu.",
+      "Nasaď matici",
+      "Nasuň matici na stopku až k balónku. Konec stopky musí vyčnívat a zůstat otevřený. Zatřes. Drží matice pevně? Teď máš ponorku.",
+    ]
+  - [
+      "Nasaj vodu",
+      "Naplň kelímek studenou vodou víc než do půlky. Ponoř konec stopky a zmáčkni balónek. Utečou bublinky. Nech stopku pod vodou a balónek pomalu pusť. Voda vystoupá dovnitř.",
+    ]
+  - [
+      "Vylaď plavání",
+      "Pusť ponorku do kelímku. Klesá ke dnu? Vyndej ji, vytlač nad kelímkem jednu kapku a zkus to znovu. Kouká hodně ven? Nasaj víc vody. Hotovo je, když vykukuje jen vršek balónku.",
     ]
   - [
       "Vlož ponorku",
-      "Na tác postav otevřenou litrovou láhev s vodou. Spusť kapátko hrdlem maticí dolů. Musí projít volně. Podívej se z boku, jestli plave balónkem nahoru.",
+      "Postav láhev na tác a naplň ji vodou až k začátku hrdla. Chyť ponorku jemně za vršek, ať z ní nevyteče voda. Spusť ji maticí dolů. Plave balónkem nahoru?",
     ]
   - [
-      "Zavři láhev",
-      "S dospělým dolij studenou vodu až po okraj hrdla a pevně zašroubuj víčko. Bublinu hledej v balónku. Pokud láhev teče, zastav pokus a utři vodu.",
+      "Dolij a zavři",
+      "Dolij z kelímku vodu až po okraj hrdla. Zašroubuj víčko pevně a osuš láhev utěrkou. Pod víčkem nemá zůstat velká bublina. Teče voda? Dotáhni víčko.",
+    ]
+  - [
+      "Stiskni a povol",
+      "Obejmi láhev uprostřed oběma rukama. Stiskni boky a drž 3 s. Sleduj ponorku z boku a zapiš směr. Povol a 3 s se dívej dál.",
+    ]
+checks:
+  - [
+      "Ani silný stisk s ponorkou nehne",
+      "Otevři láhev a dolij vodu po okraj. Nepomohlo? Nasaj do ponorky v kelímku víc vody.",
+    ]
+  - [
+      "Ponorka leží na dně a nevrací se",
+      "Vylij vodu i s ponorkou do umyvadla se zavřeným odtokem. Vytlač z ní kapku a začni znovu.",
     ]

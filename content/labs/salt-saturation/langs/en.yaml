@@ -1,28 +1,68 @@
 title: Saturated salt solution
-question: 🔮 Predict – How many doses of salt can water hold before grains remain?
+question: 🔮 Predict – How many doses of salt vanish in a little water? In twice as much?
 materials:
-  - item: 🧊 12 teaspoons of fine salt
-  - item: 💧 90 ml of room-temperature water
+  - item: 🧂 80 g of fine salt and a 🧾 napkin
+  - item: 💧 200 ml room-temperature water, 🥛 mug
+  - item: 📄 Dark A5 paper and a 📄 small card
 tools:
   - item: 🥛 3 matching clear cups
     detail: at least 100 ml
-  - item: 🥄 Liquid measure and ½ tsp measure
-  - item: 🕒 Stopwatch and ✏️ pencil
+  - item: 🥄 Large 15 ml and 🥄 small ½ tsp measure
+  - item: 🥄 Teaspoon, 🥣 bowl, 🕒 timer, ✏️ pencil
 steps:
-  - 🧑 Measure 15, 30 and 45 ml from one water supply into three cups. Note the dose you expect to leave grains in each cup.
-  - In the first cup, add salt one level half-teaspoon at a time. After each dose, stir for 45 s and wait 15 s. 🧑 An adult keeps the time.
-  - Grains on the bottom? Repeat the stir and wait. ✅ Still there? Record the dose number and stop.
-  - After 8 doses without grains, record >8. Test the other cups the same way with a clean spoon.
-rows: [Water (ml), My guess, Dose number]
-variants: ["15", "30", "45"]
-reason: Water can hold only so much salt. When it is full, more grains do not dissolve and stay at the bottom. More water holds more salt.
-help: Help with water at the kitchen table. Skip tasting. Stop and wipe up any spills.
+  - Stand the cups on dark paper. Pour in 1, 2 and 3 large measures of water. Write your guesses.
+  - Scoop a small measure of salt and level it with the card. Tip it into the first cup. That is one dose.
+  - Stir for 45 s and ⏳ wait 15 s. No grains on the bottom? Add another dose, 8 at most. Do not taste.
+  - See grains? Stir and wait again. ✅ Still there? Write the dose number. Test the other cups the same way.
+rows: [Water, My guess, Dose number]
+variants: ["15 ml", "30 ml", "45 ml"]
+reason: Water pulls tiny, unseen bits off the salt grains. It carries only so many, so more grains stay behind. More water carries more. Did your guess hold? Find some old honey. Any grains?
+help: Stay at the table and wipe up spills at once. Nobody drinks the solution. Pour it down the sink afterwards.
 challenges:
-  - Watch the bottom. Call out grains after the second stir.
-  - How many doses apart are 15 and 30 ml?
-  - Use the first two counts to guess the dose for 45 ml. Check the record.
-how: 🛠️ Add salt and stir
+  child: Pour a large measure of water onto the grains in the first cup. Guess, then stir.
+  teen: Choose 4 measures of water, or 2 of warm tap water. Guess and test.
+easier: A younger helper counts the doses aloud and looks for the first grains.
+next: The salt hid in the water. Use that to part it from sand!
+how: 🛠️ Add the salt
 why: 💡 Understand saturation
 test: 🧪 Compare three amounts
 improve: 🚀 Improve the test
 gap: Amounts of water
+construction:
+  - [
+      Pour the water,
+      "Stand three cups side by side on the dark paper. Scoop a large measure of water from the mug, full to the brim. Pour one into the first cup, two into the second and three into the third. Does the water level rise from the first to the third?",
+    ]
+  - [
+      Level the dose,
+      "Pour the salt into the bowl. Scoop a heaped small measure and hold it over the bowl. Sweep the card along the rim so the extra salt falls back. Is the salt as flat as a table?",
+    ]
+  - [
+      Tip in the dose,
+      "Tip the whole small measure into the first cup. Draw a tally mark beside the table. One mark is one dose. Keep the measure dry so salt does not stick to it.",
+    ]
+  - [
+      Stir,
+      "Start the 🕒 timer. Circle the teaspoon near the bottom until 45 s have passed. Keep the same speed every time. Can you hear salt crunching under the spoon?",
+    ]
+  - [
+      Wait and look for grains,
+      "Take the teaspoon out. ⏳ Wait 15 s for the water to settle. Look at the bottom from above and from the side against the dark paper. Can you see grains?",
+    ]
+  - [
+      Decide what to do next,
+      "The bottom is clear: add another dose and stir again. Grains on the bottom: add nothing, stir once more for 45 s and wait 15 s. If they vanish, add another dose. If they stay, stop. Stop after 8 doses too.",
+    ]
+  - [
+      Write and change cups,
+      "Count the marks and write the number of the last dose. After 8 doses without grains, write >8. Rinse the teaspoon and dry it. For the next cup, start the marks again from one.",
+    ]
+checks:
+  - [
+      The measure is heaped,
+      "The dose is too big. Always level it with the card over the bowl. Start the cup again with clean water.",
+    ]
+  - [
+      The water is cloudy,
+      "Wait until you can see the bottom. Cloudy water is fine. Count only grains lying on the bottom.",
+    ]

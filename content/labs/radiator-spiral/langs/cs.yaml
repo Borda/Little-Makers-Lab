@@ -1,25 +1,26 @@
 title: Papírová spirála nad radiátorem
-question: 🔮 Odhadni – Nad kterou vodou se spirála otočí víckrát?
+question: 🔮 Odhadni – Kde se spirála otočí víckrát, nad pokojovou, nebo nad vlažnou vodou?
 materials:
-  - item: 📄 Tenký papír, 🧶 nit a 🟨 páska
-  - item: 💧 Voda pokojové teploty a o 38 °C
+  - item: 📄 Čtvrtka A5, 🧶 šicí nit 30 cm a 🟨 páska
+  - item: 💧 Voda pokojové teploty a voda o 38 °C
 tools:
-  - item: ✂️ Nůžky, 📏 pravítko, 🖍️ fix a 🍽️ talířek
-  - item: 📚 Knihy a 🥣 2 stejné misky (asi 18 cm)
-  - item: 🌡️ Digitální teploměr a ⏳ stopky
+  - item: ✂️ Nůžky, ✏️ tužka, 🖊️ fix a 🕒 stopky
+  - item: 📏 Pravítko 30 cm, 🥏 talířek 12 cm a 📚 knihy
+  - item: 🌡️ Teploměr a 🥣 2 stejné misky 18 cm
 steps:
-  - Obkresli talířek (12 cm). Vystřihni kruh a spirálu (pás 1,4 cm). Konec označ oblíbenou barvou.
-  - Nit přilep ke středu a přivaž k pravítku na knihách. Konec nech 2 cm nad miskou.
-  - 🧑 Popros o 3 cm vody pokojové teploty. Po zklidnění počítej celé otáčky za 1 min.
-  - ✅ Stejně měř nad vodou o 38 °C. Obě měření udělej 3×. Vodu vždy obnov.
-rows: [Pokus, Pokojová (otáčky), Vlažná (otáčky)]
+  - Obkresli talířek na čtvrtku. Dokresli spirálu, pás je široký 2 cm. Vybarvi špičku a spirálu vystřihni.
+  - Přilep nit doprostřed. Zavěs spirálu na pravítko mezi knihy, špičkou 2 cm nad okraj prázdné misky.
+  - 🧑 Popros o 3 cm vody pokojové teploty. Zastav špičku, pusť ji a ⏳ 1 min počítej otáčky. Měř 3×.
+  - 🧑 Popros o stejnou misku s vodou o 38 °C. ✅ Měř stejně 3×. Kde bylo otáček víc?
+rows: [Pokus, Pokojová (otáčky), 38 °C (otáčky)]
 variants: ["1", "2", "3"]
-reason: Vlažná voda ohřeje vzduch. Teplý vzduch je lehčí, proto stoupá a opře se do závitů. Stejně stoupá nad radiátorem.
-help: Postavte stabilní opěry na stole bez průvanu. Připravte a měňte vodu. Při rozlití měření zastavte a stůl osušte.
+reason: Vlažná voda ohřeje vzduch nad miskou. Teplý vzduch je lehčí, a tak stoupá. Zespodu se opře do pásu a otáčí ho. Vyšel ti tip? Teplý vzduch stoupá i nad radiátorem.
+help: Ověřte, že knihy stojí pevně a mimo průvan. Nalijte vodu a vyměňte misky. Při rozlití měření zastavte a stůl osušte.
 challenges:
-  - Ohlas otočku kolotoče.
-  - O kolik otáček se liší pokusy?
-  - Tipni otáčky s koncem o 2 cm výš. Měř zase 1 min.
+  child: O kolik otáček se liší tři stejné pokusy?
+  teen: Zvedni špičku o 2 cm výš. Tipni si otáčky a měř zase 1 min.
+easier: Mladší dítě vybarví špičku a hlásí, kdykoli kolem něj proletí.
+next: Tady papír visel. Teď poletí vzduchem dolů!
 how: 🛠️ Vyrob spirálu a model radiátoru
 why: 💡 Pochop, jak stoupá vzduch
 test: 🧪 Počítej otáčky
@@ -27,18 +28,32 @@ improve: 🚀 Vylepši porovnání
 gap: Délka měření
 construction:
   - [
-      "Vystřihni spirálu",
-      "Obkresli fixem talířek na tenký papír. Vystřihni kruh. Od kraje nakresli spirálu, kola 1,4 cm od sebe. Stříhej po čáře. Vnější konec označ tečkou.",
+      "Nakresli spirálu",
+      "Obkresli talířek tužkou na čtvrtku. Začni na kraji kruhu. Veď čáru šikmo dovnitř, až je 2 cm od kraje. Pak kresli dokola, stále 2 cm od předchozí čáry. Uprostřed nech celé kolečko.",
     ]
   - [
-      "Připevni nit",
-      "Polož spirálu naplocho. Přilep konec nitě malým kouskem pásky jen ke středu. Zvedni nit. Závity se mají rozvinout dolů a tečka viset nejníž.",
+      "Vybarvi špičku a stříhej",
+      "Fixem oblíbené barvy vybarvi pás tam, kde čára začíná. To je špička. Vystřihni kruh. Potom stříhej po čáře až na její konec. Kolečko uprostřed neodstřihni.",
+    ]
+  - [
+      "Přilep nit",
+      "Polož spirálu na stůl. Konec nitě přilep malým kouskem pásky doprostřed kolečka. Zvedni nit. Pás se rozvine dolů a špička visí nejníž.",
     ]
   - [
       "Postav most",
-      "🧑 Na stole bez průvanu spolu zajistěte dva stohy knih vysoké 16 cm. Nechte mezi nimi 21 cm. Přes stohy polož pravítko dlouhé 30 cm a pod střed dej prázdnou misku.",
+      "Postav na stůl dva stohy knih vysoké 20 cm. Nech mezi nimi 21 cm. 🧑 Popros dospělého, ať zkontroluje, že stojí pevně. Polož přes ně pravítko a pod jeho střed prázdnou misku.",
     ]
   - [
-      "Nastav mezeru",
-      "Přivaž nit doprostřed pravítka. Uprav uzlík, aby tečka visela 2 cm nad okrajem misky. 🧑 Popros dospělého, ať misku vysune, nalije 3 cm vody pokojové teploty a vrátí ji.",
+      "Zavěs spirálu",
+      "Přehoď volný konec nitě přes střed pravítka. Popotahuj za něj, až špička visí 2 cm nad okrajem misky. Potom nit přilep páskou k pravítku. Přebytek nech ležet nahoře.",
     ]
+  - [
+      "Zastav, pusť a počítej",
+      "🧑 Dospělý misku vysune, nalije 3 cm vody a vrátí ji. Počkej, až se nit rozmotá. Přidrž špičku, až je spirála v klidu. Pusť ji bez postrčení a zapni stopky. Otáčka je celá, když se špička vrátí na začátek. Když se nepohne, zapiš 0.",
+    ]
+checks:
+  - [
+      Špička se dotýká vody,
+      "Odlep nit z pravítka a povytáhni ji. Když to nestačí, přidej na každý stoh stejně silnou knihu.",
+    ]
+  - [Spirála se houpe do stran, "Zavři okno a o krok ustup. Nefoukej na ni. Počkej, až visí klidně, a měř znovu."]

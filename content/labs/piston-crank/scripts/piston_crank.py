@@ -415,7 +415,7 @@ def assemble() -> None:
     kraft = material("Reclaimed carton", (0.69, 0.44, 0.21), (7, 22, 12), 0.028)
     teal = material("Teal card", (0.008, 0.32, 0.34), (22, 18, 14), 0.018)
     red = material("Poppy card", (0.88, 0.096, 0.036), (9, 20, 20), 0.018)
-    blue = material("Blue card", (0.035, 0.27, 0.58), (15, 18, 18), 0.018)
+    blue = material("Blue card", (0.28, 0.55, 0.88), (15, 18, 18), 0.018)
     yellow = material("Marigold card", (1, 0.59, 0.02), (18, 16, 16), 0.018)
     metal = material("Brass", (0.9, 0.52, 0.12), (10, 10, 10), 0.002, 0.28)
     metal.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.68
@@ -464,7 +464,7 @@ def assemble() -> None:
             raise ValueError("A spacer corner may catch the fixed head")
         positions = []
         # Include both dead centres and end on a pose with all joints visible.
-        for index in range(-10, 2):
+        for index in range(-7, 5):
             angle = index * pi / 6
             crank.rotation_euler.z = angle
             x, y = origin + radius * cos(angle), radius * sin(angle)
@@ -531,19 +531,15 @@ def assemble() -> None:
     _round_part("Eye pupil", right - 3.4, 0.68, z + 0.014, 0.19, 0.006, graphite)
     _round_part("Snout dot", right - 0.5, 0.42, z + 0.008, 0.15, 0.006, graphite)
     fish_x, fish_y = fish - width / 2, -(d["channel"] / 2 + 0.57)
-    fish_shape = [(-0.8, 0), (-1.38, 0.4), (-2.05, 0.19), (-2.55, 0.46), (-2.55, -0.46), (-2.05, -0.19), (-1.38, -0.38)]
+    fish_shape = [(2.0, 0), (1.42, 0.4), (0.75, 0.19), (0.25, 0.46), (0.25, -0.46), (0.75, -0.19), (1.42, -0.38)]
     if not all(
         lower[0][0] <= fish_x + u <= lower[0][1] and lower[1][0] < fish_y + v < lower[1][1] for u, v in fish_shape
     ):
         raise ValueError("The fish artwork crosses the rail edges")
     _ink_shape("Fish", fish_x, fish_y, 2 * t + 0.007, fish_shape, red)
-    _round_part("Fish eye", fish_x - 1.12, fish_y + 0.08, 2 * t + 0.015, 0.09, 0.005, graphite)
+    _round_part("Fish eye", fish_x + 1.68, fish_y + 0.08, 2 * t + 0.015, 0.09, 0.005, graphite)
     box("Fish target mark", (fish_x, fish_y - 0.26, 2 * t + 0.02), (0.13, 1.60, 0.035), graphite, 0)
-    for offset in (-d["offsets"][0], d["offsets"][0]):
-        mark = origin + span + d["piston"][0] - d["piston_inset"] + offset
-        box("Pencil stroke mark", (mark, -fish_y, 2 * t + 0.011), (0.08, 1.13, 0.015), graphite, 0)
     desk = material("Blue painted desk", (0.10, 0.23, 0.33), (4, 33, 18), 0.01)
-    box("Desk", (0, 18, -1.05), (80, 55, 2), desk, 0.14)
-    box("Plywood desk edge", (0, -9.43, -1.03), (79.8, 0.14, 1.8), kraft, 0.06)
+    box("Desk", (0, 8, -1.05), (80, 75, 2), desk, 0.14)
     for location, power, size in [((-16, -14, 24), 8200, 12), ((15, 18, 25), 3900, 20)]:
         light(location, Vector((0, 0, 0)), power, size)

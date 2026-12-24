@@ -1,11 +1,12 @@
-# Centimetres. A window cut into card holds up to three removable paper sheets.
-card: [21, 14.8, 0.09]
-window: [15, 8]
+# Centimetres. Six half sheets of A4 tracing paper lie flat on an A5 drawing card.
+card: [21, 14.8, 0.03]
 tracing: [21, 14.8, 0.006]
-gap: 15
-book: [20, 5, 2.4]
-roof_base: 7.7
-house_baseline: 4.4
-roof_peak: 10.1
-house_width: 3.8
-house_centres: [-4.8, 0, 4.8]
+layers: 6
+house_width: 4
+wall_height: 3
+house_height: 5
+house_base: 4.9
+house_lefts: [2.5, 8.5, 14.5]
+# The opening shows the first sheet pulled back and the other five in a loose stack.
+first_sheet_shift: [3.1, -7.5]
+stack_corner: [26.5, -2]

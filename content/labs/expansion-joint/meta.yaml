@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: expansion-joint
 views:
-  preview: { position: [0, -36, 34], target: [0, 0, 0.5], scale: 46, size: [1440, 880] }
-  lab: { position: [0, -36, 34], target: [0, 0, 0.5], scale: 46, size: [1440, 760] }
-minutes: 20
-age: 6–12
+  preview: { position: [0, -38, 28], target: [0, -0.8, 0.5], scale: 46, size: [1440, 880] }
+  lab: { position: [0, -38, 28], target: [0, -0.8, 0.5], scale: 44, size: [1440, 684] }
+minutes: 30
+age: 7–12
+next: paper-bridge
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 cm
 comparison: drawings/gaps.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

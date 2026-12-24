@@ -1,21 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336">
-  <title>Paper circuit with a four-centimetre LED card and its current direction mark</title>
-  <rect data-map="hide" x="0" y="0" width="640" height="336" rx="18" fill="#c6cedd"/>
-  <path data-map="hide" d="M75 64H611L586 290H48Z" fill="#a2afc2"/>
-  <path d="M69 51H605L580 283H44Z" fill="#fff5df" stroke="#3b3654" stroke-width="2.5"/>
-  <path d="M305 240H113V123H159M214 123H316M426 123H536V240H335" fill="none" stroke="#32344b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M305 220V260M335 227V253" stroke="#32344b" stroke-width="6" stroke-linecap="round"/>
-  <path d="M274 257H290M282 249V265M350 256H366" stroke="#32344b" stroke-width="4" stroke-linecap="round"/>
-  <rect x="160" y="113" width="53" height="20" rx="2" fill="#fff5df" stroke="#32344b" stroke-width="4"/>
-  <path d="M248 98H282M270 89L283 98L270 107" fill="none" stroke="#324f8b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="320" y="75" width="113" height="111" rx="4" fill="#d2a363"/>
-  <rect x="316" y="68" width="110" height="110" rx="4" fill="#f3bd63" stroke="#65461d" stroke-width="2"/>
-  <path d="M316 123H343M386 123H426M386 105V141" fill="none" stroke="#32344b" stroke-width="6"/>
-  <path d="M342 104L385 123L342 142Z" fill="#473269"/>
-  <path d="M362 102L373 87M370 89L374 85L374 92M376 103L387 88M384 90L388 86L388 93" fill="none" stroke="#473269" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <g stroke="#8d7048" stroke-width="2" fill="none">
-    <path d="M316 193V208M426 193V208M317 202H425"/>
-    <path d="M325 198L317 202L325 206M417 198L425 202L417 206"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 336" stroke-linecap="round" stroke-linejoin="round">
+  <title>Paper circuit with a movable LED card in its gap</title>
+  <rect data-map="hide" x="0" y="0" width="640" height="336" rx="16" fill="#C6CEDD"/>
+  <g transform="translate(152 84)">
+    <rect x="-52.5" y="-71.4" width="441" height="310.8" rx="2" fill="#FFF9E9" stroke="#4A6273" stroke-width="2"/>
+    <path d="M42 0H0V168H157.5" fill="none" stroke="#153449" stroke-width="6"/>
+    <path d="M84 0H168" fill="none" stroke="#153449" stroke-width="6"/>
+    <path d="M252 0H336V168H178.5" fill="none" stroke="#153449" stroke-width="6"/>
+    <rect x="42" y="-9.45" width="42" height="18.9" rx="1" fill="#FFFFFF" stroke="#153449" stroke-width="4.5"/>
+    <path d="M157.5 147V189" fill="none" stroke="#153449" stroke-width="6"/>
+    <path d="M178.5 157.5V178.5" fill="none" stroke="#153449" stroke-width="6"/>
+    <path d="M125.58000000000001 193.2h17.64M134.4 184.38v17.64M192.78 193.2h17.64" fill="none" stroke="#153449" stroke-width="4.8"/>
+    <g transform="translate(210 0)">
+      <rect x="-42" y="-42" width="84" height="84" rx="1" fill="#FFCB62" stroke="#8A5A12" stroke-width="2"/>
+      <path d="M-42 0H42" fill="none" stroke="#153449" stroke-width="6"/>
+      <path d="M-15.12 -14.280000000000001L13.65 0L-15.12 14.280000000000001Z" fill="#153449" stroke="#153449" stroke-width="2"/>
+      <path d="M14.7 -16.8V16.8" fill="none" stroke="#153449" stroke-width="6"/>
+      <path d="M-3.15 -20.58L6.300000000000001 -33.6M-1.259999999999999 -31.5L6.300000000000001 -33.6L6.720000000000001 -25.200000000000003" fill="none" stroke="#153449" stroke-width="3.6"/>
+      <path d="M11.55 -20.58L21.0 -33.6M13.440000000000001 -31.5L21.0 -33.6L21.42 -25.200000000000003" fill="none" stroke="#153449" stroke-width="3.6"/>
+    </g>
   </g>
-  <text x="371" y="226" text-anchor="middle" fill="#343347" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">4 cm</text>
+  <g data-role="dimension">
+    <path d="M320 144L404 144M320 138L320 150M404 138L404 150" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="362" y="181" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">4 cm</text>
+  </g>
 </svg>

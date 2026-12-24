@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: grease-trace
 views:
-  preview: { position: [-2, -18, 30], target: [0, 0, 1.1], scale: 29, size: [1440, 880] }
-  lab: { position: [-2, -20, 27], target: [0, 0, 1.0], scale: 31, size: [1440, 754] }
-minutes: 30
-age: 6–12
+  preview: { position: [2.5, -22, 27], target: [3.4, -1.9, 0.5], scale: 33, size: [1440, 880] }
+  lab: { position: [2.5, -23, 26], target: [3.4, -1.9, 0.5], scale: 34, size: [1440, 754] }
+minutes: 40
+age: 7–12
+next: waxed-paper
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 20 min
-comparison: drawings/window.svg
+comparison: drawings/gaps.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

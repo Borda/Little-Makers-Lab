@@ -1,13 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 401">
-  <path d="M225 350c29-32 235-34 293 1 36 37-267 47-293-1Z" fill="#d5dedf" data-map="hide"/>
-  <path d="M265 189c-39 25-42 121-23 148m219-188c51 17 70 111 50 173" fill="none" stroke="#9b523a" stroke-width="18" stroke-linecap="round"/>
-  <path d="M336 89c1-35 42-49 61-30 6 6 10 16 11 26" fill="none" stroke="#a04b35" stroke-width="15"/>
-  <path d="M250 323V153c0-53 38-79 111-84 74-5 139 29 142 90l10 143c3 42-44 64-106 67l-96-3c-40-3-60-17-61-43Z" fill="#284f6b" stroke="#193248" stroke-width="5"/>
-  <path d="M459 95c27 11 40 33 44 64l10 143c1 31-23 47-58 55 17-44 12-199 4-262Z" fill="#1d3d5a" stroke="#193248" stroke-width="4"/>
-  <path d="M262 152c14-43 50-60 105-62 45-1 75 13 93 42" fill="none" stroke="#b36145" stroke-width="6" stroke-linecap="round"/>
-  <path d="M267 318V230c0-22 16-33 42-34l103-3c24-1 40 12 41 36l3 82c0 25-17 35-45 38l-102 1c-29 0-42-9-42-32Z" fill="#397d91" stroke="#294f63" stroke-width="5"/>
-  <path d="M286 304h153" stroke="#bd6b47" stroke-width="9" stroke-linecap="round"/>
-  <path d="m414 302 4 22" stroke="#de8b66" stroke-width="7" stroke-linecap="round"/>
-  <path d="m322 226 70-2q8 0 8 8l1 35q0 7-8 7l-69 1q-8 0-8-7l-1-35q0-7 7-7Z" fill="#dce7ee" stroke="#516877" stroke-width="4"/>
-  <path d="m324 255 20-21m-13 34 31-34m-12 34 29-34m-12 34 21-24" stroke="#aebecb" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 401" stroke-linecap="round" stroke-linejoin="round">
+  <title>A rucksack with a reflector and a white paper leans on a chair</title>
+  <rect data-map="hide" x="16" y="8" width="728" height="385" rx="26" fill="#CBDDE6"/>
+  <path data-map="hide" d="M16 330H744V367Q744 393 718 393H42Q16 393 16 367Z" fill="#B7A587"/>
+  <g data-symbol="supplies/chair" transform="translate(380 207.917) scale(5.40833 5.40833)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 36V58M42 36V58" fill="none" stroke="#8F4A26" stroke-width="6"/>
+<path d="M20 36V58M42 36V58" fill="none" stroke="#D3A066" stroke-width="2.6"/>
+<path d="M14 5H19V36H14ZM45 5H50V36H45Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M19 9H45V17H19ZM19 22H45V28H19Z" fill="#F6DDB4" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M14 34H50L56 44H8Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M8 44H56V49H8Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M10 49H15.5V61H10ZM48.5 49H54V61H48.5Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end supplies/chair -->
+  </g>
+  <path d="M349.9 71.4V53.3Q349.9 35.3 380 35.3T410.1 53.3V71.4" fill="none" stroke="#9C2F22" stroke-width="14.2396"/>
+  <path d="M349.9 71.4V53.3Q349.9 35.3 380 35.3T410.1 53.3V71.4" fill="none" stroke="#E2734F" stroke-width="11.6396"/>
+  <path d="M295.7 257.9V131.6Q295.7 65.4 380 65.4T464.3 131.6V257.9Q464.3 276 446.2 276H313.8Q295.7 276 295.7 257.9Z" fill="#4C88C4" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M458.2 257.9V131.6Q455.8 101.5 434.2 83.4Q448.6 125.5 448.6 270Q458.2 270 458.2 257.9Z" fill="#3A6FA6"/>
+  <path d="M316.8 116.5Q325.8 86.4 380 86.4T443.2 116.5" fill="none" stroke="#E2734F" stroke-width="4.2126"/>
+  <rect x="307.784" y="137.586" width="144.432" height="129.387" rx="15.045" fill="#7DB4E4" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M325.8 230.9H434.2M422.1 230.9V245.9" fill="none" stroke="#C2502F" stroke-width="4.8144"/>
+  <rect x="319.82" y="164.667" width="48.144" height="30.09" rx="3.009" fill="#C6D3DC" stroke="#4A6273" stroke-width="2.08"/>
+  <path d="M327.5 188.1L337.2 171.3M339.1 188.1L348.7 171.3M350.6 188.1L360.3 171.3" fill="none" stroke="#8FA3B1" stroke-width="2.08"/>
+  <rect x="389.027" y="155.64" width="48.144" height="48.144" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.08"/>
+  <rect x="398.054" y="149.622" width="30.09" height="12.036" rx="0" fill="#FFDC3C" stroke="#8A5A12" stroke-width="1.56"/>
+  <rect x="398.054" y="197.766" width="30.09" height="12.036" rx="0" fill="#FFDC3C" stroke="#8A5A12" stroke-width="1.56"/>
 </svg>

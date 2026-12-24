@@ -1,27 +1,31 @@
 title: A river in a baking tray
-question: 🔮 Predict – Where will sand wash away?
+question: 🔮 Predict – Water will run round a bend. Where will sand wash away?
 materials:
-  - item: 🏖️ 1.1 l of clean, damp play sand
-  - item: 💧 150 ml of water
+  - item: 🏖️ Clean play sand
+    detail: 1,100 ml, damp
+  - item: 💧 Water
+    detail: 3 × 50 ml
+  - item: 📄 Paper to note the gaps
 tools:
   - item: 🍽️ Baking tray
-    detail: 30 × 18 × 5 cm inside
+    detail: 30 × 18 × 5 cm inside
     alternative: tub
-  - item: 🥛 Measuring cup with a 50 ml mark
+  - item: 🫗 Measuring cup with a 50 ml mark
   - item: 📏 Ruler and ✏️ pencil
 steps:
-  - Pack a slope from 4 to 2 cm high, left to right. Leave the last 10 cm bare.
-  - Run a finger downhill as shown to make a channel 2 cm wide and 1 cm deep.
-  - 🧑 Predict for the first bend. With an adult, pour 50 ml in 5 s just above the start. Choose a bank to watch.
-  - Which bank lost sand? Record A, B, both or neither. Leave the banks as they are. Repeat the same test twice more.
-rows: [Pour, My guess, Loss]
+  - Pack a sand slope, 4 cm high at one end and 2 cm at the other. Leave the last 10 cm empty.
+  - Dig the bends with a finger. Scratch a pencil furrow 1 cm from banks A and B. Note both gaps.
+  - Note your guess (A, B, both, neither). 🧑 An adult stays close. Pour 50 ml onto the high end and count to five.
+  - Measure from furrows to channel. A smaller gap means lost sand. Note it. Leave the channel alone. Guess, pour and measure twice more.
+rows: [Pour, My guess, Sand lost]
 variants: ["1", "2", "3"]
-reason: Did your guess hold? The current pushes on outer bank A and wears it away. Slower water at inner bank B drops its sand. Real bends change the same way.
-help: Help pour at a table. Stop and wipe up spills at once. Wash hands together afterwards.
+reason: Did your guess hold? Water flows faster by outer bank A, so it wears it away. By inner bank B slower water cannot carry sand, so it drops it. Bends in a stream shift the same way.
+help: Stay close during pouring. Stop and wipe up spills. Keep sand out of the drain. Wash hands.
 challenges:
-  - Guide a visitor around the deposit. Show where sand vanished.
-  - Measure from A to B before and after. Did the width change?
-  - Pick the bank you think lost sand most often. Count its losses after three equal pours.
+  child: Measure from A to B before the first pour and after the third. How many mm apart are they?
+  teen: The second bend turns the other way. Before pouring, scratch furrows there too and guess which bank will retreat.
+easier: A younger helper picks a bank and calls out when sand falls from it.
+next: Your river moved sand. What will rain do to a slope?
 how: 🛠️ Build the channel
 why: 💡 Understand the bend
 test: 🧪 Test the flow
@@ -30,17 +34,38 @@ gap: Each pour
 construction:
   - [
       "Leave room for water",
-      "Set the tray on the table with a long side facing you. Measure 10 cm from the right wall. Leave this space empty. Spread damp sand over the remaining 20 cm.",
+      "Squeeze some sand in your fist. If it keeps its shape, it is damp enough. Set the tray on the table with a long side facing you. Push the sand into 20 cm of its length. Leave the other 10 cm empty.",
     ]
   - [
-      "Smooth the slope",
-      "Press the sand down with your palm. Measure up from the base, 4 cm on the left and 2 cm next to the empty space. Lay the ruler down the slope and fill any dips.",
+      "Pack the slope",
+      "Press the sand down with your palm. It should reach 4 cm up from the base at the wall and 2 cm by the empty part. Measure the height with a ruler. Add sand to any dips.",
     ]
   - [
       "Trace an S with a finger",
-      "Start halfway along the left wall. Curve 3 cm away from the centre line towards the far wall, then 3 cm to the near side of the line. Finish at the middle of the low edge.",
+      "Start in the middle of the high end. Curve your finger 3 cm from the centre line, away from you. Then curve it 3 cm to the other side, towards you. Finish in the middle of the low end.",
     ]
   - [
-      "Open the outlet",
-      "Make the channel 1 cm deep and 2 cm wide. Clear the end so water can run straight into the empty space. Find the outer bank A and the inner bank B on the first bend.",
+      "Dig the channel and open its end",
+      "Run your finger along the track until it is 2 cm wide and 1 cm deep. Clear the sand at the low end so water can run into the empty part.",
+    ]
+  - [
+      "Scratch two furrows",
+      "Find the first bend from the high end. Outer bank A is farther from you, inner bank B is nearer. Behind each bank scratch a shallow pencil furrow 1 cm from the channel. Measure both gaps and write them on paper in mm. Before you pour, read the challenges under Improve the river too.",
+    ]
+  - [
+      "Pour the water",
+      "Fill the measuring cup to the 50 ml mark. Hold it low above the high end of the channel. Pour steadily and count aloud to five. Pour three times at most, as the empty part holds no more.",
+    ]
+  - [
+      "Measure the gaps",
+      "Wait until the water has run away. Put the zero of the ruler on furrow A and read how many mm are left to the channel. Measure the gap at B the same way. Write both numbers on the paper and compare them with the gaps before the pour.",
+    ]
+checks:
+  - [
+      "Water vanishes before it reaches the end",
+      "The sand is too loose. Press the bottom and sides of the channel with a finger. Measure the gaps and go on to the next pour.",
+    ]
+  - [
+      "Water stands in the channel",
+      "Sand has blocked the end. Clear it into the empty part with a finger. Go on to the next pour.",
     ]

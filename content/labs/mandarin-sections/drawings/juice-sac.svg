@@ -1,11 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="106" viewBox="0 0 520 106">
-  <path d="M 13 14 H 507 V 96 H 13 Z" fill="#fffdf5" stroke="#91aaa7" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M 102 66 Q 118 46 146 48 Q 153 50 151 55 Q 137 77 105 74 Q 96 73 102 66 Z" fill="#f4ab3f" stroke="#ba6a2a" stroke-width="3"/>
-  <path d="M 109 64 Q 126 53 141 53" fill="none" stroke="#ffe0a0" stroke-width="3" stroke-linecap="round"/>
-  <path d="M 204 60 H 288" fill="none" stroke="#356da0" stroke-width="5" stroke-linecap="round"/>
-  <path d="M 302 60 279 48 279 72 Z" fill="#356da0"/>
-  <path d="M 350 63 Q 370 49 394 53 Q 415 55 418 72 Q 408 91 382 89 Q 357 88 350 76 Z" fill="#edd09b"/>
-  <path d="M 366 68 Q 380 61 401 66 Q 402 73 388 76 Q 373 77 366 68 Z" fill="#e6a035" stroke="#bb6d2b" stroke-width="2"/>
-  <path d="M 393 58 Q 360 73 358 55 Q 356 44 380 39 Q 395 35 405 39 L 471 16 Q 478 14 481 20 Q 482 26 476 28 L 413 51 Q 405 54 393 58 Z" fill="#c6d6d9" stroke="#526d78" stroke-width="3"/>
-  <path d="M 367 54 Q 372 48 391 45" fill="none" stroke="#f1faf9" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 106" stroke-linecap="round" stroke-linejoin="round">
+  <title>Closed cells hold the juice. Pressed cells let it run out into the paper.</title>
+  <rect x="8" y="6" width="504" height="94" rx="6" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+  <g transform="translate(110 53)">
+    <path d="M-62 0Q-46 -26 0 -28Q46 -28 50 0Q46 28 0 28Q-46 26 -62 0Z" fill="#FCDDA6" stroke="#9C2F22" stroke-width="2.2"/>
+    <circle cx="-34" cy="0" r="11" fill="#F5A640" stroke="#9C2F22" stroke-width="1.6"/>
+    <circle cx="-13" cy="-11" r="11" fill="#F5A640" stroke="#9C2F22" stroke-width="1.6"/>
+    <circle cx="-13" cy="11" r="11" fill="#F5A640" stroke="#9C2F22" stroke-width="1.6"/>
+    <circle cx="9" cy="-13" r="11" fill="#F5A640" stroke="#9C2F22" stroke-width="1.6"/>
+    <circle cx="9" cy="11" r="11" fill="#F5A640" stroke="#9C2F22" stroke-width="1.6"/>
+    <circle cx="30" cy="0" r="12" fill="#F5A640" stroke="#9C2F22" stroke-width="1.6"/>
+  </g>
+  <path d="M196 53L256 53M246.9 46.79L256 53L246.9 59.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(382 53)">
+    <path d="M-92 6C-94 -28 -50 -40 -14 -37C30 -44 86 -30 90 2C90 32 40 40 4 37C-40 42 -90 34 -92 6Z" fill="#F0C988" stroke="#D9A65A" stroke-width="1.2"/>
+    <path d="M-14 -15Q-48 -13 -66 4Q-48 22 -14 22M4 -16Q48 -15 54 4Q48 22 4 22" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
+    <path d="M-14 -15Q-48 -13 -66 4Q-48 22 -14 22L4 22Q48 22 54 4Q48 -15 4 -16Z" fill="#FCDDA6" stroke="#FCDDA6" stroke-width="0.1"/>
+    <path d="M-14 -15Q-48 -13 -66 4Q-48 22 -14 22M4 -16Q48 -15 54 4Q48 22 4 22" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
+    <path d="M-41 -2Q-51 0 -48 6Q-38 13 -28 6Q-26 0 -33 -2" fill="none" stroke="#9C2F22" stroke-width="1.6"/>
+    <path d="M-17 -10Q-27 -8 -24 -2Q-14 5 -4 -2Q-2 -8 -9 -10" fill="none" stroke="#9C2F22" stroke-width="1.6"/>
+    <path d="M-15 7Q-25 9 -22 15Q-12 22 -2 15Q0 9 -7 7" fill="none" stroke="#9C2F22" stroke-width="1.6"/>
+    <path d="M11 -10Q1 -8 4 -2Q14 5 24 -2Q26 -8 19 -10" fill="none" stroke="#9C2F22" stroke-width="1.6"/>
+    <path d="M11 7Q1 9 4 15Q14 22 24 15Q26 9 19 7" fill="none" stroke="#9C2F22" stroke-width="1.6"/>
+    <path d="M35 -2Q25 0 28 6Q38 13 48 6Q50 0 43 -2" fill="none" stroke="#9C2F22" stroke-width="1.6"/>
+  </g>
 </svg>

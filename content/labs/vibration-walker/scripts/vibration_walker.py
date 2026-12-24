@@ -58,12 +58,20 @@ def assemble() -> None:
     white = material("White plastic and brush tufts", (0.91, 0.88, 0.80), (16, 16, 16), 0.002)
     bronze = material("Card saddle", (0.68, 0.47, 0.25), (16, 16, 16), 0.008)
     ochre = material("Yellow straps", (0.83, 0.57, 0.035), (12, 12, 12), 0.003)
-    ink = material("Tray marks", (0.08, 0.17, 0.21), (12, 12, 12), 0.003)
+    teal = material("Teal ink on the brush end", (0.06, 0.46, 0.40), (12, 12, 12), 0.003)
+    ink = material("Marker line", (0.08, 0.17, 0.21), (12, 12, 12), 0.003)
     brush_top = brush_clearance + brush_height
     deck_top = brush_top + card_depth
     box("Scrub brush", (0, 0, brush_top - brush_height / 2), (brush_length, brush_width, brush_height), wood, 0.10)
     box("Card saddle", (0, 0, deck_top - card_depth / 2), (saddle_length, saddle_width, card_depth), bronze, 0.025)
-    box("End A colour mark", (-brush_length / 2 + 0.09, 0, brush_top - 0.15), (0.18, brush_width - 0.4, 0.30), blue, 0)
+    box(
+        "Coloured end",
+        (brush_length / 2 - 0.36, 0, brush_top - brush_height / 2),
+        (0.75, brush_width + 0.02, brush_height - 0.01),
+        teal,
+        0.10,
+    )
+    box("Middle line on the card", (0, 0, deck_top), (0.12, saddle_width + 0.01, 0.01), ink, 0)
     for ix in range(-4, 5):
         for iy in range(-2, 3):
             x = ix * brush_spread / 4
@@ -118,8 +126,7 @@ def assemble() -> None:
     for side in (-1, 1):
         box("Tray long rim", (0, side * tray_width / 2, wall / 2), (tray_length, 0.24, wall), floor, 0.05)
         box("Tray short rim", (side * tray_length / 2, 0, wall / 2), (0.24, tray_width, wall), floor, 0.05)
-    box("Start cross horizontal", (0, -4.5, 0.015), (1.3, 0.11, 0.03), ink, 0)
-    box("Start cross vertical", (0, -4.5, 0.015), (0.11, 1.3, 0.03), ink, 0)
+    box("Start tape", (0, -4.0, 0.011), (0.9, 2.0, 0.02), ochre, 0)
     table = material("Dry tabletop", (0.59, 0.49, 0.41), (8, 8, 12), 0.008)
     box("Tabletop", (0, 0, -1.32), (100, 84, 2), table, 0.08)
     for position, power in [((-20, -14, 31), 4800), ((15, 17, 26), 2400)]:

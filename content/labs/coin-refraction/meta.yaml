@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: coin-refraction
 views:
-  preview: { position: [3, -21, 21], target: [0, 0, 2.1], scale: 26.5, size: [1440, 880] }
-  lab: { position: [0, -26, 24], target: [0, 0, 2.1], scale: 28, size: [1440, 760] }
+  preview: { position: [2, -24, 27], target: [2.6, 0, 2.6], scale: 31, size: [1440, 880] }
+  lab: { position: [2, -24, 27], target: [2.6, 0, 2.6], scale: 34, size: [1440, 660] }
 minutes: 20
 age: 7–12
+next: shimmering-air
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 4 cm
+caption: 12 cm
 comparison: drawings/rays.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

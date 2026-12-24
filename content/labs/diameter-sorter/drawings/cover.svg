@@ -1,24 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img" aria-labelledby="title">
-  <title id="title">Three paper balls beside a cardboard box with three round sorting holes in its lid</title>
-  <rect data-map="hide" width="760" height="380" rx="22" fill="#aac0c6"/>
-  <path d="M92 232 621 232 704 273 164 284Z" fill="#7e9ba8"/>
-  <path d="M116 132 610 139 643 259H123Z" fill="#a46d38" stroke="#573d26" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M610 139 697 123 685 238 643 259Z" fill="#85582e" stroke="#573d26" stroke-width="4"/>
-  <path d="M170 54H696L632 147H77Z" fill="#dca56b" stroke="#694727" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M77 147H632L630 155H81Z" fill="#8f623b" stroke="#694727" stroke-width="3"/>
-  <path d="M696 54 695 64 632 155V147Z" fill="#b77e45" stroke="#694727" stroke-width="3"/>
-  <path d="M299 55H530L526 64H293Z" fill="#ffe4a0"/>
-  <ellipse cx="198" cy="104" rx="44" ry="17" fill="#583d33" stroke="#70452b" stroke-width="4"/>
-  <ellipse cx="352" cy="102" rx="56" ry="21" fill="#53392e" stroke="#70452b" stroke-width="4"/>
-  <ellipse cx="529" cy="101" rx="71" ry="28" fill="#583d33" stroke="#70452b" stroke-width="4"/>
-  <path d="M154 105c16-16 60-19 88-1m54-4c28-19 83-24 112 1m50 0c31-26 108-28 142-1" fill="none" stroke="#9e6843" stroke-width="4"/>
-  <ellipse cx="170" cy="331" rx="38" ry="11" fill="#7595a2"/>
-  <ellipse cx="366" cy="339" rx="57" ry="14" fill="#7595a2"/>
-  <ellipse cx="591" cy="347" rx="73" ry="14" fill="#7595a2"/>
-  <path d="m125 305 9-21 17-11 24-1 18 10 12 20-3 19-17 13-27 4-23-12Z" fill="#d87340" stroke="#994837" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m134 305 19-17 24 6 8 15m-32-21 2-11m30 32 15 7m-28 1-19 7-12-8" fill="none" stroke="#ffb982" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m305 287 11-27 31-14 32-1 24 16 17 20 1 32-21 20-33 10-34-4-23-22Z" fill="#6ba878" stroke="#365d44" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m317 286 31-21 32 5 17 18-11 16m-38-39-5-13m42 45 14 18m-72-9 24 18 27-4" fill="none" stroke="#bbd99f" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m512 274 23-26 38-20 41 2 38 20 17 30-7 32-28 28-35 15-48-7-32-24-14-26Z" fill="#6192ba" stroke="#355983" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m526 278 34-28 44 6 26 24-15 17m-55-47-5-12m59 61 19 24m-103-27 24 25 39 5 24-14m4-52 27 1" fill="none" stroke="#b6d7ef" stroke-width="3" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three paper balls in mixed order before a box with three round holes in its lid</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="18" fill="#BFD3DA" stroke="none" stroke-width="0"/>
+  <path d="M125.5 227.8L519.9 227.8L588.4 146.6L557.6 140.8Z" fill="#93AEB9" stroke="none" stroke-width="0"/>
+  <path d="M142.4 214.5L498.5 214.5L498.5 102.5L142.4 102.5Z" fill="#C98F55" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M498.5 214.5L550.1 140.8L550.1 28.9L498.5 102.5Z" fill="#A86F3C" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M118.0 110.1L512.4 110.1L512.4 107.1L118.0 107.1Z" fill="#A86F3C" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M512.4 110.1L569.2 28.9L569.2 25.9L512.4 107.1Z" fill="#A86F3C" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M118.0 107.1L512.4 107.1L569.2 25.9L174.8 25.9Z" fill="#E3B27B" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M250.8 66.5L252.1 64.3L252.8 62.0L252.8 59.9L252.2 57.8L251.0 55.9L249.2 54.2L246.9 52.7L244.0 51.5L240.6 50.5L236.8 49.7L232.6 49.3L228.2 49.1L223.6 49.3L218.8 49.7L214.0 50.5L209.2 51.5L204.5 52.7L200.0 54.2L195.8 55.9L192.0 57.8L188.5 59.9L185.6 62.0L183.1 64.3L181.2 66.5L179.9 68.8L179.3 71.0L179.2 73.2L179.8 75.2L181.0 77.1L182.8 78.8L185.2 80.3L188.1 81.6L191.4 82.6L195.2 83.3L199.4 83.8L203.8 83.9L208.5 83.8L213.3 83.3L218.1 82.6L222.9 81.6L227.5 80.3L232.0 78.8L236.2 77.1L240.1 75.2L243.5 73.2L246.5 71.0L248.9 68.8Z" fill="#5A3A28" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M366.8 66.5L368.5 63.5L369.4 60.5L369.5 57.7L368.7 54.9L367.1 52.4L364.7 50.1L361.6 48.1L357.7 46.4L353.2 45.1L348.1 44.1L342.6 43.5L336.7 43.3L330.5 43.5L324.1 44.1L317.7 45.1L311.3 46.4L305.1 48.1L299.1 50.1L293.5 52.4L288.4 54.9L283.8 57.7L279.8 60.5L276.5 63.5L274.0 66.5L272.3 69.6L271.4 72.5L271.3 75.4L272.1 78.1L273.7 80.7L276.1 82.9L279.3 84.9L283.2 86.6L287.7 88.0L292.7 88.9L298.3 89.5L304.2 89.7L310.4 89.5L316.7 88.9L323.2 88.0L329.6 86.6L335.8 84.9L341.7 82.9L347.3 80.7L352.5 78.1L357.1 75.4L361.0 72.5L364.3 69.6Z" fill="#5A3A28" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M506.0 66.5L508.2 62.7L509.3 59.0L509.4 55.4L508.4 52.0L506.4 48.9L503.4 46.0L499.4 43.5L494.6 41.4L489.0 39.7L482.6 38.5L475.7 37.8L468.3 37.5L460.6 37.8L452.6 38.5L444.6 39.7L436.6 41.4L428.8 43.5L421.4 46.0L414.4 48.9L407.9 52.0L402.2 55.4L397.3 59.0L393.2 62.7L390.0 66.5L387.9 70.3L386.7 74.0L386.7 77.6L387.6 81.0L389.6 84.2L392.7 87.0L396.6 89.5L401.4 91.6L407.1 93.3L413.4 94.5L420.3 95.3L427.7 95.5L435.5 95.3L443.4 94.5L451.5 93.3L459.4 91.6L467.2 89.5L474.7 87.0L481.7 84.2L488.1 81.0L493.8 77.6L498.8 74.0L502.9 70.3Z" fill="#5A3A28" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M275.2 31.7L460.8 31.7L464.8 25.9L279.2 25.9Z" fill="#FBDD8A" stroke="#8A5A12" stroke-width="1.875"/>
+  <ellipse cx="178.9" cy="256.8" rx="47.0" ry="9" fill="#93AEB9"/>
+  <path d="M231.1 206.6L222.3 231.7L205.0 251.8L178.9 257.3L152.8 251.8L136.0 231.4L126.7 206.6L135.0 181.3L152.8 161.4L178.9 156.5L205.0 161.4L222.8 181.3Z" fill="#6192BA" stroke="#1F4E86" stroke-width="2.5"/>
+  <path d="M147.6 191.0L165.8 174.3L186.7 183.1L194.6 164.9M186.7 183.1L205.0 191.0M173.7 240.6L194.6 232.7L207.6 240.6" fill="none" stroke="#1F4E86" stroke-width="1.75"/>
+  <path d="M130.4 212.9L168.5 216.0L202.4 205.6L225.9 192.0L229.0 205.6L205.0 220.2L169.5 229.6L133.0 226.5Z" fill="#FBDD8A" stroke="#8A5A12" stroke-width="1.75"/>
+  <ellipse cx="306.5" cy="253.3" rx="26.1" ry="9" fill="#93AEB9"/>
+  <path d="M335.5 226.3L330.6 240.3L321.0 251.5L306.5 254.5L292.0 251.5L282.6 240.1L277.5 226.3L282.1 212.3L292.0 201.2L306.5 198.5L321.0 201.2L330.9 212.3Z" fill="#E8703F" stroke="#9C2F22" stroke-width="2.5"/>
+  <path d="M289.1 217.7L299.2 208.4L310.9 213.3L315.2 203.1M310.9 213.3L321.0 217.7M303.6 245.2L315.2 240.8L322.4 245.2" fill="none" stroke="#9C2F22" stroke-width="1.75"/>
+  <path d="M279.5 229.8L300.7 231.6L319.6 225.8L332.6 218.2L334.3 225.8L321.0 233.9L301.3 239.1L281.0 237.4Z" fill="#FBDD8A" stroke="#8A5A12" stroke-width="1.75"/>
+  <ellipse cx="434.1" cy="255.1" rx="36.5" ry="9" fill="#93AEB9"/>
+  <path d="M474.7 216.5L467.9 236.0L454.4 251.7L434.1 255.9L413.8 251.7L400.7 235.8L393.5 216.5L400.0 196.8L413.8 181.3L434.1 177.5L454.4 181.3L468.2 196.8Z" fill="#6BA878" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M409.7 204.3L423.9 191.3L440.2 198.2L446.3 184.0M440.2 198.2L454.4 204.3M430.0 242.9L446.3 236.8L456.4 242.9" fill="none" stroke="#1F6B45" stroke-width="1.75"/>
+  <path d="M396.3 221.4L426.0 223.8L452.4 215.7L470.6 205.1L473.1 215.7L454.4 227.0L426.8 234.4L398.4 231.9Z" fill="#FBDD8A" stroke="#8A5A12" stroke-width="1.75"/>
 </svg>

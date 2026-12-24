@@ -1,30 +1,32 @@
 title: Clothes peg switch
-question: 🔮 Predict – When does the bulb light?
+question: 🔮 Predict – What will the bulb do when you squeeze the peg?
 materials:
   - item: 🧷 1 wooden clothes peg
-    detail: with a spring
+    detail: with a spring, 7 cm
   - item: 🩶 2 strips of foil
-    detail: 2 × 6 cm
-  - item: 🟨 2 pieces of tape
+    detail: 2 × 6 cm, cut them yourself
+  - item: 🟨 4 pieces of tape
+    detail: 3 cm, 2 for Improve
   - item: 🔋 1 alkaline AA
-    detail: 1.5 V, for the kit only
+    detail: 1.5 V, for the kit only
 tools:
-  - item: ✂️ Scissors and 📏 ruler
-  - item: 🔆 Borrowed circuit kit
-    detail: AA holder, 1.5 V bulb in socket, 3 insulated crocodile clip leads
+  - item: ✂️ Scissors, 📏 ruler and ✏️ pencil
+  - item: 🔆 Borrowed circuit kit (optional)
+    detail: AA holder, 1.5 V bulb in socket, 3 insulated crocodile clip leads
 steps:
-  - "Fold foil to 2 × 3 cm. 🟨 Tape inside the jaws as shown, leaving contacts bare and tabs out on opposite sides."
-  - "Pick ‘in’. Guess when it lights. No kit? Watch foil contact."
-  - "🧑 Trace + through foil and bulb to −. The adult wires it. Squeeze and release."
-  - "✅ The adult removes the AA at once. Record yes or no in all three rows. Check."
+  - Fold the strips lengthwise to 1 cm wide. Slide 2 cm of one into the jaws. Bend it out and tape it. Bend the free end away. Fix the second to the other jaw.
+  - "Choose a position to signal ‘come in’. Write your guesses in the table: lit or not lit?"
+  - 🧑 An adult wires the kit, AA out. Run a finger from + via foils and bulb to −. 🧑 The adult inserts AA.
+  - Watch the bulb at rest. Squeeze the handles. Let go. 🧑 The adult removes the AA at once. Write results or, with no kit, foil contact. ✅ Right?
 rows: [Peg, My guess, Result]
 variants: [At rest, Handles squeezed, Released]
-reason: The spring closes the foil path from + to −. Squeezing opens a gap and breaks it. A light switch works like this.
-help: Wire on a dry table with the AA out. Never use a wall outlet. Never join the poles directly. Stop if anything heats up.
+reason: The spring presses the foils together. Current flows from + to −, so the bulb lights. Squeezing makes a gap current cannot cross, so the bulb goes out. A wall switch makes a gap too.
+help: Wire on a dry table, AA out. Insert AA as marked. No wall outlet. Never join the poles directly. Stop if it heats up.
+easier: Without a battery, a younger child squeezes the peg and calls when the jaws open.
+next: The peg closed the gap. Now try closing it with a spoon.
 challenges:
-  - "Call ‘in’ or ‘wait’."
-  - "Do 1 and 3 match?"
-  - "AA out. Guess gap. Measure it 3 times."
+  child: "AA out: measure the gap at the tips 3×. How many mm does it differ?"
+  teen: "AA out: tape the foils to the handle ends. Guess when they touch. Test it."
 how: 🛠️ Build a switch
 why: 💡 Understand the switch
 test: 🧪 Try three positions
@@ -33,17 +35,34 @@ gap: In the holder
 construction:
   - [
       "Fold two strips",
-      "Measure two 2 × 6 cm strips on the foil and cut them out. Fold each in half and smooth the fold. Each now measures 2 × 3 cm.",
+      "Draw two 2 × 6 cm strips on the foil with a pencil. Cut them out. Fold each in half lengthwise and run a finger along the fold. Each now measures 1 × 6 cm.",
     ]
   - [
-      "Tape the contacts",
-      "Squeeze the handles. Tape a rectangle inside each jaw. Put tape only at the edge so the bare foil surfaces can meet in the middle.",
+      "Slide in the first strip",
+      "Lay the peg on its side. Squeeze the handles with one hand. With the other, slide the strip 2 cm between the jaws. Keep it off the spring. Let go of the handles. The peg holds the strip.",
     ]
   - [
-      "Check the tabs",
-      "Look down at the peg. One foil tab sticks out on the left and the other on the right. Check that neither touches the metal spring.",
+      "Bend and tape",
+      "Bend the strip over the tip to the outside of the upper jaw. Cut 3 cm of tape and stick it across. Press the ends of the tape onto the sides of the jaw. Bend the free end of the foil away from the peg.",
     ]
   - [
-      "Show the path",
-      "🧑 With the holder empty, an adult connects + to one tab and the other tab through the bulb to −. Keep clips apart. Without a kit, watch the jaws from the side.",
+      "Add the second strip",
+      "Squeeze the handles and slide the second strip 2 cm in between the first strip and the lower jaw. Let go. Bend it over the lower jaw and tape it outside with 3 cm of tape. The bare foils now lie against each other.",
+    ]
+  - [
+      "Follow the path",
+      "🧑 An adult leaves the holder empty and joins + to the upper foil, the lower foil to the bulb and the bulb to −. Each clip grips a free foil end and touches no other clip. Trace the whole path with your finger.",
+    ]
+  - [
+      "Put in the battery",
+      "🧑 An adult puts in the AA with + next to + and − next to −. Hold the peg only by its wooden handles. Try all three positions. 🧑 The adult then removes the AA at once.",
+    ]
+checks:
+  - [
+      "The foils touch even when squeezed",
+      "🧑 An adult removes the AA. Squeeze the handles and smooth the loose end back onto the jaw with a pencil.",
+    ]
+  - [
+      "The bulb stays dark in every position",
+      "🧑 An adult removes the AA, moves the clip from the tape to bare foil and checks the other joints.",
     ]

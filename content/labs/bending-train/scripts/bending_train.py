@@ -6,7 +6,8 @@ Scope: Read centimetres from out/geometry.json and place matching rectangular bo
     lines. Hold one end a fixed distance from the turn and vary the other end along its axis.
     The roll carriages are checked for the narrowest and widest roll and hidden from the opening render.
 Usage: Run make model bending-train or make lab bending-train from the repository root.
-Outputs: Add the engine and carriage, paper angle, tape tabs and longest string loop to a shared studio scene.
+Outputs: Add the engine and carriage, folded paper, tape tabs and three string loops to a shared studio scene.
+    Leave the carriage at its start and lay the three loops on the paper, so the opening does not show the result.
     Report the span at which two roll carriages touch, the box span at the same gap and the joined clearance.
 Failure: Raise ValueError if the nominal footprints lose their common crossing region, the couplings do not
     include distinct outcomes, or the longest span and the assembled connection disagree.
@@ -32,10 +33,10 @@ MIN_LOOP_CLEARANCE = 0.25
 MIN_BASE_INSET = 0.25
 
 
-def _loop(start, end, radius, finish) -> bpy.types.Object:
-    """Build a closed two-strand string loop stretched between the tape tabs."""
+def _loop(start, end, radius, finish, spread=0.15, joined=True) -> bpy.types.Object:
+    """Build a closed two-strand string loop, stretched between the cars when joined or lying loose on the paper."""
     chord = end - start
-    lateral = Vector((-chord.y, chord.x, 0)).normalized() * 0.15
+    lateral = Vector((-chord.y, chord.x, 0)).normalized() * spread
     # Taper the spread to zero at each tape tab and keep both strands between the joining faces.
     steps = 32
     points = [
@@ -43,7 +44,7 @@ def _loop(start, end, radius, finish) -> bpy.types.Object:
         for side, samples in ((1, range(steps + 1)), (-1, range(steps - 1, 0, -1)))
         for step in samples
     ]
-    if any(point.x < start.x or point.y > end.y for point in points):
+    if joined and any(point.x < start.x or point.y > end.y for point in points):
         raise ValueError("The drawn loop must exit both tape tabs without crossing a box face")
     curve = bpy.data.curves.new("Twine path", "CURVE")
     curve.dimensions = "3D"
@@ -160,7 +161,7 @@ def _roll_pair(d: dict, radius: float, finishes: tuple) -> tuple[float, float, l
         finishes: Materials for the roll, the card base and the string.
 
     Returns:
-        Span between the bottom rim points at contact, rim clearance with the chosen loop and all parts.
+        Span between the top rim points at contact, rim clearance with the chosen loop and all parts.
 
     Raises:
         ValueError: If the moving roll would pass the fixed one without meeting it or the loop bumps.
@@ -188,9 +189,9 @@ def _roll_pair(d: dict, radius: float, finishes: tuple) -> tuple[float, float, l
     clearance = mesh_bounds(moving[0])[1][0] - side
     if clearance < MIN_LOOP_CLEARANCE:
         raise ValueError("The chosen loop must keep the roll rims apart on the bend")
-    # The loop is taped inside each rim at its lowest point, so both ends sit at the same height on the track lines.
-    low = d["paper"][2] + d["carriage_base"][2] + d["roll_wall"]
-    string = _loop(Vector((rear, 0, low)), Vector((0, reach, low)), d["string_radius"], finishes[2])
+    # The loop is taped on top of each rim, so both dots sit at the same height above the track lines.
+    top = d["paper"][2] + d["carriage_base"][2] + 2 * radius
+    string = _loop(Vector((rear, 0, top)), Vector((0, reach, top)), d["string_radius"], finishes[2])
     return contact, clearance, [*fixed, *moving, string]
 
 
@@ -343,18 +344,34 @@ def _dress_train(d, engine, carriage):
     if min(v.z for v in cap_vertices) < cab_top - fold - 0.0001:
         raise ValueError("The roof fold must meet the side of the cab at its top edge")
     chimney_edge = max(v.co.x for v in mesh.vertices)
+    tab_room = length / 2 - max(v.x for v in cap_vertices)
+    if tab_room < d["tab"][0]:
+        raise ValueError("The roof behind the cab must leave room for the tape tab of a loop")
     if chimney_edge >= cab_edge:
         raise ValueError("Cab and paper chimney must leave separate attachment areas")
     print(
         f"Cab and chimney fit over the {length:g} × {width:g} cm engine with {cab_edge - chimney_edge:.2f} cm between them."
     )
+    print(f"Roof behind the cab leaves {tab_room:.2f} cm for the {d['tab'][0]:g} cm tape tab.")
     print(
         f"Folded card roof covers the cab with {width / 2 - max(abs(v.y) for v in cap_vertices):.2f} cm to either engine side."
     )
 
 
+def _loose_loops(d: dict, string: bpy.types.Material, tape: bpy.types.Material) -> None:
+    """Lay the three loops with their tape tabs on the free half of the sheet."""
+    depth, width = d["tab"]
+    top = d["paper"][2]
+    for row, span in enumerate(d["couplings"]):
+        y = -6.0 - 2.7 * row
+        start = Vector((-3.0, y, top + d["string_radius"]))
+        _loop(start, start + Vector((span, 0, 0)), d["string_radius"], string, 0.3, joined=False)
+        box("Tape tab on loop", (start.x - depth / 2, y, top + 0.05), (depth, width, 0.08), tape, 0.01)
+        print(f"{span:g} cm loop: cut {2 * (span + d['string_ends']):g} cm of string.")
+
+
 def assemble() -> None:
-    """Check all spans and display the setup with the long coupling fitted."""
+    """Check all spans and display the train at its start with the three loops ready."""
     d = dimensions()
     length, width, height = d["box_size"]
     fixed_end = d["fixed_end"]
@@ -367,15 +384,21 @@ def assemble() -> None:
     desktop = material("Dove blue painted desktop", (0.30, 0.43, 0.48), (0.07, 2.8, 0.9), 0.025, roughness=0.58)
     paper_z = d["paper"][2]
     box("Table", (0, 0, -0.5), (110, 110, 1), desktop, 0)
-    box("A4 paper", (-3, 5.2, paper_z / 2), d["paper"], card, 0)
+    box("A4 paper", (0, 0, paper_z / 2), d["paper"], card, 0)
     z = paper_z + 0.004
-    box("Horizontal track", (-6.5, 0, z), (13, 0.13, 0.008), marker, 0)
-    box("Perpendicular track", (0, 7.5, z), (0.13, 15, 0.008), marker, 0)
+    crease = material("Shaded paper crease", (0.55, 0.57, 0.56), (25, 25, 20), 0.002)
+    sheet_x, sheet_y = d["paper"][0] / 2, d["paper"][1] / 2
+    box("Crease across", (0, 0, paper_z + 0.001), (2 * sheet_x, 0.06, 0.004), crease, 0)
+    box("Crease along", (0, 0, paper_z + 0.001), (0.06, 2 * sheet_y, 0.004), crease, 0)
+    if fixed_end + length > sheet_x:
+        raise ValueError("The taped engine must fit on its half of the crease")
+    box("Horizontal track", (-sheet_x / 2, 0, z), (sheet_x, 0.13, 0.008), marker, 0)
+    box("Perpendicular track", (0, sheet_y / 2, z), (0.13, sheet_y, 0.008), marker, 0)
+    box("Start mark", (0, d["start"], z + 0.001), (5.0, 0.12, 0.008), marker, 0)
     box("Fixed end mark", (-fixed_end, 0, z + 0.001), (0.12, 5.0, 0.008), marker, 0)
-    box("Right-angle symbol horizontal", (-0.55, 1.1, z), (1.1, 0.08, 0.008), marker, 0)
-    box("Right-angle symbol vertical", (-1.1, 0.55, z), (0.08, 1.1, 0.008), marker, 0)
 
     mid_height = paper_z + height / 2
+    roof_height = paper_z + height
     fixed = box("Fixed engine", (-fixed_end - length / 2, 0, mid_height), d["box_size"], kraft, 0.04)
     moving = box("Sliding carriage", (0, length / 2, mid_height), d["box_size"], cream, 0.04)
     moving.rotation_euler.z = pi / 2
@@ -405,12 +428,23 @@ def assemble() -> None:
         raise ValueError("The longest coupling must clear the corners and the comparison must include a contact case")
     print(f"Corner contact at {minimum:.2f} cm required coupling span.")
 
-    # Keep narrow loop strands visible around the chord without obscuring the attachment points.
-    start = Vector((-fixed_end, 0, mid_height))
-    finish = Vector((0, end_y, mid_height))
-    _loop(start, finish, d["string_radius"], string)
-    box("Tape at fixed end", (start.x + 0.008, 0, mid_height), (0.018, 0.95, 1.15), tape, 0.008)
-    box("Tape at sliding end", (0, finish.y - 0.008, mid_height), (0.95, 0.018, 1.15), tape, 0.008)
+    # Both dots sit on the roof edges, so the taut loop spans the same distance as in plan.
+    joined = _loop(Vector((-fixed_end, 0, roof_height)), Vector((0, end_y, roof_height)), d["string_radius"], string)
+    joined.hide_render = True
+    joined.hide_set(True)
+    if d["start"] <= end_y:
+        raise ValueError("The carriage must start beyond the reach of the longest loop")
+    moving.location.y = d["start"] + length / 2
+    bpy.context.view_layer.update()
+    print(f"Carriage starts {d['start'] - end_y:.2f} cm beyond the reach of the longest loop.")
+    for x, y in ((-fixed_end - 0.2, 0), (0, d["start"] + 0.2)):
+        box("Roof dot", (x, y, roof_height + 0.004), (0.34, 0.34, 0.01), marker, 0.16)
+    # A strip on each long side holds the engine to the sheet, so both hands stay free for the test.
+    for side in (-1, 1):
+        middle = -fixed_end - length / 2 - 0.65
+        box("Tape on paper", (middle, side * (box_edge + 0.6), paper_z + 0.006), (1.2, 1.2, 0.012), tape, 0.004)
+        box("Tape on engine", (middle, side * (box_edge + 0.012), paper_z + 0.55), (1.2, 0.012, 1.1), tape, 0.004)
+    _loose_loops(d, string, tape)
     _dress_train(d, fixed, moving)
     roof_z = paper_z + height + 0.006
     box("Carriage carton fold", (0, moving.location.y, roof_z), (0.06, length - 0.08, 0.014), tape, 0.006)

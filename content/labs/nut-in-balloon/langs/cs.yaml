@@ -1,26 +1,57 @@
 title: Matice v balónku
-question: 🔮 Odhadni – Jak se změní čas šesti klepnutí, když model překlopíš rychleji?
+question: 🔮 Odhadni – Kolikrát matice klepne na stejné dráze pomalu a kolikrát rychle?
 materials:
-  - item: 📦 Lepenka na model matice (10 × 10 cm)
-  - item: 📄 Papírová dráha (30 × 8 cm)
+  - item: 📦 1 karton z krabičky
+    detail: 17 × 5 cm
+  - item: 🧻 1 rulička od toaletního papíru
+  - item: 📄 1 papír A4
 tools:
-  - item: 📏 Pravítko, ✏️ tužka, kružítko a podložka
-  - item: 🕒 Stopky, ✂️ nůžky pro dospělého
+  - item: 📏 Pravítko, ✏️ tužka
+  - item: ✂️ Nůžky, 🟨 lepicí páska
 steps:
-  - Polož lepenku na podložku. Na lepenku narýsuj kruh o poloměru 4 cm. Kružítkem udělej po obvodu šest kroků. Spoj body.
-  - 🧑 Dospělý vystřihne šestiúhelník. Označ hranu. Na dráze vyznač start a cíl 24 cm od sebe.
-  - Vymysli název pro první jízdu. Postav model označenou hranou na start. Pomalu ho překlápěj. Při dotyku nového rohu tiše klepni. Změř čas šesti klepnutí.
-  - ✅ Vrať model na start. Překlápěj ho rychleji. Změř čas šesti klepnutí a časy porovnej.
-rows: [Otočka, Tip (s), Čas (s)]
-variants: [Pomalu, Rychleji, Znovu pomalu]
-reason: Při rychlejším překlápění se rohy dotýkají dráhy častěji, jako palička při přejetí škrabky. Rohy matice v balónku tak zvyšují tón.
-help: Ukažte práci s kružítkem na podložce. Volitelně pusťte potichu Noisy Balloons! (University of Manchester). Jak se mění tón?
+  - ✂️ Zmáčkni ruličku a přestřihni ji napůl. Na karton nakresli čáry po 25 mm.
+  - Podle pravítka ohni čáry. Oviň karton kolem půlky ruličky a slep ho. Má šest rovných stran? Kovovou matici do balónku nedávej.
+  - Přilep papír ke stolu. Nakresli start a cíl 24 cm od sebe. Přední hranu matice dej na start. Zapiš tipy.
+  - Překlápěj matici prstem a počítej klepnutí. Přestaň, až leží na cílové čáře. ✅ Jeď pomalu, pak rychle. Nakonec si nakresli vlastní cíl.
+rows: [Jízda, Můj tip, Klepnutí]
+variants: [Pomalu, Rychle, Můj cíl]
+reason: Každá strana klepne o další kousek dráhy, proto stejná dráha dá stejně klepnutí. Rychlá jízda je nahustí. Vyšel ti tip? V balónku klepe matice tak rychle, že zní tón. Kutálej hranatou tužku.
+help: Zůstaňte u stříhání. Matici do balónku nedávejte. Pusťte potichu video Noisy Balloons! (University of Manchester).
 challenges:
-  - Zaťukej rytmus pomalé jízdy.
-  - O kolik se liší časy šesti klepnutí?
-  - Tipni čas půlotočky. Ze stejného startu změř 3 i 6 klepnutí.
-how: 🛠️ Vyrob kartonový model
-test: 🧪 Porovnej klepnutí
-why: 💡 Pochop rychlost klepnutí
-improve: 🚀 Zopakuj otočku
-gap: Dotyky rohů
+  child: Udělej na matici tečku. Kolikrát klepne, než se tečka vrátí?
+  teen: Slep dva papíry. Kam dáš cíl pro 20 klepnutí? Spočítej a ověř.
+easier: Mladší dítě hlídá cílovou čáru a zavolá stop.
+next: Rychlé klepání zní jako tón. Které brčko zahraje nejvýš?
+how: 🛠️ Slož matici
+test: 🧪 Spočítej klepnutí
+why: 💡 Pochop klepání
+improve: 🚀 Zkus víc
+gap: Dráha
+construction:
+  - [
+      "Rozpůl ruličku",
+      "Zmáčkni ruličku naplocho. Uprostřed ji přestřihni. Jednu půlku zase zakulať. Druhou si schovej.",
+    ]
+  - [
+      "Nakresli čáry",
+      "Vystřihni z krabičky pruh 17 × 5 cm. Od levého kraje odměř 25 mm a nakresli čáru přes celý pruh. Od ní odměř dalších 25 mm. Pokračuj, až máš šest čar. Vpravo zbude úzký kousek.",
+    ]
+  - [
+      "Ohni strany",
+      "Polož pravítko k první čáře a pevně ho drž. Druhou rukou zvedni karton podél pravítka. Ohyb přejeď nehtem. Stejně ohni všechny čáry, pokaždé nahoru.",
+    ]
+  - [
+      "Slep matici",
+      "Utrhni si kousek pásky předem. Polož půlku ruličky na pruh a oviň pruh kolem ní. Úzký kousek přelož přes první stranu a přilep páskou. Spočítej rovné strany. Je jich šest? Nejde pruh kolem ruličky? Rozstřihni ji po délce a okraje přesuň přes sebe.",
+    ]
+  - [
+      "Připrav dráhu",
+      "Polož papír na šířku a přilep rohy ke stolu. Od levého kraje odměř 35 mm a nakresli start. Od startu odměř 24 cm a nakresli cíl. Polož matici tak, aby její přední hrana ležela na startu.",
+    ]
+  - [
+      "Překlápěj a počítej",
+      "Opři prst zezadu nahoře a tlač dopředu. Matice se překlopí a klepne další stranou. To je jedna. Počítej nahlas každé klepnutí. Přestaň, až matice leží na cílové čáře. Zapiš číslo a vrať ji na start. Rychle jeď jen tak, aby šla klepnutí ještě počítat.",
+    ]
+checks:
+  - [Matice je kulatá a neklepe, "Sundej pásku. Přejeď všechny ohyby nehtem ještě jednou a matici znovu slep."]
+  - [Matice klouže po jedné straně, "Tlač výš, blízko horní hrany. Pak začni znovu od startu."]

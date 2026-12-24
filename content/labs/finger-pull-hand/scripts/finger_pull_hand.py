@@ -1,7 +1,7 @@
 """Model the three independent routes between paper tabs and cardboard fingers.
 
 Purpose: Give the studio a scale opening view and verify that each cord fits its own guide.
-Scope: Model the dry tabletop assembly, three 2 cm paper-straw guides, loose folded paper tabs and cardboard digits.
+Scope: Model the dry tabletop assembly, three 3 cm paper-straw guides, loose folded paper tabs and cardboard digits.
     Represent the tape seam as a hinge axis. Ignore flex, friction and the child's variable hand dimensions.
 Usage: From the repository root, run make model finger-pull-hand or make render finger-pull-hand.
 Outputs: Populate the Blender scene in the straight starting pose and print lane clearance, cord clearance and
@@ -38,21 +38,21 @@ def assemble() -> None:
     if min(lane_clearance, bore_clearance, (width - 2 * pitch - digit_width) / 2) <= 0:
         raise ValueError("The lanes, base edges or guide bores leave too little clearance")
 
-    card = material("Box card", (0.62, 0.41, 0.24), (140, 180, 90), 0.06)
+    card = material("Box card", (0.60, 0.36, 0.17), (140, 180, 90), 0.06)
     green = material("Paper straw", (0.18, 0.58, 0.46), (100, 100, 100), 0.03)
     tape = material("Paper tape", (0.97, 0.68, 0.19), (100, 120, 100), 0.03)
     blue = material("Cord and paper tabs", (0.10, 0.29, 0.67), (110, 110, 140), 0.03)
     ink = material("Finger marks", (0.08, 0.06, 0.04), (100, 100, 100), 0.01)
-    wood = material("Dry tabletop", (0.59, 0.42, 0.29), (4, 17, 4), 0.04)
-    box("Table", (-7, 0, -0.5), (70, 50, 1), wood, 0.04)
+    tabletop = material("Pale tabletop", (0.80, 0.86, 0.89), (4, 17, 4), 0.02)
+    box("Table", (-7, 0, -0.5), (70, 50, 1), tabletop, 0.04)
     base_x = -(length + gap) / 2
     palm = box("Cardboard palm", (base_x, 0, thickness / 2), (length, width, thickness), card, 0.02)
     check_length("Palm width", -sub(*mesh_extent(palm, 1)), width)
     for side in (-1, 1):
-        box("Tape to table", (base_x, side * width / 2, thickness), (1.3, 2, 0.018), tape, 0)
+        box("Tape to table", (base_x - 1.35, side * width / 2, thickness), (2.6, 1.7, 0.018), tape, 0)
 
     print(f"Lane clearance {lane_clearance:.2f} cm; radial cord clearance {bore_clearance:.2f} cm")
-    for mark, y, digit_length in zip("ABC", (-pitch, 0, pitch), d["digit_lengths"], strict=True):
+    for mark, y, digit_length in zip("ABC", (pitch, 0, -pitch), d["digit_lengths"], strict=True):
         digit = box(
             f"Finger {mark}",
             ((gap + digit_length) / 2, y, thickness / 2),
@@ -61,14 +61,14 @@ def assemble() -> None:
             0.02,
         )
         check_length(f"Finger {mark}", -sub(*mesh_extent(digit, 0)), digit_length)
-        box("Tape hinge", (0, y, 0.018), (1.2, 1.5, 0.02), tape, 0)
+        box("Tape hinge", (0, y, 0.012), (2.2, 1.6, 0.02), tape, 0)
         guide = cardboard_ring(f"Guide {mark}", (0, 0, 0), radius, d["guide_wall"], d["guide_length"], green)
         guide.rotation_euler.y = radians(90)
         guide.location = (guide_back, y, centre_z)
         check_length(f"Guide {mark}", -sub(*mesh_extent(guide, 0)), d["guide_length"])
-        box("Guide tape", ((guide_back + guide_front) / 2, y, centre_z + radius), (0.7, 1.2, 0.023), tape, 0)
+        box("Guide tape", ((guide_back + guide_front) / 2, y, centre_z + radius), (0.9, 1.9, 0.023), tape, 0)
 
-        anchor = Vector((gap / 2 + digit_length - 0.4, y, thickness + cord_radius))
+        anchor = Vector((gap / 2 + digit_length - d["tip_free"], y, thickness + cord_radius))
         front = Vector((guide_front, y, centre_z))
         curled = Vector(
             (anchor.x * cos(angle) - anchor.z * sin(angle), y, anchor.x * sin(angle) + anchor.z * cos(angle))
@@ -90,10 +90,10 @@ def assemble() -> None:
         box("Tip tape", (anchor.x, y, thickness + 2 * cord_radius), (0.6, 0.65, 0.024), tape, 0)
 
         # The ink mark keeps each fixed input mapped to its moving digit in the rendered view.
-        bpy.ops.object.text_add(location=(gap / 2 + 1, y - 0.45, thickness + 0.016))
+        bpy.ops.object.text_add(location=(gap / 2 + digit_length - 1.9, y - 0.65, thickness + 0.016))
         label = bpy.context.object
         label.data.body = mark
-        label.data.size = 0.65
+        label.data.size = 1.9
         label.data.materials.append(ink)
         print(f"{mark}: digit {digit_length:.1f} cm, cord take-up at {d['bend_degrees']} degrees {travel:.2f} cm")
 

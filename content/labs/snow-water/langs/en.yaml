@@ -1,28 +1,51 @@
 title: Water in snow
-question: 🔮 Predict – Will loose or packed ice give more water?
+question: 🔮 Predict – You press ice in one cup, not in the other. Which gives more water?
 materials:
-  - item: 🧊 About 3 cups of crushed ice
-    alternative: have an adult crush ice in a bag under a towel
-  - item: 🟨 Tape
+  - item: 🧊 Crushed ice, about 3 cups
+    detail: pea-sized grains, put the rest in the freezer
+  - item: 🟨 Paper tape
+    detail: 6 pieces of 3 cm, torn by hand
 tools:
   - item: 🥛 6 matching clear cups
     detail: straight sides, about 100 ml
-  - item: 🍽️ Tray, 🥄 spoon and 📏 ruler
+  - item: 🍽️ Tray, 📏 ruler, ✏️ pencil and 🥄 spoon
+  - item: 👝 Zip bag, tea towel, rolling pin
 steps:
-  - Set three pairs of cups on the tray. Tape marks 3 cm above the inside bases. Pick each pair's winner.
-  - 🧑 An adult fills the left cups loosely to the mark. In the right cups, they pack the ice with a spoon and top up to the mark.
-  - ⏳ Wait about an hour for everything to melt. Measure the water depth from the inside base in mm.
-  - ✅ Record the depths. Which side has more water? Did your guess hold for all three pairs?
-rows: [Pair, Loose (mm), Packed (mm)]
-variants: ["1.", "2.", "3."]
-reason: Air fills gaps between grains of ice or snow. Packing shrinks the gaps, so more ice fits into the same depth. More ice melts into more water.
-help: Adults crush and scoop the ice. Keep it out of mouths. Stop and wipe up spills.
+  - Write A1, A2, A3, B1, B2, B3 on the tapes. Stick on the cups, top edge 3 cm above the inside base.
+  - Drop ice loosely into A1 up to the top edge of the tape. Touch the ice only with the spoon.
+  - Add ice to B1 by the spoonful, pressing each one, up to the top edge. Fill pairs 2 and 3 the same way.
+  - Guess in the table which gives more water, A, B or same. ⏳ Wait 1 to 2 hours until all melts. ✅ Measure from the inside base and note the mm. Were you right?
+construction:
+  - [
+      "Stick on the tape",
+      "Lay the cup down. Put the ruler's zero at the inside base. Stick on the tape so that the edge nearer the opening is at 3 cm. Mark all 6 cups this way. Stand them on the tray, always A beside the B with the same number.",
+    ]
+  - [
+      "Fill A loosely",
+      "Scoop up crushed ice with the spoon and just let it fall into A1. Do not press it or shake the cup. Stop at the top edge of the tape. Keep water from the bag out of A.",
+    ]
+  - [
+      "Press it in B",
+      "Straight afterwards, put one spoonful of ice in B1. Hold the cup with your other hand and press the ice until it stops sinking. Add another spoonful. Stop at the top edge of the tape, as high as in A1.",
+    ]
+  - [
+      "Measure the water",
+      "When no ice is floating anywhere, hold the ruler against the outside of cup A1. Zero is at the inside base. Keep your eyes level with the water. Write down the mm and measure B1 too. Then measure pairs 2 and 3.",
+    ]
+checks:
+  - ["The ice makes a heap", "Spoon off the ice above the top edge of the tape. Do not press it in A."]
+  - ["Zero is above the inside base", "Hold the cup at the table edge. Lower the ruler's zero to the inside base."]
+rows: ["Pair, guess", A loose (mm), B press. (mm)]
+variants: ["1. Guess:", "2. Guess:", "3. Guess:"]
+reason: There is air between grains of crushed ice. The spoon pushes some out, so more ice fits below the tape's top edge and melts into more water. Does that match your guess? Trodden snow gives more water than equally deep loose snow.
+help: Crush ice in a bag under a towel first, remove sharp bits. Do not eat ice. Wipe up water. Stop if a cup cracks.
+easier: Fill only pair 1. After melting, compare the water levels by eye.
+next: Here ice melted. Now try letting frost grow on a mug!
 challenges:
-  - Point to the winning cup.
-  - How many mm apart are the levels in one pair?
-  - Guess if the same side wins. Compare gaps in mm.
-how: 🛠️ Prepare pairs to model snow
+  child: How many mm apart are the levels in each pair? Which pair has the biggest difference?
+  teen: Empty A1 and B1. Put 4 level spoons of ice in each, press only B1. Guess the gap in mm, wait and measure.
+how: 🛠️ Prepare three pairs
 why: 💡 Understand water in snow
 test: 🧪 Compare the water levels
-improve: 🚀 Improve the measurement
+improve: 🚀 Improve the test
 gap: Starting depth of the crushed ice

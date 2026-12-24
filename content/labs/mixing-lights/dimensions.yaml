@@ -1,12 +1,16 @@
-# Centimetres. Nominal arrangement for two overlapping pools on a matte white surface.
-screen_width: 30
-screen_height: 12
-screen_thickness: 0.4
+# Centimetres. Nominal arrangement for two overlapping pools on an A4 sheet taped to a wall.
+screen_width: 29.7
+screen_height: 21
+screen_thickness: 0.02
+wall_width: 64
+wall_height: 44
+dot_radius: 0.3
 distance: 20
 torch_spacing: 18
 torch_radius: 2
 torch_length: 9
 lens_depth: 0.15
-rest_height: 1.5
-spot_radius: 3
+film_side: 10
+rest_height: 2
+spot_radius: 3.8
 spot_spacing: 4

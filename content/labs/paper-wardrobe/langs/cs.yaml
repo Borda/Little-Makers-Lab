@@ -1,26 +1,28 @@
 title: Šatník pro panáčka
-question: 🔮 Odhadni – Kolik různých oblečků může panáček nosit?
+question: 🔮 Odhadni – Kolik oblečků složíš ze tří triček a dvojích kalhot?
 materials:
   - item: 📄 1 list papíru A4
     alternative: čistá strana letáku
 tools:
-  - item: ✏️ Sada pastelek
+  - item: 🌈 Sada pastelek
     alternative: tužka
   - item: 📏 1 pravítko
   - item: ✂️ Jedny nůžky s kulatými hroty
 steps:
-  - 📏 🧑 Dospělý vyznačí na okraji listu pruh 6 × 15 cm a značky po 5 cm. Do pruhu nakresli hlavu, tělo a nohy.
-  - Vedle nakresli podle obrázku tři trička a dvoje kalhoty, vše 5 cm vysoké.
-  - 🧑 U stolu s dospělým vystřihni pruh i oblečení. Oblékni panáčkovi tričko s kolečkem. Vyber, kam panáček půjde.
-  - Zkus oboje kalhoty. Každý obleček označ v tabulce křížkem. Vystřídej všechna trička.
+  - 📏 🧑 Dospělý narýsuje síť. Do prvního sloupce nakresli hlavu, tělo a nohy.
+  - Vedle nakresli trička s kolečkem, trojúhelníkem a čtvercem. Přidej hladké a pruhované kalhoty.
+  - Panáčka vystřihni vcelku. Ostatní políčka rozstříhej na kartičky.
+  - Svůj tip nakresli jako tečky na odstřižek. Obleč panáčka a udělej křížek v tabulce. Vyměň kalhoty. Pak vystřídej trička. Kolik křížků máš?
 rows: [Tričko, Hladké, Pruhované]
 variants: [Kolečko, Trojúhelník, Čtverec]
-reason: Tričko určí řádek a kalhoty sloupec. Každé tričko se hodí k obojím kalhotám, a proto má každý řádek dva křížky. Tři trička krát dvoje kalhoty dají šest oblečků. Vyšel ti tip?
-help: Narýsujte pruh 6 × 15 cm se značkami po 5 cm. Při stříhání seďte u dítěte. Klouže papír? Nechte dítě odložit nůžky a dostříhejte díly sami.
+reason: Každé tričko se hodí k obojím kalhotám, a proto má každý řádek dva křížky. Tři řádky po dvou dají šest oblečků. Vyšel ti tip? Stejně se párují trička a kalhoty ve tvé skříni.
+help: Narýsujte síť, starší dítě to zvládne samo. Při stříhání seďte u něj. Klouže papír? Ať odloží nůžky. Dostříhejte sami.
 challenges:
-  - Vyměň kalhoty na výlet. Co zůstalo?
-  - O kolik víc křížků je ve sloupci než v řádku?
-  - Přidej tričko, kalhoty nech. Tipni nové oblečky a spočítej křížky navíc.
+  - Obleč panáčka na výlet. Co vyměníš a co zůstane?
+  - O kolik se liší počet křížků v řádku a ve sloupci?
+  - Na prázdnou kartičku nakresli tričko, na rub kalhoty. Kolik oblečků každé přidá? Tipni a ověř.
+easier: Začni se dvěma tričky a dvojími kalhotami. Kolik oblečků složíš?
+next: Řádky a sloupce teď prozradí schované kolečko.
 how: 🛠️ Postav panáčkovi šatník
 why: 💡 Pochop tabulku
 test: 🧪 Vyzkoušej oblečky
@@ -28,18 +30,20 @@ improve: 🚀 Vylepši šatník
 gap: Pruh pro panáčka
 construction:
   - [
-      "Rozděl pruh",
-      "🧑 Dospělý narýsuje na okraji papíru obdélník široký 6 cm a vysoký 15 cm. Na obou dlouhých stranách odměří odshora 5 a 10 cm a značky spojí. Máš tři stejně vysoká políčka?",
+      "Narýsuj síť",
+      "Rýsuje dospělý nebo starší dítě. Polož papír naležato a začni v levém horním rohu. Narýsuj tři sloupce široké 6 cm a tři řady vysoké 5 cm. Máš devět stejných políček?",
     ]
   - [
-      "Nakresli panáčka",
-      "Nahoru nakresli hlavu, doprostřed tělo a dolů nohy. V místě, kde se tělo potká s nohama, vyznač pas široký 4 cm. Na každé straně zbude 1 cm.",
+      "Rozstříhej síť",
+      "Stříhej vsedě u stolu a s dospělým vedle sebe. Odstřihni prázdné okraje a schovej si je. Odstřihni první sloupec a nech ho celý. Zbytek rozstříhej podél čar. Klouže papír? Odlož nůžky. Máš šest kartiček a jedna z nich je prázdná?",
     ]
   - [
-      "Navrhni oblečení",
-      "Vedle pruhu nakresli tři trička a dvoje kalhoty. Každý díl bude vysoký 5 cm a v pase široký 4 cm. Trička označ různými tvary. Jedny kalhoty pruhuj.",
+      "Vystřídej oblečky",
+      "Polož tričko na tělo a hladké kalhoty na nohy. Najdi v tabulce řádek trička a sloupec kalhot a udělej tam křížek. Tričko nech ležet a vyměň kalhoty. Totéž zkus s každým tričkem.",
     ]
+checks:
+  - ["Kartička leží nakřivo", "Srovnej ji s okraji panáčka. Přesahuje? Kousek odstřihni."]
   - [
-      "Vyzkoušej střih",
-      "🧑 U stolu s dospělým vystřihni celý pruh a pět kousků oblečení. Klouže papír? Odlož nůžky a nech stříhat dospělého. Přilož tričko s kolečkem. Sedí na pase?",
+      "Dva křížky v jednom políčku",
+      "Tenhle obleček už máš, počítej ho jednou. Najdi prázdné políčko a slož ten, který chybí.",
     ]

@@ -1,27 +1,34 @@
 title: Water through soil
-question: 🔮 Predict – Will water get through sand or clay first?
+question: 🔮 Predict – Rain falls on sand and on clay. How long until water drips through?
 materials:
-  - item: 🟤 Clean, damp play sand and clay
-  - item: 🧵 3 matching pieces of thin cloth
-  - item: 💧 150 ml of water plus a little for the cloth
+  - item: 🏖️ Damp play sand and clay
+    detail: "1 + ½ mug"
+  - item: 🧵 Thin cotton cloth
+    detail: "3 pieces 8 × 8 cm"
+  - item: ⭐ 3 stickers A, B, C
+  - item: 💧 Water
+    detail: "300 ml"
 tools:
-  - item: 🥛 3 clear cups and 3 clear containers
-    detail: "cup Ø 5 and 8, tub Ø 6 cm"
+  - item: 🥛 3 clear cups
+    detail: "base 5, rim 8, height 7 cm"
+  - item: 🥛 3 clear containers
+    detail: "Ø 6, height 6 cm"
   - item: 📏 Ruler, measuring cup and stopwatch
-  - item: 🍽️ Tray, scissors and piercing tool for adult
+  - item: 🍽️ Tray, spoon, scissors, ✏️ pencil, 🧑 awl
 steps:
-  - 🧑 Ask an adult for 3 mm holes in the cup bases and notches in the containers. Seat the cups.
-  - Cover the holes with damp cloth. Add 3 cm of sand to B and 3 cm of clay without gaps to C. Pick a winner.
-  - 🧑 Guess. An adult pours 50 ml into A. Watch the hole from the side. Time from the start of the pour to the first drop below the base.
-  - Record seconds or write “no drop” at 120 s. Repeat with 50 ml of water for B and then C.
+  - "🧑 Ask an adult for the holes and notches. Smooth a damp cloth circle over the base of each cup."
+  - "Leave only cloth in A. Put 3 cm of sand in B. Press 3 cm of clay into C. Seat the cups in the containers."
+  - "Guess the time for A. Pour 50 ml of water with one hand. Start the stopwatch at once with the other."
+  - "Watch the hole. Stop at the first drop. Write the time, or “no drop” after 120 s. Repeat with B and C."
 rows: [Filling, My guess (s), Time (s)]
 variants: [A · Cloth only, B · Sand, C · Clay]
-reason: Water flows through gaps between grains. Sand's gaps are bigger than clay's, so water passes sooner. What did A show?
-help: Trim the holes and notches smooth. Help with water at the table. Stop and dry spills. Wash your hands.
+reason: Only cloth slowed the water in A. Sand has bigger gaps between its grains than clay, so water passes more easily. So more rain runs off clay. Were you right?
+help: Make the holes and notches first and smooth them. Stay by the water, wipe up spills. Keep sand and clay out of drains. Wash hands.
+easier: A younger helper watches the hole and calls “drop” at the first drop.
+next: Now shake grains in water and watch them settle.
 challenges:
-  - Call “go” and “drop”.
-  - "Sand and A: how many seconds apart?"
-  - Predict the gap from B to C. Compare times for the same dose.
+  child: "How many seconds apart are A and B?"
+  teen: "Put fresh sand 4 cm high in B. Guess the new time and test it."
 how: 🛠️ Prepare the cups
 why: 💡 Understand seepage
 test: 🧪 Time the first drop
@@ -29,18 +36,39 @@ improve: 🚀 Improve the comparison
 gap: For each trial
 construction:
   - [
-      "Prepare the openings",
-      "🧑 An adult makes a 3 mm hole in the centre of each cup base and a 5 × 5 mm notch in each container rim. Check all three pairs once the adult has smoothed the edges.",
+      "Have the holes made",
+      "🧑 An adult makes a hole 3 mm across in the middle of each cup base. They cut a 5 × 5 mm notch in the top rim of each container. They smooth the edges. Check that all three pairs match.",
     ]
   - [
-      "Nest the cups",
-      "Stand the three containers side by side on the tray with the notches facing you. Lower a cup into each one, narrow end first. Check for space below each cup for drops.",
+      "Cut out the circles",
+      "Stand a cup on the cloth. Hold it with one hand and trace the base with the other. Cut out the circle just inside the line. Make three the same.",
     ]
   - [
       "Cover the holes",
-      "🧑 Dampen three matching pieces of cloth with an adult. Lay one in each cup and smooth it flat across the base. Lift each cup to look at the hole from below. Is it covered? Put the cup back in its container.",
+      "Wet the circles and wring them out. Lay one in each cup and smooth it over the base with a finger. Look from below. You must see cloth in the hole. Stick A, B and C high up on the cups.",
     ]
   - [
-      "Match the depths",
-      "Leave just cloth in A on the left. Fill B in the middle with sand and C on the right with clay, right up to the sides. Level both layers 3 cm above the cloth. Keep the notches clear.",
+      "Fill B with sand",
+      "Leave only cloth in A. Spoon sand into B. Level the top but do not pack the sand down. Stand the ruler beside the cup. The sand should reach a height of 3 cm.",
+    ]
+  - [
+      "Press clay into C",
+      "Put small pieces of clay into C. Press them together and against the walls with a finger so that no gap is left. Level the top at a height of 3 cm.",
+    ]
+  - [
+      "Seat the cups",
+      "Stand the containers on the tray with the notches facing you. Lower one cup into each. Check that there is space for drops below the base. Air escapes through the notch, so keep it clear.",
+    ]
+  - [
+      "Time the first drop",
+      "Pour 50 ml of water into the measuring cup. Start pouring it slowly into the middle of the cup and start the stopwatch at once. Look at the hole from the side. Stop at the first drop. End the test after 120 s without a drop.",
+    ]
+checks:
+  - [
+      "Water runs down beside the clay",
+      "Pour the water out of the cup and container. Press the clay against the walls. Test again with 50 ml of clean water.",
+    ]
+  - [
+      "Nothing drips from cup A",
+      "Lift the cup and check the hole and the notch. 🧑 An adult clears a blocked hole. Then test again.",
     ]

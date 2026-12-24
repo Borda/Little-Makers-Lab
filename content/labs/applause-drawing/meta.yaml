@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: applause-drawing
 views:
-  preview: { position: [0, -9, 22], target: [0, -0.68, 0], scale: 21, size: [1440, 880] }
-  lab: { position: [0, -11, 25], target: [0, -0.68, 0], scale: 23, size: [1440, 576] }
+  preview: { position: [4.4, -9, 24], target: [4.4, -1.45, 0], scale: 14.5, size: [1440, 880] }
+  lab: { position: [4.4, -9, 24], target: [4.4, -1.45, 0], scale: 13.5, size: [1440, 650] }
 minutes: 15
 age: 7–12
+next: resonance-box
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: A · B · C
 comparison: drawings/wave.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

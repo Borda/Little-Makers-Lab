@@ -1,26 +1,50 @@
 title: Bludiště s návratem
-question: 🔮 Odhadni – Na kolik kroků dojdeš k cíli?
+question: 🔮 Odhadni – Kolik kroků ujdeš k pokladu, když zkusíš nejdřív nahoru?
 materials:
   - item: 📄 1 list papíru A4
+  - item: 🖊️ 1 barevný fix, ✏️ 1 tužka
 tools:
-  - item: 📏 Pravítko, tužka a guma
+  - item: 🩹 1 guma, 📏 1 pravítko
+    detail: 20 cm nebo delší
   - item: 🧱 1 figurka
+    detail: do 3 cm
     alternative: kostka
 steps:
-  - "🧑 Dospělý překreslí body po 3 cm. Vyber poklad u křížku. Dej figurku na kroužek."
-  - Jdi z kroužku doprava. Každý přesun k sousednímu bodu je krok. Novou cestu označ na obou koncích.
-  - U každého bodu čti řádek od začátku. Jdi první cestou bez značky. Není žádná? Vrať se po své stopě k volné odbočce. Počítej i kroky zpět.
-  - ✅ U křížku je cíl. Zapiš počet kroků. Smaž čárky, vrať figurku na kroužek a zkus další řádek.
+  - Nakresli fixem bludiště podle obrázků stavby. Křížek je poklad. Napiš tip ke každému řádku tabulky.
+  - Začni 1. řádkem. Posuň figurku z kroužku na první bod. To je 1 krok. Přes cestu udělej tužkou čárku.
+  - U každého bodu čti řádek od začátku. Jdi první cestou bez čárky a udělej na ní čárku. Není žádná? Vrať se o bod blíž ke kroužku. Počítej nahlas i kroky zpět.
+  - ✅ U křížku zapiš počet kroků. Smaž čárky, vrať figurku na kroužek a zkus další řádek.
 rows: [Pořadí, Můj tip, Kroky]
 variants: [Nahoru · vpravo · dolů, Vpravo · dolů · nahoru, Dolů · nahoru · vpravo]
-reason: Čárky ukazují, kudy jsi už šel. Slepá ulička tě nepustí dál, proto se vrať na poslední odbočku a zkus jinou.
-help: Na každé odbočce čtěte směry znovu. V 1. řádku začněte spolu. Vpravo, nahoru, zpět, vpravo. To jsou 4 kroky. Při posunu vraťte figurku na místo.
+reason: Slepou uličkou jde figurka tam i zpět, proto každá přidá kroky. Do uličky s čárkou už znovu nejde. Pořadí směrů určí, kolik uliček projde. Vyšel ti tip? Stejně se v parku vracíš na rozcestí.
+help: Začátek 1. řádku projděte spolu. Vpravo, nahoru, zpět, vpravo. To jsou 4 kroky.
 challenges:
-  - "Ohlas návrat ze slepé uličky."
-  - "O kolik kroků se liší krajní počty?"
-  - "Tipni kroky zpět pro dvě pořadí. Stejný cíl, mezi hrami smaž čárky."
+  child: O kolik kroků se liší nejkratší a nejdelší hledání?
+  teen: Smaž čárky. Z bodu před křížkem přikresli uličku 5 cm nahoru. Tipni, kterým řádkům přidá kroky. Ověř to.
+easier: Nech tabulku být. Veď figurku k pokladu, kudy chceš, a počítej kroky.
+next: Teď provedeš bludištěm sponku!
 how: 🛠️ Nakresli bludiště
 why: 💡 Pochop, k čemu je návrat
 test: 🧪 Vyzkoušej tři pořadí
 improve: 🚀 Vylepši hledání
 gap: Krok mezi body
+construction:
+  - [
+      "Nakresli hlavní cestu",
+      "Polož papír na šířku. Kroužek nakresli 5 cm od levého okraje a 8 cm od spodního okraje. Veď od něj podél pravítka čáru 20 cm. Po 5 cm dělej body. Na konec nakresli křížek.",
+    ]
+  - [
+      "Přidej odbočky",
+      "Prvním bodem za kroužkem veď čáru 5 cm nahoru a 5 cm dolů. Druhým bodem veď čáru 10 cm nahoru a 5 cm dolů. I na nich dělej body po 5 cm. Od bodu k bodu vede jedna cesta.",
+    ]
+  - [
+      "Vyber cestu podle řádku",
+      "Papír neotáčej, dolů znamená směrem k tobě. Figurka poklad nevidí, vede ji řádek. Ten 1. začíná nahoru a cesta tam nemá čárku. Posuň figurku nahoru, to je 2. krok. Přes cestu udělej čárku.",
+    ]
+  - [
+      "Vrať se ze slepé uličky",
+      "Dál cesta nevede. Posuň figurku o bod zpět, to je 3. krok. Druhou čárku nedělej. Čti řádek znovu od začátku. Nahoru už čárka je, vpravo není. Jdi vpravo, to je 4. krok.",
+    ]
+checks:
+  - ["Stejná ulička pořád dokola", "Na cestě chybí čárka. Udělej ji hned po prvním průchodu."]
+  - ["Figurka stojí mimo cestu", "Vrať figurku na její bod. Nevíš který? Smaž čárky a začni řádek znovu od kroužku."]

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" stroke-linecap="round" stroke-linejoin="round">
+  <title>The tape bulges and B has slid to A</title>
+  <rect x="0" y="0" width="400" height="180" rx="10" fill="#EFF6F9"/>
+  <rect x="52" y="72.4" width="136" height="47.6" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
+  <rect x="53.5" y="109.8" width="133" height="8.7" rx="0" fill="#E3AE3C"/>
+  <path d="M55 108.1H185M55 96.2H185M55 84.3H185" fill="none" stroke="#C99630" stroke-width="1.4"/>
+  <rect x="60.5" y="45.2" width="40.8" height="105.4" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="2"/>
+  <text data-role="part" x="130.2" y="105.2" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">A</text>
+  <g transform="translate(205 120) rotate(-9)">
+    <rect x="1.7" y="-47.6" width="136" height="47.6" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
+    <rect x="3.2" y="-10.2" width="133" height="8.7" rx="0" fill="#E3AE3C"/>
+    <path d="M4.7 -11.9H134.7M4.7 -23.8H134.7M4.7 -35.7H134.7" fill="none" stroke="#C99630" stroke-width="1.4"/>
+    <text data-role="part" x="81.6" y="-14.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">B</text>
+  </g>
+  <path d="M154 123H188C184.6 164.2 215.2 164.2 208.4 122L237.3 119" fill="none" stroke="#1F4E86" stroke-width="10.88"/>
+  <path d="M154 123H188C184.6 164.2 215.2 164.2 208.4 122L237.3 119" fill="none" stroke="#9CC7F0" stroke-width="6.88"/>
+</svg>

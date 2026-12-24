@@ -1,50 +1,63 @@
 title: Ucho přepravní krabice
-question: 🔮 Odhadni – Jak se při zvednutí nákladu změní otvory v obou krabicích?
+question: 🔮 Odhadni – Co udělá tah provázku s otvory ve stěnách krabice?
 materials:
-  - item: 📦 2 stejné otevřené krabice
-    detail: 16 × 12 × 10 cm
-  - item: 📦 Lepenka ze stejné krabice
-  - item: 🟩 Lepidlo na lepenku
-  - item: 🍚 100 g rýže v uzavřeném sáčku
+  - item: 📄 2 listy papíru A4
+    detail: raději dvou barev
+  - item: 🧶 Tenký provázek
+    detail: 2 kusy po 30 cm
+  - item: 🟩 Tuhé lepidlo
 tools:
-  - item: 🪵 Hladká tyčka, délka 26 cm, Ø 1 cm
-  - item: 📏 Pravítko, ✏️ tužka
-  - item: ✂️ Nůž na podložce, 🍽️ podnos
+  - item: ✂️ Nůžky a děrovačka
+  - item: 📏 Pravítko
+  - item: ✏️ 2 stejné tužky
 steps:
-  - 🧑 Popros o 4 proužky délky 10 cm, dva široké 4 cm a dva 7 cm. Směr dutinek drž stejný.
-  - Vlep stejné dvojice do kratších stěn, středem 6 cm nad dnem. ⏳ Suš podle obalu.
-  - 🧑 Dospělý vyřízne středem proužků a stěn otvory Ø 2 cm. Změř výšku otvoru.
-  - 🧑 Dej sáček doprostřed. Dospělý zvedne krabici za konce tyčky. ✅ Změř týž otvor. Zkus druhou krabici.
-rows: [Proužek, Tip (mm), Změna (mm)]
-variants: [4 cm, 7 cm, Rozdíl]
-reason: Okraj otvoru nese tah od nákladu. Proužek přidává lepenku, která část tahu přebírá. Podobně výztuha pomáhá u držadel papírové tašky.
-help: Řežte na podložce. Zvedněte na 5 s nejvýš 1 cm nad podnos. Při trhlině, odlepení či náklonu položte.
+  - Rozstřihni papír na 4 stěny 10 × 15 cm. Z druhého listu vystřihni 4 proužky 10 × 4 cm.
+  - Nalep k horním okrajům stěn 0, 1, 1 a 2 proužky. ⏳ Suš 10 min.
+  - Do každé stěny udělej děrovačkou jeden otvor. Spoj stěny s 0 a 1 proužkem smyčkou a natoč je na tužky.
+  - Tipni si. Táhni pomalu od sebe nízko nad stolem. Když se otvor začne trhat, přestaň. ✅ Změř oba. Pak zkus 1 a 2 proužky.
+rows: [Proužky, Tip, Délky otvorů (mm)]
+variants: [0 a 1, 1 a 2, tvůj pokus]
+reason: Provázek tlačí na malý kousek papíru na kraji otvoru. Ten se natahuje, až se trhne. Nalepený proužek táhne s ním, takže na každou vrstvu zbude menší tah. Vyšel ti tip? Podobně pomáhá výztuha ucha papírové tašky.
+help: Hlídejte volné místo u loktů. Tahá se dál od obličeje. Když nic nepovolí, vezměte tenčí provázek.
 challenges:
-  - Ukaž, který otvor hlídáš.
-  - O kolik mm se otvor změnil?
-  - Tipni změnu druhého otvoru. S dospělým měř jako prve.
-how: 🛠️ Vyztuž krabice
+  child: Změř otvory po obou pokusech. O kolik mm se jejich délky liší?
+  teen: Nalep proužek těsně pod otvor. Tipni a porovnej se stěnou bez proužku.
+easier: Mladší pomocník ukáže, na kterém otvoru uvidí první trhlinku.
+next: Teď zkus, jak slepené vrstvy vzdorují ohýbání.
+how: 🛠️ Postav stěny krabice
 test: 🧪 Porovnej otvory
 why: 💡 Pochop výztuhu
-improve: 🚀 Zkus druhý otvor
-gap: Šířky proužků
+improve: 🚀 Vylepši ucho
+gap: Proužky na stěnách
 construction:
   - [
-      "Proužky ze stejné lepenky",
-      "🧑 Dospělý vyřízne proužky délky 10 cm. U obou stejně širokých dvojic zachovej stejný směr dutinek vzhledem ke stěně.",
+      "Nastříhej stěny a proužky",
+      "Přelož list papíru dvakrát napůl a zase ho rozevři. Rozstřihni ho podél přehybů. Máš 4 stěny, každou asi 10 × 15 cm. Z druhého listu vystřihni 4 proužky 10 × 4 cm.",
     ]
   - [
-      "Výztuhy uvnitř",
-      "Na obou kratších stěnách vyznač střed 6 cm nad vnějším dnem. Vlep 4 cm širokou dvojici do jedné krabice a 7 cm dvojici do druhé. ⏳ Nech lepidlo zaschnout podle obalu.",
+      "Nalep proužky",
+      "Polož stěny kratší stranou nahoru. První nech bez proužku. Na druhou a třetí nalep po jednom proužku. Na čtvrtou nalep dva na sebe. Lepidlo natři až do krajů, zarovnej proužek s horním okrajem a přitlač ho. ⏳ Nech stěny 10 min schnout.",
     ]
   - [
-      "Otvory a první odečet",
-      "🧑 Dospělý na podložce vyřízne v každém středu kruh Ø 2 cm skrz obě vrstvy. Změř svislý rozměr jednoho otvoru na každé krabici. Na hraně si tužkou označ místo odečtu.",
+      "Udělej otvory",
+      "Na každé stěně udělej tečku 5 cm od rohu a 12 mm pod horním okrajem. Zasuň stěnu do děrovačky tak, aby jeden otvor vyšel na tečku a druhý mimo papír. Stiskni ji. Všechny otvory jsou stejně daleko od okraje.",
     ]
   - [
-      "Zdvih a návrat",
-      "Dej sáček doprostřed. 🧑 Dospělý provlékne tyčku oběma otvory nad sáčkem. Za oba konce zvedne krabici o 1 cm. Zvenku u téhož otvoru odečti výšku vršku tyčky v místě dotyku. Odečti od ní výšku spodního okraje otvoru. Po 5 s krabici položte. Použij stejný sáček a tyčku u druhé krabice. Porovnej změny v milimetrech.",
+      "Spoj dvě stěny",
+      "Vezmi stěnu bez proužku a stěnu s 1 proužkem. Polož je otvory k sobě. Provleč provázek oběma otvory a svaž ho dvojitým uzlem do smyčky. Mezi stěnami nech 3 cm.",
     ]
-craft_title: Výztuhy a měřítko
-craft_link: Šablona
-craft_hint: Každý proužek obkresli dvakrát. Šipky veď podél dutinek. Přenes křížky. Kruhy vyřízne dospělý až po zaschnutí. Dospělý vyřízne i měřítko. Dej nulu vedle spodního okraje otvoru a čti výšku v mm.
+  - [
+      "Natoč tužky",
+      "Na volný konec každé stěny polož tužku. Třikrát ji otoč směrem k otvoru, ať se na ni papír pevně navine. Tužka na obou stranách vyčnívá.",
+    ]
+  - [
+      "Změř otvory",
+      "Polož pravítko těsně pod otvor, nulou k jeho kraji. Měř ve směru od tužky k tužce. Otvor má asi 6 mm. Stejně změř i druhý. Tipni si, co s nimi tah udělá.",
+    ]
+  - [
+      "Táhni a přestaň včas",
+      "Sevři v každé pěsti tužku i s natočeným papírem. Drž je nízko nad stolem, dál od obličeje, a pomalu táhni od sebe. Když se jeden otvor začne trhat, hned přestaň. Změř oba znovu. Otvor protržený až ke kraji zapiš křížkem. Stěny s 1 a 2 proužky spoj novým provázkem a zkus je stejně.",
+    ]
+checks:
+  - ["Papír sjel z tužky", "Natoč ho znovu třikrát a sevři ho v pěsti i s tužkou."]
+  - ["Stěna se stáčí", "Otvor není uprostřed. Vyrob novou stěnu a tečku změř 5 cm od rohu."]

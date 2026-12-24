@@ -1,47 +1,82 @@
 title: Stěrač na kliku
-question: 🔮 Odhadni – Jak velký kus okna setře stěrač při jednom otočení?
+question: 🔮 Odhadni – Kdy se stěrač rozmáchne víc? S táhlem blíž k ose, nebo dál?
 materials:
-  - item: 🟫 Pevný karton (22 × 16 cm) a kousek navíc
-  - item: 📄 Tuhý karton z krabičky, šablona (volitelná)
-  - item: 🧷 4 rozevírací nýty, papírová páska
+  - item: 📦 Silný vlnitý karton
+    detail: 22 × 16 cm a zbytky
+  - item: 📦 Tenký karton z krabičky, 📄 šablona
+  - item: 🟨 Papírová páska, 🔩 4 rozevírací nýty
+    detail: 2 cm
 tools:
-  - item: 📏 Pravítko, úhloměr a kružítko
-  - item: ✂️ Nůžky, tužka, šídlo pro dospělého
+  - item: 📏 Pravítko, ✏️ tužka
+  - item: ✂️ Nůžky, 🟩 lepicí tyčinka
+  - item: 🪛 Šídlo
+    detail: jen pro dospělého
 steps:
-  - Sestav stěrač na stole. Táhlo dej do bližšího otvoru.
-  - Od rysky otoč kotoučem jednou dokola. Shora čti úhly obratů u pravé hrany stěrače.
-  - 🧑 Dospělý přesune nýt i podložku do vzdálenějšího otvoru. Znovu toč od rysky stejným směrem. Čti u téže hrany.
-  - ✅ V každém sloupci odečti menší úhel od většího. Porovnej rozdíly.
+  - 🧑 Dospělý propíchne otvory. Postav stěrač na stole. Táhlo připoj do bližšího otvoru.
+  - Zakroužkuj v tabulce svůj tip. Toč pomalu kotoučem od rysky jednou dokola. Kde se stěrač obrátí? Přečti oba úhly u jeho pravé hrany.
+  - Přesuň nýt i podložku do vzdálenějšího otvoru. Toč znovu od rysky stejným směrem. Přečti oba úhly.
+  - ✅ Odečti menší úhel od většího. Který otvor vyhrál?
 rows: [Úhel (°), Bližší, Vzdálenější]
 variants: [Menší, Větší, Rozdíl]
-reason: Vyšel ti tip? Kotouč táhlo střídavě tlačí a přitahuje, takže se stěrač kývá. Stejný posun táhla může u bližšího otvoru otočit stěrač víc. Takový převod používají i stěrače aut.
-help: Propíchněte otvory a přendejte nýt. Při drhnutí nebo uvolnění nýtu zastavte.
+reason: Kotouč táhlo střídavě tlačí a přitahuje, takže se stěrač kývá. Oba otvory urazí skoro stejnou cestu. Blízko osy otočí stěrač víc. Vyšel ti tip? Najdi osu stěrače na autě.
+help: Díly propíchněte šídlem na silném kartonu a šídlo ukliďte. Nýty držte mimo dosah malých dětí.
 challenges:
-  - Který kout okna mineš?
-  - O kolik stupňů se výkyvy liší?
-  - Tipni výkyv pozpátku. Změř ho od stejné rysky a ve stejném otvoru.
+  teen: Kam nakreslíš mouchu, aby ji stěrač setřel jen s jedním otvorem? Ověř to.
+easier: Zkus jen bližší otvor. Ukaž, kde se stěrač vrací.
+next: Klika kývala stěračem. Teď rozchodí nohu.
 how: 🛠️ Sestav stěrač
 why: 💡 Pochop kývání
 test: 🧪 Změř výkyv
-improve: 🚀 Vylepši porovnání
+improve: 🚀 Vylepši stěrač
 gap: Rozteč pevných os
 construction:
   - [
-      "Připrav podklad",
-      "Polož karton 22 × 16 cm delší stranou k sobě. Narýsuj čáru 4 cm od této strany. Na ní vyznač A 6 cm a B 16 cm od levé hrany. Úhloměr vycentruj na B s nulou vpravo. Kružítkem narýsuj oblouk 7,5 cm od B. Vyznač na něm 70° až 160° po 10°. Nebo sem přilep stupnici ze šablony.",
+      "Narýsuj podklad",
+      "Polož silný karton 22 × 16 cm delší stranou k sobě. Narýsuj čáru 4 cm od této strany. Na čáře udělej křížek A 6 cm od levé hrany. Křížek B udělej 10 cm od A.",
     ]
   - [
-      "Vystřihni a označ díly",
-      "Obkresli díly ze šablony nebo je narýsuj podle obrázku. Na kotouči označ střed a otvor 1,5 cm od něj. Táhlo je delší pásek. Označ na něm otvor 1 cm od každého konce. Na stěrači označ osu 1 cm od konce. Další dva otvory měř od osy. Vystřihni čtyři podložky Ø 1 cm z kartonu silného asi 3 mm. 🧑 Dospělý propíchne všechny značky včetně A, B a středů podložek.",
+      "Nalep stupnici",
+      "Vystřihni stupnici ze šablony. Přilep ji na podklad. Křížek stupnice patří přesně na B a její spodní hrana na čáru. 💡 Nemáš tiskárnu? Půjč si úhloměr a polož ho středem na B. Vyznač 70° až 150° ve vzdálenosti 75 mm od B.",
     ]
   - [
-      "Připevni kotouč a stěrač",
-      "Na A polož podložku a na ni střed kotouče. Na B polož podložku a na ni osu stěrače. Prostrč nýty shora. Přidrž hlavy palci a podklad otoč. Rozevři nožky zespodu a přelep je páskou. Vrať podklad na stůl. Kotouč i stěrač se mají točit každý zvlášť. 💡 Drhne? Popros dospělého, ať trochu povolí nožky a znovu je přelepí.",
+      "Vystřihni díly",
+      "Vystřihni díly ze šablony nahrubo. Kotouč, táhlo a stěrač nalep na tenký karton. Čtyři podložky nalep na silný karton. Pak vše vystřihni přesně po čáře. Bez šablony díly narýsuj podle obrázku. Podložka je čtverec 15 × 15 mm.",
     ]
   - [
-      "Připoj táhlo a zkus otočku",
-      "Otoč krajní otvor kotouče doprava. Namiř stěrač nad čáru. Polož podložky na krajní otvor kotouče a bližší otvor stěrače. Na ně polož táhlo. Zasuň nýty shora a nožky rozevři volně. Udělej dvě rysky vedle sebe na okraji kotouče a na podkladu. Zkus celou otočku bez tlačení. Rysky se zase potkají. 🧑 Nýt přendá až při pokusu dospělý. 💡 Táhlo škrtá? Zastav a zkontroluj obě podložky pod táhlem. Volný nýt ukáž dospělému.",
+      "Připrav otvory",
+      "🧑 Dospělý položí díly na silný karton a propíchne šídlem všech 13 křížků, i A a B na podkladu. Potom zkus do každého otvoru zasunout nýt. Točí se v něm lehce?",
     ]
+  - [
+      "Připoj táhlo",
+      "Na krajní otvor kotouče polož podložku a na ni konec táhla. Prostrč nýt shora všemi třemi díly. Druhý konec táhla připoj stejně k prostřednímu otvoru stěrače. To je bližší otvor. Táhlo leží nahoře.",
+    ]
+  - [
+      "Rozevři nožky",
+      "Přidrž hlavičky nýtů a otoč díly rubem nahoru. Na kotouči rozevři nožky do stran, ne ke středu. Na stěrači je rozevři podél jeho délky. Přelep je páskou. Otvor uprostřed kotouče nech volný.",
+    ]
+  - [
+      "Usaď díly na podklad",
+      "Otoč díly táhlem nahoru. Na A polož podložku a na ni střed kotouče. Na B polož podložku a na ni krajní otvor stěrače. Stěrač míří nahoru nad čáru. Prostrč oba nýty shora až skrz podklad.",
+    ]
+  - [
+      "Přelep nožky zespodu",
+      "Přidrž oba nýty a otoč podklad. Rozevři nožky a přelep je páskou. Otoč podklad zpátky. 💡 Drhne kotouč nebo stěrač? Odlep pásku, nožky trochu povol a znovu je přelep.",
+    ]
+  - [
+      "Udělej rysku a zkus otočku",
+      "Natoč kotouč tak, aby táhlo začínalo vpravo od A. Čáru z podkladu protáhni tužkou vlevo na kotouč. To je ryska. Prstem na okraji otoč kotoučem jednou dokola. Ryska se vrátí k čáře. Když se něco zasekne nebo se nýt uvolní, zastav.",
+    ]
+  - [
+      "Přečti úhel",
+      "Toč pomalu. Těsně před obratem stěrač zpomalí. V místě obratu zastav a dívej se přímo shora. Přečti číslo tam, kde pravá hrana stěrače kříží oblouk. Na obrázku je to 115°. Malý dílek je 5°.",
+    ]
+  - [
+      "Přesuň táhlo",
+      "Zespodu odlep pásku u B, narovnej nožky a nýt vytáhni. Zvedni stěrač a stejně uvolni jeho táhlo. Podložku i táhlo přesuň na vzdálenější otvor. Rozevři nožky podél stěrače a přelep je. Pak stěrač znovu upevni na B i s podložkou.",
+    ]
+checks:
+  - [Táhlo škrtá, "Dej podložku pod oba konce táhla. Zmáčknutou vyměň za novou."]
+  - [Kotouč se zasekne, "Nožky míří ke středu. Rozevři je do stran a přelep."]
 craft_title: Díly a stupnice stěrače
 craft_link: Šablona
-craft_hint: Obkresli kotouč, táhlo a stěrač na tenký karton. Čtyři podložky obkresli na silný karton. Přenes křížky. Stupnici vystřihni po obvodu. Přilep ji křížkem na B a spodní hranou na čáru.
+craft_hint: Kotouč, táhlo a stěrač nalep na tenký karton. Čtyři podložky nalep na silný karton. Pak je vystřihni po čáře. Stupnici přilep křížkem na B a spodní hranou na čáru. Křížky ukazují otvory.

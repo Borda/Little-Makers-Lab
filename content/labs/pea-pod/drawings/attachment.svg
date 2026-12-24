@@ -1,27 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="270" height="105" viewBox="0 0 270 105">
-  <title>The seed stalk highlighted on the whole open pod and enlarged beside it</title>
-  <path d="M9 34C25 21 51 18 71 20S111 24 134 34C107 46 72 49 52 47S21 41 9 34Z" fill="#e1ead5" stroke="#a2b998" stroke-width="1.5"/>
-  <path d="M9 60C25 47 51 44 71 46S111 50 134 60C107 72 72 75 52 73S21 67 9 60Z" fill="#e0e9ce" stroke="#a2b998" stroke-width="1.5"/>
-  <path d="M10 60Q6 60 3 57" fill="none" stroke="#a2b998" stroke-width="2.5" stroke-linecap="round"/>
-  <g fill="#c6d6a4" stroke="#9fb07d" stroke-width="1.1">
-    <circle cx="28" cy="60" r="5"/>
-    <circle cx="45" cy="62" r="5.6"/>
-    <circle cx="83" cy="62" r="6"/>
-    <circle cx="102" cy="62" r="5.7"/>
-    <circle cx="119" cy="60" r="4.7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 88" stroke-linecap="round" stroke-linejoin="round">
+  <title>Each pea hangs on its own stalk, enlarged beside the open pod</title>
+  <g transform="translate(0 -7)">
+    <g transform="translate(12 60) scale(0.43)">
+      <g transform="translate(0 0) rotate(-4)">
+        <path d="M0 0C30 -48.0 110 -56.0 180 -53.0S285 -28.0 306 -3.0C270 9.0 100 12.0 0 0Z" fill="#E3EDCF" stroke="#A9BF95" stroke-width="3"/>
+        <path d="M49 -34.0V-30.0" fill="none" stroke="#A9BF95" stroke-width="5"/>
+        <circle cx="49" cy="-19" r="14" fill="#CBDDA6" stroke="#A9BF95" stroke-width="2.4"/>
+        <path d="M184 -44.0V-30.0" fill="none" stroke="#A9BF95" stroke-width="5"/>
+        <circle cx="184" cy="-19" r="14" fill="#CBDDA6" stroke="#A9BF95" stroke-width="2.4"/>
+        <path d="M251 -34.0V-30.0" fill="none" stroke="#A9BF95" stroke-width="5"/>
+        <circle cx="251" cy="-19" r="14" fill="#CBDDA6" stroke="#A9BF95" stroke-width="2.4"/>
+      </g>
+      <g transform="translate(0 0) rotate(4)">
+        <path d="M0 0C30 48.0 110 56.0 180 53.0S285 28.0 306 3.0C270 -9.0 100 -12.0 0 0Z" fill="#E3EDCF" stroke="#A9BF95" stroke-width="3"/>
+        <path d="M83 44.0V30.0" fill="none" stroke="#A9BF95" stroke-width="5"/>
+        <circle cx="83" cy="19" r="14" fill="#CBDDA6" stroke="#A9BF95" stroke-width="2.4"/>
+        <path d="M150 44.0V30.0" fill="none" stroke="#A9BF95" stroke-width="5"/>
+        <circle cx="150" cy="19" r="14" fill="#CBDDA6" stroke="#A9BF95" stroke-width="2.4"/>
+        <path d="M218 44.0V30.0" fill="none" stroke="#A9BF95" stroke-width="5"/>
+        <circle cx="218" cy="19" r="14" fill="#CBDDA6" stroke="#A9BF95" stroke-width="2.4"/>
+      </g>
+      <g transform="translate(0 0) rotate(-4)">
+        <path d="M117 -48L117 -33" fill="none" stroke="#1F6B45" stroke-width="8"/>
+        <path d="M117 -48L117 -33" fill="none" stroke="#F3E7A2" stroke-width="4.6"/>
+        <circle cx="117" cy="-21" r="15" fill="#86BC3C" stroke="#1F6B45" stroke-width="2.2"/>
+        <path d="M115.5 -10.2Q126.3 -12.0 127.5 -22.5" fill="none" stroke="#6A9E2C" stroke-width="3"/>
+        <circle cx="111.75" cy="-26.25" r="3" fill="#D3EE9B" stroke="none" stroke-width="0"/>
+      </g>
+    </g>
+    <path d="M80 27L160 14M80 61L160 92" fill="none" stroke="#1C62A4" stroke-width="1.7"/>
+    <circle cx="65" cy="44" r="21" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+    <circle cx="65" cy="44" r="21" fill="none" stroke="#1C62A4" stroke-width="2.8"/>
+    <path d="M160 14Q200 8 256 14Q251 24 256 34T254 58Q251 74 256 92Q244 87 232 92T208 92T184 92T160 92Q165 78 160 64T161 38Q164 26 160 14Z" fill="#CFE39A" stroke="none" stroke-width="0"/>
+    <path d="M160 14Q200 8 256 14L255 25Q206 19 161 25Z" fill="#6FB24A" stroke="#1F6B45" stroke-width="1.8"/>
+    <path d="M160 14Q164 26 161 38T160 64Q165 78 160 92Q172 97 184 92T208 92T232 92T256 92M256 14Q251 24 256 34T254 58Q251 74 256 92" fill="none" stroke="#4A6273" stroke-width="1.3"/>
+    <path d="M208 20V44" fill="none" stroke="#1F6B45" stroke-width="15"/>
+    <path d="M208 21V46" fill="none" stroke="#F3E7A2" stroke-width="11"/>
+    <circle cx="208" cy="63" r="24" fill="#86BC3C" stroke="#1F6B45" stroke-width="2.2"/>
+    <path d="M205.6 80.3Q222.9 77.4 224.8 60.6" fill="none" stroke="#6A9E2C" stroke-width="3"/>
+    <circle cx="199.6" cy="54.6" r="4.8" fill="#D3EE9B" stroke="none" stroke-width="0"/>
+    <path d="M232 22L232 46M238.2 36.92L232 46L225.8 36.92" fill="none" stroke="#066E69" stroke-width="5"/>
   </g>
-  <path d="M56 46h13v23H56Z" fill="#c4d28e"/>
-  <path d="M63 47v12" fill="none" stroke="#d4ae55" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="63" cy="62" r="6.3" fill="#83ac35" stroke="#436b28" stroke-width="1.4"/>
-  <path d="M72 40 170 15M74 69l96 21" fill="none" stroke="#1b618d" stroke-width="1.7"/>
-  <circle cx="63" cy="55" r="17" fill="none" stroke="#ffffff" stroke-width="5"/>
-  <circle cx="63" cy="55" r="17" fill="none" stroke="#1b618d" stroke-width="2.8"/>
-  <path d="M174 25Q212 15 254 26Q250 32 255 40T253 56Q251 61 255 70Q260 76 254 84Q218 92 174 82Q178 75 173 68T174 51Q176 44 172 37Q170 32 174 25Z" fill="#c4d28e"/>
-  <path d="M174 25Q212 15 254 26M174 82Q218 92 254 84" fill="none" stroke="#4c7348" stroke-width="2.6"/>
-  <path d="M174 25Q170 32 172 37Q176 44 174 51Q169 60 173 68T174 82M254 26Q250 32 255 40T253 56Q251 61 255 70Q260 76 254 84" fill="none" stroke="#647861" stroke-width="1.3"/>
-  <path d="M208 22l1 27 9-1 1-28" fill="#ead17b" stroke="#755631" stroke-width="1.8" stroke-linejoin="round"/>
-  <circle cx="213" cy="58" r="17.5" fill="#83ac35" stroke="#426b2a" stroke-width="2"/>
-  <path d="M203 53q3-6 10-7" fill="none" stroke="#b3cc69" stroke-width="3" stroke-linecap="round"/>
-  <path d="M237 33h-13" stroke="#1b618d" stroke-width="2" stroke-linecap="round"/>
-  <path d="M223 33l6-3v6Z" fill="#1b618d"/>
 </svg>

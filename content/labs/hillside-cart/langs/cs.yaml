@@ -1,46 +1,63 @@
 title: Vozík na svahu
-question: 🔮 Kdy se dodávka dřív překlopí – s nákladem dole, nebo nahoře?
+question: 🔮 Odhadni – Kdy se dodávka překlopí dřív? S nákladem dole, nebo nahoře?
 materials:
-  - item: 📦 Krabička asi 12 × 6 × 5 cm
+  - item: 📦 Krabička
+    detail: asi 12 × 6 × 5 cm
   - item: 🧢 4 stejná víčka
     detail: Ø asi 4 cm
   - item: 🟨 Páska, oboustranná páska
 tools:
-  - item: 🟫 Deska široká 20 cm
-  - item: 📏 Pravítko, tužka, nůžky, fixy
-  - item: 🧱 Guma asi 4 cm dlouhá, utěrka
+  - item: 🟫 Tuhá deska 24 × 20 cm, ✂️ nůžky
+  - item: 📏 Pravítko 20 cm, ✏️ tužka, 🖊️ fixy
+  - item: 🩹 Guma, 📦 krabice mléka, 🛀 malý ručník
 steps:
-  - 🧑 Nech vyříznout otvor podle obrázku. Na plné části boků přilep víčka plochou stranou. Zkus jimi zahýbat.
-  - Označ střed podlahy i střechy. Vlož gumu otvorem. Přilep ji doprostřed podlahy.
-  - Postav vozík podél dolní hrany desky. Přilep tužku k desce těsně k dolním kolům. Za hranu dej utěrku.
-  - 🧑 Dospělý pomalu zvedá horní hranu. Od čela vyhlížej mezeru pod horním kolem. Řekni „Stůj“. U rohu změř svisle výšku desky od země. Po spuštění zkus střechu, pak znovu podlahu.
+  - Nakresli na dlouhý bok krabičky dveře. 🧑 Dospělý je vyřízne. Přilep víčka jako kola. Stojí všechna na stole?
+  - Označ střed podlahy i střechy. Vlož gumu dveřmi a přilep ji na podlahu.
+  - Postav dodávku na desku. Pod kola přilep tužku. Dolní hranu desky přilep k zemi. Připrav ručník a pravítko.
+  - Tipni výšku. Pomalu zvedej horní hranu. Až se zvednou horní kola, zastav. ✅ Odečti výšku. Zkus gumu na střeše a pak znovu dole.
 rows: [Náklad, Můj tip (cm), Výška (cm)]
 variants: [Na podlaze, Na střeše, Znovu dole]
-reason: Vyšší náklad zvedne těžiště. Svislice z něj dřív mine dolní kola, takže se dodávka překlopí už na mírnějším svahu.
-help: Vyřízněte otvor. Dolní hranu nechte na zemi. Na „Stůj“ držte desku bez hnutí. Při skluzu desku položte.
+reason: Náklad na střeše zvedne těžiště (tečku). Na svahu se pak dřív dostane za dolní kola, a tak se dodávka překlopí. Vyšel ti tip? Najdi lampu. Má těžký spodek?
+help: Vyřízněte dveře podle čáry. Zkoušejte na zemi. Víčka a gumu držte dál od dětí do 3 let.
 challenges:
-  - "Zvolej „Stůj!“, když uvidíš mezeru."
-  - "O kolik cm se výšky liší?"
-  - "🧑 Bez gumy. Tipni a změř výšku při první mezeře."
-how: 🛠️ Postav vozík
+  child: Přilep na střechu těžší náklad. Při jaké výšce se dodávka překlopí teď?
+  teen: Náklad zůstane na střeše. Kam ho posuneš, aby dodávka vydržela víc? Tipni a změř.
+easier: Mladší pomocník hlásí „teď!“, když se horní kola zvednou.
+next: Teď čekají dodávku hrboly. Kolik kol se udrží na zemi?
+how: 🛠️ Postav dodávku
 why: 💡 Pochop překlopení
-test: "🧪 Hlídej náklad ve svahu"
+test: "🧪 Zvedej svah"
 improve: 🚀 Vylepši stabilitu
 gap: Šířka desky
 construction:
   - [
-      "Vyznač dveře dodávky",
-      "Uprostřed dlouhého boku nakresli otvor. U čel nech 3 cm kartonu, nahoře a dole 0,5 cm. 🧑 Dospělý vyřízne jen vyznačený obdélník. Na krátké čelo dokresli okno a světla.",
+      "Nakresli dveře",
+      "Nakresli na dlouhý bok krabičky obdélník. Vlevo i vpravo nech 3 cm, nahoře i dole 5 mm. 🧑 Dospělý vyřízne jen obdélník. Na krátké čelo nakresli okno a světla.",
     ]
   - [
-      "Přilep pevná kola",
-      "Na obou bocích označ středy kol 2 cm od čel a 1 cm nad spodkem. Na plochý střed každého víčka nalep čtvereček oboustranné pásky (asi 1,5 cm). Odkryj pásku a přitlač ji na značku. Zkus zahýbat každým víčkem. Drží pevně a všechna dosednou na stůl?",
+      "Označ místa pro kola",
+      "Postav krabičku na dno. Na boku s dveřmi udělej dvě tečky. Každá je 2 cm od kraje a 1 cm nad dnem. Stejné dvě tečky udělej i na druhém dlouhém boku.",
     ]
   - [
-      "Označ dvě místa nákladu",
-      "Na podlaze a střeše najdi pravítkem střed mezi čely i boky. Přilož gumu a vyznač její rohy. Vsuň ji otvorem a přitlač ji na dolní značku kouskem oboustranné pásky.",
+      "Přilep kola",
+      "Na střed ploché strany víčka nalep čtvereček oboustranné pásky. Sloupni papírek. Přilož střed víčka na tečku a přitlač. Tak přilep všechna čtyři víčka. Stojí dodávka na všech kolech?",
     ]
   - [
-      "Upevni zarážku",
-      "Polož vozík podél dolní hrany desky široké 20 cm. Přilep tužku dvěma proužky přes její konce tak, aby se dotýkala obou dolních kol. Za dolní hranu rozlož utěrku.",
+      "Nalož gumu",
+      "Najdi pravítkem střed střechy. Přilož gumu a obkresli její rohy. Stejné značky udělej dveřmi i na podlaze. Zespodu dej na gumu oboustrannou pásku. Vlož ji dveřmi a přitlač na dolní značky.",
     ]
+  - [
+      "Přilep tužku",
+      "Polož desku na zem dlouhou hranou k sobě. To je dolní hrana. Přilep tužku 2 cm od ní. Postav dodávku za tužku, dveřmi k sobě. Dolní kola se tužky dotýkají.",
+    ]
+  - [
+      "Připrav svah a pravítko",
+      "Oba rohy dolní hrany přilep k zemi. Mezi ně rozlož složený ručník. Na plnou krabici mléka přilep pravítko svisle, nulou dolů k zemi. Postav ji za vzdálený krátký konec desky.",
+    ]
+  - [
+      "Zvedej a čti",
+      "Sedni si ke krátkému konci naproti pravítku. Pomalu zvedej horní hranu a sleduj horní kola. Až se zvednou, zastav a desku drž. Dej oči do výšky horního rohu a přečti ji na pravítku. 💡 Dodávka se může svalit na ručník. To nevadí.",
+    ]
+checks:
+  - [Jedno kolo visí ve vzduchu, "Odlep víčko. Přilep ho níž, aby se dotklo stolu."]
+  - [Dodávka sjela a nepřeklopila se, "Desku polož. Přilep oba konce tužky znovu, pevně a těsně ke kolům."]

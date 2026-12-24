@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: forest-sounds
 views:
-  preview: { position: [-2, -15, 58], target: [0, 0, 0], scale: 31, size: [1440, 880] }
-  lab: { position: [0, -17, 58], target: [0, 0, 0], scale: 33, size: [1440, 760] }
+  preview: { position: [-2, -15, 58], target: [-0.6, 0, 0], scale: 43, size: [1440, 880] }
+  lab: { position: [0, -17, 58], target: [-0.6, 0, 0], scale: 47, size: [1440, 760] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: sound-direction
 difficulty: easy
 verification: geometry
 layout: card

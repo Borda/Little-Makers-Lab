@@ -9,7 +9,7 @@ Failure: Raise ValueError if the pin does not fit the bore and eraser, or either
 Used by: The shared Blender studio for model checks and illustrated editions of the weather vane.
 """
 
-from math import isclose, pi
+from math import cos, isclose, pi, sin
 
 import bpy
 from mathutils import Vector
@@ -52,6 +52,20 @@ def _card(name, outline, centre_z, thickness, finish):
     obj = bpy.data.objects.new(name, mesh)
     bpy.context.collection.objects.link(obj)
     return obj
+
+
+def _tape(name, span, centre_z, straw_radius, half_height, finish):
+    """Lay a strip of tape over the front of the straw and down to the card on both sides."""
+    reach = straw_radius + 0.02
+    arc = [(-reach * cos(a), reach * sin(a)) for a in [pi * i / 16 - pi / 2 for i in range(1, 16)]]
+    profile = [(-0.02, -half_height), (-0.02, -reach - 0.12), *arc, (-0.02, reach + 0.12), (-0.02, half_height)]
+    vertices = [(x, y, centre_z + z) for x in span for y, z in profile]
+    n = len(profile)
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], [(i, i + 1, n + i + 1, n + i) for i in range(n - 1)])
+    mesh.update()
+    mesh.materials.append(finish)
+    bpy.context.collection.objects.link(bpy.data.objects.new(name, mesh))
 
 
 def assemble() -> None:
@@ -101,16 +115,24 @@ def assemble() -> None:
         d["card_thickness"],
         gold,
     )
-    # These thin yellow strips show the joins to the back of the straw.
-    for left, right in ((nose_outer + 1.5, nose_inner), (tail_inner + 0.2, tail_outer - 0.2)):
-        box("Tape join", ((left + right) / 2, 0.15, straw_z + 0.16), (right - left, 0.31, 0.13), gold, 0.04)
+    # Pale strips run over the straw and hold it on each card.
+    pale = material("Pale tape", (0.93, 0.84, 0.55), (9, 9, 9), 0.004)
+    _tape("Tape on the arrow", (nose_outer + 1.75, nose_outer + 2.65), straw_z, straw_r, 0.85, pale)
+    _tape(
+        "Tape on the tail",
+        ((tail_inner + tail_outer) / 2 - 0.6, (tail_inner + tail_outer) / 2 + 0.6),
+        straw_z,
+        straw_r,
+        1.2,
+        pale,
+    )
 
     yellow = material("Pencil lacquer", (0.87, 0.48, 0.10), (4, 4, 4), 0.005)
     rubber = material("Pink eraser", (0.65, 0.32, 0.28), (5, 5, 5), 0.005)
     steel = material("Pin", (0.68, 0.75, 0.78), (1, 1, 1), 0, 0.27)
     steel.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.72
     wood_top = eraser_top - d["eraser_height"]
-    wood_bottom = 0.85
+    wood_bottom = 0.3
     _cylinder("Unsharpened pencil", (0, 0, (wood_top + wood_bottom) / 2), pencil_r, wood_top - wood_bottom, yellow)
     _cylinder("Ferrule", (0, 0, wood_top - 0.32), pencil_r + 0.03, 0.65, steel)
     _cylinder("Eraser", (0, 0, eraser_top - d["eraser_height"] / 2), pencil_r, d["eraser_height"], rubber)
@@ -118,14 +140,12 @@ def assemble() -> None:
     _cylinder("Pin head", (0, 0, pin_top + 0.05), 0.15, 0.1, steel)
 
     clay = material("Blue clay", (0.16, 0.27, 0.49), (7, 5, 9), 0.012, 0.79)
-    stand = box(
-        "Clay support",
-        (0, 0, d["stand_height"] / 2),
-        (d["stand_diameter"], 0.78 * d["stand_diameter"], d["stand_height"]),
-        clay,
-        0.85,
-    )
-    stand_top = stand.location.z + stand.dimensions.z / 2
+    stand_top = d["stand_height"]
+    stand = _cylinder("Clay support", (0, 0, stand_top / 2), d["stand_diameter"] / 2, stand_top, clay)
+    edge = stand.modifiers.new("Rounded edge", "BEVEL")
+    edge.width, edge.segments = 0.7, 8
+    for face in stand.data.polygons:
+        face.use_smooth = True
     if not wood_bottom < stand_top < straw_z - tail_h:
         raise ValueError("Embed the pencil in the clay and keep it clear of the vane")
     print(

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: rail-wheels
 views:
-  preview: { position: [24, -48, 39], target: [0, 0, 4], scale: 55, size: [1440, 800] }
-  lab: { position: [17, -48, 41], target: [0, 0, 4], scale: 55, size: [1440, 680] }
-minutes: 20
-age: 6–12
+  preview: { position: [40, -31, 39], target: [0, 0, 3], scale: 55, size: [1440, 800] }
+  lab: { position: [40, -31, 39], target: [0, 0, 3], scale: 66, size: [1440, 680] }
+minutes: 30
+age: 7–12
+next: cornering-wheels
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 cm
 comparison: drawings/offsets.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

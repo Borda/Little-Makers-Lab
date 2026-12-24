@@ -6,17 +6,20 @@ Ages 4–12 with an adult present throughout, about 30 minutes outdoors. How far
 
 Choose a closed, flat area away from traffic, such as a traffic-free yard or an empty court with a mown lawn beside it. Check the rules of the place and the weather first. Stop when the ground is wet or icy, on any slope, or when other people, dogs or vehicles come near. An adult stays with the child the whole time. The child wears a helmet and sturdy closed shoes on every ride.
 
-Supplies: pavement chalk, the child's own balance bike or bicycle, a helmet, sturdy closed shoes, four empty plastic bottles (or four shoes) and a 5 m tape measure.
+Supplies: bright pavement chalk, the child's own balance bike or bicycle, a helmet, sturdy closed shoes, four empty plastic bottles (or four shoes) and a 5 m tape measure.
 
-1. Lay the tape measure straight along the tarmac. Draw a chalk start line at zero and a chalk brake line at 5 m. Stand a bottle at each end of both lines. Keep at least 5 m free past the brake line and about 2 m free on each side.
-2. On the grass beside it, measure 5 m again. Chalk does not show on grass, so mark the start and the brake line with the bottles only.
-3. Predict in steps where the front wheel will stop on each surface. Put the front wheel on the start line. Push off three times with the feet, lift the feet and roll to the brake line. On a balance bike, put both feet down at the line and stop. Balance bikes have no brakes, so the shoes are the brake. On a bicycle with brakes, brake gently with the rear brake only and never pull the front brake hard.
-4. Leave the bike where it stopped. Put a heel on the brake line and walk heel to toe to the point where the front tyre touches the ground, counting the steps. The adult can lay the tape with zero on the line and read the distance in centimetres. Let the same person count every ride.
-5. Ride on tarmac, then on grass, then on tarmac again. The repeat shows how much two rides of the same setting differ.
+1. Put on closed shoes and the helmet and fasten the strap. An adult measures 5 m with the tape on the tarmac and again on the grass while the child holds the start. Keep at least 5 m free past the end of each lane and about 2 m free on each side.
+2. The child draws a chalk start line and a chalk brake line on the tarmac at the two ends of the tape. Chalk does not show on grass, so stand two bottles at the start and two at the brake line there. Put the tape away before any ride and the chalk in a pocket.
+3. Predict in steps where the front wheel will stop on each surface. Put the front wheel on the start line. Push off three times with the feet, lift the feet and roll to the brake line. On a balance bike, put both feet down at the line and stop. The shoes are the brake. On a bicycle with brakes, brake gently with the rear brake only and never pull the front brake hard.
+4. A balance bike has no stand, so mark the stop before leaving it. Hold the handlebar with one hand and lay the chalk beside the point where the front tyre touches the ground. Lay the bike aside.
+5. Put a heel on the brake line and walk heel to toe to the chalk, counting the steps. End with the step that reaches the chalk. For the 7–9 challenge, measure from the line to the chalk in centimetres. Let the same person count every ride.
+6. Ride on tarmac, then on grass, then on tarmac again. The repeat shows how much two rides of the same setting differ.
+
+**Who does what.** The adult chooses the place with the child, measures the two lanes and stays present. The child marks, rides, brakes, marks the stop and counts. A younger helper stands beside the adult, away from the lane, and calls “Stop!” at the brake line. If a small rider stops before the line on grass, move the start to about 3 m from the brake line on both surfaces, so the comparison stays fair.
 
 **Fair test and its limits.** The surface is the only planned change. The bike, rider, shoes, 5 m run-up, three pushes and the stopping moment at the line stay the same. Grass also slows the bike during the run-up, so the child arrives at the line a little slower there. The lab compares the whole ride from the same start on each surface. It does not separate the run-up from the stop. Any difference smaller than one heel-to-toe step can come from the rider, so repeat each surface before drawing a conclusion.
 
-**Why it stops.** The moving bike and rider carry energy of motion. When the feet touch the ground, the soles rub against it and the rubbing takes that energy away, so the bike slows over a distance. On grass the tyres also press into the soft ground, which takes energy from the rolling wheels as well. Whether the shoes grip grass better or worse than tarmac, and which stop is shorter, is for the child to measure. The card names the causes, not the result. A faster arrival needs a much longer stop, because the energy of motion grows with the square of the speed (work–energy theorem, as in Halliday, Resnick and Walker, *Fundamentals of Physics*). The third age challenge therefore changes the run-up to fewer pushes, never more speed.
+**Why it stops.** The moving bike and rider carry energy of motion. When the feet touch the ground, the soles rub against it and the rubbing takes that energy away, so the bike slows over a distance. On grass the tyres also press into the soft ground, which takes energy from the rolling wheels as well. Whether the shoes grip grass better or worse than tarmac, and which stop is shorter, is for the child to measure. The card names the causes, not the result. A faster arrival needs a much longer stop, because the energy of motion grows with the square of the speed (work–energy theorem, as in Halliday, Resnick and Walker, *Fundamentals of Physics*). The third age challenge therefore offers other sturdy shoes or fewer pushes, never more speed.
 
 **Safety.** These rules are repeated on the card and the picture guide. Ride only in a closed, flat area away from traffic and slopes. Wear a helmet on every ride and sturdy closed shoes, because the feet do the braking. An adult is present for the whole activity. Check local rules and the weather, and stop in the wet, on ice or when others come near. With a bicycle, use gentle rear braking only. The helmet is a rule for every ride in this lab.
 
@@ -24,7 +27,7 @@ Supplies: pavement chalk, the child's own balance bike or bicycle, a helmet, stu
 
 ## 📐 Geometry
 
-The [model](scripts/balance_bike_stop.py) reads [centimetres](dimensions.yaml). It lays out a tarmac lane and a grass lane, each with a 500 cm run-up and a 500 cm free stop zone, and places a 12-inch balance bike stopped past the brake line on tarmac. Running `make model balance-bike-stop` measured:
+The [model](scripts/balance_bike_stop.py) reads [centimetres](dimensions.yaml). It lays out a tarmac lane and a grass lane, each with a 500 cm run-up and a 500 cm free stop zone, and places a 12-inch balance bike with its front tyre on the start line on tarmac. Chalk lines mark the tarmac and four bottles mark the grass. Running `make model balance-bike-stop` measured:
 
 | Check                                  | Measured                                | Requirement                                    |
 | -------------------------------------- | --------------------------------------- | ---------------------------------------------- |
@@ -34,11 +37,11 @@ The [model](scripts/balance_bike_stop.py) reads [centimetres](dimensions.yaml). 
 | Seat and handlebar height (cm)         | 38 and 55                               | Handlebar above the seat                       |
 | Handlebar clearance to lane edge (cm)  | 52 each side                            | At least 40 cm                                 |
 | Run-up for 3 pushes of 100 cm (cm)     | 500                                     | At least 386 cm (bike length and three pushes) |
-| Tape measure against stop zone (cm)    | 500 and 500                             | The tape covers the whole stop zone            |
+| Tape against run-up and stop zone (cm) | 500, 500 and 500                        | The tape covers either length                  |
 | Heel-to-toe steps over the stop zone   | 31 at 16 cm feet, 21 at 24 cm feet      | One step resolves about 16–24 cm               |
 | Tyres on the ground                    | Both touch within 0.05 cm, 30 cm across | Both wheels stand on the lane                  |
 
-The two lanes sit 550 cm apart between centres, so their 200 cm side margins meet without overlapping. The opening view shows the bike stopped 140 cm past the line. That position is an illustration, not a measured result.
+The two lanes sit 550 cm apart between centres, so their 200 cm side margins meet without overlapping. The opening view shows the bike laid down with its front wheel at the start line, so it gives no hint of either stop. The model checks the bike upright and then rests it on both tyres and one handlebar grip, because a balance bike has no stand.
 
 The checks establish static fit of the site, the bike and the measuring tape. Speeds, rolling resistance on grass, shoe grip on each surface, the stopping distances and completion by a child need a physical trial. No motion simulation or family results are recorded.
 
@@ -52,6 +55,7 @@ The checks establish static fit of the site, the bike and the measuring tape. Sp
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Wheel size test*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Balance bike stopping distance* and revise the trial heading.
 - Source rolling resistance in sand and rough grass.
 - **v1.0** — Introduce *Balance bike stopping distance* with Czech and English instructions, printable illustrations and a 3D assembly model.

@@ -1,26 +1,47 @@
 title: Teplotní inverze
-question: 🔮 Odhadni – V kterém profilu čekáš teplejší vzduch nad chladnějším?
+question: 🔮 Odhadni – Vzhůru letí tři balony. Který vletí do teplejšího vzduchu?
 materials:
-  - item: 📄 Čtverečkovaný papír
+  - item: 📄 1 čtverečkovaný papír A4
+    detail: čtvereček 5 mm
 tools:
-  - item: ✏️ Tužka
-  - item: 📏 Pravítko
-    alternative: okraj kartonu
+  - item: ✏️ 1 tužka a 📏 1 pravítko
+  - item: 🌈 Červená a modrá pastelka
 steps:
-  - Na papír dej výšku svisle od 0 do 300 m po 100 m. Teplotu dej vodorovně od 8 do 14 °C po 1 °C. Na každé ose dělej stejně dlouhé dílky.
-  - Vyznač čtyři body A a spoj je odspodu. Jako hlasatel označ úsek šikmo vpravo nahoru.
-  - ✅ Zapiš výšky na začátku a konci oteplení a rozdíl teplot. Bez oteplení piš pomlčku.
-  - Vyznač B a C každý do vlastního grafu. Když se otepluje ve dvou sousedních úsecích, počítej je spolu.
-rows: [Profil, Rozmezí (m), Nárůst (°C)]
+  - Do tabulky dole napiš u A, B i C tip ano, nebo ne. Nakresli svislou čáru 4 cm. Vlevo od ní zdola napiš 0, 100, 200 a 300 m.
+  - Najdi let A v tabulce nahoře. Od čáry vybarvi v každé výšce 1 čtvereček za 1 °C.
+  - Zdola spoj konce pruhů. K delšímu pruhu kresli červeně, ke kratšímu modře.
+  - ✅ Leť prstem po barevné čáře od 0 m vzhůru. Zapiš, odkud kam je červená a o kolik °C tam přibylo. Bez červené napiš pomlčku. Nakresli i B a C.
+rows: [Let, Můj tip, "Červená (m, °C)"]
 variants: [A, B, C]
-reason: Když se u země vzduch ochladí, může být výš tepleji. Proto při inverzi může být v údolí chladněji než na svahu.
-help: U stolu pomozte s osami. Údaje slouží k nácviku.
+reason: Kde je čára červená, je výš tepleji. To je inverze. Za jasné noci často země vychladne a ochladí vzduch u sebe. Ten je hustší, proto zůstane dole. V údolí je pak chladněji než výš. Vyšel ti tip?
+help: Zkontrolujte s dítětem první pruh. Teploty letů jsou vymyšlené k nácviku.
+construction:
+  - [
+      "Nakresli čáru",
+      "Papír otoč na výšku. Přilož pravítko 3 cm od levého okraje. Drž ho a nakresli tužkou svislou čáru 4 cm, tedy 8 čtverečků.",
+    ]
+  - [
+      "Napiš výšky",
+      "K dolnímu čtverečku čáry napiš 0. Jeden čtvereček vždy vynech a napiš 100, 200 a 300. Nahoru přidej m jako metry.",
+    ]
+  - [
+      "Vybarvi pruhy",
+      "Začni u 300 m. Každý pruh začíná u čáry. Jeden čtvereček je 1 °C, takže 10 °C je 10 čtverečků. Vybarvi tužkou i ostatní výšky.",
+    ]
+  - [
+      "Spoj konce",
+      "Začni u 0 m a spoj pravé konce pruhů. K delšímu pruhu kresli červeně, ke kratšímu modře. Stejně dlouhé spoj tužkou. Pod grafem vynech 4 čtverečky a nakresli další let.",
+    ]
+checks:
+  - ["Nahoře je 0 m", "Výšky jsou obráceně. Nakresli nový graf a 0 napiš dolů."]
+  - ["Pruh nezačíná u čáry", "Délky nejde porovnat. Nakresli nový graf a každý pruh začni u čáry."]
 challenges:
-  - Ohlas z výtahu nejchladnější patro B.
-  - O kolik °C stoupne B a C?
-  - Tipni nárůst, když změníš jediný bod A. Ověř v °C.
-how: 🛠️ Připrav zápis
-why: 💡 Pochop, co je inverze
-test: 🧪 Porovnej profily
-improve: 🚀 Vylepši porovnání
+  child: O kolik °C se liší nárůst letu B a letu C?
+  teen: Vymysli let D. Opiš let A a změň jednu teplotu. Tipni, zda čára zčervená, a ověř to grafem.
+easier: Nakresli jen let B. Ukaž pruh, který je delší než pruh pod ním.
+next: Co udělá studený vzduch, když narazí na teplý?
+how: 🛠️ Nakresli let
+why: 💡 Pochop inverzi
+test: 🧪 Porovnej tři lety
+improve: 🚀 Vylepši lety
 gap: Výškový krok

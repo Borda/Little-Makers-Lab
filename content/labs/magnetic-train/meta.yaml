@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: magnetic-train
 views:
   preview: { position: [8, -31, 16], target: [0, 0, 2.4], lens: 49, size: [1440, 880] }
   lab: { position: [4, -32, 13], target: [0, 0, 2.2], lens: 48, size: [1440, 630] }
 minutes: 25
 age: 7–12
+next: compass-north
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 cm
 comparison: drawings/pairs.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

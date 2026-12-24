@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linejoin="round" stroke-linecap="round">
+  <title>Two circles for the sides of the spool</title>
+  <circle cx="55.5" cy="55.5" r="55" fill="#CDE9FB" stroke="#153449" stroke-width="0.7"/>
+  <circle cx="55.5" cy="55.5" r="22.5" fill="#FFFFFF" stroke="#1F4E86" stroke-width="0.6"/>
+  <path d="M52.5 55.5h6M55.5 52.5v6" fill="none" stroke="#1F4E86" stroke-width="0.5"/>
+  <circle cx="114.5" cy="159.5" r="55" fill="#CDE9FB" stroke="#153449" stroke-width="0.7"/>
+  <circle cx="114.5" cy="159.5" r="22.5" fill="#FFFFFF" stroke="#1F4E86" stroke-width="0.6"/>
+  <path d="M111.5 159.5h6M114.5 156.5v6" fill="none" stroke="#1F4E86" stroke-width="0.5"/>
+  <g data-role="dimension">
+    <path d="M119.5 .5H169.5V50.5H119.5Z" fill="none" stroke="#153449" stroke-width="0.65"/>
+    <text data-role="measure" x="144.5" y="27.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">5 × 5 cm</text>
+  </g>
+</svg>

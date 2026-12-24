@@ -2,14 +2,14 @@
 
 Purpose: Give the illustrator a model of three equal-size material samples and their shared support.
 Scope: Read centimetres from out/geometry.json in the lab working directory. Keep the samples flat to show the
-    starting position and model the dropper as a rigid prop. The model covers fit and placement.
+    starting position. Measure the dropper upright above each sample, then lay it on the table. The model covers fit and placement.
 Usage: Run make model towel-absorption or make render towel-absorption from the repository root.
 Outputs: Populate the Blender scene with the cup, paper swatch, spare cloth swatches, dropper and lighting.
 Failure: Malformed dimensions and failed mesh checks stop the build before the prepared scene is saved.
 Used by: The local Blender studio and the print illustration workflow for the towel absorbency card.
 """
 
-from math import cos, hypot, isclose, radians, sin, tau
+from math import asin, cos, hypot, isclose, radians, sin, tau
 
 import bpy
 from mathutils import Vector
@@ -121,19 +121,17 @@ def assemble() -> None:
             sample.location = (side * 6.35, side * 0.8, thickness / 2)
             sample.rotation_euler.z = radians(side * 13)
 
-    sheet_top = rim_height + d["samples"]["paper"]
-    tip.location.z = sheet_top + d["drop_height"]
-    grip = material("Teal rubber bulb", (0.012, 0.27, 0.27), (24, 24, 24), 0.002, 0.39)
-    _vessel(
+    # Lay the checked dropper on the table so that nothing in the opening hangs in the air.
+    grip = material("Coral rubber bulb", (0.72, 0.1, 0.06), (24, 24, 24), 0.002, 0.39)
+    bulb = _vessel(
         "Dropper bulb", [(0.19, 3.05), (0.38, 3.24), (0.48, 3.65), (0.45, 4.12), (0.28, 4.42), (0.09, 4.54)], grip
-    ).location.z = tip.location.z
-    water = material("Water droplet", (0.14, 0.56, 0.79), (4, 4, 4), 0, 0.095)
-    water.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = 0.65
-    _vessel("Falling drop", [(0.016, 0), (0.14, 0.065), (0.18, 0.18), (0.1, 0.30), (0.02, 0.42)], water).location.z = (
-        sheet_top + 0.63
     )
+    slope = asin((0.48 - 0.055) / 3.65)
+    for part in (tip, bulb):
+        part.location = (-1.2, -6.4, 0.055)
+        part.rotation_euler.y = tau / 4 - slope
 
-    surface = material("Slate blue table", (0.19, 0.32, 0.42), (10, 10, 10), 0.006, 0.82)
+    surface = material("Pale blue table", (0.4, 0.53, 0.6), (10, 10, 10), 0.006, 0.82)
     box("Table", (0, 0, -1), (100, 100, 2), surface, 0.2)
     target = Vector((0, 0, 4.4))
     light((-12, -9, 18), target, 3500, 14)

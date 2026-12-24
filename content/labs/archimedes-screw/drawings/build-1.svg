@@ -1,16 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linejoin="round" stroke-linecap="round">
-<path d="M40.0 73.9L46.6 67.2L239.5 67.2L249.0 70.1L258.5 77.6L268.0 86.8L277.5 94.3L287.0 97.2L313.6 97.2L313.6 122.8L287.0 122.8L277.5 125.7L268.0 133.2L258.5 142.4L249.0 149.9L239.5 152.8L46.6 152.8L40.0 146.1Z" fill="#EDF6F9" stroke="#153449" stroke-width="3"/>
-<path d="M313.6 94.8L334.5 94.8L334.5 125.2L313.6 125.2Z" fill="#1C62A4" stroke="#153449" stroke-width="2.5"/>
-<path d="M49.5 110.0H234.8" fill="none" stroke="#5A6B78" stroke-width="2.5"/>
-<circle cx="68.5" cy="110.0" r="5" fill="#153449"/>
-<circle cx="106.5" cy="110.0" r="5" fill="#153449"/>
-<circle cx="144.5" cy="110.0" r="5" fill="#153449"/>
-<circle cx="182.5" cy="110.0" r="5" fill="#153449"/>
-<circle cx="220.5" cy="110.0" r="5" fill="#153449"/>
-<path d="M40.0 34V46M40.0 40H68.5M68.5 34V46" fill="none" stroke="#1C62A4" stroke-width="3"/>
-<text x="58.2" y="28.0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">3 cm</text>
-<path d="M68.5 38V50M68.5 44H106.5M106.5 38V50" fill="none" stroke="#1C62A4" stroke-width="3"/>
-<text x="140.5" y="52.0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">4 cm</text>
-<path d="M40.0 168H340.0V186H40.0Z" fill="#F6E7B0" stroke="#153449" stroke-width="2.5"/>
-<path d="M40.0 168V180M49.5 168V174M59.0 168V174M68.5 168V174M78.0 168V174M87.5 168V180M97.0 168V174M106.5 168V174M116.0 168V174M125.5 168V174M135.0 168V180M144.5 168V174M154.0 168V174M163.5 168V174M173.0 168V174M182.5 168V180M192.0 168V174M201.5 168V174M211.0 168V174M220.5 168V174M230.0 168V180M239.5 168V174M249.0 168V174M258.5 168V174M268.0 168V174M277.5 168V180M287.0 168V174M296.5 168V174M306.0 168V174M315.5 168V174M325.0 168V180M334.5 168V174" fill="none" stroke="#153449" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 214" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lay the strip along the bottle and copy five dots onto a straight line, the first 3 cm from the base</title>
+  <path d="M18.0 59.9L20.3 54.1L26.1 51.8L261.6 51.8L267.4 52.7L273.2 55.3L279.0 59.3L284.8 64.4L290.6 70.1L296.4 75.7L302.2 80.8L308.0 84.9L313.8 87.4L319.6 88.3L352.1 88.3L352.1 119.7L319.6 119.7L313.8 120.6L308.0 123.1L302.2 127.2L296.4 132.3L290.6 137.9L284.8 143.6L279.0 148.7L273.2 152.7L267.4 155.3L261.6 156.2L26.1 156.2L20.3 153.9L18.0 148.1Z" fill="#E9F3F9"/>
+  <path d="M27.3 155.0L27.3 142.3L261.6 142.3L302.2 126.0L298.7 131.8L261.6 155.0Z" fill="#CFE1EC"/>
+  <path d="M18.0 59.9L20.3 54.1L26.1 51.8L261.6 51.8L267.4 52.7L273.2 55.3L279.0 59.3L284.8 64.4L290.6 70.1L296.4 75.7L302.2 80.8L308.0 84.9L313.8 87.4L319.6 88.3L352.1 88.3L352.1 119.7L319.6 119.7L313.8 120.6L308.0 123.1L302.2 127.2L296.4 132.3L290.6 137.9L284.8 143.6L279.0 148.7L273.2 152.7L267.4 155.3L261.6 156.2L26.1 156.2L20.3 153.9L18.0 148.1Z" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M352.1 85.4L377.6 85.4L377.6 122.6L352.1 122.6Z" fill="#5FB4EE"/>
+  <path d="M353.2 112.1L376.4 112.1L376.4 121.4L353.2 121.4Z" fill="#3F8FD0"/>
+  <path d="M352.1 85.4L377.6 85.4L377.6 122.6L352.1 122.6Z" fill="none" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M29.6 104.0L250.0 104.0" fill="none" stroke="#153449" stroke-width="2"/>
+  <circle cx="52.8" cy="104" r="4.872" fill="#153449"/>
+  <circle cx="99.2" cy="104" r="4.872" fill="#153449"/>
+  <circle cx="145.6" cy="104" r="4.872" fill="#153449"/>
+  <circle cx="192" cy="104" r="4.872" fill="#153449"/>
+  <circle cx="238.4" cy="104" r="4.872" fill="#153449"/>
+  <rect x="18" y="172" width="232" height="27.84" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M52.8 172.0v27.8M99.2 172.0v27.8M145.6 172.0v27.8M192.0 172.0v27.8M238.4 172.0v27.8" fill="none" stroke="#1C62A4" stroke-width="2.4"/>
+  <path d="M52.8 108V170M99.2 108V170M145.6 108V170M192.0 108V170M238.4 108V170" fill="none" stroke="#9DB9C9" stroke-width="1.4"/>
+  <g data-symbol="supplies/pen" transform="translate(274.4 68) scale(1.3 1.3)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
+</g>
+</g>
+<!-- end supplies/pen -->
+  </g>
+  <g data-role="dimension">
+    <path d="M18 38L52.8 38M18 32L18 44M52.8 32L52.8 44" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="40" y="26" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">3 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M52.8 38L99.2 38M52.8 32L52.8 44M99.2 32L99.2 44" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="114" y="26" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">4 cm</text>
+  </g>
 </svg>

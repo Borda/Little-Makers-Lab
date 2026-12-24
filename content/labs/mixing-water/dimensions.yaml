@@ -3,9 +3,10 @@ inner_radius: 3.2
 height: 9.5
 base: 0.35
 wall: 0.26
-source_offset: [6.8, 3.7]
-mixing_offset: [0.0, -4.4]
-tray: [25, 20]
+# Places along the tray: jugs 1 and 2, then cups A, B and C.
+row: [-16.5, -8.9, -0.7, 7.9, 16.5]
+row_depth: 1.8
+tray: [43, 20]
 probe_length: 7.4
 probe_radius: 0.12
 housing: [8.8, 1.9, 0.65]

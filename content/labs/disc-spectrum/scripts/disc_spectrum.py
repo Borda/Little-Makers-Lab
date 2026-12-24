@@ -9,7 +9,7 @@ Failure: Raise ValueError before saving if a trial misses its support or the tab
 Used by: Standalone lab, chapter and book builds through the shared studio.
 """
 
-from math import asin, cos, isclose, pi, sin
+from math import asin, atan2, cos, degrees, isclose, pi, sin
 
 import bpy
 from mathutils import Vector
@@ -17,31 +17,64 @@ from studio import box, dimensions, light, material
 
 
 def _disc_material():
-    """Give the silver face an illustrative sector of separated colours."""
-    surface = material("Pressed CD face", (0.48, 0.55, 0.62), (42, 42, 42), 0.0007, 0.23)
+    """Give the silver face one illustrative wedge of colours, red by the hub and violet by the rim nearest the
+    child."""
+    surface = material("Pressed CD face", (0.48, 0.55, 0.62), (42, 42, 42), 0.0007, 0.18)
     tree = surface.node_tree
     shader = tree.nodes["Principled BSDF"]
-    shader.inputs["Metallic"].default_value = 0.54
+    shader.inputs["Metallic"].default_value = 0.2
+    # A bright room would wash the bands out, so the face reflects little of it.
+    shader.inputs["Specular IOR Level"].default_value = 0.2
     coords = tree.nodes.new("ShaderNodeTexCoord")
     separate = tree.nodes.new("ShaderNodeSeparateXYZ")
-    ramp = tree.nodes.new("ShaderNodeValToRGB")
-    tree.links.new(coords.outputs["Generated"], separate.inputs[0])
-    tree.links.new(separate.outputs["X"], ramp.inputs[0])
-    stops = [
-        (0.0, (0.48, 0.55, 0.68, 1)),
-        (0.37, (0.72, 0.80, 0.95, 1)),
-        (0.50, (0.38, 0.26, 0.86, 1)),
-        (0.60, (0.06, 0.64, 0.92, 1)),
-        (0.68, (0.09, 0.82, 0.49, 1)),
-        (0.75, (0.98, 0.88, 0.15, 1)),
-        (0.83, (0.95, 0.29, 0.13, 1)),
-        (1.0, (0.62, 0.68, 0.73, 1)),
-    ]
-    ramp.color_ramp.elements[0].color = stops[0][1]
-    ramp.color_ramp.elements[-1].color = stops[-1][1]
-    for location, colour in stops[1:-1]:
-        ramp.color_ramp.elements.new(location).color = colour
-    tree.links.new(ramp.outputs[0], shader.inputs["Base Color"])
+    tree.links.new(coords.outputs["Object"], separate.inputs[0])
+
+    def compute(operation, first, second):
+        node = tree.nodes.new("ShaderNodeMath")
+        node.operation = operation
+        for socket, value in zip(node.inputs, (first, second), strict=False):
+            if isinstance(value, (int, float)):
+                socket.default_value = value
+            else:
+                tree.links.new(value, socket)
+        return node.outputs[0]
+
+    def ramp(source, stops):
+        node = tree.nodes.new("ShaderNodeValToRGB")
+        node.color_ramp.elements[0].position, node.color_ramp.elements[0].color = stops[0]
+        node.color_ramp.elements[-1].position, node.color_ramp.elements[-1].color = stops[-1]
+        for position, colour in stops[1:-1]:
+            node.color_ramp.elements.new(position).color = colour
+        tree.links.new(source, node.inputs[0])
+        return node.outputs[0]
+
+    x, y = separate.outputs["X"], separate.outputs["Y"]
+    radius = compute("SQRT", compute("ADD", compute("MULTIPLY", x, x), compute("MULTIPLY", y, y)), 0)
+    bands = ramp(
+        compute("DIVIDE", radius, 6),
+        [
+            (0.36, (0.90, 0.12, 0.06, 1)),
+            (0.50, (0.98, 0.30, 0.02, 1)),
+            (0.61, (0.98, 0.72, 0.03, 1)),
+            (0.72, (0.03, 0.60, 0.20, 1)),
+            (0.84, (0.03, 0.36, 0.92, 1)),
+            (0.97, (0.28, 0.10, 0.78, 1)),
+        ],
+    )
+    silver, clear, rim = (0.34, 0.41, 0.49, 1), (0.72, 0.80, 0.84, 1), (0.16, 0.22, 0.28, 1)
+    face = ramp(
+        compute("DIVIDE", radius, 6),
+        [(0.0, clear), (0.30, clear), (0.31, rim), (0.33, rim), (0.34, silver), (1.0, silver)],
+    )
+    angle = compute("ABSOLUTE", compute("ARCTAN2", y, x), 0)
+    white, black = (1, 1, 1, 1), (0, 0, 0, 1)
+    wedge = compute("MULTIPLY", ramp(angle, [(0.30, white), (0.44, black)]), compute("GREATER_THAN", radius, 2.1))
+    mix = tree.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    tree.links.new(face, mix.inputs[6])
+    tree.links.new(wedge, mix.inputs[0])
+    tree.links.new(bands, mix.inputs[7])
+    tree.links.new(mix.outputs[2], shader.inputs["Base Color"])
     return surface
 
 
@@ -76,8 +109,47 @@ def _disc(d):
     return disc
 
 
+def _glare_angle(disc, d) -> float:
+    """Return the smallest angle between the eye and the mirrored lamp over the coloured face."""
+    angles = []
+    for x in (-5, -3, 3, 5):
+        point = disc.matrix_world @ Vector((x, 0, d["disc_thickness"]))
+        normal = disc.matrix_world.to_3x3() @ Vector((0, 0, 1))
+        rays = [Vector((at[0], 0, at[1])) - point for at in (d["lamp_at"], d["eye_at"])]
+        lamp, eye = (atan2(ray.x, ray.z) - atan2(normal.x, normal.z) for ray in rays)
+        angles.append(degrees(eye + lamp))
+    return min(angles)
+
+
+def _ready_supports(d, card) -> None:
+    """Stand both layered supports beside the disc, clear of its rim."""
+    width, depth = d["support_width"], d["support_depth"]
+    x = d["disc_radius"] + 1 + width / 2
+    for height, y in zip(d["heights"][1:], (-depth / 2 - 0.6, depth / 2 + 0.6), strict=True):
+        layers = round(height / 0.25)
+        for layer in range(layers):
+            z = (layer + 0.5) * height / layers
+            box("Card layer", (x, y, z), (width, depth, height / layers - 0.02), card, 0.02)
+
+
+def _arrow(d) -> None:
+    """Lay the tape on the face with its drawn arrow pointing at the colour band."""
+    length, width = d["tape"]
+    x, top = d["arrow_at"], d["disc_thickness"]
+    tip = -1.5
+    if (x + width / 2) ** 2 + (tip - length) ** 2 > d["disc_radius"] ** 2:
+        raise ValueError("The tape must fit on the disc")
+    tape = material("Yellow paper tape", (0.95, 0.6, 0.12), (30, 30, 30), 0.001)
+    ink = material("Marker ink", (0.01, 0.03, 0.06), (30, 30, 30), 0)
+    box("Tape", (x, tip - length / 2, top + 0.01), (width, length, 0.02), tape, 0)
+    box("Arrow shaft", (x, tip - length / 2, top + 0.025), (0.12, 1.5, 0.01), ink, 0)
+    for side in (-1, 1):
+        head = box("Arrow head", (x + side * 0.18, tip - 0.44, top + 0.025), (0.12, 0.6, 0.01), ink, 0)
+        head.rotation_euler.z = side * pi / 5
+
+
 def assemble() -> None:
-    """Check all lifts and illustrate the middle setting."""
+    """Check all lifts and illustrate the flat start with both supports ready."""
     d = dimensions()
     disc = _disc(d)
     radius = d["disc_radius"]
@@ -89,7 +161,7 @@ def assemble() -> None:
     if not flat == 0 < middle < high < radius + support_at:
         raise ValueError("The three lifts must begin at zero and fit the disc")
     card = material("Stacked kraft support", (0.56, 0.28, 0.11), (7, 7, 47), 0.015)
-    for height in (flat, high, middle):
+    for height in (high, middle, flat):
         angle = asin(height / (radius + support_at))
         disc.rotation_euler.y = -angle
         disc.location.z = radius * sin(angle)
@@ -111,9 +183,15 @@ def assemble() -> None:
                 max(v.z for v in corners), contact.z, abs_tol=1e-5
             ):
                 raise ValueError("Card must meet the tilted underside at its inner edge")
-            if height != middle:
-                bpy.data.objects.remove(block, do_unlink=True)
-        print(f"CD {2 * radius:g} cm, lift {height:g} cm, table contact {front:.5g} cm")
+            bpy.data.objects.remove(block, do_unlink=True)
+        glare = _glare_angle(disc, d)
+        if glare < d["glare_margin"]:
+            raise ValueError(f"The lamp mirrors into the eye at the {height:g} cm lift")
+        print(
+            f"CD {2 * radius:g} cm, lift {height:g} cm, table contact {front:.5g} cm, eye {glare:.0f} degrees off the glare"
+        )
+    _ready_supports(d, card)
+    _arrow(d)
     desk = material("Deep peacock tabletop", (0.047, 0.18, 0.23), (7, 9, 15), 0.004)
     box("Table", (0, 0, -1), (100, 100, 2), desk, 0.07)
     light((-5, 6, 18), (0, 0, 0), 3600, 10)

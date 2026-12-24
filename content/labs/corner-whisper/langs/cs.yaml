@@ -1,27 +1,48 @@
 title: Šeptanda za roh
-question: 🔮 Odhadni – Rozumíš za rohem lépe s hadicí, nebo bez ní?
+question: 🔮 Odhadni – Kolik slov ze 3 projde za roh s hadicí a kolik bez ní?
 materials:
   - item: 📄 1 list papíru
 tools:
-  - item: 🌀 Čistá suchá hadice
+  - item: 🌀 1 čistá suchá hadice
     detail: asi 2 m
     alternative: čistá odpojená hadice vysavače
-  - item: 📦 Velká krabice a tužka
+  - item: ✏️ 1 tužka
 steps:
-  - 🧑 S dospělým ohni hadici kolem rohu krabice na nízkém stole. Ohyb ani konce nezmáčkni.
-  - Vyber slova jako hesla pro výpravu. Napiš 6 tajných dvouslabičných slov. Oba si najděte místo na šířku dlaně od otvoru.
-  - Zašeptej. Posluchač slovo zopakuje. 🧑 Dospělý odsune hadici. Oba se vraťte na svá místa. Zašeptej jiné slovo stejně tiše.
-  - ✅ Vrať hadici na místo. Zkus celkem 3 dvojice. Ve druhé začni bez hadice. Zapiš 1 za správné slovo, jinak 0.
+  - Napiš 6 tajných slov po dvou slabikách. Polož hadici na zem kolem rohu zdi.
+  - Sedněte si ke zdi, každý na jednu stranu rohu. Drž konec hadice 2 cm od pusy. Kamarád drží druhý 2 cm od ucha.
+  - Zapiš na papír tip. Zašeptej slovo do hadice, nikdy nekřič. Kamarád ho zopakuje.
+  - Položte konce na zem. Vsedě zašeptej jiné slovo stejně tiše. ✅ Zapiš 1 za správné slovo, jinak 0. Hrajte 3 dvojice, druhou začněte bez hadice.
 rows: [Dvojice, S hadicí, Bez hadice]
 variants: [1, 2, 3]
-reason: Stěny hadice odrážejí šepot zpátky dovnitř, a tak ho vedou kolem rohu. Stejně fungují mluvicí trubky na hřišti.
-help: Poslouchat může i dospělý. Zkoušejte mimo průchod. Jen šeptejte. Ústa ani uši se otvorů nedotýkají. Při hluku počkejte.
+reason: Bez hadice se šepot rozběhne do stran. Stěny hadice ho odrážejí dovnitř, a tak ho vedou za roh. Vyšel ti tip? Na hřišti hledej mluvicí trubky.
+help: Vyberte tichý roh mimo průchod a čistou hadici. Zůstaňte poblíž. Hadice nepatří kolem krku. Do ní se nekřičí ani nefouká.
 challenges:
-  - Vyber heslo. Ukaž cestu k uchu.
-  - Sečti správná slova v obou sloupcích.
-  - 🧑 Tipni skóre při menším ohybu. Šeptej tiše jako dřív.
+  child: Sečti správná slova v obou sloupcích. O kolik se liší?
+  teen: Zvětši mezeru u pusy i u ucha na šířku dlaně. Tipni a ověř, kolik ze 3 slov teď projde hadicí.
+easier: Mladší dítě uslyší v hadici jméno hračky a ukáže na ni.
+next: Hadice vedla šepot. Co udělá velká zeď s tlesknutím?
 how: 🛠️ Připrav cestu za roh
 why: 💡 Pochop vedení zvuku
 test: 🧪 Porovnej slova
 improve: 🚀 Zkus víc
 gap: Délka hadice, asi
+construction:
+  - [
+      "Polož hadici",
+      "Najdi roh zdi, třeba v chodbě, nebo roh velké skříně. Polož hadici na zem kolem něj. Na obou stranách rohu má ležet stejně dlouhý kus. Ohyb nech oblý, ať se hadice nezlomí.",
+    ]
+  - [
+      "Schovejte se za roh",
+      "Vezmi si papír se slovy a tužku. Sedni si ke zdi asi 60 cm od rohu. Kamarád si sedne stejně daleko na druhé straně. Vidíte na sebe? Posuňte se oba blíž ke zdi.",
+    ]
+  - [
+      "Drž konec hadice",
+      "Drž otvor 2 cm před pusou. Kamarád drží druhý otvor 2 cm od ucha. Hadice se nesmí dotknout pusy ani ucha. Šeptej jen dechem. Do hadice nikdy nekřič ani nefoukej.",
+    ]
+  - [
+      "Střídej pořadí",
+      "Pro každé šeptání vyber nové slovo. Dvojice 1 a 3 začni s hadicí, dvojici 2 bez ní. Bez hadice nechte oba konce ležet na zemi. Seďte pořád na stejném místě a šeptej stejným směrem. Když je hluk, počkejte. Po hře hadici ukliďte, ať nikdo nezakopne.",
+    ]
+checks:
+  - ["Kamarád pozná vše i bez hadice", "Šeptej ještě tišeji. Vymysli 6 nových slov a začni znovu."]
+  - ["Hadice se zlomila", "Odsuň ohyb dál od rohu, až bude zase oblý. Pak začni znovu."]

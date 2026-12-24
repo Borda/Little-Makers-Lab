@@ -1,5 +1,5 @@
 title: Kladka na prádlo
-question: 🔮 Odhadni – Za který konec zatáhneš, aby se ponožka vrátila k tobě?
+question: 🔮 Odhadni – Za který konec zatáhneš, aby ponožka přijela k tobě?
 materials:
   - item: 🧶 Hladký provázek
     detail: 50 cm
@@ -7,43 +7,46 @@ materials:
   - item: 🧷 1 kolíček na prádlo
     detail: 6 cm
 tools:
-  - item: 🥛 1 hladký plastový kelímek
-    detail: dno 7 cm
+  - item: 🥛 1 pevný hladký kelímek
+    detail: dno 7 cm
   - item: 📏 Pravítko
     alternative: metr
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka a 📄 papírek na vzkaz
 steps:
-  - 🧑 Dospělý drží kelímek. Přilož provázek těsně zezadu ke dnu.
-  - "Polož konce na stůl vedle sebe stejně daleko od kelímku. Připni ponožku zvenku doprostřed pravé části. Ponožka nese zprávu."
-  - Tipni směr. Nejdřív netahej. Pak přitáhni levý konec o 3 cm. Druhý nech volně klouzat.
-  - Před pravým tahem zase přilož provázek ke dnu a srovnej konce. Táhni stejně. ✅ Po každém pokusu zapiš šipku nebo 0.
-rows: [Tah, Můj tip, Pohyb ponožky]
-variants: [Bez tahu, Levý konec, Pravý konec]
-reason: Vyšel ti tip? Kelímek obrací provázek, takže když jeden konec táhneš k sobě, druhý se vzdaluje. U šňůry na prádlo provázek obrací otočné kolečko.
-help: Doma přidržujte kelímek. Provázek držte dál od krku. Při zadrhnutí ho pusťte. Po hře ho ukliďte.
+  - Postav kelímek na stůl. Veď provázek těsně zezadu kolem dna. Oba konce polož stejně daleko k sobě.
+  - Polož ponožku vpravo od provázku. V půlce pravé části sevři kolíčkem lem i provázek.
+  - Tipni směr. Jednou rukou přitlač kelímek shora. Druhou přitáhni levý konec o 3 cm. ✅ Vždy zapiš šipku nebo 0.
+  - Srovnej konce a zkus pravý. Zase je srovnej a jemně táhni oba jednou rukou. Když provázek vázne, pusť ho.
+rows: [Konec, Můj tip, Pohyb ponožky]
+variants: [Levý, Pravý, Oba naráz]
+reason: Vyšel ti tip? Kelímek obrací provázek. Jeden konec jede k tobě, a druhý proto od tebe. Oba naráz nemohou. Šňůru na prádlo obrací kolečko. Zkus i nohu stolu.
+help: Buďte u stolu. Provázek držte dál od krku a batolat. Při zadrhnutí ho pusťte. Po hře ho ukliďte.
 challenges:
-  - "Ponožka přijela? Vyřiď zprávu."
-  - "Porovnej dráhu ruky a kolíčku."
-  - "Vrať ponožku. Tipni a změř posun při tahu 2 cm."
+  child: Změř, o kolik cm popojel kolíček. Porovnej to s tahem ruky.
+  teen: Připni ponožku vlevo. Který konec ji přitáhne teď? Tipni a ověř.
+easier: Nakresli vzkaz, schovej ho do ponožky a ukaž, kam jede.
+next: Provázek jezdil tam a zpět. Teď ho veď za roh.
 how: 🛠️ Postav model kladky
 why: 💡 Pochop změnu směru
 test: 🧪 Vyzkoušej oba konce
 improve: 🚀 Vylepši pokus
-gap: Délka tahu
+gap: Šířka dna
 construction:
   - [
-      "Připrav stůl",
-      "Rozlož na hladkém stole 50 cm provázku bez uzlů. Změř dno kelímku napříč přes střed. Má mít 7 cm. Postav kelímek dnem na stůl dál od sebe.",
-    ]
-  - [
       "Obtoč dno zezadu",
-      "🧑 Dospělý drží kelímek. Prostředek provázku polož na stůl za kelímek. Veď konce kolem dna k sobě, jeden zleva a druhý zprava. Nekřiž je.",
+      "Postav kelímek na hladký stůl dál od sebe. Prostředek provázku polož za něj. Jeden konec veď k sobě zleva, druhý zprava. Nekřiž je. Zatáhni za oba, až provázek těsně obejme dno. Leží konce stejně daleko od tebe?",
     ]
   - [
-      "Přilož ponožku",
-      "Přilož provázek těsně k zadní straně dna. Polož oba konce na stůl stejně daleko od kelímku. Malou ponožku rozlož vpravo od provázku. Lem dej k polovině pravého úseku a špičku natoč k sobě.",
+      "Připni ponožku",
+      "Ponožku polož vpravo, špičkou k sobě. Lem přisuň k půlce pravé části provázku. Kolíček polož mezi obě části a stiskni ho. Čelistmi sevři provázek i lem, jako v kroužku. Levé části ani kelímku se nedotýká.",
     ]
   - [
-      "Sevři lem i provázek",
-      "Stiskni kolíček mezi oběma úseky provázku. Jeho čelistmi vpravo sevři provázek i lem. Zkontroluj, že se kolíček nedotýká levé části ani kelímku.",
+      "Zatáhni podle pravítka",
+      "Nulu na pravítku přilož ke konci provázku. Jednou rukou tlač kelímek shora ke stolu. Druhou táhni konec k sobě, až dojede k číslu 3. Zastav. Druhý konec nech volný. Podívej se na ponožku. Zapisuj jen pohyb k sobě a od sebe, ne do strany. Provázek nikdy nedávej kolem krku ani prstů.",
+    ]
+checks:
+  - [Za kelímkem je mezera, "Zatáhni za oba konce, až provázek těsně obejme dno. Srovnej je a zkus to znovu."]
+  - [
+      Kolíček narazil do kelímku,
+      "Přestaň táhnout. Srovnej konce a připni ponožku dál od kelímku, do půlky pravé části.",
     ]

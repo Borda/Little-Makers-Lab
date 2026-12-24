@@ -1,46 +1,47 @@
 title: Cesta sousta jícnem
-question: 🔮 Odhadni – Jak daleko do kopce dostaneš míček stiskem ponožky?
+question: 🔮 Odhadni – Jak daleko do kopce vytlačíš míček ukrytý v ponožce?
 materials:
   - item: 🧦 1 dlouhá pružná ponožka
-    detail: asi 35 cm
+    detail: asi 35 cm
   - item: ⚽ 1 měkký pěnový míček
-    detail: Ø 6 cm
-    alternative: svinutá malá ponožka stejné velikosti
+    detail: Ø 6 cm
+    alternative: stejně velká svinutá ponožka
+  - item: ⭐ 1 samolepka
+    alternative: kousek papírové pásky
 tools:
-  - item: 📏 1 pravítko
+  - item: 📚 Stoh knih
+    detail: 15 cm, 2 těžké knihy navíc
+  - item: 📏 1 pravítko a ✏️ tužka
     alternative: metr
 steps:
-  - 🧑 Dej střed míčku 6 cm od lemu. Popros dospělého, ať drží ponožku rovně se špičkou 15 cm nad lemem.
-  - Vyber zastávku pro míček. Tipni výsledek pro každý řádek. ⏳ Na pokus máš 6 s. Pomalu počítej do šesti.
-  - Stiskni látku dvěma prsty těsně za míčkem. Před ním ji nech volnou. Další stisk znovu za míčkem.
-  - ✅ Změř a zapiš vzdálenost středu od lemu. Vrať míček na start. Sklon neměň.
-rows: [Stisky, Tip (cm), Výsledek (cm)]
+  - Vlož míček do ponožky a nalep start. Zatiž špičku na stohu a lem na stole. Napni ponožku.
+  - Zapiš do tabulky svůj tip pro každý řádek.
+  - Stiskni ponožku dvěma prsty těsně za míčkem na straně lemu. Povol. Další stisk dej zase těsně za něj. U řádku Žádný počkej ⏳ 6 s.
+  - ✅ Změř a zapiš cestu od samolepky ke středu míčku. Vrať míček pod samolepku a zkus další řádek.
+rows: [Stisky, Tip (cm), Cesta (cm)]
 variants: [Žádný, Jeden, Tři]
-reason: Za soustem se jícen stáhne, před ním povolí. Tahle vlna se jmenuje peristaltika a posouvá sousto do žaludku.
-help: U stolu držte oba konce. Míček patří jen do modelu. Při zaseknutí nebo drolení skončete.
+reason: Prsty zúžily ponožku za míčkem, a tak ho vytlačily dopředu. Když svačíš, svaly v jícnu se za soustem stáhnou a před ním povolí. Vlna stisků, peristaltika, ho posune do žaludku. Vyšel ti tip?
+help: Zkontrolujte, že stoh stojí pevně. Míček nepatří do pusy. Když se drolí, vyměňte ho za svinutou ponožku.
+easier: Polož ponožku na stůl a protlač míček až ke špičce.
+next: Sousto je v žaludku. Co ho čeká v záhybech střeva?
 challenges:
-  - Ukaž, odkud míček pošleš dál.
-  - O kolik cm dojel dál po třech stiscích?
-  - Tipni posun za 6 s. S dospělým zkus tři stejné stisky bez sklonu. Měř od startu.
+  child: Kolik cm je mezi výsledkem jednoho a tří stisků?
+  teen: Zatiž špičku na stole místo na stohu. Tipni a změř cestu po třech stiscích.
 how: 🛠️ Připrav model jícnu
 why: 💡 Pochop pohyb sousta
 test: 🧪 Vyzkoušej stisky
 improve: 🚀 Vylepši pokus
-gap: Špička nad lemem
+gap: Stoh knih
 construction:
   - [
-      "Narovnej ponožku",
-      "Rozlož na stůl pružnou ponožku dlouhou asi 35 cm. Lem dej vlevo, špičku vpravo. Přilož k míčku pravítko. Přes střed má měřit 6 cm.",
+      "Vlož míček a nalep start",
+      "Zatlač míček lemem dovnitř a polož ponožku na stůl. Přilož nulu pravítka ke kraji lemu. Posuň střed míčku k 10 cm. Přímo nad něj nalep na ponožku samolepku. Tady je start.",
     ]
+  - ["Zatiž špičku", "Srovnej knihy do stohu vysokého 15 cm. Polož na něj 4 cm špičky. Na špičku polož těžkou knihu."]
   - [
-      "Vlož míček",
-      "🧑 S dospělým roztáhni otvor u lemu. Vsuň měkký míček dovnitř a nech lem sklouznout za něj. Pokud míček vázne nebo se drolí, skončete.",
+      "Zatiž lem a napni ponožku",
+      "Polož druhou těžkou knihu na 3 cm lemu. Přitlač ji a posuň od stohu, až bude ponožka rovná. Vrať míček pod samolepku. Mezi knihu a míček se vejdou dva prsty.",
     ]
-  - [
-      "Najdi start",
-      "Přilož nulu pravítka k otevřenému kraji ponožky. Přes látku nahmatej míček. Posuň ho tak, aby střed vyboulení ležel u značky 6 cm.",
-    ]
-  - [
-      "Zvedni špičku",
-      "🧑 Dospělý drží oba konce rovně, špičku 15 cm nad lemem. Zkontroluj start ještě jednou podél ponožky. Za míčkem na straně lemu nech místo pro dva prsty.",
-    ]
+checks:
+  - ["Špička sklouzla ze stohu", "Vrať na stoh 4 cm špičky. Dej na ni těžší knihu. Napínej ponožku jen zlehka."]
+  - ["Stisk míčkem nepohnul", "Dej prsty blíž, až se míčku dotknou. Potom stiskni celou ponožku."]

@@ -4,21 +4,23 @@ materials:
   - item: 📄 2 listy tenkého papíru A4
     alternative: odřezky
 tools:
-  - item: 🥣 Miska (asi 12 cm), tužka a zrcátko
-  - item: ✂️ Nůžky pro dospělého
+  - item: 🥣 Miska široká asi 12 cm, tužka, pravítko
+  - item: ✂️ Nůžky s kulatou špičkou
+  - item: 🪞 Nerozbitné zrcátko dlouhé aspoň 12 cm
 steps:
-  - 🧑 U stolu obkresli 3 kruhy podle misky. Popros dospělého, ať je vystřihne.
-  - Kruhy přelož napůl. Podle obrázků slož z půlkruhů výseče 90°, 60° a 30°.
-  - 🧑 Vyznač stejné V uprostřed každého oblouku, asi 2 cm hluboké. Dospělý ho vystřihne všemi vrstvami.
-  - 🧑 Zapiš tipy a rozlož vločky. Ukaž přehyb. Dospělý na něm podrží zrcátko. Každou osu, kde odraz doplní vločku, počítej jednou.
+  - Misku dnem nahoru třikrát obkresli na papír. Kruhy vystřihni a přelož napůl.
+  - Jeden půlkruh nech. Druhý přelož napůl na čtvrtinu. Třetí slož na třetiny, vznikne šestina.
+  - Doprostřed každého oblouku nakresli stejné V, hluboké 2 cm. Vystřihni ho všemi vrstvami.
+  - Rozlož vločky. Tipni, na kolika čarách (osách) je zrcátko doplní. ✅ Postav zrcátko přes střed a otoč ho o půl otáčky. Každou osu obtáhni a spočítej.
 rows: [Přeložení, Můj tip, Zrcadlové osy]
-variants: [90° · čtvrtina, 60° · šestina, 30° · dvanáctina]
-reason: Obě strany přehybu dostanou stejný zářez, protože leží na sobě. Přehyb je proto zrcadlová osa. Šestina kruhu se zopakuje šestkrát, jako u mnoha vloček.
-help: Vystřihněte kruhy i zářezy. Když papír klouže, zastavte a srovnejte vrstvy.
+variants: [Půlka kruhu, Čtvrtina kruhu, Šestina kruhu]
+reason: Na přehybu ležely obě strany na sobě. Jeden střih v nich udělal stejný zářez, a tak odraz sedí. Také V má obě strany stejné, proto osa vede i jeho středem. Sedí tvůj tip? Stejně vznikne řada papírových panáčků.
+help: Zkontrolujte, že nůžky mají kulatou špičku a zrcátko nemá ostré hrany. Buďte při stříhání poblízku.
 challenges:
-  - Ukaž divákovi zářez v odrazu.
-  - O kolik os má vločka z 30° víc než ta z 60°?
-  - 🧑 Tipni neshody mimo přehyb. Dospělý otočí zrcátko kolem středu. Spočítej je.
+  child: O kolik os se liší vločka ze čtvrtiny a vločka z šestiny?
+  teen: Ze čtvrtého kruhu slož čtvrtinu a přelož ji ještě jednou. Tipni počet os a ověř ho.
+easier: Začni jen půlkruhem. Najdi zrcátkem jedno místo, kde odraz sedí.
+next: Vločka se opakuje dokola. Jak se opakuje vzor v řadě?
 how: 🛠️ Slož papírové vločky
 why: 💡 Pochop zrcadlení
 test: 🧪 Najdi zrcadlové osy
@@ -26,18 +28,20 @@ improve: 🚀 Vylepši vločku
 gap: Průměr kruhu asi
 construction:
   - [
-      "Připrav tři půlkruhy",
-      "🧑 Obkresli třikrát okraj misky. Dospělý vystřihne tři kruhy. Každý přelož napůl. Srovnej obloukové okraje obou vrstev.",
+      "Slož půlku, čtvrtinu a šestinu",
+      "Přelož kruhy napůl, okraj přesně na okraj. První půlkruh odlož. Druhý přelož ještě jednou. Na třetím ohni od středu rovné hrany jeden roh šikmo nahoru a druhý přes něj. Až tři díly lícují, přehyby přitlač.",
     ]
   - [
-      "Slož tři různé výseče",
-      "První půlkruh přelož napůl. U druhého přidrž střed rovné hrany. Od něj ohni levý roh šikmo doprava, pravý přes něj doleva. Než přehyby přitlačíš, srovnej tři vrstvy přesně na sebe. Třetí půlkruh slož stejně a přehni ještě napůl.",
+      "Vystřihni stejná V",
+      "Nakresli V doprostřed oblouku. U okraje je široké 15 mm a špička leží 2 cm od okraje. Drž vrstvy pevně u sebe a stříhej od okraje ke špičce, z obou stran. Totéž udělej na všech třech dílech.",
     ]
   - [
-      "Vystřihni tři stejné zářezy",
-      "🧑 Na oblouk každé výseče nakresli jedno V, asi 2 cm hluboké. Nech V uprostřed oblouku. Dospělý je vystřihne všemi vrstvami. Na každé složené výseči zbude jeden zářez.",
+      "Postav zrcátko a otáčej",
+      "Rozlož vločku na stůl. Postav zrcátko hranou na přehyb přes střed. Dívej se zepředu do zrcátka. Vypadá vločka celá? Otáčej zrcátkem kolem středu a zastav, kdykoli odraz znovu sedí. Malý posun nevadí.",
     ]
+checks:
   - [
-      "Postav zrcátko na přehyb",
-      "🧑 Vločku rozlož a polož naplocho. Dospělý postaví zrcátko hranou na přehyb přes střed. Hrana má sahat od kraje ke kraji. Podívej se šikmo shora ze strany, kam míří zrcadlová plocha. Zkus tak všechny přehyby.",
+      "Jedna vrstva kouká ven",
+      "Přehyby ještě nemačkej. Papír povol, posuň rohy a srovnej okraje. Potom teprve přitlač.",
     ]
+  - ["Vločka v zrcátku je moc dlouhá", "Zrcátko stojí mimo střed. Posuň jeho hranu na místo, kde se přehyby kříží."]

@@ -5,8 +5,8 @@ wall: 0.55
 floor: 0.30
 rim_height: 1.10
 die_edge: 2
-record_width: 11
-record_depth: 14
+record_width: 21
+record_depth: 29.7
 paper_thickness: 0.04
-# Visible top-face pairs for the comparison, plus one individual roll.
+# Top-face pairs whose fit is checked. The first pair is the roll shown in the opening.
 faces: [[3, 5], [5, 3], [2, 4]]

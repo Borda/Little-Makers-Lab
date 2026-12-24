@@ -1,16 +1,16 @@
 # 🎲 Adding the scores of two dice
 
-Which sum will turn up most often? For this [chapter 12 card](../../../OUTLINE.md), take running tallies at 12, 24 and 36 valid rolls. Allow about 20 minutes for ages 7–12 with help on the first few sums.
+Which sum will turn up most often? For this [chapter 12 card](../../../OUTLINE.md), take running tallies at 12, 24 and 36 valid rolls. Allow about 20 minutes for ages 7–12. A child of 7 can do the whole activity; an adult may help with the first few sums.
 
 ## 🧪 Family trial
 
-Use two standard six-sided dice. Different colours make it easier to tell 1 + 6 from 6 + 1 when listing pairs. Keep the same dice and rimmed tray on a level indoor table. If either die escapes or rests at an angle, retrieve it and reroll both. Make one tally mark for the sum of the two top faces. At each checkpoint record all tied leaders and their count. Keep small dice away from small children. [American Academy of Pediatrics, Choking Prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx)
+Use two standard six-sided dice. Different colours make it easier to tell 1 + 6 from 6 + 1 when listing pairs. Keep the same dice and rimmed tray on a level indoor table. If either die escapes or rests at an angle, retrieve it and reroll both. Make one tally mark for the sum of the two top faces. At each checkpoint record all tied leaders and their count. The opening shows only the first mark, so it does not give the answer away. Keep small dice away from small children. [American Academy of Pediatrics, Choking Prevention](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx)
 
-A given total can come from several ordered pairs. Of the 36 equally likely pairs from two fair, independently rolled dice, six make 7 and one makes 12. The diagram shows that swapping the colours of 3 and 5 gives two ways to reach 8. Even with 36 rolls the observed leader can differ from 7. [NRICH, Two Dice](https://nrich.maths.org/problems/two-dice) · [NRICH, A Bit of a Dicey Problem](https://nrich.maths.org/problems/bit-dicey-problem)
+A given total can come from several ordered pairs. Of the 36 equally likely pairs from two fair, independently rolled dice, six make 7 and one makes 12. The diagram shows the six pairs for 7 beside the single pair for 12, with blue always first. Our own count of the 36 pairs gives four pairs for a total of 5, and differences of 0 to 5 in 6, 10, 8, 6, 4 and 2 pairs, for checking the two challenges. Even with 36 rolls the observed leader can differ from 7. [NRICH, Two Dice](https://nrich.maths.org/problems/two-dice) · [NRICH, A Bit of a Dicey Problem](https://nrich.maths.org/problems/bit-dicey-problem)
 
 ## 📐 Geometry
 
-The [model](scripts/dice_sums.py) checks faces 5 + 3, 2 + 4 and 3 + 5. Both 2 cm dice rested on the floor and remained 2.86 cm apart across the tray. All 21 pips on each die fit inside the rounded edges. The 11 × 14 cm tally sheet sits outside the tray, with space for the illustrated 36 marks. These are sample measurements. The model establishes no rolling behaviour, fairness or trial duration. A physical and child trial are pending.
+The [model](scripts/dice_sums.py) checks faces 5 + 3, 2 + 4 and 3 + 5. Both 2 cm dice rested on the floor and remained 2.86 cm apart across the tray. All 21 pips on each die fit inside the rounded edges. The A4 tally sheet sits outside the tray. It holds the numbers 2 to 12 in rows 22.5 mm apart and the first mark beside 8, the sum of the roll shown. These are sample measurements. The model establishes no rolling behaviour, fairness or trial duration. A physical and child trial are pending.
 
 ## 🧰 Supplies
 
@@ -26,6 +26,7 @@ Estimated extra cost is CZK 0 with borrowed board-game dice and pencil, a scrap 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Dice without a champion*. Redraw the illustrations in the shared style. Revise the question, steps, supplies and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Adding the scores of two dice* and revise the trial instructions.
 - **v1.1** — Add checked dice sources and explain why 7 comes up more often than 12.
 - **v1.0** — Reuse shared 3D helpers for mesh measurements after modifiers.

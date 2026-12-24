@@ -1,21 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316" stroke-linecap="round" stroke-linejoin="round">
-<rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
-<path d="M1 270H599V315H1Z" data-map="hide" fill="#EFD9B4"/>
-<path d="M1 270H599" fill="none" stroke="#925932" stroke-width="3"/>
-<path d="M131 206V194A119 119 0 0 1 369 194V206" fill="none" stroke="#153449" stroke-width="14" stroke-linecap="round"/>
-<path d="M131 206V194A119 119 0 0 1 369 194V206" fill="none" stroke="#9BD3E3" stroke-width="11" stroke-linecap="round"/>
-<path d="M101.25 270L126.75 227.5V193.5H135.25V227.5L160.75 270Z" fill="#F0533D" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M114.638 268L124.2 230.5" fill="none" stroke="#FF8D78" stroke-width="3" stroke-linecap="round"/>
-<path d="M339.25 270L364.75 227.5V193.5H373.25V227.5L398.75 270Z" fill="#F0533D" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M352.637 268L362.2 230.5" fill="none" stroke="#FF8D78" stroke-width="3" stroke-linecap="round"/>
-<path d="M120 206H142V223H120Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
-<path d="M358 206H380V223H358Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
-<path d="M438 280H586L576 308H428Z" fill="#FFFAEF" stroke="#153449" stroke-width="3"/>
-<path d="M444 289H580M440 298H572" fill="none" stroke="#153449" stroke-width="2"/>
-<path d="M470 312L560 292" fill="none" stroke="#FAC151" stroke-width="7"/>
-<path d="M560 292L572 289" fill="none" stroke="#153449" stroke-width="4"/>
-<circle cx="56" cy="292" r="22" fill="#4A5560" stroke="#153449" stroke-width="3"/>
-<circle cx="56" cy="292" r="16" fill="#FFFAEF" stroke="#153449" stroke-width="2"/>
-<path d="M56 292V280M56 292L64 297" fill="none" stroke="#153449" stroke-width="3"/>
-<path d="M52 268H60V272H52Z" fill="#BC3B25" stroke="#153449" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>The finished funnel stethoscope on a table with paper, pencil and stopwatch</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="16" fill="#EFD9B4"/>
+  <g>
+    <path d="M20.0 283L50.0 233L50.0 193L60.0 193L60.0 233L90.0 283Z" fill="#9C2F22" stroke="#9C2F22" stroke-width="4"/>
+    <path d="M20.0 283L50.0 233L50.0 193L60.0 193L60.0 233L90.0 283Z" fill="#F0533D" stroke="#F0533D" stroke-width="0.1"/>
+    <path d="M56.5 233L60.0 233L90.0 283L70.75 283Z" fill="#CF3D2A" stroke="#CF3D2A" stroke-width="0.1"/>
+    <path d="M50.0 233L60.0 233" fill="none" stroke="#9C2F22" stroke-width="1.5"/>
+  </g>
+  <g>
+    <path d="M270.0 283L300.0 233L300.0 193L310.0 193L310.0 233L340.0 283Z" fill="#9C2F22" stroke="#9C2F22" stroke-width="4"/>
+    <path d="M270.0 283L300.0 233L300.0 193L310.0 193L310.0 233L340.0 283Z" fill="#F0533D" stroke="#F0533D" stroke-width="0.1"/>
+    <path d="M306.5 233L310.0 233L340.0 283L320.75 283Z" fill="#CF3D2A" stroke="#CF3D2A" stroke-width="0.1"/>
+    <path d="M300.0 233L310.0 233" fill="none" stroke="#9C2F22" stroke-width="1.5"/>
+  </g>
+  <g>
+    <path d="M55 223V173A125 125 0 0 1 305 173V223" fill="none" stroke="#1F4E86" stroke-width="14"/>
+    <path d="M55 223V173A125 125 0 0 1 305 173V223" fill="none" stroke="#76BBD2" stroke-width="10"/>
+    <g transform="translate(-1 -1)">
+      <path d="M55 223V173A125 125 0 0 1 305 173V223" fill="none" stroke="#A9DBE8" stroke-width="6.2"/>
+    </g>
+  </g>
+  <rect x="47" y="208" width="16" height="20" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="297" y="208" width="16" height="20" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="440" y="118" width="210" height="148" rx="3" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M452 168H638M452 216H638" fill="none" stroke="#A9BCC7" stroke-width="2"/>
+  <g data-symbol="supplies/pencil" transform="translate(520 205) rotate(40) scale(1.9 1.9)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
+</g>
+</g>
+<!-- end supplies/pencil -->
+  </g>
+  <g data-symbol="scene/stopwatch" transform="translate(545 32) scale(1.15 1.15)">
+<g transform="translate(-32 -5)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="28" y="5" width="8" height="6" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+<rect x="29.5" y="10" width="5" height="5" rx="0" fill="#A9BBC6" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M48 15L52 19" fill="none" stroke="#0B5A55" stroke-width="4.4"/>
+<circle cx="32" cy="37" r="22.5" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+<path d="M53.6 38A21.6 21.6 0 0 1 16 51.4A25 25 0 0 0 53.6 38Z" fill="#2E968B"/>
+<circle cx="32" cy="37" r="16.5" fill="#FFFAEF" stroke="#0B5A55" stroke-width="1.7"/>
+<path d="M32 23.5V25M45.5 37H44M32 50.5V49M18.5 37H20" fill="none" stroke="#2E968B" stroke-width="2.4"/>
+<path d="M32 37V26" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+<circle cx="32" cy="37" r="2.6" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+</g>
+<!-- end scene/stopwatch -->
+  </g>
 </svg>

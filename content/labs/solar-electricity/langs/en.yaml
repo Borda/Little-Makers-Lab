@@ -1,44 +1,28 @@
 title: Solar power station
-question: 🔮 Predict – Will you see the digit with half the cell covered?
+question: 🔮 Predict – What happens to the 8 on the display when you cover half the cell?
 materials:
-  - item: 📦 Strip of opaque cardboard
-    detail: wider than the cell
+  - item: 📦 Empty tea box
+    detail: thin card
 tools:
-  - item: 🔆 Solar-only calculator
-    alternative: sample drawings
-  - item: ✏️ Pencil
+  - item: 🔢 Solar calculator
+    alternative: toy, watch it move
+  - item: ✂️ Scissors, ruler, pencil
 steps:
-  - "🧑 Use steady light at a closed window. Type 8. Pick a reading spot."
-  - Cover only the dark solar strip as shown in A–C. Keep the calculator still.
-  - Wait 5 s after each change. Did the light change? Repeat the whole series.
-  - ✅ Record when you can read 8. Without a calculator, read A–C and label it as a sample.
-rows: [Uncovered, Prediction, "Can I read 8?"]
-variants: [A · All, B · Half, C · None]
-reason: The cell turns light into electricity. Cover it and it makes less, so the display may go out. A bigger solar panel makes more electricity.
-help: Check the manual for solar-only power. Keep the case shut. Use a dry surface away from mains power.
+  - Draw and cut out a 10 × 2 cm strip. Put the calculator on a dry table at a closed window.
+  - Find the dark cell with its sections. Type 8. Blank? Press ON or go nearer the window, but never look at the Sun. Then keep the calculator still.
+  - Write guesses, then fill in row A. For B, hold the strip on the left. Cover half the sections, not the display. ⏳ Count slowly to 5.
+  - ✅ Can you see 8? Write yes or no. Lift the strip off and type 8 again. For C, cover the whole cell and count. Sun gone in? Restart at A.
+rows: [Uncovered, Guess, "Can I see 8?"]
+variants: [A · Whole cell, B · Half, C · None]
+reason: The cell turns light into electricity. The strip stops the light, so the cell makes less electricity. With too little, the display loses its digit. Were you right? A shaded roof solar panel makes less too.
+help: Check that the calculator has no battery. It goes out with its cell covered. Keep it shut, dry and away from sockets.
 challenges:
-  - "Call when the signal disappears."
-  - "When can you last read the 8?"
-  - "Predict when 8 returns. Same light. Wait 5 s."
+  child: Cover one section at a time, then count to 5. How many are left when 8 vanishes? Compare two tries.
+  teen: Type 8. Cover half another way, so part of every section shows. Keep the display clear. Guess, then compare with B.
+easier: Type 8 and lay the strip over the whole cell. What does the display do?
+next: Light ran the display. Now darken one with glasses.
 how: 🛠️ Prepare the shade
 test: 🧪 Cover the cell
-why: 💡 Learn how light powers the display
+why: 💡 Learn what feeds the display
 improve: 🚀 Refine your test
-gap: Sample drawings
-construction:
-  - [
-      "Find the cell",
-      "🧑 An adult checks the manual for solar-only power. Find the display and a dark strip divided into sections nearby. This is the cell. Without a calculator, find them in sample A.",
-    ]
-  - [
-      "Lay the card on",
-      "Lay the card by the cell with its right edge at the right end of the cell. It must be a little longer and taller. Mark the card at the left end of the cell.",
-    ]
-  - [
-      "Find halfway",
-      "Fold the card so its right edge meets the mark. The fold is halfway along the cell. Unfold it and trace the fold in pencil. Line the fold up with the left edge of the cell and the card covers half.",
-    ]
-  - [
-      "Set up the start",
-      "🧑 With an adult, put the calculator on a dry table in steady light by a closed window. Slide the card left. Can you see the whole cell and display? Keep your hand’s shadow off the cell.",
-    ]
+gap: Strip length

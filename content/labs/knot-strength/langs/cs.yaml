@@ -3,22 +3,26 @@ question: 🔮 Odhadni – Který uzel se rozváže, když jemně zatáhneš za 
 materials:
   - item: 🧶 3 stejné nepružné provázky
     detail: po 25 cm
+  - item: 🟨 Lepicí páska
+    detail: 3 proužky 1 × 3 cm
 tools:
   - item: 📏 Pravítko
   - item: ✂️ Nůžky pro dospělého
+  - item: ✏️ Tužka
 steps:
-  - 🧑 Popros dospělého o tři stejně dlouhé kusy. Z prvního udělej očko a provlékni jím konec (1).
-  - U druhého provlékni očkem jen přehyb konce (2). Třetí uvaž stejně jako druhý.
-  - Vyber uzel na dárek. Na stole jemně táhni za volné konce. Při rozvázání či napnutí přestaň.
-  - ✅ Zapiš, který uzel drží a který povolil. Dopadly oba pokusy s přehybem stejně?
-rows: [Provlékni, Můj tip, "Drží?"]
-variants: [Konec, Přehyb, Přehyb znovu]
-reason: Šel očkem celý konec, nebo přehyb? Celý konec očko drží a uzel se stáhne, přehyb se z očka vytáhne zpátky a uzel povolí. Stejně se rozváže mašle na tkaničce.
-help: Připravte krátké kusy. Dohlédněte na jemný tah na stole. Provázek držte dál od krku.
+  - 🧑 Dospělý nastříhá provázky a pásku. Každému provázku ovin páskou jeden konec.
+  - Na prvním udělej očko. Protáhni jím celý konec s páskou.
+  - Na druhém prostrč očkem jen přehyb. Páska zůstane venku. Třetí uvaž stejně jako druhý.
+  - U každého uzlu si tipni. Na stole jemně táhni za oba konce od sebe. Přestaň, když se rozváže nebo stáhne. Provázek drž dál od krku. ✅ Zapiš, které uzly drží. Který uzel dáš na dárek?
+rows: [Očkem prošel, Můj tip, "Drží?"]
+variants: [Celý konec, Přehyb, Přehyb znovu]
+reason: Vyšel ti tip? Tahem očko sevře celý konec, a tak uzel drží. Přehyb ale tah vytáhne z očka zpátky. Očko nemá co sevřít, a tak se uzel rozváže. Stejně rozvážeš mašli na tkaničce.
+help: Nastříhejte krátké kusy provázku a pásku. Dohlédněte na jemný tah na stole. Provázek držte dál od krku.
+easier: Mladší pomocník zatáhne za oba konce a ohlásí, co uzel udělal.
+next: Uzly už umíš. Teď uvaž smyčku, která se nezmenší.
 challenges:
-  - Ohlas, zda uzel na dárku drží.
-  - Kolik uzlů s přehybem povolilo?
-  - Tipni výsledek uzlu ze silnějšího provázku. Táhni stejně.
+  child: Změř provázek s uzlem, který drží. O kolik centimetrů je kratší než bez uzlu?
+  teen: Prostrč přehybem ještě konec s páskou. Tipni, co se změní. Pak táhni stejně jemně.
 how: 🛠️ Uvaž uzly
 why: 💡 Pochop, jak uzel povolí
 test: 🧪 Zkus, který drží
@@ -26,18 +30,32 @@ improve: 🚀 Vyzkoušej další uzly
 gap: Délka provázku
 construction:
   - [
-      "Překřiž konce",
-      "🧑 Dospělý připraví tři provázky po 25 cm. Na stole ohni první do oblouku. Pravý konec veď přes levý směrem doleva. Uprostřed nech velké očko.",
+      "Označ konce páskou",
+      "🧑 Dospělý ustřihne tři provázky po 25 cm a tři proužky pásky 1 × 3 cm. Jeden konec každého provázku ovin proužkem. Pásku pevně přimáčkni. Zbylý konec nech bez pásky.",
     ]
   - [
-      "Provlékni celý konec",
-      "Konec, který je na křížení nahoře, zasuň pod levý bok očka. Vytáhni ho očkem nahoru celý. Uzel zatím neutahuj. Oba konce zůstaly volné.",
+      "Udělej očko",
+      "Polož provázek na stůl. Ohni ho do velkého očka. Konec s páskou polož přes provázek. Páska teď leží nahoře.",
+    ]
+  - [
+      "Protáhni celý konec",
+      "Konec s páskou zasuň pod bližší bok očka. Uvnitř očka ho vytáhni nahoru a polož přes protější bok. Celá páska je venku z očka. Uzel zatím neutahuj.",
+    ]
+  - [
+      "Na druhém udělej přehyb",
+      "Vezmi druhý provázek a udělej stejné očko. Konec s páskou ohni zpátky podél provázku. Vznikne přehyb. Drž ho mezi prsty blízko ohybu.",
     ]
   - [
       "Prostrč jen přehyb",
-      "Na druhém provázku začni stejně. Horní konec přehni zpět. Pod levý bok očka a nahoru do něj prostrč jen ohyb. Špičku nech venku vedle druhého konce.",
+      "Přehyb zasuň pod bližší bok očka a uvnitř ho vytáhni nahoru. Páska zůstane venku. Třetí provázek uvaž stejně jako druhý.",
     ]
   - [
-      "Porovnej tři uzly",
-      "Třetí uzel uvaž s přehybem jako druhý. Polož je vedle sebe. U prvního vyčnívá z očka konec, u dalších dvou smyčka. Najdi vždy oba volné konce, za které budeš tahat.",
+      "Táhni za oba konce",
+      "Polož uzel na stůl. Jednou rukou chyť konec s páskou, druhou konec bez pásky. Táhni pomalu od sebe. Stejně jemně zkus všechny tři uzly.",
     ]
+checks:
+  - [
+      "Konec leží jen na očku",
+      "Konec nešel pod bok očka, a tak uzel nevznikl. Zasuň ho pod bližší bok a uvnitř očka ho vytáhni nahoru.",
+    ]
+  - ["Očkem prošla i páska", "Vytáhni konec s páskou zpátky. V očku nech jen přehyb."]

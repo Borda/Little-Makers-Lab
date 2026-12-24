@@ -1,27 +1,66 @@
 title: Světelná stopa
-question: 🔮 Odhadni – Jak bude samolepka vypadat po zhasnutí, když část zakryješ?
+question: 🔮 Odhadni – Posvítíš na napůl zakrytou samolepku. Co uvidíš potmě?
 materials:
-  - item: 📦 Krabice od bot a karton 5 × 6 cm
-  - item: 🔳 Svíticí samolepka Ø 4 cm
+  - item: 📦 Krabice od bot s víkem
+  - item: 📦 Tenký karton
+    detail: 5 × 6 cm
+    alternative: krabice od cereálií
+  - item: ⭐ Svíticí samolepka
+    detail: Ø 4 cm
   - item: 🟨 Lepicí páska
 tools:
   - item: 🔦 Bílá LED baterka
-  - item: ⏳ Minutka
+  - item: 🕒 Minutka
+  - item: 📏 Pravítko 20 cm
+  - item: ✂️ Nůžky a ✏️ tužka
 steps:
-  - Nalep samolepku na dno krabice. Zakryj půlku kartonem. Vnější okraj kartonu přilep jako klapku.
-  - 🧑 Dospělý zhasne. Odklop klapku. ⏳ Počkej, až obě půlky zhasnou. Přitiskni klapku. Sviť shora ze 15 cm ⏳ 60 s.
-  - Vyber půlku jako noční značku. Vypni baterku. Odklop karton potmě. Porovnej půlky hned, po ⏳ 10 a 30 s.
-  - ✅ Popiš jas půlek. Před každým pokusem počkej, až obě zhasnou.
-rows: [Od zhasnutí, Levá, Pravá]
-variants: [Hned, 10 s, 30 s]
-reason: Osvětlená půlka přijme energii ze světla a vydává ji postupně jako slabý svit. Podobně svítí ručičky některých hodinek.
-help: Použijte běžnou LED baterku. Miř jen na dno. V šeru zůstaň sedět. Čas hlásí dospělý bez rozsvícení.
+  - Nalep samolepku na dno. Půlku zakryj kartonem a jeho vnější kraj přilep. Máš klapku.
+  - Zavři víko ⏳ 10 min. Nakresli tipy. 🧑 Dospělý zatemní pokoj. Vsedě sundej víko a zvedni klapku. Jsou obě půlky tmavé?
+  - Přitiskni klapku. Sviť shora z 15 cm ⏳ 60 s, ne do očí. Když baterka oslní nebo hřeje, zhasni.
+  - Zhasni a zvedni klapku. Počítej nahlas a dívej se hned, u 10 a u 30. ✅ Rozsviť a nakresli, co svítilo.
+rows: [Po zhasnutí, Můj tip, Výsledek]
+variants: [Hned, Po 10 s, Po 30 s]
+reason: Světlo baterky dodá odkryté půlce energii. Samolepka ji potmě pomalu vydává, a proto svítí. Pod karton světlo nedošlo. Vyšel ti tip? Najdi hodinky, kterým svítí ručičky.
+help: Samolepka musí po zhasnutí svítit sama, odrazka nestačí. Než zatemníte, ukliďte cestu. Laser sem nepatří.
 challenges:
-  - Ohlas, kdy noční značka zhasne.
-  - S dospělým změř dobu, kdy ještě svítí.
-  - Tipni jas po 10 s. Začni po vyhasnutí. Sviť jen 30 s ze stejných 15 cm.
+  child: Po ztmavnutí polož místo klapky klíč. Jakou stopu uvidíš?
+  teen: Po ztmavnutí sviť z 15 cm kratší dobu. Tipni a ověř jas po 10 s.
+easier: Dospělý svítí. Ty potmě zvedneš klapku a ukážeš, co vidíš.
+next: Samolepka svítí i bez baterky. Co udělá fólie?
 how: 🛠️ Připrav klapku
 test: 🧪 Porovnej půlky
 why: 💡 Pochop svit
 improve: 🚀 Vylepši pokus
 gap: Doba svícení
+construction:
+  - [
+      "Připrav karton a samolepku",
+      "Narýsuj na karton obdélník 5 × 6 cm a vystřihni ho. Samolepku přitiskni doprostřed dna krabice. Drží celá naplocho?",
+    ]
+  - [
+      "Přilep klapku",
+      "Polož karton tak, aby jeho delší kraj vedl středem samolepky. Protější kraj přilep páskou ke dnu. Zkus klapku zvednout a zase položit. Zakrývá přesně půlku?",
+    ]
+  - [
+      "Nacvič výšku",
+      "Baterka je zhasnutá. Postav pravítko na dno. Sklíčko baterky zvedni ke značce 15 cm. Kolik tvých dlaní je mezi krajem krabice a baterkou? Zapamatuj si to a pravítko vyndej.",
+    ]
+  - [
+      "Nech samolepku ztmavnout",
+      "Klapka leží. Zavři víko a nastav minutku na 10 min. Zatím nakresli tři tipy do tabulky. Vybarvi v kolečku, co bude svítit.",
+    ]
+  - [
+      "Zkontroluj tmu",
+      "Posaď se ke krabici a vezmi si baterku i minutku. 🧑 Dospělý zatemní pokoj. Sundej víko a zvedni klapku. Jsou obě půlky stejně tmavé? Teprve pak pokračuj.",
+    ]
+  - [
+      "Posviť na samolepku",
+      "Polož klapku. Nastav a spusť minutku na 60 s. Jednou rukou klapku přitiskni, druhou sviť rovně dolů z 15 cm, než minutka zazvoní. Nikdy se nedívej do baterky. Když oslní nebo hřeje, hned zhasni.",
+    ]
+  - [
+      "Zvedni klapku a porovnej",
+      "Zhasni baterku a hned zvedni klapku. Co vidíš? Počítej pomalu nahlas. Všimni si půlek u čísla 10 a u čísla 30. Pak rozsviť a nakresli výsledky vedle tipů.",
+    ]
+checks:
+  - ["Obě půlky svítí už před pokusem", "Zavři víko na dalších 10 min. Když svítí dál, nech krabici zavřenou přes noc."]
+  - ["Klapka se zvedá", "Světlo leze pod karton. Přitiskni klapku na dno a sviť rovně shora."]

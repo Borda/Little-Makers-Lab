@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>The cards touch at one joint</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(45 60) scale(1.35)">
+    <rect x="0" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M68 5V50H5" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="72" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M140 5V50H77" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="153" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M221 5V50H158" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="57" y="7" width="30" height="40" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="133.5" y="7" width="30" height="40" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,26 +1,27 @@
 title: Souboj předpovědí
-question: 🔮 Odhadni – Která předpověď bude nejčastěji nejvýš 2 °C od měření?
+question: 🔮 Odhadni – Která předpověď bude nejčastěji blízko měření?
 materials:
-  - item: 📄 1 proužek papíru
-    detail: na zakrytí řádku
+  - item: 📄 1 papírek z bločku
+    detail: 9 × 9 cm
 tools:
   - item: ✏️ 1 tužka
     alternative: pastelka
 steps:
-  - Přehni proužek. Zakryj spodní řádek s nejvyššími teplotami každého dne.
-  - Zvol favorita. Tipni 0 až 3 body pro každou předpověď A, B a C.
-  - Odkryj měření. V každém sloupci spočítej rozdíly mezi předpověďmi a měřením.
-  - ✅ Dej 1 bod za rozdíl nejvýš 2 °C. Sečti body ze tří dnů zvlášť pro A, B a C.
-rows: [Předpověď, Tip bodů, Body z 3]
+  - Uhlaď proužek na řádku s teploměrem, ať nevykukuje číslo. A, B a C jsou cvičné předpovědi.
+  - Blízko znamená 0, 1 nebo 2 °C od měření. Kolikrát bude která předpověď blízko? Do sloupce Můj tip napiš ke každé 0 až 3.
+  - Posuň proužek směrem ke dni 7, až vykoukne jedno měření. Spočítej stupně mezi ním a A, pak B a C.
+  - ✅ Je předpověď blízko? Dej jí čárku do sloupce Body. Odkryj další den. Nakonec čárky sečti. Vyšel ti tip?
+rows: [Předpověď, Můj tip, Body ze 3]
 variants: [A, B, C]
-reason: Předpověď je tip na zítřek, měření ukáže, co se opravdu stalo. Porovnávej je pro stejný den a místo. Která vyhrála?
-help: U stolu pomozte s prvním rozdílem. Od většího čísla odečtěte menší.
+reason: Počítač počítá předpověď v mobilu z dnešních měření. Vzduch se mění a malá chyba může narůst, takže předpověď občas mine. Jeden zásah může být náhoda, proto sčítáš tři dny.
+help: Než dítě stránku uvidí, přeložte papírek třikrát na dlouhý proužek a zakryjte jím řádek s teploměrem.
 challenges:
-  - Ohlas první bod svého favorita.
-  - Kde je největší chyba v °C?
-  - Tipni vítěze bez prostředního dne. Přepočítej.
+  child: Najdi největší chybu A a největší chybu B. O kolik °C se liší?
+  teen: Dej bod jen za 0 nebo 1 °C. Napiš nový tip vedle starého a přepočítej.
+easier: Vyber si jednu předpověď a počítej body jen pro ni.
+next: Teplotu znáš. A kolik nebe zakrývají mraky?
 how: 🛠️ Zakryj měření
-why: 💡 Pochop pořadí
-test: 🧪 Porovnej tipy
+why: 💡 Pochop body
+test: 🧪 Porovnej předpovědi
 improve: 🚀 Vylepši bodování
-gap: Denní maxima
+gap: Nejvyšší teploty dne v

@@ -1,26 +1,29 @@
 title: Potravní síť z provázků
-question: 🔮 Odhadni – Kolik cest vede v síti od trávy k sově?
+question: 🔮 Odhadni – Ze sítě zmizí myš. Kolik cest zbude od trávy k sově?
 materials:
-  - item: 📄 4 kartičky
-    detail: asi 5 × 5 cm
+  - item: 📄 2 listy papíru A4
+    detail: kartičky, šipky, cesty
   - item: 🧶 Provázek
-    detail: 5 kusů po 12 cm
-  - item: 🟨 Páska a papír na šipky i cesty
+    detail: asi 50 cm
+  - item: 🟨 Lepicí páska
 tools:
-  - item: ✏️ Tužka a ✂️ dětské nůžky
+  - item: ✏️ Tužka
+  - item: 📏 Pravítko
+  - item: ✂️ Dětské nůžky
 steps:
-  - Na kartičky nakresli trávu, saranče, myš a sovu. Rozlož je na stole jako na obrázku. Dej sově jméno.
-  - 🧑 Dospělý nastříhá 5 provázků po 12 cm. Polož je podle obrázku a konce přilep. 🟨 U jedlíka přidej šipku.
-  - Tipni si počet různých cest od trávy k sově. Prstem sleduj šipky. Každou cestu nakresli na papír a spočítej je.
-  - ✅ Zkus totéž bez myši a jejích spojů. Vrať ji a pak odeber trávu i její spoje.
-rows: [Síť, Můj tip, Cest]
+  - Vystřihni 4 kartičky 5 × 5 cm. Nakresli trávu, saranče, myš a sovu. Dej sově jméno.
+  - Nastříhej 5 provázků po 8 cm. Na jeden konec každého přilep 🟨 šipku, papírový trojúhelník 2 cm.
+  - Slož síť podle horního obrázku. Šipka míří k tomu, kdo jí. Napiš tip. Veď prstem po šipkách od trávy k sově a každou cestu nakresli.
+  - ✅ Znovu tipuj. Odeber myš a její 3 provázky. Spočítej cesty. Myš i provázky vrať. Znovu tipuj a zkus to bez trávy a jejích 2 provázků.
+rows: [Síť, Můj tip, Cesty]
 variants: [Celá, Bez myši, Bez trávy]
-reason: Šipka míří od potravy k jedlíkovi. Sova má víc zdrojů potravy, proto k ní vede víc cest. Když jeden zdroj zmizí, může jí zbýt jiná cesta. Kolik cest zbylo bez myši?
-help: Pomozte nastříhat provázky a šipky. Při zamotání přerušte pokus a šňůrky uvolněte.
+reason: Vyšel ti tip? Bez myši vede cesta přes saranče. Sova má víc druhů potravy, proto jí jeden zbyl. Tráva ale živí myš i saranče, proto bez ní zmizí všechny cesty. I ty máš víc druhů jídla. Když dojde chleba, dáš si jablko.
+help: Po stříhání ukliďte nůžky. Když se provázky zamotají, přerušte pokus a uvolněte je. Šipka patří k jedlíkovi.
 challenges:
-  - Ukaž jednu cestu k sově.
-  - Která cesta k sově má nejvíc šipek?
-  - Obnov síť. Tipni počet cest bez sarančete i jeho spojů. Srovnej s pokusem bez myši.
+  child: O kolik šipek se liší nejdelší a nejkratší cesta k sově?
+  teen: Slož celou síť. Odeber vždy jen jeden provázek a pak ho vrať. Tipni, který ubere nejvíc cest, a ověř to.
+easier: Slož jen trávu, myš a sovu. Projdi prstem po šipkách k sově.
+next: Kdo koho jí, už víš. Co hledá včela na květu?
 how: 🛠️ Sestav síť
 why: 💡 Pochop šipky
 test: 🧪 Porovnej cesty

@@ -1,12 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" stroke="#173A52" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="22" y="58" width="132" height="88" rx="7" fill="#42B58A"/>
-  <path d="M77 60H99V144H77Z" fill="#FFF6DD" stroke="none"/>
-  <path d="M22 44V17 M154 44V17 M22 30H52 M125 30H154 M175 112 C202 26 252 25 275 60 L250 55 M275 60L279 34" fill="none" stroke="#23648F"/>
-  <rect x="307" y="14" width="88" height="132" rx="7" fill="#EF7953"/>
-  <path d="M309 68H393V90H309Z" fill="#FFF6DD" stroke="none"/>
-  <path d="M408 14H448 M408 146H448 M428 14V52M428 111V146" fill="none" stroke="#23648F"/>
-  <g stroke="none" fill="#173A52" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">
-    <text x="88" y="40" text-anchor="middle">6</text><text x="428" y="93" text-anchor="middle">6</text>
-    <text x="351" y="53" text-anchor="middle">4</text><text x="48" y="113" text-anchor="middle">4</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 154" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two flat cards are wider than the base, a flat and an upright one match it</title>
+  <rect x="34" y="4" width="110" height="110" rx="0" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <rect x="34" y="70" width="66" height="44" rx="1.5" fill="#CDEBDD" stroke="#4A6273" stroke-width="1.2"/>
+  <g data-symbol="supplies/apple" transform="translate(67 92) scale(0.572 0.572)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 20C26 14 7 13 6 31C5 45 15 60 25 60C28 60 30 58.5 32 58.5C34 58.5 36 60 39 60C49 60 59 45 58 31C57 13 38 14 32 20Z" fill="#E84A3F"/>
+<path d="M58 31C59 45 49 60 39 60C36 60 34 58.5 32 58.5C30 58.5 28 60 25 60C42 56 54 48 58 31Z" fill="#C5362C"/>
+<path d="M32 20C26 14 7 13 6 31C5 45 15 60 25 60C28 60 30 58.5 32 58.5C34 58.5 36 60 39 60C49 60 59 45 58 31C57 13 38 14 32 20Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M24.5 20.5Q32 26 39.5 20.5" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M30.8 22.5C31 15 32.5 9 36.5 4L40 5.8C36 11 34 16 33.6 22.5Q32.2 23.6 30.8 22.5Z" fill="#B9713F" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M31 15.5C22 18.5 13 14 11.5 4.5C21 2.5 29.5 6 31 15.5Z" fill="#3DB574"/>
+<path d="M31 15.5C22 18.5 13 14 11.5 4.5Q19 12.5 31 15.5Z" fill="#2C935C"/>
+<path d="M31 15.5C22 18.5 13 14 11.5 4.5C21 2.5 29.5 6 31 15.5Z" fill="none" stroke="#1F6B45" stroke-width="1.7"/>
+<path d="M12.5 33Q12.5 25.5 18.5 23" fill="none" stroke="#FF9C8C" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/apple -->
+  </g>
+  <rect x="100" y="70" width="66" height="44" rx="1.5" fill="#CFE2F7" stroke="#4A6273" stroke-width="1.2"/>
+  <g data-symbol="supplies/lemon" transform="translate(133 92) scale(0.572 0.572)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M4.7 51.4C2.6 48 6.8 45.4 7.3 40.4C8.1 30.4 12.8 22.8 20.4 18C28.9 12.7 37.5 13.3 44 16.2C47.3 17.7 52.1 15.9 54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4Z" fill="#FFD84F"/>
+<path d="M54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4C12.2 50.3 24.3 54.5 37.9 46C49.8 38.6 48.4 28.9 54.7 20.2Z" fill="#EDB233"/>
+<path d="M4.7 51.4C2.6 48 6.8 45.4 7.3 40.4C8.1 30.4 12.8 22.8 20.4 18C28.9 12.7 37.5 13.3 44 16.2C47.3 17.7 52.1 15.9 54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+<path d="M14.4 37.7Q15.2 29.5 21 24.7" fill="none" stroke="#FFF4C9" stroke-width="2.8"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5C41 2.5 52 7.5 53.5 19Z" fill="#3DB574"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5Q40 14.5 53.5 19Z" fill="#2C935C"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5C41 2.5 52 7.5 53.5 19Z" fill="none" stroke="#1F6B45" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end supplies/lemon -->
+  </g>
+  <g data-role="dimension">
+    <path d="M35 15L143 15M35 9L35 21M143 9L143 21" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="89" y="42" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M34 124L100 124M34 118L34 130M100 118L100 130" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="57" y="152" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M100 124L166 124M100 118L100 130M166 118L166 130" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="146" y="152" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
+  </g>
+  <rect x="244" y="4" width="110" height="110" rx="0" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <rect x="244" y="70" width="66" height="44" rx="1.5" fill="#CDEBDD" stroke="#4A6273" stroke-width="1.2"/>
+  <g data-symbol="supplies/apple" transform="translate(277 92) scale(0.572 0.572)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 20C26 14 7 13 6 31C5 45 15 60 25 60C28 60 30 58.5 32 58.5C34 58.5 36 60 39 60C49 60 59 45 58 31C57 13 38 14 32 20Z" fill="#E84A3F"/>
+<path d="M58 31C59 45 49 60 39 60C36 60 34 58.5 32 58.5C30 58.5 28 60 25 60C42 56 54 48 58 31Z" fill="#C5362C"/>
+<path d="M32 20C26 14 7 13 6 31C5 45 15 60 25 60C28 60 30 58.5 32 58.5C34 58.5 36 60 39 60C49 60 59 45 58 31C57 13 38 14 32 20Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M24.5 20.5Q32 26 39.5 20.5" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M30.8 22.5C31 15 32.5 9 36.5 4L40 5.8C36 11 34 16 33.6 22.5Q32.2 23.6 30.8 22.5Z" fill="#B9713F" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M31 15.5C22 18.5 13 14 11.5 4.5C21 2.5 29.5 6 31 15.5Z" fill="#3DB574"/>
+<path d="M31 15.5C22 18.5 13 14 11.5 4.5Q19 12.5 31 15.5Z" fill="#2C935C"/>
+<path d="M31 15.5C22 18.5 13 14 11.5 4.5C21 2.5 29.5 6 31 15.5Z" fill="none" stroke="#1F6B45" stroke-width="1.7"/>
+<path d="M12.5 33Q12.5 25.5 18.5 23" fill="none" stroke="#FF9C8C" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/apple -->
+  </g>
+  <rect x="310" y="48" width="44" height="66" rx="1.5" fill="#CFE2F7" stroke="#4A6273" stroke-width="1.2"/>
+  <g data-symbol="supplies/lemon" transform="translate(332 81) rotate(-90) scale(0.572 0.572)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M4.7 51.4C2.6 48 6.8 45.4 7.3 40.4C8.1 30.4 12.8 22.8 20.4 18C28.9 12.7 37.5 13.3 44 16.2C47.3 17.7 52.1 15.9 54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4Z" fill="#FFD84F"/>
+<path d="M54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4C12.2 50.3 24.3 54.5 37.9 46C49.8 38.6 48.4 28.9 54.7 20.2Z" fill="#EDB233"/>
+<path d="M4.7 51.4C2.6 48 6.8 45.4 7.3 40.4C8.1 30.4 12.8 22.8 20.4 18C28.9 12.7 37.5 13.3 44 16.2C47.3 17.7 52.1 15.9 54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+<path d="M14.4 37.7Q15.2 29.5 21 24.7" fill="none" stroke="#FFF4C9" stroke-width="2.8"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5C41 2.5 52 7.5 53.5 19Z" fill="#3DB574"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5Q40 14.5 53.5 19Z" fill="#2C935C"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5C41 2.5 52 7.5 53.5 19Z" fill="none" stroke="#1F6B45" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end supplies/lemon -->
+  </g>
+  <g data-role="dimension">
+    <path d="M245 15L353 15M245 9L245 21M353 9L353 21" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="299" y="42" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M244 124L310 124M244 118L244 130M310 118L310 130" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="267" y="152" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M310 124L354 124M310 118L310 130M354 118L354 130" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="345" y="152" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
   </g>
 </svg>

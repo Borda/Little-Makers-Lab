@@ -1,10 +1,11 @@
-version: v4.0
+version: v5.0
 model: trailer-reversing
 views:
-  preview: { position: [-12, -32, 24], target: [-1, 0, 1], scale: 25, size: [1440, 800] }
-  lab: { position: [-12, -32, 27], target: [-1, 0, 1], scale: 24, size: [1440, 680] }
-minutes: 35
-age: 8–12
+  preview: { position: [18, -30, 26], target: [-1, 0, 1], scale: 25, size: [1440, 800] }
+  lab: { position: [18, -30, 29], target: [-1, 0, 1], scale: 24, size: [1440, 680] }
+minutes: 45
+age: 7–12
+next: bending-train
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 5 cm
 comparison: drawings/starts.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

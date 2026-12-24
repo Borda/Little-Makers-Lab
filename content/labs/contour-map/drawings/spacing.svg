@@ -1,28 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="130" viewBox="0 0 500 130">
-  <!-- Map lines are shown at 8 units per centimetre. The three pairs are named from the outside inward. -->
-  <g fill="none" stroke="#835035" stroke-width="3">
-    <rect x="24" y="9" width="112" height="112"/>
-    <rect x="40" y="21" width="88" height="88"/>
-    <rect x="56" y="33" width="64" height="64"/>
-    <rect x="72" y="45" width="40" height="40"/>
-  </g>
-  <path d="M29 77L166 91M45 61L166 65M61 45L166 39" fill="none" stroke="#066e69" stroke-width="2"/>
-  <g fill="#066e69">
-    <circle cx="32" cy="77" r="3"/>
-    <circle cx="48" cy="61" r="3"/>
-    <circle cx="64" cy="45" r="3"/>
-    <text x="181" y="101" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">A</text>
-    <text x="181" y="75" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">B</text>
-    <text x="181" y="49" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">C</text>
-  </g>
-  <!-- Starting at the largest outline, the four marks register the lower-right corners. -->
-  <path d="M397 103H375V78H353V53H331V28" fill="none" stroke="#1c62a4" stroke-width="3"/>
-  <g fill="#1c62a4">
-    <circle cx="397" cy="103" r="5"/>
-    <circle cx="375" cy="78" r="5"/>
-    <circle cx="353" cy="53" r="5"/>
-    <circle cx="331" cy="28" r="5"/>
-    <text x="418" y="125" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">1 cm</text>
-    <text x="407" y="65" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">1,5 cm</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Side view of the hill above its map</title>
+  <path d="M8 50H492" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <rect x="26" y="38.8" width="392" height="11.2" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="82" y="27.6" width="308" height="11.2" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="138" y="16.4" width="224" height="11.2" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="194" y="5.2" width="140" height="11.2" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="8" y="66" width="484" height="44" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M26.0 52.0L26.0 57.5M26.0 60.5L26.0 66.0" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M26 67V109" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M418.0 52.0L418.0 57.5M418.0 60.5L418.0 66.0" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M418 67V109" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M82.0 52.0L82.0 57.5M82.0 60.5L82.0 66.0" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M82 67V109" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M390.0 52.0L390.0 57.5M390.0 60.5L390.0 66.0" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M390 67V109" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M138.0 52.0L138.0 57.5M138.0 60.5L138.0 66.0" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M138 67V109" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M362.0 52.0L362.0 57.5M362.0 60.5L362.0 66.0" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M362 67V109" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M194.0 52.0L194.0 57.5M194.0 60.5L194.0 66.0" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M194 67V109" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M334.0 52.0L334.0 57.5M334.0 60.5L334.0 66.0" fill="none" stroke="#1C62A4" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M334 67V109" fill="none" stroke="#153449" stroke-width="3"/>
+  <text data-role="part" x="54" y="99" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">A</text>
+  <text data-role="part" x="404" y="99" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">A</text>
+  <text data-role="part" x="110" y="99" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">B</text>
+  <text data-role="part" x="376" y="99" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">B</text>
+  <text data-role="part" x="166" y="99" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">C</text>
+  <text data-role="part" x="348" y="99" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">C</text>
+  <circle cx="458" cy="88" r="8" fill="#FAC151" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M469.2 88.0L474.0 88.0M465.9 95.9L469.3 99.3M458.0 99.2L458.0 104.0M450.1 95.9L446.7 99.3M446.8 88.0L442.0 88.0M450.1 80.1L446.7 76.7M458.0 76.8L458.0 72.0M465.9 80.1L469.3 76.7" fill="none" stroke="#8A5A12" stroke-width="2.5"/>
 </svg>

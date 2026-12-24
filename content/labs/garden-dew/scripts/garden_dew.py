@@ -3,9 +3,9 @@
 Purpose: Give the illustrator the same covered and exposed grass layout used on the dew map.
 Scope: Read centimetres from out/geometry.json and place a solid garden table on a short lawn.
     Wire squares in the editable model mark equal areas for comparison. These guides do not appear
-    in the render because the child only looks at the lawn and marks a separate paper map.
+    in the render because the child only looks at the lawn from the path and marks the paper map.
 Usage: Run make model garden-dew or make render garden-dew from the repository root.
-Outputs: Add the table, grass, six observation guides and daylight to the shared Blender scene.
+Outputs: Add the table, grass, path, paper map, six observation guides and daylight to the shared Blender scene.
 Failure: Raise a fit error before publication if the table misses the ground or the patches do
     not straddle the front edge equally in clear sections of lawn.
 Used by: The shared studio for the dew activity. The static scene does not predict condensation.
@@ -19,16 +19,18 @@ from mathutils import Vector
 from studio import box, dimensions, light, material
 
 
-def _lawn(height):
-    """Scatter a repeatable field of tapered grass blades around the table."""
+def _lawn(d):
+    """Scatter a repeatable field of tapered grass blades around the table and leave the path clear."""
+    height = d["grass_height"]
     green = material("Short lawn", (0.18, 0.39, 0.048), (0.6, 0.6, 1), 0.09)
     ground = box("Turf", (0, 0, -2), (1200, 1200, 4), green, 0)
+    clear = -d["table_depth"] / 2 - d["path_distance"]
     rng = Random(31)
     vertices = []
     faces = []
     # One mesh keeps the tens of thousands of individual blades cheap to edit and render.
-    for _ in range(75000):
-        x, y = rng.uniform(-150, 150), rng.uniform(-130, 170)
+    for _ in range(105000):
+        x, y = rng.uniform(-200, 200), rng.uniform(clear, 230)
         dx, dy = rng.uniform(-1, 1), rng.uniform(-1, 1)
         tip = rng.uniform(0.65, 1) * height
         n = len(vertices)
@@ -41,6 +43,37 @@ def _lawn(height):
     bpy.context.collection.objects.link(grass)
     mesh.materials.append(material("Blades", (0.29, 0.55, 0.09), (0.4, 0.4, 0.4), 0))
     return ground
+
+
+def _path_and_map(d):
+    """Lay dry slabs beside the lawn and put the finished paper map with its pencil on them."""
+    stone = material("Light paving stone", (0.55, 0.56, 0.55), (1, 1, 1), 0.05)
+    paper = material("White paper", (0.9, 0.9, 0.87), (1, 1, 1), 0)
+    ink = material("Dark pencil line", (0.02, 0.07, 0.16), (1, 1, 1), 0)
+    yellow = material("Painted pencil", (0.85, 0.45, 0.03), (1, 1, 1), 0)
+    back = -d["table_depth"] / 2 - d["path_distance"]
+    middle = back - d["path_width"] / 2
+    for x in range(-240, 241, 60):
+        box("Path slab", (x, middle, 0.5), (59, d["path_width"], 1), stone, 0.3)
+    width, depth = d["paper_width"], d["paper_depth"]
+    y = back - 6 - depth / 2
+    box("Paper map", (0, y, 1.05), (width, depth, 0.1), paper, 0)
+    box("Map table edge", (0, y, 1.13), (width - 4, 0.9, 0.06), ink, 0)
+    for x in (-9, 0, 9):
+        for side in (-5.2, 5.2):
+            bpy.ops.mesh.primitive_torus_add(location=(x, y + side, 1.13), major_radius=2.8, minor_radius=0.4)
+            ring = bpy.context.object
+            ring.name = "Map circle"
+            ring.data.materials.append(ink)
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.45, depth=15, location=(24, y, 1.45), rotation=(1.5708, 0, -0.5))
+    pencil = bpy.context.object
+    pencil.name = "Pencil"
+    pencil.data.materials.append(yellow)
+    tip = pencil.matrix_basis @ Vector((0, 0, 8.2))
+    bpy.ops.mesh.primitive_cone_add(radius1=0.45, depth=1.4, location=tip, rotation=(1.5708, 0, -0.5))
+    point = bpy.context.object
+    point.name = "Pencil point"
+    point.data.materials.append(ink)
 
 
 def _check_fit(d, ground, top, legs, pairs):
@@ -92,7 +125,8 @@ def _check_fit(d, ground, top, legs, pairs):
 def assemble() -> None:
     """Place the table and mark three aligned pairs of grass patches across its front edge."""
     d = dimensions()
-    ground = _lawn(d["grass_height"])
+    ground = _lawn(d)
+    _path_and_map(d)
     width, depth = d["table_width"], d["table_depth"]
     thickness = d["top_thickness"]
     height = d["table_height"] - thickness

@@ -1,28 +1,44 @@
 title: Pomalu se bořící kostka
-question: 🔮 Odhadni – Jak se liší rysky dvou kostek na modelíně za čtvrt hodiny?
+question: 🔮 Odhadni – Kdy klesne kostka víc, za prvních 5 minut, nebo za dalších 10?
 materials:
-  - item: 🟤 Měkká modelína ze stejného balení
-  - item: 🧱 2 stejné dřevěné kostky (3 cm)
-  - item: 🍚 100 g rýže v zavřeném sáčku širokém do 7 cm
-  - item: 📦 2 opěrky z lepenky, 🟨 páska
+  - item: 🟤 200 g měkké modelíny
+  - item: 🧱 2 dřevěné kostky (strana 2 cm)
+  - item: 📄 1 papír A4 pod modelínu
 tools:
-  - item: 🍽️ Podnos, ✏️ tužka
-  - item: 📏 2 pravítka
-  - item: 🕒 Minutka
+  - item: 📚 2 velké těžké knihy (asi 21 × 28 cm)
+  - item: 📚 Malé knihy na stoh (4 cm)
+  - item: 📏 Pravítko, ✏️ tužka, 🕒 minutka
 steps:
-  - Na podnosu vytvaruj dva pláty 5 × 5 cm, oba vysoké 1,5 cm.
-  - Vyznač půlku na předních stěnách. U každé kostky přilep pravítko k opěrce. Zvol rysku.
-  - 🧑 Polož kostky na středy plátů. S dospělým připevni sáček na střed B. Hned zapiš výšky rysek.
-  - ✅ ⏳ Odečti rysky ve výšce očí po 5 a 15 min. Při náklonu nebo dotyku dna zastav.
+  - Prohněť modelínu, ať jde snadno promáčknout. Na papíru uplácej dva pláty 5 × 5 cm, vysoké 2 cm.
+  - Na kostky nakresli rysku 1 cm od kraje. Polož je doprostřed plátů, ryskou dopředu. Jedna je A, druhá B.
+  - Za kostku B postav stoh knih vysoký 4 cm. Polož dvě velké knihy na B a okraj stohu. Nedávej pod ně prsty.
+  - ✅ ⏳ Postav pravítko před plát. Oči měj ve výšce rysky. Odečti A i B hned, po 5 a po 15 min. Skonči, když se kostka nakloní nebo ryska dojde k modelíně.
 rows: [Čas, A (mm), B (mm)]
 variants: [0 min, 5 min, 15 min]
-reason: Jestli ryska klesá i po položení sáčku, tlak dál mění tvar modelíny. Podobně se může časem změnit tvar měkké půdy pod budovou.
-help: Přilepte sáček doprostřed B. Pravítka postavte svisle mimo sáček. Spusťte čas po zatížení.
+reason: Knihy pořád tlačí na kostku. Modelína mění tvar pomalu, proto může ryska B klesat, i když knihy nepřibývají. Kdy ti klesla víc? Podobně se časem mění měkká půda pod domem.
+help: Stavte uprostřed pevného stolu. Než dítě knihy pustí, zkontrolujte, že se nekývou.
 challenges:
-  - Ohlas, kam sjela ryska.
-  - O kolik mm klesla za 5 min?
-  - Tipni pokles za 5 min s půlkou nákladu. S dospělým obnov plát.
-how: 🛠️ Připrav měření
+  child: O kolik mm se liší pokles A a B za 15 min?
+  teen: Tipni pokles B za 5 min jen s jednou knihou. Uplácej nový stejný plát a změř ho.
+easier: Pozoruj jen kostku B. Ukaž prstem, kam ryska sjela.
+next: Ochráníš teď modelínu před rychlým nárazem?
+construction:
+  - [
+      Uplácej dva pláty,
+      "Rozděl modelínu na dvě stejné hroudy. Každou stlač dlaní a boky srovnej. Pláty dej k opačným koncům papíru, ať velké knihy zakryjí jen jeden. Změř strany 5 × 5 cm a výšku 2 cm.",
+    ]
+  - [
+      Označ a polož kostky,
+      "Přidrž kostku a nakresli rysku přes celou stěnu, 1 cm od spodního kraje. Pak kostku polož doprostřed plátu.",
+    ]
+  - [
+      Polož knihy,
+      "Stoh je stejně vysoký jako plát s kostkou: 4 cm. Velké knihy pokládej po jedné. Na stohu leží jen 3 cm jejich okraje. Ryska B je teď asi 30 mm nad stolem.",
+    ]
+checks:
+  - [Ryska B stojí, "Modelína je moc tuhá. Sundej knihy, hněť ji 3 minuty v teplých dlaních a uplácej nový plát."]
+  - [Kostka se naklání, "Sundej knihy. Uplácej nový plát a polož kostku přesně doprostřed. Srovnej výšku stohu."]
+how: 🛠️ Postav most z knih
 test: 🧪 Sleduj rysky
 why: 💡 Pochop změnu tvaru
 improve: 🚀 Zkus změnit náklad

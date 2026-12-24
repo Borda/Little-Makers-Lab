@@ -1,28 +1,29 @@
 title: Chain reaction machine
-question: 🔮 Predict – When will the dominoes set the car rolling?
+question: 🔮 Predict – Which gap between the dominoes will set the toy car rolling?
 materials:
-  - item: 🟨 A piece of tape
-    detail: to mark a wheel's position
+  - item: 🟨 1 strip of paper tape
+    detail: 3 cm, tear it by hand
 tools:
   - item: 🧱 6 identical dominoes
     detail: about 5 cm tall
-    alternative: flat wooden blocks
-  - item: 🛒 Light toy car
+    alternative: equal flat blocks
+  - item: 🚗 1 light toy car
     detail: freely turning wheels
   - item: 📏 Ruler and pencil
 steps:
-  - 🧑 On a smooth, level floor, stand 6 dominoes upright in a row. 📏 Leave 2 cm between their faces.
-  - Put the rear of the car 1 cm from the last domino. Stick a tape mark alongside a wheel.
-  - "Pick a shout for the start. Guess yes or no. Tip the first tile gently. ✅ Did the wheel move past its mark?"
-  - Write the result. Repeat with gaps of 3 cm and 6 cm. Keep the same car 1 cm behind the line.
+  - Stand the car on a smooth, level floor. Keep the way clear. Stick tape on the floor by a rear wheel.
+  - 📏 Stand a domino upright 1 cm behind the car, wide side facing it. Add 5 more with 2 cm gaps.
+  - Write a guess for every gap, yes or no. Push the top of the farthest domino towards the car with a finger. ✅ Did the rear wheel leave the tape?
+  - Write the result. Put the rear wheel back by the tape. Rebuild the row 1 cm behind the car with 3 cm gaps, then 6 cm.
 rows: [Gap, My guess, "Rolls?"]
 variants: [2 cm, 3 cm, 6 cm]
-reason: A falling domino pushes the next one. If it cannot reach, the chain stops.
-help: Clear a space away from foot traffic. Keep pieces away from children under 3.
+reason: A falling domino pushes the next, so the push reaches the car. It cannot cross a gap wider than its height, so the chain ends. Were you right? Library shelves fell similarly in an earthquake.
+help: Clear a space away from foot traffic. Keep parts away from children under 3.
 challenges:
-  - "Call the finish and show the last fallen tile."
-  - "What was the biggest gap that moved the car?"
-  - "Predict with the car farther back. Rebuild the same row. Watch the wheel."
+  child: Put the car back beside the tape. Try 4 and 5 cm gaps too. Which biggest gap still sets the car rolling?
+  teen: With 2 cm gaps, measure the wheel’s run from the tape. Put the row 3 cm from the car. Guess the new run. Test it.
+easier: Stand just 3 dominoes behind the car. Measure the gaps with two fingers.
+next: A domino pushes the next. How will a ball pull a ball?
 how: 🛠️ Build the line
 why: 💡 Understand the chain
 test: 🧪 Test the gaps

@@ -1,28 +1,48 @@
 title: Duna v závětří
 question: 🔮 Odhadni – Zůstane za překážkou víc, nebo míň papírků?
 materials:
-  - item: 📄 20 papírků
-    detail: asi 5 × 5 mm
-  - item: 🟨 Páska a 📦 karton 15 × 15 cm
+  - item: 📄 1 bílý papír A4 a 1 barevný papír
+  - item: 🟨 Páska a 📦 karton 15 × 15 cm
 tools:
-  - item: 🧱 Hranolek asi 5 cm široký a 2 cm vysoký
-  - item: 🍽️ Tác asi 40 × 25 cm
-  - item: 📏 Pravítko a ✂️ nůžky
+  - item: 🧱 Hranolek asi 5 cm široký a 2 cm vysoký
+  - item: 🍽️ Tác asi 40 × 25 cm
+  - item: 📏 Pravítko, ✂️ nůžky a ✏️ tužka
 steps:
-  - Nastříhej papírky a seřaď je na tácu. O 10 cm dál ohranič vesnici páskou (5 × 5 cm).
-  - Drž karton 10 cm od řady, čtverec je za ní. Mávni 5× ke čtverci. Spočítej papírky v něm.
-  - ✅ Vrať papírky do řady. Těsně před čtverec dej hranolek a zkus totéž.
-  - Zapiš oba počty. Zkus další dvě dvojice. Směr, místo a sílu mávnutí zachovej.
+  - Přilep bílý papír na tác. Nakresli čáru 15 cm. O 10 cm dál nakresli vesnici, čtverec 5 × 5 cm.
+  - Nastříhej 20 barevných papírků 5 × 5 mm. Polož je na čáru. Řekni svůj tip.
+  - Drž karton svisle 10 cm před čárou. Mávni jím 5× o 5 cm k ní. Spočítej papírky ve vesnici.
+  - ✅ Vrať papírky na čáru. Těsně před vesnici dej hranolek a mávej stejně. Zapiš počty. Zkus tři dvojice.
 rows: [Pokus, Bez hranolku, S hranolkem]
 variants: ["1.", "2.", "3."]
-reason: Za hranolkem vzduch zeslábne, takže papírek, který přes něj přeletí, tam snáz zůstane. Tak se za plotem hromadí sníh.
-help: Zkuste mávnout bez průvanu tak, aby se papírky pohnuly. Při úletu zastavte a ukliďte je.
+reason: Vzduch přeletí hranolek a těsně za ním zeslábne. Papírky dál neunese, a tak si tam snáz sednou. Vyšel ti tip? Tak se za plotem hromadí sníh.
+help: Najděte bez průvanu mávnutí, při kterém papírky zůstanou na tácu. Když vyletí, zastavte a ukliďte je.
 challenges:
-  - Ohlas počet návštěvníků.
-  - Kdy se jich ve čtverci sešlo nejvíc?
-  - Vrať řadu. Posuň hranolek blíž. Tipni a ověř počet po 5 mávnutích.
+  child: O kolik papírků se liší počty v každé dvojici?
+  teen: Posuň hranolek o 3 cm blíž k čáře. Tipni počet a ověř ho.
+easier: Mávni jen jednou a ukaž, kam papírky doletěly.
+next: Teď postav plot. Který zkrotí vítr líp, plný, nebo s mezerami?
 how: 🛠️ Připrav papírová zrna
 why: 💡 Pochop závětří
 test: 🧪 Porovnej závětří
 improve: 🚀 Vylepši model duny
 gap: Vzdálenost řady od čtverce
+construction:
+  - [
+      "Nakresli start a vesnici",
+      "Přilep rohy bílého papíru na tác. 8 cm od kratšího kraje papíru nakresli čáru dlouhou 15 cm. To je start. O 10 cm dál nakresli proti jejímu středu čtverec 5 × 5 cm.",
+    ]
+  - [
+      "Nastříhej papírky",
+      "Z barevného papíru vystřihni proužek dlouhý 10 cm a široký 5 mm. Po 5 mm na něm nakresli čárky. Podle nich ho rozstříhej na 20 čtverečků. To jsou papírová zrna.",
+    ]
+  - [
+      "Mávni pětkrát",
+      "Rozlož papírky po celé čáře. Tipni počet ve vesnici bez hranolku a s ním. Postav karton 10 cm před čáru, vesnice je na druhé straně. Rychle ho posuň o 5 cm k papírkům a pomalu vrať. Opakuj 5×. Počítej papírky, které leží ve vesnici aspoň půlkou.",
+    ]
+  - [
+      "Přidej hranolek",
+      "Seber všechny papírky a znovu je polož na čáru. Hranolek postav těsně před vesnici, na stranu k papírkům. Mávni 5× stejně rychle. Před další dvojicí hranolek odlož.",
+    ]
+checks:
+  - ["Papírky zůstaly u čáry", "Narovnej karton a mávni rychleji. Pak začni celou dvojici znovu."]
+  - ["Papírky vyletěly z tácu", "Posbírej je. Mávej pomaleji a začni dvojici znovu."]

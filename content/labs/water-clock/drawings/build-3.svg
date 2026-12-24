@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke="#1b4052" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
-  <rect x="58" y="132" width="105" height="73" rx="2" fill="#dea568" stroke="#1b4052" stroke-width="3"/>
-  <path d="M163 132L179 119V191L163 205Z" fill="#b47244" stroke="#1b4052" stroke-width="3" />
-  <path d="M58 132L74 119H179L163 132Z" fill="#facf94" stroke="#1b4052" stroke-width="3" />
-  <path d="M182 151Q191 203 216 205H340Q363 203 378 151Z" fill="#358476" stroke="#1b4052" stroke-width="3" />
-  <ellipse cx="280" cy="151" rx="98" ry="15" fill="#acdcd7" stroke="#1b4052" stroke-width="3"/>
-  <g transform="translate(119 17) scale(.8)">
-  <path d="M-55 0V140Q0 154 55 140V0Z" fill="#e5f7fb" stroke="#1b4052" stroke-width="3" />
-  <ellipse cx="0" cy="0" rx="55" ry="10" fill="#ffffff" stroke="#1b4052" stroke-width="3"/>
-  <path d="M-45 19V115" fill="none" stroke="#ffffff" stroke-width="6" />
-  <ellipse cx="47" cy="131" rx="3" ry="3" fill="#1b4052" stroke="#1b4052" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Stand the vessel at the edge of the box, with the taped hole over the bowl</title>
+  <path d="M64.4 133.0H186.0V110.2H64.4Z" fill="#F3D6A8" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M64.4 133.0H186.0V209.0H64.4Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M176.1 134.5H184.9V207.9H65.9V199.9H176.1Z" fill="#D3A066"/>
+  <ellipse cx="263.9" cy="136.8" rx="76.0" ry="15.2" fill="#1F7F76" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M100.5 15.2V121.6A41.8 8.4 0 0 0 184.1 121.6V15.2Z" fill="#EDF6FA"/>
+  <path d="M100.5 121.6A41.8 8.4 0 0 1 184.1 121.6" fill="none" stroke="#A9C4D6" stroke-width="1.32"/>
+  <path d="M100.5 15.2V121.6A41.8 8.4 0 0 0 184.1 121.6V15.2" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <ellipse cx="142.3" cy="15.2" rx="41.8" ry="8.4" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M108.0 35.0V68.4" fill="none" stroke="#FFFFFF" stroke-width="2.86"/>
+  <path d="M178.0 125.2L179.2 124.8L180.2 124.4L181.1 124.0L181.9 123.5L182.6 123.1L183.1 122.6L183.5 122.2L183.9 121.8L184.0 121.3L184.1 120.8L184.1 107.2L184.0 107.6L183.9 108.1L183.5 108.5L183.1 109.0L182.6 109.4L181.9 109.8L181.1 110.3L180.2 110.7L179.2 111.1L178.0 111.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.76"/>
+  <path d="M178.0 125.2L169.7 129.4V115.7L178.0 111.5Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.76"/>
+  <path d="M187.9 136.8A76.0 15.2 0 0 0 339.9 136.8Q336.1 201.4 318.6 207.5Q263.9 215.8 209.2 207.5Q191.7 201.4 187.9 136.8Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M334.6 143.2Q329.3 198.4 314.1 205.2Q279.1 209.8 256.3 208.2Q309.5 199.9 318.6 148.7Z" fill="#2E968B"/>
+  <path d="M203.1 151.2Q207.7 183.9 213.7 193.8" fill="none" stroke="#B5EBE3" stroke-width="2.2"/>
+  <g data-role="dimension">
+    <path d="M50 209L50 133M44 209L56 209M44 133L56 133" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="45" y="102" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
   </g>
-  <rect x="148" y="113" width="17" height="18" rx="2" fill="#ffd263" stroke="#1b4052" stroke-width="3"/>
-  <path d="M178 111L241 140" fill="none" stroke="#1265ae" stroke-width="5" />
-  <g transform="translate(241 140) rotate(24.72)">
-  <path d="M0 0L-14 -7V7Z" fill="#1265ae" stroke="#1265ae" stroke-width="3" />
-  </g>
-  <text x="267" y="68" text-anchor="middle" fill="#1b4052" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="26">2 l</text>
-  <text x="109" y="178" text-anchor="middle" fill="#1b4052" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="26">10 cm</text>
+  <path d="M192.1 110.2Q230 78 262 104M261 90L262 104L248 103" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

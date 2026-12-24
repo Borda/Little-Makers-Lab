@@ -24,7 +24,7 @@ def assemble() -> None:
     shade_depth, roof_height = spec["shade_depth"], spec["roof_height"]
     edge_height = spec["gate_bottom"]
     eye_x, gate_x = -distance / 2, distance / 2
-    distance_from_step = 35
+    distance_from_step = 90
 
     plaster = material("Sage plaster", (0.32, 0.41, 0.31), (0.3, 0.3, 0.21), 0.18)
     paving = material("Warm paving", (0.46, 0.31, 0.20), (0.22, 0.18, 0.16), 0.27)
@@ -33,13 +33,13 @@ def assemble() -> None:
     gate_green = material("Dark green gate", (0.051, 0.19, 0.15), (3, 3, 2), 0.08)
     sand = material("Garden earth", (0.32, 0.26, 0.17), (0.14, 0.18, 0.19), 0.32)
 
-    box("Courtyard ground", (0, 0, -9), (1440, 950, 10), sand, 0)
-    box("Paving base", (0, 0, -3), (distance + 100, width, 4), grout, 0)
-    columns, rows = 11, 5
-    tile_width, tile_depth = (distance + 100) / columns, width / rows
+    box("Courtyard ground", (0, 0, -9), (9000, 9000, 10), sand, 0)
+    box("Paving base", (0, 0, -3), (distance + 200, width, 4), grout, 0)
+    columns, rows = 12, 5
+    tile_width, tile_depth = (distance + 200) / columns, width / rows
     for column in range(columns):
         for row in range(rows):
-            x = -distance / 2 - 50 + (column + 0.5) * tile_width
+            x = -distance / 2 - 100 + (column + 0.5) * tile_width
             y = -width / 2 + (row + 0.5) * tile_depth
             box("Terracotta paver", (x, y, -0.5), (tile_width - 1.1, tile_depth - 1.1, 1), paving, 0.4)
     for y in (-90, 90):
@@ -73,7 +73,8 @@ def assemble() -> None:
     # Check that the solid canopy shades both eyes while the middle of the paving gets direct light.
     scene = bpy.context.scene
     depsgraph = bpy.context.evaluated_depsgraph_get()
-    to_sun = Vector((0.15, -0.45, 1)).normalized()
+    # The sun stands behind the viewer, as the card asks.
+    to_sun = Vector((-0.45, -0.25, 1)).normalized()
     for eye in eyes:
         in_shade = scene.ray_cast(depsgraph, eye, to_sun)[0]
         sightline = target - eye

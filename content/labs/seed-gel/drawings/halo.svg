@@ -1,26 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112">
-  <title>The clear gel grows around a seed already lying in the dish</title>
-  <circle cx="73" cy="56" r="48" fill="#c1d9df" stroke="#7ea2ae" stroke-width="3"/>
-  <circle cx="73" cy="56" r="42" fill="#a6c4ce" stroke="#e8f4f4" stroke-width="2"/>
-  <g fill="#eef6f7">
-    <ellipse cx="63" cy="36" rx="7" ry="5"/>
-    <ellipse cx="49" cy="53" rx="7" ry="5"/>
-    <ellipse cx="64" cy="75" rx="7" ry="5"/>
-    <ellipse cx="88" cy="74" rx="7" ry="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water soaks into the dry seed coat and a clear gel forms around the seed</title>
+  <rect x="2" y="2" width="116" height="108" rx="12" fill="#4A6273"/>
+  <rect x="142" y="2" width="116" height="108" rx="12" fill="#5587A6"/>
+  <rect x="282" y="2" width="116" height="108" rx="12" fill="#5587A6"/>
+  <g transform="translate(60 56) rotate(-18)">
+    <ellipse cx="0.0" cy="0.0" rx="24.0" ry="15.4" fill="#D3CABB" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-13.2 -2.4Q-8.4 -8.4 -2.4 -4.8M2.4 3.6Q7.2 -1.2 13.2 1.2M-9.6 6.0Q-6.0 2.9 -2.4 7.2M4.8 -7.2L9.6 -5.8" fill="none" stroke="#4A6273" stroke-width="1.8"/>
   </g>
-  <g fill="#627980">
-    <ellipse cx="63" cy="36" rx="3.5" ry="2.5"/>
-    <ellipse cx="49" cy="53" rx="3.5" ry="2.5"/>
-    <ellipse cx="64" cy="75" rx="3.5" ry="2.5"/>
-    <ellipse cx="88" cy="74" rx="3.5" ry="2.5"/>
+  <path d="M157 20L174 36M172.1 27.21L174 36L165.1 34.61" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M243 20L226 36M234.9 34.61L226 36L227.9 27.21" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M157 94L174 78M165.1 79.39L174 78L172.1 86.79" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M243 94L226 78M227.9 86.79L226 78L234.9 79.39" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <g transform="translate(200 56) rotate(-18)">
+    <ellipse cx="0.0" cy="0.0" rx="24.0" ry="15.4" fill="#D3CABB" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-13.2 -2.4Q-8.4 -8.4 -2.4 -4.8M2.4 3.6Q7.2 -1.2 13.2 1.2M-9.6 6.0Q-6.0 2.9 -2.4 7.2M4.8 -7.2L9.6 -5.8" fill="none" stroke="#4A6273" stroke-width="1.8"/>
   </g>
-  <path d="M104 44l115-26m-115 47l115 27" fill="none" stroke="#2d649b" stroke-width="2"/>
-  <circle cx="91" cy="55" r="16" fill="#526f7e" stroke="#ffffff" stroke-width="8"/>
-  <circle cx="91" cy="55" r="15" fill="none" stroke="#2d649b" stroke-width="5"/>
-  <ellipse cx="91" cy="55" rx="9" ry="6" fill="#b6e0e5" stroke="#e6f4f5" stroke-width="2"/>
-  <ellipse cx="91" cy="55" rx="4" ry="2.7" fill="#312a27"/>
-  <rect x="219" y="10" width="164" height="92" rx="18" fill="#526f7e" stroke="#2d649b" stroke-width="3"/>
-  <ellipse cx="300" cy="56" rx="63" ry="30" fill="#afd2d9" stroke="#e6f4f5" stroke-width="3" transform="rotate(-12 300 56)"/>
-  <ellipse cx="300" cy="56" rx="31" ry="18" fill="#514237" stroke="#312a27" stroke-width="4" transform="rotate(-12 300 56)"/>
-  <path d="M281 56l10-7m8 15l13-8m3-10l5 4" fill="none" stroke="#ac8b74" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(340 56) rotate(-18)">
+    <ellipse cx="0.0" cy="0.0" rx="49.0" ry="37.0" fill="#CDE9FB" stroke="#FFFFFF" stroke-width="3"/>
+  </g>
+  <g transform="translate(340 56) rotate(-18)">
+    <ellipse cx="0.0" cy="0.0" rx="24.0" ry="15.4" fill="#D3CABB" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-13.2 -2.4Q-8.4 -8.4 -2.4 -4.8M2.4 3.6Q7.2 -1.2 13.2 1.2M-9.6 6.0Q-6.0 2.9 -2.4 7.2M4.8 -7.2L9.6 -5.8" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  </g>
+  <path d="M122 56L138 56M131.4 51.48L138 56L131.4 60.52" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M262 56L278 56M271.4 51.48L278 56L271.4 60.52" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

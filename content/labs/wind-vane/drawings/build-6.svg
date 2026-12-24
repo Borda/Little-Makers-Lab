@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Tape two marks beside the vane, seen from above</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <circle cx="200" cy="104" r="28" fill="#5B7FA8" stroke="#1F4E86" stroke-width="1.8"/>
+  <rect x="197.9" y="13" width="4.2" height="140" rx="0.5" fill="#3FA79C" stroke="#0B5A55" stroke-width="1.2"/>
+  <rect x="196.9" y="13" width="2" height="21" rx="0" fill="#F08A52" stroke="#9C2F22" stroke-width="1.2"/>
+  <rect x="196.4" y="118" width="3" height="35" rx="0" fill="#F6C453" stroke="#8A5A12" stroke-width="1.2"/>
+  <circle cx="200" cy="104" r="2.1" fill="#DDE6EA" stroke="#4A6273" stroke-width="1.2"/>
+  <rect x="14.5" y="88.6" width="10.5" height="30.8" rx="1" fill="#FFE07A" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="375" y="88.6" width="10.5" height="30.8" rx="1" fill="#FFE07A" stroke="#8A5A12" stroke-width="1.4"/>
+  <text data-role="part" x="21" y="80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1</text>
+  <text data-role="part" x="379" y="80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2</text>
+  <g data-role="dimension">
+    <path d="M25 166L199 166M25 160L25 172M199 160L199 172" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="112" y="192" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">25 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M201 166L375 166M201 160L201 172M375 160L375 172" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="288" y="192" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">25 cm</text>
+  </g>
+</svg>

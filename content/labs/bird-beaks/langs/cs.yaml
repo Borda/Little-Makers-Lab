@@ -1,5 +1,5 @@
 title: Model ptačích zobáků
-question: 🔮 Odhadni – Pochytáš víc papírových červíků kolíčkem, nebo lžící?
+question: 🔮 Odhadni – Kolik papírových červíků ulovíš kolíčkem a kolik lžící?
 materials:
   - item: 📄 1 list papíru A4
     alternative: čistý zbytek papíru
@@ -9,18 +9,19 @@ tools:
   - item: ✂️ Nůžky a 📏 pravítko
   - item: 🕒 Stopky a ✏️ tužka
 steps:
-  - 🧑 Popros o 30 proužků (5 × 1 cm). Přehni je do stříšek a polož na tác. Vedle dej misku.
-  - Tipni vítěze. ⏳ Lov 30 s kolíčkem do misky. Volnou ruku dej do klína. Zapiš úlovek.
-  - Červíky vrať na stejná místa. Zkus lžíci stejnou rukou. Po 30 s zapiš počet v misce.
-  - ✅ Přidej dvě kola. Vracej jen červíky. Ve 2. kole začni lžící. Vyšel ti tip?
+  - Vystřihni 30 proužků 5 × 1 cm. Přehni je do stříšek a rozestav na tác. Vedle dej misku.
+  - Zapiš tipy vedle tabulky. 🧑 Dospělý řekne Teď! a po ⏳ 30 s Stop! Nasaď kolíček na hřbet červíka. Nos je do misky, druhou ruku nech v klíně.
+  - Zapiš úlovek. Vrať červíky a stejnou rukou lov 30 s lžící. Podsuň ji ze strany pod stříšky.
+  - ✅ Přidej dvě kola. Po každém lovu vrať červíky. Druhé kolo začni lžící. Vyšel ti tip?
 rows: [Kolo, Kolíček, Lžíce]
 variants: ["1", "2", "3"]
-reason: Kolíček sevře jednoho červíka, lžíce jich nabere víc. Tvar zobáku se hodí k potravě, kterou pták loví.
-help: Stříhejte proužky a měřte čas. Papírky držte mimo dosah malých dětí.
+reason: Kolíček tiskne hřbet z obou stran, takže červíka pevně drží. Lžíce červíky jen podepře, takže jich může uvézt víc, ale i ztratit. Co rozhodlo u tebe? Husa zobákem pevně stiskne trávu, kachna jím cedí jídlo z vody.
+help: Zkontrolujte kolíček a měřte čas. Papírky držte mimo dosah malých dětí.
+easier: Lov bez stopek. Přines do misky pět červíků každým zobákem.
+next: Zobák se hodí k jídlu. Jaké hnízdo se hodí k vajíčku?
 challenges:
-  - Předveď úchop zobákem.
-  - Sečti úlovky. O kolik se součty liší?
-  - Tipni vítěze s rovnými červíky. Ověř.
+  child: Sečti úlovky každého zobáku. O kolik se liší?
+  teen: Zmačkej červíky do kuliček. Který úlovek se změní víc? Tipni a ověř.
 how: 🛠️ Připrav loviště
 why: 💡 Pochop rozdíl
 test: 🧪 Vyber si zobák
@@ -28,18 +29,17 @@ improve: 🚀 Vylepši pokus
 gap: Čas na jeden pokus
 construction:
   - [
-      "Připrav proužky",
-      "Narýsuj na papír tři sloupce široké 5 cm. Rozděl je na deset řádků po 1 cm. 🧑 Popros dospělého o vystřižení všech 30 proužků. Papírky drž mimo dosah batolat.",
+      "Nastříhej proužky",
+      "Narýsuj na papír tři sloupce široké 5 cm. Rozděl je na deset řádků po 1 cm. Vystřihni nejdřív celé sloupce. Každý pak rozstříhej po čarách. Papírky drž mimo dosah malých dětí.",
     ]
   - [
-      "Vytvaruj červíky",
-      "Přilož krátké konce proužku k sobě. Uprostřed ho lehce přehni a rozevři do nízké stříšky. Oba konce se dotýkají stolu. Podle první stříšky slož ostatní.",
+      "Slož stříšky",
+      "Přilož krátké konce proužku k sobě a přejeď prstem po přehybu. Pak ho rozevři do stříšky. Projede pod ní tužka? Podle první slož ostatní.",
     ]
   - [
-      "Rozlož tři řady",
-      "Na hladký tác postav tři řady po deseti červících. Všechny otoč stejně, hřbetem nahoru. Mezi sousedy nech mezery, aby šel každý zvednout zvlášť.",
+      "Rozestav červíky",
+      "Na tác postav tři řady po deseti červících, hřbetem nahoru. Mezi nimi nech mezery. Vedle dej prázdnou misku. Má kolíček třísku nebo volnou pružinu? Vezmi jiný.",
     ]
-  - [
-      "Přidej misku a zobáky",
-      "Vedle tácu postav prázdnou misku. Připrav lžíci a kolíček. Má třísku nebo uvolněnou pružinu? Nepoužívej ho. 🧑 Popros dospělého, ať připraví stopky na 30 s.",
-    ]
+checks:
+  - ["Lžíce červíky jen tlačí", "Polož lžíci naplocho. Podsuň špičku do otvoru stříšky, ne proti papíru."]
+  - ["Červík z kolíčku padá", "Nasaď kolíček hlouběji, aby čelisti držely celý hřbet. Pak teprve povol prsty."]

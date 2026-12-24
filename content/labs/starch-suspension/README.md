@@ -1,6 +1,8 @@
 # 🧪 Starch suspension
 
-Dip slowly, tap quickly, then dip slowly again. Compare the resistance using the same index finger and spot once the surface settles. The extra slow dip checks whether the resistance subsides. This test compares the combined action of dipping and tapping at different speeds, with qualitative resistance rather than calibrated force.
+Dip slowly, tap quickly, then dip slowly again. Record where the same index finger stops: on the surface, part of the way down or at the bottom. Start each trial 2 cm above the same spot once the surface settles. The extra slow dip checks whether the mixture becomes runny again. The stopping depth is visible evidence, while the force of the finger stays uncalibrated.
+
+The full activity suits ages 4–12. The child adds the water, stirs and does every trial. An adult helps to measure and to squash stubborn lumps. The second page shows how the finished mixture flows and how to repair one that is too dry or too runny, because the test says nothing with a wrong mixture.
 
 ## 📚 Sources and setup
 
@@ -16,14 +18,15 @@ The model measures 324.8 mL of bowl capacity, 1.65 cm of illustrative fill depth
 
 ## 🔬 Checked science
 
-- A dense cornstarch suspension acts like a liquid when disturbed lightly and hardens when driven strongly.[^1] The paper explains the hardening as a solidification front of jammed particles after impact; the card's simpler line that water cannot flow between grains in time is a simplification the abstract does not state.
+- A dense cornstarch suspension acts like a liquid when disturbed lightly and hardens when driven strongly.[^1] The paper explains the hardening as a solidification front of jammed particles after impact; the card says in simpler words that a quick tap drives the grains together and they jam. The enlarged grains in the comparison drawing are a schematic.
 - A recipe of about two parts cornstarch to one part water by volume makes oobleck, as the card's 100 ml to 50 ml does.[^2] Another university outreach demo uses a different ratio (one part water to 1.5 parts cornstarch), so the amount is approximate.
-- Adding a little water thins a thick mix and adding cornstarch thickens a runny one.[^3]
+- Adding a little water thins a thick mix and adding cornstarch thickens a runny one, as in the two repair boxes.[^3]
 - Oobleck can grow fungi and spores after about a day, so it is binned after the trial and hands are washed.[^4]
 - Oobleck does not go down the sink.[^5]
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Slowly sinking block*. Set the suggested age to 4–12 instead of 6–12. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Starch suspension* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Identify maize starch using the manufacturer’s Gustin listing.

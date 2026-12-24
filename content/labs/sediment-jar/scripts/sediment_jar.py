@@ -4,7 +4,7 @@ Purpose: Check that the selected jar fits a full water dose and both measures of
     sediment with room left to shake, including the extra-soil challenge.
 Scope: Read centimetres and millilitres from the isolated studio geometry. An ideal
     cylindrical jar and fitted cap give approximate household dimensions. The
-    illustrated sediment layers are a static possible view and use no simulation.
+    freshly shaken mixture is drawn as one even body and hides the settling result.
 Usage: Run make model sediment-jar or make render sediment-jar at the repository root.
 Outputs: Add the closed plastic jar and its contents, then print measured capacity and headroom.
 Failure: Raise ValueError if the cap cannot seat or either dose lacks shaking space.
@@ -54,7 +54,7 @@ def _cylinder(name, radius, bottom, top, finish):
     return part
 
 
-def _fit(d, jar, lid, skirt, layers):
+def _fit(d, jar, lid, skirt, mixture):
     """Measure jar capacity and verify real contact between meshes."""
     jar_vertices = list(jar.data.vertices)
     floor = jar_vertices[-1].co.z
@@ -75,15 +75,12 @@ def _fit(d, jar, lid, skirt, layers):
         raise ValueError("The skirt must fit around the neck and overlap the lid")
     area = pi * inner**2
     capacity = area * (rim - floor)
-    previous = floor
-    for part in layers:
-        points = [part.matrix_world @ v.co for v in part.data.vertices]
-        low, high = min(p.z for p in points), max(p.z for p in points)
-        if not (isclose(low, previous, abs_tol=0.00001) and high > low and max(p.x for p in points) < inner):
-            raise ValueError("Each layer must meet the layer below and fit inside the jar")
-        previous = high
+    points = [mixture.matrix_world @ v.co for v in mixture.data.vertices]
+    low, high = min(p.z for p in points), max(p.z for p in points)
+    if not (isclose(low, floor, abs_tol=0.00001) and max(p.x for p in points) < inner):
+        raise ValueError("The mixture must rest on the floor and fit inside the jar")
     total = sum(d[key] for key in ("sand_ml", "soil_ml", "water_ml"))
-    if not isclose(previous - floor, total / area, abs_tol=0.00001):
+    if not isclose(high - floor, total / area, abs_tol=0.00001):
         raise ValueError("The drawn fill height must reflect the dose")
     for volume in (total, total + d["soil_ml"]):
         headroom = capacity - volume
@@ -93,7 +90,7 @@ def _fit(d, jar, lid, skirt, layers):
 
 
 def assemble() -> None:
-    """Stage the sealed clear jar against a pale surface so its layers show."""
+    """Stage the sealed clear jar against a pale surface so the murky water shows."""
     d = dimensions()
     r, wall, h = d["inner_radius"], d["wall"], d["inner_height"]
     rim = h + wall
@@ -125,20 +122,14 @@ def assemble() -> None:
         grip = box("Lid grip", pos, (0.07, 0.11, 0.55), teal, 0.035)
         grip.rotation_euler.z = angle
 
-    pale = material("Pale sand grains", (0.72, 0.48, 0.24), (35, 35, 35), 0.028, 0.87)
-    brown = material("Fine sediment", (0.36, 0.16, 0.075), (23, 23, 20), 0.021, 0.81)
-    water = material("Lightly cloudy water", (0.78, 0.66, 0.49), (2, 2, 2), 0, 0.08)
-    shader = water.node_tree.nodes.get("Principled BSDF")
-    shader.inputs["Transmission Weight"].default_value = 0.76
+    muddy = material("Freshly shaken muddy water", (0.42, 0.25, 0.12), (9, 9, 9), 0.004, 0.2)
+    shader = muddy.node_tree.nodes.get("Principled BSDF")
+    shader.inputs["Transmission Weight"].default_value = 0.25
     shader.inputs["IOR"].default_value = 1.33
     area = pi * r**2
-    bottom = wall
-    layers = []
-    for key, name, finish in (("sand_ml", "Sand", pale), ("soil_ml", "Fine soil", brown), ("water_ml", "Water", water)):
-        top = bottom + d[key] / area
-        layers.append(_cylinder(name, r - 0.005, bottom, top, finish))
-        bottom = top
-    _fit(d, jar, lid, skirt, layers)
+    dose = sum(d[key] for key in ("sand_ml", "soil_ml", "water_ml"))
+    mixture = _cylinder("Shaken mixture", r - 0.005, wall, wall + dose / area, muddy)
+    _fit(d, jar, lid, skirt, mixture)
 
     table = material("Pale cool tabletop", (0.63, 0.75, 0.79), (2, 14, 14), 0.005, 0.56)
     box("Table", (0, 0, -1), (100, 100, 2), table, 0.15)

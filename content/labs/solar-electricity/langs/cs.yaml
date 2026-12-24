@@ -1,44 +1,28 @@
 title: Sluneční elektrárna
-question: 🔮 Odhadni – Uvidíš číslici, když zakryješ půl článku?
+question: 🔮 Odhadni – Co se stane s osmičkou na displeji, když zakryješ půl článku?
 materials:
-  - item: 📦 Proužek neprůsvitného kartonu
-    detail: širší než článek
+  - item: 📦 Prázdná krabička od čaje
+    detail: tenký karton
 tools:
-  - item: 🔆 Kalkulačka jen na světlo
-    alternative: vzorové nákresy
-  - item: ✏️ Tužka
+  - item: 🔢 Solární kalkulačka
+    alternative: hračka, sleduj pohyb
+  - item: ✂️ Nůžky, pravítko, tužka
 steps:
-  - "🧑 U zavřeného okna polož kalkulačku do stálého světla. Zadej 8. Vyber místo, odkud ji čteš."
-  - Zakrývej jen tmavý proužek článku podle A–C. Kalkulačkou nehýbej.
-  - Po každé změně počkej 5 s. Změnilo se světlo? Zkus celou řadu znovu.
-  - ✅ Zapiš, kdy přečteš 8. Bez kalkulačky přečti vzor A–C a označ ho jako vzor.
+  - Narýsuj a vystřihni proužek 10 × 2 cm. Dej kalkulačku na suchý stůl k zavřenému oknu.
+  - Najdi tmavý článek s políčky. Zadej 8. Nic? Stiskni ON, nebo jdi blíž k oknu, ale nehleď do slunce. Pak už kalkulačkou nehýbej.
+  - Vyplň tipy a řádek A. Pro B drž proužek vlevo a zakryj půlku políček, ne displej. ⏳ Pomalu počítej do 5.
+  - ✅ Vidíš 8? Zapiš ano, nebo ne. Sundej proužek a znovu zadej 8. Pro C zakryj celý článek a zase počítej. Zašlo slunce? Začni znovu od A.
 rows: [Odkryto, Tip, "Vidím 8?"]
-variants: [A · Vše, B · Polovina, C · Nic]
-reason: Článek mění světlo na elektřinu. Zakryješ-li ho, vyrobí jí méně a displej může zhasnout. Větší solární panel vyrobí víc.
-help: Ověřte v návodu napájení jen světlem. Kryt neotevírejte. Zkoušejte na suchu, bez zásuvky.
+variants: [A · Celý článek, B · Polovina, C · Nic]
+reason: Článek mění světlo na elektřinu. Proužek světlo zastaví, takže jí článek vyrobí méně. Když jí displej nemá dost, číslice zmizí. Vyšel ti tip? Ve stínu vyrobí méně i solární panel na střeše.
+help: Předem ověřte, že kalkulačka nemá baterii. Se zakrytým článkem zhasne. Kryt neotevírejte. Zkoušejte na suchu, bez zásuvky.
 challenges:
-  - "Ohlas, kdy znamení zmizelo."
-  - "Kdy naposled přečteš 8?"
-  - "Tipni a ověř návrat 8 při odkrývání. Stejné světlo, čekej 5 s."
+  child: Zakrývej políčka po jednom, vždy počítej do 5. Kolik jich zbývá, když 8 zmizí? Porovnej dva pokusy.
+  teen: Zadej 8. Zakryj polovinu jinak, ať z každého políčka kousek kouká. Displej nech volný. Tipni a porovnej s B.
+easier: Zadej 8 a polož proužek přes celý článek. Co dělá displej?
+next: Světlo displej rozsvítilo. Teď ho zkus zhasnout brýlemi.
 how: 🛠️ Připrav stínítko
 test: 🧪 Zakryj článek
-why: 💡 Pochop, jak světlo napájí displej
+why: 💡 Pochop, co živí displej
 improve: 🚀 Zpřesni pokus
-gap: Vzorové nákresy
-construction:
-  - [
-      "Najdi článek",
-      "🧑 Dospělý v návodu ověří, že kalkulačka běží jen na světlo. Najdi displej a vedle něj tmavý proužek s políčky. To je článek. Bez kalkulačky je najdi ve vzoru A.",
-    ]
-  - [
-      "Přilož kartonek",
-      "Přilož kartonek pravou hranou k pravému konci článku. Musí být o kousek delší i vyšší. Na levém konci článku udělej na kartonku čárku.",
-    ]
-  - [
-      "Najdi polovinu",
-      "Přelož kartonek tak, aby pravá hrana dosedla na čárku. Ohyb je v půlce článku. Rozlož ho a ohyb obtáhni tužkou. Když ohyb srovnáš s levým krajem článku, kartonek zakryje půlku.",
-    ]
-  - [
-      "Připrav start",
-      "🧑 U zavřeného okna polož s dospělým kalkulačku na suchý stůl do stálého světla. Kartonek stáhni doleva. Vidíš celý článek i displej? Zkontroluj, že na článek nepadá stín ruky.",
-    ]
+gap: Délka proužku

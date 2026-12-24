@@ -1,17 +1,17 @@
-"""Build the bent speaking hose on a low work surface.
+"""Build the bent speaking hose on the floor round a wall corner.
 
-Purpose: Check the open bore and that the hose clears the carton in a tabletop corner.
+Purpose: Check the open bore, that the hose clears the wall corner and that it reaches both seated children.
 Scope: Read centimetres from out/geometry.json in the lab working directory. Form both
     walls and the end rims as one open-bore mesh. Model the tube at rest without a person.
     The resting hose has a quarter-circle bend between two straight, equal runs.
 Usage: Run make model corner-whisper or make render corner-whisper from the repository root.
-Outputs: Add the box, hose, surface and studio lighting to the current Blender scene.
-Failure: Raise ValueError if the bore, floor contact, bend length or corner clearance is invalid.
+Outputs: Add the wall, hose, floor and studio lighting to the current Blender scene.
+Failure: Raise ValueError if the bore, floor contact, bend length, corner clearance, reach or line of sight is invalid.
 Used by: The shared Blender studio for the corner whisper lab and chapter opening.
 """
 
 from itertools import pairwise
-from math import cos, isclose, pi, sin, tau
+from math import cos, hypot, isclose, pi, sin, tau
 
 import bpy
 from mathutils import Vector
@@ -74,7 +74,7 @@ def _hose(d, rubber):
         face.use_smooth = True
 
     measured_length = sum((after - before).length for before, after in pairwise(centers))
-    # Distance to the first-quadrant carton is straight for its two faces and radial for its corner.
+    # Distance to the first-quadrant wall is straight for its two faces and radial for its corner.
     clearance = min(Vector((min(v.co.x, 0), min(v.co.y, 0))).length for v in mesh.vertices)
     openings = [mesh.vertices[index + sides].co for index in (0, rows * row_size)]
     if not (
@@ -92,18 +92,33 @@ def _hose(d, rubber):
     )
 
 
-def assemble() -> None:
-    """Place the hose round the corner of a closed carton on the table."""
-    d = dimensions()
-    rubber = material("Teal hose", (0.008, 0.23, 0.26), (3, 5, 6), 0.003, 0.26)
-    _hose(d, rubber)
+def _check_seats(d) -> None:
+    """Confirm that the wall hides the children from each other and that the hose reaches both of them."""
+    along, out = d["seat_from_corner"], d["head_from_wall"]
+    # The straight line between the heads crosses the wall when its midpoint lies behind both faces.
+    depth = (along - out) / 2
+    # The bend stays on the floor and each end rises straight to the mouth or the ear.
+    route = 2 * hypot(along - d["bend_radius"], d["head_height"]) + pi * d["bend_radius"] / 2
+    if depth <= 0 or route >= d["hose_length"]:
+        raise ValueError("Check that the wall hides both heads and that the hose reaches them")
+    print(f"Seats verified: sight line {depth:.1f} cm inside the wall, {d['hose_length'] - route:.1f} cm of spare hose")
 
-    cardboard = material("Kraft cardboard", (0.62, 0.36, 0.16), (4, 5, 13), 0.06)
-    tape = material("Paper packing tape", (0.72, 0.53, 0.29), (9, 9, 12), 0.025)
-    surface = material("Pale limestone", (0.69, 0.73, 0.70), (0.5, 1, 1), 0.07)
-    side, height = d["box_side"], d["box_height"]
-    box("Carton", (side / 2, side / 2, height / 2), (side, side, height), cardboard, 0.4)
-    box("Paper packing tape", (side / 2, side / 2, height + 0.02), (4.8, side - 0.25, 0.04), tape, 0.015)
-    box("Table", (0, 0, -1), (250, 250, 2), surface, 0)
-    light((-74, -81, 135), (13, 13, 14), 188000, 110)
-    light((60, 45, 93), (24, 23, 8), 105000, 100)
+
+def assemble() -> None:
+    """Place the hose on the floor round the outer corner of two walls."""
+    d = dimensions()
+    plastic = material("Yellow plastic hose", (0.86, 0.47, 0.03), (3, 5, 6), 0.003, 0.3)
+    _hose(d, plastic)
+    _check_seats(d)
+
+    plaster = material("Painted wall", (0.50, 0.66, 0.70), (2, 2, 2), 0.02)
+    trim = material("White skirting", (0.88, 0.88, 0.84), (2, 2, 2), 0.01)
+    boards = material("Oak floor", (0.33, 0.21, 0.12), (0.5, 6, 6), 0.02)
+    width, height = d["wall_width"], d["wall_height"]
+    depth, rise = d["skirting_depth"], d["skirting_height"]
+    box("Wall", (width / 2, width / 2, height / 2), (width, width, height), plaster, 0.3)
+    side = width / 2 - depth / 2
+    box("Skirting", (side, side, rise / 2), (width + depth, width + depth, rise), trim, 0.3)
+    box("Floor", (0, 0, -1), (500, 500, 2), boards, 0)
+    light((-150, -90, 190), (10, 10, 20), 420000, 130)
+    light((60, -190, 150), (20, 10, 20), 240000, 130)

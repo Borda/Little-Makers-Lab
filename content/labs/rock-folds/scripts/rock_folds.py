@@ -93,15 +93,15 @@ def assemble() -> None:
     """Check all three stages and photograph the middle one."""
     d = dimensions()
     length, middle, final = d["spans"]
-    width, base, thicker = d["width"], d["thickness"], d["challenge_thickness"]
-    if not length > middle > final > 0 or width <= 0 or not thicker > base > 0:
+    width, thickness = d["width"], d["thickness"]
+    if not length > middle > final > 0 or width <= 0 or thickness <= 0:
         raise ValueError("Use three decreasing positive spans and positive strip dimensions")
     colours = [
         material("Indigo clay", (0.055, 0.10, 0.39), (8, 8, 8), 0.014),
         material("Sunflower clay", (1.0, 0.7, 0.035), (7, 7, 7), 0.014),
         material("Terracotta clay", (0.72, 0.085, 0.025), (6, 6, 6), 0.014),
     ]
-    for span, thickness in ((length, base), (final, base), (final, thicker), (middle, base)):
+    for span in (length, final, middle):
         profile = _profile(length, span)
         # With width fixed, extra vertical thickness preserves the volume as the span shrinks.
         layers = [_layer(profile, width, thickness * length / span, i, clay) for i, clay in enumerate(colours)]

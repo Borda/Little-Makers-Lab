@@ -1,26 +1,30 @@
 title: Expansion joint
-question: 🔮 Predict – When will the cardboard road buckle as you push its sections together?
+question: 🔮 Predict – How many cm can you slide the book before the card road rises?
 materials:
   - item: 📦 Thin card
-    detail: 4 strips, 12 × 5 cm each (2 spare)
-  - item: 🟨 Tape
+    detail: 4 strips 12 × 5 cm, cereal box
+  - item: 🟨 Paper tape
+    detail: about 30 cm
 tools:
   - item: 📏 Ruler
-  - item: ✂️ Scissors
+    detail: at least 20 cm
+  - item: ✂️ Scissors and ✏️ pencil
   - item: 📚 2 small books
+    detail: with hard covers
 steps:
-  - 🧑 With an adult, cut 4 strips. On a table, tape one strip 2 cm under the edge of each book. Keep two as spares.
-  - Align the ends 2 cm apart. Line up zero with the left edge of the right book. The numbers increase to the left.
-  - Hold the left book. Slide the right one left up to 3 cm. Stop at the first lift. Read the distance at the left edge of the right book. Call out at the first bump.
-  - ✅ Record the travel at lift or “no lift”. Try gaps of 1 cm and 0 cm. Replace bent strips with the spares.
+  - 🧑 With an adult, cut 4 flat strips, 12 × 5 cm. Draw a centre line on each. Put two away.
+  - Turn the books bottom up. Tape a strip to each, with 2 cm on the book. Turn them back.
+  - Tape the ruler to the table. Left book’s edge at 0, right strip from 12. The gap is 2 cm.
+  - ✅ Write a guess. Hold the right book, slowly push the left to 3 at most. Road up? Stop, read the number at the left book’s edge. Still flat? Write “nothing”. Try 1 and 0 cm gaps.
 rows: [Gap, My guess (cm), Travel (cm)]
 variants: [2 cm, 1 cm, 0 cm]
-reason: Warm road sections can get longer. The gap leaves room before they start pressing against each other. That is why concrete roads have gaps between sections.
-help: Help with cutting. Stop the test if the tape comes loose.
+reason: The strips touch and push on each other. They cannot go forward, so they rise. Was your guess right? Heat makes a concrete road longer. A gap gives it room. From the pavement, find a bridge joint.
+help: Help with measuring and cutting. If the tape comes loose, stop the test.
 challenges:
-  - Watch the road. Point to where it bulges.
-  - How much further did the book slide with the wider gap?
-  - Guess the slide at a 1.5 cm gap. Use flat strips and slide just as slowly, up to 3 cm.
+  child: How much further did the book go with a 2 cm gap than with 0 cm?
+  teen: Choose your own gap, such as 15 mm. Guess the travel in mm and test it with flat strips.
+easier: Watch the road from the side. Shout “stop” as soon as it rises.
+next: How will you fold paper so a bridge holds more blocks?
 how: 🛠️ Build the road
 why: 💡 Understand the gap
 test: 🧪 Measure the travel
@@ -28,18 +32,17 @@ improve: 🚀 Improve the test
 gap: Widest gap
 construction:
   - [
-      "Cut the road",
-      "🧑 With an adult, cut two 12 × 5 cm strips of thin card. Stack them. Do all four corners match? Separate them and check that each strip lies flat. Cut two spares the same way.",
-    ]
-  - [
       "Tape strips to books",
-      "Turn a book bottom up. Centre the short end of a strip along one edge with 2 cm resting on the book. Tape across the join. Repeat with the other book.",
+      "Lay a book bottom up. Put a strip line side down at the middle of its edge. 2 cm rests on the book. Tape over the end and smooth it down. Turn the book back. Can you see the line, and does the strip lie on the table? Prepare the other book the same way, with its strip pointing at the first one.",
     ]
   - [
-      "Line up the road",
-      "Turn the books tape side down with the strips pointing towards each other. Use the ruler along the road to line up the two strips. Leave 2 cm between their ends.",
+      "Set the gap",
+      "Tape the ruler to the table in front of the books, with numbers rising to the right. Set the edge of the left book at 0. Its strip now ends at 10. Move the right book so its strip starts at 12. Do both lines make one? For a 1 cm gap, the right strip starts at 11, and for a 0 cm gap at 10. The left book always starts at 0.",
     ]
   - [
-      "Mark the start",
-      "Set the ruler beside the right book along its path. Line up zero with the left edge of the book. The numbers increase to the left. Mark the start with tape on the table.",
+      "Push and stop in time",
+      "Hold the right book with one hand. With the other, slowly push the left book to the right. Did the road rise? Stop at once. Read the ruler at the edge of the left book and write the number down. Still flat at 3? Stop and write “nothing”. Then move the left book back to 0. Swap a bent strip for a spare.",
     ]
+checks:
+  - ["One strip rode over the other", "It rose too, because it had no room. Stop and record the travel."]
+  - ["The strips point apart", "Turn the right book until both lines make one. Repeat the test."]

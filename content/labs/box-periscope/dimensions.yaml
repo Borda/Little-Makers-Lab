@@ -1,13 +1,17 @@
-# Centimetres. Mark both cardboard end squares through the same diagonal.
-rail_height: 28
-rail_depth: 4
-mirror_width: 6
-mirror_length: 5.6
+# Centimetres. Both sloping lines cross the end squares of one cardboard side in the same direction.
+rail_height: 21
+rail_depth: 5
+mirror_width: 7
+mirror_length: 7
 mirror_thickness: 0.18
 tilt: 45
-obstacle_height: 20
-obstacle_x: 12
+obstacle_height: 15
+obstacle_x: 7.5
 obstacle_depth: 10
-message_x: 34
+message_x: 28
+message_z: 18
+message_side: 8
 eye_x: -12
-foil_side: 8
+foil_side: 10
+hood_length: 16
+hood_width: 10

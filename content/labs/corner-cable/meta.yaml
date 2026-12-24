@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: corner-cable
 views:
-  preview: { position: [8, -38, 29], target: [0, 0, 4], scale: 35, size: [1160, 680] }
-  lab: { position: [6, -40, 29], target: [0, 0, 4], scale: 35, size: [1160, 625] }
+  preview: { position: [11, -38, 29], target: [3, 0, 4], scale: 35, size: [1160, 680] }
+  lab: { position: [9, -40, 29], target: [3, 0, 4], scale: 35, size: [1160, 625] }
 minutes: 30
 age: 7–12
+next: movable-pulley
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 cm
 comparison: drawings/travel.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

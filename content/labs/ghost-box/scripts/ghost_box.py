@@ -1,157 +1,208 @@
-"""Build the ghost box and locate the virtual image from a fixed viewing position.
+"""Build the ghost box and locate the virtual image from the child's viewing positions.
 
-Purpose: Check that the plate reflects the white figure into the visible volume of the dark box through an
-    unobstructed view, while a folded baffle hides the figure itself.
-Scope: Read centimetres from out/geometry.json and model the box, clear lid, baffle, paper silhouette and torch.
-    Ideal planar reflection locates the image. Lid clarity, relative illumination and readability need a family trial.
+Purpose: Check that the clear plastic hangs at its angle, reflects the white figure into the visible volume of the box
+    and lets the child see it over the screen, while the screen hides the figure itself.
+Scope: Read centimetres from out/geometry.json and model the box, dark card, clear plastic, tapes, screen and torch.
+    Ideal planar reflection locates the image. Clarity, brightness and the grip of the tape need a family trial.
 Usage: Run make model ghost-box or make render ghost-box at the repository root.
-Outputs: Add the table scene and report the reflected image bounds and the smallest clear-lid margin.
-Failure: Raise ValueError if the image lies outside the box or a defined viewing ray is blocked or misses the lid.
+Outputs: Add the table scene and report the reflected image, the free tape length and the smallest clear margin.
+Failure: Raise ValueError if the image leaves the box, a viewing ray is blocked or the torch beam meets the plastic.
 Used by: tools/studio.py in an isolated copy of this lab.
 """
 
-from math import cos, radians, sin
+from math import cos, hypot, pi, radians, sin
 
 import bpy
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
+RIM = 0.24
+OUTLINE = [
+    (-0.5, 0.0),
+    (-0.47, -0.2),
+    (-0.38, -0.36),
+    (-0.22, -0.43),
+    (0.1, -0.46),
+    (0.5, -0.5),
+    (0.38, -0.32),
+    (0.5, -0.16),
+    (0.38, 0.0),
+    (0.5, 0.16),
+    (0.38, 0.32),
+    (0.5, 0.5),
+    (0.1, 0.46),
+    (-0.22, 0.43),
+    (-0.38, 0.36),
+    (-0.47, 0.2),
+]
 
-def _plastic() -> bpy.types.Material:
-    """Combine the transmitted box view with a weak sharp reflection."""
-    plastic = bpy.data.materials.new("Clear lid")
+
+def _clear() -> bpy.types.Material:
+    """Show the box through the sheet and leave a faint gloss on its surface."""
+    plastic = bpy.data.materials.new("Clear plastic")
     plastic.use_nodes = True
     tree = plastic.node_tree
     tree.nodes.remove(tree.nodes.get("Principled BSDF"))
     clear = tree.nodes.new("ShaderNodeBsdfTransparent")
-    clear.inputs["Color"].default_value = (0.97, 0.98, 1, 1)
+    clear.inputs["Color"].default_value = (0.93, 0.97, 0.99, 1)
     gloss = tree.nodes.new("ShaderNodeBsdfGlossy")
-    gloss.inputs["Roughness"].default_value = 0.018
+    gloss.inputs["Roughness"].default_value = 0.05
     mix = tree.nodes.new("ShaderNodeMixShader")
-    # Use a fixed coefficient to make the illustrated reflection readable at print size.
-    mix.inputs[0].default_value = 0.16
+    mix.inputs[0].default_value = 0.08
     tree.links.new(clear.outputs[0], mix.inputs[1])
     tree.links.new(gloss.outputs[0], mix.inputs[2])
     tree.links.new(mix.outputs[0], tree.nodes.get("Material Output").inputs["Surface"])
     return plastic
 
 
-def _figure(d, white, ink):
-    """Make a white paper ghost lying face up with its head towards the viewer."""
-    profile = [
-        (-0.49, -0.02),
-        (-0.44, -0.28),
-        (-0.27, -0.37),
-        (-0.09, -0.38),
-        (0.1, -0.47),
-        (0.46, -0.5),
-        (0.36, -0.23),
-        (0.5, 0.03),
-        (0.37, 0.22),
-        (0.46, 0.5),
-        (0.1, 0.47),
-        (-0.09, 0.37),
-        (-0.28, 0.37),
-        (-0.44, 0.26),
-    ]
-    verts = [(x * d["figure_length"], y * d["figure_width"], 0.12) for x, y in profile]
-    mesh = bpy.data.meshes.new("Cut paper outline")
+def _figure(d: dict, white: bpy.types.Material, ink: bpy.types.Material) -> bpy.types.Object:
+    """Lay a white paper ghost face up with its head towards the child."""
+    verts = [(x * d["figure_length"], y * d["figure_width"], 0.1) for x, y in OUTLINE]
+    mesh = bpy.data.meshes.new("White paper ghost")
     mesh.from_pydata(verts, [], [tuple(range(len(verts)))])
     mesh.update()
-    shape = bpy.data.objects.new("White paper figure", mesh)
+    shape = bpy.data.objects.new("White paper ghost", mesh)
     bpy.context.collection.objects.link(shape)
     shape.data.materials.append(white)
-    for y in (-0.47, 0.47):
-        bpy.ops.mesh.primitive_cylinder_add(radius=0.15, depth=0.01, location=(-1.12, y, 0.128))
-        bpy.context.object.name = "Eye drawn on figure"
+    for y in (-0.6, 0.6):
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.28, depth=0.01, location=(-1.2, y, 0.108))
+        bpy.context.object.name = "Eye drawn on the ghost"
         bpy.context.object.data.materials.append(ink)
     return shape
 
 
-def _torch(body, rubber, gold) -> None:
-    """Aim a model torch at the face-up figure from the side."""
-    box("Torch", (0, -19.3, 2.0), (3.9, 10.1, 4), body, 0.7)
-    for y in (-22.0, -21.2, -20.4, -19.6, -18.8):
-        box("Grip", (0, y, 2), (3.95, 0.28, 3.93), rubber, 0.13)
-    box("Switch", (0, -16.7, 4.06), (0.83, 1.2, 0.23), gold, 0.11)
-    bpy.ops.mesh.primitive_cylinder_add(radius=1.6, depth=0.07, location=(0, -14.23, 2), rotation=(radians(90), 0, 0))
-    bpy.context.object.name = "Lens"
-    bpy.context.object.data.materials.append(gold)
-    bpy.ops.object.light_add(type="SPOT", location=(0, -14.17, 2))
-    beam = bpy.context.object
-    beam.rotation_euler = (Vector((0, 0, 0.12)) - beam.location).to_track_quat("-Z", "Y").to_euler()
-    beam.data.energy = 29000
-    beam.data.shadow_soft_size = 0.3
-    beam.data.spot_size = radians(28)
-    beam.data.spot_blend = 0.65
+def _torch(place: tuple, heading: float, body: bpy.types.Material, dark: bpy.types.Material, lens: bpy.types.Material):
+    """Rest an unlit torch on the table, its lens end towards the heading."""
+    along = Vector((cos(heading), sin(heading), 0))
+    for name, start, length, radius, paint in (
+        ("Torch plastic body", 0.0, 7.5, 1.35, body),
+        ("Torch plastic head", 7.5, 2.4, 1.75, dark),
+        ("Torch lens", 9.85, 0.12, 1.45, lens),
+        ("Torch plastic end", -0.7, 0.7, 1.35, dark),
+    ):
+        middle = Vector((*place, 1.75)) + along * (start + length / 2)
+        bpy.ops.mesh.primitive_cylinder_add(
+            vertices=64, radius=radius, depth=length, location=middle, rotation=(0, pi / 2, heading)
+        )
+        bpy.context.object.name = name
+        bpy.context.object.data.materials.append(paint)
+    switch = Vector((*place, 3.1)) + along * 5
+    box("Torch plastic switch", tuple(switch), (1.3, 0.7, 0.3), lens, 0.1).rotation_euler.z = heading
+
+
+def _strip(name: str, start: Vector, end: Vector, width: float, paint: bpy.types.Material) -> None:
+    """Stretch a flat piece of tape between two points of the same depth."""
+    middle, span = (start + end) / 2, end - start
+    piece = box(name, tuple(middle), (span.length, width, 0.03), paint, 0)
+    piece.rotation_euler = span.to_track_quat("X", "Z").to_euler()
+
+
+def _check_views(d: dict, points: list[Vector], center: Vector, normal: Vector, tangent: Vector) -> None:
+    """Trace the direct and the reflected view from the lowest and the highest eye position."""
+    front, screen, height = d["box_front"], d["screen_x"], d["screen_height"]
+    images = [point - 2 * (point - center).dot(normal) * normal for point in points]
+    for image in images:
+        if not (front < image.x < front + d["box_depth"] and 0 < image.z < d["box_height"]):
+            raise ValueError("The reflection must lie inside the box")
+    margins, hidden, seen = [], [], []
+    for eye_height in (d["viewer_low"], d["viewer_high"]):
+        eye = Vector((d["viewer_x"], 0, eye_height))
+        for point, image in zip(points, images, strict=True):
+            hidden.append(height - eye.lerp(point, (screen - eye.x) / (point.x - eye.x)).z)
+            seen.append(eye.lerp(image, (screen - eye.x) / (image.x - eye.x)).z - height)
+            ray = image - eye
+            hit = eye + (center - eye).dot(normal) / ray.dot(normal) * ray - center
+            margins.append(d["lid_size"] / 2 - RIM - max(abs(hit.dot(tangent)), abs(hit.y)))
+    if min(hidden) <= 0 or min(seen) <= 0:
+        raise ValueError("The screen must hide the paper ghost and clear the reflected view")
+    if min(margins) <= 0:
+        raise ValueError("A reflected ray misses the clear plastic")
+    low, high = min(image.z for image in images), max(image.z for image in images)
+    print(f"Reflection {min(image.x for image in images) - front:.2f} cm inside the box, {low:.2f}-{high:.2f} cm high")
+    print(f"Eyes {d['viewer_low']}-{d['viewer_high']} cm high: paper hidden by {min(hidden):.2f} cm,")
+    print(f"reflection {min(seen):.2f} cm above the screen, nearest clear margin {min(margins):.2f} cm")
+
+
+def _check_beam(d: dict, points: list[Vector], center: Vector, normal: Vector) -> None:
+    """Keep the hand-held torch and its beam below the clear plastic and off the screen."""
+    lamp = Vector((d["torch_x"], d["torch_y"], d["torch_z"]))
+    gaps = []
+    for point in points:
+        for step in range(51):
+            spot = lamp.lerp(point, step / 50)
+            if abs(spot.y) <= d["lid_size"] / 2:
+                gaps.append((center - spot).dot(normal))
+            if spot.x <= d["screen_x"]:
+                raise ValueError("The screen stands in the way of the light")
+    if min(gaps) <= 0:
+        raise ValueError("The beam must reach the paper ghost below the plastic")
+    print(f"Torch beam clears the plastic by {min(gaps):.2f} cm")
 
 
 def assemble() -> None:
-    """Fit the lid into the box opening and check rays through its clear zone."""
+    """Hang the plastic in the box opening and check every line of sight."""
     d = dimensions()
     front, depth, width, height = d["box_front"], d["box_depth"], d["box_width"], d["box_height"]
     size, angle = d["lid_size"], radians(d["lid_tilt"])
-    dark = material("Dark shoebox board", (0.026, 0.040, 0.068), (22, 38, 17), 0.034)
-    rim = material("Light blue lid rim", (0.52, 0.72, 0.73), (11, 11, 11), 0.006, 0.31)
-    white = material("White paper", (0.92, 0.92, 0.89), (32, 32, 32), 0.008)
-    gold = material("Warm amber", (0.93, 0.56, 0.09), (19, 19, 19), 0.015)
-    teal = material("Teal torch", (0.012, 0.26, 0.32), (19, 19, 19), 0.018, 0.38)
-    table = material("Blueberry tabletop", (0.11, 0.20, 0.33), (9, 19, 7), 0.020)
+    kraft = material("Shoebox cardboard", (0.62, 0.40, 0.21), (22, 38, 17), 0.03)
+    dark = material("Dark blue card", (0.030, 0.055, 0.10), (22, 38, 17), 0.02)
+    white = material("White paper", (0.93, 0.93, 0.90), (32, 32, 32), 0.008)
+    rim = material("Clear plastic rim", (0.55, 0.76, 0.79), (11, 11, 11), 0.006, 0.3)
+    tape = material("Yellow tape", (0.95, 0.62, 0.12), (19, 19, 19), 0.01)
+    teal = material("Teal plastic", (0.02, 0.36, 0.36), (19, 19, 19), 0.018, 0.38)
+    lens = material("Pale plastic", (0.95, 0.86, 0.60), (19, 19, 19), 0.01, 0.3)
+    table = material("Pale tabletop", (0.62, 0.71, 0.74), (9, 19, 7), 0.02)
     board = 0.2
+    middle = front + depth / 2
     for z in (-board / 2, height + board / 2):
-        box("Box board", (front + depth / 2, 0, z), (depth, width + 2 * board, board), dark, 0.035)
+        box("Shoebox board", (middle, 0, z), (depth, width + 2 * board, board), kraft, 0.03)
     for side in (-1, 1):
-        box("Side", (front + depth / 2, side * (width + board) / 2, height / 2), (depth, board, height), dark, 0.035)
-    box("Box back", (front + depth + board / 2, 0, height / 2), (board, width + 2 * board, height), dark, 0.035)
-    baffle = box(
-        "Folded card screen", (d["baffle_x"], 0, d["baffle_height"] / 2), (0.12, 12, d["baffle_height"]), dark, 0.015
+        box("Shoebox side", (middle, side * (width + board) / 2, height / 2), (depth, board, height), kraft, 0.03)
+    box("Shoebox back", (front + depth + board / 2, 0, height / 2), (board, width + 2 * board, height), kraft, 0.03)
+    wall, spare = min(height, d["card_width"]), max(0, d["card_width"] - height)
+    box("Card on the back wall", (front + depth - 0.06, 0, wall / 2), (0.08, d["card_length"], wall), dark, 0)
+    box("Card fold on the floor", (front + depth - spare / 2, 0, 0.05), (spare, d["card_length"], 0.08), dark, 0)
+    cut = d["screen_height"] + d["screen_foot"]
+    mat_width = d["card_width"] - cut
+    box("Card under the ghost", (front - mat_width / 2, 0, 0.045), (mat_width, d["card_length"], 0.07), dark, 0)
+    screen, foot = d["screen_x"], d["screen_foot"]
+    box(
+        "Card screen", (screen, 0, d["screen_height"] / 2 + 0.08), (0.08, d["card_length"], d["screen_height"]), dark, 0
     )
-    box("Foot of baffle", (d["baffle_x"] - 0.7, 0, 0.055), (1.45, 12, 0.11), dark, 0.015)
-    shape = _figure(d, white, dark)
-    _torch(teal, dark, gold)
+    box("Card screen foot", (screen - foot / 2, 0, 0.13), (foot, d["card_length"], 0.08), dark, 0)
+    ghost = _figure(d, white, dark)
+    _torch((-8.5, -25), radians(20), teal, dark, lens)
 
-    tangent, normal = Vector((cos(angle), 0, -sin(angle))), Vector((sin(angle), 0, cos(angle)))
+    tangent, normal = Vector((-cos(angle), 0, sin(angle))), Vector((sin(angle), 0, cos(angle)))
+    hinge = Vector((front + d["hinge_inset"], 0, 0))
+    center = hinge + tangent * size / 2
     across = Vector((0, 1, 0))
-    center = Vector((0, 0, size * sin(angle) / 2))
-    lid = box("Clear plastic lid", center, (size, size, 0.055), _plastic(), 0)
-    lid.rotation_euler.y = angle
-    edge = 0.24
+    sheet = box("Clear plastic", tuple(center), (size, size, 0.055), _clear(), 0)
+    sheet.rotation_euler.y = angle
     for side in (-1, 1):
-        cross = box("Long lid rim", center + side * (size - edge) / 2 * across, (size, edge, edge), rim, 0.07)
-        cross.rotation_euler.y = angle
-        end = box(
-            "Short lid rim", center + side * (size - edge) / 2 * tangent, (edge, size - 2 * edge, edge), rim, 0.07
-        )
-        end.rotation_euler.y = angle
+        for place, shape in (
+            (center + side * (size - RIM) / 2 * across, (size, RIM, RIM)),
+            (center + side * (size - RIM) / 2 * tangent, (RIM, size - 2 * RIM, RIM)),
+        ):
+            box("Clear plastic rim", tuple(place), shape, rim, 0.05).rotation_euler.y = angle
+    top = hinge + tangent * size
+    edge = Vector((front, 0, height + board))
+    free = hypot(edge.x - top.x, edge.z - top.z)
+    if abs(free - d["hanger_free"]) > 0.5:
+        raise ValueError(f"The hanging tapes need {free:.2f} cm between the plastic and the box")
+    lift = normal * 0.16
+    for y in (-7.5, 7.5):
+        shift = across * y
+        _strip("Hanging tape", top + shift + lift, edge + shift + Vector((0, 0, 0.03)), 1.9, tape)
+        _strip("Hanging tape end", top + shift + lift, top - tangent * 4 + shift + lift, 1.9, tape)
+        _strip("Hanging tape end", edge + shift + Vector((0, 0, 0.03)), edge + shift + Vector((4, 0, 0.03)), 1.9, tape)
+    _strip("Hinge tape", hinge + lift + tangent * 1.2, hinge + Vector((0.2, 0, 0.05)), 14, tape)
     bpy.context.view_layer.update()
-    plate = [lid.matrix_world @ vertex.co for vertex in lid.data.vertices]
-    if not (front < max(p.x for p in plate) < front + depth and size < width and max(p.z for p in plate) < height):
-        raise ValueError("The lid's lower edge must rest within the box and clear its sides")
-    eye = Vector((d["viewer_x"], 0, center.z))
-    images = []
-    margins = []
-    for vertex in shape.data.vertices:
-        point = shape.matrix_world @ vertex.co
-        # Mirror the object behind the plate, then intersect the eye-to-image ray with the plate.
-        image = point - 2 * (point - center).dot(normal) * normal
-        images.append(image)
-        ray = image - eye
-        fraction = (center - eye).dot(normal) / ray.dot(normal)
-        intercept = eye + fraction * ray
-        rel = intercept - center
-        margins.append(size / 2 - edge - max(abs(rel.dot(tangent)), abs(rel.y)))
-        direct_z = eye.lerp(point, (baffle.location.x - eye.x) / (point.x - eye.x)).z
-        reflected_z = eye.lerp(intercept, (baffle.location.x - eye.x) / (intercept.x - eye.x)).z
-        if not (0 < fraction < 1 and direct_z < baffle.dimensions.z < reflected_z):
-            raise ValueError("The baffle must hide the real figure and clear the reflected view")
-        if not (front < image.x < front + depth and 0 < image.z < height and abs(image.y) < width / 2):
-            raise ValueError("The reflection must lie inside the dark box")
-    if min(margins) <= 0:
-        raise ValueError("A reflected ray misses the clear area of the lid")
-    print(f"Virtual figure depth {min(p.x for p in images) - front:.2f} cm inside the box")
-    print(f"Virtual outline height {max(p.z for p in images) - min(p.z for p in images):.2f} cm,")
-    print(f"nearest clear-lid margin {min(margins):.2f} cm, direct view blocked at the baffle")
+    points = [ghost.matrix_world @ vertex.co for vertex in ghost.data.vertices]
+    print(f"Hanging tapes {free:.2f} cm between the plastic and the box")
+    _check_views(d, points, center, normal, tangent)
+    _check_beam(d, points, center, normal)
 
-    box("Table", (0, 0, -0.86), (230, 230, 1.6), table, 0.12)
-    light((-23, -29, 33), (3, 0, 7), 900, 31)
-    light((17, 6, 43), (6, -3, 7), 1650, 29)
+    box("Table", (0, 0, -1.0), (230, 230, 1.6), table, 0.12)
+    light((-40, -40, 50), (3, 0, 5), 5200, 30)
+    light((20, -30, 50), (3, 0, 5), 3200, 30)

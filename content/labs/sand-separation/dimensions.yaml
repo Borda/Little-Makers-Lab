@@ -1,15 +1,16 @@
 # Centimetres. Allow a 35 ml filtrate envelope for each 30 ml dose of water with added solids.
-cup_radius: 2.55
-cup_height: 5.8
+cup_radius: 3.4
+cup_height: 7.5
 cup_wall: 0.13
 cup_base: 0.23
-funnel_radius: 3.65
-funnel_throat: 0.48
-funnel_height: 4.2
+funnel_radius: 5.5
+funnel_throat: 0.6
+funnel_height: 5.3
 funnel_wall: 0.16
-funnel_stem: 0.95
+funnel_stem: 2.2
 paper_clearance: 0.035
 paper_wall: 0.04
+paper_above_rim: 0.9
 sample_ml: 30
 filtrate_envelope_ml: 35
-plate_radius: 4.4
+plate_radius: 8

@@ -1,32 +1,35 @@
 title: Výztuhy z trojúhelníků
 craft_link: Kostka
 craft_title: Kostka z párátek
-craft_hint: Připrav 12 párátek, 8 kuliček modelíny a 4 špejle. Dospělý je ustřihne na 10 cm. Ostré hroty zapichuj jen do kuliček. Prsty drž stranou. Drž rám dole. Nahoře tlač vždy stejně jemně. Posun o 1 cm? Piš ano či ne. Rám vždy srovnej. Ve 3. kroku vyndej špejli.
-question: 🔮 Odhadni – Na kterou stranu se rám pohne, když spojíš dva protější rohy?
+craft_hint: Připrav 12 párátek, 8 kuliček modelíny a 4 špejle. Dospělý je ustřihne na 10 cm. Ostré hroty zapichuj jen do kuliček. Prsty drž stranou. Drž rám dole. Nahoře tlač vždy stejně jemně. Posun o 1 cm? Piš ano či ne. Rám vždy srovnej. Ve 3. kroku vyndej špejli.
+question: 🔮 Odhadni – Kam uhne rám s jednou šikmou páskou? A s dvěma?
 materials:
   - item: 📦 Tenký karton
-    detail: 24 × 3 cm
+    detail: 24 × 3 cm
     alternative: z krabice
   - item: 🟨 Papírová páska
-    detail: 27 × 1 cm
+    detail: 40 × 1 cm
+    alternative: i širší
+  - item: 📄 Čtverečkovaný papír
 tools:
   - item: 📏 Pravítko
-    detail: 30 cm
+    detail: 30 cm
   - item: ✏️ Tužka
   - item: ✂️ Nůžky s kulatou špičkou
 steps:
-  - 🧑 Vystřihni proužek kartonu 24 × 3 cm. Od jednoho konce vyznač 6, 12 a 18 cm.
-  - ↪️ V každé značce přehni proužek přes pravítko. Postav ho na stůl jako čtverec. Dole v rohu spoj konce 3 cm pásky.
-  - Vyber, kterým směrem začneš. Přidrž přední stěnu. Jde zadní stěna jemně posunout doleva? A doprava? Začni vždy čtvercem. Zapiš ano či ne pro každý směr.
-  - 🟨 Na čtverci napni 12 cm pásky z levého předního rohu k pravému zadnímu. Konce přitiskni zvenku. Zopakuj test. Na čtverec přidej 12 cm do kříže a test opakuj.
-rows: [Výztuhy, Doleva, Doprava]
+  - 🧑 S dospělým vystřihni karton 24 × 3 cm. ↪️ V 6, 12 a 18 cm udělej čáry a ohni je na stejnou stranu.
+  - 🟨 Konce spoj dole 3 cm pásky. Na papír nakresli čtverec 6 × 6 cm. Postav na něj rám.
+  - Drž přední stěnu. Zadní jemně posuň doleva, pak doprava. Uhnula o 1 cm? Zapiš ano, nebo ne. Když se stěna bortí, přestaň.
+  - Tipni si, co změní páska. Napni 12 cm pásky zleva zepředu doprava dozadu. Zkus oba směry. Přidej druhou do kříže a zkus znovu.
+rows: [Šikmá páska, Doleva, Doprava]
 variants: [Žádná, Jedna, Kříž]
-reason: Páska tvoří stranu dvou trojúhelníků. Brání rohům vzdálit se. Když se přiblíží, povolí. Proto má lešení šikmé vzpěry.
-help: Dohlédněte na stříhání. Když se karton začne bortit, pokus zastavte. Ke kostce ustřihněte špejle a párátka schovejte před batolaty.
+reason: Tlak doprava vzdaluje rohy s páskou. Ta se napne a nepustí je. Tlak doleva je přiblíží, páska se zvlní a rám uhne. Kříž drží oba směry. Vyšel ti tip? Najdi šikmé vzpěry na lešení.
+help: Dohlédněte na stříhání. Když se karton bortí, skončete. Špejle ke kostce stříhejte vy. Párátka nepatří batolatům.
 challenges:
-  - Ohlas, když se páska zvlní.
-  - Kdy se páska napne a kdy povolí?
-  - Tipni pohyb při opačné úhlopříčce. Srovnej rám, přelep a zkus.
+  child: Spoj jen druhé dva rohy. O kolik čtverečků uhne rám vlevo a vpravo?
+  teen: Tipni si, které stěny kostky z párátek potřebují vzpěru. Postav ji a ověř.
+easier: Mladší pomocník hlídá pásku a volá „vlní se!“, když povolí.
+next: Rám držíš páskou. Co udrží rovně celou věž?
 how: 🛠️ Postav rám
 why: 💡 Pochop výztuhu
 test: 🧪 Vyzkoušej pohyb
@@ -34,18 +37,33 @@ improve: 🚀 Vylepši rám
 gap: Strana čtverce
 construction:
   - [
-      "Čtyři stěny",
-      "🧑 Pod dohledem dospělého vystřihni karton 24 × 3 cm. Od stejného konce odměř 6, 12 a 18 cm. Přes každou značku narýsuj čáru napříč proužkem.",
+      "Proužek a tři čáry",
+      "Narýsuj na rovný karton bez ohybů proužek 24 × 3 cm. 🧑 Vystřihni ho pod dohledem dospělého. Od jednoho konce odměř 6, 12 a 18 cm nahoře i dole. Spoj značky čarou napříč.",
     ]
   - [
       "Tři ohyby",
-      "Přilož pravítko podél první čáry a přehni přes něj karton do pravého úhlu. Stejně ohni další dvě čáry na stejnou stranu. Postav rám a přibliž k sobě volné konce.",
+      "Přilož pravítko k čáře a drž ho. Ohni karton podle něj nahoru. Stejně ohni další dvě čáry na stejnou stranu. Každý ohyb pětkrát otevři a zavři. Hýbe se lehce?",
     ]
   - [
       "Spoj roh",
-      "Otoč spoj k sobě. Konce přilož hranami k sobě. Dole zvenku oblep roh 3 cm pásky, půlku na každou stěnu. Vrať spoj vlevo dozadu. Nejdřív zkus rám bez výztuh.",
+      "Přitáhni konce k sobě, ať se dotýkají hranami. Půlku 3 cm pásky přilep dole na přední stěnu. Druhou půlku ohni kolem rohu a přitiskni.",
     ]
   - [
-      "Napni pásku",
-      "Srovnej čtverec. Napni 12 cm pásky zleva zepředu doprava dozadu. Oba konce zahni dolů a přitiskni zvenku. Po testu rám srovnej a stejně přidej 12 cm do kříže.",
+      "Čtverec na papíře",
+      "Nakresli podle linek papíru čtverec 6 × 6 cm. Postav na něj rám, spojený roh vpravo dopředu. Stojí všechny stěny na čáře?",
     ]
+  - [
+      "Zkus rám bez šikmé pásky",
+      "Jednou rukou drž uprostřed přední stěnu na čáře. Druhou jemně posuň zadní stěnu doleva. Uhnula o 1 cm? Zapiš ano, nebo ne. Vrať rám na čtverec a zkus to doprava. Když se stěna bortí nebo se páska odlepuje, přestaň.",
+    ]
+  - [
+      "Napni první pásku",
+      "Vrať rám na čtverec. Přilep 12 cm pásky přes levý přední roh a konec zahni dolů. Drž ho. Druhou rukou pásku napni k pravému zadnímu rohu a přitiskni ji zvenku. Tipni si a zkus oba směry stejně jemně.",
+    ]
+  - [
+      "Přidej druhou do kříže",
+      "Vrať rám na čtverec. Stejně napni dalších 12 cm z pravého předního rohu k levému zadnímu. Tipni si a znovu zkus oba směry. Ukaž kamarádovi, co se změnilo.",
+    ]
+checks:
+  - [Rohy jsou kulaté a rám se nehýbe, Ohyby jsou tuhé. Přehni je znovu podle pravítka a každý pětkrát otevři a zavři.]
+  - [Páska visí už na začátku, Odlep jeden konec. Srovnej rám na čtverec a pásku znovu napni.]

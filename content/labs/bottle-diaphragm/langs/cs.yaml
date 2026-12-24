@@ -2,29 +2,31 @@ title: Bránice v lahvi
 question: 🔮 Odhadni – Jak široký bude balónek, když blánu zatáhneš o 2 cm a o 4 cm?
 materials:
   - item: 🍼 1 prázdná PET láhev 1,5 l
-  - item: ➰ 2 balónky
-    detail: malý do 10 cm a velký kulatý
-  - item: 🥤 1 rovné brčko a 🟤 plastelína
-    detail: 10 cm, kulička 2 cm
+  - item: 🎈 2 balónky
+    detail: malý do 10 cm, velký kulatý
+  - item: 🥤 Rovné brčko a 🟤 plastelína
+    detail: kulička 3 cm
   - item: 🟨 Páska a 📄 proužek papíru
     detail: 2 × 10 cm
 tools:
-  - item: ✂️ Ostré nůžky pro dospělého
+  - item: ✂️ Nůžky
   - item: 📏 Průhledné pravítko 15 cm
-  - item: ✏️ Tužka
+  - item: 🖊️ Lihový fix
 steps:
-  - 🧑 Dospělý uřízne láhev a okraje přelepí. 🥤 Brčko s malým ➰ balónkem utěsni 🟤 plastelínou v hrdle.
-  - Napni velký balónek jako blánu přes okraj, uzel ven. Přilep 📄 proužek a 📏 pravítko.
-  - 🧑 Dospělý drží láhev nad stolem. Změř šířku, tipni novou. Stáhni uzel k čárce 2 cm. Změř.
-  - Pusť uzel. ✅ Splaskl balónek? Zatáhni k čárce 4 cm a změř.
-rows: [Zatažení, Můj tip (cm), Šířka (cm)]
+  - Na 🥤 brčko navleč malý 🎈 balónek a přelep spoj. Prostrč brčko hrdlem a utěsni ho 🟤 plastelínou.
+  - Postav láhev hrdlem dolů do stojanu. Natáhni přes ni blánu, uzel ven. Přelep ji 🟨 páskou.
+  - Otoč láhev na stojan. Přilep 📏 pravítko a 📄 proužek. Zapiš šířku balónku pro 0 cm.
+  - Zapiš tip pro 2 cm. Drž láhev nad stolem a stáhni uzel ke 2 cm. Změř balónek, pusť uzel a zapiš. ✅ Splaskl balónek? Stejně zkus 4 cm.
+rows: [Zatažení, Můj tip, Šířka]
 variants: [0 cm, 2 cm, 4 cm]
-reason: Blána jde dolů, v lahvi je víc místa a vzduch uvnitř tlačí slaběji. Vzduch venku tlačí silněji a vžene se brčkem do balónku. Vyšel tip? V těle jde dolů svalová bránice a žebra se zvednou. Plíce jsou houbovité, ne balónek.
-help: Láhev a balónek stříhejte vy, okraje přelepte. Odstřižek hned vyhoďte – hrozí udušení. Brčko ani balónky nepatří do pusy.
+reason: >-
+  Blána klesne a v lahvi je víc místa. Vzduch uvnitř tak tlačí slaběji než venku. Vzduch zvenku se vžene brčkem do balónku. Vyšel ti tip? Při nádechu ti klesne sval bránice a zvednou se žebra. Plíce jsou ale houbovité.
+help: Láhev a blánu připravte předem podle 1. kroku stavby. Odstřižek hned vyhoďte, hrozí udušení. Zůstaňte u pokusu. Brčko ani balónky nepatří do pusy.
 challenges:
-  - Předveď nádech modelu.
-  - O kolik cm se šířka liší od tipu?
-  - Tipni šířku. S dospělým při tahu 2 cm ucpi brčko. Změř ji.
+  child: O kolik se liší šířka při 2 cm a při 4 cm?
+  teen: Tipni šířku, když kamarád ucpe brčko prstem. Zatáhni o 4 cm a změř.
+easier: Začni bez měření. Stáhni uzel, pusť ho a sleduj balónek.
+next: Plíce máš. Poslechni si srdce vedle nich.
 how: 🛠️ Postav model hrudníku
 why: 💡 Pochop nádech
 test: 🧪 Porovnej tři zatažení
@@ -32,34 +34,36 @@ improve: 🚀 Vylepši pokus
 gap: Zatažení blány
 construction:
   - [
-      "🧑 Dospělý uřízne láhev",
-      "📏 Udělej kolem lahve tečky 13 cm ode dna. 🧑 Dospělý láhev podle teček uřízne a oba okraje přelepí 🟨 páskou. Dno si nech jako stojan. Nic neškrábe?",
+      "🧑 Dospělý připraví láhev a blánu",
+      "🧑 Dospělý uřízne láhev 13 cm ode dna. Oba okraje přelepí 🟨 páskou. Horní díl bez víčka je tvoje láhev, spodní díl je stojan. Velký balónek zauzluje a ustřihne mu horní třetinu. Odstřižek hned vyhodí. Díl s uzlem je blána.",
     ]
   - [
-      "Připevni malý balónek",
-      "🧑 Dospělý malý balónek protáhne rukama. Na brčku udělej značku 2 cm od konce. Navleč hrdlo balónku až ke značce. Oviň spoj páskou. Balónek drží a druhý konec brčka je volný.",
+      "Navleč malý balónek",
+      "Ustřihni 10 cm brčka. Fixem udělej značku 2 cm od konce. Malý balónek pětkrát natáhni rukama, ať změkne. Navleč ho až ke značce. Spoj pevně oviň 🟨 páskou. Balónek drží. Brčko ani balónek nedávej do pusy.",
     ]
   - [
       "Utěsni hrdlo",
-      "Prostrč brčko zevnitř hrdlem lahve. Ven nech koukat 3 cm. Vtlač plastelínu kolem brčka až ke stěně hrdla. Prstem ji uhlaď po celém obvodu. Vidíš v brčku volný otvor?",
+      "Strč brčko zespodu do lahve a hrdlem ven. Nahoře nech koukat 2 cm. Kolem brčka vtlač do hrdla 🟤 plastelínu a zbytek uhlaď přes okraj. Otvor brčka je volný.",
     ]
   - [
       "Napni blánu",
-      "🧑 Dospělý udělá na velkém balónku uzel, ustřihne horní třetinu a odstřižek vyhodí. Natáhni balónek přes uříznutý okraj, uzel ven. Přelep ho dokola 🟨 páskou. Je blána rovná a napnutá?",
+      "Postav láhev hrdlem dolů do stojanu. Balónek uvnitř se ohne, to nevadí. Oběma rukama natáhni blánu přes okraj, uzel ven. Přelep ji 🟨 páskou dokola. Blána je rovná a napnutá.",
     ]
   - [
-      "Zkontroluj těsnění",
-      "🧑 Dospělý drží láhev za ramena nad stolem. Lehce stáhni uzel a pusť. Změní se balónek a zase splaskne? Když nereaguje, uvolni otvor brčka. Přitiskni plastelínu a pásku kolem blány. Zkus to znovu. Brčko ani balónek nedávej do pusy.",
+      "Přilep pravítko",
+      "Postav láhev hrdlem nahoru na stojan. Otáčej jí i se stojanem, až uvidíš balónek z nejužší strany. Přes jeho střed dej 📏 pravítko, stupnicí nahoru. U obou krajů lahve ho přelep 8 cm 🟨 pásky shora dolů. Balónek vidíš celý.",
     ]
   - [
-      "Vyznač nulu",
-      "Na proužku označ nulu v polovině délky. Pod ni přidej čárky po 2 cm až do 4 cm. Přilep horní konec proužku na bok lahve. Nula je ve výšce středu volně visícího uzlu.",
+      "Přilep proužek",
+      "Ustřihni 📄 proužek 2 × 10 cm. Nakresli čárku 0 doprostřed, 5 cm od konce. Pod ni nakresli čárku po 2 cm a po 4 cm. Přilep horní konec proužku na láhev. Čárka 0 je stejně vysoko jako uzel.",
     ]
   - [
-      "Zkus tah k čárce",
-      "Přilep průhledné pravítko vodorovně přes střed malého balónku. 🧑 Dospělý drží láhev. Stáhni střed uzlu k čárce 2 cm. Pusť ho. Vrátí se k nule? Jestli se posunul proužek, přilep ho znovu.",
+      "Zatáhni a změř",
+      "Drž láhev jednou rukou pod hrdlem, stojan nech na stole. Druhou rukou stáhni uzel k čárce a drž. Dívej se rovně na pravítko. Spočítej centimetry a milimetry od jednoho okraje balónku ke druhému. Pusť uzel a zapiš šířku.",
     ]
+checks:
   - [
-      "Čti obě strany",
-      "Dívej se zpředu ve výšce pravítka. Od čísla u pravého okraje balónku odečti číslo u levého. Zapiš šířku bez tahu. Změř ji při tahu 2 cm. Pusť uzel a počkej, až se vrátí k nule. Pak měř při tahu 4 cm. Pravítko nech na místě.",
+      "Balónek se ani nehne",
+      "Vzduch utíká kolem plastelíny. Přitlač ji ke stěně hrdla i k brčku. Otvor brčka nech volný.",
     ]
+  - ["Blána sklouzla z okraje", "Postav láhev hrdlem dolů do stojanu. Natáhni blánu znovu a přelep ji dvakrát dokola."]

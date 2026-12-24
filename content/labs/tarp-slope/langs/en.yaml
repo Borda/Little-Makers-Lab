@@ -1,45 +1,52 @@
 title: A sloping tarp
-question: 🔮 Predict – At which slope will the first drop fall soonest?
+question: 🔮 Predict – After how many drops will a sloping tarp drip?
 materials:
-  - item: 📦 Rigid card 20 × 12 cm
+  - item: 📦 Rigid card
+    detail: 20 × 12 cm
   - item: 🟨 Tape and wipe-clean tablecloth
-    detail: 22 × 14 cm
-  - item: 💧 Water
+    detail: 24 × 16 cm (or a plastic carrier bag)
+  - item: 🥛 Cup of water and 🧵 cloth
 tools:
-  - item: 🍽️ Tray, teaspoon and cloth
-  - item: 📏 Ruler, marker and 🕒 stopwatch
+  - item: 🧱 8 toy building bricks
+    detail: 2 cm (16 if small)
+  - item: 🍽️ Tray with a rim
+    detail: at least 28 × 19 cm
+  - item: 🧴 Dropper (or a syringe without a needle)
+  - item: 📏 Ruler, 🖊️ marker and ✂️ scissors
 steps:
-  - Stretch the tablecloth across the card. Tape its edges underneath. Mark the centre.
-  - 🧑 At the table, an adult holds both short edges 2 cm above the tray floor.
-  - As roof watcher, guess the first drip edge. Pour a teaspoon of water close to the mark. Time the first drip onto the tray. After 10 s without a drip, write ‘–’.
-  - ✅ Dry the tarp before every trial. 🧑 An adult holds one end 3 cm and then 6 cm higher than the other. Repeat all three.
-rows: [Rise, Time 1 (s), Time 2 (s)]
-variants: [0 cm, 3 cm, 6 cm]
-reason: On a slope, gravity pulls water towards the lower edge. How long did it stay on the level tarp?
-help: Help with water and holding. Stop and dry the table if water spills.
+  - Wrap the card in the tablecloth. Tape it underneath. Mark a dot in the middle of the top.
+  - Stand 4 bricks in the tray and rest the corners of the tarp on them. Write three drop guesses in the table.
+  - Start with 0 extra bricks. Fill the dropper, drip onto the dot from 1 cm up and count. Edge drips? Stop and note the count. At 30, stop and write ‘–’.
+  - ✅ Before each trial, lift off and dry the tarp. Under one short edge, add 1 brick to both bricks, then a second. Repeat it all as trial 2.
+rows: [Extra bricks, My guess, Trials 1 and 2]
+variants: ["0", "1", "2"]
+reason: Water clings to the tarp, so a small puddle stays put. Gravity pulls it harder down a steeper slope, so even a smaller puddle sets off. Were you right? Rain runs off a tent this way.
+help: Cut out the card and tablecloth. Stay near the water. If it spills, stop and dry it.
+easier: Put 2 extra bricks under one end, drip water and trace its path with a finger.
+next: The water ran away. Catch rain and compare bowls.
 challenges:
-  - Point to the edge of the first drip.
-  - Did times differ at the same slope?
-  - Guess the time with one end 1 cm higher. Dry the sheet and time up to 10 s.
-how: 🛠️ Stretch the tarp
+  child: How many drops apart are your two trials with 1 extra brick?
+  teen: Dry the tarp and use 1 extra brick. Mark a dot 5 cm from the low edge. Guess the drops and check.
+how: 🛠️ Set up the tarp
 why: 💡 Understand runoff
-test: 🧪 Time the first drip
+test: 🧪 Count the drops
 improve: 🚀 Improve the slope
-gap: Roof length
+gap: Tarp length
 construction:
-  - [
-      "Centre the card",
-      "Lay the 22 × 14 cm cover smooth side down on the table. Put the 20 × 12 cm card on it. Leave 1 cm of cover sticking out on every side.",
-    ]
-  - [
-      "Secure the edges",
-      "Fold both long edges over the card. Pull the cover tight and tape it to the card. Tuck in the corners and fasten the short edges the same way.",
-    ]
-  - [
-      "Find the middle",
-      "Turn the smooth face up. Smooth out any wrinkles. Measure 10 cm from a short edge and 6 cm from a long edge. Make a dot there with the marker.",
-    ]
-  - [
-      "Check above the tray",
-      "🧑 An adult holds the corners over the tray. Measure both short edges from the tray floor. Start at 2 cm. Leave the middle of the low edge clear for drops.",
-    ]
+  - - Centre the card
+    - Lay the 24 × 16 cm tablecloth smooth side down on the table. Put the 20 × 12 cm card on it. Leave 2 cm of tablecloth sticking out on every side.
+  - - Fold the long edges
+    - Fold one long edge of the tablecloth over the card. Run a finger along the fold. Do the same with the other long edge.
+  - - Tape the edges
+    - Pull both long edges tight and tape them to the card. Then fold over the short edges, corners included. Pull them tight and tape them too.
+  - - Find the middle
+    - Turn the tarp smooth side up and flatten it. Measure 10 cm from a short edge and 6 cm from a long edge. Make a marker dot there.
+  - - Rest the tarp on the bricks
+    - Stand 4 bricks 2 cm high in the tray. Join small bricks in pairs. Rest the corners of the tarp on them, dot side up. Move the bricks so that the short edges stick out by a finger’s width. The tarp now lies level.
+  - - Add bricks for a slope
+    - Lift off the tarp. At one short edge of the tray, click 1 extra brick onto both bricks. Put the dried tarp back. For a steeper slope, add 1 more brick to both. Has water spilled? Stop and wipe it up.
+checks:
+  - - The tarp has slipped past the tray rim
+    - Stop dripping and wipe the table. Move the tarp back over the tray. Tape its low end to both low bricks.
+  - - The water runs to a long edge
+    - Count the bricks under the higher end. Both towers should be the same height. The tray should stand on a level table.

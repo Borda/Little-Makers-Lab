@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: map-case
 views:
-  preview: { position: [8, -49, 65], target: [0, 0, 0], scale: 62, size: [1440, 690] }
-  lab: { position: [4, -39, 67], target: [0, 0, 0], scale: 59, size: [1440, 690] }
+  preview: { position: [0, -24, 72], target: [0, 0, 0], scale: 55, size: [1440, 690] }
+  lab: { position: [0, -24, 72], target: [0, 0, 0], scale: 55, size: [1440, 690] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: droplet-lens
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: "6"
 comparison: drawings/targets.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

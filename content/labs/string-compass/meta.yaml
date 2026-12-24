@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: string-compass
 views:
-  preview: { position: [-5, -57, 66], target: [0, 0, 1.2], scale: 38, size: [1440, 880] }
-  lab: { position: [-5, -57, 66], target: [0, 0, 1.2], scale: 40, size: [1600, 760] }
+  preview: { position: [-5, -57, 66], target: [0, 0, 0.3], scale: 38, size: [1440, 880] }
+  lab: { position: [-5, -57, 66], target: [0, 0, 0.3], scale: 40, size: [1600, 760] }
 minutes: 20
 age: 7–12
+next: arm-reach-map
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 / 6 / 8 cm
 comparison: drawings/diameter.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

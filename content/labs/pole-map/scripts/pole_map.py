@@ -2,10 +2,10 @@
 
 Purpose: Let readers place the same compass at a known spacing from the ends and side of a fixed magnet.
 Scope: Import dimensions in centimetres through the shared studio and measure the three station clearances.
-    The shown needle angle illustrates the side-of-magnet station without simulating the actual field.
+    The compass rests beside the map with an example needle angle, so the opening does not give away a result.
 Usage: Run make model pole-map to measure the fit or make render pole-map for the rendered lab opening.
 Outputs: Populate the Blender scene with map, magnet, compass and three numbered positions. Log footprints
-    and distances for all positions before leaving the compass at the side of the magnet.
+    and distances for all positions before resting the compass on the table beside the paper.
 Failure: Raise ValueError if the compass cannot sit flat and clear the magnet or if a station lies off the paper.
 Used by: The shared Blender studio for the illustrated card and the chapter preview.
 """
@@ -40,7 +40,7 @@ def _label(text, position, size, colour):
 
 
 def _needle(position, reach, needle_red, needle_white):
-    """Add a two-colour needle with its red tip aimed toward the blue pole beside the magnet."""
+    """Add a two-colour needle with its red tip on the local negative x axis."""
     mesh = bpy.data.meshes.new("Compass needle")
     mesh.from_pydata([(-reach, 0, 0), (0, -0.26, 0), (reach, 0, 0), (0, 0.26, 0)], [], [(0, 1, 3), (2, 3, 1)])
     piece = bpy.data.objects.new("Two-colour needle", mesh)
@@ -103,14 +103,27 @@ def assemble() -> None:
             or not isclose(clearance + case_radius, gap, abs_tol=0.0001)
         ):
             raise ValueError(f"Station {number} does not fit on the flat map at the required offset")
-        _disk("Pencil station dot", (x, y, flat + 0.004), 0.15, 0.009, pencil)
-        _label(str(number), (x, y + (0.62 if number != 2 else -case_radius - 0.42), flat + 0.01), 0.83, pencil)
+        arm = d["cross_length"]
+        if arm / 2 >= gap or arm <= d["compass_diameter"]:
+            raise ValueError("The cross must show around the compass and stay clear of the magnet")
+        box("Pencil cross", (x, y, flat + 0.004), (arm, 0.07, 0.008), pencil, 0)
+        box("Pencil cross", (x, y, flat + 0.004), (0.07, arm, 0.008), pencil, 0)
+        _label(
+            str(number),
+            (x + (-1.3 if number == 1 else 1.3), y + (0.8 if number == 1 else -1.3), flat + 0.01),
+            1.2,
+            pencil,
+        )
         print(
             f"Station {number}: centre {clearance + case_radius:.2f} cm from magnet, case clearance {clearance:.2f} cm"
         )
 
-    # The compass sits at the side point in the opening. Its dial markings stay with the case.
-    x, y, _ = stations[-1]
+    # The compass waits on the table.
+    x, y = d["compass_rest"]
+    if x - case_radius <= x_limits[1]:
+        raise ValueError("The resting compass must lie beside the paper")
+    base.location = (x, y, case_height / 2)
+    top = case_height
     disk_top = top + 0.08
     _disk("Dial surround", (x, y, top + 0.025), case_radius - 0.07, 0.053, rim)
     _disk("Dial face", (x, y, top + 0.057), case_radius - 0.22, 0.036, dial)
@@ -129,6 +142,7 @@ def assemble() -> None:
     (needle_left, needle_right), _, _ = evaluated_box_bounds(needle)
     if not x - case_radius + 0.22 < needle_left < needle_right < x + case_radius - 0.22:
         raise ValueError("The needle protrudes from its dial")
+    needle.rotation_euler.z = pi + d["needle_rest_degrees"] * pi / 180
     _disk("Needle pivot", (x, y, disk_top + 0.058), 0.11, 0.043, rim)
     print(f"Needle length {needle_right - needle_left:.2f} cm in {d['compass_diameter']:.2f} cm case")
     light((-10, -12, 24), (0, 0, 0), 4300, 13)

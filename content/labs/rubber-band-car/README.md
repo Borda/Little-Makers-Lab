@@ -1,45 +1,49 @@
 # 🚗 Rubber band car
 
-The 60–90 minute estimate assumes quick-drying glue.
+The 60–90 minute estimate assumes quick-drying glue. The guide suits ages 10–12. The child traces, cuts with strong scissors, glues, tapes and threads. An adult finishes the bottom of the notch, pierces five holes and splits the skewer. A younger friend can draw the driver and mark the destination.
 
 ## 🧪 First family trial
 
 > [!IMPORTANT]
 > Print the two sheets at the end of the standalone guide or in `rubber-band-car-template.pdf` single-sided on A4 at 100%. Measure both sides of each 5 cm square before cutting.
 
-1. Prepare the paper shell, then draw the driver while the wheels dry.
+1. Cut out the shell from step 13 and draw the driver while the wheels dry.
 2. Record the cardboard thickness and unstretched length of the rubber band. The [Czech test log](test.csv) is optional.
-3. Check that the chassis rolls freely in step 12 before attaching the drive. The taped end of the band must clear the edges of the cutout throughout a full turn. Fit the shell after step 15.
+3. Check that the chassis rolls freely in step 9 before attaching the drive. The taped end of the band must clear the edges of the cutout throughout a full turn. Fit the shell after step 12.
 4. Start with one turn on a clear, level floor. Try two only if resistance is low. Record three runs per setting on the trial page. Keep the same shell and measure from the front of the car at release. If it rolls back, record the furthest point and the stopping point separately.
 5. After each run, check the direction of travel and the lines across the wheel centres and axles. If a wheel wobbles or the line shifts, stop and check the joint.
 
+## 🏠 Family build
+
+A family built the car from this guide at three times the printed size and it drove. At that size the joint between the wheels and the skewers was fragile. The repair page therefore tells a child who builds a larger car to reinforce the centre of every wheel before the first run. No distances were recorded, and the printed size has not been reported yet.
+
 ## 📐 Artwork and geometry
 
-- Edit the [cover](drawings/cover.svg), [cut lengths](drawings/cut-lengths.svg), [wheel spacing](drawings/wheel-spacing.svg), [band loop](drawings/elastic-loop.svg) and [winding illustration](drawings/wheel-turns.svg) directly as SVGs.
-- [Dimensions](dimensions.yaml) are in centimetres. The [drawing generator](scripts/car_parts.py) checks the fit of the parts and produces the chassis, wheel pair, cutting sheet and eight assembly views.
-- When changing dimensions, update the authored SVGs, diagram labels, derived lengths, [Czech](langs/cs.yaml) and [English](langs/en.yaml) instructions and cutting sheet checks in [meta.yaml](meta.yaml). Shared diagrams use decimal commas in both languages.
+- Edit the [cover](drawings/cover.svg), [tracing](drawings/trace-base.svg), [chassis cuts](drawings/cut-base.svg), [wheel gluing](drawings/glue-wheels.svg), [cut lengths](drawings/cut-lengths.svg), [wheel piercing](drawings/pierce-wheels.svg), [wheel spacing](drawings/wheel-spacing.svg), [band loop](drawings/elastic-loop.svg), [shell fitting](drawings/fit-shell.svg) and [winding illustration](drawings/wheel-turns.svg) directly as SVGs.
+- [Dimensions](dimensions.yaml) are in centimetres. The [drawing generator](scripts/car_parts.py) checks the fit of the parts and produces the cutting sheet and the assembly views that depend on measurements.
+- When changing dimensions, update the authored SVGs, diagram labels, derived lengths, [Czech](langs/cs.yaml) and [English](langs/en.yaml) instructions and cutting sheet checks in [meta.yaml](meta.yaml). Shared diagrams give lengths below whole centimetres in millimetres, so both languages read them.
 
 The [car model](scripts/rubber_band_car.py) uses the same dimensions for the laminated wheels, skewers, sleeves and body. The original Linux renders used Blender 4.3.2.
 
 ## 🏁 Racing car body
 
-The opening shows the finished car. Start with steps 1–3 and print the second sheet on light card. For a bare chassis, start at step 4. The two sides are 15 cm long. The strip follows seven edges measuring 15, 24, 29, 50, 29, 36 and 15 mm. The sloped windows each span 20 mm horizontally and rise 21 mm. Start with the 60 × 50 mm roof. Glue the tab faces inside the sides. After step 15, tape four outward feet to the deck, leaving 6 mm per side to the edge. Undo the tape to inspect the pin or to convert the chassis.
+The opening shows the finished car. Steps 13–15 add the shell once the drive works. Print the second sheet on light card. The bare chassis from steps 1–12 already runs. The two sides are 15 cm long. The strip follows seven edges measuring 15, 24, 29, 50, 29, 36 and 15 mm. The sloped windows each span 20 mm horizontally and rise 21 mm. Start with the 60 × 50 mm roof. Glue the tab faces inside the sides. Tape four outward feet to the deck, leaving 6 mm per side to the edge. Undo the tape to inspect the pin or to convert the chassis.
 
 The [flat pattern](drawings/craft.svg) supplies the packed Blender texture. The generator combines it with the [finished view](drawings/cover.svg) for the print sheet and separates the same panels for the assembly steps. Leave the labelled SVG groups intact when editing.
 
-- **01.** An adult cuts out the centre strip and both sides.
-- **02.** Green hatching marks the glue face of a folded roof tab. Press it against the inside of the side panel above the window. Repeat on the other side and work outwards from the roof.
-- **03.** Fold the four feet outwards. When the drive is fitted, bridge each foot and the exposed cardboard between the wheels with tape.
+- **13.** The child cuts out the centre strip and both sides with scissors and scores the folds. The sheet marks this 1.
+- **14.** The sheet marks this 2. Green hatching marks the glue face of a folded roof tab. Press it against the inside of the side panel above the window. Repeat on the other side and work outwards from the roof.
+- **15.** The sheet marks this 3. Fold the four feet outwards. When the drive is fitted, bridge each foot and the exposed cardboard between the wheels with tape.
 
 ## 🍼 Optional bottle body
 
-Steps 16–18 offer a second body in place of the paper shell. The route uses the chassis and drive from steps 4–15 and needs no body sheet.
+Steps 16–18 offer a second body in place of the paper shell. The route uses the chassis and drive from steps 1–12 and needs no body sheet.
 
 - **Build.** An empty, dry 0.5 l bottle stays screwed shut with its label peeled off. Two bottle caps stand open side up on the deck centre line, 6 cm and 9 cm from the rear edge, each held by a loop of tape. The bottle lies in the caps neck forwards with its base level with the rear edge. Above each cap, a strip of tape about 23 cm long passes over the bottle between the wheels. Both ends fold 2 cm under the long deck edges, so the tape never crosses the band under the deck centre.
 - **Why caps.** A round body touches a straight straw at one point only, and the rear straws start 1.5 cm off the centre line, so the bottle cannot carry the axles itself. Lying flat on the deck, it would also press on the stop pin and cover the band where it winds. The caps lift it clear of both.
 - **Can.** A clean food can with one end opened smooth is the second choice. An adult checks the rim and tapes it. The precaution is in the adult box, the safety note and step 16.
-- **Pictures.** The adult symbol marks the paper cutout and the can. The cap inset shows the open cap above a tape loop on the deck.
-- **Comparison.** Measure three one-turn runs from the same line on the same track with the bottle and three without. The challenges are unchanged.
+- **Pictures.** The adult symbol marks the can. The cap inset shows the open cap above a tape loop on the deck.
+- **Comparison.** Measure three one-turn runs from the same line on the same track with the bottle and three without.
 
 The [preparation](drawings/bottle-prepare.svg), [cap position](drawings/bottle-caps.svg) and [strap](drawings/bottle-belts.svg) drawings are editable SVGs. The bottle, can and cap sizes in [dimensions](dimensions.yaml) are design assumptions, not measured local products.
 
@@ -61,7 +65,7 @@ The [preparation](drawings/bottle-prepare.svg), [cap position](drawings/bottle-c
 
 ## 🔧 Wheel diagnosis and repair
 
-A line spanning the flush axle tip and the outer wheel face lets the child see if the two parts still move together. Inspect the joint with the band unwound. A slipping wheel with a round, intact hole can be refitted with one wrap of tape on the tip. Use a single 2 cm disc of light card on the inner face only when the centre hole has widened and the wheel is intact. An adult replaces a torn wheel or bent skewer. Let the patch dry off the axle.
+A line spanning the flush axle tip and the outer wheel face lets the child see if the two parts still move together. Inspect the joint with the band unwound. A slipping wheel with a round, intact hole can be refitted with one wrap of tape on the tip. Use a single 2 cm disc of light card on the inner face only when the centre hole has widened and the wheel is intact. The child makes a torn wheel or bent axle again with the same adult help as in the first build. Let the patch dry off the axle.
 
 The nominal 0.06 cm patch leaves 0.34 cm to the straw on a centred axle. Before the next powered run, check free rotation, clearance and wheel alignment. Use the same shell and starting line for three one-turn starts on the same track. Check steering and the joint marks after each run. Stop if anything rubs or loosens. The model confirms rigid fit. Patch adhesion and joint life need a physical trial.
 
@@ -86,6 +90,7 @@ Science Buddies’ *Build a Rubber Band-Powered Car* inspired the split straw an
 
 ## 📝 Changelog
 
+- **v5.0** — Add a simpler start and a link to *Paddle boat*. Set the suggested age to 10–12 instead of 7–12. Redraw the illustrations in the shared style. Revise the steps, supplies and adult guidance. Record a family build at three times the size and advise reinforcing the wheels of a bigger car.
 - **v4.0** — Add a removable car body, wheel joint reinforcement and repair checks, and a target for repeated runs.
 - **v3.1** — Show how to reuse the single wheel pattern for all eight discs.
 - **v3.0** — Build the car body from a plastic bottle on two upturned bottle caps, with three new step drawings, and update the materials, adult help, tips and checkpoints.

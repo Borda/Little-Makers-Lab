@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: electric-car
 views:
   preview: { position: [-87, -48, 40], target: [-24, 0, 1.8], lens: 33, size: [1440, 890] }
   lab: { position: [-87, -48, 42], target: [-24, 0, 1.8], lens: 26.5, size: [1440, 750] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: crawler-tractor
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: · 1 m
-comparison: drawings/run-log.svg
+comparison: drawings/battery-push.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="89" viewBox="0 0 192 89">
-<title>Move a marker from zero across three spaces to minus three</title>
-<path d="M58 6v71" stroke="#394a54" stroke-width="2.4"/>
-<path d="M58 12h19" stroke="#394a54" stroke-width="2.4"/>
-<text x="44" y="16.6" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14" fill="#172b38">0</text>
-<path d="M58 32h19" stroke="#394a54" stroke-width="1.6"/>
-<text x="44" y="36.6" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14" fill="#226b95">−1</text>
-<path d="M58 52h19" stroke="#394a54" stroke-width="1.6"/>
-<text x="44" y="56.6" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14" fill="#226b95">−2</text>
-<path d="M58 72h19" stroke="#394a54" stroke-width="1.6"/>
-<text x="44" y="76.6" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14" fill="#226b95">−3</text>
-<rect x="80" y="4.5" width="33" height="15" rx="2" fill="#fff9e9" stroke="#a27029" stroke-width="1.2"/>
-<rect x="80" y="64.5" width="33" height="15" rx="2" fill="#efb84c" stroke="#a27029" stroke-width="1.2"/>
-<path d="M106 12H84m0 0 5-4m-5 4 5 4M106 72H84m0 0 5-4m-5 4 5 4" fill="none" stroke="#233d4a" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M128 13v59m-4-7 4 7 4-7" fill="none" stroke="#3078a5" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="151" y="47" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="13.5" fill="#226b95">3 °C</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 126" stroke-linecap="round" stroke-linejoin="round">
+  <title>The arrow goes down three equal gaps and passes zero</title>
+  <path d="M130 8V119" fill="none" stroke="#394A54" stroke-width="3.36"/>
+  <path d="M130 110h21.7" fill="none" stroke="#394A54" stroke-width="2.4"/>
+  <text data-role="reading" x="105.2" y="118.64" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">−2</text>
+  <path d="M130 79h21.7" fill="none" stroke="#394A54" stroke-width="2.4"/>
+  <text data-role="reading" x="105.2" y="87.64" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">−1</text>
+  <path d="M130 48h21.7" fill="none" stroke="#394A54" stroke-width="3.84"/>
+  <text data-role="reading" x="105.2" y="56.64" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">0</text>
+  <path d="M130 17h21.7" fill="none" stroke="#394A54" stroke-width="2.4"/>
+  <text data-role="reading" x="105.2" y="25.64" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">+1</text>
+  <rect x="156.66" y="1.5" width="62" height="31" rx="1" fill="#FFFFFF" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M196.96 17H164.72M172.16 9.56L164.72 17L172.16 24.44" fill="none" stroke="#153449" stroke-width="2.21"/>
+  <rect x="156.66" y="94.5" width="62" height="31" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M196.96 110H164.72M172.16 102.56L164.72 110L172.16 117.44" fill="none" stroke="#153449" stroke-width="2.21"/>
+  <path d="M269.7 22L269.7 43M275.9 33.92L269.7 43L263.5 33.92" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M269.7 53L269.7 74M275.9 64.92L269.7 74L263.5 64.92" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M269.7 84L269.7 105M275.9 95.92L269.7 105L263.5 95.92" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

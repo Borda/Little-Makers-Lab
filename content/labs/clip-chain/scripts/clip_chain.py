@@ -1,11 +1,11 @@
-"""Build the unhooked paper clip chain above the bowl and measure the magnet gaps.
+"""Build the unhooked paper clip chain in a standing box and measure the gaps below the magnet.
 
-Purpose: Let the studio illustrate the touching arrangement and confirm room for all three case positions.
+Purpose: Let the studio illustrate the touching arrangement and confirm room for the chain at both lines.
 Scope: Read centimetres from the isolated lab settings, build the steel wires and measure their finished
     geometry. The fixed poses represent the experiment's starting arrangement and do not simulate magnetism.
 Usage: Run make model clip-chain or make render clip-chain from the repository root.
-Outputs: Add the bowl, suspended geometric clip arrangement and sealed case to the studio and log their fit.
-Failure: Reject unintended clip overlap, incorrect clearances or a displaced bowl before saving the scene.
+Outputs: Add the box, taped case, lines and suspended clip arrangement to the studio and log their fit.
+Failure: Reject clip overlap, short tape or a chain that would reach the floor before saving the scene.
 Used by: The shared Blender studio for chapter previews and the illustrated lab card.
 """
 
@@ -46,35 +46,48 @@ def _clip(d, level, steel):
     clip = bpy.data.objects.new(f"Steel paper clip {level + 1}", curve)
     bpy.context.collection.objects.link(clip)
     # The outer turns have slightly offset tips. Align each lower tip with the next upper one.
-    low = d["bowl_height"] + d["drop_above_rim"]
+    face = d["box_inside"][1] - d["case_height"] - d["tape_thickness"]
+    low = face - d["clip_count"] * d["clip_length"]
     clip.location = (level * pitch / 2, 0, low + (level + 0.5) * d["clip_length"])
     return clip
 
 
-def _bowl(d, ceramic):
-    """Revolve a shallow solid-walled dish to catch the falling clips."""
-    r, z = d["bowl_diameter"] / 2, d["bowl_height"]
-    profile = [(0.01, 0), (r * 0.72, 0), (r * 0.82, z * 0.15), (r, z), (r - 0.22, z), (r * 0.73, 0.27), (0.01, 0.27)]
-    rings = 96
-    points = [(r * cos(2 * pi * i / rings), r * sin(2 * pi * i / rings), z) for r, z in profile for i in range(rings)]
-    faces = [
-        (row * rings + i, row * rings + (i + 1) % rings, (row + 1) * rings + (i + 1) % rings, (row + 1) * rings + i)
-        for row in range(len(profile) - 1)
-        for i in range(rings)
+def _open_box(d, card):
+    """Stand a shoebox on its long side with the opening towards the reader."""
+    (w, h, deep), t = d["box_inside"], d["box_wall"]
+    back = d["case_diameter"] / 2
+    middle = back - deep / 2
+    walls = [
+        ("Cardboard box floor", (0, middle + t / 2, -t / 2), (w + 2 * t, deep + t, t)),
+        ("Cardboard box ceiling", (0, middle + t / 2, h + t / 2), (w + 2 * t, deep + t, t)),
+        ("Cardboard box back", (0, back + t / 2, h / 2), (w, t, h)),
+        ("Cardboard box left", (-(w + t) / 2, middle + t / 2, h / 2), (t, deep + t, h)),
+        ("Cardboard box right", ((w + t) / 2, middle + t / 2, h / 2), (t, deep + t, h)),
     ]
-    faces += [tuple(reversed(range(rings))), tuple(range((len(profile) - 1) * rings, len(profile) * rings))]
-    mesh = bpy.data.meshes.new("Ceramic dish")
-    mesh.from_pydata(points, [], faces)
-    mesh.update()
-    bowl = bpy.data.objects.new("Catch bowl", mesh)
-    bpy.context.collection.objects.link(bowl)
-    mesh.materials.append(ceramic)
-    for face in mesh.polygons[:-2]:
-        face.use_smooth = True
-    bevel = bowl.modifiers.new("Rounded rim", "BEVEL")
-    bevel.width = 0.07
-    bevel.segments = 4
-    return bowl
+    return [box(name, centre, size, card, 0.04) for name, centre, size in walls]
+
+
+def _tape_magnet(d, film):
+    """Lead two strips side by side from the ceiling around the case and measure their length."""
+    r, high, t, top = d["case_diameter"] / 2, d["case_height"], d["tape_thickness"], d["box_inside"][1]
+    foot = (d["tape_length"] - 2 * r - 2 * high) / 2
+    for side in (-1, 1):
+        y = side * (d["tape_width"] / 2 + 0.03)
+        box("Tape across the case", (0, y, top - high - t / 2), (2 * r + 2 * t, d["tape_width"], t), film, 0)
+        for x in (-1, 1):
+            box("Tape beside the case", (x * (r + t / 2), y, top - high / 2), (t, d["tape_width"], high), film, 0)
+            box("Tape foot", (x * (r + t + foot / 2), y, top - t / 2), (foot, d["tape_width"], t), film, 0)
+    print(f"Tape: two strips of {d['tape_length']} cm leave feet of {foot:.2f} cm on each side")
+    if foot < 2:
+        raise ValueError("Each end of the tape needs at least two centimetres of cardboard")
+
+
+def _draw_lines(d, ink):
+    """Draw a line on the back of the box for every gap below the case."""
+    face = d["box_inside"][1] - d["case_height"]
+    back = d["case_diameter"] / 2
+    for gap in d["gaps"][1:]:
+        box(f"Ink line {gap} cm", (0, back - 0.005, face - gap), (d["line_length"], 0.01, 0.1), ink, 0)
 
 
 def _bounds(obj):
@@ -87,52 +100,55 @@ def _bounds(obj):
     return [(min(axis), max(axis)) for axis in zip(*points)]
 
 
-def _check_fit(d, clips, bowl, case):
-    """Confirm adjacent wires are tangent in height and measure every gap setting."""
-    lip = _bounds(bowl)
+def _check_fit(d, clips, case):
+    """Confirm adjacent wires are tangent in height and the chain stays free at every line."""
+    face = _bounds(case)[2][0]
     chain = [_bounds(clip) for clip in clips]
-    bottom = chain[0][2][0]
-    if not isclose(bottom - lip[2][1], d["drop_above_rim"], abs_tol=0.0001):
-        raise ValueError("The hanging chain must clear the dish rim")
-    for x, y, (lo, hi) in chain:
+    for _, _, (lo, hi) in chain:
         if not isclose(hi - lo, d["clip_length"], abs_tol=0.0001):
             raise ValueError("The wire length must match the clip size")
-        if not (lip[0][0] < x[0] < x[1] < lip[0][1] and lip[1][0] < y[0] < y[1] < lip[1][1]):
-            raise ValueError("Every clip must fall inside the dish")
     for lower, upper in pairwise(chain):
         if not isclose(lower[2][1], upper[2][0], abs_tol=0.0001):
             raise ValueError("Clip ends must be at the same height without crossing")
-    top = chain[-1][2][1]
-    for gap in reversed(d["gaps"]):
-        case.location.z = top + gap + d["case_height"] / 2
-        bpy.context.view_layer.update()
-        (left, right), _, (case_base, _) = _bounds(case)
-        if not left < chain[-1][0][0] < chain[-1][0][1] < right:
-            raise ValueError("The case must stay over the top clip")
-        if not isclose(case_base - top, gap, abs_tol=0.0001):
-            raise ValueError("Magnet case must move straight away from the held clip")
-        print(f"Chain: {len(chain)} clips, case gap {abs(case_base - top):.2f} cm")
-    print(f"Bottom clip clears bowl rim by {bottom - lip[2][1]:.2f} cm")
+    if not isclose(chain[-1][2][1], face - d["tape_thickness"], abs_tol=0.0001):
+        raise ValueError("The top clip must touch the taped magnet")
+    room = d["case_diameter"] / 2 - max(y[1] for _, y, _ in chain)
+    if room < 1.5:
+        raise ValueError("Fingers need room between the clips and the back of the box")
+    for gap in d["gaps"]:
+        free = chain[0][2][0] - gap
+        if free < 1:
+            raise ValueError("The lowest clip must hang clear of the box floor")
+        print(f"Chain: {len(chain)} clips, gap {gap} cm, lowest clip {free:.2f} cm above the floor")
+    print(f"Clips hang {room:.2f} cm in front of the back wall")
 
 
 def assemble() -> None:
-    """Set up the assembled chain and retain the touching pose for the opening."""
+    """Set up the standing box with the touching chain for the opening."""
     d = dimensions()
-    steel = material("Bright steel", (0.68, 0.74, 0.79), (15, 15, 16), 0.002, 0.24)
-    steel.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = 0.56
-    ceramic = material("Turquoise glazed earthenware", (0.08, 0.46, 0.49), (11, 11, 11), 0.004, 0.28)
+    steel = material("Bright steel", (0.88, 0.93, 0.97), (15, 15, 16), 0.002, 0.24)
+    steel.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = 0.3
+    card = material("Brown cardboard", (0.46, 0.26, 0.12), (14, 14, 14), 0.004, 0.8)
     red = material("Tomato red plastic", (0.74, 0.038, 0.022), (21, 21, 22), 0.004, 0.29)
-    wood = material("Deep blue wood", (0.075, 0.16, 0.23), (0.26, 7, 5), 0.01)
-    bowl = _bowl(d, ceramic)
+    film = material("Pale yellow tape", (0.9, 0.76, 0.38), (12, 12, 12), 0.002, 0.42)
+    ink = material("Dark ink", (0.02, 0.05, 0.1), (12, 12, 12), 0, 0.7)
+    wood = material("Pale blue wood", (0.42, 0.58, 0.68), (0.26, 7, 5), 0.01)
+    _open_box(d, card)
+    _tape_magnet(d, film)
+    _draw_lines(d, ink)
     clips = [_clip(d, i, steel) for i in range(d["clip_count"])]
-    bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=d["case_diameter"] / 2, depth=d["case_height"])
+    centre = d["box_inside"][1] - d["case_height"] / 2
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=96, radius=d["case_diameter"] / 2, depth=d["case_height"], location=(0, 0, centre)
+    )
     case = bpy.context.object
     case.name = "Sealed magnet case"
     case.data.materials.append(red)
     bevel = case.modifiers.new("Rounded housing", "BEVEL")
     bevel.width = 0.18
     bevel.segments = 6
-    _check_fit(d, clips, bowl, case)
-    box("Table", (0, 0, -0.5), (140, 230, 1), wood, 0.04)
-    light((-12, -16, 20), (0, 0, 7), 2700, 13)
-    light((10, 4, 17), (0, 0, 7), 1900, 11)
+    bpy.context.view_layer.update()
+    _check_fit(d, clips, case)
+    box("Table", (0, 0, -d["box_wall"] - 0.5), (140, 230, 1), wood, 0.04)
+    light((-12, -26, 24), (0, 0, 9), 3200, 13)
+    light((12, -24, 12), (0, 0, 9), 1900, 11)

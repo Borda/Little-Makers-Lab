@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: bottle-whistle
 views:
-  preview: { position: [18, -30, 34], target: [0, 0, 10], scale: 40, size: [1440, 880] }
-  lab: { position: [18, -30, 34], target: [0, 0, 10], scale: 50, size: [1440, 720] }
+  preview: { position: [9, -42, 33], target: [0, 0, 9.6], scale: 38, size: [1440, 880] }
+  lab: { position: [9, -42, 33], target: [0.5, 0, 9.2], scale: 55, size: [1440, 576] }
 minutes: 20
 age: 7–12
+next: singing-string
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A / B / A
+caption: 15 mm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

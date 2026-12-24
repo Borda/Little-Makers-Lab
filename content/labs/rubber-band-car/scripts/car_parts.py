@@ -1,18 +1,18 @@
 """Draw the car parts that depend on the workshop measurements.
 
-Purpose: Keep the tracing sheet, chassis diagram and paired wheel illustration aligned.
+Purpose: Keep the tracing sheet and assembly views aligned with the geometry.
 Scope: Use centimetres from the prepared geometry and draw in millimetres. The sheet arranges eight wheel discs
     beside a fixed calibration square. Separate hand-edited SVG files supply the illustrations that do not vary
     with the geometry.
 Usage: The shared builder runs scripts/car_parts.py in an isolated lab copy.
-Outputs: Write vector patterns and assembly views in drawings/generated/ and a local print texture in out/.
+Outputs: Write the tracing sheet and assembly views in drawings/generated/ and a local print texture in out/.
 Failure: Missing geometry, invalid measurements or an unwritable directory stop preparation.
 Used by: The shared builder for the shared illustrated guide and full-size cutting sheet.
 """
 
 import json
 from itertools import pairwise
-from math import atan2, degrees, dist, hypot, sqrt
+from math import atan2, degrees, dist, hypot
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -21,15 +21,17 @@ import pymupdf
 INK = "#153449"
 RED = "#BC3B25"
 BLUE = "#1C62A4"
-TEAL = "#00736D"
-KRAFT = "#EBC38D"
+TEAL = "#066E69"
+LINE = "#8F4A26"
+STRAW = "#45B8AC"
+KRAFT = "#E9BE85"
 EDGE = "#B97842"
 WOOD = "#FFC971"
 
 
 def label(x: float, y: float, text: str, size: float, color: str = INK) -> str:
     """Set a dimension or part label at its centre in millimetres."""
-    if text.endswith("cm"):
+    if text.endswith(("cm", "mm")):
         color = BLUE
     return (
         f'<text x="{x}" y="{y}" text-anchor="middle" fill="{color}" stroke="none" '
@@ -39,13 +41,19 @@ def label(x: float, y: float, text: str, size: float, color: str = INK) -> str:
 
 def _save(name: str, width: float, height: float, drawing: str) -> None:
     """Keep the SVG view box and physical dimensions in the same units for printing."""
-    stroke = 0.38 if name == "template" else 1.1
     svg = (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}mm" height="{height}mm" '
-        f'viewBox="0 0 {width} {height}" stroke="{INK}" stroke-width="{stroke}" fill="none" '
+        f'viewBox="0 0 {width} {height}" stroke="{INK}" stroke-width="0.38" fill="none" '
         f'stroke-linejoin="round">{drawing}</svg>'
     )
     Path(f"drawings/generated/{name}.svg").write_text(svg, encoding="utf-8")
+
+
+def _span(x1: float, y1: float, x2: float, y2: float) -> str:
+    """Mark both ends of a length on the full-size sheet."""
+    dx, dy = (0, 1.5) if y1 == y2 else (1.5, 0)
+    ends = "".join(f"M{x - dx} {y - dy}L{x + dx} {y + dy}" for x, y in ((x1, y1), (x2, y2)))
+    return f'<path d="M{x1} {y1}L{x2} {y2}{ends}" stroke="{BLUE}"/>'
 
 
 def _cross(x: float, y: float) -> str:
@@ -53,8 +61,8 @@ def _cross(x: float, y: float) -> str:
     return f'<path d="M{x - 3},{y} L{x + 3},{y}"/><path d="M{x},{y - 3} L{x},{y + 3}"/>'
 
 
-def _parts(cm: dict) -> None:
-    """Reuse the same measured outlines in the full-size sheet and step illustrations."""
+def _template(cm: dict) -> None:
+    """Lay out the full-size tracing sheet from the measured outlines."""
     mm = {key: value * 10 for key, value in cm.items()}
     labels = {key: f"{value:g}".replace(".", ",") for key, value in cm.items()}
     length, width, inset = mm["length"], mm["width"], mm["inset"]
@@ -65,36 +73,27 @@ def _parts(cm: dict) -> None:
     for x, start, end in [(inset, 0, top), (inset, bottom, width), (length - inset, 0, width)]:
         body += (
             f'<rect x="{x - straw / 2}" y="{start}" width="{straw}" height="{end - start}" fill="#E1F1EC" stroke="{TEAL}"/>'
-            f'<path d="M{x},{start} L{x},{end}" stroke="{TEAL}" stroke-dasharray="2 1"/>'
+            f'<path d="M{x},{start} L{x},{end}" stroke="{TEAL}"/>'
         )
     body += f'<circle cx="{anchor}" cy="{center}" r="{mm["anchor_diameter"] / 2}" stroke="{RED}" fill="none"/>'
     body += _cross(anchor, center)
-    # A reduced illustration needs its own lettering. The full cutting sheet retains every dimension.
-    size = f"{labels['length']} × {labels['width']} cm"
-    preview = body.replace('stroke-width=".48"', 'stroke-width="1.25"')
-    preview += label(length / 2 - 4, center - 5, "A", 13)
-    preview += label(length / 2 - 4, center + 11, size, 10.5)
-    _save("cut", length + 14, width + 16, f'<g transform="translate(7,9)">{preview}</g>')
-
     body += label(length / 2 - 4, center - 4, "A", 7)
-    body += label(length / 2 - 4, center + 4, size, 5)
-    body += f'<path d="M0,{center} L{depth - 1},{center}" stroke="{BLUE}"/>'
-    body += label(depth / 2, center - 3, f"{labels['notch_depth']} cm", 5)
-    body += label(depth / 2, center + 8, f"× {labels['notch_width']} cm", 5)
-    body += label(anchor, center - 8, f"Ø {labels['anchor_diameter']} cm", 5)
-    for x in (inset + 13, length - inset - 13):
-        body += label(x, 11, f"{labels['inset']} cm", 5)
+    body += label(length / 2 - 4, center + 4, f"{labels['length']} × {labels['width']} cm", 5)
+    body += _span(0, center, depth, center) + label(15, center - 3, f"{labels['notch_depth']} cm", 5)
+    body += _span(29, top, 29, bottom) + label(18, center + 8, f"{labels['notch_width']} cm", 5)
+    body += label(anchor, center - 8, f"Ø {mm['anchor_diameter']:g} mm", 5)
+    for edge, middle in ((0, inset), (length, length - inset)):
+        body += _span(min(edge, middle), 5, max(edge, middle), 5)
+        body += label(inset + 13 if middle == inset else length - inset - 13, 7, f"{labels['inset']} cm", 5)
 
     radius = mm["wheel_diameter"] / 2
 
-    def disc(x: float, y: float, label_size: float = 5) -> str:
-        """Show the outside cut, axle centre and optional part label on a wheel layer."""
+    def disc(x: float, y: float) -> str:
+        """Show the outside cut, axle centre and part label on a wheel layer."""
         wheel = f'<circle cx="{x}" cy="{y}" r="{radius}" stroke="{RED}" fill="none"/>'
         wheel += _cross(x, y)
         wheel += f'<circle cx="{x}" cy="{y}" r="{mm["axle_diameter"] / 2}" stroke="{RED}" fill="none"/>'
-        if label_size:
-            wheel += label(x, y - 7, "B", label_size + 1)
-            wheel += label(x, y + 14, f"Ø {labels['wheel_diameter']} cm", label_size)
+        wheel += label(x, y - 7, "B", 6) + label(x, y + 14, f"Ø {labels['wheel_diameter']} cm", 5)
         return wheel
 
     # The A4 arrangement is sized for this car. Recheck clearances when resizing the parts.
@@ -104,26 +103,12 @@ def _parts(cm: dict) -> None:
     sheet += label(163, 252, "5 × 5 cm", 5)
     _save("template", 210, 297, sheet)
 
-    # Hatch only the face receiving glue, leaving the full-size sheet clean.
-    pair = ""
-    limit = int((radius - 1) // 5) * 5
-    for offset in range(-limit, limit + 1, 5):
-        half = sqrt((radius - 1) ** 2 - offset**2) / sqrt(2)
-        mid = offset / sqrt(2)
-        pair += (
-            f'<path d="M{32 + mid - half},{40 + mid + half} L{32 + mid + half},{40 + mid - half}" '
-            'stroke="#54AE67" stroke-width="1"/>'
-        )
-    pair += disc(32, 40, label_size=0) + disc(127, 40, label_size=10)
-    pair += label(80, 44, "+", 14) + label(80, 76, "4 ×", 10, BLUE)
-    _save("pair", 160, 84, pair)
 
-
-def _rod(x, y, length, diameter, color):
+def _rod(x, y, length, diameter, color, line="#8A5A12"):
     """Show a vertical skewer or straw with a glint along the left edge."""
     left = x - diameter / 2
     return (
-        f'<rect x="{left}" y="{y}" width="{diameter}" height="{length}" rx=".65" fill="{color}"/>'
+        f'<rect x="{left}" y="{y}" width="{diameter}" height="{length}" rx=".65" fill="{color}" stroke="{line}"/>'
         f'<path d="M{left + diameter * 0.32} {y + 0.7} v{length - 1.4}" stroke="white" '
         f'stroke-opacity=".65" stroke-width="{diameter * 0.17}"/>'
     )
@@ -133,7 +118,7 @@ def _tape(x, y, width, height):
     """Leave the covered part visible under the central ridge of the tape."""
     return f"""
     <g transform="translate({x} {y}) scale({width / 30} {height / 10})">
-      <rect x="-15" y="-5" width="30" height="10" fill="#FFE052" fill-opacity=".85" stroke="#9C6B0E"/>
+      <rect x="-15" y="-5" width="30" height="10" fill="#FFE052" fill-opacity=".85" stroke="#8A5A12"/>
       <path d="M-6 -5 H5 V5 H-6Z" fill="#F1AF18" fill-opacity=".65" stroke="none"/>
       <path d="M-2 -4 V4" stroke="#FFFFC2" stroke-width="1.5"/>
     </g>"""
@@ -154,22 +139,6 @@ def _band_end(x, y, number):
     )
 
 
-def _wheel_layers(radius, thickness, bore):
-    """Show the centre mark on one glued wheel with both layers still touching."""
-    rx = radius * 0.7
-    wheel = ""
-    for x in (-thickness, 0):
-        wheel += f"""
-        <ellipse cx="{x - thickness}" cy="0" rx="{rx}" ry="{radius}" fill="{EDGE}"/>
-        <path d="M{x - thickness} {-radius} h{thickness} V{radius} h{-thickness}" fill="{EDGE}"/>
-        <ellipse cx="{x}" cy="0" rx="{rx}" ry="{radius}" fill="{KRAFT}"/>"""
-    wheel += f"""
-    <path d="M-11 0 H11 M0 -13 V13" stroke="#A2572D" stroke-dasharray="2 1"/>
-    <ellipse cx="0" cy="0" rx="{bore * 0.7}" ry="{bore}" fill="white"/>
-    <path d="M2 0 L23 -10 H48" stroke="{BLUE}"/>"""
-    return wheel + label(36, -13, f"Ø {bore / 5:g} cm".replace(".", ","), 6.5)
-
-
 def _views(dimensions: dict) -> None:
     """Build successive plan views, then frame the two attachment details."""
     d = {key: value * 10 for key, value in dimensions.items()}
@@ -185,7 +154,7 @@ def _views(dimensions: dict) -> None:
         x, y, w, h = frame
         svg = (
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}mm" height="{h}mm" '
-            f'viewBox="{x} {y} {w} {h}" stroke="{INK}" stroke-width="{stroke}" '
+            f'viewBox="{x} {y} {w} {h}" stroke="{LINE}" stroke-width="{stroke}" '
             f'stroke-linejoin="round" stroke-linecap="round" fill="none">\n{drawing}\n</svg>\n'
         )
         Path(f"drawings/generated/{name}.svg").write_text(svg, encoding="utf-8")
@@ -197,20 +166,11 @@ def _views(dimensions: dict) -> None:
     <path d="M2 {-side + 2} H{length - 2} M2 {notch + 2} H{depth}" stroke="#FFE4BC"/>
     <circle cx="{anchor}" cy="0" r="{hole}" fill="white"/>"""
     for x in (rear, front):
-        face += f'<path d="M{x} {-side} v3 M{x} {side} v-3" stroke="#00736D" stroke-width="1.6"/>'
+        face += f'<path d="M{x} {-side} v3 M{x} {side} v-3" stroke="{TEAL}" stroke-width="1.6"/>'
     body = f'<path d="{outline}" transform="translate(0 {board})" fill="{EDGE}"/>' + face
-    # Split the dimensions across steps 1 and 2, keeping the complete set on the cutting sheet.
-    notch_size = f"{dimensions['notch_depth']:g} × {dimensions['notch_width']:g} cm".replace(".", ",")
-    bore = f"Ø {dimensions['anchor_diameter']:g} cm".replace(".", ",")
-    detail = f'<path d="M{depth / 2},0 V{-side - 4}" stroke="#1C62A4"/>'
-    detail += f'<circle cx="{depth / 2}" cy="0" r="2" fill="#1C62A4" stroke="none"/>'
-    detail += label(depth / 2 + 2, -side - 8, notch_size, 11)
-    detail += label(anchor, -10, bore, 11)
-    save("base", body + detail, (-10, -63, length + 20, 116))
-
-    sleeves = _rod(front, -side, 2 * side, d["straw_outer"], TEAL)
+    sleeves = _rod(front, -side, 2 * side, d["straw_outer"], STRAW, "#0B5A55")
     for y in (-side, notch):
-        sleeves += _rod(rear, y, side - notch, d["straw_outer"], TEAL)
+        sleeves += _rod(rear, y, side - notch, d["straw_outer"], STRAW, "#0B5A55")
     bare_sleeves = sleeves
     axles = ""
     wheels = ""
@@ -233,7 +193,6 @@ def _views(dimensions: dict) -> None:
     overhang = label(rear + 35, side + 12, f"{(axle / 2 - side) / 10:g} cm".replace(".", ","), 11)
     overhang += f'<path d="M{rear + 4} {side} h12 m-6 0 V{axle / 2} m-6 0 h12" stroke="{BLUE}"/>'
     save("axle", body + axles + sleeves + arrows + overhang)
-    save("parts", _wheel_layers(radius, board, diameter / 2), (-42, -31, 96, 62), 0.8)
     chassis = face + axles + sleeves + wheels
 
     def upright_wheels(y, direction):
@@ -343,6 +302,8 @@ def _body_art(profile, width, foot):
     flat = ET.SubElement(pieces, "g", transform="translate(0 174) rotate(-90)")
     flat.append(sheet.find("{*}defs"))
     flat.append(sheet.find(".//*[@id='parts']"))
+    scissors = ET.SubElement(pieces, "g", transform="translate(165 22) scale(-1.6 1.6)")
+    scissors.append(sheet.find(".//*[@id='cut-mark']"))
     Path("drawings/generated/body-parts.svg").write_bytes(ET.tostring(pieces))
 
     # Separate the panels along the viewing direction so the inner glue tabs remain visible.
@@ -373,7 +334,7 @@ def main() -> None:
 
     Path("drawings/generated").mkdir(parents=True, exist_ok=True)
     _body_art(d.pop("body_profile"), d["body_width"], d["body_foot"])
-    _parts(d)
+    _template(d)
     _views(d)
 
 

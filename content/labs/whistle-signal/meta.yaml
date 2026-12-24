@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: whistle-signal
 views:
-  preview: { position: [900, -2000, 1950], target: [-950, 50, 40], scale: 2750, size: [1440, 760] }
-  lab: { position: [900, -2000, 1950], target: [-950, 50, 40], scale: 2750, size: [1440, 760] }
+  preview: { position: [1000, -700, 350], target: [109, -246, 105], lens: 38, size: [1440, 760] }
+  lab: { position: [1000, -700, 350], target: [109, -246, 105], lens: 38, size: [1440, 760] }
 minutes: 30
 age: 4–12
+next: forest-sounds
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 15 / 30 / 45
 comparison: drawings/signals.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,45 +1,53 @@
 title: Pavoučí síť
-question: 🔮 Odhadni – Kolik ze tří zatažení poznáš jen prstem?
+question: 🔮 Odhadni – Kolikrát ze 3 poznáš prstem, kde kamarád zatáhl?
 materials:
   - item: 📦 Otevřená krabice
-    detail: asi 24 × 24 cm
-  - item: 🧵 2 provázky po 35 cm
+    detail: asi 24 × 24 × 4 cm
+  - item: 🧶 2 provázky po 35 cm
+    detail: nejlépe dvě barvy
   - item: 🟨 Páska
+    detail: 4 kousky po 4 cm
+  - item: 📄 Papír
 tools:
   - item: 📏 Pravítko
   - item: ✏️ Tužka
+  - item: ✂️ Nůžky
 steps:
-  - 🧑 Svaž středy provázků. Napni je křížem a přilep konce k okrajům krabice. Označ 1–3 podle obrázku. Vyber rameno na signál.
-  - Polož bříško prstu lehce na uzel a dívej se jinam.
-  - Kamarád nebo dospělý si tajně zapíše tři čísla 1–3, klidně i stejná. Pak vždy lehce zatáhne v půli ramene do strany a pustí.
-  - ✅ Po každém zatažení tipni číslo. Pak odkryjte pořadí a porovnejte ho s tipy.
-rows: [Pokus, Můj tip, Provázek]
+  - Napni přes krabici dva provázky do kříže a svaž je. Sedni si ke straně bez čísla.
+  - Drž krabici a polož prst zlehka na uzel. Kamarád zatáhne za rameno 1, pak 2 a 3. Vnímej, co cítíš.
+  - Kamarád tajně napíše tři čísla 1–3, třeba i stejná. Zavři oči. Kamarád najde rameno s prvním číslem. V půli ho zatáhne o šířku prstu do strany a pustí.
+  - ✅ Otevři oči a zapiš tip. Zkuste i další dvě čísla. Pak je porovnejte s tipy. Příště vyber pořadí ty.
+rows: [Pokus, Můj tip, Rameno]
 variants: [První, Druhý, Třetí]
-reason: Zatažení rozechvěje provázek. Chvění běží po napnutém provázku až k uzlu a do tvého prstu. Pavouci s nohama na vláknech tak poznají, že se v síti něco chytilo, a někteří možná i kde.
-help: Použijte krátké provázky jen na stole. Pomozte uvázat uzel a přilepit konce.
+reason: Zatažení rozechvěje provázek. Chvění běží po napnutém provázku k uzlu, a tak se pohne i tvůj prst. Vyšel ti tip? Dvě ramena můžou uzlem pohnout podobně. I pavouk cítí nohama chvění sítě, když se do ní něco chytí.
+help: Provázky patří jen na stůl, dál od krku a malých dětí. Pak je ukliďte.
 challenges:
-  - Vyměňte role. Pošli signál.
-  - Zopakuj tři pokusy. Kolik tipů vyšlo?
-  - Tipni, odkud ucítíš víc tahů. Zkuste stejně u okraje a v půli téhož ramene. Počítej.
+  child: Zkus další 3 zatažení. O kolik se liší počet správných tipů?
+  teen: Tipni, co změní tah těsně u okraje. Zkuste 6 tahů tam a 6 v půli. O kolik se liší počet správných tipů?
+easier: Mladší kamarád zavře oči a hlásí, kdy se uzel pod prstem pohne.
+next: Zatažení běželo po provázku. Pošli teď vlnu pružinou!
 how: 🛠️ Napni síť
 why: 💡 Pochop chvění
-test: 🧪 Poznej provázek
+test: 🧪 Poznej rameno
 improve: 🚀 Vylepši zkoušku
 gap: Zkoušená ramena
 construction:
   - [
-      "Najdi dva středy",
-      "Na stole otoč krabici 24 × 24 cm otvorem nahoru. U každého provázku dlouhého 35 cm přilož konce k sobě. V ohybu přidrž prsty střed.",
+      "Ustřihni a označ provázky",
+      "Odměř 30 cm a ještě 5 cm a ustřihni. Druhý provázek ustřihni stejně. Každý přelož konci k sobě a v ohybu označ tužkou střed. Nastříhej 4 pásky po 4 cm.",
     ]
   - [
-      "Spoj provázky",
-      "🧑 S dospělým obtoč jeden provázek v půlce kolem středu druhého. Provlékni konec smyčkou a utáhni. Zkontroluj, že z uzlu vedou čtyři podobně dlouhá ramena.",
+      "Napni první provázek",
+      "Na dno napiš čísla podle obrázku. Strana u tebe je bez čísla. Přilep konec provázku přes okraj až na vnější stěnu. Druhý táhni přes protější okraj, až je značka uprostřed. Přilep ho.",
     ]
   - [
-      "Napni první dvojici",
-      "🧑 Podrž uzel nad středem krabice. S dospělým napni dvě protější ramena doleva a doprava. Přelep každý konec páskou přes střed okraje až na vnější stěnu.",
+      "Uvaž druhý provázek",
+      "Podsuň jeho značku pod značku prvního. Konce nad ním překřiž a jeden provlékni pod druhým, jako když začínáš vázat tkaničku. Utáhni. Z uzlu teď vedou čtyři ramena.",
     ]
   - [
       "Dokonči kříž",
-      "🧑 Stejně přilepte zbývající konce vpředu a vzadu. Uzel zůstane uprostřed nad dnem. Na okraj napiš vlevo 1, vpředu 2 a vpravo 3. Je každý provázek napnutý?",
+      "Přilep jeden konec u čísla 2. Přidrž krabici, druhý konec napni k sobě přes stranu bez čísla a přilep. Brnkni na každé rameno. Je napnuté a nedotýká se dna?",
     ]
+checks:
+  - ["Provázek visí", "Odlep jeden konec, napni ho a přitiskni pásku na vnější stěnu."]
+  - ["Prst tlačí uzel na dno", "Zvedni prst. Uzlu se jen zlehka dotýkej, ať se může hýbat."]

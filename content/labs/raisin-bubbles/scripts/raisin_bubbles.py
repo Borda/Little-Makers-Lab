@@ -13,9 +13,12 @@ Used by: tools/studio.py before saving the model and rendering the two opening v
 from math import cos, hypot, isclose, sin, tau
 
 import bpy
+from liquids import clear_wall, liquid
 from mathutils import Vector
 from playroom import kitchen_table
 from studio import dimensions, light, material
+
+INSET = 0.006
 
 
 def _cup(d, x, plastic, water):
@@ -38,7 +41,10 @@ def _cup(d, x, plastic, water):
     cup.location.x = x
     mesh.materials.append(plastic)
     depth = d["depth"]
-    bpy.ops.mesh.primitive_cylinder_add(vertices=n, radius=radius, depth=depth, location=(x, 0, base + depth / 2))
+    # An imperceptible inset avoids coplanar faces between the water and the wall.
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=n, radius=radius - INSET, depth=depth, location=(x, 0, base + depth / 2)
+    )
     fill = bpy.context.object
     fill.name = "Still water" if x < 0 else "Sparkling water"
     fill.data.materials.append(water)
@@ -84,7 +90,7 @@ def _check_fit(d, cup, fill, fruit):
     for measured, expected in (
         (fill.location.z - fill.dimensions.z / 2, floor),
         (top - floor, d["depth"]),
-        (fill.dimensions.x / 2, d["inner_radius"]),
+        (fill.dimensions.x / 2, d["inner_radius"] - INSET),
         (fill.location.x, cup.location.x),
         (min(p.z for p in points), floor),
         (fruit.dimensions.x, d["raisin_length"]),
@@ -102,16 +108,15 @@ def assemble() -> None:
     """Compare equal fills with small free bubbles identifying the sparkling sample."""
     d = dimensions()
     plastic = material("Clear plastic", (0.87, 0.95, 1), (1, 1, 1), 0, 0.09)
+    clear_wall(plastic)
     water = material("Water", (0.29, 0.77, 0.94), (1, 1, 1), 0, 0.04)
-    for finish, index in ((plastic, 1.47), (water, 1.33)):
-        shader = finish.node_tree.nodes.get("Principled BSDF")
-        shader.inputs["Transmission Weight"].default_value = 1
-        shader.inputs["IOR"].default_value = index
-        # Reduce reflections from the coincident water and cup surfaces in the small printed view.
-        shader.inputs["Alpha"].default_value = 0.45
+    liquid(water, tint=(0.72, 0.91, 0.98), ripple=0.01)
+    # Blurred refraction through three nested surfaces would hide the creases of the fruit.
+    for finish in (plastic, water):
+        finish.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.0
     pearl = material("Bubble highlight", (0.65, 0.94, 1), (1, 1, 1), 0, 0.06)
     pearl.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.75
-    skin = material("Wrinkled skin", (0.16, 0.031, 0.009), (6, 12, 12), 0.1, 0.37)
+    skin = material("Wrinkled skin", (0.13, 0.03, 0.035), (6, 12, 12), 0.1, 0.37)
     for x in (-d["spacing"] / 2, d["spacing"] / 2):
         cup, fill = _cup(d, x, plastic, water)
         fruit = _raisin(d, x, skin)
@@ -122,6 +127,8 @@ def assemble() -> None:
         angle = i * 2.4
         radius = d["inner_radius"] * 0.64
         z = d["base"] + (i + 1) * d["depth"] / 25
+        if z < 2 and sin(angle) < 0.6:
+            continue  # Seen from the front, a low bubble would seem to sit on the fruit.
         position = (d["spacing"] / 2 + radius * cos(angle), radius * sin(angle), z)
         bpy.ops.mesh.primitive_ico_sphere_add(
             subdivisions=2, radius=d["bubble_radius"] * (0.8 + 0.3 * sin(i)), location=position

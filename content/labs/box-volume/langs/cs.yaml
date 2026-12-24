@@ -1,30 +1,31 @@
 title: Objem krabičky v kostkách
-question: 🔮 Odhadni – Kolik kostek se vejde do 3 stejných vrstev?
+question: 🔮 Odhadni – Kolik takových kostek se vejde do prázdné krabice?
 materials:
   - item: 📦 1 krabice bez víka
-    detail: vnitřek 8 × 8 × 12 cm
-    alternative: krabička od čaje
-  - item: 🧱 12 stejných krychlí
+    detail: vnitřek asi 8 × 8 × 12 cm
+    alternative: krabička od hrnku
+  - item: 🧱 12 stejných kostek
     detail: hrana asi 4 cm
     alternative: stejné krychlové krabičky
 tools:
   - item: 📏 Pravítko
   - item: ✏️ Tužka
 steps:
-  - Na dno krabice dej 2 řady po 2 kostkách. Sraz je k sobě.
-  - Spočítej zásilky v prvním patře. Podle něj tipni celkem pro 1, 2 a 3 vrstvy.
-  - Přidávej stejné vrstvy. ✅ Po každé zapiš celkový počet kostek a porovnej ho s tipem.
-  - 📏 Změř výšku 3 vrstev. Vyplní kostky celou krabici, nebo jen její část?
+  - Polož jednu kostku do rohu krabice. Kolik kostek zakryje dno? Zapiš tip.
+  - Zakryj dno. Dej 2 řady po 2 kostkách těsně k sobě. To je 1 vrstva. Zapiš její počet kostek. Tipni součet pro 2 a 3 vrstvy.
+  - Přidej druhou vrstvu přesně na první, pak třetí. ✅ Po každé zapiš počet všech kostek.
+  - 📏 Postav pravítko zvenku ke krabici a změř její výšku. Sahají kostky až k okraji?
 rows: [Vrstvy, Tip (kostky), Výsledek (kostky)]
 variants: ["1", "2", "3"]
-reason: Každá vrstva leží na stejném dně, má proto stejně kostek. Tři vrstvy jich mají třikrát tolik.
-help: U stolu nabídněte lehké kostky. Když se vrstvy viklají, rozeberte je a srovnejte základnu.
+reason: Každá vrstva má stejné dno, proto má stejně kostek. Tři vrstvy jich mají třikrát tolik. Vyšel ti tip? Počet kostek v plné krabici je její objem. Tak spočítáš i krabice na paletě.
+help: Ověřte, že se 2 řady po 2 lehkých kostkách vejdou na dno. Viklá se stavba? Pomozte srovnat spodní vrstvu.
 challenges:
-  - Ohlas počet zásilek v patře.
-  - Zkus počítat kostky po sloupcích.
-  - Tipni počet a změř výšku dvou pater po 2 i po 4 kostkách.
+  child: Postav na stole 1 vrstvu a změř ji. Přidej další dvě. O kolik centimetrů stavba vyrostla?
+  teen: "Postav na stole nové dno: 2 řady po 3 kostkách. Tipni, kolik vrstev bude z 12 kostek. Ověř."
+easier: Postav na stole 2 vrstvy po 4 kostkách a spočítej je dotykem.
+next: Kostky máš v krabici. Teď slož krychli z papíru!
 how: 🛠️ Skládej vrstvy
 why: 💡 Pochop objem
 test: 🧪 Porovnej počty kostek
-improve: 🚀 Změň způsob počítání
+improve: 🚀 Změň stavbu
 gap: Hrana kostky na obrázku

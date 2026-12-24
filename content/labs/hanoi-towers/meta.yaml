@@ -1,10 +1,11 @@
-version: v2.1
+version: v3.0
 model: hanoi-towers
 views:
-  preview: { position: [-5, -27, 24], target: [0, 0, 0.3], scale: 35, size: [1440, 880] }
-  lab: { position: [0, -21, 28], target: [0, 0, 0.3], scale: 34, size: [1440, 650] }
+  preview: { position: [-5, -27, 24], target: [0, 0, 0.3], scale: 38, size: [1440, 880] }
+  lab: { position: [0, -21, 28], target: [0, 0, 0.3], scale: 40, size: [1440, 650] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: mail-queue
 difficulty: medium
 verification: geometry
 layout: card

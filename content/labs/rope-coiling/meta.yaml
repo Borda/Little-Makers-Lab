@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: rope-coiling
 views:
-  preview: { position: [7, -45, 54], target: [0, 0, 2], scale: 53, size: [1440, 690] }
-  lab: { position: [4, -45, 62], target: [0, 0, 2], scale: 50, size: [1440, 690] }
+  preview: { position: [3, -48, 42], target: [-2, -4, 3.4], scale: 60, size: [1440, 640] }
+  lab: { position: [3, -48, 42], target: [-2, -4, 3.4], scale: 60, size: [1440, 600] }
 minutes: 20
 age: 7–12
+next: hitch-on-stick
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 cm
 comparison: drawings/coils.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: walking-linkage
 views:
-  preview: { position: [-5, -24, 35], target: [12, 8, 0], scale: 30, size: [1440, 880] }
-  lab: { position: [12, -20, 45], target: [12, 8, 0], scale: 32, size: [1440, 740] }
-minutes: 45
+  preview: { position: [-4, -23, 34], target: [10, 7.4, 0], scale: 26, size: [1440, 900] }
+  lab: { position: [10, -17, 44], target: [10, 7.4, 0], scale: 27, size: [1440, 720] }
+minutes: 60
 age: 10–12
+next: piston-crank
 difficulty: advanced
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 12 cm
 comparison: drawings/compare.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

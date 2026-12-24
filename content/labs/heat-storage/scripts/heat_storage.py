@@ -89,7 +89,7 @@ def _check_sample(cup, fill, probe, lid, density, d):
 
 
 def assemble() -> None:
-    """Check both measurement positions and show the station during a water reading."""
+    """Check both measurement positions and show the closed samples, the bath and the resting probe."""
     d = dimensions()
     plastic = material("Clear cups", (0.84, 0.94, 0.97), (1, 1, 1), 0.003, 0.16)
     water = material("Water", (0.62, 0.82, 0.98), (1, 1, 1), 0, 0.09)
@@ -109,10 +109,10 @@ def assemble() -> None:
     floor, rim = d["cup_floor"], d["cup_height"]
     probe_length = d["probe_length"]
     for name, x, density, finish in (
-        ("Water", 1.7, d["water_density"], water),
-        ("Sand", 10.1, d["sand_density"], sand),
+        ("Water", 4.5, d["water_density"], water),
+        ("Sand", 13.5, d["sand_density"], sand),
     ):
-        y = -2.0
+        y = 0.5
         cup = _cup(f"{name} cup", x, y, d, plastic)
         depth = d["sample_mass"] / (density * area)
         middle = floor + depth / 2
@@ -123,14 +123,16 @@ def assemble() -> None:
         )
         _check_sample(cup, fill, probe, lid, density, d)
         if name == "Water":
-            lid.location = (2.8, 4.65, d["lid_depth"] / 2)
-            shaft_end = middle + probe_length
-            box("Thermometer handle", (x, y, shaft_end + 0.35), (5.0, 1.4, 0.7), yellow, 0.25)
-            box("Screen", (x - 0.48, y - 0.01, shaft_end + 0.72), (2.45, 0.82, 0.04), ink, 0.075)
+            rest_x, rest_y = -8.0, -8.2
+            probe.rotation_euler = (0, tau / 4, 0)
+            probe.location = (rest_x, rest_y, d["probe_radius"])
+            handle_x = rest_x + probe_length / 2 + 2.4
+            box("Thermometer handle", (handle_x, rest_y, 0.35), (5.0, 1.4, 0.7), yellow, 0.25)
+            box("Screen", (handle_x + 0.48, rest_y, 0.72), (2.45, 0.82, 0.04), ink, 0.075)
         else:
             bpy.data.objects.remove(probe, do_unlink=True)
 
-    bath_x, bath_y = -8.7, 2.2
+    bath_x, bath_y = -10.5, 1.6
     w, length = d["bath"]
     wall, base, height, depth = d["bath_wall"], d["bath_floor"], d["bath_height"], d["bath_depth"]
     outer = d["cup_radius"] + d["cup_wall"]

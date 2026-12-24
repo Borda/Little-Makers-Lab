@@ -4,13 +4,13 @@ Which surfaces catch well enough to lift another strip? Use ordinary two-part se
 
 ## 🧪 Family trial
 
-Ask an adult to halve each 12 × 2 cm tape. Find the hooks and loops by sight or touch. Predict how many lifts out of three each pairing will survive. Place the textured sides together with the long edges aligned. Try hooks on hooks, loops on loops, then hooks above loops. Use the same finger pressure for two seconds over a 2 cm overlap. Lift only the free end of the upper strip until the lower strip clears the table. Count a success if the lower strip stays up for two seconds. Separate and reassemble before each try. Compare counts with predictions. Repeat the mixed pair with a 1 cm overlap for the challenge.
+Ask an adult to halve each 12 × 2 cm tape. Find the hooks and loops by sight or touch. Predict how many lifts out of three each pairing will survive. Place the textured sides together with the long edges aligned. Try hooks on hooks, loops on loops, then hooks above loops. Use the same finger pressure for two seconds over a 2 cm overlap. Lift only the free end of the upper strip until the lower strip clears the table. Count a success if the lower strip stays up for two seconds. Separate and reassemble before each try. Compare counts with predictions. The overlap is as long as the strip is wide, so a young child can judge it by eye. For the oldest group's challenge, shorten the overlap of the mixed pair by 5 mm at a time until the lower strip falls.
 
 A light strip may catch on a few fibres. Hand pressure and wear can vary. The count describes these samples and cannot measure fastening strength. The age range and 15 minutes are estimates. Physical and child trials are pending.
 
 ## 📐 Model
 
-The [Blender model](scripts/hook_and_loop.py) measures the backings and opposing rows of yarn using the [dimensions in centimetres](dimensions.yaml). The 6 × 2 cm pieces passed the alignment check with a 2 × 2 cm overlap for all three pairs and 1 × 2 cm for the mixed challenge. The lower backing rests on the table. The two pile envelopes meet 0.225 cm above it. Only the mixed pair with 4 cm free at each end and the two spare strips remain in the opening view.
+The [Blender model](scripts/hook_and_loop.py) measures the backings and opposing rows of yarn using the [dimensions in centimetres](dimensions.yaml). The 6 × 2 cm pieces passed the alignment check with a 2 × 2 cm overlap for all three pairs and 1 × 2 cm for the mixed challenge. The lower backing rests on the table. The two pile envelopes meet 0.225 cm above it. After these checks the four loose strips lie with their textures up. The opening view shows no joined pair because that would give away the result.
 
 The colours distinguish textures. The backing thickness and fibre profiles are illustrative. The static check covers placement before pressing. It does not simulate bending, interlocking or release.
 
@@ -29,6 +29,7 @@ The colours distinguish textures. The backing thickness and fibre profiles are i
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Zip under a magnifying glass*. Redraw the illustrations in the shared style. Revise the steps, supplies and explanation.
 - **v3.0** — Add family play and discovery tasks to *Hooks and loops* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v2.0** — Update the tape cost and cite fire service guidance on magnifiers in sunlight.

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: evaporative-cooling
 views:
-  preview: { position: [-8, -38, 42], target: [0, -5.7, 1], lens: 54, size: [1440, 880] }
-  lab: { position: [0, -38, 40], target: [0, -5.7, 1], lens: 54, size: [1440, 740] }
-minutes: 25
+  preview: { position: [2, -36, 40], target: [5.5, -4, 0.5], lens: 54, size: [1440, 880] }
+  lab: { position: [3, -39, 44], target: [5.5, -4.8, 0.5], lens: 54, size: [1440, 740] }
+minutes: 30
 age: 7–12
+next: homemade-thermos
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 min
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

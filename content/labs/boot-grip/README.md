@@ -1,13 +1,14 @@
 # 🥾 Boot sole pattern
 
-Use the same lightweight block and the same dry ribbed ramp with a plain pad and a pad with three crosswise strips. Start at the same mark and record the lift at the first downhill movement. Alternate the pads for three pairs. A pad still in place at 12 cm is recorded as above 12 cm.
+Use the same lightweight block and the same dry ribbed ramp with a smooth sole and a sole with three crosswise strips. Both soles carry the same three tapes, so only the pieces of spaghetti under the tape differ. Start at the same line and record the lift at the first downhill movement. Alternate the soles for three rounds. A sole still in place at 20 cm is recorded as above 20 cm.
 
 ## 📐 Design and evidence
 
 - The incline demonstration in [OpenStax College Physics, Friction](https://openstax.org/books/college-physics-2e/pages/5-1-friction) explains why a greater tilt can start sliding. Here the raised strips can also catch on transverse corrugations. The results describe these pads and this ramp.
-- Use light materials on a dry floor and a cloth to receive the block. The adult cuts the pieces, helps read the ruler and stops the trial if the ramp footing moves. This model cannot establish grip or safety for real footwear.
-- Estimated supplies cost CZK 0–50 using corrugated boxes and scrap tape. Reuse a foam block, ruler, scissors and cloth.
-- `make model boot-grip` checked the 30 × 18 cm ramp at a 12 cm underside lift. The assembled 7 × 4 cm lugged pad rests on the rib crests, and the three lugs clear the grooves by at least 0.104 cm at the illustrated starting position. The physical build, slip heights and child use await trials.
+- Use light materials on a dry floor and a cloth to receive the block. The adult cuts the pieces, bares the ribs, holds the ruler and stops the trial if the ramp footing moves. The child tapes, marks, lifts and reads. This model cannot establish grip or safety for real footwear.
+- Estimated supplies cost CZK 0–50 using corrugated boxes, a strand of dry spaghetti and scrap tape. Reuse a foam block, ruler, scissors and cloth.
+- The child marks the strips from the ribs themselves, every other groove, because the rib pitch differs between boxes. The 0.8 cm pitch and 1.6 cm spacing in the model are nominal. The lift limit of 20 cm tilts the 30 cm ramp by about 42°, which leaves room for the smooth sole to slide.
+- `make model boot-grip` checked the 30 × 18 cm ramp at a 20 cm underside lift. The 7 × 4 cm sole with strips rests on the rib crests at the start, and its three 0.18 cm strips clear the grooves by at least 0.059 cm. The loaded sole cannot topple at the limit. The physical build, slip heights and child use await trials.
 
 ## 🔬 Checked science
 
@@ -16,6 +17,7 @@ Use the same lightweight block and the same dry ribbed ramp with a plain pad and
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Interleaved notebooks*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Boot sole pattern* and revise the construction steps.
 - Support the studded-boot comparison and delimit the ramp model.
 - **v1.1** — Reword the ramp steps and add a build drawing, plus checked friction sources.

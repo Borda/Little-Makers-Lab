@@ -1,64 +1,85 @@
 title: Hydraulická sklápěčka
-question: 🔮 Odhadni – Jak se změní sklon korby po každém centimetru stisku?
+question: 🔮 Odhadni – Která ze tří stejných dávek vody nakloní korbu nejvíc?
 materials:
-  - item: 📦 Krabice 20 × 8 × 12 cm, 🟫 karton
-  - item: 🟨 Páska, 💧 studená voda
-  - item: 🟫 Hladký plochý dílek, 📦 záchytná krabice
+  - item: 📦 Zavřená krabice
+    detail: 20 × 8 × 12 cm
+  - item: 📦 Tuhý karton
+    detail: 28 × 21 cm
+  - item: 📦 Malá krabička na kabinu
+    detail: 4 × 8 × 5 cm
+  - item: 🧢 4 víčka, 🟨 páska, 💧 studená voda
 tools:
-  - item: 🧴 2 stejné ústní stříkačky 10 ml bez jehly
-  - item: 🌀 Těsná hadička 35 cm, 🍽️ tác, ✏️ tužka
-  - item: 📏 Pravítko, 📐 úhloměr, ✂️ nůžky
+  - item: 🧴 2 stejné ústní stříkačky po 10 ml
+  - item: 🌀 Čirá měkká hadička 35 cm, uvnitř 4 mm
+  - item: 🍽️ Tác, 🥣 miska, 🪙 mince a 🩹 guma
+  - item: 📏 Pravítko, ✏️ tužka, ✂️ nůžky, 🟩 lepidlo
+  - item: 📏 Úhloměr
+    detail: jen bez šablony
 steps:
-  - Na tácu přilep prázdnou korbu vzadu páskou ke krabici. Válec B přilep svisle 4 cm od kloubu, pístem nahoru.
-  - Změř sklon při stisku A o 0, 1, 2 a 3 cm. Při čtení úhlu zastav.
-  - Vrať A na 7 ml (0 cm). Měř znovu. Zakresli úhly.
-  - ✅ Kdy přibyl největší úhel? Připusť i shodu.
-rows: [Stisk A, První úhel, Druhý úhel]
-variants: [1 cm, 2 cm, 3 cm]
-reason: Stisk pístu A vytlačí vodu do B. Ta vysune píst B a zvedne korbu kolem zadního kloubu. Tlak v kapalině přenáší sílu i v brzdách auta.
-help: S vodou určitě pomozte. Plňte a spojujte hadičku. Prsty mimo korbu. Zastavte při odporu nebo úniku.
+  - Postav auto podle podrobného návodu. V A nech 7 ml vody. 🧑 Dospělý zkontroluje oba spoje. Leží korba na 0°?
+  - Tipni si dávku a označ ji v tabulce. Stlač A na 5 ml. Zastav a přečti sklon korby.
+  - Stlač A na 3 ml a pak na 1 ml. Pokaždé přečti sklon. O kolik stupňů přidala každá dávka?
+  - Vytáhni A zpět na 7 ml. Polož minci doprostřed korby. Stlačuj A, než sjede, nejvýš na 1 ml. Při kolika stupních? Zkus gumu.
+rows: [Dávka, Sklon (°), Přidala (°)]
+variants: ["1 (A na 5 ml)", "2 (A na 3 ml)", "3 (A na 1 ml)"]
+reason: Korba po pístu B klouže. Píst ji proto tlačí pokaždé o kus dál od kloubu a stejná dávka ji nakloní míň. Vyšel ti tip? Posuň dveře o 10 cm u kliky a pak uprostřed. Kdy se otočí víc?
+help: U vody buďte s dětmi. Jen studená voda a stříkačky bez jehel. Prsty mimo korbu. Při odporu či úniku vody přestaňte.
 challenges:
-  - Z boku ukaž nejvyšší sklon.
-  - O kolik stupňů se tvůj tip minul?
-  - Vyber úhel z tabulky. Tipni stisk a ověř ho od nuly.
+  teen: Přilep B dál od kloubu, na 9 cm. Tipni si tři nové sklony a ověř je. Pomůže ti krok 10.
+easier: Mladší pomocník vybere náklad a zavolá „jede!“, když se na korbě pohne.
+next: Píst naklonil korbu. Teď rameno napodobí druhé.
 how: 🛠️ Sestav sklápěčku
 why: 💡 Pochop zdvih
-test: 🧪 Vyber kontrolní zastávku
-improve: 🚀 Vylepši zkoušku
-gap: Rozsah stisku
+test: 🧪 Změř tři dávky
+improve: 🚀 Vylepši sklápěčku
+gap: Od kloubu ke středu B
 construction:
   - [
-      "Vystřihni korbu",
-      "Obkresli na karton obdélník 15 × 13 cm. Vystřihni ho. Delší strany poběží od zadního kloubu ke kabině. Zkontroluj, že je karton rovný.",
+      "Vystřihni korbu a stupnici",
+      "Nalep šablonu na tuhý karton. Vystřihni korbu a stupnici. Nemáš tiskárnu? Narýsuj korbu 15 × 10 cm a čáru 25 mm od delší strany. Místo stupnice pak přilep školní úhloměr.",
     ]
   - [
-      "Přilep zadní kloub",
-      "Nech přesah 25 mm na obou bocích. Zadní hrany spoj páskou. Před korbu přilep malou kabinu mimo její dráhu. Zvedni přední okraj. Drhne? Posuň kabinu. Vyznač na boku místo 4 cm od kloubu.",
+      "Přilep kloub",
+      "Polož korbu potiskem dolů. Její tlustá čára patří k levé hraně krabice. Čárkovaná čára leží nad hranou krabice u tebe, takže korba k tobě přečnívá 25 mm. Levé hrany přelep páskou přes roh. Zvedni pravý konec. Drží kloub a korba sama klesne?",
     ]
   - [
-      "Vyžeň bubliny",
-      "🧑 Dospělý na tácu naplní A studenou vodou. Nasadí hadičku a zvedne volný konec. Lehce stlačí píst, až vytéká voda bez bublinek. V A nechá 7 ml. Chybí voda? Naplní A znovu.",
+      "Přidej kabinu a kola",
+      "Přilep krabičku na krabici 5 mm před korbu. To je kabina. Na boky přilep čtyři víčka smyčkou z pásky. Zvedni korbu znovu. Drhne o kabinu? Posuň kabinu doprava.",
     ]
   - [
-      "Spoj stříkačky",
-      "🧑 Dospělý zasune píst B až na konec. Namočí špičku B a připojí plnou hadičku. Prohlédni oba spoje. Při kapání zastav. Všimni si, kam přijde stříška.",
+      "Postav stupnici",
+      "Otoč auto. Přilep stupnici na zadní bok, čísly ke korbě. Otoč auto zpátky. Levý okraj stupnice stojí nad kloubem. Čára 0° je stejně vysoko jako horní strana korby. Zvedni a pusť korbu. Nesmí o stupnici drhnout.",
     ]
   - [
-      "Ohni stříšku",
-      "Přehni tenký karton 17 × 18 mm napůl podél delší strany. Rozevři patu na 12 mm. Hřeben je 6 mm vysoko. Obě paty přilep páskou na plošku B. Hřeben míří napříč korbou.",
+      "Naplň A",
+      "A je stříkačka, kterou budeš tlačit. B zvedne korbu. Pracuj nad tácem. Zasuň píst A nadoraz. Ponoř špičku do misky se studenou vodou a vytáhni píst k 10 ml. Otoč A špičkou nahoru. Poklepej na ni a vytlač bublinu. Zbyla v A jen voda?",
     ]
   - [
-      "Upevni pohon",
-      "Na boku krabice odměř 4 cm od zadního kloubu. Tělo B přilep svisle na značku, špičkou dolů. Hřeben se právě dotýká spodní strany vodorovné korby. Hadička vede volným obloukem k A na tácu. A přilep za tělo, oběma pístům nech volnou dráhu.",
+      "Naplň hadičku",
+      "Nasaď hadičku na špičku A. Její konec drž nad miskou. Tlač píst, až teče voda bez bublin. Ponoř konec do vody. Vytáhni píst k 10 ml a stlač ho na 7 ml. Vidíš v hadičce bublinu? Tenhle krok zopakuj.",
     ]
   - [
-      "Připrav měření",
-      "Přilož nulu pravítka k hraně pístu A a přilep pravítko k podkladu. Na opačném boku přilož střed úhloměru ke kloubu a nulu k vodorovné korbě. Úhel čti podle rovné hrany korby. Dospělý zkusí lehký stisk a vrátí písty do nuly.",
+      "Připoj B",
+      "Zasuň píst B nadoraz. Ponoř špičku B vedle konce hadičky. Pod vodou na ni nasuň hadičku 6 mm hluboko. 🧑 Dospělý zkontroluje oba spoje. Drží a nekapou?",
     ]
   - [
-      "Zastav na značce",
-      "Nula pravítka odpovídá 7 ml v A. Čti z boku po 5°. Mezi dílky uznej i shodu. Při drhnutí zastav. 🧑 Dospělý zkontroluje, zda páska nebrzdí píst. Po návratu musí korba ležet na nule.",
+      "Přilep B",
+      "Postav auto na tác. Na boku krabice vyznač místo 5 cm od levé hrany. Přilož tam střed B špičkou dolů. Křidélka natoč podél krabice. Posuň B nahoru, až se píst opře o korbu, ale nezvedne ji. Přelep B nahoře i dole. Píst nech volný.",
     ]
-craft_title: Korba, stříška a úhloměr
+  - [
+      "Přečti sklon",
+      "Prsty měj mimo korbu. Lehce stlač A a zastav. Dívej se zboku, aby korba vypadala jako tenká čára. Čti tam, kde její horní hrana protíná stupnici. Na obrázku je to 26°. Jde píst ztuha? Přestaň. Vytáhni A zpět na 7 ml a pokračuj krokem 2 na první straně.",
+    ]
+  - [
+      "Výzva s B na 9 cm",
+      "Vytáhni A na 7 ml. Odlep B, hadičku nech připojenou. Vyznač na krabici místo 9 cm od levé hrany. Přilep tam B jako v kroku 8. Zopakuj všechny tři dávky a porovnej sklony s tabulkou.",
+    ]
+checks:
+  - [
+      "Mezi B a korbou je mezera",
+      "První dávka by zvedala píst naprázdno. Vrať A na 7 ml. Odlep B a posuň ho až ke korbě.",
+    ]
+  - ["Ze spoje kape voda", "Přestaň tlačit. Osuš tác a nasuň hadičku hlouběji. Kape dál? Vezmi užší hadičku."]
+craft_title: Korba a stupnice
 craft_link: Šablona
-craft_hint: Obkresli korbu. Tučná hrana patří ke kloubu. Čárky značí přesahy a místo pro B. Malý obdélník přehni na čárce. Stupnici vystřihni a přilep středem na kloub.
+craft_hint: Nalep na tuhý karton a vystřihni korbu i stupnici. Tlustá čára patří ke kloubu. Čárkovanou čáru nepřehýbej, leží nad hranou krabice.

@@ -1,48 +1,65 @@
 title: Násoska přes okraj
-question: 🔮 Odhadni – Co změní vyšší vstup?
+question: 🔮 Odhadni – U které čáry se voda v horní dóze zastaví?
 materials:
   - item: 💧 Čistá voda
-  - item: 🥤 Čirá hadička
-    detail: měkká, 35 cm, otvor 6 mm
-  - item: 🟫 Pevná široká podložka
-    detail: výška 10 cm
+    detail: asi 600 ml
+  - item: 🌀 Čirá hadička
+    detail: měkká, 35 cm, otvor 6 mm
+  - item: 🧱 Pevná podložka
+    detail: 10 cm, širší než dóza
 tools:
   - item: 🗃️ 2 čiré plastové dózy
-    detail: stejné, mělké, 1 l
-  - item: 🍽️ Hluboký plastový tác
-  - item: 📏 Pravítko
+    detail: stejné, 16 × 12 × 6 cm
+  - item: 🍽️ Hluboký plastový tác a utěrka
+  - item: 📏 Pravítko a 🖊️ fix
 steps:
-  - 🧑 Na tácu na rovném stole postav dózu s 3 cm vody na podložku. Druhou dej vedle.
-  - 🧑 Ponořte hadičku celou, bez bublin. Dospělý ucpe konec pod vodou prstem a přenese ho nad nižší dózu. Vstup nechá ve vodě.
-  - 🧑 Postavte pravítko nulou na dno horní dózy. Vstup držte u rysky 1 cm a uvolněte výtok. Po zastavení přečti hloubku na pravítku.
-  - Zkus 3× stejnou výšku, pak 3× u rysky 2 cm. 🧑 Vždy spolu vraťte 3 cm vody a naplňte hadičku. ✅ Vyšel tip?
-rows: [Pokus, Vstup 1 cm, Vstup 2 cm]
-variants: ["1.", "2.", "3."]
-reason: Voda v hadičce teče k výtoku, který je níž než hladina, a táhne za sebou další vodu. Proud ustane, jakmile vstup nasaje vzduch. Tak se vyprazdňuje záchod.
-help: Dohlížejte. Plňte ponořením, nikdy ústy. Při rozlití zastavte a vodu utřete.
+  - Nakresli na dózu čáry 1, 2 a 3 cm ode dna. Postav ji na podložku, prázdnou vedle. Nalij do horní vodu po čáru 3 cm.
+  - Ponoř celou hadičku a vyžeň bubliny. Pod vodou ucpi jeden konec prstem. Nikdy nenasávej ústy!
+  - 🧑 Dospělý přidrží horní dózu. Přenes ucpaný konec nad dolní dózu. Druhý konec nech pod vodou.
+  - Zapiš tip. Drž horní konec u čáry 1 cm a sundej prst. ⏳ Až proud ustane, změř zbytek. Dolij po čáru 3 cm, znovu naplň hadičku a zkus další výšku.
+rows: [Horní konec, Můj tip, Zbylo]
+variants: [1 cm, 2 cm, Moje výška]
+reason: Horní hladina je výš než dolní konec, a tak voda teče plnou hadičkou dolů. Až horní konec nasaje vzduch, proud ustane. Vyšel ti tip? Tak funguje i leckterý záchod. Udělá ten váš „glo“?
+help: Důrazně doporučujeme vaši pomoc. Hadičku nikdy do úst. Při rozlití zastavte a utřete.
 challenges:
-  - Ohlas, až voda doteče.
-  - O kolik cm se liší zbytky?
-  - Vstup u dna. Tipni zbytek. Obnov 3 cm a plnou hadičku.
+  child: Zopakuj 1 cm ještě dvakrát. Jak moc se zbytky liší?
+  teen: Drž dolní konec o 3 cm výš. Co se změní, zbytek, nebo doba proudu?
+easier: Mladší pomocník počítá nahlas, dokud voda teče, a zavolá „poslední kapka!“
+next: Dolů voda tekla sama. Vytočíš ji nahoru?
 how: 🛠️ Připrav násosku
 why: 💡 Pochop zastavení proudu
 test: 🧪 Hlídej poslední kapku
 improve: 🚀 Vylepši násosku
-gap: Voda ve vyšší dóze
+gap: Voda v horní dóze
 construction:
   - [
-      "Dvě patra na tácu",
-      "🧑 Na tác dej pevnou podložku vysokou 10 cm. S dospělým na ni postav dózu se 3 cm vody. Prázdnou dózu nech dole vedle ní. Nekýve se horní dóza?",
+      "Nakresli tři čáry",
+      "📏 Postav pravítko do prázdné dózy nulou na dno. 🖊️ Zvenku nakresli čáry 1, 2 a 3 cm ode dna. Začíná nula kousek od kraje? Nevadí, měř pokaždé stejným pravítkem.",
     ]
   - [
-      "Hadička pod vodou",
-      "🧑 S dospělým stoč hadičku do volné smyčky. Ponoř ji celou do horní dózy. Oba otvory nech volné. Naklánějte smyčku, až vyjdou všechny bubliny. Nikdy nenasávej ústy!",
+      "Postav dvě patra",
+      "Na rovný stůl dej tác a na něj podložku vysokou 10 cm. Postav na ni dózu s čarami. Nalij do ní vodu po čáru 3 cm. Prázdnou dózu dej těsně vedle na tác. Nekýve se horní dóza?",
     ]
   - [
-      "Prst na výtoku",
-      "🧑 Ukaž na pravý konec. Dospělý ho ještě pod vodou ucpe bříškem prstu. Druhý konec zůstane otevřený pod hladinou. Zkontroluj, že v hadičce není vzduch.",
+      "Vyžeň bubliny",
+      "Stoč hadičku do volné smyčky a celou ji ponoř do horní dózy. Oba konce nech otevřené a pod vodou. Zvedni jeden konec pod vodou výš než smyčku, ať z něj bubliny vyjdou. Nevidíš v hadičce žádnou? Nikdy z ní nenasávej ústy!",
     ]
   - [
-      "Přes okraj dolů",
-      "🧑 Dospělý přenese ucpaný konec nad dolní dózu, níž než je horní hladina. Postavte do horní dózy pravítko nulou na dno a držte vstup u rysky 1 cm. Dej pokyn. Dospělý sundá prst. Teče voda dolů? 💥 Voda nejprve stoupá přes okraj!",
+      "Ucpi jeden konec",
+      "Pod vodou přitiskni prst na jeden konec hadičky. To je teď dolní konec. Druhý nech otevřený pod vodou. To je horní konec. Prst nesundávej.",
     ]
+  - [
+      "Přenes konec přes okraj",
+      "🧑 Dospělý přidrží horní dózu. Jednou rukou drž hadičku nad horní dózou, ať její konec zůstane pod vodou. Druhou přenes ucpaný konec nad dolní dózu. Je níž než hladina nahoře, jak ukazuje přerušovaná čára?",
+    ]
+  - [
+      "Pusť vodu",
+      "Dívej se zpředu a drž horní konec u čáry 1 cm. Chyť hadičku nad dolním koncem a sundej prst. Drž oba konce na místě, dokud proud neustane. 💥 Voda leze přes okraj do kopce!",
+    ]
+  - [
+      "Změř zbytek a vrať vodu",
+      "Vyndej hadičku. Postav pravítko do horní dózy nulou na dno, přečti výšku hladiny a zapiš ji. Pak oběma rukama vezmi dolní dózu a přelij vodu nahoru. Dolij po čáru 3 cm. Před dalším pokusem znovu naplň hadičku.",
+    ]
+checks:
+  - ["Voda vůbec neteče", "V hadičce je vzduch. Ponoř ji celou, vyžeň bubliny a znovu ucpi jeden konec."]
+  - ["Proud hned přestal", "Horní konec vyjel z vody. Znovu naplň hadičku a drž ho celou dobu u čáry."]

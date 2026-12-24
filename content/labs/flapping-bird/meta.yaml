@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: flapping-bird
 views:
-  preview: { position: [15, -39, 67], target: [0, 0, 0], scale: 32, size: [1440, 880] }
-  lab: { position: [15, -39, 67], target: [0, 0, 0], scale: 34, size: [1440, 590] }
-minutes: 45
+  preview: { position: [4, -34, 58], target: [0, -0.4, 0], scale: 31, size: [1440, 940] }
+  lab: { position: [4, -34, 58], target: [0, -0.4, 0], scale: 36, size: [1440, 720] }
+minutes: 60
 age: 10–12
+next: crank-wiper
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 8 cm
-comparison: drawings/trials.svg
+caption: 10 cm
+comparison: drawings/fork.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

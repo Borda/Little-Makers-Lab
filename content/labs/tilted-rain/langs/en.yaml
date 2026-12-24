@@ -1,25 +1,29 @@
 title: Tracking rain
-question: 🔮 Predict – Which town will the rain band reach next?
+question: 🔮 Predict – It rains in town C. Where will it rain in 10 minutes and in 20?
 materials:
-  - item: 📄 1 sheet of paper to cover a map
+  - item: 📄 Template with 3 maps and a cloud
+    detail: page 2
 tools:
-  - item: ✏️ Pencil
-    alternative: coloured pencil
+  - item: ✂️ Scissors, ✏️ pencil, 📏 ruler
 steps:
-  - At a table, cover the right map (14:20) with paper. Dots mark towns and the blue patch shows the rain band.
-  - Find the town in the rain at 14:00 and then at 14:10. Follow the band's movement.
-  - Pick a town for a trip. Give a forecast for the town you expect to get rain at 14:20. Write the town letters in the table.
-  - ✅ Uncover the final map and record the town under the band. Was your prediction right?
-rows: [Time, My prediction, Town in rain]
-variants: ["14:00", "14:10", "14:20"]
-reason: Wind carries the rain clouds along, so the band moves. On these maps it moves steadily. Real rain can speed up, weaken or change direction.
-help: Help find the same letters on all three maps. These are practice maps.
+  - ✂️ Cut out the paper cloud. Take the 14:00 map. It rains under the cloud, letters mark towns.
+  - ✏️ Where will it rain at 14:10, and where at 14:20? Write your guesses in the first two rows. Then turn over the 14:10 map and write where it rains.
+  - Cover the cloud on the 14:00 map with the paper cloud. Slide it to where the 14:10 map has it, then again just as far the same way. Write a third guess.
+  - ✅ Turn over the 14:20 map and write where it rains. Which guess for 14:20 was closer?
+rows: [Time, My guess, Rain here]
+variants: ["14:10, 1 map", "14:20, 1 map", "14:20, 2 maps"]
+reason: One map shows only where the cloud is. Two show which way and how far the wind carries it, so you measure out the last guess. If the wind changes, it fails. Forecasts show rain maps too.
+help: First cut out the three maps. Lay 14:10 and 14:20 face down and write the times on the back. Give the child the rest.
+easier: Slide the paper cloud over the 14:00 map and call out where it is raining.
+next: Clouds move. What will drops draw on moving paper?
 challenges:
-  - Trace the rain towards the town.
-  - Which town stayed dry?
-  - Guess the next wet town. Move the band the same distance and way.
+  child: 📏 On each map measure from the left edge to the cross in the cloud. How many mm apart are the two moves?
+  teen: Cover the cloud on the 14:10 map with the paper one. The wind halves. Guess the town and slide the cloud only half as far.
 how: 🛠️ Set up the maps
 why: 💡 Understand how rain moves
 test: 🧪 Check your forecast
 improve: 🚀 Improve your forecast
-gap: Time between frames
+gap: Between maps
+craft_link: Maps
+craft_title: Three rain maps and a paper cloud
+craft_hint: An adult cuts out the maps beforehand. You cut out the cloud, the second one is a spare. Each side of the blue square should be 5 cm.

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: snow-water
 views:
-  preview: { position: [10, -75, 43], target: [0, 0, 3], scale: 39, size: [1440, 880] }
-  lab: { position: [6, -68, 51], target: [0, 0, 3], scale: 43, size: [1440, 760] }
-minutes: 70
+  preview: { position: [10, -75, 38], target: [0, 0, 3], scale: 39, size: [1440, 880] }
+  lab: { position: [4, -68, 40], target: [0, 0, 2.2], scale: 39, size: [1440, 670] }
+minutes: 150
 age: 7–12
+next: frost-patterns
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 3 cm
 comparison: drawings/water-levels.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

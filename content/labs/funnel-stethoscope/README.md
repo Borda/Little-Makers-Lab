@@ -1,23 +1,26 @@
 # 🫀 Funnel stethoscope
 
-Ages 7–12 with an adult, about 30 minutes. How many heartbeats does a friend have in 30 seconds at rest, and how many right after 20 jumps? The child builds a listening tube from two kitchen funnels and a hose, hears the heart through it and counts one dot per double thump. The counts are compared at rest, after the jumps and after two minutes of rest.
+Ages 7–12, about 30 minutes. An adult cuts the hose beforehand, washes the parts and times three runs of 30 seconds. How many heartbeats does a friend have in 30 seconds at rest, and how many right after 20 jumps? The child builds a listening tube from two kitchen funnels and a hose, hears the heart through it and counts one mark per double thump. The counts are compared at rest, after the jumps and after two minutes of rest.
 
-The closest labs are [sound direction](../sound-direction/README.md), where the ear compares sound from two sides, and the [cup telephone](../cup-telephone/README.md), where a string carries a vibration. Here a column of air in a hose carries a quiet body sound to the ear, and the same body reacts to effort. The outline also holds a pending idea, "Pulse and footsteps", which counts the pulse at the wrist before and after marching on the spot. It shares the before-and-after comparison, so the parent decides whether to merge it or leave it unticked.
+The closest labs are [sound direction](../sound-direction/README.md), where the ear compares sound from two sides, and the [cup telephone](../cup-telephone/README.md), where a string carries a vibration. Here a column of air in a hose carries a quiet body sound to the ear, and the same body reacts to effort.
 
 ## 🧪 Family trial
 
-Use a quiet room at a table. Provide two kitchen funnels with a mouth of 6–8 cm and a stem of about 1 cm across, 50 cm of bought clear hose with a bore of about 9 mm, which stretches over a funnel stem about 1 cm across (the thin aquarium air hose is too narrow), two 10 cm strips of tape, a sheet of paper, a pencil and a stopwatch or kitchen timer.
+Use a quiet room at a table. Provide two kitchen funnels with a mouth of 6–8 cm and a stem of about 1 cm across, 50 cm of bought clear hose with a bore of about 9 mm, which stretches over a funnel stem about 1 cm across (the thin aquarium air hose is too narrow), sticky tape for two 10 cm strips, a sheet of paper, a pencil, scissors, a ruler and a stopwatch or kitchen timer.
 
-1. Wash the funnels and the hose with warm water and dish soap and let them dry. Push one end of the hose about 3 cm onto the stem of the first funnel and the other end onto the second. Wrap each joint with a strip of tape that covers the end of the hose and the bare stem below it. Tug the funnels apart gently to check that both hold.
-2. Ask the friend first. The friend sits still and presses the mouth of one funnel on the chest, left of the middle, over a T-shirt. The child rests the mouth of the other funnel against the outer ear and listens for a double thump. Nothing goes into the ear. Nobody shouts, taps or blows into the funnel.
-3. An adult starts the stopwatch for 30 seconds. The child makes one dot on the paper for each double thump and counts the dots at the stop.
-4. The friend does 20 jumps on the spot, sits down at once and takes the funnel back to the same place. The adult starts the stopwatch and the child counts again. After two minutes of rest the child counts a third time.
+1. An adult cuts 50 cm of hose, washes the funnels and the hose with warm water and dish soap and lets them dry. The child stands a funnel mouth down on the table, holds the cone and twists the hose 3 cm down onto the stem. The other end goes onto the second funnel in the same way. If the hose will not go on, the child holds its end under warm tap water for a minute, dries it and twists it on at once. That remedy is a design assumption and has not been tried.
+2. The child cuts two 10 cm strips of tape and wraps each joint so that the tape covers the end of the hose and the bare stem beside it. A gentle tug on both funnels checks that they hold.
+3. Ask the friend first. The friend sits still and presses the whole rim of one funnel on the chest, left of the middle, over a T-shirt. The child rests the mouth of the other funnel against the outer ear and listens for a double thump. Nothing goes into the ear. Nobody shouts or blows into the funnel.
+4. The child writes a guess for each row of the table and chooses a mark for one beat. When the beats are clear, the child says "now". An adult starts the stopwatch and says "stop" after 30 seconds. The child draws one mark on the paper for each double thump, counts the marks and writes the number in the table. Each measurement gets its own row on the paper.
+5. The friend does 20 jumps on the spot, sits down at once and takes the funnel back to the same place. The child counts again. After two minutes of rest the child counts a third time.
+
+For the challenge for ages 10–12 the friend rests for another two minutes, then does 10 jumps instead of 20. Only the number of jumps changes.
 
 Keep the same friend, the same spot on the chest, the same sitting posture, the same listener and the same 30 seconds in every row. The first and third rows show how much two resting counts differ, so the child can judge whether the change after jumping is larger than that spread. Stop at once if anyone feels dizzy or in pain. A child who should not jump, for example on medical advice, can march slowly on the spot instead or listen at rest only. Expected counts are planning estimates and no values were measured for this lab.
 
-**Why it speeds up.** Working muscles need more oxygen, which the blood carries, so the heart pumps faster and each 30 seconds holds more beats. This is textbook physiology, for example in Guyton and Hall, *Textbook of Medical Physiology*. For ranges of resting heart rate in children see Fleming and colleagues (2011), "Normal ranges of heart rate and respiratory rate in children from birth to 18 years of age: a systematic review of observational studies", *The Lancet* 377. Neither source was re-read for this lab, so the card gives no heart-rate numbers.
+**Why it speeds up.** Working muscles need more oxygen, which the blood carries, so the heart pumps faster and each 30 seconds holds more beats. The sources are listed under Checked science. The card gives no heart-rate numbers.
 
-**Why the funnel helps.** This is a design assumption that needs a physical trial. A wide mouth pressed to the chest collects the faint sound of the heart. The hose keeps the sound in a column of air and carries it to the other funnel. The funnel at the ear shuts out part of the noise of the room. Whether a kitchen funnel and hose make a heartbeat clearly audible, and which hose bore and funnel size work best, are not yet tested. If nothing is heard, press the mouth flat against the T-shirt all round. The picture guide adds that a quiet room helps.
+**Why the funnel helps.** This is a design assumption that needs a physical trial. A wide mouth pressed to the chest collects the faint sound of the heart. The hose keeps the sound in a column of air and carries it to the other funnel. The funnel at the ear shuts out part of the noise of the room. Whether a kitchen funnel and hose make a heartbeat clearly audible, and which hose bore and funnel size work best, are not yet tested. If nothing is heard, press the mouth flat against the T-shirt all round. A fault box on the card shows a tilted mouth. The picture guide asks for a quiet room.
 
 **Safety.** The mouth of the ear funnel is at least 6 cm across and rests against the outside of the ear. The narrow stem points away from the head and is covered by the hose. Nothing is pushed into the ear canal. Do not shout, blow or tap into the funnel while someone listens. Share nothing that touches the ear: one listener per ear funnel, and wash the funnels and hose before another person uses them. The adult times the 30 seconds and watches for dizziness or pain. Keep the hose away from babies and toddlers, and keep the small tape pieces away from children under three. No fire or water is used.
 
@@ -35,13 +38,12 @@ The [model](scripts/funnel_stethoscope.py) reads [centimetres](dimensions.yaml).
 | Hose bore, which is under the stem width | 0.9        |
 | Hose sleeve on each stem                 | 3          |
 | Hose length                              | 50         |
-| Stems apart when the hose arches         | 28.01      |
-| Gap between the two mouths               | 21.01      |
+| Stems apart when the hose lies in a U    | 25.23      |
+| Gap between the two mouths               | 18.23      |
 | Mouth to mouth through the tubing        | 62.0       |
 | Tape reach onto bare stem                | 0.5        |
-| Peak of the arch above the table         | 23.0       |
 
-The stem is 11 percent wider than the hose bore, so the hose stretches over it. Each 10 cm tape strip wraps its joint 2.3 turns. The 3 cm sleeve is shorter than the 4 cm stem, and the tape starts 0.5 cm below the hose end on bare stem. The arch is a staging choice for the picture: a real hose will lie in any shape. The route of 62 cm from one mouth to the other is long enough for two children to sit side by side. That is a design estimate, not a measurement on children.
+The stem is 11 percent wider than the hose bore, so the hose stretches over it. Each 10 cm tape strip wraps its joint 2.3 turns. The 3 cm sleeve is shorter than the 4 cm stem, and the tape starts 0.5 cm beyond the hose end on bare stem. The opening shows the finished stethoscope lying on the table. Each funnel rests on its rim and dips 15.6 degrees to the hose, which lies in a flat U. That shape is a staging choice: a real hose will lie in any shape. The route of 62 cm from one mouth to the other is meant to let two children sit side by side. That is a design estimate, not a measurement on children.
 
 The checks establish static fit. Sound, the real bore of the bought hose and kitchen funnels, how well the joints seal, the heart rates reached and completion by a child need a physical trial. No acoustic simulation or family results are recorded.
 
@@ -53,6 +55,7 @@ The checks establish static fit. Sound, the real bore of the bought hose and kit
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Whispers round a corner*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Funnel stethoscope* and revise the construction steps.
 - **v1.0** — Introduce *Funnel stethoscope* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

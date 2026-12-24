@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: signal-flags
 views:
-  preview: { position: [7, -42, 48], target: [0, 0, 0], scale: 40, size: [1440, 655] }
-  lab: { position: [3, -44, 51], target: [0, 0, 0], scale: 40, size: [1440, 655] }
-minutes: 20
-age: 6–12
+  preview: { position: [0, -41, 49], target: [-3.5, 1, 0], scale: 31, size: [1440, 544] }
+  lab: { position: [-1, -43, 52], target: [-3.5, 1, 0], scale: 31, size: [1440, 544] }
+minutes: 25
+age: 7–12
+next: paper-wardrobe
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: "2"
+caption: 5 cm
 comparison: drawings/poses.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

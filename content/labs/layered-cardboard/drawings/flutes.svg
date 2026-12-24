@@ -1,19 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="114" viewBox="0 0 300 114" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="1" y="1" width="298" height="112" rx="10" fill="#F8F2E5"/>
-  <g fill="#BF8555" stroke="#70452A" stroke-width="1.5">
-    <path d="M16 62h62v33H16zM116 62h62v33h-62zM216 62h62v33h-62z"/>
-  </g>
-  <g stroke="#70452A" stroke-width="1.5" fill="none">
-    <path d="M20 78h54m-54 7h54m-54 6h54M120 78h54m-54 7h54m-54 6h54M220 77v14m7-14v14m7-14v14m7-14v14m7-14v14m7-14v14m7-14v14m7-14v14m7-14v14"/>
-  </g>
-  <g fill="#ECD0A0" stroke="#70452A" stroke-width="1.5">
-    <path d="M23 32h62v43H23zM123 32h62v43h-62zM223 32h62v43h-62z"/>
-  </g>
-  <g stroke="#70452A" stroke-width="1.5" fill="none">
-    <path d="M28 42h52m-52 8h52m-52 8h52m-52 8h52"/>
-    <path d="M131 36v34m8-34v34m8-34v34m8-34v34m8-34v34m8-34v34m8-34v34M231 36v34m8-34v34m8-34v34m8-34v34m8-34v34m8-34v34m8-34v34"/>
-  </g>
-  <text x="50" y="24" text-anchor="middle" fill="#254F72" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">A</text>
-  <text x="150" y="24" text-anchor="middle" fill="#254F72" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">B</text>
-  <text x="250" y="24" text-anchor="middle" fill="#254F72" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">C</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 128" stroke-linecap="round" stroke-linejoin="round">
+  <title>Crease across the channels and between them</title>
+  <rect x="0" y="0" width="400" height="128" rx="12" fill="#F7F1E3"/>
+  <text data-role="part" x="104" y="29" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+  <rect x="22" y="44" width="164" height="62" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M25 54.33H183M25 64.67H183M25 75H183M25 85.33H183M25 95.67H183" fill="none" stroke="#B9783F" stroke-width="1.6"/>
+  <path d="M104 37V114" fill="none" stroke="#BC3B25" stroke-width="5"/>
+  <text data-role="part" x="296" y="29" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">C</text>
+  <rect x="214" y="44" width="164" height="62" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M224.2 47V103M234.5 47V103M244.8 47V103M255 47V103M265.2 47V103M275.5 47V103M285.8 47V103M296 47V103M306.2 47V103M316.5 47V103M326.8 47V103M337 47V103M347.2 47V103M357.5 47V103M367.8 47V103" fill="none" stroke="#B9783F" stroke-width="1.6"/>
+  <path d="M301.1 37V114" fill="none" stroke="#BC3B25" stroke-width="5"/>
 </svg>

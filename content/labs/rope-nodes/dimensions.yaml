@@ -1,25 +1,27 @@
 # Centimetres. A 300 cm skipping rope is tied to a post. x runs from the post face to the child, y across the lane.
 rope: 300
 wrap: 40
-line_height: 55
+line_height: 70
 post_side: 8
-post_height: 85
+post_height: 100
 span: 260
 mark_x: 280
 mark_length: 40
 mark_width: 5
-rope_radius: 0.35
+rope_radius: 0.6
 handle_length: 14
 handle_radius: 1.1
 ribbon_length: 25
 ribbon_width: 2.5
+ribbon_knot: 5
+hand_width: 20
 swing: 40
 lane_half: 100
 loops: [1, 2, 3]
 
-# Illustration only. A six-year-old child holding the handle at waist height.
-child_height: 115
+# Illustration only. A seven-year-old child holding the handle at waist height.
+child_height: 122
 foot_length: 19
 foot_width: 8
 foot_gap: 14
-leg_height: 56
+leg_height: 60

@@ -4,41 +4,58 @@ materials:
   - item: 📦 Karton 12 × 12 cm
     alternative: krabice od cereálií
   - item: 📄 Papír 6 × 6 cm a 🟨 páska
+    detail: 7 cm
 tools:
   - item: 📏 Pravítko a ✏️ tužka
   - item: ✂️ Nůžky
 steps:
-  - Doprostřed kartonu narýsuj čtverec 4 × 4 cm. 🧑 Popros dospělého, ať jej vystřihne.
-  - Zakryj otvor papírem. 🟨 Přilep jen horní hranu. Jde spodní okraj zvednout?
-  - Doma bez průvanu drž karton svisle. Miř na střed z 5 cm. Pozorovatel stojí z boku.
-  - ✅ Foukni jemně na střed, papír je k tobě. Až papír visí, otoč karton papírem od sebe a foukni stejně jemně. Zkus tři dvojice a zapiš, zda se papír zvedl.
+  - Vystřihni karton a papír. Doprostřed kartonu narýsuj čtverec 4 × 4 cm. 🧑 Dospělý ho vystřihne.
+  - Zakryj otvor papírem. 🟨 Přilep jen horní okraj. Jde spodní okraj zvednout?
+  - Doma bez průvanu drž karton svisle, papírem k sobě. Foukni zlehka na střed z 5 cm. Kamarád z boku hlídá spodní okraj.
+  - Až papír visí, otoč ho od sebe. Páska zůstane nahoře. Foukni stejně. ✅ Zvedl se? Zapiš ano, nebo ne. Zkus tři dvojice. Točí se ti hlava? Přestaň.
 rows: [Dvojice, Papír k tobě, Papír od tebe]
 variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? Papír drží páska jen nahoře. Zpoza kartonu vzduch projde otvorem a papír odklopí. Z papírové strany ho přitlačí na karton a otvor zavře. Stejně funguje klapka v odtahu koupelny.
-help: Vystřihněte otvor. Sledujte papír z boku. Zastavte, když se odlepí nebo se dítěti točí hlava.
+reason: Vyšel ti tip? Papír drží jen nahoře, a tak se dole může odklopit. Zezadu ho vzduch otvorem odstrčí. Zepředu ho přitlačí na karton, a tak otvor zavře. Podobnou klapku mívá větrák v koupelně. Najdeš jeho mřížku?
+help: Vystřihněte otvor. Hlídejte přestávky mezi fouknutími. Přestaňte, když se papír odlepí nebo se dítěti točí hlava.
 challenges:
-  - Ohlas „otevřeno“, když vidíš mezeru.
-  - Kolikrát se klapka zvedla z každé strany?
-  - Tipni výsledek pro papír 8 × 8 cm. Otvor a odstup neměň.
+  child: Foukni zezadu z 5, 10 a 15 cm. Z jaké dálky se papír ještě zvedne?
+  teen: Vyměň papír za větší, 8 × 8 cm. Co se změní? Otvor i dálku nech stejné.
+easier: Mladší pomocník se dívá z boku. Hlásí „otevřeno“, když vidí mezeru.
+next: Dech otevřel klapku. Teď ho zkus na dvě záclony.
 how: 🛠️ Sestav klapku
 why: 💡 Proč se klapka zvedá?
 test: 🧪 Tipni stranu otevření
 improve: 🚀 Vylepši klapku
-gap: Foukej ze vzdálenosti
+gap: Otvor v kartonu
 construction:
   - [
-      "Narýsuj okénko",
-      "Na kartonu 12 × 12 cm odměř od každé strany 4 cm směrem dovnitř. Narýsuj uprostřed čtverec o straně 4 cm. 🧑 Otvor vystřihne dospělý.",
+      "Vystřihni dva čtverce",
+      "Narýsuj na karton čtverec 12 × 12 cm a na papír čtverec 6 × 6 cm. Oba vystřihni. Leží papír rovně, bez ohybů?",
+    ]
+  - [
+      "Narýsuj otvor",
+      "Od každého okraje kartonu odměř 4 cm a udělej značky. Spoj je podle pravítka. Uprostřed vyjde čtverec 4 × 4 cm.",
+    ]
+  - [
+      "🧑 Dospělý vystřihne otvor",
+      "🧑 Dospělý vystřihne prostřední čtverec. Okolní rám zůstane celý. Pak karton převezmi a polož ho na stůl. Leží rovně?",
     ]
   - [
       "Zakryj otvor",
-      "Polož karton na stůl. Přilož papír 6 × 6 cm přes otvor a srovnej jeho strany se stranami kartonu. Papír má otvor všude přesahovat o 1 cm.",
+      "Polož papír na otvor. Na každé straně má přesahovat o 1 cm. Kouká někde kousek otvoru? Posuň papír.",
     ]
   - [
-      "Přilep horní hranu",
-      "Podrž papír na místě. Přes jeho horní hranu přilep 7 cm pásky, půlkou na karton a půlkou na papír. Obě boční hrany i spodek nech volné.",
+      "Přilep jen horní okraj",
+      "Ustřihni 7 cm pásky. Jednou rukou přidrž papír. Druhou přilep pásku přes jeho horní okraj, půlku na karton a půlku na papír. Boky a spodek nech volné.",
     ]
   - [
       "Zvedni a pusť",
-      "Postav karton svisle páskou nahoru. Prstem nadzvedni spodní okraj papíru a pusť ho. Vrátí se přes celý otvor? Pokud drhne, vyrovnej horní okraj pod páskou.",
+      "Postav karton páskou nahoru. Zvedni prstem spodní okraj papíru a pusť ho. Zakryje papír zase celý otvor?",
     ]
+  - [
+      "Otoč karton jako stránku",
+      "Drž karton za boky, papírem k sobě, a foukni. Počkej, až papír visí. Otoč karton jako stránku v knize. Páska zůstane nahoře. Zkoušíš to bez kamaráda? Teď se při foukání dívej do otvoru. Mezi fouknutími klidně dýchej.",
+    ]
+checks:
+  - ["Papír odstává, i když nefoukáš", "Papír nebo páska jsou ohnuté. Vezmi rovný papír a přilep ho novou páskou."]
+  - ["Papír se nezvedne z žádné strany", "Páska drží i bok nebo spodek. Sundej ji a přilep jen horní okraj."]

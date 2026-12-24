@@ -1,12 +1,16 @@
 # Centimetres on paper and in the tabletop model.
 sheet: [29.7, 21, 0.025]
-sheet_center: [-4, 0]
+sheet_center: [0, 0]
 ruler: [30, 2.2, 0.22]
-thread_diameter: 0.16
+thread_diameter: 0.26
 thread_length: 30
 ground_cm_per_map_cm: 1000
-routes:
-  - [[-6, 0], [6, 0]]
-  - [[-6, 0], [-6, 2], [-2, 2], [-2, 4], [3, 4], [3, 2], [6, 2], [6, 0]]
-  - [[-6, 0], [-6, -3], [-3, -3], [-3, -1], [0, -1], [0, -4], [6, -4], [6, 0]]
-route_lengths: [12, 20, 24]
+endpoint_gap: 12
+# Radii of the half circles that follow each other from the left dot, positive above the straight line.
+bends:
+  - []
+  - [6]
+  - [-2, 2, -2]
+route_lengths: [12, 18.85, 18.85]
+# Spare string beyond the right dot: radius of its two quarter turns and the straight piece between them.
+tail: [2, 3]

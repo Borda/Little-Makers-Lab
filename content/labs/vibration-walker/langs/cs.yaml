@@ -1,50 +1,68 @@
 title: Vibrační chodec
 question: 🔮 Odhadni – Kam se chodec vydá, když pod ním otočíš kartáč?
 materials:
-  - item: 🖌️ Kartáč asi 9 × 5 cm se šikmými štětinami
-  - item: 📦 Karton 10 × 5 cm a páska
+  - item: 🪥 Kartáč se šikmými štětinami
+    detail: 9 × 5 cm
+  - item: 📦 Pevný karton
+    detail: 10 × 5 cm
+  - item: 🟨 Lepicí páska
 tools:
-  - item: 🧑 Vypůjčený vibrační kartáček na tužkovou baterii
-  - item: 🥏 Suchý tác s okrajem, asi 30 × 20 cm
-  - item: 🕒 Stopky
+  - item: 🪥 Vibrační zubní kartáček na baterie AA
+  - item: 🍽️ Suchý tác s okrajem
+    detail: asi 30 × 20 cm
+  - item: 🖊️ Fix, 📏 pravítko, ✂️ nůžky, 🕒 stopky
 steps:
-  - 🧑 S dospělým připevni celé zařízení podle obrázků.
-  - Postav chodce na střed tácu. Vyznač, kam míří hlava kartáčku.
-  - 🧑 Dospělý zapne vibrace. ⏳ Po 5 s je vypne. Označ konec.
-  - ✅ Otoč jen spodní kartáč. Vrať chodce na start a sleduj druhý pohyb.
-rows:
-  - Směr štětin
-  - Můj tip
-  - Pohyb od startu
-variants:
-  - A
-  - B
-  - Znovu
-reason:
-  Chvění ohýbá štětiny. Šikmé štětiny v jednom směru drží víc, a tak se chodec může posunout. Stejně fungují někteří
-  malí roboti.
-help:
-  Použijte celý kartáček s nepoškozeným zavřeným krytem. Pracujte na suchém stole. Vypněte při převrácení, uvolnění, zahřátí
-  nebo u okraje tácu.
+  - 🧑 Dospělý zkontroluje vypnutý zubní kartáček. Vystřihni karton, nakresli čáru přes střed a přilep rukojeť.
+  - Obarvi jeden konec spodního kartáče a dej ho pod hlavu zubního kartáčku. Přilep karton čtyřmi páskami.
+  - Tipni si směr. Páskou označ start u čáry. Zapni chodce a pusť ho. ⏳ Za 5 s ho vypni, u okraje hned. Označ cíl.
+  - ✅ Zapiš, kam se posunul. Otoč jen spodní kartáč. Přilep ho a zkus jízdu ze stejného startu.
+rows: [Barevný konec, Můj tip, Kam se posunul]
+variants: [Vpředu, Vzadu, Znovu vpředu]
+reason: Chvění ohýbá štětiny. Šikmé drží v jednom směru víc, a tak se chodec může posunout. Vyšel ti tip? Pohlaď štětiny
+  prstem tam a zpátky. Zkus i rohožku.
+help: Kryt kartáčku musí být celý, zavřený a suchý. Zkoušejte na suchém stole. Při převrácení, uvolnění či zahřátí skončete.
 challenges:
-  - "Ohlas místo návštěvy."
-  - "Které ze tří značek jsou si nejblíž?"
-  - "Týž start. Tipni dráhu na papíru. 🧑 Změřte posun za 5 s."
+  child: Přilep na tác papír. Dojde chodec za 5 s dál než po holém tácu?
+  teen: Třikrát ho pusť ze stejného startu. Tipni a změř, jak daleko jsou cíle od sebe.
+easier: Nech kartáč, jak je. Ukaž prstem, kam chodec dojde, a pusť ho.
+next: Štětiny se chytaly tácu. Kde dojede dál auto?
 how: 🛠️ Sestav chodce
 why: 💡 Pochop proč
-test: "🧪 Pošli chodce na návštěvu"
+test: "🧪 Pusť chodce na tác"
 improve: 🚀 Zkus víc
 gap: Doba zkoušky
 construction:
-  - - Spodní kartáč
-    - Najdi kartáč s většinou štětin šikmo na stejnou stranu. Označ jeden konec A. Kartáč polož na štětiny doprostřed suchého
-      tácu. Musí stát stabilně.
-  - - Vibrační kartáček
-    - 🧑 Dospělý prověří vypnutý kartáček. Nepoužívej přístroj s odkrytým mechanismem nebo poškozeným krytem. Rukojeť přilep
-      dvěma páskami doprostřed kartonu. Nech tlačítko a hlavu volné.
-  - - Sestavení a start
-    - Karton přilep ke hřbetu spodního kartáče čtyřmi proužky pásky. Označ na tácu střed kartonu a směr hlavy kartáčku. Po zapnutí
-      obě ruce dej pryč. Sleduj směr posunu středu.
-  - - Otočení spodního kartáče
-    - 🧑 S vypnutým kartáčkem odlep karton od spodního kartáče. Spodní kartáč otoč o půl otáčky na štětinách. Přichyť ho znovu
-      uprostřed. Vrať karton na start a hlavu kartáčku namiř jako předtím. Zopakuj 5 s.
+  - [
+      "Připrav karton",
+      "Na pevný karton narýsuj obdélník 10 × 5 cm a vystřihni ho. Naměř 5 cm od kratšího kraje. Nakresli tam čáru přes celou šířku. Vede přesně prostředkem?",
+    ]
+  - [
+      "Přilep zubní kartáček",
+      "🧑 Dospělý zkontroluje, že je kartáček vypnutý a kryt celý. Polož rukojeť podél kartonu, tlačítkem nahoru k čáře. Přilep ji dvěma páskami. Tlačítko nech volné. Drží rukojeť, když karton zvedneš?",
+    ]
+  - [
+      "Vyber a obarvi spodní kartáč",
+      "Vyber kartáč s rovným hřbetem a podívej se na něj z boku. Štětiny se mají všechny naklánět na stejnou stranu. Rovné štětiny se nehodí. Jeden konec dřeva obarvi fixem ze všech stran.",
+    ]
+  - [
+      "Spoj obě části",
+      "Postav kartáč na štětiny. Polož na něj karton. Barevný konec je na stejné straně jako hlava zubního kartáčku. Přilep karton čtyřmi páskami, dvěma na každém dlouhém boku. Štětiny nech volné. Stojí chodec sám?",
+    ]
+  - [
+      "Označ start",
+      "Tác polož na suchý stůl. Postav chodce doprostřed. Kousek pásky přilep na tác přesně u konce čáry na kartonu. Páska nesmí být pod štětinami.",
+    ]
+  - [
+      "Pusť chodce na 5 s",
+      "Jednou rukou chodce přidrž a druhou ho zapni. Pak dej obě ruce pryč. ⏳ Za 5 s ho vypni. Vypni ho hned, když se blíží k okraji, padá, uvolní se nebo hřeje. Druhý kousek pásky přilep u čáry. Tady je cíl.",
+    ]
+  - [
+      "Otoč jen spodní kartáč",
+      "Vypni chodce a odlep čtyři boční pásky. Otoč kartáč tak, aby barevný konec byl vzadu. Přilep karton novými páskami. Vrať čáru ke startu. Hlava zubního kartáčku míří stejně jako předtím. Po jízdě otoč kartáč zpátky. Vyjde první směr znovu?",
+    ]
+checks:
+  - [
+      Chodec se jen třese,
+      "Podívej se na štětiny z boku. Jsou rovné? Vyber kartáč, který je má víc šikmo. Přitiskni také všechny pásky.",
+    ]
+  - [Chodec se točí dokola, "Rukojeť leží nakřivo. Vypni ho, odlep ji a přilep znovu podél středu kartonu."]

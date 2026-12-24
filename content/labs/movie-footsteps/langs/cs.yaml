@@ -1,28 +1,68 @@
 title: Filmové kroky
-question: 🔮 Odhadni – Který sáček zní jako sníh?
+question: 🔮 Odhadni – Který sáček zní jako kroky ve sněhu?
 materials:
   - item: 🎞️ 3 stejné uzavíratelné sáčky
-  - item: 🥣 2 lžíce kukuřičného škrobu
-  - item: 📄 2 lžíce kousků suchého papíru
+    detail: asi 10 × 13 cm
+  - item: 🥣 Miska kukuřičného škrobu
+    detail: 2 lžíce
+  - item: 📄 Suchý papír
+    detail: na 2 lžíce kousků
 tools:
   - item: 🥄 Polévková lžíce
+  - item: 🥛 1 hrnek
   - item: 📦 Krabice jako zástěna
   - item: ✏️ Tužka
 steps:
-  - Natrhej papír. 🧑 Dospělý dá škrob a papír do sáčků zvlášť. Třetí nech prázdný.
-  - Vyber postavu, které kroky patří. Vytlač vzduch a sáčky zavři. U stolu je schovej za krabici před posluchačem.
-  - Sáčky střídej. Každý jemně stiskni 4× v rytmu kroků, stejně rychle a stejně silně.
-  - ✅ Po každé sérii nech posluchače hádat povrch. Zapiš odpovědi a pak ukaž sáčky.
-rows: [Náplň, Můj tip, Posluchač]
+  - Natrhej papír. Do sáčku A dej 2 lžíce škrobu, do B 2 lžíce papíru. C nech prázdný.
+  - Vytlač vzduch a sáčky zavři. 🧑 Dospělý zkusí, že těsní. Drž je dál od obličeje.
+  - Zapiš svůj tip. Schovej sáčky za krabici. Vyber si postavu a stiskni náplň 4× v rytmu její chůze.
+  - ✅ Po čem postava jde? Zapiš, co řekl posluchač. Stejně vyzkoušej další sáček. Obsah ukaž až nakonec.
+rows: [Sáček, Můj tip, Posluchač]
 variants: [A · Škrob, B · Papír, C · Prázdný]
-reason: Škrob křupe jako sníh pod botou, papír šustí jako listí. Rytmus stisků z nich udělá kroky. Stejně zvukaři dělají filmové kroky.
-help: Odměřte náplně a ověřte uzávěry. Sáčky držte dál od obličeje a malých dětí. Netěsní? Přestaňte.
+reason: Bota v tuhém mrazu drtí krystalky sněhu a ty vržou. Stisknutý škrob zní podobně, a tak připomene sníh. Rytmus z něj udělá kroky. Vyšel ti tip? Zmačkej sáček od pečiva. Co ti připomíná?
+help: Ověřte uzávěry a buďte poblíž. Sáčky držte dál od obličeje a malých dětí. Netěsní? Přestaňte a ukliďte.
 challenges:
-  - Zahraj čtyři kroky svého hrdiny.
-  - Který sáček zněl jako sníh?
-  - Tipni vliv tempa. Stejný sáček stiskni 4× stejně silně.
+  child: Zahraj každý sáček dvakrát. Kolikrát posluchač řekl totéž?
+  teen: Změň jen rychlost stisků. Tipni si, jaká postava posluchače napadne, a zeptej se.
+easier: Mladší dítě poslouchá za krabicí a hádá, po čem kdo jde.
+next: Kroky slyšíš. Jak vypadá nakreslené tlesknutí?
 how: 🛠️ Připrav zvukové rekvizity
 why: 💡 Pochop filmové zvuky
 test: 🧪 Zjisti, co kdo slyší
 improve: 🚀 Vylepši ozvučení
 gap: Tři sáčky
+construction:
+  - [
+      "Natrhej papír",
+      "Vezmi suchý papír a trhej ho na kousky velké asi 1 cm, jako nehet na palci. Potřebuješ jich 2 polévkové lžíce. Je hromádka dost velká?",
+    ]
+  - [
+      "Naplň dva sáčky",
+      "Postav otevřený sáček do hrnku, ať nespadne. Nasyp do něj 2 lžíce škrobu. To je A. Do sáčku B dej stejně 2 lžíce papíru. Sáček C nech prázdný.",
+    ]
+  - [
+      "Vytlač vzduch a zavři",
+      "Polož sáček na stůl. Zavři zip a nech otevřený jen růžek. Dlaní pomalu vytlač vzduch k růžku. Pak zip zavři až na konec. Stejně zavři B i C. Jsou placaté?",
+    ]
+  - [
+      "Zkuste, že těsní",
+      "🧑 Dospělý otočí každý zavřený sáček zipem dolů nad stolem. Nic nepadá? Sáčky jsou tvoje. Drž je dál od obličeje. Když něco padá, přestaň.",
+    ]
+  - [
+      "Postav zástěnu",
+      "Posluchač sedí naproti tobě. Postav mezi vás krabici na výšku. Sáčky polož na svou stranu. Zeptej se ho, jestli nějaký vidí. Pak si ke každému zapiš, co podle tebe uslyší.",
+    ]
+  - [
+      "Zahraj čtyři kroky",
+      "Vyber postavu, třeba myš nebo medvěda. Za krabicí drž sáček u zipu. Druhou rukou stiskni náplň mezi palec a prsty a povol. Udělej to 4× v rytmu chůze.",
+    ]
+  - [
+      "Nech hádat a zapiš",
+      "Zeptej se: Po čem postava jde? Zapiš odpověď, i když zní „nevím“. Protřepej další sáček a stiskni ho 4× stejně rychle a silně. Po třetím ukaž obsah.",
+    ]
+checks:
+  - ["Ze sáčku padá prášek", "Přestaň a sáček polož. 🧑 Dospělý prášek setře vlhkým hadříkem. Vezměte nový sáček."]
+  - [
+      "Sáček je jako polštář",
+      "Uvnitř zůstal vzduch a prsty náplň nesevřou. Otevři růžek, vytlač vzduch a zip zavři. 🧑 Dospělý ho znovu zkusí.",
+    ]

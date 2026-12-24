@@ -1,25 +1,26 @@
 title: Timing a pendulum
-question: 🔮 Predict – How will the time for ten swings change as you shorten the string?
+question: 🔮 Predict – What happens to the time of ten swings on a shorter string?
 materials:
-  - item: 🧶 40 cm of string, 🟨 3 strips of tape
+  - item: 🧶 40 cm of string, 🟨 3 tapes of 6 cm
   - item: 🟤 Ball of modelling clay
-    detail: 3 cm across
+    detail: 3 cm across
 tools:
-  - item: 🪑 Table and 🔪 30 cm chopping board
-  - item: 📏 30 cm ruler, ✏️ pencil, 🕒 stopwatch
+  - item: 🪑 Table, 📚 2 books, 🕒 stopwatch, 🖊️ felt-tip pen
+  - item: 🟫 Board, 📏 30 cm ruler, ✂️ scissors
 steps:
-  - 🧑 Indoors, an adult holds the board 5 cm over the table edge. Knot one end of the string and press the clay around the knot.
-  - 🟨 Tape the string on top at the edge, 30 cm from the ball’s centre. Guess the times.
-  - Move the ball 3 cm left. Let go without pushing. 🧑 An adult times from release. Call stop at the tenth return to the left.
-  - ✅ Record the time. Tape the string again at 20 cm, then 10 cm. Release the same ball 2 cm, then 1 cm left of centre. Compare the times with your guesses.
+  - Slide the board 5 cm over the table edge. Weigh it down with 2 books. 🧑 An adult tests that it holds.
+  - Wrap clay round a knot in the string. Mark 10, 20 and 30 cm from its centre. Tape 30 cm at the edge.
+  - Write a guess. Move the ball 3 cm along the table. Let go and start the stopwatch. Stop at return ten.
+  - ✅ Record the time. Tape the string at 20 cm, then 10 cm. Always move the ball 3 cm.
 rows: [Length, Guess (s), Time (s)]
-variants: [30 cm, 20 cm, 10 cm]
-reason: At the same tilt, gravity pulls back just as hard. The shorter pendulum has less distance to travel. Which took less time?
-help: Hold the board. Stop if anything slips. Keep string clear of necks and all parts away from toddlers.
+variants: [30 cm, 20 cm, 10 cm]
+reason: Which time was shortest? You always move the ball just as far. That tilts a shorter string more, so the Earth pulls the ball back harder and it returns sooner. A short playground swing does the same. Was your guess right?
+help: Check the board and books. Stop if anything slips. Keep string clear of necks and all parts away from toddlers.
+easier: A younger helper counts the ball’s returns aloud from one to ten.
+next: What will two pendulums do on one cord?
 challenges:
-  - You call out the return. Point to the turning point.
-  - Compare the times for 10 and 30 cm.
-  - Guess time for 5 swings from the same mark. An adult times 5 and then 10 on a fresh release.
+  child: How many seconds apart are the times for 10 and 30 cm?
+  teen: Keep the string at 10 cm. Move the ball only 1 cm. Guess the time for ten returns and measure it.
 how: 🛠️ Build a pendulum
 why: 💡 Understand the rhythm
 test: 🧪 Test three lengths
@@ -27,18 +28,39 @@ improve: 🚀 Improve your timing
 gap: Board overhang
 construction:
   - [
-      "Clear the edge",
-      "🧑 An adult holds the board on the table. Check that it sticks out by 5 cm. Leave space on both sides below the overhang. Stop if the board slips.",
+      "Slide the board out",
+      "Lay the board on the table. Slide its shorter side out over the table edge. Check with the ruler that it sticks out by 5 cm. Leave clear space below the end of the board.",
+    ]
+  - [
+      "Weigh the board down",
+      "Put two books of the same size on the board, one towards each side. Both lie above the table, not above the free end. Leave a 2 cm gap between them. 🧑 An adult tests that the board holds.",
     ]
   - [
       "Hide the knot",
-      "Tie a firm knot at one end of the 40 cm string. Wrap clay around the knot and roll it into a ball 3 cm across. Tug gently on the string. Does the ball stay on?",
+      "Cut 40 cm of string. Tie a firm knot at one end. Lay it on the clay, wrap the clay around it and shape a ball 3 cm across. Tug gently on the string. Does the ball stay on?",
     ]
   - [
-      "Measure the length",
-      "Lay the ball on the table and straighten the string along the ruler. Line up zero with the centre of the ball. Mark the string at 30 cm with your pencil.",
+      "Make three marks",
+      "Lay the ball on the table and straighten the string along the ruler. Line up zero with the centre of the ball. Mark the string with the pen at 10, 20 and 30 cm.",
     ]
   - [
       "Tape the string",
-      "🧑 The adult keeps holding the board. Put the mark on the top edge and tape the free end flat on top. Lower the ball slowly. Does it hang clear of the table?",
+      "Put the 30 cm mark exactly on the top edge of the board. Lead the free end between the books. Press tape over the string right at the edge. The ball hangs clear of the table.",
+    ]
+  - [
+      "Let the ball go",
+      "Put the stopwatch on the table. Hold the string just above the ball, pulled straight. Move the ball 3 cm along the table, its own width. Let go without pushing, say “zero” and start the stopwatch at once.",
+    ]
+  - [
+      "Count the returns",
+      "Move your hand aside. When the ball comes back to where your hand let it go, say “one”. Stop the stopwatch at “ten”. For a new length, peel off the old tape and use a new strip.",
+    ]
+checks:
+  - [
+      "The ball goes round in circles",
+      "Stop it and let it hang still. Move it exactly along the table edge. Just open your fingers and do not push. Time it again from zero.",
+    ]
+  - [
+      "The ball fell off the knot",
+      "Tie one more knot over the first. Squeeze the clay firmly around it. Measure the marks again from the centre of the ball.",
     ]

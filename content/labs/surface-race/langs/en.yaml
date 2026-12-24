@@ -1,43 +1,64 @@
 title: Race on different surfaces
-question: 🔮 Predict – Where will it roll farther?
+question: 🔮 Predict – How far will it roll on floor and on carpet?
 materials:
-  - item: 🟨 Masking tape for marks
+  - item: 🟨 Masking tape and ✏️ pencil
+  - item: 🟥 Carpet or a large towel
 tools:
-  - item: 🛒 Small unpowered toy car, tape measure
-  - item: 🟫 Thin stiff board 30 × 15 cm
-  - item: 📚 Book about 3 cm thick
+  - item: 🚗 Small toy car with free wheels
+  - item: 🟫 Thin stiff board
+    detail: 30 × 15 cm
+  - item: 📚 Book 3 cm and 📏 tape measure
 steps:
-  - 🧑 Prop the board on the book on a flat bare floor. Tape the low edge and mark it 0 cm.
-  - Mark where the front axle starts. Let go without a push. Measure from zero to where the front axle stops.
-  - After the bare-floor run, move the ramp to carpet. Tape the low edge. Keep the height, start and zero. Release and measure as before.
-  - Do two more runs per surface. Note where it sticks.
-rows: [Run, Smooth floor (cm), Carpet (cm)]
+  - On a smooth floor, rest the board on the 📚 book. 🧑 An adult holds it, you tape it. Tape the start across, 12 cm from the top end.
+  - Guess where the car will stop and put tape there. Set the front wheels on the start. Let go without a push.
+  - Wait until it stops. 📏 Measure from the ramp foot to the front wheels. ✅ Write it down. Do two more runs.
+  - Move the ramp and book to the carpet and tape them. Keep the start. Guess a new finish and do three runs.
+rows: [Run, Floor (cm), Carpet (cm)]
 variants: [First, Second, Third]
-reason: Did your guess hold? A soft surface gives under the wheels, so it can slow the car. Think of a trolley on grass.
-help: Clear a lane away from corridors. Stop if the ramp or carpet shifts.
+reason: The carpet dents under the wheel. It has to climb out, so the car stops sooner. Good guess? Push a bike on paving, then on grass.
+help: Clear a lane away from doors and corridors. Stop the test if the ramp or carpet shifts.
 challenges:
-  - "Show where the racer stops."
-  - "Compare first runs in cm."
-  - "Guess if runs overlap. Compare shortest and longest."
+  child: Pick a third surface, like a blanket. Which two results will it fall between?
+  teen: On carpet, use up to 3 books. How many give the same run as the floor?
+easier: A younger racer measures without a ruler, in foot lengths from ramp to car.
+next: Here the floor changed. What if you change the tyres?
 how: 🛠️ Build the ramp
 why: 💡 Understand rolling
-test: "🧪 Pick a race finish"
-improve: 🚀 Improve the comparison
+test: 🧪 Measure the runs
+improve: 🚀 Improve the race
 gap: Ramp height
 construction:
   - [
-      "Clear a lane",
-      "Choose a flat floor away from the hallway. Leave room beyond the 30 × 15 cm board for the car to roll. Check with your finger that each wheel spins freely.",
+      "Spin the wheels",
+      "Lift the car by its roof. Spin each wheel with a finger. Do they all turn freely? If one rubs, choose another car.",
     ]
   - [
-      "Prop up the board",
-      "🧑 With an adult, lay a book about 3 cm thick on the floor. Rest one short end of the board on its edge and the other on the floor. Check for wobbling.",
+      "Set up the ramp",
+      "Find a smooth floor away from the hallway. Leave about 2 metres clear in front of the ramp. Lay one short end of the board on the book. 🧑 An adult holds the board. You tape the top end to the book and both bottom corners to the floor. Leave the middle free for the wheels.",
     ]
   - [
-      "Mark the ramp",
-      "Tape the bottom edge to the floor. This is zero. Face the car downhill with all wheels on the board. Put a tape mark beside the centre of a front wheel.",
+      "Stick on the start",
+      "Measure 12 cm from the top end of the board. Stick tape straight across it there. Smooth it with a finger so the wheels do not trip on it.",
     ]
   - [
-      "Check the start",
-      "Set the zero of the tape measure at the bottom edge. Align the front wheels with the mark. Check the 3 cm rise. Set up the first run on the bare floor. 💡 If you use the car from Felt brake, remove the entire brake strip.",
+      "Stick down your guess",
+      "Where do you think the car will stop? Stick a piece of tape on the floor there. After the run you will see how close your guess was.",
+    ]
+  - ["Let the car go", "Set the car straight, front wheels on the start. Lift your hand and do not push it."]
+  - [
+      "Measure the run",
+      "Wait until the car stops by itself. Put the zero of the tape measure at the ramp foot, the bottom edge of the board. Read where the middle of the front wheels stands. Write the centimetres in the table. Did the car stay on the ramp? Write “ramp”.",
+    ]
+  - [
+      "Move the ramp to the carpet",
+      "Using a towel instead of carpet? Tape its corners to the floor first. Free the ramp and carry the book and board across. Both stand fully on the carpet. Tape them as before. Leave the start on the board. Does the ramp or carpet shift? Do not race; tape them again. 💡 If you use the car from Felt brake, remove the entire brake strip.",
+    ]
+checks:
+  - [
+      "The car rolls off sideways",
+      "Set it straight on the start. Check that the board is not lying crooked. Repeat the run.",
+    ]
+  - [
+      "The car sticks on the edge",
+      "The board stands up at the bottom. Press it to the carpet and tape it again. Repeat the run.",
     ]

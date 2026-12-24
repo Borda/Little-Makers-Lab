@@ -1,9 +1,14 @@
 # Lengths in centimetres. The flashlight dimensions describe one household example.
-sheet: [21, 14.8]
+sheet: [14.8, 21]
+sheet_center: [5.9, -1]
+card: [15, 10]
+card_center: [-9.5, -11]
+book: [11, 14]
 body_length: 10
 body_diameter: 2.8
-lens_diameter: 2.4
+lens_diameter: 3.1
 head_diameter: 3.8
 head_length: 2.6
-lens_center: [-5, -0.5, 3.6]
-spot_center: [4, -2, 0.02]
+lens_center: [0, -0.5, 1.789]
+spot_center: [4.45, -1.242, 0.02]
+support_distance: 9.5

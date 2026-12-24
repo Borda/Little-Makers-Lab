@@ -1,35 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 205">
-  <defs>
-    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto-start-reverse">
-      <path d="M0 0l6 3-6 3" fill="none" stroke="#21567d"/>
-    </marker>
-  </defs>
-  <g fill="#e0b782" stroke="#724f35" stroke-width="3">
-    <rect x="22" y="34" width="154" height="141" rx="4"/>
-    <rect x="217" y="34" width="154" height="141" rx="4"/>
-    <rect x="412" y="34" width="154" height="141" rx="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 138" stroke-linecap="round" stroke-linejoin="round">
+  <title>Air swings in and out through the whole opening and through the part the card leaves open</title>
+  <rect x="0" y="0" width="420" height="138" rx="12" fill="#EFF6F9"/>
+  <g transform="translate(62 40)">
+    <rect x="5.61" y="0" width="73.78" height="81.6" rx="0" fill="#E8F4FB"/>
+    <rect x="0" y="0" width="5.61" height="81.6" rx="0" fill="#7FB0D3" stroke="#1F4E86" stroke-width="2"/>
+    <rect x="79.39" y="0" width="5.61" height="81.6" rx="0" fill="#7FB0D3" stroke="#1F4E86" stroke-width="2"/>
+    <path d="M-10.2 81.6q13.2 10.2 26.4 0t26.4 0t26.4 0t26.4 0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
   </g>
-  <g fill="#a5d1bd" stroke="#467965" stroke-width="3">
-    <circle cx="99" cy="101" r="52"/>
-    <circle cx="294" cy="101" r="52"/>
-    <circle cx="489" cy="101" r="52"/>
+  <path d="M90.5 32V92H76.5L104.5 110L132.5 92H118.5V32H132.5L104.5 14L76.5 32Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.8"/>
+  <g transform="translate(268 40)">
+    <rect x="5.61" y="0" width="73.78" height="81.6" rx="0" fill="#E8F4FB"/>
+    <rect x="0" y="0" width="5.61" height="81.6" rx="0" fill="#7FB0D3" stroke="#1F4E86" stroke-width="2"/>
+    <rect x="79.39" y="0" width="5.61" height="81.6" rx="0" fill="#7FB0D3" stroke="#1F4E86" stroke-width="2"/>
+    <path d="M-10.2 81.6q13.2 10.2 26.4 0t26.4 0t26.4 0t26.4 0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M34.0 -4.8H89.8V85.0H85.0V0.0H34.0Z" fill="#F08A6C" stroke="#9C2F22" stroke-width="2"/>
   </g>
-  <g fill="#315953" stroke="#538874" stroke-width="3">
-    <circle cx="99" cy="101" r="37"/>
-    <circle cx="294" cy="101" r="37"/>
-    <circle cx="489" cy="101" r="37"/>
-  </g>
-  <path d="M244 3h100v84H244z" fill="#e99078" stroke="#934d43" stroke-width="3"/>
-  <path d="M244 65h100" stroke="#934d43" stroke-width="2"/>
-  <g fill="none" stroke="#21567d" stroke-width="3" marker-end="url(#arrow)">
-    <path d="M79 164 93 132"/>
-    <path d="M274 164l14-32"/>
-    <path d="M469 164l14-32"/>
-  </g>
-  <g fill="#17344d" font-family="Noto Sans, sans-serif" font-weight="700" font-size="29">
-    <text x="89" y="201">A</text>
-    <text x="284" y="201">B</text>
-    <text x="479" y="201">A</text>
-    <text x="359" y="24">5 mm</text>
-  </g>
+  <path d="M281.805 32V92H275.805L287.805 110L299.805 92H293.805V32H299.805L287.805 14L275.805 32Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.8"/>
 </svg>

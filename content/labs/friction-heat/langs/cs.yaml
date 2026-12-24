@@ -1,22 +1,23 @@
 title: Teplo z tření
-question: 🔮 Odhadni – Která strana ruky se při tření zahřeje víc?
+question: 🔮 Odhadni – Jak dlouho musíš třít dlaně, než poznáš teplejší stranu ruky?
 materials:
   - item: 📄 Papír na výsledky
 tools:
-  - item: ⏳ Stopky a ✏️ tužka
+  - item: 🕒 Stopky a ✏️ tužka
 steps:
-  - Umyj a osuš ruce. Zvol gesto ke startu. Pro každý čas tipni teplejší stranu.
-  - Při 0 s ruce netři. Pak tři dlaně lehce podle tabulky, stejným tempem.
-  - Hned přilož dlaň a pak hřbet téže ruky na stejné místo druhého předloktí. Při další zkoušce začni hřbetem.
-  - ✅ Zapiš dlaň, hřbet nebo stejně. Před další zkouškou nech ruce zchladnout.
+  - Umyj a osuš si ruce. Vyhrň rukáv. Vyber pomalé, nebo rychlé tempo. Pro každý čas tipni teplejší stranu ruky.
+  - Při 0 s netři. Jinak spusť stopky a lehce tři dlaň o dlaň, dokud neukážou čas z tabulky. Drž tempo. Pálí to? Přestaň.
+  - Hned přilož dlaň a pak hřbet téže ruky na druhé předloktí, těsně nad zápěstí. Příště začni hřbetem.
+  - ✅ Zapiš dlaň, hřbet, nebo stejně. ⏳ 2 minuty nech ruce chladnout. Pak zkus další řádek.
 rows: [Tření (s), Můj tip, Teplejší strana]
 variants: ["0", "5", "10"]
-reason: Při tření se o sebe zachytávají drobné nerovnosti kůže. Energie pohybu se tak mění na teplo právě tam, kde se dlaně dotýkají. Proto si v zimě třením zahřeješ ruce.
-help: Měřte čas. Připomeňte lehké tření. Při pálení nebo bolesti pokus ukončete.
+reason: Dlaně mají drobné nerovnosti. Při tření se o sebe zachytávají, a tak se energie pohybu mění na teplo právě tam, kde se dlaně dotýkají. Hřbety se o sebe netřely. Sedí tvůj tip? Proto si v zimě třením zahřeješ ruce.
+help: Pomozte měřit čas. Připomeňte lehké tření. Při pálení nebo bolesti pokus ukončete.
 challenges:
-  - Dej znamení. Ukaž teplejší stranu.
-  - Kolikrát je dlaň teplejší?
-  - Tipni výsledek po 10 s pomaleji. Po vychladnutí zkus.
+  child: Zopakuj 5 s třikrát. Kolikrát ti vyjde stejná strana?
+  teen: Změň jen tempo. Tipni teplejší stranu po 10 s. Nech ruce vychladnout a zkus to.
+easier: Zkus jen 10 s. Přilož si dlaně na tváře. Co cítíš?
+next: Tady pohyb hřál. Co rozpohybují ohnutá dřívka?
 how: 🛠️ Připrav si ruce
 why: 💡 Pochop teplo z tření
 test: 🧪 Porovnej pocit tepla

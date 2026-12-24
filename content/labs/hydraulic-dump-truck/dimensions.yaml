@@ -1,14 +1,31 @@
-# Centimetres except water volume, in millilitres.
-base: [20, 8, 12]
-bed: [15, 13, 0.25]
-axle: [-10, 0, 12]
-lift_offset: 4
-barrel_y: -5
-tip_to_pad: 8.45
-barrel_length: 6.2
-barrel_radius: 0.85
-pad_radius: 1.08
+# Centimetres except water, in millilitres. The hinge is the lower rear edge of the bed.
+box: [20, 8, 12]
+bed: [15, 10, 0.3]
+overhang: 2.5
+cab: [4, 8, 5]
+cab_gap: 0.5
+cap_radius: 1.5
+cap_places: [1.8, 17]
+tray: [40, 28]
+# Upright scale: radius of its rim, width, height above zero, taped flap and card thickness.
+scale: [10, 10.8, 8, 2.5, 0.3]
+# Distance of B from the rear edge in the test and in the challenge.
+mount: 5
+challenge_mount: 9
+# Both 10 ml syringes, heights from the end of the tip.
 bore: 1.5
-water_ml: 7
-cap: [1.2, 1.8, 0.6]
-strokes: [0, 1, 2, 3]
+barrel_wall: 0.1
+tip_od: 0.42
+barrel_base: 0.95
+barrel_zero: 1.25
+barrel_top: 7.55
+shaft: 6.6
+pad: [0.92, 0.2]
+tube_id: 0.4
+tube_od: 0.6
+tube_length: 35
+tip_insertion: 0.6
+capacity_ml: 10
+start_ml: 7
+doses_ml: [2, 4, 6]
+shown_ml: 4

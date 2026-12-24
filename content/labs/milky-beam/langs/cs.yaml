@@ -1,32 +1,63 @@
 title: Paprsek v mléčné vodě
-question: 🔮 Odhadni – Kdy uvidíš dráhu světla z boku nejlépe?
+question: "🔮 Odhadni – Kolik kapek mléka ukáže cestu světla ve vodě nejlíp: 0, 3, nebo 10?"
 materials:
   - item: 💧 Voda
     detail: 200 ml
-  - item: 🥛 Mléko
-    detail: 10 kapek
+  - item: 🥛 Mléko v hrnku
+    detail: 2 lžičky
   - item: 📄 Tmavý papír
+    detail: asi 15 × 10 cm
+  - item: 🟨 Lepicí páska
 tools:
-  - item: 🔳 Průhledná nádoba
-    alternative: rovná sklenice
-  - item: 🔦 Baterka s úzkým kuželem
-  - item: 🧴 Kapátko a odměrka
-  - item: 🥄 Lžička
+  - item: 🥛 Průhledná nádoba
+    detail: 8 × 8 cm
+    alternative: sklenice
+  - item: 🔦 Slabá baterka s úzkým kuželem
+  - item: 🧴 Kapátko
+    alternative: malá stříkačka bez jehly
+  - item: 🫗 Odměrka, 🥄 lžička a ✏️ tužka
 steps:
-  - 🧑 V šeru opři tmavý papír za nádobou s 200 ml vody. Stůl nech suchý.
-  - Tipni dráhu. Posviť vodorovně skrz vodu. Dráhu ohodnoť z boku.
-  - Přidej 3 kapky mléka, pak 7. Pokaždé zamíchej a podívej se z téhož místa. Baterkou nehýbej.
-  - ✅ Zapiš viditelnost dráhy (0 žádná, 1 slabá, 2 jasná) pro každý pokus.
-rows: [Kapek celkem, Můj tip, Dráha 0–2]
+  - Přilep tmavý papír zezadu na prázdnou nádobu. 🧑 S dospělým do ní nalij 200 ml vody.
+  - Polož baterku 1 cm od nádoby a přilep ji ke stolu. Zatemni pokoj a rozsviť ji. Nikdy nesviť do očí.
+  - Zapiš tři tipy. Sedni si naproti papíru. Jaká je cesta světla ve vodě? 0 žádná, 1 slabá, 2 jasná.
+  - Kápni 3 kapky mléka, zamíchej a lžičku vyndej. ✅ Zapiš cestu. Zopakuj to s dalšími 7 kapkami. Zhasni.
+rows: [Kapek celkem, Můj tip, Cesta 0–2]
 variants: [0 kapek, 3 kapky, 10 kapek]
-reason: Drobné částečky v mléce odrážejí světlo do všech stran. Část ho tak míří i do tvých očí, když se díváš z boku. Proto v mlze vidíš kužel světla od lampy.
-help: Pomozte s vodou. Baterku držte v suchu a mimo oči. Rozlitou vodu hned utřete.
+reason: Drobné částečky mléka rozhazují světlo do všech stran. Trochu doletí i k tobě, a proto vidíš jeho cestu z boku. Vyšel ti tip? Najdi v mlze kužel světla pod lampou.
+help: Pomozte s vodou, rozlitou hned utřete. Baterku držte mimo vodu i oči, laser neberte. Než zatemníte, ukliďte zem.
 challenges:
-  - Ukaž dráhu světla.
-  - O kolik bodů se liší směsi?
-  - Tipni skóre při 20 kapkách. Ověř.
+  young: Strč lžičku do cesty světla. Kam teď světlo dojde?
+  child: Začni s čistou vodou. Při kolikáté kapce uvidíš cestu poprvé?
+  teen: Vyber si 15 až 30 kapek. Tipni, jak ostrá bude cesta. Ověř to.
+easier: Zkus jen dvě vody, čistou a s 10 kapkami.
+next: Mléko ukázalo cestu světla. Kolik mlhy schová dům?
 how: 🛠️ Připrav nádobu a baterku
-why: 💡 Sleduj rozptyl světla
-test: 🧪 Porovnej dráhu
+why: 💡 Pochop cestu světla
+test: 🧪 Porovnej cestu světla
 improve: 🚀 Zkus víc mléka
 gap: Voda na začátku
+construction:
+  - [
+      Přilep tmavý papír,
+      "Postav prázdnou nádobu na stůl. Papír opři zezadu o její stěnu, ať stojí na stole. Vlevo i vpravo ho přilep páskou k nádobě. Drží papír sám?",
+    ]
+  - [Nalij vodu, "🧑 Dospělý ti pomůže odměřit 200 ml vody. Pomalu ji nalij do nádoby. Kápla voda na stůl? Utři ji."]
+  - [
+      Přilep baterku,
+      "Polož zhasnutou baterku na stůl, vypínačem nahoru. Sklíčko míří na bok nádoby, ne na papír. Mezi sklíčkem a nádobou nech 1 cm, asi šířku prstu. Přes baterku přilep pásku ke stolu. Kutálí se ještě?",
+    ]
+  - [
+      Dívej se zepředu,
+      "Zapiš tři tipy. Zatáhni závěsy, zhasni lampu a rozsviť baterku. Sedni si naproti papíru a dej oči do výšky vody. Nikdy se nedívej z druhé strany do baterky. Jakou cestu světla vidíš? Zapiš 0, 1, nebo 2.",
+    ]
+  - [
+      Kápni mléko,
+      "Baterka svítí dál. Ponoř špičku kapátka do mléka. Zmáčkni gumičku a pusť ji. Podrž kapátko nad vodou a mačkej pomaličku. Počítej nahlas: jedna, dva, tři. Dost!",
+    ]
+  - [
+      Zamíchej a zapiš,
+      "Zamíchej vodu lžičkou a lžičku vyndej. Podívej se ze stejného místa a zapiš cestu. Pak kápni dalších 7 kapek, zamíchej a zapiš znovu. Nakonec baterku zhasni.",
+    ]
+checks:
+  - ["Cestu nevidíš ani s mlékem", "V pokoji je moc světla. Zhasni lampu a zatáhni závěsy."]
+  - ["Celá voda je bílá", "Mléka je moc. Vylij vodu a začni znovu s čistou. Kapátko mačkej pomaleji."]

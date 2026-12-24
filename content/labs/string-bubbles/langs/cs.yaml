@@ -1,49 +1,66 @@
 title: Bubliny na provázku
-question: 🔮 Odhadni – Jakým tempem vytáhneš nejdelší bublinu?
+question: 🔮 Odhadni – Při kolika krocích dozadu bude bublina nejdelší?
 materials:
   - item: 🧶 Bavlněný provázek
     detail: 74 cm
   - item: 🥤 2 rovná brčka
     detail: po 16 cm
-  - item: 💧 Bublifuk
+  - item: 💧 Voda na bubliny
     alternative: 1 díl prostředku na ruční mytí nádobí a 7 dílů vody
 tools:
-  - item: 🍽️ Mělká miska
+  - item: 🍽️ Mělký pekáč
     detail: uvnitř aspoň 25 × 20 cm
   - item: 📏 Pravítko
+    detail: 30 cm
   - item: ✂️ Nůžky
 steps:
-  - Oběma brčky protáhni provázek. 🧑 Dospělý pomůže konce svázat.
-  - 🧑 Popros o bublifuk. Namoč sevřenou smyčku, zvedni ji a rozevři na 20 cm.
-  - 🧑 Dospělý nahlas pomalu počítá do 4. Za tu dobu udělej 0, 2 nebo 4 kroky. Vždy znovu namoč a drž směr.
-  - ✅ Zapiš největší délku v dlaních podle dospělého. Bez bubliny dej 0.
-rows: [Kroky za 4 s, Tip (dlaně), Délka (dlaně)]
+  - Protáhni provázek oběma brčky. Svaž konce dvěma uzly.
+  - 🧑 Dospělý nalije vodu na bubliny do pekáče. Přilož brčka k sobě. Ponoř je i s provázkem a prsty.
+  - Smyčku zvedni a pomalu rozevři na 20 cm. Počítej do 4 a couvni po volné trávě o 0, 2 nebo 4 kroky.
+  - ✅ Kolik brček je bublina dlouhá? Bez bubliny piš 0. Pak smyčku znovu namoč.
+rows: [Kroky, Můj tip (brčka), Délka (brčka)]
 variants: ["0", "2", "4"]
-reason: Když jdeš, vzduch tlačí na mýdlovou blánu a vyboulí ji. Mýdlo dovolí vodě natáhnout se do blány, a ta zavře vzduch do bubliny.
-help: Nalijte roztok. Chraňte oči a ústa. Při poryvech či rozlití zastavte.
+reason: Couváš, vzduch se opře do blány a vyboulí ji. Mýdlo dovolí vodě roztáhnout se do tenké blány, a ta vzduch zadrží. Vyšel ti tip? Při mytí rukou foukni do kroužku z prstů.
+help: Předem smíchejte půl litru vody na bubliny. Uvolněte 3 m rovné trávy. Chraňte oči a ústa. Při poryvech či rozlití přestaňte.
 challenges:
-  - Popiš tvar před prasknutím.
-  - Při kolika krocích má bublina nejvíc dlaní?
-  - Tipni délku s užší smyčkou.
+  child: Vytáhni znovu nejdelší bublinu. Přilož brčka k sobě. Co udělá?
+  teen: Rozevři smyčku jen na 10 cm. Tipni a porovnej délku při stejných krocích.
+easier: Mladší pomocník počítá nahlas do 4 a volá, kdy bublina praskla.
+next: Udrží vzduch i voda z cizrny, úplně bez mýdla?
 how: 🛠️ Svaž smyčku
 why: 💡 Pochop blánu
-test: 🧪 Vyber závodní tempo
+test: 🧪 Vyber tempo couvání
 improve: 🚀 Vylepši bublinu
 gap: Rozestup brček
 construction:
   - [
-      "Přeměř provázek",
-      "Odměř a ustřihni 74 cm bavlněného provázku. Připrav dvě rovná brčka dlouhá 16 cm. Zkus, zda konec provázku snadno projde otvorem brčka.",
+      "Odměř provázek",
+      "Přilož 📏 pravítko k provázku třikrát za sebou: 30, 30 a 14 cm. Ustřihni ho na 74 cm. Změř i obě brčka. Delší brčko zkrať na 16 cm.",
     ]
   - [
       "Provlékni obě brčka",
-      "Polož brčka vedle sebe. Jeden konec provázku protáhni prvním brčkem shora dolů a druhým zdola nahoru. Oba volné konce máš teď nahoře.",
+      "Drž první brčko svisle. Spouštěj do něj provázek shora a na brčko poklepávej. Stejně ho spusť i druhým brčkem. Pak otoč brčka vedle sebe jako na obrázku. Vyrovnej konce. Koukají oba nahoře?",
     ]
   - [
-      "Svaž konce",
-      "Překřiž konce, jeden protáhni pod druhým a utáhni. Zopakuj opačně. Posuň uzlík mezi brčka. Zkus je roztáhnout na 20 cm. Provázek se nesmí křížit.",
+      "Uvaž první uzel",
+      "Překřiž oba konce. Jeden obtoč kolem druhého jako tmavší na obrázku. Zatáhni za oba konce do stran. Drží uzel u sebe?",
     ]
   - [
-      "Připrav misku",
-      "Na rovné trávě přilož brčka k sobě a polož celou smyčku do misky velké uvnitř aspoň 25 × 20 cm. 🧑 Dospělý nalije bublifuk. Namoč i volný provázek. Tipni délku s užší smyčkou. Namoč ji znovu, udělej 2 kroky za stejný odpočet a porovnej délky.",
+      "Uvaž druhý uzel",
+      "Udělej nad prvním uzlem ještě jeden stejný a utáhni ho. Posuň uzel mezi brčka. Rozevři smyčku na 20 cm. Provázky se nesmí křížit.",
     ]
+  - [
+      "Namoč smyčku",
+      "Polož pekáč na rovnou trávu. 🧑 Dospělý do něj nalije vodu na bubliny. Přilož brčka k sobě a ponoř je i s celým provázkem. Namoč si i prsty. Nesahej si do očí ani do úst.",
+    ]
+  - [
+      "Zvedni a rozevři",
+      "Vezmi každé brčko do jedné ruky. Zvedni smyčku nad pekáč a nech ji okapat. Pak brčka pomalu oddaluj až na 20 cm. Leskne se mezi nimi blána?",
+    ]
+  - [
+      "Couvej a porovnej",
+      "Prohlédni si trávu za sebou. Smyčku drž před sebou, pekáč nech vepředu. Počítej do 4 a couvej stejně velkými kroky. Při 0 krocích jen stůj. Na 4 zastav. Kolik brček by se vešlo vedle bubliny? Počítej i půlky. Pomocník to vidí nejlépe z boku. Nakonec si umyj ruce.",
+    ]
+checks:
+  - ["Blána praskne při rozevírání", "Namoč znovu celý provázek i prsty. Smyčku rozevírej pomaleji."]
+  - ["Provázky se mezi brčky kříží", "Otoč jedno brčko vzhůru nohama. Pak smyčku znovu rozevři."]

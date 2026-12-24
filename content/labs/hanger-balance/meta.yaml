@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: hanger-balance
 views:
   preview: { position: [18, -95, 55], target: [0, 0, 26], scale: 58, size: [1440, 1120] }
-  lab: { position: [13, -95, 51], target: [0, 0, 25], scale: 106, size: [1440, 600] }
+  lab: { position: [13, -95, 47], target: [0, 0, 26.5], scale: 76, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: hanging-hammer
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 34 cm
 comparison: drawings/tilt.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

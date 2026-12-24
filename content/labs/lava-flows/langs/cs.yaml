@@ -2,43 +2,44 @@ title: Dva lávové proudy
 question: 🔮 Odhadni – Který proud poteče dál?
 materials:
   - item: 🥄 Po 3 lžičkách tekutého medu a kečupu
-  - item: 🟨 Páska na značky
+  - item: 🟨 Papírová páska (asi 2 m)
+  - item: 🧾 Papírové utěrky
 tools:
   - item: 🍽️ Plech a hladké prkénko (asi 30 × 20 cm)
   - item: 📚 Kniha silná asi 5 cm a 2 stejné lžičky
-  - item: 📏 Pravítko, ⏳ stopky a ✏️ 2 tužky
+  - item: 📏 Pravítko, 🕒 stopky a ✏️ 2 tužky
 steps:
-  - Dej prkénko do plechu. Oblep oba dlouhé okraje. Označ start 3 cm od konce a svou vesnici o 10 cm dál.
-  - Na start dej vedle sebe po lžičce medu a kečupu, obojí pokojové teploty.
-  - 🧑 Dospělý podloží start knihou. Spusť stopky. Po 30 s každý tužkou označte na pásce polohu jednoho čela. Proudů se nedotýkejte.
-  - ✅ Změř od startu ke značkám. Proud u kraje? Zkus delší prkénko. Zapiš cm a zásah vesnice. Vyměň pásku, prkénko omyj a osuš. Zkus ještě dvakrát, vždy vyměň strany.
+  - Polož prkénko do plechu a oblep mu dlouhé okraje. Na páskách označ start 3 cm od konce. O 10 cm dál nakresli domek, svou vesnici.
+  - Hned za start dej lžičku medu a lžičku kečupu. Řekni svůj tip.
+  - 🧑 Dospělý zvedne start a podloží ho knihou. Ty hned spusť stopky.
+  - ⏳ Po 30 s označ na pásce, kam dotekl proud u tebe. Dospělý označí druhý. ✅ Změř oba od startu a zapiš. Prkénko umyj, osuš, oblep a vyměň strany.
 rows: [Pokus, Med (cm), Kečup (cm)]
-variants: [První, Druhý, Třetí]
-reason: Tekutější proud může na stejném svahu urazit delší cestu. Podobně teče láva po svahu sopky. Láva ale také chladne a tuhne.
-help: Zajistěte svah. Každý si vezměte tužku. Nic neohřívejte. Při rozlití zastavte a utřete ho.
+variants: [1. Med u tebe, 2. Kečup u tebe, 3. Med u tebe]
+reason: Tíha táhne oba proudy dolů. Jeden se tečení brání víc, proto dojde blíž. Vyšel ti tip? Tak se liší i hustá a řídká láva. Ta navíc chladne a tuhne.
+help: Postavte svah pevně a označte druhý proud. Nic neohřívejte. Co se rozlije, hned utřete.
 challenges:
-  - Ohlas polohu čel proudů.
-  - O kolik cm byl delší proud v druhém pokusu?
-  - Vyber cíl v cm. Tipni počet zásahů. Čti záznam.
+  child: Ve kterém pokusu skončily proudy nejdál od sebe? O kolik cm?
+  teen: Ve třetím pokusu označ proudy i po 60 s. O kolik cm se podle tebe ještě posunou?
+easier: Mladší pomocník spustí stopky a po 30 s zavolá Stop!
+next: Láva tekla dolů. Kam ale vítr odnese popel ze sopky?
 how: 🛠️ Připrav studené proudy
 why: 💡 Pochop pohyb lávy
-test: 🧪 Změř čelo proudu
-improve: 🚀 Vylepši mapu
+test: 🧪 Změř oba proudy
+improve: 🚀 Vylepši pokus
 gap: Od startu k vesnici
 construction:
   - [
-      "Nech místo pro knihu",
-      "Na rovný stůl dej plech. Polož do něj prkénko asi 30 × 20 cm delší stranou k sobě. Vlevo nech místo pro knihu silnou asi 5 cm. Prkénko zatím leží naplocho.",
+      "Oblep okraje",
+      "Na rovný stůl dej plech a do něj prkénko asi 30 × 20 cm delší stranou k sobě. Vlevo nech místo pro knihu. Na každý dlouhý okraj nalep pásku a přejeď ji prstem. Prkénko zatím leží naplocho.",
     ]
   - [
-      "Vyznač start a vesnici",
-      "Na oba dlouhé okraje nalep pruh pásky. Na pásce označ start 3 cm od levého konce a vesnici o 10 cm dál. Mezi pruhy nech volnou cestu.",
-    ]
-  - [
-      "Připrav dva proudy",
-      "Na rovné prkénko dej proti značkám startu jednu lžičku kečupu a jednu medu. Nech mezi nimi mezeru. Použij stejné lžičky a suroviny pokojové teploty.",
+      "Označ start a vesnici",
+      "Přilož pravítko k pásce, nulou k levému konci prkénka. Udělej čárku na 3 cm, to je start. Na 13 cm, tedy o 10 cm dál, nakresli domek. Stejně označ i druhou pásku.",
     ]
   - [
       "Zvedni start",
-      "🧑 S dospělým zvedni levý konec. Dospělý zasune knihu asi 4 cm pod prkénko. Svah musí stát pevně s pravým koncem na plechu. Při zvednutí spusť stopky. Po 30 s označte každý jedno čelo na svém okraji.",
+      "Med i kečup jsou vedle sebe za startem a mezi nimi je volné místo. 🧑 Dospělý zvedne levý konec a zasune pod něj knihu silnou asi 5 cm. Prkénko leží asi 4 cm na knize a druhý konec stojí na plechu. Hned potom spusť stopky. Proudů se nedotýkej.",
     ]
+checks:
+  - [Med drží jako hrudka, "Med je moc tuhý. Umyj prkénko a začni znovu s tekutým medem."]
+  - [Proud přetekl konec prkénka, "Utři plech. Pro všechny tři pokusy použij tenčí knihu, silnou asi 3 cm."]

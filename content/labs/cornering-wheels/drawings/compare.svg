@@ -1,22 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140">
-<g transform="scale(1 .64)">
-<path d="M74 208A125 125 0 0 1 199 83" fill="none" stroke="#ffca48" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M199 208H74M199 208V83" fill="none" stroke="#1878a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="199" cy="208" r="4" fill="#263947" stroke="#263947" stroke-width="2"/>
-<path d="M72 208h39m88 -125v27" fill="none" stroke="#1878a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="133" y="200" fill="#263947" font-family="Noto Sans, sans-serif" font-size="30" font-weight="700" text-anchor="middle">30 cm</text>
-<g transform="translate(101 127) rotate(45)">
-<rect x="-17" y="-31" width="34" height="62" rx="2" fill="#bb8653" stroke="#263947" stroke-width="2"/>
-<rect x="-6" y="-62" width="12" height="32" rx="2" fill="#bb8653" stroke="#263947" stroke-width="2"/>
-<path d="M-29 0h58" fill="none" stroke="#a9734c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="-33" y="-17" width="8" height="34" rx="2" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<rect x="25" y="-17" width="8" height="34" rx="2" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<path d="M-32 -11h6m51 0h6" fill="none" stroke="#ffca48" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="0" cy="0" r="3" fill="#263947" stroke="#263947" stroke-width="2"/>
-</g>
-<path d="M239 80h73m-11 -7l11 7l-11 7" fill="none" stroke="#1878a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="307" cy="151" r="34" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<path d="M307 151v-31" fill="none" stroke="#ffca48" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M348 152q2 -38 -37 -42m10 -7l-10 7l11 5" fill="none" stroke="#1878a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 118" stroke-linecap="round" stroke-linejoin="round">
+  <title>The outer wheel path is longer than the inner one</title>
+  <path d="M213.5 111A101.5 101.5 0 0 0 10.5 111" fill="none" stroke="#E4452F" stroke-width="4"/>
+  <path d="M184.5 111A72.5 72.5 0 0 0 39.5 111" fill="none" stroke="#3DB574" stroke-width="4"/>
+  <g transform="translate(112 24) rotate(-90)">
+    <rect x="-17.4" y="-0.435" width="34.8" height="0.87" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.1"/>
+    <rect x="-13.05" y="-0.812" width="26.1" height="1.624" rx="0" fill="#3DB574" stroke="#1F6B45" stroke-width="1.1"/>
+    <rect x="-17.081" y="-1.218" width="1.682" height="2.436" rx="0" fill="#FFDB3A" stroke="#8A5A12" stroke-width="1.1"/>
+    <rect x="-15.37" y="-14.5" width="1.74" height="29" rx="0" fill="#D3A066" stroke="#8F4A26" stroke-width="1.1"/>
+    <rect x="15.399" y="-1.218" width="1.682" height="2.436" rx="0" fill="#FFDB3A" stroke="#8A5A12" stroke-width="1.1"/>
+    <rect x="13.63" y="-14.5" width="1.74" height="29" rx="0" fill="#D3A066" stroke="#8F4A26" stroke-width="1.1"/>
+    <rect x="-10.15" y="-14.5" width="20.3" height="29" rx="0" fill="#F3D5A6" stroke="#8F4A26" stroke-width="1.1"/>
+    <rect x="-3.625" y="-31.9" width="7.25" height="29" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.1"/>
+    <rect x="-5.51" y="-7.25" width="11.02" height="2.9" rx="0" fill="#FFDB3A" stroke="#8A5A12" stroke-width="1.1"/>
+    <circle cx="0" cy="0" r="2.4" fill="#153449"/>
+  </g>
+  <path d="M256 48H445.1M256 42V54M445.1 42V54" fill="none" stroke="#E4452F" stroke-width="4"/>
+  <g transform="translate(269.76 32.24)">
+    <circle cx="0" cy="0" r="13.76" fill="#BFE3F9" stroke="#1F4E86" stroke-width="1.4"/>
+    <rect x="-0.8256" y="-13.6224" width="1.6512" height="11.9712" rx="0" fill="#E4452F" stroke="#9C2F22" stroke-width="0.98"/>
+    <circle cx="0" cy="0" r="2" fill="#5B3018"/>
+  </g>
+  <path d="M256 102H391.1M256 96V108M391.1 96V108" fill="none" stroke="#3DB574" stroke-width="4"/>
+  <g transform="translate(269.76 86.24)">
+    <circle cx="0" cy="0" r="13.76" fill="#BFE3F9" stroke="#1F4E86" stroke-width="1.4"/>
+    <rect x="-0.8256" y="-13.6224" width="1.6512" height="11.9712" rx="0" fill="#E4452F" stroke="#9C2F22" stroke-width="0.98"/>
+    <circle cx="0" cy="0" r="2" fill="#5B3018"/>
+  </g>
 </svg>

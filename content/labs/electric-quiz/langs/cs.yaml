@@ -1,53 +1,62 @@
 title: Elektrický kvíz
-question: 🔮 Odhadni – Která odpověď rozsvítí žárovku?
+question: 🔮 Odhadni – Jak žárovka pozná správnou odpověď?
 materials:
-  - item: 📦 1 kus kartonu
-    detail: asi 19 × 11 cm
+  - item: 📄 1 šablona
+    detail: vytištěná na A4
+    alternative: čistý papír
+  - item: 📦 1 víko krabice
+    detail: aspoň 20 × 12 × 2 cm
   - item: 🔩 6 rozevíracích spojek
-    detail: jen se sadou
+    detail: holý kov, do 2 cm
+  - item: 🟨 Lepicí páska
   - item: 🔋 1 baterie AA
-    detail: 1,5 V, jen se sadou
+    detail: 1,5 V
 tools:
-  - item: ✏️ Tužka
-  - item: 🔩 Šídlo nebo špejle
+  - item: ✏️ Tužka a pravítko
+  - item: ✂️ Nůžky
+  - item: 🛠️ Šídlo
     detail: jen dospělý
   - item: 🔆 Půjčená sada
-    detail: jištěný držák AA, žárovka 1,5 V v objímce, 6 izolovaných svorkových vodičů
+    detail: jištěný držák AA, žárovka 1,5 V v objímce, 6 izolovaných vodičů
 steps:
-  - "Vyber téma. Napiš otázky 1–3 vlevo, odpovědi A–C napřeskáčku vpravo. Přidej tečky."
-  - 🧑 Dospělý přidá spojky a vodiče na rub jako dole. Bez sady kresli spoje.
-  - 🧑 Dospělý zkontroluje obvod a vloží AA. Levou sondu drží na 1. Pravou zkusí A, B a C.
-  - ✅ Kamarád tipne a zapíše světlo či tmu. Bez sady spolu ověřte spoj na rubu.
-rows: [Odpověď, Tip, Světlo]
-variants: [A, B, C]
-reason: Proud projde žárovkou jen s párem spojeným na rubu. Vyřeš první řádek.
-help: Zapojte sami na suchu, bez zásuvky. Žárovka v obvodu. AA jen krátce, ven před změnou. Při vadě či zahřátí stop.
+  - "Přilep šablonu na víko. K 1, 2 a 3 nakresli hádanky. Odpověď na 1 nakresli k B, na 2 k C a na 3 k A."
+  - "🧑 Dospělý propíchne křížky. Zasuň spojky. Na rubu spoj 1 s B, 2 s C, 3 s A. Otoč víko. Rub neukazuj."
+  - "🧑 Dospělý sepne sondy a vloží baterii. Ověř, že žárovka svítí."
+  - "Kamarád ukáže tip k 1. Zapiš ho. 🧑 Dospělý drží sondu na 1, druhou zkusí A, B i C. Zapiš, kde svítí. ✅ Zkuste i 2 a 3."
+rows: [Hádanka, Tip, Svítí u]
+variants: ["1", "2", "3"]
+reason: Vodič na rubu spojil dvojici, proto proud projde žárovkou a zpět do baterie. Jinde je mezera a tma. Stejně funguje vypínač baterky. Vyšel ti tip?
+help: Propíchněte víko, držte sondy. Na suchu, bez zásuvky. Žárovka v obvodu. AA jen krátce, před změnou ven. Při vadě či teple stop.
+easier: Mladší hráč bez sady nakreslí spoje na rub a hledá je prstem.
+next: Zjisti, co všechno žárovka potřebuje, aby svítila.
 challenges:
-  - "Zadej hádanku. Ověř spoj na rubu."
-  - "Kolik dvojic najdeš bez nápovědy?"
-  - "Prohoď dvě odpovědi. Tipni a překresli dva spoje."
+  child: "Použij druhé téma. O kolik správných tipů se liší dva hráči?"
+  teen: "🧑 Dospělý vyndá baterii. Prohoď vodiče u A a B. Tipni a ověř."
 how: 🛠️ Připrav kvíz
 why: 💡 Odhal tajné spoje
-test: 🧪 Zkus tři odpovědi
+test: 🧪 Vyzkoušej tři hádanky
 improve: 🚀 Vylepši kvíz
 gap: Vyber odpověď
 construction:
   - [
-      "Rozmísti dvojice",
-      "Na karton asi 19 × 11 cm nakresli vlevo skupinky teček a vpravo jejich počty napřeskáčku. Vedle každé položky vyznač bod pro spojku.",
+      "Přilep šablonu",
+      "Vystřihni šablonu a přilep ji za rohy na víko. Bez tiskárny narýsuj na papír obdélník 19 × 11 cm. Křížky dej do dvou sloupců 9 cm od sebe, v každém po 3 cm. Připiš 1–3 a A–C. Hádanka může být třeba tvar a odpověď počet jeho rohů.",
     ]
   - [
-      "Otoč karton",
-      "🧑 Dospělý v bodech propíchne karton, zasune spojky a na rubu rozevře nožky. Otoč karton jako stránku knihy. Na rubu označ vlevo A–C a vpravo 1–3. Bez sady překresli i body.",
+      "Zasuň spojky",
+      "🧑 Dospělý propíchne šest křížků. Zasuň spojky hlavičkou nahoru. Otoč víko jako stránku knihy. Rozevři nožky do stran. Ke spojkám pod odpověďmi napiš A, B, C, k ostatním 1, 2, 3.",
     ]
   - [
-      "Spoj správné páry",
-      "Na rubu spoj 1 s B, 2 s C a 3 s A. Křížení nakresli s můstkem. 🧑 Se sadou dospělý připne tři izolované vodiče. Kovové konce se nesmějí potkat.",
+      "Spoj tři dvojice",
+      "Zmáčkni svorku vodiče a nasaď ji na nožku spojky 1. Druhý konec nasaď na B. Dalším vodičem spoj 2 s C, posledním 3 s A. Kovové čelisti vodičů se nesmějí dotýkat.",
     ]
   - [
       "Připrav dvě sondy",
-      "Otoč kvíz lícem nahoru. 🧑 Dospělý spojí prázdný držák se žárovkou. Na volný kontakt každého dílu připne vodič jako sondu. Bez sady obvod nakresli.",
+      "🧑 Dospělý spojí vodičem prázdný držák se žárovkou. Na volný kontakt žárovky i držáku připne po jednom vodiči. Ukaž jejich volné konce. To jsou sondy.",
     ]
-craft_title: Dvě témata pro jeden kvíz
-craft_link: Karty
-craft_hint: Vystřihni díly. Přenes křížky na karton. Se sadou je propíchne dospělý. Na každou kartu nakresli tři hádanky vlevo a odpovědi vpravo pro páry 1–B, 2–C, 3–A. Kartu polož mezi body. Před výměnou dospělý vyjme baterii.
+checks:
+  - ["Sondy jsou spojené, žárovka nesvítí", "🧑 Dospělý vyndá baterii, dotáhne žárovku a ověří svorky i značky + a −."]
+  - ["Svorky na rubu se dotýkají", "Svítí i špatná odpověď. 🧑 Dospělý vyndá AA. Vrať svorku na C."]
+craft_title: Šablona a druhé téma
+craft_link: Šablona
+craft_hint: Vystřihni velkou šablonu a dva barevné proužky po červených čarách. Šablonu přilep na víko. Proužky si nech na druhé téma. Nakresli na ně nové hádanky, zase 1 k B, 2 k C a 3 k A, a polož je na stejně barevná pole.

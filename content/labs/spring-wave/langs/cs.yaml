@@ -1,28 +1,60 @@
 title: Zvuková vlna v pružině
-question: 🔮 Odhadni – Doputují ke druhému konci i jednotlivé závity?
+question: 🔮 Odhadni – Stlačíš pár závitů a pustíš je. Kam se vydá závit s páskou?
 materials:
   - item: 🟨 Papírová páska
-    detail: na 2 značky a jeden závit
+    detail: na 3 značky a 1 závit
 tools:
-  - item: ➰ Vypůjčená plastová pružina
-    detail: hračka
-    alternative: obrázek 1–3
+  - item: 🪗 Vypůjčená plastová pružina
+    detail: hračka, široká asi 7 cm
+    alternative: jen obrázky u 💡
   - item: 📏 Metr a tužka
 steps:
-  - Nalep na hladkou podlahu 2 značky asi 80 cm od sebe. 🧑 Držte u nich konce bez silného tahu.
-  - 🟨 Označ střední závit. Vlevo přisuň pár závitů k sobě a pusť je. Konec drž dál.
-  - Tipni, kde vlna skončí. Pozoruj první shluk a značku. Po zklidnění zkus stejně zprava a pak zleva.
-  - ✅ Zapiš, kam běžel shluk a jak se pohnula značka. Nemáš pružinu? Nakresli podle obrázků 1–3 shluk opačným směrem.
-rows: [Odkud, Směr shluku, Pohyb závitu]
+  - Nalep na hladkou podlahu 2 značky 80 cm od sebe. 🟨 Označ prostřední závit.
+  - 🧑 Dospělý drží konec u pravé značky, ty u levé. Pod závit s páskou nalep třetí značku. Kde páska skončí?
+  - Druhou rukou přisuň 4 závity ke konci, který držíš. Prsty nedávej mezi závity. ⏳ Až se pružina uklidní, pusť je. Konec drž.
+  - Pusť je dvakrát. Sleduj shluk, podruhé pásku. ✅ Zapiš. Vyměňte si místa. Zkus to zprava a znovu zleva.
+rows: [Odkud, Shluk běžel, Páska skončila]
 variants: [Zleva, Zprava, Zleva znovu]
-reason: Závity se nahrnou k sobě a shluk běží až na druhý konec. Každý závit se jen kývne tam a zpět. Stlačený vzduch putuje stejně a nese zvuk.
-help: Držte druhý konec. Prsty mimo mezery. Klouže pružina? Pomalu ji povolte.
+reason: Stlačené závity strčí do dalších. Shluk tak běží pryč, ale páska se jen zhoupne a vrátí. Vyšel ti tip? Stejně běží vzduchem zvuk. Pošlete si v řadě lehké šťouchnutí. Kdo se přesunul?
+help: Držte druhý konec bez silného tahu. Prsty mimo mezery. Klouže pružina? Pomalu ji povolte, po pokusu také.
 challenges:
-  - Ukaž shluku cíl na obrázku.
-  - Vrátila se značka tam, kde byla?
-  - Tipni pohyb při 2 a 4 závitech. Drž konce stejně.
+  child: Kolikrát shluk přeběhne od konce ke konci, než zmizí?
+  teen: Pusť 2 závity, pak 6. Konce drž na značkách. Tipni a ověř, kdy se páska zhoupne dál.
+easier: Mladší dítě volá „teď!“, když shluk míjí pásku.
+next: Po závitech běžel stisk. Teď rozvlň švihadlo do oblouků!
 how: 🛠️ Rozlož pružinu
 why: 💡 Pochop putující shluk
-test: 🧪 Sleduj vlnu
+test: 🧪 Sleduj shluk a pásku
 improve: 🚀 Zkus víc
-gap: Značky na podlaze, asi
+gap: Značky na podlaze
+construction:
+  - [
+      "Označ střední závit",
+      "Postav pružinu na podlahu do oblouku. Oba konce leží naplocho. Najdi závit úplně nahoře. Oviň ho kouskem pásky. Drží páska jen na jednom závitu?",
+    ]
+  - [
+      "Nalep dvě značky",
+      "Vyber hladkou podlahu, kde nikdo nechodí. 📏 Odměř 80 cm. Na každý konec nalep proužek pásky. Třetí proužek utrhni a nech si ho po ruce. Je mezi značkami volno?",
+    ]
+  - [
+      "Natáhni pružinu",
+      "Polož pružinu na podlahu nad značky. Krajní závit drž u levé značky. 🧑 Dospělý drží druhý kraj u pravé. Prsty nestrkej mezi závity. Leží pružina rovně?",
+    ]
+  - [
+      "Označ místo pásky",
+      "Počkej, až se pružina přestane hýbat. Volnou rukou nalep na podlahu třetí proužek, přesně pod závit s páskou. Tipni si, kde páska skončí.",
+    ]
+  - [
+      "Přisuň čtyři závity",
+      "Jednou rukou drž krajní závit. Druhou rukou zvenku přisuň 4 sousední závity k němu. ⏳ Počkej, až se zbytek pružiny uklidní.",
+    ]
+  - [
+      "Pusť shluk",
+      "Rychle zvedni ruku od čtyř závitů. Krajní závit drž dál. Poprvé sleduj shluk až na konec. Podruhé se dívej jen na pásku. U které značky zůstala stát?",
+    ]
+checks:
+  - [
+      "Shluk zmizí hned na začátku",
+      "Koberec závity brzdí. Přelož pokus na hladkou podlahu. Nepomohlo to? Posuň jednu krajní značku o 20 cm dál.",
+    ]
+  - ["Konec ujel ze značky", "Vrať krajní závit ke značce a drž ho pevněji. Počkej na klid. Pak pusť shluk znovu."]

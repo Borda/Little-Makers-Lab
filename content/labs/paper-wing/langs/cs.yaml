@@ -1,45 +1,60 @@
 title: Křídlo v proudu vzduchu
 question: 🔮 Odhadni – Při kterém náklonu vzduch zvedne volný konec křídla?
 materials:
-  - item: 📄 1 kus pevnějšího papíru
-    detail: aspoň 6 × 16 cm
-tools:
-  - item: 📏 Pravítko a ✂️ nůžky
-  - item: 🧷 1 dřevěný kolíček
+  - item: 📄 1 čtvrtka
+    detail: aspoň 6 × 18 cm
+  - item: 🟨 Lepicí páska
   - item: 📦 Karton na ovívání
     detail: asi 15 × 20 cm
+tools:
+  - item: 📏 Pravítko, ✏️ tužka
+  - item: ✂️ Nůžky s kulatou špičkou
+  - item: 📚 3 knihy
+    detail: asi 15 × 21 cm, silné 2 cm
 steps:
-  - 🧑 S dospělým vystřihni obdélník 6 × 16 cm. Uprostřed krátké hrany ho sevři kolíčkem.
-  - 🧑 Popros dospělého, ať drží křídlo za kolíček rovně nad stolem.
-  - 📏 20 cm od dlouhé hrany třikrát mávni kartonem k ní. Kam uhne volný konec?
-  - 🔄 🧑 Dospělý nakloní kolíček, aby hrana u kartonu byla o 1 cm výš. Ovívej stejně. Pak ji dospělý nakloní o 1 cm níž a ty ovívej znovu. Pokaždé zapiš šipku, nebo pomlčku.
-rows: [Hrana u kartonu, Můj tip, Pohyb]
+  - ✂️ Vystřihni ze čtvrtky křídlo 6 × 18 cm. Nakresli čáru 3 cm od konce.
+  - 📚 Polož dvě knihy na sebe k hraně stolu. Konec s čárou vlož mezi ně. Zbytek trčí ven.
+  - 🟨 Nalep značku 20 cm od křídla. Tipni si pohyb. Třikrát mávni kartonem až ke značce. Kam uhne volný konec? Zapiš šipku, nebo pomlčku.
+  - 🔄 Podlož knihy třetí knihou u značky, pak na druhé straně. Pokaždé počkej, až se křídlo uklidní, a mávni stejně.
+rows: [Hrana u značky, Můj tip, Pohyb]
 variants: [Rovně, Nahoru, Dolů]
-reason: Zvedl se volný konec? Nakloněné křídlo odkloní proud vzduchu dolů, a proto proud zatlačí křídlo nahoru. Stejně nese vítr draka.
-help: Dohlédněte na střih. Držte kolíček ve stejné výšce. Ovívej dál od obličejů. Povolí-li úchyt, počkej.
+reason: Vyšel ti tip? Zvednutá hrana posílá vzduch dolů, a proto vzduch tlačí křídlo nahoru. Spuštěná hrana to obrátí. Stejně vítr zvedá draka. Najdi venku jeho náklon.
+help: Buďte poblízku při stříhání. Ověřte, že knihy leží celé na stole. Ovívat se smí jen dál od obličejů.
 challenges:
-  - Předveď špičku rukou.
-  - Kolik šipek se shoduje po opakování?
-  - Tipni šipku z 30 cm. Drž náklon i tři stejná mávnutí.
+  child: Zkus každý náklon znovu. Kolik šipek vyjde stejně?
+  teen: Změň jen délku křídla, nebo sílu mávnutí. Kam uhne konec teď?
+easier: Začni jen s křídlem rovně. Mávej a ukazuj rukou, co dělá konec.
+next: Vzduch zatlačil na křídlo. Unese i letadlo z kroužků?
 how: 🛠️ Připrav křídlo
 why: 💡 Pochop zvedání
-test: 🧪 Odhadni pohyb špičky
+test: 🧪 Odhadni pohyb křídla
 improve: 🚀 Vylepši pokus
-gap: Rozpětí křídla
+gap: Volná délka křídla
 construction:
   - [
-      "Připrav křídlo",
-      "Od rohu pevného papíru odměř 16 cm podél jedné strany a 6 cm podél druhé. 🧑 Pod dohledem dospělého vystřihni obdélník. Nech ho rovný.",
+      "Vystřihni křídlo",
+      "Od rohu čtvrtky odměř 18 cm na délku a 6 cm na šířku. Vystřihni pruh a nech ho rovný. Přes pruh nakresli čáru 3 cm od jednoho konce.",
     ]
   - [
-      "Najdi střed",
-      "Na krátké straně odměř 3 cm od rohu. Stiskni zadní konce kolíčku. Otevřené čelisti namiř na střed hrany tak, aby mezi ně papír vklouzl rovně.",
+      "Sevři ho knihami",
+      "Srovnej první knihu s hranou stolu. Polož na ni konec křídla tak, aby čára ležela přesně na okraji knihy. Navrch dej druhou knihu. Křídlo trčí ze stolu a může se mírně prohnout.",
     ]
   - [
-      "Pusť kolíček",
-      "Zasuň papír 1 cm mezi čelisti a povol stisk. Podívej se shora. Kolíček míří podél dlouhých stran a druhý konec křídla je volný.",
+      "Nalep značku",
+      "Od křídla odměř podél hrany stolu 20 cm. Na to místo nalep kousek pásky. Tady se karton pokaždé zastaví.",
     ]
   - [
-      "Připrav karton",
-      "🧑 Dospělý drží kolíček tak, aby křídlo bylo vodorovně nad stolem. Od dlouhé hrany odměř 20 cm ke kartonu na ovívání. Pokud papír klouže, upevni ho znovu.",
+      "Mávni třikrát",
+      "Stoupni si před stůl vedle značky. Obličej drž dál od papíru. Mávni kartonem před hranou stolu proti dlouhé hraně křídla. U značky zastav. Dívej se přitom na volný konec.",
     ]
+  - [
+      "Zvedni hranu u značky",
+      "Jednou rukou nadzvedni obě knihy na straně značky. Druhou rukou pod ně zasuň třetí knihu 3 cm hluboko. Prsty měj venku. Hrana křídla u značky je teď o 1 cm výš než druhá. Když knihy kloužou, přestaň a srovnej je.",
+    ]
+  - [
+      "Sniž hranu u značky",
+      "Vytáhni třetí knihu a zasuň ji stejně hluboko z druhé strany. Hrana u značky je teď níž. Křídlo zůstává sevřené po čáru. Mávni stejně jako předtím.",
+    ]
+checks:
+  - ["Papír visí dolů", "Je moc tenký. Vystřihni křídlo z tužší čtvrtky."]
+  - ["Volný konec se ani nehne", "Karton fouká na knihy. Mávej před stolem, přímo proti křídlu."]

@@ -5,47 +5,65 @@ materials:
     detail: 1 × 1 cm, self-adhesive
     alternative: plain felt and double-sided tape
   - item: 📦 Card strip and 🟨 masking tape
-    detail: 5 × 1.5 cm
+    detail: 5 cm × 15 mm
   - item: 📦 Stiff card for a ramp
     detail: 30 × 15 cm
 tools:
-  - item: 🛒 Toy car with exposed wheels
-    detail: flat rear deck just above a wheel
-  - item: 📚 Book and 📏 tape measure
-    detail: book thickness 3 cm
-  - item: ✂️ Scissors
+  - item: 🚗 Toy car with exposed wheels
+    detail: flat deck just above a wheel
+    alternative: building-set car
+  - item: 📚 Book 3 cm thick, 📏 tape measure
+  - item: ✂️ Scissors and ✏️ a pencil
 steps:
-  - 🧑 Stick felt to one end of the strip. Tape the other to the rear deck, felt up over a wheel. Check the wheel spins freely.
-  - "Prop the ramp on a book. Mark the start. Let go without pushing. Name the test track."
-  - Flip and retape the strip in place so felt lightly rubs the wheel. Use the same start. Repeat with felt up.
-  - ✅ Measure from ramp foot to front wheels after each run. If it stays there, write “on ramp”.
-rows: [Felt, My guess, Rollout (cm)]
-variants: [Side up, On wheel, Side up again]
-reason: The felt rubs on the wheel and slows its turning, so the car stops closer. Bike brake pads work the same way.
-help: Help secure the ramp on a smooth floor. Clear the lane. Stop if the tape comes loose.
+  - Stick felt to one end of the strip. 🟨 Tape the other to the rear deck, felt up over a wheel. Does it spin?
+  - 🧑 An adult tapes the ramp to the 📚 book. ✏️ Draw a start line. Guess. Let go, do not push.
+  - 📏 Measure from the ramp foot to the front wheels. Still on the ramp? Note it.
+  - Peel off the strip. Tape it back, felt down, lightly touching the wheel. Guess, run and measure. ✅ Finish with the felt up again.
+rows: [Felt, My guess, Distance (cm)]
+variants: [Facing up, On the wheel, Facing up again]
+reason: Felt rubs the wheel and slows its turning, so the car stops sooner. Good guess? Find a bike's pads!
+help: Cut the ramp and tape it down on a smooth floor. Clear the lane. Stop if the tape comes loose.
 challenges:
-  - "Point to where the car will park."
-  - "Compare the distances with the felt up."
-  - "Felt up. Guess and measure the run on carpet."
+  child: Mark 🟨 corners of a 15 × 10 cm bay. Which start parks the car?
+  teen: Cover the felt with masking tape. Guess and measure the run.
+easier: A younger helper lays a pencil where the car stopped each time.
+next: Felt braked here. How will your shoes stop a bike?
 how: 🛠️ Make the brake
 why: 💡 Understand friction
-test: 🧪 Measure the rollout
+test: 🧪 Measure the distance
 improve: 🚀 Improve the test
-gap: Ramp height
+gap: Felt square
 construction:
   - [
-      "Make the brake strip",
-      "Cut a 5 × 1.5 cm card strip and a 1 × 1 cm felt square. 🧑 With an adult, stick the felt to one end. Leave room at the other end for removable tape.",
+      "Make the brake",
+      "Cut a 5 cm × 15 mm card strip and a 1 × 1 cm felt square. Stick the felt right at the edge of the strip. Leave the other end bare.",
     ]
   - [
-      "Fit it above a wheel",
-      "Lay the strip across the rear deck, felt up above the centre of one exposed wheel. Tape down the plain end. Mark the tape position and spin the wheel to check clearance.",
+      "Tape it to the rear deck",
+      "Lay the strip across the rear deck of the car. The felt faces up and sits above the middle of the wheel. Tape down the bare end. Make a pencil mark along the tape.",
     ]
   - [
-      "Check both positions",
-      "Peel the strip off and flip it. Refit it in the same place with the felt down. The felt should lightly drag on the wheel while still letting it turn. Reset felt up.",
+      "Spin the wheel",
+      "Lift the back of the car and spin the wheel with a finger. There is a small gap between the wheel and the strip. Does the wheel spin freely? If it rubs, move the strip.",
     ]
   - [
-      "Secure the ramp",
-      "On a clear, smooth floor raise one end of the 30 × 15 cm card on a book 3 cm high. 🧑 Ask an adult to help tape the ramp down. Mark a start line near the high end.",
+      "Set up the ramp",
+      "🧑 On a clear, smooth floor an adult rests the card on a book 3 cm high. They tape it at the top and the bottom. You draw a start line 12 cm from the top edge. Always set the front wheels on it. Guess, let the car go and do not push.",
+    ]
+  - [
+      "Measure the distance",
+      "Wait until the car stops by itself. Lay the tape measure on the floor with zero at the ramp foot. Read how far the front wheels got. Write the centimetres in the table.",
+    ]
+  - [
+      "Flip the brake",
+      "Peel off the tape and lift the strip. Flip it so the felt stays over the wheel but faces down. Tape it at the mark. The felt lightly touches the wheel. Can you still turn the wheel? Guess, run and measure. For the third run turn the felt up again.",
+    ]
+checks:
+  - [
+      "The felt does not reach the wheel",
+      "Bend the felt end down a little until it lightly touches the wheel. Then run again.",
+    ]
+  - [
+      "The car stays at the start",
+      "The felt presses too hard. Slip a bit of card under the strip on the deck until the wheel can turn. Then run again.",
     ]

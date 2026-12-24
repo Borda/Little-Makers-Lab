@@ -6,6 +6,8 @@ ball_diameter: 5
 ball_after_drop: [8, 3]
 release_heights: [10, 20, 30]
 ruler: [30, 2.7, 0.22]
+# The ruler does not lie flat in the sand from the rim onwards, so a paper strip carries the width.
+paper_strip: [15, 2]
 
 # Illustrative surface after one drop. These dimensions depict a measurable example.
 example_radius: 3.2

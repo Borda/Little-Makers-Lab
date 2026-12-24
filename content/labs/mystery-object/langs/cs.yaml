@@ -1,26 +1,30 @@
 title: Tajný předmět
-question: 🔮 Odhadni – Po kolika otázkách poznáš tajně vybraný díl?
+question: 🔮 Odhadni – Po kolika otázkách poznáš hračku, na kterou kamarád myslí?
 materials:
-  - item: 📄 1 list papíru A4
-tools:
-  - item: 🧱 3 velké díly
-    detail: míček, kostka a dlouhý kvádr
+  - item: 📄 2 listy papíru A4
+    detail: na dvě mapy
   - item: ✏️ Tužka
+tools:
+  - item: 🧱 Kostka, kvádr a měkký míček
+    detail: asi 5 cm
+  - item: 🧸 Plyšák
+    detail: jako čtvrtá hračka
 steps:
-  - Prohlédni si 3 díly. Napiš „Je to koule?“ a přikresli šipky ANO a NE.
-  - Za ANO nakresli míček. Za NE napiš „Je to kostka?“ a větvi ke kostce (ANO) a kvádru (NE).
-  - "Kamarád nebo dospělý tajně zvolí díl. Tipni počet otázek. Ptej se shora a sleduj šipky ANO či NE. Vyber si první tajný předmět pro výměnu rolí."
-  - ✅ Ukaž výsledek, ověř ho a zapiš počet otázek. Zkus i další dva díly.
-rows: [Tajný díl, Tip otázek, Počet otázek]
+  - "Polož list na šířku a dolů na něj míček, kostku a kvádr. Do tabulky tipni, po kolika otázkách každou poznáš."
+  - Nahoru napiš „Je to míček?“. Nakresli šipku ANO k míčku a šipku NE kousek stranou.
+  - K šipce NE napiš „Je to kostka?“. Nakresli šipku NE ke kvádru a šipku ANO ke kostce.
+  - ✅ Kamarád myslí na hračku a říká jen ano, nebo ne. Ptej se shora a jeď prstem po šipkách. Zapiš počet otázek. Hraj do plné tabulky. Hračky se smí opakovat.
+rows: [Tajná hračka, Tip otázek, Počet otázek]
 variants: [Míček, Kostka, Kvádr]
-reason: Každá odpověď tě pošle po jedné větvi. Na konci zůstane jediná možnost.
-help: Připravte velké díly bez volných částí. Pomozte zapsat otázky. Když dítě hraje samo, tajně zvolte díl.
+reason: ANO vyřadí kostku i kvádr, takže zbude míček. NE vyřadí jen míček, proto se ptáš dál. Vyšel ti tip? „Umí to létat?“ zas vyřadí část zvířat.
+help: Vyberte velké hračky bez malých a volných částí. Když dítě hraje samo, vybírejte hračku v duchu vy.
+easier: Začni jen s míčkem, kostkou a jedinou otázkou.
+next: Otázky našly hračku. Poznáš jimi i list ze stromu?
 challenges:
-  - "Zahraj si na stopaře. Po odpovědi ukaž šipku, kterou se vydáš."
-  - "O kolik otázek déle hledáš kvádr než míček?"
-  - "Tipni počty po změně první otázky na kostku. Se stejnými třemi díly ověř obě mapy odshora."
+  child: "O kolik se liší počet otázek u míčku a u kvádru? Vyměňte si role a ověřte to."
+  teen: "Přidej plyšáka. Tipni nejvyšší počet otázek, když první otázka dělí hračky dvě a dvě. Ověř novou mapou."
 how: 🛠️ Postav mapu otázek
 why: 💡 Pochop větvení
-test: 🧪 Vyzkoušej tři tajné díly
+test: 🧪 Najdi tajné hračky
 improve: 🚀 Vylepši mapu
 gap: Velikost listu

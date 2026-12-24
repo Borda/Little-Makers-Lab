@@ -1,25 +1,46 @@
 title: Tep v rytmu kroků
 question: 🔮 Odhadni – Jak se změní tvůj tep, když chvíli pochoduješ na místě?
 materials:
-  - item: 📄 Papír na záznam
+  - item: 📄 Papír na tabulku
 tools:
-  - item: 🕒 Stopky se zvukem nebo minutka
-  - item: ✏️ Tužka
+  - item: 🕒 Stopky nebo minutka, ✏️ tužka
+  - item: 💺 Židle a stůl
 steps:
-  - Otoč dlaň vzhůru. Přilož ukazovák a prostředník druhé ruky k zápěstí pod palcem. Lehce přitlač. Cítíš tep?
-  - 🧑 U stolu si sedni na ⏳ 2 min. Jakmile ucítíš tep, řekni „teď“. Dospělý spustí 30 s. Bez tepu požádej o pomoc. Počítej až do signálu. Zapiš počet.
-  - 🧑 Pochoduj na místě ⏳ 1 min tempem, při kterém se ti dobře mluví. Hned se posaď. Na stejném zápěstí najdi tep. Jakmile ho cítíš, dej dospělému pokyn „teď“. Počítej 30 s do signálu. Zapiš počet.
-  - Po ⏳ 2 min vsedě měř znovu stejně. ✅ Zahraj si na zapisovače rytmu. Vyber dva řádky a porovnej jejich počty s tipem.
-rows: [Kdy, Tip, Údery za 30 s]
-variants: [V klidu, Hned po chůzi, Po odpočinku]
-reason: Při chůzi svaly potřebují víc kyslíku. Srdce může bít rychleji a za stejný čas poslat ke svalům víc krve s kyslíkem. Třeba i na schodech.
-help: Uvolněte rovné místo vedle židle. Pomozte s odpočtem. Při dušnosti, závrati či bolesti ihned skončete.
+  - Otoč dlaň vzhůru. Dva prsty druhé ruky přilož na zápěstí pod palec. Lehce přitlač. Cítíš ťukání?
+  - Zapiš první tip. Seď klidně ⏳ 2 min. Najdi tep a řekni „teď“. 🧑 Dospělý vždy odměří 🕒 30 s. Počítej ťuknutí a zapiš počet.
+  - Zapiš druhý tip. ⏳ 1 min pochoduj s koleny vysoko. Nemůžeš mluvit? Zpomal. Hned si sedni, řekni „teď“ a počítej.
+  - Zapiš třetí tip. Seď ⏳ 2 min a počítej potřetí. ✅ O kolik ťuknutí se liší každý tip a počet?
+rows: [Kdy, Tip, Ťuknutí za 30 s]
+variants: [V klidu, Hned po pochodu, Po 2 min vsedě]
+reason: Při pochodu svaly potřebují víc kyslíku. Nosí jim ho krev, proto může srdce tlouct rychleji a poslat jí víc. Vyšel ti tip? Totéž cítíš na schodech.
+help: Uvolněte místo vedle židle a měřte čas. Při dušnosti, závrati či bolesti ihned skončete. Kdo nesmí cvičit, měří v klidu.
+easier: Mladší dítě si najde tep a vyťuká ho na stůl.
+next: Srdce zvládlo kroky. Chytí prsty padající pravítko?
 challenges:
-  - Vyťukej pomocníkovi rytmus, který cítíš.
-  - O kolik úderů se poslední počet přiblížil klidu?
-  - Tipni nejbližší počty. Odečti menší od většího ve všech dvojicích. Co je nejblíž?
+  child: O kolik ťuknutí se liší první a třetí řádek tabulky?
+  teen: Odpočiň si 2 min. Pak pochoduj 2 min místo jedné. Tipni počet a změř ho.
 how: 🛠️ Najdi si tep
-why: 💡 Pochop rychlejší tep
-test: 🧪 Porovnej údery
-improve: 🚀 Změň rytmus chůze
+why: 💡 Pochop svůj tep
+test: 🧪 Porovnej ťuknutí
+improve: 🚀 Změň délku pochodu
 gap: Délka každého měření
+construction:
+  - [
+      "Najdi tep",
+      "Sjeď ukazovákem a prostředníkem od palce dolů na zápěstí. Lehce přitlač a čekej. Palec nepoužívej, má vlastní tep. Jedno ťuknutí je jeden úder srdce.",
+    ]
+  - [
+      "Připrav tabulku",
+      "Překresli si tabulku na papír. Sloupec s otazníkem je na tip, ten zapiš před měřením. Sloupec se srdcem je na počet.",
+    ]
+  - [
+      "Počítej ťuknutí",
+      "Řekni „teď“. 🧑 Dospělý hned stiskne stopky a po 30 s řekne „stop“. Ty potichu počítej ťuknutí. Měř pokaždé na stejném zápěstí.",
+    ]
+  - [
+      "Pochoduj",
+      "Stoupni si krok od židle. 🧑 Dospělý ohlásí začátek i konec, stejně i u 2 min klidu. Točí se ti hlava, špatně se ti dýchá nebo tě něco bolí? Přestaň a řekni to.",
+    ]
+checks:
+  - ["Nic neťuká", "Prsty leží na dlani. Posuň je na zápěstí a trochu přitlač. Pořád nic? Popros dospělého."]
+  - ["Židle je daleko", "Cestou k židli utíká čas. Odpočiň si ⏳ 2 min, přisuň ji na krok a pochoduj znovu."]

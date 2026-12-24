@@ -1,44 +1,51 @@
 title: Krátery v písku
 question: 🔮 Odhadni – Jak se změní šířka kráteru, když míček pustíš výš?
 materials:
-  - item: 🏖️ Asi 1,8 l čistého písku na hraní
+  - item: 🏖️ Čistý písek na hraní, asi 2 litry
     detail: mírně vlhký
+  - item: 📄 4 proužky papíru 2 × 15 cm
+    detail: ustřihni si
 tools:
   - item: 🍽️ Vanička asi 30 × 20 × 7 cm
-  - item: ⚽ Lehký míček z pevné pěny 5 cm
-  - item: 📏 Pravítko 30 cm
+  - item: ⚽ Plný gumový míček asi 5 cm
+    alternative: golfový
+  - item: 📏 Pravítko 30 cm, ✏️ tužka a ✂️ nůžky
 steps:
-  - 🧑 S dospělým urovnej ve vaničce uprostřed stolu 3 cm písku. Nepěchuj. Pojmenuj první kráter a tipni šířky všech tří.
-  - 🧑 Dospělý drží nulu pravítka u písku. Odměř 10 cm ke spodku míčku. Pusť ho doprostřed.
-  - Vyndej míček. 📏 Změř šířku kráteru přes střed a zapiš ji. Bez otisku dej čárku.
-  - ✅ Nakypři a urovnej písek. Zkus se stejným míčkem 20 a 30 cm.
-rows: [Výška, Tip (cm), Kráter (cm)]
+  - Ve vaničce uprostřed stolu nakypři písek. Zlehka ho uhlaď na 3 cm. Zapiš tři tipy do tabulky.
+  - Postav pravítko nulou na písek, na šířku dlaně od středu. Podrž míček nad středem, spodek ve výšce 10 cm. Jen ho pusť.
+  - Zvedni míček. Přes střed kráteru dej proužek a označ oba okraje. 📏 Změř mezeru mezi čárkami a zapiš ji.
+  - ✅ Nakypři a uhlaď písek znovu. Zkus 20 a 30 cm, výš ne. Když se práší, přestaň. Pak si umyj ruce.
+rows: [Výška, Tip (mm), Kráter (mm)]
 variants: [10 cm, 20 cm, 30 cm]
-reason: Z větší výšky míček dopadne rychleji a odhrne víc písku do stran. Proto je kráter širší. Kameny dopadly na Měsíc mnohem rychleji a vyhloubily krátery daleko větší, než byly samy. Vyšel ti tip?
-help: Míček jen pouštějte. Pokud písek práší nebo míček vyskočí ven, zastavte. Umyjte si ruce.
+reason: Z větší výšky míček dopadne rychleji a odhrne víc písku do stran, proto je kráter širší. Vyšel ti tip? Do Měsíce narazily kameny mnohem rychleji, a tak vyhloubily krátery mnohem větší než ony samy.
+help: Suchý písek předem pokropte vodou. Zastavte, když práší nebo míček vyskočí ven. Připomeňte mytí rukou.
+easier: Pusť míček jen z 10 a z 30 cm. Porovnej oba krátery.
+next: Krátery umíš. Teď přistaň tak, ať je mineš.
 challenges:
-  - Ukaž divákovi okraj a střed kráteru.
-  - O kolik cm se liší krajní naměřené šířky?
-  - Tipni šířku. S dospělým urovnej písek stejně a znovu pusť míček z 20 cm. Změř.
-how: 🛠️ Připrav povrch
+  child: O kolik mm se liší nejširší a nejužší kráter?
+  teen: Uhlaď písek a upěchuj ho dlaní. Tipni šířku z 20 cm a změř ji. O kolik mm se změnila?
+how: 🛠️ Udělej kráter
 why: 💡 Pochop náraz
 test: 🧪 Porovnej tři výšky
 improve: 🚀 Vylepši porovnání
 gap: Vrstva písku
 construction:
   - [
-      "Vyber místo",
-      "🧑 S dospělým postav vaničku 30 × 20 × 7 cm doprostřed stolu. Zkontroluj, že stojí rovně. Vedle ní si připrav lehký pěnový míček o průměru 5 cm.",
+      "Změř vrstvu písku",
+      "Postav pravítko až na dno vaničky. Sahá písek do výšky 3 cm? Změř to i u druhé stěny. Kopečky přesuň do dolíků a nemačkej je.",
     ]
   - [
-      "Rozhrň písek",
-      "🧑 S dospělým dej do vaničky asi 1,8 l mírně vlhkého písku. Prsty ho zlehka rozhrň až do rohů. Jestli se z něj práší, přestaň.",
+      "Nastav výšku",
+      "Jednou rukou drž pravítko svisle, nulou na písku. Druhou rukou drž míček nad středem. Dívej se zpříma na jeho spodek. Je u desítky?",
     ]
   - [
-      "Srovnej povrch",
-      "🧑 Dospělý přiloží pravítko svisle až ke dnu. Má písek u stěn výšku 3 cm? Přesuň ho z kopečků do dolíků. Povrch jen uhlaď, nemačkej ho.",
+      "Označ okraje kráteru",
+      "Polož proužek hranou přes střed kráteru a přidrž ho prstem. U hrany udělej čárku tam, kde kráter začíná, a druhou tam, kde končí. Připiš výšku.",
     ]
   - [
-      "Nastav první výšku",
-      "🧑 Dospělý zvedne nulu pravítka k povrchu písku. Podrž míček nad středem vaničky. Podívej se z boku. Je spodek míčku ve výšce 10 cm nad pískem?",
+      "Změř proužek",
+      "Polož proužek na stůl. Nulu pravítka dej k první čárce. U druhé čárky přečti milimetry a zapiš je do sloupce Kráter.",
     ]
+checks:
+  - ["Míček nenechal důlek", "Písek je upěchovaný. Nakypři ho prsty až ke dnu, uhlaď ho a zkus stejnou výšku znovu."]
+  - ["Míček se odkutálel", "Rýhu neměř. Nakypři a uhlaď písek a pusť míček znovu. Rozevři všechny prsty najednou."]

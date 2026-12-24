@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: mystery-object
 views:
   preview: { position: [-4, -15, 54], target: [0, 0, 0], scale: 46, size: [1440, 880] }
   lab: { position: [0, -13, 54], target: [0, 0, 0], scale: 42, size: [1440, 780] }
 minutes: 20
 age: 7–12
+next: leaf-key
 difficulty: easy
 verification: geometry
 layout: card

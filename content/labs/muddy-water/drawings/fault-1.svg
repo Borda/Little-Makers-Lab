@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Too little water</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(-100 -76) scale(1.5)">
+    <rect x="-20" y="185" width="440" height="60" rx="0" fill="#9DB9DC"/>
+    <path d="M-20 185H420" fill="none" stroke="#1F4E86" stroke-width="2"/>
+    <path d="M164 100L167 184H233L236 100Z" fill="#E3EFF4" stroke="#4A6273" stroke-width="2"/>
+    <path d="M167.4 179L167.6 183H232.4L232.6 179Z" fill="#C39A6B" stroke="#8F4A26" stroke-width="1.4"/>
+    <path d="M151 83L192 129V157.5A8 2.5 0 0 0 208 157.5V129L249 83Z" fill="#6FC1B6" stroke="#0B5A55" stroke-width="2"/>
+    <path d="M242 90L204 129V157.5" fill="none" stroke="#4FA79B" stroke-width="5"/>
+    <ellipse cx="200" cy="83" rx="49" ry="11" fill="#6FC1B6" stroke="#0B5A55" stroke-width="2"/>
+    <ellipse cx="200" cy="83" rx="44" ry="8.5" fill="#4FA79B"/>
+    <path d="M154 71L159 87A42 8 0 0 0 241 87L246 71Z" fill="#EBD5AC" stroke="#8F4A26" stroke-width="1.8"/>
+    <ellipse cx="200" cy="71" rx="46" ry="9.5" fill="#D9BC87" stroke="#8F4A26" stroke-width="1.8"/>
+    <path d="M230 78L226 90" fill="none" stroke="#8F4A26" stroke-width="1.4"/>
+    <path d="M164 100A36 9 0 0 0 236 100" fill="none" stroke="#4A6273" stroke-width="2"/>
+    <path d="M212 171H231" fill="none" stroke="#D2402E" stroke-width="4"/>
+    <text data-role="part" x="181" y="155" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">A</text>
+  </g>
+</svg>

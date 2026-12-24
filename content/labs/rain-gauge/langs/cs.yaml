@@ -1,26 +1,32 @@
 title: Srážkoměr z lahve
-question: 🔮 Odhadni – O kolik mm zvedne hladinu první, druhá a třetí dávka?
+question: 🔮 Odhadni – Do lahve třikrát přiliješ 50 ml vody. O kolik mm vždy stoupne?
 materials:
-  - item: 🍼 Čirá válcová PET lahev
+  - item: 🍼 Čirá PET lahev s hladkými boky
     detail: Ø asi 8 cm
-  - item: 🟨 Páska, 💧 voda
+  - item: 🟨 Papírová páska
+    detail: šířka asi 2 cm
+  - item: 💧 Voda
+    detail: asi 300 ml
 tools:
-  - item: ✂️ Nůžky pro dospělého
-  - item: 🥛 Odměrka s ryskami 25 a 50 ml
-  - item: 📏 Pravítko, 🖊️ fix
+  - item: 🫗 Odměrka na 25 a 50 ml
+    detail: (nebo 10 lžiček po 5 ml)
+  - item: 📏 Pravítko, 🖊️ fix, ✂️ nůžky
+  - item: 🪨 Kameny
+    detail: několik větších, na pokus v dešti
 steps:
-  - 🧑 Dospělý odřízne hrdlo v rovné části a přelepí řez. Postav lahev rovně.
-  - Přelep bok svislým pruhem pásky. Zakryj vodou nerovné dno. Označ hladinu jako nulu.
-  - Jako hlasatel deště před každou dávkou ukaž, kam čekáš hladinu. Třikrát přilij 50 ml. Po každé dávce označ z boku klidnou hladinu.
-  - 📏 Změř tři sousední mezery v mm. Porovnej je s tipem.
+  - 🧑 Dospělý uřízne lahev ve výšce 11 cm a řez přelepí. Ty nalep na bok svisle 8 cm pásky.
+  - Nalij vodu, až zmizí hrbolky na dně. Klidnou hladinu označ na pásce čárkou a nulou.
+  - Zapiš do tabulky tři tipy v mm. Přilij první dávku 50 ml a z boku označ klidnou hladinu. Stejně přilij druhou a třetí.
+  - 📏 Od nuly nahoru změř tři mezery mezi sousedními čárkami. Zapiš je v mm. ✅ Vyšly ti tipy?
 rows: [Dávka, Tip (mm), Mezera (mm)]
 variants: [První, Druhá, Třetí]
-reason: Válec je stejně široký ve všech výškách. Stejné dávky utvoří stejně vysoké vrstvy.
-help: Odřízněte hrdlo a celý řez zakryjte páskou. Pomozte s vodou. Utřete kapky.
+reason: Mezery jsou skoro stejné. Lahev je tu všude stejně široká, a tak stejná dávka utvoří stejně vysokou vrstvu. V úzkém hrdle by vystoupala výš. I déšť měříme výškou vody v mm.
+help: Uřízněte lahev a celý řez přelepte páskou i dovnitř. Rozlitou vodu hned utřete.
+easier: Přilij jednu dávku a ukaž na pásce, kam voda vystoupala.
+next: Déšť už změříš. Kolik vody se ale schovává ve sněhu?
 challenges:
-  - Ohlas nejvyšší rysku své stanice.
-  - O kolik mm se liší krajní mezery?
-  - Vrať hladinu na nulu. Tipni a změř výšku pro 25 ml.
+  child: O kolik mm se liší tvoje největší a nejmenší mezera?
+  teen: Odlij vodu zpátky k nule. Tipni, o kolik mm ji zvedne 25 ml. Přilij je a změř.
 how: 🛠️ Připrav srážkoměr
 why: 💡 Pochop rysky
 test: 🧪 Porovnej mezery
@@ -28,18 +34,29 @@ improve: 🚀 Vylepši stupnici
 gap: Jedna dávka vody
 construction:
   - [
-      "Najdi rovné stěny",
-      "Vyber čirou lahev širokou asi 8 cm. Ukaž místo, kde jsou boky ještě rovné. 🧑 Dospělý tam odřízne vršek tak, aby zbyla nádoba vysoká asi 11 cm.",
+      "Nech uříznout lahev",
+      "Najdi, kde má lahev rovné a hladké boky. 🧑 Dospělý ji tam uřízne ve výšce 11 cm. Spodní část bude srážkoměr.",
     ]
   - [
-      "Zakryj okraj",
-      "🧑 Dospělý oblepí celý řez páskou a přehne ji i dovnitř. Až ti nádobu předá, postav ji na rovný stůl. Stojí pevně a bez naklánění?",
+      "Nech zakrýt řez",
+      "🧑 Dospělý nalepí pásku kolem okraje tak, aby půlka přečnívala. Pak ji přehne dovnitř. Řez musí zmizet celý.",
     ]
   - [
-      "Připrav stupnici",
-      "Na suchý bok nalep svislý proužek pásky skoro až ke dnu. 🧑 S dospělým nalij trochu vody, aby i nejvyšší hrbolek na dně zmizel pod hladinou.",
+      "Nalep stupnici",
+      "Ustřihni 8 cm pásky. Nalep ji svisle na suchý bok, asi 1 cm nad stolem. Lahev drž a pásku uhlaď prstem shora dolů.",
+    ]
+  - [
+      "Schovej hrbolky",
+      "Postav lahev na rovný stůl. Přilévej vodu, až zmizí všechny hrbolky na dně. Voda sahá asi 2 cm vysoko.",
     ]
   - [
       "Vyznač nulu",
-      "Počkej, až se voda uklidní. Dívej se z boku ve výšce hladiny. Na pásku v té výšce udělej tenkou čárku a napiš k ní nulu. Nad ní nech místo pro další rysky.",
+      "⏳ Počkej, až se voda přestane houpat. Dřepni si, ať máš oči ve výšce hladiny. Přesně tam udělej na pásce čárku. Nad ni napiš nulu.",
     ]
+  - [
+      "Změř opravdový déšť",
+      "Po pokusu odlij vodu k nule. 🧑 S dospělým postav srážkoměr na rovnou zem, daleko od stromů a střech. Zapři ho kameny z obou stran. Hned po dešti změř mm od nuly k hladině. Když slyšíš hrom, zůstaň doma.",
+    ]
+checks:
+  - ["Hrbolky čouhají z vody", "Přilij vodu, až zmizí i nejvyšší hrbolek. Teprve potom označ nulu."]
+  - ["Čárka není u hladiny", "Dřepni si a dívej se rovně z boku. Špatnou čárku škrtni a udělej novou u hladiny."]

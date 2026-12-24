@@ -1,46 +1,70 @@
 title: Evaporative cooling
-question: 🔮 Predict – Which reads lower when fanned?
+question: 🔮 Predict – What will wind do to a dry and a damp thermometer?
 materials:
-  - item: 🧵 2 matching cotton strips
-    alternative: old T-shirt scraps
-  - item: 💧 Room-temperature water
+  - item: 🧵 2 cotton strips
+    detail: 3 × 10 cm
+  - item: ➰ 2 small elastic bands
   - item: 🟨 Tape
+  - item: 📦 Cardboard
+    detail: 20 × 10 cm
 tools:
-  - item: 🌡️ 2 twin water-resistant thermometers
-  - item: 🧱 2 blocks, 📦 cardboard fan
-  - item: 🕒 Timer
+  - item: 🌡️ 2 twin thermometers
+    detail: waterproof, blunt
+  - item: 🧱 2 matching blocks
+    detail: about 4 × 6 cm
+  - item: 🥣 Bowl of water
+    detail: left in the room 1 h
+  - item: 🧵 Tea towel, 🕒 timer, ✏️ pencil, ✂️ scissors, 📏 ruler
 steps:
-  - 🧑 In the shade, tape thermometers to the blocks. Leave sensors out.
-  - 🧑 At equal readings, wrap the sensors. Wet and wring one strip. Keep the other dry. Pick the cooler one.
-  - Fan both sensors from the front at once. Record both readings after 2 min.
-  - 🧑 Unwrap, dry sensors. Swap strips; rewet and wring the damp one. Once readings match, repeat 2×. ✅ Was your guess right?
+  - 🧑 With an adult, tape the thermometers to the blocks in the shade, probes out.
+  - ⏳ Same reading? Wet and wring one strip. Wrap both probes, add the bands and guess the result.
+  - ⏳ Wave the card 10 cm from the probes for 2 min. Write down both readings.
+  - Dry the probes, wait for a match. Rewet and wring the damp strip. Swap, repeat. ✅ Guess right?
 rows: [Trial, Dry (°C), Damp (°C)]
-variants: ["1.", "2.", "3."]
-reason: Strip water evaporates and takes heat from the sensor, so it reads lower. Humid air slows this, so the gap is smaller.
-help: Help secure sensors and wring out cloth. Use a dry table. Wipe up spills.
+variants: ["1.", "2. swapped", "3. no waving"]
+reason: Water from the damp strip evaporates and takes heat from the probe, so it reads lower. Wind alone cannot cool the dry probe below air temperature. Guess right? Sweat cools you too.
+help: Cut the strips and card. Choose blunt probes and help tape them. Keep the table dry, wipe spills at once.
 challenges:
-  - Call the cooler reading.
-  - How many °C apart are the readings?
-  - Guess the gap without fanning. Reset and test as before.
-how: 🛠️ Wrap sensors
+  child: How many °C apart are the readings? And once swapped?
+  teen: Change only the wind. Guess the gap after 2 min of still air. Use row 3.
+easier: Wrap one finger in a damp strip and another in a dry one. Blow. What do you feel?
+next: Here heat left with water. Can a scarf keep it in?
+how: 🛠️ Wrap the probes
 why: 💡 Understand cooling
 test: 🧪 Compare readings
 improve: 🚀 Improve the test
 gap: Fan for
 construction:
   - [
-      "Line up the sensors",
-      "🧑 Put matching blocks side by side on a dry table in the shade. Together, lay a thermometer face up on each block. Let both sensors stick out the same distance towards you.",
+      "Lay down the thermometers",
+      "Put two matching blocks 4 cm apart on a dry table in the shade. Lay a thermometer on each, display up. The whole metal probe sticks out over the edge towards you.",
     ]
   - [
       "Tape the thermometers",
-      "🧑 Together, tape across each thermometer below the display. Press the ends onto the sides of the block. Check that the sensors touch nothing. Wait for the readings to match.",
+      "🧑 With an adult, tape across each thermometer below the display. Press the tape ends onto the sides of the block. Do the probes touch nothing? ⏳ Wait until both thermometers read the same.",
     ]
   - [
-      "Dampen one strip",
-      "🧑 Set out two matching cotton strips. Leave the left one dry. Wet the right one with room-temperature water. With an adult, wring it out until it stops dripping.",
+      "Wring one strip",
+      "Leave one strip dry. Wet the other in the bowl. Hold it by both ends and twist it over the bowl. Stop when it no longer drips.",
     ]
   - [
-      "Wrap both tips",
-      "Wind each strip around its sensor tip. Tuck the ends under the last turn. Both wraps should cover the same length and clear the table. Face the wide edge of the card towards both.",
+      "Wrap both probes",
+      "Hold the end of the strip against the tip of the probe. Wind the strip round and round until it runs out. Loop an elastic band twice around the top. Wrap the other probe the same way. The wraps do not touch the table.",
+    ]
+  - [
+      "Wave at both probes",
+      "Hold the card by both short ends. Keep it upright like a wall, 10 cm from the probes. ⏳ Wave it towards the probes and back for 2 min. Do not touch the probes. Read both displays at once.",
+    ]
+  - [
+      "Swap the strips",
+      "Take off both strips and dry the probes with the tea towel. ⏳ Wait until the thermometers read the same. Wet and wring the damp strip again. Wrap it round the probe that was in the dry one. Wrap the dry strip round the other. Then wave as before.",
+    ]
+checks:
+  - [
+      "Bare probes read differently",
+      "Wait 10 min. Still different? Write down both readings before you wave. Then compare how far each one dropped.",
+    ]
+  - [
+      "Both read the same after waving",
+      "Is the strip still damp and over the tip? Then the air may be humid. Water evaporates more slowly in it. Write down the tie, it is a result too.",
     ]

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: river-model
 views:
   preview: { position: [9, -50, 63], target: [0, 0, 2], lens: 72, size: [1440, 880] }
   lab: { position: [2, -54, 60], target: [0, 0, 2], lens: 75, size: [1440, 760] }
-minutes: 25
+minutes: 35
 age: 7–12
+next: soil-erosion
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 50 ml
 comparison: drawings/banks.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

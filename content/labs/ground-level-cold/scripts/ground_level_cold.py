@@ -1,12 +1,13 @@
 """Build the garden cane with two thermometers and check both heights above the grass.
 
-Purpose: Check the cane, the tape flag, the heights of both thermometer bulbs and the tape reach.
+Purpose: Check the cane, the tape flag, the heights of both thermometer bulbs, the tape reach and the stretch of the rubber bands.
 Scope: Work in centimetres from the prepared geometry. The cane stands in a mown lawn up to its tape flag.
-    Each thermometer lies on the side of the cane that faces the reader and is held by two tape strips.
+    Each thermometer lies on the side of the cane that faces the reader and is held by two rubber bands.
     The view freezes one moment. It does not simulate the cooling of the grass, the air or the thermometers.
 Usage: Run make model ground-level-cold or make render ground-level-cold from the project root.
 Outputs: Print measurements and leave the cane, both thermometers and the hedge in the shared Blender studio.
-Failure: Reject a thermometer that overhangs the cane, a bulb touching the grass, or tape too short to wrap.
+Failure: Reject a thermometer that overhangs the cane, a bulb touching the grass, tape too short to wrap,
+    or a rubber band that sits loose or stretches too far.
 Used by: The studio for the cold near the ground card and the chapter preview.
 """
 
@@ -50,7 +51,7 @@ def _fence(d):
 
 
 def _cane(d):
-    """Push the cane into the lawn so the tape flag sits on the grass; return the cane and the tape."""
+    """Push the cane into the lawn so the tape flag sits on the grass."""
     cane = material("Bamboo", (0.62, 0.5, 0.24), (0.3, 12, 6), 0.01)
     tape = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
     r, length, below = d["stick_radius"], d["stick_length"], d["in_ground"]
@@ -62,19 +63,24 @@ def _cane(d):
     (_, _), (_, _), (f0, _) = mesh_bounds(flag)
     check_length("Flag at the grass", round(f0 + below, 4), below)
     print(f"Cane {length:g} cm, {below:g} cm in the lawn up to the flag; top {z1:g} cm above the grass")
-    return tape
 
 
 def _wrap_length(d):
-    """Estimate the tape needed round the cane and the thermometer plate, plus the overlap."""
+    """Return the tape needed once round the cane, plus the overlap."""
+    return 2 * pi * d["stick_radius"] + d["tape_overlap"]
+
+
+def _band_stretch(d):
+    """Return the stretch of a doubled rubber band on the bare cane and over the thermometer plate."""
     r, w, t = d["stick_radius"], d["thermo_width"], d["thermo_thickness"]
     side = max(0.0, (w - 2 * r) / 2)
     around = pi * r + w + 2 * t + 2 * side
-    return around + d["tape_overlap"]
+    free = 2 * d["band_flat"]
+    return d["band_turns"] * 2 * pi * r / free, d["band_turns"] * around / free
 
 
-def _thermometer(name, d, bulb_cm, tape):
-    """Tape one thermometer to the cane with its bulb at bulb_cm from the cane tip; return its lowest point."""
+def _thermometer(name, d, bulb_cm, rubber):
+    """Hold one thermometer on the cane with its bulb at bulb_cm from the cane tip; return its lowest point."""
     r, w, t = d["stick_radius"], d["thermo_width"], d["thermo_thickness"]
     z_bulb = bulb_cm - d["in_ground"]
     bottom = z_bulb - d["thermo_below_bulb"]
@@ -91,10 +97,10 @@ def _thermometer(name, d, bulb_cm, tape):
     bulb.data.materials.append(red)
     for k in range(1, 12):
         box("Tick", (w / 2 - 0.7, y - t / 2 - 0.02, z_bulb + 2 * k), (0.8 if k % 5 else 1.4, 0.04, 0.12), ink, 0)
-    for row in d["tape_rows"]:
+    for row in d["band_rows"]:
         z = bottom + row
-        box(f"{name} tape front", (0, y - t / 2 - 0.05, z), (w + 0.4, 0.1, d["tape_width"]), tape, 0.02)
-        beveled_cylinder(f"{name} tape band", (0, 0, z), r + 0.05, d["tape_width"], tape)
+        box(f"{name} band front", (0, y - t / 2 - 0.1, z), (w + 0.4, 0.2, d["band_width"]), rubber, 0.05)
+        beveled_cylinder(f"{name} band back", (0, 0, z), r + 0.1, d["band_width"], rubber)
     (_, _), (_, _), (z0, z1) = mesh_bounds(plate)
     check_length(f"{name} bottom", round(z0, 4), round(bottom, 4))
     check_length(f"{name} top", round(z1, 4), round(top, 4))
@@ -102,7 +108,7 @@ def _thermometer(name, d, bulb_cm, tape):
         raise ValueError(f"{name}: keep the bulb above the grass tips")
     if top > d["stick_length"] - d["in_ground"]:
         raise ValueError(f"{name}: the thermometer overhangs the cane top")
-    print(f"{name}: bulb {z_bulb:g} cm above grass, plate {bottom:g} to {top:g} cm, tape rows at {d['tape_rows']}")
+    print(f"{name}: bulb {z_bulb:g} cm above grass, plate {bottom:g} to {top:g} cm, bands at {d['band_rows']}")
     return mesh_bounds(bulb)[2][0]
 
 
@@ -114,11 +120,16 @@ def assemble() -> None:
     needed = _wrap_length(d)
     if d["tape_length"] < needed:
         raise ValueError(f"Tape strip {d['tape_length']:g} cm is shorter than the {needed:.1f} cm needed to wrap")
+    bare, held = _band_stretch(d)
+    if bare <= 1 or held > 3:
+        raise ValueError(f"Rubber band stretch {bare:.2f} bare and {held:.2f} over the plate is outside 1 to 3")
+    print(f"Rubber band stretch: {bare:.2f} times on the bare cane, {held:.2f} times over the thermometer")
     _lawn(d)
     _fence(d)
-    tape = _cane(d)
-    low = _thermometer("Lower thermometer", d, d["lower_bulb"], tape)
-    high = _thermometer("Upper thermometer", d, d["upper_bulb"], tape)
+    _cane(d)
+    rubber = material("Violet rubber band", (0.36, 0.16, 0.62), (12, 12, 12), 0.01)
+    low = _thermometer("Lower thermometer", d, d["lower_bulb"], rubber)
+    high = _thermometer("Upper thermometer", d, d["upper_bulb"], rubber)
     gap = d["upper_bulb"] - d["lower_bulb"]
     print(
         f"Bulb heights above grass: {d['lower_bulb'] - d['in_ground']:g} cm and {d['upper_bulb'] - d['in_ground']:g} cm"

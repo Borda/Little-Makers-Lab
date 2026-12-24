@@ -1,25 +1,47 @@
 title: Vznášející se paže
-question: 🔮 Odhadni – Kde budou zápěstí dospělého po kroku ze zárubní?
+question: 🔮 Odhadni – Co udělají ruce dospělého, když přestane tlačit do zárubní?
 materials:
-  - item: 📄 Papír a páska
+  - item: 📄 1 list papíru A4
+  - item: 🟨 Papírová páska
 tools:
-  - item: 🟫 Volné zárubně bez pohyblivých dveří
-  - item: 📏 Pravítko, fix a stopky
+  - item: 🚪 Zárubně bez pohyblivých dveří
+  - item: 📏 Pravítko 30 cm, fix, stopky
 steps:
-  - Označ start a místo o krok vpředu. Vedle něj nalep na pevnou skříň stupnici po 5 cm. Nulu dej k svěšenému zápěstí. Označ si místo přímo vpředu, odkud vidíš stupnici a zápěstí vedle sebe.
-  - 🧑 Dospělý se 10 s jen dotýká zárubní hřbety rukou. Pak vykročí na druhou značku a uvolní paže. Ze značky sleduj zápěstí u stupnice 10 s. Zapiš nejvyšší pásmo.
-  - 🧑 Stejný dospělý pokus zopakuje s lehkým tlakem po 10 s. Zůstaň na značce. Zapiš nejvyšší pásmo za 10 s.
-  - ✅ Jako rozhodčí porovnej obě pásma s tipem. Stejná výška je také výsledek. Ukaž horní hranici obou pásem.
-rows: [Dotyk, Tip, Pásmo]
-variants: [Bez tlaku, Lehký tlak, Rozdíl]
-reason: Svaly ramene po tlaku mohou ještě chvíli samy zabírat. Pak se zápěstí možná ocitne výš. Podobně může paže působit lehčí, když ustoupíš od stěny, do které tlačíš.
-help: Tlačí pouze dospělý, lehce a jednou. Uvolněte prostor a vynechte pokus při potížích s ramenem. Při nepohodlí ihned skončete.
+  - Připrav stupnici a značky podle další strany. Do tabulky zapiš tip pro dotyk i tlak – ke které čáře prsty dosáhnou?
+  - 🧑 Dospělý stojí v zárubních a jen se jich dotýká hřbety rukou. ⏳ Stopuj 10 s.
+  - Řekni „Teď!“ Vykročí na bližší značku a nechá ruce viset. ⏳ 20 s sleduj prsty u stupnice. Zapiš nejvyšší čáru, kam dosáhly.
+  - ✅ 🧑 Dospělý se vrátí a 10 s lehce tlačí do stran. Zopakuj krok 3. Porovnej čáry s tipy.
+rows: [Zkouška, Můj tip, Čára]
+variants: [Dotyk, Lehký tlak, Rozdíl]
+reason: Při tlaku táhnou svaly ramen paže do stran. Někomu pak chvíli zabírají samy, a tak ruce zvednou. Jinému ne. Vyšel ti tip? Lehčí ti paže může připadat i po odložení tašky držené dál od těla.
+help: Tlačí jen dospělý, lehce a jednou. Uvolněte prostor. Bolí-li rameno, pokus vynechte. Při nepohodlí ihned skončete.
+construction:
+  - [
+      Nakresli stupnici,
+      "Polož papír na výšku. Od spodního okraje udělej na obou stranách značky po 3 cm. Spoj je a čáry očísluj zdola 1 až 9. Spodní okraj je čára 0.",
+    ]
+  - [
+      Pověs stupnici,
+      "Dospělý stojí v zárubních a ruce mu volně visí. Přilep papír na volnou zeď kousek vedle. Spodní okraj dej stejně vysoko, jako jsou špičky jeho prstů.",
+    ]
+  - [
+      Nalep dvě značky,
+      "Uprostřed před zárubněmi odměř 30 cm a nalep pásku pro dospělého. Rovně dál odměř 150 cm, tedy pětkrát pravítko. Nalep pásku pro sebe.",
+    ]
+  - [
+      Najdi své místo,
+      "Sedni si na vzdálenější značku čelem k zárubním. Oči máš zhruba ve výšce prstů dospělého. Seď tu při obou zkouškách. Zůstanou prsty pod čárou 1? Zapiš 0. Vystoupají nad papír? Zapiš 9+.",
+    ]
+checks:
+  - [Prsty visí hluboko pod papírem, "Přelep papír níž, ke špičkám prstů."]
+  - [Dospělý zakrývá stupnici, "Popros ho, ať si stoupne na značku."]
 challenges:
-  - Vyber rysku jako cíl. Dosáhlo k ní zápěstí?
-  - Kolik pásem po 5 cm dělí nejvyšší polohy?
-  - Tipni, zda rozdíl zmizí. Od nuly spoj pásma po dvou. Zařaď už zapsané údaje.
-how: 🛠️ Připrav značky
+  child: O kolik čar se liší obě zkoušky? Kolik je to centimetrů?
+  teen: Počkej 5 minut. Tipni, kam prsty dosáhnou, a zopakuj jen dotyk.
+easier: Nic nekresli. Řekni „Teď!“ a ukaž, kam se ruce pohnuly.
+next: Teď zkoumej jiný sval. Co udělá srdce při chůzi?
+how: 🛠️ Připrav stupnici
 why: 💡 Pochop doznívání tlaku
 test: 🧪 Porovnej výšky
-improve: 🚀 Zaznamenej pohyb
+improve: 🚀 Zkoumej dál
 gap: Délka dotyku

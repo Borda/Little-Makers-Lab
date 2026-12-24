@@ -2,7 +2,8 @@
 
 Purpose: Model a quiet tabletop drum before either fingertip tap.
 Scope: Dimensions are in centimetres. The bowl has a flat lip and a hollow interior. A single membrane spans
-    the lip and gathers down the sides. The five dry grains are ellipsoids. There is no impact or sound simulation.
+    the lip and gathers down the sides. The five dry grains are ellipsoids. A flat ink
+    dot marks the inner tap spot. There is no impact or sound simulation.
 Usage: Run make model rice-drum or make render rice-drum from the repository root.
 Outputs: Add checked meshes, materials, lights and a table to the shared studio scene and print fit measurements.
 Failure: Raise ValueError before export when coverage, contact or the free tapping area fails a dimensional check.
@@ -111,7 +112,7 @@ def assemble() -> None:
     ]
     bowl = _surface("Bowl", profile, plastic, bowl=True)
     wrap = material("Transparent film", (0.66, 0.86, 0.94), (2, 2, 2), 0.002, 0.12)
-    wrap.node_tree.nodes.get("Principled BSDF").inputs["Alpha"].default_value = 0.11
+    wrap.node_tree.nodes.get("Principled BSDF").inputs["Alpha"].default_value = 0.42
     top = h + d["film_thickness"]
     head = [(r - offset, top) for offset in reversed(d["taps_from_rim"])]
     film = _surface("Film", [*head, (r, top - (d["film_side"] / 2 - r))], wrap)
@@ -132,6 +133,10 @@ def assemble() -> None:
         grain.rotation_euler.z = angle
         grain.data.materials.append(rice)
         grains.append(grain)
+    # The marked tap spot lies on the left, as in the drawings.
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.3, depth=0.004, location=(d["taps_from_rim"][1] - r, 0, top + 0.002))
+    bpy.context.object.name = "Tap mark"
+    bpy.context.object.data.materials.append(material("Teal ink", (0.004, 0.1, 0.09), (1, 1, 1), 0.001, 0.4))
     _check_fit(d, bowl, film, grains)
     table = material("Apricot table", (0.82, 0.52, 0.33), (0.3, 5, 1), 0.009)
     box("Table", (0, 0, -1), (120, 120, 2), table, 0)

@@ -1,28 +1,49 @@
 title: Chickpea foam
-question: 🔮 Predict – Foam left after 5 min?
+question: 🔮 Predict – How much foam lasts 5 min?
 materials:
-  - item: 💧 90 ml tinned chickpea liquid
+  - item: 💧 90 ml tinned chickpea liquid
     detail: room temperature
+  - item: 🧾 Paper towel
 tools:
-  - item: 🥛 Clear cup
-    detail: straight sides, 6 cm wide, at least 10 cm tall
-  - item: 🥄 Narrow whisk and measuring jug
-  - item: 📏 Ruler, 🕒 timer, 🖊️ pencil
+  - item: 🥛 Clear straight plastic cup
+    detail: Ø 6 × 10 cm
+  - item: 🍴 Whisk narrower than 5 cm
+    alternative: or a fork
+  - item: 🥣 Bowl and 🥄 tablespoon
+    detail: 15 ml
+  - item: 📏 Ruler, 🕒 timer and ✏️ pencil
 steps:
-  - 🧑 An adult drains the tin. Measure 30 ml into a dry cup.
-  - Name your foam and guess its height. Note the liquid level. Whisk 2 min. At once measure the foam in mm from that level.
-  - ✅ Measure again 5 min after whisking. Write 0 for no foam. Did your guess match?
-  - Try two more. For the third, see 🚀. Wash and dry cup and whisk each time.
-rows: [Portion, Now (mm), After 5 min (mm)]
-variants: ["1", "2", "3"]
-reason: The whisk beats air into the liquid. Substances from the chickpeas hold the bubble walls, as in egg white.
-help: Open the tin and help whisk. Skip if sensitive. No tasting. Spill? Stop and wipe up.
+  - 🧑 An adult drains the liquid into a bowl. Put 2 level spoonfuls in the cup. Do not taste.
+  - Hold the cup and whisk 🕒 2 min at the bottom. Take it out and restart the timer.
+  - 📏 At once write the mm of foam above the liquid. Beside the table, guess how many will last.
+  - ✅ After 5 min measure again. No foam? Write 0. Wash and dry cup and whisk. Try a second. For the third, change only time or pace.
+rows: [Portion, Now (mm), After 5 min (mm)]
+variants: ["1.", "2.", "3."]
+reason: Did your guess match? The whisk beats air into the liquid. Substances from the chickpeas hold the bubble walls. Liquid runs down out of them, so the foam changes. Watch bath foam too.
+help: Open the tin, its edge is sharp. Skip with a legume allergy. No tasting. Wipe up spilt liquid at once.
 challenges:
-  - Show how high your cloud grew.
-  - How many millimetres did the foam sink?
-  - Guess foam loss. Whisk for 1 min at the same pace.
+  child: Which portion lost the most mm? Where did the foam vanish – at the top or the bottom?
+  teen: Guess how many mm the foam loses after 1 min of whisking. Check with the third portion at the same pace.
+easier: A younger helper sets the whisking pace, counting aloud “one, two, one, two”.
+next: What will bubbles without whisking do to a raisin?
 how: 🛠️ Whisk the liquid
 why: 💡 Why foam forms
 test: 🧪 Measure the foam height
 improve: 🚀 Improve the whisking
 gap: Second reading after
+construction:
+  - [
+      "Take two level spoonfuls",
+      "🧑 An adult opens the tin and drains the liquid into a bowl. Fill the spoon and let the extra drip off. Pour it into the dry cup. Take one more. Measure the other portions the same way.",
+    ]
+  - [
+      "Hold and whisk",
+      "Stand the cup on the table. Hold it with one hand. Grip the whisk handle with the other. Dip the wires right into the liquid. Start the timer and move the whisk quickly to and fro. Stop after 2 min. Tap it on the rim and start the timer again.",
+    ]
+  - [
+      "Find where the foam starts and ends",
+      "Hold the ruler against the outside of the cup. Put zero where the liquid ends and the foam starts. Bring your eyes level with the top of the foam and read the mm. After 5 min measure at the same place. The boundary may have moved, so set zero again.",
+    ]
+checks:
+  - ["Hardly any foam", "Dip the wires right into the liquid. Whisk faster for the full 2 min."]
+  - ["No liquid shows under the foam", "Put the ruler’s zero where the foam starts inside the cup."]

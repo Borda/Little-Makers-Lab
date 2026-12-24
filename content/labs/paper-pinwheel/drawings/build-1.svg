@@ -1,17 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g transform="translate(184 115)"><rect x="-75" y="-75" width="150" height="150" rx="2" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-<path d="M-75 -75L-9 -9M75 -75L9 -9M75 75L9 9M-75 75L-9 9" fill="none" stroke="#BC3B25" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="0" cy="0" rx="3" ry="3" fill="#153449" stroke="#153449" stroke-width="3"/>
-<ellipse cx="-57" cy="-69" rx="4" ry="4" fill="#066E69" stroke="#153449" stroke-width="3"/>
-<ellipse cx="69" cy="-57" rx="4" ry="4" fill="#066E69" stroke="#153449" stroke-width="3"/>
-<ellipse cx="57" cy="69" rx="4" ry="4" fill="#066E69" stroke="#153449" stroke-width="3"/>
-<ellipse cx="-69" cy="57" rx="4" ry="4" fill="#066E69" stroke="#153449" stroke-width="3"/>
-</g><g transform="translate(108 40) rotate(45)"><ellipse cx="-10" cy="6" rx="5" ry="4" fill="#ffffff" stroke="#153449" stroke-width="3"/>
-<ellipse cx="-10" cy="-6" rx="5" ry="4" fill="#ffffff" stroke="#153449" stroke-width="3"/>
-<path d="M-6 4L13 -5M-6 -4L13 5" fill="none" stroke="#153449" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-</g><path d="M109 203L259 203 M109.0 209.0L109.0 197.0 M259.0 209.0L259.0 197.0" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="320" y="211" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">12 cm</text>
-<path d="M168 108l6-6 M177 116l8-8 M172 103L150 76H94" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="54" y="85" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">1 cm</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 264" stroke-linecap="round" stroke-linejoin="round">
+  <title>Square sheet with both diagonals, four crosses and a stop mark one centimetre from the middle</title>
+  <path d="M200.0 28.0L200.0 208.0L20.0 208.0L20.0 28.0Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M110.0 118.0L20.0 28.0" fill="none" stroke="#7C93A2" stroke-width="1.76"/>
+  <path d="M163.6 43.8L174.3 33.0" fill="none" stroke="#5A3A94" stroke-width="2.86"/>
+  <path d="M163.6 33.0L174.3 43.8" fill="none" stroke="#5A3A94" stroke-width="2.86"/>
+  <path d="M110.0 118.0L200.0 28.0" fill="none" stroke="#7C93A2" stroke-width="1.76"/>
+  <path d="M184.2 182.3L195.1 171.5" fill="none" stroke="#5A3A94" stroke-width="2.86"/>
+  <path d="M184.2 171.5L195.1 182.3" fill="none" stroke="#5A3A94" stroke-width="2.86"/>
+  <path d="M110.0 118.0L200.0 208.0" fill="none" stroke="#7C93A2" stroke-width="1.76"/>
+  <path d="M45.7 203.1L56.5 192.2" fill="none" stroke="#5A3A94" stroke-width="2.86"/>
+  <path d="M45.7 192.2L56.5 203.1" fill="none" stroke="#5A3A94" stroke-width="2.86"/>
+  <path d="M110.0 118.0L20.0 208.0" fill="none" stroke="#7C93A2" stroke-width="1.76"/>
+  <path d="M24.9 64.5L35.8 53.7" fill="none" stroke="#5A3A94" stroke-width="2.86"/>
+  <path d="M24.9 53.7L35.8 64.5" fill="none" stroke="#5A3A94" stroke-width="2.86"/>
+  <g data-symbol="supplies/pencil" transform="translate(189.7 176.9) rotate(88) scale(1.05 1.05)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
+</g>
+</g>
+<!-- end supplies/pencil -->
+  </g>
+  <g data-role="dimension">
+    <path d="M20 224L200 224M20 218L20 230M200 218L200 230" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="110" y="254" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">12 cm</text>
+  </g>
+  <path d="M118 106L236 40M118 130L236 197" fill="none" stroke="#1C62A4" stroke-width="2"/>
+  <circle cx="110" cy="118" r="14" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <circle cx="110" cy="118" r="14" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <circle cx="320" cy="118" r="92" fill="#FFFFFF" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M320.0 118.0L255.7 53.7" fill="none" stroke="#7C93A2" stroke-width="2.4"/>
+  <path d="M294.6 78.3L280.3 92.6" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M320.0 118.0L384.3 53.7" fill="none" stroke="#7C93A2" stroke-width="2.4"/>
+  <path d="M359.7 92.6L345.4 78.3" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M320.0 118.0L384.3 182.3" fill="none" stroke="#7C93A2" stroke-width="2.4"/>
+  <path d="M345.4 157.7L359.7 143.4" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M320.0 118.0L255.7 182.3" fill="none" stroke="#7C93A2" stroke-width="2.4"/>
+  <path d="M280.3 143.4L294.6 157.7" fill="none" stroke="#153449" stroke-width="4"/>
+  <g data-role="dimension">
+    <path d="M308.9 129.1L341.5 161.6M313.2 124.8L304.7 133.3M345.7 157.3L337.2 165.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="318" y="194" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1 cm</text>
+  </g>
 </svg>

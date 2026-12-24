@@ -1,46 +1,58 @@
 title: Váhy z ramínka
 question: 🔮 Odhadni – Kolik pastelek vyváží gumu?
 materials:
-  - item: 🥛 2 stejné kelímky
-    detail: Ø 7 cm, výška 7,5 cm
-  - item: 🧶 2 provázky po 26 cm a 🟨 páska
-  - item: 🪝 Souměrné ramínko se zářezy
+  - item: 🥛 2 stejné průhledné kelímky
+    detail: Ø 7 × 7,5 cm
+  - item: 🧶 2 provázky po 26 cm a 🟨 páska
+  - item: 👕 Souměrné ramínko se zářezy
 tools:
-  - item: 🪑 Stabilní sušák
-  - item: 📏 Pravítko a ✂️ nůžky
-  - item: ✏️ Stejné pastelky (9 cm) a 🧽 guma
+  - item: 🧺 Stabilní sušák, 📏 pravítko, ✂️ nůžky
+  - item: 🌈 12 stejných pastelek (9 cm)
+  - item: 🩹 Guma, 🪙 2 mince, 📄 papír A5
 steps:
-  - 🧑 Zavěs ramínko na sušák. Zářezy mají být stejně daleko od háčku.
-  - 🟨 Přilep konce provázků naproti sobě pod okraje kelímků a středy do zářezů. Visí jeden prázdný kelímek výš? Přilep na něj kousek pásky.
-  - Dej gumu vlevo. Zapiš tip. Vpravo přidávej pastelky po jedné a nech váhy ustálit.
-  - ✅ Zapiš počet při rovnováze nebo oba počty těsně u překlopení. Vyndej pastelky a opakuj.
-rows: [Pokus, Tip (ks), Výsledek (ks)]
-variants: ["1", "2", "3"]
-reason: Obě ramena jsou stejně dlouhá, takže těžší kelímek otáčí ramínkem silněji a klesne. Rovně visí, jen když oba nesou stejnou váhu. Tak fungovaly staré váhy.
-help: Zajistěte sušák. Hýbe se? Přerušte pokus. Provázky ukliďte.
+  - Změř, že jsou oba zářezy stejně daleko od háčku. 🧑 Dospělý zajistí sušák. Zavěs na něj ramínko.
+  - Konce provázku přilep naproti sobě pod okraj kelímku. Prostředek zahákni do zářezu a přelep. Zavěs i druhý kelímek. Visí jeden výš? Přilep na něj pásku.
+  - Dej gumu vlevo. Zapiš tip. Vpravo přidávej pastelky po jedné. Vždy počkej, až se váhy zastaví.
+  - ✅ Skonči, když visí rovně nebo se překlopí. Zapiš počet. Vyprázdni kelímky. Stejně zvaž mince a zmačkaný papír.
+rows: [Zboží, Tip (ks), Cena (ks)]
+variants: [Guma, 2 mince, Koule z papíru]
+reason: Zářezy jsou stejně daleko od háčku, takže těžší kelímek otočí ramínkem silněji a klesne. Velikost nerozhoduje. Vyšel ti tip? Zkus to na houpačce.
+help: Zajistěte sušák. Když se hýbe, přerušte pokus. Provázky ukliďte.
 challenges:
-  - "Tipni cenu v pastelkách."
-  - "Kolik pastelek převáží gumu?"
-  - "Tipni a spočítej pastelky při odebírání z týchž vah."
+  child: Vyber vlastní zboží. Je dražší než guma?
+  teen: Sečti ceny gumy a mincí. Zvaž je spolu. Vyjde stejný počet?
+easier: Dej do každého kelímku jednu věc. Která klesne?
+next: Udrží se i kladívko, když ho pověsíš pod pravítko?
 how: 🛠️ Sestav váhy
 why: 💡 Pochop vážení
-test: "🧪 Zvaž gumy v obchodě"
+test: "🧪 Zvaž zboží v obchodě"
 improve: 🚀 Vylepši váhy
 gap: Rozestup zářezů
 construction:
   - [
+      "Změř ramínko",
+      "Polož ramínko na stůl. Změř od středu háčku doprava k zářezu a pak doleva. Obě čísla mají být stejná, třeba 17 cm. Když se liší, vezmi jiné ramínko.",
+    ]
+  - [
+      "Připrav provázky",
+      "Ustřihni 26 cm provázku. Přelož ho napůl, konce k sobě. Ohyb obarvi pastelkou. To je střed ucha. Stejně připrav druhý provázek.",
+    ]
+  - [
+      "Přilep ucha",
+      "Přilep oba konce provázku zvenku těsně pod okraj kelímku. Při pohledu shora leží pásky přesně proti sobě. Zvedni kelímek za barevný střed. Visí rovně? Vyrob i druhý.",
+    ]
+  - [
       "Zavěs ramínko",
-      "🧑 Dospělý zajistí sušák a pomůže ti zavěsit ramínko. Změř od středu háčku k oběma zářezům stejnou vzdálenost, třeba 17 cm. Sušák se nesmí kývat.",
+      "🧑 Dospělý rozloží a zajistí sušák. Shora zahákni ramínko na prostřední tyč. Lehce do něj ťukni. Má se volně houpat. Když se hýbe i sušák, přestaň a zavolej dospělého.",
     ]
   - [
-      "Vyrob dvě ucha",
-      "Ustřihni dva provázky po 26 cm. Konce každého přilep zvenku těsně pod okraj jednoho kelímku přímo proti sobě. Obě ucha vytáhni do stejné výšky.",
-    ]
-  - [
-      "Usaď ucha do zářezů",
-      "Najdi střed každého ucha tak, že ho vytáhneš nad střed kelímku. Zahákni ho do zářezu a přelep páskou. Zkus, zda provázky nekloužou do stran.",
+      "Nasaď ucha",
+      "Navlékni ucho přes konec ramínka. Jeden provázek je vpředu, druhý vzadu. Barevný střed polož do zářezu a přelep páskou. Stejně nasaď druhý kelímek.",
     ]
   - [
       "Vyrovnej prázdné váhy",
-      "Nech oba prázdné kelímky volně viset. Porovnej výšku okrajů. Na kelímek, který visí výš, přilep kousek pásky. Přidávej, až budou okraje stejně vysoko. Ani při mírném naklonění nesmí dna zavadit o sušák.",
+      "Počkej, až se kelímky zastaví. Na ten, který visí výš, přilep kousek pásky. Přidávej, až budou oba okraje stejně vysoko. Teď můžeš vážit.",
     ]
+checks:
+  - [Ucho vyklouzlo ze zářezu, "Vrať barevný střed do zářezu. Přelep ho novou páskou a znovu vyrovnej prázdné váhy."]
+  - [Kelímek se opírá o sušák, "Posuň ramínko po tyči, až oba kelímky visí volně. Pak važ znovu."]

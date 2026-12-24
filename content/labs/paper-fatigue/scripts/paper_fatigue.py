@@ -41,6 +41,17 @@ def _strip(name, y, length, width, thickness, pose, surface):
     return paper
 
 
+def _dot(paper, length, thickness, pose, y, ink):
+    """Mark the upper face of the left half with a pencil dot that lies on the paper."""
+    angle = radians(pose)
+    reach, lift = length / 4, thickness / 2 + 0.004
+    centre = (-reach * cos(angle) + lift * sin(angle), y, reach * sin(angle) + lift * cos(angle) + paper.location.z)
+    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=0.4, depth=0.004, location=centre, rotation=(0, angle, 0))
+    dot = bpy.context.object
+    dot.name = f"{paper.name} dot"
+    dot.data.materials.append(ink)
+
+
 def _check_fit(paper, length, width, thickness, pose, y, spacing):
     """Verify the two panels, centre of the crease and contact with the table."""
     a, b, crease_a, crease_b, c, e = (vertex.co for vertex in paper.data.vertices)
@@ -82,7 +93,8 @@ def assemble() -> None:
     if not (0 < width < spacing and length > 0 and flat == 0 < up < 90 and down == -up):
         raise ValueError("Use separated strips with one flat pose and equal opposite folds")
     names = ("Printer paper", "Notebook paper", "Bag paper")
-    colours = ((0.95, 0.96, 0.92), (0.72, 0.85, 0.96), (0.69, 0.37, 0.145))
+    colours = ((0.95, 0.96, 0.92), (0.42, 0.68, 0.95), (0.69, 0.37, 0.145))
+    ink = material("Pencil dot", (0.03, 0.04, 0.06), (22, 22, 22), 0.01, 0.8)
     for index, (name, colour, thickness, display_pose) in enumerate(
         zip(names, colours, d["thicknesses"], (flat, up, down), strict=True)
     ):
@@ -95,6 +107,8 @@ def assemble() -> None:
             _check_fit(paper, length, width, thickness, pose, y, spacing)
             if pose != display_pose:
                 bpy.data.objects.remove(paper, do_unlink=True)
+            else:
+                _dot(paper, length, thickness, pose, y, ink)
 
     tabletop = material("Slate blue table", (0.077, 0.205, 0.258), (10, 10, 10), 0.009, 0.87)
     box("Table", (0, 0, -0.75), (65, 65, 1.5), tabletop, 0.12)

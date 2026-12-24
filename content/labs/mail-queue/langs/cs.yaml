@@ -1,29 +1,29 @@
 title: Pošta v řadě
-question: 🔮 Odhadni – Dorazí stejný dopis první z řady i z hromádky?
+question: 🔮 Odhadni – Dopis A přišel první. Kdy odejde z řady a kdy z hromádky?
 materials:
-  - item: 📄 1 pruh papíru na podložku
-    detail: asi 30 × 12 cm
-  - item: 📦 Karton na 4 dopisy
-    detail: každý 4,5 × 6 cm
+  - item: 📄 1 list papíru A4
+    detail: na 8 dopisů
+  - item: 🌈 4 pastelky
+    detail: pro každé písmeno jiná
 tools:
   - item: ✂️ Nůžky
   - item: ✏️ Tužka
-  - item: 📏 Pravítko
 steps:
-  - "🧑 Narýsuj 4 dopisy 4,5 × 6 cm. Dospělý je vystřihne. Označ je A až D. Na podložku ukaž, kam přijdou."
-  - Dopisy z tabulky polož zleva doprava. Doručuj vždy ten úplně vlevo. Odlož ho pod podložku do nové řady.
-  - Stejné dopisy skládej ve stejném pořadí navrch hromádky. Doručuj shora a odkládej dopisy pod podložku do druhé řady.
-  - ✅ Zapiš obě pořadí z odložených řad. Další pokus začni s prázdnou řadou i hromádkou.
-rows: [Příchod, Z řady, Z hromádky]
-variants: [ABCD, BDAC, DCBA]
-reason: Z řady bereš nejstarší dopis. Na hromádce leží nahoře ten nejnovější. Takhle čekají auta ve frontě u mýtné brány.
-help: Vystřihněte dopisy. Ukažte, odkud dítě bere další dopis.
+  - "Papír třikrát přelož napůl, vždy kratší stranu na kratší. Rozlož ho a rozstřihni podle ohybů. Napiš 2× A, B, C i D a dokresli barevné známky."
+  - "Slož řadu ABCD zleva doprava. Pod ni dej hromádku: dole A, na něj B, C a nahoru D."
+  - Do tabulky zapiš tři tipy na pořadí písmen. Z řady ber vždy dopis úplně vlevo. Dopisy pokládej nad řadu zleva doprava.
+  - ✅ Z hromádky ber vždy horní dopis. Dopisy pokládej vpravo vedle ní. Zapiš výsledky. Pak slož a doruč hromádku BDAC, dole je B.
+rows: [Pošta, Můj tip, Výsledek]
+variants: [Řada ABCD, Hromádka ABCD, Hromádka BDAC]
+reason: Před A v řadě nic neleží, proto odejde první. Na hromádce ho přikryly další dopisy, takže musí počkat, až je odebereš. Vyšel ti tip? I v řadě aut u mýtné brány jede první to vpředu.
+help: Uvolněte na stole místo 60 × 30 cm. Po stříhání ukliďte nůžky.
 challenges:
-  - "Buď pošťák. Nech diváka tipnout, co doručíš jako první. Ukaž mu to."
-  - "O kolik míst se posunul A mezi výsledky?"
-  - "Přesuň poslední příchozí dopis na začátek. Tipni, o kolik míst se posune při doručení z řady i z hromádky. Ověř."
+  child: Najdi v tabulce místo dopisu A. O kolik míst se liší mezi řadou a hromádkou ABCD? A mezi oběma hromádkami?
+  teen: Začni jen s A a B. Z řady i z hromádky doruč jeden dopis. Pak přidej C a D vpravo a navrch. Tipni obě pořadí a ověř je.
+easier: Roznes hromádku rodině. Ber dopisy shora. Kdo dostane poštu poslední?
+next: Umí krabice vydat jednu kostku a ostatní nechat čekat?
 how: 🛠️ Rozjeď svou poštu
-why: 💡 Sleduj, kdo čeká nejdéle
+why: 💡 Sleduj, kdo komu překáží
 test: 🧪 Zapiš pořadí doručení
 improve: 🚀 Zkus změnit příchody
 gap: Dopisy

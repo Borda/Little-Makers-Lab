@@ -1,28 +1,54 @@
 title: Cucumber juice
-question: 🔮 Predict – Which slice will leave a larger puddle?
+question: 🔮 Predict – Will there be more juice under a slice with salt or without?
 materials:
   - item: 🪴 6 slices from one cucumber
-    detail: 5 mm
-  - item: 🥄 3 equal pinches of salt
+    detail: 5 mm each
+  - item: 🧂 3 equal pinches of salt
+    detail: in the bowl
 tools:
   - item: 🥏 6 matching dry saucers
-  - item: 🔪 Knife, board and fork
-  - item: 🕒 Clock and 🖊️ pencil
+  - item: 🔪 Cutting board and knife for an adult
+  - item: 🕒 Stopwatch, ✏️ pencil and 🥣 small bowl
 steps:
-  - 🧑 An adult cuts 6 adjacent slices. On a level table, make pairs, each slice on its own saucer.
-  - In each pair, leave the left slice A unsalted. Sprinkle one pinch on the right slice B.
-  - ⏳ 🧑 An adult watches the 15 min. Then look at the top of the slices. Lift them with a clean fork and check the saucer. Which has more juice?
-  - Choose a pair for a puzzle. ✅ For every pair, write what you see under A and B – dry, drops or puddle. Did your prediction match?
-rows: [Pair, A unsalted, B salted]
+  - 🧑 An adult cuts 6 slices. Put each on a saucer. Make 3 pairs, one behind the other.
+  - Salt the right slices, one pinch each. Leave the bowl on the right. Do not touch your eyes; wash your hands.
+  - ⏳ Time 15 min. Lift the slices by the edge, unsalted ones first. What is under them?
+  - Draw the marks in the table. ✅ Where is there more juice? No tasting, and wash your hands.
+rows: [Pair, No salt, With salt]
 variants: ["1", "2", "3"]
-reason: Salt dissolves on the cut and makes a salty layer. Water from the cucumber cells moves into it, so slice B gets wetter. Salted cucumber in a salad does the same.
-help: Do the cutting. Skip if sensitive. No tasting. If liquid spills, stop and wipe it up.
+reason: Salt dissolves in the juice on the cut. Water from the cucumber then moves out to where it is saltier, so it is often wetter there. Was your guess right? What is under salted cucumber in a bowl?
+help: Only you cut; put the knife away. Call the time. Wipe up spills. Skip if allergic to cucumber. Bin the slices.
 challenges:
-  - Find a puddle under your chosen slice.
-  - Which column has more puddles?
-  - 🧑 Swap sides for pair three. Guess and compare after 15 min.
+  young: Gently bend a slice without salt and with salt. Which is softer?
+  child: Put two pinches on a new slice. How big is the puddle now?
+  teen: Swap salt for sugar. Guess, then compare after 15 min.
+easier: Take just two slices. Salt one and lift both after 15 min.
+next: Salt changed the cucumber. What will air do to apples?
 how: 🛠️ Set up pairs
 why: 💡 Find the water's source
 test: 🧪 Compare the juice
 improve: 🚀 Improve the comparison
-gap: Thickness of both slices
+gap: Look under the slices after
+construction:
+  - [
+      "Make the pairs",
+      "🧑 An adult cuts the slices and takes the knife away. Put each slice in the middle of a saucer. Two saucers side by side are a pair. Do you have three pairs, one behind the other?",
+    ]
+  - [
+      "Salt the right slices",
+      "Take a pinch of salt between your thumb and first finger. Scatter it over the whole right slice. Do the same in the other pairs. Leave the bowl on the right to mark the salt. Wash and dry your hands. Are the left slices free of salt?",
+    ]
+  - [
+      "Wait and lift a slice",
+      "Start the stopwatch. After 15 min hold the left slice by its green edge and lift it straight up. Look at the saucer. Then put the slice back and lift the right one. What do you see under each?",
+    ]
+  - [
+      "Draw the mark",
+      "Find the picture that looks like your saucer. Dry has a ring, drops have dots, a puddle has a solid patch. Row 1 is for the pair furthest from you. Does every saucer have its mark?",
+    ]
+checks:
+  - ["Wet under the unsalted slice too", "That is fine, a cut cucumber is wet. Compare which saucer has more juice."]
+  - [
+      "No puddle anywhere after 15 min",
+      "That is a result too, so write it down. Put the slices back and look again in 15 min.",
+    ]

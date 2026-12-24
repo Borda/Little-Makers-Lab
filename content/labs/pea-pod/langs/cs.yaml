@@ -1,44 +1,49 @@
 title: Hrášek v lusku
-question: 🔮 Odhadni – Kde drží hrášky u lusku?
+question: 🔮 Odhadni – Kde zůstanou hrášky, když lusk otevřeš na dvě půlky?
 materials:
   - item: 🪴 3 plné lusky zahradního hrachu
 tools:
-  - item: 🥏 Talíř a ✏️ tužka
+  - item: ✏️ Tužka a 🥏 talíř
     alternative: prkénko místo talíře
   - item: 🔍 Lupa
     detail: když potřebuješ
 steps:
-  - 🧑 S dospělým vyber čistý lusk. U stolu si ho prohlédni. Kde se stýkají jeho dvě poloviny? Tipni počet pasažérů.
-  - Nad talířem palci rozevři šev od špičky. Hrášky nech uvnitř.
-  - 🔍 U každého hledej krátkou stopku ke stěně. Zapiš počet hrášků a viditelných spojů.
-  - ✅ Stejně prozkoumej další dva lusky. Porovnej počty.
-rows: [Lusk, Hrášků, Spojů]
+  - 🧑 S dospělým dej na talíř tři čisté plné lusky. Tipni, kolik hrášků zůstane na horní a na dolní půlce.
+  - Stiskni špičku prvního lusku, až šev praskne. Od ní pomalu roztáhni obě půlky. Hrášky nech uvnitř.
+  - Polož otevřený lusk na talíř. Ke každému hrášku najdi krátkou stopku.
+  - ✅ Za každý hrášek nakresli tečku do sloupce jeho půlky. Stejně prozkoumej další dva lusky.
+rows: [Lusk, Horní půlka, Dolní půlka]
 variants: [První, Druhý, Třetí]
-reason: Krátká stopka je spoj se stěnou lusku. Tudy dostává rostoucí hrášek vodu a živiny.
-help: Použijte čisté lusky jedlého hrachu. Bez ochutnávání. Tuhý lusk vyměňte za jiný.
+reason: Každý hrášek visí na stopce. Stopky rostou z obou půlek, proto hrášky zůstaly na obou. Vyšel ti tip? Stopka vede z lusku vodu a živiny, a tak hrášek roste. Suchá fazole má po ní jizvičku.
+help: Vyberte jedlý hrách, ne okrasný. Hrášky nepatří do pusy, malé dítě by je mohlo vdechnout. Zůstaňte u něj.
 challenges:
-  - Ukaž držadlo hrášku.
-  - Který lusk má nejvíc viditelných spojů?
-  - Tipni lepší výhled na spoje. Počítej v témže lusku shora a z boku.
+  young: Najdi nejmenší hrášek. Ukaž jeho stopku.
+  child: O kolik hrášků se liší půlky? Porovnej tři lusky.
+  teen: Tipni, odkud uvidíš víc stopek. Počítej v jednom lusku shora a z boku.
+easier: Otevři jen jeden lusk a počítej hrášky nahlas.
+next: Hrášek visí na stopce. Kde má mandarinka šťávu?
 how: 🛠️ Rozevři lusk
-why: 💡 Pochop spoj
-test: 🧪 Porovnej lusky
+why: 💡 Pochop stopku
+test: 🧪 Porovnej půlky
 improve: 🚀 Prozkoumej hrášek
 gap: Počet lusků ke zkoumání
 construction:
   - [
-      "Připrav tři lusky",
-      "🧑 S dospělým vyber tři čisté plné lusky jedlého zahradního hrachu. Na stole je polož vedle sebe na talíř. Neochutnávej je. Dva odlož na později.",
-    ]
-  - [
       "Najdi špičku a šev",
-      "Otoč první lusk stopkou doleva. Najdi špičku na pravém konci. Od ní přejeď prstem po hraně lusku. Nahmatáš šev, kde se obě poloviny stýkají?",
+      "Lusk má na jednom konci čepičku a na druhém špičku. Po obou hranách vede šev. Přejeď po jednom prstem od špičky. Cítíš rýhu?",
     ]
   - [
-      "Pootevři lusk",
-      "Nad talířem podepři lusk prsty zespodu. U špičky polož palce po obou stranách švu a jemně je odtáhni od sebe. Když je lusk tuhý, vyměň ho.",
+      "Stiskni špičku",
+      "Drž lusk nad talířem. Kousek od špičky polož na jednu hranu ukazovák a na druhou palec. Stiskni je k sobě, až šev praskne. Tuhý lusk vyměň.",
     ]
   - [
-      "Rozevři obě poloviny",
-      "Posouvej palce podél švu ke stopce. Polož lusk vnitřkem vzhůru na talíř. Hrášky nech na místě. Vidíš mezi nimi a okrajem malé stopky? Můžeš si vzít lupu.",
+      "Roztáhni půlky",
+      "Každou rukou chyť u špičky jednu půlku. Pomalu je táhni od sebe směrem k čepičce. Hrášků se nedotýkej.",
     ]
+  - [
+      "Najdi stopky",
+      "Polož lusk vnitřkem vzhůru na talíř. Ukaž na hrášek a najdi stopku, která ho drží. Pak ukaž na další. Počítej i malé hrášky. Pomůže ti lupa.",
+    ]
+checks:
+  - ["Hrášek vypadl", "Najdi na stěně prázdnou stopku. Přidej tečku k této půlce."]
+  - ["Stopky jsou uprostřed", "Lusk praskl na opačné hraně. Hrášky spočítej jako jindy."]

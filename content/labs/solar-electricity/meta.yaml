@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: solar-electricity
 views:
-  preview: { position: [24, -8, 36], target: [0, 0, 0.4], scale: 18.5, size: [1440, 890] }
-  lab: { position: [24, -6, 37], target: [0, 0, 0.4], scale: 20.5, size: [1440, 750] }
+  preview: { position: [-5.6, -15, 36], target: [-5.6, 0, 0.4], scale: 23, size: [1440, 890] }
+  lab: { position: [-5.6, -15, 36], target: [-5.6, 0, 0.4], scale: 25, size: [1440, 750] }
 minutes: 15
-age: 6–12
+age: 7–12
+next: dimming-display
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A · B · C
+caption: 10 cm
 comparison: drawings/coverage.svg

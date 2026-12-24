@@ -3,25 +3,28 @@ question: 🔮 Predict – How does the oval change as markers close in?
 materials:
   - item: 📄 1 sheet of A4 paper
   - item: 🧶 Thin non-stretch string
-    detail: about 30 cm
+    detail: 35 cm
 tools:
   - item: 🖊️ 2 thin capped markers
-    detail: same, under 1 cm
+    detail: flat, under 1 cm
   - item: ✏️ Pencil
   - item: 📏 Ruler
+    detail: 30 cm
+  - item: ✂️ Scissors
 steps:
-  - Mark point pairs on a line, 8, 5 and 2 cm apart, same midpoint. Predict the shape.
-  - 🧑 Ask an adult to tie the loop 22 cm round (11 cm flat) and hold the markers upright 8 cm apart.
-  - Slip the loop on the markers, pull it taut with an upright pencil and trace. Repeat for other pairs.
-  - ✅ Measure the widest points along and across the line. Record both and check your guess. Pick a racing track.
-rows: [Gap (cm), Along (cm), Across (cm)]
-variants: ["8", "5", "2"]
-reason: The points under the markers are the foci. The loop keeps its length, so the closer the foci, the more circular the oval. Planets orbit on ovals like these.
-help: Hold markers caps up. Stop if they move. Keep the loop from toddlers.
+  - On a line, mark points 4, 3 and 1 cm from the middle on both sides. Guess.
+  - Mark 22 cm on the string. Put the marks together and tie a knot. Lay the loop round the outer points. Stand the markers there. A helper holds them.
+  - Pull the loop taut towards you with an upright pencil and trace half an oval. Turn the paper and trace the other half. Repeat with the points 6 and 2 cm apart.
+  - ✅ Measure the ovals along the line and across the middle. Check your guess.
+rows: [Gap (cm), Along (mm), Across (mm)]
+variants: ["8", "6", "2"]
+reason: Close foci under the markers stay almost equally far from the pencil, so it draws nearly a circle. Distant foci stretch the oval. Was your guess right? Pegs and rope mark out flower beds too.
+help: A friend or you can hold the markers. Stop if they move. Keep the loop from toddlers.
+easier: A younger helper runs a finger round the tracks and picks one for a race.
+next: What will the string draw if you leave it only one point?
 challenges:
-  - Run a finger round the track.
-  - How much do the widths differ at an 8 cm gap?
-  - Use the same loop at 2 and 5 cm. Guess and measure the length minus width.
+  child: How much do the lengths along and across differ for each oval?
+  teen: Try points 2 cm from the middle. First guess both sizes of the oval.
 how: 🛠️ Prepare the loop
 why: 💡 Find the foci
 test: 🧪 Measure ovals
@@ -29,18 +32,39 @@ improve: 🚀 Try more
 gap: Loop length
 construction:
   - [
-      "Mark three pairs",
-      "Lay the A4 sheet landscape. Draw a horizontal line in the middle and mark its centre. On each side, mark points 4 cm, 2.5 cm and 1 cm away.",
+      "Mark the points",
+      "Lay the paper landscape. Draw a horizontal line 20 cm long in the middle and mark its centre. Put the ruler's zero there. Mark points 4 cm, 3 cm and 1 cm from the centre. Do the same on the other side.",
     ]
   - [
-      "Tie a loop",
-      "🧑 An adult ties the string ends together. Lay the loop flat on the ruler, gently taut. The bends should be 11 cm apart. If not, the adult slides the knot. The loop is 22 cm round.",
+      "Measure the string",
+      "Stretch the string along the ruler. Leave a spare piece at both ends. Use a marker to make two marks on the string, 22 cm apart. Then put the cap back on the marker.",
     ]
   - [
-      "Slip the loop on",
-      "🧑 An adult stands the markers caps up on the outer points, 8 cm apart. Lower the loop over them. The adult holds both upright from above.",
+      "Tie the knot",
+      "Put both marks together and hold them. Pass both ends together through a loop and tighten the knot at the marks. Trim the ends to 1 cm with scissors. Pulled flat, the loop measures about 11 cm. Is yours slightly different? That is fine, use it for all the ovals.",
     ]
   - [
-      "Tighten string",
-      "Stand the pencil in the loop between the markers and pull towards you, upright. Are all three sides taut just above the paper? Stop if a marker moves.",
+      "Stand the markers",
+      "Lay the loop round the outer points, which are 8 cm apart. Stand the markers inside it, caps up, each with its middle on one point. A helper holds them upright from above.",
+    ]
+  - [
+      "Trace the first half",
+      "Stand the pencil in the loop and pull it towards you until all three sides of the string are straight. The string stays close to the paper. Start on the line beside a marker and guide the pencil in front of the markers to the other end of the line.",
+    ]
+  - [
+      "Turn the paper",
+      "Lift the markers and the loop. Turn the paper so that the finished half is farther from you. Put the loop and markers back on the same points and trace the other half. The two halves join on the line.",
+    ]
+  - [
+      "Measure the oval",
+      "Take the markers away. Measure the oval along the line from edge to edge. Then lay the ruler at right angles to the line through its centre and measure the oval across. Write down both numbers in millimetres. Then draw and measure the ovals from the points 6 cm and 2 cm apart on the same sheet.",
+    ]
+checks:
+  - [
+      "The line wobbles",
+      "The string is slack. Pull the pencil away from the markers until all three sides are straight.",
+    ]
+  - [
+      "The halves do not meet",
+      "The markers stood in a different place. Put their middles back on the points and trace that half again.",
     ]

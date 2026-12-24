@@ -2,27 +2,29 @@ title: Barevná losovačka
 question: 🔮 Odhadni – Která barva povede po deseti tazích? Nebo to bude remíza?
 materials:
   - item: 📄 1 bílá čtvrtka A4
-    alternative: kus čtvrtky 12 × 12 cm
+    alternative: kus čtvrtky 12 × 18 cm
   - item: 🛍️ 1 neprůhledný papírový sáček
-    detail: s místem na ruku i kartičky
+    detail: asi 14 × 14 cm, vejde se do něj ruka
 tools:
   - item: 📏 1 pravítko
   - item: ✂️ Jedny nůžky pro dospělého
   - item: 🖊️ 2 fixy
     detail: – modrý a červený
 steps:
-  - 🧑 U stolu popros dospělého, ať vystřihne 4 stejné čtverce o straně 6 cm.
+  - 🧑 Popros dospělého, ať vystřihne 4 stejné čtverce o straně 6 cm.
   - Na dva nakresli modrý kruh, na dva červený trojúhelník. Až uschnou, dej je do sáčku.
-  - Vyber svůj tým podle barvy. Před každým tahem kartičky dobře promíchej. Vytáhni naslepo jednu kartičku, udělej čárku u její barvy a kartičku vrať.
-  - ✅ Po 10 čárkách v řádku porovnej výsledek s tipem. Zkus ještě dvě stejná kola.
-rows: [Kolo, Modrá, Červená]
+  - "Ke kolu nakresli tip: kruh, trojúhelník, nebo =. Rukou kartičky promíchej. Poslepu jednu vytáhni."
+  - Udělej čárku u její barvy. Kartičku vrať a zamíchej. ✅ Po 10 čárkách porovnej výsledek s tipem. Zahraj tři kola.
+rows: [Kolo a tip, Modrá, Červená]
 variants: ["1.", "2.", "3."]
-reason: Kartičku vždy vrátíš, takže v sáčku jsou zase dvě a dvě. Obě barvy mají proto stejnou šanci. Sáček si ale nepamatuje minulé tahy, a tak pět a pět vyjde jen někdy.
-help: Vystřihněte kartičky a odložte nůžky. Pomozte počítat čárky. Ohnutou kartičku před dalším tahem vyměňte.
+reason: Vyšel ti tip? Kartičku vždy vrátíš, takže v sáčku jsou zase dvě a dvě a obě barvy mají stejnou šanci. Sáček si minulé tahy nepamatuje, a tak pět a pět vyjde jen někdy. Ani kostka si nepamatuje minulý hod.
+help: Vystřihněte kartičky a odložte nůžky. Pomozte s počítáním. Ohnutou kartičku vyměňte.
 challenges:
-  - Po desátém tahu ohlas čárky obou týmů.
-  - Hoď 10× mincí. Je rozdíl stran větší, nebo menší než u barev?
-  - Tipni nové vedení. Vyřaď trojúhelník. Zopakuj tři kola po 10 tazích s vracením.
+  young: Zahraj čtvrté kolo. Co se proti třetímu změnilo?
+  child: O kolik čárek se barvy lišily v každém kole? Najdi největší rozdíl.
+  teen: Vyřaď jeden trojúhelník. Tipni a zahraj tři kola po 10 tazích. O kolik se barvy liší teď?
+easier: Vytáhni jen pět kartiček, každou vrať. Která barva má víc čárek?
+next: Dvě barvy měly stejnou šanci. Co dvě strany mince?
 how: 🛠️ Postav losovačku
 why: 💡 Pochop šance
 test: 🧪 Vyzkoušej tři kola

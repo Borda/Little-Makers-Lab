@@ -1,44 +1,51 @@
 title: Paralaxa s tužkou
-question: 🔮 Odhadni – Kdy guma zdánlivě poskočí nejvíc?
+question: 🔮 Odhadni – Vystřídej oči a guma na tužce poskočí. U které značky nejdál?
 materials:
-  - item: 🟤 Kousek modelíny
+  - item: 🟤 Modelína
+    detail: kulička 3 cm
   - item: 🟨 Papírová páska
+    detail: 6 kousků po 5 cm
 tools:
-  - item: ✏️ 1 tupá tužka s gumou
+  - item: ✏️ Tupá tužka s gumou
     alternative: fix s víčkem
-  - item: 📏 Pravítko 30 cm, metr, 📚 knihy
+  - item: 📏 Pravítko 30 cm, metr, ✏️ tužka na psaní
+  - item: 📚 Knihy, 🪑 stůl aspoň 110 cm
 steps:
-  - Zasaď tužku gumou vzhůru do modelíny. Sedni si s očima ve výšce gumy.
-  - 🧑 Popros o pravítko na knihách 90 cm od očí ve výšce gumy. Vyznač místa 25, 40 a 55 cm od očí.
-  - Tipni skoky a vyber cílový dílek. Dej tužku na první značku proti středu pravítka. Bez hnutí hlavou střídavě zavírej oči. Kde vidíš gumu?
-  - ✅ Na pravítku spočítej centimetry mezi oběma dílky. Zapiš skok a zkus další značky. Pravítko ani židli neposouvej.
-rows: [Od očí, Můj tip (cm), Skok (cm)]
+  - Zapíchni tupou tužku do modelíny gumou vzhůru.
+  - 🧑 Popros o pravítko na knihách, 90 cm od hrany stolu. Páskou vyznač 25, 40 a 55 cm od hrany.
+  - Postav tužku na 25 cm. Do tabulky napiš tip na skok. Opři bradu o pěst, oči ve výšce gumy.
+  - ✅ Nehýbej hlavou. Zakryj dlaní jedno oko a řekni číslo nad gumou. Zakryj druhé a řekni nové. Od většího odečti menší a zapiš skok. Zkus další značky.
+rows: [Od hrany, Můj tip (cm), Skok (cm)]
 variants: [25 cm, 40 cm, 55 cm]
-reason: Každé oko se dívá na gumu z jiného místa, a proto ji vidí proti jinému dílku. Čím blíž tužka je, tím víc se pohledy rozcházejí a skok je větší. Tomu se říká paralaxa. Stejně se měří vzdálenost hvězd.
-help: Upevněte pravítko na knihy. Metr držte dál od obličeje. Při nepohodlí skončete.
+reason: Každé oko se dívá odjinud, proto vidí gumu u jiného čísla. Čím blíž guma stojí, tím víc se oba pohledy rozcházejí a skok roste. Vyšel ti tip? Je to paralaxa. Stejně poskočí i prst před oknem. Měří se tak vzdálenost hvězd.
+help: Přilepte pravítko na knihy. Metr držte dál od obličeje. Při nepohodlí skončete.
+easier: Mladší dítě střídavě zakrývá oči a ukazuje, kam guma skočila.
+next: Dva pohledy posunuly gumu. Dva směry najdou tebe.
 challenges:
-  - Předveď skok gumy bez dotyku. Ukaž dílky.
-  - O kolik cm se liší největší a nejmenší skok?
-  - Tipni skok při 50 cm. Neměň pravítko ani židli. Změř a porovnej výsledek s 55 cm.
+  child: O kolik centimetrů se liší tvůj největší a nejmenší skok?
+  teen: Přidej značku 30 cm. Tipni skok a změř ho. O kolik se liší od skoku na 25 cm?
 how: 🛠️ Připrav tužku a stupnici
 why: 💡 Pochop zdánlivý skok
 test: 🧪 Porovnej tři skoky
 improve: 🚀 Zkus jinou vzdálenost
-gap: Od očí k pravítku
+gap: Od hrany stolu k pravítku
 construction:
   - [
       "Postav tužku",
-      "Z modelíny udělej nízký podstavec s plochým dnem. Zapíchni do něj tupou tužku gumou vzhůru. Pusť ji. Když se naklání, rozšiř podstavec.",
+      "Kuličku modelíny přitiskni ke stolu, ať má ploché dno. Zapíchni do ní tupou tužku gumou vzhůru. Pusť ji. Když se naklání, přitlač modelínu kolem ní.",
     ]
   - [
-      "Urči výšku pravítka",
-      "Sedni si s očima ve výšce gumy. 🧑 Dospělý odměří po stole 90 cm od místa pod očima, daleko od obličeje. Tam na sebe položí knihy až do výšky gumy.",
-    ]
-  - [
-      "Upevni stupnici",
-      "🧑 Dospělý přilepí pravítko napříč na přední stranu knih, čísly k tobě. Páska nesmí zakrýt rysky. Podívej se, jestli je stupnice ve výšce gumy.",
+      "Připrav pravítko",
+      "Natrhej 6 kousků pásky, každý 5 cm. Postav tužku vedle knih. 🧑 Dospělý přidává knihy, až jsou o kousek výš než guma. Pravítko přilepí zepředu ve výšce gumy. Páska nezakrývá čísla.",
     ]
   - [
       "Vyznač tři místa",
-      "Od stejného začátku odměř po stole směrem ke středu pravítka 25, 40 a 55 cm. Místa označ páskou. Postav tužku na první značku. Míříš na střed stupnice?",
+      "Polož metr od hrany stolu k pravítku. Čelo knih má být na 90 cm. Páskou označ 25, 40 a 55 cm. Všechny značky lep v jedné přímce proti číslu 15.",
     ]
+  - [
+      "Najdi správnou výšku",
+      "Postav střed modelíny na značku 25 cm. Sedni si proti ní a opři bradu o pěst u hrany stolu. Oči máš nad hranou. Guma míří na čísla pravítka.",
+    ]
+checks:
+  - ["Guma míří vedle pravítka", "Posuň hlavu na tu stranu, kam guma utekla. Zkontroluj obě oči."]
+  - ["Guma míří pod pravítko", "Sniž hlavu, opři bradu jen o plochou ruku. Míří nad pravítko? Dej pěst na knihu."]

@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="130" viewBox="0 0 600 130">
-  <title>From scattered droplets to an unbroken band of oil</title>
-  <rect x="3" y="3" width="594" height="124" rx="19" fill="#e8f4f1"/>
-  <path d="M53 29v70q0 11 74 11t74-11V29m199 0v70q0 11 74 11t74-11V29" fill="#b9e2ec" stroke="#244e5e" stroke-width="5"/>
-  <ellipse cx="127" cy="29" rx="74" ry="16" fill="#f7fcfc" stroke="#244e5e" stroke-width="5"/>
-  <ellipse cx="474" cy="29" rx="74" ry="16" fill="#f7fcfc" stroke="#244e5e" stroke-width="5"/>
-  <path d="M57 63q70 26 140 0v34q0 9-70 9t-70-9zm347 0q70 26 140 0v34q0 9-70 9t-70-9z" fill="#77b6c8"/>
-  <g fill="#ffd180" stroke="#775323" stroke-width="2.5">
-    <circle cx="73" cy="75" r="6"/><circle cx="88" cy="61" r="5"/><circle cx="110" cy="83" r="8"/><circle cx="157" cy="86" r="7"/><circle cx="177" cy="72" r="5"/><circle cx="138" cy="68" r="5"/><circle cx="181" cy="94" r="4"/><circle cx="86" cy="93" r="4"/><circle cx="135" cy="96" r="3"/>
-    <path d="M405 55q69 22 138 0v14q-69 25-138 0z"/>
-    <ellipse cx="474" cy="55" rx="69" ry="12"/>
-  </g>
-  <circle cx="302" cy="46" r="24" fill="#fffdf3" stroke="#285b77" stroke-width="5"/>
-  <path d="M302 32v14l11 6M243 88h105" fill="none" stroke="#285b77" stroke-width="5" stroke-linecap="round"/>
-  <path d="m345 77 19 11-19 11z" fill="#285b77"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 70" stroke-linecap="round" stroke-linejoin="round">
+  <title>Small drops rise slowly, large drops rise faster</title>
+  <path d="M6 18H90V64H6Z" fill="#8CCBE6"/>
+  <path d="M6 8V64H90V8" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M7.2 18H88.8" fill="none" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="20" cy="55" r="2.8" fill="#F9C445" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M20 49.2L20 42.2M16.61 47.15L20 42.2L23.39 47.15" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <circle cx="48" cy="55" r="2.8" fill="#F9C445" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M48 49.2L48 42.2M44.61 47.15L48 42.2L51.39 47.15" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <circle cx="76" cy="55" r="2.8" fill="#F9C445" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M76 49.2L76 42.2M72.61 47.15L76 42.2L79.39 47.15" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <path d="M126 18H210V64H126Z" fill="#8CCBE6"/>
+  <path d="M126 8V64H210V8" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M127.2 18H208.8" fill="none" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="147" cy="54" r="7.5" fill="#F9C445" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M147 44.5L147 23.5M143.6 28.45L147 23.5L150.4 28.45" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <circle cx="189" cy="54" r="7.5" fill="#F9C445" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M189 44.5L189 23.5M185.6 28.45L189 23.5L192.4 28.45" fill="none" stroke="#066E69" stroke-width="2.6"/>
 </svg>

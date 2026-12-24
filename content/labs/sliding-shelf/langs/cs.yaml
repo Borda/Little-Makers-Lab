@@ -1,50 +1,67 @@
 title: Výsuvná police
-question: 🔮 Odhadni – Zůstane police vodorovná, i když ji vysuneš a klesne?
+question: 🔮 Odhadni – Co udělá figurka, když její police sjede z knih na stůl?
 materials:
-  - item: 📦 Pevná zavřená krabice
-    detail: výška aspoň 12 cm
-  - item: 📦 Karton 2 mm
-    detail: 2 pásy 8 × 6 cm a díl 13 × 6 cm
-  - item: 🟨 Pružná textilní páska
+  - item: 📦 Zavřená krabice
+    detail: vysoká aspoň 12 cm
+  - item: 📦 Tenký karton
+    detail: třeba od cereálií, 20 × 17 cm
+  - item: 📄 Šablona, 🟨 páska a 🟩 lepidlo
 tools:
-  - item: ✂️ Nůžky
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
+  - item: 📚 Dvě stejné knihy
+    detail: silné asi 3 cm
+  - item: 🧸 Malá lehká figurka
+  - item: ✂️ Nůžky, 📏 pravítko a ✏️ tužka
 steps:
-  - ↪️ Na delším dílu ohni 5 cm do pravého úhlu. Krabici přilep ke stolu.
-  - 📏 Vyznač čáry na krabici 4 a 10 cm od stolu, na polici 1 a 7 cm odspodu.
-  - 🧑 🟨 Pásy přilep k čárám. Mezeru 5 mm na každém konci přelep shora i zdola.
-  - Na stůl nakresli čáry 4, 6 a 8 cm od krabice. Prstem podepři přední okraj police, až jsou její záda nad první čárou. 🧑 Dospělý změří výšku zadního a předního kraje. Zopakuj to u dalších čar.
-rows: [Mezera, Zadní (cm), Přední (cm)]
-variants: [4 cm, 6 cm, 8 cm]
-reason: Pásy mají stejnou délku i sklon. Stěna police zůstává svislá. Vyšel tip?
-help: Přidržte díly při lepení a pomozte změřit výšky od stolu. Prsty mimo spoje. Při odlepení zastavte.
+  - Nalep šablonu na karton. ✂️ Vystřihni tři díly a ohni je po čárkách. Z modrého slep polici.
+  - 🟨 Přilep pásy na záda police. Postav ji na knihu a druhé konce přilep na krabici.
+  - Zvedni polici na dvě knihy. Vyber místo pro 🧸 figurku. Tipni, jak vysoko nad knihou bude přední okraj.
+  - 📏 Změř to od knihy. Pak knihy po jedné vytahuj, spouštěj polici a měř znovu. Dole měř od stolu. ✅ Zapiš.
+rows: [Pod policí, Můj tip (cm), Přední okraj (cm)]
+variants: [2 knihy, 1 kniha, Jen stůl]
+reason: Stejně dlouhé pásy drží záda police nahoře i dole. Otáčejí se spolu, takže police zůstala rovná. Vyšel ti tip? Najdeš doma lampu na dvou ramenech?
+help: Při stříhání zůstaňte poblízku. Na polici patří jen lehká figurka. Když se páska odlepí, pokus zastavte.
 challenges:
-  - "Tipni, kde je police nejníž."
-  - "Porovnej výšky okrajů u čáry 6 cm."
-  - "🧑 Předek při 5 cm. Tipni a změř stejný kraj od stolu."
+  child: Posuň figurku až k přednímu okraji. O kolik milimetrů okraj klesne?
+  teen: Posuň zelený pás na krabici o 2 cm níž. Kam se nakloní police?
+easier: Neměř. Jezdi s figurkou z patra do patra a sleduj ji.
+next: Pásy se kývaly spolu. Co dvě brčka na střídačku?
 how: 🛠️ Sestav polici
 why: 💡 Pochop pohyb police
-test: "🧪 Vyber patro obchodu"
+test: 🧪 Sjeď s figurkou o patro
 improve: 🚀 Vylepši pokus
-gap: Vodorovná mezera mezi stěnami
+gap: Výška knih
 construction:
   - [
-      "Ohni polici",
-      "Vystřihni dva pásy 8 × 6 cm a díl 13 × 6 cm. Na něm odměř od krátkého kraje 5 cm a ohni ho napříč do pravého úhlu. Zbývajících 8 cm tvoří záda police.",
+      "Vystřihni tři díly",
+      "Šablonu nalep na tenký karton a nech ji zaschnout. Vystřihni modrou polici 20 × 5 cm a dva pásy 13 × 5 cm. Čárky nestříhej, to jsou ohyby.",
     ]
   - [
-      "Vyznač čtyři spoje",
-      "Krabici přilep ke stolu. Na její stěnu nakresli čáry 4 a 10 cm od stolu. Na zádech police měř odspodu 1 a 7 cm. Horní plocha police směřuje od krabice.",
+      "Ohni oba pásy",
+      "Přejeď čárky tužkou podle pravítka. Pás otoč barvou nahoru. Na obou koncích ohni 2 cm dolů. Vznikne nízký mostek se dvěma oušky.",
     ]
   - [
-      "Přilep oba pásy",
-      "🧑 Dospělý drží pásy u čar na krabici. Mezi kratším krajem každého pásu a stěnou nech 5 mm. Mezeru přelep shora i zdola pružnou páskou, aby se spoj ohýbal.",
+      "Slep polici",
+      "Ohni modrý díl po třech čárkách pořád stejným směrem, barvou ven. Na ouško se šikmými čarami dej lepidlo. Zasuň ho pod polici až do rohu a přitiskni k zádům. Postav polici na stůl a pusť ji. Udrží se sama?",
     ]
   - [
-      "Připoj záda police",
-      "🧑 S dospělým spoj dolní pás s dolní čárou na polici a horní s horní. Zase nech 5 mm a přelep shora i zdola. Podepři přední okraj prstem. 💡 Mají pásy různý sklon? Zkontroluj obě dvojice čar. Na každé stěně mají být 6 cm od sebe.",
+      "Přilep pásy na polici",
+      "Polož polici zády nahoru. Zelené ouško patří na zelené pole, oranžové na oranžové. Ohyb leží přesně na horním okraji pole a ouško míří ke spodnímu kraji zad. Přelep jen ouška. Ohyb nech volný, ať se hýbe.",
     ]
-craft_title: Police, dva pásy a měrky
+  - [
+      "Nakresli čáry",
+      "Krabici přilep ke stolu. Na její stěnu nakresli čáry 5 cm a 11 cm nad stolem. Další čáru nakresli na kousek pásky na stole, 7 cm od krabice. Za ní budou stát knihy.",
+    ]
+  - [
+      "Připoj polici ke krabici",
+      "Polož jednu knihu za čáru. Na obě volná ouška nalep pásku. Polici postav na knihu a jednou rukou ji drž. Oranžový ohyb přilož k dolní čáře, zelený k horní. Ouška ohni dolů a pásku přitiskni. Ohyb zůstane volný.",
+    ]
+  - [
+      "Jezdi mezi patry",
+      "Nadzvedni polici a polož pod ni druhou knihu. Postav na ni figurku a změř přední okraj. Pak polici jednou rukou podrž a druhou vytáhni horní knihu. Polici spusť na spodní knihu a znovu změř. Stejně sjeď až na stůl.",
+    ]
+checks:
+  - [Police se naklání, "Změř čáry. Na krabici musí být 6 cm od sebe. Ohyby přilep přesně na ně."]
+  - [Police nedosedne, "Páska drží ohyb. Odlep ji a přelep jen ouško pod ohybem."]
+craft_title: Police a dva pásy
 craft_link: Šablona
-craft_hint: Obkresli tři díly. Dlouhý ohni po čárkované čáře. Na záda přenes dvě plné čáry pro pásy. Na krabici přilož měrku nulou ke stolu. Úzkým proužkem zkontroluj každou mezeru 5 mm. Před lepením ho vyndej.
+craft_hint: Nalep celý list na tenký karton. Stříhej po plném obrysu a ohýbej po čárkách, barvou ven. Šrafované ouško natři lepidlem. Oranžové a zelené pole na polici ukazují, kam přilepíš ouška pásů.

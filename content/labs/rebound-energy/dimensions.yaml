@@ -4,3 +4,8 @@ scale_width: 5
 ball_diameter: 6
 release_heights: [60, 80]
 ball_offset: 11
+# Free space between the wall and the ball, so the hand and the ball do not touch it.
+wall_gap: 5
+strip: [5, 2.5]
+# Example guesses. Their upper edges mark the heights.
+guess_heights: [30, 24, 18]

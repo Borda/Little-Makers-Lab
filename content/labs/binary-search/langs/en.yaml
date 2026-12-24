@@ -1,24 +1,26 @@
 title: Halving the search
-question: 🔮 Predict – How many cards will you turn over to find your number?
+question: 🔮 Predict – How many of 7 sorted cards will you turn over to find your number?
 materials:
-  - item: 📄 7 opaque cards
-    alternative: thick paper scraps
+  - item: 📄 1 opaque sheet of A4 card
+    alternative: 7 blank cards
 tools:
   - item: ✏️ 1 pencil
     alternative: coloured pencil
+  - item: ✂️ 1 pair of scissors for an adult
 steps:
-  - 🧑 With an adult, copy the numbers in the picture, one per card. On a table, sort them from left to right, smallest first. Turn each face down in place.
-  - "Find 3. Write your guess. Turn over the middle card. A match? Stop. Pick your own secret number for another round."
-  - Want a smaller number? Keep only the cards on the left. Larger? Keep only those on the right. Slide the rest away. Reveal the new middle. Repeat until you find a match.
-  - ✅ Record how many cards you turned over. Compare with your guess. Reset the whole row face down. Try 15 and then 7 the same way.
-rows: [Find, My guess, Turns]
+  - "Write 1, 3, 4, 7, 10, 12 and 15 on 7 cards. Sort them from the left, smallest first. 🧑 An adult checks the order. Turn them face down in place."
+  - "Write a guess for each table row. Find 3: turn over the middle card. As many cards lie left as right."
+  - "Found it? Stop. Want a smaller number? Keep the left cards in the row. Larger? Keep the right ones. Slide the rest forwards. Turn over the new middle and repeat."
+  - "✅ Count the face-up cards and note the number. Reset the whole row face down. Find 15, then 7."
+rows: [Find, My guess, Turned over]
 variants: ["3", "15", "7"]
-reason: The row is sorted, so each card you turn over rules out about half of the cards left. So 7 cards need at most 3 turns. A dictionary lookup works the same way.
-help: Check the order. Cards mixed up? Pause and rebuild the row.
+reason: The row is sorted, so a face-up card shows which side to search. The other side drops out. 7 cards leave 3, then 1. So you need at most 3 turns. Was your guess right? You search a dictionary like this.
+help: Cut 7 cards of 5 × 8 cm beforehand. Mixed up? Help sort them again.
 challenges:
-  - "Be a detective. Point to where you’ll uncover the first clue."
-  - "What was the difference in flips between finding 3 and finding 15?"
-  - "Predict the difference for 15. Reset the same row and search left to right, one card at a time."
+  child: Reset the row face down. Pick another number. How many turns apart are it and 3?
+  teen: Reset the row face down. Find 15 card by card from the left. Guess and test how many turns this differs from halving.
+easier: Lay only cards 1, 3 and 4 face down. Find number 4.
+next: You halve cards. Now halve the options by asking!
 how: 🛠️ Build a row of cards
 why: 💡 Understand halving
 test: 🧪 Test three numbers

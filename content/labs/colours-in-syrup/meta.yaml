@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: colours-in-syrup
 views:
-  preview: { position: [11, -34, 17], target: [0, 0, 4], scale: 18, size: [1440, 880] }
-  lab: { position: [6, -32, 13], target: [0, 0, 4], scale: 17, size: [1440, 760] }
-minutes: 35
+  preview: { position: [-7, -34, 15], target: [0, 0, 4], scale: 21, size: [1440, 880] }
+  lab: { position: [-7, -34, 13], target: [0, 0, 4.1], scale: 21, size: [1440, 760] }
+minutes: 50
 age: 10–12
+next: hydraulic-lift
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 mm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

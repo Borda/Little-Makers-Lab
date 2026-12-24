@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="108" viewBox="0 0 400 108">
-<g stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans, sans-serif" font-weight="bold">
-<path d="M39 54h320m-320 42h320" stroke="#B5CCD3" stroke-width="3"/>
-<path d="M101 76h62m-9-8 9 8-9 8m147-8h-62m9-8-9 8 9 8" fill="none" stroke="#087A76" stroke-width="5"/>
-<text x="111" y="41" font-size="25" fill="#1B62A1" stroke="none">¼</text><text x="268" y="41" font-size="25" fill="#1B62A1" stroke="none">¼</text>
-<text x="47" y="83" font-size="24" fill="#153449" stroke="none">1</text><text x="194" y="83" font-size="24" fill="#153449" stroke="none">2</text><text x="335" y="83" font-size="24" fill="#153449" stroke="none">3</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>Layers of syrup next to the turning cup move far, layers by the still wall hardly move; the way back mirrors it</title>
+  <rect x="8" y="12" width="206" height="76" rx="0" fill="#F7DC8A"/>
+  <rect x="8" y="4" width="206" height="9" rx="0" fill="#DCE8EE" stroke="#4A6273" stroke-width="2"/>
+  <rect x="8" y="87" width="206" height="12" rx="0" fill="#BFE3F2" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M38 25L66 25M59.4 20.48L66 25L59.4 29.52" fill="none" stroke="#066E69" stroke-width="3.6"/>
+  <path d="M38 41.5L104 41.5M97.4 36.98L104 41.5L97.4 46.02" fill="none" stroke="#066E69" stroke-width="3.6"/>
+  <path d="M38 58L142 58M135.4 53.48L142 58L135.4 62.52" fill="none" stroke="#066E69" stroke-width="3.6"/>
+  <path d="M38 74.5L180 74.5M173.4 69.98L180 74.5L173.4 79.02" fill="none" stroke="#066E69" stroke-width="3.6"/>
+  <rect x="286" y="12" width="206" height="76" rx="0" fill="#F7DC8A"/>
+  <rect x="286" y="4" width="206" height="9" rx="0" fill="#DCE8EE" stroke="#4A6273" stroke-width="2"/>
+  <rect x="286" y="87" width="206" height="12" rx="0" fill="#BFE3F2" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M462 25L434 25M440.6 29.52L434 25L440.6 20.48" fill="none" stroke="#066E69" stroke-width="3.6"/>
+  <path d="M462 41.5L396 41.5M402.6 46.02L396 41.5L402.6 36.98" fill="none" stroke="#066E69" stroke-width="3.6"/>
+  <path d="M462 58L358 58M364.6 62.52L358 58L364.6 53.48" fill="none" stroke="#066E69" stroke-width="3.6"/>
+  <path d="M462 74.5L320 74.5M326.6 79.02L320 74.5L326.6 69.98" fill="none" stroke="#066E69" stroke-width="3.6"/>
+  <path d="M250 20V84" fill="none" stroke="#B9CDD5" stroke-width="2.4"/>
 </svg>

@@ -1,9 +1,12 @@
-# Centimetres. Position the crosses along the long axis.
-map: [23, 10, 0.035]
+# Centimetres. The map is an A4 sheet on its side with cross B in the middle.
+map: [29.7, 21, 0.035]
 sheet: [7, 7, 0.05]
 foot_spacing: 4
 foot_diameter: 2
-site_centres: [-7, 0, 7]
-craters: [[-9, 2], [-5, -2], [2, 2]]
+site_centres: [-8, 0, 8]
+craters: [[-10, 2], [-6, -2], [2, 2]]
 crater_diameter: 3
+start: [0, -6.9]
 expected_contacts: [2, 1, 0]
+# The film turned so that a corner points along the row of crosses.
+turned_contacts: [4, 2, 0]

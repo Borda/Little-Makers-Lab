@@ -2,29 +2,52 @@ title: Magnet and clip
 question: 🔮 Predict – How many layers of card can you lift a paper clip through?
 materials:
   - item: 📦 Thin card
-    detail: 8 × 8 cm
-    alternative: tea box
-  - item: 📎 1 steel paper clip
+    detail: 16 × 12 cm
+    alternative: cereal box
+  - item: 📎 2 steel paper clips
     detail: 5 cm
 tools:
   - item: 🧲 1 ordinary fridge magnet
-    detail: in a solid case, 4 cm across
+    detail: solid case, 4 cm across
   - item: 📏 Ruler, ✏️ pencil and ✂️ scissors
 steps:
-  - "🧑 An adult checks the case. ✂️ Cut two 8 × 4 cm strips. Choose layers for yes/no guesses."
-  - On a wooden table, centre the magnet on the clip. Keep the same face down.
-  - Lift the magnet slowly. ⏳ Does the whole clip stay up for 2 s? Write yes or no. Stop if no.
-  - Lay the clip flat. Centre the magnet on a strip. Lay the strip across the clip. Lift both ends level. Look under the strip from the side. Record the result after 2 s. Repeat with both strips stacked.
-rows: [Layers, My guess, Result]
-variants: [No card, 1 strip, 2 strips]
-reason: Each strip moves the magnet farther away, so it pulls less strongly on the clip. A thick pad under a fridge magnet also increases the gap.
-help: Supervise indoors. No small or strong magnets. Stop if damaged. Keep out of mouths. Suspect a swallowed magnet? Seek medical help now.
+  - "🧑 An adult looks over the magnet case. ✂️ Cut six 8 × 4 cm strips from the card."
+  - Lay one clip on a wooden table. Put the magnet on its middle, fridge side down. Lift it by 5 cm. Does the clip hang?
+  - Write your guess. Lay a strip across the clip and the magnet above its middle.
+  - Lift the strip by both ends. ⏳ Count 2 s. Is the whole clip hanging? Set it down, add a strip under the magnet and repeat. When the clip fails, write the last number that held it.
+rows: [Trial, My guess, Most strips]
+variants: [Trial 1, Trial 2, Trial 3]
+reason: Each strip moves the magnet farther from the clip. It pulls less strongly until it lets go. Was your guess right? A fridge magnet also holds less well through a thick pad.
+help: Supervise indoors. No small or strong magnets. Stop if the case cracks. Keep out of mouths. Suspect a swallowed magnet? Seek medical help now.
 challenges:
-  - "Announce a lift."
-  - "How many layers did it lift through?"
-  - "Predict three lifts. Same gap and position. Wait 2 s."
+  child: Lift two clips together. How many strips apart are the results?
+  teen: Turn the magnet upside down. Guess the new number of strips and test it.
+easier: Use just one strip. A younger friend calls out if the clip hangs.
+next: A magnet pulls across a gap. Can a comb do it too?
 how: 🛠️ Prepare the strips and clip
 why: 💡 Understand the pull
-test: 🧪 Test three setups
+test: 🧪 Test three times
 improve: 🚀 Improve the test
 gap: One strip
+construction:
+  - [
+      "Draw six strips",
+      "📏 Lay the card with its longer side towards you. Divide the longer side into two parts of 8 cm, the shorter into three parts of 4 cm. Hold the ruler still and draw the ✏️ lines. Can you see six equal boxes? Cut them out.",
+    ]
+  - [
+      "Lay a strip across",
+      "Lay the 📎 clip on the table with one end pointing towards you. Lay one strip across it. Do both ends of the clip peep out? Then stand the magnet in the middle of the strip. Leave equal room for your fingers on both sides.",
+    ]
+  - [
+      "Add another strip",
+      "Take the magnet off and put it aside. Lay the new strip exactly on the first one. Put the magnet back and lift all the strips together. Does the clip hold even through six? Write 6 and cut more. Start a new trial with one strip again.",
+    ]
+checks:
+  - [
+      One end of the clip rests on the table,
+      "This lift does not count. Put everything on the table. Set the middle of the magnet above the middle of the clip and try again.",
+    ]
+  - [
+      The clip stays down even without a strip,
+      "Turn the other side of the magnet down. Still nothing? Try another steel clip or another ordinary fridge magnet.",
+    ]

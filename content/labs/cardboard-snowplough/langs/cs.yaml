@@ -1,49 +1,63 @@
 title: Sněžný pluh
-question: 🔮 Odhadni – Kam šikmá radlice pošle sníh?
+question: 🔮 Odhadni – Kam pojedou kuličky, když radlici natočíš šikmo?
 materials:
-  - item: 🛒 Autíčko do šířky 5 cm, rovná kapota
-  - item: 📦 Karton 12 × 5, 9 × 3, 4 × 3 cm
-  - item: 🔩 Rozevírací nýt a malířská páska
-  - item: 📄 List A3 (nebo 2 spojené A4), 3 útržky
+  - item: 📦 Karton
+    detail: 12 × 5, 9 × 3, 5 × 3 cm a zbytek
+  - item: 📄 Šablona, 3 útržky a 🟨 malířská páska
+  - item: 🔩 Rozevírací nýt a 🟩 lepidlo
 tools:
-  - item: ✂️ Nůžky
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
+  - item: 🚗 Auto široké do 5 cm
+    detail: kapota 2–4 cm vysoko
+  - item: ✂️ Nůžky a 🪛 šídlo pro dospělého
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - 🟨 Na kapotu přilep rameno 9 × 3 cm s přesahem 5 cm.
-  - Pásek 4 × 3 cm přehni napůl. 🧑 Dospělý ho snýtuje s ramenem. Svislou půlku přilep za radlici těsně nad stolem.
-  - Narýsuj ulici s osou. Pojmenuj ji. Uprostřed napříč obkresli 3 kuličky z papíru asi 1 cm.
-  - Vyznač polohy na rameni. Přelep spoj. Veď nýt pomalu po ose. ✅ Sečti kuličky celé za každým bokem a vrať je.
+  - Vystřihni ze šablony ulici a tři díly pluhu. Díly nalep na karton a vystřihni.
+  - Přilep rameno na kapotu. Ohni spojku. 🧑 Dospělý ji připevní nýtem. Přilep radlici těsně nad stolem.
+  - Přilep ulici na stůl. Zmačkej tři kuličky a dej je na kolečka.
+  - Natoč spojku na čáru A a přelep ji. Tipni si. Tlač auto pomalu po čáře až na konec ulice. ✅ Spočítej kuličky mimo ulici. Vrať je a zkus B a C.
 rows: [Radlice, Vlevo, Vpravo]
-variants: [Napříč, Levý konec vpředu, Pravý konec vpředu]
-reason: Šikmá radlice tlačí kuličky šikmo, a tak kloužou k jejímu zadnímu konci. Tam padají ze silnice.
-help: Propíchněte karton a zakryjte nožky nýtu páskou. Drobné díly mimo dosah batolat. Radlice drhne? Zastavte.
+variants: [A – napříč, B – levý konec vpředu, C – pravý konec vpředu]
+reason: Šikmá radlice tlačí kuličky dopředu i do strany, a tak kloužou k jejímu zadnímu konci. Vyšel ti tip? Zkus takhle šikmým pravítkem odhrnout drobky ze stolu.
+help: Propíchněte karton a zakryjte nožky nýtu páskou. Nýt i kuličky držte mimo dosah batolat.
 challenges:
-  - Který chodník ochráníš? Kam klouže kulička?
-  - Kdy zbylo v ulici nejmíň kuliček?
-  - Menší úhel na tutéž stranu. Tipni počet venku. Jeď stejně.
-how: 🛠️ Postav silniční pluh
+  child: Polož vedle ulice domek. Která poloha nechá jeho stranu čistou?
+  teen: Natoč čárku napůl mezi A a B. Tipni počet kuliček venku a ověř ho.
+easier: Mladší pomocník mačká kuličky a po každé jízdě je vrací na kolečka.
+next: Pluh hrnul sníh. Co před sebou nahrne ledovec?
+how: 🛠️ Postav sněžný pluh
 why: 💡 Pochop, jak pluh tlačí
 test: 🧪 Vyzkoušej tři polohy
 improve: 🚀 Vylepši pluh
-gap: Šířka silnice
+gap: Šířka ulice
 construction:
   - [
-      "Připevni rameno",
-      "Na kapotě vyznač střed. Vycentruj proužek 9 × 3 cm a posuň ho, aby 5 cm přečnívalo před kapotu. Zbytek přichyť páskou na dvou místech. Na A3 nech za startem 16 cm pro auto. Nýt dej nad začátek osy. Tlač auto ke kuličkám, až nýt dojede na druhý konec osy.",
+      "Vyrob tři díly",
+      "Vystřihni ze šablony radlici, rameno a spojku. Nalep je na karton a znovu vystřihni. Bez tiskárny narýsuj díly i s čárami podle obrázku a ulici 18 × 6 cm na papír.",
     ]
   - [
-      "Ohni spojku",
-      "Na pásku 4 × 3 cm odměř 2 cm od kratšího okraje a udělej rysku napříč. Přehni karton podle rysky do pravého úhlu.",
+      "Přilep rameno",
+      "Vyber auto s rovnou kapotou 2–4 cm nad stolem. Polož rameno doprostřed kapoty. Zelená čára leží na přední hraně kapoty, takže 5 cm trčí dopředu. Přilep ho dvěma proužky pásky. Drží, když za něj lehce zatáhneš?",
     ]
+  - ["Ohni spojku", "Přilož pravítko k přerušované čáře 2 cm od kraje. Ohni kratší část dolů. Drží pravý úhel?"]
   - [
-      "Spoj kartony nýtkem",
-      "🧑 Zasuň spojku pod rameno, ohybem dopředu a svislou půlkou dolů. Dospělý propíchne oba díly uprostřed 6 mm od volných konců. Shora vsune nýt, dole rozevře a přelepí nožky.",
+      "Spoj díly nýtem",
+      "Polož spojku na rameno, ohybem dopředu. 🧑 Dospělý propíchne oba žluté body, 1 cm od konců. Shora vsune nýt, dole rozevře nožky a přelepí je páskou. Zkus spojkou otočit. Má jít ztuha.",
     ]
   - [
       "Přilep radlici",
-      "Přilep svislou půlku doprostřed zadní strany radlice 12 × 5 cm. Kola stojí na stole a pod radlicí zůstane 1 mm. Podle obrázku nastav radlici napříč, pak šikmo na obě strany stejně. Obkresli hranu spojky na rameno. Pro každou jízdu oba díly znovu slep páskou. Drhne? Přilep ji o kousek výš. 💡 Mezeru prověř proužkem papíru.",
+      "Postav auto na stůl. Polož před něj zbytek kartonu a na něj postav radlici. Ohnutou část spojky přilep doprostřed její zadní strany. Karton vytáhni. Pod radlicí zůstane malá mezera.",
     ]
+  - [
+      "Nastav polohu",
+      "Natoč spojku tak, aby její čárka mířila na čáru A. Přelep spojku k rameni proužkem pásky. Pro další polohu pásku odlep, natoč čárku na B nebo C a nalep nový proužek.",
+    ]
+  - [
+      "Připrav jízdu",
+      "Přilep oba krátké konce ulice na stůl. Kuličky mají být velké jako kolečka, 7 cm od začátku. Postav auto tak, aby nýt byl nad začátkem ulice. Tlač ho rovně. Zastav, až je nýt nad druhým koncem. Počítej jen kuličky, které leží celé mimo ulici. Vlevo a vpravo urči při pohledu ve směru jízdy.",
+    ]
+checks:
+  - [Radlice drhne o stůl, Zastav. Odlep radlici. Podlož ji dvěma kousky kartonu a přilep ji výš.]
+  - [Radlice se za jízdy otočila, Vrať čárku na místo. Přelep spojku novou páskou a jízdu zopakuj.]
 craft_title: Sněhová služba
-craft_link: Ulice
-craft_hint: Vystřihni silnici. Obkresli ji podélně na A3 se startem 16 cm od kraje. Odlož ji. Dokresli osu a kolečka. Vystřihni domy. Do oken nakresli sousedy. Domy dej vlevo a vpravo mimo list. Vyber dům. Jak pošleš sníh na druhou stranu?
+craft_link: Šablona
+craft_hint: Vystřihni ulici, radlici, rameno, spojku a domek. Na karton nalep jen radlici, rameno a spojku. Přerušovaná čára na spojce je ohyb. Do bílého proužku napiš jméno své ulice.

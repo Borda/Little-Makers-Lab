@@ -1,82 +1,95 @@
-title: Opakující bagr
-question: 🔮 Odhadni – Jak dopadne stejná jízda podruhé, když řídí děrovaný pásek?
+title: "Opakující bagr"
+question: "🔮 Odhadni – U kterého řádku děrovaného pásku bagr upustí kuličku?"
 materials:
-  - item: 📦 Krabice 14 × 11 × 9 cm, karton, páska
-  - item: 📎 6 spojek s nožkami přes 2 cm, brčko
-  - item: 📄 Papírová kulička 2 cm, 💧 studená voda
-  - item: 📄 Tvrdý papír, miska, šablona (volitelná)
+  - item: 📦 Krabice asi 14 × 11 × 10 cm
+  - item: 📄 Šablona, čtvrtka A4 a 📦 pevný karton
+  - item: 🔩 6 nýtků s nožkami 2 cm
+  - item: 🟨 Páska, 🟩 lepidlo, 💧 studená voda
+  - item: 📄 Papírová kulička 2 cm
 tools:
   - item: 🧴 4 stejné stříkačky 10 ml bez jehly
-  - item: 🌀 2 těsné hadičky po 35 cm, 🍽️ tác
-  - item: ✂️ Nůžky, 📏 pravítko, 📐 úhloměr
-  - item: ✂️ Děrovačka, 🖍️ fix
+  - item: 🌀 2 hadičky 35 cm, uvnitř 4 mm
+  - item: 🍽️ Tác 40 × 28 cm, 🥣 miska, 🥤 brčko
+  - item: ✂️ Nůžky, 📏 pravítko, 🖊️ fix
+  - item: 🪛 Šídlo pro dospělého, 🕳️ děrovačka
 steps:
-  - "Pojmenuj skládku. Na tácu vrať A0 B0. Vlož kuličku do lopaty, pásek I do čtečky."
-  - Po řádcích nastav A a pak B. Díra znamená 1, plné místo 0.
-  - Vrať bagr, kuličku a pásek na start. Zopakuj stejný pásek.
-  - ✅ Zkus dvakrát i pásek II s dírou B2. U obou zapiš polohy a počet zásahů.
-rows: [Pásek, Polohy po řádcích, V misce ze 2]
-variants: [I, II, Rozdíl]
-reason: Díry určují tvoje kroky. Když je čteš ve stejném pořadí, bagr zopakuje pohyby. Díry ve štítcích také řídily tkalcovský stav.
-help: S vodou určitě pomozte. Udělejte otvory, naplňte a zapojte hadičky. Při odporu nebo úniku zastavte. Prsty mimo klouby.
+  - "🧑 Dospělý propíchne křížky na dílech. Postav bagr a čtečku. Proděruj pásky I a II."
+  - "Nastav A i B na 7 ml. 🥤 Brčkem zasuň kuličku k zadní stěně lopaty. Vyplň do tabulky tři tipy."
+  - "Dej do okna řádek 1 pásku I. Nastav A, potom B. Díra znamená 3 ml, plné místo 7 ml."
+  - "Posuň pásek nahoru na další řádek. ✅ Zapiš, kde kulička vypadla, a odsuň ji brčkem. Po řádku 4 nalož a jeď znovu I, pak II."
+rows: [Jízda, Můj tip, Vypadla u řádku]
+variants: [Pásek I, Pásek I znovu, Pásek II]
+reason: "Pásek drží kroky v pořadí, a tak je bagr zopakuje. Když se díra přesune, pohyb přijde jindy. Vyšel ti tip? Tkalcovský stav hledal díry kolíčky."
+help: "S vodou pomozte a zkontrolujte spoje. Propíchněte 13 děr. Při odporu nebo úniku přestaňte. Prsty mimo klouby."
 challenges:
-  - "Ohlas zásah misky."
-  - "Ve kterém řádku se kroky liší?"
-  - "Tipni zásahy z A0 B0 s dírou B2. Stejná miska."
-how: 🛠️ Sestav bagr a čtečku
-why: 💡 Pochop opakování
-test: 🧪 Přečti dva pásky
-improve: 🚀 Vylepši pásek
-gap: Stopy
+  teen: "Proděruj pásek III. Kulička má vypadnout až u řádku 4. Tipni si díry a ověř to."
+easier: "Mladší pomocník posouvá pásek a hlásí: „Díra u A!“"
+next: "Kroky držely díry. Zvládnou to i hrbolky na válečku?"
+how: "🛠️ Sestav bagr a čtečku"
+why: "💡 Pochop opakování"
+test: "🧪 Pusť tři jízdy"
+improve: "🚀 Vylepši pásek"
+gap: "Kroky pro"
 construction:
   - [
-      "Vyznač čtyři osy",
-      "Obkresli rameno ze šablony na pevný karton nebo narýsuj pásek 17 cm. První křížek dej 5 mm od konce doprostřed šířky. Od něj měř po ose 7 cm, 7,5 cm a 16 cm. Vystřihni pásek. 🧑 Popros dospělého o otvory. Mezi dvěma prostředními musí zbýt pevný můstek.",
+      "Připrav díly",
+      "Díly ze šablony vystřihni nahrubo. Rameno, páčku a čtyři poutka nalep na karton, lopatu na čtvrtku. Pak je vystřihni přesně. Pásek si nech na krok 12. Nemáš tiskárnu? Narýsuj díly podle obrázků 1 až 3. Dno lopaty je 50 × 50 mm, boční stěny jsou vzadu vysoké 20 mm a vpředu 6 mm. Máš rameno, páčku, lopatu a čtyři poutka?",
+    ]
+  - [
+      "Označ krabici",
+      "Postav krabici předkem doprava. Měrku srovnej s předním dolním rohem a přenes oba křížky. Nakresli pásy a kabinu. 🧑 Dospělý propíchne šídlem všech 13 křížků. Do každé díry zkus nýtek. Točí se volně?",
     ]
   - [
       "Slož lopatu",
-      "Kolem dna 5 × 5 cm nech tři stěny vysoké 1,5 cm. Vystřihni celý tvar. Ohnuté stěny spoj páskou v rozích. Na vnější bok přilep svislé ouško podél zadní hrany. Dolní křížek leží v rohu u dna, horní 2,5 cm nad ním. 🧑 Dospělý propíchne oba křížky. Horní je nad stěnou.",
+      "Ohni tři stěny nahoru a přelep rohy. Zvenku přilož páčku na stěnu s křížkem. Spodní díry dej na sebe a páčku přilep vedle nich. Kouká páčka nad stěnu?",
     ]
   - [
-      "Spoj klouby",
-      "Přilep krabici na tác. 🧑 Dospělý udělá otvor u horního předního rohu boku. Sem připni první otvor ramene. Druhý konec spoj s dolní dírou ouška. Ústí míří ke krabici. Rozevři nožky volně a přelep je. Kývni lopatou. 💡 Drhne? Zkontroluj, zda páska nespojuje rameno s lopatou.",
+      "Naplň ovladač",
+      "Ovladač je stříkačka, kterou budeš tlačit. Na tác dej misku s vodou. Zasuň píst, ponoř špičku a nasaj 10 ml. Otoč špičku nahoru a vytlač bubliny. Nasaď hadičku a tlač, až teče jen voda. Ponoř její konec a znovu nasaj 10 ml.",
     ]
   - [
-      "Přidej ouška",
-      "Na dvě stříkačky u bagru vystřihni čtyři kartonová ouška. 🧑 Dospělý propíchne jejich volné konce. Jedno ouško přilep páskou na bok válce. Červenou měrkou ze šablony srovnej střed dírky 1,45 cm od špičky. Druhé přilep k plochému konci pístu. Zopakuj na druhé stříkačce. Píst musí volně klouzat.",
+      "Připoj válec",
+      "Válec je stříkačka, která pohne bagrem. Zasuň jeho píst. Pod vodou nasuň hadičku na špičku. Stlač ovladač na 7 ml. Ve válci budou asi 3 ml. Je tam bublina? Zopakuj krok 4. Stejně připrav druhý okruh. Označ je A a B. 🧑 Dospělý zkontroluje spoje.",
     ]
   - [
-      "Upevni válce",
-      "🧑 Dospělý udělá otvor 1 cm za a 6,5 cm pod kloubem krabice. Sem připni válec A, jeho píst na 7 cm. Na opačné straně připni válec B na 7,5 cm a píst nahoru na ouško lopaty. Na spojky mezi díly navlékni kousky brčka. Shora zkontroluj odstup obou os válců 2 cm od středu ramene. Nožky volně rozevři a přelep.",
+      "Připni rameno",
+      "Vylij misku a utři tác. Krabici na něj přilep. Rameno připni k její horní díře a k dolní díře páčky. Obě prostřední díry jsou blíž krabici. Ústí lopaty míří ke krabici. Hlavičky nýtků máš u sebe. Vzadu nožky volně rozevři a přelep. Víko krabice nech otevřené. Drhne lopata? Odlep pásku, která chytla rameno i páčku.",
     ]
   - [
-      "Zkus pohyb nasucho",
-      "Přilož střed úhloměru nebo stupnice na kloub krabice. Nulu srovnej se stolem. Zvedni rameno z −25° přes −11° na +3°. Zkus v každé poloze lopatu od +25° do −20° vůči rameni. 💡 Píst na dorazu? Zastav. S dospělým ověř otvory a polohu oušek.",
+      "Přilep poutka",
+      "Na každý válec přilep jedno poutko. Horní konec poutka srovnej s horní hranou válce. Dírka je dole, 15 mm od špičky. U válce A je poutko za ním, u válce B před ním. Křidélka otoč svisle. Pásku omotej dvakrát. Píst se musí volně hýbat.",
     ]
   - [
-      "Označ a naplň",
-      "Vrať rameno na −25° a dno vodorovně. 🧑 Dospělý označí oba písty u okraje válců. Nad tácem uvolní obě stříkačky a natáhne vodu. Otočí špičky vzhůru a vytlačí vzduch i přebytek vody po rysky. Vrátí spojky do stejných otvorů. Zkontroluj dno. 💡 Bublina? Nech dospělého plnění zopakovat.",
+      "Připni válce",
+      "Válec A patří před rameno, válec B za něj. Poutko A připni na dolní díru krabice, poutko B na rameno blíž k lopatě. Volné poutko dej před druhou prostřední díru ramene. Poslední připni za horní díru páčky. Hlavičky nýtků máš zase u sebe a nožky přelepíš.",
     ]
   - [
-      "Propoj okruhy",
-      "Označ zbývající dvě stříkačky A a B. To jsou ovladače. 🧑 Dospělý naplní každý vodou a nasadí hadičku. Vytlačí vodu hadičkou, dokud neteče bez bublin. V ovladači nechá 7 ml. Plný konec napojí na stejnou značku u bagru. 💡 Hadička se láme? Zastav a nech dospělého uvolnit oblouk.",
+      "Přilep táhla",
+      "Oba ovladače přilep k tácu páskou u špičky, stupnice zůstane vidět. Ukazují 7 ml. Lopatu polož dnem na tác. Volná poutka přilož k táhlům pístů tam, kde právě jsou. Písty se nesmí pohnout. Každé poutko omotej páskou dvakrát. Leží dno pořád na tácu?",
     ]
   - [
-      "Označ výšku A",
-      "Poloha pro plnění ještě není start. Tlač pomalu na A. 🧑 Popros dospělého, aby z boku měřil úhel ramene vůči stolu. Při −11° udělej na pístu u okraje válce rysku A0. Při +3° označ A1. Vrať A na A0. Dno se při pohybu ramene smí naklonit spolu s ním.",
+      "Zkus oba pohyby",
+      "Prsty drž mimo klouby. Pomalu stlač A na 3 ml a vrať ho na 7 ml. Pak totéž udělej s B. A zvedá rameno. B přiklápí lopatu. Jde píst ztuha nebo kape voda? Přestaň a zavolej dospělého.",
     ]
   - [
-      "Označ lopatu B",
-      "Přilož střed stupnice na kloub lopaty. Nulu namiř podél ramene ke krabici. Při +25° míří ústí pod rameno. Označ B1. Stiskni B, až ústí stoupne na −20° nad rameno. Označ B0. Při A1 B1 obkresli na tácu misku pod ústím. Vrať A0 B0. 💡 Měříš od stolu? Pro B se nula hýbe s ramenem.",
+      "Slož čtečku",
+      "Z kartonu vystřihni podklad 80 × 50 mm a dvě lišty 9 × 50 mm. Ze čtvrtky vystřihni dva kryty 80 × 18 mm. Lišty nalep na kraje podkladu. Kryty nalep jen na lišty, jeden nahoru a druhý dolů. Mezi kryty zbude okno 14 mm. Projede pod nimi pásek široký 60 mm?",
     ]
   - [
-      "Slep čtečku",
-      "Vystřihni kryt z tvrdého papíru 8 × 5 cm a stejný kartonový podklad. 🧑 Popros dospělého, aby uprostřed krytu vyřízl okno 6 × 1,3 cm. Na podklad přilep dvě kartonové lišty dlouhé 5 cm. Nech mezi nimi 6,2 cm. Kryt přilep jen k lištám. Nahoře i dole nech průchod.",
+      "Narýsuj tři pásky",
+      "Ze čtvrtky vystřihni tři pásky 60 × 120 mm. Podle šablony, nebo pravítkem, vyznač řádek 1 na 30 mm od horního kraje a další vždy o 20 mm níž. Čísla patří doprostřed, křížky 12 mm od bočních krajů, vlevo pro A, vpravo pro B. Pásky označ I, II a III. Pásek III si nech na vylepšení.",
     ]
   - [
-      "Proděruj dva pásky",
-      "Obkresli dvakrát pásek 6 × 12 cm. Očísluj řádky 3, 5, 7 a 9 cm od horního kraje. A je 1 cm zleva, B 1 cm zprava. 🧑 Dospělý proděruje na obou A3 a A4. Na I přidá B3, na II místo ní B2. Vsuň pásek zdola jedničkou napřed. 💡 Vidíš dva řádky? Posuň číslo doprostřed okna.",
+      "Proděruj pásky I a II",
+      "Zakroužkuj křížky, kde má podle obrázku být díra. Zasuň kraj pásku do děrovačky. Zespodu zkontroluj, že v otvoru vidíš zakroužkovaný křížek. Druhý otvor děrovačky musí být mimo pásek. Pak stiskni. Má každý pásek čtyři díry?",
     ]
-craft_title: Bagr, čtečka a pásek
-craft_link: Šablona
-craft_hint: Přenes křížky. Stěny ohni po čárkách. Na oba pásky přenes kroužky A. Vpravo vyber jen kroužek se značkou svého pásku.
+  - [
+      "Nauč se číst řádek",
+      "Zkoušej zatím bez kuličky. Pásek I vsuň zdola pod kryty, řádkem 1 napřed. Číslo 1 posuň doprostřed okna. Vlevo u A je plné místo, proto A nech na 7 ml. Vpravo u B je díra, proto stlač B na 3 ml. Pak vrať B na 7 ml a pásek vytáhni.",
+    ]
+checks:
+  - ["Poutko klouže", "Osuš táhlo. Polož lopatu na tác, ovladač dej na 7 ml a poutko přelep pevněji."]
+  - ["Číslo v okně je uříznuté", "Posuň pásek, až uvidíš celé číslo řádku. Teprve pak čti díry."]
+craft_title: "Rameno, lopata, poutka a pásek"
+craft_link: "Šablona"
+craft_hint: "Rameno, páčku a poutka nalep na karton, lopatu na čtvrtku. Stěny ohni po čárkách, šipka ukazuje ústí. Měrku přilož k přednímu dolnímu rohu krabice. Pásek přenes i s křížky třikrát na čtvrtku."

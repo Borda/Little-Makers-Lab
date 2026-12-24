@@ -1,16 +1,16 @@
 # 🌬️ Paper pinwheel
 
-Compare how many turns a marked blade makes when you blow towards the same rotor from the front, at an angle and from the side. The [DiscoverE pinwheel activity](https://discovere.org/engineering-activities/curious-george-pinwheel/) uses alternating corners on a paper square and an eraser-mounted drawing pin to explore the direction and force of moving air. This card fixes the distance and puff duration so children can focus on the direction. The [BC Hydro lesson](https://schools.bchydro.com/activities/energy/lets-make-a-pinwheel) also recommends enlarging the paper hole slightly for free rotation.
+Blow at the same paper rotor from the front, at an angle and from the side, and watch what a large dot on one blade does. The [DiscoverE pinwheel activity](https://discovere.org/engineering-activities/curious-george-pinwheel/) uses alternating corners on a paper square and an eraser-mounted drawing pin to explore the direction and force of moving air. This card fixes the distance and puff duration so children can focus on the direction. The [BC Hydro lesson](https://schools.bchydro.com/activities/energy/lets-make-a-pinwheel) also recommends enlarging the paper hole slightly for free rotation.
 
 ## 🧰 Setup and trial
 
-Estimated material cost is under CZK 30 from spare paper and a drawing pin. Reuse a ruler, rounded-tip scissors and a pencil with an intact full-size eraser. An adult mounts the pin so its point is embedded and checks that the paper clears the eraser without leaving the pin loose. Keep the pin and assembly away from toddlers, following the [CPSC small parts guidance](https://www.cpsc.gov/id/Safety-Education/Toys). Use a still indoor space with room beyond the sides of the rotor.
+Estimated material cost is under CZK 30 from spare paper, tape and a drawing pin. Reuse a ruler, rounded-tip scissors and an unsharpened pencil with an intact full-size eraser. The child draws, cuts, rolls and tapes the four marked tips one after another, so nobody has to hold loose tips while an adult works with the point. An adult then pierces the taped centre, circles the pin to widen the hole and pushes it into the side of the eraser. The point stays embedded and the paper keeps a 2 mm gap. Choose a pin with a point of about 8 mm, because a longer one can pass through a thin eraser. Keep the pin and assembly away from toddlers, following the [CPSC small parts guidance](https://www.cpsc.gov/id/Safety-Education/Toys). Use a still indoor space with room beyond the sides of the rotor.
 
-Count marked-blade passes during the same two-second interval for each direction. Keep the starting blade position, distance, height and strength of the puff as similar as possible. Hand-held angles and puff strengths are approximate. Repeat the comparison before calling a close result. If the count is hard to follow, repeat with gentler puffs for all three angles.
+The child can run the test alone. The face stays still and the pencil turns between the fingers, so the mouth stays 20 cm from the centre in all three positions. Blow for two seconds and record whether the dot stands, circles or blurs into a ring. Wait until the rotor stops before the next puff. Puff strength and the angle are approximate, so repeat a close result. If the dot always blurs, use gentler puffs in all three positions. Counting aloud from the end of the puff until the rotor stops gives a number to compare. The card does not name a winner.
 
 ## 📐 Geometry
 
-The model shows the paper blades, shaft and eraser at working scale. The model measured 7.49 cm cuts with a 1 cm stop from the centre, about 0.17 cm of running clearance and 0.52 cm of shaft inside the eraser. All three aiming positions (0°, 45°, 90°) are 20 cm from the axis. The curved blade mesh depicts an approximate paper envelope. Rotation, the effect of puff direction and family use require a physical trial.
+The model rolls each quarter of the sheet about its own cut edge, so the lengths on the paper stay true. It measured 7.49 cm cuts that stop 1 cm from the centre, a roll 3.07 cm wide, about 0.17 cm of running clearance and 0.52 cm of the pin inside the eraser. All three aiming positions (0°, 45°, 90°) are 20 cm from the axis. The profile of the roll is an estimate, and the tape is drawn flat. Rotation, the effect of puff direction, the visibility of the dot and family use require a physical trial.
 
 ## 🔬 Checked science
 
@@ -19,6 +19,7 @@ The model shows the paper blades, shaft and eraser at working scale. The model m
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Crank propeller*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Paper pinwheel* and revise the construction steps.
 - **v1.2** — Add checked-science sources and clarify the cutting and the lift-and-wind reason.
 - **v1.1** — Shorten the English text to fit the printable layout.

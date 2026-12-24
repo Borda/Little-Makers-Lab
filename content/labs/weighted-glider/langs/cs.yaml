@@ -1,43 +1,75 @@
 title: Kluzák s posuvnou zátěží
-question: 🔮 Odhadni – Klesne kluzák strměji, když posuneš zátěž ke špičce?
+question: 🔮 Odhadni – S kuličkou na které značce doletí kluzák nejdál?
 materials:
   - item: 📄 1 list papíru A4
-  - item: 🟨 Kousek lepicí gumy
-    detail: kulička asi 7 mm
+  - item: 🟤 Kulička plastelíny
+    detail: široká 1 cm
 tools:
   - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - ↪️ Přelož list podélně a rozevři ho. Oba rohy na jednom krátkém konci ohni ke skladu.
-  - ↪️ List zavři rohy dovnitř. Odklop obě křídla vodorovně, sklady veď 2 cm nad hřbetem.
-  - 📏 Na spodní hřbet vyznač od špičky 4, 8 a 12 cm. Přimáčkni kuličku na první značku.
-  - 🧑 Dospělý zkontroluje, že je pokoj prázdný. Vypusť kluzák lehce, od pasu a vodorovně. Klesá zvolna, či strmě? Ze stejného místa zkus obě další značky.
-rows: [Od špičky, Můj tip, Klesání]
-variants: [4 cm, 8 cm, 12 cm]
-reason: Zátěž u špičky posune dopředu bod, kde by se kluzák vyvážil na prstu. Těžší přední část táhne dolů, a proto kluzák klesá strměji.
-help: Uvolněte dráhu. Házej jen bez lidí a zvířat před sebou. Lepicí guma nepatří do úst.
+  - ↪️ Přelož list podélně a rozevři ho. Oba rohy ohni ke skladu. Šikmé hrany ohni ke skladu ještě jednou.
+  - ↪️ Zavři list. Obě křídla ohni 2 cm nad spodní hranou a narovnej je.
+  - 📏 Dole vyznač 4, 12 a 20 cm od špičky. Na 4 cm přimáčkni kuličku. Zapiš tipy.
+  - 🧑 Dospělý uvolní dráhu. Stůj u tužky na zemi. Když před tebou nikdo není, pošli kluzák lehce a rovně od pasu. Změř dolet chodidly. Zkus i další značky.
+rows: [Značka, Můj tip, Chodidla]
+variants: [4 cm, 12 cm, 20 cm]
+reason: Kulička u špičky posune dopředu bod, kde kluzák vyvážíš na prstech. Vzduch zvedá křídla až za ním, a proto nos klesne a kluzák letí dolů strměji. Vyšel ti tip? Najdi takový bod i na lžíci.
+help: Uvolněte asi 5 m dráhy. Kluzák létá, jen když před ním nejsou lidé ani zvířata. Plastelína nepatří do úst.
 challenges:
-  - Nakresli dráhu rukou z boku.
-  - Kolikrát vypustíš stejnou dráhu?
-  - Tipni klesání při 6 cm. Vrať start, pusť stejně od pasu.
+  child: Přidej značku 8 cm. Tipni, kam se její dolet zařadí.
+  teen: Ohni zadní kraje křídel o kousek nahoru. Která značka vyhraje teď? Tipni a ověř.
+easier: Mladší pomocník ukáže místo, kde kluzák poprvé dosedl.
+next: Kluzák naklonila kulička. Draka naklání uzel na šňůrce.
 how: 🛠️ Slož kluzák
 why: 💡 Pochop rovnováhu
-test: 🧪 Tipni nejmírnější sestup
+test: 🧪 Změř nejdelší let
 improve: 🚀 Vylepši pokus
-gap: Výška hřbetu
+gap: Výška trupu
 construction:
   - [
-      "Přelož list a rohy",
-      "Přelož list A4 po délce a znovu ho rozevři. Oba rohy na jednom krátkém konci slož ke středové čáře. Hrany se mají uprostřed setkat.",
+      "Přelož list",
+      "Polož list A4 na šířku. Přelož spodní dlouhou hranu na horní a uhlaď sklad. List zase rozevři. Vidíš uprostřed rovný sklad?",
+    ]
+  - [
+      "Ohni dva rohy",
+      "Vlevo bude špička. Oba levé rohy ohni ke skladu a uhlaď je. Hrany se uprostřed setkají a nepřekrývají se.",
+    ]
+  - [
+      "Ohni šikmé hrany",
+      "Obě šikmé hrany ohni ke skladu ještě jednou. Pevně je uhlaď nehtem. Je špička ostrá a uprostřed?",
+    ]
+  - ["Zavři kluzák", "Zvedni spodní polovinu a přilož ji na horní. Ohnuté rohy se schovají dovnitř. Sklad je teď dole."]
+  - [
+      "Narýsuj čáru",
+      "Od spodní hrany odměř na dvou místech 2 cm. Spoj značky čárou podle pravítka. Kluzák otoč a čáru narýsuj i z druhé strany.",
     ]
   - [
       "Vyklop křídla",
-      "Zavři list podél středového skladu s rohy schovanými uvnitř. Na obou stranách veď sklad křídla 2 cm nad spodním hřbetem. Křídla vyklop do roviny.",
+      "Přední křídlo ohni po čáře dolů. Kluzák otoč a ohni i druhé. Pak obě křídla zvedni do roviny. Pruh dole je trup. Vypadá kluzák zepředu jako písmeno T?",
     ]
   - [
-      "Vyznač tři polohy",
-      "Přilož nulu pravítka ke špičce. Po spodním hřbetu odměř 4, 8 a 12 cm. Udělej tři dobře viditelné značky, abys mohl zátěž přemístit.",
+      "Vyznač tři místa",
+      "Přilož nulu pravítka ke špičce. Na spodní hraně trupu udělej značky na 4, 12 a 20 cm. Otoč kluzák a vyznač je i z druhé strany.",
     ]
   - [
-      "Přimáčkni zátěž",
-      "Uválej kuličku lepicí gumy širokou asi 7 mm. Přitiskni ji zespodu na značku 4 cm přes obě strany skladu. Zkontroluj, že jsou křídla stejně vysoko.",
+      "Přimáčkni kuličku",
+      "Uválej kuličku širokou 1 cm. Nasaď ji zespodu na značku 4 cm. Stiskni ji z obou stran, ať drží trup jako kleště. Zatřes kluzákem. Drží?",
     ]
+  - [
+      "Najdi rovnováhu",
+      "Podepři obě křídla těsně u trupu špičkami ukazováčků. Druhý obrázek ukazuje kluzák zepředu. Posouvej prsty, dokud kluzák nezůstane rovně. Kam se bod posune, když kuličku přendáš na 20 cm?",
+    ]
+  - [
+      "Pošli kluzák",
+      "Kuličku vrať na 4 cm. Polož tužku na zem jako start. Drž trup vždy mezi 12 a 20 cm. Když je dráha prázdná, pošli kluzák od pasu lehce a rovně.",
+    ]
+  - [
+      "Změř dolet",
+      "Všimni si, kde se kluzák poprvé dotkl země. Od tužky klaď patu ke špičce a počítej chodidla. Každou značku zkus třikrát a zapiš prostřední číslo.",
+    ]
+checks:
+  - [
+      "Padá střemhlav u všech značek",
+      "Ohni zadní kraje obou křídel o kousek nahoru. Nech je tak a začni všechny lety znovu.",
+    ]
+  - ["Zatáčí a kácí se na bok", "Srovnej křídla. Zepředu mají být obě stejně vysoko."]

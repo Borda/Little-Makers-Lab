@@ -1,26 +1,30 @@
 title: Mystery object
-question: 🔮 Predict – How many questions will it take to identify a secretly chosen piece?
+question: 🔮 Predict – How many questions will find the toy a friend is thinking of?
 materials:
-  - item: 📄 1 A4 sheet of paper
-tools:
-  - item: 🧱 3 large pieces
-    detail: a ball, a cube and a long block
+  - item: 📄 2 A4 sheets of paper
+    detail: for two maps
   - item: ✏️ Pencil
+tools:
+  - item: 🧱 Cube, long block, soft ball
+    detail: about 5 cm
+  - item: 🧸 Teddy
+    detail: as the fourth toy
 steps:
-  - Look at all 3 pieces. Write “Is it a sphere?” and draw arrows for YES and NO.
-  - Draw the ball at YES. At NO write “Is it a cube?” and add arrows to the cube (YES) and long block (NO).
-  - "A friend or an adult picks a piece in secret. Guess the question count. Ask from the top and follow the YES or NO arrows. Choose a secret object for when you swap roles."
-  - ✅ Point to the answer, check it and record the question count. Try the other two pieces.
-rows: [Secret piece, My guess, Questions]
+  - "Put the ball, cube and long block low on a wide sheet. In the table, guess how many questions will find each toy."
+  - At the top write “Is it the ball?”. Draw a YES arrow to the ball and a NO arrow a little way aside.
+  - At the NO arrow write “Is it the cube?”. Draw a NO arrow to the long block and a YES arrow to the cube.
+  - ✅ A friend thinks of a toy and says only yes or no. Ask from the top; run your finger along the arrows. Write the question count. Play until the table is full. Toys may repeat.
+rows: [Secret toy, My guess, Questions]
 variants: [Ball, Cube, Long block]
-reason: Each answer sends you along one branch. At the end, one possibility remains.
-help: Choose large pieces without loose parts. Help write the questions. If the child plays alone, pick a piece in secret.
+reason: YES rules out the cube and long block, so the ball is left. NO rules out only the ball, so you ask on. Was your guess right? “Can it fly?” rules out some animals too.
+help: Choose large toys without small or loose parts. If the child plays alone, you secretly pick the toy.
+easier: Start with just the ball, the cube and a single question.
+next: Questions found the toy. Can they name a leaf?
 challenges:
-  - "Play a tracker. After each answer, point to the arrow you’ll follow."
-  - "How many more questions find the cuboid than the ball?"
-  - "Predict the counts if you ask about the cube first. Use the same three objects and work down both maps."
+  child: "How far apart are the ball and long block counts? Swap roles and check."
+  teen: "Add the teddy. Guess the highest question count if the first question splits the toys into pairs. Test a new map."
 how: 🛠️ Build a question map
 why: 💡 Understand branching
-test: 🧪 Try three mystery pieces
+test: 🧪 Find the secret toys
 improve: 🚀 Improve the map
 gap: Sheet size

@@ -7,3 +7,5 @@ corner_drops: [0, 1, 2]
 observation_side: 4
 paper: [21, 14.85]
 paper_thickness: 0.013
+# Strips over the lower corners of the lower mesh: width, length, thickness.
+tape: [1.5, 3, 0.006]

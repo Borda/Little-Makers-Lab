@@ -9,9 +9,10 @@ Failure: Reject impossible dimensions or loss of contact before Blender saves th
 Used by: The studio loader for the ring-plane model and the illustrated Czech lab opening.
 """
 
-from math import cos, isclose, pi, sin, tau
+from math import asin, cos, degrees, hypot, isclose, pi, sin, tau
 
 import bpy
+from geometry import mesh_object
 from studio import box, dimensions, light, material
 
 
@@ -45,6 +46,30 @@ def _hoop(x, d, length, paper):
     return hoop, radius
 
 
+def _joint_tape(name, x, d, radius, tape):
+    """Lay one strip under the straw and up both sides of the hoop; return how far each end holds on the paper."""
+    rs = d["straw_diameter"] / 2 + 0.02
+    ring = radius + d["paper_thickness"] * 1.5
+    axis = d["straw_diameter"] / 2
+    centre = d["straw_diameter"] + radius + d["paper_thickness"] / 2
+    start = asin(min(1, 2 * rs / ring))
+    bridge = hypot(ring * sin(start) - rs, centre - ring * cos(start) - axis)
+    hold = (d["tape_length"] - pi * rs - 2 * bridge) / 2
+    if hold < 1:
+        raise ValueError("Each tape end must hold at least 1 cm of the hoop")
+    under = [(rs * cos(pi + pi * i / 16), axis + rs * sin(pi + pi * i / 16)) for i in range(17)]
+    angles = [start + hold / ring * i / 16 for i in range(17)]
+    right = [(ring * sin(a), centre - ring * cos(a)) for a in angles]
+    profile = [(-y, z) for y, z in reversed(right)] + under + right
+    half = d["tape_width"] / 2
+    vertices = [(x + side, y, z) for y, z in profile for side in (-half, half)]
+    faces = [(i, i + 1, i + 3, i + 2) for i in range(0, len(vertices) - 2, 2)]
+    mesh_object(name, vertices, faces, tape)
+    print(
+        f"Tape fit verified: {name} holds {hold:.2f} cm of paper on each side, up to {degrees(angles[-1]):.0f} degrees"
+    )
+
+
 def assemble() -> None:
     """Check equal axial widths and the support of both hoop seams on the straw."""
     d = dimensions()
@@ -55,7 +80,7 @@ def assemble() -> None:
     straw_radius = d["straw_diameter"] / 2
     if not (0 < overlap < small < large and 0 < 2 * width < span and straw_radius > 0):
         raise ValueError("Both unequal hoops must close and fit on separate straw ends")
-    straw_color = material("Blue paper straw", (0.12, 0.32, 0.54), (12, 5, 5), 0.006)
+    straw_color = material("Blue paper straw", (0.22, 0.48, 0.78), (12, 5, 5), 0.006)
     bpy.ops.mesh.primitive_cylinder_add(
         vertices=64, radius=straw_radius, depth=span, location=(0, 0, straw_radius), rotation=(0, pi / 2, 0)
     )
@@ -67,9 +92,10 @@ def assemble() -> None:
     straw_vertices = [straw.matrix_world @ v.co for v in straw.data.vertices]
     straw_ends = (min(v.x for v in straw_vertices), max(v.x for v in straw_vertices))
     straw_top = max(v.z for v in straw_vertices)
+    tape = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
     for length, x, color, end, outer in [
-        (small, -span / 2, (0.02, 0.46, 0.39), straw_ends[0], min),
-        (large, span / 2 - width, (0.96, 0.40, 0.035), straw_ends[1], max),
+        (small, -span / 2, (0.04, 0.42, 0.16), straw_ends[0], min),
+        (large, span / 2 - width, (0.93, 0.2, 0.03), straw_ends[1], max),
     ]:
         paper = material("Dyed craft paper", color, (15, 15, 15), 0.009)
         hoop, radius = _hoop(x, d, length, paper)
@@ -83,6 +109,7 @@ def assemble() -> None:
         seam = min(coords, key=lambda v: v.z)
         if abs(seam.z - straw_top) > 2 * d["paper_thickness"] or abs(seam.y) > straw_radius:
             raise ValueError("Hoop seam does not land on the straw")
+        _joint_tape("Small hoop tape" if length == small else "Large hoop tape", x + width / 2, d, radius, tape)
         print(
             f"Hoop fit verified: {length:g} cm strip, {width:g} cm wide, "
             f"{2 * radius:.2f} cm diameter with {overlap:g} cm overlap"

@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: binary-search
 views:
   preview: { position: [-2, -25, 68], target: [0, 0.7, 0], lens: 59, size: [1440, 880] }
   lab: { position: [0, -20, 72], target: [0, 0.7, 0], lens: 62, size: [1440, 550] }
 minutes: 15
 age: 7–12
+next: mystery-object
 difficulty: easy
 verification: geometry
 layout: card

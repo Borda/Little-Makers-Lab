@@ -12,7 +12,20 @@ Used by: tools/studio.py during local geometry checks and illustrated opening bu
 from math import asin, isclose, pi, sqrt
 
 import bpy
+from geometry import mesh_object
 from studio import box, dimensions, light, material
+
+
+def _slab(name: str, profile: list, width: float, floor: float, finish: bpy.types.Material) -> None:
+    """Extrude one side profile of the cab across the car."""
+    count = len(profile)
+    vertices = [(x, side * width / 2, floor + z) for side in (-1, 1) for x, z in profile]
+    faces = [tuple(range(count)), tuple(range(2 * count - 1, count - 1, -1))]
+    faces += [(i, count + i, count + (i + 1) % count, (i + 1) % count) for i in range(count)]
+    part = mesh_object(name, vertices, faces, finish)
+    if name == "Cab":
+        edge = part.modifiers.new("Rounded edges", "BEVEL")
+        edge.width, edge.segments = 0.18, 4
 
 
 def assemble() -> None:
@@ -34,8 +47,12 @@ def assemble() -> None:
 
     deck_z = 2 * radius + pad_height
     box("Toy frame", (0, 0, deck_z - body_height / 2), d["chassis"], red, 0.18)
-    box("Cab", (1, 0, deck_z + 0.95), (4.8, 4.4, 1.9), red, 0.32)
-    box("Glazing", (1.1, 0, deck_z + 1.06), (3.3, 4.45, 0.8), window, 0.21)
+    _slab("Cab", [(-1.9, 0), (4.1, 0), (2.4, 1.9), (-1.1, 1.9)], 4.4, deck_z, red)
+    for name, x0, x1 in (("Rear side window", -0.95, 0.5), ("Front side window", 0.8, 2.75)):
+        # Both windows follow the slope of the nearest pillar.
+        lean0, lean1 = (0.35, 0) if x0 < 0 else (0, -0.72)
+        _slab(name, [(x0, 0.7), (x1, 0.7), (x1 + lean1, 1.55), (x0 + lean0, 1.55)], 4.46, deck_z, window)
+    _slab("Windscreen", [(3.45, 0.72), (3.5, 0.75), (2.76, 1.58), (2.71, 1.55)], 3.6, deck_z, window)
     brake_wheel = None
     for x in (rear, -rear):
         support_height = deck_z - body_height - radius
@@ -112,7 +129,6 @@ def assemble() -> None:
     corner_length = 1.0
     if bay_length <= body_length + tape_width or bay_width - 2 * corner_length <= car_width:
         raise ValueError("The car and its rolling lane should fit between the tape corners")
-    blue = material("Blue floor tape", (0.055, 0.38, 0.68), (13, 13, 13), 0.002)
     for x_sign in (-1, 1):
         for y_sign in (-1, 1):
             x, y = x_sign * bay_length / 2, y_sign * bay_width / 2
@@ -120,7 +136,7 @@ def assemble() -> None:
                 "Bay corner along lane",
                 (x - x_sign * corner_length / 2, y, 0.009),
                 (corner_length, tape_width, 0.018),
-                blue,
+                tape,
                 0.008,
             )
             # Meet the long tape at its edge so the two faces render cleanly at the joint.
@@ -128,7 +144,7 @@ def assemble() -> None:
                 "Bay corner across lane",
                 (x - x_sign * tape_width / 2, y - y_sign * (corner_length + tape_width / 2) / 2, 0.009),
                 (tape_width, corner_length - tape_width / 2, 0.018),
-                blue,
+                tape,
                 0.008,
             )
     print(f"Parking bay: {bay_length:g} × {bay_width:g} cm; car: {body_length:g} × {car_width:.2f} cm")

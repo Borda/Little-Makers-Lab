@@ -1,40 +1,50 @@
 title: Kde je střed kruhu
-question: 🔮 Odhadni – Jak přesně najdeš střed papírové kopie víčka?
+question: 🔮 Odhadni – Kolik milimetrů od středu víčka padne tvoje tečka?
 materials:
-  - item: 📄 1 list papíru a karton jako podložka
+  - item: 📄 1 list papíru A4
+    detail: a další pro nový kruh
 tools:
-  - item: 🥣 Kulaté víčko (asi 16 cm)
-  - item: ✏️ Tužka, 📏 pravítko a školní kružítko
-  - item: ✂️ Nůžky
+  - item: 🧢 Kulaté víčko
+    detail: asi 16 cm (talířek)
+  - item: 📏 Pravítko
+    detail: aspoň 15 cm
+  - item: ✏️ Tužka a ✂️ nůžky s kulatou špičkou
 steps:
-  - 🧑 Obkresli víčko. Tipni, kde je střed. Dospělý kruh vystřihne. Vyber střed pro papírový kolotoč.
-  - Srovnej oblouky přesně na sebe. Přehni papír napůl a rozlož ho.
-  - Přehni kruh napůl jiným směrem, přibližně napříč. Rozlož ho a označ průsečík přehybů.
-  - ✅ Na kartonu rozevři kružítko od průsečíku k bodu A. Stejným rozevřením ověř B, C a D. Zapiš mezery.
-rows: [Bod, Poloha tuhy, Mezera (mm)]
-variants: ["B", "C", "D"]
-reason: Když oba oblouky lícují, přehyb prochází středem. Dva takové přehyby se tam protínají. Stejně najdeš střed papírového tácku.
-help: Vystřihněte kruh. Ukažte použití hrotu na podložce. Pak kružítko zavřete.
+  - Obkresli víčko na papír a kruh vystřihni. Tečkou označ svůj tip na střed.
+  - Přehni kruh napůl tak, aby okraje ležely přesně na sobě. Uhlaď přehyb a kruh rozlož.
+  - Přehni ho napůl i napříč a rozlož. Kde se přehyby kříží, nakresli křížek. Ke třem koncům přehybů napiš A, B a C.
+  - 📏 Změř od tečky k bodům A, B a C. Potom měř od křížku. ✅ Porovnej sloupce. Změř i vzdálenost tečky od křížku.
+rows: [Bod, Od tečky (mm), Od křížku (mm)]
+variants: ["A", "B", "C"]
+reason: Od křížku jsou body A, B a C skoro stejně daleko. Když okraje lícují, přehyb půlí kruh, a proto vede středem. Oba přehyby se tedy potkají ve středu. Jak blízko byl tvůj tip? Stejně najdeš střed papírového tácku.
+help: Při stříhání buďte poblízku. Když papír ujíždí, přidržte ho.
 challenges:
-  - Ukaž svůj tip na střed a bližší přehyb.
-  - U kterého bodu je největší mezera?
-  - Přidej vychýlený přehyb. Tipni a ověř mezery B, C a D se stejným rozevřením.
+  child: Tipni znovu na novém kruhu. O kolik mm se liší vzdálenost obou teček od křížku?
+  teen: Na novém kruhu posuň při druhém přehybu okraje o 1 cm. Tipni a změř, které vzdálenosti od křížku se změní.
+easier: Mladší pomocník přidá svůj tip jako kolečko. Změř, jak daleko jsou oba tipy.
+next: Přehyby ti daly průměr. Kolikrát se vejde kolem okraje?
 how: 🛠️ Obkresli a přelož
-why: 💡 Pochop průsečík
-test: 🧪 Zkontroluj okraj
-improve: 🚀 Zpřesni střed
+why: 💡 Pochop křížek
+test: 🧪 Změř tři směry
+improve: 🚀 Zpřesni tip
 gap: "Průměr víčka asi"
 construction:
   - [
-      "Přenes obrys",
-      "Na stole obkresli kulaté víčko. Malou tečkou označ svůj tip na střed. 🧑 Dospělý vystřihne papír přesně po čáře.",
-    ]
-  - ["Srovnej oblouky", "Přehni kruh napůl. Oba zakřivené okraje srovnej přesně na sebe. Přitlač přehyb a kruh rozlož."]
-  - [
-      "Přelož napříč",
-      "Přehni kruh napůl podruhé, napříč prvnímu přehybu. Oblouky zase přesně srovnej. Kruh rozlož. Označ průsečík a čtyři konce přehybů A, B, C a D podle obrázku.",
+      "Obkresli a vystřihni kruh",
+      "Polož víčko na papír a jednou rukou ho drž. Druhou objeď tužkou celý okraj a víčko sundej. Pak stříhej od kraje papíru k čáře a dál po ní. Otáčej papírem, nůžky drž pořád stejně.",
     ]
   - [
-      "Přenes vzdálenost",
-      "Polož kruh na karton. Hrot kružítka dej na průsečík a tuhu k bodu A. Kružítko otáčej k dalším třem bodům, rozevření neměň. Zapiš, jestli tuha končí na okraji, uvnitř nebo venku. Změř mezeru. Pro nový pokus obkresli další kruh.",
+      "Označ tip a přehni kruh napůl",
+      "Bez měření udělej tečku tam, kde je podle tebe střed. Přilož jeden zakřivený okraj na druhý. Až leží přesně na sobě, přejeď po přehybu prstem. Kruh rozlož.",
     ]
+  - [
+      "Přehni ho napříč",
+      "Přehni kruh napůl podruhé, tentokrát napříč prvnímu přehybu. Zase srovnej okraje, uhlaď přehyb a kruh rozlož. Udělej křížek, kde se přehyby kříží. Ke třem koncům přehybů napiš A, B a C podle obrázku.",
+    ]
+  - [
+      "Měř od tečky i od křížku",
+      "Čárku s nulou na pravítku přilož k tečce. Hranu pravítka namiř na bod A. Přečti milimetry u okraje kruhu a zapiš je. Stejně změř B a C. Potom dej nulu na křížek a změř všechny tři body znovu.",
+    ]
+checks:
+  - ["Okraje neleží na sobě", "Přehyb pak mine střed. Kruh rozlož, srovnej okraje a teprve potom přehyb uhlaď."]
+  - ["Okraj je zubatý", "Vzdálenosti od křížku se pak hodně liší. Obkresli nový kruh a stříhej pomalu přímo po čáře."]

@@ -1,14 +1,14 @@
 # 🧱 Single-block dispenser
 
-Change how far a hand-driven pusher can travel beneath a gravity-fed stack. Compare three presses each at stops set to 1, 3 and 5 cm, returning to the marked start and loading two blocks before every press. Count individual drops. The useful setting delivers one block per press, as in a one-at-a-time gravity escapement. [Government College of Engineering and Technology, Jammu, course slides on escapement devices](https://gcetj.ac.in/notices/Subject_Topics_Mech.pdf)
+Change how far a hand-driven row of cubes can travel beneath a gravity-fed stack. Compare three pushes each at stops set to 1, 3 and 5 cm, returning to the marked start and loading two cubes before every push. Count the cubes that fall. The useful setting delivers one cube per push.
 
 ## 📐 Geometry
 
-The 4 cm cubes have 0.4 cm clearance across and over the bottom opening. The 5 cm stroke gives the departing block 1 cm clearance beyond the lip in the straight-line geometry while the pusher spans the entire exit. The upper block rests on the pusher while it is under the stack. An actual block may tip earlier. The model records the exact stop-to-wall distances. Feed, friction, prototype, print and child trials remain pending.
+The 4 cm cubes have 0.4 cm clearance across the chute and over the bottom opening. The stop is a 40 × 28 mm card folded into an L with a 14 mm upright and a 14 mm foot, so tape on the foot holds it against the push. The 5 cm stroke gives the departing cube 1 cm clearance beyond the lip in the straight-line geometry while the row spans the entire exit. The upper cube rests on the row while the row is under the stack. An actual cube may tip earlier. The model records the exact stop-to-wall distances. Feed, friction, prototype, print and child trials remain pending.
 
 ## 🧰 Materials
 
-Use a stiff reused box, cardboard, tape and light toy blocks, with a tray underneath on a level table. Estimated used materials are CZK 0–40 with reused cardboard. Share the ruler, scissors, marker and tray.
+Use a low sturdy reused box with a top of at least 18 × 10 cm, thin cardboard, paper tape and light toy cubes, with a tray lower than the box on a level table. Estimated used materials are CZK 0–40 with reused cardboard. Share the ruler, scissors, marker and tray. The strip keeps its 21 × 10 cm size because the chute is fitted to the 4 cm cubes. The strip and stop fit on 21 × 13 cm of cardboard.
 
 ## 🔬 Checked science
 
@@ -18,6 +18,7 @@ Use a stiff reused box, cardboard, tape and light toy blocks, with a tray undern
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Traffic counter*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Chute and stop* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Single-block dispenser* and revise the trial heading.
 - **v1.2** — Replace the chute build with a scored strip, raise difficulty to advanced and add sources.

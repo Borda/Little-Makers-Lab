@@ -1,29 +1,30 @@
 title: Mapa pólů kompasem
-question: 🔮 Odhadni – Kam míří červený konec střelky u obou pólů?
+question: 🔮 Odhadni – Kam ukáže červený konec střelky vedle magnetu?
 materials:
   - item: 📄 1 list papíru
-    detail: A5 naležato
+    detail: A5 nebo větší, naležato
 tools:
   - item: 🧲 1 velký slabý tyčový magnet
-    detail: uzavřený kryt, konce N a S
-  - item: ⬜ 1 půjčený kompas
-    detail: asi 4 cm, červený severní konec
-  - item: 📏 Pravítko a ✏️ tužka
+    detail: v krytu, konce N a S
+  - item: 🧭 1 půjčený kompas
+    detail: asi 4 cm, červený sever
+  - item: 📏 1 pravítko a ✏️ 1 tužka
 steps:
-  - Obkresli magnet a napiš do obrysu N a S. Od konce S, od středu dlouhé strany a od konce N odměř 3 cm ven. Udělej body 1, 2 a 3.
-  - "Vyber bod. Zapiš tipy. 🧑 Dospělý ověří kryt. Vrať magnet do obrysu, N k N."
-  - Dej střed kompasu na bod 1. Až se střelka zastaví, zakresli směr červeného konce.
-  - ✅ Opakuj pro 2 a 3. Magnet nech ležet. Bez pomůcek použij vzorové střelky.
-rows: [Bod, Můj tip, Směr střelky]
+  - Obkresli magnet uprostřed papíru. Do obrysu napiš N a S. Vrať magnet, N na N.
+  - Naměř 3 cm od konce S, od bližší dlouhé strany a od konce N. Nakresli tam křížky 1, 2 a 3, větší než kompas. Do tabulky nakresli šipky, svůj tip.
+  - Polož kompas středem na křížek 1. ⏳ Až se střelka zastaví, udělej na papír u červeného konce tečku.
+  - Sundej kompas. Nakresli šipku od středu křížku k tečce, pak i do tabulky. ✅ Opakuj na 2 a 3. Magnet nech ležet.
+rows: [Křížek, Můj tip, Směr střelky]
 variants: ["1", "2", "3"]
-reason: Střelka je malý magnet. Velký magnet ji natočí a její červený konec ukáže, kam tam míří magnetické pole. Stejně ji na Zemi natáčí Země, proto ukazuje k severu.
-help: Doma dál od oceli. Dohlížejte. Jen velký slabý magnet v krytu. Praskl kryt nebo se uvolnil díl? Stop.
+reason: Střelka je malý magnet s pólem N na červeném konci. Velký magnet ho svým N odpuzuje a svým S přitahuje, proto se otočila. Sedí tvůj tip? I Země ji otáčí, proto kompas míří k severu.
+help: Dohlížejte. Dál od oceli. Ověřte celý kryt a že magnet otočí střelku. Prasklý ukliďte. Po spolknutí hned k lékaři.
+easier: Vynech tabulku. Ukaž tip prstem a zkus jen křížek 2.
+next: Magnet střelku otočil. Dokáže to i proud v drátu?
 challenges:
-  - "Ukaž svůj tip a šipku."
-  - "Které šipky míří stejně?"
-  - "Tipni šipky po půlotáčce. Vrať kompas na body."
+  child: Přidej křížek 4, 3 cm od druhé dlouhé strany. Které šipce se ta jeho podobá?
+  teen: Otoč magnet o půl otáčky, N na S. Tipni nové šipky a ověř je na všech křížcích.
 how: 🛠️ Připrav mapu
-why: 💡 Pochop směr pole
+why: 💡 Pochop, co točí střelkou
 test: 🧪 Zmapuj tři místa
 improve: 🚀 Vylepši mapu
-gap: Od okraje ke středu kompasu
+gap: Od magnetu ke středu křížku

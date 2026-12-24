@@ -5,20 +5,21 @@ materials:
 tools:
   - item: 📏 1 pravítko
   - item: ✏️ 1 tužka
-  - item: ✂️ 1 nůžky pro dospělého
+  - item: ✂️ Jedny nůžky s kulatou špičkou
 steps:
-  - 🧑 U stolu si od dospělého vezmi 3 proužky 24 × 4 cm.
-  - Zapiš tipy pro jedno, dvě a tři přeložení. ↪️ Přilož krátké konce prvního proužku k sobě a uhlaď ohyb.
-  - Druhý přelož dvakrát, třetí třikrát. Pokaždé přelož celý balíček napůl.
-  - Vyber proužek pro harmoniku. ✅ Rozlož proužky. Spočítej i krajní dílky a porovnej s tipy.
+  - ✏️ Narýsuj 4 proužky 24 × 4 cm. ✂️ Vystřihni je. Čtvrtý odlož na výzvu.
+  - Kolik dílků čekáš po 1, 2 a 3 přeloženích? Zapiš tipy.
+  - ↪️ Na prvním proužku přilož jeden krátký konec ke druhému a uhlaď ohyb. Druhý přelož dvakrát, třetí třikrát. Pokaždé přelož celý balíček napůl.
+  - ✅ Rozlož proužky. Spočítej i krajní dílky. Vyber si proužek a na každý dílek nakresli vagon.
 rows: [Přeložení, Můj tip, Dílky]
-variants: [Jedno, Dvě, Tři]
-reason: Každý ohyb rozpůlí všechny dílky, a proto je jich dvakrát víc. Zdvojí se i vrstvy, takže další ohyb jde hůř.
-help: Vystřihněte tři stejné proužky. Když už ohyb nejde lehce, přestaňte.
+variants: [1×, 2×, 3×]
+reason: Vyšel ti tip? Nový ohyb projde všemi vrstvami naráz. Každý dílek rozpůlí, a proto je jich dvakrát víc. Najdi takové dílky i na rozloženém ubrousku.
+help: Pomozte narýsovat první proužek. Po stříhání ukliďte nůžky. Když ohyb nejde lehce, přestaňte.
 challenges:
-  - Rozlož harmoniku a ohlas počet dílků.
-  - Kolik přehybů je mezi dílky?
-  - Tipni a porovnej počty dílků i ohybů po 2 a 3 přeloženích téhož proužku.
+  child: Změř jeden dílek na každém proužku. Kolikrát se nejkratší vejde do nejdelšího?
+  teen: Přelož čtvrtý proužek na třetiny a celý balíček znovu na třetiny. Kolik dílků tipneš? Ověř to.
+easier: Začni jedním proužkem. Po každém přeložení ho rozlož a spočítej dílky.
+next: S čísly, která se zdvojují, zapíšeš i všechna ostatní.
 how: 🛠️ Připrav a přehni
 why: 💡 Pochop zdvojení
 test: 🧪 Porovnej počty dílků

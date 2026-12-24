@@ -2,7 +2,7 @@
 
 Purpose: Give the lab an editable scene of a closed shoebox with three cut openings, tissue fringes and a card fan.
 Scope: Import dimensions from the builder's prepared centimetre data. The walls consist of strips around the true
-    openings, and detached covers show the removable pieces used in the airflow comparison.
+    openings, and one cover closes window B from inside for the first trial.
 Usage: Run make model house-ventilation to check the geometry or make render house-ventilation to inspect the scene.
 Outputs: Add checked cardboard pieces, paper indicators and lighting to the shared studio before it saves.
 Failure: Raise an error before publishing if an opening, cover clearance or fan distance does not fit the design.
@@ -73,14 +73,24 @@ def assemble() -> None:
     for offset in (-1.35, -0.45, 0.45, 1.35):
         box("Fringe A", (a + offset, front - wall, strip_top - length / 2), (0.55, 0.035, length), paper, 0.012)
         box("Fringe B", (side + wall, b + offset, strip_top - length / 2), (0.035, 0.55, length), paper, 0.012)
-    for index in range(2):
-        cover = box("Window cover", (8 + 5.3 * index, -13, 0.12), (win_w + 1, win_h + 1, 0.16), teal, 0.06)
-        if cover.dimensions.x <= win_w or cover.dimensions.y <= win_h:
-            raise ValueError("Both covers need a margin around the windows")
+    tape = material("Yellow paper tape", (0.96, 0.62, 0.12), (15, 15, 15), 0.004)
+    box("Tape A", (a, front - 1.3 * wall, strip_top + 0.5), (win_w + 0.6, 0.05, 1), tape, 0.012)
+    box("Tape B", (side + 1.3 * wall, b, strip_top + 0.5), (0.05, win_w + 0.6, 1), tape, 0.012)
+    cover = box(
+        "Window cover",
+        (side - 1.5 * wall, b, sill + win_h / 2),
+        (wall, d["cover_width"], d["cover_height"]),
+        teal,
+        0.02,
+    )
+    if cover.dimensions.y <= win_w or cover.dimensions.z <= win_h:
+        raise ValueError("The cover needs a margin around either window")
     if length >= win_h:
         raise ValueError("Fringes must end above the sill to swing freely")
-    distance = d["fan_distance"]
-    fan = box("Card fan", (door_center, front - distance, 7.4), (13, 0.12, 14), teal, 0.03)
+    distance, fan_size = d["fan_distance"], d["fan_size"]
+    fan = box("Card fan", (door_center, front - distance, fan_size / 2), (fan_size, 0.12, fan_size), teal, 0.03)
+    if fan.location.x + fan_size / 2 >= slot_a[0]:
+        raise ValueError("The fan must end before window A")
     if not isclose(front - fan.location.y, distance, abs_tol=0.00001):
         raise ValueError("Fan is off the distance mark")
     print(f"Door {door:g} × {door:g} cm; windows {win_w:g} × {win_h:g} cm; fringes {length:g} cm; fan {distance:g} cm")

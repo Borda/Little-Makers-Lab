@@ -1,9 +1,9 @@
 title: Píst a klika
 craft_link: Válec
 craft_title: Píst v ruličce
-craft_hint: Přilep desku ke stolu. Dospělý ruličku zkrátí, vystřihne drážku, propíchne víčko a vyřízne užší píst. S dospělým zasuň půl vatové tyčinky přes ojnici a 4–6 čtverečků do A. Spolu označte obě krajní polohy oka. Změř vzdálenost mezi čárkami. Zopakuj v B.
+craft_hint: Přilep desku ke stolu. Dospělý zkrátí ruličku, vystřihne drážku a propíchne víčko. Ty vystřihni užší píst. S dospělým zasuň půl vatové tyčinky přes ojnici a 4–6 čtverečků do A. Označ obě krajní polohy oka a změř mezi nimi. Zopakuj v B.
 subtitle: 🔮 Odhadni – Kdy krokodýl dojede až k rybce? S čepem blíž ke středu kliky, nebo dál od něj?
-young_task: Je ti 4–6 let? Sleduj čumák krokodýla. Zavolej „teď“, když se začne vracet.
+young_task: Mladší kamarád sleduje čumák krokodýla. Zavolá „teď“, když se začne vracet.
 materials:
   - item: 📦 Rovný vlnitý karton
     detail: 30 × 30 cm, silný 0,3 cm
@@ -15,84 +15,101 @@ materials:
     detail: vytištěná ve skutečné velikosti
 tools:
   - item: 📏 Pravítko 30 cm
-  - item: ✏️ Tužka
-    detail: pastelky na vybarvení (nepovinné)
-  - item: ✂️ Nůžky
-  - item: 🧑 Pro dospělého
-    detail: řezací podložka, nůž na karton a šídlo
-help: Na podložce vyřízněte karton a propíchněte otvory. Nýtky nasazujte i měňte sami. Ostré konce vždy přelepte. Pro válec zkraťte ruličku, vystřihněte drážku a propíchněte víčko.
-safe: Ostré nástroje hned ukliďte. Malé díly a vatové tyčinky držte mimo dosah batolat. Při uvolnění nýtu pokus zastavte.
+  - item: ✏️ Tužka a 🌈 pastelky
+  - item: ✂️ Pevné nůžky
+  - item: 🟩 Lepicí tyčinka
+  - item: 🪛 Šídlo a 🔪 nůž na karton
+    detail: jen pro dospělého, s podložkou
+help: Na podložce propíchněte šídlem 9 otvorů, ať se v nich nýtek volně točí. Když nůžky na karton nestačí, vyřízněte díly nožem. Zkontrolujte přelepené nožky. U válce zkraťte ruličku, vystřihněte drážku a propíchněte víčko.
+safe: Ostré nástroje hned ukliďte. Malé díly a vatové tyčinky držte mimo dosah batolat. Při uvolnění nýtku pokus zastavte.
 pages:
-  - [🛠️ Postav dráhu pro píst, "Pracuj doma u stolu. Vlevo se bude otáčet klika, vpravo pojede píst."]
+  - [🛠️ Vyrob díly, "Pracuj doma u stolu. Vlevo se bude otáčet klika, vpravo pojede píst."]
+  - [Připrav dráhu a píst, "Píst je modrý. Pojede rovně mezi dvěma zelenými lištami."]
   - [
-      Spoj pohyblivé díly,
-      "Dlouhý proužek spojuje kliku s pístem. Říká se mu ojnice. Každý nýtek poslouží jako otočný čep.",
+      Spoj píst s klikou,
+      "Žlutý proužek spojuje píst s červenou klikou. Říká se mu ojnice. Každý nýtek je čep, kolem kterého se díl otáčí.",
     ]
 steps:
   - [
-      📏 Vyznač střed otáčení,
-      "Narýsuj na karton desku 26 × 14 cm. 🧑 Popros dospělého, ať ji vyřízne. Spoj středy kratších stran. Na čáře označ bod O přesně 6 cm zleva. Tudy povede osa kliky.",
+      📏 Narýsuj desku,
+      "Narýsuj na karton obdélník 26 × 14 cm a vystřihni ho. To je deska. Na obou kratších stranách označ střed 7 cm od rohu. Spoj středy čárou. Na čáře označ bod O přesně 6 cm zleva.",
     ]
   - [
-      ✂️ Přenes díly,
-      "Na šabloně změř kontrolní čtverec. Má strany 5 cm? Vystřihni všech sedm dílů po červené a obkresli je na karton. 🧑 Popros dospělého, ať díly vyřízne a udělá otvory na nýtky podle teček na papíře i v bodě O na desce. Označ na klice body O, A a B.",
+      🟩 Nalep díly na karton,
+      "Změř čtverec na šabloně. Má strany 5 cm? Vystřihni sedm barevných dílů po červené čáře. Přilep je celou plochou na karton. Pak je vystřihni znovu i s kartonem.",
     ]
   - [
-      🟨 Připevni dvě lišty,
-      "Od středové čáry odměř na obě strany 21 mm. Podél značek polož obě lišty, konce zarovnej s pravým okrajem desky. Přelep vnější dlouhé hrany k desce. Posuň píst mezi lištami. Jede lehce? Pak ho vyndej.",
+      🔩 Zkus otvory,
+      "🧑 Dospělý na podložce propíchne otvory ve všech tečkách a v bodě O na desce. Zastrč do každého otvoru nýtek a zatoč s ním. Točí se lehce? Pak ho zase vytáhni.",
     ]
   - [
-      🧑 Připoj píst,
-      "Polož píst otvorem doleva. Na otvor dej malý čtvereček a na něj pravý konec ojnice. Popros dospělého, ať nýtek provlékne shora, dole nožky volně rozevře a přelepí k pístu. Zkus ojnicí zakývat.",
+      🟨 Přilep dvě lišty,
+      "Od středové čáry odměř nahoru i dolů 21 mm. Udělej to na dvou místech vpravo. K značkám přilož lišty. Lišta s ryskou patří dolů. Srovnej je s pravým okrajem desky. Přelep jen vnější dlouhé hrany. Zkus mezi nimi posouvat píst. Pak ho vyndej.",
     ]
   - [
-      🧑 Vyber otvor A,
-      "Natoč kliku koncem B nahoru. Najdi otvor A blíž ke středu O. Na A dej druhý čtvereček a na něj levý konec ojnice. Dospělý je spojí dalším nýtkem a přelepí nožky ke klice. Zůstalo O volné?",
+      🌈 Nakresli krokodýla a rybku,
+      "Polož píst otvorem doleva. Vpravo na něj nakresli hlavu krokodýla. Čumák sahá až k pravé hraně. Na dolní liště nakresli rybku až za rysku, vpravo. Horní lištu nech na měření.",
     ]
   - [
-      🧑 Usaď kliku,
-      "Vlož píst mezi lišty. Srovnej O na klice s O na desce. Dospělý otvory spojí nýtkem shora a zespodu přelepí rozevřené nožky. Polož prst na hlavičku v A a pomalu jí opisuj kruh kolem O. Píst nech jet samotný.",
+      ⬇️ Připoj ojnici k pístu,
+      "Polož čtvereček na otvor pístu. Na čtvereček polož pravý konec ojnice. Prostrč nýtek shora všemi třemi díly. Přidrž hlavičku prstem.",
+    ]
+  - [
+      🟨 Přelep nožky nýtku,
+      "Otoč spojené díly i s nýtkem. Rozevři nožky naplocho každou na jinou stranu. Neutahuj je. Přelep je páskou, ať žádný konec netrčí. Tohle udělej u každého nýtku. Otoč píst zpátky a zakývej ojnicí.",
+    ]
+  - [
+      ⬇️ Připoj ojnici ke klice,
+      "Natoč kliku koncem B nahoru. Najdi otvor A. Leží blíž ke středu O. Na A dej druhý čtvereček a na něj levý konec ojnice. Prostrč nýtek shora a přelep nožky jako v kroku 7. Zůstal otvor O volný?",
+    ]
+  - [
+      🔄 Usaď kliku na desku,
+      "Vlož píst mezi lišty. Srovnej O na klice s O na desce. Prostrč nýtek shora. Pod deskou rozevři a přelep nožky. 🧑 Dospělý zkontroluje, že žádný konec netrčí. Polož prst na hlavičku v A a pomalu s ní kruž kolem O. Píst jede sám.",
     ]
 tips:
+  - "Nejdřív vystřihni hrubě kolem dílu, pak přesně po čáře. Nejde to? Popros dospělého o vyříznutí."
   - "Změř mezeru mezi lištami na obou koncích. Má být 4,2 cm. Páska nesmí zasahovat do dráhy pístu."
-  - "Na pravý konec pístu nakresli krokodýlí hlavu s čumákem až k hraně. Na spodní liště udělej 2,2 cm od pravého konce rysku a u ní nakresli rybku. Horní lištu nech na měření."
+  - "Nýtek se drží moc pevně? Odlep pásku, nožky trochu zvedni a znovu je přelep."
 run: 🧪 Vyzkoušej oba otvory
-runsub: "Který otvor vybereš pro delší pohyb pístu? Zakroužkuj svůj tip v tabulce. Měř vždy u pravé hrany pístu. Vyber, u které čárky bude rybka čekat."
+runsub: "Který otvor vybereš pro delší cestu pístu? Zakroužkuj svůj tip v tabulce. Měř vždy u pravé hrany pístu, u čumáku."
 trial_steps:
   - [
-      🔄 Otoč klikou s čepem v A,
-      "Otáčej pomalu po směru hodinových ručiček. Při prvních dvou změnách směru udělej na horní liště čárku u pravého rohu pístu. Přilož nulu pravítka k první čárce a změř zdvih k druhé. Výsledek zapiš a čárky škrtni. Zopakuj ještě dvakrát.",
+      🔄 Změř zdvih s čepem v A,
+      "Otáčej pomalu po směru hodinových ručiček. Kde se píst začne vracet, zastav. Na horní liště tam udělej čárku u pravé hrany pístu. Toč dál a označ i druhý konec. Změř, jak daleko jsou čárky od sebe. To je zdvih. Zapiš ho a čárky škrtni. Zopakuj ještě dvakrát.",
     ]
   - [
-      🧑 Přesuň čep do B,
-      "Otoč B nahoru. Dospělý vyjme nýt O, zvedne sestavu a vyjme nýt A. Přesuň čtvereček i ojnici na B. Dospělý vloží nové nýtky do B a pak do O. Přelepí nožky jako v krocích 5 a 6. Změř tři zdvihy stejným směrem a tempem.",
+      🔩 Přesuň čep do B,
+      "Pod deskou odlep pásku a narovnej nožky nýtku O. Vytáhni ho a zvedni kliku. Stejně uvolni nýtek v A. Přesuň čtvereček i ojnici na B. Spoj je novým nýtkem jako v kroku 8. Druhým novým nýtkem usaď kliku jako v kroku 9. Změř tři zdvihy.",
     ]
 log: Jak dlouhý je zdvih?
-measure: "Zapiš vzdálenost mezi krajními polohami, jen cestu tam. Který otvor dal delší zdvih? Vyšel tvůj tip?"
+measure: "Zapiš cestu pístu jen jedním směrem. Který otvor dal delší zdvih? Se kterým dojel krokodýl k rybce?"
 columns: [Otvor, 1. zdvih (cm), 2. zdvih (cm), 3. zdvih (cm)]
-stop: "Když se něco zadrhne nebo vykoukne konec nýtu, zastav. 🧑 Popros dospělého o kontrolu spojů. Netlač silou."
+stop: "Když se něco zadrhne nebo vykoukne konec nýtku, zastav. 🧑 Popros dospělého o kontrolu spojů. Netlač silou."
 science: 💡 Pochop, co určuje zdvih
-explain: "Když čep obíhá kolem O, ojnice střídavě tlačí na píst a táhne ho zpátky. Lišty ho vedou rovně. V obou krajních polohách leží ojnice podél středové čáry. Čep je jednou vlevo a jednou vpravo od O. Zdvih proto odpovídá dvojnásobku vzdálenosti čepu od O. Porovnej tenhle výpočet se svými čárkami. Vůle v otvorech může výsledek trochu změnit."
+explain: "Když čep obíhá kolem O, ojnice píst střídavě tlačí a táhne. Lišty ho drží v přímce. Čep je jednou nejvíc vlevo od O a jednou nejvíc vpravo. Píst proto ujede dvakrát tolik, kolik je od O k čepu. Otvor B je od O dál než A, a tak s ním krokodýl dojede až k rybce. Vyšel ti tip? Vynásob vzdálenosti OA a OB dvěma a porovnej je se svými čárkami. Vůle v otvorech může výsledek trochu změnit."
 fix: Když se píst zadrhává
 checks:
   - [Píst se příčí, "Srovnej lišty podle značek. Drsnou hranu otoč ven. Nech mezi lištami 4,2 cm."]
-  - [Ojnice se neotáčí, "🧑 Požádej dospělého o mírné povolení nýtu a nové přelepení nožek."]
+  - [Ojnice se neotáčí, "Odlep pásku a nožky nýtku trochu povol. Pak je znovu přelep."]
   - [Ojnice naráží do O, "Zkontroluj, že pod oběma konci ojnice je čtvereček a že se nezmáčkl."]
   - [Čárky pokaždé vyjdou jinde, "Dívej se přímo shora. Zpomal těsně před tím, než se všechny tři čepy seřadí."]
-tasks: 🚀 Vylepši měření
+tasks: 🚀 Vylepši krokodýla
 improve: "Co se stane se zdvihem, když stejnou klikou otočíš opačně?"
 challenges:
-  - "Zahraj krokodýla. Cvakni, až píst dojede k rybce."
-  - "O kolik cm se liší první zdvihy A a B?"
-  - "Tipni zdvih při zpětné otáčce. Začni u stejné čárky, nech čep v A a změř stejnou hranu."
-legend: "Vystřihni sedm červených obdélníků. Tečky značí středy otvorů pro dospělého. Desku 26 × 14 cm narýsuj zvlášť."
+  teen: "Nakresli druhou rybku, na kterou krokodýl jen tak tak dosáhne s čepem v A. Místo nejdřív tipni, pak ho ověř klikou."
+easier: Nech čep v A a změř jen jeden zdvih. Rybku nakresli tam, kam krokodýl dojede.
+next: Klika tu tlačila píst. Teď si kola předají otáčení zubem.
+legend: "Vystřihni sedm dílů po červené čáře. Tečky ukazují středy otvorů. Rybku nakreslíš na lištu vpravo od černé rysky. Desku 26 × 14 cm narýsuj zvlášť."
 everyday_title: Šicí stroj
-everyday: Klika uvnitř šicího stroje pohybuje jehlou nahoru a dolů. Najdi na obrázku čep, který při tom obíhá dokola.
+everyday: Motor šicího stroje otáčí klikou. Tyčka spojuje kliku s jehlou, a ta proto jezdí nahoru a dolů. Najdi na obrázku čep, který obíhá dokola.
 checkpoints:
-  - Od čáry k oběma dlouhým hranám naměříš stejně.
-  - Na klice mají být tři otvory v jedné přímce.
+  - Od čáry k oběma dlouhým hranám naměříš 7 cm.
+  - Na klice jsou vidět tři tečky a písmena O, A a B.
+  - Nýtek se protočí v každém otvoru.
   - Přilož hranu pravítka k liště a hledej mezery.
+  - Čumák se dotýká hrany a ryska je vidět celá.
   - Čtvereček je celý schovaný pod koncem ojnice.
-  - Podívej se zboku, jestli ojnice dosedá na čtvereček.
+  - Podívej se na pásku zboku. Žádný konec netrčí.
+  - Podívej se zboku, jestli ojnice leží na čtverečku.
   - Při otáčení zůstává píst oběma boky mezi lištami.
-trial_hint: "Vyzvi kamaráda, ať tipne, jestli krokodýl dojede k rysce u rybky. Pomalu otoč klikou a ukaž mu, kterým otvorem to jde a jak to poznáš ze svých čárek."
+trial_hint: "Vyzvi kamaráda, ať tipne, jestli krokodýl dojede k rysce u rybky. Pomalu otoč klikou a ukaž mu to na svých čárkách."

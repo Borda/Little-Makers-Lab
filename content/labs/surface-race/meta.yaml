@@ -1,14 +1,18 @@
-version: v2.0
+version: v3.0
 model: surface-race
 views:
-  preview: { position: [1, -70, 53], target: [0, 0, 1], scale: 67, size: [1440, 800] }
-  lab: { position: [1, -70, 60], target: [0, 0, 1], scale: 67, size: [1440, 680] }
+  preview: { position: [22, -70, 44], target: [0, 0, 1], scale: 67, size: [1440, 800] }
+  lab: { position: [22, -70, 44], target: [0, 0, 1], scale: 64, size: [1440, 600] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: rubber-tyres
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 3 cm
 comparison: drawings/lanes.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
 reuse: felt-brake

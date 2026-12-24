@@ -6,19 +6,19 @@
   </defs>
   <rect data-map="hide" x="1" y="1" width="838" height="398" rx="18" fill="#E4F3F0"/>
   <path d="M26 371 Q188 330 384 338 T811 330 Q785 373 641 377 T26 371" fill="#C5E0DF"/>
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
+  <g stroke-width="3" stroke-linejoin="round">
     <g transform="translate(0 342)">
-      <use href="#band" fill="#42589F"/>
-      <use href="#end" fill="#283B78"/>
+      <use href="#band" fill="#42589F" stroke="#1F4E86"/>
+      <use href="#end" fill="#283B78" stroke="#1F4E86"/>
     </g>
     <g transform="translate(0 316)">
-      <use href="#band" fill="#FFDC45"/>
-      <use href="#end" fill="#D6A324"/>
+      <use href="#band" fill="#FFDC45" stroke="#8A5A12"/>
+      <use href="#end" fill="#D6A324" stroke="#8A5A12"/>
     </g>
     <g transform="translate(0 290)">
-      <use href="#band" fill="#D95436"/>
-      <use href="#end" fill="#9E3727"/>
-      <path d="M47 0 l26 -42 C146 -42 190 -103 253 -152 S359 -262 433 -262 S550 -201 613 -152 S720 -42 793 -42 l-26 42 C694 0 650 -61 587 -110 S481 -220 407 -220 S290 -159 227 -110 S120 0 47 0Z" fill="#FB8D66"/>
+      <use href="#band" fill="#D95436" stroke="#9C2F22"/>
+      <use href="#end" fill="#9E3727" stroke="#9C2F22"/>
+      <path d="M47 0 l26 -42 C146 -42 190 -103 253 -152 S359 -262 433 -262 S550 -201 613 -152 S720 -42 793 -42 l-26 42 C694 0 650 -61 587 -110 S481 -220 407 -220 S290 -159 227 -110 S120 0 47 0Z" fill="#FB8D66" stroke="#9C2F22"/>
     </g>
   </g>
   <path d="M343 87 Q395 42 451 57 M510 98 l24 23 M123 254 q20 -8 42 -26 M702 256 l14 5" stroke="#FFC6A1" stroke-width="6" stroke-linecap="round" fill="none"/>

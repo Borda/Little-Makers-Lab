@@ -1,22 +1,27 @@
 # 🏖️ Foundation on sand
 
-Test how wide a foundation needs to be to leave a shallow print. Change only the width of the square base. Keep the tower, sand from the same batch, fill depth, levelling method, test position and time fixed.
+Test how wide a foundation needs to be to leave a shallow print. The tower is a pot of rice on one block leg. Change only the square under the leg. Keep the tower, sand from the same batch, fill depth, levelling method, test position and time fixed.
 
 ## 🧪 Family trial
 
-On a level indoor table, fill the tray with 4 cm of clean, loose play sand. An adult checks the sand and closes the lid. Stop if the sand gives off dust or if the pot leans. Wash hands after play.
+On a level indoor table, fill the tray with 4 cm of clean, dry, loose play sand. An adult checks the sand and the lid. Stop if the sand gives off dust or if the tower leans. Wash hands after play.
 
-1. Cut squares with sides of 2, 4 and 6 cm from the same piece of stiff card. Fill a 250 ml flat-bottom plastic pot with rice. Tape each square in turn to the centre of the bottom with tape folded adhesive side out, inside the edge of even the smallest square.
-2. Lower the tower straight onto the centre of the loose, level sand. Let go without pressing. Wait 10 seconds, then lift straight up. If the pot leans, stop that trial and reset the sand.
-3. Lay a ruler across undisturbed sand on both sides of the print. Stand a second ruler in the centre of the print so its zero end just touches the bottom. Read the depth at the lower edge of the first ruler. If there is no measurable print, record 0 mm. Loosen the full sand layer before levelling it again with the ruler, then test the next square.
+1. Fill a low 250 ml pot with rice and close it. Tape a 2 × 2 × 2 cm toy block to the middle of the bottom as a leg. The child draws squares with sides of 3 and 6 cm and a measuring strip of 8 × 1 cm on one piece of stiff card, and an adult cuts them out.
+2. Lower the tower straight onto the middle of the loose, level sand. Let go and keep both hands close without pressing. Wait 10 seconds, then lift straight up. If the tower leans, stop that trial, centre the leg and level the sand again.
+3. Lay a ruler of up to 20 cm across undisturbed sand on both sides of the print. A 30 cm ruler would rest on the tray rim, 1 cm above the sand, and add that height to every reading. Stand the card strip lightly in the middle of the print and mark it at the lower edge of the ruler. Measure from the end of the strip to the mark. If there is no visible print, record 0 mm.
+4. Loosen the full sand layer and level it. Test the bare leg first, then the 3 cm square and the 6 cm square.
+
+The leg keeps the pot clear of the sand. Without it, a print deeper than the card would let the bottom of the pot carry the load, and the smallest base would no longer be tested. The strip fits a 2 cm wide print and avoids the blank margin at the end of many rulers.
+
+If the bare leg sinks until the pot touches the sand, remove half the rice and repeat all three bases with the lighter tower.
 
 Estimated additional spending is CZK 0 with clean play sand already on hand, reused card and borrowed tools. Rice can go back into the kitchen if it stays sealed and clean.
 
 ## 📐 Geometry
 
-The [model](scripts/sand_foundation.py) checks the three [bases](dimensions.yaml) against the same 4 cm sand layer and the same aluminium-lidded plastic pot. The unchanged central position leaves 5 cm to the closer tray edge even with the 6 cm base. A 24 × 16 cm tray holds 1.536 l at 4 cm depth. The starting footprints are 4, 16 and 36 cm², so doubling the width quadruples the area. The middle base is saved in the opening view.
+The [model](scripts/sand_foundation.py) checks the bare leg and both squares from the [dimensions](dimensions.yaml) against the same 4 cm sand layer and the same pot. The pot holds 251 ml when full. The bases measure 4, 9 and 36 cm² and keep 7, 6.5 and 5 cm to the closer tray edge. A 24 × 16 cm tray holds 1.536 l at 4 cm depth. The opening view shows the tower on the 3 cm square before it settles.
 
-The slight weight difference among cardboard bases remains in this comparison. Sand moisture, packing, a tilted pot and crumbling during lifting can change the depth. Geometry is checked. Physical settlement, repeatability, printing and child testing need trials.
+The slight weight difference between the bases remains in this comparison. Sand moisture, packing, a tilted tower and grains sliding into the print can change the depth. Geometry is checked. Physical settlement, stability on the narrow leg, repeatability, printing and child testing need trials.
 
 ## 💡 Sources
 
@@ -28,12 +33,13 @@ The slight weight difference among cardboard bases remains in this comparison. S
 
 - Pressure is force divided by area, and for a footing it is the contact force per unit area along its base.[^1][^2]
 - The pressure near the edge of a footing on sand can depend on how stiff the footing is.[^6]
-- A larger contact area gives less pressure for the same weight, which is why snowshoes keep a walker from sinking.[^3] The source treats snow loosely; the card measures sand, where a stiff base and the sand's packing also matter.
+- A larger contact area gives less pressure for the same weight, as with snowshoes on snow.[^3] The source treats snow loosely; the card measures sand, where a stiff base and the sand's packing also matter. The heel and whole foot in the sandpit are a test for the child, not a sourced result.
 - Keep sand away from mouths and wash hands after playing in sand.[^4]
 - Airborne dust can be inhaled.[^5] The activity uses visible dust as a practical cue to stop and avoid exposure. The source gives general inhalation guidance.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Stool on a bump*. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Foundation on sand* and revise the trial instructions.
 - **v1.1** — Clarify how footing stiffness affects pressure on sand.
 - Source the dust inhalation precaution.

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: glass-in-oil
 views:
-  preview: { position: [8, -16, 11], target: [0, 0, 4], scale: 24, size: [1440, 880] }
-  lab: { position: [8, -16, 11], target: [0, 0, 4], scale: 24, size: [1440, 760] }
-minutes: 20
-age: 9–12
-difficulty: medium
+  preview: { position: [5, -20, 12], target: [0, 0, 3.9], scale: 22, size: [1440, 880] }
+  lab: { position: [5, -20, 12], target: [0, 0, 3.9], scale: 27, size: [1440, 660] }
+minutes: 25
+age: 7–12
+next: ghost-box
+difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 4 cm
+caption: 2 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

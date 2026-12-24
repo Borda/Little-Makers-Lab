@@ -1,42 +1,50 @@
 title: Heat stores
-question: 🔮 Predict – Water or sand, which cools faster?
+question: 🔮 Predict – The Sun has set. Which cools first, water or sand?
 materials:
-  - item: 💧 100 g water and 🏖️ 100 g dry sand
-  - item: 💧 Lukewarm water for the bath
+  - item: 🏖️ 100 g dry sand
+  - item: 💧 1 litre lukewarm water
+    detail: 38 °C, in a jug
+  - item: 🧦 Pair of matching socks
+    detail: for the challenge
 tools:
-  - item: 🥛 2 matching lidded cups
-    detail: about 5 cm wide inside
-  - item: 📏 Kitchen scale, 🌡️ probe thermometer
-  - item: 🥣 Bowl, 🍽️ tray, 🧾 cloth and ⏳ timer
+  - item: 🥛 2 matching cups with lids
+    detail: 5 × 7 cm
+  - item: ⚖️ Kitchen scale, 🌡️ probe thermometer
+  - item: 🥣 20 cm wide bowl, 🥄 teaspoon, 🍽️ tray
+  - item: 🧵 Cloth, 🕒 timer and ✏️ pencil
 steps:
-  - Zero the scale with an empty cup. Weigh 100 g of water. Do the same for 100 g of sand. Cover both cups and set them in the bowl.
-  - 🧑 An adult pours in 3 cm of 38 °C water. Lift the lids to measure every 2 min. Take the cups out when both match above 30 °C.
-  - Pick a heat store. Dry the cups and time on the tray. Measure the centres and cover.
-  - ✅ Record steady readings at 0, 5 and 10 min. Wipe the probe after each reading.
+  - Zero the scale with an empty cup on it. Add 100 g of sand. Weigh 100 g of lukewarm water in the other. Put on lids. Set both in the bowl.
+  - 🧑 An adult pours 3 cm of 38 °C water into the bowl. ⏳ Every 2 min, stir the sand and measure both.
+  - Are the readings within 1 °C? Bet on one cup. Dry both, put them on the tray and start the timer.
+  - ✅ Measure and note both now and after 5 and 10 min. Always replace the lid and wipe the probe.
 rows: [Time, Water (°C), Sand (°C)]
 variants: [Start, 5 min, 10 min]
-reason: Water needs more heat than sand to warm by the same amount. It holds more heat and cools more slowly.
-help: Help with the lukewarm bath and the probe. Set up away from draughts. Stop and dry the tray if water spills.
+reason: Water needs more heat to warm up than equally heavy sand. So it stores more and cools more slowly. Were you right? The sea gives out summer heat in autumn too.
+help: Prepare the water and measure it. Help with the pointed probe. Avoid draughts. If water spills, stop and dry the tray.
 challenges:
-  - Call the warmer cup.
-  - How many °C did each lose?
-  - Guess the drop after a swap. Try page 2.
-how: 🛠️ Set up cups
-why: 💡 How water stores heat
+  child: How many °C did sand and water each drop? Compare.
+  teen: Dress both cups in socks. Guess the new drop. Retest.
+easier: After 10 min, hug both lidded cups with your palms. Which feels warmer?
+next: Which paper gathers more heat in the sunshine?
+how: 🛠️ Prepare both samples
+why: 💡 Understand a heat store
 test: 🧪 Measure the cooling
 improve: 🚀 Improve the comparison
 gap: Mass of each sample
 construction:
-  - ["Zero the scale", "Set an empty cup on the scale. Press the zero button. The scale shows 0."]
   - [
-      "Weigh the samples",
-      "Pour in water until the scale shows 100 g. Zero the scale with the second empty cup. Pour in 100 g of sand. Put a lid on each cup.",
+      "Weigh the sand",
+      "Set an empty cup, 5 cm wide and 7 cm tall, on the scale. Press the zero button. The scale shows 0 g. Add dry sand with a teaspoon until the scale shows 100 g. Put the lid on.",
     ]
   - [
-      "Warm in the bath",
-      "🧑 Set both cups in the bowl. An adult pours in 3 cm of 38 °C water. Every 2 min, lift one lid and take the temperature at the centre. Replace the lid, wipe the probe and measure the other cup. Take both cups out when the readings match above 30 °C.",
+      "Weigh the water and warm the sand",
+      "Zero the scale with the second empty cup. Pour in 100 g of lukewarm water from the jug and put the lid on. Set both cups in the bowl. 🧑 An adult pours in 3 cm of 38 °C water.",
     ]
   - [
-      "Start the timer",
-      "Dry the cups. Set them on the tray and start the timer. Measure at the centre, cover and wipe the probe. For the challenge, use the bath to restore the starting temperature. Swap places on the tray. Measure the 10 min drop again.",
+      "Match the temperatures",
+      "⏳ Every 2 min, stir the sand with a dry teaspoon. Hold the probe tip in the middle of the sand until the number stops changing. Wipe the probe, measure the water the same way and put both lids back. Finish when the readings are within 1 °C. Still not there after 15 min? An adult changes the water in the bowl.",
+    ]
+  - [
+      "Measure the cooling",
+      "Dry the cups, set them on the tray and press the timer. Measure the water at once, then the sand. Write both in the Start row. After each reading, put the lid back and wipe the probe. Measure in the same order after 5 and 10 min.",
     ]

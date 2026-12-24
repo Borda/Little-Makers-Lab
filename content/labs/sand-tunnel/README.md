@@ -1,22 +1,24 @@
 # 🏖️ Tunnel under sand
 
-Will the entrance stay round when the cardboard lining slides out? The child draws the same entrance twice in each trial. The first sketch captures its supported shape. The second shows what remains five seconds after removal.
+What shape will the entrance have when the cardboard lining slides out? The child draws the same entrance twice in each trial. The first sketch captures its supported shape. The second shows what remains five seconds after removal.
 
 ## 🧪 Family trial
 
-Use a level indoor table. An adult checks the sand and helps set out the tray. Measure one 250 ml cup of clean, slightly damp play sand. Stop if it gives off dust. Wash hands after play.
+Use a level indoor table. An adult checks that the sand is clean and slightly damp, then the child builds alone. Set aside 350 ml of play sand, a large mugful. The packed bank needs about 250 ml, so some is left over. Stop if the sand gives off dust. Wash hands after play.
 
-1. Ask for a prediction. Lay a dry tube lengthwise on the tray with 10 cm clear towards the child. Build the mound around the tube so the sand stays out of the bore. Leave 2 cm exposed at each end and pat a 1 cm layer over the top.
-2. Sketch the entrance straight on. Slide the tube slowly along the tray and move it aside. Sketch the view again after five seconds, even if the opening disappears.
-3. Rebuild twice with the same sand and a fresh matching dry tube. Keep the cover, packing, pull direction, speed and observation time as similar as possible. Compare all three pairs. A sticking tube can drag sand with it. Record this separately.
+1. Squeeze a handful. Build only when it holds together in the open hand. Mix in a spoonful of water when it falls apart.
+2. Ask for a prediction. Lay a dry toilet roll tube lengthwise on the tray with 10 cm clear towards the child. Fill both sides first, then pat a 1 cm roof over the top. Leave 2 cm exposed at each end and keep the sand out of the bore.
+3. The child chooses gentle or firm packing and keeps to it in all three trials.
+4. Sketch the entrance straight on. Slide the tube slowly along the tray and move it aside. Count to five and sketch the view again, even if the opening disappears.
+5. Rebuild twice with the same sand and a fresh matching dry tube. Compare all three pairs. A sticking tube can drag sand with it. Repeat that trial.
 
-Allow about 20 minutes for ages 7–12. For a younger observer, trace the outline in the air. With reclaimed clean cardboard tubes, play sand already on hand and borrowed household tools, estimated extra spending is CZK 0. No purchase prices or family timings have been recorded.
+Allow about 20 minutes for ages 7–12. A younger builder can pat the sand and count to five. With reclaimed clean tubes, play sand already on hand and borrowed household tools, estimated extra spending is CZK 0. No purchase prices or family timings have been recorded. The squeeze test, the spoonful of water and the slower pull are practical suggestions that still need a family trial.
 
 ## 📐 Geometry
 
 The [model](scripts/sand_tunnel.py) uses the same [dimensions](dimensions.yaml) for all three starts. Running `make model sand-tunnel` verified contact with the tray, a 4 cm outer diameter, a 10 cm tube, 1 cm of cover and two 2 cm exposed ends. The 6 cm bank fits across a 24 × 20 cm tray with its 16 cm base running across the short side. An 8 cm slide brings the rear end level with the front of the bank, leaving 2 cm of tray for further travel.
 
-The illustrative trapezoidal bank is 5 cm tall with a 5.7 cm crest. Subtracting the cylindrical bore leaves about 250 cm³ of packed sand. The slopes can vary with packing and moisture. The model checks fit only. Sand behaviour, the ease of withdrawal, printing and child trials remain unverified.
+The illustrative trapezoidal bank is 5 cm tall with a 5.7 cm crest. Subtracting the cylindrical bore leaves about 250 cm³ of packed sand. The slopes can vary with packing and moisture. The model checks fit only. The render softens and roughens the bank only after these checks. Sand behaviour, the ease of withdrawal, printing and child trials remain unverified.
 
 ## 💡 Sources
 
@@ -32,6 +34,7 @@ The illustrative trapezoidal bank is 5 cm tall with a 5.7 cm crest. Subtracting 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *When a cave roof falls*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Tunnel under sand* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Tunnel under sand* and update the supporting notes.
 - **v1.1** — Add checked-science sources on damp sand and clarify the tube placement.

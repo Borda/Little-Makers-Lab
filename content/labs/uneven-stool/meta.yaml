@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: uneven-stool
 views:
-  preview: { position: [15, -29, 23], target: [0, 0, 1.0], scale: 24, size: [1440, 900] }
-  lab: { position: [15, -29, 20], target: [0, 0, 1.3], scale: 29, size: [1440, 660] }
+  preview: { position: [-15, -29, 17], target: [1.9, -1.2, 0.8], scale: 21.5, size: [1440, 900] }
+  lab: { position: [-15, -29, 15], target: [1.9, -1.2, 0.7], scale: 21.5, size: [1440, 660] }
 minutes: 20
 age: 7–12
+next: paper-columns
 difficulty: easy
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 10 cm
 comparison: drawings/feet.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,29 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="188" viewBox="0 0 460 188">
-  <g stroke-linejoin="round" stroke-width="2.5">
-    <path d="M37 134l291 25 94-55-289-27z" fill="#699b99" stroke="#1b535a"/>
-    <path d="M37 134l291 25 94-55v11l-94 56-291-26z" fill="#356773" stroke="#1b535a"/>
-    <path d="M60 131l266 23 73-47-265-22z" fill="#8bbab6" stroke="#538c89"/>
-    <path d="M64 115l107 10 54-32-106-11z" fill="#bedbd9" stroke="#427681"/>
-    <path d="M64 115l107 10 54-32-6 28-49 31-99-9z" fill="#80b7bc" stroke="#427681"/>
-    <path d="M79 115l91 9 44-27-92-9z" fill="#56b1d5" stroke="#307e9a"/>
-    <path d="M85 114l49 5m30 3 35-20m-102 8 13-7" fill="none" stroke="#a9e3ed" stroke-width="2"/>
-    <path d="M164 81l51 5 35-21-51-5z" fill="#e1af78" stroke="#795333"/>
-    <path d="M164 81l51 5v55l-51-5z" fill="#bb8757" stroke="#795333"/>
-    <path d="M215 86l35-21v56l-35 20z" fill="#95643b" stroke="#795333"/>
-    <path d="M235 125l112 11 55-32-113-11z" fill="#cae0dd" stroke="#427681"/>
-    <path d="M235 125l112 11 55-32-8 29-46 29-106-10z" fill="#9dc6cb" stroke="#427681"/>
-    <path d="M249 125l96 9 46-27-98-10z" fill="#edf6e9" stroke="#6595a2"/>
-    <path d="M119 67l24 2v12l-24-2z" fill="#ec7c30" stroke="#a84d27"/>
-    <path d="M119 78l24 2 7 11 2 22c-4 9-30 9-37 1l-1-24z" fill="#f3edc8" stroke="#8f825d"/>
-    <path d="M120 104l30 2m-30 3 30 2" fill="none" stroke="#499dbd" stroke-width="2"/>
-    <path d="M155 92l85-45 5 5-85 45z" fill="#edb64e" stroke="#866136"/>
-    <path d="M85 58l259 42 39-22-258-43z" fill="#f7edcb" stroke="#394a54"/>
-    <path d="M85 58l259 42v14L85 72z" fill="#decda0" stroke="#394a54"/>
-    <path d="M344 100l39-22v-13l-39 22z" fill="#c6b37c" stroke="#394a54"/>
-    <path d="M125 35l258 43V65L125 22z" fill="#e7d9b1" stroke="#394a54"/>
-    <path d="M125 35l258 43m-298-13 259 42" fill="none" stroke="#3b7ab1" stroke-width="3"/>
-    <path d="M222 63l129 21 3 3-129-20z" fill="#61b9e2" stroke="#327e95" stroke-width="1.5"/>
-    <path d="M349 91c9 12 0 22-4 28" fill="none" stroke="#398fb5" stroke-width="4" stroke-linecap="round"/>
-    <path d="M345 121l1-9 7 5z" fill="#398fb5" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Rocking channel with a bottle float</title>
+  <path d="M14.9 283.2L609.9 283.2L705.1 160.8L110.1 160.8Z" fill="#9FD3CC" stroke="#0B5A55" stroke-width="2.8"/>
+  <path d="M14.9 283.2L609.9 283.2L609.9 296.8L14.9 296.8Z" fill="#5FA79F" stroke="#0B5A55" stroke-width="2.8"/>
+  <path d="M609.9 283.2L705.1 160.8L705.1 174.4L609.9 296.8Z" fill="#5FA79F" stroke="#0B5A55" stroke-width="2.8"/>
+  <path d="M45.3 197.7L269.7 197.7L348.3 96.7L123.9 96.7Z" fill="#C9DFE6" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M80.5 197.7L298.1 197.7L343.7 139.0L126.1 139.0Z" fill="#74C3EA" stroke="#4C9CC4" stroke-width="1.68"/>
+  <path d="M269.7 197.7L348.3 96.7L343.2 171.5L264.6 272.5Z" fill="#C9DFE6" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M371.7 197.7L596.1 197.7L674.7 96.7L450.3 96.7Z" fill="#C9DFE6" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M430.7 197.7L648.3 197.7L670.1 169.6L452.5 169.6Z" fill="#F3F9FB" stroke="#9DB7C1" stroke-width="1.68"/>
+  <path d="M596.1 197.7L674.7 96.7L669.6 171.5L591.0 272.5Z" fill="#C9DFE6" stroke="#4A6273" stroke-width="2.8"/>
+  <g transform="translate(224 58.8)">
+    <g data-symbol="supplies/bottle" transform="translate(0 67.861) scale(2.31608 2.31608)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27 10V15Q27 18 23 21Q18.5 24.5 18.5 30V56Q18.5 61 23.5 61H40.5Q45.5 61 45.5 56V30Q45.5 24.5 41 21Q37 18 37 15V10Z" fill="#D2E6F3" stroke="#4A6273"/>
+<path d="M34.5 13H36.1V15Q36.1 18.5 40.5 21.8Q44.6 25 44.6 30V56Q44.6 60.1 40.5 60.1H23.5Q20.8 60.1 19.8 58H35.5Q40 58 40 53.5V30Q40 25.5 37 22.5Q34.5 19.5 34.5 13Z" fill="#A9C4D6"/>
+<path d="M18.5 32H45.5V47H18.5Z" fill="#5FB4EE" stroke="#1F4E86"/>
+<path d="M40 32.9H44.6V46.1H40Z" fill="#3F8FD0"/>
+<path d="M23 29Q23.2 26 26 24" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<path d="M23 51V54.5" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<rect x="24.5" y="3" width="15" height="8.5" rx="2" fill="#F57D66" stroke="#9C2F22"/>
+<path d="M35.5 3.9H37.5Q38.6 3.9 38.6 5V9.5Q38.6 10.6 37.5 10.6H35.5Z" fill="#D95B46"/>
+</g>
+<!-- end supplies/bottle -->
+    </g>
   </g>
+  <path d="M190.2 188.0L257.8 188.0L257.8 197.8L190.2 197.8Z" fill="#74C3EA"/>
+  <path d="M45.3 197.7L269.7 197.7L264.6 272.5L50.4 272.5Z" fill="#E4F1F5" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M49.6 238.5L265.5 238.5L262.9 269.9L52.1 269.9Z" fill="#A9DAF0"/>
+  <path d="M371.7 197.7L596.1 197.7L591.0 272.5L376.8 272.5Z" fill="#E4F1F5" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M293.7 99.6L378.7 99.6L426.3 38.4L341.3 38.4Z" fill="#F3D5A8" stroke="#8F4A26" stroke-width="2.8"/>
+  <path d="M378.7 99.6L426.3 38.4L426.3 191.4L378.7 252.6Z" fill="#CF9C60" stroke="#8F4A26" stroke-width="2.8"/>
+  <path d="M293.7 99.6L378.7 99.6L378.7 252.6L293.7 252.6Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.8"/>
+  <path d="M336.2 94.5L383.8 33.3" fill="none" stroke="#8F4A26" stroke-width="7.14"/>
+  <path d="M336.2 94.5L383.8 33.3" fill="none" stroke="#D9A05B" stroke-width="3.4"/>
+  <path d="M310.2 91.3L364.6 91.3L369.9 84.4L315.5 84.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.24"/>
+  <path d="M170.9 39.7L578.9 39.7L578.9 5.7L170.9 5.7Z" fill="#E3CF9E" stroke="#8F4A26" stroke-width="2.8"/>
+  <path d="M141.1 77.9L549.1 77.9L578.9 39.7L170.9 39.7Z" fill="#F8EDCF" stroke="#8F4A26" stroke-width="2.8"/>
+  <path d="M141.1 77.9L549.1 77.9L549.1 43.9L141.1 43.9Z" fill="#F8EDCF" stroke="#8F4A26" stroke-width="2.8"/>
+  <path d="M142.8 68.6L547.4 68.6L547.4 59.2L142.8 59.2Z" fill="#6FA8DC"/>
 </svg>

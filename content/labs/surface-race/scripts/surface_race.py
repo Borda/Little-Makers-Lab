@@ -23,12 +23,12 @@ def assemble() -> None:
     length, width, thickness = d["ramp"]
     radius, tyre_width = d["wheel"]
     body_length, body_width, body_height = d["car"]
-    painted = material("Orange toy paint", (0.90, 0.17, 0.065), (16, 16, 16), 0.003)
+    painted = material("Red toy paint", (0.78, 0.055, 0.04), (16, 16, 16), 0.003)
     glass = material("Dark teal glazing", (0.018, 0.20, 0.26), (10, 10, 10), 0.002, 0.35)
     rubber = material("Black rubber", (0.03, 0.04, 0.055), (30, 30, 30), 0.005)
     rim = material("Silver moulded hub", (0.60, 0.65, 0.69), (16, 16, 16), 0.003)
     birch = material("Birch board", (0.77, 0.54, 0.29), (1.3, 24, 20), 0.012)
-    tape = material("Cream masking tape", (0.92, 0.79, 0.47), (20, 20, 20), 0.004)
+    tape = material("Yellow masking tape", (0.93, 0.56, 0.08), (20, 20, 20), 0.004)
     binding = material("Blue book cover", (0.038, 0.23, 0.42), (15, 15, 18), 0.012)
     pile = material("Teal carpet", (0.10, 0.47, 0.47), (15, 10, 25), 0.09)
     surface = d["sample"][2]
@@ -93,7 +93,26 @@ def assemble() -> None:
     bottom_at_support = upper_bottom.z - (support_edge - upper_bottom.x) * sin(angle) / angle_cos
     if not isclose(surface + book_height, bottom_at_support, abs_tol=0.0001):
         raise ValueError("The book must meet the underside of the ramp")
-    box("Tape at zero", (max(v.x for v in top_edges) + 0.75, 0, surface + 0.015), (1.5, width, 0.03), tape, 0.01)
+    # One strip holds the upper end to the book.
+    book_top = surface + book_height
+    head = min(v.x for v in top_edges)
+    head_top = surface + measured_rise
+    box("Head tape on book", (head - 0.8, 0, book_top + 0.015), (1.6, 4, 0.03), tape, 0.01)
+    box(
+        "Head tape over edge", (head - 0.015, 0, (book_top + head_top) / 2), (0.03, 4, head_top - book_top), tape, 0.005
+    )
+    grip = box("Head tape on board", (0.7 - length / 2, 0, 0.014), (1.4, 4, 0.027), tape, 0.006)
+    grip.matrix_world = ramp_frame @ grip.matrix_world
+    # Two tabs hold the foot outside the wheel tracks. The rolling edge stays free of tape.
+    foot = max(v.x for v in top_edges)
+    tab_width = 2
+    tab_y = width / 2 - tab_width / 2 - 0.3
+    if tab_y - tab_width / 2 <= span / 2:
+        raise ValueError("The foot tape must stay outside the wheel tracks")
+    for side in (-1, 1):
+        box("Foot tape", (foot + 0.75, side * tab_y, surface + 0.015), (1.5, tab_width, 0.03), tape, 0.01)
+        tab = box("Foot tape on board", (length / 2 - 0.6, side * tab_y, 0.014), (1.2, tab_width, 0.027), tape, 0.006)
+        tab.matrix_world = ramp_frame @ tab.matrix_world
     print(f"Ramp {length:g} x {width:g} cm rises {measured_rise:.2f} cm over the surface. Wheel span {span:.2f} cm.")
     light((-20, -24, 37), (0, 0, 1), 9000, 25)
     light((18, 19, 31), (0, 0, 1), 6500, 22)

@@ -1,27 +1,28 @@
 title: Součty dvou kostek
 question: 🔮 Odhadni – Který součet padne nejvíckrát?
 materials:
-  - item: 📄 1 list papíru
+  - item: 📄 1 list papíru A4
     alternative: použitý papír
 tools:
-  - item: 🧊 2 hrací kostky
+  - item: 🧱 2 hrací kostky
     detail: 6 stěn, ideálně dvě barvy
   - item: 🍽️ 1 tác s okrajem
     alternative: víko od krabice
   - item: ✏️ Tužka
 steps:
-  - Pojmenuj svůj součet jako závodníka. Napiš čísla 2 až 12 pod sebe. Zakroužkuj svůj tip.
-  - Hoď oběma kostkami na tác. Je některá mimo nebo šikmo? Hoď oběma znovu.
-  - 🧑 Dospělý ti pomůže s prvními součty. Sečti horní tečky a u součtu udělej čárku. Kostky neměň.
-  - ✅ Po 12, 24 a 36 čárkách zapiš vedoucí součty i počet jejich čárek.
-rows: [Hodů celkem, Vede součet, Má čárek]
+  - Napiš pod sebe čísla 2 až 12. Zakroužkuj součet, který podle tebe vyhraje. To je tvůj závodník.
+  - Hoď oběma kostkami na tác. Leží některá mimo nebo šikmo? Hoď oběma znovu.
+  - Sečti tečky na horních stranách. U tohoto součtu udělej jednu čárku. Házej dál stejnými kostkami.
+  - ✅ Po 12. čárce se zastav. Zapiš součet, který vede, a kolik má čárek. Při shodě zapiš všechny. Pokračuj do 24 a do 36 čárek.
+rows: [Čárek celkem, Vede součet, Má čárek]
 variants: ["12", "24", "36"]
-reason: Každá dvojice čísel padá stejně často. Sedmičku složíš z více dvojic než dvanáctku, a proto padá častěji. V krátké sérii ale může vyhrát i jiný součet.
+reason: Vedl tvůj závodník? Každá dvojice na obrázku padá stejně často. Sedmičku dá víc dvojic než dvanáctku, proto padá častěji. V krátké sérii ale může vyhrát i jiný součet. Stejně to funguje v deskovkách, kde sčítáš dvě kostky.
 help: Pomozte s prvními součty. Držte malé kostky mimo dosah malých dětí.
 challenges:
-  - Ohlas počet čárek svého závodníka.
-  - Z kolika dvojic složíš 7? Počítej 1 + 6 a 6 + 1 zvlášť.
-  - Tipni pořadí 6, 7 a 8. Přidej 36 hodů stejnými kostkami a porovnej obě série.
+  child: Najdi všechny dvojice pro součet 5. Počítej 1 + 4 a 4 + 1 zvlášť. O kolik se jejich počet liší od dvojic pro 7?
+  teen: Místo sčítání odečti menší číslo od většího. Který rozdíl povede? Tipni si a hoď 36krát.
+easier: Házej jen jednou kostkou a dělej čárky k číslům 1 až 6.
+next: Dvojice už spočítat umíš. Která kostka porazí kterou?
 how: 🛠️ Připrav si zápis
 why: 💡 Pochop součty
 test: 🧪 Házej a sčítej

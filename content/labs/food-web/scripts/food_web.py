@@ -116,8 +116,8 @@ def assemble() -> None:
     brown = material("Brown ink", (0.32, 0.155, 0.078), (9, 9, 9), 0.004)
     cream = material("Pale ink", (0.84, 0.71, 0.48), (9, 9, 9), 0.003)
     dark = material("Dark ink", (0.23, 0.16, 0.055), (9, 9, 9), 0.004)
-    yarn = material("Dark blue cotton yarn", (0.028, 0.19, 0.43), (16, 16, 16), 0.027)
-    tips = material("Matte blue arrowheads", (0.04, 0.26, 0.53), (8, 8, 8), 0.012)
+    yarn = material("Red cotton yarn", (0.5, 0.045, 0.02), (16, 16, 16), 0.027)
+    tips = material("Yellow paper arrows", (0.94, 0.53, 0.08), (8, 8, 8), 0.012)
 
     cards: dict[str, bpy.types.Object] = {}
     z = size[2]
@@ -143,7 +143,7 @@ def assemble() -> None:
                 size[0] / (2 * abs(direction.x)) if direction.x else 99,
                 size[1] / (2 * abs(direction.y)) if direction.y else 99,
             )
-            - 0.4
+            - 0.8
         )
         if inset <= 0 or (b - a).length <= 2 * inset:
             raise ValueError("String must have space to span between cards")
@@ -157,23 +157,23 @@ def assemble() -> None:
         lengths.append(sum((p - q).length for p, q in pairwise(path)))
         _strand(f"{food} to {eater}", path, 0.084, yarn)
         # A visible triangular tip sits above the string and points at the eater.
-        base = -1.12 * direction
-        wide = 0.48 * cross
+        base = -d["arrow_side"] * 0.866 * direction
+        wide = d["arrow_side"] / 2 * cross
         tip = path[-1] + Vector((0, 0, 0.09))
         _ink("Paper arrow", tip, [(0, 0), (base.x + wide.x, base.y + wide.y), (base.x - wide.x, base.y - wide.y)], tips)
-    if sum(lengths) >= d["string_length"]:
-        raise ValueError("The strands exceed the supplied length of yarn")
+    if max(lengths) > d["string_length"] or min(lengths) < d["string_length"] - 0.6:
+        raise ValueError("The gaps between the cards do not suit the length of the strings")
     cases = (
         links,
         [edge for edge in links if "mouse" not in edge],
         [edge for edge in links if "grass" not in edge],
-        [edge for edge in links if edge != ["grasshopper", "mouse"]],
+        *([edge for edge in links if edge != removed] for removed in links),
     )
     paths = [_path_count(case, "grass", "owl") for case in cases]
-    if paths != [3, 1, 0, 2]:
+    if paths != [3, 1, 0, 1, 2, 2, 2, 1]:
         raise ValueError(f"Unexpected path counts for the illustrated comparisons: {paths}")
     print(
-        f"Four {size[0]:g} x {size[1]:g} cm cards, yarn {sum(lengths):.2f} cm across five strands, route counts {paths}."
+        f"Four {size[0]:g} x {size[1]:g} cm cards, strings {min(lengths):.2f} to {max(lengths):.2f} cm, route counts {paths}."
     )
 
     table = material("Pale blue worktable", (0.24, 0.48, 0.55), (7, 7, 7), 0.013)

@@ -1,12 +1,19 @@
-# Centimetres. Hold the torch level with the patch and observer's eyes.
+# Centimetres. The bag stands on the chair seat. The child sits on the floor and holds the torch.
 bag_width: 28
 bag_depth: 14
 bag_height: 35
 patch_width: 8
 patch_height: 5
 patch_thickness: 0.15
-patch_center: 17
+patch_x: -5
+patch_center: 16
+paper_side: 8
+paper_x: 5.5
+chair_width: 45
+chair_depth: 40
+seat_height: 45
+back_height: 42
 range: 200
-torch_length: 10
-torch_radius: 1.4
-offsets: [5, 40, 80]
+eye_height: 58
+# Torch lens from the eye, first to the side, then down.
+torch_places: { cheek: [7, 5], shoulder: [18, 18], outstretched arm: [55, 18] }

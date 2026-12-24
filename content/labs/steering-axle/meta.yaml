@@ -1,32 +1,32 @@
-version: v2.0
+version: v3.0
 model: steering-axle
-generator: steering-diagrams
 views:
   preview: { position: [18, -38, 40], target: [2, 1, 2], scale: 28, size: [1440, 880] }
   lab: { position: [9, -34, 43], target: [2, 1, 2], scale: 25.5, size: [1440, 1050] }
 minutes: 45–60
 age: 7–12
+next: trailer-reversing
 difficulty: advanced
 verification: geometry
 layout: guide
-image: drawings/generated/cover.svg
+image: drawings/cover.svg
 illustrations:
-  - drawings/generated/trace.svg
-  - drawings/generated/lengths.svg
-  - drawings/caps.svg
-  - drawings/generated/assemble.svg
-  - drawings/generated/alignment.svg
-  - drawings/generated/flip.svg
-  - drawings/generated/course.svg
-  - drawings/generated/turn.svg
+  - drawings/make-board.svg
+  - drawings/straws.svg
+  - drawings/cap-centre.svg
+  - drawings/tape-straws.svg
+  - drawings/wheels.svg
+  - drawings/flip.svg
+  - drawings/run-a.svg
+  - drawings/turn-b.svg
 troubleshooting:
-  - { image: drawings/rub.svg, step: 4 }
-  - { image: drawings/generated/drift.svg, step: 5 }
+  - { image: drawings/rub.svg, step: 5 }
+  - { image: drawings/drift.svg, step: 4 }
   - { image: drawings/wobble.svg, step: 3 }
-  - { image: drawings/generated/short.svg, step: 8 }
+  - { image: drawings/short.svg, step: 7 }
 trial_values: [A, B]
 sheet:
-  image: drawings/generated/template.svg
+  image: drawings/cutting-sheet.svg
   outlines_mm:
     - [140, 40, 1]
     - [50, 50, 1]

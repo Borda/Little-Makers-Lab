@@ -1,15 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M117 6h147v208h-147Z" fill="#fff9e8" stroke="#153449" stroke-width="3"/>
-<path d="M152 6V181" fill="none" stroke="#1c62a4" stroke-width="3"/>
-<path d="M117 41h6m23 0h6" fill="none" stroke="#1c62a4" stroke-width="3"/>
-<path d="M117 76h6m23 0h6" fill="none" stroke="#1c62a4" stroke-width="3"/>
-<path d="M117 111h6m23 0h6" fill="none" stroke="#1c62a4" stroke-width="3"/>
-<path d="M117 146h6m23 0h6" fill="none" stroke="#1c62a4" stroke-width="3"/>
-<path d="M117 181h6m23 0h6" fill="none" stroke="#1c62a4" stroke-width="3"/>
-<path d="M101 6v35m-6 0h12m-12 -35h12" fill="none" stroke="#1c62a4" stroke-width="2.5"/>
-<text x="55" y="32" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#153449">5 cm</text>
-<path d="M117 190h35m0 -6v12m-35 -12v12" fill="none" stroke="#1c62a4" stroke-width="2.5"/>
-<text x="204" y="199" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#153449">5 cm</text>
-<path d="M278 6v175m-6 0h12m-12 -175h12" fill="none" stroke="#1c62a4" stroke-width="2.5"/>
-<text x="333" y="104" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#153449">25 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Mark out five cards and one strip on an A4 sheet</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="100" y="44" width="237.6" height="168" rx="0" fill="#FFF5DF" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M100 84H300V44M140 44V84M180 44V84M220 44V84M260 44V84" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M100 124H212V84" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M100 32L300 32M100 26L100 38M300 26L300 38" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="200" y="24" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">25 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M88 44L88 84M94 44L82 44M94 84L82 84" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="47" y="70" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M88 84L88 124M94 84L82 84M94 124L82 124" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="47" y="110" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M260 96L300 96M260 90L260 102M300 90L300 102" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="280" y="120" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M100 136L212 136M100 130L100 142M212 130L212 142" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="156" y="160" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">14 cm</text>
+  </g>
 </svg>

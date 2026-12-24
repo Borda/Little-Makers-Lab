@@ -1,30 +1,31 @@
 title: Mokrá ponožka
-question: "🔮 Odhadni – Ve které ponožce zůstane lahev teplejší?"
+question: "🔮 Odhadni – Která lahev zůstane teplejší, v suché, nebo v mokré ponožce?"
 materials:
   - item: 🍼 2 stejné plastové lahve s víčkem
-    detail: 0,5 l
+    detail: 500 ml
   - item: 🧦 2 stejné ponožky
-    detail: stejné
-  - item: 💧 Teplá voda z kohoutku
-    detail: ne horká
+    detail: dospělé, 26 cm
+  - item: 💧 Teplá voda z kohoutku, 2 zip sáčky
+    detail: po 3 l
 tools:
-  - item: 🥣 Miska a 🥛 džbán
+  - item: 🥣 Miska, 🫗 džbán a 🔽 trychtýř
   - item: 🌡️ Kuchyňský teploměr
-    alternative: tvoje ruka
-  - item: 🕒 Hodiny nebo časovač
+    alternative: tvoje dlaně
+  - item: 🕒 Hodiny, 🛀 ručník, 📏 pravítko, ✏️ tužka
 steps:
-  - 🧑 Dospělý nalije z jednoho 🥛 džbánu stejné množství teplé 💧 vody do obou 🍼 lahví a zavře je.
-  - 🧑 Dospělý namočí jednu 🧦 ponožku v 🥣 misce teplé vody ze stejného džbánu a vyždímá ji. Druhá zůstane suchá.
-  - Vyber lahev pro výlet. Každou obleč do jedné ponožky. Dej je 20 cm od sebe na stůl.
-  - ⏳ Za 20 minut vyndej lahve a osuš je. Chyť je do dlaní. Zapiš, která je chladnější, nebo že jsou stejné.
-rows: [Porovnání, Můj tip, Po 20 min]
-variants: [Chladnější lahev, Suchá (°C), Mokrá (°C)]
-reason: Vzduch v suché ponožce vede teplo špatně. V mokré ho nahradila voda, která teplo odvádí rychleji. Vyšel ti tip? Proto zebe v mokrých ponožkách.
-help: Při vodě buďte s dospělým. Ten nalévá teplou vodu z kohoutku, ne horkou. Skonči, když ruka zebe.
+  - 🧑 Dospělý připraví 🫗 džbán a 🥣 misku teplé vody. Nalij z něj do 🍼 lahví stejně vysoko, zavři je.
+  - Namoč jednu 🧦 ponožku v misce. Ždímej ji, dokud kape. Druhou nech suchou.
+  - Přetáhni lahvím ponožky přes víčko až ke stolu. Postav je 20 cm od sebe. Zapiš tip křížkem.
+  - ⏳ Za 20 minut lahve svlékni a osuš. Chyť je do dlaní, pak je vyměň. Dej křížek teplejší.
+rows: [Křížek u teplejší, Suchá, Mokrá]
+variants: [Můj tip, Po 20 min, Teploměr (°C)]
+reason: Vyšel ti tip? Mezi vlákny suché ponožky je vzduch, který vede teplo špatně. Voda v mokré ho vede líp a při vypařování další bere, proto lahev chladne rychleji. Tak zebou i mokré nohy.
+help: Napusťte teplou vodu, ne horkou. Zkuste ji na zápěstí. Buďte u ní a rozlitou utřete. Zebe ruka? Skončete. Sáčky nepatří malým dětem.
+easier: Foukni na suchý prst a pak na mokrý. Co cítíš?
+next: Co zpomalí teplo, které leze k ledu zespodu?
 challenges:
-  - Kterou ponožku bys vyměnil?
-  - Změř rozdíl v °C, jestli máš teploměr.
-  - Tipni vítěze po výměně stran. Zopakuj se stejně teplou vodou.
+  child: Svlečené lahve hned otevři a změř vodu. O kolik °C se liší?
+  teen: Vyměň s dospělým teplou vodu, namoč ponožku. Oblečené lahve zavři do sáčků. Tipni a změř rozdíl.
 how: 🛠️ Obleč lahve
 why: 💡 Pochop, kudy uniká teplo
 test: 🧪 Porovnej dvě ponožky
@@ -33,17 +34,17 @@ gap: Čekání
 construction:
   - [
       "Nalij vodu",
-      "🧑 Dospělý nalije z jednoho džbánu do obou lahví stejné množství teplé vody z kohoutku. Vyzkouší ji na zápěstí a lahve zavře. Sahá voda v obou lahvích stejně vysoko?",
+      "🧑 Dospělý napustí džbán a misku teplé vody a vyzkouší ji na zápěstí. Dej do hrdla lahve trychtýř. Lahev drž a pomalu nalévej, až voda sahá těsně pod zúžení. Stejně naplň druhou. Stojí voda v obou stejně vysoko? Pevně je zavři.",
     ]
   - [
-      "Namoč ponožku",
-      "🧑 Dospělý namočí jednu ponožku v misce vody z téhož džbánu. Pak ji vyždímá. Druhá ponožka zůstane suchá. Kape z mokré ponožky?",
+      "Namoč a vyždímej",
+      "Ponoř jednu ponožku celou do misky. Pak ji nad miskou zkrucuj: jedna ruka točí k tobě, druhá od tebe. Skonči, až z ní nekape. Druhou ponožku nech na suchém místě.",
     ]
   - [
       "Obleč lahve",
-      "Natáhni suchou ponožku na jednu lahev a mokrou na druhou. Ponožka sahá od dna přes víčko. Je každá lahev celá zakrytá?",
+      "Suchýma rukama přetáhni suchou ponožku přes víčko první lahve. Lem táhni dolů, až se dotkne stolu. Mokrou ponožku oblékni stejně druhé lahvi. Je každá lahev celá zakrytá?",
     ]
   - [
       "Postav a čekej",
-      "Postav obě lahve 20 cm od sebe, daleko od topení a okna. Mokrou dej napravo. ⏳ Počkej 20 minut. Pak lahve vyndej z ponožek a osuš je. Porovnej je v dlaních.",
+      "Posuň lahve tak, aby mezi stěnami ponožek bylo 20 cm. Nestojí blízko topení, okna ani na slunci? Křížkem v řádku Můj tip označ ponožku, ve které zůstane lahev teplejší. Zapni ⏳ 20 minut. Pak pokračuj krokem 4 na první straně. Jsou lahve stejně teplé? Dej křížek oběma.",
     ]

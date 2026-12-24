@@ -9,5 +9,10 @@ drop_ml_estimate: 0.05
 milk_drops: [0, 3, 10]
 torch_length: 10
 torch_radius: 1.8
+torch_grip_radius: 1.5
+torch_head: 3.4
 torch_gap: 1
 beam_radius: 0.45
+paper: [15, 0.05, 10]
+tape_width: 1.4
+tape_thickness: 0.03

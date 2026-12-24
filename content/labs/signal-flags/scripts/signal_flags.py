@@ -56,7 +56,7 @@ def assemble() -> None:
         flag_y = length - 5 - side / 2
         flag_x = pivot + side / 2 - width / 4
         flag = box("Paper flag", (flag_x, flag_y, width + 0.01), (side, side, 0.04), colour, 0.025)
-        tab = box("Tape across the pencil", (pivot + 0.32, flag_y - 1.1, width + 0.05), (1.7, 1.3, 0.05), tape, 0.017)
+        tab = box("Tape across the pencil", (pivot + 0.13, flag_y, width + 0.05), (1.45, side - 1, 0.05), tape, 0.017)
         if pivot == left:
             mark = box(
                 "Crayon stripe", (flag_x + 0.15, flag_y - 0.12, width + 0.032), (side - 0.8, 0.9, 0.012), ink, 0.006
@@ -74,7 +74,7 @@ def assemble() -> None:
     for pencil, flag, tab, _ in assemblies:
         pole_edge = max((pencil.matrix_world @ v.co).x for v in pencil.data.vertices)
         flag_edge = min((flag.matrix_world @ v.co).x for v in flag.data.vertices)
-        if not tab.location.x - 0.85 < flag_edge < pole_edge < tab.location.x + 0.85:
+        if not tab.location.x - 0.72 < flag_edge < pole_edge < tab.location.x + 0.72:
             raise ValueError("The tape must straddle the pencil edge and catch the paper")
     # Compare horizontal envelopes in all four arrangements before posing the camera scene.
     turns = [
@@ -93,8 +93,6 @@ def assemble() -> None:
     for part in assemblies[0]:
         part.matrix_world = turns[0] @ part.matrix_world
 
-    ref_w, ref_h = d["reference_size"]
-    box("Blank score slip", (7, -8, 0.02), (ref_w, ref_h, 0.04), white, 0.028)
     picnic_table(0, 10)
     print(
         f"Two flags {side:g} × {side:g} cm; {length - side:g} cm free handle; minimum {min(clearances):.2f} cm across four pose pairs"

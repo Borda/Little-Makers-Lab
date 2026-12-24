@@ -1,34 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="396" height="216" rx="14" fill="#f3f8fa"/>
-<g transform="translate(-87 23) scale(0.91)">
-<path d="M112 25h170v170h-170Z" fill="#e8b87f" stroke="#153449" stroke-width="2.5" />
-<g transform="translate(136 35) scale(1)">
-<path d="M0 0h34v34h-34Z" fill="#f2c46a" stroke="#153449" stroke-width="2.5" />
-<path d="M0 34l-7 7h34l7 -7ZM0 0l-7 7v34l7 -7Z" fill="#bf8238" stroke="#153449" stroke-width="2.5" />
-<path d="M10 34h14l-7 7v11H3V41Z" fill="#ffd05d" stroke="#916121" stroke-width="1.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Turn the stool over and mark two dots on the middle line</title>
+  <path d="M55.3 96.8L8.4 48.7L8.4 46.2L55.3 94.3Z" fill="#DDAE76" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M55.3 96.8L143.6 71.3L143.6 68.7L55.3 94.3Z" fill="#C98F57" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M55.3 94.3L143.6 68.7L96.7 20.7L8.4 46.2Z" fill="#F0CB9A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M84.3 42.8L74.9 33.1L74.9 16.4L84.3 26.0Z" fill="#F88A76" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M84.3 42.8L101.9 37.6L101.9 20.9L84.3 26.0Z" fill="#E8705A" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M84.3 26.0L101.9 20.9L92.5 11.2L74.9 16.4Z" fill="#FF9C8C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M90.0 24.3L96.2 22.5L96.2 39.3L99.7 42.9L93.5 44.7L90.0 41.1Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M31.3 58.1L21.9 48.5L21.9 31.7L31.3 41.3Z" fill="#F88A76" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M31.3 58.1L49.0 53.0L49.0 36.2L31.3 41.3Z" fill="#E8705A" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M31.3 41.3L49.0 36.2L39.6 26.6L21.9 31.7Z" fill="#FF9C8C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M37.0 39.7L43.2 37.9L43.2 54.6L46.7 58.2L40.6 60.0L37.0 56.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M112.4 71.6L103.0 62.0L103.0 45.2L112.4 54.8Z" fill="#F88A76" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M112.4 71.6L130.1 66.5L130.1 49.7L112.4 54.8Z" fill="#E8705A" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M112.4 54.8L130.1 49.7L120.7 40.1L103.0 45.2Z" fill="#FF9C8C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M118.2 53.2L124.4 51.4L124.4 68.2L127.9 71.8L121.7 73.6L118.2 69.9Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M59.5 86.9L50.1 77.3L50.1 60.6L59.5 70.2Z" fill="#F88A76" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M59.5 86.9L77.1 81.8L77.1 65.1L59.5 70.2Z" fill="#E8705A" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M59.5 70.2L77.1 65.1L67.7 55.4L50.1 60.6Z" fill="#FF9C8C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M65.2 68.5L71.4 66.7L71.4 83.5L74.9 87.1L68.7 88.9L65.2 85.3Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M76 116Q82 160 140 162M130.1 155.2L140 162L130.1 168.8" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="164" y="46" width="140" height="140" rx="0" fill="#F0CB9A" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M234.0 46V186.0" fill="none" stroke="#153449" stroke-width="2"/>
+  <circle cx="234" cy="95" r="4.6" fill="#153449"/>
+  <circle cx="234" cy="137" r="4.6" fill="#153449"/>
+  <g data-role="dimension">
+    <path d="M164 33L234 33M164 27L164 39M234 27L234 39" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="199" y="22" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M317 46L317 95M323 46L311 46M323 95L311 95" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="322" y="79.5" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">35 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M317 137L317 186M323 137L311 137M323 186L311 186" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="322" y="170.5" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">35 mm</text>
+  </g>
+  <g data-symbol="supplies/pencil" transform="translate(237 135) scale(0.8 0.8)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
 </g>
-<g transform="translate(136 137) scale(1)">
-<path d="M0 0h34v34h-34Z" fill="#f2c46a" stroke="#153449" stroke-width="2.5" />
-<path d="M0 34l-7 7h34l7 -7ZM0 0l-7 7v34l7 -7Z" fill="#bf8238" stroke="#153449" stroke-width="2.5" />
-<path d="M10 34h14l-7 7v11H3V41Z" fill="#ffd05d" stroke="#916121" stroke-width="1.5" />
 </g>
-<g transform="translate(238 35) scale(1)">
-<path d="M0 0h34v34h-34Z" fill="#f2c46a" stroke="#153449" stroke-width="2.5" />
-<path d="M0 34l-7 7h34l7 -7ZM0 0l-7 7v34l7 -7Z" fill="#bf8238" stroke="#153449" stroke-width="2.5" />
-<path d="M10 34h14l-7 7v11H3V41Z" fill="#ffd05d" stroke="#916121" stroke-width="1.5" />
-</g>
-<g transform="translate(238 137) scale(1)">
-<path d="M0 0h34v34h-34Z" fill="#f2c46a" stroke="#153449" stroke-width="2.5" />
-<path d="M0 34l-7 7h34l7 -7ZM0 0l-7 7v34l7 -7Z" fill="#bf8238" stroke="#153449" stroke-width="2.5" />
-<path d="M10 34h14l-7 7v11H3V41Z" fill="#ffd05d" stroke="#916121" stroke-width="1.5" />
-</g>
-</g>
-<path d="M177 86Q199 48 222 85" fill="none" stroke="#165fa2" stroke-width="4" />
-<path d="M211 69L222 85m-12.6 -5.9L222 85l-1.0 -13.9" fill="none" stroke="#165fa2" stroke-width="4.5" />
-<path d="M226 46h154v154h-154Z" fill="#e8b87f" stroke="#153449" stroke-width="2.5" />
-<path d="M297 123h12m-6 -6v12" fill="none" stroke="#153449" stroke-width="2" />
-<ellipse cx="292" cy="134" rx="5" ry="5" fill="#153449" stroke="#153449" stroke-width="2.5"/>
-<ellipse cx="314" cy="112" rx="5" ry="5" fill="#153449" stroke="#153449" stroke-width="2.5"/>
-<path d="M254 165L284 141m-13.7 2.0L284 141l-5.0 13.0" fill="none" stroke="#165fa2" stroke-width="4.5" />
-<path d="M350 81L322 105m13.7 -2.5L322 105l4.6 -13.1" fill="none" stroke="#165fa2" stroke-width="4.5" />
+<!-- end supplies/pencil -->
+  </g>
 </svg>

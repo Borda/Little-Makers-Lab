@@ -1,47 +1,62 @@
 title: Water climbing uphill
-question: 🔮 Predict – How high will the colour climb in 5 minutes?
+question: 🔮 Predict – Which line will the colour reach in 5 minutes?
 materials:
-  - item: 🧻 Strip of kitchen roll
+  - item: 🧾 Strip of white kitchen roll
     detail: 2 × 14 cm
-  - item: 💧 Cold tap water and 🎨 food colouring
-  - item: 🟨 Piece of tape
+  - item: 💧 Cold water and 🎨 food colouring
 tools:
-  - item: 🥣 Clear plastic mug about 10 cm tall
+  - item: 🥛 Clear plastic mug
+    detail: about 10 cm tall
     alternative: clear plastic cup
-  - item: 🍽️ Plastic tray and ✂️ scissors
-  - item: 📏 Ruler, ✏️ pencil, 🕒 timer
+  - item: 🍽️ Plastic tray and 🧷 clothes peg
+  - item: 📏 Ruler, ✏️ pencil, ✂️ scissors, 🕒 timer
 steps:
-  - 🧑 Keep the mug on the tray and colour the water. Start at a depth of 2 cm.
-  - 🧑 Fold the strip out over the rim. Leave 1 cm in the water. Hold the fold while an adult tapes the end outside. Start the timer.
-  - 🧑 An adult calls 1, 3 and 5 min. Point to the top of the colour and the adult dots it with a pencil.
-  - 🧑 The adult measures and records the heights in cm, with “rim” at the bend. Compare with your guess.
+  - Cut the strip. Draw 8 pencil lines 1 cm apart. Number them 0–7 from the bottom.
+  - 🧑 With an adult, colour 2 cm of water in the mug on the tray. Write your guesses.
+  - Dip the strip up to line 0. Start the timer at once. Fold the paper out over the rim and peg it.
+  - ⏳ At 1, 3 and 5 min find the highest line the colour has reached. Write it down. Then stop.
 rows: [Time, Guess (cm), Height (cm)]
 variants: [1 min, 3 min, 5 min]
-reason: Water clings to the fibres and pulls more water up through the narrow gaps. That is how a paper towel soaks up a spill.
-help: We strongly recommend helping with the water. Cut, call the times and record the heights. Wipe up spills.
+reason: Water clings to the fibres and pulls more water through narrow gaps, so the colour climbs. Was your guess right? Touch a drop with a napkin corner and watch!
+help: Do help with the water. If it spills, stop and wipe the tray and table.
 challenges:
-  - Point to the trail tip when time is called.
-  - Which stretch between dots is longest?
-  - Guess cm on a napkin. 🧑 Measure at 3 min.
-how: 🛠️ Set up the paper slope
-why: 💡 Understand the climb
-test: 🧪 Choose a trail colour
-improve: 🚀 Refine the test
+  child: Compare 0–1, 1–3 and 3–5 min. When did it climb most?
+  teen: Choose another paper, like a napkin. Draw the lines. Guess the 3 min height.
+easier: A younger helper calls out when the colour touches the next line.
+next: Water climbs in gaps. Which cloth holds most?
+how: 🛠️ Build a paper hill
+why: 💡 Understand what pulls water
+test: 🧪 Measure the colour’s climb
+improve: 🚀 Improve the hill
 gap: Water depth
 construction:
   - [
-      "Prepare the strip",
-      "🧑 Measure a 2 × 14 cm rectangle on a paper towel. Cut it out with an adult. Smooth the strip flat and keep it dry. Get a piece of tape wider than the strip.",
+      "Cut out the strip",
+      "📏 On kitchen roll draw a rectangle 14 cm long and 2 cm wide. ✂️ Cut it out. Smooth the strip and keep it dry.",
+    ]
+  - [
+      "Draw the lines",
+      "Lay the strip beside the ruler. The ruler’s zero is at the bottom end. ✏️ Draw the first line 1 cm from the end and write 0 beside it. Draw the next lines 1 cm apart, up to number 7. Do not press hard, because the paper tears easily.",
     ]
   - [
       "Colour the water",
-      "🧑 Stand a clear mug on a tray. With an adult, add food colouring to cold water. Measure the water depth from the bottom. Adjust it to 2 cm. Get the timer ready.",
+      "Stand the mug on the tray. 🧑 With an adult, pour in 2 cm of cold water and add a few drops of colouring. Gently swirl the mug. Is the colour the same everywhere? Write down three guesses.",
     ]
   - [
-      "Fold over the rim",
-      "Lower one end of the strip into the mug. Dip just the last 1 cm, leaving it clear of the bottom. Fold the rest out over the rim. The long part inside should hang straight.",
+      "Dip the strip",
+      "Hold the strip at the top with the numbers facing you. Lower it into the water by the far wall of the mug. Stop when the water touches line 0. 🕒 Start the timer at once with your free hand.",
     ]
   - [
-      "Tape the short end",
-      "🧑 Hold the fold on the rim with a finger. An adult puts tape across the short end outside. The tape sticks to the mug on both sides of the paper. Let go and start the timer. An adult holds the ruler with zero at the waterline. For another round use a dry paper napkin strip of the same size. Dip 1 cm again.",
+      "Fold it and peg it",
+      "Fold the top end out over the rim. Hold it with one hand. 🧷 With the other, push the peg over the fold. Is line 0 still at the water? If not, loosen the peg and move the strip.",
     ]
+  - [
+      "Read the height",
+      "⏳ At 1, 3 and 5 min look from the front through the clear wall. Find the highest line the colour has reached. The picture is only an example and shows line 3. Stop after 5 min. Dry the strip on the tray and keep it.",
+    ]
+checks:
+  - [
+      "The colour does not climb",
+      "The end of the paper hangs above the water. Loosen the peg and lower the strip to line 0. Restart the timer.",
+    ]
+  - ["The colour is at the peg before 5 min", "Write “rim” and the time on the timer. The fast paper wins!"]

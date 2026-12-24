@@ -1,23 +1,27 @@
 # 🔔 Bell with a damper
 
-Does a note linger after a tap when a fingertip touches the opposite rim? This card explores the decay of a sound after a single tap. A paper buzzer has a continuous input from the player's voice.
+How far can a child count before a tapped lid goes quiet, and how far with a fingertip on the opposite rim? This card explores the decay of a sound after a single tap. A paper buzzer has a continuous input from the player's voice.
 
 ## 🧪 Family trial
 
-Use a quiet indoor table away from the stove. Pick a light, cool, all-metal lid with a smooth rolled rim and a secure loop handle. Avoid glass and loose fittings. Have an adult hold both ends of a short cord throughout, keeping hands clear of the space underneath. Put the lid down if the cord slips. Keep the cord away from necks and put it out of young children's reach afterwards. [CPSC toy safety guidance](https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_281.pdf) identifies sharp edges and cords as hazards.
+Use a quiet indoor table away from the stove. Pick a light, cool, all-metal lid with a smooth rolled rim and a secure loop handle. Avoid glass and loose fittings. The child threads a short cord through the handle and evens up its ends. An adult lifts and holds both ends throughout, keeping hands clear of the space underneath. The child stands a ruler on the table and checks the 2 cm gap. Put the lid down if the cord slips. Keep the cord away from necks and put it out of young children's reach afterwards. [CPSC toy safety guidance](https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_281.pdf) identifies sharp edges and cords as hazards.
 
 Use the flat, unsharpened end of a wooden pencil. Keep ears well away from the lid and stop if a tap sounds loud, following [NIDCD hearing guidance](https://www.nidcd.nih.gov/health/protect-your-childs-hearing). Never hit harder to get a clearer result.
 
-1. Predict whether a note will linger with a finger on the rim.
-2. Tap the free right rim, withdrawing the pencil straight away. Listen for any tone after the initial click.
-3. Once quiet, touch the left rim lightly with a fingertip and repeat. Keep the lid, gap, listening position, tapping point and gentleness the same.
-4. Record yes or no for each tap. Compare the three pairs with the prediction. If the results match across columns, report no audible difference under these conditions. A quiet room, the listener and small variations in the taps can all affect this comparison.
+1. Predict the count reached before the lid goes quiet, free and with a finger on the rim.
+2. Tap the free rim and withdraw the pencil straight away. Count at a steady pace from the tap until no tone is heard. Write the number.
+3. Once quiet, rest a fingertip lightly on the opposite rim, tap and count again. Keep the lid, gap, listening position, tapping point and gentleness the same.
+4. Repeat both tests twice more. Compare the three pairs with the prediction. If the counts match across columns, report no audible difference under these conditions. A quiet room, the listener and small variations in the taps can all affect this comparison.
+
+A dull click with no tone usually means that the pencil stayed on the rim or that the rim touches the table. Some lids hardly ring, so try the chosen lid first and swap it if needed. The second page shows the threading, the lift and these two faults.
+
+The lid must be held all the time, so the adult has a light but continuous job. The child does the threading, measuring, tapping, touching, counting and recording.
 
 Allow about 15 minutes. Estimated additional cost is CZK 0 with a borrowed lid, pencil, ruler and leftover string. No purchase or family trial has been recorded.
 
 ## 📐 Geometry
 
-The [model](scripts/damped_bell.py) uses the [dimensions in centimetres](dimensions.yaml). The Blender check measured a 20 cm rim, a 2 cm table clearance and a 20.000 cm cord path around the grip. The posts meet the top of the lid. An 11 cm pencil touches the right rim at x = 10 cm. A temporary fingertip touches the opposite rim at x = −10 cm at the same height. Removing that fingertip leaves the free trial for the illustration.
+The [model](scripts/damped_bell.py) uses the [dimensions in centimetres](dimensions.yaml). The Blender check measured a 20 cm rim, a 2 cm table clearance and a 20.000 cm cord path around the grip. The posts meet the top of the lid. An 11 cm pencil touches the right rim at x = 10 cm. A temporary fingertip touches the opposite rim at x = −10 cm at the same height. The script then removes the fingertip and lays the pencil on the table for the opening illustration, because nothing would hold it in the air.
 
 The pencil length, grip shape and fingertip size illustrate one possible setup. The static check does not establish balance, sound level, audible duration or ease of use. Print and child trials are pending.
 
@@ -35,6 +39,7 @@ The Handbell Ringers of Great Britain's technique for damping a bell with finger
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Quieting vibrations*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Bell with a damper* and revise the trial instructions.
 - **v1.1** — Cite Purdue’s cymbal guide for damping by touch.
 - **v1.1** — Document how a vibrating bell moves air using the Cal Poly Pomona lesson.

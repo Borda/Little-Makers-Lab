@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Start the clock at the first stripe, look again at each time and write</title>
+  <rect x="3" y="3" width="195" height="244" rx="10" fill="#EFF6F9"/>
+  <rect x="202" y="3" width="195" height="244" rx="10" fill="#EFF6F9"/>
+  <g>
+    <path d="M102.0 164.3L23.6 180.0V34.5L102.0 18.8Z" fill="#33435A" stroke="#153449" stroke-width="2.2"/>
+    <path d="M102.0 164.3L180.4 180.0V34.5L102.0 18.8Z" fill="#283648" stroke="#153449" stroke-width="2.2"/>
+  </g>
+  <g>
+    <path d="M12.0 210.0H192.0V215.0H12.0Z" fill="#DFC08F" stroke="#8F4A26" stroke-width="2.2"/>
+    <path d="M28.2 176.0H175.8L192.0 210.0H12.0Z" fill="#F3DDB5" stroke="#8F4A26" stroke-width="2.2"/>
+  </g>
+  <g transform="translate(102 92) rotate(0) scale(1 1)">
+    <rect x="-4.32" y="25.6" width="8.64" height="79.2" rx="2.592" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+    <path d="M1.9 32.6V100.8" fill="none" stroke="#DE9F2F" stroke-width="2.16"/>
+    <circle cx="0" cy="0" r="27.6" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+    <circle cx="0" cy="0" r="24" fill="#42546D" stroke="#8A5A12" stroke-width="1.8"/>
+    <path d="M-18.0 -14.3Q0 -9.7 18.0 -14.3A23.0 23.0 0 0 1 21.3 -8.7Q0 -4.1 -21.3 -8.7A23.0 23.0 0 0 1 -18.0 -14.3Z" fill="#F06FA6"/>
+    <path d="M-21.3 -8.7Q0 -4.1 21.3 -8.7A23.0 23.0 0 0 1 22.3 -5.8Q0 -1.1 -22.3 -5.8A23.0 23.0 0 0 1 -21.3 -8.7Z" fill="#F7CB5E"/>
+    <path d="M-22.3 -5.8Q0 -1.1 22.3 -5.8A23.0 23.0 0 0 1 22.8 -3.0Q0 1.6 -22.8 -3.0A23.0 23.0 0 0 1 -22.3 -5.8Z" fill="#5CC8C0"/>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#8A5A12" stroke-width="1.8"/>
+  </g>
+  <g>
+    <path d="M73.2 204.0Q71.5 172.8 102.0 172.8Q132.5 172.8 130.8 204.0Q102.0 212.1 73.2 204.0Z" fill="#F08A6E" stroke="#9C2F22" stroke-width="2.2"/>
+    <path d="M116.4 178.4Q129.4 188.4 129.8 204.0Q116.4 208.0 104.9 207.7Q122.7 197.8 116.4 178.4Z" fill="#D96F54"/>
+  </g>
+  <g data-symbol="sections/clock" transform="translate(298 42) scale(0.95 0.95)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="28" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M59 34A27.1 27.1 0 0 1 11.5 49.7A30 30 0 0 0 59 34Z" fill="#2E968B"/>
+<path d="M8.2 26Q10.5 15.5 19.5 10.8" fill="none" stroke="#B5EBE3" stroke-width="2.2"/>
+<circle cx="32" cy="32" r="21.5" fill="#FFFAEF" stroke="#0B5A55"/>
+<path d="M32 14V15.5M50 32H48.5M32 50V48.5M14 32H15.5" fill="none" stroke="#2E968B" stroke-width="2.8"/>
+<path d="M32 32V21.5M32 32L41 37.4" fill="none" stroke="#153449" stroke-width="3.6"/>
+<circle cx="32" cy="32" r="3.2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+</g>
+<!-- end sections/clock -->
+  </g>
+  <text data-role="measure" x="262" y="107" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 s</text>
+  <circle cx="322" cy="98" r="22" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <circle cx="322" cy="98" r="18.5" fill="#42546D" stroke="#8A5A12" stroke-width="1.8"/>
+  <text data-role="part" x="322" y="107" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">?</text>
+  <text data-role="measure" x="262" y="155" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 s</text>
+  <circle cx="322" cy="146" r="22" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <circle cx="322" cy="146" r="18.5" fill="#42546D" stroke="#8A5A12" stroke-width="1.8"/>
+  <text data-role="part" x="322" y="155" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">?</text>
+  <text data-role="measure" x="262" y="203" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 s</text>
+  <circle cx="322" cy="194" r="22" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <circle cx="322" cy="194" r="18.5" fill="#42546D" stroke="#8A5A12" stroke-width="1.8"/>
+  <text data-role="part" x="322" y="203" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">?</text>
+  <g data-symbol="supplies/pencil" transform="translate(346 66) scale(0.7 0.7)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
+</g>
+</g>
+<!-- end supplies/pencil -->
+  </g>
+</svg>

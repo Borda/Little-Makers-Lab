@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: block-chart
 views:
   preview: { position: [-11, -34, 20], target: [0, -0.5, 5], scale: 29, size: [1440, 880] }
   lab: { position: [-7, -35, 18], target: [0, -0.6, 5.2], scale: 32, size: [1440, 710] }
 minutes: 20
 age: 4–12
+next: garden-birds
 difficulty: easy
 verification: geometry
 layout: card

@@ -1,25 +1,27 @@
 title: Přistání na Měsíci
-question: 🔮 Odhadni – Kde všechny nohy minou krátery?
+question: 🔮 Odhadni – Kolik nohou modulu spadne do kráterů na místech A, B a C?
 materials:
   - item: 📄 1 list A4 na mapu
-  - item: 🔳 Průhledná fólie, asi 7 × 7 cm
-    alternative: kus čiré složky
+  - item: 🔳 Průhledná fólie 7 × 7 cm
+    alternative: z čirých desek, vystřihne dospělý
 tools:
   - item: 📏 Pravítko, tužka a fix na fólii
-  - item: 🧢 Mince asi 2 cm a víčko asi 3 cm
+  - item: 🪙 Mince asi 2 cm a víčko od lahve asi 3 cm
+  - item: ✂️ Nůžky pro dospělého
 steps:
-  - Na stole vyznač na fólii čtverec 4 × 4 cm. V rozích obkresli minci a doprostřed dej křížek.
-  - Na papír dej křížky A, B, C po 7 cm. Podle obrázku obkresli víčkem 3 krátery.
-  - Jako pilot vyber místo pro přistání. Tipni počet nohou v kráteru. Posuň fólii na A, B a C. Srovnej křížky a fólii neotáčej.
-  - ✅ Zapiš počet nohou v kráteru. Počítej i dotyk okraje. Kde přistaneš?
+  - "Na fólii narýsuj čtverec 4 × 4 cm a doprostřed křížek. V rozích obkresli minci: nohy modulu."
+  - Na papír udělej křížky A, B, C po 8 cm. Podle další strany obkresli víčkem 3 krátery.
+  - Podívej se na místa A, B a C. Napiš do tabulky tip, kolik nohou bude v kráteru.
+  - Polož fólii k dolnímu okraji mapy. Posuň ji křížkem na A, neotáčej ji. ✅ Spočítej nohy v kráteru i na jeho okraji a zapiš je. Zkus B a C. Kde přistaneš?
 rows: [Místo, Můj tip, Nohy v kráteru]
 variants: [A, B, C]
-reason: Noha v kráteru dosedne níž než ostatní, a modul se nakloní. Stejně se kymácí stůl, když má jednu nohu v dolíku. Proto hledej místo, kde mají všechny nohy rovnou zem.
-help: Připravte hladký kus fólie. Má ostrý okraj? Vyměňte ho.
+reason: Vyšel ti tip? Noha v kráteru stojí níž než ostatní, proto se modul nakloní. Stejně se kývá stůl, když má jednu nohu v dolíku. Skutečný modul proto hledá rovnou zem bez kráterů a balvanů.
+help: Předem vystřihněte fólii z čirých desek. Má ostrý okraj? Vyměňte ji.
 challenges:
-  - Ukaž nohu, kvůli které dispečer zastaví přistání.
-  - Kolik přistání vyjde i s dotyky okraje?
-  - Tipni, zda pomůže otočení. Srovnej hranu fólie s úhlopříčkou. Drž křížek a srovnej počty.
+  child: Na volném místě změř mezeru mezi kráterem a nejbližší nohou. Najdi místo s větší mezerou. O kolik mm?
+  teen: Vrať křížek na A. Otoč fólii rohem k B. Tipni, kolik nohou teď bude v kráteru, a spočítej je.
+easier: Obkresli víčko třikrát kamkoli. Posouvej fólii, až nohy krátery minou.
+next: Přistáno! Zkus pracovat v tlustých rukavicích.
 how: 🛠️ Připrav modul a mapu
 why: 💡 Pochop dosednutí
 test: 🧪 Porovnej tři místa
@@ -27,18 +29,18 @@ improve: 🚀 Vylepši přistání
 gap: Rozestup nohou
 construction:
   - [
-      "Vyznač tělo modulu",
-      "Polož hladkou fólii 7 × 7 cm na stůl. Má ostrý okraj? Vyměň ji. Doprostřed narýsuj čtverec 4 × 4 cm. V průsečíku úhlopříček udělej křížek.",
+      "Narýsuj modul",
+      "Polož fólii 7 × 7 cm na stůl. Přidrž pravítko a narýsuj fixem čáru 15 mm od každého okraje. Uprostřed vznikne čtverec 4 × 4 cm. Do jeho středu, 35 mm od okrajů, udělej křížek.",
     ]
   - [
       "Obkresli čtyři nohy",
-      "Polož minci o průměru asi 2 cm středem na roh čtverce a obkresli ji fixem. Zopakuj to v ostatních rozích. Vejdou se celé kruhy na fólii?",
+      "Polož minci středem na místo, kde se kříží dvě čáry. Přidrž ji a obkresli fixem. Zopakuj to v dalších třech rozích čtverce. ⏳ Nech fix minutu zaschnout. Máš čtyři kruhy?",
     ]
   - [
-      "Připrav místa přistání",
-      "List A4 polož na šířku. Uprostřed udělej křížek B. Ve stejné výšce přidej A o 7 cm vlevo a C o 7 cm vpravo. Nech kolem nich místo na fólii.",
+      "Vyznač místa přistání",
+      "Polož list A4 na šířku. Doprostřed udělej tužkou křížek B. Přilož pravítko rovně přes B. Na každou stranu odměř 8 cm a udělej křížky A a C. Nad křížky napiš písmena.",
     ]
   - [
-      "Zakresli krátery",
-      "Od A odměř 2 cm vlevo a 2 cm nahoru, pak od A stejně vpravo dolů. Od B jdi 2 cm vpravo a 2 cm nahoru. Kolem bodů obkresli víčko 3 cm. Křížek fólie dej na A.",
+      "Obkresli tři krátery",
+      "Od A jdi 2 cm směrem od B, pak 2 cm nahoru. Udělej tečku. Znovu od A jdi 2 cm k B a 2 cm dolů. Od B jdi 2 cm k C a 2 cm nahoru. Na každou tečku polož středem víčko a obkresli ho. Krátery vystínuj.",
     ]

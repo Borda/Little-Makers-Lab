@@ -4,4 +4,6 @@ diameters: [1.2, 1.4, 1.5]
 wall: 0.15
 opening: 1
 tape_length: 3
+# One card piece. Each stop is a stack of two pieces.
 bumper: [2, 1, 0.4]
+layers: 2

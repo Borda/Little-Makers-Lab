@@ -1,28 +1,51 @@
 title: Ozvěna u zdi
-question: 🔮 Odhadni – Kolik ozvěn ze tří tlesknutí uslyšíš na každém místě?
+question: 🔮 Odhadni – Na kterých značkách ti zeď zatleská zpátky?
 materials:
-  - item: 🖍️ 1 omyvatelná křída
-    detail: je-li povolená
-  - item: 📄 1 karta pokusu
+  - item: 🤍 1 omyvatelná křída
+    alternative: 4 kamínky
+  - item: 📄 1 list papíru
+    alternative: tahle stránka
 tools:
-  - item: 📏 1 svinovací metr
-    detail: alespoň 5 m
+  - item: 🧶 1 provázek
+    detail: 10 m
+  - item: 📏 1 metr
+    detail: na odměření provázku
   - item: ✏️ 1 tužka
 steps:
-  - 🧑 S dospělým najdi širokou hladkou zeď u klidného hřiště.
-  - 📏 🧑 Dospělý odměří 10, 20 a 40 m kolmo ke zdi. Ty každé místo označ křídou, nebo si ho zapamatuj.
-  - Předem zvol favorita pro ozvěnu. Všude tleskni 3× stejně čelem ke zdi. Po každém tlesknutí potichu napočítej do dvou a poslouchej.
-  - ✅ Zapiš, kolikrát jsi slyšel tlesknutí dvakrát. Když ani jednou, napiš 0.
-rows: [Odstup, Můj tip, Ozvěny ze 3]
-variants: [10 m, 20 m, 40 m]
-reason: Část zvuku se od zdi odrazí zpět. Z dálky se vrací později, proto ho uslyšíš zvlášť. Zblízka splyne s tlesknutím. Stejně ti odpoví skála v horách.
-help: Ověřte pravidla hřiště. Zvolte suchou volnou plochu mimo provoz. Při hluku nebo silném větru pokus odložte.
+  - 🧑 S dospělým najdi na klidném hřišti širokou rovnou zeď. 🧑 Dospělý přišlápne u zdi konec provázku. Jdi s druhým rovně od zdi, až se napne.
+  - Nakresli tam 🖍️ značku 1. Posuňte provázek ke značce a stejně přidej 2, 3 a 4. Zapiš tip pro 1, 2 a 4.
+  - Stoupni si na značku čelem ke zdi. Tleskni jednou silně. Potichu napočítej do dvou a poslouchej. Tleskni tak 3×.
+  - ✅ Kolikrát bylo jedno tlesknutí slyšet dvakrát? Zapiš 0 až 3. Pak běž na další značku.
+rows: [Značka, Můj tip, Ozvěny ze 3]
+variants: [1 (10 m), 2 (20 m), 4 (40 m)]
+reason: Zvuk letí ke zdi, odrazí se a letí zpátky. Zdálky má delší cestu, přijde později a slyšíš ho zvlášť. Zblízka může splynout s tlesknutím. Vyšel ti tip? Zkus zavolat na velký dům.
+help: Odměřte předem 10 m provázku. Ověřte pravidla hřiště. Vyberte suchou plochu mimo provoz a zůstaňte u dítěte. Za hluku, větru nebo bouřky pokus odložte.
 challenges:
-  - Ohlas dvojí tlesk při lovu ozvěn.
-  - O kolik dvojích tlesků vyhrál favorit?
-  - 🧑 Tipni počet ve 30 m. Zkus krok 3 u téže zdi.
-how: 🛠️ Připrav místa k tlesknutí
+  child: Vrať se na nejlepší značku. Tleskni 3× dutými dlaněmi. O kolik ozvěn se počet změnil?
+  teen: Tipni a ověř počet na značce 3. Kde nejblíž u zdi ještě slyšíš ozvěnu?
+easier: Mladší pomocník zvedne ruku, když uslyší tlesknutí dvakrát.
+next: Ozvěna přišla pozdě. Proč i hrom přijde až po blesku?
+how: 🛠️ Připrav značky
 why: 💡 Pochop ozvěnu
-test: 🧪 Porovnej místa
+test: 🧪 Porovnej značky
 improve: 🚀 Vylepši pokus
 gap: Od zdi
+construction:
+  - [
+      "Napni provázek",
+      "🧑 Dospělý si stoupne ke zdi a přišlápne konec provázku. Vezmi druhý konec a jdi rovně od zdi. Zastav se, až se provázek napne. Nakresli u nohou čáru a k ní 1.",
+    ]
+  - [
+      "Přidej další značky",
+      "🧑 Dospělý přejde s koncem provázku na značku 1. Ty jdi dál stejným směrem, až se provázek napne. Nakresli značku 2. Stejně přidej 3 a 4. Leží všechny v jedné řadě? Provázek pak sbal, ať nikdo nezakopne.",
+    ]
+  - [
+      "Tleskni a poslouchej",
+      "Stoupni si špičkami na značku, čelem ke zdi. Tleskni jednou silně plochými dlaněmi. Zůstaň potichu a v duchu napočítej do dvou. Až pak tleskni znovu, celkem 3×. Začni na značce 1, pak jdi na 2 a na 4.",
+    ]
+checks:
+  - [
+      "Okolo je hluk",
+      "Počkej, až bude ticho, a tleskni znovu. Pořád nic ani na značce 4? Tleskni silněji, nebo s dospělým zkus jinou zeď.",
+    ]
+  - ["Značky běží šikmo", "Smaž je a začni znovu. Stoupni si zády ke zdi a jdi rovně před sebe."]

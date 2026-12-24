@@ -1,46 +1,62 @@
 title: Záhyby ve střevě
-question: 🔮 Odhadni – Vejde se do stejné trubky víc papíru, když ho poskládáš?
+question: 🔮 Odhadni – Kolik cm papíru se vejde jednou dokola do trubky bez záhybu a kolik se záhyby?
 materials:
   - item: 📄 1 pevný papír
-    detail: 13 × 6 cm
-  - item: 📄 3 tenké proužky
-    detail: 20 × 5 cm
-  - item: 🟨 Páska
+    detail: 13 × 5 cm
+  - item: 📄 4 tenké proužky
+    detail: 18 × 6 cm z listu A4
+  - item: 📎 3 kancelářské sponky a 🟨 páska 5 cm
 tools:
   - item: ✂️ Nůžky se zaoblenou špičkou
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 📏 Pravítko 20 cm a ✏️ tužka
 steps:
-  - 🧑 U stolu stoč pevný papír do trubky. Překryj krátké okraje o 1 cm a slep je.
-  - Na proužcích udělej 0, 1 a 2 záhyby. Pro každý udělej dvě čárky 2 cm od sebe. Přilož je k sobě a sevři hřebínek.
-  - Vyber proužek, který podle tebe schová nejvíc papíru. Proužek přitiskni ke stěně, záhyby dovnitř. Označ, kam dosáhl jeho začátek.
-  - ✅ Rozlož ho, změř a zapiš délku od začátku ke značce. Opakuj ve stejné trubce.
+  - Vystřihni díly a stoč pevný papír do trubky. 🧑 Dospělý ji podrží a ty přelep spoj páskou.
+  - Jeden proužek nech hladký. Na druhém udělej jeden záhyb, na třetím dva. Na záhyby nasuň sponky.
+  - Do tabulky napiš tipy. Veď proužek v trubce jednou dokola po stěně. U čárky na trubce ho označ.
+  - ✅ Rozlož ho a změř od kraje s hvězdičkou ke značce. Délku zapiš. Zkus další proužek.
 rows: [Záhyby, Tip (cm), Délka (cm)]
 variants: ["0", "1", "2"]
-reason: Záhyby vměstnají víc papíru do stejné trubky. V tenkém střevě záhyby zvětšují plochu, a čím víc plochy, tím víc živin se vstřebá.
-help: Pomozte s nůžkami a přidržením záhybů. Pokud se papír trhá, zastavte a vyměňte proužek.
+reason: Vyšel ti tip? Záhyb odbočí od stěny dovnitř a zpátky, a tak spotřebuje papír navíc. I v tvém tenkém střevě záhyby zvětšují plochu, a tak se vstřebá víc živin.
+help: Pomozte s nůžkami a přidržte trubku při lepení. Když se papír trhá, zastavte a vyměňte proužek.
+easier: Mladší dítě sundá sponku, rozloží záhyb a ukáže schovaný papír.
+next: Tady tělo bere živiny. Jak do něj proudí vzduch?
 challenges:
-  - Rozlož záhyb a ukaž skrytý kus papíru.
-  - Kolik cm přidaly dva záhyby proti hladkému pásku?
-  - Tipni délku se záhybem po 3 cm. Ve stejné trubce srovnej s 2 cm. Rozlož a měř.
+  child: O kolik cm se liší délka hladkého proužku a proužku se dvěma záhyby?
+  teen: Na čtvrtém proužku udělej záhyb z čar 5 a 8 cm od kratšího kraje. Tipni délku a změř ji ve stejné trubce.
 how: 🛠️ Sestav trubku a výstelku
 why: 💡 Pochop výhodu záhybů
 test: 🧪 Porovnej tři proužky
 improve: 🚀 Vylepši výstelku
-gap: Obvod trubky asi
+gap: Výška trubky
 construction:
   - [
-      "Spoj krátké strany",
-      "🧑 S dospělým připrav papír 13 × 6 cm a tři tenké proužky 20 × 5 cm. Pevný papír stoč tak, aby se strany dlouhé 6 cm překryly o 1 cm.",
+      "Nastříhej papíry",
+      "Na tenký list A4 narýsuj podle pravítka čtyři proužky 18 × 6 cm. Vystřihni je. Čtvrtý si schovej na později. Z pevného papíru stejně vystřihni kus 13 × 5 cm. Nakresli na něj čáru 1 cm od kratšího kraje.",
     ]
   - [
-      "Přelep spoj zvenku",
-      "Horní a dolní okraj srovnej. Spoj po celé délce zvenku přelep páskou. Podívej se do trubky. Otvor má být kulatý a uvnitř bez pásky.",
+      "Slep trubku",
+      "Stoč pevný papír. Druhý kratší kraj přilož přesně k čáře. 🧑 Dospělý trubku podrží. Ty přelep celý spoj zvenku páskou. Pak zvenku nakresli od horního okraje krátkou čárku.",
     ]
   - [
-      "Sevři hřebínky",
-      "První proužek nech hladký. Na druhém udělej 3 cm od začátku dvě čárky 2 cm od sebe, přilož je k sobě a sevři hřebínek vysoký 1 cm. Na třetím udělej stejný a o 6 cm dál ještě jeden na téže straně.",
+      "Nakresli čáry",
+      "Na tři proužky nakresli hvězdičku ke kratšímu kraji. Jeden proužek je hotový. Na druhý nakresli čáry 5 a 7 cm od kraje s hvězdičkou. Na třetí nakresli čáry 5, 7, 11 a 13 cm od něj.",
     ]
   - [
-      "Najdi konec kolečka",
-      "Zasuň vždy jeden proužek podél vnitřní stěny. Hřebínky míří do středu. Po jednom obtočení udělej na delším konci čárku přesně u první krátké hrany.",
+      "Zvedni záhyb",
+      "Polož proužek hvězdičkou nahoru. Přisuň čáry 5 a 7 cm k sobě. Papír mezi nimi se zvedne. Stiskni ho po celé délce do záhybu vysokého 1 cm. Na třetím proužku stejně spoj i čáry 11 a 13 cm.",
     ]
+  - [
+      "Nasuň sponku",
+      "Na každý záhyb nasuň jednu sponku. Všechny nasuň od stejného dlouhého kraje. Čáry teď drží u sebe.",
+    ]
+  - [
+      "Obejdi trubku a udělej značku",
+      "Postav trubku na stůl. Vsuň do ní proužek sponkami nahoru a záhyby dovnitř. Nahoře vyčnívá 1 cm. Kraj s hvězdičkou dej k čárce na trubce. Veď proužek po stěně jednou dokola. Až znovu dojdeš k čárce na trubce, udělej na proužku značku.",
+    ]
+  - [
+      "Rozlož a změř",
+      "Vyndej proužek, sundej sponky a uhlaď záhyby. Nulu pravítka přilož ke kraji s hvězdičkou. Přečti centimetry u značky a zapiš je do sloupce Délka. Stejně změř další proužky.",
+    ]
+checks:
+  - ["Záhyb se rozevírá", "Přisuň čáry zase k sobě. Stiskni záhyb nehtem a nasuň sponku až po ohyb drátu."]
+  - ["Proužek nedrží u stěny", "Přihlaď ho prstem ke stěně od hvězdičky dál. Značku udělej až potom."]

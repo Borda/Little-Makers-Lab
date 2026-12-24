@@ -4,6 +4,13 @@ challenge_spacing: 15
 strand_length: 25
 strand_radius: 0.1
 clay_radius: 1
-# Flatten the bottoms of the feet. Keep three tips separate inside the top ball.
+# Flatten the bottoms of the feet and the top of the ball under the cap. Keep three tips separate inside the top ball.
 flat_depth: 0.12
 tip_offset: 0.2
+# A drink bottle cap, open side up, and the coins for the test. The coin is a Czech 1 Kč.
+cap_diameter: 3
+cap_height: 1.5
+cap_wall: 0.15
+coin_diameter: 2
+coin_thickness: 0.185
+coins: 20

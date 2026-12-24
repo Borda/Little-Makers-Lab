@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" stroke-linecap="round" stroke-linejoin="round">
+  <title>A square without a number</title>
+  <rect x="0" y="0" width="240" height="150" rx="10" fill="#EFF6F9"/>
+  <rect x="30" y="22" width="180" height="30" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="120" y="22" width="30" height="30" rx="0" fill="#23323F" stroke="#4A6273" stroke-width="2"/>
+  <rect x="150" y="22" width="30" height="30" rx="0" fill="#23323F" stroke="#4A6273" stroke-width="2"/>
+  <path d="M60 22V52M90 22V52M120 22V52M150 22V52M180 22V52" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M34 57V64H116V57" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <text data-role="reading" x="75" y="112" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">3</text>
+  <path d="M124 57V64H176V57" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <text data-role="reading" x="150" y="112" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">2</text>
+  <circle cx="195" cy="37" r="23" fill="none" stroke="#BC3B25" stroke-width="4"/>
+</svg>

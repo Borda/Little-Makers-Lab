@@ -1,25 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="292" viewBox="0 0 600 292">
-  <title>Suspended school magnet with a paper direction card</title>
-  <rect data-map="hide" width="600" height="292" rx="20" fill="#DCF0F1"/>
-  <path d="M75 240H525" stroke="#90BBC5" stroke-width="4" stroke-linecap="round"/>
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M111 90L148 69H279L242 90Z" fill="#E4B478"/>
-    <path d="M111 90H242V234H111Z" fill="#BC8652"/>
-    <path d="M242 90L279 69V213L242 234Z" fill="#97653E"/>
-    <path d="M151 90L188 69H210L173 90V120H151Z" fill="#E3C38D" stroke="none"/>
-    <path d="M95 66H434V77H95Z" fill="#D9A95E"/>
-    <path d="M129 38H269V66H129Q120 66 120 57V47Q120 38 129 38Z" fill="#257C6D"/>
-    <path d="M132 45H265V59H132Q127 59 127 54V50Q127 45 132 45Z" fill="#FFF5DF"/>
-    <path d="M304 225L339 190H491L463 244H304Z" fill="#FFFDF5"/>
-    <path d="M410 77V177" fill="none"/>
-    <path d="M380 178H410V192H380Q374 192 374 186V184Q374 178 380 178Z" fill="#2869AE"/>
-    <path d="M410 178H443Q449 178 449 184V186Q449 192 443 192H410Z" fill="#C64F47"/>
-    <path d="M406 174H414V180H406Z" fill="#F3C552" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Magnet hanging above a sheet with three start arrows</title>
+  <rect data-map="hide" width="720" height="300" rx="20" fill="#DCF0F1"/>
+  <rect data-map="hide" y="236" width="720" height="64" rx="20" fill="#C5DEDF"/>
+  <rect x="148.6" y="44" width="198" height="220" rx="2" fill="#BC8652" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="329" y="46" width="16.1" height="216.5" rx="0" fill="#A9713F" stroke="none" stroke-width="0"/>
+  <rect x="236.6" y="45" width="22" height="37.4" rx="0" fill="#E3C38D" stroke="none" stroke-width="0"/>
+  <rect x="126.6" y="39" width="330" height="5" rx="1" fill="#F3C552" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="154.1" y="14.8" width="187" height="24.2" rx="3" fill="#257C6D" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="161.8" y="19.2" width="179.3" height="15.4" rx="0" fill="#FFF5DF" stroke="#0B5A55" stroke-width="1.2"/>
+  <path d="M354.74 289.41H517.54L545.26 238.59H382.46000000000004Z" fill="#FFFDF5" stroke="#4A6273" stroke-width="2"/>
+  <path d="M450 264H512.7M506.1 260.04L512.7 264L506.1 267.96M450 264H387.3M393.90000000000003 260.04L387.3 264L393.90000000000003 267.96" fill="none" stroke="#617285" stroke-width="2.2"/>
+  <path d="M450 264L457.524 250.206M452.244 253.506L457.524 250.206L460.824 254.826" fill="none" stroke="#617285" stroke-width="2.2"/>
+  <path d="M450 44V209" fill="none" stroke="#153449" stroke-width="2"/>
+  <rect x="431.3" y="44" width="22" height="3" rx="0" fill="#F3C552" stroke="#8A5A12" stroke-width="1"/>
+  <g transform="translate(450 215.6)">
+    <rect x="-44" y="-6.6" width="44" height="13.2" rx="2" fill="#2869AE" stroke="#1F4E86" stroke-width="2"/>
+    <rect x="0" y="-6.6" width="44" height="13.2" rx="2" fill="#C64F47" stroke="#9C2F22" stroke-width="2"/>
+    <rect x="-16.5" y="-8.1" width="16.5" height="16.2" rx="1" fill="#F3C552" stroke="#8A5A12" stroke-width="1.6"/>
   </g>
-  <path d="M338 230L382 230M452 228L424 228M419 208L427 200" stroke="#617285" stroke-width="3"/>
-  <path d="M334 230L344 225V235ZM461 228L451 233V223ZM433 195L430 205L423 200Z" fill="#617285"/>
-  <path d="M451 80V173M443 80H459M443 173H459" fill="none" stroke="#14586F" stroke-width="3"/>
-  <text x="468" y="136" text-anchor="start" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold" fill="#153449">15 cm</text>
-  <text x="430" y="189" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">N</text>
-  <text x="391" y="189" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">S</text>
+  <path d="M519 261H541V268H519Z" fill="#F3C552" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M359 261H381V268H359Z" fill="#F3C552" stroke="#8A5A12" stroke-width="1.2"/>
+  <text data-role="part" x="394" y="229" text-anchor="end" fill="#1F4E86" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">S</text>
+  <text data-role="part" x="500" y="229" text-anchor="start" fill="#9C2F22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">N</text>
+  <g data-role="dimension">
+    <path d="M474 46L474 206M480 46L468 46M480 206L468 206" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="490" y="136" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">15 cm</text>
+  </g>
 </svg>

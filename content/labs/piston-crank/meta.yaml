@@ -1,29 +1,33 @@
-version: v3.0
+version: v4.0
 model: piston-crank
 generator: crank-diagrams
 views:
   preview: { position: [5, -25, 45], target: [0, 0, 0.3], scale: 32, size: [1440, 880] }
   lab: { position: [3, -18, 46], target: [0, 0, 0.3], scale: 31, size: [1440, 930] }
-minutes: 45–60
-age: 9–12
+minutes: 60–75
+age: 10–12
+next: gear-direction
 difficulty: challenging
 verification: geometry
 layout: guide
-image: drawings/generated/cover.svg
+image: drawings/cover.svg
 illustrations:
-  - drawings/generated/board.svg
-  - drawings/generated/parts.svg
-  - drawings/generated/rails.svg
-  - drawings/generated/piston.svg
-  - drawings/generated/crank.svg
-  - drawings/generated/mount.svg
-  - drawings/generated/stroke.svg
-  - drawings/generated/outer.svg
+  - drawings/base.svg
+  - drawings/glue-parts.svg
+  - drawings/holes.svg
+  - drawings/rails.svg
+  - drawings/draw.svg
+  - drawings/piston.svg
+  - drawings/legs.svg
+  - drawings/crank.svg
+  - drawings/mount.svg
+  - drawings/stroke.svg
+  - drawings/outer.svg
 troubleshooting:
-  - { image: drawings/jam.svg, step: 3 }
-  - { image: drawings/tight.svg, step: 4 }
-  - { image: drawings/spacer.svg, step: 6 }
-  - { image: drawings/marks.svg, step: 7 }
+  - { image: drawings/jam.svg, step: 4 }
+  - { image: drawings/tight.svg, step: 7 }
+  - { image: drawings/spacer.svg, step: 8 }
+  - { image: drawings/marks.svg, step: 10 }
 trial_values: [A, B]
 sheet:
   image: drawings/generated/template.svg

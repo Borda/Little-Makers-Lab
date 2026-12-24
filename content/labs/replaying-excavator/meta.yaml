@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: replaying-excavator
 views:
-  preview: { position: [15, -45, 37], target: [0, 0, 5], scale: 37, size: [1160, 680] }
-  lab: { position: [15, -45, 37], target: [0, -3, 4], scale: 43, size: [1160, 580] }
-minutes: 85
+  preview: { position: [18, -48, 40], target: [9, 0, 3.5], scale: 57, size: [1440, 860] }
+  lab: { position: [17, -48, 40], target: [9, 1, 3.8], scale: 64, size: [1440, 640] }
+minutes: 120
 age: 10–12
+next: program-drum
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A · B
+caption: A + B
 comparison: drawings/trials.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

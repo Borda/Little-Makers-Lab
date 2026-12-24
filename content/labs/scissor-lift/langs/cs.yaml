@@ -1,51 +1,67 @@
 title: Nůžkový zvedák
-question: 🔮 Odhadni – Kam se pohne plošina, když přiblížíš spodní příčky?
+question: 🔮 Odhadni – Nohu zvedáku přisuneš dvakrát o 2 cm. Kdy deska stoupne víc?
 materials:
   - item: 📦 Karton
-    detail: 2 lišty 15 × 2 cm, deska 18 × 8 cm
-  - item: 🧻 4 papírová brčka
-    detail: zkrať na 8 cm
-  - item: 📎 1 rozevírací spojka
-  - item: 🟨 Páska
+    detail: 4 lišty a deska 18 × 8 cm
+  - item: 🥤 5 papírových brček
+    detail: po 10 cm
+  - item: 📄 Šablona, 🟨 páska a 🟩 lepidlo
 tools:
   - item: ✂️ Nůžky
+  - item: ✏️ Ostrá tužka
   - item: 📏 Pravítko
-  - item: ✏️ Tužka
+    detail: 20 cm
 steps:
-  - ✂️ Zaobli lišty. 🧑 Dospělý propíchne středy. Spoj je volně do X.
-  - 🟨 Na každý konec přilep brčko napříč. Desku přilep k jedné horní příčce.
-  - "Nakresli čáry 0, 9, 11 a 13 cm. Jedno spodní brčko drž na 0, druhé na 13. 🧑 Dospělý změří výšku desky. Vyber čáru pro jeviště."
-  - ✅ Posuň druhé brčko na 11 a 9. 🧑 Dospělý změří výšku. Zapiš výsledky. Vyšel tip?
-rows: [Rozteč, Tip (cm), Výška (cm)]
+  - Nalep lišty na karton. ✂️ Vystřihni je i desku. 🧑 Dospělý propíchne křížky. Rozšiř dírky tužkou.
+  - Propoj lišty brčky. 🟨 Levou nohu přilep k 0, desku k brčku nad ní.
+  - Pravou nohu posuň na 13. Postav pravítko nulou na stůl a změř výšku desky.
+  - Tipni výšku pro 11 a 9. Posuň nohu a změř. Prsty nech mimo X. ✅ Zapiš. Kdy deska stoupla víc?
+rows: [Od nohy k noze, Můj tip (cm), Výška (cm)]
 variants: [13 cm, 11 cm, 9 cm]
-reason: Když se příčky přiblíží, lišty se postaví a deska stoupne. Tak zvedá auto dílenský zvedák.
-help: Na stole zakryjte nožky spojky páskou. Prsty mimo X. Při záseku zastavte. Bez zátěže.
+reason: Přisuneš nohu, lišta se postaví a zvedne desku. Konec ležící lišty stoupá rychle, konec strmé pomalu. První posun proto zvedl desku víc. Vyšel ti tip? Co doma stojí na nohách do X?
+help: Pod píchání dejte zbytek kartonu. Tuhé lišty nastříhejte předem. Desku nezatěžujte. Při záseku zastavte.
 challenges:
-  - "Ohlas začátek na své čáře."
-  - "O kolik cm plošina stoupla ze 13 na 9 cm?"
-  - "🧑 Tipni a změř výšku prázdné plošiny na 10 cm."
-how: 🛠️ Postav pohyblivé X
+  child: Postav vedle zvedáku hračku. U které čáry dosáhne deska k její hlavě?
+  teen: Tipni, o kolik deska stoupne z 9 na 7 cm. Změř to.
+easier: Zkus to bez desky. Posouvej nohu a sleduj, jak X roste.
+next: Lišty držely desku rovně. Udrží tak pásky i polici?
+how: 🛠️ Postav zvedák
 why: 💡 Pochop zdvih
-test: 🧪 Změř výšku
+test: 🧪 Změř výšku desky
 improve: 🚀 Vylepši pokus
-gap: Rozteč spodních příček
+gap: Od nohy k noze
 construction:
   - [
-      "Připrav lišty a desku",
-      "Připrav dvě lišty 15 × 2 cm, desku 18 × 8 cm a čtyři brčka po 8 cm. Zaobli konce lišt a na každé označ střed, 7,5 cm od konce.",
+      "Nastříhej díly",
+      "Nalep zelené i oranžové lišty ze šablony na karton a vystřihni je. Přidej desku 18 × 8 cm. Zkrať pět brček silných 6 mm na 10 cm podle proužku.",
     ]
   - [
-      "Spoj lišty do X",
-      "🧑 Dospělý propíchne obě značky. Překřiž lišty a prostrč spojku. Popros dospělého, ať nožky volně rozevře a přelepí. Lišty se musí hýbat.",
+      "Udělej dírky",
+      "🧑 Dospělý propíchne křížky hrotem tužky. Protlač tužku dál a otáčej s ní. Krajní dírky rozšiř jen tak, aby brčko nevypadlo, ale šlo v nich otočit. Prostřední udělej volnější.",
     ]
   - [
-      "Přilep čtyři příčky",
-      "Ke každému konci X přilep střed jednoho brčka. Srovnej všechna brčka rovnoběžně napříč zvedákem, aby se obě spodní opírala o stůl.",
+      "Spoj zelené lišty",
+      "Každým koncem obou zelených lišt prostrč brčko. Venku nech na obou stranách 2 cm. Kolem brčka těsně u lišty omotej pásku, ať nevyklouzne.",
     ]
   - [
-      "Polož prázdnou desku",
-      "Desku přilep jen k jedné horní příčce. Druhá pod ní musí klouzat. Uchop konce spodních brček a zlehka je přibliž. Prsty nech mimo X. 💡 Deska se naklání do strany? Vrať příčky na 13 cm. Srovnej středy brček pod sebou a desku vycentruj.",
+      "Propoj obě dvojice",
+      "Oranžové lišty přilož zvenku. Prostrč brčko všemi čtyřmi prostředními dírkami a oba konce omotej páskou. Otáčejí se lišty lehce jako nůžky?",
     ]
+  - [
+      "Přidej oranžová brčka",
+      "Rozevři lišty do X. Oranžové konce spoj posledními dvěma brčky. I tady omotej pásku těsně u lišt. Teď zvedák stojí na čtyřech nohách.",
+    ]
+  - [
+      "Přilep levou nohu",
+      "Přilep dráhu na stůl před zvedák. Zelenou nohu postav k čáře 0 a oba konce jejího brčka přilep ke stolu. Oranžovou nohu nech volnou. Posuň ji na 13.",
+    ]
+  - [
+      "Přilep prázdnou desku",
+      "Polož desku tak, aby vlevo přečnívala o 4 cm. Vpředu i vzadu ji přilep jen k hornímu brčku nad nulou. Druhá strana musí klouzat. Prsty drž mimo X.",
+    ]
+checks:
+  - [Deska se prohýbá, "Odlep ji na pravé straně. Pevná zůstane jen nad nulou."]
+  - [Zvedák se naklání, "Srovnej lišty kolmo k brčkům. Pásku omotej znovu, těsně u lišt."]
 craft_title: Lišty a dráha zvedáku
 craft_link: Šablona
-craft_hint: Obkresli lišty na karton. Přenes křížky pro spojku. Podle proužku zkrať brčka. Vystřihni dráhu a přilep ji na stůl. Dívej se shora. Střed každého spodního brčka srovnej s čárou na obou koncích.
+craft_hint: Nalep lišty na karton a teprve pak je vystřihni. Kroužky ukazují, jak velké mají být dírky. Podle modrého proužku zkrať brčka. Dráhu vystřihni a přilep na stůl před zvedák.

@@ -2,24 +2,26 @@ title: Kompozit z papíru a nití
 question: 🔮 Odhadni – Co udělá trhlina, když narazí na nit?
 materials:
   - item: 📄 1 list papíru A4
-  - item: 🧵 4 bavlněné nitě po 6 cm
+  - item: 🧶 4 silnější barevné bavlněné nitě po 6 cm
   - item: 🟩 1 školní lepicí tyčinka
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko
+  - item: ✏️ Tužka
 steps:
-  - ✂️ Vystřihni 6 čtverců 8 × 8 cm. Stříhej je stejně vůči hraně listu.
-  - 🟩 Tence natři 3 čtverce. Přidej nitě dle obrázku a páry stiskni. ⏳ Suš podle obalu.
-  - 🧑 Popros o 2 cm zářezy uprostřed spodních hran. Kde trhlina potká nit?
-  - ✅ U stolu pomalu roztahuj zářezy. Před škubnutím přestaň. Zapiš směr trhlin.
-rows: [Vzorek, Můj tip, Směr trhliny]
+  - ✂️ Narýsuj a popiš 6 čtverců 8 × 8 cm. Vystřihni je.
+  - 🟩 Celé natři jedno A, B a C. Polož nitě. Přiklop stejným písmenem a stiskni. ⏳ Nech 10 minut schnout.
+  - 🧑 Popros o zářezy 2 cm zdola do obou listů, 4 cm od rohu. Tipni si cesty trhlin.
+  - ✅ Chyť oba listy po stranách zářezu a pomalu táhni od sebe. Neškubej. Skonči, když nit drží nebo je trhlina nahoře. Zapiš cestu.
+rows: [Vzorek, Můj tip, Cesta trhliny]
 variants: [A, B, C]
-reason: Tah trhá papír na špičce trhliny vlákno po vláknu. Příčná nit tah převezme, takže trhlina zastaví nebo uhne podél ní. Tak drží i páska s vlákny.
+reason: Vyšel ti tip? Tah míří na špičku trhliny, takže se papír trhá tam. Nit napříč převezme část tahu, a tak může trhlinu zastavit nebo odklonit. Proto se i látka trhá hůř než tenká fólie.
 help: Nastřihněte oba listy u každého páru stejně. Hlídejte tah mimo obličej.
+easier: Vynech C. Porovnej jen A bez nití a B s nitěmi napříč.
+next: Nitě hlídaly trhlinu. Co udrží ucho krabice?
 challenges:
-  - Ukaž konec trhliny.
-  - Kolikrát trhlina uhnula?
-  - B s 1 nití. Kam trhlina uhne?
+  child: Změř trhliny A a B od spodní hrany. O kolik cm se liší?
+  teen: Z dalšího papíru slep D. Zvol jiný směr nití. Kam trhlina povede teď?
 how: 🛠️ Slep vzorky
 why: 💡 Pochop výztuhu
 test: 🧪 Vyzkoušej trhání
@@ -28,17 +30,20 @@ gap: Strana čtverce
 construction:
   - [
       "Připrav šest čtverců",
-      "Na listu A4 odměř dvě řady po třech čtvercích 8 × 8 cm. Vystřihni je a zachovej jejich směr. Rozlož tři dvojice vedle sebe. Připrav čtyři nitě po 6 cm.",
+      "Polož list A4 na šířku. Narýsuj dvě řady po třech čtvercích 8 × 8 cm. Do levých horních rohů napiš A, B, C. Čtverce vystřihni. Připrav čtyři nitě po 6 cm.",
     ]
   - [
       "Polož nitě",
-      "Spodní díly tence potři lepidlem. A nech bez nití. Na B polož dvě nitě vodorovně, na C dvě svisle. Každou dej 1 cm od středu. Na obou koncích nech 1 cm k okraji.",
+      "Jeden čtverec A, B a C celý tence natři na straně s písmenem. A nech bez nití. Na B polož nitě napříč, 3 cm od spodní a 3 cm od horní hrany. Na C je polož svisle, 3 cm od obou bočních hran.",
     ]
   - [
-      "Zakryj výztuhu",
-      "Přiklop každou dvojici bez otočení. Srovnej rohy a přitlač, ať nitě nevyklouznou. Dodrž pořadí A, B, C a nech lepidlo zaschnout podle obalu.",
+      "Zakryj nitě",
+      "Vezmi druhý čtverec se stejným písmenem. Písmeno nech nahoře a čitelné. Srovnej rohy, čtverec polož a celý ho přitlač. Nech 10 minut schnout.",
     ]
   - [
-      "Zkontroluj nástřihy",
-      "🧑 Dospělý nastřihne oba listy každé dvojice od středu spodní hrany 2 cm vzhůru. Zkontroluj, že všechny nástřihy jsou stejně dlouhé a žádná nit není přestřižená.",
+      "Natrhni vzorek",
+      "🧑 Zářez od dospělého nech dole. Chyť oba listy najednou, jednou rukou vlevo od zářezu a druhou vpravo. Táhni ruce pomalu od sebe. Přestaň, když nit drží nebo je trhlina nahoře. Kudy vedla?",
     ]
+checks:
+  - ["Nit vyklouzla z papíru", "Slep nový vzorek. Natři celý čtverec až k okrajům, přitlač ho a nech déle schnout."]
+  - ["Trhá se jen jeden list", "Slep nový vzorek. Sevři oba listy mezi palec a prsty a táhni je najednou."]

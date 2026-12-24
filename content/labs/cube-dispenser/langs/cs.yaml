@@ -1,79 +1,74 @@
 title: Dávkovač jedné kostky
-question: "🔮 Odhadni – Který stisk vydá jednu kostku pro tvou objednávku?"
+question: "🔮 Odhadni – Jak daleko zatlačíš spodní kostku ve věži, aby vypadla jen ona?"
 materials:
-  - item: 📦 Tenký karton, krabice a páska
-    detail: karton aspoň 21 × 20 cm
+  - item: 📦 Tenký karton
+    detail: 21 × 13 cm
+  - item: 📦 Pevná krabice
+    detail: aspoň 18 × 10 cm
+  - item: 🟨 Papírová páska
 tools:
   - item: 🧱 5 lehkých kostek
-    detail: 4 cm
-  - item: 🧰 Nůžky, fix, pravítko a tác
+    detail: hrana 4 cm
+  - item: 🍽️ Tác
+    detail: nižší než krabice
+  - item: ✂️ Nůžky, 📏 pravítko a 🖊️ fix
 steps:
-  - Z pruhu 21 × 10 cm slep komínek vysoký 10 cm, uvnitř 4,4 × 4,4 cm. 🧑 Popros dospělého o dva protilehlé otvory dole přes celou šířku, vysoké 4,4 cm.
-  - 🟨 Komínek přilep na krabici předním otvorem nad tác. Slep tři kostky za sebe. Řadu přisuň k zadnímu otvoru a označ start. Shora vlož dvě kostky.
-  - Na řadu shora přilep svislý kartonek 4 × 1,4 cm, 1 cm od komínku. Tlač řadu dovnitř až po zarážku. Zapiš počet spadlých kostek. Vrať řadu na start. Zasuň vyčnívající kostku zpět. Doplň na dvě.
-  - ✅ Zkus to třikrát. Přesuň zarážku na 3 cm a pak na 5 cm a opakuj. Když se kostka zasekne, zastav.
+  - 🧑 Dospělý vystřihne dva otvory. Pak slep komínek.
+  - Přilep ho na krabici, otvorem nad tác. Slep řadu tří kostek, přisuň ji k zadnímu otvoru. Označ start.
+  - Na řadu přilep zarážku 1 cm od komínku. Vlož do komínku dvě kostky. Ke každé dráze zapiš tip.
+  - Zatlač řadu, až se zarážka opře o komínek. ✅ Zapiš, kolik kostek spadlo. Vrať řadu na start, vyčnívající kostku zasuň a doplň komínek na dvě. Zkus to 3×. Pak zarážku přelep na 3 a 5 cm. Když kostka vázne, netlač a zavolej dospělého.
 rows: [Dráha, Můj tip, Tři počty]
 variants: [1 cm, 3 cm, 5 cm]
-reason: Řada vytlačí spodní kostku a podrží horní. Ta klesne, až řadu vytáhneš.
-help: Vystřihněte otvory. Upevněte krabici. Zaseknutý komínek vyprázdněte.
+reason: Řada vystrčí spodní kostku a podepře horní. Když řadu vytáhneš, horní kostku nic nedrží, a tak klesne. Vyšel ti tip? Stejně klesne stoh knih, když vytáhneš spodní.
+help: Vystřihněte dva otvory. Krabici přilepte ke stolu. Zaseknutou kostku vyndejte vy.
 challenges:
-  - "Ohlas, kolik kostek se vydalo."
-  - "Která nejkratší dráha dala tři jedničky?"
-  - "Tipni počet s dráhou o 0,5 cm kratší. Třikrát vrať řadu na rysku a doplň na dvě."
+  child: Vrať řadu na start. Nastav nejlepší dráhu. Kolikrát z 5 vydá jednu kostku?
+  teen: Zkus 5× nejlepší dráhu a 5× o 5 mm kratší. Napřed tipni. O kolik se počty liší?
+easier: Mladší pomocník volá „Jednu kostku, prosím!“ a počítá, kolik jich spadlo.
+next: Kostky už vydáváš po jedné. Umí stroj spočítat i auta?
 how: 🛠️ Postav dávkovač
 why: 💡 Pochop výměnu kostek
 test: 🧪 Vyzkoušej tři dráhy
 improve: 🚀 Vylepši dávkování
-gap: Šířka kostky
+gap: Hrana kostky
 construction:
   - [
-      "Označ ohyby",
-      "Přenes šablonu na tenký karton nebo narýsuj pruh 21 × 10 cm. Podél obou dlouhých hran označ 4,5, 9, 13,5 a 18 cm. Spoj protější značky. Na konci zbývá 3 cm na chlopeň.",
+      "Narýsuj pruh",
+      "Obkresli šablonu na karton, nebo narýsuj pruh 21 × 10 cm. Na obou dlouhých hranách udělej značky po 45 mm, celkem čtyři. Spoj protější značky. Zbude chlopeň 30 mm, na obrázku žlutá. Chlopeň dej vpravo. Ve druhém a čtvrtém poli zleva označ dole otvor vysoký 44 mm.",
     ]
   - [
-      "Ukaž dva otvory",
-      "Polož pruh chlopní vpravo. Odspodu označ 4,4 cm na druhém a čtvrtém poli zleva. 🧑 Dospělý vystřihne obě označené části přes celou šířku polí. Zůstaly mezi nimi celé stěny?",
+      "Vystřihni otvory",
+      "Vystřihni celý pruh po obrysu. 🧑 Oba otvory s křížkem vystřihne dospělý. Prostřih vede přes celou šířku pole. Zůstaly vedle otvorů celé stěny?",
     ]
   - [
       "Slep komínek",
-      "Ohni stěny podle pravítka. Přilož chlopeň zvenčí na první stěnu. Přelep spoj páskou. Podívej se shora. Změř vnitřní šířku v obou směrech. Hledej čtverec 4,4 × 4,4 cm.",
+      "Ohni pruh podle pravítka na všech čtyřech čarách. Polož ho na stůl a chlopeň dej navrch, zvenku na první stěnu. Přelep ji páskou po celé délce. Uvnitř naměříš 44 × 44 mm. Postav komínek a vlož shora kostku. Sjede sama až na stůl?",
     ]
   - [
-      "Zkus jednu kostku",
-      "Postav komínek na stůl. Spusť dovnitř kostku o hraně 4 cm. Dosedne až na stůl? Zvedni komínek. 💡 Drhne? Nech dospělého komínek vyprázdnit. Narovnej rohy a přelep spoj zvenčí.",
+      "Přilep komínek na krabici",
+      "🧑 Dospělý přilepí krabici ke stolu. Přisuň k ní tác. Komínek postav otvory dolů na kraj krabice. Jeden otvor míří nad tác, druhý k dlouhému kusu krabice. Obě plné stěny přilep dole páskou. Vidíš oběma otvory až na tác?",
     ]
   - [
-      "Usaď komínek",
-      "🧑 Dospělý upevní krabici u tácu. Postav přední otvor na hranu nad tácem. Páskou přichyť obě plné boční stěny ke krabici. Vidíš zadním otvorem skrz?",
-    ]
-  - [
-      "Spoj tři kostky",
-      "Srovnej tři kostky o hraně 4 cm těsně za sebe. Přelep oba spoje páskou. Přejeď po řadě prstem. Nikde nesmí trčet konec pásky.",
-    ]
-  - [
-      "Označ start",
-      "Přisuň čelo řady zezadu k otvoru. Zastav přesně u stěny. Na krabici udělej rysku u zadního konce řady. Odtáhni řadu a zkus najít start podle rysky.",
-    ]
-  - [
-      "Vyznač tři dráhy",
-      "Na horní straně řady měř vždy od čela u komínku. Udělej značky v 1, 3 a 5 cm. Třetí značka už leží na druhé kostce.",
+      "Slep řadu a označ start",
+      "Sraz tři kostky těsně za sebe. Oba spoje přelep z boků páskou. Přisuň řadu k zadnímu otvoru, až se srovná se stěnou komínku. U druhého konce řady udělej na krabici čáru. To je start.",
     ]
   - [
       "Přidej zarážku",
-      "Na značku 1 cm postav napříč kartonek široký 4 cm a vysoký 1,4 cm. Přilep ho zezadu páskou. Posuň prázdným komínkem řadu k zarážce. Vrať ji na start.",
+      "Vystřihni z kartonu zarážku 40 × 28 mm. Přehni ji podél napůl do tvaru L. Od konce řady u komínku naměř 1, 3 a 5 cm a fixem udělej tři značky. Stojící půlku postav na značku 1 cm. Ležící půlka míří od komínku. Tu přilep páskou. Mezera mezi zarážkou a komínkem je dráha.",
     ]
   - [
-      "Naplň komínek",
-      "Vlož shora jednu kostku. Na ni polož druhou. Obě mají ležet rovně. Zadní konec řady zůstává u rysky. 💡 Kostka visí nakřivo? Zastav. Komínek vyprázdní dospělý.",
+      "Vrať vyčnívající kostku",
+      "Kostka jen vyčnívá a nespadla? Zapiš 0. Nejdřív vrať řadu na start. Pak prstem zasuň kostku zpátky pod horní. Když kostka spadla, vrať ji shora do komínku. Před každým stiskem jsou uvnitř dvě. Po třech stiscích zarážku odlep a přilep na další značku.",
+    ]
+checks:
+  - [
+      "Kostka se vzpříčila",
+      "Přestaň tlačit. 🧑 Dospělý kostku vyndá. Narovnej rohy komínku a spoj přelep zvenku. Zkus, jestli jedna kostka sjede až dolů.",
     ]
   - [
-      "Zkus jeden stisk",
-      "Posuň řadu po zarážku. Spočítej kostky na tácu. Zapiš i nulu. Vrať řadu na rysku. Při nule jemně zasuň vyčnívající kostku zpět pod horní. Drhne? Zastav a zavolej dospělého. Doplň na dvě kostky. Po třech stiscích přesuň zarážku na 3 cm, pak na 5 cm.",
-    ]
-  - [
-      "Když kostka uvázne",
-      "Přestaň tlačit. 🧑 Dospělý vyprázdní komínek. Zkontroluj rohy, volné otvory a hladké spoje řady. Zkus znovu jednu kostku bez řady. Klouže volně? Teprve pak vrať stejné nastavení a pokus opakuj.",
+      "Zarážka se ohnula",
+      "Řada zajela moc daleko, tenhle pokus nepočítej. Zarážku narovnej a přilep dvěma proužky pásky. Vrať řadu na start.",
     ]
 craft_title: Komínek a zarážka
 craft_link: Šablona
-craft_hint: Přenes obrys i čárkované ohyby. Dospělý vystřihne obě pole s křížem. Žlutou chlopeň přilep zvenčí. Zelený díl je zarážka. Horní hranu měřítka srovnej s čelem řady kostek.
+craft_hint: Vystřihni díly a obkresli je na karton. Čárkované čáry jsou ohyby. Pole s křížkem vystřihne dospělý. Červený díl je zarážka. Horní kraj bílého měřítka přilož ke konci řady u komínku.

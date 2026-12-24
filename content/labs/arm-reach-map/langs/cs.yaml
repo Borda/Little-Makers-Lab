@@ -1,45 +1,73 @@
 title: Dosah ramene na mapě
-question: 🔮 Odhadni – Na které značky dosáhne špička, když uvolníš loket?
+question: 🔮 Odhadni – Na které cíle dosáhne ruka, která nesmí ohnout loket?
 materials:
-  - item: 📦 Karton A4 a 2 kartonové proužky
-  - item: 🧰 2 papírové nýty a papírová páska
+  - item: 📦 Vlnitý karton
+    detail: A4 a kousek 2 × 2 cm
+  - item: 📦 Tenký karton
+    detail: 10 × 5 cm
+    alternative: krabice od cereálií
+  - item: 🔩 2 papírové nýty
+  - item: 🟨 Papírová páska
 tools:
-  - item: ✏️ Tužka, 📏 pravítko a ✂️ nůžky
+  - item: ✏️ Tužka
+  - item: 📏 Pravítko
+  - item: ✂️ Nůžky
+  - item: 🪛 Šídlo pro dospělého
+    detail: a silný karton pod něj
 steps:
-  - Vyber první místo pro doručení. Na kartonu vyznač rameno a cíle A a B.
-  - 🧑 Připrav díly. Dospělý je spojí nýty. Přilep mapu ke stolu.
-  - Přelep narovnaný loket. Vyznač C pod špičkou u čárky 14 cm. Zkus A, B a C otáčením u ramene.
-  - ✅ Odlep pásku z lokte. Zkus stejné cíle a zapiš rozdíl. Mapu nech na místě.
-rows: [Cíl, Pevný loket, Volný loket]
+  - Nakresli na karton bod P a cíle A a C. Cíl B dej, kam chceš. Vystřihni díly.
+  - 🧑 Dospělý propíchne pět dírek. Spoj díly nýty a přilep mapu ke stolu.
+  - Narovnej rameno a přelep loket 6 cm pásky. U každého cíle si tipni. Špičkou otáčej kolem P. Zapiš, které cíle trefí.
+  - ✅ Odlep pásku a veď špičku na stejné cíle. Co se změnilo?
+rows: [Cíl, S páskou, Bez pásky]
 variants: [A, B, C]
-reason: Rovné díly drží špičku stejně daleko od ramene. Ohnutím ji přiblížíš. Tak si rukou přitáhneš hrnek blíž.
-help: Vystřihněte díly. Propíchněte karton na podložce. Přimáčkněte nožky nýtů. Malé díly držte od batolat.
+reason: Špička rovného ramene je pořád 14 cm od P. Krouží, a blízké cíle proto mine. Ohnutý loket ji přiblíží. Tak si i ty přitáhneš hrnek. Vyšel ti tip?
+help: Propíchněte dírky šídlem na podložce, prsty mimo hrot. Nýty a malé díly držte dál od batolat.
 challenges:
-  - Doruč vzkaz. Ohlas dotyk špičky s cílem.
-  - Na kolik dalších cílů dosáhne volný loket?
-  - Přidej dva cíle. Tipni a spočítej zásahy před zajištěním lokte a po něm.
+  child: S páskou zastav špičku třikrát. Změř, o kolik se liší dálka od P.
+  teen: Přelep loket ohnutý. Tipni, které cíle teď špička trefí, a ověř to.
+easier: Mladší pomocník vybírá cíl a hlásí, když se ho špička dotkne.
+next: Špička kroužila kolem P. Kde je střed talíře?
 how: 🛠️ Sestav pohyblivé rameno
 why: 💡 Pochop dosah
 test: 🧪 Zkontroluj tři cíle
 improve: 🚀 Rozšiř mapu
-gap: "Dosah nataženého ramene"
+gap: "Celé rameno"
 construction:
   - [
       "Nakresli mapu",
-      "Polož karton A4 naležato. Označ bod ramene P uprostřed, 3 cm od spodní dlouhé hrany. Od P vyznač A 6 cm nahoru. B dej 8 cm vpravo od A. Udělej pomocnou čárku 14 cm nad P. Značky můžeš přenést i ze šablony. 💡 Je B výš než A? Srovnej spodní okraje a znovu zkontroluj P.",
+      "Polož vlnitý karton A4 naležato. Bod P vyznač 15 cm od kratšího okraje a 3 cm od spodního. Cíl A je 6 cm nad P a cíl C 14 cm nad P. Cíl B dej, kam chceš, třeba 8 cm vedle A. Kolem A, B a C nakresli kolečka široká 1 cm. Značky můžeš přenést ze šablony.",
     ]
   - [
-      "Připrav dva díly",
-      "Narýsuj proužek 9 × 2 cm a druhý 8 × 2 cm. Na obou vyznač otvory 1 cm od levého konce a v půlce šířky. Na delším vyznač druhý otvor 1 cm od pravého konce. Na kratším nakresli špičku uprostřed pravého konce. Vyznač také čtvereček 1 × 1 cm jako podložku. 🧑 Dospělý vystřihne díly, špičku a podložku.",
+      "Vystřihni tři díly",
+      "Na tenký karton narýsuj dlouhý díl 9 × 2 cm a díl se špičkou 8 × 2 cm. Šikmé hrany špičky začínají 1 cm před koncem. Na dlouhém díle udělej křížek 1 cm od obou konců, na druhém 1 cm od rovného konce. Z vlnitého kartonu si připrav čtvereček 2 × 2 cm s křížkem uprostřed. Díly vystřihni.",
     ]
   - [
-      "Připevni oba klouby",
-      "🧑 Dospělý propíchne díly, střed podložky a P na mapě. Nýtem spojí levý otvor delšího dílu s mapou v P. Mezi mapu a díl vloží podložku. Další nýt spojí pravý otvor delšího dílu s levým otvorem špičky. Kratší díl leží nahoře. Nožky nýtů rozevře a přimáčkne. Zkus, zda se oba klouby otáčejí. Přilep mapu ke stolu.",
+      "Předej práci se šídlem",
+      "Dej silný karton pod místo, kde se bude píchat. 🧑 Dospělý propíchne šídlem pět dírek. Dvě jsou v dlouhém díle, jedna v díle se špičkou, jedna ve čtverečku a jedna v bodě P na mapě. Zkus, zda každou dírkou projde nýt.",
     ]
   - [
-      "Vystřídej dvě nastavení",
-      "Narovnej díly a přelep loket napříč papírovou páskou. Rameno se dál otáčí v P. Otoč špičku k čárce 14 cm. Dívej se shora a vyznač C přímo pod špičkou. Při otáčení vyznač pár dalších poloh špičky. Spoj je do oblouku. Zapiš, na které cíle dosáhneš. Potom pásku z lokte sejmi a zkus stejné cíle. Přelep ho znovu pro dalšího hráče.",
+      "Spoj loket",
+      "Polož díl se špičkou na konec dlouhého dílu, dírku na dírku. Prostrč nýt shora. Otoč oba díly spodní stranou nahoru. Rozevři nožky nýtu a přitiskni je. Tento kloub je loket. Ohni ho tam a zpátky.",
     ]
+  - [
+      "Připevni rameno k mapě",
+      "Polož čtvereček na bod P. Na něj dej volnou dírku dlouhého dílu. Díl se špičkou je nahoře. Prostrč druhý nýt vším až pod mapu. Mapu otoč, rozevři nožky a přitiskni je. Otoč ji zpátky. Rameno se má točit kolem P.",
+    ]
+  - [
+      "Přelep loket",
+      "Přilep všechny rohy mapy ke stolu. Narovnej rameno podle pravítka. Polož 6 cm pásky podél ramene, středem na loket. Přejeď ji prstem. Drž díl u špičky a otáčej celým ramenem kolem P. Zapiš, které cíle špička trefí.",
+    ]
+  - [
+      "Uvolni loket",
+      "Jednou rukou přidrž dlouhý díl. Druhou pomalu odlep pásku. Mapu nech na místě. Veď špičku ke stejným cílům a dovol lokti, aby se ohýbal. Zapiš, které trefí teď. Pro dalšího hráče rameno narovnej a znovu přelep.",
+    ]
+checks:
+  - [
+      "Špička mine i cíl C",
+      "Loket pod páskou není rovný. Odlep ji, narovnej rameno podle pravítka a přelep loket znovu.",
+    ]
+  - ["Mapa se točí s ramenem", "Trochu povol nožky nýtu v bodě P. Pak mapu narovnej a znovu přilep všechny rohy."]
 craft_link: Šablona
 craft_title: Díly ramene a značky na mapu
-craft_hint: "Obkresli díly 1 na karton i s křížky. Na kartonu A4 si označ P. Srovnej obě P. Spodní čáru rámečku 2 dej na dolní hranu kartonu. Přenes A, B a čárku 14 cm tlakem tužky. Sundej papír. C vyznač až špičkou."
+craft_hint: "1: Obkresli oba díly ramene na tenký karton, čtvereček na vlnitý. 2: Vystřihni rámeček. Polož ho P na P, spodní čárou na okraj mapy. Protlač křížky tužkou."

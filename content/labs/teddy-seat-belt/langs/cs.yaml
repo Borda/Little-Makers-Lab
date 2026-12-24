@@ -3,46 +3,66 @@ question: 🔮 Odhadni – Jak daleko se medvídek při zastavení posune?
 materials:
   - item: 🧵 1 proužek látky
     detail: asi 2 × 16 cm
-  - item: 🟨 Papírová páska
+    alternative: stuha
+  - item: 🟨 Papírová páska a 📄 hladký papír
   - item: 🛒 Vozík s korbou
     detail: širokou asi 10 cm
 tools:
   - item: 🧸 Malý sedící medvídek
-  - item: 🛏️ Polštář
-  - item: 📏 Pravítko
+  - item: 🛏️ Polštář a ✂️ nůžky
+  - item: ✏️ Tužka a 📏 pravítko
     detail: 30 cm
 steps:
-  - "📏 Doma na rovné podlaze dej vozík 30 cm od polštáře. Posaď medvídka čelem k polštáři a zády k zadní stěně korby. Vyber název zastávky u polštáře."
-  - 🧑 Začni bez pásu. Pak s dospělým přilep konce pásu zevnitř k bokům korby 2 cm před bříškem. Potřetí dej pás až k bříšku.
-  - Vždy vše vrať na místo, zapiš tip a stejně lehce postrč vozík k polštáři.
-  - 📏 Po zastavení změř a zapiš mezeru za zády v cm. Při pádu napiš křížek.
+  - "📏 Doma na rovné podlaze dej vozík 30 cm od polštáře. Posaď medvídka zády k zadní stěně korby. Kouká na polštář?"
+  - Zapiš tip bez pásu. Je dráha volná? Lehce postrč vozík k polštáři a hned ho pusť.
+  - 📏 Až vozík stojí, změř mezeru za zády. Při pádu napiš křížek.
+  - "🟨 Vrať vozík i medvídka na start. Přilep pás 2 cm před bříško. Je jen pro hračku. Tipni si a jeď stejně. Potřetí dej pás až k bříšku."
 rows: [Pás, Tip (cm), Posun (cm)]
 variants: [Bez pásu, Mezera 2 cm, U bříška]
-reason: Kdy byl posun nejmenší? Polštář zastaví vozík, ale medvídek se pohybuje dál, protože se sám od sebe nezastaví. Pás ho přibrzdí. Proto se v autě připoutáváme.
+reason: Vyšel ti tip? Polštář zastaví jen vozík. Medvídek jede dál, dokud ho nezbrzdí tření nebo pás. Proto se v autě připoutáváme. Kudy tam vede tvůj pás?
 help: Pás patří jen na hračku. Zkontrolujte kola i pás. Zastavte, když se něco uvolní nebo někdo vstoupí do dráhy.
 challenges:
-  - "Ohlas zastávku u polštáře."
-  - "Porovnej mezery za zády u pásů."
-  - "Tipni posun při 1 cm u bříška. Změř ze stejného startu."
+  child: Vyber jinou hračku. O kolik centimetrů se posune bez pásu?
+  teen: Tipni posun při mezeře 1 cm u bříška. Změř ho ze stejného startu.
+easier: Jeď jen bez pásu. Ohlas zastávku a ukaž, kam se medvídek posunul.
+next: Medvídek jel dál, i když vozík stál. Co udělá voda?
 how: 🛠️ Postav dráhu
 why: 💡 Pochop zastavení
 test: 🧪 Vyzkoušej tři jízdy
 improve: 🚀 Vylepši jízdu
-gap: Od čela vozíku k polštáři
+gap: Na startu k polštáři
 construction:
   - [
-      "Připrav doraz",
-      "Na rovnou podlahu polož polštář. Od jeho kraje odměř 30 cm k přední stěně vozíku. Natoč vozík tak, aby mířil přímo na střed polštáře.",
+      "Označ start",
+      "Polož polštář na rovnou podlahu. Odměř od něj 30 cm a nalep tam proužek pásky. Přední stěnu vozíku srovnej s páskou. Má vozík rukojeť? Otoč ji dozadu, ať nenarazí první.",
     ]
   - [
       "Usaď medvídka",
-      "Posaď medvídka zády k zadní stěně a čelem k polštáři. Zkontroluj, že za zády není mezera. Takhle začíná první jízda bez pásu.",
+      "Posaď medvídka čelem k polštáři. Jemně ho přitlač zády k zadní stěně. Není za zády mezera? Pak je připravený na jízdu bez pásu.",
     ]
   - [
-      "Přehni konce pásu",
-      "Na další jízdy připrav proužek látky asi 2 × 16 cm. Přilož ho napříč ke korbě široké asi 10 cm. Oba přečnívající konce ohni stejným směrem.",
+      "Postrč a pusť",
+      "Polož ruku na zadní stěnu. Lehce postrč vozík a hned ho pusť. K polštáři má dojet sám. Když nedojede, dej start blíž a použij ho pro všechny jízdy.",
     ]
   - [
-      "Přilep pás zevnitř",
-      "🧑 S dospělým přilep konce zevnitř na boky ve výšce bříška. Nech před bříškem 2 cm. Pro poslední jízdu přesuň pás až k bříšku. Pás patří jen na hračku.",
+      "Změř posun",
+      "Počkej, až vozík stojí. Polož pravítko na bok korby. Nulu dej k zadní stěně. Podívej se shora, u kterého čísla má medvídek záda. To je posun.",
     ]
+  - [
+      "Ustřihni a přehni pás",
+      "Ustřihni proužek látky 2 × 16 cm. Na obou koncích ohni 3 cm stejným směrem. Je tvá korba jinak široká? Proužek má být o 6 cm delší než její šířka.",
+    ]
+  - [
+      "Přilep pás před bříško",
+      "Vrať medvídka k zadní stěně. Veď pás nad nohama od boku k boku. Ohnuté konce míří k polštáři. Přilep je zevnitř, 2 cm před bříškem. Drží oba konce?",
+    ]
+  - [
+      "Posuň pás k bříšku",
+      "Po druhé jízdě medvídka znovu usaď. Odlep oba konce. Posuň pás, až se dotkne bříška, a znovu ho přilep. Záda zůstanou u stěny. Jeď potřetí. Pás nikdy nedávej na sebe ani na zvíře.",
+    ]
+checks:
+  - [
+      Medvídek se ani nehnul,
+      "Podlož ho hladkým papírem, ať snáz klouže. Postrč trochu víc. Pak zopakuj všechny tři jízdy stejně.",
+    ]
+  - [Pás se odlepil, "Tuhle jízdu nepočítej. Přitiskni na oba konce novou pásku. Vrať medvídka na start a jeď znovu."]

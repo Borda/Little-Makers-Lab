@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 156" stroke-linecap="round" stroke-linejoin="round">
+  <title>No puddle after 15 minutes</title>
+  <rect x="0" y="0" width="400" height="156" rx="10" fill="#EFF6F9"/>
+  <g>
+    <ellipse cx="78.0" cy="87.8" rx="58.5" ry="40.9" fill="#C3CFD7" stroke="#4A6273" stroke-width="1.8"/>
+    <ellipse cx="78.0" cy="82.0" rx="58.5" ry="40.9" fill="#F7FAFC" stroke="#4A6273" stroke-width="1.8"/>
+    <ellipse cx="78.0" cy="82.0" rx="42.1" ry="29.5" fill="#E6EDF2" stroke="#A9B8C2" stroke-width="1.2"/>
+  </g>
+  <g>
+    <ellipse cx="206.0" cy="87.8" rx="58.5" ry="40.9" fill="#C3CFD7" stroke="#4A6273" stroke-width="1.8"/>
+    <ellipse cx="206.0" cy="82.0" rx="58.5" ry="40.9" fill="#F7FAFC" stroke="#4A6273" stroke-width="1.8"/>
+    <ellipse cx="206.0" cy="82.0" rx="42.1" ry="29.5" fill="#E6EDF2" stroke="#A9B8C2" stroke-width="1.2"/>
+  </g>
+  <g data-symbol="sections/clock" transform="translate(332 46)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="28" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M59 34A27.1 27.1 0 0 1 11.5 49.7A30 30 0 0 0 59 34Z" fill="#2E968B"/>
+<path d="M8.2 26Q10.5 15.5 19.5 10.8" fill="none" stroke="#B5EBE3" stroke-width="2.2"/>
+<circle cx="32" cy="32" r="21.5" fill="#FFFAEF" stroke="#0B5A55"/>
+<path d="M32 14V15.5M50 32H48.5M32 50V48.5M14 32H15.5" fill="none" stroke="#2E968B" stroke-width="2.8"/>
+<path d="M32 32V21.5M32 32L41 37.4" fill="none" stroke="#153449" stroke-width="3.6"/>
+<circle cx="32" cy="32" r="3.2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+</g>
+<!-- end sections/clock -->
+  </g>
+  <text data-role="measure" x="332" y="122" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">15 min</text>
+</svg>

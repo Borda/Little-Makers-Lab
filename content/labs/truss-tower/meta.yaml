@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: truss-tower
 views:
-  preview: { position: [26, -36, 27], target: [0, 0, 5], scale: 30, size: [1440, 900] }
-  lab: { position: [26, -36, 27], target: [0, 0, 5], scale: 33, size: [1440, 657] }
+  preview: { position: [-20, -39, 24], target: [1, 0, 5], scale: 30, size: [1440, 900] }
+  lab: { position: [-20, -39, 24], target: [1.5, 0, 4.9], scale: 37, size: [1440, 657] }
 minutes: 45
 age: 10–12
+next: earthquake-table
 difficulty: advanced
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 10 cm
 comparison: drawings/brace-settings.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

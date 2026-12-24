@@ -1,23 +1,24 @@
 # 🕸️ Spider’s web
 
-Compare three equally long arms of crossed string. A partner gently pulls each test arm sideways at its midpoint and releases it once in a hidden order. Keep the fingertip, strings and pull strength as similar as possible. Reset the pulling hand after each guess. Shuffle the order again for another round.
+Compare three equally long arms of crossed string. The child sits at the side with no number, rests a finger on the knot and first feels each arm with open eyes. A partner then writes three secret numbers, pulls each arm a finger’s width sideways at its midpoint and releases it once. Keep the fingertip and pull strength as similar as possible. Write each guess before the next tug, then uncover the order and swap roles.
 
 ## 📐 Evidence and preparation
 
 [Remote monitoring of vibrational information in spider webs](https://pmc.ncbi.nlm.nih.gov/articles/PMC5978847/) describes two orb weavers detecting vibration through their webs. Paper box and cotton string show a pathway for vibrations. Accuracy for a human fingertip and the performance of this construction require a trial. Moving the knot from multiple directions can feel similar.
 
-Use a shallow unused box, two short strings, tape, pencil and ruler. Estimated incremental materials cost is CZK 0–30 from household supplies; purchases and tool prices were not checked. Work at a dry table with a partner and keep the short cords taped to the box during testing. Stop if the box shifts or a taped end peels off. The test uses no real webs or spiders.
+Use a shallow unused box, two 35 cm strings, four 4 cm pieces of tape, paper, pencil, ruler and scissors. Two colours of string make the knot easier to follow. The first string is taped before the second is tied around it with the first half of a shoelace knot, so a child can build the web without a helper holding it. Estimated incremental materials cost is CZK 0–30 from household supplies; purchases and tool prices were not checked. Work at a dry table with a partner and keep the short cords taped to the box during testing. Stop if the box shifts or a taped end peels off. The test uses no real webs or spiders.
 
-The Blender model measures four symmetric 11.8 cm reaches, giving 23.6 cm of taut span for each 35 cm string. Both strings meet at the central knot, and each end meets the tape at the rim. Prototype, print and child trials are pending.
+The Blender model measures four symmetric 11.8 cm reaches, giving 23.6 cm of taut span for each 35 cm string. Both strings meet at the central knot. Each piece of tape covers 1 cm on the rim and 3 cm down the outside wall, which is 4 cm high. The remaining string holds the knot and hangs beside the wall. Prototype, print and child trials are pending.
 
 ## 🔬 Checked science
 
 - Orb-weaving spiders feel web vibrations with their legs.[^1]
-- Spiders may find where a vibration comes from by comparing the movement at different legs.[^2] The source says this is possible in theory, so the card now says some spiders may even tell where.
-- A tug is a disturbance that travels along a stretched string, and the string's tension sets how fast it travels.[^3][^4] Moving the knot from several directions can feel alike, so the guess is not always right.
+- Spiders may find where a vibration comes from by comparing the movement at different legs.[^2] The source says this is possible in theory, so the card leaves it out.
+- A tug is a disturbance that travels along a stretched string, and the string's tension sets how fast it travels.[^3][^4] The card only says that two arms may move the knot in a similar way. Whether they do for a human finger is unable to verify without a trial.
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Sound wave in a spring*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Spider’s web* and revise the trial instructions.
 - **v2.0** — Add an unnumbered back-arm challenge to test a tug by touch.
 - **v1.0** — Introduce *Spider’s web* with Czech and English instructions, printable illustrations and a 3D assembly model.

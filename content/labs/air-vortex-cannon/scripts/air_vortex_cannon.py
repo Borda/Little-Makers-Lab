@@ -5,7 +5,7 @@ Scope: Dimensions are centimetres. The shoebox is modelled in its resting state 
     books are represented by rectangular volumes. Flex, air motion and tissue response are unmeasured.
 Usage: Run make model air-vortex-cannon or make render air-vortex-cannon from the repository root.
 Outputs: Report the opening diameter and the three start distances and leave the nearest setup in Blender.
-Failure: Raise if the opening is obstructed, the target cannot reach its line, or the ruler cannot span the books.
+Failure: Raise if the opening is obstructed, the target cannot reach its line, or the ruler is not held by the books.
 Used by: The studio for the standalone card and its chapter thumbnail.
 """
 
@@ -22,7 +22,8 @@ def assemble() -> None:
     gold = material("Seam tape", (0.98, 0.62, 0.08), (11, 11, 11), 0.004)
     teal = material("Books", (0.04, 0.26, 0.30), (8, 8, 8), 0.01)
     pale = material("Book pages", (0.81, 0.74, 0.60), (21, 21, 21), 0.005)
-    red = material("Coloured tissue", (0.71, 0.12, 0.07), (12, 12, 12), 0.006)
+    plastic = material("Ruler plastic", (0.10, 0.36, 0.72), (9, 9, 9), 0.004)
+    red = material("Red paper napkin", (0.71, 0.12, 0.07), (12, 12, 12), 0.006)
 
     for z in (wall / 2, height - wall / 2):
         box("Floor or lid", (-length / 2, 0, z), (length, width, wall), kraft, 0.025)
@@ -44,35 +45,34 @@ def assemble() -> None:
 
     gap = d["gaps"][0]
     support_height = d["support_height"]
-    half_span = d["support_gap"] / 2
     ruler = d["ruler_length"]
-    strip_length = d["strip_length"]
-    for side in (-1, 1):
-        for level in range(4):
-            thickness = support_height / 4
-            y = side * (half_span + 5)
-            z = (level + 0.5) * thickness
-            box("Book cover", (gap + 1, y, z), (12, 10.1, thickness), teal, 0.12)
-            box("Book pages", (gap + 0.85, y, z), (11.8, 9.5, thickness - 0.34), pale, 0.07)
-    bridge = box("Ruler", (gap, 0, support_height + 0.08), (2.5, ruler, 0.16), gold, 0.025)
-    strip = box(
-        "Free tissue strip",
-        (gap, 0, support_height - strip_length / 2),
-        (0.025, d["strip_width"], strip_length),
-        red,
-        0,
-    )
-    # The paper clears the tabletop and its height bracket contains the nozzle axis.
+    overlap = d["strip_overlap"]
+    hanging = d["strip_length"] - overlap
+    near_end = -d["strip_width"] / 2
+    book_edge = near_end + d["overhang"]
+    # The ruler lies between the stack and one more book. Its free end reaches the centreline of the box.
+    levels = [(level * support_height / 4, support_height / 4) for level in range(4)] + [(support_height + 0.3, 2.8)]
+    for z, thickness in levels:
+        box("Book cover", (gap + 4, book_edge + 7, z + thickness / 2), (18, 14, thickness), teal, 0.12)
+        box("Book pages", (gap + 4, book_edge + 6.95, z + thickness / 2), (17.4, 14, thickness - 0.5), pale, 0.07)
+    bridge = box("Ruler", (gap + 1.3, near_end + ruler / 2, support_height + 0.15), (2.6, ruler, 0.3), plastic, 0.03)
+    top = support_height + 0.3
+    strip = box("Free tissue strip", (gap - 0.015, 0, top - hanging / 2), (0.03, d["strip_width"], hanging), red, 0)
+    box("Taped end of the strip", (gap + overlap / 2, 0, top + 0.02), (overlap, d["strip_width"], 0.03), red, 0)
+    box("Tape on the ruler", (gap + 1.1, 0.3, top + 0.05), (1.7, 2.6, 0.03), gold, 0)
+    # The strip clears the table and the books, and its height range contains the axis of the opening.
     low, high = mesh_extent(strip, 2)
-    if not 0 < low < height / 2 < high or ruler <= d["support_gap"]:
+    if not 0 < low < height / 2 < high or mesh_extent(strip, 1)[1] >= book_edge:
         raise ValueError("The hanging paper and its ruler cannot reach the outlet line")
-    check_length("Ruler on books", mesh_extent(bridge, 2)[0], high)
+    if ruler - d["overhang"] < 14:
+        raise ValueError("The books do not hold the ruler")
+    check_length("Ruler on books", mesh_extent(bridge, 2)[0], support_height)
     check_length("Outlet span", 2 * max(v.co.y for v in face.data.vertices[128:]), d["opening"])
     for distance in d["gaps"]:
-        strip.location.x = distance
-        check_length("Tissue centre to opening", sum(mesh_extent(strip, 0)) / 2 - mesh_extent(face, 0)[1], distance)
-        print(f"Outlet to hanging tissue: {distance:g} cm")
-    strip.location.x = gap
+        strip.location.x = distance - 0.015
+        check_length("Hanging strip to opening", mesh_extent(strip, 0)[1] - mesh_extent(face, 0)[1], distance)
+        print(f"Outlet to hanging strip: {distance:g} cm")
+    strip.location.x = gap - 0.015
     print(f"Outlet diameter: {2 * radius:g} cm, target above table: {low:g} cm")
 
     table = material("Table", (0.68, 0.74, 0.79), (5, 5, 5), 0.006)

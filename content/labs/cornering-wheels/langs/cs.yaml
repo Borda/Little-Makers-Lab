@@ -1,52 +1,61 @@
 title: Kola v zatáčce
-question: 🔮 Odhadni – Kolikrát se otočí každé kolo vozíku, když projedeš stejnou zatáčku s volným a spojeným kolem?
+question: 🔮 Odhadni – Kolikrát se v zatáčce otočí vnitřní kolo vozíku a kolikrát vnější?
 materials:
-  - item: 📦 Krabička 10 × 7 × 3 cm a tuhý karton
-  - item: 🥤 Brčko 9 cm a špejle 12 cm
-  - item: 🟨 Páska a držátko z kartonu 6 × 1,8 cm
-  - item: 🧶 Provázek 30 cm na vyznačení oblouku
+  - item: 📦 Krabička 10 × 7 × 3 cm a karton
+    detail: 22 × 17 cm
+  - item: 🥤 Brčko 9 cm a 🪵 špejle 12 cm
+  - item: 🟨 Páska a 🧶 provázek 40 cm
 tools:
-  - item: 📏 Pravítko, kružítko a tužka
-  - item: ✂️ Nůžky
+  - item: 📄 Šablona a 🟩 lepidlo
+  - item: ✂️ Nůžky a 🪛 šídlo
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - 🧑 S dospělým sestav vozík a vyznač zatáčku.
-  - Nastav značky na obou kolech nahoru. Pomalu projeď oblouk a počítej i části otáčky.
-  - Vrať vozík na start. Srovnej obě značky nahoru. Pak spoj volné kolo s osou.
-  - ✅ Projeď týž oblouk. Vrať volné kolo a jízdu opakuj. Porovnej otáčky a smyk.
+  - Nalep šablonu na karton. 🧑 Dospělý vystřihne díly a udělá v kolech dírky.
+  - Přilep brčko pod krabičku. Jedno kolo spoj se špejlí křížem z pásky. Druhé nech volné.
+  - Vyznač zatáčku. Dej oba pruhy na kolech nahoru. Projeď ji a počítej otáčky jednoho kola. Při další jízdě počítej druhé.
+  - Vrať se na start. Křížem z pásky spoj i volné kolo. ✅ Projeď zatáčku zase dvakrát. Co se změnilo?
 rows:
-  - Nastavení
+  - Vozík
   - Vnitřní kolo
   - Vnější kolo
 variants:
+  - Můj tip
   - Volné kolo
   - Spojená kola
-  - Kontrolní jízda
 reason:
-  Vnější kolo má v zatáčce delší cestu. Volné se může otočit víckrát, spojená kola se musí otáčet spolu. Na autě jim
-  umožní různé otáčky diferenciál.
-help:
-  Vyřízněte kola, propíchněte středy a začistěte špejli. Vyznačte oblouk na volné podlaze. Počítejte každý jedno kolo
-  nebo je počítejte ve dvou jízdách.
+  Vyšel ti tip? Vnější kolo má delší cestu, a tak se volně otočí víckrát. Spojená kola se točí stejně, proto některé
+  podklouzne. Auto má diferenciál, a tak se jeho kola točí různě. Zatočte ve dvou vedle sebe. Kdo jde rychleji?
+help: Kola propíchněte na podložce. Odstřihněte oba hroty špejle.
 challenges:
-  - "Tleskni na otáčku vnitřního kola."
-  - "Porovnej otáčky kol v zatáčce."
-  - "Volné kolo, značky nahoře. Tipni a spočítej otočky zpět."
+  child: "S volným kolem jeď 1 metr rovně. Kolikrát se otočí každé kolo?"
+  teen: "Vyznač zatáčku 20 cm od středu. Jak se teď liší otáčky volných kol?"
+easier: Mladší pomocník sleduje jedno kolo a tleskne, když je pruh nahoře.
+next: Teď byla kola stejná. Kam zatočí vozík s různě velkými?
 how: 🛠️ Sestav vozík
-why: 💡 Pochop proč
-test: "🧪 Vyber kolo a počítej"
-improve: 🚀 Zkus víc
-gap: Poloměr dráhy středu vozíku
+why: 💡 Pochop zatáčku
+test: "🧪 Počítej otáčky kol"
+improve: 🚀 Zkus jinou jízdu
+gap: Od středu zatáčky
 construction:
-  - - Pevné kolo
-    - 🧑 Dospělý podle šablony nebo kružítkem připraví dva kruhy Ø 5 cm a otvory uprostřed. Prostrč špejli brčkem. Přilep levé kolo k ose. Nech mu mezeru
-      u brčka, aby se točilo.
-  - - Volné kolo
-    - Navlékni pravé kolo na osu. Za něj oviň pásku kolem osy jako doraz. Mezi kolem a dorazem musí zůstat mezera. Zkus, zda
-      se pravé kolo může točit samostatně. Na každé dej jednu páskovou značku přes hranu. Přenes tři kratší rysky ze šablony. Od dlouhé značky počítej po čtvrtinách.
-  - - Krabička a držátko
-    - Přilep brčko napříč pod střed krabičky. Kartonové držátko přilep doprostřed přídě. Označ na krabičce střed přímo nad osou. Na startu srovnej obě dlouhé rysky nahoru. Teprve pak přelep spoj kola a dorazu. Pro kontrolu sundej jen tuto pásku.
-  - - Oblouk a otáčky
-    - Provázkem délky 30 cm vyznač na podlaze čtvrtkruh. Označ oba konce. Pravý úhel ověř rohem šablony. Veď střed vozíku od první značky ke druhé. Drž příď ve směru dráhy, jak ukazuje obrázek. Když ryska kola přejde přes vršek, přičti otáčku. Na konci přičti zbývající část.
-craft_title: Kola a roh pro zatáčku
+  - - Připrav díly
+    - Nalep celou šablonu na karton a uhlaď ji. 🧑 Dospělý vystřihne obě kola a držátko. Uprostřed kol udělá šídlem dírky, aby se volně točily na špejli. Špejli zkrátí na 12 cm a odstřihne hroty.
+  - - Přilep brčko a držátko
+    - Ustřihni brčko na 9 cm. Obrať krabičku dnem nahoru. Polož brčko napříč přes střed, ať na obou stranách kouká stejně. Přilep ho dvěma kousky pásky. Otoč krabičku zpět. Dopředu přilep držátko. Nahoře udělej tečku přesně nad brčkem.
+  - - Upevni první kolo
+    - Těsně před koncem špejle namotej pásku. Nasuň kolo až k ní, pruhem k pásce. Přes konec špejle nalep dva proužky do kříže a přitiskni je ke kolu. Točí se špejle s kolem? Pak ji prostrč brčkem.
+  - - Přidej volné kolo
+    - Navlékni druhé kolo pruhem ven. Za ním omotej špejli páskou. Na obou stranách kola nech úzkou mezeru. Kříž sem zatím nelep. Přidrž první kolo a zatoč druhým. Točí se samo?
+  - - Vyznač zatáčku
+    - Najdi si volné místo na podlaze. Přilep k ní konec provázku. To je střed. Na provázku udělej tečku 30 cm od středu. Napni ho a u tečky přilep na podlahu kousek pásky. To je start. Posuň provázek asi o 10 cm a přilep další. Skonči naproti startu, v jedné přímce se středem. Pak provázek sundej.
+  - - Projeď ji a počítej
+    - Postav vozík tečkou nad start, volným kolem ke středu. Oba pruhy dej nahoru. Drž držátko a veď tečku pomalu nad páskami. Zastav u poslední. Vždy když je pruh zase nahoře, počítej jednu otáčku. Skončil dole? Přidej půl. Druhé kolo spočítej při další jízdě.
+  - - Spoj obě kola
+    - Vrať vozík na start a oba pruhy dej nahoru. Přes druhý konec špejle nalep také kříž. Točí se teď obě kola spolu? Projeď zatáčku pro každé kolo jednou. Potom kříž sundej a kolo je zase volné.
+checks:
+  - - Volné kolo se opírá o krabičku
+    - Posuň pásku na špejli blíž ke kolu. Nech jen úzkou mezeru, ať se kolo točí.
+  - - Páska se odlepila od kola
+    - Nalep nový proužek. Přitiskni ho ke kolu i k bokům špejle.
+craft_title: Kola a držátko vozíku
 craft_link: Šablona
-craft_hint: Přenes dlouhé i krátké rysky na kola. Dole použij levý horní roh čtverce jako střed zatáčky. Obě strany prodluž provázkem na 30 cm.
+craft_hint: Nalep celý list na tuhý karton. Malé kroužky uprostřed kol jsou místa pro dírky. Červené pruhy ti pomůžou počítat otáčky.

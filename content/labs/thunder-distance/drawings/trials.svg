@@ -1,58 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="620" height="240" viewBox="0 0 620 240">
-    <g transform="translate(0 29)">
-      <rect x="7" y="-22" width="600" height="58" rx="13" fill="#eef0f6"/>
-      <path d="M180 20h393" fill="none" stroke="#283653" stroke-width="3.3"/>
-      <path d="M180 20H434" fill="none" stroke="#75629e" stroke-width="5.6"/>
-      <text x="56" y="23" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#283653">A</text>
-      <path d="M180 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M307 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M434 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M561 12v16" stroke="#283653" stroke-width="3.5"/>
-      <g transform="translate(180 -2) scale(0.69)">
-        <path d="M2-21-19 4h16l-7 20 26-30H1l9-15Z" fill="#edb631" stroke="#734320" stroke-width="2.7" stroke-linejoin="round"/>
-      </g>
-      <g transform="translate(434 -4) scale(0.73)">
-        <circle cx="-24" cy="0" r="4" fill="#514988"/>
-        <path d="M-14-10q12 10 0 20M-3-15q17 15 0 30M10-20q21 20 0 40" fill="none" stroke="#514988" stroke-width="4" stroke-linecap="round"/>
-      </g>
-    </g>
-    <g transform="translate(0 91)">
-      <rect x="7" y="-22" width="600" height="58" rx="13" fill="#eef0f6"/>
-      <path d="M180 20h393" fill="none" stroke="#283653" stroke-width="3.3"/>
-      <path d="M180 20H561" fill="none" stroke="#75629e" stroke-width="5.6"/>
-      <text x="56" y="23" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#283653">B</text>
-      <path d="M180 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M307 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M434 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M561 12v16" stroke="#283653" stroke-width="3.5"/>
-      <g transform="translate(180 -2) scale(0.69)">
-        <path d="M2-21-19 4h16l-7 20 26-30H1l9-15Z" fill="#edb631" stroke="#734320" stroke-width="2.7" stroke-linejoin="round"/>
-      </g>
-      <g transform="translate(561 -4) scale(0.73)">
-        <circle cx="-24" cy="0" r="4" fill="#514988"/>
-        <path d="M-14-10q12 10 0 20M-3-15q17 15 0 30M10-20q21 20 0 40" fill="none" stroke="#514988" stroke-width="4" stroke-linecap="round"/>
-      </g>
-    </g>
-    <g transform="translate(0 153)">
-      <rect x="7" y="-22" width="600" height="58" rx="13" fill="#eef0f6"/>
-      <path d="M180 20h393" fill="none" stroke="#283653" stroke-width="3.3"/>
-      <path d="M180 20H307" fill="none" stroke="#75629e" stroke-width="5.6"/>
-      <text x="56" y="23" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#283653">C</text>
-      <path d="M180 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M307 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M434 12v16" stroke="#283653" stroke-width="3.5"/>
-      <path d="M561 12v16" stroke="#283653" stroke-width="3.5"/>
-      <g transform="translate(180 -2) scale(0.69)">
-        <path d="M2-21-19 4h16l-7 20 26-30H1l9-15Z" fill="#edb631" stroke="#734320" stroke-width="2.7" stroke-linejoin="round"/>
-      </g>
-      <g transform="translate(307 -4) scale(0.73)">
-        <circle cx="-24" cy="0" r="4" fill="#514988"/>
-        <path d="M-14-10q12 10 0 20M-3-15q17 15 0 30M10-20q21 20 0 40" fill="none" stroke="#514988" stroke-width="4" stroke-linecap="round"/>
-      </g>
-    </g>
-      <text x="180" y="230" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="41" fill="#283653">0</text>
-      <text x="307" y="230" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="41" fill="#283653">3</text>
-      <text x="434" y="230" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="41" fill="#283653">6</text>
-      <text x="561" y="230" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="41" fill="#283653">9</text>
-      <text x="594" y="230" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36" fill="#283653">s</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 168" stroke-linecap="round" stroke-linejoin="round">
+  <title>Storms A, B and C as dots between lightning and thunder</title>
+  <rect x="6" y="4" width="608" height="50" rx="13" fill="#EEF0F6" stroke="#EEF0F6" stroke-width="0"/>
+  <text data-role="part" x="42" y="44" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">A</text>
+  <g transform="translate(108 29) scale(0.95)">
+    <path d="M2-21-19 4h16l-7 20 26-30H1l9-15Z" fill="#EDB631" stroke="#8A5A12" stroke-width="2.7" stroke-linejoin="round"/>
+  </g>
+  <circle cx="156" cy="29" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="204" cy="29" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="252" cy="29" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="300" cy="29" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="348" cy="29" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="396" cy="29" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <g transform="translate(436 29) scale(0.95)">
+    <path d="M-14-10q12 10 0 20M-3-15q17 15 0 30M10-20q21 20 0 40" fill="none" stroke="#514988" stroke-width="4"/>
+  </g>
+  <rect x="6" y="59" width="608" height="50" rx="13" fill="#EEF0F6" stroke="#EEF0F6" stroke-width="0"/>
+  <text data-role="part" x="42" y="99" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">B</text>
+  <g transform="translate(108 84) scale(0.95)">
+    <path d="M2-21-19 4h16l-7 20 26-30H1l9-15Z" fill="#EDB631" stroke="#8A5A12" stroke-width="2.7" stroke-linejoin="round"/>
+  </g>
+  <circle cx="156" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="204" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="252" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="300" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="348" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="396" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="444" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="492" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="540" cy="84" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <g transform="translate(580 84) scale(0.95)">
+    <path d="M-14-10q12 10 0 20M-3-15q17 15 0 30M10-20q21 20 0 40" fill="none" stroke="#514988" stroke-width="4"/>
+  </g>
+  <rect x="6" y="114" width="608" height="50" rx="13" fill="#EEF0F6" stroke="#EEF0F6" stroke-width="0"/>
+  <text data-role="part" x="42" y="154" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">C</text>
+  <g transform="translate(108 139) scale(0.95)">
+    <path d="M2-21-19 4h16l-7 20 26-30H1l9-15Z" fill="#EDB631" stroke="#8A5A12" stroke-width="2.7" stroke-linejoin="round"/>
+  </g>
+  <circle cx="156" cy="139" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="204" cy="139" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <circle cx="252" cy="139" r="8" fill="#1F4E86" stroke="#1F4E86" stroke-width="0"/>
+  <g transform="translate(292 139) scale(0.95)">
+    <path d="M-14-10q12 10 0 20M-3-15q17 15 0 30M10-20q21 20 0 40" fill="none" stroke="#514988" stroke-width="4"/>
+  </g>
 </svg>

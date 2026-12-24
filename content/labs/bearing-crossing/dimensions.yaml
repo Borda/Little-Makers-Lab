@@ -1,9 +1,12 @@
-# Endpoints are measured from the centre of each miniature practice map.
-sheet: [19, 9]
-gap: 1.5
-lines:
-  - [[-8, 0], [8, 0]]
-  - [[-6, -3], [2, 3]]
-  - [[6, -3], [-2, 3]]
-sites: [[-2, 0], [2, 0], [0, 1.5]]
-symbol_radius: 0.53
+# Centimetres on the printed large map. Points are measured from its centre.
+sheet: [17, 16]
+page: [21, 29.7]
+symbol_radius: 0.55
+circles: [[-7, -2], [7, 5]]
+squares: [[-5.5, 5.5], [5.5, -5.5]]
+triangles: [[1.2, -6], [3.6, 6]]
+lake: [6.6, -0.5]
+sites: { A: [-3.5, 3.5], B: [3, 3], C: [-1, 1], D: [2.5, 0.5], E: [-4, -0.5], F: [2, -2] }
+labels: { A: [-2.6, 4.4], B: [2.05, 3.95], C: [-1.1, -0.35], D: [3.6, 0.6], E: [-4.6, 0.6], F: [3.2, -1.8] }
+thread: 30
+coin: 2

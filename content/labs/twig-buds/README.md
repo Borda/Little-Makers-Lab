@@ -1,14 +1,16 @@
 # 🌿 Buds on a twig
 
-Find where a leaf used to attach by comparing three side buds on one bare horse chestnut shoot. The stem stays on the tree. The child uses the twig tip as the direction of reference even if the shoot points down.
+Guess how many dots a fallen leaf left in its scar, then count them below three buds of one bare horse chestnut twig. The dots are the broken ends of the bundles that carried water into the leaf.
 
 ## 🧪 Family trial
 
-After leaf fall, an adult checks park access and the forecast, identifies the horse chestnut and helps find a low, bare shoot at the edge of a path. Stay on the ground, choose positions visible without pulling the branch, and leave all material where it grows. Postpone in strong wind or a closure. If no suitable shoot is visible, rehearse entry of a prediction and observation indoors with the illustration and wait for a suitable field visit.
+After leaf fall, an adult checks park access and the forecast, identifies the horse chestnut and helps find a fallen twig or a low, bare shoot at the edge of a path. A fallen twig is easiest to study closely. Stay on the ground and never pick or bend a living branch. Postpone in strong wind or a closure.
 
-Keep the same shoot, viewing distance and daylight for all three positions. Draw the shoot tip-up, number side buds from the tip back, and record a directional prediction for each before uncovering the close-up. Look for an outlined mark beneath each bud and leave an uncertain observation as a question mark. The three observations describe one shoot. They cannot establish variation between trees.
+Draw the twig tip-up and number the first three side buds from the tip back. Skip the bud at the very tip: the source below places a bud above a leaf scar only for side buds. Find the pale scar below each bud and write a guess before looking closely. Then count the dots in good daylight and record an unclear count as a question mark. The three counts describe one twig. They cannot establish variation between trees.
 
-Allow 20 minutes for ages 7–12 with an adult. Estimated extra cost is CZK 0 with scrap paper and a pencil. A borrowed magnifier is optional and observation in good daylight works without one. No purchases, field trial, physical print proof or child trial are recorded.
+The card gives no expected count, because it varies and a worn scar can be hard to read. The opening shows scars without dots, and the picture beside the explanation hides part of the scar behind the leaf stalk, so neither gives the count away. That picture is a simplified diagram. It draws three bundles as blue lines and does not trace each one to its dot.
+
+Allow 20 minutes for ages 7–12 with an adult. Estimated extra cost is CZK 0 with scrap paper and a pencil. A borrowed magnifier is optional and close observation in good daylight works without one. No purchases, field trial, physical print proof or child trial are recorded.
 
 ## 🔎 Evidence
 
@@ -16,7 +18,7 @@ Allow 20 minutes for ages 7–12 with an adult. Estimated extra cost is CZK 0 wi
 
 ## 📐 Geometry
 
-The [Blender model](scripts/twig_buds.py) uses [illustrative dimensions](dimensions.yaml). Running `make model twig-buds` checked six bud bases against the bark, their exposed tips and six scar positions against the tapered mesh. The 14 cm shoot has paired side buds at 3.7, 7.5 and 11.6 cm from the base. The side buds are 1.05 cm long and each scar ends at least 0.15 cm towards the base from its bud station. The 1.65 cm terminal bud meets the shoot tip. The scene and close-up emphasise the visible parts. The centimetre values describe this model, and the card asks families to look for visible shapes without measuring.
+The [Blender model](scripts/twig_buds.py) uses [illustrative dimensions](dimensions.yaml). Running `make model twig-buds` checked six bud bases against the bark, their exposed tips and six scar positions against the tapered mesh. The 14 cm shoot has paired side buds at 3.7, 7.5 and 11.6 cm from the base. The side buds are 1.05 cm long and each scar ends at least 0.15 cm towards the base from its bud station. The 1.65 cm terminal bud meets the shoot tip. The scene and close-up emphasise the visible parts. The centimetre values describe this model, and the card asks families to count dots without measuring.
 
 ## 🔬 Checked science
 
@@ -24,10 +26,14 @@ The [Blender model](scripts/twig_buds.py) uses [illustrative dimensions](dimensi
 - Tiny dots inside the scar mark the former connections to the leaf.[^2]
 - The bud sits above the leaf attachment, so the scar lies below the bud.[^3] The source puts the bud in the angle between leaf base and stem; the card's "below the bud, towards the branch" is read from that.
 - On a horse chestnut the leaf scar looks like a horseshoe with bundle scars where the nails would go.[^4]
-- In strong wind practise indoors: unable to verify. The cited Czech fire service page returned HTTP 503 and could not be read.
+- Vascular bundles contain xylem, which carries water to the leaves.[^5] The card calls them bundles of thin tubes.
+- Celery stalks also have tubes that carry water.[^6]
+- A horse chestnut leaf has 5–7 leaflets, so the older child can count them.[^7] Whether that number matches the dots is left open: unable to verify.
+- Postpone the trip in strong wind: unable to verify. The cited Czech fire service page returned HTTP 503 and could not be read. The rule is kept as a precaution.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Leaves on a stem*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Buds on a twig* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Buds on a twig* and update the supporting notes.
 - **v1.1** — Rewrite the scar wording and add checked-science sources.
@@ -40,3 +46,9 @@ The [Blender model](scripts/twig_buds.py) uses [illustrative dimensions](dimensi
 [^3]: Biology 2e, section 30.2 Stems, OpenStax. <https://openstax.org/books/biology-2e/pages/30-2-stems>. "An axillary bud is usually found in the axil—the area between the base of a leaf and the stem" Fetched 2026-12-15.
 
 [^4]: Horse Chestnut, Iowa State University Extension and Outreach. <https://naturalresources.extension.iastate.edu/forestry/iowa_trees/trees/horse_chestnut.html>. "prominent horse-shoe-shaped leaf scars with a series of so-called bundle-scars around the margin serving to represent the nails." Fetched 2026-12-15.
+
+[^5]: Biology 2e, section 30.4 Leaves, OpenStax. <https://openstax.org/books/biology-2e/pages/30-4-leaves>. "The xylem consists of tracheids and vessels, which transport water and minerals to the leaves." Fetched 2026-12-24.
+
+[^6]: Capillary Action, Science World. <https://www.scienceworld.ca/resource/capillary-action/>. "it has a lot of xylem tubes in the stalk, making for fast water uptake" Fetched 2026-12-24.
+
+[^7]: Horse chestnut, Woodland Trust. <https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/horse-chestnut/>. "The palmate leaves comprise 5–7 pointed, toothed leaflets spreading from a central stem." Fetched 2026-12-24.

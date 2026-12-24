@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="164" viewBox="0 0 600 164" role="img">
-  <title>Same flap side-on with air from either side. The first arrow passes the lifted flap, the second pushes it shut.</title>
-  <rect width="286" height="164" rx="18" fill="#dcefeb"/>
-  <rect x="314" width="286" height="164" rx="18" fill="#f5ebe1"/>
-  <g fill="#c89d6c" stroke="#573c2b" stroke-width="3">
-    <path d="M118 23h18v44h-18zm0 90h18v29h-18z"/>
-    <path d="M432 23h18v44h-18zm0 90h18v29h-18z"/>
-  </g>
-  <path d="M136 51l67 57m247-57v74" fill="none" stroke="#235877" stroke-width="9" stroke-linecap="round"/>
-  <g fill="#f3cb61" stroke="#8f6c2c" stroke-width="2">
-    <path d="M130 42h17v18h-17z"/>
-    <path d="M444 42h17v18h-17z"/>
-  </g>
-  <path d="M40 89h108q36 0 74 35" fill="none" stroke="#236e69" stroke-width="8" stroke-linecap="round"/>
-  <path d="M235 136l-33-10 15-17z" fill="#236e69"/>
-  <path d="M554 89h-68" fill="none" stroke="#236e69" stroke-width="8" stroke-linecap="round"/>
-  <path d="M465 89l27-14v28z" fill="#236e69"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 164" stroke-linecap="round" stroke-linejoin="round">
+  <title>Air from behind passes through the hole and lifts the paper, air from the front presses it shut</title>
+  <rect x="0" y="0" width="292" height="164" rx="14" fill="#DCEFEB"/>
+  <rect x="308" y="0" width="292" height="164" rx="14" fill="#F5EBE1"/>
+  <path d="M22 84H74" fill="none" stroke="#066E69" stroke-width="7"/>
+  <path d="M78.8 156.4L81.8 156.4L81.8 29.2L158.2 7.6L155.2 7.6L78.8 29.2Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M81.8 156.4L158.2 134.8L158.2 7.6L81.8 29.2Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M107.3 106.8L132.7 99.6L132.7 57.2L107.3 64.4Z" fill="#EFF6F9" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M143.5 102.9L181.6 92.1L139.1 44.8L100.9 55.6Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.2"/>
+  <path d="M103.1 62.4L147.6 49.8L142.3 43.9L142.3 35.9L97.7 48.6L97.7 56.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M150 112Q178 122 214 122M197 108L215 122L198 136" fill="none" stroke="#066E69" stroke-width="7"/>
+  <path d="M378.8 156.4L381.8 156.4L381.8 29.2L458.2 7.6L455.2 7.6L378.8 29.2Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M381.8 156.4L458.2 134.8L458.2 7.6L381.8 29.2Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M407.3 106.8L432.7 99.6L432.7 57.2L407.3 64.4Z" fill="#EFF6F9" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M400.9 119.2L439.1 108.4L439.1 44.8L400.9 55.6Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.2"/>
+  <path d="M397.7 64.5L442.3 51.8L442.3 43.9L442.3 35.9L397.7 48.6L397.7 56.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M562 84L436 84M450 93.6L436 84L450 74.4" fill="none" stroke="#066E69" stroke-width="7"/>
 </svg>

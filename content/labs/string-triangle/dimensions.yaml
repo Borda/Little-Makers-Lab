@@ -3,5 +3,8 @@ unit: 2
 sections: 12
 trials: [[4, 4, 4], [3, 4, 5], [2, 5, 5]]
 diameter: 0.13
-paper: [5, 4]
+paper: [29.7, 21]
 paper_thickness: 0.02
+tail: 5
+tape: [1.5, 2.7, 0.02]
+tape_gap: 0.35

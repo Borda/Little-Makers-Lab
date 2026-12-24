@@ -1,4 +1,4 @@
-"""Build and measure a campsite tile alongside its aligned paper plan.
+"""Build and measure a campsite tile beside its paper plan, turned as at the start of a trial.
 
 Purpose: Give the illustrator a model of the two landmarks, stationary target and common viewpoint.
 Scope: Dimensions are centimetres. The target stays put through the three starting rotations of the sheet.
@@ -10,10 +10,11 @@ Used by: The workspace's model and lab builders. This static scene checks a plan
 """
 
 from itertools import combinations
-from math import atan2, dist, isclose
+from math import atan2, dist, isclose, radians
 
 import bpy
 from garden import picnic_table
+from mathutils import Matrix
 from studio import box, dimensions, material
 
 
@@ -85,7 +86,7 @@ def _check_fit(tile, sheet, features, symbols, ratio):
 
 
 def assemble() -> None:
-    """Place a campsite and its plan at the same orientation."""
+    """Check the plan at the orientation of the campsite, then turn it about its dot."""
     d = dimensions()
     grass = material("Short grass", (0.11, 0.23, 0.055), (14, 14, 17), 0.045)
     paper = material("Sketch paper", (0.91, 0.83, 0.67), (18, 18, 18), 0.005)
@@ -100,7 +101,7 @@ def assemble() -> None:
 
     # Show the pale path as a continuous strip over the miniature grass tile.
     gravel = material("Sandy footpath", (0.58, 0.38, 0.17), (20, 20, 20), 0.022)
-    route = [(-9.9, -5), (-8, -3), (-5, -1), (-1, 0), (3, 1), (6, 3), (9.9, 5)]
+    route = [(-9.9, -4.6), (-8, -3), (-5, -1), (-1, 0), (3, 0.6), (6, 1), (9.9, 1.8)]
     vertices = [
         (*_place(tile_center, (x, y + offset)), tile_height + 0.003) for x, y in route for offset in (-0.62, 0.62)
     ]
@@ -126,7 +127,7 @@ def assemble() -> None:
     box("Trail sign", (post_at[0], post_at[1] - 0.12, tile_height + 2.71), (2.1, 0.17, 0.65), blue, 0.05)
     tent = _pitch(target, d["tent"], tile_height, yellow, trim)
 
-    symbols = []
+    symbols, lines = [], []
     ratio = d["symbol_scale"]
     plan_station = _place(plan_center, [ratio * value for value in d["station"]])
     for key, width, length, ink in (
@@ -142,17 +143,26 @@ def assemble() -> None:
         if key == "station":
             continue
         dx, dy = location[0] - plan_station[0], location[1] - plan_station[1]
-        for fraction in (0.1, 0.3, 0.5, 0.7):
-            x, y = plan_station[0] + dx * fraction, plan_station[1] + dy * fraction
-            dash = box(
-                "Pencil direction dash",
-                (x, y, paper_height + 0.0007),
-                (0.11 * dist(location, plan_station), 0.055, 0.001),
-                blue,
-                0,
-            )
-            dash.rotation_euler.z = atan2(dy, dx)
+        line = box(
+            "Ruled pencil line",
+            (plan_station[0] + dx * 0.4, plan_station[1] + dy * 0.4, paper_height + 0.0007),
+            (0.8 * dist(location, plan_station), 0.09, 0.001),
+            trim,
+            0,
+        )
+        line.rotation_euler.z = atan2(dy, dx)
+        lines.append(line)
 
     picnic_table(0, 10, cool=True)
     bpy.context.view_layer.update()
     _check_fit(tile, sheet, (marker, seat, pole, tent), symbols, ratio)
+
+    pivot = Matrix.Translation((*plan_station, 0))
+    turn = pivot @ Matrix.Rotation(radians(d["plan_turn"]), 4, "Z") @ pivot.inverted()
+    for part in (sheet, *symbols, *lines):
+        part.matrix_world = turn @ part.matrix_world
+    bpy.context.view_layer.update()
+    gap = _bounds(sheet)[0][0] - _bounds(tile)[0][1]
+    if gap <= 0:
+        raise ValueError("The turned plan overlaps the ground tile")
+    print(f"Turned plan verified: {d['plan_turn']:g} degrees about the dot, {gap:.2f} cm clear of the tile")

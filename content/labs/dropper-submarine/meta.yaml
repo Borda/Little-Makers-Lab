@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: dropper-submarine
 views:
-  preview: { position: [18, -66, 39], target: [0, 0, 10.1], scale: 51, size: [1440, 880] }
-  lab: { position: [9, -64, 34], target: [0, 0, 10.1], scale: 57, size: [1440, 760] }
+  preview: { position: [18, -67, 33], target: [0, 0, 10.1], scale: 50, size: [1440, 880] }
+  lab: { position: [9, -65, 29], target: [-0.3, 0, 10.6], scale: 56, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: sunlit-leaf-discs
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 l
 comparison: drawings/pressure.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,21 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <g stroke-width="2.7" stroke-linejoin="round">
-    <circle cx="125" cy="110" r="87" fill="#ffffff" stroke="#153449"/>
-    <path d="M197 110H228" fill="none" stroke="#236baa" transform="rotate(0 125 110)"/>
-    <path d="M197 110H228" fill="none" stroke="#236baa" transform="rotate(45 125 110)"/>
-    <path d="M194 110H228" fill="none" stroke="#153449" stroke-width="5" transform="rotate(90 125 110)"/>
-    <path d="M197 110H228" fill="none" stroke="#236baa" transform="rotate(135 125 110)"/>
-    <path d="M197 110H228" fill="none" stroke="#236baa" transform="rotate(180 125 110)"/>
-    <path d="M197 110H228" fill="none" stroke="#236baa" transform="rotate(225 125 110)"/>
-    <path d="M194 110H228" fill="none" stroke="#153449" stroke-width="5" transform="rotate(270 125 110)"/>
-    <path d="M197 110H228" fill="none" stroke="#236baa" transform="rotate(315 125 110)"/>
-    <path d="M123 110h4m-2 -2v4" fill="none" stroke="#153449" />
-    <text x="125" y="99" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">A</text>
-    <circle cx="183" cy="110" r="4" fill="#153449"/>
-    <text x="183" y="99" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">B</text>
-    <text x="311" y="115" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">8 × 45°</text>
-    <g transform="translate(307 139) rotate(180)">
-    <path d="M0 0H71m-12 -9l12 9 -12 9" fill="none" stroke="#236baa" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 258" stroke-linecap="round" stroke-linejoin="round">
+  <title>Squared paper on card with the marks A and D</title>
+  <rect x="62.75" y="10.75" width="266.5" height="201.5" rx="3" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+  <rect x="66" y="14" width="260" height="195" rx="0" fill="#FFFEF5" stroke="#4A6273" stroke-width="1.44"/>
+  <path d="M79.0 14.0v195.0M92.0 14.0v195.0M105.0 14.0v195.0M118.0 14.0v195.0M131.0 14.0v195.0M144.0 14.0v195.0M157.0 14.0v195.0M170.0 14.0v195.0M183.0 14.0v195.0M196.0 14.0v195.0M209.0 14.0v195.0M222.0 14.0v195.0M235.0 14.0v195.0M248.0 14.0v195.0M261.0 14.0v195.0M274.0 14.0v195.0M287.0 14.0v195.0M300.0 14.0v195.0M313.0 14.0v195.0M66.0 27.0h260.0M66.0 40.0h260.0M66.0 53.0h260.0M66.0 66.0h260.0M66.0 79.0h260.0M66.0 92.0h260.0M66.0 105.0h260.0M66.0 118.0h260.0M66.0 131.0h260.0M66.0 144.0h260.0M66.0 157.0h260.0M66.0 170.0h260.0M66.0 183.0h260.0M66.0 196.0h260.0" fill="none" stroke="#D3E2E9" stroke-width="0.9"/>
+  <path d="M125.8 79.0h10.4M131.0 73.8v10.4" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <path d="M281.8 79.0h10.4M287.0 73.8v10.4" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <text x="149" y="107" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">A</text>
+  <text x="305" y="107" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">D</text>
+  <g data-role="dimension">
+    <path d="M66 79L124 79M66 73L66 85M124 73L124 85" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="98" y="111" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M131 14L131 72M137 14L125 14M137 72L125 72" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="141" y="50" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M138 79L280 79M138 73L138 85M280 73L280 85" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="209" y="111" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">12 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M66 223L326 223M66 217L66 229M326 217L326 229" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="196" y="251" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">20 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M50 14V209M44 14H56M44 209H56" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <g transform="translate(40 111) rotate(-90)">
+    <text data-role="measure" x="0" y="0" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">15 cm</text>
     </g>
   </g>
 </svg>

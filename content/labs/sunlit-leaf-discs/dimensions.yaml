@@ -3,10 +3,14 @@ glass_radius: 3.5
 glass_height: 9
 wall: 0.25
 spacing: 18
-solution_ml: 100
+solution_ml: 105
+# Height of the water above the table, read on a ruler beside the glass.
+ruler_level: 3
 disc_diameter: 0.55
 disc_thickness: 0.05
 discs_per_glass: 10
+# Ten for each glass and four spare.
+discs_cut: 24
 disc_gap: 0.2
 lamp_distance: 15
 lamp_radius: 5
@@ -27,6 +31,7 @@ punch_pitch: 0.9
 straw_length: 20
 straw_radius: 0.3
 
-# Design estimates for the README, not measurements.
-soda_g: 0.6
 mix_ml: 300
+
+# Design estimate for the README, not a measurement.
+soda_g: 0.6

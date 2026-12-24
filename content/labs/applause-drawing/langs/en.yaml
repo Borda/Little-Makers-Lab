@@ -1,44 +1,47 @@
 title: Claps on screen
-question: 🔮 Predict – Which swing is largest?
+question: 🔮 Predict – Which of the three claps was the strongest?
 materials:
-  - item: 📄 Graph on this page
+  - item: 📄 This sheet with the graph
+  - item: 📄 1 blank sheet of paper
+    detail: for a drawing
 tools:
-  - item: 📏 Ruler
-  - item: ✏️ Pencil
-  - item: 🧰 Phone that records sound
-    detail: optional, borrowed
+  - item: 📏 1 ruler
+    detail: with millimetres
+  - item: ✏️ 1 pencil
+  - item: 📱 1 phone that records sound
+    detail: optional
 steps:
-  - Pick a clap to raise an imaginary curtain. At a table, look at A, B and C. Guess which clap was strongest.
-  - 📏 For each clap, measure the furthest point above or below the centre line.
-  - ✅ Rank them from the smallest swing (1) to the largest (3). Does it match your guess?
-  - 🧑 Want your own graph? Make 3 claps of different strengths from one spot, with pauses. Leave the phone still.
-rows: [Clap, My guess, Rank]
+  - "Clap gently, then harder, away from ears. Look at the graph below. Guess: 1 weakest, 3 strongest."
+  - 📏 Put zero on the centre line. Measure A to the top and bottom tips. The longer one is the swing.
+  - ✅ Write down the swing of A. Measure B and C the same way. Which clap has the largest swing?
+  - Optional. 🧑 An adult starts a phone recording with a graph. Lay it down. Clap 3×, softer or harder, with pauses. Which swing is largest?
+rows: [Clap, My guess, Swing (mm)]
 variants: [A, B, C]
-reason: A stronger clap shakes the air more, so the microphone records a larger swing. For similar claps you can tell the stronger one by its larger swing.
-help: Start the optional waveform recording in a quiet room. Clap gently, away from ears. Stop if anyone is bothered by the sound.
+reason: A stronger clap shakes the air more, so the microphone records a larger swing. Down counts too. Was your guess right? Record a whisper, then speech. What changes?
+help: The graph is a drawn example. Record in a quiet room. Clap gently, away from ears. Stop if the sound bothers anyone.
 challenges:
-  - Trace a clap into a quiet gap with your finger.
-  - How many mm apart are the swings for A and C?
-  - Guess if B’s swing lies between A and C. Measure it in mm.
-how: 🛠️ Get your graph ready
+  child: How many mm longer is the largest swing than the smallest?
+  teen: Draw D with the same swing as C, but upwards. Guess if a friend can tell that they are equally strong.
+easier: A younger helper traces the graph with a finger and claps at each group of tips.
+next: Will a ruler play louder when a box helps it?
+how: 🛠️ Measure three claps
 why: 💡 Understand the waveform
-test: 🧪 Rank the claps
+test: 🧪 Compare the swings
 improve: 🚀 Explore the graph
 gap: Three claps
 construction:
   - [
-      "Find the three claps",
-      "Open the page with the results table and lay it flat. Find the three groups of spikes above A, B and C. Have a pencil and ruler ready.",
-    ]
-  - [
       "Find the centre line",
-      "Look in the gaps between claps where the trace runs straight. Follow that line with your eyes through the spikes. Each measurement starts here.",
+      "Lay the sheet with the graph flat on a table. In the gaps between claps the trace runs straight. That is the centre line. Follow it with your finger from A to past C. Every measurement starts on it.",
     ]
   - [
-      "Line up zero",
-      "At A, set the ruler at right angles to the centre line. Put the 0 mark on the line with the scale pointing up. Slide the edge beside the upper peak so you can see its tip.",
+      "Measure upwards",
+      "At A, turn the ruler so that its numbers grow upwards. Put the 0 mark exactly on the centre line. Slide the edge right up to the highest tip. Read the mm at its point. Do you get about 9 mm?",
     ]
   - [
-      "Turn the ruler around",
-      "Point the scale down. Put zero back on the same line and slide the edge beside the lower tip. At each letter, look for the longer of the two distances.",
+      "Measure downwards",
+      "Turn the ruler so that its numbers grow downwards. Put the 0 mark back on the centre line. Slide the edge to the lowest tip. Do you get about 6 mm? Write the longer of the two lengths, 9 mm. Measure B and C the same way.",
     ]
+checks:
+  - ["The end of the ruler is on the line", "Slide the ruler until the 0 mark is on the centre line."]
+  - ["You measure from tip to tip", "Start on the centre line. Measure up and down separately."]

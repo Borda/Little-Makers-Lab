@@ -1,16 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
-  <!-- Edge marks, equal-length rulers and qualitative vibration rates over equal times. -->
-  <g fill="#1C62A4">
-    <text font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold" x="5" y="30">12 cm</text>
-    <text font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold" x="5" y="70">10 cm</text>
-    <text font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold" x="5" y="110">8 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 136" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three free lengths and how quickly each one vibrates in the same time</title>
+  <path d="M262 32H342Q344.0 35.0 342.0 38.0Q340.0 41.0 342.0 44.0H262Z" fill="#9ADBD4" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M159 26H334Q335.0 27.5 334.0 29.0Q333.0 30.5 334.0 32.0H159Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M162 14L262 14M162 9L162 19M262 9L262 19" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="92" y="30" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">10 cm</text>
   </g>
-  <path d="M172 25H300M172 65H300M172 105H300" stroke="#066E69" stroke-width="11"/>
-  <path d="M111 14H264V23H111ZM121 54H274V63H121ZM131 94H284V103H131Z" fill="#FAC151" stroke="#153449" stroke-width="2.5"/>
-  <path d="M172 4V117" stroke="#1C62A4" stroke-dasharray="4 3" stroke-width="2.5"/>
-  <g fill="none" stroke="#066E69" stroke-linecap="round" stroke-width="4">
-    <path d="M316 20q20 -28 40 0t40 0t40 0t40 0"/>
-    <path d="M316 60q13.333 -28 26.666 0t26.666 0t26.666 0t26.666 0t26.666 0t26.666 0"/>
-    <path d="M316 100q10 -28 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0"/>
+  <path d="M364 30q16.00 -28 32.00 0t32.00 0t32.00 0t32.00 0" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M262 76H342Q344.0 79.0 342.0 82.0Q340.0 85.0 342.0 88.0H262Z" fill="#9ADBD4" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M179 70H334Q335.0 71.5 334.0 73.0Q333.0 74.5 334.0 76.0H179Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M182 58L262 58M182 53L182 63M262 53L262 63" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="92" y="74" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">8 cm</text>
   </g>
+  <path d="M364 74q10.67 -28 21.33 0t21.33 0t21.33 0t21.33 0t21.33 0t21.33 0" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M262 120H342Q344.0 123.0 342.0 126.0Q340.0 129.0 342.0 132.0H262Z" fill="#9ADBD4" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M199 114H334Q335.0 115.5 334.0 117.0Q333.0 118.5 334.0 120.0H199Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M202 102L262 102M202 97L202 107M262 97L262 107" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="92" y="118" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">6 cm</text>
+  </g>
+  <path d="M364 118q6.40 -28 12.80 0t12.80 0t12.80 0t12.80 0t12.80 0t12.80 0t12.80 0t12.80 0t12.80 0t12.80 0" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

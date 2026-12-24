@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: sky-map
 views:
-  preview: { position: [-2, -15, 58], target: [0, -1.7, 0], scale: 53, size: [1440, 693] }
-  lab: { position: [-2, -15, 58], target: [0, -1.7, 0], scale: 53, size: [1440, 693] }
+  preview: { position: [0, -18, 58], target: [0, -2.4, 0], scale: 57, size: [1440, 693] }
+  lab: { position: [0, -18, 58], target: [0, -2.4, 0], scale: 57, size: [1440, 693] }
 minutes: 20
-age: 6–13
+age: 7–12
+next: constellation-depth
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 cm
 comparison: drawings/horizon.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

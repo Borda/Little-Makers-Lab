@@ -9,3 +9,7 @@ pencil_length: 17
 pencil_height: 0.7
 tape_width: 1.5
 tape_length: 5
+# Strips that mark the balance line on the ruler and the middle of two cubes.
+mark_length: 3
+# Where the single cube waits on the table in the opening picture, as the middle of its base.
+waiting_cube: [8, -6, 0]

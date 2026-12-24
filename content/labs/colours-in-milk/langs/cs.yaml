@@ -1,28 +1,67 @@
 title: Barvy v mléce
-question: 🔮 Odhadni – Kam až se dostane barva?
+question: 🔮 Odhadni – Jak široká bude barva po dotyku vody a jak po saponátu?
 materials:
-  - item: 🥛 60 mL plnotučného mléka
-  - item: 💧 Potravinářská barva, voda, saponát
-  - item: 🍡 2 vatové tyčinky
+  - item: 🥛 60 ml plnotučného mléka
+    detail: a 30 ml na výzvu
+  - item: 🎨 Tekutá potravinářská barva
+  - item: 💧 Voda a kapka saponátu na ruční mytí
+  - item: 🍡 2 vatové tyčinky, 🧢 2 víčka od lahve
 tools:
-  - item: 🥣 2 stejné mělké misky, tác
-    detail: dno misek asi 12 cm široké
-  - item: 🥄 Odměrka, 📏 pravítko, ⏳ stopky, ✏️ tužka
+  - item: 🥣 2 stejné mělké misky
+    detail: dno 12 cm, okraj do 2 cm
+  - item: 🍽️ Tác, 🫗 odměrka, 🧴 kapátko
+  - item: 📏 Pravítko 15 cm, 🕒 stopky, ✏️ tužka
 steps:
-  - 🧑 Na tác dej dvě čisté misky po 30 mL mléka.
-  - 🧑 Jednu tyčinku namoč do vody, druhou do saponátu. Ukaž cíl barvy. Zapiš tip. Pravítko drž nad mlékem.
-  - Kápni barvu 1 cm od středu první misky. Hned změř od středu k nejzazšímu okraji. ⏳ Za 5 s od kapky se dotkni středu na 1 s tyčinkou s vodou.
-  - ✅ Za 10 s od dotyku znovu změř. Zapiš oba odečty. V druhé misce zkus od kápnutí totéž se saponátem.
-rows: [Od středu, Voda (cm), Saponát (cm)]
+  - Polož na tác dvě misky. Do každé nalij 30 ml mléka. Před každou dej víčko a tyčinku.
+  - Do levého víčka kápni vodu. 🧑 Dospělý kápne do pravého kapku saponátu. V každém namoč jednu tyčinku. Nic neochutnávej a nesahej si do očí.
+  - Zapiš tipy. Doprostřed levé misky kápni barvu a změř ji. Na 1 s se jí dotkni tyčinkou s vodou.
+  - ⏳ Počkej 10 s. ✅ Změř barvu, kde je nejširší, a zapiš to. Stejně zkus saponát v pravé misce.
+rows: [Šířka barvy, Voda (cm), Saponát (cm)]
 variants: [Můj tip, Před dotykem, Po 10 s]
-reason: Saponát oslabí tah hladiny. Mléko odnáší barvu. Podobně se hýbe voda při mytí nádobí.
-help: Pomozte s dávkami a časem. Jen kapka saponátu. Chraňte oči. Neochutnávejte. Při citlivosti vynechte. Rozlito? Zastavte.
+reason: Hladina táhne na všechny strany. Saponát tah uprostřed oslabí, a tak hladina odjede k okraji i s barvou. Vyšel ti tip? Co udělá pepř na vodě, když se jí dotkneš saponátem?
+help: Chraňte oči. Při citlivosti na mléko, barvu či saponát vynechte. Rozlité utřete, mléko vylijte.
 challenges:
-  - Ukaž, kam doplul barevný ostrov.
-  - Jaký byl posun v cm?
-  - Odhadni vítěze. Srovnej oba posuny.
+  child: Dotkni se barvy saponátem podruhé. O kolik cm se posune?
+  teen: Připrav čisté mléko s barvou. Saponátem se dotkni vedle ní. Tipni a ověř, kam popluje.
+easier: Mladší pomocník vybere barvu a nahlas odpočítá 10 sekund.
+next: Jak dlouhou bublinu ze saponátu vytáhneš?
 how: 🛠️ Připrav dvě misky
-why: 💡 Sleduj tah hladiny
-test: 🧪 Porovnej pohyb barvy
+why: 💡 Pochop tah hladiny
+test: 🧪 Porovnej šířku barvy
 improve: 🚀 Zkus víc
 gap: Mléko v každé misce
+construction:
+  - [
+      Nalij mléko,
+      "Postav tác na rovný stůl a na něj dvě misky. Odměř 30 ml mléka a nalij ho do levé. Stejně naplň pravou. Před každou misku polož víčko dnem dolů a suchou tyčinku. Zakrývá mléko celé dno?",
+    ]
+  - [
+      Naplň víčka,
+      "Kapátkem kápni do levého víčka pár kapek vody. 🧑 Dospělý kápne do pravého jednu kapku saponátu. Levá strana je teď voda, pravá saponát.",
+    ]
+  - [
+      Namoč tyčinky,
+      "Jeden konec levé tyčinky namoč ve vodě a nech ji ve víčku ležet. Pravou tyčinku namoč v saponátu. Tyčinky nezaměň. Nic neochutnávej a nesahej si do očí.",
+    ]
+  - [
+      Kápni barvu,
+      "Zapiš oba tipy. Nasaj do kapátka trochu barvy. Drž ho nízko nad středem levé misky a kápni jednu kapku. Drží barva pohromadě?",
+    ]
+  - [
+      Změř barvu,
+      "Polož pravítko přes okraje misky, mléka se nedotkne. Dívej se shora. Spočítej centimetry od jednoho kraje barvy ke druhému. Na obrázku jsou 2. Zapiš své číslo a pravítko sundej.",
+    ]
+  - [
+      Dotkni se barvy,
+      "Vezmi tyčinku s vodou. Mokrým koncem se dotkni středu barvy, řekni „jedna“ a zvedni ji. Nemíchej. Hned spusť 🕒 stopky.",
+    ]
+  - [
+      Počkej a změř znovu,
+      "⏳ Za 10 s polož pravítko přes misku tam, kde je barva nejširší. Zapiš centimetry. Pak kápni barvu do pravé misky, změř ji a dotkni se jí tyčinkou se saponátem. Za 10 s ji změř znovu. Nakonec si umyj ruce.",
+    ]
+checks:
+  - [Mléko nezakryje celé dno, "Srovnej tác. Když to nestačí, přilij do obou misek stejně, třeba po 10 ml."]
+  - [
+      Barva se rozběhne už s vodou,
+      "Nejspíš zbyl v misce nebo na tyčince saponát. Misku dobře opláchni a utři. Vezmi čerstvé mléko a novou tyčinku.",
+    ]

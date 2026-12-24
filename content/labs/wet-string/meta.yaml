@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: wet-string
 views:
-  preview: { position: [1, -87, 43], target: [-6, 0, 12], lens: 58, size: [1440, 880] }
-  lab: { position: [1, -90, 43], target: [-7, 0, 11.9], lens: 38, size: [1440, 536] }
+  preview: { position: [1, -87, 38], target: [-9, 0, 14.4], lens: 55, size: [1440, 880] }
+  lab: { position: [1, -90, 34], target: [-9, 0, 14.4], lens: 37, size: [1440, 560] }
 minutes: 20
 age: 7–12
+next: water-climb
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 15 cm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

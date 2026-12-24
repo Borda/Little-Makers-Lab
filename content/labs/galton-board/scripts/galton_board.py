@@ -5,7 +5,7 @@ Purpose: Reproduce the board, four staggered cap rows and five bins for the lab 
 Scope: Use nominal dimensions in centimetres and treat the tray, book and cardboard as rigid for the fit check.
     Egg-carton cups are modelled as smooth cone frustums at the narrowest and widest assumed spacing.
 Usage: Run make model galton-board or make render galton-board at the repository root.
-Outputs: Provide the Blender scene and report cap clearance, bin width and the nominal incline.
+Outputs: Provide the Blender scene and report cap clearance, the gap above the dividers, bin width and the nominal incline.
     Report the lean, peg gap, fan channels, cup landing, cup height and footprint of the standing board.
 Failure: Raise an error if the assembled openings cannot admit the marble or if the support cannot prop up the board.
     Raise an error if a bead could skip a toothpick row, miss an end cup or overflow the tray.
@@ -206,6 +206,50 @@ def _standing_boards(d: dict) -> None:
             part.hide_set(True)
 
 
+def _strip(name: str, edge: tuple, foot: tuple, d: dict, surface: bpy.types.Material) -> bpy.types.Object:
+    """Fold a strip into a standing wall on the given board edge and a foot that lies towards the middle."""
+    thin, base = d["rim_thickness"], d["board_thickness"]
+    (x, y), (across, along) = edge, foot
+    if abs(across) < along:
+        side = 1 if across < 0 else -1
+        wall = box(
+            name, (x - side * thin / 2, y, base + d["rim_height"] / 2), (thin, along, d["rim_height"]), surface, 0
+        )
+        lying = box(name, (x + across / 2, y, base + thin / 2), (abs(across), along, thin), surface, 0)
+    else:
+        wall = box(name, (x, y + thin / 2, base + d["rim_height"] / 2), (across, thin, d["rim_height"]), surface, 0)
+        lying = box(name, (x, y + along / 2, base + 0.03 + thin / 2), (across, along, thin), surface, 0)
+    lying.parent = wall
+    lying.matrix_parent_inverse = wall.matrix_world.inverted()
+    return wall
+
+
+def _open_cap(name: str, base: tuple, d: dict, surface: bpy.types.Material) -> bpy.types.Object:
+    """Stand a bottle cap on its flat side with the opening up."""
+    sides, outer, inner, height = 40, d["cap_diameter"] / 2, d["cap_diameter"] / 2 - d["cap_wall"], d["cap_height"]
+    rings = ((outer, 0), (outer, height), (inner, height), (inner, d["cap_wall"]))
+    vertices = [(r * cos(2 * pi * i / sides), r * sin(2 * pi * i / sides), z) for r, z in rings for i in range(sides)]
+    faces: list[tuple[int, ...]] = [
+        (k * sides + i, k * sides + (i + 1) % sides, (k + 1) * sides + (i + 1) % sides, (k + 1) * sides + i)
+        for k in range(3)
+        for i in range(sides)
+    ]
+    faces += [tuple(reversed(range(sides))), tuple(range(3 * sides, 4 * sides))]
+    part = mesh_object(name, vertices, faces, surface)
+    part.location = base
+    return part
+
+
+def _template(d: dict, surface: bpy.types.Material) -> bpy.types.Object:
+    """Lay the cut-out paper with the cap circles on the board, level with its top edge."""
+    outline = [tuple(point) for point in d["template_outline"]]
+    top, z = d["board_length"] / 2, d["board_thickness"] + 0.02
+    vertices = [(x, top - y, z) for x, y in [*outline, *((-x, y) for x, y in reversed(outline))]]
+    if max(abs(x) for x, _ in outline) + d["foot_width"] > d["board_width"] / 2:
+        raise ValueError("The template must fit between the lying halves of the side walls")
+    return mesh_object("Paper template", vertices, [tuple(range(len(vertices)))], surface)
+
+
 def assemble() -> None:
     """Place the guides on the board, measure the openings, and tilt the tray insert onto a book."""
     d = dimensions()
@@ -214,51 +258,39 @@ def assemble() -> None:
     radius, cap_height, pitch = d["cap_diameter"] / 2, d["cap_height"], d["pitch"]
     marble = d["ball_diameter"]
     cardboard = material("Warm cream cardboard", (0.78, 0.63, 0.42), (10, 8, 24), 0.016)
-    edge = material("Brown corrugated cuts", (0.44, 0.27, 0.13), (11, 12, 4), 0.021)
     teal = material("Teal bottle caps", (0.02, 0.46, 0.49), (22, 22, 3), 0.007)
     gold = material("Amber marble", (0.96, 0.38, 0.035), (9, 9, 9), 0.004, 0.23)
+    card = material("Pale thin card", (0.88, 0.76, 0.55), (10, 8, 24), 0.012)
+    sheet = material("White paper template", (0.93, 0.93, 0.90), (9, 9, 9), 0.004)
     board = [box("Card base", (0, 0, thickness / 2), (width, length, thickness), cardboard, 0.055)]
+    # Each wall is a strip folded lengthwise: one half stands, the other lies taped to the board.
+    foot = d["foot_width"]
     for side in (-1, 1):
-        board.append(
-            box("Side rim", (side * (width - rim) / 2, 0, thickness + height / 2), (rim, length, height), edge, 0.045)
-        )
-        board.append(
-            box(
-                "End rim",
-                (0, side * (length - rim) / 2, thickness + height / 2),
-                (width - 2 * rim, rim, height),
-                edge,
-                0.045,
-            )
-        )
+        board.append(_strip("Side wall", (side * width / 2, 0), (-side * foot, length), d, card))
+    board.append(_strip("Lower wall", (0, -length / 2), (width - 2 * rim, foot), d, card))
+    board.append(_template(d, sheet))
+    caps = []
     for row in range(d["rows"]):
         for col in range(row + 1):
             x = (col - row / 2) * pitch
             y = length / 2 - d["first_row"] - row * pitch
-            bpy.ops.mesh.primitive_cylinder_add(
-                vertices=32, radius=radius, depth=cap_height, location=(x, y, thickness + cap_height / 2)
-            )
-            cap = bpy.context.object
-            cap.name = f"Cap {row + 1}.{col + 1}"
-            cap.data.materials.append(teal)
-            bevel = cap.modifiers.new("Moulded cap edge", "BEVEL")
-            bevel.width = 0.11
-            bevel.segments = 3
-            board.append(cap)
-    caps = board[5:]
+            caps.append(_open_cap(f"Cap {row + 1}.{col + 1}", (x, y, thickness), d, teal))
+    board.extend(caps)
     dividers = []
-    divider_depth = length - d["bin_start"] - rim
+    divider_depth = length - d["bin_start"]
     for col in range(d["rows"]):
         x = (col - (d["rows"] - 1) / 2) * pitch
+        centre = -length / 2 + rim + divider_depth / 2
         dividers.append(
             box(
                 "Bin divider",
-                (x, -length / 2 + rim + divider_depth / 2, thickness + height / 2),
+                (x, centre, thickness + height / 2),
                 (d["divider_thickness"], divider_depth, height),
-                edge,
-                0.04,
+                card,
+                0,
             )
         )
+        board.append(box("Divider foot", (x + foot / 2, centre, thickness + 0.06), (foot, divider_depth, rim), card, 0))
     board.extend(dividers)
     # The five openings use the rim as their outside walls and the dividers as inner ones.
     measured_gap = min(
@@ -269,14 +301,18 @@ def assemble() -> None:
     bounds = [(-width / 2, -width / 2 + rim)]
     bounds.extend((p.location.x - p.dimensions.x / 2, p.location.x + p.dimensions.x / 2) for p in dividers)
     bounds.append((width / 2 - rim, width / 2))
+    # A marble must not slip sideways between the last caps and the dividers.
+    slip = d["bin_start"] - d["first_row"] - (d["rows"] - 1) * pitch - radius
     min_bin = min(right[0] - left[1] for left, right in pairwise(bounds))
     start_y = length / 2 - d["first_row"] + d["start_lead"]
     if min(measured_gap, min_bin, divider_depth) <= marble or height <= marble or cap_height <= marble / 2:
         raise ValueError(f"Marble diameter {marble:g} cm exceeds a board opening or retaining wall")
-    if min(length / 2 - rim - start_y, d["start_lead"] - radius) < marble / 2:
+    if slip >= marble:
+        raise ValueError(f"A {marble:g} cm marble can cross between bins through a {slip:.2f} cm gap")
+    if min(length / 2 - start_y, d["start_lead"] - radius) < marble / 2:
         raise ValueError("The launch mark must leave room for the marble")
     ink = material("Start ink", (0.15, 0.17, 0.13), (21, 21, 16), 0.001)
-    board.append(box("Launch mark", (0, start_y, thickness + 0.005), (1.45, 0.11, 0.01), ink, 0.004))
+    board.append(box("Launch mark", (0, start_y, thickness + 0.03), (1.6, 0.11, 0.01), ink, 0.004))
     bpy.ops.mesh.primitive_uv_sphere_add(
         segments=24, ring_count=12, radius=marble / 2, location=(0, start_y, thickness + marble / 2)
     )
@@ -290,6 +326,7 @@ def assemble() -> None:
     angle = asin(d["book_height"] / (length - book_depth / 2))
     pivot = Vector((0, -length / 2, 0))
     transform = Matrix.Translation(pivot) @ Matrix.Rotation(angle, 4, "X") @ Matrix.Translation(-pivot)
+    bpy.context.view_layer.update()
     for part in board:
         part.matrix_world = transform @ part.matrix_world
     slate = material("Blue recycled tray", (0.065, 0.21, 0.31), (11, 12, 25), 0.012)
@@ -315,6 +352,6 @@ def assemble() -> None:
     light((-29, -7, 38), (0, 0, 2), 17000, 25)
     light((24, 21, 34), (0, 0, 2), 7000, 28)
     print(
-        f"Galton fit: {len(caps)} caps, minimum cap gap {measured_gap:.2f} cm, 5 bins at least {min_bin:.2f} cm wide, {degrees(angle):.1f}° incline, rise {(length - book_depth / 2) * sin(angle):g} cm"
+        f"Galton fit: {len(caps)} caps, minimum cap gap {measured_gap:.2f} cm for a {d['ball_smallest']:g} to {marble:g} cm marble, {slip:.2f} cm between caps and dividers, 5 bins at least {min_bin:.2f} cm wide, {degrees(angle):.1f}° incline, rise {(length - book_depth / 2) * sin(angle):g} cm"
     )
     _standing_boards(d)

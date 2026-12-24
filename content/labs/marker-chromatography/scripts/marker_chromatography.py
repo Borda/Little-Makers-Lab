@@ -12,6 +12,7 @@ Used by: tools/studio.py during Blender model checks and preparation of the two 
 from math import cos, isclose, pi
 
 import bpy
+from liquids import liquid
 from studio import box, dimensions, light, material
 
 
@@ -64,11 +65,17 @@ def _paper(data, x, pencil_radius, top, inks):
     tape = material("Pale masking tape", (1.0, 0.72, 0.20), (12, 12, 12), 0.004)
     face = box("Filter sheet", (x, paper_y, (bottom + top) / 2), (width, thickness, top - bottom), paper, 0)
     folded = data["paper_length"] - face.dimensions.z
-    if not 2 * pencil_radius < folded < data["inside_depth"] / 2:
+    over = -2 * paper_y
+    if not over < folded < data["inside_depth"] / 2:
         raise ValueError("The folded end must wrap over the pencil and stay within the bath")
-    box("Fold over pencil", (x, paper_y + folded / 2, top), (width, folded, thickness), paper, 0)
+    box("Fold over pencil", (x, 0, top), (width, over + thickness, thickness), paper, 0)
+    box("Folded end", (x, -paper_y, top - (folded - over) / 2), (width, thickness, folded - over), paper, 0)
+    # Each strip lies half on the paper and half on the bare pencil, so it joins the two.
+    strip, high = data["tape"]
     for side in (-1, 1):
-        box("Tape tab", (x + side * 2.45, paper_y - 0.022, top - 0.26), (0.83, 0.03, 0.72), tape, 0.012)
+        box("Tape strip", (x + side * width / 2, paper_y - 0.022, top - 0.31), (strip, 0.03, high), tape, 0.012)
+    if (width + strip) / 2 >= data["pencil_length"] / 2:
+        raise ValueError("The tape strips must end on the pencil")
 
     marks_y = paper_y - thickness / 2 - 0.005
     guides = [
@@ -132,10 +139,9 @@ def assemble() -> None:
     x = -5.8
     plastic = material("Clear bath plastic", (0.87, 0.97, 0.95), (1, 1, 1), 0, 0.10)
     water_finish = material("Clear water", (0.76, 0.90, 0.98), (1, 1, 1), 0, 0.06)
-    for finish, index in ((plastic, 1.47), (water_finish, 1.33)):
-        shader = finish.node_tree.nodes.get("Principled BSDF")
-        shader.inputs["Transmission Weight"].default_value = 1
-        shader.inputs["IOR"].default_value = index
+    # A nearly straight light path through the thin wall keeps the dots behind it single and sharp.
+    liquid(plastic, tint=(0.90, 0.97, 1.0), ripple=0, index=1.07, transmission=1)
+    liquid(water_finish)
     bath = _vessel(data, x, plastic)
     water_depth = data["water_depth"]
     water = box(

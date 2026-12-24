@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 110" stroke-linecap="round" stroke-linejoin="round">
+  <title>Bar at the wide side of the triangle</title>
+  <rect x="0" y="0" width="200" height="110" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(100 55)">
+    <rect x="-48" y="-48" width="96" height="96" rx="1" fill="#FFCB62" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M-48 0H48" fill="none" stroke="#153449" stroke-width="6"/>
+    <path d="M-17.28 -16.32L15.600000000000001 0L-17.28 16.32Z" fill="#153449" stroke="#153449" stroke-width="2"/>
+    <path d="M-19.200000000000003 -19.200000000000003V19.200000000000003" fill="none" stroke="#153449" stroke-width="6"/>
+    <path d="M-3.5999999999999996 -23.52L7.200000000000001 -38.400000000000006M-1.4399999999999995 -36.00000000000001L7.200000000000001 -38.400000000000006L7.6800000000000015 -28.800000000000004" fill="none" stroke="#153449" stroke-width="3.6"/>
+    <path d="M13.200000000000001 -23.52L24.0 -38.400000000000006M15.36 -36.00000000000001L24.0 -38.400000000000006L24.48 -28.800000000000004" fill="none" stroke="#153449" stroke-width="3.6"/>
+  </g>
+</svg>

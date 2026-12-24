@@ -1,27 +1,28 @@
 title: Pupeny na větvičce
-question: 🔮 Odhadni – Na které straně pupenu zůstala stopa po listu?
+question: 🔮 Odhadni – List spadl. Kolik teček po něm zůstalo na větvičce?
 materials:
-  - item: 📄 1 papír na tipy
+  - item: 📄 1 papír
     alternative: rub letáku
 tools:
   - item: ✏️ 1 tužka
   - item: 🔍 Lupa
     detail: volitelně
 steps:
-  - 🧑 Po opadu listů najdi s dospělým nízkou větev jírovce. Pozoruj ji ze země.
-  - Nakresli ji špičkou nahoru. Od špičky očísluj 3 pupeny na boku. Zakroužkuj vybraný pupen.
-  - Zakryj detail. Tipni šipkou ke špičce či k větvi, kde býval list.
-  - ✅ Ze stejné dálky hledej u všech 3 jizvu. Zapiš šipku nebo otazník.
-rows: [Pupen, Můj tip, Kde je jizva]
+  - 🧑 Po opadu listů najdi s dospělým jírovec. Vyber spadlou větvičku nebo nízkou větev. Větev netrhej ani neohýbej.
+  - Nakresli větvičku špičkou nahoru. Pupen na špičce vynech. Další 3 očísluj.
+  - Pod každým pupenem najdi z dálky světlou jizvu po listu. Tipni a zapiš, kolik je v ní teček.
+  - ✅ Zblízka spočítej tečky v každé jizvě. Nejasný počet zapiš jako otazník.
+rows: [Pupen, Můj tip, Počet teček]
 variants: ["1", "2", "3"]
-reason: Odkryj detail. List držel na větvi řapíkem. Po opadu zůstala pod pupenem plochá jizva, u jírovce jako obrácená podkova s tečkami.
-help: Ověřte pravidla parku a počasí. Větev netrhejte. Za silného větru cvičte doma s obrázkem.
+reason: Z větvičky tekla do listu voda svazky tenkých trubiček. List odpadl a svazky se přerušily, takže po každém zbyla tečka. Vyšel ti tip? Trubičky vedou vodu i v řapíkatém celeru.
+help: Ověřte pravidla parku a pomozte poznat jírovec. Živou větev netrhejte. Za silného větru výlet odložte.
 challenges:
-  - Skryj šipku. Nech druhého tipnout.
-  - Lupou prohlédni dvě jizvy, na které dosáhneš. Větev neohýbej. Jak se podobají?
-  - Tipni lepší výhled. Ze stejné dálky spočítej jizvy ze dvou stran.
+  child: O kolik teček se liší tvoje jizvy? Porovnej nejvyšší a nejnižší počet.
+  teen: Najdi celý spadlý list. Má tolik lístků, kolik má jizva teček? Tipni a spočítej.
+easier: Najdi jen jednu jizvu a překresli její tvar.
+next: Jak se listy střídají na živém stonku?
 how: 🛠️ Nakresli větvičku
-why: 💡 Pochop stopu po listu
-test: 🧪 Vyzkoušej svůj tip
+why: 💡 Pochop tečky v jizvě
+test: 🧪 Spočítej tečky
 improve: 🚀 Vylepši pozorování
-gap: Postranní pupeny
+gap: Pupeny na holé větvičce

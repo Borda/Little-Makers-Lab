@@ -4,9 +4,9 @@ How much soil moves when rain hits a bare, partly covered or covered slope? Comp
 
 ## 🧪 Family trial
 
-Use a level indoor table. Divide clean, damp bagged topsoil without added fertiliser into three equal portions from the same bag. Build the three slopes with the same width, length, heights and packing. Lay a single overlapping layer of clean fallen leaves over the lower half of B and all of C. Hold the same small sieve just above each slope and sweep it down the slope at the same pace while the adult pours an equal dose through it. Observe each basin one minute after its pour. The three deposit categories describe visible deposits. Soil still suspended in cloudy water and soil trapped by leaves can change the ranking, and a dry basin is a result worth recording.
+Use a level indoor table. Measure 400 ml of loose, clean, damp bagged topsoil without added fertiliser from the same bag for each tray and press it into the 360 cm³ slope. Measure 8 cm from the near wall for the part that stays empty. Build the three slopes with the same width, length, heights and packing. Lay a single overlapping layer of clean fallen leaves over the lower half of B and all of C. An adult holds the same small sieve 10 cm above the middle of each slope while the child slowly pours an equal 120 ml dose all over it. Count to 60 after the last pour, then compare all three basins. The three deposit categories describe visible deposits. Soil still suspended in cloudy water and soil trapped by leaves can change the ranking, and a single dry basin is a result worth recording. If all three stay dry, the soil soaked up the dose, so every slope gets a second 120 ml. Even if none of that second dose soaked in, it would stand 1.5 cm deep in a dry basin.
 
-For the upper-half challenge, build fresh slopes with the same starting moisture and repeat B with the same amount of cover moved uphill. Stop and dry spills, empty the trays afterwards, keep soil out of the drain and wash hands. Allow about 25 minutes for ages 7–12. Estimated material cost is under CZK 30 using a small portion of bagged topsoil and collected leaves. Borrow the trays, ruler, measuring cup and sieve. Purchase prices and family timings are unverified.
+For the challenge for ages 10–12, build two fresh slopes from the remaining soil and cover the same area, once at the top and once at the foot. The spare 640 ml of water covers both a second dose for three slopes and this challenge. Stop and dry spills, empty the trays afterwards, tip muddy water onto a flower bed, keep soil out of the drain and wash hands. Allow about 25 minutes for ages 7–12. Estimated material cost is under CZK 30 using a small portion of bagged topsoil and collected leaves. Borrow the trays, ruler, measuring cup and sieve. Purchase prices and family timings are unverified.
 
 ## 📐 Geometry
 
@@ -26,6 +26,7 @@ The [model](scripts/soil_erosion.py) measured three identical 10 × 12 cm soil w
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Model root network*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *Slope erosion* and revise the trial instructions.
 - Source mulch protection from rain.
 - **v2.0** — Replace inaccessible sources for *Erosion on a slope* and update the supporting notes.

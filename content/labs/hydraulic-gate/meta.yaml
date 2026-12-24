@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: hydraulic-gate
 views:
-  preview: { position: [24, -45, 28], target: [5, -2, 8], scale: 35, size: [1440, 880] }
-  lab: { position: [24, -45, 27], target: [5, -2, 8], scale: 37, size: [1440, 760] }
-minutes: 40
+  preview: { position: [30, -56, 36], target: [-3.6, -3, 7.6], scale: 44, size: [1440, 880] }
+  lab: { position: [30, -56, 32], target: [-3.6, -3, 7.6], scale: 58, size: [1440, 660] }
+minutes: 45
 age: 10–12
+next: hydraulic-dump-truck
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 1 ml
-comparison: drawings/trials.svg
+caption: 3 cm
+comparison: drawings/push.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

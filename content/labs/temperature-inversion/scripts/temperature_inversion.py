@@ -24,7 +24,8 @@ def _ink(text, x, y, z, ink):
     curve.body = str(text)
     curve.align_x = "CENTER"
     curve.align_y = "CENTER"
-    curve.size = 0.75
+    curve.size = 1.1
+    curve.offset = 0.022  # A bold stroke keeps the readings legible in the printed opening.
     obj = bpy.data.objects.new(curve.name, curve)
     bpy.context.collection.objects.link(obj)
     obj.location = (x, y, z)
@@ -63,14 +64,14 @@ def _worksheet(d):
         print(f"Profile {profile}: {list(zip(rows, degrees, strict=True))}; warming layers {layers}")
 
     white = material("Warm paper", (0.93, 0.86, 0.67), (29, 29, 29), 0.012)
-    ink = material("Dark blue ink", (0.013, 0.056, 0.10), (28, 28, 28), 0.004)
+    ink = material("Dark blue ink", (0.004, 0.012, 0.025), (28, 28, 28), 0.0)
     line = material("Muted blue grid lines", (0.16, 0.34, 0.41), (18, 19, 19), 0.004)
     paper = box("Air temperatures worksheet", (-0.8, 0, 0.043), (width, depth, 0.086), white, 0.018)
     z = 0.092
     x_positions = [paper.location.x + (index - 1.5) * col for index in range(4)]
     y_positions = [(2 - index) * row for index in range(5)]
     values = [["m", *cols]]
-    values.extend([rows[i], *(f"{readings[i]}°C" for readings in cols.values())] for i in range(len(rows) - 1, -1, -1))
+    values.extend([rows[i], *(f"{readings[i]} °C" for readings in cols.values())] for i in range(len(rows) - 1, -1, -1))
     for y, print_row in zip(y_positions, values, strict=True):
         for x, text in zip(x_positions, print_row, strict=True):
             obj = _ink(text, x, y, z, ink)

@@ -4,13 +4,13 @@ How many cards do you turn over to find a number? In the [grid algorithm](../gri
 
 ## 🧪 Family trial
 
-Use seven matching, opaque paper scraps and a pencil at an indoor table. The pictured cards measure 5 × 8 cm. Smaller scraps work if two digits fit and the backs hide the numbers. Choose a pencil intended for children. Estimated extra cost is CZK 0 with scraps and a household pencil. Ages 7–12 and 15 minutes are estimates.
+An adult cuts seven cards of 5 × 8 cm from one opaque A4 sheet of card before the activity. The sheet yields up to ten. Seven matching blank cards work too if two digits fit and the backs hide the numbers. Choose a pencil intended for children. Estimated extra cost is CZK 0 with scraps and a household pencil. Ages 7–12 and 15 minutes are estimates.
 
-1. Write 1, 3, 4, 7, 10, 12 and 15 on separate cards. Sort them from left to right. Have an adult check the order. Turn each card face down in its own place. If the order gets mixed up, pause and rebuild the row.
-2. Vary only the target. For each search, predict how many cards you will reveal. Always turn over the middle card of the remaining row, even if you remember the answer. Stop on a match. Otherwise keep just the side that can contain the target.
-3. Count every reveal including the match. Exclude preparation and reset turns. Compare with the prediction, then restore all seven cards in order, face down.
+1. Write 1, 3, 4, 7, 10, 12 and 15 on separate cards. Sort them from left to right. Have an adult check the order. Turn each card face down in its own place.
+2. Write a guess for each of the three targets. Vary only the target. Always turn over the middle card of the remaining row, even if you remember the answer. Stop on a match. Otherwise leave just the side that can contain the target in the row. Slide the open card and the other side a little forwards, away from the child, so that every card keeps its place in the order.
+3. Turned cards stay face up, so the child counts them at the end, including the match. Compare with the guess, then slide all seven cards back into one row, face down.
 
-The [NIST definition of binary search](https://xlinux.nist.gov/dads/HTML/binarySearch.html) supplies the comparison rule. Seven cards leave three after the first miss and one after a second miss. Each remaining group has a unique middle. The [drawing](drawings/halves.svg) uses a separate example. When searching for 10, revealing 7 rules out 7 and all three cards to its left.
+The comparison rule follows the NIST definition.[^1] Seven cards leave three after the first miss and one after a second miss. Each remaining group has a unique middle. The [explanation drawing](drawings/halves.svg) shows a target larger than 7, which rules out the three cards on the left. The [walkthrough](drawings/walkthrough.svg) shows a smaller target.
 
 | Target number | Expected cards revealed in order | Turns (count) |
 | ------------- | -------------------------------- | ------------: |
@@ -18,7 +18,7 @@ The [NIST definition of binary search](https://xlinux.nist.gov/dads/HTML/binaryS
 | 15            | 7 → 12 → 15                      |             3 |
 | 7             | 7                                |             1 |
 
-These are predictions from the rule. In the final challenge, keep the target at 15 and change only the search method. Starting at the left and checking one card at a time takes seven turns.
+These are predictions from the rule. In the first challenge, 1, 4, 10 and 15 take three turns, 12 takes two and 7 takes one. In the last challenge, keep the target at 15 and change only the search method. Starting at the left and checking one card at a time takes seven turns. In the easier start with cards 1, 3 and 4, number 4 takes two turns.
 
 ## 📐 Model
 
@@ -26,18 +26,19 @@ The [model](scripts/binary_search.py) checks one [starting arrangement](dimensio
 
 ## 🔬 Checked science
 
-- Binary search works on a sorted list and repeatedly halves the part that can still hold the target.[^1]
+- Binary search works on a sorted list. It compares the target with the middle item and repeatedly halves the part that can still hold the target.[^1]
 - Every doubling of the range costs one more question, so 7 cards need at most 3 turns because 7 is one less than 2 × 2 × 2.[^2] The source states the doubling rule for guessing a number; the count for exactly 7 cards follows from it by arithmetic.
-- Searching a dictionary is a standard example of binary search, because its entries are sorted.[^3] The source says the search window is repeatedly halved; it does not claim every reader halves a printed book by hand.
+- Binary search is also called dictionary search.[^3] The source names the method; it does not claim that every reader halves a printed book by hand.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Mystery object*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Halving the search* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources and clarify the sorted-row reason and adult supervision.
 - **v1.0** — Introduce *Halving the search* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: binary search, Dictionary of Algorithms and Data Structures, National Institute of Standards and Technology. <https://xlinux.nist.gov/dads/HTML/binarySearch.html>. "Search a sorted array by repeatedly dividing the search interval in half." Fetched 2026-12-15.
+[^1]: binary search, Dictionary of Algorithms and Data Structures, National Institute of Standards and Technology. <https://xlinux.nist.gov/dads/HTML/binarySearch.html>. "If the value of the search key is less than the item in the middle of the interval, narrow the interval to the lower half." The page begins "Search a sorted array by repeatedly dividing the search interval in half." Fetched 2026-12-24.
 
 [^2]: Computer Science Unplugged, University of Canterbury. <https://classic.csunplugged.org/documents/books/english/CSUnplugged_OS_2015_v3.1.pdf>. "Every time the range doubles you just need one more question to find the answer." Fetched 2026-12-15.
 

@@ -1,43 +1,35 @@
 title: Finding my position
-question: 🔮 Predict – Cover the top picture. Can one thread locate you exactly?
+question: 🔮 Predict – You see a tower ahead, an oak right behind you. How many such pairs show your place on a map?
 materials:
-  - item: 🧶 Two threads and a cover sheet
-    alternative: straight edges of paper strips
+  - item: 🧶 Blue and red thread
+    detail: 30 cm each
+  - item: 🪙 12 coins
+    alternative: 4 small blocks
+  - item: 📄 1 sheet of A4 paper
+    detail: for the last challenge
 tools:
-  - item: ✏️ Pencil for recording
-  - item: 📏 Ruler for checking
+  - item: ✂️ Scissors
+  - item: 📏 Ruler
+  - item: ✏️ Pencil
 steps:
-  - Look at the lower map at a table. You stand between the circles. Is it A or B?
-  - Choose what you are looking for on the map. Guess the letter and lay a thread through both circles' centres.
-  - Lay the other thread across the centres of both squares. Where do the threads cross?
-  - ✅ Record the letter at the crossing. Reveal the example and test the other rows.
-rows: [Shapes, Guess, Crossing]
-variants: [Circle + square, Circle + triangle, Square + triangle]
-reason: One thread passes through two sites. The second crosses it at only one of them.
-help: Hold the ends of the threads. This is a map game for home. Outdoors, stay together on the marked trail.
+  - Cut a blue and a red thread, each 30 cm. Say your prediction. Turn to the large map.
+  - "You are exactly between the circles and also the squares. At which letter? Write a guess in every row."
+  - Stretch the blue thread across the circles' centres. Put 3 coins on each end. How many letters lie on it? Lay the red one across the squares likewise.
+  - ✅ Write the letter at the crossing. Then move only one thread as in picture 2, later 3, below the map.
+rows: [Signs, My guess, Crossing]
+variants: [Circles + squares, Circles + triangles, Squares + triangles]
+reason: You stand between two signs, so you are on their thread. The second crosses it only once, so one letter is left. Were you right? You find a friend at the corner of two streets the same way.
+help: Keep coins from small children. Stay together on marked trails outdoors.
+easier: A younger child lays one thread across the circles and points to every letter on it.
+next: You know your place. Now read hills from map lines!
 challenges:
-  - Point to your guess and the crossing.
-  - Which two threads pass through C?
-  - Guess and count letters with one thread, then two.
-how: 🛠️ Join matching signs
+  child: Lay the threads as in picture 1. Run the blue one over the lake's centre, not the circle above. How many mm does the crossing move?
+  teen: Draw 2 crosses and 2 dots whose threads do not cross. Draw one cross elsewhere. Guess and check the crossing.
+how: 🛠️ Stretch the threads
 why: 💡 Find the shared point
 test: 🧪 Check your position
 improve: 🚀 Improve your search
-gap: Possible sites
-construction:
-  - [
-      "Hide the example",
-      "Lay the first page on the table. Cover just the example at the top with paper. Keep the lower map and table visible. Get two threads longer than the map.",
-    ]
-  - [
-      "Find matching pairs",
-      "Find two blue circles and two orange squares. Look for a white dot in the middle of each shape. Write your guess in the table before laying down the first thread.",
-    ]
-  - [
-      "Hold the first thread",
-      "Stretch a thread over the white dots in the circles. Ask someone to hold the ends beyond the map edges. Lay a ruler along the thread to check that it is straight.",
-    ]
-  - [
-      "Add the second thread",
-      "Lay the second thread across the square centres. Before reading the letter, check that the first thread still crosses both circles. For the next row move only the thread whose pair changes.",
-    ]
+gap: Thread length
+craft_link: Map
+craft_title: Large map
+craft_hint: "Keep the map whole and lay it on the table. Run the threads over the white dots in the middle of the signs. Pictures 1–3 show which signs to join for each row of the table."

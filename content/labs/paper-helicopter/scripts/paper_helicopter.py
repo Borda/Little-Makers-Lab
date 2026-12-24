@@ -119,7 +119,7 @@ def assemble() -> None:
         _check_fit(d, body, blades, clip, direction)
 
     bpy.ops.mesh.primitive_cylinder_add(
-        radius=0.31, depth=0.002, location=(0, -thickness / 2 - 0.001, height - 1), rotation=(pi / 2, 0, 0)
+        radius=0.31, depth=0.002, location=(0, -thickness / 2 - 0.001, height - 2), rotation=(pi / 2, 0, 0)
     )
     dot = bpy.context.object
     dot.name = "Front mark"

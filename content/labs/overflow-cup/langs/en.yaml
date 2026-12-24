@@ -1,47 +1,69 @@
 title: Overflow measure
-question: 🔮 Predict – Which stone will displace the most water?
+question: 🔮 Predict – Which stone pushes out the most water? Flat, long or round?
 materials:
-  - item: 🧱 3 smooth stones
-    detail: different sizes, 4–6 cm
+  - item: 🟤 A flat, a long and a round stone
+    detail: clean, smooth, 4–6 cm
   - item: 💧 Cold water
+    detail: about 1 litre
 tools:
   - item: 🥣 Plastic bowl
-    detail: Ø 12 cm, at least 7 cm deep
-  - item: 🍽️ Rimmed plastic tray, 🧽 cloth
-  - item: 🥛 Clear plastic measuring cup
-    detail: 5 ml divisions
+    detail: Ø 12 cm, 7 cm or deeper
+  - item: 🍽️ Rimmed plastic tray, 🧽 sponge
+  - item: 🥛 Clear cup marked every 5 ml, 🥛 beaker and ✏️ pencil
 steps:
-  - Set the bowl on a dry tray. Fill to the brim without spilling.
-  - 🧑 Lower a stone together just below the surface. Hold it by the fingertips, then let go. Wait for the dripping to stop.
-  - Take out the stone and let it drip into the bowl. 🧑 Lift the bowl together and pour the tray water into the cup.
-  - 🧑 An adult reads the mark, you write the ml. Empty the cup, dry the tray with a cloth and start with the next stone.
+  - Set the bowl in the middle of the tray. Add water with the beaker until it runs over. ⏳ Wait for the last drop.
+  - Squeeze out the sponge and dry the tray around the bowl. Pick a stone and write your guess in ml.
+  - With your fingertips, lower the stone just under the surface and let go. ⏳ Wait for the last drop.
+  - Take out the stone. Set the bowl aside. 🧑 An adult holds the cup. Pour in the water over a tray corner. Write the nearest mark. Empty it. Repeat with the next stone.
 rows: [Stone, Guess (ml), Overflow (ml)]
-variants: [Small, Medium, Large]
-reason: A stone takes up room, so the water has to go elsewhere. It pushes out as much water as the stone’s own size. That is why the level in a glass rises when you dip in a spoon.
-help: At the table, help lower the stone and pour. Stop and wipe up spills.
+variants: [Flat, Long, Round]
+reason: A stone takes up room, so it pushes water away. The spill takes up as much room as the stone. Did you guess it? Dip a spoon in a mug. What does the level do?
+help: Stay at the table and hold the measuring cup for pouring. Stop and wipe up spills.
 challenges:
-  - Show the winner by the cup.
-  - How many ml ahead was the winner?
-  - Refill. Dry the tray. Guess ml. Retest.
+  child: By how many ml did the winner beat the stone in second place?
+  teen: Guess the ml for two stones together. Lower them one by one and measure.
+easier: A younger helper calls out when the last drop has fallen.
+next: A stone raised the water. How far? A float will tell.
 how: 🛠️ Set up the overflow
 why: 💡 Understand displacement
 test: 🧪 Pick a winning stone
-improve: 🚀 Improve the measurement
+improve: 🚀 Improve your test
 gap: Measuring cup division
 construction:
   - [
-      "Sort the stones",
-      "Line up three smooth stones measuring 4–6 cm from smallest to largest on the table. Set the empty measuring cup beside them. Find two neighbouring marks 5 ml apart.",
+      "Get the stones and cup ready",
+      "Find three smooth stones measuring 4–6 cm. One is flat, one is long and one is round. Wash them. On the measuring cup, find two neighbouring marks 5 ml apart.",
     ]
   - [
-      "Leave room for water",
-      "Centre a bowl 12 cm across and at least 7 cm deep on a dry tray. Leave space all around the bowl out to the raised rim. Keep the measuring cup off the tray.",
+      "Set the bowl on the tray",
+      "Put the dry tray on a level table. In the middle, set a bowl 12 cm across and at least 7 cm deep. Is there room around it for the water that runs over? Keep the measuring cup beside the tray.",
     ]
   - [
-      "Fill the bowl",
-      "🧑 With an adult, fill the bowl with cold water. Stop just short of the rim. Wait for the water to settle. Look from the side to see how much room is left.",
+      "Pour until the water runs over",
+      "Fill the beaker with water and pour it into the bowl. Near the rim, pour only a thin trickle. As soon as water runs onto the tray, stop. Now the bowl is really full.",
     ]
   - [
-      "Top up to the rim",
-      "🧑 Together, add drops until the water reaches the rim. Is the tray dry? If it got wet, lift the bowl with an adult and dry the tray. Hold the first stone above the centre.",
+      "Dry the tray",
+      "⏳ Wait until no drop falls for 10 seconds. Squeeze out the sponge. Dry the tray around the bowl without pushing the bowl. Is the tray dry? Write your guess for the first stone.",
+    ]
+  - [
+      "Lower the stone",
+      "Hold the stone by your fingertips only. Lower it slowly just under the surface and let go. Take your fingers out at once. ⏳ Wait until no drop falls for 10 seconds.",
+    ]
+  - [
+      "Take out stone and bowl",
+      "Lift the stone out by your fingertips. Let it drip over the bowl and put it aside. The level has dropped, so the bowl is easy to carry. Hold it from below with both hands and set it beside the tray.",
+    ]
+  - [
+      "Pour the water, read the ml",
+      "🧑 An adult holds the measuring cup. Tilt the tray with both hands and pour the water over a corner. Stand the cup on the table. Look at the level from the side and write the nearest mark. Then empty the cup, put the bowl back on the tray and pour again until the water runs over.",
+    ]
+checks:
+  - [
+      "No water ran out of the bowl",
+      "The level was below the rim. Take out the stone, fill the bowl until it runs over and dry the tray. Try again.",
+    ]
+  - [
+      "Water splashed past the tray",
+      "Do not count this result. Wipe the table and start again. Let go of the stone only under the surface.",
     ]

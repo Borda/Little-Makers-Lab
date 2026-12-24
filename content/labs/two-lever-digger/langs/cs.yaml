@@ -1,48 +1,63 @@
 title: Bagr na dvě páky
-question: 🔮 Odhadni – Na které značky dosáhne lopata, když smíš hýbat jen dvěma pákami?
+question: 🔮 Odhadni – Nad které terče dostaneš lopatu, když hýbeš jen dvěma pákami?
 materials:
-  - item: 📦 Krabice 14 × 11 × 9 cm, karton, páska
-  - item: 📎 2 spojky s rozvíracími nožkami, brčko
-  - item: 📄 2 papírové terče, kartonová podložka
-  - item: 📄 Šablona (volitelná)
+  - item: 📦 Pevná krabice s víkem 14 × 11 × 9 cm
+  - item: 📄 Čtvrtka A4, 📄 šablona nebo papír
+  - item: 🔩 2 rozevírací spojky 25 mm, 🟨 páska
 tools:
-  - item: ✂️ Nůžky, 📏 pravítko, 📐 úhloměr
-  - item: ✏️ Tužka
+  - item: ✂️ Nůžky, 📏 pravítko, 🟩 lepidlo
+  - item: ✏️ Tužka, 🌈 pastelky
+  - item: 🪛 Šídlo pro dospělého, 📦 kus kartonu
 steps:
-  - Vrať obě páky na 0. Drž B u rysky 0 na rameni a zvedni rameno pákou A.
-  - Vrať A na 0 a drž ji. Pákou B lopatu přiklop a pak vyklop.
-  - "Vrať páky na 0. Zvol terč. Zkus nad něj dostat střed lopaty každou pákou, pak oběma."
-  - ✅ Zapiš, kterou pákou zvedáš, přiklápíš a vyklápíš. Kdy dojedeš stranou?
-rows: [Páky, Pohyb, Terč]
+  - "Postav bagr. Start: konec ramene leží na stole, dno lopaty je v rovině se spodní hranou ramene. Ke každému řádku tabulky napiš tip: 1, 2, nebo oba."
+  - "Řádek A: Drž páku B. Páku A táhni ke krabici, až je rameno vodorovně. Zapiš terč pod lopatou. Vrať ji na start."
+  - "Řádek B: Drž páku A. Páku B nakloň ke krabici a pak od ní. Zapiš terč. Vrať lopatu na start."
+  - "Řádek A + B: Hýbej oběma. Zkus dostat lopatu nad každý terč. Prsty dál od spojek. Když se krabice hne, přestaň. ✅ Zapiš terče."
+rows: [Páky, Můj tip, Nad terčem]
 variants: [A, B, A + B]
-reason: Osy kloubů drží směr otáčení, takže páky mění polohu lopaty v jedné rovině. Dveře se také otáčejí kolem osy závěsů.
-help: Udělejte otvory a zakryjte nožky spojek páskou. Při viklání základny zastavte. Prsty mimo klouby.
+reason: Páky otáčejí díly kolem spojek. Obě spojky míří stejně, takže se lopata nepohne do strany. Vyšel ti tip? I dveře se otáčejí jen kolem pantů.
+help: Propíchněte otvory na kartonu. Rozevřete a přelepte nožky spojek. Hlídejte prsty.
+easier: Nalož do lopaty papírovou kuličku. Zvedni ji pákou A a vysyp pákou B.
+next: Zapiš pohyby pák, ať je bagr zopakuje!
 challenges:
-  - "Ohlas „nad terčem“."
-  - "Změř výšku ústí při dvou B a stejném A."
-  - "Tipni počet terčů s oběma pákami. Začni od 0."
+  child: Nech rameno na stole. Dvakrát jinak nakloň páku B a změř výšku otevřené strany lopaty. O kolik se liší?
+  teen: Vrať bagr na start a odlep krabici. Smíš ji i otáčet. Tipni, nad které terče se dostaneš, a zkus to.
 how: 🛠️ Sestav bagr
 why: 💡 Pochop směr pohybu
-test: 🧪 Zkus čtyři pohyby
+test: 🧪 Zkus páky a terče
 improve: 🚀 Vylepši řízení
 gap: Páky
 construction:
   - [
-      "Upevni základnu",
-      "Přilep krabici na kartonovou podložku a tu na suchý stůl. Ze šablony obkresli rameno dvakrát. Slep vrstvy. Otvory jsou 16 cm od sebe, 5 mm od konců. 🧑 Dospělý propíchne značky i pravý bok krabice u horního předního rohu. Připni tam rameno. Mezi díly dej na spojku kousek brčka.",
+      "Vystřihni díly",
+      "Obkresli díly ze šablony na čtvrtku nebo karton od cereálií. Rameno s pákou A potřebuješ dvakrát, je široké 12 mm. Lopatu s pákou B stačí jednou. Stěny mají 25 mm, páka B je široká 2 cm. Otvor lopaty je 6 mm od ohybu i od zadní hrany. Díly vystřihni. Obě páky A vybarvi modře, páku B červeně.",
     ]
   - [
-      "Zavěs lopatu",
-      "Kolem dna 5 × 5 cm ohni tři stěny vysoké 1,5 cm. Slep rohy. Ústí otoč ke krabici. 🧑 Dospělý propíchne pravý bok vzadu u dna. Připni ho k rameni přes druhý kousek brčka. Obě spojky míří stejně. Dospělý volně rozevře a přelepí nožky. 💡 Drhne? Zkontroluj, zda je mezi díly brčko.",
+      "Slep rameno",
+      "Jedno rameno potři lepidlem. Druhé na něj polož tak, aby se kryly otvory i obě páky A. Stiskni je. ⏳ Počkej 5 minut, až lepidlo drží.",
     ]
   - [
-      "Přilep páky",
-      "Páku A 6 cm přilep u kloubu krabice kolmo k rameni. Páku B 5 cm přilep zezadu kolmo ke dnu. Obě míří nahoru. Měř od kloubu krabice vůči stolu. Na krabici označ A0 při −25°, A1 při −11°, A2 při +3°. U lopaty otoč nulu podél ramene ke krabici. Na rameni označ B0 pro rovnoběžné dno, B− při −20° a B+ při +25°.",
+      "Slož lopatu",
+      "Polož lopatu tak, aby páka B mířila od tebe a otvor byl vpravo. Tři stěny ohni nahoru podle čárkovaných čar. Oba rohy u páky B slep páskou. Přední strana zůstane otevřená.",
     ]
   - [
-      "Umísti terče",
-      "Udělej tečku uprostřed dna. Při A0 B0 nalep terč pod tečku. Druhý nalep 6 cm stranou. Z boku čti rysky, shora polohu tečky. 💡 Při zvedání ujíždí B? Drž páku B u rysky na rameni. Nula se zvedá spolu s ním.",
+      "Připni rameno",
+      "Otoč krabici delším bokem k sobě. Vpravo nahoře označ bod 8 cm nad stolem a 1 cm od hrany. Dokresli okno a pás. 🧑 Dospělý propíchne bod a všechny otvory, prostrčí spojku ramenem i krabicí, uvnitř rozevře nožky a přelepí je. Vyzkoušej, že se rameno otáčí.",
     ]
+  - [
+      "Připni lopatu",
+      "Lopatu dej za rameno, otevřenou stranou ke krabici. Páka B míří nahoru jako páka A. 🧑 Dospělý prostrčí spojku ramenem a stěnou lopaty, uvnitř rozevře nožky a přelepí je. Nakloň páku B. Lopata se má otáčet ztuha.",
+    ]
+  - [
+      "Přilep bagr a polož terče",
+      "Krabici přilep vpředu i vzadu k suchému stolu. Vystřihni papírové terče 5 × 5 cm s čísly 1 a 2. Polož rameno na stůl. Terč 1 zasuň pod lopatu. Terč 2 polož na svou stranu ramene, 2 cm od terče 1. Oba přilep.",
+    ]
+checks:
+  - [
+      "Lopata se sama překlápí",
+      "Spojka je moc volná. 🧑 Dospělý přihne nožky těsněji ke stěně lopaty a znovu je přelepí.",
+    ]
+  - ["Krabice se zvedá od stolu", "Přestaň táhnout. Přilep krabici delšími kousky pásky a páku A táhni pomaleji."]
 craft_title: Páky, lopata a terče
 craft_link: Šablona
-craft_hint: Obkresli díly na karton. Čárkovaně ohni stěny lopaty. Střed stupnice přilož na kloub. Terče vystřihni zvlášť.
+craft_hint: Rameno s pákou A obkresli na čtvrtku dvakrát, lopatu s pákou B jednou. Křížky propíchne dospělý. Čárkované čáry ohni. Terče 1 a 2 jen vystřihni.

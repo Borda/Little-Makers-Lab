@@ -1,50 +1,50 @@
 title: Stejně sladká šťáva
 question: 🔮 Odhadni – Které dvě směsi budou stejně sladké a stejně barevné?
 materials:
-  - item: 🍼 Ovocný sirup
-    detail: 5 lžic, výrazná barva
+  - item: 💧 Ovocný sirup
+    detail: 200 ml, výrazná barva
   - item: 💧 Pitná voda
-    detail: 20 lžic
+    detail: 500 ml
   - item: 📄 1 bílá čtvrtka A4
     alternative: bílý papír
 tools:
   - item: 🥛 3 stejné průhledné sklenice
     detail: 2 dl, Ø 6 cm
+  - item: 🥣 2 misky
+    detail: na vodu a na sirup
   - item: 🥄 2 polévkové lžíce a 3 lžičky
     detail: lžíce 15 ml
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka a pravítko
 steps:
-  - 📄 Přelož čtvrtku jako stan. ✏️ Napiš na něj 1 + 4, 2 + 8 a 2 + 4. 🥛 Před něj postav tři sklenice.
-  - 💧 Nalij do sklenic 4, 8 a 4 lžíce vody. 🧑 Dospělý nalévá sirup do lžíce. Přidej 1, 2 a 2 lžíce.
-  - Pojmenuj šťávy podle barvy. 🥄 Zamíchej každou sklenici její lžičkou. Dívej se zboku. Které dvě mají stejnou barvu?
-  - Ochutnej trochu z každé lžičky. Zapiš sílu 1 až 3, 1 je nejslabší. Vyšel ti tip?
-rows: [Směs, Můj tip, Síla (1–3)]
-variants: ["1 + 4", "2 + 8", "2 + 4"]
-reason: V 1 + 4 i 2 + 8 vychází na lžíci sirupu 4 lžíce vody, sirup se ředí stejně. Ve 2 + 4 má lžíce sirupu vody míň, směs je silnější. Stejně ředíš džus.
-help: Pomozte se sirupem a rozlité hned utřete. Použijte čisté sklenice a lžičky. Zkontrolujte sirup kvůli alergii.
+  - 📄 Přelož čtvrtku. ✏️ Pod ohyb napiš 1 + 4, 2 + 8 a 2 + 4 (sirup + voda). Postav stan a pod každý nápis sklenici.
+  - 💧 Nalij do sklenic 4, 8 a 4 lžíce vody. Tipni dvě stejné směsi a označ je v tabulce křížkem.
+  - 🧑 Dospělý nalije sirup do misky. Přidej do sklenic 1, 2 a 2 lžíce sirupu.
+  - 🥄 Zamíchej ode dna, každou sklenici její lžičkou. Dívej se zboku. Pak ochutnej ze lžiček. Označ dvě stejné. Vyšel ti tip?
+rows: [Směs, Můj tip, Stejné]
+variants: ["1 + 4", "2 + 8", "2 + 4"]
+reason: V 1 + 4 i 2 + 8 patří ke každé lžíci sirupu 4 lžíce vody. Ta ho zředí stejně, proto je stejná barva i chuť. Ve 2 + 4 jsou to jen 2 lžíce, proto je šťáva silnější. Ledový čaj slábne, jak v něm taje led.
+help: Ověřte, že dítě nemá na sirup alergii. Dejte čisté nádobí. Rozlité hned utřete.
 challenges:
-  - Ukaž dvě sklenice jako dvojčata.
-  - Kolikrát víc je vody než sirupu v každé směsi?
-  - Tipni změnu barvy. 🧑 Přidej 4 lžíce vody do 2 + 4. Zamíchej a porovnej zboku.
+  child: Postav 1 + 4 vedle 2 + 8. O kolik mm se liší hladiny?
+  teen: Tipni barvu 2 + 4 po přidání 4 lžic vody. Přidej je, zamíchej, porovnej.
+easier: Mladší kamarád ukáže dvě sklenice, které vypadají jako dvojčata.
+next: Dvakrát tolik a pořád stejné? Zkus to s kousky pizzy!
 how: 🛠️ Připrav směsi
 why: 💡 Pochop ředění
 test: 🧪 Vyzkoušej tři směsi
 improve: 🚀 Vylepši pokus
 gap: Jedna lžíce
 construction:
+  - ["Ohyb", "Polož čtvrtku na výšku. Přelož horní polovinu dolů, okraj na okraj. Přejeď prstem po ohybu tam a zpět."]
   - [
-      "Papírový stan",
-      "Přelož čtvrtku napůl a rozevři ji jako stříšku. Postav ji na stůl. Napiš nahoru 1 + 4, 2 + 8 a 2 + 4, každý nad jednu sklenici. Stojí stan pevně?",
+      "Tři recepty",
+      "Nech ohyb nahoře. Těsně pod něj napiš vedle sebe 1 + 4, 2 + 8 a 2 + 4. První číslo jsou lžíce sirupu, druhé lžíce vody. Papír rozevři a postav jako stan.",
     ]
   - [
-      "Voda do sklenic",
-      "Postav sklenice před stan, každou pod jeden nápis. Lžící nalij vodu: 4, 8 a 4 lžíce. Počítej nahlas. Drž lžíci vodorovně.",
+      "Voda po lžících",
+      "Vodu si nalij do misky. Pod každý nápis postav sklenici. Naber plnou lžíci, drž ji rovně a vylij ji do sklenice. Počítej nahlas: 4, 8 a 4 lžíce.",
     ]
   - [
       "Sirup po lžících",
-      "🧑 Dospělý nalije sirup po okraj lžíce. Ty ji vlij do sklenice. Dej 1, 2 a 2 lžíce. Je lžíce vždy po okraj? Sedí počty s nápisy?",
-    ]
-  - [
-      "Zamíchej a dívej se",
-      "Zamíchej každou sklenici její lžičkou, až zmizí šmouhy. Lžičky nech ve sklenicích. Dívej se zboku na bílý stan. Kterým dvěma sklenicím je barva stejná?",
+      "🧑 Dospělý nalije sirup do druhé misky. Vezmi si čistou lžíci. Přidej 1, 2 a 2 lžíce sirupu, vždy plné po okraj. Není lžíce plná? Naber znovu. Sedí počty s nápisy?",
     ]

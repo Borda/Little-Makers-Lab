@@ -4,10 +4,14 @@ views:
   lab: { position: [0, -84, 38], target: [0, 0, 4.2], lens: 80, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: dissolving-sugar
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 cm
 comparison: drawings/temperatures.svg
-version: v2.0
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
+version: v3.0

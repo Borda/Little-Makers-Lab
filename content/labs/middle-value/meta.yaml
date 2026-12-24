@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: middle-value
 views:
   preview: { position: [-3, -16, 29], target: [0, 0, 0], scale: 24, size: [1440, 640] }
   lab: { position: [-1.5, -12, 27], target: [0, 0, 0], scale: 23, size: [1440, 535] }
 minutes: 20
 age: 10–12
+next: pendulum-clock
 difficulty: advanced
 verification: geometry
 layout: card

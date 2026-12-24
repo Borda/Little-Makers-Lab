@@ -1,52 +1,68 @@
 title: Otočný tác
-question: 🔮 Odhadni – Jak se změní otáčení tácu na kuličkách?
+question: 🔮 Odhadni – Jak ztěžka půjde otočit tác na kuličkách a jak bez nich?
 materials:
-  - item: 📦 Kruh z tenkého kartonu
-    detail: průměr 16 cm
-  - item: 🟨 Páska na značky
+  - item: 📦 Tenký karton
+    detail: list A4
+  - item: 🟩 Lepidlo a 🟨 papírová páska
 tools:
   - item: 🍽️ Kulatý plastový tác
     detail: rovné dno, 19 cm
   - item: 📦 Víko krabice
-    detail: uvnitř 22 × 22 cm
+    detail: uvnitř aspoň 22 × 22 cm
   - item: ⚽ 6 stejných kuliček
     detail: průměr 16 mm
-  - item: ✂️ Nůžky a pravítko
+  - item: ✂️ Nůžky, 🥣 miska a ✏️ tužka
 steps:
-  - 🧑 U stolu dospělý vystřihne 6 otvorů jako na obrázku. Dej kruh do víka a do otvorů kuličky.
-  - Tác polož doprostřed na kuličky. Páskou označ start na okraji tácu i na víku.
-  - 🔄 Na sousední stranu víka nalep druhou pásku. Drž víko. Otoč tác od první pásky ke druhé. Totéž zkus bez kuliček a kruhu.
-  - ✅ Zkus tři dvojice. Zapiš odpor od 1 (malý) do 3 (velký).
+  - Nalep kruh ze šablony na karton a vystřihni ho. 🧑 Dospělý vystřihne 6 otvorů.
+  - Přilep víko ke stolu. Vlož do něj kruh. Do každého otvoru dej kuličku. Navrch polož tác.
+  - Páskou označ start na tácu i víku. Cíl nalep na sousední stranu víka. Zapiš tip od 1 (lehce) do 3 (ztěžka). Otoč tác jako volant k cíli.
+  - ✅ Zapiš, jak to šlo. Zkus to i bez kruhu a kuliček. Obojí opakuj dvakrát. Pak ukliď všech 6 kuliček.
 rows: [Pokus, Bez kuliček, Na kuličkách]
-variants: ["1", "2", "3"]
-reason: Bez kuliček plochy kloužou a drhnou. Kuličky se valí a drhnou míň, tác jde točit lehčeji. Stejně pomáhají kuličky v náboji kola.
-help: Kuličky hlídejte a ukliďte mimo dosah malých dětí. Zastavte při drhnutí či kolébání.
+variants: [Můj tip, "1.", "2."]
+reason: Bez kuliček tác klouže po víku a drhne. Kuličky se pod ním valí, drhne tedy míň a stačí menší síla. Vyšel ti tip? Kuličky má i střed kola auta. Co se točí doma?
+help: Šest otvorů vystřihněte vy. Kuličky hlídejte a ukliďte mimo dosah malých dětí.
 challenges:
-  - "Vyber hosta a ukaž jeho pásku."
-  - "Porovnej známky odporu."
-  - "Lehká kostka doprostřed. Ověř tip."
+  child: Polož doprostřed tácu lehkou hračku. Jak se čísla změní?
+  teen: Tipni, kam dojede kruh, když tác otočíš o čtvrtku. Označ ho a ověř to.
+easier: Vyber, kdo dostane svačinu, a dotoč k němu hotový tác.
+next: Zmenší tření i tenká vrstva vzduchu?
 how: 🛠️ Sestav otočný tác
 why: 💡 Pochop valení
-test: "🧪 Otoč tác k hostovi"
-improve: 🚀 Vylepši zkoušku
-gap: Otvory o průměru
+test: "🧪 Otoč tác o čtvrtku"
+improve: 🚀 Vylepši otáčení
+gap: Průměr tácu
 construction:
   - [
-      "Rozmísti šest otvorů",
-      "🧑 Dospělý na kruhu o průměru 16 cm vystřihne šest otvorů o průměru 18 mm. Středy leží 6 cm od středu kruhu a 6 cm od sousedních středů jako na obrázku.",
+      "Vystřihni velký kruh",
+      "Potři zadní stranu šablony lepidlem a nalep ji na tenký karton. Uhlaď ji a počkej, až lepidlo zaschne. Vystřihni velký kruh po čáře. Měří 16 cm.",
+    ]
+  - [
+      "Připrav šest otvorů",
+      "🧑 Dospělý vystřihne šest otvorů širokých 18 mm. Pak zkus každým otvorem protáhnout kuličku. Projde volně?",
     ]
   - [
       "Vlož kruh do víka",
-      "Na rovný stůl polož víko krabice okraji vzhůru. Uvnitř má mít 22 × 22 cm. Polož kruh doprostřed. Kolem něj zůstane na každé straně 3 cm místa.",
+      "Polož víko na rovný stůl okraji vzhůru. Přilep ho páskou ke stolu na dvou stranách. Doprostřed polož kruh. Leží celý rovně?",
     ]
   - [
       "Usaď kuličky",
-      "🧑 S dospělým spočítej šest stejných kuliček o průměru 16 mm. Do každého otvoru vlož jednu. Každá se má dotýkat dna víka a vyčnívat nad karton.",
+      "Do každého otvoru vlož jednu kuličku. Má stát na dně víka a vyčnívat nad karton. Spočítej je. Je jich šest? Kuličky nikdy nedávej do pusy.",
     ]
   - [
-      "Srovnej značky",
-      "Polož tác o průměru 19 cm rovným dnem na kuličky. Na kraj tácu a přímo proti němu na víko nalep po kousku pásky. 💡 Tác se kýve nebo drhne? Sundej ho. Srovnej kruh doprostřed. Zkontroluj, že se všech šest kuliček v otvorech volně otáčí.",
+      "Polož tác a nalep značky",
+      "Polož tác rovným dnem na kuličky, aby byl uprostřed. Nalep kousek pásky na jeho okraj a druhý přímo proti němu na víko. To je start. Cíl nalep doprostřed sousední strany víka.",
     ]
+  - [
+      "Otoč tác jako volant",
+      "Polož prsty obou rukou na protější okraje tácu. Netlač dolů. Pomalu ho otoč, až značka na tácu dojede k cíli. Šlo to lehce, středně, nebo ztěžka? Zapiš 1, 2, nebo 3.",
+    ]
+  - [
+      "Zkus to bez kuliček",
+      "Zvedni tác. Vyndej kuličky do misky a kruh odlož. Polož tác doprostřed víka a značku vrať na start. Otoč ho stejně pomalu k cíli. Co se změnilo?",
+    ]
+checks:
+  - [Tác se kýve, "Zvedni ho. Utekla kulička? Vrať ji do prázdného otvoru. Pak polož tác znovu doprostřed."]
+  - [Karton drhne o tác, "Vyndej kruh a narovnej ho. Nech ho chvíli pod těžkou knihou. Pak ho vlož zpátky."]
 craft_title: Kruh pro šest kuliček
 craft_link: Šablona
-craft_hint: Obkresli velký kruh na tenký karton. Dospělý vystřihne šest otvorů v papíru. Obkresli je na karton a nech je dospělého vystřihnout. Malý kruh dole ukazuje velikost kuličky.
+craft_hint: Nalep celý list na tenký karton a vystřihni velký kruh. Bílé otvory vystřihne dospělý. Modrá kulička dole je ve skutečné velikosti. Polož na ni svou a porovnej je.

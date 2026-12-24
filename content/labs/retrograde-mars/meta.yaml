@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: retrograde-mars
 views:
-  preview: { position: [1, -22, 38], target: [0, 3, 0], scale: 36, size: [1440, 880] }
-  lab: { position: [1, -22, 38], target: [0, 3, 0], scale: 41, size: [1440, 760] }
-minutes: 35
-age: 8–12
+  preview: { position: [0.5, -30, 36], target: [0, 5.85, 0], scale: 39, size: [1440, 880] }
+  lab: { position: [0.5, -30, 36], target: [0, 5.85, 0], scale: 45, size: [1440, 760] }
+minutes: 30
+age: 7–12
+next: mars-rover
 difficulty: advanced
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 5 cm / 6 cm
 comparison: drawings/clock-positions.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

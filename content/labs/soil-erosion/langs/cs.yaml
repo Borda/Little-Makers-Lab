@@ -1,27 +1,30 @@
 title: Eroze svahu
 question: 🔮 Odhadni – Ze kterého svahu déšť odnese nejvíc hlíny?
 materials:
-  - item: 🟤 1,1 l čisté vlhké hlíny ze sáčku
-  - item: 🌳 Čisté spadané listí a 🧶 příze
-  - item: 💧 360 ml vody
+  - item: 🟤 2 l čisté vlhké hlíny
+    detail: ze sáčku
+  - item: 🍂 Čisté spadané listí
+  - item: 💧 1 l vody
+    detail: i do zásoby
 tools:
   - item: 🍽️ 3 bílé vaničky
     detail: uvnitř asi 20 × 10 × 5 cm
-  - item: 🥛 Odměrka a malé sítko
-  - item: 📏 Pravítko
+  - item: 🥅 Odměrka a malé sítko
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - V každé vaničce vytvaruj stejný svah z výšky 4 na 2 cm. Dole nech 8 cm volných.
-  - A nech holý. U B zakryj listím dolní půlku, u C celý svah. Vyber svah pro zahradu.
-  - Tipni si výsledek. 🧑 S dospělým drž sítko 10 cm nad svahem A a pomalu do něj nalij 120 ml. Stejně pokrop B a C.
-  - Za minutu porovnej nánosy pod svahy. Zapiš u každého žádný, malý nebo velký.
+  - Do každé vaničky dej 400 ml hlíny. Uplácej svah ze 4 cm u stěny na 2 cm. Zbylých 8 cm nech prázdných.
+  - Svah A nech holý. U B zakryj listím dolní půlku, u C celý svah. Který chceš na zahradu?
+  - Zapiš tipy. 🧑 Dospělý drží sítko 10 cm nad svahem A. Pomalu do něj nalij 120 ml. Stejně pokrop B a C.
+  - ⏳ Po svahu C počítej do 60. Je nános hlíny v prázdné části žádný, malý, nebo velký? Zapiš ho a umyj si ruce.
 rows: [Svah, Můj tip, Nános]
 variants: [A · Holý, B · Zčásti krytý, C · Krytý]
-reason: Kapky vyrážejí z holé hlíny zrnka a stékající voda je odnáší dolů. Listí náraz kapek ztlumí a vodu zpomalí, takže zrnka zůstanou na svahu. Proto zahradníci zakrývají holé záhony. Vyšel ti tip?
-help: U stolu pomáhejte s vodou. Při rozlití přestaňte a vodu utřete. Pak si umyjte ruce.
+reason: Nános jsou zrnka, která kapky vyrazily z holé hlíny a stékající voda odnesla dolů. Listí kapky ztlumí a vodu zpomalí, takže na svahu zůstane víc zrnek. Vyšel ti tip? Proto zahradníci zakrývají holé záhony.
+help: Držte sítko. Rozlitou vodu hned utřete. Vodu s hlínou vylijte na záhon, ne do odpadu.
 challenges:
-  - Ukaž nános ze své zahrady.
-  - Seřaď nánosy od nejmenšího.
-  - Tipni pořadí nánosů. Čti po 1 min.
+  child: Změř, jak daleko došla hlína pod A a pod C. Jaký je rozdíl?
+  teen: Postav dva nové svahy. Jednomu zakryj horní půlku, druhému dolní. Tipni si a s dospělým je pokrop.
+easier: Postav jen holý svah A a krytý svah C. Kam steče víc hlíny?
+next: Podívej se pod zem. Co dělají kořeny ve svahu?
 how: 🛠️ Postav svahy
 why: 💡 Pochop erozi
 test: 🧪 Vyzkoušej déšť
@@ -29,18 +32,23 @@ improve: 🚀 Vylepši ochranu svahu
 gap: Na každý svah
 construction:
   - [
-      "Srovnej vaničky",
-      "Postav tři vaničky vedle sebe kratší stranou k sobě. Od bližšího kraje každé odměř 8 cm. Tuhle část nech čistou, aby na ní byla vidět splavená hlína.",
+      "Uplácej tři svahy",
+      "Postav vaničky vedle sebe. Kratší strany míří na tebe. Do každé nasyp k vzdálené stěně 400 ml hlíny. Tlač na ni dlaní, až drží pohromadě. U stěny má být vysoká 4 cm, dole 2 cm. Od bližší stěny odměř 8 cm. Tuto prázdnou část otři dočista.",
     ]
   - [
-      "Postav tři svahy",
-      "Rozděl hlínu na tři stejné díly. U vzdálené stěny vytvaruj svah vysoký 4 cm a u volné části 2 cm. Uhlaď všechny tři svahy a porovnej výšky pravítkem.",
+      "Polož listí",
+      "Svah A nech holý. Na svahu B odměř od dolního okraje hlíny 6 cm do kopce a zakryj jen tuto půlku. Svah C zakryj celý. Listy polož přes sebe v jedné vrstvě až k oběma bokům. Prázdná část zůstane bez listů.",
     ]
   - [
-      "Zakryj půlku svahu B",
-      "Vlevo nech svah A holý. Uprostřed na B odměř od dolního okraje hlíny 6 cm do kopce. Jen na tuto část polož listí vedle sebe až k oběma bokům.",
+      "Pokrop svahy",
+      "🧑 Dospělý drží sítko 10 cm nad středem svahu. Odměř 120 ml vody a lij ji pomalu po celém sítku. Kapky mají padat na celý svah. Na svahy B a C nalij také 120 ml, stejně pomalu. Až doliješ svah C, počítej pomalu do 60.",
+    ]
+checks:
+  - [
+      "Všude je dole sucho?",
+      "Hlína všechnu vodu vypila. Nalij na každý svah ještě jednou 120 ml přes sítko a znovu počítej do 60.",
     ]
   - [
-      "Zakryj celý svah C",
-      "Vpravo na C polož listí odspodu až nahoru stejně hustě jako na B. Podívej se na všechny tři vaničky. Zůstalo dole stejně dlouhé bílé místo bez listů?",
+      "Proud vyhloubil díru?",
+      "Lij pomaleji a pohybuj odměrkou nad celým sítkem. Svah oprav novou hlínou, otři prázdnou část a zkus to znovu.",
     ]

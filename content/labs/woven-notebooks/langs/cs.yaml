@@ -1,23 +1,44 @@
 title: Propletené sešity
-question: 🔮 Odhadni – Kolik listů udrží sešity pohromadě?
+question: 🔮 Odhadni – Kolik listů udrží dva sešity bez lepidla?
 materials:
-  - item: 📚 2 stejné sešity A5
-    detail: každý aspoň 24 listů
+  - item: 📄 2 stejné sešity A5
+    detail: každý aspoň 30 listů
 tools:
-  - item: 📏 Pravítko, 🖊️ tužka
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - Na stole otevři sešity hřbety ven. Zadní obálky překryj o 8 cm. Listy zatím rozevři ven.
-  - 🧑 S dospělým klaď listy do středu střídavě zleva a zprava. Přestaň při 4 listech z každého. Tipni, kdy se jejich ruce nepustí.
-  - Tipni si. Táhni za oba hřbety rovně od sebe, pomalu a lehce. Zapiš, jestli sešity povolily.
-  - ✅ Listy rozlož. Zopakuj se stejným přesahem a tahem pro 12 a pak 24 listů z každého.
-rows: [Listy z každého, Můj tip, Povolily]
+  - Polož sešity hřbety ven. Listy s přední obálkou překlop ven. Zadní obálky překryj o 8 cm.
+  - 🧑 První dva listy polož s dospělým. Dál střídej list zleva a zprava. Skonči u 4 z každého.
+  - Zapiš tip. Chyť oba vnější okraje. Táhni lehce od sebe, jako když otvíráš šuplík. Klouzaly listy po sobě?
+  - ✅ Listy rozlož. Zkus to se stejným přesahem a tahem pro 12 a pak 24 listů z každého.
+rows: [Listy z každého, Můj tip, Klouzaly]
 variants: [4 listy, 12 listů, 24 listů]
-reason: Při tahu šikmé listy přitlačují vrstvy k sobě. Tření mezi listy pak brzdí jejich skluz. Víc listů znamená víc stlačených vrstev, takže držení rychle roste.
+reason: Tah tiskne šikmé listy k sobě a tření brzdí jejich skluz. Víc listů se tře na víc místech, takže drží víc. Vyšel ti tip? Podobně drží vlákna v kroucené niti.
 help: Pomozte s první dvojicí listů. Zkoušejte uprostřed stolu. Pokud se papír krčí, přestaňte tahat.
+easier: Prolož z každého sešitu jen 2 listy a zatáhni. Co udělají?
+next: Víc listů, víc tření. Co provede provázek ovinutý víckrát?
 challenges:
-  - Ohlas, kdy se ruce rozpojí.
-  - Při kolika listech drží?
-  - Tipni pohyb při 6 cm. Listy rozlož. Počet i tah stejné.
+  child: Najdi počet, při kterém listy přestanou klouzat. Zkoušej mezi 4 a 24.
+  teen: Změň přesah na 6 cm. Počet i tah nech stejné. Nejdřív tipni, co se změní.
+construction:
+  - [
+      "Otevři sešity ven",
+      "Polož sešity vedle sebe zadní obálkou dolů. Hřbety míří od sebe. Přední obálku i všechny listy překlop přes hřbet ven. Uprostřed zbydou zadní obálky.",
+    ]
+  - [
+      "Překryj obálky",
+      "Na jedné zadní obálce naměř 8 cm od volného okraje. Udělej tam tužkou dvě značky. Přisuň druhý sešit, až okraj jeho obálky leží na značkách.",
+    ]
+  - [
+      "Střídej listy",
+      "Vezmi jeden list zleva a polož ho do středu. Na něj polož jeden list zprava. Takhle střídej strany a počítej. Hřbety se přitom nesmí posunout.",
+    ]
+  - [
+      "Zatáhni za okraje",
+      "Chyť vnější okraje sešitů, obálku i listy. Prsty dej dolů, palec nahoru. Táhni rovně po stole a sleduj střed. Když se listy hnou nebo papír krčí, přestaň.",
+    ]
+checks:
+  - ["Dva listy z jednoho sešitu leží na sobě", "Vrať horní z nich zpátky ven. Teď je na řadě list z druhého sešitu."]
+  - ["Papír se krčí", "Přestaň tahat a listy vyrovnej. Příště táhni rovně po stole."]
 how: 🛠️ Prolož listy
 why: 💡 Pochop tření
 test: 🧪 Zkus, kdy drží

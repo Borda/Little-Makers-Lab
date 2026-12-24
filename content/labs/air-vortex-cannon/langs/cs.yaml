@@ -1,24 +1,31 @@
 title: Vzduchové dělo
-question: 🔮 Odhadni – Odkud ještě rozhýbeš papírek jediným ťuknutím?
+question: 🔮 Odhadni – Z jaké dálky ještě rozhýbeš papírek jediným ťuknutím?
 materials:
-  - item: 📦 Prázdná krabice od bot, asi 30 × 18 × 14 cm
-  - item: 📄 Papírek z kapesníku 2 × 9 cm a 🟨 páska
+  - item: 📦 Prázdná krabice od bot
+    detail: asi 30 × 18 × 14 cm
+  - item: 🧾 Ubrousek
+    detail: 1 vrstva, papírek 2 × 10 cm
+  - item: 🟨 Lepicí páska
 tools:
   - item: 📏 2 pravítka 30 cm, ✏️ tužka, ✂️ nůžky
-  - item: 📚 Dva stohy knih, každý 13 cm vysoký
+  - item: 🥛 Sklenice
+    detail: dno široké 6 cm
+  - item: 📚 Knihy na sobě 13 cm
+    detail: a jedna navíc
 steps:
-  - 🧑 Popros dospělého o kulatý otvor Ø 6 cm uprostřed krátké stěny. Zavři krabici a přelep spáry víka.
-  - Zavěs papírek páskou ze středu pravítka mezi stohy. Musí viset volně v úrovni otvoru.
-  - Na stole bez průvanu namiř otvor na papírek z 10 cm. Sleduj ho bez ťuknutí. Přidrž krabici a ťukni zezadu.
-  - ⏳ Počkej, až papírek stojí a stěna se vrátí. Zopakuj stejně z 20 cm. Zapiš, jestli se papírek pohnul.
+  - Obkresli sklenici doprostřed krátké stěny krabice. 🧑 Dospělý kruh vystřihne. Víko dokola přelep.
+  - Přilep papírek na konec pravítka. Zasuň pravítko pod vrchní knihu. Papírek visí volně.
+  - Namiř otvor na papírek z 10 cm. Nejdřív jen počítej do pěti. Pak podrž krabici a ťukni jednou zezadu.
+  - ⏳ Počkej, až papírek visí klidně. Posuň krabici na 20 cm a ťukni stejně. ✅ Zapiš nic, trochu, nebo hodně.
 rows: [Vzdálenost, Můj tip, Pohyb]
 variants: [Bez ťuknutí, 10 cm, 20 cm]
-reason: Ťuknutí prohne stěnu. Ta vytlačí otvorem vzduch, který strčí do papírku. I kovářský měch vytlačuje vzduch otvorem.
-help: Otvor vystřihněte vy. Krabice je prázdná. Miřte jen na papírek. Zastavte, pokud se stěna nevrací.
+reason: Ťuknutí prohne stěnu dovnitř. Stěna vytlačí vzduch otvorem a ten strčí do papírku. Došel závan tak daleko jako tvůj tip? Zmáčkni otevřenou plastovou lahev u dlaně. Co cítíš?
+help: Otvor vystřihněte vy. Krabici nechte prázdnou. Miřte jen na papírek, nikdy na obličej. Když stěna zůstane promáčklá, skončete.
 challenges:
-  - Z boku ohlas první pohyb.
-  - Sečti zásahy ze tří ťuknutí z 20 cm.
-  - Tipni zásahy z 30 cm. Ťukni 3× stejně, vždy počkej na návrat.
+  child: Vyber si dálku do 30 cm. Kolik ze tří ťuknutí papírek rozhýbe?
+  teen: Přelep půlku otvoru páskou. Tipni si změnu a ťukni třikrát z 20 cm.
+easier: Hlídej papírek z boku. Zavolej „teď“, jakmile se pohne.
+next: Závan strčil do papírku. Co udělá stálý proud s míčkem?
 how: 🛠️ Připrav krabici
 why: 💡 Pochop závan
 test: 🧪 Tipni pohyb papírku
@@ -26,18 +33,33 @@ improve: 🚀 Vylepši pokus
 gap: Vzdálenost k papírku
 construction:
   - [
-      Připrav otvor,
-      "Najdi střed kratší stěny. Naznač kruh o průměru 6 cm. 🧑 Popros dospělého, ať kruh vystřihne. Protější stěna zůstává celá.",
+      Obkresli sklenici,
+      "Postav zavřenou krabici na výšku, krátkou stěnou nahoru. Sklenici postav doprostřed stěny. Tužkou obkresli její dno.",
     ]
   - [
-      Zavři víko,
-      "Krabici vyprázdni. Přitiskni víko a páskou přelep jeho spáry. Na zadní stěně označ střed pro ťuknutí. Zkus, jestli se stěna po lehkém ťuknutí vrátí.",
+      Vystřihni otvor,
+      "Sundej víko. 🧑 Dospělý vystřihne kruh široký 6 cm. Zasahuje kruh i do okraje víka? Vystřihne ho i tam. Protější stěna zůstane celá.",
     ]
   - [
-      Zavěs papírek,
-      "Rozestav stejně vysoké stohy asi 20 cm od sebe. Polož na ně pravítko. Přilep papírek zespodu doprostřed pravítka. Musí volně viset a končit nad stolem.",
+      Přelep víko,
+      "Krabice je prázdná. Nasaď víko a přitiskni ho. Přelep páskou spáru pod víkem na všech čtyřech stranách. Otvor nech volný.",
     ]
   - [
-      Srovnej sestavu,
-      "Otoč krabici otvorem k papírku. Z boku zkontroluj, že střed otvoru míří na papírek. Mezeru od stěny k papírku změř druhým pravítkem.",
+      Přilep papírek,
+      "Oddělej jednu vrstvu ubrousku. Ustřihni papírek 2 × 10 cm. Polož 1 cm papírku na konec pravítka a přilep ho. Zbylých 9 cm visí přes dlouhou hranu.",
     ]
+  - [
+      Zasuň pravítko,
+      "Slož knihy na sebe do výšky 13 cm. Polož na ně pravítko. Konec s papírkem kouká 10 cm ven. Přikryj pravítko další knihou. Papírek se nedotýká knih ani stolu.",
+    ]
+  - [
+      Namiř a změř,
+      "Zavři okno. Miř jen na papírek, nikdy na obličej. Postav krabici na tu stranu, kde visí papírek. Střed otvoru míří na papírek. Druhým pravítkem naměř 10 cm od otvoru k papírku.",
+    ]
+  - [
+      Ťukni,
+      "Jednou rukou přidrž víko. Počítej do pěti a jen se dívej. Zapiš, co papírek dělal. Pak ťukni jedním prstem doprostřed zadní stěny. Dívej se tři vteřiny. Zůstala stěna promáčklá? Skonči.",
+    ]
+checks:
+  - [Papírek se ani nehne, Otvor míří vedle. Natoč krabici středem otvoru na papírek a ťukni znovu.]
+  - [Víko se nadzvedlo, Vzduch uniká škvírou. Přitiskni víko a přelep spáru dokola. Otvor nech volný.]

@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: drying-wind
 views:
-  preview: { position: [10, -31, 41], target: [-3, 0, 2], scale: 58, size: [1440, 760] }
-  lab: { position: [7, -29, 47], target: [-3, 0, 2], scale: 58, size: [1440, 760] }
+  preview: { position: [5, -26, 47], target: [0, 0, 0], scale: 58, size: [1440, 760] }
+  lab: { position: [4, -24, 47], target: [0, 0, 0], scale: 58, size: [1440, 640] }
 minutes: 20
 age: 7–12
+next: evaporative-cooling
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 cm
+caption: 30 cm
 comparison: drawings/compare.svg

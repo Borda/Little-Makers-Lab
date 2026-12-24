@@ -1,19 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="103" viewBox="0 0 300 103" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="1" y="1" width="298" height="101" rx="10" fill="#F4F7F1"/>
-  <g stroke="#694E31" stroke-width="1">
-    <path d="M18 45h34v23H18zM113 45h36v23h-36zM207 45h42v23h-42z" fill="#EBCB82"/>
-    <path d="M47 45h34v23H47zM139 45h36v23h-36zM229 45h42v23h-42z" fill="#FFF6DE"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 150" stroke-linecap="round" stroke-linejoin="round">
+  <title>The same pull runs through three glued areas</title>
+  <rect x="0" y="0" width="500" height="150" rx="10" fill="#EFF6F9"/>
+  <rect x="45" y="40" width="120" height="40" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="155" y="40" width="120" height="40" rx="1" fill="#F6B26B" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="255" y="40" width="120" height="40" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="335" y="40" width="120" height="40" rx="1" fill="#F6B26B" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="155" y="40" width="10" height="40" rx="0" fill="#BFE3C8" stroke="#1F6B45" stroke-width="1.6"/>
+  <path d="M162 40L155 47M165 44L155 54M165 51L155 61M165 58L155 68M165 65L155 75M165 72L157 80M165 79L164 80" fill="none" stroke="#1F6B45" stroke-width="1.6"/>
+  <rect x="255" y="40" width="20" height="40" rx="0" fill="#BFE3C8" stroke="#1F6B45" stroke-width="1.6"/>
+  <path d="M262 40L255 47M269 40L255 54M275 41L255 61M275 48L255 68M275 55L255 75M275 62L257 80M275 69L264 80M275 76L271 80" fill="none" stroke="#1F6B45" stroke-width="1.6"/>
+  <rect x="335" y="40" width="40" height="40" rx="0" fill="#BFE3C8" stroke="#1F6B45" stroke-width="1.6"/>
+  <path d="M342 40L335 47M349 40L335 54M356 40L335 61M363 40L335 68M370 40L335 75M375 42L337 80M375 49L344 80M375 56L351 80M375 63L358 80M375 70L365 80M375 77L372 80" fill="none" stroke="#1F6B45" stroke-width="1.6"/>
+  <path d="M37 60L8 60M17.08 66.21L8 60L17.08 53.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M463 60L492 60M482.9 53.79L492 60L482.9 66.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M155 92L165 92M155 86L155 98M165 86L165 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="154" y="126" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 mm</text>
   </g>
-  <g fill="#AFD0A8" stroke="#47704D" stroke-width="1">
-    <path d="M47 45h5v23h-5zM139 45h10v23h-10zM229 45h20v23h-20z"/>
-    <path d="m47 51 5-5m-5 12 5-5m-5 12 5-5m87-7 8-8m-8 15 10-10m-10 17 10-10m-4 11 4-4m80-12 7-7m-7 14 14-14m-14 21 20-20m-15 22 15-15m-8 15 8-8" fill="none"/>
+  <g data-role="dimension">
+    <path d="M255 92L275 92M255 86L255 98M275 86L275 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="257" y="126" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 mm</text>
   </g>
-  <g stroke="#2B5F8B" stroke-width="1.25" fill="none">
-    <path d="M47 42v-9h5v9M139 42v-9h10v9M229 42v-9h20v9"/>
-    <path d="M17 81h19m35 0h19m23 0h19m35 0h19m20 0h19m35 0h19"/>
+  <g data-role="dimension">
+    <path d="M335 92L375 92M335 86L335 98M375 86L375 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="369" y="126" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">20 mm</text>
   </g>
-  <path d="m17 81 6-4v8zm73 0-6-4v8zm23 0 6-4v8zm73 0-6-4v8zm20 0 6-4v8zm73 0-6-4v8z" fill="#2B5F8B"/>
-  <text x="49.5" y="27" text-anchor="middle" fill="#254F72" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">½ cm</text>
-  <text x="144" y="27" text-anchor="middle" fill="#254F72" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">1 cm</text>
-  <text x="239" y="27" text-anchor="middle" fill="#254F72" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">2 cm</text>
 </svg>

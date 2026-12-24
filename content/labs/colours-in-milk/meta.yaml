@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: colours-in-milk
 views:
-  preview: { position: [1, -28, 40], target: [0, 0, 0], scale: 35, size: [1440, 800] }
-  lab: { position: [1, -28, 40], target: [0, 0, 0], scale: 35, size: [1440, 740] }
+  preview: { position: [1, -34, 44], target: [0, -0.6, 0], scale: 37, size: [1440, 860] }
+  lab: { position: [1, -34, 44], target: [0, -0.6, 0], scale: 37, size: [1440, 800] }
 minutes: 20
 age: 7–12
+next: string-bubbles
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 30 mL
+caption: 30 ml
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

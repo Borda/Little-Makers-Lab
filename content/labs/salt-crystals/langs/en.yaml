@@ -1,30 +1,60 @@
 title: Crystals on a saucer
-question: 🔮 Predict – Which circles will have crystals after drying?
+question: 🔮 Predict – What will be in each circle once it dries?
 materials:
-  - item: 🧊 ¼ teaspoon of fine table salt
-  - item: 💧 4 tsp water
-    detail: at room temperature
+  - item: 🧂 ¼ teaspoon of fine salt
+  - item: 💧 Water at room temperature
+    detail: half a cup
+  - item: 📄 2 sheets of A4 paper, 🧾 napkin
 tools:
   - item: 🥏 Dark plate
-    detail: flat, at least 16 cm
-  - item: 🥣 2 cups and 🥄 spoons
-    detail: 1 tsp and ¼ tsp
-  - item: 📏 Ruler, optional 🔍 magnifier
+    detail: flat base, at least 16 cm
+  - item: 🥛 3 cups, 🥄 spoons
+    detail: 1 tsp and ¼ tsp
+  - item: 📏 Ruler, ✏️ pencil, 🔍 magnifier
 steps:
-  - 🧑 On the left, spread ¼ tsp of water in a 4 cm circle.
-  - In a cup, stir ¼ tsp salt into 2 tsp water until it dissolves. On the right, spread ¼ tsp of solution in a 4 cm circle.
-  - In the second cup, mix 1 tsp solution with 1 tsp water. With a clean measure, spread ¼ tsp in a 4 cm circle in the middle. Keep circles apart.
-  - Pick a circle as your mystery trace. ⏳ Dry on a level table, overnight at least. ✅ Look at the traces, maybe with a magnifier, and draw them.
+  - Write 1, 2, 3 on two sheets for the plate and the cups. 🧑 With an adult, pour water into cup 1. Move 1 tsp to 2 and 2 tsp to 3.
+  - Tip ¼ tsp of salt into 3. Stir until the grains vanish. Move 1 tsp from 3 to 2 and stir. Do not taste.
+  - Wipe the small spoon. From each cup, pour ¼ tsp above the same number. Spread 4 cm circles. They must not touch.
+  - Write your guesses. ⏳ Leave the plate until morning. Still wet? Keep waiting. ✅ Draw the dry traces.
 rows: [Circle, My guess, Leftover]
-variants: [1. Water, 2. Less salt, 3. More salt]
-reason: Right guess? Water evaporates, but salt cannot fly off. As the water shrinks, the salt no longer fits in it and stacks into crystals. Winter boots get the same white marks.
-help: Help with the water. Do not taste it. If it spills, stop and wipe up. Dry overnight or longer, unheated.
+variants: [1. Only water, 2. Less salt, 3. More salt]
+reason: Water escapes into the air, salt stays. The water left cannot hold it all, so the salt stacks into crystals. Right guess? Write in salty water on dark paper. What do you see once dry?
+help: Help with the water. Do not taste it. Wipe up spills at once. Dry overnight or longer, unheated.
 challenges:
-  - Give a drawing as a clue to find your trace.
-  - Which trace has straight edges?
-  - Guess the area order. Compare coverage in your drawings.
+  child: Find the biggest crystal in circles 2 and 3. How many millimetres is it?
+  teen: Add water or solution 3 to cup 2. Make a 4th circle above circle 2. Which two will it fit between?
+easier: Make only circles 1 and 3. Where is any left?
+next: How much salt can water hold before grains stay?
 how: 🛠️ Set up three circles
 why: 💡 Why crystals form
 test: 🧪 Compare the dry circles
 improve: 🚀 Improve the test
 gap: Width of each circle
+construction:
+  - [
+      "Mark the places",
+      "Lay two 📄 sheets with the long side towards you. On the first write 1, 2, 3 in the middle of the bottom edge, always 5 cm apart. Put the plate just above the numbers. On the second write the numbers 10 cm apart and stand one cup by each. Can you see all the numbers?",
+    ]
+  - [
+      "Share out the water",
+      "🧑 With an adult, pour water into cup 1, about half full. With the large spoon, move 1 tsp of it into cup 2. Then move 2 tsp into cup 3. Which cup has the least water?",
+    ]
+  - [
+      "Dissolve the salt",
+      "With the dry small spoon, scoop ¼ tsp of salt and smooth it level with the napkin. Tip the salt into cup 3. Stir with the large spoon until you see no grains at the bottom. Do not taste anything.",
+    ]
+  - [
+      "Make a weaker solution",
+      "With the large spoon, move 1 tsp from cup 3 into cup 2 and stir. Keep that spoon out of cup 1 now, so its water stays free of salt. Which cup is the saltiest now?",
+    ]
+  - [
+      "Spread the circles",
+      "Wipe the small spoon with the 🧾 napkin. Scoop ¼ tsp from cup 1 and pour it on the plate above number 1. Spread it into a circle with the bottom of the spoon. Hold the ruler over it: it should be 4 cm wide. Do the same with cup 2 and last with cup 3. Is there a gap between the circles?",
+    ]
+  - [
+      "Let them dry and draw",
+      "Write three guesses. ⏳ Leave the plate in a quiet place at least until morning. Is there still water in a circle? Keep waiting. ✅ Look closely at the dry traces, perhaps with a magnifier, and draw them. Can a friend tell from the drawings where the most salt was?",
+    ]
+checks:
+  - ["The circles have run together", "Wipe the plate dry and make all three again. Spread slowly from the middle."]
+  - ["Circle 1 has a pale trace too", "Tap water often holds a few minerals. Compare the trace with circles 2 and 3."]

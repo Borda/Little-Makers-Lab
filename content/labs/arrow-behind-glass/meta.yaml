@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: arrow-behind-glass
 views:
-  preview: { position: [24, -23, 24], target: [0, -6, 2], scale: 66, size: [1440, 880] }
-  lab: { position: [24, -23, 24], target: [0, -6, 2], scale: 66, size: [1440, 760] }
-minutes: 20
-age: 9–12
+  preview: { position: [28.6, -48, 15], target: [0.4, -10, 4], scale: 43, size: [1440, 880] }
+  lab: { position: [28.6, -48, 15], target: [0.4, -10, 4], scale: 43, size: [1440, 720] }
+minutes: 25
+age: 7–12
+next: glass-in-oil
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

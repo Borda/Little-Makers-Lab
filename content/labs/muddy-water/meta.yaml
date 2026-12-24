@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: muddy-water
 views:
-  preview: { position: [0, -48, 32], target: [0, 0, 5.2], scale: 40, size: [1440, 680] }
-  lab: { position: [0, -48, 32], target: [0, 0, 5.2], scale: 40, size: [1440, 680] }
-minutes: 30
+  preview: { position: [0, -56, 24], target: [0, 0, 3.4], scale: 37, size: [1440, 680] }
+  lab: { position: [0, -56, 24], target: [0, 0, 3.4], scale: 37, size: [1440, 680] }
+minutes: 40
 age: 7–12
+next: milky-beam
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 ml
+caption: 1 cm
 comparison: drawings/comparison.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,28 +1,57 @@
 title: Lupa z kapky
-question: 🔮 Odhadni – Zvětší kapka písmeno?
+question: 🔮 Odhadni – Co udělá kapka s písmenem, které leží pod ní?
 materials:
   - item: 🔳 1 kus čirého plastu
-    detail: rovný, 5 × 3 cm
+    detail: rovný, 8 × 5 cm
   - item: 📄 Papír, 💧 voda a 🧾 ubrousek
 tools:
-  - item: ✏️ 2 stejně tlusté hranaté tužky
-  - item: 🥄 Lžička a 🥛 hrnek
-    alternative: kapátko místo lžičky
+  - item: 🪙 2 stejné mince a 📏 pravítko
+  - item: 🖊️ Tenký fix a 🧢 víčko od lahve
 steps:
-  - Na papír napiš dvě malá o 1 cm od sebe. Dej tužky po stranách a překryj je plastem.
-  - Tipni, které „oko“ zvětší kapka. Zapiš tipy. Pak porovnej obě o přímo shora přes suchý plast.
-  - 🧑 S dospělým kápni lžičkou na plast nad levé o. Pak přikápni druhou do první.
-  - Drž hlavu i plast na místě. ✅ Pokaždé zapiš, zda je levé o větší, menší či stejné.
+  - Fixem napiš na papír dvě malá o, 2 cm od sebe. Obě stejně velká!
+  - Vedle nich polož mince a na ně plast. Dívej se přímo shora. Nakresli levé o, jak ho vidíš. Přikresli tipy pro kapky.
+  - 🧑 S dospělým namoč prst ve víčku s vodou. Nech jednu kapku spadnout nad levé o.
+  - ✅ Dívej se zase shora a nakresli levé o. Pak přikápni druhou kapku do první a nakresli ho znovu.
 rows: [Voda na plastu, Můj tip, Levé o]
 variants: [Bez kapky, 1 kapka, 2 spojené kapky]
-reason: Oblý povrch kapky ohýbá světlo. Blízké o pak může vypadat větší. Vyšel ti tip?
-help: Pomozte s vodou a utřete loužičky. Vyberte hladké okraje. Zkoušejte v rozptýleném světle. Na slunci přerušte.
+reason: Kapka má oblý povrch a ten ohýbá světlo od písmene. Do oka pak světlo přijde, jako by písmeno bylo větší. Vyšel ti tip? Po dešti najdi kapku na listu. Jak v ní vypadají žilky?
+help: Připravte plast s hladkými okraji, třeba z obalu. Do víčka nalijte trochu vody a rozlitou hned utřete. Zkoušejte mimo přímé slunce.
 challenges:
-  - Ukaž, které „oko“ kapka zvětší.
-  - Kolikrát se levé o jevilo větší?
-  - Tipni pravé o. S dospělým osuš plast a dej stejnou kapku vpravo.
+  young: Posuň plast s kapkou nad pravé o. Co se stalo s levým?
+  child: Změř svá nakreslená o. Při kolika kapkách vyšlo největší?
+  teen: Vyndej mince, ať plast leží na papíru. Tipni, jak se o změní. Pak kápni.
+easier: Místo písmen udělej fixem dva puntíky. Co s jedním udělá kapka?
+next: Lupa ukázala drobnosti. Roztřiď podle nich kamínky!
 how: 🛠️ Připrav lupu
 why: 💡 Pochop zvětšení
 test: 🧪 Porovnej velikost
 improve: 🚀 Vylepši lupu
 gap: Mezera mezi písmeny
+construction:
+  - [
+      Napiš dvě malá o,
+      "Vezmi fix a napiš o malé jako v novinách, asi 2 mm. Odměř 2 cm a napiš druhé. Jsou stejně velká? Když ne, napiš je vedle znovu.",
+    ]
+  - [
+      Polož mince,
+      "Polož jednu minci vlevo od písmen a druhou vpravo. Obě leží naplocho. Písmena zůstanou mezi nimi a není na nich nic.",
+    ]
+  - [
+      Přikryj mince plastem,
+      "Chyť plast za okraj a polož ho na obě mince. Leží rovně a nekýve se? Pod plastem je teď malá mezera.",
+    ]
+  - [
+      Podívej se a tipni si,
+      "Zkoušej mimo přímé slunce. Dej hlavu přímo nad obě písmena. Do posledního sloupce nakresli, jak velké vidíš levé o. Do sloupce Můj tip nakresli, jaké bude s jednou kapkou a jaké se dvěma.",
+    ]
+  - [
+      Kápni jednu kapku,
+      "🧑 Dospělý drží plast na místě. Namoč prst ve víčku. Podrž ho těsně nad plastem, nad levým o. Počkej, až jedna kapka spadne. Nepadá? Dotkni se prstem plastu.",
+    ]
+  - [
+      Porovnej a přidej druhou,
+      "Dívej se přímo shora a nakresli levé o. Potom kápni druhou kapku do té první. Zase se podívej a kresli. Nakonec plast osuš ubrouskem.",
+    ]
+checks:
+  - ["Voda se rozlila do loužičky", "Osuš plast ubrouskem úplně dosucha. Pak kápni jen jednu malou kapku."]
+  - ["Kapka spadla vedle", "Pomalu posuň plast po mincích, až bude kapka přesně nad levým o."]

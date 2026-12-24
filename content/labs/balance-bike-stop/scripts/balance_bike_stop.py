@@ -1,9 +1,9 @@
 """Lay out the tarmac and grass lanes and check that a balance bike fits the stopping test.
 
 Purpose: Check the run-up, the free stop zone, the lane width around the handlebar, the clear margins between
-    the two lanes and the reach of the tape measure. Show the bike stopped past the brake line on tarmac.
+    the two lanes and the reach of the tape measure. Show the bike laid down at the start line on tarmac.
 Scope: Work in centimetres. Both lanes are flat and level. The bike is a 12-inch balance bike with solid wheels
-    resting on the ground. The view freezes one illustrative stop. It does not simulate speed, friction, rolling
+    resting on the ground. The view shows the moment before the ride. It does not simulate speed, friction, rolling
     resistance on grass or the rider, so it cannot predict either stopping distance.
 Usage: Run make model balance-bike-stop or make render balance-bike-stop from the project root.
 Outputs: Print measurements and leave both lanes with the bike on the tarmac lane in the shared Blender studio.
@@ -12,12 +12,12 @@ Failure: Reject a run-up too short for the pushes, a stop zone longer than the t
 Used by: The studio for the balance bike stopping card and the chapter preview.
 """
 
-from math import pi
+from math import cos, pi, sin
 from random import Random
 
 import bpy
 from geometry import mesh_bounds, mesh_object, smooth_cylinder
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from studio import box, dimensions, material
 
 
@@ -59,19 +59,30 @@ def _ground(d, tarmac, grass):
     print(f"Site {x1 - x0:g} cm long; tarmac strip {2 * edge:g} cm wide; lawn strip {far - edge:g} cm wide")
 
 
-def _gates(d, centre, chalk):
-    """Mark the start and brake lines with a bottle at each end and chalk where the surface takes it."""
-    bottle = material("Clear bottle", (0.7, 0.85, 0.92), (20, 20, 20), 0.002, 0.15)
-    cap = material("Blue cap", (0.07, 0.3, 0.7), (20, 20, 20), 0.002)
-    half = d["lane_width"] / 2 + d["bottle_offset"]
+def _chalk_lines(d, centre):
+    """Draw the start and brake lines across the tarmac lane."""
+    chalk = material("Orange chalk", (0.95, 0.5, 0.16), (6, 6, 6), 0.02)
     for x in (-d["run_up"], 0):
-        if chalk:
-            white = material("Chalk", (0.92, 0.92, 0.88), (6, 6, 6), 0.02)
-            box("Chalk line", (x, centre, 0.05), (d["chalk_width"], d["lane_width"], 0.1), white, 0)
+        box("Chalk line", (x, centre, 0.05), (d["chalk_width"], d["lane_width"], 0.1), chalk, 0)
+
+
+def _bottle_gates(d, centre):
+    """Stand a bottle at each end of the start and brake lines, because chalk does not show on grass."""
+    bottle = material("Clear bottle", (0.7, 0.85, 0.92), (20, 20, 20), 0.002, 0.15)
+    label = material("Blue label", (0.07, 0.3, 0.7), (20, 20, 20), 0.002)
+    cap = material("Red cap", (0.75, 0.1, 0.06), (20, 20, 20), 0.002)
+    half, h, radius = d["lane_width"] / 2 + d["bottle_offset"], d["bottle_height"], d["bottle_radius"]
+    for x in (-d["run_up"], 0):
         for side in (-1, 1):
-            h = d["bottle_height"]
-            smooth_cylinder("Bottle", (x, centre + side * half, h / 2), d["bottle_radius"], h, bottle, sides=32)
-            smooth_cylinder("Cap", (x, centre + side * half, h + 1), 1.4, 2, cap, sides=24)
+            y = centre + side * half
+            smooth_cylinder("Bottle", (x, y, h * 0.4), radius, h * 0.8, bottle, sides=32)
+            smooth_cylinder("Bottle label", (x, y, h * 0.42), radius + 0.05, h * 0.3, label, sides=32)
+            smooth_cylinder("Bottle neck", (x, y, h * 0.88), 1.3, h * 0.16, bottle, sides=24)
+            smooth_cylinder("Cap", (x, y, h - 1), 1.5, 2, cap, sides=24)
+
+
+def _check_run_up(d):
+    """Keep the bike and every push behind the brake line."""
     if d["run_up"] < d["wheelbase"] + d["wheel_diameter"] + d["pushes"] * d["stride"]:
         raise ValueError("The run-up must hold the bike and every push before the brake line")
 
@@ -148,19 +159,38 @@ def _bike(d, front):
     print(f"Handlebar clears each lane edge by {clearance:g} cm")
 
 
-def _tape(d, centre):
-    """Lay the tape measure along the tarmac lane with zero on the brake line."""
-    if d["tape_length"] < d["stop_zone"] or d["stop_shown"] >= d["stop_zone"]:
-        raise ValueError("The tape must cover the whole stop zone")
-    y = centre - d["tape_offset"]
-    yellow = material("Measuring tape", (0.98, 0.78, 0.1), (20, 20, 20), 0.003, 0.4)
-    ink = material("Scale ink", (0.02, 0.02, 0.02), (10, 10, 10), 0.001)
-    length = d["tape_length"]
-    box("Tape measure", (length / 2, y, 0.05), (length, d["tape_width"], 0.1), yellow, 0.02)
-    for cm in range(0, int(length) + 1, 10):
-        box("Tick", (cm, y - 0.45 if cm % 50 else y, 0.11), (0.25, 1.0 if cm % 50 else d["tape_width"], 0.02), ink, 0)
-    case = material("Grey case", (0.2, 0.22, 0.25), (9, 9, 9), 0.005)
-    box("Tape case", (length + 3.5, y, 3), (7, 7, 6), case, 1)
+def _resting_lean(d):
+    """Return the lean that puts both tyres and one handlebar grip on the ground, and the lift it needs."""
+    half_tyre = d["tyre_width"] / 2
+    low, high = 0.0, pi / 2
+    for _ in range(60):
+        lean = (low + high) / 2
+        tyre = half_tyre * (cos(lean) - 1)
+        grip = (d["bar_height"] - d["tube_radius"] * 1.4) * cos(lean) - d["bar_width"] / 2 * sin(lean)
+        low, high = (lean, high) if grip > tyre else (low, lean)
+    return lean, half_tyre * (1 - cos(lean))
+
+
+def _lay_down(d, parts):
+    """Lay the checked bike on its side, because a balance bike has no stand."""
+    lean, lift = _resting_lean(d)
+    fallen = Matrix.Translation((0, 0, lift)) @ Matrix.Rotation(-lean, 4, "X")
+    for part in parts:
+        part.matrix_world = fallen @ part.matrix_world
+    bpy.context.view_layer.update()
+    reach = d["bar_height"] * sin(lean) + d["bar_width"] / 2 * cos(lean)
+    if reach > d["lane_width"] / 2:
+        raise ValueError("The resting bike must stay inside its lane")
+    print(f"Resting bike leans {lean * 180 / pi:.0f} degrees and reaches {reach:.0f} cm from the lane centre")
+
+
+def _check_tape(d):
+    """Check that the tape reaches along the run-up and the stop zone.
+
+    It is put away before a ride.
+    """
+    if d["tape_length"] < max(d["run_up"], d["stop_zone"]):
+        raise ValueError("The tape must cover the whole run-up and stop zone")
 
 
 def _sun():
@@ -173,16 +203,28 @@ def _sun():
     sun.data.color = (1, 0.92, 0.8)
 
 
+def _far_view():
+    """Let the camera see the whole 14 m site, because the default view ends after 10 m."""
+    bpy.ops.object.camera_add()
+    camera = bpy.context.object
+    camera.data.clip_end = 5000
+    bpy.context.scene.camera = camera
+
+
 def assemble() -> None:
-    """Check both lanes and the bike, then leave the bike stopped past the brake line on tarmac."""
+    """Check both lanes and the bike, then lay the bike down at the start line on tarmac."""
     d = dimensions()
     tarmac, grass = _lanes(d)
     _ground(d, tarmac, grass)
-    _gates(d, tarmac, chalk=True)
-    _gates(d, grass, chalk=False)
-    _bike(d, d["stop_shown"])
-    _tape(d, tarmac)
+    _check_run_up(d)
+    _check_tape(d)
+    _chalk_lines(d, tarmac)
+    _bottle_gates(d, grass)
+    before = set(bpy.context.scene.objects)
+    _bike(d, -d["run_up"])
+    _lay_down(d, set(bpy.context.scene.objects) - before)
     _sun()
+    _far_view()
     for foot in d["foot_lengths"]:
         print(f"Heel-to-toe step {foot:g} cm: {d['stop_zone'] / foot:.0f} steps cover the stop zone")
     print(

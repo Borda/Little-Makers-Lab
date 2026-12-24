@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: envelope-unknown
 views:
-  preview: { position: [0, -40, 45], target: [0, -3, 0], lens: 44, size: [1440, 880] }
-  lab: { position: [0, -40, 45], target: [0, -3, 0], lens: 46, size: [1440, 760] }
+  preview: { position: [0, -20, 62], target: [0, -4.4, 0], lens: 42, size: [1440, 880] }
+  lab: { position: [0, -20, 62], target: [0, -4.4, 0], lens: 41, size: [1440, 760] }
 minutes: 30
-age: 8–12
+age: 7–12
+next: secret-dial
 difficulty: challenging
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 20 / 14
+caption: "14"
 comparison: drawings/totals.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

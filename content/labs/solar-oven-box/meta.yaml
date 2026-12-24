@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: solar-oven-box
 views:
-  preview: { position: [24, -60, 80], target: [9, 3, 3], lens: 40, size: [1440, 880] }
-  lab: { position: [24, -62, 78], target: [9, 3, 3], lens: 42, size: [1440, 760] }
-minutes: 75
+  preview: { position: [26, -68, 84], target: [9, 5, 9], lens: 38, size: [1440, 880] }
+  lab: { position: [26, -72, 82], target: [9, 5, 9], lens: 38, size: [1440, 760] }
+minutes: 90
 age: 7–12
+next: softening-chocolate
 difficulty: advanced
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 5 min
 comparison: drawings/trap.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

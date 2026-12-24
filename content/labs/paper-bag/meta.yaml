@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: paper-bag
 views:
-  preview: { position: [-64, -31, 24], target: [0, -4, 3], scale: 48, size: [1440, 880] }
-  lab: { position: [-64, -31, 24], target: [0, -4, 3], scale: 53, size: [1440, 650] }
+  preview: { position: [-52, -46, 34], target: [2, -2, 5.5], scale: 62, size: [1440, 880] }
+  lab: { position: [-52, -46, 34], target: [2, -2, 6.2], scale: 76, size: [1440, 650] }
 minutes: 20
 age: 7–12
+next: air-vortex-cannon
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 2 / 8 / 15 cm
+caption: 4 cm
 comparison: drawings/gaps.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

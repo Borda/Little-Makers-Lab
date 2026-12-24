@@ -1,29 +1,65 @@
 title: Barevné cukerné vrstvy
-question: 🔮 Odhadni – Kdy zůstane modrá vrstva nad žlutou?
+question: 🔮 Odhadni – Naleješ modrou vodu na žlutou. Kde se barvy smíchají nejvíc?
 materials:
   - item: 💧 Voda pokojové teploty
-  - item: 🧊 Krupicový cukr
-  - item: 🎨 Žluté a modré potravinářské barvivo
+  - item: 🧊 100 g krupicového cukru
+  - item: 🎨 Žlutá a modrá potravinářská barva
+  - item: 🟨 Papírová páska, 🧾 ubrousek
 tools:
-  - item: 🥛 7 malých čirých plastových kelímků
-  - item: 🥣 Odměrka a 🥄 2 lžičky (5 ml)
-  - item: 🕒 Stopky
-    alternative: hodiny
+  - item: 🥛 4 čiré kelímky od 100 ml
+  - item: 🥛 3 stejné čiré sklenice
+    detail: z plastu, 4 × 6 cm
+  - item: 🫗 Odměrka a 🥄 2 lžičky
+    detail: jedna na 5 ml
+  - item: 🕒 Stopky, 🖊️ fix, ✏️ tužka
 steps:
-  - 🧑 S dospělým nalij do kelímků 4× 40 ml vody. Pro žlutou rozpusť 3 rovné lžičky cukru, pro modré 0, 1 a 3.
-  - "Obarvi po kapce. Modré postav do řady podle cukru: 0, 1, 3. Žlutou rozděl po 2 lžičkách do 3 čistých kelímků."
-  - Pojmenuj patra. Do prvního dej 2 lžičky modré bez cukru. Lij zvolna přes hřbet druhé lžičky u stěny těsně nad hladinou.
-  - ✅ Zapiš, zda vidíš rozhraní hned a po 30 s. Opláchni lžičky. Stejně zkus modrou s 1 a 3 lžičkami cukru.
-rows: [Lžičky v modré, Hned, Po 30 s]
-variants: ["0", "1", "3"]
-reason: Cukr dělá vodu těžší, protože ve stejném objemu je víc hmoty. Lehčí modrá se udrží nad těžší žlutou, stejně těžká se může promíchat. Proto sirup nalitý do vody klesne ke dnu.
-help: U stolu pomozte s vodou. Vzorky neochutnávejte. Při rozlití zastavte.
+  - Popiš 3 kelímky i 3 sklenice 0, 1 a 3. Do 4 kelímků nalij 40 ml vody. Číslo je počet lžiček cukru, ve čtvrtém 3.
+  - Míchej, až zrnka zmizí. Čtvrtý kelímek obarvi žlutě, ostatní modře. Neochutnávej.
+  - "Do každé sklenice dej 2 lžičky žluté. Tipni hranici: ostrá, rozmazaná, nebo žádná? Nakloň sklenici 0. Po stěně pomalu nalij 2 lžičky modré 0."
+  - Narovnej ji. ⏳ Počkej 30 s. ✅ Jaká je hranice? Zapiš ji vedle tipu. Stejně zkus 1 a 3.
+rows: [Cukr v modré, Můj tip, Po 30 s]
+variants: ["0 lžiček", "1 lžička", "3 lžičky"]
+reason: Cukr se vejde mezi částečky vody, a tak je lžička sladké vody těžší. Lehčí modrá zůstane na žluté, stejně sladkou nahoře nic nedrží. Vyšel ti tip? Kam se ve vodě vydá sirup?
+help: Buďte u stolu a pomozte s vodou. Při rozlití zastavte a utřete ji. Barva špiní. Vodu nikdo nepije.
 challenges:
-  - Ukaž, kde končí modré patro.
-  - Kolik hranic vydrželo 30 s?
-  - Tipni rozhraní u 3 lžiček. Ověř za 30 s.
-how: 🛠️ Připrav a navrstvi roztoky
+  child: Nech sklenice 5 minut stát. Tipni, která hranice zůstane nejostřejší.
+  teen: Umíš namíchat modrou, která propadne pod žlutou? Vyber počet lžiček cukru a ověř ho.
+easier: Mladší pomocník odpočítá 30 sekund a ukáže, kde končí modrá.
+next: Tady barvy klidně stály. Co je roztančí v mléce?
+how: 🛠️ Připrav barevnou vodu
 why: 💡 Pochop hustotu
-test: 🧪 Sleduj rozhraní
-improve: 🚀 Vylepši porovnání
-gap: Objem každé vrstvy
+test: 🧪 Porovnej hranice
+improve: 🚀 Vylepši vrstvy
+gap: Žlutá voda v každé sklenici
+construction:
+  - [
+      Nalij vodu,
+      "Napiš na kousky pásky čísla 0, 1 a 3. Nalep je na tři kelímky. Čtvrtý nech bez čísla, bude žlutý. Do každého nalij 40 ml vody. Je hladina všude stejně vysoko?",
+    ]
+  - [
+      Nasyp cukr,
+      "Suchou 5ml lžičkou naber cukr. Druhou lžičkou ho zarovnej podle okraje. Číslo na kelímku říká, kolik lžiček do něj patří. Do kelímku bez čísla dej 3.",
+    ]
+  - [
+      Zamíchej,
+      "Začni kelímkem 0. Pak zamíchej 1, 3 a nakonec ten bez čísla. Kruž lžičkou u dna asi minutu. Podívej se shora. Vidíš zrnka? Míchej dál. Skonči, až je dno čisté.",
+    ]
+  - [
+      Obarvi vodu,
+      "Do kelímků 0, 1 a 3 kápni po jedné kapce modré a zamíchej je. Lžičku opláchni. Do kelímku bez čísla kápni žlutou a zamíchej. Je barva všude stejná?",
+    ]
+  - [
+      Nalij žlutou,
+      "Sklenice jsou 4 cm široké a 6 cm vysoké. Nalep na ně čísla 0, 1 a 3. Do každé dej dvě plné 5ml lžičky žluté. Lžičku opláchni a utři ubrouskem. Jaká bude hranice barev? Zapiš tip: ostrá, rozmazaná, nebo žádná.",
+    ]
+  - [
+      Přidej modrou po stěně,
+      "Naber modrou z kelímku 0. Sklenici 0 drž druhou rukou a nakloň ji. Polož lžičku na nižší okraj. Její špička je uvnitř, těsně nad šikmou stěnou. Pomalu počítej do pěti a modrou vylévej. Přidej tak i druhou lžičku.",
+    ]
+  - [
+      Počkej a přečti hranici,
+      "Sklenici pomalu narovnej a polož ruce na stůl. Spusť 🕒 stopky. Po 30 s se podívej z boku ve výšce barev. Jaká je hranice? Zapiš ji vedle tipu. Opláchni lžičku a stejně zkus dvojice 1 a 3.",
+    ]
+checks:
+  - [Na dně leží zrnka, "Cukr se ještě nerozpustil. Míchej u dna dál, až zrnka zmizí."]
+  - [Modrá padá doprostřed, "Prorazí žlutou a barvy zamíchá. Umyj sklenici, dej novou žlutou a modrou lij po stěně."]

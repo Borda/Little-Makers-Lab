@@ -9,7 +9,7 @@ Failure: Raise an error before publishing if a piece is degenerate, changes its 
 Used by: The isolated Blender studio workflow for the triangle angles lab.
 """
 
-from math import atan2, degrees, isclose
+from math import atan2, cos, degrees, isclose, sin, tau
 
 import bpy
 from mathutils import Matrix, Vector
@@ -29,14 +29,13 @@ def _paper(name, outline, thickness, pigment):
     return paper
 
 
-def _corners(vertices, fraction):
+def _corners(vertices, length):
     """Reuse each jagged tear boundary for both the corner and the paper it leaves."""
     corners = []
     for i, tip in enumerate(vertices):
-        first = tip.lerp(vertices[(i + 1) % 3], fraction)
-        last = tip.lerp(vertices[i - 1], fraction)
+        first, last = (tip + (end - tip).normalized() * length for end in (vertices[(i + 1) % 3], vertices[i - 1]))
         across = last - first
-        ripple = Vector((-across.y, across.x)) * 0.027
+        ripple = Vector((-across.y, across.x)) * 0.06
         tear = [
             first,
             first + across * 0.24 + ripple,
@@ -75,41 +74,57 @@ def _check_fit(corners, thickness, pigment):
     return angles
 
 
+def _mark(corner, dot, thickness, pigment):
+    """Put the pencil dot that tells the tip from the torn side inside the corner."""
+    distance, radius = dot
+    tip, first, *_, last = corner
+    centre = tip + ((first - tip).normalized() + (last - tip).normalized()).normalized() * distance
+    ring = [centre + Vector((cos(tau * k / 24), sin(tau * k / 24))) * radius for k in range(24)]
+    _paper("Tip dot", ring, thickness, pigment)
+
+
 def assemble() -> None:
-    """Verify three profiles and keep the torn obtuse triangle next to two whole examples."""
+    """Verify three profiles and keep the torn obtuse triangle next to two whole coloured examples."""
     d = dimensions()
     thickness = d["paper_thickness"]
-    fraction = d["corner_fraction"]
-    if thickness <= 0 or not 0 < fraction < 0.5:
+    length = d["corner_length"]
+    sides = [(Vector(t[i]) - Vector(t[i - 1])).length for t in d["triangles"] for i in range(3)]
+    if thickness <= 0 or not 0 < length < min(sides) / 2:
         raise ValueError("Each tear must fit entirely inside its corner")
     graphite = material("Graphite labels", (0.045, 0.045, 0.045), (12, 12, 12), 0.001)
     colours = [(0.96, 0.48, 0.075), (0.32, 0.58, 0.86), (0.92, 0.31, 0.27)]
-    for index, (shape, offset, colour) in enumerate(zip(d["triangles"], d["offsets"], colours, strict=True), 1):
-        pigment = material(f"Paper {index}", colour, (18, 18, 10), 0.004)
+    pigments = [material(f"Coloured corner {i}", c, (18, 18, 10), 0.004) for i, c in enumerate(colours, 1)]
+    white = material("White paper", (0.93, 0.92, 0.88), (18, 18, 10), 0.004)
+    for index, (shape, offset) in enumerate(zip(d["triangles"], d["offsets"], strict=True), 1):
         vertices = [Vector(point) + Vector(offset) for point in shape]
-        corners = _corners(vertices, fraction)
-        angles = _check_fit(corners, thickness, pigment)
+        corners = _corners(vertices, length)
+        angles = _check_fit(corners, thickness, white)
         base = (vertices[1] - vertices[0]).length
         print(f"Triangle {index}: {base:g} cm base, " + " + ".join(f"{angle:.3f}°" for angle in angles) + " = 180°")
         centre = sum(vertices, Vector((0, 0))) / len(vertices)
         glyph = bpy.data.curves.new(f"Number {index}", "FONT")
         glyph.body = str(index)
         glyph.align_x = "CENTER"
-        glyph.size = 1.22
+        glyph.size = 1.9
         glyph.materials.append(graphite)
         label = bpy.data.objects.new(glyph.name, glyph)
         bpy.context.collection.objects.link(label)
         label.location = (centre.x, centre.y - 0.45, thickness + 0.002)
         if index < len(colours):
-            _paper(f"Triangle {index}", vertices, thickness, pigment)
+            _paper(f"Triangle {index}", vertices, thickness, white)
+            for corner, pigment in zip(corners, pigments, strict=True):
+                _paper("Coloured corner", corner, thickness + 0.004, pigment)
+                _mark(corner, d["tip_dot"], thickness + 0.008, graphite)
             continue
 
         # Each torn outline is shared by the centre and the scrap before the scraps are spread apart.
         remainder = [point for corner in corners for point in reversed(corner[1:])]
-        _paper("Triangle after tearing", remainder, thickness, pigment)
-        for corner in corners:
+        _paper("Triangle after tearing", remainder, thickness, white)
+        for corner, pigment in zip(corners, pigments, strict=True):
             shift = (corner[0] - centre).normalized() * d["tear_gap"]
-            _paper("Removed corner", [point + shift for point in corner], thickness, pigment)
+            moved = [point + shift for point in corner]
+            _paper("Removed corner", moved, thickness, pigment)
+            _mark(moved, d["tip_dot"], thickness + 0.004, graphite)
 
     tabletop = material("Slate blue worktop", (0.12, 0.27, 0.32), (3, 3, 10), 0.014)
     box("Tabletop", (0, 0, -0.5), (95, 55, 1), tabletop, 0.1)

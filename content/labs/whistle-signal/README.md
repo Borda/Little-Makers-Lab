@@ -1,27 +1,25 @@
 # 📣 Whistle round the corner
 
-Ages 4–12 with an adult, about 30 minutes. How many of three calls and how many of three whistle blasts reach a friend who sits round a wall corner, from 15, 30 and 45 steps away? The child changes one thing, the kind of signal, and the friend shows the count with fingers. The [wall echo](../wall-echo/README.md) also counts sounds at three distances, but there the distance changes what the child hears of one clap. Here the distance stays fixed for both signals and the signal changes. [Sound direction](../sound-direction/README.md) asks where a sound comes from, not how far it carries.
+Ages 4–12, about 30 minutes. How many of three calls and how many of three whistle blasts reach a friend who sits round a wall corner, from 15, 30 and 45 child steps away? The child changes the kind of signal and the distance. The friend draws one line for each sound heard, so no adult has to carry the result. The [wall echo](../wall-echo/README.md) also counts sounds at three distances, but there the distance changes what the child hears of one clap. [Sound direction](../sound-direction/README.md) asks where a sound comes from, not how far it carries.
 
 ## 🧪 Family trial
 
-Use a garden or park beside a solid wall at least 12 m long and taller than an adult, such as the side of a house or a shed row, away from roads. A hedge or a fence with gaps does not stop sound well enough. Bring a plastic whistle without a cord, three pebbles or sticks from the ground (put them back afterwards) and a pencil. Plan about CZK 30 for a plastic whistle. Everything else is reused. This is an estimate with no purchase or price survey.
+Use a garden or park beside a solid wall at least 12 m long and taller than an adult, such as the side of a house or a shed row, away from roads. A hedge or a fence with gaps does not stop sound well enough. Bring a plastic whistle without a cord, three pebbles or sticks from the ground (put them back afterwards), a pencil and a book to write on. Plan about CZK 30 for a plastic whistle. Everything else is reused. This is an estimate with no purchase or price survey.
 
-1. An adult picks the wall and counts 15, 30 and 45 child steps from the corner along the wall, about 1 m from it, with the child. The child puts a mark at each count.
-2. The friend sits 3 steps from the corner and 1 m from the wall, round the corner, facing away from the building, so that the wall is between the friend and every mark. The friend raises one finger for each sound heard. The adult stands where both children are in view and tells the caller the count.
-3. At the first mark the caller faces the corner and calls "Hello" three times with the same effort, then whistles three times. The listener shows the fingers after each set. Write both counts.
-4. Repeat at the 30 and 45 step marks. Keep the caller, whistle, direction, effort, wall, listener's place and number of sounds the same. Only the signal changes.
+1. The child and an adult choose the wall. The child walks from the corner, about 1 m from the wall, and puts down a pebble after each 15 steps. Counting to 15 three times suits a younger child better than counting to 45.
+2. In each table row the child puts a dot where more lines are expected, under voice or whistle, or in both boxes. The friend takes the sheet, the book and the pencil, sits 3 steps along the second wall and 1 m from it, facing away from the building. The adult stands outside the corner where both children are in view and calls out the row.
+3. At the first pebble the caller faces the corner, calls "Hello" three times and, after a pause, whistles three times. The friend draws a line for each sound heard.
+4. Repeat at the second and the third pebble, then count the lines round the corner.
 
-Zero is a valid result, and so is three at every mark. In that case use the third challenge and add a mark further away. Voice effort, wind, traffic and birds change the result, so repeat a mark when something loud passes, and stop in strong wind or at dusk.
+Zero is a valid result, and so is three at every mark. If every box holds three lines, add a pebble 15 steps further on. Voice effort, wind, traffic and birds change the result, so repeat a mark when something loud passes.
 
-**Why it carries.** Sound is a shaking of the air that spreads away from the source and weakens with distance. A solid wall in the way leaves a quieter shadow behind it, and low sounds bend round an edge better than high ones (textbook acoustics, for example Rossing, Moore and Wheeler, *The Science of Sound*, not re-read for this card). A typical whistle puts its energy into a narrow band of high tones near the pitch the human ear hears best (ISO 226 equal-loudness contours). The card gives the cause and leaves the outcome to the child. A whistle is probably the louder signal at the same distance. Whether it is also heard more often round the corner is for the trial to show.
+**Why three.** Three sounds make a short count. The count of three is a design choice, not a standard signal. The card does not teach three blasts as a call for help or any other rule.
 
-**Why three.** Three sounds make a short count the youngest child can show on one hand. The count of three is a design choice, not a standard signal. The card does not teach three blasts as a call for help or any other rule. The caller agrees the friend's signal (one finger per sound) before the test.
-
-**Safety.** A plastic whistle is loud close to the ear, so it is blown away from people. The first mark is 15 steps from the corner by design. Hold the whistle in the hand without a neck cord. Keep a small whistle out of reach of children under three. Keep the children in sight, away from roads, and stop at dusk, in strong wind, in heavy traffic noise or if other people are disturbed. Check local rules for the site.
+**Safety.** A whistle is loudest for the child who blows it, so blasts are short and one child makes at most 12: nine in the test and three in the last challenge.[^7] The limit of 12 is a cautious design choice, not a published limit for children. Blow away from people and only from the first pebble on. Hold the whistle in the hand without a neck cord, take it out of the mouth before walking and wash it before another child uses it. Keep a small whistle out of reach of children under three. Keep the children in sight, away from roads, and stop at dusk, in strong wind, in heavy traffic noise or if other people are disturbed. Check local rules for the site.
 
 ## 📐 Geometry
 
-The [model](scripts/whistle_signal.py) reads [centimetres](dimensions.yaml). Running `make model whistle-signal` measured a 1,400 cm wall, 600 cm deep, with its south and east faces meeting at the origin. One step is taken as 45 cm. The marks lie 675, 1,350 and 2,025 cm from the corner on a line 120 cm south of the wall. The listener sits at 100 cm east and 135 cm north of the corner.
+The [model](scripts/whistle_signal.py) reads [centimetres](dimensions.yaml). Running `make model whistle-signal` measured a 1,400 cm wall, 400 cm deep, with its south and east faces meeting at the origin. One step is taken as 45 cm. The marks lie 675, 1,350 and 2,025 cm from the corner on a line 120 cm south of the wall. The listener sits at 100 cm east and 135 cm north of the corner.
 
 | Mark (steps) | Distance to corner (cm) | Straight gap to listener (cm) | Path round the corner (cm) | Line of sight to listener |
 | ------------ | ----------------------- | ----------------------------- | -------------------------- | ------------------------- |
@@ -29,23 +27,26 @@ The [model](scripts/whistle_signal.py) reads [centimetres](dimensions.yaml). Run
 | 30           | 1,350                   | 1,472                         | 1,523                      | blocked by wall           |
 | 45           | 2,025                   | 2,140                         | 2,197                      | blocked by wall           |
 
-The marks are drawn 40 cm wide so that they show in the opening view. Real pebbles are smaller. The nearest mark is 816 cm from the listener, more than the 675 cm ear gap. The adult at 300 cm east and 250 cm south of the corner sees every mark and the listener. The checks establish geometry only: a 12 m wall hides the listener from all three marks. Child step length varies, the surroundings of a real site differ and the loudness and audibility of voice and whistle need a physical trial. No sound measurement, family trial or child trial has been recorded.
+The marks are drawn 40 cm wide so that they show in the opening view. Real pebbles are smaller. The nearest mark is 816 cm from the listener, more than the 675 cm ear gap. The adult at 400 cm east and 250 cm south of the corner sees every mark and the listener. The checks establish geometry only: a 12 m wall hides the listener from all three marks. Child step length varies, the surroundings of a real site differ and the loudness and audibility of voice and whistle need a physical trial. No sound measurement, family trial or child trial has been recorded.
 
 ## 🔬 Checked science
 
-- Sound gets weaker with distance because its energy spreads over a larger area as it moves away from the source.[^1] The source describes an idealised spherical wave; outdoors wind, ground and the wall change the real numbers, which is why the card asks the child to measure.
-- Low sounds bend round obstacles better than high ones.[^2] This is the reason a wall leaves a quieter shadow behind it, but the card does not say how much quieter, and a 12 m wall is a large obstacle, so whether the whistle or the voice is heard more often round the corner is left to the trial.
-- The human ear is most sensitive to tones between about 2000 and 5000 Hz.[^3] Whether a plastic whistle sounds mainly in that range is unable to verify: no allowed source for the whistle's pitch was opened, so the card's remark that the whistle's sharp tone stands out remains a guess for the child to test.
+- Sound gets weaker with distance because its energy spreads over a larger area as it moves away from the source.[^1] The source describes an idealised wave; outdoors wind, ground and the wall change the real numbers, which is why the card asks the child to measure.
+- Low sounds bend round obstacles better than high ones.[^2] The card therefore says that the deeper voice gets round the corner more easily.
+- The human ear is most sensitive to tones between about 2000 and 5000 Hz.[^3] The recorded tweets of a referee whistle lay between 3 and 5 kHz.[^7] The card therefore says that the ear picks up the high tone of a whistle well. A toy whistle may differ. The two causes pull in opposite directions, so the card leaves the result to the trial.
 - Loud sound close to the ear can damage hearing, so the whistle is blown away from people and the first mark is 15 steps away.[^4] The 15 steps is a design choice, not a measured safe distance.
-- Strings and straps can strangle young children if they twist around the neck, so the whistle is held in the hand and has no neck cord.[^5]
+- Strings and straps can strangle young children if they twist around the neck, so the whistle has no neck cord.[^5]
 - Small parts can choke young children, so keep a small whistle out of reach of children under three.[^6]
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Forest sound map*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Whistle round the corner* and revise the trial instructions.
 - **v1.1** — Show how the adult relays separate counts around the corner and when the listener resets.
 - Replace the neck-cord source and cite the small-parts precaution.
 - **v1.0** — Introduce *Whistle round the corner* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^7]: T. W. Jerome, *Hearing risk of referee whistles*, Physics 492R capstone report, Brigham Young University, 2012. <https://physics.byu.edu/docs/thesis/342>. "The fast Fourier transform of the data show that the frequency content lies in the 3-5 kHz range." "At the ear, the levels are between 120 and 135 dB." Fetched 2026-12-24.
 
 [^1]: 17.3 Sound Intensity, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/17-3-sound-intensity>. "the energy of the sound wave is spread over a larger area as distance increases, so the intensity decreases" Fetched 2026-12-15.
 

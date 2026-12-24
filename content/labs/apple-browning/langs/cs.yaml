@@ -2,28 +2,53 @@ title: Hnědnutí jablka
 question: 🔮 Odhadni – Která půlka víc zhnědne? Nebo zůstanou stejné?
 materials:
   - item: 🍎 1 čerstvý plátek jablka
-    detail: asi 1 cm silný
-  - item: 🍋 3 kapky citronové šťávy
+    detail: asi 1 cm silný
+  - item: 🍋 1 lžička citronové šťávy
+    detail: v misce
 tools:
   - item: 🔪 Prkénko a nůž pro dospělého
-  - item: 🥄 Lžička
-  - item: 🕒 Stopky
-    alternative: hodiny
+  - item: 🥣 Miska, 🥄 lžička a 🍡 vatová tyčinka
+  - item: 🕒 Stopky a ✏️ tužka
 steps:
-  - 🧑 Popros dospělého, ať plátek na prkénku rozpůlí. Půlky od sebe kousek odsuň.
-  - Lžičkou rozetři 3 kapky šťávy po vršku pravé půlky. Levou nech suchou.
-  - Vyber půlku pro hlídku. Spusť stopky. Obě půlky nech na stole v kuchyni ve stejném světle. Neochutnávej.
-  - Hned, za 5 a za 15 min porovnej obě půlky. Ukaž, která je hnědší. 🧑 Dospělý zapíše barvy. ✅ Vyšel ti tip?
+  - 🧑 Dospělý plátek rozpůlí. Dej půlky od sebe na dva prsty.
+  - Namoč tyčinku a přitiskni ji na jednu půlku. Celkem 3×. Šťávu rozetři. Druhou půlku nech suchou.
+  - Polož tyčinku k mokré půlce. Spusť stopky. Do tabulky nakresli značky barev z 💡.
+  - ⏳ Za 5 a za 15 min znovu. ✅ Kde je víc teček? Neochutnávej. Nesahej si do očí. Umyj si ruce.
 rows: [Čas, Bez šťávy, Se šťávou]
 variants: [0 min, 5 min, 15 min]
-reason: Na řezu se látky z jablka spojí s kyslíkem ze vzduchu a vznikne hnědá barva. Kyselá šťáva to může zpomalit. V džemu ovoce nehnědne, protože k němu nepustí vzduch.
-help: Umyjte si spolu ruce. Opláchněte jablko. Na čistém prkénku krájejte jen vy. Nůž ukliďte a pomozte měřit čas.
+reason: Na řezu se látky z jablka spojí s kyslíkem ze vzduchu, a proto jablko zhnědne. Kyselá šťáva to může zpomalit. Vyšel ti tip? Prohlédni si ohryzek. Kde zhnědl nejvíc?
+help: Umyjte ruce i jablko. Lžičku šťávy dejte do misky. Krájejte jen vy, nůž ukliďte. Hlaste čas. Při alergii vynechte. Plátek vyhoďte.
 challenges:
-  - Ukaž hlídanou skvrnu. Ohlas změnu.
-  - Kdy se půlky poprvé liší?
-  - Rozdíl poroste? Srovnej zápisy z 5 a 15 min.
-how: 🛠️ Postav půlky vedle sebe
+  young: Ukaž první hnědou skvrnku. Kde začala?
+  child: Napiš šťávou na nový plátek písmeno. Kdy ho přečteš?
+  teen: Porovnej vodu a šťávu. Zpomalí hnědnutí i voda?
+easier: Potři půlku šťávou. Za 15 min ukaž, která je hnědší.
+next: Citron umí i jiná kouzla. Co udělá s mlékem?
+how: 🛠️ Připrav obě půlky
 why: 💡 Pochop hnědnutí
 test: 🧪 Vyzkoušej účinek šťávy
 improve: 🚀 Vylepši pokus
 gap: Porovnej půlky za
+construction:
+  - [
+      "Odsuň půlky",
+      "🧑 Dospělý rozpůlí plátek a odnese nůž. Chyť jednu půlku za okraje a odsuň ji. Vejdou se mezi půlky dva prsty?",
+    ]
+  - [
+      "Přitiskni tyčinku třikrát",
+      "Namoč konec tyčinky do šťávy. Přitiskni ji na jednu půlku. Znovu ji namoč a přitiskni jinam, celkem třikrát. Zůstala druhá půlka suchá?",
+    ]
+  - [
+      "Rozetři šťávu",
+      "Tyčinkou rozetři šťávu po celém vršku, až ke slupce. Pak polož tyčinku vedle mokré půlky, ať víš, která to je. Leskne se celý vršek?",
+    ]
+  - [
+      "Nakresli značku",
+      "Hned spusť stopky. Najdi pro každou půlku nejpodobnější barvu. Lesk a jadérka nepočítej. Nakresli stejnou značku do tabulky: světlá má kroužek, hnědá tečky. Totéž udělej za 5 a za 15 min.",
+    ]
+checks:
+  - ["Šťáva natekla na suchou půlku", "Popros o nový plátek a začni znovu. Půlky dej dál od sebe."]
+  - [
+      "Po 15 min jsou obě světlé",
+      "I to je výsledek, zapiš ho. Nech půlky ležet a podívej se znovu, až stopky ukážou 30 min.",
+    ]

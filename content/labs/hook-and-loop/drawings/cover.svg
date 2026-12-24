@@ -1,44 +1,783 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="160" viewBox="0 0 360 160">
-  <defs>
-    <g id="hooks" fill="none" stroke="#812F28" stroke-width="1.9" stroke-linecap="round">
-      <path id="crooks" d="M5 0v-6a3 3 0 0 1 6 0v2m6 4v-6a3 3 0 0 1 6 0v2m6 4v-6a3 3 0 0 1 6 0v2m6 4v-6a3 3 0 0 1 6 0v2"/>
-      <use xlink:href="#crooks" x="48"/>
-      <use xlink:href="#crooks" x="96"/>
-    </g>
-    <g id="loops" fill="none" stroke="#045658" stroke-width="1.9" stroke-linecap="round">
-      <path id="arches" d="M3 0v-5a4 4 0 0 1 8 0v5m4 0v-5a4 4 0 0 1 8 0v5m4 0v-5a4 4 0 0 1 8 0v5m4 0v-5a4 4 0 0 1 8 0v5"/>
-      <use xlink:href="#arches" x="48"/>
-      <use xlink:href="#arches" x="96"/>
-    </g>
-    <g id="soft">
-      <path d="M0 0h144l16-30H16Z" fill="#67CDC4" stroke="#153449" stroke-width="1.8"/>
-      <path d="M0 0h144l16-30v5L144 5H0Z" fill="#087D79" stroke="#153449" stroke-width="1.8"/>
-      <use xlink:href="#loops" x="13" y="-25"/>
-      <use xlink:href="#loops" x="8" y="-15"/>
-      <use xlink:href="#loops" x="3" y="-5"/>
-    </g>
-  </defs>
-  <g stroke-linejoin="round">
-    <g transform="translate(9 45)">
-      <path d="M0 0h144l16-30H16Z" fill="#FFAD86" stroke="#153449" stroke-width="1.8"/>
-      <path d="M0 0h144l16-30v5L144 5H0Z" fill="#CC5B3F" stroke="#153449" stroke-width="1.8"/>
-      <use xlink:href="#hooks" x="13" y="-25"/>
-      <use xlink:href="#hooks" x="8" y="-15"/>
-      <use xlink:href="#hooks" x="3" y="-5"/>
-    </g>
-    <use xlink:href="#soft" x="190" y="45"/>
-    <use xlink:href="#soft" x="52" y="120"/>
-    <g transform="translate(148 101)">
-      <use xlink:href="#hooks" transform="translate(0 5) scale(1 -1)"/>
-      <path d="M0 0h144l16-30H16Z" fill="#FF9B71" stroke="#153449" stroke-width="1.8"/>
-      <path d="M0 0h144l16-30v5L144 5H0Z" fill="#CC5B3F" stroke="#153449" stroke-width="1.8"/>
-      <path d="M5-3h136M18-27h136" stroke="#9D412D" stroke-width="1.8" stroke-dasharray="4 3"/>
-      <path d="M48 0l16-30" fill="none" stroke="#153449" stroke-dasharray="4 3" stroke-width="1.5"/>
-    </g>
-    <path d="M148 102v48M196 102v48M119 141h29m48 0h29" fill="none" stroke="#1C62A4" stroke-width="2"/>
-    <path d="M148 141l-10-5v10ZM196 141l10-5v10Z" fill="#1C62A4"/>
-    <text font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#1C62A4" x="172" y="148">2 cm</text>
-    <path d="M275 88V57m-9 10 9-10 9 10" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none"/>
-    <path d="M275 88V57m-9 10 9-10 9 10" stroke="#066E69" stroke-width="4" stroke-linecap="round" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" stroke-linecap="round" stroke-linejoin="round">
+  <title>Four strips, two with hooks and two with loops</title>
+  <path d="M14 84h296l32 -62h-296Z" fill="#FFAD86" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M14 84h296l32 -62v9l-32 62h-296Z" fill="#CC5B3F" stroke="#9C2F22" stroke-width="1.6"/>
+  <g transform="translate(50.05 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(68.55 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(87.05 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(105.55 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(124.05 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(142.55 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(161.05 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(179.55 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(198.05 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(216.55 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(235.05 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(253.55 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(272.05 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(290.55 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(309.05 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(327.55 32.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(42.05 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(60.55 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(79.05 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(97.55 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(116.05 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(134.55 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(153.05 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(171.55 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(190.05 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(208.55 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(227.05 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(245.55 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(264.05 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(282.55 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(301.05 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(319.55 47.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(34.05 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(52.55 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(71.05 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(89.55 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(108.05 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(126.55 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(145.05 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(163.55 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(182.05 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(200.55 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(219.05 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(237.55 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(256.05 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(274.55 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(293.05 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(311.55 63.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(26.05 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(44.55 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(63.05 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(81.55 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(100.05 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(118.55 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(137.05 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(155.55 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(174.05 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(192.55 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(211.05 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(229.55 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(248.05 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(266.55 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(285.05 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(303.55 78.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <path d="M378 84h296l32 -62h-296Z" fill="#7FD8D0" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M378 84h296l32 -62v9l-32 62h-296Z" fill="#087D79" stroke="#0B5A55" stroke-width="1.6"/>
+  <g transform="translate(414.05 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(432.55 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(451.05 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(469.55 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(488.05 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(506.55 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(525.05 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(543.55 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(562.05 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(580.55 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(599.05 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(617.55 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(636.05 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(654.55 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(673.05 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(691.55 32.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(406.05 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(424.55 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(443.05 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(461.55 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(480.05 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(498.55 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(517.05 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(535.55 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(554.05 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(572.55 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(591.05 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(609.55 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(628.05 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(646.55 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(665.05 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(683.55 47.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(398.05 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(416.55 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(435.05 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(453.55 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(472.05 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(490.55 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(509.05 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(527.55 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(546.05 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(564.55 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(583.05 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(601.55 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(620.05 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(638.55 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(657.05 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(675.55 63.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(390.05 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(408.55 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(427.05 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(445.55 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(464.05 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(482.55 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(501.05 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(519.55 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(538.05 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(556.55 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(575.05 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(593.55 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(612.05 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(630.55 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(649.05 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(667.55 78.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <path d="M14 200h296l32 -62h-296Z" fill="#7FD8D0" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M14 200h296l32 -62v9l-32 62h-296Z" fill="#087D79" stroke="#0B5A55" stroke-width="1.6"/>
+  <g transform="translate(50.05 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(68.55 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(87.05 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(105.55 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(124.05 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(142.55 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(161.05 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(179.55 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(198.05 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(216.55 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(235.05 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(253.55 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(272.05 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(290.55 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(309.05 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(327.55 148.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(42.05 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(60.55 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(79.05 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(97.55 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(116.05 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(134.55 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(153.05 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(171.55 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(190.05 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(208.55 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(227.05 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(245.55 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(264.05 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(282.55 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(301.05 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(319.55 163.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(34.05 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(52.55 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(71.05 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(89.55 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(108.05 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(126.55 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(145.05 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(163.55 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(182.05 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(200.55 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(219.05 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(237.55 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(256.05 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(274.55 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(293.05 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(311.55 179.075) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(26.05 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(44.55 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(63.05 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(81.55 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(100.05 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(118.55 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(137.05 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(155.55 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(174.05 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(192.55 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(211.05 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(229.55 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(248.05 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(266.55 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(285.05 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g transform="translate(303.55 194.575) scale(1.45)">
+    <path d="M-3.6 0V-7a3.6 3.6 0 0 1 7.2 0V0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <path d="M378 200h296l32 -62h-296Z" fill="#FFAD86" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M378 200h296l32 -62v9l-32 62h-296Z" fill="#CC5B3F" stroke="#9C2F22" stroke-width="1.6"/>
+  <g transform="translate(414.05 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(432.55 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(451.05 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(469.55 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(488.05 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(506.55 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(525.05 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(543.55 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(562.05 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(580.55 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(599.05 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(617.55 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(636.05 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(654.55 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(673.05 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(691.55 148.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(406.05 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(424.55 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(443.05 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(461.55 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(480.05 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(498.55 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(517.05 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(535.55 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(554.05 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(572.55 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(591.05 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(609.55 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(628.05 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(646.55 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(665.05 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(683.55 163.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(398.05 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(416.55 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(435.05 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(453.55 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(472.05 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(490.55 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(509.05 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(527.55 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(546.05 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(564.55 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(583.05 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(601.55 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(620.05 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(638.55 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(657.05 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(675.55 179.075) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(390.05 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(408.55 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(427.05 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(445.55 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(464.05 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(482.55 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(501.05 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(519.55 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(538.05 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(556.55 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(575.05 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(593.55 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(612.05 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(630.55 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(649.05 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g transform="translate(667.55 194.575) scale(1.45)">
+    <path d="M-3 0V-8a3.2 3.2 0 0 1 6.4 0v2" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+  <g data-role="dimension">
+    <path d="M14 232L310 232M14 226L14 238M310 226L310 238" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="162" y="274" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">6 cm</text>
   </g>
 </svg>

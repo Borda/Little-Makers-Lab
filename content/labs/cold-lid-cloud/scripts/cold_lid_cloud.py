@@ -27,12 +27,11 @@ def _close(label, measured, expected, tolerance=0.01):
         raise ValueError(f"{label}: measured {measured:.3f} cm, expected {expected:g} cm")
 
 
-def _clear(name, tint, roughness, ior=1.5, weight=1.0):
-    """Make a transparent finish for glass, water or a plastic bag."""
+def _clear(name, tint, roughness, alpha):
+    """Make a see-through finish for glass, water, ice or a plastic bag."""
     finish = material(name, tint, (1, 1, 1), 0, roughness)
     shader = finish.node_tree.nodes.get("Principled BSDF")
-    shader.inputs["Transmission Weight"].default_value = weight
-    shader.inputs["IOR"].default_value = ior
+    shader.inputs["Alpha"].default_value = alpha
     return finish
 
 
@@ -57,7 +56,7 @@ def _tray(d):
     (length, width), wall, rim = d["tray"], d["tray_wall"], d["tray_rim"]
     if d["lid_radius"] > min(length, width) / 2 - wall:
         raise ValueError("The lid must fit inside the tray rim")
-    steel = material("Enamel tray", (0.86, 0.88, 0.9), (8, 8, 8), 0.002, 0.35)
+    steel = material("Enamel tray", (0.05, 0.24, 0.30), (8, 8, 8), 0.002, 0.35)
     box("Tray floor", (0, 0, d["tray_floor"] / 2), (length, width, d["tray_floor"]), steel, 0.1)
     for sign in (-1, 1):
         box("Tray rim", (sign * (length - wall) / 2, 0, rim / 2), (wall, width, rim), steel, 0.2)
@@ -68,7 +67,7 @@ def _tray(d):
 def _bowl_and_water(d, floor):
     """Stand the bowl on the tray, pour the water and return the rim height, water height and inner radius."""
     rt, rb, h, w, base = (d[k] for k in ("bowl_top", "bowl_base", "bowl_height", "bowl_wall", "bowl_floor"))
-    glass = _clear("Bowl glass", (0.9, 0.96, 0.98), 0.04)
+    glass = _clear("Bowl glass", (0.30, 0.52, 0.62), 0.04, 0.30)
     bowl = _revolve(
         "Clear bowl",
         [(rb + w, floor), (rt + w, floor + h), (rt, floor + h), (rb, floor + base)],
@@ -85,7 +84,7 @@ def _bowl_and_water(d, floor):
     depth = d["water_depth"]
     low, high = floor + base, floor + base + depth
     r0, r1 = inner(low), inner(high)
-    water = _clear("Lukewarm water", (0.45, 0.74, 0.92), 0.05, 1.33, 0.55)
+    water = _clear("Lukewarm water", (0.06, 0.36, 0.72), 0.05, 0.85)
     pool = _revolve("Water", [(r0 - 0.02, low + 0.01), (r1 - 0.02, high)], water, ((0, True), (1, False)))
     (x0, x1), _, (z0, z1) = mesh_bounds(pool)
     _close("Water surface across", x1 - x0, 2 * (r1 - 0.02))
@@ -114,7 +113,7 @@ def _lid(d, rim_z, water_z, inner):
 
     radii = [0.4 + (big - 0.4) * i / 24 for i in range(25)]
     profile = [(r, under(r)) for r in radii] + [(r, top(r)) for r in reversed(radii)]
-    lid = _revolve("Glass lid", profile, _clear("Lid glass", (0.88, 0.95, 0.97), 0.03), ((0, True), (49, False)))
+    lid = _revolve("Glass lid", profile, _clear("Lid glass", (0.45, 0.64, 0.72), 0.03, 0.10), ((0, True), (49, False)))
     (x0, x1), _, _ = mesh_bounds(lid)
     _close("Lid across", x1 - x0, 2 * big)
     _close("Lid on the rim", under(contact), rim_z)
@@ -147,7 +146,7 @@ def _ice_bag(d, top, sphere):
         raise ValueError("The bag would slide off the lid")
     if radius > d["bowl_top"] - 2:
         raise ValueError("Keep the bag inside the bowl rim so the lid stays balanced")
-    ice = _clear("Ice", (0.86, 0.94, 1.0), 0.12, 1.31)
+    ice = _clear("Ice", (0.45, 0.74, 0.94), 0.12, 0.85)
     for k in range(count):
         angle = tau * k / count
         part = box("Ice cube", (ring * cos(angle), ring * sin(angle), top(ring) + cube / 2), (cube,) * 3, ice, 0.35)
@@ -157,9 +156,11 @@ def _ice_bag(d, top, sphere):
     bag = bpy.context.object
     bag.name = "Freezer bag"
     bag.scale = (radius, radius, d["bag_height"] / 2)
-    bag.data.materials.append(_clear("Freezer bag film", (0.96, 0.98, 1.0), 0.55, 1.4, 0.3))
+    bag.data.materials.append(_clear("Freezer bag film", (0.92, 0.96, 1.0), 0.2, 0.10))
     for face in bag.data.polygons:
         face.use_smooth = True
+    seal = material("Blue zip", (0.05, 0.3, 0.75), (4, 4, 4), 0.001, 0.4)
+    box("Zip seal", (radius + 0.3, 0, centre), (0.9, 5, 0.25), seal, 0.08)
     bag_top = centre + d["bag_height"] / 2
     if top(ring) + cube > bag_top - 0.1:
         raise ValueError("The bag must close over the ice")

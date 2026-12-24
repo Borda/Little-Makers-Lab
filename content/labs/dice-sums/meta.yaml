@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: dice-sums
 views:
   preview: { position: [-4, -26, 43], target: [0, 0, 0.3], scale: 41, size: [1440, 880] }
   lab: { position: [-3, -23, 48], target: [0, 0, 0.3], scale: 41, size: [1440, 720] }
 minutes: 20
 age: 7–12
+next: dice-without-champion
 difficulty: medium
 verification: geometry
 layout: card

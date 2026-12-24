@@ -1,76 +1,96 @@
 title: Two-condition paper lock
-subtitle: 🔮 Predict – Is moving one bolt enough to let the key through?
-young_task: Are you 4–6? Slide one bolt to the number an older sibling shows you.
+subtitle: 🔮 Predict – Two bolts can be set in four ways. In how many of them does the key go through?
+young_task: A younger friend slides one bolt to the number you call out.
 materials:
   - item: 📄 1 template
     detail: "printed on A4 light card at 1 : 1 scale"
-    alternative: printer paper mounted on card with a glue stick
-  - item: 🟨 4 short strips of tape
+    alternative: printer paper mounted on light card with a glue stick
+  - item: 🟨 Sticky tape
+    detail: 4 strips, 3 cm each
 tools:
-  - item: 📚 2 stable books of equal height
-    detail: covers at least 5 × 13 cm, height at least 3 cm
+  - item: 📚 2 books of equal height
+    detail: covers at least 7 × 14 cm, height at least 3 cm
   - item: ✂️ Scissors
-  - item: 📏 Ruler and pencil
-  - item: 🧑 For the adult
-    detail: cutting mat and craft knife
-help: Cut the three enclosed windows. Supervise scissor use.
-safe: Cut on the mat and put the knife away straight away. Set the books flat in the middle of the table.
+  - item: 📏 Ruler
+  - item: ✏️ Pencil
+  - item: 🔪 Craft knife and cutting mat
+    detail: for the adult only
+help: Cut the three inner windows with the knife on the cutting mat. The window is 24 mm wide in part M and 18 mm in parts A and B.
+safe: Put the knife away straight away. Supervise scissor use.
 pages:
-  - [🛠️ Assemble the lock, "Follow the letters M, A, B and K. Each marks one part."]
+  - [🛠️ Make the lock parts, "Follow the letters M, A, B and K. Each marks one part."]
+  - [Assemble the lock, "Tape holds the mat M. Bolts A and B lie loose so that they can slide."]
 steps:
   - [
-      ✂️ Cut out four pieces,
-      "Measure the 5 × 5 cm check square on the template. Cut the mat M, bolts A and B, and key K along the outer red lines. 🧑 Point out the three inner squares for an adult to cut.",
+      ✂️ Cut out four parts,
+      "Measure the square on the template. Are its sides 5 cm? Then cut out the mat M, bolts A and B, and key K. Cut along the outer red lines. Leave the small squares inside alone.",
     ]
   - [
-      📚 Tape down the mat,
-      "Set the books flat at the same height. Leave a 4 cm gap between them. Tape the four corners of mat M to the books. The window must be in the middle of the gap.",
+      🧑 Get the windows cut,
+      "🧑 Show an adult the small red square in parts M, A and B. The adult cuts the squares out. Take the parts back once the knife is put away.",
     ]
   - [
-      ✅ Add the two bolts,
-      "Lay A across the mat along the horizontal line. Lay B on top along the vertical line. Keep the letters facing up. Slide A left and right and B backwards and forwards. Line up the arrow on each bolt with mark 1 or 2.",
+      📚 Line up the books,
+      "Lay both books flat side by side in the middle of the table. Place the ruler against their near ends, with zero at the edge of one book, and hold it. Slide the other book until the gap measures 4 cm.",
+    ]
+  - [
+      🟨 Tape down the mat,
+      "Put the ruler away. Cut four strips of tape, 3 cm each. Lay the mat M on the books so that its letter stands upright and its window is in the middle of the gap. Tape each corner to a book.",
+    ]
+  - [
+      ⬇️ Lay both bolts,
+      "Lay bolt A on the mat along the line that runs from book to book. Lay bolt B across it along the line that runs towards you. Letters and arrows face up. Both letters stand upright.",
+    ]
+  - [
+      Slide the bolts,
+      "Hold bolt B with one finger. With your other hand, slide bolt A until its arrow points to mark 2. Then bring it back to 1. Now hold A and slide B the same way.",
     ]
 tips:
-  - "Check • The centre lines on A and B still cross over the window in M when you slide the bolts."
+  - "Turn the paper as you cut. Keep the hand with the scissors in place."
+  - "The lines on bolts A and B always cross above the window in the mat, even when you slide the bolts."
 run: 🧪 Test every setting
-runsub: "First predict which pairs of numbers let the paper key through. Choose what the lock guards."
+runsub: "Make up what your lock guards. Treasure? Biscuits? A secret message?"
 trial_steps:
   - [
-      Set up the first pair,
-      "Line up arrows A and B with their marks numbered 1. Hold the edge of the top bolt with a finger to keep it still. Use your other hand to hold the key tip down, broad side along the line on A, directly above the crossing.",
+      ✏️ Guess and set,
+      "The table below has four settings. Write a small guess in the corner of each box, + goes through or × does not. Then line up the arrow on A and the arrow on B with their marks 1.",
     ]
   - [
       ⬇️ Lower the key,
-      "Lower the key tip straight down over window M. It passed if the black line came down to the top bolt. Pull it out and slide B to 2. Then set A to 2 and try both settings of B again.",
+      "Hold the end of bolt B with a finger. Grip key K by its wide end, tip down, flat along bolt A. Lower it straight down where the lines cross. Does the wide end lie on the bolt? Write +. Does the key stand on its tip? Write ×.",
     ]
 log: When does the key pass?
-measure: "Try three times at each pair of settings. Write + if the key passed or × if it stopped. Align the arrows with the marks before each attempt. Add up the passes in each row on the right and compare with your prediction."
-columns: [Setting A, B at setting 1, B at setting 2, Passes in total]
-stop: "Stop pushing if the key stops. If it bends or the bolts shift away from their marks, realign the parts and repeat the trial."
+measure: "Try each setting three times. Line up the arrows with the marks before each try. Then slide B to 2. Finally set A to 2 and try both positions of B again. On the right, add up the + in the row and compare them with your guess."
+columns: [Arrow on A, Arrow on B at 1, Arrow on B at 2, Times it passed]
+stop: "Do not push when the key stops. Straighten a bent key first."
 science: 💡 Understand the rule “and”
-explain: "Which bolt stopped the key? It can go through only when the hole in bolt A and the hole in bolt B are both over the window in M. Moving just one bolt can cover the path. This is the rule called “and”."
+explain: "Which bolt stopped the key? The key always heads down through the same spot. A bolt that has moved puts solid paper there instead of its window, so the key rests on it. One such bolt is enough. The key goes through only when bolt A and bolt B both have their window above the mat window. Did your guess come true? A garden light with a sensor waits in the same way, for the dark and for movement."
 fix: If the test snags
 checks:
   - [
       The mat sags,
-      "Tape its corners back onto the flat book covers. Leave the gap at 4 cm with the window over its centre.",
+      "Peel off the loose corners. Pull the mat flat and tape it to the books again. The gap should be 4 cm.",
     ]
   - [
-      The key catches an edge,
-      "Pull the key out and straighten it. Realign both bolts with their lines and guide the key straight down where the lines cross.",
+      The key jams at a slant,
+      "Pull the key out and straighten it. Line up the arrows with the marks and lower the key straight down.",
     ]
 tasks: 🚀 Improve the lock
-improve: "Think of a situation where two conditions both have to be met."
+improve: "Think of something at home where two things must also be true at once."
 challenges:
-  - "Let someone try a pair of numbers. Call out whether the key reaches its line."
-  - "Start with an open lock and move only A. How many fewer passes do you get out of three?"
-  - "Predict passes after moving only B. Start from the open pair three times and leave the key free to stop."
-legend: "M mat / A and B bolts / K key / Cut the red lines with scissors or ask an adult to cut the windows."
+  child: "Swap the layers, B below and A on top. Try all four settings. How different is the number of settings that let the key through?"
+  teen: "Set the bolts so that the key goes through. Guess how many mm you can move A before the key stops. Slide it 1 mm at a time and test."
+easier: Leave bolt A at mark 1. Try only the two positions of bolt B.
+next: Here both conditions had to be met. What if one is enough for a ticket?
+legend: "M mat / A and B bolts / K key / Cut the outer red lines. An adult cuts out the small squares."
 everyday_title: Garden light with a sensor
-everyday: Some garden lights come on only when it is dark and their sensor detects movement. Can you spot the sensor on one?
+everyday: Some garden lights come on only when it is dark and the sensor also detects movement. Try to find the sensor on such a light.
 checkpoints:
-  - Check that no loose bits of paper hang into the windows.
-  - Look down through the window. You should see the tabletop.
-  - When you slide A, the arrow on B should stay by the same mark.
-trial_hint: After each set of three, mark any setting with both + and × so you can see where the attempts gave different results.
-principle_hint: Follow the key's straight path down in both pictures. Which bolt gets in the way when one window moves?
+  - You have four parts in front of you, marked M, A, B and K.
+  - You can see the table through every window. No paper sticks into it.
+  - The gap measures 4 cm at both ends of the books.
+  - Look from above. Through the window in mat M you see only the table.
+  - The arrow on A and the arrow on B point to the numbered marks.
+  - When you slide A, the arrow on B stays at the same mark.
+trial_hint: Does one box hold both + and ×? The bolts probably slipped. Line up the arrows and try that box again.
+principle_hint: Follow the key on its way down. What stands in its way in the second picture?

@@ -17,7 +17,7 @@ COLOURS = {
     "gold": (0.79, 0.51, 0.14),
     "green": (0.24, 0.39, 0.17),
     "brown": (0.54, 0.28, 0.16),
-    "pale": (0.82, 0.78, 0.62),
+    "pale": (0.95, 0.94, 0.90),
 }
 DIGIT_STROKES = {
     "1": [[(-0.19, 0.18), (0, 0.36), (0, -0.37)], [(-0.22, -0.37), (0.22, -0.37)]],
@@ -105,11 +105,11 @@ def assemble() -> None:
             ):
                 raise ValueError(f"{side} band {number} does not meet its neighbour or fit the sheet")
             marks = [
-                _draw(f"{side} {number}", DIGIT_STROKES[str(number)], centre + 2.8 * sign, y, thickness + 0.034, ink)
+                _draw(f"{side} {number}", DIGIT_STROKES[str(number)], centre + 1.5 * sign, y, thickness + 0.034, ink)
             ]
             if fossil:
                 fossils.append(fossil)
-                marks.append(_draw(f"{side} {fossil}", FOSSILS[fossil], centre - 0.3 * sign, y, thickness + 0.034, ink))
+                marks.append(_draw(f"{side} {fossil}", FOSSILS[fossil], centre - 0.9 * sign, y, thickness + 0.034, ink))
             bpy.context.view_layer.update()
             for mark in marks:
                 mx0, mx1 = _bounds(mark, 0)

@@ -1,15 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <path d="M29 166h126L92 57Z" fill="#ffeac5" stroke="#6b5544" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M29 166a126 126 0 0 1 77-116M155 166A126 126 0 0 0 74 51" fill="none" stroke="#2b6795" stroke-width="3" stroke-dasharray="7 5"/>
-  <path d="M29 181v15m126-15v15M29 190h126" fill="none" stroke="#2b6795" stroke-width="3"/>
-  <text x="92" y="213" fill="#203849" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" text-anchor="middle">6 cm</text>
-  <path d="M169 119h39m-9-9 9 9-9 9" fill="none" stroke="#2b6795" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g stroke="#365058" stroke-width="3" stroke-linejoin="round">
-    <path d="M224 83h47l-24-41Z" fill="#dd805c"/>
-    <path d="M279 83h47l-24-41Z" fill="#4a979b"/>
-    <path d="M334 83h47l-24-41Z" fill="#dd805c"/>
-    <path d="M224 166h47l-24-41Z" fill="#4a979b"/>
-    <path d="M279 166h47l-24-41Z" fill="#dd805c"/>
-    <path d="M334 166h47l-24-41Z" fill="#4a979b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Six equal triangles and one strip</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <path d="M144.9 68.8A112 112 0 0 0 104.6 45.5" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M147.4 45.5A112 112 0 0 0 107.1 68.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M70.00 152.00L182.00 152.00L126.00 55.01Z" fill="#DD805C" stroke="#9C2F22" stroke-width="2.5"/>
+  <circle cx="126" cy="75.0052" r="2.6" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <g data-role="dimension">
+    <path d="M70 166L182 166M70 160L70 172M182 160L182 172" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="126" y="198" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">8 cm</text>
   </g>
+  <text data-role="count" x="42" y="112" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6×</text>
+  <rect x="246" y="14" width="44" height="147" rx="0" fill="#FFF2D6" stroke="#8F4A26" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M304 14L304 161M310 14L298 14M310 161L298 161" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="311" y="98" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M246 174L290 174M246 168L246 180M290 168L290 180" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="268" y="207" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+  </g>
+  <text data-role="count" x="219" y="112" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1×</text>
 </svg>

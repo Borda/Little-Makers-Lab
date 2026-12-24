@@ -1,8 +1,8 @@
 """Model three closed envelopes with two loose cards and check the card count that the game relies on.
 
 Purpose: Check that 20 cards cut from one A4 sheet fit the envelopes and that every total names one hidden share.
-Scope: Work in centimetres from the prepared geometry. The envelopes stand upright in a row with the flap
-    towards the player. Each holds the same number of flat cards. The two loose cards lie in front.
+Scope: Work in centimetres from the prepared geometry. The envelopes lie in a row with the flap at the
+    far edge. Each holds the same number of flat cards. The two loose cards lie in front.
     The check tests the arithmetic of the game for every allowed share. It does not simulate a friend's guess.
 Usage: Run make model envelope-unknown or make render envelope-unknown from the project root.
 Outputs: Print the cutting grid, the card fit, the stack thickness and the totals for each allowed share.
@@ -49,21 +49,16 @@ def _check_totals(d, total):
     if len(set(totals.values())) != len(totals):
         raise ValueError("Two shares must not give the same total")
     print("Totals with 3 envelopes and 2 loose cards: " + ", ".join(f"{s} each gives {c}" for s, c in totals.items()))
-    extra = {s: d["extra_envelopes"] * s + d["extra_loose"] for s in range(d["share_min"], d["share_max"] + 1)}
-    fits = {s: count for s, count in extra.items() if count <= total}
-    if not fits or len(set(fits.values())) != len(fits):
-        raise ValueError("The four-envelope challenge needs a share that fits and gives its own total")
-    print("Challenge with 4 envelopes and 3 loose cards: " + ", ".join(f"{s} each gives {c}" for s, c in fits.items()))
 
 
 def _envelope(d, centre_x, surface, flap, stack):
-    """Stand one closed envelope on the table with the flap towards the player and the cards bulging it."""
+    """Lay one closed envelope on the table with the flap at the far edge and the cards bulging it."""
     thickness = 2 * d["paper"] + stack * d["paper"]
     w, h = d["envelope_width"], d["envelope_height"]
     body = box("Envelope", (centre_x, 0, thickness / 2), (w, h, thickness), surface, 0.01)
     top = thickness + 0.004
     depth = d["flap_depth"]
-    vertices = [(centre_x - w / 2, -h / 2, top), (centre_x + w / 2, -h / 2, top), (centre_x, -h / 2 + depth, top)]
+    vertices = [(centre_x - w / 2, h / 2, top), (centre_x, h / 2 - depth, top), (centre_x + w / 2, h / 2, top)]
     mesh_object("Flap", vertices, [(0, 1, 2)], flap)
     check_length("Envelope width", round(mesh_bounds(body)[0][1] - mesh_bounds(body)[0][0], 4), w)
     return body, thickness
@@ -105,7 +100,7 @@ def assemble() -> None:
     ink = material("Pencil", (0.95, 0.72, 0.12), (10, 10, 10), 0.002, 0.4)
     pencil = box(
         "Pencil",
-        (9.5, front + 0.5, d["pencil_radius"]),
+        (14, front, d["pencil_radius"]),
         (d["pencil_length"], d["pencil_radius"] * 2, d["pencil_radius"] * 2),
         ink,
         0.12,

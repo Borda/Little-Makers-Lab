@@ -1,48 +1,72 @@
 title: Závěsný most
-question: 🔮 Odhadni – Jak se po přitažení provázků změní pokles lávky?
+question: 🔮 Odhadni – Kam se lávka pohne, když provázky v mezeře zkrátíš o 1 cm?
 materials:
-  - item: 📦 Karton 10 × 6 cm a 🟨 páska
-  - item: 🧶 2 pevné provázky po 35 cm
+  - item: 📦 Tenký karton
+    detail: asi 20 × 10 cm
+    alternative: krabička od vloček
+  - item: 📄 Šablona na papíře A4
+  - item: 🧶 2 tenké měkké provázky
+    detail: po 35 cm
+  - item: 🟨 Páska a 🟩 lepicí tyčinka
 tools:
   - item: 📚 Dva stejně vysoké stohy knih
     detail: asi 9 cm
-  - item: 🧱 Pěnová kostka, 📏 pravítko, ✏️ tužka a ✂️ nůžky
+  - item: 📚 2 těžší knihy navrch
+  - item: 🧱 Kostka
+    detail: asi 3 cm
+  - item: 📏 Pravítko, ✂️ nůžky a 🖊️ fix
 steps:
-  - 📏 Na stole nech mezi stohy 20 cm. Přilep dva provázky 6 cm od sebe tak, aby měly mezi stohy 23 cm.
-  - Zavěs lávku 2 cm pod provázky na čtyři poutka z pásky. Tipni pokles. Vyber, co lávka spojí.
-  - 🧑 Dospělý drží pravítko svisle. Dej kostku doprostřed. Změř od stolu výšku stohu a výšku lávky. Rozdíl je pokles.
-  - ✅ Zapiš výsledek. Sundej kostku. Na obou stranách přelep konce o 5 mm dál od mezery. Zkus to dvakrát.
-rows: [Délka v mezeře, Můj tip (cm), Pokles (cm)]
+  - ✂️ Lávku a měřítko ze šablony nalep na karton. Všechny díly vystřihni.
+  - Přilep závěsy pod lávku. Udělej na provázcích tečky a připevni je k závěsům.
+  - 📏 Mezi stohy nech 20 cm. Vnější tečky dej na hrany. Konce provázků zatiž knihami.
+  - ✅ Tipni výšku. Dej kostku doprostřed a změř výšku lávky od stolu. Pak zkus prostřední a vnitřní tečky. Když se kniha posune, přestaň.
+rows: [Mezi tečkami, Můj tip (cm), Výška (cm)]
 variants: [23 cm, 22 cm, 21 cm]
-reason: Kratší provázek se mezi stohy prověsí méně, takže lávka pod kostkou klesne míň. Čím méně se lano mostu prověsí, tím víc se napíná.
-help: Držte pravítko svisle. Při posunu knih či pásky zastavte.
+reason: Kratší provázek má méně délky navíc, a tak se prověsí méně. Lávku proto drží výš. Vyšel ti tip? Najdi šňůru na prádlo. Kde visí nejníž?
+help: Zkontrolujte, že stohy stojí pevně. Při posunu knih pokus zastavte.
 challenges:
-  - Prstem ukaž, kde podle tebe skončí lávka s nákladem.
-  - O kolik cm se liší výška se stejnou kostkou ve dvou nastaveních?
-  - Tipni, při kterém napnutí kostka spustí lávku níž. V každém nastavení měř s kostkou i bez ní. Mezeru neměň.
+  child: O kolik mm se výška změní, když kostku sundáš?
+  teen: Zvol si vlastní tečky mezi 21 a 23 cm. Tipni výšku a ověř ji.
+easier: Mladší pomocník pokládá kostku a ukazuje, kam se lávka pohnula.
+next: Tady provázky držely lávku shora. Podepřou i stolek?
 how: 🛠️ Zavěs lávku
-why: 💡 Pochop pokles
-test: 🧪 Změř pokles
+why: 💡 Pochop, co drží lávku
+test: 🧪 Změř výšku lávky
 improve: 🚀 Vylepši most
 gap: Mezera mezi stohy
 
 construction:
   - [
-      "Připrav lávku a břehy",
-      "Připrav karton 10 × 6 cm a dva provázky po 35 cm. Na rovném stole postav stejně vysoké stohy knih, asi 9 cm vysoké. Mezi hranami nech 20 cm.",
+      "Nalep a vystřihni díly",
+      "Vystřihni lávku a měřítko nahrubo a nalep je na tenký karton. Pak je vystřihni přesně po čáře. Dva dlouhé závěsy nech jen z papíru. 💡 Bez tiskárny. Narýsuj lávku 12 × 8 cm a v půlce obou delších stran udělej modrou značku. Závěsy mají 150 × 22 mm a ohyby 15 a 35 mm od obou konců. Přilep je 1 cm od konců lávky. Měř pravítkem s nulou na kraji.",
     ]
   - [
-      "Přilep dva provázky",
-      "Na obou provázcích vyznač úsek 23 cm. Značky polož na vnitřní hrany stohů a konce přelep na knihách. Provázky veď vedle sebe 6 cm od sebe.",
+      "Přilep závěsy pod lávku",
+      "Ohni závěsy na všech čárkách a zase je narovnej. Polož je na stůl vedle sebe. Zelený střed natři lepidlem. Lávku polož navrch prkny nahoru. Její kraje patří na ohyby a tyrkysové značky nad závěsy.",
     ]
   - [
-      "Přehni pásku přes lanko",
-      "Přehni proužek pásky přes provázek. Konce zasuň pod okraj kartonu a přitiskni zespodu. Poutko nastav tak, aby lávka visela 2 cm pod provázkem.",
+      "Udělej na provázcích tečky",
+      "Přelož provázek napůl a polož ho na červenou čáru v šabloně. Fixem udělej tečku na ohybu. Pak označ obě poloviny provázku na třech místech. Totéž udělej s druhým provázkem.",
     ]
   - [
-      "Srovnej čtyři poutka",
-      "Přidej další tři stejná poutka. Po obou dlouhých stranách je umísti asi 2 cm od krátkých konců lávky. Ověř, že lávka visí vodorovně mezi knihami.",
+      "Přilep provázky k závěsům",
+      "Polož provázek na oba vnější ohyby. Tečka z ohybu patří k modré značce lávky. Přehni konec papíru přes provázek k lávce a přilep ho páskou. Druhý provázek připevni na druhé straně.",
     ]
-craft_title: Provázky, poutka a měřítko
+  - [
+      "Zavěs lávku mezi knihy",
+      "Postav dva stohy 20 cm od sebe. Vlevo polož oba provázky na stoh, vnější tečky přesně na hranu. Přidrž je dlaní a konce zatiž knihou. Stejně upevni pravou stranu. Lávka visí rovně a nedotýká se stolu.",
+    ]
+  - [
+      "Změř výšku lávky",
+      "Polož kostku na bílý čtverec. Počkej, až se lávka přestane houpat. Postav měřítko nulou na stůl těsně ke konci lávky. Přečti číslo u jejího horního okraje a zapiš ho.",
+    ]
+  - [
+      "Zkrať oba provázky",
+      "Sundej kostku. Odlož levou horní knihu. Provázky posuň jeden po druhém, až na hraně leží další tečky. Přidrž je dlaní a knihu vrať. Totéž udělej vpravo. Mezera zůstává 20 cm. Znovu tipni a změř.",
+    ]
+checks:
+  - ["Lávka visí šikmo", "Srovnej tečky. Na všech čtyřech místech musí na hraně ležet stejná tečka."]
+  - ["Lávka leží na stole", "Zkontroluj tečky na hranách. Pak přidej pod oba stohy stejně silnou knihu."]
+craft_title: Lávka, závěsy a měřítko
 craft_link: Šablona
-craft_hint: Provázek přelož napůl. Ohyb dej na levý konec každé čáry. Označ obě vlákna vpravo. Podle proužků odměř pásku. Přehni ji uprostřed. Zbývají dva konce po 1 cm.
+craft_hint: Lávku a měřítko nalep na karton. Závěsy ohni na čárkách. Provázek přelož napůl, ohyb polož na levou tečku a označ obě poloviny. Tečky pak budou 23, 22 a 21 cm od sebe.

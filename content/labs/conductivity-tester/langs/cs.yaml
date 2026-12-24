@@ -1,28 +1,29 @@
 title: Zkoušečka vodivosti
-question: 🔮 Odhadni – Která lžička vede proud?
+question: 🔮 Odhadni – Co rozsvítí žárovku?
 materials:
   - item: 📄 1 list papíru
     alternative: rub letáku
   - item: 🔋 1 baterie AA
-    detail: 1,5 V, jen ke stavebnici
+    detail: 1,5 V, vkládá ji jen dospělý
 tools:
   - item: 🥄 Kovová a plastová lžička
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka a pravítko
   - item: 🔆 Půjčená sada
-    detail: jištěný držák AA, žárovka 1,5 V, 3 izolované svorkové vodiče
+    detail: jištěný držák AA, žárovka 1,5 V v objímce, 3 izolované svorkové vodiče
 steps:
-  - "Vyber lžičku a tipni. Sleduj + přes žárovku k −."
-  - 🧑 Ukaž dospělému kovové držadlo (A). Dospělý připne obě svorky a na chvíli vloží AA. Sleduj žárovku.
-  - 🧑 Dospělý vyjme AA a připne svorky na plastové držadlo (B). Na chvíli vloží AA. V C nechá svorky od sebe.
-  - ✅ Zapiš světlo či tmu. Bez stavebnice zakresli možnou cestu.
-rows: [V mezeře, Můj tip, Světlo]
+  - "Tipni u A, B i C světlo, nebo tmu. Zapiš tipy do tabulky."
+  - "Držák AA je prázdný. Polož ke svorkám kovovou lžičku (A). Ukaž na držadle dvě místa 5 cm od sebe."
+  - "🧑 Dospělý tam připne svorky, krátce vloží AA a zase ji vyndá. Jen sleduj žárovku a zapiš výsledek."
+  - "✅ Opakuj kroky 2 a 3 s plastem (B). Pak zkuste svorky 5 cm od sebe bez lžičky (C). Porovnej zápis s tipy."
+rows: [V mezeře, Můj tip, Výsledek]
 variants: [A · Kov, B · Plast, C · Nic]
-reason: Proud musí projít z jedné svorky do druhé. Holý kov ho pustí, a proto žárovka svítí. Plast a prázdná mezera ho nepustí. Proto je drát v kabelu z kovu a obal z plastu.
-help: Zapojte sami na suchu, bez zásuvky. Žárovka v obvodu. AA jen krátce, ven před změnou. Při vadě či zahřátí stop.
+reason: Kov propustí proud z jedné svorky do druhé, a tak se žárovka rozsvítí. Plast i prázdná mezera mu cestu přeruší, a tak je tma. Vyšel ti tip? Kabel má proto uvnitř kov a na povrchu plast.
+help: Sadu zapojte předem podle stavby, na suchu, bez zásuvky. Póly spojte jen přes žárovku. AA krátce, před změnou ven. Při vadě či zahřátí stop.
 challenges:
-  - "Ohlas světlo či tmu."
-  - "Srovnej plast s mezerou."
-  - "Tipni spoj z alobalu. Ověř ho tužkou."
+  child: "Ukaž na kovu místa 2 cm a pak 8 cm od sebe. Porovnej světlo."
+  teen: "Dej na kov pod jednu svorku proužek papíru. Tipni a ověř."
+easier: Mladší pomocník u každého pokusu ohlásí, jestli je světlo, nebo tma.
+next: Už víš, co proud pustí. Pošli ho teď přes dvě žárovky!
 how: 🛠️ Připrav zkoušečku
 why: 💡 Pochop vodivost
 test: 🧪 Porovnej tři pokusy
@@ -30,18 +31,20 @@ improve: 🚀 Vylepši zkoušku
 gap: Zkoušky
 construction:
   - [
-      "Porovnej držadla",
-      "Polož obě suché lžičky vedle sebe. Na každém držadle najdi dvě místa daleko od sebe. U kovové lžičky musí být na obou místech holý kov.",
-    ]
-  - [
-      "Začni žárovkou",
-      "Nakresli držák AA a nad ním žárovku v objímce. 🧑 Se sadou dospělý spojí + prázdného držáku s jedním kontaktem objímky. Spoj zakresli.",
+      "Připoj žárovku",
+      "Držák AA je prázdný. 🧑 Dospělý spojí prvním vodičem + držáku s jedním kontaktem objímky. Najdi na držáku značky + a −.",
     ]
   - [
       "Nech mezeru",
-      "🧑 Dospělý připojí jeden vodič ke druhému kontaktu objímky a druhý k −. Volné svorky nechá od sebe. V nákresu mezi nimi nech místo na lžičku.",
+      "🧑 Dospělý připojí druhý vodič k volnému kontaktu objímky a třetí k −. Volné svorky položí 5 cm od sebe. Veď prst od + přes žárovku až k mezeře. Nemáš sadu? Nakresli tuto cestu na papír a do mezery dokresli lžičku.",
     ]
   - [
-      "Přilož kovovou lžičku",
-      "🧑 Bez AA dospělý připne svorky na dvě vybraná místa kovového držadla. Zkontroluj očima, že se svorky nedotýkají. Bez sady dokresli lžičku.",
+      "Vlož do mezery lžičku",
+      "Pravítkem najdi na suchém kovovém držadle dvě místa 5 cm od sebe. Musí tam být holý kov. Polož držadlo pod svorky a místa ukaž. 🧑 Dospělý na ně bez AA připne svorky. Zkontroluj očima, že drží na kovu a nedotýkají se.",
     ]
+checks:
+  - [
+      "S kovem je tma a svorka leží vedle",
+      "🧑 Dospělý vyndá AA a připne svorku na holý kov. Je stále tma? Zkontroluje žárovku a baterii.",
+    ]
+  - ["Svítí i bez lžičky", "Svorky se dotýkají. 🧑 Dospělý vyndá AA a položí je 5 cm od sebe. Zopakuj pokus C."]

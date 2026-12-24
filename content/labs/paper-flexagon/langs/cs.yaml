@@ -1,47 +1,62 @@
 title: Papírový flexagon
-question: 🔮 Předpověz – Jak se změní stejný šestiúhelník, když ho zmáčkneš na různých místech?
+question: 🔮 Předpověz – List papíru má dvě strany. Kolik ploch najdeš na složeném šestiúhelníku?
 materials:
-  - item: 📄 1 šablona na tenkém papíru
+  - item: 📄 1 šablona na kancelářském papíru A4
   - item: 🟩 Lepicí tyčinka
 tools:
   - item: ✂️ Nůžky se zaoblenou špičkou
   - item: ✏️ Tužka
   - item: 📏 Pravítko
 steps:
-  - 🧑 U stolu vystřihni pás. Opiš čísla i na rub. Předem ohni přerušované čáry.
-  - Slož a slep pás podle další strany. Dej 1 vlevo nahoru a všimni si rubu pod ní. Vyber plochu, kterou schováš.
-  - Které sevření otevře střed? Zkus A. Při odporu povol.
-  - ✅ Vrať přehyb zpět. Srovnej 1 i rub jako předtím a zkus B. Zapiš, kdy se střed otevřel. Označ nové plochy.
-rows: [Sevření, Odhad, Co udělal střed]
-variants: [A, B, Další přehnutí]
-reason: Když vrstvy uprostřed rozevřeš, uvidíš plochy dřív obrácené dovnitř. Tak objevíš skryté plochy i při rozložení mapy.
-help: Pomoz se střihem a prvním přehybem. Při odporu přestaňte tlačit. Slepte pouze dvě vyznačené plochy.
+  - Vystřihni pás. Slož ho a slep podle další strany. Nech ho ⏳ 5 minut schnout.
+  - Vyber si dva vzory. Na všechny trojúhelníky nahoře nakresli třeba kolečka, na všechny dole vlnky.
+  - Tipni si, co udělá roh A mezi 7 a 8. Sevři ho a protější roh zatlač ke středu. Zkus střed shora rozevřít. Při odporu povol.
+  - ✅ Narovnej papír. Stejně zkus roh B mezi 8 a trojúhelníkem bez čísla. Zapiš, který vzor je nahoře. Který je dole?
+rows: [Roh, Můj tip, Co je nahoře]
+variants: [A, B, Další otevření]
+reason: Přehyby schovaly třetí plochu mezi vrstvy. U rohu B se horní vrstva zvedne, takže se tato plocha obrátí nahoru. U rohu A drží horní vrstvu přehyb, proto zůstane střed zavřený. Vyšel ti tip? V přehybech schová své díly i mapa.
+help: Ukažte dítěti, jak palec a ukazovák sevřou hřbet. Když papír klade odpor, netlačte.
 challenges:
-  - Schovej plochu a znovu ji najdi.
-  - Kolik různých ploch najdeš opakováním?
-  - Tipni plochy po dvou otevřeních. Z téže plochy změň první sevření.
-how: 🛠️ Slož pásek
+  teen: Otevírej dál, vždy u sousedního rohu. Tipni, po kolika otevřeních bude nahoře zase první vzor.
+easier: Mladší dítě nakreslí vzory a před každým otevřením hádá, který uvidí.
+next: Přehyby schovaly plochu. Protáhneš se teď pohlednicí?
+how: 🛠️ Slož pás
 why: 💡 Odhal skryté vrstvy
-test: 🧪 Zkus sevření
-improve: 🚀 Vrať se na začátek
+test: 🧪 Zkus dva rohy
+improve: 🚀 Otevírej dál
 gap: Strana trojúhelníku
 craft_title: Pás pro flexagon
 craft_link: Šablona
-craft_hint: Vytiskni šablonu na 100 %. Změř čtverec. Vystřihni jeden pás po plné čáře. Přerušované čáry ohýbej.
+craft_hint: Vystřihni pás po plné čáře. Přerušované čáry jsou ohyby. U tří silných červených budeš pás překládat.
 construction:
   - [
-      "Připrav pás",
-      "🧑 Vystřihni pás z šablony. Opiš čísla na rub ke stejným trojúhelníkům. Přehni a narovnej všechny přerušované čáry.",
+      "Vystřihni pás a ohni čáry",
+      "Vystřihni pás ze šablony. Přehni 1 na 2, přejeď ohyb prstem a ohni ho i na druhou stranu. Stejně ohni všech devět čar. Pás narovnej čísly nahoru. Bez tiskárny ho narýsuj podle obrázku a čísla napiš jen na jednu stranu.",
     ]
   - [
-      "Přehni čtyřku a sedmičku",
-      "Měj 1 vlevo a hroty jako na obrázku. Překlop konec pásu, až 4 leží na 3. Překlop zbytek, až 7 leží na 6.",
+      "Přehni pás za trojkou",
+      "Polož pás tak, ať je 1 vlevo a její rovná strana dole. Chyť konec s 10. Přehni ho po červené čáře, až 4 leží na 3. Čísla 1 a 2 vidíš dál.",
     ]
   - [
-      "Zasuň konec a slep",
-      "Nadzvedni 1. Zasuň 9 pod 1. Přehni 10 kolem vnější hrany. Slep jen dotýkající se plochy 10 a 1. Každý jiný přehyb se hýbe volně.",
+      "Přehni pás za šestkou",
+      "Od ohybu odpočítej tři bílé trojúhelníky. Za třetím přehni zbytek pásu nahoru. Teď znovu vidíš čísla 7, 8, 9 a 10. Devítka zakryla jedničku.",
     ]
   - [
-      "Zvedni hřbet",
-      "Natoč 1 vlevo nahoru. Začni u značky na boku. Sevři tam dvě plochy do hřbetu nad stolem. Přisuň druhý roh. Třetí přisuň zespodu. Pokud se střed otevírá, rozevři ho. Při odporu povol. Před B projdi pohyb pozpátku až k plochému začátku.",
+      "Přelož jedničku přes devítku",
+      "Zvedni 9 i 10 a odklop zpod nich 1 na 2. Polož 9 zpátky na stůl. Pak přelož 1 přes ni. Desítka kouká ven ze šestiúhelníku.",
     ]
+  - [
+      "Přilep desítku",
+      "Natři lepidlem jen 1. Přehni na ni 10 a přitiskni ji. Máš celý šestiúhelník a vidíš čísla 2, 7 a 8. Nic dalšího nelep.",
+    ]
+  - [
+      "Sevři hřbet",
+      "Dej palec na jeden trojúhelník u rohu a ukazovák na druhý. Stiskni je, ať mezi nimi vyroste hřbet. Protější roh zatlač prstem ke středu. Vznikne hvězda se třemi rameny.",
+    ]
+  - [
+      "Rozevři střed",
+      "Podívej se shora do středu hvězdy. Opatrně táhni horní cípy od sebe. Když se střed rozevírá, rozlož papír do roviny. Když drží, povol a narovnej ho.",
+    ]
+checks:
+  - [Devítka leží nahoře, "Odklop 9 i 10. Vytáhni 1 a přelož ji přes 9. Teprve pak lep."]
+  - [Střed zůstal zavřený, "Povol a narovnej šestiúhelník. Sevři sousední roh."]

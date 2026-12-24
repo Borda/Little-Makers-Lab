@@ -110,7 +110,7 @@ def assemble() -> None:
     box("Table under the notebook", (0, -6.1, -0.5), (68, 27, 1), oak, 0.16)
     box("Wall below the closed window", (0, 3, 1.62), (68, 1.3, 3.24), ivory, 0.06)
     box("Sky beyond both panes", (0, 24, 10), (74, 1, 37), sky, 0)
-    _feathers("Garden bushes", (0, 17.6, 3.2), (26, 5, 6.4), garden)
+    _feathers("Garden bushes", (0, 17.6, 3.2), (60, 5, 6.4), garden)
     perch = 8.2
     box("Branch", (0, 8.4, perch - 0.36), (30, 0.88, 0.72), brown, 0.20)
     birds = [_bird("Yellow bird", -6.8, 1, perch, gold, navy, ink), _bird("Red bird", 6.2, -1, perch, rust, brown, ink)]
@@ -134,7 +134,7 @@ def assemble() -> None:
     snapshot_ids = d["snapshots"]
     counts = [len(set(ids)) for ids in snapshot_ids]
     individuals = set().union(*snapshot_ids)
-    if len(rows) != len(counts) or individuals != {1, 2} or counts != [2, 1, 2]:
+    if len(rows) != len(counts) or individuals != {1, 2} or counts != [2, 1, 1]:
         raise ValueError("Each recording line must match the illustrated observation sequence")
     print(
         f"Window {d['window_width']} × {d['window_height']} cm; panes {wanted:g} cm; {len(rows)} rows inside the page."

@@ -1,47 +1,64 @@
 title: Míchání barev světla
-question: 🔮 Odhadni – Jakou barvu uvidíš, kde se světla překryjí?
+question: 🔮 Odhadni – Jakou barvu udělá červené světlo se zeleným?
 materials:
   - item: 🔳 Červená a zelená průhledná fólie
-    alternative: čisté barevné obaly
+    detail: 10 × 20 cm od každé
+    alternative: barevné obaly
+  - item: 📄 Bílý papír A4
   - item: 🟨 Papírová páska
 tools:
-  - item: 🔦 2 slabé LED baterky
-    alternative: půjčené telefony se svítilnou
-  - item: 📄 Bílá zeď
-    alternative: bílý karton
-  - item: 🧵 Složená utěrka pod každou baterku
+  - item: 🔦 2 stejné slabé LED baterky
+    alternative: čelovky
+  - item: 🧵 2 stejné utěrky
+  - item: ✂️ Nůžky, 📏 pravítko a ✏️ tužka
 steps:
-  - Páskou přichyť na každou baterku fólii jiné barvy.
-  - Vyber jméno pro světelnou skvrnu. Tipni si barvu překryvu. 🧑 Popros dospělého o přítmí.
-  - Částečně překryj skvrny na zdi. V překryvu porovnej každé světlo zvlášť a pak obě.
-  - ✅ Zapiš barvy. Při přepínání baterkami nehýbej.
-rows: [Světlo, Můj tip, Barva]
-variants: [Červené, Zelené, Obě]
-reason: Z překryvu se k očím vrací světlo obou barev. Červená se zelenou může působit žlutě.
-help: Použijte rozptýlené LED světlo bez slunce či laseru. Miřte na zeď. Při oslnění nebo zahřívání skončete.
+  - Vystřihni z každé fólie čtverec 10 × 10 cm. Zabal do něj sklíčko zhasnuté baterky a omotej pásku dokola.
+  - Přilep papír na zeď a nakresli tečku. Baterky polož na složené utěrky 20 cm od papíru. Zapiš tipy.
+  - 🧑 Dospělý ztlumí světlo. Rozsviť. Natoč baterky tak, aby obě svítily na tečku. Nikdy nesviť do očí.
+  - ✅ Zakryj dlaní zelené světlo, pak červené. Nakonec nech svítit obě. Pokaždé zapiš barvu kolem tečky.
+rows: [Světlo, Můj tip, U tečky]
+variants: [Jen červené, Jen zelené, Obě]
+reason: Papír odráží k očím červené i zelené světlo najednou. Mozek je spojí do nové barvy, často žluté. Vyšel ti tip? Prohlédni lupou bílé místo na obrazovce. Které tři barvy tam svítí?
+help: Vyberte rozptýlené LED světlo, ne laser. V přítmí nechte vidět na cestu. Když světlo oslňuje nebo baterka hřeje, skončete.
 challenges:
-  - Ohlas, kdy se obě barvy setkají.
-  - Seřaď zkoušky podle jasu v překryvu.
-  - Tipni barvu s dvojitou červenou fólií. S dospělým vypni a přelep.
+  child: Podrž tužku kousek před tečkou. Kolik barevných stínů napočítáš?
+  teen: Vyber jednu baterku a posuň ji na 40 cm od papíru. Tipni, jak se barva u tečky změní.
+easier: Mladší dítě zakrývá světla dlaní a hlásí barvu, kterou vidí na papíru.
+next: Co ti o hvězdě prozradí barva jejího světla?
 how: 🛠️ Připrav dvě světla
 why: 💡 Pochop barvu překryvu
 test: 🧪 Porovnej světla
 improve: 🚀 Vylepši pokus
-gap: Vzdálenost od zdi asi
+gap: Od baterky k papíru
 construction:
   - [
-      "Rozděl barvy",
-      "Polož dvě vypnuté LED baterky vedle sebe. K jedné dej červenou fólii, ke druhé zelenou. Každý kousek musí zakrýt celé sklíčko a přesahovat přes okraj.",
+      "Postav baterku na fólii",
+      "Z červené fólie vystřihni čtverec 10 × 10 cm. Druhou půlku si nech. Zhasnutou baterku postav sklíčkem dolů doprostřed čtverce.",
     ]
   - [
-      "Připevni fólie",
-      "Uhlaď fólii přes sklíčko. Přehni okraje na tělo baterky a přichyť je páskou na dvou protějších stranách. Střed i vypínač nech volné. Totéž udělej s druhou.",
+      "Zvedni okraje fólie",
+      "Jednou rukou baterku drž. Druhou zvedni fólii ze všech stran a přitiskni ji k baterce. Je celé sklíčko zakryté?",
     ]
   - [
-      "Podepři obě baterky",
-      "Na stole u bílé zdi slož dvě utěrky do stejně vysokých podložek. Na každou polož baterku sklíčkem ke zdi. Pusť je. Zůstanou ležet bez kutálení?",
+      "Omotej pásku",
+      "Přes horní okraj fólie omotej pásku jednou dokola. Vypínač nech volný. Druhou baterku zabal stejně do zelené fólie.",
     ]
   - [
-      "Spoj část skvrn",
-      "🧑 Dospělý ztlumí světlo. Rozsviť baterky směrem ke zdi. Natoč je k sobě, až uvidíš dvě barvy a mezi nimi překryv. Při oslnění nebo zahřívání skonči.",
+      "Přilep papír na zeď",
+      "Postav papír naležato na stůl u zdi. Horní rohy přilep páskou. Uprostřed nakresli tečku 4 cm nad stolem.",
     ]
+  - [
+      "Polož baterky",
+      "Slož dvě utěrky do stejných polštářků. Na každý polož baterku sklíčkem k papíru, 20 cm od něj. Sklíčka mají být stejně vysoko jako tečka. Pusť baterky. Leží bez kutálení?",
+    ]
+  - [
+      "Namiř červenou",
+      "🧑 Dospělý ztlumí světlo. Rozsviť jen červenou baterku. Otáčej jí, až bude tečka blízko kraje červené skvrny. Do baterky se nedívej.",
+    ]
+  - [
+      "Namiř zelenou",
+      "Červené světlo zastav dlaní kousek před baterkou. Rozsviť zelenou a natoč ji na stejnou tečku. Pak baterkami nehýbej, jen je zakrývej. Když hřejí nebo oslňují, zhasni.",
+    ]
+checks:
+  - ["U tečky vyhrává jedna barva", "Tu silnější baterku posouvej dál od papíru, až budou obě skvrny stejně jasné."]
+  - ["Skvrny jsou skoro bílé", "Zhasni. Přidej na každou baterku druhý čtverec stejné fólie."]

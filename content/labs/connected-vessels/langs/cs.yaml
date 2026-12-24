@@ -1,30 +1,31 @@
 title: Spojené nádoby
-question: 🔮 Odhadni – Kam se posunou obě hladiny, když zvedneš pravý konec?
+question: 🔮 Odhadni – Kde se zastaví voda vlevo a vpravo, když zvedneš pravý konec?
 materials:
   - item: 🌀 Čirá ohebná hadička
-    detail: 54 cm, uvnitř 8 mm
-  - item: 💧 30 ml vody
-  - item: 🟨 2 proužky pásky
+    detail: 54 cm, uvnitř 8 mm
+  - item: 💧 30 ml vody a 🎨 trocha vodové barvy
+  - item: 🟨 6 proužků pásky
+    detail: dlouhé 6 cm
 tools:
   - item: 📦 Pevná krabice
-    detail: 26 × 12 × 30 cm
-  - item: 🍽️ Plastový tác pod krabici
-    detail: 40 × 20 cm
-  - item: 📏 Pravítko 30 cm a 🧴 kapátko
+    detail: 26 × 12 × 30 cm
+  - item: 🍽️ Plastový tác
+    detail: 40 × 20 cm
+  - item: 📏 Pravítko 30 cm, ✏️ tužka, 🥛 kelímek a 🧴 kapátko
 steps:
-  - Na stole postav krabici na tác. Hadičku ohni do U. 🟨 Na krabici přilep oba konce svisle 24 cm nade dnem tácu a 16 cm od sebe. Nech je otevřené.
-  - 🧑 Dospělý kape vodu shora. U 15 cm ode dna řekni stop. Nenasávej vodu ústy!
-  - ⏳ Až se voda uklidní, změř obě hladiny ode dna tácu. Zapiš výšky v cm.
-  - Tipni, který vodní výtah vyjede výš. Přelep jen pravý konec na 26 a pak 28 cm. Vždy měř znovu. Vodu nedolévej.
-
-rows: [Pravý konec, Vlevo (cm), Vpravo (cm)]
+  - ✏️ Na krabici narýsuj dvě svislé čáry 16 cm od sebe. Na každé označ 15 a 24 cm, vpravo i 26 a 28 cm.
+  - Postav krabici na tác. 🟨 Přilep oba konce hadičky k čárkám 24 cm. Otvory nech volné.
+  - 🧑 S dospělým kapej obarvenou vodu po čárky 15 cm. Nikdy ji nenasávej ústy!
+  - Zakresli svůj tip do hadiček dole. Přelep jen pravý konec na 26 cm. ⏳ Až se voda uklidní, změř obě hladiny od čárky 15 cm. Pak zkus 28 cm. Vodu nedolévej.
+rows: [Pravý konec, Vlevo (mm), Vpravo (mm)]
 variants: [24 cm, 26 cm, 28 cm]
-reason: Vyšší sloupec vody tlačí dole víc, a tak voda teče, dokud se hladiny nevyrovnají. Stejně stojí voda v hubici konve.
-help: Důrazně doporučujeme vaši pomoc s vodou. Plňte kapátkem, bubliny vyklepejte. Rozlitou vodu hned utřete.
+reason: Vyšší sloupec vody tlačí dole víc, a tak voda teče, dokud se hladiny nevyrovnají. Vyšel ti tip? Najdi hladinu v hubici konve.
+help: Ustřihněte 54 cm hadičky. Důrazně doporučujeme pomoc s vodou. Rozlitou vodu hned utřete.
 challenges:
-  - Ukaž obě patra jedním prstem z boku.
-  - O kolik cm se oba výtahy pohnuly?
-  - Bez dolití vrať konec z 28 na 24 cm. Tipni a přeměř klidné hladiny.
+  child: O kolik mm se zvedl konec hadičky a o kolik obě hladiny? Porovnej to.
+  teen: Vyber jinou výšku mezi 24 a 28 cm. Tipni obě hladiny v mm a ověř to.
+easier: Zvedni konec jen jednou, na 28 cm. Obě hladiny ukaž prstem.
+next: Tady se voda srovnala. Příště přeleze přes okraj!
 how: 🛠️ Postav vodováhu
 why: 💡 Pochop tlak vody
 test: 🧪 Vyzkoušej tři výšky
@@ -32,18 +33,33 @@ improve: 🚀 Vylepši měření
 gap: Vzdálenost mezi konci
 construction:
   - [
-      "Oblouk bez záhybu",
-      "Krabici postav na tác nejširší stěnou k sobě. Vezmi hadičku za oba konce a přibliž je k sobě. Dole nech široký oblouk, aby se hadička nezmáčkla.",
+      "Narýsuj dvě čáry",
+      "Polož krabici největší stěnou nahoru. První čáru narýsuj 5 cm od levého okraje. Druhou narýsuj 16 cm od první. Obě vedou od dolního okraje až nahoru.",
     ]
   - [
-      "Upevni levý konec",
-      "Opři pravítko o dno tácu. Levý otvor zvedni k rysce 24 cm. Přelep hadičku napříč kouskem pásky kousek pod otvorem. Míří otvor přímo vzhůru?",
+      "Označ výšky",
+      "Od dolního okraje krabice naměř na obou čarách 15 a 24 cm. Udělej tam čárky široké 4 cm. Na pravé čáře přidej další dvě, vždy o 2 cm výš. To je 26 a 28 cm.",
     ]
   - [
-      "Srovnej oba otvory",
-      "Od středu levého otvoru odměř 16 cm doprava. Připevni tam pravý konec také ve výšce 24 cm. Zkontroluj, že páska nezakrývá ani jeden otvor.",
+      "Přilep levý konec",
+      "Postav krabici na tác, čárky 15 cm jsou dole. Otvor hadičky přilož k levé čárce 24 cm. Kousek pod otvorem přelep hadičku páskou. Míří otvor přímo vzhůru?",
     ]
   - [
-      "Naplň oblouk",
-      "🧑 Dospělý kape vodu do jednoho otvoru. Sleduj hladinu od dna tácu a u 15 cm řekni stop. Bubliny jemně vyklepejte. Nikdy nenasávej vodu ústy!",
+      "Přilep pravý konec",
+      "Zvedni druhý konec k pravé čárce 24 cm a přilep ho stejně. Dole vznikne široký oblouk. Visí těsně nad tácem a není nikde zlomený? Oba otvory zůstaly volné?",
     ]
+  - [
+      "Naplň hadičku",
+      "V kelímku obarvi vodu vodovou barvou. 🧑 S dospělým ji kapátkem kapej do jednoho otvoru. Přestaň, až voda na obou stranách sahá k čárkám 15 cm. Nikdy ji nenasávej ústy!",
+    ]
+  - [
+      "Zvedni pravý konec",
+      "Nejdřív zakresli svůj tip. 🧑 Dospělý přidrží krabici. Chyť pravý konec pod páskou a drž ho otvorem vzhůru. Druhou rukou pásku odlep. Posuň otvor k čárce 26 cm a přilep ho novou páskou.",
+    ]
+  - [
+      "Změř hladiny",
+      "⏳ Počkej, až se voda přestane hýbat. Dej nulu pravítka k čárce 15 cm. Dívej se zpříma a přečti, o kolik mm výš je hladina. Změř vlevo i vpravo. Hladina u čárky znamená 0. Potom zvedni konec na 28 cm a změř znovu.",
+    ]
+checks:
+  - ["Jedna strana je hned výš", "V hadičce je bublina. Poklepej na ni prstem, až bublina vyjede nahoru."]
+  - ["Voda je nad čárkou 15 cm", "Nevadí. Než zvedneš konec, udělej u hladin nové čárky a měř od nich."]

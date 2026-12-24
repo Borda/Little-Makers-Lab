@@ -1,29 +1,32 @@
 title: Ohniště v závětří
-question: 🔮 Odhadni – Co udělá plamen ve větru z fénu? A v kruhu z kamenů?
+question: 🔮 Odhadni – Co udělá plamen ve větru z fénu? A co v kruhu z kamenů?
 materials:
-  - item: 🥣 Plechová miska a 2 čajové svíčky
-    detail: miska aspoň 10 cm
-    alternative: bez ohně proužek ubrousku
-  - item: 🧱 8 suchých kamenů
-    detail: vysokých aspoň 7 cm
-    alternative: cihly
+  - item: 🥣 2 plechové misky
+    detail: široké 10 cm
+  - item: 🕯️ 2 čajové svíčky
+    alternative: bez ohně proužek ubrousku na tužce v modelíně
+  - item: 🪨 8 suchých kamenů
+    detail: vysokých 7 cm
 tools:
-  - item: 🍲 Poklička, zápalky jen pro dospělého
-  - item: 📏 Svinovací metr a 🖍️ křída
-  - item: Fén se studeným vzduchem
+  - item: 🍲 Kovová poklička
+    detail: 12–14 cm, zápalky má dospělý
+  - item: 📏 Svinovací metr, 🤍 křída, ✏️ tužka
+  - item: 💨 Fén se studeným vzduchem
+    detail: nejslabší stupeň
 steps:
-  - 🖍️ Na dlažbě bez větru postav misku se svíčkou. 📏 Označ 20, 40 a 60 cm od knotu.
-  - 🧑 Dospělý zapálí svíčku, fén položí na bok ústím na 60 cm a zapne nejslabší studený proud.
-  - "Počítej do deseti. Znač stav: stojí, kývá se, zhasl. 🧑 Dospělý fén vypne a zopakuje pokus ze 40 a 20 cm."
-  - 🧑 Dospělý zhasne pokličkou. ⏳ Po vychladnutí přidá kruh. Vidíš knot? Pak opakujte.
+  - Postav na dlažbu v bezvětří dvě misky se svíčkami. 🤍 Od každého knotu označ 20, 40 a 60 cm.
+  - "Jednu misku obstav kameny. Do tabulky nakresli vlevo tipy: rovný plamen, šikmý, kouř."
+  - Polož fén na 60 cm k misce bez kamenů. 🧑 Dospělý zapálí svíčku. Zapni studený fén, ⏳ napočítej do 10 a vypni ho. Vpravo nakresli výsledek.
+  - 🧑 Dospělý vždy zhasne plamen pokličkou. Teprve pak posuň fén na 40 a 20 cm. Stejně zkus kruh.
 rows: [Fén, Bez kamenů, S kameny]
 variants: [60 cm, 40 cm, 20 cm]
-reason: Proud vzduchu strhává plamen z knotu a chladí ho. Kameny proud zastaví, vzduch přeletí nad nimi. Vyšel ti tip? Proto se zápalka kryje dlaní.
-help: Buďte stále u plamene. Jen vy zapalujete a hasíte pokličkou. Dlažba, stažené vlasy, studený fén, šňůra v suchu. Při větru konec.
+reason: Vzduch z fénu ohýbá plamen a chladí hořící páru vosku. Kameny mu stojí v cestě, jde tedy přes ně a kolem. Tvůj tip? Tak kryje dlaň zápalku.
+help: Buďte stále u plamene. Jen vy zapojíte fén, před pokusem zapálíte a po něm zhasnete pokličkou, nikdy vodou. Stažené vlasy, suchá šňůra. Vítr? Konec.
+easier: Vyzkoušej jen 60 cm, nejdřív bez kamenů, pak v kruhu.
+next: Kameny kryly plamen. Co udrží v teple tvoje nohy?
 challenges:
-  - Po zkoušce přehraj značku plamene.
-  - Kde se značka s kruhem a bez liší?
-  - Zakryj sloupec s kruhem. Tipni značky. Ověř shody.
+  child: Kolikrát byl plamen rovný bez kamenů a kolikrát v kruhu? Porovnej.
+  teen: ⏳ Po vychladnutí nech jen 3 kameny proti fénu. Tipni si plamen a zopakujte 20 cm.
 how: 🛠️ Postav ohniště
 why: 💡 Pochop závětří
 test: 🧪 Vyzkoušej vítr z fénu
@@ -31,18 +34,18 @@ improve: 🚀 Vylepši ohniště
 gap: Výška kamenů
 construction:
   - [
-      "Vyber místo",
-      "Najdi dlažbu bez větru a průvanu, dál od trávy, keřů a záclon. Postav doprostřed plechovou misku a do ní čajovou svíčku. Stojí miska rovně?",
+      "Postav misky",
+      "Najdi rovnou dlažbu bez větru, dál od trávy, keřů a záclon. Postav na ni dvě misky, jednu blíž k tobě a druhou až za ni. Do každé dej čajovou svíčku. Knoty jsou 40 cm od sebe.",
     ]
   - [
       "Označ vzdálenosti",
-      "📏 Přilož nulu metru ke knotu a natáhni metr rovně jedním směrem. 🖍️ Křídou udělej čáry na 20, 40 a 60 cm. Pak metr ukliď.",
-    ]
-  - [
-      "Polož fén",
-      "Polož vypnutý fén na bok, ústím k misce na čáru 60 cm. Míří ústí na knot? 🧑 Dospělý fén zapojí a vede šňůru po suchu, dál od vody.",
+      "📏 Přidrž nulu metru u knotu a natáhni metr do strany, ne k druhé misce. 🤍 Udělej křídou čáry na 20, 40 a 60 cm. Totéž udělej u druhé misky. Čáry obou misek vedou stejným směrem. Metr ukliď.",
     ]
   - [
       "Postav kruh",
-      "🧑 Dospělý zhasne svíčku pokličkou, nikdy vodou. ⏳ Počká aspoň minutu a nechá misku vychladnout. Kolem ní postaví 8 kamenů těsně k sobě, 3 cm od misky. Vidíš z místa stranou knot bez naklánění? Pokud ne, dál nezapalujte.",
+      "Svíčka ještě nehoří. Kolem jedné misky postav 8 kamenů těsně vedle sebe, 3 cm od misky, asi na dva prsty. Zatlač na každý prstem. Drží? Stoupni si vedle čar. Vidíš přes kameny knot? Pokud ne, vyber nižší kámen, ale aspoň 7 cm vysoký.",
+    ]
+  - [
+      "Polož fén",
+      "Polož vypnutý fén na bok, ústím na čáru 60 cm. Ústí míří na knot. 🧑 Dospělý fén zapojí a šňůru vede po suchu. Zůstaň za fénem a drž ho za držadlo. Fén posouvej, jen když plamen nehoří. Kloní se plamen i bez fénu? Najděte klidnější místo. Vytekl ze svíčky vosk? 🧑 Dospělý zhasne plamen a pokus končí.",
     ]

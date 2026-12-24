@@ -1,44 +1,66 @@
 title: Staggered brickwork
-question: 🔮 Predict – Which wall will lose more top blocks?
+question: 🔮 Predict – In which wall will more blocks move when you push just one at the bottom?
 materials:
   - item: 🧽 Firm packing foam
-    detail: 12 × 8 × 2 cm
+    detail: 12 × 8 × 2 cm
   - item: 📄 1 sheet of A4 paper
 tools:
-  - item: 📏 Ruler and pencil
-  - item: ✂️ Craft knife and mat for an adult
+  - item: 📏 Ruler and ✏️ pencil
+  - item: 🔪 Craft knife and mat for an adult
 steps:
-  - 🧑 Mark out 12 blocks, each 4 × 2 cm. An adult cuts them out and halves one.
-  - 🧱 Build 2 walls with 3 rows each. Put the halves in the second wall as shown.
-  - Guess which house falls first. 📏 Mark a line 15 mm (1.5 cm) behind the back edge of the bottom left block. Push the block slowly from the front to the line.
-  - ✅ Count how many fall from the top row. Push the other wall the same way. Rebuild for 3 trials in all.
+  - Draw 12 blocks, each 4 × 2 cm, on the foam. 🧑 An adult cuts them out and halves one.
+  - 📏 Draw 2 lines 15 mm apart across the middle of the paper, from side to side.
+  - 🧱 Build 2 walls with 3 rows each on the front line. Put the halves in the second. Draw dots at the bottom left. Guess.
+  - Hold the paper and slowly push the dot to the back line. Stop if anything falls. ✅ How many blocks moved? Test the other too. Rebuild both, 3× in all.
 rows: [Trial, Aligned joints, Offset joints]
 variants: [First, Second, Third]
-reason: A block across a joint rests on two blocks below. When you push one of them, the other still holds it up. That is why builders lay bricks across joints, so a wall does not split into columns.
-help: Cut the foam on a mat. Test away from the table edge. Stop pushing as soon as any block falls.
+reason: Did more move with offset joints? A block across a joint rests on two below. One drags it, the other holds it back. So the blocks hold together and the wall does not split into columns. Find such joints on a brick house.
+help: Cut the foam on a mat yourself. Test away from the table edge. As soon as a block falls, the child should stop pushing.
 challenges:
-  - Point to a top block. Call out if your house stays up.
-  - Rebuild both walls and write the fall counts. Do they rank the same?
-  - Guess the counts at 7 mm. Rebuild both walls, push alike and stop at the first fall.
+  child: Put the dot on a different block in the second wall. How many move now?
+  teen: Build one staggered wall 3 blocks long. Guess how many blocks will move.
+easier: Try just the wall with aligned joints. Which blocks slide away together?
+next: In a wall, the blocks held each other. Will they hold in an arch too?
 how: 🛠️ Build two walls
 why: 💡 Understand offset joints
-test: 🧪 Count the blocks that fall
+test: 🧪 Count what moved
 improve: 🚀 Improve the wall
-gap: How far to push the bottom left block
+gap: Push the dotted block
 construction:
   - [
-      "Twelve blocks",
-      "🧑 On the 12 × 8 × 2 cm foam, draw four rows of three 4 × 2 cm pieces. An adult cuts them out on a mat and halves one to make two cubes with sides of 2 cm.",
+      "Draw twelve blocks",
+      "On the 12 × 8 × 2 cm foam, use a ruler to draw three 4 cm pieces side by side and four 2 cm pieces one below another. Are there twelve?",
     ]
   - [
-      "Bases on paper",
-      "Away from the table edge, lay two pairs of blocks on A4 paper, leaving 3 cm between pairs. Trace the back edge of each left block and draw another line 15 mm (1.5 cm) behind it.",
+      "Cut the foam",
+      "🧑 An adult cuts out the blocks on a mat and splits one into two halves, each 2 cm wide. Count them. Do you have 11 whole blocks and 2 halves?",
     ]
   - [
-      "Where do the halves go?",
-      "Stack two whole blocks on the first pair to match. Centre one whole block over the joint in the second pair. Fill the ends with halves. Do the ends line up?",
+      "Draw two lines",
+      "Lay the paper with its long side towards you. Rule a line across the middle from edge to edge. This is the front line, nearer to you. Draw the second line 15 mm behind it.",
+    ]
+  - [
+      "Lay the bottom rows",
+      "Put the paper away from the table edge. Line up two and two blocks on the front line. Leave 3 cm between the pairs. Draw a dot on the front of each left block.",
+    ]
+  - [
+      "Add the middle rows",
+      "On the first wall, put two whole blocks exactly above the bottom ones. On the second, put a whole block in the middle, across the joint. A half goes on each side of it. Are the ends of the walls straight?",
     ]
   - [
       "Finish the walls",
-      "Top each wall with two whole blocks. Only the first has a continuous vertical joint. Find the bottom left block. You will push its front face away from you. Stop when a block falls.",
+      "Put two whole blocks on top of each wall. Look from the front. In the first wall, one joint runs from top to bottom. In the second, the middle block interrupts it.",
+    ]
+  - [
+      "Push the dot",
+      "Hold the paper with one hand. With a finger of the other, push the dot slowly away from you. Stop when the front edge of the block reaches the back line or when anything falls. Count every block that slid or turned, including the dotted one.",
+    ]
+checks:
+  - [
+      "The paper slides with the block",
+      "Press the paper down with your palm closer to the wall. Line the wall up on the front line and push more slowly.",
+    ]
+  - [
+      "The blocks are crooked before the test",
+      "Hold a ruler against the front and line up all the rows with it. Only then push.",
     ]

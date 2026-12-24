@@ -104,7 +104,7 @@ def assemble() -> None:
     d = dimensions()
     if not 0 < d["seal_width"] < d["radius"] - 1.25 or min(d["tab_lift"], d["tab_extension"]) <= 0:
         raise ValueError("A positive rim width and release tab must fit the cup profile")
-    rubber = material("Tangerine rubber", (0.94, 0.24, 0.035), (29, 29, 29), 0.002, 0.44)
+    rubber = material("Tangerine rubber", (0.85, 0.12, 0.012), (29, 29, 29), 0.002, 0.44)
     blue = material("Ocean blue tray", (0.022, 0.24, 0.34), (11, 11, 11), 0.004, 0.36)
     width, depth, deck = d["tray_width"], d["tray_depth"], d["tray_floor"]
     tray = box("Tray floor", (0, 0, deck / 2), (width, depth, deck), blue, 0.14)

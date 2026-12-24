@@ -1,14 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="396" height="216" rx="14" fill="#f1f7fa" stroke="none" stroke-width="0"/>
-<path d="M156 16q17 5 38 0t38 0t38 0t38 0t38 0t38 0q5 16 0 31t0 31t0 31t0 31t0 31t0 31q-17 5 -38 0t-38 0t-38 0t-38 0t-38 0t-38 0Z" fill="#9adbd4" stroke="#153449" stroke-width="2"/>
-<rect x="21" y="90" width="336" height="40" rx="2" fill="#ffca55" stroke="#153449" stroke-width="3"/>
-<path d="M24 90v15M35 90v8M46 90v8M57 90v8M68 90v8M79 90v15M90 90v8M101 90v8M112 90v8M123 90v8M134 90v15M145 90v8M156 90v8M167 90v8M178 90v8M189 90v15M200 90v8M211 90v8M222 90v8M233 90v8M244 90v15M255 90v8M266 90v8M277 90v8M288 90v8M299 90v15M310 90v8M321 90v8M332 90v8M343 90v8M354 90v15" fill="none" stroke="#153449" stroke-width="2"/>
-<text x="36" y="126" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">0</text>
-<path d="M24 66v12m0 -6H156m0 -6v12" fill="none" stroke="#1964a0" stroke-width="2"/>
-<text x="90.0" y="63" fill="#1964a0" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">12 cm</text>
-<path d="M156 90v40" fill="none" stroke="#1964a0" stroke-width="4"/>
-<path d="M115 170L152 138" fill="none" stroke="#1964a0" stroke-width="4"/>
-<g transform="translate(152 138) rotate(-40.86) scale(1)">
-<path d="M-12 -7L0 0 -12 7Z" fill="#1964a0" stroke="#1964a0" stroke-width="2"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Bring the 10 cm mark exactly to the table edge</title>
+  <rect x="2" y="2" width="396" height="216" rx="10" fill="#EFF6F9"/>
+  <path d="M262 26Q272.3 22.5 282.7 26.0Q293.0 29.5 303.3 26.0Q313.7 22.5 324.0 26.0Q334.3 29.5 344.7 26.0Q355.0 22.5 365.3 26.0Q375.7 29.5 386.0 26.0Q389.5 47.9 386.0 69.9Q382.5 91.8 386.0 113.8Q389.5 135.7 386.0 157.6Q382.5 179.6 386.0 201.5Q375.7 205.0 365.3 201.5Q355.0 198.0 344.7 201.5Q334.3 205.0 324.0 201.5Q313.7 198.0 303.3 201.5Q293.0 205.0 282.7 201.5Q272.3 198.0 262.0 201.5Z" fill="#9ADBD4"/>
+  <path d="M262 26Q272.3 22.5 282.7 26.0Q293.0 29.5 303.3 26.0Q313.7 22.5 324.0 26.0Q334.3 29.5 344.7 26.0Q355.0 22.5 365.3 26.0Q375.7 29.5 386.0 26.0Q389.5 47.9 386.0 69.9Q382.5 91.8 386.0 113.8Q389.5 135.7 386.0 157.6Q382.5 179.6 386.0 201.5Q375.7 205.0 365.3 201.5Q355.0 198.0 344.7 201.5Q334.3 205.0 324.0 201.5Q313.7 198.0 303.3 201.5Q293.0 205.0 282.7 201.5Q272.3 198.0 262.0 201.5" fill="none" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M262 26V201.5" fill="none" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M45.7 88H372Q375.0 106.4 372.0 124.8Q369.0 143.1 372.0 161.5H45.7Z" fill="#FAC151"/>
+  <path d="M45.7 156.5H372V161.5H45.7Z" fill="#E0A234"/>
+  <path d="M45.7 88H372Q375.0 106.4 372.0 124.8Q369.0 143.1 372.0 161.5H45.7Z" fill="none" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M52.0 88v22.1M62.5 88v9.5M73.0 88v16.8M83.5 88v9.5M94.0 88v16.8M104.5 88v9.5M115.0 88v16.8M125.5 88v9.5M136.0 88v16.8M146.5 88v9.5M157.0 88v22.1M167.5 88v9.5M178.0 88v16.8M188.5 88v9.5M199.0 88v16.8M209.5 88v9.5M220.0 88v16.8M230.5 88v9.5M241.0 88v16.8M251.5 88v9.5M262.0 88v22.1M272.5 88v9.5M283.0 88v16.8M293.5 88v9.5M304.0 88v16.8M314.5 88v9.5M325.0 88v16.8M335.5 88v9.5M346.0 88v16.8M356.5 88v9.5M367.0 88v22.1" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M262 87V129.3" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <text data-role="reading" x="57" y="155.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">0</text>
+  <text data-role="reading" x="157" y="155.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5</text>
+  <text data-role="reading" x="262" y="155.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10</text>
+  <g data-role="dimension">
+    <path d="M52 66L262 66M52 60L52 72M262 60L262 72" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="157" y="57" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">10 cm</text>
+  </g>
 </svg>

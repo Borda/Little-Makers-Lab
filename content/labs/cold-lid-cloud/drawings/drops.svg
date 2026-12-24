@@ -1,34 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="96" viewBox="0 0 500 96">
-  <!-- Underside of the lid seen from the side. 1: fine mist of tiny drops. -->
-  <text x="20" y="48" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="28" font-weight="bold">1</text>
-  <path d="M45 30Q100 18 155 30V38Q100 26 45 38Z" fill="#CFE6EE" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <circle cx="52" cy="38.8" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="60" cy="37.4" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="68" cy="36.2" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="76" cy="35.3" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="84" cy="34.7" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="92" cy="34.3" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="100" cy="34.2" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="108" cy="34.3" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="116" cy="34.7" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="124" cy="35.3" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="132" cy="36.2" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="140" cy="37.4" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <circle cx="148" cy="38.8" r="1.6" fill="#6EC1E4" stroke="#153449" stroke-width="1"/>
-  <!-- 2: separate drops you can count. -->
-  <text x="185" y="48" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="28" font-weight="bold">2</text>
-  <path d="M210 30Q265 18 320 30V38Q265 26 210 38Z" fill="#CFE6EE" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <circle cx="225" cy="39.9" r="4.5" fill="#6EC1E4" stroke="#153449" stroke-width="1.5"/>
-  <circle cx="247" cy="37.3" r="4.5" fill="#6EC1E4" stroke="#153449" stroke-width="1.5"/>
-  <circle cx="269" cy="36.7" r="4.5" fill="#6EC1E4" stroke="#153449" stroke-width="1.5"/>
-  <circle cx="291" cy="38" r="4.5" fill="#6EC1E4" stroke="#153449" stroke-width="1.5"/>
-  <circle cx="313" cy="41.3" r="4.5" fill="#6EC1E4" stroke="#153449" stroke-width="1.5"/>
-  <!-- 3: drops join, hang and fall back into the bowl. -->
-  <text x="350" y="48" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="28" font-weight="bold">3</text>
-  <path d="M375 30Q430 18 485 30V38Q430 26 375 38Z" fill="#CFE6EE" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <circle cx="390" cy="41.5" r="7" fill="#6EC1E4" stroke="#153449" stroke-width="1.5"/>
-  <path d="M424 32.5Q421 52 430 57Q439 52 436 32.5Z" fill="#6EC1E4" stroke="#153449" stroke-width="1.5" stroke-linejoin="round"/>
-  <circle cx="455" cy="39.2" r="6" fill="#6EC1E4" stroke="#153449" stroke-width="1.5"/>
-  <path d="M430 68C430 68 424 76 424 80A6 6 0 0 0 436 80C436 76 430 68 430 68Z" fill="#6EC1E4" stroke="#153449" stroke-width="1.5"/>
-  <path d="M430 60V64" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 88" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three sizes of drops under the lid seen from below</title>
+  <g transform="translate(0 -6)">
+  <text data-role="part" x="20" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">1</text>
+  <circle cx="88" cy="50" r="42.4" fill="#EAF5F9" stroke="#4A6273" stroke-width="3"/>
+  <circle cx="88" cy="50" r="1.7" fill="#4FA9D3"/>
+  <circle cx="79.8" cy="53.7" r="1.7" fill="#4FA9D3"/>
+  <circle cx="80.7" cy="44.8" r="1.7" fill="#4FA9D3"/>
+  <circle cx="88.9" cy="41" r="1.7" fill="#4FA9D3"/>
+  <circle cx="96.2" cy="46.3" r="1.7" fill="#4FA9D3"/>
+  <circle cx="95.3" cy="55.2" r="1.7" fill="#4FA9D3"/>
+  <circle cx="87.1" cy="59" r="1.7" fill="#4FA9D3"/>
+  <circle cx="99.9" cy="36.5" r="1.7" fill="#4FA9D3"/>
+  <circle cx="105.1" cy="44.2" r="1.7" fill="#4FA9D3"/>
+  <circle cx="105.6" cy="53.5" r="1.7" fill="#4FA9D3"/>
+  <circle cx="101.5" cy="61.9" r="1.7" fill="#4FA9D3"/>
+  <circle cx="93.8" cy="67.1" r="1.7" fill="#4FA9D3"/>
+  <circle cx="84.5" cy="67.6" r="1.7" fill="#4FA9D3"/>
+  <circle cx="76.1" cy="63.5" r="1.7" fill="#4FA9D3"/>
+  <circle cx="70.9" cy="55.8" r="1.7" fill="#4FA9D3"/>
+  <circle cx="70.4" cy="46.5" r="1.7" fill="#4FA9D3"/>
+  <circle cx="74.5" cy="38.1" r="1.7" fill="#4FA9D3"/>
+  <circle cx="82.2" cy="32.9" r="1.7" fill="#4FA9D3"/>
+  <circle cx="91.5" cy="32.4" r="1.7" fill="#4FA9D3"/>
+  <circle cx="80.1" cy="75.8" r="1.7" fill="#4FA9D3"/>
+  <circle cx="71.8" cy="71.6" r="1.7" fill="#4FA9D3"/>
+  <circle cx="65.4" cy="64.7" r="1.7" fill="#4FA9D3"/>
+  <circle cx="61.7" cy="56.1" r="1.7" fill="#4FA9D3"/>
+  <circle cx="61.2" cy="46.7" r="1.7" fill="#4FA9D3"/>
+  <circle cx="63.9" cy="37.7" r="1.7" fill="#4FA9D3"/>
+  <circle cx="69.6" cy="30.3" r="1.7" fill="#4FA9D3"/>
+  <circle cx="77.4" cy="25.1" r="1.7" fill="#4FA9D3"/>
+  <circle cx="86.6" cy="23" r="1.7" fill="#4FA9D3"/>
+  <circle cx="95.9" cy="24.2" r="1.7" fill="#4FA9D3"/>
+  <circle cx="104.2" cy="28.4" r="1.7" fill="#4FA9D3"/>
+  <circle cx="110.6" cy="35.3" r="1.7" fill="#4FA9D3"/>
+  <circle cx="114.3" cy="43.9" r="1.7" fill="#4FA9D3"/>
+  <circle cx="114.8" cy="53.3" r="1.7" fill="#4FA9D3"/>
+  <circle cx="112.1" cy="62.3" r="1.7" fill="#4FA9D3"/>
+  <circle cx="106.4" cy="69.7" r="1.7" fill="#4FA9D3"/>
+  <circle cx="98.6" cy="74.9" r="1.7" fill="#4FA9D3"/>
+  <circle cx="89.4" cy="77" r="1.7" fill="#4FA9D3"/>
+  <circle cx="56.4" cy="35" r="1.7" fill="#4FA9D3"/>
+  <circle cx="61.3" cy="27.3" r="1.7" fill="#4FA9D3"/>
+  <circle cx="68.1" cy="21.2" r="1.7" fill="#4FA9D3"/>
+  <circle cx="76.2" cy="17" r="1.7" fill="#4FA9D3"/>
+  <circle cx="85.2" cy="15.1" r="1.7" fill="#4FA9D3"/>
+  <circle cx="94.3" cy="15.6" r="1.7" fill="#4FA9D3"/>
+  <circle cx="103" cy="18.4" r="1.7" fill="#4FA9D3"/>
+  <circle cx="110.7" cy="23.3" r="1.7" fill="#4FA9D3"/>
+  <circle cx="116.8" cy="30.1" r="1.7" fill="#4FA9D3"/>
+  <circle cx="121" cy="38.2" r="1.7" fill="#4FA9D3"/>
+  <circle cx="122.9" cy="47.2" r="1.7" fill="#4FA9D3"/>
+  <circle cx="122.4" cy="56.3" r="1.7" fill="#4FA9D3"/>
+  <circle cx="119.6" cy="65" r="1.7" fill="#4FA9D3"/>
+  <circle cx="114.7" cy="72.7" r="1.7" fill="#4FA9D3"/>
+  <circle cx="107.9" cy="78.8" r="1.7" fill="#4FA9D3"/>
+  <circle cx="99.8" cy="83" r="1.7" fill="#4FA9D3"/>
+  <circle cx="90.8" cy="84.9" r="1.7" fill="#4FA9D3"/>
+  <circle cx="81.7" cy="84.4" r="1.7" fill="#4FA9D3"/>
+  <circle cx="73" cy="81.6" r="1.7" fill="#4FA9D3"/>
+  <circle cx="65.3" cy="76.7" r="1.7" fill="#4FA9D3"/>
+  <circle cx="59.2" cy="69.9" r="1.7" fill="#4FA9D3"/>
+  <circle cx="55" cy="61.8" r="1.7" fill="#4FA9D3"/>
+  <circle cx="53.1" cy="52.8" r="1.7" fill="#4FA9D3"/>
+  <circle cx="53.6" cy="43.7" r="1.7" fill="#4FA9D3"/>
+  <text data-role="part" x="188" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">2</text>
+  <circle cx="256" cy="50" r="42.4" fill="#EAF5F9" stroke="#4A6273" stroke-width="3"/>
+  <circle cx="256" cy="48" r="5.5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="239" cy="41" r="5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="271" cy="35" r="5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="251" cy="24" r="4.5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="228" cy="58" r="5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="278" cy="55" r="5.5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="261" cy="66" r="5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="244" cy="70" r="5.5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="289" cy="40" r="4" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="232" cy="24" r="4" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="275" cy="78" r="4.5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="254" cy="85" r="4.5" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <circle cx="228" cy="76" r="4" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.6"/>
+  <text data-role="part" x="356" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">3</text>
+  <circle cx="424" cy="50" r="42.4" fill="#EAF5F9" stroke="#4A6273" stroke-width="3"/>
+  <path d="M394 32Q392 16 408 16Q418 14 421 24Q432 28 427 39Q420 49 410 42Q397 46 394 32Z" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M436 56Q436 42 449 43Q462 45 459 58Q458 70 448 70Q443 82 433 78Q425 73 430 63Z" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.8"/>
+  <circle cx="405" cy="66" r="11" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.8"/>
+  <circle cx="443" cy="24" r="8" fill="#7CC4E4" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M399 28q2 -5 6 -5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M442 53q2 -5 6 -5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M398 65q2 -5 6 -5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M438 23q2 -5 6 -5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
 </svg>

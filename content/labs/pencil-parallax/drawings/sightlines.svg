@@ -1,18 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="151" viewBox="0 0 500 151">
-  <title>Two eyes see the same point against different parts of a ruler</title>
-  <path d="M12 14h223v30H12Zm253 0h223v30H265Z" fill="#f2bc50" stroke="#77500b" stroke-width="4"/>
-  <path d="M30 14v12m24-12v8m24-8v8m24-8v12m24-12v8m24-8v8m24-8v12m24-12v8m24-8v8m60-8v12m24-12v8m24-8v8m24-8v12m24-12v8m24-8v8m24-8v12m24-12v8m24-8v8" stroke="#77500b" stroke-width="3"/>
-  <path d="m105 123 75-87m178 87 41-87" stroke="#156aa0" stroke-width="4"/>
-  <path d="m145 123-75-87m328 87-41-87" stroke="#8c3d76" stroke-width="4"/>
-  <circle cx="180" cy="36" r="6" fill="#156aa0"/>
-  <circle cx="399" cy="36" r="6" fill="#156aa0"/>
-  <circle cx="70" cy="36" r="6" fill="#8c3d76"/>
-  <circle cx="357" cy="36" r="6" fill="#8c3d76"/>
-  <circle cx="125" cy="100" r="9" fill="#20875e" stroke="#13374a" stroke-width="3"/>
-  <circle cx="378" cy="81" r="9" fill="#20875e" stroke="#13374a" stroke-width="3"/>
-  <path d="M87 128q18-17 36 0-18 17-36 0Zm40 0q18-17 36 0-18 17-36 0Zm213 0q18-17 36 0-18 17-36 0Zm40 0q18-17 36 0-18 17-36 0Z" fill="#fffdf4" stroke="#153449" stroke-width="3"/>
-  <circle cx="105" cy="128" r="5" fill="#156aa0"/>
-  <circle cx="145" cy="128" r="5" fill="#8c3d76"/>
-  <circle cx="358" cy="128" r="5" fill="#156aa0"/>
-  <circle cx="398" cy="128" r="5" fill="#8c3d76"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Seen from above, each eye sees the rubber in line with another mark on the ruler</title>
+  <rect x="440" y="3" width="34" height="106" rx="2" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M440 11h14M440 20h9M440 29h9M440 38h9M440 47h9M440 56h14M440 65h9M440 74h9M440 83h9M440 92h9M440 101h14" fill="none" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M65 33L437 87.6" fill="none" stroke="#C4601D" stroke-width="3.4"/>
+  <path d="M65 79L437 24.4" fill="none" stroke="#7A4FA3" stroke-width="3.4"/>
+  <circle cx="440" cy="87.625" r="6" fill="#C4601D"/>
+  <circle cx="440" cy="24.375" r="6" fill="#7A4FA3"/>
+  <circle cx="46" cy="33" r="16" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M56 20Q67 33 56 46Q51 33 56 20Z" fill="#C4601D" stroke="#C4601D" stroke-width="1"/>
+  <circle cx="46" cy="79" r="16" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M56 66Q67 79 56 92Q51 79 56 66Z" fill="#7A4FA3" stroke="#7A4FA3" stroke-width="1"/>
+  <circle cx="220" cy="56" r="17" fill="#CF8A58" stroke="#8F4A26" stroke-width="2.4"/>
+  <circle cx="220" cy="56" r="8.5" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
 </svg>

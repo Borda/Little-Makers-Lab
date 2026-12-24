@@ -1,27 +1,48 @@
 title: Model vrásnění
-question: 🔮 Odhadni – Jak vysoko se dostane žlutá vrstva, když přiblížíš oba konce?
+question: 🔮 Odhadni – Stlačíš vrstvy dvakrát o 2 cm. Jak vysoko pokaždé vystoupí žlutá?
 materials:
   - item: 🟤 3 kousky dětské plastelíny
-    detail: jeden žlutý a dva tmavší
+    detail: žlutý a dva tmavší, každý jako kulička 25 mm
+  - item: 📄 1 list papíru A4 a 1 čtvrtka
 tools:
   - item: 📏 1 pravítko s milimetry
-    detail: alespoň 15 cm
-  - item: ✏️ 1 tužka a 📄 1 list papíru
+    detail: alespoň 15 cm
+  - item: ✏️ 1 tužka a ✂️ jedny nůžky
 steps:
-  - Doma na hladkém stole vytvaruj z každé barvy proužek 12 × 2 cm silný asi 3 mm.
-  - Na papír polož proužky na sebe, žlutý doprostřed. U obou konců narýsuj čáru a další dvě po 1 cm dovnitř. Zapiš tipy. Pojmenuj vrchol.
-  - 🧑 Z boku změř s dospělým výšku od stolu po nejvyšší bod žluté vrstvy. Zapiš ji.
-  - ✅ Pomalu tlač oba konce k čarám 1 cm (rozestup 10 cm) a změř. Pak k čarám 2 cm (8 cm) a změř znovu.
+  - Vyválej z každé barvy váleček dlouhý 12 cm. Prsty ho zplošti na proužek široký 2 cm a silný asi 3 mm.
+  - Narýsuj na papír čáry u 0, 1, 2, 10, 11 a 12 cm. Polož proužky na sebe mezi čáry 0 a 12, žlutý doprostřed.
+  - Vystřihni kartičku 2 × 10 cm. Postav ji k vrstvám, označ vrchol žluté a změř ho. Zapiš výšku i dva tipy.
+  - ✅ Pomalu přitlač konce k čarám 1 a 11. Označ vrchol a změř. Pak totéž u čar 2 a 10.
+construction:
+  - [
+      "Udělej tři proužky",
+      "Vyválej váleček dlouhý 12 cm a silný asi 9 mm. Tlač na něj prsty od jednoho konce k druhému, až je široký 2 cm a silný asi 3 mm. Je delší než 12 cm? Zatlač konec zpátky. Udělej jeden z každé barvy.",
+    ]
+  - [
+      "Narýsuj čáry",
+      "Přidrž pravítko. U 0, 1, 2, 10, 11 a 12 cm udělej čáru dlouhou 3 cm a připiš číslo. Proužky pak polož přes čáry, od 0 do 12.",
+    ]
+  - [
+      "Označ výšku",
+      "Drž kartičku svisle, spodní hranou na papíře. Dívej se z boku a udělej čárku u vrcholu žluté vrstvy. Pak kartičku polož a změř milimetry od spodní hrany k čárce. Používej pořád stejnou kartičku.",
+    ]
+checks:
+  - [
+      "Konce tloustnou a prostředek leží",
+      "Vrstvy se asi přilepily k papíru. Odlep je a srovnej zpátky na 12 cm. Tlač znovu a pomaleji.",
+    ]
+  - ["Vrstvy nahoře praskly", "Přestaň tlačit. Plastelína je moc tuhá. Zahřej ji v dlaních a vytvaruj nové proužky."]
 rows: [Rozestup, Tip (mm), Výška (mm)]
 variants: [12 cm, 10 cm, 8 cm]
-reason: "Proužky se nezkrátí, jen se jejich konce přiblíží, proto se uprostřed vyklenou. Tak tlak ohýbá vrstvy hornin: vznikne vrása. Vyšel ti tip?"
-help: Zkontrolujte doporučený věk na obalu. Držte pravítko svisle s nulou u stolu. Trhá se proužek? Přestaňte. Po práci si umyjte ruce.
+reason: "Konce se přiblížily, ale plastelíny neubylo. Dolů ji nepustí stůl, proto se vyklenula nahoru. Vyšel ti tip? Tak se zvlní i koberec, když do něj strčíš. I vrstvy hornin může tlak ohnout: vznikne vrása. Model ukazuje jen tvar."
+help: Zkontrolujte věk na obalu plastelíny. Do pusy nepatří. Připravte omyvatelný stůl. Po práci si umyjte ruce.
 challenges:
-  - Ukaž, kde jsi čekal vrchol.
-  - O kolik milimetrů se výška změnila od začátku?
-  - Vrať vrstvy na 12 cm. Tipni výšku při 9 cm a změř.
+  child: O kolik milimetrů žlutá vrstva vyrostla při prvním stlačení? A o kolik při druhém?
+  teen: Vytvaruj nové proužky. Jeden konec drž, druhý posuň o 2 cm. Kde čekáš vrchol? Ověř tip.
+easier: Začni jen se dvěma barvami. Stlač je a ukaž prstem vrchol.
+next: Najdi stejnou vrstvu ve dvou skalách!
 how: 🛠️ Postav model z vrstev
 why: 💡 Pochop vrásnění
 test: 🧪 Vyzkoušej stlačení
 improve: 🚀 Vylepši model
-gap: Počáteční délka
+gap: Rozestup konců

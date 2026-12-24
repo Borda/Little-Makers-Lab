@@ -1,28 +1,53 @@
 title: Growing shadows
-question: 🔮 Predict – How does the shadow change as the figure nears the torch?
+question: 🔮 Predict – A figure steps towards the torch. What does its shadow do?
 materials:
   - item: 📄 1 white A4 sheet
   - item: 🟨 Paper tape
 tools:
-  - item: 🧸 1 standing figure up to 8 × 6 cm
+  - item: 🧸 1 standing figure
+    detail: up to 8 × 6 cm
     alternative: block
   - item: 🔦 1 AA torch
+    detail: with one LED
   - item: 📏 Tape measure and ✏️ pencil
 steps:
-  - 🟨 Tape the sheet sideways to the wall, touching the table.
-  - 🧑 Dim the room. Aim the fixed torch at the sheet from 60 cm.
-  - Measure 50 cm from the lens. Guess the width or ask someone. Put the figure there. Trace its shadow. 🧑 An adult measures it.
-  - ✅ Move only the figure to 40 and 30 cm. Keep it facing the same way. Record widths and compare outlines.
+  - 🟨 Put a table by the wall. Tape the sheet sideways to the wall, touching the table.
+  - 🧑 An adult tapes the torch, lens 60 cm from the sheet. Tape marks 50, 40 and 30 cm from the lens.
+  - Guess. Put the figure at 50 cm, facing the sheet. Dim the room. Trace the shadow from the side. Never look into the torch.
+  - ✅ Light on. Write 50 on the outline. Measure its widest part. Guess and repeat at 40 and 30 cm. Move only the figure.
 rows: [From torch, My guess (cm), Width (cm)]
 variants: [50 cm, 40 cm, 30 cm]
-reason: Light spreads out from the torch. Closer to it, the figure blocks a wider fan of rays, so its shadow is wider.
-help: Brace the torch. Aim only at the sheet. Switch off if anyone is dazzled.
+reason: Light flies straight from the torch and spreads out. Nearer, the figure blocks a wider fan of rays, so its shadow is wider. Good guess? Walk from a lamp to the wall. What does your shadow do?
+help: Aim only at the sheet and stop the torch rolling. Switch off if anyone is dazzled. Turn on the room light before moving.
 challenges:
-  - Pick an outline. Slide the figure until its shadow fits.
-  - How many cm wider was the shadow at 30 than at 50 cm?
-  - At 35 cm, which two outlines will the shadow fit between? Try it.
+  child: When did the shadow grow more, from 50 to 40 or from 40 to 30 cm?
+  teen: Where is the shadow twice as wide as the figure? Guess, then measure.
+easier: A younger player picks an outline and slides the figure until the shadow fits.
+next: Rays draw a shadow. What will a tiny hole draw?
 how: 🛠️ Set up a wall shadow
 test: 🧪 Compare three outlines
 why: 💡 Why shadows grow
 improve: 🚀 Refine your prediction
 gap: From lens to wall
+construction:
+  - [
+      "Tape the torch down",
+      "Put the zero of the tape measure at the wall and measure 60 cm along the table. 🧑 An adult puts the torch lens here and aims it at the middle of the sheet. They tape the torch body to the table on both sides. Switch it on. Does it light the whole sheet and stay still? Never look into the lens.",
+    ]
+  - [
+      "Mark three places",
+      "Now put the zero of the tape measure at the lens. Stick a piece of tape at 50, 40 and 30 cm. Draw a line at the exact place on each one and write its number. Are all three in the light, in front of the middle of the sheet? Put the tape measure away.",
+    ]
+  - [
+      "Place and trace",
+      "Stand the middle of the figure on line 50. Its wide side faces the sheet. Close the curtains or switch off the main light. Stand beside the table so your hand casts no shadow on the outline. Trace the shadow in pencil from the table up and back down to the table. Write 50 next to it.",
+    ]
+checks:
+  - [
+      "The shadow has a blurred edge",
+      "Make the room darker. Trace only the dark middle. Do the same for all three shadows.",
+    ]
+  - [
+      "The shadow runs off the sheet",
+      "Move the figure to the middle of the light. Then check that the torch aims at the middle of the sheet.",
+    ]

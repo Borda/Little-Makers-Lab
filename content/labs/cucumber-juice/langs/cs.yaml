@@ -1,28 +1,51 @@
 title: Okurka pouští šťávu
-question: 🔮 Odhadni – Pod kterým plátkem bude větší loužička?
+question: 🔮 Odhadni – Bude víc šťávy pod plátkem se solí, nebo bez soli?
 materials:
   - item: 🪴 6 plátků z jedné okurky
     detail: po 5 mm
-  - item: 🥄 3 stejné špetky soli
+  - item: 🧂 3 stejné špetky soli
+    detail: v misce
 tools:
   - item: 🥏 6 stejných suchých podšálků
-  - item: 🔪 Nůž, prkénko a vidlička
-  - item: 🕒 Hodiny a 🖊️ tužka
+  - item: 🔪 Prkénko a nůž pro dospělého
+  - item: 🕒 Stopky, ✏️ tužka a 🥣 malá miska
 steps:
-  - 🧑 Dospělý nakrájí 6 sousedních plátků. Na rovném stole sestav dvojice, každý plátek zvlášť.
-  - V každé dvojici nech levý plátek A bez soli. Pravý plátek B posyp jednou špetkou.
-  - ⏳ 🧑 Dospělý hlídá 15 min. Pak se podívej na vršek plátků. Zvedni je čistou vidličkou a prohlédni podšálek. Kde je víc šťávy?
-  - Vyber dvojici do hádanky. ✅ Ke každé dvojici zapiš pod A i B, co vidíš – sucho, kapky nebo loužičku. Vyšel tip?
-rows: [Dvojice, A bez soli, B se solí]
+  - 🧑 Dospělý nakrájí 6 plátků. Dej každý na podšálek. Slož 3 dvojice za sebou.
+  - Pravé plátky posyp solí, každý jednou špetkou. Misku nech vpravo. Nesahej si do očí, umyj si ruce.
+  - ⏳ Spusť stopky a počkej 15 min. Zvedej plátky za okraj, nejdřív ty bez soli. Co je pod nimi?
+  - Nakresli značky do tabulky. ✅ Kde je víc šťávy? Neochutnávej a umyj si ruce.
+rows: [Dvojice, Bez soli, Se solí]
 variants: ["1", "2", "3"]
-reason: Sůl se na řezu rozpustí a vznikne slaná vrstva. Voda z buněk okurky přechází do slanější vrstvy, proto je u plátku B mokřeji. Stejně pustí šťávu osolená okurka v salátu.
-help: Krájejte vy. Při citlivosti vynechte. Bez ochutnávání. Rozlito? Zastavte a utřete.
+reason: Sůl se rozpustí ve šťávě na řezu. Voda z okurky pak přechází ven, kde je slaněji, a proto bývá u soli mokřeji. Vyšel ti tip? Co najdeš na dně mísy s osolenou okurkou?
+help: Krájejte jen vy, nůž ukliďte. Hlaste čas. Rozlité utřete. Při alergii na okurku vynechte. Plátky vyhoďte.
 challenges:
-  - Najdi loužičku pod vybraným plátkem.
-  - Ve kterém sloupci je víc loužiček?
-  - 🧑 Prohoď strany ve třetí dvojici. Tipni a srovnej po 15 min.
+  young: Zkus opatrně ohnout plátek bez soli a se solí. Který je měkčí?
+  child: Dej na nový plátek dvě špetky. Jak velká bude loužička teď?
+  teen: Vyměň sůl za cukr. Tipni výsledek a porovnej za 15 min.
+easier: Vezmi jen dva plátky. Jeden posol a za 15 min je zvedni.
+next: Okurku změnila sůl. Co udělá s jablkem vzduch?
 how: 🛠️ Připrav dvojice
 why: 💡 Pochop, odkud je voda
 test: 🧪 Porovnej šťávu
 improve: 🚀 Vylepši porovnání
-gap: Tloušťka obou plátků
+gap: Podívej se pod plátky za
+construction:
+  - [
+      "Slož dvojice",
+      "🧑 Dospělý nakrájí plátky a odnese nůž. Polož každý plátek doprostřed podšálku. Dva podšálky vedle sebe jsou dvojice. Máš tři dvojice za sebou?",
+    ]
+  - [
+      "Posol pravé plátky",
+      "Vezmi špetku soli mezi palec a ukazovák. Rozsyp ji po celém pravém plátku. Totéž udělej v dalších dvojicích. Misku nech vpravo, ať víš, kde je sůl. Umyj si a osuš ruce. Jsou levé plátky bez soli?",
+    ]
+  - [
+      "Počkej a zvedni plátek",
+      "Spusť stopky. Po 15 min chyť levý plátek za zelený okraj a zvedni ho rovně nahoru. Prohlédni podšálek. Pak plátek vrať a zvedni pravý. Co vidíš pod každým?",
+    ]
+  - [
+      "Nakresli značku",
+      "Najdi obrázek, který se podobá tvému podšálku. Sucho má kroužek, kapky mají tečky, loužička má plnou skvrnu. Řádek 1 patří dvojici nejdál od tebe. Má každý podšálek svou značku?",
+    ]
+checks:
+  - ["Mokro je i pod plátkem bez soli", "Nevadí, řez okurky je mokrý. Porovnej, na kterém podšálku je šťávy víc."]
+  - ["Po 15 min není loužička nikde", "I to je výsledek, zapiš ho. Vrať plátky a podívej se znovu za 15 min."]

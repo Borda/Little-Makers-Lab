@@ -1,43 +1,62 @@
 title: A tent with a guy line
-question: 🔮 Predict – Which guy line direction best holds a tent under a sideways pull?
+question: 🔮 Predict – Where will you tape the line so a side pull cannot move the tent?
 materials:
-  - item: 📄 Thin card 20 × 12 cm
-  - item: 📦 Base 30 × 30 cm and 🟨 tape
-  - item: 🧶 String 20 cm and ➰ 4 cm elastic
+  - item: 📦 Thin card 20 × 12 cm and 12 × 12 cm
+  - item: 📦 Cardboard base 30 × 30 cm and 🟨 tape
+  - item: 🧶 String 25 cm and ➰ 8 cm rubber band
 tools:
   - item: 📏 Ruler and ✏️ pencil
+  - item: ✂️ Scissors
 steps:
-  - Fold the card to 10 cm wide. Tape the feet 12 cm apart with one end at the centre of the base.
-  - Tape cord and elastic to the front peak. Mark anchors B and C 13 cm from the centre. Pick one.
-  - 🧑 For each pull an adult stretches the band sideways to 6 cm long. You read from above, with a ruler, how many mm the tip moved from the centre of the base.
-  - ✅ Try A unanchored, B and C with the line taped just taut. Reset before each pull. Repeat.
-rows: [Anchor, Shift 1 (mm), Shift 2 (mm)]
-variants: [A · None, B · Side, C · End]
-reason: A line can pull but cannot push. When the band pulls the roof sideways, a line leading against the pull holds it. A tent rope at a peg works the same way. Which anchor lies against the pull?
-help: At a table, pull gently away from faces. Stop if the band or card tears.
+  - Cut out roof and floor. Fold the roof in half. Tape its short edges to the floor.
+  - Tape the line and the band to the front roof tip.
+  - From the base centre mark 12 cm to B, C and D. Stand the tip over the centre. Draw round the floor.
+  - Write your guesses. A – line loose. Stretch the band above D, hold and dot the corner near B. Return the tent to its outline. Repeat with the line on B, then C. ✅ Measure mm from outline corner to dots.
+rows: [Line, My guess (mm), Shift (mm)]
+variants: [A · Loose, B · On mark B, C · On mark C]
+reason: A line can only pull along its own length. The band pulls the tent to D. Line B pulls back, so it holds it. Line C points across, so it cannot stop the pull. A rope on the windy side holds a big tent. Was your guess right?
+help: Cut the base. Stretch the band only to D, away from faces. Bin a torn one.
 challenges:
-  - Show your anchor and the taut cord.
-  - How many mm apart are the shifts at B and C?
-  - Guess the shift with slack. Pull to the same 6 cm.
+  child: Repeat B and C from the outline. How many mm apart are the shifts?
+  teen: Go back to the outline. Slacken line B by 1 cm. Guess the new shift and test.
+easier: Stand up the tent with a loose line, pull it with the band and show where it went.
+next: Your tent resists a pull. Now shelter a flame.
 how: 🛠️ Fold a tent
 why: 💡 Understand the guy line
 test: 🧪 Measure the shift
 improve: 🚀 Improve the anchor
-gap: Distance between feet
+gap: Width of the floor
 construction:
   - [
-      "Fold the roof",
-      "Bring the short edges of the 20 × 12 cm card together. Press the fold, open it again and stand up the roof. Each side measures 10 cm from ridge to foot.",
+      "Cut out two parts",
+      "Draw a roof 20 × 12 cm and a floor 12 × 12 cm and cut them out. Fold the roof in half so that each side is 10 cm. Press the fold and open it again.",
     ]
   - [
-      "Tape the feet",
-      "Find the centre of the 30 × 30 cm base. Measure 6 cm left and right from it. Put the front corners there. Tape the feet parallel to each other, 12 cm apart.",
+      "Tape on the floor",
+      "Stand a short edge of the roof on an edge of the floor. Tape them together from outside and fold the rest of the tape under the floor. Tape the other side in the same way.",
     ]
   - [
-      "Attach both ends",
-      "Tape one end of the 20 cm line and one side of the 4 cm elastic to the front tip of the ridge. Lead the loose line to the left and the elastic to the right.",
+      "Attach the line and the band",
+      "Cut 25 cm of line. Lay its end on the front tip and tape it down. Pass the tape through the rubber band too, which measures 8 cm lying loose. The line leads to one side, the band to the other.",
     ]
   - [
-      "Mark the anchors",
-      "Measure 13 cm left from the centre for B and 13 cm towards you for C. Leave the line loose for A. At B or C tape it taut across the mark. Keep the tip over the centre.",
+      "Mark B, C and D",
+      "Tape the base to the table. Mark the centre 15 cm from every edge. Measure 12 cm from it to B on the line side, to D on the band side and to C towards you. Letter the marks. Stand the front tip over the centre. Draw round the floor.",
+    ]
+  - [
+      "Stretch and mark",
+      "Keep your face to one side. Hold the band level with the tip and pull slowly until your fingers are above D. ⏳ Hold, and with your other hand make a dot at the front corner nearer to B. Let the band go slack slowly and write A, B or C beside the dot. The picture shows the line loose.",
+    ]
+  - [
+      "Try B and C, then measure",
+      "Return the tent to its outline. For B and then for C, lay the line on the mark so that it does not sag and tape it down. Before C peel the line off B. The tip stays over the centre. After the third pull move the tent away. Put the zero of the ruler at the outline corner nearer to B and read the mm to each dot.",
+    ]
+checks:
+  - [
+      "The roof has come off",
+      "Press the roof edge to the floor edge. Tape them with a longer piece and fold it under the floor. Repeat the pull.",
+    ]
+  - [
+      "The tent has tipped over",
+      "Stand the tent on its outline. Hold the band level with the tip, no higher, and pull more slowly.",
     ]

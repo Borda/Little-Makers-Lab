@@ -4,7 +4,7 @@ Purpose: Give the illustrator the same tap target and tabletop reference for the
 Scope: Read centimetres from the prepared lab geometry. Model the outer surfaces of a closed carton and an
     uncompressed sponge. Check room for a fingertip at each distance without drawing the child's hands.
 Usage: Run make model vibration-isolation or make render vibration-isolation from the project root.
-Outputs: Populate the shared Blender studio with the padded trial, a pencil cross and a blue wooden table.
+Outputs: Populate the shared Blender studio with the padded trial, a pencil cross and a light wooden table.
 Failure: Raise ValueError before saving if a contact, alignment or clearance check fails.
 Used by: The model and illustrated lab builds in tools/build.py through tools/studio.py.
 """
@@ -51,7 +51,7 @@ def _check_fit(d, table, body, lid, sponge=None):
 def assemble() -> None:
     """Check direct contact first, then raise the same carton onto a foam pad."""
     d = dimensions()
-    wood = material("Blue stained wood", (0.038, 0.145, 0.33), (0.4, 9, 8), 0.011)
+    wood = material("Light oak wood", (0.66, 0.53, 0.38), (0.4, 9, 8), 0.011)
     paper = material("Kraft card", (0.64, 0.33, 0.13), (12, 12, 12), 0.013)
     wrap = material("Turquoise paper", (0.022, 0.58, 0.55), (12, 12, 12), 0.008)
     foam = material("Golden sponge", (1, 0.57, 0.032), (7, 7, 7), 0.19)

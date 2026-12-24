@@ -1,22 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="236" viewBox="0 0 600 236">
-  <g transform="translate(0 -20) scale(1 .82)">
-  <path data-map="hide" d="M162 295L516 198L581 218L381 311Z" fill="#EEF2F3"/>
-  <g stroke="#153449" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M39 184L318 95L560 174V186L282 277L39 196Z" fill="#B08557"/>
-    <path d="M39 184L318 95L560 174L282 264Z" fill="#E5BD86"/>
-    <path d="M138 178L163 186L284 147L271 140ZM217 204L240 212L363 173L339 166Z" fill="#FFE49E" stroke="#A4773C" stroke-width="2"/>
-    <path d="M152 184L191 100L269 132L230 209Z" fill="#813F22"/>
-    <path d="M152 184L191 100L315 62L277 147Z" fill="#FFC56F"/>
-    <path d="M191 100L315 62L354 171L230 209Z" fill="#EF873E"/>
-    <path d="M202 103L310 69L347 167" fill="none" stroke="#FFD595" stroke-width="3"/>
-    <path d="M191 100L83 125" stroke="#103C4A" stroke-width="5.5"/>
-    <path d="M191 100L83 125" stroke="#439C99" stroke-width="2"/>
-    <path d="M83 117L102 123L83 133L64 127Z" fill="#FFE49E" stroke="#A4773C" stroke-width="2"/>
-    <path d="M191 100Q232 110 272 127Q228 120 191 100" stroke="#BA3F34" fill="none" stroke-width="4"/>
-    <path d="M286 129L342 144" stroke="#BA3F34" stroke-width="5"/>
-    <path d="M330 132L348 146L325 151Z" fill="#BA3F34" stroke="none"/>
-    <path d="M216 218l20 7m-1-13l-18 17" stroke="#685844" stroke-width="3"/>
-    <path d="M200 86L188 91L181 99L192 105L203 98Z" fill="#FFE49E" stroke="#A4773C" stroke-width="2"/>
-  </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Card tent with a loose line and three marks</title>
+  <path d="M24.6 288.1L459.6 288.1L459.6 299.7L24.6 299.7Z" fill="#B08557" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M459.6 288.1L655.4 135.9L655.4 147.5L459.6 299.7Z" fill="#A3743F" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M24.6 288.1L459.6 288.1L655.4 135.9L220.4 135.9Z" fill="#E5BD86" stroke="#8F4A26" stroke-width="2.5"/>
+  <circle cx="166" cy="212" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <circle cx="261.7" cy="272.9" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <circle cx="514" cy="212" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <text data-role="part" x="124.675" y="237.375" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
+  <text data-role="part" x="284.61" y="281.02" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">C</text>
+  <text data-role="part" x="538.36" y="220.12" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">D</text>
+  <path d="M253.0 212.0L340.0 96.0L356.3 117.8L331.3 151.1Z" fill="#A8562A" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M253.0 212.0L427.0 212.0L381.3 151.1L331.3 151.1Z" fill="#FFD9A0" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M340.0 96.0L418.3 35.1L505.3 151.1L427.0 212.0Z" fill="#F39B58" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M253.0 212.0L340.0 96.0L427.0 212.0Z" fill="none" stroke="#8F4A26" stroke-width="3.5"/>
+  <path d="M340.0 96.0C253.0 90.2 234.9 237.4 165.3 257.7" fill="none" stroke="#0B5A55" stroke-width="5"/>
+  <path d="M347.8 100.3C397.9 128.3 405.9 128.3 428.2 178.1C423.2 178.1 388.1 150.4 347.8 100.3" fill="none" stroke="#C0392B" stroke-width="4"/>
+  <path d="M326.2 114.3L340.7 94.0L349.8 86.9L367.2 108.7L358.1 117.2L340.7 94.0Z" fill="#FFE08A" stroke="#8A5A12" stroke-width="1.8"/>
 </svg>

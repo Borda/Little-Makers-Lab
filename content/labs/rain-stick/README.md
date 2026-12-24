@@ -2,28 +2,31 @@
 
 ## 🧪 Family trial
 
-At an indoor table, scrunch the long foil piece into a rope. Coil it loosely around a thick marker, slide it off and spread it along the inside of the cardboard tube. The coil should span the tube without blocking it. Tape a foil square over each end and mark one cap. Add one tablespoon of dry rice before sealing the second end. Use the same stick, rice and foil for every comparison.
+Cut one 60 × 30 cm piece of foil and two 9 × 9 cm squares. Stand the tube on an indoor table, fold a square over its open end, tape it all the way round and draw a dot just below the tape. Scrunch the large piece from both long sides into a thin rope. Wind it six times around a marker about 2 cm thick, slide the coil off and stretch it until it is as long as the tube. Push it in and look for turns along the whole length. Stand the stick on its dotted end, add half a tablespoon of dry rice for drizzle or a whole one for a downpour, and close the second end like the first. An adult turns the stick over above the table to check for leaks. Use the same stick and the same rice for every comparison.
 
-Before each measurement, collect the rice at the marked end and return to horizontal. Lift that end in a steady motion to the target tilt and hold it there. Ask a helper to time from the first rustle to the last. Compare approximate inclines of 30°, 60° and 90° using the diagram. A silent count is a rough alternative to a stopwatch. Repeat timings if the ranking is unclear. How the coil fits and how quickly you lift the tube can affect the result.
+Before each trial, hold the dot down and shake until the rice is quiet, then lay the stick flat. Keep the other end on the table, lift the dotted end briskly to the tilt in the diagram and hold it there. With a 25 cm tube that end stands about 18 cm above the table at 45° and 22 cm at 60°, so a ruler sets the tilt. Count evenly from the first rustle to silence. Rank the three tilts, with 1 for the longest rain. The sound may last only a second or two in a 25 cm tube, so the card asks for an order and not for seconds. Repeat a tilt when the order is unclear. How the coil fits and how quickly you lift the tube can affect the result.
 
-The consumed foil, tape and rice are estimated at CZK 5–20 with a reused tube. Borrow the tablespoon, thick marker and stopwatch.
+The gentlest tilt is 45°. An earlier version used 30°, where rice may stay behind the turns of foil instead of running to the end. The 10–12 challenge explores that limit by raising the dot slowly until the rain starts. This limit and the ranking have not been timed with a real stick yet.
+
+The consumed foil, tape and rice are estimated at CZK 5–20 with a reused tube. Borrow the tablespoon, thick marker, scissors and ruler.
 
 ## 🔎 Sources and safety
 
-The foil spiral, taped foil caps and grain impacts come from Questacon’s rainstick activity. [Purdue Extension’s rain stick instructions](https://extension.purdue.edu/news/2022/04/celebrate-earth-day-at-home-with-these-kid-friendly-activities.html) also use a coiled foil insert and rice. The timing comparison uses one sealed tube at three tilts. An adult helps seal both ends, checks for leaks and keeps loose rice away from children under three. Stop and clean up if grains escape. [CPSC small-parts guidance](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
+[Purdue Extension’s rain stick instructions](https://extension.purdue.edu/news/2022/04/celebrate-earth-day-at-home-with-these-kid-friendly-activities.html) crunch foil into a long thin piece, coil it like a spring and add rice. The comparison uses one sealed tube at three tilts. An adult helps tape both ends, checks for leaks and keeps loose rice away from children under three. Stop and clean up if grains escape. An adult then tapes a cross over a torn cap. A cap peeled off to spread the coil needs a new 9 × 9 cm square. [CPSC small-parts guidance](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
 
 ## 📐 Model
 
-The [geometry file](dimensions.yaml) specifies a 25 cm tube, a five-turn foil spiral and a 15 mL bulk rice dose. The foil centreline measures 58.12 cm. The fitted coil clears the inner wall by 0.12 cm, the estimated chamber volume after the coil is 329.9 mL and the cap height differences are 12.50, 21.65 and 25.00 cm across the three tilts. The Blender scene includes a small sample of individual rice shapes to show their scale relative to the coil. Check the seal and time the rustle with a real stick.
+The [geometry file](dimensions.yaml) specifies a 25 cm tube, a 2 cm marker, a six-turn foil coil and a 15 mL bulk rice dose. The coil keeps the width of the marker and rests on the lower wall of the tube. Its centreline measures 53.08 cm, so the 60 cm foil is long enough. The model leaves 0.01 cm between the coil and the wall. The estimated chamber volume after the coil is 335.9 mL and the marked end stands 17.68, 21.65 and 25.00 cm above the other end across the three tilts. The Blender scene includes a small sample of individual rice shapes to show their scale relative to the coil. Check the seal and listen to the rustle with a real stick.
 
 ## 🔬 Checked science
 
-- On a gentler tilt, less of the grains' weight pulls them along the tube, so they fall more slowly and the rustle lasts longer.[^1] The source gives the pull along a slope as the weight times sin θ for a smooth block. Rice also bounces off the coils and rubs the foil, so the card's ranking of the three tilts is an expectation to time, not a calculation.
-- Grains hitting the foil coils make the rustle: unable to verify. The Questacon page the family trial adapts could not be opened here (curl failed with an HTTP/2 error, WebFetch timed out and then returned 403), and no other allowed source was found.
+- On a gentler tilt, less of the grains' weight pulls them along the tube, so they fall more slowly and the rustle lasts longer.[^1] The source gives the pull along a slope as the weight times sin θ for a smooth block. Rice also bounces off the coils and rubs the foil, so the card's ranking of the three tilts is an expectation to test, not a calculation.
+- Grains tapping the parts inside the tube make the rustle.[^3] The Exploratorium describes nails pushed through the tube, and the card applies the same cause to turns of foil. The family can check it by comparing the tube before and after the coil goes in.
 - Loose rice and small parts are a choking risk for children under three.[^2] The CPSC page states the rule for toys and children's products, so the card applies it to loose rice by analogy.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Film footsteps*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Rice rainstick* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Rice rainstick* and update the supporting notes.
 - **v1.2** — Add checked-science sources and reword the reason for the rain stick rustle.
@@ -31,5 +34,7 @@ The [geometry file](dimensions.yaml) specifies a 25 cm tube, a five-turn foil sp
 - **v1.0** — Introduce *Rice rainstick* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: University Physics Volume 1, 6.2 Friction, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/6-2-friction>. "The component of the weight down the slope is equal to m g sin θ". Fetched 2026-12-15.
+
+[^3]: Make Your Own Rainstick, Exploratorium Science Snacks. <https://www.exploratorium.edu/snacks/make-your-own-rainstick>. "Each time a dry bean or grain of raw rice hits a nail it makes a tiny click." Fetched 2026-12-23.
 
 [^2]: Small Parts and Choking Hazard Labeling FAQs, U.S. Consumer Product Safety Commission. <https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs>. "prevents deaths and injuries to children under three from choking on, inhaling, or swallowing small objects". Fetched 2026-12-15 (WebFetch only).

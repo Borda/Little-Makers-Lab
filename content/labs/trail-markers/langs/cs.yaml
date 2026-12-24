@@ -1,35 +1,45 @@
 title: Značky za zatáčkou
-question: 🔮 Odhadni – Při kterém rozestupu uvidíš za zatáčkou celou značku?
+question: 🔮 Odhadni – Kolik ze značky uvidíš, když ji posuneš dál za zatáčku?
 materials:
-  - item: 📄 Papír nejméně 21 × 19 cm
+  - item: 📄 1 list papíru A4
 tools:
   - item: 📦 Krabice
-    detail: 10 × 10 × 8 cm
-  - item: 🧱 Světlá kostka 2 cm
-  - item: 📏 Pravítko a ✏️ tužka
+    detail: asi 10 × 10 × 8 cm
+  - item: 🧱 1 světlá kostka 2 cm
+    alternative: hrací kostka
+  - item: 📏 Pravítko 20 cm a ✏️ tužka
 steps:
-  - 📏 Na list nakresli cestu podle obrázku. Dej krabici dovnitř ohybu, 3 cm od obou čar.
-  - Označ start 7 cm před ohybem a body 3, 7 a 12 cm za ním. Od startu jsou to rozestupy 10, 14 a 19 cm. Tipni si, co uvidíš.
-  - 🧑 Dospělý drží pravítko svisle na startu. Vyhlížej značku jedním okem 4 cm nad startem. Pomocník překládá kostku.
-  - ✅ Zapiš, kde vidíš celou kostku. Pokus zopakuj ze stejné výšky.
-rows: [Rozestup, Můj tip, Celá vidět]
-variants: [10 cm, 14 cm, 19 cm]
-reason: Oko vidí po přímce. Na některých místech se krabice dostane na přímku mezi okem a kostkou a kostku zakryje. Na jiných je přímka volná, takže kostku uvidíš.
-help: Pomozte s výškou oka u stabilního stolu. Při nepohodlí zvedněte hlavu a skončete.
+  - 📏 Papír polož delší stranou k hraně stolu. Nakresli od ní cestu a za zatáčkou tečky 2, 4 a 7 cm.
+  - Přisuň krabici do zatáčky, 3 cm od obou čar. Do tabulky napiš ke každé tečce tip – celá, kousek, nic.
+  - Kostka je značka. Dej ji na tečku 2. Skrč se za start. Jedno oko dej těsně nad hranu stolu, druhé zavři.
+  - ✅ Kolik z kostky vidíš? Vstaň a zapiš to. Zkus tečku 4 a pak 7. Bolí tě krk? Skonči.
+rows: [Za zatáčkou, Můj tip, Vidím]
+variants: [2 cm, 4 cm, 7 cm]
+reason: Světlo z kostky letí k oku rovně. Krabice ho nepustí skrz, a tak zakrytou část kostky nevidíš. Vyšel ti tip? Stejně zmizí kamarád za rohem.
+help: Vyberte pevný stůl. Papír má ležet přesně u hrany. Když dítě bolí krk nebo záda, ať skončí.
+easier: Nekresli nic. Schovej kostku za krabici a najdi místo, odkud ji uvidíš.
+next: Krabice skryla kostku. Co schová medvěd světlu?
 challenges:
-  - Ohlas, kdy se ukáže celá značka.
-  - Který rozestup fungoval dvakrát?
-  - Tipni a ověř počet celých značek z 6 cm.
+  child: Vrať kostku na tečku 2. Posouvej ji po čáře, až zmizí. O kolik cm se posunula?
+  teen: Posuň krabici na 6 cm od první čáry. Tipni a ověř znovu všechny tři tečky.
 how: 🛠️ Připrav si cestu
-test: 🧪 Prověř rozestupy
-why: 💡 Pochop výhled za ohyb
+test: 🧪 Prověř tři místa
+why: 💡 Pochop výhled za roh
 improve: 🚀 Vylepši viditelnost
-gap: Vzdálenost podél cesty
+gap: Za zatáčkou
 construction:
-  - ["Nakresli cestu", "Podle obrázku nakresli na papír cestu se zatáčkou. Čáry táhni podél pravítka."]
-  - ["Postav krabici", "Dej krabici do vnitřního rohu cesty. Od obou čar ji odsuň na 3 cm."]
-  - ["Označ body", "Odměř 7 cm zpět od ohybu a udělej start. Za ohybem udělej tři tečky 3, 7 a 12 cm od ohybu."]
   - [
-      "Najdi výšku oka",
-      "🧑 Dospělý drží pravítko svisle na startu. Skloň hlavu, až je oko 4 cm nad startem. Druhé oko zavři.",
+      "Nakresli cestu",
+      "Papír polož delší stranou přesně k hraně stolu. Na hraně odměř 8 cm od levého rohu a udělej tečku. To je start. Od ní nakresli rovně první čáru, 14 cm. Tam zatoč doprava a nakresli druhou čáru, 10 cm. Nulu pravítka nech v zatáčce, udělej tečky 2, 4 a 7 cm a napiš k nim čísla.",
     ]
+  - [
+      "Přisuň krabici",
+      "Polož krabici na papír a přisuň ji do zatáčky. Pravítkem změř mezeru k první čáře a pak k druhé. Obě mají mít 3 cm.",
+    ]
+  - [
+      "Najdi místo pro oko",
+      "Polož kostku středem na tečku 2. Skrč se před stolem za start. Otevřené oko dej přímo za tečku startu, těsně nad hranu stolu. Brada zůstane pod hranou. Druhé oko zavři. Pro každou tečku se vrať na stejné místo.",
+    ]
+checks:
+  - ["Oko je daleko od startu", "Díváš se kolem krabice z boku. Posuň hlavu tak, aby oko bylo přímo za tečkou startu."]
+  - ["Krabice stojí nakřivo", "Někdo do ní strčil. Srovnej ji podle čar a znovu změř obě mezery, 3 cm."]

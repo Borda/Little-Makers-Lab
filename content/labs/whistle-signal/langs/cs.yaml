@@ -1,25 +1,28 @@
 title: Píšťalka za rohem
-question: 🔮 Odhadni – Kolikrát ze tří zavolání a kolikrát ze tří hvízdnutí tě uslyší kamarád za rohem?
+question: 🔮 Odhadni – Kolik ze 3 zavolání a 3 hvízdnutí uslyší kamarád za rohem?
 materials:
-  - item: 3 kamínky nebo klacíky
+  - item: 🪨 3 kamínky nebo klacíky
     detail: na značky
 tools:
-  - item: Plastová píšťalka
+  - item: 📣 Plastová píšťalka
     detail: bez šňůrky na krk
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka a 📚 kniha
+    detail: pod tento list
 steps:
-  - "🧑 Dospělý najde plnou zeď aspoň 12 m dlouhou a odpočítá od rohu 15, 30 a 45 kroků. Polož tam značky. Kamarád sedí za rohem. Dospělý musí vidět vás oba."
-  - Zvol značku pro hlas a pro píšťalku. Tipni, co doletí dál. U první značky třikrát zavolej „Haló!“. Kamarád ukáže dospělému jeden prst za každé slyšené zavolání.
-  - Zapiš počet od dospělého. Kamarád spustí ruku. Třikrát hvízdni a ✅ stejně zapiš druhý počet.
-  - Zopakuj u dalších značek. ⏳ Počkej na ticho. Skonči při autech nebo větru.
+  - "🧑 S dospělým najdi roh plné zdi. Jdi od něj podél zdi. Vždy po 15 krocích polož jeden kamínek."
+  - "Tečkou v každém řádku tipni, kde bude víc čárek. List, knihu a tužku dej kamarádovi za roh."
+  - "U prvního kamínku se otoč k rohu. Třikrát zavolej „Haló!“, pak třikrát krátce hvízdni. Kamarád udělá čárku za každý zvuk, který uslyší."
+  - "⏳ Počkej na ticho. Opakuj u dalších kamínků. ✅ Spočítejte čárky. Při autech nebo větru skonči."
 rows: [Od rohu, Hlas, Píšťalka]
 variants: [15 kroků, 30 kroků, 45 kroků]
-reason: Hlas i píšťalka rozechvějí vzduch. Chvění slábne s dálkou a zeď ho za rohem ztlumí. Ostrý tón píšťalky můžeš mezi jinými zvuky snáz rozeznat. Vyšel ti tip? Proto ji nosí rozhodčí.
-help: Mimo silnici a na dohled. Foukejte jen od lidí, nikdy k uchu blíž než 15 kroků. Píšťalku nenoste na šňůrce kolem krku; do 3 let je malá. Skončete za soumraku.
+reason: Hlas i píšťalka rozechvějí vzduch. Chvění se rozbíhá do šířky, proto slábne. Hluboký hlas se líp ohne za roh, vysoký tón zase líp zachytí ucho. Proto má rozhodčí píšťalku. Vyšel ti tip?
+help: Plná zeď aspoň 12 m, mimo silnici, obě děti na dohled. Pískat krátce, od lidí, až od 1. kamínku, dítě nejvýš 12×. Bez šňůrky na krk, ne do 3 let. Píšťalku mezi dětmi omýt. Za soumraku konec.
 challenges:
-  - Značkou ukaž, co kamarád slyšel.
-  - Kde slyšel méně volání než hvízdání?
-  - Zakryj počty pro píšťalku. Tipni největší rozdíl. Odkryj ho a spočítej.
+  young: Vyměňte si místa. Kolik zvuků slyšíš za rohem ty?
+  child: O kolik čárek se u každého kamínku liší hlas a píšťalka?
+  teen: U třetího kamínku se otoč zády k rohu. Tipni nové počty a zkus to.
+easier: Zůstaň u prvního kamínku. Kamarád ukáže počet na prstech, dospělý ho ohlásí.
+next: Které zvuky blízko a daleko schovává les?
 how: 🛠️ Připrav místo
 why: 💡 Pochop, jak zvuk letí
 test: 🧪 Porovnej hlas a píšťalku
@@ -27,18 +30,20 @@ improve: 🚀 Vylepši pokus
 gap: Kroky od rohu
 construction:
   - [
-      "Najdi roh",
-      "🧑 S dospělým vyber plnou zeď dlouhou aspoň 12 m, třeba stěnu domu. Stůj u jejího konce. Za rohem nesmí být silnice ani cizí lidé.",
-    ]
-  - [
       "Odměř kroky",
-      "Jdi od rohu podél zdi, asi 1 m od ní. 🧑 Dospělý počítá kroky s tebou. Po 15 krocích polož kamínek. Stejně polož další po 30 a po 45 krocích. Leží kamínky v jedné řadě?",
+      "🧑 S dospělým vyber plnou zeď, plot s mezerami nestačí. Jdi od rohu rovně podél ní, asi 1 m daleko. Napočítej 15 kroků a polož kamínek. Pak počítej znovu od jedné do 15 a polož druhý. Stejně polož třetí. Když zeď skončí, jdi dál rovně.",
     ]
   - [
       "Posaď kamaráda",
-      "Kamarád si sedne za roh, 3 kroky od rohu a 1 m od zdi, čelem od budovy. 🧑 Dospělý stojí vně rohu na straně, odkud vidí vás oba. Kamarád mu zkusí ukázat prsty. Jsou vidět?",
+      "Kamarád obejde roh a udělá 3 kroky podél druhé zdi. Sedne si 1 m od ní, zády k domu. Na knize má tento list. 🧑 Dospělý stojí tam, odkud vidí vás oba. Od kamínku kamaráda vidět nesmíš.",
     ]
   - [
-      "Zavolej a zapískej",
-      "Stůj u značky čelem k rohu. Třikrát zavolej „Haló!“. Kamarád ukáže dospělému počet prstů a spustí ruku. Dospělý ti počet řekne. Pak stejně zkus tři hvízdnutí do volného prostoru.",
+      "Zavolej a hvízdni",
+      "Dospělý ohlásí „Patnáct!“ a kamarád najde řádek. Třikrát zavolej, mezi zvuky vždy napočítej do tří. Čárky patří pod Hlas. Stejně třikrát hvízdni. Čárky patří pod Píšťalku. Než jdeš dál, vyndej píšťalku z pusy.",
     ]
+checks:
+  - [
+      "V okénku je víc než 3 čárky",
+      "Kamarád započítal i jiný zvuk. Škrtněte je a počkejte na ticho. Zopakuj volání nebo hvízdání z toho okénka.",
+    ]
+  - ["Od kamínku vidíš kamaráda", "Kamarád udělá 3 kroky podél druhé zdi a sedne si 1 m od ní. Podívej se znovu."]

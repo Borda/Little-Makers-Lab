@@ -1,25 +1,26 @@
 # 🫁 Paper lungs with bellows
 
-Test indoors at a table. Use the same tape seals, straw and starting bellows height (4 cm) to compare no push, half push (2 cm remaining) and a gentle full press. Measure the recipient at its highest point while holding the stroke. If the paper bag stays creased between strokes, flatten it gently while refilling the bellows. Two people can hold the bellows and read the ruler. Keep the bags on the table and away from faces, supervise throughout, and stop if a seam leaks. An adult snips the sealed edge. A thin reused paper bag, small food-storage bag, paper straw and tape cost an estimated CZK 10–30 in portions. Scissors, a ruler and pencil are household tools.
+Test indoors at a table. Use the same tape seals, straw and starting bellows height (4 cm) to compare the bellows at 4 cm, pressed to 2 cm and pressed flat. Measure the paper lungs in millimetres at their highest point while the bellows are held. An adult holds the 2 cm press. The child presses the bellows flat with one hand and measures with the other. Keep the bags on the table and away from faces, supervise throughout, and stop if a seam leaks. An adult cuts the straw to 10 cm and an opening in the seam opposite the zip. A thin reused paper bag, small food-storage bag, paper straw and tape cost an estimated CZK 10–30 in portions. Scissors, a ruler and a red coloured pencil are household tools.
 
 Ask a friend to guess the height before you press. To repeat a trial, unzip the bellows, flatten the paper pouch, reopen the bellows to 4 cm and zip it shut. The tube and both tape seals stay in place.
 
 ## 🔬 Checked science
 
-- In the model the hand pushes air into one paper chamber. During inhalation the chest cavity enlarges, the lungs expand and outside air enters.[^1]
+- In the model the hand pushes air into one paper chamber. During inhalation the chest cavity enlarges, the lungs expand and outside air is drawn in.[^1] The card states this difference and the last drawing shows both cases side by side.
 - Keep the plastic bag on the table, away from faces and out of reach of younger children. A bag can cover the mouth and nose.[^2]
 
 ## 📐 Geometry
 
-The CAD assembly checks both bag footprints (16 × 18 cm and 12 × 16 cm), the inside-facing mouths, two 2 cm straw insertions and one 6 cm bridge between mouths. Bag height variants are illustrative static shapes. Air leakage, bag stiffness, measured inflation, print and child trials remain pending.
+The opening shows the start, with the bellows at 4 cm and the lungs flat. The CAD assembly checks both bag footprints (16 × 18 cm and 12 × 16 cm), with the 16 cm zip side and the 12 cm paper mouth across the straw, the inside-facing mouths, two 2 cm straw insertions and one 6 cm bridge between mouths. Bag height variants are illustrative static shapes. Air leakage, bag stiffness, measured inflation, print and child trials remain pending.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Diaphragm in a bottle*. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Paper lungs with bellows* and revise the trial instructions.
 - **v1.2** — Clarify how an adult holds the bellows while the child measures the paper lungs and resets the bag.
 - **v1.1** — Clarify how to reopen the bellows and reword the reason on how lungs fill.
 - **v1.0** — Introduce *Paper lungs with bellows* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: How the Lungs Work, National Heart, Lung, and Blood Institute. <https://www.nhlbi.nih.gov/health/lungs/breathing-benefits>. "As your lungs expand, air is sucked in through your nose or mouth." Fetched 2026-12-20.
+[^1]: How the Lungs Work, National Heart, Lung, and Blood Institute. <https://www.nhlbi.nih.gov/health/lungs/breathing-benefits>. "This increases the space in your chest cavity, and your lungs expand into it. … air is sucked in through your nose or mouth." Fetched 2026-12-24.
 
 [^2]: Preventing suffocation and choking, Small objects, Institut national de santé publique du Québec. <https://www.inspq.qc.ca/en/tiny-tot/child/safety/preventing-suffocation-chocking>. "Your child can also suffocate on objects (like a plastic bag), that risk covering her mouth and nose preventing her from breathing." Fetched 2026-12-20.

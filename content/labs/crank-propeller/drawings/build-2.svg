@@ -1,13 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g transform="translate(196 106) scale(1.08)"><path d="M-112 22L-28 4 -28 -11 28 -23 28 -8 112 -26 112 -49 28 -31 -28 -19 -112 -1Z" fill="#BEE3D8" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M-112 -1L-122 -28 -38 -46 -28 -19Z M28 -31L37 -9 121 -27 112 -49Z" fill="#57B9AB" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="0" cy="-14" rx="4" ry="4" fill="#153449" stroke="#153449" stroke-width="3"/>
-</g><path d="M71 128Q45 101 69 75" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M69,75 63.9,89.4 55.1,81.2Z" fill="#066E69" stroke="#066E69" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M327 36Q355 54 333 73" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M333,73 339.7,59.3 347.5,68.4Z" fill="#066E69" stroke="#066E69" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M155 186H224M155 186L202 140" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M181 160Q195 172 195 186" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="251" y="170" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">45°</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" stroke-linecap="round" stroke-linejoin="round">
+  <title>Bend both darker flaps towards you and check the slope with the triangle</title>
+  <path d="M101.7 113.8L16.7 95.1L24.2 54.0L109.2 72.7Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.6"/>
+  <path d="M16.7 95.1L101.7 113.8L112.3 76.2L168.9 88.7L253.9 107.4L243.3 144.9L158.3 126.2L147.7 163.8L91.1 151.3L6.1 132.6Z" fill="#B5EBE3" stroke="#0B5A55" stroke-width="2.6"/>
+  <path d="M158.3 126.2L243.3 144.9L235.8 156.9L150.8 138.2Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.6"/>
+  <path d="M158.3 126.2L156.7 132.0M155.3 136.8L153.7 142.6M152.3 147.4L150.7 153.2M149.3 158.0L147.7 163.8M147.7 163.8L154.1 165.2M158.9 166.3L165.3 167.7M170.2 168.7L176.5 170.1M181.4 171.2L187.8 172.6M192.6 173.7L199.0 175.1M203.9 176.2L210.2 177.6M215.1 178.6L221.5 180.0M226.3 181.1L232.7 182.5M232.7 182.5L234.3 176.7M235.7 171.9L237.3 166.1M238.7 161.3L240.3 155.5M241.7 150.7L243.3 144.9" fill="none" stroke="#0B5A55" stroke-width="1.8" stroke-linecap="butt"/>
+  <path d="M75.4 24.9Q91.4 42.9 64.6 54.8M75.2 51.9L64.6 54.8L65.6 43.9" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M194.4 190.4Q210.4 174.4 195.4 144.2M196.1 155.2L195.4 144.2L205.9 147.6" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M250 195H396" fill="none" stroke="#B9CDD5" stroke-width="5"/>
+  <path d="M310 190H390.0V110.0Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <text data-role="measure" x="362" y="181" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">45°</text>
+  <path d="M306 188H262" fill="none" stroke="#0B5A55" stroke-width="9"/>
+  <path d="M306 188H262" fill="none" stroke="#B5EBE3" stroke-width="4.4"/>
+  <path d="M306 188L364.3 125.7" fill="none" stroke="#0B5A55" stroke-width="9"/>
+  <path d="M306 188L364.3 125.7" fill="none" stroke="#45B8AC" stroke-width="4.4"/>
 </svg>

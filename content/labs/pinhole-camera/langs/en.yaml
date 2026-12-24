@@ -1,28 +1,31 @@
 title: Indoor pinhole camera
-question: 🔮 Predict – Which way will the bright spot move when you raise the torch?
+question: 🔮 Predict – Where will the bright spot move when you raise the torch?
 materials:
   - item: 📄 1 sheet of black A4 card
     detail: for the mask
   - item: 📄 1 sheet of white A4 card
     detail: for the screen
 tools:
-  - item: 🔦 1 AA LED torch
+  - item: 🔦 1 LED torch
     detail: with a wide beam
+  - item: 📚 Books
+    detail: for a stack up to 14 cm
   - item: 📏 20 cm ruler and ✏️ pencil
-  - item: 🪵 1 pointed skewer and 🔪 cutting board
+  - item: 🪵 1 pointed skewer and 🟫 wooden board
 steps:
-  - 🧑 An adult pokes a 2 mm hole 10 cm above the middle of a long mask edge.
-  - ↪️ Lay both cards sideways. Fold up 4 cm on each side at right angles. Stand them parallel on a table, screen 15 cm behind the mask.
-  - 🧑 Darken the room. An adult holds the torch level 15 cm in front of the mask, lighting the hole. Measure from table to lens centre.
-  - Look where the spot lands. Draw your guesses. Vary only the height. Watch from the side. Draw each spot.
-rows: [Lens height, My guess, Spot]
-variants: [5 cm, 10 cm, 15 cm]
-reason: Light travels straight. From up high it slopes down to the hole and keeps going down. Did you guess right?
-help: Use the skewer on the board. LED only, no sun. Keep light out of eyes. Switch off if dazzled.
+  - ✏️ Dot the black card 10 cm above the middle of a long edge. 🧑 An adult pokes a 2 mm hole.
+  - ↪️ Fold up 4 cm on the short sides of both cards. Stand them 15 cm apart, folds away from the torch.
+  - Lay the torch on books, 15 cm in front of the hole. The middle of its glass is 10 cm above the table.
+  - Darken the room, switch on. Look only at the screen, never into the light. Mark the middle of the spot. Guess for 15 cm, add books. Change only the height.
+rows: [Glass height, My guess (cm), Spot (cm)]
+variants: [10 cm, 15 cm, 5 cm]
+reason: Light travels straight. From a high torch it slopes down through the hole, so the spot drops. Right guess? Raise the torch beside a mug too. What does its shadow do?
+help: Poke on the board, put the skewer away. LED only, never sun. Keep light out of eyes. If dazzled, switch off.
 challenges:
-  - Point out a target for the light. Did the spot land there?
-  - How many cm did the spot move between two marks?
-  - Guess its position at 12 cm. An adult holds the torch level at the same distance. Mark the spot and compare.
+  child: Measure how many cm the spot moved between 10 and 15 cm.
+  teen: Pick a height from 5 to 15 cm. Mark a guess. How many cm off is it?
+easier: Hold the torch, move it slowly and point to the spot.
+next: This spot is dim. Can a magnifier focus a picture?
 how: 🛠️ Build the camera
 why: 💡 Understand the light path
 test: 🧪 Test three heights
@@ -30,18 +33,39 @@ improve: 🚀 Improve your guess
 gap: Each side of the mask
 construction:
   - [
-      "A hole in the card",
-      "Lay the black card landscape on the board. Measure 10 cm up from the middle of the bottom edge. 🧑 An adult makes a 2 mm hole here with the skewer.",
+      "A dot on the mask",
+      "Lay the black card sideways. Measure 15 cm from the corner along the bottom edge to find the middle. From there measure 10 cm up and mark a dot. Can't see it? Tilt the card to the light.",
     ]
   - [
-      "Four folds",
-      "On each sheet measure 4 cm in from both short sides. Draw lines parallel to the edges. Fold all four strips up against the ruler to make right angles.",
+      "A hole in the dot",
+      "Lay the card on the board. 🧑 An adult pushes the skewer through the dot and turns it until the hole is 2 mm wide. Then the adult puts the skewer away. Lay the mask on the white card. Can you see white in the hole?",
     ]
   - [
-      "Screen behind the card",
-      "Stand both sheets on their long edges, flaps pointing away from the torch. Put the white sheet 15 cm behind the black one. Check the gap between flat faces on both sides.",
+      "Lines for the folds",
+      "On both cards measure 4 cm from the left and right edges, at the top and bottom. Lay the ruler along the marks and join them with a line.",
     ]
   - [
-      "Position the torch",
-      "Measure 15 cm from the black card towards the torch. 🧑 An adult holds the torch level here facing the hole. Stand the ruler beside the lens with zero on the table. Avoid eyes.",
+      "Sides up",
+      "Hold the ruler right beside the line. Lift the side along the ruler until it stands upright. Fold the other side the same way. Then fold the white card too.",
+    ]
+  - [
+      "Mask and screen",
+      "Stand both cards on their long edges. The folded sides point away from the torch. Put the white screen 15 cm behind the black mask. Measure the gap on the left and right. Is it the same?",
+    ]
+  - [
+      "Torch on books",
+      "Lay the torch on the books, glass facing the hole and sticking out. Measure 15 cm to it from the mask. Add or remove books until the middle of the glass is about 10 cm above the table. Keep a hand on the torch so it does not roll.",
+    ]
+  - [
+      "Mark the spot",
+      "Sit to the side of the screen. Darken the room and switch on the torch. Hold it with one hand. With the other, mark the middle of the spot. Switch off. Measure the mark up from the table and write it in the table on the card. Before the next height, draw a cross where you expect the spot and measure it the same way.",
+    ]
+checks:
+  - [
+      "A card falls over",
+      "Switch off the torch. Fold both sides further until they stand upright. Measure the 15 cm gap again.",
+    ]
+  - [
+      "You see no spot",
+      "Darken the room more. Does the torch miss the hole? Tilt it towards the hole. Keep the middle of the glass at the same height.",
     ]

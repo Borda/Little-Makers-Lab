@@ -1,33 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="550" height="290" viewBox="0 0 550 290">
-  <defs>
-    <g id="card">
-      <rect x="3" y="6" width="79" height="126" rx="6" fill="#79542c" opacity=".28"/>
-      <rect width="79" height="126" rx="6" fill="#fff5df" stroke="#71604c" stroke-width="2"/>
-      <g fill="#9fa8b4" stroke="#586573" stroke-width="2">
-        <circle cx="39.5" cy="27.5" r="13"/>
-        <circle cx="39.5" cy="63" r="13"/>
-        <circle cx="39.5" cy="98.5" r="13"/>
-      </g>
-    </g>
-  </defs>
-  <rect x="6" y="6" width="538" height="278" rx="20" fill="#ecd7b7" data-map="hide"/>
-  <g transform="translate(66 53) rotate(-4 210 63)">
-    <use href="#card"/>
-    <use href="#card" x="95"/>
-    <use href="#card" x="190"/>
-    <use href="#card" x="285"/>
-    <g fill="#de303d" stroke="#962331" stroke-width="2">
-      <circle cx="39.5" cy="27.5" r="13"/>
-      <circle cx="134.5" cy="27.5" r="13"/>
-    </g>
-    <g fill="#ffca31" stroke="#9e6512" stroke-width="2">
-      <circle cx="134.5" cy="63" r="13"/>
-      <circle cx="324.5" cy="63" r="13"/>
-    </g>
-    <circle cx="229.5" cy="98.5" r="13" fill="#37ae74" stroke="#1b6944" stroke-width="2"/>
-    <path d="M27 167 39.5 135 52 167Z" fill="#2461a1" stroke="#173c67" stroke-width="2"/>
-    <rect x="295" y="143" width="63" height="63" rx="4" fill="#9a744e" opacity=".32"/>
-    <rect x="292.5" y="138" width="63" height="63" rx="4" fill="#fff5df" stroke="#71604c" stroke-width="2"/>
-    <circle cx="324" cy="169.5" r="22" fill="#ffca31" stroke="#9e6512" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 236" stroke-linecap="round" stroke-linejoin="round">
+  <title>Four numbered signal cards, an arrow and a paper button</title>
+  <rect x="6" y="6" width="538" height="224" rx="20" fill="#ecd7b7" data-map="hide"/>
+  <g transform="translate(93 19)">
+    <rect x="2" y="4" width="79" height="126.4" rx="6" fill="#CDB48D" stroke="none" stroke-width="0"/>
+    <rect x="0" y="0" width="79" height="126.4" rx="5.53" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="39.5" cy="27.65" r="13.035" fill="#DE303D" stroke="#9C2F22" stroke-width="2"/>
+    <circle cx="39.5" cy="63.2" r="13.035" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <circle cx="39.5" cy="98.75" r="13.035" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <text data-role="part" x="14" y="28" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">1</text>
+    <rect x="96.8" y="4" width="79" height="126.4" rx="6" fill="#CDB48D" stroke="none" stroke-width="0"/>
+    <rect x="94.8" y="0" width="79" height="126.4" rx="5.53" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="134.3" cy="27.65" r="13.035" fill="#DE303D" stroke="#9C2F22" stroke-width="2"/>
+    <circle cx="134.3" cy="63.2" r="13.035" fill="#FFCA31" stroke="#8A5A12" stroke-width="2"/>
+    <circle cx="134.3" cy="98.75" r="13.035" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <text data-role="part" x="108.8" y="28" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">2</text>
+    <rect x="191.6" y="4" width="79" height="126.4" rx="6" fill="#CDB48D" stroke="none" stroke-width="0"/>
+    <rect x="189.6" y="0" width="79" height="126.4" rx="5.53" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="229.1" cy="27.65" r="13.035" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <circle cx="229.1" cy="63.2" r="13.035" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <circle cx="229.1" cy="98.75" r="13.035" fill="#37AE74" stroke="#1F6B45" stroke-width="2"/>
+    <text data-role="part" x="203.6" y="28" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">3</text>
+    <rect x="286.4" y="4" width="79" height="126.4" rx="6" fill="#CDB48D" stroke="none" stroke-width="0"/>
+    <rect x="284.4" y="0" width="79" height="126.4" rx="5.53" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="323.9" cy="27.65" r="13.035" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <circle cx="323.9" cy="63.2" r="13.035" fill="#FFCA31" stroke="#8A5A12" stroke-width="2"/>
+    <circle cx="323.9" cy="98.75" r="13.035" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <text data-role="part" x="298.4" y="28" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">4</text>
+    <path d="M26.86 164.32L39.5 132.72L52.14 164.32Z" fill="#2461A1" stroke="#1F4E86" stroke-width="2"/>
+    <rect x="294.4" y="139" width="63.2" height="63.2" rx="4" fill="#CDB48D" stroke="none" stroke-width="0"/>
+    <rect x="292.3" y="135" width="63.2" height="63.2" rx="4" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="323.9" cy="166.6" r="22" fill="#FFCA31" stroke="#8A5A12" stroke-width="2"/>
   </g>
 </svg>

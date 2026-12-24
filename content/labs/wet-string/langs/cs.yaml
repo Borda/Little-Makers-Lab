@@ -1,45 +1,63 @@
 title: Cesta vody po niti
-question: 🔮 Tipni si hloubku pro každý pokus.
+question: 🔮 Odhadni – Kolik vody zachytí kelímek, když liješ vedle?
 materials:
-  - item: 🧶 2 stejné bavlněné nitě
-    detail: po 30 cm, silnější
-  - item: 💧 Studená voda
+  - item: 🧶 Bavlněná nit
+    detail: 36 cm, tlustá asi 2 mm
+  - item: 💧 Studená voda a 🟨 2 kousky pásky
 tools:
-  - item: 🥛 2 čiré plastové kelímky
-    detail: šířka asi 8 cm
-  - item: 🍽️ Plastový tác s okrajem, 📏 pravítko a ✏️ tužka
+  - item: 🥛 2 stejné čiré plastové kelímky
+    detail: Ø 8 cm
+  - item: 🍽️ Plastový tác s okrajem
+    detail: aspoň 35 cm
+  - item: 🧷 2 kolíčky, 📏 pravítko, ✂️ nůžky, 🖊️ lihový fix, 🧽 hadřík
 steps:
-  - 🧑 Na tác dej kelímek. Okraj druhého drž o 12 cm výš a 15 cm od středu spodního. Před každým pokusem to přeměř pravítkem.
-  - Naplň horní do 2 cm. Pomalu vylij bez nitě a dole změř hloubku v mm (malé dílky).
-  - Nit přidrž uvnitř na horním okraji. 🧑 Dospělý ji napne kousek do spodního kelímku.
-  - Stejně lij po suché, pak po namočené, vymačkané niti. Zapiš hloubky. Spodní kelímek vždy osuš.
+  - Udělej na niti dvě tečky 30 cm od sebe. Na tác nalep dvě pásky 15 cm od sebe. Na jednu postav dolní kelímek.
+  - 🧑 S dospělým nalij do horního kelímku 2 cm vody. Drž ho okrajem nad druhou páskou a pomalu ho vylij. Změř hloubku vody dole v mm.
+  - Vylij a osuš dolní kelímek. Připni suchou nit ke kelímkům. Znovu nalij 2 cm, napni nit a pomalu lij.
+  - Zapiš hloubku. Vylij a osuš dolní kelímek. Namoč nit, vymačkej ji a zkus to potřetí.
 rows: [Nit, Tip (mm), Voda (mm)]
-variants: [Bez nitě, Suchá na začátku, Mokrá na začátku]
-reason: Voda se drží vláken i vody na nich, a proto stéká šikmo po niti, ne svisle dolů. Stejně se na okně drží kapky deště. Vyšel ti tip?
-help: S vodou určitě pomozte. Při rozlití pokus zastavte a mokro utřete.
+variants: [Bez nitě, Suchá nit, Mokrá nit]
+reason: Voda se drží vláken i vody na nich, a proto stéká šikmo po niti, ne svisle dolů. Stejně drží kapky na skle. Najdi je po dešti! Vyšel ti tip?
+help: S vodou určitě pomozte. Při rozlití mimo tác zastavte a utřete.
 challenges:
-  - Ukaž, kde nit ztratila vodu.
-  - O kolik mm vedla mokrá nit?
-  - Osuš cíl. Tipni mm a lij pomaleji po mokré niti.
-how: 🛠️ Připrav dva kelímky
+  child: O kolik mm se liší voda po suché a po mokré niti?
+  teen: Posuň volnou pásku na 12, nebo 17 cm. Tipni mm a lij po mokré niti.
+easier: Mladší pomocník hlídá nit a zavolá „kape!“, když voda spadne vedle.
+next: Voda sjela po niti dolů. Teď ji pošli papírem nahoru!
+how: 🛠️ Připrav cestu z nitě
 why: 💡 Sleduj vodu na niti
 test: 🧪 Doveď vodu k cíli
 improve: 🚀 Vylepši cestu vody
 gap: Vodorovný odstup
 construction:
   - [
-      "Připrav dvě nitě",
-      "🧑 Na tácu postav vedle sebe dva kelímky. Vlevo odměř 2 cm vody. Porovnej obě nitě po 30 cm. Pro první nalévání je nech stranou.",
+      "Udělej na niti tečky",
+      "🖊️ Udělej tečku 3 cm od konce nitě. Natáhni nit podél pravítka. Druhou tečku udělej o 30 cm dál. ✂️ Ustřihni nit 3 cm za ní.",
     ]
   - [
-      "Kam přijde okraj?",
-      "🧑 S dospělým zvedni levý kelímek. Od místa, kudy budeš lít, odměř vodorovně 15 cm ke středu pravého kelímku. Rozdíl výšek okrajů má být 12 cm.",
+      "Připrav tác a vodu",
+      "🟨 Nalep na tác dvě pásky. Jejich středy jsou 15 cm od sebe. Na jednu postav prázdný kelímek, to je dolní. 🧑 S dospělým nalij do druhého kelímku 2 cm vody. To je horní.",
     ]
   - [
-      "Přidrž nit u okraje",
-      "Po pokusu bez nitě osuš spodní kelímek. Horní znovu naplň do 2 cm. Prstem přitiskni suchou nit zevnitř k místu, přes které budeš lít. Volný konec dej dospělému.",
+      "Nalij bez nitě",
+      "Zvedni horní kelímek okrajem nad volnou pásku, asi 13 cm nad okraj dolního. Tipni si. Pomalu vylij všechnu vodu. Voda na podlaze? Zastav a utři ji.",
     ]
   - [
-      "Napni šikmou cestu",
-      "🧑 Dospělý přidrží nit uvnitř spodního kelímku asi 2 cm pod okrajem. Napněte ji bez průvěsu. Než začneš lít, zkontroluj, že nit vede přes horní okraj.",
+      "Připni nit",
+      "Dolní kelímek vylij. Osuš ho i tác. Do horního dej znovu 2 cm vody. 🧷 Na každý kelímek připni jednu tečku. Kolíček patří na okraj, který je dál od druhého kelímku. Nit vede přes otvor. Oba konce visí uvnitř.",
     ]
+  - [
+      "Napni nit a lij",
+      "Drž dolní kelímek. Horní zvedni okrajem nad volnou pásku, až se nit napne. Leží nit na okraji, přes který poteče voda? Tenkým pramínkem vylij všechnu vodu.",
+    ]
+  - [
+      "Změř vodu",
+      "📏 Sundej kolíčky a nit. Pravítko postav nulou dolů vedle dolního kelímku. Dívej se z boku ve výšce hladiny. Zapiš mm. Je kelímek prázdný? Zapiš 0.",
+    ]
+  - [
+      "Namoč nit a zkus to znovu",
+      "Dej do horního kelímku čerstvou vodu. Ponoř do ní celou nit a prsty ji vymačkej. 🧽 Dolní kelímek vylij a osuš. Dolij horní na 2 cm. Připni nit a lij stejně pomalu jako předtím.",
+    ]
+checks:
+  - ["Voda padá hned u okraje", "Lij pomaleji, jen tenkým pramínkem. Posuň nit přesně tam, kde voda přetéká."]
+  - ["Nit visí a kape z prohlubně", "Zvedni horní kelímek výš, až je nit rovná. Okraj drž pořád nad páskou."]

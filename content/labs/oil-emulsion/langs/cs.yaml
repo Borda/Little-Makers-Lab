@@ -1,29 +1,61 @@
 title: Emulze oleje a vody
-question: 🔮 Odhadni – Po kterém šlehání se dvě vrstvy vrátí nejdřív?
+question: 🔮 Odhadni – Olej na vodě plave. Po kterém šlehání se oddělí nejdřív?
 materials:
-  - item: 💧 240 ml vody a 60 ml jedlého oleje
-  - item: 📄 Papírové utěrky
+  - item: 💧 300 ml vody a 6 lžic oleje
+    detail: jedlý, žlutý
+  - item: 🧾 Papírové utěrky
+  - item: 🍼 1 prázdná PET lahev
+    detail: na použitý olej
 tools:
-  - item: 🥛 Čirý kelímek od 150 ml
-    detail: šířka od 6 cm
-  - item: 🥄 Úzká metlička
+  - item: 🥛 3 stejné čiré kelímky
+    detail: aspoň 200 ml
+  - item: 🥄 Lžíce a úzká metlička
     alternative: vidlička
-  - item: 🕒 Stopky, 🧰 tác, odměrka, lahev
+  - item: 🫗 Odměrka, 🍽️ tác, 🕒 stopky, ✏️ tužka
 steps:
-  - 🧑 Na tácu nalij do kelímku 80 ml vody a 20 ml oleje. Tipni časy do návratu oleje.
-  - Šlehej 5 s pod hladinou. 🧑 Dospělý měří šlehání a hned poté znovu spustí stopky.
-  - ✅ Zapiš sekundy do souvislého pásku oleje nahoře. Je už vidět? Zapiš 0. Po 120 s bez pásku zapiš >120.
-  - 🧑 Slijte do lahve a otřete náčiní. Nové dávky šlehej 10 a 15 s stejně rychle.
-rows: [Šlehání (s), Můj tip (s), Čas (s)]
-variants: ["5", "10", "15"]
-reason: V emulzi je olej rozptýlený v kapkách. Olej je lehčí než voda, proto kapky stoupají a spojují se do vrstvy. Stejně se oddělí zálivka v lahvi.
-help: Doma pomozte s vodou a stopkami. Při rozlití zastavte a utřete. Bez ochutnávání. Olej nepatří do dřezu.
+  - Postav kelímky na tác. Do každého nalij 100 ml vody a 2 lžíce oleje. Zapiš tři tipy.
+  - Drž první kelímek. Šlehej u dna 10× tam a zpět. Když směs cáká, zpomal.
+  - Vytáhni metličku a hned spusť 🕒 stopky. Vznikl žlutý pruh od stěny ke stěně? Zapiš čas. Po 120 s zapiš >120.
+  - Utři metličku. Druhý kelímek šlehej 20×, třetí 40× a měř. Nic neochutnávej. 🧑 Nakonec vše slijte do lahve.
+rows: [Šlehání, Můj tip (s), Čas (s)]
+variants: [10×, 20×, 40×]
+reason: Šlehání trhá olej na kapky. Olej je lehčí než voda, proto kapky stoupají a spojí se v pruh. Malé stoupají pomaleji. Vyšel ti tip? Protřep zálivku a sleduj ji.
+help: Buďte u stolu, dítě pracuje samo. Rozlitý olej hned utřete i z podlahy. Nic nepijte, nic do dřezu. Lahev patří do sběru tuků.
 challenges:
-  - Fandi jedné dávce. Ohlas návrat pásku.
-  - O kolik se liší časy u 5 a 10 s šlehání?
-  - Tipni čas pro 15 s. Šlehej čerstvou dávku stejně rychle.
+  child: O kolik sekund se liší časy prvního a druhého kelímku?
+  teen: Vyber si 5, nebo 80 šlehnutí. Tipni čas a změř ho v nové směsi.
+easier: Mladší pomocník hlídá kelímek a zavolá „pruh!“, když se olej spojí.
+next: Olej, nebo voda? Kdo z nich vezme paprice barvu?
 how: 🛠️ Rozšlehej olej ve vodě
 why: 💡 Pochop emulzi
-test: 🧪 Změř návrat vrstvy
+test: 🧪 Změř návrat oleje
 improve: 🚀 Vylepši pokus
-gap: Voda / olej na pokus
+gap: Voda a lžíce oleje
+construction:
+  - [
+      "Nalij vodu",
+      "Postav tři kelímky na tác. Odměrku polož na stůl a nalij do ní vodu po rysku 100 ml. Přelij ji do prvního kelímku. Stejně naplň druhý a třetí. Je voda všude stejně vysoko?",
+    ]
+  - [
+      "Přidej olej",
+      "Do každého kelímku nalij 2 plné lžíce oleje. Dívej se z boku. Kde je olej? Do tabulky zapiš, za kolik sekund se podle tebe vrátí po každém šlehání.",
+    ]
+  - [
+      "Rozšlehej první kelímek",
+      "Jednou rukou drž kelímek. Druhou postav metličku na dno. Šlehej rychle tam a zpět. Cesta tam a zpět je jedna. Počítej nahlas do 10. Vidíš v celé vodě žluté kapky?",
+    ]
+  - [
+      "Spusť stopky",
+      "Po desítce vytáhni metličku rovně nahoru. Druhou rukou hned spusť 🕒 stopky. Metličku odlož na tác. Do kelímku už nesahej a netřes s ním. Běží čas?",
+    ]
+  - [
+      "Hlídej žlutý pruh",
+      "Dívej se z boku. Jsou nahoře jen ostrůvky? ⏳ Čekej. Spojil se olej od stěny ke stěně? Zapiš sekundy. Vidíš pruh hned? Zapiš 0. Po 120 s přestaň měřit a zapiš >120.",
+    ]
+  - [
+      "Utři a pokračuj",
+      "Metličku otři papírovou utěrkou. Druhý kelímek šlehej 20× a změř čas. Metličku zase otři. Třetí šlehej 40× a změř čas. Šlehej pokaždé stejně rychle. Který pruh se vrátil první?",
+    ]
+checks:
+  - [Směs cáká ven, "Zastav a utři tác. Drž metličku u dna a šlehej pomaleji. Tak šlehej i ostatní kelímky."]
+  - [Nahoře jsou bubliny, "Nečekej, až zmizí. Dívej se z boku těsně pod ně. Změř, kdy se tam olej spojí v pruh."]

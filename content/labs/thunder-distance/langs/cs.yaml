@@ -1,27 +1,30 @@
 title: Blesk a hrom
-question: 🔮 Odhadni – Jak dlouho bys čekal na hrom při vzdálenějším blesku?
+question: 🔮 Odhadni – Vidíš blesk a počítáš, než zahřmí. Co ti číslo prozradí?
 materials:
-  - item: 📄 1 list papíru a 2 lístky
-    detail: lístky po 2 × 2 cm
+  - item: 📄 1 papír A6
+    detail: list A4 přeložený dvakrát napůl
+  - item: 📄 2 barevné papírky
+    detail: aspoň 3 × 3 cm
+    alternative: bílé
 tools:
   - item: ✏️ 1 tužka
-    alternative: pastelka
-  - item: 📏 1 pravítko
+  - item: 📏 1 pravítko a ✂️ 1 nůžky
 steps:
-  - Vyznač 0, 3, 6 a 9 s na čáru po 3 cm. Na dva lístky nakresli blesk a hrom.
-  - Blesk dej nad nulu. Jsi zvukař. Vyber příklad a dej hrom nad čas, který ukazují obloučky.
-  - Zapiš prodlevu. Za každý úsek 3 s počítej asi 1 km. Zapiš vzdálenost.
-  - ✅ Stejně vyzkoušej B i C. Blesk nech vždy nad nulou. Vyšel ti tip?
-rows: [Příklad, Prodleva (s), Odhad (km)]
+  - Na papírky narýsuj 2 lístky 2 × 2 cm a vystřihni je. Na jeden nakresli blesk, na druhý hrom.
+  - Uprostřed papíru narýsuj čáru 9 cm. Po 3 cm napiš 0, 3, 6 a 9 s. Blesk polož nad 0, hrom vedle papíru.
+  - Tipni kilometry bouřek A, B a C pod 💡 a zapiš je. Ťukni na blesk u A, pak každou vteřinu na další tečku. Tečky počítej.
+  - ✅ Posuň hrom nad napočítané číslo. Každý dílek od 0 je asi 1 km. Zapiš sekundy a kilometry. Pak zkus B a C. Vyšel ti tip?
+rows: [Bouřka, Můj tip (km), "Vyšlo (s, km)"]
 variants: [A, B, C]
-reason: Blesk a hrom vzniknou naráz. Zvuk letí pomaleji než světlo, proto na vzdálený hrom čekáš déle.
+reason: Blesk i hrom vzniknou naráz. Světlo doletí hned, zvuk letí 1 km asi 3 s. Víc teček proto znamená bouřku dál. I ohňostroj nejdřív vidíš, pak slyšíš. Slyšíš hrom venku? Jdi hned dovnitř.
 help: Uvnitř pracujte jen s modelem. Bouřku venku nepozorujte. Řiďte se pokyny hasičů.
+easier: Vyťukej jen bouřku C a na konci tleskni jako hrom.
+next: Bouřku změřily sekundy. Cestu změří tvoje kroky!
 challenges:
-  - Zahraj nejkratší pauzu prsty.
-  - O kolik s se liší B a C?
-  - Tipni změnu v km po posunu hromu o dílek. Blesk nech na nule a odečti.
+  child: Vyťukej znovu B a C. O kolik sekund se liší čekání?
+  teen: K bouřce C přiťukni 1 nebo 2 tečky. Mezi které kilometry patří hrom? Tipni a ověř na ose.
 how: 🛠️ Nakresli časovou osu
 why: 💡 Pochop zpoždění hromu
-test: 🧪 Porovnej tři prodlevy
-improve: 🚀 Vylepši časovou osu
+test: 🧪 Porovnej tři bouřky
+improve: 🚀 Vylepši bouřku
 gap: Modelová časová osa

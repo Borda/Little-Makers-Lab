@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: floating-gauge
 views:
-  preview: { position: [-13, -60, 28], target: [0, 0, 5.2], scale: 29, size: [1440, 880] }
-  lab: { position: [-10, -70, 20], target: [0, 0, 5.4], scale: 30.5, size: [1440, 760] }
+  preview: { position: [-13, -60, 28], target: [-3.6, 0, 4.2], scale: 30.5, size: [1440, 880] }
+  lab: { position: [-10, -70, 24], target: [-3.6, 0, 4.9], scale: 29.5, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: water-lock
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 100 ml
 comparison: drawings/levels.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,27 +1,65 @@
 title: Zavěšené kladívko
-question: 🔮 Odhadni – Kolik pravítka musí ležet na stoličce, aby uneslo kladívko?
+question: 🔮 Odhadni – Kolik pravítka stačí nechat na stoličce, když na něm visí kladívko?
 materials:
-  - item: 🧶 45 cm pevného provázku
+  - item: 🟤 Plastelína
+    detail: asi 170 g
+  - item: 🧶 Pevný provázek
+    detail: 40 cm
   - item: 🟨 Páska
 tools:
-  - item: 📏 Pevné pravítko 30 cm
-  - item: 🧰 Lehké dětské kladívko s těžší hlavou
-  - item: 🪑 Nízká pevná stolička a složený ručník
+  - item: 🥘 Plastová kuchyňská lžíce, 📏 pevné pravítko
+    detail: obě 30 cm
+  - item: 🛀 Ručník a 🪑 stolička
+    detail: aspoň 20 cm vysoká
+  - item: 🖊️ Fix a ✂️ nůžky
 steps:
-  - 🧑 Dej ručník pod stoličku. Svaž smyčku kolem pravítka a násady. Hlava míří pod stoličku.
-  - 🧑 Dospělý podrží smyčku na 12 cm. Ve všech třech polohách má násada dosáhnout pod pravítko a hlava viset volně. Pak smyčku přilep k násadě a rysce.
-  - 🧑 Dospělý srovná rysku 8 cm s hranou stoličky. Ze strany ověř, že hlava visí volně. Dej znamení k pomalému puštění.
-  - ✅ Od puštění počítej 3 s a zapiš výsledek. Zvol pořadí pro 5 a 2 cm. Smyčka i násada zůstanou na místě.
+  - Obal velký konec lžíce válečkem 8 × 4 cm z plastelíny. Na rukojeti udělej rysku 17 cm od konce.
+  - Svaž smyčku dlouhou 11 cm. Přilep ji na pravítko u 12 cm. Prostrč rukojeť až po rysku a přilep.
+  - Dej ručník pod stoličku. Polož na ni 10 cm pravítka a drž ho dlaní. Hlava visí pod stoličkou.
+  - Tipni si. Nohy dej stranou a zvedni ruku. ✅ Počítej do tří a zapiš výsledek. Zkus i 7 a 3 cm.
 rows: [Na stoličce, Můj tip, "Drží 3 s?"]
-variants: [8 cm, 5 cm, 2 cm]
-reason: Hlava táhne násadu dolů. Její konec tlačí pravítko vzhůru. Díly drží se společným těžištěm pod oporou. Na těžišti záleží i u vozíku s nákladem.
-help: Jen lehké dětské kladívko. Dítě stojí stranou. Díly držte a přesouvejte vy. Pokud nesedí, sklouznou nebo hlava o něco zavadí, zastavte.
+variants: [10 cm, 7 cm, 3 cm]
+reason: Těžká hlava stáhne střed váhy stavby pod stoličku. Když přejde za hranu, stavba spadne. Vyšel ti tip? Zkus posouvat přes hranu knihu.
+help: Skutečné kladivo sem nepatří. Klouže něco? Zastavte. Plastelínu a provázek držte dál od malých dětí.
 challenges:
-  - "Ohlas „Drží!“, až napočítáš 3 s."
-  - "Kolikrát vydrží rovně 3 s?"
-  - "Tipni výsledek pro 6 cm. 🧑 Smyčka zůstane na rysce."
+  child: Začni na 10 cm a ubírej po 1 cm. Jaký je tvůj rekord?
+  teen: Přelep smyčku na 10 cm. Tipni nový rekord a ověř ho.
+easier: Posouvej přes hranu jen pravítko. Kolik cm musí zůstat na stoličce?
+next: Kladívko klidně visí. Klacík na opoře umí házet!
 how: 🛠️ Zavěs kladívko
 why: 💡 Pochop rovnováhu
-test: 🧪 Změň délku opory
+test: 🧪 Zkracuj oporu
 improve: 🚀 Zkus víc
-gap: Poloha pravítka
+gap: Délka pravítka
+construction:
+  - [
+      "Vyválej hlavu",
+      "Vyválej z plastelíny váleček dlouhý 8 cm a silný 4 cm. Polož ho napříč a zatlač do něj velký konec kuchyňské lžíce. Plastelínu nad ní spoj a pevně zmáčkni. Okraj lžíce může koukat ven. Zatřes s ní nad stolem. Drží hlava?",
+    ]
+  - [
+      "Označ rukojeť",
+      "Hotovo, máš kladívko! Přilož pravítko nulou k volnému konci rukojeti. Na 17 cm udělej fixem rysku.",
+    ]
+  - [
+      "Uvaž smyčku",
+      "Ustřihni 40 cm provázku a přelož ho napůl. Odměř 11 cm od ohybu a udělej rysku přes oba prameny. Chyť oba prameny najednou a na rysce je svaž jedním uzlem. Zatáhni. Drží uzel?",
+    ]
+  - [
+      "Přilep smyčku",
+      "Polož pravítko na stůl. Navlékni na něj smyčku a posuň ji na 12 cm. Uzel míří k tobě. Přilep provázek nahoře na pravítko.",
+    ]
+  - [
+      "Prostrč rukojeť",
+      "Polož kladívko před pravítko. Hlava leží u nuly. Prostrč konec rukojeti smyčkou až po rysku. Provázek na rysce přilep. Konec rukojeti teď leží u pravítka.",
+    ]
+  - [
+      "Polož pravítko na stoličku",
+      "Rozlož ručník pod stoličku. Zvedni pravítko rovně, kladívko se zhoupne pod něj. Polož na stoličku prvních 10 cm od nuly a drž je dlaní. Hlava visí volně. Konec rukojeti se zespodu opírá o pravítko.",
+    ]
+  - [
+      "Zvedni ruku",
+      "Dej nohy stranou. Pomalu zvedni dlaň a počítej do tří. Pak pravítko zase přidrž. Spadlo dřív? Zapiš „ne“ a srovnej stavbu. Klouže smyčka nebo hlava? Přestaň a znovu je upevni.",
+    ]
+checks:
+  - [Konec rukojeti trčí vedle pravítka, Zasuň ho zespodu pod střed pravítka.]
+  - [Hlava leží na ručníku, Zkrať smyčku novým uzlem na 11 cm nebo vezmi vyšší stoličku.]

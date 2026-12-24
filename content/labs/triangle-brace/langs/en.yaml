@@ -1,32 +1,35 @@
 title: Triangular braces
 craft_link: Cube
 craft_title: Toothpick cube
-craft_hint: Get 12 toothpicks, 8 clay balls and 4 skewers. An adult cuts them to 10 cm. Push the sharp points only into the balls. Keep fingers clear. Hold the base. Push the top equally gently. Moved 1 cm? Write yes or no. Square up each time. In 3 remove the brace.
-question: 🔮 Predict – Which way will the frame move if you join two opposite corners?
+craft_hint: Get 12 toothpicks, 8 clay balls and 4 skewers. An adult cuts them to 10 cm. Push the sharp points only into the balls. Keep fingers clear. Hold the base. Push the top equally gently. Moved 1 cm? Write yes or no. Square up each time. In 3 remove the brace.
+question: 🔮 Predict – Which way will the frame give with one slanting tape? With two?
 materials:
   - item: 📦 Thin card
-    detail: 24 × 3 cm
+    detail: 24 × 3 cm
     alternative: cereal box
   - item: 🟨 Masking tape
-    detail: 27 × 1 cm
+    detail: 40 × 1 cm
+    alternative: wider is fine
+  - item: 📄 Squared paper
 tools:
   - item: 📏 Ruler
-    detail: 30 cm
+    detail: 30 cm
   - item: ✏️ Pencil
   - item: ✂️ Round-tipped scissors
 steps:
-  - 🧑 Cut a 24 × 3 cm strip of card. Mark 6, 12 and 18 cm from one end.
-  - ↪️ Fold at each mark over the ruler. Stand the square on the table. Join the ends near the base with 3 cm of tape.
-  - Choose which way to start. Hold the front wall still. Can you gently slide the back wall left? Right? Start square each time. Write yes or no for each direction.
-  - 🟨 Pull 12 cm of tape taut from front left to back right. Press the ends down outside. Test. Square up and add 12 cm across the other corners. Retest.
-rows: [Braces, Left, Right]
+  - 🧑 With an adult, cut card 24 × 3 cm. ↪️ Mark 6, 12 and 18 cm and fold there, all to the same side.
+  - 🟨 Join the ends low down with 3 cm of tape. Draw a 6 × 6 cm square. Stand the frame on it.
+  - Hold the front wall. Gently slide the back wall left, then right. Did it move 1 cm? Write yes or no. Stop if a wall buckles.
+  - Guess what tape will change. Pull 12 cm tight from front left to back right. Try both ways. Add a second to make a cross. Try again.
+rows: [Slanting tape, Left, Right]
 variants: [None, One, Cross]
-reason: Two triangles share the tape. It stops the corners moving apart but goes slack as they come closer. That is why scaffolding has slanted braces.
-help: Supervise cutting. Stop if the card starts to buckle. Cut the cube skewers. Keep toothpicks from toddlers.
+reason: Pushing right parts the taped corners. The tape goes tight and holds. Pushing left brings them closer, so it ripples and the frame gives. A cross holds both ways. Did you guess it? Spot slanted scaffold braces.
+help: Supervise cutting. Stop if the card buckles. Cut the cube skewers. Keep toothpicks from toddlers.
 challenges:
-  - Say when the tape goes slack.
-  - Which direction tightens the tape?
-  - Guess movement with the other diagonal. Reset, retape and try.
+  child: Tape only the other corners. Count the squares it moves each way.
+  teen: Guess which walls of a toothpick cube need a brace. Build it and check.
+easier: A younger helper watches the tape and calls “ripple!” when it goes slack.
+next: Tape holds your frame. What will hold a whole tower?
 how: 🛠️ Build the frame
 why: 💡 Understand the brace
 test: 🧪 Test the movement
@@ -34,18 +37,39 @@ improve: 🚀 Improve the frame
 gap: Side of the square
 construction:
   - [
-      "Four walls",
-      "🧑 With an adult watching, cut a 24 × 3 cm strip of card. Measure 6, 12 and 18 cm from the same end. Draw a line across the strip at each mark.",
+      "A strip and three lines",
+      "Draw a 24 × 3 cm strip on flat card without creases. 🧑 Cut it out with an adult watching. Measure 6, 12 and 18 cm from one end along the top and bottom. Join the marks with lines across the strip.",
     ]
   - [
       "Three folds",
-      "Lay the ruler along the first line and fold the card over it to make a right angle. Fold the other two lines the same way. Stand the frame up and bring the free ends together.",
+      "Lay the ruler against a line and hold it. Fold the card up along it. Fold the other two lines the same way, to the same side. Open and close each fold five times. Does it move easily?",
     ]
   - [
       "Join the corner",
-      "Turn the joint towards you. Bring the cut edges together. Wrap 3 cm of tape around the outside at the base, half on each wall. Turn the joint to the back left. Test without braces first.",
+      "Bring the ends together until their edges touch. Stick half of the 3 cm tape low on the front wall. Bend the other half around the corner and press it down.",
     ]
   - [
-      "Stretch the tape",
-      "Square up. Stretch 12 cm of tape from front left to back right. Fold both ends down and press onto the outside. After testing, square up and cross it with another 12 cm strip.",
+      "A square on paper",
+      "Follow the lines of the paper to draw a 6 × 6 cm square. Stand the frame on it with the joined corner at the front right. Do all the walls stand on the line?",
+    ]
+  - [
+      "Test without slanting tape",
+      "With one hand, hold the middle of the front wall on its line. With the other, gently slide the back wall left. Did it move 1 cm? Write yes or no. Put the frame back on the square and try right. Stop if a wall buckles or the tape peels.",
+    ]
+  - [
+      "Pull the first tape tight",
+      "Put the frame back on the square. Stick 12 cm of tape over the front left corner and fold its end down. Hold it. With your other hand, pull the tape tight to the back right corner and press it onto the outside. Guess, then try both ways just as gently.",
+    ]
+  - [
+      "Add a second to make a cross",
+      "Put the frame back on the square. Pull another 12 cm tight in the same way from the front right corner to the back left. Guess, then try both ways again. Show a friend what changed.",
+    ]
+checks:
+  - [
+      The corners are round and the frame will not move,
+      The folds are stiff. Fold them again along the ruler and open and close each one five times.,
+    ]
+  - [
+      The tape already hangs loose at the start,
+      Peel off one end. Square the frame up on the drawn square and pull the tape tight again.,
     ]

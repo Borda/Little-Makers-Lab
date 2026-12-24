@@ -1,7 +1,8 @@
 # Centimetres for the illustrated samples. Use the actual shape of each real leaf.
-card_width: 5.2
-card_height: 7.4
-card_spacing: 6
+card_width: 7
+card_height: 5
+# Distance between the middles of neighbouring cards, across and down.
+card_spacing: [7.6, 5.6]
 card_thickness: 0.028
 # Blade length and maximum width.
 leaves:

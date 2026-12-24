@@ -73,7 +73,7 @@ def assemble() -> None:
         raise ValueError("The comparison needs two reachable upright gaps and one larger gap")
     wood = material("Honey maple tiles", (0.80, 0.46, 0.14), (3, 12, 0.9), 0.016, 0.5)
     ink = material("Dark teal spots", (0.025, 0.08, 0.08), (10, 10, 10), 0.002)
-    floor = material("Matte slate blue floor", (0.095, 0.19, 0.29), (4, 7, 4), 0.005, 0.84)
+    floor = material("Matte pale blue floor", (0.30, 0.42, 0.52), (4, 7, 4), 0.005, 0.84)
 
     span = d["count"] * thickness + (d["count"] - 1) * middle + d["car_gap"] + d["car_length"]
     end = span / 2 - d["car_length"] - d["car_gap"]

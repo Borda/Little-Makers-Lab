@@ -1,45 +1,60 @@
 title: Země pod družicí
-question: 🔮 Odhadni – Nad čím proletí družice, až se Země otočí?
+question: 🔮 Odhadni – Družice létá stále stejně. Co pod ní bude, až se Země pootočí?
 materials:
   - item: ⚽ Míček Ø 6–8 cm
-    alternative: glóbus s rovníkem
-  - item: 📄 Papír a 🟨 páska
+    alternative: mandarinka
+  - item: 🧻 Rulička, 📄 papír A4, 🟨 páska
 tools:
-  - item: 🥣 Mělká miska
-    alternative: široké víčko
-  - item: ✏️ Tužka
+  - item: ✂️ Nůžky
+  - item: ✏️ Tužka a 📏 pravítko
 steps:
-  - Obtoč míček proužkem, odtrhni přesah a přelož ho na čtvrtiny. Na začátek a ohyby napiš Ekvádor, Gabon, Indonésie, Pacifik.
-  - 🟨 Přilep proužek kolem rovníku zleva doprava. Označ póly, posaď míček do misky. Z pásky udělej šipku k misce.
-  - Dej Indonésii k šipce. Vyber místo k vyfotografování a tipni, kdy nad ním poletíš. Veď družici od horního pólu k dolnímu u šipky. Zapiš značku pod družicí na rovníku.
-  - ✅ 🧑 Po přeletu otoč míček o 90° proti chodu hodin při pohledu shora. Zopakuj stejný přelet. Po třetím vrať Indonésii k šipce.
+  - ✂️ Vyrob kroužek, družici a proužek se čtyřmi poli. Zleva napiš Ekvádor, Gabon, Indonésie, Pacifik.
+  - 🟨 Přilep proužek kolem míčku a šipku na stůl ke kroužku. Posaď míček Indonésií k šipce.
+  - Sedni si za šipku. Veď družici od pólu dolů k šipce. Je pod ní Indonésie? To je start.
+  - Zapiš tip pro čtvrt otáčky. Chyť míček nahoře a otoč ho, předek jede doprava. Pak ho nech stát a leť znovu. ✅ Zapiš místo u šipky. Pokračuj dalším řádkem, vždy o čtvrtinu dál.
 rows: [Otočení od startu, Můj tip, Pod družicí]
-variants: [Žádné, Čtvrt kola, Půl kola]
-reason: Země se otáčí pod dráhou přes póly, takže družice při dalších obletech může snímat jiné pruhy povrchu.
-help: Přidržte misku. Klouže míček? Zastavte pokus a usaďte ho.
+variants: [Čtvrt otáčky, Půl otáčky, Tři čtvrtě otáčky]
+reason: Země se otočila pod dráhou družice, a tak přivezla k šipce jiné místo. Vyšel ti tip? Skutečná Země se mezi oblety pootočí mnohem míň, proto družice fotí pruh za pruhem. Pomáhá tak předpovědět počasí.
+help: Dejte dítěti nůžky s kulatou špičkou. Klouže míček? Zastavte a usaďte ho.
 challenges:
-  - Ohlas, nad kterou značkou letí družice.
-  - Kolik různých míst přelétla za tři průlety?
-  - Tipni počet bez otáčení. Vrať Indonésii k šipce. Zkus tři stejné přelety s míčkem v klidu. Srovnej počty.
+  child: Vrať Indonésii k šipce. Leť třikrát, Země stojí. Kolik různých míst vidíš? Porovnej to s tabulkou.
+  teen: Vrať Indonésii k šipce. Otáčej jen o osminu, tedy i na ohyby. Kolik přeletů stačí na celý rovník? Tipni a ověř.
+easier: Mladší pomocník vede družici od pólu dolů k šipce.
+next: Zemi už umíš otočit. Kdy na ní začne noc?
 how: 🛠️ Postav model Země a družice
 why: 💡 Pochop posun přeletu
 test: 🧪 Porovnej tři přelety
-improve: 🚀 Vylepši pozorování družice
-gap: Otočení mezi přelety
+improve: 🚀 Vylepši přelety
+gap: Šířka proužku
 construction:
   - [
+      "Ustřihni kroužek",
+      "Ruličku od toaletního papíru zmáčkni naplocho. Ustřihni z jejího konce kousek široký 2 cm. Zmáčkni ho zpátky do kulata. Postav kroužek na stůl a přilep ho dvěma kousky pásky.",
+    ]
+  - [
       "Změř obvod",
-      "Odtrhni úzký proužek papíru. Obtoč jím míček v nejširším místě. Tam, kde se konce překryjí, označ začátek proužku na spodní vrstvě a přebytek odtrhni.",
+      "Z delší strany papíru A4 ustřihni proužek široký 2 cm. Posaď míček na kroužek a obtoč ho proužkem v nejširším místě. Konec přetáhni přes začátek trochu šikmo, ať začátek vykukuje. Tam, kde proužek začíná, udělej na horním konci čáru. Proužek sundej a na čáře ho ustřihni. Zbytek si nech.",
     ]
   - [
-      "Najdi čtvrtiny",
-      "Sundej proužek. Přilož k sobě krátké konce a přehni papír napůl. Drž oba krátké konce u sebe a přilož je k prvnímu ohybu. Rozlož proužek a spočítej čtyři stejná pole.",
+      "Najdi čtyři pole",
+      "Přelož proužek napůl, krátký konec na krátký konec. Pak ho přelož napůl ještě jednou. Rozlož ho. Vidíš čtyři stejná pole?",
     ]
   - [
-      "Připevni rovník",
-      "Zleva napiš na začátek a ohyby Ekvádor, Gabon, Indonésie, Pacifik. Obtoč míček písmem ven, konce spoj páskou. Nahoře a dole označ póly.",
+      "Napiš místa",
+      "Polož proužek před sebe. Doprostřed polí napiš zleva Ekvádor, Gabon, Indonésie, Pacifik. Na obrázku jsou jen první písmena.",
     ]
   - [
-      "Připrav přelet",
-      "Posaď míček do misky rovníkem vodorovně. Na stůl nalep šipku k misce a natoč k ní Indonésii. Odtrhni papírek na družici. Posuň družici kolem míčku od horního pólu k dolnímu. Míčkem při přeletu nehýbej.",
+      "Přilep rovník",
+      "Obtoč míček proužkem v nejširším místě, písmem ven. Pacifik se dotkne Ekvádoru. Konce spoj páskou. Proužek je teď rovník. Doprostřed vršku nalep malý kousek pásky, to je severní pól.",
     ]
+  - [
+      "Vyrob družici",
+      "Ze zbytku papíru A4 ustřihni kousek 6 × 2 cm. Rozděl ho čarami na tři čtverce. Doprostřed nakresli kameru. Na krajní čtverce nakresli mřížku, to jsou sluneční panely.",
+    ]
+  - [
+      "Připrav start",
+      "Na zbytek proužku nakresli šipku. Přilep ho na stůl tak, aby mířila na kroužek. Zvedni míček a posaď ho zpátky na kroužek, pól nahoře a Indonésie přesně u šipky.",
+    ]
+checks:
+  - ["Na startu míří šipka na ohyb", "Pootoč míček, až šipka míří doprostřed Indonésie."]
+  - ["Rovník je šikmo", "Narovnej míček na kroužku, až je kousek pásky úplně nahoře."]

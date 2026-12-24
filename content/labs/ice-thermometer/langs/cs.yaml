@@ -1,26 +1,27 @@
 title: Teploměr v ledové tříšti
-question: 🔮 Odhadni – Jak se mění teplota vody, dokud v ní plave led?
+question: 🔮 Odhadni – V pití plave led. Co dělá teplota, než led zmizí?
 materials:
-  - item: 💧 50 mL vody pokojové teploty
-  - item: 🧊 15 g ledové tříště
+  - item: 💧 50 g vody pokojové teploty
+  - item: 🧊 Ledová tříšť, 20 g a trochu navíc
   - item: 📄 Papír na zápis po minutách
 tools:
-  - item: 🥛 Čirý kelímek (4–5 cm), 🥣 odměrka
-  - item: 🌡️ Digitální teploměr a 📏 váha
-  - item: 🥄 Lžička, 🍽️ tác, ⏳ stopky a ✏️ tužka
+  - item: 🥛 Čirý kelímek (4–5 cm), 🫗 odměrka
+  - item: 🌡️ Digitální teploměr a ⚖️ váha
+  - item: 🥄 Lžička, 🍽️ tác, 🕒 stopky a ✏️ tužka
 steps:
-  - 🧑 Přisyp tříšť do vody. Zamíchej a spusť stopky. Tipni minutu tání.
-  - 🧑 Změř uprostřed vody, nad dnem. Počkej, až se údaj ustálí.
-  - Každou minutu zamíchej a zapiš údaj na papír. Do tabulky přepiš první a poslední údaj s ledem.
-  - ✅ Jak led zmizí, odměř 5 min a změř znovu. Kdy se údaj změnil nejvíc?
+  - Postav kelímek na váhu a vynuluj ji. Přilij 50 g vody. Váhu znovu vynuluj a lžičkou přidej 20 g tříště.
+  - Přesuň kelímek na tác, zamíchej a spusť stopky. Tipni minutu, kdy led zmizí.
+  - Změř teplotu uprostřed vody a zapiš ji. Každou minutu zamíchej a měř znovu.
+  - ✅ Až led zmizí, počkej ⏳ 5 min a změř naposled. Vyplň tabulku. Kdy se údaj změnil nejvíc?
 rows: [Okamžik, Čas (min), Teplota (°C)]
 variants: [První s ledem, Poslední s ledem, 5 min po tání]
-reason: Teplo nejdřív roztápí led, proto se voda s ledem drží blízko 0 °C. Až led zmizí, teplota začne stoupat.
-help: Připravte tříšť v sáčku. Na stole ve stínu pomozte se sondou. Při rozlití zastavte a tác osušte.
+reason: Teplo z pokoje nejdřív roztápí led, proto údaj zůstane blízko 0 °C. Až led zmizí, teplo ohřívá vodu a údaj stoupá. Proto limonáda zůstává studená, dokud v ní plave led. Vyšel ti tip?
+help: Rozdrťte led v zavřeném sáčku pod utěrkou. Ukažte, jak držet sondu. Měřte ve stínu, rozlitou vodu utřete.
 challenges:
-  - Ohlas, že led zmizel.
-  - O kolik minut se lišil tip?
-  - Tipni rozdíl za 5 min s ledem a 5 min poté.
+  child: O kolik minut se lišil tvůj tip od stopek?
+  teen: Dej do nové vody 25 g ledu. Tipni a změř, za jak dlouho zmizí.
+easier: Měř jen na začátku, u posledního ledu a 5 min po tání.
+next: Led držel údaj u nuly. Teď se vydej ještě níž, pod nulu!
 how: 🛠️ Připrav ledovou lázeň
 why: 💡 Pochop teplotu při tání
 test: 🧪 Sleduj teploměr a led
@@ -28,18 +29,17 @@ improve: 🚀 Vylepši pozorování
 gap: Led do kelímku
 construction:
   - [
-      "Odměř vodu",
-      "🧑 Na tác ve stínu postav kelímek široký 4–5 cm. S dospělým odměř 50 mL vody pokojové teploty. Zkontroluj rysku v úrovni očí a přelij vodu do kelímku.",
-    ]
-  - [
-      "Zvaž samotný led",
-      "🧑 Polož prázdný sáček na váhu a vynuluj ji. Odvaž do sáčku 15 g ledu. Popros dospělého, ať sáček uzavře a led v něm rozdrtí.",
+      "Nalij vodu",
+      "Postav prázdný kelímek široký 4–5 cm na váhu. Vynuluj ji, ať ukáže 0 g. Pomalu přilévej vodu, dokud váha neukáže 50 g.",
     ]
   - [
       "Přidej tříšť",
-      "🧑 Připrav stopky a teploměr. S dospělým přenes lžičkou všechnu tříšť do vody. Zlehka zamíchej a spusť stopky. Lžičku polož na tác.",
+      "Kelímek nech na váze a znovu ji vynuluj. Nabírej tříšť lžičkou a sypej ji do vody, dokud váha neukáže 20 g.",
     ]
   - [
-      "Ponoř špičku sondy",
-      "🧑 S dospělým drž sondu uprostřed kelímku. Podívej se z boku. Špička musí být ve vodě a nad dnem, dál od stěn. Displej nech nad okrajem.",
+      "Zamíchej a změř",
+      "Přenes kelímek na tác ve stínu. Zamíchej pět koleček a spusť stopky. Špičku sondy drž uprostřed kelímku, asi 2 cm nad dnem. Až se číslo přestane měnit, zapiš ho. Rozlila se voda? Přestaň a utři ji.",
     ]
+checks:
+  - ["Špička je u dna nebo u stěny", "Vrať špičku doprostřed vody, asi 2 cm nad dno. Zamíchej a změř znovu."]
+  - ["Led zmizel dřív než druhé měření", "Začni s novou vodou. Přidej 25 g tříště a měř hned po zamíchání."]

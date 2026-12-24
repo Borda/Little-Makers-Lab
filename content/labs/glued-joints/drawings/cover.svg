@@ -1,22 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="338" viewBox="0 0 640 338" stroke-linecap="round" stroke-linejoin="round">
-  <rect data-map="hide" x="1" y="1" width="638" height="336" rx="22" fill="#326777"/>
-  <g transform="translate(53 23) skewX(-10)">
-    <g fill="#244656">
-      <rect x="63" y="57" width="511" height="46" rx="3"/>
-      <rect x="69" y="133" width="499" height="46" rx="3"/>
-      <rect x="86" y="209" width="465" height="46" rx="3"/>
-    </g>
-    <g fill="#EACB80" stroke="#85603D" stroke-width="2">
-      <rect x="62" y="53" width="264" height="43" rx="2"/>
-      <rect x="68" y="129" width="264" height="43" rx="2"/>
-      <rect x="85" y="205" width="264" height="43" rx="2"/>
-    </g>
-    <g fill="#FCF2D9" stroke="#85603D" stroke-width="2">
-      <rect x="309" y="52" width="264" height="43" rx="2"/>
-      <rect x="303" y="128" width="264" height="43" rx="2"/>
-      <rect x="286" y="204" width="264" height="43" rx="2"/>
-    </g>
-    <path d="M244 55v38m134-38v38M238 131v38m140-38v38M219 207v38m134-38v38" fill="none" stroke="#4E5147" stroke-width="3"/>
-    <path d="M326 54v39m6 37v39m17 37v39" fill="none" stroke="#957E56" stroke-width="2" stroke-dasharray="4 5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Four paper strips glued into one chain</title>
+  <rect data-map="hide" x="1" y="1" width="718" height="298" rx="22" fill="#326777"/>
+  <g transform="translate(56 212) rotate(-13)">
+    <path d="M4 65H618.0V8" fill="none" stroke="#244656" stroke-width="5"/>
+    <rect x="0" y="0" width="180" height="60" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <rect x="165" y="0" width="180" height="60" rx="1" fill="#F6B26B" stroke="#9C2F22" stroke-width="2"/>
+    <rect x="315" y="0" width="180" height="60" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <rect x="435" y="0" width="180" height="60" rx="1" fill="#F6B26B" stroke="#9C2F22" stroke-width="2"/>
+    <path d="M180.0 1.0L180.0 4.8M180.0 7.8L180.0 11.6M180.0 14.6L180.0 18.3M180.0 21.3L180.0 25.1M180.0 28.1L180.0 31.9M180.0 34.9L180.0 38.7M180.0 41.7L180.0 45.4M180.0 48.4L180.0 52.2M180.0 55.2L180.0 59.0" fill="none" stroke="#9C2F22" stroke-width="1.6" stroke-linecap="butt"/>
+    <path d="M345.0 1.0L345.0 4.8M345.0 7.8L345.0 11.6M345.0 14.6L345.0 18.3M345.0 21.3L345.0 25.1M345.0 28.1L345.0 31.9M345.0 34.9L345.0 38.7M345.0 41.7L345.0 45.4M345.0 48.4L345.0 52.2M345.0 55.2L345.0 59.0" fill="none" stroke="#4A6273" stroke-width="1.6" stroke-linecap="butt"/>
+    <path d="M495.0 1.0L495.0 4.8M495.0 7.8L495.0 11.6M495.0 14.6L495.0 18.3M495.0 21.3L495.0 25.1M495.0 28.1L495.0 31.9M495.0 34.9L495.0 38.7M495.0 41.7L495.0 45.4M495.0 48.4L495.0 52.2M495.0 55.2L495.0 59.0" fill="none" stroke="#9C2F22" stroke-width="1.6" stroke-linecap="butt"/>
   </g>
 </svg>

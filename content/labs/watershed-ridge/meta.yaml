@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: watershed-ridge
 views:
   preview: { position: [8, -51, 56], target: [0, 0, 1.5], scale: 38, size: [1440, 880] }
   lab: { position: [3, -50, 37], target: [0, 0, 1.5], scale: 43, size: [1440, 670] }
 minutes: 20
-age: 5–12
+age: 4–12
+next: rain-shadow
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 30 × 26 cm
+caption: 32 × 26 cm
 comparison: drawings/paths.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

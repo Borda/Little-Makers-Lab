@@ -1,9 +1,12 @@
 # Centimetres except the sample volume in millilitres.
-cup_inner_radius: 2
+cup_inner_radius: 2.2
 cup_wall: 0.14
 cup_base: 0.22
-cup_height: 3.8
-centre_spacing: 5.3
+cup_height: 6
+centre_spacing: 8
 sample_ml: 30
-paper_width: 19
-paper_depth: 7
+sheet_width: 29.7
+sheet_half: 10.5
+sheet_thickness: 0.04
+box: [18, 4, 13]
+bowl_radius: 4

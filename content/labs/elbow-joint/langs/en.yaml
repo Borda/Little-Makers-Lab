@@ -5,25 +5,26 @@ materials:
     detail: 12 × 8 cm
   - item: 📄 1 sheet of A4 paper and 🟨 4 cm of tape
   - item: 🔩 1 split pin
-    detail: 1.5 cm long
+    detail: 15 mm long
 tools:
   - item: ✂️ 1 pair of round-tipped scissors
   - item: 📏 1 ruler
     detail: at least 12 cm
   - item: ✏️ 1 pencil and 🟤 1 lump of modelling clay
 steps:
-  - ✂️ Cut A and B. Mark halfway across, 2 cm from one end of A and both ends of B.
-  - 🧑 Lay the sheet sideways on a table indoors. Ask an adult to pin B over A through the dots at the centre of the sheet. Stop if the pin comes loose.
-  - Hold A pointing left. Aim B as shown. Each time, guess, measure and record the distance from the pin centre to the spare hole in B, the wrist.
-  - Choose a target for the wrist. Turn B from right to up and draw through the free hole. Does the line pass through your target?
-rows: [B points, Guess (cm), Length (cm)]
-variants: [Right, Slanting up, Up]
-reason: The pin acts as the elbow. Forearm B turns but stays the same length. The wrist traces part of a circle.
-help: Pierce over clay with a pencil. Spread and tape pin ends below. Keep the pin away from toddlers. Cut the toilet roll.
+  - ✂️ Cut out parts A and B. 🧑 Ask an adult for three holes in them and one mid-sheet.
+  - Lay A on the sheet, then B. Push the pin through. 🧑 An adult secures it.
+  - The free hole in B is the wrist. Set B straight. Draw a guess of its path. Hold A and the sheet. Trace as you turn B up.
+  - Set B straight, slanting and up. Write each guess, then measure from pin centre to hole centre. Stop if the pin loosens.
+rows: [Position of B, Guess (cm), Length (cm)]
+variants: [Straight, Slanting, Up]
+reason: The pin holds one end of forearm B. Card does not stretch, so the wrist stays equally far from the pin and draws part of a circle. A door handle does too. Did you guess it?
+help: Pierce the three card marks and sheet centre over clay with a pencil. Spread and tape the pin legs below. Keep the pin away from toddlers.
 challenges:
-  - Show your viewer the part that stays still.
-  - How many cm apart are the shortest and longest readings?
-  - Predict a count. Hold A and trace backwards. Count where the lines separate.
+  child: How many mm apart are the shortest and longest lengths?
+  teen: Add the toilet-roll arm. Guess where the wrist stops. How many cm off are you?
+easier: A younger helper finds the spot that stays still as B turns.
+next: A pin holds the elbow. Now strings move it.
 how: 🛠️ Build the elbow
 why: 💡 Understand the path
 test: 🧪 Test three positions
@@ -31,21 +32,32 @@ improve: 🚀 Improve the test
 gap: Each strip
 craft_link: Arm
 craft_title: Toilet-roll arm
-craft_hint: Use the finished elbow. Ask an adult to flatten a roll and cut along both folds. Measure the halves on the boxes. The adult trims them. Tape the longer to A and the sheet. Bind the shorter to B with tape. Mark a guess. Retrace from the right until B stops.
+craft_hint: Add a roll and four 14 cm tapes. An adult flattens the roll and cuts both folds. Mark 6 cm and 4 cm, the adult trims them. Tape the longer over the end of A to the sheet. Bind the shorter mid-B. Mark a guess with a cross. Draw until B is blocked.
 construction:
   - [
-      "Mark three points",
-      "Cut the 12 × 8 cm card lengthwise into two 4 cm strips. Halfway across each strip, mark points 2 cm from the ends. Mark only the right end on A and both ends on B.",
+      "Cut the card",
+      "On the 12 × 8 cm card, rule a line that divides it into two strips 4 cm wide. Cut along it. Write A on one strip and B on the other.",
     ]
   - [
-      "Prepare the holes",
-      "Join opposite corners on the A4 sheet. 🧑 Ask an adult to use a pencil over clay to pierce the crossing on the sheet and each of the three card marks separately.",
+      "Mark three points",
+      "Each dot lies 2 cm from a short edge and 2 cm from a long edge. Put a dot at both ends of B and at just one end of A.",
+    ]
+  - [
+      "Find the middle of the sheet",
+      "Fold the A4 sheet in half, run a finger along the fold and open it. Fold it in half the other way and open it. Put a dot where the folds cross.",
+    ]
+  - [
+      "Ask for four holes",
+      "🧑 An adult puts clay under each dot and pierces it with a pencil. They make three holes in the card and one in the sheet. Check that the pencil tip fits through the hole at the end of B.",
     ]
   - [
       "Stack the elbow",
-      "Lay the sheet sideways. Place the hole in A at the centre, then the left hole in B on top. 🧑 Ask an adult to push the 1.5 cm pin down through B, A and the sheet. Keep the right hole free.",
+      "Lay the sheet sideways. Put the hole in A at the middle, with the rest of A pointing left. Lay B on top, pointing right. Push the pin down through B, A and the sheet.",
     ]
   - [
-      "Secure the joint",
-      "🧑 Have an adult spread the pin legs on the back and cover them with 4 cm of tape. Turn the sheet back over. Hold A on the left and check that B turns freely. Stop if the pin comes loose.",
+      "Secure the pin",
+      "Hold the pin and turn the sheet over. Cut 4 cm of tape. 🧑 An adult spreads both legs and tapes over them. Turn the sheet back and check that B turns freely.",
     ]
+checks:
+  - ["The sheet turns with B", "Press A and the sheet to the table with one hand. Turn only B with the other hand."]
+  - ["The sheet creases by the pin", "🧑 Ask an adult to loosen the pin legs a little. Then try turning B again."]

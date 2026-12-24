@@ -1,8 +1,11 @@
-paper: [29.7, 21, 0.02]
-paper_midpoint: 4
+paper: [21, 29.7, 0.02]
+paper_midpoint: 5.85
 orbit_radii: [5, 6]
 sky_line: 14
+sky_line_half: 8.4
 earth_hours: [8, 10, 12, 2, 4]
 mars_hours: [10, 11, 12, 1, 2]
-marker_radius: 0.33
+same_speed_hours: [11, 12, 1]
+marker_radius: 0.25
 ruler: [20, 1.8, 0.22]
+pencil: [10, 0.4]

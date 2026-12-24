@@ -1,27 +1,28 @@
 title: Mars rover
-question: 🔮 Predict – When should you send STOP if it takes 10 s to arrive?
+question: 🔮 Predict – When should you say STOP so the rover stops by the rock, if the command takes 10 s?
 materials:
-  - item: 📄 Paper strip 55 × 6 cm
-    alternative: scraps taped together
-  - item: 📄 Paper ball for the rock
+  - item: 📄 1 sheet of A4 paper
+  - item: 🟩 Glue
+    alternative: sticky tape
 tools:
-  - item: ⬜ Lid up to 4 cm
-  - item: 📏 Ruler and ✏️ pencil
+  - item: 🧢 Lid 3 to 4 cm wide
+  - item: 📏 30 cm ruler, ✏️ pencil and ✂️ scissors
   - item: 🕒 Stopwatch
-    alternative: count aloud
+    alternative: clock with a second hand
 steps:
-  - Name your rover. Mark 0 to 10 on the strip at 5 cm intervals. Put the rock next to mark 8 as your target. Place the lid at 0.
-  - After the start, your partner moves the lid one mark every 2 s.
-  - Say STOP as soon as the lid reaches 1. Your partner moves it five more steps (10 s), then stops.
-  - ✅ Record the stopping mark. Restart at 0. Send STOP at 3 and 5 at the same pace.
-rows: [Send STOP at, Guess, Stop mark]
-variants: ["1", "3", "5"]
-reason: A signal takes several minutes to reach Mars, even at the speed of light. The rover keeps driving meanwhile, so you must send STOP early. A car also stops well past the spot where you press the brake.
-help: Keep time and count the moves after the command. If you lose your place, restart the trial.
+  - Build the track as shown on the next page. Name your lid rover and put its middle on 0.
+  - Your partner is the driver. They say “one, two”, then move the lid’s middle to the next line. Time a drive from 0 to 10. ⏳ Repeat until it takes 20 s.
+  - Put the lid back on 0. Guess and note where it stops. At mark 1 say STOP. It arrives in 10 s, so they drive five more marks at the same pace, counting “5, 4, 3, 2, 1”.
+  - ✅ Note the stop. From 0, guess and try STOP at 5. Then pick a mark, 1 to 5, to stop by the rock.
+rows: [STOP at mark, My guess, Stopped at]
+variants: ["1", "5", "mine:"]
+reason: Was your guess right? The rover drives on until the command arrives, so say STOP earlier. A signal to the real Mars takes several minutes, so the rover gets its plan ahead. A car also travels on until the driver reacts and brakes.
+help: No partner? Be the driver. If anyone miscounts, drive again from 0.
 challenges:
-  - As controller, show the driver the start and target.
-  - How many marks off for each call? Which hit?
-  - Reset to 0. Call at 3 with a 6 s delay, keeping 2 s per step. Guess and count the shift.
+  child: How many marks from the rock did the rover stop after STOP at 1? After 5?
+  teen: Now the command takes 6 s. Which STOP mark hits the rock? Guess and test.
+easier: "Play without a delay first: at STOP the driver stops at once."
+next: Now plan a whole route ahead in arrows.
 how: 🛠️ Set up the track and command
 why: 💡 Understand the delay
 test: 🧪 Record the stops
@@ -29,18 +30,18 @@ improve: 🚀 Improve the controls
 gap: Distance between marks
 construction:
   - [
-      "Lay out the track",
-      "Lay the 55 × 6 cm strip on a flat table. Smooth any joins so the lid can slide across. Measure 2.5 cm in from each short end and make a mark.",
+      "Cut the strips",
+      "On both short edges of the sheet, measure 8 cm from the top and another 8 cm. Join the marks with two long lines. Cut the sheet along the lines. You have two wide strips for the track and a narrow leftover for the rock.",
     ]
   - [
-      "Number the stops",
-      "Start at zero on the left mark. Draw lines across the strip every 5 cm and write the numbers up to 10 beside them. Does 10 land exactly on the right mark?",
+      "Glue the track",
+      "Spread glue on the last 3 cm of one strip. Lay the end of the other strip on it. Line up the edges and smooth the join. The track is about 56 cm long.",
     ]
   - [
-      "Place the rock",
-      "Crumple a scrap of paper into a ball about 3 cm across. Place it beside number 8, off the strip. Look down to check that the rock leaves the whole track clear.",
+      "Draw the marks",
+      "Lay the ruler on the track along its bottom edge, with its zero at the left end. Above the ruler, draw lines at 3, 8, 13, 18, 23 and 28 cm. Then move the zero to the last line and carry on at 5, 10, 15, 20 and 25 cm.",
     ]
   - [
-      "Park at zero",
-      "Centre a lid up to 4 cm wide on zero. Check for space on either side. Get the stopwatch ready and practise counting beats 2 s apart with your partner.",
+      "Number them and add the rock",
+      "Take the ruler away. Under the lines, write the numbers 0 to 10 from the left. Crumple the narrow leftover paper into a firm ball. This is the rock. Put it above mark 8, just beside the track.",
     ]

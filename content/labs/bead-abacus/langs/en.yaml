@@ -1,48 +1,73 @@
 title: Bead abacus
-question: 🔮 Predict – What moves for 99 + 1?
+question: 🔮 Predict – How many beads will you move when you add 1 to 99?
 materials:
   - item: 📦 Cardboard 18 × 24 cm
-  - item: 🧶 3 cords, 28 cm each
+  - item: 🧶 Cord 110 cm
     detail: up to 2 mm thick
   - item: 🧊 30 beads
     detail: max 8 mm long, min 3 mm hole
     alternative: straw bits
   - item: 🟨 Adhesive tape
 tools:
-  - item: 📏 Ruler, marker and scissors
+  - item: 📏 Ruler
+  - item: ✏️ Pencil
+    alternative: marker
+  - item: ✂️ Scissors
   - item: 🍽️ Rimmed tray
 steps:
-  - Stand the card upright. Draw a line at 12 cm and marks at 4, 9, 14 cm from the left. Write 100, 10, 1 on top.
-  - 🧑 An adult cuts the cords. Thread 10 beads on each. Stretch them between the marks, tape the ends behind.
-  - The till reads beads above the line. Set 9, guess and add 1. Try 19 and 99 too.
-  - ✅ Lower 10 raised beads and lift 1 on the cord to the left. Repeat as needed. Record the total.
-rows: [Start, Guess after adding 1, Result]
-variants: ["9", "19", "99"]
-reason: Ten beads swap for one on the left, like ten 10-crown coins for a 100-crown note.
-help: Cut the pieces. Watch the tray. Stop if a cord loosens. Keep beads from toddlers.
+  - Stand the card upright. Rule a line at 12 cm. Mark the top and bottom 3, 9 and 15 cm from the left.
+  - Tape three cords behind the top. Put 10 beads on each. Pull tight, tape the bottom. Write 100, 10, 1.
+  - Pull all beads below the line. Push the start number above it. Guess how many beads +1 will move.
+  - Lift 1 bead on the ones cord. Are ten up? Pull them down and lift 1 bead to the left. Repeat if needed. ✅ Note how many moved.
+rows: [Start, My guess, Beads moved]
+variants: ["8", "49", "99"]
+reason: A cord holds only ten beads. So you swap a full ten for one on the left, worth ten. For 99 + 1 you swap twice and move 23 beads. You can swap ten 10-crown coins for a 100-crown note too. Was your guess right?
+help: Cut the cardboard and any straw bits beforehand. Watch the beads. Store them away from small children.
+easier: A younger customer says a number from 1 to 9 and counts the beads above the line.
+next: How many tens of caps hide in a cup?
 challenges:
-  - Show three ones to a customer.
-  - What moves for 28 + 2?
-  - Guess +1 at 89 and 99. Check cords.
+  child: Compare 28 + 2 and 28 + 3. How far apart are the bead counts?
+  teen: Find another start where +1 moves as many beads as at 49.
 how: 🛠️ Make the abacus
 test: 🧪 Add one
-why: 💡 Trade 10 for 1
-improve: 🚀 Try more exchanges
+why: 💡 Understand the swap
+improve: 🚀 Try more swaps
 gap: Cord spacing
 construction:
   - [
-      "Thread the beads",
-      "🧑 An adult cuts three 28 cm cords and watches the tray. Thread 10 beads on each. Slide them. The cord must pass freely through each hole.",
-    ]
-  - [
       "Mark the columns",
-      "Stand the 18 × 24 cm card upright. Draw a line across at 12 cm. On both short edges, mark 4, 9, 14 cm from the left. Write 100, 10, 1 on top.",
+      "Stand the card upright. Make marks on the top and bottom edges, 3, 9 and 15 cm from the left. Draw them over the edge so you can see them from behind. Hold the ruler at 12 cm and draw a line across.",
     ]
   - [
-      "Tape the ends behind",
-      "Lay the cords between matching marks and fold both ends behind. 🧑 With an adult, flip the card, pull the cords taut and tape the ends. Keep tape off the beads.",
+      "Tape the top ends",
+      "Cut three cords, 34 cm each. Turn the card line side down. Lay 4 cm of cord at each top mark and tape it down. Fold the rest of the cord over the top edge to the front.",
     ]
   - [
-      "Check the slide",
-      "Lay the abacus face up on the tray. Slide one bead on each cord across the line and back. Stop if a cord loosens. Start with all beads below the line.",
+      "Thread the beads",
+      "Turn the card line side up and put it on the tray. Hold the free end of a cord and thread 10 beads on it. Do the same on the other two. Choose the colours. Keep beads out of your mouth and pick up dropped ones at once.",
+    ]
+  - [
+      "Pull tight and tape the bottom",
+      "Slide the beads away from the bottom edge. Hold the loose cord ends against the card so no beads slip off and turn it over. Hold it with one hand. With the other, fold the cord end over the bottom mark, pull it tight and tape it. Do this three times.",
+    ]
+  - [
+      "Set the number 9",
+      "Turn the card line side up. Write 100, 10, 1 at the top, to the right of the cords. Pull all the beads down. Then push 9 beads on cord 1 above the line. Only beads above the line count.",
+    ]
+  - [
+      "Add one",
+      "Push one more bead up on cord 1. Count aloud: “One.” Now all ten are up and there is no other bead left.",
+    ]
+  - [
+      "Swap ten for one",
+      "Pull all 10 beads down and go on counting: “Two, three… eleven.” Lift one bead on cord 10: “Twelve.” The abacus shows 10. Count the moved beads in the same way for every start.",
+    ]
+checks:
+  - [
+      "The cord end is frayed and the bead will not go on",
+      "Cut the end at a slant. Wrap it in a bit of tape to make a point.",
+    ]
+  - [
+      "The cord is loose and the beads slip",
+      "Peel the bottom end off at the back. Pull the cord tight and tape it again.",
     ]

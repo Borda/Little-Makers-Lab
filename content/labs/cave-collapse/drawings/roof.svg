@@ -1,17 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="140" viewBox="0 0 500 140">
-  <g stroke="#283D49" stroke-width="4" stroke-linejoin="round">
-    <path d="M7 68h65v55H7Zm148 0h64v55h-64ZM279 68h65v55h-65Zm148 0h65v55h-65Z" fill="#367F91"/>
-    <path d="M9 80h61v32H9Zm148 0h60v32h-60Zm124 0h61v32h-61Zm148 0h61v32h-61Z" fill="#DFC99F" stroke="none"/>
-    <path d="M94 69h40v54H94Z" fill="#C68B52"/>
-    <path d="M54 63h119v9H54Z" fill="#DC8255"/>
-    <path d="M113 63v9m231 0 22 45 8-4-21-46m74 5-22 45-8-4 21-46" fill="#DC8255"/>
-    <path d="M327 63h17v9h-17Zm100 0h17v9h-17Z" fill="#F0C244"/>
-    <path d="M54 63h17v9H54Zm101 0h17v9h-17Z" fill="#F0C244"/>
-    <path d="M88 43h19v20H88Zm31 0h19v20h-19Zm245 63 13-8 10 15-13 9Z" fill="#62BEB0"/>
-    <path d="m391 98 18 6-7 18-18-7Z" fill="#62BEB0"/>
-    <path d="M382 60v27m-8-11 8 11 8-11" fill="none" stroke="#155B86" stroke-width="5" stroke-linecap="round"/>
-    <path d="M235 89h26m-10-9 10 9-10 9" fill="none" stroke="#155B86" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 90" stroke-linecap="round" stroke-linejoin="round">
+  <title>The roof rests on the box, then falls without it</title>
+  <rect x="4" y="36" width="60" height="48" rx="3" fill="#3F7FB5" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="7" y="42" width="57" height="36" rx="0" fill="#F7E6BE" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="160" y="36" width="60" height="48" rx="3" fill="#3F7FB5" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="160" y="42" width="57" height="36" rx="0" fill="#F7E6BE" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="88" y="36" width="48" height="48" rx="2" fill="#D9A869" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M40.0 34.6L64.0 34.6L111.6 34.6" fill="none" stroke="#8F4A26" stroke-width="6"/>
+  <path d="M40.0 34.6L64.0 34.6L111.6 34.6" fill="none" stroke="#E99A6B" stroke-width="2.6"/>
+  <path d="M52.0 31.2L38.8 31.2L36.4 34.6L28.0 34.6" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M52.0 31.2L38.8 31.2L36.4 34.6L28.0 34.6" fill="none" stroke="#F5C84B" stroke-width="2.6"/>
+  <path d="M184.0 34.6L160.0 34.6L112.4 34.6" fill="none" stroke="#8F4A26" stroke-width="6"/>
+  <path d="M184.0 34.6L160.0 34.6L112.4 34.6" fill="none" stroke="#E99A6B" stroke-width="2.6"/>
+  <path d="M172.0 31.2L185.2 31.2L187.6 34.6L196.0 34.6" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M172.0 31.2L185.2 31.2L187.6 34.6L196.0 34.6" fill="none" stroke="#F5C84B" stroke-width="2.6"/>
+  <g transform="translate(98.2 21)">
+    <rect x="-12" y="-12" width="24" height="24" rx="2" fill="#46AF8C" stroke="#1F6B45" stroke-width="2"/>
   </g>
-  <text x="34" y="47" text-anchor="middle" fill="#213B52" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">A</text>
-  <text x="302" y="47" text-anchor="middle" fill="#213B52" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">B</text>
+  <g transform="translate(125.8 21)">
+    <rect x="-12" y="-12" width="24" height="24" rx="2" fill="#46AF8C" stroke="#1F6B45" stroke-width="2"/>
+  </g>
+  <path d="M228 50L272 50M262.9 43.79L272 50L262.9 56.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="280" y="36" width="60" height="48" rx="3" fill="#3F7FB5" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="283" y="42" width="57" height="36" rx="0" fill="#F7E6BE" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="436" y="36" width="60" height="48" rx="3" fill="#3F7FB5" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="436" y="42" width="57" height="36" rx="0" fill="#F7E6BE" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M316.0 34.6L340.0 34.6L359.9 78.1" fill="none" stroke="#8F4A26" stroke-width="6"/>
+  <path d="M316.0 34.6L340.0 34.6L359.9 78.1" fill="none" stroke="#E99A6B" stroke-width="2.6"/>
+  <path d="M328.0 31.2L314.8 31.2L312.4 34.6L304.0 34.6" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M328.0 31.2L314.8 31.2L312.4 34.6L304.0 34.6" fill="none" stroke="#F5C84B" stroke-width="2.6"/>
+  <path d="M460.0 34.6L436.0 34.6L416.1 78.1" fill="none" stroke="#8F4A26" stroke-width="6"/>
+  <path d="M460.0 34.6L436.0 34.6L416.1 78.1" fill="none" stroke="#E99A6B" stroke-width="2.6"/>
+  <path d="M448.0 31.2L461.2 31.2L463.6 34.6L472.0 34.6" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M448.0 31.2L461.2 31.2L463.6 34.6L472.0 34.6" fill="none" stroke="#F5C84B" stroke-width="2.6"/>
+  <g transform="translate(374.8 71.4) rotate(-5)">
+    <rect x="-12" y="-12" width="24" height="24" rx="2" fill="#46AF8C" stroke="#1F6B45" stroke-width="2"/>
+  </g>
+  <g transform="translate(401.2 71.4) rotate(5)">
+    <rect x="-12" y="-12" width="24" height="24" rx="2" fill="#46AF8C" stroke="#1F6B45" stroke-width="2"/>
+  </g>
 </svg>

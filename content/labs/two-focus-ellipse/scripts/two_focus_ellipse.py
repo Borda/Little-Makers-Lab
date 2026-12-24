@@ -1,10 +1,11 @@
-"""Check three ellipse traces and show the taut loop around capped markers.
+"""Check three ellipse traces and show one finished oval with its two markers and loop.
 
 Purpose: Model how changing the gap between the same two foci changes the oval drawn by a pencil.
 Scope: Dimensions are in centimetres. The marker barrels and pencil shaft have equal round cross sections at cord
     height. The looping string runs along the outside perimeter of those three cross sections.
 Usage: Run make model two-focus-ellipse or make render two-focus-ellipse from the repository root.
-Outputs: Log each assembled loop length and its trace widths and stage the A4 sheet, markers, pencil and cord.
+Outputs: Log each assembled loop length and its trace widths and stage the A4 sheet, standing markers, resting pencil and relaxed cord.
+    The opening shows the widest gap only, so it does not give away how the oval changes.
 Failure: Raise an error if the measured loop changes length, a pencil position leaves its trace, or an oval leaves the sheet.
 Used by: The local Blender workflow for the standalone two-focus ellipse card and its cover.
 """
@@ -49,36 +50,55 @@ def _taut_loop(centres, contact_radius):
     return points
 
 
-def _shaft(name, centre, bottom, top, radius, finish, *, tip_radius=None, sides=32):
-    """Place an upright cylindrical or tapered component with known end heights."""
+def _relaxed_loop(length, half_width, height):
+    """Lay the untensioned loop flat as an oval with the measured string length."""
+    low, high = 0.0, half_width
+    points = []
+    for _ in range(40):
+        depth = (low + high) / 2
+        points = [Vector((half_width * cos(i * tau / 160), depth * sin(i * tau / 160), height)) for i in range(160)]
+        if sum((b - a).length for a, b in pairwise([*points, points[0]])) < length:
+            low = depth
+        else:
+            high = depth
+    return points
+
+
+def _shaft(name, start, end, radius, finish, *, start_radius=None, sides=32):
+    """Place a cylindrical or tapered component between two points on its axis."""
+    axis = end - start
     bpy.ops.mesh.primitive_cone_add(
         vertices=sides,
-        radius1=radius if tip_radius is None else tip_radius,
+        radius1=radius if start_radius is None else start_radius,
         radius2=radius,
-        depth=top - bottom,
-        location=(centre.x, centre.y, (bottom + top) / 2),
+        depth=axis.length,
+        location=(start + end) / 2,
+        rotation=axis.to_track_quat("Z", "Y").to_euler(),
     )
     obj = bpy.context.object
     obj.name = name
     obj.data.materials.append(finish)
 
 
-def _draw_installation(d, foci, tip, finishes, paper_top):
-    """Stage two capped markers and a pencil on the checked focus and trace points."""
+def _draw_tools(d, foci, finishes, paper_top):
+    """Stand two capped markers on their points and rest the pencil on the sheet."""
     teal, cap, ochre, cedar, lead = finishes
     radius = d["shaft_radius"]
     height = d["marker_height"]
     for centre in foci:
-        _shaft("Flat-bottomed marker", centre, paper_top, paper_top + height - 1.65, radius, teal)
-        _shaft("Marker cap", centre, paper_top + height - 1.65, paper_top + height, radius + 0.045, cap)
-    # The taper lies below the cord plane, so the string touches the full shaft radius.
-    _shaft("Graphite point", tip, paper_top, paper_top + 0.12, radius * 0.23, lead, tip_radius=0.005)
-    _shaft("Cedar taper", tip, paper_top + 0.12, paper_top + 0.53, radius, cedar, tip_radius=radius * 0.23, sides=6)
-    _shaft("Drawing pencil", tip, paper_top + 0.53, paper_top + d["pencil_height"], radius, ochre)
+        foot = Vector((centre.x, centre.y, paper_top))
+        neck = foot + Vector((0, 0, height - 1.65))
+        _shaft("Flat-bottomed marker", foot, neck, radius, teal)
+        _shaft("Marker cap", neck, foot + Vector((0, 0, height)), radius + 0.045, cap)
+    tip = Vector((-3.5, -7.4, paper_top + radius))
+    along = Vector((cos(0.1), sin(0.1), 0))
+    _shaft("Graphite point", tip, tip + 0.25 * along, radius * 0.23, lead, start_radius=0.005)
+    _shaft("Cedar taper", tip + 0.25 * along, tip + 1.3 * along, radius, cedar, start_radius=radius * 0.23)
+    _shaft("Drawing pencil", tip + 1.3 * along, tip + d["pencil_height"] * along, radius, ochre)
 
 
 def assemble() -> None:
-    """Check all focus gaps and render the widest-gap setup with all three traces."""
+    """Check all focus gaps and render the widest-gap oval."""
     d = dimensions()
     paper = d["paper"]
     top = paper[2]
@@ -90,16 +110,13 @@ def assemble() -> None:
     ochre = material("Pencil lacquer", (0.94, 0.44, 0.014), (12, 12, 7), 0.005)
     cedar = material("Cedar", (0.69, 0.42, 0.24), (31, 22, 12), 0.01)
     graphite = material("Graphite pencil", (0.043, 0.049, 0.062), (14, 14, 12), 0.002)
-    traces = [
-        material("Dark blue trace", (0.047, 0.078, 0.16), (11, 12, 15), 0.002),
-        material("Slate trace", (0.10, 0.17, 0.29), (11, 12, 15), 0.002),
-        material("Grey trace", (0.21, 0.25, 0.34), (11, 12, 15), 0.002),
-    ]
+    trace = material("Dark blue trace", (0.047, 0.078, 0.16), (11, 12, 15), 0.002)
     box("Drawing paper", (0, 0, top / 2), paper, sheet, 0)
+    box("Guide line", (0, 0, top + 0.002), (20, 0.06, 0.006), trace, 0)
     box("Table", (0, 0, -0.5), (115, 100, 1), backdrop, 0.1)
     contact = d["shaft_radius"] + d["cord_radius"]
     skeleton = d["loop_length"] - tau * contact
-    for gap, finish in zip(d["gaps"], traces):
+    for gap in d["gaps"]:
         semi_major = (skeleton - gap) / 2
         if semi_major - gap / 2 <= 2 * d["shaft_radius"]:
             raise ValueError(f"{gap:g} cm focus gap leaves no space for the drawing pencil")
@@ -109,7 +126,6 @@ def assemble() -> None:
         y_extent = max(abs(p.y) for p in points) + 0.033
         if x_extent >= paper[0] / 2 or y_extent >= paper[1] / 2:
             raise ValueError(f"Trace at {gap:g} cm focus gap leaves the A4 sheet")
-        _path(f"Trace for {gap} cm focus gap", points, 0.033, finish)
         tip = points[124]
         h = top + d["cord_height"]
         left, right = Vector((-gap / 2, 0, h)), Vector((gap / 2, 0, h))
@@ -121,7 +137,13 @@ def assemble() -> None:
             f"{gap:g} cm focus gap: taut loop {measured:.3f} cm, widths {2 * semi_major:.2f} × {2 * semi_minor:.2f} cm"
         )
         if gap == d["gaps"][0]:
-            _path("Taut scarlet loop", loop, d["cord_radius"], string)
-            _draw_installation(d, (left, right), tip, (teal, cap, ochre, cedar, graphite), top)
+            _path("Traced oval", points, 0.05, trace)
+            for spacing in d["gaps"][1:]:
+                for side in (-1, 1):
+                    spot = Vector((side * spacing / 2, 0, top))
+                    _shaft("Marked point", spot, spot + Vector((0, 0, 0.012)), 0.12, trace)
+            relaxed = _relaxed_loop(d["loop_length"], gap / 2 + 0.65, top + d["cord_radius"])
+            _path("Scarlet loop", relaxed, d["cord_radius"] * 1.5, string)
+            _draw_tools(d, (left, right), (teal, cap, ochre, cedar, graphite), top)
     light((-20, -14, 33), (0, 0, 0), 17500, 25)
     light((17, 14, 22), (0, 0, 0), 8600, 20)

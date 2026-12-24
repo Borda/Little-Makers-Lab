@@ -1,22 +1,23 @@
 title: Tetelící se vzduch
-question: 🔮 Odhadni – Rozvlní se hrana za teplou dlažbou spíš v dřepu, nebo vestoje?
+question: 🔮 Odhadni – Jak se změní hrana za teplou dlažbou, když si dřepneš?
 materials:
   - item: 📄 Papír na výsledky
 tools:
-  - item: ✏️ Tužka a 🕒 stopky
+  - item: ✏️ Tužka
 steps:
-  - 🧑 Najdi s dospělým dvůr bez provozu. Zůstaňte ve stínu s výhledem přes osluněnou dlažbu.
-  - Vyber pevnou hranu u země na druhé straně, třeba spodek vrat. Tipni, odkud uvidíš chvění. Vyber výhled, ve kterém čekáš chvění.
-  - Dřepni si. Sleduj hranu 10 s. Narovnej se na místě a sleduj ji dalších 10 s.
-  - ✅ Pro oba pohledy zapiš ano či ne. Zopakuj dvojici ještě dvakrát, pokaždé sleduj stejnou hranu.
+  - 🧑 Najdi s dospělým dvůr bez aut s vyhřátou dlažbou. Postav se do stínu, slunce měj za zády.
+  - Vyber pevnou hranu u země, třeba spodek vrat, aspoň 15 velkých kroků daleko. Do slunce se nedívej. Tipni, odkud se hrana bude víc vlnit.
+  - Dřepni si, sleduj hranu a pomalu počítej do deseti. Pak se na místě narovnej a udělej totéž.
+  - ✅ Pro oba pohledy zapiš ano, nebo ne. Dvojici zopakuj ještě dvakrát. Samé ne? I to je výsledek. Zkus hranu dál.
 rows: [Pokus, Vlnění v dřepu, Vlnění vestoje]
 variants: ["1", "2", "3"]
-reason: V teplejším a chladnějším vzduchu se světlo ohýbá různě. Vzduch se mísí a obrys se zdánlivě vlní.
-help: Zůstaňte s dítětem ve stínu. Při výstraze před horkem pokus odložte. Při nevolnosti ihned skončete.
+reason: Dlažba hřeje vzduch těsně nad sebou. Ten stoupá a mísí se s chladnějším. Světlo od hrany se v té směsi pořád jinak ohýbá, a tak se hrana zdánlivě vlní. Z dřepu se díváš níž, skrz víc teplého vzduchu. Vyšel ti tip? Stejně se vlní obraz nad rozpálenou silnicí.
+help: Zůstaňte s dítětem ve stínu, mimo nejteplejší hodiny. Při výstraze před horkem pokus odložte. Při nevolnosti ihned skončete.
 challenges:
-  - Nakresli hranu ze dřepu.
-  - Kolikrát se hrana vlní v každé výšce?
-  - Tipni počet nad chladnou dlažbou. S dospělým sleduj stejnou hranu stejně dlouho.
+  child: O kolik se liší počet ano v dřepu a vestoje?
+  teen: Zkus třetí výšku a klekni si. Tipni počet ano ze tří pokusů a ověř ho.
+easier: Zůstaň v dřepu. Dospělý počítá do deseti a ty kresli, co vidíš.
+next: Teplý vzduch ti rozvlnil výhled. Roztočí i papír?
 how: 🛠️ Připrav pozorování ve stínu
 why: 💡 Pochop chvění obrysu
 test: 🧪 Porovnej dva pohledy

@@ -1,15 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 231 75">
-  <g stroke="#22577b" stroke-width="1.5" fill="#e2eff5">
-    <rect x="14" y="21" width="51" height="48" rx="5"/>
-    <rect x="90" y="21" width="51" height="48" rx="5"/>
-    <rect x="166" y="21" width="51" height="48" rx="5"/>
-  </g>
-  <path d="M22 29h35v15H22zM98 29h35v15H98zM174 29h35v15h-35z" fill="#4a3a43"/>
-  <path d="M34 30v13m11-13v13m65-13v13m12-13v13m64-13v13m11-13v13" stroke="#d99d68" stroke-width="1"/>
-  <path d="M83 27h32.5v19H83zM169 27h40v19h-40z" fill="#edae56" stroke="#b37c3f" stroke-width="1"/>
-  <path d="M22 50h35v12H22zM98 50h35v12H98zM174 50h35v12h-35z" fill="#c4d6aa" stroke="#22577b" stroke-width="1.2"/>
-  <path d="M45 52.5h5v7h-5zm0 3.5h5m71-3.5h5v7h-5zm0 3.5h5" fill="none" stroke="#243a2c" stroke-width="1.2" stroke-linejoin="round"/>
-  <text x="39" y="17" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="12" font-weight="bold" fill="#18354b">A</text>
-  <text x="115" y="17" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="12" font-weight="bold" fill="#18354b">B</text>
-  <text x="191" y="17" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="12" font-weight="bold" fill="#18354b">C</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234 57" stroke-linecap="round" stroke-linejoin="round">
+  <title>Light on the cell with no strip, half covered and fully covered</title>
+  <text data-role="part" x="45" y="15" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">A</text>
+  <rect x="17" y="46" width="56" height="7" rx="1" fill="#4A3540" stroke="#E0A878" stroke-width="1"/>
+  <path d="M31 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M45 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M59 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M24 20L24 43M26.82 38.87L24 43L21.18 38.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M38 20L38 43M40.82 38.87L38 43L35.18 38.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M52 20L52 43M54.82 38.87L52 43L49.18 38.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M66 20L66 43M68.82 38.87L66 43L63.18 38.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <text data-role="part" x="117" y="15" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">B</text>
+  <rect x="89" y="46" width="56" height="7" rx="1" fill="#4A3540" stroke="#E0A878" stroke-width="1"/>
+  <path d="M103 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M117 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M131 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M96 20L96 31M98.82 26.87L96 31L93.18 26.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M110 20L110 31M112.8 26.87L110 31L107.2 26.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M124 20L124 43M126.8 38.87L124 43L121.2 38.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M138 20L138 43M140.8 38.87L138 43L135.2 38.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <rect x="77" y="34" width="40" height="4" rx="1" fill="#F2BE6B" stroke="#8F4A26" stroke-width="1"/>
+  <text data-role="part" x="189" y="15" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">C</text>
+  <rect x="161" y="46" width="56" height="7" rx="1" fill="#4A3540" stroke="#E0A878" stroke-width="1"/>
+  <path d="M175 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M189 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M203 46V53" fill="none" stroke="#E0A878" stroke-width="1"/>
+  <path d="M168 20L168 31M170.8 26.87L168 31L165.2 26.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M182 20L182 31M184.8 26.87L182 31L179.2 26.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M196 20L196 31M198.8 26.87L196 31L193.2 26.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <path d="M210 20L210 31M212.8 26.87L210 31L207.2 26.87" fill="none" stroke="#C77700" stroke-width="2"/>
+  <rect x="149" y="34" width="70" height="4" rx="1" fill="#F2BE6B" stroke="#8F4A26" stroke-width="1"/>
 </svg>

@@ -1,48 +1,76 @@
 title: Kolo v měřicím stojanu
-question: 🔮 Odhadni – Jak se změní mezera vedle kola, když osičku přendáš do druhé dírky?
+question: 🔮 Odhadni – Co udělá mezera pod kolem, když ho nasadíš na dírku B?
 materials:
-  - item: 📦 Karton a 2 stejné krabičky vysoké aspoň 10 cm a nižší krabička
-  - item: 🟨 Páska
-  - item: 🪵 Špejle Ø 3 mm a kousek kartonu na ukazatel
+  - item: 📦 2 stejné krabičky bez víčka
+    detail: výška 12 cm
+  - item: 📦 Tenký karton
+    detail: A4, třeba od cereálií
+  - item: 🪵 Špejle, 🟤 plastelína, 🟨 páska
 tools:
-  - item: 📏 Pravítko s milimetry
-  - item: ✏️ Tužka a kružítko
-  - item: ✂️ Nůžky
+  - item: ✂️ Nůžky a 🟩 lepidlo
+  - item: 📏 Pravítko a ✏️ tužka
+  - item: 🪛 Šídlo pro dospělého
 steps:
-  - 🧑 Připrav s dospělým stojan podle obrázků.
-  - Nasaď kolo otvorem A. Nastav ukazatel vedle kola 7 cm od osy.
-  - Otáčej kolem pomalu o jednu otáčku. Změř nejmenší a největší mezeru.
-  - ✅ 🧑 Dospělý přendá osu do B. Bez posunutí ukazatele změř mezeru při dvou samostatných otáčkách.
-rows:
-  - Otvor
-  - Můj tip
-  - Nejmenší / největší
-variants:
-  - A
-  - B
-  - B znovu
-reason:
-  U otvoru A je okraj pořád stejně daleko od osy. U B se při otáčení střídá bližší a vzdálenější okraj. Podobně poznáš
-  špatně nasazené kolo na autíčku.
-help: Propíchněte karton i krabičky, zkraťte špejli a zakryjte její konce páskou. Při přendávání osy sejměte pásku a pak ji vraťte.
+  - Nalep šablonu na karton. Vystřihni díly. Označ si dírku C. 🧑 Dospělý propíchne dírky a zkrátí špejli.
+  - Podle zeleného vzoru vystřihni do krabiček zářezy. Přilep krabičky ke stolu 12 cm od sebe, zářezy proti sobě.
+  - Prostrč špejli dírkou A. Kolo upevni plastelínou z obou stran. Polož špejli do zářezů. Přilep vedle měrku.
+  - Tipni si. Otoč kolem jednou dokola. ✅ Zapiš nejmenší a největší mezeru. Stejně zkus B a C.
+rows: [Dírka, Můj tip, Nejmenší / největší]
+variants: [A, B, C]
+reason: Od dírky A je okraj všude stejně daleko, takže se mezera skoro nemění. U B se dolů natočí jednou bližší a jednou
+  vzdálenější okraj, proto se mezera mění. Vyšel ti tip? Roztoč kolečko autíčka. Hází?
+help: Dírky píchejte do hroudy plastelíny. Konce špejle zalepte páskou. Špejli a plastelínu držte dál od malých dětí.
 challenges:
-  - "Ukaž nejužší mezeru."
-  - "Porovnej změny mezery v mm."
-  - "Týž otvor. Tipni a změř minimum při otočce zpět."
+  child: O kolik centimetrů se mezera změní u B? A o kolik u C?
+  teen: Kam dát dírku D, ať se mezera mění jen o 2 cm? Píchne ji dospělý.
+easier: Měrku vynech. Otáčej kolem a ukaž, kdy je mezera nejmenší.
+next: Takhle házející kolo umí zvednout tanečníka. Zkus to!
 how: 🛠️ Postav stojan
 why: 💡 Pochop proč
-test: "🧪 Vyber místo pro kontrolu"
+test: "🧪 Změř mezeru pod kolem"
 improve: 🚀 Zkus víc
-gap: Ukazatel od osy
+gap: Výška zářezu
 construction:
-  - - Kolo
-    - Narýsuj kruh o průměru 10 cm. Označ střed A a bod B 10 mm od něj. Vystřihni kruh. 🧑 Dospělý propíchne A i B špejlí.
-  - - Krabičky
-    - Postav krabičky 6 cm od sebe. 🧑 Dospělý propíchne všechny čtyři stěny v jedné přímce 8 cm nad stolem. Přilep krabičky
-      ke stolu.
-  - - Osa
-    - 🧑 Dospělý protáhne osu první krabičkou, otvorem A a druhou krabičkou. Přidej z obou stran kola proužek pásky na osu.
-      U kola nech mezeru.
-  - - Ukazatel
-    - Přilep proužek kartonu k nižší krabičce. Jeho špičku nastav 7 cm vpravo od osy ve stejné výšce. Pravítko přilož nulou
-      ke špičce. Odečítej vodorovnou mezeru po okraj kola.
+  - [
+      "Nalep šablonu",
+      "Celou šablonu nalep na tenký karton. Uhlaď ji rukou od středu ke krajům. ⏳ Počkej, až lepidlo zaschne.",
+    ]
+  - [
+      "Vystřihni díly",
+      "Vystřihni modré kolo, žlutou měrku a zelený vzor. Kam chceš dírku C? Tužkou ji označ kamkoli do světlého kruhu.",
+    ]
+  - [
+      "Předej práci se šídlem",
+      "🧑 Dospělý propíchne dírky A, B a C tak, aby jimi špejle šla ztuha. Špejli zkrátí na 18 cm a oba konce zalepí páskou.",
+    ]
+  - [
+      "Vystřihni zářezy",
+      "Postav zelený vzor na stůl a přilož ho doprostřed krabičky. Obkresli jeho zářez a obě čáry protáhni až k hornímu okraji. Zářez vystřihni. Má špičku 10 cm nad stolem? Druhou krabičku připrav stejně.",
+    ]
+  - ["Přilep krabičky", "Postav krabičky 12 cm od sebe. Zářezy se dívají na sebe. Přilep krabičky páskou ke stolu."]
+  - [
+      "Nasaď kolo",
+      "Prostrč špejli dírkou A až doprostřed. Udělej dvě kuličky plastelíny velké jako lískový oříšek. Přitiskni je ke kolu a špejli, jednu zepředu a druhou zezadu. Stojí kolo rovně?",
+    ]
+  - [
+      "Polož špejli do zářezů",
+      "Vezmi špejli za oba konce a polož ji do zářezů. Kolo visí uprostřed. Otoč jím. Točí se špejle s ním?",
+    ]
+  - [
+      "Postav měrku",
+      "Ohni měrku podle přerušované čáry, ať stojí. Postav ji těsně vedle kola a přilep její patku ke stolu. Kolo se jí nesmí dotýkat.",
+    ]
+  - [
+      "Otoč a čti",
+      "Natoč červenou tečku nahoru. Pomalu otáčej kolem, dokud není tečka zase nahoře. Oči měj u stolu a sleduj spodní okraj kola. Na měrce přečti nejmenší a největší mezeru. Drhne kolo? Zastav.",
+    ]
+  - [
+      "Přendej kolo na B",
+      "Zvedni špejli ze zářezů. Sundej plastelínu a špejli vytáhni. Prostrč ji dírkou B a kolo zase upevni. Měrku neposouvej. 💡 Po měření kolo pusť. Která jeho část skončí dole?",
+    ]
+checks:
+  - [Kolo se naklání, "Narovnej ho a přitiskni plastelínu z obou stran."]
+  - [Špejle vyskočila ze zářezu, "Vrať ji až na dno zářezu. Kolem otáčej pomaleji."]
+craft_title: Kolo, měrka a zelený vzor
+craft_link: Šablona
+craft_hint: Nalep celou šablonu na tenký karton a vystřihni barevné díly. Přerušovaná čára je ohyb. Dírku C nakresli do světlého kruhu. Bílý čtverec slouží jen ke kontrole velikosti.

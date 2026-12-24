@@ -1,9 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 104">
-  <rect x="4" y="12" width="164" height="85" rx="11" fill="#d9e8ef" stroke="#5d8898" stroke-width="2"/>
-  <rect x="192" y="12" width="164" height="85" rx="11" fill="#d9e8ef" stroke="#5d8898" stroke-width="2"/>
-  <path d="M45 75V34h83v41zM232 75V51q0-17 19-17h60v41z" fill="#fff0d0" stroke="#324756" stroke-width="3"/>
-  <circle cx="45" cy="35" r="13" fill="none" stroke="#226b9a" stroke-width="3"/>
-  <circle cx="236" cy="40" r="13" fill="none" stroke="#226b9a" stroke-width="3"/>
-  <path d="M151 58h56m-13-7 14 7-14 7" fill="none" stroke="#2b6975" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
-  <path d="m250 79 4-6 5 7zM264 82l4-3 3 4z" fill="#bc8b67"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 74" stroke-linecap="round" stroke-linejoin="round">
+  <title>The corner hits the wall first and crumbles</title>
+  <rect x="0" y="0" width="176" height="74" rx="10" fill="#EFF6F9"/>
+  <rect x="184" y="0" width="176" height="74" rx="10" fill="#EFF6F9"/>
+  <rect x="150" y="6" width="10" height="62" rx="2" fill="#CFE6EC" stroke="#4A6273" stroke-width="2"/>
+  <rect x="334" y="6" width="10" height="62" rx="2" fill="#CFE6EC" stroke="#4A6273" stroke-width="2"/>
+  <g transform="translate(110 37) rotate(27)">
+    <rect x="-34" y="-15" width="68" height="30" rx="2" fill="#FFF1D8" stroke="#4A6273" stroke-width="2.5"/>
+    <rect x="-32" y="9" width="64" height="4.5" rx="0" fill="#D9CDB4" stroke="#D9CDB4" stroke-width="0"/>
+  </g>
+  <path d="M22 20L62 20M52.92 13.79L62 20L52.92 26.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(282 37) rotate(27)">
+    <path d="M-34 -15H20Q34 -15 34 -1V15H-34Z" fill="#FFF1D8" stroke="#4A6273" stroke-width="2.5"/>
+    <path d="M-31 11H31" fill="none" stroke="#D9CDB4" stroke-width="4"/>
+  </g>
+  <path d="M322 63l5-6 4 7zM309 66l4-4 4 5zM322 49l4-4 3 5z" fill="#FFF1D8" stroke="#4A6273" stroke-width="1.5"/>
 </svg>

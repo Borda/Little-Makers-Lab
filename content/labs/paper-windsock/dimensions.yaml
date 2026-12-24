@@ -2,13 +2,22 @@
 circumference: 21
 height: 14.8
 string: 16
+# Each string end is taped this far from a short side of the flat sheet.
+string_inset: 5
 tape_width: 2
+# One centimetre reaches past the sheet and closes the seam.
 tape_length: 22
 fan_size: 15
+# From the pencil to the card before a stroke.
 starting_gaps: [20, 30]
+# The pencil lies half on the table. The loop hangs near its free end.
+pencil_length: 17.5
+pencil_out: 8.75
+loop_from_table: 7
 
 # Illustration only.
-clearance: 4
+table_height: 70
+pencil_radius: 0.35
 paper_thickness: 0.01
 fan_thickness: 0.15
 cord_radius: 0.055

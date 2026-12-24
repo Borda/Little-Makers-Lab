@@ -1,14 +1,16 @@
 # 🕶️ Dimming display
 
-Find the lowest brightness as one lens turns over the same calculator display. The nearest published lab, [Colour filters](../colour-filters/), changes what colours a sheet transmits. This card holds the displayed image fixed and varies only the angle of a polarising filter.
+Find the mark at which a secret number is hardest to read as one lens turns over the same calculator display. The nearest published lab, [Colour filters](../colour-filters/), changes what colours a sheet transmits. This card holds the displayed number fixed and varies only the angle of a polarising filter. It leads to [Colours in clear tape](../colours-in-clear-tape/), which uses the same glasses and an LCD.
 
-Use a dry table in steady diffuse light. Keep the centre of one lens above the middle of the display, with the same eye position and spacing throughout. Choose the most visible digits for the reference. If turning produces no visible change, try a different LCD or polarising glasses. The three greys on the card are an **idealised diagram**, with the model's zero aligned to its brightest axis. In a real setup the starting direction can differ. The diagram lets a reader compare relative brightness without borrowed equipment. A locked-exposure photo sequence awaits a physical test of an actual pair.
+The child folds an A4 sheet both ways, marks three directions and lays the calculator with its number on the crossing. One lens stays about 2 cm above the number and the outer lens points at A, B or C, so the glasses work like the hand of a clock. The arms point up towards the child and never cover the number. The direction of the light differs between displays, so the darkest mark cannot be known in advance. Three directions 60° apart cover the half turn evenly. One of them is always within 30° of the darkest position. Work at a table in steady diffuse light with the same eye position throughout.
 
-A reused calculator, borrowed glasses and scrap card are estimated at CZK 0. No purchase is required.
+Turning the lens is the whole test, so the pictures before the explanation never show which mark is darkest. The drawing beside the explanation shows only the two extreme cases. If turning makes no difference, the glasses are probably not polarising or the display is not an LCD. An adult checks the pair first. Nobody looks at the sun through the glasses.
+
+A reused calculator, borrowed glasses and one sheet of paper are estimated at CZK 0. No purchase is required.
 
 ## 📐 Geometry
 
-The studio stages a 20 × 15 cm card, a 6 × 10 cm calculator, a nominal 3.2 × 1.5 cm reading area and one 5.2 × 3.8 cm lens above it. The model checks clearance and coverage for the centre of rotation and represents the starting assembly. It does not simulate display polarisation. Test an actual LCD and lens pair, verify marker use and identify an observable darkest angle before the family trial.
+The studio stages a 29.7 × 21 cm sheet, a 6 × 10 cm calculator, a nominal 3.2 × 1.5 cm reading area on the crossing of the creases and glasses with 5.2 × 3.8 cm lenses lying beside it. The marks 6 cm from the crease on the top edge lie at 60.3° and 119.7° from mark A. The reading area has a diagonal of 3.53 cm, so the 3.8 cm deep lens covers it in every direction. The outer lens reaches 9.0 cm from the crossing and leaves the marks at 12.1 and 14.9 cm visible. The model does not simulate polarisation. Test an actual LCD and lens pair and confirm that a child can rank the three marks before the family trial.
 
 ## 🔬 Checked science
 
@@ -16,6 +18,7 @@ The studio stages a 20 × 15 cm card, a 6 × 10 cm calculator, a nominal 3.2 × 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Colours in clear tape*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Dimming display* and revise the trial instructions.
 - **v1.0** — Introduce *Dimming display* as a Czech and English activity card with illustrations, a checked 3D model.
 

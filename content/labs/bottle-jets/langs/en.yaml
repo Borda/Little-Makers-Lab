@@ -1,50 +1,66 @@
 title: Bottle with three holes
 question: 🔮 Predict – Which of the three jets will reach furthest?
 materials:
-  - item: 🍼 1 empty 1.5 l PET bottle with its cap
-    detail: straight sides
-  - item: 💧 1.5 l of water in a jug
-  - item: 🟨 3 strips of packing tape
-    detail: 20 × 5 cm
+  - item: 🍼 Straight 1.5 l PET bottle with cap
+  - item: 💧 2.5 l of water in a bucket
+  - item: 🟨 3 pieces of packing tape
+    detail: 20 × 5 cm, for 3 runs
 tools:
   - item: 🪑 Plastic stool
     detail: 30 cm high
-    alternative: upturned bucket
-  - item: 📏 Tape measure, 🖊️ permanent marker
-  - item: 🧢 3 caps and 🧑 2 mm nail (adult)
+  - item: 📏 Tape measure, 🖊️ marker, ✂️ scissors
+  - item: 🥛 Cup, 🔽 funnel, 🧢 3 caps, 🧑 awl
 steps:
-  - 🖊️ Draw dots 5, 10 and 15 cm from the bottom, each 1 cm to the right. Draw a line at 20 cm.
-  - 🧑 An adult pierces the dots. 🟨 Tape one strip over all the holes.
-  - Outdoors, bottle on the 🪑 stool, holes out. 📏 Tape from the stool. 🧑 Fill to the line.
-  - 🧑 An adult holds the neck. Pull off the tape. 🧢 Cap each wet trail's end. Read the cm.
-
+  - 🖊️ Dot the bottle 5, 10 and 15 cm up, each 1 cm further right. Left of them, make a mark at 20 cm.
+  - 🧑 An adult pierces the dots. 🟨 Tape over them all.
+  - Outdoors, put the open bottle on the stool edge, holes out. 📏 Lay the tape measure from there. Fill to the mark. Write your guesses.
+  - Stand aside, hold the neck, pull the tape down. ⏳ Count to 30. 🧢 Put a cap at each wet trail's end. Read the cm.
 rows: [Hole, My guess, Lands at (cm)]
 variants: [Top, Middle, Bottom]
-reason: Water above a hole pushes. The bottom hole has most, so its jet is fastest, though a high jet falls longer. Was your guess right? Dams are thickest at the bottom.
-help: Only you pierce, cap on; stay close, hold the neck. Wet paving slips. Keep caps from under-3s.
+reason: Water above a hole pushes. The bottom hole has the most above it, so its jet squirts fastest and, here, furthest. Was your guess right? Compare the taps of a full and an almost empty barrel.
+help: Push the awl away from your body. Stay close. Wet paving is slippery. Keep caps from under-3s.
 challenges:
-  - From dry ground call the first lost jet.
-  - How many cm ahead was the longest trail?
-  - Predict the winner at ground level. Reseal and refill.
+  child: How many cm further did the longest jet land than the shortest?
+  teen: Retape the holes. Stand the bottle on the ground. Which jet wins?
+easier: A younger helper watches the jets and calls out which one disappears first.
+next: Can a hole tell the time? Build a water clock.
 how: 🛠️ Prepare the bottle
 why: 💡 Understand pressure
-test: 🧪 Pick a target
+test: 🧪 Measure the jets
 improve: 🚀 Improve the test
-gap: Depth below the line
+gap: Holes above the bottom
 construction:
   - [
-      "Draw the dots",
-      "Stand the bottle next to the tape measure. 🖊️ Draw a dot 5 cm from the bottom. Put the next dots at 10 and 15 cm, each 1 cm to the right. Draw a line round the bottle at 20 cm.",
+      "Draw three dots",
+      "📏 Stand the tape measure beside the bottle, zero on the table. 🖊️ Draw a dot 5 cm from the bottom. Put the next one at 10 cm, 1 cm further right. Put the third at 15 cm, again 1 cm further right.",
+    ]
+  - [
+      "Mark the water level",
+      "Draw a short mark 20 cm up. Put it left of the dots, right by the side of the bottle. Then the tape will not cover it.",
     ]
   - [
       "🧑 An adult pierces the holes",
-      "🧑 An adult screws on the cap so the bottle stays firm, then pierces all three dots with the nail. Are the holes equally small?",
+      "Screw on the cap so the bottle is firm. 🧑 An adult pierces all three dots with the awl. Each hole is about 2 mm wide. Can you see through all three?",
     ]
   - [
       "Tape the holes",
-      "🟨 Stick the tape upright over all three holes and press it down with a finger. Fold over the top end so you can grab it easily. Unscrew the cap.",
+      "✂️ Cut 20 cm of tape. Fold over the top 2 cm, sticky side to sticky side. This end does not stick and is easy to grab. Stick the tape upright over all three holes. Press down its edges too.",
     ]
   - [
       "Set up and fill",
-      "Outdoors, stand the stool on dry paving. Put the bottle at its front edge, holes facing out. 📏 Lay the tape measure on the ground with zero at the stool. 🧑 An adult fills the bottle to the line. Is anything leaking?",
+      "Outdoors, stand the stool on dry paving. Put the bottle at its edge, holes facing out. 📏 Lay the tape measure on the ground, zero at the stool. Unscrew the cap. Hold the 🔽 funnel and pour in water with the cup up to the mark.",
     ]
+  - [
+      "Pull off the tape",
+      "Stand at the side so the water does not hit you. Hold the bottle by the neck with one hand. Do not squeeze it. With the other hand pull the tape down in one go. ⏳ Count to 30. Meanwhile the jets get shorter.",
+    ]
+  - [
+      "Find the end of the trail",
+      "Walk slowly, wet paving is slippery. 🧢 Put a cap at the furthest end of each wet trail. Move your finger from the cap straight across to the tape measure. How many cm do you read there? Write it down.",
+    ]
+checks:
+  - [
+      "Water runs out from under the tape",
+      "Pour out the water and dry the bottle. Stick on a new piece of tape and press down its edges.",
+    ]
+  - ["Water only trickles down the bottle", "🧑 An adult pushes the awl through that hole again. Then put on new tape."]

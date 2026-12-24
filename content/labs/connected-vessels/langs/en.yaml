@@ -1,30 +1,31 @@
 title: Connected vessels
-question: 🔮 Predict – Where do both levels go when you lift the right end?
+question: 🔮 Predict – Where will the water stop left and right when you lift the right end?
 materials:
   - item: 🌀 Clear flexible tube
     detail: 54 cm, 8 mm bore
-  - item: 💧 30 ml of water
-  - item: 🟨 2 strips of tape
+  - item: 💧 30 ml of water and 🎨 a little paint
+  - item: 🟨 6 strips of tape
+    detail: 6 cm long
 tools:
   - item: 📦 Sturdy box
     detail: 26 × 12 × 30 cm
-  - item: 🍽️ Tray for the box
+  - item: 🍽️ Plastic tray
     detail: 40 × 20 cm
-  - item: 📏 30 cm ruler and 🧴 dropper
+  - item: 📏 30 cm ruler, ✏️ pencil, 🥛 cup and 🧴 dropper
 steps:
-  - Stand the box on a tray on a table. Bend the tube into a U. 🟨 Tape both ends upright to the box, 16 cm apart, 24 cm above the tray. Leave them open.
-  - 🧑 An adult drips water in. Say stop at 15 cm. Never suck on the tube!
-  - ⏳ Let the water settle. Record both heights in cm from the tray base.
-  - Predict which water lift will go higher. Retape only the right end at 26, then 28 cm. Measure each time. Do not refill.
-
-rows: [Right end, Left (cm), Right (cm)]
+  - ✏️ Draw two upright lines 16 cm apart on the box. Mark 15 and 24 cm on both, plus 26 and 28 cm on the right.
+  - Stand the box on the tray. 🟨 Tape both tube ends at the 24 cm marks. Leave the openings clear.
+  - 🧑 With an adult, drip coloured water in up to the 15 cm marks. Never suck on the tube!
+  - Draw your guess. Retape only the right end at 26 cm. ⏳ When still, measure both levels from 15 cm. Try 28 cm. Add no water.
+rows: [Right end, Left (mm), Right (mm)]
 variants: [24 cm, 26 cm, 28 cm]
-reason: A taller column pushes harder below, so water flows until the levels match. A watering-can spout works the same way.
-help: We strongly recommend helping with water. Fill with a dropper, tap out bubbles. Wipe up spills at once.
+reason: A taller water column pushes harder below, so water flows until the levels match. Did you guess it? Check a watering-can spout.
+help: Cut 54 cm of tube. We strongly recommend helping with water. Wipe up spills at once.
 challenges:
-  - Point to both lift levels from the side.
-  - How many centimetres did each lift move?
-  - Return the end from 28 to 24 cm without adding water. Predict and remeasure the calm levels.
+  child: How many mm did the end rise, and how many did the levels? Compare.
+  teen: Pick a new height from 24 to 28 cm. Predict both levels in mm. Test it.
+easier: Lift the end just once, to 28 cm. Point to both levels.
+next: Here the water levelled out. Next it climbs over a rim!
 how: 🛠️ Build a level
 why: 💡 See the pressure
 test: 🧪 Test three heights
@@ -32,18 +33,36 @@ improve: 🚀 Improve the test
 gap: Distance between ends
 construction:
   - [
-      "Make a smooth bend",
-      "Stand the box on the tray, broad face towards you. Bring the tube ends together. Keep the bend wide so it does not kink.",
+      "Draw two lines",
+      "Lay the box with its largest face up. Draw the first line 5 cm from the left edge. Draw the second 16 cm from the first. Both run from the bottom edge to the top.",
     ]
   - [
-      "Secure the left end",
-      "Rest the ruler on the tray floor. Raise the left opening to 24 cm. Tape across the tube just below it. Does it point straight up?",
+      "Mark the heights",
+      "Measure 15 and 24 cm from the bottom edge of the box on both lines. Draw a mark 4 cm wide at each. Add two more on the right line, each 2 cm higher. These are 26 and 28 cm.",
     ]
   - [
-      "Line up the openings",
-      "Measure 16 cm right from the left opening's centre. Tape the right end at the same 24 cm. Check the tape leaves both openings clear.",
+      "Tape the left end",
+      "Stand the box on the tray with the 15 cm marks low down. Hold the tube opening at the left 24 cm mark. Tape across the tube just below the opening. Does it point straight up?",
     ]
   - [
-      "Fill the bend",
-      "🧑 The adult drips water into one end. Measure from the tray floor, say stop at 15 cm. Tap out bubbles gently. Never suck on the tube!",
+      "Tape the right end",
+      "Lift the other end to the right 24 cm mark and tape it the same way. A wide bend forms below. Does it hang just above the tray without a kink? Are both openings still clear?",
+    ]
+  - [
+      "Fill the tube",
+      "Colour the water in the cup with watercolour paint. 🧑 With an adult, drip it into one opening. Stop when the water reaches the 15 cm marks on both sides. Never suck on the tube!",
+    ]
+  - [
+      "Lift the right end",
+      "Draw your guess first. 🧑 An adult steadies the box. Hold the right end below the tape with its opening up. Peel off the tape with your other hand. Slide the opening to the 26 cm mark and fix it with new tape.",
+    ]
+  - [
+      "Measure the levels",
+      "⏳ Wait until the water stops moving. Put the ruler's zero at the 15 cm mark. Look straight at it and read how many mm higher the water is. Measure left and right. Water at the mark means 0. Then lift the end to 28 cm and measure again.",
+    ]
+checks:
+  - ["One side is higher at once", "There is a bubble in the tube. Tap the tube until the bubble rises out."]
+  - [
+      "Water is above the 15 cm mark",
+      "That is fine. Before you lift the end, draw new marks at the levels and measure from them.",
     ]

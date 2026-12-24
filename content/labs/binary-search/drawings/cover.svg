@@ -7,13 +7,20 @@
     </g>
   </defs>
   <rect data-map="hide" width="440" height="168" rx="9" fill="#21747A"/>
-  <g transform="translate(140 33)" stroke-linejoin="round">
-    <path d="M0 3L18 -1H160V8H18Z" fill="#114550"/>
-    <path d="M0 0L18 -4.2H160V4.2H18Z" fill="#F7CA8F" stroke="#153449" stroke-width="1.6"/>
-    <path d="M0 0L5 -1.5V1.5Z" fill="#153449"/>
-    <path d="M18 -4.2H160V4.2H18Z" fill="#F85832" stroke="#153449" stroke-width="1.6"/>
-    <path d="M19 -2H159" stroke="#FFA476" stroke-width="2"/>
-  </g>
+  <g data-symbol="scene/pencil-red" transform="translate(172 30) rotate(45) scale(1.5 1.5)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#F57D66" stroke="#9C2F22"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#F57D66"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#D95B46"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFC2B5"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#9C2F22"/>
+</g>
+</g>
+<!-- end scene/pencil-red -->
+</g>
   <g transform="translate(52 96)" fill="#153449" text-anchor="middle">
     <use xlink:href="#card"/>
     <use xlink:href="#card" x="56"/>
@@ -22,12 +29,12 @@
     <use xlink:href="#card" x="224"/>
     <use xlink:href="#card" x="280"/>
     <use xlink:href="#card" x="336"/>
-    <text x="0" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">1</text>
-    <text x="56" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">3</text>
-    <text x="112" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">4</text>
-    <text x="168" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">7</text>
-    <text x="224" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">10</text>
-    <text x="280" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">12</text>
-    <text x="336" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">15</text>
+    <text data-role="reading" x="0" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">1</text>
+    <text data-role="reading" x="56" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">3</text>
+    <text data-role="reading" x="112" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">4</text>
+    <text data-role="reading" x="168" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">7</text>
+    <text data-role="reading" x="224" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">10</text>
+    <text data-role="reading" x="280" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">12</text>
+    <text data-role="reading" x="336" y="12" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold">15</text>
   </g>
 </svg>

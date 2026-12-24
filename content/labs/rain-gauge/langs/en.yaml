@@ -1,26 +1,32 @@
 title: Bottle rain gauge
-question: 🔮 Predict – How many mm will the first, second and third dose raise the level?
+question: 🔮 Predict – You pour 50 ml into a bottle 3 times. How many mm does each add?
 materials:
-  - item: 🍼 Clear cylindrical drinks bottle
-    detail: about 8 cm across
-  - item: 🟨 Tape, 💧 water
+  - item: 🍼 Clear smooth PET bottle
+    detail: Ø about 8 cm
+  - item: 🟨 Paper tape
+    detail: about 2 cm wide
+  - item: 💧 Water
+    detail: about 300 ml
 tools:
-  - item: ✂️ Scissors for an adult
-  - item: 🥛 Measuring cup with 25 and 50 ml marks
-  - item: 📏 Ruler, 🖊️ marker
+  - item: 🫗 Measuring jug, 25 and 50 ml
+    detail: (or 10 × 5 ml spoon)
+  - item: 📏 Ruler, 🖊️ marker, ✂️ scissors
+  - item: 🪨 Stones
+    detail: several larger, for the rain test
 steps:
-  - 🧑 An adult cuts away the neck at the straight wall and tapes the edge. Stand the bottle upright.
-  - Stick on a vertical tape strip. Cover the entire uneven base with water and mark the level as zero.
-  - Give your rain report. Before each pour, point to your guess for the water level. Add 50 ml three times. Mark each settled level from the side.
-  - 📏 Measure the three gaps between neighbouring marks in mm. Compare them with your prediction.
+  - 🧑 An adult cuts the bottle 11 cm up and tapes the cut. You stick 8 cm of tape upright on the side.
+  - Pour in water until the bumps at the bottom vanish. Mark the still level on the tape with a line and a zero.
+  - Write three guesses in mm in the table. Pour in the first 50 ml dose and mark the still level from the side. Repeat with the second and third.
+  - 📏 Measure the gaps between lines in mm, from zero up. Write them down. ✅ Were you right?
 rows: [Dose, Guess (mm), Gap (mm)]
 variants: [First, Second, Third]
-reason: Inside a cylinder, each layer has the same area. Equal doses therefore make layers of equal height.
-help: Cut the bottle and tape over the full edge. Help with the water. Wipe up spills.
+reason: The gaps are almost equal. The bottle is equally wide here, so equal doses make equally high layers. In the narrow neck they would be higher. Rain is measured in mm of water too.
+help: Cut the bottle and tape the whole cut, inside too. Wipe up spills at once.
+easier: Pour in one dose and show on the tape where the water rose to.
+next: You can measure rain. How much water hides in snow?
 challenges:
-  - Report your station's highest mark.
-  - How far apart are the widest and narrowest gaps in mm?
-  - Reset to zero. Guess and measure the rise for 25 ml.
+  child: By how many mm do your largest and smallest gaps differ?
+  teen: Pour water off to zero. Guess how many mm 25 ml adds, then test it.
 how: 🛠️ Prepare the gauge
 why: 💡 Understand the marks
 test: 🧪 Compare the gaps
@@ -28,18 +34,32 @@ improve: 🚀 Refine the scale
 gap: One dose of water
 construction:
   - [
-      "Find the straight sides",
-      "Choose a clear bottle about 8 cm across. Point to where the sides are still straight. 🧑 An adult cuts off the top there, leaving a container about 11 cm tall.",
+      "Have the bottle cut",
+      "Find where the bottle has straight, smooth sides. 🧑 An adult cuts it there at a height of 11 cm. The lower part will be the rain gauge.",
     ]
   - [
-      "Cover the rim",
-      "🧑 An adult tapes over the whole cut edge, folding the tape inside too. Once they hand you the container, stand it on a level table. Does it stand without tilting?",
+      "Have the cut covered",
+      "🧑 An adult sticks tape around the rim so that half of it stands above. Then they fold it inside. The whole cut must disappear.",
     ]
   - [
-      "Prepare the scale",
-      "Stick a vertical strip of tape down the dry side almost to the base. 🧑 With an adult, add a little water until even the highest bump on the bottom is under water.",
+      "Stick on the scale",
+      "Cut 8 cm of tape. Stick it upright on the dry side, about 1 cm above the table. Hold the bottle and smooth the tape down with a finger.",
+    ]
+  - [
+      "Hide the bumps",
+      "Stand the bottle on a level table. Pour in water until all the bumps at the bottom disappear. The water is about 2 cm high.",
     ]
   - [
       "Mark zero",
-      "Wait for the water to settle. Look from the side at water level. Draw a fine line on the tape at that height and write zero beside it. Leave space above for more marks.",
+      "⏳ Wait until the water stops rocking. Squat down so that your eyes are level with the water. Draw a line on the tape exactly there. Write a zero above it.",
+    ]
+  - [
+      "Measure real rain",
+      "After the test, pour water off down to zero. 🧑 With an adult, stand the gauge on level ground, far from trees and roofs. Prop it with stones on both sides. Straight after the rain, measure the mm from zero to the water level. If you hear thunder, stay indoors.",
+    ]
+checks:
+  - ["The bumps stick out of the water", "Add water until even the highest bump disappears. Only then mark zero."]
+  - [
+      "The line is not at the water level",
+      "Squat down and look straight from the side. Cross out the wrong line and draw a new one at the water level.",
     ]

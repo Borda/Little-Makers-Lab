@@ -1,20 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M107 27v64q10 8 20 0v-64Z" fill="#64c8c0" stroke="#183950" stroke-width="3"/>
-<ellipse cx="117" cy="27" rx="10" ry="5" fill="#183950" stroke="#183950" stroke-width="3"/>
-<path d="M105 79h24v14q-12 6 -24 0Z" fill="#ffcf56" stroke="#183950" stroke-width="3"/>
-<path d="M190 27v110q10 8 20 0v-110Z" fill="#f19b52" stroke="#183950" stroke-width="3"/>
-<ellipse cx="200" cy="27" rx="10" ry="5" fill="#183950" stroke="#183950" stroke-width="3"/>
-<path d="M188 125h24v14q-12 6 -24 0Z" fill="#ffcf56" stroke="#183950" stroke-width="3"/>
-<path d="M272 27v156q10 8 20 0v-156Z" fill="#aa91d2" stroke="#183950" stroke-width="3"/>
-<ellipse cx="282" cy="27" rx="10" ry="5" fill="#183950" stroke="#183950" stroke-width="3"/>
-<path d="M270 171h24v14q-12 6 -24 0Z" fill="#ffcf56" stroke="#183950" stroke-width="3"/>
-<path d="M58 19H342" fill="none" stroke="#1863b2" stroke-width="3"/>
-<path d="M135 63L176 63" fill="none" stroke="#1863b2" stroke-width="5"/>
-<g transform="translate(176 63) rotate(0.0)">
-<path d="M-12 -8L0 0 -12 8" fill="none" stroke="#1863b2" stroke-width="5"/>
-</g>
-<path d="M265 63L224 63" fill="none" stroke="#1863b2" stroke-width="5"/>
-<g transform="translate(224 63) rotate(180.0)">
-<path d="M-12 -8L0 0 -12 8" fill="none" stroke="#1863b2" stroke-width="5"/>
-</g>
+  <title>Tape goes over the end, folds onto both sides, then a second piece goes round</title>
+  <path d="M16 48.4H94A5 13.600000000000001 0 0 1 94 75.6H16q-5 -6.8 0 -13.6t0 -13.6Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <rect x="17" y="67.44" width="78" height="7.072" rx="0" fill="#2E968B"/>
+  <ellipse cx="94.0" cy="62.0" rx="5.5" ry="13.6" fill="#B5EBE3" stroke="#0B5A55" stroke-width="2.2"/>
+  <ellipse cx="94.0" cy="62.0" rx="3.4" ry="10.1" fill="#0B5A55"/>
+  <path d="M142 16l20 -5v102l-20 -5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M134 62L108 62M117.1 68.21L108 62L117.1 55.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M172 11L172 113M177 11L167 11M177 113L167 113" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="181" y="72" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">3 cm</text>
+  </g>
+  <path d="M294 48.4H372A5 13.600000000000001 0 0 1 372 75.6H294q-5 -6.8 0 -13.6t0 -13.6Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <rect x="295" y="67.44" width="78" height="7.072" rx="0" fill="#2E968B"/>
+  <path d="M335 46.4H372A6 15.600000000000001 0 0 1 372 77.6H335v-7H370V54.4H335Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M252 62L280 62M272.6 56.92L280 62L272.6 67.08" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <path d="M334 90V122H40V146M31 137L40 147L49 137" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <path d="M40 160.4H118A5 13.600000000000001 0 0 1 118 187.6H40q-5 -6.8 0 -13.6t0 -13.6Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <rect x="41" y="179.44" width="78" height="7.072" rx="0" fill="#2E968B"/>
+  <path d="M81 158.4H118A6 15.600000000000001 0 0 1 118 189.6H81v-7H116V166.4H81Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M79 148.4h33v42.2h-33Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M133 152q20 22 0 44M133 185l0 11l11 -3" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M246 160.4H324A5 13.600000000000001 0 0 1 324 187.6H246q-5 -6.8 0 -13.6t0 -13.6Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <rect x="247" y="179.44" width="78" height="7.072" rx="0" fill="#2E968B"/>
+  <path d="M285 157.4H324A6 16.6 0 0 1 324 190.6H285Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M285 179H328" fill="none" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M180 174L214 174M206.6 168.9L214 174L206.6 179.1" fill="none" stroke="#4A6273" stroke-width="4"/>
 </svg>

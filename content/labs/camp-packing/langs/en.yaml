@@ -1,26 +1,28 @@
 title: Packing a lunch box
-question: 🔮 Predict – Cover the top picture. Will four packs fit in a single layer?
+question: 🔮 Predict – How many snacks fit in the box when you turn some of them?
 materials:
-  - item: 📄 Paper and spare card
-    alternative: cereal box
+  - item: 📄 2 sheets of A5 squared paper
+    detail: 5 mm squares
+    alternative: plain paper and a ruler
 tools:
-  - item: 📏 Ruler and pencil
-  - item: ✂️ Scissors for an adult
+  - item: 📏 1 ruler and 1 pencil
+  - item: ✂️ Children’s scissors and coloured pencils
 steps:
-  - Draw a 10 × 10 cm base. 🧑 Ask for 4 cards, 6 × 4 cm. Name their cargo.
-  - Lay the cards with long sides horizontal. Stay inside the square, parallel to its edges.
-  - Try again with one long side vertical, then two. Move the other cards around too.
-  - ✅ How many packs fit each time without overlapping? Record your counts and reveal the top picture.
-rows: [Vertical, My guess, Packs that fit]
+  - On the first sheet draw a 10 × 10 cm box base, or 20 × 20 small squares.
+  - On the second sheet draw 4 cards, 6 × 4 cm, or 12 × 8 squares. Cut them out. Draw a snack on each.
+  - Write three guesses in the table. Lay cards flat on the base, a long side towards you. None may overlap or stick out. Write the count by 0.
+  - ✅ Clear the base. Start with one card upright, add others flat and slide them. Write the highest count by 1. Repeat with two upright.
+rows: [Upright, My guess, Cards that fit]
 variants: ["0", "1", "2"]
-reason: Rotate a pack so a short side meets a long one. Together the two sides span exactly 10 cm.
-help: Cut the cards to size using a ruler. Help check that edges just touch without overlapping.
+reason: Two flat cards side by side measure 12 cm, so they stick out. A turned one is 4 cm wide, so they fit. Was your guess right? Try boxes in a car too.
+help: Still searching? Suggest two upright cards in opposite corners.
 challenges:
-  - Find room for your parcel.
-  - Measure the gap between four parcels.
-  - Guess how many cards to turn for the best fit. Try it.
+  child: Pack only flat cards again and slide them down. How many mm of height does another card lack?
+  teen: On the back of the first sheet draw a new 12 × 8 cm base. Guess how many cards fit and how many you turn. Check.
+easier: Just lay ready-made cards on the base. How many snacks fit without overlapping?
+next: The snack is packed. Where in the backpack does it go?
 how: 🛠️ Pack a picnic
 why: 💡 See how the sides fit
-test: 🧪 Count the packs
+test: 🧪 Count the cards
 improve: 🚀 Improve your packing
 gap: Box base

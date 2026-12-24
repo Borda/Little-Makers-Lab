@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: resonance-box
 views:
   preview: { position: [15, -45, 28], target: [0, 0, 4], scale: 41, size: [1440, 650] }
   lab: { position: [15, -45, 28], target: [0, 0, 4], scale: 41, size: [1440, 650] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: coat-hanger-bells
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 30 cm
 comparison: drawings/contact-pairs.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

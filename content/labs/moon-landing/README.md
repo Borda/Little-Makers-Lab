@@ -1,12 +1,14 @@
 # 🌕 Moon landing
 
-Slide one transparent, four-foot template over the same map at three positions. Align the crosses and keep the orientation fixed. Count a foot once if any part of it overlaps or touches a crater. Real lunar landers must look for enough flat ground, avoiding steep crater slopes and other hazards. The paper map represents a small imagined area. It tests footprint clearance in plan view and omits slope, rocks, descent and vehicle stability. [NASA precision landing and hazard avoidance](https://www.nasa.gov/centers-and-facilities/johnson/nasa-technology-enables-precision-landing-without-a-pilot/).
+Slide one clear film with four feet over the same map to three crosses. Align the crosses and keep the film facing the same way. Count a foot once if a crater covers or touches any part of it. Real lunar landers look for flat ground, away from steep crater slopes and boulders.[^1] The paper map shows a small imagined area from above. It leaves out slope, rocks, descent and the stability of the vehicle. The picture beside the explanation shows from the side what a foot in a crater does.
 
-Use a table indoors and clean, smooth plastic from a clear folder. An adult can prepare the piece in advance. Replace the piece if it has a sharp edge. Use a coin and a clean lid as drawing guides. Typical cost is CZK 0–30 in reused or everyday supplies and up to CZK 100 for reusable tools if unavailable.
+Work on a table indoors. An adult cuts the film from a clear folder in advance and replaces it if an edge is sharp. The coin and the bottle cap are drawing guides. The typical cost is CZK 0–30 in reused or everyday supplies and up to CZK 100 for reusable tools if unavailable.
+
+Both openings show the film waiting at the lower edge of the map, so they do not give away a count.
 
 ## 📐 Geometry
 
-Run `make model moon-landing`. The fitted template is 7 × 7 cm. Its four marks are 2 cm in diameter with 4 cm between adjacent centres. Map crosses are 7 cm apart on the 23 × 10 cm model map. The model found 2, 1 and 0 contacts at A, B and C respectively. Site C has a minimum 0.5 cm rim clearance. Hand-drawn maps may yield different counts. Physical assembly, print and child trials are pending.
+Run `make model moon-landing`. The film is 7 × 7 cm. Lines 15 mm from its edges form a 4 × 4 cm square, and the four feet, 2 cm across, are centred on its corners. The map is an A4 sheet on its side with crosses 8 cm apart. The model finds 2, 1 and 0 feet in craters at A, B and C. Every foot that is clear of the craters misses the nearest rim by at least 1.5 cm, so a small drawing error does not change the count. Turning the film by 45° gives 4, 2 and 0. A quarter turn gives the same count as no turn, because the feet form a square. Physical assembly, print and child trials are pending.
 
 ## 🔬 Checked science
 
@@ -16,6 +18,7 @@ Run `make model moon-landing`. The fitted template is 7 × 7 cm. Its four marks 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Working in a spacesuit*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Moon landing* and revise the trial instructions.
 - **v1.1** — Shorten the build steps and reason, retitle the why section and add sources.
 - **v1.0** — Introduce *Moon landing* with Czech and English instructions, printable illustrations and a 3D assembly model.

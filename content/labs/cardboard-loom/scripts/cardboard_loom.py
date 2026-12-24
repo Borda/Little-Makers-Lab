@@ -1,11 +1,12 @@
 """Weave three contrasting rows on a taped cardboard loom.
 
 Purpose: Let readers trace a single missed dip across the middle of the bottom row.
+    The opening leaves the third strand beside the card, so the result stays open.
 Scope: Make a static assembly in centimetres from the studio's out/geometry.json. Smooth bends
     account for yarn used at crossings. The model omits fibre compression and tension.
 Usage: Run make model cardboard-loom or make render cardboard-loom at the repository root.
-Outputs: Add the card, seven warp strands, three separate wefts, tape, table and lights to
-    Blender and report the checked crossings to the build log.
+Outputs: Add the card, seven warp strands, two woven wefts, one loose weft, tape, table and
+    lights to Blender and report the checked crossings of all three rows to the build log.
 Failure: Raise ValueError before export on an impossible cut length, missed tape contact or
     incorrect weave.
 Used by: tools/studio.py during preparation of the model and both illustrated views.
@@ -59,6 +60,20 @@ def _section(vertices, axis, offset):
     if not heights:
         raise ValueError(f"Missing strand at {offset} cm")
     return min(heights), max(heights)
+
+
+def _show_two_rows(columns, rows, over, base, d, blue, orange) -> None:
+    """Swap the checked weave for the opening, where the third strand lies in front of the card."""
+    for obj in [o for o in bpy.data.objects if o.name.split(".")[0] in ("Warp", "Weft")]:
+        bpy.data.objects.remove(obj)
+    step, diameter = d["spacing"], d["diameter"]
+    for i, x in enumerate(columns):
+        raised = [j > 0 and not row[i] for j, row in enumerate(over)]
+        _strand("Warp", x, _profile(rows, raised, step, diameter, d["warp_length"]), base, diameter, blue)
+    for y, row in list(zip(rows, over, strict=True))[1:]:
+        _strand("Weft", y, _profile(columns, row, step, diameter, d["weft_length"]), base, diameter, orange)
+    half = d["weft_length"] / 2
+    _strand("Weft", -d["card"][1] / 2 - 1.2, [(-half, 0), (half, 0)], 0, diameter, orange)
 
 
 def assemble() -> None:
@@ -124,6 +139,7 @@ def assemble() -> None:
             if not isclose(underside, _section(warp, 1, side * end)[1], abs_tol=0.0001):
                 raise ValueError("Tape must rest on the yarn")
     print(f"Loom: orange above (+) or below (-) from top {patterns[::-1]}, 14 taped ends at {step} cm spacing")
+    _show_two_rows(columns, rows, over, base, d, blue, orange)
     table = material("Blue tabletop", (0.14, 0.38, 0.57), (4, 4, 4), 0.015)
     box("Table", (0, 0, -1), (100, 100, 2), table, 0)
     light((-12, -9, 21), (0, 0, 0), 3600, 12)

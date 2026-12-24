@@ -1,12 +1,15 @@
-# Centimetres for the map and marker. All timetable quantities are in minutes.
-paper: [24, 11, 0.04]
+# Centimetres for the squared sheet, map, time line and marker. All timetable quantities are in minutes.
+paper: [29.7, 21, 0.04]
+square: 0.5
 stops:
-  A: [-9, 0]
-  B: [0, -2.35]
-  C: [9, 0]
-direct_bends: [[-6, 3.6], [6, 3.6]]
+  A: [-10, 5]
+  B: [0, 2.65]
+  C: [10, 5]
+direct_bends: [[-6.5, 8.6], [6.5, 8.6]]
 stop_radius: 0.53
 marker_radius: 2
 marker_height: 0.55
+# One square stands for one minute. The line starts at 9.00.
+time_line: { start: [-7.5, -2.5], minutes: 30 }
 rides: { direct: 20, first: 7, second: 8 }
 connections: [9, 12, 16]

@@ -1,8 +1,12 @@
-# Centimetres. Each trial receives equal doses of the yellow and blue solutions.
-cup_radius: 1.65
-cup_wall: 0.13
-cup_height: 4.65
-cup_base: 0.22
-cup_spacing: 5.4
+# Centimetres. Every narrow glass receives equal doses of the yellow and the blue water.
+glass: { radius: 2, wall: 0.13, height: 6, base: 0.25 }
+mixing_cup: { radius: 3, wall: 0.13, height: 7, base: 0.25 }
 layer_ml: 10
+water_ml: 40
+# Granulated sugar adds about 0.63 ml for every gram dissolved. A level 5 ml teaspoon holds about 4.2 g.
+sugar_ml_per_teaspoon: 2.6
+yellow_teaspoons: 3
 blue_teaspoons: [0, 1, 3]
+pitch: 8.4
+row_gap: 6.4
+label: { width: 1.9, height: 1.8 }

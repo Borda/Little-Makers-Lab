@@ -1,18 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <g stroke-width="2.7" stroke-linejoin="round">
-    <rect x="32" y="171" width="332" height="24" fill="#f4cf90" stroke="#153449"/>
-    <rect x="178" y="157" width="44" height="14" fill="#f4cf90" stroke="#153449"/>
-    <rect x="190" y="20" width="20" height="151" fill="#f4cf90" stroke="#153449"/>
-    <rect x="95" y="148" width="210" height="9" fill="#fff5d5" stroke="#153449"/>
-    <path d="M144 148V108H256V148H249V115H151V148Z" fill="#ed596b" stroke="#153449" />
-    <path d="M144 68V108H256V68H249V101H151V68Z" fill="#066e69" stroke="#153449" />
-    <rect x="189" y="20" width="22" height="137" fill="#f4cf90" stroke="#153449"/>
-    <rect x="340" y="148" width="28" height="23" fill="#f4cf90" stroke="#153449"/>
-    <rect x="334" y="148" width="6" height="9" fill="#b13929" stroke="#153449"/>
-    <g transform="translate(375 125) rotate(180)">
-    <path d="M0 0H62m-12 -9l12 9 -12 9" fill="none" stroke="#236baa" stroke-width="5"/>
-    </g>
-    <text x="63" y="132" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">6 mm</text>
-    <text x="325" y="99" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">2 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 50 400 158" stroke-linecap="round" stroke-linejoin="round">
+  <title>Put the lower cap upside down over the skewer and tape its wall to the disc in three places</title>
+  <path d="M4.7 165.2L121.7 203.8L121.7 198.6L4.7 160.1Z" fill="#BC8647" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M121.7 203.8L189.3 137.0L189.3 131.9L121.7 198.6Z" fill="#A97439" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M4.7 160.1L121.7 198.6L189.3 131.9L72.3 93.4Z" fill="#FFFFFF" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M153.8 137.3L168.2 142.1L180.7 129.7L166.3 125.0Z" fill="#E9E1F6"/>
+  <path d="M74.6 168.1L66.3 176.3" fill="none" stroke="#BC3B25" stroke-width="4.75"/>
+  <path d="M53.8 152.6L42.8 154.3" fill="none" stroke="#153449" stroke-width="2.75"/>
+  <path d="M58.3 133.3L48.4 130.0" fill="none" stroke="#153449" stroke-width="2.75"/>
+  <path d="M85.4 121.4L82.5 115.1" fill="none" stroke="#153449" stroke-width="2.75"/>
+  <path d="M119.4 123.9L127.7 115.7" fill="none" stroke="#BC3B25" stroke-width="4.75"/>
+  <path d="M93.9 137.5V146.0A3.1 1.8 0 0 0 100.1 146.0V137.5Z" fill="#E4F1F6" stroke="#4A6273" stroke-width="1.75"/>
+  <ellipse cx="97.0" cy="137.5" rx="3.1" ry="1.8" fill="#C5DAE4" stroke="#4A6273" stroke-width="1.75"/>
+  <path d="M55.4 134.9V137.5A41.6 23.7 0 0 0 138.6 137.5V134.9Z" fill="#DDB763" stroke="#8A5A12" stroke-width="2.5"/>
+  <ellipse cx="97.0" cy="134.9" rx="41.6" ry="23.7" fill="#F9DE9B" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M87.1 144.7L81.4 150.3" fill="none" stroke="#BC3B25" stroke-width="4.25"/>
+  <path d="M77.0 154.7L86.4 151.3L77.4 148.3Z" fill="#BC3B25" stroke="#BC3B25" stroke-width="1"/>
+  <path d="M95.4 108.5V134.9A1.6 0.9 0 0 0 98.6 134.9V108.5Z" fill="#EBC98B" stroke="#8A5A12" stroke-width="1.75"/>
+  <ellipse cx="97.0" cy="108.5" rx="1.6" ry="0.9" fill="#F6DFB4" stroke="#8A5A12" stroke-width="1.75"/>
+  <g transform="translate(0 -58)">
+    <path d="M80.4 124.7V134.9A16.6 9.5 0 0 0 113.6 134.9V124.7Z" fill="#D45A48" stroke="#9C2F22" stroke-width="2.5"/>
+    <ellipse cx="97.0" cy="124.7" rx="16.6" ry="9.5" fill="#EE7A68" stroke="#9C2F22" stroke-width="2.5"/>
+    <ellipse cx="97.0" cy="124.7" rx="2.3" ry="1.3" fill="#7E241A" stroke="#9C2F22" stroke-width="1"/>
+  </g>
+  <path d="M132 62L132 92M138.2 82.92L132 92L125.8 82.92" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M291.4 134.0V152.0A6.6 3.8 0 0 0 304.6 152.0V134.0Z" fill="#E4F1F6" stroke="#4A6273" stroke-width="2.1"/>
+  <ellipse cx="298.0" cy="134.0" rx="6.6" ry="3.8" fill="#C5DAE4" stroke="#4A6273" stroke-width="2.1"/>
+  <path d="M210.0 128.6V134.0A88.0 50.2 0 0 0 386.0 134.0V128.6Z" fill="#DDB763" stroke="#8A5A12" stroke-width="3"/>
+  <ellipse cx="298.0" cy="128.6" rx="88.0" ry="50.2" fill="#F9DE9B" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M277.1 149.2L265.0 161.2" fill="none" stroke="#BC3B25" stroke-width="5.1"/>
+  <path d="M255.7 170.4L275.6 163.2L256.6 156.9Z" fill="#BC3B25" stroke="#BC3B25" stroke-width="1"/>
+  <path d="M262.8 106.9V128.6A35.2 20.1 0 0 0 333.2 128.6V106.9Z" fill="#D45A48" stroke="#9C2F22" stroke-width="3"/>
+  <ellipse cx="298.0" cy="106.9" rx="35.2" ry="20.1" fill="#EE7A68" stroke="#9C2F22" stroke-width="3"/>
+  <ellipse cx="298.0" cy="106.9" rx="4.8" ry="2.8" fill="#7E241A" stroke="#9C2F22" stroke-width="1"/>
+  <path d="M269.4 128.5L285.7 134.9L285.7 148.5L274.6 157.5L258.3 151.0L269.4 142.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M307.2 135.5L324.4 129.8L324.4 143.4L334.1 152.9L316.9 158.6L307.2 149.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M334.4 118.9L332.6 107.7L332.6 121.2L351.9 120.2L353.7 131.5L334.4 132.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M294.7 72.7V106.9A3.3 1.9 0 0 0 301.3 106.9V72.7Z" fill="#EBC98B" stroke="#8A5A12" stroke-width="2.1"/>
+  <ellipse cx="298.0" cy="72.7" rx="3.3" ry="1.9" fill="#F6DFB4" stroke="#8A5A12" stroke-width="2.1"/>
+  <g data-symbol="actions/tape" transform="translate(368 76) scale(0.7 0.7)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g transform="translate(32 30) rotate(-18)">
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="#FFDA38"/>
+<path d="M-23.4 9.8H23.4L27 13H-27Z" fill="#E9A92A"/>
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="none" stroke="#8A5A12"/>
+<path fill="none" d="M-18 -7H12" stroke="#FFF4C9" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end actions/tape -->
   </g>
 </svg>

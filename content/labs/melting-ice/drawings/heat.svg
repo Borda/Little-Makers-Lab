@@ -1,11 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="102" viewBox="0 0 440 102" stroke="#153449" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
-  <path d="M8 67H17V77H192V67H201V89H8Z" fill="#B4CCD9"/>
-  <path d="M29 83H42M164 83H182" stroke="white"/>
-  <rect x="238" y="68" width="194" height="29" rx="5" fill="#F4BE72"/>
-  <path d="M253 78Q265 74 286 81T313 85M369 84Q384 73 417 79M385 88L410 87" stroke="#AD6225" fill="none"/>
-  <rect x="68" y="14" width="73" height="63" rx="11" fill="#BDEAFF"/>
-  <rect x="299" y="5" width="73" height="63" rx="11" fill="#BDEAFF"/>
-  <path d="M78 41V25H101M309 32V16H332" fill="none" stroke="white" stroke-width="7"/>
-  <path d="M96 85V55H82L104 29L126 55H112V85Z" fill="#ED701F" stroke="#8A421D"/>
-  <path d="M331 83V55H323L335 40L347 55H339V83Z" fill="#ED701F" stroke="#8A421D"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 88" stroke-linecap="round" stroke-linejoin="round">
+  <title>More heat flows into the ice from metal than from wood</title>
+  <path d="M8 57H17V67H192V57H201V79H8Z" fill="#C6D3DB" stroke="#4A6273" stroke-width="3.5"/>
+  <rect x="238" y="58" width="194" height="27" rx="5" fill="#EDBE7C" stroke="#8F4A26" stroke-width="3.5"/>
+  <path d="M253 70Q275 64 300 71M369 74Q384 65 417 69M385 78H410" fill="none" stroke="#C98744" stroke-width="3"/>
+  <g>
+    <rect x="68" y="12" width="73" height="54" rx="9" fill="#B4E2F6" stroke="#1F4E86" stroke-width="3.5"/>
+    <path d="M80 36V23H96" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  </g>
+  <g>
+    <rect x="299" y="3" width="73" height="54" rx="9" fill="#B4E2F6" stroke="#1F4E86" stroke-width="3.5"/>
+    <path d="M311 27V14H327" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  </g>
+  <path d="M94.5 75V41H84.5L104.5 17L124.5 41H114.5V75Z" fill="#ED701F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M330 74V60H324.5L335.5 36L346.5 60H341V74Z" fill="#ED701F" stroke="#9C2F22" stroke-width="3"/>
 </svg>

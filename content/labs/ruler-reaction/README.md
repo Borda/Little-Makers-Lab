@@ -1,14 +1,16 @@
 # 📏 Falling ruler
 
-Make a paper ruler from one sheet and measure the distance it falls in three attempts. Keep the same catcher, catching hand, dropper, finger position at zero and silent vertical release. A missed catch has no distance to report. Use the result for comparing runs of the game.
+Fold a paper ruler from one A4 sheet and measure how far it falls in three attempts. Keep the same catching hand, helper, gap between the fingers and silent release. The zero end starts level with the top edge of the thumb, and the scale is read at the same edge, so the reading equals the drop. A missed catch is recorded as a dash.
 
 ## 🔎 Sources and trial limits
 
-[Science World’s Reaction Time Ruler](https://www.scienceworld.ca/resource/reaction-time-ruler/) uses a falling scale to show the delay from seeing a drop to closing your fingers. This version folds a paper scale instead of dropping a rigid ruler. Grip above the last mark and release into a clear space. A paper strip can wobble, so the activity reports distance in centimetres. Its scale is for comparing repeated catches.
+[Science World’s Reaction Time Ruler](https://www.scienceworld.ca/resource/reaction-time-ruler/) uses a falling scale to show the delay from seeing a drop to closing the fingers. It asks the helper to let go at varying moments within five seconds, which this card keeps. This version folds a paper scale instead of dropping a rigid ruler. The helper can be another child, because nothing is hot, sharp or heavy.
 
-The Blender check measured a 29.7 × 2.625 cm folded paper ruler with 1 cm graduations over a 28 cm range and 1.7 cm left above the last mark.
+A free fall of 28 cm lasts about 0.24 seconds, calculated from the equation below without air drag. A slower catch misses the strip. A second folded sheet taped to line 28 extends the scale to 56 cm, about 0.34 seconds, and again leaves 1.7 cm to hold.
 
-Reused paper costs about CZK 0–5, and the marking ruler and pencil are reusable. These are estimates. Physical catch trials and a family print check are pending.
+The Blender check measured a 29.7 × 2.625 cm folded paper ruler with 1 cm graduations over a 28 cm range and 1.7 cm left above the last mark. The extension is not modelled.
+
+Reused paper costs about CZK 0–5. The ruler, pencil and tape are reusable household supplies. These are estimates. Physical catch trials and a family print check are pending.
 
 ## 🔬 Checked science
 
@@ -18,6 +20,7 @@ Reused paper costs about CZK 0–5, and the marking ruler and pencil are reusabl
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Two hands at once*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Falling ruler* and revise the trial instructions.
 - **v1.1** — Add checked-science sources on reaction time and free-fall distance.
 - **v1.0** — Introduce *Falling ruler* with Czech and English instructions, printable illustrations and a 3D assembly model.

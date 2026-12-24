@@ -1,4 +1,4 @@
-# Centimetres. The whole case is shown at contact in the opening.
+# Centimetres. The opening shows the clips touching the taped magnet in the standing box.
 clip_length: 3
 clip_width: 0.85
 wire_diameter: 0.08
@@ -6,6 +6,10 @@ clip_count: 3
 gaps: [0, 1, 5]
 case_diameter: 4.5
 case_height: 1.65
-bowl_diameter: 10
-bowl_height: 1.8
-drop_above_rim: 0.9
+# Inside of the box as it stands: width, height, depth.
+box_inside: [28, 18, 10]
+box_wall: 0.3
+line_length: 12
+tape_length: 15
+tape_width: 1.5
+tape_thickness: 0.02

@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: two-hands
 views:
   preview: { position: [5, -56, 49], target: [0, -2.5, 0], scale: 41, size: [1440, 880] }
   lab: { position: [1, -60, 53], target: [0, -2.5, 0], scale: 41, size: [1440, 760] }
 minutes: 15
-age: 6–12
+age: 7–12
+next: colour-words
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 s
+caption: 4×
 comparison: drawings/trials.svg

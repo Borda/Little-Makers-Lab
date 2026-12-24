@@ -54,11 +54,13 @@ def assemble() -> None:
     sweep = sqrt(tip_r**2 + (thick / 2) ** 2)
     rim_clearance = axle_z - sweep - base_z - tray_z
     sliding_gap = support_y - (tray_y + stand_y) / 2
-    side_gap = support_y - max(stand_y, straw_length) / 2 - max(hub_length, length) / 2
+    side_gap = support_y - stand_y / 2 - max(hub_length, length) / 2
     collar_d, collar_length, collar_gap = d["collar"]
     if min(rim_clearance, sliding_gap, side_gap - collar_gap, (bore - axle_d) / 2) <= 0:
         raise ValueError("The wheel must spin freely as the basin slides straight out between the supports")
-    bearing_end = support_y + straw_length / 2
+    # Each straw ends flush with the outer wall, so the tape stops turn in free air beside the tub.
+    bearing_y = support_y + (stand_y - straw_length) / 2
+    bearing_end = bearing_y + straw_length / 2
     if not 2 * (bearing_end + collar_gap + collar_length) <= axle_length <= base_y:
         raise ValueError("The axle must hold both end stops and stay within the base")
     if not 2 * outer_r < collar_d or collar_gap <= 0:
@@ -119,21 +121,26 @@ def assemble() -> None:
         # The tape joins each tub to the board on the outside of the basin's path.
         box("Tape foot", (0, y + sign * (stand_y / 2 + 0.34), base_z + 0.025), (4.4, 0.72, 0.05), tape, 0.02)
         box("Tape folded up tub", (0, y + sign * stand_y / 2, base_z + 0.36), (4.4, 0.06, 0.72), tape, 0.02)
-        bearing = _axial_cylinder("Straw bearing", (0, y, axle_z), 2 * outer_r, straw_length, blue)
-        _cut(bearing, _axial_cylinder("Straw bore", (0, y, axle_z), bore, straw_length + 0.2, None))
+        straw_y = sign * bearing_y
+        bearing = _axial_cylinder("Straw bearing", (0, straw_y, axle_z), 2 * outer_r, straw_length, blue)
+        _cut(bearing, _axial_cylinder("Straw bore", (0, straw_y, axle_z), bore, straw_length + 0.2, None))
         if bearing.ray_cast(Vector((0, -straw_length, 0)), Vector((0, 1, 0)))[0]:
             raise ValueError("The skewer must pass through each straw mesh")
         # A strip bridges the straw and touches down on each side, clear of the bore.
-        box("Tape across straw crown", (0, y, axle_z + outer_r), (0.25, 0.85, 0.05), tape, 0.01)
+        box("Tape across straw crown", (0, straw_y, axle_z + outer_r), (0.25, 0.85, 0.05), tape, 0.01)
         run = 0.65
         rise = 2 * outer_r
         for side in (-1, 1):
             angle = side * atan2(rise, run)
             fold = box(
-                "Sloped tape bridge", (side * (run / 2 + 0.12), y, axle_z), (hypot(run, rise), 0.85, 0.05), tape, 0.01
+                "Sloped tape bridge",
+                (side * (run / 2 + 0.12), straw_y, axle_z),
+                (hypot(run, rise), 0.85, 0.05),
+                tape,
+                0.01,
             )
             fold.rotation_euler.y = angle
-            box("Tape tail", (side * (run + 0.29), y, axle_z - outer_r + 0.02), (0.37, 0.85, 0.045), tape, 0.01)
+            box("Tape tail", (side * (run + 0.29), straw_y, axle_z - outer_r + 0.02), (0.37, 0.85, 0.045), tape, 0.01)
         collar_y = sign * (bearing_end + collar_gap + collar_length / 2)
         _axial_cylinder("Tape axle stop", (0, collar_y, axle_z), collar_d, collar_length, tape)
 
@@ -166,14 +173,14 @@ def assemble() -> None:
             )
             tab.rotation_euler.y = side * roof_angle
 
-        # The child's marker drawings sit on the front and exposed gable-end wall.
-        front = stand_x / 2 + 0.012
+        # The child's marker drawings sit on the wall in view and on the gable end above the basin.
+        front = -stand_x / 2 - 0.012
         box("Painted door", (front, y, base_z + 1.4), (0.04, 1.35, 2.45), ink, 0)
-        box("Painted door panel", (front + 0.018, y, base_z + 1.42), (0.015, 1.06, 2.14), sand, 0)
-        box("Painted door knob", (front + 0.028, y + 0.33, base_z + 1.4), (0.015, 0.16, 0.16), tape, 0)
+        box("Painted door panel", (front - 0.018, y, base_z + 1.42), (0.015, 1.06, 2.14), sand, 0)
+        box("Painted door knob", (front - 0.028, y + 0.33, base_z + 1.4), (0.015, 0.16, 0.16), tape, 0)
         box("Painted attic window", (front, y, base_z + 5.03), (0.04, 1.25, 1.05), ink, 0)
         for side in (-1, 1):
-            box("Painted window pane", (front + 0.018, y + side * 0.27, base_z + 5.03), (0.015, 0.45, 0.82), glass, 0)
+            box("Painted window pane", (front - 0.018, y + side * 0.27, base_z + 5.03), (0.015, 0.45, 0.82), glass, 0)
             box("Painted side window", (front, y + side * 1.37, base_z + 3.15), (0.04, 0.82, 0.85), ink, 0)
         for x in (-1.68, 1.68):
             box("Gable-end window", (x, y - stand_y / 2 - 0.012, base_z + 4.68), (0.94, 0.035, 1.22), ink, 0.035)
@@ -195,12 +202,10 @@ def assemble() -> None:
             raise ValueError("The mesh slot must accept the paddle to its specified depth")
         paddle = box("Flat paddle", center, (width, length, thick), red, 0.025)
         paddle.rotation_euler.y = angle
-        if index == 2:
-            normal = Vector((sin(angle), 0, cos(angle)))
-            for sign in (-1, 1):
-                mark_position = center + ray * 0.82 + sign * normal * (thick / 2)
-                mark = box("Tracking stripe", mark_position, (0.31, 2.18, 0.008), ink, 0)
-                mark.rotation_euler.y = angle
+        if index == 3:
+            # The stripe wraps round both faces and both ends, so it shows from the pouring side.
+            mark = box("Tracking stripe", center + ray * 0.35, (0.5, length + 0.02, thick + 0.016), ink, 0)
+            mark.rotation_euler.y = angle
 
     water = material("Caught water", (0.10, 0.36, 0.36), (1, 1, 2), 0.001, 0.12)
     liquid(water)
@@ -213,7 +218,7 @@ def assemble() -> None:
         0.06,
     )
     porcelain = material("Ceramic measuring jug", (0.53, 0.72, 0.77), (8, 8, 8), 0.002, 0.23)
-    jug_x, jug_y = -8.7, -13.8
+    jug_x, jug_y = 14.4, -8.5
     jug = _axial_cylinder("Measuring jug", (jug_x, jug_y, 3.2), 5.2, 6.4, porcelain)
     jug.rotation_euler.x = pi / 2
     bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
@@ -227,7 +232,7 @@ def assemble() -> None:
     bpy.context.object.name = "Measuring jug handle"
     bpy.context.object.data.materials.append(porcelain)
     for level, line_width in ((2.0, 0.43), (3.3, 0.67), (4.6, 0.43)):
-        box("Graduation on jug", (jug_x + 2.585, jug_y, level), (0.045, line_width, 0.055), ink, 0.01)
+        box("Graduation on jug", (jug_x, jug_y - 2.585, level), (line_width, 0.045, 0.055), ink, 0.01)
     table = material("Ivory quartz worktop", (0.77, 0.72, 0.62), (11, 11, 11), 0.023)
     grout = material("Warm grey grout", (0.50, 0.53, 0.51), (8, 8, 8), 0.005)
     tile = material("Sage ceramic tile", (0.33, 0.48, 0.44), (1.3, 5, 6), 0.002, 0.33)

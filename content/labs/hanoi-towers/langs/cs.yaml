@@ -1,29 +1,30 @@
 title: Hanojské věže
 question: 🔮 Odhadni – Na kolik tahů přestěhuješ věž ze tří kotoučků?
 materials:
-  - item: 📄 1 pruh papíru
-    detail: asi 30 × 12 cm
-  - item: 📦 Karton na 3 kotoučky
-    detail: průměry 4, 6 a 8 cm
+  - item: 📄 1 papír A4
+  - item: 📦 Karton z krabice
+    detail: asi 20 × 10 cm
 tools:
-  - item: ✂️ Nůžky
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
+  - item: 🌈 3 různé pastelky
+  - item: ✏️ Tužka a 📏 pravítko
+  - item: ✂️ Pro dospělého nůžky a kružítko
+    alternative: kulaté věci
 steps:
-  - "🧑 Vyznač místa A, B a C. Dospělý nakreslí a vystřihne kotoučky o průměru 4, 6 a 8 cm. Seřaď je od nejmenšího."
-  - Na A postav věž. Pro 1 kotouček vezmi nejmenší, pro 2 dva nejmenší, pro 3 všechny. Největší dej dospod.
-  - Přesuň věž na B. Použij i C. Ber jen vrchní kotouček a nikdy nedávej větší na menší.
-  - ✅ Pro 1, 2 a 3 kotoučky zapiš tip. Začni na A. Za tah udělej čárku. Nakonec zapiš počet čárek.
+  - "🧑 Dospělý vystřihne 3 kotoučky. Vybarvi je různě. Největší 3× obkresli vedle sebe na papír. Kruhy označ A, B a C."
+  - "Napiš do tabulky tři tipy. Na A polož nejmenší kotouček, příště dva menší, pak všechny tři. Větší patří vždy dospod."
+  - "Přestěhuj věž na B. V tahu přenes jeden vrchní kotouček, třeba na C. Nikdy větší na menší."
+  - "✅ Za každý tah udělej čárku pod kruhy. Celá věž na B? Zapiš počet do tabulky a čárky škrtni."
 rows: [Kotoučky, Můj tip, Tahy]
 variants: [1, 2, 3]
-reason: Než přesuneš spodní kotouček, musíš odklidit celou menší věž. Pak ji postavíš na něj.
-help: Nakreslete a vystřihněte kartonové kotoučky o průměru 4, 6 a 8 cm. Když se dítě zasekne, ukažte na místo C.
+reason: Spodní kotouček odneseš, až když na něm nic neleží. Proto menší věž stěhuješ dvakrát – pryč a zpátky na něj. Vyšel ti tip? Stejně uvolníš spodní knihu v hromadě.
+help: Předem narýsujte a vystřihněte z kartonu kotoučky o průměru 4, 6 a 8 cm. Když se dítě zasekne, ukažte na místo C.
 challenges:
-  - "Jsi jeřábník. Ukaž, které kotoučky smíš zvednout."
-  - "Kolik tahů ušetří druhý pokus se stejnou věží?"
-  - "Z tahů pro dva tipni tahy pro tři. Počítej zvlášť před přesunem největšího a po něm."
+  child: Vrať tři kotoučky na A a zkus to znovu. O kolik tahů se oba pokusy liší?
+  teen: Vrať na A dva menší kotoučky. Mezi A a B smíš jen přes C. Tipni a spočítej tahy.
+easier: Postav věž od největšího po nejmenší. Pak přestěhuj jen dva kotoučky.
+next: Vrchní šel vždy první. Kdo půjde první ve frontě?
 how: 🛠️ Připrav tři stanoviště
 why: 💡 Uvolni spodní kotouček
-test: 🧪 Změř počet tahů
+test: 🧪 Spočítej tahy
 improve: 🚀 Vylepši postup
 gap: Přesun

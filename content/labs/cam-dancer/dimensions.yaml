@@ -1,18 +1,19 @@
 # Centimetres. Measure oval axes across the full disc.
-frame: [14, 10, 13]
+frame: [14, 12, 15]
 wall: 0.24
-axle_height: 6
+axle_height: 7
 axle_length: 17
 axle_diameter: 0.8
 axle_hole: 1
-round_diameter: 6
+round_diameter: 7
 eccentricity: 1
-oval_axes: [7, 5]
+oval_axes: [8, 5]
 cam_thickness: 0.35
 straw_length: 3
 straw_bore: 0.55
 follower_length: 12
 follower_diameter: 0.35
-shoe: 3
+shoe: 4
 shoe_thickness: 0.16
-crank: 5
+crank: 6
+crank_width: 2

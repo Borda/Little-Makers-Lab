@@ -1,14 +1,15 @@
 # 🧭 Mapping air pressure
 
-At an indoor table, use the same pointer and inward reading rule on three imaginary surface pressure maps. Predict and then read which way the three labelled values change in each panel. The nested lines act like elevation contours, but here the numbers represent air pressure reduced to sea level. The cartographic comparison gives a different result from measuring steepness in the [contour map](../contour-map/README.md).
+At an indoor table, fold three paper squares and use them to hide the two inner numbers on three imaginary surface pressure maps. Guess from the outer number whether pressure rises or falls towards the centre, then pull each triangle down and read the numbers one at a time. The map with the largest outer number and the map with the smallest one test the idea that a large number alone makes a high. The nested lines act like elevation contours, but here the numbers represent air pressure reduced to sea level. This gives a different result from measuring steepness in the [contour map](../contour-map/README.md).
 
 - The [Met Office guide to high and low pressure](https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/high-and-low-pressure) explains equal-pressure lines and highs and lows. The [Royal Meteorological Society weather charts resource](https://www.metlink.org/resource/weather-charts/) explains why surface pressures are corrected to sea level.
 - The printed readings are in hectopascals and change by 4 hPa at each ring. A and C are lows and B is a high. The centre of low C can have more pressure than the centre of high B because each feature is defined relative to its surroundings. Treat the maps as practice data.
-- Estimate under CZK 5 for scrap paper and an existing copy of the page and CZK 10–30 for a reusable pencil. The exercise needs a flat dry surface.
+- All numbers start with 10, so a child of 7 can compare the last two digits. An adult covers the numbers in advance, because a guess made after reading them tests nothing. Without a printed page, draw three rings on a 7 × 11 cm paper and write the numbers 4.4, 2.75 and 1.1 cm above the centre.
+- Estimate under CZK 5 for scrap paper and an existing copy of the page and CZK 10–30 for a reusable pencil. The exercise needs a flat dry surface, a ruler and child scissors.
 
 ## 📐 Geometry
 
-The model shows three paper charts with labelled contours and a triangular folded pointer. The fit check follows the pointer through the three rings on each chart and verifies it rests on the page. The three rings nest. At the outer contour, the 3 cm folded square leaves 1.48 cm of side clearance and 0.11 cm of front clearance. Model scale is illustrative. Print and family trials are pending.
+The model shows the template page turned sideways with three printed maps of 7.0 × 11.2 cm and a folded 5 cm square on each. The check follows the triangle through its three positions. It confirms that the rings nest, that every number nearer to the centre stays hidden until its turn, that the triangle stays on the page and that neighbouring triangles never touch. The folded square is 7.07 cm along the fold and 3.54 cm deep. It leaves 0.29 cm below the inner number and 0.15 cm between neighbours. Print and family trials are pending.
 
 ## 🔬 Checked science
 
@@ -19,6 +20,7 @@ The model shows three paper charts with labelled contours and a triangular folde
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Forecast contest*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Mapping air pressure* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and explain why highs have clear skies and lows form clouds.
 - **v1.0** — Introduce *Mapping air pressure* with Czech and English instructions, printable illustrations and a 3D assembly model.

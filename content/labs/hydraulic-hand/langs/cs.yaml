@@ -1,51 +1,66 @@
 title: Hydraulická ruka
-question: 🔮 Odhadni – Kterým pístem chytíš kuličku?
+question: 🔮 Odhadni – Který píst stlačíš, aby ruka chytila kuličku?
 materials:
-  - item: 📄 Papír na kuličku
-    detail: průměr 2 cm
-  - item: 🗃️ Pevná krabička, 🟨 páska
+  - item: 📄 Čtvrtka A4 a papír na kuličku
+  - item: 🗃️ Pevná krabička asi 9 × 6 × 3 cm
+  - item: 🟨 Páska a lepicí tyčinka
   - item: 💧 Studená voda
 tools:
-  - item: 🧴 2 stejné ústní stříkačky
-    detail: 10 ml, bez jehly
-  - item: 🌀 Měkká hadička 24 cm
-    detail: těsný spoj
-  - item: 🍽️ Plastový tác, 📏 pravítko, ✏️ tužka a ✂️ nůžky
+  - item: 🧴 2 stejné ústní stříkačky 10 ml
+  - item: 🌀 Čirá měkká hadička 24 cm, uvnitř 4 mm
+  - item: 🍽️ Tác aspoň 33 × 16 cm, 🥣 miska, utěrka
+  - item: 📏 Pravítko, ✂️ nůžky a ✏️ tužka
 steps:
-  - 🧑 Dospělý naplní A a hadičku vodou bez bublin. Připojí B se zasunutým pístem.
-  - 🟨 Na tácu přilep těla vedle sebe jako na obrázku. Označ A a B. Před píst B přilep krabičku s mezerou 3 cm.
-  - Dej kuličku k boku krabičky. Tipni výsledek tří stavů. Tlač lehce na A, dokud B kuličku nepřidrží.
-  - Za tyčku vrať B na mezeru 3 cm. ✅ Zapiš, kdy držela, a porovnej to s tipy.
-rows: [Píst, Tip, "Kulička drží?"]
-variants: [V klidu, Stisk A, Návrat B]
-reason: Vodu skoro nestlačíš. Stisk A ji proto pošle do B a vysune jeho píst. Zasunutím B ji vrátíš do A. Stejně tlačí olej rameno bagru.
-help: Důrazně doporučujeme vaši pomoc s vodou. Prsty mimo mezeru. Zastavte při odporu nebo úniku vody.
+  - Naplň A a hadičku vodou z misky. V A nech 6 ml. Připoj prázdnou B. 🧑 Dospělý zkontroluje oba spoje.
+  - 🟨 Na suchý tác přilep A a B. Na B dej papírový palec. Krabičku s dlaní přilep 3 cm od něj.
+  - Dej kuličku k prstům. Šipkou si tipni, kam pojede druhý píst. Lehce tlač A, až se palec zastaví.
+  - Zatáhni A na 6 ml. Znovu stlač A a zasuň B nadoraz za boky palce. ✅ Nakresli šipky. Kdy ruka pustila?
+rows: [Pohyb, Tip, Druhý píst]
+variants: [1 Stlač A, 2 Zatáhni A, 3 Zasuň B]
+reason: Vodu skoro nestlačíš. Když tlačíš A, voda teče do B a vysune palec. Zpátky ho vrátí obojí, tah A i tlak na B. Vyšel ti tip? Rameno bagru hýbe olej. Najdeš na bagru písty?
+help: U vody buďte s dětmi. Jen studená voda a stříkačky bez jehel. Prsty mimo mezeru. Při odporu či úniku vody přestaňte.
 challenges:
-  - Zvenku ukaž, kdy prst drží kuličku.
-  - Přeměř mezeru před úchopem a při něm.
-  - Vrať B. Tipni úchop menší kuličky. Změř mezeru.
+  child: Kolik ml ukazuje A, když ruka drží? Změř to třikrát.
+  teen: Vyrob menší kuličku. Tipni, na kolika ml ji ruka chytí.
+easier: Mladší pomocník zmačká kuličku a volá „drží!“, když ji ruka chytí.
+next: Voda předala tvůj stisk. Porovnej ji se vzduchem.
 how: 🛠️ Sestav ruku
 why: 💡 Pochop pohyb
-test: 🧪 Vyber zásilku
+test: 🧪 Zkus tři pohyby
 improve: 🚀 Vylepši úchop
 gap: Výchozí mezera
 construction:
   - [
-      "Spoj A a B",
-      "🧑 Dospělý naplní A a hadičku 24 cm studenou vodou bez bublin. V A nechá 6 ml a připojí B s pístem nadoraz. Zkontroluj oba spoje nad tácem.",
+      "Vyrob dlaň a palec",
+      "Vystřihni dlaň a palec ze šablony. Bez tiskárny je narýsuj na čtvrtku podle obrázku. Nastřihni tři čáry mezi prsty, každý prst je široký 15 mm. Prsty i kratší konec palce ohni dolů. Dlaň přilep na víko krabičky a prsty na její kratší bok. Palec si nech na krok 6.",
     ]
   - [
-      "Upevni těla",
-      "Polož obě stříkačky na tác špičkami doleva, středy 8 cm od sebe. Označ dolní A a horní B. Pásku dej jen přes těla. Zkontroluj, že hadička není přehnutá.",
+      "Naplň A",
+      "Jedna stříkačka je A, druhá B. Pracuj nad tácem. Zasuň píst A nadoraz. Ponoř špičku do misky se studenou vodou a vytáhni píst k 10 ml. Otoč A špičkou nahoru. Poklepej na ni a vytlač bublinu. Zbyla v A jen voda?",
     ]
   - [
-      "Odměř mezeru",
-      "Postav krabičku proti konci pístu B. Pravítkem odměř od jeho plochého konce k boku krabičky 3 cm. Přilep krabičku k tácu a mezeru přeměř.",
+      "Naplň hadičku",
+      "Nasaď hadičku na špičku A. Její konec drž nad miskou. Tlač píst, až teče voda bez bublin. Ponoř konec do vody. Vytáhni píst k 10 ml a stlač ho na 6 ml. Vidíš v hadičce bublinu? Tenhle krok zopakuj.",
     ]
   - [
-      "Připrav kuličku",
-      "Zmačkej papír do kuličky o průměru 2 cm. Polož ji ke krabičce přímo proti středu pístu B. Dej prsty pryč. Stlač A jen do dotyku. Sleduj z boku, zda mezi kuličkou a pístem zmizela mezera. Při odporu nebo úniku zastav. Posunula se krabička? Vrať ji na značku a přelep.",
+      "Připoj B",
+      "Zasuň píst B nadoraz. Ponoř špičku B vedle konce hadičky. Pod vodou na ni nasuň hadičku 6 mm hluboko. 🧑 Dospělý zkontroluje oba spoje. Drží a nekapou?",
     ]
-craft_title: Prsty a zásilka
+  - [
+      "Přilep A a B",
+      "Utři tác i stříkačky dosucha. Polož A blíž k sobě a B 8 cm za ni. Obě špičky míří doleva. Každý válec přelep u špičky a u křidélek. Na pásku napiš A a B. Písty nech volné. Není hadička přehnutá?",
+    ]
+  - [
+      "Nasaď palec",
+      "Sroluj kousek pásky lepem ven a dej ho na plochý konec pístu B. Přitiskni na něj kratší konec palce. Delší leží nad pístem. Krabičku otoč prsty k palci. Odměř mezi nimi 3 cm a krabičku přilep k tácu. Nehýbe se?",
+    ]
+  - [
+      "Polož kuličku",
+      "Zmačkej papír do kuličky široké 2 cm. Polož ji k papírovým prstům přímo proti palci. Dej ruce z mezery. Teď si tipni všechny tři pohyby a pokračuj krokem 3 na první straně. Jde píst ztuha nebo kape voda? Přestaň.",
+    ]
+checks:
+  - ["V hadičce je bublina", "Bublina se stlačí a palec zůstane pozadu. Sundej B nad miskou a zopakuj kroky 3 a 4."]
+  - ["Ze spoje kape voda", "Přestaň tlačit. Osuš tác a nasuň hadičku hlouběji. Kape dál? Vezmi užší hadičku."]
+craft_title: Dlaň a palec
 craft_link: Šablona
-craft_hint: Čárkované osy A a B přenes na suchý tác. Zarovnej konec pístu B s levým okrajem mezery. Vpravo označ bok krabičky. Spodní měrkou zkontroluj kuličku a mezeru. Papír před plněním odlož.
+craft_hint: Tiskni na čtvrtku. Tmavé plné čáry stříhej, čárkované ohni dolů. Krátké zelené čárky jsou jen klouby, ty nestříhej. Žlutou kartičkou změř mezeru 3 cm mezi palcem a prsty. Kulička má být stejně velká jako kruh.

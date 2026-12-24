@@ -18,12 +18,12 @@ from studio import box, dimensions, light, material
 
 def _number(number: int, x: float, z: float, ink: bpy.types.Material) -> None:
     """Print the track index below its transverse mark."""
-    bpy.ops.object.text_add(location=(x, -2.55, z))
+    bpy.ops.object.text_add(location=(x, -3.5, z))
     digit = bpy.context.object
     digit.name = f"Label {number}"
     digit.data.body = str(number)
     digit.data.align_x = "CENTER"
-    digit.data.size = 0.98
+    digit.data.size = 2.5
     digit.data.materials.append(ink)
 
 
@@ -33,17 +33,26 @@ def assemble() -> None:
     paper = material("Warm white paper", (0.85, 0.79, 0.62), (9, 9, 18), 0.007)
     ink = material("Blue pencil", (0.035, 0.09, 0.18), (20, 20, 25), 0.005)
     red = material("Golden orange plastic", (0.95, 0.32, 0.035), (18, 18, 20), 0.009, 0.44)
-    rock_material = material("Rough grey paper", (0.31, 0.33, 0.34), (11, 11, 12), 0.034)
+    rock_material = material("Rough white paper", (0.85, 0.79, 0.62), (11, 11, 12), 0.034)
     table = material("Blue-grey table", (0.16, 0.25, 0.36), (9, 6, 11), 0.013)
     thickness = d["paper_thickness"]
-    track = box("Paper track", (0, 0, thickness / 2), (d["track_length"], d["track_width"], thickness), paper, 0.009)
+    length, width = d["track_length"], d["track_width"]
+    if not isclose(2 * d["strip_length"] - d["strip_overlap"], length, abs_tol=0.00001):
+        raise ValueError("Two overlapping A4 strips must give the stated track length")
+    # The right strip lies on the left one, so its marks and numbers sit one sheet higher.
+    centre = (length - d["strip_length"]) / 2
+    size = (d["strip_length"], width, thickness)
+    box("Left strip", (-centre, 0, thickness / 2), size, paper, 0.009)
+    box("Right strip", (centre, 0, thickness * 1.5), size, paper, 0.009)
+    seam = length / 2 - d["strip_length"]
     marks = []
-    left = -d["last_mark"] * d["mark_spacing"] / 2
+    left = d["first_mark_from_edge"] - length / 2
     for number in range(d["last_mark"] + 1):
         x = left + number * d["mark_spacing"]
-        mark = box(f"Mark {number}", (x, 0.45, thickness + 0.007), (0.1, 3.4, 0.014), ink, 0)
+        top = thickness * (2 if x > seam else 1)
+        mark = box(f"Mark {number}", (x, d["lane_offset"], top + 0.007), (0.1, 4.5, 0.014), ink, 0)
         marks.append(mark.location.x)
-        _number(number, x, thickness + 0.014, ink)
+        _number(number, x, top + 0.014, ink)
 
     delay_steps, remainder = divmod(d["delay_seconds"], d["step_seconds"])
     stop_marks = [mark + delay_steps for mark in d["command_marks"]]
@@ -57,7 +66,7 @@ def assemble() -> None:
     radius = d["lid_width"] / 2
     height = d["lid_height"]
     bpy.ops.mesh.primitive_cylinder_add(
-        vertices=72, radius=radius, depth=height, location=(marks[0], 0, thickness + height / 2)
+        vertices=72, radius=radius, depth=height, location=(marks[0], d["lane_offset"], thickness + height / 2)
     )
     lid = bpy.context.object
     lid.name = "Plastic lid rover"
@@ -67,7 +76,8 @@ def assemble() -> None:
     bevel.segments = 4
     if not isclose(lid.dimensions.x, d["lid_width"], abs_tol=0.00001):
         raise ValueError("The model rover must have the stated lid diameter")
-    if marks[-1] + lid.dimensions.x / 2 >= track.dimensions.x / 2 or lid.dimensions.y >= track.dimensions.y:
+    ends_fit = marks[0] - radius > -length / 2 and marks[-1] + radius < length / 2
+    if not ends_fit or d["lane_offset"] + radius >= width / 2:
         raise ValueError("The rover must fit on the track at both end marks")
 
     # The paper ball sits beside the target, with an open strip for the lid.
@@ -79,7 +89,7 @@ def assemble() -> None:
     rock.dimensions = (d["rock_width"], d["rock_width"], 2.3)
     rock.location = (marks[d["target_mark"]], d["rock_side_offset"], rock.dimensions.z / 2)
     rock.data.materials.append(rock_material)
-    if rock.location.y - rock.dimensions.y / 2 <= track.dimensions.y / 2:
+    if rock.location.y - rock.dimensions.y / 2 <= width / 2:
         raise ValueError("The rock must stand beside the track without obstructing the rover")
     print(
         f"Rover fit: {len(marks)} marks {d['mark_spacing']} cm apart, {delay_steps} moves in transit, stops {stop_marks}"

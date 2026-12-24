@@ -1,16 +1,17 @@
-"""Build the two sieves and show three size fractions in separate bowls.
+"""Build the two sieves and show the unsorted mixture beside two empty bowls.
 
-Purpose: Let the illustrator show the difference in mesh aperture and connect the two sieves with three sample bowls.
+Purpose: Let the illustrator show the difference in mesh aperture and show the mixture before sorting.
 Scope: Dimensions are centimetres and refer to example grains and wire spacing. Aperture checks use axis-aligned
     bounding sizes as a conservative pass criterion and the smallest diameter as a conservative retention criterion.
 Usage: Run make model grain-sieve or make render grain-sieve from the repository root.
-Outputs: Add two wire screens, three bowls of model grains and a tray to the lit Blender scene.
+Outputs: Add two wire screens, three bowls, one with the mixed pieces, and a tray to the lit Blender scene.
 Failure: Raise an error if the built wire spacing or sample geometry does not match the illustrated separation.
 Used by: Standalone grain-size sieve model and opening illustration generation.
 """
 
 from itertools import combinations, pairwise
-from math import hypot, isclose, sqrt
+from math import cos, hypot, isclose, pi, sin, sqrt
+from random import Random
 
 import bpy
 from studio import box, dimensions, light, material
@@ -48,37 +49,40 @@ def _screen(screen, steel, handle_mat):
     print(f"Built wire spacing: {opening:g} cm across {len(edges) - 1} open gaps")
 
 
-def _sample(sample, center, grain, bowl_radius):
-    """Arrange the recorded number of grains without overlaps inside its bowl."""
+def _mixture(samples, center, grains, bowl_radius):
+    """Scatter every piece of the mixture in one bowl without overlaps, larger pieces first."""
     x, y = center
-    cloud = [(-1.07, -0.75), (1.01, -0.79), (0, 0.9), (-1.9, 0.7), (1.9, 0.68), (0.02, -2.18)]
-    if not 0 < sample["count"] <= len(cloud):
-        raise ValueError(f"{sample['kind']} count does not fit the illustrated sample bowl")
-    length, across, height = sample["sizes"]
-    scale = {"pebble": 1.0, "bean": 0.72, "rice": 0.43}[sample["kind"]]
-    diameter = []
+    inner = bowl_radius - 0.33
+    sizes = [sample["sizes"] for sample in samples for _ in range(sample["count"])]
     points = []
-    for index, (dx, dy) in enumerate(cloud[: sample["count"]]):
-        dx, dy = dx * scale, dy * scale
+    # The fixed seeds give the same mixture in every build.
+    for seed in range(3000):
+        rng = Random(seed)
+        points = []
+        for length, _, _ in sizes:
+            for _ in range(200):
+                reach, turn = (inner - length / 2) * sqrt(rng.random()), rng.uniform(0, 2 * pi)
+                dx, dy = reach * cos(turn), reach * sin(turn)
+                if all(hypot(dx - u, dy - v) > (length + other) / 2 for u, v, other, _ in points):
+                    points.append((dx, dy, length, rng.uniform(0, pi)))
+                    break
+            else:
+                break
+        if len(points) == len(sizes):
+            break
+    if len(points) != len(sizes):
+        raise ValueError("The mixture does not fit in one layer of its bowl")
+    finishes = [grain for sample, grain in zip(samples, grains, strict=True) for _ in range(sample["count"])]
+    for (dx, dy, _, turn), (length, across, height), finish in zip(points, sizes, finishes, strict=True):
         bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, location=(x + dx, y + dy, 0.32 + height / 2))
         particle = bpy.context.object
-        particle.name = sample["kind"].capitalize()
+        particle.name = "Mixture piece"
         particle.scale = (length / 2, across / 2, height / 2)
-        particle.data.materials.append(grain)
+        particle.rotation_euler.z = turn
+        particle.data.materials.append(finish)
         for face in particle.data.polygons:
             face.use_smooth = True
-        bpy.context.view_layer.update()
-        diameter = sorted(particle.dimensions)
-        # Compare ellipse support in the line between the two centers.
-        for other_x, other_y in points:
-            distance = hypot(dx - other_x, dy - other_y)
-            projected = hypot((dx - other_x) * length, (dy - other_y) * across) / distance
-            if projected > distance:
-                raise ValueError(f"{particle.name} {index + 1} overlaps a neighboring grain")
-        if hypot(dx, dy) + length / 2 >= bowl_radius:
-            raise ValueError(f"{particle.name} crosses the inner bowl wall")
-        points.append((dx, dy))
-    return diameter
+    print(f"Mixture: {len(points)} pieces in one layer without overlaps")
 
 
 def assemble() -> None:
@@ -110,19 +114,22 @@ def assemble() -> None:
         _screen(screen, frame, handle)
     gaps = [screen["opening"] for screen in d["screens"]]
     colors = [(0.35, 0.39, 0.42), (0.46, 0.12, 0.075), (0.93, 0.91, 0.72)]
-    for index, (sample, center, color) in enumerate(zip(d["samples"], d["bowls"], colors, strict=True)):
-        radius = d["bowl_radius"]
-        bowl_finish = blue_ceramic if sample["kind"] == "rice" else ceramic
+    radius = d["bowl_radius"]
+    for center, bowl_finish in zip(d["bowls"], (ceramic, ceramic, blue_ceramic), strict=True):
         bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=radius, depth=0.14, location=(*center, 0.25))
         bpy.context.object.data.materials.append(bowl_finish)
         _ring("Receiving bowl lip", (*center, 0.59), radius, 0.33, bowl_finish)
-        grain = material(sample["kind"], color, (9, 9, 9), 0.025)
-        smallest, middle, _ = _sample(sample, center, grain, radius)
+    for index, sample in enumerate(d["samples"]):
+        smallest, middle, _ = sorted(sample["sizes"])
         if index < len(gaps) and smallest <= gaps[index]:
             raise ValueError(f"{sample['kind']} should stay above its screen")
         if index and middle >= gaps[index - 1]:
             raise ValueError(f"{sample['kind']} should fit through the preceding screen")
         print(f"{sample['count']} model {sample['kind']} pieces: cross-section {smallest:.2f} × {middle:.2f} cm")
+    grains = [
+        material(sample["kind"], color, (9, 9, 9), 0.025) for sample, color in zip(d["samples"], colors, strict=True)
+    ]
+    _mixture(d["samples"], d["bowls"][-1], grains, radius)
     bench = material("Pale blue bench", (0.42, 0.59, 0.62), (15, 15, 15), 0.013)
     box("Bench", (0, 0, -0.5), (140, 130, 1), bench, 0.09)
     light((-20, -8, 40), (0, 0, 0), 14500, 25)

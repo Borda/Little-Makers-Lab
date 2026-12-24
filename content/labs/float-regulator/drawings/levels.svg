@@ -1,15 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="236" height="85" viewBox="-6 0 236 85">
-  <g stroke="#456571" stroke-width="1.5" stroke-linejoin="round">
-    <path d="M4 54h44l-3 27H8zM61 54h44l-4 27H64zM119 54h44l-3 27h-37zM176 54h44l-4 27h-37z" fill="#e8f4f3"/>
-    <path d="M7.5 73h38l-1 7H8.5zM120 63h42l-2 17h-36z" fill="#64bad9" stroke="none"/>
-    <path d="M48 43h14v38H48zM163 43h14v38h-14z" fill="#c99967" stroke="#795333"/>
-    <circle cx="55" cy="40" r="3.6" fill="#f7b347" stroke="#8d642c"/>
-    <circle cx="170" cy="40" r="3.6" fill="#f7b347" stroke="#8d642c"/>
-    <path d="M22 48l6-1 4 25-11 2-3-18zM137 35l8 1-4 30-10-2 3-23z" fill="#fff3cd" stroke="#8f7952"/>
-    <path d="M14 47l81-15 1 4-81 15zM131 32l81 15-1 4-81-15z" fill="#e9dcb8" stroke="#594d39"/>
-    <path d="M13 51c-4 5-4 11 0 14m199-13c4 5 4 10 1 14" fill="none" stroke="#307eaa" stroke-width="2.5"/>
-    <path d="M15 68l-7-4 6-3zm196 1-1-7 7 3z" fill="#307eaa" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water pushes the bottle up</title>
+  <path d="M190.4 13.6L200.9 106.0L499.1 106.0L509.6 13.6Z" fill="#E4F1F5" stroke="#4A6273" stroke-width="3.5"/>
+  <path d="M196.7 64.0L200.9 104.2L499.1 104.2L503.3 64.0Z" fill="#74C3EA"/>
+  <g transform="translate(350 -85.1)">
+    <g data-symbol="supplies/bottle" transform="translate(0 83.8283) scale(2.86104 2.86104)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27 10V15Q27 18 23 21Q18.5 24.5 18.5 30V56Q18.5 61 23.5 61H40.5Q45.5 61 45.5 56V30Q45.5 24.5 41 21Q37 18 37 15V10Z" fill="#D2E6F3" stroke="#4A6273"/>
+<path d="M34.5 13H36.1V15Q36.1 18.5 40.5 21.8Q44.6 25 44.6 30V56Q44.6 60.1 40.5 60.1H23.5Q20.8 60.1 19.8 58H35.5Q40 58 40 53.5V30Q40 25.5 37 22.5Q34.5 19.5 34.5 13Z" fill="#A9C4D6"/>
+<path d="M18.5 32H45.5V47H18.5Z" fill="#5FB4EE" stroke="#1F4E86"/>
+<path d="M40 32.9H44.6V46.1H40Z" fill="#3F8FD0"/>
+<path d="M23 29Q23.2 26 26 24" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<path d="M23 51V54.5" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<rect x="24.5" y="3" width="15" height="8.5" rx="2" fill="#F57D66" stroke="#9C2F22"/>
+<path d="M35.5 3.9H37.5Q38.6 3.9 38.6 5V9.5Q38.6 10.6 37.5 10.6H35.5Z" fill="#D95B46"/>
+</g>
+<!-- end supplies/bottle -->
+    </g>
   </g>
-  <text x="25" y="24" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#2c5e85">1 cm</text>
-  <text x="141" y="24" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#2c5e85">3 cm</text>
+  <path d="M278.6 98L278.6 17.8M270.1 30.18L278.6 17.8L287.1 30.18" fill="none" stroke="#066E69" stroke-width="7"/>
+  <path d="M421.4 98L421.4 17.8M412.9 30.18L421.4 17.8L429.9 30.18" fill="none" stroke="#066E69" stroke-width="7"/>
 </svg>

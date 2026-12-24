@@ -1,27 +1,32 @@
 title: Jas hvězdy
-question: 🔮 Odhadni – Z jaké výšky bude skvrna na papíře nejjasnější?
+question: 🔮 Odhadni – Svítíš baterkou na papír. Z jaké výšky bude skvrna nejjasnější?
 materials:
   - item: 📄 1 list bílého papíru A4
     alternative: bílá čtvrtka
+  - item: 🧃 1 krabice od mléka 1 l
+    detail: čistá
+    alternative: jiná, aspoň 16 cm vysoká
 tools:
   - item: 🔦 1 baterka na AA
     detail: s rozptýleným světlem
-  - item: 📏 Pravítko 20 cm a ✏️ tužka
+  - item: 📏 Pravítko 20 cm a ✏️ tužka
+  - item: 🖊️ 1 lihový fix
 steps:
-  - ✏️ Doma v přítmí polož papír na stůl. Udělej středovou tečku jako světelný terč a tipni, která skvrna bude nejširší.
-  - 🧑 Dospělý podrží pravítko svisle, nulou u papíru. Drž sklíčko baterky 5 cm nad tečkou. Posviť kolmo dolů.
-  - 📏 Všimni si jasu u tečky. Označ levý a pravý kraj skvrny. Zhasni a změř šířku.
-  - Zapiš šířku. Zkus i 10 a 15 cm. Měň jen výšku. Očísluj skvrny od nejjasnější (1). Při shodě dej stejné číslo. Vyšel ti tip?
+  - 🖊️ Polož krabici. Fixem na ni nakresli čáry 5, 10 a 15 cm ode dna. Připiš k nim čísla.
+  - ✏️ Doprostřed papíru nakresli tečku, do rohu napiš tip. K delšímu kraji postav krabici čísly k tobě.
+  - 🔦 Ztlum světlo. Drž sklíčko baterky nad tečkou ve výšce čáry 5. Sviť rovně dolů, nikdy do očí. Označ oba kraje skvrny.
+  - 📏 Zhasni, změř a zapiš šířku. Opakuj to u čar 10 a 15. Pak znovu posviť ze všech výšek a očísluj jas, 1 je nejjasnější, shoda má stejné číslo. Vyšel ti tip?
 rows: [Výška, Šířka (cm), Pořadí jasu]
 variants: [5 cm, 10 cm, 15 cm]
-reason: Z větší výšky se stejné světlo rozlije na větší skvrnu. Na každé místo pak dopadne méně, a proto je skvrna slabší. Stejně slábne hvězda, která je od nás dál.
-help: Zkontrolujte kryt baterií. Pravítko držte mimo skvrnu. Sviťte jen na papír, nikdy do očí. Při oslnění zhasněte.
+reason: Z větší výšky se stejné světlo rozlije na větší skvrnu. Na každý čtvereček papíru pak dopadne méně světla, a proto je skvrna slabší. Stejně slábne hvězda, která je od nás dál.
+help: Zkontrolujte kryt baterií. Svítí se jen na papír, nikdy do očí. Při oslnění zhasněte. Rozmazaný kraj? Domluvte se, kde skvrna končí. Přesahuje papír? Zkuste jinou baterku.
 challenges:
-  - Ukaž divákovi šířku největší skvrny.
-  - O kolik cm je skvrna z 15 cm širší než z 5 cm?
-  - Tipni šířku z 12 cm. Sviť stejně kolmo na tečku, zhasni a změř.
+  child: O kolik cm se liší šířka skvrny z 5 cm a z 15 cm?
+  teen: Nakresli čáru 12 cm. Tipni šířku skvrny, pak ji změř.
+easier: Neměř. Posviť na papír zblízka a pak z výšky. Co se změní?
+next: Umí hvězdu ztlumit i planeta? Vydej se ji hledat!
 how: 🛠️ Postav měřicí stanici
 why: 💡 Pochop jas hvězdy
 test: 🧪 Vyzkoušej tři výšky
 improve: 🚀 Vylepši svůj odhad
-gap: Od sklíčka k papíru
+gap: Čáry ode dna

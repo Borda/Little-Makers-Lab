@@ -2,42 +2,58 @@ title: Kyvadlo a tmavé sklo
 question: 🔮 Odhadni – Jakou dráhu uvidíš, když před jedno oko podržíš tmavou čočku?
 materials:
   - item: 📦 Pevná krabice asi 25 × 20 × 32 cm
-  - item: 🧵 Provázek (24 cm volných), páska, papír
+  - item: 🧶 Provázek 30 cm
+  - item: 📄 Půlka listu papíru A4 a 🟨 páska
 tools:
+  - item: 🕶️ Sluneční brýle s tmavými skly
   - item: 📏 Pravítko 30 cm a metr
-  - item: 🔳 Sluneční brýle, židle, nůžky pro dospělého
+  - item: 💺 Židle, stůl, ✂️ nůžky a ✏️ tužka
 steps:
-  - 🧑 Dospělý otevře vršek a vyřízne předek. Přilep napříč pravítko. Doprostřed zavěs papírovou kuličku.
-  - Sedni si 2 m před krabici. 🧑 Dospělý pustí kuličku ze značky a zkontroluje kyv shora.
-  - Sleduj tři kyvy bez brýlí. Tipni dráhu s čočkou. 🧑 Při novém spuštění podrž jednu čočku před okem. Obě oči nech otevřené.
-  - 🧑 Opakuj s čočkou u druhého oka. ✅ Nakresli každou dráhu, jak ji vidíš.
-rows: [Čočka, Tip, Dráha]
+  - 🧑 Dospělý odřízne víko a předek krabice. Zavěs papírovou kuličku na pravítko napříč krabicí.
+  - Postav židli 2 m před krabici. Do tabulky nakresli dráhu shora, jak ji tipuješ bez čočky.
+  - Pusť kuličku nad levou značkou a shora ji zkontroluj. Vsedě sleduj oběma očima deset kyvů. Kresli, co vidíš.
+  - Tipni si dráhu s čočkou. Kuličku zastav a pusť znovu. Vsedě podrž jednu čočku před levým okem. Obě oči měj otevřené. Pak vyměň oko. ✅ Máš tři kresby?
+rows: [Pohled, Tip shora, Vidím shora]
 variants: [Bez čočky, Levé oko, Pravé oko]
-reason: Mozek porovná obraz z obou očí a odhadne vzdálenost. Tmavší obraz zpracuje o něco později, takže kyvadlo může zdánlivě měnit vzdálenost. Obě oči ti pomáhají odhadnout i vzdálenost míče.
-help: Zkontrolujte pevnost krabice. Čočku držte jen vsedě. Oběma očima musí být kulička vidět. Při nepohodlí skončete.
+reason: Mozek podle rozdílu mezi obrazy z obou očí odhadne vzdálenost. Tmavší obraz zpracuje o něco později, takže se kulička může zdát blíž nebo dál. Každý to vidí trochu jinak. Vyšel ti tip? Oběma očima odhaduješ i dálku letícího míče.
+help: Víko a předek odřízněte předem. Krabice musí stát pevně. Čočka patří před oko jen vsedě. Při nepohodlí skončete.
+easier: Mladší pomocník pouští kuličku od levé značky a hlásí start.
+next: Tmavá čočka změnila pohled. Dokážeš teď jedním okem ztratit tečku?
 challenges:
-  - Ukaž divákovi, kde kulička startuje.
-  - V kolika kresbách se kulička zdánlivě blíží?
-  - Tipni dráhu. S dospělým z téže značky a se stejnou čočkou sleduj tři nové kyvy.
+  teen: Sedni si jen 1 m od krabice. Nakresli nový tip a zopakuj pokus se stejnou čočkou u stejného oka. Jak moc se obě kresby liší?
 how: 🛠️ Sestav a rozkývej kyvadlo
 why: 💡 Odhal proměnu dráhy
 test: 🧪 Porovnej tři pohledy
-improve: 🚀 Vyměň brýle
+improve: 🚀 Změň vzdálenost
 gap: Vzdálenost židle
 construction:
   - [
       Otevři krabici,
-      "🧑 Dospělý sundá víko i přední stěnu. Zadní a boční stěny nech stát. Postav krabici na stůl otvorem k židli.",
+      "🧑 Dospělý odřízne víko a přední stěnu. Postav krabici na stůl otvorem k židli. Tužkou označ střed dna. Druhou značku udělej 6 cm vlevo od středu.",
     ]
   - [
       Zavěs kuličku,
-      "Zmačkej papír na kuličku velkou asi 3 cm. Jeden konec provázku k ní přilep páskou. Druhý přilep pod střed pravítka, aby viselo 24 cm provázku.",
+      "Zmačkej půlku papíru co nejpevněji na kuličku velkou asi 3 cm. Přilep k ní konec provázku. Druhý konec přilep zespodu na pravítko k 15 cm. Mezi pravítkem a kuličkou nech 24 cm.",
     ]
   - [
       Zajisti pravítko,
-      "Polož pravítko napříč přes střed bočních stěn. Přilep oba konce ke krabici. Na dně označ střed pod kuličkou a místo 6 cm vlevo.",
+      "Polož pravítko napříč přes střed bočních stěn, provázkem dolů. Posuň ho, ať kulička visí nad střední značkou. Přilep oba konce ke krabici.",
     ]
   - [
-      Zkontroluj kyv,
-      "🧑 Dospělý přemístí kuličku nad levou značku. Otevře prsty bez strčení. Shora zkontroluje, že se kulička nehoupe dopředu ani dozadu. Pozoruj ji z židle v neměnném světle.",
+      Nakresli tip shora,
+      "Postav židli 2 m od krabice. V tabulce si představ krabici shora. Otvor a židle jsou dole. Do sloupce Tip shora nakresli, kudy podle tebe kulička poletí.",
+    ]
+  - [
+      Pusť kuličku a zkontroluj ji,
+      "Odtáhni kuličku nad levou značku, provázek drž napnutý. Jen otevři prsty. Podívej se přímo shora. Kulička se má schovávat pod pravítkem. Pak si sedni, sleduj deset kyvů a nakresli, co vidíš.",
+    ]
+  - [
+      Podrž jednu čočku,
+      "Slož nožičky brýlí. Posuň brýle do strany, ať je jedna čočka před okem a druhá vedle hlavy. Druhé oko má volný výhled. Vidíš kuličku každým okem? Když ne, rozsviť. Pak obě oči nech otevřené.",
+    ]
+checks:
+  - [Kulička shora vykukuje, "Neletí rovně. Zastav ji a počkej, až se přestane točit. Pusť ji znovu bez strčení."]
+  - [
+      Kulička leží na dně,
+      "Tvoje krabice je nižší. Odlep provázek od pravítka a přilep ho kratší, ať je pod kuličkou asi 4 cm místa.",
     ]

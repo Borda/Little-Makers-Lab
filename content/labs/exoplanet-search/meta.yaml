@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: exoplanet-search
 views:
-  preview: { position: [-2, -11, 42], target: [0, 0, 0], scale: 30, size: [1440, 690] }
-  lab: { position: [-2, -11, 42], target: [0, 0, 0], scale: 30, size: [1440, 690] }
+  preview: { position: [-1.4, -7, 42], target: [-1.4, 0, 0], scale: 23.4, size: [1440, 690] }
+  lab: { position: [-1.4, -7, 42], target: [-1.4, 0, 0], scale: 23.4, size: [1440, 690] }
 minutes: 20
-age: 7–13
+age: 7–12
+next: eclipse-model
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: "7"
-comparison: drawings/records.svg
+comparison: drawings/transit.svg

@@ -1,27 +1,28 @@
 title: Rubber band guitar
-question: 🔮 Predict – Which band sounds lowest?
+question: 🔮 Predict – Which band plays the lowest note?
 materials:
   - item: 📦 1 sturdy cardboard box
     detail: without a lid
-  - item: ➰ 3 flat, undamaged rubber bands
-    detail: similar lengths, different widths
+  - item: ➰ 3 equally wide rubber bands
+    detail: 11, 12, 13 cm
 tools:
   - item: 🥽 Safety glasses for both of you
     alternative: borrowed
-  - item: ✏️ 1 pencil
+  - item: ✏️ 1 pencil and 📏 a ruler
 steps:
-  - Sort the bands on the table from narrowest to widest (A–C). Mark your guess with a cross.
-  - 🧑 Put on your glasses. An adult loops the bands lengthwise over the opening as shown.
-  - Pick your tune’s first band. In quiet, gently pluck each middle. Let each note fade. Play 3 rounds.
-  - 📝 Cross the lowest note, including ties. Was your guess right?
+  - Sort the bands from shortest A to longest C. Write A, B, C on a narrow box wall. Mark your guess.
+  - 🧑 Both put on glasses. An adult stretches each band along the box to its letter.
+  - Keep your glasses on. Gently pluck the middle of A. Let the note fade. Then try B and C. Play 3 rounds.
+  - 📝 Cross the lowest note. Do two sound the same? Cross both.
 rows: [Band, My guess, Lowest note]
 variants: [A, B, C]
-reason: Slower vibrations make lower notes. How tight the band is also changes its pitch.
-help: Stretch the bands only slightly. Keep faces to the side. Stop if a band slips or the box bends. Use only a smooth-opened can. Check and tape its rim.
+reason: The box stretches the short band the most. So it vibrates fast and sounds high. The long one is looser, so it is slower and lower. Was your guess right? Find the pegs that tighten the strings on a guitar.
+help: Stretch the bands only slightly. Keep faces to the side. Stop if a band slips or the box bends. Only a smooth-opened can. Check and tape the rim.
 challenges:
-  - Hum a note from your tune.
-  - What wins if you play in reverse?
-  - 🥽 Guess the edge pitch. Pluck as softly as before.
+  child: 🥽 Make a tune of five notes. Can a friend facing away spot the lowest?
+  teen: 🥽 Slip a pencil under all the bands. How will moving it change a note?
+easier: Compare only the shortest and the longest band.
+next: Slow vibrations sounded low. What will water do?
 how: 🛠️ Build a guitar
 why: 💡 Understand pitch
 test: 🧪 Compare notes
@@ -29,21 +30,32 @@ improve: 🚀 Improve your playing
 gap: Box length
 craft_link: Tin can
 craft_title: Tin-can guitar
-craft_hint: An adult cuts the strip, picks a smooth-opened can, checks the rim and tapes it. Put 0 on the table. Is the far rim in green? Tape on the tube. In glasses, the adult fits a band like B. Pluck each B the same way 3 times. Which is louder? Which is lower?
+craft_hint: Cut out the strip. An adult checks and tapes a smooth-opened can’s rim. Run the strip from the table over the top. Is the far rim in green? Tape on the tube. In glasses, an adult adds a band like B. Pluck each B 3 times. Which is louder, which lower?
 construction:
   - [
       "Sort the bands",
-      "Lay three undamaged bands side by side. At rest they should be about the same length, a little longer than the box. Sort them from narrowest A to widest C.",
+      "Lay the bands flat and measure them without stretching. A is about 11 cm, B 12 cm and C 13 cm. Is your box different? C should be a little longer than the box, then B and A each a little shorter again.",
     ]
   - [
-      "Fit the first string",
-      "🧑 Both of you put on safety glasses and keep your heads to one side. An adult slips band A under the box and up over both short sides. Stretch it only slightly.",
+      "Write the letters",
+      "Set the box down with the opening up. Write A, B and C side by side on one narrow wall. Once stretched, all the bands will be the same length. The letters tell you which is which.",
     ]
   - [
-      "Add two more strings",
-      "🧑 An adult fits the middle band B and then the widest band C the same way. Leave space between them. Look from the side to check for twists.",
+      "Stretch band A",
+      "🧑 Both put on safety glasses and keep your heads to one side. An adult lifts the box and hooks band A round one narrow wall. They gently pull the other end towards the letter A. One side of the band runs above the opening, the other under the base.",
     ]
   - [
-      "Get ready to play",
-      "Set the box on the table with the opening up. Keep your glasses on. Point above the middle of each string where your finger will go. Stop if a band slips or the box bends.",
+      "Hook the other end",
+      "🧑 An adult pulls the end over the wall with the letters and slowly lets go. The band now runs down beside the letter A and under the base. Look from the side. Does it lie straight on both rims?",
     ]
+  - [
+      "Add B and C",
+      "🧑 An adult stretches band B and then C the same way. Leave gaps of 2–3 cm between the bands. Check that each has its own letter and none is twisted.",
+    ]
+  - [
+      "Play the first note",
+      "Stand the box on the table and keep your glasses on. With one finger, pull the middle of band A a little to the side and let go. Listen until the note is gone. Does a band slip or the box bend? Stop playing.",
+    ]
+checks:
+  - ["The band sags and only slaps", "It is too long. 🧑 An adult swaps it for a shorter one."]
+  - ["The box is bending", "Stop playing. 🧑 An adult takes the bands off. Use a sturdier box."]

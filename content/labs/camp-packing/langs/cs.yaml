@@ -1,26 +1,28 @@
 title: Svačina v krabičce
-question: 🔮 Odhadni – Zakryj horní obrázek. Vejdou se čtyři balíčky do jedné vrstvy?
+question: 🔮 Odhadni – Kolik svačin se vejde do krabičky, když některou otočíš?
 materials:
-  - item: 📄 List papíru a zbytek kartonu
-    alternative: krabička od vloček
+  - item: 📄 2 čtverečkované listy A5
+    detail: čtverečky 5 mm
+    alternative: čistý papír a pravítko
 tools:
-  - item: 📏 Pravítko a tužka
-  - item: ✂️ Nůžky pro dospělého
+  - item: 📏 1 pravítko a 1 tužka
+  - item: ✂️ Dětské nůžky a pastelky
 steps:
-  - Nakresli dno 10 × 10 cm. 🧑 Popros o 4 kartičky 6 × 4 cm. Vymysli jejich náklad.
-  - Polož je delší stranou vodorovně. Drž je uvnitř čtverce, rovnoběžně s okraji.
-  - Zkus to znovu s jednou kartičkou na výšku, pak se dvěma. Posouvej i ostatní.
-  - ✅ Kolik balíčků se ti pokaždé vejde bez překrytí? Zapiš počty a odkryj horní obrázek.
+  - Na první list nakresli dno krabičky 10 × 10 cm, tedy 20 × 20 čtverečků.
+  - Na druhý list nakresli 4 kartičky 6 × 4 cm, tedy 12 × 8 čtverečků. Vystřihni je. Na každou nakresli svačinu.
+  - Zapiš do tabulky tři tipy. Skládej kartičky na dno naležato, delší stranou směrem k tobě. Nesmí se překrývat ani přečnívat. Počet zapiš k 0.
+  - ✅ Vyprázdni dno. Začni jednou kartičkou na výšku, další přidávej naležato a posouvej je. Zapiš nejvyšší počet k 1. Totéž zkus se dvěma na výšku.
 rows: [Na výšku, Můj tip, Vejde se]
 variants: ["0", "1", "2"]
-reason: Když balíčky otočíš, mohou se potkat kratší a delší strana. Spolu měří přesně 10 cm.
-help: Vystřihněte kartičky podle pravítka. Pomozte zkontrolovat, že se hrany jen dotýkají.
+reason: Dvě kartičky naležato měří vedle sebe 12 cm, a tak přečnívají. Otočená je široká 4 cm, proto se vejdou. Vyšel ti tip? Zkus to s krabicemi v autě.
+help: Hledá dítě dál? Poraďte mu, ať dá dvě kartičky na výšku do protějších rohů.
 challenges:
-  - Najdi místo pro svůj balíček.
-  - Změř mezeru mezi čtyřmi balíčky.
-  - Tipni, kolik kartiček otočit pro nejlepší výsledek. Zkus.
+  child: Slož znovu jen kartičky naležato a přisuň je dolů. Kolik mm výšky chybí nad nimi pro další?
+  teen: Na rub prvního listu nakresli nové dno 12 × 8 cm. Tipni, kolik kartiček se vejde a kolik otočíš. Ověř.
+easier: Hotové kartičky jen skládej na dno. Kolik svačin zabalíš bez překrytí?
+next: Svačina je sbalená. Kam v batohu patří?
 how: 🛠️ Zabal svačinu na výlet
 why: 💡 Pochop, jak strany zapadnou
-test: 🧪 Počítej balíčky
+test: 🧪 Počítej kartičky
 improve: 🚀 Vylepši balení
 gap: Dno krabičky

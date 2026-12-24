@@ -1,8 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
-  <rect x="17" y="23" width="566" height="251" rx="22" fill="#dbe8eb" data-map="hide"/>
-  <rect x="60" y="37" width="229" height="229" rx="6" transform="rotate(-4 175 151)" fill="#32647f" stroke="#1b465f" stroke-width="4"/>
-  <circle cx="174" cy="151" r="100" fill="#ffefc8" stroke="#c5a676" stroke-width="4"/>
-  <circle cx="428" cy="151" r="100" fill="#47a2a3" stroke="#1c4d58" stroke-width="5"/>
-  <circle cx="428" cy="151" r="91" fill="#247780" stroke="#def4ef" stroke-width="3"/>
-  <path d="M346 153a83 83 0 0 1 77-84" fill="none" stroke="#57b2b1" stroke-width="4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A paper circle beside the lid it was traced from</title>
+  <rect data-map="hide" x="3" y="3" width="714" height="294" rx="22" fill="#B9D3DC"/>
+  <g transform="translate(200 150)">
+    <circle cx="0" cy="0" r="118" fill="#FFE9B8"/>
+    <path d="M109.0 -39.7A116 116 0 0 1 -39.7 109.0A129.9 129.9 0 0 0 109.0 -39.7Z" fill="#F6D48F"/>
+    <circle cx="0" cy="0" r="118" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  </g>
+  <g transform="translate(520 150) scale(1.78788)">
+    <circle cx="0" cy="0" r="65" fill="#47A2A3" stroke="#0B5A55" stroke-width="2.6"/>
+    <circle cx="0" cy="0" r="57" fill="#2B858B" stroke="#DEF4EF" stroke-width="2"/>
+    <path d="M-16.8 -46.0L-20.7 -44.4L-24.5 -42.4L-28.1 -40.1L-31.5 -37.5L-34.6 -34.6L-37.5 -31.5L-40.1 -28.1L-42.4 -24.5L-44.4 -20.7L-46.0 -16.8L-47.3 -12.7" fill="none" stroke="#7CC6C4" stroke-width="3"/>
+  </g>
 </svg>

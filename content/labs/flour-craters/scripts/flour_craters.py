@@ -1,6 +1,6 @@
 """Build the sand tray and check the three release heights above its surface.
 
-Purpose: Model a single experiment station with the sand tray, foam ball and ruler.
+Purpose: Model a single experiment station with the sand tray, rubber ball and ruler.
 Scope: Dimensions supplied through the shared studio use centimetres. The rendered surface is a schematic crater.
     It depicts how to approach a measurement and does not compute the outcome of an impact.
 Usage: Run make model flour-craters from the repository root to verify fit and save the scene.
@@ -52,7 +52,7 @@ def assemble() -> None:
     table = material("Dusty violet tabletop", (0.25, 0.22, 0.32), (9, 9, 9), 0.01)
     plastic = material("Blue plastic", (0.055, 0.34, 0.49), (7, 7, 7), 0.017, 0.38)
     sand = material("Damp play sand", (0.65, 0.43, 0.25), (36, 36, 36), 0.055)
-    foam = material("Terracotta foam", (0.71, 0.20, 0.083), grain, 0.045)
+    rubber = material("Terracotta rubber", (0.71, 0.20, 0.083), grain, 0.045)
     wood = material("Beech ruler", (0.77, 0.57, 0.34), (9, 20, 18), 0.008)
     ink = material("Ink", (0.08, 0.075, 0.057), grain, 0.003)
     box("Table", (0, 0, -0.5), (110, 100, 1), table, 0.1)
@@ -77,8 +77,8 @@ def assemble() -> None:
     ball_radius = d["ball_diameter"] / 2
     bpy.ops.mesh.primitive_uv_sphere_add(radius=ball_radius, segments=64, ring_count=32)
     ball = bpy.context.object
-    ball.name = "Foam ball"
-    ball.data.materials.append(foam)
+    ball.name = "Rubber ball"
+    ball.data.materials.append(rubber)
     for face in ball.data.polygons:
         face.use_smooth = True
     for height in d["release_heights"]:
@@ -92,6 +92,10 @@ def assemble() -> None:
     if hypot(x, y) - ball_radius <= radius or abs(x) + ball_radius >= width / 2 or abs(y) + ball_radius >= length / 2:
         raise ValueError("The parked ball must clear the crater and walls")
     ball.location = (x, y, sand_level + ball_radius)
+    strip_length, strip_width = d["paper_strip"]
+    if not 2 * radius < strip_length < min(width, length) or strip_width >= radius:
+        raise ValueError("The paper strip must span the crater, fit the tray and leave the crater visible")
+    print(f"Paper strip {strip_length:g} × {strip_width:g} cm spans the {2 * radius:g} cm example crater")
     print(
         f"Tray {width:g} × {length:g} cm, sand {depth:g} cm ({width * length * depth / 1000:g} L),"
         f" rim {inner_height - depth:g} cm above sand"

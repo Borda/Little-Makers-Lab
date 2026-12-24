@@ -1,15 +1,15 @@
 """Build the loose overhand knot and two slipped-knot trials for the lab opening.
 
 Purpose: Show the working loop and identify whether a tip or a fold goes through it before tension is applied.
-Scope: Read the cord diameter, target centre-line length and spacing from the lab geometry. The fibre material is
+Scope: Read the cord diameter, target centre-line length, tape width and spacing from the lab geometry. The fibre material is
     illustrative and the routed strands show loose configurations on a tabletop.
 Usage: Run make model knot-strength to check the arrangement and make render knot-strength to produce its opening.
-Outputs: Add the three checked cords, a matte surface and lights to the scene used by the shared studio.
+Outputs: Add the three checked cords with a taped tying end, a matte surface and lights to the scene used by the shared studio.
 Failure: Raise an error if the three centre lines differ in length, extend below the table or overlap adjacent rows.
 Used by: The lab's standalone models and the local Blender rendering pipeline.
 """
 
-from math import isclose
+from math import isclose, pi
 
 import bpy
 from mathutils import Vector
@@ -40,6 +40,7 @@ def _cord(
     radius: float,
     y: float,
     fiber: bpy.types.Material,
+    tape: bpy.types.Material,
 ) -> tuple[float, float]:
     """Route one cord and use equal terminal extensions to match its specified length."""
     curve = bpy.data.curves.new(label, "CURVE")
@@ -83,6 +84,17 @@ def _cord(
     bounds = [Vector(point) for point in obj.bound_box]
     if min(point.z for point in bounds) < -0.04:
         raise ValueError(f"{label}: cord penetrates the tabletop")
+    end = spline.bezier_points[-1].co
+    tape_length = dimensions()["tape_length"]
+    bpy.ops.mesh.primitive_cylinder_add(
+        radius=radius * 1.2,
+        depth=tape_length,
+        location=end - Vector((0.3 + tape_length / 2, 0, 0)),
+        rotation=(0, pi / 2, 0),
+    )
+    wrap = bpy.context.object
+    wrap.name = f"{label} tape"
+    wrap.data.materials.append(tape)
     return measured, max(point.y for point in bounds) - min(point.y for point in bounds)
 
 
@@ -90,13 +102,14 @@ def assemble() -> None:
     """Check three equal cords and light the loose knots from above."""
     d = dimensions()
     turquoise = material("Turquoise cotton", (0.035, 0.49, 0.44), (25, 22, 27), 0.026)
+    tape = material("Yellow sticky tape", (0.9, 0.52, 0.05), (1, 1, 1), 0.002)
     gap = d["row_gap"]
     for label, tail, y, fiber in (
         ("Overhand knot", _END, gap, turquoise),
         ("Slipped knot", _FOLD, 0, turquoise),
         ("Slipped knot repeat", _FOLD, -gap, turquoise),
     ):
-        length, footprint = _cord(label, _LOOP + tail, d["cord_length"], d["cord_radius"], y, fiber)
+        length, footprint = _cord(label, _LOOP + tail, d["cord_length"], d["cord_radius"], y, fiber, tape)
         if footprint >= gap:
             raise ValueError("Knot rows are too close for inspection")
         print(f"{label}: centre line {length:.2f} cm, footprint {footprint:.2f} cm, row gap {gap:g} cm")

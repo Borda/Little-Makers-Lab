@@ -113,19 +113,27 @@ def assemble() -> None:
             "Bottle cap", (x, 0, height + d["cap_height"] / 2), neck + 0.22, d["cap_height"], coral, sides=SIDES
         )
 
-    tip = floor + depth / 2
+    overlap = d["sleeve_length"] - tau * radius
+    if overlap <= 0:
+        raise ValueError("The paper strip does not reach around the bottle")
+    print(f"Paper strip overlaps by {overlap:.2f} cm")
+    # The tape mark rests level with the rim, so it sets how deep the tip hangs.
+    tip = height - d["probe_mark"]
+    immersion = floor + depth - tip
     probe_neck_gap = neck - d["probe_radius"]
-    if min(probe_neck_gap, tip - floor, tip + d["probe_length"] - height) <= 0:
+    if min(probe_neck_gap, tip - floor, immersion, d["probe_length"] - d["probe_mark"]) <= 0:
         raise ValueError("The probe must reach the middle of the water through the mouth without touching the base")
     print(
         f"Both bottles measure {volume:.2f} mL, {depth:.2f} cm depth; "
-        f"probe immersion {depth / 2:.2f} cm, mouth clearance {probe_neck_gap:.2f} cm"
+        f"probe immersion {immersion:.2f} cm, tip {tip - floor:.2f} cm above the inner base, mouth clearance {probe_neck_gap:.2f} cm"
     )
 
     box("Cardboard shade", (shaded_x, -distance, screen_height / 2), (width, 0.13, screen_height), cardboard, 0.025)
-    box("Book pages", (shaded_x, -distance - 4.3, 0.64), (12.5, 8.1, 1.05), ivory, 0.04)
+    # The book reaches past the card towards the sunny bottle, so the picture shows what holds the card up.
+    book_x = shaded_x + 6.8
+    box("Book pages", (book_x, -distance - 4.3, 0.64), (12.5, 8.1, 1.05), ivory, 0.04)
     for z in (0.055, 1.23):
-        box("Book cover", (shaded_x, -distance - 4.12, z), (13.05, 8.14, 0.11), teal, 0.03)
+        box("Book cover", (book_x, -distance - 4.12, z), (13.05, 8.14, 0.11), teal, 0.03)
     top = material("Pale clay worktop", (0.64, 0.54, 0.48), (12, 12, 13), 0.005, 0.65)
     box("Table", (0, 0, -0.77), (100, 100, 1.5), top, 0.06)
     bpy.ops.object.light_add(type="SUN")

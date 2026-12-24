@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: suction-cup
 views:
-  preview: { position: [9, -28, 19], target: [0, 0, 1], scale: 22, size: [1440, 880] }
-  lab: { position: [7, -28, 15], target: [0, 0, 1], scale: 23, size: [1440, 720] }
+  preview: { position: [9, -28, 19], target: [0, 0, 1], scale: 19, size: [1440, 880] }
+  lab: { position: [7, -28, 17], target: [0, 0, 0.8], scale: 18, size: [1440, 720] }
 minutes: 15
 age: 4–12
+next: dry-tissue
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 3–4 cm
 comparison: drawings/grip.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

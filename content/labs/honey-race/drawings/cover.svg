@@ -10,12 +10,14 @@
   <path d="M235 95q6-10 21-10h450q20 0 13 14l-91 242q-4 14-22 14H146q-17 0-12-14Z" fill="#59948c" stroke="#255b59" stroke-width="6"/>
   <path d="M234 85q6-10 21-10h450q20 0 13 14l-91 242q-4 14-22 14H145q-18 0-12-14Z" fill="#abdfcf" stroke="#255b59" stroke-width="5"/>
   <path d="M249 98q7-7 16-7h418q17 0 13 12l-86 215q-3 10-18 10H167q-12 0-8-10Z" fill="#c6e7dc" stroke="#75a99f" stroke-width="4"/>
-  <path d="M245 129h430" stroke="#3b6373" stroke-width="3" stroke-dasharray="9 10"/>
+  <path d="M245.00 129.00L254.06 129.00M264.13 129.00L273.20 129.00M283.27 129.00L292.33 129.00M302.40 129.00L311.46 129.00M321.53 129.00L330.60 129.00M340.67 129.00L349.73 129.00M359.80 129.00L368.86 129.00M378.93 129.00L388.00 129.00M398.07 129.00L407.13 129.00M417.20 129.00L426.26 129.00M436.33 129.00L445.40 129.00M455.47 129.00L464.53 129.00M474.60 129.00L483.67 129.00M493.74 129.00L502.80 129.00M512.87 129.00L521.93 129.00M532.00 129.00L541.07 129.00M551.14 129.00L560.20 129.00M570.27 129.00L579.33 129.00M589.40 129.00L598.47 129.00M608.54 129.00L617.60 129.00M627.67 129.00L636.73 129.00M646.80 129.00L655.87 129.00M665.94 129.00L675.00 129.00" fill="none" stroke-linecap="butt" stroke="#3b6373" stroke-width="3"/>
   <path d="m682 117 23 1-12 27-22-1z" fill="#f3d683" stroke="#977741" stroke-width="3"/>
   <path d="M365 116c14 0 26 6 24 11s-14 12-29 12-25-6-23-12 14-11 28-11Zm137 0c14 0 26 6 24 11s-14 12-29 12-25-6-23-12 14-11 28-11Z" fill="#d48623" stroke="#86501b" stroke-width="4"/>
   <path d="M350 124q8-4 18-3m119 3q8-4 18-3" stroke="#ffda76" stroke-width="4" fill="none" stroke-linecap="round"/>
-  <path d="m415 167-34 91" stroke="#235b77" stroke-width="7" stroke-linecap="round"/>
-  <path d="m372 244 4 30 23-19z" fill="#235b77"/>
-  <path d="M776 75v62m-8-62h16m-16 62h16" stroke="#235b77" stroke-width="4"/>
-  <text x="838" y="116" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#173955">4 cm</text>
+  <path d="m415 167-34 91" stroke="#0F766E" stroke-width="7" stroke-linecap="round"/>
+  <path d="m372 244 4 30 23-19z" fill="#0F766E"/>
+  <g data-role="dimension">
+    <path d="M776 75v62m-8-62h16m-16 62h16" stroke="#1F63A8" stroke-width="4"/>
+    <text data-role="measure" x="838" y="116" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#173955">4 cm</text>
+  </g>
 </svg>

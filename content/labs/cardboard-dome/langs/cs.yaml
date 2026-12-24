@@ -1,50 +1,67 @@
 title: Kartonová kopule
-question: 🔮 Odhadni – Udrží dutá kopule na vrcholu jednu kostku?
+question: 🔮 Odhadni – Kolik rohů slepíš u stolu, aby dutá kopule unesla 5 kostek?
 materials:
   - item: 📦 Tenký karton 2× A4
     alternative: krabice od cereálií
   - item: 🟨 Lepicí páska
+  - item: 🧻 4 stejné ruličky
+    detail: jen na vylepšení
 tools:
-  - item: 📏 Pravítko a tužka
+  - item: 📏 Pravítko a ✏️ tužka
   - item: ✂️ Nůžky
-  - item: 🧱 Lehká kostka
-    detail: široká nejvýš 3 cm
+  - item: 🧱 5 stejných lehkých kostek
+    detail: do 3 cm
 steps:
-  - 🧑 Nakresli 4 díly a čtverec 4 × 4 cm. Popros o vystřižení.
-  - ↪️ Ohni díly v čárkované čáře. Slep kratší konce ke čtverci a sousední hrany k sobě.
-  - Tipni, která hrana se pohne. Dej kostku doprostřed vršku na 3 s. Když sklouzne nebo povolí spoj, skonči.
-  - ✅ Zapiš výsledek. Drží-li kopule tvar, stejnou kostku na 3 s polož ještě 2×.
-rows: [Pokus, Tip, "Udržela?"]
-variants: [První, Druhý, Třetí]
-reason: Šikmé stěny odvádějí tíhu kostky šikmo dolů ke stolu. Pohnula se některá pod kostkou?
-help: Vystřihněte díly nebo kroužky z ruliček. Podržte díly při lepení. Zkoušejte dál od okraje stolu.
+  - ✏️ Narýsuj jednu stěnu. ✂️ Vystřihni ji a obkresli ještě 3×. Vystřihni i čtverec 4 × 4 cm.
+  - ↪️ Každou stěnu ohni 5× dozadu podle čáry. 🟨 Přilep stěny naplocho ke čtverci.
+  - Zvedni čtverec. 🧑 Dospělý přidrží stěny. 🟨 Slep 4 horní rohy. Rohy u stolu nech volné.
+  - Tipni si. Stav na vršek kostky, každou na 3 s. Roh se rozevřel? Skonči. ✅ Zapiš počet. Totéž zkus se 2 a 4 slepenými rohy.
+rows: [Slepené rohy, Můj tip, Kostky]
+variants: ["0", "2", "4"]
+reason: Kostky tlačí šikmé stěny dolů a u stolu od sebe. Páska v rozích je drží u sebe, takže vršek tolik neklesne. Vyšel ti tip? Najdi štafle. Co drží u sebe jejich nohy?
+help: Dohlédněte na stříhání. Při lepení rohů přidržte stěny. Stavte dál od okraje stolu.
 challenges:
-  - Hlídej střechu hvězdárny. Který spoj se pohne?
-  - O kolik mm klesne vršek za 3 s?
-  - Tipni výšku po odlehčení. Za 3 s sundej kostku a změř.
+  child: Odlep pásky a slep jinou dvojici rohů. Unese kopule víc, nebo míň kostek?
+  teen: Postav kopuli z ruliček. O kolik mm klesne každá pod 5 kostkami?
+easier: Mladší pomocník hlídá rohy a zavolá „stop!“, když se některý rozevře.
+next: Kopule nesla kostky. Další složíš z trojúhelníků.
 how: 🛠️ Slep kopuli
-test: 🧪 Zkus nosnost kopule
+test: 🧪 Přidávej kostky
 why: 💡 Pochop, co drží vršek
 improve: 🚀 Vylepši kopuli
 gap: Šířka u stolu
-craft_link: Ruličky
-craft_title: Kopule z ruliček
-craft_hint: Dospělý vystřihne oba díly. Oviň proužek kolem ruličky a nakresli podél něj 3 čáry. Tak označ 4 stejné ruličky. Dospělý je rozstříhá. Slep patra. Na střed obou kopulí stav po jedné až 5 stejných kostek, každou na 3 s. Skonči, když povolí spoj. Kolik unese každá?
-
 construction:
   - [
-      "Narýsuj stěny a vršek",
-      "🧑 Narýsuj 4 stejné stěny. Na třech rovnoběžných čarách po 5 cm vyznač od středu šířky 18, 12 a 4 cm. Spoj krajní body. Dospělý vystřihne díly a čtverec 4 × 4 cm.",
+      "Narýsuj obdélník",
+      "Začni v rohu kartonu. ✏️ Narýsuj obdélník široký 18 cm a vysoký 10 cm. Přesně v polovině výšky veď přerušovanou čáru. Je od ní nahoru i dolů 5 cm?",
     ]
   - [
-      "Přehni v rameni",
-      "Opři pravítko o prostřední čáru dlouhou 12 cm. Podél pravítka ohni každý díl, aby užší část mířila dovnitř. Udělej všechna čtyři ohnutí stejně.",
+      "Spoj body",
+      "Na horní čáře odměř z obou stran 7 cm. Na prostřední odměř z obou stran 3 cm. Udělej tečky. Na každé straně spoj dolní roh, prostřední tečku a horní tečku. Vznikla stěna, dole široká a nahoře úzká.",
     ]
   - [
-      "Připoj čtyři stěny",
-      "Přilož kratší hranu každého dílu k jedné straně čtverce. 🧑 Popros dospělého, ať díly podrží. Přelep spoje, aby se hrany dotýkaly a vršek byl rovný.",
+      "Obkresli a vystřihni",
+      "✂️ Vystřihni první stěnu. Obkresli ji ještě 3×, vždy dvě na jeden karton. Prostřední čáru narýsuj na každou. Přidej čtverec 4 × 4 cm. Všechno vystřihni. Máš 4 stěny a 1 čtverec?",
     ]
   - [
-      "Uzavři rohy",
-      "Přisuň sousední šikmé hrany k sobě a přelep je pod i nad ohybem. Postav kopuli na stůl. Všechny čtyři spodní hrany mají dosednout a vršek se nemá viklat.",
+      "Ohni přes hranu stolu",
+      "↪️ Polož stěnu čárou nahoru přesně na hranu stolu. Úzká část přečnívá. Širokou část drž jednou rukou. Druhou ohni úzkou část úplně dolů a vrať ji. Udělej to 5×. Ohýbá se lehce? Stejně ohni ostatní stěny.",
     ]
+  - [
+      "Slep díly naplocho",
+      "Polož čtverec na stůl. Ke každé jeho straně přisuň nejkratší hranu jedné stěny, čárou nahoru. 🟨 Spoje přelep shora čtyřmi kousky pásky po 4 cm. Hrany se dotýkají a nepřekrývají.",
+    ]
+  - [
+      "Slep horní rohy",
+      "Zvedni čtverec, stěny klesnou dolů. 🧑 Dospělý je přidrží u sebe. 🟨 Shora slep jen 4 rohy mezi čtvercem a ohybem, každý 5 cm dlouhým kouskem. Postav kopuli na stůl. Leží všechny dolní hrany na stole a je vršek rovný?",
+    ]
+  - [
+      "Zkus 0, 2 a 4 rohy",
+      "Přisuň dolní hrany k sobě, ale neslepuj je. Stav kostky doprostřed na sebe, nejvýš 5. Po každé počkej ⏳ 3 s. Zapiš, kolik jich kopule udržela, než se roh rozevřel. Rozevřel se i bez kostek? Zapiš 0. Sundej kostky. Pak slep 2 rohy u stolu, každý 5 cm pásky. Vyber si je. Nakonec slep všechny 4. 💡 Spadla jen věž z kostek? Postav ji znovu.",
+    ]
+checks:
+  - ["Vršek je šikmo", "Jedna stěna je přilepená křivě. Odlep ji, srovnej ji se čtvercem a přilep znovu."]
+  - ["Rohy jsou volné, a přesto drží 5 kostek", "Ohyby jsou tuhé. Každý ohni ještě 5×. Zkus to na hladkém stole."]
+craft_link: Ruličky
+craft_title: Kopule z ruliček
+craft_hint: Vystřihni oba díly. Oviň proužek kolem ruličky a nakresli podél něj 3 čáry. Tak označ 4 stejné ruličky. Dospělý je rozstříhá. Slep patra páskou. Na střed obou kopulí stav po jedné až 5 stejných kostek, každou na 3 s. Skonči, když povolí spoj.

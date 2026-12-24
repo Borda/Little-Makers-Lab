@@ -4,7 +4,7 @@ Purpose: Give the lab a dimensioned view of the frame, screen and movable pictur
 Scope: Read centimetres from out/geometry.json and place the paper and picture in vertical, parallel planes.
     Display the middle trial in the saved scene. The paper material illustrates appearance and has no optical calibration.
 Usage: Run make model translucent-window or make render translucent-window from the repository root.
-Outputs: Add evaluated parts and lights to the scene and report opening overlap, gaps and book contact.
+Outputs: Add evaluated parts and lights to the scene and report opening overlap, gaps, book contact and ruler clearance.
 Failure: Raise an exception for a misplaced frame, obstructed opening, misaligned picture or incorrect separation.
 Used by: The lab builder via the shared Blender studio and dimensions stored beside the card.
 """
@@ -59,15 +59,15 @@ def _book(name, d, edge, direction, cloth, pages):
 
 
 def _picture(d, front, ivory, ink):
-    """Add the sample dot and stripes with ink flush to the white card face."""
+    """Add the sample dot and stripes with ink just proud of the white card face."""
     width, height = d["picture"]
     thickness = d["picture_thickness"]
     picture = box("White picture card", (0, front + thickness / 2, height / 2), (width, thickness, height), ivory, 0)
-    # Embed the marks slightly so their front faces define the same measured plane as the card.
-    marks_y = front + 0.001
+    # Raise the ink a hair above the card so both faces never share one plane and the ink renders dark.
+    marks_y = front
     center_z = d["frame"][1] / 2
     bpy.ops.mesh.primitive_cylinder_add(
-        vertices=64, radius=d["dot_radius"], depth=0.002, location=(-2, marks_y, center_z)
+        vertices=64, radius=d["dot_radius"], depth=0.02, location=(-2, marks_y, center_z)
     )
     dot = bpy.context.object
     dot.name = "Marker dot"
@@ -76,8 +76,31 @@ def _picture(d, front, ivory, ink):
     marks = [dot]
     for index in (-1, 0, 1):
         x = 1.7 + index * d["stripe_pitch"]
-        marks.append(box("Marker stripe", (x, marks_y, center_z), (d["stripe_width"], 0.002, 2.4), ink, 0))
+        marks.append(box("Marker stripe", (x, marks_y, center_z), (d["stripe_width"], 0.02, 2.4), ink, 0))
     return picture, marks
+
+
+def _ruler(d, plastic, ink):
+    """Lay the ruler beside the picture and tick each centimetre from the back of the frame."""
+    width, length, height = d["ruler"]
+    x = d["ruler_side"]
+    ruler = box("Blue plastic ruler", (x + width / 2, length / 2, height / 2), (width, length, height), plastic, 0.04)
+    for tick in range(1, int(length)):
+        reach = 1.3 if tick % 5 == 0 else 0.8
+        box("Ruler tick", (x + reach / 2 + 0.1, tick, height), (reach, 0.06, 0.01), ink, 0)
+    return ruler
+
+
+def _ruler_fit(d, ruler, picture, support, graph):
+    """Check that the ruler starts at the frame, clears the picture and book, and reaches the last gap."""
+    rule = _limits(ruler, graph)
+    check_length("Ruler zero at frame", rule[1][0], 0)
+    if rule[0][0] <= max(_limits(part, graph)[0][1] for part in (picture, support)):
+        raise ValueError("The ruler blocks the sliding picture")
+    if rule[1][1] < d["gaps"][-1]:
+        raise ValueError("The ruler is shorter than the last gap")
+    if rule[0][0] >= d["frame"][0] / 2:
+        raise ValueError("The ruler must touch the frame")
 
 
 def _frame_fit(d, parts, support, graph):
@@ -137,7 +160,7 @@ def assemble() -> None:
     parchment = material("Baking paper", (0.84, 0.77, 0.62), (28, 28, 28), 0.008)
     shader = parchment.node_tree.nodes.get("Principled BSDF")
     shader.inputs["Transmission Weight"].default_value = 0.22
-    cloth = material("Indigo book cloth", (0.025, 0.12, 0.29), (18, 18, 18), 0.007)
+    cloth = material("Purple book cloth", (0.20, 0.11, 0.42), (18, 18, 18), 0.007)
     sea = material("Teal book cloth", (0.015, 0.24, 0.24), (18, 18, 18), 0.007)
     ivory = material("Cream page edges", (0.86, 0.80, 0.70), (0.7, 0.7, 22), 0.007)
     white = material("White picture stock", (0.89, 0.90, 0.86), (19, 19, 19), 0.004)
@@ -151,6 +174,9 @@ def assemble() -> None:
     graph = bpy.context.evaluated_depsgraph_get()
     opening, screen_back = _frame_fit(d, parts, _limits(frame_book, graph), graph)
     _trial_fit(d, picture, marks, picture_book, opening, screen_back)
+    ruler = _ruler(d, material("Blue plastic ruler", (0.10, 0.42, 0.82), (6, 6, 6), 0), ink)
+    bpy.context.view_layer.update()
+    _ruler_fit(d, ruler, picture, picture_book, bpy.context.evaluated_depsgraph_get())
 
     # Place visible strips on the outer margins of the screen and on the two support joints.
     tape = material("Honey masking tape", (0.85, 0.63, 0.23), (36, 36, 9), 0.003)

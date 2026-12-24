@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: meadow-frame
 views:
-  preview: { position: [-4, -61, 133], target: [0, 0, 1], scale: 136, size: [1440, 880] }
-  lab: { position: [0, -72, 152], target: [0, 0, 1], scale: 145, size: [1440, 760] }
-minutes: 30
-age: 6–12
+  preview: { position: [-4, -61, 133], target: [0, 0, 1], scale: 126, size: [1440, 880] }
+  lab: { position: [0, -72, 152], target: [0, 0, 1], scale: 125, size: [1440, 760] }
+minutes: 45
+age: 7–12
+next: block-chart
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 50 cm
 comparison: drawings/plot.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

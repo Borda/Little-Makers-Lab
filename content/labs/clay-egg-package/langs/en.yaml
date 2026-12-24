@@ -1,9 +1,9 @@
 title: Package for a clay egg
-question: 🔮 Predict – Which package flattens the egg least?
+question: 🔮 Predict – Which package keeps a falling egg roundest?
 materials:
   - item: 🟤 3 clay eggs
     detail: each 3 cm
-  - item: 🧵 Cloth, 📄 paper, 🔳 bubble wrap
+  - item: 📄 Paper, 🧵 cloth, 🔳 bubble wrap
     detail: 15 × 15 cm
   - item: 🟨 3 strips of tape
     detail: 6 cm each
@@ -11,20 +11,21 @@ tools:
   - item: 🟫 Wooden board
     alternative: hard mat
   - item: 🪑 Table
-  - item: 📏 Ruler and ✂️ scissors
+  - item: 📏 Ruler, ✏️ pencil and ✂️ scissors
 steps:
-  - 🟤 Roll three eggs 3 cm wide. 🧑 An adult cuts squares.
-  - Pick a wrapper. Wrap the eggs in the squares. Gather and 🟨 tape the corners.
-  - 🟫 Put the board by the 🪑 table edge. Hold a package at table height and let go.
-  - Unwrap the egg. 📏 Measure the flat spot in mm.
+  - 🟤 Roll three eggs 3 cm wide. ✂️ Cut a paper square. 🧑 An adult cuts cloth and bubble wrap.
+  - Put an egg in the middle of a square. Gather the corners into a stalk and 🟨 tape it. Guess each flat spot.
+  - 🟫 Put the board on the floor by the 🪑 table edge. Keep feet away. Hold a package by its stalk, its bottom level with the table top. Let go.
+  - Unwrap the egg. 📏 Measure the flat spot in mm. Try the next package.
 rows: [Package, My guess, Flat spot (mm)]
 variants: [Paper, Cloth, Bubbles]
-reason: A soft package squashes, so the egg stops over a longer distance and is pushed less. Was your guess right? A car airbag works the same way.
+reason: The landing flattened the egg. A soft package squashes, the egg takes longer to stop, so the board pushes it less. Were you right? A car airbag protects people the same way.
 help: Clay and film are not for children under three. Keep feet off the board.
+easier: A younger helper rolls the eggs and finds the flat spot after each drop.
+next: Soft packing slowed the egg. Now fold a paper cushion.
 challenges:
-  - Show the egg’s travel stamp.
-  - How many mm apart are the widest and narrowest spots?
-  - Guess and measure a fresh egg’s flat spot in a fan fold.
+  child: Drop the paper package from knee height. By how many mm do the spots differ?
+  teen: Wrap an egg in fan-folded paper. Guess the flat spot, then measure it.
 how: 🛠️ Wrap the egg
 why: 💡 Understand protection
 test: 🧪 Test three packages
@@ -32,18 +33,35 @@ improve: 🚀 Improve the package
 gap: Egg width
 construction:
   - [
-      "Roll the egg",
-      "Roll a ball of clay. Hold it against the ruler: it should be 3 cm wide. Roll three equal eggs. Are they all the same width?",
+      "Roll three eggs",
+      "Roll a piece of clay under your fingers in every direction until it is a ball. Hold it against the ruler, starting at zero. It should be 3 cm wide. Add or take away clay. Roll three eggs like this. Are they all the same width?",
+    ]
+  - [
+      "Get three squares ready",
+      "Draw a 15 × 15 cm square in the corner of the paper and cut it out. 🧑 An adult uses it to cut the cloth and the bubble wrap. Now you have three equal squares.",
     ]
   - [
       "Wrap the egg",
-      "🧑 An adult cuts three 15 × 15 cm squares. Put an egg in the middle of a square. Lift all four corners above the egg and pull them into a stalk. Does the egg stay inside?",
+      "Put an egg in the middle of a square. Lift all four corners above the egg and gather them into a stalk with your fingers. Does the egg stay inside?",
     ]
   - [
       "Tape the stalk",
-      "🟨 Wind a 6 cm strip of tape round the stalk. Wrap the other two eggs the same way. Does each package have its stalk on top and the egg inside?",
+      "Hold the stalk with one hand. With the other hand, wind a 6 cm 🟨 strip of tape just above the egg and press its end down. Wrap the other two eggs the same way.",
     ]
   - [
-      "Drop beside the table",
-      "🟫 Put the board on the floor close to the table edge. Hold the package over the board with its bottom at table height. Let go and do not push. Did it land on the board?",
+      "Drop the package beside the table",
+      "🟫 Put the board on the floor by the table edge. Move your feet away. Hold the package by its stalk above the middle of the board. Its bottom is level with the table top. Let go and do not push. Did it land on the board?",
+    ]
+  - [
+      "Measure the flat spot",
+      "Unwrap the egg gently and do not squeeze it. Turn it until you find the flat spot. 📏 Put the zero at one edge of the spot, where it is widest. Read the millimetres at the other edge. The number 1 means 10 mm. The spot in the picture is 14 mm. Write yours down.",
+    ]
+checks:
+  - [
+      "The package came open",
+      "Roll the egg into a ball again. Wind the tape just above it and press its end down firmly.",
+    ]
+  - [
+      "The package missed the board",
+      "Roll the egg into a ball again. Move the board right under the package and drop it once more.",
     ]

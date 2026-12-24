@@ -1,13 +1,18 @@
-version: v2.1
+version: v3.0
 model: cap-opener-disc
 views:
   preview: { position: [22, -78, 52], target: [2, -3, 10], lens: 54, size: [1440, 880] }
-  lab: { position: [22, -80, 46], target: [2, -3, 10], lens: 56, size: [1440, 760] }
+  lab: { position: [22, -80, 46], target: [1, -3, 11.4], lens: 52, size: [1440, 760] }
 minutes: 25
-age: 5–10
+age: 7–12
+next: ruler-seesaw
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 / 8 / 12 cm
 comparison: drawings/discs.svg
+craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

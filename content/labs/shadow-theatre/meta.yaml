@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: shadow-theatre
 views:
   preview: { position: [-94, -106, 34], target: [-15, 0, 11], scale: 54, size: [1440, 880] }
   lab: { position: [-90, -110, 30], target: [-15, 0, 11], scale: 57, size: [1440, 760] }
 minutes: 20
 age: 4–12
+next: growing-shadow
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 30 cm
 comparison: drawings/turn.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

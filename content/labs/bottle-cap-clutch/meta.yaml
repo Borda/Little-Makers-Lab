@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: bottle-cap-clutch
 views:
-  preview: { position: [-4, -12, 14], target: [0, 0, 1.3], scale: 14, size: [1440, 900] }
-  lab: { position: [-3, -13, 12], target: [0, 0, 1.3], scale: 14, size: [1440, 760] }
+  preview: { position: [15, -25, 27], target: [1.2, 0, 0.8], scale: 22, size: [1440, 900] }
+  lab: { position: [15, -25, 25], target: [1.2, 0, 0.8], scale: 24, size: [1440, 760] }
 minutes: 40
 age: 10–12
+next: friction-heat
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
 comparison: drawings/reading.svg
-caption: 6 cm
+caption: 8 cm
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

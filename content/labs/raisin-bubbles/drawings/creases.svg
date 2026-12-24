@@ -1,22 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="132" viewBox="0 0 480 132">
-  <defs>
-    <g id="raisin" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M-85 0Q-88 -27 -64 -34Q-56 -47 -33 -44Q-18 -51 -2 -41Q12 -38 28 -43Q47 -47 57 -33Q82 -34 84 -12Q96 4 80 20Q77 34 57 36Q42 47 20 43Q9 51 -13 43Q-31 50 -53 39Q-85 39 -85 0Z" fill="#99442A" stroke="#4E2627" stroke-width="5"/>
-      <path d="M-75 -3Q-63 2 -47 -7T-11 -7Q9 3 25 -6T61 -9M-61 24Q-43 11 -23 17T9 18Q28 9 44 17T73 12M-42 -37Q-32 -18 -19 -26M23 35Q41 25 50 31M47 -26Q56 -19 70 -23" fill="none" stroke="#59282B" stroke-width="7"/>
-      <path d="M-67 -15Q-57 -24 -47 -22M-6 -28Q11 -20 26 -29M-37 27L-23 32M6 8L23 2M65 3L74 -4" fill="none" stroke="#E69051" stroke-width="6"/>
-    </g>
-    <g id="bubble">
-      <circle r="13" fill="#ACECF5" stroke="#1C62A4" stroke-width="3.5"/>
-      <path d="M-7 0Q-6 -7 0 -7" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="4"/>
-    </g>
-  </defs>
-  <rect x="1" y="1" width="224" height="130" rx="26" fill="#DCF4FA"/>
-  <rect x="255" y="1" width="224" height="130" rx="26" fill="#DCF4FA"/>
-  <use xlink:href="#raisin" x="113" y="66"/>
-  <use xlink:href="#raisin" x="367" y="66"/>
-  <use xlink:href="#bubble" x="365" y="21"/>
-  <use xlink:href="#bubble" x="327" y="55"/>
-  <use xlink:href="#bubble" x="386" y="80"/>
-  <use xlink:href="#bubble" x="431" y="43"/>
-  <use xlink:href="#bubble" x="294" y="93"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 12 480 114" stroke-linecap="round" stroke-linejoin="round">
+  <title>Gas gathers at fibres on the skin and many bubbles lift the raisin</title>
+  <rect x="1" y="13" width="226" height="112" rx="20" fill="#BFE3F7"/>
+  <rect x="253" y="13" width="226" height="112" rx="20" fill="#BFE3F7"/>
+  <path d="M1 100Q30 88 60 97T120 96T180 98T227 93V105Q227 125 207 125H21Q1 125 1 105Z" fill="#9C6170"/>
+  <path d="M1 100Q30 88 60 97T120 96T180 98T227 93" fill="none" stroke="#5A3A94" stroke-width="2.6"/>
+  <path d="M37 96Q34 85 29 80M50 96Q54 86 59 82M44 97Q46 89 44 84" fill="none" stroke="#F7DDB5" stroke-width="3.2"/>
+  <circle cx="44" cy="83" r="7" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M103 99Q100 88 95 83M116 99Q120 89 125 85M110 100Q112 92 110 87" fill="none" stroke="#F7DDB5" stroke-width="3.2"/>
+  <circle cx="110" cy="79" r="14" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M174 100Q171 89 166 84M187 100Q191 90 196 86M181 101Q183 93 181 88" fill="none" stroke="#F7DDB5" stroke-width="3.2"/>
+  <circle cx="181" cy="71" r="23" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M62 60L84 60M74.92 53.79L84 60L74.92 66.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M130 60L150 60M140.9 53.79L150 60L140.9 66.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(330 121) scale(1.51 1.3) translate(-20.5 -57.6)">
+    <path d="M3.8 47.8C2.8 42.3 7 40.4 9.4 37.7C12.7 34.3 16.4 35.9 19.7 34.8C23.9 32.9 27.6 34.5 30.2 36.3C33.9 38 36.5 39.8 37.2 44.2C38 48.6 34.9 50.3 33.1 52.9C30.3 56.2 26.7 55.1 23.5 56.8C19.3 58.7 15.7 57.6 12.1 56.6C7.3 55.1 4.5 52.2 3.8 47.8Z" fill="#9C6170"/>
+    <path d="M37.2 44.2C38 48.6 34.9 50.3 33.1 52.9C30.3 56.2 26.7 55.1 23.5 56.8C19.3 58.7 15.7 57.6 12.1 56.6C18.6 54.9 31.8 52 37.2 44.2Z" fill="#7F4A5B"/>
+    <path d="M3.8 47.8C2.8 42.3 7 40.4 9.4 37.7C12.7 34.3 16.4 35.9 19.7 34.8C23.9 32.9 27.6 34.5 30.2 36.3C33.9 38 36.5 39.8 37.2 44.2C38 48.6 34.9 50.3 33.1 52.9C30.3 56.2 26.7 55.1 23.5 56.8C19.3 58.7 15.7 57.6 12.1 56.6C7.3 55.1 4.5 52.2 3.8 47.8Z" fill="none" stroke="#5A3A94" stroke-width="1.32"/>
+    <path d="M9.5 45.1Q13.8 40.4 18.7 42.3Q23.5 43.8 27.9 39.6" fill="none" stroke="#5A3A94" stroke-width="1.12"/>
+    <path d="M13.5 51.2Q18.4 46.9 23.3 48.9Q27.5 50.2 31.4 46.4" fill="none" stroke="#5A3A94" stroke-width="1.12"/>
+  </g>
+  <g transform="translate(420 66) scale(1.51 1.3) translate(-20.5 -57.6)">
+    <path d="M3.8 47.8C2.8 42.3 7 40.4 9.4 37.7C12.7 34.3 16.4 35.9 19.7 34.8C23.9 32.9 27.6 34.5 30.2 36.3C33.9 38 36.5 39.8 37.2 44.2C38 48.6 34.9 50.3 33.1 52.9C30.3 56.2 26.7 55.1 23.5 56.8C19.3 58.7 15.7 57.6 12.1 56.6C7.3 55.1 4.5 52.2 3.8 47.8Z" fill="#9C6170"/>
+    <path d="M37.2 44.2C38 48.6 34.9 50.3 33.1 52.9C30.3 56.2 26.7 55.1 23.5 56.8C19.3 58.7 15.7 57.6 12.1 56.6C18.6 54.9 31.8 52 37.2 44.2Z" fill="#7F4A5B"/>
+    <path d="M3.8 47.8C2.8 42.3 7 40.4 9.4 37.7C12.7 34.3 16.4 35.9 19.7 34.8C23.9 32.9 27.6 34.5 30.2 36.3C33.9 38 36.5 39.8 37.2 44.2C38 48.6 34.9 50.3 33.1 52.9C30.3 56.2 26.7 55.1 23.5 56.8C19.3 58.7 15.7 57.6 12.1 56.6C7.3 55.1 4.5 52.2 3.8 47.8Z" fill="none" stroke="#5A3A94" stroke-width="1.32"/>
+    <path d="M9.5 45.1Q13.8 40.4 18.7 42.3Q23.5 43.8 27.9 39.6" fill="none" stroke="#5A3A94" stroke-width="1.12"/>
+    <path d="M13.5 51.2Q18.4 46.9 23.3 48.9Q27.5 50.2 31.4 46.4" fill="none" stroke="#5A3A94" stroke-width="1.12"/>
+  </g>
+  <circle cx="306" cy="92" r="5" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="352" cy="90" r="5" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="333" cy="95" r="5" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="393" cy="48" r="9" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="401" cy="30" r="9" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="420" cy="27" r="9" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="439" cy="29" r="9" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="448" cy="46" r="9" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="407" cy="61" r="8" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="430" cy="62" r="9" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="416" cy="45" r="7" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="432" cy="42" r="6" fill="#FFFFFF" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M420 116L420 84M412.7 94.73L420 84L427.3 94.73" fill="none" stroke="#066E69" stroke-width="6"/>
 </svg>

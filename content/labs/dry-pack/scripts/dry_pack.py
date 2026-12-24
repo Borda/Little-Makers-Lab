@@ -3,7 +3,7 @@
 Purpose: Give the splash-test artwork a reference for the doubled film, two peg jaws and tissue.
 Scope: Read centimetres from the geometry file. Model the flattened bag as thin plastic around a folded tissue. The folded mouth geometry is illustrative and cannot establish how well it seals.
 Usage: Run make model dry-pack or make render dry-pack from the repository root.
-Outputs: Build a tray and the bag meshes for one, two and three folds and report the remaining interior length.
+Outputs: Build a tray and the bag meshes for no fold, one and two folds and report the remaining interior length.
 Failure: A tissue can never intersect the closure, and unsafe fitting of the illustration parts stops scene output.
 Used by: The local model and realistic artwork workflow for the dry pack lab.
 """
@@ -11,7 +11,6 @@ Used by: The local model and realistic artwork workflow for the dry pack lab.
 from math import isclose
 
 import bpy
-from mathutils import Vector
 from studio import box, dimensions, light, material
 
 
@@ -20,7 +19,7 @@ def _film(d: dict, folds: int, plastic, seam):
     width, length = d["bag_width"], d["bag_length"]
     step = d["fold_width"]
     base = -length / 2 - 1.5
-    tip = base + length - (folds - 1) * step
+    tip = base + length - folds * step
     outline = [
         (-width / 2 + 0.23, base),
         (width / 2 - 0.23, base),
@@ -60,15 +59,19 @@ def _film(d: dict, folds: int, plastic, seam):
     return body, layers
 
 
-def _pegs(d: dict, layers: list, wood, steel) -> list:
-    """Seat the peg jaws at the two ends of the folded seam."""
-    top = layers[-1].location.z + layers[-1].dimensions.z / 2
-    roll = layers[0]
+def _closure_middle(d: dict, folds: int) -> float:
+    """Return the middle of the 2 cm strip at the mouth that the pegs hold."""
+    return d["bag_length"] / 2 - 1.5 - (folds + 0.5) * d["fold_width"]
+
+
+def _pegs(d: dict, folds: int, layers: list, wood, steel) -> list:
+    """Seat the peg jaws at the two ends of the folded or flat mouth."""
+    top = layers[-1].location.z + layers[-1].dimensions.z / 2 if layers else 0.17
     clips = []
     length = d["peg_length"]
     for side in (-1, 1):
         x = side * (d["bag_width"] / 2 - 0.77)
-        y = roll.location.y + length / 2 - 0.25
+        y = _closure_middle(d, folds) + length / 2 - 0.25
         for z in (top + 0.19, 0.18 - 0.043 - 0.095):
             clips.append(box("Wood peg jaw", (x, y, z), (1.20, length, 0.36 if z > 0 else 0.18), wood, 0.083))
         bracket = box("Peg spring", (x, y + 0.48, (top + 0.05) / 2), (1.30, 0.20, top + 0.32), steel, 0.094)
@@ -82,16 +85,16 @@ def _check_fit(d: dict, folds: int, body, layers: list, tissue, pegs: list) -> N
     corners = [body.matrix_world @ vertex.co for vertex in body.data.vertices[:6]]
     lower_edge, upper_edge = min(p.y for p in corners), max(p.y for p in corners)
     film_width = max(p.x for p in corners) - min(p.x for p in corners)
-    roll = layers[0]
-    fold_width = roll.dimensions.y
-    closure_start = roll.location.y - fold_width / 2
+    fold_width = d["fold_width"]
+    closure_start = _closure_middle(d, folds) - fold_width / 2
     t_left = tissue.location.x - tissue.dimensions.x / 2
     t_top = tissue.location.y + tissue.dimensions.y / 2
     clearance = closure_start - t_top
     if not (
         isclose(film_width, d["bag_width"], abs_tol=0.00001)
-        and isclose(upper_edge - lower_edge, d["bag_length"] - (folds - 1) * fold_width, abs_tol=0.00001)
-        and isclose(fold_width, d["fold_width"], abs_tol=0.00001)
+        and isclose(upper_edge - lower_edge, d["bag_length"] - folds * fold_width, abs_tol=0.00001)
+        and all(isclose(layer.dimensions.y, fold_width, abs_tol=0.00001) for layer in layers)
+        and isclose(d["fold_line"], 2 * fold_width)
         and len(layers) == folds
         and clearance >= 2
         and abs(t_left) < film_width / 2
@@ -106,7 +109,7 @@ def _check_fit(d: dict, folds: int, body, layers: list, tissue, pegs: list) -> N
         ):
             raise ValueError("Each jaw must overlap the folded seam within the tray")
     print(
-        f"Bag fit verified: {folds} × {fold_width:g} cm, {closure_start - lower_edge:g} cm below seam, {clearance:g} cm to tissue"
+        f"Bag fit verified: {folds} × {fold_width:g} cm, {closure_start - lower_edge:g} cm below the closure, {clearance:g} cm to tissue"
     )
 
 
@@ -131,23 +134,11 @@ def assemble() -> None:
     tissue = box("Detecting tissue", (0, tissue_y, 0.18), (d["tissue_width"], d["tissue_length"], 0.23), paper, 0.10)
     for folds in d["fold_counts"]:
         body, layers = _film(d, folds, film, seam)
-        pegs = _pegs(d, layers, wood, steel)
+        pegs = _pegs(d, folds, layers, wood, steel)
         _check_fit(d, folds, body, layers, tissue, pegs)
         if folds != 2:
             for obj in [body, *layers, *pegs]:
                 bpy.data.objects.remove(obj, do_unlink=True)
-    # Droplets mark the splash path. The full pouring distance is shown in the schematic.
-    water = material("Falling water", (0.43, 0.73, 0.93), (1, 1, 1), 0.002, 0.12)
-    water.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = 0.65
-    y = d["bag_length"] / 2 - 1.5 - 1.5 * d["fold_width"]
-    for z, size in ((0.8, 0.21), (1.6, 0.19), (2.7, 0.15), (4.1, 0.11)):
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=12, radius=size, location=Vector((0, y, z)))
-        drop = bpy.context.object
-        drop.name = "Water droplet"
-        drop.scale.z = 1.4
-        drop.data.materials.append(water)
-        for polygon in drop.data.polygons:
-            polygon.use_smooth = True
     background = material("Light birch", (0.61, 0.43, 0.27), (0.35, 10, 19), 0.019)
     box("Table", (0, 0, -1.46), (170, 140, 2), background, 0.20)
     light((-18, -16, 35), (0, 0, 1), 12500, 27)

@@ -1,36 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="267" viewBox="0 0 500 267">
-  <rect data-map="hide" x="1" y="1" width="498" height="265" rx="14" fill="#E8F4F7"/>
-  <g stroke="#153449" stroke-linejoin="round" stroke-width="3">
-    <path d="M22 51L106 32V202L22 221Z" fill="#D9A16B"/>
-    <path d="M22 51L17 48L101 29L106 32ZM17 48L22 51V221L17 218Z" fill="#A66639"/>
-    <path d="M228 19L264 11V115L228 123Z" fill="#CAEA49"/>
-    <ellipse cx="246" cy="106" rx="7" ry="8" fill="#533D30" transform="rotate(-16 246 106)"/>
-    <path d="M226 226L485 243L470 258L211 241Z" fill="#FFD47C"/>
-    <path d="M211 241L470 258L485 243V248L470 263L211 246Z" fill="#BE863F"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" stroke-linecap="round" stroke-linejoin="round">
+  <title>Paper wing, height post, fan and ruler ready on a table</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="276" rx="14" fill="#E8F4F7"/>
+  <path d="M122.2 169.6L350.2 169.6L438.0 86.4L210.0 86.4Z" fill="#D9A16B" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M96.9 232.0L107.1 232.0L151.0 190.4L140.8 190.4Z" fill="#FFD45C" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M210.9 232.0L221.1 232.0L265.0 190.4L254.8 190.4Z" fill="#FFD45C" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M324.9 232.0L335.1 232.0L379.0 190.4L368.8 190.4Z" fill="#FFD45C" stroke="#8A5A12" stroke-width="1.6"/>
+  <g data-symbol="scene/ruler" transform="translate(330 232) scale(1.425 1.425)">
+<g transform="translate(-4 -0)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1" y="0" width="206" height="28" rx="1.5" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M1.9 23H206.1V26.2Q206.1 27.1 205.2 27.1H2.8Q1.9 27.1 1.9 26.2Z" fill="#3F8FD0"/>
+<path d="M4 0V9M8 0V5M12 0V5M16 0V5M20 0V5M24 0V9M28 0V5M32 0V5M36 0V5M40 0V5M44 0V9M48 0V5M52 0V5M56 0V5M60 0V5M64 0V9M68 0V5M72 0V5M76 0V5M80 0V5M84 0V9M88 0V5M92 0V5M96 0V5M100 0V5M104 0V9M108 0V5M112 0V5M116 0V5M120 0V5M124 0V9M128 0V5M132 0V5M136 0V5M140 0V5M144 0V9M148 0V5M152 0V5M156 0V5M160 0V5M164 0V9M168 0V5M172 0V5M176 0V5M180 0V5M184 0V9M188 0V5M192 0V5M196 0V5M200 0V5M204 0V9" fill="none" stroke="#1F4E86" stroke-width="1.1"/>
+</g>
+<!-- end scene/ruler -->
   </g>
-  <g fill="none" stroke="#153449" stroke-width="2">
-    <path d="M230 227l-11 11m19 -10l-6 6m14 -6l-6 6m14 -5l-6 6m14 -6l-6 6" id="marks"/>
-    <use href="#marks" x="42" y="2.7"/>
-    <use href="#marks" x="84" y="5.5"/>
-    <use href="#marks" x="126" y="8.2"/>
-    <use href="#marks" x="168" y="11"/>
-    <use href="#marks" x="210" y="13.7"/>
-    <path d="M482 243l-11 11"/>
-  </g>
-  <g stroke="#066E69" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M125 97H197Q211 97 211 84Q211 73 201 73Q191 73 191 82"/>
-    <path d="M115 112H210L199 103M210 112L199 121"/>
-    <path d="M129 127H169Q181 127 181 138Q181 148 172 148Q164 148 164 141"/>
-    <path d="M333 207H435L421 196M435 207L421 218"/>
-  </g>
-  <g stroke="#1C62A4" stroke-width="2.5" fill="none">
-    <path d="M228 125v8m0 6v8m0 6v8m0 6v8m0 6v8m0 6v8m0 6v8"/>
-    <path d="M269 115H310M264 217H310M299 115V217M293 126L299 115L305 126M293 206L299 217L305 206"/>
-    <path d="M228 225L264 217"/>
-  </g>
-  <g fill="#1C62A4">
-    <circle cx="229" cy="226" r="4"/>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" x="196" y="222">0</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" x="319" y="163">12 cm</text>
-  </g>
+  <path d="M356.9 176.2L401.1 164.6L401.1 27.8L356.9 39.4Z" fill="#C4864C" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M356.9 176.2L376.5 187.9L376.5 51.1L356.9 39.4Z" fill="#D9A16B" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M362.5 154.5L370.9 159.5L370.9 184.6L365.2 190.0L356.8 185.0L362.5 179.6Z" fill="#FFD45C" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M416.9 192.9L452.0 159.6L406.4 30.8L371.3 64.1Z" fill="#CAEA49" stroke="#1F6B45" stroke-width="3"/>
+  <path d="M424.2 170.5L425.8 155.2L433.3 149.8L436.0 160.9L431.7 171.9Z" fill="#9A6236" stroke="#8F4A26" stroke-width="2"/>
 </svg>

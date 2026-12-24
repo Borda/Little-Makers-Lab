@@ -1,30 +1,30 @@
 title: Builder’s plumb line
-question: 🔮 Predict – When will the gap beside the wall be wider at the bottom?
+question: "🔮 Predict – Tilt the house. Where is the thread farther from it: top or bottom?"
 materials:
   - item: 📦 Closed box
-    detail: 20 × 15 cm front
-  - item: 🥤 Straw 20 cm and 🟨 2 strips of tape
-  - item: 🧶 20 cm thread, 🟤 clay ball
-    detail: 2 cm across
+    detail: 20 × 15 cm front
+  - item: 🥤 Straight straw 20 cm, 🟨 3 tape strips
+  - item: 🧶 20 cm thread, 🟤 clay ball
+    detail: 2 cm across
 tools:
   - item: 📚 Book
-    detail: 2 cm thick
-  - item: 📏 Ruler
-    detail: 20 cm
+    detail: 2 cm thick, plus 1 cm for the challenge
+  - item: 📏 Ruler 20 cm and ✂️ scissors
   - item: ✏️ Pencil
 steps:
-  - On a table, face the wide front of the box towards you. Draw windows and a door. 🟨 Tape a straight straw along the front of the roof. Leave 4 cm sticking out on the right.
-  - 🧑 An adult ties the thread at the right end. Wrap clay around the bottom knot.
-  - Choose which side to prop first. Guess first. Try no book, then slide it 2 cm under the left edge, then the right.
-  - ⏳ Wait for the thread to settle. From the front, compare the gap above the ball with the gap by the straw. Write wider, same or narrower each time.
-rows: [Book, My guess, Bottom]
+  - Draw a house on the box. Mark 2 cm from its lower corners. 🟨 Tape on the straw, 4 cm out at right.
+  - Tie the thread to the straw end and tape the knot. Add clay 11 cm below. Does it hang freely?
+  - Write your guesses. First try no book. Then slide it to the mark on the side you choose, then the other.
+  - ⏳ When the thread is still, compare the gaps by the straw and above the ball. Look from the front. Note if the bottom is wider, the same or narrower.
+rows: [Book, My guess, Bottom gap]
 variants: [No book, Left, Right]
-reason: Gravity pulls the ball down. The still thread shows the vertical, which a bricklayer uses to check walls. A wider gap at the bottom means the roof leans right. A narrower gap means it leans left.
-help: Tie a knot 11 cm below the straw. Keep parts away from toddlers. Stop if the ball cannot hang freely.
+reason: Gravity pulls the ball down, so the thread stays vertical. A house leaning towards it widens the bottom gap, away narrows it. Was your guess right? Hold the thread by a door. Is it upright?
+help: Help with the knot only if needed. Keep thread and ball away from toddlers; put them away after use. House slips or ball cannot hang freely? Stop.
 challenges:
-  - Show where the mouse's house leans.
-  - Measure both gaps. What is the difference?
-  - Guess the gap difference. Slide a 1 cm book 2 cm under the same side. Read when still.
+  child: Measure both gaps in millimetres when still. How different are they?
+  teen: Guess the difference for a 1 cm book. Test it on the same side, up to the mark.
+easier: A younger friend slides in the book and shows which way the house leans.
+next: The wall is upright. How do you stack bricks to last?
 how: 🛠️ Build a house with a plumb line
 why: 💡 Understand the plumb line
 test: 🧪 Test the tilt
@@ -33,17 +33,28 @@ gap: Straw overhang
 construction:
   - [
       "Draw a house",
-      "Stand the closed box on the table. Turn the face 20 cm wide and 15 cm high towards you. Draw windows and a door on it. Check that the house stands upright.",
+      "Stand the closed box on the table. Turn the face 20 cm wide and 15 cm high towards you. Draw windows and a door on it. Measure 2 cm from both lower corners and make short marks.",
     ]
   - [
       "Tape the straw",
-      "Lay the straw along the front edge of the roof. Leave 4 cm sticking out to the right. At two points, press tape from the roof over the straw and down the front wall.",
+      "Lay the straw along the front edge of the roof. Leave 4 cm sticking out on the right. In two places, press tape over the straw onto the roof. Does the straw move? Press harder.",
     ]
   - [
-      "Hang the thread",
-      "🧑 An adult ties the thread around the straw near its right tip. Hold the ruler with zero at the straw. The adult ties a second knot in the thread 11 cm below the straw.",
+      "Tie the thread",
+      "Cut 20 cm of thread. Wrap it round the end of the straw, cross both ends and pull tight. Knot it once more. Let the longer end hang down. Cover the knot with the third strip of tape.",
     ]
   - [
-      "Hide the knot",
-      "Wrap clay round the lower knot. Shape a ball 2 cm across and tuck the loose thread inside. Check that the ball hangs clear of the table and house. Stop if it touches either.",
+      "Wrap clay round the thread",
+      "Hold the ruler with zero at the straw. Wrap clay round the thread 11 cm below it. Fold the rest of the thread up and press it inside. Shape a ball 2 cm across. Does it hang freely?",
     ]
+  - [
+      "Compare the gaps",
+      "Start with no book. ⏳ Wait until the thread is still. Look straight from the front. Hold the ruler level with zero at the wall. Read the number at the thread below the straw, then just above the ball. Do not touch the thread. Which number is bigger?",
+    ]
+  - [
+      "Slide in the book",
+      "Start on the left, for example. Lift the edge of the house and slide the book in up to the mark. Lower the house slowly. Wait and compare the gaps again. Then pull the book out and prop the other edge the same way. House slipping? Stop.",
+    ]
+checks:
+  - ["The ball lies on the table", "Take the clay off. Wrap it round the thread again, 11 cm below the straw."]
+  - ["The ball leans on the wall", "Move the knot back to the end of the straw and tape over it."]

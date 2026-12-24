@@ -1,23 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="245" height="50" viewBox="0 0 245 50">
-  <g fill="#eaf3f2">
-    <rect x="1" y="1" width="79" height="48" rx="5"/>
-    <rect x="83" y="1" width="79" height="48" rx="5"/>
-    <rect x="165" y="1" width="79" height="48" rx="5"/>
-  </g>
-  <g fill="#1b5b79">
-    <path d="M7 23H22V18L31 25L22 32V27H7Z"/>
-    <path d="M89 23H104V18L113 25L104 32V27H89Z"/>
-    <path d="M171 23H186V18L195 25L186 32V27H171Z"/>
-  </g>
-  <g stroke="#829dae" stroke-width="1.5" stroke-dasharray="3 3">
-    <path d="M34 25H75M116 25H157M198 25H239"/>
-  </g>
-  <g fill="none" stroke="#217b66" stroke-width="4" stroke-linecap="round">
-    <path d="M38 25H72M120 20.45L154 29.55M202 29.55L236 20.45"/>
-  </g>
-  <g fill="#ea9b4e" stroke="#94511f" stroke-width="1.2">
-    <circle cx="38" cy="25" r="3.6"/>
-    <circle cx="120" cy="20.45" r="3.6"/>
-    <circle cx="202" cy="29.55" r="3.6"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 50" stroke-linecap="round" stroke-linejoin="round">
+  <title>Air passes a level wing and bends along a tilted one</title>
+  <rect x="1" y="1" width="79" height="48" rx="5" fill="#EFF6F9"/>
+  <rect x="7" y="12" width="3.5" height="26" rx="0.6" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M31.0 25.0L61.0 25.0" fill="none" stroke="#8A5A12" stroke-width="4.6"/><path d="M31.0 25.0L61.0 25.0" fill="none" stroke="#FAC151" stroke-width="2.4"/>
+  <path d="M15 16H32Q48 16 68 16" fill="none" stroke="#066E69" stroke-width="2.2"/>
+  <path d="M63.0 12.6L68.0 16.0L63.0 19.4" fill="none" stroke="#066E69" stroke-width="2.2"/>
+  <path d="M15 34H32Q48 34 68 34" fill="none" stroke="#066E69" stroke-width="2.2"/>
+  <path d="M63.0 30.6L68.0 34.0L63.0 37.4" fill="none" stroke="#066E69" stroke-width="2.2"/>
+  <rect x="83" y="1" width="79" height="48" rx="5" fill="#EFF6F9"/>
+  <rect x="89" y="12" width="3.5" height="26" rx="0.6" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M113.4 21.4L142.6 28.6" fill="none" stroke="#8A5A12" stroke-width="4.6"/><path d="M113.4 21.4L142.6 28.6" fill="none" stroke="#FAC151" stroke-width="2.4"/>
+  <path d="M97 34H114Q130 34.5 150 43" fill="none" stroke="#066E69" stroke-width="2.2"/>
+  <path d="M146.8 37.9L150.0 43.0L144.1 44.2" fill="none" stroke="#066E69" stroke-width="2.2"/>
+  <rect x="165" y="1" width="79" height="48" rx="5" fill="#EFF6F9"/>
+  <rect x="171" y="12" width="3.5" height="26" rx="0.6" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M195.4 28.6L224.6 21.4" fill="none" stroke="#8A5A12" stroke-width="4.6"/><path d="M195.4 28.6L224.6 21.4" fill="none" stroke="#FAC151" stroke-width="2.4"/>
+  <path d="M179 16H196Q212 15.5 232 7" fill="none" stroke="#066E69" stroke-width="2.2"/>
+  <path d="M226.1 5.8L232.0 7.0L228.8 12.1" fill="none" stroke="#066E69" stroke-width="2.2"/>
 </svg>

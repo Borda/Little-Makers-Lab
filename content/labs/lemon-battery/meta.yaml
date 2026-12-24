@@ -1,14 +1,17 @@
-version: v3.0
+version: v4.0
 model: lemon-battery
 views:
-  preview: { position: [1, -74, 42], target: [-3.5, 0, 5], lens: 54, size: [1440, 880] }
-  lab: { position: [0, -76, 36], target: [-3.5, 0, 5], lens: 55, size: [1440, 760] }
+  preview: { position: [1, -74, 42], target: [0, 0, 5], lens: 54, size: [1440, 880] }
+  lab: { position: [0, -76, 36], target: [0, 0, 5], lens: 58, size: [1440, 760] }
 minutes: 40
-age: 8–12
+age: 10–12
+next: solar-electricity
 difficulty: challenging
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 1 · 2 · 3 · 4
+caption: 2 · 3 · 4
 comparison: drawings/counts.svg
-craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

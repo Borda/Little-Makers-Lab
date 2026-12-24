@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: focus-box-camera
 views:
-  preview: { position: [70, -125, 52], target: [-25, 0, 18], lens: 35, size: [1440, 880] }
-  lab: { position: [70, -125, 48], target: [-25, 0, 18], lens: 36, size: [1440, 760] }
+  preview: { position: [-48, -138, 46], target: [-36, 0, 6], lens: 30, size: [1440, 880] }
+  lab: { position: [-48, -138, 42], target: [-36, 0, 4], lens: 30, size: [1440, 700] }
 minutes: 45
 age: 10–12
+next: arrow-behind-glass
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 m
 comparison: drawings/distances.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,27 +1,63 @@
 title: Řetízek přes okraj
-question: 🔮 Odhadni – Jak se změní oblouk řetízku, když pod něj dáš misku výš?
+question: 🔮 Odhadni – Kudy poběží řetízek z dózy, když jeho konec spadne dolů?
 materials:
-  - item: 🟨 Páska
-  - item: 📝 Papír se sítí 1 cm
+  - item: 📄 Papír A4 a 🟨 páska
+  - item: 📦 Krabice od cereálií
+    detail: asi 22 × 30 cm
+  - item: 🧷 Kolíček, 🗃️ průhledná dóza
+    detail: 12 × 12 × 6 cm
 tools:
-  - item: 🧶 Hladký kuličkový řetízek 5 m
-  - item: 🗃️ Průhledná dóza, miska a stolička
-  - item: 📏 Pravítko a telefon s kamerou
+  - item: ⚽ Hladký kuličkový řetízek 5 m
+  - item: 🥣 Miska Ø 24 cm, 🪑 stolička 25 cm
+  - item: ✏️ Tužka, 📏 pravítko a 📱 telefon
 steps:
-  - 🧑 Upevněte dózu k hraně stolu. Za ni přilep síť s nulou u okraje.
-  - 🧑 Dospělý složí řetízek bez křížení. Misku dá pod okraj na zem.
-  - 🧑 Toč z boku. Dospělý pustí konec 20 cm jen s mezerou nad miskou. Je-li třeba, vezme nižší stoličku.
-  - ✅ Z videa zapiš vrchol nad okrajem nebo 0 cm. 🧑 Zachovejte složení i start. Zkus misku na stoličce a pak zase na zemi.
-rows: [Miska, Tip (cm), Oblouk (cm)]
-variants: [Na podlaze, Na stoličce, Zpět na zem]
-reason: Padající konec tahá další kuličky ven. Při zvedání se spoje kuliček opřou o řetízek v dóze. Ten je postrčí vzhůru. Podobně tě pevná zem postrčí vzhůru při odrazu.
-help: Držte a ukládejte řetízek. Dítě natáčí z odstupu. Při zachycení nebo pohybu dózy pokus ukončete. Řetízek držte mimo dosah malých dětí.
+  - Přilep papír na krabici, postav ji za dózu a označ okraj jako 0. Výš rýsuj čáry po 2 cm. 🧑 Dospělý obojí přilepí na kraj.
+  - Ulož řetízek do dózy v kolečkách. Konec 20 cm dej přes okraj a přicvakni kolíčkem. Pod něj postav misku.
+  - Stoupni si krok od stolu. Ve výšce okraje natáčej zpomalené video. 🧑 Dospělý na tři sundá kolíček.
+  - ✅ Zastav video, když je řetízek nejvýš. Zapiš centimetry nad nulou, nebo 0. Zkus stejně misku na stoličce a znovu na zemi.
+rows: [Miska, Můj tip (cm), Nejvýš (cm)]
+variants: [Na zemi, Na stoličce, Znovu na zemi]
+reason: Visící řetízek tahá další kuličky. Zvedaný kousek se opře o ty pod sebou a ony ho postrčí. Nad stoličkou visí kratší kus, táhne slaběji. Vyšel ti tip? Vyskoč! Postrčí tě zem.
+help: Kolíček sundávejte vy, dítě stojí krok od stolu. Když se řetízek zasekne nebo se dóza pohne, pokus ukončete. Řetízek patří mimo dosah malých dětí.
 challenges:
-  - "Vyber snímek vrcholu."
-  - "O kolik cm se liší vrcholy?"
-  - "Tipni rozdíl pro stoličku. 🧑 Stejný start. Změř dva vrcholy."
+  child: O kolik centimetrů se liší výška s miskou na zemi a na stoličce?
+  teen: Ulož řetízek v řadách místo koleček. Tipni, co to změní, a změř to.
+easier: Natoč jen jeden start. Mladší pomocník odpočítá tři, dva, jedna.
+next: Jak zatáhneš šňůrkou za roh a zvedneš závoru?
 how: 🛠️ Připrav dráhu
-why: 💡 Pochop oblouk
-test: "🧪 Vyber záběr oblouku"
+why: 💡 Co řetízek postrčí?
+test: 🧪 Změř nejvyšší bod
 improve: 🚀 Zkus víc
 gap: Konec při startu
+construction:
+  - [
+      "Přilep papír",
+      "Polož krabici na stůl. Přilož papír tak, aby jeho spodní okraj ležel přesně na spodní hraně krabice. Přilep všechny čtyři rohy. Drží papír rovně?",
+    ]
+  - [
+      "Označ okraj dózy",
+      "Postav krabici papírem k sobě. Těsně před ni dej dózu. Tužkou udělej na papíře čáru přesně ve výšce okraje dózy. Tohle bude nula.",
+    ]
+  - [
+      "Narýsuj čáry",
+      "Krabici zase polož. Od nuly nahoru udělej čáru po každých 2 cm. K čarám připiš 0, 10 a 20. Je mezi nulou a desítkou pět mezer?",
+    ]
+  - [
+      "Přilep dózu a krabici",
+      "🧑 Dospělý postaví dózu tak, aby o 1 cm přečnívala přes hranu stolu. Krabici dá těsně za ni a obojí přilepí. Lehce do dózy šťouchni. Drží?",
+    ]
+  - [
+      "Ulož řetízek",
+      "Jeden konec polož na dno. Ukládej řetízek pomalu v kolečkách od stěny doprostřed a zpátky, vrstvu na vrstvu. Nemíchej ho. Posledních asi 30 cm nech venku.",
+    ]
+  - [
+      "Přicvakni konec",
+      "Přehoď konec přes okraj, který přečnívá přes stůl. Venku ať visí 20 cm. Kolíčkem přicvakni řetízek k okraji. Misku postav na zem přímo pod konec.",
+    ]
+  - [
+      "Natoč start",
+      "Stoupni si krok od stolu a dívej se z boku. Telefon drž ve výšce nuly. Zapni zpomalené video. 🧑 Dospělý na tři zvedne kolíček. Natáčej, dokud celý řetízek nespadne.",
+    ]
+checks:
+  - [Řetízek se zasekl, "Počkej, až se zastaví, a vysyp dózu. Rozmotej uzel a ulož řetízek znovu v kolečkách."]
+  - [Řetízek padá vedle misky, "Posuň misku pod místo, kam dopadl. Stoličku posuň stejně a pokus zopakuj."]

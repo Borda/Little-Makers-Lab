@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: satellite-track
 views:
-  preview: { position: [16, -24, 18], target: [0, -1, 3], scale: 18, size: [1440, 880] }
-  lab: { position: [16, -24, 18], target: [0, -1, 3], scale: 20, size: [1440, 720] }
+  preview: { position: [7, -28, 14], target: [2, -1, 4], scale: 21, size: [1440, 880] }
+  lab: { position: [7, -28, 14], target: [2, -1, 4], scale: 26, size: [1440, 720] }
 minutes: 35
 age: 7–12
+next: day-and-night
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 90°
-comparison: drawings/quarter-turn.svg
+caption: 2 cm
+comparison: drawings/strips.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,10 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200">
-<ellipse cx="227" cy="159" rx="164" ry="15" fill="#D9E7E8" data-map="hide"/>
-<g transform="translate(95 28) rotate(-8 92 62)" stroke="#153449" stroke-width="3">
-<rect x="0" y="0" width="188" height="121" rx="2" fill="#FFF6DD"/>
-<path d="M22 30h143v66H22Zm0 17h143m-143 16h143m-143 17h143M71 30v66m44-66v66" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A blank record sheet with a stopwatch and a pencil</title>
+  <rect x="0" y="0" width="720" height="300" rx="14" fill="#EFD9B4" stroke="none" stroke-width="0"/>
+  <rect x="50" y="24" width="357" height="252.45" rx="3" fill="#FFFFFF" stroke="#4A6273" stroke-width="3"/>
+  <path d="M92.5 58H364.5M92.5 100.5H364.5M92.5 151.5H364.5M92.5 202.5H364.5M92.5 245H364.5M92.5 58V245M182.6 58V245M272.7 58V245M364.5 58V245" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M318.6 92.25C293.90000000000003 75.35 306.90000000000003 62.349999999999994 318.6 74.05C330.3 62.349999999999994 343.3 75.35 318.6 92.25Z" fill="#F0533D" stroke="#9C2F22" stroke-width="2.6"/>
+  <g data-symbol="scene/stopwatch" transform="translate(550 26) scale(2.1 2.1)">
+<g transform="translate(-32 -5)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="28" y="5" width="8" height="6" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+<rect x="29.5" y="10" width="5" height="5" rx="0" fill="#A9BBC6" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M48 15L52 19" fill="none" stroke="#0B5A55" stroke-width="4.4"/>
+<circle cx="32" cy="37" r="22.5" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+<path d="M53.6 38A21.6 21.6 0 0 1 16 51.4A25 25 0 0 0 53.6 38Z" fill="#2E968B"/>
+<circle cx="32" cy="37" r="16.5" fill="#FFFAEF" stroke="#0B5A55" stroke-width="1.7"/>
+<path d="M32 23.5V25M45.5 37H44M32 50.5V49M18.5 37H20" fill="none" stroke="#2E968B" stroke-width="2.4"/>
+<path d="M32 37V26" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+<circle cx="32" cy="37" r="2.6" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
 </g>
-<rect x="304" y="54" width="77" height="57" rx="9" fill="#249D91" stroke="#153449" stroke-width="4"/>
-<rect x="314" y="63" width="57" height="28" rx="3" fill="#C5E6BE" stroke="#153449" stroke-width="2"/>
-<text x="343" y="84" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19" fill="#153449">0:30</text>
+<!-- end scene/stopwatch -->
+  </g>
+  <g data-symbol="scene/pencil-red" transform="translate(478 250) rotate(45) scale(2.3 2.3)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#F57D66" stroke="#9C2F22"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#F57D66"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#D95B46"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFC2B5"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#9C2F22"/>
+</g>
+</g>
+<!-- end scene/pencil-red -->
+  </g>
 </svg>

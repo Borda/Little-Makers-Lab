@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: arm-reach-map
 views:
   preview: { position: [-2, -20, 50], target: [0, 0, 0], scale: 35, size: [1440, 880] }
-  lab: { position: [-2, -21, 54], target: [0, 0, 0], scale: 35, size: [1440, 900] }
-minutes: 35
-age: 9–12
+  lab: { position: [0, -21, 54], target: [0, 0, 0], scale: 53, size: [1440, 660] }
+minutes: 40
+age: 7–12
+next: circle-centre
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 14 cm
 comparison: drawings/reach.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

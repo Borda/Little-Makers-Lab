@@ -1,19 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linejoin="round" stroke-linecap="round">
-  <path d="M10 196L36 174H364L390 196V204Q390 213 380 213H20Q10 213 10 204Z" fill="#f6baa0" stroke="#944a2d" stroke-width="3" />
-  <path d="M12 197H388" fill="none" stroke="#944a2d" stroke-width="2" />
-  <path d="M233 125V185q0 12 60 0V125Z" fill="#e1f4f8" stroke="#153C52" stroke-width="3" />
-  <ellipse cx="263" cy="125" rx="30" ry="8" fill="#f8feff" stroke="#153C52" stroke-width="2.7"/>
-  <path d="M240 136V180" fill="none" stroke="white" stroke-width="3" />
-  <path d="M80 26V86q0 12 60 0V26Z" fill="#e1f4f8" stroke="#153C52" stroke-width="3" />
-  <ellipse cx="110" cy="26" rx="30" ry="8" fill="#f8feff" stroke="#153C52" stroke-width="2.7"/>
-  <path d="M82 76V85q0 10 56 0V76Z" fill="#86d7ee" stroke="none" stroke-width="3" />
-  <ellipse cx="110" cy="76" rx="28" ry="6" fill="#b5ebf6" stroke="#3580ab" stroke-width="2"/>
-  <path d="M87 37V81" fill="none" stroke="white" stroke-width="3" />
-  <path d="M140 26H346M263 32V124M294 125H346" fill="none" stroke="#195C9D" stroke-width="2" stroke-dasharray="5 5"/>
-  <path d="M140 30V57M263 30V57M140 49H263M337 26V125M331 26H343M331 125H343" fill="none" stroke="#195C9D" stroke-width="3" />
-  <text x="202" y="77" text-anchor="middle" fill="#195C9D" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">15 cm</text>
-  <text x="337" y="156" text-anchor="middle" fill="#195C9D" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">12 cm</text>
-  <g transform="translate(58 42) rotate(-90)">
-  <path d="M-83 -3H-12V-9L2 0L-12 9V3H-83Z" fill="#087B71" stroke="white" stroke-width="1.2" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" stroke-linecap="round" stroke-linejoin="round">
+  <title>One cup on a tape mark, 2 cm of water in the other</title>
+  <path d="M112.2 140.2H371.1L392.6 176.3Q392.6 186.7 378.8 186.7H104.5Q90.7 186.7 90.7 176.3Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2.2"/>
+  <path d="M119.1 147.1H364.2L378.8 176.3H104.5Z" fill="#FFB3A3" stroke="#9C2F22" stroke-width="1.2"/>
+  <path d="M297.1 155.3L312.6 155.3L310.9 164.7L295.4 164.7Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M168.1 155.3L183.6 155.3L181.9 164.7L166.4 164.7Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <g data-role="dimension">
+    <path d="M175 200L304 200M175 194L175 206M304 194L304 206" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="239.5" y="232" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
   </g>
+  <g transform="translate(304.0 160.0) rotate(0)">
+    <path d="M-32.0 -68.8L-25.4 0A25.4 5.1 0 0 0 25.4 0L32.0 -68.8Z" fill="#E4F1F7"/>
+    <path d="M32.0 -68.8L25.4 0A25.4 5.1 0 0 1 11.4 4.5L23.0 -68.8Z" fill="#C6DBE7"/>
+    <ellipse cx="0" cy="-68.8" rx="31.99" ry="6.398" fill="#F7FBFD" stroke="#4A6273" stroke-width="2.2"/>
+    <path d="M-32.0 -68.8L-25.4 0A25.4 5.1 0 0 0 25.4 0L32.0 -68.8" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+    <path d="M-23.7 -53.7L-20.8 -27.5" fill="none" stroke="#FFFFFF" stroke-width="2.64"/>
+  </g>
+  <g transform="translate(135.4 158.0) rotate(0)">
+    <path d="M-32.0 -68.8L-25.4 0A25.4 5.1 0 0 0 25.4 0L32.0 -68.8Z" fill="#E4F1F7"/>
+    <path d="M32.0 -68.8L25.4 0A25.4 5.1 0 0 1 11.4 4.5L23.0 -68.8Z" fill="#C6DBE7"/>
+    <path d="M-24.9 -17.2L-23.4 -2.1A23.4 4.7 0 0 0 23.4 -2.1L24.9 -17.2Z" fill="#5FB4EE"/>
+    <g transform="translate(0.0 -17.2) rotate(0)"><ellipse cx="0" cy="0" rx="24.88" ry="4.975" fill="#A9D8F7" stroke="#1F4E86" stroke-width="1.2"/></g>
+    <ellipse cx="0" cy="-68.8" rx="31.99" ry="6.398" fill="#F7FBFD" stroke="#4A6273" stroke-width="2.2"/>
+    <path d="M-32.0 -68.8L-25.4 0A25.4 5.1 0 0 0 25.4 0L32.0 -68.8" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+    <path d="M-23.7 -53.7L-20.8 -27.5" fill="none" stroke="#FFFFFF" stroke-width="2.64"/>
+  </g>
+  <g data-role="dimension">
+    <path d="M89 158L89 140.8M83 158L95 158M83 140.8L95 140.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="62" y="128" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
+  </g>
+  <g data-symbol="supplies/water" transform="translate(135.44 62) scale(0.8 0.8)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="#5FB4EE"/>
+<path d="M48.5 28C52 33 52.5 36 52.5 39.5A20.5 20.5 0 0 1 16.5 53C31 58.5 49 50 48.5 28Z" fill="#3F8FD0"/>
+<path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M18.8 38Q19.3 32.5 23.5 27.5" fill="none" stroke="#CDE9FB" stroke-width="3"/>
+</g>
+</g>
+<!-- end supplies/water -->
+  </g>
+  <path d="M135.4 92L135.4 120M140.5 112.6L135.4 120L130.4 112.6" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

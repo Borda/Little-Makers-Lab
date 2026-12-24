@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: siphon-flow
 views:
   preview: { position: [-5, -55, 33], target: [0, 0, 8], scale: 45, size: [1440, 880] }
   lab: { position: [-4, -57, 28], target: [0, 0, 8], scale: 54, size: [1440, 700] }
 minutes: 25
 age: 7–12
+next: archimedes-screw
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 3 cm
 comparison: drawings/inlet.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

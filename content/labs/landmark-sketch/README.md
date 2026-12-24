@@ -1,14 +1,16 @@
 # ⛰️ Mountain peak silhouettes
 
-Use a clear indoor table and 20 × 20 cm scrap cardboard. Mark the near side 1, the right side 2 and the far side 3. Shape three hills from modelling clay or crumpled foil with approximately 4–5 cm wide bases. Place the 4 cm hill about 5 cm from the left edge and 3 cm from the front. Place the 8 cm hill about 5 cm from both the front and right edges. Place the 6 cm hill about 5 cm inside the far edge and centred. The same peaks stay in place for all drawings. Estimate CZK 0 from reused supplies, or use a portion of one small pack of modelling clay. Stop if leaning to view the model becomes uncomfortable.
+Use a clear indoor table and 20 × 20 cm scrap cardboard, which an adult cuts. Write 1 by the near side, 2 by the right side and 3 by the far side. The fourth side has no number. Shape three hills from modelling clay or crumpled foil with bases 4–5 cm wide. The 4 cm hill stands 5 cm from the side without a number and 3 cm from side 1. The 8 cm hill stands 5 cm from sides 1 and 2. The 6 cm hill stands 5 cm from side 3 and 10 cm from the side without a number. Keep these distances: from side 2 the 4 cm and 8 cm hills then lie on one line. Estimate CZK 0 from reused supplies, or use a portion of one small pack of modelling clay.
 
-Take each view from the middle of the marked edge, 20 cm away from it and about 5 cm above the tabletop. A friend secretly chooses the order and sketches all three top outlines, including any gaps between hills, on separate slips. Draw only the visible skyline, with no colours or labels to identify the peaks. Ask the other player to match each sketch to a side, then check all three and repeat in another order. Permit repeated guesses until the answer is revealed.
+The child guesses the number of visible peaks for each side, then kneels with the nose at the table edge, one eye closed. The eye is then about 5 cm above the tabletop and 20 cm from the board. Turning the board replaces walking round it, so one free table edge is enough. The child counts the peaks, draws the top outline on a slip and writes the side number on the back. A friend then matches the shuffled slips to the sides at the model. A child who plays alone matches them the next day. Stop if the neck hurts.
 
-The same collection of landmarks can give different outlines. Here the two shorter peaks separate visually when seen across the front or back. From the right, the nearest tall peak lines up with the smallest one and can hide it. Real terrain includes much more variation in size, distance and shape.
+From sides 1 and 3 all three peaks show, in reversed order. From side 2 the tall near hill can hide the smallest one. From the side without a number all three show again. For the older challenge, one place that works is behind the 8 cm hill, seen from side 1. Real terrain includes much more variation in size, distance and shape.
+
+Time: 5 minutes for the board and slips, 12 for the hills, 12 for three views and 5 for the game.
 
 ## 📐 Geometry
 
-The model checks that the three faceted meshes sit apart and fit on the base, and that their top points match the specified heights of 4, 6 and 8 cm. The base envelopes clear each other by at least 5.70 cm. In the fixed right-hand view, the nearest tall peak and far low peak have the same horizontal direction. The modeled ray to the smallest tip crosses the tall mesh only from side 2. It does not measure how easily children recognise the contours. Physical and print trials remain pending.
+The model checks that the three faceted meshes sit apart and fit on the base, and that their top points match the specified heights of 4, 6 and 8 cm. The base envelopes clear each other by at least 5.70 cm. In the fixed right-hand view, the nearest tall peak and far low peak have the same horizontal direction. The modeled ray to the smallest tip crosses the tall mesh only from side 2. It does not measure how easily children recognise the contours. The nose-to-eye height of about 5 cm is an estimate, not a measurement. Physical and print trials remain pending.
 
 ## 🔬 Checked science
 
@@ -17,6 +19,7 @@ The model checks that the three faceted meshes sit apart and fit on the base, an
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Map by landmarks*. Set the time to 35 minutes instead of 25. Redraw the illustrations in the shared style. Add a picture guide of 7 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Mountain outlines* and revise the trial instructions.
 - **v1.1** — Reword the outline title, steps and reason, and add checked-science sources on parallax.
 - **v1.0** — Introduce *Mountain peak silhouettes* with Czech and English instructions, printable illustrations and a 3D assembly model.

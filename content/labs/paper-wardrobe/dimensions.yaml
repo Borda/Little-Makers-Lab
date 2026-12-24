@@ -1,6 +1,8 @@
-# Centimetres. Cut a strip and draw the five clothes alongside it.
+# Centimetres. A grid of nine boxes starts in the corner of a sheet laid sideways.
+# The first column is the doll. Five boxes hold the clothes and one stays blank.
 width: 6
 height: 15
 garment_height: 5
-waist: 4
+columns: 3
+sheet: [29.7, 21]
 paper_thickness: 0.02

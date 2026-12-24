@@ -1,22 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img">
-<title>Calculator and polarised glasses on a marked card</title>
-
-<rect width="720" height="380" fill="#dbece8" data-map="hide"/>
-<g transform="translate(92 11) scale(2.7)">
-
-<rect x="16" y="11" width="157" height="115" rx="6" fill="#f3e5c4" stroke="#b09b75" stroke-width="2"/>
-<path d="M23 90h33m-32 0 29-29m-29 29V53" fill="none" stroke="#34536a" stroke-width="3" stroke-linecap="round"/>
-
-<rect x="61" y="13" width="70" height="111" rx="8" fill="#284353"/>
-<rect x="69" y="21" width="54" height="25" rx="3" fill="#bacba6"/>
-<text x="96" y="40" text-anchor="middle" font-family="Noto Sans" font-size="17" font-weight="700" fill="#29414b">123</text>
-<path d="M75 61h5m13 0h5m13 0h5m-41 15h5m13 0h5m13 0h5m-41 15h5m13 0h5m13 0h5m-41 15h5m13 0h5m13 0h5" stroke="#bfd0d9" stroke-width="7" stroke-linecap="round"/>
-<g transform="translate(35 -1) rotate(0 61 35)">
-
-<path d="M66 31q6-10 14 0m35 0q6-10 15 0m34 0 6 3M41 32l-7 3m12 6h111" stroke="#183333" stroke-width="4" fill="none"/>
-<rect x="41" y="22" width="40" height="26" rx="10" fill="#73918d" fill-opacity=".72" stroke="#183333" stroke-width="4"/>
-<rect x="118" y="22" width="40" height="26" rx="10" fill="#73918d" fill-opacity=".72" stroke="#183333" stroke-width="4"/>
-<path d="M81 31q18-12 37 0" fill="none" stroke="#183333" stroke-width="4"/>
-</g>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A lit calculator on a marked sheet with glasses lying beside it</title>
+  <rect data-map="hide" x="0" y="0" width="600" height="300" rx="20" fill="#CBDCE2"/>
+  <g transform="translate(300 150) scale(12.6)">
+    <rect x="-14.85" y="-10.5" width="29.7" height="21" rx="0.1" fill="#FFFFFF" stroke="#4A6273" stroke-width="0.2"/>
+    <path d="M0 -10.5V10.5M-14.85 0H14.85" fill="none" stroke="#A3B4BE" stroke-width="0.18"/>
+    <path d="M6 -10.5V-9.4M-6 -10.5V-9.4M14.85 0H13.75" fill="none" stroke="#153449" stroke-width="0.3"/>
+    <rect x="-3" y="-2" width="6" height="10" rx="0.5" fill="#33566B" stroke="#153449" stroke-width="0.2"/>
+    <rect x="-1.6" y="-0.75" width="3.2" height="1.5" rx="0.15" fill="#C9D8AE" stroke="#153449" stroke-width="0.14"/>
+    <path d="M-1.22 -0.50L-0.66 -0.50M-0.66 -0.50L-0.66 0.00M-1.22 0.00L-0.66 0.00M-1.22 0.00L-1.22 0.50M-1.22 0.50L-0.66 0.50M-0.29 -0.50L0.27 -0.50M0.27 -0.50L0.27 0.00M0.27 0.00L0.27 0.50M0.64 -0.50L0.64 0.00M0.64 0.00L1.20 0.00M1.20 -0.50L1.20 0.00M1.20 0.00L1.20 0.50" fill="none" stroke="#20333C" stroke-width="0.17"/>
+    <rect x="-2.2" y="1.7" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="-0.6" y="1.7" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="1" y="1.7" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="-2.2" y="3.2" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="-0.6" y="3.2" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="1" y="3.2" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="-2.2" y="4.7" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="-0.6" y="4.7" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="1" y="4.7" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="-2.2" y="6.2" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="-0.6" y="6.2" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <rect x="1" y="6.2" width="1.2" height="0.95" rx="0.25" fill="#D5E0E6"/>
+    <g transform="translate(8.2 5.4)">
+      <g transform="translate(0 0)">
+        <path d="M2.5 -.7Q3.2 -1.5 3.9 -.7" fill="none" stroke="#153449" stroke-width="0.55"/>
+        <path d="M-2.7 -1.3L-3.6 -1.7M9.1 -1.3L10 -1.7" fill="none" stroke="#153449" stroke-width="0.6"/>
+        <path d="M-1.8 -1.9H1.8Q2.6 -1.9 2.6 -.9Q2.6 1.9 1.3 1.9H-1.3Q-2.6 1.9 -2.6 -.9Q-2.6 -1.9 -1.8 -1.9Z" fill="#6E837F" stroke="#153449" stroke-width="0.42"/>
+        <path d="M-1.7 -1.2L-2 -.2" fill="none" stroke="#A9BBB7" stroke-width="0.2"/>
+        <path d="M4.6 -1.9H8.2Q9 -1.9 9 -.9Q9 1.9 7.7 1.9H5.1Q3.8 1.9 3.8 -.9Q3.8 -1.9 4.6 -1.9Z" fill="#6E837F" stroke="#153449" stroke-width="0.42"/>
+        <path d="M4.7 -1.2L4.4 -.2" fill="none" stroke="#A9BBB7" stroke-width="0.2"/>
+      </g>
+    </g>
+  </g>
+  <text data-role="part" x="458.76" y="133.98" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">A</text>
+  <text data-role="part" x="405.84" y="55.86" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">B</text>
+  <text data-role="part" x="189.12" y="55.86" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">C</text>
 </svg>

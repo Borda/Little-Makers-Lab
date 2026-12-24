@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="317" viewBox="0 0 600 317">
-  <g stroke="#70482d" stroke-width="2.5" stroke-linejoin="round">
-    <path d="M88 183L264 207L344 87V115L264 235L88 211Z" fill="#ad6b42"/>
-    <path d="M280 183L456 207L536 87V115L456 235L280 211Z" fill="#ad6b42"/>
-    <path d="M88 183L264 207L264 235L88 211Z" fill="#c18a56"/>
-    <path d="M280 183L456 207L456 235L280 211Z" fill="#c18a56"/>
-    <path d="M168 63L344 87L264 207L88 183Z" fill="#efcb97"/>
-    <path d="M360 63L536 87L456 207L280 183Z" fill="#e2b782"/>
-    <path d="M96 197L255 219M288 197L447 219" fill="none" stroke="#926744" stroke-width="2"/>
-  </g>
-  <g transform="matrix(22 3 -8 12 304 147)">
-    <path d="M-8 -.5H0V.5H-8ZM0 -2.5H8V-1.5H0Z" fill="#223f49"/>
-    <path d="M-8 0H0M0 -2H8" fill="none" stroke="#fff3d4" stroke-width=".11" stroke-dasharray=".46 .9"/>
-  </g>
-  <path d="M267 216L281 195" stroke="#0e3039" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 317" stroke-linecap="round" stroke-linejoin="round">
+  <title>Road broken where two boxes slide past each other</title>
+  <path d="M264.0 207.0L344.0 87.0L344.0 115.0L264.0 235.0Z" fill="#A9683C" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M88.0 183.0L264.0 207.0L264.0 235.0L88.0 211.0Z" fill="#C18A56" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M168.0 63.0L344.0 87.0L264.0 207.0L88.0 183.0Z" fill="#F2D3A0" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M132.0 117.0L308.0 141.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M128.0 123.0L304.0 147.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M124.0 129.0L300.0 153.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M255.8 179.7L278.9 182.8" fill="none" stroke="#153449" stroke-width="3.2"/>
+  <path d="M271.8 155.7L294.9 158.8" fill="none" stroke="#153449" stroke-width="3.2"/>
+  <path d="M456.0 207.0L536.0 87.0L536.0 115.0L456.0 235.0Z" fill="#A9683C" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M280.0 183.0L456.0 207.0L456.0 235.0L280.0 211.0Z" fill="#C18A56" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M360.0 63.0L536.0 87.0L456.0 207.0L280.0 183.0Z" fill="#E0AE70" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M324.0 117.0L500.0 141.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M320.0 123.0L496.0 147.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M316.0 129.0L492.0 153.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M446.0 114.0L456.4 98.4L500.4 104.4L490.0 120.0Z" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <path d="M449.8 97.5L488.0 87.0L507.0 105.3Z" fill="none" stroke="#153449" stroke-width="2.4"/>
 </svg>

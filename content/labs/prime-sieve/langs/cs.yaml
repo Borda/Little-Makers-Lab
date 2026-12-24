@@ -6,21 +6,44 @@ tools:
   - item: 📏 1 pravítko
     detail: 30 cm
   - item: ✏️ 1 tužka
-  - item: ✏️ 1 pastelka
-    alternative: tužka
+    detail: s gumou
 steps:
-  - U stolu narýsuj mřížku 20 × 20 cm s poli po 2 cm. Piš do ní 1 až 100 zleva po řádcích. Škrtni 1.
-  - Vyber mezi 2 a 100 číslo, kterému fandíš. Zapiš tip, kolik čísel zůstane po průchodu 2, po 2 a 3 a po všech čtyřech.
-  - Škrtej po dvou od 4. Pak po třech od 6, po pěti od 10 a po sedmi od 14. Zastav, když by další číslo bylo nad 100.
-  - ✅ Po každém z těch tří kroků spočítej zbývající čísla a porovnej počet s tipem.
+  - Polož papír na šířku. Od levého horního rohu narýsuj mřížku 20 × 20 cm s poli po 2 cm.
+  - Po řádcích napiš čísla 1 až 100. Škrtni 1. Zakroužkuj číslo, kterému fandíš. Do tabulky zapiš tři tipy, kolik čísel zůstane.
+  - "Průchod 2: číslo 2 nech, škrtni 4, 6, 8 až 100. Spočítej neškrtnutá čísla a zapiš počet."
+  - "Průchod 3: číslo 3 nech, škrtej po třech od 6. Znovu počítej. ✅ Pak škrtej po pěti od 10 a po sedmi od 14. Spočítej zbytek. Zůstalo tvé číslo?"
+construction:
+  - [
+      "Udělej značky",
+      "Přilož nulu pravítka k levému hornímu rohu papíru. Drž pravítko a dělej značky po 2 cm, od 2 do 20 cm. Stejné značky udělej podél dolního kraje.",
+    ]
+  - [
+      "Spoj značky",
+      "Spoj každou horní značku s dolní značkou pod ní. Pak udělej značky po 2 cm na levém kraji a na poslední svislé čáře. Spoj je 10 vodorovnými čarami.",
+    ]
+  - [
+      "Napiš čísla",
+      "Do prvního řádku napiš 1 až 10. Číslo 11 patří zase doleva, pod 1. Skonči číslem 100 v desátém řádku.",
+    ]
+  - [
+      "Skákej po třech",
+      "Počítej i škrtnutá pole. Na 6 už škrt je, tak skoč dál a škrtni 9. Na konci řádku počítej dál na dalším: 10, 11, 12. Skonči, když by skok vedl nad 100. Stejně skákej po pěti a po sedmi.",
+    ]
+checks:
+  - [
+      "Pod číslem 1 není 11",
+      "V řádku chybí pole. Spočítej svislé čáry, má jich být 10. Dorýsuj chybějící čáru a přepiš čísla.",
+    ]
+  - ["Škrtnutá je i 3", "První skok vede až z 3 na 6. Vygumuj škrt přes 3. Nech být i čísla 2, 5 a 7."]
 rows: [Hotové průchody, Můj tip, Zbývá]
 variants: ["2", "2, 3", "2, 3, 5, 7"]
-reason: Vyškrtnuté číslo se dá rozdělit do stejných řad. Sedm kamínků ne, a proto 7 zůstane. Prvočíslo má jen dva dělitele, jedničku a sebe.
-help: Pomozte s mřížkou. Při ztrátě místa napište násobky vedle a postupně je najděte.
+reason: "Ze 6 kamínků složíš stejné řady, proto 6 vypadlo. Ze 7 jeden přebývá, proto 7 zůstalo. Zbyla prvočísla: beze zbytku je dělí jen 1 a ona sama. Překvapil tě jejich počet? Ani 7 sušenek nerozdělíš rovně dvěma dětem."
+help: Celé síto zvládne dítě samo. Ztratí při skákání místo? Ať si násobky napíše vedle mřížky a hledá je popořadě.
 challenges:
-  - Ohlas, kdy skončilo tvé číslo.
-  - Který průchod nově škrtl 49? Najdi ho.
-  - Na kopii po 2 a 3 zkus 7 před 5. Tipni a porovnej počet i zbylá čísla.
+  child: Kolik čísel nově škrtl průchod 2 a kolik průchod 3? Spočítej rozdíl.
+  teen: Na druhou stranu napiš 101 až 130. Zbudou po všech průchodech jen prvočísla? Tipni a zbylá čísla zkus dělit 11.
+easier: Narýsuj jen pět řádků a hledej prvočísla do 50.
+next: Stejné řady už poznáš. Teď rozděl karty do stejných obálek a odhal neznámou.
 how: 🛠️ Připrav a použij síto
 why: 💡 Pochop prvočísla
 test: 🧪 Počítej po průchodech

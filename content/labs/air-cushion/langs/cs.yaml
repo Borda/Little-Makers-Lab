@@ -1,46 +1,66 @@
 title: Vzduchový polštář
-question: 🔮 Odhadni – Kdy CD dojede dál?
+question: 🔮 Odhadni – Kam dojede CD se zavřeným víčkem a kam s otevřeným?
 materials:
-  - item: 🥏 1 nepoškozené CD
+  - item: 💿 1 nepoškozené CD
     alternative: DVD
-  - item: 🧢 1 vytahovací uzávěr z lahve
-  - item: ➰ 1 balónek, 🟨 páska a 🟩 lepidlo
+  - item: 🧢 1 vytahovací víčko
+    detail: od pití
+  - item: 🎈 1 balónek
+    detail: aspoň na 25 cm, 🟨 páska
 tools:
-  - item: 📏 Metr nebo pravítko
-  - item: 🧑 Tavná pistole
+  - item: 🪑 Hladký stůl, 📚 2 knihy
+    detail: aspoň 1 m
+  - item: 📏 Svinovací metr, ✏️ tužka
+  - item: 🟩 Tavné lepidlo a pistole
     alternative: lepidlo na plasty
 steps:
-  - 🧑 Přilož zavřený uzávěr na otvor CD. Dospělý utěsní okraj lepidlem. Nech spoj ztuhnout podle návodu. Otvor musí zůstat volný.
-  - 🧑 Dospělý nafoukne balónek na šířku 15 cm, sevře hrdlo a nasadí ho na uzávěr.
-  - Na hladkém stole označ start. Zavři víčko, postrč CD a změř dojezd.
-  - Po otevření víčka hned postrč stejně ze startu. Zapiš cm. 🧑 Dospělý opět nafoukne balónek na 15 cm. Zkus zavřené víčko znovu.
-rows: [Víčko, Můj tip, Dojezd (cm)]
-variants: [Zavřené, Otevřené, Zavřené znovu]
-reason: Vzduch z balónku proudí otvorem pod disk a tenká vrstva ho nadzvedne. Disk se stolu skoro nedotýká, proto se o něj méně otírá a dojede dál. Stejně klouže puk na stole na vzdušný hokej.
-help: Jen vy lepte a nafukujte. Zbytky balónku ukliďte. Zastavte před hranou stolu.
+  - Postav zavřené 🧢 víčko nad otvor 🥏 CD. 🧑 Dospělý ho dokola přilepí. ⏳ Nesahej, dokud lepidlo neztuhne.
+  - Drž CD. 🧑 Dospělý nafoukne ➰ balónek na 15 cm a natáhne hrdlo na víčko.
+  - 🟨 Přilep nulu 📏 metru, to je start. Před hranu stolu dej 📚 knihy. Zlehka postrč CD. Zapiš číslo u předního okraje. Zkus to znovu.
+  - Vrať CD na start. Vytáhni špičku víčka a hned postrč stejně. Zapiš číslo.
+rows: [Víčko, Můj tip (cm), Dojezd (cm)]
+variants: [Zavřené, Zavřené znovu, Otevřené]
+reason: Vzduch z balónku fouká pod CD a nadzvedne ho. Stůl ho pak méně brzdí, a proto dojede dál. Vyšel ti tip? U vzdušného hokeje najdi dírky, které fouknou pod puk.
+help: Lepte a nafukujte jen vy. Pistole i lepidlo pálí. Prázdné i prasklé balónky hned ukliďte, hrozí udušení. Před další jízdou balónek znovu nafoukněte.
 challenges:
-  - Ohlas dojezd do cíle.
-  - O kolik cm se lišily dva dojezdy bez vzduchu?
-  - Tipni dojezd po papíře.
+  child: O kolik cm se liší obě zavřené jízdy? A o kolik ta otevřená?
+  teen: Dej na stůl papír, nebo zvol balónek 20 cm. Jak se změní dojezd?
+easier: Mladší pomocník hlídá konec dráhy a chytí CD před hranou stolu.
+next: Vzduch zvedl CD. Teď požene balónek dopředu.
 how: 🛠️ Postav vznášedlo
 why: 💡 Pochop menší tření
-test: 🧪 Vyber cíl před okrajem
+test: 🧪 Změř tři jízdy
 improve: 🚀 Vylepši pokus
-gap: Průměr disku
+gap: Průměr CD
 construction:
   - [
+      "Vyzkoušej víčko",
+      "Najdi na 🧢 víčku špičku, která se vytahuje. Zatlač ji dolů. Víčko je zavřené. Vytáhni ji nahoru. Víčko je otevřené. Víčko, které se jen odklápí, se nehodí. Nakonec špičku zase zatlač dolů.",
+    ]
+  - [
       "Srovnej otvory",
-      "Vezmi nepoškozené CD a vytahovací uzávěr. Zavřený uzávěr postav přesně doprostřed disku. Jeho otvor má být přímo nad otvorem CD.",
+      "Polož 🥏 CD na stůl potiskem nahoru. Postav zavřené víčko doprostřed, špičkou nahoru. Zakrývá otvor CD ze všech stran stejně?",
     ]
   - [
       "Utěsni okraj",
-      "🧑 Dospělý přilepí uzávěr po celém spodním obvodu. Nechte spoj ztuhnout podle návodu. Otvor uprostřed musí zůstat volný.",
+      "🧑 Dospělý nanese 🟩 lepidlo dokola kolem víčka, bez mezery. Horkého lepidla se nedotýkej. ⏳ Počkej, až vychladne a ztuhne. Pak CD otoč. Je otvor zespodu čistý, bez lepidla?",
     ]
   - [
-      "Nasaď nafouknutý balónek",
-      "🧑 Dospělý nafoukne balónek na šířku 15 cm a sevře hrdlo. Pak hrdlo navlékne přes náustek zavřeného uzávěru. Balónek se nezavazuje.",
+      "Nasaď balónek",
+      "Drž CD na stole a dívej se, jestli je špička dole. 🧑 Dospělý nafoukne ➰ balónek na šířku 15 cm a sevře hrdlo. Pak ho natáhne přes špičku víčka a pustí. Uzel nedělá. Zůstává balónek stejně velký?",
     ]
   - [
-      "Připrav start",
-      "Polož CD na hladký stůl a označ start páskou vedle něj. Zkontroluj, že uzávěr je zavřený a balónek drží. Před hranou stolu nech prostor k zastavení. V dalším kole přilep na stůl papír. Vrať CD na start. Víčko nech ve stejné poloze. Přeměř dojezd se stejně nafouknutým balónkem.",
+      "Připrav dráhu",
+      "Natáhni 📏 metr podél stolu. Jeho začátek přilep 🟨 páskou. Nula je start. Na druhý konec dráhy polož před hranu stolu 📚 knihy. Zastaví CD, aby nespadlo. Postav CD vedle metru tak, aby jeho přední okraj byl u nuly.",
     ]
+  - [
+      "Postrč a přečti",
+      "Víčko je zavřené. Zlehka postrč zadní okraj CD jedním prstem. Počkej, až CD zastaví. Skloň se a přečti číslo u předního okraje. Zapiš ho. Dojede až ke knihám? Zkus to znovu slaběji. Vrať CD na start a jeď ještě jednou stejně.",
+    ]
+  - [
+      "Otevři a postrč",
+      "Jednou rukou drž CD u startu. Druhou rukou chyť špičku přes hrdlo balónku a vytáhni ji nahoru. Syčí to? Hned postrč stejně zlehka jako předtím. Až CD zastaví, přečti číslo. Dojede ke knihám? Zapiš „až ke knihám“.",
+    ]
+checks:
+  - [Vzduch syčí kolem víčka, "🧑 Dospělý sundá balónek a doplní lepidlo do mezery. Počkej, až ztuhne."]
+  - [Balónek se naklání a CD drhne, "Narovnej hrdlo. Balónek má stát nad středem CD."]

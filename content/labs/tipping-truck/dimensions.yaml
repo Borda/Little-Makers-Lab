@@ -1,9 +1,12 @@
 # Centimetres except tray angles, which are in degrees from level.
 base: [20, 8, 4]
-tray: [15, 8, 2.4]
-cab: [4, 7, 3]
-wheel_diameter: 3
+tray: [15, 8, 1.6]
+cab: [4, 7, 4.5]
+wheel_diameter: 3.5
 card: 0.15
 load: [5, 2.5, 1]
-marker: 7.5
+start_line: 5
+coin: [2.4, 0.2]
+gauge: [2, 16]
 angles: [0, 15, 30, 45]
+opening_angle: 15

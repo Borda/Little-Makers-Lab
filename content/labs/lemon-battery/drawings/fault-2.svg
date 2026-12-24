@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" stroke-linecap="round" stroke-linejoin="round">
+  <title>The two clips on the LED legs touch each other</title>
+  <path d="M300.0 88.5L175.3 79.8" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <path d="M300.0 101.5L160.3 111.3" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <path d="M300.0 82.5H330.0A12.5 12.5 0 0 1 330.0 107.5H300.0Z" fill="#EE6A50" stroke="#9C2F22" stroke-width="2.5"/>
+  <rect x="295" y="79" width="7" height="32" rx="1" fill="#EE6A50" stroke="#9C2F22" stroke-width="2.5"/>
+  <path d="M97.3 82.0C60.0 82.0 30.0 40.0 8.0 30.0" fill="none" stroke="#4B5761" stroke-width="3.6"/>
+  <g transform="translate(175.3 83) rotate(180)">
+    <path d="M-7.5 -5.9L30.0 -10.8V10.8L-7.5 5.9Z" fill="#D3DCE1" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-7.5 0H30.0" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+    <rect x="30" y="-12.42" width="48" height="24.84" rx="6.48" fill="#4B5761" stroke="#153449" stroke-width="2"/>
+  </g>
+  <path d="M82.3 108.0C50.0 108.0 30.0 150.0 8.0 165.0" fill="none" stroke="#DB4B33" stroke-width="3.6"/>
+  <g transform="translate(160.3 108) rotate(180)">
+    <path d="M-7.5 -5.9L30.0 -10.8V10.8L-7.5 5.9Z" fill="#D3DCE1" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-7.5 0H30.0" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+    <rect x="30" y="-12.42" width="48" height="24.84" rx="6.48" fill="#DB4B33" stroke="#9C2F22" stroke-width="2"/>
+  </g>
+</svg>

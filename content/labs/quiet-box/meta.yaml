@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: quiet-box
 views:
-  preview: { position: [11, -57, 78], target: [0, 0, 4], scale: 70, size: [1440, 650] }
-  lab: { position: [11, -57, 78], target: [0, 0, 4], scale: 70, size: [1440, 650] }
+  preview: { position: [11, -57, 78], target: [2, 9, 2], scale: 74, size: [1440, 800] }
+  lab: { position: [11, -57, 78], target: [2, 9, 2], scale: 74, size: [1440, 760] }
 minutes: 15
 age: 4–12
+next: paper-amplifier
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 30 cm
 comparison: drawings/box-tests.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

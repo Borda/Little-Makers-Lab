@@ -3,7 +3,9 @@ bowl_radius: 7
 bowl_height: 7
 wall: 0.18
 water_depth: 3
-dip_depths: [1.15, 0.45, 0]
+dip_depths: [0, 0.45, 1.15]
 spoon_length: 17
 spoon_width: 2.8
 tray: [31, 22]
+paper: [21, 11.8] # A4 folded in half, with the foot bent off
+paper_foot: 3

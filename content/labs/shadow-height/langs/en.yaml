@@ -1,29 +1,52 @@
 title: Measuring height with a shadow
-question: 🔮 Predict – How tall is the tree based on its shadow?
+question: 🔮 Predict – How many metres tall is a tree whose top nobody can reach?
 materials:
-  - item: 📄 Paper for notes
-  - item: 🧶 String longer than the stick’s shadow
+  - item: 🧶 String
+    detail: 4 m
+  - item: 🧷 Clothes peg
+  - item: 🪨 10 small stones
 tools:
-  - item: 📏 Tape measure
-    alternative: long measuring tape
   - item: 🪵 Straight stick
-    detail: 1 m
-  - item: ✏️ Pencil
+    detail: 1 m
+  - item: 📏 Tape measure
+    alternative: long tape
+  - item: 📄 Paper and ✏️ pencil
 steps:
-  - 🧑 Pick a straight tree on level ground with an adult. Show its shadow tip. Guess its height.
-  - 🧑 An adult holds the stick upright by the tree’s shadow.
-  - 📏 Measure both shadows, base to tip. Note the lengths. Mark the stick’s shadow length from the string end with a knot.
-  - Start with the string end at the tree base. Move it to each knot position until you reach the shadow tip. ✅ Count 1 m of height per whole length. Estimate any fraction. Measure both shadows twice more.
-rows: [Trial, Shadows (m), Height (m)]
-variants: [First, Second, Third]
-reason: The Sun shines at the same slant. The tree is as many times taller as its shadow is longer.
-help: Check rules and weather. Never look at the Sun. No shadow? Try the diagram.
+  - 🧑 With an adult, find a pointed tree on level ground. Guess its height. Do not look at the Sun.
+  - 🧑 An adult holds the stick upright. Stretch string from its foot to the shadow tip. Clip on a 🧷 peg.
+  - Now stretch the string from the tree’s foot along its shadow. Put a 🪨 stone at the peg.
+  - Move the start of the string to the stone. Repeat up to the shadow tip. ✅ A stone is 1 m of height. Measure the tree again, then your object.
+rows: [Object, My guess (m), Height (m)]
+variants: [Tree, Tree again, My object]
+reason: The Sun is so far away that it shines on stick and tree at the same slant. So each metre of height casts an equally long piece of shadow. Stones mark each piece. Good guess? Try your house.
+help: Check rules and weather. Choose a tree up to 10 m. Do not look at the Sun. No shadows? Wait for a clear day.
+easier: A younger helper puts down the stones and counts them aloud.
+next: A shadow sized a tree. Will a bedroom fit on paper?
 challenges:
-  - Show the shadow tips.
-  - How many metres off was your guess?
-  - Guess the height later. Use the same stick. Compare estimates.
+  child: Measure an adult by shadow, then by tape. How far apart are the results?
+  teen: Guess what 2 hours will change – stick shadow or stone count? Test it.
+construction:
+  - [
+      "Find the shadow tip",
+      "Choose a tree whose whole shadow lies on level ground. Point to where the shadow ends. The shadow of the treetop falls there. Guess the tree’s height and write it down.",
+    ]
+  - [
+      "Measure the stick’s shadow",
+      "Check with the tape measure that the stick is 1 m long. 🧑 An adult holds it upright on the ground. Hold the start of the string at its foot. Clip the peg exactly at the shadow tip.",
+    ]
+  - [
+      "Put down the first stone",
+      "Go to the tree straight away, the shadows are moving. Hold the start of the string at the tree’s foot. Stretch it along the middle of the shadow. Put a stone at the peg.",
+    ]
+  - [
+      "Move the string along",
+      "Move the start to the last stone. Put another at the peg. Stop at the shadow tip. Count the stones and note the height. Is half a piece left over? Add half a metre.",
+    ]
+checks:
+  - ["The shadow climbs a wall", "The stones would miscount. Find a tree with its whole shadow on level ground."]
+  - ["The string is wavy", "Stretch it straight along the middle of the shadow and place the stone again."]
 how: 🛠️ Set up to measure
-why: 💡 Understand the ratio
-test: 🧪 Measure both shadows
+why: 💡 Understand the shadow
+test: 🧪 Measure tree and object
 improve: 🚀 Refine your estimate
 gap: Height of stick

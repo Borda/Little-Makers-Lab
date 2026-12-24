@@ -1,46 +1,65 @@
 title: Dark and light paper
-question: 🔮 Predict – Which is warmer underneath in sunlight?
+question: 🔮 Predict – Which roof will stay cooler in the sun, black or white?
 materials:
-  - item: 📄 Black and white paper
-    detail: 10 × 10 cm, equal thickness
+  - item: 📄 Black, white and coloured paper
+    detail: equally thick
   - item: 📦 Cardboard
-    detail: about 24 × 18 cm
+    detail: about 24 × 18 cm
   - item: 🟨 Tape
 tools:
   - item: 🌡️ 2 matching probe thermometers
   - item: 🕒 Stopwatch
+  - item: ✂️ Scissors, ruler and pencil
 steps:
-  - 🧑 Tape both papers side by side. Set sensors below the centres. Pick the cooler roof.
-  - 🧑 Wait for matching readings in shade. Move the card into sun behind a window. Start timing.
-  - If sunlight is even, record both readings at 4 min. Keep your shadow off the papers.
-  - 🧑 Wait in shade for equal readings. Repeat twice. ✅ Was your guess right?
+  - Cut a black and a white 10 × 10 cm square. Tape only their top corners, side by side, to the card.
+  - 🧑 With an adult, slide the probes under the papers, tips central.
+  - Leave the card in shade until both readings match.
+  - Slide the card into the sun behind a closed window. Start timing. Do not shade it. Do not look at the sun. ⏳ Note both numbers after 4 min. Repeat 2× from step 3. ✅ Was your guess right?
 rows: [Trial, Black (°C), White (°C)]
 variants: ["1.", "2.", "3."]
-reason: White paper reflects more light. Black paper absorbs more and warms up.
-help: Help with the sensors by a closed window. Keep clear of heaters and avoid looking at the sun. Postpone if light is uneven.
+reason: Black paper absorbs more light, which warms it. White paper reflects more, so it stays cooler. A reflective roof also takes in less heat from the sun.
+help: Help with the probes by a closed window. Tips may be sharp. Keep clear of heaters and avoid looking at the sun. Uneven light? Postpone.
 challenges:
-  - Pick the cooler house roof.
-  - How many °C apart are the readings?
-  - Turn the card 180°. Guess the gap. Test as before.
-how: 🛠️ Set up the papers and sensors
-why: 💡 Understand heat
+  child: How many °C apart are the numbers? Compare all three trials.
+  teen: Swap white paper for coloured. Guess the new gap and measure it.
+easier: Leave both papers in the sun for 4 min. Touch them after an adult’s check.
+next: The sun can warm paper. Can it warm water too?
+how: 🛠️ Set up the papers and probes
+why: 💡 Understand colour and heat
 test: 🧪 Compare temperatures
-improve: 🚀 Try another test
+improve: 🚀 Improve the test
 gap: Read after
 construction:
   - [
-      "Match the squares",
-      "Lay the black and white papers on top of each other. Check that all four corners match, both sheets are equally thick and every edge is 10 cm long.",
+      "Cut equal squares",
+      "Draw a 10 × 10 cm square on the white paper and cut it out. Lay it exactly in the corner of the black paper, hold it and draw round it. Cut out the black square. Make the coloured square the same way for later.",
     ]
   - [
-      "Tape the far edges",
-      "🧑 With an adult, place the squares side by side on the board in the shade. Leave a gap between them. Tape only the two far corners of each so you can lift the near edges.",
+      "Tape the top corners",
+      "Lay the card on a table in the shade. Put the black and white squares side by side near the top edge, a finger’s width apart. Tape each one by its two top corners only. You must be able to lift the bottom edge.",
     ]
   - [
-      "Find the centres",
-      "🧑 Lift the loose edges. An adult slides matching probes underneath. Each tip goes at the centre, 5 cm from the near edge. Leave both displays outside the squares.",
+      "Mark 5 cm",
+      "🧑 An adult holds the thermometer. Measure 5 cm from the tip and wrap a strip of tape there. Mark the second thermometer the same way. The tape will show you when the tip is in the middle of the paper.",
     ]
   - [
-      "Lower the papers",
-      "🧑 Lower both papers onto the probes. With an adult, look from the side to check each tip touches the underside of its paper. Wait in the shade for matching readings.",
+      "Slide in the probes",
+      "Lift the bottom edge of the paper. 🧑 An adult slides the probe under the middle until the tape reaches the edge of the paper. Lay the paper back on the probe. Set up the second one the same way. The displays stay outside.",
+    ]
+  - [
+      "Wait in the shade",
+      "⏳ Leave the card in the shade for about 5 min. Read both displays. You can start when the numbers stop changing and are the same. The number in the picture is only an example.",
+    ]
+  - [
+      "Slide the card into the sun",
+      "Slide the card behind a closed window so that the sun shines on both papers equally. Start the stopwatch at once. ⏳ After 4 min read both numbers. Leave the card lying there and keep it unshaded.",
+    ]
+checks:
+  - [
+      "The numbers still differ in the shade",
+      "Wait another 5 min. If the gap stays the same, write it down. The thermometer that shows more has a head start. Take that away from its result in the sun.",
+    ]
+  - [
+      "A shadow fell on the paper",
+      "Stop the stopwatch. Remove what makes the shadow, or move the card. Put it back in the shade, wait for equal numbers and start the trial again.",
     ]

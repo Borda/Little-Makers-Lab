@@ -4,7 +4,7 @@ Purpose: Model the actual repeating strands and the single-corner pivot on the p
 Scope: Make matching screen meshes and check their overlap at each of the three named guide heights. Stage the
     first turned pose in the opening. The scene illustrates the mask overlap with solid strands and room lighting.
 Usage: Run make model mesh-waves or make render mesh-waves at the repository root.
-Outputs: Add the sheets, guide marks, white paper, worktop and lights to the scene and print measured geometry.
+Outputs: Add the sheets, tape, guide marks, white paper, worktop and lights to the scene and print measured geometry.
 Failure: Raise ValueError if the meshes lose their common pivot or expose the shared observation area.
 Used by: Standalone, chapter and book builds through the shared studio.
 """
@@ -58,11 +58,21 @@ def assemble() -> None:
     top = fixed.copy()
     top.name = "Upper rotating screen"
     bpy.context.collection.objects.link(top)
-    top.location.z += thickness + 0.001
+    tape_w, tape_l, tape_t = d["tape"]
+    # The upper mesh rests on the two strips that hold the lower one.
+    tape_z = fixed.location.z + 0.002
+    top.location.z = tape_z + tape_t + thickness + 0.001
+    tape = material("Yellow paper tape", (0.86, 0.6, 0.12), (17, 18, 19), 0.001)
+    for x in (-side / 2 + tape_w / 2, side / 2 - tape_w / 2):
+        box("Tape strip", (x, -side / 2 - tape_l / 6, tape_z + tape_t / 2), (tape_w, tape_l, tape_t), tape, 0)
+        if tape_l * 2 / 3 > paper_d / 2 + 0.9 - side / 2:
+            raise ValueError("The tape must stay on the paper")
+        if abs(x) - tape_w / 2 < d["observation_side"] / 2:
+            raise ValueError("The tape must stay outside the measured middle")
 
     if not 0 < strand < side / intervals:
         raise ValueError("The plastic strands must leave regular gaps")
-    marks = material("Graphite guide marks", (0.24, 0.27, 0.29), (10, 10, 10), 0, 0.8)
+    marks = material("Graphite guide marks", (0.05, 0.06, 0.07), (10, 10, 10), 0, 0.8)
     pad_left, pad_right = 0.8 - paper_w / 2, 0.8 + paper_w / 2
     pad_near, pad_far = -0.9 - paper_d / 2, -0.9 + paper_d / 2
     half_area = d["observation_side"] / 2
@@ -92,7 +102,7 @@ def assemble() -> None:
         box(
             "Pencil height mark",
             (side / 2 + tick_length / 2, free_corner.y, paper_t + 0.001),
-            (tick_length, 0.035, 0.002),
+            (tick_length, 0.08, 0.002),
             marks,
             0,
         )
@@ -101,6 +111,6 @@ def assemble() -> None:
     top.rotation_euler.z = -asin(drops[1] / side)
     desk = material("Soft terracotta table", (0.49, 0.27, 0.18), (12, 12, 12), 0.004)
     box("Desk", (0, 0, -1), (100, 100, 2), desk, 0.07)
-    light((-8, 5, 20), (0, 0, 0), 2050, 14)
-    light((10, -9, 15), (0, 0, 0), 900, 12)
+    light((-8, 5, 20), (0, 0, 0), 4300, 14)
+    light((10, -9, 15), (0, 0, 0), 1900, 12)
     print(f"Mesh pitch {10 * side / intervals:.2f} mm, strand width {10 * strand:.2f} mm.")

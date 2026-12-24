@@ -1,48 +1,72 @@
 title: Pipe junction
-question: 🔮 Predict – Which cup gets more if a straw is pinched?
+question: 🔮 Predict – Where will more water go when you press straw A?
 materials:
   - item: 🍼 Clean PET bottle
-    detail: 0.5 l
+    detail: 0.5 l
   - item: 🥤 2 matching bendy straws
-    detail: 15 cm each
+    detail: at least 15 cm
   - item: 🟨 Tape, 🟤 modelling clay, 💧 water
 tools:
-  - item: 🗃️ Tall sturdy box
-    detail: about 26 cm
-  - item: 🍽️ Plastic tray, 🥛 2 clear plastic cups, 150 ml each
-  - item: 🥛 Measuring jug, ✂️ scissors
+  - item: 🗃️ Sturdy box
+    detail: about 26 × 16 cm
+  - item: 📚 Heavy book, 🍽️ plastic tray, ✂️ scissors
+  - item: 🥛 2 clear plastic cups
+    detail: 150 ml
+  - item: 🫗 Measuring jug, 📏 ruler, 🖊️ marker
 steps:
-  - 🧑 An adult cuts off the top 8 cm of the bottle and tapes the edge. Unscrew the cap.
-  - Seal both straws in the neck with clay. Keep their openings clear. 🟨 Tape the funnel neck-down to the box.
-  - Aim the tips at equal height over cups A and B. Guess, pour 100 ml. When it stops, pour each cup into the jug.
-  - Record the volumes and empty the cups. Repeat with A pinched, then B pinched. 🧑 An adult pinches the straw 3 cm from the end, the same way each time. ✅ Water must flow through both.
-rows: [Straws, A (ml), B (ml)]
-variants: [Open, A pinched, B pinched]
-reason: A pinched straw is narrower, so less water gets through. Water from the funnel takes the easier path, so more drains through the other straw. House pipes split water the same way.
-help: Help with the water. Steady the box on the tray. If it leaks, stop and dry the table.
+  - Mark the bottle 8 cm from the neck opening. 🧑 An adult cuts off the top and tapes the edge. Seal two 15 cm straws into the neck with clay.
+  - 🟨 Tape the funnel neck-down to the box with the book in it. Stand cups A and B under the straws.
+  - Leave the straws open. Pour 100 ml. When it stops, measure both depths in mm. ✅ Are they similar?
+  - Empty the cups. Guess. Press A half flat at its mark. Pour 100 ml. When it stops, measure. Then press B.
+rows: [Straws, A (mm), B (mm)]
+variants: [Open, A pressed, B pressed]
+reason: A pressed straw is narrower, so less water flows through it. More leaves by the other. Was your guess right? A tap narrows the water’s path too. Slowly close one and watch.
+help: Help with the water. If it leaks, stop and wipe it up.
 challenges:
-  - Show where the stream split.
-  - How many ml ahead was the fuller cup?
-  - Predict the change in B.
+  child: Press A harder. By how many mm does the water in B change?
+  teen: Press both equally; an adult pours. How does the water split?
+easier: A younger helper names the cups and points to the fuller one.
+next: Water chose the freer straw. Now send it down a string!
 how: 🛠️ Build a junction
 why: 💡 Understand the split
 test: 🧪 Which cup are you backing?
-improve: 🚀 Improve the test
+improve: 🚀 Improve the junction
 gap: One dose of water
 construction:
   - [
       "Prepare the funnel",
-      "🧑 An adult cuts the top 8 cm off a clean plastic bottle and tapes the cut edge. Unscrew the cap; turn the neck down, wide opening up.",
+      "Unscrew the cap. Measure 8 cm down from the neck opening and draw a line around the bottle with a permanent marker. 🧑 An adult cuts the bottle along the line and covers the sharp edge with tape. Turn the top neck-down. You have a funnel.",
+    ]
+  - [
+      "Trim the straws",
+      "Lay the straws side by side. Measure from the end nearer the bend. ✂️ Cut both to 15 cm. 🖊️ Make a mark on each one, 3 cm from the cut end. That is where you will press the straw.",
     ]
   - [
       "Seal the neck",
-      "Slide two 15 cm straws side by side into the neck. Press clay around and between them. Look down the funnel: can you see both openings?",
+      "Hold the straws so they bend apart. 🟤 Wrap clay around the ends near the bends, and between the straws. Keep the openings clear. Push the plug up into the neck and smooth its edge. Look in from above. Can you see both openings?",
     ]
   - [
-      "Tape the funnel",
-      "Stand a box about 26 cm tall on the tray. Ask an adult to hold it. Tape the wide part of the funnel to the box so both straws hang down in front.",
+      "Set up the box and cups",
+      "📚 Put a book in the box so it cannot tip over. Close the box and stand it on the tray. Stick the letters A and B on the cups. Stand them right in front of the box, centres 16 cm apart.",
     ]
   - [
-      "Align the outlets",
-      "Bend each straw over the centre of a cup: left is A, right is B. From the side, check both tips are equally high above the rims. Stop if water leaks. Predict millilitres in B with A pinched harder. Empty the cups. 🧑 The adult pinches A harder at the same spot, 3 cm from the tip. Pour 100 ml. Both straws must flow. When they stop, measure the millilitres in B.",
+      "Tape up the funnel",
+      "🟨 Stick a long strip of tape across the front of the funnel. Its ends must reach the sides of the box. Lift the funnel so the straws hang 1–2 cm above the cups, at equal heights. Press down both ends of the tape.",
+    ]
+  - [
+      "Pour and measure",
+      "Leave the straws open. Pour 100 ml of water into the middle of the funnel in one go. Wait until the dripping stops. Stand the ruler beside a cup with zero at the bottom. Look from the side and note the depth in mm. Measure the other cup too. Very different? Level the straw tips and try again.",
+    ]
+  - [
+      "Press a straw",
+      "Empty the cups and put them back under the straws. Point to where there will be more water. With one hand press A half flat at its mark. With the other pour 100 ml. Keep pressing equally while the water flows. ✅ Are both running? Measure the depths. Then try it with B.",
+    ]
+checks:
+  - [
+      "Water drips from the neck",
+      "Pour the water out and dry the neck. Press the clay around the straws and between them.",
+    ]
+  - [
+      "Only one straw runs",
+      "Are you pressing too hard? Ease your fingers. If not, pull out the plug and clear the blocked opening.",
     ]

@@ -1,9 +1,11 @@
 # Centimetres. Measure inside the tube and along the lined portion only.
 tube_sheet_width: 13
 overlap: 1
-tube_length: 6
-strip_width: 20
-strip_height: 5
+tube_length: 5
+strip_width: 18
+strip_height: 6
 fold_depth: 1
+first_fold: 5 # start edge to the first line, longer than the tail that overlaps
+fold_spacing: 6 # first line of one fold to the first line of the next
 fold_counts: [0, 1, 2]
 paper_wall: 0.035

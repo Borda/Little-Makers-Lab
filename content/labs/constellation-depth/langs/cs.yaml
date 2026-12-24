@@ -1,25 +1,27 @@
 title: Hvězdy v různých vzdálenostech
-question: 🔮 Odhadni – Co uvidíš z boku?
+question: 🔮 Odhadni – Jak se souhvězdí promění, když posuneš hlavu?
 materials:
-  - item: 📦 Lepenka 38 × 22 cm a 🟨 páska
-  - item: 🧻 4 ruličky od toaletního papíru
-  - item: 📄 5 papírů 6 × 6 cm a 🧶 5 nití
+  - item: 📦 Lepenka 38 × 22 cm a 🧻 4 WC ruličky
+  - item: 📄 5 barevných papírů 6 × 6 cm (bílé vybarvi)
+  - item: 🧶 5 nití po 10 cm a 🟨 papírová páska 2 m
 tools:
-  - item: ✏️ Tužka a ✂️ nůžky
+  - item: ✏️ Tužka a 🌈 pastelky
+  - item: ✂️ Nůžky
   - item: 📏 Pravítko 30 cm
 steps:
-  - ✏️ Na lepenku nakresli čáry 4, 10 a 16 cm od hrany. Označ pět míst podle obrázku. 🧑 Dospělý v nich propíchne dírky.
-  - 🧻 Postav 4 ruličky do rohů obdélníku 33 × 10 cm. Polož na ně lepenku měřenou hranou k sobě.
-  - 📄 Zmačkej papír kolem 🧶 nitě 15 cm, provlékni ji dírkou. Řada 4 visí 6 cm pod lepenkou, ostatní 2 cm. 🟨 Přilep.
-  - 🟨 Přilep pásku 30 cm před lepenku. Označ střed a 20 cm vlevo i vpravo. Lehni si bradou na každou značku. Zapiš barvy zleva. Vyber tvar souhvězdí.
-rows: [Pohled, Můj tip, Pořadí barev]
+  - ✏️ Na lepenku nakresli čáry 4, 10 a 16 cm od hrany. 🌈 Podle stavby přidej pět teček.
+  - 📄 Zmačkej papíry kolem nití. 🟨 Přilep nitě k tečkám. U zelené a žluté nech 6 cm, jinde 2 cm.
+  - 🧻 Na konce čar 4 a 16 cm přilep ruličky. Otoč model na nohy.
+  - 🟨 30 cm před model přilep pásku se třemi značkami. Lehni si bradou na střed a zapiš barvy zleva. U krajních značek zapiš tip a ověř ho.
+rows: [Značka, Můj tip, Pořadí barev]
 variants: [Střed, Vlevo, Vpravo]
-reason: Bližší hvězda uhne víc než vzdálená, proto si zleva vymění místo zelená s oranžovou. Hvězdy souhvězdí jsou také různě daleko.
-help: Dírky propichujte na podložce. Nitě a papírové kuličky mimo dosah dětí do 3 let.
+reason: Při posunu hlavy doleva uhne bližší hvězda doprava víc než vzdálená. Proto zelená předběhne oranžovou. Vyšel ti tip? Za chůze tak uhne strom před domem. I skutečné hvězdy jsou různě daleko.
+help: Vyřízněte lepenku 38 × 22 cm. Nitě a papírové kuličky mimo dosah dětí do 3 let.
 challenges:
-  - Pojmenuj souhvězdí a ukaž, odkud je vidět.
-  - Kolik hvězd při přesunu doleva změní pořadí?
-  - Tipni pořadí barev 20 cm za levou značkou. Model nech stát a dívej se stejně nízko.
+  child: Suň bradu od středu, až si první dvě kuličky vymění místo. O kolik cm se liší cesta vlevo a vpravo?
+  teen: Žlutou kuličku přelep rovně dozadu na čáru 16 cm a zkrať nit na 2 cm. Tipni pořadí zprava a ověř ho.
+easier: Zavěs jen zelenou a oranžovou. Sleduj je, když posouváš hlavu doleva.
+next: Teď uvidíš uskočit tužku, i když hlavou nehneš.
 how: 🛠️ Postav hvězdné nebe
 why: 💡 Pochop různé vzdálenosti
 test: 🧪 Podívej se ze tří míst
@@ -28,17 +30,28 @@ gap: Posun hlavy
 construction:
   - [
       "Označ lepenku",
-      "Nakresli tři čáry 4, 10 a 16 cm od dlouhé hrany (na obrázku dole). Od středu odměř pět míst podle čísel na obrázku. 🧑 Dospělý lepenku podloží a tužkou propíchne dírky. Má každá barva svou dírku?",
+      "Polož lepenku na stůl dlouhou hranou směrem k tobě. ✏️ Od této hrany nakresli čáry 4, 10 a 16 cm daleko. Přes jejich střed veď čárkovanou čáru. 🌈 Na čáru 4 cm dej zelenou a žlutou tečku, každou 5 cm od středu. Modrou dej doprostřed čáry 10 cm. Na čáru 16 cm dej oranžovou a červenou, každou 10 cm od středu. Leží jako na obrázku?",
     ]
   - [
-      "Postav nosič",
-      "Postav 4 ruličky do rohů obdélníku 33 × 10 cm. Polož na ně lepenku měřenou hranou k sobě, středem nad střed obdélníku. Přední ruličky jsou 6 cm za touto hranou. Stojí pevně?",
+      "Vyrob hvězdy",
+      "✂️ Ustřihni 5 nití po 10 cm a 5 papírových čtverců 6 × 6 cm: červený, žlutý, modrý, zelený a oranžový. Polož konec nitě doprostřed čtverce. Papír kolem něj pevně zmačkej do kuličky. 🟨 Nit ke kuličce přilep. Zvedni nit. Drží kulička?",
     ]
   - [
-      "Zavěs hvězdy",
-      "Zmačkej papír kolem konce nitě. Provlékni nit dírkou zdola nahoru. Hvězdy na čáře 4 nech viset 6 cm pod lepenkou, ostatní 2 cm. 🟨 Nit nahoře přilep. Visí všechny volně?",
+      "Přilep hvězdy",
+      "Polož každou hvězdu k tečce její barvy, kuličkou směrem k tobě. Nit natáhni rovně. Od tečky ke kuličce má být 6 cm u zelené a žluté, 2 cm u ostatních. 🟨 Nit přilep těsně za tečkou. Dlouhý konec odstřihni.",
     ]
   - [
-      "Připrav pohled",
-      "Na podlahu 30 cm před lepenku přilep pásku. 🟨 Označ střed a místa 20 cm vlevo a vpravo. Lehni si bradou na střed. Vidíš hvězdy ve tvaru W jako na obrázku?",
+      "Přilep nohy",
+      "🧻 Postav ruličky od toaletního papíru na konce čar 4 a 16 cm, těsně ke krátkým hranám. 🟨 Každou přilep dvěma kousky pásky. Nakloň lepenku. Drží všechny čtyři nohy?",
     ]
+  - [
+      "Postav model a označ místa",
+      "Otoč model na nohy na volné podlaze. Hvězdy volně visí. Lehneš si k hraně, u které visí žlutá a zelená. 📏 Od jejího středu odměř po podlaze 30 cm. 🟨 Tam přilep 56 cm pásky rovnoběžně s hranou. ✏️ Označ střed a místa 20 cm vlevo a vpravo.",
+    ]
+  - [
+      "Lehni si a dívej se",
+      "Lehni si na břicho tváří k modelu. Bradu polož na střední značku. Vidíš všech pět hvězd? Zapiš první písmena jejich barev zleva doprava. Model už neposouvej. Na další značku přesuň jen sebe.",
+    ]
+checks:
+  - ["Vidíš jen dvě hvězdy", "Díváš se moc shora a lepenka ostatní schovala. Polož bradu až na pásku."]
+  - ["Kulička leží na podlaze", "Polož model nohama nahoru. Nit přilep znovu, ať od tečky ke kuličce měří 6 cm."]

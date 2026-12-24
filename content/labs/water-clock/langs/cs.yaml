@@ -1,26 +1,30 @@
 title: Vodní hodiny
-question: 🔮 Odhadni – Která mezera bude největší?
+question: 🔮 Odhadni – Ve které ze tří minut klesne hladina nejvíc?
 materials:
-  - item: 🥛 Čirá plastová dóza
-    detail: rovná, Ø 11 × 14 cm
-  - item: 🟨 Páska, 💧 studená voda
+  - item: 🗃️ Čirá plastová dóza
+    detail: rovná, Ø 11 × 14 cm
+  - item: 🟨 Lepicí páska, 💧 studená voda
 tools:
-  - item: 🥣 Plastová mísa 2 l, pevný podstavec 10 cm
-  - item: 🛠️ Vrták 2 mm pro dospělého
-  - item: 🕒 Stopky, 📏 pravítko a 🖊️ fix
+  - item: 🥣 Plastová mísa 2 l, 🥛 kelímek, 🧽 hadřík
+  - item: ✂️ Nůžky, 📦 pevná krabice
+    detail: vysoká 10 cm
+  - item: 🛠️ Vrtačka s vrtákem 2 mm
+    detail: pro dospělého
+  - item: 🕒 Stopky, 📏 pravítko, 🖊️ lihový fix
 steps:
-  - 🧑 Dospělý udělá otvor 1 cm nade dnem. Přelep ho. Na podstavci otoč otvor k míse.
-  - Nalep svislou pásku vedle otvoru. Nalij vodu do výšky 11 cm a označ hladinu.
-  - 🧑 Dospělý odkryje otvor na tvůj signál. ⏳ Zároveň spusť stopky. Z výšky hladiny udělej čárky po 1, 2 a 3 min.
-  - 📏 Změř svislou mezeru mezi každými dvěma sousedními čárkami v mm. Porovnej s tipem.
+  - 🧑 Dospělý vyvrtá otvor 1 cm nade dnem. Přelep ho. Postav dózu na kraj krabice otvorem nad mísu.
+  - Nalep na dózu svislou pásku. Ve výšce 11 cm udělej čáru. Nalij vodu asi 1 cm nad ni.
+  - Odlep pásku z otvoru. Až hladina klesne k čáře, spusť stopky. ⏳ Po 1, 2 a 3 min označ hladinu další čárou.
+  - 📏 Změř mezery mezi sousedními čárami v mm. Porovnej je s tipem.
 rows: [Minuta, Tip (mm), Pokles (mm)]
 variants: [0–1, 1–2, 2–3]
-reason: Vyšší sloupec vody tlačí u otvoru víc, takže voda zprvu vytéká rychleji.
-help: Společně u stolu. Vyvrtejte a začistěte otvor. Pokud voda mine mísu, zastavte a utřete ji.
+reason: Vyšší sloupec vody tlačí na otvor víc, takže voda teče rychleji. Proto hladina zprvu klesá nejvíc. Vyšel ti tip? Sleduj i proud z děravého kelímku.
+help: Buďte u stolu. Vyvrtejte a začistěte otvor. Rozlitou vodu hned utřete.
 challenges:
-  - Ukaž dvojici čárek, které jsou nejblíž.
-  - O kolik mm se liší první a poslední mezera?
-  - Tipni první mezeru při 6 cm vody ode dna. Přelep otvor, doplň na 6 cm a měř další minutu.
+  child: O kolik mm se liší první a poslední mezera?
+  teen: Přelep otvor, nalij vodu. Odměř 2 min podle čar, bez stopek.
+easier: Mladší pomocník sleduje stopky a po každé minutě zavolá „teď!“.
+next: Tady voda tekla sama. Zkus ji ovládat stavidlem!
 how: 🛠️ Připrav hodiny
 why: 💡 Pochop tlak vody
 test: 🧪 Porovnej minuty
@@ -28,18 +32,30 @@ improve: 🚀 Vylepši hodiny
 gap: Průměr otvoru
 construction:
   - [
-      "Vyměř otvor",
-      "Přilož pravítko svisle k rovné stěně dózy. Udělej tečku 1 cm nad dnem. 🧑 Dospělý v tom místě vyvrtá otvor o průměru 2 mm a začistí jeho okraje.",
+      "Označ otvor",
+      "Postav dózu na stůl. Přilož k ní pravítko nulou dolů. Udělej fixem tečku 1 cm nad stolem. 🧑 Dospělý v tečce vyvrtá otvor 2 mm a začistí ho.",
     ]
   - [
       "Přelep otvor",
-      "Osuš stěnu kolem otvoru. Přilož zvenku krátký kousek pásky středem přes otvor. Přitlač ji kolem dokola. Jeden konec nech volný pro snadné odlepení.",
+      "Odstřihni 8 cm pásky. Na jednom konci přehni 1 cm na sebe. Máš ouško. Osuš dózu a přilep pásku středem přes otvor. Ouško nech volné a zbytek pevně přitlač.",
     ]
   - [
-      "Namiř výtok",
-      "Na rovný stůl dej pevný podstavec vysoký 10 cm a hned vedle něj dvoulitrovou mísu. Dózu postav na podstavec. Otoč přelepený otvor k míse nad její okraj. Směřuje dovnitř mísy?",
+      "Postav dózu k míse",
+      "Vedle krabice přisuň mísu, aby se dotýkaly. Dózu postav na kraj krabice u mísy. Otoč ji přelepeným otvorem nad mísu. Ouško míří k tobě.",
     ]
   - [
-      "Vyznač začátek",
-      "Vedle otvoru nalep svislý proužek pásky. S dospělým nalij do dózy 11 cm studené vody. Dívej se z výšky hladiny a udělej na pásce první čárku. Při úniku vody zastav.",
+      "Nakresli start",
+      "Ustřihni pásku skoro tak dlouhou, jak je dóza vysoká. Nalep ji svisle na stranu k tobě. Postav k němu pravítko nulou dolů. Ve výšce 11 cm udělej na pásce čáru.",
     ]
+  - [
+      "Nalij vodu",
+      "Nalévej vodu kelímkem. Přestaň asi 1 cm nad čárou. Je pod dózou sucho? Do tabulky zapiš tři tipy, o kolik mm hladina klesne.",
+    ]
+  - ["Pusť vodu", "Jednou rukou drž dózu. Druhou rukou táhni za ouško, až pásku odlepíš. Teče voda do mísy?"]
+  - [
+      "Měř minuty",
+      "Měj oči ve výšce hladiny. Až klesne k čáře, spusť stopky. Po 1, 2 a 3 minutách udělej novou čáru u hladiny. Stopky nech běžet. Po třetí čáře postav dózu do mísy a změř mezery.",
+    ]
+checks:
+  - ["Voda teče vedle mísy", "Zakryj otvor prstem. Přisuň mísu až ke krabici a utři stůl."]
+  - ["Pod páskou kape", "Vylij vodu do mísy. Osuš dózu a přelep otvor novou páskou."]

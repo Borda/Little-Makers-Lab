@@ -1,27 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <rect x="3" y="3" width="394" height="214" fill="#f3f8fa" stroke="none" stroke-width="2"/>
-  <rect x="44" y="16" width="110" height="184" fill="#ddaa73" stroke="#153449" stroke-width="2"/>
-  <path d="M19 43l160 0" fill="none" stroke="#986039" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M40 43l118 0.0" fill="none" stroke="#4d9b61" stroke-width="10" stroke-linejoin="round"/>
-  <rect x="25" y="21" width="8" height="44" fill="#58afd0" stroke="#153449" stroke-width="2"/>
-  <rect x="165" y="21" width="8" height="44" fill="#58afd0" stroke="#153449" stroke-width="2"/>
-  <path d="M19 173l160 14" fill="none" stroke="#986039" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M40 173l118 10.36" fill="none" stroke="#4d9b61" stroke-width="10" stroke-linejoin="round"/>
-  <rect x="25" y="151" width="8" height="44" fill="#58afd0" stroke="#153449" stroke-width="2"/>
-  <rect x="165" y="165" width="8" height="44" fill="#58afd0" stroke="#153449" stroke-width="2"/>
-  <path d="M99 43V95" fill="none" stroke="#986039" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M99 60V85" fill="none" stroke="#4d9b61" stroke-width="10" stroke-linejoin="round"/>
-  <rect x="246" y="16" width="110" height="184" fill="#ddaa73" stroke="#153449" stroke-width="2"/>
-  <path d="M221 43l160 0" fill="none" stroke="#986039" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M242 43l118 0.0" fill="none" stroke="#4d9b61" stroke-width="10" stroke-linejoin="round"/>
-  <rect x="227" y="21" width="8" height="44" fill="#58afd0" stroke="#153449" stroke-width="2"/>
-  <rect x="367" y="21" width="8" height="44" fill="#58afd0" stroke="#153449" stroke-width="2"/>
-  <path d="M221 173l160 0" fill="none" stroke="#986039" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M242 173l118 0.0" fill="none" stroke="#4d9b61" stroke-width="10" stroke-linejoin="round"/>
-  <rect x="227" y="151" width="8" height="44" fill="#58afd0" stroke="#153449" stroke-width="2"/>
-  <rect x="367" y="151" width="8" height="44" fill="#58afd0" stroke="#153449" stroke-width="2"/>
-  <path d="M301 43V95" fill="none" stroke="#986039" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M301 60V85" fill="none" stroke="#4d9b61" stroke-width="10" stroke-linejoin="round"/>
-  <path d="M181 111H217L205 99M217 111L205 123" fill="none" stroke="#1C62A4" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M50 173h107" fill="none" stroke="#b33d55" stroke-width="3" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Prop the ramp on books, tape one straight line, a start line and a cross line 30 cm from the foot</title>
+  <path d="M370.8 86.3L335.1 94.7L335.1 85.7L370.8 77.3Z" fill="#4DB8AC" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M369.8 84.5L336.1 92.5L336.1 87.5L369.8 79.5Z" fill="#FFF4DC" stroke="#0B5A55" stroke-width="1"/>
+  <path d="M294.3 56.2L335.1 94.7L335.1 85.7L294.3 47.1Z" fill="#2E968B" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M370.8 76.8L335.1 85.2L335.1 76.2L370.8 67.7Z" fill="#5FB0EA" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M369.8 75.0L336.1 83.0L336.1 77.9L369.8 70.0Z" fill="#FFF4DC" stroke="#1F4E86" stroke-width="1"/>
+  <path d="M294.3 46.6L335.1 85.2L335.1 76.2L294.3 37.6Z" fill="#3F8DCB" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M330.0 29.2L294.3 37.6L335.1 76.2L370.8 67.7Z" fill="#5FB0EA" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M345.3 79.8L219.5 128.1L219.5 126.1L345.3 77.3Z" fill="#C9975C" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M168.5 79.9L219.5 128.1L219.5 126.1L168.5 77.9Z" fill="#C9975C" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M294.3 29.1L168.5 77.9L219.5 126.1L345.3 77.3Z" fill="#F0CFA0" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M168.5 77.9L219.5 126.1L213.4 129.6L162.4 81.3Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M318.5 52.0L192.7 100.8L195.3 103.2L321.1 54.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M186.6 104.2L19.4 143.8L21.9 146.2L189.2 106.7Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M15.1 113.2L11.0 114.1L67.1 167.2L71.1 166.2Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M221.5 57.3L217.5 58.9L268.4 107.1L272.5 105.5Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.4"/>
+  <g data-role="dimension">
+    <path d="M75.21 172.5L228.2 136.3M73.83 166.6L76.59 178.3M226.8 130.5L229.5 142.1" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="163.685" y="188.385" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">30 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M376.9 92.1L376.9 72.0M370.9 92.1h12M370.9 72.0h12" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="360.914" y="122.093" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">4 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M213.9 52.79L162.9 72.58M216.1 58.39L211.7 47.2M165.1 78.17L160.7 66.99" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="148.392" y="48.6856" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">10 cm</text>
+  </g>
 </svg>

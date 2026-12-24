@@ -1,10 +1,11 @@
-version: v4.0
+version: v5.0
 model: box-periscope
 views:
-  preview: { position: [-29, -104, 49], target: [16, 0, 13], scale: 70, size: [1440, 880] }
-  lab: { position: [-28, -104, 49], target: [16, 0, 14], scale: 74, size: [1440, 760] }
+  preview: { position: [-62, -84, 46], target: [12, 0, 11.5], scale: 56, size: [1440, 880] }
+  lab: { position: [-62, -84, 44], target: [12, 0, 12], scale: 58, size: [1440, 720] }
 minutes: 35
 age: 7–12
+next: mirror-kaleidoscope
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 45°
 comparison: drawings/light-path.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

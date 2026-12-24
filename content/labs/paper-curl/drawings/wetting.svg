@@ -1,20 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="110" viewBox="0 0 330 110" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="1" y="1" width="328" height="108" rx="10" fill="#E6F3F4"/>
-  <path d="M110 12V98M220 12V98" stroke="#B8D7DB" stroke-width="2"/>
-  <!-- Side views keep the dot on the right, with blue strokes marking the brush side. -->
-  <g fill="none" stroke="#233D4A" stroke-width="6">
-    <path d="M55 23V89"/>
-    <path d="M174 23V41Q172 71 133 87"/>
-    <path d="M263 23V41Q266 72 303 87"/>
-  </g>
-  <g fill="#233D4A">
-    <circle cx="64" cy="26" r="3.5"/>
-    <circle cx="183" cy="26" r="3.5"/>
-    <circle cx="272" cy="26" r="3.5"/>
-  </g>
-  <path d="M180 48Q176 66 158 78M257 48Q260 66 278 78" fill="none" stroke="#268DB1" stroke-width="4" stroke-dasharray="4 5"/>
-  <g fill="#268DB1">
-    <path d="M195 42Q184 55 189 60Q195 66 200 60Q204 55 195 42Z"/>
-    <path d="M243 42Q231 55 237 60Q243 66 248 60Q253 55 243 42Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 96" stroke-linecap="round" stroke-linejoin="round">
+  <title>Dry strip, wet dotted face and wet plain face from the side</title>
+  <rect x="0" y="0" width="330" height="96" rx="10" fill="#EFF6F9"/>
+  <path d="M110 10V86M220 10V86" fill="none" stroke="#B8D7DB" stroke-width="2"/>
+  <g transform="translate(0 -7)">
+    <path d="M55 18V92" fill="none" stroke="#4A6273" stroke-width="8"/>
+    <path d="M55 18V92" fill="none" stroke="#EEF4F3" stroke-width="4.6"/>
+    <circle cx="60.5" cy="30" r="3.4" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <path d="M176 18V41Q174 72 133 88" fill="none" stroke="#4A6273" stroke-width="8"/>
+    <path d="M176 18V41Q174 72 133 88" fill="none" stroke="#EEF4F3" stroke-width="4.6"/>
+    <path d="M180.5 44Q177 70 146 87" fill="none" stroke="#3F8FD0" stroke-width="4"/>
+    <circle cx="181.5" cy="30" r="3.4" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <g data-symbol="supplies/water" transform="translate(196 66) scale(0.42 0.42)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="#5FB4EE"/>
+<path d="M48.5 28C52 33 52.5 36 52.5 39.5A20.5 20.5 0 0 1 16.5 53C31 58.5 49 50 48.5 28Z" fill="#3F8FD0"/>
+<path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M18.8 38Q19.3 32.5 23.5 27.5" fill="none" stroke="#CDE9FB" stroke-width="3"/>
+</g>
+</g>
+<!-- end supplies/water -->
+    </g>
+    <path d="M261 18V41Q263 72 304 88" fill="none" stroke="#4A6273" stroke-width="8"/>
+    <path d="M261 18V41Q263 72 304 88" fill="none" stroke="#EEF4F3" stroke-width="4.6"/>
+    <path d="M256.5 44Q260 70 291 87" fill="none" stroke="#3F8FD0" stroke-width="4"/>
+    <circle cx="266.5" cy="30" r="3.4" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <g data-symbol="supplies/water" transform="translate(241 66) scale(0.42 0.42)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="#5FB4EE"/>
+<path d="M48.5 28C52 33 52.5 36 52.5 39.5A20.5 20.5 0 0 1 16.5 53C31 58.5 49 50 48.5 28Z" fill="#3F8FD0"/>
+<path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M18.8 38Q19.3 32.5 23.5 27.5" fill="none" stroke="#CDE9FB" stroke-width="3"/>
+</g>
+</g>
+<!-- end supplies/water -->
+    </g>
   </g>
 </svg>

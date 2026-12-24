@@ -1,51 +1,67 @@
 title: String and spoon
-question: 🔮 Predict – Which wrap count helps?
+question: 🔮 Predict – How many wraps on the spoon make the cup easiest to hold?
 materials:
   - item: 🧶 Cotton string
     detail: 35 cm
-  - item: 🟨 Tape
-    detail: for fastening and a handle
-tools:
-  - item: 🥄 Wood spoon, round grip
-    detail: about 30 cm
-  - item: 📚 2 equal stacks of books
-    detail: about 12 cm high
+  - item: 🟨 Paper tape
+    detail: for the spoon and a handle
   - item: 🥛 Paper cup
     detail: about 6 cm high
+tools:
+  - item: 🥘 Cooking spoon
+    detail: round, about 30 cm
+  - item: 📚 2 equal stacks of books
+    detail: about 12 cm high
   - item: 🧦 Rolled sock
-  - item: 📏 Ruler
+  - item: 📏 Ruler and ✏️ pencil
 steps:
-  - 🧑 Tape the spoon across stacks 14 cm apart on a table.
-  - Tape a cup handle. Add the sock. Tie string to the handle.
-  - Hold the cup with no wrap. Then wrap once and hold it just off the table.
-  - ✅ Try 2 wraps. Rate each row 1 (easy) to 3 (hard).
+  - Put the book stacks 14 cm apart. 🧑 An adult holds the spoon across them. Tape both ends.
+  - Put the sock in the cup. Tape on an arch as a handle. Tie the string to it.
+  - Guess. With no wrap, hold the cup by its string 1 cm above the table. Count to five. Rate the effort 1 (small) to 3 (big).
+  - Wrap the spoon once. 🧑 An adult holds it. Lift the cup by hand, pull the string tight upwards and let go of the cup. Rate it. ✅ Then try 2 wraps side by side.
 rows: [Wraps, My guess, Effort]
 variants: ["0", "1", "2"]
-reason: Friction holds the string. More wraps may lower the pull, like a boat’s rope on a post.
+reason: String rubs the spoon, so friction holds part of the weight. More wraps hold more. Did you guess right? Try a chair leg.
 help: Steady the spoon. Stop if stacks shift. Keep string from necks and small children.
 challenges:
-  - "Call the parcel lift."
-  - "Compare effort at 1 and 2 wraps."
-  - "Smoother string. Try a guess at 1 wrap."
+  child: Make 3 wraps. What does the cup do when you loosen your fingers?
+  teen: Take a smoother string. Guess the effort and try 1 wrap.
+easier: A younger helper calls “Stop!” when the cup is 1 cm above the table.
+next: Wraps added friction. Can pressing add it too?
 how: 🛠️ Set up the spoon
 why: 💡 Understand friction
-test: "🧪 Call the lift"
+test: 🧪 Compare the wraps
 improve: 🚀 Improve the test
 gap: Gap between the books
 construction:
   - [
       "Line up two stacks",
-      "On a level table, make two equal stacks of books about 12 cm high. Leave 14 cm between their inside edges. Check that neither stack wobbles.",
+      "On a level table, make two equal stacks of books, each about 12 cm high. Measure 14 cm between them. Press down on each stack. Does it wobble? Restack the books.",
     ]
   - [
-      "Secure the spoon",
-      "🧑 An adult holds the spoon across the gap. Tape the handle end to the left stack and the bowl to the right one. Leave the round handle clear in the middle.",
+      "Tape the spoon",
+      "Take a plastic or metal spoon. Lay it across the gap. 🧑 An adult holds it. Tape over the end of the handle and over the wide part. Press the tape ends onto the books. The round handle stays clear in the middle.",
     ]
   - [
-      "Add a tape handle",
-      "Put the rolled sock in the cup. Arch a strip of tape over it and stick the ends to opposite sides just below the rim. Tie 35 cm of string to the centre of the handle with a double knot.",
+      "Add a handle",
+      "Put the rolled sock in the cup. Tear off 15 cm of tape. Make an arch over the sock, sticky side down. Press both ends onto the outside of the cup, opposite each other.",
     ]
   - [
-      "Wind the string",
-      "Stand the cup under the middle of the handle. Take the free end over, under and back up. 🧑 An adult holds the spoon. Lift the cup about 1 cm above the table. The stacks must stay still.",
+      "Tie the string",
+      "Pass one end of the string under the arch. Tie a knot in the middle of the arch, then one more. Lift the cup by the string. Does it hang straight? If not, move the knot.",
     ]
+  - [
+      "Wrap the handle",
+      "Stand the cup under the middle of the spoon handle. Take the free end over it and down behind it. Then bring it under, towards you and up. You now see two strands of string in front. That is 1 wrap.",
+    ]
+  - [
+      "Lift and let go",
+      "🧑 An adult holds the spoon. Lift the cup 1 cm above the table with one hand. Pull the string tight upwards with the other. Now let go of the cup and hold just the string. Do the books move? Stop and put the cup down.",
+    ]
+  - [
+      "Add a second wrap",
+      "Stand the cup on the table and loosen the string. Take it round the handle once more, right beside the first wrap. Do you see three strands in front? Those are 2 wraps. Lift and let go of the cup as before.",
+    ]
+checks:
+  - [The spoon lifts off the books, Do not pull the cup up with the string. Lift it by hand.]
+  - [The wraps cross each other, Stand the cup on the table. Lay the wraps side by side.]

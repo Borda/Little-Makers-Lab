@@ -4,7 +4,7 @@ materials:
   - item: 🧶 Hladký tenký provázek
     detail: 40 cm
   - item: 🥤 Rovné brčko
-    detail: 8 cm
+    detail: 10 cm
   - item: 📄 Bílý kancelářský papír
     detail: list A4
   - item: 🟨 Lepicí páska
@@ -13,7 +13,7 @@ tools:
     detail: 30 cm
     alternative: metr
   - item: ✂️ Nůžky
-  - item: ✏️ Pastelky
+  - item: 🌈 Pastelky
     alternative: tužka
 steps:
   - Nakresli cestující do oken šablony. Slož a slep kabinku.
@@ -25,9 +25,10 @@ variants: [10 cm, 18 cm, 26 cm]
 reason: Tíha táhne kabinku po strmější dráze silněji. Tření ji brzdí. Obojí působí i na skluzavce. Vyšel ti tip?
 help: Uvnitř držte provázek napnutý, dál od krku a batolat. Při zamotání jej hned pusťte.
 challenges:
-  - Zahlas stanici, když do ní kabinka dojede.
-  - Tipni počet dojezdů z 18 cm. Pusť kabinku třikrát.
-  - Tipni nejnižší start nad cílem. Zkoušej po 1 cm.
+  child: Tipni počet dojezdů z 18 cm. Pusť kabinku třikrát.
+  teen: Tipni nejnižší start nad cílem. Zkoušej po 1 cm.
+easier: Hotovou kabinku pošli po provázku z ruky do ruky.
+next: I prádlo jezdí po šňůře. Teď ji ale potáhneš ty.
 how: 🛠️ Postav lanovku
 why: 💡 Pochop jízdu
 test: 🧪 Vyzkoušej tři výšky
@@ -36,7 +37,7 @@ gap: Mezi značkami
 construction:
   - [
       "Vystřihni síť a nakresli cestující",
-      "Vystřihni šablonu po obrysu. Nakresli cestující do bílých oken na obou dlouhých stěnách. Dokonči je před první jízdou, ať máš pro všechny jízdy stejnou kabinku.",
+      "Vystřihni šablonu po obrysu. Nakresli cestující do bílých oken na obou dlouhých stěnách. Hlavy míří ke střeše, tedy ke středu šablony. Dokonči je před první jízdou, ať máš pro všechny jízdy stejnou kabinku.",
     ]
   - [
       "Slož kabinku",
@@ -44,7 +45,7 @@ construction:
     ]
   - [
       "Připevni brčko",
-      "Ustřihni 8 cm rovného brčka. Polož ho na čáru uprostřed střechy tak, aby na obou koncích přečnívalo o 1 cm. Přelep ho napříč dvěma pásky. Oba otvory nech volné. 💡 Rychlá verze. Přilep brčko podél delší hrany papíru 8 × 5 cm. Při všech jízdách použij stejnou kabinku.",
+      "Ustřihni 10 cm rovného brčka. Polož ho na čáru uprostřed střechy tak, aby na obou koncích přečnívalo o 1 cm. Přelep ho napříč dvěma pásky. Oba otvory nech volné. 💡 Rychlá verze. Přilep brčko podél delší hrany papíru 10 × 5 cm. Při všech jízdách použij stejnou kabinku.",
     ]
   - [
       "Připrav obě stanice",

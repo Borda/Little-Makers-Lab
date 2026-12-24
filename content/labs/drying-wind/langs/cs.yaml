@@ -1,29 +1,42 @@
 title: Schnutí ve větru
-question: 🔮 Odhadni – Která mokrá skvrna bude za 5 min menší?
+question: 🔮 Odhadni – Kolik zbude z mokrého proužku, když ho budeš 2 min ovívat?
 materials:
-  - item: 🧵 6 stejných bavlněných čtverců 5 × 5 cm
-    alternative: ze starého světlého trička
-  - item: 💧 Trocha vody pokojové teploty
+  - item: 📄 2 tmavší barevné papíry
+    detail: 10 × 15 cm
+  - item: 🟨 Papírová páska a 🧾 ubrousek
+  - item: 🥣 Miska s trochou vody
 tools:
-  - item: 🥏 2 stejné talířky a 📦 karton 15 × 15 cm
-  - item: 🧴 Kapátko
-    alternative: lžička, kapej z okraje
-  - item: 📏 Pravítko a 🕒 stopky
+  - item: 📦 Karton 15 × 15 cm
+  - item: 🖌️ Štětec
+    detail: široký asi 1 cm
+  - item: 📏 Pravítko, ✏️ tužka, 🕒 stopky, ✂️ nůžky
 steps:
-  - 🧑 Na suchém stole bez průvanu dej suché čtverce na talířky 30 cm od sebe.
-  - Kápni 2 stejně velké kapky do středu každého čtverce. Počkej 1 min, až se skvrny rozlijí.
-  - Vyber plachtu. Ovívej ji z 10 cm po dobu 5 min. Střídej se s dospělým. Miř od druhé.
-  - ✅ Změř největší šířku tmavé skvrny na obou čtvercích v mm. Úplně suchá má 0 mm. Zopakuj 2× s novými čtverci a střídej strany.
-rows: [Pokus, Bez větru (mm), Vítr (mm)]
+  - Na dva papíry narýsuj čárky. Přilep papíry na stůl bez průvanu 30 cm od sebe.
+  - Do tabulky zapiš tip pro 1. pokus. Namoč štětec a přejeď horní čárku na obou papírech. Hned na oba proužky přitiskni ubrousek.
+  - ⏳ Spusť stopky. 2 min mávej kartonem mezi papíry, 10 cm od jednoho, směrem k němu.
+  - ✅ Hned změř oba tmavé proužky. Suchý má 0 mm. Ve 2. pokusu vše i s tipem opakuj na dalších čárkách, ovívej druhý papír. Ve 3. zase první.
+rows: [Pokus, Tip / vítr (mm), Bez větru (mm)]
 variants: ["1.", "2.", "3."]
-reason: Proud vzduchu odnáší vodní páru od mokré látky a přináší suchý vzduch. Voda se proto odpařuje rychleji a skvrna se zmenší dřív. Proto prádlo na větru schne rychleji.
-help: Pomozte připravit stejné kapky. Při rozlití zastavte a osušte stůl i talíře. Pokud se látka posouvá, zvolněte.
+reason: Voda z papíru odchází jako neviditelná pára. V klidu pára zůstává blízko a brzdí další. Vítr ji odnese a přivede sušší vzduch, proto papír schne rychleji. Vyšel ti tip? Stejně schne prádlo.
+help: Předem nastříhejte karton a papíry. Rozlije se voda? Zastavte a osušte stůl.
 challenges:
-  - Ukaž mokřejší plachtu.
-  - Platí výsledek i po výměně stran?
-  - Tipni rozdíl v mm po 3 min. Zkus nový pár.
-how: 🛠️ Připrav mokré skvrny
+  child: O kolik mm se liší proužky v 1. pokusu? A ve 2.?
+  teen: Natři 4. čárky, ale vynech ubrousek. Tipni, kolik mm po 2 min ovívání zbude. Změř to.
+easier: Natři na každý papír jeden proužek. Jeden ovívej a ukaž, co se změnilo.
+next: Vítr suší papír. Umí taky chladit? Změř to!
+how: 🛠️ Připrav mokré proužky
 why: 💡 Pochop schnutí ve větru
-test: 🧪 Porovnej šířku skvrn
+test: 🧪 Porovnej délku proužků
 improve: 🚀 Vylepši zkoušku
-gap: Vzdálenost kartonu
+gap: Mezera mezi papíry
+construction:
+  - ["Narýsuj čárky", "Na každý papír narýsuj tužkou 4 čárky dlouhé 5 cm. Mezi čárkami nech místo na dva prsty."]
+  - ["Přilep papíry", "Polož papíry na stůl 30 cm od sebe. Každý přilep nahoře i dole, ať ho vítr nezvedne."]
+  - [
+      "Natři proužky",
+      "Namoč štětec a otři ho o misku. Přejeď horní čárku na jednom papíře. Pak to stejně udělej na druhém.",
+    ]
+  - [
+      "Přitiskni ubrousek",
+      "Hned přitiskni ubrousek na jeden proužek a napočítej do tří. Pak suchým místem ubrousku na druhý. Mají být tmavé, ne lesklé. Lesknou se, nebo na nich stojí kapky? Přitiskni ubrousek znovu na oba.",
+    ]

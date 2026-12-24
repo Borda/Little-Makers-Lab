@@ -1,29 +1,48 @@
 title: Gel kolem semínek
-question: 🔮 Odhadni – Kolik semínek bude mít průhledný lem?
+question: 🔮 Odhadni – Jak bude vypadat chia semínko po 15 minutách ve vodě?
 materials:
   - item: 🪴 5 chia semínek
-  - item: 💧 1 lžíce vody pokojové teploty
+  - item: 💧 15 ml vody
+    detail: pokojová teplota
   - item: 📄 1 tmavý list
 tools:
-  - item: 🥣 Mělká čirá miska s rovným dnem
-  - item: 🥄 Lžíce, 🕒 hodiny a ✏️ tužka
+  - item: 🥣 Mělká čirá miska
+    detail: rovné dno asi 7 cm
+  - item: 🥄 Polévková lžíce, 🕒 hodiny a ✏️ tužka
   - item: 🔍 Půjčená lupa
     alternative: pohled zblízka
 steps:
-  - Doma dej misku na tmavý list. Rozlož v ní 5 semínek s mezerami.
-  - Dívej se shora v bočním světle. Zapiš, kolik semínek má čirý lem, a vyber jedno do nákresu.
-  - 🧑 Popros dospělého, ať pomalu přilije lžíci vody po stěně misky. Spusť čas.
-  - Po 5 a 15 minutách znovu spočítej lemy a nakresli stejné semínko. Co se změnilo?
-rows: [Čas, Počet s lemem, Nákres]
+  - Dej misku na tmavý list k oknu, ne na přímé slunce. Vlož 5 semínek. Nepatří do pusy ani do nosu!
+  - Prohlédni jedno lupou. Nakresli ho a k němu 2 tipy.
+  - 🧑 Dospělý pomalu přilije lžíci vody po stěně misky. Plovoucí semínka zatlač držadlem lžíce ke dnu. Spusť hodiny.
+  - ⏳ Po 5 a 15 min nakresli totéž semínko. ✅ Pak na ně sáhni. Jaké je? Semínka vyhoď a umyj si ruce.
+rows: [Čas, Můj tip, Vidím]
 variants: [Za sucha, 5 min, 15 min]
-reason: Z obalu mokrého semínka se uvolní látka, která drží vodu a vytvoří čirý gel. Proto zhoustne chia pudink. Vyšel ti tip?
-help: Ověřte alergie a přilijte vodu. Semínka držte dál od úst a nosu. Při rozlití zastavte a utřete stůl.
+reason: Z obalu mokrého semínka se uvolní látka, která zachytí vodu, a tak kolem něj vznikne čirý gel. Vyšel ti tip? Tentýž gel zahustí i chia pudink. Najdeš v něm lem?
+help: Ověřte alergie a přilijte vodu. Semínka držte dál od malých dětí, úst a nosu. Lupu nenechte na slunci. Rozlitou vodu utřete.
 challenges:
-  - Ukaž, kam dorostl lem tvého semínka.
-  - Kolik lemů přibylo od 5 do 15 min?
-  - Zvětší se lem všude stejně? Srovnej nákresy téhož semínka.
+  child: Kolik semínek mělo lem po 5 min? A kolik po 15 min?
+  teen: Zkus 5 zrnek rýže nebo čočky v nové vodě. Tipni, jestli kolem nich vznikne lem.
+easier: Mladší pomocník hlídá hodiny a zavolá, kdy je čas kreslit.
+next: Semínko už vodu dostalo. Co s ní udělá šiška?
 how: 🛠️ Připrav misku
 why: 💡 Pochop průhledný lem
 test: 🧪 Sleduj změnu
 improve: 🚀 Vylepši pozorování
-gap: Vody v misce
+gap: Voda v misce
+construction:
+  - [
+      "Rozlož semínka",
+      "Polož 📄 tmavý list na stůl k oknu, kam nesvítí přímé slunce. Na něj postav misku. Jedno po druhém do ní dej 5 semínek, každé jinam. Nedávej je do pusy ani do nosu. Je kolem každého volné místo?",
+    ]
+  - [
+      "Prohlédni a nakresli",
+      "Vyber si jedno semínko a zapamatuj si jeho místo. Drž 🔍 lupu nad ním a zvedej ji, až ho uvidíš ostře. Do tabulky ho nakresli. Pak nakresli dva tipy: za 5 min a za 15 min.",
+    ]
+  - [
+      "Voda a čekání",
+      "🧑 Dospělý pomalu přilije lžíci vody po stěně misky. Leží všechna semínka na dně? Spusť hodiny. ⏳ Po 5 min a po 15 min se podívej lupou na totéž semínko a nakresli ho. Miskou nehýbej.",
+    ]
+checks:
+  - [Semínka plavou v chumlu, "Zatlač je držadlem lžíce ke dnu a posuň je od sebe."]
+  - [Kolem semínek nic nevidíš, "Je pod miskou tmavý list? Podívej se lupou i šikmo ze strany."]

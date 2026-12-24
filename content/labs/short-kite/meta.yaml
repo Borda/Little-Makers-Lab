@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: short-kite
 views:
-  preview: { position: [42, -49, 37], target: [5, 1, 1], scale: 49, size: [1440, 880] }
-  lab: { position: [36, -53.7, 38], target: [5, 0.3, 1], scale: 49, size: [1440, 760] }
-minutes: 25
+  preview: { position: [34, -52, 36], target: [1, -3.5, 2], scale: 42, size: [1440, 880] }
+  lab: { position: [34, -52, 36], target: [1, -3.5, 2], scale: 43, size: [1440, 760] }
+minutes: 35
 age: 7–12
+next: flapping-bird
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 150 cm
 comparison: drawings/tow-holes.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

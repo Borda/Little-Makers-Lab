@@ -22,6 +22,42 @@ def _bounds(obj):
     return [(min(axis), max(axis)) for axis in zip(*corners)]
 
 
+def _hold_stick(d, stick_position) -> None:
+    """Stand an adult beside the stick so that the opening shows who keeps it upright."""
+    cloth = material("Blue cotton trousers", (0.06, 0.16, 0.34), (5, 5, 5), 0.05)
+    jacket = material("Red cotton jacket", (0.55, 0.1, 0.06), (5, 5, 5), 0.05)
+    skin = material("Skin", (0.75, 0.42, 0.27), (3, 3, 3), 0.01)
+    x, y = stick_position[0] - 5, stick_position[1] + 6
+    height = d["adult"]
+    for side in (-0.75, 0.75):
+        _limb("Adult leg", (x + side, y, 0), (x + side, y, height * 0.5), 0.65, cloth)
+    bpy.ops.mesh.primitive_cone_add(
+        vertices=40, radius1=1.9, radius2=1.35, depth=height * 0.4, location=(x, y, height * 0.64)
+    )
+    bpy.context.object.name = "Adult jacket"
+    bpy.context.object.data.materials.append(jacket)
+    grip = Vector((*stick_position, d["stick"] * 0.8))
+    _limb("Adult arm", (x + 1, y - 0.8, height * 0.79), grip, 0.5, jacket)
+    _limb("Adult resting arm", (x - 1.5, y, height * 0.8), (x - 2.3, y, height * 0.5), 0.5, jacket)
+    for name, center, radius in [("Adult head", (x, y, height - 1.25), 1.25), ("Adult hand", grip, 0.65)]:
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=radius, location=center)
+        bpy.context.object.name = name
+        bpy.context.object.data.materials.append(skin)
+        bpy.ops.object.shade_smooth()
+
+
+def _limb(name, start, end, radius, finish) -> None:
+    """Join two points with a round limb."""
+    start, end = Vector(start), Vector(end)
+    bpy.ops.mesh.primitive_cylinder_add(radius=radius, depth=(end - start).length, location=(start + end) / 2)
+    limb = bpy.context.object
+    limb.name = name
+    limb.rotation_mode = "QUATERNION"
+    limb.rotation_quaternion = (end - start).to_track_quat("Z", "Y")
+    limb.data.materials.append(finish)
+    bpy.ops.object.shade_smooth()
+
+
 def assemble() -> None:
     """Check upright heights and project their tops onto the common ground."""
     d = dimensions()
@@ -65,6 +101,8 @@ def assemble() -> None:
             raise ValueError("Measured heights disagree with the model specification")
     if tree_position[1] - stick_position[1] <= d["crown_radius"] + 0.5:
         raise ValueError("Keep the full shadow lanes separate")
+
+    _hold_stick(d, stick_position)
 
     # Project each measured height onto the shared floor with parallel rays.
     for slope in d["shadow_ratios"]:

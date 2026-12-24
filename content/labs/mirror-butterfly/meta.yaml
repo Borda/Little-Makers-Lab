@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: mirror-butterfly
 views:
-  preview: { position: [-44, -15, 25], target: [-1, 0, 1.5], scale: 22, size: [1440, 880] }
-  lab: { position: [-44, -10, 25], target: [-1, 0, 1.5], scale: 23, size: [1440, 800] }
+  preview: { position: [-52, -12, 34], target: [0, -7.5, 1.5], scale: 34, size: [1440, 880] }
+  lab: { position: [-52, -12, 34], target: [0, -7.5, 1.5], scale: 34, size: [1440, 720] }
 minutes: 15
 age: 4–12
+next: spoon-mirror
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 12 cm
 comparison: drawings/positions.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

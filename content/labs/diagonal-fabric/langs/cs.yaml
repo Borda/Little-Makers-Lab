@@ -1,27 +1,30 @@
 title: Látka tažená šikmo
-question: 🔮 Odhadni – Protáhneš látku víc podél nití, nebo šikmo?
+question: 🔮 Odhadni – Kterým směrem se obličej na látce protáhne nejvíc?
 materials:
   - item: 🧵 Čtverec tkaniny 10 × 10 cm
     alternative: stará utěrka
+  - item: 📄 1 papír A4 pod látku
+  - item: 🟨 2 lepicí pásky dlouhé 5 cm
 tools:
   - item: ✂️ Nůžky pro dospělého
-  - item: ✏️ Tužka a 3 papíry
-  - item: 🟨 Lepicí páska
+  - item: 🧢 Kulaté víčko široké asi 6 cm
+  - item: 🖊️ Fix a 📏 pravítko
 steps:
-  - 🧑 Dospělý vystřihne čtverec podél nití. Míří nitě stejně jako hrany?
-  - Připrav 3 papíry. Obkresli čtverec. Tipni směr nejdelšího tvaru.
-  - Tipni tvary. Přilep páskou střed hrany. Za protější střed lehce táhni podél nití. Druhou rukou obkresli látku.
-  - ✅ Totéž napříč. Pak šikmo – přilep roh a táhni za protější. Zapiš, jestli je obrys čtverec, nebo kosočtverec.
-rows: [Tah, Tip (tvar), Obrys]
-variants: [Podél, Napříč, Šikmo]
-reason: Podél nití táhneš přímo za nitě a ty se skoro nenatáhnou, obrys zůstane čtverec. Šikmý tah čtverečky mřížky zešikmí a čtverec se protáhne v kosočtverec. Proto se šátek natáhne podél úhlopříčky.
-help: Vystřihněte čtverec podél nití. Začne se látka párat? Zastavte.
+  - 🧑 Dospělý vystřihne čtverec podél nití.
+  - Polož látku na papír. Uprostřed obkresli víčko. Do kruhu nakresli obličej. Změř šířku kruhu v mm a napiš ji na okraj látky.
+  - Odlož papír. Přilep střed jedné hrany ke stolu. Za protější hranu lehce táhni, až je látka rovná. Přilep ji. Změř kruh přes střed ve směru tahu. Uvolní se nit? Přestaň.
+  - ✅ Odlep pásky a látku uhlaď. Zkus druhé dvě hrany a pak dva protější rohy. Kdy je kruh nejdelší?
+rows: [Tah, Můj tip, Kruh (mm)]
+variants: [Hrana k hraně, Druhé dvě hrany, Roh k rohu]
+reason: Mezi hranami táhneš přímo za nitě. Ty se skoro nenatáhnou, a tak kruh drží tvar. Tah za rohy nitě nakloní a čtverečky mezi nimi se zploští. Látka se proto protáhne a zúží. Vyšel ti tip? Stejně se přes rohy natáhne šátek.
+help: Vystřihněte čtverec podél nití a ukliďte nůžky. Začne se látka párat? Zastavte.
 challenges:
-  - Najdi stopu po tahu za roh.
-  - Který obrys je delší než čtverec?
-  - Tipni délku druhé úhlopříčky. Táhni stejně.
-how: 🛠️ Obkresli a táhni
+  child: O kolik milimetrů se liší nejdelší a nejkratší kruh?
+  teen: Táhni za místo mezi rohem a středem hrany. Tipni délku kruhu a změř ji.
+easier: Nakresli na látku obličej a lehce zatáhni za rohy. Jak se tváří?
+next: Který natažený pásek skočí zpátky na svou délku?
+how: 🛠️ Nakresli a táhni
 why: 💡 Pozoruj nitě
-test: 🧪 Porovnej obrysy
+test: 🧪 Porovnej kruhy
 improve: 🚀 Zkus další směr
 gap: Strana čtverce

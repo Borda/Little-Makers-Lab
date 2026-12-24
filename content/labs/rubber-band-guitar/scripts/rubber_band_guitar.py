@@ -1,9 +1,9 @@
 """Build the open box guitar and check the three playing spans.
 
-Purpose: Give the lab a dimensioned tabletop scene of the three plucked loops.
+Purpose: Give the lab a dimensioned tabletop scene of the three plucked loops of equal width.
     Also measure the optional tin-can guitar with a twin of band B and a toilet-roll neck.
 Scope: Read the box and band dimensions in centimetres from out/geometry.json. Model the bands at rest on a rigid
-    box, with one continuous rectangular cross-section loop for each width.
+    box, with one continuous rectangular cross-section loop for each relaxed length.
     The can guitar is checked for the widest and narrowest can allowed by the printed strip and hidden from renders.
 Usage: Run make model rubber-band-guitar or make render rubber-band-guitar from the repository root.
 Outputs: Populate the Blender scene for the shared studio and report the measured playing spans and clearances.
@@ -14,6 +14,7 @@ Used by: The rubber-band-guitar model and render workflow. The scene does not ca
 """
 
 from collections.abc import Callable
+from itertools import pairwise
 from math import cos, isclose, pi, sin
 
 import bpy
@@ -25,6 +26,10 @@ from studio import box, dimensions, light, material
 MIN_NECK_GAP = 1.0
 #: Smallest part of the strip left past the window, so the child can hold the end beyond the far rim.
 MIN_STRIP_SPARE = 1.0
+#: Largest stretch of a loop, so an adult fits it without effort.
+MAX_STRETCH = 0.35
+#: Smallest difference in stretch between neighbouring loops, so the notes differ clearly.
+MIN_STRETCH_STEP = 0.05
 #: Segments round each modelled tube.
 SIDES = 64
 
@@ -221,7 +226,7 @@ def _check_can(d: dict, size: list[float], parts: tuple, band: bpy.types.Object,
         >>> _check_can(d, [8.5, 5], parts, band, 28.8)  # doctest: +SKIP
     """
     can, rim, neck = parts
-    thickness, loop = d["band_thickness"], 2 * d["relaxed_flat_length"]
+    thickness, loop = d["band_thickness"], 2 * d["relaxed_flat_lengths"][1]
     (rim_left, rim_right), _, (_, rim_top) = mesh_bounds(rim)
     (start, end), (near, far), (bottom, top) = mesh_bounds(band)
     _, (can_wall, _), (can_floor, _) = mesh_bounds(can)
@@ -297,6 +302,44 @@ def _can_guitars(d: dict, box_path: float) -> None:
             part.hide_set(True)
 
 
+def _check_stretch(d: dict) -> None:
+    """Check that the box stretches every loop, and each shorter loop clearly more than the next.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Raises:
+        ValueError: If a loop is slack, overstretched or stretched about as much as its neighbour.
+
+    Examples:
+        >>> _check_stretch({"length": 12, "height": 2.4, "relaxed_flat_lengths": [11, 12, 13]})
+        Band A: 11 cm flat, stretched by 31%
+        Band B: 12 cm flat, stretched by 20%
+        Band C: 13 cm flat, stretched by 11%
+    """
+    stretches = [(d["length"] + d["height"]) / flat - 1 for flat in d["relaxed_flat_lengths"]]
+    if min(stretches) <= 0:
+        raise ValueError("Every loop must be shorter than the wrap path")
+    if max(stretches) > MAX_STRETCH:
+        raise ValueError("A loop is stretched too far for the card's slight stretch")
+    if any(tight - loose < MIN_STRETCH_STEP for tight, loose in pairwise(stretches)):
+        raise ValueError("Neighbouring loops need clearly different stretch")
+    for label, flat, stretch in zip("ABC", d["relaxed_flat_lengths"], stretches, strict=True):
+        print(f"Band {label}: {flat:g} cm flat, stretched by {stretch:.0%}")
+
+
+def _wall_letter(label: str, x: float, y: float, z: float, ink: bpy.types.Material) -> None:
+    """Write one pencil letter on the outer face of the right end wall."""
+    curve = bpy.data.curves.new(f"Letter {label}", type="FONT")
+    curve.body, curve.size, curve.align_x = label, 1.3, "CENTER"
+    curve.offset = 0.02
+    curve.materials.append(ink)
+    letter = bpy.data.objects.new(curve.name, curve)
+    bpy.context.collection.objects.link(letter)
+    letter.location = (x, y, z)
+    letter.rotation_euler = (pi / 2, 0, pi / 2)
+
+
 def assemble() -> None:
     """Build the carton, fit each band and light the finished guitar."""
     d = dimensions()
@@ -324,11 +367,11 @@ def assemble() -> None:
         )
         for sign in (-1, 1)
     ]
-    if 2 * d["relaxed_flat_length"] >= 2 * (length + height):
-        raise ValueError("The example loops must be shorter than the wrap path")
+    _check_stretch(d)
     ends = tuple(map(evaluated_box_bounds, walls))
     opening = (evaluated_box_bounds(sides[0])[1][1], evaluated_box_bounds(sides[1])[1][0])
     last_edge = opening[0]
+    ink = material("Pencil letters", (0.02, 0.05, 0.09), (5, 5, 5), 0, finish="paper")
     colours = [(0.025, 0.25, 0.69), (0.019, 0.44, 0.26), (0.94, 0.22, 0.065)]
     for label, centre, band_width, colour in zip("ABC", d["band_centres"], d["band_widths"], colours, strict=True):
         rubber = material(f"Matte rubber {label}", colour, (5, 5, 5), 0.004)
@@ -337,6 +380,8 @@ def assemble() -> None:
         if near <= last_edge:
             raise ValueError("The playing bands must have space between them")
         last_edge = far
+        # The letter stands beside its band, on the side nearer the front wall.
+        _wall_letter(label, length / 2 + 0.01, centre - 1.1, 0.7, ink)
 
     _can_guitars(d, 2 * (length + height))
 

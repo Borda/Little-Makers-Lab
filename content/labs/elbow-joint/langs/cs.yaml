@@ -5,25 +5,26 @@ materials:
     detail: 12 × 8 cm
   - item: 📄 1 list A4 a 🟨 4 cm lepicí pásky
   - item: 🔩 1 rozevírací nýtek na papír
-    detail: 1,5 cm
+    detail: 15 mm
 tools:
   - item: ✂️ Jedny nůžky s kulatou špičkou
   - item: 📏 1 pravítko
     detail: aspoň 12 cm
   - item: ✏️ 1 tužka a 🟤 kousek plastelíny
 steps:
-  - ✂️ Vystřihni A a B. V půlce šířky označ bod 2 cm od konce, na B od obou konců.
-  - 🧑 Doma polož list na stůl na šířku. Popros dospělého, ať skrz značky spojí nýtkem B, A a střed listu. Když se nýtek uvolní, přestaň.
-  - Drž A vlevo. Natoč B podle obrázků. Pokaždé odhadni, změř a zapiš vzdálenost od středu nýtku k druhému otvoru v B. To je zápěstí.
-  - Vyber bod, kam má zápěstí dojet. Otoč B zprava nahoru a kresli tužkou skrz volný otvor. Prošla čára bodem?
-rows: [Směr B, Tip (cm), Délka (cm)]
-variants: [Vpravo, Šikmo, Nahoru]
-reason: Nýtek je loket. Předloktí B se otáčí a zůstává stejně dlouhé. Zápěstí tak kreslí část kružnice.
-help: Na plastelíně děrujte tužkou. Konce nýtku dole rozevřete a přelepte. Nýtek držte mimo dosah batolat. Ruličku rozstříhejte vy.
+  - ✂️ Vystřihni díly A a B. 🧑 Popros dospělého o tři otvory do nich a jeden do středu listu.
+  - Polož na list A a na něj B. Prostrč otvory nýtek. 🧑 Dospělý ho zajistí.
+  - Volný otvor v B je zápěstí. Dej B rovně. Nakresli tip, kudy zápěstí pojede. Drž A i list. Tužkou v otvoru otoč B nahoru.
+  - Dej B rovně, šikmo a nahoru. Pokaždé zapiš tip, pak změř od středu nýtku ke středu otvoru. Když se nýtek uvolní, přestaň.
+rows: [Poloha B, Tip (cm), Délka (cm)]
+variants: [Rovně, Šikmo, Nahoru]
+reason: Nýtek drží jeden konec předloktí B na místě. Karton se nenatáhne. Zápěstí proto zůstává od nýtku stejně daleko a kreslí kousek kružnice. Stejně jede klika dveří. Vyšel ti tip?
+help: Tužkou na plastelíně proděravte tři značky v kartonu a střed listu. Nožky nýtku pod listem rozevřete a přelepte. Nýtek držte mimo dosah batolat.
 challenges:
-  - Ukaž divákovi díl, který se nehýbe.
-  - O kolik cm se liší nejkratší a nejdelší měření?
-  - Tipni počet odchylek. Drž A a zkus čáru projet pozpátku. Počítej, kde se stopy rozejdou.
+  child: O kolik mm se liší nejkratší a nejdelší délka?
+  teen: Přidej ruku z ruličky. Tipni, kde se teď zápěstí zastaví. O kolik cm se tip liší?
+easier: Mladší pomocník najde na modelu místo, které se při ohýbání nehýbe.
+next: Nýtek loket drží. Teď ho rozhýbou provázky.
 how: 🛠️ Postav loket
 why: 💡 Pochop dráhu zápěstí
 test: 🧪 Vyzkoušej tři polohy
@@ -31,21 +32,32 @@ improve: 🚀 Vylepši pokus
 gap: Každý proužek
 craft_link: Ruka
 craft_title: Ruka z ruliček
-craft_hint: Začni hotovým loktem. Popros dospělého, ať zmáčkne ruličku a rozstřihne ji podél přehybů. Půlky změř na obdélnících. Dospělý je zkrátí. Delší přilep ke konci A a listu. Obtoč páskou B i kratší půlku. Vyznač tip. Kresli znovu zprava až na doraz.
+craft_hint: Přidej ruličku a čtyři pásky po 14 cm. Dospělý ruličku zploští a rozstřihne v přehybech. Vyznač 6 cm a 4 cm, dospělý je zkrátí. Delší přilep přes konec A na list. Kratší omotej páskou doprostřed B. Křížkem vyznač tip. Kresli, dokud se B neopře.
 construction:
   - [
-      "Vyznač tři body",
-      "Karton 12 × 8 cm rozděl podélně na dva proužky široké 4 cm. Vystřihni je. V půlce šířky vyznač body 2 cm od konců, na A jen vpravo, na B na obou koncích.",
+      "Rozstřihni karton",
+      "Na karton 12 × 8 cm nakresli podle pravítka čáru, která ho rozdělí na dva pruhy široké 4 cm. Rozstřihni ho po ní. Na jeden pruh napiš A, na druhý B.",
     ]
   - [
-      "Připrav otvory",
-      "Na listu A4 spoj protější rohy. 🧑 Popros dospělého, ať na plastelíně tužkou proděraví průsečík na listu a zvlášť všechny tři značky na kartonu.",
+      "Vyznač tři body",
+      "Tečka leží 2 cm od krátké hrany a 2 cm od dlouhé hrany. Na B udělej tečku u obou konců, na A jen u jednoho.",
+    ]
+  - [
+      "Najdi střed listu",
+      "Přelož list A4 napůl, přejeď přehyb prstem a rozlož ho. Přelož ho napůl i druhým směrem a rozlož. Kde se přehyby kříží, udělej tečku.",
+    ]
+  - [
+      "Popros o čtyři otvory",
+      "🧑 Dospělý podloží tečku plastelínou a propíchne ji tužkou. Udělá tři otvory v kartonu a jeden v listu. Zkus, že hrot tužky projde otvorem na konci B.",
     ]
   - [
       "Slož loket",
-      "Polož list na šířku. Na střed dej otvor A a na něj levý otvor B. 🧑 Popros dospělého, ať shora prostrčí nýtek 1,5 cm skrz B, A a list. Pravý otvor zůstane volný.",
+      "Polož list na šířku. Na střed dej otvor A, zbytek A míří doleva. Na něj polož B, ať míří doprava. Shora prostrč nýtek skrz B, A i list.",
     ]
   - [
-      "Zajisti spoj",
-      "🧑 Dospělý na rubu rozevře obě nožky nýtku a zakryje je 4 cm pásky. Otoč list zpět. Přidrž A vlevo a zkus, zda se B volně točí. Při uvolnění nýtku přestaň.",
+      "Zajisti nýtek",
+      "Podrž nýtek a otoč list. Ustřihni 4 cm pásky. 🧑 Dospělý rozevře obě nožky a přelepí je. Otoč list zpátky a zkus, že se B volně točí.",
     ]
+checks:
+  - ["List se otáčí s B", "Přitiskni jednou rukou A i list ke stolu. Druhou rukou otáčej jen B."]
+  - ["List se u nýtku krabatí", "🧑 Popros dospělého, ať nožky nýtku trochu povolí. Pak zkus B otočit znovu."]

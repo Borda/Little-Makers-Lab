@@ -1,26 +1,28 @@
 title: Dvoje tikající hodiny
-question: 🔮 Předpověz – Za kolik sekund dvě různě rychlé hodiny tiknou současně?
+question: 🔮 Předpověz – Dvoje různě rychlé hodiny tikly spolu. Kdy znovu?
 materials:
   - item: 📄 1 list papíru A4
+  - item: 🌈 3 různé pastelky
 tools:
-  - item: 📏 Pravítko
+  - item: 📏 Pravítko 30 cm
   - item: ✏️ Tužka
   - item: ✂️ Nůžky se zaoblenou špičkou
 steps:
-  - 🧑 Na stole nastříhej 3 proužky 26 × 2 cm. Rysky dělej po 1 cm. Začni nulou 0,5 cm od kraje.
-  - Po nule zvýrazni každou 4. rysku na A, 6. na B a každou 5. na C. Zapiš odhady.
-  - Ty hlásíš společný tik. Srovnej nuly A a B. Najdi první další dvojici zvýrazněných rysek proti sobě. Odečti cm od nuly.
-  - ✅ Místo B přilož C. Znovu srovnej nuly a najdi dvojici. Zapiš časy v sekundách.
-rows: [Dvojice, Odhad (s), První shoda (s)]
-variants: [A + B, A + C, A + C (8 s)]
-reason: Každý proužek přidává pořád stejně dlouhý krok. Rysky se potkají, když celé kroky obou proužků dají stejnou vzdálenost. Tak najdeš i společný odjezd dvou pravidelných spojů.
-help: Pomoz narýsovat rovnoměrné rysky a přidrž proužky u nuly. Dohled při stříhání.
+  - Tužkou narýsuj 3 proužky široké 3 cm, dlouhé jako list. Vystřihni je. Vlevo napiš A, B, C.
+  - 2 cm od levého konce nakresli pastelkou čáru 0. Přilož k ní nulu pravítka. Čáry veď přes celou šířku, na A po 4 cm (4, 8, 12…), na B po 6 cm, na C po 5 cm.
+  - Zapiš tip pro A a B. Přisuň je nulami k sobě. Kde se dál poprvé spojí dvě čáry? Změř to od nuly a zapiš. 1 cm je 1 s.
+  - ✅ Zapiš tip pro A a C. Vyměň B za C a měř. Která dvojice tikla spolu dřív?
+rows: [Dvojice, Tip (s), Tikly spolu (s)]
+variants: [A + B, A + C, A + D (8 s)]
+reason: Čáry se spojily až po několika krocích. Každé hodiny přidávají stejný krok, takže tiknou spolu, až když obě dojdou stejně daleko. Na obrázku je to 3 × 2 cm a 2 × 3 cm. Vyšel ti tip? Tak najdeš i společný odjezd dvou pravidelných autobusů.
+help: Dohlédněte na stříhání. Čáry se nespojí? Zkontrolujte měření od nuly.
 challenges:
-  - Ťukni při společném tiknutí.
-  - Podruhé začni od nuly. Ukaž kamarádovi rozdíl časů v sekundách.
-  - Na rub C dej kroky po 8 cm. Tipni rozdíl proti 5 cm. Srovnej nuly s A a změř první shody.
-how: 🛠️ Připrav proužky
+  child: Kdy tiknou A a B spolu podruhé? Porovnej to s prvním časem.
+  teen: Vyrob proužek D s čarami po 8 cm. Tipni, kdy tikne s A, a ověř to. Zkus i vlastní krok.
+easier: Počítejte nahlas. Ty tleskej po dvou, dospělý po pěti. Kdy tlesknete spolu?
+next: Jaký nejdelší díl vyjde na dva provázky?
+how: 🛠️ Vyrob papírové hodiny
 why: 💡 Odhal společný čas
 test: 🧪 Porovnej tikání
 improve: 🚀 Zkus jiné tikání
-gap: Měřítko osy
+gap: Na proužku

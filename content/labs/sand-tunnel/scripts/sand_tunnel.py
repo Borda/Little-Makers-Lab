@@ -1,7 +1,7 @@
 """Fit a removable cardboard tube through a mound of damp sand on a tray.
 
 Purpose: Check the sand cover, exposed grips and room for a straight pull towards the child.
-Scope: Read the lab's prepared centimetre dimensions. Build a hollow tube and a bank with a matching recess.
+Scope: Read the lab's prepared centimetre dimensions. Roughen the sand only after measuring it. Build a hollow tube and a bank with a matching recess.
     Keep the sand fixed while checking the travel, without modelling cohesion, drag or collapse. Each trial
     starts with an identical dry tube, so the three starting assemblies share one model.
 Usage: Run make model sand-tunnel or make render sand-tunnel from the project root.
@@ -42,6 +42,20 @@ def _bank(d, centre):
     sand = material("Play sand", (0.78, 0.48, 0.18), (18, 18, 18), 0.12, 0.92)
     bank.data.materials.append(sand)
     return bank
+
+
+def _roughen(bank):
+    """Give the measured bank soft edges and small lumps, so the picture reads as patted sand."""
+    rounded = bank.modifiers.new("Soft edges", "REMESH")
+    rounded.mode = "VOXEL"
+    rounded.voxel_size = 0.09
+    rounded.use_smooth_shade = True
+    smooth = bank.modifiers.new("Patted surface", "SMOOTH")
+    smooth.factor, smooth.iterations = 0.5, 14
+    lumps = bpy.data.textures.new("Sand lumps", "CLOUDS")
+    lumps.noise_scale = 0.55
+    uneven = bank.modifiers.new("Sand lumps", "DISPLACE")
+    uneven.texture, uneven.strength, uneven.mid_level = lumps, 0.16, 0.5
 
 
 def _check_fit(d, tray, bank, tube):
@@ -112,6 +126,7 @@ def assemble() -> None:
     wall.thickness = d["wall"]
     wall.offset = -1
     _check_fit(d, tray, bank, tube)
+    _roughen(bank)
     table = material("Pale blue table", (0.53, 0.69, 0.79), (2, 12, 12), 0.007)
     box("Table", (0, 0, -1.3), (120, 120, 2), table, 0.1)
     light((17, -19, 24), (centre, 0, 2), 6700, 15)

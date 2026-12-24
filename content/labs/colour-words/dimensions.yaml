@@ -1,10 +1,14 @@
-# Centimetres. A landscape A4 sheet with nine labelled positions in each row.
+# Centimetres. A landscape A4 sheet with three rows of three words above three rows of three dots.
 sheet_width: 29.7
 sheet_depth: 21
 sheet_thickness: 0.02
-slots: 9
-slot_width: 3.0
-dot_size: 0.9
-marker_length: 14.5
-marker_width: 1.15
-marker_spacing: 1.45
+columns: 3
+column_pitch: 9
+row_pitch: 3
+first_word: 8
+first_dot: -2.5
+word_height: 1.4
+dot_size: 1.2
+pencil_length: 17.5
+pencil_width: 0.75
+pencil_spacing: 1.9

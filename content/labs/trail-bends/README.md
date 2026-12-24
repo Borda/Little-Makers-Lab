@@ -1,14 +1,14 @@
 # 🧵 Length of a winding trail
 
-Draw a sketch map at an indoor table, using the same two endpoints for all three routes. Keep each trail shorter than the available thread and ruler. Lay a non-stretch thread along the centreline. Hold down the thread at each bend or ask a helper. Pinch the thread at the finish, straighten it without stretching it and place the start at zero on the ruler. Compare the lengths with the straight line. Stop if the work surface becomes crowded. Paper and reused string cost an estimated CZK 0–10.
+Draw a sketch map at an indoor table. Join two dots 12 cm apart by a straight line, by trail 1 with one large bend and by trail 2 with three small bends. Keep each trail shorter than the 30 cm string and the ruler. An adult cuts the string in advance. Write a guess for each route, hold the start of the string on the left dot and lead it along the route. Pinch it at the right dot, put the start at zero on the ruler, pull it straight without stretching it and read the whole centimetres. The child’s own freehand bends decide which trail is longer, so the page never names a winner. Paper and reused string cost an estimated CZK 0–10.
 
 ## 📐 Geometry
 
-The [model](scripts/trail_bends.py) checks matching endpoints, available thread length, fit on paper and the measured lengths of all three route centrelines. The example routes measure 12 cm, 20 cm and 24 cm. At 1 cm to 10 m, this represents 120 m, 200 m and 240 m on flat ground. The opening shows thread laid along the upper trail. String placement at corners affects real measurements. The flat map gives the horizontal distance, and a slope adds distance along a trail. Physical print and child trials are pending.
+The [model](scripts/trail_bends.py) checks matching endpoints, available string length, fit on paper and the measured lengths of all three routes. The example trails are half circles: one with a radius of 6 cm and three with a radius of 2 cm. Both measure 18.85 cm beside the 12 cm straight line, so the opening picture gives no hint. At 1 cm to 10 m and rounded to whole centimetres this represents 190 m, 190 m and 120 m on flat ground. The opening shows the whole string laid along the large bend with its spare end past the right dot. String placement in the bends affects real measurements. The flat map gives the horizontal distance, and a slope adds distance along a trail. Physical print and child trials are pending.
 
 ## 📚 Sources
 
-- [BBC Teach and Ordnance Survey map-distance activity](https://teach.files.bbci.co.uk/teach/geography/maps_and_navigation/using-map-to-calculate-distance-notes.pdf) uses string to trace a winding route and a map scale to convert the resulting measurement. This version uses a hand-drawn map and holds the endpoints fixed.
+- [BBC Teach and Ordnance Survey map-distance activity](https://teach.files.bbci.co.uk/teach/geography/maps_and_navigation/using-map-to-calculate-distance-notes.pdf) winds a piece of string along a route on a map and holds it against a ruler.[^4] This version uses a hand-drawn map and holds the endpoints fixed.
 
 ## 🔬 Checked science
 
@@ -18,10 +18,13 @@ The [model](scripts/trail_bends.py) checks matching endpoints, available thread 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Time for a hike*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Length of a winding trail* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and reword the trail-length steps and reason.
 - **v1.1** — Shorten the English text to fit the printable layout.
 - **v1.0** — Introduce *Length of a winding trail* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^4]: Using maps to calculate distance, BBC Teach and Ordnance Survey. <https://teach.files.bbci.co.uk/teach/geography/maps_and_navigation/using-map-to-calculate-distance-notes.pdf>. "a piece of string can be used to wind between the points between the locations. This can then be held against a ruler to help measure a distance." Fetched 2026-12-24.
 
 [^1]: 1.2: Book 1 Definitions, Modern Geometry by Wayne Bishop, LibreTexts Mathematics. <https://math.libretexts.org/Bookshelves/Geometry/Modern_Geometry_(Bishop)/01:_Euclids_Elements_Props_1-28_of_Book_1/1.02:_Book_1_Definitions>. "the shortest distance between any two points is (surprise, surprise) the length of the line segment that joins them." Fetched 2026-12-15.
 

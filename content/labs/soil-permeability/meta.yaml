@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: soil-permeability
 views:
   preview: { position: [8, -66, 30], target: [0, 0, 5.7], scale: 34, size: [1440, 880] }
   lab: { position: [1, -70, 24], target: [0, 0, 5.7], scale: 34, size: [1440, 760] }
 minutes: 25
 age: 7–12
+next: sediment-jar
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 50 ml
 comparison: drawings/columns.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

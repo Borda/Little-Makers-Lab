@@ -1,12 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M70 33h260v156h-260Z" fill="#fa9954" stroke="#18394d" stroke-width="3"/>
-<path d="M200 33V189" fill="none" stroke="#18394d" stroke-width="3"/>
-<text x="136" y="122" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#18394d">10 cm</text>
-<text x="263" y="122" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#18394d">10 cm</text>
-<g transform="translate(166 70) rotate(0)"><path d="M-42 0H0L-12 -9M0 0L-12 9" fill="none" stroke="white" stroke-width="10"/>
-<path d="M-42 0H0L-12 -9M0 0L-12 9" fill="none" stroke="#176bb2" stroke-width="5"/>
-</g>
-<g transform="translate(234 70) rotate(180)"><path d="M-42 0H0L-12 -9M0 0L-12 9" fill="none" stroke="white" stroke-width="10"/>
-<path d="M-42 0H0L-12 -9M0 0L-12 9" fill="none" stroke="#176bb2" stroke-width="5"/>
-</g>
+  <title>Roof and floor cut from thin card</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="16" y="46" width="180" height="108" rx="0" fill="#FFC26F" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M106.0 46.0L106.0 54.2M106.0 60.2L106.0 68.5M106.0 74.5L106.0 82.8M106.0 88.8L106.0 97.0M106.0 103.0L106.0 111.2M106.0 117.2L106.0 125.5M106.0 131.5L106.0 139.8M106.0 145.8L106.0 154.0" fill="none" stroke="#8F4A26" stroke-width="2.5" stroke-linecap="butt"/>
+  <rect x="284" y="46" width="108" height="108" rx="0" fill="#FFD9A0" stroke="#8F4A26" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M16 30L196 30M16 24L16 36M196 24L196 36" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="106" y="22" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">20 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M16 172L106 172M16 166L16 178M106 166L106 178" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="61" y="200" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M106 172L196 172M106 166L106 178M196 166L196 178" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="151" y="200" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M284 30L392 30M284 24L284 36M392 24L392 36" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="338" y="22" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">12 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M210 46L210 154M216 46L204 46M216 154L204 154" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="216" y="108" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">12 cm</text>
+  </g>
 </svg>

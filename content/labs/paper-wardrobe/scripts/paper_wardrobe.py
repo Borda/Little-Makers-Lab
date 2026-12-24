@@ -1,13 +1,13 @@
 """Lay out a paper doll and check every shirt and trouser pairing.
 
-Purpose: Check the card's clothing sizes against a single rectangular paper doll and
-    illustrate one finished outfit with the three other cutouts lying beside it.
-Scope: Work in centimetres from the isolated lab's geometry file. Each garment has
-    a paper edge and flat coloured marks. The precise cuts and colours are examples.
+Purpose: Check that the clothing cards cover the body and legs of a rectangular paper doll and
+    illustrate one finished outfit with the three other cards lying beside it.
+Scope: Work in centimetres from the isolated lab's geometry file. Each garment is drawn on
+    a rectangular card. The drawn shapes and colours are examples.
 Usage: Run make model paper-wardrobe or make render paper-wardrobe from the repository root.
 Outputs: Add the wardrobe, tabletop and lighting to the shared scene and print fit measurements.
-Failure: Raise ValueError before saving if a garment misses the strip or the waist edges
-    fail to meet. The checks cannot establish whether a child can cut or handle the pieces.
+Failure: Raise ValueError before saving if a card misses the strip, two cards
+    fail to meet or the grid does not fit the sheet. The checks cannot establish whether a child can cut or handle the pieces.
 Used by: The local Blender studio for the paper wardrobe card and its chapter opening.
 """
 
@@ -80,61 +80,82 @@ def _check_fit(d, strip, shirts, trousers):
     for shirt, pair in product(shirts, trousers):
         (a, b), (hem, shoulder), (base, _) = bounds(shirt)
         (c, e), (cuff, belt), (back, _) = bounds(pair)
-        check("Left sleeve", a, left)
-        check("Right sleeve", b, right)
+        check("Shirt left edge", a, left)
+        check("Shirt right edge", b, right)
+        check("Trouser left edge", c, left)
+        check("Trouser right edge", e, right)
         check("Shirt contact", base, top)
         check("Trouser contact", back, top)
         check("Shirt height", shoulder - hem, d["garment_height"])
         check("Trouser height", belt - cuff, d["garment_height"])
         check("Waist seam", hem, belt)
-        check("Waist width", e - c, d["waist"])
-        check("Cuffs", cuff, foot)
+        check("Lower edge", cuff, foot)
         check("Face space", head - shoulder, d["garment_height"])
-        # Compare actual hem vertices against the two outside corners of the waistband.
-        edge = [shirt.matrix_world @ v.co for v in shirt.data.vertices]
-        corners = [p.x for p in edge if isclose(p.y, hem, abs_tol=0.00001)]
-        check("Left waist", min(corners), c)
-        check("Right waist", max(corners), e)
-        if not left < c < e < right:
-            raise ValueError("The waist must be narrower than the shoulder span")
-        print(
-            f"{shirt.name} + {pair.name}: waist {e - c:g} cm, seam gap {hem - belt:g} cm, face {head - shoulder:g} cm"
-        )
+        print(f"{shirt.name} + {pair.name}: seam gap {hem - belt:g} cm, face {head - shoulder:g} cm")
+    across, down = d["columns"] * d["width"], d["height"]
+    if across > d["sheet"][0] or down > d["sheet"][1]:
+        raise ValueError(f"The {across:g} x {down:g} cm grid does not fit the sheet")
+    print(f"Grid {across:g} x {down:g} cm on a sheet of {d['sheet'][0]:g} x {d['sheet'][1]:g} cm")
 
 
 def assemble() -> None:
     """Dress the paper doll and arrange the three spare pieces around it."""
     d = dimensions()
-    w, h, waist = d["width"] / 2, d["garment_height"] / 2, d["waist"] / 2
+    w, h, waist = d["width"] / 2, d["garment_height"] / 2, 1.6
     t = d["paper_thickness"]
     paper = material("Ivory", (1, 0.94, 0.77), (30, 30, 30), 0.002)
     ink = material("Ink", (0.009, 0.018, 0.045), (40, 40, 40), 0.001)
     strip = box("Paper doll", (0, 0, t / 2), (2 * w, d["height"], t), paper, 0)
     _face(strip, t / 2 + 0.001, ink)
 
-    sleeve = [(-w, h), (w, h), (w, 0.6), (waist, 0.6), (waist, -h), (-waist, -h), (-waist, 0.6), (-w, 0.6)]
+    outline = [(-w, h), (w, h), (w, -h), (-w, -h)]
+    span, neck = w - 0.4, h - 0.4
+    sleeve = [
+        (-span, neck),
+        (span, neck),
+        (span, 0.4),
+        (waist, 0.4),
+        (waist, -h),
+        (-waist, -h),
+        (-waist, 0.4),
+        (-span, 0.4),
+    ]
     shirts = []
     for name, colour, symbol in [
-        ("Circle", (1, 0.55, 0.015), _disc(0, -0.2, 1.04)),
-        ("Triangle", (0.98, 0.12, 0.08), [(-1.18, -1.16), (0, 0.96), (1.18, -1.16)]),
-        ("Square", (0.02, 0.64, 0.49), [(-0.94, -1.14), (0.94, -1.14), (0.94, 0.74), (-0.94, 0.74)]),
+        ("Circle", (1, 0.55, 0.015), _disc(0, -0.4, 0.9)),
+        ("Triangle", (0.98, 0.12, 0.08), [(-1, -1.2), (0, 0.6), (1, -1.2)]),
+        ("Square", (0.02, 0.64, 0.49), [(-0.8, -1.2), (0.8, -1.2), (0.8, 0.4), (-0.8, 0.4)]),
     ]:
-        shirt = _patch(None, sleeve, material(name, colour, (35, 35, 35), 0.004), t, t)
+        shirt = _patch(None, outline, paper, t, t)
+        shirt.name = name
         shirt.location.z = t
-        _patch(shirt, symbol, ink, t + 0.001)
-        _patch(shirt, [(-1, h), (1, h), (0.58, h - 0.6), (-0.58, h - 0.6)], paper, t + 0.001)
+        _patch(shirt, sleeve, material(name, colour, (35, 35, 35), 0.004), t + 0.001)
+        _patch(shirt, symbol, ink, t + 0.002)
+        _patch(shirt, [(-0.8, neck), (0.8, neck), (0.45, neck - 0.6), (-0.45, neck - 0.6)], paper, t + 0.002)
         shirts.append(shirt)
 
-    legs = [(-waist, h), (waist, h), (waist, -h), (0.32, -h), (0.32, 0.65), (-0.32, 0.65), (-0.32, -h), (-waist, -h)]
+    cuff, crotch = -h + 0.4, h - 1.3
+    legs = [
+        (-waist, h),
+        (waist, h),
+        (waist, cuff),
+        (0.3, cuff),
+        (0.3, crotch),
+        (-0.3, crotch),
+        (-0.3, cuff),
+        (-waist, cuff),
+    ]
     trousers = []
     for name, colour in [("Plain", (0.06, 0.28, 0.86)), ("Striped", (0.2, 0.086, 0.56))]:
-        pair = _patch(None, legs, material(name, colour, (35, 35, 35), 0.004), t, t)
+        pair = _patch(None, outline, paper, t, t)
+        pair.name = name
         pair.location = (0, -2 * h, t)
+        _patch(pair, legs, material(name, colour, (35, 35, 35), 0.004), t + 0.001)
         trousers.append(pair)
-    for x in (-waist, 0.32):
-        for y in (-2.05, -0.93, 0.19, 1.31):
-            end = x + waist - 0.32
-            _patch(trousers[1], [(x, y), (end, y), (end, y + 0.39), (x, y + 0.39)], paper, t + 0.001)
+    for y in (-1.5, -0.5, 0.5, 1.5):
+        halves = [(-waist, waist)] if y > crotch else [(-waist, -0.3), (0.3, waist)]
+        for x, end in halves:
+            _patch(trousers[1], [(x, y), (end, y), (end, y + 0.4), (x, y + 0.4)], paper, t + 0.002)
 
     _check_fit(d, strip, shirts, trousers)
     for piece, x, y, angle in [

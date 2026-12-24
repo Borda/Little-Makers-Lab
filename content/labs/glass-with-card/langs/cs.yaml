@@ -1,28 +1,31 @@
 title: Sklenice s kartičkou
-question: 🔮 Odhadni – Jak dlouho vydrží kartička na otočeném kelímku?
+question: 🔮 Odhadni – Kdy kartička pustí vodu z kelímku dnem vzhůru?
 materials:
-  - item: 💧 Voda po okraj kelímku
+  - item: 💧 Voda z kohoutku
   - item: 📄 Hladká pevná kartička
-    detail: 10 × 10 cm, z rovného plastového víka
+    detail: plast 10 × 10 cm
+  - item: 🟨 3 proužky voděodolné pásky
+    detail: 7 cm
 tools:
-  - item: 🥛 Čirý pevný kelímek
-    detail: plast, hladký okraj do 8 cm
-  - item: 📏 Pravítko, utěrka a dřez
-  - item: 🧑 Vrtačka, vrták 3 mm, svěrka, brýle
-    detail: jen pro dospělého
+  - item: 🥛 Čirý plastový kelímek
+    detail: rovný okraj do 8 cm
+  - item: 🧵 Suchá utěrka, ✂️ nůžky a dřez
+  - item: 🛠️ Vrták 3 mm pro dospělého a ✏️ tužka
+    detail: vrtačka, svěrka, brýle
 steps:
-  - 🧑 Dospělý připraví a zakryje dírku. Naplň po okraj.
-  - Polož kartičku na hrdlo. 🧑 Dospělý ji drží při otočení nad dřezem.
-  - Po 2 s dej znamení k puštění kartičky. Dírka je zavřená. Počítej do 5 s.
-  - Vždy znovu naplň. 🧑 Jen při druhém puštění dospělý odkryje dírku. Zapisuj časy (5+, když kartička drží).
-rows: [Dírka, Můj tip, Vydržela (s)]
-variants: [Zakrytá, Otevřená, Znovu zakrytá]
-reason: Vzduch zvenčí tlačí kartičku nahoru. Dírkou vnikne dovnitř a voda kartičku shodí. Rozdíl tlaku drží i přísavku.
-help: Použijte plast. Dírku vrtejte v brýlích a se svěrkou mimo dosah dítěte. Kelímek držte nad dřezem. Při úniku před puštěním zastavte.
+  - 🧑 Dospělý předem připraví kartičku a kelímek s dírkou. Osuš dno. Zalep dírku páskou s ouškem.
+  - Postav kelímek do dřezu. Nalij vodu až po okraj. Přitlač na něj kartičku dlaní.
+  - Zapiš tipy. Přidržuj kartičku a otoč kelímek nad dřezem. ⏳ Po 2 s kartičku pusť. Počítej do pěti.
+  - Odlep pásku a počítej znovu. ✅ Zapiš časy. Drží dál? Zapiš 5+. Zopakuj s novou páskou.
+rows: [Dírka, Můj tip (s), Vydržela (s)]
+variants: [Zalepená, Odlepená, Znovu zalepená]
+reason: Vzduch tlačí na kartičku zdola, a tak ji drží. Dírkou vnikne i nad vodu a tlačí shora, takže voda kartičku shodí. Vyšel ti tip? Zvedni vodu v brčku ucpaném prstem. Kdy vyteče?
+help: Dírku a kartičku připravte předem mimo dosah dítěte. Sklo nevrtejte. Buďte u dřezu a utřete vodu.
 challenges:
-  - Ohlas pád kartičky.
-  - Jaký čas zopakuješ se zakrytou dírkou?
-  - Tipni počet výdrží 5 s. Znovu naplň a testuj oba stavy.
+  child: Zalep dírku. Kolik sekund vydrží místo kartičky pohlednice?
+  teen: Zalep dírku a nalij jen půl kelímku. Tipni si čas a ověř ho.
+easier: Mladší pomocník počítá nahlas do pěti a pak zavolá „odlep!“.
+next: Přísavka drží bez lepidla. Za co ji odlepíš?
 how: 🛠️ Připrav kelímek s kartičkou
 why: 💡 Pochop tlak vzduchu
 test: 🧪 Hlas dopad
@@ -30,18 +33,32 @@ improve: 🚀 Vylepši zkoušku
 gap: Dírka ve dně
 construction:
   - [
-      Připrav dírku,
-      "🧑 Dospělý vyvrtá doprostřed dna dírku 3 mm a začistí okraj. Nad dřezem nalij trochu vody. Protéká dírkou?",
+      Připravte kelímek a kartičku,
+      "🧑 Dospělý si vezme brýle, upne kelímek svěrkou a vyvrtá doprostřed dna dírku 3 mm. Z plastového víka vystřihne rovný čtverec se stranou 10 cm a zaoblí rohy. Nalij do kelímku nad dřezem trochu vody. Teče dírkou?",
     ]
   - [
-      Naplň kelímek,
-      "🧑 Dospělý zakryje dírku ukazovákem a drží kelímek ostatními prsty. Nalij vodu až po okraj. Polož kartičku naplocho přes celý okraj.",
+      Zalep dírku,
+      "Osuš dno. Ustřihni pásku dlouhou 7 cm. Přehni 1 cm na konci lepem k sobě. To je ouško. Přilep pásku přes dírku a uhlaď ji. Ouško nech trčet přes kraj dna. Drží?",
     ]
   - [
-      Otoč kelímek,
-      "🧑 Dospělý druhou rukou přitiskne kartičku. Nad dřezem kelímek otočí. Pokud voda už teče, zastavte. Zkontroluj, že kartička leží rovně na hladkém okraji. Při novém pokusu naplň kelímek zase po okraj.",
+      Naplň a přikryj kelímek,
+      "Postav kelímek do dřezu dírkou dolů. Nalij vodu až po okraj. Polož kartičku naplocho. Přečnívá na všech stranách?",
+    ]
+  - [
+      Přitlač a otoč,
+      "Jednou rukou drž kelímek. Dlaní druhé ruky přitlač kartičku a nepouštěj ji. Otoč obojí nízko nad dřezem dnem vzhůru. Teče voda? Vrať kelímek zpátky a podívej se na opravy.",
     ]
   - [
       Pusť kartičku,
-      "🧑 Dospělý sundá ruku z kartičky. Co vidíš do pěti vteřin? Při druhém pokusu dospělý ve stejný okamžik zvedne i prst z dírky. Nakonec kelímek ve dřezu vylijte.",
+      "Drž kartičku zespodu ještě 2 s. Pak ruku pomalu odtáhni. Kelímek drž rovně dál. ⏳ Počítej nahlas do pěti. Co dělá kartička?",
     ]
+  - [
+      Odlep pásku,
+      "Jednou rukou drž kelímek. Druhou zatáhni za ouško nahoru, až je dírka volná. Hned počítej znovu, nejvýš do pěti. Vylij zbytek vody. Osuš dno, nalep novou pásku a zkus to ještě jednou.",
+    ]
+checks:
+  - [
+      "Voda teče kolem kartičky",
+      "Kartička je ohnutá. Vezmi rovnou, nalij vodu až po okraj a přitlač kartičku celou dlaní.",
+    ]
+  - ["Z dírky kape voda", "Dno bylo mokré. Vylij vodu, dno osuš a dírku zalep novou páskou."]

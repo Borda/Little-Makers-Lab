@@ -4,7 +4,9 @@ Purpose: Check how four folded side panels join and support the square crown.
     Also check the optional ring dome: three taped tiers of 6, 3 and 1 rings stacked so that each upper rim
     crosses the rims below it, with a card plate on the crown for a stack of test blocks.
 Scope: Resolve the cut widths and fold heights in centimetres, using ideal mid-surfaces for the seams and a modest
-    material thickness for rendering. The light test block rests at the centre of the crown.
+    material thickness for rendering. The trial stack of light blocks rests at the centre of the crown. It is
+    checked there and hidden, while the opening render shows the same blocks waiting on the table and the
+    corners at the table still without tape.
     The ring dome is checked for the narrowest and widest roll, with every ring in it cut from rolls of one size.
     Rims are treated as thin circles that touch at points. Each tier is taped into one piece, and the stacked
     tiers rest on the crossing points of the rims. The ring dome is hidden from the opening render.
@@ -51,6 +53,39 @@ def _panel(name, points, faces, finish, thickness):
         solid.thickness = thickness
         solid.offset = -1
     return part
+
+
+def _hide(part: bpy.types.Object) -> None:
+    """Keep a checked part out of the opening render and the viewport.
+
+    Args:
+        part: Object that belongs to a later trial.
+    """
+    part.hide_render = True
+    part.hide_set(True)
+
+
+def _waiting_blocks(d: dict, half_base: float, finish) -> list[bpy.types.Object]:
+    """Lay the trial blocks on the table beside the shell, so the opening picture gives no result away.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        half_base: Half the width of the shell at the table.
+        finish: Material for the blocks.
+
+    Returns:
+        Four blocks on the table and one on top of two of them.
+
+    Raises:
+        ValueError: If a block stands inside the shell.
+    """
+    width, height = d["block_width"], d["block_height"]
+    blocks = []
+    for x, y, level in ((19.4, 5.6, 0), (16.2, 5.0, 0), (17.8, 5.3, 1), (17, -1.6, 0), (13.4, -4.6, 0)):
+        if x - width / 2 <= half_base:
+            raise ValueError("A waiting block stands inside the shell")
+        blocks.append(box("Waiting block", (x, y, (level + 0.5) * height), (width, width, height), finish, 0.12))
+    return blocks
 
 
 def _roll_supply(d: dict) -> tuple[int, int]:
@@ -300,8 +335,7 @@ def _ring_dome(d: dict, finishes: tuple) -> None:
         width = max(x for (_, x), _, _ in limits) - min(x for (x, _), _, _ in limits)
         stack = max(z for _, _, (_, z) in limits) - seat
         for part in parts:
-            part.hide_render = True
-            part.hide_set(True)
+            _hide(part)
         print(
             f"Ring dome, {diameter} cm rolls: {width:.2f} cm across, {seat:.3f} cm to the plate top, "
             f"{counts[0]} and {counts[1]} rim crossings under tiers 2 and 3, "
@@ -335,7 +369,7 @@ def assemble() -> None:
     ]
     card = material("Reclaimed cereal card", (0.63, 0.33, 0.14), (26, 26, 26), 0.025)
     tape = material("Gold masking tape", (0.9, 0.62, 0.24), (18, 18, 18), 0.006)
-    foam = material("Turquoise foam", (0.04, 0.48, 0.51), (20, 20, 20), 0.022)
+    foam = material("Painted wood blocks", (0.04, 0.48, 0.51), (20, 20, 20), 0.022)
     worktop = material("Slate blue desk", (0.10, 0.20, 0.31), (10, 10, 10), 0.008)
     sides = []
     for side in range(4):
@@ -345,13 +379,12 @@ def assemble() -> None:
         sides.append([vertex.co.copy() for vertex in part.data.vertices])
     cap = _panel("Square crown", rings[-1], [(0, 1, 2, 3)], card, d["card_thickness"])
     cap_points = [vertex.co for vertex in cap.data.vertices]
-    block = box(
-        "Test block",
-        (0, 0, levels[-1] + d["block_height"] / 2),
-        (d["block_width"],) * 2 + (d["block_height"],),
-        foam,
-        0.12,
-    )
+    size = (d["block_width"],) * 2 + (d["block_height"],)
+    stack = [
+        box("Trial block", (0, 0, levels[-1] + (level + 0.5) * d["block_height"]), size, foam, 0.12)
+        for level in range(d["block_stack"])
+    ]
+    waiting = _waiting_blocks(d, widths[0] / 2, foam)
 
     for index, (left, right) in enumerate(zip(sides, sides[1:] + sides[:1])):
         for tier, (edge_left, edge_right) in enumerate(zip(left[::2], left[1::2])):
@@ -374,7 +407,9 @@ def assemble() -> None:
         for point in left[1::2]:
             seam = point + Vector((0, 0, 0.012))
             patch.extend((seam - offset, seam, seam + across))
-        _panel("Corner seam tape", patch, [(0, 1, 4, 3), (1, 2, 5, 4), (3, 4, 7, 6), (4, 5, 8, 7)], tape, 0)
+        _panel("Upper corner tape", patch[3:], [(0, 1, 4, 3), (1, 2, 5, 4)], tape, 0)
+        # The first trial leaves the corners at the table loose, so the opening picture shows no tape there.
+        _hide(_panel("Lower corner tape", patch[:6], [(0, 1, 4, 3), (1, 2, 5, 4)], tape, 0))
         crown_edge = (left[-2] + left[-1]) / 2
         shoulder_edge = (left[2] + left[3]) / 2
         down = (shoulder_edge - crown_edge).normalized() * (d["tape_width"] / 2)
@@ -388,8 +423,12 @@ def assemble() -> None:
             0,
         )
 
-    if not isclose(block.location.z - block.dimensions.z / 2, levels[-1], abs_tol=1e-5):
-        raise ValueError("The block does not sit on the crown")
+    if not isclose(mesh_bounds(stack[0])[2][0], levels[-1], abs_tol=1e-5):
+        raise ValueError("The first block does not sit on the crown")
+    if len(waiting) != len(stack):
+        raise ValueError("The opening picture must show every block of the trial")
+    for part in stack:
+        _hide(part)
     roll = material("Toilet-roll card", (0.55, 0.38, 0.22), (22, 22, 22), 0.02)
     blue = material("Blue joint tape", (0.31, 0.6, 0.78), (14, 14, 14), 0.004)
     _ring_dome(d, (roll, card, blue, foam))
@@ -397,5 +436,6 @@ def assemble() -> None:
     light((-20, -14, 26), (0, 0, 4), 5500, 17)
     light((17, 15, 20), (0, 0, 4), 3400, 19)
     print(
-        f"Dome fit: {widths[0]} cm base, {widths[-1]} cm crown, {levels[-1]:g} cm rise, 4 folds, 8 corner seams, 4 crown joins"
+        f"Dome fit: {widths[0]} cm base, {widths[-1]} cm crown, {levels[-1]:g} cm rise, 4 folds, "
+        f"4 upper and 4 lower corner seams, 4 crown joins, stack of {len(stack)} blocks to {levels[-1] + len(stack) * d['block_height']:g} cm"
     )

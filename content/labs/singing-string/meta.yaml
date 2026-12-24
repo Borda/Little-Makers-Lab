@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: singing-string
 views:
   preview: { position: [-8, -82, 98], target: [20, 0, 0], scale: 105, size: [1440, 800] }
   lab: { position: [-8, -82, 98], target: [20, 0, 0], scale: 105, size: [1440, 640] }
 minutes: 20
-age: 9–12
+age: 10–12
+next: pulsing-voices
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: "2"
+caption: 10 cm
 comparison: drawings/notes.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

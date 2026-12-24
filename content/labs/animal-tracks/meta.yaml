@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: animal-tracks
 views:
-  preview: { position: [1, -24, 49], target: [0, 0, 0], scale: 36, size: [1440, 800] }
-  lab: { position: [1, -21, 49], target: [0, 0, 0], scale: 39, size: [1440, 710] }
-minutes: 25
-age: 8–12
+  preview: { position: [0, -24, 49], target: [0, 0, 0], scale: 42, size: [1440, 760] }
+  lab: { position: [0, -21, 49], target: [0, 0, 0], scale: 50, size: [1440, 660] }
+minutes: 30
+age: 7–12
+next: crawling-caterpillar
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 24 cm
 comparison: drawings/trail-quiz.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,27 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <title>Tape the straw under the long card and turn the card wheels down</title>
-  <g stroke="#203744" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M13 105h166v62H13Z" fill="#e7c296"/>
-    <path d="M150 76v121" stroke="#b57332" stroke-width="5"/>
-    <rect x="144" y="94" width="12" height="84" rx="3" fill="#7ec2e5"/>
-    <rect x="141" y="75" width="18" height="16" rx="3" fill="#e79a54"/>
-    <rect x="141" y="182" width="18" height="16" rx="3" fill="#e79a54"/>
-    <rect x="132" y="123" width="35" height="26" rx="2" fill="#ffe795"/>
-    <path d="M150 70V56m29 0v48m-29-43h29" fill="none" stroke="#1766a5" stroke-width="2"/>
-    <path d="M197 137c3-20 18-21 25-2m0 0-9-5m9 5 4-9" fill="none" stroke="#1766a5" stroke-width="3"/>
-    <path d="M235 103l34-30h123l-34 30Z" fill="#e7c296"/>
-    <path d="M235 103h123v8H235Z" fill="#be854b"/>
-    <path d="M358 103l34-30v8l-34 30Z" fill="#be854b"/>
-    <path d="M330 133l47-47" stroke="#b57332" stroke-width="5"/>
-    <path d="M335 126l16-16" stroke="#7ec2e5" stroke-width="8"/>
-    <ellipse cx="330" cy="132" rx="17" ry="23" fill="#203744"/>
-    <ellipse cx="330" cy="132" rx="11" ry="16" fill="#e79a54"/>
-    <ellipse cx="330" cy="132" rx="3.5" ry="5" fill="#b57332"/>
-    <path d="M381 77q13 5 12 23-1 16-14 17-11-3-13-11" fill="#203744"/>
-    <path d="M234 156h160" stroke="#9bb2bb" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" stroke-linecap="round" stroke-linejoin="round">
+  <title>Skewer through the straw, caps on the ends with their flat faces towards the straw</title>
+  <path d="M34 14H50A12.2 34 0 0 1 50 82H34A12.2 34 0 0 1 34 14Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+  <path d="M24.2 27.6h13M22.0 41.2h13M22.0 54.8h13M24.2 68.4h13" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+  <ellipse cx="50" cy="48" rx="12.2" ry="34" fill="#FF9C8C" stroke="#9C2F22" stroke-width="1.7"/>
+  <ellipse cx="50" cy="48" rx="2.4" ry="4.4" fill="#153449"/>
+  <path d="M74 48L100 48M90.92 41.79L100 48L90.92 54.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="156" y="37" width="118" height="22" rx="0" fill="#8FD0F5"/>
+  <path d="M156 37H274M156 59H274" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+  <rect x="156" y="52" width="118" height="6" rx="0" fill="#5FB4EE"/>
+  <rect x="270" y="44.5" width="24" height="7" rx="1" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
+  <path d="M274 37A4.5 11 0 0 1 274 59Z" fill="#8FD0F5" stroke="#1F4E86" stroke-width="1.7"/>
+  <ellipse cx="156" cy="48" rx="4.5" ry="11" fill="#1F4E86" stroke="#1F4E86" stroke-width="1.7"/>
+  <rect x="108" y="44.5" width="48" height="7" rx="1" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
+  <path d="M334 48L306 48M315.1 54.21L306 48L315.1 41.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M352 14H368A12.2 34 0 0 1 368 82H352A12.2 34 0 0 1 352 14Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+  <path d="M342.2 27.6h13M340.0 41.2h13M340.0 54.8h13M342.2 68.4h13" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+  <ellipse cx="368" cy="48" rx="12.2" ry="34" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+  <ellipse cx="368" cy="48" rx="9.8" ry="27.9" fill="#D95B46" stroke="#9C2F22" stroke-width="1.2"/>
+  <ellipse cx="364" cy="48" rx="2.4" ry="4.4" fill="#153449"/>
+  <g transform="translate(200 154)">
+    <rect x="-96.0" y="-3.2" width="192.0" height="6.4" rx="0.0" fill="#D3A066" stroke="#8F4A26" stroke-width="1.36"/>
+    <rect x="-64.0" y="-9.3" width="128.0" height="18.6" rx="1.6" fill="#8FD0F5" stroke="#1F4E86" stroke-width="1.7"/>
+    <rect x="-106.6" y="-48.0" width="23.4" height="96.0" rx="3.2" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+    <path d="M-101.8 -32.0L-88.0 -32.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <path d="M-101.8 -16.0L-88.0 -16.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <path d="M-101.8 0.0L-88.0 0.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <path d="M-101.8 16.0L-88.0 16.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <path d="M-101.8 32.0L-88.0 32.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <rect x="83.2" y="-48.0" width="23.4" height="96.0" rx="3.2" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+    <path d="M88.0 -32.0L101.8 -32.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <path d="M88.0 -16.0L101.8 -16.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <path d="M88.0 0.0L101.8 0.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <path d="M88.0 16.0L101.8 16.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
+    <path d="M88.0 32.0L101.8 32.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
   </g>
-  <g fill="#203744" font-family="sans-serif" font-weight="bold" font-size="26" text-anchor="middle">
-    <text x="153" y="46">14 mm</text>
-    <text x="25" y="90">8 × 3 cm</text>
+  <g data-role="dimension">
+    <path d="M117 184L136 184M117 179L117 189M136 179L136 189" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="158" y="213" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 mm</text>
   </g>
+  <path d="M322.0 124.0Q342.0 154.0 322.0 184.0M322.0 184.0L332.0 179.4M322.0 184.0L322.4 173.0" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

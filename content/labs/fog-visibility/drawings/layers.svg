@@ -1,15 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="112" viewBox="0 0 500 112">
-  <title>View through zero, one or three tracing-paper layers</title>
-  <path d="M10 40Q30 15 50 40Q30 65 10 40ZM177 40Q197 15 217 40Q197 65 177 40ZM344 40Q364 15 384 40Q364 65 344 40Z" fill="#f2f7f7" stroke="#153449" stroke-width="4"/>
-  <path d="M54 40H112M221 40H279M388 40H446" fill="none" stroke="#527985" stroke-width="3" stroke-dasharray="6 4"/>
-  <path d="M130 16V67M297 16V67M464 16V67" stroke="#173c57" stroke-width="8"/>
-  <path d="M250 16V67M408 16V67M418 16V67M428 16V67" stroke="#5d9bb4" stroke-width="5"/>
-  <circle cx="30" cy="40" r="6" fill="#153449"/>
-  <circle cx="197" cy="40" r="6" fill="#153449"/>
-  <circle cx="364" cy="40" r="6" fill="#153449"/>
-  <g fill="#174569">
-    <text x="80" y="101" text-anchor="middle" font-size="35" font-family="Noto Sans, sans-serif" font-weight="bold">0</text>
-    <text x="247" y="101" text-anchor="middle" font-size="35" font-family="Noto Sans, sans-serif" font-weight="bold">1</text>
-    <text x="414" y="101" text-anchor="middle" font-size="35" font-family="Noto Sans, sans-serif" font-weight="bold">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 108" stroke-linecap="round" stroke-linejoin="round">
+  <title>One sheet and three sheets send their own light to the eye</title>
+  <rect x="30" y="94" width="190" height="11" rx="0" fill="#FFFBEF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="107" y="90" width="36" height="5" rx="0" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <rect x="30" y="81" width="190" height="7" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M125.0 77V55M119.0 61L125.0 54L131.0 61" fill="none" stroke="#C98A12" stroke-width="4"/>
+  <g data-symbol="sections/observe" transform="translate(125 18) scale(0.6 0.6)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
+  <rect x="280" y="94" width="190" height="11" rx="0" fill="#FFFBEF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="357" y="90" width="36" height="5" rx="0" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <rect x="280" y="81" width="190" height="7" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="280" y="72" width="190" height="7" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="280" y="63" width="190" height="7" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M331.0 59V37M325.0 43L331.0 36L337.0 43" fill="none" stroke="#C98A12" stroke-width="4"/>
+  <path d="M375.0 59V37M369.0 43L375.0 36L381.0 43" fill="none" stroke="#C98A12" stroke-width="4"/>
+  <path d="M419.0 59V37M413.0 43L419.0 36L425.0 43" fill="none" stroke="#C98A12" stroke-width="4"/>
+  <g data-symbol="sections/observe" transform="translate(375 18) scale(0.6 0.6)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
   </g>
 </svg>

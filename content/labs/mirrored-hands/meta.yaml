@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: mirrored-hands
 views:
   preview: { position: [8, -79, 45], target: [0, 0, 6], scale: 45, size: [1440, 880] }
   lab: { position: [3, -95, 29], target: [0, 0, 6.7], scale: 42, size: [1440, 630] }
 minutes: 15
 age: 7–12
+next: floating-arms
 difficulty: easy
 verification: geometry
 layout: card

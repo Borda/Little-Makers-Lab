@@ -1,46 +1,63 @@
 title: Kola na kolejích
-question: 🔮 Odhadni – Vrátí se kelímky doprostřed kolejí?
+question: 🔮 Odhadni – Kam dojede kelímkový vlak, když ho pustíš blíž k jedné koleji?
 materials:
-  - item: 🥤 2 stejné kónické kelímky
-    detail: papírové, výška asi 8 cm
+  - item: 🥛 2 stejné papírové kelímky
+    detail: výška 8 cm
+  - item: 📄 List papíru A4
   - item: 🟨 Páska
 tools:
-  - item: 📏 2 stejná pravítka
-    detail: délka 30 cm
-  - item: 🟫 Deska, kniha, utěrka
-    detail: deska aspoň 34 × 24 cm, kniha asi 2 cm
+  - item: 📏 2 stejná pravítka 30 cm a ✏️ tužka
+  - item: 🟫 Deska
+    detail: aspoň 34 × 24 cm
+  - item: 📚 Kniha asi 2 cm a 🧵 utěrka
 steps:
-  - 🟨 Slep široké okraje kelímků výraznou páskou.
-  - 🧑 Přilep pravítka na desku na hranu, 8 cm od sebe. Nahoře podlož knihou, dole dej utěrku.
-  - "Nahoře dej spoj na střed. Pusť bez strčení. U utěrky sleduj polohu spoje. Vyber jméno vlaku."
-  - Startuj i 1 cm vlevo a vpravo. Zapiš směr posunu.
-rows: [Start spoje, Můj tip, Pohyb spoje]
+  - Slož papír na úzký pruh. Nakresli na něj ✏️ čáry a přilep ho doprostřed desky.
+  - 🧑 Dospělý drží pravítka na hraně, vnější hrany 8 cm od sebe. Ty je zevnitř i zvenku přilep.
+  - Slep široké okraje kelímků. Podlož desku knihou, dolů na koleje dej utěrku.
+  - Drž spoj nad střední čárou. Tipni si a pusť vlak bez strčení. U utěrky přečti shora čáru pod spojem. Pak startuj 1 cm vlevo a vpravo. Hýbe se kolej? Zastav a přilep ji.
+rows: [Start spoje, Můj tip, Kam dojel]
 variants: [Uprostřed, 1 cm vlevo, 1 cm vpravo]
-reason: Blíž ke spoji jsou kelímky širší. Když dvojice uhne doleva, levý kelímek jede po širší části a ujede za otáčku dál. Dvojice se proto stočí zpátky ke středu.
-help: Uprostřed stolu přidržte pravítka při lepení. Hýbou se? Zastavte a přilepte je znovu.
+reason: Vyšel ti tip? U spoje jsou kelímky širší. Když je vlak vlevo, levý kelímek jede po širší části a za otáčku ujede dál. Vlak se proto stočí ke středu. Kam zatočí jeden kelímek na stole?
+help: Pravítka držte rovně, dokud je dítě nepřilepí. Zkuste, že se nekývou.
 challenges:
-  - "Ukaž, kde čekáš vlak."
-  - "Změř odchylku spoje u utěrky z obou stran."
-  - "Start 2 cm od středu. Tipni a změř odchylku."
-how: 🛠️ Sestav koleje
+  child: Pusť vlak zleva třikrát. Dojede pokaždé ke stejné čáře?
+  teen: Slep kelímky dny k sobě. Tipni si a pusť je zleva.
+easier: Mladší pomocník chytá vlak u utěrky a ukazuje čáru pod spojem.
+next: Vlak zatočil sám. Kolikrát se v zatáčce otočí každé kolo?
+how: 🛠️ Postav trať
 why: 💡 Pochop zatáčení
-test: 🧪 Sleduj spoj
+test: 🧪 Pusť vlak třikrát
 improve: 🚀 Vylepši jízdu
 gap: Rozchod kolejí
 construction:
   - [
-      "Přilož kelímky",
-      "Polož vedle sebe dva stejné papírové kelímky vysoké asi 8 cm. Otoč je širokými otvory k sobě a přisuň je tak, aby se okraje všude dotýkaly.",
+      "Slož pruh",
+      "Přelož papír podélně napůl. Ještě jednou ho přelož napůl. Potřetí ho přelož a zase rozevři. Zůstal ti úzký pruh s ohybem uprostřed?",
     ]
   - [
-      "Slep široké okraje",
-      "Přes spoj přilep výraznou pásku. Pomalu otáčej kelímky a veď pásku kolem dokola tak, aby vždy zakrývala oba okraje. Srovnej záhyby.",
+      "Nakresli čáry",
+      "Obtáhni ohyb silnou čarou. Z obou stran nakresli tenkou čáru 1 cm od něj. Napříč udělej startovní čáru 6 cm od jednoho konce.",
+    ]
+  - [
+      "Přilep pruh na desku",
+      "Polož pruh doprostřed desky, startem dál od sebe. Oba konce přelep delší páskou. Od silné čáry naměř na pásce na každou stranu 4 cm a udělej značky. Máš čtyři?",
     ]
   - [
       "Postav koleje",
-      "🧑 Dospělý podrží dvě pravítka dlouhá 30 cm na hraně na desce. Mezi vnějšími horními hranami naměř na obou koncích 8 cm. Přilep paty pravítek k desce.",
+      "🧑 Dospělý drží obě pravítka na hraně. Jejich vnější strany stojí na značkách. Ty přilep každé pravítko u obou konců, zevnitř i zvenku. Stojí koleje rovně?",
     ]
   - [
-      "Podlož desku",
-      "Pod jeden konec desky dej knihu silnou asi 2 cm. Dole polož přes koleje utěrku. Nahoře posaď kelímky spojem doprostřed. Drží obě koleje pevně?",
+      "Slep vlak",
+      "Vezmi kelímky, které jsou u dna užší. Přilož je širokými okraji k sobě. Přilep pásku přes spoj. Otáčej kelímky a pásku veď kolem dokola. Uhlaď ji. Jak se tvůj vlak jmenuje?",
     ]
+  - [
+      "Nakloň trať",
+      "Podlož knihou konec desky, u kterého je start. Přes dolní konec kolejí polož složenou utěrku. Ta vlak zastaví.",
+    ]
+  - [
+      "Pusť vlak",
+      "Sedni si k utěrce. Polož vlak nad startovní čáru, rovně napříč. Spoj je nad silnou čárou. Pusť obě ruce najednou. U utěrky se podívej shora. Nad kterou čárou je spoj? Příště dej spoj nad levou tenkou čáru, pak nad pravou.",
+    ]
+checks:
+  - ["Kolej se naklání", "Zastav jízdy. Narovnej ji a znovu přilep zevnitř i zvenku."]
+  - ["Vlak jede šikmo a spadne", "Polož ho rovně napříč. Pusť obě ruce najednou."]

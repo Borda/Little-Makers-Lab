@@ -1,40 +1,60 @@
 title: Most z jednoho listu
-question: 🔮 Odhadni – Kolik kostek unese papír, když mu ohneš okraje?
+question: 🔮 Odhadni – Kolik kostek unese rovný list a kolik ten s ohnutými okraji?
 materials:
   - item: 📄 3 listy papíru A4
-  - item: 🟨 Páska
-    detail: když papír klouže
+    detail: na výzvu další 3
+  - item: 🟨 Papírová páska
+    detail: asi 15 cm
 tools:
   - item: 📚 2 stejně vysoké knihy
-    alternative: pevné krabice
+    detail: asi 4 cm
+    alternative: krabice
   - item: 📏 Pravítko a ✏️ tužka
-  - item: 🧱 Stejné lehké kostky
-    alternative: pěnové kostky
+  - item: 🧱 10 stejných lehkých kostek
+    detail: asi 3 cm
 steps:
-  - 🧑 S dospělým dej knihy na stůl 15 cm od sebe. Polož rovný list stejně na obě knihy.
-  - 🧑 Dospělý vyznačí čáry 2 cm od dlouhých okrajů druhého listu a 4 cm u třetího. ↪️ Ohni oba okraje nahoru.
-  - Vyber testovaný most. Zapiš svůj tip. Přidávej kostky doprostřed po jedné. ⏳ Po každé počkej 3 s.
-  - ✅ List se dotkl stolu nebo kostka spadla? Zapiš poslední počet, který list udržel. Sundej kostky. Vyměň list.
-rows: [Tvar mostu, Můj tip, Výsledek]
+  - 🧑 Dospělý předem nalepí 15 cm pásky na stůl a narýsuje čáry. Přisuň knihy ke koncům pásky.
+  - ↪️ Ohni oběma listům dlouhé okraje podél čar nahoru. Přejeď ohyb nehtem. Třetí list nech rovný.
+  - Vyber most a polož ho stejně na obě knihy. Zapiš tip. Po jedné přidávej kostky doprostřed. ⏳ Vždy počkej 3 s.
+  - ✅ Dotkl se papír stolu, spadla kostka, nebo jich drží 10? Skonči. Zapiš, kolik jich most udržel. I nula platí. Zkus další.
+rows: [Tvar mostu, Můj tip, Počet kostek]
 variants: [Rovný list, Okraje 2 cm, Okraje 4 cm]
-reason: Rovný list se snadno prohne. Ohnutý okraj stojí na výšku, a tak se ohýbá hůř a drží celý list. Proto mají kovové police ohnuté kraje.
-help: Dejte malým dětem velké kostky. Pomozte s měřením a zápisem. 🟨 Klouže papír? Přilepte listy stejně.
+reason: Rovný list se pod kostkou snadno prohne. Ohnutý okraj stojí na výšku, a tak se ohýbá hůř a drží celý list. Vyšel ti tip? Najdi kovovou polici a podívej se, jestli má ohnuté kraje.
+help: Předem narýsujte čáry podél dlouhých okrajů, na jednom listu 2 cm od kraje, na druhém 4 cm. Školák to zvládne sám. Malým dětem dejte velké kostky.
 challenges:
-  - Dovez kostku na stavbu. Udrží ji most?
-  - O kolik kostek se liší dva mosty?
-  - Tipni pořadí při 10 cm. Stejně zatěž nové listy.
+  young: Vyber lehkou hračku. Který most ji udrží?
+  child: Vyber dva mosty. O kolik kostek se liší?
+  teen: Dej mezeru 10 cm a nové listy. Tipni pořadí a ověř ho.
+easier: Začni jen se dvěma mosty, rovným a s okraji 4 cm.
+next: Co unese papír stočený do sloupu?
 how: 🛠️ Postav most
 why: 💡 Pochop, proč most drží
 test: 🧪 Vyzkoušej nosnost
 improve: 🚀 Vylepši most
 gap: Mezera mezi knihami
+construction:
+  - [
+      Přisuň knihy k pásce,
+      "Páska na stole měří 15 cm. Ke každému jejímu konci přisuň jednu knihu. Dotýkají se obě knihy pásky? Teď je mezera správně. Pásku nech na stole, ať má každý most stejnou mezeru.",
+    ]
+  - [
+      Ohni okraje,
+      "Polož list čarami nahoru. Zvedni dlouhý okraj a ohni ho přesně podél čáry. Přejeď ohyb nehtem. Pak okraj narovnej, ať stojí jako stěna. Stejně ohni protější okraj. Druhý list má čáry 4 cm od kraje, a tak bude mít vyšší stěny.",
+    ]
+  - [
+      Přidávej kostky,
+      "Polož most stěnami nahoru a stejně daleko na obě knihy. První kostku dej doprostřed, další těsně k ní napříč mostem. Nevejdou se? Začni druhou vrstvu. U všech mostů dávej kostky stejně. 💡 Unesly dva mosty všech 10 kostek? Dej knihy 20 cm od sebe a zkus všechny mosty znovu.",
+    ]
+checks:
+  - ["Stěny se rozevírají", "Přehni okraj až dolů, znovu přejeď ohyb nehtem a postav ho."]
+  - ["List sklouzl z knihy", "Polož ho na obě knihy stejně. Klouže dál? Přilep oba konce u všech mostů."]
 extension_title: Most se střední podpěrou
-extension_question: 🔮 Odhadni – Prohne se stejný most pod stejnou zátěží méně s podpěrou uprostřed?
+extension_question: 🔮 Odhadni – O kolik mm výš zůstane kostka, když most uprostřed podepřeš?
 extension_supplies: Asi 10 min navíc · kousky kartonu, páska, pravítko a lehké kostky
-extension_skill: Změříš průhyb v mm. 🧑 Dospělý drží pravítko svisle u kostky. Nula je u stolu.
-extension_step1: A · Na stole postav most s ohyby 2 cm a mezerou 15 cm. Doprostřed dej jednu lehkou kostku.
-extension_step2: Po 3 s se dívej z boku v úrovni vršku kostky. Odečti jeho výšku v mm. Pak kostku sundej.
-extension_step3: B · Slep karton na výšku knih. Vsuň ho pod střed. Změř výšku se stejnou zátěží.
-extension_test: I v B počkej 3 s. Když se list trvale ohne, oba pokusy zopakuj s novým listem a lehčí zátěží.
-extension_reason: Podpěra přenese část zatížení ze středu mostu přímo na stůl.
+extension_skill: Změříš průhyb v mm. Postav pravítko svisle na stůl před most, nulou dolů.
+extension_step1: A · Postav most s okraji 2 cm přes mezeru 15 cm. Doprostřed dej jednu lehkou kostku. ⏳ Počkej 3 s.
+extension_step2: Dívej se z boku, oči ve výšce vršku kostky. Přečti na pravítku jeho výšku v mm a zapiš ji. Kostku sundej.
+extension_step3: B · Naskládej kousky kartonu na výšku knih a slep je. Zasuň sloupek pod střed mostu. Měř znovu se stejnou kostkou.
+extension_test: I v B počkej 3 s. Zůstal list ohnutý? Oba pokusy zopakuj s novým listem a lehčí kostkou.
+extension_reason: Podpěra přenese část tíhy ze středu mostu přímo na stůl, a tak se papír prohne méně. O kolik ti kostka zůstala výš?
 extension_prompt: Zapiš obě výšky v mm. Nakresli, kudy se zatížení přenáší z kostek na stůl.

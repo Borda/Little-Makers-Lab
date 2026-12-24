@@ -85,11 +85,11 @@ def _paper_scraps(centre, fill_width, fill_depth, fill_y, film, shade):
     rng = Random(2401)
     vertices = []
     faces = []
-    for _ in range(120):
-        radius, angle = rng.uniform(0, 0.77) ** 0.5, rng.uniform(0, 2 * pi)
+    for _ in range(58):
+        radius, angle = rng.uniform(0, 0.6) ** 0.5, rng.uniform(0, 2 * pi)
         x, y = radius * fill_width / 2 * cos(angle), radius * fill_depth / 2 * sin(angle)
         z = film + _height(x, y, fill_width, fill_depth, 0.72)
-        turn, length = rng.uniform(0, 2 * pi), rng.uniform(0.19, 0.34)
+        turn, length = rng.uniform(0, 2 * pi), rng.uniform(0.42, 0.55)
         dx, dy = length * cos(turn), length * sin(turn)
         start = len(vertices)
         vertices.extend(
@@ -126,8 +126,8 @@ def assemble() -> None:
         raise ValueError("Provide space around the fill and separate the bags")
     if not -depth / 2 < fill_y - fill_depth / 2 - 0.37 < fill_y + fill_depth / 2 + 0.37 < zip_near:
         raise ValueError("The fill must stay clear of both end seams")
-    clear = material("Soft transparent film", (0.50, 0.75, 0.84), (14, 11, 40), 0.007, 0.24)
-    clear.node_tree.nodes.get("Principled BSDF").inputs["Alpha"].default_value = 0.27
+    clear = material("Clear plastic bag film", (0.72, 0.88, 0.94), (14, 11, 40), 0.004, 0.3)
+    clear.node_tree.nodes.get("Principled BSDF").inputs["Alpha"].default_value = 0.16
     seam = material("Blue closing strip", (0.09, 0.47, 0.59), (38, 44, 43), 0.005, 0.36)
     powder = material("Cornflour", (0.92, 0.90, 0.81), (97, 82, 71), 0.027, 0.88)
     kraft = [
@@ -184,7 +184,7 @@ def assemble() -> None:
         clearance = zip_near - max(vertex.co.y for vertex in fill.data.vertices)
         print(f"Bag {suffix}: {edge:g} x {depth_actual:g} cm; filling clears seal by {clearance:.2f} cm")
     print(f"Three matching {width:g} cm seals, {spacing - width:g} cm between bags")
-    table = material("Muted marine tabletop", (0.20, 0.35, 0.43), (16, 23, 11), 0.013)
+    table = material("Blue painted tabletop", (0.17, 0.42, 0.52), (16, 23, 11), 0.013)
     box("Table", (0, 0, -0.5), (95, 84, 1), table, 0.15)
     light((-20, -14, 24), (0, 0, 0), 3500, 15)
     light((17, 7, 18), (0, 0, 0), 1600, 10)

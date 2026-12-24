@@ -1,48 +1,55 @@
 title: Sponka na hladině
-question: 🔮 Odhadni – Zůstane sponka nahoře, až papír klesne?
+question: 🔮 Odhadni – Kde skončí sponka, až pod ní klesne papír?
 materials:
   - item: 📎 2 ocelové sponky
-    detail: stejné, asi 3 cm
-  - item: 📄 3 ústřižky kapesníčku
-    detail: 1 vrstva, 4 × 2 cm
+    detail: stejné, asi 3 cm
+  - item: 🧾 1 papírový kapesníček
+    detail: 3 kousky 5 × 4 cm
   - item: 💧 Čistá voda
+    detail: a nakonec trocha mýdla
 tools:
-  - item: 🥣 2 stejné mělké plastové misky
-  - item: 🍽️ Plastový tác
-  - item: 🕒 Stopky
-  - item: ✂️ Nůžky, 🧽 hadřík
+  - item: 🥣 2 čisté misky
+    detail: stejné, široké aspoň 8 cm
+  - item: 🍽️ Tác, 🥛 kelímek na nalévání
+  - item: 🕒 Stopky, ✏️ tužka, 🧽 suchý hadřík
 steps:
-  - 🧑 Na tácu na rovném stole naplň obě misky stejně.
-  - Pusť suchou sponku těsně nad první hladinou. Nakresli sponku nahoře, nebo dole.
-  - Na druhou hladinu polož papír a na něj suchou sponku. 🧑 Dospělý hlídá minutu. Až papír klesne, nakresli sponku nahoře, nebo dole. Je papír po minutě ještě nahoře? Nakresli ho.
-  - 🧑 Vyměň vodu i papír a osuš sponky hadříkem. Zkus ještě dvě dvojice. ✅ Vyšel tip?
-rows: [Dvojice, Přímo, Přes papír]
-variants: ["1.", "2.", "3."]
-reason: Voda se na povrchu drží pohromadě, a proto hladina drží jako tenká blána. Sponka naplocho ji jen prohne a blána ji unese. Tak chodí vodoměrky po rybníku.
-help: Zůstaňte u dítěte. Sponky nepatří do úst. Při rozlití zastavte a vodu utřete.
+  - 🧑 S dospělým nalij do misek na tácu vodu, asi do dvou třetin. Natrhej tři kousky z jedné vrstvy kapesníčku.
+  - Tipni si u obou sponek. První suchou sponku drž na výšku. Dotkni se jí hladiny a pusť ji. Kde je?
+  - Do druhé misky polož papír. Hned na něj dej naplocho druhou suchou sponku.
+  - ⏳ Počkej minutu. Drží papír nahoře? Potop tužkou jeho rohy. Sponky se nedotýkej. ✅ Kde je sponka? První vylov a osuš. Jak ji položíš bez papíru? Zkus to.
+rows: [Sponka, Můj tip, "Nahoře, nebo dole?"]
+variants: [Na výšku, Na papíru, Můj nápad]
+reason: Voda drží na povrchu pohromadě jako tenká blána. Sponka na výšku tlačí na jedno místo a blánu protrhne. Naplocho ji jen prohne. Vyšel ti tip? Najdi na rybníku vodoměrku.
+help: Zůstaňte u dítěte. Sponky nepatří do úst, po hře je spočítejte. Rozlitou vodu utřete, misky hned vylijte.
 challenges:
-  - Po zmizení papíru hlas „plave“, či „dno“.
-  - Kolikrát sponka plavala dál?
-  - Tipni čas v posledním kole.
-how: 🛠️ Připrav dvě misky
-why: 💡 Pochop povrchové napětí
-test: 🧪 Sleduj plavce
+  child: Použij i zbylé dva papíry. Kolikrát ze tří pokusů sponka zůstala nahoře?
+  teen: Nakonec se namydleným prstem dotkni vody. Co udělá sponka nahoře?
+easier: Mladší pomocník pouští sponku na výšku a hlásí, kde přistála.
+next: Kolik kostek uveze loďka na stejné vodě?
+how: 🛠️ Polož dvě sponky
+why: 💡 Pochop hladinu
+test: 🧪 Najdi obě sponky
 improve: 🚀 Vylepši pokus
-gap: Čekej nejvýš
+gap: Kousek kapesníčku
 construction:
   - [
-      "Odděl jednu vrstvu",
-      "🧑 S dospělým vystřihni z kapesníčku tři ústřižky 4 × 2 cm. Najdi dvě stejné suché sponky dlouhé asi 3 cm. U každého ústřižku odděl v růžku jednu vrstvu. Tu si nech.",
+      "Natrhej papír",
+      "Vezmi kapesníček za růžek a odděl jednu tenkou vrstvu. Natrhej z ní tři kousky asi 5 × 4 cm. Polož na kousek sponku. Vidíš kolem ní papír ze všech stran? Nech ho suchý.",
     ]
   - [
-      "Srovnej misky",
-      "Dej tác na rovný stůl. Postav na něj dvě stejné mělké misky vedle sebe. Mezi okraji nech mezeru. Zkontroluj, že obě misky stojí rovně a nekývají se.",
+      "Polož papír, pak sponku",
+      "Počkej, až se voda uklidní. Drž papír za oba kraje a polož ho naplocho na hladinu. Nepotápěj ho. Vezmi suchou sponku za konec. Hned ji polož naplocho doprostřed papíru a pusť.",
     ]
   - [
-      "Porovnej hladiny",
-      "🧑 S dospělým nalij do obou misek čistou vodu. Podívej se z boku. Jsou hladiny stejně vysoko? Do misky, kde je vody méně, trochu přilij. Nech vodu uklidnit.",
+      "Potop jen papír",
+      "⏳ Zapni stopky na 60 s a nehýbej miskou. Klesl papír sám? Tužku nepotřebuješ. Drží nahoře? Zatlač tužkou zlehka na jeden roh, pak na další. Sponky se nedotýkej. Skonči, až papír klesne.",
+    ]
+checks:
+  - [
+      "Sponka klesla i s papírem",
+      "Vylov ji a osuš. Vezmi nový papír. Sponku polož přesně doprostřed a tlač jen na rohy.",
     ]
   - [
-      "Nachystej dvě cesty",
-      "Drž první sponku naplocho těsně nad levou hladinou a pusť ji. Teprve pak polož na pravou hladinu jednu vrstvu papíru a hned na její střed druhou suchou sponku. Před posledním kolem tipni čas potopení papíru. Dospělý změří sekundy do potopení, nejvýš 60. Použij stejnou hladinu, suchou sponku a poslední nový papír.",
+      "Na vodě jsou bublinky",
+      "Zbylo tu mýdlo. Opláchni misku, sponku i ruce čistou vodou. Sponku osuš a nalij novou vodu.",
     ]

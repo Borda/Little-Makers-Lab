@@ -2,13 +2,17 @@
 
 Compare the visibility of the same three ink lines above and below a red overlay. This activity examines light transmitted by a filter. The [colour-mixing card](../colour-mixing/) changes the proportions of paint instead.
 
-The filter passes mostly red light. White paper and some red inks both reflect enough red light for the filtered mark to become hard to distinguish from the background. Blue and black may still look dark. Exact visibility depends on the ink, film, and light. The paired uncovered and covered halves share the same ink, width, paper and room lighting. Use a well-lit indoor table and end the comparison if direct sun or glare obscures the marks. [Ohio University, Colour filters](https://people.ohio.edu/elster/psc1051/chap9.html)
+The filter passes mostly red light. White paper and some red inks both reflect enough red light for the filtered mark to become hard to distinguish from the background. Blue and black may still look dark. Exact visibility depends on the ink, film, and light. The paired uncovered and covered halves share the same ink, width, paper and room lighting. Use a well-lit indoor table and end the comparison if direct sun or glare obscures the marks. Never look at the sun through the film; the child reads this in step 3. [Ohio University, Colour filters](https://people.ohio.edu/elster/psc1051/chap9.html)
 
-Estimated materials cost is CZK 0–50 with scrap paper and clean, unprinted wrapper film. Reusable markers and ruler cost an estimated CZK 0–120 if they are not already on hand.
+The child draws the lines freehand, about as long as a finger, so no ruler or cutting is needed. Any flat piece of film of at least 9 × 4 cm works. A pale film or a dark red ink can leave the red line visible. The adult box then suggests a second layer of film or a lighter red marker. The opening and the step pictures keep the covered halves unseen. Only the drawing beside the explanation shows a possible result.
+
+The challenges turn the test into a hidden picture. A blue sign under red scribble should stay readable through the film, while a red sign under blue scribble should not. This follows from the statements below and still needs a trial with the actual inks. The trail continues to [mixing lights](../mixing-lights/), where two films give two coloured lights.
+
+Estimated materials cost is CZK 0–50 with scrap paper and clean, unprinted wrapper film. Reusable markers cost an estimated CZK 0–120 if they are not already on hand.
 
 ## 📐 Geometry
 
-The studio stages three 6 cm marks, each with 3 cm under the 9 × 4 cm overlay. Geometry checks contact and equal coverage. The artwork represents a possible result. A family trial must verify visibility with the actual materials.
+The studio stages three 6 cm marks, each with 3 cm under the 9 × 4 cm overlay. Geometry checks contact and equal coverage in the test position. For the opening the film then waits on the blank right margin, 2.0 cm from the nearest mark, so the result stays open. The artwork beside the explanation represents a possible result. A family trial must verify visibility with the actual materials.
 
 ## 🔬 Checked science
 
@@ -18,6 +22,8 @@ The studio stages three 6 cm marks, each with 3 cm under the 9 × 4 cm overlay. 
 - Black absorbs all colours, so it stays dark under any filter.[^6]
 
 ## 📝 Changelog
+
+- **v3.0** — Add a simpler start and a link to *Mixing coloured light*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Add family play and discovery tasks to *Colour filters* and revise the trial instructions.
 

@@ -1,15 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 252">
-  <path d="M18 77H440V179H18Z" fill="#bce9dc" stroke="#206363" stroke-width="4"/>
-  <path d="M18 77H176V128H18Z M282 128H440V179H282Z" fill="#57b9ab"/>
-  <path d="M18 128H440" fill="none" stroke="#206363" stroke-width="4" stroke-dasharray="11 8"/>
-  <path d="M176 75V128 M282 128V180" fill="none" stroke="#273d4c" stroke-width="7"/>
-  <circle cx="229" cy="128" r="8" fill="#273d4c"/>
-  <path d="M176 67V58H282V67 M176 188V198H282V188" fill="none" stroke="#273d4c" stroke-width="3"/>
-  <text x="229" y="46" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="54" fill="#273d4c">4 cm</text>
-  <path d="M471 115H518V103L545 128 518 153V141H471Z" fill="#237e94"/>
-  <path d="M563 150 678 118 875 77 875 113 681 155 565 187Z" fill="#bce9dc" stroke="#206363" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M563 150 557 105 674 74 678 118Z M722 145 719 102 875 68 875 113Z" fill="#57b9ab" stroke="#206363" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M565 187H616 M565 187 596 217" fill="none" stroke="#273d4c" stroke-width="3"/>
-  <path d="M603 188Q603 201 592 211" fill="none" stroke="#273d4c" stroke-width="3"/>
-  <text x="688" y="235" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="54" fill="#273d4c">45°</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" stroke-linecap="round" stroke-linejoin="round">
+  <title>The crank side: turning to the right and turning to the left</title>
+  <g transform="translate(125 63) rotate(-35)">
+    <rect x="-56" y="-21" width="112" height="42" rx="0" fill="#B5EBE3" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <rect x="86.5" y="66.5" width="77" height="50.4" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <circle cx="125" cy="63" r="3.5" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M125 63L134.1 35.0" fill="none" stroke="#9C2F22" stroke-width="7.25"/>
+  <path d="M125 63L134.1 35.0" fill="none" stroke="#F98A3C" stroke-width="4.45"/>
+  <path d="M89 32Q129 -8 167 30M166.9 18.0L167.0 30.0L155.8 25.8" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(375 63) rotate(35)">
+    <rect x="-56" y="-21" width="112" height="42" rx="0" fill="#B5EBE3" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <rect x="336.5" y="66.5" width="77" height="50.4" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <circle cx="375" cy="63" r="3.5" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M375 63L365.9 35.0" fill="none" stroke="#9C2F22" stroke-width="7.25"/>
+  <path d="M375 63L365.9 35.0" fill="none" stroke="#F98A3C" stroke-width="4.45"/>
+  <path d="M411 32Q371 -8 333 30M344.2 25.8L333.0 30.0L333.1 18.0" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M250 6V112" fill="none" stroke="#B9CDD5" stroke-width="3"/>
 </svg>

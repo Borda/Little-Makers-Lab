@@ -1,25 +1,51 @@
 title: Time for a hike
-question: 🔮 Predict – How long a break fits if you have to arrive by 9:50?
+question: 🔮 Predict – You set off at 9.00 for a bus at 9.50. How long a break fits in?
 materials:
-  - item: 📄 1 sheet of squared paper
+  - item: 📄 2 sheets of squared paper
+    detail: A4
 tools:
-  - item: ✏️ Pencil and 3 coloured pencils
+  - item: ✏️ Pencils in grey, blue, green and yellow
   - item: 📏 Ruler
+    detail: at least 20 cm
+  - item: ✂️ Scissors
 steps:
-  - 📏 Draw 3 rows of 10 squares. The left edge is 9:00 and each square is 5 min.
-  - Colour 3 squares of walking in each row. Then colour a 1, 2 and 3 square break for a snack or game you choose.
-  - After the break, colour 4 squares for the second leg. Keep walking times fixed.
-  - ✅ Count the free squares before 9:50. Record spare minutes. Where do you have at least 5 min?
+  - 📏 Draw a 20 × 2 cm time line with 10 boxes of 2 cm. Write 9.00 at the left, 9.50 at the right.
+  - ✂️ Colour and cut out a 6 cm blue walk, 8 cm green walk and 3 yellow 2 cm breaks. All are 2 cm wide.
+  - "Write three guesses: how many minutes are left? Lay the blue piece at 9.00, then 1 break and the green piece right behind."
+  - ✅ Count the empty boxes in fives. Note spare time. Slide the green piece away, add a break, repeat.
 rows: [Break, My guess, Spare (min)]
 variants: [5 min, 10 min, 15 min]
-reason: Walking and breaks both take time. Uncoloured squares are spare time for delays.
-help: At the table, show the first five-minute square. The route and times are fictional.
+reason: The walks stay the same, but a break pushes the green piece along. So you arrive later with less time to spare. Was your guess right? A morning sock hunt does the same.
+help: Show the first box, 9.00 to 9.05. The times are made up. Plan hikes together.
 challenges:
-  - Pick a break for a snack or game.
-  - Read the arrival time in each row.
-  - Guess spare time if you start 5 min later. Keep the walks and breaks. Count the minutes.
-how: 🛠️ Draw a timeline
+  child: Read the arrival time at the end of the green piece with 1 break and then with 3. How many minutes apart are they?
+  teen: Take the breaks off and move the blue piece 1 box to 9.05. Guess how many breaks fit with at least 5 min left. Test it.
+easier: A younger friend invents what you will do in the break and slides the yellow piece in.
+next: You reach the bus. But can you change to the next one?
+how: 🛠️ Make a time line
 why: 💡 Understand spare time
 test: 🧪 Count the time
 improve: 🚀 Adjust the plan
-gap: One square
+gap: One box
+construction:
+  - [
+      "Draw the time line",
+      "Turn the paper sideways. Use the ruler to draw a rectangle 20 × 2 cm. Two centimetres are 4 squares of 5 mm. Draw a line across every 2 cm. Count the boxes, there should be 10. Write 9.00 above the left end and 9.50 above the right end.",
+    ]
+  - [
+      "Prepare the walks and breaks",
+      "On the second sheet draw a piece 6 × 2 cm, a piece 8 × 2 cm and 3 breaks 2 × 2 cm. Colour the shorter walk blue, the longer one green and the breaks yellow. Cut out all 5 pieces along the lines and put the scissors away.",
+    ]
+  - [
+      "Put the hike together",
+      "The start of the blue piece belongs on the 9.00 line. Slide a break up to its end and the green piece right behind the break. Now read the hike from the left: you walk, rest and walk again. Where the green piece ends, you reach the stop.",
+    ]
+checks:
+  - [
+      "There is a gap between the pieces",
+      "A gap takes up extra time. Push the pieces close together. Keep the start of the blue piece at 9.00.",
+    ]
+  - [
+      "The green piece ends in the middle of a box",
+      "One of the pieces has the wrong length. Measure them all and cut the wrong one again.",
+    ]

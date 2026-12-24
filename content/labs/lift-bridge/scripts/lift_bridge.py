@@ -7,7 +7,7 @@ Scope: Work in centimetres from the prepared geometry. The deck is a rigid flat 
     reaches the base board. Masses come from estimated densities and give the expected pull only; they do not
     include friction of the string over the straws.
 Usage: Run make model lift-bridge or make render lift-bridge from the project root.
-Outputs: Print measurements and leave the open bridge with one counterweight ball and the boat in the lane.
+Outputs: Print measurements and leave the lowered bridge with an empty hook and the boat waiting beside it.
 Failure: Reject a skewer that can leave its notches, a deck that rubs the rolls, a tail that hits the board or
     tower, an open deck that still blocks the mast or a counterweight that opens the deck on its own.
 Used by: The studio for the lift bridge card and the chapter preview.
@@ -188,8 +188,8 @@ def _moments(d, pivot, under, alpha, theta):
     print(f"Estimated deck {deck:.1f} g, ball {ball:.1f} g, string arm {arm(alpha):.1f} cm when closed")
 
 
-def _deck(d, pivot, under, theta, card):
-    """Build the rigid card deck turned by theta and return it."""
+def _deck(d, pivot, under, theta, card) -> None:
+    """Build the rigid card deck turned by theta."""
     length, width, thick = d["deck"]
     corners = [(-d["tail"], under), (length - d["tail"], under), (length - d["tail"], under + thick)]
     corners.append((-d["tail"], under + thick))
@@ -200,9 +200,8 @@ def _deck(d, pivot, under, theta, card):
             vertices.append((x, y, z))
     faces = [(0, 1, 2, 3), (7, 6, 5, 4), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (3, 7, 4, 0)]
     part = mesh_object("Card deck", vertices, faces, card)
-    (_, x1), (y0, y1), _ = mesh_bounds(part)
+    _, (y0, y1), _ = mesh_bounds(part)
     check_length("Deck width", round(y1 - y0, 4), width)
-    return part, x1
 
 
 def _axle(d, skewer, straw):
@@ -241,40 +240,49 @@ def _tower(d, plastic, tape):
 
 
 def _string(d, start, tops):
-    """Run the string from the deck tip over both tower straws down to the clip bundle on the board."""
+    """Run the string from the deck tip over both tower straws down to the empty hook."""
     base, depth = d["board"][2], d["tower"][0]
     hang = -d["tower_gap"] - depth - d["cord_radius"]
-    hook = base + d["bundle"]
+    hook = base + d["hook_height"]
     curve = bpy.data.curves.new("Cotton", "CURVE")
     curve.dimensions = "3D"
     curve.bevel_depth = d["cord_radius"]
     path = curve.splines.new("POLY")
-    points = [start, tops[0], tops[1], (hang, base + d["tower"][2] + d["straw_radius"]), (hang, hook + 1)]
+    points = [start, tops[0], tops[1], (hang, base + d["tower"][2] + d["straw_radius"]), (hang, hook + 2.6)]
     path.points.add(len(points) - 1)
     for point, (x, z) in zip(path.points, points, strict=True):
         point.co = (x, 0, z, 1)
-    curve.materials.append(material("White cotton", (0.88, 0.86, 0.8), (14, 14, 14), 0.01))
+    curve.materials.append(material("Red cotton string", (0.7, 0.1, 0.06), (14, 14, 14), 0.01))
     bpy.context.collection.objects.link(bpy.data.objects.new("String", curve))
-    metal = material("Paper clips", (0.72, 0.74, 0.78), (40, 40, 40), 0.001, 0.25)
-    box("Hook", (hang, 0, hook + 0.5), (0.1, 0.8, 1), metal, 0)
-    for k in range(7):
-        box("Clip", (hang - 0.2 + 0.07 * k, -0.9 + 0.3 * k, base + d["bundle"] / 2), (0.08, 0.8, d["bundle"]), metal, 0)
+    metal = material("Metal paper clip", (0.72, 0.74, 0.78), (40, 40, 40), 0.001, 0.25)
+    wire = bpy.data.curves.new("Hook wire", "CURVE")
+    wire.dimensions = "3D"
+    wire.bevel_depth = 0.05
+    bend = wire.splines.new("POLY")
+    shape = [(0.3, 2.3), (0, 2.6), (-0.3, 2.3), (0, 1.9), (0, 0.6), (-0.2, 0.15), (-0.5, 0), (-0.8, 0.2), (-0.9, 0.7)]
+    bend.points.add(len(shape) - 1)
+    for point, (y, z) in zip(bend.points, shape, strict=True):
+        point.co = (hang, y, hook + z, 1)
+    wire.materials.append(metal)
+    bpy.context.collection.objects.link(bpy.data.objects.new("Hook", wire))
 
 
 def _boat(d):
-    """Stand the pencil mast in plasticine in a bottle cap on the river lane."""
+    """Stand the pencil mast in plasticine in a bottle cap on the lane, beside the lowered bridge."""
     base, (width, height) = d["board"][2], d["cap"]
-    x = d["boat_lane"]
+    x, y = d["boat_lane"], d["boat_waits"]
+    if abs(y) - width / 2 < d["deck"][1] / 2 + 1:
+        raise ValueError("The waiting boat must stand clear of the lowered bridge")
     smooth_cylinder(
         "Bottle cap",
-        (x, 0, base + height / 2),
+        (x, y, base + height / 2),
         width / 2,
         height,
         material("Blue cap", (0.08, 0.3, 0.8), (20, 20, 20), 0.002, 0.35),
         sides=48,
     )
-    clay = material("Green plasticine", (0.2, 0.55, 0.2), (18, 18, 18), 0.006, 0.5)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=1, location=(x, 0, base + height))
+    clay = material("Green plasticine", (0.1, 0.5, 0.2), (18, 18, 18), 0.006, 0.5)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=1, location=(x, y, base + height))
     lump = bpy.context.object
     lump.name = "Plasticine"
     lump.scale = (1.3, 1.3, 0.7)
@@ -282,24 +290,12 @@ def _boat(d):
     length = d["mast_length"]
     smooth_cylinder(
         "Pencil mast",
-        (x, 0, base + height - d["mast_embed"] + length / 2),
+        (x, y, base + height - d["mast_embed"] + length / 2),
         d["mast_radius"],
         length,
         material("Yellow pencil", (1.0, 0.72, 0.08), (20, 20, 20), 0.002),
         sides=6,
     )
-
-
-def _ball(d, pivot, under, theta, y, clay):
-    """Press one counterweight ball onto the tail mark."""
-    r = d["ball_diameter"] / 2
-    x, z = _turn(pivot, -d["counterweight_at"], under + d["deck"][2] + r, theta)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=r, location=(x, y, z))
-    ball = bpy.context.object
-    ball.name = "Counterweight ball"
-    ball.data.materials.append(clay)
-    for face in ball.data.polygons:
-        face.use_smooth = True
 
 
 def _site(d):
@@ -326,7 +322,7 @@ def _site(d):
 
 
 def assemble() -> None:
-    """Check the bridge from closed to open, then leave it open with one ball and the boat in the lane."""
+    """Check the bridge from closed to open, then leave it lowered with the boat waiting beside it."""
     d = dimensions()
     _check_hinge(d)
     pivot, straw, under = _hinge(d)
@@ -336,14 +332,14 @@ def assemble() -> None:
     _check_swing(d, pivot, under, alpha, theta)
     _moments(d, pivot, under, alpha, theta)
     card = _site(d)
-    _, right = _deck(d, pivot, under, theta, card)
+    right, _ = _turn(pivot, d["deck"][0] - d["tail"], under, theta)
     _check_boat(d, pivot, under, alpha, theta, right)
+    _deck(d, pivot, under, alpha, card)
     plastic = _axle(d, pivot, straw)
     tape = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
     tops = _tower(d, plastic, tape)
     attach, _ = _string_points(d, pivot, under)
-    _string(d, attach(theta), tops)
+    _string(d, attach(alpha), tops)
     _boat(d)
-    _ball(d, pivot, under, theta, 0, material("Red plasticine", (0.8, 0.12, 0.08), (18, 18, 18), 0.006, 0.5))
     light((-40, -120, 120), (5, 0, 12), 120000, 90)
     light((80, -40, 90), (5, 0, 10), 60000, 80)

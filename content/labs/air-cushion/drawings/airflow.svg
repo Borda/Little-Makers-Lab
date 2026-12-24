@@ -1,10 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="139" viewBox="0 0 500 139">
-  <!-- Simplified side sections show a shut cap and an open air path. -->
-  <path d="M12 116H226M274 116H488" fill="none" stroke="#173A50" stroke-width="4" stroke-linecap="round"/>
-  <path d="M30 105H106V115H30ZM130 105H208V115H130ZM291 91H368V101H291ZM392 91H469V101H392Z" fill="#4B8994" stroke="#173A50" stroke-width="2"/>
-  <path d="M95 77H106V105H95ZM130 77H142V105H130ZM357 63H368V91H357ZM392 63H404V91H392Z" fill="#315F90" stroke="#173A50" stroke-width="2"/>
-  <path d="M101 69H137V83H101Z M363 48H373V73H363ZM387 48H397V73H387Z" fill="#E7D7B5" stroke="#173A50" stroke-width="2"/>
-  <path d="M100 70C101 55 74 52 76 30C78 1 159 1 162 30C163 53 138 55 137 70ZM363 50C366 39 333 42 333 22C333 -1 425 -1 425 22C425 42 395 40 397 50Z" fill="#FA944C" stroke="#8A3D16" stroke-width="3"/>
-  <path d="M119 43V62M113 56L119 62L125 56M380 28V97M373 88L380 97L387 88M372 103Q351 111 330 109M337 104L330 109L337 113M389 103Q411 111 432 109M425 104L432 109L425 113" fill="none" stroke="#126981" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M13 120L22 132M34 120L43 132M55 120L64 132M76 120L85 132M97 120L106 132M118 120L127 132M139 120L148 132M160 120L169 132M181 120L190 132M202 120L211 132M274 120L283 132M295 120L304 132M316 120L325 132M337 120L346 132M358 120L367 132M379 120L388 132M400 120L409 132M421 120L430 132M442 120L451 132M463 120L472 132" fill="none" stroke="#8D7460" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 120" stroke-linecap="round" stroke-linejoin="round">
+  <title>With the cap closed the air stays in the balloon; with the cap open it flows out under the disc</title>
+  <path d="M234 6V118" fill="none" stroke="#B9CDD5" stroke-width="2"/>
+  <path d="M100.1 82.7V69.7C96 60.7 76 60.7 76 36.7V6M127.9 82.7V69.7C132 60.7 152 60.7 152 36.7V6" fill="none" stroke="#9C2F22" stroke-width="6.4"/>
+  <path d="M100.1 82.7V69.7C96 60.7 76 60.7 76 36.7V6M127.9 82.7V69.7C132 60.7 152 60.7 152 36.7V6" fill="none" stroke="#F98A3C" stroke-width="3.6"/>
+  <path d="M104.2 110.0H36.0V104.2H104.2Z" fill="#3FA39C" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M94.5 104.2L85.4 104.2L94.5 95.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.3"/>
+  <path d="M100.3 104.2H94.5V84.7H102.8V89.9H100.3Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M107.5 91.2H103.1V71.7H110.1V76.2H107.5Z" fill="#FFF3D2" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M123.8 110.0H192.0V104.2H123.8Z" fill="#3FA39C" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M133.5 104.2L142.6 104.2L133.5 95.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.3"/>
+  <path d="M127.7 104.2H133.5V84.7H125.2V89.9H127.7Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M120.5 91.2H124.9V71.7H117.9V76.2H120.5Z" fill="#FFF3D2" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M110.4 89.9V71.7H117.6V89.9Z" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.4"/>
+  <rect x="10" y="111" width="208" height="6" rx="2" fill="#B9CDD5"/>
+  <path d="M114 8L114 66.45M119.1 59.02L114 66.45L108.9 59.02" fill="none" stroke="#1F88C9" stroke-width="3.6"/>
+  <path d="M340.1 69.0V56.0C336 47.0 316 47.0 316 23.0V6M367.9 69.0V56.0C372 47.0 392 47.0 392 23.0V6" fill="none" stroke="#9C2F22" stroke-width="6.4"/>
+  <path d="M340.1 69.0V56.0C336 47.0 316 47.0 316 23.0V6M367.9 69.0V56.0C372 47.0 392 47.0 392 23.0V6" fill="none" stroke="#F98A3C" stroke-width="3.6"/>
+  <path d="M344.2 103.5H276.0V97.7H344.2Z" fill="#3FA39C" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M334.5 97.7L325.4 97.7L334.5 88.6Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.3"/>
+  <path d="M340.4 97.7H334.5V78.2H342.8V83.4H340.4Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M347.5 77.5H343.1V58.0H350.1V62.6H347.5Z" fill="#FFF3D2" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M363.8 103.5H432.0V97.7H363.8Z" fill="#3FA39C" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M373.5 97.7L382.6 97.7L373.5 88.6Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.3"/>
+  <path d="M367.6 97.7H373.5V78.2H365.2V83.4H367.6Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M360.5 77.5H364.9V58.0H357.9V62.6H360.5Z" fill="#FFF3D2" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M350.4 83.4V65.2H357.6V83.4Z" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.4"/>
+  <rect x="250" y="111" width="208" height="6" rx="2" fill="#B9CDD5"/>
+  <path d="M354 8L354 52.8M359.1 45.37L354 52.8L348.9 45.37" fill="none" stroke="#1F88C9" stroke-width="3.6"/>
+  <path d="M347 106.8L258 106.8M264.6 111.3L258 106.8L264.6 102.3" fill="none" stroke="#1F88C9" stroke-width="3"/>
+  <path d="M361 106.8L450 106.8M443.4 102.3L450 106.8L443.4 111.3" fill="none" stroke="#1F88C9" stroke-width="3"/>
 </svg>

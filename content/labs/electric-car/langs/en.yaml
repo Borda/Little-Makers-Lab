@@ -1,45 +1,64 @@
 title: Electric car
-question: 🔮 Predict – What will weaker batteries change?
+question: 🔮 Predict – A toy car’s batteries wear down. How will its run change?
 materials:
-  - item: 🟨 Tape for 2 lines
+  - item: 🟨 Tape for two lines
     alternative: washable chalk
   - item: 🔋 Fresh and weaker batteries
+    alternative: weak ones from a slow toy
 tools:
-  - item: 🛒 Borrowed kit car
-    alternative: sample run log
+  - item: 🚗 Battery toy car
+    alternative: or a borrowed one
   - item: 📏 Tape measure, 🕒 stopwatch, ✏️ pencil
 steps:
-  - "📏 Name the finish. Mark two lines 1 m apart on a level dry floor. Leave room past the finish."
-  - 🧑 Nose at start. Time as an adult switches on and lets go without pushing.
-  - Stop at the finish. Repeat. 🧑 Run 3 has weaker batteries.
-  - ✅ Record whole seconds only. With the sample, subtract each start from its finish.
-rows: [Run, Prediction (s), Time (s)]
+  - "📏 Tape two lines, start and finish, 1 m apart on a dry, level floor. Leave 1 m clear past the finish."
+  - Set the fresh-battery car 30 cm before the start. Write a guess. Take the stopwatch and switch on.
+  - Start timing as the nose (front) crosses the start. Stop as it crosses the finish. Switch off and write whole seconds. Reset and repeat from step 2.
+  - 🧑 An adult puts in all the weaker batteries. ✅ Guess, then time run three. What changed?
+rows: [Run, Guess (s), Time (s)]
 variants: [1 · fresh, 2 · fresh, 3 · weaker]
-reason: A weaker battery drives less current into the motor. It turns slower, so the car takes longer.
-help: Preassembled car up to 3 V, away from mains. Swap all batteries together. Leave the wires fitted. Stop for damage or heat.
+reason: A weaker battery pushes current into the motor less strongly. The motor and wheels turn more slowly, so the car takes longer to finish. Were you right? Car lights left on dim this way too.
+help: Ready-made car up to 3 V, no mains. Swap batteries together, never mix. Leave wires alone. Stop for damage or heat.
 challenges:
-  - "Call the finish when the nose crosses."
-  - "How far apart are the fresh battery times?"
-  - "Predict a second weak battery time. Same start, no push. Compare."
-how: 🛠️ Mark a course
-why: 💡 Understand the battery
+  child: How many seconds apart are the two runs with fresh batteries? What might cause that?
+  teen: Keep the weaker batteries in. Double the track. Guess, time it and compare with run 3.
+easier: A younger helper sits at the finish and waves when the nose crosses the line.
+next: The motor turned wheels. Now dress them in a track.
+how: 🛠️ Set up the race
+why: 💡 Understand battery push
 test: 🧪 Time three runs
-improve: 🚀 Compare batteries
-gap: Sample run log
+improve: 🚀 Try more
+gap: From line to line
 construction:
   - [
-      "Inspect the car",
-      "🧑 With an adult, pick a ready-made car up to 3 V with fresh batteries. Keep it off. Check the wheels. Leave the wires alone. Stop if it is damaged or hot.",
+      "Put in the batteries",
+      "🧑 An adult checks the car and its wires and puts in all the fresh batteries. Set the weaker ones aside. Switch the car on, let it roll a little and switch it off. Keep fingers away from the wheels.",
     ]
   - [
-      "Mark the start",
-      "Stick tape across the track on a dry, level floor. Line up zero on the tape measure with the edge nearest the car. Stretch the measure along the lane.",
+      "Tape the start",
+      "Find a dry, level floor. Choose a smooth one or a short-pile carpet. All runs use the same one. Stick tape across the track and smooth it down.",
     ]
   - [
-      "Measure the track",
-      "Lay the second strip with its near edge at the 1 m mark. Check the distance along the other side of the lane too. Leave room beyond the finish.",
+      "Tape the finish",
+      "Put the zero of the tape measure at the edge of the start that the car crosses first. Stretch it out straight. Stick the second tape with its near edge at the 1 m mark. Measure the track at the other ends of the tapes too.",
     ]
   - [
-      "Line up the nose",
-      "Put the tape measure aside. Line the nose of the switched-off car up with the near edge of the start. Reset the stopwatch. 🧑 An adult switches on and off. Stop if it veers.",
+      "Place the car",
+      "Put the tape measure away. The nose is the front of the car. Place the switched-off car with its nose 30 cm before the start. Does it point straight at the finish? Reset the stopwatch. Write your guess in the table.",
+    ]
+  - [
+      "Start the stopwatch",
+      "Lay the stopwatch on your palm. Switch the car on with your other hand and bring that hand straight to the stopwatch. Watch the nose. Does it touch the tape? Tap the button. Too quick for you? Reset the stopwatch and set the car 60 cm before the start in every run.",
+    ]
+  - [
+      "Stop the stopwatch",
+      "Walk beside the car and keep watching the nose. Does it touch the second tape? Tap the button. Catch the car from above, away from the wheels, and switch it off. Write the time.",
+    ]
+checks:
+  - [
+      "The car veers off the track",
+      "Switch it off and place it again with the nose pointing straight at the finish. Still veering? Choose another car.",
+    ]
+  - [
+      "The car finishes in a moment",
+      "Does a run take less than 3 seconds? Tape the finish 2 m from the start. Time all the runs again.",
     ]

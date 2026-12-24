@@ -2,9 +2,9 @@
 
 Purpose: Give the publication a dimensional view of the pale leaves with their cut ends dipping into water.
 Scope: Read fixed dimensions in centimetres through the shared studio. The model shows fresh foliage, cup walls,
-    two water levels and one possible pattern of dye above the right cup. Vessel surfaces are simplified cylinders.
+    and two water levels before any dye shows in the right leaf. Vessel surfaces are simplified cylinders.
 Usage: Run make model cabbage-veins or make lab cabbage-veins from the repository root.
-Outputs: Add the cups, leaves, stylised veins and tray to the local Blender scene and log the checked dimensions.
+Outputs: Add the cups, leaves, pale veins and tray to the local Blender scene and log the checked dimensions.
 Failure: Raise ValueError if either leaf emerges from its water, hits a cup wall or overlaps the neighbouring leaf.
 Used by: The model check, chapter preview and illustrated standalone page via the shared Blender studio.
 """
@@ -61,7 +61,7 @@ def _line(name, points, radius, surface):
     data.materials.append(surface)
 
 
-def _leaf(cx, d, green, pale, ink):
+def _leaf(cx, d, green, pale):
     """Create a broad wrinkled blade with a pale rachis and branching ribs."""
     stations = 48
     columns = 16
@@ -91,12 +91,10 @@ def _leaf(cx, d, green, pale, ink):
         return x, y - 0.074, z
 
     _line("Ivory midrib", [front(i / 48, 0) for i in range(46)], 0.13, pale)
-    if ink:
-        _line("Example of blue in xylem", [front(i / 48, 0.048) for i in range(29)], 0.075, ink)
     for start in (0.27, 0.37, 0.47, 0.57, 0.67, 0.77):
         for side in (-1, 1):
             rib = [front(start + (i / 12) ** 1.35 * 0.14, side * i * 0.073) for i in range(13)]
-            _line("Branch vein", rib, 0.043, ink if ink and start <= 0.47 else pale)
+            _line("Branch vein", rib, 0.043, pale)
     return blade
 
 
@@ -123,14 +121,13 @@ def assemble() -> None:
     dye = material("Blue food dye", (0.008, 0.14, 0.68), (1, 1, 1), 0, 0.17)
     green = material("Rippling pale cabbage leaf", (0.49, 0.67, 0.19), (9, 4, 8), 0.026, 0.48)
     rib = material("Ivory vein", (0.88, 0.91, 0.56), (3, 3, 3), 0.008)
-    ink = material("Blue in veins", (0.005, 0.24, 0.69), (3, 3, 3), 0.008)
     leaves = []
     for side in (-1, 1):
         cx = side * d["spacing"] / 2
         _cup(cx, cup_r, cup_h, wall, clear)
         water_radius = cup_r * (0.9 + 0.1 * (fill / cup_h)) - wall - 0.04
         _cup(cx, water_radius, fill, 0, dye if side > 0 else clear_water, bottom=wall + 0.03)
-        leaves.append(_leaf(cx, d, green, rib, ink if side > 0 else None))
+        leaves.append(_leaf(cx, d, green, rib))
         points = [v.co for v in leaves[-1].data.vertices]
         base = min(v.z for v in points)
         if not isclose(max(v.z for v in points) - base, d["leaf_length"], abs_tol=0.00001):

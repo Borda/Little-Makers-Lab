@@ -5,7 +5,7 @@ Scope: Read the three sets of radial distances in centimetres from out/geometry.
     those directions for a continuous, deliberately simplified sample. The data describe an illustration
     of uneven growth and do not estimate the growth of a particular tree.
 Usage: Run make model tree-rings or make render tree-rings from the project root.
-Outputs: Add wood, bark and marked paper to the shared studio and print the measured gaps on each ray.
+Outputs: Add wood, bark and one blank strip to the shared studio and print the measured gaps on each ray.
 Failure: Raise ValueError if boundaries cross, paper misses the wood or marks do not line up with the rings.
 Used by: tools/studio.py during model preparation and illustrated publication.
 """
@@ -113,9 +113,9 @@ def _paper_trials(d, mesh, boundaries):
             raise ValueError("Paper must reach beyond the last ring")
         gaps = [round(y - x, 3) for x, y in pairwise(distances)]
         print(f"Growth widths {direction} (cm): {gaps}")
-        if quarter:
-            for obj in [strip, *marks]:
-                bpy.data.objects.remove(obj, do_unlink=True)
+        # The opening keeps only a blank strip, so it does not give the widest ring away.
+        for obj in [strip, *marks] if quarter else marks:
+            bpy.data.objects.remove(obj, do_unlink=True)
 
 
 def assemble() -> None:

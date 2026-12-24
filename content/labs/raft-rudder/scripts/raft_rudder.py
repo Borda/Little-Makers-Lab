@@ -1,7 +1,7 @@
 """Build the foam cabin boat and check its rotating rudder.
 
 Purpose: Check the rudder fit at three settings and show the finished toy at the surface of a shallow household basin.
-Scope: Read centimetres from out/geometry.json. Check the centred shaft, hull and cabin, blade clearances and dry stand.
+Scope: Read centimetres from out/geometry.json. Check the centred shaft, hull and cabin, blade clearances and dry stand on a cup.
     The waterline is an illustrative draft. The model does not predict actual trim, wet adhesive grip or turning.
 Usage: Run make model raft-rudder or make render raft-rudder from the root of the project.
 Outputs: Add the basin, water, tile floor and fitted cabin boat to the shared Blender scene and log clearances.
@@ -89,8 +89,9 @@ def _rudder(d, axis, bottom, deck, shelf_gap, marker):
     gap, angle = d["blade_gap"], d["turn_degrees"]
     diameter, shaft_height = d["shaft"]
     above = d["shaft_above_deck"]
+    flag_length, flag_height = d["flag"]
     wood = material("Bamboo", (0.56, 0.33, 0.13), (12, 12, 1), 0.008)
-    tape = material("Red waterproof tape", (0.75, 0.043, 0.018), (18, 18, 18), 0.018, 0.44)
+    tape = material("Yellow waterproof tape", (0.86, 0.5, 0.03), (18, 18, 18), 0.018, 0.44)
     plastic = material("Red plastic lid", (0.78, 0.052, 0.025), (18, 18, 18), 0.005, 0.27)
     bpy.ops.mesh.primitive_cylinder_add(
         radius=diameter / 2, depth=shaft_height, location=(axis, 0, deck + above - shaft_height / 2)
@@ -103,20 +104,22 @@ def _rudder(d, axis, bottom, deck, shelf_gap, marker):
     blade_tip = blade_top - tall
     if not 0 < blade_tip < blade_top < d["water_depth"] < deck:
         raise ValueError("The blade needs water above it and clearance above the basin floor")
-    if not blade_tip < deck + above - shaft_height < blade_top - 1:
-        raise ValueError("The shaft must support at least one centimetre of the blade")
+    if not isclose(deck + above - shaft_height, blade_tip, abs_tol=0.001):
+        raise ValueError("The blade must end level with the lower end of the shaft")
     if not 0 < angle < 45 or shelf_gap <= 0:
         raise ValueError("Use modest symmetric settings with positive shelf clearance")
 
     blade = box("Lid rudder", (0, 0, 0), (chord, gauge, tall), plastic, 0.025)
-    pointer = box("Tape pointer", (0, 0, 0), (1.25, 0.08, 0.64), tape, 0.035)
-    joint = box("Waterproof tape at the axle", (0, 0, 0), (0.6, 0.34, 1.4), tape, 0.11)
+    pointer = box("Tape flag", (0, 0, 0), (flag_length, 0.08, flag_height), tape, 0.035)
+    joint = box("Waterproof tape at the axle", (0, 0, 0), (1.1, 0.34, 1.6), tape, 0.11)
     for degrees in (0, angle, -angle):
         turn = radians(degrees)
         aft = Vector((-cos(turn), sin(turn), 0))
         blade.location = Vector((axis, 0, blade_top - tall / 2)) + aft * (chord / 2 - diameter / 3)
-        pointer.location = Vector((axis, 0, deck + above - 0.26)) + aft * 0.48
-        joint.location = Vector((axis, 0, blade_top - 0.8)) + aft * 0.12
+        pointer.location = Vector((axis, 0, deck + above - 0.1 - flag_height / 2)) + aft * (
+            flag_length / 2 - diameter / 2
+        )
+        joint.location = Vector((axis, 0, blade_top - tall / 2)) + aft * 0.35
         for part in (blade, pointer, joint):
             part.rotation_euler.z = -turn
         bpy.context.view_layer.update()
@@ -133,42 +136,43 @@ def _rudder(d, axis, bottom, deck, shelf_gap, marker):
             f"Rudder {degrees:+g}°: sideways offset {aft_tip.y:+.2f} cm, hull gap {gap:.2f} cm, "
             f"bottom gap {lowest:.2f} cm, shelf gap {shelf_gap:.2f} cm"
         )
+    for degrees in (0, angle, -angle):
+        turn = radians(degrees)
+        reach = d["shaft_from_stern"] / cos(turn)
+        line = box("Rudder line", (0, 0, 0), (reach - 0.3, 0.09, 0.02), marker, 0.008)
+        line.location = Vector((axis, 0, deck)) + Vector((-cos(turn), sin(turn), 0)) * (reach / 2 + 0.1)
+        line.rotation_euler.z = -turn
     box("Centred push mark", (-d["hull"][0] / 2, 0, deck - 0.46), (0.02, 0.55, 0.35), marker, 0.008)
     return shaft
 
 
 def assemble() -> None:
-    """Check stock, deck symmetry, shaft fit and shelf support before saving the basin scene."""
+    """Check stock, deck symmetry, shaft fit and the cup support before saving the basin scene."""
     d = dimensions()
     length, span, thick = d["hull"]
     cabin_l, cabin_w, cabin_h = d["cabin"]
-    rail_l, rail_w, rail_h = d["shelf_rail"]
+    stand_width, stand_height = d["stand"]
     stock_l, stock_w, stock_h = d["foam_blank"]
     cut = d["bow_cut"]
     if not 0 < cut < span / 2 or not (cabin_l / 2 < length / 2 - cut and cabin_w < span):
         raise ValueError("The symmetric bow cuts must leave a flat, full-width deck under the cabin")
-    if not (
-        stock_l >= length + cabin_w
-        and stock_w >= span + rail_w
-        and stock_w >= cabin_l
-        and stock_h >= max(thick, cabin_h, rail_h)
-    ):
-        raise ValueError("The hull, cabin and rails must fit the stock offcut")
-    if not (length >= 2 * rail_l and 2 * rail_w < span and rail_l / 2 < length / 2 - cut):
-        raise ValueError("Place two symmetric supports under the flat middle of the hull")
+    if not (stock_l >= length + cabin_w and stock_w >= max(span, cabin_l) and stock_h >= max(thick, cabin_h)):
+        raise ValueError("The hull and cabin must fit the stock offcut")
+    if not 0 < stand_width < min(span, length - 2 * d["shaft_from_stern"]):
+        raise ValueError("The upturned cup must fit under the middle of the hull, clear of the rudder")
     diameter = d["shaft"][0]
     axis = -length / 2 + d["shaft_from_stern"]
     if not -length / 2 + diameter / 2 < axis < -cabin_l / 2 - diameter / 2:
         raise ValueError("The hole must fit between the stern and cabin")
-    shelf_gap = rail_h - d["blade_gap"] - d["blade"][2]
+    shelf_gap = stand_height - d["blade_gap"] - d["blade"][2]
     bottom = d["water_depth"] - d["draft"]
     deck = bottom + thick
     if not 0 < d["draft"] < thick or not d["water_depth"] < d["basin"][2]:
         raise ValueError("The modeled waterline must cross the hull below the deck and basin rim")
 
     _basin(d)
-    hull_color = material("Golden closed-cell foam", (0.89, 0.42, 0.025), (27, 27, 27), 0.068)
-    cabin_color = material("Cream closed-cell foam", (0.83, 0.73, 0.47), (25, 25, 25), 0.055)
+    hull_color = material("White closed-cell foam", (0.86, 0.87, 0.86), (27, 27, 27), 0.068)
+    cabin_color = material("White closed-cell cabin foam", (0.84, 0.85, 0.84), (25, 25, 25), 0.055)
     hull = _foam_hull(length, span, cut, bottom, deck, hull_color)
     cabin, marker = _cabin(d, deck, cabin_color)
     bpy.ops.mesh.primitive_cylinder_add(radius=diameter / 2, depth=thick + 0.5, location=(axis, 0, (bottom + deck) / 2))

@@ -1,7 +1,7 @@
 """Model a folded tabletop tent and measure its alternative guy positions.
 
 Purpose: Show the ridge attachment and the difference between side and end anchors.
-Scope: Read all lengths in centimetres. The card model shows the tent at rest. The guy is represented as a line at the onset of tension and the elastic is shown outstretched at the prescribed measuring length.
+Scope: Read all lengths in centimetres. The opening shows the tent at rest with a loose line and band. Hidden cords measure both anchor positions at the onset of tension and the flat length of the band.
 Usage: Run make model tent-bracing or make render tent-bracing from the repository root.
 Outputs: Build the tent and its two alternative anchor locations. Report roof fit, anchor reach, and pull alignment.
 Failure: Invalid roof dimensions or unavailable anchoring space fail the model before publishing it.
@@ -30,6 +30,16 @@ def _cord(name: str, points: list[Vector], width: float, color):
     bpy.context.collection.objects.link(obj)
     curve.materials.append(color)
     return obj
+
+
+def _curve(start: Vector, first: Vector, second: Vector, end: Vector) -> list[Vector]:
+    """Sample a cubic curve for a slack string or band."""
+    points = []
+    for index in range(33):
+        t = index / 32
+        u = 1 - t
+        points.append(start * u**3 + first * 3 * u * u * t + second * 3 * u * t * t + end * t**3)
+    return points
 
 
 def _roof(d: dict, card):
@@ -95,7 +105,7 @@ def _check_trial(d: dict, cover, base, cords: list, elastic) -> None:
 
 
 def assemble() -> None:
-    """Set up the two measured guy positions and show the side-anchor trial."""
+    """Measure both hidden guy positions and show the tent before an anchor is chosen."""
     d = dimensions()
     fiber = material("Orange card", (0.84, 0.25, 0.036), (25, 20, 19), 0.021)
     base_color = material("Heavy paperboard", (0.55, 0.32, 0.16), (12, 18, 19), 0.038)
@@ -108,21 +118,41 @@ def assemble() -> None:
     cover = _roof(d, fiber)
     ridge = Vector((0, 0, cover.data.vertices[2].co.z))
     for side in (-1, 1):
-        x = side * (d["foot_spacing"] / 2 + 0.13)
-        box("Foot tape", (x, d["sheet_length"] / 2, 0.011), (1.45, d["sheet_length"], 0.025), tape, 0.01)
+        # The strip lies on the outside of the roof and turns under the floor.
+        foot = (side * (d["foot_spacing"] / 2 - 0.36 + 0.07), d["sheet_length"] / 2, 0.48 + 0.05)
+        strip = box("Foot tape", foot, (1.2, d["sheet_length"] - 1, 0.03), tape, 0.01)
+        strip.rotation_euler.y = side * 0.9273
     radius = d["anchor_radius"]
     anchors = (Vector((-radius, 0, 0.02)), Vector((0, -radius, 0.02)))
     cords = [_cord(f"Guy {name}", [ridge, point], 0.15, twine) for name, point in zip(("B", "C"), anchors)]
-    cords[1].hide_set(True)
-    cords[1].hide_render = True
-    box("Guy tape B", (-radius, 0, 0.03), (1.8, 2, 0.055), tape, 0.024)
-    for angle in (-0.78, 0.78):
-        mark = box("Anchor C pencil mark", (0, -radius, 0.015), (1.3, 0.10, 0.025), pencil, 0.01)
-        mark.rotation_euler.z = angle
+    for name, x, y in (("B", -radius, 0), ("C", 0, -radius), ("D", radius, 0)):
+        bpy.ops.mesh.primitive_cylinder_add(radius=0.35, depth=0.03, location=(x, y, 0.015))
+        bpy.context.object.name = f"Mark {name}"
+        bpy.context.object.data.materials.append(pencil)
+        font = bpy.data.curves.new(f"Letter {name}", "FONT")
+        font.body = name
+        font.size = 2.6
+        font.extrude = 0.01
+        font.align_x = "CENTER"
+        font.materials.append(pencil)
+        letter = bpy.data.objects.new(f"Letter {name}", font)
+        letter.location = (x + (1.6 if name == "C" else 0), y - (0.8 if name == "C" else 2.7), 0.02)
+        bpy.context.collection.objects.link(letter)
+    box("Tent floor", (0, d["sheet_length"] / 2, 0.03), (d["foot_spacing"], d["sheet_length"], 0.045), fiber, 0.01)
     tip = ridge + Vector((d["elastic_length"], 0, 0))
     elastic = _cord("Elastic length reference", [ridge, tip], 0.095, rubber)
-    # Two sides of the drawn-out loop converge at the hand position.
-    stretch = tip - ridge
-    _cord("Elastic loop", [ridge, ridge + stretch * 0.60 + Vector((0, 0.22, 0)), tip], 0.095, rubber)
+    for part in (*cords, elastic):
+        part.hide_set(True)
+        part.hide_render = True
+    _cord("Loose guy", _curve(ridge, Vector((-7, 0, 8.6)), Vector((-6, -5, 0.1)), Vector((-11, -8, 0.1))), 0.2, twine)
+    # The slack loop rests on the roof side that faces D.
+    low = ridge + Vector((3.9, 1.6, -5.2)) + Vector((0.16, 0, 0.12))
+    top = ridge + Vector((0.1, 0.45, 0.02))
+    for offset in (-0.9, 0.9):
+        side = Vector((0, offset, 0))
+        _cord("Resting band", _curve(top, top.lerp(low, 0.35) + side, top.lerp(low, 0.8) + side, low), 0.13, rubber)
+    for side_x in (-1, 1):
+        patch = box("Tip tape", (side_x * 0.55, 0.65, ridge.z - 0.52), (1.5, 1.2, 0.05), tape, 0.01)
+        patch.rotation_euler.y = side_x * 0.9273
     _check_trial(d, cover, base, cords, elastic)
     picnic_table(-0.4, 18, cool=True)

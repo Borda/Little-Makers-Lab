@@ -74,7 +74,7 @@ def assemble() -> None:
     print(f"Smallest side clearance beneath an aperture: {min(*margins, near_wall):.2f} cm")
 
     colours = [(0.96, 0.26, 0.04), (0.13, 0.47, 0.23), (0.04, 0.25, 0.63)]
-    for index, (x, size, colour) in enumerate(zip(centres, d["ball_diameters"], colours)):
+    for index, (x, size, colour) in enumerate(zip(d["ball_x"], d["ball_diameters"], colours)):
         pulp = material(f"Scrap paper ball {index + 1}", colour, (5, 5, 5), 0.09)
         bpy.ops.mesh.primitive_uv_sphere_add(
             segments=64, ring_count=32, radius=size / 2, location=(x, d["ball_y"], size / 2)

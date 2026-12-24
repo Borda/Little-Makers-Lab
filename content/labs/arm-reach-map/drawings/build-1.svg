@@ -1,15 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <rect x="43" y="12" width="302" height="194" rx="8" fill="#fff3db" stroke="#967b59" stroke-width="4"/>
-  <path d="M192 177V50m0 73h79" fill="none" stroke="#5d7a89" stroke-width="3" stroke-dasharray="6 4"/>
-  <path d="M192 177h.1m-.1-54h.1m78.9 0h.1" stroke="#203849" stroke-width="8" stroke-linecap="round"/>
-  <g fill="#203849" font-family="Noto Sans, sans-serif" font-size="21" font-weight="700">
-    <text x="202" y="183" text-anchor="start">P</text>
-    <text x="170" y="128" text-anchor="middle">A</text>
-    <text x="287" y="129" text-anchor="middle">B</text>
-    <text x="249" y="172" text-anchor="middle">3 cm</text>
-    <text x="152" y="155" text-anchor="middle">6 cm</text>
-    <text x="151" y="75" text-anchor="middle">14 cm</text>
-    <text x="234" y="113" text-anchor="middle">8 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Map with three targets and the joint</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <g>
+    <rect x="104" y="10" width="282.15" height="199.5" rx="0" fill="#FBEBCB" stroke="#8F4A26" stroke-width="2.4"/>
+    <circle cx="246.5" cy="124" r="4.75" fill="#FFFFFF" stroke="#0B5A55" stroke-width="2.2"/>
+    <circle cx="322.5" cy="124" r="4.75" fill="#FFFFFF" stroke="#0B5A55" stroke-width="2.2"/>
+    <circle cx="246.5" cy="48" r="4.75" fill="#FFFFFF" stroke="#0B5A55" stroke-width="2.2"/>
+    <circle cx="246.5" cy="181" r="3" fill="#153449" stroke="none" stroke-width="0"/>
   </g>
-  <path d="M181 50h22m25 127h-15m15 29h-15m8-29v29" fill="none" stroke="#326782" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M194.5 181L194.5 48M188.5 181L200.5 181M188.5 48L200.5 48" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="149.5" y="112" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">14 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M266.5 181L266.5 124M260.5 181L272.5 181M260.5 124L272.5 124" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="306.5" y="163" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M266.5 181L266.5 209.5M272.5 181L260.5 181M272.5 209.5L260.5 209.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="306.5" y="204" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M246.5 106L322.5 106M246.5 100L246.5 112M322.5 100L322.5 112" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="286.5" y="98" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">8 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M104 198L246.5 198M104 192L104 204M246.5 192L246.5 204" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="146" y="189" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
+  </g>
+  <text data-role="part" x="223.5" y="134" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+  <text data-role="part" x="345.5" y="134" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
+  <text data-role="part" x="270.5" y="58" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">C</text>
+  <text data-role="part" x="226.5" y="185" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">P</text>
 </svg>

@@ -1,36 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="110" viewBox="0 0 500 110" stroke-linecap="round">
-<path d="M165 4V106M330 4V106" stroke="#C1D5DD" stroke-width="3"/>
-<!-- Water depth above the top hole: 5 cm. -->
-<path d="M30.4 104Q26.5 104 26.5 98V38Q26.5 29 32.2 20L35.8 15.8V11H44.2V15.8L47.8 20Q53.5 29 53.5 38V98Q53.5 104 49.6 104Z" fill="#EAF6FB" stroke="none"/>
-<path d="M27.8 44H52.2V98Q52.2 101.5 49 101.5H31Q27.8 101.5 27.8 98Z" fill="#9ED8F2"/>
-<path d="M30.4 104Q26.5 104 26.5 98V38Q26.5 29 32.2 20L35.8 15.8V11H44.2V15.8L47.8 20Q53.5 29 53.5 38V98Q53.5 104 49.6 104Z" fill="none" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M26.5 44H53.5" stroke="#153449" stroke-width="2.5"/>
-<circle cx="52.5" cy="89" r="3" fill="#9FB4C3"/>
-<circle cx="52.5" cy="74" r="3" fill="#9FB4C3"/>
-<circle cx="52.5" cy="59" r="3" fill="#153449"/>
-<path d="M42 47V56" stroke="#1C62A4" stroke-width="3"/>
-<path d="M37 53L42 45L47 53M37 50L42 58L47 50" fill="none" stroke="#1C62A4" stroke-width="3"/>
-<text x="110" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">5 cm</text>
-<!-- Water depth above the middle hole: 10 cm. -->
-<path d="M195.4 104Q191.5 104 191.5 98V38Q191.5 29 197.2 20L200.8 15.8V11H209.2V15.8L212.8 20Q218.5 29 218.5 38V98Q218.5 104 214.6 104Z" fill="#EAF6FB" stroke="none"/>
-<path d="M192.8 44H217.2V98Q217.2 101.5 214 101.5H196Q192.8 101.5 192.8 98Z" fill="#9ED8F2"/>
-<path d="M195.4 104Q191.5 104 191.5 98V38Q191.5 29 197.2 20L200.8 15.8V11H209.2V15.8L212.8 20Q218.5 29 218.5 38V98Q218.5 104 214.6 104Z" fill="none" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M191.5 44H218.5" stroke="#153449" stroke-width="2.5"/>
-<circle cx="217.5" cy="89" r="3" fill="#9FB4C3"/>
-<circle cx="217.5" cy="74" r="3" fill="#153449"/>
-<circle cx="217.5" cy="59" r="3" fill="#9FB4C3"/>
-<path d="M207 47V71" stroke="#1C62A4" stroke-width="3"/>
-<path d="M202 53L207 45L212 53M202 65L207 73L212 65" fill="none" stroke="#1C62A4" stroke-width="3"/>
-<text x="275" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">10 cm</text>
-<!-- Water depth above the bottom hole: 15 cm. -->
-<path d="M360.4 104Q356.5 104 356.5 98V38Q356.5 29 362.2 20L365.8 15.8V11H374.2V15.8L377.8 20Q383.5 29 383.5 38V98Q383.5 104 379.6 104Z" fill="#EAF6FB" stroke="none"/>
-<path d="M357.8 44H382.2V98Q382.2 101.5 379 101.5H361Q357.8 101.5 357.8 98Z" fill="#9ED8F2"/>
-<path d="M360.4 104Q356.5 104 356.5 98V38Q356.5 29 362.2 20L365.8 15.8V11H374.2V15.8L377.8 20Q383.5 29 383.5 38V98Q383.5 104 379.6 104Z" fill="none" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M356.5 44H383.5" stroke="#153449" stroke-width="2.5"/>
-<circle cx="382.5" cy="89" r="3" fill="#153449"/>
-<circle cx="382.5" cy="74" r="3" fill="#9FB4C3"/>
-<circle cx="382.5" cy="59" r="3" fill="#9FB4C3"/>
-<path d="M372 47V86" stroke="#1C62A4" stroke-width="3"/>
-<path d="M367 53L372 45L377 53M367 80L372 88L377 80" fill="none" stroke="#1C62A4" stroke-width="3"/>
-<text x="440" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">15 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 136" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water above the top, middle and bottom hole</title>
+  <path d="M40.5 128.0L44.4 125.7L45.5 120.2L45.5 42.2L44.4 34.4L38.1 18.8L33.5 13.3L33.5 7.1L22.5 7.1L22.5 13.3L17.9 18.8L11.6 34.4L10.4 42.2L10.4 120.2L11.6 125.7L15.5 128.0Z" fill="#E3F0F8"/>
+  <path d="M40.8 127.2L43.4 125.7L44.5 120.2L44.5 50.0L11.4 50.0L11.4 120.2L12.6 125.7L15.2 127.2Z" fill="#8CCBF3"/>
+  <path d="M38.1 50.0V123.3H18.2V126.4H42.0L44.5 120.2V50.0Z" fill="#6DB6E8"/>
+  <path d="M10.8 50.0H45.2" fill="none" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M40.5 128.0L44.4 125.7L45.5 120.2L45.5 42.2L44.4 34.4L38.1 18.8L33.5 13.3L33.5 7.1L22.5 7.1L22.5 13.3L17.9 18.8L11.6 34.4L10.4 42.2L10.4 120.2L11.6 125.7L15.5 128.0Z" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <circle cx="45.55" cy="108.5" r="3.4" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="45.55" cy="89" r="3.4" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="45.55" cy="69.5" r="3.4" fill="#153449" stroke="#153449" stroke-width="1.6"/>
+  <path d="M49.5 50.0H66.0M51.5 69.5H66.0" fill="none" stroke="#B9CDD5" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M62 50L62 69.5M69 50L55 50M69 69.5L55 69.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="79" y="71.75" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">5 cm</text>
+  </g>
+  <path d="M246.5 128.0L250.4 125.7L251.6 120.2L251.6 42.2L250.4 34.4L244.1 18.8L239.5 13.3L239.5 7.1L228.5 7.1L228.5 13.3L223.9 18.8L217.6 34.4L216.4 42.2L216.4 120.2L217.6 125.7L221.5 128.0Z" fill="#E3F0F8"/>
+  <path d="M246.8 127.2L249.4 125.7L250.6 120.2L250.6 50.0L217.4 50.0L217.4 120.2L218.6 125.7L221.2 127.2Z" fill="#8CCBF3"/>
+  <path d="M244.1 50.0V123.3H224.2V126.4H248.0L250.6 120.2V50.0Z" fill="#6DB6E8"/>
+  <path d="M216.8 50.0H251.2" fill="none" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M246.5 128.0L250.4 125.7L251.6 120.2L251.6 42.2L250.4 34.4L244.1 18.8L239.5 13.3L239.5 7.1L228.5 7.1L228.5 13.3L223.9 18.8L217.6 34.4L216.4 42.2L216.4 120.2L217.6 125.7L221.5 128.0Z" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <circle cx="251.55" cy="108.5" r="3.4" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="251.55" cy="89" r="3.4" fill="#153449" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="251.55" cy="69.5" r="3.4" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
+  <path d="M255.6 50.0H272.0M257.6 89.0H272.0" fill="none" stroke="#B9CDD5" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M268 50L268 89M275 50L261 50M275 89L261 89" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="285" y="81.5" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">10 cm</text>
+  </g>
+  <path d="M452.5 128.0L456.4 125.7L457.6 120.2L457.6 42.2L456.4 34.4L450.1 18.8L445.5 13.3L445.5 7.1L434.5 7.1L434.5 13.3L429.9 18.8L423.6 34.4L422.4 42.2L422.4 120.2L423.6 125.7L427.5 128.0Z" fill="#E3F0F8"/>
+  <path d="M452.8 127.2L455.4 125.7L456.6 120.2L456.6 50.0L423.4 50.0L423.4 120.2L424.6 125.7L427.2 127.2Z" fill="#8CCBF3"/>
+  <path d="M450.1 50.0V123.3H430.2V126.4H454.0L456.6 120.2V50.0Z" fill="#6DB6E8"/>
+  <path d="M422.8 50.0H457.2" fill="none" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M452.5 128.0L456.4 125.7L457.6 120.2L457.6 42.2L456.4 34.4L450.1 18.8L445.5 13.3L445.5 7.1L434.5 7.1L434.5 13.3L429.9 18.8L423.6 34.4L422.4 42.2L422.4 120.2L423.6 125.7L427.5 128.0Z" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <circle cx="457.55" cy="108.5" r="3.4" fill="#153449" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="457.55" cy="89" r="3.4" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="457.55" cy="69.5" r="3.4" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
+  <path d="M461.6 50.0H478.0M463.6 108.5H478.0" fill="none" stroke="#B9CDD5" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M474 50L474 108.5M481 50L467 50M481 108.5L467 108.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="491" y="91.25" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">15 cm</text>
+  </g>
 </svg>

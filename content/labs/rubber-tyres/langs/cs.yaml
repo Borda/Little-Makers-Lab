@@ -1,48 +1,64 @@
 title: Gumové pneumatiky
-question: 🔮 Odhadni – Proklouznou kola s gumičkami méně?
+question: 🔮 Odhadni – Kam u čáry ukáže šipka bez gumiček a kam s nimi?
 materials:
-  - item: 🧢 2 stejná plastová víčka
-    detail: rovné boky, Ø asi 5 cm
+  - item: 🧢 2 stejná světlá víčka
+    detail: rovný bok, Ø 5 cm
   - item: 🟨 Oboustranná páska
-  - item: 🟨 2 ploché gumičky
+  - item: ➰ 2 ploché gumičky
+    detail: užší než bok víčka
 tools:
-  - item: 📚 Knihy a hladká deska
-    detail: deska dlouhá 20 cm
-  - item: 📏 Pravítko, fix a ručník
-  - item: 🧑 Telefon
-    detail: natáčí dospělý
+  - item: 📚 Knihy a 🟫 hladká deska
+    detail: 20 × 12 cm
+  - item: 📏 Pravítko, 🖊️ fix a 🛀 ručník
+  - item: 🥛 Hrnek a 📱 telefon
 steps:
-  - Slep vršky víček. Na čelo nakresli šipku od středu ven.
-  - "🧑 Na podlaze podlož desku 12 cm vysoko. Označ start 4 cm od vršku a čáru o 4 cm níž. Dole dej ručník. Pojmenuj dráhu."
-  - Střed dej nad start, šipku vzhůru. Pusť bez strčení. 🧑 Dospělý jízdu natočí zboku. Zastav video, když střed mine čáru, a zakresli šipku.
-  - ✅ Navlékni gumičku na obvod každého kola. Pusť stejně a dospělý znovu natočí. Oba pokusy zopakuj dvakrát.
-rows: [Jízda, Holá kola, Gumičky]
-variants: ["1", "2", "3"]
-reason: Kolo, které drží, se na 4 cm otočí asi o čtvrt otáčky. Kolo, které klouže, se otočí méně. Guma se k desce lepí, a proto drží líp.
-help: Přidržte desku, telefon držte zboku. Gumičky napínejte od obličeje. Sesunuly se? Zastavte.
+  - Slep vršky víček. Do jednoho nakresli šipku od středu ven.
+  - Na desce vyznač start 4 cm od kraje a čáru o 4 cm níž. Opři ji startem o knihy. 🧑 Dospělý ji drží. Dole dej ručník.
+  - Opři telefon zboku o hrnek a natáčej. Střed kola dej nad start, šipku k telefonu a vzhůru. Pusť, nestrkej. Zastav video se středem u čáry. Nakresli šipku.
+  - ✅ Dál od obličeje navlékni na každé víčko gumičku. Natoč jízdu. Sjela gumička? Srovnej ji. Obě jízdy ještě dvakrát zopakuj.
+rows: [Jízda, Bez gumiček, S gumičkami]
+variants: ["1.", "2.", "3."]
+reason: Hladké kolo může klouzat, a tak se otočí méně. Guma se desky chytí lépe. Kolo bez klouzání se na 4 cm otočí asi o čtvrtku. Vyšel ti tip? Kde máš gumovou podrážku?
+help: Držte desku na knihách, než kola dojedou. Půjčte telefon. Víčka i gumičky ukliďte před malými dětmi.
 challenges:
-  - "Ukaž šipku rozhodčímu."
-  - "Porovnej šipky na čáře u všech dvojic."
-  - "Nižší svah. 🧑 Předpověz a porovnej šipky."
+  child: Nech gumičku jen na jednom víčku. Kam teď ukáže šipka?
+  teen: 🧑 S dospělým sniž svah na 10 cm. U které jízdy se šipka změní víc?
+easier: Pusť kola bez telefonu. Kutálejí se, nebo kloužou?
+next: Guma se chytla desky. Co udělá plsť, když se chytí kola?
 how: 🛠️ Slep kola a pusť je
 why: 💡 Pochop smyk
-test: 🧪 Zapiš směr šipky
+test: 🧪 Nakresli šipku u čáry
 improve: 🚀 Vylepši obutí
-gap: Od startu k čáře
+gap: Výška knih
 construction:
   - [
       "Spoj víčka",
-      "Polož dvě stejná víčka vršky proti sobě. Mezi vršky dej oboustrannou pásku. Srovnej obvody a přitlač. Otevřené strany míří ven.",
+      "Na vršek jednoho víčka nalep oboustrannou pásku. Přilož k ní vršek druhého víčka. Srovnej okraje a stiskni. Otevřené strany míří ven.",
     ]
   - [
       "Nakresli šipku",
-      "Do jednoho víčka nakresli fixem šipku od středu k okraji. Udělej ji širokou a výraznou. Postav dvojici na bok. Dotýkají se obě kola stolu? Je šipka vidět z boku?",
+      "Do jednoho víčka nakresli fixem silnou šipku od středu k okraji. Postav kola na stůl. Dotýkají se stolu obě víčka? Když ne, odlep je a srovnej okraje.",
     ]
   - [
-      "Vyznač dvě čáry",
-      "Polož pravítko podél 20 cm dlouhé desky. Od horního konce odměř 4 cm a udělej čáru napříč. O další 4 cm níž udělej druhou. Protáhni obě čáry až na bok desky. Nad druhou čárou sleduj střed víčka.",
+      "Vyznač start a čáru",
+      "Polož desku na stůl. Od kraje odměř 4 cm a nakresli start napříč. O další 4 cm dál nakresli čáru. Obě protáhni i přes bok desky, ať je vidí telefon.",
     ]
   - [
-      "Připrav svah i obutí",
-      "🧑 Dospělý podloží horní konec knihami do výšky 12 cm a drží ho. Dole rozlož ručník. Začni bez gum. Pak navlékni na každý bok jednu gumičku naplocho, dál od obličeje. 💡 Šipka se maže? 🧑 Dospělý rozsvítí a natočí jízdu zpomaleně z výšky středu víčka proti druhé čáře. Posouvej záznam po snímcích. Chybí ostrý záběr u čáry? Jízdu zopakuj.",
+      "Postav svah",
+      "Na podlaze srovnej knihy do výšky 14 cm. Opři o ně konec desky, u kterého je start. 🧑 Dospělý ho drží, dokud pokus neskončí. K dolnímu konci polož složený ručník.",
     ]
+  - [
+      "Připrav telefon",
+      "Postav hrnek zboku asi 30 cm od desky. Opři o něj telefon na výšku, ať čočka kouká přes okraj hrnku. Vidíš na displeji start i čáru? Umí telefon zpomalené video? Zapni ho.",
+    ]
+  - [
+      "Pusť kola a zastav video",
+      "Zapni nahrávání. Otoč kola šipkou k telefonu. Dej střed kola nad start a šipku vzhůru. Pusť ho a nestrkej. Potom posouvej video po kouskách. Zastav, když je střed kola u čáry. Kam ukazuje šipka? Nakresli ji do tabulky.",
+    ]
+  - [
+      "Obuj kola",
+      "Drž kola dál od obličeje. Gumičku nasaď dole na okraj víčka a nahoře ji přetáhni. Druhou dej na druhé víčko. Leží obě naplocho uprostřed boků? Natoč jízdu znovu ze stejného startu.",
+    ]
+checks:
+  - ["Šipka je rozmazaná", "Rozsviť víc světla a zapni zpomalené video. Šipku obtáhni silněji. Jízdu natoč znovu."]
+  - ["Gumička sjela na stranu", "Zastav pokus. Gumičku sundej, srovnej ji naplocho a nasaď doprostřed boku víčka."]

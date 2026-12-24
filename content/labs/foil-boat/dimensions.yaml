@@ -1,8 +1,10 @@
 # Centimetres. Use the same rim height for each square.
 squares: [8, 10, 12]
 rim: 1
-cube: 4
+# Diameter and thickness of the example coin, then its place in the pictured boat.
+coin: [2.3, 0.185]
+coins: [[0, 0], [2.5, 0.6], [-2.5, -0.6]]
 water_depth: 3
 # Interior of the example basin and illustrative waterline.
 basin: [22, 16, 5]
-draft: 0.5
+draft: 0.25

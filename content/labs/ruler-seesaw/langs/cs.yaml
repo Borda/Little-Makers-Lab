@@ -2,28 +2,60 @@ title: Houpačka z pravítka
 question: 🔮 Odhadni – Jak daleko od tužky dáš jednu kostku, aby vyvážila dvě?
 materials:
   - item: ✏️ 1 neořezaná šestihranná tužka
-  - item: 🟨 3 proužky pásky
-    detail: po 5 cm
+  - item: 🟨 5 proužků pásky
+    detail: 2 po 5 cm, 3 po 3 cm
 tools:
-  - item: 📏 1 pevné pravítko
-    detail: 30 × 4 cm
-  - item: 🧱 3 stejné lehké kostky
-    detail: s hranou 3 cm
+  - item: 🖊️ 1 fix a 📏 pevné pravítko
+    detail: 30 × 4 cm
+  - item: 🧱 3 stejné dřevěné kostky
+    detail: s hranou 3 cm
 steps:
-  - 🧑 S dospělým přilep oba konce tužky k rovnému stolu. Napříč na ni polož pravítko.
-  - Posunuj prázdné pravítko, až se vyváží. Nad tužku na něj nalep proužek pásky s čárkou. Od čárky počítej centimetry ke středu kostky.
-  - "Dej dvě kostky na sebe 3 cm vlevo od čárky. Zapiš tip. Třetí dej 3 cm vpravo. Posouvej ji po kouscích dál a vždy pravítko zlehka pusť. Levá strana patří dvojčatům."
-  - ✅ Drží se 3 s rovně? Zapiš vzdálenost vpravo. Zkus další řádky. Při sklouznutí pokus zastav a vrať pravítko na původní dílek.
+  - Dvěma kostkám označ páskou střed. Přilep oba konce tužky k rovnému stolu.
+  - Napříč polož pravítko. Posouvej ho, až se vyváží. Nad tužku na něj nalep pásku s čárkou.
+  - Dej dvojčata, dvě kostky na sobě, 3 cm vlevo od čárky. Zapiš tip. Třetí dej 3 cm vpravo. Posouvej ji po kouscích dál a pravítko vždy zlehka pusť. Na konce netlač.
+  - ✅ Drží se 3 s rovně? Zapiš vzdálenost vpravo. Drží na více místech? Zapiš prostřední. Zkus další řádky. Klouže pravítko? Zastav a vrať čárku nad tužku.
 rows: [Vlevo, Tip (cm), Vpravo (cm)]
 variants: [3 cm, 4 cm, 5 cm]
-reason: Kostka daleko od tužky otáčí pravítkem silněji než kostka blízko. Jedna kostka proto vyrovná dvě, když leží asi dvakrát tak daleko. Proto bereš dveře za kliku, ne u pantů.
-help: Pomozte upevnit tužku. Na konce pravítka netlačte. Kostky držte mimo dosah dětí do tří let.
+reason: Kostka daleko od tužky otáčí pravítkem silněji než kostka blízko. Jedna kostka proto vyrovná dvě, když leží asi dvakrát tak daleko. Vyšel ti tip? Zatlač na dveře jedním prstem u kliky a pak uprostřed. Kde to jde hůř?
+help: Dohlédněte, aby nikdo netlačil na konce pravítka. Kostky držte mimo dosah dětí do tří let.
 challenges:
-  - "Dvě kostky jsou dvojčata. Tipni, který konec klesne."
-  - "O kolik cm byl tvůj druhý tip vedle?"
-  - "Nech vlevo jednu kostku. Tipni, kde bude pravá při rovnováze. Změř to."
+  child: Najdi nejbližší a nejvzdálenější místo, kde se pravítko drží rovně. Kolik cm je mezi nimi?
+  teen: Jak daleko vlevo mohou být dvojčata, aby je jedna kostka ještě vyvážila? Tipni a ověř.
+easier: Dej jednu kostku vlevo. Kam patří druhá, aby se houpačka srovnala?
+next: Kolik pastelek váží guma? Prozradí to ramínko.
 how: 🛠️ Postav houpačku
 why: 💡 Pochop rovnováhu
 test: 🧪 Vyzkoušej tři polohy
 improve: 🚀 Vylepši houpačku
 gap: Délka stupnice
+construction:
+  - [
+      "Označ střed kostek",
+      "Nalep třícentimetrový proužek pásky podél spodní hrany kostky. Odměř od kraje 15 mm a udělej fixem svislou čárku až dolů. Stejně označ druhou kostku. Třetí nech bez pásky, bude nahoře.",
+    ]
+  - [
+      "Přilep tužku",
+      "Polož tužku na rovný stůl jednou ploškou dolů. Přes každý konec přilep pětcentimetrový proužek pásky. Prostředek nech volný. Zkus tužkou pohnout. Drží?",
+    ]
+  - [
+      "Vyvaž prázdné pravítko",
+      "Polož pravítko napříč na tužku, stupnicí k sobě. Leží levý konec na stole? Posuň pravítko kousek doprava. Leží pravý? Posuň ho doleva. Hotovo je, když se oba konce vznášejí nad stolem.",
+    ]
+  - [
+      "Nakresli čárku",
+      "Přidrž pravítko, ať neujede. Nalep na něj napříč poslední proužek přímo nad tužku. Fixem nakresli čárku přesně nad středem tužky. Pusť pravítko. Vznášejí se oba konce?",
+    ]
+  - [
+      "Rozmísti kostky",
+      "Dej označenou kostku značkou k sobě, 3 cm vlevo od čárky. Na ni postav kostku bez pásky. To jsou dvojčata. Druhou označenou kostku dej 3 cm vpravo. 💡 Je čárka na 15? Vlevo hledej 12, vpravo 18.",
+    ]
+  - [
+      "Hledej rovnováhu",
+      "Posuň kostku vpravo o půl centimetru dál a pravítko zlehka pusť. Klesl levý konec? Posuň ji zase dál. Klesl pravý? Vrať ji o kousek. Vznášejí se oba konce? Napočítej do tří. Vzdálenost měř od čárky ke značce na kostce.",
+    ]
+checks:
+  - [
+      "Čárka není nad tužkou.",
+      "Sundej kostky. Posuň čárku zpátky nad tužku a zkontroluj, že se prázdné pravítko vyváží.",
+    ]
+  - ["Horní kostka spadla.", "Srovnej dvojčata hranu na hranu. Pravítko pouštěj pomalu, ať sebou neškubne."]

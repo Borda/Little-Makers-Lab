@@ -1,46 +1,54 @@
 title: Mapa vrstevnic z kartonu
-question: 🔮 Odhadni – Na které straně kopce budou čáry na mapě nejblíž?
+question: 🔮 Odhadni – Na které straně kopce budou čáry na mapě nejblíž u sebe?
 materials:
-  - item: 📦 Stejně silný karton
-    detail: na 4 čtverce
   - item: 📄 Čtverečkovaný papír
-    detail: aspoň 16 × 16 cm
+    detail: 2× A4, linky po 5 mm
+  - item: 📦 Rovný karton
+    detail: aspoň 21 × 30 cm
 tools:
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
-  - item: ✂️ Nůžky pro dospělého
+  - item: 📏 Pravítko a ✏️ tužka
+  - item: 🟩 Lepidlo
+  - item: ✂️ Nůžky
+    detail: pro dospělého
 steps:
-  - Na karton narýsuj čtverce 14, 11, 8 a 5 cm a očísluj je. 🧑 Dospělý je vystřihne.
-  - Postav kopec na papíře. Vpravo nech schod 1 cm a vpředu 1,5 cm. Vyber roh pro rozhlednu.
-  - Obkresli čtverec 1 a kopec odlož. Od pravého dolního rohu udělej tečku 1 cm vlevo a 1,5 cm nahoru. Další dvě stejně.
-  - Přilož čtverce 2, 3 a 4 rohem na tečky a obkresli je. ✅ Změř mezery A, B a C vlevo i vpravo.
-rows: [Pár čar, Vlevo (cm), Vpravo (cm)]
-variants: [A, B, C]
-reason: Čára spojuje místa stejné výšky. Prudký svah stoupá rychle, proto jsou tam čáry blíž u sebe. Vyšel ti tip?
-help: Karton stříhejte vy. Na rovném stole srovnejte ujíždějící patra. Z plata vystřihněte důlky a nastřihněte rohy. Vatu držte mimo dosah batolat.
+  - Po linkách papíru nakresli čtverce 14, 11, 8 a 5 cm. Označ je 1 až 4 a nalep na karton. 🧑 Dospělý je vystřihne.
+  - Na druhý papír nakresli k okraji slunce. Vedle postav kopec. U slunce nech vždy schod 10 mm, u sebe 15 mm. Udělej křížek, kde tipuješ nejbližší čáry.
+  - Obkresli čtverec 1 a kopec rozeber. Čtverec 2 polož do čáry se stejnými schody a obkresli. Pak i 3 a 4.
+  - ✅ Změř mezery A, B a C u slunce i naproti.
+rows: [Čáry, U slunce (mm), Naproti (mm)]
+variants: [A (1 a 2), B (2 a 3), C (3 a 4)]
+reason: U slunce jsou mezery užší. Prudký svah tam vystoupá o stejně vysoké patro na kratší cestě, proto má čáry blíž u sebe. Vyšel ti tip? Na turistické mapě tak najdeš prudký kopec.
+help: Karton stříhejte vy. Na kopce z plata vystřihněte i důlky a nastřihněte rohy. Vatu držte mimo dosah batolat.
 challenges:
-  - Ukaž roh na mapě i kopci.
-  - O kolik je schod vlevo širší?
-  - Tipni nejužší mezeru. Změř ji vlevo i vpravo u všech čar.
+  child: O kolik mm se liší mezera A u slunce a naproti?
+  teen: Změň schod u slunce na 5 mm. Tipni mezery naproti. Na rub nakresli novou mapu.
+easier: Ukaž na patro kopce. Mladší kamarád najde jeho čáru na mapě.
+next: Čáry prozradily svahy. Kam po nich poteče déšť?
 how: 🛠️ Slož kopec
 why: 💡 Pochop mapu
 test: 🧪 Porovnej mezery
 improve: 🚀 Změň sklon
-gap: Mezery mezi čarami
+gap: Spodní patro
 craft_link: Kopce
 craft_title: Kopce z plata
-craft_hint: Dospělý vystřihne z plata 2 důlky a jednomu nastřihne 4 rohy. Rukou ho stlač na 2 cm. Oba přichyť páskou na A4. Mezery vyplň vatou. Tužkou na čtvercích z karty obtáhni oba kopce. Čáry překresli shora fixem na fólii. Vatu drž mimo dosah batolat.
+craft_hint: Plato od vajec, vata, páska, fix, fólie, knihy. Dospělý vystřihne 2 důlky a jednomu nastřihne 4 rohy. Ten stlač na 2 cm. Oba přilep. Rohy vyplň vatou mimo dosah batolat. Obtáhni je tužkou na čtverci 1, pak na 1 až 3. Čáry shora překresli na fólii a změř.
 construction:
-  - ["Vystřihni patra", "Na karton narýsuj čtverce 14, 11, 8 a 5 cm. Očísluj je 1 až 4. 🧑 Dospělý je vystřihne."]
   - [
-      "Postav kopec",
-      "Na papír polož čtverec 1. Navrch dej 2 tak, aby vpravo zbyl schod 1 cm a vpředu 1,5 cm. Stejně přidej 3 a 4.",
+      "Nakresli čtverce",
+      "Obtáhni linky papíru tak, aby vznikly čtverce 14, 11, 8 a 5 cm. Mezi nimi nech jeden čtvereček. Napiš do nich čísla 1 až 4.",
     ]
   - [
-      "Označ rohy",
-      "Obkresli čtverec 1. Kopec odlož. Od jeho pravého dolního rohu udělej tečku 1 cm vlevo a 1,5 cm nahoru. Od ní stejně další dvě.",
+      "Nalep a předej",
+      "Potři lepidlem celý karton. Přilož papír a uhlaď ho od středu ke krajům. 🧑 Dospělý vystřihne čtverce po čarách a vrátí ti je.",
+    ]
+  - [
+      "Postav kopec",
+      "Polož čtverec 1 na druhý papír vedle slunce, hranou na linku. Navrch dej 2. U slunce odpočítej schod 10 mm, to jsou 2 čtverečky. U sebe odpočítej 15 mm, to jsou 3 čtverečky. Stejně přidej 3 a 4.",
     ]
   - [
       "Obkresli patra",
-      "Přilož čtverec 2 pravým dolním rohem na první tečku a obkresli ho. Stejně obkresli 3 a 4. Mezery označ A, B a C.",
+      "Přidrž kopec a obkresli čtverec 1. Kopec rozeber. Čtverec 2 polož do čáry: 10 mm od čáry u slunce a 15 mm od čáry u sebe. Obkresli ho. Do nové čáry polož stejně 3 a pak 4.",
     ]
+checks:
+  - ["Čáry se kříží", "Čtverec 2 přečníval. Obrať papír a příště ho polož celý dovnitř."]
+  - ["Mezery jsou všude stejné", "Posuň čtverec 2 na 10 mm od čáry u slunce a obkresli ho znovu."]

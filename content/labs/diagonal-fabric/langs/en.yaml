@@ -1,27 +1,30 @@
 title: Fabric on the bias
-question: 🔮 Predict – Will the cloth stretch more along the threads or diagonally?
+question: 🔮 Predict – Which way will the face on the cloth stretch the most?
 materials:
-  - item: 🧵 10 × 10 cm square of woven cloth
+  - item: 🧵 10 × 10 cm woven cloth
     alternative: old tea towel
+  - item: 📄 1 sheet of A4 paper as a base
+  - item: 🟨 2 strips of masking tape, 5 cm long
 tools:
   - item: ✂️ Scissors for an adult
-  - item: ✏️ Pencil and 3 sheets of paper
-  - item: 🟨 Masking tape
+  - item: 🧢 Round lid about 6 cm wide
+  - item: 🖊️ Felt-tip pen and 📏 ruler
 steps:
-  - 🧑 An adult cuts the square along the threads. Do the threads run along the sides?
-  - Take 3 sheets. Trace the square. Guess the longest pull direction.
-  - Predict the shapes. Tape an edge middle. Tug the opposite middle gently along the threads. Trace the cloth.
-  - ✅ Repeat across. Then tape a corner and tug the opposite one. Record a square or a rhombus.
-rows: [Pull, Guess (shape), Outline]
-variants: [Lengthwise, Crosswise, Diagonal]
-reason: Along the threads you pull on the threads themselves, which hardly stretch, so the outline stays a square. A diagonal pull leans the little squares over and makes a rhombus.
-help: Cut the square along the threads. Stop if the cloth starts to fray.
+  - 🧑 An adult cuts the square along the threads.
+  - Lay the cloth on paper. Trace the lid in the middle. Draw a face. Write the circle’s width in mm by the edge.
+  - Remove the paper. Tape the middle of one edge to the table. Gently pull the opposite edge until the cloth is flat. Tape it. Measure across the circle’s middle along the pull. Loose thread? Stop.
+  - ✅ Peel off the tape. Smooth the cloth. Try the other two edges, then two opposite corners. When is the circle longest?
+rows: [Pull, My guess, Circle (mm)]
+variants: [Edge to edge, Other two edges, Corner to corner]
+reason: Between edges you pull on the threads themselves. They hardly stretch, so the circle keeps its shape. Pulling corners tilts the threads and flattens their squares, so the cloth gets longer and narrower. Was your guess right? A scarf stretches this way too.
+help: Cut along the threads, then put the scissors away. Stop if the cloth frays.
 challenges:
-  - Find the corner-pull outline.
-  - Which outline is longer than the square?
-  - Guess the other diagonal’s length. Pull as before.
-how: 🛠️ Trace and tug
+  child: How many mm apart are the longest and shortest circles?
+  teen: Pull between a corner and mid-edge. Guess, then measure the circle.
+easier: Draw a face on the cloth and gently pull the corners. What face does it make?
+next: Which stretched strip springs back best?
+how: 🛠️ Draw and pull
 why: 💡 Look at the threads
-test: 🧪 Compare the outlines
+test: 🧪 Compare the circles
 improve: 🚀 Try another direction
 gap: Side of the square

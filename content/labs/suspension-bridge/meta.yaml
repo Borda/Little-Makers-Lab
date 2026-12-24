@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: suspension-bridge
 views:
-  preview: { position: [-31, -71, 38], target: [0, 0, 4], lens: 55, size: [1440, 880] }
-  lab: { position: [-29, -76, 35], target: [0, 0, 4], lens: 57, size: [1440, 760] }
+  preview: { position: [-9, -72, 42], target: [0, 0, 5], lens: 62, size: [1440, 880] }
+  lab: { position: [-9, -72, 42], target: [0, 0, 5], lens: 62, size: [1440, 760] }
 minutes: 35
-age: 8–12
+age: 7–12
+next: table-on-strings
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 20 cm
-comparison: drawings/sag.svg
+comparison: drawings/spare-string.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -2,8 +2,8 @@
 
 Purpose: Check the fingertip and guide positions before illustrating the two grips.
 Scope: Dimensions in centimetres describe one sheet folded at ideal hinge lines. The two
-    ball poses share the same four finger angles. The optional handle and tabletop pull
-    get clearance checks. Sampling poses cannot predict live folds, grip or recovery.
+    ball poses share the same four finger angles. The handle on the back must leave the
+    string holes free. Sampling poses cannot predict live folds, grip or recovery.
 Usage: Run make model mechanical-hand from the project root.
 Outputs: Populate the Blender scene with the open hand and a separate crumpled paper ball.
 Failure: Reject misplaced guides, obstructed string routes or collisions with the nominal
@@ -64,7 +64,7 @@ def _guide(d, origin, axis, normal, finish):
 
 def _digit(d, sign, y, angles, finishes, display):
     """Place two panels, three guides, a pull string and a return strip at one station."""
-    card, straw, tape, string, rubber = finishes
+    card, straw, tape, string, rubber, printed = finishes
     segment = d["segment"]
     width = d["finger"] if sign > 0 else d["thumb"]
     root = Vector((sign * d["palm"] / 2, y, 0))
@@ -85,6 +85,9 @@ def _digit(d, sign, y, angles, finishes, display):
             panel = box("Card segment", middle - normal * (d["card"] / 2), (segment, width, d["card"]), card, 0.015)
             panel.rotation_euler.y = -sign * a
             panels.append(panel)
+            if display:
+                face = box("Template", middle + normal * 0.006, (segment, width, 0.012), printed, 0.002)
+                face.rotation_euler.y = -sign * a
         guide, ends = _guide(d, middle, axis, normal, straw)
         guides.append(guide)
         route.extend(ends)
@@ -157,41 +160,26 @@ def _measure(d, pose, parts):
     )
 
 
-def _check_alternatives(d, stations, finishes):
-    """Check the stick footprint and the rightmost finger's sample clearance at the table corner."""
-    wrist = d["width"] / 2
-    start = wrist - d["grip_overlap"]
-    handle = box(
-        "Optional craft-stick handle",
-        (0, start + d["grip_length"] / 2, d["grip_thickness"] / 2),
-        (d["grip_width"], d["grip_length"], d["grip_thickness"]),
-        finishes[0],
-        0,
-    )
-    tape_margin = d["palm"] / 2 - d["exit"] - (d["grip_tape"] + d["hole"]) / 2
-    ball_margin = Vector((0, start, d["ball_height"] - d["grip_thickness"])).length - d["ball"] / 2
-    if not 0 < d["grip_overlap"] < d["grip_length"] or d["grip_tape"] <= d["grip_width"]:
-        raise ValueError("The grip must overlap the wrist and leave tape on both sides.")
-    if min(tape_margin, ball_margin) <= 0 or start <= 0:
-        raise ValueError("Keep the wrist handle clear of the pull holes and the ball.")
-    bpy.data.objects.remove(handle, do_unlink=True)
-
-    edge_x, edge_y = d["pull_corner"]
-    corner_margin = float("inf")
+def _handle(d, stations, finishes):
+    """Lay the stick on the back between the string holes and check the room for its tape."""
+    wrist = -d["width"] / 2
+    end = wrist + d["grip_overlap"]
+    under = -d["card"] - d["grip_thickness"] / 2
+    size = (d["grip_width"], d["grip_length"], d["grip_thickness"])
+    box("Craft stick", (0, end - d["grip_length"] / 2, under), size, finishes[0], 0.04)
+    reach, tall = d["grip_tape"]
+    margins = []
     for sign, y in stations:
-        angles = d["pull_bend"] if (sign, y) == stations[1] else (0, 0)
-        panels, guides = _digit(d, sign, y, angles, finishes, False)
-        for obj in [*panels, *guides]:
-            bpy.context.view_layer.update()
-            vertices = [obj.matrix_world @ vertex.co for vertex in obj.data.vertices]
-            margin = max(min(v.x for v in vertices) - edge_x, min(v.y for v in vertices) - edge_y)
-            corner_margin = min(corner_margin, margin)
-            bpy.data.objects.remove(obj, do_unlink=True)
-    if corner_margin <= 0:
-        raise ValueError("Keep each guide and folding digit outside the table corner.")
-    print(
-        f"Options: wrist tape to exit {tape_margin:.3f}, stick to ball {ball_margin:.3f}, table edge {corner_margin:.3f} cm"
-    )
+        x = sign * (d["palm"] / 2 - d["exit"])
+        stick_gap = abs(x) - (d["grip_width"] + d["hole"]) / 2
+        tape_gap = min(abs(y + row) - (tall + d["hole"]) / 2 for row in d["grip_rows"])
+        margins.append((stick_gap, tape_gap))
+    stick_gap, tape_gap = (min(column) for column in zip(*margins, strict=True))
+    band_gap = d["palm"] / 2 - d["segment"] / 2 - reach / 2
+    edge = d["width"] / 2 - max(d["grip_rows"]) - tall / 2
+    if min(stick_gap, tape_gap, band_gap) <= 0 or edge < 0:
+        raise ValueError(f"Handle covers a hole or a band: {stick_gap=}, {tape_gap=}, {band_gap=}, {edge=}")
+    print(f"Handle: stick to hole {stick_gap:.3f}, tape to hole {tape_gap:.3f}, tape to band end {band_gap:.3f} cm")
 
 
 def assemble() -> None:
@@ -209,20 +197,23 @@ def assemble() -> None:
         material("Yellow tape", (1, 0.63, 0.015), (10, 10, 10), 0.004),
         material("Crimson cotton", (0.60, 0.012, 0.035), (25, 25, 25), 0.01),
         material("Soft elastic", (0.38, 0.08, 0.5), (10, 10, 10), 0.004),
+        material("Printed template", (0.93, 0.88, 0.76), (18, 18, 18), 0.006),
     ]
     palm = box("Palm", (0, 0, -d["card"] / 2), (d["palm"], d["width"], d["card"]), finishes[0], 0)
+    face = box("Template", (0, 0, 0.006), (d["palm"], d["width"], 0.012), finishes[5], 0)
     stations = [(-1, 0), *((1, (i - 1.5) * d["pitch"]) for i in range(4))]
-    _check_alternatives(d, stations, finishes)
+    _handle(d, stations, [material("Craft stick", (0.60, 0.32, 0.12), (6, 30, 6), 0.02)])
     for sign, y in stations:
         bpy.ops.mesh.primitive_cylinder_add(
             vertices=32, radius=d["hole"] / 2, depth=1, location=(sign * (d["palm"] / 2 - d["exit"]), y, 0)
         )
         punch = bpy.context.object
-        hole = palm.modifiers.new("String exit", "BOOLEAN")
-        hole.object = punch
-        hole.operation = "DIFFERENCE"
-        bpy.context.view_layer.objects.active = palm
-        bpy.ops.object.modifier_apply(modifier=hole.name)
+        for layer in (palm, face):
+            hole = layer.modifiers.new("String exit", "BOOLEAN")
+            hole.object = punch
+            hole.operation = "DIFFERENCE"
+            bpy.context.view_layer.objects.active = layer
+            bpy.ops.object.modifier_apply(modifier=hole.name)
         bpy.data.objects.remove(punch, do_unlink=True)
     for pose in ("A", "B", "open"):
         parts = []

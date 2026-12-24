@@ -7,7 +7,7 @@ Scope: Read centimetres from the studio geometry. Check the holes, compare the s
     the arm is rigid and the adult holds the tower still. The scene does not simulate inertia or material strength.
     The roll tower is checked for the narrowest and widest roll and hidden from the opening render.
 Usage: Run make model rotating-crane or make lab rotating-crane from the repository root.
-Outputs: Add the tested middle position, tabletop and lighting to the lab and chapter illustration scene.
+Outputs: Add the crane at rest beside the landing line, the tabletop and lighting to the lab and chapter illustration scene.
     Report the roll tower's deck height, clearances and the centring play of a can lid used as its top.
 Failure: Raise ValueError when a hole, the sweep or an intended landing position does not fit.
     Raise ValueError when the roll tower moves the measuring edge, crowds a part or leaves too little room.
@@ -18,6 +18,7 @@ from math import atan2, cos, hypot, isclose, pi, sin, sqrt
 
 import bpy
 from geometry import check_length, mesh_bounds, smooth_cylinder
+from mathutils import Matrix
 from studio import box, dimensions, light, material
 
 #: Smallest card rim round the widest roll on the top plate, so its tape has card to grip.
@@ -30,6 +31,8 @@ MIN_RIM_GAP = 0.25
 LINE_SPARE = 4
 #: Assumed vertical slack of a split pin closed by hand, used only to report how far the arm can tip.
 PIN_SLACK = 0.1
+#: Angle from the landing line at which the crane waits before the test.
+START = -40 * pi / 180
 
 
 def _panel(name, left, right, half, z, thickness, hole_x, radius, finish):
@@ -88,6 +91,16 @@ def _check_fit(d):
         raise ValueError("Keep the cab off the pin and cord and leave both feet room for tape")
     half = d["box_inside"] / 2
     cube_radius = d["cube"] / sqrt(2)
+    # A slightly wider box is easier to find, but the cube must still miss it at the outer marks.
+    wide = d["box_inside_max"] / 2
+    near, _, far = d["targets"]
+    if near + wide >= d["reach"] or far - wide <= d["reach"] or near - wide - d["board"] <= tower / 2:
+        raise ValueError("The widest box must still miss the cube at the outer marks and clear the tower")
+    print(
+        f"Widest box {d['box_inside_max']:g} cm: the cube overlaps its opening by at most "
+        f"{near + wide - reach + d['cube'] / 2:.2f} cm at the outer marks and it clears the tower by "
+        f"{near - wide - d['board'] - tower / 2:.2f} cm."
+    )
     if half <= cube_radius:
         raise ValueError("The cube must fit into the centred opening even after turning")
     tower_clearance = reach - cube_radius - tower / sqrt(2)
@@ -96,7 +109,7 @@ def _check_fit(d):
     descent = bottom - d["board"] - d["marker_height"]
     if min(tower_clearance, rim_clearance) <= 0 or d["line_length"] <= d["hanging_line"] + descent + d["board"] + 4:
         raise ValueError("Give the cube room to sweep and enough string to land")
-    near, middle, far = d["targets"]
+    middle = d["targets"][1]
     if not near - half - d["board"] > tower / 2:
         raise ValueError("The landing box hits the tower")
     inner_gap = reach - hypot(near + half, half)
@@ -281,7 +294,7 @@ def _check_roll_crane(d: dict, finishes: tuple) -> None:
 
 
 def assemble() -> None:
-    """Leave the cube poised over the middle landing mark."""
+    """Turn the arm aside and rest the cube on the table, so the picture does not give away the landing mark."""
     d = dimensions()
     _check_fit(d)
     tower, board, reach = d["tower"], d["board"], d["reach"]
@@ -298,6 +311,7 @@ def assemble() -> None:
         box("Tower side", (side * offset, 0, wall_height / 2), (board, tower, wall_height), kraft, 0.04)
         box("Tower end", (0, side * offset, wall_height / 2), (tower - 2 * board, board, wall_height), kraft, 0.04)
     _panel("Drilled lid", -tower / 2, tower / 2, tower / 2, tower - board / 2, board, 0, d["pivot_hole_radius"], kraft)
+    fixed = set(bpy.context.scene.objects)
     left = -d["pivot_from_end"]
     right = left + d["arm_length"]
     arm_z = tower + board / 2
@@ -325,7 +339,7 @@ def assemble() -> None:
         box("Window ink", (cab_x + 0.27, side * width / 2, deck + height * 0.64), (1.65, 0.012, 1.05), window, 0.005)
         box("Tape at cab foot", (cab_x, side * width / 2, deck + 0.014), (length - 0.3, 0.65, 0.028), tape, 0.006)
 
-    top = tower - d["hanging_line"]
+    top = d["cube"]
     box("Foam load", (reach, 0, top - d["cube"] / 2), (d["cube"],) * 3, foam, 0.15)
     box("Line attachment tape", (reach, 0, top + 0.02), (1.25, 1.65, 0.04), tape, 0.018)
 
@@ -335,7 +349,17 @@ def assemble() -> None:
     curve.bevel_resolution = 4
     curve.use_fill_caps = True
     spline = curve.splines.new("BEZIER")
-    path = [(reach, 0, top), (reach, 0, tower), (reach, 0, tower + 0.8), (reach + 0.18, 0, tower + 2.4)]
+    # The slack lies on the arm towards the cab and ends in the tape that keeps it from slipping through.
+    lie = deck + d["line_radius"]
+    path = [
+        (reach, 0, top),
+        (reach, 0, tower),
+        (reach - 0.3, 0.1, lie + 0.25),
+        (reach - 1.6, 0.9, lie),
+        (reach - 4.2, -0.8, lie),
+        (reach - 6.6, 0.7, lie),
+        (reach - 8, 0.2, lie),
+    ]
     spline.bezier_points.add(len(path) - 1)
     for point, position in zip(spline.bezier_points, path):
         point.co = position
@@ -344,19 +368,28 @@ def assemble() -> None:
     line = bpy.data.objects.new("Suspension cord", curve)
     bpy.context.collection.objects.link(line)
     line.data.materials.append(line_finish)
+    box("Tape flag", (reach - 8, 0.2, lie), (0.9, 1.2, 0.1), tape, 0.02)
+    turn = Matrix.Rotation(START, 4, "Z")
+    bpy.context.view_layer.update()
+    for part in set(bpy.context.scene.objects) - fixed:
+        part.matrix_world = turn @ part.matrix_world
 
     inner, h = d["box_inside"], d["box_height"]
     outer = inner + 2 * board
     offset = (inner + board) / 2
-    box("Landing tray floor", (reach, 0, board / 2 + d["marker_height"]), (outer, outer, board), uncoated, 0.02)
+    place = d["targets"][0]
+    box("Landing tray floor", (place, 0, board / 2 + d["marker_height"]), (outer, outer, board), uncoated, 0.02)
     for side in (-1, 1):
-        box("Tray end", (reach + side * offset, 0, (h + board) / 2), (board, outer, h - board), uncoated, 0.025)
-        box("Tray side", (reach, side * offset, (h + board) / 2), (inner, board, h - board), uncoated, 0.025)
+        box("Tray end", (place + side * offset, 0, (h + board) / 2), (board, outer, h - board), uncoated, 0.025)
+        box("Tray side", (place, side * offset, (h + board) / 2), (inner, board, h - board), uncoated, 0.025)
     mark_start = tower / 2
     mark_end = d["targets"][-1] + 1
     box(
         "Removable target line", ((mark_start + mark_end) / 2, 0, 0.015), (mark_end - mark_start, 0.9, 0.03), tape, 0.01
     )
+    for side, across in ((-1, -3), (1, 2.5)):
+        box("Tower tape foot", (across, side * (tower / 2 + 0.7), 0.02), (1.8, 1.4, 0.04), tape, 0.01)
+        box("Tower tape", (across, side * (tower / 2 + 0.02), 0.8), (1.8, 0.04, 1.6), tape, 0.01)
     for x in d["targets"]:
         box("Position mark", (x, 0, 0.03), (0.16, 1.35, 0.04), line_finish, 0.008)
     surface = material("Pale clay tabletop", (0.62, 0.60, 0.55), (12, 12, 12), 0.008)

@@ -4,7 +4,7 @@
   <g stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
     <path d="M25 67h52v52H25z M193 67h52v52h-52z M529 67h52v52h-52z M405 158h52v52h-52z" fill="#FF982F"/>
     <path d="M81 67h52v52H81z M137 67h52v52h-52z M249 67h52v52h-52z M305 67h52v52h-52z M417 67h52v52h-52z M641 67h52v52h-52z M263 158h52v52h-52z M334 158h52v52h-52z" fill="#45C8BC"/>
-    <path d="M361 67h52v52h-52z M473 67h52v52h-52z M585 67h52v52h-52z" fill="#FFFFFF" stroke-dasharray="6 4"/>
+    <path d="M361 67h52v52h-52z M473 67h52v52h-52z M585 67h52v52h-52z" fill="#FFFFFF"/>
   </g>
   <g fill="#152538">
     <circle cx="51" cy="93" r="13.5"/>
@@ -14,11 +14,13 @@
   </g>
   <path d="M107 76v34m-17-17h34 M163 76v34m-17-17h34 M275 76v34m-17-17h34 M331 76v34m-17-17h34 M443 76v34m-17-17h34 M667 76v34m-17-17h34 M289 167v34m-17-17h34 M360 167v34m-17-17h34" fill="none" stroke="#152538" stroke-width="8"/>
   <g fill="#1C62A4">
-    <path d="M25 41h288m-15-12 15 12-15 12" stroke="#1C62A4" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" x="387" y="52">7</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" x="499" y="52">9</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" x="611" y="52">11</text>
+    <path d="M25 41h288m-15-12 15 12-15 12" stroke="#066E69" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <text data-role="reading" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" x="387" y="52">7</text>
+    <text data-role="reading" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" x="499" y="52">9</text>
+    <text data-role="reading" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" x="611" y="52">11</text>
+    <g data-role="dimension">
     <path d="M334 216v27 M386 216v27 M334 232h52m-11-7 11 7-11 7 M345 225l-11 7 11 7" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" x="360" y="278">5 cm</text>
+    <text data-role="measure" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" x="360" y="278">5 cm</text>
+    </g>
   </g>
 </svg>

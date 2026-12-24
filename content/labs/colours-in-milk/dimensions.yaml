@@ -1,8 +1,14 @@
-# Centimetres, except milk volume in mL.
+# Centimetres, except milk volume in ml.
 inner_radius: 6
 wall: 0.25
 floor: 0.3
 rim: 1.4
 spacing: 15
 milk_ml: 30
-drop_offset: 1
+# Example width of one fresh drop of colour, as in the measuring picture.
+drop_width: 2
+# The ruler rests across both sides of the rim, clear of the milk.
+ruler: 15
+cap: { radius: 1.5, height: 1.2, wall: 0.12, pool: 0.8 }
+bud: { length: 7.5, tip: 0.27, stem: 0.12 }
+tray: { width: 33, depth: 23, edge: 0.6 }

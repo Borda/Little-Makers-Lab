@@ -1,27 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
-<rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
-<path d="M132 281H468L461.6 52.2H138.4Z" fill="#FFFFFF" stroke="#153449" stroke-width="3.5" stroke-linejoin="round"/>
-<path d="M138.4 52.2L151.2 37.8H448.8L461.6 52.2" fill="#E6EEF1" stroke="#153449" stroke-width="3.5" stroke-linejoin="round"/>
-<text x="191.2" y="110.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">1+4</text>
-<rect x="140.8" y="137" width="100.8" height="144" fill="#EAF5F9"/>
-<rect x="141.8" y="247.1" width="98.8" height="33.9" fill="#BFE3F2"/>
-<path d="M140.8 137V281H241.6V137" fill="none" stroke="#153449" stroke-width="3.5" stroke-linejoin="round"/>
-<text x="300" y="110.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">2+8</text>
-<rect x="249.6" y="137" width="100.8" height="144" fill="#EAF5F9"/>
-<rect x="250.6" y="213.2" width="98.8" height="67.8" fill="#BFE3F2"/>
-<path d="M249.6 137V281H350.4V137" fill="none" stroke="#153449" stroke-width="3.5" stroke-linejoin="round"/>
-<text x="408.8" y="110.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">2+4</text>
-<rect x="358.4" y="137" width="100.8" height="144" fill="#EAF5F9"/>
-<rect x="359.4" y="247.1" width="98.8" height="33.9" fill="#BFE3F2"/>
-<path d="M358.4 137V281H459.2V137" fill="none" stroke="#153449" stroke-width="3.5" stroke-linejoin="round"/>
-<path d="M20 281H580" fill="none" stroke="#B1C9CA" stroke-width="3"/>
-<rect x="519.9" y="216.6" width="32.2" height="64.4" rx="5" fill="#C8283C" stroke="#153449" stroke-width="2.5"/>
-<rect x="530.2" y="198.2" width="11.5" height="19.5" rx="2" fill="#C8283C" stroke="#153449" stroke-width="2.5"/>
-<rect x="528.5" y="190.2" width="14.9" height="9.2" rx="2" fill="#F5F3EC" stroke="#153449" stroke-width="2.5"/>
-<rect x="524.5" y="235" width="23" height="23" fill="#F6E7B0"/>
-<g transform="translate(78 298) rotate(0)">
-<path d="M-17.6 0H17.6A17.6 14.1 0 0 1 -17.6 0Z" fill="#E4E9EC" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M17.6 -1L44.8 -4" fill="none" stroke="#153449" stroke-width="4.8" stroke-linecap="round"/>
-<path d="M17.6 -1L44.8 -4" fill="none" stroke="#B9C6CC" stroke-width="2.4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 316" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three glasses of water stand in front of a labelled paper tent</title>
+  <rect data-map="hide" x="0" y="0" width="600" height="316" rx="18" fill="#E8F4F7"/>
+  <path d="M20 270H580" fill="none" stroke="#B9CDD5" stroke-width="3"/>
+  <path d="M108.9 45.2L113.9 39.2H426.1L431.1 45.2Z" fill="#CFE1EA" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M104.9 270L108.9 45.2H431.1L435.1 270Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+  <text data-role="part" x="163.1" y="95.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">1 + 4</text>
+  <text data-role="part" x="270" y="95.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">2 + 8</text>
+  <text data-role="part" x="376.9" y="95.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">2 + 4</text>
+  <g data-symbol="scene/clear-cup" transform="translate(163.093 272) scale(2.72 2.72)">
+<g transform="translate(-32 -60)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 8L19 57Q19 60 22 60H42Q45 60 45 57L50 8" fill="#EAF5FA" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M44 10L49 8L44.2 56Q44 59.1 41 59.1H34Q43 54 44 10Z" fill="#CFE1EA"/>
+<path d="M14 8A18 3.6 0 1 0 50 8A18 3.6 0 1 0 14 8Z" fill="#F7FCFE" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M20 18L22.5 44" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
 </g>
+<!-- end scene/clear-cup -->
+  </g>
+  <g transform="translate(163.093 272) scale(2.72)">
+    <path d="M-12.4 -2.2A12.4 1.6 0 0 0 12.4 -2.2L13.6 -15.0H-13.6Z" fill="#A9DBF2" stroke="#A9DBF2" stroke-width="0.6"/>
+    <ellipse cx="0" cy="-15.0" rx="13.6" ry="2.6" fill="#D9F0FA" stroke="#1F4E86" stroke-width="0.8"/>
+  </g>
+  <g data-symbol="scene/clear-cup" transform="translate(270 272) scale(2.72 2.72)">
+<g transform="translate(-32 -60)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 8L19 57Q19 60 22 60H42Q45 60 45 57L50 8" fill="#EAF5FA" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M44 10L49 8L44.2 56Q44 59.1 41 59.1H34Q43 54 44 10Z" fill="#CFE1EA"/>
+<path d="M14 8A18 3.6 0 1 0 50 8A18 3.6 0 1 0 14 8Z" fill="#F7FCFE" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M20 18L22.5 44" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+</g>
+<!-- end scene/clear-cup -->
+  </g>
+  <g transform="translate(270 272) scale(2.72)">
+    <path d="M-12.4 -2.2A12.4 1.6 0 0 0 12.4 -2.2L14.8 -27.0H-14.8Z" fill="#A9DBF2" stroke="#A9DBF2" stroke-width="0.6"/>
+    <ellipse cx="0" cy="-27.0" rx="14.8" ry="2.6" fill="#D9F0FA" stroke="#1F4E86" stroke-width="0.8"/>
+  </g>
+  <g data-symbol="scene/clear-cup" transform="translate(376.907 272) scale(2.72 2.72)">
+<g transform="translate(-32 -60)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 8L19 57Q19 60 22 60H42Q45 60 45 57L50 8" fill="#EAF5FA" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M44 10L49 8L44.2 56Q44 59.1 41 59.1H34Q43 54 44 10Z" fill="#CFE1EA"/>
+<path d="M14 8A18 3.6 0 1 0 50 8A18 3.6 0 1 0 14 8Z" fill="#F7FCFE" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M20 18L22.5 44" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+</g>
+<!-- end scene/clear-cup -->
+  </g>
+  <g transform="translate(376.907 272) scale(2.72)">
+    <path d="M-12.4 -2.2A12.4 1.6 0 0 0 12.4 -2.2L13.6 -15.0H-13.6Z" fill="#A9DBF2" stroke="#A9DBF2" stroke-width="0.6"/>
+    <ellipse cx="0" cy="-15.0" rx="13.6" ry="2.6" fill="#D9F0FA" stroke="#1F4E86" stroke-width="0.8"/>
+  </g>
+  <path d="M490.1 65.9V103.6Q490.1 113.0 467.3 128.7V267Q467.3 270 470.3 270H539.7Q542.7 270 542.7 267V128.7Q519.9 113.0 519.9 103.6V65.9Z" fill="#D8435A" stroke="#9C2F22" stroke-width="1.7"/>
+  <rect x="467.3" y="163.2" width="75.4" height="69.1" rx="0" fill="#F6E7B0" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="486.2" y="45.5" width="37.7" height="23.5" rx="2" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+  <g transform="translate(52 291) rotate(-139) scale(2)">
+    <g data-symbol="supplies/spoon" transform="translate(-14.7 14)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M58.2 5.8C63.1 10.8 59.9 20.3 54.3 26C47.9 32.4 40.1 32.4 36 31.7C27.9 39.2 20 48.3 13.3 57.2C10.2 61.1 7.3 61 5.1 58.9C3 56.7 2.9 53.8 6.8 50.7C15.7 44 24.8 36.1 32.3 28C31.6 23.9 31.6 16.1 38 9.7C43.7 4.1 53.2 0.9 58.2 5.8Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M34.9 31.4C27.3 38.6 19.3 47.6 12.6 56.5C10.1 59.6 7.7 60 6.1 58.4C8.2 58.4 9.8 56.5 11.6 54.1C17.9 46.1 26.2 37.5 33.8 30.2Z" fill="#9FB3BF"/>
+<path d="M55.8 8.2C59.3 11.8 56.5 19.7 52.2 23.9C47.3 28.9 40.5 29.2 37.7 26.3C34.8 23.5 35.1 16.7 40.1 11.8C44.3 7.5 52.2 4.7 55.8 8.2Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.2"/>
+<path d="M42.6 14.3C45.4 11.5 49.3 9.7 51.8 10.1" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/spoon -->
+    </g>
+  </g>
 </svg>

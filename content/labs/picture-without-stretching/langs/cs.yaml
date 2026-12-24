@@ -1,24 +1,45 @@
 title: Fotka bez natahování
-question: 🔮 Odhadni – Jak máš změnit výšku obrázku, když chceš dvojnásobnou šířku a kulatý míč?
+question: 🔮 Odhadni – Fotku roztáhneš na dvojnásobnou šířku. Jak změníš výšku, aby míč zůstal kulatý?
 materials:
-  - item: 📄 1 list papíru A4
-    detail: čistý nebo čtverečkovaný
+  - item: 📄 1 čtverečkovaný papír A4
+    detail: čtvereček 5 mm (nebo čistý papír)
 tools:
   - item: ✏️ Tužka
-  - item: 📏 Pravítko
+  - item: 📏 Pravítko 20 cm
 steps:
-  - U stolu narýsuj pod sebe tři sítě po 6 sloupcích a 4 řadách. Políčka (šířka × výška) mají 1 × 1, 2 × 1 a 2 × 2 cm.
-  - Do první sítě překresli míč a šikmou čáru podle šesti teček na obrázku.
-  - Vyber mřížku pro plakát s kulatým míčem. Od levého horního rohu spočítej sloupce a řady ke každé tečce. Označ stejné průsečíky v obou kopiích. Nakresli míč přes čtyři tečky a spoj konce čáry pravítkem.
-  - ✅ Změř šířku a výšku míče ve všech sítích. Zapiš je a porovnej tip. U každé čáry měř od levého konce 2 cm doprava. O kolik cm tam čára stoupá?
+  - Narýsuj pod sebe tři sítě po 6 sloupcích a 4 řadách. Políčka mají 1 × 1, 2 × 1 a 2 × 2 cm (šířka × výška).
+  - V první síti vyznač šest teček z úvodního obrázku. Nakresli míč a podle pravítka šikmou čáru.
+  - Která větší síť dá kulatý míč? Označ ji hvězdičkou. Pak do obou přenes tečky. Od levého horního rohu počítej stejně políček. Nakresli míč i čáru.
+  - ✅ Změř šířku a výšku míčů a zapiš je. Vyšel ti tip? Porovnej i sklon čar.
 rows: [Políčko (cm), Šířka (cm), Výška (cm)]
 variants: ["1 × 1", "2 × 1", "2 × 2"]
-reason: V širších políčkách se míč roztáhne do stran. Když oba rozměry políčka zvětšíš stejně, míč zůstane kulatý a čára stejně strmá. Tak můžeš zvětšit i fotku.
+reason: Širší políčko odsune tečky jen do stran, a tak se míč roztáhne. Když zdvojnásobíš šířku i výšku, zdvojnásobí se všechny délky. Míč zůstane kulatý a čára stejně šikmá. Tak zvětšíš i fotku.
 help: Ukažte počítání od rohu, když se dítě v síti ztratí.
+construction:
+  - [
+      "Narýsuj první síť",
+      "Nakresli obdélník 6 cm široký a 4 cm vysoký. Po každém 1 cm udělej na okraji značku. Protější značky spoj podle pravítka. 1 cm jsou dva čtverečky papíru.",
+    ]
+  - [
+      "Přidej dvě větší sítě",
+      "Druhá síť je široká 12 cm a vysoká 4 cm. Třetí je široká 12 cm a vysoká 8 cm. Mezi sítěmi nech 2 cm. Porovnej políčka s obrázkem.",
+    ]
+  - [
+      "Nakresli míč a čáru",
+      "Vyznač šest teček na křížení čar. Čtyři tečky míče spoj obloukem. Ke zbylým dvěma přilož pravítko a nakresli šikmou čáru.",
+    ]
+  - [
+      "Přenes tečky",
+      "Začni v levém horním rohu. Levá tečka míče je 1 políčko doprava a 2 dolů. Ve větší síti počítej stejně. Tak přenes všech šest teček.",
+    ]
+checks:
+  - ["Míč má zobák", "Jedna tečka je vedle. Spočítej její políčka znovu od rohu. Oprav tečku i míč."]
+  - ["Míč má rohy", "Tečky spojují rovné čáry. Nakresli mezi nimi vypouklé oblouky."]
 challenges:
-  - Vystav plakát s nejkulatějším míčem.
-  - O kolik centimetrů se liší rozměry míče v prostřední síti?
-  - Tipni stoupání na 2 cm. Dej stejné tečky do sítě 1 × 2 cm a změř ho.
+  child: O kolik centimetrů se liší šířka a výška míče v prostřední a v dolní síti?
+  teen: Jdi od levého konce čáry 2 cm doprava. O kolik cm stoupá? Tipni totéž pro políčka 1 × 2 cm. Nakresli je na druhou stranu papíru a změř.
+easier: Překresli jen míč do políček 1 × 1 a 2 × 1 cm. Co se s ním stalo?
+next: Obrázek už zvětšíš rovnoměrně. Zkus teď stejně zmenšit celé planety.
 how: 🛠️ Překresli obrázek
 why: 💡 Odhal změnu tvaru
 test: 🧪 Změř míč

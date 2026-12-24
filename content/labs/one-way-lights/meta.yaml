@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: one-way-lights
 views:
-  preview: { position: [-0.8, -9, 29], target: [0, 0, 0], scale: 26, size: [1440, 890] }
-  lab: { position: [-0.65, -8, 29], target: [0, 0, 0], scale: 26, size: [1440, 754] }
+  preview: { position: [-0.8, -9, 29], target: [0, 0, 0], scale: 28, size: [1440, 890] }
+  lab: { position: [-0.65, -8, 29], target: [0, 0, 0], scale: 30, size: [1440, 754] }
 minutes: 20
 age: 7–12
+next: lemon-battery
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 cm
 comparison: drawings/directions.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

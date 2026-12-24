@@ -1,38 +1,38 @@
 title: Skládání sítí krychle
 craft_link: Šablona
-craft_title: Čtyři obrazce na jedné šabloně
-craft_hint: Pro každý obrazec vezmi novou kopii. Vybarvi čtyři modrá pole a dvě žlutá se zvoleným písmenem. Zapiš tip i pro D. Pod dohledem vystřihni všech šest polí vcelku. Ohni jen vnitřní čárkované čáry. Spodní část si nech na párátka.
+craft_title: Tři obrazce na jedné šabloně
+craft_hint: Vystřihni A, B a C po plných čarách. Čárkované čáry jen ohni. Kolečko ti ukáže velikost kuliček z modelíny. Do tabulky zapíšeš stěny, hrany a rohy. Kolečko i tabulku si nech na vylepšení s párátky.
 extension_title: Krychle a jehlan z párátek
 extension_question: 🔮 Odhadni – Kolik párátek a kuliček potřebuješ na krychli?
-extension_supplies: Papírová krychle A, 7 kousků pásky po 3 cm, 20 párátek po 65 mm a modelína na 13 kuliček.
-extension_skill: 🧑 Jen dospělý ustřihne obě špičky každého párátka po 3 mm. Pracuj s ním u stolu mimo dosah batolat.
-extension_step1: Podle obrázku 1 na šabloně uválej kuličky velké 2 cm. Podle obrázku 2 přelep volné spoje krychle A.
-extension_step2: Podle obrázku 3 na šabloně zapíchni tupé konce 5 mm do kuliček. Sestav tři čtverce. Dva spoj čtyřmi svislými párátky. Sedí tvůj tip?
-extension_step3: Do rohů třetího čtverce zapíchni čtyři párátka. Nakloň je k sobě. Nahoře je spoj jedinou kuličkou.
-extension_test: ✅ Počítej stěny, hrany a rohy. Do tabulky na šabloně zapiš po řádcích papírovou krychli, krychli z párátek a jehlan.
-extension_reason: Párátko leží tam, kde se stýkají dvě stěny. Ukazuje ti tedy hranu. V rohu spojuješ několik hran jednou kuličkou.
+extension_supplies: Papírová krychle A, 7 kousků pásky po 3 cm, 20 párátek po 65 mm, modelína na 13 kuliček a nůžky dospělého.
+extension_skill: Najdeš na tělesech stěny, hrany a rohy a spočítáš je.
+extension_step1: 🧑 Jen dospělý předem ustřihne z obou konců párátek 3 mm (1). Pracuj s ním u stolu mimo dosah batolat. Uválej 13 kuliček podle kolečka na šabloně (2).
+extension_step2: Zapíchni párátka 5 mm hluboko do kuliček a slož tři čtverce (3). Do rohů jednoho zapíchni čtyři párátka svisle. Druhý čtverec na ně nasaď shora (4). Sedí tvůj tip?
+extension_step3: Do rohů třetího čtverce zapíchni čtyři párátka. Nakloň je k sobě. Nahoře je spoj jedinou kuličkou (5). Papírovou krychli A slož a volné spoje přelep páskou (6).
+extension_test: ✅ Spočítej stěny, hrany a rohy papírové krychle, krychle z párátek a jehlanu. Zapiš je do tabulky na šabloně. Okénko mezi párátky počítej jako stěnu.
+extension_reason: Kde se potkají dvě stěny, je hrana, proto tam leží párátko. Kde se potkají hrany, je roh, proto tam sedí kulička. Tyče a spoje najdeš i na prolézačce.
 extension_prompt: Nakresli jeden roh každého tvaru. Kolik hran se tam potkává? Nakonec párátka vytáhni a vrať dospělému.
-question: 🔮 Odhadni – Které obrazce ze šesti čtverců uzavřou krychli?
+question: 🔮 Odhadni – Které obrazce se zavřou do krychle jako krabička?
 materials:
-  - item: 📄 3 listy papíru
-    detail: alespoň 14 × 10 cm
+  - item: 📄 1 vytištěná šablona
+    detail: nebo 3 papíry 14 × 10 cm; k vylepšení 1 čistý
 tools:
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
+  - item: 📏 Pravítko a tužka
   - item: ✂️ Nůžky s oblými hroty
 steps:
-  - Vyber síť pro hrací kostku. 📏 Nakresli obrazce podle obrázku, čtverce o straně 3 cm. Vnitřní čáry kresli čárkovaně. Označ obrazce A, B, C a zapiš tipy.
-  - 🧑 Vystřihni každý obrazec vcelku podél plného obrysu.
-  - ↪️ Ohni po čárkovaných čarách do pravých úhlů. Kde se stěny potkají?
-  - ✅ Zapiš, který obrazec zavře všech šest stěn bez mezery či překrytí. Vyšel tip?
+  - Vezmi šablonu, nebo 📏 nakresli A, B, C podle obrázku. Čtverec má stranu 3 cm, uvnitř čárkuj. Zapiš tipy.
+  - ✂️ Vystřihni každý obrazec vcelku po plné čáře.
+  - ↪️ Ohni všechny čárkované čáry na stejnou stranu. Každou přejeď prstem.
+  - Čtyři čtverce z řady postav dokola jako zeď. Pak přiklop zbylé dva. ✅ Podívej se shora i zespodu. Zbyla díra? Zapiš výsledek.
 rows: [Obrazec, Můj tip, "Zavřel se?"]
 variants: [A, B, C]
-reason: Čtyři čtverce v řadě tvoří boky. Dva přidané čtverce musí zakrýt dno a víko.
-help: Na rovném stole pomozte se stříháním a přidržením stěn. Když se papír trhá, zastavte a zkuste čistý list. Párátkům ustřihněte špičky, dohlížejte na práci s nimi a schovejte je před batolaty.
+reason: Řada čtyř čtverců udělá boky, díra zůstane nahoře i dole. A a B mají čtverec na každé straně řady, proto zakryjí obě. C má oba na jedné straně, proto díra zbude. Seděl tip? Rozlož krabičku a najdi dno a víko.
+help: Dohlédněte na stříhání, přidržte stěny. Natrhl se papír? Zastavte, vezměte nový. K vylepšení ustřihněte párátkům špičky, dohlížejte a schovejte je před batolaty.
 challenges:
-  - Označ víko. Slož síť a ukaž dno.
-  - Označ dvě protilehlé stěny a obrazec rozlož.
-  - Obkresli C a přesuň jeden čtverec. Tipni a po složení spočítej mezery.
+  child: Označ na síti dvě stěny, které budou naproti sobě. Slož ji. Kolik čtverců je mezi nimi v síti?
+  teen: Překresli C na čistý papír, ale jeden čtverec přesuň jinam. Tipni, slož a zapiš. Kolik různých sítí najdeš?
+easier: Dospělý ti jeden obrazec vystřihne. Ty ho složíš a prohlédneš.
+next: Kudy vede po krabici mravenci nejkratší cesta?
 how: 🛠️ Připrav obrazce
 why: 💡 Odhal síť krychle
 test: 🧪 Zkontroluj stěny

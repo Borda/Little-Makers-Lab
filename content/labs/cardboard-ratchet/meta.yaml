@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: cardboard-ratchet
 views:
-  preview: { position: [-7, -20, 26], target: [0, 0, 0], scale: 24, size: [1160, 680] }
-  lab: { position: [-6, -19, 31], target: [0, 0, 0], scale: 24, size: [1160, 640] }
-minutes: 35
-age: 8–12
+  preview: { position: [-5, -25, 27], target: [0, 0, 0], scale: 31, size: [1160, 680] }
+  lab: { position: [-4, -25, 29], target: [0, 0, 0], scale: 30, size: [1160, 640] }
+minutes: 45
+age: 7–12
+next: comb-siren
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 8 cm
+caption: 14 cm
 comparison: drawings/teeth.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

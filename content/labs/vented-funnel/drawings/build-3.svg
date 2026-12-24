@@ -1,21 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M158 85V110Q120 121 120 137V198Q120 206 130 206H240Q250 206 250 198V137Q250 121 212 110V85Z" fill="#e1f3fa" stroke="#213e50" stroke-width="3" />
-<ellipse cx="185" cy="85" rx="27" ry="6" fill="#a5d6e6" stroke="#213e50" stroke-width="3"/>
-<path d="M130 149V187" fill="none" stroke="#fff" stroke-width="7" />
-<path d="M106 14L168 68V145H183V68L245 14Z" fill="#f49537" stroke="#213e50" stroke-width="3" />
-<ellipse cx="175" cy="14" rx="69" ry="10" fill="#bb5d1b" stroke="#213e50" stroke-width="3"/>
-<path d="M150 91Q144 76 159 76H209Q225 75 220 92Z" fill="#d4647a" stroke="#213e50" stroke-width="3" />
-<path d="M194 60h10v80h-10Z" fill="#68deca" stroke="#213e50" stroke-width="3" />
-<ellipse cx="199" cy="60" rx="5" ry="3" fill="#165e66" stroke="#213e50" stroke-width="3"/>
-<path d="M166 77h18v14h-18Z" fill="#d4647a" stroke="#d4647a" stroke-width="3" />
-<path d="M207 60H276M225 76H276M267 60V76" fill="none" stroke="#213e50" stroke-width="3" />
-<text x="330" y="79" fill="#213e50" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" text-anchor="middle">1 cm</text>
-<path d="M92 85L143 85" fill="none" stroke="#1169b6" stroke-width="5" />
-<g transform="translate(143 85) rotate(0)">
-<path d="M0 0L-14 -8V8Z" fill="#1169b6" stroke="#1169b6" stroke-width="3" />
-</g>
-<path d="M276 92L227 86" fill="none" stroke="#1169b6" stroke-width="5" />
-<g transform="translate(227 86) rotate(-173.0189425931702)">
-<path d="M0 0L-14 -8V8Z" fill="#1169b6" stroke="#1169b6" stroke-width="3" />
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Wrap a clay roll round both tubes</title>
+  <path d="M140.1 36.0L168.0 69.0L168.0 201.0L187.8 201.0L187.8 69.0L215.7 36.0Z" fill="#F6A04D"/>
+  <path d="M180.5 201.0L187.8 201.0L187.8 69.0L215.7 36.0L202.5 36.0L180.5 69.0Z" fill="#DC7F2B"/>
+  <path d="M140.1 36.0L168.0 69.0L168.0 201.0L187.8 201.0L187.8 69.0L215.7 36.0" fill="none" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M140.1 36.0Q159.0 30.5 177.9 36.0Q196.8 41.5 215.7 36.0" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+  <path d="M202.1 234.0L215.3 234.0L215.3 124.0L202.1 124.0Z" fill="#5CC9B8"/>
+  <path d="M210.5 234.0L215.3 234.0L215.3 124.0L210.5 124.0Z" fill="#2F9A8C"/>
+  <path d="M202.1 234.0L215.3 234.0L215.3 124.0L202.1 124.0Z" fill="none" stroke="#0B5A55" stroke-width="1.53"/>
+  <ellipse cx="208.7" cy="124.0" rx="6.6" ry="2.9" fill="#0B5A55"/>
+  <path d="M194.4 157.0C124.0 163.6 91.0 148.2 36.0 163.6" fill="none" stroke="#9C2F22" stroke-width="25"/>
+  <path d="M194.4 157.0C124.0 163.6 91.0 148.2 36.0 163.6" fill="none" stroke="#EE84A6" stroke-width="21.4"/>
+  <path d="M147.1 168.0Q141.6 154.8 150.4 147.1Q168.0 142.7 190.0 146.0Q212.0 142.7 229.6 147.1Q238.4 154.8 232.9 168.0Q190.0 172.4 147.1 168.0Z" fill="#EE84A6"/>
+  <path d="M219.7 147.1Q237.3 150.4 232.9 168.0Q190.0 172.4 153.7 168.0Q219.7 165.8 219.7 147.1Z" fill="#CF5C84"/>
+  <path d="M147.1 168.0Q141.6 154.8 150.4 147.1Q168.0 142.7 190.0 146.0Q212.0 142.7 229.6 147.1Q238.4 154.8 232.9 168.0Q190.0 172.4 147.1 168.0Z" fill="none" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M157.0 152.6L168.0 150.8" fill="none" stroke="#FBD0DE" stroke-width="3.52"/>
+  <path d="M126.2 192.2C157.0 225.2 238.4 220.8 256.0 185.6" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M239.5 191.1L256.0 185.6L257.1 203.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M256 146L256 124M249 146L263 146M249 124L263 124" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="311" y="146" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">1 cm</text>
+  </g>
 </svg>

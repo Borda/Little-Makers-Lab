@@ -1,48 +1,59 @@
 title: Retrograde motion of Mars
-question: 🔮 Predict – As Earth passes Mars, which way does Mars move among the stars?
+question: 🔮 Predict – Which way will Mars shift among the stars as Earth overtakes it?
 materials:
-  - item: 📄 1 landscape A4 sheet
-  - item: 📄 2 paper tokens
+  - item: 📄 Printed template
+    alternative: or a blank A4 sheet
+  - item: 🌈 Coloured pencils
     detail: blue and red
 tools:
   - item: 📏 Ruler at least 20 cm long
-  - item: ✏️ Pencil and compass
-    alternative: bowls Ø 10, 12 cm
+  - item: ✏️ Pencil
+    alternative: a compass too if no printer
 steps:
-  - 🧑 An adult helps with the compass. Dot halfway across, 6.5 cm up. Circles of 5 and 6 cm radius around it.
-  - Mark the hours on both circles as in the build. Mars also needs 11 and 1.
-  - 📏 Draw the star line half a centimetre from the top. Guess the start and directions. For all five pairs, draw a line from Earth through Mars to the stars.
-  - ✅ Number crossings 1 to 5. Show the shifts with arrows.
-rows: [Marks, My guess, Shift]
+  - Get your template. Which way will Mars shift on the star line? Draw left or right arrows under My guess.
+  - Colour pair 1. Earth is blue 8 on the inner track, Mars is red 10 on the outer one.
+  - Lay the ruler on the middles of both rings. Pencil a line from Earth through Mars to the star line. Write 1 above its end.
+  - Draw pairs 2 to 5 the same way. ✅ Under Shift, draw arrows from point 1 to 2, 2 to 4 and 4 to 5.
+rows: [Points, My guess, Shift]
 variants: [1–2, 2–4, 4–5]
-reason: Earth is faster on its inner track. As it passes, Mars seems to slide back against the stars, though it keeps going. A slower car you overtake does too.
-help: Help with the compass at a table. Close it after drawing.
+reason: Both planets keep going forwards. Earth is faster on its inner track. As it overtakes Mars, our line of sight swings back, so Mars seems to slide back. Was your guess right? A car you overtake seems to slide back too.
+help: Print the template at 100%. Without a printer, help with the compass and close it after drawing.
+easier: "A younger helper’s finger moves two numbers on blue, yours one on red."
+next: You followed Mars from Earth. Now drive a rover on it!
 challenges:
-  - Show Earth passing Mars.
-  - Measure 2–4. Same direction as 1–2?
-  - Earth at 8. Guess turns for Mars at 10–12.
-how: 🛠️ Draw the orbits
-why: 💡 Why Mars seems to turn
+  child: Measure the shifts 1–2 and 2–4 in millimetres. How much do they differ?
+  teen: "What if Earth does not overtake Mars? Guess. Put both on the same number: 11, 12, then 1. Use a new line colour."
+how: 🛠️ Draw your view of Mars
+why: 💡 Why we see this
 test: 🧪 Follow Mars among the stars
-improve: 🚀 Improve your view of Mars
+improve: 🚀 Improve your view
 gap: Orbit radii
 construction:
   - [
-      "Draw the orbits",
-      "Lay the sheet landscape. Make a dot halfway across, 6.5 cm up from the bottom. 🧑 With an adult, draw circles of 5 and 6 cm radius round it.",
+      "Colour the first pair",
+      "Find 8 on the inner track and colour its ring blue. This is Earth. Find 10 on the outer track and colour its ring red. This is Mars.",
     ]
   - [
-      "Mark the hours",
-      "Draw a vertical line through the dot, 12 at the top. Set the compass to 6 cm, put its point on 12 on the outer circle and step round: 2, 4, 6, 8, 10. Put 11 and 1 halfway between neighbouring marks.",
+      "Draw a line to the stars",
+      "The ruler's edge runs through the middles of both rings. Hold it still. Draw from the blue ring through the red one up to the star line. Write the pair number above the end of the line.",
     ]
   - [
-      "Carry the hours inward",
-      "Use the ruler to draw lines from the centre to the marks. Where each line crosses the inner circle, write the same number.",
+      "No printer: draw the tracks",
+      "On an upright sheet, make a dot halfway across, 9 cm from the bottom edge. It is the Sun. 🧑 With an adult, draw circles of 5 and 6 cm radius around it. Draw the star line 14 cm above the dot, right across the sheet.",
     ]
   - [
-      "Join the planets",
-      "Draw the star line 0.5 cm below the top edge. Following the table, put the blue token on Earth and the red token on Mars. Draw a straight line from Earth through Mars up to the stars. For the last challenge, leave Earth at 8. Count turns using only Mars at 10, 11 and 12. 💡 Missed the stars? Check the pair on the template. In the main test, move Earth two hours clockwise and Mars one hour clockwise each turn.",
+      "No printer: find the numbers",
+      "On the outer circle, 12 is straight above the dot. 🧑 An adult sets the compass to 6 cm, puts it on 12 and marks 10 and 2, then from those 8 and 4. Add 11 and 1 halfway between. Draw lines from the dot to all seven numbers. On the inner circle, write the same numbers in blue. Ring the points.",
+    ]
+checks:
+  - [
+      "Line 3 leans",
+      "Both planets are at 12, so the line should point straight up. Lay the ruler exactly on the middles of the rings.",
+    ]
+  - [
+      "The line runs away from the stars",
+      "The tracks are swapped. Blue numbers go on the inner track, red on the outer.",
     ]
 craft_link: Template
 craft_title: Planet tracks and star line
-craft_hint: "Put the blue token on the inner track and red on the outer one. Read one row at a time. Line the ruler up with the token centres. Hold it still, move the tokens aside and mark where the edge meets the star line. Label the crossing with the row number."
+craft_hint: "Blue is Earth, red is Mars. Read one row of the table at a time. Colour both rings and draw a line from the blue one through the red one up to the stars. Write the row number above its end."

@@ -1,7 +1,7 @@
-"""Build a triangular mirrored tube with a sealed colour pouch and card viewer.
+"""Build a triangular mirrored tube with a shapes between two pieces of bag and a card viewer.
 
 Purpose: Check the assembled kaleidoscope and provide an editable opening view.
-    Also measure the optional toilet-roll kaleidoscope with one 30°, 60° and 90° mirror prism.
+    Also measure the second tube with one 30°, 60° and 90° mirror prism.
 Scope: Centimetre measurements come from out/geometry.json. The mirror walls have finite thickness. The static scene checks fit, orientation and clearance without measuring reflection counts or predicting how the pieces tumble.
     The roll version is checked for the narrowest and widest roll, one and two rolls long, and hidden from the render.
 Usage: Run make model mirror-kaleidoscope or make render mirror-kaleidoscope at the repository root.
@@ -13,7 +13,7 @@ Used by: The shared Blender studio and standalone kaleidoscope PDF builds.
 """
 
 from itertools import product
-from math import acos, cos, degrees, dist, hypot, isclose, pi, sin, sqrt
+from math import acos, asin, cos, degrees, dist, hypot, isclose, pi, sin, sqrt
 
 import bpy
 from geometry import check_length, mesh_extent, mesh_object
@@ -28,6 +28,12 @@ MIN_HOLE_MARGIN = 0.15
 CORNER_TOLERANCE = 1.0
 #: Points on each modelled roll circle.
 CIRCLE_POINTS = 64
+#: Modelled thickness of one piece of bag, thicker than real film so that it renders.
+BAG = 0.01
+#: Largest gap in centimetres between the resting card and the table.
+REST_TOLERANCE = 0.02
+#: Length of the tape strips that hold the bag to the walls.
+TAPE_LENGTH = 1.3
 
 
 def _shell(name, start, end, outer, inner, finish, lining):
@@ -55,6 +61,31 @@ def _shell(name, start, end, outer, inner, finish, lining):
     for index in range(1, len(faces), 4):
         mesh.polygons[index].material_index = 1
     return obj
+
+
+def _tape(start: tuple, end: tuple, reach: tuple, finish) -> bpy.types.Object:
+    """Lay one strip of tape on the outside of a wall, across the end of the tube.
+
+    Args:
+        start: First corner of the wall in the cross-section.
+        end: Second corner of the wall in the cross-section.
+        reach: First and last position along the tube.
+        finish: Material of the tape.
+
+    Returns:
+        A thin strip standing just clear of the wall.
+
+    Examples:
+        >>> strip = _tape((0, 2), (-2, 0), (-6.2, -4.7), yellow)  # doctest: +SKIP
+    """
+    width = dist(start, end)
+    ny, nz = (end[1] - start[1]) / width, (start[0] - end[0]) / width
+    corners = [
+        (start[0] + t * (end[0] - start[0]) + 0.012 * ny, start[1] + t * (end[1] - start[1]) + 0.012 * nz)
+        for t in (0.14, 0.86)
+    ]
+    vertices = [(x, *corner) for x, corner in product(reach, corners)]
+    return mesh_object("Tape on a wall", vertices, [(0, 1, 3, 2)], finish)
 
 
 def _corner_angles(widths: list[float]) -> list[float]:
@@ -254,7 +285,7 @@ def _roll_scope(d: dict, fit: dict, size: tuple, axis: tuple, finishes: tuple) -
         finishes: Materials for the card, mirror, roll, paper, clear bag and red shape.
 
     Returns:
-        Tube, prism, eye disc, end pocket, baking paper and red shape.
+        Tube, prism, eye disc, end pocket, outer piece of bag and red shape.
 
     Examples:
         >>> parts = _roll_scope(d, fit, (4, 1), (20, 2), finishes)  # doctest: +SKIP
@@ -272,10 +303,10 @@ def _roll_scope(d: dict, fit: dict, size: tuple, axis: tuple, finishes: tuple) -
     )
     prism = _shell("Roll mirror prism", 0, length, place(fit["outer"]), place(fit["inner"]), card, mirror)
     disc = _shell("Printed eye disc", -d["paper"], 0, _circle(axis, outer), _circle(eye, d["hole"] / 2), paper, paper)
-    # The bag film, the shapes and the baking paper are taped over the prism's far end, so the pocket matches its outline.
+    # Both pieces of bag and the shapes are taped over the prism's far end, so the pocket matches its outline.
     footprint = place(fit["outer"])
     pocket = _slab("Shape pocket of bag film", length, length + d["pouch"], footprint, clear)
-    cover = _slab("Baking paper end", length + d["pouch"], length + d["pouch"] + d["paper"], footprint, paper)
+    cover = _slab("Outer piece of bag", length + d["pouch"], length + d["pouch"] + d["paper"], footprint, paper)
     x = length + d["pouch"] / 2
     corners = place(_flush_shape(fit["outer"], d["piece"]))
     shape = mesh_object("Red shape against the pocket edge", [(x, y, z) for y, z in corners], [(0, 1, 2)], red)
@@ -288,7 +319,7 @@ def _check_scope(d: dict, fit: dict, parts: list, size: tuple, axis: tuple) -> f
     Args:
         d: Lab dimensions in centimetres.
         fit: Section measurements from the fit check.
-        parts: Tube, prism, eye disc, end pocket, baking paper and red shape.
+        parts: Tube, prism, eye disc, end pocket, outer piece of bag and red shape.
         size: Outer roll diameter and the number of rolls.
         axis: Position of the roll axis in the cross-section.
 
@@ -362,7 +393,7 @@ def _roll_kaleidoscope(d: dict, finishes: tuple) -> None:
         f"{'/'.join(f'{a:.1f}' for a in fit['angles'])}°, eyehole margin {fit['margin']:.2f} cm, "
         f"eyehole {hypot(*fit['eye']):.2f} cm off the roll axis, "
         f"shape centre {fit['pocket_margin']:.3f} cm inside the mirrors at the pocket edge, "
-        f"pocket and paper {d['pouch'] + d['paper']:g} cm beyond the far rim"
+        f"pocket {d['pouch'] + d['paper']:g} cm beyond the far rim"
     )
     for diameter in d["roll_diameters"]:
         opening = pi * (diameter / 2 - d["roll_wall"]) ** 2
@@ -393,12 +424,13 @@ def assemble() -> None:
     mirror.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 1
     tube = _shell("Folded triangular tube", -half, half, outer, inner, card, mirror)
 
-    # Rays from the centre meet the three straight cap edges. The inner ring leaves the eyehole open.
-    directions = [pi / 2 + i * pi / 30 for i in range(60)]
+    # The eyehole lies in the middle of the square card and over the middle of the triangle.
+    cap_half = d["cap_side"] / 2
+    directions = [2 * pi * i / CIRCLE_POINTS for i in range(CIRCLE_POINTS)]
     cap_edge = []
     hole = []
     for a in directions:
-        distance = (radius / 2 + wall) / max(cos(a - b - pi / 3) for b in angles)
+        distance = cap_half / max(abs(cos(a)), abs(sin(a)))
         cap_edge.append((distance * cos(a), axis + distance * sin(a)))
         hole.append((d["hole"] * cos(a) / 2, axis + d["hole"] * sin(a) / 2))
     cap = _shell("Card viewer cap", half, half + d["cap"], cap_edge, hole, card, card)
@@ -407,52 +439,44 @@ def assemble() -> None:
     shader = clear.node_tree.nodes.get("Principled BSDF")
     shader.inputs["Transmission Weight"].default_value = 1
     shader.inputs["IOR"].default_value = 1.46
-    pouch_width = 2 * max(y for y, _ in outer) + 0.10
-    pouch_height = max(z for _, z in outer) + 0.10
-    # Leave a rim for fixing the sealed bag beyond the opening, clear of the mirror faces.
+    # Two pieces of bag taped to the walls follow the triangle, so no shape can slip away behind a wall.
     pouch = [
-        box("Sealed clear pouch face", (end - 0.005, 0, pouch_height / 2), (0.01, pouch_width, pouch_height), clear, 0)
-        for end in (-half, -half - d["pouch"])
+        _slab(f"{name} piece of bag", start, start + BAG, outer, clear)
+        for name, start in (("Inner", -half - BAG), ("Outer", -half - d["pouch"]))
     ]
+    tape = material("Yellow paper tape", (0.95, 0.62, 0.03), (12, 12, 12), 0.002)
+    strips = [_tape(outer[i], outer[(i + 1) % 3], (-half - d["pouch"], -half + TAPE_LENGTH), tape) for i in range(3)]
     pieces = []
     for name, y, colour in (
-        ("Red", -0.5, (0.85, 0.02, 0.035)),
-        ("Amber", 0, (0.92, 0.45, 0.015)),
-        ("Blue", 0.46, (0.02, 0.38, 0.9)),
+        ("Red", -0.78, (0.85, 0.02, 0.035)),
+        ("First yellow", 0.02, (0.92, 0.45, 0.015)),
+        ("Second yellow", 0.78, (0.92, 0.45, 0.015)),
     ):
-        chip = material(f"{name} translucent scrap", colour, (5, 5, 5), 0, 0.2)
-        if name == "Red":
-            mesh = bpy.data.meshes.new("Red triangle")
-            x, size = -half - d["pouch"] / 2, d["piece"]
-            mesh.from_pydata([(x, y, wall), (x, y + size, wall), (x, y + size / 3, wall + size)], [], [(0, 1, 2)])
-            piece = bpy.data.objects.new("Red triangle", mesh)
-            bpy.context.collection.objects.link(piece)
-            piece.data.materials.append(chip)
-        else:
-            piece = box(
-                f"{name} scrap",
-                (-half - d["pouch"] / 2, y, wall + d["piece"] / 2),
-                (0.025, d["piece"], d["piece"]),
-                chip,
-                0.014,
-            )
-
-        pieces.append(piece)
+        chip = material(f"{name} translucent wrapper", colour, (5, 5, 5), 0, 0.2, finish="plastic")
+        x, size = -half - d["pouch"] / 2, d["piece"]
+        points = (
+            [(y - size / 2, wall), (y + size / 2, wall), (y, wall + size * sqrt(3) / 2)]
+            if name == "Red"
+            else [(y - size / 2, wall), (y + size / 2, wall), (y + size / 2, wall + size), (y - size / 2, wall + size)]
+        )
+        pieces.append(mesh_object(f"{name} shape", [(x, *p) for p in points], [tuple(range(len(points)))], chip))
+        if not all(_inside(p, [(p_y, p_z - 1e-4) for p_y, p_z in inner]) for p in points):
+            raise ValueError(f"{name} shape hides behind a wall")
 
     body = [v.co for v in tube.data.vertices]
     if not isclose(max(v.x for v in body) - min(v.x for v in body), d["length"], abs_tol=0.00001):
         raise ValueError("Tube does not match the length of the card strips")
-    if min(pouch[0].dimensions.y - 2 * max(v.y for v in body), pouch[0].dimensions.z - max(v.z for v in body)) <= 0:
-        raise ValueError("Pouch must cover the entire optical opening")
-    pocket_min = pouch[1].location.x + pouch[1].dimensions.x / 2
-    pocket_max = pouch[0].location.x - pouch[0].dimensions.x / 2
+    if cap_half <= max(y for y, _ in outer):
+        raise ValueError("The small card must cover the whole end of the tube")
+    pocket_min = mesh_extent(pouch[1], 0)[1]
+    pocket_max = mesh_extent(pouch[0], 0)[0]
     if any(not pocket_min < (part.matrix_world @ v.co).x < pocket_max for part in pieces for v in part.data.vertices):
         raise ValueError("Coloured pieces lie outside the sealed pocket")
     mirror_edges = body[3:6]
     widths = [(a - b).length for a, b in zip(mirror_edges, mirror_edges[1:] + mirror_edges[:1])]
     if any(not isclose(width, side, abs_tol=0.00001) for width in widths):
         raise ValueError(f"Mirror widths differ from the equilateral template: {widths}")
-    aperture = cap.data.vertices[60:120]
+    aperture = cap.data.vertices[CIRCLE_POINTS : 2 * CIRCLE_POINTS]
     if not isclose(max(v.co.y for v in aperture) - min(v.co.y for v in aperture), d["hole"], abs_tol=0.00001):
         raise ValueError("Eyehole does not match the card aperture")
     # Rotating the complete assembly keeps the eyehole on the centreline at every trial pose.
@@ -468,7 +492,18 @@ def assemble() -> None:
         f"Kaleidoscope fit: {2 * half:g} cm tube, {side:g} cm mirror faces, {d['hole']:g} cm pupil, turns {d['rotations']}"
     )
 
-    # The optional roll kaleidoscope is a separate build, so it stays out of the opening render.
+    # The card reaches below the tube, so the finished toy rests on the card and on the far end of the tube.
+    foot = Vector((-half - d["pouch"], 0, 0))
+    tilt = asin((cap_half - axis) / (d["length"] + d["pouch"]))
+    lean = Matrix.Translation(foot) @ Matrix.Rotation(-tilt, 4, "Y") @ Matrix.Translation(-foot)
+    for part in (tube, cap, *pouch, *strips, *pieces):
+        part.data.transform(lean)
+    lowest = mesh_extent(cap, 2)[0]
+    if abs(lowest) > REST_TOLERANCE:
+        raise ValueError(f"The small card must touch the table, not stop {lowest:.3f} cm from it")
+    print(f"Card {d['cap_side']:g} cm wide, tube resting at {degrees(tilt):.1f}°, shapes {d['piece'] * 10:g} mm")
+
+    # The second tube is a separate build, so it stays out of the opening render.
     roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
     paper = material("White printer paper", (0.92, 0.91, 0.88), (20, 20, 20), 0.004)
     red = material("Red roll scrap", (0.85, 0.02, 0.035), (5, 5, 5), 0, 0.2)

@@ -116,37 +116,38 @@ def _check_fit(d, cam, shoe, straw, follower, expected):
 
 def _dancer(z, paper_y):
     """Cut a raised-arm dancer silhouette from a single sheet for the opening view."""
-    outline = [
-        (-0.8, 4.1),
-        (-1.9, 5.2),
-        (-2.35, 4.85),
-        (-1.2, 3.35),
-        (-0.7, 3.3),
-        (-0.95, 1.65),
-        (-1.75, 0.5),
-        (-1.2, 0.15),
-        (-0.15, 1.35),
-        (0.32, 1.6),
-        (0.75, 0.15),
-        (1.43, 0.2),
-        (0.97, 1.9),
-        (0.75, 3.28),
-        (1.3, 3.5),
-        (2.12, 4.65),
-        (1.75, 5.1),
-        (0.78, 4.0),
-        (0.49, 4.01),
-        (0.75, 4.55),
-        (0.63, 5.01),
-        (0.2, 5.28),
-        (-0.32, 5.2),
-        (-0.63, 4.8),
-        (-0.59, 4.33),
-        (-0.28, 4.04),
+    # The outline follows the cutting sheet, measured from the lowest foot.
+    outline = [(0.78 * cos(pi * a / 180), 5.35 + 0.78 * sin(pi * a / 180)) for a in range(-60, 241, 30)]
+    outline += [
+        (-0.75, 4.35),
+        (-1.3, 4.8),
+        (-1.75, 5.75),
+        (-2.3, 5.75),
+        (-2.05, 4.45),
+        (-1.05, 3.4),
+        (-0.8, 2.6),
+        (-1.35, 1.75),
+        (-2.35, 1.25),
+        (-2.45, 0.65),
+        (-1.9, 0.5),
+        (-0.6, 1.1),
+        (0, 1.35),
+        (0.45, 1.0),
+        (0.4, 0.1),
+        (1.35, 0),
+        (1.35, 1.6),
+        (0.8, 2.6),
+        (1.05, 3.4),
+        (2.05, 4.45),
+        (2.3, 5.75),
+        (1.75, 5.75),
+        (1.3, 4.8),
+        (0.75, 4.35),
     ]
+    size = 1.15
     paper = material("Coral paper dancer", (0.84, 0.12, 0.10), (15, 15, 15), 0.019)
     mesh = bpy.data.meshes.new("Paper dancer")
-    mesh.from_pydata([(x, paper_y, z - 1.6 + y) for x, y in outline], [], [list(range(len(outline)))])
+    mesh.from_pydata([(size * x, paper_y, z - 3.6 + size * y) for x, y in outline], [], [list(range(len(outline)))])
     obj = bpy.data.objects.new("Paper dancer", mesh)
     bpy.context.collection.objects.link(obj)
     mesh.materials.append(paper)
@@ -157,7 +158,7 @@ def assemble() -> None:
     """Check all cams and show the centred oval below the paper figure."""
     d = dimensions()
     width, depth, roof = d["frame"]
-    wall, z, y = d["wall"], d["axle_height"], -0.55
+    wall, z, y = d["wall"], d["axle_height"], 0
     tan = material("Corrugated carton", (0.53, 0.30, 0.15), (16, 16, 26), 0.045)
     yellow = material("Ochre pencil lacquer", (0.92, 0.45, 0.045), (21, 21, 3), 0.009)
     blue = material("Blue cam", (0.016, 0.25, 0.51), (16, 16, 16), 0.015)
@@ -175,9 +176,17 @@ def assemble() -> None:
     _drill(straw, _cylinder("Straw bore", (0, y, straw_level), d["straw_bore"] / 2, d["straw_length"] + 1))
 
     shaft = _cylinder("Pencil shaft", (0, y, z), d["axle_diameter"] / 2, d["axle_length"], (0, pi / 2, 0), yellow)
-    x = d["axle_length"] / 2
     span = d["crank"]
-    crank = box("Card crank", (x - 0.3, y, z + span / 2 - 0.3), (0.35, 1.1, span), green, 0.13)
+    # The hole sits half a strip width from the lower end, and the strip runs close to the box.
+    x = width / 2 + 0.7
+    crank = box(
+        "Card crank",
+        (x, y, z + span / 2 - d["crank_width"] / 2),
+        (d["cam_thickness"], d["crank_width"], span),
+        green,
+        0.05,
+    )
+    _drill(crank, _cylinder("Crank opening", (x, y, z), d["axle_diameter"] / 2, 2, (0, pi / 2, 0)))
     stick = d["follower_length"]
     major, minor = (value / 2 for value in d["oval_axes"])
     shoe_top = z + minor + d["shoe_thickness"]
@@ -194,6 +203,8 @@ def assemble() -> None:
     bpy.context.view_layer.update()
     if _bounds(shaft, 0)[1] <= width / 2 or _bounds(crank, 0)[0] <= width / 2:
         raise ValueError("Shaft and crank must extend outside the box")
+    if span - d["crank_width"] / 2 >= z:
+        raise ValueError("The crank must clear the table")
     if d["axle_hole"] <= d["axle_diameter"]:
         raise ValueError("Shaft holes require running clearance")
     r = d["round_diameter"] / 2

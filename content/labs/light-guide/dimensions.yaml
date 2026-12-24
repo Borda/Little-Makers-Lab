@@ -1,18 +1,23 @@
-# Centimetres. Nominal ruler, torch and opaque card assembly.
+# Centimetres. Clear ruler threaded through a card wall, two folded rests, torch and blocker.
 ruler_length: 20
 ruler_width: 3
 ruler_thickness: 0.3
+card_thickness: 0.05
+# Each rest is a 6 x 5 cm card with 1.5 cm folded down at both ends.
 rest_height: 1.5
-rest_width: 3.8
-rest_length: 2.4
-rests_at: [-7, 7]
+rest_length: 3
+rest_width: 5
+rests_at: [-5, 7]
+# The wall stops every ray that misses the ruler edge.
+wall_at: -8
+wall_width: 12
+wall_height: 8
+window_width: 3.2
+window_bottom: 1.5
+window_height: 0.5
 torch_radius: 1.65
+torch_grip_radius: 1.5
 torch_length: 9
 entry_gap: 0.2
-hood_length: 6
-hood_width: 5
-hood_height: 4.1
-hood_thickness: 0.05
-blocker_thickness: 0.10
-blocker_width: 3.8
-blocker_height: 3.6
+blocker_width: 4
+blocker_height: 5

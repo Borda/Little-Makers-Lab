@@ -1,24 +1,26 @@
 title: Půlení číselné řady
-question: 🔮 Odhadni – Kolik karet otočíš, než najdeš hledané číslo?
+question: 🔮 Odhadni – Kolik ze 7 seřazených karet odkryješ, než najdeš hledané číslo?
 materials:
-  - item: 📄 7 neprůsvitných kartiček
-    alternative: kousky čtvrtky
+  - item: 📄 1 neprůsvitná čtvrtka A4
+    alternative: 7 prázdných kartiček
 tools:
   - item: ✏️ 1 tužka
     alternative: pastelka
+  - item: ✂️ Jedny nůžky pro dospělého
 steps:
-  - 🧑 S dospělým napiš na každou kartu jedno číslo z obrázku. Na stole je seřaď zleva od nejmenšího. Otoč je na místě čísly dolů.
-  - "Hledej číslo 3. Zapiš tip a odkryj prostřední kartu. Máš své číslo? Končíš. Vyber si tajné číslo pro další kolo."
-  - Hledáš menší číslo? Nech si jen karty vlevo. Větší? Nech si jen ty vpravo. Ostatní odsuň. Znovu odkryj střed. Opakuj až do shody.
-  - ✅ Zapiš počet odkrytých karet a porovnej ho s tipem. Vrať celou řadu čísly dolů. Stejně hledej 15 a pak 7.
+  - "Na 7 karet napiš čísla 1, 3, 4, 7, 10, 12 a 15. Seřaď je zleva od nejmenšího. 🧑 Dospělý zkontroluje pořadí. Otoč je na místě čísly dolů."
+  - "Zapiš tip pro každý řádek tabulky. Hledej 3: odkryj prostřední kartu. Vlevo i vpravo jich leží stejně."
+  - "Našlo se? Skonči. Hledáš menší číslo? Nech v řadě karty vlevo. Větší? Nech ty vpravo. Ostatní posuň kousek dopředu. Odkryj novou prostřední a opakuj."
+  - "✅ Spočítej karty číslem nahoru a zapiš počet. Srovnej celou řadu čísly dolů. Pak hledej 15 a 7."
 rows: [Hledám, Můj tip, Odkryto]
 variants: ["3", "15", "7"]
-reason: Řada je seřazená, takže každé odkrytí vyřadí asi polovinu zbylých karet. Ze 7 karet proto stačí nejvýš 3 odkrytí. Stejně hledáš ve slovníku.
-help: Zkontrolujte pořadí. Karty se pomíchaly? Zastavte hru a řadu znovu sestavte.
+reason: Řada je seřazená, takže odkrytá karta ukáže, na které straně hledat. Druhá strana odpadne. Ze 7 karet zbudou 3, pak 1. Stačí tedy nejvýš 3 odkrytí. Vyšel ti tip? Stejně hledáš ve slovníku.
+help: Předem nastříhejte 7 karet 5 × 8 cm. Pomíchaly se? Pomozte je srovnat.
 challenges:
-  - "Hraj si na detektiva. Ukaž, kde odkryješ první stopu."
-  - "O kolik otočení se lišilo hledání čísel 3 a 15?"
-  - "Tipni rozdíl pro číslo 15. Vrať stejnou řadu a zkus hledání po jedné kartě zleva."
+  child: Srovnej řadu čísly dolů. Vyber si jiné číslo. O kolik odkrytí se liší od čísla 3?
+  teen: Srovnej řadu čísly dolů. Hledej 15 po jedné kartě zleva. Tipni a ověř, o kolik odkrytí se to liší od půlení.
+easier: Polož čísly dolů jen karty 1, 3 a 4. Najdi číslo 4.
+next: Půlíš karty. Zkus teď půlit možnosti otázkami!
 how: 🛠️ Postav řadu karet
 why: 💡 Pochop půlení
 test: 🧪 Vyzkoušej tři čísla

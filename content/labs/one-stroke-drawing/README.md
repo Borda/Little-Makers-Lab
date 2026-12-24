@@ -1,12 +1,14 @@
 # 🏠 One-stroke drawing
 
-Draw six copies of a house with a square body, a triangular roof and both diagonals. Compare all six starting points on matching cards. The intersection has a dot and works as a junction. The learning goal is to explain why each interior visit consumes an incoming and outgoing segment, then distinguish a failed attempt from an impossible start.
+Draw a house with a square body, a triangular roof and both diagonals. Walk its lines with a finger and cover each used segment with a bean. Compare how many beans are left over from three starting points, then draw the house in one stroke. The learning goal is to explain why passing through a point uses two segments, so the two corners with three segments must be the ends of the route.
 
 ## 📐 Design and trial
 
-Use paper scraps at least 7 × 9 cm, a ruler and two pencils at an indoor table. Materials are reusable or ordinary household scraps. The child can offer a fresh copy to a friend, ask them to pick a start and demonstrate a route from the other bottom corner. Try paths with a finger before committing to colour. If the coloured trace goes wrong, redraw the house on the back of the card. The outline, numerical labels and illustrations were composed locally from the house geometry. The sources below supply the principle and an application, with no adapted figures or examples.
+Use one sheet of squared A4 paper with its long side towards the child, ten dry beans, a pencil, a crayon and a ruler at an indoor table. The 5 mm squares give a 10 cm side and right angles by counting. Plain paper works too, because only the connections matter for the result. Coins can replace the beans. The beans mark the used segments, which a finger alone cannot do, and clear away for the next try. The free half of the sheet takes the crayon drawing. For a friend, clear the beans and let them pick a start and guess what will be left. The outline, point numbers and illustrations were composed locally from the house geometry. The sources below supply the principle and an application, with no adapted figures or examples.
 
-Points 1–2 are the bottom corners, 3–4 are the top corners, 5 is the roof tip and 6 is the crossing. Their respective degrees are 3, 3, 4, 4, 2 and 4. For instance, 1 → 3 → 5 → 4 → 3 → 6 → 4 → 2 → 6 → 1 → 2 covers each of the ten segments exactly once. Reverse the sequence to start at 2. At any intermediate point, an arrival and a departure pair up two segments. Only the bottom corners have an unpaired segment, so the complete trace starts at one and ends at the other. When the bottom segment is omitted, there are nine segments and all degrees are even. The challenge then gives a closed trace back to the chosen start.
+Points 1–2 are the bottom corners, 3–4 are the top corners, 5 is the roof tip and 6 is the crossing. Their respective degrees are 3, 3, 4, 4, 2 and 4. For instance, 1 → 3 → 5 → 4 → 3 → 6 → 4 → 2 → 6 → 1 → 2 covers each of the ten segments exactly once. Reverse the sequence to start at 2. From every other point at least one bean is left. With the bottom segment covered in advance, all degrees are even and all six starts work. Without the diagonals six segments remain and the starts 3 and 4 work.
+
+Three tries per start keep the test short. A walk that picks each free segment at random from point 1 clears the house in about 74% of tries, so three tries succeed in about 98%. Allow about 8 minutes for the drawing, 12 for nine tries and 5 for the crayon drawing.
 
 ## 🔬 Checked science
 
@@ -16,10 +18,11 @@ Points 1–2 are the bottom corners, 3–4 are the top corners, 5 is the roof ti
 
 ## ✅ Model and proof
 
-Blender reports six 7 × 9 cm cards with a 0.965 cm minimum ink margin. Complete routes by start are 120, 120, 0, 0, 0 and 0. With the base segment omitted, they are 32, 32, 64, 64, 32 and 64. Enumeration counts routes in opposite directions separately and checks only the drawn network. Physical print and child trials are pending.
+Blender reports a 2.37 cm ink margin on the A4 sheet, a 10.1 cm wide house on each 14.85 cm half and ten beans 1.4 cm long on segments of at least 6.4 cm. The fewest beans left from starts 1–6 are 0, 0, 1, 1, 1 and 1. With the bottom segment covered they are all 0. Without the diagonals starts 1–5 leave 1, 1, 0, 0 and 1. The enumeration checks only the drawn network. Physical print and child trials are pending.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Electric quiz*. Set the suggested age to 7–12 instead of 8–12. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *One-stroke drawing* and revise the trial instructions.
 - **v1.0** — Introduce *One-stroke drawing* as a Czech and English activity card with illustrations, a checked 3D model.
 

@@ -1,24 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="234" viewBox="0 0 490 234">
-  <ellipse cx="119" cy="210" rx="95" ry="16" fill="#D9E7EB"/>
-  <ellipse cx="309" cy="210" rx="95" ry="16" fill="#D9E7EB"/>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M32 29V207C32 230 192 230 192 207V29ZM222 29V207C222 230 382 230 382 207V29Z" fill="#EEF8FC" stroke="#153449" stroke-width="4"/>
-    <path d="M36 127V205C36 225 188 225 188 205V127ZM226 87V205C226 225 378 225 378 205V87Z" fill="#86D8EF"/>
-    <ellipse cx="112" cy="127" rx="76" ry="16" fill="#B2EEFA" stroke="#1C62A4" stroke-width="3"/>
-    <ellipse cx="302" cy="87" rx="76" ry="16" fill="#B2EEFA" stroke="#1C62A4" stroke-width="3"/>
-    <path d="M82 108V132C82 142 142 142 142 132V108ZM272 68V92C272 102 332 102 332 92V68Z" fill="#FF9130" stroke="#153449" stroke-width="3"/>
-    <path d="M89 118V131M98 120V133M107 121V134M117 121V134M126 120V133M135 118V131M279 78V91M288 80V93M297 81V94M307 81V94M316 80V93M325 78V91" stroke="#BB4B19" stroke-width="3"/>
-    <ellipse cx="112" cy="108" rx="30" ry="7" fill="#FFBE57" stroke="#153449" stroke-width="3"/>
-    <ellipse cx="302" cy="68" rx="30" ry="7" fill="#FFBE57" stroke="#153449" stroke-width="3"/>
-    <ellipse cx="112" cy="108" rx="24" ry="4" fill="#B44415"/>
-    <ellipse cx="302" cy="68" rx="24" ry="4" fill="#B44415"/>
-    <g fill="none">
-      <path d="M36 127C36 148 188 148 188 127M226 87C226 108 378 108 378 87" stroke="#1C62A4" stroke-width="3"/>
-      <path d="M49 54V188M60 64V99M239 54V188M250 64V99" stroke="#FFFFFF" stroke-width="7"/>
-      <ellipse cx="112" cy="29" rx="80" ry="17" stroke="#153449" stroke-width="4"/>
-      <ellipse cx="302" cy="29" rx="80" ry="17" stroke="#153449" stroke-width="4"/>
-      <path d="M390 87H463M390 207H463M426 89V123M426 167V205M418 100L426 89L434 100M418 194L426 205L434 194" stroke="#1C62A4" stroke-width="4"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 298" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lock on the left with low water, upper canal on the right, one boat in each</title>
+  <rect data-map="hide" x="1" y="1" width="618" height="296" rx="18" fill="#EFF6FB"/>
+  <g data-map="hide">
+    <path d="M61.2 207H558.8L594 273H26Z" fill="#EFD3A6" stroke="#8F4A26" stroke-width="1.8"/>
+    <path d="M26 273H594V284H26Z" fill="#D9B27C" stroke="#8F4A26" stroke-width="1.8"/>
   </g>
-  <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" x="426" y="154" fill="#1C62A4" text-anchor="middle">6 cm</text>
+  <path d="M72 42V240A88 11.4 0 0 0 248 240V42A88 11.4 0 0 1 72 42Z" fill="#EAF4FA"/>
+  <ellipse cx="160" cy="42" rx="88" ry="11.4" fill="#F6FBFE"/>
+  <path d="M74.6 196V237.4A85.4 11.1 0 0 0 245.4 237.4V196A85.4 11.1 0 0 1 74.6 196Z" fill="#9BD2F0"/>
+  <ellipse cx="160" cy="196" rx="85.4" ry="11.1" fill="#C9E8FA" stroke="#1F4E86" stroke-width="2.1"/>
+  <path d="M133.6 175.1V201.5A33 4.3 0 0 0 199.6 201.5V175.1A33 4.3 0 0 1 133.6 175.1Z" fill="#FF9130" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M133.6 196V201.5A33 4.3 0 0 0 199.6 201.5V196A33 4.3 0 0 1 133.6 196Z" fill="#C99A78"/>
+  <path d="M140.2 184.3V194.6M151.8 185.5V195.9M166.6 186V196.3M181.4 185.5V195.9M193 184.3V194.6" fill="none" stroke="#B5501A" stroke-width="1.68"/>
+  <ellipse cx="166.6" cy="175.1" rx="33" ry="4.3" fill="#FFC078" stroke="#9C2F22" stroke-width="2.4"/>
+  <ellipse cx="166.6" cy="175.8" rx="26.4" ry="3.4" fill="#B5501A"/>
+  <path d="M72 42V240A88 11.4 0 0 0 248 240V42" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <ellipse cx="160" cy="42" rx="88" ry="11.4" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M232.6 70.5V220.1" fill="none" stroke="#FFFFFF" stroke-width="4.84"/>
+  <path d="M87.4 244.3L102.8 246.5L118.2 247.9L118.2 74.1L102.8 72.7L87.4 70.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M89.6 202.9L102.8 204.7L116 205.9M89.6 158.9L102.8 160.7L116 161.9M89.6 114.9L102.8 116.7L116 117.9" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M281 42V240A88 11.4 0 0 0 457 240V42A88 11.4 0 0 1 281 42Z" fill="#EAF4FA"/>
+  <ellipse cx="369" cy="42" rx="88" ry="11.4" fill="#F6FBFE"/>
+  <path d="M283.6 108V237.4A85.4 11.1 0 0 0 454.4 237.4V108A85.4 11.1 0 0 1 283.6 108Z" fill="#9BD2F0"/>
+  <ellipse cx="369" cy="108" rx="85.4" ry="11.1" fill="#C9E8FA" stroke="#1F4E86" stroke-width="2.1"/>
+  <path d="M342.6 87.1V113.5A33 4.3 0 0 0 408.6 113.5V87.1A33 4.3 0 0 1 342.6 87.1Z" fill="#FF9130" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M342.6 108V113.5A33 4.3 0 0 0 408.6 113.5V108A33 4.3 0 0 1 342.6 108Z" fill="#C99A78"/>
+  <path d="M349.2 96.3V106.6M360.8 97.5V107.9M375.6 98V108.3M390.5 97.5V107.9M402 96.3V106.6" fill="none" stroke="#B5501A" stroke-width="1.68"/>
+  <ellipse cx="375.6" cy="87.1" rx="33" ry="4.3" fill="#FFC078" stroke="#9C2F22" stroke-width="2.4"/>
+  <ellipse cx="375.6" cy="87.8" rx="26.4" ry="3.4" fill="#B5501A"/>
+  <path d="M281 42V240A88 11.4 0 0 0 457 240V42" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <ellipse cx="369" cy="42" rx="88" ry="11.4" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M441.6 70.5V220.1" fill="none" stroke="#FFFFFF" stroke-width="4.84"/>
+  <path d="M296.4 244.3L311.8 246.5L327.2 247.9L327.2 74.1L311.8 72.7L296.4 70.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M298.6 114.9L311.8 116.7L325 117.9" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M460.3 108H476.8" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M476.8 240L476.8 108M471.8 240L481.8 240M471.8 108L481.8 108" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="485.8" y="185.9" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">6 cm</text>
+  </g>
 </svg>

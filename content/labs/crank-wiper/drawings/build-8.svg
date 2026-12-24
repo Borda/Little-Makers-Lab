@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 202" stroke-linecap="round" stroke-linejoin="round">
+  <title>Turn the base over, spread the legs and tape them</title>
+  <path d="M181.6 194.4L14.4 194.4L14.4 72.8L181.6 72.8Z" fill="#DDB07A" stroke="#8F4A26" stroke-width="2.4"/>
+  <g>
+    <path d="M147.4 164.0L124.6 164.0" fill="none" stroke="#8A5A12" stroke-width="5.192"/>
+    <path d="M147.4 164.0L124.6 164.0" fill="none" stroke="#FAC151" stroke-width="1.792"/>
+    <circle cx="136" cy="164" r="1.824" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
+  </g>
+  <g>
+    <path d="M71.4 164.0L48.6 164.0" fill="none" stroke="#8A5A12" stroke-width="5.192"/>
+    <path d="M71.4 164.0L48.6 164.0" fill="none" stroke="#FAC151" stroke-width="1.792"/>
+    <circle cx="60" cy="164" r="1.824" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
+  </g>
+  <text data-role="part" x="136" y="148" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <text data-role="part" x="60" y="148" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
+  <path d="M393.6 194.4L226.4 194.4L226.4 72.8L393.6 72.8Z" fill="#DDB07A" stroke="#8F4A26" stroke-width="2.4"/>
+  <g>
+    <path d="M359.4 164.0L336.6 164.0" fill="none" stroke="#8A5A12" stroke-width="5.192"/>
+    <path d="M359.4 164.0L336.6 164.0" fill="none" stroke="#FAC151" stroke-width="1.792"/>
+    <circle cx="348" cy="164" r="1.824" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
+  </g>
+  <path d="M363.2 157.9L332.8 157.9L332.8 170.1L363.2 170.1Z" fill="#FFE27A" stroke="#8A5A12" stroke-width="2"/>
+  <g>
+    <path d="M283.4 164.0L260.6 164.0" fill="none" stroke="#8A5A12" stroke-width="5.192"/>
+    <path d="M283.4 164.0L260.6 164.0" fill="none" stroke="#FAC151" stroke-width="1.792"/>
+    <circle cx="272" cy="164" r="1.824" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
+  </g>
+  <path d="M287.2 157.9L256.8 157.9L256.8 170.1L287.2 170.1Z" fill="#FFE27A" stroke="#8A5A12" stroke-width="2"/>
+  <text data-role="part" x="348" y="148" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <text data-role="part" x="272" y="148" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
+  <path d="M140 179L154 179M147.4 174.5L154 179L147.4 183.5" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M132 179L118 179M124.6 183.5L118 179L124.6 174.5" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M64 179L78 179M71.4 174.5L78 179L71.4 183.5" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M56 179L42 179M48.6 183.5L42 179L48.6 174.5" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M188 134L216 134M206.9 127.8L216 134L206.9 140.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-symbol="actions/turn" transform="translate(98 36) scale(0.8 0.8)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M54.8 43.6A26 26 0 1 1 47 12.5L50.4 8.2L53.5 32.2L36.2 26.3L39.9 21.6A14.5 14.5 0 1 0 44.2 38.9Z" fill="#68C9E6" stroke="#1F4E86"/>
+<path d="M53.5 44A25 25 0 0 1 13.3 50.7A33 33 0 0 0 49.4 42Z" fill="#35A3C6"/>
+<path fill="none" d="M9.5 29.2A21.8 21.8 0 0 1 23.5 12.5" stroke="#E3F7FC" stroke-width="2.8"/>
+</g>
+</g>
+<!-- end actions/turn -->
+  </g>
+  <g data-symbol="actions/tape" transform="translate(310 36) scale(0.8 0.8)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g transform="translate(32 30) rotate(-18)">
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="#FFDA38"/>
+<path d="M-23.4 9.8H23.4L27 13H-27Z" fill="#E9A92A"/>
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="none" stroke="#8A5A12"/>
+<path fill="none" d="M-18 -7H12" stroke="#FFF4C9" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end actions/tape -->
+  </g>
+</svg>

@@ -1,7 +1,7 @@
 """Model equal paper strips and the sections made by repeated halving.
 
 Purpose: Show a fold across the short ends of a paper strip, with equal stock for the other trials.
-Scope: Centimetres define three strips cut parallel to the long side of A4 paper. One strip sits
+Scope: Centimetres define four strips cut parallel to the long side of A4 paper; three are shown. One sits
     partly reopened. The Blender file also holds the subdivided open strips after two and three
     folds, hidden in the opening artwork so the learner can predict the counts.
 Usage: Run make model paper-doubling to check the meshes or make render paper-doubling for artwork.
@@ -65,8 +65,8 @@ def _strip(name, d, y, folds, paper, *, angle=0):
 def assemble() -> None:
     """Stage a single open crease and two matching strips on a contrasting table."""
     d = dimensions()
-    if d["strip_length"] > d["sheet_length"] or d["strip_width"] * 3 > d["sheet_width"]:
-        raise ValueError("The three strips must fit side by side on one sheet")
+    if d["strip_length"] > d["sheet_length"] or d["strip_width"] * 4 > d["sheet_width"]:
+        raise ValueError("The four strips must fit side by side on one sheet")
     paper = material("Warm stationery paper", (0.95, 0.72, 0.38), (19, 19, 19), 0.008)
     tabletop = material("Indigo worktop", (0.075, 0.15, 0.26), (3, 18, 19), 0.012)
     spacing = d["strip_width"] + 1.0

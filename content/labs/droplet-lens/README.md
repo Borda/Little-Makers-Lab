@@ -4,17 +4,29 @@ Compare the apparent size of two matching handwritten letters through a dry shee
 
 ## 🧪 Family trial
 
-Keep the target, support height, viewing position and light fixed. Record a relative size for each trial, then compare the results with the predictions. If water spreads into a film or blurs both letters, wipe it off and try again with a smaller first drop. A bigger drop may have a different curvature, so the two wet trials have no prescribed ranking. Shape and visible magnification need a physical trial.
+Keep the letters, coins, viewing position and light fixed. The child draws the left letter as large as it looks after each trial and compares the drawings with the predictions. Younger children can use two marker dots in place of letters. If water spreads into a puddle, dry the plastic and start with one small drop. If the drop lands beside the letter, slide the plastic over the coins. A bigger drop may have a different curvature, so the two wet trials have no prescribed ranking. Shape and visible magnification need a physical trial.
 
-Work at an indoor table under diffuse light. Move away from direct sun or pause the test. Use a smooth-edged, rigid piece of clear packaging. An adult helps with water and wipes up spills. Reuse the packaging and ordinary household supplies. Estimated consumables cost CZK 0–10 and tools CZK 0 when borrowed or already available. No purchases were made.
+Work at an indoor table out of direct sun. Use a smooth-edged, flat piece of clear packaging. A bottle cap holds only a little water. An adult fills it, holds the plastic for the first drop and wipes up spills. Reuse the packaging and ordinary household supplies. Estimated consumables cost CZK 0–10 and tools CZK 0 when borrowed or already available. No purchases were made.
 
 ## 📐 Model
 
-The [geometry check](scripts/droplet_lens.py) measured a 0.70 cm air gap from paper to the underside of the plastic and a 1.00 cm centre-to-centre separation between the two identical marks. The example one-drop and two-drop meshes are 0.52 and 0.68 cm across and 0.135 and 0.170 cm high. Both sit on the plastic above the left mark and clear the right mark. The front and rear pencil faces support a 5 × 3 cm plastic sheet. The saved model shows one drop. These dimensions depict a plausible assembly and drop profiles. Optical performance and child use are pending.
+The [geometry check](scripts/droplet_lens.py) measured a 0.20 cm air gap from paper to the underside of the plastic, a 2.00 cm centre-to-centre separation between the two identical 0.2 cm marks and 3.50 cm between the coins. The example one-drop and two-drop meshes are 0.60 and 0.78 cm across and 0.22 and 0.26 cm high. Both sit on the plastic above the left mark and clear the right mark. Two 2.1 cm coins support the 8 × 5 cm plastic sheet. The saved model shows the dry start beside a cap of water, so the opening does not show the result. These dimensions depict a plausible assembly and drop profiles. Optical performance and child use are pending.
+
+### Why coins hold up the sheet
+
+A ray calculation for the two example drops, viewed from 30 cm above, set the support height. It assumes smooth spherical caps and has not been checked against real drops.
+
+| Air gap (cm)      | Apparent size, one drop (× real size) | Apparent size, two joined drops (× real size) | Widest letter that fits, one drop (mm) |
+| ----------------- | ------------------------------------- | --------------------------------------------- | -------------------------------------- |
+| 0, sheet on paper | 1.3                                   | 1.2                                           | 4 to 5                                 |
+| 0.2, coins        | 1.8                                   | 1.5                                           | 2 to 3                                 |
+| 0.7, pencils      | not usable, close to the focus        | 3.7                                           | none                                   |
+
+With the pencils used in earlier versions, the smaller drop showed only a blurred fragment of a letter. One coin at each end keeps a whole 2 mm letter in view. The oldest children's challenge removes the coins, which lowers the calculated size.
 
 ## 📚 Sources
 
-- [Exploratopia at the Exploratorium](https://annex.exploratorium.edu/exploratopia/activity_curves.html) compares different-sized drops on plastic wrap and explains how the curved surface bends light.[^1][^2] This card uses a spoon, a shared raised platform, a dry baseline and a matching mark beside the drop.
+- [Exploratopia at the Exploratorium](https://annex.exploratorium.edu/exploratopia/activity_curves.html) compares different-sized drops on plastic wrap and explains how the curved surface bends light.[^1][^2] This card uses a fingertip, a shared raised platform, a dry baseline and a matching mark beside the drop.
 - Fire service guidance supports keeping lenses out of direct sun. [Hereford and Worcester Fire and Rescue Service](https://www.hwfire.org.uk/advice/safety-in-the-home/window-and-mirror-fire-safety/).
 
 ## 🔬 Checked science
@@ -26,6 +38,7 @@ The [geometry check](scripts/droplet_lens.py) measured a 0.70 cm air gap from pa
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Pebble sorting key*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Water Drop Magnifier* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Water Drop Magnifier* and update the supporting notes.
 - **v1.1** — Add checked-science sources for water-drop lenses and the direct-sun fire warning.

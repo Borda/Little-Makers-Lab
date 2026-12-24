@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="282" viewBox="0 0 600 282">
   <defs>
-    <g id="pot" stroke="#153449" stroke-width="3">
+    <g id="pot" stroke-width="3">
       <ellipse cx="9" cy="237" rx="89" ry="33" fill="#E3ECEE" stroke="none"/>
       <path d="M-83 160L-65 239C-47 279 47 279 65 239L83 160Z"/>
       <path d="M-71 219C-48 257 48 257 71 219" stroke="#FFFFFF" stroke-width="5" fill="none"/>
@@ -22,7 +22,7 @@
     </g>
   </defs>
   <g stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(152 0)" fill="#D47649">
+    <g transform="translate(152 0)" fill="#D47649" stroke="#8F4A26">
       <use xlink:href="#pot"/>
       <g transform="translate(0 128)" fill="#288457">
         <use xlink:href="#mint"/>
@@ -38,7 +38,7 @@
         <circle r="7" fill="#CDF178" stroke="#28573E" stroke-width="3"/>
       </g>
     </g>
-    <g transform="translate(448 0)" fill="#4894BD">
+    <g transform="translate(448 0)" fill="#4894BD" stroke="#1F4E86">
       <use xlink:href="#pot"/>
       <g transform="translate(0 128)" fill="#76AD3C">
         <use xlink:href="#basil"/>

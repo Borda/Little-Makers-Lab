@@ -1,15 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="142" viewBox="0 0 480 142">
-  <g stroke="#153449" stroke-width="1.7" stroke-linejoin="round">
-    <rect x="14" y="12" width="120" height="60" fill="#fffaef"/>
-    <circle cx="44" cy="42" r="28.5" fill="#f3aa49"/>
-    <circle cx="104" cy="42" r="28.5" fill="#57b6b0"/>
-    <rect x="180" y="12" width="60" height="60" fill="#f3aa49"/>
-    <rect x="240" y="12" width="60" height="60" fill="#57b6b0"/>
-    <rect x="346" y="12" width="120" height="60" fill="#57b6b0"/>
-    <path d="M346 12H406V72Z M466 12V72H406Z" fill="#f3aa49"/>
-    <path d="M406 12v60" fill="none"/>
-  </g>
-  <text x="74" y="127" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33" fill="#153449">1</text>
-  <text x="240" y="127" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33" fill="#153449">2</text>
-  <text x="406" y="127" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33" fill="#153449">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 136" stroke-linecap="round" stroke-linejoin="round">
+  <title>Four circles leave a hole in the middle, the corners of four squares and of triangles fill it</title>
+  <rect x="60" y="8" width="120" height="120" rx="1" fill="#FFFAEF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M120 8V128M60 68H180" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+  <circle cx="90" cy="38" r="29.5" fill="#57B6B0" stroke="#0B5A55" stroke-width="2"/>
+  <circle cx="90" cy="98" r="29.5" fill="#F3AA49" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="150" cy="38" r="29.5" fill="#F3AA49" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="150" cy="98" r="29.5" fill="#57B6B0" stroke="#0B5A55" stroke-width="2"/>
+  <circle cx="120" cy="68" r="15" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <rect x="240" y="8" width="120" height="120" rx="1" fill="#FFFAEF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M300 8V128M240 68H360" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+  <rect x="240" y="8" width="60" height="60" rx="1" fill="#57B6B0" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="240" y="68" width="60" height="60" rx="1" fill="#F3AA49" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="300" y="8" width="60" height="60" rx="1" fill="#F3AA49" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="300" y="68" width="60" height="60" rx="1" fill="#57B6B0" stroke="#0B5A55" stroke-width="2"/>
+  <circle cx="300" cy="68" r="15" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <rect x="420" y="8" width="120" height="120" rx="1" fill="#FFFAEF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M480 8V128M420 68H540" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+  <path d="M420 8V68H480Z" fill="#57B6B0" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M420 8H480V68Z" fill="#F3AA49" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M420 68H480L420 128Z" fill="#F3AA49" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M480 68V128H420Z" fill="#57B6B0" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M480 8H540L480 68Z" fill="#F3AA49" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M540 8V68H480Z" fill="#57B6B0" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M480 68V128H540Z" fill="#57B6B0" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M480 68H540V128Z" fill="#F3AA49" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="480" cy="68" r="15" fill="none" stroke="#1C62A4" stroke-width="4"/>
 </svg>

@@ -1,18 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="185" viewBox="0 0 600 185">
-  <title>The three dots sit above the water, two centimetres apart</title>
-  <rect x="3" y="3" width="594" height="179" rx="18" fill="#edf4ef"/>
-  <path d="M113 28v134h313V28" fill="#daeef2" stroke="#234953" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M92 29h357v-12H92z" fill="#e7ad44" stroke="#875d2b" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M167 29h206v121H167z" fill="#fffcf1" stroke="#516c69" stroke-width="3"/>
-  <path d="M168 56h204m-204 63h204" stroke="#758a8a" stroke-width="2.5" stroke-dasharray="7 6"/>
-  <path d="M117 144h305v14H117z" fill="#76bfd7"/>
-  <path d="M117 144h305" fill="none" stroke="#397e9d" stroke-width="3"/>
-  <circle cx="215" cy="119" r="7" fill="#2f3642"/>
-  <circle cx="269" cy="119" r="7" fill="#2b824b"/>
-  <circle cx="323" cy="119" r="7" fill="#7a4995"/>
-  <path d="M215 96v13m54-13v13m-54-9h54" fill="none" stroke="#1c62a4" stroke-width="3"/>
-  <path d="m215 100 8-5v10zm54 0-8-5v10z" fill="#1c62a4"/>
-  <text x="242" y="93" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" fill="#1c62a4">2 cm</text>
-  <path d="M427 143h22m-22 16h22m-7-16v16m0-7h14" fill="none" stroke="#1c62a4" stroke-width="3.5"/>
-  <text x="469" y="162" text-anchor="start" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" fill="#1c62a4">5 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 124" stroke-linecap="round" stroke-linejoin="round">
+  <title>Square dye grains cling low on the paper fibres, round ones ride higher with the water</title>
+  <rect x="33.696" y="35.5264" width="80.608" height="82.4736" rx="2" fill="#E4F1F7"/>
+  <rect x="35.28" y="107.246" width="77.44" height="8.5536" rx="0" fill="#CFE1EB"/>
+  <rect x="35.28" y="102.846" width="77.44" height="8.5536" rx="0" fill="#B4DCF4" stroke="#1F4E86" stroke-width="1.1"/>
+  <rect x="35.28" y="111.4" width="77.44" height="4.4" rx="0" fill="#7FBFE8"/>
+  <rect x="33.696" y="35.5264" width="80.608" height="8.5536" rx="2" fill="#F7FBFD" stroke="#4A6273" stroke-width="2"/>
+  <path d="M20.3 34.0H127.7V39.8H20.3Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M20.3 38.1H127.7V39.8H20.3Z" fill="#DE9F2E"/>
+  <path d="M20.3 34.0L12.0 36.9L20.3 39.8Z" fill="#FCEBCB" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M15.0 35.8L12.0 36.9L15.0 38.0Z" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <path d="M20.3 34.0H127.7V39.8H20.3Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+  <rect x="43.2" y="33.8192" width="61.6" height="75.944" rx="0" fill="#FFFFFF"/>
+  <rect x="43.2" y="48.1632" width="61.6" height="61.6" rx="0" fill="#D3E8F5"/>
+  <path d="M43.2 92.2h61.6M43.2 48.2h61.6" fill="none" stroke="#6E7F8A" stroke-width="1.6"/>
+  <circle cx="56.4" cy="92.1632" r="3.6" fill="#26303A" stroke="#0F1A24" stroke-width="1.2"/>
+  <circle cx="74" cy="92.1632" r="3.6" fill="#2E9A58" stroke="#1F6B45" stroke-width="1.2"/>
+  <circle cx="91.6" cy="92.1632" r="3.6" fill="#8459B5" stroke="#5A3A94" stroke-width="1.2"/>
+  <rect x="43.2" y="33.8192" width="61.6" height="75.944" rx="0" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+  <rect x="35.72" y="34.3472" width="14.96" height="5.104" rx="1" fill="#FFDA36" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="97.32" y="34.3472" width="14.96" height="5.104" rx="1" fill="#FFDA36" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M35.3 111.4h77.4" fill="none" stroke="#1F4E86" stroke-width="1.3"/>
+  <path d="M35.3 115.8h77.4" fill="none" stroke="#4A6273" stroke-width="1"/>
+  <path d="M33.7 44.1V116.0q0 2 2 2h76.6q2 0 2 -2V44.1Z" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <circle cx="74" cy="79.8432" r="19" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <circle cx="74" cy="79.8432" r="19" fill="none" stroke="#1C62A4" stroke-width="2.6"/>
+  <path d="M87.3 66.5L190.0 7.0M87.3 93.1L190.0 117.0" fill="none" stroke="#1C62A4" stroke-width="1.3"/>
+  <rect x="190" y="3" width="224" height="118" rx="8" fill="#D3E8F5"/>
+  <path d="M208 8C216 47 200 91 208 116" fill="none" stroke="#B9C9D2" stroke-width="11"/>
+  <path d="M208 8C216 47 200 91 208 116" fill="none" stroke="#FFFFFF" stroke-width="8.4"/>
+  <path d="M240 8C232 47 248 91 240 116" fill="none" stroke="#B9C9D2" stroke-width="11"/>
+  <path d="M240 8C232 47 248 91 240 116" fill="none" stroke="#FFFFFF" stroke-width="8.4"/>
+  <path d="M272 8C280 47 264 91 272 116" fill="none" stroke="#B9C9D2" stroke-width="11"/>
+  <path d="M272 8C280 47 264 91 272 116" fill="none" stroke="#FFFFFF" stroke-width="8.4"/>
+  <path d="M304 8C296 47 312 91 304 116" fill="none" stroke="#B9C9D2" stroke-width="11"/>
+  <path d="M304 8C296 47 312 91 304 116" fill="none" stroke="#FFFFFF" stroke-width="8.4"/>
+  <path d="M336 8C344 47 328 91 336 116" fill="none" stroke="#B9C9D2" stroke-width="11"/>
+  <path d="M336 8C344 47 328 91 336 116" fill="none" stroke="#FFFFFF" stroke-width="8.4"/>
+  <path d="M368 8C360 47 376 91 368 116" fill="none" stroke="#B9C9D2" stroke-width="11"/>
+  <path d="M368 8C360 47 376 91 368 116" fill="none" stroke="#FFFFFF" stroke-width="8.4"/>
+  <path d="M400 8C408 47 392 91 400 116" fill="none" stroke="#B9C9D2" stroke-width="11"/>
+  <path d="M400 8C408 47 392 91 400 116" fill="none" stroke="#FFFFFF" stroke-width="8.4"/>
+  <path d="M352 109L352 15M344.7 25.73L352 15L359.3 25.73" fill="none" stroke="#066E69" stroke-width="6"/>
+  <rect x="213" y="79" width="13" height="13" rx="1.5" fill="#E8772E" stroke="#8F4A26" stroke-width="1.7"/>
+  <rect x="245" y="86" width="13" height="13" rx="1.5" fill="#E8772E" stroke="#8F4A26" stroke-width="1.7"/>
+  <rect x="277" y="77" width="13" height="13" rx="1.5" fill="#E8772E" stroke="#8F4A26" stroke-width="1.7"/>
+  <rect x="309" y="85" width="13" height="13" rx="1.5" fill="#E8772E" stroke="#8F4A26" stroke-width="1.7"/>
+  <circle cx="224" cy="31" r="7.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.7"/>
+  <circle cx="256" cy="22" r="7.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.7"/>
+  <circle cx="288" cy="33" r="7.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.7"/>
+  <circle cx="320" cy="25" r="7.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.7"/>
+  <rect x="190" y="3" width="224" height="118" rx="8" fill="none" stroke="#1C62A4" stroke-width="2.6"/>
 </svg>

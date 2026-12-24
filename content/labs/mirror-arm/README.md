@@ -1,26 +1,41 @@
 # 🪞 Mirror arm
 
-Move one joint on the leading arm and compare the size of the corresponding angle change on the follower. Reset both arms between the lower and upper joint tests. The follower naturally moves in the opposite direction because one syringe retracts as the other extends. Read each motion against its own start mark. Use the fixed box as the level reference for the lower joint and the moving lower link as the reference for the elbow. [Hydraulic arm](../hydraulic-hand/) tests the grip of a single paired actuator. This model checks how closely two independently linked joints copy movement.
+Press the upper arm on side A and see what the upper arm on side B does. Then lift forearm A and read forearm B. Two closed water circuits join the matching joints, so each pair can be tested alone. As one plunger goes in, the other comes out, and arm B answers in the opposite direction. The surprise is that direction and the small difference in angle. [Hydraulic arm](../hydraulic-hand/) tests the grip of a single pair. This lab asks how closely two separate pairs copy a movement.
 
 ## 🧰 Build and trial
 
-Use a dry level indoor table and a plastic spill tray. An adult makes holes, fills and connects the two pairs and checks that every attachment stays secure before the child moves the leading arm. Fit matching oral syringes and snug tubing as in the [TeachEngineering material guidance](https://www.teachengineering.org/activities/viewmaterials/wpi_hydraulic_arm_challenge). Use cold water and leave a loose, unkinked loop at each moving end. Stop if a joint sticks, a tube pulls or water leaks. Use card tabs with short bits of straw as stand-offs where adjoining parts rub. Before filling, move both arms through their start and test angles with the cylinders dry. Pin-to-pin travel must cover the measured geometry without a cylinder reaching its end or binding. At each start position, mark the plunger against its barrel. Fill each cylinder to this mark and fill each tube over the tray until water exits bubble-free. Join water-filled tips and recheck the start marks. Assist the child while fitting the second arm in its raised start position. Ignore the result of a test if the stationary reference joint drifted visibly. A friend can read one scale or predict which joint will match more closely. Material estimate with borrowed tools and reclaimed card is CZK 20–60. No material purchases were recorded.
+One shoebox carries both arms. It stands on a long side with its bottom towards the child and its open side away. A heavy book inside keeps it from tipping. A large tray catches drips. The child marks, cuts, tapes, fills and pins. An adult pierces all holes in one go with an awl, stays close to the water and checks the four joints between tubes and syringes. Fit matching oral syringes and snug tubing as in the [TeachEngineering material guidance](https://www.teachengineering.org/activities/viewmaterials/wpi_hydraulic_arm_challenge). Use cold water only. Stop if a plunger is stiff or water leaks.
+
+The syringes are fitted by hole spacing, so different brands work. Push the plunger in and set the two holes 70 mm apart before taping the strip round the barrel. Each pair holds 6 ml of water without bubbles. With A at 5 ml and B at 1 ml the arms take up their start positions, and returning A to 5 ml resets a test. The short 40 cm tube serves the lower pair in front of the box. The 60 cm tube serves the upper pair behind the arms.
+
+A paper scale sits at each of the four joints. Read it where the upper edge of the card part crosses the curve, before and after each move, and take the smaller number from the larger. The template is optional. The first building steps give every size for a ruler and protractor. Material estimate with borrowed tools and reclaimed card is CZK 20–60. No material purchases were recorded.
 
 ## 📐 Geometry
 
-The digital model uses the same 16 cm first link, 7 cm second link, 2.5 cm crank and actuator pin geometry on each arm. The two bases are parallel, 16 cm centre to centre. In the equal-bore model a 15° lower-joint move on the leader predicts a 16.61° change on the follower. A 20° upper-joint move predicts a 21.96° change. The nominal pin spacings across the four cylinders run from 7.78 cm at A’s upper start to 10.54 cm at B’s lower start. That range fits the model’s 7 cm collapsed spacing and nominal 15 mm bore. Measure each real syringe between its tab holes and dry-fit the ends of each test before connecting the hoses. An equal transferred stroke produces slightly different angle changes because the starting linkage angles differ. Tube length and slack are a design allowance. Fit, priming, arm weight, joint play, leakage and the role of bubbles in the measured error remain pending physical trials.
+Both arms use an 18 cm link, a 7 cm forearm link and a 2.5 cm crank, measured between holes or from the elbow to the tip. The barrel of the lower syringe is pinned 1 cm behind and 6.5 cm below the shoulder joint. With a nominal 15 mm bore the model gives these starts and answers.
+
+| Joint     | Start A (°) | Start B (°) | Move on A (°) | Answer on B (°) |
+| --------- | ----------- | ----------- | ------------- | --------------- |
+| Upper arm | −1.3        | −28.0       | −15           | +13.6           |
+| Forearm   | −25.2       | +30.0       | +20           | −17.4           |
+
+A forearm angle is measured from its upper arm. The hole spacing stays between 76 and 98 mm at the start positions, above the 70 mm of a pushed-in plunger. In a 20° step of the upper arm A keeps 2.1 ml, so neither plunger reaches its end. The upper edge of every part stays on its scale. Elbow B clears the tray by 6.0 cm. The upper hose leaves at least 3.4 cm beside the box. Equal volumes give slightly different angles because the linkages start at different tilts. Friction, bending card, slipping tape, leaks, weight and the effect of bubbles need a bench trial.
 
 ## 🔬 Checked science
 
 - Enclosed liquid transmits applied pressure from one piston to another, as in a car's braking system.[^pressure]
 - Equal cylinder geometry gives equal piston displacement in the idealised volume model. This geometry maps corresponding strokes to angle changes around different starts. The actual angles depend on the fit of each arm.[^model]
+- An air bubble in the tube squashes under pressure while the water hardly does, so arm B moves less.[^bubble]
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Two-joint excavator*. Set the time to 90 minutes instead of 75. Redraw the illustrations in the shared style. Rearrange the picture guide into 10 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Twin arms and scale* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Mirror arm* and revise the construction steps.
 - **v1.0** — Introduce *Mirror arm* with distinct syringe mounts and matched hydraulic circuits.
 
-[^pressure]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "Hydraulic brakes use Pascal’s principle." Fetched 2026-12-20.
+[^pressure]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "Hydraulic brakes use Pascal’s principle." Fetched 2026-12-23.
 
-[^model]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "an incompressible fluid in a U-tube fitted with a movable piston on each side." Fetched 2026-12-20.
+[^model]: 14.3 Pascal's Principle and Hydraulics, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics>. "an incompressible fluid in a U-tube fitted with a movable piston on each side." Fetched 2026-12-23.
+
+[^bubble]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "This makes gases relatively easy to compress and allows them to flow". Fetched 2026-12-23.

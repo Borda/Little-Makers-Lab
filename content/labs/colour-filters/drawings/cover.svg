@@ -1,14 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img">
-  <title>Three marks on a white sheet, partly covered by red film</title>
-  <rect data-map="hide" width="720" height="380" fill="#204b48"/>
-  <rect x="115" y="46" width="510" height="291" rx="8" fill="#103431"/>
-  <rect x="105" y="37" width="510" height="291" rx="8" fill="#fffdf3"/>
-  <path d="M248 70v222" fill="none" stroke="#d52444" stroke-width="12" stroke-linecap="round"/>
-  <path d="M360 70v222" fill="none" stroke="#285bb0" stroke-width="12" stroke-linecap="round"/>
-  <path d="M472 70v222" fill="none" stroke="#26303c" stroke-width="12" stroke-linecap="round"/>
-  <rect x="182" y="181" width="356" height="147" rx="4" fill="#eb6075" stroke="#9e1939" stroke-width="3"/>
-  <path d="M248 181v111" fill="none" stroke="#dd5067" stroke-width="12" stroke-linecap="round"/>
-  <path d="M360 181v111" fill="none" stroke="#55253d" stroke-width="12" stroke-linecap="round"/>
-  <path d="M472 181v111" fill="none" stroke="#331f2f" stroke-width="12" stroke-linecap="round"/>
-  <path d="M189 188h340" fill="none" stroke="#ff9aa8" stroke-width="3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three uncovered lines on white paper and a piece of red film at the side</title>
+  <rect data-map="hide" width="720" height="340" fill="#CFE3E1"/>
+  <rect x="40" y="38" width="455" height="280" rx="3" fill="#A9C6C3"/>
+  <rect x="34" y="30" width="455" height="280" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M167 65V275" fill="none" stroke="#D52B3F" stroke-width="17.5"/>
+  <path d="M261.5 65V275" fill="none" stroke="#1C62A4" stroke-width="17.5"/>
+  <path d="M356 65V275" fill="none" stroke="#26303C" stroke-width="17.5"/>
+  <g transform="translate(598 170) rotate(97)">
+    <rect x="-157.5" y="-70" width="315" height="140" rx="1" fill="#F0808A" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M-136.5 -14L-101.5 -49M-133 17.5L-70 -45.5" fill="none" stroke="#FBC4C8" stroke-width="8.75"/>
+  </g>
+  <g data-role="dimension">
+    <path d="M142 65L142 275M152 65L132 65M152 275L132 275" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="87" y="181" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">6 cm</text>
+  </g>
 </svg>

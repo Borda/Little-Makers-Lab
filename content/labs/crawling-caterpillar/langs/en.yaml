@@ -1,42 +1,66 @@
 title: Crawling caterpillar
-question: 🔮 Predict – When will you hold the head or tail to make the caterpillar move?
+question: 🔮 Predict – How far will three bends take the caterpillar if you hold only its head? And if you switch ends?
 materials:
-  - item: 📄 1 paper strip, 30 × 4 cm
-  - item: 📦 12 × 22 cm card, 🟨 tape
+  - item: 📄 Thin card for the caterpillar
+    detail: 28 × 4 cm
+  - item: 📄 Thin card for the height guide
+    detail: 22 × 12 cm
+  - item: 🟨 Sticky tape
+    detail: 4 pieces
 tools:
-  - item: ✂️ Scissors, 📏 ruler, ✏️ pencil
+  - item: ✂️ Scissors
+  - item: 📏 Ruler
+    detail: 30 cm
+  - item: ✏️ Pencil
 steps:
-  - Fold the caterpillar and height guide as shown. At 2 cm high, mark both ends on the table. Choose a goal for the caterpillar.
-  - Hold the head. Raise the back to 7 cm. Keep the back high and move your finger from the head to the tail. Lower the back to 2 cm.
-  - ✅ Make three steps in all. Measure how far the head and tail moved from their marks.
-  - Reset to the marks. Repeat three steps while always holding the head. Compare the travel.
-rows: [What you hold, Head (cm), Tail (cm)]
-variants: [Switch ends, Head only, Difference]
-reason: Holding one end while bending pulls in the free end. After you switch ends, straightening extends the head. A looper caterpillar moves along a branch this way.
-help: Work on a smooth table. Help with the first folds. Replace the strip if it tears.
+  - Fold the caterpillar and height guide as shown. Hold the back at line 2. Tape the table beside both ends.
+  - Write your guess. Hold the head. Raise the back to line 7 and lower it to 2, three times. Measure the tail’s travel as in step 4.
+  - Return to the tapes. Guess again. Hold the head and raise the back. Keep it up. Move your finger to the tail. Lower the back.
+  - ✅ Make three such steps in all. Press the tail, let go of the back and measure from tape to tail. Note the difference.
+rows: [What you hold, My guess (cm), Tail (cm)]
+variants: [Head only, Switch ends, Difference]
+reason: A finger holds one end still, so only the other moves. Bending pulls the tail in. After a switch, straightening
+  pushes the head out. With no switch the tail slides back. Was your guess right? Looper caterpillars crawl this way on branches.
+help: Clear 50 cm of smooth table. Help with the first fold. Replace torn card.
 challenges:
-  - Show the goal and stopping point.
-  - Compare the travel with both ways of holding.
-  - Reset. Predict travel after three steps with a 5 cm bend. Switch holds as before and compare in cm.
+  child: Draw a 5 cm line. Raise the back only to it. How much does travel change?
+  teen: Guess how to switch ends to make it back up. Measure three steps.
+easier: A younger helper picks a goal and calls out when the head reaches it.
+next: A finger held it. What holds a shaking walker?
 how: 🛠️ Fold the caterpillar
 test: 🧪 Compare the travel
-why: 💡 Understand the change of grip
+why: 💡 Understand switching ends
 improve: 🚀 Improve the movement
 gap: Strip length
 construction:
   - [
-      "Prepare the strip and card",
-      "Cut a 30 × 4 cm strip of paper. Mark the middle and a line 3 cm from each end. Draw eyes on one end. Mark a fold on the card 4 cm from a long edge.",
+      "Cut out the caterpillar",
+      "Cut a 28 × 4 cm strip of thin card. Draw lines 3 cm from both ends and one in the middle, 14 cm from the edge. Draw eyes on one end. That is the head. The other end is the tail.",
     ]
   - [
-      "Fold the back and height guide",
-      "Crease the middle of the strip and raise the fold to make its back. Fold the two ends out so they lie flat. Tape the folded card next to the lane. Draw long level lines at heights of 2 and 7 cm from the tabletop.",
+      "Draw the height guide",
+      "Cut a 22 × 12 cm piece of thin card. Draw a fold line 4 cm from a long edge. Measure 2 cm and 7 cm from the fold on the larger part. Draw lines there across the whole width and write 2 and 7 beside them.",
     ]
   - [
-      "Try one step",
-      "Hold the head on the table and raise the back from 2 to 7 cm. The tail slides in. Hold the back high, move your finger to the tail and then lower the back to 2 cm. The head slides out.",
+      "Fold the caterpillar",
+      "Fold the strip in the middle with the eyes on the outside. The fold is the back and points up. Then fold both ends out along their lines so they lie on the table. Run a finger along each fold.",
     ]
   - [
-      "Compare two grips",
-      "Start each round with the same height and both ends at the same marks. Keep the free hand on the back. Try three bends while switching ends and three while keeping your grip. Show someone what changes.",
+      "Set up the lane",
+      "Tear off 4 pieces of tape. Fold the narrow part of the guide backwards and tape its sides to the table with two of them. Stand the caterpillar in front of the lines, with its head pointing along the guide. Pinch the back between thumb and fingers at line 2, about 4 cm from the edge of the guide. With your other hand, stick the last two pieces to the table. Line up an edge of each tape with an end of the caterpillar.",
     ]
+  - [
+      "Raise the back",
+      "Look from the front at table height. Press the head to the table with your fingers. With the other hand, raise the back from line 2 to line 7. Do not push or pull the free end.",
+    ]
+  - [
+      "Switch ends",
+      "Hold the back at line 7. Lift your fingers off the head and press the tail down with them. If you hold only the head, skip the switch and lower the back straight away.",
+    ]
+  - [
+      "Lower the back",
+      "Hold the tail and slowly lower the back to line 2. That is one step. Before the next step, move your fingers back to the head. After the third step, press the tail and let go of the back. With your free hand, put the zero of the ruler at the edge of the tape and measure where the tail begins.",
+    ]
+checks:
+  - ["The body sags", "Flatten both halves with your hand. Lower the back more slowly."]
+  - ["An end sticks up", "Fold it further out along its line until all of it lies on the table."]

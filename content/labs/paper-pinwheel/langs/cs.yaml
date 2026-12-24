@@ -1,44 +1,64 @@
 title: Papírový větrník
 question: 🔮 Odhadni – Z kterého směru větrník roztočíš nejrychleji?
 materials:
-  - item: 📄 1 čtverec papíru
-    detail: 12 × 12 cm
-  - item: 🧑 1 připínáček s jehlou
+  - item: 📄 Papír
+    detail: čtverec 12 × 12 cm
+  - item: 🟨 Papírová páska
+    detail: 4 kousky po 2 cm
+  - item: 📌 Připínáček s hlavičkou
+    detail: hrot asi 8 mm
 tools:
-  - item: ✏️ Neostrouhaná tužka se silnou gumou
-  - item: 📏 Pravítko, 🖊️ fix a ✂️ nůžky s kulatou špičkou
+  - item: ✏️ Neostrouhaná tužka s gumou
+  - item: 📏 Pravítko a 🖊️ fix
+  - item: ✂️ Nůžky s kulatou špičkou
 steps:
-  - Nastřihni úhlopříčky od rohů. Zastav 1 cm před středem.
-  - 🧑 Přiveď čtyři označené rohy ke středu bez přehnutí. Dospělý je propíchne skrz střed a jehlu zapíchne do boku gumy. Otáčí se listy volně? Na jeden dej tečku.
-  - Doma bez průvanu drž tužku svisle. Ze 20 cm foukej 2 s přímo na střed. Dospělý počítá průchody tečky nahoře. Zapiš je.
-  - Stejně foukej šikmo a z boku (viz obrázek). Vždy začni s tečkou nahoře a nech větrník zastavit. Porovnej počty.
-rows: [Směr, Můj tip, Otáčky]
+  - Narýsuj úhlopříčky a čtyři křížky. Stříhej od rohů a 1 cm před středem zastav.
+  - Stoč cípy s křížkem ke středu. Přilep je. Papír nepřehýbej.
+  - 🧑 Dospělý připíchne střed k boku gumy. Připínáčku se nedotýkej. Nakresli na volný cíp velkou tečku.
+  - Drž větrník 20 cm od úst. Tipni si. Foukej 2 s do středu. Zapiš, co dělá tečka. Počkej, až se zastaví. Otoč tužku a zkus to šikmo a z boku. Viklá se připínáček? Přestaň.
+rows: [Foukám, Můj tip, Co dělá tečka]
 variants: [Zepředu, Šikmo, Z boku]
-reason: Proud vzduchu narazí na zahnuté listy a ty ho odkloní do strany. Vzduch proto listy odtlačí opačným směrem a větrník se točí. Stejně vítr roztáčí lopatky větrné elektrárny.
-help: S připínáčkem pracujte jen vy. Celý hrot musí zůstat v gumě. Zastavte, pokud se uvolní. Nemiřte větrníkem k očím.
+reason: Zahnuté listy odkloní vzduch do strany. Vzduch je tlačí na opačnou stranu, a tak se větrník točí. Vyšel ti tip? Takhle vítr roztáčí i větrnou elektrárnu. Kde ji uvidíš?
+help: Připínáček zapíchněte i vyndejte jen vy. Celý hrot musí zůstat v gumě. Větrník držte dál od očí a mimo dosah batolat.
 challenges:
-  - Ukaž dráhu tečky prstem.
-  - O kolik průchodů vedl vítěz?
-  - Tipni průchody z 30 cm.
+  child: Přestaň foukat a počítej. Z kterého směru se točí nejdéle?
+  teen: Tipni, z jaké dálky ho ještě roztočíš. Couvej po 10 cm.
+easier: Mladší dítě vybarví papír a dechem roztočí hotový větrník.
+next: Vzduch roztočil listy. Teď je roztoč ty a udělej vánek.
 how: 🛠️ Postav větrník
 why: 💡 Pochop otáčení
 test: 🧪 Vyber směr, kterému fandíš
 improve: 🚀 Vylepši pokus
-gap: Od úst ke středu
+gap: Papír
 construction:
   - [
-      "Nastřihni čtverec",
-      "Na čtverci 12 × 12 cm vyznač obě úhlopříčky. Stříhej od každého rohu ke středu a zastav 1 cm před ním. Označ čtyři cípy podle teček.",
+      "Narýsuj čáry",
+      "Vystřihni čtverec 12 × 12 cm. Narýsuj čáry z rohu do rohu. Na každé udělej čárku 1 cm od středu. Do jednoho cípu v každém trojúhelníku nakresli křížek jako na obrázku.",
     ]
   - [
-      "Přiveď cípy ke středu",
-      "Z každé dvojice cípů přiveď ke středu jen označený. Papír plynule ohýbej bez záhybu. Čtyři označené špičky podrž na sobě přímo nad středem.",
+      "Nastřihni čtverec",
+      "Stříhej od rohu ke středu. U čárky zastav. Nastřihni tak všechny čtyři rohy. Drží papír uprostřed pohromadě?",
+    ]
+  - [
+      "Přilep první cíp",
+      "Vezmi cíp s křížkem a stoč ho ke středu. Papír jen ohýbej, nedělej ostrý přehyb. Polož špičku přesně na střed. Přidrž ji prstem a přelep páskou.",
+    ]
+  - [
+      "Přilep další cípy",
+      "Otoč papír a stoč další cíp s křížkem. Přilep ho přes první. Stejně přilep zbylé dva. Cípy bez křížku nech volné, ať trčí ven.",
+    ]
+  - [
+      "Propíchni střed",
+      "🧑 Dospělý propíchne připínáčkem pásku, všechny čtyři špičky i papír pod nimi. Pak připínáčkem v dírce zakrouží. Větší dírka pustí větrník k otáčení.",
     ]
   - [
       "Připevni větrník",
-      "🧑 Dospělý propíchne čtyři cípy i střed papíru najednou. Připínáček zapíchne do boku silné gumy na tužce tak, aby byl celý hrot schovaný.",
+      "🧑 Dospělý zapíchne připínáček do boku gumy. Mezi papírem a gumou nechá mezeru 2 mm. Celý hrot zůstane schovaný v gumě.",
     ]
   - [
-      "Ověř volné otáčení",
-      "Přidrž tužku svisle a roztoč větrník zlehka za okraj. Papír se nesmí třít o gumu. Pokud drhne nebo se připínáček viklá, zavolej dospělého. Na list dej tečku. Tipni průchody z 30 cm. Vrať tečku nahoru. Foukej 2 s stejným směrem a porovnej počet s 20 cm.",
+      "Zkus ho a nakresli tečku",
+      "Drž tužku svisle. Druhou rukou lehce strč do volného cípu. Točí se větrník volně? Zastav ho a nakresli velkou tečku na jeden volný cíp. 💡 Foukni a sleduj tečku. Stojí, obíhá, nebo splyne v kroužek?",
     ]
+checks:
+  - ["Větrník drhne o gumu", "Zavolej dospělého. Povytáhne připínáček, aby byla mezera 2 mm. Hrot zůstane v gumě."]
+  - ["Připínáček se viklá", "Přestaň foukat. Dospělý ho vyndá a zapíchne rovně na nové místo v gumě."]

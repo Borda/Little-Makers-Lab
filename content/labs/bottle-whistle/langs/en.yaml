@@ -1,27 +1,45 @@
 title: Bottle whistle
-question: 🔮 Predict – What will a card over part of the neck do to the note?
+question: 🔮 Predict – How will a bottle hoot when you cover part of its neck?
 materials:
-  - item: 🍼 Clean rigid plastic bottle, 500 ml
-  - item: 📦 Open box, 10 × 10 × 6 cm
-  - item: 📄 Stiff card, 5 × 6 cm
+  - item: 🍼 1 clean plastic bottle
+    detail: 500 ml, no cap
+  - item: 📄 1 stiff card
+    detail: 5 × 4 cm, from a tea box
 tools:
   - item: 📏 Ruler, ✏️ pencil
-  - item: ✂️ Scissors for an adult
+  - item: ✂️ Children’s scissors
 steps:
-  - 🧑 Trace the bottle base on the box bottom. An adult cuts just outside the line. Flip the box. Insert the bottle until it rests on the table.
-  - Pick a note as your boat signal. Blow gently at a slant across the near rim. Keep your lips off the bottle. Find a clear note.
-  - Mark 5 mm at the short edge of the card. Slide it from the far side up to the mark at the inner rim. Blow as before.
-  - ✅ Slide the card away and try the starting note. Compare the pitch. Write a dash if there is no clear note.
-rows: [Neck, Guess, Note]
-variants: [A open, B partly covered, A open again]
-reason: Your breath sets air in the neck vibrating. The opening size affects how fast it vibrates, changing the pitch as in an ocarina.
-help: Cut the hole at a table. Use separate bottles for different people. Stop for dizziness, coughing or discomfort.
+  - ✂️ Cut out a 5 × 4 cm card. Draw a line 15 mm from a longer edge and fold along it.
+  - Put the rim under your lower lip. Blow gently across to the far rim until it hoots.
+  - Lay the short part on the far side of the opening. The long part hangs behind. Hold it with a finger.
+  - ✅ Hoot without the card, then at once with it. Is it higher, the same or lower? Write it down, repeat twice. Rest between tries. Feeling dizzy? Stop.
+rows: [Try, My guess, Note with card]
+variants: ["1", "2", "3"]
+reason: Breath swings the air in the neck out and in. The card narrows the opening, the air swings more slowly, so the note is lower. Were you right? Flute players lower a note by covering more of the hole too. Try another bottle.
+help: Check for a clean bottle and a smooth rim. One bottle each. Stop for dizziness, coughing or discomfort.
 challenges:
-  - Point to the opening for your boat signal.
-  - Did the open neck sound the same again?
-  - Guess the pitch with 2 mm more covered. Blow as gently.
-how: 🛠️ Set up the bottle
+  child: Make a ship signal from both notes. Can a friend tell blindfolded when the card is on?
+  teen: Fold a second card at 10 mm. Guess the order of the three notes and check.
+easier: Leave the card aside. Can you make the bottle hoot three times in a row?
+next: Breath woke a bottle. Can your voice wake a string?
+how: 🛠️ Get the whistle ready
 test: 🧪 Compare the notes
-why: 💡 Why it sounds
-improve: 🚀 Move the card
-gap: Trials
+why: 💡 Why the neck sounds
+improve: 🚀 Improve the hoot
+gap: Short part
+construction:
+  - [
+      "Fold the card",
+      "Cut out a card 5 × 4 cm. Draw a line 15 mm from its longer edge. Put the ruler on the line and fold the short part up along it. Does the short part stand straight like a wall?",
+    ]
+  - [
+      "Find the bottle’s note",
+      "Hold the bottle in one hand. Put the rim just under your lower lip and tip the base a little away. Leave a small slit between your lips. Blow gently to the far rim. Tilt the bottle slowly. When does it hoot?",
+    ]
+  - [
+      "Hang the card",
+      "Lay the short part on the opening, on the side away from your mouth. Press the long part against the back of the neck with a finger. Leave a free gap at your lips. Now blow the same way as before.",
+    ]
+checks:
+  - ["The bottle only hisses", "Your breath goes inside. Blow more across the opening, to the far rim."]
+  - ["Silence with the card", "The long part is on the opening. Turn the card so the short part lies there."]

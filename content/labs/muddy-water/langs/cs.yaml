@@ -1,47 +1,74 @@
 title: Zakalená voda
-question: 🔮 Odhadni – Uvidíš křížek líp přes vodu z papírového filtru, nebo z látky?
+question: 🔮 Odhadni – Kalná voda teče papírem, látkou i volně. Kde uvidíš křížek nejlíp?
 materials:
-  - item: 💧 250 ml vody z kohoutku
-  - item: 📄 3 kávové filtry a papír
-  - item: 🧵 3 čtverce tenké bavlny
-    detail: 15 × 15 cm, jeden navíc na výzvu
-  - item: 🧱 Špetka čisté vlhké keramické hlíny
+  - item: 💧 Voda z kohoutku
+    detail: 400 ml
+  - item: 📄 2 papírové kávové filtry a list A4
+  - item: 🧵 5 čtverců tenké bavlny
+    detail: 15 × 15 cm
+  - item: 🟤 Čistá vlhká hlína
+    detail: 2 kuličky jako hrášek
 tools:
-  - item: 🥛 3 stejné průhledné kelímky, 2 stejné nálevky
-  - item: 🥛 Odměrka, lžíce a tác
-  - item: ✏️ Fix a minutka
+  - item: 🥛 3 stejné průhledné kelímky
+    detail: 7 cm
+  - item: 💧 2 stejné nálevky
+    detail: širší než kelímek
+  - item: 🫗 Odměrka, tác, 🥄 velká lžíce a lžička
+  - item: 🖊️ Lihový fix, pravítko, nůžky, minutka
 steps:
-  - Nakresli 3 stejné křížky jako tajné značky. Na ně postav kelímky s ryskou 10 ml. Dej filtr do nálevky A a látku do B. Vyber, kde čekáš nejostřejší křížek.
-  - 🧑 S dospělým rozmíchej hlínu ve vodě. Před dávkou zamíchej. Nalij 25 ml do A, B i přímo do kelímku C.
-  - ⏳ Po 5 min sundej nálevky. Odlij po rysku. Kde voda chybí, dej pomlčku.
-  - ✅ Shora seřaď křížky ve stejném světle. Zkus 3 kola s čistými filtry a kelímky.
-rows: [Vzorek, Můj tip, Viditelnost]
+  - Postav kelímky A, B, C na křížky. Na A a B posaď nálevky. Do A dej papírový filtr, do B látku.
+  - 🧑 S dospělým rozmíchej kuličku hlíny ve vodě. Do tabulky tipni pořadí křížků. Číslo 1 je nejostřejší.
+  - Vodu vždy zamíchej a nalij 3 velké lžíce do A, 3 do B a 3 do C. ⏳ Počkej 5 min.
+  - ✅ Sundej nálevky. Vodu nad ryskou odeber lžičkou. Zamíchej, koukni shora a zapiš pořadí. Vodu nepij.
+rows: [Kelímek, Můj tip, Pořadí]
 variants: [A Papír, B Látka, C Bez filtru]
-reason: Filtr může zachytit hlínu. I čirá voda může být nepitná.
-help: Pomozte s hlínou u stolu. Vodu nepijte. Při rozlití zastavte.
+reason: Voda proteče mezerami ve filtru. Velká zrnka hlíny uvíznou. Malá projdou, zastíní křížek a ty ho vidíš hůř. Vyšel ti tip? Podobně sítko zadrží čajové lístky.
+help: Nůžkami nastříhejte látku. Pomozte s hlínou. Vodu nepijte, i čirá může mít zárodky. Rozlitou hned utřete.
+easier: Mladší pomocník nahlas počítá lžíce a hlídá minutku.
+next: Hlína zakalila vodu. Co udělá mléko se světlem?
 challenges:
-  - Ukaž nejčitelnější křížek.
-  - Měnilo se pořadí mezi koly?
-  - Tipni účinek dvou vrstev.
+  child: Do umytého C dávej lžičky vody z odměrky, až křížek zmizí. Umyj C a opakuj. O kolik lžiček se pokusy liší?
+  teen: Umyj A i B. Do A dej jednu látku, do B dvě. Kde bude křížek ostřejší? Tipni a ověř.
 how: 🛠️ Připrav nálevky
 why: 💡 Pochop filtraci
 test: 🧪 Porovnej průhlednost
 improve: 🚀 Vylepši porovnání
-gap: Objem k pozorování
+gap: Hloubka vody
 construction:
   - [
-      "Vyznač hladinu",
-      "🧑 S dospělým odměř 10 ml čisté vody do jednoho kelímku. Ve výši očí udělej fixem rysku u hladiny. Stejně označ další dva kelímky a vodu vylij.",
+      "Označ kelímky",
+      "Postav kelímek na stůl. Pravítko drž nulou dolů těsně u něj. Ve výšce 1 cm udělej na kelímku fixem krátkou rysku. Stejně označ další dva. Napiš na ně A, B a C.",
     ]
   - [
-      "Srovnej křížky",
-      "Nakresli na papír tři stejné křížky v řadě. Polož papír na tác. Postav na něj prázdné kelímky A, B a C tak, aby byl každý křížek uprostřed dna.",
+      "Nakresli křížky",
+      "Polož papír na tác. Podél delší strany nakresli fixem tři stejné křížky, středy 9 cm od sebe. Každá čára měří 2 cm. Na každý křížek postav prázdný kelímek. Vidíš křížek uprostřed dna?",
     ]
   - [
       "Vlož papír a látku",
-      "Rozevři kávový filtr a usaď ho do první nálevky. Do druhé vtlač střed bavlněného čtverce 15 × 15 cm. Všechny čtyři rohy nech viset ven.",
+      "Na kelímky A a B posaď nálevky. Trubička končí nad ryskou. Kelímek C nech volný. Rozevři papírový filtr a přitiskni ho v nálevce A ke stěně. Na nálevku B polož čtverec látky a zatlač jeho střed dolů. Všechny čtyři rohy visí ven.",
     ]
   - [
-      "Usaď nálevky",
-      "Na A posaď nálevku s papírem, na B s látkou. Zkontroluj, že obě trubičky míří dovnitř a končí nad ryskou. Kelímek C nech volný. Vodu nepij. Ve třetím kole můžeš vyzkoušet dvě čisté vrstvy látky v B. Tipni viditelnost. Použij čistou sadu a stejné dávky po 25 ml. Po 5 min znovu porovnej křížky přes 10 ml.",
+      "Rozmíchej hlínu",
+      "🧑 S dospělým nalij do odměrky 400 ml vody. Přidej kuličku hlíny velkou jako hrášek. Rozetři ji velkou lžící o stěnu a míchej, dokud nezmizí hrudky. Do sloupce Můj tip napiš ke každému kelímku číslo 1, 2 nebo 3.",
+    ]
+  - [
+      "Nalij stejné dávky",
+      "Před každou lžící vodu v odměrce zamíchej. Nalij 3 velké lžíce do nálevky A, 3 do nálevky B a 3 rovnou do kelímku C. ⏳ Po poslední lžíci zapni minutku na 5 min.",
+    ]
+  - [
+      "Srovnej hladiny",
+      "Sundej nálevky a odlož je do dřezu. Malou lžičkou odebírej z kelímku vodu, dokud hladina neklesne k rysce. Lžičku opláchni a pokračuj dalším kelímkem.",
+    ]
+  - [
+      "Podívej se shora",
+      "Hlína klesá ke dnu. Proto vodu v kelímku zamíchej čistou lžičkou a hned se dívej kolmo dolů. Zapiš pořadí křížků. Stejně ostré dostanou stejné číslo. Pak kelímky a nálevky umyj, osuš a zkus vše s druhým filtrem a novou látkou. Nové pořadí zapiš vedle. Je stejné?",
+    ]
+checks:
+  - [
+      "Voda nedosáhla k rysce",
+      "Nech nálevku na kelímku a počkej dalších 5 min. Když voda pořád chybí, odeber ji z ostatních kelímků na stejnou hladinu.",
+    ]
+  - [
+      "Křížek v C je ostrý jako bez vody",
+      "Přidej do odměrky druhý hrášek hlíny a rozmíchej ho. Umyj kelímky a začni znovu s druhým filtrem a novou látkou.",
     ]

@@ -1,28 +1,30 @@
 title: Lodička z alobalu
-question: 🔮 Odhadni – Kolik kostek uveze každá loďka, než do ní nateče?
+question: 🔮 Odhadni – Kolik mincí uveze každá loďka, než do ní nateče?
 materials:
-  - item: 🩶 3 čtverce alobalu
-    detail: strana 8, 10 a 12 cm
+  - item: 🩶 Alobal
+    detail: 1 kus, 30 × 30 cm
   - item: 💧 Voda
     detail: do výšky 3 cm
 tools:
-  - item: 🍽️ Hlubší plastová nádoba
-  - item: 🧱 6 stejných dřevěných kostek
-    detail: hrana 4 cm
-  - item: ✂️ Nůžky, 📏 pravítko a ✏️ tužka
+  - item: 🥣 Plastový lavor
+    detail: dno aspoň 20 cm
+  - item: 🪙 30 stejných mincí
+    detail: Ø 23 mm, třeba 5 Kč
+  - item: ✂️ Nůžky, 📏 pravítko, ✏️ tužka, 🛀 ručník
 steps:
-  - 🧑 Popros dospělého o vystřižení čtverců. 📏 Od každého kraje odměř 1 cm.
-  - ↪️ Zvedni všechny boky kolmo vzhůru. V rozích alobal sevři a přitiskni zvenku k boku.
-  - 🧑 Na stole spolu naplňte nádobu. Zapiš tipy. Na klidnou hladinu polož první loďku. Vyber náklad, který kostky zastupují.
-  - Uprostřed stav věž po jedné kostce. ⏳ Vždy čekej 3 s. Při přelití zapiš poslední počet se suchým dnem. Uveze všech šest? Piš 6+. Zkus i další loďky.
-rows: [Šířka dna, Můj tip, Kostek]
+  - ✏️ Na alobal narýsuj čtverce se stranou 8, 10 a 12 cm. ✂️ Vystřihni je.
+  - 📏 Kolem dokola vyznač čáru 1 cm od kraje. ↪️ Podle čar zvedni boky. Rohy sevři a přitiskni zvenku k boku.
+  - 🧑 S dospělým nalij do lavoru 3 cm vody. Zapiš tipy. Polož na vodu nejmenší loďku. Zůstala uvnitř suchá?
+  - Přidávej 🪙 mince po jedné od středu. Teče voda přes okraj? Zastav. ✅ Zapiš počet bez poslední mince. Zkus další loďky.
+rows: [Šířka dna, Můj tip, Mincí]
 variants: [6 cm, 8 cm, 10 cm]
-reason: Když se loďky ponoří stejně hluboko, širší vytlačí víc vody. Voda ji proto víc nadnáší.
-help: U vody stále dohlížejte. Při rozlití pokus přerušte a vodu utřete. Po pokusu nádobu hned vylijte.
+reason: Loďka s mincemi klesá a tlačí vodu stranou. Širší dno jí odtlačí víc, a tak voda unese víc mincí. Vyšel ti tip? Zatlač do vody prázdný kelímek. Co cítíš?
+help: Buďte stále u vody. Louže utřete, lavor pak hned vylijte. Mince držte dál od malých dětí.
 challenges:
-  - Po první kostce ohlas stav dna.
-  - O kolik kostek se lišil tip od nákladu?
-  - Stejnou loďku vysuš. Tipni a srovnej počet kostek ve věži uprostřed a u kraje.
+  child: O kolik mincí víc uvezla největší loďka než nejmenší?
+  teen: Z nového čtverce 12 cm slož loď podle svého. Uveze víc? Tipni a ověř.
+easier: Mladší kapitán loďku pojmenuje a zavolá „teče!“, když uvidí vodu.
+next: Loďka odtlačila vodu. Chyť ji a změř!
 how: 🛠️ Postav tři loďky
 why: 💡 Pochop, proč loďka plave
 test: 🧪 Vyzkoušej nosnost
@@ -30,18 +32,36 @@ improve: 🚀 Vylepši loďku
 gap: Výška boků
 construction:
   - [
-      "Připrav tři čtverce",
-      "🧑 Popros dospělého, ať vystřihne z alobalu čtverce o stranách 8, 10 a 12 cm. Rozlož je od nejmenšího. Prohlédni je proti světlu, jestli nemají dírky.",
+      "Vystřihni čtverce",
+      "Polož alobal na stůl. Od rovných krajů narýsuj podle pravítka tupou tužkou čtverce se stranou 12, 10 a 8 cm. Netlač, ať se alobal neprotrhne. ✂️ Vystřihni je. Drž je proti světlu. Nemají dírky?",
     ]
   - [
-      "Vyznač dno",
-      "Přilož nulu pravítka ke kraji. Ve vzdálenosti 1 cm udělej dva lehké důlky tupým koncem tužky. Opakuj u všech stran. Podle důlků ohni každý bok vzhůru.",
+      "Vyznač čáry",
+      "Na čtverci udělej u jednoho kraje dva puntíky, oba 1 cm od něj. Přilož k nim pravítko a přejeď podél něj tužkou. Totéž udělej u všech čtyř krajů. Máš uprostřed menší čtverec? To je dno.",
     ]
   - [
-      "Sevři rohy",
-      "Nech dno rovně na stole. Zvedni dva sousední boky kolmo ke dnu. Alobal mezi nimi sevři do špičky a přimáčkni ji zvenku na bok. Uzavři tak všechny rohy.",
+      "Zvedni boky",
+      "Přilož pravítko na čáru a ohni podél něj kraj nahoru. Zvedni tak všechny čtyři boky. Rohy nestříhej, jinak jimi poteče voda.",
     ]
   - [
-      "Zkontroluj loďky",
-      "🧑 Změř dna. Mají šířku 6, 8 a 10 cm? S dospělým nalij do nádoby na stole 3 cm vody. Polož první loďku na klidnou hladinu. Před naložením ověř, že je uvnitř suchá.",
+      "Zavři rohy",
+      "Alobal v rohu sevři prsty do špičky. Špičku ohni podél boku a přitiskni ji zvenku. Zavři tak všechny čtyři rohy. Stojí boky rovně? Stejně slož i druhé dva čtverce.",
     ]
+  - [
+      "Pusť loďku na vodu",
+      "🧑 S dospělým postav lavor na stůl a nalij do něj 3 cm vody. Polož na ni nejmenší loďku, dál od stěn. ⏳ Počkej 10 s. Je uvnitř suchá? Zapiš tipy pro všechny tři.",
+    ]
+  - [
+      "Nakládej mince",
+      "Polož první minci doprostřed. Další klaď jednu po druhé kolem ní a pak na sebe, na všechny strany stejně. Po každé minci se podívej na okraj loďky a počítej.",
+    ]
+  - [
+      "Zastav včas",
+      "Teče voda přes okraj? Zastav. Minci, po které voda natekla, nepočítej. Zapiš počet. Vejde se všech 30? Zapiš 30+. Vylov mince, osuš je i ruce a zkus další loďku.",
+    ]
+checks:
+  - [
+      "Teče i do prázdné loďky",
+      "Vyndej ji a osuš. Otevřený roh znovu sevři a přitiskni. Dírku nespravuj, slož novou loďku.",
+    ]
+  - ["Loďka se naklání", "Mince leží u jednoho boku. Vylov je a naskládej znovu od středu na všechny strany stejně."]

@@ -3,6 +3,7 @@
 Purpose: Let the reader match the two lamp symbols to separate sockets on one unbranched path.
 Scope: Read representative centimetre dimensions from the studio input. Check cell fit,
     separate socket bases, bulb shell clearance and the centre-contact lifts for all trials.
+    Check that the paper path and its bulbs fit an A4 sheet.
     The model illustrates how removing either lamp leaves a physical interruption.
 Usage: Run make model series-bulbs or make render series-bulbs from the repository root.
 Outputs: Log checked cell and lamp measurements and save the complete circuit pose for the studio.
@@ -42,11 +43,19 @@ def _holder(d, dark, nickel, teal, white):
             abs_tol=0.00001,
         ):
             raise ValueError("Seat the AA against both terminal faces")
-        box("Polarity bar", (side * 1.7, y, 2 * radius + 0.20), (0.32, 0.06, 0.018), white, 0.005)
-    box("Positive mark", (1.7, y, 2 * radius + 0.19), (0.06, 0.32, 0.032), white, 0.005)
     length = mesh_extent(button, 0)[1] - mesh_extent(jacket, 0)[0]
     diameter = mesh_extent(jacket, 2)[1] - mesh_extent(jacket, 2)[0]
     print(f"AA envelope {length:.2f} × {diameter:.2f} cm seated.")
+    rest = d["loose_cell_y"]
+    if rest - radius <= y + d["holder_depth"] / 2 or rest + radius >= d["socket_y"] - 1.13:
+        raise ValueError("Leave the loose AA clear of its holder and the sockets")
+    for part in (jacket, button):
+        part.location.y += rest - y
+        part.location.z -= 0.2
+    for mark_y, z in ((y, 0.2), (rest, 2 * radius)):
+        for side in (-1, 1):
+            box("Polarity bar", (side * 1.7, mark_y, z), (0.32, 0.06, 0.018), white, 0.005)
+        box("Positive mark", (1.7, mark_y, z), (0.06, 0.32, 0.032), white, 0.005)
 
 
 def _lamp(d, center, orange, ivory, nickel, glass):
@@ -78,9 +87,20 @@ def _lamp(d, center, orange, ivory, nickel, glass):
     return base, contact, (tip, shell, collar, neck, globe)
 
 
+def _paper_path(d):
+    """Check that both paper bulbs fill their gaps and that each path fits on a landscape A4 sheet."""
+    piece, width, height, margin = (d[f"paper_{key}"] for key in ("bulb", "path_width", "path_height", "margin"))
+    if not isclose(5 * piece, width) or not isclose(3 * piece + 4 * d["paper_third_line"], width):
+        raise ValueError("Lines and gaps must add up to the width of the paper path")
+    if margin + width > 29.7 or margin + height > 21 or d["paper_battery"] >= width:
+        raise ValueError("The paper path must fit on A4")
+    print(f"Paper path {width:.1f} × {height:.1f} cm with {piece:.1f} cm gaps fits on A4.")
+
+
 def assemble() -> None:
     """Check all three socket states and retain the complete loop for rendering."""
     d = dimensions()
+    _paper_path(d)
     dark = material("Dark ABS", (0.024, 0.041, 0.056), (14, 14, 14), 0.004)
     teal = material("Teal AA jacket", (0.035, 0.36, 0.41), (15, 15, 15), 0.002)
     red = material("Red insulated lead", (0.73, 0.025, 0.022), (15, 15, 15), 0.002)

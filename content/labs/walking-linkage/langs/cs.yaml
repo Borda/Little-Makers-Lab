@@ -1,64 +1,65 @@
 title: Kráčející páky
-question: 🔮 Odhadni – Jak se změní krok kartonové nohy, když vyměníš jeden pásek?
+question: 🔮 Odhadni – S kterým otvorem, 7, nebo 9, dojde špička blíž k okraji papíru?
 materials:
-  - item: 📦 Karton 25 × 17 cm a karton na díly
-  - item: 📄 Čtverečkovaný papír, páska
+  - item: 📦 Vlnitý a tvrdý karton
+    detail: velikost A4
+  - item: 📄 Šablona a čtverečkovaný papír
   - item: 🔩 4 rozevírací nýty
+    detail: nožky 2 cm
 tools:
-  - item: ✂️ Nůžky a šídlo pro dospělého
-  - item: 📏 Pravítko, kružítko a úhloměr
-  - item: ✏️ Tužka a dvě barvy
+  - item: ✂️ Nůžky, 🪛 šídlo pro dospělého
+  - item: 📏 Pravítko a ✏️ tužka
+  - item: 🌈 3 ostré pastelky, 🟩 lepidlo, 🟨 páska
 steps:
-  - 🧑 Připni nohu ke kotouči a kratšímu pásku. Začni s B vpravo.
-  - Sleduj viditelnou silnou rysku. Skrz špičku znač body po 45° po celou otáčku.
-  - 🧑 Vyměň kratší pásek za delší. Začni zase s B vpravo. Změň barvu.
-  - ✅ Spoj tečky v pořadí. Změř polohy levých krajních teček od levé hrany papíru. Zapiš rozdíl.
-rows: [Rozteč pásku, Tip (cm), Poloha (cm)]
-variants: [7 cm, 9 cm, Rozdíl]
-reason: Klika posouvá jeden konec nohy. Pásek vede druhý po oblouku. Delší pásek změní oblouk i dráhu špičky. Podobná ramena vedou stěrač auta.
-help: Propíchněte značky. Pomozte s nýty a zakryjte jejich konce pod deskou. Při zaseknutí netlačte na nohu.
+  - Vystřihni díly. 🧑 Dospělý propíchne křížky. Slož nohu podle obrázků a připni ji do otvoru 7.
+  - Nastav 1 k šipce. Pastelkou udělej tečku skrz špičku nohy. Otoč na 2 a pokračuj až k 8.
+  - Vrať 1 k šipce. Narovnej nožky nýtu C, zvedni nohu a vytoč pásek za okraj podkladu. Nýt i čtvereček přesuň do otvoru 9. Připni nohu zpátky a udělej osm teček druhou barvou.
+  - ✅ Spoj tečky od 1 do 8 a zpátky k 1. Změř, jak blízko k levému okraji papíru došla každá dráha.
+rows: [Otvor, Můj tip (cm), Od okraje (cm)]
+variants: ["7", "9", Rozdíl]
+reason: Vyšel ti tip? V otvoru 9 drží pásek konec nohy níž. Noha se víc nakloní, a tak špička dojde blíž k okraji. Podobná ramena hýbou stěrači auta. Najdeš je?
+help: Díly podložte kartonem a šídlem propíchněte všechny křížky. Šídlo hned ukliďte. Nožky nýtů mohou škrábnout. Malé díly držte dál od malých dětí.
 challenges:
-  - "Vyber chodce. Obkresli krok prstem."
-  - "Porovnej šířku obou drah."
-  - "Týž pásek. Tipni bod mezi značkami. Změř odchylku."
+  teen: Kam dojde špička s otvorem 8? Zapiš tip v centimetrech a ověř ho třetí barvou.
+easier: Mladší kamarád otáčí kotoučem a hlásí čísla. Ty děláš tečky.
+next: Klika vedla nohu ve smyčce. Teď postrčí píst rovně.
 how: 🛠️ Sestav nohu
 why: 💡 Pochop krok
-test: "🧪 Nakresli něčí krok"
+test: "🧪 Nakresli krok nohy"
 improve: 🚀 Zkus víc
-gap: Rozteč pevných os
+gap: Mezi nýty v podkladu
 construction:
   - [
-      "Připrav podklad",
-      "Přilep čtverečkovaný papír na karton 25 × 17 cm. Ve výšce 12 cm od spodní hrany vyznač A 5 cm odleva a D 17 cm odleva. Změř vzdálenost AD. Máš 12 cm?",
-    ]
-  - [
-      "Vyznač osm zastávek",
-      "Přilož vystřižený papírový vzor kotouče středem na A. B namiř doprava. Prodluž všech osm rysek ven na podklad. Bez vzoru použij kružnici o poloměru 3 cm a úhloměr. Odměřuj po 45°.",
-    ]
-  - [
       "Vystřihni díly",
-      "Obkresli kotouč Ø 6 cm s B 2 cm od A. Vystřihni nohu z obdélníku 12 × 6 cm. B a C jsou 1 cm od horní hrany i od konců. Špičku označ 6 cm zleva a 5 cm shora. Na páscích 9 × 2 cm a 11 × 2 cm označ otvory 1 cm od konců.",
+      "Vybarvi nohu na šabloně. Komu patří? Nohu, pásek a kotouč nalep na tvrdý karton, třeba ze zadní strany bloku. Čtyři čtverečky nalep na vlnitý. Nech lepidlo zaschnout a všechno vystřihni.",
     ]
   - [
-      "Připrav čtyři klouby",
-      "Vystřihni čtyři podložky z kartonu. 🧑 Dospělý propíchne jejich středy i všechny značky včetně špičky. U každého spoje dej mezi díly podložku. Nýt prostrč shora. Nožky rozevři volně. Pod deskou je s dospělým přelep páskou.",
+      "Připrav podklad",
+      "Ustřihni vlnitý karton i čtverečkovaný papír na 20 × 15 cm. Přilep papír na karton. Bod A vyznač 5 cm zleva a 5 cm shora. Bod D je 12 cm vpravo od A, stejně vysoko.",
     ]
   - [
-      "Upevni kotouč a pásek",
-      "Nýtem spoj středy A. Na D upevni kratší pásek. Otoč B doprava. Na okraj kotouče přenes jen dvě silné rysky, nahoře a dole kolmo k AB. Zkus otočit kotoučem a zakývat páskem zvlášť. Drhnou? 🧑 Dospělý zkontroluje podložky a povolí příliš těsné nýty.",
+      "Udělej dírky",
+      "🧑 Dospělý propíchne šídlem křížky na dílech i body A a D. Ty pak dírky opatrně rozšiř tužkou, ať se v nich nýt lehce točí. Dírku ve špičce zvětši tak, aby jí prošel hrot pastelky.",
     ]
   - [
-      "Přidej nohu",
-      "Nech B vpravo. Srovnej silné rysky se značkami na podkladu. Pásek namiř dolů. Připoj nohu v B ke kotouči. Konec pásku přisuň k C pod nohou a spoj je nýtem. Nezapomeň na obě podložky. Špička míří pod oba čepy.",
+      "Zastrč dva nýty zespodu",
+      "Kotouč drž čísly nahoru. Do otvoru B zastrč zespodu nýt. Druhý nýt zastrč zespodu do otvoru 7 na pásku. Nožky míří nahoru. Zatím je nerozevírej.",
     ]
   - [
-      "Zkus volnou otočku",
-      "Posuň viditelnou rysku k další značce na podkladu. Když ji noha zakryje, sleduj protější rysku. Dokonči otáčku. Když se noha zarazí, netlač na ni. Vrať B doprava. Leží C pod spojnicí A a D? 🧑 S dospělým srovnej pásek dolů. Zkontroluj, že nožky nýtů B a C nedřou o papír.",
+      "Připevni kotouč a pásek",
+      "Na A polož čtvereček a na něj střed kotouče. Shora prostrč nýt. Podklad nadzvedni, vespod rozevři nožky a přelep je páskou. Stejně připevni pásek na D. Točí se kotouč i pásek lehce?",
     ]
   - [
-      "Jak vyměníš pásek",
-      "Po první dráze nech B vpravo. 🧑 S dospělým rozpoj jen C a D. Přesuň obě podložky na delší pásek. Začni v D a pak spoj C. Zakryj konce pod deskou. Ověř volnou otočku. Papírem nehýbej.",
+      "Nasaď nohu",
+      "Pásek otoč dolů. Na nýt B i na nýt v otvoru 7 navlékni čtvereček. Na oba nýty nasaď nohu, B na B a C na pásek. Nožky nahoře rozevři a přitlač. Pozor, jejich konce škrábou.",
     ]
+  - [
+      "Nakresli šipku",
+      "Otoč kotouč tak, aby nýt B ležel přesně mezi A a D. Na podklad nakresli šipku k číslu 1. Pak pomalu otoč kotouč jednou dokola proti směru hodinových ručiček. Zadrhl se? Přestaň tlačit. Vrátila se 1 k šipce?",
+    ]
+checks:
+  - [Noha míří vzhůru, "Narovnej nožky nýtu C a nohu sundej. Pásek otoč dolů a nohu nasaď znovu."]
+  - [Noha drhne o kotouč, "Netlač na ni. Chybí čtvereček? Navlékni ho mezi nohu a kotouč. Nožky rozevři volněji."]
 craft_title: Díly kráčející nohy
 craft_link: Šablona
-craft_hint: Přenes obrysy a křížky na karton. Čísla na páscích udávají rozteč otvorů. Na podklad přenes osm rysek. Na kotouč jen dvě silné, kolmo k AB.
+craft_hint: Nohu, pásek a kotouč nalep na tvrdý karton, čtverečky na vlnitý. Teprve potom je vystřihni. Křížky ukazují, kde budou dírky.

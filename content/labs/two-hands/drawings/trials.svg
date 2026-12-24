@@ -1,16 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="132" viewBox="0 0 480 132">
-  <rect x="4" y="4" width="472" height="124" rx="6" fill="#fffef8" stroke="#153449" stroke-width="4"/>
-  <path d="M4 45H476M4 87H476M240 5V127" fill="none" stroke="#bfced7" stroke-width="4" stroke-linecap="round"/>
-  <g fill="#153449">
-    <text x="28" y="35" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28">A</text>
-    <text x="28" y="76" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28">B</text>
-    <text x="28" y="118" text-anchor="middle" font-family="Noto Sans,sans-serif" font-weight="700" font-size="28">C</text>
-  </g>
-  <g fill="none" stroke-width="6">
-    <circle cx="110" cy="25" r="13" stroke="#066e69"/>
-    <circle cx="110" cy="66" r="13" stroke="#066e69"/>
-    <circle cx="110" cy="108" r="13" stroke="#066e69"/>
-    <circle cx="350" cy="66" r="13" stroke="#ac4a17"/>
-    <path d="M338 96h24v24h-24z" stroke="#ac4a17" stroke-linejoin="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" stroke-linecap="round" stroke-linejoin="round">
+  <title>A round circle, and two marked ones with a corner and with a straight side</title>
+  <rect x="2" y="2" width="476" height="96" rx="6" fill="#FFFEF8" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M160 14V86M320 14V86" fill="none" stroke="#7E93A3" stroke-width="1.8"/>
+  <path d="M54.0 50.0L54.3 43.1L56.5 36.4L60.7 30.7L66.4 26.5L73.1 24.3L80.0 24.0L86.6 25.5L92.4 28.5L97.5 32.5L101.5 37.6L104.5 43.4L106.0 50.0L105.7 56.9L103.5 63.6L99.3 69.3L93.6 73.5L86.9 75.7L80.0 76.0L73.4 74.5L67.6 71.5L62.5 67.5L58.5 62.4L55.5 56.6L54.0 50.0Z" fill="none" stroke="#1C62A4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M214 52C213 34 224 25 240 25L262 24L263 48C263 66 254 76 238 76C224 76 215 68 214 52Z" fill="none" stroke="#1C62A4" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M374 50C374 34 385 25 400 25C415 25 426 34 426 50L425 62C424 68 420 71 414 71L386 71C379 71 374 63 374 50Z" fill="none" stroke="#1C62A4" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M197.3 50.0L198.4 39.1L202.8 29.1L210.0 21.0L219.0 15.3L228.9 12.2L239.0 11.7L248.8 13.3L258.1 16.9L266.5 22.5L273.6 30.0L278.5 39.4L280.7 50.0L279.6 60.9L275.2 70.9L268.0 79.0L259.0 84.7L249.1 87.8L239.0 88.3L229.2 86.7L219.9 83.1L211.5 77.5L204.4 70.0L199.5 60.6L197.3 50.0Z" fill="none" stroke="#BC3B25" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M358.2 49.0L360.2 38.3L365.2 28.9L372.3 21.3L380.8 15.8L390.2 12.3L400.0 10.8L410.1 11.5L419.9 14.5L428.9 20.1L436.1 28.2L440.6 38.1L441.8 49.0L439.8 59.7L434.8 69.1L427.7 76.7L419.2 82.2L409.8 85.7L400.0 87.2L389.9 86.5L380.1 83.5L371.1 77.9L363.9 69.8L359.4 59.9L358.2 49.0Z" fill="none" stroke="#BC3B25" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

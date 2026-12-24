@@ -1,27 +1,32 @@
 title: Hmyzí krok
-question: 🔮 Odhadni – Na kterých třech nohách bude brouk stát rovně?
+question: 🔮 Odhadni – Brouk má šest nohou. Které tři mu stačí, aby stál?
 materials:
-  - item: 📦 Karton 10 × 6 cm
-  - item: 📄 6 papírových proužků
-    detail: 6 × 1 cm
-  - item: 🟨 Páska
+  - item: 📦 Tenký karton 10 × 6 cm
+    detail: krabička od cereálií
+  - item: 📄 Modrá a oranžová čtvrtka
+    detail: každá 6 × 3 cm
+    alternative: bílá obarvená z obou stran
+  - item: 🟨 Lepicí páska
+    detail: 6 kousků po 2 cm
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko
   - item: ✏️ Tužka
+  - item: 🌈 Pastelky
 steps:
-  - 🧑 Z kartonu vystřihni tělo. Pod každý dlouhý okraj přilep 3 nohy, jak ukazuje obrázek. Pojmenuj brouka.
-  - ↪️ Za hranou ohni každou nohu 1 cm ven, 3 cm dolů a zbytek ven jako chodidlo.
-  - Trojici A tvoří přední a zadní noha na jedné straně a prostřední na druhé. Zbylé tři jsou B. Ohni nahoru tři nohy, které zrovna netestuješ. Pusť brouka na rovný stůl.
-  - ✅ Nech dole postupně A, B a tři nohy na jedné straně. Pro každou zapiš tip a výsledek ano/ne.
-rows: [Nohy dole, Můj tip, Výsledek]
-variants: [Trojice A, Trojice B, Jedna strana]
-reason: Většina hmyzu při chůzi zvedá tři nohy a opírá se o druhé tři. Trojúhelník mezi chodidly obklopí střed těla, proto brouk nepadne. Tři nohy na jedné straně střed neobklopí.
-help: Podle potřeby přidržte karton při stříhání a pomozte s prvními ohyby.
+  - ✂️ Vystřihni tělo a šest nohou. Pojmenuj brouka.
+  - Otoč tělo očima dolů. Přilep a ohni nohy. Postav brouka.
+  - Vyber řádek tabulky. Jeho tři nohy nech dole. Ostatní ohni v koleni nahoru. Tipni si, jestli brouk ustojí.
+  - ✅ Drž tělo za oba konce, chodidla na stole. Pusť oba konce naráz a počítej do tří. Stojí? Zapiš ano, nebo ne. Vyzkoušej další řádek.
+rows: [Nohy dole, Můj tip, "Stojí?"]
+variants: [3 modré, 3 oranžové, 3 na jedné straně]
+reason: Na modrých i oranžových brouk stojí. Střed těla (+) leží uvnitř trojúhelníku z chodidel, proto tělo nemá kam přepadnout. Na jedné straně leží střed vedle chodidel, a tak ho tíha převrátí. Vyšel ti tip? Většina hmyzu chodí tak, že stojí aspoň na třech nohách. Na třech stojí i stolička.
+help: Tenký karton zvládne dítě samo. Silnější mu nastříhejte předem.
 challenges:
-  - Ukaž jeho opěrné nohy.
-  - Nakresli trojúhelník mezi chodidly A a pak B.
-  - Obnov A. Tipni a ověř, zda stojí po ohnutí jednoho chodidla dovnitř.
+  child: Změř výšku zad na šesti a pak na třech nohách. O kolik mm se liší?
+  teen: U modré trojice vyměň jednu nohu za oranžovou. Tipni si a ověř, zda stojí.
+easier: Mladší pomocník vybarví brouka a ukáže, které nohy se dotýkají stolu.
+next: Nohy dopadají ve vzoru. Přečti teď vzor zvířecích stop.
 how: 🛠️ Postav brouka
 why: 💡 Pochop oporu
 test: 🧪 Vyzkoušej rovnováhu
@@ -29,18 +34,30 @@ improve: 🚀 Vylepši krok
 gap: Počet nohou
 construction:
   - [
-      "Vystřihni tělo a nohy",
-      "🧑 S pomocí dospělého vystřihni tělo z kartonu 10 × 6 cm a šest papírových nohou 6 × 1 cm. Na pravý konec těla nakresli dvě oči.",
+      "Vystřihni tělo",
+      "Na tenký karton narýsuj obdélník 10 × 6 cm. Vybarvi ho, jak chceš. K jednomu kratšímu kraji nakresli dvě oči. Tělo vystřihni.",
     ]
   - [
-      "Rozměř každou nohu",
-      "Od stejného konce každého proužku odměř 1, 2 a 5 cm. Udělej tam čárky napříč. První dílek patří pod tělo. Poslední centimetr bude chodidlo.",
+      "Narýsuj nohy",
+      "Z každé čtvrtky připrav obdélník 6 × 3 cm. Dvěma dlouhými čarami ho rozděl na tři proužky široké 1 cm. Od kratšího kraje odměř 1, 2 a 5 cm. Udělej tam čáry napříč.",
+    ]
+  - [
+      "Rozstříhej nohy",
+      "Stříhej jen po dlouhých čarách. Máš tři modré a tři oranžové nohy. Čáry napříč jsou ohyby, ty nestříhej.",
     ]
   - [
       "Přilep nohy zespodu",
-      "Otoč tělo očima dolů. Podél obou dlouhých hran si vyznač středy nohou 1, 5 a 9 cm od levého kraje. Přilep první centimetr každé nohy až po první čárku.",
+      "Otoč tělo očima dolů. Na obou dlouhých krajích udělej značky 1, 5 a 9 cm od rohu. Na každou polož střed nohy. První čára leží na kraji těla, dlouhý kus míří ven. Barvy střídej, proti modré noze leží oranžová. Každou nohu přilep páskou.",
     ]
   - [
-      "Ohni šest chodidel",
-      "🧑 Otoč brouka očima nahoru. S dospělým nech za hranou 1 cm rovně, ohni 3 cm dolů a chodidlo ven. Opakuj u všech nohou. Na stole se musí opírat všech šest chodidel.",
+      "Ohni koleno a chodidlo",
+      "Nech tělo ležet očima dolů. Druhá čára je koleno. Tam ohni nohu nahoru. U třetí čáry ohni konec ven, to je chodidlo. Opakuj to u všech šesti nohou.",
     ]
+  - ["Postav brouka", "Otoč brouka očima nahoru a postav ho na stůl. Stolu se dotýká všech šest chodidel."]
+  - [
+      "Zvedni tři nohy",
+      "Chceš zkusit modré? Drž tělo a každou oranžovou nohu ohni v koleni nahoru. Před dalším řádkem je ohni zpátky dolů. Nakonec zkus vlastní trojici.",
+    ]
+checks:
+  - ["Jedno chodidlo visí", "Narovnej jeho ohyb. Ohni ho znovu přesně na třetí čáře."]
+  - ["Noha se podlamuje", "Narovnej ji a mezi kolenem a chodidlem ji přelep páskou. Natrženou nohu vyměň."]

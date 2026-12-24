@@ -1,13 +1,17 @@
-version: v2.1
+version: v3.0
 model: glass-with-card
 views:
-  preview: { position: [25, -40, 48], target: [-3, 3, 7], scale: 24, size: [1440, 880] }
-  lab: { position: [25, -40, 48], target: [-3, 3, 7], scale: 26, size: [1440, 770] }
+  preview: { position: [9, -44, 41], target: [-1.5, 4.5, 5], scale: 29, size: [1440, 880] }
+  lab: { position: [9, -44, 41], target: [-1.5, 4.5, 5], scale: 31, size: [1440, 770] }
 minutes: 20
 age: 7–12
+next: suction-cup
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 3 mm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

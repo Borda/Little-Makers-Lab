@@ -1,25 +1,28 @@
 title: Měřítko planet
 question: 🔮 Odhadni – Kolik Zemí se vejde do šířky Jupiteru?
 materials:
-  - item: 📄 1 list A4 a odstřižek papíru
+  - item: 📄 1 list A4
+  - item: 📄 Malý papír
+    detail: aspoň 5 × 5 cm
 tools:
-  - item: 📏 Pravítko, tužka a kružítko
-  - item: ✂️ Nůžky
+  - item: 📏 Pravítko 20 cm, tužka a kružítko
+  - item: ✂️ Nůžky a pastelky
 steps:
-  - 🧑 Uprostřed listu narýsuj Jupiter o poloměru 8,4 cm. Přes střed veď tři čáry od okraje k okraji.
-  - 🧑 Dospělý nastaví kružítko na 7,5 mm. Narýsuj a vystřihni Zemi. Vyber trasu a zapiš tři tipy.
-  - Přikládej Zemi středem na čáru, poprvé těsně k okraji. Označ druhý kraj Země a posuň ji tam. Opakuj bez mezer.
-  - ✅ Zapiš počet Zemí, které se celé vešly. Stejně zkus další čáry se stejnou Zemí. Vyšel tip?
+  - 🧑 Dospělý narýsuje kružítkem uprostřed listu Jupiter (poloměr 9 cm) a na malý papír Zemi (poloměr 8 mm). Ty je světle vybarvi.
+  - Podle pravítka veď dírkou v Jupiteru tři čáry přes celý kruh. Očísluj je. Vystřihni Zemi. Zapiš tipy.
+  - Polož Zemi dírkou na čáru 1, zevnitř těsně ke kraji Jupiteru. Hned za Zemí udělej na čáře značku.
+  - ✅ Posuň Zemi těsně za značku a udělej další. Skonči, až se celá Země nevejde. Zapiš počet značek. Změř i čáry 2 a 3.
 rows: [Čára, Můj tip, Počet Zemí]
-variants: [První, Druhá, Třetí]
-reason: Obě planety jsou nakreslené v jednom měřítku. 1 cm papíru znamená pro obě stejný počet kilometrů. Proto počet Zemí na čáře přes střed ukazuje, kolikrát je Jupiter širší. Stejně na mapě znamená 1 cm pořád stejnou vzdálenost.
-help: U stolu pomozte s kružítkem a malým výstřižkem. Drobný díl ukliďte mimo dosah batolat.
+variants: ["1", "2", "3"]
+reason: Všechny tři čáry vedou středem, proto jsou stejně dlouhé. Sedí tvé tipy? Na obou planetách znamená 1 cm asi 8 000 km, proto se vejde stejně Zemí jako přes skutečný Jupiter. I na mapě města znamená každý 1 cm stejnou vzdálenost.
+help: Narýsujte oba kruhy a kružítko zavřete. Pomozte vystřihnout Zemi. Ukliďte ji mimo dosah batolat.
 challenges:
-  - Ukaž Zemi na cestě přes Jupiter.
-  - Kolik mm zbývá po poslední celé Zemi?
-  - Tipni počet Zemí. Zkus stejnou Zemi na čáře o 4 cm vedle.
+  child: Kolik mm zbývá na každé čáře za poslední Zemí? O kolik se to liší?
+  teen: Narýsuj čáru 5 cm vedle čáry 1, stejným směrem. Tipni počet Zemí a změř ho.
+easier: Změř jen čáru 1. Každou Zemi počítej nahlas.
+next: Planety máš v měřítku. Teď nakloň Saturnův prstenec!
 how: 🛠️ Nakresli planety
 why: 💡 Pochop měřítko
 test: 🧪 Porovnej tři čáry
 improve: 🚀 Vylepši model
-gap: Průměr Jupiteru
+gap: Poloměr Jupiteru

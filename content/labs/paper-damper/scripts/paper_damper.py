@@ -1,8 +1,8 @@
 """Check the profile and clearances of a folded paper drop pad.
 
-Purpose: Model the assembled concertina and the wooden block just before release for the lab opening image.
+Purpose: Model the assembled concertina and the wooden block set on its card for the lab opening image.
 Scope: Read centimetres from out/geometry.json and place a thin continuous paper surface between two feet.
-    The cardboard distributes the block's contact across three crests. The pose describes geometry at release.
+    The cardboard distributes the block's contact across three crests. The pose shows the first trial, before any fold bends.
 Usage: Run make model paper-damper or make render paper-damper from the repository root.
 Outputs: Add the folded strip, support card, block and an indoor table to the shared Blender scene.
 Failure: Raise an error when the folds, supporting surfaces or release positions fail a dimensional check.
@@ -34,7 +34,7 @@ def _paper(profile, width, thickness):
 
 
 def assemble() -> None:
-    """Check all release gaps above the card and keep the middle pose in the render."""
+    """Check all release gaps above the card and rest the block on the card in the render."""
     d = dimensions()
     panels, panel_length, span = d["panels"], d["panel_length"], d["accordion_span"]
     width, thickness = d["paper_width"], d["paper_thickness"]
@@ -70,12 +70,14 @@ def assemble() -> None:
     board_top = board.location.z + max(corner[2] for corner in board.bound_box)
     block = box("Wooden block", (0, 0, size / 2), (size, size, size), wood, 0.07)
     block_base = min(corner[2] for corner in block.bound_box)
-    for height in d["drop_heights"]:
-        block.location.z = board_top + height + size / 2
-        if not isclose(block.location.z + block_base - board_top, height, abs_tol=0.00001):
-            raise ValueError(f"Drop height {height:g} cm does not match the assembled gap")
-        print(f"Drop fit verified: {height:g} cm above the card, original fold rise {rise:.3f} cm")
-    block.location.z = board_top + d["drop_heights"][1] + size / 2
+    for height in d["release_heights"]:
+        block.location.z = height + size / 2
+        gap = block.location.z + block_base - board_top
+        if not isclose(gap, height - board_top, abs_tol=0.00001) or gap < size:
+            raise ValueError(f"Release height {height:g} cm leaves no clear drop above the card")
+        print(f"Drop fit verified: {height:g} cm above the table, {gap:.3f} cm above the card at {board_top:.3f} cm")
+    # The first trial sets the block down, so nothing hangs in the opening image.
+    block.location.z = board_top + size / 2
 
     stone = material("Pale blue worktop", (0.62, 0.73, 0.80), (8, 8, 11), 0.009)
     box("Table", (0, 0, -0.5), (80, 65, 1), stone, 0.07)

@@ -39,11 +39,13 @@ def _stone(size, base, finish):
     return rock
 
 
-def _leaf(name, location, angle, finish, vein):
+def _leaf(name, location, angle, finish, vein, length):
     """Shape one curled leaf piece with a contrasting main vein."""
     # The tips occupy both ends, with the two edges lifted away from the water.
     mesh = bpy.data.meshes.new(name)
-    mesh.from_pydata([(-0.74, 0, 0), (0.03, -0.46, 0.14), (0.74, 0, 0.04), (0.14, 0.43, 0.12)], [], [(0, 1, 2, 3)])
+    s = length / 1.48
+    outline = [(-0.74, 0, 0), (0.03, -0.46, 0.14), (0.74, 0, 0.04), (0.14, 0.43, 0.12)]
+    mesh.from_pydata([(s * x, s * y, z) for x, y, z in outline], [], [(0, 1, 2, 3)])
     mesh.update()
     leaf = bpy.data.objects.new(name, mesh)
     bpy.context.collection.objects.link(leaf)
@@ -51,7 +53,7 @@ def _leaf(name, location, angle, finish, vein):
     leaf.rotation_euler.z = angle
     leaf.data.materials.append(finish)
     leaf.modifiers.new("Leaf thickness", "SOLIDIFY").thickness = 0.026
-    line = box("Leaf vein", (0, 0, 0.073), (1.21, 0.027, 0.017), vein, 0.006)
+    line = box("Leaf vein", (0, 0, 0.073), (1.21 * s, 0.027 * s, 0.017), vein, 0.006)
     line.parent = leaf
     return leaf
 
@@ -100,7 +102,7 @@ def assemble() -> None:
     granite = material("Weathered silvery granite", (0.40, 0.41, 0.36), (13, 13, 13), 0.09, 0.65)
     leaf_finish = material("Dry amber leaf", (0.86, 0.40, 0.075), (9, 9, 9), 0.02, 0.61)
     vein = material("Leaf vein", (0.27, 0.12, 0.035), (2, 2, 2), 0.001)
-    cup_finish = material("Terracotta plastic cup", (0.58, 0.16, 0.071), (5, 5, 5), 0.001, 0.24)
+    cup_finish = material("Blue plastic cup", (0.10, 0.36, 0.78), (5, 5, 5), 0.001, 0.24)
     corner = 2.5
     tray = molded_basin(length, width, base, rim, height, corner, plastic)
 
@@ -116,9 +118,9 @@ def assemble() -> None:
     shallow_fill(length, width, base, depth, corner, water)
 
     markers = [
-        _leaf(name, (*position, level + 0.013), angle, leaf_finish, vein)
+        _leaf(name, (*position, level + 0.013), angle, leaf_finish, vein, d["leaf_length"])
         for name, position, angle in zip(
-            ("Leaf A", "Leaf B", "Leaf C"), d["marker_positions"], (0.38, -0.42, 0.78), strict=True
+            ("Leaf A", "Leaf B", "Leaf C"), d["marker_positions"], (0.18, -0.2, 0.3), strict=True
         )
     ]
     first, beside, behind = [_bounds(leaf) for leaf in markers]

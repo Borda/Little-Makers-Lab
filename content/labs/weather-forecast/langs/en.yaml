@@ -1,26 +1,27 @@
 title: Forecast contest
-question: 🔮 Predict – Which forecast is within 2 °C of the reading most often?
+question: 🔮 Predict – Which forecast will most often be close to the reading?
 materials:
-  - item: 📄 1 paper strip
-    detail: covers one row
+  - item: 📄 1 sheet from a note block
+    detail: 9 × 9 cm
 tools:
   - item: ✏️ 1 pencil
     alternative: coloured pencil
 steps:
-  - Fold the strip. Cover the bottom row with each day’s high.
-  - Pick a favourite. Guess 0 to 3 points for each forecast, A, B and C.
-  - Uncover the readings. In each column, find each forecast’s difference from the reading.
-  - ✅ Score 1 point for each gap of 2 °C or less. Total each forecast’s points for 3 days.
-rows: [Forecast, Guess, Score out of 3]
+  - Smooth the strip over the thermometer row to hide every number. A, B and C are practice forecasts.
+  - Close means 0, 1 or 2 °C from the reading. How often will each forecast be close? Write 0 to 3 for each under My guess.
+  - Slide the strip towards day 7 until one reading shows. Count the degrees from it to A, then B and C.
+  - ✅ Is a forecast close? Give it a stroke under Score. Uncover the next day. At the end add up the strokes. Was your guess right?
+rows: [Forecast, My guess, Score out of 3]
 variants: [A, B, C]
-reason: A forecast guesses tomorrow and the reading shows what happened. Compare them for the same day and place. Which won?
-help: Help with the first difference. Subtract the smaller number.
+reason: A computer works out a phone forecast from today’s readings. The air changes and a small error can grow, so a forecast sometimes misses. One hit can be luck, so you add three days.
+help: Before the child sees the page, fold the note three times into a long strip and cover the thermometer row.
 challenges:
-  - Announce your favourite's first point.
-  - Where is the biggest error in °C?
-  - Guess and score without day two.
+  child: Find A’s biggest error and B’s biggest error. How many °C apart are they?
+  teen: Give a point only for 0 or 1 °C. Write a new guess by the old one. Rescore.
+easier: Pick one forecast and count points for that one only.
+next: You know the temperature. Now, how cloudy is it?
 how: 🛠️ Hide the readings
 why: 💡 Understand the score
 test: 🧪 Compare forecasts
 improve: 🚀 Improve the scoring
-gap: Daily high temperatures
+gap: Highest temperature of the day in

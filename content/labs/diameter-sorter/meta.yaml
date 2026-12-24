@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: diameter-sorter
 views:
   preview: { position: [-7, -61, 43], target: [0, -4, 5], scale: 50, size: [1440, 880] }
   lab: { position: [-4, -60, 42], target: [0, -4, 5], scale: 54, size: [1440, 720] }
-minutes: 30
+minutes: 40
 age: 7–12
+next: magnetic-sorter
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 6 / 8 / 10 cm
 comparison: drawings/diameters.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

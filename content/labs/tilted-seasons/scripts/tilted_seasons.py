@@ -1,25 +1,26 @@
-"""Build the tilted ball seat and cool LED setup for the seasons card.
+"""Build the tilted ball seat, its paper with an arrow and the LED torch for the seasons card.
 
 Purpose: Check the chosen ball, modelling-clay ring and light geometry for three positions at one orbital radius.
 Scope: Read centimetres from out/geometry.json and place marked pole patches on a smooth sphere. The angle of
     incidence is evaluated against an ideal point at the lens centre and excludes reflection and room light.
 Usage: Run make model tilted-seasons or make render tilted-seasons from the repository root.
-Outputs: Populate the Blender scene for position A and print the verified dimensions and incidence for A, B and C.
+Outputs: Populate the Blender scene for position A before the test, with the torch still off, and print the verified dimensions and incidence for A, B and C.
 Failure: Raise ValueError if the ring or beam height misses the ball or a position fails its illumination check.
 Used by: tools/studio.py in the isolated lab directory prepared by tools/build.py.
 """
 
-from math import cos, isclose, pi, radians, sin, sqrt, tau
+from math import atan2, cos, isclose, pi, radians, sin, sqrt, tau
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 
-def _ring(opening, wall, height):
+def _ring(opening, wall, height, base):
     """Make a low clay ring whose inner upper rim supports the ball."""
     clay = material("Terracotta clay", (0.66, 0.125, 0.058), (10, 10, 10), 0.015)
     profile = [(opening, height), (opening + wall, height), (opening + wall, 0), (opening, 0)]
+    profile = [(r, base + z) for r, z in profile]
     vertices, faces = [], []
     for i in range(96):
         theta = tau * i / 96
@@ -68,13 +69,34 @@ def _torch(d, height):
         for face in part.data.polygons:
             face.use_smooth = len(face.vertices) == 4
     box("On switch", (distance + 4, 0, height + radius), (1.3, 0.8, 0.35), slate, 0.13)
-    bpy.ops.object.light_add(type="SPOT", location=(distance - 0.025, 0, height), rotation=(0, pi / 2, 0))
-    lamp = bpy.context.object.data
-    lamp.energy = 20000
-    lamp.spot_size = radians(64)
-    lamp.spot_blend = 0.5
-    lamp.shadow_soft_size = 0.05
     return bpy.data.objects["LED lens"]
+
+
+def _card(d):
+    """Lay the stiff paper under the ring with an arrow towards the tilt of N."""
+    paper = material("White paper", (0.86, 0.86, 0.82), (8, 8, 8), 0.002)
+    ink = material("Black ink paper", (0.02, 0.05, 0.09), (8, 8, 8), 0)
+    thick = d["card_thickness"]
+    box("Stiff paper", (0, 0, thick / 2), (d["card_length"], d["card_width"], thick), paper, 0.01)
+    box("Arrow shaft", (4.8, 0, thick), (2.6, 0.24, 0.02), ink, 0.005)
+    for side in (1, -1):
+        head = box("Arrow head", (5.75, 0.32 * side, thick), (1, 0.24, 0.02), ink, 0.005)
+        head.rotation_euler.z = -side * pi / 4
+
+
+def _letter(value, centre, radius, normal):
+    """Write a letter on the tape at the pole that the normal points to."""
+    across = (Vector((normal.z, 0, -normal.x)) + Vector((0, 1, 0))).normalized()
+    bpy.ops.object.text_add()
+    letter = bpy.context.object
+    letter.name = f"Letter {value}"
+    letter.data.body = value
+    letter.data.size = 2
+    letter.data.offset = 0.03
+    letter.data.align_x = letter.data.align_y = "CENTER"
+    letter.data.materials.append(material("Black ink paper", (0.02, 0.05, 0.09), (8, 8, 8), 0))
+    turn = Matrix((across, normal.cross(across), normal)).transposed().to_4x4()
+    letter.matrix_world = Matrix.Translation(centre + normal * (radius + 0.03)) @ turn
 
 
 def assemble() -> None:
@@ -84,24 +106,28 @@ def assemble() -> None:
     distance, angle = d["distance"], radians(d["tilt_degrees"])
     if not 0 < opening < radius < distance or not 0 < angle < pi / 2:
         raise ValueError("Check the seat, ball-to-lens distance and pole tilt")
-    height = d["ring_height"] + sqrt(radius**2 - opening**2)
-    ring = _ring(opening, d["ring_wall"], d["ring_height"])
+    height = d["card_thickness"] + d["ring_height"] + sqrt(radius**2 - opening**2)
+    ring = _ring(opening, d["ring_wall"], d["ring_height"], d["card_thickness"])
+    _card(d)
     lens = _torch(d, height)
     bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=96, radius=radius, location=(0, 0, height))
     ball = bpy.context.object
     ball.name = "Foam ball with two polar tape patches"
     for name, color in [
-        ("Pale lagoon foam", (0.24, 0.70, 0.73)),
-        ("North pole tape", (1.0, 0.68, 0.065)),
-        ("South pole tape", (0.63, 0.31, 0.65)),
+        ("Pale blue foam", (0.50, 0.76, 0.80)),
+        ("North pole tape", (1.0, 0.58, 0.07)),
+        ("South pole tape", (1.0, 0.58, 0.07)),
     ]:
         ball.data.materials.append(material(name, color, (14, 14, 14), 0.016))
     north = Vector((sin(angle), 0, cos(angle)))
+    patch_edge = cos(atan2(d["tape_width"] / 2, radius))
     for face in ball.data.polygons:
         face.use_smooth = True
         alignment = face.center.normalized().dot(north)
-        if abs(alignment) > 0.985:
+        if abs(alignment) > patch_edge:
             face.material_index = 1 if alignment > 0 else 2
+    for value, side in (("N", 1), ("S", -1)):
+        _letter(value, ball.location, radius, side * north)
     bpy.context.view_layer.update()
     mesh_points = [ball.matrix_world @ v.co for v in ball.data.vertices]
     bottom = min(v.z for v in mesh_points)
@@ -130,8 +156,8 @@ def assemble() -> None:
         if [value > 0 for value in incidence] != expected:
             raise ValueError(f"{station}: unexpected incidence at the marked poles")
         print(f"{station}: projected light distance at N and S: {incidence[0]:.2f}, {incidence[1]:.2f} cm")
-    table = material("Indigo worktop", (0.066, 0.097, 0.17), (8, 8, 8), 0.01)
+    table = material("Pale birch wood", (0.78, 0.62, 0.44), (8, 8, 8), 0.01)
     box("Table", (12, 0, -1), (200, 150, 2), table, 0.15)
     target = Vector((14, 0, 4))
-    light((10, -26, 31), target, 6200, 30)
-    light((34, 24, 25), target, 3300, 24)
+    light((10, -26, 31), target, 12000, 30)
+    light((34, 24, 25), target, 7000, 24)

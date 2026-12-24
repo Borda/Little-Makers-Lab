@@ -1,26 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="81" viewBox="0 0 300 81">
-  <defs>
-    <g id="comb" stroke-linecap="round">
-      <path d="M-29 -17v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15m5-15v15" stroke="#813E2D" stroke-width="3.3"/>
-      <rect x="-31" y="-23" width="64" height="8" rx="3" fill="#FF8739" stroke="#813E2D" stroke-width="1.7"/>
-    </g>
-    <g id="setup" stroke="#153449" stroke-width="1.5">
-      <rect x="5" y="53" width="91" height="5" rx="2" fill="#387986"/>
-      <path d="M55 53l2-4h9l2 4Z" fill="white"/>
-      <path d="M8 53V13h15v40Z" fill="#FFDC93"/>
-      <path d="M14 23h9m-9 10h9m-9 10h9"/>
-    </g>
-  </defs>
-  <use xlink:href="#setup"/>
-  <use xlink:href="#setup" x="100"/>
-  <use xlink:href="#setup" x="200"/>
-  <use xlink:href="#comb" x="60" y="24"/>
-  <use xlink:href="#comb" x="160" y="34"/>
-  <use xlink:href="#comb" x="260" y="44"/>
-  <path d="M22 23h70m30 10h70m30 10h70" stroke="#1C62A4" stroke-width="1.8" stroke-dasharray="3 3"/>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" x="50" y="77" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">3 cm</text>
-    <text text-anchor="middle" x="150" y="77" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">2 cm</text>
-    <text text-anchor="middle" x="250" y="77" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">1 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 73" stroke-linecap="round" stroke-linejoin="round">
+  <title>The same comb pulls weakly from 3 cm and more strongly from 2 cm</title>
+  <rect x="4" y="58" width="140" height="15" rx="0" fill="#B9CDD5"/>
+  <path d="M12 9.0V34M20 9.0V34M28 9.0V34M36 9.0V34M44 9.0V34M52 9.0V34M60 9.0V34M68 9.0V34M76 9.0V34M84 9.0V34" fill="none" stroke="#0B5A55" stroke-width="3.4"/>
+  <path d="M6 2.0H90q-5 2 0 4.5t0 4.5H6q5 -2 0 -4.5t0 -4.5Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M43.5 66.0L44.9 62.0L48.5 62.6L51.6 61.5L52.5 65.5L48.5 66.7Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M48 62L48 49M45.18 53.13L48 49L50.82 53.13" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <g data-role="dimension">
+    <path d="M92 36L92 66M96 36L88 36M96 66L88 66" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="121" y="58" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">3 cm</text>
+  </g>
+  <rect x="156" y="58" width="140" height="15" rx="0" fill="#B9CDD5"/>
+  <path d="M164 19.0V44M172 19.0V44M180 19.0V44M188 19.0V44M196 19.0V44M204 19.0V44M212 19.0V44M220 19.0V44M228 19.0V44M236 19.0V44" fill="none" stroke="#0B5A55" stroke-width="3.4"/>
+  <path d="M158 12.0H242q-5 2 0 4.5t0 4.5H158q5 -2 0 -4.5t0 -4.5Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M195.5 66.0L196.8 62.0L200.4 62.6L203.6 61.5L204.5 65.5L200.4 66.7Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M188 66L188 50M185.2 54.13L188 50L190.8 54.13" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <path d="M200 62L200 49M197.2 53.13L200 49L202.8 53.13" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <path d="M212 66L212 50M209.2 54.13L212 50L214.8 54.13" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <g data-role="dimension">
+    <path d="M244 46L244 66M248 46L240 46M248 66L240 66" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="273" y="63" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">2 cm</text>
   </g>
 </svg>

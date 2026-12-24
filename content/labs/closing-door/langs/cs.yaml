@@ -1,53 +1,66 @@
 title: Samočinné zavírání dvířek
-question: 🔮 Odhadni – Pomůže víc mincí?
+question: 🔮 Odhadni – Kolik mincí v sáčku zavře dvířka s nákladem?
 materials:
   - item: 📦 Krabice s víkem
     detail: asi 25 × 15 × 15 cm
-  - item: 📦 Karton
-    detail: dvířka 8 × 6 cm, lišty, zarážky
-  - item: 🟨 Páska a 🧶 provázek 25 cm
-  - item: 🛍️ Sáček z papíru, 6 stejných mincí
+  - item: 📄 Šablona na A4 a tenký karton 8 × 6 cm
+  - item: 🥤 2 rovná brčka
+    detail: 20 cm
+  - item: 🧶 Provázek 23 cm a páska
 tools:
-  - item: ✂️ Nůžky a 📏 pravítko
+  - item: ✂️ Nůžky a lepidlo
+  - item: 📏 Pravítko a tužka
   - item: 🖊️ Kulatý fix
-  - item: ⏳ Stopky
-    alternative: zpomalené video
-  - item: 🧣 Hadřík
+    detail: asi 12 cm
+  - item: 🪙 12 stejných mincí
+    alternative: podložky
 steps:
-  - 🧑 Popros dospělého o dvířka, lišty, zarážky a otvor 5 × 4 cm uprostřed víka.
-  - "Přilep lišty a zarážky. Zakryjí dvířka otvor? Označ polohu otevření. Vyber, co dvířka schovají."
-  - Přilep fix za konce k hraně. Na rysce spoj dvířka a sáček provázkem přes fix. Zavři rukou. Je sáček nad hadříkem?
-  - ✅ Pusť z rysky bez postrčení. Čas do zakrytí změř ve zpomaleném videu nebo stopkami. Zkus 2, 4 a 6 mincí. Uvázne? Zapiš „–“.
-rows: [Mince, Můj tip (s), Čas (s)]
-variants: [2, 4, 6]
-reason: Padající sáček táhne za provázek. Těžší sáček snáz překoná tření.
-help: Řežte karton a hlídejte mince i provázek. Klouže-li krabice, zastavte.
+  - "Vystřihni šablonu. Plán nalep na víko. 🧑 Dospělý vyřízne otvor."
+  - Přilep brčka na plán. Kloužou mezi nimi dvířka?
+  - Přilep fix. Veď provázek od dvířek přes fix k sáčku.
+  - "Zapiš do tabulky tři tipy. Začni s prázdnými dvířky. Drž je prstem u čáry. ✅ Vlož minci do sáčku a zvedni prst. Otvor nezmizel? Vrať dvířka k čáře a přidej minci. Zapiš počet v sáčku, vysyp ho a zkus další náklad."
+rows: [Na dvířkách, Můj tip, V sáčku]
+variants: [0, 2, 4]
+reason: Sáček táhne za provázek. Dvířka se rozjedou, až tah přemůže tření. Náklad je tlačí k plánu, a tak tření zesílí. Proto i plnou bednu odsuneš hůř než prázdnou. Vyšel ti tip?
+help: Vyřízněte otvor. Mince a provázek držte dál od batolat. Klouže-li krabice, zastavte.
 challenges:
-  - "Ohlas „zavřeno“, jakmile otvor zmizí. Když uvázne, zůstaň u zápisu „–“."
-  - "O kolik se liší dva časy se stejnými mincemi?"
-  - "Tipni čas se 3 mincemi. Třikrát ze stejné rysky a porovnej se 2 mincemi."
+  child: "Dvířka se 2 mincemi zavři třikrát, sáček vždy vysyp. O kolik se počty liší?"
+  teen: "Přilep na dvířka 6 mincí. Tipni podle tabulky počet v sáčku a ověř ho."
+easier: Mladší pomocník vkládá mince do sáčku a hlásí „zavřeno“.
+next: Sáček zavřel dvířka. Teď spusť řetěz jednou kostkou.
 how: 🛠️ Sestav dvířka
 why: 💡 Sleduj tah provázku
-test: 🧪 Změř čas zavírání
-improve: 🚀 Vylaď zavírání
-gap: Mince v sáčku
+test: 🧪 Spočítej mince
+improve: 🚀 Přidej náklad
+gap: Mince na dvířkách
 construction:
   - [
-      "Připrav díly",
-      "🧑 Dospělý vyřízne uprostřed víka otvor 5 × 4 cm a vystřihne dvířka 8 × 6 cm, dvě lišty 17,5 × 0,9 cm a dvě zarážky 0,5 × 1,8 cm. Díly můžeš obkreslit ze šablony.",
+      "Vystřihni plán a díly",
+      "Ze šablony vystřihni plán 18 × 8 cm a papír na sáček 8 × 5 cm. Dvířka 8 × 6 cm nalep na tenký karton a vystřihni. Bez tiskárny díly narýsuj podle obrázku. Čára startu je 1 cm od jednoho konce plánu, čára zarážek 2 cm od druhého.",
     ]
   - [
-      "Vytvoř drážku",
-      "Zakryj otvor dvířky přesně uprostřed. Od levé hrany víka přilep podél dvířek dvě lišty. Po obou stranách nech mezi lištou a dvířky mezeru 2 mm. Před zavěšením sáčku posuň dvířka tam a zpět. 💡 Drhnou? Uvolni křivou lištu. Srovnej mezeru u obou konců a lištu znovu přilep.",
+      "Připrav víko",
+      "Celý plán nalep doprostřed šířky víka. Konec s čárou startu srovnej s kratší hranou víka. 🧑 Dospělý vyřízne skrz plán i víko otvor 5 × 4 cm. Vrať víko na krabici.",
     ]
   - [
-      "Označ otevření",
-      "Na víko přilep zarážky těsně vedle pravých rohů zavřených dvířek. Mezi nimi nech místo na provázek. Odsuň dvířka doleva o 7,6 cm a označ polohu levé hrany. Je otvor celý vidět?",
+      "Přilep brčka a zarážky",
+      "Z každého brčka odstřihni 2 cm. Dlouhé kusy polož na plán podél dlouhých okrajů a přilep je z vnější strany. Krátké kusy přilep za čáru zarážek. Uprostřed mezi nimi nech mezeru na provázek. 💡 Drhnou dvířka? Srovnej brčka, ať jsou všude stejně daleko od sebe.",
     ]
   - [
-      "Zavěs sáček",
-      "Přilep konce fixu k pravé hraně víka. Doprostřed pravé hrany dvířek přilep provázek. Veď ho přes fix. Otevři dvířka na rysku. Těsně pod fix přivaž prázdný sáček vysoký 4 cm. Dole rozlož hadřík. Rukou zavři dvířka až k zarážkám. 💡 Sáček se dotýká hadříku? Zkrať provázek a znovu zkus celý pohyb bez mincí.",
+      "Slož sáček",
+      "Papír 8 × 5 cm přelož napůl. Ohyb je dole, nahoře zůstane otvor. Oba boky přelep páskou. Sáček je vysoký 4 cm. Ustřihni 23 cm provázku.",
     ]
-craft_title: Dvířka, lišty a zarážky
+  - [
+      "Spoj dvířka se sáčkem",
+      "Konce fixu přilep ke kratší hraně víka, naproti čáře startu. Zadní hranu dvířek polož na čáru. Přilep 2 cm provázku na dvířka, doprostřed hrany u otvoru. Veď ho mezi zarážkami a přes fix. Poslední 2 cm přilep na sáček ze strany u krabice.",
+    ]
+  - [
+      "Vyzkoušej cestu",
+      "Prázdný sáček nech viset. Rukou posuň dvířka k zarážkám. Zmizel celý otvor? Visí sáček nad stolem? Vrať dvířka k čáře. 💡 Při pokusu polož mince na dvířka po dvou vedle sebe a přelep je páskou.",
+    ]
+checks:
+  - ["Dvířka se zkřížila", "Provázek táhne za kraj. Přilep ho přesně doprostřed hrany dvířek."]
+  - ["Sáček už leží na stole", "Provázek je moc dlouhý. Odlep sáček a přilep ho na provázek výš."]
+craft_title: Plán, dvířka a sáček
 craft_link: Šablona
-craft_hint: Dospělý vyřízne díly podle obrysů. Ryska na dvířkách patří provázku. Modré proužky polož mezi dvířka a lišty. Po přilepení lišt je vyndej. Drhnou dvířka? Bez sáčku prověř mezery na obou koncích.
+craft_hint: Vystřihni bílý plán, žlutá dvířka a modrý sáček po obrysu. Ryska na dvířkách patří provázku. Zelená místa patří brčkům a zarážkám. Otvor v plánu nestříhej, vyřízne ho dospělý i s víkem.

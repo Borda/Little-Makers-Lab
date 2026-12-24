@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: paper-fatigue
 views:
-  preview: { position: [-8, -20, 61], target: [0, 0, 1.1], lens: 73, size: [1440, 880] }
-  lab: { position: [-8, -20, 61], target: [0, 0, 1.1], lens: 73, size: [1440, 760] }
-minutes: 20
+  preview: { position: [-3.5, -20, 61], target: [0, 0, 1.1], lens: 73, size: [1440, 880] }
+  lab: { position: [-3.5, -20, 61], target: [0, 0, 1.1], lens: 65, size: [1440, 590] }
+minutes: 25
 age: 7–12
+next: foil-tear
 difficulty: easy
 verification: geometry
 layout: card

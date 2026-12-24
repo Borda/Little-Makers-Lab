@@ -7,19 +7,19 @@ Scope: Read the prepared dimensions in out/geometry.json. Make pierced cardboard
     for each fit check. No forces or deformations are simulated. The drum spine is checked for the narrowest
     and widest roll and hidden from the opening render. Its tilt limit assumes foam that does not squash.
 Usage: Run make model spine-model or make render spine-model at the repository root.
-Outputs: Fill the shared studio with the five-insert starting stack, cord and desk. Print fit for all three variants.
+Outputs: Fill the shared studio with the five-insert starting stack, cord, clothes pegs and desk. Print fit for all three variants.
     Print the rolls needed, the drum stack lengths, the band overlap, the foam margin and the cord reserve.
 Failure: Raise ValueError for invalid sizes or a mesh that does not match the assembled dimensions.
-    Raise ValueError if a roll gives too few rings, a foam insert overhangs a lid or the knotted cord is too short.
+    Raise ValueError if a roll gives too few rings, a foam insert overhangs a lid or a cord is too short for the pegs.
 Used by: The shared studio for the illustrated standalone lab and chapter openings.
 """
 
 from itertools import pairwise
-from math import asin, ceil, cos, degrees, floor, hypot, pi, sin
+from math import asin, ceil, cos, degrees, floor, hypot, pi, radians, sin
 
 import bpy
 from geometry import check_length, check_marking_band, mesh_bounds, mesh_object
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 
@@ -101,7 +101,31 @@ def _cord(length, stack, height, radius):
         vertex.co = (*point, 1)
     obj = bpy.data.objects.new("Cotton cord", curve)
     bpy.context.collection.objects.link(obj)
-    curve.materials.append(material("Blue cotton", (0.024, 0.33, 0.45), (24, 24, 50), 0.015))
+    curve.materials.append(material("Purple cotton", (0.14, 0.05, 0.30), (24, 24, 50), 0.015))
+
+
+def _peg(d: dict, side: int, face: float, height: float) -> None:
+    """Clamp a clothes peg on the cord beside an end card, with its handles sloping back to the desk."""
+    length, width, thick = d["peg_length"], d["peg_width"], 0.5
+    wood = material("Birch wood", (0.67, 0.40, 0.19), (1.2, 10, 10), 0.006)
+    steel = material("Peg spring steel", (0.45, 0.49, 0.52), (30, 30, 30), 0.004, 0.3)
+    parts = []
+    for jaw in (-1, 1):
+        leg = box("Clothes peg leg", (0, 0, 0), (length, thick, width), wood, 0.12)
+        leg.matrix_world = Matrix.Translation((0, jaw * thick / 2, 0)) @ Matrix.Rotation(jaw * radians(5), 4, "Z")
+        leg.matrix_world @= Matrix.Translation((length / 2, 0, 0))
+        parts.append(leg)
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.42, depth=width + 0.12, location=(length * 0.42, 0, 0), vertices=48)
+    spring = bpy.context.object
+    spring.name = "Clothes peg spring"
+    spring.data.materials.append(steel)
+    parts.append(spring)
+    bpy.context.view_layer.update()
+    slope = asin((height - width / 2) / length)
+    heading = radians(62 if side > 0 else 128)
+    place = Matrix.Translation((side * (face + 0.55), -0.1, height)) @ Matrix.Rotation(heading, 4, "Z")
+    for part in parts:
+        part.matrix_world = place @ Matrix.Rotation(slope, 4, "Y") @ part.matrix_world
 
 
 def _tube(name: str, start: float, length: float, ring: tuple, finish: bpy.types.Material) -> bpy.types.Object:
@@ -229,15 +253,15 @@ def _drum_spines(d: dict, finishes: tuple) -> None:
         finishes: Materials for the roll, the lids and the foam.
 
     Raises:
-        ValueError: If a foam insert overhangs a lid or the knotted cord cannot open a gap for an insert.
+        ValueError: If a foam insert overhangs a lid or the pegged cord cannot open a gap for an insert.
 
     Examples:
         >>> _drum_spines(d, (roll, cream, foam))  # doctest: +SKIP
     """
     per_roll, rolls = _roll_supply(d)
     foam_half, gap = d["foam_width"] / 2, d["foam_thickness"]
-    # Each knot takes a short length of cord at both ends, and the rest must hold every layer plus one open gap.
-    threaded = d["drum_cord"] - 2 * d["knot_reserve"]
+    # Each peg takes a short length of cord at both ends, and the rest must hold every layer plus one open gap.
+    threaded = d["drum_cord"] - 2 * d["end_reserve"]
     for diameter in d["roll_diameters"]:
         # A square insert turned on the cord reaches its corner, so compare the half diagonal with the lid radius.
         margin = diameter / 2 - hypot(foam_half, foam_half)
@@ -252,7 +276,7 @@ def _drum_spines(d: dict, finishes: tuple) -> None:
                 bpy.data.objects.remove(part, do_unlink=True)
         spare = threaded - lengths[-1]
         if spare < d["clip_gap"]:
-            raise ValueError("Leave enough knotted cord to slide two drums apart and clip in a foam insert")
+            raise ValueError("Leave enough cord between the pegs to slide two drums apart and clip in a foam insert")
         print(
             f"Drum spine, {diameter} cm roll: stacks {' / '.join(f'{x:.2f}' for x in lengths)} cm, "
             f"band overlap {overlap:.2f} cm, foam margin {margin:.2f} cm, {spare:.2f} cm threaded cord to spare, "
@@ -302,6 +326,13 @@ def assemble() -> None:
                 bpy.data.objects.remove(part, do_unlink=True)
 
     _cord(d["cord_length"], length, height, radius)
+    # The first peg leaves the rest of the cord for the longest stack, the second peg and an open gap.
+    spare = d["cord_length"] - d["peg_tail"] - length - d["peg_width"]
+    if spare < d["foam_thickness"] + 1 or not 0 < d["foam_slit"] <= foam_width / 2:
+        raise ValueError("Leave cord to open a gap, and end the foam slit at the cord")
+    print(f"Pegs: {spare:.2f} cm of cord to spare beyond five inserts and both pegs")
+    for side in (-1, 1):
+        _peg(d, side, length / 2, height)
     # The optional drum spine shares the foam and the stop rule, so it is measured here and kept out of the opening.
     roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
     cream = material("Cream cereal carton", (0.82, 0.70, 0.49), (22, 22, 22), 0.011)

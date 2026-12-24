@@ -67,7 +67,10 @@ def assemble() -> None:
     sheet = box("Direction card", (x, 0, paper_height / 2), d["paper_size"], paper, 0)
     thread = box("Thread", (x, 0, (height + magnet_top) / 2), (0.039, 0.039, thread_length), ink, 0)
     box("Thread fixing at ruler", (x, 0, height - 0.01), (0.95, 1.05, 0.022), tape, 0.02)
-    box("Thread fixing at magnet", (x, 0, magnet_top + 0.012), (1.1, magnet_y, 0.024), tape, 0.02)
+    box("Thread fixing at magnet", (x - 0.75, 0, magnet_top + 0.012), (1.5, magnet_y, 0.024), tape, 0.02)
+    for side in (-1, 1):
+        edge = x + side * d["paper_size"][0] / 2
+        box("Sheet fixing at table", (edge, 0, paper_height + 0.012), (1.6, 1.4, 0.024), tape, 0.02)
     z = magnet_top - magnet_z / 2
     halves = [
         box("North end", (x, 0, z), (magnet_x / 2, magnet_y, magnet_z), red, 0.10),

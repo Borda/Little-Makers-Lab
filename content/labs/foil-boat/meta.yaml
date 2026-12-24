@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: foil-boat
 views:
   preview: { position: [-11, -32, 23], target: [0, 0, 3.8], lens: 76, size: [1440, 880] }
-  lab: { position: [-11, -32, 22], target: [0, 0, 3.8], lens: 79, size: [1440, 760] }
-minutes: 25
+  lab: { position: [-11, -32, 22], target: [0, 0, 3.8], lens: 79, size: [1440, 712] }
+minutes: 35
 age: 7–12
+next: overflow-cup
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 cm
 comparison: drawings/bases.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

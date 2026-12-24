@@ -1,49 +1,70 @@
 title: Dropper submarine
-question: 🔮 Predict – Where will the diver go when you squeeze the bottle and let go?
+question: 🔮 Predict – Where will the submarine go when you squeeze the bottle and release it?
 materials:
   - item: 🧴 Soft plastic dropper
     detail: fits through the neck
-  - item: 🔩 Nut for the stem
+  - item: ⚙️ Nut for the stem
     detail: must fit snugly
-  - item: 💧 Cold tap water
+  - item: 💧 Cold tap water and 🧾 paper towels
 tools:
-  - item: 🧴 Flexible clear PET bottle
+  - item: 🍼 Flexible clear PET bottle
     detail: 1 l, with cap
-  - item: 🥣 Plastic cup and 🍽️ plastic tray
-  - item: ✂️ Scissors for an adult
+  - item: 🥛 Plastic cup and 🍽️ plastic tray
+  - item: 📏 Ruler, ✂️ scissors and ✏️ pencil
 steps:
-  - 🧑 An adult trims the stem to 1.5 cm and fits the nut. Check that the opening is clear.
-  - Draw up water from the cup until the bulb barely pokes out. Sinking? Squeeze out a drop.
-  - On the tray, insert the dropper stem down. Fill to the brim and close the cap.
-  - Record your guesses and the direction at rest, during a short squeeze of the sides and just after release. Repeat.
-
-rows: [Bottle, Guess, Direction]
-variants: [At rest, As you squeeze, As you let go]
-reason: Squeezing raises the pressure in the water, and that squeezes the bubble smaller. Water flows into the dropper, which gets heavier and sinks. When you let go, the bubble expands and pushes the water out.
-help: Cut the stem at the table yourself and watch the nut and cap. If the bottle leaks, stop and wipe up the water.
+  - 🧑 An adult cuts the stem 15 mm below the bulb. Slide on the nut. The submarine is ready.
+  - Draw up water from the cup. Only the top should peek out. Sinking? Squeeze out a drop.
+  - On the tray, fill the bottle. Insert the submarine nut first. Top up to the brim and close the cap.
+  - Guess the direction. Squeeze the sides for 3 s, then let go. Draw arrows. Try another squeeze. Leaking? Stop and wipe up.
+rows: [Bottle, My guess, Direction]
+variants: [At rest, As you squeeze, After letting go]
+reason: A squeeze shrinks the bubble. Water fills in, so the submarine gets heavier and sinks. Let go and the bubble pushes water out. Guess right? Try a sealed, barely floating ketchup packet.
+help: Cut the stem yourself. Keep the nut and cap away from toddlers. If the bottle leaks, stop and wipe up the water.
 challenges:
-  - Track from outside with a finger.
-  - How often did it dive?
-  - Guess depths at 1 and 2 s. Same squeeze, surface between.
+  child: Stop the submarine halfway down. How many seconds can it stay there?
+  teen: Squeeze out a drop. Guess how hard you must squeeze now.
+easier: A younger captain calls “dive” and “stop”. You squeeze the bottle.
+next: A bubble held up your submarine. Can a leaf make one?
 how: 🛠️ Prepare the submarine
 why: 💡 Understand the dive
-test: 🧪 Choose a diving depth
+test: 🧪 Steer the submarine
 improve: 🚀 Refine the dive
 gap: Bottle capacity
 construction:
   - [
-      "Weight the stem",
-      "🧑 An adult trims the dropper stem to 1.5 cm and fits the nut. Together check that the nut stays firmly in place and the open tip sticks out below it.",
+      "Shorten the stem",
+      "Find the soft bulb and the thin stem on the dropper. Measure 15 mm from the bulb. 🧑 An adult cuts the stem there. Throw the rest away.",
     ]
   - [
-      "Adjust the float",
-      "Squeeze the bulb in a cup of cold water and release it under water. Only the top should peek out. Does it sink? Squeeze out a drop over the cup and try again.",
+      "Fit the nut",
+      "Slide the nut up the stem to the bulb. The end of the stem must stick out and stay open. Shake it. Does the nut hold firmly? Now you have a submarine.",
     ]
   - [
-      "Insert the diver",
-      "Stand the open one-litre bottle of water on the tray. Lower the dropper through the neck, nut first. It should fit easily. Look from the side. Is the bulb floating upright?",
+      "Draw up water",
+      "Fill the cup more than halfway with cold water. Dip the end of the stem and squeeze the bulb. Bubbles escape. Keep the stem under water and slowly release the bulb. Water rises inside.",
     ]
   - [
-      "Close the bottle",
-      "With an adult, top up with cold water right to the brim and screw the cap on tightly. Find the bubble in the bulb. If the bottle leaks, stop and wipe up the water.",
+      "Tune the float",
+      "Let the submarine go in the cup. Does it sink to the bottom? Take it out, squeeze out one drop over the cup and try again. Does a lot stick out? Draw up more water. It is ready when only the top peeks out.",
+    ]
+  - [
+      "Insert the submarine",
+      "Stand the bottle on the tray and fill it with water to the start of the neck. Hold the submarine gently by the top so that no water runs out. Lower it nut first. Is it floating bulb up?",
+    ]
+  - [
+      "Top up and close",
+      "Top up with water from the cup right to the brim. Screw the cap on tightly and dry the bottle with a towel. No big bubble should stay under the cap. Leaking? Tighten the cap.",
+    ]
+  - [
+      "Squeeze and let go",
+      "Hold the middle of the bottle with both hands. Squeeze the sides and hold for 3 s. Watch the submarine from the side and record the direction. Let go and keep watching for 3 s.",
+    ]
+checks:
+  - [
+      "Even a hard squeeze does not move it",
+      "Open the bottle and top up to the brim. No luck? Draw more water into the submarine in the cup.",
+    ]
+  - [
+      "It lies on the bottom and stays there",
+      "Pour the water and submarine into a basin with the plug in. Squeeze out a drop and start again.",
     ]

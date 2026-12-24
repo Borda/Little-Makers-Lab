@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: bottle-jets
 views:
   preview: { position: [-150, -85, 82], target: [0, -32, 33], lens: 38, size: [1440, 880] }
-  lab: { position: [-150, -85, 80], target: [0, -32, 34], lens: 38, size: [1440, 760] }
-minutes: 25
-age: 5–12
+  lab: { position: [-150, -85, 80], target: [0, -27, 30], lens: 42, size: [1440, 760] }
+minutes: 30
+age: 7–12
+next: water-clock
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 / 10 / 15 cm
 comparison: drawings/depths.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

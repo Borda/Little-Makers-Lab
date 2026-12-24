@@ -1,29 +1,71 @@
 title: Coloured sugar layers
-question: 🔮 Predict – When will blue stay above yellow?
+question: 🔮 Predict – You pour blue water on yellow. Where will they mix most?
 materials:
   - item: 💧 Room-temperature water
-  - item: 🧊 Granulated sugar
+  - item: 🧊 100 g of granulated sugar
   - item: 🎨 Yellow and blue food colouring
+  - item: 🟨 Paper tape, 🧾 paper napkin
 tools:
-  - item: 🥛 7 small clear plastic cups
-  - item: 🥣 Measuring jug, 🥄 2 spoons (5 ml)
-  - item: 🕒 Timer
-    alternative: clock
+  - item: 🥛 4 clear cups, 100 ml or more
+  - item: 🥛 3 equal clear glasses
+    detail: plastic, 4 × 6 cm
+  - item: 🫗 Measuring jug, 🥄 2 teaspoons
+    detail: one is 5 ml
+  - item: 🕒 Timer, 🖊️ pen, ✏️ pencil
 steps:
-  - 🧑 With an adult, pour 4× 40 ml of water into cups. Yellow gets 3 level teaspoons of sugar; blues get 0, 1 and 3.
-  - "Add a drop of dye to each. Line up blues by sugar: 0, 1, 3. Pour 2 teaspoons of yellow into 3 clean cups."
-  - Name the two storeys before you start. To cup 1 add 2 teaspoons of sugar-free blue. Pour slowly over the back of the 2nd spoon at the wall, just above the surface.
-  - ✅ See a boundary at once and after 30 s? Record it. Rinse the spoons. Repeat with the blue with 1, then 3 spoons of sugar.
-rows: [Teaspoons in blue, First look, After 30 s]
-variants: ["0", "1", "3"]
-reason: Sugar makes water heavier, because the same volume holds more matter. Lighter blue stays above heavier yellow; equal blue may mix. So syrup poured into water sinks.
-help: At the table, help with water. Do not taste samples. Stop if anything spills.
+  - Label 3 cups and 3 glasses 0, 1 and 3. Pour 40 ml of water into 4 cups. Add 0, 1, 3, 3 teaspoons of sugar.
+  - Stir until the grains are gone. Colour the fourth cup yellow and the others blue. Do not taste.
+  - "Put 2 teaspoons of yellow in each glass. Guess the boundary: sharp, blurred or none? Tilt glass 0. Slowly pour 2 teaspoons of blue 0 down its wall."
+  - Stand it up. ⏳ Wait 30 s. ✅ What is the boundary like? Write it by your guess. Repeat with 1 and 3.
+rows: [Sugar in blue, My guess, After 30 s]
+variants: ["0 teaspoons", "1 teaspoon", "3 teaspoons"]
+reason: Sugar fits between water particles, so a spoonful of sweet water is heavier. Lighter blue stays on yellow; nothing holds up equally sweet blue. Was your guess right? Where does syrup go in water?
+help: Stay at the table and help with water. If any spills, stop and wipe it up. The colour stains. Nobody drinks the water.
 challenges:
-  - Point to the edge of the blue storey.
-  - How many boundaries lasted 30 s?
-  - Guess the result for 3 teaspoons. Pour as slowly and wait 30 s.
-how: 🛠️ Prepare the layers
+  child: Leave the glasses for 5 minutes. Guess which boundary will stay the sharpest.
+  teen: Can you mix a blue that drops below the yellow? Choose the number of teaspoons of sugar and test it.
+easier: A younger helper counts 30 seconds and points to where the blue ends.
+next: What makes still colours dance in milk?
+how: 🛠️ Prepare the coloured water
 why: 💡 Understand density
-test: 🧪 Watch the boundary
-improve: 🚀 Improve the comparison
-gap: Volume of each layer
+test: 🧪 Compare the boundaries
+improve: 🚀 Improve the layers
+gap: Yellow water in each glass
+construction:
+  - [
+      Pour the water,
+      "Write 0, 1 and 3 on pieces of tape. Stick them on three cups. Leave the fourth without a number; it will be yellow. Pour 40 ml of water into each. Is the water equally high in all of them?",
+    ]
+  - [
+      Add the sugar,
+      "Scoop sugar with the dry 5 ml teaspoon. Level it along the rim with the other teaspoon. The number on the cup says how many teaspoons go in. Put 3 in the cup without a number.",
+    ]
+  - [
+      Stir,
+      "Start with cup 0. Then stir 1, 3 and last the one without a number. Circle the teaspoon near the bottom for about a minute. Look from above. Can you see grains? Keep stirring. Stop when the bottom is clear.",
+    ]
+  - [
+      Colour the water,
+      "Put one drop of blue in each of cups 0, 1 and 3 and stir them. Rinse the teaspoon. Put a drop of yellow in the cup without a number and stir. Is the colour the same all through?",
+    ]
+  - [
+      Pour the yellow,
+      "The glasses are 4 cm wide and 6 cm tall. Stick the numbers 0, 1 and 3 on them. Put two full 5 ml teaspoons of yellow in each. Rinse the teaspoon and wipe it with a napkin. What will the boundary of the colours be like? Write your guess: sharp, blurred or none.",
+    ]
+  - [
+      Add blue down the wall,
+      "Scoop blue from cup 0. Hold glass 0 in your other hand and tilt it. Rest the teaspoon on the lower edge. Its tip is inside, just above the sloping wall. Count slowly to five as you pour the blue. Add the second teaspoon the same way.",
+    ]
+  - [
+      Wait and read the boundary,
+      "Slowly stand the glass up and put your hands on the table. Start the 🕒 timer. After 30 s look from the side, level with the colours. What is the boundary like? Write it by your guess. Rinse the teaspoon and try pairs 1 and 3 the same way.",
+    ]
+checks:
+  - [
+      Grains lie on the bottom,
+      "The sugar has not dissolved yet. Keep stirring near the bottom until the grains are gone.",
+    ]
+  - [
+      Blue falls into the middle,
+      "It breaks through the yellow and mixes the colours. Wash the glass, add new yellow and pour the blue down the wall.",
+    ]

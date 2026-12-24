@@ -1,6 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-<path d="M52 24H350V192H52Z" fill="#f8f2d5" stroke="#62778a" stroke-width="2.5"/>
-<path d="M151 28v160m100-160v160" fill="none" stroke="#8f9daa" stroke-width="2" stroke-dasharray="6 5"/>
-<path d="M184 189V69l30 0-30 120" fill="none" stroke="#286087" stroke-width="3"/>
-<path d="M163 69h15m-15 120h15m-9-120v120" fill="none" stroke="#26496b" stroke-width="2"/><text x="130" y="131" text-anchor="middle" font-family="Noto Sans" font-size="25" font-weight="700" fill="#234365">12 cm</text><text x="200" y="58" text-anchor="middle" font-family="Noto Sans" font-size="25" font-weight="700" fill="#234365">3 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 266" stroke-linecap="round" stroke-linejoin="round">
+  <title>Mark 10 cm from both short edges of the A4 sheet and fold both sides back</title>
+  <rect x="8" y="52" width="225.72" height="159.6" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M84.0 52.0L84.0 61.7M84.0 68.7L84.0 78.3M84.0 85.3L84.0 95.0M84.0 102.0L84.0 111.6M84.0 118.6L84.0 128.3M84.0 135.3L84.0 145.0M84.0 152.0L84.0 161.6M84.0 168.6L84.0 178.3M84.0 185.3L84.0 194.9M84.0 201.9L84.0 211.6" fill="none" stroke="#7C93A1" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M157.7 52.0L157.7 61.7M157.7 68.7L157.7 78.3M157.7 85.3L157.7 95.0M157.7 102.0L157.7 111.6M157.7 118.6L157.7 128.3M157.7 135.3L157.7 145.0M157.7 152.0L157.7 161.6M157.7 168.6L157.7 178.3M157.7 185.3L157.7 194.9M157.7 201.9L157.7 211.6" fill="none" stroke="#7C93A1" stroke-width="2" stroke-linecap="butt"/>
+  <g data-role="dimension">
+    <path d="M8 40L84 40M8 34L8 46M84 34L84 46" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="46" y="30" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M157.7 40L233.7 40M157.7 34L157.7 46M233.7 34L233.7 46" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="195.72" y="30" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  </g>
+  <path d="M243 132L268 132M258.9 125.8L268 132L258.9 138.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M293.4 206.0L288.0 195.9L288.0 82.5L293.4 92.6Z" fill="#DCE7ED" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M345.8 206.0L384.9 195.9L384.9 82.5L345.8 92.6Z" fill="#DCE7ED" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M293.4 206.0L345.8 206.0L345.8 92.6L293.4 92.6Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.2"/>
 </svg>

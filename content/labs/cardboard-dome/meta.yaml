@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: cardboard-dome
 views:
-  preview: { position: [18, -38, 29], target: [0, 0, 4], scale: 38, size: [1440, 880] }
-  lab: { position: [16, -39, 27], target: [0, 0, 4.1], scale: 40, size: [1440, 760] }
-minutes: 35
-age: 8–12
+  preview: { position: [21.5, -36.5, 29], target: [3.5, 1.5, 4], scale: 40, size: [1440, 880] }
+  lab: { position: [19.5, -37.5, 27], target: [3.5, 1.5, 4.1], scale: 42, size: [1440, 760] }
+minutes: 45
+age: 7–12
+next: triangle-dome
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 18 cm
-comparison: drawings/parts.svg
+comparison: drawings/corners.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

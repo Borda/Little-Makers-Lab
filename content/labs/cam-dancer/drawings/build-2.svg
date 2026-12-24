@@ -1,16 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <g stroke-width="2.7" stroke-linejoin="round">
-    <path d="M83 211V53H317V211Z" fill="none" stroke="#153449" stroke-width="7"/>
-    <rect x="191" y="26" width="18" height="55" fill="#a9dfd0" stroke="#153449"/>
-    <rect x="197" y="5" width="6" height="140" fill="#f4cf90" stroke="#153449"/>
-    <g transform="translate(231 104) rotate(-90)">
-    <path d="M0 0H53m-12 -9l12 9 -12 9" fill="none" stroke="#236baa" stroke-width="5"/>
-    </g>
-    <g transform="translate(169 51) rotate(90)">
-    <path d="M0 0H53m-12 -9l12 9 -12 9" fill="none" stroke="#236baa" stroke-width="5"/>
-    </g>
-    <path d="M83 145H317" fill="none" stroke="#236baa" stroke-dasharray="6 5"/>
-    <circle cx="200" cy="145" r="5" fill="#236baa" stroke="#153449"/>
-    <text x="273" y="32" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">3 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Mark both sides in the middle, 7 cm up, and the middle of the top</title>
+  <path d="M67.5 174.5L164.5 191.8L164.5 77.7L67.5 60.4Z" fill="#D7A96F" stroke="#153449" stroke-width="2.5"/>
+  <path d="M19.5 200.2L67.5 174.5L67.5 60.4L19.5 86.1Z" fill="#C8965A" stroke="#153449" stroke-width="2.5"/>
+  <path d="M19.5 200.2L116.5 217.5L164.5 191.8L67.5 174.5Z" fill="#E2BA84" stroke="#153449" stroke-width="2.5"/>
+  <path d="M116.5 217.5L164.5 191.8L164.5 77.7L116.5 103.4Z" fill="#9CCBE6" stroke="#153449" stroke-width="2.5"/>
+  <path d="M19.5 86.1L116.5 103.4L164.5 77.7L67.5 60.4Z" fill="#FBE08F" stroke="#153449" stroke-width="2.5"/>
+  <path d="M19.5 200.2L116.5 217.5L116.5 103.4L19.5 86.1ZM21.9 198.0L21.9 89.2L114.1 105.6L114.1 214.4Z" fill="#F6DDB4" stroke="#153449" stroke-width="1.75" fill-rule="evenodd"/>
+  <path d="M19.5 86.1L25.4 85.8M29.4 85.5L35.4 85.2M39.4 84.9L45.3 84.6M49.3 84.4L55.2 84.0M59.2 83.8L65.2 83.5M69.2 83.2L75.1 82.9M79.1 82.6L85.0 82.3M89.0 82.1L95.0 81.7M99.0 81.5L104.9 81.2M108.9 80.9L114.8 80.6M118.8 80.3L124.8 80.0M128.8 79.8L134.7 79.4M138.7 79.2L144.6 78.9M148.6 78.6L154.6 78.3M158.6 78.0L164.5 77.7M116.5 103.4L112.1 99.5M109.1 96.9L104.6 93.0M101.6 90.4L97.2 86.5M94.2 83.8L89.8 80.0M86.8 77.3L82.4 73.4M79.4 70.8L74.9 66.9M71.9 64.3L67.5 60.4" fill="none" stroke="#153449" stroke-width="2"/>
+  <circle cx="92" cy="81.8732" r="5" fill="#BC3B25"/>
+  <path d="M137.3 153.1L143.7 149.7M140.5 157.5L140.5 145.3" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <rect x="212" y="34" width="112.8" height="141" rx="0" fill="#9CCBE6" stroke="#153449" stroke-width="3"/>
+  <path d="M261.4 109.2h14M268.4 102.2v14" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <g data-role="dimension">
+    <path d="M338.8 109.2L338.8 175M344.8 109.2L332.8 109.2M344.8 175L332.8 175" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="344.8" y="151.1" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">7 cm</text>
   </g>
+  <g data-role="dimension">
+    <path d="M212 188L268.4 188M212 182L212 194M268.4 182L268.4 194" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="276.4" y="199" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">6 cm</text>
+  </g>
+  <text data-role="count" x="268.4" y="25" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">2×</text>
 </svg>

@@ -2,25 +2,30 @@
 
 ## 🧪 Family trial
 
-When will the town lose direct light, and when will it get it back? At a table indoors, seat a pale opaque ball in a sturdy plastic cup. If it tips or rolls out, try a wider base with an opening still narrower than the ball. Mark a town on tape at the widest part of the ball. Save the second piece for the opposite town in the last challenge.
+How far does a town turn before it loses the direct light? At a table indoors, seat a pale opaque ball in a sturdy plastic cup. If it tips or rolls out, try a wider base with an opening still narrower than the ball. The child marks a town on a 3 cm strip of tape at the widest part of the ball. The second short strip marks another town in the 10–12 challenge and the 15 cm strip holds the torch.
 
-1. Predict the light at the start, after half a turn and after a full turn. Use a sun for day and a crescent for night. These are recording symbols. The experiment does not track the Moon.
-2. An adult holds a wide, low beam level with the dot, facing it directly. Keep the beam, cup and room lighting steady. Watch from above at a slant, moving around the cup to see the dot while keeping faces clear of the beam.
-3. Turn the ball gently from the top, keeping the dot at the same height. Stop twice, first with the town facing away and then back at the start. Compare the tape around the dot with its surroundings at each stop. Record any unclear result. For a fresh run, dim stray room light and repeat all three observations.
+1. An adult checks the battery cover, lays the torch on a pile of books about 10 cm high, tapes it down about 10 cm from the ball and switches it on at its lowest setting. Change the pile until the beam meets the dot. A torch that lies still needs no hand and keeps the light the same for every stop. The child sits at the side, away from the beam.
+2. Predict the light after a quarter, a half and a full turn. Use a sun for day and a moon for night. These are recording symbols. The experiment does not track the Moon.
+3. Turn the ball gently from the top, keeping the dot at the same height. The three stops follow what the child sees: the dot faces the child, then away from the torch, then the torch again. The order also fixes the direction of the turn. Lean over to see the dot at the half turn. If the dot sits right at the edge of the light at the quarter turn, draw both symbols.
+4. For a fresh run, point the dot at the torch again and clear the table of old guesses.
 
-Allow about 15 minutes. Estimated additional cost is CZK 0 with scrap tape and an existing or borrowed ball, cup, marker and AA torch with batteries. No purchases, print tests or family trials have been recorded.
+In the 10–12 challenge the two towns stand a quarter turn apart. The town that comes out of the dark first depends on the direction of the turn, so the second run in the other direction swaps the order.
+
+Allow about 15 minutes. Estimated additional cost is CZK 0 with scrap tape and an existing or borrowed ball, cup, books, marker and AA torch with batteries. No purchases, print tests or family trials have been recorded.
 
 ## 📐 Geometry
 
-The [model](scripts/day_and_night.py) uses a [12 cm ball and a 7 cm tall cup](dimensions.yaml). The 7.2 cm opening supports the ball with 1.20 cm below the rim. The lens sits 10.00 cm from the nearest surface. The cup and torch sizes illustrate one arrangement.
+The [model](scripts/day_and_night.py) uses a [12 cm ball and a 7 cm tall cup](dimensions.yaml). The 7.2 cm opening supports the ball with 1.20 cm below the rim. The lens sits 10.00 cm from the nearest surface. The torch body rests on a 10 cm pile of books with its head beyond their edge, which puts the beam level with the middle of the ball. The cup, torch and book sizes illustrate one arrangement.
 
-The mesh check found the centre of the town mark 11.80 cm above the table at all three stops. Measured from the ball centre along the beam, its position was −5.98 cm, +5.98 cm and −5.98 cm. The render shows the starting position with the adult’s hand omitted. These checks cover fit and orientation. Stability while turning, actual light contrast and visibility of the mark still need a physical trial.
+The mesh check found the centre of the town mark 11.80 cm above the table at the start and at all three stops. Measured from the ball centre along the beam, its position was −5.98 cm at the start, 0.00 cm after a quarter turn, +5.98 cm after a half and −5.98 cm after a full turn. At the quarter turn it lay 5.98 cm towards the child.
+
+A nearby lamp lights less than half of the ball. By calculation, light from the edge of the modelled lens reaches about 78° from the point that faces the torch, so a dot at 90° lies about 12°, or 1.3 cm along the surface, beyond the light. A torch placed much further away or a turn that stops short brings the dot closer to the edge. These checks cover fit and orientation. Stability while turning, actual light contrast and visibility of the mark still need a physical trial.
 
 ## 💡 Science and precautions
 
-[NASA’s Earth rotation activity, page 13](https://assets.science.nasa.gov/content/dam/science/hpd/heat/teacher-lessons/Why%20Do%20We%20Have%20Seasons_%20by%20Tanya%20Anderson_0.pdf?emrc=6aea048fe40bc#page=13) follows a marked location as Earth spins in sunlight. Here a cup replaces the axis through the sphere. The mark stays at the equator and the torch stays close. Use the model for the sequence of daylight and darkness only. The width of the bright patch cannot tell us the length of a real day.
+A cup replaces the axis through the sphere. The mark stays at the equator and the torch stays close. Use the model for the sequence of daylight and darkness only. The width of the bright patch cannot tell us the length of a real day.
 
-The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-lighting-and-screens) advises keeping torch beams away from eyes. An adult holds the torch, uses the lowest steady setting and switches it off at any glare. Use AA cells and check the cover before starting, because [CPSC lists other battery sizes, such as AAA, as a swallowing hazard for young children](https://www.cpsc.gov/s3fs-public/buttonbattery.pdf).
+The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-lighting-and-screens) advises keeping torch beams away from eyes. An adult fixes the torch low on the books, uses the lowest steady setting and switches it off at any glare. Use AA cells and check the cover before starting, because [CPSC lists other battery sizes, such as AAA, as a swallowing hazard for young children](https://www.cpsc.gov/s3fs-public/buttonbattery.pdf).
 
 ## 🔬 Checked science
 
@@ -33,6 +38,7 @@ The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-li
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Pencil sundial*. Redraw the illustrations in the shared style. Revise the question, steps, supplies and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Day and night* and revise the trial instructions.
 - **v2.0** — Add a satellite pole-to-pole challenge and add checked-science sources.
 - **v1.0** — Introduce *Day and night* with Czech and English instructions, printable illustrations and a 3D assembly model.

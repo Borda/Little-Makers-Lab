@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: growing-shadow
 views:
   preview: { position: [-116, -121, 57], target: [-32, 0, 12], scale: 86, size: [1440, 880] }
   lab: { position: [-113, -115, 59], target: [-32, 0, 12], scale: 86, size: [1440, 760] }
 minutes: 20
-age: 5–12
+age: 7–12
+next: pinhole-camera
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 60 cm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

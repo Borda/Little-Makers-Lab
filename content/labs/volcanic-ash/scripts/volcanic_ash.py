@@ -1,7 +1,7 @@
 """Check the ash map and lay the printed sheet on a table with three pencils and a ruler.
 
 Purpose: Check that every eruption list on the printed map forms one clear trail and that the ruler read-off lands
-    on the intended rim number. Also check that the sheet holds the map, the lists and the calibration square.
+    on the intended rim number, with one straight edge crossing all three villages. Also check that the sheet holds the map, the lists and the calibration square.
 Scope: Work in centimetres from the prepared map. A village gets ash when its bearing from the volcano lies within
     the half band of the wind bearing. The check covers the drawn map, not real ash fall: height, grain size and
     changing wind are left out.
@@ -62,8 +62,6 @@ def _check_trails(d):
         for b in winds[i + 1 :]:
             if _offset(a * 30, b) < d["min_bearing_gap"]:
                 raise ValueError("Eruption winds are too similar")
-        if _offset(d["example_wind"] * 30, a) < d["clear_band"]:
-            raise ValueError("The comparison example must not match an eruption")
     trails = {}
     for colour, wind in d["eruptions"].items():
         ash = []
@@ -80,6 +78,10 @@ def _check_trails(d):
         mean = degrees(atan2(x, y)) % 360
         if _offset(mean, wind) > d["mean_tolerance"]:
             raise ValueError(f"The {colour} trail points between rim numbers")
+        for name in ash:
+            bearing, distance = d["villages"][name]
+            if distance * sin(radians(_offset(bearing, wind))) >= d["village_radius"]:
+                raise ValueError(f"The ruler edge towards {wind} misses village {name}")
         reach = max(d["villages"][n][1] for n in ash)
         print(f"{colour}: villages {' '.join(ash)}, mean bearing {mean:.1f} deg, read-off {wind}, reach {reach:g} cm")
         trails[colour] = ash
@@ -129,6 +131,18 @@ def _scene(d, places):
     paper = material("Printer paper", (0.95, 0.95, 0.93), (30, 30, 30), 0.001)
     ink = material("Map ink", (0.03, 0.08, 0.13), (10, 10, 10), 0.001)
     land = material("Map land", (0.94, 0.89, 0.76), (20, 20, 20), 0.001)
+
+    def label(value, x, y):
+        curve = bpy.data.curves.new(f"Label {value}", "FONT")
+        curve.body = str(value)
+        curve.size = 1.4 * d["label"]
+        curve.offset = 0.012
+        curve.align_x = curve.align_y = "CENTER"
+        curve.materials.append(ink)
+        printed = bpy.data.objects.new(curve.name, curve)
+        bpy.context.collection.objects.link(printed)
+        printed.location = (x, y, 0.07)
+
     box("A4 page", (0, 0, 0.02), (d["page"][0], d["page"][1], 0.04), paper, 0.01)
     cx, cy = _page_point(d, *d["centre"])
     flat_disc("Map", (cx, cy, 0.045), d["rim"], 0.01, land)
@@ -138,6 +152,7 @@ def _scene(d, places):
         r = d["rim"] - d["tick"] / 2
         tick = box("Rim tick", (cx + r * sin(a), cy + r * cos(a), 0.055), (0.05, d["tick"], 0.01), ink, 0)
         tick.rotation_euler.z = -a
+        label(n, cx + d["number_radius"] * sin(a), cy + d["number_radius"] * cos(a))
     v = d["volcano"]
     rock = material("Volcano brown", (0.42, 0.22, 0.12), (10, 10, 10), 0.001)
     mesh_object(
@@ -147,16 +162,31 @@ def _scene(d, places):
         px, py = _page_point(d, x, y)
         flat_disc(f"Village {name} rim", (px, py, 0.055), d["village_radius"], 0.01, ink, sides=32)
         flat_disc(f"Village {name}", (px, py, 0.06), d["village_radius"] - 0.05, 0.01, paper, sides=32)
+        label(name, px + (-0.7 if name in d["left_letters"] else 0.7), py)
     length, radius = d["pencil"]
+    bare = material("Bare pencil wood", (0.85, 0.62, 0.38), (25, 25, 8), 0.003)
     for i, colour in enumerate(((0.75, 0.12, 0.08), (0.1, 0.3, 0.7), (0.15, 0.5, 0.2))):
         lacquer = material("Pencil lacquer", colour, (12, 12, 12), 0.002, 0.4)
-        pencil = beveled_cylinder(
-            "Pencil", (14 + 2.0 * i, -1 + 1.5 * i, radius), radius, length, lacquer, horizontal=True
-        )
-        pencil.rotation_euler.z = radians(70)
-    wood = material("Ruler", (0.98, 0.78, 0.15), (15, 15, 15), 0.003, 0.4)
-    ruler = box("Ruler", (-13.2, 0, 0.1), (3, d["ruler"], 0.2), wood, 0.05)
-    ruler.rotation_euler.z = radians(-4)
+        x, y, z = 11.6 + 1.1 * i, 0.4 * i - 1, radius + 0.04
+        pencil = beveled_cylinder("Pencil", (x, y, z), radius, length, lacquer, horizontal=True)
+        pencil.rotation_euler.z = radians(90)
+        for part, wide, narrow, start, tall, finish in (
+            ("Pencil wood", radius, 0.12, 0, 1.0, bare),
+            ("Pencil lead", 0.12, 0.02, 1.0, 0.35, lacquer),
+        ):
+            bpy.ops.mesh.primitive_cone_add(
+                vertices=32,
+                radius1=wide,
+                radius2=narrow,
+                depth=tall,
+                location=(x, y + length / 2 + start + tall / 2, z),
+                rotation=(-radians(90), 0, 0),
+            )
+            bpy.context.object.name = part
+            bpy.context.object.data.materials.append(finish)
+    wood = material("Ruler", (0.12, 0.42, 0.8), (15, 15, 15), 0.003, 0.4)
+    ruler = box("Ruler", (-12.9, 0, 0.1), (3, d["ruler"], 0.2), wood, 0.05)
+    ruler.rotation_euler.z = radians(-2)
     light((-40, -60, 90), (0, 0, 0), 50000, 90)
     light((50, 30, 80), (0, 0, 0), 22000, 80)
 

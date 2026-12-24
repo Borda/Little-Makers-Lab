@@ -1,23 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-<g transform="translate(-5 -14)"><path d="M22 15H378V197H22Z" rx="3" fill="#dcc09a" stroke="#896943" stroke-width="2.5"/><circle cx="200" cy="43" r="15" fill="#4d9d9a" stroke="#226064" stroke-width="2"/>
-<circle cx="195" cy="40" r="2" fill="#1c3548"/>
-<circle cx="205" cy="40" r="2" fill="#1c3548"/>
-<path d="M194 45h12l-6 7Z" fill="#edb955" stroke="#93612b" stroke-width="2"/><g transform="rotate(0 200 102)" stroke="#93612b" stroke-width="2.6">
-<circle cx="200" cy="102" r="37" fill="#edb955"/>
-<circle cx="200" cy="102" r="3.5" fill="#50697b"/>
-<circle cx="212" cy="102" r="3.2" fill="#fcf1d7"/>
-<circle cx="224" cy="102" r="3.2" fill="#fcf1d7"/>
-<path d="M197 133h6" stroke="#374c59" stroke-width="4"/>
-</g><g transform="translate(152 102) scale(-1 1) rotate(0)" stroke-width="2.6" stroke-linejoin="round">
-<path d="M-84-9H-24Q-7-26 26-28 60-23 84 0 42 21 9 23L-24 9H-84Z M-77-3.6H-19.2V3.6H-77Z" fill="#4d9d9a" fill-rule="evenodd" stroke="#234a60"/>
-<path d="M3 8q28-16 60-5" fill="none" stroke="#d7f0ec" stroke-width="2.5"/>
-<circle cx="0" cy="0" r="4.3" fill="#ac7a38" stroke="#61492c"/>
-</g><g transform="translate(248 102) scale(1 1) rotate(0)" stroke-width="2.6" stroke-linejoin="round">
-<path d="M-84-9H-24Q-7-26 26-28 60-23 84 0 42 21 9 23L-24 9H-84Z M-77-3.6H-19.2V3.6H-77Z" fill="#557fa1" fill-rule="evenodd" stroke="#234a60"/>
-<path d="M3 8q28-16 60-5" fill="none" stroke="#d7f0ec" stroke-width="2.5"/>
-<circle cx="0" cy="0" r="4.3" fill="#ac7a38" stroke="#61492c"/>
-</g></g>
-<path d="M142 66V106m106-40v40" stroke="#c57f30" stroke-width="2.5" stroke-dasharray="4 4"/>
-<path d="M110 176h67v9h-67Z M215 169h67v16h-67Z" fill="#b99567" stroke="#896943" stroke-width="2.5"/>
-<path d="M97 185H297" fill="none" stroke="#286087" stroke-width="2.5"/><text x="144" y="212" text-anchor="middle" font-family="Noto Sans" font-size="25" font-weight="700" fill="#234365">8 mm</text><text x="250" y="212" text-anchor="middle" font-family="Noto Sans" font-size="25" font-weight="700" fill="#234365">10 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 234" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw the line, the centre and the bird, then glue on both columns</title>
+  <path d="M16.2 225.8L307.8 225.8L307.8 42.2L16.2 42.2Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M16.2 134.0L307.8 134.0" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M152.3 166.4L139.3 205.3L184.7 205.3L171.7 166.4Z" fill="#63C2AE" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M155.5 70.3L168.5 70.3L162.0 54.1Z" fill="#F98D3C" stroke="#9C2F22" stroke-width="2"/>
+  <circle cx="162" cy="84.3" r="17.3" fill="#63C2AE" stroke="#0B5A55" stroke-width="2"/>
+  <circle cx="156.1" cy="77.8" r="2.2" fill="#153449"/>
+  <circle cx="167.9" cy="77.8" r="2.2" fill="#153449"/>
+  <path d="M97.2 144.8L118.8 144.8L118.8 123.2L97.2 123.2Z" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M205.2 144.8L226.8 144.8L226.8 123.2L205.2 123.2Z" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M157.7 134.0H166.3M162.0 129.7V138.3" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M103.7 134.0H112.3M108.0 129.7V138.3" fill="none" stroke="#153449" stroke-width="2"/>
+  <text data-role="count" x="108" y="170" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">3×</text>
+  <g data-role="dimension">
+    <path d="M108 114L162 114M108 108L108 120M162 108L162 120" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="109" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 cm</text>
+  </g>
+  <path d="M211.7 134.0H220.3M216.0 129.7V138.3" fill="none" stroke="#153449" stroke-width="2"/>
+  <text data-role="count" x="216" y="170" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">4×</text>
+  <g data-role="dimension">
+    <path d="M162 114L216 114M162 108L162 120M216 108L216 120" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="215" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M16.2 32L307.8 32M16.2 26L16.2 38M307.8 26L307.8 38" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="162" y="24" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">27 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M319.8 42.2L319.8 225.8M325.8 42.2L313.8 42.2M325.8 225.8L313.8 225.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="328.8" y="142" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">17 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M30.2 134L30.2 225.8M36.2 134L24.2 134M36.2 225.8L24.2 225.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="39.2" y="208" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">85 mm</text>
+  </g>
 </svg>

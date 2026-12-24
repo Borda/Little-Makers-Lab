@@ -1,29 +1,32 @@
 title: Same-perimeter fences
-question: 🔮 Predict – Which pen is biggest?
+question: 🔮 Predict – Which pen made from 16 cm of fence holds the most squares?
 materials:
   - item: 🧶 Thin, non-stretch string
     detail: 16 cm
   - item: 📄 1 paper sheet
-    detail: at least 10 × 8 cm
-    alternative: squared paper with 1 cm squares
+    detail: 10 × 8 cm
+    alternative: or a 1 cm grid
+  - item: 🟨 Paper tape
+    detail: 4 pieces, 1 × 1 cm
 tools:
   - item: 📏 Ruler
     detail: at least 16 cm
   - item: ✏️ Pencil
   - item: ✂️ Scissors for an adult
 steps:
-  - 📏 Mark 9 ticks 1 cm apart along top and bottom, 7 along the sides. Join opposite ticks. You get 6 rows of 8 squares.
-  - 🧑 Ask an adult to cut 16 cm of string. Guess the squares in each pen.
-  - Pick a rabbit. Fence 2 × 6 squares along the lines. Join the ends without a knot.
-  - ✅ Count and record the squares inside. Try other pens with the same string.
+  - 🧑 Ask an adult to cut the string and the paper.
+  - 📏 From a corner, mark every edge at 1 cm steps. Join opposite marks. Write three guesses.
+  - 🟨 Tape the string’s start where lines cross, 1 square from the left and bottom edges. Lead it 6 squares right, 2 up, 6 back and 2 down. Tape the corners.
+  - ✅ Do the ends meet? Count the squares inside and write them down. Peel off three corners. For 3 × 5 go 5 right and 3 up, for 4 × 4 go 4 and 4.
 rows: [Rows × columns, My guess, Squares]
 variants: [2 × 6, 3 × 5, 4 × 4]
-reason: Perimeter is the fence length; area is the squares inside. In a narrow pen the long sides run close together. The nearer to a square, the more squares the fence holds.
-help: Hold the corners at a table indoors. Let go if tangled. Keep string from toddlers.
+reason: The fence (perimeter) kept its length, but more squares (area) fitted inside. In a narrow pen the long sides are close, so few squares fit in. Was your guess right? With equal fences, a narrow flower bed has less room than a square one.
+help: Cut the string and paper indoors at a table. Let go of the string if it tangles. Keep it away from toddlers.
 challenges:
-  - Who gets this pen?
-  - How many more squares fit in pen 3 than pen 1?
-  - Same fence, widths 1 and 2. Guess and count the squares.
+  child: How many squares apart are the first and third pens?
+  teen: Along the lines, build a pen that is not a rectangle. Guess and count.
+easier: Build only the first pen and draw a carrot in every square.
+next: You can count a pen’s squares. How many does your hand cover?
 how: 🛠️ Build a rabbit pen
 why: 💡 Understand area
 test: 🧪 Test three shapes

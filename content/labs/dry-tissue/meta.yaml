@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: dry-tissue
 views:
-  preview: { position: [15, -47, 33], target: [0, 0, 6], scale: 34, size: [1440, 880] }
-  lab: { position: [12, -48, 34], target: [0, 0, 6], scale: 43, size: [1440, 700] }
+  preview: { position: [-7, -66, 27], target: [-5.6, 0, 6], scale: 43, size: [1440, 880] }
+  lab: { position: [-7, -66, 27], target: [-5.6, 0, 6.4], scale: 45, size: [1440, 600] }
 minutes: 20
 age: 4–12
+next: vented-funnel
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 11 cm
+caption: 10 cm
 comparison: drawings/immersion.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,8 +1,9 @@
-"""Assemble the wooden-spoon friction demonstration and check tabletop clearance.
+"""Assemble the cooking-spoon friction demonstration and check tabletop clearance.
 
-Purpose: Show a taped wooden spoon bridging two equal stacks and a small suspended cup under the handle.
+Purpose: Show a taped plastic cooking spoon bridging two equal stacks and a small suspended cup under the handle.
 Scope: Dimensions are nominal centimetres. The scene checks support contact and room for one to three wraps
-    and a cup just over the table. The image does not predict the force needed to hold the cup.
+    and a cup held just over the table. The image shows one wrap at rest, with the cup on the table and a loose
+    string end, so it does not predict the force needed to hold the cup.
 Usage: Run make model spoon-friction or make render spoon-friction from the repository root.
 Outputs: Populate the shared Blender scene with the spoon, stack supports, wrapped cord and cup.
 Failure: Insufficient handle clearance or any invalid geometry stops generation before saving.
@@ -18,7 +19,7 @@ from studio import box, dimensions, light, material
 
 
 def _bowl(x, axis, depth, width, finish):
-    """Shape the oval wooden bowl from nested rounded cross-sections."""
+    """Shape the oval spoon bowl from nested rounded cross-sections."""
     step = 64
     rings = [
         (0.01, -0.63),
@@ -46,10 +47,10 @@ def _bowl(x, axis, depth, width, finish):
     ]
     faces.append(tuple(reversed(range(step))))
     faces.append(tuple(range((len(rings) - 1) * step, len(rings) * step)))
-    mesh = bpy.data.meshes.new("Wooden spoon bowl")
+    mesh = bpy.data.meshes.new("Cooking spoon bowl")
     mesh.from_pydata(vertices, [], faces)
     mesh.update()
-    obj = bpy.data.objects.new("Wooden spoon bowl", mesh)
+    obj = bpy.data.objects.new("Cooking spoon bowl", mesh)
     bpy.context.collection.objects.link(obj)
     mesh.materials.append(finish)
     for face in mesh.polygons:
@@ -77,7 +78,7 @@ def assemble() -> None:
     d = dimensions()
     gap, width, book_height = d["gap"], d["book_width"], d["book_height"]
     stack = book_height * d["book_count"]
-    wood = material("Beech spoon", (0.67, 0.36, 0.13), (0.2, 14, 14), 0.02)
+    plastic = material("Purple plastic spoon", (0.36, 0.2, 0.68), (9, 9, 9), 0.004)
     cloth = material("Teal library book linen", (0.035, 0.27, 0.35), (17, 17, 17), 0.019)
     paper = material("Cream pages", (0.93, 0.87, 0.75), (0.1, 0.1, 23), 0.026)
     band = material("Golden masking tape", (0.99, 0.59, 0.026), (8, 8, 8), 0.009)
@@ -114,13 +115,13 @@ def assemble() -> None:
     )
     handle = bpy.context.object
     handle.name = "Round spoon handle"
-    handle.data.materials.append(wood)
-    bevel = handle.modifiers.new("Rounded wooden tip", "BEVEL")
+    handle.data.materials.append(plastic)
+    bevel = handle.modifiers.new("Rounded tip", "BEVEL")
     bevel.width = 0.14
     bevel.segments = 4
     for face in handle.data.polygons:
         face.use_smooth = True
-    bowl = _bowl(d["bowl_center"], axis, d["bowl_length"], d["bowl_width"], wood)
+    bowl = _bowl(d["bowl_center"], axis, d["bowl_length"], d["bowl_width"], plastic)
     # Both pieces of tape bridge the spoon and touch the upper book covers.
     for x, half_width, height in ((-10.9, radius, axis + radius), (11.7, 2.35, axis + 0.22)):
         strip = [
@@ -140,7 +141,8 @@ def assemble() -> None:
             )
             tape.rotation_euler.x = atan2(dz, dy)
 
-    base, height = d["cup_base"], d["cup_height"]
+    # The cup rests on the table until the child lifts it by cup_base for a trial.
+    base, lift, height = 0, d["cup_base"], d["cup_height"]
     cup_left = -0.1
     cup_front = -(radius + thread)
     top = base + height
@@ -191,11 +193,11 @@ def assemble() -> None:
         raise ValueError("Individual wraps need room side by side")
     for turns in d["wraps"]:
         finish = cup_left + turns * pitch
-        if not (-gap / 2 < cup_left - cup_rim < finish + cup_rim < gap / 2 and reach < axis):
+        if not (-gap / 2 < cup_left - cup_rim < finish + cup_rim < gap / 2 and reach + lift < axis):
             raise ValueError(f"{turns} wraps or cup exceed the free gap")
-        print(f"Spoon fit verified: {turns} wraps over {turns * pitch:g} cm; cup base {base:g} cm above table")
+        print(f"Spoon fit verified: {turns} wraps over {turns * pitch:g} cm; held cup {lift:g} cm above table")
 
-    turns = 3
+    turns = 1
     winding_radius = radius + thread
     coils = [
         (
@@ -205,12 +207,14 @@ def assemble() -> None:
         )
         for step in range(36 * turns + 1)
     ]
-    # Guide the free end past the rim before lowering it alongside the cup.
-    outside_rim = (cup_left + cup_rim + 0.6, -1.6, top + 0.7)
-    grip = (outside_rim[0] + 0.65, -2.0, top - 1.8)
-    if not cup_left + cup_rim + thread < outside_rim[0] < grip[0] < gap / 2 - thread:
-        raise ValueError("The free end must clear the cup rim and the stack")
-    _cord("Cotton wrap", [(cup_left, cup_front, reach), *coils, outside_rim, grip], thread, cotton)
+    # The loose end leaves the front of the handle upwards, bends over and hangs beside the cup.
+    x, y, z = coils[-1]
+    ease = [(1 - cos(pi * i / 24), sin(pi * i / 24)) for i in range(1, 25)]
+    bend = [(x + 1.6 * out, y - 0.7 * out, z + 1.4 * up) for out, up in ease]
+    hang = (x + 3.4, y - 1.6, 1.2)
+    if not cup_left + cup_rim + thread < hang[0] < gap / 2 - thread:
+        raise ValueError("The loose end must hang between the cup rim and the stack")
+    _cord("Cotton wrap", [(cup_left, cup_front, reach), *coils, *bend, hang], thread, cotton)
 
     # Read the assembled mesh support and load directly after orienting the parts.
     bpy.context.view_layer.update()
@@ -223,7 +227,7 @@ def assemble() -> None:
         and isclose(min(p.z for p in bowl_points), stack, abs_tol=0.001)
         and isclose(min(p.z for p in cup_points), base, abs_tol=0.001)
     ):
-        raise ValueError("The spoon must meet both stacks while the cup clears the table")
+        raise ValueError("The spoon must meet both stacks while the cup stands on the table")
     print(f"Spoon support verified: {gap:g} cm gap; {stack:g} cm stack height")
     worktop = material("Soft slate worktop", (0.40, 0.51, 0.59), (6, 6, 6), 0.01)
     box("Table", (0, 0, -1), (160, 140, 2), worktop, 0.15)

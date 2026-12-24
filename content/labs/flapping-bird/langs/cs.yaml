@@ -1,64 +1,81 @@
 title: Mávající pták
-question: 🔮 Odhadni – Jak se změní mávnutí, když čep posuneš dál od osy?
+question: 🔮 Odhadni – Posuneš kolík dál od středu. Mávne pták častěji, nebo šířeji?
 materials:
-  - item: 📦 Karton 27 × 17 cm, tl. 3 mm
-  - item: 📦 Karton na kotouč Ø 6 cm, tl. 4 mm, a 2 podložky
-  - item: 📄 2 křídla z tenkého kartonu, 🔩 3 rozevírací nýty 2 cm
-  - item: 🪵 Tupý kolík Ø 4 mm, délka 2 cm, 🟨 páska
+  - item: 📦 Silný vlnitý karton
+    detail: 27 × 17 cm a zbytky
+  - item: 📦 Tenký karton 17 × 12 cm, 🟤 plastelína
+  - item: 🪵 Špejle, 📄 šablona, 🔩 rozevírací nýt
+    detail: 2 cm
 tools:
-  - item: 📏 Pravítko, ✏️ tužka, 📄 papír na měření
-  - item: ✂️ Nůžky, 🔪 řezák pro dospělého
+  - item: 📏 Pravítko, ✏️ tužka, 🌈 pastelky
+  - item: ✂️ Nůžky, 🟩 lepicí tyčinka, 🟨 páska
+  - item: 🪛 Šídlo pro dospělého, 📄 papír
 steps:
-  - Vyznač osy po 4 cm. 🧑 Dospělý připraví otvory a drážky.
-  - Připevni kotouč a křídla. 🧑 Dospělý zasune kolík drážkami do otvoru 1 cm.
-  - Otoč kotoučem jednou. Spočítej mávnutí křídla. Na papír pod špičkou označ obě krajní polohy.
-  - 🧑 Dospělý přesune kolík do otvoru 2 cm. Zopakuj otáčku a označ krajní polohy stejné špičky. Porovnej rozestupy obou dvojic značek.
-rows: [Od osy, Mávnutí, Rozestup (cm)]
+  - 🧑 Dospělý připraví otvory a špejle. Slož ptáka. Červený kolík dej do otvoru 1 cm.
+  - Řekni svůj tip. Toč pomalu kotoučem od rysky jednou dokola. Spočítej mávnutí. Kde se špička pravého křídla obrací, udělej tečku.
+  - Přesuň kolík do otvoru 2 cm. Toč stejně. Teď místa obratu označ křížkem.
+  - ✅ Změř, jak daleko jsou od sebe tečky a jak daleko křížky. Co se změnilo?
+rows: [Otvor, Mávnutí (×), Rozmach (mm)]
 variants: [1 cm, 2 cm, Rozdíl]
-reason: Kolík obíhá a tlačí do drážek. Křídla se proto kývou. U šicího stroje zase otáčení rozhýbe jehlu.
-help: Vyřízněte drážky, udělejte otvory a přendejte kolík vy. Drobné díly chraňte před batolaty. Při zadrhnutí zastavte.
+reason: Kolík obíhá a tlačí do vidlic, takže se křídla kývou. Dál od středu krouží po větším kruhu, a proto je vychýlí víc. Otočka je stále jedno mávnutí. Vyšel ti tip? Otáčení rozhýbe i jehlu šicího stroje.
+help: Šídlem na silném kartonu udělejte 8 otvorů a pak ho ukliďte. Ze špejle odstřihněte 3 kusy po 3 cm bez hrotu. Drobné díly držte dál od batolat.
 challenges:
-  - Ohlas, když špička mine čárku.
-  - O kolik cm se rozestupy liší?
-  - Tipni rozestup při otočení zpět.
+  teen: Vyznač na volné straně kotouče otvor 15 mm od středu. Tipni rozmach. Nech otvor propíchnout a ověř to.
+easier: Jen toč kotoučem a ukaž, kdy má pták křídla nejníž.
+next: Kolík mával křídly. Teď táhlo rozkývá stěrač.
 how: 🛠️ Sestav ptáka
-why: 💡 Pochop kývání
-test: 🧪 Vyber špičku křídla
+why: 💡 Pochop mávání
+test: 🧪 Změř rozmach
 improve: 🚀 Vylepši ptáka
-gap: Vzdálenost mezi osami křídel
+gap: Vzdálenost mezi osičkami
 construction:
   - [
-      "Vyznač osy",
-      "Na kartonu 27 × 17 cm označ střed. Na čáře podél delší strany vyznač po 4 cm vlevo i vpravo od středu osy křídel. Vystřihni kotouč Ø 6 cm ze šablony. Oba otvory pro kolík leží na jedné straně od středu.",
+      "Vystřihni křídla",
+      "Vystřihni obě křídla ze šablony nahrubo. Nalep je na tenký karton. Pak je vystřihni přesně po obrysu. 💡 Nemáš tiskárnu? Nakresli jedno křídlo podle obrázku. Druhé podle něj obkresli obráceně.",
     ]
   - [
-      "Připrav obě křídla",
-      "Vystřihni obě křídla. Od osy je ke špičce i ke konci jazýčku 7 cm. 🧑 Dospělý vyřízne středem obou jazýčků drážku širokou 6 mm od 16 do 64 mm od osy. Zkus v každé posunout tupý kolík od konce ke konci.",
+      "Vystřihni vidlici",
+      "Střihni po obou dlouhých čarách až k příčné čáře. Proužek mezi nimi ohni nahoru. U příčné čáry ho odstřihni. Vznikne vidlice. Stejně vystřihni i druhou.",
+    ]
+  - [
+      "Slep kotouč",
+      "Nalep kotouč ze šablony na silný karton a vystřihni ho. Obkresli ho na karton ještě jednou a vystřihni. Slep oba kotouče na sebe. Křížky zůstanou nahoře. Bez šablony si je vyznač podle obrázku.",
+    ]
+  - [
+      "Slep dva sloupky",
+      "Nalep proužek ze šablony na silný karton. Vystřihni ho a rozstříhej na 7 čtverců. Slep nižší sloupek ze 3 čtverců a vyšší ze 4. Křížky míří nahoru. ⏳ Nech je 10 minut schnout.",
+    ]
+  - [
+      "Nakresli ptáka",
+      "Karton 27 × 17 cm je podklad. Polož ho delší stranou k sobě. Uprostřed výšky narýsuj čáru. Na ní vyznač střed a 5 cm od něj dva křížky. Nad středem nakresli hlavu, pod ním ocas. Nižší sloupek přilep vlevo a vyšší vpravo.",
+    ]
+  - [
+      "Připrav otvory a špejle",
+      "🧑 Dospělý položí díly na silný karton a propíchne 8 křížků. Sloupky propíchne i s podkladem. Ze špejle odstřihne pevnými nůžkami 3 kusy po 3 cm. Vršek jednoho vybarvi červeně. To je kolík. Otvory v křídlech a uprostřed kotouče rozšiř špičkou tužky.",
     ]
   - [
       "Připni kotouč",
-      "🧑 Dospělý propíchne všechny osy na šířku nožek nýtů. V kotouči udělá otvory Ø 4 mm ve vzdálenosti 1 a 2 cm od středu. Spoj střed kotouče se středem podkladu nýtem. Nožky rozevři zespodu. Kotouč se volně otáčí.",
+      "Polož kotouč na střed podkladu. Shora prostrč nýt. Přidrž ho a otoč podklad. Rozevři nožky a přelep je páskou. Otoč podklad zpátky. Točí se kotouč lehce?",
     ]
   - [
-      "Odliš podložky",
-      "Z kartonových koleček Ø 14 mm sestav dvě podložky. Přeměř je z boku. Vlevo použij výšku 8 mm a vpravo 10 mm. 🧑 Dospělý propíchne středy. Polož podložky na osy. Kotouč se ani jedné nedotýká.",
+      "Zasuň osičky",
+      "Do každého sloupku zatlač shora jednu nebarvenou špejli, až se opře o stůl. To jsou osičky. Stojí rovně a pevně?",
     ]
   - [
-      "Připevni křídla",
-      "Na nižší podložku polož levé křídlo špičkou ven. Protáhni nýt shora křídlem, podložkou a podkladem. Rozevři nožky zespodu. Stejně připevni pravé křídlo. Jeho jazýček leží výš. Každé křídlo se kývá zvlášť.",
+      "Nasaď křídla",
+      "Nejdřív nasaď levé křídlo na nižší sloupek. Pak nasaď pravé na vyšší. Obě vidlice míří ke kotouči a peříčka k ocasu. Pravá vidlice leží nad levou. Na konec každé osičky dej kuličku plastelíny. Křídla se musí volně kývat.",
     ]
   - [
-      "Najdi průhled",
-      "Namiř oba otvory kotouče doprava. Srovnej jazýčky nad kotoučem. Podívej se shora skrz obě drážky. Vidíš bližší otvor celý? Když ho okraj zakrývá, pohni jen tím křídlem, které překáží.",
+      "Zasuň kolík",
+      "Otoč kotouč otvory doprava. Srovnej vidlice nad sebe. Shora v nich uvidíš otvory. Do bližšího, 1 cm od středu, zatlač kolík až na podklad. Pak ho povytáhni o 2 mm, ať nedrhne. Stejně ho pak přesuneš do otvoru 2 cm.",
     ]
   - [
-      "Vlož kolík",
-      "🧑 Dospělý zasune tupý kolík oběma drážkami do otvoru 1 cm. Vyznač start na kotouči i podkladu. Pomalu otoč kotoučem za okraj. Drhne? Zastav. 🧑 Dospělý vyjme kolík. Zkus zvlášť obě drážky jako v kroku 2. Zkontroluj výšky podložek.",
+      "Udělej rysku a zkus otočku",
+      "Křídla jsou rovně. Udělej tužkou rysku přes okraj kotouče a ocas. Papír 4 × 12 cm přilep pod špičku pravého křídla. Toč prstem za okraj, dokud se rysky nesejdou. Kde se špička obrací, zastav. Dívej se přímo shora a udělej značku. Když něco drhne, netlač a zastav.",
     ]
-  - [
-      "Jak přesunout kolík",
-      "Po pokusu zastav na startu. 🧑 Dospělý vytáhne kolík nahoru. Srovnej průhled nad otvorem 2 cm. Dospělý zasune kolík oběma drážkami. Zůstává jedno křídlo stát? Zastav a požádej o kontrolu dolní drážky.",
-    ]
-craft_title: Křídla, drážky a kotouč
+checks:
+  - [Křídlo se nehýbe lehce, "Plastelína ho tiskne. Posuň kuličku výš."]
+  - [Jedno křídlo stojí, "Kolík minul jeho vidlici. Vytáhni ho a prostrč oběma."]
+craft_title: Křídla, kotouč a sloupky
 craft_link: Šablona
-craft_hint: Přenes obě křídla na tenký karton. Číslo na křídle udává výšku podložky. Kotouč obkresli na karton silný 4 mm. Drážky a otvory připraví dospělý.
+craft_hint: Křídla nalep na tenký karton. Kotouč a proužek čtverců nalep na silný karton. Pak vše vystřihni po čáře. Čísla na křídlech říkají, z kolika čtverců je jejich sloupek. Křížky ukazují otvory.

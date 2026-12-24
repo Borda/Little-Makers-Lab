@@ -1,36 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="108" viewBox="0 0 480 108">
-  <!-- From above, six plates bend in small steps. The enlarged joint shows first contact. -->
-  <rect x="1" y="1" width="478" height="106" rx="15" fill="#e9f1f3"/>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <g fill="none" stroke="#7195a4" stroke-width="2.5">
-      <path d="M37 62Q113 17 189 62"/>
-    </g>
-    <g fill="#e7d5be" stroke="#917c68" stroke-width="1.7">
-      <rect x="51" y="54" width="5" height="29" transform="rotate(-32 53.5 68.5)"/>
-      <rect x="70" y="38" width="5" height="29" transform="rotate(-22 72.5 52.5)"/>
-      <rect x="91" y="33" width="5" height="29" transform="rotate(-10 93.5 47.5)"/>
-      <rect x="112" y="31" width="5" height="29"/>
-      <rect x="133" y="34" width="5" height="29" transform="rotate(10 135.5 48.5)"/>
-      <rect x="154" y="42" width="5" height="29" transform="rotate(22 156.5 56.5)"/>
-    </g>
-    <g fill="none" stroke="#256383" stroke-width="1.7">
-      <path d="M155 30L292 12M155 72L292 98"/>
-    </g>
-    <circle cx="148" cy="51" r="22" fill="#e9f1f3" stroke="#fff" stroke-width="5"/>
-    <circle cx="148" cy="51" r="22" fill="none" stroke="#256383" stroke-width="2.2"/>
-    <path d="M146 44l7 3-3 10-7-2z" fill="#f47e6a" stroke="#903b32" stroke-width="1.6"/>
-    <g fill="#eeb578" stroke="#573d26" stroke-width="1.8">
-      <path d="M137 35l4 1-3 28-4-1z"/>
-      <path d="M156 39l4 1-10 27-4-1z"/>
-    </g>
-    <path d="M250 45c18 0 29-8 43-8 26 0 43 14 67 14 25 0 39-4 60-13" fill="none" stroke="#1b7183" stroke-width="2.6" stroke-dasharray="6 4"/>
-    <g fill="#eeb578" stroke="#573d26" stroke-width="2.2">
-      <path d="M292 12h8v79h-8z"/>
-      <path d="M327 16l8 3-35 72-7-3z"/>
-    </g>
-    <path d="M300 32l18 5-13 27-5-2z" fill="#f47e6a" stroke="#903b32" stroke-width="2.2"/>
-    <path d="M300 43l15 5" fill="none" stroke="#1b7183" stroke-width="2.6" stroke-dasharray="4 2"/>
-    <circle cx="300" cy="91" r="5" fill="#fff" stroke="#256383" stroke-width="2.7"/>
-    <path d="M361 19q-13 5-19 16m-1-8 1 8 8-2M343 94h-28m7-5-7 5 7 5" fill="none" stroke="#256383" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 108" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two bare cards stay flat; two cards with foam tilt until their near edges meet</title>
+  <rect x="0" y="0" width="480" height="108" rx="15" fill="#E8F0F3" stroke="none" stroke-width="0"/>
+  <g transform="translate(110 96)">
+    <rect x="-6.3" y="-84" width="6.3" height="84" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
   </g>
+  <g transform="translate(110 96)">
+    <rect x="0" y="-84" width="6.3" height="84" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <path d="M58 88L92 88M82.92 81.79L92 88L82.92 94.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M162 88L128 88M137.1 94.21L128 88L137.1 81.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M240 12V96" fill="none" stroke="#C3CDD4" stroke-width="2"/>
+  <path d="M355.9 75.0L347.8 33.0L372.2 33.0L364.1 75.0Z" fill="#F4A79B" stroke="#9C2F22" stroke-width="2"/>
+  <g transform="translate(360 96) rotate(-11)">
+    <rect x="-6.3" y="-84" width="6.3" height="84" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <g transform="translate(360 96) rotate(11)">
+    <rect x="0" y="-84" width="6.3" height="84" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <path d="M308 88L342 88M332.9 81.79L342 88L332.9 94.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M412 88L378 88M387.1 94.21L378 88L387.1 81.79" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

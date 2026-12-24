@@ -1,22 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 316" stroke-linecap="round" stroke-linejoin="round">
-<rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
-<path d="M34 40H420V262H34Z" fill="#FFFFFF" stroke="#B8C7CE" stroke-width="3"/>
-<rect x="68" y="60" width="252" height="172" rx="24" fill="none" stroke="#4A5560" stroke-width="2.5"/>
-<rect x="74" y="66" width="240" height="160" rx="18" fill="#A9D6EA" stroke="#153449" stroke-width="4"/>
-<circle cx="144" cy="146" r="30" fill="#D5DCE2" stroke="#153449" stroke-width="3.2"/>
-<path d="M144 94L144 98" fill="none" stroke="#1C62A4" stroke-width="5"/>
-<path d="M144 112L137 98L151 98Z" fill="#1C62A4"/>
-<g transform="translate(336 236) rotate(-12)">
-<path d="M0 0L-12 -4V4Z" fill="#E7B36F" stroke="#153449" stroke-width="1.5"/>
-<path d="M-12 -4H-78V4H-12Z" fill="#FAC151" stroke="#925932" stroke-width="2"/>
-<path d="M0 0L-4 -1.4V1.4Z" fill="#153449"/>
+  <title>A click hand warmer on its outline</title>
+  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
+  <rect x="34" y="26" width="400" height="236" rx="2" fill="#FFFFFF" stroke="#B8C7CE" stroke-width="2"/>
+  <rect x="55.35" y="47.35" width="241.3" height="165.3" rx="27.55" fill="none" stroke="#4A5560" stroke-width="1.6"/>
+  <rect x="62" y="54" width="228" height="152" rx="20.9" fill="#A9D6EA" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M276.7 84.4L276.7 188.9L176.0 188.9" fill="none" stroke="#86BEDA" stroke-width="2.4"/>
+  <circle cx="128.5" cy="130" r="28.5" fill="#D5DCE2" stroke="#4A6273" stroke-width="1.7"/>
+  <g data-symbol="sections/clock" transform="translate(368 98) scale(1.6 1.6)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="28" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M59 34A27.1 27.1 0 0 1 11.5 49.7A30 30 0 0 0 59 34Z" fill="#2E968B"/>
+<path d="M8.2 26Q10.5 15.5 19.5 10.8" fill="none" stroke="#B5EBE3" stroke-width="2.2"/>
+<circle cx="32" cy="32" r="21.5" fill="#FFFAEF" stroke="#0B5A55"/>
+<path d="M32 14V15.5M50 32H48.5M32 50V48.5M14 32H15.5" fill="none" stroke="#2E968B" stroke-width="2.8"/>
+<path d="M32 32V21.5M32 32L41 37.4" fill="none" stroke="#153449" stroke-width="3.6"/>
+<circle cx="32" cy="32" r="3.2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
 </g>
-<path d="M34 282H420V300H34Z" fill="#E8F1F7" stroke="#153449" stroke-width="2.5"/>
-<path d="M34 282V300M72 282V291M110 282V300M148 282V291M186 282V300M224 282V291M262 282V300M300 282V291M338 282V300M376 282V291M414 282V300" fill="none" stroke="#153449" stroke-width="2"/>
-<path d="M491.72 37.9H508.28V56H491.72Z" fill="#4A5560" stroke="#153449" stroke-width="2"/>
-<circle cx="500" cy="100" r="46" fill="#4A5560" stroke="#153449" stroke-width="2.5"/>
-<circle cx="500" cy="100" r="35.88" fill="#F6F1E0" stroke="#153449" stroke-width="1.5"/>
-<path d="M500 100L500 72.4" fill="none" stroke="#BC3B25" stroke-width="2.5"/>
-<path d="M470 176H520V232H560Q574 232 574 248Q574 266 556 266H458Q440 266 440 248Q440 232 470 232Z" fill="#7A5BA8" stroke="#153449" stroke-width="3"/>
-<path d="M470 190H520M470 204H520" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+<!-- end sections/clock -->
+  </g>
+  <g data-symbol="supplies/pencil" transform="translate(250 240) rotate(45) scale(1.7 1.7)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
+</g>
+</g>
+<!-- end supplies/pencil -->
+  </g>
+  <g data-symbol="supplies/sock" transform="translate(512 148) scale(2.4 2.4)">
+<g transform="translate(-32 -32)">
+<path d="M27 14H50V36Q52 48 43 51.5L25 58.5Q11 62 8 51.5Q6.5 43 15 39.5L23 36Q27 34 27 29Z" fill="#F57D66"/>
+<path d="M44.5 15H50V36L44 38Z" fill="#D95B46"/>
+<path d="M22.5 52.5L37 47L38 53.4L25 58.5Z" fill="#D95B46"/>
+<path d="M50.1 34Q36 34.5 38 53.4L43 51.5Q52 48 50.1 34Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M15 39.5Q26 46 25 58.5Q11 62 8 51.5Q6.5 43 15 39.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M13 45.5Q12 47 12.2 49" fill="none" stroke="#FFF4C9" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M31.5 20V28" fill="none" stroke="#FF9C8C" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M38 53.4L25 58.5M15 39.5L23 36Q27 34 27 29V14H50V34" fill="none" stroke="#9C2F22" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="5" width="29" height="11" rx="3" fill="#FAC151"/>
+<path d="M49 5H50Q53 5 53 8V13Q53 16 50 16H49Z" fill="#DE9F2F"/>
+<path d="M30 8.5V12.5M35.5 8.5V12.5M41 8.5V12.5M46.5 8.5V12.5" fill="none" stroke="#8A5A12" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="24" y="5" width="29" height="11" rx="3" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+</g>
+<!-- end supplies/sock -->
+  </g>
+  <rect x="34" y="276" width="400" height="26" rx="3" fill="#E8F1F7" stroke="#4A6273" stroke-width="2"/>
+  <path d="M47.3 276V283M60.7 276V283M74.0 276V283M87.3 276V283M100.7 276V288M114.0 276V283M127.3 276V283M140.7 276V283M154.0 276V283M167.3 276V288M180.7 276V283M194.0 276V283M207.3 276V283M220.7 276V283M234.0 276V288M247.3 276V283M260.7 276V283M274.0 276V283M287.3 276V283M300.7 276V288M314.0 276V283M327.3 276V283M340.7 276V283M354.0 276V283M367.3 276V288M380.7 276V283M394.0 276V283M407.3 276V283M420.7 276V283" fill="none" stroke="#4A6273" stroke-width="1.6"/>
 </svg>

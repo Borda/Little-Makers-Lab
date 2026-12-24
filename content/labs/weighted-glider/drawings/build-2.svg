@@ -1,16 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<path d="M27 145L94 78H216V145Z" fill="#E3F0FF" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M48 124L94 78H216V124Z" fill="#A1DDF1" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M48 124H216" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5"/>
-<path d="M221 124L221 145 M215.0 124.0L227.0 124.0 M215.0 145.0L227.0 145.0" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="160" y="183" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">2 cm</text>
-<path d="M247 110H272" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M272,110 258.0,116.0 258.0,104.0Z" fill="#066E69" stroke="#066E69" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M287 108H381M327 109V130H341V109" fill="none" stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M334 102L287 102M334 102L381 102" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
-<path d="M307 62Q293 65 292 94" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M292,94 286.5,79.8 298.5,80.2Z" fill="#066E69" stroke="#066E69" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M359 62Q373 65 375 94" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M375,94 368.1,80.4 380.0,79.6Z" fill="#066E69" stroke="#066E69" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fold two corners to the crease</title>
+  <path d="M150.7 13.3L145.1 13.3M139.1 13.3L133.4 13.3M127.4 13.3L121.8 13.3M115.8 13.3L110.2 13.3M104.2 13.3L98.5 13.3M92.5 13.3L86.9 13.3M80.9 13.3L75.3 13.3M69.3 13.3L63.6 13.3M57.6 13.3L52.0 13.3M52.0 13.3L52.0 18.9M52.0 24.9L52.0 30.6M52.0 36.6L52.0 42.2M52.0 48.2L52.0 53.8M52.0 59.8L52.0 65.5M52.0 71.5L52.0 77.1M52.0 83.1L52.0 88.7M52.0 94.7L52.0 100.4M52.0 106.4L52.0 112.0" fill="none" stroke="#8FA9BD" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M150.7 210.7L145.1 210.7M139.1 210.7L133.4 210.7M127.4 210.7L121.8 210.7M115.8 210.7L110.2 210.7M104.2 210.7L98.5 210.7M92.5 210.7L86.9 210.7M80.9 210.7L75.3 210.7M69.3 210.7L63.6 210.7M57.6 210.7L52.0 210.7M52.0 210.7L52.0 205.1M52.0 199.1L52.0 193.4M52.0 187.4L52.0 181.8M52.0 175.8L52.0 170.2M52.0 164.2L52.0 158.5M52.0 152.5L52.0 146.9M52.0 140.9L52.0 135.3M52.0 129.3L52.0 123.6M52.0 117.6L52.0 112.0" fill="none" stroke="#8FA9BD" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M52.0 112.0L150.7 13.3L331.2 13.3L331.2 210.7L150.7 210.7Z" fill="#E4F0FB" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M52.0 112.0L150.7 112.0L150.7 13.3Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M52.0 112.0L150.7 112.0L150.7 210.7Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M150.7 112.0L159.0 112.0M165.0 112.0L173.4 112.0M179.4 112.0L187.7 112.0M193.7 112.0L202.1 112.0M208.1 112.0L216.4 112.0M222.4 112.0L230.8 112.0M236.8 112.0L245.1 112.0M251.1 112.0L259.5 112.0M265.5 112.0L273.8 112.0M279.8 112.0L288.2 112.0M294.2 112.0L302.5 112.0M308.5 112.0L316.9 112.0M322.9 112.0L331.2 112.0" fill="none" stroke="#1C62A4" stroke-width="2.6" stroke-linecap="butt"/>
+  <path d="M67.0 29.3Q115.9 29.3 132.8 91.3M136.4 80.9L132.8 91.3L124.5 84.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M67.0 194.7Q115.9 194.7 132.8 132.7M124.5 139.8L132.8 132.7L136.4 143.1" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

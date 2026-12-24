@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: ticket-rule
 views:
   preview: { position: [1, -12, 44], target: [0, 0, 0], lens: 68, size: [1440, 880] }
   lab: { position: [0, -10, 44], target: [0, 0, 0], lens: 67, size: [1440, 780] }
 minutes: 15
 age: 7–12
+next: binary-search
 difficulty: easy
 verification: geometry
 layout: card

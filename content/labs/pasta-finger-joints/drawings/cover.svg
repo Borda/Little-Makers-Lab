@@ -1,24 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="147" viewBox="0 0 510 147">
-<g transform="translate(-12 -3) scale(1.33 .69)">
-<rect x="14" y="20" width="370" height="180" rx="2" fill="#fbfaf4" stroke="#aab8b8" stroke-width="2"/>
-<rect x="66" y="92" width="112" height="39" rx="2" fill="#f7c75c" stroke="#946024" stroke-width="2"/>
-<path d="M68 99L176 99" fill="none" stroke="#c28c2d" stroke-width="1.3" stroke-linecap="round"/>
-<path d="M68 106L176 106" fill="none" stroke="#c28c2d" stroke-width="1.3" stroke-linecap="round"/>
-<path d="M68 117L176 117" fill="none" stroke="#c28c2d" stroke-width="1.3" stroke-linecap="round"/>
-<path d="M68 124L176 124" fill="none" stroke="#c28c2d" stroke-width="1.3" stroke-linecap="round"/>
-<text x="129" y="118" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="16" font-weight="700" fill="#24354c">A</text>
-<rect x="108" y="80" width="17" height="62" rx="2" fill="#8cb9ed" stroke="#466990" stroke-width="2"/>
-<g transform="rotate(0 192 131)">
-<rect x="206" y="92" width="112" height="39" rx="2" fill="#f7c75c" stroke="#946024" stroke-width="2"/>
-<path d="M208 99L316 99" fill="none" stroke="#c28c2d" stroke-width="1.3" stroke-linecap="round"/>
-<path d="M208 106L316 106" fill="none" stroke="#c28c2d" stroke-width="1.3" stroke-linecap="round"/>
-<path d="M208 117L316 117" fill="none" stroke="#c28c2d" stroke-width="1.3" stroke-linecap="round"/>
-<path d="M208 124L316 124" fill="none" stroke="#c28c2d" stroke-width="1.3" stroke-linecap="round"/>
-<text x="269" y="118" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="16" font-weight="700" fill="#24354c">B</text>
-</g>
-<rect x="146" y="123" width="92" height="9" rx="2" fill="#8cb9ed" stroke="#466990" stroke-width="2"/>
-<circle cx="192" cy="136" r="4" fill="#305795"/>
-<rect x="112" y="54" width="56" height="12" rx="2" fill="#b6764d" stroke="#5a3620" stroke-width="2"/>
-<rect x="218" y="54" width="56" height="12" rx="2" fill="#b6764d" stroke="#5a3620" stroke-width="2"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A pasta joint in its starting position with two loose stops</title>
+  <rect x="2" y="2" width="716" height="296" rx="6" fill="#FFFFFF" stroke="#4A6273" stroke-width="3"/>
+  <rect x="90" y="142" width="240" height="84" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
+  <rect x="91.5" y="208" width="237" height="16.5" rx="0" fill="#E3AE3C"/>
+  <path d="M93 205H327M93 184H327M93 163H327" fill="none" stroke="#C99630" stroke-width="1.4"/>
+  <rect x="105" y="94" width="72" height="186" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="2"/>
+  <text data-role="part" x="228" y="199.882" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44.1176">A</text>
+  <g transform="translate(360 226)">
+    <rect x="30" y="-84" width="240" height="84" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
+    <rect x="31.5" y="-18" width="237" height="16.5" rx="0" fill="#E3AE3C"/>
+    <path d="M33 -21H267M33 -42H267M33 -63H267" fill="none" stroke="#C99630" stroke-width="1.4"/>
+    <text data-role="part" x="162" y="-26.1176" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44.1176">B</text>
+  </g>
+  <path d="M270 232L360 232L450 232" fill="none" stroke="#1F4E86" stroke-width="19.2"/>
+  <path d="M270 232L360 232L450 232" fill="none" stroke="#9CC7F0" stroke-width="15.2"/>
+  <rect x="210" y="40" width="120" height="48" rx="1.5" fill="#C98A5B" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="211.5" y="79" width="117" height="8" rx="0" fill="#B07146"/>
+  <path d="M210 64h120" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="390" y="40" width="120" height="48" rx="1.5" fill="#C98A5B" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="391.5" y="79" width="117" height="8" rx="0" fill="#B07146"/>
+  <path d="M390 64h120" fill="none" stroke="#8F4A26" stroke-width="2"/>
 </svg>

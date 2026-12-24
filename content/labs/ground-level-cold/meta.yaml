@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: ground-level-cold
 views:
-  preview: { position: [-45, -330, 92], target: [0, 0, 90], lens: 38, size: [1440, 880] }
-  lab: { position: [-45, -335, 92], target: [0, 0, 90], lens: 38, size: [1440, 760] }
-minutes: 30
-age: 8–12
+  preview: { position: [-34, -250, 72], target: [0, 0, 65], lens: 38, size: [1440, 880] }
+  lab: { position: [-50, -395, 74], target: [0, 0, 62], lens: 38, size: [1440, 594] }
+minutes: 40
+age: 7–12
+next: temperature-inversion
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 5 / 150 cm
+caption: 5 / 100 cm
 comparison: drawings/compare.svg

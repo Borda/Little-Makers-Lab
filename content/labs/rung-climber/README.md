@@ -1,23 +1,30 @@
 # 🪜 Rung climber
 
-Turn a disc and compare two offsets of the drive pin. Count the last rung passed by the body catch after five rotations. [Climbing figure](../climbing-figure/) compares alternating cord pulls. This model sets the stroke with a crank and uses two one-way paper catches.
+Turn a paper wheel and compare two distances of its hole from the middle. Read the number beside the lower edge of card A after five turns. [Climbing figure](../climbing-figure/) compares alternating cord pulls. This model sets the step with a crank and climbs with two one-way paper catches.
 
 ## 🧰 Build and trial
 
-Use a dry, level indoor table. Tape the incline to the table and a broad 12 cm box. An adult cuts the narrow slots, checks the support and lifts the climber off the ladder to reset it. Stop at a jam, a loose part or a car outside the side guides. Keep fingers away from moving catches and crank. Use reused cardboard and stiff paper. Estimate CZK 10–35 for tape and fasteners. No materials were purchased.
+Use a dry, level indoor table. An adult cuts the corrugated board, the four rail strips and the spacer strip in advance, then pierces the marked crosses with an awl. The child does everything else. Tape the foot of the slope to the table and keep the 10 cm stack of books still. Stop turning at a jam, a loose part or a card outside the rails. Keep fingers out from under the moving cards.
 
-Use the same start rung, board, catch positions and directions in both settings. Start with the pin pointing down the slope. Turn the disc by its rim, without supporting the body. Record the last rung that A passed, the number of slips and any stop. A zero or one-rung gain is a result. A friend can call out the rung numbers and look underneath from the open downhill end. Reset the position and angle between trials. Check catch stiffness, pull-out, friction and transfer under load on a physical prototype.
+A and B are two equal cards with the catch in the same place, so the two catch tips are as far apart as the two pins of the rod. The cards slide on top of the straws. Both crank pins stay in the wheel all the time. To change the hole, open the legs of one pin, lift the rod across to the other pin and flatten the unused legs on the wheel.
+
+Use the same slope, start line and turning direction for both holes. Start with the holes pointing down the slope. Turn the wheel by its rim without pushing the cards. A turn ends when the holes point down again. A result of zero is a result too. Reused card, 12 straws, 4 split pins and tape cost about CZK 50–80. No materials were purchased.
+
+No physical prototype has been tried. Check first whether the fold of the catches is soft enough to pass a straw, whether the coin is heavy enough and whether the wheel turns freely.
 
 ## 📐 Geometry
 
-The nominal cross slot passes a 3 mm pin through both full revolutions. The 1.6 cm and 3.0 cm offsets give strokes of 3.2 and 6.0 cm. The two catches clear their respective rung edges by at least 0.30 cm in the ideal calculation. The vertical overlap is 0.15 cm, and body side play is 0.20 cm. The ideal geometry permits one versus two rungs per turn. That calculation assumes slow movement, perfect engagement and no slip. The drawing shows the same guide and paired catch positions as the model.
+The rungs are 1.6 cm apart. The holes at 1.6 and 3.2 cm give strokes of 3.2 and 6.4 cm. With the 12 cm rod each catch passes its rung by 0.80 cm in both settings, so an error of several millimetres does not change which rung it finds. The ideal calculation gives one and three rungs per turn. It assumes slow movement, full engagement and no slip.
+
+A catch tip hangs 0.40 cm below the card. That is lower than the middle of a 0.60 cm straw and 0.20 cm above the board. At the shortest reach A and B stay 0.80 cm apart. The side play is 0.50 cm and the wheel runs 0.40 cm above the rails. The 24 rungs and the numbers 0 to 18 cover five turns of three rungs.
 
 ## 🔬 Checked science
 
-- A springy pawl can flex across a tooth in one direction and lock against it in the other.[^pawl] The source shows a pivoted pawl. The climber adapts this action to two flexible catches working in alternation. A ratchet spanner also uses a one-way catch.[^spanner]
+- A springy pawl can flex across a tooth in one direction and lock against it in the other.[^pawl] The source shows a pivoted pawl. The climber adapts this action to two flexible paper catches working in turn. A ratchet spanner also uses a one-way catch.[^spanner]
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Self-closing door*. Set the time to 90 minutes instead of 75. Redraw the illustrations in the shared style. Rearrange the picture guide into 10 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Climber body and slider* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Rung climber* and revise the trial instructions.
 - **v1.0** — Introduce *Rung climber* as a Czech and English activity card with illustrations, a checked 3D model.

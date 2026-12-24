@@ -1,27 +1,28 @@
 title: Medový závod
 question: 🔮 Odhadni – Který med doteče dál za minutu?
 materials:
-  - item: 🥄 4 lžičky tekutého medu
+  - item: 🍯 4 lžičky tekutého medu
     detail: z jedné sklenice
   - item: 💧 Vlažná voda
-  - item: 🟨 Páska na startovní značku na boku talíře
+  - item: 🟨 Páska 2 cm a 🧾 papírová utěrka
 tools:
-  - item: 🍽️ Hladký talíř, tác a 📚 kniha vysoká 4 cm
+  - item: 🥏 Plochý talíř 22 × 16 cm a tác
   - item: 🥛 2 hrnky, miska a 🥄 2 stejné lžičky
-  - item: 📏 Pravítko a ⏳ minutka
+  - item: 📚 Kniha 4 cm, 📏 pravítko, 🕒 minutka a ✏️ tužka
 steps:
-  - 🧑 Půlku medu chlaď 15 min v lednici, půlku nech stejně dlouho ve vlažné lázni.
-  - Tipni vítěze. Označ start na suchém talíři. Na čáru dej vedle sebe půl lžičky z každého hrnku. Pojmenuj oba závodníky.
-  - 📚 Podlož konec u kapek. Za 1 min změř stopy od startu po špičku. ✅ Zapiš délky.
-  - Talíř očisti a osuš. Med drž v chladu a lázni. Zopakuj dvakrát, vždy prohoď strany.
+  - Do 2 hrnků dej po 2 lžičkách medu. Jeden dej do lednice, druhý do vlažné lázně od 🧑 dospělého. ⏳ Počkej 15 min.
+  - Nalep pásku na bok talíře 3 cm od konce. Naproti ní kápni 5 cm od sebe půl lžičky z každého hrnku. Tipni vítěze.
+  - 📚 Podlož konec u kapek a spusť minutku. ⏳ Po 1 min polož talíř rovně. Když klouže, přestaň.
+  - Změř stopy od startu po špičku. ✅ Zapiš délky. Talíř umyj a osuš. Zopakuj dvakrát, vždy prohoď strany.
 rows: [Jízda, Studený (cm), Vlažný (cm)]
 variants: [První, Druhá, Třetí]
-reason: Teplo rozhýbe drobné částečky medu, a tak snáz kloužou jedna po druhé. Proto vlažný med steče dál než studený. Med z lednice se i hůř maže.
-help: Připravte vlažnou lázeň z kohoutku. Zajistěte talíř. Rozlitou vodu hned utřete.
+reason: Vyšel ti tip? Teplo víc rozhýbe drobné částečky medu, a tak snáz kloužou jedna po druhé. Proto vlažný med steče dál než studený. Med z lednice se i hůř maže.
+help: Připravte jen vlažnou lázeň z kohoutku. Ověřte, že talíř neklouže. Rozlitou vodu hned utřete.
 challenges:
-  - Hlas, která medová špička je dál. Doběhl favorit první?
-  - O kolik cm se liší stopy po minutě?
-  - Tipni vítěze po prohození drah. Osuš talíř, dodrž dávky, sklon i 1 min.
+  child: Ve které jízdě se délky stop lišily nejvíc? O kolik cm?
+  teen: Podlož talíř nižší knihou. Tipni, jak se změní obě stopy. Dávky i 1 min dodrž.
+easier: Pusť jen jednu vlažnou kapku. Ukaž prstem, kam doteče.
+next: Med dojel do cíle. Teď pusť po svahu dva lávové proudy.
 how: 🛠️ Připrav dvě kapky medu
 why: 💡 Pochop, jak med teče
 test: 🧪 Změř délky stop
@@ -30,17 +31,19 @@ gap: Výška podložky
 construction:
   - [
       "Rozděl med",
-      "🧑 Dej do každého hrnku dvě lžičky medu. Jeden dej na 15 minut do lednice. Dospělý postaví druhý na stejnou dobu do vlažné vody. Voda nesmí do medu.",
+      "Do dvou stejných hrnků dej po 2 lžičkách medu. Každý hrnek má svou lžičku. Jeden hrnek dej do lednice. 🧑 Dospělý nalije do misky trochu vlažné vody. Postav do ní druhý hrnek. Musí stát, ne plavat. ⏳ Počkej 15 minut. Zatím si s dospělým vyzkoušej obrázek 3 s prázdným talířem. Nesmí klouzat.",
     ]
   - [
-      "Vyzkoušej podpěru",
-      "🧑 Na suchém tácu podlož jeden konec prázdného talíře knihou vysokou 4 cm. Dospělý ověří, že talíř neklouže. Vyndej knihu a polož talíř opět rovně.",
+      "Kápni na start",
+      "Polož suchý talíř rovně na tác. Na bok nalep pásku 3 cm od konce. Dál od pásky kápni půl lžičky studeného medu. Vlažný kápni 5 cm vedle, blíž k pásce. Obě kapky leží naproti pásce. Med ze lžičky shrň prstem. Jak se závodníci jmenují?",
     ]
   - [
-      "Srovnej kapky",
-      "Na boku talíře označ páskou start asi 3 cm od konce. Dej vedle sebe půl lžičky každého medu do stejné vzdálenosti od kraje. Mezi kapkami nech mezeru.",
+      "Nakloň talíř",
+      "Jednou rukou zvedni konec u kapek. Druhou rukou pod něj zasuň knihu a hned spusť minutku. Druhý konec zůstává na tácu. Když talíř klouže, přestaň a zavolej dospělého. ⏳ Po 1 minutě vytáhni knihu, polož talíř rovně a změř obě stopy. Po závodě vrať hrnky do lednice a do lázně.",
     ]
+checks:
+  - ["Kapky se slily", "Talíř umyj a osuš. Kápni znovu a nech mezi středy kapek 5 cm."]
   - [
-      "Zvedni konec u startu",
-      "🧑 Připrav minutku. S dospělým podlož knihou konec u kapek a hned spusť čas. Vzdálený konec zůstává na tácu. Pokud talíř klouže, pokus zastav.",
+      "Obě stopy uhýbají ke kraji",
+      "Polož tác na rovný stůl. Srovnej knihu podél konce talíře. Talíř umyj, osuš a závod zopakuj.",
     ]

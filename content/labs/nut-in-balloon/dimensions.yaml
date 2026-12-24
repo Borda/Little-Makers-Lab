@@ -1,4 +1,8 @@
 # Centimetres.
-side: 4
-thickness: 0.3
-track: [30, 8]
+side: 2.5
+strip: [17, 5]
+card: 0.05
+core: { diameter: 4.2, wall: 0.1 }
+paper: [29.7, 21]
+start: 3.5
+run: 24

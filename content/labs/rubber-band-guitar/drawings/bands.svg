@@ -1,14 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="154" viewBox="0 0 500 154">
-  <!-- Top view, with the three band widths exaggerated for comparison at A4 size. -->
-  <rect x="52" y="7" width="350" height="140" rx="9" fill="#edb574" stroke="#6b4533" stroke-width="3"/>
-  <rect x="63" y="17" width="328" height="120" rx="4" fill="#cc9a70" stroke="#6b4533" stroke-width="3"/>
-  <path d="M66 21H389M67 21V132" fill="none" stroke="#a36d50" stroke-width="5"/>
-  <path d="M50 41H403" stroke="#174681" stroke-width="5" stroke-linecap="round"/>
-  <path d="M50 77H403" stroke="#16604f" stroke-width="9" stroke-linecap="round"/>
-  <path d="M50 113H403" stroke="#aa3b29" stroke-width="14" stroke-linecap="round"/>
-  <g fill="#153449">
-    <text x="424" y="53" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">A</text>
-    <text x="424" y="89" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">B</text>
-    <text x="424" y="125" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">C</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 102" stroke-linecap="round" stroke-linejoin="round">
+  <title>Loose bands of three lengths and how far the box stretches each</title>
+  <path d="M318.6 4V98M35 4V98" fill="none" stroke="#8F4A26" stroke-width="9"/>
+  <rect x="44.25" y="12.25" width="202.5" height="13.5" rx="6.75" fill="none" stroke="#1F4E86" stroke-width="6.5"/>
+  <rect x="44.25" y="12.25" width="202.5" height="13.5" rx="6.75" fill="none" stroke="#3E86D0" stroke-width="3.9"/>
+  <text data-role="part" x="15" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">A</text>
+  <path d="M254 19L309.6 19M301.3 13.35L309.6 19L301.3 24.65" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="44.25" y="44.25" width="221.5" height="13.5" rx="6.75" fill="none" stroke="#1F6B45" stroke-width="6.5"/>
+  <rect x="44.25" y="44.25" width="221.5" height="13.5" rx="6.75" fill="none" stroke="#33A06F" stroke-width="3.9"/>
+  <text data-role="part" x="15" y="59" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">B</text>
+  <path d="M273 51L309.6 51M301.3 45.35L309.6 51L301.3 56.65" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="44.25" y="76.25" width="240.5" height="13.5" rx="6.75" fill="none" stroke="#9C2F22" stroke-width="6.5"/>
+  <rect x="44.25" y="76.25" width="240.5" height="13.5" rx="6.75" fill="none" stroke="#F0703A" stroke-width="3.9"/>
+  <text data-role="part" x="15" y="91" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">C</text>
+  <path d="M292 83L309.6 83M301.3 77.35L309.6 83L301.3 88.65" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

@@ -1,30 +1,61 @@
 title: Suchý kapesník pod vodou
-question: 🔮 Odhadni – Kdy zůstane kapesník suchý?
+question: 🔮 Odhadni – Ze kterého ponoru vytáhneš kapesník suchý?
 materials:
   - item: 🧾 3 suché kapesníky
+    detail: na výzvy další 2
   - item: 💧 Voda
-    detail: vrstva asi 11 cm
+    detail: vrstva 10 cm
 tools:
-  - item: 🥛 Čirý kelímek (plast)
-    detail: asi 6 cm
+  - item: 🥛 Čirý plastový kelímek
+    detail: vysoký asi 6 cm
   - item: 🥣 Čirá nádoba (plast)
-    detail: min. 12 cm
-  - item: 🧵 Utěrka
+    detail: hloubka 13, šířka 20 cm
+  - item: 🧵 Suchá utěrka a ✏️ tužka
 steps:
-  - Vmáčkni kapesník na dno tak, aby po otočení nevypadl.
-  - 🧑 U stolu ponoř kelímek dnem vzhůru celý pod vodu. Po 5 s ho vytáhni stejně rovně.
-  - ✅ Osuš ruce i kelímek. Zapiš, zda je kapesník na dotek suchý, či mokrý.
-  - Vlož nový kapesník. 🧑 Ponoř kelímek stejně hluboko a nakloň ho šikmo. Po 5 s vytáhni a sáhni. Osuš kelímek a ponoř rovně třetí kapesník.
-rows: [Ponoření, Můj tip, Kapesník]
-variants: [A · Rovně, B · Otočení, C · Rovně]
-reason: Vzduch nemá kudy ven, a tak vodu ke kapesníku nepustí. Po naklonění vybublá a voda vteče dovnitř.
-help: Zůstaňte u dítěte a pomáhejte s vodou. Při rozlití zastavte a utřete stůl i podlahu.
+  - Zmačkej kapesník a vmáčkni ho na dno kelímku. Otoč kelímek dnem vzhůru. Drží?
+  - "Nakresli tip: kolečko suchý, kapka mokrý. 🧑 S dospělým ponoř kelímek rovně celý pod vodu. ⏳ Počítej do pěti."
+  - Vytáhni ho rovně. Osuš kelímek i ruce. ✅ Sáhni na kapesník. Nakresli kolečko, nebo kapku.
+  - S novým kapesníkem polož kelímek pod vodou na bok. Počítej, sáhni, nakresli. Osuš kelímek i uvnitř. Třetí kapesník ponoř rovně.
+rows: [Kelímek, Můj tip, Kapesník]
+variants: [Rovně, Na boku, Znovu rovně]
+reason: Vzduch nemá z rovného kelímku kudy ven, a tak vodu nepustí. Na boku vybublá a voda vteče na jeho místo. Vyšel ti tip? Ponoř v dřezu misku dnem vzhůru. Kdy vybublá?
+help: Nalijte předem do nádoby na stole 10 cm vody. Buďte stále u dítěte. Rozlitou vodu hned utřete, nádobu pak vylijte.
 challenges:
-  - Ohlas „suchý“ či „mokrý“.
-  - Shodly se oba rovné ponory?
-  - Jen k první bublině. Tipni suchost.
+  young: U první bubliny zavolej „blub!“.
+  child: Rovně 5 s, nebo 20 s? Co je sušší?
+  teen: Kolik náklonu snese suchý kapesník?
+easier: Zkus jen jeden rovný ponor. Je kapesník suchý?
+next: Vzduch vodu nepustil. Teď mu udělej cestu ven!
 how: 🛠️ Připrav kelímek
 why: 💡 Pochop vzduchovou kapsu
 test: 🧪 Doruč dopis potápěči
 improve: 🚀 Zkus víc
 gap: Hloubka vody
+construction:
+  - [
+      Vmáčkni kapesník na dno,
+      "Zmačkej celý suchý kapesník do koule. Vmáčkni ho prsty až na dno suchého kelímku. Otoč kelímek dnem vzhůru a jemně zatřes. Drží kapesník?",
+    ]
+  - [
+      Ponoř kelímek rovně,
+      "Chyť kelímek shora za dno. Otvor míří rovně dolů. Pomalu ho tlač do vody, až je celý pod hladinou. Co cítíš v ruce? ⏳ Počítej nahlas do pěti. Vytáhni kelímek stejně rovně. Vylila se voda na stůl? Přestaň a zavolej dospělého.",
+    ]
+  - [
+      Osuš a sáhni,
+      "Nech kelímek nad nádobou okapat. Postav ho dnem vzhůru na stůl a osuš ho utěrkou. Osuš si i ruce. Teprve teď kelímek otoč a vytáhni kapesník. Je na dotek suchý, nebo mokrý?",
+    ]
+  - [
+      Nakresli výsledek,
+      "Je kapesník suchý? Nakresli do tabulky kolečko. Je mokrý? Nakresli kapku. Pak vmáčkni na dno kelímku nový suchý kapesník.",
+    ]
+  - [
+      Polož kelímek na bok,
+      "Ponoř kelímek zase rovně, celý pod vodu. Teď ho pod vodou pomalu polož na bok. Co vidíš? ⏳ Počítej do pěti a vytáhni ho. Sáhni na kapesník a nakresli značku.",
+    ]
+  - [
+      Zkus znovu rovně,
+      "Vyndej mokrý kapesník. Osuš kelímek uvnitř i venku a osuš si ruce. Vmáčkni na dno třetí suchý kapesník. Zopakuj rovný ponor. Vyšel stejně jako první?",
+    ]
+checks:
+  - ["Kapesník vypadl", "Koule byla malá. Kapesník trochu rozbal, ať se opírá o stěny, a vmáčkni ho znovu."]
+  - ["Mokrý i po rovném ponoru", "Unikla bublina? Osuš kelímek i ruce, vezmi nový kapesník a ponoř ho pomalu a rovně."]

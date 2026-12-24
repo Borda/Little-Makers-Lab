@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: air-stream-ball
 views:
-  preview: { position: [34, -86, 57], target: [5, 0, 20], scale: 66, size: [1440, 880] }
-  lab: { position: [34, -86, 57], target: [5, 0, 20], scale: 80, size: [1440, 650] }
+  preview: { position: [34, -86, 57], target: [4.5, 0, 16], scale: 73, size: [1440, 880] }
+  lab: { position: [34, -86, 57], target: [6, 0, 16], scale: 94, size: [1440, 650] }
 minutes: 15
 age: 7–12
+next: air-wake
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 cm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

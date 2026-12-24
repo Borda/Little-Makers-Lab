@@ -1,12 +1,13 @@
-"""Build the stack and matching plan used to compare contour spacing.
+"""Build the stack of squares whose traced outlines become a contour map.
 
-Purpose: Give the contour map card a scale model of four equal-thickness cardboard levels and their traced outlines.
+Purpose: Give the contour map card a scale model of four equal-thickness cardboard levels faced with graph paper.
 Scope: Read centimetres from out/geometry.json and model the same offset between each pair of successive cardboard
-    levels. Paper marks on the adjacent map follow the finished square edges. The optional egg-carton hills are
+    levels. The hill stands on its map sheet beside a drawn sun. The traced lines stay out of the opening because
+    they would answer the question. The optional egg-carton hills are
     modelled as square pulp cups: one upside down and one with slit corners and spread walls. A pencil lying on one
     and three cardboard layers marks each contour.
 Usage: Run make model contour-map or make lab contour-map from the repository root.
-Outputs: Add the stepped hill and its map to the shared scene and report the left and right spacing of each pair.
+Outputs: Add the stepped hill and its map sheet to the shared scene and report the left and right spacing of each pair.
     Report the contour gaps of both egg-carton hills for the smallest and largest cup, on the hills and as traced
     from above. The egg-carton hills are hidden from the render.
 Failure: Raise ValueError if a level fails to touch its support, if a contour step differs from the prescribed spacing
@@ -16,7 +17,7 @@ Used by: The shared studio entry point during geometry verification and illustra
 """
 
 from itertools import pairwise
-from math import hypot, isclose, sqrt
+from math import cos, hypot, isclose, sin, sqrt, tau
 from typing import NamedTuple
 
 import bpy
@@ -237,33 +238,83 @@ def _egg_landscape(data: dict) -> None:
         )
 
 
+def _ruling(name: str, centre: tuple, size: tuple, top: float, spacing: float, ink: bpy.types.Material) -> None:
+    """Rule a horizontal sheet with thin lines at a fixed spacing measured from its front left corner."""
+    (x, y), (width, depth) = centre, size
+    for index in range(1, round(width / spacing + 0.49)):
+        box(name, (x - width / 2 + index * spacing, y, top), (0.022, depth, 0.002), ink, 0)
+    for index in range(1, round(depth / spacing + 0.49)):
+        box(name, (x, y - depth / 2 + index * spacing, top), (width, 0.022, 0.002), ink, 0)
+
+
+def _sun(centre: list, radius: float, ink: bpy.types.Material) -> None:
+    """Draw the sun that names one side of the hill as a pencilled ring with eight rays."""
+    x, y = centre
+    segments = 32
+    for index in range(segments):
+        angle = tau * index / segments
+        part = box(
+            "Drawn sun",
+            (x + radius * cos(angle), y + radius * sin(angle), 0.035),
+            (0.18, tau * radius / segments + 0.03, 0.004),
+            ink,
+            0,
+        )
+        part.rotation_euler.z = angle
+    for index in range(8):
+        angle = tau * index / 8
+        reach = 1.75 * radius
+        ray = box(
+            "Drawn sun",
+            (x + reach * cos(angle), y + reach * sin(angle), 0.035),
+            (0.6 * radius, 0.18, 0.004),
+            ink,
+            0,
+        )
+        ray.rotation_euler.z = angle
+
+
+def _check_sheet(data: dict) -> None:
+    """Check that square 1 and the sun both lie on the map sheet and that all four squares fit on one sheet to cut."""
+    x, y = data["sheet_center"]
+    width, depth = data["map_sheet"]
+    half = data["levels"][0] / 2
+    if x - width / 2 > -half or y - depth / 2 > -half:
+        raise ValueError("The bottom square must lie on the map sheet")
+    reach = data["sun_center"][0] + 2.05 * data["sun_radius"]
+    if reach > x + width / 2 or data["sun_center"][0] - 2.05 * data["sun_radius"] < half:
+        raise ValueError("The sun must fit between the bottom square and the edge of the sheet")
+    first, second, third, fourth = data["levels"]
+    margins = 3 * data["grid"]
+    if first + second + margins > depth or max(first + fourth, second + third) + margins > width:
+        raise ValueError("The four squares must fit on one sheet with cutting gaps")
+    print(f"Four squares fit on one {width} x {depth} cm sheet with {data['grid']} cm gaps")
+
+
 def assemble() -> None:
-    """Check level spacing and draw matching square outlines on a sheet beside the stack."""
+    """Check level spacing and stand the stack on its map sheet beside the drawn sun."""
     data = dimensions()
     thickness = data["thickness"]
     offset = data["offset"]
+    spacing = data["grid"]
+    sheet = data["map_sheet"]
     paper = material("Ivory graph paper", (0.91, 0.86, 0.72), (64, 64, 64), 0.008)
-    line = material("Brown pencil line", (0.29, 0.10, 0.045), (50, 50, 50), 0.003)
-    grid = material("Pale blue grid", (0.59, 0.68, 0.69), (50, 50, 50), 0)
+    line = material("Orange pencil line", (0.6, 0.17, 0.01), (50, 50, 50), 0.003)
+    pencil = material("Dark pencil line", (0.05, 0.06, 0.09), (50, 50, 50), 0.003)
+    grid = material("Blue grid", (0.22, 0.42, 0.58), (50, 50, 50), 0)
     table = material("Petrol desk", (0.034, 0.19, 0.24), (8, 8, 8), 0.008)
+    cardboard = material("Brown cardboard", (0.4, 0.19, 0.07), (30, 30, 1.8), 0.022)
     box("Table", (0, 0, -1), (100, 100, 2), table, 0)
-    box("Map sheet", (data["map_center"], 0, 0.015), (16, 16, 0.03), paper, 0)
-    for half_centimetres in range(-15, 16):
-        position = half_centimetres / 2
-        box("Grid ruling", (data["map_center"] + position, 0, 0.031), (0.022, 15.1, 0.002), grid, 0)
-        box("Grid ruling", (data["map_center"], position, 0.031), (15.1, 0.022, 0.002), grid, 0)
+    box("Map sheet", (*data["sheet_center"], -0.005), (*sheet, 0.03), paper, 0)
+    _ruling("Grid ruling", data["sheet_center"], sheet, 0.011, spacing, grid)
+    _sun(data["sun_center"], data["sun_radius"], line)
+    base = 0.01
     previous = None
-    for index, (width, color) in enumerate(
-        zip(
-            data["levels"],
-            [(0.56, 0.25, 0.087), (0.71, 0.39, 0.14), (0.75, 0.46, 0.22), (0.85, 0.57, 0.32)],
-            strict=True,
-        )
-    ):
-        cardboard = material(f"Cardboard {index + 1}", color, (30, 30, 1.8), 0.022)
+    for index, width in enumerate(data["levels"]):
+        centre = index * offset
         level = box(
             f"Level {index + 1}",
-            (data["hill_center"] + index * offset, 0, (index + 0.5) * thickness),
+            (centre, 0, base + (index + 0.5) * thickness),
             (width, width, thickness),
             cardboard,
             0.014,
@@ -284,15 +335,14 @@ def assemble() -> None:
                 raise ValueError("Each cardboard level must touch the one below")
             print(f"Pair {'ABC'[index - 1]}: left {gaps[0]:.1f} cm, right {gaps[1]:.1f} cm, rise {top - bottom:.1f} cm")
         previous = left, right, front, back, top
-
-        # Transfer measured edges to the same datum on the map.
-        translate = data["map_center"] - data["hill_center"]
-        for x in (left, right):
-            box("Traced edge", (x + translate, 0, 0.035), (0.085, back - front, 0.004), line, 0)
-        for y in (front, back):
-            box(
-                "Traced edge", ((left + right) / 2 + translate, y, 0.035), (right - left + 0.085, 0.085, 0.004), line, 0
-            )
+        # The glued paper is thinner than the drawing tolerance, so it only faces the cardboard.
+        box(f"Glued paper {index + 1}", (centre, 0, top), (width - 0.03, width - 0.03, 0.012), paper, 0)
+        for side in (-1, 1):
+            shift = side * (width / 2 - 0.08)
+            box("Drawn square", (centre + shift, 0, top + 0.009), (0.13, width - 0.03, 0.004), pencil, 0)
+            box("Drawn square", (centre, shift, top + 0.009), (width - 0.03, 0.13, 0.004), pencil, 0)
+        _ruling("Square ruling", (centre, 0), (width - 0.03, width - 0.03), top + 0.007, spacing, grid)
+    _check_sheet(data)
     _egg_landscape(data)
     light((-20, -14, 32), (0, 0, 0), 14000, 25)
     light((17, 15, 24), (0, 0, 0), 5500, 18)

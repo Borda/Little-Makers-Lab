@@ -3,12 +3,12 @@
 Purpose: Check the rotor fold, axle bearing and clearance to the stand and fringe.
 Scope: Dimensions are centimetres except the blade angle. The indicator hangs still in the display pose.
 Usage: Run make model crank-propeller from the project root.
-Outputs: Log blade pitch, sweep, bearing fit and the clearances for both fringe positions.
+Outputs: Log blade pitch, sweep, bearing fit and the running clearances.
 Failure: Raise an error if the blades, bearing, crank or indicator intersect.
 Used by: The shared Blender studio for the opening illustration and chapter picture.
 """
 
-from math import atan2, cos, degrees, hypot, isclose, radians, sin, tau
+from math import atan2, cos, degrees, hypot, isclose, pi, radians, sin, tau
 
 import bpy
 from geometry import mesh_object
@@ -30,6 +30,19 @@ def _rod(name, points, radius, surface):
     rod = bpy.data.objects.new(name, curve)
     bpy.context.collection.objects.link(rod)
     curve.materials.append(surface)
+    return rod
+
+
+def _strap(y, radius, top, surface):
+    """Lay a strip of tape over the sleeve and down onto the box."""
+    centre = top + radius
+    arch = [(-(radius + 0.03) * cos(pi * i / 12), centre + (radius + 0.03) * sin(pi * i / 12)) for i in range(13)]
+    profile = [(-2.2, top + 0.02), (-radius - 0.25, top + 0.02), *arch, (radius + 0.25, top + 0.02), (2.2, top + 0.02)]
+    count = len(profile)
+    vertices = [(x, y + side, z) for side in (-0.65, 0.65) for x, z in profile]
+    faces = [(i, i + 1, count + i + 1, count + i) for i in range(count - 1)]
+    strip = mesh_object("Tape over the sleeve", vertices, faces, surface)
+    strip.modifiers.new("Tape thickness", "SOLIDIFY").thickness = 0.025
 
 
 def assemble() -> None:
@@ -42,9 +55,11 @@ def assemble() -> None:
     height = d["stand_height"] + outer
     folded_depth = half_width * sin(angle)
     folded_height = half_width * cos(angle)
+    front = d["stand_gap"]
+    rear = front + d["stand_depth"]
 
-    paper = material("Teal card", (0.055, 0.51, 0.51), (13, 16, 14), 0.011)
-    paper_fold = material("Bright folded card", (0.20, 0.73, 0.66), (15, 15, 15), 0.012)
+    paper = material("Pale teal card", (0.38, 0.76, 0.70), (13, 16, 14), 0.011)
+    paper_fold = material("Teal folded card", (0.055, 0.51, 0.51), (15, 15, 15), 0.012)
     kraft = material("Box board", (0.64, 0.39, 0.16), (12, 14, 14), 0.017)
     sleeve_mat = material("Cream paper sleeve", (0.86, 0.80, 0.66), (14, 12, 12), 0.01)
     tape = material("Paper tape", (0.82, 0.64, 0.23), (13, 13, 13), 0.008)
@@ -60,7 +75,8 @@ def assemble() -> None:
             (0, -half_width, "Flat paper half", paper),
             (folded_depth, folded_height, "Raised paper flap", paper_fold),
         ):
-            z = height + sign * rise
+            # The left flap is cut from the upper edge and the right one from the lower edge, as on the sheet.
+            z = height - sign * rise
             panel = mesh_object(
                 name,
                 [(inside, 0, height), (tip, 0, height), (tip, -depth, z), (inside, -depth, z)],
@@ -71,7 +87,7 @@ def assemble() -> None:
             panels.append(panel)
 
     # The paper sleeve leaves the straw free to turn and is fixed to the stand with tape.
-    sleeve_start = 2.5
+    sleeve_start = front + (d["stand_depth"] - d["bearing_length"]) / 2
     sleeve_end = sleeve_start + d["bearing_length"]
     sides = 48
     ring = [
@@ -90,60 +106,79 @@ def assemble() -> None:
         for i in range(sides)
     ]
     sleeve = mesh_object("Roll of paper around the axle", ring, faces, sleeve_mat)
-    stand_start, stand_end = 2.3, 10.1
     stand = box(
         "Rotor box",
-        (0, (stand_start + stand_end) / 2, d["stand_height"] / 2),
-        (11, stand_end - stand_start, d["stand_height"]),
+        (0, (front + rear) / 2, d["stand_height"] / 2),
+        (11, d["stand_depth"], d["stand_height"]),
         kraft,
         0.14,
     )
-    box("Tape around the bearing", (0, sleeve_end - 2.0, d["stand_height"] + 0.045), (3.4, 1.8, 0.09), tape, 0.035)
-    hub_tape = box("Cross tape on the card hub", (0, 0.06, height), (1.5, 0.06, 0.65), tape, 0.024)
-    cross_tape = box("Cross tape on the card hub", (0, 0.067, height), (0.65, 0.06, 1.5), tape, 0.024)
-    crank_y = 13
-    arm = d["crank_arm"]
+    for y in (sleeve_start + 1.5, sleeve_end - 1.5):
+        _strap(y, outer, d["stand_height"], tape)
     shaft_radius = d["straw_diameter"] / 2
+    for y in (sleeve_start - 0.4, sleeve_end + 0.4):
+        _rod("Tape ring on the straw", [(0, y - 0.35, height), (0, y + 0.35, height)], outer, tape)
+    # The split straw end lies open on the back of the hub under two strips of tape.
+    wings = [box("Open straw half", (sign * 0.8, 0.06, height), (1.4, 0.06, 0.6), orange, 0.02) for sign in (-1, 1)] + [
+        box("Tape on the open straw", (sign * 1.4, 0.1, height), (0.95, 0.04, 2.2), tape, 0.015) for sign in (-1, 1)
+    ]
+    crank_y = rear + 2.5
+    arm = d["crank_arm"]
+    lift = radians(40)
     _rod(
         "Bendy straw crank",
-        [(0, 0.04, height), (0, crank_y - 0.6, height), (0, crank_y, height - 0.5), (0, crank_y, height - arm)],
+        [
+            (0, 0.04, height),
+            (0, crank_y - 0.6, height),
+            (-0.5 * sin(lift), crank_y, height + 0.5 * cos(lift)),
+            (-arm * sin(lift), crank_y, height + arm * cos(lift)),
+        ],
         shaft_radius,
         orange,
     )
 
-    # The fringe hangs from the pencil within the blade height but beyond the axial sweep.
+    # The pencil lies flat on a second box of the same height, so the fringe starts beside the axle.
     fringe_y = -d["fringe_gap"]
-    fringe_top = height + d["fringe_length"] / 2
-    pencil_z = fringe_top + 0.24
+    pencil_radius = 0.35
+    pencil_z = d["stand_height"] + pencil_radius
+    fringe_top = pencil_z + pencil_radius
     fringe_support = box(
         "Fringe support box",
-        (13.9, fringe_y, (pencil_z - 0.33) / 2),
-        (8.6, 8.0, pencil_z - 0.33),
+        (13.8, fringe_y, d["stand_height"] / 2),
+        (8, d["stand_depth"], d["stand_height"]),
         kraft,
         0.14,
     )
-    _rod("Pencil for fringe", [(-4.4, fringe_y, pencil_z), (16.7, fringe_y, pencil_z)], 0.33, pencil)
-    box("Tape holding pencil", (14.1, fringe_y, pencil_z + 0.26), (1.8, 1.8, 0.12), tape, 0.035)
-    fringe_edge = -3.2 - d["fringe_width"] / 2
+    half_fringe = d["fringe_width"] / 2
+    _rod("Pencil for fringe", [(-half_fringe, fringe_y, pencil_z), (15.5, fringe_y, pencil_z)], pencil_radius, pencil)
+    box("Tape holding pencil", (12, fringe_y, d["stand_height"] + 0.74), (1.8, 0.9, 0.06), tape, 0.02)
+    for sign in (-1, 1):
+        side = box(
+            "Tape holding pencil", (12, fringe_y + sign * 0.92, d["stand_height"] + 0.38), (1.8, 1.2, 0.05), tape, 0.02
+        )
+        side.rotation_euler.x = -sign * radians(37)
+    fringe_edge = -half_fringe
+    header = 1.4
     box(
         "Uncut tissue header",
-        (-3.2, fringe_y, fringe_top - 0.25),
-        (d["fringe_width"], 0.04, 0.75),
+        (0, fringe_y - pencil_radius - 0.03, fringe_top - header / 2),
+        (d["fringe_width"], 0.03, header),
         tissue,
-        0.012,
+        0.01,
     )
-    strand = d["fringe_width"] / 6
+    box("Tape on the fringe", (0, fringe_y - pencil_radius - 0.06, fringe_top - 0.35), (3.4, 0.03, 0.6), tape, 0.01)
+    strand = d["fringe_width"] / 5
     tips = []
-    for index in range(6):
+    for index in range(5):
         x = fringe_edge + index * strand
-        tip = (x + 0.07, fringe_y + 0.12 * (-1) ** index, fringe_top - d["fringe_length"])
+        tip = (x + 0.05, fringe_y - pencil_radius + 0.08 * (-1) ** index, fringe_top - d["fringe_length"])
         tips.append(tip)
         strip = mesh_object(
             "Tissue fringe",
             [
-                (x + 0.04, fringe_y, fringe_top - 0.62),
-                (x + strand - 0.035, fringe_y, fringe_top - 0.62),
-                (tip[0] + strand - 0.08, *tip[1:]),
+                (x + 0.03, fringe_y - pencil_radius - 0.03, fringe_top - header),
+                (x + strand - 0.03, fringe_y - pencil_radius - 0.03, fringe_top - header),
+                (tip[0] + strand - 0.1, *tip[1:]),
                 tip,
             ],
             [(0, 1, 2, 3)],
@@ -152,12 +187,14 @@ def assemble() -> None:
         strip.modifiers.new("Tissue thickness", "SOLIDIFY").thickness = 0.012
 
     flap = panels[-1].data.vertices[2].co
-    measured_pitch = degrees(atan2(-flap.y, flap.z - height))
+    measured_pitch = degrees(atan2(-flap.y, abs(flap.z - height)))
     sweep = max(hypot(v.co.x, v.co.z - height) for panel in panels for v in panel.data.vertices)
     measured_bore = sleeve.data.vertices[0].co.x - sleeve.data.vertices[sides // 2].co.x
     ground_gap = height - sweep
     tissue_gap = min(-folded_depth - tip[1] for tip in tips)
-    crank_gap = crank_y - stand_end - shaft_radius
+    crank_gap = crank_y - rear - shaft_radius
+    stand_gap = front - 0.0175
+    straight = crank_y + 1
     support_gap = fringe_support.location.x - fringe_support.dimensions.x / 2 - sweep
     if not (
         isclose(measured_pitch, d["blade_pitch"], abs_tol=0.00005)
@@ -167,19 +204,22 @@ def assemble() -> None:
         and crank_gap > 0
         and support_gap > 0
         and stand.dimensions.z < height
-        and sleeve_start > 0
+        and stand_gap > 0
+        and d["straw_diameter"] < 2 * pencil_radius < d["bearing_bore"]
+        and straight <= 14
     ):
         raise ValueError("Check the fold, axle bore and running clearances.")
     print(f"Pitch {measured_pitch:.1f}°; sweep radius {sweep:.3f} cm; table clearance {ground_gap:.3f} cm")
     print(
         f"Bore {measured_bore:.2f} cm, straw {d['straw_diameter']:.2f} cm; crank clearance {crank_gap:.2f} cm; side stand clearance {support_gap:.2f} cm"
     )
-    print(f"Tissue clearance at 5 cm: {tissue_gap:.3f} cm; at 8 cm: {tissue_gap + 3:.3f} cm")
+    print(f"Tissue clearance at 5 cm: {tissue_gap:.3f} cm; rotor to box: {stand_gap:.3f} cm")
+    print(f"Straight straw needed: {straight:.1f} cm")
 
     # Show the same checked rotor partway through a turn so the pencil cannot mask its outline.
     pivot = Vector((0, 0, height))
-    display_pose = Matrix.Translation(pivot) @ Matrix.Rotation(radians(-37), 4, "Y") @ Matrix.Translation(-pivot)
-    for part in (hub_plate, hub_tape, cross_tape, *panels):
+    display_pose = Matrix.Translation(pivot) @ Matrix.Rotation(radians(-35), 4, "Y") @ Matrix.Translation(-pivot)
+    for part in (hub_plate, *wings, *panels):
         part.matrix_world = display_pose @ part.matrix_world
 
     backdrop = material("Lilac-grey work surface", (0.44, 0.43, 0.58), (4, 4, 4), 0.006)

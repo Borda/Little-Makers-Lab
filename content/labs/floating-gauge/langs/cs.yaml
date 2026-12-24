@@ -1,49 +1,66 @@
 title: Plovákový ukazatel
-question: 🔮 Odhadni – Budou po stejných dávkách vody mezery stejné?
+question: 🔮 Odhadni – Kam vystoupá víčko, když přiliješ dalších 100 ml vody?
 materials:
-  - item: 💧 300 ml vody
+  - item: 💧 400 ml vody
   - item: 🧢 1 čisté plastové víčko
     detail: z lahve
   - item: 🟨 Papírová páska
 tools:
   - item: 🥛 Čirá plastová nádoba
-    detail: svislé stěny, min. 400 ml
-  - item: 📏 Odměrka
-    detail: se značkou 100 ml
-  - item: 📏 Pravítko, fix, tác s okrajem
+    detail: rovné svislé stěny, šířka 8–10 cm, výška od 11 cm
+  - item: 🫗 Odměrka
+    detail: s ryskou 100 ml
+  - item: 📏 Pravítko, 🖊️ fix a 🍽️ tác s okrajem
 steps:
-  - 🧑 Dej nádobu na tác na rovném stole. Zvenku nalep svisle pásku.
-  - Nalij 100 ml. Nech víčko plavat otvorem nahoru. ⏳ Počkej, až se voda uklidní. Uvolni víčko, pokud se drží stěny.
-  - Podívej se z výšky horního okraje víčka. Vyznač jeho výšku na pásce. 📏 Měř od tácu.
-  - Přilévej po 100 ml mimo víčko. Při 200 a 300 ml opět znač a měř. Zapiš výšky a mezery. První mezeru vynech.
-
-rows: [Voda, Výška (cm), Mezera (cm)]
-variants: [100 ml, 200 ml, 300 ml]
-reason: Voda víčko nadnáší, a tak ho zvedá s hladinou. Mezi svislými stěnami ji stejné dávky zvednou stejně. Podobnou stupnici má odměrka.
-help: Buďte u pokusu. Při rozlití zastavte a utřete vodu. Nakonec nádobu vylijte. Víčko držte mimo dosah dětí do tří let.
+  - Postav suchou nádobu na tác. Zvenku na ni nalep svisle pásku.
+  - Nalij první dávku 100 ml. Polož víčko na vodu otvorem nahoru. ⏳ Počkej, až se přestane houpat.
+  - Dívej se z boku, oči ve výšce víčka. Na pásce udělej čárku u jeho horního okraje.
+  - Tečkou označ tip a přilij 100 ml vedle víčka. ⏳ Až se uklidní, udělej další čárku. 📏 Změř skok od čárky k čárce. Opakuj, až naliješ 4 dávky.
+rows: [Dávka, Můj tip (mm), Skok (mm)]
+variants: ["2.", "3.", "4."]
+reason: Voda víčko nadnáší, a tak ho zvedá s hladinou. Nádoba je všude stejně široká, proto v ní každá dávka zabere stejnou výšku. Jak blízko byly tvoje tečky? Prohlédni si rysky na odměrce. Jsou taky stejně daleko?
+help: Buďte u pokusu. Rozlitou vodu hned utřete a nádobu nakonec vylijte. Víčko držte mimo dosah dětí do tří let.
 challenges:
-  - Ukaž kotviště plováku pro 300 ml.
-  - Změř rozdíl dvou skoků v mm.
-  - Tipni výšku. Vylij a nalij 200 ml naráz. Přeměř.
+  child: Vylij vodu. Kolik ml zvedne víčko doprostřed mezi první dvě čárky?
+  teen: Tipni skok v širší rovné nádobě. Nalij 100 ml dvakrát a změř ho.
+easier: Mladší kapitán plovák pojmenuje a prstem ukáže, kam vystoupá.
+next: Voda zvedla víčko. V plavební komoře zvedne celou loď.
 how: 🛠️ Připrav ukazatel
 why: 💡 Pochop, proč víčko stoupá
-test: 🧪 Tipni další výšku
-improve: 🚀 Vylepši měření
+test: 🧪 Tipni další skok
+improve: 🚀 Vylepši ukazatel
 gap: Jedna dávka
 construction:
   - [
-      "Proužek na nádobě",
-      "🧑 Na tác postav nádobu se svislými stěnami. Zvenku na suchou stěnu nalep pásku od okraje až ke dnu. Uhlaď ji a vedle ní nech volný výhled dovnitř.",
+      "Nalep pásku",
+      "Najdi čirou nádobu širokou 8–10 cm a vysokou aspoň 11 cm. Nahoře je stejně široká jako dole. Postav ji na tác na rovném stole. Na suchou stěnu nalep zvenku pásku od okraje až dolů. Stojí páska rovně?",
     ]
   - [
-      "Odměř první dávku",
-      "Polož odměrku na rovný stůl. Nalij do ní vodu po rysku 100 ml. Podívej se z boku ve výšce rysky. Přelij celou dávku do nádoby s páskou.",
+      "Odměř dávku",
+      "Polož odměrku na stůl. Nalévej do ní vodu po rysku 100 ml. Sehni se, ať máš oči ve výšce rysky. Dotýká se jí hladina? Přelij celou dávku do nádoby s páskou.",
     ]
   - [
-      "Polož plovák na vodu",
-      "Vezmi víčko za okraj a otoč ho otvorem nahoru. Pomalu ho spusť až na vodu. Pusť ho a počkej, až se přestane houpat. Je uvnitř suché?",
+      "Polož víčko na vodu",
+      "Vezmi víčko za okraj a otoč ho otvorem nahoru. Pomalu ho polož na vodu a pusť. Drží se stěny? Jemně do něj strč prstem. ⏳ Počkej, až se přestane houpat. Uvnitř má zůstat suché.",
     ]
   - [
       "Udělej první čárku",
-      "Podívej se z boku na horní okraj víčka. Ve stejné výšce udělej fixem čárku na pásce. Přilož k ní pravítko nulou na tác a přečti výšku.",
+      "Sehni se, ať máš oči ve výšce horního okraje víčka. Ve stejné výšce udělej fixem čárku na pásce. Tahle první čárka je start.",
+    ]
+  - [
+      "Tipni a přilij",
+      "Kam až víčko vystoupá? Udělej tam na pásce tečku. Změř od čárky k tečce a zapiš tip v mm. Odměř dalších 100 ml a pomalu je přilij vedle víčka.",
+    ]
+  - [
+      "Změř skok",
+      "⏳ Počkej, až se víčko uklidní, a udělej u jeho horního okraje novou čárku. Přilož pravítko nulou ke starší čárce. Přečti, kolik mm je k nové, a zapiš skok. Totéž udělej s 3. a 4. dávkou. Pak přestaň.",
+    ]
+checks:
+  - [
+      "Víčko nabralo vodu",
+      "Vyndej ho a vylij z něj vodu. Polož ho zpátky otvorem nahoru. Příště lij pomaleji a dál od něj.",
+    ]
+  - [
+      "Víčko se opírá o stěnu",
+      "Strč do něj prstem, ať plave vodorovně. ⏳ Počkej, až se uklidní. Teprve pak udělej čárku.",
     ]

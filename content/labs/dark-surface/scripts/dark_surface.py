@@ -38,7 +38,7 @@ def assemble() -> None:
     display = material("Meter display", (0.067, 0.12, 0.11), (5, 5, 5), 0.004, 0.24)
     metal = material("Steel probes", (0.55, 0.61, 0.66), (3, 3, 3), 0.004, 0.27)
     metal.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.8
-    tape = material("Pale green masking tape", (0.44, 0.62, 0.3), (6, 6, 6), 0.009)
+    tape = material("Yellow paper tape", (0.78, 0.45, 0.01), (6, 6, 6), 0.009)
     papers = (
         material("Black paper", (0.018, 0.020, 0.025), (18, 18, 18), 0.012),
         material("White paper", (0.93, 0.93, 0.88), (18, 18, 18), 0.012),
@@ -79,6 +79,10 @@ def assemble() -> None:
         probe.data.materials.append(metal)
         for face in probe.data.polygons:
             face.use_smooth = len(face.vertices) == 4
+        # The strip marks half the paper's edge, so it stops the probe with its tip at the centre.
+        mark_depth = length - edge / 2 - 0.2
+        mark_y = sheet_y - edge / 2 - mark_depth / 2
+        mark = box("Tape mark", (x, mark_y, deck_height + 0.17), (0.9, mark_depth, 0.34), tape, 0.03)
         body_y = start - body_depth / 2
         body_z = deck_height + body_height / 2
         body = box("Thermometer", (x, body_y, body_z), d["body"], plastic, 0.15)
@@ -98,6 +102,8 @@ def assemble() -> None:
             or body_box[1][1] >= sheet_box[1][0]
         ):
             raise ValueError("Matching sensor tips must touch the paper centres while the displays stay uncovered")
+        if not isclose(_bounds(mark)[1][1], sheet_box[1][0], abs_tol=0.00001):
+            raise ValueError("The tape mark must end at the near edge of the paper")
         clearance = sheet_box[1][0] - body_box[1][1]
         print(f"{paper.name}: {edge:g} cm square, tip centred at underside, {clearance:.2f} cm to display housing")
     gap = starts[1][0] - starts[0][1]

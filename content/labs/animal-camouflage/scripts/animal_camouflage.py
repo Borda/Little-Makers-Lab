@@ -1,11 +1,11 @@
-"""Arrange six paper caterpillars on a spread of lettuce leaves.
+"""Lay out six lettuce leaves and six paper caterpillars before a game of hide-and-seek.
 
-Purpose: Illustrate a search among leaves with equal cutout shapes in two different colours.
-Scope: Make gently textured lettuce and show one illustrative shuffle with all cutouts fully exposed.
+Purpose: Show the finished kit without giving away which colour is easier to spot on a leaf.
+Scope: Make gently textured empty leaves with three green and three red cutouts waiting on the table.
     Centimetre dimensions specify the paper outlines and leaf footprint, independent of the search outcome.
 Usage: Run make model animal-camouflage or make lab animal-camouflage from the project root.
 Outputs: Add six leaves, the matched red and green cutouts and the tabletop to the shared studio.
-Failure: Raise ValueError if the pair of colour groups is incomplete, leaves overlap or a target crosses an edge.
+Failure: Raise ValueError if a part is missing, leaves overlap, a cutout touches or overhangs a leaf or misses its fold.
 Used by: tools/studio.py when it saves the Blender scene and renders the opening.
 """
 
@@ -48,8 +48,20 @@ def _vein(points, pigment, radius):
     curve.materials.append(pigment)
 
 
-def _place_leaf(index, position, size, target_size, blade, rib, paper):
-    """Build one leaf and measure the margin supporting its paper cutout."""
+def _outline(size):
+    """Trace the wavy paper caterpillar around its centre without repeating the tips."""
+    length, width = size
+    points = []
+    for side in (-1, 1):
+        for i in range(41) if side < 0 else range(39, 0, -1):
+            t = i / 40
+            half = width / 2 * max(0, sin(pi * t)) ** 0.38 * (0.89 + 0.11 * cos(10 * pi * (t - 0.5)))
+            points.append(((t - 0.5) * length, side * half))
+    return points
+
+
+def _place_leaf(index, position, size, target_size, blade, rib):
+    """Build one empty leaf and measure the margin around a centred paper cutout."""
     cx, cy, tilt = position
     length, width = size
     angle = radians(tilt)
@@ -85,24 +97,10 @@ def _place_leaf(index, position, size, target_size, blade, rib, paper):
                 line.append(point(x, y, 0.015))
             _vein(line, rib, 0.018)
 
-    corners = []
-    margin = width
-    target_length, target_width = target_size
-    for side in (-1, 1):
-        for i in range(41) if side < 0 else range(40, -1, -1):
-            t = i / 40
-            x = (t - 0.5) * target_length
-            half = target_width / 2 * sin(pi * t) ** 0.38 * (0.89 + 0.11 * cos(10 * pi * (t - 0.5)))
-            y = 0.57 + side * half
-            margin = min(margin, _blade_width(x, length, width) - abs(y))
-            # The paper clears the fine ribs even where its edge bends across the blade.
-            corners.append(point(x, y, 0.069))
+    margin = min(_blade_width(x, length, width) - abs(y) for x, y in _outline(target_size))
     if margin <= 0:
-        raise ValueError(f"Paper caterpillar {index} crosses the leaf edge")
-    # Eliminate duplicate tips before tessellation, keeping the silhouette one piece.
-    corners = corners[:41] + corners[42:-1]
-    _surface(f"Paper caterpillar {index}", corners, [tuple(range(len(corners)))], paper)
-    print(f"Caterpillar {index}: {target_length:.2f} × {target_width:.2f} cm, minimum leaf-side margin {margin:.2f} cm")
+        raise ValueError(f"A paper caterpillar would cross the edge of leaf {index}")
+    print(f"Leaf {index}: a centred caterpillar keeps a side margin of {margin:.2f} cm")
 
     return (
         min(v.co.x for v in leaf.data.vertices),
@@ -116,9 +114,11 @@ def assemble() -> None:
     """Place equal groups of paper caterpillars and check that all leaves fit apart."""
     d = dimensions()
     leaves = d["leaves"]
-    colours = ("green", "red", "red", "red", "green", "green")
-    if len(leaves) != 6:
-        raise ValueError("The scene needs six leaves for six caterpillars")
+    if len(leaves) != 6 or len(d["waiting"]) != 6:
+        raise ValueError("The scene needs six leaves and six caterpillars")
+    fold = d["sheet"][1] / d["layers"]
+    if d["caterpillar"][0] >= d["sheet"][0] or d["caterpillar"][1] >= fold:
+        raise ValueError("The caterpillar does not fit on the folded sheet")
     table = material("Warm maple", (0.62, 0.42, 0.26), (3, 5, 5), 0.015)
     green_leaf = material("Lettuce green", (0.11, 0.33, 0.039), (13, 16, 13), 0.023, 0.5)
     pale_leaf = material("Young lettuce green", (0.15, 0.39, 0.046), (11, 16, 13), 0.025, 0.5)
@@ -129,12 +129,20 @@ def assemble() -> None:
     }
     box("Table", (0, 0, -1), (76, 64, 2), table, 0)
     footprints: list[tuple[float, float, float, float]] = []
-    for index, (position, colour) in enumerate(zip(leaves, colours, strict=True), start=1):
+    for index, position in enumerate(leaves, start=1):
         blade = pale_leaf if index in (2, 4, 6) else green_leaf
-        bounds = _place_leaf(index, position, d["leaf"], d["caterpillar"], blade, vein, paper[colour])
+        bounds = _place_leaf(index, position, d["leaf"], d["caterpillar"], blade, vein)
         x0, x1, y0, y1 = bounds
         if any(x0 < bx1 and bx0 < x1 and y0 < by1 and by0 < y1 for bx0, bx1, by0, by1 in footprints):
-            raise ValueError("Leaves overlap and could partly hide a paper cutout")
+            raise ValueError("Leaves overlap")
         footprints.append(bounds)
+    outline = _outline(d["caterpillar"])
+    lowest_leaf = min(bounds[2] for bounds in footprints)
+    for index, (cx, cy) in enumerate(d["waiting"]):
+        if cy + d["caterpillar"][1] / 2 >= lowest_leaf:
+            raise ValueError("A waiting caterpillar touches a leaf")
+        corners = [(cx + x, cy + y, 0.04) for x, y in outline]
+        colour = ("green", "red")[index % 2]
+        _surface(f"Paper caterpillar {index + 1}", corners, [tuple(range(len(corners)))], paper[colour])
     light((-17, -13, 30), (0, 0, 0), 6700, 20)
     light((10, 13, 23), (0, 0, 0), 4000, 16)

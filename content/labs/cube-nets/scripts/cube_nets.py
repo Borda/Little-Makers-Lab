@@ -1,6 +1,7 @@
 """Model paper cube nets and check face coverage after folding, plus the optional toothpick cube and pyramid.
 
-Purpose: Determine which of the three patterns covers the cube and render the flat patterns alongside a folded sample.
+Purpose: Determine which of the three patterns covers the cube and render a flat row of four with two loose squares beside a folded sample,
+    so the opening does not give away an answer.
     For the optional toothpick cube and square pyramid, count the corners, edges and faces of each assembled frame,
     compare them with the folded paper cube and check that every blunt stick end grips its clay ball without
     touching another stick inside it.
@@ -8,7 +9,7 @@ Scope: Dimensions are in centimetres. Each fold is an ideal 90-degree hinge. The
     and their edges without deforming the paper. The clay balls are spheres and the snipped toothpicks are straight
     rods of equal length. The frames are counted as built on the table, not tested for stiffness.
 Usage: Run make model cube-nets or make render cube-nets from the repository root.
-Outputs: Write face and edge counts to the Blender log and populate the shared studio scene with paper patterns.
+Outputs: Write face and edge counts to the Blender log and populate the shared studio scene with paper squares and a cube.
     The toothpick frames stand beside them, hidden from renders, and their checks are reported too.
 Failure: Raise an error when the predicted face or edge counts do not match the assembled paper panels or frames.
 Used by: The local Blender workflow for the standalone cube nets card, its cover and the optional toothpick sheet.
@@ -30,26 +31,27 @@ MIN_GRIP = 0.4
 EXPECTED = {"paper cube": (8, 12, 6), "toothpick cube": (8, 12, 6), "square pyramid": (5, 8, 5)}
 # Snipped toothpicks vary in length. Report the frame sizes across this range in centimetres.
 LENGTH_RANGE = (5.5, 6.5)
-# The frames stand beside the paper sheets, hidden from renders so the opening image is unchanged.
+# The frames stand beside the paper squares, hidden from renders so the opening image is unchanged.
 FRAME_ORIGIN = Vector((30, 0, 0))
 # Ball centres of a square, counted anticlockwise from the front left seen from above.
 SQUARE = ((0, 0), (1, 0), (1, 1), (0, 1))
 TOLERANCE = 1e-9
 
 
-def _flat_pattern(label, cells, offset, side, thickness, finish, crease):
-    """Show six paper squares and dark hairline folds at their shared edges."""
-    ox, oy = offset
-    for col, row in cells:
-        x, y = ox + col * side, oy + row * side
-        box(f"{label} square", (x, y, thickness / 2), (side, side, thickness), finish, 0)
-        if (col + 1, row) in cells:
-            box("Fold along short axis", (x + side / 2, y, thickness), (0.035, side, 0.003), crease, 0)
-        if (col, row + 1) in cells:
-            box("Fold along long axis", (x, y + side / 2, thickness), (side, 0.035, 0.003), crease, 0)
+def _loose_parts(side: float, thickness: float, finish, extra, crease) -> None:
+    """Lay out the row of four squares with its folds and the two squares the child has to place."""
+    left, row = -8.8, 0.9
+    for col in range(4):
+        x = left + col * side
+        box("Row square", (x, row, thickness / 2), (side, side, thickness), finish, 0)
+        if col:
+            box("Fold", (x - side / 2, row, thickness), (0.05, side, 0.003), crease, 0)
+    for x, angle in ((-7.6, 0.12), (-3.2, -0.16)):
+        part = box("Loose square", (x, -3.3, thickness / 2), (side, side, thickness), extra, 0)
+        part.rotation_euler.z = angle
 
 
-def _folded_mesh(label, tabs, side, finish) -> tuple[int, int, int]:
+def _folded_mesh(label, tabs, side, finish, extra) -> tuple[int, int, int]:
     """Measure which full cube faces and edges the six folded squares cover.
 
     Returns the corners, paired edges and distinct faces of the folded paper.
@@ -74,8 +76,11 @@ def _folded_mesh(label, tabs, side, finish) -> tuple[int, int, int]:
     if label == "A":
         sample = bpy.data.objects.new("Folded sample", mesh)
         bpy.context.collection.objects.link(sample)
-        sample.location = (5, -1.5, 0)
+        sample.location = (5.2, -1.4, 0)
         mesh.materials.append(finish)
+        mesh.materials.append(extra)
+        for polygon in mesh.polygons[len(sides) :]:
+            polygon.material_index = 1
     return len(mesh.vertices), measured[1], measured[0]
 
 
@@ -204,16 +209,17 @@ def _check_frames(d: dict, paper_edges: int) -> None:
 
 
 def assemble() -> None:
-    """Check all three fold patterns and stage the flat sheets with a finished cube."""
+    """Check all three fold patterns and stage the loose squares with a finished cube."""
     d = dimensions()
     side, thickness = d["side"], d["paper_thickness"]
     paper = material("Mint paper", (0.18, 0.63, 0.48), (35, 38, 30), 0.003)
+    extra = material("Yellow paper", (0.93, 0.62, 0.14), (35, 38, 30), 0.003)
     table = material("Slate table", (0.09, 0.19, 0.32), (4, 6, 9), 0.012)
     crease = material("Graphite folds", (0.045, 0.059, 0.086), (11, 12, 14), 0.003)
     box("Table", (0, 0, -0.5), (90, 75, 1), table, 0.08)
-    measured = {label: _folded_mesh(label, tabs, side, paper) for label, tabs in d["tabs"].items()}
+    measured = {label: _folded_mesh(label, tabs, side, paper, extra) for label, tabs in d["tabs"].items()}
     cells = {(i, 0) for i in range(4)} | {tuple(tab) for tab in d["tabs"]["A"]}
-    _flat_pattern("A", cells, (-12, 0), side, thickness, paper, crease)
+    _loose_parts(side, thickness, paper, extra, crease)
     if measured["A"] != EXPECTED["paper cube"]:
         raise ValueError(f"Paper cube A: expected {EXPECTED['paper cube']}, measured {measured['A']}")
     folds = _net_folds(cells)

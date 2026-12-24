@@ -1,16 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<g transform="translate(89 -6) scale(.5)">
-<path d="M50 123L125 34 352 72 277 161Z" fill="#edb978" stroke="#183950" stroke-width="3"/>
-<path d="M65 118L130 43 337 77 272 152Z" fill="#956043" stroke="#183950" stroke-width="3"/>
-<path d="M65 118L130 43V80L94 123Z" fill="#b5784c" stroke="#183950" stroke-width="3"/>
-<path d="M94 123L130 80 309 110 272 152Z" fill="#d7995a" stroke="#183950" stroke-width="3"/>
-<path d="M50 123L277 161V201L50 163Z" fill="#c38655" stroke="#183950" stroke-width="3"/>
-<path d="M277 161L352 72V112L277 201Z" fill="#a15e39" stroke="#183950" stroke-width="3"/>
-</g>
-<ellipse cx="198" cy="124" rx="114" ry="10" fill="none" stroke="#1863b2" stroke-width="3"/>
-<text x="49" y="134" font-family="Noto Sans" font-size="26" font-weight="bold" fill="#183950" text-anchor="middle">A</text>
-<ellipse cx="198" cy="158" rx="114" ry="10" fill="none" stroke="#087a63" stroke-width="6"/>
-<text x="49" y="168" font-family="Noto Sans" font-size="26" font-weight="bold" fill="#183950" text-anchor="middle">B</text>
-<ellipse cx="198" cy="192" rx="114" ry="10" fill="none" stroke="#cf4927" stroke-width="9"/>
-<text x="49" y="202" font-family="Noto Sans" font-size="26" font-weight="bold" fill="#183950" text-anchor="middle">C</text>
+  <title>Sort the bands from the shortest A to the longest C and compare them with the box</title>
+  <rect x="50" y="11" width="201" height="18" rx="9" fill="none" stroke="#1F4E86" stroke-width="8"/>
+  <rect x="50" y="11" width="201" height="18" rx="9" fill="none" stroke="#3E86D0" stroke-width="5.4"/>
+  <text data-role="part" x="20" y="30" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+  <g data-role="dimension">
+    <path d="M46 45L255 45M46 39L46 51M255 39L255 51" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="311" y="55" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">11 cm</text>
+  </g>
+  <rect x="50" y="65" width="220" height="18" rx="9" fill="none" stroke="#1F6B45" stroke-width="8"/>
+  <rect x="50" y="65" width="220" height="18" rx="9" fill="none" stroke="#33A06F" stroke-width="5.4"/>
+  <text data-role="part" x="20" y="84" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
+  <g data-role="dimension">
+    <path d="M46 99L274 99M46 93L46 105M274 93L274 105" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="330" y="109" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">12 cm</text>
+  </g>
+  <rect x="50" y="119" width="239" height="18" rx="9" fill="none" stroke="#9C2F22" stroke-width="8"/>
+  <rect x="50" y="119" width="239" height="18" rx="9" fill="none" stroke="#F0703A" stroke-width="5.4"/>
+  <text data-role="part" x="20" y="138" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">C</text>
+  <g data-role="dimension">
+    <path d="M46 153L293 153M46 147L46 159M293 147L293 159" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="349" y="163" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">13 cm</text>
+  </g>
+  <rect x="46" y="176" width="228" height="38.76" rx="2" fill="#D9A066" stroke="#8F4A26" stroke-width="2.4"/>
+  <rect x="47.5" y="207" width="225" height="6" rx="0" fill="#C58A50"/>
 </svg>

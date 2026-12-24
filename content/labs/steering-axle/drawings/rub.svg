@@ -1,7 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="130mm" height="50mm" viewBox="0 0 130 50" fill="none" stroke="#153449" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
-  <rect x="14" y="23.5" width="102" height="3" fill="#F7BE6C"/>
-  <rect x="20" y="22" width="80" height="6" fill="#59CBC6"/>
-  <rect x="8" y="10" width="12" height="30" rx="1" fill="#F16B41"/>
-  <rect x="110" y="10" width="12" height="30" rx="1" fill="#F16B41"/>
-  <path d="M37 5L21 18l1 -7m-1 7l7 1 M37 45L21 32l1 7m-1 -7l7 -1" stroke="#BC3B25" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 124" stroke-linecap="round" stroke-linejoin="round">
+  <title>A cap pressed against the straw</title>
+  <g transform="translate(155 62) rotate(90)">
+    <rect x="-2.85" y="-104.5" width="5.7" height="209" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+    <rect x="-5.7" y="-76" width="11.4" height="152" rx="0" fill="#59CBC6" stroke="#0B5A55" stroke-width="1.9"/>
+    <path d="M3.2 -74.1V74.1" fill="none" stroke="#2E968B" stroke-width="2.66"/>
+    <rect x="-28.5" y="-108.3" width="57" height="22.8" rx="3.04" fill="#F57D66" stroke="#9C2F22" stroke-width="2.2"/>
+    <path d="M23.6 -106.3V-87.5" fill="none" stroke="#D95B46" stroke-width="4.56"/>
+    <path d="M-20.9 -103.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+    <path d="M-13.3 -103.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+    <path d="M-5.7 -103.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+    <path d="M1.9 -103.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+    <path d="M9.5 -103.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+    <path d="M17.1 -103.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+    <g transform="translate(0 -9.5)">
+      <rect x="-28.5" y="85.5" width="57" height="22.8" rx="3.04" fill="#F57D66" stroke="#9C2F22" stroke-width="2.2"/>
+      <path d="M23.6 87.5V106.3" fill="none" stroke="#D95B46" stroke-width="4.56"/>
+      <path d="M-20.9 90.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+      <path d="M-13.3 90.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+      <path d="M-5.7 90.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+      <path d="M1.9 90.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+      <path d="M9.5 90.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+      <path d="M17.1 90.4v12.9" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+    </g>
+  </g>
+  <path d="M116 14L88 36M98.98 35.27L88 36L91.3 25.51" fill="none" stroke="#BC3B25" stroke-width="5"/>
+  <path d="M116 110L88 88M91.3 98.49L88 88L98.98 88.73" fill="none" stroke="#BC3B25" stroke-width="5"/>
 </svg>

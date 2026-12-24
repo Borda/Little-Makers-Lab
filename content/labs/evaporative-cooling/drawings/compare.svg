@@ -1,22 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="224" height="74" viewBox="0 0 224 74">
-  <title>Fan both sensors together, with one cloth damp and the other dry</title>
-  <rect x="1" y="1" width="222" height="72" rx="9" fill="#f1f0f8"/>
-  <g transform="translate(-22 4) scale(1.20 .68)">
-  <g stroke="#7f543b" stroke-width="1.8" fill="#e1a15e">
-    <rect x="40" y="7" width="34" height="32" rx="3"/>
-    <rect x="150" y="7" width="34" height="32" rx="3"/>
-  </g>
-  <g stroke="#45566e" stroke-width="1.8">
-    <rect x="47" y="4" width="20" height="31" rx="4" fill="#f3f5ef"/>
-    <rect x="157" y="4" width="20" height="31" rx="4" fill="#f3f5ef"/>
-    <path d="M57 35v23m110-23v23" stroke-width="3"/>
-  </g>
-  <path d="M42 20h30m80 0h30" fill="none" stroke="#70a270" stroke-width="4"/>
-  <rect x="51" y="44" width="12" height="17" rx="4" fill="#efe0b3" stroke="#927c55" stroke-width="1.6"/>
-  <rect x="161" y="44" width="12" height="17" rx="4" fill="#65b6db" stroke="#2e6891" stroke-width="1.6"/>
-  <path d="M187 40c-5 7-6 10-6 13a6 6 0 1 0 12 0c0-3-2-7-6-13Z" fill="#65b6db" stroke="#2e6891" stroke-width="1.5"/>
-  <path d="M85 88L64 68m75 20 21-20" stroke="#2e6891" stroke-width="2.4" fill="none"/>
-  <path d="m60 64 4 11 7-8Zm104 0-4 11-7-8Z" fill="#2e6891"/>
-  <path d="M68 90h88l7 6H61Z" fill="#d89c60" stroke="#954e20" stroke-width="1.7" stroke-linejoin="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 58" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water leaves the damp strip, nothing leaves the dry one</title>
+  <rect x="0" y="0" width="224" height="58" rx="10" fill="#EFF6F9"/>
+  <rect x="8" y="34" width="60" height="8" rx="4" fill="#BFCBD1" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="40" y="24" width="58" height="28" rx="7" fill="#F5DFA0" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M52 25L56 51M84 25L88 51" fill="none" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="66" y="22" width="7" height="32" rx="3" fill="#D9573F" stroke="#9C2F22" stroke-width="1.4"/>
+  <rect x="116" y="34" width="60" height="8" rx="4" fill="#BFCBD1" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="148" y="24" width="58" height="28" rx="7" fill="#65B6DB" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M160 25L164 51M192 25L196 51" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
+  <rect x="174" y="22" width="7" height="32" rx="3" fill="#D9573F" stroke="#9C2F22" stroke-width="1.4"/>
+  <circle cx="152" cy="21" r="2.6" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="163" cy="18" r="2.6" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="174" cy="20" r="2.6" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="186" cy="17" r="2.6" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="197" cy="21" r="2.6" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="157" cy="10" r="2" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="170" cy="8" r="2" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="182" cy="7" r="2" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="193" cy="10" r="2" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="164" cy="6" r="1.4" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
+  <circle cx="188" cy="5" r="1.4" fill="#65B6DB" stroke="#1F4E86" stroke-width="1"/>
 </svg>

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: paper-composite
 views:
-  preview: { position: [8, -24, 45], target: [0, -0.5, 0.15], scale: 33, size: [1440, 880] }
-  lab: { position: [8, -24, 45], target: [0, -0.5, 0.15], scale: 33, size: [1440, 760] }
+  preview: { position: [2, -20, 45], target: [0, 0, 0], scale: 31, size: [1440, 880] }
+  lab: { position: [2, -20, 45], target: [0, 0, 0], scale: 31, size: [1440, 620] }
 minutes: 35
 age: 7–12
+next: box-handle
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 cm
 comparison: drawings/threads.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

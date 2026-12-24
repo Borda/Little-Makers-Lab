@@ -62,7 +62,7 @@ def _outlet(body, x, z, diameter, wall):
 
 
 def assemble() -> None:
-    """Check all four marks and show the clock near the start of a run."""
+    """Check all four levels and show the clock at the start line."""
     d = dimensions()
     r, h, wall = d["body_diameter"] / 2, d["body_height"], d["wall"]
     stand_w, stand_d, base = d["stand"]
@@ -70,8 +70,11 @@ def assemble() -> None:
     bowl_r, bowl_h = d["bowl_radius"], d["bowl_height"]
     levels = d["water_levels"]
     x, bowl_x = -10.0, 6.0
+    # The vessel stands at the edge of the box, so the stream clears it.
+    edge = x + r + 0.25
+    stand_x = edge - stand_w / 2
     outlet_x = x + r
-    if min(stand_w, stand_d) < 2 * r or bowl_x - bowl_r <= x + stand_w / 2:
+    if min(stand_w, stand_d) < 2 * r or bowl_x - bowl_r - 0.1 <= edge:
         raise ValueError("Keep the container on its stand and the bowl clear of the stand")
     if not h > levels[0] > levels[1] > levels[2] > levels[3] > d["opening_height"] > wall:
         raise ValueError("Each level must fit inside the vessel and above the outlet")
@@ -85,7 +88,8 @@ def assemble() -> None:
     plastic = material("Clear molded plastic", (0.53, 0.86, 1), (1, 1, 1), 0)
     clear_wall(plastic)
     water = material("Water", (0.08, 0.51, 0.83), (1, 1, 1), 0)
-    liquid(water, ripple=0.02)
+    # A stronger tint keeps the waterline and the stream legible at card size.
+    liquid(water, (0.3, 0.7, 0.92), ripple=0.02, transmission=0.6)
     top = base + h
     body = _vessel(
         "Clear plastic clock",
@@ -123,20 +127,21 @@ def assemble() -> None:
     )
     _vessel("Collected water", bowl_x, [(bowl_r - 0.41, 0.46), (bowl_r - 0.41, 0.65)], water)
     kraft = material("Kraft stand", (0.68, 0.41, 0.18), (18, 8, 3), 0.01)
-    box("Stand", (x, 0, base / 2), (stand_w, stand_d, base), kraft, 0.1)
+    box("Stand", (stand_x, 0, base / 2), (stand_w, stand_d, base), kraft, 0.1)
     tape = material("Masking tape", (0.98, 0.82, 0.35), (9, 9, 9), 0.002)
     ink = material("Marker ink", (0.028, 0.045, 0.06), (1, 1, 1), 0)
-    box("Marking strip", (x, -r, base + 6.5), (1.3, 0.1, 11), tape, 0.04)
-    marks = [box("Level mark", (x, -r - 0.07, base + v), (0.95, 0.032, 0.09), ink, 0.01) for v in levels]
-    gaps = [a.location.z - b.location.z for a, b in pairwise(marks)]
+    box("Marking strip", (x, -r, base + 6.5), (1.9, 0.1, 12.4), tape, 0.04)
+    # Only the start line is visible. Later marks would give the answer away before the test.
+    box("Start line", (x, -r - 0.07, base + levels[0]), (1.6, 0.032, 0.13), ink, 0.01)
+    gaps = [a - b for a, b in pairwise(levels)]
     print(
         f"Outlet {d['opening_diameter'] * 10:g} mm. Mark gaps {[round(g * 10) for g in gaps]} mm. Catch margin {clearance:.2f} cm."
     )
 
-    # The curve shows the stream's direction and the bowl that catches it.
+    # The curve shows the stream's direction and the bowl that catches it. It is drawn thicker than the real one.
     stream = bpy.data.curves.new("Water jet", "CURVE")
     stream.dimensions = "3D"
-    stream.bevel_depth = 0.075
+    stream.bevel_depth = 0.14
     stream.bevel_resolution = 4
     stream.use_fill_caps = True
     route = stream.splines.new("POLY")

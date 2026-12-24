@@ -1,4 +1,4 @@
-# Centimetres. Nominal arrangement for the visible water control.
+# Centimetres. Levels count from the outside of the tub's bottom, where the child's tape strip starts.
 outer_width: 10
 outer_length: 8
 outer_height: 8
@@ -8,6 +8,12 @@ inner_radius: 2
 inner_height: 6
 inner_wall: 0.18
 inner_base: 0.32
-fill_height: 4
+water_height: 2
+oil_height: 4
+paper_width: 10
+paper_height: 8
+stripe_spacing: 2
+tape_width: 1
+tape_height: 5
 tray_width: 17
 tray_length: 14

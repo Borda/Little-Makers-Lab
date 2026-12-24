@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: damp-pinecone
 views:
   preview: { position: [1, -28, 29], target: [0, 0, 1.4], scale: 30, size: [1440, 880] }
-  lab: { position: [0, -27, 29], target: [0, 1.05, 1.1], scale: 31, size: [1440, 660] }
+  lab: { position: [0, -27, 29], target: [0, -0.9, 1.0], scale: 33, size: [1440, 660] }
 minutes: 40
 age: 7–12
+next: paper-curl
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 30 min
+caption: 2 × 15 min
 comparison: drawings/scale-gap.svg

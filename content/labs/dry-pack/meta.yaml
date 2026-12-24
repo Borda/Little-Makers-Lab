@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: dry-pack
 views:
   preview: { position: [52, -13, 49], target: [0, 0, 3], scale: 43, size: [1440, 880] }
-  lab: { position: [56, -4, 35], target: [0, 0, 4], scale: 51, size: [1440, 566] }
+  lab: { position: [56, -4, 35], target: [0, 0, 4], scale: 54, size: [1440, 566] }
 minutes: 20
-age: 8–12
+age: 7–12
+next: map-case
 difficulty: easy
 verification: geometry
 layout: card

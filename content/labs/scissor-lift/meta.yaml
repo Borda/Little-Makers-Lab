@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: scissor-lift
 views:
-  preview: { position: [21, -48, 23], target: [0, 0, 6.4], scale: 28, size: [1440, 900] }
-  lab: { position: [17, -48, 21], target: [0, 0, 6.4], scale: 33, size: [1440, 740] }
-minutes: 35
-age: 8–12
+  preview: { position: [21, -48, 23], target: [-1, -1, 5.4], scale: 28, size: [1440, 900] }
+  lab: { position: [17, -48, 21], target: [-1, -1, 5.2], scale: 33, size: [1440, 740] }
+minutes: 45
+age: 7–12
+next: sliding-shelf
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 11 cm
 comparison: drawings/spacing.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="21" y="121" width="358" height="88" rx="15" fill="#276572" stroke="#193e56" stroke-width="3"/>
-<rect x="21" y="112" width="358" height="88" rx="15" fill="#87bdb8" stroke="#193e56" stroke-width="3"/>
-<rect x="30" y="120" width="340" height="72" rx="9" fill="none" stroke="#d5f3ed" stroke-width="3"/>
-<g transform="translate(167 154) rotate(0) scale(1)">
-<path d="M-91 -91H91V0c0 20.25 -182 20.25 -182 0Z" fill="#e1eff5" stroke="#193e56" stroke-width="3" />
-<ellipse cx="0" cy="0" rx="91" ry="15" fill="none" stroke="#6d98aa" stroke-width="3"/>
-<ellipse cx="0" cy="-91" rx="91" ry="15" fill="none" stroke="#193e56" stroke-width="3"/>
-<path d="M-81 -81v45" fill="none" stroke="#ffffff" stroke-width="4" />
-</g>
-<path d="M76 22v13m0 -6h182m0 -7v13" fill="none" stroke="#193e56" stroke-width="3" />
-<text x="168" y="25" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#193e56">14 cm</text>
-<g transform="translate(331 178) rotate(0) scale(1)">
-<path d="M-8 -19L-8 -162Q0 -176 8 -162L8 -19C34 4 14 29 0 29S-34 4 -8 -19Z" fill="#b2c7d2" stroke="#193e56" stroke-width="3" />
-<path d="M-7 12Q-15 -1 -4 -9M-2 -31V-150" fill="none" stroke="#ffffff" stroke-width="4" />
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" stroke-linecap="round" stroke-linejoin="round">
+  <title>Measure 14 cm across the clear bowl on the tray</title>
+  <path d="M30 212H330L327 223H33Z" fill="#2E968C" stroke="#0B5A55" stroke-width="2.6"/>
+  <path d="M45.4 168H314.6L330 212H30Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.6"/>
+  <path d="M52.4 174H307.6L317 206H43Z" fill="#8FD6CC"/>
+  <path d="M110 130V200A70 15 0 0 0 250 200V130Z" fill="#E6F1F6"/>
+  <ellipse cx="180" cy="130" rx="70" ry="15" fill="#F4FAFC" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M110 130V200A70 15 0 0 0 250 200V130" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M119 147V164" fill="none" stroke="#FFFFFF" stroke-width="4.16"/>
+  <path d="M110 130A70 15 0 0 0 250 130" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+  <g data-role="dimension">
+    <path d="M110 98L250 98M110 92L110 104M250 92L250 104" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="180" y="82" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">14 cm</text>
+  </g>
 </svg>

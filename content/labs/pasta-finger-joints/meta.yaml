@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: pasta-finger-joints
 views:
-  preview: { position: [0, -11, 19], target: [0, 0, 0], scale: 12, size: [1440, 880] }
-  lab: { position: [0, -11, 19], target: [0, 0, 0], scale: 12, size: [1440, 418] }
+  preview: { position: [0, -7, 21], target: [0, 0.45, 0.4], scale: 12.5, size: [1440, 880] }
+  lab: { position: [0, -7, 21], target: [0, 0.45, 0.4], scale: 12.5, size: [1440, 600] }
 minutes: 25
 age: 7–12
+next: finger-pull-hand
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 cm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

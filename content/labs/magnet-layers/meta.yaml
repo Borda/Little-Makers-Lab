@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: magnet-layers
 views:
-  preview: { position: [8, -20, 7], target: [0, 0, 1.1], lens: 78, size: [1440, 880] }
-  lab: { position: [5, -20, 6], target: [0, 0, 1.1], lens: 78, size: [1440, 700] }
+  preview: { position: [8, -20, 15], target: [2.9, 0.6, 0], lens: 48, size: [1440, 880] }
+  lab: { position: [8, -20, 15], target: [2.9, 0.6, 0], lens: 50, size: [1440, 700] }
 minutes: 20
 age: 7–12
+next: static-comb
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 × 4 cm
 comparison: drawings/layers.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

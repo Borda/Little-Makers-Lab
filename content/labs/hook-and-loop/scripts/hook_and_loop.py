@@ -1,6 +1,6 @@
 """Model the strips of a hook-and-loop fastener on the work table.
 
-Purpose: Show the two textures and leave a free end to lift on the upper strip.
+Purpose: Show the two textures on four loose strips without revealing which pair holds.
 Scope: Read centimetres from the prepared lab dimensions. Measure the overlap of the backings and the heights
     of the opposing piles. The fibres are illustrative profiles. The model tests placement before compression
     and cannot determine which pair will stay together.
@@ -71,7 +71,7 @@ def _check_fit(d, lower, upper, overlap):
 
 
 def assemble() -> None:
-    """Check every pairing, then show the mixed pair and its two spare strips."""
+    """Check every pairing, then lay the four strips apart with their piles up."""
     d = dimensions()
     length, width = d["tape_length"] / 2, d["width"]
     base, pile = d["backing"], d["pile"]
@@ -107,8 +107,9 @@ def assemble() -> None:
         place(lower, -offset, -row)
         place(upper, offset, -row, inverted=True)
         _check_fit(d, lower, upper, overlap)
-    place(spare_hook, -length * 0.56, row)
-    place(spare_loop, length * 0.56, row)
+    side = length * 0.56
+    for strip, x, y in [(hook, -side, row), (loop, side, row), (spare_loop, -side, -row), (spare_hook, side, -row)]:
+        place(strip, x, y)
     stone = material("Warm porcelain", (0.79, 0.74, 0.63), (4, 4, 4), 0.008)
     box("Table", (0, 0, -0.5), (80, 80, 1), stone, 0.05)
     light((-8, 5, 9), Vector((0, 0, 0)), 840, 6)

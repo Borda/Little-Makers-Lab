@@ -1,29 +1,54 @@
 title: Bublinky na rozince
-question: 🔮 Odhadni – Kde na rozince uvidíš první bublinku?
+question: 🔮 Odhadni – Kde na rozince naskočí první bublinky?
 materials:
-  - item: 🍇 6 stejně velkých suchých rozinek
+  - item: 🍇 8 suchých rozinek
+    detail: 7 větších, 1 malá
   - item: 💧 Perlivá a neperlivá voda
-    detail: po 500 ml, obě pokojové teploty
+    detail: po 250 ml
+  - item: 🧾 Papírová utěrka
 tools:
   - item: 🥛 2 stejné čiré plastové kelímky
-  - item: 📏 Pravítko a 🕒 stopky
-  - item: 🔍 Lupa
-    alternative: stačí i vlastní oči
+  - item: 📏 Pravítko, ✏️ tužka a 🕒 stopky
+  - item: 🥄 Lžíce a 🔍 lupa
+    alternative: místo lupy stačí oči
 steps:
-  - 🧑 Nalij s dospělým vlevo neperlivou, vpravo čerstvě otevřenou perlivou. 📏 Odměř 4 cm ode dna. Lahev zavři.
-  - 🧑 Vhoď rozinku vlevo. Dospělý měří 30 s. 🔍 Z boku hlídej vybranou vrásku.
-  - ✅ Zapiš „vráska“ nebo „jinde“. Žádná bublinka? Napiš 0. Nevíš, kde? Napiš otazník.
-  - Totéž zkus vpravo s novou rozinkou. 🧑 Opláchněte kelímky. Zkus dvě další dvojice s čerstvou vodou a rozinkami.
-rows: [Pokus, Neperlivá, Perlivá]
+  - 🧑 Dospělý otevře novou perlivou vodu. Nalij obě 📏 4 cm vysoko, neperlivou vlevo. Rozlitou utři.
+  - Tipni – vráska, nebo hrbolek? Vhoď větší rozinku vlevo a zapni 🕒 stopky. Nic nejez ani nepij.
+  - 🔍 Dívej se z boku 30 s. ✅ Kde naskočí první bublinky? Zapiš vráska, hrbolek, nebo všude. Nikde? Zapiš 0.
+  - Vylov ji 🥄 lžící. Novou vhoď vpravo. Vyzkoušej tak 3 dvojice. Poslední nech vpravo 2 min. Co dělá?
+rows: [Dvojice, Neperlivá, Perlivá]
 variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? V perlivé vodě je rozpuštěný plyn. Na drsných místech slupky rozinky se plyn snadno zachytí, proto tam bublinky rostou. Stejně rostou na stěně sklenice s limonádou.
-help: Doma u stolu pomozte s vodou a měřte čas. Nic nejezte ani nepijte. Při rozlití zastavte a vodu utřete.
+reason: Vyšel ti tip? V perlivé vodě se skrývá plyn. Sbírá se u drobných vláken na slupce a dělá bublinky. Když jich rozinka chytí dost, vynesou ji nahoru. Najdi bublinky i ve sklenici limonády.
+help: Otevřete perlivou vodu a zůstaňte u stolu. Batolatům rozinky nedávejte, hrozí dušení. Nic z pokusu nejezte ani nepijte.
 challenges:
-  - Ukaž, kde bublinka začala.
-  - Která voda má víc zapsaných nul?
-  - Tipni růst v perlivé. Srovnej 15 a 30 s.
-how: 🛠️ Postav kelímky vedle sebe
+  child: Vhoď do perlivé větší a malou rozinku. Která za 2 min vyplave vícekrát?
+  teen: Vhoď do perlivé roztrženou rozinku. Tipni a ověř – začnou bublinky na slupce, nebo v trhlině?
+easier: Mladší pomocník hlídá stopky a po 30 s zavolá „stop“.
+next: Co zmůže bublina zavřená v ponorce?
+how: 🛠️ Připrav kelímky
 why: 💡 Pochop bublinky
 test: 🧪 Vyzkoušej tři dvojice
 improve: 🚀 Vylepši pokus
 gap: Výška vody v každém kelímku
+construction:
+  - [
+      "Nalij stejně vody",
+      "Přilož pravítko ke kelímku. Nula patří tam, kde uvnitř začíná voda. Vodu si připrav stejně teplou. Nalij vlevo neperlivou po 4 cm. 🧑 Dospělý otevře perlivou. Nalij ji vpravo stejně vysoko a lahev hned zavři.",
+    ]
+  - [
+      "Najdi vrásku a hrbolek",
+      "Prohlédni si suchou rozinku lupou. Vráska jde dovnitř. Hrbolek kouká ven. Kde čekáš první bublinky? Zapiš si tip.",
+    ]
+  - [
+      "Dívej se z boku",
+      "Vhoď rozinku a hned zapni stopky. Dej oči do výšky rozinky a lupu před kelímek. Počítají se jen bublinky, které na rozince drží. Za 30 s skonči a zapiš místo. Vyplave dřív? Sleduj ji dál.",
+    ]
+checks:
+  - [
+      "V perlivé vodě není ani bublinka",
+      "Voda už vyprchala. Vylij ji a nalij čerstvě otevřenou. Pak zkus novou rozinku.",
+    ]
+  - [
+      "Bublinky na stěně zakrývají rozinku",
+      "Pootoč kelímkem, až mezi bublinkami rozinku uvidíš. Bublinky na stěně nepočítej.",
+    ]

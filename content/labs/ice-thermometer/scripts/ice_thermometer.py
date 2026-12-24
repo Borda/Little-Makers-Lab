@@ -1,8 +1,8 @@
 """Build the narrow cup and digital probe for an ice-melting observation.
 
-Purpose: Show a floating ice sample and the depth of a digital probe on a small tray.
+Purpose: Show a floating ice sample with the thermometer and spoon lying ready on a small tray.
 Scope: Read dimensions in centimetres, water in millilitres and ice in grams. Check the original water and the
-    final melted sample at the same probe position. Show visible floating pieces for one intermediate observation.
+    final melted sample at the same probe position, then lay the thermometer down. Show visible floating pieces for one intermediate observation.
 Usage: Run make model ice-thermometer or make render ice-thermometer from the repository root.
 Outputs: Save the assembled Blender scene and report the two fill depths, probe submersion and cup headroom.
 Failure: Raise ValueError if either fill cannot clear the rim, if the probe touches the cup or if chunks collide with it.
@@ -67,15 +67,11 @@ def assemble() -> None:
 
     floor, rim = d["cup_floor"], d["cup_height"]
     radius, wall = d["inner_radius"], d["cup_wall"]
-    x, y = -2.6, 0
+    x, y = -4.6, 1.7
     cup = _cup((x, y, 0), [(radius + wall, 0), (radius + wall, rim), (radius, rim), (radius, floor)], cup_finish)
     tip = floor + d["probe_above_floor"]
     length, probe_radius = d["probe_length"], d["probe_radius"]
     probe = smooth_cylinder("Digital probe tip", (x, y, tip + length / 2), probe_radius, length, steel, sides=32)
-    shell_z = tip + length + 0.38
-    box("Thermometer handle", (x + 0.63, y, shell_z), (6.2, 1.8, 0.76), coral, 0.23)
-    box("LCD", (x - 0.57, y, shell_z + 0.39), (2.50, 1.02, 0.035), ink, 0.08)
-
     fill_radius = radius - 0.008
     sample_area = SIDES * fill_radius**2 * sin(tau / SIDES) / 2
     for name, millilitres in (("Initial water", d["water_ml"]), ("Water and melted ice", d["water_ml"] + d["ice_g"])):
@@ -100,6 +96,17 @@ def assemble() -> None:
         if name == "Initial water":
             bpy.data.objects.remove(fill, do_unlink=True)
 
+    # A child holds the thermometer only while reading it, so it lies in front of the cup between readings.
+    handle_l, handle_w, handle_h = d["handle"]
+    start, front = -5.8, -2.7
+    probe.rotation_euler.y = tau / 4
+    probe.location = (start + length / 2, front, handle_h / 2)
+    grip_x = start + length + handle_l / 2
+    if grip_x + handle_l / 2 >= d["tray"][0] / 2 or front + handle_w / 2 >= y - radius - wall:
+        raise ValueError("The resting thermometer must fit on the tray in front of the cup")
+    box("Thermometer handle", (grip_x, front, handle_h / 2), (handle_l, handle_w, handle_h), coral, 0.25)
+    box("LCD", (grip_x - 0.9, front, handle_h + 0.01), (2.1, 1.2, 0.035), ink, 0.08)
+
     for i, size in enumerate(
         ((1.04, 0.83, 1.15), (0.84, 0.82, 0.97), (1.1, 0.95, 0.96), (0.98, 1.04, 0.97), (1.12, 0.91, 1.18))
     ):
@@ -111,13 +118,13 @@ def assemble() -> None:
         bpy.context.view_layer.update()
         vertices = [chip.matrix_world @ vertex.co for vertex in chip.data.vertices]
         radial = [(v - cup.location).xy.length for v in vertices]
-        if max(radial) >= radius or min(radial) <= probe_radius or max(v.z for v in vertices) <= surface:
-            raise ValueError("The ice pieces must fit, show above water and clear the centre probe")
+        if max(radial) >= radius or max(v.z for v in vertices) <= surface:
+            raise ValueError("The ice pieces must fit, show above water and stay inside the cup")
 
     spoon = material("Brushed silver spoon", (0.67, 0.71, 0.74), (13, 14, 11), 0.002, 0.33)
     spoon.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.8
-    box("Spoon handle", (5.0, 0.35, 0.10), (6.1, 0.67, 0.20), spoon, 0.09)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=1, location=(1.87, 0.35, 0.21))
+    box("Spoon handle", (5.0, 1.9, 0.10), (6.1, 0.67, 0.20), spoon, 0.09)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=1, location=(1.87, 1.9, 0.21))
     scoop = bpy.context.object
     scoop.name = "Teaspoon bowl"
     scoop.scale = (1.35, 0.90, 0.15)

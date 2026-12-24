@@ -1,60 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="780" height="300" viewBox="0 0 780 300">
-  <!-- The front elevations share a scale of 8 units per centimetre. The right inset enlarges the contact. -->
-  <defs>
-    <g id="book" fill="none" stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
-      <rect x="3" y="4" width="75" height="24" rx="3" fill="#FFF5DF"/>
-      <path d="M8 11H69M12 17H74M10 23H63" stroke="#C9AB77" stroke-width="2"/>
-      <path d="M80 0H7Q0 0 0 7V25Q0 32 7 32H80V28H8Q5 28 5 24V8Q5 4 8 4H80Z" fill="#298E88"/>
-    </g>
-    <g id="bridge">
-      <use xlink:href="#book" x="46" y="144"/>
-      <use xlink:href="#book" x="246" y="144"/>
-      <rect x="174" y="120" width="24" height="24" rx="2" fill="#61B5ED" stroke="#153449" stroke-width="2.5"/>
-      <path d="M178 125H194" stroke="#BCE6FF" stroke-width="2" stroke-linecap="round"/>
-      <path d="M67.2 128H304.8V144H67.2Z" fill="#FFDA55" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M72 132H300" stroke="#FFF0A8" stroke-width="2"/>
-      <path d="M174 131V134M174 137V140M198 131V134M198 137V140" stroke="#153449" stroke-width="1.5"/>
-    </g>
-    <g id="ruler" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linejoin="round">
-      <path d="M156 120H174" stroke-dasharray="3 3"/>
-      <rect x="140" y="112" width="16" height="64" rx="2" fill="#FFFFFF"/>
-      <path d="M146 120H156M150 128H156M146 136H156M150 144H156M146 152H156M150 160H156M146 168H156M140 176H156"/>
-      <text x="135" y="175" fill="#1C62A4" stroke="none" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">0</text>
-      <circle cx="155" cy="120" r="3" fill="#1C62A4"/>
-    </g>
-    <g id="stack" stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
-      <rect width="40" height="32" rx="1" fill="#E7BB82"/>
-      <path d="M0 8H40M0 16H40M0 24H40"/>
-      <rect x="10" y="1" width="8" height="30" fill="#FFF0A8" stroke="none"/>
-    </g>
-  </defs>
-  <rect x="2" y="2" width="378" height="296" rx="13" fill="#F2F9FC"/>
-  <rect x="400" y="2" width="378" height="296" rx="13" fill="#F2FAF7"/>
-  <g stroke="#1C62A4" stroke-width="2">
-    <circle cx="38" cy="41" r="21" fill="#FFFFFF"/>
-    <circle cx="436" cy="41" r="21" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 262" stroke-linecap="round" stroke-linejoin="round">
+  <title>Measure the top of the block in millimetres, first without and then with a cardboard stack under the middle</title>
+  <rect x="2" y="2" width="378" height="258" rx="10" fill="#EFF6F9"/>
+  <rect x="400" y="2" width="378" height="258" rx="10" fill="#EFF6F9"/>
+  <path d="M8 175H372" fill="none" stroke="#B9CDD5" stroke-width="5"/>
+  <rect x="15" y="132" width="100" height="40" rx="5" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="22" y="137" width="93" height="30" rx="0" fill="#FFF5DF" stroke="#8F4A26" stroke-width="1.7"/>
+  <path d="M31 147H95.0M39 157H105.0" fill="none" stroke="#C99B62" stroke-width="1.5"/>
+  <rect x="265" y="132" width="100" height="40" rx="5" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="272" y="137" width="93" height="30" rx="0" fill="#FFF5DF" stroke="#8F4A26" stroke-width="1.7"/>
+  <path d="M281 147H345.0M289 157H355.0" fill="none" stroke="#C99B62" stroke-width="1.5"/>
+  <rect x="175" y="102" width="30" height="30" rx="0" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M180 106.0H192.0" fill="none" stroke="#CDE9FB" stroke-width="3"/>
+  <rect x="41.5" y="112" width="297" height="20" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M45.0 130.0H335.0" fill="none" stroke="#DE9F2F" stroke-width="3"/>
+  <rect x="134" y="82" width="19" height="90" rx="0" fill="#F4F8FA" stroke="#4A6273" stroke-width="2"/>
+  <path d="M153 167H148M153 162H142M153 157H148M153 152H142M153 147H148M153 142H142M153 137H148M153 132H142M153 127H148M153 122H142M153 117H148M153 112H142M153 107H148M153 102H142M153 97H148M153 92H142M153 87H148" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M173.0 102.0L165.5 102.0M160.5 102.0L153.0 102.0" fill="none" stroke="#066E69" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="153" cy="102" r="4.5" fill="#066E69" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text data-role="reading" x="143.5" y="195" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">0</text>
+  <path d="M143.5 178.0V173.0" fill="none" stroke="#153449" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M115 212L265 212M115 206L115 218M265 206L265 218" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="190" y="244" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
   </g>
-  <text x="38" y="50" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">A</text>
-  <text x="436" y="50" fill="#153449" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">B</text>
-  <path d="M28 176H344M426 176H742" stroke="#153449" stroke-width="2" stroke-linecap="round"/>
-  <use xlink:href="#bridge"/>
-  <g fill="none" stroke="#1C62A4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M126 184V240M246 184V240" stroke-width="1.5"/>
-    <path d="M131 226H241M140 218L131 226L140 234M232 218L241 226L232 234" stroke-width="3"/>
-  </g>
-  <text x="186" y="268" fill="#1C62A4" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">15 cm</text>
-  <use xlink:href="#ruler"/>
-  <g transform="translate(398 0)">
-    <use xlink:href="#bridge" opacity="0.57"/>
-    <use xlink:href="#ruler"/>
-    <use xlink:href="#stack" x="166" y="144"/>
-    <path d="M159 170L129 224M213 170L243 224" fill="none" stroke="#1C62A4" stroke-width="2"/>
-    <circle cx="186" cy="160" r="27" fill="none" stroke="#FFFFFF" stroke-width="7"/>
-    <circle cx="186" cy="160" r="27" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <rect x="124" y="222" width="124" height="62" rx="9" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.5"/>
-    <use xlink:href="#stack" transform="translate(151 235) scale(1.75 1.28)"/>
-    <!-- Short breaks mark that the paper continues past the enlarged contact. -->
-    <path d="M135 227H237Q232 231 237 235H135Q140 231 135 227Z" fill="#FFDA55" stroke="#153449" stroke-width="2"/>
-    <path d="M136 276H236" stroke="#153449" stroke-width="2" stroke-linecap="round"/>
-  </g>
+  <path d="M406 175H770" fill="none" stroke="#B9CDD5" stroke-width="5"/>
+  <rect x="413" y="132" width="100" height="40" rx="5" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="420" y="137" width="93" height="30" rx="0" fill="#FFF5DF" stroke="#8F4A26" stroke-width="1.7"/>
+  <path d="M429 147H493.0M437 157H503.0" fill="none" stroke="#C99B62" stroke-width="1.5"/>
+  <rect x="663" y="132" width="100" height="40" rx="5" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="670" y="137" width="93" height="30" rx="0" fill="#FFF5DF" stroke="#8F4A26" stroke-width="1.7"/>
+  <path d="M679 147H743.0M687 157H753.0" fill="none" stroke="#C99B62" stroke-width="1.5"/>
+  <rect x="563" y="167" width="50" height="5" rx="0" fill="#D3A066" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="563" y="162" width="50" height="5" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="563" y="157" width="50" height="5" rx="0" fill="#D3A066" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="563" y="152" width="50" height="5" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="563" y="147" width="50" height="5" rx="0" fill="#D3A066" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="563" y="142" width="50" height="5" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="563" y="137" width="50" height="5" rx="0" fill="#D3A066" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="563" y="132" width="50" height="5" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="583" y="132" width="10" height="40" rx="0" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="573" y="102" width="30" height="30" rx="0" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M578 106.0H590.0" fill="none" stroke="#CDE9FB" stroke-width="3"/>
+  <rect x="439.5" y="112" width="297" height="20" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M443.0 130.0H733.0" fill="none" stroke="#DE9F2F" stroke-width="3"/>
+  <rect x="532" y="82" width="19" height="90" rx="0" fill="#F4F8FA" stroke="#4A6273" stroke-width="2"/>
+  <path d="M551 167H546M551 162H540M551 157H546M551 152H540M551 147H546M551 142H540M551 137H546M551 132H540M551 127H546M551 122H540M551 117H546M551 112H540M551 107H546M551 102H540M551 97H546M551 92H540M551 87H546" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M571.0 102.0L563.5 102.0M558.5 102.0L551.0 102.0" fill="none" stroke="#066E69" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="551" cy="102" r="4.5" fill="#066E69" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text data-role="reading" x="541.5" y="195" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">0</text>
+  <path d="M541.5 178.0V173.0" fill="none" stroke="#153449" stroke-width="2"/>
+  <circle cx="34" cy="34" r="21" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.5"/>
+  <text data-role="part" x="34" y="43" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">A</text>
+  <circle cx="432" cy="34" r="21" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.5"/>
+  <text data-role="part" x="432" y="43" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">B</text>
 </svg>

@@ -1,5 +1,5 @@
 title: Telefon z kelímků
-question: 🔮 Odhadni – Rozumíš heslu i s povoleným provázkem?
+question: 🔮 Odhadni – Kolik ze 3 tajných slov poznáš, když se provázek prověsí?
 materials:
   - item: 🥛 2 papírové kelímky
   - item: 🧶 Asi 3 m bavlněného provázku
@@ -8,40 +8,55 @@ tools:
   - item: ✏️ 2 tužky
     detail: ostrá pro dospělého
 steps:
-  - 🧑 Dospělý propíchne obě dna uprostřed. Provlékni konce a přivaž je ke sponkám.
-  - Zapiš tipy. Napni provázek. Nech ho volně mezi kelímky. Dej kelímek k uchu. Parťák řekne heslo do svého.
-  - Vyber heslo pro zpáteční zprávu. Zopakuj slovo a zapiš, jestli bylo správné.
-  - Udělej krok k parťákovi, až provázek visí, a zkus nové heslo stejně tiše. Couvni, až je zase napnutý, a zkus další. Druhé ucho si zakryj dlaní.
-rows: [Provázek, Můj tip, "Rozumím?"]
-variants: [Napnutý, Povolený, Znovu napnutý]
-reason: Vyšel tvůj tip? Hlas rozkmitá dno kelímku. Napnutý provázek přenese chvění na druhé dno, které rozechvěje vzduch u ucha. Povolený provázek ho přenese hůř.
-help: Zkoušejte doma v tichu mimo průchod. Provázek dál od krku, sponky od batolat. Povolí sponka? Skončete. Hladký okraj plechovek zkontrolujte a olepte. Dna propíchněte hřebíkem.
+  - 🧑 Dospělý propíchne dna kelímků. Protáhni provázek dírkami. Na oba konce přivaž sponky.
+  - Jdi od parťáka, až se provázek napne. Nech ho volně ve vzduchu. Zapiš tipy. Přilož si kelímek k uchu.
+  - Parťák zašeptá do svého kelímku 3 tajná slova. Zopakuj je. ✅ Kolik jich sedí? Zapiš počet.
+  - Popojdi o krok blíž, až se provázek prověsí. Parťák zašeptá 3 nová slova stejně tiše. Pak provázek zase napni a zkuste poslední 3.
+rows: [Provázek, "Můj tip (ze 3)", "Slova (ze 3)"]
+variants: [Napnutý, Prověšený, Znovu napnutý]
+reason: Vyšel ti tip? Hlas rozechvěje dno kelímku. Napnutý provázek přenese chvění na druhé dno a to rozechvěje vzduch u ucha. V prověšeném se chvění cestou ztrácí. Polož ucho na stůl a zlehka na něj škrábni. Co slyšíš?
+help: Zkoušejte doma v tichu mimo průchod. Provázek držte dál od krku a hned po hře ho ukliďte. Sponky patří z dosahu batolat. Dospělý zkontroluje hladký okraj plechovek a připraví je.
 challenges:
-  - Zvol heslo. Kdy mu parťák porozumí?
-  - Kdy rozluštíš víc hesel?
-  - Tipni výsledek s malým průvěsem. Šeptej stejně.
+  child: Parťák při šeptání stiskne napnutý provázek prsty. Kolik slov poznáš teď?
+  teen: Postav s dospělým telefon z plechovek. Tipni, který zní hlasitěji, a ověř to.
+easier: Mladší dítě vymýšlí tajná slova a šeptá je do kelímku.
+next: Provázek nesl tvůj hlas. Co nese pavučina?
 how: 🛠️ Sestav telefon
 why: 💡 Pochop přenos zvuku
-test: 🧪 Vyzkoušej hesla
+test: 🧪 Počítej poznaná slova
 improve: 🚀 Vylepši spojení
 gap: Délka provázku
 craft_link: Plechovky
 craft_title: Telefon z plechovek
-craft_hint: Dospělý nastříhá pásku a olepí hladké okraje 2 plechovek. Na prkénku propíchne středy den hřebíkem v kolíčku. Dírky zevnitř olepí. Stůj stranou. Sponky přivaž jako u kelímků. Šeptejte totéž stejně tiše. V každém sloupci označ hlasitější telefon.
+craft_hint: Dospělý zkontroluje a olepí hladké okraje plechovek. Na prkénku prorazí dna hřebíkem v kolíčku. Dírky zevnitř přelepí a zvenčí propíchne. Stůj stranou. Dovnitř nesahej, sponky přivaž venku. Šeptejte stejně tiše. V každém sloupci označ hlasitější telefon.
 construction:
   - [
       "Připrav obě dna",
-      "Postav kelímky na stůl dnem vzhůru a označ střed každého dna. 🧑 Dospělý propíchne obě značky ostrou tužkou. Stačí dírka na provázek.",
+      "Postav kelímky na stůl dnem vzhůru. Tužkou udělej doprostřed každého dna tečku. 🧑 Dospělý obě tečky propíchne ostrou tužkou. Dírka má mít jen 3 mm.",
     ]
   - [
       "Protáhni provázek",
-      "Otoč kelímky dny k sobě. Obrázek ukazuje řez oběma kelímky. Každý konec provázku protáhni zvenčí dírkou do jednoho kelímku. Vytáhni ho ven širokým otvorem, aby se ti dobře vázal.",
+      "Vezmi první kelímek. Obrázek ukazuje, jak vypadá uvnitř. Konec provázku zkruť mezi prsty. Strč ho zvenku do dírky. Vytáhni ho širokým otvorem asi 10 cm ven.",
     ]
   - [
-      "Přivaž sponky",
-      "Provlékni konec provázku středem sponky. Ovaž ho kolem její delší strany a udělej dva uzlíky na sobě. Na druhý konec přivaž druhou sponku.",
+      "Přivaž sponku",
+      "Prostrč konec provázku středem sponky. Oviň ho kolem její delší strany. Udělej dva uzlíky na sobě a utáhni je. Drží sponka, když za ni zatáhneš?",
     ]
   - [
-      "Usaď sponky",
-      "Chyť oba kelímky za boky a pomalu je odtáhni od sebe. Sponky uvnitř přilehnou naplocho ke dnu přes dírku. Provázek drž dál od krku. Povolí sponka? Skonči.",
+      "Usaď sponku",
+      "Drž kelímek za bok. Druhou rukou táhni za provázek venku, až sponka zajede dovnitř. Podívej se do kelímku. Leží sponka naplocho přes dírku?",
     ]
+  - [
+      "Připoj druhý kelímek",
+      "Druhý konec provázku strč zvenku do dna druhého kelímku. Dna teď míří k sobě. Přivaž druhou sponku a zatáhni ji dovnitř. Mezi kelímky zbudou skoro 3 m provázku.",
+    ]
+  - [
+      "Napni a poslouchej",
+      "Kelímek drž za bok, ne za dno. Couvej pomalu, až je provázek rovný. Drž ho dál od krku. Druhé ucho si zakryj dlaní. Parťák jen šeptá, nikdy nekřičí. Role si pak vyměňte.",
+    ]
+checks:
+  - [
+      "Provázek se něčeho dotýká",
+      "Přejděte tam, kde je mezi vámi volno. Provázek napněte tak, aby se dotýkal jen kelímků.",
+    ]
+  - ["Sponka se uvolnila", "Přestaňte hrát. Provlékni provázek znovu, uvaž dva uzlíky a pevně je utáhni."]

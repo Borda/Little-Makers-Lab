@@ -64,6 +64,18 @@ def _thread(d: dict, x: float, y: float, z: float, across: bool, finish):
     return thread
 
 
+def _letter(d: dict, value: str, x: float, z: float, finish):
+    """Write the sample letter in the upper left corner of the top sheet."""
+    half = d["side"] / 2
+    bpy.ops.object.text_add(location=(x - half + 0.35, half - 1.75, z))
+    label = bpy.context.object
+    label.name = f"Pencil letter {value}"
+    label.data.body = value
+    label.data.size = 2
+    label.data.materials.append(finish)
+    return label
+
+
 def _bounds(obj):
     """Measure finished mesh bounds in world coordinates."""
     graph = bpy.context.evaluated_depsgraph_get()
@@ -77,6 +89,9 @@ def assemble() -> None:
     side, paper = d["side"], d["paper_thickness"]
     radius, offset = d["thread_diameter"] / 2, d["thread_offset"]
     finish = material("Natural white paper", (0.94, 0.90, 0.78), (24, 25, 30), 0.002)
+    # A pale line on the top sheet stands for the thread that shows through thin paper.
+    trace = material("Pale violet paper", (0.42, 0.34, 0.66), (24, 25, 30), 0)
+    graphite = material("Graphite pencil", (0.05, 0.05, 0.07), (20, 20, 20), 0, 0.7)
     cotton = material("Indigo cotton", (0.04, 0.19, 0.31), (11, 28, 17), 0.004)
     for index, variant in enumerate(("Plain", "Across", "Parallel"), start=-1):
         x = index * d["pitch"]
@@ -84,6 +99,7 @@ def assemble() -> None:
         layer_gap = d["glue_thickness"] if index == -1 else 2 * radius
         lower = _paper(d, x, 0, finish)
         upper = _paper(d, x, paper + layer_gap, finish)
+        _letter(d, "ABC"[index + 1], x, 2 * paper + layer_gap + 0.002, graphite)
         bpy.context.view_layer.update()
         for square in (lower, upper):
             sx, sy, sz = _bounds(square)
@@ -101,6 +117,9 @@ def assemble() -> None:
             thread_z = paper + radius
             for sign in (-1, 1):
                 thread_x, thread_y = (x, sign * offset) if across else (x + sign * offset, 0)
+                length, width = d["thread_length"], 2 * d["thread_diameter"]
+                size = (length, width, 0.004) if across else (width, length, 0.004)
+                box("Thread showing through", (thread_x, thread_y, 2 * paper + layer_gap + 0.002), size, trace, 0)
                 tx, ty, tz = _bounds(_thread(d, thread_x, thread_y, thread_z, across, cotton))
                 longitudinal = tx if across else ty
                 slit_clearance = (
@@ -119,9 +138,6 @@ def assemble() -> None:
                     f"{variant} thread fit: {longitudinal[1] - longitudinal[0]:g} cm, slit clearance {slit_clearance:.3f} cm"
                 )
         print(f"{variant} square fit: {side:g} × {side:g} cm, {d['starter_slit']:g} cm slit")
-    # Two short pieces of the same cotton show the otherwise hidden material.
-    _thread(d, 1.8, -6.2, radius, True, cotton)
-    _thread(d, 5.2, -6.5, radius, True, cotton)
     table = material("Muted aubergine tabletop", (0.23, 0.14, 0.27), (10, 10, 10), 0.014)
     box("Table", (0, 0, -0.5), (150, 100, 1), table, 0)
     light((-20, -12, 27), (0, 0, 0), 7800, 18)

@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: constant-perimeter
 views:
   preview: { position: [-3, -13, 16], target: [0, 0, 0], lens: 48, size: [1440, 880] }
-  lab: { position: [-1.4, -15, 15], target: [0, 0, 0], lens: 52, size: [1440, 760] }
+  lab: { position: [-1.4, -15, 15], target: [0, -0.4, 0], lens: 44, size: [1440, 624] }
 minutes: 20
 age: 7–12
+next: palm-area
 difficulty: easy
 verification: geometry
 layout: card

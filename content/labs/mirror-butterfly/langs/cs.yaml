@@ -1,28 +1,47 @@
 title: Zrcadlová symetrie
-question: 🔮 Odhadni – Kde zrcátko doplní motýlovi druhé křídlo?
+question: 🔮 Odhadni – Na kterém místě ukáže zrcátko nejvíc teček?
 materials:
   - item: 📄 1 list papíru A6
     alternative: čistá strana pohlednice
+  - item: 📦 Krabička od čaje 12 × 7 cm, 🟨 páska
 tools:
   - item: 🪞 Ploché nerozbitné zrcátko
     detail: asi 12 × 7 cm
-  - item: ✏️ Pastelky
+  - item: 🌈 Pastelky
     alternative: tužka
 steps:
-  - List dej na výšku. Tělo nakresli jako svislou čáru uprostřed. Vlevo přidej křídlo.
-  - Na křídlo nakresli dvě tečky vedle sebe. Kolik jich uvidíš i s odrazy? Zapiš tipy. Vyber místa pro tečky.
-  - 🧑 Popros dospělého, ať drží zrcátko kolmo k papíru podél těla, lesklou stranou vlevo. Dívej se zleva.
-  - ✅ Sečti tečky před zrcátkem a v něm. Zapiš počet. Posuňte jen zrcátko mezi tečky a pak vlevo od obou. Pokaždé počítej a zapisuj.
-rows: [Zrcátko, Můj tip, Teček]
-variants: [U těla, Mezi tečkami, Vlevo od obou]
-reason: Obraz tečky je stejně daleko za zrcátkem jako tečka před ním. Kdy se křídla spojí u těla?
-help: U stolu ve stínu držte zrcátko za horní okraj. Poškozené odložte.
+  - List dej na výšku. Doprostřed nakresli čáru, tělo motýla. Vlevo přidej křídlo a na něj dvě tečky vedle sebe. Místo vyber ty.
+  - 🧑 Dospělý přilepí zrcátko na krabičku. Prasklého se nedotýkej.
+  - Tipni počet teček pro místa A, B i C. Otoč list křídlem k sobě. Postav zrcátko na A, ke kraji křídla.
+  - ✅ Sečti tečky na papíře před zrcátkem i v zrcátku. Zapiš. Posuň krabičku na B mezi tečky, pak na C k tělu. Pokaždé počítej.
+rows: [Místo zrcátka, Můj tip, Teček]
+variants: [A · Kraj křídla, B · Mezi tečkami, C · U těla]
+reason: Zrcátko odráží světlo od tečky k tobě. Vidíš proto její dvojče, stejně daleko za zrcátkem. Tečka schovaná za zrcátkem dvojče nemá. Vyšel ti tip? Dotkni se doma zrcadla prstem. Odkud přijde druhý prst?
+help: Přilepte zrcátko, ať stojí dole na stole. Pokus dejte do stínu. Prasklé zrcátko nepoužívejte.
 challenges:
-  - Ukaž divákovi tečku a její dvojče. Které je na papíře?
-  - Ukaž, které tečky zmizí. O kolik teček ubylo při každém posunu?
-  - Na druhé čáře tipni počet po přidání tečky k viditelné tečce. S dospělým vrať zrcátko na čáru a spočítej.
+  young: Sáhni na tečku. Co udělá prst v zrcátku?
+  child: O kolik teček přibylo při každém posunu? Proč?
+  teen: Kam přikreslíš třetí tečku, aby jich na B bylo vidět 4? Ověř.
+easier: Nakresli jen jednu tečku. Kde stojí zrcátko, když vidíš dvě?
+next: Rovné zrcátko už znáš. Co ukáže prohnutá lžíce?
 how: 🛠️ Postav zrcátko ke křídlu
 why: 💡 Pochop odraz
-test: 🧪 Vyzkoušej tři polohy
+test: 🧪 Vyzkoušej tři místa
 improve: 🚀 Vylepši motýla
 gap: Šířka zrcátka
+construction:
+  - [
+      Nakresli půlku motýla,
+      "Polož list A6 na výšku. Nemáš ho? Přelož papír A4 dvakrát napůl a jednu čtvrtinu odtrhni. Doprostřed nakresli svislou čáru. To je tělo. Vlevo k němu přikresli křídlo. Na křídlo udělej dvě tečky vedle sebe. Vejde se mezi ně prst?",
+    ]
+  - [
+      Přilep zrcátko na krabičku,
+      "🧑 Dospělý udělá z pásky dva kroužky, lepem ven. Nalepí je na zadní stranu zrcátka a přitiskne ho na předek plné krabičky. Zrcátko i krabička stojí dole na stole. Zkus krabičku posunout. Drží na ní zrcátko? Když praskne, nesahej na něj a zavolej dospělého.",
+    ]
+  - [
+      Posouvej a počítej,
+      "Otoč list křídlem k sobě. Postav zrcátko na A, před obě tečky. Před ním zůstane jen kraj křídla. Sedni si a dívej se do zrcátka. Sečti tečky na papíře i v zrcátku. Pak posuň krabičku od sebe na B, mezi tečky. Nakonec ji posuň na C, přesně na čáru těla. Kde je celý motýl?",
+    ]
+checks:
+  - ["Druhé křídlo je uříznuté", "Díváš se moc shora. Sedni si a skloň hlavu níž."]
+  - ["Mezi křídly je mezera", "Přisuň zrcátko přesně na čáru těla. Dole se má dotýkat papíru."]

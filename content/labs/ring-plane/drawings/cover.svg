@@ -1,15 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="592" viewBox="0 22 360 148">
-  <rect data-map="hide" width="360" height="190" rx="14" fill="#e1e9ef"/>
-  <path d="M37 145C94 117 243 89 329 107C344 114 323 130 282 139L71 164C48 164 30 157 37 145Z" fill="#c7d4e0"/>
-  <path d="M54 144L295 104L304 107L306 115L64 156Z" fill="#36597a" stroke="#1b364c" stroke-width="2"/>
-  <path d="M56 147L300 107" fill="none" stroke="#7ab9d4" stroke-width="2"/>
-  <ellipse cx="57" cy="150" rx="5" ry="6" fill="#203647" stroke="#7ab9d4" stroke-width="2"/>
-  <g transform="translate(255 88) rotate(-19)">
-    <path d="M0 -46L28 -46A22 46 0 0 1 28 46H0A22 46 0 0 0 0 -46Z" fill="#df7422" stroke="#963e19" stroke-width="2"/>
-    <path d="M0 -46A22 46 0 1 1 0 46A22 46 0 1 1 0 -46Z M0 -39A16 39 0 1 0 0 39A16 39 0 1 0 0 -39Z" fill="#f3a448" fill-rule="evenodd" stroke="#963e19" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 148" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two paper hoops of different size stand on one straw</title>
+  <rect data-map="hide" width="360" height="148" rx="12" fill="#DDF0F3"/>
+  <rect data-map="hide" y="112" width="360" height="36" rx="12" fill="#B9CDD5"/>
+  <ellipse data-map="hide" cx="186" cy="129" rx="150" ry="7" fill="#9DB5BF"/>
+  <g>
+    <rect x="42" y="120" width="268" height="8.04" rx="0" fill="#A9D3F2" stroke="#1F4E86" stroke-width="2"/>
+    <path d="M44.0 126.0h264.0" fill="none" stroke="#7FB4DE" stroke-width="1.6"/>
+    <ellipse cx="42.0" cy="124.0" rx="1.8" ry="4.0" fill="#1F4E86" stroke="#1F4E86" stroke-width="2"/>
+    <g transform="translate(42 120)">
+      <path d="M0 -46.9H33.5A9.9 23.5 0 0 1 33.5 0H0Z" fill="#3EB573" stroke="#1F6B45" stroke-width="2"/>
+      <path d="M9.2 -10.6H39.7A9.9 23.5 0 0 1 35.8 -2.3L23.4 -2.0H2.6Z" fill="#2C935B"/>
+      <ellipse cx="0" cy="-23.5" rx="9.9" ry="23.5" fill="#1F6B45" stroke="#1F6B45" stroke-width="2"/>
+      <path d="M1.0 -42.2A7.9 18.8 0 0 1 1.0 -4.7A4.4 18.8 0 0 0 1.0 -42.2Z" fill="#2C935B"/>
+      <path d="M6.7 9.0L6.7 0.0L7.9 -0.2L9.1 -0.7L10.2 -1.5L11.3 -2.7L12.3 -4.2L13.3 -6.0L14.1 -8.0L14.8 -10.2L34.9 -10.2L34.2 -8.0L33.4 -6.0L32.4 -4.2L31.4 -2.7L30.3 -1.5L29.2 -0.7L28.0 -0.2L26.8 0.0L26.8 9.0Z" fill="#FFD93A" stroke="#8A5A12" stroke-width="1.7"/>
+    </g>
+    <g transform="translate(276.5 120)">
+      <path d="M0 -98.1H33.5A20.6 49.1 0 0 1 33.5 0H0Z" fill="#F98A3C" stroke="#9C2F22" stroke-width="2"/>
+      <path d="M18.2 -22.1H48.7A20.6 49.1 0 0 1 40.5 -4.9L23.4 -2.0H5.4Z" fill="#DE6C28"/>
+      <ellipse cx="0" cy="-49.1" rx="20.6" ry="49.1" fill="#A63F1C" stroke="#9C2F22" stroke-width="2"/>
+      <path d="M2.1 -88.3A16.5 39.2 0 0 1 2.1 -9.8A9.3 39.2 0 0 0 2.1 -88.3Z" fill="#DE6C28"/>
+      <path d="M6.7 9.0L6.7 0.0L7.9 -0.1L9.1 -0.3L10.3 -0.7L11.4 -1.3L12.6 -2.1L13.7 -2.9L14.8 -4.0L15.9 -5.2L36.0 -5.2L34.9 -4.0L33.8 -2.9L32.7 -2.1L31.5 -1.3L30.4 -0.7L29.2 -0.3L28.0 -0.1L26.8 0.0L26.8 9.0Z" fill="#FFD93A" stroke="#8A5A12" stroke-width="1.7"/>
+    </g>
   </g>
-  <path d="M48 99A15 28 -20 1 1 67 151L97 146A15 28 -20 1 0 78 94Z" fill="#3ba999" stroke="#196057" stroke-width="2"/>
-  <ellipse cx="58" cy="125" rx="15" ry="28" fill="#24907f" stroke="#196057" stroke-width="2" transform="rotate(-20 58 125)"/>
-  <ellipse cx="58" cy="125" rx="11" ry="22" fill="#e1e9ef" stroke="#125f55" stroke-width="2" transform="rotate(-20 58 125)"/>
-  <path d="M76 148L93 145M278 129L295 126" fill="none" stroke="#ffdf91" stroke-width="4" stroke-linecap="round"/>
 </svg>

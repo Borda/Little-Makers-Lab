@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: damped-bell
 views:
   preview: { position: [-25, -74, 34], target: [4, 0, 5], scale: 34, size: [1440, 880] }
   lab: { position: [-20, -74, 31], target: [4.5, 0, 5], scale: 34, size: [1440, 760] }
 minutes: 15
 age: 7–12
+next: vibration-isolation
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 cm
 comparison: drawings/contact.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

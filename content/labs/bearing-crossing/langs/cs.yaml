@@ -1,43 +1,35 @@
 title: Kde stojím na mapě
-question: 🔮 Odhadni – Zakryj horní obrázek. Určí jedna nit přesně, kde stojíš?
+question: 🔮 Odhadni – Před sebou vidíš věž, přesně za zády dub. Kolik takových dvojic ti na mapě ukáže, kde stojíš?
 materials:
-  - item: 🧶 Dvě nitě a papír na zakrytí
-    alternative: rovné okraje proužků papíru
+  - item: 🧶 Modrá a červená nit
+    detail: každá 30 cm
+  - item: 🪙 12 mincí
+    alternative: 4 malé kostky
+  - item: 📄 1 papír A4
+    detail: na poslední výzvu
 tools:
-  - item: ✏️ Tužka na zápis
-  - item: 📏 Pravítko na kontrolu
+  - item: ✂️ Nůžky
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
 steps:
-  - U stolu si prohlédni dolní mapku. Stojíš mezi dvěma kruhy. Je to A, nebo B?
-  - Vyber, co hledáš na mapce. Tipni písmeno a přilož nit přes středy obou kruhů.
-  - Druhou nit polož přes středy obou čtverců. Kde se nitě kříží?
-  - ✅ Zapiš písmeno u průsečíku. Odkryj ukázku a zkus i další řádky.
-rows: [Tvary, Můj tip, Průsečík]
-variants: [Kruh + čtverec, Kruh + trojúhelník, Čtverec + trojúhelník]
-reason: Jedna nit vede přes dvě místa. Druhá protne první jen v jednom z nich.
-help: Přidržte konce nití. Jde o hru s plánkem doma. V terénu se držte spolu na značené cestě.
+  - Ustřihni modrou a červenou nit, každou 30 cm. Řekni svůj odhad. Otoč na velkou mapku.
+  - "Stojíš přesně mezi kruhy a zároveň mezi čtverci. U kterého písmene? Zapiš tip do všech tří řádků."
+  - Natáhni modrou nit přes středy kruhů. Na každý konec dej 3 mince. Kolik písmen leží na niti? Stejně polož červenou přes čtverce.
+  - ✅ Zapiš písmeno, kde se nitě kříží. Pak přesuň jen jednu nit podle obrázku 2 a potom 3 pod mapkou.
+rows: [Značky, Můj tip, Křížení]
+variants: [Kruhy + čtverce, Kruhy + trojúhelníky, Čtverce + trojúhelníky]
+reason: Jsi mezi dvěma značkami, proto stojíš na jejich niti. Druhá ji protne jen jednou, proto zbude jediné písmeno. Vyšel ti odhad? Stejně najdeš kamaráda na rohu dvou ulic.
+help: Mince ukliďte před malými dětmi. Venku se držte spolu na značené cestě.
+easier: Mladší dítě položí jednu nit přes kruhy a ukáže všechna písmena na ní.
+next: Místo na mapě máš. Teď z čar přečti kopce!
 challenges:
-  - Ukaž svůj tip místa a křížení.
-  - Které dvě nitě vedou přes C?
-  - Tipni počet písmen na jedné niti. Přidej druhou a spočítej rozdíl.
-how: 🛠️ Spoj stejné značky
+  child: Polož nitě podle obrázku 1. Modrou veď středem jezera místo kruhu nad ním. O kolik mm se křížení posune?
+  teen: Nakresli 2 křížky a 2 puntíky, jejichž nitě se neprotnou. Jeden křížek nakresli jinam. Tipni a ověř křížení.
+how: 🛠️ Natáhni nitě
 why: 💡 Najdi společný bod
 test: 🧪 Zkontroluj polohu
 improve: 🚀 Vylepši pátrání
-gap: Možná místa
-construction:
-  - [
-      "Zakryj ukázku",
-      "Polož první stránku na stůl. Zakryj papírem jen horní ukázku. Nech vidět celou dolní mapku i tabulku. Připrav si dvě nitě delší než mapka.",
-    ]
-  - [
-      "Najdi dvojice",
-      "Najdi dva modré kruhy a dva oranžové čtverce. Uprostřed každého hledej bílou tečku. Než položíš první nit, zapiš svůj tip do tabulky.",
-    ]
-  - [
-      "Přidrž první nit",
-      "Natáhni nit přes obě bílé tečky v kruzích. Popros někoho, aby přidržel konce za okraji mapky. Přilož pravítko podél nitě a ověř, že se neprohýbá.",
-    ]
-  - [
-      "Přidej druhou nit",
-      "Polož druhou nit přes středy čtverců. Před čtením písmene ověř, že první nit zůstala na obou kruzích. Pro další řádek přesuň jen nit, jejíž dvojice se mění.",
-    ]
+gap: Délka nitě
+craft_link: Mapka
+craft_title: Velká mapka
+craft_hint: "Mapku nech vcelku a polož ji na stůl. Nitě veď přes bílé tečky uprostřed značek. Obrázky 1–3 ukazují, které značky spojíš v každém řádku tabulky."

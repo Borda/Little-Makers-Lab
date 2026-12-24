@@ -1,11 +1,11 @@
-# Centimetres. Card thickness is representative of a cereal box.
+# Centimetres. The card thickness covers cereal-box card with the paper sheet glued on.
 floor_length: 16
-floor_width: 8
-wall_height: 3.5
-card_thickness: 0.045
+floor_width: 6.4
+wall_height: 2.5
+card_thickness: 0.055
 square: 2.5
-window_width: 3.2
-window_depth: 1.5
 seat_pitch: 5
+seat_row: 1.3
+sheet: [17, 21.5]
 seats: [2, 4, 6]
 passengers: 12

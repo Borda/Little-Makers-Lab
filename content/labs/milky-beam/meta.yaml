@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: milky-beam
 views:
-  preview: { position: [6, -38, 22], target: [-5.5, 0, 3.7], scale: 35, size: [1440, 880] }
-  lab: { position: [7, -42, 24], target: [-5.5, 0, 3.7], scale: 40, size: [1440, 760] }
+  preview: { position: [-19, -40, 22], target: [-3.6, 0, 4.2], scale: 35, size: [1440, 880] }
+  lab: { position: [-19, -40, 22], target: [-3.6, 0, 4.2], scale: 35, size: [1440, 760] }
 minutes: 20
 age: 4–12
+next: fog-visibility
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 200 ml
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

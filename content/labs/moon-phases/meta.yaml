@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: moon-phases
 views:
-  preview: { position: [51, -131, 57], target: [-33, 26, 13.8], scale: 86, size: [1440, 880] }
-  lab: { position: [49, -138, 48], target: [-33, 26, 13.8], scale: 86, size: [1440, 730] }
+  preview: { position: [42, -131, 57], target: [-38, 24, 14], scale: 78, size: [1440, 880] }
+  lab: { position: [40, -138, 48], target: [-38, 24, 14], scale: 78, size: [1440, 730] }
 minutes: 20
 age: 7–12
+next: lunar-rotation
 difficulty: easy
 verification: geometry
 layout: card

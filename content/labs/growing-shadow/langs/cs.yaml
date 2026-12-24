@@ -1,28 +1,47 @@
 title: Jak roste stín
-question: 🔮 Odhadni – Jak se změní stín figurky, když ji přiblížíš k baterce?
+question: 🔮 Odhadni – Figurka popojde k baterce. Co udělá její stín na zdi?
 materials:
   - item: 📄 1 bílý list A4
   - item: 🟨 Papírová páska
 tools:
-  - item: 🧸 1 stojící figurka do 8 × 6 cm
+  - item: 🧸 1 stojící figurka
+    detail: do 8 × 6 cm
     alternative: kostka
   - item: 🔦 1 baterka na AA
+    detail: s jednou LED
   - item: 📏 Metr a ✏️ tužka
 steps:
-  - 🟨 U stolu přilep list na zeď naležato, spodní hranou ke stolu.
-  - 🧑 V přítmí namiř baterku na list ze 60 cm. Baterkou už nehýbej.
-  - Od sklíčka naměř 50 cm. Tipni šířku i ve dvojici. Postav figurku na značku a obkresli stín. 🧑 Dospělý změří šířku.
-  - ✅ Posuň jen figurku na 40 a 30 cm. Neotáčej ji. Zapiš šířky a porovnej obrysy.
+  - 🟨 Stůl stojí u zdi. Přilep list naležato na zeď, ať se dole dotýká stolu.
+  - 🧑 Dospělý přilepí baterku sklíčkem 60 cm od listu. Od sklíčka vyznač páskami 50, 40 a 30 cm.
+  - Zapiš tip. Postav figurku na 50 cm, čelem k listu. V přítmí z boku obkresli stín. Do baterky se nedívej.
+  - ✅ Rozsviť. Připiš k obrysu 50 a změř ho v nejširším místě. Tipni a opakuj na 40 a 30 cm. Posouvej jen figurku.
 rows: [Od baterky, Můj tip (cm), Šířka (cm)]
 variants: [50 cm, 40 cm, 30 cm]
-reason: Světlo z baterky se rozbíhá. Blíž k ní figurka zakryje širší vějíř paprsků. Proto je jeho stín širší.
-help: Zajistěte baterku proti kutálení. Sviťte jen na list. Při oslnění zhasněte.
+reason: Světlo letí z baterky rovně a rozbíhá se do stran. Blíž k ní figurka zachytí širší vějíř paprsků, proto je stín širší. Vyšel ti tip? Večer přejdi od lampy ke zdi. Co dělá tvůj stín?
+help: Zkontrolujte, že baterka svítí jen na list a nekutálí se. Při oslnění zhasněte. Než se začnete pohybovat, rozsviťte.
 challenges:
-  - Vyber obrys. Posuň figurku, až do něj stín zapadne.
-  - O kolik cm se stín rozšířil z 50 na 30 cm?
-  - Při 35 cm tipni, mezi které obrysy se stín vejde. Ověř to.
+  child: Kdy stín povyrostl víc, z 50 na 40, nebo ze 40 na 30 cm?
+  teen: Změř figurku. Kde bude stín dvakrát tak široký? Tipni místo a ověř ho.
+easier: Mladší stínohráč vybere obrys a posouvá figurku, až do něj stín zapadne.
+next: Paprsky kreslí stín. Co nakreslí skrz dírku?
 how: 🛠️ Připrav stín na zdi
 test: 🧪 Porovnej tři obrysy
 why: 💡 Pochop, jak stín roste
 improve: 🚀 Zpřesni odhad
 gap: Od sklíčka ke zdi
+construction:
+  - [
+      "Přilep baterku",
+      "Polož nulu metru ke zdi a odměř na stole 60 cm. 🧑 Dospělý sem položí sklíčko baterky a namíří ji na střed listu. Tělo baterky přilepí páskou ke stolu z obou stran. Zapni ji. Svítí na celý list a drží na místě? Nikdy se nedívej do sklíčka.",
+    ]
+  - [
+      "Vyznač tři místa",
+      "Teď polož nulu metru ke sklíčku. Přilep kousek pásky na 50, 40 a 30 cm. Čárou označ na každém přesné místo a připiš číslo. Leží všechny tři ve světle před středem listu? Metr pak odlož.",
+    ]
+  - [
+      "Postav a obkresli",
+      "Postav figurku středem na čáru 50. Široká strana míří k listu. Zatáhni závěsy nebo zhasni velké světlo. Stoupni si vedle stolu, ať ti ruka nestíní. Obkresli stín tužkou od stolu až zpátky ke stolu. Připiš k němu 50.",
+    ]
+checks:
+  - ["Stín má rozmazaný okraj", "Zatemni víc. Obkresli jen tmavý střed. U všech tří stínů to udělej stejně."]
+  - ["Stín utíká z listu", "Posuň figurku do středu světla. Pak zkontroluj, že baterka míří na střed listu."]

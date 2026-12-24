@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380">
-  <rect data-map="hide" x="3" y="3" width="714" height="374" rx="26" fill="#D6F1EE"/>
-  <g stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320">
+  <rect data-map="hide" x="3" y="3" width="714" height="314" rx="26" fill="#D6F1EE"/>
+  <g transform="translate(58 4) scale(0.85)" stroke-linejoin="round" stroke-linecap="round">
     <path d="M37 302l62-72 265 42-49 90-218-18z" fill="#9CCBC8"/>
     <!-- Open kraft bag. The middle of each side folds into the opening. -->
     <g stroke="#633C24" stroke-width="4">
@@ -21,7 +21,9 @@
       <circle cx="207" cy="212" r="39" fill="#1555C4"/>
       <path d="M207 13l45 80h-90zM62 163l45 80H17z" fill="#D52D29"/>
     </g>
-    <path d="M389 304v42M513 304v42M390 329h122m-108-10-14 10 14 10m94-20 14 10-14 10" fill="none" stroke="#1C62A4" stroke-width="4"/>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36" x="540" y="342" fill="#1C62A4">6 cm</text>
+    <g data-role="dimension">
+      <path d="M389 304v42M513 304v42M390 329h122m-108-10-14 10 14 10m94-20 14 10-14 10" fill="none" stroke="#1C62A4" stroke-width="4"/>
+      <text data-role="measure" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" x="530" y="344" fill="#1C62A4">6 cm</text>
+    </g>
   </g>
 </svg>

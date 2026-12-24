@@ -1,6 +1,6 @@
 """Check the straw, removable guy lines and base of the tabletop mast.
 
-Purpose: Check the dimple fit, line lengths and placement of the three low-tension guy anchors.
+Purpose: Check the dimple fit, line lengths and placement of the three low-tension guy anchors, and the stretch of each fabric tie.
 Scope: Dimensions are in centimetres. The opening shows an upright mast with three taut lines. The line
     directions are used to check the horizontal resultant of each remaining pair under equal tension.
     Model geometry does not resolve elastic stiffness, clay friction, tape adhesion or the angle of lean.
@@ -64,8 +64,9 @@ def assemble() -> None:
     kraft = material("Reclaimed cardboard", (0.63, 0.42, 0.22), (16, 16, 22), 0.012)
     clay_finish = material("Blue modelling clay", (0.05, 0.28, 0.54), (12, 12, 12), 0.004)
     line = material("Dark teal cotton string", (0.018, 0.12, 0.14), (26, 26, 26), 0.008)
-    elastic = material("Ivory fabric ties", (0.89, 0.82, 0.57), (25, 25, 25), 0.008)
+    elastic = material("Purple fabric ties", (0.40, 0.25, 0.78), (25, 25, 25), 0.008)
     tape = material("Masking tape", (0.93, 0.57, 0.10), (16, 16, 16), 0.003)
+    pencil = material("Pencil line", (0.10, 0.12, 0.14), (12, 12, 12), 0.002)
     surface = material("Muted blue worktable", (0.29, 0.40, 0.46), (0.5, 14, 13), 0.009)
     box("Square cardboard base", (0, 0, board / 2), (side, side, board), kraft, 0.018)
     lower_clay = clay - depth
@@ -91,17 +92,19 @@ def assemble() -> None:
         radial = Vector((anchor.x, anchor.y, 0)).normalized()
         mount = Vector((0, 0, mount_z)) + radial * (radius + 0.027)
         span = (anchor - mount).length
-        tie_length = d["relaxed_tie"] + d["tie_extension"]
-        reach = span - tie_length
-        if not 0 < d["tie_extension"] < 0.5 or not 0 < reach + 3 < d["string_length"]:
-            raise ValueError("Allow 3 cm for knots and tape and use only a gentle elastic extension")
+        reach = d["string_mark"]
+        tie_length = span - reach
+        if not 0.5 <= tie_length - d["relaxed_tie"] <= 1 or reach + 5 > d["string_length"]:
+            raise ValueError("Allow 5 cm for the knot and tape and stretch each tie by 5 to 10 mm")
         direction = (mount - anchor).normalized()
         knot = anchor + direction * tie_length
-        across = Vector((-radial.y, radial.x, 0)) * 0.12
+        across = Vector((-radial.y, radial.x, 0)) * 0.24
         _cord(f"String {label}", [mount, knot], 0.043, line)
         midpoint = (knot + anchor) / 2
-        _cord(f"Fabric tie {label}", [knot, midpoint + across, anchor, midpoint - across], 0.056, elastic, closed=True)
+        _cord(f"Fabric tie {label}", [knot, midpoint + across, anchor, midpoint - across], 0.1, elastic, closed=True)
         box(f"Anchor {label}", (*anchor.xy, anchor.z + 0.035), (1.25, 0.75, 0.07), tape, 0.012)
+        reach_edge = radial * (side / 2 / max(abs(radial.x), abs(radial.y)) - 0.05)
+        _cord(f"Pencil line {label}", [(0, 0, board), (reach_edge.x, reach_edge.y, board)], 0.035, pencil)
         horizontal.append((anchor - mount).normalized().xy)
         print(f"{label}: total line {span:.2f} cm; string span {reach:.2f} cm; elastic {tie_length:.2f} cm.")
 

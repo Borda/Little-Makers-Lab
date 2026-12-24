@@ -1,48 +1,65 @@
 title: Test velikosti kol
-question: 🔮 Odhadni – Které kolo ujede za jednu otáčku dál?
+question: 🔮 Odhadni – Kam dojede velké a kam malé víčko, když se otočí jen jednou?
 materials:
-  - item: ⬜ 2 různě velká čistá plastová víčka
-    detail: kulatá, průměr 2,5–8 cm, hladký rovný bok
-    alternative: víčko z malé lahve od vody a větší víčko od mléka
+  - item: 🧢 2 různě velká plastová víčka
+    detail: průměr 3–8 cm, bok aspoň 1 cm
+    alternative: od vody a mléka
   - item: 📄 1 list papíru A4
     alternative: starý výtisk
   - item: 🟨 2 proužky barevné pásky
+    detail: široké asi 1 cm
 tools:
   - item: 📏 Pravítko
-    detail: 30 cm
+    detail: 30 cm
   - item: ✏️ Tužka
 steps:
-  - 🧑 Na vršek každého víčka nalep s dospělým proužek od středu k okraji.
-  - 📏 Na papír narýsuj čáru 27 cm. Na start postav velké víčko značkou dolů.
-  - 🔄 Veď víčko po čáře. Když páska znovu míří dolů, udělej pod ní čárku.
-  - Změř a zapiš vzdálenost od startu k čárce. Zkus totéž s malým víčkem. Obě jízdy ještě dvakrát zopakuj. Proklouzlo víčko? Zkus jízdu znovu.
+  - Na vršek každého víčka nalep proužek 🟨 pásky od středu k okraji. Bok nech holý.
+  - 📏 Narýsuj na papír čáru 27 cm. Vlevo ji přeškrtni, tam je start. Zapiš svůj tip pro každé víčko.
+  - Postav velké víčko na start, páskou dolů. Postrkuj ho po čáře. Stop! Páska zase míří dolů. Přidej pod ni ✏️ čárku.
+  - ✅ Změř cestu od startu k čárce. Zapiš celé centimetry. Pak pusť na trať malé víčko. Obě jízdy zopakuj.
 rows: [Jízda, Velké (cm), Malé (cm)]
-variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? Když kolo neklouže, ujede za otáčku délku svého obvodu. Ten je u většího kola delší.
-help: Doma u stolu vyřaďte prasklá či ostrá víčka. Boky nechte bez pásky.
+variants: [Můj tip, "1.", "2."]
+reason: Víčko se při otáčce kousek po kousku dotkne papíru celým okrajem. Velké má okraj delší, a proto dojede dál. Vyšel ti tip? Které kolo u vás doma vyhraje?
+help: Vyřaďte prasklá a ostrá víčka. Malá víčka držte dál od malých dětí.
 challenges:
-  - "Ukaž cíl, kde páska míří dolů."
-  - "O kolik cm vyhrálo jedno kolo?"
-  - "Obě víčka zpět. Tipni a změř dráhu půlotáčky."
+  child: Najdi třetí víčko do 8 cm. Kam dojede? Porovnej čárky.
+  teen: Tipni dráhu půl otáčky. Páska bude mířit nahoru. Změř ji.
+easier: Mladší pomocník volá „Stop!“, když páska míří zase dolů.
+next: Větší kolo ujede dál. Pomůže to vlaku zatočit?
 how: 🛠️ Postav zkušební dráhu
 why: 💡 Pochop jednu otáčku
-test: "🧪 Tipni cíl závodu"
-improve: 🚀 Vylepši měření
+test: 🧪 Tipni cíl a změř ho
+improve: 🚀 Vylepši závod
 gap: Délka dráhy
 construction:
   - [
       "Vyber dvě kola",
-      "🧑 S dospělým vyber dvě nepoškozená víčka s hladkými rovnými boky. Změř je přes střed. Zkus třeba 5 a 8 cm jako na obrázku nebo víčko z malé lahve od vody a větší víčko od mléka.",
+      "Najdi dvě různě velká kulatá víčka. Mají rovný bok bez jazýčku. Změř je přes střed. Mají mít 3 až 8 cm. Na obrázku mají 8 a 5 cm. Postav každé na bok. Stojí samo?",
     ]
   - [
       "Přilep značky",
-      "🧑 Polož víčka vrškem nahoru. S dospělým přilep na každé proužek od středu až k okraji. Přejeď prstem po boku. Nikde na něm nesmí být páska.",
+      "Polož víčko vrškem nahoru. Utrhni proužek pásky dlouhý od středu k okraji. Přilep ho a přitlač. Totéž udělej s druhým víčkem. Přejeď prstem po boku. Páska na něm být nesmí.",
     ]
   - [
       "Narýsuj dráhu",
-      "Polož papír A4 delší stranou k sobě. Podél pravítka veď tužku od 0 do 27 cm. Na obou koncích udělej krátkou čárku napříč.",
+      "Polož papír delší stranou k sobě. Podél pravítka veď tužku od 0 do 27 cm. Na začátku čáru krátce přeškrtni. Tady je start. Pak odlož pravítko.",
     ]
   - [
       "Postav kolo na start",
-      "Malé víčko odlož stranou. Velké postav na bok na levou čárku. Vidíš celý proužek? Natoč ho svisle dolů. Jeho konec se má sejít s čárkou.",
+      "Postav velké víčko na bok přímo na čáru. Pásku měj před sebou. Natoč ji rovně dolů, aby mířila na start. Malé víčko zatím počká.",
     ]
+  - [
+      "Rozjeď kolo",
+      "Dotkni se víčka prstem zezadu, v půlce výšky. Pomalu ho postrkuj po čáře. Vidíš, jak páska stoupá? Nahoře je teprve půl otáčky. Jeď dál.",
+    ]
+  - [
+      "Zastav a označ cíl",
+      "Stop! Páska míří zase rovně dolů. Jednou rukou víčko přidrž. Druhou udělej na papír čárku přesně pod páskou. Pak víčko odlož.",
+    ]
+  - [
+      "Změř cestu",
+      "Přilož pravítko pod čáru. Nula patří ke startu. Přečti číslo u nové čárky a zapiš celé centimetry. Teď je na řadě malé víčko. Startuje ze stejného místa.",
+    ]
+checks:
+  - ["Víčko klouže a páska se neotáčí", "Vrať ho na start. Postrkuj ho pomaleji a lehčeji."]
+  - ["Víčko zatáčí z čáry", "Srovnej ho na startu podél čáry. Zatáčí zas? Vyber víčko s rovným bokem."]

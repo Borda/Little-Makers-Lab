@@ -1,7 +1,8 @@
 title: Energie odrazu
-question: 🔮 Odhadni – Jak vysoko míček vyskočí při třech odrazech?
+question: 🔮 Odhadni – Kam míček vyskočí po prvním, druhém a třetím odrazu?
 materials:
   - item: 🟨 Páska šetrná ke stěně
+    detail: asi 50 cm
   - item: 📄 Papír na výsledky
 tools:
   - item: ⚽ Pružný míček
@@ -10,18 +11,19 @@ tools:
   - item: 📏 Metr a ✏️ tužka
     detail: (volitelně telefon se zpomaleným videem)
 steps:
-  - 🧑 U volné stěny nalep metr svisle od tvrdé podlahy, nulou dolů.
-  - Tipni tři výšky. Podrž spodek míčku u 60 cm těsně vedle metru. Vyber si odraz pro svůj tip na výšku.
-  - 🧑 Dospělý natáčí z boku zpomalené video. Ty pusť míček bez strčení. Na zastaveném snímku odečti spodek míčku na vrcholu každého odrazu.
-  - ✅ Bez videa sleduj při každém novém pádu jen jeden z odrazů. Zapiš výšky.
+  - 🧑 Na volnou zeď přilep metr svisle, nulou dolů k tvrdé podlaze.
+  - Natrhej 4 proužky pásky po 5 cm. Jeden nalep k 60 cm jako start. Na další napiš 1, 2, 3. Nalep je k metru jako tipy a tipy zapiš.
+  - Vyber si míček a klekni si. Drž ho 5 cm od zdi, spodkem u startu. Jen ho pusť. Kam poprvé vyskočí jeho spodek?
+  - ✅ Posuň tam horní okraj proužku 1. Pouštěj znovu, až bude sedět. Stejně ověř 2 a 3. Zapiš výšky.
 rows: [Odraz, Tip (cm), Výška (cm)]
 variants: [První, Druhý, Třetí]
-reason: Při nárazu se míček na chvíli zmáčkne a část energie pohybu se změní na teplo a zvuk. Na výskok jí zbude méně, proto vyskočí níž, než spadl.
+reason: Seděl tvůj tip? Míček vyskočil pokaždé níž. Dopad ho zmáčkne a část energie pohybu se změní na teplo a zvuk. Na další výskok jí zbude méně. Proto se i míč na hřišti nakonec zastaví.
 help: Upevněte metr. Ukliďte okolí. Míček jen pouštějte. Zakutálí-li se, zastavte.
 challenges:
-  - Hraj na hlasatele. Zavolej číslo odrazu, který právě sleduješ.
-  - O kolik cm je druhý odraz nižší než první?
-  - Tipni první dvě výšky z 80 cm. Stejný míček na stejném místě zase jen pusť.
+  child: Kolik cm je mezi proužkem 1 a 2? A kolik mezi 2 a 3?
+  teen: Změň jen start na 80 cm. Tipni první dva výskoky a proužky ověř svůj tip.
+easier: Nestíháš? Natoč pád zpomaleně. Zastav video, když je míček nejvýš.
+next: Výška řídila odraz. Jaký kráter vyhloubí v písku?
 how: 🛠️ Připrav svislý metr
 why: 💡 Pochop výšku odrazu
 test: 🧪 Změř tři odrazy

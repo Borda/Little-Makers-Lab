@@ -1,29 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 176" stroke-linecap="round" stroke-linejoin="round">
   <title>Paper switch model with both strips parked</title>
-  <rect x="14" y="2" width="372" height="246" rx="14" fill="#acd1d5" data-map="hide"/>
-  <rect x="40" y="10" width="320" height="192" rx="3" fill="#fff8e6" stroke="#153449" stroke-width="2.5"/>
-  <path d="M136 42H264" fill="none" stroke="#146db0" stroke-width="4"/>
-  <path d="M136 138H264" fill="none" stroke="#ad4e31" stroke-width="4"/>
-  <path d="M72 90v80h53m10 0h84m26 0h83v-80" fill="none" stroke="#153449" stroke-width="3"/>
-  <path d="M125 163v14m10-20v26" fill="none" stroke="#153449" stroke-width="3"/>
-  <circle cx="232" cy="170" r="13" fill="#ecf8ff" stroke="#153449" stroke-width="3"/>
-  <path d="M225 163l14 14m0-14-14 14" fill="none" stroke="#153449" stroke-width="3"/>
-  <text x="106" y="162" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">−</text>
-  <text x="151" y="162" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">+</text>
-  <text x="200" y="35" text-anchor="middle" fill="#146db0" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
-  <text x="200" y="131" text-anchor="middle" fill="#ad4e31" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
-  <circle cx="72" cy="90" r="4" fill="#153449"/>
-  <circle cx="328" cy="90" r="4" fill="#153449"/>
-  <circle cx="136" cy="42" r="4" fill="#146db0"/>
-  <circle cx="264" cy="42" r="4" fill="#146db0"/>
-  <circle cx="136" cy="138" r="4" fill="#ad4e31"/>
-  <circle cx="264" cy="138" r="4" fill="#ad4e31"/>
-  <rect x="72" y="218" width="96" height="16" rx="3" fill="#f7cf61" stroke="#153449" stroke-width="2.5"/>
-  <path d="M80 226h80" fill="none" stroke="#153449" stroke-width="3"/>
-  <circle cx="80" cy="226" r="3" fill="#153449"/>
-  <circle cx="160" cy="226" r="3" fill="#153449"/>
-  <rect x="232" y="218" width="96" height="16" rx="3" fill="#f7cf61" stroke="#153449" stroke-width="2.5"/>
-  <path d="M240 226h80" fill="none" stroke="#153449" stroke-width="3"/>
-  <circle cx="240" cy="226" r="3" fill="#153449"/>
-  <circle cx="320" cy="226" r="3" fill="#153449"/>
+  <rect x="14" y="2" width="372" height="172" rx="14" fill="#ACD1D5" data-map="hide"/>
+  <g transform="translate(18 14) scale(1.34)">
+    <rect x="0" y="0" width="200" height="110" rx="2" fill="#FFF8E6" stroke="#4A6273" stroke-width="1.4"/>
+    <path d="M60 76V64H76V52H92V40H108V28H124V16H140V76Z" fill="#F1E0B6" stroke="#D9C28E" stroke-width="0.8"/>
+    <path d="M60 10H140" fill="none" stroke="#146DB0" stroke-width="2.6"/>
+    <path d="M60 70H140" fill="none" stroke="#AD4E31" stroke-width="2.6"/>
+    <text data-role="part" x="100" y="26.75" text-anchor="middle" fill="#146DB0" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">A</text>
+    <text data-role="part" x="100" y="66" text-anchor="middle" fill="#AD4E31" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">B</text>
+    <path d="M20 40V90H54M60 90H112M128 90H180V40M54 85V95M60 81V99" fill="none" stroke="#153449" stroke-width="2"/>
+    <circle cx="120" cy="90" r="8" fill="#ECF8FF" stroke="#153449" stroke-width="2"/>
+    <path d="M114.5 84.5L125.5 95.5M125.5 84.5L114.5 95.5" fill="none" stroke="#153449" stroke-width="2"/>
+    <path d="M42 81H48M66 81H72M69 78V84" fill="none" stroke="#153449" stroke-width="2"/>
+    <circle cx="20" cy="40" r="3" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+    <circle cx="180" cy="40" r="3" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+    <circle cx="60" cy="10" r="3" fill="#146DB0" stroke="#146DB0" stroke-width="0.1"/>
+    <circle cx="140" cy="10" r="3" fill="#146DB0" stroke="#146DB0" stroke-width="0.1"/>
+    <circle cx="60" cy="70" r="3" fill="#AD4E31" stroke="#AD4E31" stroke-width="0.1"/>
+    <circle cx="140" cy="70" r="3" fill="#AD4E31" stroke="#AD4E31" stroke-width="0.1"/>
+    <g transform="translate(213 35)">
+      <rect x="-5" y="-5" width="60" height="10" rx="1" fill="#F7CF61" stroke="#8A5A12" stroke-width="1.4"/>
+      <path d="M0 0H50" fill="none" stroke="#153449" stroke-width="2"/>
+      <circle cx="0" cy="0" r="3" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+      <circle cx="50" cy="0" r="3" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+    </g>
+    <g transform="translate(213 70)">
+      <rect x="-5" y="-5" width="60" height="10" rx="1" fill="#F7CF61" stroke="#8A5A12" stroke-width="1.4"/>
+      <path d="M0 0H50" fill="none" stroke="#153449" stroke-width="2"/>
+      <circle cx="0" cy="0" r="3" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+      <circle cx="50" cy="0" r="3" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+    </g>
+  </g>
 </svg>

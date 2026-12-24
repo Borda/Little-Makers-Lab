@@ -1,35 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="270" viewBox="0 0 540 270">
-  <defs>
-    <g id="bead">
-      <ellipse cx="2" cy="5" rx="14" ry="8" fill="#153449" opacity=".21"/>
-      <path d="M-12 1C-11-15 10-16 12 0C14 14-14 14-12 1Z" fill="#53bde4" stroke="#155779" stroke-width="2.4"/>
-      <path d="M-7-2Q-6-6-2-6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
-    </g>
-  </defs>
-  <rect data-map="hide" x="1" y="1" width="538" height="268" rx="19" fill="#e1f1f3"/>
-  <path d="M62 26H416L446 220H35Z" fill="#3c7286" opacity=".26"/>
-  <path d="M56 19H410L440 212H26Z" fill="#fffcf5"/>
-  <path d="M233 19H410L440 212H233L235 185L232 160L235 116L232 78Z" fill="#fba746"/>
-  <g stroke-width="6" stroke-linecap="round" fill="none">
-    <path d="M243 24L240 203M261 36L258 191M280 24L282 205M298 42L300 199M316 26L321 200M334 40L345 205M351 31L366 192M371 32L388 203M392 24L413 204M407 33L430 199" stroke="#ffe293" opacity=".38"/>
-    <path d="M248 33L247 192M265 24L267 206M289 53L290 187M308 24L314 206M325 26L333 196M343 28L355 205M359 37L377 198M381 23L400 190M399 36L420 201" stroke="#eb7927" opacity=".24"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Six drops on a half-waxed sheet</title>
+  <rect x="0" y="0" width="720" height="300" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(356 118)">
+    <path d="M-236 95V101H236V95Z" fill="#D5DEE2" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M-196 -95L196 -95L236 95L-236 95Z" fill="#FFFDF7" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M0 -95L196 -95L236 95L0 95Z" fill="#FDA94A" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M7.646 -81.7L8.969 81.7" fill="none" stroke="#EE8F2C" stroke-width="7"/>
+    <path d="M22.94 -81.7L26.91 81.7" fill="none" stroke="#FFC27A" stroke-width="7"/>
+    <path d="M38.23 -81.7L44.85 81.7" fill="none" stroke="#EE8F2C" stroke-width="7"/>
+    <path d="M53.52 -81.7L62.78 81.7" fill="none" stroke="#FFC27A" stroke-width="7"/>
+    <path d="M68.82 -81.7L80.72 81.7" fill="none" stroke="#EE8F2C" stroke-width="7"/>
+    <path d="M84.11 -81.7L98.66 81.7" fill="none" stroke="#FFC27A" stroke-width="7"/>
+    <path d="M99.4 -81.7L116.6 81.7" fill="none" stroke="#EE8F2C" stroke-width="7"/>
+    <path d="M114.7 -81.7L134.5 81.7" fill="none" stroke="#FFC27A" stroke-width="7"/>
+    <path d="M130 -81.7L152.5 81.7" fill="none" stroke="#EE8F2C" stroke-width="7"/>
+    <path d="M145.3 -81.7L170.4 81.7" fill="none" stroke="#FFC27A" stroke-width="7"/>
+    <path d="M160.6 -81.7L188.4 81.7" fill="none" stroke="#EE8F2C" stroke-width="7"/>
+    <path d="M175.9 -81.7L206.3 81.7" fill="none" stroke="#FFC27A" stroke-width="7"/>
+    <path d="M191.2 -81.7L224.2 81.7" fill="none" stroke="#EE8F2C" stroke-width="7"/>
+    <path d="M-117 -53.25C-117 -75.75 -87 -75.75 -87 -53.25Q-102 -43.5 -117 -53.25Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M-110.2 -58.5Q-108.8 -64.5 -103.5 -66" fill="none" stroke="#D9F0FC" stroke-width="2.88"/>
+    <path d="M87 -53.25C87 -75.75 117 -75.75 117 -53.25Q102 -43.5 87 -53.25Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M93.75 -58.5Q95.25 -64.5 100.5 -66" fill="none" stroke="#D9F0FC" stroke-width="2.88"/>
+    <path d="M-123 3.75C-123 -18.75 -93 -18.75 -93 3.75Q-108 13.5 -123 3.75Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M-116.2 -1.5Q-114.8 -7.5 -109.5 -9" fill="none" stroke="#D9F0FC" stroke-width="2.88"/>
+    <path d="M93 3.75C93 -18.75 123 -18.75 123 3.75Q108 13.5 93 3.75Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M99.75 -1.5Q101.2 -7.5 106.5 -9" fill="none" stroke="#D9F0FC" stroke-width="2.88"/>
+    <path d="M-129 60.75C-129 38.25 -99 38.25 -99 60.75Q-114 70.5 -129 60.75Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M-122.2 55.5Q-120.8 49.5 -115.5 48" fill="none" stroke="#D9F0FC" stroke-width="2.88"/>
+    <path d="M99 60.75C99 38.25 129 38.25 129 60.75Q114 70.5 99 60.75Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M105.8 55.5Q107.2 49.5 112.5 48" fill="none" stroke="#D9F0FC" stroke-width="2.88"/>
   </g>
-  <path d="M56 19H410L440 212H26Z" fill="none" stroke="#153449" stroke-width="3.5" stroke-linejoin="round"/>
-  <use href="#bead" x="142" y="55"/>
-  <use href="#bead" x="324" y="55"/>
-  <use href="#bead" x="137" y="112"/>
-  <use href="#bead" x="329" y="112"/>
-  <use href="#bead" x="132" y="169"/>
-  <use href="#bead" x="334" y="169"/>
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M476 36Q489 29 502 36V179L492 201H486L476 179Z" fill="#fc902b"/>
-    <path d="M476 36Q489 42 502 36M476 179Q489 184 502 179" fill="none"/>
-    <path d="M475 55Q489 61 503 55V162Q489 168 475 162Z" fill="#ffdc90"/>
-    <path d="M476 65Q489 71 502 65M476 151Q489 157 502 151" stroke-width="5" fill="none"/>
+  <g data-role="dimension">
+    <path d="M120 246L592 246M120 240L120 252M592 240L592 252" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="356" y="286" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">15 cm</text>
   </g>
-  <g stroke="#256491" fill="none" stroke-width="2.5">
-    <path d="M26 222V256M440 222V256M29 240H177M289 240H437"/>
-    <path d="M43 235L29 240L43 245M423 235L437 240L423 245" stroke-linecap="round"/>
+  <g data-role="dimension">
+    <path d="M140 22L100 213M145.9 23.23L134.1 20.77M105.9 214.2L94.13 211.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="60" y="100" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">10 cm</text>
   </g>
-  <text x="233" y="250" text-anchor="middle" fill="#195880" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold">15 cm</text>
+  <g data-symbol="supplies/crayon" transform="translate(660 130) rotate(-45) scale(1.7 1.7)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6.2 53.5L12.3 42.1L15.8 38.5L25.5 48.2L21.9 51.7L10.5 57.8Q8.1 59.1 6.5 57.5T6.2 53.5Z" fill="#FD9C37"/>
+<path d="M8.3 58.2L22.5 45.2L25.5 48.2L21.9 51.7L10.5 57.8Q9.3 58.4 8.3 58.2Z" fill="#E57F1F"/>
+<path d="M6.2 53.5L12.3 42.1L15.8 38.5L25.5 48.2L21.9 51.7L10.5 57.8Q8.1 59.1 6.5 57.5T6.2 53.5Z" fill="none" stroke="#9C2F22"/>
+<path d="M44.7 8L48.2 4.5Q50.3 2.3 52.5 4.5L59.5 11.5Q61.7 13.7 59.5 15.8L56 19.3Z" fill="#FD9C37"/>
+<path d="M52.9 16.2L58.5 10.5L59.5 11.5Q61.7 13.7 59.5 15.8L56 19.3Z" fill="#E57F1F"/>
+<path d="M44.7 8L48.2 4.5Q50.3 2.3 52.5 4.5L59.5 11.5Q61.7 13.7 59.5 15.8L56 19.3Z" fill="none" stroke="#9C2F22"/>
+<path d="M13.2 37.3L44.3 6.2L57.8 19.7L26.7 50.8Z" fill="#FFC27A"/>
+<path d="M23.2 47.3L54.3 16.2L57.8 19.7L26.7 50.8Z" fill="#F2A34E"/>
+<path d="M16.8 33.8L19.9 30.6L33.4 44.1L30.2 47.2ZM37.6 13L40.8 9.8L54.2 23.2L51 26.4Z" fill="#E84A3F"/>
+<path d="M26.7 43.8L29.9 40.6L33.4 44.1L30.2 47.2ZM47.6 22.9L50.8 19.7L54.2 23.2L51 26.4Z" fill="#C5362C"/>
+<path d="M26.2 29.9L32.9 23.1" fill="none" stroke="#FFF4C9" stroke-width="2.4"/>
+<path d="M13.2 37.3L44.3 6.2L57.8 19.7L26.7 50.8Z" fill="none" stroke="#9C2F22"/>
+</g>
+</g>
+<!-- end supplies/crayon -->
+  </g>
 </svg>

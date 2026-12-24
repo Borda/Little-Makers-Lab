@@ -26,6 +26,8 @@ from studio import box, dimensions, light, material
 MIN_GRIP = 0.4
 # Hypothetical sideways shift of the top in centimetres, as in the card check.
 SHIFT = 1
+# Thickness of the sheet under the frame.
+PAPER = 0.01
 # Wall i joins plan corners i and i + 1, counted anticlockwise from the front left seen from above.
 WALLS = ("front", "right", "back", "left")
 PLAN = ((0, 0), (1, 0), (1, 1), (0, 1))
@@ -296,6 +298,26 @@ def _toothpick_cube(d: dict, origin: Vector) -> None:
     _check_rigidity(side)
 
 
+def _squared_paper(d: dict) -> None:
+    """Lay the squared paper under the frame.
+
+    Its lines show how far the back wall leaves the drawn square.
+    """
+    width, depth = d["paper"]
+    grid = d["grid"]
+    side = d["length"] / 4
+    if min(width, depth) < side + 4 * SHIFT or side % grid or SHIFT % grid:
+        raise ValueError("The paper must hold the square with room to move, and its lines must match 6 cm and 1 cm")
+    white = material("White paper", (0.93, 0.95, 0.96), (20, 20, 20), 0.001)
+    pale = material("Pale blue ink", (0.5, 0.68, 0.8), (20, 20, 20), 0.0)
+    box("Squared paper", (0, 0, -PAPER / 2), (width, depth, PAPER), white, 0)
+    for axis, (across, along) in enumerate(((width, depth), (depth, width))):
+        for i in range(1, round(across / grid)):
+            centre, size = [0.0, 0.0, 0.0005], [along, along, 0.001]
+            centre[axis], size[axis] = i * grid - across / 2, 0.025
+            box("Paper line", tuple(centre), tuple(size), pale, 0)
+
+
 def assemble() -> None:
     """Check the open frame, then add a single diagonal and its mirror in trial order."""
     d = dimensions()
@@ -318,11 +340,11 @@ def assemble() -> None:
         corners.extend(outer)
     front_left, front_right, back_left, back_right = corners
     check_length("Square depth", (front_left - back_left).length, side)
-    # The short tape wraps the rear left joint below the diagonal tabs.
+    # The short tape wraps the front right joint below the diagonal tabs.
     half = height / 2
     seam = d["tape_width"] / 2
-    box("Seam back", (-radius + half / 2, radius + thickness / 2, seam), (half, thickness, d["tape_width"]), tape, 0)
-    box("Seam left", (-radius - thickness / 2, radius - half / 2, seam), (thickness, half, d["tape_width"]), tape, 0)
+    box("Seam front", (radius - half / 2, -radius - thickness / 2, seam), (half, thickness, d["tape_width"]), tape, 0)
+    box("Seam right", (radius + thickness / 2, -radius + half / 2, seam), (thickness, half, d["tape_width"]), tape, 0)
 
     # Keep both side walls at full length during a hypothetical 1 cm shift.
     depth = sqrt(side**2 - 1)
@@ -336,7 +358,8 @@ def assemble() -> None:
     # The optional toothpick cube stands to the right of the card frame and stays out of every render.
     _toothpick_cube(d, Vector((8, -4, 0)))
 
+    _squared_paper(d)
     surface = material("Pale maple", (0.76, 0.65, 0.51), (0.5, 14, 14), 0.007)
-    box("Table", (0, 0, -1), (80, 80, 2), surface, 0)
+    box("Table", (0, 0, -1 - PAPER), (80, 80, 2), surface, 0)
     for position, power in [((-8, -6, 14), 2400), ((9, 4, 9), 950)]:
         light(position, Vector((0, 0, 1.5)), power, 10)

@@ -1,22 +1,23 @@
-"""Build the traffic counter and check the ratchet stroke, the wedge push and the lane clearances.
+"""Build the traffic counter and check the ratchet stroke, the push on the wedge and the lane clearances.
 
-Purpose: Check that one pass of a car turns the toothed wheel by one tooth and that the car clears every other part.
-Scope: Work in centimetres in plan view on the card base. Treat the lever as a rigid arm turning about the tape
-    hinge: the rest pose and the pushed pose are the two ends of one swing. The toothpick pawl pushes one radial
-    face and slides over the next slope on the way back. Card flex, friction and the grip of the holding strip
-    are outside the static model.
+Purpose: Check that one pass of a car turns the toothed wheel by one tooth, that the car pushes the lever the right
+    way from first touch to full push, and that every part clears its neighbours.
+Scope: Work in centimetres in plan view on the card base. Treat the lever as a rigid arm turning about its split pin:
+    the rest pose and the pushed pose are the two ends of one swing. The pushing tongue meets one radial face and
+    bends aside on the next slope on the way back. Bending of the card, the pull of the rubber band and the friction
+    at the pins are outside the static model.
 Usage: Run make model traffic-counter or make render traffic-counter from the project root.
-Outputs: Print the tooth travel, the pawl stroke, the wedge push, the lane width and the clearances, and leave the
-    counter with a short car ready in the shared Blender studio.
-Failure: Reject a stroke that cannot clear the tooth or that would skip one, a wedge push the stroke cannot
-    follow, a car that touches the wheel, or parts that leave the card.
+Outputs: Print the tooth travel, the stroke, the wedge push, its turning arm and the clearances, and leave the counter
+    with a short car ready in the shared Blender studio.
+Failure: Reject a stroke that cannot clear the tooth or that would skip one, a wedge that would lock the lever, a car
+    or lever that touches another part, or parts that leave the card.
 Used by: The studio for the traffic counter card and the chapter preview.
 """
 
 from math import asin, atan2, cos, hypot, pi, radians, sin, sqrt, tan
 
 import bpy
-from geometry import mesh_bounds, mesh_object
+from geometry import mesh_bounds, mesh_object, plan_stroke
 from studio import box, dimensions, light, material
 
 
@@ -24,6 +25,15 @@ def _turn(point, pivot, angle):
     """Rotate a plan point anticlockwise about the pivot."""
     x, y = point[0] - pivot[0], point[1] - pivot[1]
     return (pivot[0] + x * cos(angle) - y * sin(angle), pivot[1] + x * sin(angle) + y * cos(angle))
+
+
+def _plate(name, outline, bottom, depth, surface):
+    """Extrude a plan outline, listed anticlockwise, into a flat part."""
+    count = len(outline)
+    vertices = [(x, y, z) for z in (bottom, bottom + depth) for x, y in outline]
+    faces = [tuple(reversed(range(count))), tuple(range(count, 2 * count))]
+    faces.extend((i, (i + 1) % count, (i + 1) % count + count, i + count) for i in range(count))
+    return mesh_object(name, vertices, faces, surface)
 
 
 def _wheel(d, orientation):
@@ -52,15 +62,23 @@ def _wheel(d, orientation):
                 (i + 2 * count, j + 2 * count, j + 3 * count, i + 3 * count),
             )
         )
-    gear = material("Teal card", (0.09, 0.48, 0.5), (22, 22, 24), 0.004)
-    wheel = mesh_object("Cardboard wheel", vertices, faces, gear)
-    # Centre each digit between radial cuts, clear of the split pin and the pawl.
+    wheel = mesh_object(
+        "Cardboard wheel", vertices, faces, material("Teal card", (0.09, 0.48, 0.5), (22, 22, 24), 0.004)
+    )
+    # Centre each digit between radial cuts, clear of the split pin and the tongues.
     ink = material("Pencil marks", (0.015, 0.025, 0.035), (22, 22, 24), 0.001)
     radius = inner * 0.72
     # A tooth moves anticlockwise past the fixed left tick, so numbers increase clockwise.
-    box("Count tick", (cx - outer - 0.6, cy, depth + 0.002), (0.8, 0.12, 0.004), ink, 0)
+    zero = pi + orientation + pi / d["teeth"]
+    plan_stroke(
+        "Count tick",
+        (cx + (outer + 0.2) * cos(zero), cy + (outer + 0.2) * sin(zero)),
+        (cx + (outer + 1) * cos(zero), cy + (outer + 1) * sin(zero)),
+        depth + 0.004,
+        ink,
+    )
     for number in range(d["teeth"]):
-        angle = pi + orientation + (0.5 - number) * 2 * pi / d["teeth"]
+        angle = zero - number * 2 * pi / d["teeth"]
         bpy.ops.object.text_add(
             location=(cx + radius * cos(angle), cy + radius * sin(angle), depth + thickness + 0.002)
         )
@@ -71,24 +89,31 @@ def _wheel(d, orientation):
         digit.data.align_y = "CENTER"
         digit.data.size = 0.95
         digit.data.materials.append(ink)
-    metal = material("Split pin", (0.81, 0.77, 0.65), (8, 8, 9), 0.002)
-    for name, radius, height, z in (("shaft", d["brad_diameter"] / 2, depth + thickness, 0), ("head", 0.41, 0.085, 1)):
-        centre = (depth + thickness) / 2 if not z else depth + thickness + 0.06
-        bpy.ops.mesh.primitive_cylinder_add(radius=radius, depth=height, location=(cx, cy, centre))
-        bpy.context.object.name = f"Split pin {name}"
-        bpy.context.object.data.materials.append(metal)
+    _pin("Wheel pin", (cx, cy), depth + thickness, d)
     return wheel
 
 
+def _pin(name, place, top, d):
+    """Set a split pin whose head rests on the part it holds."""
+    metal = material("Split pin", (0.81, 0.77, 0.65), (8, 8, 9), 0.002)
+    for part, radius, height, z in (
+        ("shaft", d["brad_diameter"] / 2, top, top / 2),
+        ("head", 0.41, 0.085, top + 0.05),
+    ):
+        bpy.ops.mesh.primitive_cylinder_add(radius=radius, depth=height, location=(*place, z))
+        bpy.context.object.name = f"{name} {part}"
+        bpy.context.object.data.materials.append(metal)
+
+
 def _geometry(d):
-    """Derive the swing, the tooth travel and the first radial face from the design lengths."""
-    contact = (d["wheel_diameter"] + d["root_diameter"]) / 4
-    line = d["toothpick_tip"] - d["wheel_centre"][0]
-    pivot = (d["pivot_x"], d["lever_y"])
-    reach = pivot[0] - d["toothpick_tip"]
+    """Derive the swing and the first radial face; the wheel centre, the tongue's tip and the pin share one line."""
+    (cx, cy), (px, py) = d["wheel_centre"], d["pivot"]
+    line = d["contact_radius"]
+    axis = atan2(py - cy, px - cx)
+    reach = hypot(px - cx, py - cy) - line
     swing = asin(d["stroke"] / 2 / reach)
-    orientation = atan2(-d["stroke"] / 2 + d["margin"], line)
-    return contact, line, pivot, reach, swing, orientation
+    orientation = axis + atan2(-d["stroke"] / 2 + d["margin"], line)
+    return axis, line, reach, swing, orientation
 
 
 def _check_stroke(d, line, reach, swing):
@@ -102,121 +127,115 @@ def _check_stroke(d, line, reach, swing):
     if not low <= stroke <= high:
         raise ValueError(f"Stroke {stroke:g} cm must lie between {low:.2f} and {high:.2f} cm")
     if line < inner or far > outer - 0.05:
-        raise ValueError("Keep the toothpick between the root and the tip of the tooth along the whole stroke")
-    arm = d["arm_x"] - d["arm_width"] / 2 - d["pivot_x"]
-    push_low, push_high = low * abs(arm) / reach, high * abs(arm) / reach
+        raise ValueError("Keep the tongue between the root and the tip of the tooth along the whole stroke")
+    arm = d["lever_hole"] - d["pad_start"]
     print(
-        f"{d['teeth']} teeth; the toothpick line is {line:g} cm from the centre and reaches {far:.2f} cm at the ends "
-        f"(root {inner:g}, tip {outer:g}); one tooth needs {travel:.2f} cm of travel; stroke {stroke:g} cm "
+        f"{d['teeth']} teeth; the tongue meets a tooth {line:g} cm from the centre and reaches {far:.2f} cm at the "
+        f"ends (root {inner:g}, tip {outer:g}); one tooth needs {travel:.2f} cm of travel; stroke {stroke:g} cm "
         f"(allowed {low:.2f} to {high:.2f}); swing {2 * swing * 180 / pi:.1f} degrees"
     )
-    return push_low, push_high
+    return low * arm / reach, high * arm / reach
 
 
-def _lever(d, swing, pivot):
-    """Place the strip, the arm, the wedge and the toothpick at rest; return the apex at rest and pushed."""
-    base_z = d["base"][2]
-    purple = material("Violet card", (0.55, 0.42, 0.85), (22, 22, 24), 0.004)
-    tape = material("Yellow tape", (1.0, 0.8, 0.2), (12, 12, 12), 0.006)
-    wood = material("Birch toothpick", (0.78, 0.55, 0.25), (24, 24, 24), 0.003)
-    z = base_z + d["lever_depth"] / 2
-    ly, width, depth = d["lever_y"], d["lever_width"], d["lever_depth"]
-    parts = (
-        ("Lever strip", (d["lever_tip"], d["lever_end"], ly - width / 2, ly + width / 2)),
-        (
-            "Lever arm",
-            (d["arm_x"] - d["arm_width"] / 2, d["arm_x"] + d["arm_width"] / 2, d["arm_bottom"], ly - width / 2),
-        ),
-    )
-    for name, (x0, x1, y0, y1) in parts:
-        centre = _turn(((x0 + x1) / 2, (y0 + y1) / 2), pivot, swing)
-        part = box(name, (centre[0], centre[1], z), (x1 - x0, y1 - y0, depth), purple, 0)
-        part.rotation_euler = (0, 0, swing)
-    clamp = _turn((pivot[0], ly), pivot, swing)
-    clamp_box = box("Tape hinge", (clamp[0], clamp[1], base_z + depth + 0.02), (1, width + 0.2, 0.04), tape, 0.01)
-    clamp_box.rotation_euler = (0, 0, swing)
-    x0 = d["arm_x"] - d["arm_width"] / 2
-    triangle = [
-        _turn(point, pivot, swing)
-        for point in (
-            (x0 - d["wedge_length"], d["arm_bottom"]),
-            (x0, d["arm_bottom"] - d["wedge_depth"]),
-            (x0, d["arm_bottom"]),
-        )
-    ]
-    height = d["wedge_height"]
-    vertices = [(x, y, base_z) for x, y in triangle] + [(x, y, base_z + height) for x, y in triangle]
-    faces = [(0, 2, 1), (3, 4, 5), (0, 1, 4, 3), (1, 2, 5, 4), (2, 0, 3, 5)]
-    mesh_object("Wedge", vertices, faces, purple)
-    tip = _turn((d["toothpick_tip"], ly), pivot, swing)
-    end = _turn((d["toothpick_tip"] + d["toothpick_length"], ly), pivot, swing)
-    angle = atan2(end[1] - tip[1], end[0] - tip[0])
-    bpy.ops.mesh.primitive_cylinder_add(
-        radius=d["toothpick_radius"],
-        depth=d["toothpick_length"],
-        location=((tip[0] + end[0]) / 2, (tip[1] + end[1]) / 2, base_z + depth + d["toothpick_radius"]),
-        rotation=(0, pi / 2, angle),
-    )
-    bpy.context.object.name = "Toothpick pawl"
-    bpy.context.object.data.materials.append(wood)
-    apex = (x0, d["arm_bottom"] - d["wedge_depth"])
-    return tip, _turn(apex, pivot, swing), _turn(apex, pivot, -swing)
+def _lever_outline(d):
+    """List the lever's outline in its middle pose, anticlockwise from the lower left corner."""
+    px, py = d["pivot"]
+    length, width = d["lever"]
+    left, low, high = px - d["lever_hole"], py - width / 2, py + width / 2
+    pad, deep = left + d["pad_start"], low - d["pad_depth"]
+    notch = left + d["notch"]
+    apex = (pad, deep - d["wedge"][1])
+    slope_top = (pad + d["wedge"][0], deep)
+    outline = [(left, low), (pad, low), apex, slope_top, (pad + d["wedge"][0], low)]
+    outline += [(notch - 0.2, low), (notch, low + 0.3), (notch + 0.2, low), (left + length, low)]
+    return [*outline, (left + length, high), (left, high)], apex, slope_top
 
 
-def _hold(d, contact, orientation):
-    """Seat the holding strip with its tip just clockwise of the radial face nearest the top."""
-    cx, cy = d["wheel_centre"]
-    base_z = d["base"][2]
-    length, width, depth = d["hold_strip"]
-    face = orientation + 2 * 2 * pi / d["teeth"]
-    angle = face - radians(d["hold_gap_deg"])
-    tip = (cx + contact * cos(angle), cy + contact * sin(angle))
+def _push_arm(d, apex, slope_top, swing, near):
+    """Return the smallest arm with which the car turns the lever clockwise, friction included."""
+    arms = []
+    for step in range(21):
+        angle = swing * (1 - step / 10)
+        a, b = _turn(apex, d["pivot"], angle), _turn(slope_top, d["pivot"], angle)
+        share = (near - a[1]) / (b[1] - a[1])
+        if not -0.02 <= share <= 1:
+            raise ValueError("Keep the car's corner on the slope of the wedge until the full push")
+        point = (a[0] + share * (b[0] - a[0]), near)
+        length = hypot(b[0] - a[0], b[1] - a[1])
+        # The car runs left. It presses across the slope and drags the wedge along it.
+        along = ((a[0] - b[0]) / length, (a[1] - b[1]) / length)
+        across = (along[1], -along[0])
+        force = [n + d["friction"] * t for n, t in zip(across, along)]
+        x, y = point[0] - d["pivot"][0], point[1] - d["pivot"][1]
+        arms.append(-(x * force[1] - y * force[0]) / hypot(*force))
+    return min(arms)
+
+
+def _tongue(name, tip, direction, bottom, d, surface, tape):
+    """Stand a card tongue on its long edge and fold its foot flat at the far end."""
+    length, height, foot, width = d["tongue"]
+    depth = d["card_depth"]
+    end = tuple(t + length * u for t, u in zip(tip, direction))
+    fold = tuple(t + (length - foot) * u for t, u in zip(tip, direction))
+    side = (-direction[1], direction[0])
+    angle = atan2(direction[1], direction[0])
+    centre = ((tip[0] + end[0]) / 2, (tip[1] + end[1]) / 2, bottom + height / 2)
+    box(name, centre, (length, depth, height), surface, 0).rotation_euler = (0, 0, angle)
+    corners = [fold, end] + [tuple(p + width * s for p, s in zip(q, side)) for q in (end, fold)]
+    middle = tuple(sum(c[i] for c in corners) / 4 for i in (0, 1))
+    box(f"{name} foot", (*middle, bottom + depth / 2), (foot, width, depth), surface, 0).rotation_euler = (0, 0, angle)
+    patch = tuple(m + 0.1 * s for m, s in zip(middle, side))
+    box(f"{name} tape", (*patch, bottom + depth + 0.01), (0.9, 1.1, 0.02), tape, 0).rotation_euler = (0, 0, angle)
+    return corners
+
+
+def _direction(angle, tilt):
+    """Lean a tongue outward by the tilt from the clockwise tangent at the given angle."""
     clockwise, outward = (sin(angle), -cos(angle)), (cos(angle), sin(angle))
-    tilt = radians(d["hold_angle"])
-    direction = (
-        cos(tilt) * clockwise[0] + sin(tilt) * outward[0],
-        cos(tilt) * clockwise[1] + sin(tilt) * outward[1],
-    )
-    end = (tip[0] + length * direction[0], tip[1] + length * direction[1])
-    red = material("Red sprung card", (0.77, 0.2, 0.1), (20, 20, 26), 0.004)
-    centre = ((tip[0] + end[0]) / 2, (tip[1] + end[1]) / 2)
-    strip = box("Holding strip", (centre[0], centre[1], base_z + depth / 2), (length, width, depth), red, 0)
-    strip.rotation_euler = (0, 0, atan2(direction[1], direction[0]))
-    tape = material("Cream tape", (0.94, 0.73, 0.32), (18, 19, 22), 0.002)
-    box("Strip tape", (end[0] - 0.1, end[1], base_z + depth + 0.02), (1.1, 1.3, 0.04), tape, 0.01)
-    return tip, end
+    return tuple(cos(tilt) * c + sin(tilt) * o for c, o in zip(clockwise, outward))
 
 
-def _lane(d, pushed, wheel_bottom):
+def _band(d, notch):
+    """Hang the rubber band between the notch in the lever and the two slits in the back edge."""
+    rubber = material("Red rubber band", (0.75, 0.08, 0.05), (12, 12, 12), 0.001)
+    top, z = d["base"][1] / 2 - d["slit_depth"], d["base"][2] + 0.13
+    for side in (-0.5, 0.5):
+        slit = d["pivot"][0] + d["notch"] - d["lever_hole"] + side
+        plan_stroke("Rubber band", (notch[0] + side * 0.2, notch[1]), (slit, top), z, rubber, 0.2)
+        plan_stroke("Rubber band", (slit, top), (slit, d["base"][1] / 2 + 0.02), z, rubber, 0.2)
+    slit = d["pivot"][0] + d["notch"] - d["lever_hole"]
+    plan_stroke("Rubber band", (notch[0] - 0.12, notch[1]), (notch[0] + 0.12, notch[1]), z, rubber, 0.2)
+    box("Rubber band behind the edge", (slit, d["base"][1] / 2 + 0.05, 0.15), (1.1, 0.1, 0.12), rubber, 0)
+    return top - notch[1]
+
+
+def _lane(d, near):
     """Lay the ruler against the far side of the car and park a short car before the wedge."""
     base_z = d["base"][2]
-    near = pushed[1]
     far = near - d["car_width"]
-    if wheel_bottom - near < 1.0:
-        raise ValueError("Leave at least 1 cm between the wheel and the car")
-    ruler = material("Pale ruler", (0.96, 0.9, 0.69), (16, 16, 18), 0.003)
-    box("Ruler guide", (0, far - d["ruler_width"] / 2, base_z + 0.075), (19, d["ruler_width"], 0.15), ruler, 0.03)
+    ruler = material("Pale wooden ruler", (0.96, 0.9, 0.69), (16, 16, 18), 0.003)
+    tape = material("Yellow tape", (1.0, 0.8, 0.2), (12, 12, 12), 0.006)
+    ink = material("Pencil marks", (0.015, 0.025, 0.035), (22, 22, 24), 0.001)
+    middle = far - d["ruler_width"] / 2
+    box("Ruler guide", (0, middle, base_z + 0.1), (30, d["ruler_width"], 0.2), ruler, 0.03)
+    for mark in range(31):
+        x, long = mark - 15 + 0.001, 0.7 if mark % 5 == 0 else 0.4
+        if abs(x) < 14.9:
+            plan_stroke("Ruler mark", (x, far - 0.03), (x, far - long), base_z + 0.205, ink, 0.05)
+    for x in (-10, 10):
+        box("Ruler tape", (x, middle, base_z + 0.215), (1.2, d["ruler_width"] + 0.7, 0.02), tape, 0)
+    plan_stroke("Lane line", (-10.5, near), (10.5, near), base_z + 0.004, ink, 0.06)
     paint = material("Red toy car", (0.85, 0.12, 0.08), (30, 30, 30), 0.001, 0.3)
     glass = material("Pale glass", (0.7, 0.85, 0.92), (10, 10, 10), 0.001, 0.2)
     black = material("Black tyre", (0.03, 0.03, 0.03), (4, 4, 4), 0.001, 0.8)
     length, wheel = d["cars"][0], d["car_wheel_radius"]
-    x0 = -9.5
-    cy = (near + far) / 2
+    x0, cy = d["base"][0] / 2 - length - 0.2, (near + far) / 2
     body = d["car_height"] - 0.5
-    box(
-        "Car body",
-        (x0 + length / 2, cy, base_z + wheel * 0.8 + body / 2),
-        (length, d["car_width"] - 0.4, body),
-        paint,
-        0.3,
-    )
-    box(
-        "Car cabin",
-        (x0 + length / 2, cy, base_z + wheel * 0.8 + body + 0.4),
-        (length * 0.5, d["car_width"] - 0.8, 0.8),
-        glass,
-        0.2,
-    )
+    centre = x0 + length / 2
+    box("Car body", (centre, cy, base_z + wheel * 0.8 + body / 2), (length, d["car_width"] - 0.1, body), paint, 0.3)
+    top = base_z + wheel * 0.8 + body
+    box("Car cabin", (centre + 0.4, cy, top + 0.35), (length * 0.5, d["car_width"] - 0.6, 0.7), glass, 0.2)
+    box("Car roof", (centre + 0.4, cy, top + 0.72), (length * 0.38, d["car_width"] - 0.9, 0.12), paint, 0.05)
     for sx in (x0 + 1.2, x0 + length - 1.2):
         for sy in (near - 0.2, far + 0.2):
             bpy.ops.mesh.primitive_cylinder_add(
@@ -224,52 +243,112 @@ def _lane(d, pushed, wheel_bottom):
             )
             bpy.context.object.name = "Car wheel"
             bpy.context.object.data.materials.append(black)
-    return near, far
+    return far, x0
+
+
+def _place_lever(d, outline, axis, swing):
+    """Set the lever, its wedge, its pin and the pushing tongue in the rest pose."""
+    base_z, depth, pivot = d["base"][2], d["card_depth"], d["pivot"]
+    violet = material("Violet card", (0.55, 0.42, 0.85), (22, 22, 24), 0.004)
+    red = material("Red sprung card", (0.77, 0.2, 0.1), (20, 20, 26), 0.004)
+    tape = material("Yellow tape", (1.0, 0.8, 0.2), (12, 12, 12), 0.006)
+    rest = [_turn(p, pivot, swing) for p in outline]
+    _plate("Lever", rest, base_z, depth, violet)
+    apex, slope_top = outline[2], outline[3]
+    corner = (apex[0], slope_top[1])
+    _plate("Wedge", [_turn(p, pivot, swing) for p in (apex, slope_top, corner)], base_z + depth, d["wedge"][2], violet)
+    _pin("Lever pin", pivot, base_z + depth, d)
+    reach = hypot(pivot[0] - d["wheel_centre"][0], pivot[1] - d["wheel_centre"][1]) - d["contact_radius"]
+    tip = (pivot[0] - reach * cos(axis), pivot[1] - reach * sin(axis))
+    lean = _direction(axis, radians(d["push_angle"]))
+    middle = _turn(tuple(t + u for t, u in zip(tip, lean)), pivot, swing)
+    tip_rest = _turn(tip, pivot, swing)
+    foot = _tongue(
+        "Pushing tongue", tip_rest, tuple(m - t for m, t in zip(middle, tip_rest)), base_z + depth, d, red, tape
+    )
+    flat = [_turn(p, pivot, -swing) for p in foot]
+    left, right = outline[0][0], outline[-2][0]
+    low, high = outline[0][1], outline[-1][1]
+    if not all(left <= x <= right and low <= y <= high for x, y in flat):
+        raise ValueError("Keep the foot of the pushing tongue on the lever")
+    return rest, tip_rest
+
+
+def _place_hold(d, orientation):
+    """Tape the holding tongue to the base with its tip just clockwise of the radial face near the top."""
+    cx, cy = d["wheel_centre"]
+    angle = orientation + 2 * 2 * pi / d["teeth"] - radians(d["hold_gap_deg"])
+    tip = (cx + d["contact_radius"] * cos(angle), cy + d["contact_radius"] * sin(angle))
+    red = material("Red sprung card", (0.77, 0.2, 0.1), (20, 20, 26), 0.004)
+    tape = material("Yellow tape", (1.0, 0.8, 0.2), (12, 12, 12), 0.006)
+    return _tongue("Holding tongue", tip, _direction(angle, radians(d["hold_angle"])), d["base"][2], d, red, tape)
 
 
 def assemble() -> None:
     """Check one pass of a car turns the wheel by one tooth, then leave the counter at rest with a car beside it."""
     d = dimensions()
     cx, cy = d["wheel_centre"]
-    outer = d["wheel_diameter"] / 2
+    outer, pivot = d["wheel_diameter"] / 2, d["pivot"]
     board_length, board_width, board_depth = d["base"]
-    contact, line, pivot, reach, swing, orientation = _geometry(d)
+    axis, line, reach, swing, orientation = _geometry(d)
     push_low, push_high = _check_stroke(d, line, reach, swing)
-    board = material("Kraft card", (0.5, 0.31, 0.16), (22, 23, 24), 0.005)
-    box("Base", (0, 0, board_depth / 2), d["base"], board, 0.06)
-    wheel = _wheel(d, orientation)
-    (x0, x1), (y0, y1), _ = mesh_bounds(wheel)
+    outline, apex, slope_top = _lever_outline(d)
+    near = _turn(apex, pivot, -swing)[1]
+    push = near - _turn(apex, pivot, swing)[1]
+    arm = _push_arm(d, apex, slope_top, swing, near)
+    box(
+        "Base", (0, 0, board_depth / 2), d["base"], material("Kraft card", (0.5, 0.31, 0.16), (22, 23, 24), 0.005), 0.03
+    )
+    (x0, x1), (y0, y1), _ = mesh_bounds(_wheel(d, orientation))
     if not 0.9 * d["wheel_diameter"] <= min(x1 - x0, y1 - y0) <= max(x1 - x0, y1 - y0) <= d["wheel_diameter"] + 0.01:
         raise ValueError("The wheel does not match its diameter")
     bore_clearance = d["hole_diameter"] / 2 * cos(pi / d["teeth"]) - d["brad_diameter"] / 2
-    tip, apex_rest, apex_pushed = _lever(d, swing, pivot)
-    stroke = hypot(*(a - b for a, b in zip(tip, _turn(tip, pivot, -2 * swing))))
-    push = abs(apex_pushed[1] - apex_rest[1])
-    hold_tip, hold_end = _hold(d, contact, orientation)
-    near, far = _lane(d, apex_pushed, cy - outer)
-    gap = cy + line * tan(orientation) - tip[1]
-    car_tolerance = min(push - push_low, push_high - push)
-    extent = max(abs(cx) + outer, abs(d["lever_end"]), abs(hold_end[0]))
+    rest, tip = _place_lever(d, outline, axis, swing)
+    hold = _place_hold(d, orientation)
+    # The stop touches the lower edge of the lever left of the wedge.
+    left, pad = rest[0], rest[1]
+    lean = atan2(pad[1] - left[1], pad[0] - left[0])
+    stop_length, stop_width = d["stop"]
+    along, down = (cos(lean), sin(lean)), (sin(lean), -cos(lean))
+    stop = [
+        (left[0] + a * along[0] + b * down[0], left[1] + a * along[1] + b * down[1])
+        for a, b in ((0, stop_width), (stop_length, stop_width), (stop_length, 0), (0, 0))
+    ]
+    _plate("Stop", stop, board_depth, 0.3, material("Orange card", (0.85, 0.42, 0.1), (22, 22, 24), 0.004))
+    notch = rest[6]
+    stretched = _band(d, notch)
+    far, car_nose = _lane(d, near)
+    clear_wheel = min(
+        hypot(p[0] - cx, p[1] - cy) for pose in (swing, -swing) for p in (_turn(q, pivot, pose) for q in outline)
+    )
+    # A push swings the pad and the wedge towards the stop.
+    pushed_pad = min(_turn(p, pivot, -swing)[0] for p in outline[1:3])
+    stop_gap = pushed_pad - max(x for x, _ in stop)
     problems = {
         "bore": bore_clearance <= 0,
-        f"toothpick {gap:.3f} cm from the first face": abs(gap - d["margin"]) > 0.1,
-        f"stroke {stroke:.3f} cm": abs(stroke - d["stroke"]) > 0.01,
+        f"push arm {arm:.2f} cm, the wedge would lock": arm < 1,
         f"wedge push {push:.3f} cm outside {push_low:.3f} to {push_high:.3f}": not push_low <= push <= push_high,
-        "width": extent >= board_length / 2,
-        "height": max(cy + outer, hold_end[1] + d["hold_strip"][1], d["lever_y"] + 1) >= board_width / 2,
-        "ruler": far - d["ruler_width"] < -board_width / 2 - 3,
+        "lever and wheel": clear_wheel < outer + 0.2,
+        "stop and pushed wedge": stop_gap < 0.2,
+        "stop and car": min(y for _, y in stop) < near + 0.1,
+        "car and wheel": cy - outer - near < 1,
+        "car starts on the wedge": car_nose < _turn(slope_top, pivot, swing)[0],
+        "band": not 1.1 * d["band_diameter"] * pi / 2 <= stretched <= 1.6 * d["band_diameter"] * pi / 2,
+        "parts on the card": any(
+            abs(x) > board_length / 2 or abs(y) > board_width / 2 for x, y in [*rest, *hold, *stop]
+        ),
+        "ruler": far - d["ruler_width"] < -board_width / 2,
     }
     failed = [name for name, bad in problems.items() if bad]
     if failed:
-        raise ValueError("Keep the stroke, the wedge push and every part inside the card: " + "; ".join(failed))
+        raise ValueError("Correct these parts of the counter: " + "; ".join(failed))
     print(
-        f"Pawl stroke {stroke:.2f} cm, toothpick {gap:.2f} cm from the first face; wedge push {push:.2f} cm "
-        f"(allowed {push_low:.2f} to {push_high:.2f}, so a car {d['car_width']:g} cm wide may vary by "
-        f"{car_tolerance:.2f} cm either way); lane {near - far:.2f} cm wide; "
-        f"wheel to car {cy - outer - near:.2f} cm; bore clearance {bore_clearance:.3f} cm; "
-        f"holding strip tip {hold_tip[0]:.2f}, {hold_tip[1]:.2f} cm, end {hold_end[0]:.2f}, {hold_end[1]:.2f} cm"
+        f"Tongue at rest {tip[0]:.2f}, {tip[1]:.2f} cm; wedge push {push:.2f} cm (allowed {push_low:.2f} to "
+        f"{push_high:.2f}); the push turns the lever with an arm of at least {arm:.2f} cm at friction "
+        f"{d['friction']:g}; lane from {near:.2f} to {far:.2f} cm; lever to wheel {clear_wheel - outer:.2f} cm; stop to "
+        f"car {min(y for _, y in stop) - near:.2f} cm, stop to pushed wedge {stop_gap:.2f} cm; wheel to car {cy - outer - near:.2f} cm; band stretched to "
+        f"{stretched:.2f} cm; bore clearance {bore_clearance:.3f} cm"
     )
-    floor = material("Pale worktop", (0.62, 0.71, 0.65), (10, 10, 10), 0.007)
-    box("Worktop", (0, 0, -0.5), (90, 90, 1), floor, 0)
+    box("Worktop", (0, 0, -0.5), (90, 90, 1), material("Pale worktop", (0.62, 0.71, 0.65), (10, 10, 10), 0.007), 0)
     light((-12, -20, 30), (0, 0, 0), 9000, 16)
     light((14, 10, 20), (0, 0, 0), 5000, 14)

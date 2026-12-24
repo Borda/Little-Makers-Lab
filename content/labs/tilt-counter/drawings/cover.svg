@@ -1,27 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="550" height="290" viewBox="0 0 550 290">
-  <defs>
-    <g id="card">
-      <rect x="3" y="6" width="75" height="75" rx="4" fill="#284c62" opacity=".27"/>
-      <rect width="75" height="75" rx="4" fill="#fff5df" stroke="#405966" stroke-width="2"/>
-      <path d="M9 55h57" stroke="#4b5560" stroke-width="2.2" stroke-linecap="round"/>
-    </g>
-    <g id="tilted">
-      <use href="#card"/>
-      <path d="M17 43 58 20" fill="none" stroke="#b53f1e" stroke-width="7" stroke-linecap="round"/>
-    </g>
-    <g id="level">
-      <use href="#card"/>
-      <path d="M14 31.5h47" stroke="#236ba6" stroke-width="7" stroke-linecap="round"/>
-    </g>
-  </defs>
-  <rect x="6" y="6" width="538" height="278" rx="20" fill="#a5cadc" data-map="hide"/>
-  <g transform="translate(67.5 104) rotate(-5 207.5 37.5)">
-    <use href="#tilted"/>
-    <use href="#tilted" x="85"/>
-    <use href="#level" x="170"/>
-    <use href="#tilted" x="255"/>
-    <use href="#tilted" x="340"/>
-    <rect x="103" y="90" width="210" height="60" rx="4" fill="#fff5df" stroke="#405966" stroke-width="2"/>
-    <path d="M119 120h25m12 6 22-12" fill="none" stroke="#4b5560" stroke-width="4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" stroke-linecap="round" stroke-linejoin="round">
+  <title>Five position cards and the memory strip</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="280" rx="22" fill="#A5CADC" stroke="none" stroke-width="0"/>
+  <g transform="translate(76 45) rotate(-4) scale(1.2)">
+    <rect x="0" y="0" width="85" height="85" rx="3.4" fill="#FFF5DF" stroke="#4A6273" stroke-width="1.6"/>
+    <path d="M19.5 55.3L65.5 29.7" fill="none" stroke="#B53F1E" stroke-width="6.8"/>
+    <rect x="96.05" y="0" width="85" height="85" rx="3.4" fill="#FFF5DF" stroke="#4A6273" stroke-width="1.6"/>
+    <path d="M115.5 55.3L161.6 29.7" fill="none" stroke="#B53F1E" stroke-width="6.8"/>
+    <rect x="192.1" y="0" width="85" height="85" rx="3.4" fill="#FFF5DF" stroke="#4A6273" stroke-width="1.6"/>
+    <path d="M208.3 42.5L261.0 42.5" fill="none" stroke="#236BA6" stroke-width="6.8"/>
+    <rect x="288.15" y="0" width="85" height="85" rx="3.4" fill="#FFF5DF" stroke="#4A6273" stroke-width="1.6"/>
+    <path d="M307.6 55.3L353.7 29.7" fill="none" stroke="#B53F1E" stroke-width="6.8"/>
+    <rect x="384.2" y="0" width="85" height="85" rx="3.4" fill="#FFF5DF" stroke="#4A6273" stroke-width="1.6"/>
+    <path d="M403.7 55.3L449.7 29.7" fill="none" stroke="#B53F1E" stroke-width="6.8"/>
+    <rect x="115.6" y="96.05" width="238" height="85" rx="3.4" fill="#FFF5DF" stroke="#4A6273" stroke-width="1.6"/>
+    <path d="M127.5 121.6L161.5 121.6" fill="none" stroke="#236BA6" stroke-width="6.8"/>
+    <path d="M180.6 129.8L210.4 113.3" fill="none" stroke="#B53F1E" stroke-width="6.8"/>
   </g>
 </svg>

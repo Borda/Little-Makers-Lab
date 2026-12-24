@@ -1,46 +1,46 @@
 title: Teplota ve dvou výškách
-question: "🔮 Odhadni – Který teploměr ukáže ráno víc °C: u trávy, nebo ve výšce 150 cm?"
+question: "🔮 Odhadni – Kde bude ráno tepleji: u trávy, nebo 100 cm nad ní?"
 materials:
-  - item: 🟨 4 proužky pásky
-    detail: 15 cm
+  - item: 🟨 Papírová páska
+    detail: 10 cm
+  - item: ➰ 4 gumičky
+    detail: 7 cm, naplocho
 tools:
   - item: 🌡️ 2 stejné teploměry
-    detail: venkovní, i půjčené
-  - item: 🪵 1 tyč
-    detail: 200 cm, bambus nebo násada
-  - item: 📏 Metr 2 m a ✏️ tužka
+    detail: venkovní, 25 cm
+  - item: 🪵 1 bambusová tyč
+    detail: 150 cm, se špičkou
+  - item: 📏 Metr, 🖊️ fix a 🕒 hodinky
 steps:
-  - 🪵 Od hrotu odměř 20 cm, 25 cm a 170 cm. Na první značku přilep 🟨 praporek. 🌡️ Teploměry přilep baňkou ke značkám 25 a 170 cm.
-  - 🧑 Brzy ráno, před Sluncem, jdi na trávník. Dospělý zapíchne tyč po praporek.
-  - ⏳ Čekej 5 minut. Přečti oba teploměry zároveň. Ohlas a zapiš °C pro 5 a 150 cm.
-  - 🧑 Vyměň teploměry. ⏳ Za 5 minut zapiš dolní údaj znovu. Je stejný jako předtím?
-rows: [Výška, Můj tip, Teplota (°C)]
-variants: [5 cm, 150 cm, 5 cm po výměně]
-reason: Za jasné bezvětrné noci tráva vyzařuje teplo do oblohy a chladne. Chladí i vzduch nad sebou. Stejný objem chladnějšího vzduchu váží víc, a tak se může držet u země. Proto mráz často obalí trávu a auta.
-help: Zůstaňte s dítětem venku celou dobu. Zastavte při dešti, větru nebo kluzké zemi. Tyč zapíchne dospělý.
+  - Označ 🪵 tyč 20, 25 a 120 cm od hrotu. Na 20 cm omotej 🟨 pásku. Nad 25 a 120 cm dej ➰ gumičky a zasuň pod ně 🌡️ teploměry.
+  - Zapiš tři tipy do tabulky. Po jasné noci bez větru jdi na trávník, než na něj zasvítí Slunce. 🧑 Dospělý zapíchne tyč po pásku.
+  - Odstup dva kroky. ⏳ Za 10 minut přečti a zapiš dolní °C, hned potom horní.
+  - Vyměň teploměry, baňky k čárkám. ⏳ Odstup na 10 minut. Přečti dolní a zapiš třetí řádek.
+rows: [Výška, Můj tip (°C), Teplota (°C)]
+variants: [5 cm, 100 cm, 5 cm po výměně]
+reason: Vyšel ti tip? Za jasné noci bez větru tráva vyzařuje teplo k obloze a chladne. Ochlazuje i vzduch nad sebou. Chladnější vzduch je těžší než stejný objem teplejšího, a tak zůstává dole. Mráz proto často obalí trávu i auta.
+help: Buďte venku s dítětem. Tyč nosíte, zapichujete i vytahujete vy. Teploměry bez rtuti. Při dešti, větru či kluzké zemi skončete.
+easier: Mladší pomocník ukáže, na kterém teploměru je barevný sloupec delší.
+next: Najdeš stejnou změnu s výškou i v grafu?
 challenges:
-  - Ohlas, kde je podle tebe tepleji.
-  - O kolik °C se lišily oba údaje?
-  - Tipni a ověř dolní údaj po výměně.
+  child: O kolik °C se liší první dva řádky? A o kolik první a třetí?
+  teen: Dej horní baňku i gumičky na 50 cm. Tipni °C, čekej 10 minut a přečti oba.
 how: 🛠️ Postav tyč s teploměry
-why: 💡 Pochop ranní chlad u země
+why: 💡 Pochop vzduch u trávy
 test: 🧪 Změř dvě výšky
 improve: 🚀 Vylepši měření
-gap: Výška teploměru
+gap: Výška baňky teploměru
 construction:
+  - ["Označ tyč", "Polož tyč na zem. Nulu metru dej k hrotu. Tyč drž a 🖊️ fixem udělej čárky na 20, 25 a 120 cm. Sedí?"]
   - [
-      "Označ tyč",
-      "Polož tyč na zem. Od hrotu odměř 20 cm a přilep 🟨 praporek z pásky. Tužkou udělej značky 25 cm a 170 cm. Sedí značky na metru?",
+      "Přidej pásku a gumičky",
+      "Utrhni 10 cm 🟨 pásky a omotej ji kolem čárky 20 cm. ➰ Gumičku navlékni přes tupý konec tyče, překřiž a navlékni znovu. Dvě posuň těsně nad čárku 25 cm a dvě nad 120 cm. V každé dvojici nech mezeru 10 cm. Drží?",
     ]
   - [
-      "Přilep dolní teploměr",
-      "Přilož baňku ke značce 25 cm, stupnicí ven. 🟨 Dva proužky přelep přes desku a kolem tyče. Baňku nezakrývej. Drží teploměr pevně?",
+      "Zasuň teploměry",
+      "Natoč 🌡️ teploměr baňkou k hrotu a stupnicí ven. Zasuň ho pod dvě gumičky baňkou až k čárce 25 cm. Druhý zasuň stejně k čárce 120 cm. Když kloužou, omotej gumičky ještě jednou. Jsou obě baňky volné?",
     ]
   - [
-      "Přilep horní teploměr",
-      "Stejně přilep druhý teploměr baňkou ke značce 170 cm. Oba mají stupnici na stejné straně. Čteš obě stupnice z jednoho místa?",
-    ]
-  - [
-      "Zapíchni tyč",
-      "🧑 Dospělý zapíchne tyč na volný trávník po praporek. Změř, jak vysoko je dolní baňka nad trávou. Je to 5 cm? Svítí na tyč Slunce?",
+      "Změř výšku nad trávou",
+      "Vyber místo dál od stromů a zdí. 🧑 Dospělý zapíchne tyč, až je páska u země. Změř výšku obou baněk. Když je dolní v zemi, dospělý tyč povytáhne. Je dolní v 5 cm a horní ve 100 cm?",
     ]

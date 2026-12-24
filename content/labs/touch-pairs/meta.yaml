@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: touch-pairs
 views:
   preview: { position: [11, -66, 87], target: [0, 0, 6], scale: 50, size: [1440, 880] }
   lab: { position: [6, -68, 87], target: [0, 0, 6], scale: 49, size: [1440, 760] }
 minutes: 20
 age: 4–12
+next: fingerprint-patterns
 difficulty: easy
 verification: geometry
 layout: card

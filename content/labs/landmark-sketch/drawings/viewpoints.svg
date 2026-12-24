@@ -1,16 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="170" viewBox="0 0 510 170">
-  <rect x="163" y="21" width="164" height="130" rx="4" fill="#F2D39F" stroke="#794F31" stroke-width="4"/>
-  <path d="M183 138L186 108 218 100 233 121 218 141Z" fill="#DF9864" stroke="#794F31" stroke-width="3"/>
-  <path d="M225 63L229 33 263 28 282 51 272 73 238 73Z" fill="#77A087" stroke="#42604D" stroke-width="3"/>
-  <path d="M265 115L277 92 309 88 318 110 302 133 274 131Z" fill="#8C7FA1" stroke="#4F4066" stroke-width="3"/>
-  <path d="M244 5V20M239 13L244 20 249 13M349 86H329M336 81L329 86 336 91M244 168V151M239 159L244 152 249 159" stroke="#1D668A" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <g fill="#18384C" font-size="30">
-    <text x="220" y="21" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold">3</text>
-    <text x="366" y="95" text-anchor="start" font-family="Noto Sans, sans-serif" font-weight="bold">2</text>
-    <text x="226" y="168" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold">1</text>
-    <text x="153" y="126" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold">4 cm</text>
-    <text x="153" y="56" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold">6 cm</text>
-    <text x="373" y="139" text-anchor="start" font-family="Noto Sans, sans-serif" font-weight="bold">8 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 140" stroke-linecap="round" stroke-linejoin="round">
+  <title>A near hill blocks the straight path of light, from one side the path is free</title>
+  <g transform="translate(50 0)">
+    <path d="M75 98L355 20" fill="none" stroke="#8A5A12" stroke-width="3"/>
+    <path d="M255 48L318 30M307.6 26.52L318 30L311 38.47" fill="none" stroke="#8A5A12" stroke-width="3"/>
+    <path d="M75 104L146 104M136.9 97.79L146 104L136.9 110.2" fill="none" stroke="#8A5A12" stroke-width="3"/>
+    <circle cx="60" cy="104" r="13" fill="#F2C75C" stroke="#8A5A12" stroke-width="2.5"/>
+    <path d="M60 104L66 114M60 104L48 101M60 104L66 94" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+    <circle cx="175" cy="104" r="25" fill="#7FB2D9" stroke="#1F4E86" stroke-width="2.5"/>
+    <path d="M175 104L188 124M175 104L151 100M175 104L186 83" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+    <g data-symbol="sections/observe" transform="translate(350 104) scale(0.75 0.75)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+    </g>
+    <g data-symbol="sections/observe" transform="translate(350 25) scale(0.75 0.75)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+    </g>
   </g>
-  <path d="M157 116L183 123M157 48L226 48M371 129L309 116" fill="none" stroke="#6E523E" stroke-width="2"/>
 </svg>

@@ -1,23 +1,24 @@
 title: Pátrání po cizí planetě
-question: 🔮 Odhadni – U kterých hvězd se zeslábnutí opakuje ve stejném odstupu?
+question: 🔮 Odhadni – Které hvězdy zeslábnou vždy po stejném počtu dní?
 materials:
   - item: 📄 1 list papíru
 tools:
   - item: ✏️ Tužka
     alternative: pastelka
 steps:
-  - Jako hlídač oblohy vyber hvězdu, u které čekáš pravidelný signál. Napiš A, B a C na vlastní řádky.
-  - Z obrázku přepiš dny v každém řádku od 1 do 7. Malý symbol značí slabší svit. Tyto dny zakroužkuj.
-  - Spočítej, kolik dní uběhlo mezi prvním a druhým kroužkem. A mezi druhým a třetím?
-  - ✅ Zapiš oba odstupy pro každou hvězdu. U kterých jsou stejné?
+  - "Malá hvězdička na kartičce značí den se slabším světlem. Které hvězdy slábnou pravidelně? Ke každé napiš do tabulky tip: ano, nebo ne."
+  - Na papír napiš pod sebe A, B a C. Ke každému připiš dny popořadě od 1 do 7.
+  - Najdi na kartičkách dny s malou hvězdičkou. Zakroužkuj je ve svém řádku.
+  - ✅ Skákej prstem po dnech z kroužku do kroužku. Počítej skoky. Zapiš oba odstupy. Kde jsou stejné?
 rows: [Hvězda, Můj tip, Odstupy (dny)]
 variants: [A, B, C]
-reason: Když planeta přejde před hvězdou, zakryje malou část jejího světla, jako mravenec před reflektorem. Hvězda zeslábne po každém oběhu planety, takže stejné odstupy značí pravidelný oběh.
-help: Podle potřeby čtěte čísla nahlas. Dítě ať řadí dny a počítá odstupy.
+reason: Kde jsou odstupy stejné, může kroužit planeta. Při každém oběhu zakryje kousek světla hvězdy, a ta zeslábne. Hvězdáři to ještě ověřují. Vyšel ti tip? Tak přistíní lampu i kroužící můra.
+help: Podle potřeby čtěte čísla nahlas. Dítě ať kroužkuje dny a počítá skoky.
 challenges:
-  - Ukaž divákovi slabé dny jako tajný signál.
-  - O kolik dní se liší dva odstupy u B?
-  - Tipni, čí další slabý den přijde dřív, A nebo C. Přičti jejich odstupy a porovnej.
+  child: Najdi nejdelší a nejkratší odstup ze všech. O kolik dní se liší?
+  teen: Pravidelné hvězdy budou slábnout dál stejně. Tipni, který další den zeslábnou naráz. Prodluž řádky do 14 a ověř.
+easier: Vezmi si jen hvězdu A a ukaž dny, kdy svítila slaběji.
+next: Planeta zakryla hvězdu. Co zakryje naše Slunce?
 how: 🛠️ Připrav záznamy
 why: 💡 Pochop pokles jasu
 test: 🧪 Porovnej odstupy

@@ -1,28 +1,49 @@
 title: Sweet colour wheel
-question: 🔮 Predict – In how many places will red meet yellow in the water?
+question: 🔮 Predict – How many times will the colours meet?
 materials:
-  - item: 🍬 9 red and 9 yellow sweets
-    detail: of one kind with a sugar coating
+  - item: 🍬 12 red and 12 yellow sweets
+    detail: one kind, sugar-coated (or 2 other colours)
   - item: 💧 Room-temperature water
 tools:
-  - item: 🥏 White plate with a flat base
+  - item: 🥏 White plate
+    detail: flat base at least 9 cm wide
   - item: 🥛 Cup and 📏 ruler
   - item: 🕒 Stopwatch and ✏️ pencil
 steps:
-  - Set 6 sweets as in A on the dry plate. 📏 Opposites are 6 cm apart, centre to centre. Guess. No tasting.
-  - 🧑 With an adult, pour slowly into the centre to halfway up the sweets. Do not stir.
-  - Watch a gap. ⏳ At 2 min, count the gaps where red touches yellow. Check all 6.
-  - 🧑 Wash and dry the plate together. Test B and C with new sweets and fresh water.
-rows: [Ring, My guess, Gap count]
+  - Set out ring A on a dry plate. 📏 Opposite centres are 6 cm apart. Note your guess. Do not eat sweets.
+  - 🧑 An adult stays with you. Pour water slowly into the middle. Stop when only the sweets’ tops show.
+  - Pick a gap and watch it. ⏳ After pouring, wait 2 min. Do not stir or move the plate.
+  - In how many of the 6 gaps does red touch yellow? Note it. 🧑 Wash and dry the plate with an adult. Try B and C with new sweets and water.
+rows: [Ring, My guess, Places]
 variants: [A, B, C]
-reason: Water dissolves the sugar and dye in the coating. The sweet coloured streams spread along the base. You do not stir them, so they mix only slowly at the border.
-help: Help with water at a level table indoors. Stop and wipe up any spills. Throw the sweets away after the test.
+reason: Water dissolves sugar and colour from the coating. Sweet water is heavier, so it flows along the base to the next colour. You do not stir, so they mix only slowly. Was your guess right? Drip syrup into water. Where does it go?
+help: Wipe up spilt water at once. Throw the used sweets away. Small children can choke on them, so keep watch.
 challenges:
-  - Call when your colours meet.
-  - How many more in A or C?
-  - Guess C at 3 min. Keep it still.
-how: 🛠️ Build a ring of sweets
+  child: Make a ring from the spare sweets. Guess the places and check.
+  teen: Draw a ring where the colours meet 3 times. What stops you?
+easier: A younger helper points to one gap and calls out when the colours meet there.
+next: Can sugar keep colours in layers?
+how: 🛠️ Set out a colour ring
 why: 💡 Understand the colours
 test: 🧪 Test three rings
 improve: 🚀 Improve the test
 gap: Ring diameter
+construction:
+  - [
+      Set out ring A,
+      "Lay the 📏 ruler across the rim of the plate. Look straight down. Put a red sweet at number 4 and a yellow one at number 10. That is 6 cm from centre to centre. Take the ruler away. Add the other four sweets as in the picture. Neighbouring centres are 3 cm apart. Are all the gaps the same?",
+    ]
+  - [
+      Pour the water,
+      "🧑 An adult stays with you at the water. Tip the cup above the middle of the plate and pour a thin stream. Do not pour onto the sweets. Stop when only their tops show above the water. Start the 🕒 stopwatch at once.",
+    ]
+  - [
+      Wait and count the places,
+      "⏳ Wait 2 min and do not move the plate. Then look round all 6 gaps. Count only a gap where red touches yellow. Do not count a white strip between the colours or two colours that are the same.",
+    ]
+checks:
+  - [
+      The colours do not touch,
+      "Leave the plate still and count at 4 min instead. Then wait 4 min for the other rings too.",
+    ]
+  - [The colours ran into one, "The water flowed too fast. Wash the plate, take new sweets and pour a thinner stream."]

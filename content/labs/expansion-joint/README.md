@@ -1,10 +1,14 @@
 # 🛣️ Expansion joint
 
-Compare how far one taped book can move toward the other before the cardboard first lifts. At the same indoor table, keep the same two strips, their alignment, the stationary book and the way you push. Reset the ruler reference at each start. If a strip stays bent or a joint in the tape comes loose, start that trial again with the same setup and a pair of flat, matching strips. Use thin, pre-cut card if the child needs help with scissors. The materials are reused cereal-box card and a little tape, estimated at CZK 0–10. Borrow scissors, a ruler and two small books.
+Compare how far one book can slide toward the other before the card road between them rises. Each book holds one strip, taped 2 cm under its edge. The ruler stays taped to an indoor table, and the left book starts every trial at 0. Its strip then ends at 10, so the right strip starts at 12, 11 or 10 for a gap of 2, 1 or 0 cm. The child reads the travel at the edge of the left book and stops at the first rise, or at 3 cm.
+
+A joint that arches and a strip that rides over the other both count as a rise. Keep the same strips, books and slow push. Swap a bent strip for one of the two spares, and stop if the tape comes loose. The pencil centre line shows whether the strips point at each other.
+
+A child aged 7 or older cuts thin cereal-box card with an adult nearby and does the rest alone. The materials are reused card and about 30 cm of paper tape, estimated at CZK 0–10. Borrow scissors, a ruler, a pencil and two small books with hard covers.
 
 ## 📐 Model
 
-The [scene](scripts/expansion_joint.py) shows two 12 × 5 cm strips. The Blender fit check measures 2 cm of overlap under each book and confirms contact across the full width. It checks all three starting gaps of 0, 1 and 2 cm. The render shows the 2 cm setup. The gap is available travel before the free ends meet. Actual lift, sliding at the seam, the printed page and the child-led trial still need checking in person.
+The [scene](scripts/expansion_joint.py) shows two 12 × 5 cm strips and two 9 × 10 × 2 cm books. The Blender fit check measures 2 cm of overlap under each book and confirms contact across the full width. It checks all three starting gaps of 0, 1 and 2 cm. The render shows the 2 cm setup with the zero of a 21.6 × 3 cm ruler at the edge of the left book. The gap is available travel before the free ends meet. Actual lift, sliding at the seam and the child-led trial still need checking in person.
 
 ## 🔎 Source
 
@@ -13,10 +17,11 @@ The [Indiana DOT pavement inspection guide](https://www.in.gov/indot/div/aviatio
 ## 🔬 Checked science
 
 - Hot concrete road slabs expand, and a joint that is too narrow lets them buckle or shatter.[^1] The card pushes two books by hand instead of heating anything, so it shows only the room before contact.
-- Some bridge decks use expansion joints sized for thermal movement.[^2] Conventional jointed rails can also have gaps for expansion between their ends.[^3] The rail reference distinguishes jointed rail from continuous welded rail. The card uses concrete roads as the example.
+- Some bridge decks use expansion joints sized for thermal movement.[^2] Conventional jointed rails can also have gaps for expansion between their ends.[^3] The rail reference distinguishes jointed rail from continuous welded rail. The card uses concrete roads as the example and sends the child to look for a bridge joint from the pavement.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *A one-sheet bridge*. Set the suggested age to 7–12 instead of 6–12. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Expansion joint* and revise the trial instructions.
 - **v1.2** — Align the ruler and displacement direction with the moving strip.
 - Source bridge expansion joints and jointed rails.

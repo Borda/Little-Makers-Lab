@@ -8,18 +8,34 @@ tools:
   - item: 🔍 Lupa
     detail: když potřebuješ
 steps:
-  - 🧑 Oloupej mandarinku. Vyber 3 dílky. Dospělý na talíři pomůže rozevřít blánu.
-  - Ukaž suché místo a řekni svůj tip. Vyjmi celý váček. Polož ho tam a zvedni. Pokud vidíš mokrou stopu, nakresli do tabulky kapku.
-  - Na suchém místě ho stiskni hřbetem lžičky. Je tam mokrá stopa? Když ano, nakresli kapku.
-  - ✅ Zkus totéž u 2 dalších dílků na suchých místech. Pokusné kousky vyhoď.
+  - 🧑 Oloupej mandarinku a odděl 3 dílky. Dospělý pomůže roztrhnout blánu.
+  - Nakresli na ubrousek 6 koleček. Vytáhni z dílku jeden celý váček. Osuš ho o kraj ubrousku.
+  - Řekni svůj tip. Polož váček do prvního kolečka a napočítej do 5. Zvedni ho. Mokrou stopu zapiš kapkou, sucho křížkem.
+  - Polož ho do druhého kolečka. Stiskni ho hřbetem lžičky. ✅ Zapiš výsledek. Otři lžičku a zkus další 2 dílky.
 rows: [Dílek, Před stiskem, Po stisku]
 variants: [První, Druhý, Třetí]
-reason: Šťáva je zavřená v drobných buňkách váčku, proto ubrousek zůstal suchý. Lžička buňky rozmáčkne, šťáva vyteče a papír ji vsákne. Stejně ti šťáva vystříkne, když do dílku kousneš.
-help: Umyjte si ruce a opláchněte plod. Pomozte s blánou. Pokusné kousky nejezte.
+reason: Celý váček drží šťávu v drobných buňkách, proto po něm zůstal papír skoro suchý. Stisk ji z buněk vymáčkne a papír ji vsákne. Vyšel ti tip? Stejně tlačí lis na pomeranč, když z něj teče šťáva.
+help: Umyjte si ruce a opláchněte plod. Natrhněte blánu. Pokusné kousky vyhoďte, nejezte je.
 challenges:
-  - Najdi mokrou stopu po lžičce.
-  - Kolikrát přibyla mokrá stopa až po stisku?
-  - Na dvou stejně velkých váčcích zkus stisk na jednu a na tři doby. Tipni a hned porovnej šířku stop.
+  - Stiskni dva váčky najednou. Jak se stopa změní?
+  - U kolika ze 3 váčků se stopa před stiskem a po něm lišila?
+  - Stiskni jeden váček krátce, stejně velký 10 vteřin. Tipni si a obtáhni stopy. O kolik se liší?
+easier: Vyber největší váček a jen ho rozmáčkni lžičkou v kolečku.
+next: Pustí okurka šťávu, i když ji vůbec nestiskneš?
+construction:
+  - [
+      "Roztrhni blánu",
+      "🧑 Dospělý natrhne tenkou hranu dílku. Chyť blánu z obou stran trhliny a pomalu ji roztáhni. Vidíš váčky?",
+    ]
+  - [
+      "Nakresli kolečka",
+      "Zlehka nakresli ✏️ tužkou 3 řady po 2 kolečkách, pro každý dílek řadu. Vlevo váček jen polož, vpravo ho stiskni. Kraj nech volný.",
+    ]
+  - ["Vytáhni váček", "Jednou rukou drž konec dílku. Druhou chyť váček za tenkou špičku a pomalu ho vytáhni. Je celý?"]
+  - ["Osuš váček", "Přejeď váčkem po volném kraji ubrousku. Setřeš z něj šťávu sousedních váčků. Netiskni ho."]
+checks:
+  - ["Váček praskl", "Vytáhni jiný. Drž ho jen za špičku a táhni pomaleji."]
+  - ["Stopa je už kolem celého váčku", "Zapiš ji. Váček byl mokrý zvenku nebo má dírku. Další osuš lépe."]
 how: 🛠️ Otevři dílek
 why: 💡 Najdi, kde je šťáva
 test: 🧪 Porovnej stopy

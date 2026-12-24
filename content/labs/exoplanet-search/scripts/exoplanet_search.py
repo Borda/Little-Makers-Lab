@@ -10,7 +10,8 @@ Used by: The laboratory model workflow in the shared Blender studio.
 """
 
 from itertools import pairwise
-from math import isclose
+from math import cos, isclose, pi, sin
+from pathlib import Path
 
 import bpy
 from studio import box, dimensions, light, material
@@ -24,26 +25,35 @@ def _label(text: str, position: tuple, size: float, ink: bpy.types.Material) -> 
     label.data.body = text
     label.data.align_x = "CENTER"
     label.data.size = size
+    # The bundled monospaced font draws the digit 1 with a flag and a foot, so no child reads it as a letter.
+    font = Path(bpy.utils.system_resource("DATAFILES", path="fonts")) / "DejaVuSansMono.woff2"
+    if font.is_file():
+        label.data.font = bpy.data.fonts.load(str(font), check_existing=True)
+    label.data.offset = 0.025
     label.data.materials.append(ink)
 
 
 def _brightness(x: float, y: float, z: float, dim: bool, ink: bpy.types.Material) -> None:
-    """Draw a small mark for a dim record and a larger diamond for a bright one."""
-    bpy.ops.mesh.primitive_circle_add(
-        vertices=24 if dim else 4, radius=0.15 if dim else 0.48, fill_type="NGON", location=(x, y, z)
-    )
-    symbol = bpy.context.object
-    symbol.name = "Dim mark" if dim else "Bright mark"
-    symbol.data.materials.append(ink)
+    """Draw a small five-pointed star for a dim record and a large one for a bright record."""
+    outer = 0.3 if dim else 0.62
+    radii = [outer if point % 2 == 0 else outer * 0.45 for point in range(10)]
+    corners = [(radius * sin(point * pi / 5), radius * cos(point * pi / 5), 0) for point, radius in enumerate(radii)]
+    mesh = bpy.data.meshes.new("Star outline")
+    mesh.from_pydata(corners, [], [tuple(reversed(range(10)))])
+    mesh.materials.append(ink)
+    symbol = bpy.data.objects.new("Dim mark" if dim else "Bright mark", mesh)
+    symbol.location = (x, y, z)
+    bpy.context.collection.objects.link(symbol)
 
 
 def assemble() -> None:
     """Lay out three equal-length day series and check geometry and interval results."""
     d = dimensions()
-    ink = material("Dark blue ink", (0.03, 0.08, 0.18), (18, 19, 20), 0.003)
-    gold = material("Deep ochre ink", (0.75, 0.27, 0.04), (12, 12, 17), 0.003)
-    table = material("Blush clay tabletop", (0.45, 0.26, 0.22), (6, 6, 9), 0.014)
-    colors = [(0.92, 0.81, 0.61), (0.44, 0.74, 0.67), (0.67, 0.66, 0.90)]
+    ink = material("Dark blue ink", (0.008, 0.02, 0.06), (18, 19, 20), 0.003)
+    gold = material("Gold ink", (0.95, 0.42, 0.01), (12, 12, 17), 0.003)
+    table = material("Pale blue tabletop", (0.36, 0.52, 0.60), (6, 6, 9), 0.014)
+    letter_paper = material("White letter paper", (0.88, 0.88, 0.86), (10, 10, 18), 0.009)
+    colors = [(0.94, 0.70, 0.30), (0.30, 0.68, 0.54), (0.54, 0.46, 0.88)]
     width, depth = d["card_width"], d["card_depth"]
     x_gap, y_gap = d["horizontal_gap"], d["vertical_gap"]
     z = d["card_thickness"]
@@ -55,15 +65,17 @@ def assemble() -> None:
         all_gaps.append([end - start for start, end in pairwise(sorted(dim_days))])
         stock = material(f"Group {group} paper", color, (10, 10, 18), 0.009)
         y = (1 - index) * (depth + y_gap)
-        _label(group, (-11.55, y - 0.45, 0.01), 1.65, ink)
+        letter_x = -4 * (width + x_gap)
+        box(f"Letter {group}", (letter_x, y, z / 2), (width, depth, z), letter_paper, 0.012)
+        _label(group, (letter_x, y - 0.6, z + 0.003), 1.8, ink)
         cards = []
         for column, day in enumerate(days, -3):
             x = column * (width + x_gap)
             card = box(f"{group} · day {day}", (x, y, z / 2), (width, depth, z), stock, 0.012)
             cards.append(card)
-            _label(str(day), (x, y + 0.06, z + 0.003), 1.34, ink)
+            _label(str(day), (x, y + 0.25, z + 0.003), 1.4, ink)
             dim = day in dim_days
-            _brightness(x, y - 0.72, z + 0.003, dim, ink if dim else gold)
+            _brightness(x, y - 0.66, z + 0.003, dim, ink if dim else gold)
         # Compare actual card positions and widths rather than trusting packing arithmetic.
         for left, right in pairwise(cards):
             clearance = right.location.x - left.location.x - (left.dimensions.x + right.dimensions.x) / 2
@@ -75,5 +87,5 @@ def assemble() -> None:
         raise ValueError(f"Unexpected intervals between dim days: {all_gaps}")
     print(f"Record cards: 3 × 7, {width:g} × {depth:g} cm each, clearances {x_gap:g} × {y_gap:g} cm, gaps {all_gaps}")
     box("Tabletop", (0, 0, -1), (64, 56, 2), table, 0.2)
-    light((-12, -9, 21), (0, 0, 0), 6500, 21)
-    light((12, 10, 18), (0, 0, 0), 2900, 17)
+    light((-30, -14, 17), (0, 0, 0), 9500, 12)
+    light((30, 14, 17), (0, 0, 0), 7000, 12)

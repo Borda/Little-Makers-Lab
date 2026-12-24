@@ -1,8 +1,8 @@
-"""Show a paper clip on tissue beside a matching clip resting at the bottom of a bowl.
+"""Show a paper clip on tissue in one bowl beside a matching clip that waits for its turn.
 
 Purpose: Illustrate the two placements compared in the surface tension activity.
-Scope: Build the bowls, water volumes, clips and tissue from centimetre dimensions. Use two
-    simultaneous snapshots to show the direct drop result and the tissue-assisted placement.
+Scope: Build the bowls, water volumes, clips and tissue from centimetre dimensions. Show the
+    start of the test, with one clip dry on the tray, so the opening view keeps the result open.
     The water is a static volume, so it cannot demonstrate surface tension or sinking.
 Usage: Run make model floating-clip or make render floating-clip from the repository root.
 Outputs: Add the bowl-and-tray setup and lights to the Blender scene and log dimensional checks.
@@ -57,7 +57,7 @@ def _bowl(x, radius, height, wall, base, finish):
     return obj
 
 
-def _clip(x, height, length, width, wire, steel):
+def _clip(x, y, height, length, width, wire, steel):
     """Bend one continuous wire into a nested U shape matching a common steel paper clip."""
     curve = bpy.data.curves.new("Bent steel wire", "CURVE")
     curve.dimensions = "3D"
@@ -85,7 +85,7 @@ def _clip(x, height, length, width, wire, steel):
         vertex.co = (u, v, 0, 1)
     obj = bpy.data.objects.new("Paper clip", curve)
     bpy.context.collection.objects.link(obj)
-    obj.location = (x, 0, height)
+    obj.location = (x, y, height)
     obj.data.materials.append(steel)
     return obj
 
@@ -96,17 +96,21 @@ def assemble() -> None:
     diameter, wall, base = d["bowl_diameter"], d["rim_width"], d["base_height"]
     radius, height, depth = diameter / 2, d["bowl_height"], d["water_depth"]
     offset = radius + d["bowl_gap"] / 2
-    plastic = material("Light apricot plastic", (0.91, 0.62, 0.33), (1, 1, 1), 0, 0.19)
+    plastic = material("Cream plastic", (0.95, 0.88, 0.72), (1, 1, 1), 0, 0.19)
     paper = material("Tissue", (0.95, 0.94, 0.81), (20, 20, 20), 0.024, 0.65)
-    steel = material("Blued steel", (0.19, 0.27, 0.33), (9, 9, 9), 0.001, 0.19)
+    steel = material("Bright steel", (0.62, 0.67, 0.71), (9, 9, 9), 0.001, 0.19)
     steel.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.86
     water = material("Clear water", (0.68, 0.92, 0.96), (1, 1, 1), 0, 0.055)
-    liquid(water)
+    liquid(water, tint=(0.30, 0.68, 0.92), ripple=0.02)
     level = base + depth
     tissue = box("Tissue scrap", (offset, 0, level + 0.01), (d["tissue_length"], d["tissue_width"], 0.02), paper, 0.008)
     length, width, wire = d["clip_length"], d["clip_width"], d["wire_radius"]
 
-    for x, support in ((-offset, base), (offset, level + 0.02)):
+    # The first clip waits on the tray, in the space that two round bowls leave between them.
+    waiting = offset - (radius**2 - (3.3 - width / 2) ** 2) ** 0.5
+    if length / 2 >= waiting:
+        raise ValueError("The waiting clip must fit between the bowls")
+    for x, clip_x, clip_y, support in ((-offset, 0, -3.3, 0), (offset, offset, 0, level + 0.02)):
         bowl = _bowl(x, radius, height, wall, base, plastic)
         bpy.ops.mesh.primitive_cylinder_add(
             vertices=64, radius=radius - wall - 0.002, depth=depth, location=(x, 0, base + depth / 2)
@@ -114,7 +118,7 @@ def assemble() -> None:
         water_volume = bpy.context.object
         water_volume.name = "Water"
         water_volume.data.materials.append(water)
-        clip = _clip(x, support + wire, length, width, wire, steel)
+        clip = _clip(clip_x, clip_y, support + wire, length, width, wire, steel)
         bpy.context.view_layer.update()
         if not isclose(bowl.dimensions.x, diameter, abs_tol=0.0001) or not isclose(
             water_volume.dimensions.z, depth, abs_tol=0.0001

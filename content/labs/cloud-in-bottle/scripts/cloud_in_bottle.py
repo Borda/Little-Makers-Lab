@@ -66,6 +66,9 @@ def assemble() -> None:
     brown = material("Cardboard box", (0.43, 0.29, 0.16), (4, 14, 14), 0.01)
     box("Box", (0, card_y + 3.02, (card_h + card_floor) / 2), (card_w + 0.6, 6, card_h + card_floor), brown, 0.1)
     box("Paper stripe card", (0, card_y, card_floor + card_h / 2), (card_w, 0.04, card_h), paper, 0.005)
+    yellow = material("Tape", (0.93, 0.68, 0.18), (10, 9, 8), 0.003)
+    for side in (-1, 1):
+        box("Tape", (side * card_w / 2, card_y - 0.03, card_floor + card_h - 0.7), (2.4, 0.012, 1.4), yellow, 0)
     gap = card_y - 0.03 - mesh_bounds(bottle)[1][1]
     if gap <= 0 or card_w <= 2 * max(r for r, _ in profile):
         raise ValueError("Place the card clear of and wider than the bottle")

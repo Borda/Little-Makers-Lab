@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: prime-sieve
 views:
   preview: { position: [-4, -26, 70], target: [0, 0, 0], lens: 62, size: [1440, 900] }
-  lab: { position: [1, -22, 75], target: [0, 0.3, 0], lens: 61, size: [1440, 810] }
-minutes: 35
-age: 8–12
+  lab: { position: [0.6, -10, 77], target: [0, 4.4, 0], lens: 87, size: [1440, 620] }
+minutes: 45
+age: 7–12
+next: envelope-unknown
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 cm
 comparison: drawings/first-pass.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: root-network
 views:
   preview: { position: [5, -48, 47], target: [0, 0, 2.4], lens: 57, size: [1440, 880] }
   lab: { position: [2, -54, 42], target: [0, 0, 2.4], lens: 57, size: [1440, 760] }
-minutes: 35
+minutes: 40
 age: 7–12
+next: retaining-wall
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 cm
 comparison: drawings/slope.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

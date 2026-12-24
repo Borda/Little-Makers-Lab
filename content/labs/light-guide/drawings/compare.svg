@@ -1,20 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 102">
-  <rect x="0" y="0" width="480" height="102" rx="12" fill="#edf5f7"/>
-  <g fill="#ffffff" stroke="#a8bec8" stroke-width="2">
-    <rect x="9" y="13" width="144" height="76" rx="9"/>
-    <rect x="168" y="13" width="144" height="76" rx="9"/>
-    <rect x="327" y="13" width="144" height="76" rx="9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 92" stroke-linecap="round" stroke-linejoin="round">
+  <title>Light bounces off the walls; a rough mark lets some out</title>
+  <rect x="0" y="0" width="480" height="92" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(0 -12)">
+    <rect x="108" y="42" width="330" height="36" rx="0" fill="#D2E6F3" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M14 44H54V76H14Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+    <path d="M54 44L68 32H92V88H68L54 76Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+    <rect x="24" y="39" width="18" height="8" rx="4" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M242 42V52" fill="none" stroke="#4A6273" stroke-width="4"/>
+    <path d="M94 60L108 60L152 77L242 43L331 77L420 43L438 50" fill="none" stroke="#C98200" stroke-width="3.6"/>
+    <path d="M438 50L466 36M456.1 34.64L466 36L461.1 44.74" fill="none" stroke="#C98200" stroke-width="3.6"/>
+    <path d="M194 61L203 57.6M193.3 55.23L203 57.6L197.3 65.8" fill="none" stroke="#C98200" stroke-width="3.6"/>
+    <path d="M376 60L385 56.4M375.2 54.22L385 56.4L379.4 64.71" fill="none" stroke="#C98200" stroke-width="3.6"/>
+    <path d="M242 40L232 18M230.4 26.87L232 18L239.7 22.66" fill="none" stroke="#C98200" stroke-width="3.6"/>
+    <path d="M242 40L252 18M244.3 22.66L252 18L253.6 26.87" fill="none" stroke="#C98200" stroke-width="3.6"/>
   </g>
-  <g fill="#286771" stroke="#163c48" stroke-width="2">
-    <path d="M22 44h35v19H22z"/><path d="M181 44h35v19h-35z"/><path d="M340 44h35v19h-35z"/>
-  </g>
-  <g fill="#a5d6e5" stroke="#396b82" stroke-width="2">
-    <path d="M62 50h74v9H62z"/><path d="M221 50h74v9h-74z"/><path d="M380 50h74v9h-74z"/>
-  </g>
-  <path d="M215 48l18 6-18 7zM373 47l8 7-8 7z" fill="#eab83c"/>
-  <path d="M232 54h54m12 0h8m-8-4l6-3m-6 12l6 3" fill="none" stroke="#b37c0e" stroke-width="2.5"/>
-  <path d="M282 50l7 4-7 4z" fill="#b37c0e"/>
-  <path d="M377 38v32" stroke="#273d4c" stroke-width="4"/>
-  <path d="M28 34h17m142 0h17m142 0h17" fill="none" stroke="#526571" stroke-width="2"/>
-  <path d="M194 28v12m159-12v12" fill="none" stroke="#526571" stroke-width="2"/>
 </svg>

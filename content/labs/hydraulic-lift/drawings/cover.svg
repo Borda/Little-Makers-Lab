@@ -1,28 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="349" viewBox="0 0 760 349">
-  <title>Water-filled dosing syringes lift a cardboard platform</title>
-  <rect data-map="hide" x="1" y="1" width="758" height="347" rx="25" fill="#ecede8"/>
-  <path d="M144 273L210 243Q217 240 228 240H551Q562 240 569 246L617 277Q625 282 620 288L558 324Q553 328 543 328H206Q196 328 190 322L140 286Q133 280 144 273Z" fill="#4b7289" stroke="#304957" stroke-width="4"/>
-  <path d="M155 275L217 250Q221 248 230 248H548Q555 248 561 252L606 279Q611 282 605 286L553 315Q549 318 540 318H207Q200 318 195 314L153 285Q146 280 155 275Z" fill="#6f9aae" stroke="#50798e" stroke-width="3"/>
-  <path d="M140 283Q141 288 149 294L196 325Q201 330 210 331H541Q551 331 559 326L614 293Q622 287 621 282" fill="none" stroke="#d7e8f1" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M241 106 265 83H488L511 106V286H241Z" fill="#299180" stroke="#234947" stroke-width="4"/>
-  <path d="M241 106H511V286H241Z" fill="#33776c" stroke="#234947" stroke-width="4"/>
-  <path d="M241 106 265 83H487L512 106 487 112H241Z" fill="#71aa94" stroke="#234947" stroke-width="3"/>
-  <rect x="523" y="59" width="32" height="229" rx="3" fill="#d9b677" stroke="#6d553a" stroke-width="3"/>
-  <path d="M524 69H542M524 82H536M524 95H542M524 108H536M524 121H542M524 134H536M524 147H542M524 160H536M524 173H542M524 186H536M524 199H542M524 212H536M524 225H542M524 238H536M524 251H542M524 264H536M524 277H542" stroke="#6d553a" stroke-width="2.5"/>
-  <path d="M282 191V223Q282 293 369 293Q456 293 456 223V191" fill="none" stroke="#264e71" stroke-width="12" stroke-linecap="round"/>
-  <path d="M282 191V223Q282 293 369 293Q456 293 456 223V191" fill="none" stroke="#9cdaf3" stroke-width="7" stroke-linecap="round"/>
-  <path d="M282 80V136M456 86V163" stroke="#25364d" stroke-width="12"/>
-  <path d="M252 79H312M428 89H485" stroke="#25364d" stroke-width="7" stroke-linecap="round"/>
-  <path d="M258 102H306V183L288 191V205H276V191L258 183Z" fill="#d9edf5" stroke="#264e71" stroke-width="3"/>
-  <path d="M433 102H479V183L462 191V205H450V191L433 183Z" fill="#d9edf5" stroke="#264e71" stroke-width="3"/>
-  <path d="M262 132H302V181L285 188V202H279V188L262 181Z" fill="#6ec2e8"/>
-  <path d="M437 158H475V181L459 188V202H453V188L437 181Z" fill="#6ec2e8"/>
-  <path d="M297 108V174M470 108V175" fill="none" stroke="#f5fdff" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M263 132H301M438 158H474" stroke="#25364d" stroke-width="6"/>
-  <path d="M250 102H314M425 102H487" stroke="#264e71" stroke-width="5" stroke-linecap="round"/>
-  <path d="M262 116h16m-16 13h8m-8 13h16m-16 13h8m-8 13h16m-16 13h8M436 116h16m-16 13h8m-8 13h16m-16 13h8m-8 13h16m-16 13h8" stroke="#264e71" stroke-width="2.3"/>
-  <path d="M248 120Q282 110 317 120V128Q283 118 248 128ZM248 175Q282 165 317 175V183Q283 173 248 183ZM422 120Q456 110 491 120V128Q456 118 422 128ZM422 175Q456 165 491 175V183Q456 173 422 183Z" fill="#f3ce77" stroke="#ac783b" stroke-width="1.5"/>
-  <path d="M403 75 419 62H507L492 75Z" fill="#eaa25b" stroke="#7b4a29" stroke-width="3"/>
-  <path d="M403 75H492V84H403Z" fill="#c47a3f" stroke="#7b4a29" stroke-width="3"/>
-  <path d="M492 75 507 62V71L492 84Z" fill="#ad6534" stroke="#7b4a29" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 349" stroke-linecap="round" stroke-linejoin="round">
+  <title>A water lift with a tower for its floors</title>
+  <rect data-map="hide" x="1" y="1" width="758" height="347" rx="25" fill="#ECEDE8"/>
+  <path d="M198 281H562L592 334Q592 344 584 344H176Q168 344 168 334Z" fill="#A9C0CC" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M209 289H551L576 332H184Z" fill="#D3E0E7"/>
+  <path d="M271.2 104.4L290.24 88.08000000000001H494.24L488.8 104.4Z" fill="#C9EADF" stroke="#0B5A55" stroke-width="2.6"/>
+  <rect x="488.8" y="22.8" width="40.8" height="299.2" rx="0" fill="#E8BE84"/>
+  <rect x="520.08" y="22.8" width="9.52" height="299.2" rx="0" fill="#D3A263"/>
+  <path d="M488.8 322.0V22.8H529.6V322.0Z" fill="none" stroke="#8F4A26" stroke-width="2.6"/>
+  <rect x="271.2" y="104.4" width="217.6" height="217.6" rx="0" fill="#A9DACB"/>
+  <rect x="473.84" y="104.4" width="14.96" height="217.6" rx="0" fill="#7FBFAD"/>
+  <path d="M271.2 322.0V104.4H488.8V322.0Z" fill="none" stroke="#0B5A55" stroke-width="2.6"/>
+  <path d="M271.2 111.9H488.8" fill="none" stroke="#0B5A55" stroke-width="1.56"/>
+  <g transform="translate(298.4 204.36)">
+    <rect x="-4.08" y="-152.936" width="8.16" height="87.04" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="2.312"/>
+    <path d="M-11.6 -102.7V-12.9H-2.9V0H2.9V-12.9H11.6V-102.7Z" fill="#F4F8FA"/>
+    <rect x="-11.56" y="-63.1762" width="23.12" height="50.2562" rx="0" fill="#5FB4EE"/>
+    <rect x="5.78" y="-63.1762" width="5.78" height="50.2562" rx="0" fill="#3F8FD0"/>
+    <rect x="-2.856" y="-13.6" width="5.712" height="13.6" rx="0" fill="#5FB4EE"/>
+    <rect x="-4.08" y="-102.68" width="8.16" height="35.6958" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.6184"/>
+    <rect x="-11.56" y="-67.2562" width="23.12" height="4.08" rx="0" fill="#153449"/>
+    <path d="M-11.6 -102.7V-12.9H-2.9V0H2.9V-12.9H11.6V-102.7" fill="none" stroke="#4A6273" stroke-width="2.312"/>
+    <path d="M-11.6 -24.7h5.7M-11.6 -32.4h5.7M-11.6 -40.1h5.7M-11.6 -47.8h5.7M-11.6 -55.5h10.2M-11.6 -63.2h5.7M-11.6 -70.9h5.7M-11.6 -78.6h5.7M-11.6 -86.3h5.7M-11.6 -94.0h10.2" fill="none" stroke="#153449" stroke-width="1.2716"/>
+    <rect x="-17" y="-102.68" width="34" height="3" rx="1" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.312"/>
+    <rect x="-12.512" y="-155.656" width="25.024" height="3.4" rx="1" fill="#DCE5EA" stroke="#4A6273" stroke-width="2.312"/>
+  </g>
+  <g transform="translate(461.6 204.36)">
+    <rect x="-4.08" y="-114.456" width="8.16" height="87.04" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="2.312"/>
+    <path d="M-11.6 -102.7V-12.9H-2.9V0H2.9V-12.9H11.6V-102.7Z" fill="#F4F8FA"/>
+    <rect x="-11.56" y="-24.696" width="23.12" height="11.776" rx="0" fill="#5FB4EE"/>
+    <rect x="5.78" y="-24.696" width="5.78" height="11.776" rx="0" fill="#3F8FD0"/>
+    <rect x="-2.856" y="-13.6" width="5.712" height="13.6" rx="0" fill="#5FB4EE"/>
+    <rect x="-4.08" y="-102.68" width="8.16" height="74.176" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.6184"/>
+    <rect x="-11.56" y="-28.776" width="23.12" height="4.08" rx="0" fill="#153449"/>
+    <path d="M-11.6 -102.7V-12.9H-2.9V0H2.9V-12.9H11.6V-102.7" fill="none" stroke="#4A6273" stroke-width="2.312"/>
+    <path d="M-11.6 -24.7h5.7M-11.6 -32.4h5.7M-11.6 -40.1h5.7M-11.6 -47.8h5.7M-11.6 -55.5h10.2M-11.6 -63.2h5.7M-11.6 -70.9h5.7M-11.6 -78.6h5.7M-11.6 -86.3h5.7M-11.6 -94.0h10.2" fill="none" stroke="#153449" stroke-width="1.2716"/>
+    <rect x="-17" y="-102.68" width="34" height="3" rx="1" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.312"/>
+    <rect x="-12.512" y="-117.176" width="25.024" height="3.4" rx="1" fill="#DCE5EA" stroke="#4A6273" stroke-width="2.312"/>
+  </g>
+  <path d="M298.4 196.2V231.2A81.6 81.6 0 0 0 461.6 231.2V196.2" fill="none" stroke="#4A6273" stroke-width="11.8592" stroke-linecap="butt"/>
+  <path d="M298.4 196.2V231.2A81.6 81.6 0 0 0 461.6 231.2V196.2" fill="none" stroke="#F4F8FA" stroke-width="8.16" stroke-linecap="butt"/>
+  <path d="M298.4 196.2V231.2A81.6 81.6 0 0 0 461.6 231.2V196.2" fill="none" stroke="#5FB4EE" stroke-width="5.712" stroke-linecap="butt"/>
+  <rect x="275.96" y="176.616" width="44.88" height="10.608" rx="1" fill="#FFD45E" stroke="#8A5A12" stroke-width="2.08"/>
+  <rect x="275.96" y="112.696" width="44.88" height="10.608" rx="1" fill="#FFD45E" stroke="#8A5A12" stroke-width="2.08"/>
+  <rect x="439.16" y="176.616" width="44.88" height="10.608" rx="1" fill="#FFD45E" stroke="#8A5A12" stroke-width="2.08"/>
+  <rect x="439.16" y="112.696" width="44.88" height="10.608" rx="1" fill="#FFD45E" stroke="#8A5A12" stroke-width="2.08"/>
+  <rect x="434.4" y="81.744" width="53.4" height="5.44" rx="1" fill="#E08A4A" stroke="#8F4A26" stroke-width="2.6"/>
 </svg>

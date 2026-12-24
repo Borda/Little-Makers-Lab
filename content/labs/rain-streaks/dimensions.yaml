@@ -1,10 +1,12 @@
-# Centimetres. The spoon stays fixed above the centre of the first paper position.
+# Centimetres. The drops fall at a fixed place beside the 15 on the ruler, on the crease of the strip at its start.
 paper: [18, 8, 0.045]
-tray: [35, 18, 1.2]
+tray: [35, 23, 1.2]
+tray_center_y: 3
 ruler: [30, 2, 0.23]
-drop_height: 10
-step: 2
+tape: [2.2, 3.2, 0.03]
+drop_height: 5
+step: 3
 drops: 3
-spot_radius: 0.27
-spoon_bowl_radius: [2.4, 1.5, 0.5]
-spoon_handle_length: 10
+spot_radius: 0.42
+cup: [2.8, 5.2]
+dropper_length: 9

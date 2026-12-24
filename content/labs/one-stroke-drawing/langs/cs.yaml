@@ -1,27 +1,30 @@
 title: Obrázek v jednom tahu
-question: 🔮 Odhadni – Kde na domečku můžeš začít, když ho chceš obtáhnout jedním tahem?
+question: 🔮 Odhadni – Odkud nakreslíš celý domeček jedním tahem?
 materials:
-  - item: 📄 6 papírových kartiček
-    detail: aspoň 7 × 9 cm
-    alternative: útržky papíru
+  - item: 📄 1 čtverečkovaný papír
+    detail: A4
+    alternative: čistý papír
+  - item: 🫘 10 suchých fazolí
+    alternative: mince
 tools:
   - item: ✏️ 1 tužka
-  - item: 🖍️ 1 pastelka
+  - item: 🖍️ 1 voskovka
   - item: 📏 1 pravítko
 steps:
-  - 🧑 U stolu narýsuj čtverec 5 × 5 cm. Přidej střechu vysokou 2 cm a obě úhlopříčky.
-  - Na každé kartičce nakresli stejný domeček. Očísluj body tužkou od 1 do 6 podle obrázku.
-  - Vyber první start pro svou postavu. Zapiš tip. Na každé kartičce zkus prstem jiný start. V křížení smíš zatočit.
-  - ✅ Pokud cesta projde všemi dílky právě jednou, obtáhni ji pastelkou bez zvednutí. Zapiš start. Když uvázneš, zkus prstem jinudy. Které počty dílků mají úspěšné starty?
-rows: [Body, Tip, Vyšlo]
-variants: ["1 a 2", "3 a 4", "5 a 6"]
-reason: Bodem projdeš po dvojici dílků. Začátek a konec potřebují dílek navíc. Dolní rohy mají po třech dílcích, a proto tvoří konce. Stejně plánuj průchod ulicemi.
-help: Pomozte s prvním obrysem. Když tah pastelkou nevyjde, pomozte nakreslit novou kopii na rub.
+  - Papír polož na šířku. Na jednu půlku narýsuj čtverec 10 × 10 cm. Špičku střechy dej 4 cm nad střed horní strany. Přidej úhlopříčky.
+  - Očísluj body. Dílek je čára mezi sousedními body.
+  - Zapiš tip, kolik fazolí zbude. Přejeď prstem od startu jeden dílek a polož na něj fazoli. Dál jdi jen po volných dílcích. V bodě 6 smíš zatočit.
+  - ✅ Uvázneš? Zapiš zbylé fazole a ostatní sundej. Každý start zkus třikrát, platí nejmenší počet. Nula? Vedle nakresli domeček voskovkou jedním tahem.
+rows: [Start, Tip, Zbylo fazolí]
+variants: ["1", "3", "5"]
+reason: Od bodů 3 a 5 vždy něco zbylo. Průchod bodem spotřebuje dva dílky, jeden dovnitř a druhý ven. V bodech 1 a 2 se ale sejdou tři. Jeden nemá dvojici, a proto tam cesta začíná nebo končí. Stejně naplánuješ cestu ulicemi.
+help: Nechte dítě hledat cestu samotné. Fazole pak ukliďte z dosahu malých dětí.
 challenges:
-  - Zkus prstem projít od vybraného startu.
-  - Porovnej počty dílků u špičky a dole.
-  - Vynech spodní čáru na kopii. Tipni a porovnej počty úspěšných startů.
-how: 🛠️ Nakresli domečky
+  child: Vyzkoušej i starty 2, 4 a 6. O kolik fazolí se výsledky liší?
+  teen: Na spodní čáru polož fazoli předem. Kolik startů teď vyjde? Tipni a ověř.
+easier: Vynech úhlopříčky. Na domeček ti pak stačí 6 fazolí.
+next: Čára spojila body. Drát spojí otázku s odpovědí.
+how: 🛠️ Nakresli domeček
 why: 💡 Pochop průchod bodem
 test: 🧪 Porovnej starty
 improve: 🚀 Vylepši svoji trasu

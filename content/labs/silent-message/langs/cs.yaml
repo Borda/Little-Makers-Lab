@@ -1,25 +1,28 @@
 title: Vzkaz beze zvuku
 question: 🔮 Odhadni – Která slova si kamarád splete, když vidí jen pohyb rtů?
 materials:
-  - item: 📄 3 stejné kartičky
-    detail: 7 × 5 cm, třeba z krabice
-tools:
+  - item: 📄 1 tvrdý papír A4
+    detail: neprůsvitný
   - item: ✏️ Tužka
+tools:
+  - item: 📏 Pravítko
+  - item: ✂️ Nůžky
 steps:
-  - Napiš na kartičky slova pila, bila, vila. Kamarádovi řekni všechny tři možnosti.
-  - Sedněte si doma naproti sobě do světla. Vyber kartičku, která podle tebe druhého nejvíc zmate. Pak všechny zamíchej slovy dolů.
-  - Tajně si přečti kartu. Naznač slovo rty, úplně beze zvuku. Kamarád smí jednou požádat o zopakování a zapíše tip.
-  - ✅ Hned zapiš skutečné slovo. Kartu vrať a zamíchej. Hrajte 3 tahy a zakroužkuj záměny.
-rows: [Tah, Skutečné slovo, Tip]
-variants: ["1.", "2.", "3."]
-reason: U P a B se rty sevřou a rozlepí stejně. Liší se jen hlasem z hrdla, který je těžké vidět. Proto se tak těžko čte ze rtů.
-help: Pomozte s přečtením karet. Hrajte jen se souhlasem obou a skončete při nepohodlí.
+  - Narýsuj a vystřihni 6 karet 7 × 5 cm. Slova pila, bila i vila napiš každé na 2 karty a ukaž je kamarádovi.
+  - Sedněte si do světla proti sobě, 2 kroky od sebe. V tabulce tajně označ tečkou dvě slova, která si splete. Zamíchej karty a slož je na sebe slovy dolů.
+  - Tajně přečti horní kartu. Slovo jednou naznač rty, úplně beze zvuku. Kamarád řekne tip. Zapiš ho ke slovu z karty a výsledek neprozraď.
+  - ✅ Kartu odlož a vezmi další. Po 6 kartách zakroužkuj záměny.
+rows: [Slovo na kartě, 1. tip, 2. tip]
+variants: [pila, bila, vila]
+reason: U P i B se rty sevřou a rozevřou stejně. Liší se hlasem z hrdla a ten je na rtech těžké vidět. Proto se pila a bila tak pletou. Sedí to s tvými tečkami? Přes okno se čte ze rtů stejně těžko.
+help: Dohlédněte na stříhání. Hrajte jen se souhlasem obou a skončete při nepohodlí.
 challenges:
-  - Zahraj si na tichého posla. Zkus beze zvuku předat jedno slovo a pak ukaž kartu.
-  - Kolik tipů vyšlo? Kterou záměnu si zapíšeš pro další kolo?
-  - Tipni, zda pomohou různé samohlásky. Se stejným spoluhráčem a světlem zahraj tři tahy z každé sady slov. Porovnej trefy.
-how: 🛠️ Připrav si kartičky
+  child: Spočítej trefy ze 6. Zamíchej a hraj znovu na 4 kroky. Tipy piš na zbytek papíru. O kolik tref se kola liší?
+  teen: "Změň jen samohlásky. Na 6 nových karet napiš dvakrát pila, bála, volá. Tipni počet tref a hraj znovu na 2 kroky. O kolik se tip lišil?"
+easier: Naznač beze zvuku slovo máma, nebo auto. Pozná kamarád, které to bylo?
+next: Rty mluvily beze zvuku. Dokážou to i dvě vlajky?
+how: 🛠️ Připrav si karty
 why: 💡 Pochop pohyb rtů
-test: 🧪 Zkus tři tiché vzkazy
+test: 🧪 Zkus šest tichých vzkazů
 improve: 🚀 Vylepši hádanku
 gap: Počet karet

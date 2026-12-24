@@ -1,30 +1,31 @@
 title: Paper columns
-question: 🔮 Predict – How many cubes on each?
+question: 🔮 Predict – How many cubes will a narrow and a wide column hold?
 materials:
-  - item: 📄 Thin tissue paper
-    detail: 30 × 18 cm
+  - item: 📄 Tissue paper
+    detail: 30 × 18 cm and a spare
   - item: 🟨 3 strips of tape
-    detail: 18 cm each
+    detail: 18 cm each
   - item: 📦 Cardboard square
-    detail: 7 × 7 cm
+    detail: 7 × 7 cm
 tools:
-  - item: 📏 Ruler
+  - item: 📏 Ruler and ✏️ pencil
   - item: ✂️ Scissors
   - item: 🧱 4 identical light cubes
-    detail: 4 cm sides
+    detail: 4 cm sides
 steps:
-  - 🧑 With an adult, cut strips 18 cm tall and 6, 10 and 14 cm wide.
-  - 🟨 Roll each strip. Tape the full 18 cm edges side by side with no overlap.
-  - Choose the first column for a gate. Stand a column on a level table. Centre the square on top. Stack cubes in the middle one by one. ⏳ Wait 3 s each time.
-  - Stop at a dent, a tilt or 4 cubes. Record the last count that held for 3 s. Repeat with the other columns.
+  - Mark widths of 6, 10 and 14 cm in pencil. 🧑 An adult holds the paper. Cut it along the marks.
+  - 🟨 Stick half the tape’s width to an 18 cm edge. Turn the paper over. Roll the other edge onto it. Edges only touch.
+  - Write your guesses. Stand a column on a level table indoors. Centre the square on it. Add cubes one by one. ⏳ Wait 3 s after each.
+  - Stop at a dent, a tilt or after 4 cubes. ✅ Record how many it last held. Try the next one.
 rows: [Strip width, My guess, Cubes]
-variants: [6 cm, 10 cm, 14 cm]
-reason: The cubes press down. The paper wall can buckle sideways. Can you see a dent? A tie counts too.
-help: Help with cutting. Clear a table indoors and offer only light cubes.
+variants: [6 cm, 10 cm, 14 cm]
+reason: The cubes press down on the thin wall. It gives way sideways, so a dent forms. Was your guess right? A tie counts. Press down on a paper roll. Where does it give?
+help: Precut the square. Hold the paper for cutting. Give only light cubes.
 challenges:
-  - Add a block to start a tower. Point where you expect a dent.
-  - Watch two columns after 3 s under the same block. Where does a dent appear?
-  - Guess what a 9 cm column can hold. Keep the width, square and pace. Count to four at most.
+  child: Tape a new column from a 10 cm wide strip. Choose a spot and dent it. How many cubes does it hold now?
+  teen: From a new 10 cm strip, tape a column 9 cm tall. Guess and count up to four.
+easier: A younger helper counts to three and calls “dent!” on seeing one.
+next: You know paper now. What can thin spaghetti hold?
 how: 🛠️ Build three columns
 why: 💡 Understand the dents
 test: 🧪 Test the load
@@ -32,18 +33,39 @@ improve: 🚀 Improve the columns
 gap: Column height
 construction:
   - [
-      "Divide the sheet",
-      "🧑 With an adult, measure 6 cm from the left on each long edge, then another 10 cm. Use the ruler to check both cutting lines. After cutting, the last piece is 14 cm wide.",
+      "Mark three pieces",
+      "Lay the paper with a long edge towards you. 📏 On the top and bottom edges, measure 6 cm from the left and then another 10 cm. Make four pencil marks. On the right, 14 cm is left.",
     ]
   - [
-      "Roll the first piece",
-      "Lay the piece with its 18 cm edges on the left and right. Lift them and curl them towards each other. Align the top corners. The long edges should touch all the way down.",
+      "Cut the paper",
+      "🧑 An adult holds the paper taut on the table and keeps fingers away from the scissors. Cut from the bottom mark to the top one. Do you have three pieces? All are 18 cm tall.",
     ]
   - [
-      "Tape the seam",
-      "Stick half the width of the tape along one edge. Press the other half across the join onto the other edge. Keep the paper edges from overlapping. Make the other columns the same way.",
+      "Tape the edge",
+      "🟨 Lay the tape along the left 18 cm edge. Half its width sticks to the paper, half to the table. Peel it off the table with the paper and turn the paper over. The sticky half now shows on the right.",
     ]
   - [
-      "Balance the cap",
-      "Stand a column on a level table with the opening facing up. Centre the 7 × 7 cm card on top. Look from the front and side. Does it stick out equally on opposite sides?",
+      "Roll the column",
+      "Lift the left edge and roll it over to the right. Line up the corners. Lay the edge on the sticky half of the tape. The edges touch but do not overlap. Is there a gap? Carefully place the edge again.",
+    ]
+  - [
+      "Press the seam",
+      "Leave the column lying with the tape underneath. Slide a pencil inside and press it onto the seam. Run it along the whole seam, doing the second half from the other end. Does the tape hold everywhere? Tape the other two columns the same way.",
+    ]
+  - [
+      "Place the square",
+      "Stand a column on a level table. Centre the 7 × 7 cm square on top. Look from the front and the side. Does it stick out equally on every side?",
+    ]
+  - [
+      "Add the cubes",
+      "Put the first cube in the middle of the square and let go. ⏳ Count 3 s. Does it hold? Put the next one exactly on top. Stop at a dent, a tilt or after 4 cubes. Record the last count that held for 3 s. If the column dents under the square alone, write 0.",
+    ]
+checks:
+  - [
+      "The column leans even without cubes",
+      "The edges at the tape are not level. Tape a new column and line up the corners first.",
+    ]
+  - [
+      "Every column holds 4 cubes",
+      "Write 4+. A tie counts too. Then use a finger to make the same dent halfway up each column and try again.",
     ]

@@ -1,6 +1,6 @@
 """Build the bottle diaphragm on its cut-off base and check the pull scale, the trapped air and the balloon fit.
 
-Purpose: Check the cut height, the straw seal, the sheet stretch, the pull marks, the ruler and the room for the
+Purpose: Check the cut height, the straw seal, the upside-down rest in the stand, the sheet stretch, the pull marks, the ruler and the room for the
     inner balloon.
 Scope: Work in centimetres from the prepared geometry. The kept top is a turned shell and heights in it are
     measured up from the cut edge. The pulled sheet is bounded by a cone and a paraboloid of the same depth, and
@@ -15,7 +15,7 @@ Used by: The studio for the bottle diaphragm card and the chapter preview.
 """
 
 from itertools import pairwise
-from math import cos, pi, sin, sqrt, tau
+from math import atan2, cos, hypot, pi, sin, sqrt, tau
 
 import bpy
 from geometry import beveled_cylinder, mesh_bounds
@@ -96,8 +96,23 @@ def _check_seal(d, kept):
     end = kept + d["straw_out"] - d["straw_length"]
     if end + d["neck_overlap"] > kept - d["plug"] - d["min_gap"]:
         raise ValueError("The balloon neck must stay below the plasticine")
+    needed = pi * (d["mouth_radius"] ** 2 - d["straw_radius"] ** 2) * d["plug"]
+    ball = pi * d["clay_ball"] ** 3 / 6
+    if ball < needed:
+        raise ValueError("The plasticine ball must fill the neck around the straw")
+    print(f"Plasticine needed in the neck {needed:.1f} cm³, ball {ball:.1f} cm³")
     print(f"Plasticine ring {ring:.2f} cm thick, straw end {end:g} cm above the cut, {d['straw_out']:g} cm out")
     return end
+
+
+def _check_upside_down(d, kept):
+    """Check the top rests neck down in the stand with the straw clear of the bottom."""
+    rim = d["bottle_radius"] - d["wall"]
+    seat = next(z0 + (z1 - z0) * (r0 - rim) / (r0 - r1) for (r0, z0), (r1, z1) in pairwise(_outer(d)) if r0 >= rim > r1)
+    clear = d["cut"] - (kept + d["straw_out"] - seat)
+    if clear < d["min_straw_clear"]:
+        raise ValueError("The straw must stay clear of the bottom of the stand")
+    print(f"Upside down the top rests {seat:.1f} cm from its cut edge, straw {clear:.1f} cm above the bottom")
 
 
 def _check_sheet(d, kept):
@@ -162,11 +177,12 @@ def _stand_and_top(d, kept):
     pet = material("PET", (0.85, 0.95, 1.0), (1, 1, 1), 0, 0.08)
     clear_wall(pet)
     tape = material("Yellow tape", (1.0, 0.72, 0.1), (16, 16, 16), 0.004)
-    base = [(3.2, 0), (4.2, 0.6), (r, d["wall_from"]), (r, cut)]
-    _lathe("Stand", (0, 0, 0), [*base, *reversed([(rr - wall, z + wall) for rr, z in base])], pet, caps=(True, False))
+    base = [(0.02, 0), (3.2, 0), (4.2, 0.6), (r, d["wall_from"]), (r, d["wall_from"] + 0.3), (r, cut - 0.1), (r, cut)]
+    _lathe("Stand", (0, 0, 0), [*base, *reversed([(rr - wall, z + wall) for rr, z in base])], pet)
     _lathe("Stand edge tape", (0, 0, 0), [(r + 0.02, cut - d["edge_tape"]), (r + 0.02, cut)], tape)
     origin = (0, 0, cut + d["sheet"])
-    outer = _outer(d)
+    # Rings close to a rim keep the smooth shading of the wall straight, so parts behind it stay visible.
+    outer = [(r, 0), (r, 0.1), *_outer(d)[1:]]
     _lathe("Kept top", origin, [*outer, *reversed([(rr - wall, z) for rr, z in outer])], pet)
     _lathe("Top edge tape", origin, [(r - wall - 0.02, 0), (r - wall - 0.02, d["edge_tape"])], tape)
     check = mesh_bounds(bpy.data.objects["Kept top"])[2]
@@ -192,10 +208,10 @@ def _sheet(d, origin, tape):
     bpy.context.object.data.materials.append(rubber)
 
 
-def _straw_and_balloon(d, origin, end, kept):
+def _straw_and_balloon(d, origin, end, kept, tape):
     """Seal the straw in the neck with plasticine and hang the limp balloon from its lower end."""
     x, y, z = origin
-    straw = material("Blue straw", (0.04, 0.33, 0.75), (20, 20, 20), 0.004, 0.3)
+    straw = material("Teal straw", (0.02, 0.3, 0.28), (20, 20, 20), 0.004, 0.3)
     beveled_cylinder("Straw", (x, y, z + end + d["straw_length"] / 2), d["straw_radius"], d["straw_length"], straw)
     clay = material("Brown plasticine", (0.42, 0.24, 0.12), (6, 6, 6), 0.02, 0.7)
     plug = [(d["mouth_radius"], kept - d["plug"]), (d["mouth_radius"], kept), *[(d["bead"][0], kept)]]
@@ -205,11 +221,12 @@ def _straw_and_balloon(d, origin, end, kept):
     beveled_cylinder(
         "Balloon neck", (x, y, z + end + d["neck_overlap"] / 2), d["balloon_neck"], d["neck_overlap"], rubber
     )
+    beveled_cylinder("Join tape", (x, y, z + end + 1.2), d["balloon_neck"] + 0.08, 1.6, tape)
     body = d["balloon_length"] - d["neck_overlap"]
     bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=1, location=(x, y, z + end - body / 2))
     limp = bpy.context.object
     limp.name = "Limp balloon"
-    limp.scale = (d["balloon_width"] / 2, d["balloon_width"] / 5, body / 2)
+    limp.scale = (d["balloon_thickness"] / 2, d["balloon_width"] / 2, body / 2)
     limp.data.materials.append(rubber)
     for face in limp.data.polygons:
         face.use_smooth = True
@@ -226,9 +243,17 @@ def _scales(d, origin, marks, tape):
     strip = box("Pull strip", (cx, cy, z + d["strip_above"] - length / 2), (width, 0.03, length), paper, 0.01)
     strip.rotation_euler = (0, 0, angle)
     for mark in marks:
-        tick = box("Pull mark", (cx - 0.03 * sin(angle), cy, z + mark), (width * 0.7, 0.02, 0.12), ink, 0)
+        tick = box(
+            "Pull mark", (cx + 0.02 * sin(angle), cy - 0.02 * cos(angle), z + mark), (width * 0.7, 0.02, 0.12), ink, 0
+        )
         tick.rotation_euler = (0, 0, angle)
-    held = box("Strip tape", (cx, cy - 0.03, z + d["strip_above"] - 1.5), (width + 1, 0.03, 2), tape, 0.01)
+    held = box(
+        "Strip tape",
+        (cx + 0.03 * sin(angle), cy - 0.03 * cos(angle), z + d["strip_above"] - 1.5),
+        (width + 1, 0.03, 2),
+        tape,
+        0.01,
+    )
     held.rotation_euler = (0, 0, angle)
     length, height, depth = d["ruler"]
     front = y - d["bottle_radius"] - depth / 2 - 0.02
@@ -239,7 +264,21 @@ def _scales(d, origin, marks, tape):
         tall = 0.9 if cm % 5 else 1.4
         top = z + d["ruler_height"] + height / 2 - tall / 2
         box("Ruler tick", (x - length / 2 + cm, front - depth / 2 - 0.01, top), (0.06, 0.02, tall), ink, 0)
-    box("Ruler tape", (x + 0.5, front - depth / 2 - 0.03, z + d["ruler_height"]), (1.2, 0.03, 4.5), tape, 0.01)
+    offset, wide, long = d["ruler_tape"]
+    face, wall = front - depth / 2 - 0.03, y - sqrt(d["bottle_radius"] ** 2 - offset**2) - 0.05
+    rise = (long - height) / 2
+    for side in (-offset, offset):
+        box("Ruler tape", (x + side, face, z + d["ruler_height"]), (wide, 0.03, height), tape, 0.01)
+        for end in (-1, 1):
+            centre = z + d["ruler_height"] + end * (height + rise) / 2
+            flap = box(
+                "Ruler tape end",
+                (x + side, (face + wall) / 2, centre),
+                (wide, 0.03, hypot(rise, wall - face)),
+                tape,
+                0.01,
+            )
+            flap.rotation_euler = (-end * atan2(wall - face, rise), 0, 0)
 
 
 def assemble() -> None:
@@ -247,12 +286,13 @@ def assemble() -> None:
     d = dimensions()
     kept = _check_cut(d)
     end = _check_seal(d, kept)
+    _check_upside_down(d, kept)
     radius = _check_sheet(d, kept)
     _check_balloon(d, end, radius)
     marks = _check_strip(d)
     origin, tape = _stand_and_top(d, kept)
     _sheet(d, origin, tape)
-    _straw_and_balloon(d, origin, end, kept)
+    _straw_and_balloon(d, origin, end, kept, tape)
     _scales(d, origin, marks, tape)
     kitchen_table(50, 36, material("Pale linen mat", (0.86, 0.83, 0.74), (18, 18, 18), 0.004))
     light((-60, -90, 110), (0, 0, 16), 60000, 70)

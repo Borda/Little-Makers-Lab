@@ -1,17 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="106" viewBox="0 0 400 106">
-  <!-- One turn of each rim laid straight. The blue brackets repeat its diameter. -->
-  <g stroke="#153449" stroke-width="2">
-    <circle cx="25" cy="13" r="10" fill="#3AC8A6"/>
-    <circle cx="25" cy="45" r="14" fill="#FF8745"/>
-    <circle cx="25" cy="84" r="18" fill="#65ADEA"/>
-    <path d="M15 13h20M11 45h28M7 84h36" fill="none"/>
-    <path d="M60 8h327v10H60ZM60 40h327v10H60ZM60 79h327v10H60Z" fill="#FFFAEF"/>
-    <path d="M60 8h173v10H60ZM60 40h242v10H60ZM60 79h311v10H60Z" fill="#FFE275"/>
-    <path d="M233 4v18M302 36v18M371 75v18" stroke-width="4"/>
-  </g>
-  <g stroke="#1C62A4" stroke-width="3" fill="none">
-    <path d="M60 22v5h165v-5M115 22v5M170 22v5"/>
-    <path d="M60 54v5h231v-5M137 54v5M214 54v5"/>
-    <path d="M60 93v5h297v-5M159 93v5M258 93v5"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 84" stroke-linecap="round" stroke-linejoin="round">
+  <title>Each strip holds three lid widths and a small rest</title>
+  <circle cx="27" cy="10" r="9.5" fill="#3AC8A6" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M17.5 10h19.0" fill="none" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="62" y="3" width="55" height="14" rx="0" fill="#FFE275" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="117" y="3" width="55" height="14" rx="0" fill="#FFF6D0" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="172" y="3" width="55" height="14" rx="0" fill="#FFE275" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="227" y="3" width="7.8" height="14" rx="0" fill="#0F766E" stroke="#0B5A55" stroke-width="2"/>
+  <circle cx="27" cy="34" r="13.3" fill="#FF8745" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M13.700000000000001 34h26.599999999999998" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="62" y="27" width="77" height="14" rx="0" fill="#FFE275" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="139" y="27" width="77" height="14" rx="0" fill="#FFF6D0" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="216" y="27" width="77" height="14" rx="0" fill="#FFE275" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="293" y="27" width="10.9" height="14" rx="0" fill="#0F766E" stroke="#0B5A55" stroke-width="2"/>
+  <circle cx="27" cy="64" r="17.1" fill="#65ADEA" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M9.900000000000002 64h34.199999999999996" fill="none" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="62" y="57" width="99" height="14" rx="0" fill="#FFE275" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="161" y="57" width="99" height="14" rx="0" fill="#FFF6D0" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="260" y="57" width="99" height="14" rx="0" fill="#FFE275" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="359" y="57" width="14" height="14" rx="0" fill="#0F766E" stroke="#0B5A55" stroke-width="2"/>
 </svg>

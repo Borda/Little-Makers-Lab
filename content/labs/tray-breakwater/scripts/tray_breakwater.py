@@ -44,7 +44,7 @@ def _check_fit(walls, tray, source_x, clearance, level, block_edge):
     if min(clearance, abs(source_x) - block_edge / 2) <= 0:
         raise ValueError("Keep the ruler inside the walls but clear of the clay")
     print(
-        f"Openings {narrow:g} and {wide:g} cm; ruler {abs(source_x):g} cm before the wall, side clearance {clearance:g} cm"
+        f"Openings {narrow:g} and {wide:g} cm; ruler {abs(source_x) - block_edge / 2:g} cm before the wall, side clearance {clearance:g} cm"
     )
 
 
@@ -70,7 +70,14 @@ def assemble() -> None:
         ]
         for s in (-1, 1)
     ]
-    source_x = -d["ruler_offset"]
+    source_x = -d["ruler_offset"] - edge / 2
+    mark = d["mark_radius"]
+    for side in (-1, 1):
+        centre = (source_x, side * (width / 2 + lip / 2), base + rise + mark * 0.75)
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=mark, location=centre)
+        bpy.context.object.name = "Clay mark"
+        bpy.context.object.data.materials.append(clay)
+        bpy.ops.object.shade_smooth()
     ruler_length, ruler_width, thickness = d["ruler_length"], d["ruler_width"], d["ruler_thickness"]
     level = base + depth
     if rise <= depth or ruler_width >= 2 * (length / 2 - abs(source_x)):

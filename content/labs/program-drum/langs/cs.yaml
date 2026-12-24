@@ -1,28 +1,31 @@
 title: Programový váleček
-question: 🔮 Odhadni – V jakém pořadí zvedne robot ruce A a B?
+question: 🔮 Odhadni – Jak kousky brčka na válečku změní robotův pozdrav?
 materials:
-  - item: 📦 Otevřená krabice
-    detail: 15 × 10 × 10 cm
-  - item: 🧻 Rulička, 🪵 špejle 20 cm, 🥤 3 brčka
-  - item: 📦 Karton, 📄 papír 14 × 10 cm, 🟨 páska
+  - item: 📦 Krabice 15 × 10 × 10 cm
+    detail: bez přední stěny
+  - item: 🧻 Rulička 10 cm, 🪵 špejle 20 cm
+  - item: 🥤 3 rovná brčka
+    detail: 20 cm, široká 7 mm
+  - item: 📦 Tenký karton A4, 📄 2 papíry A4
 tools:
-  - item: 📏 Pravítko, ✂️ nůžky, 🖊️ fix
-  - item: 🧑 Šídlo pro dospělého
-  - item: 🍽️ Krabička od 10 vajec
-    detail: volitelně
+  - item: 📏 Pravítko, ✂️ nůžky, 🟨 papírová páska
+  - item: ✏️ Tužka, 🖊️ fix
+  - item: 🪛 Šídlo pro dospělého
+  - item: 📦 Krabička od 10 vajec
+    detail: na hru navíc
 steps:
-  - 🛠️ Postav robota podle obrázků. 🧑 Otvory dělá dospělý. Leží obě brčka na válečku?
-  - ✂️ Ze třetího brčka ustřihni 3 kousky po 2 cm. To jsou výstupky.
-  - "🟨 Přilep 2 výstupky pro program 1. Zapiš tip na pořadí rukou. Vyber svůj pozdrav."
-  - 🔄 Šipku knoflíku dej k tečce. Otoč jednou dokola, vršek válečku jde k tobě. Zapiš pořadí. Přelep na program 2 a 3.
+  - 🛠️ Postav robota podle 14 obrázků. 🧑 Díry propíchne dospělý.
+  - "🔮 Do tabulky zapiš tip pro programy 1, 2 i 3: v jakém pořadí se zvednou ruce?"
+  - 🔄 Začni programem 1. Natoč šipku k tečce. Přidrž krabici a pomalu otoč knoflíkem jednou dokola po směru hodinových ručiček. Zapiš pořadí rukou.
+  - 🟨 Přelep výstupky na program 2, vrať šipku k tečce, otoč a zapiš. Pak zkus program 3.
 rows: [Program, Můj tip, Pořadí rukou]
 variants: ["1", "2", "3"]
-reason: Výstupek nadzvedne brčko, jen když pod ním projede. Ruce se proto zvednou v tom pořadí, v jakém výstupky stojí dokola válečku. Vyšel ti tip? Stejně váleček v hracím strojku drnká tóny.
-help: Šídlem dělejte otvory jen vy. Zastřihněte hrot špejle. Kousky brčka mimo batolata. Použijte čistou, suchou krabičku od vajec.
+reason: Výstupek nadzvedne brčko, jen když pod ním projíždí. Nejdřív přijede řádek 1, pak 2, 3 a 4, a proto se ruce zvedají v pořadí řádků. Vyšel ti tip? Tak hrají i kolíčky na válečku hracího strojku.
+help: Připravte krabici bez chlopní a špejli bez hrotu. Díry propichujete jen vy. Kousky brčka nedávejte dětem do 3 let.
 challenges:
-  - "Zvedni ruku zároveň s robotem."
-  - "Který výstupek změnil místo?"
-  - "Tipni A, B, A se třetím výstupkem. Otoč od tečky, původní dva nech."
+  teen: Vrať program 1 a šipku k tečce. Kam přilepíš třetí výstupek, aby robot zvedl A, B, A? Tipni políčko a vyzkoušej.
+easier: Mladší pomocník zavolá „teď“, když se zvedne ruka A.
+next: Teď napiš tanec, který se opakuje jako váleček.
 how: 🛠️ Postav robota
 why: 💡 Pochop program
 test: 🧪 Vyzkoušej tři programy
@@ -30,69 +33,64 @@ improve: 🚀 Vylepši program
 gap: Kousek brčka měří
 craft_link: Krabička
 craft_title: Program v krabičce od vajec
-craft_hint: Použij hotového robota. Dospělý zastřihne špejli a udělá otvory. Zmačkej měkký papír do 3 kuliček podle kruhu. Přidrž čistou krabičku od 10 vajec. Popiš ji. Vlož kuličky. Tipni pořadí rukou. Přelep výstupky na válečku podle řádků 1–4. Otoč od tečky.
+craft_hint: Zmačkej ze starého papíru 3 kuličky velké jako kruh. Na čistou krabičku od 10 vajec napiš A, B a čísla 1–5. Kamarád dá 2 kuličky do řádků 1–4, třetí odloží do řádku 5. Přelep výstupky na stejná políčka válečku. Tipni pořadí rukou a otoč od tečky.
 construction:
   - [
-      "Změř ruličku",
-      "Vyber ruličku dlouhou 10 cm a širokou asi 4,5 cm. Postav ji na karton. Dvakrát ji obkresli. Vystřihni obě kolečka. Zakryjí přesně konce ruličky?",
+      "Vystřihni kolečka a knoflík",
+      "Postav ruličku na tenký karton a obkresli ji. Totéž udělej ještě jednou. Vystřihni obě kolečka, široká asi 45 mm. Na knoflík vystřihni čtverec 5 × 5 cm.",
     ]
   - [
       "Najdi středy",
-      "Přes nejširší místo kolečka narýsuj čáru. V půlce udělej křížek. Totéž udělej na druhém kolečku. 🧑 Dospělý zastřihne hrot špejle a propíchne oba středy. Špejle má sedět těsně.",
+      "Přelož kolečko napůl a přejeď ohyb prstem. Rozlož ho a přelož napříč. Ohyby se kříží ve středu. Totéž udělej s druhým kolečkem. Na knoflíku spoj podle pravítka protější rohy dvěma čarami.",
     ]
   - [
-      "Rozděl papír",
-      "Polož papír 14 × 10 cm krátkou stranou k sobě. Přelož ho shora dolů napůl a ještě jednou napůl. Rozlož ho. Přelož ho zleva doprava. Rozlož papír. Vlevo označ A, vpravo B. Jen na papíru pro váleček čísluj řádky odspodu nahoru. Dole je 1, nahoře 4.",
+      "Vystřihni hlavu",
+      "Vystřihni z kartonu obdélník 15 × 9 cm. Vyznač střed dolní delší hrany. Od něj odměř 3 cm na obě strany. Kolem každé značky vystřihni zdola zářez široký 1 cm a vysoký 4 cm.",
+    ]
+  - [
+      "Označ krabici",
+      "Postav krabici na stěnu 15 × 10 cm, otevřenou stranou směrem k tobě. Na obou bocích udělej tečku 5 cm od otevřené strany a 45 mm nad stolem. Vzadu udělej dvě tečky 7 cm nad stolem, každou 3 cm od svislého středu.",
+    ]
+  - [
+      "Nech propíchnout díry",
+      "🧑 Dospělý propíchne středy koleček a knoflíku na 3 mm, boky krabice na 5 mm a zadní stěnu na 9 mm. Velké díry rozšíří tužkou. Potom zkus ty: v bocích se špejle volně točí, v kolečkách drží těsně. Brčko zadní dírou volně projde.",
+    ]
+  - [
+      "Připrav list programu",
+      "Vystřihni papír 14 cm vysoký a 10 cm široký. Přelož ho dvakrát shora dolů a rozlož. Pak ho přelož jednou na šířku a rozlož. Vzniklo 8 políček. Do levých horních rohů napiš fixem A1 až B4 podle obrázku.",
     ]
   - [
       "Oviň ruličku",
-      "Přilep kolečka na konce ruličky. Papír obtoč čísly ven. Přilep šev mezi řádky 4 a 1. Když položíš ruličku švem nahoru a řádkem 1 dozadu, musí být A vlevo a B vpravo.",
+      "Přilep páskou kolečka na oba konce ruličky. Oviň kolem ní list písmem ven. Řádek 1 se setká s řádkem 4. Mezi nimi může zůstat malá mezera. Přilep šev dvěma kousky pásky.",
     ]
   - [
-      "Označ oba boky",
-      "Otoč krabici otevřenou stranou k sobě. Na každém boku označ bod 5 cm nade dnem a 5 cm od přední hrany. 🧑 Dospělý udělá v obou bodech otvory široké 5 mm. Špejle se v nich má volně točit.",
+      "Prostrč špejli",
+      "Drž váleček v krabici tak, že A je vlevo, B vpravo a písmo není vzhůru nohama. Prostrč špejli bokem u B, oběma kolečky a druhým bokem ven. U A nech vyčnívat 15 mm.",
     ]
   - [
-      "Prostrč osu",
-      "Přidrž váleček mezi boky. Zprava zasuň špejli dlouhou 20 cm do otvoru. Veď ji oběma kolečky a druhým bokem ven. Vlevo nech vyčnívat 1,5 cm. Vpravo zbývá místo na knoflík.",
+      "Zajisti váleček",
+      "Posuň váleček doprostřed krabice. Přilep obě kolečka páskou ke špejli. Venku u A přehni přes špejli kousek pásky jako praporek, 5 mm od krabice. Špejle teď nevyklouzne.",
     ]
   - [
-      "Upevni váleček",
-      "Vycentruj váleček mezi boky. Páskou spoj každé kolečko se špejlí. Vystřihni knoflík z kartonu o průměru 6 cm. 🧑 Dospělý propíchne střed. Nasuň knoflík zprava. Od boku nech mezeru 1 cm.",
+      "Přilep knoflík",
+      "Natoč váleček: šev je nahoře, řádek 1 hned pod ním směrem k tobě. Drž ho a navleč knoflík na špejli u B, 5 mm od krabice. Přilep ho. Nakresli na něj šipku vzhůru a nad ni na krabici tečku. Zelená šipka ukazuje, kam budeš knoflíkem točit při pokusu.",
     ]
   - [
-      "Označ start",
-      "Natoč šev nahoru, řádek 1 hned za něj dozadu. Přilep knoflík k ose. Nakresli na něj šipku vzhůru a nad ni na krabici tečku. Otoč od tečky k tečce. 💡 Drhne? Zkontroluj mezery na obou koncích válečku i u knoflíku.",
+      "Přilep hlavu",
+      "Nakresli na kartu nad zářezy obličej. Přilož ji ke krabici zepředu. Horní konce zářezů jsou stejně vysoko jako strop krabice. Přilep kartu zezadu ke stropu páskou po celé šířce.",
     ]
   - [
-      "Vystřihni zářezy",
-      "Polož kartu 15 × 9 cm na šířku. Vyznač střed spodní hrany. Od něj odměř 3 cm doleva i doprava. Kolem každé značky vystřihni zdola zářez široký 1 cm a vysoký 4 cm. Mezi středy je 6 cm.",
+      "Vyrob ruce",
+      "Vystřihni z papíru dvě ruce vysoké 4 cm. Napiš na ně A a B. Každou přilep na konec jednoho brčka. Na druhém konci přehni přes brčko praporek z pásky, 15 mm od kraje.",
     ]
   - [
-      "Přidej hruď",
-      "Na horní část karty nakresli obličej. Přilep kartu na přední hranu stropu krabice. Nech ji viset 3,5 cm pod strop. Oba zářezy zůstávají dole otevřené.",
+      "Vlož ruce do robota",
+      "Prostrč brčko A zepředu zářezem nad A, přes váleček a zadní dírou ven, až se praporek opře o stěnu. Vzadu přidej druhý praporek. Totéž udělej s brčkem B. 💡 Zvedni a pusť každou ruku. Brčko má spadnout zpátky na váleček.",
     ]
   - [
-      "Najdi místa pro brčka",
-      "Na zadní stěně vyznač dva body 7,5 cm nade dnem, každý 3 cm od středu na jinou stranu. 🧑 Dospělý udělá otvory široké 9 mm. Podívej se zezadu. Každý otvor leží přímo za jedním zářezem.",
+      "Nalep program 1",
+      "Ze třetího brčka ustřihni 3 výstupky po 2 cm. Jeden schovej na úkol 🚀. Otáčej knoflíkem, až uvidíš A1. Přilep výstupek doprostřed políčka, podél válečku a přesně pod brčko. Druhý přilep stejně na B3.",
     ]
-  - [
-      "Zasuň páčky",
-      "Zezadu prostrč brčko dlouhé 20 cm otvorem. Veď ho přes váleček ven zářezem. Vzadu nech 1 cm. Zopakuj to s druhým brčkem. 💡 Brčko visí ve vzduchu? Zkontroluj, zda se nezachytilo o kartu.",
-    ]
-  - [
-      "Přilep ruce",
-      "Otoč robota obličejem k sobě. Na přední konce brček přilep papírové ruce A vlevo a B vpravo. Zvedni a pusť každou zvlášť. Obě brčka mají dosednout na váleček.",
-    ]
-  - [
-      "Nastříhej výstupky",
-      "Na třetím brčku vyznač tři úseky po 2 cm. Odstřihni je. Polož je vedle sebe. Jsou stejně dlouhé? Dva použij hned. Třetí schovej na vlastní program mimo dosah malých dětí.",
-    ]
-  - [
-      "Nastav první program",
-      "V přehledu čti řádky shora dolů. Na válečku hledej stejná čísla. Pootoč knoflíkem, až uvidíš A1. Doprostřed políčka přilep výstupek rovnoběžně se špejlí. Druhý přilep stejně na B3. Vrať šipku k tečce. Tipni pořadí rukou.",
-    ]
-  - [
-      "Změň pozdrav",
-      "Otoč od tečky k tečce vrškem válečku k sobě. Zapiš pořadí. Přesuň výstupky na B2 a A3. Potom zkus A2 a B2. Začni vždy u tečky. 💡 Ruka se nezvedá? Zastav. Srovnej výstupek pod brčko a zopakuj stejný program.",
-    ]
+checks:
+  - ["Ruka se nezvedne", "Výstupek leží vedle brčka. Odlep ho a přilep doprostřed políčka, přímo pod brčko."]
+  - ["Váleček drhne o bok", "Odlep pásku na kolečkách. Posuň váleček doprostřed krabice a znovu ho přilep ke špejli."]

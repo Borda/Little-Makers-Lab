@@ -6,8 +6,14 @@ hole_height: 10
 hole_diameter: 0.2
 gap: 15
 heights: [5, 10, 15]
+# Example of a height the child chooses for the last challenge.
 extra_height: 12
-# Example handheld torch and ruler.
-torch_radius: 1.6
-torch_length: 12
-ruler_height: 20
+# Example torch with a wide head and a slimmer handle that lies on the books.
+torch_radius: 3
+handle_radius: 1.4
+torch_length: 9
+head_length: 4
+# Thickness of each book from the table up. Two, four and six books give the three heights.
+books: [1.8, 1.8, 2.5, 2.5, 2.5, 2.5]
+book_size: [12, 13]
+ruler_length: 20

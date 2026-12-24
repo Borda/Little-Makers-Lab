@@ -1,50 +1,69 @@
 title: Obloukový most s táhlem
-question: 🔮 Odhadni – Jak se rozestoupí patky mostu pod stejnou kostkou, když uvolníš provázek?
+question: 🔮 Odhadni – Co udělají patky pod kostkou, když odlepíš provázek?
 materials:
   - item: 📦 Tenký karton
+    detail: 26 × 6 cm
     alternative: krabice od cereálií
   - item: 🧶 Provázek
-    detail: 24 cm
+    detail: 15 cm
   - item: 🟨 Papírová páska
 tools:
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
-  - item: ✂️ Nůžky
-  - item: 🧱 Lehká kostka
+  - item: 📏 Pravítko 30 cm, ✏️ tužka, ✂️ nůžky
+  - item: 🧱 2 stejné dřevěné kostky
+    detail: hrana 3 cm
   - item: 🟫 Hladká deska
-    detail: alespoň 30 × 15 cm
+    alternative: hladký stůl
 steps:
-  - 🧑 Slož oblouk podle obrázků. Přilep jej na posuvné patky.
-  - Srovnej patky ke značkám. Přilep provázek podle A. Tipni rozestup při zatížení.
-  - Dej kostku na střed. Změř mezeru mezi patkami. Sundej kostku.
-  - Odlep jeden konec provázku. Vrať patky ke značkám. Opakuj se stejnou kostkou.
-rows: [Táhlo, Na začátku (cm), S kostkou (cm)]
-variants: [Připojené, Volné, Opakování]
-reason: Oblouk pod kostkou tlačí patky od sebe. Provázek je táhne k sobě. Tak působí táhlo i u mostu přes řeku.
-help: Dohlédněte na střih. Zkoušejte na stole. Sundejte kostku, pokud se karton začne lámat.
+  - 🧑 Dospělý rozloží krabici. Vystřihni pás a narýsuj na něj 4 čáry. Všechny ohni na stejnou stranu.
+  - Postav most a srovnej patky ke značkám. Přilep na ně provázek, ať je rovný.
+  - Tipni si. Polož 🧱 kostku doprostřed. ✅ Změř vzdálenost patek a kostku sundej.
+  - Odlep jeden konec provázku. Vrať patky ke značkám. Polož stejnou kostku a měř znovu.
+rows: [Provázek, Tip (mm), Změřeno (mm)]
+variants: [Přilepený, Volný, Volný podruhé]
+reason: Kostka tlačí shora, a tak šikmé stěny rozhánějí patky od sebe. Napnutý provázek je drží. Když ho odlepíš, patky odjedou. Vyšel ti tip? Některé velké mosty mají táhlo. Najdeš takový?
+help: Krabici rozložte vy a dohlédněte na stříhání. Zkoušejte na stole. Když se karton začne lámat, kostku sundejte.
 challenges:
-  - Ohlas, když se provázek napne.
-  - O kolik se zvětší mezera bez táhla?
-  - Tipni mezeru s kostkou mimo střed. Nech táhlo. Vrať patky a měř.
+  child: Vyměň provázek za proužek papíru. O kolik mm se patky pohnou teď?
+  teen: Dej patky 12 cm od sebe a zkrať provázek. Co změní vyšší most?
+easier: Mladší pomocník pokládá kostku a hlásí, jestli se patky pohnuly.
+next: Provázek držel patky. Unese i celý most?
 how: 🛠️ Slož most
 why: 💡 Pochop táhlo
-test: 🧪 Změř rozestup
+test: 🧪 Změř vzdálenost patek
 improve: 🚀 Vylepši most
-gap: Počáteční mezera
+gap: Patky na začátku
 construction:
   - [
-      "Jeden pás a dvě patky",
-      "🧑 Vystřihni pás 24 × 5 cm a dvě patky 4 × 5 cm. Na pásu udělej čáry napříč ve vzdálenosti 2, 10, 14 a 22 cm od stejného konce. Vyznač střed pásu.",
+      "Narýsuj a vystřihni pás",
+      "🧑 Dospělý rozloží krabici na plocho. Na vnitřní stranu narýsuj pás 26 × 6 cm. Přilož pravítko nulou k levému kraji. Udělej tečky u 3, 10, 16 a 23 cm. Stejné tečky udělej i na druhém okraji. Spoj je čarami a pás vystřihni. Čtyři čáry uvnitř nestříhej, budou z nich ohyby.",
     ]
   - [
-      "Oblouk s patkami",
-      "Přehni obě čáry u středu dolů přes hranu pravítka. Krátké konce ohni ven do vodorovna. Každý konec přilep k patce shora. Přehyb srovnej s vnitřní hranou patky.",
+      "Ohni čtyři čáry",
+      "Přilož pravítko k čáře. Ohni karton nahoru přes hranu pravítka. Sundej pravítko, ohyb úplně přelož a přejeď nehtem. Pak ho povol. Stejně ohni další tři čáry. Všechny konce míří nahoru.",
     ]
   - [
-      "Provázek mezi patkami",
-      "Na hladké desce vyznač dvě značky 19 cm od sebe. Srovnej k nim vnitřní hrany patek. Přilep provázek doprostřed obou patek, aby byl rovný a patky nezačaly cestovat. Páska patří jen na patky.",
+      "Otoč most na nohy",
+      "Převrať složený pás čarami dolů. Krátké konce zahni dovnitř pod most a polož je na desku. To jsou patky. Leží obě celé na desce?",
     ]
   - [
-      "Stejná kostka, jiné spojení",
-      "Změř mezeru s kostkou uprostřed oblouku. Kostku sundej. Odlep konec provázku z jedné patky a polož ho mimo patky. Srovnej obě patky ke značkám a znovu polož kostku na střed. Změř mezeru. Zkus to před kamarádem znovu se stejným startem.",
+      "Srovnej patky ke značkám",
+      "Přilep před most dva kousky pásky. Udělej na nich značky 16 cm od sebe. Vnější ohyb každé patky posuň přesně ke značce. Páska nesmí být pod patkami.",
     ]
+  - [
+      "Přilep provázek",
+      "Ustřihni 15 cm provázku. Pod mostem ho veď od patky k patce. Jeden konec přilep shora na levou patku. Provázek vyrovnej a druhý konec přilep na pravou. Stojí patky pořád u značek? Leží provázek rovně?",
+    ]
+  - [
+      "Polož kostku a změř",
+      "Napiš si tip. Polož kostku doprostřed a pusť ji. Až se most uklidní, změř vzdálenost od vnějšího ohybu k vnějšímu ohybu. Zapiš ji v milimetrech. Kostku sundej.",
+    ]
+  - [
+      "Uvolni provázek a měř znovu",
+      "Odlep provázek z pravé patky a polož ho před most. Vrať patky ke značkám. Zopakuj krok 6 se stejnou kostkou. Pak to zkus ještě jednou před kamarádem. 💡 Nepohne se vůbec nic? Přelož ohyby znovu a přidej druhou kostku vedle první. Zopakuj oba pokusy.",
+    ]
+checks:
+  - [
+      "Provázek je prověšený",
+      "Sundej kostku. Vrať patky ke značkám. Odlep jeden konec, provázek vyrovnej a přilep ho znovu.",
+    ]
+  - ["Most se naklání", "Sundej kostku. Srovnej ohyby i patky. Pak polož kostku přesně doprostřed."]

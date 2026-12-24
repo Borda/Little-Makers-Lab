@@ -1,8 +1,10 @@
 # Centimetres. Drop profiles are illustrative, since actual droplets vary.
-paper: [12, 6, 0.02]
-plastic: [5, 3, 0.08]
-pencil: [12.5, 0.7]
-pencil_spacing: 2
-letter_spacing: 1
-letter_diameter: 0.21
-drops: [[0, 0], [0.26, 0.135], [0.34, 0.17]]
+paper: [10.5, 7.4, 0.02]
+plastic: [8, 5, 0.05]
+coin: [2.1, 0.2]
+coin_spacing: 5.6
+letter_spacing: 2
+letter_diameter: 0.2
+drops: [[0, 0], [0.3, 0.22], [0.39, 0.26]]
+cap: { diameter: 3, height: 1.5, wall: 0.15, water: 1.1 }
+cap_position: [7.1, 0.4]

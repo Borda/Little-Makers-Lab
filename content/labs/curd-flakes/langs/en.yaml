@@ -1,28 +1,53 @@
 title: Milk curds
-question: 🔮 Predict – Where will curds appear?
+question: 🔮 Predict – Which cups will leave curds in the sieve?
 materials:
-  - item: 🥛 90 ml whole milk
-  - item: 🍋 1½ tsp lemon juice
-    detail: pulp-free
-  - item: 💧 1½ tsp water
+  - item: 🥛 180 ml whole milk
+    detail: lukewarm, 60 ml more for a challenge
+  - item: 🍋 Juice of 1 lemon
+    detail: no pulp, in a mug
+  - item: 💧 2 tbsp water
+    detail: in a mug
 tools:
-  - item: 🥛 3 matching cups, 🥣 bowl, fine sieve
-  - item: 🥄 Measure and teaspoon, 🕒 timer, 🖊️ pencil
+  - item: 🥛 3 matching clear cups
+    detail: at least 100 ml
+  - item: 🥅 Bowl and fine sieve
+  - item: 🫗 Measuring jug, 🥄 teaspoon, 🕒 timer, 🖊️ marker
 steps:
-  - 🧑 At the table measure 30 ml of lukewarm milk into each of 3 open cups.
-  - Drip in 1 tsp water for A, ½ tsp each of water and juice for B, and 1 tsp juice for C.
-  - Stir each sample the same way. After 2 min pour it through a clean sieve into a bowl.
-  - Pick a sample to watch at the sieve. ✅ Record which samples left curds in the sieve. Did your prediction match?
-rows: [Sample, My prediction, Curds]
-variants: [A · No juice, B · ½ tsp, C · 1 tsp]
-reason: Lemon makes the milk more acidic. The acid sticks particles of the milk protein casein together into curds. Cottage cheese is made this way.
-help: Prepare the juice and lukewarm milk. Skip if sensitive to milk or lemon. No tasting. Stop and wipe up spills.
+  - 🧑 An adult prepared lukewarm milk and juice. Mark the cups A, B, C. Pour 60 ml of milk into each.
+  - Spoon in water, 2× in A, 1× in B. Then juice, 1× in B, 2× in C. Rinse the spoon.
+  - Stir A, B, C, 5× each. ⏳ Wait 2 min. No tasting.
+  - "Pour A through the sieve into the bowl. ✅ Draw a mark: none a ring, a few one dot, many three. Rinse the sieve. Repeat with B, then C."
+rows: [Cup, My guess, Curds]
+variants: [A · 2× water, B · water and juice, C · 2× juice]
+reason: Sour juice sticks tiny bits of milk protein together into curds. Big curds cannot pass through the sieve. Was your guess right? Cottage cheese is made this way. Find its lumps.
+help: Warm the milk to lukewarm only. Strain the juice. Skip if allergic to milk or lemon. Pour samples away. Wipe up spills.
 challenges:
-  - Find a flake. Call out which sample left it.
-  - How many samples left flakes?
-  - Guess the least juice to give flakes. Compare the 2 min records.
-how: 🛠️ Divide the milk
-why: 💡 Find out what acid does
-test: 🧪 Look in the sieve
+  child: Put the cups in order by their curds. Which left the most?
+  teen: Mix your own 2 teaspoons of water and juice. How little juice still makes curds?
+easier: A younger child watches the sieve and calls out the first curd.
+next: Can you shake butter out of milk fat?
+how: 🛠️ Prepare three cups
+why: 💡 Understand what juice does
+test: 🧪 Check the sieve
 improve: 🚀 Try another sample
-gap: Milk per sample
+gap: Milk in each cup
+construction:
+  - [
+      "Mark and pour",
+      "Write A, B and C on the cups with the 🖊️ marker. Pour 60 ml of lukewarm milk into each. No measuring jug? Put 4 tablespoons into each. Do they all hold the same?",
+    ]
+  - [
+      "Add two teaspoons",
+      "Take water first: two teaspoons into A, one into B. Then juice: one into B, two into C. Did each cup get two full teaspoons? Rinse the spoon.",
+    ]
+  - [
+      "Stir and wait",
+      "Stir A five times, then B and last C. Start the 🕒 timer. ⏳ Stop it after 2 min. Leave the cups alone until then. Do not taste anything.",
+    ]
+  - [
+      "Pour and rinse",
+      "Lay the sieve on the bowl. Slowly pour in all of cup A. How many curds stayed? Draw the mark: none has a ring, a few one dot, many three. Rinse the sieve under water. Only then pour B, and after another rinse C.",
+    ]
+checks:
+  - ["The sieve is empty every time", "The curds may be tiny. Prepare new samples and lay a clean cloth in the sieve."]
+  - ["A left curds too", "Juice may have got into A. Wash the cup, spoon and sieve and try A again."]

@@ -1,9 +1,10 @@
 # Centimetres. Natural pods vary in shape, size and number of seeds.
 pod_length: 8
-half_width: 0.89
-cup_depth: 0.56
+half_width: 0.78
+half_thickness: 0.56
 wall: 0.10
-half_spacing: 2.26
-pea_radius: 0.38
-pea_centres: [-2.7, -1.7, -0.6, 0.5, 1.6, 2.6]
-board: [11, 5.65, 0.24]
+pea_radius: 0.40
+pea_centres: [-2.7, -1.8, -0.9, 0, 0.9, 1.8, 2.7]
+end_pea_radius: 0.32
+pod_rows: [2.1, 0, -2.1]
+plate: [5.5, 7, 0.9]

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: grain-sieve
 views:
   preview: { position: [4, -26, 48], target: [0, 0, 0.3], scale: 41, size: [1440, 880] }
   lab: { position: [4, -31, 40], target: [0, 0, 0.3], scale: 43, size: [1440, 760] }
 minutes: 25
 age: 7–12
+next: soil-permeability
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 comparison: drawings/fractions.svg
 caption: 1 cm · 4 mm
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

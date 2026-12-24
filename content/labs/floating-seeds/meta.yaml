@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: floating-seeds
 views:
-  preview: { position: [1, -22, 52], target: [0, 0, 1], scale: 34, size: [1440, 880] }
-  lab: { position: [0, -25, 62], target: [0, 0, 1], scale: 33, size: [1440, 760] }
-minutes: 25
-age: 6–12
+  preview: { position: [1, -24, 52], target: [0, -2, 1], scale: 34, size: [1440, 880] }
+  lab: { position: [0, -27, 62], target: [0, -2, 1], scale: 33, size: [1440, 760] }
+minutes: 20
+age: 4–12
+next: bean-sprout-jar
 difficulty: easy
 verification: geometry
 layout: card

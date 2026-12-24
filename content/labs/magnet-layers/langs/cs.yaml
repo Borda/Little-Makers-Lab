@@ -2,29 +2,52 @@ title: Magnet a sponka
 question: 🔮 Odhadni – Přes kolik vrstev kartonu zvedneš sponku?
 materials:
   - item: 📦 Tenký karton
-    detail: 8 × 8 cm
-    alternative: krabička od čaje
-  - item: 📎 1 ocelová kancelářská sponka
+    detail: 16 × 12 cm
+    alternative: krabice od cereálií
+  - item: 📎 2 ocelové kancelářské sponky
     detail: 5 cm
 tools:
   - item: 🧲 1 běžný magnet na lednici
     detail: v pevném krytu, průměr 4 cm
   - item: 📏 Pravítko, ✏️ tužka a ✂️ nůžky
 steps:
-  - "🧑 Dospělý ověří kryt. ✂️ Vystřihni dva proužky 8 × 4 cm. Vyber vrstvy pro tipy ano/ne."
-  - Na dřevěném stole přilož magnet na střed sponky. Vždy stejnou stranou.
-  - Pomalu zvedni magnet. ⏳ Vydrží celá sponka 2 s ve vzduchu? Zapiš ano, nebo ne. Pokud ne, skonči.
-  - Polož sponku naplocho. Dej magnet doprostřed proužku. Polož proužek napříč přes sponku. Zvedni ho za oba konce vodorovně. Dívej se z boku pod proužek. Zapiš výsledek po 2 s. Zopakuj se dvěma proužky na sobě.
-rows: [Vrstvy, Můj tip, Výsledek]
-variants: [Bez kartonu, 1 proužek, 2 proužky]
-reason: Každý proužek oddálí magnet, takže sponku přitahuje slaběji. Stejně zvětší mezeru silný blok papírů pod magnetem na lednici.
+  - "🧑 Dospělý prohlédne kryt magnetu. ✂️ Vystřihni z kartonu šest proužků 8 × 4 cm."
+  - Polož jednu sponku na dřevěný stůl. Přilož na její střed magnet stranou, která drží na lednici. Zvedni ho o 5 cm. Visí sponka?
+  - Zapiš tip. Polož proužek napříč přes sponku a magnet nad její střed.
+  - Zvedni proužek za oba konce. ⏳ Počítej 2 s. Visí celá sponka? Polož vše, přidej pod magnet proužek a opakuj. Až sponka nevydrží, zapiš poslední počet, který ji udržel.
+rows: [Pokus, Můj tip, Nejvíc proužků]
+variants: [1. pokus, 2. pokus, 3. pokus]
+reason: Každý proužek oddálí magnet od sponky. Ten ji táhne slaběji, až ji neudrží. Vyšel ti tip? Magnet na lednici drží hůř i přes tlustý blok papírů.
 help: Dohlížejte na pokus doma. Žádné malé ani silné magnety. Praskl kryt? Skončete! Nic do úst! Při podezření na spolknutí magnetu hned k lékaři.
 challenges:
-  - "Ohlas zdvih nákladu."
-  - "Kolik vrstev prošlo?"
-  - "Tipni tři zdvihy. Stejná mezera i poloha, čekej 2 s."
+  child: Zvedej dvě sponky vedle sebe. O kolik proužků se liší výsledek, když visí obě?
+  teen: Obrať magnet vzhůru nohama. Tipni nový počet proužků a ověř ho.
+easier: Dej mezi magnet a sponku jen jeden proužek. Mladší kamarád hlásí, jestli visí.
+next: Magnet táhne přes mezeru. Dokáže to i hřeben?
 how: 🛠️ Připrav proužky a sponku
 why: 💡 Pochop sílu magnetu
-test: 🧪 Vyzkoušej tři možnosti
+test: 🧪 Vyzkoušej třikrát
 improve: 🚀 Vylepši pokus
 gap: Jeden proužek
+construction:
+  - [
+      "Narýsuj šest proužků",
+      "📏 Polož karton delší stranou směrem k tobě. Delší stranu rozděl na dvě části po 8 cm, kratší rozděl na tři části po 4 cm. Přidrž pravítko a narýsuj ✏️ čáry. Vidíš šest stejných polí? Rozstříhej je.",
+    ]
+  - [
+      "Polož proužek napříč",
+      "Polož 📎 sponku na stůl jedním koncem směrem k tobě. Polož přes ni jeden proužek. Vykukují zpod něj oba konce sponky? Magnet pak postav doprostřed proužku. Po obou stranách nech stejně místa pro prsty.",
+    ]
+  - [
+      "Přidej další proužek",
+      "Sundej magnet a polož ho vedle. Nový proužek dej přesně na první. Vrať magnet a zvedni všechny proužky najednou. Drží sponka i přes šest? Zapiš 6 a nastříhej další. Nový pokus začni zase s jedním proužkem.",
+    ]
+checks:
+  - [
+      Jeden konec sponky leží na stole,
+      "Takový zdvih neplatí. Polož vše na stůl. Dej střed magnetu nad střed sponky a zkus to znovu.",
+    ]
+  - [
+      Sponka zůstane ležet i bez proužku,
+      "Otoč magnet druhou stranou dolů. Pořád nic? Zkus jinou ocelovou sponku nebo jiný běžný magnet na lednici.",
+    ]

@@ -5,7 +5,7 @@ Scope: Work in centimetres. The open configuration uses an illustrated clearance
     the air path. The bulb is a static model and no airflow, lift or friction is simulated.
 Usage: Run make model air-cushion or make render air-cushion from the project root.
 Outputs: Log the measured disc diameter, inlet and outlet sizes, valve travel and tabletop clearance.
-    Keep the cap open in the saved Blender view.
+    Keep the cap closed in the saved Blender view, as at the start of the test.
 Failure: Raise an error before saving if a fitted neck blocks the outlet or the two valve positions do not fit.
 Used by: The shared Blender studio for the hovercraft lab opening and chapter preview.
 """
@@ -165,7 +165,7 @@ def assemble() -> None:
     mouth_top = max(v.z for v in mouth)
     if not (isclose(mouth_top, seat, abs_tol=0.00001) and mouth_floor < seat < mouth_floor + travel and travel < 0.80):
         raise ValueError("The movable lip must seal on the stem when shut and clear it when open.")
-    for lift, opened in ((0, 0), (d["illustrated_clearance"], travel)):
+    for lift, opened in ((d["illustrated_clearance"], travel), (0, 0)):
         for part in parts:
             part.location.z = lift
         spout.location.z = balloon.location.z = lift + opened
@@ -180,8 +180,6 @@ def assemble() -> None:
     )
 
     wood = material("Pale birch table", (0.69, 0.58, 0.43), (0.7, 7, 11), 0.014)
-    tape = material("Sea blue start tape", (0.08, 0.28, 0.48), (9, 9, 9), 0.006)
     box("Background table", (0, 0, -1), (125, 150, 2), wood, 0.18)
-    box("Start tape", (0, 7.3, 0.008), (24, 0.75, 0.016), tape, 0.007)
     light((-20, -27, 38), (0, 0, 7), 12900, 25)
     light((17, 15, 30), (0, 0, 7), 9800, 20)

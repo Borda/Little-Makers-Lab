@@ -1,25 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" role="img">
-<title>Positions of the eye, window, glass, and arrow</title>
-
-<path d="M12 85h326" stroke="#9eafb2" stroke-width="3"/>
-<g transform="translate(15 44) scale(1.35)"><path d="M0 0q8-11 17 0Q8 11 0 0z" fill="#fff" stroke="#234f6a" stroke-width="2"/><circle cx="10" cy="0" r="3" fill="#234f6a"/></g>
-<g transform="translate(69 44) scale(1.05)">
-<path d="M-22 26v-51h44v51l-15 10h-44zM-4-4v8h8v-8z" fill="#e1ae62" fill-rule="evenodd" stroke="#8c6433" stroke-width="2"/>
-<path d="M-22 26h44" stroke="#a67944" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>From above: light from both ends of the arrow bends in the water and crosses on its way to the eye</title>
+  <rect x="0" y="0" width="380" height="104" rx="6" fill="#E6F4F3"/>
+  <circle cx="225.3" cy="52" r="32.9" fill="#9FD4F0" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M42.0 52.0L195.7 37.7L256.3 40.8L352.2 60.0" fill="none" stroke="#C2410C" stroke-width="2.8"/>
+  <circle cx="352.2" cy="59.987" r="4.6" fill="#C2410C"/>
+  <path d="M149.6 41.98L140.4 42.84M148.2 47.21L140.4 42.84L147.3 37.09" fill="none" stroke="#C2410C" stroke-width="2.8"/>
+  <path d="M42.0 52.0L195.7 66.3L256.3 63.2L352.2 44.0" fill="none" stroke="#5A3A94" stroke-width="2.8"/>
+  <circle cx="352.2" cy="44.013" r="4.6" fill="#5A3A94"/>
+  <path d="M149.6 62.02L140.4 61.16M147.3 66.91L140.4 61.16L148.2 56.79" fill="none" stroke="#5A3A94" stroke-width="2.8"/>
+  <path d="M352.2 14.4V89.6" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M371.2 67.04L371.2 36.96M365 46.04L371.2 36.96L377.4 46.04" fill="none" stroke="#1F4E86" stroke-width="5"/>
+  <g data-symbol="sections/observe" transform="translate(24 52) scale(0.62 0.62)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
 </g>
-<g transform="translate(179 44) scale(1.13)">
-<path d="M-19-28v50c0 11 38 11 38 0v-50z" fill="#e0f0f3" fill-opacity=".72" stroke="#477889" stroke-width="2"/>
-<ellipse cx="0" cy="-28" rx="19" ry="5" fill="#f3fbfc" fill-opacity=".8" stroke="#477889" stroke-width="2"/>
-
-<path d="M-17-12v33q17 8 34 0v-33z" fill="#87cfe3" fill-opacity=".77"/>
-<ellipse cx="0" cy="-12" rx="17" ry="4" fill="#a5daea" stroke="#4b9eb4" stroke-width="1.5"/>
 </g>
-<g transform="translate(286 44) scale(1.05)"><path d="M-22 26v-51h44v51l16 10H-7z" fill="#fffdf3" stroke="#667b87" stroke-width="2"/>
-<path d="M-22 26h44" stroke="#a8b7b7" stroke-width="2"/>
-<path d="M-15-2H5v-6L17 0 5 8V2h-20z" fill="#234f6a"/></g>
-<path d="M39 44H286" fill="none" stroke="#367997" stroke-width="2" stroke-dasharray="7 5"/>
-<path d="M207 86h103m-79-2v7m31-7v7m31-7v7" stroke="#234f6a" stroke-width="2"/>
-<path d="M69 94h86m-86-5v10m86-10v10" stroke="#234f6a" stroke-width="2"/>
-<text x="112" y="82" font-family="Noto Sans" font-size="22" font-weight="700" text-anchor="middle" fill="#234f6a">35 cm</text>
-
+<!-- end sections/observe -->
+  </g>
 </svg>

@@ -1,27 +1,31 @@
 title: Plovoucí semena
-question: 🔮 Odhadni – Která semena plavou?
+question: 🔮 Odhadni – Která semena vyplavou, když je potopíš?
 materials:
-  - item: 🪴 Suchá celá semena
+  - item: 🪴 Suchá celá nepražená semena
     detail: 5 dýňových se slupkou, 5 čoček a 5 hrachů
   - item: 💧 Voda z kohoutku
 tools:
   - item: 🥣 3 stejné průhledné misky
-  - item: 📏 Pravítko, ⏳ minutka a ✏️ tužka
+    detail: výška od 4 cm
+  - item: 🫗 Odměrka a 📏 pravítko
+  - item: 🕒 Minutka a ✏️ tužka
 steps:
-  - 🧑 Na stole nalij do misek po 2 cm vody. Zapiš tipy. Pojmenuj přístavy.
-  - Polož 5 semen dýně lehce na hladinu. Spusť minutku.
-  - ⏳ Po 5 min zapiš počet semen na hladině.
-  - ✅ Stejně vyzkoušej 5 čoček a 5 hrachů. Na každý druh použij vlastní misku.
+  - 🧑 Dospělý postaví pravítko k misce. Nalij do každé misky 2 cm vody.
+  - Před každou misku polož 5 semen jednoho druhu. Nejez je. Zapiš, kolik jich podle tebe vyplave.
+  - Vhoď semeno do jeho misky. Prstem ho zatlač až na dno a pusť. Stejně potop i ostatní.
+  - ⏳ Nastav minutku na 5 min. ✅ Potom spočítej semena na hladině a zapiš počet.
 rows: [Semena, Tip, Plave]
 variants: [Dýně, Čočka, Hrách]
-reason: Semeno plave, když je lehčí než stejný objem vody. Proud může unést plovoucí semeno od rostliny. Vyšel ti tip?
-help: Pomozte s vodou. Semena z kuchyně neochutnávejte. Při rozlití pokus zastavte a stůl utřete.
+reason: Která se vrátila nahoru? Voda tlačí semena vzhůru. Semeno lehčí než stejný objem vody vytlačí na hladinu, těžší klesne. Vyšel ti tip? Plovoucí semena může potok odnést od rostliny.
+help: Zůstaňte u pokusu, malé dítě se může semeny udusit. Rozlitou vodu utřete.
 challenges:
-  - Ohlas počet lodí na hladině.
-  - O kolik se liší největší a nejmenší počet?
-  - Tipni úbytek plavců téhož přístavu za 5 min. Ověř.
+  - Zatlač na dno 5 semen dýně naráz a pusť je. Co udělají?
+  - Počkej dalších 5 min. O kolik se počet na hladině změnil?
+  - Oloupej svá semena dýně. Kolik jich vyplave teď? Tipni a ověř.
+easier: Začni s jednou miskou a pěti semeny dýně. Čočku a hrách přidej později.
+next: Semena se namočila. Teď sleduj, co voda udělá s fazolí.
 how: 🛠️ Připrav misky
 why: 💡 Pochop plavbu
 test: 🧪 Spočítej, co plave
-improve: 🚀 Zkus delší čekání
-gap: Čas každé zkoušky
+improve: 🚀 Potop je znovu
+gap: Doba čekání

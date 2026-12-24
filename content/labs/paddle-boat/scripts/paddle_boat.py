@@ -56,6 +56,23 @@ def _basin(d, cx):
             box("Bathroom tile", (cx + x, y, -1.15), (19.8, 19.8, 0.3), tile, 0.07)
 
 
+def _eye(d, side, bottom, carton):
+    """Draw an eye near the bow so the child always sees which end is the front."""
+    length, width, _ = d["hull"]
+    from_bow, height, diameter = d["eye"]
+    dark = material("Dark marker", (0.02, 0.04, 0.07), (30, 30, 30), 0.001, 0.5)
+    for name, size, finish, lift in (
+        ("Eye outline", 1, dark, 0.02),
+        ("Eye", 0.84, carton, 0.03),
+        ("Pupil", 0.42, dark, 0.04),
+    ):
+        x = length / 2 - from_bow + (0.2 if name == "Pupil" else 0)
+        eye = beveled_cylinder(
+            name, (x, side * (width / 2 + lift / 2), bottom + height), size * diameter / 2, lift, finish
+        )
+        eye.rotation_euler.x = pi / 2
+
+
 def _hull(d, bottom, carton):
     """Build the open carton hull from its bottom and four thin walls."""
     length, width, height = d["hull"]
@@ -66,8 +83,25 @@ def _hull(d, bottom, carton):
         box("Carton side", (0, side * (width - t) / 2, bottom + height / 2), (length, t, height), carton, 0)
         box("Carton end", (side * (length - t) / 2, 0, bottom + height / 2), (t, width - 2 * t, height), carton, 0)
         box(
-            "Printed stripe", (0, side * (width / 2 + 0.006), bottom + 0.62 * height), (length - 1.2, 0.01, 1.4), ink, 0
+            "Printed stripe",
+            (-1.8, side * (width / 2 + 0.006), bottom + 0.66 * height),
+            (length - 4.7, 0.01, 1.2),
+            ink,
+            0,
         )
+        _eye(d, side, bottom, carton)
+    # The silvery lining makes the open top readable from above.
+    lining = material("Grey carton lining", (0.36, 0.39, 0.42), (20, 20, 20), 0.003, 0.4)
+    box("Lining on the bottom", (0, 0, bottom + t + 0.01), (length - 2 * t, width - 2 * t, 0.02), lining, 0)
+    for side in (-1, 1):
+        place = (0, side * (width / 2 - t - 0.01), bottom + height / 2)
+        box("Lining on a side", place, (length - 2 * t, 0.02, height - 0.1), lining, 0)
+        place = (side * (length / 2 - t - 0.01), 0, bottom + height / 2)
+        box("Lining on an end", place, (0.02, width - 2 * t, height - 0.1), lining, 0)
+    cap_width, cap_depth = d["cap"]
+    red = material("Red plastic cap", (0.72, 0.06, 0.04), (20, 20, 20), 0.002, 0.35)
+    centre = ((length + cap_depth) / 2, 0, bottom + 3.4)
+    beveled_cylinder("Screw cap on the bow", centre, cap_width / 2, cap_depth, red, horizontal=True)
 
 
 def _arms(d, bottom, axis_z):
@@ -136,7 +170,26 @@ def _paddle(d, centre, arm_y, stern, carton):
         f"Paddle {width:g} × {height:g} cm: stern gap {min(stern_gap):.2f} cm, skewer gap {min(arm_gap):.2f} cm, "
         f"lower blade {dip[0]:.2f} cm deep, {min(floor_gap):.2f} cm above the floor"
     )
+    small = d["small_paddle"][1] / 2
+    if d["water_depth"] - (centre[2] - small) < 1:
+        raise ValueError("The smaller paddle must still reach at least 1 cm into the water")
+    print(f"Smaller paddle: lower blade {d['water_depth'] - (centre[2] - small):.2f} cm deep")
     return paddle
+
+
+def _finish_paddle(d, centre, turn):
+    """Colour the upper half on both faces and tape the band to the middle line."""
+    width, height = d["paddle"]
+    orange = material("Orange marker", (0.93, 0.27, 0.04), (30, 30, 30), 0.002, 0.45)
+    tape = material("Yellow waterproof tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006, 0.4)
+    normal, up = Vector((cos(turn), 0, -sin(turn))), Vector((sin(turn), 0, cos(turn)))
+    face = d["paddle_thickness"] / 2
+    for side in (-1, 1):
+        middle = Vector(centre) + side * (face + 0.006) * normal + height / 4 * up
+        colour = box("Coloured half", middle, (0.01, width, height / 2), orange, 0)
+        over = Vector(centre) + side * (face + d["band_thickness"] + 0.03) * normal
+        strip = box("Tape over the band", over, (0.05, 3.2, 1.6), tape, 0.01)
+        colour.rotation_euler.y = strip.rotation_euler.y = turn
 
 
 def _strands(d, centre, span, turn):
@@ -170,6 +223,7 @@ def assemble() -> None:
     turn = radians(d["render_angle"])
     paddle.rotation_euler.y = turn
     _strands(d, centre, 2 * arm_y, turn)
+    _finish_paddle(d, centre, turn)
     cx = (axis_x - d["paddle"][1] / 2 + length / 2) / 2
     if d["basin"][0] / 2 < length / 2 - cx + 10:
         raise ValueError("Leave water ahead of and behind the boat")

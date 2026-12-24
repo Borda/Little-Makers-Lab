@@ -79,7 +79,7 @@ def assemble() -> None:
     d = dimensions()
     enamel = material("Ocean blue bowl", (0.008, 0.22, 0.39), (10, 10, 12), 0.006, 0.21)
     starch = material("Creamy white suspension", (0.93, 0.9, 0.81), (14, 14, 14), 0.004, 0.35)
-    wood = material("Maple spoon", (0.63, 0.33, 0.094), (13, 1, 13), 0.013, 0.41)
+    steel = material("Polished steel spoon", (0.62, 0.65, 0.68), (3, 3, 3), 0, 0.2)
     clay = material("Ochre tray", (0.63, 0.32, 0.13), (11, 6, 11), 0.006, 0.48)
     slate = material("Blue-grey counter", (0.29, 0.40, 0.41), (4, 4, 4), 0.008, 0.74)
 
@@ -101,10 +101,10 @@ def assemble() -> None:
         "Spoon cup",
         (6.6, -length / 2 + 2.4),
         [(0.65, 0), (1.32, 0.28), (1.20, 0.29), (0.58, 0.09)],
-        wood,
+        steel,
         (1, 1.72),
     )
-    handle = box("Spoon handle", (6.6, 1.44, 0.21), (0.78, length - 3.93, 0.42), wood, 0.19)
+    handle = box("Spoon handle", (6.6, 1.44, 0.21), (0.78, length - 3.93, 0.42), steel, 0.19)
     tray = box("Tray", (0, 0, -0.3), (*d["tray_size"], 0.6), clay, 0.22)
     box("Table", (0, 0, -1.1), (200, 200, 1), slate, 0.13)
     for position, power, size in [((-8, -15, 28), 5400, 19), ((14, 8, 24), 3900, 12)]:

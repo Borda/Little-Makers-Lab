@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: salt-saturation
 views:
-  preview: { position: [-2, -40, 23], target: [0, 0, 3.2], scale: 24, size: [1440, 880] }
-  lab: { position: [1, -40, 17], target: [0, 0, 3.2], scale: 24, size: [1440, 560] }
+  preview: { position: [3, -40, 25], target: [4.4, -0.6, 2.6], scale: 33, size: [1440, 880] }
+  lab: { position: [3, -40, 21], target: [4.4, -0.6, 2.6], scale: 32, size: [1440, 600] }
 minutes: 25
-age: 6–12
+age: 7–12
+next: sand-separation
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 15 / 30 / 45 ml
 comparison: drawings/doses.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -3,5 +3,5 @@ diameter: 12
 notch_depth: 2
 notch_width: 1.5
 paper_thickness: 0.01
-# Repeats around the centre after the 90°, 30° and 60° wedges. The last one stays in the render.
-sectors: [4, 12, 6]
+# Repeats around the centre in the flake folded to a half, a quarter and a sixth. The last one stays in the render.
+sectors: [2, 4, 6]

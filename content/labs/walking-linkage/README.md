@@ -1,19 +1,35 @@
 # 🦿 Walking linkage
 
-A cardboard leg joins a hand-cranked disc to a short or long strip on a fixed board. Eight dots through the toe hole show each path on squared paper. The child changes the strip only and compares the leftmost position and loop shape. Crank wiper measures the output angle of the rocker. Here the point that traces the result is on the leg joining the crank and rocker.
+A cardboard dinosaur leg joins a numbered disc to a strip on a fixed base. The numbers 1 to 8 stop at one drawn arrow, and a coloured pencil marks each stop through the toe hole on squared paper. The child then moves one pin from hole 7 to hole 9 of the strip and compares how close each path comes to the left edge of the paper. Hole 8 stays free for the challenge. Crank wiper measures the output angle of the rocker. Here the point that traces the result is on the leg joining the crank and rocker.
+
+## 🧩 Build choices
+
+- The template is glued onto the parts, so the child needs no compasses or protractor. The leg, strip and disc go on stiff card such as the back of a pad. The four 1.5 cm squares go on corrugated card about 3 mm thick and keep the layers apart.
+- Pins B and C enter from below and open on top of the leg. To change the hole, the child opens pin C on top, lifts the leg and swings the strip past the right edge of the base, where the pin comes out from below. The taped pins stay in place. Pins A and D enter from above, open under the base and are taped.
+- An adult only pierces the crosses. The child widens the holes with a pencil and does the rest.
+- The sheet keeps the measured sizes. A larger linkage has not been modelled, although squared A4 paper would leave room for one.
 
 ## 📐 Geometry
 
-The fixed pivots are 12 cm apart. The crank radius is 2 cm and the leg pivots are 10 cm apart. The rocker hole spacing is 7 or 9 cm. The model samples both complete rotations without changing assembly branch, checks same-layer part clearance and checks that the tracing hole stays clear of the board edges and other parts. The base, grid and marking angle stay fixed. The leftmost dots from the 45° samples are 5.25 cm and 3.97 cm from the left edge. Both minimum marking clearances are 1.40 cm. The sampled widths, 3.31 cm and 3.27 cm, are too close to distinguish with a typical ruler. A physical trial must check whether the split pins swing freely and a pencil tip reaches through the stacked cardboard.
+The base measures 20 × 15 cm and the fixed pins are 12 cm apart. The crank radius is 2 cm, the disc radius 3.8 cm and the leg pins are 10 cm apart. The strip has holes 7, 8 and 9 cm from its fixed pin. The model turns the crank through 361 positions for each hole without changing the assembly branch. It checks that the strip clears the disc, that the toe hole clears the disc, the strip and the edges of the base, and that the leg never hides the number at the arrow.
+
+| Hole | Nearest dot to the left edge (cm) | Path width (cm) | Mean tilt of the leg (degrees) |
+| ---- | --------------------------------- | --------------- | ------------------------------ |
+| 7    | 5.25                              | 3.31            | 34.8                           |
+| 8    | 4.61                              | 3.31            | 40.7                           |
+| 9    | 3.97                              | 3.27            | 46.7                           |
+
+The card around the toe hole stays at least 0.35 cm clear and the middle of each number clears the leg by 0.19 cm. The leg may touch the corner of number 2. The path widths are too close to tell apart with a ruler, so the child compares the nearest dots. A physical trial must check whether the pins turn freely, whether pin legs 2 cm long open flat on the leg and whether a pencil point reaches the paper about 8 mm below the top of the toe hole.
 
 ## 🔬 Checked science
 
 - A point on the moving coupler follows a path determined by the four-bar linkage geometry.[^1]
-- The link lengths enter the loop position equations. Changing the rocker length changes the output trajectory for these two configurations.[^2]
+- The link lengths enter the loop position equations. Moving the pin changes the rocker length and with it the path of the toe.[^2] The model shows the cause given on the card: a longer rocker lowers the far end of the leg, tilts the leg more and moves the toe towards the left edge.
 - Linkages also guide the motion of the windscreen wiper arms.[^3]
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Piston and crank*. Set the time to 60 minutes instead of 45. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add a printable leg pattern, an eight-step assembly and paired rotation marks to keep one visible.
 - **v2.0** — Add family play and discovery tasks to *Walking linkage* and revise the trial heading.
 - **v1.0** — Introduce *Walking linkage* as a Czech and English activity card with illustrations, a checked 3D model.

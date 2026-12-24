@@ -1,46 +1,67 @@
 title: Weather vane
-question: 🔮 Predict – Where will the arrow point when the wind changes?
+question: 🔮 Predict – Where will the arrow turn when you wave a card at it?
 materials:
-  - item: 🥤 Straight straw 20 cm
-  - item: 📄 Thin card, 🟨 tape
-  - item: 🔩 Straight pin 15 mm, 🟤 modelling clay
+  - item: 🥤 Straight straw 20 cm, 🟨 tape
+  - item: 📦 Thin card
+    detail: A4
+    alternative: cereal box
+  - item: 📌 Pin 15 mm, 🟤 modelling clay
+    detail: 150 g
 tools:
-  - item: ✏️ Blunt pencil with an eraser
-  - item: ✂️ Scissors, 📏 ruler
-  - item: 📦 Card 15 × 15 cm
-    detail: hand fan
+  - item: ✏️ Unsharpened pencil with an eraser
+  - item: 🖊️ Felt-tip pen, ✂️ scissors
+  - item: 📏 Ruler
+    detail: 30 cm
 steps:
-  - Tape a 3 × 3 cm point and a 5 × 6 cm tail upright at the straw ends. Find the balance point on a finger.
-  - 🧑 An adult pins the straw to the eraser at that point. Stand the pencil in clay.
-  - "Point the arrow away from you. Watch it in still air. Play the wind: point to your guess and wave the card three times from 25 cm to the left."
-  - Reset the arrow. Fan the same way from the right. Record where the point faces after each trial.
-rows: [Airflow, My guess, Point faces]
-variants: [None, From left, From right]
-reason: Wind pushes harder on the wider tail. The tail swings downwind and the point faces into the wind.
-help: Bury the tip in the eraser. The head must leave the straw free to turn. Remove a loose pin.
+  - "Cut out the parts and tape the arrow. Rest it on a finger. Where it stays level, make a dot on the straw."
+  - "🧑 An adult pins the straw to the pencil’s eraser at the dot. Stand the pencil in the clay."
+  - "Tape mark 1 left and 2 right, 25 cm from the pencil. Point the triangle away from you. Draw guesses in the table."
+  - "With no wind, count to ⏳ 10 and draw the arrow. Wave the card 3× from 1 to the pencil. Draw the stopped arrow. Reset the triangle, wave from 2."
+rows: [Waving, My guess, Where it pointed]
+variants: [No wind, From mark 1, From mark 2]
+reason: "Wind pushes the wide tail harder than the triangle. The tail swings downwind, so the triangle faces the wind like a roof vane. Did you guess it?"
+help: "Push the pin in upright and hide its point in the eraser. Leave 1 mm under the head. Remove a loose pin at once."
 challenges:
-  - Point to your guess like the arrow.
-  - Which gust turned it further?
-  - Guess from a new angle. Fan 3× from the left at 25 cm.
+  child: "Point the triangle away. Count waves from 1 for a quarter turn. Reset, try from 2. How many apart?"
+  teen: "Point the triangle away from you. Choose a new place 25 cm from the pencil, draw a guess and wave three times."
+easier: "A younger helper calls “now” when the arrow stops after the waving."
+next: "Wind turned your vane. What turns a comet’s tail?"
 how: 🛠️ Build the vane
 why: 💡 Understand wind direction
 test: 🧪 Compare directions
-improve: 🚀 Improve the arrow
-gap: Distance from hand fan
+improve: 🚀 Improve the test
+gap: Distance of the card
 construction:
   - [
-      "Cut out the ends",
-      "Cut a 3 × 3 cm triangular nose and a 5 × 6 cm rectangular tail from thin card. Lay a straight 20 cm straw between them.",
+      "Cut out the parts",
+      "From thin card cut a 3 × 3 cm triangle, a 5 × 6 cm tail and a 15 × 15 cm square for waving. Trim the straw to 20 cm.",
     ]
   - [
-      "Make an arrow",
-      "Run the straw across the middle of each piece and tape them together. The tip faces out and the tail is 6 cm tall. Lift the straw. Both pieces should stand upright.",
+      "Tape the arrow",
+      "Lay the triangle with its tip facing out and the tail with its 6 cm height across. Lay the straw over their middles. Its ends reach the tip and the outer edge of the tail. Hold the straw still and tape both parts to it.",
     ]
   - [
       "Find the balance point",
-      "Rest the straw on one finger. Slide your finger towards the heavier end until the arrow stays level. Show an adult exactly where your finger is.",
+      "Lay the straw on an outstretched finger. When one end drops, move your finger a little towards it. Once the arrow stays level, use your other hand to make a pen dot on the straw right above your finger.",
+    ]
+  - [
+      "Pin the arrow",
+      "🧑 An adult holds the pencil with the eraser at the top. They push the pin down through the dot and the straw into the eraser, leaving 1 mm under the head. The triangle and the tail stay upright.",
     ]
   - [
       "Stand the vane up",
-      "🧑 Take the straw off your finger. An adult pins it there to the eraser, hiding the point and leaving a gap under the head. Stand the pencil in clay. Can the arrow turn?",
+      "Shape the clay into a round cake 8 cm wide and 2 cm high. Hold the pencil, not the arrow, and press it into the middle almost down to the table. Nudge the tail gently. The arrow should turn freely. If the pin wobbles, stop and call an adult.",
+    ]
+  - [
+      "Set up the test",
+      "Choose a place without draughts. Put the ruler’s zero at the pencil. At 25 cm, tape mark 1 on the left and mark 2 on the right. Write the numbers with the pen. Point the triangle away from you. Draw three arrows in the My guess column. As you wave, keep the card upright so it does not touch the arrow.",
+    ]
+checks:
+  - [
+      "The arrow hangs at a slant",
+      "🧑 An adult takes the pin out. Find the balance point again, make a new dot and have the arrow pinned there.",
+    ]
+  - [
+      "The arrow will not turn when nudged",
+      "The head squeezes the straw. 🧑 An adult pulls the pin up until there is 1 mm under the head.",
     ]

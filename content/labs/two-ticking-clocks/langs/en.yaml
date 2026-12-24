@@ -1,26 +1,28 @@
 title: Two ticking clocks
-question: 🔮 Predict – After how many seconds will two clocks with different rhythms tick together?
+question: 🔮 Predict – Two different clocks tick together. When is the next time?
 materials:
   - item: 📄 1 sheet of A4 paper
+  - item: 🌈 3 different coloured pencils
 tools:
-  - item: 📏 Ruler
+  - item: 📏 30 cm ruler
   - item: ✏️ Pencil
   - item: ✂️ Round-tipped scissors
 steps:
-  - 🧑 Cut 3 strips (26 × 2 cm). Mark 0.5 cm from one end as zero. Add ticks every 1 cm.
-  - Highlight 0, then every 4th mark on A, 6th on B and 5th on C. Write your guesses.
-  - You call out the shared tick. Line up zeros on A and B. Find the next matching bold ticks. Measure from zero in cm.
-  - ✅ Swap B for C. Align zeros. Find the next match. Write both times in seconds.
-rows: [Pair, Guess (s), First match (s)]
-variants: [A + B, A + C, A + C (8 s)]
-reason: Each strip repeats a step. Ticks meet when whole steps cover the same distance. Two regular buses can leave together this way.
-help: Help space the marks evenly and hold the strips at zero. Supervise cutting.
+  - In pencil, draw 3 strips, 3 cm wide and as long as the sheet. Cut them out. Write A, B, C on the left.
+  - Draw a coloured line 0, 2 cm from the left end. Put the ruler’s zero on it. Add lines right across, every 4 cm on A (4, 8, 12…), 6 cm on B, 5 cm on C.
+  - Write a guess for A and B. Slide them together, zero to zero. Where do two lines join next? Measure from zero and write it down. 1 cm is 1 s.
+  - ✅ Write a guess for A and C. Swap B for C and measure. Which pair ticked together sooner?
+rows: [Pair, Guess (s), Ticked together (s)]
+variants: [A + B, A + C, A + D (8 s)]
+reason: The lines joined only after several steps. Each clock adds the same step, so they tick together only when both reach equally far. In the picture that is 3 × 2 cm and 2 × 3 cm. Was your guess right? Find when two regular buses leave together in the same way.
+help: Supervise cutting. If no lines join, check the measuring from zero.
 challenges:
-  - Tap when both clocks tick.
-  - Show a friend the gap in seconds.
-  - Mark 8 cm steps on C's back. Guess the difference from 5 cm. Align each with A at zero and measure the first matches.
-how: 🛠️ Make the strips
+  child: When do A and B tick together a second time? Compare it with the first time.
+  teen: Make strip D with lines every 8 cm. Guess when it ticks with A and check. Try your own step too.
+easier: Count aloud. You clap every 2 numbers, an adult every 5. When do you clap together?
+next: Which longest piece fits into two strings?
+how: 🛠️ Make paper clocks
 why: 💡 Find the shared time
 test: 🧪 Compare the ticks
 improve: 🚀 Try other rhythms
-gap: Timeline scale
+gap: On the strip

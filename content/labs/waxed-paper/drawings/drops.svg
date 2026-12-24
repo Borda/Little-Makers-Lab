@@ -1,10 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="69" viewBox="0 0 360 69">
-  <path d="M5 46L25 22H335L355 46V56H5Z" fill="#fdfcf7" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M180 23.5H334L352 46H180Z" fill="#fba746"/>
-  <path d="M6 46H354" fill="none" stroke="#153449" stroke-width="2.5"/>
-  <path d="M189 27L187 41M204 27L202 41M219 27L217 41M234 27L232 41M289 27L292 41M304 27L309 41M319 27L327 41" fill="none" stroke="#fdd07e" stroke-width="5" stroke-linecap="round"/>
-  <path d="M48 35C51 26 74 28 82 29S111 26 126 32S135 39 115 39S80 42 62 39Z" fill="#95c7d7" stroke="#47788a" stroke-width="2"/>
-  <ellipse cx="270" cy="36" rx="26" ry="5" fill="#774831" opacity=".4"/>
-  <path d="M244 33C244-3 294-4 294 33C291 40 248 40 244 33Z" fill="#53bde4" stroke="#155779" stroke-width="3"/>
-  <path d="M253 23Q255 15 264 13" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 66" stroke-linecap="round" stroke-linejoin="round">
+  <title>A flat patch on paper and a raised drop on wax</title>
+  <g transform="translate(180 40)">
+    <path d="M-176 17V22H176V17Z" fill="#D5DEE2" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-160 -17L160 -17L176 17L-176 17Z" fill="#FFFDF7" stroke="#4A6273" stroke-width="2"/>
+    <path d="M0 -17L160 -17L176 17L0 17Z" fill="#FDA94A" stroke="#9C2F22" stroke-width="2"/>
+    <path d="M8.951 -14.62L9.716 14.62" fill="none" stroke="#EE8F2C" stroke-width="5"/>
+    <path d="M26.85 -14.62L29.15 14.62" fill="none" stroke="#FFC27A" stroke-width="5"/>
+    <path d="M44.76 -14.62L48.58 14.62" fill="none" stroke="#EE8F2C" stroke-width="5"/>
+    <path d="M62.66 -14.62L68.01 14.62" fill="none" stroke="#FFC27A" stroke-width="5"/>
+    <path d="M80.56 -14.62L87.44 14.62" fill="none" stroke="#EE8F2C" stroke-width="5"/>
+    <path d="M98.46 -14.62L106.9 14.62" fill="none" stroke="#FFC27A" stroke-width="5"/>
+    <path d="M116.4 -14.62L126.3 14.62" fill="none" stroke="#EE8F2C" stroke-width="5"/>
+    <path d="M134.3 -14.62L145.7 14.62" fill="none" stroke="#FFC27A" stroke-width="5"/>
+    <path d="M152.2 -14.62L165.2 14.62" fill="none" stroke="#EE8F2C" stroke-width="5"/>
+    <path d="M-118 0.68C-114.6 -10.88 -94.2 -6.8 -80.6 -10.2C-63.6 -12.92 -46.6 -3.4 -51.7 3.4C-60.2 13.6 -80.6 6.8 -94.2 10.88C-107.8 13.6 -119.7 8.5 -118 0.68Z" fill="#BFD3DC" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M60 5C60 -31 108 -31 108 5Q84 20.6 60 5Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+    <path d="M70.8 -3.4Q73.2 -13 81.6 -15.4" fill="none" stroke="#D9F0FC" stroke-width="2.4"/>
+  </g>
 </svg>

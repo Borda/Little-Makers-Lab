@@ -31,7 +31,7 @@ def _cup(d):
     mesh.from_pydata(vertices, [], faces)
     cup = bpy.data.objects.new("Cup", mesh)
     bpy.context.collection.objects.link(cup)
-    cup.data.materials.append(material("Lagoon", (0.01, 0.45, 0.54), (12, 12, 12), 0.005, 0.35))
+    cup.data.materials.append(material("Teal plastic", (0.01, 0.45, 0.54), (12, 12, 12), 0.005, 0.35))
     bevel = cup.modifiers.new("Soft rim", "BEVEL")
     bevel.width = 0.07
     bevel.segments = 4
@@ -58,6 +58,16 @@ def _laundry(d, x, jaw):
         (length - 2, h),
         (0, h),
     ]
+    # Turn the knit in soft curves everywhere except at the straight cuff.
+    curved = [outline[0]]
+    for before, corner, after in zip(outline, outline[1:-1], outline[2:]):
+        start, end = ([(p + q) / 2 for p, q in zip(corner, other)] for other in (before, after))
+        for i in range(9):
+            t = i / 8
+            curved.append(
+                tuple((1 - t) ** 2 * p + 2 * t * (1 - t) * q + t**2 * r for p, q, r in zip(start, corner, end))
+            )
+    outline = [*curved, outline[-1]]
     mesh = bpy.data.meshes.new("Flattened sock")
     # The cuff rides up onto the lower jaw. The rest of the knit rests on the table.
     mesh.from_pydata([(u, v, jaw if u == 0 else 0) for u, v in outline], [], [list(range(len(outline)))])
@@ -71,7 +81,7 @@ def _laundry(d, x, jaw):
     bevel = sock.modifiers.new("Seams", "BEVEL")
     bevel.width = 0.12
     bevel.segments = 5
-    cream = material("Cream cuffs", (1, 0.86, 0.65), (30, 18, 12), 0.07)
+    cream = material("Cream knit", (1, 0.86, 0.65), (30, 18, 12), 0.07)
     for u in (1, 1.9):
         stripe = box(
             "Stripe",
@@ -81,7 +91,7 @@ def _laundry(d, x, jaw):
             0.06,
         )
         stripe.rotation_euler.y = jaw / (length - width)
-    wood = material("Beech", (0.83, 0.44, 0.13), (1, 16, 16), 0.025)
+    wood = material("Beech wood", (0.83, 0.44, 0.13), (1, 16, 16), 0.025)
     peg = d["peg_length"]
     for z in (jaw / 2, 1.5 * jaw + d["diameter"]):
         handle = box("Peg jaw", (x + 0.6 - peg / 2, 0, z), (peg, d["peg_width"], jaw), wood, 0.065)
@@ -91,7 +101,7 @@ def _laundry(d, x, jaw):
         location=(x - 1.8, 0, jaw + d["diameter"] / 2),
         rotation=(pi / 2, 0, 0),
     )
-    bpy.context.object.data.materials.append(material("Spring", (0.14, 0.17, 0.2), (10, 10, 10), 0.01))
+    bpy.context.object.data.materials.append(material("Steel spring", (0.14, 0.17, 0.2), (10, 10, 10), 0.01))
     return sock, handle
 
 
@@ -117,7 +127,7 @@ def assemble() -> None:
     start = leg / 2
     sock, handle = _laundry(d, turn, jaw)
     moving_parts = [part for part in bpy.context.scene.objects if part != cup]
-    cord = material("Indigo braid", (0.036, 0.043, 0.43), (16, 12, 16), 0.045)
+    cord = material("Indigo string", (0.036, 0.043, 0.43), (16, 12, 16), 0.045)
     arc = [(turn * cos(pi * i / 96), turn * sin(pi * i / 96), r) for i in reversed(range(97))]
     for pull in (-d["pull"], d["pull"], 0):
         y = pull - start
@@ -164,7 +174,7 @@ def assemble() -> None:
         )
         if pull:
             bpy.data.objects.remove(line, do_unlink=True)
-    table = material("Pale stone", (0.72, 0.76, 0.86), (10, 10, 10), 0.009)
+    table = material("Pale tabletop", (0.72, 0.76, 0.86), (10, 10, 10), 0.009)
     box("Table", (0, 0, -1), (100, 100, 2), table, 0.2)
     light((-20, -14, 35), (4, -7, 0), 12000, 18)
     light((24, -23, 24), (4, -7, 0), 4800, 24)

@@ -2,35 +2,49 @@
 
 Purpose: Check the relationship between a box seam and the flat route that crosses it.
 Scope: Use nominal panel dimensions in centimetres from out/geometry.json. The render shows the marked box beside
-    one pair of faces moved to a plane to expose the straight route, using the same measurements for both views.
+    two loose faces that still wait to be joined, so the opening does not show a route or name the shortest one.
 Usage: Run make model box-ant or make lab box-ant from the repository root.
 Outputs: Verify the matching face edges and the measured lengths of the flat and folded paths.
 Failure: Raise an error when face sizes, shared edges or surface distances disagree with the closed box.
 Used by: The local Blender model and opening render for the ant route card.
 """
 
-from math import atan2, dist, hypot, isclose, pi
+from math import dist, hypot, isclose, pi, radians
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 
-def _stroke(name, start, end, thickness, ink):
-    """Place a narrow ink stroke along an XY segment at a common height."""
-    midpoint = tuple((a + b) / 2 for a, b in zip(start, end))
-    mark = box(name, midpoint, (dist(start, end), thickness, 0.006), ink, 0)
-    mark.rotation_euler.z = atan2(end[1] - start[1], end[0] - start[0])
+def _cross(name, centre, across, up, ink):
+    """Draw a cross in the plane of the two unit vectors across and up."""
+    centre, across, up = Vector(centre), Vector(across), Vector(up)
+    marks = []
+    for sign in (-1, 1):
+        along = (across + sign * up).normalized()
+        side = across.cross(up)
+        mark = box(name, (0, 0, 0), (0.95, 0.13, 0.012), ink, 0)
+        turn = Matrix((along, side.cross(along), side)).transposed().to_4x4()
+        mark.matrix_world = Matrix.Translation(centre) @ turn
+        marks.append(mark)
+    return marks
 
 
-def _dot(location, ink, *, front=False):
-    """Add the solid circular start mark to the front of the box or to flat paper."""
-    bpy.ops.mesh.primitive_cylinder_add(
-        radius=0.25, depth=0.008, location=location, rotation=(pi / 2 if front else 0, 0, 0)
-    )
+def _dot(location, ink, rotation=(0, 0, 0)):
+    """Add the solid circular start mark to a face."""
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.42, depth=0.012, location=location, rotation=rotation)
     obj = bpy.context.object
     obj.name = "Start dot"
     obj.data.materials.append(ink)
+    return obj
+
+
+def _turn(parts, target, degrees):
+    """Move a group built around the origin to its place on the table."""
+    bpy.context.view_layer.update()
+    move = Matrix.Translation(target) @ Matrix.Rotation(radians(degrees), 4, "Z")
+    for part in parts:
+        part.matrix_world = move @ part.matrix_world
 
 
 def _net(origin, start_width, end_width, seam, thickness, tan, cream):
@@ -70,7 +84,7 @@ def _measure(panels, seam, start_width, end_width):
 
 
 def assemble() -> None:
-    """Check all three unfoldings, then illustrate the marked box and one flat pair."""
+    """Check all three unfoldings, then show the marked box and two loose faces."""
     d = dimensions()
     width, depth, height = d["width"], d["depth"], d["height"]
     thickness = d["panel_thickness"]
@@ -81,41 +95,37 @@ def assemble() -> None:
     cream = material("Pale paperboard", (0.79, 0.55, 0.32), (18, 19, 20), 0.007)
     red = material("Brick red ink", (0.4, 0.022, 0.015), (20, 20, 20), 0)
     ink = material("Blue black marker", (0.009, 0.04, 0.065), (20, 20, 20), 0)
-    carton = box("Closed cardboard box", (-10, 0, height / 2), (width, depth, height), tan, 0.025)
+    carton = box("Closed cardboard box", (0, 0, height / 2), (width, depth, height), tan, 0.025)
     if not all(isclose(a, b, abs_tol=1e-5) for a, b in zip(carton.dimensions, (width, depth, height))):
         raise ValueError("The carton and cutting dimensions disagree")
-    _dot((-10 - width / 2 + 0.38, -depth / 2 - 0.004, 0.38), red, front=True)
-    top_x, top_y = -10 + width / 2 - 0.4, depth / 2 - 0.4
-    for rise in (-0.24, 0.24):
-        _stroke(
-            "Destination cross",
-            (top_x - 0.24, top_y - rise, height + 0.006),
-            (top_x + 0.24, top_y + rise, height + 0.006),
-            0.08,
-            ink,
-        )
+    x, y, inset, above = width / 2, depth / 2, 0.85, 0.006
+    marks = [
+        _dot((inset - x, -y - above, inset), red, (pi / 2, 0, 0)),
+        _dot((-x - above, inset - y, inset), red, (0, pi / 2, 0)),
+        *_cross("Destination cross", (x - inset, y - inset, height + above), (1, 0, 0), (0, 1, 0), ink),
+        *_cross("Destination cross", (x + above, y - inset, height - inset), (0, 1, 0), (0, 0, 1), ink),
+    ]
+    _turn([carton, *marks], (-9.5, 0, 0), 22)
 
     sides = (short, middle, long)
     for seam in sides:
         first, second = sorted(set(sides) - {seam}, reverse=True)
-        origin = (0, -seam / 2)
-        panels = _net(origin, first, second, seam, thickness, tan, cream)
+        panels = _net((0, -seam / 2), first, second, seam, thickness, tan, cream)
         bpy.context.view_layer.update()
-        start, end = _measure(panels, seam, first, second)
-        if seam != long:
-            for part in panels:
-                bpy.data.objects.remove(part, do_unlink=True)
+        _measure(panels, seam, first, second)
+        for part in panels:
+            bpy.data.objects.remove(part, do_unlink=True)
 
-    z = thickness + 0.006
-    # Inset the pen marks so each remains on its assigned paper face.
-    ax, ay = start[0] + 0.34, start[1] + 0.34
-    bx, by = end[0] - 0.34, end[1] - 0.34
-    _stroke("Straight path", (ax, ay, z), (bx, by, z), 0.09, ink)
-    _dot((ax, ay, z + 0.006), red)
-    for rise in (-0.24, 0.24):
-        _stroke("Destination cross", (bx - 0.24, by - rise, z + 0.006), (bx + 0.24, by + rise, z + 0.006), 0.08, ink)
+    # Two loose faces with equal edges of the middle length. They stay apart, so no route shows.
+    z = thickness + above
+    start = box("Dot face", (0, 0, thickness / 2), (short, middle, thickness), tan, 0)
+    spot = _dot((inset - short / 2, inset - middle / 2, z), red)
+    _turn([start, spot], (4, -1, 0), 6)
+    end = box("Cross face", (0, 0, thickness / 2), (long, middle, thickness), tan, 0)
+    goal = _cross("Destination cross", (long / 2 - inset, middle / 2 - inset, z), (1, 0, 0), (0, 1, 0), ink)
+    _turn([end, *goal], (14.2, 0.6, 0), -5)
 
     table = material("Sea blue work surface", (0.26, 0.48, 0.58), (9, 9, 10), 0.005)
-    box("Table", (0, 0, -0.5), (140, 120, 1), table, 0.08)
+    box("Table", (0, 0, -0.5), (200, 260, 1), table, 0.08)
     light((-13, -16, 24), (0, 0, 0), 4500, 17)
     light((17, 7, 18), (0, 0, 0), 1900, 20)

@@ -16,7 +16,7 @@ from math import cos, sin, sqrt, tau
 
 import bpy
 from liquids import clear_wall, liquid
-from studio import box, dimensions, light, material
+from studio import box, dimensions, material
 
 SIDES = 96
 
@@ -45,6 +45,20 @@ def _lathe(name, origin, profile, finish, *, caps=(False, False)):
     return obj
 
 
+def _patch(name, origin, radius, angles, heights, finish):
+    """Lay a thin patch on the bottle wall; angles run from the front and grow to the right of a viewer in front."""
+    start, end = angles
+    turns = [start + (end - start) * k / 12 for k in range(13)]
+    vertices = [
+        (origin[0] + radius * sin(a), origin[1] - radius * cos(a), origin[2] + z) for z in heights for a in turns
+    ]
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], [(k, k + 1, k + 14, k + 13) for k in range(12)])
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    mesh.materials.append(finish)
+
+
 def _reach(depth, drop):
     """Return the horizontal travel of an ideal jet from its hole to the landing plane."""
     return 2 * sqrt(max(depth, 0) * drop)
@@ -60,6 +74,8 @@ def _check_holes(d):
     margin_side = d["tape_width"] / 2 - d["hole_shift"] - d["hole_diameter"] / 2
     if margin_z < 1 or margin_side < 1 or tape_top >= d["fill"]:
         raise ValueError("One tape strip must cover all three holes with 1 cm to spare and stay below the line")
+    if min(d["mark"]) <= d["tape_width"] / 2:
+        raise ValueError("The water mark must stay clear of the tape")
     print(f"Tape covers the holes with {margin_z:.1f} cm above and below and {margin_side:.1f} cm at the sides")
     return [(i - 1) * d["hole_shift"] / r for i in range(3)]
 
@@ -125,11 +141,11 @@ def _bottle(d, angles):
     clear_wall(pet)
     _lathe("Bottle", origin, [*outer, *reversed(inner)], pet, caps=(True, False))
     water = material("Water", (0.02, 0.2, 0.55), (1, 1, 1), 0, 0.12)
-    liquid(water, (0.55, 0.82, 0.98), ripple=0)
+    liquid(water, (0.42, 0.76, 0.98), ripple=0, transmission=0.4)
     inside = [(3.0, wall + 0.05), (4.15, 0.65), (r - wall - 0.01, d["wall_from"]), (r - wall - 0.01, d["fill"])]
     _lathe("Water to the line", origin, inside, water, caps=(True, True))
     ink = material("Marker ink", (0.02, 0.03, 0.05), (10, 10, 10), 0)
-    _lathe("Fill line", origin, [(r + 0.01, d["fill"] - 0.08), (r + 0.01, d["fill"] + 0.08)], ink)
+    _patch("Water mark", origin, r + 0.01, [-k / r for k in d["mark"]], (d["fill"] - 0.12, d["fill"] + 0.12), ink)
     tape = material("Packing tape", (1.0, 0.72, 0.1), (16, 16, 16), 0.004)
     half = d["tape_width"] / 2 / r
     top = d["tape_from"] + d["tape_length"] - 2 * d["tape_tab"]
@@ -154,7 +170,7 @@ def _bottle(d, angles):
 def _ground(d):
     """Lay dry paving, the tape measure from the stool and three spare caps."""
     t = d["tile"]
-    stone = material("Dry paving", (0.55, 0.53, 0.5), (9, 9, 14), 0.03)
+    stone = material("Dry paving", (0.62, 0.59, 0.53), (9, 9, 14), 0.03)
     for i in range(-3, 3):
         for j in range(-4, 2):
             box("Paving slab", (t * i + t / 2, t * j + t / 2, -1.5), (t - 0.6, t - 0.6, 3), stone, 0.3)
@@ -166,14 +182,24 @@ def _ground(d):
         box("Tick", (-0.45 if cm % 50 else 0, -cm, 0.11), (1.0 if cm % 50 else 1.9, 0.25, 0.02), ink, 0)
     colours = [(0.8, 0.1, 0.08), (0.1, 0.45, 0.85), (0.15, 0.6, 0.2)]
     for k, colour in enumerate(colours):
-        cap = material(f"Cap {k + 1}", colour, (8, 8, 8), 0.002, 0.35)
+        cap = material(f"Plastic cap {k + 1}", colour, (8, 8, 8), 0.002, 0.35)
         _lathe(
             "Cap",
-            (-22 + 4 * k, -12 - 3 * (k % 2), 0),
+            (16 + 5 * k, -34 - 3 * (k % 2), 0),
             [(d["cap_radius"], 0), (d["cap_radius"], d["cap_height"])],
             cap,
             caps=(True, True),
         )
+
+
+def _sunlight():
+    """Light the paving like a clear day outdoors, from behind the viewer's left shoulder."""
+    bpy.ops.object.light_add(type="SUN", location=(-120, -90, 190))
+    sun = bpy.context.object
+    sun.rotation_euler = (-sun.location).to_track_quat("-Z", "Y").to_euler()
+    sun.data.energy = 3.2
+    sun.data.angle = 0.06
+    sun.data.color = (1, 0.95, 0.86)
 
 
 def assemble() -> None:
@@ -184,5 +210,4 @@ def assemble() -> None:
     _stool(d)
     _bottle(d, angles)
     _ground(d)
-    light((-90, -140, 170), (0, -10, 35), 180000, 110)
-    light((110, -60, 140), (0, 0, 40), 90000, 100)
+    _sunlight()

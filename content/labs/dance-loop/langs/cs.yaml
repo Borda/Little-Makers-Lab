@@ -1,26 +1,29 @@
 title: Smyčka na tanečním parketu
-question: 🔮 Odhadni – Zůstane tanec stejný s jedinou kartičkou?
+question: 🔮 Odhadni – Kartička říká tleskni, ťukni a ×3. Kolik pohybů zatančíš?
 materials:
-  - item: 📄 11 papírových kartiček
-    detail: 4 × 4 cm
+  - item: 📄 1 papír A4
+    detail: na 12 kartiček
 tools:
+  - item: 📏 1 pravítko
+  - item: ✂️ 1 nůžky
   - item: 🖊️ 1 fix
     alternative: tužka
 steps:
-  - 🧑 U stolu nakresli čtyři kolečka a čtyři trojúhelníky. Každý na vlastní kartu.
-  - Na tři další karty opiš smyčky. Kolečko je tlesknutí, trojúhelník ťuknutí do stolu.
-  - "Slož řadu podle obrázku a zahraj ji zleva. Číslo ve smyčce udává počet celých párů. Vyber název pro svůj taneček."
-  - ✅ Zahraj i smyčku. Zapiš počet pohybů a shodu pořadí. Ve dvojici zkus všechny řady.
-rows: [Kolikrát, Pohybů, Shoda]
-variants: [2×, 3×, 4×]
-reason: Smyčka říká, kolikrát provést celý pár. Zkrátí zápis tance a zachová jeho pohyby i pořadí.
-help: Uvolněte stůl. Tancujte vsedě a jemně. Když pohyb vadí, nahraďte ho stejným gestem v obou zápisech.
+  - V rohu papíru narýsuj 3 řady po 4 čtvercích. Strana měří 4 cm. Vystřihni 12 kartiček.
+  - Nakresli na ně 4 kolečka, 4 trojúhelníky a smyčky ×2, ×3, ×4 jako nahoře. Jedna zbude.
+  - Sedni si ke stolu. Za kolečko tleskni, za trojúhelník jemně ťukni prstem. Do tabulky zapiš tři tipy.
+  - ✅ Číslo udává počet párů. Za ×2 polož dva páry kolečko a trojúhelník. Tancuj zleva, pohyby počítej nahlas a zapiš. Zakryj řadu papírem a tancuj podle smyčky. Pak zkus ×3 a ×4.
+rows: [Smyčka, Můj tip, Pohybů]
+variants: [×2, ×3, ×4]
+reason: Číslo opakuje celý pár, proto každé opakování přidá tlesknutí i ťuknutí. Vyšel ti tip? I počítač opakuje kus programu podle čísla.
+help: Po stříhání ukliďte nůžky. Tancujte vsedě a jemně. Když pohyb dítěti vadí, vyberte jiný a držte se ho v řadě i ve smyčce.
 challenges:
-  - "Jako kapelník ohlas začátek každého nového páru."
-  - "Kolik karet ušetří smyčka ×4?"
-  - "Tipni počet pohybů ve smyčce ×3 a ×4. Vždy začni stejným párem a oba tance přehraj."
-how: 🛠️ Připrav taneční karty
+  child: Slož řadu pro smyčku ×4. O kolik kartiček má řada víc než smyčka?
+  teen: Na prázdnou kartičku nakresli kolečko, dva trojúhelníky a ×2. Tipni počet pohybů a ověř ho tancem.
+easier: Vynech smyčky. Slož kolečko, trojúhelník, kolečko, trojúhelník a řadu zatancuj.
+next: Zvládneš opakováním tahů přestěhovat celou věž?
+how: 🛠️ Vyrob taneční kartičky
 why: 💡 Pochop smyčku
-test: 🧪 Porovnej dva zápisy
+test: 🧪 Porovnej tři smyčky
 improve: 🚀 Vylepši tanec
-gap: Kartička měří
+gap: Strana kartičky

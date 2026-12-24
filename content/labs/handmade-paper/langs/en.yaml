@@ -1,27 +1,52 @@
 title: Handmade paper
-question: 🔮 Predict – How many spoonfuls of pulp make a sheet you can lift whole?
+question: 🔮 Predict – How many teaspoons of pulp make a sheet you can lift whole?
 materials:
   - item: 📄 6 squares of clean toilet tissue
-  - item: 💧 10 tablespoons of cold water
+  - item: 💧 Cold water
+    detail: 150 ml
 tools:
-  - item: 🥣 Bowl, tray and smooth tea towel
-  - item: 🍽️ Fine flat sieve
-  - item: 🥄 Tablespoon and ruler
+  - item: 🥣 2 bowls, a tray and a smooth tea towel
+  - item: 🥅 Fine flat sieve wider than the bowl
+    alternative: such as a pan splatter guard
+  - item: 🥄 Teaspoon, jug, ruler and pencil
 steps:
-  - Tear the tissue into a bowl of water. ⏳ After 10 min, mash it into pulp with your fingers.
-  - 🧑 Hold the sieve above the bowl with an adult. Stir the pulp. Spread 1 spoonful into a 5 cm circle on the sieve. Choose a disc to be your medal.
-  - ⏳ Drain it 5 s. Flip the sieve pulp-side down onto the towel, press its back with your palm and lift it off. Repeat with 2 and 3 spoonfuls on dry areas.
-  - ✅ Let the sheets dry overnight. When dry, record which ones you can lift whole.
-rows: [Spoonfuls, My guess, "Holds?"]
+  - Tear the tissue into a bowl and add the water. ⏳ After 10 min, finger-mash it into smooth pulp.
+  - Stir the pulp. 🧑 An adult holds the sieve on the empty bowl. Pour on 1 teaspoon and spread it with a finger into a 5 cm circle.
+  - ⏳ When it stops dripping, turn the sieve pulp-side down onto the towel. Press with your palm, count to 5, lift it. Repeat beside it with 2, then 3 teaspoons.
+  - ✅ Lay the teaspoon by the first. Write your guess. Let them dry overnight. Slowly lift each by its edge and record if it holds.
+rows: [Teaspoons of pulp, My guess, "Holds whole?"]
 variants: ["1", "2", "3"]
-reason: Water drains and the fibres stay. Pressing and drying join them into a sheet. More layers hold more firmly.
-help: Help with water and the sieve. Work over a tray. Wipe up spills immediately.
+reason: Water ran through the sieve and paper fibres stayed. Pressing and drying joined them. More teaspoons gave the circle more fibres. Was your guess right? Notebook paper is fibres too.
+help: Hold the sieve on the empty bowl. Work over a tray. Wipe up spills at once. Strain leftover pulp into the bin.
 challenges:
-  - Once dry, show if you can lift your medal in one piece.
-  - How many spoonfuls made the thinnest whole disc?
-  - Guess if a disc from other pulp lifts whole. Keep the spoonfuls, width and drying time.
+  child: Measure each dry circle. How many mm does it differ from 5 cm?
+  teen: Make the same circles from other paper. Guess which you can lift whole.
+easier: A younger helper tears the paper, mashes the pulp and picks a circle for a medal.
+next: Fibres hold together. How firmly do glued sheets hold?
 how: 🛠️ Make small sheets
 why: 💡 See how a sheet forms
 test: 🧪 Find out which sheet holds
 improve: 🚀 Try some other paper
 gap: Sheet diameter
+construction:
+  - [
+      "Spread the pulp",
+      "Stir the pulp right down to the bottom and at once scoop 1 level teaspoon. 🧑 An adult holds the sieve on the empty bowl. Pour the pulp on the middle. Spread it with a finger into a 5 cm circle and fill the holes. Measure the width with a ruler above the sieve.",
+    ]
+  - [
+      "Turn and press",
+      "Wait until it stops dripping. Take the handle and turn the sieve above the towel until the pulp faces down. Lay it down. Hold the handle with one hand, press your other palm on the place with the pulp and ⏳ count to 5.",
+    ]
+  - [
+      "Lift the sieve",
+      "Lift the sieve straight up. The circle stays on the towel. Make the next ones beside it on a dry place, first from 2, then from 3 teaspoons. Lay the teaspoon by the first at the end, so you know the order in the morning.",
+    ]
+checks:
+  - [
+      "The circle stayed on the sieve",
+      "Lay the sieve back on the towel. Press your whole palm right on the pulp, count to 5 and lift slowly.",
+    ]
+  - [
+      "A damp circle tears",
+      "It is not dry yet. Leave the others for another night. Lift them when they no longer feel cold.",
+    ]

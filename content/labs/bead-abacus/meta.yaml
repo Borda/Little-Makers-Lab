@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: bead-abacus
 views:
-  preview: { position: [21, -32, 54], target: [0, 0, 0], scale: 50, size: [1440, 880] }
-  lab: { position: [24, -39, 51], target: [0, 0, 0], scale: 52, size: [1440, 760] }
-minutes: 25
-age: 6–12
+  preview: { position: [0, -38, 48], target: [0, 0, 0], scale: 42, size: [1440, 880] }
+  lab: { position: [0, -40, 46], target: [0, 0, 0], scale: 40, size: [1440, 760] }
+minutes: 30
+age: 7–12
+next: estimating-quantities
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 5 cm
+caption: 6 cm
 comparison: drawings/exchange.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

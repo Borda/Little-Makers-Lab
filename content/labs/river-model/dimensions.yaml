@@ -8,4 +8,7 @@ low_end: 2
 bend_offset: 3
 channel_width: 2
 channel_depth: 1
+# Pencil line behind each bank at the first bend, measured from the edge of the channel.
+furrow_gap: 1
+furrow_length: 3
 pour_ml: 50

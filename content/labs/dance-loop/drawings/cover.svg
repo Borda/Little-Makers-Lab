@@ -1,42 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="148" viewBox="0 0 280 148">
-<rect data-map="hide" width="280" height="148" rx="8" fill="#713f58"/>
-<rect x="17.0" y="38.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="16.0" y="36" width="27" height="27" rx="2" fill="#ffedc8"/>
-<circle cx="29.5" cy="49.5" r="7.5600000000000005" fill="#125950"/>
-<rect x="48.5" y="38.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="47.5" y="36" width="27" height="27" rx="2" fill="#ffedc8"/>
-<path d="M61.0 41.94L67.804 54.3384H54.196Z" fill="#125950"/>
-<rect x="80.0" y="38.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="79.0" y="36" width="27" height="27" rx="2" fill="#ffedc8"/>
-<circle cx="92.5" cy="49.5" r="7.5600000000000005" fill="#125950"/>
-<rect x="111.5" y="38.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="110.5" y="36" width="27" height="27" rx="2" fill="#ffedc8"/>
-<path d="M124.0 41.94L130.804 54.3384H117.196Z" fill="#125950"/>
-<rect x="143.0" y="38.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="142.0" y="36" width="27" height="27" rx="2" fill="#ffedc8"/>
-<circle cx="155.5" cy="49.5" r="7.5600000000000005" fill="#125950"/>
-<rect x="174.5" y="38.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="173.5" y="36" width="27" height="27" rx="2" fill="#ffedc8"/>
-<path d="M187.0 41.94L193.804 54.3384H180.196Z" fill="#125950"/>
-<rect x="206.0" y="38.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="205.0" y="36" width="27" height="27" rx="2" fill="#ffedc8"/>
-<circle cx="218.5" cy="49.5" r="7.5600000000000005" fill="#125950"/>
-<rect x="237.5" y="38.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="236.5" y="36" width="27" height="27" rx="2" fill="#ffedc8"/>
-<path d="M250.0 41.94L256.804 54.3384H243.196Z" fill="#125950"/>
-<rect x="112" y="80.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="111" y="78" width="27" height="27" rx="2" fill="#cfbbed"/>
-<circle cx="118.83" cy="86.1" r="3.5100000000000002" fill="#125950"/>
-<path d="M130.17 82.32L133.57199999999997 88.5192H126.76799999999999Z" fill="#125950"/>
-<text x="124.5" y="101.76" font-family="Noto Sans, sans-serif" font-size="13.77" font-weight="bold" text-anchor="middle" fill="#38223d">×2</text>
-<rect x="143" y="80.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="142" y="78" width="27" height="27" rx="2" fill="#cfbbed"/>
-<circle cx="149.83" cy="86.1" r="3.5100000000000002" fill="#125950"/>
-<path d="M161.17 82.32L164.57199999999997 88.5192H157.768Z" fill="#125950"/>
-<text x="155.5" y="101.76" font-family="Noto Sans, sans-serif" font-size="13.77" font-weight="bold" text-anchor="middle" fill="#38223d">×3</text>
-<rect x="174" y="80.5" width="27" height="27" rx="2" fill="#38223d"/>
-<rect x="173" y="78" width="27" height="27" rx="2" fill="#cfbbed"/>
-<circle cx="180.83" cy="86.1" r="3.5100000000000002" fill="#125950"/>
-<path d="M192.17 82.32L195.57199999999997 88.5192H188.768Z" fill="#125950"/>
-<text x="186.5" y="101.76" font-family="Noto Sans, sans-serif" font-size="13.77" font-weight="bold" text-anchor="middle" fill="#38223d">×4</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" stroke-linecap="round" stroke-linejoin="round">
+  <title>Twelve dance cards</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="280" rx="16" fill="#713F58" stroke="#713F58" stroke-width="0"/>
+  <g>
+    <rect x="32.2" y="45.4" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <circle cx="76.2" cy="89.4" r="23.76" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="133.4" y="45.4" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <circle cx="177.4" cy="89.4" r="23.76" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="265.4" y="45.4" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <circle cx="290.04" cy="68.28" r="11.44" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+    <path d="M328.76 56.58L340.71 77.97H316.81Z" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+    <text data-role="count" x="309.4" y="124.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39.6">×2</text>
+  </g>
+  <g>
+    <rect x="366.6" y="45.4" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <circle cx="391.24" cy="68.28" r="11.44" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+    <path d="M429.96 56.58L441.91 77.97H418.01Z" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+    <text data-role="count" x="410.6" y="124.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39.6">×3</text>
+  </g>
+  <g>
+    <rect x="498.6" y="45.4" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <path d="M542.60 63.26L567.43 107.70H517.77Z" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="599.8" y="45.4" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <path d="M643.80 63.26L668.63 107.70H618.97Z" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="32.2" y="146.6" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <circle cx="76.2" cy="190.6" r="23.76" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="133.4" y="146.6" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <circle cx="177.4" cy="190.6" r="23.76" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="265.4" y="146.6" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <circle cx="290.04" cy="169.48" r="11.44" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+    <path d="M328.76 157.78L340.71 179.17H316.81Z" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+    <text data-role="count" x="309.4" y="225.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39.6">×4</text>
+  </g>
+  <g>
+    <rect x="366.6" y="146.6" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+  </g>
+  <g>
+    <rect x="498.6" y="146.6" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <path d="M542.60 164.46L567.43 208.90H517.77Z" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+  </g>
+  <g>
+    <rect x="599.8" y="146.6" width="88" height="88" rx="6.16" fill="#FFEDC8" stroke="#8A5A12" stroke-width="1.936"/>
+    <path d="M643.80 164.46L668.63 208.90H618.97Z" fill="#125950" stroke="#0B5A55" stroke-width="1"/>
+  </g>
 </svg>

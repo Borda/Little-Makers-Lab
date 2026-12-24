@@ -1,28 +1,29 @@
 title: Domácí termoska
-question: 🔮 Odhadni – Jak se ohřeje voda se šálou a bez ní?
+question: 🔮 Odhadni – Šála hřeje tebe. Co udělá se studenou vodou?
 materials:
   - item: 🍼 2 stejné čiré plastové lahve
     detail: se širokým hrdlem a víčkem
-  - item: 💧 1 džbán vody z lednice
+  - item: 🫗 1 džbán vody z lednice
   - item: 🧣 Suchá šála
     alternative: ručník
 tools:
   - item: 📏 Pravítko a 🕒 hodiny
-  - item: 🌡️ Půjčený teploměr do vody
+  - item: 🌡️ Půjčený teploměr do vody, ✏️ tužka, ✂️ nůžky
     alternative: 🧊 2 stejné kostky ledu
 steps:
-  - 🧑 Spolu nalijte do obou lahví 6 cm vody. Bez teploměru přidej do každé kostku ledu.
-  - Ve stínu oviň pravou šálou ode dna k hrdlu. Zastrč konec. Zvol lahev na výlet.
-  - 🧑 Zapiš do tabulky obě teploty v °C. Bez teploměru se podívej shora a nakresli, kolik ledu zbývá. Obě lahve zavři.
-  - ⏳ Krok 3 zopakuj 10 a 20 minut po startu. Kde se voda ohřála méně?
+  - "🧑 Dospělý nalévá do obou lahví vodu z lednice. Hlídej na pravítku 6 cm."
+  - "Ve stínu obtoč jednu dvakrát šálou. Cíp zastrč mezi vrstvy. Tipni, kterou vezmeš na výlet."
+  - "🧑 Spolu změřte teploty uprostřed vody. Zapiš je. Nemáš teploměr? Pusť do každé kostku ledu a nakresli ji. Zavři víčka."
+  - "⏳ Krok 3 zopakuj po 10 a 20 minutách, led už nepřidávej. Co se změnilo?"
 rows: [Čas, Bez šály, Se šálou]
 variants: [Start, 10 min, 20 min]
-reason: Kde zbylo víc ledu? Vyšel ti tip? Šála zachytí vzduch. Ten vede teplo špatně, a tak voda pod šálou přijímá teplo z pokoje pomaleji.
-help: Doma dohlížejte na pokus a měřte uprostřed vody. Při rozlití zastavte a hned vodu utřete. Velké lahve stříhejte vy, okraj přelepte. Vatu mimo batolata.
+reason: "Vyšel ti tip? Teplo z pokoje putuje do studené vody. Šála drží vzduch. Ten vede teplo špatně, a tak se voda pod šálou ohřívá pomaleji. Zimní bunda stejně zpomalí teplo, které jde z tebe."
+help: "Doma dohlížejte na pokus a měřte uprostřed vody. Při rozlití zastavte a hned vodu utřete. Velké lahve stříhejte vy, okraj přelepte. Vatu mimo batolata."
 challenges:
-  - Vyber lahev na výlet.
-  - Porovnej °C či kolik zbylo ledu.
-  - Tipni změnu s ručníkem po 20 min.
+  child: "O kolik se lahve liší po 20 minutách? Porovnej °C nebo led."
+  teen: "Postav Termosky z lahví. Tipni pořadí tří výplní."
+easier: "Mladší pomocník vybere lahev na výlet a hlásí konec čekání."
+next: "Šála teplo zpomalila. Co s ledem provede kov a dřevo?"
 how: 🛠️ Postav lahve vedle sebe
 why: 💡 Pochop, jak šála izoluje
 test: 🧪 Vyzkoušej obě lahve
@@ -30,21 +31,27 @@ improve: 🚀 Vylepši termosku
 gap: Výška vody v každé lahvi
 craft_link: Termosky
 craft_title: Termosky z lahví
-craft_hint: "Proužkem označ na 3 velkých lahvích 10 cm. Dospělý je ustřihne a okraj přelepí. Do 3 dalších stejných lahví nalij s dospělým 6 cm vody z téhož džbánu. Každou obal jinou výplní: vatou, alobalem, bublinkovou fólií. Vatu drž mimo batolata. Měř jako na kartě."
+craft_hint: "Tečkuj výšku 10 cm na 3 lahve široké 10–11 cm. Dospělý je ustřihne a okraj přelepí. Na dno každé dej 1 cm jiné výplně: vaty, alobalu, bublinkové fólie. S dospělým nalij 6 cm vody do 3 malých lahví. Zavři je, vlož a obal stejnou výplní. Vatu mimo batolata."
 construction:
   - [
-      "Připrav dvojici",
-      "Postav na stůl ve stínu dvě stejné lahve se širokým hrdlem. Odšroubuj víčka a nech je vedle lahví. Rozlož suchou šálu napravo.",
+      "Nalij stejně vody",
+      "Postav ve stínu na stůl dvě stejné lahve a odšroubuj víčka. Pravítko opři o lahev nulou dolů. 🧑 Dospělý nalévá vodu z lednice a ty hlásíš, kdy sahá do 6 cm. Stejně naplňte druhou lahev.",
     ]
   - [
-      "Srovnej hladiny",
-      "🧑 S dospělým nalij do obou lahví vodu z lednice do výšky 6 cm. Zkontroluj hladiny z boku. Jen když nemáš teploměr, přidej do každé stejnou kostku ledu.",
+      "Obtoč jednu lahev",
+      "Širokou šálu přelož na výšku lahve bez hrdla. Dolní okraj srovnej se stolem. Jednou rukou přidrž krátký kraj na boku lahve. Druhou rukou obtoč šálu dvakrát dokola.",
     ]
   - [
-      "Omotej pravou lahev",
-      "Přilož krátký kraj šály k pravé lahvi. Dolní okraj srovnej se stolem. Obtoč šálu dvakrát kolem lahve tak, aby zakryla boky až k hrdlu.",
+      "Zastrč cíp",
+      "Roh volného konce zatlač prstem shora mezi dvě vrstvy. Pusť ho. Drží šála sama? Zkontroluj, že pod dnem nic neleží a hrdlo je volné.",
     ]
   - [
-      "Schovej volný konec",
-      "Zasuň cíp pod vnější vrstvu. Šála drží sama a pod dnem nic neleží? Nech obě hrdla volná pro první měření nebo pohled na led. Pak víčka zašroubuj.",
+      "Zapiš start",
+      "🧑 S dospělým drž teploměr uprostřed vody, dokud se teplota nepřestane měnit. Zapiš ji a hned změř druhou lahev. Nemáš teploměr? Pusť do každé lahve stejnou kostku ledu a nakresli ji. Zavři obě víčka.",
+    ]
+checks:
+  - ["Šála klouže dolů", "Obtoč ji znovu a pevněji. Cíp zastrč hlouběji mezi vrstvy."]
+  - [
+      "Led brzy roztál v obou lahvích",
+      "Začni znovu s vodou z lednice. Vezmi dvě stejné větší kostky, které projdou hrdlem.",
     ]

@@ -1,14 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="130" viewBox="0 0 600 130">
-  <path d="M37 9H564V105H37z" fill="#f3f5f2" stroke="#7996a9" stroke-width="2"/>
-  <path d="M69 9v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96m32-96v96M37 38h527M37 70h527" stroke="#b9ced8" fill="none" stroke-width="1"/>
-  <path d="M263 53l60 21 89-11m-149-10 45-20 73-3 31 33" fill="none" stroke="#39766a" stroke-width="4"/>
-  <g fill="#398678" stroke="#f8ffff" stroke-width="2">
-    <circle cx="263" cy="53" r="7"/>
-    <circle cx="323" cy="74" r="7"/>
-    <circle cx="412" cy="63" r="7"/>
-    <circle cx="308" cy="33" r="7"/>
-    <circle cx="381" cy="30" r="7"/>
-  </g>
-  <path d="M37 113h226m-226-54v63m226-57v57" stroke="#265c89" fill="none" stroke-width="3"/>
-  <path d="m37 113 12-6v12z m226 0-12-6v12z" fill="#265c89"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Measure from the paper edge to the nearest dot</title>
+  <rect x="130" y="6" width="300" height="108" rx="0" fill="#FFFEF5"/>
+  <path d="M154 6v108M178 6v108M202 6v108M226 6v108M250 6v108M274 6v108M298 6v108M322 6v108M346 6v108M370 6v108M394 6v108M130 55.8h300M130 79.8h300" fill="none" stroke="#D3E2E9" stroke-width="1"/>
+  <path d="M430 6H130V114H430" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M309.2 67.3L279.5 33.7L252.7 19.7L240.7 31.8L247.7 60.7L271.7 91.2L302.4 106.5L320.0 97.3Z" fill="none" stroke="#5A3A94" stroke-width="3"/>
+  <circle cx="309.2" cy="67.3" r="5" fill="#7A5BB5" stroke="#5A3A94" stroke-width="1.6"/>
+  <circle cx="279.5" cy="33.7" r="5" fill="#7A5BB5" stroke="#5A3A94" stroke-width="1.6"/>
+  <circle cx="252.7" cy="19.7" r="5" fill="#7A5BB5" stroke="#5A3A94" stroke-width="1.6"/>
+  <circle cx="240.7" cy="31.8" r="5" fill="#7A5BB5" stroke="#5A3A94" stroke-width="1.6"/>
+  <circle cx="247.7" cy="60.7" r="5" fill="#7A5BB5" stroke="#5A3A94" stroke-width="1.6"/>
+  <circle cx="271.7" cy="91.2" r="5" fill="#7A5BB5" stroke="#5A3A94" stroke-width="1.6"/>
+  <circle cx="302.4" cy="106.5" r="5" fill="#7A5BB5" stroke="#5A3A94" stroke-width="1.6"/>
+  <circle cx="320" cy="97.3" r="5" fill="#7A5BB5" stroke="#5A3A94" stroke-width="1.6"/>
+  <rect x="126" y="37.8" width="152" height="26" rx="2" fill="#CFE4F2" stroke="#4A6273" stroke-width="2"/>
+  <path d="M130.0 37.8v14.3M154.0 37.8v9.4M178.0 37.8v9.4M202.0 37.8v9.4M226.0 37.8v9.4M250.0 37.8v14.3M274.0 37.8v9.4" fill="none" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M134 25.75L233.7 25.75M225.4 20.11L233.7 25.75L225.4 31.4" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

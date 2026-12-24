@@ -1,19 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="355" viewBox="0 35 720 355">
-  <rect y="35" width="720" height="355" rx="18" fill="#c7e1eb" data-map="hide"/>
-  <path d="M92 282l170 62 99-47-51-93z M361 338l234 13 44-190-58-34z" fill="#a0c4d2" data-map="hide"/>
-  <g stroke="#644329" stroke-width="2.8" stroke-linejoin="round">
-    <path d="M98 280l171 15V199L98 184Z" fill="#bb8650"/>
-    <path d="M269 295l70-65V134l-70 65Z" fill="#96643e"/>
-    <path d="M98 184l171 15 70-65-171-15Z" fill="#e1af74"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Closed box with marks and two loose faces</title>
+  <rect x="0" y="0" width="720" height="300" rx="18" fill="#C7E1EB" data-map="hide"/>
+  <path d="M40.0 250.0L244.0 298.0L244.0 213.0L40.0 165.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M244.0 298.0L320.0 230.0L320.0 145.0L244.0 213.0Z" fill="#CF9C63" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M40.0 165.0L244.0 213.0L320.0 145.0L116.0 97.0Z" fill="#F0CF9E" stroke="#8F4A26" stroke-width="3"/>
+  <circle cx="53.6" cy="239.6" r="9" fill="#BC3B25" stroke="#9C2F22" stroke-width="1.7"/>
+  <path d="M264.4 154.5L295.4 147.8M276.7 143.4L283.1 158.8" fill="none" stroke="#153449" stroke-width="5"/>
+  <path d="M295.3 201.1L310.5 170.5M310.5 187.5L295.3 184.1" fill="none" stroke="#153449" stroke-width="5"/>
+  <g transform="translate(388 92) rotate(-5)">
+    <rect x="0" y="0" width="85" height="136" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="3"/>
+    <circle cx="13" cy="123" r="9" fill="#BC3B25" stroke="#9C2F22" stroke-width="1.7"/>
   </g>
-  <circle cx="107" cy="271" r="6.5" fill="#a22e2d" stroke="#fff4e8" stroke-width="2.2"/>
-  <path d="M316 132l11 12m0-12-11 12" fill="none" stroke="#153449" stroke-width="4" stroke-linecap="round"/>
-  <path d="M160 177l70-52m-7 58 69-52" stroke="#bb8650" stroke-width="1.8" fill="none"/>
-  <g transform="translate(371 99) matrix(1 .06 -.15 .93 0 0)">
-    <path d="M15 0h145v225H15Z" fill="#c99762" stroke="#644329" stroke-width="2.5"/>
-    <path d="M160 0h90v225h-90Z" fill="#e9b880" stroke="#644329" stroke-width="2.5"/>
-    <path d="M28 211L237 13" fill="none" stroke="#153449" stroke-width="4" stroke-linecap="round"/>
-    <circle cx="28" cy="211" r="7" fill="#a22e2d" stroke="#fff4e8" stroke-width="2.5"/>
-    <path d="M229 5l16 16m0-16-16 16" fill="none" stroke="#153449" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(506 76) rotate(4)">
+    <rect x="0" y="0" width="204" height="136" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="3"/>
+    <path d="M182.0 4.0L200.0 22.0M200.0 4.0L182.0 22.0" fill="none" stroke="#153449" stroke-width="3.4"/>
   </g>
 </svg>

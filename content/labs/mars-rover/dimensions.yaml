@@ -1,13 +1,17 @@
 # Centimetres except numbered marks and the durations (seconds).
-track_length: 55
-track_width: 6
+strip_length: 29.7
+strip_overlap: 3
+track_length: 56.4
+track_width: 8
+first_mark_from_edge: 3
+lane_offset: 1.75
 paper_thickness: 0.035
 mark_spacing: 5
 last_mark: 10
 lid_width: 4
 lid_height: 0.9
 rock_width: 3
-rock_side_offset: 4.8
+rock_side_offset: 5.8
 target_mark: 8
 command_marks: [1, 3, 5]
 expected_stop_marks: [6, 8, 10]

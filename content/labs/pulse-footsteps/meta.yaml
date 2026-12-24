@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: pulse-footsteps
 views:
   preview: { position: [8, -24, 35], target: [0, 0, 1], scale: 36, size: [1440, 760] }
   lab: { position: [3, -27, 38], target: [0, 0, 1], scale: 35, size: [1440, 600] }
 minutes: 15
 age: 7–12
+next: ruler-reaction
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 30 s
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

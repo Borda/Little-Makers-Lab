@@ -1,24 +1,28 @@
-version: v2.1
+version: v3.0
 model: reel-drive
 views:
   preview: { position: [-4, -22, 16], target: [0, 0, 2.45], lens: 63, size: [1440, 880] }
   lab: { position: [1, -22, 16], target: [0, 0, 2.55], lens: 55, size: [1440, 830] }
 minutes: 40
-age: 7–12
+age: 10–12
+next: spool-on-string
 difficulty: medium
 verification: geometry
 layout: guide
 image: drawings/cover.svg
 illustrations:
-  - drawings/parts.svg
-  - drawings/assembly.svg
+  - drawings/cut-discs.svg
+  - drawings/stack-reels.svg
+  - drawings/pierce-centres.svg
+  - drawings/mount-reels.svg
+  - drawings/fit-band.svg
   - drawings/mount-dancers.svg
   - drawings/turn-large.svg
   - drawings/turn-small.svg
 trial_values: [Ø 4 cm, Ø 2 cm]
 troubleshooting:
-  - { image: drawings/pinched-axis.svg, step: 2 }
-  - { image: drawings/belt-off-track.svg, step: 3 }
+  - { image: drawings/pinched-axis.svg, step: 3 }
+  - { image: drawings/belt-off-track.svg, step: 5 }
 sheet:
   image: drawings/cutting-sheet.svg
   outlines_mm: [[50, 50, 3], [40, 40, 1], [30, 30, 2], [20, 20, 1], [15, 15, 2]]

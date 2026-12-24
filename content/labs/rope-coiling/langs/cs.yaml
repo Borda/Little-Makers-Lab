@@ -1,44 +1,46 @@
 title: Provázek v osmičce
-question: 🔮 Odhadni – Na kterém smotku se tah častěji zadrhne?
+question: 🔮 Odhadni – Kolikrát se natažený provázek překlopí po kruhu a po osmičce?
 materials:
-  - item: 🧶 Silný měkký provázek
-    detail: 120 cm
+  - item: 🧶 Plochý provázek
+    detail: 150 cm
+    alternative: tkanička, stuha
+  - item: 🟨 Lepicí páska
 tools:
-  - item: 🥛 2 papírové kelímky
-    detail: průměr asi 8 cm
-  - item: 📏 Pravítko
+  - item: 🥫 2 stejné plné plechovky
+    detail: průměr asi 7 cm
+  - item: 📏 Pravítko 30 cm, ✂️ nůžky a ✏️ tužka
 steps:
-  - 🧑 Na stole obtoč jeden kelímek. Pokládej závity na sebe, konec nech nahoře. Vyber, který tvar smotku bys vzal na výlet.
-  - Zvedni kelímek. Pomalu tahej horní konec po stole. Počítej, kdy musíš smotek uvolnit rukou.
-  - Provázek narovnej. Kelímky dej 4 cm od sebe. Obmotávej je střídavě do osmičky. Zvedni je a táhni stejně.
-  - ✅ Zapiš počty za oba tvary. Celý pár zkus 3×, ve druhém kole začni osmičkou.
-rows: [Kolo, Kruh, Osmička]
-variants: ["1", "2", "3"]
-reason: V kruhu se závity točí stejným směrem. V osmičce se jejich směr střídá.
-help: Buďte u pokusu. Provázek patří na stůl, daleko od krku a malých dětí. Při zadrhnutí netahejte silou.
+  - Zapiš oba tipy do tabulky. Začátek provázku přilep naplocho k hladké zemi. Obtoč ho 4× kolem plechovky, pořád stejným směrem.
+  - Plechovku zvedni rovně vzhůru. Smotek nech ležet.
+  - Volný konec pomalu táhni od pásky a neotáčej ho v prstech. Rovný provázek přilep i na konci. Spočítej překlopení a zapiš 1. kolo.
+  - Odlep provázek a narovnej ho naplocho. Obtoč 2 osmičky kolem dvou plechovek. ✅ Zvedni je, provázek natáhni, počítej a zapiš. Obojí zopakuj.
+rows: [Překlopení, Kruh, Osmička]
+variants: ["Můj tip", "1. kolo", "2. kolo"]
+reason: Vyšel ti tip? Každá smyčka provázek při natažení stočí, a tak se překlápí. V kruhu jdou smyčky stejným směrem, takže překlopení přibývají. V osmičce se směr střídá, takže další smyčka stočení zruší. Proto se do osmičky skládají dlouhé kabely.
+help: Buďte poblízku. Provázek patří na zem, daleko od krku a malých dětí. Po pokusu ho ukliďte. Plechovky nechte zavřené.
+easier: Mladší pomocník nahlas počítá obtočení a zvedá plechovky.
+next: Smotáno! Teď uvaž provázek na klacek, ať drží.
 challenges:
-  - Za zadrhnutí udělej čárku.
-  - Sečti zadrhnutí pro každý tvar.
-  - Tipni počet pro širší osmičku. Narovnej provázek, tahej stejně a počítej.
-how: 🛠️ Sviň provázek
-why: 💡 Pochop směr závitů
-test: 🧪 Porovnej zadrhnutí
+  child: Obtoč kruh 2× místo 4×. O kolik se liší počet překlopení?
+  teen: Najdi pravidlo. Tipni překlopení pro 3 a 5 obtočení kruhu a tip ověř.
+how: 🛠️ Smotej provázek
+why: 💡 Pochop směr smyček
+test: 🧪 Porovnej překlopení
 improve: 🚀 Vylepši smotek
-gap: Mezera mezi kelímky
+gap: Mezera mezi plechovkami
 construction:
   - [
-      "Začni kruhem",
-      "🧑 S dospělým narovnej 120 cm provázku na stole. Otoč kelímek dnem nahoru. Přidrž u jeho okraje jeden konec a veď provázek jednou kolem dokola.",
+      "Obtoč kruh",
+      "Přilož pravítko podél provázku 5× za sebou, to je 150 cm, a tam ho ustřihni. Začátek provázku přilep naplocho k zemi. Plechovku postav 10 cm od pásky. Provázek veď nejdřív po straně blíž k tobě a pak 4× dokola. Pokládej ho na stěnu naplocho a každou smyčku nad předchozí. Volný konec nech nahoře.",
     ]
   - [
-      "Ulož další závity",
-      "Pokračuj stejným směrem, každý závit polož na předchozí. Poslední konec nech volně nahoře. Zvedni kelímek rovně vzhůru a vyzkoušej kruh.",
+      "Natáhni a spočítej překlopení",
+      "Volný konec drž mezi palcem a ukazováčkem a táhni ho od pásky, dokud není provázek rovný. Přilep ho a prstem jeď od jedné pásky ke druhé. Úzké místo, kde vidíš jen hranu, je jedno překlopení. Pak odlep obě pásky a provázek narovnej naplocho, bez překlopení.",
     ]
   - [
-      "Přejdi šikmo",
-      "Provázek zase narovnej. Mezi okraji obrácených kelímků nech 4 cm. Obtoč levý kelímek zvenku a přejdi šikmo mezerou k pravému.",
+      "Obtoč dvě osmičky",
+      "Postav první plechovku 10 cm od pásky a druhou 4 cm za ni. Provázek veď před první, mezerou za druhou, kolem ní dopředu a mezerou za první. To je jedna osmička. Obtoč ji 2×. Konec vytáhni dopředu.",
     ]
-  - [
-      "Dokonči osmičku",
-      "Obejdi pravý kelímek opačným směrem a překřiž provázek v mezeře. Opakuj stejnou cestu. Nech konec nahoře a oba kelímky zvedni bez posunutí smotku.",
-    ]
+checks:
+  - ["Smyčka se stáhla do očka", "Přestaň táhnout. Očko povol prsty a volný konec přitom neotáčej. Pak táhni pomaleji."]
+  - ["Provázek je překlopený už na plechovce", "Odmotej ho až k překlopení. Narovnej ho naplocho a obtoč znovu."]

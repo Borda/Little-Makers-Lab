@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: rain-stick
 views:
   preview: { position: [-9, -38, 22], target: [0, 0, 2.2], scale: 31, size: [1440, 880] }
   lab: { position: [-8, -39, 19], target: [0, 0, 2.25], scale: 31, size: [1440, 540] }
 minutes: 25
 age: 7–12
+next: movie-footsteps
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 25 cm
 comparison: drawings/tilts.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,14 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 181">
-  <title>Card frame with two paper strips taped along the sides of a five-centimetre notch</title>
-  <rect data-map="hide" x="2" y="2" width="356" height="177" rx="15" fill="#e1eef4"/>
-  <ellipse cx="176" cy="158" rx="138" ry="13" fill="#c6dce7"/>
-  <path d="M108 60 146 40v94l-38 20z" fill="#ffefc7" stroke="#99652c" stroke-width="2.4" stroke-linejoin="round"/>
-  <path d="M173 60 211 40v94l-38 20z" fill="#ffefc7" stroke="#99652c" stroke-width="2.4" stroke-linejoin="round"/>
-  <path d="M45 61 108 61 146 41h65l-38 20h91l66-33v-5l-220 0-65 33z" fill="#936339" stroke="#6b4c32" stroke-width="2.2" stroke-linejoin="round"/>
-  <path d="M45 56h63l38-20h65l-38 20h91l66-33H110z" fill="#d2a15d" stroke="#6b4c32" stroke-width="2.2" stroke-linejoin="round"/>
-  <path d="M108 56l38-20h-13l-38 20zM173 56l38-20h13l-38 20z" fill="#ffe5aa"/>
-  <path d="M87 52 132 28h13l-45 24zM185 52 230 28h13l-45 24z" fill="#ffbe57" stroke="#a96c27" stroke-width="1.1"/>
-  <path d="M113 72h56m-56-6v12m56-12v12" fill="none" stroke="#153449" stroke-width="2"/>
-  <text x="141" y="98" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19" text-anchor="middle" fill="#153449">5 cm</text>
-  <path d="m120 143 18-9m47 9 18-9" fill="none" stroke="#d3a76a" stroke-width="1.6" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two paper strips hang through a notch in a card held on a table edge by a book</title>
+  <rect x="0" y="0" width="600" height="320" rx="14" fill="#DCEBF1"/>
+  <path d="M-71.0 75.8L721.0 75.8L765.0 38.8L-27.0 38.8Z" fill="#CFE0E7" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M-71.0 75.8L721.0 75.8L721.0 97.8L-71.0 97.8Z" fill="#A9C2CD" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M242.5 122.0L286.5 85.0L286.5 250.0L242.5 287.0Z" fill="#FFF3CF" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M297.5 122.0L341.5 85.0L341.5 250.0L297.5 287.0Z" fill="#F0DCA4" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M176.5 122.0L242.5 122.0L286.5 85.0L341.5 85.0L297.5 122.0L363.5 122.0L473.5 29.6L286.5 29.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+  <path d="M242.5 121.5L231.5 121.5L275.5 84.5L286.5 84.5Z" fill="#FFF9E6" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M297.5 121.5L308.5 121.5L352.5 84.5L341.5 84.5Z" fill="#FFF9E6" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M246.9 116.3L227.1 116.3L260.1 88.6L279.9 88.6Z" fill="#FFC94A" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M304.1 116.3L323.9 116.3L356.9 88.6L337.1 88.6Z" fill="#FFC94A" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M256.2 40.3L410.2 40.3L457.0 1.0L303.0 1.0Z" fill="#5FA8D8" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M256.2 68.9L410.2 68.9L410.2 40.3L256.2 40.3Z" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M410.2 68.9L457.0 29.6L457.0 1.0L410.2 40.3Z" fill="#3F86BC" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M260.6 59.0L405.9 59.0" fill="none" stroke="#4A6273" stroke-width="1"/>
+  <path d="M260.6 50.2L405.9 50.2" fill="none" stroke="#4A6273" stroke-width="1"/>
+  <g data-role="dimension">
+    <path d="M242.5 300L297.5 300M242.5 294L242.5 306M297.5 294L297.5 306" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="347.5" y="310" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">5 cm</text>
+  </g>
 </svg>

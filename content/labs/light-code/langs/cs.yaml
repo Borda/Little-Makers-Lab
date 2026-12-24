@@ -1,25 +1,30 @@
 title: Světelná abeceda
-question: 🔮 Odhadni – Vyčte kamarád písmeno z délky svitu a pauzy?
+question: 🔮 Odhadni – Kolik ze tří tajných písmen přečte kamarád jen ze světla?
 materials:
-  - item: 📄 Bílý papír a 3 kartičky
+  - item: 📄 Bílý papír A5 a 2 papírky na zápis
+  - item: 📄 Tvrdý papír
+    detail: na 3 kartičky 5 × 5 cm
+  - item: 📄 Žlutý tvrdý papír
+    detail: na kartu 10 × 15 cm
 tools:
   - item: 🔦 Slabá svítilna
-    alternative: žlutá karta místo svitu
-  - item: ✏️ Tužka a 🕒 hodiny se sekundami
-  - item: 📚 Kniha pod svítilnu
+    alternative: nebo místo svitu ukaž kartu
+  - item: 📚 Kniha asi 4 cm tlustá a 🕒 stopky
+  - item: ✏️ 2 tužky, 📏 pravítko a ✂️ nůžky
 steps:
-  - Napiš na karty E, T, A. Nacvičte kódy z obrázku. Krátký svit trvá 1 s, počítej „raz“. Dlouhý trvá 3 s, počítej „raz, dva, tři“.
-  - 🧑 Dospělý hlídá, ať svítilna nemíří do očí. Polož ji na knihu, ať míří na papír. V A zhasni na 1 s a počítej „raz“. Bez svítilny ukazuj žlutou kartu.
-  - Tajně lízni kartu. Zapiš a pošli kód. Vrať a zamíchej. Čekej 3 s.
-  - ✅ Kamarád píše tip. Po třech tazích srovnejte zápisy a zkuste znovu.
-rows: [Tah, Písmeno z karty, Kamarádův tip]
+  - Narýsuj a vystřihni karty, na kartičky napiš E, T, A. Nacvičte tiché sekundy. Klíč je u 💡.
+  - Opři svítilnu o knihu. 🧑 Dospělý ji rozsvítí a hlídá, ať svítí jen na papír. Sedněte si vedle sebe. Tipněte, kolik písmen kamarád přečte.
+  - Zamíchej, tajně lízni písmeno a zapiš ho na papírek. Drž svítilnu a zakryj ji žlutou kartou. Odkryj ji na 1 s za tečku, na 3 s za čárku. Pauza v A trvá 1 s.
+  - Kamarád píše na druhý papírek, co přečetl. Vrať kartičku. ✅ Po třech tazích vyplňte tabulku a sečtěte shody.
+rows: [Tah, Písmeno z kartičky, Kamarád přečetl]
 variants: ["1", "2", "3"]
-reason: Krátký svit je tečka, dlouhý čárka. E je jen tečka, T jen čárka a A tečka, pauza a čárka. Kamarád písmeno pozná podle délky svitu i mezery. Podobně posílají zprávy světlem lodě.
-help: Rozsviťte v místnosti. Nemiřte do očí. Bez laseru a blikání. Při citlivosti či nepohodlí použijte kartu.
+reason: Krátký svit je tečka, dlouhý čárka. Oba máte stejný klíč, a tak kamarád změní délku světla zpátky na písmeno. Vyšel vám tip? Lampou si tak psali i námořníci.
+help: V pokoji nechte světlo. Nemiřte do očí, bez laseru a blikání. Vadí někomu záblesky? Hrajte jen se žlutou kartou.
 challenges:
-  - Kartou ukaž krátký a dlouhý znak.
-  - Která písmena si kamarád spletl?
-  - Pošli vzkaz na další straně.
+  child: Zakryjte klíč. Hrajte znovu, pište na rub papírků. O kolik se liší počet shod?
+  teen: Pošli slovo na další straně. Tipni počet shod.
+easier: Hraj jen s kartičkami E a T. Každé písmeno je jediný svit.
+next: Světlo za roh nedosvítí. Co tam doletí?
 how: 🛠️ Připrav si abecedu
 test: 🧪 Pošli tři tajná písmena
 why: 💡 Pochop tečku a čárku
@@ -27,11 +32,11 @@ improve: 🚀 Vylepši vzkaz
 gap: Krátký svit
 extension_title: Zpráva pro druhou stanici
 extension_question: 🔮 Odhadni – Kolik písmen kamarád přečte správně? Kde se může splést?
-extension_supplies: Asi 10 min navíc · dva listy na zápis a tužka pro každého
-extension_skill: Rozsviťte v místnosti. 🧑 Dospělý zkontroluje slabou svítilnu namířenou na papír. Bez laseru a blikacího režimu. Při citlivosti nebo nepohodlí použij žlutou kartu.
-extension_step1: Dohodni s kamarádem dva vzkazy. TEA znamená „čas na pití“ a EAT „čas na svačinu“. Jeden si vyber a tajně ho napiš na svůj list.
-extension_step2: Až kamarád kývne, pošli tři písmena. Najdi klíč E, T, A na první straně. Sviť 1 s za tečku a 3 s za čárku. Zhasni na 1 s uvnitř A a na 3 s mezi písmeny. Místo svitu ukazuj stejně dlouho žlutou kartu. V pauze ji schovej pod stůl.
-extension_step3: Kamarád sleduje papír nebo kartu a zapisuje tečky a čárky. Při delší pauze oddělí skupinu svislou čarou. Po třetím písmenu zhasni nebo schovej kartu. Kamarád přepíše skupiny na písmena. Nejisté písmeno označí otazníkem.
-extension_test: Srovnej zápisy. Spočítej shody na stejných místech z 3 písmen. Na nový řádek pošli druhý vzkaz ze stejného místa a stejným způsobem.
+extension_supplies: Asi 10 min navíc · dva listy na zápis, jeden pro každého
+extension_skill: Oddělíš písmena delší pauzou. 🧑 Dospělý znovu zkontroluje svítilnu. V pokoji nechte světlo, sviťte jen na papír, bez laseru a blikání. Vadí někomu záblesky? Hrajte jen se žlutou kartou.
+extension_step1: Dohodni s kamarádem dva vzkazy. TEA znamená „čas na pití“ a EAT „čas na svačinu“. Jeden tajně napiš na svůj list. Kamarád tipne, kolik písmen přečte.
+extension_step2: Zakryj světlo žlutou kartou. Až kamarád kývne, pošli tři písmena podle klíče na první straně. Mezi písmeny nech světlo zakryté 3 s. Bez svítilny ukazuj stejně dlouho žlutou kartu a v pauze ji schovej pod stůl.
+extension_step3: Kamarád zapisuje na svůj list tečky a čárky. Při delší pauze udělá svislou čáru. Po třetím písmenu nech světlo zakryté nebo kartu schovanou. Kamarád přepíše znaky mezi čarami na písmena. Nejisté označí otazníkem.
+extension_test: Srovnejte listy. Kolik ze 3 písmen je stejných na stejném místě? Pak na nový řádek pošli druhý vzkaz ze stejného místa a stejným způsobem.
 extension_reason: Delší pauza rozdělí tečky a čárky na písmena. Když po E počkáš jen 1 s a pošleš T, kamarád může přečíst A.
-extension_prompt: Zapiš oba vzkazy, přijatá písmena a počet shod. Hraješ sólo? Přečti • | • — | — podle klíče. Zapiš písmena i význam a ověř je v kroku 1.
+extension_prompt: Zapiš sem oba vzkazy, přijatá písmena a počet shod. Hraješ sólo? Přečti • | • — | — podle klíče. Zapiš písmena i význam a ověř je v kroku 1.

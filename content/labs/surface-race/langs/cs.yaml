@@ -1,43 +1,58 @@
 title: Závod na různých površích
-question: 🔮 Odhadni – Kde autíčko dojede dál?
+question: 🔮 Odhadni – Kam autíčko dojede na podlaze a kam na koberci?
 materials:
-  - item: 🟨 Papírová páska na značky
+  - item: 🟨 Papírová páska a ✏️ tužka
+  - item: 🟥 Koberec nebo velký ručník
 tools:
-  - item: 🛒 Malé autíčko bez pohonu, metr
-  - item: 🟫 Tenká pevná deska 30 × 15 cm
-  - item: 📚 Kniha silná asi 3 cm
+  - item: 🚗 Malé autíčko s volnými koly
+  - item: 🟫 Tenká pevná deska
+    detail: 30 × 15 cm
+  - item: 📚 Kniha 3 cm a 📏 metr
 steps:
-  - 🧑 Podlož desku knihou na rovné holé podlaze. Přilep dolní hranu a označ ji 0 cm.
-  - Označ start přední nápravy. Pusť auto bez postrčení. Změř od 0 cm k zastavené přední nápravě.
-  - Přesuň rampu na koberec až po jízdě na holé podlaze. Přilep dolní hranu. Zachovej výšku, start i nulu. Pusť auto stejně a změř dojezd.
-  - Zkus ještě dvě jízdy na každém povrchu. Zapiš, kde auto případně uvázlo.
+  - Na hladké podlaze opři desku o 📚 knihu. 🧑 Dospělý ji podrží a ty ji přilep. Start nalep napříč, 12 cm od horního konce.
+  - Tipni, kam auto dojede, a nalep tam na podlahu pásku. Postav přední kola na start. Pusť auto a nestrkej.
+  - Počkej, až samo zastaví. 📏 Změř od paty rampy k předním kolům. ✅ Zapiš to a jeď ještě dvakrát.
+  - Přenes rampu i knihu na koberec a zase je přilep. Start nech stejný. Tipni nový cíl a jeď třikrát.
 rows: [Jízda, Podlaha (cm), Koberec (cm)]
 variants: [První, Druhá, Třetí]
-reason: Vyšel ti tip? Měkký povrch se pod koly stlačí a může jízdu brzdit. Zkus si představit vozík na trávě.
-help: Zajistěte volnou dráhu mimo chodbu. Stop, pokud se rampa či koberec hýbe.
+reason: Koberec se pod kolem promáčkne. Kolo leze z důlku, a tak auto zastaví dřív. Vyšel ti tip? Zkus tlačit jízdní kolo po chodníku a po trávě.
+help: Uvolněte dráhu mimo dveře a chodbu. Když se rampa nebo koberec hýbe, zastavte pokus.
 challenges:
-  - "Ukaž, kde závodník končí."
-  - "Porovnej první dojezdy v cm."
-  - "Tipni překryv dojezdů. Porovnej nejkratší a nejdelší."
+  child: Vyber třetí povrch, třeba deku. Mezi která dvě čísla z tabulky se trefí?
+  teen: Dej na koberci pod rampu až 3 knihy. S kolika dojede auto jako na podlaze?
+easier: Mladší závodník měří bez čísel. Počítá svoje chodidla od rampy k autu.
+next: Tady se měnila podlaha. Co když změníš pneumatiky?
 how: 🛠️ Postav rampu
 why: 💡 Pochop valení
-test: "🧪 Vyber cíl závodu"
-improve: 🚀 Vylepši porovnání
+test: 🧪 Změř dojezdy
+improve: 🚀 Vylepši závod
 gap: Výška rampy
 construction:
   - [
-      "Nachystej dráhu",
-      "Najdi na rovné podlaze místo mimo chodbu. Za deskou 30 × 15 cm nech volno na dojezd. Zkus prstem, jestli se všechna kola autíčka volně točí.",
+      "Roztoč kola",
+      "Zvedni auto za střechu. Roztoč prstem každé kolo. Točí se všechna volně? Když některé drhne, vyber jiné auto.",
     ]
   - [
-      "Podepři desku",
-      "🧑 S dospělým polož knihu silnou asi 3 cm na podlahu. O její okraj opři krátký konec desky. Druhý konec leží na podlaze. Nekýve se deska?",
+      "Postav rampu",
+      "Najdi hladkou podlahu mimo chodbu. Před rampou nech asi 2 metry volno. Krátký konec desky polož na knihu. 🧑 Dospělý desku drží. Ty přilep horní konec ke knize a dole oba rohy k podlaze. Uprostřed nech místo pro kola.",
     ]
   - [
-      "Označ rampu",
-      "Přelep dolní hranu páskou až na podlahu. Tady bude nula. Postav auto čumákem dolů, všemi koly na desce. Vedle středu předního kola nalep kousek pásky.",
+      "Nalep start",
+      "Od horního konce desky odměř 12 cm. Nalep tam pásku rovně napříč. Uhlaď ji prstem, ať o ni kola nezakopnou.",
     ]
   - [
-      "Zkontroluj start",
-      "Přilož nulu metru k dolní hraně. Přední kola vrať ke značce. Ověř výšku 3 cm. První jízdu připrav na holé podlaze. 💡 Máš auto z pokusu Brzda z plsti? Sundej celý brzdový proužek.",
+      "Nalep svůj tip",
+      "Kam podle tebe auto dojede? Nalep tam na podlahu kousek pásky. Až bude jízda hotová, uvidíš, jak blízko byl tvůj tip.",
     ]
+  - ["Pusť auto", "Postav auto rovně, předními koly na start. Zvedni ruku a nestrkej do něj."]
+  - [
+      "Změř dojezd",
+      "Počkej, až auto samo zastaví. Nulu metru dej k patě rampy, tedy k dolnímu okraji desky. Odečti, kde stojí střed předních kol. Zapiš centimetry do tabulky. Zůstalo auto na rampě? Zapiš „rampa“.",
+    ]
+  - [
+      "Přesuň rampu na koberec",
+      "Ručník místo koberce nejdřív přilep za rohy k podlaze. Odlep rampu a přenes knihu i desku. Obě stojí celé na koberci. Přilep je jako předtím. Start na desce nech. Hýbe se rampa nebo koberec? Nejezdi a přilep je znovu. 💡 Máš auto z pokusu Brzda z plsti? Sundej celý brzdový proužek.",
+    ]
+checks:
+  - ["Auto sjede stranou", "Postav ho na start rovně. Zkontroluj, jestli deska neleží nakřivo. Jízdu zopakuj."]
+  - ["Auto uvázne na hraně", "Deska dole odstává. Přitlač ji ke koberci a přilep znovu. Jízdu zopakuj."]

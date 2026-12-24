@@ -1,33 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M44 174L93 78H363L314 174Z" fill="#edcd95" stroke="#153449" stroke-width="3" />
-<path d="M93 78V46H363V78Z" fill="#bf9257" stroke="#153449" stroke-width="3" />
-<path d="M314 174L363 78V46L314 142Z" fill="#a77748" stroke="#153449" stroke-width="3" />
-<g transform="translate(226 164) rotate(0) scale(1)">
-<path d="M0 0l38 -76v-54L0 -54Z" fill="#337b72" stroke="#153449" stroke-width="3" />
-<path d="M0 -54h79v54h-79Z" fill="#337b72" stroke="#153449" stroke-width="3" />
-<path d="M0 -54l38 -76h79l-38 76Z" fill="#7fc0aa" stroke="#153449" stroke-width="3" />
-<path d="M42 -108h32v32h-32Z" fill="#fffaf0" stroke="none" stroke-width="3" />
-<text x="58" y="-83" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#153449">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" stroke-linecap="round" stroke-linejoin="round">
+  <title>Number three different boxes on top</title>
+  <path d="M110.0 176.0L79.8 123.9L79.8 101.5L110.0 153.6Z" fill="#CF9026" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M110.0 176.0L167.4 176.0L167.4 153.6L110.0 153.6Z" fill="#E3A535" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M110.0 153.6L167.4 153.6L137.2 101.5L79.8 101.5Z" fill="#F9CC62" stroke="#8A5A12" stroke-width="2.2"/>
+  <text data-role="part" x="123.58" y="138" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2</text>
+  <path d="M208.0 176.0L181.3 130.0L181.3 94.2L208.0 140.2Z" fill="#C24A34" stroke="#9C2F22" stroke-width="2.2"/>
+  <path d="M208.0 176.0L264.0 176.0L264.0 140.2L208.0 140.2Z" fill="#D9583F" stroke="#9C2F22" stroke-width="2.2"/>
+  <path d="M208.0 140.2L264.0 140.2L237.3 94.2L181.3 94.2Z" fill="#F08A6C" stroke="#9C2F22" stroke-width="2.2"/>
+  <text data-role="part" x="222.644" y="127.598" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1</text>
+  <path d="M303.2 176.0L275.5 128.3L275.5 83.5L303.2 131.2Z" fill="#43907C" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M303.2 176.0L373.2 176.0L373.2 131.2L303.2 131.2Z" fill="#53A48F" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M303.2 131.2L373.2 131.2L345.5 83.5L275.5 83.5Z" fill="#8CCDB6" stroke="#0B5A55" stroke-width="2.2"/>
+  <text data-role="part" x="310.34" y="117.77" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3</text>
+  <g data-symbol="supplies/pen" transform="translate(351.34 91.83)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
 </g>
-<g transform="translate(155 167) rotate(0) scale(1)">
-<path d="M0 0l41 -82v-26L0 -26Z" fill="#b67720" stroke="#153449" stroke-width="3" />
-<path d="M0 -26h65v26h-65Z" fill="#b67720" stroke="#153449" stroke-width="3" />
-<path d="M0 -26l41 -82h65l-41 82Z" fill="#edb947" stroke="#153449" stroke-width="3" />
-<path d="M36 -83h32v32h-32Z" fill="#fffaf0" stroke="none" stroke-width="3" />
-<text x="52" y="-58" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#153449">2</text>
 </g>
-<g transform="translate(84 162) rotate(0) scale(1)">
-<path d="M0 0l36 -72v-43L0 -43Z" fill="#ac3e2e" stroke="#153449" stroke-width="3" />
-<path d="M0 -43h63v43h-63Z" fill="#ac3e2e" stroke="#153449" stroke-width="3" />
-<path d="M0 -43l36 -72h63l-36 72Z" fill="#e87556" stroke="#153449" stroke-width="3" />
-<path d="M33 -95h32v32h-32Z" fill="#fffaf0" stroke="none" stroke-width="3" />
-<text x="49" y="-70" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#153449">1</text>
-</g>
-<path d="M44 144h270v32h-270Z" fill="#b1824e" stroke="#153449" stroke-width="3" />
-<path d="M44 143h18v34h-18Z" fill="#FFE155" stroke="#153449" stroke-width="3" />
-<path d="M92 45h19v34h-19Z" fill="#FFE155" stroke="#153449" stroke-width="3" />
-<path d="M44 174L93 78" fill="none" stroke="#FFE155" stroke-width="7" />
-<g transform="translate(29 91) rotate(0.0) scale(1)">
-<path d="M0 0H38.0m-11 -9l11 9 -11 9" fill="none" stroke="#066E69" stroke-width="5" />
-</g>
+<!-- end supplies/pen -->
+  </g>
+  <g data-role="dimension">
+    <path d="M96 176L65.76 123.9M90.81 179L101.2 173M60.57 126.9L70.95 120.9" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="72.88" y="163.96" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">6 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M303.2 190L373.2 190M303.2 184L303.2 196M373.2 184L373.2 196" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="338.2" y="218" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">5 cm</text>
+  </g>
 </svg>

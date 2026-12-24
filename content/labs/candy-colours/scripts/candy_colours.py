@@ -73,7 +73,9 @@ def _measure(d, plate, water, sweets):
         bottom = min(point.z for point in points)
         top = max(point.z for point in points)
         check(bottom, floor.center.z)
-        check(level, (bottom + top) / 2)
+        check(level - bottom, d["water_depth"])
+        if level >= top:
+            raise ValueError("Keep the tops of the sweets above the water")
         check(top - bottom, d["sweet_height"])
         if max(point.xy.length for point in points) >= radius:
             raise ValueError("Sweet extends beyond the flat base")
@@ -91,7 +93,7 @@ def assemble() -> None:
     """Check the shared positions once and display the alternating ring C."""
     d = dimensions()
     plate = _saucer(d)
-    clear = material("Water", (0.67, 0.92, 0.99), (1, 1, 1), 0, 0.04)
+    clear = material("Water", (0.82, 0.95, 1), (1, 1, 1), 0, 0.04)
     shader = clear.node_tree.nodes.get("Principled BSDF")
     shader.inputs["Transmission Weight"].default_value = 1
     shader.inputs["IOR"].default_value = 1.33
@@ -102,8 +104,10 @@ def assemble() -> None:
     water = bpy.context.object
     water.name = "Water"
     water.data.materials.append(clear)
+    # Water casts no shadow, so light still reaches the white plate and the sweets below it.
+    water.visible_shadow = False
     red = material("Cherry", (0.62, 0.004, 0.022), (15, 15, 15), 0.005, 0.24)
-    yellow = material("Lemon", (1, 0.69, 0.003), (15, 15, 15), 0.005, 0.24)
+    yellow = material("Lemon", (1, 0.76, 0.02), (15, 15, 15), 0.005, 0.24)
     sweets = []
     radius = d["ring_diameter"] / 2
     for i in range(6):

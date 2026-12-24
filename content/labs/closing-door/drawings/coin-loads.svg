@@ -1,16 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 106">
-  <g fill="#eac17f" stroke="#9d703c" stroke-width="3" stroke-linejoin="round">
-    <path d="M71 26h46l11 12v54H60V38Z"/>
-    <path d="M216 26h46l11 12v54h-68V38Z"/>
-    <path d="M361 26h46l11 12v54h-68V38Z"/>
-  </g>
-  <g fill="none" stroke="#295674" stroke-width="3" stroke-linecap="round">
-    <path d="M94 26V9m145 17V9m145 17V9"/>
-    <path d="M66 43h56m89 0h56m89 0h56" stroke="#b37c3a"/>
-  </g>
-  <g fill="#453524">
-    <text x="94" y="77" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2</text>
-    <text x="239" y="77" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4</text>
-    <text x="384" y="77" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 118" stroke-linecap="round" stroke-linejoin="round">
+  <title>The door with no coins, two coins and four coins</title>
+  <rect x="14" y="3" width="104" height="78" rx="0" fill="#EC934E" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="14" y="74.5" width="104" height="6.5" rx="0" fill="#D67B38"/>
+  <path d="M96.0 42.0L138.0 42.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="94.6" y="32.9" width="19.5" height="18.2" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="count" x="66" y="111" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">0×</text>
+  <rect x="178" y="3" width="104" height="78" rx="0" fill="#EC934E" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="178" y="74.5" width="104" height="6.5" rx="0" fill="#D67B38"/>
+  <circle cx="197.5" cy="24.45" r="14" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="197.5" cy="59.55" r="14" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M260.0 42.0L302.0 42.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="258.6" y="32.9" width="19.5" height="18.2" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="count" x="230" y="111" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2×</text>
+  <rect x="342" y="3" width="104" height="78" rx="0" fill="#EC934E" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="342" y="74.5" width="104" height="6.5" rx="0" fill="#D67B38"/>
+  <circle cx="361.5" cy="24.45" r="14" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="361.5" cy="59.55" r="14" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="392.7" cy="24.45" r="14" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="392.7" cy="59.55" r="14" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M424.0 42.0L466.0 42.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="422.6" y="32.9" width="19.5" height="18.2" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="count" x="394" y="111" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4×</text>
 </svg>

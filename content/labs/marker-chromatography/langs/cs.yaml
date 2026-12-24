@@ -1,28 +1,30 @@
 title: Chromatografie fixů
 question: 🔮 Odhadni – Který fix zanechá na papíru nejvíc různých barev?
 materials:
-  - item: 📄 1 bílý filtr na kávu
+  - item: 📄 1 větší bílý filtr na kávu
     alternative: bílá papírová utěrka
-  - item: 💧 Voda a 🟨 páska
+  - item: 💧 Voda a 🟨 lepicí páska
 tools:
-  - item: 🖍️ 3 vodou smývatelné fixy
+  - item: 🖊️ 3 smývatelné fixy
     detail: černý, zelený, fialový
   - item: 🥛 Čirá nádoba
-    detail: šířka od 8 cm, výška 8–9 cm
-  - item: ✂️ Nůžky, 📏 pravítko, ✏️ tužka, 🕒 stopky
+    detail: šířka 8–12 cm, výška 8–9 cm
+  - item: ✏️ Dlouhá tužka, 📏 pravítko, ✂️ nůžky
+  - item: 🥏 Talíř, 🕒 stopky
 steps:
-  - 🧑 Vystřihni obdélník 7 × 10 cm. 📏 Od dolního okraje vyznač tužkou čáry ve 2 a 7 cm.
-  - Vyber fix do barevné hádanky. Na dolní čáru dej tečky třemi fixy, 2 cm od sebe. Zapiš tipy.
-  - 🧑 Nalij 5 mm vody. Páskou přichyť filtr na tužku přes nádobu. Ponoř jen dolní okraj.
-  - ✅ Až voda dojde k horní čáře, filtr vyndej, nejpozději po 10 min. Zapiš barvy od teček vzhůru.
+  - 🧑 Vystřihni z filtru obdélník 7 × 10 cm. Tužkou vyznač čáry 2 cm a 7 cm od kratšího okraje.
+  - Na dolní čáru udělej fixy tři tečky, 2 cm od sebe. Zapiš tip, kolik barev skrývají.
+  - Horní okraj přehni přes tužku a přilep. 🧑 S dospělým nalij do nádoby 5 mm vody. Ponoř jen dolní okraj. Spusť stopky.
+  - ⏳ Až voda dojde k horní čáře, nejpozději po 10 min, vyndej filtr na talíř. ✅ Zapiš barvy od tečky vzhůru.
 rows: [Fix, Můj tip, Barvy zdola]
 variants: [Černý, Zelený, Fialový]
-reason: Voda stoupá papírem a unáší rozpuštěná barviva. Barvivo, které se drží papíru, zůstane níž. To, které se drží vody, dojde výš, a tak se jeden fix rozdělí na víc barev.
-help: U stolu pomozte s nůžkami a vodou. Při rozlití zastavte a utřete. Bez ochutnávání.
+reason: Voda stoupá papírem a veze barviva. Jedno se drží papíru, a proto zůstane níž. Druhé dojede výš. Vyšel ti tip? Kápni vodu na čáru od fixu!
+help: Pomozte s nůžkami a vodou. Při rozlití zastavte a utřete. Bez ochutnávání.
 challenges:
-  - Ukaž, odkud nejvyšší barva vyrazila.
-  - Nad kterou tečkou je nejvíc barev?
-  - Tipni nejvyšší stopu. Změř od dolní čáry.
+  child: Která barva dojela nejvýš? Změř ji od dolní čáry nad každou tečkou.
+  teen: Mají dva různé černé fixy stejné barvy? Tipni si a zkus je na novém filtru.
+easier: Udělej jen jednu tečku a ukazuj, kam až barva dojela.
+next: Voda barvy rozdělila. Teď barvu ze zelí proměň!
 how: 🛠️ Připrav filtr s tečkami
 why: 💡 Pochop putování barev
 test: 🧪 Porovnej tři fixy
@@ -30,18 +32,33 @@ improve: 🚀 Vylepši pokus
 gap: Tečky od dolního okraje
 construction:
   - [
-      "Vyznač dvě čáry",
-      "🧑 S dospělým vystřihni z filtru obdélník 7 × 10 cm. Kratší stranu dej dolů. Od ní odměř na obou bocích 2 a 7 cm. Značky spoj tužkou podle pravítka.",
+      "Vystřihni obdélník",
+      "Uhlaď suchý filtr na stole. 📏 Nakresli na něj obdélník široký 7 cm a vysoký 10 cm. 🧑 Vedle dospělého ho ✂️ vystřihni, mimo tlustý šev. Má filtr dvě vrstvy? Druhý kus si schovej na další pokus.",
     ]
   - [
-      "Přidej tři tečky",
-      "Doprostřed spodní čáry udělej zelenou tečku. O 2 cm vlevo přidej černou a o 2 cm vpravo fialovou. Použij smývatelné fixy. Horní čáru nech čistou.",
+      "Nakresli dvě čáry",
+      "Polož obdélník kratší stranou k sobě. Na levém i pravém okraji udělej značky 2 cm a 7 cm od této strany. Přilož pravítko ke stejným značkám a spoj je ✏️ tužkou.",
+    ]
+  - [
+      "Udělej tři tečky",
+      "🖊️ Doprostřed dolní čáry udělej zelenou tečku. O 2 cm vlevo přidej černou a o 2 cm vpravo fialovou. Fialový fix můžeš vyměnit za svou barvu. Horní čáru nech prázdnou.",
     ]
   - [
       "Zkus závěs nasucho",
-      "Polož tužku přes prázdnou nádobu. Horní okraj filtru přehni přes tužku dozadu. Nech dole asi 2 mm nad dnem. Přelep ohyb ke dřevu na dvou místech.",
+      "Polož tužku přes prázdnou nádobu. Spusť filtr dovnitř, tečkami dolů. Zastav asi 2 mm nade dnem. Horní okraj ohni přes tužku dozadu a pevně přejeď nehtem, ať zůstane ohyb.",
+    ]
+  - [
+      "Přilep filtr k tužce",
+      "Vyndej filtr i tužku na stůl. Vlož tužku zpátky do ohybu. 🟨 Na každou stranu dej kousek pásky. Půlka pásky drží papír, půlka tužku. Zvedni tužku. Drží filtr rovně?",
+    ]
+  - [
+      "Nalij trochu vody",
+      "Filtr nech zatím stranou. 🧑 S dospělým nalij do nádoby vodu. Pravítkem zvenku změř 5 mm ode dna. Je jí víc? Trochu vylij.",
     ]
   - [
       "Ponoř jen okraj",
-      "🧑 Zvedni tužku i s filtrem. S dospělým nalij do nádoby 5 mm vody. Vrať tužku na okraje. Z boku zkontroluj, že se namočil jen spodek a tečky jsou nad vodou.",
+      "Polož tužku zpátky na okraje nádoby a hned spusť 🕒 stopky. Podívej se z boku. Dolní okraj je mokrý a tečky jsou nad vodou. Je okraj suchý? Přilij trochu vody. Pokračuj krokem 4 na první straně.",
     ]
+checks:
+  - ["Tečky jsou pod vodou", "Barva utíká do vody. Vylij ji a nalij jen 5 mm. Udělej tečky na nový filtr."]
+  - ["Voda stoupá, tečky zůstaly", "Tenhle fix voda nesmyje. Vyber fix, který jde smýt vodou, a zkus nový filtr."]

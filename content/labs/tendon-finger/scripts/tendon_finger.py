@@ -4,9 +4,8 @@ Purpose: Show how changing the string's taped endpoint changes which hinges it c
 Scope: Read the lab's centimetre measurements from out/geometry.json and place the base, middle and tip at
     prescribed static angles. The model describes parts and clearances. Motion and hinge timing need a physical trial.
 Usage: Run make model tendon-finger from the repository root or build the default lab to render the opening view.
-Outputs: Leave the complete tip-routed finger on the shared Blender tabletop after measuring all three arrangements.
-    Also measure the optional four-bone finger of pasta tubes or hollow cotton-bud sticks at both printed gap
-    widths, then hide it from the render so the opening still shows the card finger.
+Outputs: Leave the straight tip-routed finger on the shared Blender tabletop after measuring all three arrangements.
+    Also measure the optional four-bone finger of pasta tubes at both printed gap widths, then hide it from the render so the opening still shows the card finger.
 Failure: Raise an error before publishing the scene when a guide, card, joint or cord fails its geometry check.
 Used by: The shared tabletop studio for the tendon-finger model and illustrated lab.
 """
@@ -292,34 +291,27 @@ def _closing(d: dict, tube: list[float], gap: float, cord_radius: float) -> tupl
 
 
 def _bone_fingers(d: dict, tape: bpy.types.Material, string: bpy.types.Material) -> None:
-    """Measure the pasta and cotton-bud fingers at both gauge widths and keep them out of the opening render."""
+    """Measure the pasta finger at both gap widths and keep it out of the opening render."""
     pasta = material("Dry rigatoni", (0.86, 0.62, 0.27), (20, 20, 20), 0.012)
-    stick = material("White paper stick", (0.86, 0.85, 0.8), (20, 20, 20), 0.006)
-    variants = (
-        ("pasta", d["pasta_tube"], d["string_radius"], pasta),
-        ("bud", d["bud_stick"], d["thread_radius"], stick),
-    )
+    tube, cord_radius = d["pasta_tube"], d["string_radius"]
     if d["bone_count"] != len(BONES):
         raise ValueError("The printable page labels exactly four bones, A to D")
-    row = 0
-    for kind, tube, cord_radius, surface in variants:
-        for gap in d["bone_gaps"]:
-            origin = Vector((-9, 12 + 5 * row, 0))
-            row += 1
-            parts, free, grip, bore = _bone_finger(d, tube, cord_radius, gap, origin, (surface, tape, string))
-            angle, pull, spacing, lowest = _closing(d, tube, gap, cord_radius)
-            if kind == "pasta" and (spacing <= 0 or lowest < -0.00002):
-                raise ValueError("The closed pasta finger must clear its own bones and the table")
-            for part in parts:
-                part.hide_render = True
-                part.hide_set(True)
-            count = d["bone_count"]
-            print(
-                f"Bone finger, {kind}, {gap} cm gaps: {count * tube[0] + (count - 1) * gap:.2f} cm long, "
-                f"bore clearance {bore:.3f} cm, tape grip {grip:.2f} cm, {free:.2f} cm tendon free, "
-                f"joints close at {angle:.1f} degrees each, {(count - 1) * angle:.1f} in all, {pull:.2f} cm pulled in, "
-                f"closest non-neighbour bones {spacing:.2f} cm apart, lowest point {lowest:.2f} cm"
-            )
+    for row, gap in enumerate(d["bone_gaps"]):
+        origin = Vector((-9, 12 + 5 * row, 0))
+        parts, free, grip, bore = _bone_finger(d, tube, cord_radius, gap, origin, (pasta, tape, string))
+        angle, pull, spacing, lowest = _closing(d, tube, gap, cord_radius)
+        if spacing <= 0 or lowest < -0.00002:
+            raise ValueError("The closed pasta finger must clear its own bones and the table")
+        for part in parts:
+            part.hide_render = True
+            part.hide_set(True)
+        count = d["bone_count"]
+        print(
+            f"Pasta finger, {gap} cm gaps: {count * tube[0] + (count - 1) * gap:.2f} cm long, "
+            f"bore clearance {bore:.3f} cm, tape grip {grip:.2f} cm, {free:.2f} cm tendon free, "
+            f"joints close at {angle:.1f} degrees each, {(count - 1) * angle:.1f} in all, {pull:.2f} cm pulled in, "
+            f"closest non-neighbour bones {spacing:.2f} cm apart, lowest point {lowest:.2f} cm"
+        )
 
 
 def assemble() -> None:
@@ -330,11 +322,16 @@ def assemble() -> None:
     tape = material("Golden masking tape", (0.94, 0.64, 0.24), (25, 25, 25), 0.005)
     string = material("Rust cotton string", (0.69, 0.055, 0.027), (22, 22, 22), 0.015)
     surfaces = paper, straw, tape
-    for anchor, pose in enumerate(((0, 0, 0), (0, 20, 20), (0, 20, 48))):
-        # Only the tip route remains visible. The test poses prescribe geometry, not observed motion.
+    for anchor, pose, shown in (
+        (0, (0, 0, 0), False),
+        (1, (0, 20, 20), False),
+        (2, (0, 20, 48), False),
+        (2, (0, 0, 0), True),
+    ):
+        # Only the straight tip route remains visible. The test poses prescribe geometry, not observed motion.
         prior = set(bpy.data.objects)
         route, free_length = _trial(d, pose, anchor, surfaces)
-        if anchor < 2:
+        if not shown:
             for item in set(bpy.data.objects) - prior:
                 bpy.data.objects.remove(item, do_unlink=True)
     # Lay the free end loosely across the foreground while keeping space to pinch the straight lead.
@@ -347,6 +344,10 @@ def assemble() -> None:
         Vector((-7.6, -2.8, r)),
         Vector((-5.7, -2.9, r)),
     ]
+    # Cut each corner twice so the loose string lies in a soft curve.
+    for _ in range(2):
+        cuts = [left.lerp(right, share) for left, right in pairwise(tail) for share in (0.25, 0.75)]
+        tail = [tail[0], *cuts, tail[-1]]
     used = sum((right - left).length for left, right in pairwise([base_entry, *tail]))
     if used > free_length:
         raise ValueError("The fore-edge of the scene needs more cord than the trial supplies")

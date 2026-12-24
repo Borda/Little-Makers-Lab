@@ -1,5 +1,5 @@
 title: Dva nosy
-question: 🔮 Odhadni – Kolik nosů ucítíš s překříženými prsty?
+question: 🔮 Odhadni – Nos máš jen jeden. Kolik jich ucítí tvoje překřížené prsty?
 materials:
   - item: 💧 Voda a mýdlo
   - item: 📄 1 kousek papíru
@@ -7,20 +7,21 @@ tools:
   - item: ✏️ Tužka
     alternative: pero
 steps:
-  - Umyj a osuš si ruce. Sedni si. Jako kouzelník zvol kolo, ve kterém čekáš dva nosy. Napiš tipy pro A, B i C.
-  - A · Zavři oči. Ukazováčkem a prostředníčkem vedle sebe zlehka přejeď po špičce svého nosu.
-  - B · Překřiž prostředníček přes ukazováček. Zavři oči. Přejeď oběma stejně lehce po téže špičce.
-  - C · Dej prsty zase vedle sebe a zopakuj A. ✅ Po každém pokusu zapiš pocit. Jeden, dva, nebo nevíš?
+  - "Umyj si a osuš ruce. Sedni si. Opiš tabulku na papír. Do sloupce Tip napiš ke každému kolu 1, 2, nebo ?."
+  - "A · Dej ukazováček (modrý) a prostředníček (oranžový) vedle sebe. Zavři oči. Mezi nimi 3× zlehka pohlaď špičku nosu nahoru a dolů. Počet nosů zapiš pod Pocit."
+  - "B · Překřiž prostředníček přes ukazováček, druhou rukou si pomoz. Zavři oči a pohlaď nos stejně. Cítíš oba prsty? Zapiš počet."
+  - "C · Dej prsty vedle sebe a zopakuj A. ✅ Sedí tipy?"
 rows: [Prsty, Tip, Pocit]
 variants: [A · Vedle sebe, B · Překřížené, C · Vedle sebe]
-reason: Překřížením se prohodí strany prstů, které cítí dotek. Mozek pak někdy vnímá dva tvary.
-help: Připomeňte lehký dotek zvenku. Dítě pokus řídí. Při nepohodlí skončete.
+reason: V kole A se nosu dotýkají vnitřní strany prstů, v kole B vnější, na obrázku černé. Ty se jedné věci spolu běžně nedotknou, a tak mozek někdy ohlásí dvě. Sedí tvůj tip? Zmást tě může i jedna tužka v překřížených prstech.
+help: Hlídejte lehký dotek jen zvenku. Dítě pokus řídí samo. Při nepohodlí skončete.
+easier: Menší kamarád hlídá tvoje zavřené oči a kreslí, kolik nosů hlásíš.
+next: Hmat tě zkoušel poplést. Srovnáš ruce i poslepu?
 challenges:
-  - Předveď prsty, které umějí nos zdvojit.
-  - V kolika pokusech byl jiný pocit než v A?
-  - Tipni počet nosů. Zopakuj B stejně lehce s otevřenýma očima. Srovnej počty.
+  child: Zopakuj A i B pětkrát. O kolik se liší počet kol se dvěma nosy?
+  teen: Změň jen oči. Tipni si a zopakuj B stejně lehce s otevřenýma očima. Srovnej počty.
 how: 🛠️ Připrav si prsty
 why: 💡 Pochop klam hmatu
 test: 🧪 Porovnej doteky
 improve: 🚀 Vylepši pokus
-gap: Lehké doteky
+gap: Překřížené prsty, kolo

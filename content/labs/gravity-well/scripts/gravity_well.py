@@ -3,9 +3,9 @@
 Purpose: Check the fabric reach over the bowl, the orange clearance, the slope at the start mark and the marble seat.
 Scope: Work in centimetres from the prepared geometry. The fabric follows a pull-like profile that falls steeply near
     the orange and flattens towards the rim. The profile is a design choice that imitates a loaded sheet. It is not a
-    measured shape. The view freezes the start. It does not simulate the marble's path, friction or the sag of fabric.
+    measured shape. The view shows the model before the first run. It does not simulate the marble's path, friction or the sag of fabric.
 Usage: Run make model gravity-well or make render gravity-well from the project root.
-Outputs: Print measurements and leave the marble on its start mark in the shared Blender studio.
+Outputs: Print measurements and leave the marble resting on the towel in the shared Blender studio.
 Failure: Reject fabric that cannot reach the band, an orange that touches the bowl base, a start slope too flat to
     roll the marble or a marble that touches the band, the rim or the orange.
 Used by: The studio for the gravity well card and the chapter preview.
@@ -212,6 +212,8 @@ def assemble() -> None:
     # Everything above was built with the rim in the plane z = 0. Stand the bowl on the towel.
     for part in [obj for obj in bpy.context.scene.objects if obj.type == "MESH"]:
         part.location.z += d["bowl_height"] + 0.04
+    # The start is checked above. A marble cannot rest on the slope by itself, so it waits on the towel.
+    marble.location = (d["marble_wait"], 0, 0.04 + d["marble_diameter"] / 2)
     kitchen_table(d["towel"][0], d["towel"][1], material("Blue towel", (0.12, 0.33, 0.55), (30, 30, 30), 0.006, 0.9))
     light((-60, -150, 190), (0, 0, 0), 200000, 110)
     light((120, 80, 170), (0, 0, -3), 110000, 100)

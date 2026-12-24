@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: windbreak-gap
 views:
-  preview: { position: [38, -25, 30], target: [0, 0, 5], scale: 46, size: [1440, 760] }
-  lab: { position: [40, -24, 29], target: [0, 0, 5], scale: 46, size: [1440, 760] }
-minutes: 25
+  preview: { position: [46, -20, 27], target: [0, -3, 4], scale: 63, size: [1440, 640] }
+  lab: { position: [46, -20, 27], target: [0, -3, 4], scale: 63, size: [1440, 640] }
+minutes: 40
 age: 7–12
+next: drying-wind
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,44 +1,49 @@
 title: Mapa noční oblohy
-question: 🔮 Odhadni – Které skupiny hvězd při celé otáčce nezmizí za obzorem?
+question: 🔮 Odhadni – Slunce večer zapadá. Které hvězdy na mapě zapadnou?
 materials:
-  - item: 📄 1 list papíru A4
-  - item: 📦 Karton 20 × 8 cm
+  - item: 📄 Tmavě modrý list papíru A4 (bílý)
+  - item: 📦 Rovný karton 20 × 8 cm, ustřihne dospělý
+  - item: 🟨 Papírová páska, 2 kousky po 3 cm
 tools:
-  - item: 🍽️ Talíř o průměru asi 20 cm
-  - item: 📏 Pravítko a ✏️ tužka
-  - item: ✂️ Nůžky
+  - item: 🥏 Talíř o průměru asi 20 cm
+  - item: 🌈 Bílá či žlutá pastelka (tužka)
+  - item: 📏 Pravítko a ✂️ nůžky
 steps:
-  - 🧑 Obkresli talíř a vystřihni kruh. Přelož ho dvakrát napůl. Kde se sklady kříží, je střed.
-  - Označ hvězdy A, B, C ve 2, 4 a 7 cm od středu. Ke každé přidej dvě bližší. Jednu skupinu pojmenuj.
-  - 🧑 Dospělý drží hranu kartonu 5 cm od středu, těsně nad papírem. Přidrž střed prstem. Druhou rukou otoč kruh o celou otáčku.
-  - ✅ Schovala se některá hvězda? Zapiš ano či ne u A, B i C. Karton neposouvej.
-rows: [Skupina, Můj tip, "Schová se?"]
+  - Obkresli talíř a kruh vystřihni. Přelož ho dvakrát napůl a rozlož. Kde se sklady kříží, nakresli křížek.
+  - Na skladech nakresli hvězdy A 2 cm, B 4 cm a C 7 cm od křížku. Ke každé přidej dvě malé blíž.
+  - Otoč B nahoru. Polož karton 5 cm pod křížek. Přilep jen jeho spodní okraj ke stolu.
+  - Zapiš tři tipy. Přitiskni křížek prstem. Otáčej okrajem po šipce, až bude B zase nahoře. ✅ Schovala se z trojice A aspoň jedna hvězda? Zapiš ano či ne. Zkus i B a C.
+rows: [Trojice, Můj tip, "Schová se?"]
 variants: [A · 2 cm, B · 4 cm, C · 7 cm]
-reason: Země se otáčí, proto se obloha zdánlivě točí kolem Polárky. Hvězdy blízko ní opisují malé kruhy a za obzor nezajdou. Velký vůz u nás uvidíš každou jasnou noc.
-help: Podle potřeby pomozte se stříháním. Držte karton kousek nad papírem.
+reason: Hvězda blízko křížku opíše malý kruh, a tak k hraně nedosáhne. Daleká opíše velký a schová se. Vyšel ti tip? Země se otáčí, proto se obloha zdánlivě točí kolem Polárky. Velký vůz je jí blízko, a tak u nás nezapadá.
+help: Předem ustřihněte karton 20 × 8 cm. Zkuste, jestli páska nepoškodí stůl.
+easier: Mladší pomocník si vybere jednu trojici a zavolá, když se schová.
+next: Podívej se na hvězdy z boku. Jsou stejně daleko?
 challenges:
-  - Pozvi diváka vrátit skupinu na oblohu.
-  - Kolik hvězd C se skryje najednou?
-  - Tipni počet mizejících skupin. Dej hranu 3 cm od středu a otoč stejně.
+  child: Otáčej pomalu. Kolik hvězd z trojice C se schová najednou?
+  teen: Přilep karton jen 3 cm pod křížek. Jak daleko smí být hvězda, aby nezapadla? Nakresli ji a otoč.
 how: 🛠️ Sestav otáčivou mapu
 why: 💡 Pochop zdánlivý pohyb
 test: 🧪 Sleduj hvězdy
 improve: 🚀 Vylepši mapu
-gap: Od středu k hraně kartonu
+gap: Od křížku k hraně kartonu
 construction:
   - [
       "Vystřihni oblohu",
-      "Polož talíř doprostřed papíru. Obkresli ho a zvedni. Je celý kruh na papíře? 🧑 S pomocí dospělého ho vystřihni po čáře.",
+      "Polož talíř doprostřed papíru. Jednou rukou ho drž a druhou ho obkresli. Talíř zvedni. Stříhej od kraje papíru k čáře a dál po ní.",
     ]
   - [
       "Najdi střed",
-      "Přelož kruh napůl, aby se okraje kryly. Přilož oba konce rovné hrany k sobě a přehni znovu. Rozlož kruh a udělej křížek tam, kde se sklady potkají.",
+      "Přelož kruh napůl, aby se okraje kryly. Přehyb uhlaď. Oba konce rovné hrany přilož na sebe a přehni znovu. Kruh rozlož. Kde se sklady kříží, nakresli křížek.",
     ]
   - [
-      "Nakresli devět hvězd",
-      "Od křížku odměř 2 cm doleva k A, 4 cm nahoru k B a 7 cm šikmo dolů doprava k C. Ke každé hvězdě přikresli dvě další o kousek blíž ke křížku.",
+      "Nakresli tři trojice hvězd",
+      "Nulu na pravítku dej ke křížku. Na třech ramenech skladů udělej tečky A 2 cm, B 4 cm a C 7 cm. Ke každé přidej dvě malé blíž ke křížku. Trojici spoj čarou a připiš písmeno.",
     ]
   - [
-      "Přidej obzor",
-      "Od křížku odměř 5 cm dolů. 🧑 Dospělý tam přidrží dlouhou hranu kartonu těsně nad papírem. Přitiskni střed prstem. Proklouzne kruh pod kartonem?",
+      "Přilep obzor",
+      "Otoč B nahoru. Na spodním skladu udělej čárku 5 cm od křížku. Dej k ní delší hranu kartonu, rovně jako sklad s A a C. Ke stolu přilep jen spodní okraj. Točí se kruh pod kartonem volně?",
     ]
+checks:
+  - ["Kruh se neotáčí", "Páska drží kruh. Odlep ji a přilep jen spodní okraj kartonu ke stolu."]
+  - ["Křížek ujel ke kartonu", "Vrať křížek 5 cm od hrany a B nahoru. Přitiskni křížek a otáčku začni znovu."]

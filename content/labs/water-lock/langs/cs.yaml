@@ -1,45 +1,60 @@
 title: Plavební komora
-question: 🔮 Odhadni – Kdy budou loďky stejně vysoko?
+question: 🔮 Odhadni – Jak vysoko vystoupá levá loďka, když do komory přiliješ vodu?
 materials:
   - item: 🧢 2 stejná čistá víčka z lahví
-    detail: průměr 3 cm
-  - item: 💧 750 ml vody v lahvi
+    detail: průměr 3 cm
+  - item: 💧 750 ml studené vody
+  - item: 🟨 2 proužky papírové pásky
+    detail: 8 cm
 tools:
   - item: 🥛 2 stejné čiré plastové kelímky
-    detail: průměr 8 cm, výška 9 cm
-  - item: 📏 Pravítko 15 cm
+    detail: průměr 8 cm, výška 9 cm
+  - item: 🥛 Malý kelímek, 🥣 velká miska na vodu, 🧽 houbička
+  - item: 📏 Pravítko 15 cm a 🖊️ fix
 steps:
-  - Postav kelímky na rovný stůl. Komora je vlevo, kanál vpravo.
-  - 🧑 Dospělý nalévá. 📏 Měř od stolu. Řekni stop pár mm pod 2 cm vlevo a pár mm pod 6 cm vpravo.
-  - Polož víčka otvorem nahoru na vodu. 🧑 S plovoucími víčky dorovnej hladiny na 2 cm a 6 cm. ⏳ Počkej, až se voda uklidní. Změř a zapiš výšky okrajů víček.
-  - 🧑 Dospělý dolévá po stěně jen vlevo. Řekni stop u 4 cm a pak u 6 cm. ⏳ Po každém dolití přeměř obě víčka, až se voda uklidní.
-rows: [Komora, Levé víčko (cm), Pravé víčko (cm)]
+  - 🟨 Nalep na kelímky pásky. 📏 Od stolu označ vlevo 2, 4 a 6 cm, vpravo 6 cm. Komora je vlevo.
+  - 🧑 Dospělý zůstane u stolu. Malým kelímkem nalij vodu vlevo k čárce 2 cm a vpravo k 6 cm.
+  - Polož víčka otvorem nahoru na vodu. ⏳ Až se uklidní, změř od stolu jejich horní okraje. Do obrázků dole dokresli levou loďku. To je tvůj tip.
+  - Dolévej po stěně jen vlevo ke 4 cm a pak k 6 cm. ⏳ Pokaždé počkej a změř obě loďky. Jsou stejně vysoko? Přendej levou doprava.
+rows: [Komora, Vlevo (mm), Vpravo (mm)]
 variants: [2 cm, 4 cm, 6 cm]
-reason: Voda loďku nadnáší, a tak ji zvedá. Model ukazuje jen výšky. Ve skutečné komoře se vrata otevřou, až se hladiny srovnají.
-help: Lijte pomalu mimo víčka. Při rozlití zastavte a vodu utřete. Pak kelímky vylijte. Víčka držte mimo dosah dětí do tří let.
+reason: Voda loďku podpírá, a tak ji zvedá s sebou. Vyšel ti tip? Skutečná vrata čekají na stejné hladiny. Co udělá víčko v umyvadle, když přiteče voda?
+help: Buďte u stolu. Rozlitou vodu hned utřete. Nakonec kelímky vylijte. Víčka držte mimo dosah dětí do tří let.
 challenges:
-  - Ohlas, až se okraje srovnají.
-  - O kolik cm loďka stoupla?
-  - Tipni shodu při 5 cm vpravo. Vlevo od 2 cm přidávej po 1 cm.
+  child: O kolik mm loďka stoupla od 2 do 4 cm? A od 4 do 6 cm?
+  teen: Dej kanálu jinou hladinu, nejvýš 7 cm. Tipni okraj loďky v mm a ověř ho.
+easier: Mladší pomocník pojmenuje loďky a u každé čárky zavolá „stop!“.
+next: Tady rovnáš hladiny ty. V hadičce se srovnají samy!
 how: 🛠️ Postav komoru
 why: 💡 Pochop, jak loď stoupá
-test: 🧪 Pojmenuj loďky
+test: 🧪 Zvedni loďku
 improve: 🚀 Vylepši komoru
 gap: Hladina horního kanálu
 construction:
   - [
-      "Dva kelímky vedle sebe",
-      "Postav stejné kelímky vedle sebe na rovném stole tak, abys viděl do obou z boku. Levý bude komora, pravý horní kanál. Vedle každého připrav jedno víčko.",
+      "Nalep pásky",
+      "Postav dva stejné kelímky vedle sebe na rovný stůl. Na přední stranu každého nalep svisle pásku dlouhou 8 cm. Dolní konec se skoro dotýká stolu. Vedle pásky musíš vidět dovnitř.",
     ]
   - [
-      "Dvě různé hladiny",
-      "🧑 Postav pravítko vedle kelímku nulou na stůl. Dospělý pomalu nalévá vodu. Zastav ho pár mm pod 2 cm vlevo a pár mm pod 6 cm vpravo.",
+      "Označ hladiny",
+      "Postav pravítko na stůl těsně vedle pásky, nulou dolů. Na levý kelímek nakresli fixem čárky 2, 4 a 6 cm od stolu. Na pravý nakresli jen čárku 6 cm. Vlevo je komora, vpravo horní kanál.",
     ]
   - [
-      "Spusť loďky na vodu",
-      "Otoč obě víčka otvorem nahoru. Každé vezmi za okraj, spusť doprostřed svého kelímku a pusť až na hladině. Zůstala obě víčka uvnitř suchá? 🧑 Dospělý teď po stěně dorovná hladiny na 2 cm vlevo a 6 cm vpravo.",
+      "Nalij vodu",
+      "🧑 Dospělý zůstane u stolu. Malým kelímkem naber vodu z misky. Jednou rukou přidrž levý kelímek a druhou pomalu nalévej po stěně. Zastav u čárky 2 cm. Vpravo nalévej po čárku 6 cm. Vodu si klidně naber víckrát.",
     ]
   - [
-      "Najdi horní okraj",
-      "Počkej, až se loďky přestanou houpat. Přilož pravítko zvenku nulou na stůl. Podívej se z boku ve výšce horního okraje víčka. Pak přesuň pravítko ke druhé loďce.",
+      "Spusť loďky",
+      "Otoč víčko otvorem nahoru a vezmi ho za okraj. Pomalu ho spusť doprostřed levého kelímku a pusť ho až na vodě. Druhé víčko dej doprava. Zůstala obě uvnitř suchá?",
     ]
+  - [
+      "Změř loďku",
+      "⏳ Počkej, až se víčko přestane houpat. Postav pravítko na stůl vedle kelímku, nulou dolů. Oči dej stejně vysoko jako horní okraj víčka. Přečti na pravítku mm. Pak změř druhou loďku.",
+    ]
+  - [
+      "Napouštěj komoru",
+      "Lij tenkým pramínkem po stěně jen do levého kelímku, ne na víčko. Zastav u čárky 4 cm. ⏳ Počkej a změř obě loďky. Pak dolij k čárce 6 cm a měř znovu. Jsou okraje stejně vysoko? Zavolej „Vrata otevřít!“ a přendej levou loďku doprava.",
+    ]
+checks:
+  - ["Ve víčku je voda", "Vytáhni ho, vylij vodu a osuš ho. Lij pomaleji a dál od víčka."]
+  - ["Víčko se opírá o stěnu", "Posuň ho prstem doprostřed. Až se uklidní, změř ho."]

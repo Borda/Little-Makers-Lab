@@ -1,45 +1,49 @@
 title: Vrstvený karton
-question: 🔮 Odhadni – Které vrstvy půjdou nejsnáze ohnout?
+question: 🔮 Odhadni – Kterou dvojici vrstev ohneš nejsnáz?
 materials:
-  - item: 📦 1 stěna z vlnité lepenky
-    detail: alespoň 16 × 24 cm
+  - item: 📦 1 rovná stěna z vlnité lepenky
+    detail: alespoň 34 × 18 cm
   - item: 🟩 1 školní lepicí tyčinka
 tools:
   - item: ✂️ Nůžky
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
+  - item: 📏 Pravítko a ✏️ tužka
+  - item: 📚 1 těžká kniha
 steps:
-  - 🧑 Ukaž směr dutinek. Popros o 6 čtverců 8 × 8 cm z téže stěny.
-  - 🟩 Slep je po dvou podle obrázku. Tence potři celé plochy. ⏳ Suš podle obalu.
-  - 🧑 Dospělý drží pravítko svisle u značky. Přidrž levou půlku. Zvedni značku k 1 cm. Vyber dvířka pro hračku.
-  - "✅ Stejně zkus všechny tři. Při rýze přestaň. Zapiš námahu: 1 lehce, 3 ztuha."
-rows: [Vzorek, Můj tip, Námaha]
+  - "🧑 Dospělý vystřihne 6 dílů 16 × 6 cm, tři podél dutinek a tři napříč."
+  - "🟩 Slep dvojice A, B, C. ⏳ Suš 15 minut pod knihou."
+  - "Nakresli čáru napříč středem, 8 cm od konce. Polož ji na hranu stolu. Půlku na stole přitlač knihou."
+  - "Tipni si. Tlač volný konec dolů, dokud neuvidíš ohyb. ✅ Zapiš námahu: 1 lehce, 2 středně, 3 ztuha. Z které dvojice slepíš mostek pro autíčko?"
+rows: [Dvojice, Můj tip, Námaha]
 variants: [A, B, C]
-reason: Podél dutinek se lepenka přehne mezi nimi. Napříč musíš ohnout každou dutinku, a to jde ztuha.
-help: Vystřihněte čtverce a držte pravítko. Při rýze nebo rozlepení zastavte.
+reason: U C běží ohyb mezi dutinkami, a tak jde lehce. U A musí zmáčknout všechny dutinky, a proto jde ztuha. Vyšel ti tip? Bambusová podložka se také sroluje jen mezi tyčkami.
+help: Vystřihněte narýsované díly. Na mostek přidejte dva díly z další stěny.
 challenges:
-  - Ukaž dutinky a zlehka předveď pohyb dvířek.
-  - Který vzorek dostal nejvyšší známku námahy?
-  - Tipni námahu pro B otočené o 90°. Zvedni k 1 cm. Při rýze přestaň.
+  child: Po ohybu konec pusť. Změř, kolik mm visí pod deskou stolu. O kolik se liší A a C?
+  teen: Nech z konce C bez ohybu přečnívat jen 4 cm. Tipni námahu a zkus to.
+easier: Mladší pomocník najde na hraně otvory a prstem ukáže, kudy vedou dutinky.
+next: Co zpevní rameno jeřábu proti kroucení?
 how: 🛠️ Slep vrstvy
 why: 💡 Pochop směr dutinek
 test: 🧪 Vyzkoušej ohyb
 improve: 🚀 Vylepši porovnání
-gap: Strana čtverce
+gap: Délka dvojice
 construction:
   - [
-      "Najdi dutinky",
-      "🧑 Dospělý vystřihne ze stejné stěny krabice šest čtverců 8 × 8 cm. Na hraně hledej řádku otvorů. Tužkou na ploše naznač, kudy vedou dutinky od otvorů k protější hraně.",
+      "Rozděl stěnu na díly",
+      "Najdi hranu s řadou otvorů. Dutinky vedou od ní rovně k protější hraně. Narýsuj tři díly podél dutinek a tři napříč. Každý měří 16 × 6 cm. 🧑 Dospělý je vystřihne.",
     ]
   - [
-      "Sestav tři dvojice",
-      "Rozlož spodní řadu. U A a B veď dutinky zleva doprava, u C od sebe. Nad každý díl polož jeho protějšek. Nahoře jdou dutinky u A zleva doprava, u B a C od sebe.",
+      "Slep tři dvojice",
+      "Rozlož díly podle obrázku. Celou plochu dolního dílu potři lepidlem. Horní díl polož přesně na něj a přitlač. Zkontroluj dlouhou hranu: A nemá otvory, B je má jen nahoře, C v obou vrstvách. ⏳ Suš 15 minut pod knihou.",
     ]
   - [
-      "Slep plochy",
-      "Potři celou horní plochu každého spodního dílu tenkou vrstvou lepidla. Přesuň na něj jeho protějšek bez otočení. Srovnej všechny čtyři rohy a přitlač.",
+      "Nakresli čáru",
+      "Na horní díl napiš A, B nebo C. Naměř 8 cm od konce a nakresli čáru přes celou šířku. Totéž udělej u všech dvojic.",
     ]
   - [
-      "Poznej vrstvy podle hran",
-      "Nech lepidlo zaschnout podle obalu. U B hledej na pravé hraně otvory jen v dolní vrstvě. Označ díly A, B, C a na pravém okraji každého vyznač polovinu ve 4 cm.",
+      "Ohni dvojici přes hranu",
+      "Polož dvojici čárou přesně na hranu stolu. Na půlku na stole dej knihu a přitlač ji dlaní. Druhou rukou tlač na konec volné půlky pomalu dolů. Přestaň, jakmile se u hrany objeví ohyb.",
     ]
+checks:
+  - ["Vrstvy se rozlepily", "Potři lepidlem celou plochu až k okrajům. Suš dvojici pod knihou déle."]
+  - ["Půlka na stole se zvedá", "Přitlač knihu celou dlaní silněji. Tlač na volný konec pomaleji."]

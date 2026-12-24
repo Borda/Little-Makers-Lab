@@ -77,22 +77,11 @@ def assemble() -> None:
     length, width, _ = d["body"]
     travel, marker_width = d["travel"], d["mark_width"]
     start, finish = -travel / 2, travel / 2
-    ivory = material("Matte neutral tape", (0.91, 0.87, 0.72), (8, 8, 18), 0.012)
-    green = material("Muted green tape", (0.07, 0.30, 0.30), (8, 8, 18), 0.012)
-    navy = material("Finish squares", (0.051, 0.16, 0.20), (8, 8, 18), 0.012)
+    tape_width = d["tape_width"]
+    yellow = material("Yellow tape", (0.90, 0.36, 0.0), (8, 8, 18), 0.002)
     floorboards()
-    first = box("Start tape", (start, 0, 0.008), (3, marker_width, 0.016), green, 0.006)
-    second = box("Finish tape", (finish, 0, 0.008), (5, marker_width, 0.016), ivory, 0.006)
-    for row in range(2):
-        for column in range(7):
-            if (row + column) % 2:
-                box(
-                    "Finish square",
-                    (finish + (row - 0.5) * 2.5, -marker_width / 2 + 2 + 4 * column, 0.020),
-                    (2.5, 4, 0.008),
-                    navy,
-                    0.002,
-                )
+    first = box("Start tape", (start + tape_width / 2, 0, 0.008), (tape_width, marker_width, 0.016), yellow, 0.006)
+    second = box("Finish tape", (finish + tape_width / 2, 0, 0.008), (tape_width, marker_width, 0.016), yellow, 0.006)
 
     car, wheels = _build_car(d, start - length / 2)
     gap = (d["wheel_center_span"] - d["wheel_width"] - width) / 2
@@ -102,10 +91,10 @@ def assemble() -> None:
     def check_pose(marker):
         """Measure the car at one identical nose-to-line crossing."""
         bpy.context.view_layer.update()
-        marker_x = sum(_bounds(marker)[0]) / 2
+        marker_x = _bounds(marker)[0][0]
         nose = max(_bounds(part)[0][1] for part in car)
         if not isclose(nose, marker_x, abs_tol=0.00001):
-            raise ValueError("Align the nose with the centre of the track mark")
+            raise ValueError("Align the nose with the near edge of the tape")
         for wheel in wheels:
             _, (near, far), (bottom, _) = _bounds(wheel)
             clearance = min(abs(near), abs(far)) - width / 2
@@ -126,4 +115,4 @@ def assemble() -> None:
     print(f"Three runs share a {finish_x - start_x:.2f} cm course, nose aligned and tyre clearance {gap:.2f} cm")
 
     light((-72, -39, 45), (-47, 0, 2), 17000, 38)
-    light((17, 26, 40), (16, 0, 2), 11500, 44)
+    light((10, 40, 44), (0, 0, 2), 3200, 44)

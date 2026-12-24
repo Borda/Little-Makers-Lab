@@ -1,16 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="241" viewBox="0 0 1100 241">
-  <title>Fold equal panels and read the card height from the tabletop</title>
-  <path d="M35 88H398V154H35Z" fill="#ffbb65" stroke="#995625" stroke-width="4"/>
-  <path d="M80 89v65m45-65v65m45-65v65m45-65v65m45-65v65m45-65v65m45-65v65" fill="none" stroke="#71411e" stroke-width="4" stroke-dasharray="9 7"/>
-  <path d="M80 70V55h45v15" fill="none" stroke="#1b6580" stroke-width="4"/>
-  <text x="104" y="43" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="63" font-weight="bold" fill="#173955">2 cm</text>
-  <path d="M446 119h65" stroke="#127476" stroke-width="7"/><path d="m516 119-28-15v30Z" fill="#127476"/>
-  <path d="M528 170h251m39 0h260" stroke="#314854" stroke-width="5"/>
-  <path d="M532 166h32l20-62 20 62 20-62 20 62 20-62 20 62h33" fill="none" stroke="#b65b20" stroke-width="7" stroke-linejoin="round"/>
-  <path d="M550 94H700v11H550Z" fill="#dec183" stroke="#845e32" stroke-width="4"/>
-  <path d="M857 166h30l20-22 20 22 20-22 20 22 20-22 20 22h33" fill="none" stroke="#b65b20" stroke-width="7" stroke-linejoin="round"/>
-  <path d="M873 132H1023v11H873Z" fill="#dec183" stroke="#845e32" stroke-width="4"/>
-  <path d="M923 132V72h57v60Z" fill="#428dc2" stroke="#235183" stroke-width="4"/>
-  <path d="M756 93v76M746 93h21m-21 76h21M1064 131v38m-10-38h21m-21 38h21M564 180v13h120v-13" fill="none" stroke="#1b6580" stroke-width="5"/>
-  <text x="624" y="239" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="63" font-weight="bold" fill="#173955">6 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 78" stroke-linecap="round" stroke-linejoin="round">
+  <title>Upright folds and folds bent under the block</title>
+  <g transform="translate(92 72)">
+    <path d="M-76.7 0H76.7" fill="none" stroke="#4A6273" stroke-width="3"/>
+    <path d="M-65.0 -2.0L-39.0 -2.0L-26.0 -24.5L-13.0 -2.0L0.0 -24.5L13.0 -2.0L26.0 -24.5L39.0 -2.0L65.0 -2.0" fill="none" stroke="#995625" stroke-width="4.4"/>
+    <path d="M-65.0 -2.0L-39.0 -2.0L-26.0 -24.5L-13.0 -2.0L0.0 -24.5L13.0 -2.0L26.0 -24.5L39.0 -2.0L65.0 -2.0" fill="none" stroke="#FFB965" stroke-width="2"/>
+    <rect x="-58.5" y="-6.06" width="13" height="5" rx="1" fill="#FBE08A" stroke="#8A5A12" stroke-width="1.6"/>
+    <rect x="45.5" y="-6.06" width="13" height="5" rx="1" fill="#FBE08A" stroke="#8A5A12" stroke-width="1.6"/>
+    <rect x="-45.5" y="-30.296" width="91" height="5" rx="1" fill="#DDBB82" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M76.7 0V-30.3m-5 0h10m-10 30.3h10" fill="none" stroke="#1C62A4" stroke-width="2.6"/>
+  </g>
+  <path d="M186 46L216 46M206.9 39.79L216 46L206.9 52.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(306 72)">
+    <path d="M-76.7 0H76.7" fill="none" stroke="#4A6273" stroke-width="3"/>
+    <path d="M-65.0 -2H-39.0Q-41.9 -18.9 -26.0 -18.2Q-10.1 -18.9 -13.0 -2Q-15.9 -18.9 0.0 -18.2Q15.9 -18.9 13.0 -2Q10.1 -18.9 26.0 -18.2Q41.9 -18.9 39.0 -2H65.0" fill="none" stroke="#995625" stroke-width="4.4"/>
+    <path d="M-65.0 -2H-39.0Q-41.9 -18.9 -26.0 -18.2Q-10.1 -18.9 -13.0 -2Q-15.9 -18.9 0.0 -18.2Q15.9 -18.9 13.0 -2Q10.1 -18.9 26.0 -18.2Q41.9 -18.9 39.0 -2H65.0" fill="none" stroke="#FFB965" stroke-width="2"/>
+    <rect x="-58.5" y="-6.06" width="13" height="5" rx="1" fill="#FBE08A" stroke="#8A5A12" stroke-width="1.6"/>
+    <rect x="45.5" y="-6.06" width="13" height="5" rx="1" fill="#FBE08A" stroke="#8A5A12" stroke-width="1.6"/>
+    <rect x="-45.5" y="-24.03" width="91" height="5" rx="1" fill="#DDBB82" stroke="#8F4A26" stroke-width="2"/>
+    <g>
+      <rect x="-19.5" y="-63.03" width="39" height="39" rx="2" fill="#3C89C6"/>
+      <path d="M13.0 -63.0h6.5v39.0h-6.5Z" fill="#2B5E9B" stroke="#2B5E9B" stroke-width="0.1"/>
+      <rect x="-19.5" y="-63.03" width="39" height="39" rx="2" fill="none" stroke="#1F4E86" stroke-width="2.4"/>
+    </g>
+    <path d="M76.7 0V-24.0m-5 0h10m-10 24.0h10" fill="none" stroke="#1C62A4" stroke-width="2.6"/>
+  </g>
 </svg>

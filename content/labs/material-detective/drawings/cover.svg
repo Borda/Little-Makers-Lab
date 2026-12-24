@@ -1,50 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
-  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
-  <!-- The kitchen table: top, and the front edge in the foreground. -->
-  <path d="M30 128H570L596 288H4Z" fill="#EBCB9E" stroke="#925932" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M4 288H596V306H4Z" fill="#C98B55" stroke="#925932" stroke-width="3"/>
-  <!-- Three open shoeboxes with a window, a towel and a raincoat sign. -->
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M88 82H212V128H88Z" fill="#E3C48E"/>
-    <path d="M98 70H202L212 82H88Z" fill="#8C6A3F"/>
-    <path d="M238 82H362V128H238Z" fill="#E3C48E"/>
-    <path d="M248 70H352L362 82H238Z" fill="#8C6A3F"/>
-    <path d="M388 82H512V128H388Z" fill="#E3C48E"/>
-    <path d="M398 70H502L512 82H388Z" fill="#8C6A3F"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" stroke-linecap="round" stroke-linejoin="round">
+  <title>Six strips from home, a torch, a dropper and three boxes</title>
+  <g transform="translate(0 -24)">
+    <rect data-map="hide" x="0" y="24" width="720" height="292" rx="16" fill="#E8F4F7"/>
+    <path d="M60 104H660L712 286H8Z" fill="#EBCB9E" stroke="#8F4A26" stroke-width="3"/>
+    <path d="M8 286H712V306H8Z" fill="#C98B55" stroke="#8F4A26" stroke-width="3"/>
+    <g>
+      <path d="M140 51L154.256 27.24H257.744L272 51Z" fill="#B07A45" stroke="#8F4A26" stroke-width="2.4"/>
+      <rect x="140" y="51" width="132" height="66" rx="1" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+      <g transform="translate(206 84) scale(1.94118)">
+        <rect x="-14" y="-11" width="28" height="22" rx="1" fill="#BFE3F5" stroke="#1F4E86" stroke-width="2.2"/>
+        <path d="M0 -11V11M-14 0H14" fill="none" stroke="#1F4E86" stroke-width="2"/>
+      </g>
+    </g>
+    <g>
+      <path d="M294 51L308.256 27.24H411.744L426 51Z" fill="#B07A45" stroke="#8F4A26" stroke-width="2.4"/>
+      <rect x="294" y="51" width="132" height="66" rx="1" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+      <g transform="translate(360 84) scale(1.94118)">
+        <path d="M-15 -11H15" fill="none" stroke="#153449" stroke-width="2.6"/>
+        <rect x="-10" y="-11" width="20" height="22" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.2"/>
+        <path d="M-10 3H10M-10 7H10" fill="none" stroke="#1C62A4" stroke-width="2"/>
+      </g>
+    </g>
+    <g>
+      <path d="M448 51L462.256 27.24H565.744L580 51Z" fill="#B07A45" stroke="#8F4A26" stroke-width="2.4"/>
+      <rect x="448" y="51" width="132" height="66" rx="1" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+      <g transform="translate(514 84) scale(1.94118)">
+        <path d="M-5 -7L-14 3L-9 7L-6 4V12H6V4L9 7L14 3L5 -7Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+        <path d="M-5 -7Q-6 -14 0 -14Q6 -14 5 -7Q0 -4 -5 -7Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+        <path d="M0 -4V12" fill="none" stroke="#8A5A12" stroke-width="1.6"/>
+      </g>
+    </g>
+    <path d="M202.0 152H242.0L227.1 256H181.1Z" fill="#CBD3D8" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M195.5 184H237.3" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M257.2 152H297.2L289.4 256H243.4Z" fill="#DCEFFA" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M253.0 184H294.8" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M312.4 152H352.4L351.8 256H305.8Z" fill="#5B93CC" stroke="#1F4E86" stroke-width="2.6"/>
+    <path d="M310.4 184H352.2" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M367.6 152H407.6L414.2 256H368.2Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M367.8 184H409.6" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M422.8 152H462.8L476.6 256H430.6Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.6"/>
+    <path d="M425.2 184H467.0" fill="none" stroke="#153449" stroke-width="3"/>
+    <path d="M478.0 152H518.0L538.9 256H492.9Z" fill="#BFE6EF" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M482.7 184H524.5" fill="none" stroke="#153449" stroke-width="3"/>
+    <g data-symbol="supplies/torch" transform="translate(124 182) rotate(-45) scale(1.8 1.8)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-45 32 32)">
+<path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M3.2 36H31.1V40.1H7Q3.5 40.1 3.2 36Z" fill="#DE9F2F"/>
+<path d="M30 23Q38 21 42 13H51V51H42Q38 43 30 41Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M30.9 37Q40 38.5 44.5 45.5H51V50.1H42.5Q38.5 42.3 30.9 40.2Z" fill="#2E968B"/>
+<ellipse cx="51" cy="32" rx="7.5" ry="19" fill="#B5EBE3" stroke="#0B5A55"/>
+<ellipse cx="51.5" cy="32" rx="5" ry="15" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.2"/>
+<rect x="13" y="27" width="11" height="5.5" rx="2.7" fill="#E84A3F" stroke="#9C2F22"/>
+<path d="M38 23Q41.5 21 43.5 17.5" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/torch -->
+    </g>
+    <g data-symbol="supplies/plate" transform="translate(604 216) scale(2.3 2.3)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 29C3.5 35 11 42.5 21 46.5Q32 49.5 43 46.5C53 42.5 60.5 35 61 29Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M58.5 35C55 39.5 49 43.2 42.7 45.6Q37 47.2 31 47.2C42 45.5 50 42 55 36Z" fill="#9FB3BF"/>
+<ellipse cx="32" cy="28" rx="29" ry="15.5" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M60 29A28 14.6 0 0 1 20 41.2A31 13 0 0 0 60 29Z" fill="#D3E0E7"/>
+<ellipse cx="32" cy="28.5" rx="20.5" ry="9.6" fill="#D3E0E7" stroke="#4A6273" stroke-width="1.2"/>
+<ellipse cx="31.4" cy="29.4" rx="18.8" ry="7.8" fill="#FFFFFF"/>
+<path d="M9.5 24.5Q13 19.5 20 17.2" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/plate -->
+    </g>
+    <g data-symbol="supplies/dropper" transform="translate(604 212) rotate(30) scale(1.25 1.25)">
+<g transform="translate(-32 -32)">
+<g transform="translate(33 31) rotate(45) scale(.94)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-6.5 -8V13Q-6.5 17 -3.5 20.5L-2.2 30H2.2L3.5 20.5Q6.5 17 6.5 13V-8Z" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.8"/>
+<path d="M-4.6 1H4.6V13Q4.6 16 1.8 19.6L.9 28.4H-.9L-1.8 19.6Q-4.6 16 -4.6 13Z" fill="#5FB4EE"/>
+<path d="M1.6 1H4.6V13Q4.6 16 1.8 19.6L.9 28.4H.2L.6 19Q1.6 16 1.6 13Z" fill="#3F8FD0"/>
+<path d="M-7 -11C-7 -17 -10.5 -19 -10.5 -26Q-10.5 -36 0 -36Q10.5 -36 10.5 -26C10.5 -19 7 -17 7 -11Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.8"/>
+<path d="M3 -12C3.4 -18 8 -20 9.6 -26C9.6 -19.4 6.2 -17.4 6.1 -12Z" fill="#D95B46"/>
+<path d="M-6 -23.5Q-6.4 -28.5 -3 -31" fill="none" stroke="#FF9C8C" stroke-width="2.6"/>
+<rect x="-11" y="-13" width="22" height="6.5" rx="3" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.8"/>
+</g>
+<path d="M8.5 51.5Q12.3 56 12.3 58.1A3.8 3.8 0 0 1 4.7 58.1Q4.7 56 8.5 51.5Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7" stroke-linejoin="round"/>
+</g>
+<!-- end supplies/dropper -->
+    </g>
+    <g data-symbol="supplies/cup" transform="translate(650 150) scale(1.25 1.25)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 12L16.5 52Q17 54 19 54.8Q32 59.5 45 54.8Q47 54 47.5 52L54 12Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M53 13L46.6 51.8Q46.3 53.4 44.7 53.9Q39 56 32 56.2Q38.5 53.5 39.8 49L45 13Z" fill="#3F8FD0"/>
+<ellipse cx="32" cy="12" rx="22" ry="7" fill="#CDE9FB" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="12.6" rx="18" ry="4.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.2"/>
+<path d="M18 26L21 44.5" fill="none" stroke="#CDE9FB" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/cup -->
+    </g>
   </g>
-  <path d="M126 90H174V120H126Z" fill="#BFE3F5" stroke="#153449" stroke-width="2.5"/>
-  <path d="M150 90V120M126 105H174" fill="none" stroke="#153449" stroke-width="2.5"/>
-  <path d="M276 90H324V120H276Z" fill="#FFE08A" stroke="#153449" stroke-width="2.5"/>
-  <path d="M276 100H324M276 110H324" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
-  <path d="M440 98L450 90H462L472 98V120H440Z" fill="#F2A900" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <circle cx="456" cy="88" r="7" fill="#F2A900" stroke="#153449" stroke-width="2.5"/>
-  <!-- Six equal strips lie in a row. -->
-  <g stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
-    <path d="M150 142H192L196 168H146Z" fill="#CBD3D8"/>
-    <path d="M202 142H244L248 168H198Z" fill="#CFE8F5"/>
-    <path d="M254 142H296L300 168H250Z" fill="#3E7DBB"/>
-    <path d="M306 142H348L352 168H302Z" fill="#F5ECD7"/>
-    <path d="M358 142H400L404 168H354Z" fill="#B98A58"/>
-    <path d="M410 142H452L456 168H406Z" fill="#DDF2F8"/>
-  </g>
-  <!-- The torch stands under a strip. -->
-  <path d="M74 216H102V282H74Z" fill="#34495E" stroke="#153449" stroke-width="3"/>
-  <path d="M70 204H106V216H70Z" fill="#FFE9A0" stroke="#153449" stroke-width="3"/>
-  <path d="M54 190H124L132 204H46Z" fill="#DDF2F8" stroke="#6AA9C0" stroke-width="3" stroke-linejoin="round"/>
-  <!-- A strip on a saucer waits for one drop from the dropper. -->
-  <path d="M236 262Q300 292 364 262Q364 276 300 282Q236 276 236 262Z" fill="#FFFFFF" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M236 262Q300 242 364 262Q300 276 236 262Z" fill="#F3F6F8" stroke="#153449" stroke-width="3"/>
-  <path d="M266 252H334L340 266H260Z" fill="#CFE8F5" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M292 188H308V224H292Z" fill="#DDF2F8" stroke="#153449" stroke-width="3"/>
-  <path d="M286 170Q300 160 314 170V192H286Z" fill="#F0533D" stroke="#153449" stroke-width="3"/>
-  <path d="M300 234Q306 244 300 250Q294 244 300 234Z" fill="#8FC3E8" stroke="#1C62A4" stroke-width="2"/>
-  <path d="M296 224H304V234H296Z" fill="#DDF2F8" stroke="#153449" stroke-width="2"/>
-  <path d="M380 226H420V282H380Z" fill="#E4F3FA" stroke="#153449" stroke-width="3"/>
-  <path d="M381 246H419V281H381Z" fill="#8FC3E8"/>
-  <!-- One strip sticks out over the table edge, another hangs down from it. -->
-  <path d="M498 258H548L554 288H492Z" fill="#B98A58" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M492 288H554L560 304H486Z" fill="#B98A58" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M440 258H484L488 288H436Z" fill="#CBD3D8" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M436 288H488L486 312H438Z" fill="#9DA7AE" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M452 296Q462 304 472 296" fill="none" stroke="#1C62A4" stroke-width="3" stroke-linecap="round"/>
 </svg>

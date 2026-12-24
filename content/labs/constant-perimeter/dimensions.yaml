@@ -2,9 +2,11 @@
 paper: [10, 8]
 thickness: 0.025
 cell: 1
-columns: 8
-rows: 6
+columns: 10
+rows: 8
 length: 16
 diameter: 0.14
-# Rows, columns. The last pen belongs to the single-row challenge.
+# Each corner is held by one small square of paper tape.
+tape: 1
+# Rows, columns. The last pen is the single-row one from the family game.
 pens: [[2, 6], [3, 5], [4, 4], [1, 7]]

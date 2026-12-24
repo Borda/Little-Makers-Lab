@@ -1,26 +1,29 @@
 title: Domácí seismograf
-question: 🔮 Odhadni – Jak se změní čára, když prkénkem zatřeseš víc?
+question: 🔮 Odhadni – Jak vysokou stopu nakreslí visící fix, když pod ním škubneš prkénkem?
 materials:
-  - item: 📦 Krabice a 2 kartonová vodítka
-  - item: 📄 3 proužky papíru 5 × 20 cm
-  - item: 🧶 Provázek, páska a plastelína
+  - item: 📦 Krabice bez víka asi 20 × 17 × 14 cm
+  - item: 📦 2 vodítka z tenkého kartonu 1 × 8 cm
+  - item: 📄 4 proužky papíru 7 × 20 cm
+  - item: 🧶 Provázek 10 cm a 🟤 plastelína 3 cm
 tools:
   - item: 🟫 Prkénko asi 32 × 24 cm
-  - item: 🖊️ Fix a pravítko
-  - item: ✂️ Nůžky pro dospělého
+  - item: 🖊️ Fix s víčkem, bez víčka asi 13 cm
+  - item: 📏 Pravítko 30 cm
+  - item: ✏️ Tužka, ✂️ nůžky a 🟨 páska
 steps:
-  - 🧑 Přilep krabici na prkénko otvorem k sobě. Zavěs fix od stropu.
-  - Obal střed fixu plastelínou. Přilep vodítka podél proužku. Hrot má lehce dosednout na papír. Pojmenuj stopy.
-  - 🧑 Dospělý táhne proužek k sobě 10 cm za 4 s. Ty mezitím posouvej prkénkem do stran. U A nic, u B 4× slabě, u C 4× víc. Vždy nový proužek.
-  - ✅ Nech fix ustát. Změř výšku stopy v mm mezi nejnižším a nejvyšším bodem.
-rows: [Chvění, Můj tip (mm), Výška (mm)]
-variants: [A · Klid, B · Slabé, C · Silnější]
-reason: Těžký fix visí volně, a proto zůstane skoro na místě. Papír pod ním ujíždí s prkénkem do stran, takže hrot kreslí vlnku. Stejně tě zhoupne dozadu, když se autobus prudce rozjede.
-help: U volného stolu stříhejte a táhněte papír. Viklá-li se krabice, zastavte.
+  - Přilep krabici na prkénko. Přidej vodítka, proužek a pravítko.
+  - Obal fix plastelínou. Zavěs ho hrotem těsně na papír.
+  - Zapiš tip. Pomocník táhne proužek k sobě od čáry k čáře a počítá do čtyř. Při každém čísle rychle škubni prkénkem podél pravítka tam a zpět. A nehýbej, B 1 cm, C 2 cm.
+  - Zvedni fix a vyměň proužek. ✅ Změř výšku stopy v mm od nejnižšího k nejvyššímu bodu.
+rows: [Škubnutí, Můj tip (mm), Výška (mm)]
+variants: [A · Žádné, B · 1 cm, C · 2 cm]
+reason: Těžký fix visí volně, proto se při škubnutí skoro nepohne. Papír pod ním ujede do strany a zpět, takže hrot nakreslí vlnku. Vyšel ti tip? Stejně zapisuje otřesy země seismograf.
+help: Nastřihněte střechu krabice. Uvolněte stůl. Viklá-li se krabice, zastavte. Táhnout papír může i kamarád.
+easier: Papír nech ležet. Škubni prkénkem jednou a ukaž, co hrot nakreslil.
+next: Fix zapsal otřes. Zjisti, co takový pohyb udělá se silnicí!
 challenges:
-  - Skryj jména. Ukaž nejsilnější stopu.
-  - O kolik mm je vyšší stopa C než B?
-  - Tipni počet vlnek po dvou posunech. Táhněte zase 10 cm za 4 s.
+  child: O kolik mm se liší výška stop B a C?
+  teen: Sundej plastelínu. Tipni výšku stopy C a zkus ji na čtvrtém proužku.
 how: 🛠️ Sestav zapisovač
 why: 💡 Pochop záznam otřesů
 test: 🧪 Porovnej stopy
@@ -29,17 +32,32 @@ gap: Délka tahu papíru
 construction:
   - [
       "Upevni krabici",
-      "Na volný stůl polož prkénko asi 32 × 24 cm. Otoč krabici otvorem k sobě a přilep ji k prkénku na obou stranách. 🧑 Dospělý ověří, že se neviklá.",
+      "Postav krabici na prkénko otvorem k sobě. Je 20 cm široká, 17 cm vysoká a 14 cm hluboká. Přední okraj dna přilep dvěma páskami k prkénku. Třetí páskou přilep zadní stěnu. Zatlač do krabice. Drží?",
+    ]
+  - [
+      "Nastřihni střechu",
+      "🧑 Dospělý nastřihne střechu uprostřed předního okraje. Zářez je 15 mm dlouhý. Povede jím provázek.",
+    ]
+  - [
+      "Připrav proužky",
+      "Vystřihni čtyři proužky 7 × 20 cm. Na každém udělej podle pravítka dvě čáry přes celou šířku. První je 7 cm od jednoho konce, druhá 3 cm od druhého. Mezi nimi je 10 cm.",
+    ]
+  - [
+      "Přilep vodítka",
+      "Z tenkého kartonu vystřihni dvě vodítka 1 × 8 cm. Zasuň proužek do krabice koncem 3 cm napřed. První čára leží na předním okraji krabice. Po obou stranách přilep vodítko. Mezi papírem a vodítkem nech mezeru 2 mm. Proužek musí volně klouzat.",
+    ]
+  - [
+      "Připrav fix",
+      "Víčko nech nasazené. Provázek je dlouhý 10 cm. Polož 3 cm provázku na horní konec fixu a oviň je páskou. Volných zůstane 7 cm. Z plastelíny udělej kuličku širokou 3 cm a obal jí střed fixu.",
+    ]
+  - [
+      "Přilep pravítko",
+      "Polož pravítko na stůl podél předního okraje prkénka. Nula leží u pravého rohu. Přilep ho jen ke stolu. Polož dlaň na prkénko na straně dál od pravítka. Posuň roh k číslu 1, k číslu 2 a zpět na nulu.",
     ]
   - [
       "Zavěs fix",
-      "Přivaž provázek k hornímu konci fixu. Druhý konec přilep zevnitř ke stropu krabice poblíž otvoru. Hrot visí dolů uprostřed mezi stěnami.",
+      "Sundej víčko. Zasuň provázek do zářezu ve střeše. Táhni za jeho konec, až se hrot jen dotýká papíru a provázek je napnutý. Konec přilep na střechu. Počkej, až se fix přestane houpat, a hned začni.",
     ]
-  - [
-      "Přidej vodítka",
-      "🧑 Dospělý nastříhá tři proužky 5 × 20 cm a dvě kartonová vodítka dlouhá 8 cm. Zasuň proužek pod fix. Vodítka přilep k podlaze krabice 5,3 cm od sebe.",
-    ]
-  - [
-      "Seřiď výšku",
-      "Obal střed fixu plastelínou. Uprav délku závěsu, aby se hrot papíru jen dotýkal. 🧑 Dospělý lehce zatáhne za proužek. Klouže volně a zbývá za hrotem ještě 10 cm?",
-    ]
+checks:
+  - ["Fix nekreslí", "Hrot visí nad papírem. Odlep pásku na střeše a spusť fix o kousek níž."]
+  - ["Fix se opírá o papír", "Provázek je povolený. Povytáhni ho nahoru, až se napne, a znovu ho přilep."]

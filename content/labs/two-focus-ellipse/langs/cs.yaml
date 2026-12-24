@@ -3,25 +3,28 @@ question: 🔮 Odhadni – Jak se změní ovál, když se fixy přiblíží?
 materials:
   - item: 📄 1 list papíru A4
   - item: 🧶 Tenký nepružný provázek
-    detail: asi 30 cm
+    detail: 35 cm
 tools:
   - item: 🖊️ 2 tenké fixy s víčky
-    detail: stejné, do 1 cm
+    detail: ploché dno, do 1 cm
   - item: ✏️ Tužka
   - item: 📏 Pravítko
+    detail: 30 cm
+  - item: ✂️ Nůžky
 steps:
-  - Na čáře vyznač dvojice bodů 8, 5 a 2 cm od sebe se stejným středem. Tipni tvar.
-  - 🧑 Popros dospělého, ať smyčku sváže na 22 cm (11 cm naplocho) a drží fixy svisle v rozestupu 8 cm.
-  - Navlékni smyčku na fixy, napni svislou tužkou a opiš ovál. Opakuj s dalšími dvojicemi.
-  - ✅ Změř ovál v nejširším místě podél čáry i napříč. Zapiš rozměry a ověř tip. Vyber závodní dráhu.
-rows: [Rozestup (cm), Podél (cm), Napříč (cm)]
-variants: ["8", "5", "2"]
-reason: Body pod fixy jsou ohniska. Smyčka je pořád stejně dlouhá, takže čím blíž jsou ohniska, tím víc se ovál podobá kruhu. Po takových oválech obíhají planety.
-help: Fixy držte víčky nahoru. Při posunu zastavte. Smyčku uložte mimo dosah batolat.
+  - Na čáře vyznač body 4, 3 a 1 cm od středu na obě strany. Tipni si.
+  - Na provázku označ 22 cm. Dej značky k sobě a zavaž uzel. Polož smyčku kolem krajních bodů. Postav na ně fixy. Pomocník je drží svisle.
+  - Napni smyčku svislou tužkou k sobě a opiš půlku oválu. Otoč papír a opiš druhou. Totéž udělej s body 6 a 2 cm od sebe.
+  - ✅ Změř ovály podél čáry i napříč středem. Ověř tip.
+rows: [Rozestup (cm), Podél (mm), Napříč (mm)]
+variants: ["8", "6", "2"]
+reason: Od blízkých ohnisek pod fixy je tužka všude skoro stejně daleko, a tak kreslí skoro kruh. Vzdálená ovál protáhnou. Vyšel ti tip? S kolíky a provazem tak narýsuješ i záhon.
+help: Fixy může držet kamarád nebo vy. Při posunu zastavte. Smyčku uložte mimo dosah batolat.
+easier: Mladší pomocník projede dráhy prstem a vybere jednu pro závod.
+next: Co provázek nakreslí, když mu necháš jen jeden bod?
 challenges:
-  - Oběhni dráhu prstem.
-  - Zjisti rozdíl rozměrů oválu s mezerou 8 cm.
-  - Touž smyčkou zkus mezery 2 a 5 cm. Tipni a změř rozdíly os.
+  child: O kolik se liší délka podél a napříč u každého oválu?
+  teen: Zkus body 2 cm od středu. Napřed tipni oba rozměry oválu.
 how: 🛠️ Připrav smyčku
 why: 💡 Odhal ohniska
 test: 🧪 Změř ovály
@@ -29,18 +32,33 @@ improve: 🚀 Zkus víc
 gap: Obvod smyčky
 construction:
   - [
-      "Odměř tři dvojice",
-      "Polož A4 na šířku. Uprostřed narýsuj vodorovnou čáru a označ její střed. Na každou stranu od něj vyznač body ve vzdálenosti 4 cm, 2,5 cm a 1 cm.",
+      "Vyznač body",
+      "Polož papír na šířku. Uprostřed narýsuj vodorovnou čáru dlouhou 20 cm a označ její střed. Přilož k němu nulu pravítka. Vyznač body 4 cm, 3 cm a 1 cm od středu. Totéž udělej na druhé straně.",
     ]
   - [
-      "Svaž smyčku",
-      "🧑 Popros dospělého, ať konce provázku sváže. Smyčku polož k pravítku a lehce ji napni naplocho. Mezi ohyby má být 11 cm. Když nesedí, dospělý posune uzlík. Obvod smyčky je 22 cm.",
+      "Odměř provázek",
+      "Natáhni provázek podél pravítka. Na obou koncích nech kus volný. Fixem udělej na provázku dvě značky 22 cm od sebe. Pak fix zase zavři víčkem.",
     ]
   - [
-      "Navlékni smyčku",
-      "🧑 Dospělý postaví fixy víčky nahoru na krajní body 8 cm od sebe. Spusť kolem nich smyčku k papíru. Dospělý přidrží oba fixy svisle shora.",
+      "Zavaž uzel",
+      "Přilož obě značky k sobě a drž je. Oba konce spolu protáhni očkem a utáhni uzel u značek. Konce zkrať nůžkami na 1 cm. Napnutá smyčka měří naplocho asi 11 cm. Vyšla o kousek jinak? Nevadí, použij ji pro všechny ovály.",
     ]
   - [
-      "Napni provázek",
-      "Postav tužku do smyčky mezi fixy a táhni ji k sobě. Drž ji svisle. Vidíš tři napnuté strany těsně nad papírem? Když se některý fix posune, zastav.",
+      "Postav fixy",
+      "Polož smyčku kolem krajních bodů, které jsou 8 cm od sebe. Dovnitř postav fixy víčky nahoru, každý středem na jeden bod. Pomocník je drží shora a svisle.",
     ]
+  - [
+      "Opiš první půlku",
+      "Postav tužku do smyčky a táhni ji k sobě, dokud nejsou všechny tři strany provázku rovné. Provázek leží těsně u papíru. Začni na čáře vedle fixu a veď tužku před fixy až na druhý konec čáry.",
+    ]
+  - [
+      "Otoč papír",
+      "Zvedni fixy a smyčku. Otoč papír tak, aby hotová půlka byla dál od tebe. Vrať smyčku i fixy na stejné body a opiš druhou půlku. Obě půlky se na čáře spojí.",
+    ]
+  - [
+      "Změř ovál",
+      "Dej pryč fixy. Změř ovál podél čáry od kraje ke kraji. Pak polož pravítko kolmo k čáře přes její střed a změř ovál napříč. Zapiš obě čísla v milimetrech. Na stejný papír pak nakresli a změř ovály z bodů 6 cm a 2 cm od sebe.",
+    ]
+checks:
+  - ["Čára se vlní", "Provázek je volný. Táhni tužku od fixů, až budou všechny tři strany rovné."]
+  - ["Půlky se nespojily", "Fixy stály jinde než poprvé. Vrať je středem na body a půlku opiš znovu."]

@@ -1,20 +1,21 @@
-"""Build the mug and paper strip used for the timed capillary-rise card.
+"""Build the mug and numbered paper strip used for the timed capillary-rise card.
 
 Purpose: Check the same strip length and starting waterline used by the child and show the strip crossing the rim.
-Scope: Make a clear-sided mug, coloured water, paper strip, ruler and tray from centimetre dimensions. The static
-    scene illustrates the measurement and leaves paper properties and capillary flow to the physical experiment.
+Scope: Make a clear-sided mug, coloured water, lined paper strip, clothes peg and tray from centimetre dimensions.
+    The scene shows the start, so the colour stays at the water and gives nothing away. Capillary flow needs a trial.
 Usage: Run make model water-climb or make render water-climb from the repository root.
 Outputs: Add the parts and lights to the shared studio and report the measured starting immersion and rise.
-Failure: Raise ValueError if the strip misses the water, intersects the mug or is too short to fold and tape.
+Failure: Raise ValueError if the strip misses the water, intersects the mug or is too short to fold and peg.
 Used by: The shared Blender studio for model checks and the illustrated opening view.
 """
 
 from itertools import pairwise
-from math import cos, dist, hypot, isclose, pi, sin, tau
+from math import cos, dist, hypot, isclose, pi, radians, sin, tau
 
 import bpy
 from basin import molded_basin
 from liquids import clear_wall, liquid
+from mathutils import Matrix
 from studio import box, dimensions, light, material
 
 
@@ -44,18 +45,38 @@ def _mug_surface(name, profile, finish, x, close_top=False):
     return obj
 
 
+def _pencil_marks(x, near_y, waterline, d, ink):
+    """Write the centimetre lines and their numbers on the side of the paper that faces the child."""
+    face = near_y - 0.03
+    last = d["lines"] - 1
+    for number in range(d["lines"]):
+        z = waterline + number
+        box("Pencil line", (x + 0.24, face, z), (1.48, 0.01, 0.05), ink, 0)
+        bpy.ops.object.text_add(location=(x - 0.76, face, z), rotation=(pi / 2, 0, 0))
+        digit = bpy.context.object
+        digit.name = f"Number {number}"
+        digit.data.body = str(number)
+        digit.data.align_x = "CENTER"
+        digit.data.align_y = "CENTER"
+        digit.data.size = 0.72
+        digit.data.extrude = 0.004
+        digit.data.materials.append(ink)
+    clearance = d["mug_height"] - d["peg_bite"] - (waterline + last)
+    if clearance < 0.05:
+        raise ValueError("The top numbered line must stay visible below the peg")
+    print(f"Lines 0 to {last} every 1 cm; the top line sits {clearance:.2f} cm below the peg.")
+
+
 def _paper_strip(x, d, waterline, dry, wet):
     """Measure the dipped end and over-rim fold using the working strip mesh."""
     radius, height, wall = d["mug_radius"], d["mug_height"], d["wall"]
     length, width, dip = d["strip_length"], d["strip_width"], d["dip"]
-    reading = d["example_marks"][1]
     near_y, outside_y = radius - wall - 0.45, radius + 0.04
-    crown = height + 0.10
-    start = (near_y, waterline - dip)
-    # The inboard leg sits clear of the wall and the crease crosses over the lip.
+    crown = height + 0.04
+    # The inboard leg sits clear of the wall and the crease crosses over the lip under the peg.
     path = [
-        start,
-        (near_y, waterline + reading),
+        (near_y, waterline - dip),
+        (near_y, waterline),
         (near_y, height - 0.20),
         (near_y + 0.14, crown),
         (outside_y, crown),
@@ -79,18 +100,29 @@ def _paper_strip(x, d, waterline, dry, wet):
     measured_dip = waterline - mesh.vertices[0].co.z
     measured_length = sum(dist(a.co, b.co) for a, b in pairwise(list(mesh.vertices)[::2]))
     rim_rise = height - waterline
-    if inboard >= radius - wall or tail < 2 or not isclose(measured_length, length, abs_tol=0.01):
-        raise ValueError("The paper must clear the inner wall and have a dry tail long enough to tape")
-    if (
-        not isclose(measured_dip, dip, abs_tol=0.01)
-        or not 0 < min(d["example_marks"]) <= max(d["example_marks"]) < rim_rise
-    ):
-        raise ValueError("Start below the water line and keep the sample marks below the bend")
+    if inboard >= radius - wall or tail < d["peg_bite"] + 1 or not isclose(measured_length, length, abs_tol=0.01):
+        raise ValueError("The paper must clear the inner wall and leave a dry tail long enough for the peg")
+    if not isclose(measured_dip, dip, abs_tol=0.01) or not dip < d["water_depth"]:
+        raise ValueError("Dip the paper up to line 0 without touching the bottom")
     print(
         f"Paper {width:g} × {measured_length:.2f} cm; immersion {measured_dip:.2f} cm; rise to rim {rim_rise:.2f} cm."
     )
     print(f"Paper clearance at inner wall {radius - wall - inboard:.2f} cm; tail {tail:.2f} cm.")
-    return path
+    return near_y
+
+
+def _peg(x, y, height, bite, wood, steel):
+    """Clip a spring clothes peg over the folded paper, legs pointing up."""
+    frame = Matrix.Translation((x, y, height)) @ Matrix.Rotation(pi / 2, 4, "Z")
+    for side in (-1, 1):
+        lean = Matrix.Rotation(radians(6 * side), 4, "Y")
+        leg = box("Clothes peg leg", (0, 0, 0), (0.55, 1.0, 6.2), wood, 0.12)
+        leg.matrix_world = frame @ Matrix.Translation((side * 0.46, 0, -bite)) @ lean @ Matrix.Translation((0, 0, 3.1))
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.42, depth=1.25, vertices=48)
+    spring = bpy.context.object
+    spring.name = "Clothes peg steel spring"
+    spring.data.materials.append(steel)
+    spring.matrix_world = frame @ Matrix.Translation((0, 0, 1.5)) @ Matrix.Rotation(pi / 2, 4, "X")
 
 
 def assemble() -> None:
@@ -101,14 +133,17 @@ def assemble() -> None:
     mug_x = -2.0
     waterline = wall + d["water_depth"]
     cup = material("Clear molded plastic", (0.25, 0.66, 0.69), (1, 1, 1), 0)
-    clear_wall(cup)
-    water = material("Plum-coloured water", (0.30, 0.018, 0.23), (1, 1, 1), 0)
-    liquid(water, tint=(0.74, 0.30, 0.59))
-    wet = material("Wetted paper", (0.58, 0.065, 0.34), (9, 9, 9), 0.016)
-    dry = material("Dry paper", (0.96, 0.92, 0.80), (9, 9, 9), 0.016)
-    tape = material("Paper tape", (0.97, 0.70, 0.16), (4, 4, 4), 0.004)
-    ruler = material("Beech ruler", (0.69, 0.44, 0.24), (5, 3, 8), 0.006)
-    ink = material("Ruler graduations", (0.10, 0.049, 0.022), (1, 1, 1), 0)
+    # A nearly straight light path through the thin wall keeps the numbers behind it readable.
+    liquid(cup, tint=(0.90, 0.97, 1.0), ripple=0, index=1.07, transmission=1)
+    lip = material("Clear molded rim", (0.55, 0.80, 0.86), (1, 1, 1), 0)
+    clear_wall(lip)
+    water = material("Purple coloured water", (0.16, 0.05, 0.42), (1, 1, 1), 0)
+    liquid(water, tint=(0.56, 0.38, 0.88))
+    wet = material("Wetted paper", (0.34, 0.16, 0.66), (9, 9, 9), 0.016)
+    dry = material("Dry paper", (0.97, 0.95, 0.90), (9, 9, 9), 0.016)
+    ink = material("Pencil graphite", (0.06, 0.07, 0.09), (1, 1, 1), 0)
+    wood = material("Beech wood", (0.80, 0.55, 0.30), (2, 2, 14), 0.01)
+    steel = material("Steel spring", (0.62, 0.66, 0.70), (1, 1, 1), 0, 0.3)
     _mug_surface(
         "Clear plastic mug",
         [
@@ -133,40 +168,35 @@ def assemble() -> None:
         mug_x,
         close_top=True,
     )
+    for ring_radius, ring_height in ((radius - wall / 2, height - wall / 2), (radius - wall, 0.3)):
+        bpy.ops.mesh.primitive_torus_add(
+            major_radius=ring_radius, minor_radius=wall / 2, major_segments=96, location=(mug_x, 0, ring_height)
+        )
+        bpy.context.object.name = "Mug edge"
+        bpy.context.object.data.materials.append(lip)
     bpy.ops.mesh.primitive_torus_add(
-        major_radius=2.2, minor_radius=0.44, location=(mug_x + 4.85, 0, 5.35), rotation=(pi / 2, 0, 0)
+        major_radius=1.9, minor_radius=0.36, location=(mug_x + 6.57, 0, 5.35), rotation=(pi / 2, 0, 0)
     )
     handle = bpy.context.object
     handle.name = "Mug handle"
-    handle.data.materials.append(cup)
+    handle.scale.y = 1.3
+    handle.data.materials.append(lip)
     for face in handle.data.polygons:
         face.use_smooth = True
 
-    path = _paper_strip(mug_x, d, waterline, dry, wet)
-    tape_z = path[-1][1] + 0.6
-    # Fit the tape around the arc so both ends touch the outer mug wall.
-    for index in range(-9, 10):
-        dx = index * 0.16
-        y = max(path[-1][0] + 0.018 - max(abs(dx) - 0.95, 0) * 0.47, (radius**2 - dx**2) ** 0.5)
-        box("Tape", (mug_x + dx, y, tape_z), (0.163, 0.035, 0.77), tape, 0.005)
+    near_y = _paper_strip(mug_x, d, waterline, dry, wet)
+    _pencil_marks(mug_x, near_y, waterline, d, ink)
+    _peg(mug_x, radius - wall / 2, height, d["peg_bite"], wood, steel)
 
-    ruler_length = d["ruler_length"]
-    ruler_y = -6.4
     tray = material("Dusty blue molded plastic", (0.20, 0.38, 0.49), (1, 1, 1), 0, 0.18)
     tray_clear_x, tray_clear_y = tray_x - 0.64, tray_y - 0.64
     basin = molded_basin(tray_clear_x, tray_clear_y, 0.46, 0.16, 0.48, 1.25, tray)
     basin.location.z = -0.46
-    scale = box("Ruler", (0, ruler_y, 0.14), (ruler_length, 2.15, 0.28), ruler, 0.07)
-    for i in range(29):
-        mark = 0.79 if i % 2 == 0 else 0.42
-        box("Ruler tick", ((i - 14) / 2, ruler_y + 0.93 - mark / 2, 0.284), (0.046, mark, 0.008), ink, 0)
     bpy.context.view_layer.update()
-    if scale.dimensions.x >= tray_clear_x or abs(ruler_y) + 1.075 >= tray_clear_y / 2:
-        raise ValueError("The full ruler must lie inside the tray")
-    if mug_x + 4.85 - 2.2 - 0.44 >= mug_x + radius or abs(mug_x) + radius >= tray_clear_x / 2:
+    if 6.57 - 1.9 - 0.36 >= radius or 6.57 - 1.9 - 0.36 < radius - wall or abs(mug_x) + radius >= tray_clear_x / 2:
         raise ValueError("The handle must attach to the mug and the mug must sit completely inside the tray")
-    print(f"Water depth {d['water_depth']:g} cm; {scale.dimensions.x:g} cm ruler fits on the tray.")
-    table = material("Warm maple table", (0.68, 0.42, 0.23), (3, 8, 4), 0.005)
+    print(f"Water depth {d['water_depth']:g} cm; the mug stands inside the {tray_x:g} × {tray_y:g} cm tray.")
+    table = material("Deep teal worktop", (0.05, 0.24, 0.27), (10, 10, 10), 0.008, 0.76)
     box("Table", (0, 0, -0.96), (220, 220, 1), table, 0)
     light((-20, -25, 37), (0, 0, 4), 9_600, 25)
     light((17, 18, 30), (0, 0, 4), 7_000, 20)

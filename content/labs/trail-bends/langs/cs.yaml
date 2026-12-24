@@ -1,26 +1,28 @@
 title: Délka klikaté stezky
-question: 🔮 Odhadni – Mají dvě klikaté stezky mezi stejnými body stejnou délku?
+question: 🔮 Odhadni – Jedna velká zatáčka, nebo tři malé? Kudy k cíli ujdeš víc metrů?
 materials:
-  - item: 📄 1 list papíru
-  - item: 🧵 30 cm tenkého provázku
+  - item: 📄 1 list papíru A4
+  - item: 🧶 30 cm tenkého provázku
     alternative: příze
 tools:
   - item: ✏️ Tužka
   - item: 📏 Pravítko
     detail: 30 cm
+  - item: ✂️ Nůžky pro dospělého
 steps:
-  - Nakresli přímku mezi body vzdálenými 12 cm. Přidej dvě stezky dle obrázku do délky provázku. Jednu vyber.
-  - Polož provázek po přímce. Stiskni ho v cíli, narovnej bez natahování a měř od nuly.
-  - Stejně změř obě stezky. Provázek veď středem každé zatáčky.
-  - ✅ Zapiš délky na celé cm. 1 cm na papíře je 10 m v terénu, proto k číslu připiš nulu. Která stezka je delší?
-rows: [Cesta, Plán (cm), Terén (m)]
-variants: [Přímka, Stezka 1, Stezka 2]
-reason: Provázek zachytí i zatáčky. Když ho narovnáš, přečteš délku z pravítka. Každá zatáčka stezku prodlouží, protože se odchýlí od přímé cesty.
-help: Pracujte u stolu. Pomozte přidržet provázek v zatáčkách a přepočítat délky.
+  - Na papír udělej dvě tečky 12 cm od sebe. Spoj je rovnou čarou, stezkou 1 s velkou zatáčkou a stezkou 2 se třemi malými.
+  - Do tabulky zapiš ke každé cestě tip. Začátek provázku drž na levé tečce a zbytek veď po cestě až k pravé. Nestačí? Nakresli nižší zatáčky.
+  - U pravé tečky stiskni provázek dvěma prsty. Začátek přilož k nule, napni ho a u prstů přečti celé cm.
+  - ✅ Délku zapiš do tabulky. Tak změř všechny cesty. 1 cm je 10 m v terénu, 12 cm tedy 120 m.
+rows: [Cesta, Můj tip (cm), Délka (cm)]
+variants: [Rovná čára, Stezka 1, Stezka 2]
+reason: V zatáčce se stezka odchýlí od rovné čáry, a proto je delší. Velká zatáčka přidá hodně najednou, malé přidávají po kousku. Vyšel ti tip? I řeku prodlužují zákruty.
+help: Předem ustřihněte 30 cm provázku. Pomozte ho přidržet v zatáčkách.
+easier: Nakresli jen jednu zatáčku a změř ji provázkem.
+next: Délku stezky už znáš. Jak dlouho po ní půjdeš?
 challenges:
-  - Prstem projdi svou stezku.
-  - O kolik m je delší než přímka?
-  - Tipni délku s mírnější zatáčkou. Konce neměň. Změř m.
+  child: O kolik metrů se liší délka obou stezek?
+  teen: Na druhou stranu papíru nakresli stejné tečky a šest malých zatáček. Tipni délku a změř ji.
 how: 🛠️ Nakresli a změř stezky
 why: 💡 Pochop zatáčky
 test: 🧪 Porovnej délky

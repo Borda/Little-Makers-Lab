@@ -1,14 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-<path d="M51 87h238" fill="none" stroke="#a9734c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M91 87h158" fill="none" stroke="#4d9b61" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="64" y="55" width="13" height="64" rx="2" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<rect x="264" y="55" width="13" height="64" rx="2" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<path d="M50 87h7m228 0h8" fill="none" stroke="#ffca48" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M51 155h238" fill="none" stroke="#a9734c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M91 155h158" fill="none" stroke="#4d9b61" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="64" y="123" width="13" height="64" rx="2" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<rect x="264" y="126" width="13" height="58" rx="2" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<path d="M50 155h7m228 0h8" fill="none" stroke="#ffca48" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="350" y="97" fill="#263947" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle">Ø 5 cm</text>
-<text x="342" y="163" fill="#263947" font-family="Noto Sans, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Ø 4,6 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Push the skewer through one wheel, a straw and the other wheel, twice</title>
+  <rect x="38" y="113.5" width="324" height="9" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="100" y="109" width="200" height="18" rx="1" fill="#59CBC6" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M104 123.5H296" fill="none" stroke="#2E968B" stroke-width="3.5"/>
+  <rect x="60.6" y="37" width="10.8" height="162" rx="2" fill="#5FB0EA" stroke="#1F4E86" stroke-width="2.2"/>
+  <rect x="328.6" y="37" width="10.8" height="162" rx="2" fill="#5FB0EA" stroke="#1F4E86" stroke-width="2.2"/>
+  <path d="M30 60L56 60M46.92 53.79L56 60L46.92 66.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M370 60L344 60M353.1 66.21L344 60L353.1 53.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M100 90L300 90M100 84L100 96M300 84L300 96" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="200" y="78" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">9 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M38 208L362 208M38 202L38 214M362 202L362 214" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="200" y="198" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">12 cm</text>
+  </g>
+  <text data-role="count" x="200" y="34" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">2×</text>
 </svg>

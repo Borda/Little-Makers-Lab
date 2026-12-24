@@ -9,5 +9,7 @@ targets:
   A: [0, 6]
   B: [8, 6]
   C: [0, 14]
-spacer: [1, 1, 0.2]
+spacer: [2, 2, 0.2]
+target_radius: 0.5
+elbow_tape: [6, 1.5, 0.03]
 pin_legs: 0.08

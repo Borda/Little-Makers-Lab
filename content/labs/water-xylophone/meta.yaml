@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: water-xylophone
 views:
-  preview: { position: [-9, -46, 26], target: [0, -0.5, 3.0], scale: 34, size: [1440, 880] }
-  lab: { position: [0, -50, 25], target: [0, -0.5, 3.2], scale: 34, size: [1440, 610] }
+  preview: { position: [-7, -48, 24], target: [0, -1.4, 2.9], scale: 37, size: [1440, 800] }
+  lab: { position: [-7, -48, 24], target: [0, -1.4, 3.2], scale: 37, size: [1440, 610] }
 minutes: 20
 age: 7–12
+next: damped-bell
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 0–150 ml
-comparison: drawings/levels.svg
+caption: 3 cm, 1 cm
+comparison: drawings/compare.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

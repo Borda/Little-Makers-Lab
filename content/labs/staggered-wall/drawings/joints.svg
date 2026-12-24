@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="525" height="118" viewBox="0 0 525 118">
-  <g fill="#FBC75A" stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M18 10H130V103H18ZM206 10H318V103H206Z"/>
-    <path d="M18 72H74V103H18ZM206 72H262V103H206Z" fill="#61B5ED"/>
-    <path d="M18 41H130M18 72H130M74 10V103M206 41H318M206 72H318M262 10V41M234 41V72M290 41V72M262 72V103" fill="none"/>
-    <path d="M378 50H432V74H378Z" fill="#61B5ED"/>
-  </g>
-  <path d="M74 10V103M262 10V41H234V72H262V103" stroke="#066E69" stroke-width="5" fill="none" stroke-dasharray="5 6" stroke-linecap="round"/>
-  <path d="M373 18H436M373 50H436" stroke="#1C62A4" stroke-width="2.5" stroke-dasharray="5 4"/>
-  <path d="M405 108V80M397 88L405 80L413 88" stroke="#066E69" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="472" y="106" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">15 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 84" stroke-linecap="round" stroke-linejoin="round">
+  <title>A straight joint and a joint that has to go round the middle block</title>
+  <rect x="66" y="5" width="98.4" height="73.8" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M66 29.6h98.4M66 54.2h98.4" fill="none" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M115.2 5v73.8" fill="none" stroke="#066E69" stroke-width="6"/>
+  <rect x="256" y="5" width="98.4" height="73.8" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M256 29.6h98.4M256 54.2h98.4" fill="none" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M329.8 29.6v24.6" fill="none" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M305.2 5v24.6h-24.6v24.6h24.6v24.6" fill="none" stroke="#066E69" stroke-width="6"/>
 </svg>

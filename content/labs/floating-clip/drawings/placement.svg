@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="101" viewBox="0 0 320 101">
-  <title>Release one clip directly and lay a second clip on a flat piece of tissue</title>
-  <g stroke="#234b63" stroke-width="2.6" stroke-linejoin="round">
-    <path d="M11 45h138l-11 39q-59 22-116 0Z" fill="#f3d9a8"/>
-    <path d="M171 45h138l-11 39q-59 22-116 0Z" fill="#f3d9a8"/>
-    <ellipse cx="80" cy="45" rx="69" ry="16" fill="#c5eef4"/>
-    <ellipse cx="240" cy="45" rx="69" ry="16" fill="#c5eef4"/>
-    <path d="m197 42 79-6 7 12-81 6Z" fill="#fff9ea" stroke="#93816e"/>
-  </g>
-  <g fill="none" stroke-linecap="round" stroke-width="2.6">
-    <path d="M61 11h34c11 0 11 8 1 8H60c-10 0-10-7-2-7h34c5 0 5 4 0 4H63" stroke="#183546"/>
-    <path d="m223 42 34-3c11-1 11 7 1 8l-36 3c-10 1-10-6-2-7l34-3c5-1 5 3 0 4l-29 3" stroke="#183546"/>
-    <path d="M80 24v27m-6-6 6 6 6-6" stroke="#0785a7"/>
-    <path d="M48 54q32 8 64 0m96 1q32 8 64 0" stroke="#419db8"/>
-    <path d="M66 75h26c9 0 9 6 1 6H65c-8 0-8-5-2-5h26" stroke="#438fa7"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 4 420 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>A clip on its end pierces the surface and a flat clip only dents it</title>
+  <path d="M10 40V94Q10 104 20 104H190Q200 104 200 94V40" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M220 40V94Q220 104 230 104H400Q410 104 410 94V40" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M13 52H92Q101 52 103 60H113Q115 52 124 52H197V94Q197 100 190 100H20Q13 100 13 94Z" fill="#BFE3EF" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M99.2 69.1L99.2 21.6L99.5 19.3L100.4 17.2L101.8 15.4L103.6 14.0L105.7 13.1L108.0 12.8L110.3 13.1L112.4 14.0L114.2 15.4L115.6 17.2L116.5 19.3L116.8 21.6L116.8 74.4L116.5 76.7L115.9 78.8L114.8 80.6L113.5 82.0L111.9 82.9L110.2 83.2L108.5 82.9L106.9 82.0L105.5 80.6L104.5 78.8L103.8 76.7L103.6 74.4L103.6 24.8L103.8 23.6L104.2 22.6L104.9 21.7L105.8 21.0L106.9 20.5L108.0 20.4L109.1 20.5L110.2 21.0L111.1 21.7L111.8 22.6L112.2 23.6L112.4 24.8L112.4 67.0" fill="none" stroke="#4A6273" stroke-width="3.8"/>
+  <path d="M99.2 69.1L99.2 21.6L99.5 19.3L100.4 17.2L101.8 15.4L103.6 14.0L105.7 13.1L108.0 12.8L110.3 13.1L112.4 14.0L114.2 15.4L115.6 17.2L116.5 19.3L116.8 21.6L116.8 74.4L116.5 76.7L115.9 78.8L114.8 80.6L113.5 82.0L111.9 82.9L110.2 83.2L108.5 82.9L106.9 82.0L105.5 80.6L104.5 78.8L103.8 76.7L103.6 74.4L103.6 24.8L103.8 23.6L104.2 22.6L104.9 21.7L105.8 21.0L106.9 20.5L108.0 20.4L109.1 20.5L110.2 21.0L111.1 21.7L111.8 22.6L112.2 23.6L112.4 24.8L112.4 67.0" fill="none" stroke="#C5D3DB" stroke-width="1.52"/>
+  <path d="M70 20L70 46M75.65 37.75L70 46L64.35 37.75" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M223 52H262Q272 52 276 61H348Q352 52 362 52H407V94Q407 100 400 100H230Q223 100 223 94Z" fill="#BFE3EF" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M279 57H345" fill="none" stroke="#4A6273" stroke-width="6"/>
+  <path d="M279 57H345" fill="none" stroke="#C5D3DB" stroke-width="2.6"/>
+  <path d="M288 88L288 69M283.5 75.6L288 69L292.5 75.6" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M312 88L312 69M307.5 75.6L312 69L316.5 75.6" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M336 88L336 69M331.5 75.6L336 69L340.5 75.6" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

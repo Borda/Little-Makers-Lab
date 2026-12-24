@@ -1,47 +1,54 @@
 title: Magnetická třídírna
-question: 🔮 Odhadni – Zvedne magnet sponku, alobal nebo karton?
+question: 🔮 Odhadni – Magnet drží na lednici. Co zvedne ze stolu?
 materials:
-  - item: 📄 1 list papíru A4
-  - item: 📎 1 ocelová sponka
+  - item: 📄 1 list A4 a 📎 1 ocelová sponka
     detail: 5 cm
-  - item: 🩶 Alobal a 📦 karton
-    detail: po 1 kousku 5 × 3 cm
+  - item: 🩶 Alobal a 📦 tenký karton
+    detail: 10 × 7 cm
+  - item: 🪙 2 mince a klíč
+    detail: pro výzvu
 tools:
   - item: 🧲 1 běžný magnet na lednici
     detail: v pevném krytu, průměr alespoň 5 cm
   - item: ✏️ Tužka, 📏 pravítko a ✂️ nůžky
 steps:
-  - "🧑 Dospělý zkontroluje kryt. Nakresli pole ANO a NE. Vyber první exponát. Zapiš tipy."
-  - Na dřevěném stole přilož magnet dnem na střed sponky a pomalu zvedni.
-  - Celá sponka se zvedla? Zapiš ano/ne. Při ne začni s jiným magnetem.
-  - Stejnou stranou zkus zvlášť alobal a karton. Zapiš výsledky. Roztřiď je do polí.
-rows: [Předmět, Můj tip, Výsledek]
+  - "🧑 Dospělý zkontroluje kryt magnetu. Vystřihni karton a alobal 5 × 3 cm. Nic nedávej do pusy."
+  - "Rozděl list čarou. Vlevo nakresli fajfku (ANO), vpravo křížek (NE). Do tabulky zapiš tři tipy, ano, nebo ne."
+  - "Rozlož exponáty na dřevěný stůl, dva prsty od sebe. Přilož magnet na střed sponky stranou, která drží na lednici. Pomalu ho zvedni. Je celá sponka ve vzduchu? Zapiš výsledek."
+  - "Vrať sponku. Stejně zkus alobal, pak karton. ✅ Zapiš výsledky a roztřiď vše. Praskl kryt? Přestaň."
+rows: [Exponát, Můj tip, Výsledek]
 variants: [Ocelová sponka, Alobal, Karton]
-reason: Kam patří alobal? Magnet táhne železo. Ocelová sponka ho obsahuje, a proto se zvedne. Hliníkový alobal železo nemá, proto zůstane ležet.
+reason: Magnet přitahuje železo. V ocelové sponce je, proto ji zvedl. Alobal je z hliníku, to je kov bez železa. Proto zůstal ležet jako karton. Vyšly ti tipy? I ve dveřích lednice je železo, a tak na nich magnet drží.
 help: Dohlížejte. Žádné malé, volné či silné magnety. Praskl kryt? Skončete. Díly mimo ústa, nos a malé děti. Možné spolknutí magnetu? Ihned k lékaři.
 challenges:
-  - "Roztřiď exponáty do dvou síní."
-  - "Kolik tipů vyšlo?"
-  - "Tipni a zkus zvednout okraj i střed alobalu. Stejná strana magnetu."
+  child: Kolik věcí zvedne magnet ze dvou mincí a klíče? Porovnej počet s tipem.
+  teen: Zabal sponku do alobalu. Do kterého pole patří balíček? Tipni a zkus to.
+easier: Začni jen se sponkou a alobalem. Karton přidej potom.
+next: Magnet zvedl sponku. Zvedne ta sponka další?
 how: 🛠️ Připrav třídírnu
 why: 💡 Pochop výsledek
 test: 🧪 Zkus, co se zvedne
 improve: 🚀 Vylepši třídírnu
-gap: Délka vzorků
+gap: Délka každého exponátu
 construction:
   - [
+      "Vystřihni karton",
+      "V rohu tenkého kartonu narýsuj obdélník 5 cm dlouhý a 3 cm široký. Jednou rukou karton drž, druhou ho stříhej po čarách. Prsty měj dál od nůžek.",
+    ]
+  - [
+      "Obkresli ho na alobal",
+      "Polož vystřižený karton do rohu alobalu. Přidrž ho prstem a lehce ho obtáhni tužkou. Karton sundej, alobal vystřihni podle čáry a uhlaď ho.",
+    ]
+  - [
       "Rozděl list",
-      "Na dřevěný stůl polož list A4 na šířku. Pravítkem ho rozděl svislou čarou na dvě pole. Vlevo napiš ANO, vpravo NE. Před listem nech místo na zkoušení.",
+      "Polož list A4 na šířku. Doprostřed přilož pravítko, přidrž ho a veď podél něj čáru shora až dolů. Do levého pole nakresli fajfku, do pravého křížek.",
+    ]
+checks:
+  - [
+      "Magnet nezvedl vůbec nic",
+      "Otoč magnet druhou stranou dolů a zkus znovu sponku. Pořád nic? Půjč si jiný magnet na lednici.",
     ]
   - [
-      "Připrav vzorky",
-      "Na alobal a karton vyznač pravítkem obdélníky 5 × 3 cm. Vystřihni z každého jeden. Uhlaď je a k delší straně přilož zavřenou ocelovou sponku. Měří taky 5 cm?",
-    ]
-  - [
-      "Nech místo kolem sponky",
-      "Před obě pole rozlož zvlášť sponku, alobal a karton. Posuň sponku blíž k sobě, aby se magnet nad ní nemohl dotknout druhých dvou vzorků.",
-    ]
-  - [
-      "Otoč magnet dnem dolů",
-      "🧑 Dospělý zkontroluje pevný kryt magnetu na lednici. Změř průměr, má být aspoň 5 cm. Natoč ploché dno ke stolu. Shora zkontroluj, že střed magnetu míří na střed sponky.",
+      "Alobal se zahákl za okraj",
+      "To se nepočítá. Sundej alobal, uhlaď ohnutý roh a polož ho naplocho. Pak pokus zopakuj.",
     ]

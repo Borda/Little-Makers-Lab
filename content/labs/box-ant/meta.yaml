@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: box-ant
 views:
-  preview: { position: [-2, -45, 80], target: [0, 0, 1], scale: 38, size: [1440, 880] }
-  lab: { position: [1, -39, 90], target: [0, 0, 0.8], scale: 38, size: [1440, 710] }
+  preview: { position: [3, -44, 44], target: [2.4, 0, 1.5], scale: 41, size: [1440, 880] }
+  lab: { position: [3, -44, 44], target: [2.4, 0, 1.8], scale: 41, size: [1440, 620] }
 minutes: 30
-age: 8–12
+age: 7–12
+next: mobius-strip
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 12 × 8 × 5 cm
 comparison: drawings/routes.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

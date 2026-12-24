@@ -1,14 +1,17 @@
-version: v3.0
+version: v4.0
 model: float-regulator
 views:
-  preview: { position: [-10, -53, 32], target: [0, 0, 4], scale: 48, size: [1440, 587] }
-  lab: { position: [-10, -53, 32], target: [0, 0, 4], scale: 48, size: [1440, 587] }
-minutes: 35–45
+  preview: { position: [-10, -46, 42], target: [0, 0, 3], scale: 52, size: [1440, 587] }
+  lab: { position: [-10, -46, 42], target: [0, 0, 3], scale: 52, size: [1440, 587] }
+minutes: 45
 age: 7–12
+next: tank-level-switch
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 2 cm
+caption: 9 cm
 comparison: drawings/levels.svg
-craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

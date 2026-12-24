@@ -5,7 +5,7 @@ Scope: Dimensions in centimetres come from the lab's prepared geometry. The cord
     grip. A temporary sphere represents the tip of a finger. Neither the adult hand above the frame nor the child's
     grip on the pencil is modelled. This scene does not calculate the response of the metal or predict a sound.
 Usage: Run make model damped-bell or make render damped-bell from the project root.
-Outputs: Populate the Blender studio with the untouched lid and pencil for the opening illustration.
+Outputs: Populate the Blender studio with the untouched lid and the pencil resting on the table for the opening illustration.
 Failure: Raise ValueError on a bad fit before the studio saves the scene.
 Used by: The local model and illustration builds in tools/build.py through tools/studio.py.
 """
@@ -161,6 +161,11 @@ def assemble() -> None:
         check("Contact height", sum(extent(contact, 2)) / 2, (bottom + top) / 2)
         check("Contact in centre plane", sum(extent(contact, 1)) / 2, 0)
     bpy.data.objects.remove(finger, do_unlink=True)
+    # Nothing holds the pencil in the opening picture, so it lies on the table in front of the free lid.
+    for part in pencil:
+        part.location.x += d["pencil_rest"][0]
+        part.location.y = d["pencil_rest"][1]
+        part.location.z = d["pencil_radius"] * cos(pi / 6)
     print(
         f"Bell fit: {right - left:g} cm lid, {gap:g} cm gap, {measured:.3f} cm cord, contacts at x={left:g}, {right:g} cm"
     )

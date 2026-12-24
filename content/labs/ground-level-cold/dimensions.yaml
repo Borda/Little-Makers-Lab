@@ -1,20 +1,24 @@
-# Centimetres. One garden cane stands in a mown lawn with a thermometer taped near the grass and one high up.
-stick_length: 200
+# Centimetres. One garden cane stands in a mown lawn. Rubber bands hold a thermometer near the grass and one higher up.
+stick_length: 150
 stick_radius: 1.2
 in_ground: 20
 flag_height: 1.5
 grass_height: 3
 lower_bulb: 25
-upper_bulb: 170
+upper_bulb: 120
 thermo_length: 25
 thermo_below_bulb: 1.5
-thermo_width: 4
+thermo_width: 6
 thermo_thickness: 0.5
 bulb_radius: 1.1
-tape_length: 15
+tape_length: 10
 tape_width: 2
 tape_overlap: 1.5
-tape_rows: [5, 20]
+# A 7 cm flat rubber band is wound twice round the cane.
+band_flat: 7
+band_turns: 2
+band_width: 0.6
+band_rows: [5, 15]
 
 # Illustration only.
 fence_distance: 230

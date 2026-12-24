@@ -1,28 +1,29 @@
 title: Below zero
-question: 🔮 Predict – What will the thermometer show after a drop of 5 °C from +3 °C?
+question: 🔮 Predict – It is +3 °C and cools by 5 °C. What will the scale show?
 materials:
   - item: 📄 1 sheet of A5 paper
     alternative: folded A4 sheet
-  - item: 📄 1 paper scrap for the pointer
-    detail: 2 × 1 cm
+  - item: 📄 1 scrap of coloured paper
+    detail: at least 3 × 3 cm
 tools:
-  - item: 📏 Ruler and pencil
-  - item: ✂️ Round-ended scissors
+  - item: 📏 Ruler, ✏️ pencil and ✂️ child scissors
+  - item: 🌈 Red and blue coloured pencils
 steps:
-  - At a table, mark ticks 1 cm apart. Above 0 write +1 to +5, below it −1 to −5.
-  - 🧑 ✂️ Cut out the 2 × 1 cm scrap. Draw an arrow on it and set its tip at +3 °C.
-  - Guess each temperature. Slide the pointer down, count gaps and announce the result.
-  - ✅ Write the result, using − if needed. Compare it with your guess. Reset to +3 °C.
+  - Lay the sheet sideways. Draw an upright 10 cm line. Make ticks 1 cm apart from its top end to its bottom end. Are there 11?
+  - Write 0 at the middle tick. Go up in red, +1 to +5, and down in blue, −1 to −5.
+  - ✂️ Cut out a 2 × 1 cm slip. Draw an arrow on it and set it at +3 °C.
+  - Write your guess. Slide the arrow one gap down per degree. ✅ Write the result with any minus, compare it with your guess and return to +3 °C.
 rows: [Drop (°C), Guess (°C), Result (°C)]
-variants: ["2", "3", "5"]
-reason: Below zero it is freezing. Each space down is one degree colder, so we write a minus.
-help: Help with the signs. If the pointer slips, begin again at +3 °C.
+variants: ["2", "5", "mine, 1 to 8"]
+reason: Did your guess fit? Every gap is one degree, below zero too, so the arrow does not stop at zero. Minus means below zero, as in frost on the thermometer outside.
+help: Watch the cutting. Did the arrow slip by accident? Start again at +3 °C.
 challenges:
-  - Announce the temperature one mark from zero.
-  - Move down from +3 °C to −3 °C. How many spaces was that?
-  - Guess the effect of a 3 °C drop. Compare the results from +3 and −2 °C.
+  child: Go from +3 °C to −3 °C. How many more gaps is that than from +3 °C to zero?
+  teen: Start at −2 °C. Drop by 3 °C. Go back to −2 °C and rise by 3 °C. Guess how far apart the two ends are.
+easier: Start at +5 °C. Go down one gap at a time and read the numbers aloud.
+next: Water freezes below zero. What does salt do to ice?
 how: 🛠️ Draw the scale
 why: 💡 Understand minus
 test: 🧪 Try three drops
-improve: 🚀 Improve the thermometer
+improve: 🚀 Improve the scale
 gap: Space between ticks

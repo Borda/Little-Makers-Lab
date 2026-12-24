@@ -1,54 +1,67 @@
 title: Skládaná střecha haly
-question: 🔮 Odhadni – Jak se pod stejnou kostkou prohne střecha s čely a bez nich?
+question: 🔮 Odhadni – O kolik mm klesne střecha s otevřenými konci a o kolik s čely?
 materials:
   - item: 📦 Tenký karton
-    detail: 20 × 16 cm
-  - item: 📦 Pevný karton
-    detail: 2 × 12 × 5 cm
+    detail: 20 × 18 cm a 2× 16 × 5 cm
   - item: 🟨 Papírová páska
+  - item: 🪙 10 stejných mincí
 tools:
-  - item: 📚 Dvě stejně vysoké hromádky knih
-    detail: aspoň 5 cm
-  - item: 🧱 Lehká krabička
-    detail: 7 × 4 cm (dnem)
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
-  - item: ✂️ Nůžky
+  - item: 📚 2 hromádky knih
+    detail: 5 cm, strana do 16 cm
+  - item: 📦 Plná krabička od čaje
+    detail: asi 12 × 7 cm
+  - item: 📏 Pravítko, ✏️ tužka a ✂️ nůžky
 steps:
-  - 🧑 Přehni střechu a připrav obě čela podle obrázků.
-  - Tipni pokles střechy haly. Změř výšku značky. Polož krabičku na oba hřebeny. Změř znovu.
-  - Sundej krabičku. Přilep obě čela. Zkontroluj mezeru pod nimi.
-  - Na stejném místě změř výšku bez krabičky i s ní.
-rows: [Čela, Bez zátěže (mm), Se zátěží (mm)]
-variants: [Otevřená, Přidaná, Opakování]
-reason: Čela drží konce ohybů ve stejném tvaru. Tak pomáhají zpevnit i skládanou střechu skutečné haly.
-help: Dohlédněte na střih. Pravítko držte svisle vedle okraje. Pokud se karton začíná trhat, zátěž sundejte.
+  - Vystřihni střechu a dvě čela. ↪️ Střechu přelož napůl. Oba volné kraje ohni zpátky k ohybu.
+  - Dej knihy 15 cm od sebe. Polož na ně kraje střechy a přilep je.
+  - Tipni si. Polož krabičku na oba hřebeny a změř výšku jejího vršku. Přidávej 🪙 po jedné, nejvýš 10. Klesla o 10 mm? Dost. Zapiš pokles i počet mincí.
+  - Krabičku sundej a přilep obě čela. ✅ Změř pokles se stejným počtem mincí.
+rows: [Střecha, Můj tip (mm), Pokles (mm)]
+variants: [Bez čel, Se 2 čely, S 1 čelem]
+reason: Krabička tlačí hřebeny dolů a vlnka střechy ztrácí tvar. Čelo drží konec vlnky, a tak střecha klesne méně. Vyšel ti tip? Vyprázdni krabičku, otevři oba konce a lehce ji zmáčkni. Pak je zavři. Co se změní?
+help: Dohlédněte na stříhání. Vyberte knihy, kterým páska neublíží. Když se karton trhá, sundejte zátěž.
 challenges:
-  - Ukaž, kde čelo podpírá střechu.
-  - O kolik mm se liší poklesy?
-  - Tipni pokles jen s jedním čelem. Vrať stejnou krabičku a změř.
+  child: Odlep jedno čelo. Tipni pokles a změř ho se stejnými mincemi.
+  teen: Vystřihni do obou čel okna. Jak velká smí být, aby střecha neklesla víc?
+easier: Mladší pomocník přidává mince a hlásí, kdy krabička klesla.
+next: Střecha něco unese. Udržíš pod ní i sucho?
 how: 🛠️ Slož střechu
 why: 💡 Pochop čela
-test: 🧪 Změř výšku
+test: 🧪 Změř pokles
 improve: 🚀 Vylepši střechu
 gap: Šířka haly
 construction:
   - [
-      "Čtyři skládané pásy",
-      "🧑 Vystřihni list 20 × 16 cm. Od jedné delší hrany odměř 4, 8 a 12 cm. V těch místech narýsuj čáry podél celé délky listu. Přehni je přes pravítko postupně nahoru, dolů, nahoru. Na bližším hřebeni označ bod 3 cm od jeho středu směrem k otevřenému konci.",
+      "Vystřihni střechu",
+      "Na tenký karton narýsuj obdélník 20 × 18 cm a vystřihni ho. Hodí se krabice od cereálií nebo čtvrtka.",
     ]
   - [
-      "Dvě stěny",
-      "Polož dva dlouhé okraje střechy na dvě stejně vysoké hromádky knih. Nastav mezi vnitřními hranami 12 cm. Nech střechu vpředu i vzadu alespoň o 1 cm přečnívat. Srovnej oba hřebeny do stejné výšky. Krajní ohyby přilep ke knihám. Začni bez čel.",
+      "Vystřihni dvě čela",
+      "Obkresli čelo ze šablony 2× na karton a vystřihni. Bez tiskárny narýsuj obdélník 16 × 5 cm a na něj vlnku podle obrázku. Zářez uprostřed končí 2 cm nad spodní hranou.",
     ]
   - [
-      "Dvě čela",
-      "Přilož k otevřenému konci pevný karton široký 12 cm. Obkresli sled ohybů. Narýsuj dolní hranu 1 cm pod nejnižším ohybem. 🧑 Vystřihni čelo a podle něj udělej druhé. Po prvním pokusu přilep čela k okrajům střechy u všech čtyř pásů. Čela nesmí dosedat na stůl ani být přilepená ke knihám.",
+      "Přelož střechu napůl",
+      "Polož karton delší stranou k sobě. Přelož pravou půlku na levou. Leží kraje na sobě? Přejeď ohyb nehtem.",
     ]
   - [
-      "Stejné měření",
-      "Polož stejnou krabičku doprostřed střechy přes oba hřebeny. Dospělý drží pravítko svisle vedle knih ve stejné rovině jako značka, mimo střechu. Odečti výšku značky od stolu, když se na ni díváš z boku. Zopakuj měření bez zátěže i s ní pro obě polohy.",
+      "Ohni kraje zpátky",
+      "Vezmi horní volný kraj a ohni ho zpátky až k prvnímu ohybu. Střechu otoč na druhou stranu a udělej totéž. Pak ji rozevři. Má dva hřebeny a uprostřed zářez dolů?",
     ]
-craft_title: Ohyby a čela haly
+  - [
+      "Přilep střechu na knihy",
+      "Postav hromádky knih 15 cm od sebe, kratší stranou podél střechy. Polož na ně oba dlouhé kraje střechy. Každý leží na knize jen kouskem. Vpředu i vzadu střecha trochu vyčnívá. Kraje přilep páskou, napůl na střechu a napůl na knihu.",
+    ]
+  - [
+      "Změř pokles",
+      "Plnou krabičku polož doprostřed na oba hřebeny. Vedle ní postav na knihu pravítko. Dívej se zepředu, oči ve výšce horního okraje. Zapiš výšku v mm. Přidávej stejné mince po jedné. Skonči u desáté, nebo když krabička klesne o 10 mm. Změř znovu a zapiš i počet mincí. Rozdíl obou výšek je pokles.",
+    ]
+  - [
+      "Přilep čela",
+      "Krabičku sundej. Na přední kraj střechy nalep čtyři krátké pásky, ať půlka každé vyčnívá. Čelo přilož zespodu těsně ke kraji a pásky na něj přitiskni. Stejně přilep druhé čelo vzadu. Visí obě nad stolem? Měř jako předtím.",
+    ]
+checks:
+  - ["Knihy se rozjely", "Přisuň je na 15 cm. Ke každé hromádce přidej těžkou knihu a měř znovu."]
+  - ["Krabička se naklání", "Posuň ji doprostřed. Oba hřebeny ji mají nést stejně. Mince dej také doprostřed."]
+craft_title: Dvě čela haly
 craft_link: Šablona
-craft_hint: Obdélník obkresli dvakrát za sebou na délku 20 cm. Spoj čárkované čáry. Přenes jen jeden křížek. Obě čela před stříháním porovnej se svou střechou.
+craft_hint: Vystřihni obě čela a obkresli je na tenký karton. Vlnka dole ukazuje, jak čelo sedne ke střeše. Střechu 20 × 18 cm narýsuj podle pravítka.

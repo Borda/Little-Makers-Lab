@@ -1,10 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 528">
-  <title>Three matching paper strips, with the first partly open to show its crease</title>
-  <rect x="82" y="24" width="836" height="480" rx="18" fill="#aec4d9" data-map="hide"/>
-  <path d="M155 103 802 103 854 166H207ZM155 209H802L854 272H207Z" fill="#47647a" opacity=".23" data-map="hide"/>
-  <path d="M147 95H795L848 158H200ZM147 201H795L848 264H200Z" fill="#ffe2a6" stroke="#674b26" stroke-width="3"/>
-  <path d="M153 365H497l304-20 54 68-300 33H208Z" fill="#47647a" opacity=".27" data-map="hide"/>
-  <path d="M147 350H478l54 63H200Z" fill="#ffda91" stroke="#674b26" stroke-width="3"/>
-  <path d="M478 350 744 269l54 63-266 81Z" fill="#efb55b" stroke="#674b26" stroke-width="3"/>
-  <path d="m478 350 54 63" fill="none" stroke="#674b26" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three matching paper strips, the first folded once and springing open</title>
+  <rect x="0" y="0" width="720" height="340" rx="16" fill="#aec4d9" stroke="#aec4d9" stroke-width="0" data-map="hide"/>
+  <path d="M70.0 66.0L550.0 66.0L592.0 116.0L112.0 116.0Z" fill="#ffe2a6" stroke="#8a5a12" stroke-width="3"/>
+  <path d="M70.0 146.0L550.0 146.0L592.0 196.0L112.0 196.0Z" fill="#ffe2a6" stroke="#8a5a12" stroke-width="3"/>
+  <path d="M76 274l240 8 214-42 44 52-230 34H118Z" fill="#8fa6bc" stroke="#8fa6bc" stroke-width="1" data-map="hide"/>
+  <path d="M70.0 256.0L310.0 256.0L352.0 306.0L112.0 306.0Z" fill="#ffda91" stroke="#8a5a12" stroke-width="3"/>
+  <path d="M310.0 256.0L514.0 198.0L556.0 248.0L352.0 306.0Z" fill="#efb55b" stroke="#8a5a12" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M70 52L550 52M70 46L70 58M550 46L550 58" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="310" y="42" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44">24 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M574 66L616 116M578.6 62.14L569.4 69.86M620.6 112.1L611.4 119.9" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="606" y="80" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44">4 cm</text>
+  </g>
 </svg>

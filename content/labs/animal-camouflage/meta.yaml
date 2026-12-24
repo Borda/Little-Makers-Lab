@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: animal-camouflage
 views:
-  preview: { position: [8, -15, 50], target: [0, 0, 0], scale: 34, size: [1440, 880] }
-  lab: { position: [0, -9, 50], target: [0, 0, 0], scale: 32, size: [1440, 760] }
+  preview: { position: [8, -15, 50], target: [0, 0.6, 0], scale: 36, size: [1440, 880] }
+  lab: { position: [0, -9, 50], target: [0, 0.6, 0], scale: 36, size: [1440, 760] }
 minutes: 20
-age: 6–12
+age: 4–12
+next: insect-walk
 difficulty: easy
 verification: geometry
 layout: card

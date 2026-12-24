@@ -1,28 +1,53 @@
 title: Tvarohové vločky
-question: 🔮 Odhadni – Kde se objeví vločky?
+question: 🔮 Odhadni – Ze kterých kelímků zachytí sítko vločky?
 materials:
-  - item: 🥛 90 ml plnotučného mléka
-  - item: 🍋 1½ lžičky šťávy z citronu
-    detail: bez dužiny
-  - item: 💧 1½ lžičky vody
+  - item: 🥛 180 ml plnotučného mléka
+    detail: vlažné, 60 ml navíc na výzvu
+  - item: 🍋 Šťáva z 1 citronu
+    detail: bez dužiny, v hrnku
+  - item: 💧 2 lžíce vody
+    detail: v hrnku
 tools:
-  - item: 🥛 3 stejné kelímky, 🥣 miska, jemné sítko
-  - item: 🥄 Odměrka a lžička, 🕒 stopky, 🖊️ tužka
+  - item: 🥛 3 stejné průhledné kelímky
+    detail: aspoň 100 ml
+  - item: 🥅 Miska a jemné sítko
+  - item: 🫗 Odměrka, 🥄 lžička, 🕒 stopky, 🖊️ fix
 steps:
-  - 🧑 U stolu odměř po 30 ml vlažného mléka do 3 otevřených kelímků.
-  - Po kapkách přidej do A lžičku vody, do B po ½ lžičce vody a šťávy, do C lžičku šťávy.
-  - Každý vzorek stejně zamíchej. Po 2 min ho přelij přes čisté sítko do misky.
-  - Vyber svůj vzorek pro hlídku sítka. ✅ Zapiš, ve kterých vzorcích sítko zachytilo vločky. Sedí tvůj tip?
-rows: [Vzorek, Můj tip, Vločky]
-variants: [A · 0 šťávy, B · ½ lžičky, C · 1 lžička]
-reason: Citron okyselí mléko. Kyselina slepí částečky mléčné bílkoviny kaseinu do vloček. Tak se dělá i cottage cheese.
-help: Připravte šťávu a vlažné mléko. Při citlivosti na mléko či citron vynechte. Bez ochutnávání. Rozlito? Zastavte a utřete.
+  - 🧑 Dospělý připravil vlažné mléko a šťávu. Označ kelímky A, B, C. Do každého nalij 60 ml mléka.
+  - Přidej lžičkou vodu, 2× do A a 1× do B. Pak šťávu, 1× do B a 2× do C. Lžičku opláchni.
+  - Zamíchej A, B, C, každý 5×. ⏳ Počkej 2 min. Neochutnávej.
+  - "Přelij A přes sítko do misky. ✅ Nakresli značku: nic kroužek, pár jednu tečku, hodně tři. Sítko opláchni. Totéž s B a pak s C."
+rows: [Kelímek, Můj tip, Vločky]
+variants: [A · 2× voda, B · voda a šťáva, C · 2× šťáva]
+reason: Kyselá šťáva slepí drobné částečky mléčné bílkoviny do vloček. Velké vločky sítkem neprojdou. Vyšel ti tip? Tak se dělá i cottage cheese. Najdi v něm hrudky.
+help: Mléko ohřejte jen vlažně. Šťávu sceďte. Při alergii na mléko nebo citron vynechte. Vzorky nakonec vylijte. Rozlité utřete.
 challenges:
-  - Ohlas, ze kterého vzorku je vločka.
-  - Kolik vzorků zanechalo vločky?
-  - Tipni nejmenší dávku šťávy s vločkami. Srovnej zápisy po 2 min.
-how: 🛠️ Rozděl mléko
-why: 💡 Pochop, co dělá kyselina
+  child: Seřaď kelímky podle vloček. Který jich dal nejvíc?
+  teen: Namíchej vlastní 2 lžičky vody a šťávy. Jak málo šťávy ještě stačí na vločky?
+easier: Mladší dítě hlídá sítko a hlásí, kde vidí první vločku.
+next: Umíš z mléčného tuku vytřást máslo?
+how: 🛠️ Připrav tři kelímky
+why: 💡 Pochop, co dělá šťáva
 test: 🧪 Zkontroluj sítko
 improve: 🚀 Zkus další vzorek
-gap: Mléko ve vzorku
+gap: Mléko v kelímku
+construction:
+  - [
+      "Označ a nalij",
+      "Napiš 🖊️ fixem na kelímky A, B a C. Do každého nalij 60 ml vlažného mléka. Nemáš odměrku? Dej do každého 4 polévkové lžíce. Je ve všech stejně?",
+    ]
+  - [
+      "Přidej dvě lžičky",
+      "Nejdřív ber vodu: dvě lžičky do A, jednu do B. Potom šťávu: jednu do B, dvě do C. Dostal každý kelímek dvě plné lžičky? Lžičku opláchni.",
+    ]
+  - [
+      "Zamíchej a čekej",
+      "Zamíchej pětkrát A, potom B a nakonec C. Spusť 🕒 stopky. ⏳ Za 2 min je zastav. Do té doby kelímky nech stát. Nic neochutnávej.",
+    ]
+  - [
+      "Přelij a opláchni",
+      "Polož sítko na misku. Pomalu do něj nalij celý kelímek A. Kolik vloček zůstalo? Nakresli značku: nic má kroužek, pár jednu tečku, hodně tři. Sítko opláchni pod vodou. Teprve pak přelij B a po dalším opláchnutí C.",
+    ]
+checks:
+  - ["Sítko je pokaždé prázdné", "Vločky mohou být drobné. Připrav nové vzorky a dej do sítka čistou látku."]
+  - ["Vločky jsou i z A", "Možná se do A dostala šťáva. Umyj kelímek, lžičku i sítko a zkus A znovu."]

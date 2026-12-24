@@ -1,46 +1,49 @@
 title: Two bulbs in series
-question: 🔮 Predict – Will the other bulb go out too?
+question: 🔮 Predict – What will the other bulb do?
 materials:
-  - item: 📄 1 sheet of paper
+  - item: 📄 2 sheets of A4 paper
     alternative: back of a leaflet
   - item: 🔋 1 AA battery
-    detail: 1.5 V, for the kit only
+    detail: 1.5 V, for the kit only (optional)
 tools:
-  - item: ✏️ Pencil
+  - item: ✏️ Pencil, 📏 ruler, ✂️ scissors
   - item: 🔆 Borrowed kit
-    detail: fused AA holder, 2 identical bulbs in sockets, 3 insulated leads
+    detail: fused AA holder, 2 matching bulbs in sockets, 3 insulated leads
 steps:
-  - "Pick a signal diagram. Predict a path from + to −. The circled cross is a bulb."
-  - Trace the path in A, B and C with your pencil. Skip no gaps.
-  - 🧑 Show A–C to an adult to test with the kit. Dim the room and watch the bulbs. Do both glow faintly? That still counts as light.
-  - ✅ Record the path and the light separately. Continue the live test only if both bulbs light in A.
-rows: [Diagram, Guess, Reaches −]
-variants: [A · Both, B · Left out, C · Right out]
-reason: Both bulbs sit on one path, so current goes through one and then the other. Take one out and the path breaks, so the other goes dark. That is why an old string of fairy lights goes dark with one faulty bulb.
-help: Wire it yourself on a dry table. No mains. Never link the poles. Fit the AA briefly and remove before changes. Stop on heat or damage.
+  - Make two paper bulbs and draw the path. Lay them in the gaps so that the lines meet.
+  - A has both. In B take out the one at −, in C the one at +. First write in the table how many you guess.
+  - Run a finger from + to − and stop at a gap. Note where it ended. Before C, put back the bulb from B.
+  - 🧑 With a kit, an adult shows you A in a dim room. If both light, even faintly, try B and C. Note the counts.
+rows: [Test, Guess · lights, Finger · lights]
+variants: [A · both, B · none at −, C · none at +]
+reason: In B and C your finger got stuck at the gap. Current flows only along a closed path. A gap stops it everywhere at once, so the other bulb goes dark too. Was your guess right? Old fairy lights go dark this way with one bad bulb.
+help: Wire and run the kit yourself on a dry table, no mains. Never link the poles. Fit the AA briefly. Remove it before changes, let bulbs cool. Stop on damage or heat. Keep from toddlers.
 challenges:
-  - "Call where the pencil stops."
-  - "Count stops in B and C."
-  - "Add a third bulb. Guess the effect of one gap. Trace from +."
+  child: Measure your finger’s path from + to the gap in B and C. By how many cm do they differ?
+  teen: On the back draw 3 gaps of 4 cm, lines of 2 cm. Add a third bulb. What will the middle gap do?
+easier: A younger helper runs a finger along the finished path and calls stop at a gap.
+next: Now give each room its own path.
 how: 🛠️ Build the path
 why: 💡 Understand shared path
 test: 🧪 See if the path goes on
-improve: 🚀 Improve the drawing
+improve: 🚀 Improve the path
 gap: Remove one bulb
 construction:
   - [
-      "Lay out the parts",
-      "At a dry table draw two matching bulbs in their sockets side by side. Draw the empty AA holder below with + on the right. Find two terminals on each socket.",
+      "Make the paper bulbs",
+      "On the first sheet draw two squares, 4 × 4 cm. In the middle of each draw a circle with a cross, the sign for a bulb. Draw a line from the circle to the middle of two opposite sides. Cut out the squares.",
     ]
   - [
-      "Join the inner terminals",
-      "Draw an arc between the two closest terminals. 🧑 With a kit, an adult joins them with one lead. One terminal on each socket is still free.",
+      "Draw the path",
+      "Lay the second sheet with its long side towards you. Start 5 cm from the top and left edges. Go line, gap, line, gap and line, each 4 cm. Draw a line 10 cm down from both ends. Between them draw a 6 cm battery with − on the left and + on the right. Join it to both sides.",
     ]
   - [
-      "Add the right lead",
-      "Draw a line from + to the outer end of the right socket. 🧑 An adult connects the second lead along your line. Check that the holder is still empty.",
+      "Wire the kit like your path",
+      "🧑 An adult leaves the AA holder empty and connects 3 leads. One joins the two sockets, the second runs from + and the third to −. Compare the kit with your path. Only then does the adult fit the AA.",
     ]
+checks:
+  - ["The lines do not meet", "Give the square a quarter turn. Its line joins the path on both sides."]
   - [
-      "Complete the left side",
-      "Draw a line from the left socket to −. 🧑 An adult connects the third lead. Before they fit the AA, show them that the only path between the poles goes through both bulbs.",
+      "No bulb lights in A",
+      "🧑 An adult removes the AA, tightens both bulbs and checks the leads. If both still do not light, stop using the kit and stay with the paper path.",
     ]

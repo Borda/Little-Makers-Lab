@@ -1,24 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
-  <g fill="none" stroke="#C43535" stroke-width=".34">
-    <circle cx="54" cy="82" r="25"/>
-    <circle cx="155" cy="82" r="25"/>
-    <circle cx="104.5" cy="128" r="20"/>
-    <circle cx="54" cy="173" r="15"/>
-    <circle cx="155" cy="173" r="15"/>
-    <circle cx="104.5" cy="202" r="10"/>
-    <circle cx="54" cy="232" r="7.5"/>
-    <circle cx="155" cy="232" r="7.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cutting sheet at actual size</title>
+  <circle cx="60" cy="87" r="25" fill="none" stroke="#C43535" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M35.6 87H58.4M61.6 87H84.4" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="60" y="93.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 cm</text>
   </g>
-  <g fill="#153449">
-    <circle cx="54" cy="82" r=".55"/>
-    <circle cx="155" cy="82" r=".55"/>
-    <circle cx="104.5" cy="128" r=".55"/>
-    <circle cx="54" cy="173" r=".55"/>
-    <circle cx="155" cy="173" r=".55"/>
-    <circle cx="104.5" cy="202" r=".55"/>
-    <circle cx="54" cy="232" r=".55"/>
-    <circle cx="155" cy="232" r=".55"/>
+  <circle cx="60" cy="87" r="0.6" fill="#153449"/>
+  <circle cx="60" cy="142" r="20" fill="none" stroke="#C43535" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M40.6 142H58.4M61.6 142H79.4" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="60" y="148.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">4 cm</text>
   </g>
-  <rect x="79.5" y="221" width="50" height="50" fill="none" stroke="#1C62A4" stroke-width=".38"/>
-  <text x="104.5" y="248" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 cm</text>
+  <circle cx="60" cy="142" r="0.6" fill="#153449"/>
+  <circle cx="60" cy="197" r="25" fill="none" stroke="#C43535" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M35.6 197H58.4M61.6 197H84.4" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="60" y="203.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 cm</text>
+  </g>
+  <circle cx="60" cy="197" r="0.6" fill="#153449"/>
+  <circle cx="150" cy="77" r="15" fill="none" stroke="#C43535" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M135.6 77H148.4M151.6 77H164.4" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="150" y="83.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">3 cm</text>
+  </g>
+  <circle cx="150" cy="77" r="0.6" fill="#153449"/>
+  <circle cx="150" cy="112" r="10" fill="none" stroke="#C43535" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M140.6 112H148.4M151.6 112H159.4" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="150" y="118.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">2 cm</text>
+  </g>
+  <circle cx="150" cy="112" r="0.6" fill="#153449"/>
+  <circle cx="150" cy="147" r="15" fill="none" stroke="#C43535" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M135.6 147H148.4M151.6 147H164.4" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="150" y="153.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">3 cm</text>
+  </g>
+  <circle cx="150" cy="147" r="0.6" fill="#153449"/>
+  <circle cx="130" cy="182" r="7.5" fill="none" stroke="#C43535" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M122.5 193L137.5 193M122.5 192L122.5 194M137.5 192L137.5 194" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="130" y="199.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">15 mm</text>
+  </g>
+  <circle cx="130" cy="182" r="0.6" fill="#153449"/>
+  <circle cx="170" cy="182" r="7.5" fill="none" stroke="#C43535" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M162.5 193L177.5 193M162.5 192L162.5 194M177.5 192L177.5 194" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="170" y="199.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">15 mm</text>
+  </g>
+  <circle cx="170" cy="182" r="0.6" fill="#153449"/>
+  <rect x="125" y="215" width="50" height="50" rx="0" fill="none" stroke="#1C62A4" stroke-width="0.45"/>
+  <g data-role="dimension">
+    <path d="M125 240L175 240M125 238.5L125 241.5M175 238.5L175 241.5" fill="none" stroke="#1C62A4" stroke-width="0.3"/>
+    <text data-role="measure" x="150" y="247" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 cm</text>
+  </g>
 </svg>

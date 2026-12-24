@@ -1,10 +1,11 @@
 # Centimetres. Distances are measured from the pin axis.
-card: [12, 4, 0.13]
+card: [12, 4, 0.05]
 pivot_inset: 2
 attachment: 5
-anchor_x: -1
+anchor_x: 0
 anchor_y: 6
 cord: 18
 pin_radius: 0.15
 hole_radius: 0.18
-test_sideways: 1
+test_sideways: 3
+dot_x: 10.5

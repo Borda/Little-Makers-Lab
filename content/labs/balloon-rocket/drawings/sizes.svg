@@ -1,19 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104">
-  <path d="M235 4V100" stroke="#C1D5DD" stroke-width="3"/>
-  <!-- 15 cm: the balloon reaches the 15 mark on a 30 cm ruler. Scale 2.9 px per cm. -->
-  <ellipse cx="41.75" cy="40" rx="21.75" ry="25" fill="#F0533D" stroke="#153449" stroke-width="3"/>
-  <path d="M38 65L37 72H47L46 65Z" fill="#E0442F" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M33 72H51V79H33Z" fill="#E7B36F" stroke="#153449" stroke-width="2.5"/>
-  <path d="M20 36H107V45H20Z" fill="#F6E7B0" stroke="#153449" stroke-width="2.5"/>
-  <path d="M34.5 36V40M49 36V40M78 36V40M92.5 36V40" stroke="#153449" stroke-width="2"/>
-  <path d="M20 30V51M63.5 30V51" fill="none" stroke="#1C62A4" stroke-width="4"/>
-  <text x="160" y="50" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">15 cm</text>
-  <!-- 25 cm: the same ruler and the same balloon blown up further. -->
-  <ellipse cx="306.25" cy="46" rx="36.25" ry="42" fill="#F0533D" stroke="#153449" stroke-width="3"/>
-  <path d="M302 88L301 95H311L310 88Z" fill="#E0442F" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M297 95H315V102H297Z" fill="#E7B36F" stroke="#153449" stroke-width="2.5"/>
-  <path d="M270 42H357V51H270Z" fill="#F6E7B0" stroke="#153449" stroke-width="2.5"/>
-  <path d="M284.5 42V46M299 42V46M313.5 42V46M328 42V46M357 42V46" stroke="#153449" stroke-width="2"/>
-  <path d="M270 36V57M342.5 36V57" fill="none" stroke="#1C62A4" stroke-width="4"/>
-  <text x="432" y="56" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">25 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 130" stroke-linecap="round" stroke-linejoin="round">
+  <title>The same balloon 15 cm and 25 cm wide</title>
+  <path d="M214 10V120" fill="none" stroke="#B9CDD5" stroke-width="2"/>
+  <g transform="translate(68 65)">
+    <rect x="-47.25" y="-3.168" width="2.88" height="6.336" rx="1.08" fill="#D2432F" stroke="#9C2F22" stroke-width="1.7"/>
+    <path d="M-45.5 -2.2L-45.5 2.2Q-36.1 1.8 -29.7 8.6C-24.2 22.1 -13.0 27.0 0 27.0C17.4 27.0 31.1 15.1 31.1 0C31.1 -15.1 17.4 -27.0 0 -27.0C-13.0 -27.0 -24.2 -22.1 -29.7 -8.6Q-36.1 -1.8 -45.5 -2.2Z" fill="#F0604C" stroke="#9C2F22" stroke-width="2"/>
+    <path d="M-15.5 23.2C9.3 27.0 28.6 16.2 29.5 -3.2C21.7 13.5 6.2 21.6 -15.5 23.2Z" fill="#D2432F"/>
+    <path d="M-17.1 -11.3Q-12.4 -18.9 -2.5 -20.5" fill="none" stroke="#FF9C8A" stroke-width="4.32"/>
+    <g data-symbol="supplies/clothespin" transform="translate(-47.6 3.5) rotate(33) scale(0.432 0.432)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M49.8 8.8L47.5 7L39.2 11L28.5 23.7L5.9 44.6Q4 46.6 6 48.2L8.2 49.9Q9.3 50.7 10.8 49.6L31.1 32.7L40.1 21.1Q39.2 17.5 43 17.5Z" fill="#E9BE85" stroke="#8F4A26"/>
+<path d="M30.1 32L10.4 49Q9.3 49.8 8.3 49L28.6 30.8Z" fill="#D3A066"/>
+<path d="M50.3 9.3L52.6 11L50.8 20.1L41 33.5L26.2 60.5Q24.7 62.8 22.7 61.2L20.5 59.5Q19.4 58.7 20.2 56.9L31.7 33.2L40.7 21.6Q44.5 21.6 43.6 18Z" fill="#E9BE85" stroke="#8F4A26"/>
+<path d="M50.2 19.6L40.4 33L25.4 60.4Q24.4 61.6 22.7 60.2L38.7 31.7L48.6 18.4L51 15.3Z" fill="#D3A066"/>
+<path d="M41.6 12.9L36.2 19.2M24.6 31.2L10.2 44.5" fill="none" stroke="#F7DDB5"/>
+<path d="M30.9 29.1L29.5 21M35.2 32.5L43.4 31.9" fill="none" stroke="#4A6273" stroke-width="4.8"/>
+<path d="M30.9 29.1L29.5 21M35.2 32.5L43.4 31.9" fill="none" stroke="#D2E6F3" stroke-width="1.6"/>
+<circle cx="32.5" cy="31.5" r="6" fill="#C5D3DB" stroke="#4A6273"/>
+<circle cx="32.5" cy="31.5" r="2.4" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.2"/>
+</g>
+</g>
+<!-- end supplies/clothespin -->
+    </g>
+  </g>
+  <g data-role="dimension">
+    <path d="M111 38L111 92M117 38L105 38M117 92L105 92" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="118.05" y="75" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">15 cm</text>
+  </g>
+  <g transform="translate(304 65)">
+    <rect x="-67.95" y="-3.168" width="2.88" height="6.336" rx="1.08" fill="#D2432F" stroke="#9C2F22" stroke-width="1.7"/>
+    <path d="M-66.1 -2.2L-66.1 2.2Q-56.8 1.8 -49.4 14.4C-40.4 36.9 -21.7 45.0 0 45.0C29.0 45.0 51.7 25.2 51.7 0C51.7 -25.2 29.0 -45.0 0 -45.0C-21.7 -45.0 -40.4 -36.9 -49.4 -14.4Q-56.8 -1.8 -66.1 -2.2Z" fill="#F0604C" stroke="#9C2F22" stroke-width="2"/>
+    <path d="M-25.9 38.7C15.5 45.0 47.6 27.0 49.2 -5.4C36.2 22.5 10.3 36.0 -25.9 38.7Z" fill="#D2432F"/>
+    <path d="M-28.5 -18.9Q-20.7 -31.5 -4.1 -34.2" fill="none" stroke="#FF9C8A" stroke-width="4.32"/>
+    <g data-symbol="supplies/clothespin" transform="translate(-68.3 3.5) rotate(33) scale(0.432 0.432)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M49.8 8.8L47.5 7L39.2 11L28.5 23.7L5.9 44.6Q4 46.6 6 48.2L8.2 49.9Q9.3 50.7 10.8 49.6L31.1 32.7L40.1 21.1Q39.2 17.5 43 17.5Z" fill="#E9BE85" stroke="#8F4A26"/>
+<path d="M30.1 32L10.4 49Q9.3 49.8 8.3 49L28.6 30.8Z" fill="#D3A066"/>
+<path d="M50.3 9.3L52.6 11L50.8 20.1L41 33.5L26.2 60.5Q24.7 62.8 22.7 61.2L20.5 59.5Q19.4 58.7 20.2 56.9L31.7 33.2L40.7 21.6Q44.5 21.6 43.6 18Z" fill="#E9BE85" stroke="#8F4A26"/>
+<path d="M50.2 19.6L40.4 33L25.4 60.4Q24.4 61.6 22.7 60.2L38.7 31.7L48.6 18.4L51 15.3Z" fill="#D3A066"/>
+<path d="M41.6 12.9L36.2 19.2M24.6 31.2L10.2 44.5" fill="none" stroke="#F7DDB5"/>
+<path d="M30.9 29.1L29.5 21M35.2 32.5L43.4 31.9" fill="none" stroke="#4A6273" stroke-width="4.8"/>
+<path d="M30.9 29.1L29.5 21M35.2 32.5L43.4 31.9" fill="none" stroke="#D2E6F3" stroke-width="1.6"/>
+<circle cx="32.5" cy="31.5" r="6" fill="#C5D3DB" stroke="#4A6273"/>
+<circle cx="32.5" cy="31.5" r="2.4" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.2"/>
+</g>
+</g>
+<!-- end supplies/clothespin -->
+    </g>
+  </g>
+  <g data-role="dimension">
+    <path d="M367.8 20L367.8 110M373.8 20L361.8 20M373.8 110L361.8 110" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="374.75" y="75" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">25 cm</text>
+  </g>
 </svg>

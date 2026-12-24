@@ -1,34 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="292" viewBox="0 0 640 292" stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-  <rect data-map="hide" x="1" y="1" width="638" height="290" rx="22" stroke="none" fill="#D9EFF0"/>
-  <path d="M25 242H610L595 263H47Z" fill="#A2C6CD" stroke="none"/>
-  <!-- A low reflective lip surrounds the tray floor. -->
-  <path d="M25 220L60 57Q61 51 71 51H281Q290 51 290 60L300 220V238Q300 247 289 247H37Q25 247 25 237Z" fill="#7892A2"/>
-  <path d="M25 220L60 57Q61 51 71 51H281Q290 51 290 60L300 220Q301 230 290 230H36Q23 230 25 220Z" fill="#EBF6FA"/>
-  <path d="M40 215L71 64H276L285 215Z" fill="#9EAFBF"/>
-  <path d="M40 215L80 78H268L285 215Z" fill="#CFDFE8"/>
-  <path d="M79 187L109 103M244 186L261 142M233 164L248 126" fill="none" stroke="#F9FDFF" stroke-width="9"/>
-  <path d="M72 64L80 78M276 64L268 78" fill="none"/>
-  <!-- Rounded wooden board with grain visible along the end. -->
-  <path d="M341 207L352 51H581L616 205V231Q616 246 603 246H353Q341 245 341 230Z" fill="#B56B32"/>
-  <path d="M341 203L352 49Q352 39 363 39H570Q581 39 583 50L616 198Q619 213 605 213H355Q341 213 341 203Z" fill="#F4BE72"/>
-  <g stroke="#BE7433" stroke-width="3" fill="none">
-    <path d="M371 62C453 72 459 47 559 59M376 81C435 84 455 62 566 75M367 111C400 106 422 124 473 112S545 95 576 99M521 129Q545 115 582 120M371 153Q414 148 437 158T587 149M366 177C442 164 424 193 490 182S566 171 592 179M393 193Q462 203 501 193"/>
-    <path d="M534 143C542 131 572 128 582 141Q547 153 534 143Z"/>
-    <path d="M362 231H413M428 230H542M562 231H593" stroke="#EBA95D"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 248" stroke-linecap="round" stroke-linejoin="round">
+  <title>An ice cube on a metal tray and another on a wooden board</title>
+  <rect data-map="hide" x="1" y="1" width="638" height="246" rx="22" fill="#D9EFF0"/>
+  <path data-map="hide" d="M22 200H618L600 232H40Z" fill="#B3D3D8"/>
+  <g>
+    <path d="M34 189L306 189L305 210.8L35 210.8Z" fill="#9DB0BC" stroke="#4A6273" stroke-width="4"/>
+    <path d="M34 189L306 189L278.8 36.68L61.2 36.68Z" fill="#E8EFF3" stroke="#4A6273" stroke-width="4"/>
+    <path d="M48.96 174L291 174L263.8 51.64L76.16 51.64Z" fill="#C6D3DB" stroke="#4A6273" stroke-width="2.8"/>
+    <path d="M76.16 51.64L263.8 51.64L264.3 74.76L75.66 74.76Z" fill="#A9BBC6" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M80.24 143.3L93.84 97.61" fill="none" stroke="#FFFFFF" stroke-width="4.8"/>
   </g>
-  <!-- The two cubes have matching dimensions and rest flat on their bases. -->
-  <g transform="translate(127 83)">
-    <ellipse cx="46" cy="68" rx="55" ry="15" fill="#587A93" opacity=".45" stroke="none"/>
-    <path d="M2 14L21 1Q25 -2 32 0L68 6Q78 7 77 17L76 54Q76 59 70 63L52 76Q49 78 43 77L6 71Q0 70 0 63V22Q0 17 2 14Z" fill="#F3FDFF"/>
-    <path d="M2 16L51 24V76L6 71Q0 70 0 63V22Z" fill="#99DAF8"/>
-    <path d="M51 24L77 11L76 54Q76 59 70 63L51 76Z" fill="#62B4DD"/>
-    <path d="M10 46V27L30 30M29 56L40 46M60 39L67 34" stroke="white" fill="none" stroke-width="6"/>
+  <g>
+    <path d="M334 189L606 189V216.2H334Z" fill="#C98744" stroke="#8F4A26" stroke-width="4"/>
+    <path d="M334 189L606 189L578.8 36.68L361.2 36.68Z" fill="#EDBE7C" stroke="#8F4A26" stroke-width="4"/>
+    <path d="M364 169.2Q424.2 160.1 483.2 169.2M517 158.5Q549.3 167.7 579.7 158.5M365.4 125Q393.9 114.4 420.2 125M518.7 109.8Q545.6 99.13 574.8 109.8M379.5 61.05Q414.9 70.19 451.9 61.05M481.2 56.48Q519.9 48.87 559.9 56.48" fill="none" stroke="#C98744" stroke-width="2.8"/>
   </g>
-  <g transform="translate(432 59)">
-    <ellipse cx="46" cy="68" rx="55" ry="15" fill="#884D2A" opacity=".45" stroke="none"/>
-    <path d="M2 14L21 1Q25 -2 32 0L68 6Q78 7 77 17L76 54Q76 59 70 63L52 76Q49 78 43 77L6 71Q0 70 0 63V22Q0 17 2 14Z" fill="#F3FDFF"/>
-    <path d="M2 16L51 24V76L6 71Q0 70 0 63V22Z" fill="#99DAF8"/>
-    <path d="M51 24L77 11L76 54Q76 59 70 63L51 76Z" fill="#62B4DD"/>
-    <path d="M10 46V27L30 30M29 56L40 46M60 39L67 34" stroke="white" fill="none" stroke-width="6"/>
+  <path d="M120 134C130 114 232 114 238 132C226 148 134 150 120 134Z" fill="#A9BBC6"/>
+  <path d="M420 134C430 114 532 114 538 132C526 148 434 150 420 134Z" fill="#D39A57"/>
+  <g>
+    <path d="M137.2 78L151.1 60.6L209.1 60.6L195.2 78Z" fill="#E6F6FD" stroke="#1F4E86" stroke-width="4"/>
+    <path d="M195.2 78L209.1 60.6L209.1 118.6L195.2 136Z" fill="#7FC3E4" stroke="#1F4E86" stroke-width="4"/>
+    <path d="M137.2 78L195.2 78L195.2 136L137.2 136Z" fill="#B4E2F6" stroke="#1F4E86" stroke-width="4"/>
+    <path d="M148.8 107V90.76H163.3" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  </g>
+  <g>
+    <path d="M437.2 78L451.1 60.6L509.1 60.6L495.2 78Z" fill="#E6F6FD" stroke="#1F4E86" stroke-width="4"/>
+    <path d="M495.2 78L509.1 60.6L509.1 118.6L495.2 136Z" fill="#7FC3E4" stroke="#1F4E86" stroke-width="4"/>
+    <path d="M437.2 78L495.2 78L495.2 136L437.2 136Z" fill="#B4E2F6" stroke="#1F4E86" stroke-width="4"/>
+    <path d="M448.8 107V90.76H463.3" fill="none" stroke="#FFFFFF" stroke-width="4"/>
   </g>
 </svg>

@@ -3,16 +3,23 @@ board_width: 23
 board_length: 30
 board_thickness: 0.25
 rim_height: 2
-rim_thickness: 0.25
-divider_thickness: 0.3
+# Walls and dividers are 4 cm strips of thin card folded in half: 2 cm stands and 2 cm lies.
+rim_thickness: 0.05
+divider_thickness: 0.05
+foot_width: 2
 pitch: 4.5
 cap_diameter: 2.8
 cap_height: 1.3
+cap_wall: 0.2
 rows: 4
 first_row: 6
 start_lead: 3
-bin_start: 23
-ball_diameter: 1
+# Right half of the paper template, measured from the centre line and down from the top edge.
+template_outline: [[1.43, 0], [1.43, 5.28], [8.25, 18.9], [8.25, 21.05]]
+bin_start: 22
+# Common marbles measure 1 to 1.5 cm. The larger one sets the openings.
+ball_diameter: 1.5
+ball_smallest: 1
 book_height: 4
 # Optional standing board. The face is another board_width × board_length card leaning on two fins.
 # Distances on the face are measured down from its top edge.

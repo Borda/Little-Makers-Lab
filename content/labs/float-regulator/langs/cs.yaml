@@ -1,78 +1,62 @@
 title: Plovákový regulátor
-question: "🔮 Odhadni – Který rybník chceš plnit? Kam plovák pošle vodu?"
+question: "🔮 Odhadni – Změníš hladinu pod plovákem. Kam pak steče lžička vody?"
 materials:
-  - item: 📦 Karton od mléka, krabička a páska
-  - item: 🍼 Lahvička (8 cm) s víčkem a voda
+  - item: 📦 Karton od mléka, 💧 voda, 🥤 brčko 4 cm
+  - item: 📦 Krabička 9 × 8 × 5 cm, 🪵 špejle 8 cm
+  - item: 🍼 Plastová lahvička 8 × 4 cm s víčkem, 🟨 páska
 tools:
-  - item: 🥣 2 mělké misky, tác a lžička
-  - item: ✂️ Nůžky, pravítko a kulatá tužka
+  - item: 🥣 2 misky s rovným dnem
+    detail: 13 × 4 cm
+  - item: 🍽️ Tác, 🥛 malá odměrka, 🥄 lžička
+  - item: 📏 Pravítko, ✂️ nůžky, 🖊️ lihový fix
 steps:
-  - 🧑 Dospělý vystřihne z kartonu díl 24 × 9 cm. Podél obou dlouhých stran ohni 2 cm vzhůru.
-  - 🟨 Na krabičku mezi miskami polož pásku pro smyčku. Přes ni upevni tužku. Střed žlábku zavěs volně.
-  - Přilep zavřenou prázdnou lahvičku víčkem pod levý konec. Postav pravítko svisle do levé misky. S dospělým nalij vodu ke 2 cm a podlož krabičku, až je žlábek rovně.
-  - 🧑 Dospělý nastaví podle pravítka vlevo 1 cm, 3 cm a zase 1 cm. Pokaždé nalij lžičku vody doprostřed žlábku. ✅ Zapiš misku. Zastav před přelitím.
-rows: [Voda vlevo, Můj tip, Miska]
-variants: [1 cm, 3 cm, Zpět na 1 cm]
-reason: Voda vlevo nadnáší lahvičku a ta zvedne levý konec žlábku. Voda ze lžičky proto steče k nižšímu konci. Podobně plovák v nádržce záchodu zavře přítok, když je plno.
-help: Vystřihněte díl. Pomáhejte u vody, utřete louže a po pokusu vylijte misky.
+  - Ohni dlouhé okraje kartonu 2 cm nahoru a žlábek obrať. Doprostřed dna přilep brčko, 8 cm od něj víčko zavřené lahvičky.
+  - Provlékni brčkem špejli. Žlábek obrať. Konce špejle přilep na krabičku. Lahvička visí do misky.
+  - 🧑 Dospělý zůstává u vody s tebou. Lij vodu do misky s lahvičkou, až je žlábek rovně.
+  - Zapiš tipy, L (miska s lahvičkou), nebo D (druhá). Nastav 1 cm vody. Nalij lžičku doprostřed žlábku. ✅ Zapiš misku. Opakuj při 3 cm a zase 1 cm.
+rows: [Voda u lahvičky, Můj tip, Miska]
+variants: [1 cm, 3 cm, Zpět na 1 cm]
+reason: Voda tlačí lahvičku vzhůru. Vyšší hladina ji zvedne i s koncem žlábku, nižší je spustí. Voda teče z kopce, proto steče k nižšímu konci. Vyšel ti tip? Takhle plovák v záchodě zavře přítok.
+help: Předem vystřihněte z kartonu díl 24 × 9 cm a špejli zkraťte na 8 cm bez hrotu. Zůstaňte u vody, louže utřete, misky hned vylijte.
 challenges:
-  - "Ohlas, kam přitekla lžička."
-  - "Dopadly obě zkoušky při 1 cm stejně?"
-  - "Tipni směr těsně pod 2 cm. 🧑 Nastavte výšku, neměň žlábek ani lžičku."
+  child: Změř od tácu konec žlábku nad lahvičkou při 1 cm a při 3 cm. O kolik mm se výšky liší?
+  teen: Při jaké hloubce se směr přehodí? Tipni. Začni na 1 cm, přidávej 2 mm a pokaždé nalij lžičku.
+easier: Zvedej a spouštěj lahvičku prstem místo vody. Kam teče lžička?
+next: Umí plovák hlídat dvě značky? Zkus to.
 how: 🛠️ Postav výhybku s plovákem
 why: 💡 Pochop výhybku
 test: 🧪 Vyzkoušej změnu hladiny
 improve: 🚀 Vylepši řízení vody
-gap: Seřizovací hladina
+gap: Výška krabičky
 construction:
   - [
       "Ohni žlábek",
-      "🧑 Dospělý vystřihne z čistého kartonu od mléka díl 24 × 9 cm podle šablony nebo pravítka. Podél každé dlouhé strany ohni 2 cm nahoru. Nech oba konce otevřené. Hladké dno měří na šířku 5 cm.",
+      "Na připraveném kartonu 24 × 9 cm narýsuj fixem čáru 2 cm od každého dlouhého okraje. Přilož k čáře pravítko a okraj podél něj ohni nahoru. Přejeď ohyb prstem. Oba krátké konce zůstanou otevřené.",
     ]
   - [
-      "Najdi střed",
-      "Otoč žlábek dnem nahoru. Od každého konce odměř 12 cm. Tužkou spoj značky napříč dnem. Na ose dna označ bod 8 cm vlevo od čáry. K němu přijde víčko.",
+      "Označ střed a místo pro lahvičku",
+      "Obrať žlábek dnem vzhůru. Odměř 12 cm od konce a nakresli čáru napříč dnem. Od čáry odměř 8 cm k jednomu konci. Uprostřed šířky tam nakresli křížek.",
     ]
   - [
-      "Rozestav misky",
-      "Na stůl polož tác. Doprostřed postav krabičku a po stranách dvě misky. Zkus nad nimi podržet žlábek. Oba konce musí ústit nad misky. Vlevo nech místo pro lahvičku.",
+      "Přilep brčko",
+      "Ustřihni 4 cm brčka. Polož ho na čáru napříč žlábkem. Přelep jeho střed páskou, oba otvory nech volné. Provlékni brčkem špejli dlouhou 8 cm. Na obou stranách kouká stejně. Točí se lehce?",
     ]
   - [
-      "Upevni tužku",
-      "Na krabičku polož proužek pásky lepidlem nahoru ve směru žlábku. Doprostřed přitiskni kratší kousek lepidlem na lepidlo. Na hladký střed polož napříč tužku. Oba konce tužky přilep ke krabičce zvlášť. Zůstaly oba konce proužku volné?",
+      "Přilep lahvičku",
+      "Zavři prázdnou suchou lahvičku. Postav ji víčkem dolů na křížek, 8 cm od brčka. Jednou rukou ji drž. Druhou přilep ze dvou stran pásku od žlábku přes víčko až na hrdlo. Lahvička stojí pevně?",
     ]
   - [
-      "Zavěs žlábek",
-      "Otoč žlábek otevřenou stranou nahoru. Značka pro víčko zůstane vlevo. Polož středovou čáru na tužku. Zvedni volné konce proužku a přilep je zespodu ke dnu po obou stranách tužky. Smyčku nech volnou.",
+      "Polož žlábek na krabičku",
+      "Na tác postav krabičku na výšku 9 cm. Z obou stran k ní přisuň misky. Obrať žlábek tak, aby lahvička visela do jedné misky. Špejli polož přes střed krabičky. Jednou rukou drž žlábek rovně, druhou přilep oba konce špejle. Pak žlábek pusť. Houpe se volně?",
     ]
   - [
-      "Zkus houpačku",
-      "Střídavě stlač jeden a druhý konec. Sleduj tužku. Žlábek se kolem ní musí volně houpat. 💡 Drhne? Povol smyčku. Zkontroluj, že se lepidlo nechytilo tužky.",
+      "Najdi rovnováhu",
+      "🧑 S dospělým lij odměrkou vodu do misky s lahvičkou. Lij pomalu a vedle žlábku. Přestaň, až jsou oba konce stejně vysoko nad tácem. Změř hloubku vody. Vyjde kolem 2 cm.",
     ]
   - [
-      "Přidej plovák",
-      "Prázdnou lahvičku zavři. Přilož víčko zespodu na bod 8 cm vlevo od tužky. Přilep ho páskou. Lahvička visí do levé misky. Nedotýká se jejího okraje?",
+      "Nastav hloubku",
+      "Postav pravítko nulou na dno misky a drž ho svisle. Hloubku čti u hladiny. Na 1 cm vodu nabírej odměrkou položenou na bok. Na 3 cm ji přilévej. Přestaň vždy nejméně 1 cm pod okrajem misky.",
     ]
-  - [
-      "Nastav hladinu",
-      "🧑 S dospělým postav pravítko v levé misce nulou na dno. Dolévej vodu po troškách. Odečítej na svislém pravítku u hladiny. Zastav na 2 cm.",
-    ]
-  - [
-      "Vyrovnej konce",
-      "🧑 S dospělým podkládej krabičku tenkými kousky kartonu. Po každé změně pusť žlábek. Počkej, až se přestane houpat. Jsou oba konce stejně vysoko? 💡 Přestřelíš? Odeber jednu vrstvu.",
-    ]
-  - [
-      "Ověř rovnováhu",
-      "Změř od tácu výšku každého konce. Lehce stlač jeden konec a pusť ho. Po uklidnění měř znovu. 💡 Konce zůstaly různě vysoko? Zkontroluj hladinu 2 cm, volnou smyčku a místo kolem lahvičky.",
-    ]
-  - [
-      "Nalij lžičku",
-      "🧑 Dospělý nastaví vlevo 1 cm. Nech podložky na místě. Přibliž lžičku nízko nad střed žlábku. Pomalu ji vyklop bez dotyku. Sleduj oba konce. Do které misky voda stekla?",
-    ]
-  - [
-      "Zopakuj stejnou dávku",
-      "🧑 Dospělý nastaví 3 cm a pak opět 1 cm. Pokaždé použij stejně plnou lžičku. Zastav před přelitím. 💡 Voda vystříkla mimo? S dospělým ji utři. Obnov stejnou hladinu a opakuj z menší výšky.",
-    ]
-craft_title: Dvě poloviny žlábku
-craft_link: Šablona
-craft_hint: Spoj krátké hrany A k sobě. Obkresli celý obdélník na karton od mléka jako jeden díl. Čárky značí ohyby. Na spodní stranu přenes středový spoj pro tužku a křížek pro víčko. Papír nech v suchu.
+checks:
+  - ["Lahvička drhne o misku", "Posuň misku, aby lahvička visela volně. Zkontroluj, že se páska nechytila špejle."]
+  - ["Při 2 cm je žlábek šikmo", "Je konec s lahvičkou níž? Podlož její misku zbytky kartonu. Je výš? Podlož krabičku."]

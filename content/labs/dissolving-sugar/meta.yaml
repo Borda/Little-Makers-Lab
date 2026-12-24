@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: dissolving-sugar
 views:
-  preview: { position: [-11, -58, 31], target: [0, -0.5, 2.6], lens: 78, size: [1440, 880] }
-  lab: { position: [0, -60, 29], target: [0, -0.5, 2.6], lens: 80, size: [1440, 570] }
+  preview: { position: [2.5, -58, 31], target: [2.5, -0.5, 2.6], lens: 66, size: [1440, 880] }
+  lab: { position: [2.5, -60, 29], target: [2.5, -0.5, 2.6], lens: 68, size: [1440, 570] }
 minutes: 25
 age: 7–12
+next: candy-colours
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 cm
 comparison: drawings/grains.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

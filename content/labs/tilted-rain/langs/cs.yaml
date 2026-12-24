@@ -1,25 +1,29 @@
 title: Kam míří déšť
-question: 🔮 Odhadni – Které město zasáhne pás deště jako další?
+question: 🔮 Odhadni – Ve městě C prší. Kde bude pršet za 10 minut a kde za 20?
 materials:
-  - item: 📄 1 list papíru na zakrytí mapy
+  - item: 📄 Šablona se 3 mapami a mrakem
+    detail: strana 2
 tools:
-  - item: ✏️ Tužka
-    alternative: pastelka
+  - item: ✂️ Nůžky, ✏️ tužka, 📏 pravítko
 steps:
-  - U stolu zakryj pravou mapu (14:20) papírem. Tečky jsou města, modrá plocha ukazuje pás deště.
-  - Najdi město pod deštěm ve 14:00 a pak ve 14:10. Sleduj posun pásu.
-  - Vyber město pro výlet a jako hlasatel tipni, které bude pod deštěm ve 14:20. Do tabulky piš písmena měst.
-  - ✅ Odkryj poslední mapu a zapiš město pod pásem. Vyšel tip?
-rows: [Čas, Můj tip, Město v dešti]
-variants: ["14:00", "14:10", "14:20"]
-reason: Vítr unáší mraky s deštěm, proto se pás posouvá. Na těchto mapách postupuje stále stejně. Skutečný déšť může zrychlit, zeslábnout nebo změnit směr.
-help: Pomozte najít stejná písmena na všech mapách. Jde o cvičné mapy.
+  - ✂️ Vystřihni papírový mrak. Polož před sebe mapu 14:00. Pod mrakem prší, písmena jsou města.
+  - ✏️ Kde bude pršet ve 14:10 a kde ve 14:20? Zapiš tipy do prvních dvou řádků. Pak otoč mapu 14:10 a zapiš, kde prší.
+  - Přikryj papírovým mrakem mrak na mapě 14:00. Posuň ho tam, kde je na mapě 14:10, a ještě jednou stejně daleko i stejným směrem. Zapiš třetí tip.
+  - ✅ Otoč mapu 14:20 a zapiš, kde prší. Který tip pro 14:20 byl blíž?
+rows: [Čas, Můj tip, Tady prší]
+variants: ["14:10, 1 mapa", "14:20, 1 mapa", "14:20, 2 mapy"]
+reason: Jedna mapa ukáže jen, kde mrak je. Dvě ukážou, kam a jak daleko ho vítr nese, proto poslední tip odměříš. Když se vítr změní, tip nevyjde. Mapy deště najdeš i v předpovědi počasí.
+help: Vystřihněte předem tři mapy. Mapy 14:10 a 14:20 položte obrázkem dolů a na rub napište čas. Zbytek šablony dejte dítěti.
+easier: Posouvej papírový mrak po mapě 14:00 a hlas, kde právě prší.
+next: Mrak se hýbal. Co nakreslí kapky, když pojede papír?
 challenges:
-  - Ukaž trasu deště k městu.
-  - Které město zůstalo suché?
-  - Tipni další mokré město. Posuň pás stejně daleko a stejným směrem.
+  child: 📏 Na každé mapě změř od levého okraje ke křížku v mraku. O kolik mm se liší oba posuny?
+  teen: Přikryj mrak na mapě 14:10 papírovým. Vítr zeslábl na půl. Tipni město a posuň mrak jen napůl tak daleko.
 how: 🛠️ Připrav mapy
 why: 💡 Pochop posun deště
 test: 🧪 Zkontroluj předpověď
 improve: 🚀 Vylepši předpověď
-gap: Odstup snímků
+gap: Mezi mapami
+craft_link: Mapy
+craft_title: Tři mapy deště a papírový mrak
+craft_hint: Dospělý vystřihne mapy předem. Ty vystřihneš mrak, druhý je náhradní. Strana modrého čtverce má měřit 5 cm.

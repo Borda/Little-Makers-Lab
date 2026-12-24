@@ -1,10 +1,11 @@
-# Centimetres.
-box: [16, 12, 10]
-board: 0.3
-patch_length: 10
-patch_widths: [4, 7]
-hole_height: 6
-hole_diameter: 2
-rod_diameter: 1
-rod_length: 26
-test_lift: 1
+# Centimetres. Walls are quarters of an A4 sheet.
+wall: [10.5, 14.8]
+strip: [10, 4]
+paper: 0.03
+hole_diameter: 0.6
+hole_centre: 1.2
+gap: 3
+pencil: [17, 0.8]
+roll_diameter: 1.4
+turns: 3
+cord: 0.12

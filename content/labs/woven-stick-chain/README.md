@@ -1,6 +1,6 @@
 # 🪵 Woven stick chain
 
-Copy the shuffled pictures onto loose paper cards. Predict which picture comes next after release at the left. Compare against the illustrated order based on the published demonstration. Shuffle to reset. No actual chain is built or released. The diagrams simplify the continuous motion to three representative states, without distances or times from the recorded demonstration.
+Copy four shuffled pictures onto loose paper cards. Predict which picture never happens after release at the left, put that card aside and sort the other three. Compare against the illustrated order based on the published demonstration. Shuffle to reset. No actual chain is built or released. The diagrams simplify the continuous motion to three representative states C, A and B, and card D is an invented false state with a loose middle and a woven left end, without distances or times from the recorded demonstration.
 
 The original source reports measurements of an actual travelling front at one end. The card order is an original teaching schematic, not a tracing of the authors' photographs or a claim that the pictured six marks would form a working wooden weave. Unlike Elastic strips, the activity follows the progression through neighbours.
 
@@ -12,10 +12,11 @@ The original source reports measurements of an actual travelling front at one en
 
 ## 📐 Geometry
 
-`make model woven-stick-chain` checked six marks on each 9 × 6 cm card, with zero, two and six separated from the chain in snapshots C, A and B. The script checks card margins, nominal overlap between adjacent connected marks and vertical separation between detached and connected marks. The arrangement depicts a sequence on paper. A child reconstruction trial remains pending.
+`make model woven-stick-chain` checked six marks on each 9 × 6 cm card, with zero, two and six separated from the left on cards C, A and B, and the middle two separated on card D. The script checks card margins, nominal overlap between adjacent connected marks and vertical separation between detached and connected marks. The arrangement depicts a sequence on paper. A child reconstruction trial remains pending.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Passing motion between balls*. Set the time to 20 minutes instead of 15. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Woven stick chain* and revise the trial instructions.
 - **v1.0** — Introduce *Woven stick chain* with a bilingual card, illustrations, a checked 3D model and an Australian National University chain reaction reference.
 

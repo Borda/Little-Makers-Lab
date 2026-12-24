@@ -1,10 +1,11 @@
-version: v4.0
+version: v5.0
 model: cube-nets
 views:
-  preview: { position: [18, -38, 58], target: [0, 0, 0], scale: 30, size: [1440, 880] }
-  lab: { position: [14, -33, 70], target: [0, 0, 0], scale: 34, size: [1600, 760] }
+  preview: { position: [18, -38, 58], target: [0, 0, 0], scale: 23, size: [1440, 880] }
+  lab: { position: [14, -33, 70], target: [0, 0, 0], scale: 25, size: [1600, 760] }
 minutes: 30
 age: 7–12
+next: box-ant
 difficulty: medium
 verification: geometry
 layout: card

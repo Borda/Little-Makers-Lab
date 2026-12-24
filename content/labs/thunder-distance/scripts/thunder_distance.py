@@ -5,7 +5,7 @@ Scope: Make a paper timeline based on local centimetre dimensions. Labels and si
     seconds, independently from the centimetre spacing drawn on the sheet. Use a single scale for all three trials.
 Usage: Run make model thunder-distance or make render thunder-distance from the repository root.
 Outputs: Add the drawn timeline, paper markers and tabletop to the shared studio. Log the spacing and clearances
-    from the marks and paper edges for each trial, then save the arrangement for trial A.
+    from the marks and paper edges for each trial, then save the opening with thunder beside the sheet.
 Failure: Raise an error before publishing invalid markers, overlaps, or a marker position outside the timeline.
 Used by: Standalone builds and the illustrated book and chapter editions.
 """
@@ -69,7 +69,7 @@ def assemble() -> None:
     ink = material("Indigo ink", (0.027, 0.04, 0.11), (20, 20, 24), 0.002)
     yellow = material("Ochre marker", (0.89, 0.55, 0.15), (16, 20, 24), 0.006)
     lavender = material("Lilac marker", (0.57, 0.48, 0.79), (20, 17, 24), 0.006)
-    start_x, axis_y = -1.5 * pitch, -0.9
+    start_x, axis_y = -1.5 * pitch, 0
     sheet = box("Drawn timeline", (0, 0, z / 2), (width, depth, z), paper, 0.015)
     box("Timeline axis", (0, axis_y, z + 0.005), (3 * pitch + 0.8, 0.05, 0.01), ink, 0)
     for i, seconds in enumerate(ticks):
@@ -98,7 +98,9 @@ def assemble() -> None:
         ):
             raise ValueError(f"The paper markers overlap or do not fit in trial {letter}")
         print(f"Trial {letter}: {delay} s, {separation:g} cm paper clearance at {pitch:g} cm between ticks")
-    thunder.location.x = start_x + ticks.index(d["trial_seconds"][0]) * pitch
+    # The opening must not give away a result, so thunder waits on the table beside the sheet.
+    thunder.location.x = (width + side) / 2 + 0.9
+    thunder.location.z = t / 2
     table = material("Slate tabletop", (0.24, 0.34, 0.48), (5, 6, 6), 0.010)
     box("Table", (0, 0, -1), (80, 60, 2), table, 0.20)
     light((-8, -8, 25), (0, 0, 0), 5200, 13)

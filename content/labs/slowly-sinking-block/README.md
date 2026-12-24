@@ -1,8 +1,10 @@
 # 🧱 Slowly sinking block
 
-Compare the later movement of a cube under steady load with that of a matching cube on the same soft modelling clay. Equal clay pad thickness, contact area, room temperature and reading times isolate the added load. The immediate reading is the reference for later movement, not an estimate of instantaneous compression. Keep the setup on a tray at a level indoor table. For each reading, look level with the mark and compare it with the fixed scale. Shape fresh pads from the same material for a repeat. Leave an indented pad as an exhibit.
+Compare the later movement of a block under a steady load with that of a matching free block on the same soft modelling clay. Two large books form a bridge from block B to the edge of a low pile, so the child needs no balancing, tape or help with the load. Equal clay pads, contact areas, room temperature and reading times isolate the added load. The first reading, taken as soon as the books lie still, is the reference for later movement, not an estimate of immediate compression. For each reading, stand the same ruler in front of the pad with the same end down and look level with the mark. Shape fresh pads from the same clay for a repeat. The two dents left in the pads show the difference to a friend.
 
-Two wooden cubes may be borrowed. Clean packaging board makes the supports. Estimate CZK 60–120 for clay and rice if bought for the activity. Before publication, pilot a named soft clay at around room temperature. A usable observation has visible movement after the initial reading without a tilt or the cube touching the tray. Below one millimetre, record the change as below ruler resolution. The model checks the setup only. Different clay formulations can behave very differently.
+The earlier design carried 100 g on a 3 × 3 cm face, about 1 kPa. Two books of about 1 kg each now put roughly half their weight on a 2 × 2 cm face, about 24 kPa. This is a design estimate, not a measurement. Before publication, pilot a named soft clay at room temperature. A usable observation has visible movement after the first reading without a lean. Below one millimetre, record the change as below ruler resolution. Different clays can behave very differently, so the guide asks the child to knead the clay soft and gives a remedy when the mark stays put.
+
+The blocks and books can be borrowed. Estimate CZK 60–120 for the clay. Allow about 15 minutes to knead, mark and build, and 15 minutes for the readings. The books lie 4 cm above the table. Keep fingers out from under them and build away from the table edge.
 
 ## 🔬 Checked science
 
@@ -12,10 +14,11 @@ Two wooden cubes may be borrowed. Clean packaging board makes the supports. Esti
 
 ## 📐 Geometry
 
-The studio measured 3 cm cube sides, 1.5 cm starting pad heights, 2.2 cm of cube-to-ruler clearance and a 3 cm initial reading in both variants. The rice bag remains clear of the vertical ruler throughout the available drop.
+The studio measured 2 cm block sides, 2 cm starting pad heights, a level bridge at 4 cm and a 3 cm starting mark height for both blocks. Block A stands 3.5 cm clear of the books. The books overlap the pile by 3 cm. Taking the books as uniform and the pile edge as the pivot, block B carries 48% of their weight.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Package for a clay egg*. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Slowly sinking block* and revise the trial instructions.
 - **v1.0** — Introduce *Slowly sinking block* as a Czech and English activity card with illustrations, a checked 3D model.
 

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: magnetic-sorter
 views:
   preview: { position: [11, -66, 64], target: [0, -0.5, 0], lens: 78, size: [1440, 880] }
-  lab: { position: [3, -77, 32], target: [0, -1.6, 0], lens: 76, size: [1440, 432] }
+  lab: { position: [3, -70, 44], target: [0, -1.1, 0], lens: 73, size: [1440, 600] }
 minutes: 20
 age: 7–12
+next: clip-chain
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 cm
-comparison: drawings/samples.svg
+comparison: drawings/fridge.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

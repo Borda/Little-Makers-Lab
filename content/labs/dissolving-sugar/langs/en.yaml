@@ -1,30 +1,52 @@
 title: Dissolving sugar
-question: 🔮 Predict – Which will dissolve first, a whole sugar cube or a crushed one?
+question: 🔮 Predict – Whole and crushed sugar race in water. Which vanishes first?
 materials:
-  - item: 🧊 6 identical sugar cubes
+  - item: 🧊 8 identical sugar cubes
+    detail: 2 are spare
+  - item: 📄 4 dark pieces of paper
+    detail: 10 × 10 cm
   - item: 💧 Room-temperature water
-    detail: from one jug
-  - item: 📄 6 clean scraps of paper
+    detail: in a jug
 tools:
   - item: 🥛 2 identical clear plastic cups
-  - item: 🥄 Spoon, 📏 ruler, ✏️ pencil
+  - item: 🥄 Teaspoon, 📏 ruler, ✏️ pencil
   - item: 🕒 Stopwatch
     alternative: clock with a second hand
 steps:
-  - 🧑 Together, pour 4 cm of water into both cups. 📏 Measure from the bottom.
-  - 🧑 Set a cube on each paper. Wrap one for an adult to crush with a spoon. Guess 1st and 2nd.
-  - 🧑 Add the whole cube. An adult times from water contact. Stir one lap a second by the wall. Don’t press the cube.
-  - ✅ Last grain gone? Note the time. Test all the crushed sugar in cup two. Rinse. Test two more pairs with fresh water.
+  - 🧑 With an adult, pour 4 cm of water into both cups. 📏 Measure from the bottom.
+  - Wrap one cube in paper and crush it with the teaspoon. Leave one whole. Put the pencil by your pick.
+  - Stand a cup on dark paper. Drop in the whole cube and start the stopwatch at once. Taste nothing.
+  - Hold the cup and stir by the wall, one lap a second. ✅ Last grain gone? Note the time. Time the crushed one the same way. Rinse it all. Try two new pairs in fresh water.
 rows: [Trial, Whole (s), Crushed (s)]
 variants: ["1", "2", "3"]
-reason: Was your guess right? Crushing lets water reach more grains at once, so the sugar may dissolve faster. That is why granulated sugar dissolves faster than a cube.
-help: At a table indoors, help with the water, crushing and timing. No tasting. Stop and wipe up spills straight away.
+reason: Was your guess right? Water dissolves sugar only where it touches it. It reaches crushed sugar from more sides, so it may vanish sooner. So loose sugar beats a cube too. Got any?
+help: Stay and help with the water. The child crushes, stirs and times. Do not drink the sugar water. Wipe spills at once.
 challenges:
-  - Ask for a guess. Spot the last grains.
-  - How many seconds apart in row one?
-  - 🧑 Try crushed first in pair 3. Stir as before. Same winner?
-how: 🛠️ Build your test station
+  child: How many seconds apart were the times in each pair?
+  teen: Crush another cube into big pieces only. Guess its time, then measure it.
+easier: A younger helper watches the bottom and calls “now!” when the last grain is gone.
+next: What will water do to a colourful sweet?
+how: 🛠️ Set up the race
 why: 💡 Understand dissolving
 test: 🧪 Test three pairs
 improve: 🚀 Improve the test
 gap: Water depth in each cup
+construction:
+  - [
+      "Wrap the cube",
+      "Put the cube on the paper, in the middle of the top half. Fold the bottom half up over the cube. Fold the three open edges in by 1 cm. Is the packet closed on every side?",
+    ]
+  - [
+      "Crush it",
+      "Lay the teaspoon on the packet with its bulging side on the cube. Push down on it with your palm. Will it not give? Stand up and push with both hands. Move the spoon and push again while you can feel lumps. Open the paper gently. Are only tiny grains left?",
+    ]
+  - [
+      "Tip it in and watch the grains",
+      "Bend the paper into a trough. Tip all the sugar into the second cup on the dark paper and start the stopwatch at once. Stir just as you did for the whole cube. Look at the bottom from above. Can you see a grain? Keep stirring. None left? Stop the stopwatch.",
+    ]
+checks:
+  - ["Sugar lies beside the cup", "Do not count this trial. Wipe the table, pour fresh water and take a spare cube."]
+  - [
+      "The grains lie in a heap",
+      "The spoon is too high. Dip it almost to the bottom and keep stirring at the same pace. Do not squash the sugar with it.",
+    ]

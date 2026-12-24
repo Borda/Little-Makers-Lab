@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380">
-  <rect data-map="hide" x="2" y="2" width="716" height="376" rx="26" fill="#dceffa"/>
-  <path d="M56 257L171 121L671 229L578 355L537 367L79 269Z" fill="#b9d1df"/>
-  <path d="M68 195L548 303V351L68 243Z" fill="#bb7748" stroke="#674130" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M548 303L656 177V225L548 351Z" fill="#9d593c" stroke="#674130" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M68 195L176 69L656 177L548 303Z" fill="#efb87a" stroke="#674130" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M82 193L181 77L642 180L543 295Z" fill="#805442" stroke="#674130" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M82 193L181 77V118L111 200Z" fill="#bf825b"/>
-  <path d="M181 77L642 180L612 214L181 118Z" fill="#a16b4b"/>
-  <path d="M111 200L181 118L612 214L543 295Z" fill="#d09361"/>
-  <path d="M114 199L183 122L608 218M82 193L543 295M93 237L530 335M570 319L644 233" fill="none" stroke="#ae744f" stroke-width="2"/>
-  <!-- The returns descend over the right wall. The parallel upper lengths are equal. -->
-  <path d="M571 276V324" stroke="#174681" stroke-width="5" stroke-linecap="round"/>
-  <path d="M602 240V288" stroke="#16604f" stroke-width="9" stroke-linecap="round"/>
-  <path d="M633 204V252" stroke="#aa3b29" stroke-width="13" stroke-linecap="round"/>
-  <path d="M91 168L571 276" stroke="#397cc1" stroke-width="5" stroke-linecap="round"/>
-  <path d="M122 132L602 240" stroke="#2a9677" stroke-width="9" stroke-linecap="round"/>
-  <path d="M153 96L633 204" stroke="#d95a40" stroke-width="13" stroke-linecap="round"/>
-  <path d="M154 93L632 200" stroke="#ee9c75" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three bands stretched over a box marked A, B and C</title>
+  <rect data-map="hide" x="2" y="2" width="716" height="376" rx="26" fill="#DCEFFA"/>
+  <path d="M118.0 214.0L104.8 224.9L445.4 361.6L629.0 211.2L612.7 204.7Z" fill="#B9D1DF"/>
+  <path d="M118.0 149.1L442.4 279.4L612.7 139.9L288.4 9.6Z" fill="#F0C48C" stroke="#8F4A26" stroke-width="3.2"/>
+  <path d="M131.8 147.7L440.0 271.5L598.9 141.3L290.8 17.5Z" fill="#DDAA72"/>
+  <path d="M290.8 17.5L598.9 141.3L552.4 179.3L290.8 74.3Z" fill="#B97F4C"/>
+  <path d="M290.8 17.5L290.8 74.3L178.3 166.4L131.8 147.7Z" fill="#A87040"/>
+  <path d="M290.8 17.5L290.8 74.3" fill="none" stroke="#8F4A26" stroke-width="1.92"/>
+  <path d="M131.8 147.7L440.0 271.5L598.9 141.3L290.8 17.5Z" fill="none" stroke="#8F4A26" stroke-width="2.56"/>
+  <path d="M118.0 214.0L442.4 344.3L442.4 279.4L118.0 149.1Z" fill="#D9A066" stroke="#8F4A26" stroke-width="3.2"/>
+  <path d="M442.4 344.3L612.7 204.7L612.7 139.9L442.4 279.4Z" fill="#C58A50" stroke="#8F4A26" stroke-width="3.2"/>
+  <text data-role="part" transform="matrix(3.943 -3.230 0.000 5.632 458.5 318.9)" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10">A</text>
+  <text data-role="part" transform="matrix(3.943 -3.230 0.000 5.632 507.7 278.6)" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10">B</text>
+  <text data-role="part" transform="matrix(3.943 -3.230 0.000 5.632 556.9 238.3)" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10">C</text>
+  <path d="M248.6 40.8L574.3 171.6L581.9 165.4L256.2 34.6Z" fill="#F0703A" stroke="#9C2F22" stroke-width="1.92"/>
+  <path d="M574.3 171.6L581.9 165.4L581.9 231.6L574.3 237.8Z" fill="#F0703A" stroke="#9C2F22" stroke-width="1.92"/>
+  <path d="M199.4 81.1L525.1 211.9L532.7 205.7L207.0 74.9Z" fill="#33A06F" stroke="#1F6B45" stroke-width="1.92"/>
+  <path d="M525.1 211.9L532.7 205.7L532.7 271.9L525.1 278.2Z" fill="#33A06F" stroke="#1F6B45" stroke-width="1.92"/>
+  <path d="M150.2 121.4L475.9 252.2L483.5 246.0L157.7 115.2Z" fill="#3E86D0" stroke="#1F4E86" stroke-width="1.92"/>
+  <path d="M475.9 252.2L483.5 246.0L483.5 312.3L475.9 318.5Z" fill="#3E86D0" stroke="#1F4E86" stroke-width="1.92"/>
 </svg>

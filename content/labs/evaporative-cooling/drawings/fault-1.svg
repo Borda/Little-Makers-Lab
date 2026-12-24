@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 136" stroke-linecap="round" stroke-linejoin="round">
+  <title>Bare sensors show different readings</title>
+  <rect x="0" y="0" width="400" height="136" rx="10" fill="#EFF6F9"/>
+  <rect x="114" y="104" width="12" height="32" rx="2" fill="#BFCBD1" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="62" y="8" width="116" height="98" rx="14" fill="#F3F5EF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="72" y="20" width="96" height="46" rx="6" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <text data-role="reading" x="120" y="52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">21 °C</text>
+  <rect x="56" y="76" width="128" height="20" rx="1" fill="#8FC7A4" stroke="#1F6B45" stroke-width="1.8"/>
+  <rect x="274" y="104" width="12" height="32" rx="2" fill="#BFCBD1" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="222" y="8" width="116" height="98" rx="14" fill="#F3F5EF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="232" y="20" width="96" height="46" rx="6" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <text data-role="reading" x="280" y="52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">22 °C</text>
+  <rect x="216" y="76" width="128" height="20" rx="1" fill="#8FC7A4" stroke="#1F6B45" stroke-width="1.8"/>
+</svg>

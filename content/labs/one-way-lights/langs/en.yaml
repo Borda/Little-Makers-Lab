@@ -1,44 +1,57 @@
 title: One-way light
-question: 🔮 Predict – What will the LED do when you turn it round?
+question: 🔮 Predict – What will a little LED light do when you turn it round?
 materials:
-  - item: 📄 1 sheet of paper + scrap
+  - item: 📄 1 sheet of A4 paper
     alternative: back of a leaflet
+  - item: 📄 Coloured paper
+    detail: 6 × 6 cm
+    alternative: any scrap
 tools:
   - item: ✏️ Pencil, 📏 ruler, ✂️ scissors
   - item: 🔆 Borrowed AA kit (optional)
-    detail: LED polarity test with current limiting
+    detail: LED that turns, limited current
 steps:
-  - Copy the circuit with a 4 cm gap. Cut a 4 × 4 cm card and draw the LED symbol as shown.
-  - "Choose a light prediction. Set the card as in A, turn it halfway in B and reset it in C."
-  - Trace from + to −. Pass through the symbol in the direction it points. 🧑 An adult operates the kit.
-  - ✅ Record when you reach −. Record separately when the kit’s LED lit.
-rows: [LED card, Guess, Reach −]
-variants: [A · First try, B · Reversed, C · As in A]
-reason: An LED lets current through one way. Turned round, it blocks the path, so no current flows and it stays dark. That is why you fit LED torch batteries by the + and − marks.
+  - Draw a circuit on half a sheet. Cut out the card.
+  - "In the Guess column write “lights” or “dark” for A, B and C. Lay the card in the gap as in picture A."
+  - Move the pencil above the line from + to the LED. Go in at the triangle’s wide side, on to −. Stop at a bar.
+  - "✅ Write where you get to. The LED lights only if you reach −. For B, turn the card halfway round on the table, for C back. Trace again from + each time. 🧑 An adult turns the kit’s LED."
+rows: [LED card, Guess, Where I get to]
+variants: [A · First try, B · Turned, C · As in A]
+reason: The bar stopped you in B. An LED lets current through only the way its point faces. None passes a turned LED, so it stays dark. Was your guess right? Paper carries no current, the pencil only plays it. Fit LED torch batteries by + and −.
 help: Operate the prewired kit yourself on a dry table. Keep away from outlets. Switch off if damaged or warm.
 challenges:
-  - "Call ‘go’ or ‘stop’ at the LED."
-  - "Does A match C?"
-  - "Swap + and − on paper. Predict paths. Repeat A–B–C."
+  child: Measure the pencil’s path in A and in B. How many cm apart are they?
+  teen: On the other half of the sheet, draw the circuit with the battery reversed. Guess, then trace A and B again from +.
+easier: A younger helper follows the circuit with a finger and calls “stop” at the bar.
+next: You can turn an LED. Now light one with lemons!
 how: 🛠️ Build a paper circuit
-why: 💡 Understand the LED’s direction
+why: 💡 Understand the LED
 test: 🧪 Try turning the LED
 improve: 🚀 Improve the circuit
 gap: Opening for the LED card
 construction:
   - [
-      "Leave room for the LED",
-      "Copy the circuit onto paper. Mark + on the left and − on the right at the bottom. Leave a 4 cm gap after the small rectangle at the top. Check it with a ruler.",
+      "Draw the track",
+      "Cut the A4 sheet in half. Use a ruler to draw a track 16 × 8 cm. Along the top draw 2 cm of line, a 2 cm gap, 4 cm of line and a 4 cm gap for the LED. Leave 1 cm open in the middle at the bottom.",
+    ]
+  - [
+      "Add the resistor and battery",
+      "In the 2 cm gap draw a rectangle, the sign for a resistor. At the bottom draw two upright lines, the sign for a battery. The one on the resistor’s side is longer, 2 cm, and gets the +. The shorter one is 1 cm and gets the −.",
     ]
   - [
       "Cut out the card",
-      "Draw and cut out a 4 × 4 cm square from scrap paper. Mark each side 2 cm down from the top corner. The two marks should be opposite each other.",
+      "Draw a 4 × 4 cm square in a corner of the coloured paper. Run the lines on to the paper’s edge and cut along them. On two opposite sides of the card make a dot 2 cm from the corner, exactly halfway along the side.",
     ]
   - [
       "Draw the LED symbol",
-      "Join the marks across the card. Draw a triangle pointing right on the line. Add a vertical bar at the point and two small arrows above.",
+      "Join the dots with a line. Draw a triangle on the middle of the line and fill it in. Across the point draw a short line, the stop bar. Add two small arrows beside it. They stand for light.",
+    ]
+checks:
+  - [
+      "The card’s line misses the circuit",
+      "Turn the card a quarter turn on the table. Its line should touch both ends of the track.",
     ]
   - [
-      "Fit the card in the gap",
-      "Lay the card in the gap with the point facing right as in A. Check that both ends of the line meet the circuit. Leave the card loose so you can lift it.",
+      "The stop bar is at the wide side",
+      "Draw the LED symbol again on the other side of the card. The stop bar belongs at the point.",
     ]

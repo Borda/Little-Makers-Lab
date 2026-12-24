@@ -57,8 +57,8 @@ def _shoebox(d, card):
     return length / 2 - w, depth / 2 - w
 
 
-def _lid(d, card, foil):
-    """Stand the lid behind the back wall, foil forwards, with its lower edge overlapping the wall."""
+def _lid(d, card, foil, tape):
+    """Stand the lid behind the back wall, foil forwards, and tape its lower edge to both end walls."""
     length, width, rim = d["lid"]
     depth, height, w = d["box"][1], d["box"][2], d["wall"]
     overlap = d["lid_overlap"]
@@ -73,6 +73,9 @@ def _lid(d, card, foil):
         box("Lid rim", (0, face + w + rim / 2, z), (length, rim, w), card, 0.05)
     for x in (-(length - w) / 2, (length - w) / 2):
         box("Lid rim", (x, face + w + rim / 2, (bottom + top) / 2), (w, rim, width), card, 0.05)
+    # One strip at each corner runs from the rim of the lid along the end wall of the box.
+    for side in (-1, 1):
+        box("Corner tape", (side * (length / 2 + 0.02), back - 1, height - 2), (0.04, 8, 2.4), tape, 0)
     (_, _), (y0, _), (z0, z1) = mesh_bounds(sheet)
     _close("Foil against the back wall", y0, back)
     _close("Lid overlap", height - z0, overlap)
@@ -418,7 +421,7 @@ def assemble() -> None:
     clear.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = 1
     tape = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
     half_x, half_y = _shoebox(d, card)
-    rise = _lid(d, card, foil)
+    rise = _lid(d, card, foil, tape)
     floor, fold = _lining(d, half_x, half_y, black)
     chocolate = _chocolate("Chocolate", d, 0, d["chocolate_y"], floor, brown)
     clearance = d["box"][2] - chocolate[2][1]

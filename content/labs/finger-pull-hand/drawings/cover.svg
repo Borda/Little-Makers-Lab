@@ -1,29 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="147" viewBox="0 0 470 147">
-<g transform="translate(-65 -20) scale(1.48 0.78)">
-<rect x="198" y="45" width="84" height="108" rx="2" fill="#dcad7c" stroke="#49352a" stroke-width="2"/>
-<rect x="287" y="53" width="60" height="24" rx="2" fill="#e8bf92" stroke="#49352a" stroke-width="2"/>
-<rect x="239" y="60" width="30" height="10" rx="2" fill="#6dcbb1" stroke="#26765e" stroke-width="2"/>
-<rect x="250" y="55" width="8" height="20" rx="2" fill="#f6d271" stroke="#49352a" stroke-width="2"/>
-<path d="M99 65L321 65" fill="none" stroke="#305795" stroke-width="3" stroke-linecap="round"/>
-<rect x="317" y="59" width="9" height="12" rx="2" fill="#f6d271" stroke="#49352a" stroke-width="2"/>
-<rect x="74" y="55" width="25" height="20" rx="2" fill="#afd2fa" stroke="#305795" stroke-width="2"/>
-<path d="M74 55L74 75" fill="none" stroke="#305795" stroke-width="5" stroke-linecap="round"/>
-<text x="339" y="70" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="13" font-weight="700" fill="#24354c">A</text>
-<rect x="287" y="87" width="72" height="24" rx="2" fill="#e8bf92" stroke="#49352a" stroke-width="2"/>
-<rect x="239" y="94" width="30" height="10" rx="2" fill="#6dcbb1" stroke="#26765e" stroke-width="2"/>
-<rect x="250" y="89" width="8" height="20" rx="2" fill="#f6d271" stroke="#49352a" stroke-width="2"/>
-<path d="M99 99L321 99" fill="none" stroke="#305795" stroke-width="3" stroke-linecap="round"/>
-<rect x="317" y="93" width="9" height="12" rx="2" fill="#f6d271" stroke="#49352a" stroke-width="2"/>
-<rect x="74" y="89" width="25" height="20" rx="2" fill="#afd2fa" stroke="#305795" stroke-width="2"/>
-<path d="M74 89L74 109" fill="none" stroke="#305795" stroke-width="5" stroke-linecap="round"/>
-<text x="339" y="104" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="13" font-weight="700" fill="#24354c">B</text>
-<rect x="287" y="121" width="60" height="24" rx="2" fill="#e8bf92" stroke="#49352a" stroke-width="2"/>
-<rect x="239" y="128" width="30" height="10" rx="2" fill="#6dcbb1" stroke="#26765e" stroke-width="2"/>
-<rect x="250" y="123" width="8" height="20" rx="2" fill="#f6d271" stroke="#49352a" stroke-width="2"/>
-<path d="M99 133L321 133" fill="none" stroke="#305795" stroke-width="3" stroke-linecap="round"/>
-<rect x="317" y="127" width="9" height="12" rx="2" fill="#f6d271" stroke="#49352a" stroke-width="2"/>
-<rect x="74" y="123" width="25" height="20" rx="2" fill="#afd2fa" stroke="#305795" stroke-width="2"/>
-<path d="M74 123L74 143" fill="none" stroke="#305795" stroke-width="5" stroke-linecap="round"/>
-<text x="339" y="138" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="13" font-weight="700" fill="#24354c">C</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cardboard hand with three fingers, strings and paper tabs</title>
+  <rect x="247" y="30" width="240" height="240" rx="2" fill="#E9C08A"/>
+  <path d="M483.5 32H487V270H249V266.5H483.5Z" fill="#D3A56C"/>
+  <rect x="247" y="30" width="240" height="240" rx="2" fill="none" stroke="#8F4A26" stroke-width="4"/>
+  <rect x="487" y="54" width="7.2" height="38.4" rx="0" fill="#FAD27A"/>
+  <rect x="494.2" y="43.2" width="168" height="60" rx="2" fill="#E9C08A"/>
+  <path d="M658.7 45.2H662.2V103.2H496.2V99.7H658.7Z" fill="#D3A56C"/>
+  <rect x="494.2" y="43.2" width="168" height="60" rx="2" fill="none" stroke="#8F4A26" stroke-width="4"/>
+  <text data-role="part" x="633.4" y="87.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">A</text>
+  <rect x="391" y="64.56" width="72" height="17.28" rx="1.5" fill="#58BFA0" stroke="#1F6B45" stroke-width="3.5"/>
+  <path d="M393 78H461" fill="none" stroke="#3B9F81" stroke-width="4.8"/>
+  <rect x="416.2" y="50.4" width="21.6" height="45.6" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="26.2" y="43.2" width="48" height="60" rx="1" fill="#B5D3F5" stroke="#1F4E86" stroke-width="3.5"/>
+  <rect x="23.2" y="43.2" width="5" height="60" rx="1" fill="#8DB6E6" stroke="#1F4E86" stroke-width="3.5"/>
+  <path d="M59.8 73.2H391M463 73.2H604.6" fill="none" stroke="#1F4E86" stroke-width="4"/>
+  <rect x="593.8" y="58.8" width="16.8" height="28.8" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="53.8" y="60" width="16.8" height="26.4" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="487" y="130.8" width="7.2" height="38.4" rx="0" fill="#FAD27A"/>
+  <rect x="494.2" y="120" width="192" height="60" rx="2" fill="#E9C08A"/>
+  <path d="M682.7 122H686.2V180H496.2V176.5H682.7Z" fill="#D3A56C"/>
+  <rect x="494.2" y="120" width="192" height="60" rx="2" fill="none" stroke="#8F4A26" stroke-width="4"/>
+  <text data-role="part" x="657.4" y="164.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">B</text>
+  <rect x="391" y="141.36" width="72" height="17.28" rx="1.5" fill="#58BFA0" stroke="#1F6B45" stroke-width="3.5"/>
+  <path d="M393 154.8H461" fill="none" stroke="#3B9F81" stroke-width="4.8"/>
+  <rect x="416.2" y="127.2" width="21.6" height="45.6" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="50.2" y="120" width="48" height="60" rx="1" fill="#B5D3F5" stroke="#1F4E86" stroke-width="3.5"/>
+  <rect x="47.2" y="120" width="5" height="60" rx="1" fill="#8DB6E6" stroke="#1F4E86" stroke-width="3.5"/>
+  <path d="M83.8 150H391M463 150H628.6" fill="none" stroke="#1F4E86" stroke-width="4"/>
+  <rect x="617.8" y="135.6" width="16.8" height="28.8" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="77.8" y="136.8" width="16.8" height="26.4" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="487" y="207.6" width="7.2" height="38.4" rx="0" fill="#FAD27A"/>
+  <rect x="494.2" y="196.8" width="168" height="60" rx="2" fill="#E9C08A"/>
+  <path d="M658.7 198.8H662.2V256.8H496.2V253.3H658.7Z" fill="#D3A56C"/>
+  <rect x="494.2" y="196.8" width="168" height="60" rx="2" fill="none" stroke="#8F4A26" stroke-width="4"/>
+  <text data-role="part" x="633.4" y="241.2" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">C</text>
+  <rect x="391" y="218.16" width="72" height="17.28" rx="1.5" fill="#58BFA0" stroke="#1F6B45" stroke-width="3.5"/>
+  <path d="M393 231.6H461" fill="none" stroke="#3B9F81" stroke-width="4.8"/>
+  <rect x="416.2" y="204" width="21.6" height="45.6" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="26.2" y="196.8" width="48" height="60" rx="1" fill="#B5D3F5" stroke="#1F4E86" stroke-width="3.5"/>
+  <rect x="23.2" y="196.8" width="5" height="60" rx="1" fill="#8DB6E6" stroke="#1F4E86" stroke-width="3.5"/>
+  <path d="M59.8 226.8H391M463 226.8H604.6" fill="none" stroke="#1F4E86" stroke-width="4"/>
+  <rect x="593.8" y="212.4" width="16.8" height="28.8" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="53.8" y="213.6" width="16.8" height="26.4" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="299.8" y="9.6" width="62.4" height="40.8" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
+  <rect x="299.8" y="249.6" width="62.4" height="40.8" rx="1.5" fill="#FAD27A" stroke="#8A5A12" stroke-width="3.5"/>
 </svg>

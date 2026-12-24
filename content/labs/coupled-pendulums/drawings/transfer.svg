@@ -1,18 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="74" viewBox="0 0 240 74" role="img" aria-labelledby="name">
-  <title id="name">Pendulum A released first, then pendulum B swings further</title>
-  <path d="M8 8H100M140 8H232" stroke="#735236" stroke-width="6" stroke-linecap="round"/>
-  <path d="M39 10 20 47M75 10V53M168 10V53M206 10l17 37" stroke="#735236" stroke-width="4"/>
-  <path d="M108 35h23m2 0-10-6v12z" fill="#008477" stroke="#008477" stroke-width="3" stroke-linecap="round"/>
-  <g stroke-width="2">
-    <circle cx="20" cy="49" r="13" fill="#cf4928" stroke="#863523"/>
-    <circle cx="75" cy="55" r="13" fill="#3475bc" stroke="#1b4e83"/>
-    <circle cx="168" cy="55" r="13" fill="#cf4928" stroke="#863523"/>
-    <circle cx="223" cy="49" r="13" fill="#3475bc" stroke="#1b4e83"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 168" stroke-linecap="round" stroke-linejoin="round">
+  <title>Sock A swings widely, then sock B does</title>
+  <g transform="translate(-40 -13) scale(0.72)">
+    <g>
+      <path d="M60 52L174 47.8L266 36.2L312 21" fill="none" stroke="#8A5A12" stroke-width="6"/>
+      <path d="M60 52L174 47.8L266 36.2L312 21" fill="none" stroke="#FAC151" stroke-width="2.52"/>
+    </g>
+    <path d="M266 36.2L273.0 148.0" fill="none" stroke="#8A5A12" stroke-width="3"/>
+    <g transform="translate(274 164) rotate(-3.6) scale(0.941176)">
+      <circle cx="0" cy="0" r="17" fill="#5FB0EE" stroke="#1F4E86" stroke-width="2.6"/>
+      <path d="M12 -11A16 16 0 0 1 -7 14.5Q9 11 12 -11Z" fill="#3C8DD0" stroke="none" stroke-width="0"/>
+      <path d="M-9 -6Q-4 -12 3 -11" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <path d="M-13 4Q-3 -4 9 -3M-9 11Q0 4 13 5" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+      <path d="M0 -17Q-6 0 0 17" fill="none" stroke="#8A5A12" stroke-width="3"/>
+      <path d="M0 -17L-7 -22M0 -17L7 -22" fill="none" stroke="#8A5A12" stroke-width="2.6"/>
+      <circle cx="0" cy="-17" r="2.6" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    </g>
+    <path d="M174 47.8L133.8 152.3" fill="none" stroke="#8A5A12" stroke-width="3"/>
+    <g transform="translate(128 167.199) rotate(20.7) scale(0.941176)">
+      <circle cx="0" cy="0" r="17" fill="#F57D66" stroke="#9C2F22" stroke-width="2.6"/>
+      <path d="M12 -11A16 16 0 0 1 -7 14.5Q9 11 12 -11Z" fill="#D95B46" stroke="none" stroke-width="0"/>
+      <path d="M-9 -6Q-4 -12 3 -11" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <path d="M-13 4Q-3 -4 9 -3M-9 11Q0 4 13 5" fill="none" stroke="#9C2F22" stroke-width="1.8"/>
+      <path d="M0 -17Q-6 0 0 17" fill="none" stroke="#8A5A12" stroke-width="3"/>
+      <path d="M0 -17L-7 -22M0 -17L7 -22" fill="none" stroke="#8A5A12" stroke-width="2.6"/>
+      <circle cx="0" cy="-17" r="2.6" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    </g>
+    <rect x="169" y="44.75" width="10" height="6" rx="1" fill="#2A9D8F" stroke="#0B5A55" stroke-width="1.4"/>
+    <rect x="261" y="33.25" width="10" height="6" rx="1" fill="#2A9D8F" stroke="#0B5A55" stroke-width="1.4"/>
+    <path d="M174 200.8L140 200.8M146.6 205.3L140 200.8L146.6 196.2" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M174 200.8L208 200.8M201.4 196.2L208 200.8L201.4 205.3" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M266 189.2L253 189.2M259.6 193.8L253 189.2L259.6 184.7" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M266 189.2L279 189.2M272.4 184.7L279 189.2L272.4 193.8" fill="none" stroke="#066E69" stroke-width="4"/>
   </g>
-  <g fill="#ffffff">
-    <text x="20" y="55" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">A</text>
-    <text x="75" y="61" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">B</text>
-    <text x="168" y="61" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">A</text>
-    <text x="223" y="55" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">B</text>
+  <path d="M222 62L258 62M248.9 55.79L258 62L248.9 68.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(225 -13) scale(0.72)">
+    <g>
+      <path d="M60 52L174 47.8L266 36.2L312 21" fill="none" stroke="#8A5A12" stroke-width="6"/>
+      <path d="M60 52L174 47.8L266 36.2L312 21" fill="none" stroke="#FAC151" stroke-width="2.52"/>
+    </g>
+    <path d="M266 36.2L306.2 140.8" fill="none" stroke="#8A5A12" stroke-width="3"/>
+    <g transform="translate(312 155.699) rotate(-20.7) scale(0.941176)">
+      <circle cx="0" cy="0" r="17" fill="#5FB0EE" stroke="#1F4E86" stroke-width="2.6"/>
+      <path d="M12 -11A16 16 0 0 1 -7 14.5Q9 11 12 -11Z" fill="#3C8DD0" stroke="none" stroke-width="0"/>
+      <path d="M-9 -6Q-4 -12 3 -11" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <path d="M-13 4Q-3 -4 9 -3M-9 11Q0 4 13 5" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+      <path d="M0 -17Q-6 0 0 17" fill="none" stroke="#8A5A12" stroke-width="3"/>
+      <path d="M0 -17L-7 -22M0 -17L7 -22" fill="none" stroke="#8A5A12" stroke-width="2.6"/>
+      <circle cx="0" cy="-17" r="2.6" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    </g>
+    <path d="M174 47.8L167.0 159.5" fill="none" stroke="#8A5A12" stroke-width="3"/>
+    <g transform="translate(166 175.5) rotate(3.6) scale(0.941176)">
+      <circle cx="0" cy="0" r="17" fill="#F57D66" stroke="#9C2F22" stroke-width="2.6"/>
+      <path d="M12 -11A16 16 0 0 1 -7 14.5Q9 11 12 -11Z" fill="#D95B46" stroke="none" stroke-width="0"/>
+      <path d="M-9 -6Q-4 -12 3 -11" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <path d="M-13 4Q-3 -4 9 -3M-9 11Q0 4 13 5" fill="none" stroke="#9C2F22" stroke-width="1.8"/>
+      <path d="M0 -17Q-6 0 0 17" fill="none" stroke="#8A5A12" stroke-width="3"/>
+      <path d="M0 -17L-7 -22M0 -17L7 -22" fill="none" stroke="#8A5A12" stroke-width="2.6"/>
+      <circle cx="0" cy="-17" r="2.6" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    </g>
+    <rect x="169" y="44.75" width="10" height="6" rx="1" fill="#2A9D8F" stroke="#0B5A55" stroke-width="1.4"/>
+    <rect x="261" y="33.25" width="10" height="6" rx="1" fill="#2A9D8F" stroke="#0B5A55" stroke-width="1.4"/>
+    <path d="M174 200.8L161 200.8M167.6 205.3L161 200.8L167.6 196.2" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M174 200.8L187 200.8M180.4 196.2L187 200.8L180.4 205.3" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M266 189.2L232 189.2M238.6 193.8L232 189.2L238.6 184.7" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M266 189.2L300 189.2M293.4 184.7L300 189.2L293.4 193.8" fill="none" stroke="#066E69" stroke-width="4"/>
   </g>
+  <text data-role="part" x="85" y="164" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+  <text data-role="part" x="152" y="156" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
+  <text data-role="part" x="350" y="164" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+  <text data-role="part" x="417" y="156" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
 </svg>

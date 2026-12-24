@@ -1,45 +1,57 @@
 title: Travelling nut
-question: 🔮 Predict – How far in 10 turns?
+question: 🔮 Predict – How far will the nut go when you turn it ten times?
 materials:
   - item: 🟤 A piece of modelling clay
   - item: 📄 A scrap of paper
 tools:
-  - item: 🔩 M10 bolt with matching nut
-    detail: at least 4 cm of thread
-  - item: 📏 Ruler marked in mm
+  - item: ⚙️ M10 bolt with nut
+    detail: thread 4 cm or more
+  - item: 📏 Ruler with mm and ✏️ a pencil
   - item: 🖊️ Washable marker
 steps:
-  - 🧑 An adult sets the bolt head in clay. Thread the nut onto the bolt and mark it with a dot.
-  - 📏 Put paper and a ruler beside the bolt. Mark the position of the nut’s left edge on the paper.
-  - 🔄 Hold the bolt still. Turn the nut towards the head. Count each time the dot comes back to the top.
-  - ✅ After 2, 5 and 10 turns, mark the left edge of the nut on the paper. 🧑 An adult measures the travel from the start in mm. Write it down.
-rows: [Turns, My guess (mm), Travel (mm)]
+  - Press the clay onto the paper. Push the bolt head into it. Does your finger fit under the thread?
+  - Screw the nut onto the free end. Put a 🖊️ dot on top.
+  - Stand the ✏️ pencil against the left side of the nut. Draw a line. That is the start. Write your guesses.
+  - "🔄 Turn the top of the nut towards you. Dot on top again? That is 1 turn. ✅ After 2, 5 and 10 turns draw a line. Measure from the start."
+rows: [Turns, My guess (mm), From start (mm)]
 variants: ["2", "5", "10"]
-reason: The thread is a path that winds round the bolt. Each full turn moves the nut by the same amount. A bottle cap travels along its thread the same way.
-help: Work at a table. Set aside sharp or binding parts. Store parts out of reach of younger children.
+reason: The thread is a slope wound round the bolt. It pushes the turning nut, so each turn moves it equally far. Was your guess right? Try a bottle cap.
+help: Check first that the nut turns easily and is not sharp. Keep small parts away from small children.
 challenges:
-  - "Call when the dot looks up."
-  - "Compare 5 and 10 turns."
-  - "2 turns each way. Guess and measure."
+  child: Draw a station less than 2 cm from the start. How many turns lead to it?
+  teen: Use the 10 turns to work out one. Predict the travel after 7 and check.
+easier: Skip measuring. Point to where the nut will get to and try it.
+next: A thread is a wound slope. What can a wedge lift?
 how: 🛠️ Set up the bolt
 why: 💡 Understand the thread
 test: "🧪 Move the nut to its station"
 improve: 🚀 Improve the test
-gap: Last reading
+gap: Bolt thickness
 construction:
   - [
-      "Support the bolt head",
-      "🧑 An adult sets the bolt head in clay on the table. Point at least 4 cm of thread horizontally to the left. Leave space below the thread so the nut can clear the table.",
+      "Set up the bolt",
+      "Press a lump of clay the size of a walnut onto the paper. Take the bolt by its head and push the head into the clay from above. The thread points left and lies level. Try to put a finger under it. Does it fit?",
     ]
   - [
-      "Fit the nut",
-      "Line up the hole in the nut with the end of the bolt. Turn gently until the nut catches and sits fully on the thread. 🧑 Give any sharp or sticking parts to an adult to put aside.",
+      "Screw on the nut",
+      "Hold the nut square to the free end of the bolt. Turn the top of the nut towards you. Stop when all of it is on the thread. Does it stick or prick? Give it to 🧑 an adult.",
     ]
   - [
-      "Add a dot",
-      "Hold the bolt still. Use the washable marker to make a bold dot on the top flat face of the nut. Check you can see it from above. Start counting turns from here.",
+      "Make a dot",
+      "Hold the bolt head. Turn the nut until a flat side is on top. Put a big dot on that side with the 🖊️ marker. Can you see it from above?",
     ]
   - [
       "Mark the start",
-      "Lay the paper and ruler alongside the bolt. Look straight down. Mark the paper exactly at the left edge of the nut. Check the dot is still on top before you start.",
+      "Rest the ✏️ pencil upright against the left side of the nut, on the side where you sit. The point stands on the paper. Draw a short line. That is the start. Hold the pencil the same way for every line.",
     ]
+  - [
+      "Turn and count",
+      "Hold the bolt head. Turn the top of the nut towards you. The dot disappears and comes back to the top. That is one turn. Count aloud. After 2 turns stop with the dot on top.",
+    ]
+  - [
+      "Measure the trip",
+      "Draw another line just as you did at the start. Put the zero of the ruler at the start. Read the millimetres at the new line and write them down. Then turn on and count 3, 4, 5. Do not begin again from one.",
+    ]
+checks:
+  - [The nut is stuck askew, "Do not force it. Unscrew it. Hold it square to the end of the bolt and start again."]
+  - [The bolt sank to the paper, "Lift it and press more clay under the head. Then mark a new start."]

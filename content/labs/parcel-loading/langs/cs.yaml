@@ -1,27 +1,29 @@
 title: Balíky v dodávce
-question: 🔮 Odhadni – Jak naložíš balíky, aby šly vyndat ve správném pořadí?
+question: 🔮 Odhadni – Doručuješ balíky 1, 2, 3. Kolik jich vyjede, když je tak i naložíš?
 materials:
-  - item: 📦 1 úzká krabička
-    detail: uvnitř asi 17 × 7 cm
+  - item: 📦 Úzká krabička bez víka
+    detail: asi 17 × 7 cm
   - item: 📦 3 různé malé krabičky
+    detail: šířka 4–6 cm, délka do 5 cm
     alternative: kostky
   - item: 🟨 Páska na hrany
 tools:
   - item: ✂️ Nůžky pro dospělého
-  - item: ✏️ Fix
+  - item: 🖊️ Fix
 steps:
-  - 🧑 Ukaž na krátké čelo. Dospělý ho vystřihne a přelepí hrany. Zkus průjezd balíku.
-  - "Označ balíky 1–3. Zkus je zasunout za sebe. Zkontroluj, že žádné dva neprojedou vedle sebe."
-  - Dej je od dveří v pořadí 1–2–3. Vysuň je po řadě 1, 2, 3. Nezvedej je. Když je balík za jiným, zastav.
-  - ✅ Tipni a zapiš počet doručených do zablokování. Vylož dodávku a zkus 3–2–1 a 1–3–2.
-rows: [Od dveří, Můj tip, Doručeno]
-variants: [1–2–3, 3–2–1, 1–3–2]
-reason: Který balík patří ke dveřím? Ten, který vyndáš na první zastávce. Balík vzadu projde jen tehdy, když před ním nic nestojí. Stejně nakládá kurýr.
-help: Vystřihněte čelo, zakryjte ostré hrany a ukliďte nůžky. Při zaseknutí netlačte silou.
+  - 🧑 Dospělý vystřihne krátké čelo a přelepí hrany. To jsou dveře. Dokresli kola a okno.
+  - Napiš na balíky 1, 2 a 3. Ověř, že projedou jen po jednom. Vejdou se do řady za sebe?
+  - Nalož balíky podle tabulky. První zasuň až dozadu. Zapiš, kolik jich podle tebe vyjede.
+  - Vysouvej po řadě 1, 2, 3. Nezvedej je a netlač silou. Stojí jiný v cestě? Stop! ✅ Zapiš počet venku. Zbytek vylož.
+rows: [Nakládám, Můj tip, Doručeno]
+variants: ["1, pak 2, pak 3", "2, pak 3, pak 1", "3, pak 2, pak 1"]
+reason: Balík u dveří stojí ostatním v cestě, a tak musí ven první. Proto ho naložíš poslední. Vyšel ti tip? Stejně stojí jogurty v lednici. Který vezmeš bez odsouvání?
+help: Vystřihněte čelo, přelepte ostré hrany a ukliďte nůžky. Když se balík zasekne, netlačte silou.
 challenges:
-  - "Ohlas číslo balíku, který je u dveří."
-  - "Zkus doručit tři balíky na trase 2, 3, 1."
-  - "Stejná trasa. Prohoď dva balíky. Tipni a spočítej doručené do zablokování."
+  child: Nová trasa je 2, 3, 1. Nalož balíky tak, aby vyjely všechny tři.
+  teen: Zkus na trase 1, 2, 3 všech šest nakládek. Který počet nevyjde nikdy?
+easier: Mladší pomocník volá číslo zastávky a přebírá balíky.
+next: Balíky vyjely po jednom. Sklápěčka je vysype naráz.
 how: 🛠️ Nalož dodávku
 why: 💡 Pochop pořadí
 test: 🧪 Vyzkoušej tři nakládky
@@ -30,17 +32,32 @@ gap: Šířka dveří
 construction:
   - [
       "Otevři dodávku",
-      "🧑 Vyber otevřenou krabičku s dnem asi 17 × 7 cm. Dospělý vystřihne jednu krátkou stěnu až ke dnu. Dno i obě dlouhé stěny zůstanou celé.",
+      "🧑 Dospělý vystřihne z krabičky jednu krátkou stěnu až ke dnu. Dno a obě dlouhé stěny zůstanou celé. Díra jsou dveře dodávky.",
     ]
   - [
       "Zakryj hrany",
-      "🧑 Dospělý ohne pásku přes všechny řezané hrany a uklidí nůžky. Prohlédni si vjezd. Nikde nesmí trčet ostrý roh ani se odlepovat páska.",
+      "🧑 Dospělý ohne pásku přes všechny tři řezané hrany a uklidí nůžky. Prohlédni si dveře. Nikde nesmí trčet ostrý roh ani se odlepovat páska.",
     ]
   - [
-      "Připrav balíky",
-      "Postav tři různé krabičky na stůl. Na vršek každé napiš jiné číslo od 1 do 3. Zkus je po jedné zasunout do dveří. Každá musí projet bez tlačení.",
+      "Nakresli kola a okno",
+      "Polož dodávku dveřmi doleva. Na dlouhý bok nakresli dvě kola. Okno řidiče patří ke konci bez dveří. Kterým směrem dodávka pojede?",
     ]
   - [
-      "Nalož jednu řadu",
-      "Zasuň trojku dozadu, za ní dvojku a ke dveřím jedničku. Vejdou se všechny za sebe? Zkus, zda by dvě projely vedle sebe. Pokud ano, vyber širší balíky.",
+      "Označ balíky",
+      "Vyber tři různé krabičky široké 4–6 cm a dlouhé nejvýš 5 cm. Nahoru na každou napiš jiné číslo od 1 do 3. Máš kostky? Piš na kousek pásky. Čísla jsou zastávky.",
     ]
+  - [
+      "Zkus jednu řadu",
+      "Zasuň balíky dveřmi za sebe v jakémkoli pořadí. Každý má projet bez tlačení. Vejde se celá řada dovnitř? Pak dodávku vylož.",
+    ]
+  - [
+      "Nalož podle tabulky",
+      "Jednou rukou drž dodávku. Druhou zasuň první balík až dozadu. Další dva zasuň za ním. Na obrázku je jiné pořadí než v tabulce. Zapiš tip, kolik balíků doručíš.",
+    ]
+  - [
+      "Doruč balíky",
+      "Najdi balík 1. Polož na něj prsty a vysuň ho dveřmi. Pak stejně 2 a 3. Balík nezvedej. Stojí před ním jiný? Zastav a spočítej balíky venku. Zbytek vylož.",
+    ]
+checks:
+  - ["Dva balíky stojí vedle sebe", "Vyměň je za širší. Dva vedle sebe se do dveří nesmějí vejít."]
+  - ["Poslední balík kouká ze dveří", "Řada je moc dlouhá. Vyměň nejdelší balík za kratší."]

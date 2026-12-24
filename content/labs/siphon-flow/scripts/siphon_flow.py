@@ -122,6 +122,10 @@ def assemble() -> None:
         tub.location = (x, 0, z)
     source = shallow_fill(length, width, floor, depth, 0.65, water)
     source.location.x = -offset
+    pen = material("Red pen", (0.62, 0.05, 0.03), (1, 1, 1), 0, 0.5)
+    for mark in range(1, round(depth) + 1):
+        place = (-offset - length / 2 + 1.75, -width / 2 - rim - 0.03, floor + mark)
+        box(f"Pen mark {mark} cm", place, (2.1, 0.06, 0.14), pen, 0)
     _hose(paths[0], outer, inner, hose)
     tray_x, tray_y = 2 * length + 2 * d["bowl_gap"] + 5, width + 5
     tray = molded_basin(tray_x - 0.8, tray_y - 0.8, 0.4, 0.4, 1, 1.15, tray_finish)

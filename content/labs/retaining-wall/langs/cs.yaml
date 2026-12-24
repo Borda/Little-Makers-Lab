@@ -1,46 +1,73 @@
 title: Opěrná zeď
-question: 🔮 Odhadni – Udrží zeď víc písku s patkou schovanou pod pískem?
+question: 🔮 Odhadni – Kolik dávek písku zeď udrží, než se pohne?
 materials:
-  - item: 📦 Tuhý karton a 🟨 páska
-  - item: 🏖️ 600 ml čistého písku na hraní
+  - item: 📦 Tuhý karton
+    detail: 34 × 20 cm
+  - item: 📄 Šablona na papíře A4 a 🟨 páska
+  - item: 🏖️ Čistý písek na hraní
+    detail: 600 ml v druhé misce
 tools:
-  - item: 🍽️ Hranatá miska 24 × 16 × 5 cm
-  - item: 🥛 Odměrka 50 ml, 📏 pravítko, ✂️ nůžky
+  - item: 🍽️ Hranatá miska
+    detail: dno 24 × 16 cm, výška 5 cm
+  - item: 🥛 Odměrka 50 ml a 🧸 malá figurka
+  - item: 📏 Pravítko, ✏️ tužka, ✂️ nůžky
 steps:
-  - 🧑 Na stole postav zeď vysokou 8 cm doprostřed misky přes šířku dna. Označ polohu.
-  - Vyber, co zeď chrání. Tipni počet. Syp stejné dávky těsně za střed zdi. Skonči při prvním pohybu nebo po 12 dávkách.
-  - Vysyp misku. Za zeď přilep vodorovnou patku dlouhou 3 cm. Spoj zpevni dvěma trojúhelníky.
-  - ✅ Vrať zeď na značku. Zkus obě patky, vždy od nuly. Zapiš počet a zda zeď drží, klouže, nebo se naklání.
-rows: [Délka patky, Tip (dávky), Výsledek]
-variants: [0 cm, 3 cm, 6 cm]
-reason: Písek zeď tlačí do strany. Na patku zároveň tlačí dolů a pomáhá zdi stát. Proto mají opěrné zdi u silnic často patku pod zeminou.
-help: Vystřihněte díly. Při prachu či úniku písku zastavte. Po pokusu si umyjte ruce.
+  - Obkresli díly ze šablony na karton. 🧑 Dospělý je vystřihne.
+  - Postav zeď doprostřed misky a pusť ji. Tipni počet dávek. Syp je nízko k jejímu středu. Skonči při prvním pohybu, nejvýš po 12.
+  - Vysyp písek zpět do druhé misky. Přilep ke zdi patku 3 cm a dvě výztuhy. Ke druhé zdi přilep stejně patku 6 cm.
+  - ✅ Zkus obě zdi od nuly, patkou k písku. Zapiš dávky a zda zeď drží, klouže, nebo se naklání. Umyj si ruce.
+rows: [Patka, Tip (dávky), Výsledek]
+variants: [bez patky, 3 cm, 6 cm]
+reason: Vyšel ti tip? Písek tlačí zeď do strany. Na patku ale tlačí shora, a tak pomáhá zdi stát. Některé zdi u silnic mají takovou patku schovanou v zemi. Která zeď venku drží svah?
+help: Vystřihněte díly z kartonu. Když se písek práší nebo sype ven, pokus zastavte. Po pokusu si umyjte ruce.
 challenges:
-  - Počítej nahlas dávky a ohlas první pohyb zdi.
-  - Která patka vydržela víc dávek? O kolik se liší výsledky?
-  - Tipni počet dávek při sypání vedle středu. Se stejnou patkou začni v prázdné misce. Počítej jen do pohybu nebo do 12.
+  child: Vyber si zeď. Syp dávky 5 cm od ní místo těsně k ní. Kolik jich udrží teď?
+  teen: Otoč zeď patkou k figurce, pryč od písku. Tipni počet dávek a ověř ho. Co patce chybí?
+easier: Mladší pomocník počítá dávky nahlas a hlásí první pohyb zdi.
+next: Zeď držela písek ze strany. Co ho udrží nad tunelem?
 how: 🛠️ Postav opěrnou zeď
 why: 💡 Pochop sílu písku
 test: 🧪 Počítej dávky
 improve: 🚀 Vylepši patku
 gap: Jedna dávka
+checks:
+  - [
+      "Zeď spadne ještě bez písku",
+      "Postav ji na druhou dlouhou hranu. Nestojí ani tak? Zapiš 0 dávek a pokračuj s patkou.",
+    ]
+  - [
+      "Písek utíká kolem konce zdi",
+      "Vysyp misku. Posuň zeď tak, aby na obou koncích zbyla stejná mezera. Začni znovu od nuly.",
+    ]
 construction:
   - [
       "Připrav díly z kartonu",
-      "🧑 Dospělý vystřihne zeď vysokou 8 cm a patky dlouhé 3 a 6 cm. Všechny díly mají šířku 158 mm. Čtverec 2 × 2 cm rozstřihne od rohu k rohu na dvě výztuhy.",
+      "Vystřihni díly ze šablony a obkresli je na karton, nebo si je narýsuj: dvě zdi 158 mm × 8 cm, patky 158 mm × 6 cm a 158 mm × 3 cm a dva čtverce 3 × 3 cm. 🧑 Dospělý karton vystřihne. Čtverce rozstřihne od rohu k rohu na čtyři výztuhy. 💡 Máš jinou misku? Zdi i patky mají být o 2 mm užší než její dno.",
     ]
   - [
       "Označ místo zdi",
-      "Na obou dlouhých okrajích misky označ střed kouskem pásky. Mezi značky postav zeď bez patky. Po stranách má zbýt po 1 mm. Zeď k misce nelep.",
+      "Na obou dlouhých okrajích naměř 12 cm od rohu a nalep pásku. Postav zeď mezi značky. Nelep ji. Na jeden konec misky posaď figurku. Na druhou stranu zdi přijde písek.",
     ]
   - [
-      "Připoj krátkou patku",
-      "Po první zkoušce vysyp písek. Postav zeď na stůl. Ze strany, kam sypeš písek, přisuň k dolní hraně patku dlouhou 3 cm. Do kouta po obou stranách vtiskni pásku.",
+      "Syp dávky k prostředku zdi",
+      "Zeď pusť. Naber odměrku a zarovnej písek pravítkem. Vysyp ho nízko, těsně k prostředku zdi, ať se nepráší. Chvilku počkej. Dál syp na stejné místo a počítej. Práší se? Přestaň a zavolej dospělého.",
     ]
   - [
-      "Zpevni oba kouty",
-      "U každého konce přilep páskou jednu výztuhu. Krátké strany přiléhají ke zdi a k patce. Vrať zeď na značky. Na další pokus patku vyměň za 6 cm dlouhou a výztuhy přilep znovu.",
+      "Poznej první pohyb",
+      "Po každé dávce se podívej z boku. Zeď stojí? Přidej další. Posunula se od značek nebo se naklonila? Skonči a zapiš počet. Skonči i po 12 dávkách.",
+    ]
+  - [
+      "Přilep krátkou patku",
+      "Vysyp písek zpět do druhé misky. Postav zeď na stůl. Přisuň k ní patku dlouhou 3 cm. Do kouta vtiskni dva kousky pásky, půlku na zeď a půlku na patku.",
+    ]
+  - [
+      "Přidej dvě výztuhy",
+      "Ke každému konci postav trojúhelník do kouta. Pásku veď ze zdi přes šikmou hranu až pod okraj patky. Ke druhé zdi přilep stejně patku dlouhou 6 cm.",
+    ]
+  - [
+      "Zkus obě patky",
+      "Postav zeď s krátkou patkou na značky. Patka leží na dně na straně, kam sypeš. Počítej dávky od nuly. Pak misku vysyp a zkus zeď s dlouhou patkou, jako na obrázku.",
     ]
 craft_title: Zeď, patky a výztuhy
 craft_link: Šablona
-craft_hint: Obkresli na karton zeď a celé spodní obdélníkové pole pro dlouhou patku. Pro krátkou patku obkresli jen část po čárky. Dospělý vystřihne díly a rozstřihne malý čtverec úhlopříčně.
+craft_hint: Vystřihni papírové díly. Zeď obkresli na karton dvakrát. Dlouhou patku obkresli celou, pak ji přelož podle čárek a obkresli krátkou. Karton stříhá dospělý, čtverce i podle červené čáry.

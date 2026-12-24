@@ -1,18 +1,34 @@
 # 🐦 Flapping bird
 
-Turn a card wheel and compare the same pair of slotted wings with the drive peg at two distances from the centre. Both wings sweep parallel to the tabletop. The same marked wheel turn and wingtip give a count and a travel measurement. Unlike Piston and crank, two pivoted wings ride the same drive pin. The bird silhouette, overlapping wing assembly and measuring method were developed for this lab.
+## 🔎 Question and controls
+
+Compare the bird's flap with the red peg 1 cm and 2 cm from the centre of the wheel. Two predictions compete: more flaps per turn, or a wider flap. Keep the same bird, wing tip, paper and direction of turning. Start with the wings level and the marks on rim and tail in line, turn once until they meet again, and count one flap for each movement down and back up. Mark the paper where the right wing tip turns back, dots for the first hole and crosses for the second. Look straight down, because the tip sits about 13 mm above the paper. The count stays at one per turn while the sweep grows. A child can invite a friend to guess, move the peg and show both pairs of marks. The challenge predicts the sweep for a third hole on the free side of the wheel.
+
+An adult pierces the eight holes with an awl on thick card and cuts three blunt 3 cm sticks from a skewer. The child does everything else. The open fork needs only scissors, so no slot is cut with a knife. The sticks grip the columns and the two-layer wheel, and the child moves the peg by hand. Stop if a part rubs. Keep the plasticine balls, pin and short sticks away from toddlers. Estimated consumables cost is CZK 10–30 with reused card. No purchases recorded.
+
+Unlike Piston and crank, two pivoted wings ride the same peg. The bird silhouette, overlapping wing assembly and measuring method were developed for this lab.
 
 ## 🔬 Checked science
 
 - A pin travelling with a rotating wheel drives a slotted lever back and forth.[^1]
 - Turning the handle of a hand-powered sewing machine moves the needle up and down.[^2]
 
-## 📐 Geometry and trial status
+The larger circle and the larger tilt follow from the geometry below.
 
-The Blender model checks layer separation, rim clearance and the running slot over a full revolution at both settings. It predicts 28.96° and 60.00° of wing travel, corresponding to 3.50 cm and 7.00 cm across the table. Hands-on reconstruction, loose fit, wear, pin retention and child trials are pending.
+## 📐 Geometry
+
+The base is 27 × 17 cm. The wing pivots are 10 cm apart and each wing measures 7.5 cm from its pivot to the tip and 8 cm to the end of its fork. The fork is 26 mm wide with a 5 mm opening that starts 25 mm from the pivot. The wheel is 7 cm wide and two layers of 3 mm card thick. The columns are 2 cm squares, three and four layers high. The sticks are 3 mm thick and 3 cm long.
+
+| Hole (cm from centre) | Wing swing (°) | Sweep of the tip (cm) | Sweep with a loose peg (cm) | Spare fork at each end (cm) |
+| --------------------- | -------------- | --------------------- | --------------------------- | --------------------------- |
+| 1                     | 23.1           | 3.00                  | 2.70                        | 1.35 and 1.85               |
+| 2                     | 47.2           | 6.00                  | 5.70                        | 0.35 and 0.85               |
+
+The model checks a full turn for each hole. It leaves 5 mm between wheel and columns, 1.5 mm between the pin head and the lower wing and 2 mm between the wings. Card that is thinner or thicker than 3 mm changes all heights together. The wings are nearly as long as the cutting sheet is wide. Hands-on reconstruction, grip of the sticks, wear and child trials are pending.
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Crank wiper*. Set the time to 60 minutes instead of 45. Redraw the illustrations in the shared style. Rearrange the picture guide into 11 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Wings, slots and wheel* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Flapping bird* and revise the construction steps.
 - **v1.0** — Introduce *Flapping bird* as a Czech and English activity card with illustrations, a checked 3D model.

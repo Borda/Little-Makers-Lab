@@ -1,7 +1,7 @@
 title: Tajemné vajíčko
 question: 🔮 Odhadni – Co se stane, když roztočené vajíčko na chvilku zastavíš a pustíš?
 materials:
-  - item: 2 vajíčka
+  - item: 🐣 2 vajíčka
     detail: stejně velká, 1 syrové a 1 natvrdo
 tools:
   - item: 🥏 Plochý talíř
@@ -10,22 +10,23 @@ tools:
   - item: 🖊️ Fix
 steps:
   - 🧑 Dospělý uvařil jedno vajíčko natvrdo a obě označil tečkami. Které je které, neřekne. Tipni, které je syrové.
-  - Polož vajíčko s 1 tečkou na bok doprostřed 🥏 talíře. Druhé čeká v 🥣 misce. Roztoč ho dvěma prsty jako káču. Vyber svého favorita.
+  - Polož vajíčko s 1 tečkou na bok na 🥏 talíř. Druhé čeká v 🥣 misce. Roztoč ho dvěma ukazováčky.
   - Dotkni se shora a vajíčko zastav. Řekni nahlas jedna a prst zvedni.
-  - ⏳ Počítej, jak dlouho se točí. Zapiš. Totéž s 2 tečkami. 🧑 Nakonec dospělý rozklepne syrové.
+  - ⏳ Počítej sekundy, než dotočí. Nepohne se? Zapiš 0. Totéž s 2 tečkami, pak znovu s 1. 🧑 Dospělý rozklepne syrové do misky. Umyj si ruce.
 rows: [Vajíčko, Můj tip, Točí se (s)]
 variants: [1 tečka, 2 tečky, 1 tečka znovu]
-reason: Tekutina v syrovém vajíčku se točí dál a skořápku znovu roztočí. Uvařené se zastaví. Vyšel ti tip? Z vln zemětřesení vědci poznali tekuté vnější jádro Země. Zem není vajíčko.
+reason: Tekutina v syrovém vajíčku se točí dál a skořápku znovu roztočí. Uvařené se zastaví. Vyšel ti tip? Zamíchej vodu v hrnku a vytáhni lžičku. Co dělá voda?
 help: Jedno vajíčko předem vařte 10 minut a nechte vychladnout. Neprozraďte, které je které. Po syrovém vajíčku umyjte ruce. Prasklé vyhoďte.
 challenges:
-  - Volej „jede!“, když se točí znovu.
-  - Porovnej obě. O kolik sekund se jedno točilo déle?
-  - Před rozklepnutím tipni a porovnej dobu točení po 1 a 5 s zastavení téhož vejce.
+  child: Porovnej obě. O kolik sekund se jedno točilo déle?
+  teen: Před rozklepnutím zastav totéž vajíčko na 1 s, pak na 5 s. Tipni a změř, kdy se točí déle.
+easier: Roztoč nejdřív jen vařené vajíčko.
+next: Co je uvnitř Země?
 how: 🛠️ Připrav vajíčka
 why: 💡 Pochop, co je uvnitř
 test: 🧪 Vyzkoušej obě vajíčka
 improve: 🚀 Vylepši pokus
-gap: Tečky na vajíčkách
+gap: Průměr talíře
 construction:
   - [
       "Označ vajíčka",
@@ -37,9 +38,9 @@ construction:
     ]
   - [
       "Roztoč jako káču",
-      "Dej dva prsty z boků na vajíčko. Pohni jimi rychle proti sobě a vajíčko pusť. Točí se hladce, nebo se kolébá?",
+      "Přilož ukazováček každé ruky na jeden konec vajíčka. Pohni jimi rychle proti sobě a vajíčko pusť. Točí se hladce, nebo se kolébá?",
     ]
   - [
       "Zastav a pusť",
-      "Špičkou prstu se shora dotkni točícího se vajíčka a zastav ho. Řekni nahlas jedna a prst zvedni. ⏳ Počítej, jak dlouho se vajíčko točí. Zapiš to.",
+      "Špičkou prstu se shora dotkni točícího se vajíčka a zastav ho. Řekni nahlas jedna a prst zvedni. ⏳ Počítej sekundy, dokud se točí. Když se nepohne, zapiš 0.",
     ]

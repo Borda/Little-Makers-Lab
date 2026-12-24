@@ -1,10 +1,11 @@
-version: v4.0
+version: v5.0
 model: paper-robot
 views:
   preview: { position: [0, -14, 53], target: [0, 0, 0], scale: 41, size: [1440, 880] }
-  lab: { position: [0, -13, 53], target: [0, 0, 0], scale: 43, size: [1440, 760] }
-minutes: 20
+  lab: { position: [0, -13, 53], target: [0, 0, 0], scale: 43, size: [1440, 620] }
+minutes: 30
 age: 7–12
+next: maze-search
 difficulty: medium
 verification: geometry
 layout: card

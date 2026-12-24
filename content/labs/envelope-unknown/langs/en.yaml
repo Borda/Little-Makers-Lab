@@ -1,28 +1,29 @@
 title: Mystery envelopes
-question: 🔮 Predict – How many cards hide in one envelope when you only know the total?
+question: 🔮 Predict – How many cards hide in each of three equally full envelopes?
 materials:
   - item: 📄 3 identical envelopes
     detail: at least 11 × 16 cm
     alternative: paper bags
   - item: 📄 1 sheet of A4 paper
-    detail: for 20 cards
+    alternative: 2 template copies
 tools:
   - item: ✂️ Scissors
   - item: 📏 30 cm ruler
   - item: ✏️ Pencil
 steps:
-  - 📏 Draw a 4 × 5 grid of 5 cm squares on A4. ✂️ Cut out 20 cards. 🧑 An adult supervises the scissors.
-  - Choose a guesser. They look away. Put 2–6 cards in each envelope, the same count in all. Leave two loose and hide the rest. 🧑 Alone? An adult fills them.
-  - Count the cards in the envelopes and the two loose ones, and say only the total. Your friend writes a guess for one envelope.
-  - ✅ Open them. Was the guess right? Write how you worked it out.
+  - 📏 Draw 4 × 5 squares of 5 cm on A4. ✂️ Cut out 20 cards. 🧑 An adult stays nearby.
+  - Your friend does not look. Put 2 to 6 cards in each envelope, the same number in all. Leave two loose cards out, hide the rest.
+  - Count the cards in the envelopes and the two loose ones. Close the flaps, no glue. Say e.g. “14 in all, all equal”. Your friend writes a guess, no touching.
+  - ✅ Open the envelopes. Was the guess right? Empty them, swap roles, try a new number.
 rows: [Game, Total, Guess / truth]
 variants: ["1.", "2.", "3."]
-reason: The two loose cards are outside, so set them aside. What is left is three equal piles, so one envelope is a third. This is how maths finds an unknown.
-help: If the child is alone, fill the envelopes and leave two cards out. Watch the scissors. Paper bits away from toddlers.
+reason: The two loose cards are outside, so subtract them. The envelopes are equally full, so split the rest into three piles. Were you right? Three equal rolls and a 2-crown bag cost 14 crowns. Find a roll’s price the same way.
+help: Stay near during cutting. Is the child alone? Fill the envelopes, leave two cards out. Keep paper bits from toddlers.
 challenges:
-  - Point to loose cards. Swap roles.
-  - Compare two games. How do the totals and envelopes differ?
-  - Add loose cards. Guess totals minus loose cards. Check.
+  child: Put 3 cards in each envelope, then 4. How far apart are the totals?
+  teen: Secretly change the number of loose cards and hide them. Which envelope counts fit the total? Guess and test.
+easier: Leave out the loose cards. Put only 1 to 3 in each envelope.
+next: You can track down a number. Now try a hidden word!
 how: 🛠️ Set up the game
 why: 💡 Understand the unknown
 test: 🧪 Play three games
@@ -30,21 +31,23 @@ improve: 🚀 Improve the puzzle
 gap: Cards in total
 construction:
   - [
+      "Draw the squares",
+      "Put the zero of the ruler at the corner of the paper. Make marks every 5 cm along the top and bottom edges: 5, 10, 15 and 20. Join them with lines. On both side edges, mark 5, 10, 15, 20 and 25 from the top corner and join those too. A spare strip is left on the right and at the bottom. Can you see four columns and five rows?",
+    ]
+  - [
       "Cut out the cards",
-      "📏 Draw four columns and five rows of 5 cm on the A4 sheet. A spare strip is left at the bottom. ✂️ Cut out the squares along the lines. 🧑 An adult supervises the scissors. Are there twenty, each 5 cm across?",
+      "🧑 An adult stays nearby. ✂️ Cut off both spare strips. Cut the paper along the upright lines into four long bands. Cut five squares from each band. Do you have twenty cards?",
     ]
   - [
-      "Fill the envelopes",
-      "Your friend turns away. Put 2 to 6 cards in the first envelope. Put the same number in the second and third. Close the flaps. 🧑 Alone? An adult fills the envelopes. Are all three equally bulged? 💡 Unsure the piles match? Deal one card to each envelope in turn. Two copies of the template give you all the cards.",
+      "Deal into the envelopes",
+      "Your friend does not look. Put one card in the first envelope, one in the second and one in the third. That is one round. Choose how many rounds to deal: 2 to 6. Every envelope then holds the same number. Playing without a friend? 🧑 An adult secretly fills the envelopes.",
     ]
+checks:
+  - ["The envelopes do not match", "Empty them and deal the cards again, one to each envelope in turn."]
   - [
-      "Add the loose cards",
-      "Stand the envelopes in a row, flaps towards you. Put two cards in front of them. Count the cards inside the envelopes and the two outside. Put the rest away out of the game. Write the number in the Total column.",
-    ]
-  - [
-      "Say the total",
-      "Turn to your friend. Say only the total. Your friend writes a guess for one envelope. Only then open the envelope. Was the guess right?",
+      "The total is wrong",
+      "Open the envelopes and count all the cards again. Remember the two loose ones. Then start a new game.",
     ]
 craft_link: Template
 craft_title: Ten cards per copy
-craft_hint: "Print twice. With an adult watching, cut out the large squares. Keep the envelope strip. Write the total after the equals sign. Guess first. Then add the three counts and the two loose cards. Does the total match?"
+craft_hint: "Print twice. An adult stays nearby. Cut out only the large squares with a circle. Keep the envelope picture for one game. Write the total after the equals sign. Open the envelopes and write each count below. Does the sum match with the two loose cards?"

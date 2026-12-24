@@ -1,20 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="245" viewBox="0 0 480 245">
-  <!-- One centimetre is 40 units on the paper. The near left corner of the cord is the start. -->
-  <g transform="matrix(1 0 -.2 .69 71 9)" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" stroke-linecap="round" stroke-linejoin="round">
+  <title>A pen of three rows of five squares</title>
+  <g transform="matrix(1 0 -.2 .54 71 28)">
     <rect x="3" y="6" width="400" height="320" rx="3" fill="#AAC9CF"/>
-    <rect width="400" height="320" rx="3" fill="#FFFAEF" stroke="#153449" stroke-width="3"/>
-    <rect x="80" y="120" width="200" height="120" fill="#D9F0E7"/>
-    <path d="M40 40H360V280H40ZM40 80H360M40 120H360M40 160H360M40 200H360M40 240H360M80 40V280M120 40V280M160 40V280M200 40V280M240 40V280M280 40V280M320 40V280" fill="none" stroke="#67899C" stroke-width="1.8"/>
-    <g fill="none">
-      <rect x="82" y="124" width="200" height="120" rx="4" stroke="#8F7F68" stroke-opacity=".48" stroke-width="10"/>
-      <rect x="80" y="120" width="200" height="120" rx="4" stroke="#8F3116" stroke-width="10"/>
-      <rect x="80" y="119" width="200" height="120" rx="4" stroke="#EC5C18" stroke-width="7"/>
-      <rect x="80" y="118" width="200" height="120" rx="4" stroke="#FFBE73" stroke-width="3" stroke-dasharray="4 5"/>
-    </g>
-    <path d="M80 240V230M80 240H90" fill="none" stroke="#8F3116" stroke-width="9"/>
-    <path d="M80 240V230M80 240H90" fill="none" stroke="#FF8E37" stroke-width="6"/>
-    <path d="M78 237L83 243" stroke="#8F3116" stroke-width="2.5"/>
-    <path d="M240 40V12M280 40V12M240 22H280M248 17L240 22L248 27M272 17L280 22L272 27" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
+    <rect x="0" y="0" width="400" height="320" rx="3" fill="#FFFAEF" stroke="#153449" stroke-width="3"/>
+    <rect x="40" y="160" width="200" height="120" rx="0" fill="#D9F0E7"/>
+    <path d="M40 0V320M80 0V320M120 0V320M160 0V320M200 0V320M240 0V320M280 0V320M320 0V320M360 0V320M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M0 240H400M0 280H400" fill="none" stroke="#67899C" stroke-width="1.8"/>
+    <path d="M40 280H240V160H40V280" fill="none" stroke="#9C2F22" stroke-width="11"/>
+    <path d="M40 280H240V160H40V280" fill="none" stroke="#EE7A2B" stroke-width="7"/>
+    <rect x="18" y="270" width="32" height="32" rx="2" fill="#F7CE46" stroke="#8A5A12" stroke-width="2.5"/>
+    <rect x="230" y="270" width="32" height="32" rx="2" fill="#F7CE46" stroke="#8A5A12" stroke-width="2.5"/>
+    <rect x="230" y="138" width="32" height="32" rx="2" fill="#F7CE46" stroke="#8A5A12" stroke-width="2.5"/>
+    <rect x="18" y="138" width="32" height="32" rx="2" fill="#F7CE46" stroke="#8A5A12" stroke-width="2.5"/>
   </g>
-  <text x="357" y="32" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">1 cm</text>
+  <g data-role="dimension">
+    <path d="M311 18L351 18M311 12L311 24M351 12L351 24" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="400" y="21" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">1 cm</text>
+  </g>
 </svg>

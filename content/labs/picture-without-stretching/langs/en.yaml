@@ -1,24 +1,48 @@
 title: A picture without stretching
-question: 🔮 Predict – Double the width. What height keeps the ball round?
+question: 🔮 Predict – You double a photo’s width. What height keeps its ball round?
 materials:
-  - item: 📄 1 sheet of A4 paper
-    detail: plain or squared
+  - item: 📄 1 sheet of 5 mm squared A4 paper
+    detail: (or plain)
 tools:
   - item: ✏️ Pencil
-  - item: 📏 Ruler
+  - item: 📏 20 cm ruler
 steps:
-  - At a table, draw three grids down the page. Each has 6 columns and 4 rows. Cell sizes (width × height) are 1 × 1, 2 × 1 and 2 × 2 cm.
-  - Copy the six dots, ball and sloping line onto the first grid.
-  - Choose a grid for a round-ball poster. Count across and down from the top left to copy each dot onto both grids. Draw the ball through four dots. Join the other two with a ruler.
-  - ✅ Note each ball’s width and height. Check your guess. Measure 2 cm right from each line’s left end. How many centimetres does each line rise?
+  - Draw three grids of 6 columns and 4 rows. Cells are 1 × 1, 2 × 1 and 2 × 2 cm (width × height).
+  - Mark the six dots from the opening picture in the first grid. Draw the ball, then rule the sloping line.
+  - Which larger grid gives a round ball? Mark it with a star. Copy the dots into both. Count the same cells from the top left corner. Draw the ball and line.
+  - ✅ Measure and note each ball’s width and height. Was your guess right? Compare the lines’ slopes.
 rows: [Cell (cm), Width (cm), Height (cm)]
 variants: ["1 × 1", "2 × 1", "2 × 2"]
-reason: Wider cells stretch the ball sideways. Double both dimensions to keep the ball round and the slope unchanged. Try it with a photo.
-help: Help count from the corner if needed.
+reason: A wider cell moves the dots apart only sideways, so the ball stretches. Double width and height and all lengths double. The ball stays round and the slope the same. Enlarge photos this way too.
+help: Show how to count from the corner if the child gets lost in the grid.
+construction:
+  - [
+      "Draw the first grid",
+      "Draw a rectangle 6 cm wide and 4 cm high. Make a mark every 1 cm along its edges. Join opposite marks with a ruler. Two squares of the paper make 1 cm.",
+    ]
+  - [
+      "Add two larger grids",
+      "The second grid is 12 cm wide and 4 cm high. The third is 12 cm wide and 8 cm high. Leave 2 cm between grids. Compare the cells with the picture.",
+    ]
+  - [
+      "Draw the ball and the line",
+      "Mark six dots where lines cross. Join the ball’s four dots with a curve. Lay the ruler along the other two and draw the sloping line.",
+    ]
+  - [
+      "Copy the dots",
+      "Start in the top left corner. The ball’s left dot is 1 cell right and 2 down. Count the same way in the larger grid. Copy all six dots like this.",
+    ]
+checks:
+  - [
+      "The ball has a beak",
+      "One dot is out of place. Count its cells again from the corner. Mend the dot and the ball.",
+    ]
+  - ["The ball has corners", "Straight lines join the dots. Draw bulging curves between them."]
 challenges:
-  - Show the poster with the roundest ball.
-  - Find the difference in cm between the middle ball’s width and height.
-  - Guess the rise over 2 cm. Copy the same dots into a 1 × 2 cm grid. Measure the rise.
+  child: By how many cm do the ball’s width and height differ in the middle and bottom grids?
+  teen: Go 2 cm right from the line’s left end. How many cm does it rise? Guess, then draw 1 × 2 cm cells on the back and measure.
+easier: Copy only the ball into 1 × 1 and 2 × 1 cm cells. What happened to it?
+next: You can enlarge a picture evenly. Now try shrinking whole planets evenly.
 how: 🛠️ Copy the picture
 why: 💡 See why shapes change
 test: 🧪 Measure the ball

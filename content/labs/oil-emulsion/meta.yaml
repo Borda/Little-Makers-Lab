@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: oil-emulsion
 views:
-  preview: { position: [-2, -38, 21], target: [1, -0.5, 2.8], scale: 28, size: [1440, 880] }
-  lab: { position: [-1, -40, 15], target: [1, -0.7, 2.8], scale: 29, size: [1440, 520] }
+  preview: { position: [2, -48, 27], target: [0, -0.4, 3], scale: 33, size: [1440, 880] }
+  lab: { position: [2, -50, 24], target: [0, -0.4, 3.2], scale: 35, size: [1440, 680] }
 minutes: 20
 age: 7–12
+next: paprika-colour
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 80 / 20 ml
+caption: 100 ml + 2×
 comparison: drawings/separation.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -5,47 +5,62 @@ materials:
     detail: 1 × 1 cm, samolepicí
     alternative: plsť a oboustranná páska
   - item: 📦 Kartonový proužek a 🟨 papírová páska
-    detail: 5 × 1,5 cm
+    detail: 5 cm × 15 mm
   - item: 📦 Pevný karton na rampu
     detail: 30 × 15 cm
 tools:
-  - item: 🛒 Auto s odkrytými koly
+  - item: 🚗 Auto s odkrytými koly
     detail: plochá záď těsně nad kolem
-  - item: 📚 Kniha a 📏 metr
-    detail: výška knihy 3 cm
-  - item: ✂️ Nůžky
+    alternative: auto ze stavebnice
+  - item: 📚 Kniha 3 cm, 📏 metr
+  - item: ✂️ Nůžky a ✏️ tužka
 steps:
-  - 🧑 Přilep plsť na konec proužku. Druhý konec přichyť páskou k zádi, plstí nahoru nad kolem. Kolo se volně točí.
-  - "Podepři rampu knihou. Označ start a pusť auto bez strčení. Vyber jméno zkušební dráhy."
-  - Odlep proužek, obrať ho a přichyť na stejné místo, aby plsť lehce drhla o kolo. Pusť auto ze stejného startu. Pak zopakuj jízdu s plstí nahoře.
-  - ✅ Po každé jízdě měř od paty rampy k předním kolům. Když auto nesjede, zapiš „na rampě“.
+  - Nalep plsť na konec proužku. Druhý konec přilep 🟨 na záď auta, plstí nahoru nad kolem. Točí se kolo volně?
+  - 🧑 Dospělý přilepí rampu ke 📚 knize. ✏️ Nakresli start. Tipni dojezd a pusť auto. Nestrkej do něj.
+  - 📏 Změř od paty rampy k předním kolům. Zůstalo auto na rampě? Zapiš to.
+  - Odlep proužek. Přilep ho na stejné místo plstí dolů, aby se lehce dotkla kola. Tipni, jeď a měř. ✅ Nakonec jeď zase s plstí nahoře.
 rows: [Plsť, Můj tip, Dojezd (cm)]
 variants: [Nahoře, Na kole, Zase nahoře]
-reason: Plsť se tře o kolo a brzdí jeho otáčení, a tak auto zastaví blíž. Stejně brzdí špalíky na kole.
-help: Pomozte přichytit rampu na hladké podlaze. Uvolněte dráhu. Když se páska uvolní, zastavte.
+reason: Plsť se tře o kolo a brzdí jeho otáčení, a tak auto zastaví dřív. Vyšel ti tip? Podobně se na jízdním kole třou špalíky o ráfek. Najdeš je?
+help: Ustřihněte rampu a přilepte ji na hladké podlaze. Uvolněte dráhu. Když se páska uvolní, zastavte.
 challenges:
-  - "Ukaž, kde auto zaparkuje."
-  - "Porovnej dojezdy s plstí nahoře."
-  - "Plsť nahoře. Tipni a změř dojezd na koberci."
+  child: Označ 🟨 rohy parkoviště 15 × 10 cm. Odkud do něj auto dojede?
+  teen: Zakryj plsť na kole papírovou páskou. Tipni nový dojezd a změř ho.
+easier: Mladší pomocník pokaždé položí tužku tam, kde auto zastavilo.
+next: Tady brzdila plsť. Jak zastaví odrážedlo tvoje boty?
 how: 🛠️ Připrav brzdu
 why: 💡 Pochop tření
 test: 🧪 Změř dojezd
 improve: 🚀 Vylepši pokus
-gap: Výška rampy
+gap: Čtvereček plsti
 construction:
   - [
-      "Vyrob brzdný proužek",
-      "Vystřihni karton 5 × 1,5 cm a čtvereček plsti 1 × 1 cm. 🧑 S dospělým nalep plsť na jeden konec. Na druhém konci si nech místo pro odlepovací pásku.",
+      "Vyrob brzdu",
+      "Vystřihni proužek kartonu 5 cm × 15 mm a čtvereček plsti 1 × 1 cm. Nalep plsť až ke kraji proužku. Druhý konec nech prázdný.",
     ]
   - [
-      "Přichyť ho nad kolo",
-      "Polož proužek napříč na záď, plstí nahoru přes střed odkrytého kola. Druhý konec přelep páskou. Označ polohu pásky a zatoč kolem, jestli o karton nedrhne.",
+      "Přilep ji na záď",
+      "Polož proužek napříč přes záď auta. Plsť kouká nahoru a leží nad středem kola. Prázdný konec přilep páskou. Podél pásky udělej tužkou značku.",
     ]
   - [
-      "Zkontroluj obě polohy",
-      "Odlep proužek a obrať ho. Na stejné místo ho přichyť plstí dolů. Plsť má kolo lehce přibrzdit, a přitom ho nechat otočit. Před prvním pokusem vrať plsť nahoru.",
+      "Roztoč kolo",
+      "Zvedni záď auta a roztoč prstem kolo. Mezi kolem a proužkem je malá mezera. Točí se kolo volně? Když drhne, posuň proužek.",
     ]
   - [
-      "Upevni rampu",
-      "Na volné hladké podlaze zvedni konec kartonu 30 × 15 cm knihou vysokou 3 cm. 🧑 S dospělým rampu přichyť páskou. U horního konce vyznač startovní čáru.",
+      "Postav rampu",
+      "🧑 Dospělý opře karton na volné hladké podlaze o knihu vysokou 3 cm. Nahoře i dole ho přilepí páskou. Ty nakresli start 12 cm od horního kraje. Na něj vždy postav přední kola. Tipni si, pusť auto a nestrkej.",
+    ]
+  - [
+      "Změř dojezd",
+      "Počkej, až auto samo zastaví. Polož metr na podlahu, nulu k patě rampy. Odečti, kam dojela přední kola. Zapiš centimetry do tabulky.",
+    ]
+  - [
+      "Překlop brzdu",
+      "Odlep pásku a zvedni proužek. Překlop ho tak, aby plsť zůstala nad kolem, ale koukala dolů. Přilep ho ke značce. Plsť se kola lehce dotýká. Jde kolem ještě otočit? Tipni si, jeď a měř. Potřetí dej plsť zase nahoru.",
+    ]
+checks:
+  - ["Plsť na kolo nedosáhne", "Ohni konec s plstí kousek dolů, až se kola lehce dotkne. Pak jeď znovu."]
+  - [
+      "Auto stojí na startu",
+      "Plsť tlačí moc. Podlož proužek na zádi kouskem kartonu, až jde kolem otočit. Pak jeď znovu.",
     ]

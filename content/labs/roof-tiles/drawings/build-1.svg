@@ -1,12 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="396" height="216" rx="14" fill="#f3f8fa"/>
-<path d="M23 104h56v96H23Z" fill="#ffd05d" stroke="#153449" stroke-width="2.5" />
-<path d="M23 104l66 -65h56l-66 65Z" fill="#ffe8a6" stroke="#153449" stroke-width="2.5" />
-<path d="M79 104l66 -65v95l-66 66Z" fill="#ce8536" stroke="#153449" stroke-width="2.5" />
-<path d="M28 103L118 19 382 98 292 182Z" fill="#6cc6bd" stroke="#153449" stroke-width="2.5" />
-<path d="M28 103V90L118 6V19ZM118 19V6L382 85V98Z" fill="#318789" stroke="#153449" stroke-width="2.5" />
-<path d="M28 103V90L292 169V182ZM292 182V169L382 85V98Z" fill="#166764" stroke="#153449" stroke-width="2.5" />
-<path d="M87 104h14m-7 0V200m-7 0h14" fill="none" stroke="#165fa2" stroke-width="2.5" />
-<text x="144" y="188" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" text-anchor="middle" fill="#165fa2">6 cm</text>
-<path d="M13 57L38 78m-13.7 -2.4L38 78l-4.7 -13.1" fill="none" stroke="#165fa2" stroke-width="4.5" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>One short end of the tray rests on the block</title>
+  <path d="M137.4 167.4L165.6 88.8L165.6 40.8L137.4 119.3Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M96.7 113.3L137.4 119.3L165.6 40.8L124.9 34.8Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M96.7 161.3L137.4 167.4L137.4 119.3L96.7 113.3Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M115.4 119.3L329.0 203.8L364.3 105.7L150.6 21.2Z" fill="#8FD6CD" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M149.7 23.8L363.3 108.3L366.4 101.1L152.7 16.6Z" fill="#2E968B" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M152.7 16.6L366.4 101.1L367.3 98.5L153.7 14.0Z" fill="#B5EBE3" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M119.3 120.9L154.5 22.7L157.6 15.5L122.3 113.7Z" fill="#2E968B" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M118.4 112.1L122.3 113.7L157.6 15.5L153.7 14.0Z" fill="#B5EBE3" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M328.2 195.1L332.1 196.7L367.3 98.5L363.4 97.0Z" fill="#B5EBE3" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M114.5 121.5L328.1 206.0L332.1 196.7L118.4 112.1Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M118.4 112.1L332.1 196.7L333.0 194.0L119.4 109.5Z" fill="#B5EBE3" stroke="#0B5A55" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M82.69 161.3L82.69 113.3M76.69 161.3L88.69 161.3M76.69 113.3L88.69 113.3" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="34" y="152.731" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">6 cm</text>
+  </g>
 </svg>

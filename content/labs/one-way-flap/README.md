@@ -2,9 +2,11 @@
 
 ## 🧪 Family trial
 
-Cover a 4 × 4 cm opening in a 12 × 12 cm piece of card with a centred 6 × 6 cm paper square. Tape only the top edge. Keep the same child, valve, upright position and 5 cm distance across three paired trials. Turn the card side to side, keeping the hinge on top. Aim each gentle puff at the centre, wait for the flap to settle and ask a side-on observer to call whether the lower edge lifted.
+The child cuts a 12 × 12 cm square of card and a 6 × 6 cm paper square, then draws a centred 4 × 4 cm opening for an adult to cut out. The child covers the opening with the paper and tapes only the top edge with 7 cm of tape. Keep the same child, card, upright position and 5 cm distance across three paired trials. Start with the paper facing the child. Turn the card like a page, with the tape still at the top. Aim each gentle puff at the middle, wait for the paper to settle and ask an observer at the side to call whether the lower edge lifted. A child working alone can look into the hole after the turn.
 
-Work indoors away from draughts. An adult cuts the closed opening and observes from the side. Stop if the flap comes loose or the child feels dizzy.
+The first challenge compares puffs from 5, 10 and 15 cm. The second swaps in an 8 × 8 cm paper square. A younger helper can be the observer.
+
+Work indoors away from draughts. An adult cuts the opening. Pause between puffs. Stop if the paper comes loose or the child feels dizzy. Troubleshooting covers paper that stands away from the card and tape that holds more than the top edge.
 
 The [U.S. Department of Energy mechanical science handbook, drawing 22](https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1018-93_VOL2.pdf#page=55) illustrates how forward flow pushes an upper-hinged check valve open and reverse flow seats it. The taped paper and card show that principle with breath. The card can leak air around its edges, and breath strength is approximate. Test for visible lift only.
 
@@ -24,6 +26,7 @@ Use a flat section of a clean cereal box, scrap copy paper and a short strip of 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Paper curtains*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *One-way flap* and revise the trial heading.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Cite the ventilation guide and damper manual for the bathroom fan example.

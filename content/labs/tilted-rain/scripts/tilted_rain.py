@@ -1,10 +1,10 @@
-"""Assemble three practice radar maps and check their revealed town sequence.
+"""Lay out three practice rain maps with a paper cloud and check which town each cloud covers.
 
-Purpose: Model a desk exercise where a sheet hides the third of three matching maps.
-Scope: Read centimetres from the geometry configured for this lab. Use the same town pattern and band dimensions on each map.
+Purpose: Model a desk exercise where one rain map lies face up and two later maps lie face down.
+Scope: Read centimetres from the geometry configured for this lab. Use the same towns and cloud size on each map.
 Usage: Run make model tilted-rain to check the placement or make render tilted-rain to open the model in the shared studio.
-Outputs: Add the model maps, town signs, precipitation bands and concealing sheet to the studio and print the map checks.
-Failure: Raise ValueError if the cover cannot conceal the third frame or the frames do not meet the one-town rule.
+Outputs: Add the first map, the two blank backs and the loose cloud to the studio and print the map checks.
+Failure: Raise ValueError if a cloud leaves its map, covers another town or moves by an unequal step.
 Used by: The checked Blender model and the illustrated Czech and English lab openings.
 """
 
@@ -12,55 +12,89 @@ import bpy
 from studio import box, dimensions, light, material
 
 
-def assemble() -> None:
-    """Check that each band covers only the intended town and hide the final map."""
-    data = dimensions()
+def cloud(name: str, x: float, y: float, z: float, radii: list[float], surface: bpy.types.Material) -> None:
+    """Add one flat oval cloud with its middle at the given place."""
+    bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=1, depth=1, location=(x, y, z))
+    item = bpy.context.object
+    item.name = name
+    item.scale = (*radii, 0.03)
+    item.data.materials.append(surface)
+
+
+def write(body: str, x: float, y: float, z: float, ink: bpy.types.Material) -> None:
+    """Add flat lettering centred on the given place."""
+    bpy.ops.object.text_add(location=(x, y, z))
+    sign = bpy.context.object
+    sign.data.body = body
+    sign.data.size = 1.15
+    sign.data.align_x = "CENTER"
+    sign.data.align_y = "CENTER"
+    sign.data.materials.append(ink)
+
+
+def covered(towns: list[list[float]], centre: list[float], radii: list[float]) -> list[int]:
+    """List the towns under a cloud."""
+    return [
+        i for i, (x, y) in enumerate(towns) if ((x - centre[0]) / radii[0]) ** 2 + ((y - centre[1]) / radii[1]) ** 2 < 1
+    ]
+
+
+def check(data: dict) -> None:
+    """Check the town under each cloud, the equal steps and the half step."""
     width, height = data["frame_size"]
-    gap = data["frame_gap"]
+    radii, centres, towns = data["band_radius"], data["band_centres"], data["towns"]
+    for index, centre in enumerate(centres):
+        if covered(towns, centre, radii) != [index]:
+            raise ValueError("Each cloud must cover just its own town")
+        if abs(centre[0]) + radii[0] >= width / 2 or abs(centre[1]) + radii[1] >= height / 2:
+            raise ValueError("Each cloud must lie on the map")
+        print(f"Map {index + 1}: cloud centre {centre} cm; town {data['town_names'][index]} under the cloud.")
+    first, second, third = centres
+    if any(abs((b - a) - (c - b)) > 1e-6 for a, b, c in zip(first, second, third, strict=True)):
+        raise ValueError("Both steps must have the same length and direction")
+    half = [(b + c) / 2 for b, c in zip(second, third, strict=True)]
+    if covered(towns, half, radii) != [3]:
+        raise ValueError("Half a step must bring the cloud over the fourth town only")
+
+
+def assemble() -> None:
+    """Check the maps, then lay out the face-up map, the pile of backs and the loose cloud."""
+    data = dimensions()
+    check(data)
+    width, height = data["frame_size"]
     radii = data["band_radius"]
-    cover_w, cover_h = data["cover_size"]
-    if not width < cover_w < width + gap or cover_h <= height:
-        raise ValueError("The sheet must hide the last map and clear the previous map")
 
-    paper = material("Sage paper", (0.50, 0.66, 0.44), (8, 8, 8), 0.008)
-    river = material("Pale blue river", (0.20, 0.49, 0.68), (8, 8, 8), 0.005)
-    rain = material("Blue rain band", (0.025, 0.31, 0.66), (8, 8, 8), 0.008)
-    dark = material("Town ink", (0.043, 0.057, 0.078), (8, 8, 8), 0)
-    white = material("Blank covering paper", (0.89, 0.87, 0.79), (8, 8, 8), 0.005)
-    table = material("Warm desk", (0.43, 0.20, 0.085), (0.8, 9, 8), 0.018)
+    paper = material("Pale green map", (0.62, 0.74, 0.50), (8, 8, 8), 0.004)
+    river = material("Pale blue river", (0.20, 0.49, 0.68), (8, 8, 8), 0.004)
+    rain = material("Blue cloud", (0.24, 0.55, 0.82), (8, 8, 8), 0.004)
+    dark = material("Town ink", (0.02, 0.03, 0.05), (8, 8, 8), 0)
+    white = material("Blank paper back", (0.89, 0.88, 0.84), (8, 8, 8), 0.004)
+    table = material("Light desk", (0.62, 0.42, 0.24), (0.8, 9, 8), 0.018)
 
-    for index, centre in enumerate(data["band_centres"]):
-        offset = (index - 1) * (width + gap)
-        enclosed = [
-            i for i, (x, y) in enumerate(data["towns"]) if ((x - centre) / radii[0]) ** 2 + (y / radii[1]) ** 2 < 1
-        ]
-        if enclosed != [index] or abs(centre) + radii[0] >= width / 2 or radii[1] >= height / 2:
-            raise ValueError("Each band must lie on the map and cover just its target town")
-        frame = box("Map card", (offset, 0, 0.08), (width, height, 0.16), paper, 0.04)
-        if abs(frame.dimensions.x - width) > 0.01:
-            raise ValueError("The map mesh must match its configured width")
-        for a, b in ((-3.1, 0.5), (-2.3, 1.4), (-1.6, 2.5), (1.3, 3.5), (2.5, 4.1)):
-            road = box("River segment", (offset + a, b - 3.4, 0.17), (1.65, 0.16, 0.02), river, 0.01)
-            road.rotation_euler.z = 0.78
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=12, location=(offset + centre, 0, 0.18))
-        band = bpy.context.object
-        band.name = "Rain band"
-        band.scale = (*radii, 0.07)
-        band.data.materials.append(rain)
-        for town, (x, y) in zip("ABCD", data["towns"], strict=True):
-            bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.16, depth=0.04, location=(offset + x, y, 0.28))
-            bpy.context.object.data.materials.append(dark)
-            bpy.ops.object.text_add(location=(offset + x + 0.25, y + 0.10, 0.28))
-            sign = bpy.context.object
-            sign.data.body = town
-            sign.data.size = 1.0
-            sign.data.materials.append(dark)
-        print(f"Map {index + 1}: band centre {centre:g} cm; town {'ABCD'[enclosed[0]]} under band.")
+    left = -(width + data["frame_gap"] + data["pile_shift"][0]) / 2
+    right = left + width + data["frame_gap"]
+    frame = box("First map", (left, 0, 0.04), (width, height, 0.06), paper, 0.02)
+    if abs(frame.dimensions.x - width) > 0.01:
+        raise ValueError("The map mesh must match its configured width")
+    for x, y, angle in ((0.2, -3.0, 0.45), (1.6, -2.7, 0.05), (3.0, -2.55, 0.15), (4.2, -2.4, 0.05)):
+        bend = box("River segment", (left + x, y, 0.08), (1.55, 0.26, 0.02), river, 0.01)
+        bend.rotation_euler.z = angle
+    centre = data["band_centres"][0]
+    cloud("Printed cloud", left + centre[0], centre[1], 0.09, radii, rain)
+    for index, (x, y) in enumerate(data["towns"]):
+        bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.17, depth=0.03, location=(left + x, y, 0.13))
+        bpy.context.object.data.materials.append(dark)
+        below = index == 3
+        write(data["town_names"][index], left + x + (0 if below else 0.75), y - (0.75 if below else 0), 0.14, dark)
+    write("14:00", left - 3.2, -2.75, 0.10, dark)
 
-    cover = box("Covering sheet", (width + gap, 0, 0.38), (cover_w, cover_h, 0.13), white, 0.035)
-    if cover.location.z - cover.dimensions.z / 2 <= 0.30:
-        raise ValueError("The hiding paper must clear the markings")
-    print(f"Frame {width:g} × {height:g} cm; hiding sheet overlaps {0.5 * (cover_w - width):.2f} cm on both sides.")
+    shift_x, shift_y = data["pile_shift"]
+    box("Last map, face down", (right + shift_x, shift_y, 0.04), (width, height, 0.06), white, 0.02)
+    write("14:20", right + shift_x, shift_y - 2.7, 0.09, dark)
+    box("Second map, face down", (right, 0, 0.12), (width, height, 0.06), white, 0.02)
+    write("14:10", right, -2.7, 0.17, dark)
+    cloud("Paper cloud", left, -5, 0.04, radii, rain)
+
     box("Desk", (0, 0, -0.5), (250, 250, 1), table, 0)
     light((-20, -14, 33), (0, 0, 0), 11000, 25)
     light((17, 15, 30), (0, 0, 0), 7600, 20)

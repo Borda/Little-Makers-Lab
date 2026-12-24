@@ -1,30 +1,31 @@
 title: Sklápěčka z krabičky
-question: 🔮 Odhadni – Jak vysoko zvedneš korbu, než se guma rozjede?
+question: 🔮 Odhadni – Guma, mince, nebo tvůj náklad. Co se v korbě udrží nejdéle?
 materials:
   - item: 📦 Krabička na podvozek
     detail: asi 20 × 8 × 4 cm
-  - item: 📦 Krabička na korbu
-    detail: dno asi 15 × 8 cm
-  - item: 📦 Krabička na kabinu
-    detail: asi 4 × 7 × 3 cm
-  - item: 🟨 Páska, lepidlo a karton na kola
+  - item: 📦 Nízká krabička na korbu
+    detail: asi 15 × 8 cm
+  - item: 📄 Šablona na tvrdším papíru
+  - item: 🟨 Páska, 📦 tenký karton
 tools:
-  - item: 🧽 Plochá guma na gumování
-  - item: ✂️ Nůžky a 📏 pravítko
-  - item: ✏️ Tužka a fix
+  - item: 🩹 Plochá guma na gumování
+  - item: 🪙 Mince a plochý náklad podle tebe
+  - item: ✂️ Nůžky a lepidlo
+  - item: 📏 Pravítko a 🖊️ fix
 steps:
-  - 🧑 Slep kabinu a kola s podvozkem. Otevři korbu vzadu a přilep ji páskou jako pant.
-  - Polož gumu naplocho doprostřed korby a obkresli ji.
-  - 🧑 Zvedej pomalu konec korby u kabiny. Při skluzu odečti výšku přední hrany dna od stolu. Bez skluzu zapiš nejvyšší výšku a „bez skluzu“.
-  - ✅ Sklop korbu. Vrať gumu na značku stejnou stranou dolů. Opakuj dvakrát.
-rows: [Pokus, Můj tip, Výška (cm)]
-variants: [První, Druhý, Třetí]
-reason: Při větším sklonu táhne tíha gumu silněji dolů po korbě. Guma klouzne, až tření nestačí.
-help: Odstřihněte zadní stěnu korby. Přidržte podvozek i svislé pravítko. Když se pant odlepí, zastavte.
+  - 🧑 Dospělý odstřihne zadní stěnu korby. Vystřihni díly ze šablony. Slož kabinu a přilep ji i kola na podvozek.
+  - Přilep korbu páskou k zadní hraně podvozku. Přes dno nakresli čáru 5 cm od otevřeného konce. Zapiš své tipy.
+  - Polož gumu k čáře. Jednou rukou drž kabinu, druhou pomalu zvedej předek korby. Náklad se hnul? Stop!
+  - Drž korbu. Volnou rukou k ní postav výškoměr. ✅ Zapiš výšku spodní hrany. Zkus další náklady.
+rows: [Náklad, Můj tip (cm), Výška (cm)]
+variants: [Guma, Mince, Můj náklad]
+reason: Čím strmější je korba, tím víc táhne tíha náklad po dně. Tření ho drží, dokud stačí. Vyšel ti tip? Co brzdí na skluzavce tebe?
+help: Odstřihněte krátkou stěnu korby až ke dnu. Ostré rohy přelepte. Mince držte dál od malých dětí.
 challenges:
-  - "Ohlas pohyb nákladu."
-  - "Porovnej výšky při skluzu v cm."
-  - "Vylož korbu papírem. Tipni a změř výšku skluzu."
+  child: Dej mezi dvě mince stočenou pásku. Rozjedou se výš, níž, nebo stejně?
+  teen: Přilep do korby papír. Tipni a změř, v jaké výšce se teď hne guma.
+easier: Mladší pomocník nakládá k čáře. Při prvním pohybu volá „jede!“
+next: Náklad vyjel z korby. Kdy se překlopí celá dodávka?
 how: 🛠️ Postav sklápěčku
 why: 💡 Pochop sklápění
 test: "🧪 Hlídej vykládku"
@@ -33,20 +34,35 @@ gap: Délka dna korby
 construction:
   - [
       "Otevři korbu",
-      "Vyber krabičku se dnem asi 15 × 8 cm. 🧑 Dospělý odstřihne jednu krátkou stěnu až ke dnu. Zkontroluj, že na okraji nezbyl schůdek.",
+      "🧑 Dospělý odstřihne nízké krabičce bez víka jednu krátkou stěnu až ke dnu. Přejeď prstem po dně k otevřenému konci. Nesmí tam zbýt schůdek.",
     ]
   - [
-      "Postav kabinu a kola",
-      "Přilep kabinu (4 × 7 × 3 cm) nahoru k přední hraně. Rozměr 4 cm patří podél podvozku. Nakresli čelní a boční okna. Podle šablony nebo kulatého vzoru vystřihni čtyři kola o průměru 3 cm. Přilep dvě na každou stranu, nad spodní hranu.",
+      "Slož kabinu",
+      "Vystřihni kabinu po plné čáře. Ohni ji po všech čárkách, okna ven. Zelené chlopně natři lepidlem a přilep je zevnitř na boky. Spodek zůstane otevřený. Do oken můžeš nakreslit řidiče.",
+    ]
+  - [
+      "Osaď podvozek",
+      "Kola a výškoměr nalep na tenký karton a vystřihni. Podvozek je zavřená krabička. Postav kabinu k jeho přední hraně, světla ven. Přilep ji dole páskou z obou stran. Na každý bok přilep dvě kola. Nesmějí koukat pod podvozek.",
     ]
   - [
       "Přilep pant",
-      "Polož korbu otevřeným koncem k zadní hraně podvozku. Přilep pásku uvnitř korby na dno a přehni ji přes zadní hranu dolů na podvozek. Zvedni konec prázdné korby u kabiny. Drží pant a míjí korba kabinu?",
+      "Srovnej otevřený konec korby se zadní hranou podvozku. Páska začíná uvnitř na dně korby. Ohni ji přes hranu dolů a přitlač. Zvedni přední konec. Drží korba vzadu po celé šířce?",
     ]
   - [
-      "Nalož sklápěčku",
-      "Polož gumu naplocho doprostřed dna a obkresli ji. 🧑 Na volném stole dospělý přidrží podvozek i svislé pravítko vedle přední hrany dna korby. Nula patří ke stolu. Můžeš použít i stupnici ze šablony. 💡 Papírovou výstelku přichyť za kraje mimo dráhu gumy. Zvedej jako předtím.",
+      "Nakresli start",
+      "Odměř na dně 5 cm od otevřeného konce. Udělej značku u obou boků. Spoj je čarou podle pravítka. Za ní budou začínat všechny náklady.",
     ]
+  - [
+      "Zvedej korbu",
+      "Postav sklápěčku na stůl. Za korbou nech volné místo. Polož gumu naplocho za čáru, doprostřed. Jednou rukou drž kabinu. Druhou chyť přední stěnu korby a pomalu zvedej. Sleduj čáru.",
+    ]
+  - [
+      "Změř výšku",
+      "Náklad se hnul? Zastav ruku a dál korbu drž. Pusť kabinu a postav výškoměr nulou na stůl k přednímu rohu korby. Kolik cm je u spodní hrany dna? 💡 Korba je vysoko a náklad pořád drží? Přilož výškoměr. Na 16 cm přestaň a zapiš „drží“.",
+    ]
+checks:
+  - ["Korba sjela z podvozku", "Přestaň zvedat. Srovnej hrany a dej novou pásku přes celou šířku."]
+  - ["Náklad se opřel o bok", "Vrať ho doprostřed, rovně k čáře. Zvedej znovu a pomaleji."]
 craft_title: Díly sklápěčky a výškoměr
 craft_link: Šablona
-craft_hint: Přenes kola a zkontroluj půdorys kabiny. Proužek přilož k pravítku nulou dolů (cm). Pro další jízdu zastřihni velký obdélník podle dna korby a přenes obrys gumy.
+craft_hint: Stříhej po plných čarách, ohýbej po čárkách. Kola a výškoměr nalep na tenký karton. Čísla na výškoměru jsou centimetry. Čtverec nech být, slouží jen ke kontrole tisku.

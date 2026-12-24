@@ -1,6 +1,8 @@
-# Centimetres. Each invented sample has the same drawing area.
-sheet: [29.7, 21, 0.02]
-sample: [7.6, 6]
-spacing: 8.5
-ridge_count: 5
-overlay: [8, 6.4, 0.008]
+# Centimetres. The sheet is one printed A4 page and the pattern lines are the ones in craft.svg.
+sheet: [21, 29.7, 0.02]
+frame: [8, 6.6]
+check_square: 5
+line_gap: 0.4
+overlay: [21, 29.7, 0.008]
+ruler: [3, 20, 0.2]
+pencil: [0.8, 17.5]

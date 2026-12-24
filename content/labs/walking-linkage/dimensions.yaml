@@ -1,12 +1,17 @@
-base: [25, 17, 0.3]
-crank_origin: [5, 12]
-rocker_origin: [17, 12]
+base: [20, 15, 0.3]
+crank_origin: [5, 10]
+rocker_origin: [17, 10]
 crank_radius: 2
-disc_radius: 3
+disc_radius: 3.8
 coupler_length: 10
 foot_offset: 4
-rocker_lengths: [7, 9]
+leg_radius: 1
+rocker_holes: [7, 8, 9]
+rocker_reach: 10
 rocker_width: 2
 card: 0.12
-washer: 0.15
+spacer: [1.5, 0.3]
 joint_radius: 0.2
+toe_radius: 0.25
+pin_head: 0.45
+pointer_angle: 60

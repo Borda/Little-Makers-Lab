@@ -1,30 +1,33 @@
 title: Klíčení ve sklenici
-question: 🔮 Odhadni – Kde bude za hodinu horní fazole proti pásce?
+question: 🔮 Odhadni – Suché fazole zaliješ vodou. Kam bude za hodinu sahat ta horní?
 materials:
   - item: 🫘 Suché bílé fazole
-    detail: asi 80 g
+    detail: asi 80 g v kelímku
   - item: 💧 Studená voda
-    detail: asi 250 ml
+    detail: asi 250 ml ve džbánku
   - item: 🟨 1 proužek pásky
     detail: 5 cm
+  - item: 🧾 2 papírové utěrky
+    detail: jen na 🚀
 tools:
   - item: 🥛 Čirá sklenice s rovnými stěnami
     detail: 6–7 cm široká, 12 cm vysoká
-  - item: 📏 Pravítko 30 cm
+  - item: 📏 Pravítko
   - item: 🕒 Hodiny a ✏️ tužka
 steps:
-  - 🥛 Nasyp suché fazole do 3 cm. 📏 Pravítko stojí u skla na stole.
-  - 🟨 Nalep horní okraj pásky k horním fazolím. 🧑 Dospělý nalije vodu 4 cm nad fazole.
-  - 🕒 Tipni výšku za hodinu. Za hodinu změř horní fazoli od horního okraje pásky.
-  - ⏳ Měř znovu po 3 h a ráno. 🧑 Dospělý podle potřeby dolije vodu.
-rows: [Čas, Můj tip, Od pásky (cm)]
+  - 🫘 Nasyp do sklenice suché fazole. 📏 Přestaň 3 cm nad stolem. Fazole nejez.
+  - 🟨 Nalep pásku zvenku. Její horní okraj je u horních fazolí.
+  - ✏️ Zapiš tři tipy. 🧑 Dospělý nalije vodu 4 cm nad fazole. Zapiš čas. Sklenici nezavírej.
+  - ⏳ Za hodinu změř a zapiš výšku horní fazole od horního okraje pásky. Měř znovu 3 hodiny po nalití a ráno.
+rows: [Čas, Můj tip (mm), Od pásky (mm)]
 variants: [Po 1 h, Po 3 h, Ráno]
-reason: Voda vsákne do fazolí a zůstane v nich, proto se zrna zvětší a vrstva se zvedne. Vyšel ti tip? Tak bobtnají i fazole na polévku.
-help: Vodu nalévejte i slévejte vy. Syrové fazole se nejí. Zrna držte mimo dosah batolat. Sklenici nezavírejte.
+reason: Voda vsákne do fazolí a zůstane v nich. Zrna se zvětší, proto se vrstva zvedne. Vyšel ti tip? Tak nabobtnají i fazole namočené na polévku.
+help: Vodu nalévejte pomalu, dolévejte i slévejte vy. Syrové fazole se nejí. Zrna držte mimo dosah batolat. Sklenici nezavírejte.
+easier: Namoč přes noc jednu fazoli. Ráno ji polož vedle suché a porovnej.
+next: Co udělají s vodou drobná semínka?
 challenges:
-  - Porovnej svůj nebo cizí tip s horní fazolí.
-  - Porovnej hodinu a ráno. O kolik cm se liší?
-  - 🧑 Po slití dej fazoli na vlhkou utěrku ke sklu. Nakresli zítřejší směr kořínku. Ověř, až vyroste.
+  child: Porovnej měření po hodině a ráno. O kolik mm se liší?
+  teen: 🧑 Dospělý slije vodu. Fazoli přitlač vlhkou utěrkou zevnitř ke sklu. Utěrku denně vlhči. Kam zamíří kořínek?
 how: 🛠️ Připrav sklenici
 why: 💡 Pochop bobtnání
 test: 🧪 Měř hladinu fazolí
@@ -33,17 +36,20 @@ gap: Výška suchých fazolí
 construction:
   - [
       "Nasyp fazole",
-      "Postav sklenici na stůl. Nasyp do ní suché fazole. Pravítko stojí u skla s nulou na stole. Sypej, až horní fazole sahají do 3 cm. Je vrstva rovná?",
+      "Postav sklenici na stůl. Jednou rukou drž u skla pravítko, nulou dolů. Druhou rukou sypej z kelímku suché fazole. Přestaň, když horní fazole sahají 3 cm nad stůl. Je vrstva rovná?",
     ]
   - [
       "Nalep pásku",
-      "🟨 Nalep proužek pásky na sklo zvenku. Jeho horní okraj leží přesně u horních fazolí. Pásku už neposouvej.",
+      "🟨 Jednou rukou drž sklenici. Druhou přitiskni proužek pásky zvenku na sklo. Jeho horní okraj leží přesně u horních fazolí.",
     ]
   - [
       "Zalij vodou",
-      "🧑 Dospělý nalije studenou vodu 4 cm nad fazole. Zapiš si hodinu. ⏳ Počkej hodinu. Sklenici neposouvej a nezavírej.",
+      "✏️ Nejdřív zapiš tři tipy. 🧑 Dospělý pomalu nalije studenou vodu 4 cm nad fazole. Posunuly se fazole? Hned přelep pásku k těm horním. Pak už pásku ani sklenici neposouvej. Zapiš čas.",
     ]
   - [
       "Měř od pásky",
-      "Přilož pravítko ke sklu. Nulu dej na horní okraj pásky. Přečti číslo u horní fazole a zapiš ho. Čti znovu po 3 hodinách a ráno.",
+      "⏳ Za hodinu přilož pravítko ke sklu. Nula leží na horním okraji pásky. Oči měj stejně vysoko jako horní fazoli. Spočítej malé dílky k jejímu vršku, každý je 1 mm. Fazoli, která plave, nepočítej.",
     ]
+checks:
+  - [Vrstva fazolí je šikmá, "Ještě před lepením pásky zlehka ťukej prstem do skla, až se fazole srovnají."]
+  - [Fazole koukají z vody, "🧑 Dospělý dolije studenou vodu, až jsou všechny fazole pod hladinou."]

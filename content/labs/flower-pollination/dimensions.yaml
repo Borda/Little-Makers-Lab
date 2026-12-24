@@ -1,21 +1,21 @@
-paper: [26, 10.6, 0.045]
-flower_centres: [-9, -3, 3, 9]
-flower_y: 1.65
-petal_offset: 1.26
-petal_radius: 0.94
-centre_radius: 0.76
-# Optional egg-carton flowers on the craft page. Cup sizes are design assumptions, not measured cartons.
+# One A4 sheet lying across, with three rows of eight flowers.
+paper: [29.7, 21.0, 0.045]
+paper_x: -6
+row_centres: [7, 0, -7]
+flowers: 8
+flower_pitch: 3.5
+flower_radius: 1.5
+centre_radius: 0.5
+drop: 0.6
+brush_x: 13
+brush_tip: 0.8
+bud_x: 18
+cotton_bud: [7.5, 0.55, 1.4]
+fingertip: 1.4
+# Optional cut-out flower in an egg carton. Cup sizes are design assumptions, not measured cartons.
+cutout_flower: 5.0
+cutout_core: 2.4
 cup_rims: [4.4, 5.0]
 cup_bottom: 2.6
 cup_depth: 3.0
 cup_wall: 0.15
-petal_notch: 1.0
-petals: 6
-centre_disc: 2.0
-disc_thickness: 0.01
-trials: 3
-straw: [21, 0.6]
-shoe_box: [30, 18, 10]
-stem_tape: [6, 1.8]
-cotton_bud: [7.5, 0.55, 1.4]
-bud_grip: 3.0

@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: gapless-mosaic
 views:
-  preview: { position: [-4, -26, 78], target: [0, 0, 0], scale: 24, size: [1440, 880] }
-  lab: { position: [1, -22, 79], target: [0, 0, 0], scale: 23, size: [1440, 850] }
-minutes: 25
-age: 5–12
+  preview: { position: [1, -26, 78], target: [1, 0, 0], scale: 42, size: [1440, 720] }
+  lab: { position: [1, -22, 79], target: [1, 0, 0], scale: 40, size: [1440, 600] }
+minutes: 35
+age: 7–12
+next: triangle-angles
 difficulty: easy
 verification: geometry
 layout: card

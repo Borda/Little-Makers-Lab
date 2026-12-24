@@ -1,15 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="126" viewBox="0 0 500 126">
-  <title>Same two road sections aligned with gaps of 2 centimetres, 1 centimetre and zero centimetres</title>
-  <g fill="#45545A" stroke="#153449" stroke-width="2" stroke-linejoin="round">
-    <path d="M20 31H65V60H20ZM99 31H144V60H99ZM188 31H233V60H188ZM250 31H295V60H250ZM351 31H396V60H351ZM396 31H441V60H396Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 114" stroke-linecap="round" stroke-linejoin="round">
+  <title>The same two strips with gaps of 2 cm, 1 cm and 0 cm</title>
+  <path d="M15.0 54.0L60.0 54.0L60.0 18.0L15.0 18.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M78.0 54.0L123.0 54.0L123.0 18.0L78.0 18.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M20.4 36.0L33.0 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M42.9 36.0L55.5 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M82.5 36.0L95.1 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M105.0 36.0L117.6 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <g data-role="dimension">
+    <path d="M60 68L78 68M60 62L60 74M78 62L78 74" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="69" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">2 cm</text>
   </g>
-  <path d="M27 45H40M47 45H57M106 45H116M123 45H136M195 45H208M215 45H225M257 45H267M274 45H287M358 45H371M378 45H388M403 45H413M420 45H433" fill="none" stroke="#F4DFAC" stroke-width="3"/>
-  <g fill="none" stroke="#1C62A4" stroke-width="3">
-    <path d="M65 64V82M99 64V82M65 76H99M233 64V82M250 64V82M233 76H250M396 64V82"/>
+  <path d="M177.0 54.0L222.0 54.0L222.0 18.0L177.0 18.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M231.0 54.0L276.0 54.0L276.0 18.0L231.0 18.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M182.4 36.0L195.0 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M204.9 36.0L217.5 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M235.5 36.0L248.1 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M258.0 36.0L270.6 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <g data-role="dimension">
+    <path d="M222 68L231 68M222 62L222 74M231 62L231 74" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="226.5" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">1 cm</text>
   </g>
-  <g fill="#153449">
-    <text x="82" y="117" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">2 cm</text>
-    <text x="242" y="117" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">1 cm</text>
-    <text x="396" y="117" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">0 cm</text>
+  <path d="M345.0 54.0L390.0 54.0L390.0 18.0L345.0 18.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M390.0 54.0L435.0 54.0L435.0 18.0L390.0 18.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M350.4 36.0L363.0 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M372.9 36.0L385.5 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M394.5 36.0L407.1 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <path d="M417.0 36.0L429.6 36.0" fill="none" stroke="#34495A" stroke-width="2.4"/>
+  <g data-role="dimension">
+    <path d="M390.0 60V76" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="390" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">0 cm</text>
   </g>
 </svg>

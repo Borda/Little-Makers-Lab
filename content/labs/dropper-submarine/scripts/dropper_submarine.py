@@ -75,13 +75,13 @@ def assemble() -> None:
     plastic = material("Pale blue clear PET", (0.53, 0.82, 0.94), (2, 2, 2), 0.001, 0.18)
     clear_wall(plastic)
     water = material("Water in bottle", (0.18, 0.59, 0.68), (1, 1, 1), 0, 0.24)
-    liquid(water)
+    liquid(water, (0.58, 0.87, 0.97))
     opaque = material("Orange screw cap", (0.92, 0.28, 0.045), (10, 10, 0.5), 0.008, 0.27)
     teal = material("Teal plastic prep cup", (0.018, 0.28, 0.30), (5, 5, 5), 0, 0.28)
     silver = material("Steel ballast", (0.29, 0.34, 0.38), (5, 5, 5), 0.006, 0.25)
     silver.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.7
-    pipette = material("Clear pipette", (0.92, 0.94, 0.95), (8, 8, 8), 0, 0.12)
-    clear_wall(pipette)
+    # A milky bulb stays visible through the bottle and the water.
+    pipette = material("Yellow milky plastic pipette", (0.98, 0.66, 0.12), (8, 8, 8), 0, 0.2)
     inner = [(r - wall, max(wall, z)) for r, z in body_profile]
 
     bottle = _surface(

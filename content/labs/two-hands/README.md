@@ -1,26 +1,27 @@
 # 🖍️ Two hands at once
 
-Draw circles with the same hand for 10 seconds in each of three trials. Rest the other hand, then have it draw circles, then have it draw squares. Keep pencil thickness, timing and intended pace similar. Compare the chosen hand's traces for flat sides or corners. This focuses on coordinating two movements, while the nearby [ruler lab](../ruler-reaction/) measures a single response to a cue.
+Draw four circles with the same hand in each of three rows. Rest the other hand, then have it draw circles, then have it draw squares. Counting 1, 2, 3, 4 aloud keeps the pace similar and needs no timer or helper. Count the chosen hand's circles that have a corner or a straight side. This focuses on coordinating two movements, while the nearby [ruler lab](../ruler-reaction/) measures a single response to a cue.
 
 ## 📚 Sources and trial choices
 
 - [Franz, Zelaznik and McCabe, 1991](https://pubmed.ncbi.nlm.nih.gov/1759589/) found that trying different shapes simultaneously could change both trajectories. Their task used circles and lines.
-- [Diedrichsen and colleagues, 2001, p. 493](https://www.diedrichsenlab.org/pubs/PsychSci_2001.pdf) describe the difficulty of drawing a circle with one hand and a rectangle with the other. The home activity uses a square, three short paper trials and the child's own qualitative comparison. Fixed order allows practice to influence the result. The hand-swap challenge is a new comparison with the same three trials.
-- Use ordinary colouring pencils at a seated indoor table. The adult times the trial. Pause if the child feels uncomfortable. The drawings are observations of that attempt and give no diagnostic result.
-- Estimated materials CZK 1 for an A4 sheet, or reuse the blank side of paper. Reuse matching pencils and a household timer or clock. No purchase checked.
+- [Diedrichsen and colleagues, 2001, p. 493](https://www.diedrichsenlab.org/pubs/PsychSci_2001.pdf) describe the difficulty of drawing a circle with one hand and a rectangle with the other. The home activity uses a square, four shapes per row and the child's own count. Fixed order allows practice to influence the result. The hand-swap challenge repeats row C on the back of the sheet with a new guess.
+- Use ordinary colouring pencils at a seated indoor table. The child works alone. Pause if the child feels uncomfortable. The drawings are observations of that attempt and give no diagnostic result.
+- Estimated materials CZK 1 for an A4 sheet, or reuse the blank side of paper. Reuse matching pencils. No purchase checked.
 
 ## 📐 Geometry
 
-`make model two-hands` verified a 29.7 × 21 cm sheet, three 7 cm trial rows, two 14.85 cm drawing zones, and 14 cm pencils resting on the tabletop. The five example outlines fit their zones. The example strokes show the three tasks and leave the actual outcomes to the child's own drawing. Family and print trials are pending.
+`make model two-hands` verified a 29.7 × 21 cm sheet, three 7 cm trial rows, two 14.85 cm drawing zones, 1.96 cm shapes and two 10 cm pencils. Four shapes fit each half beside the row letter. Row C is only begun, so the outcome stays with the child. The vector opening shows the same state with shared pencil symbols, which are thicker than the measured pencils. Family and print trials are pending.
 
 ## 🔬 Checked science
 
-- Drawing a circle with one hand and a rectangle with the other makes the two shapes look alike.[^1] The source describes adults and strong interference, and a child's own 10 s trial may show it weakly.
+- Drawing a circle with one hand and a rectangle with the other makes the two shapes look alike.[^1] The source describes adults and strong interference, and a child's own row of four circles may show it weakly.
 - In the first study of circles and lines, the circle became more line-like and the line more circle-like.[^2] The two hands stayed tightly locked in time.[^3] The study used lines, and the squares come from the later source.
 - Rubbing the tummy and patting the head at once is a well-known hard pair of movements.[^4] The source offers it as a task to try and gives no cause, so the card uses it only as an everyday example.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Colour words*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Two hands at once* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Two hands at once* and update the supporting notes.
 - **v1.1** — Add checked-science sources on bimanual movement and reword the prediction, steps and challenges.

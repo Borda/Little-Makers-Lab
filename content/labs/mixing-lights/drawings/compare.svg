@@ -1,12 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 102">
-  <rect x="0" y="0" width="480" height="102" rx="12" fill="#edf5f7"/>
-  <rect x="11" y="11" width="140" height="80" rx="8" fill="#ffffff" stroke="#9bafb9" stroke-width="2"/>
-  <rect x="170" y="11" width="140" height="80" rx="8" fill="#ffffff" stroke="#9bafb9" stroke-width="2"/>
-  <rect x="329" y="11" width="140" height="80" rx="8" fill="#ffffff" stroke="#9bafb9" stroke-width="2"/>
-  <circle cx="67" cy="51" r="31" fill="#ec696b" stroke="#a14346" stroke-width="2"/>
-  <circle cx="254" cy="51" r="31" fill="#68c891" stroke="#327046" stroke-width="2"/>
-  <circle cx="385" cy="51" r="31" fill="#ec696b" stroke="#a14346" stroke-width="2"/>
-  <circle cx="413" cy="51" r="31" fill="#68c891" stroke="#327046" stroke-width="2"/>
-  <path d="M399 23a31 31 0 0 1 0 56 31 31 0 0 1 0-56z" fill="#edf5f7" stroke="#526571" stroke-width="2"/>
-  <text x="399" y="61" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" fill="#203844">?</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 106" stroke-linecap="round" stroke-linejoin="round">
+  <title>Red light and green light both travel from the overlap to one eye</title>
+  <rect x="0" y="0" width="480" height="106" rx="10" fill="#EFF6F9"/>
+  <rect x="10" y="6" width="240" height="94" rx="4" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M148.0 54.5L147.5 49.0L146.1 43.7L143.9 38.7L140.7 34.1L136.9 29.9L132.3 26.4L127.3 23.5L121.7 21.4L115.9 20.2L110.0 19.7L104.1 20.2L98.3 21.4L92.7 23.5L87.7 26.4L83.1 29.9L79.3 34.1L76.1 38.7L73.9 43.7L72.5 49.0L72.0 54.5L72.5 59.9L73.9 65.2L76.1 70.2L79.3 74.9L83.1 79.0L87.7 82.5L92.7 85.4L98.3 87.5L104.1 88.7L110.0 89.2L115.9 88.7L121.7 87.5L127.3 85.4L132.3 82.5L136.9 79.0L140.7 74.9L143.9 70.2L146.1 65.2L147.5 59.9Z" fill="#EF6A5F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M188.0 54.5L187.5 49.0L186.1 43.7L183.9 38.7L180.7 34.1L176.9 29.9L172.3 26.4L167.3 23.5L161.7 21.4L155.9 20.2L150.0 19.7L144.1 20.2L138.3 21.4L132.7 23.5L127.7 26.4L123.1 29.9L119.3 34.1L116.1 38.7L113.9 43.7L112.5 49.0L112.0 54.5L112.5 59.9L113.9 65.2L116.1 70.2L119.3 74.9L123.1 79.0L127.7 82.5L132.7 85.4L138.3 87.5L144.1 88.7L150.0 89.2L155.9 88.7L161.7 87.5L167.3 85.4L172.3 82.5L176.9 79.0L180.7 74.9L183.9 70.2L186.1 65.2L187.5 59.9Z" fill="#5FC177" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M130.0 84.0L133.2 82.0L136.1 79.7L138.8 77.1L141.1 74.3L143.2 71.4L144.9 68.2L146.2 64.9L147.2 61.5L147.8 58.0L148.0 54.5L147.8 50.9L147.2 47.4L146.2 44.0L144.9 40.7L143.2 37.6L141.1 34.6L138.8 31.8L136.1 29.2L133.2 26.9L130.0 24.9L130.0 24.9L126.8 26.9L123.9 29.2L121.2 31.8L118.9 34.6L116.8 37.6L115.1 40.7L113.8 44.0L112.8 47.4L112.2 50.9L112.0 54.5L112.2 58.0L112.8 61.5L113.8 64.9L115.1 68.2L116.8 71.4L118.9 74.3L121.2 77.1L123.9 79.7L126.8 82.0L130.0 84.0Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <text x="130" y="66.6982" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">?</text>
+  <path d="M150 42.46L386 42.46M374.4 34.55L386 42.46L374.4 50.36" fill="none" stroke="#D9473B" stroke-width="6"/>
+  <path d="M150 66.46L386 66.46M374.4 58.55L386 66.46L374.4 74.36" fill="none" stroke="#1F7A48" stroke-width="6"/>
+  <g data-symbol="sections/observe" transform="translate(436 53) scale(1.3 1.3)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
 </svg>

@@ -1,14 +1,19 @@
-version: v3.0
+version: v4.0
 model: galton-board
 views:
   preview: { position: [29, -39, 43], target: [0, 0, 4], scale: 70, size: [1440, 880] }
-  lab: { position: [32, -40, 43], target: [0, 0, 4], scale: 79, size: [1440, 760] }
-minutes: 45
-age: 8–12
+  lab: { position: [32, -40, 43], target: [0, 0, 4], scale: 79, size: [1440, 680] }
+minutes: 60
+age: 7–12
+next: marble-diverter
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 4.5 cm
+caption: 45 mm
 comparison: drawings/paths.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
+extension: drawings/extension.svg
 craft: drawings/craft.svg

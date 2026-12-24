@@ -1,33 +1,57 @@
 title: Fizzy tablet race
-question: 🔮 Predict – How long until half a tablet vanishes in cold water, and in lukewarm?
+question: 🔮 Predict – Tablet halves race in cold and in lukewarm water. Which vanishes first?
 materials:
-  - item: 💊 3 fizzy vitamin C tablets
-    detail: from one tube
-  - item: 💧 Cold and warm water
-    detail: up to 35 °C
+  - item: 💊 5 fizzy vitamin C tablets
+    detail: 2 are spare
+  - item: 💧 Cold and lukewarm water
+    detail: at most 35 °C
   - item: 🟨 1 strip of tape
-    detail: for the cold cup
+    detail: about 3 cm
 tools:
   - item: 🥛 2 identical clear cups
     detail: at least 9 cm tall
-  - item: 📏 Ruler and 🍽️ tray
-  - item: 🕒 Stopwatch
-    alternative: clock with a second hand
+  - item: 🫗 2 jugs, 📏 ruler, ✏️ pencil
+  - item: 🍽️ Tray, 🕒 stopwatch
+    alternative: a phone has one
 steps:
-  - 🧑 An adult pours cold and lukewarm water into the cups, 📏 5 cm deep. 🟨 Mark the cold cup with tape.
-  - 🧑 An adult snaps a tablet in two. Are the halves equal? Take one in each hand.
-  - 🧑 An adult starts the stopwatch. Drop both halves into the water at the same time. Do not stir.
-  - ✅ Time each last piece. Call out and note the times. Try two more pairs. Rinse, then 🧑 refill as before.
-rows: [Trial, Cold (s), Lukewarm (s)]
+  - Stick the 🟨 tape high on one cup. 🧑 With an adult, pour cold water into it and lukewarm into the other. 📏 Both 5 cm from the bottom.
+  - With dry hands, snap a tablet in half. Are the halves equal? Point to the cup you are cheering for.
+  - Take one half in each hand. Drop both at once and start the stopwatch. Never stir or taste.
+  - ✅ Has the last piece in a cup gone? Note the time. Let the stopwatch run for the other. After 5 minutes stop, write 5+. Rinse it all and try two more tablets.
+rows: [Round, Cold (min:s), Lukewarm (min:s)]
 variants: ["1.", "2.", "3."]
-reason: Was your guess right? Water dissolves the tablet; acid and baking soda in it make gas bubbles. More lukewarm particles have energy to react, so it vanishes sooner.
-help: Tap water barely warm on your wrist. Hide the tablets; do not drink the mixture. Stop if foam overflows, water spills or a tablet is in a mouth.
+reason: Was your guess right? Acid and soda from the tablet bubble in water. Warmer water particles hit faster and harder, so the tablet goes sooner. A cold fridge slows spoiling. What is in yours?
+help: Change the water in the jugs before each round. Lukewarm is barely warm on your wrist. Hide the tube. Never cover the cups or drink the mix. Stop at a spill, an overflow or a tablet in a mouth.
 challenges:
-  - Call out when your favourite finishes.
-  - How many seconds apart are the first times?
-  - 🧑 Swap sides and the mark in round three. Who wins?
-how: 🛠️ Prepare the cups
-why: 💡 Understand why it fizzes
-test: 🧪 Time three pairs
-improve: 🚀 Improve the test
+  child: By how many seconds did the winner win each round?
+  teen: Mix cold and lukewarm equally. Guess, then time another half.
+easier: A younger helper watches one cup and calls “gone!” when the last piece vanishes.
+next: Now sugar races. A whole cube against a crushed one!
+how: 🛠️ Set up the race
+why: 💡 Understand the race
+test: 🧪 Time three rounds
+improve: 🚀 Improve the race
 gap: Water depth in each cup
+construction:
+  - [
+      "Pour equal water",
+      "Stick the tape high on one cup. Hold the ruler beside it with zero at the bottom. 🧑 An adult pours cold water. Call “stop!” at number 5. Pour the same depth of lukewarm water into the other cup.",
+    ]
+  - [
+      "Snap the tablet",
+      "Does the tablet have a groove? Turn it to the top, midway between your hands. Hold the tablet by both edges and bend them down until it cracks. Lay one half on the other. Are they the same size?",
+    ]
+  - [
+      "Drop both at once",
+      "Hold the halves just above the cups. Say “three, two, one, now!” and let both go together. Start the stopwatch straight after. Is there one half in each cup?",
+    ]
+  - [
+      "Note two times",
+      "Look into both cups from above. Can you see a piece of tablet? Keep waiting. Only bubbles left? Read the time and note it in the right column. Let the stopwatch run until the other half has gone too.",
+    ]
+checks:
+  - ["The halves are not equal", "Put them aside and take a spare tablet. Snap it exactly in the middle."]
+  - [
+      "A piece floats on the water",
+      "The race is still on. Do not poke the piece. Note the time when all of it has gone.",
+    ]

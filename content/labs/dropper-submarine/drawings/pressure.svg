@@ -1,11 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="246" height="62" viewBox="0 0 246 62">
-  <path d="M22 51V24q0-5 12-10v-4h12v4q12 5 12 10v27q0 4-18 4t-18-4zM104 51V24q0-5 12-10v-4h12v4q12 5 12 10v27q0 4-18 4t-18-4zM186 51V24q0-5 12-10v-4h12v4q12 5 12 10v27q0 4-18 4t-18-4z" fill="#c2e6ef" stroke="#347489" stroke-width="2"/>
-  <path d="M32 6h16v6H32zm82 0h16v6h-16zm82 0h16v6h-16z" fill="#d46328" stroke="#7d4023" stroke-width="1.2"/>
-  <path d="M35 25q0-6 5-6t5 6v6l-3 3v6h-4v-6l-3-3zm82 0q0-6 5-6t5 6v6l-3 3v6h-4v-6l-3-3zm82 0q0-6 5-6t5 6v6l-3 3v6h-4v-6l-3-3z" fill="#f3cf75" stroke="#385263" stroke-width="1.6"/>
-  <path d="M36 35h8v4h-8zm82 0h8v4h-8zm82 0h8v4h-8z" fill="#58646e"/>
-  <path d="M86 37h9m52 0h10m13 0h8m52 0h8" stroke="#344967" stroke-width="3"/>
-  <path d="M94 31l8 6-8 6zm54 0l-8 6 8 6zm25 0l-8 6 8 6zm63 0l8 6-8 6z" fill="#344967"/>
-  <text x="10" y="52" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#344967">1</text>
-  <text x="91" y="59" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#344967">2</text>
-  <text x="173" y="59" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#344967">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 124" stroke-linecap="round" stroke-linejoin="round">
+  <title>The bubble shrinks under a squeeze and grows after release</title>
+  <path d="M6 8Q6 62 6 116q21 -7 42 0q21 7 42 0Q90 62 90 8q-21 7 -42 0q-21 -7 -42 0Z" fill="#BFE3F7"/>
+  <path d="M6 8Q6 62 6 116M90 8Q90 62 90 116" fill="none" stroke="#4A6273" stroke-width="3.2"/>
+  <path d="M6 8q21 -7 42 0q21 7 42 0M6 116q21 -7 42 0q21 7 42 0" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+  <g transform="translate(48 80) scale(1.75)">
+    <path d="M-2.9 15V0Q-7.01 -2 -8.25 -8V-26Q-8.25 -33 0 -33Q8.25 -33 8.25 -26V-8Q7.01 -2 2.9 0V15Z" fill="#FFF1BF" stroke="#8A5A12" stroke-width="0.971429"/>
+    <path d="M-1.8 14.7V-.4Q-5.64 -2.4 -7.05 -8.2V-16.5H7.05V-8.2Q5.64 -2.4 1.8 -.4V14.7Z" fill="#5FB4EE"/>
+    <path d="M3.17 -16.5H7.05V-8.2Q5.64 -2.4 1.8 -.4H.9Q2.82 -4 3.17 -9Z" fill="#3F8FD0"/>
+    <path d="M-4.54 -20Q-4.95 -27 -1.65 -29.5" fill="none" stroke="#FFFFFF" stroke-width="1.37143"/>
+    <path d="M-6 1.8L-5 1.0H5L6 1.8V5.4L5 6.2H-5L-6 5.4Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="0.971429"/>
+    <path d="M3 1.5H5L5.6 2.0V5.2L5 5.7H3Z" fill="#9FB3BF"/>
+    <path d="M-3 1.2000000000000002V6.0M3 1.2000000000000002V6.0" fill="none" stroke="#4A6273" stroke-width="0.68"/>
+  </g>
+  <path d="M152 8Q170 62 152 116q21 -7 42 0q21 7 42 0Q218 62 236 8q-21 7 -42 0q-21 -7 -42 0Z" fill="#BFE3F7"/>
+  <path d="M152 8Q170 62 152 116M236 8Q218 62 236 116" fill="none" stroke="#4A6273" stroke-width="3.2"/>
+  <path d="M152 8q21 -7 42 0q21 7 42 0M152 116q21 -7 42 0q21 7 42 0" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+  <g transform="translate(194 80) scale(1.75)">
+    <path d="M-2.9 15V0Q-7.01 -2 -8.25 -8V-26Q-8.25 -33 0 -33Q8.25 -33 8.25 -26V-8Q7.01 -2 2.9 0V15Z" fill="#FFF1BF" stroke="#8A5A12" stroke-width="0.971429"/>
+    <path d="M-1.8 14.7V-.4Q-5.64 -2.4 -7.05 -8.2V-25.74H7.05V-8.2Q5.64 -2.4 1.8 -.4V14.7Z" fill="#5FB4EE"/>
+    <path d="M3.17 -25.74H7.05V-8.2Q5.64 -2.4 1.8 -.4H.9Q2.82 -4 3.17 -9Z" fill="#3F8FD0"/>
+    <path d="M-4.54 -20Q-4.95 -27 -1.65 -29.5" fill="none" stroke="#FFFFFF" stroke-width="1.37143"/>
+    <path d="M-6 1.8L-5 1.0H5L6 1.8V5.4L5 6.2H-5L-6 5.4Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="0.971429"/>
+    <path d="M3 1.5H5L5.6 2.0V5.2L5 5.7H3Z" fill="#9FB3BF"/>
+    <path d="M-3 1.2000000000000002V6.0M3 1.2000000000000002V6.0" fill="none" stroke="#4A6273" stroke-width="0.68"/>
+  </g>
+  <path d="M133 62L158 62M150.6 56.92L158 62L150.6 67.08" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M255 62L230 62M237.4 67.08L230 62L237.4 56.92" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M211 109L211 90M206.5 96.6L211 90L215.5 96.6" fill="none" stroke="#1F4E86" stroke-width="4"/>
+  <path d="M304 8Q304 62 304 116q21 -7 42 0q21 7 42 0Q388 62 388 8q-21 7 -42 0q-21 -7 -42 0Z" fill="#BFE3F7"/>
+  <path d="M304 8Q304 62 304 116M388 8Q388 62 388 116" fill="none" stroke="#4A6273" stroke-width="3.2"/>
+  <path d="M304 8q21 -7 42 0q21 7 42 0M304 116q21 -7 42 0q21 7 42 0" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+  <g transform="translate(346 80) scale(1.75)">
+    <path d="M-2.9 15V0Q-7.01 -2 -8.25 -8V-26Q-8.25 -33 0 -33Q8.25 -33 8.25 -26V-8Q7.01 -2 2.9 0V15Z" fill="#FFF1BF" stroke="#8A5A12" stroke-width="0.971429"/>
+    <path d="M-1.8 14.7V-.4Q-5.64 -2.4 -7.05 -8.2V-16.5H7.05V-8.2Q5.64 -2.4 1.8 -.4V14.7Z" fill="#5FB4EE"/>
+    <path d="M3.17 -16.5H7.05V-8.2Q5.64 -2.4 1.8 -.4H.9Q2.82 -4 3.17 -9Z" fill="#3F8FD0"/>
+    <path d="M-4.54 -20Q-4.95 -27 -1.65 -29.5" fill="none" stroke="#FFFFFF" stroke-width="1.37143"/>
+    <path d="M-6 1.8L-5 1.0H5L6 1.8V5.4L5 6.2H-5L-6 5.4Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="0.971429"/>
+    <path d="M3 1.5H5L5.6 2.0V5.2L5 5.7H3Z" fill="#9FB3BF"/>
+    <path d="M-3 1.2000000000000002V6.0M3 1.2000000000000002V6.0" fill="none" stroke="#4A6273" stroke-width="0.68"/>
+  </g>
+  <path d="M303 62L287 62M294.4 67.08L287 62L294.4 56.92" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M389 62L405 62M397.6 56.92L405 62L397.6 67.08" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M363 90L363 109M367.5 102.4L363 109L358.5 102.4" fill="none" stroke="#1F4E86" stroke-width="4"/>
 </svg>

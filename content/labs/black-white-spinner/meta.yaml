@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: black-white-spinner
 views:
-  preview: { position: [4, -12, 16], target: [0, 0, 4], scale: 17, size: [1440, 880] }
-  lab: { position: [4, -12, 16], target: [0, 0, 4], scale: 17, size: [1440, 760] }
-minutes: 20
+  preview: { position: [9, -42, 24], target: [0, -0.8, 2.2], scale: 25, size: [1440, 880] }
+  lab: { position: [9, -42, 24], target: [0, -0.8, 2.2], scale: 32, size: [1440, 590] }
+minutes: 25
 age: 7–12
+next: colour-mixing
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: Ø 8 cm
+caption: Ø 14 cm
 comparison: drawings/compare.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

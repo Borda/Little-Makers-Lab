@@ -1,81 +1,77 @@
 title: Zrcadlové rameno
-question: 🔮 Odhadni – Jak přesně druhé rameno zopakuje změnu úhlu prvního?
+question: 🔮 Odhadni – Stlačíš paži A o 15° dolů. Co udělá paže B?
 materials:
-  - item: 📦 2 krabice 12 × 8 × 9 cm, karton, páska
-  - item: 📎 12 spojek s rozvíracími nožkami, brčko
-  - item: 💧 Studená voda
-  - item: 📄 Šablona (volitelná)
+  - item: 📦 Krabice od bot 30 × 18 × 11 cm
+  - item: 📦 Tuhý karton A4, 🟨 páska
+  - item: 🔩 12 spojek s nožkami přes 2 cm, 🥤 brčko
+  - item: 📄 Šablona (volitelná), 💧 studená voda
 tools:
   - item: 🧴 4 stejné stříkačky 10 ml bez jehly
-  - item: 🌀 2 těsné hadičky po 45 cm, 🍽️ tác
-  - item: 📏 Pravítko, 📐 úhloměr, ✂️ nůžky, fix
+  - item: 🌀 Těsné hadičky 40 a 60 cm, 📏 úhloměr
+  - item: 🍽️ Velký tác, 🥣 miska, 📚 těžká kniha
+  - item: 📏 Pravítko, ✂️ nůžky, ✏️ tužka, 🪛 šídlo
 steps:
-  - Nastav obě ramena na výchozí rysky. Rameno A vede, B kopíruje.
-  - Zvedni spodní díl A o 15°. Horní díl udrž ve stejném úhlu k němu. Změř změnu na B.
-  - Vrať na rysky. Sklop jen horní díl A o 20°. Odečti změnu na B.
-  - ✅ Opakuj. Porovnej velikost změn bez ohledu na směr.
-rows: [Kloub, Změna A (°), Změna B (°)]
-variants: [Spodní, Horní, Rozdíl]
-reason: Při pohybu ramene se hne píst. Voda v hadičce přenese tlak na druhý píst. Stejnou cestou přenáší kapalina tlak z pedálu do brzdy auta.
-help: S vodou určitě pomozte. Udělejte otvory, naplňte a zapojte hadičky. Při odporu nebo úniku zastavte. Prsty mimo klouby.
+  - Postav ramena podle návodu. Obě stříkačky A nastav na 5 ml. Na stupnice nakresli start.
+  - Tipni si pohyb B. Drž krabici a stlač paži A o 15°. Kam a o kolik se hnula paže B?
+  - Vrať A na 5 ml. Zvedni jen předloktí A o 20°. Odečti předloktí B.
+  - ✅ Zopakuj oba pohyby. Pak zkus vlastní krok do 20° stejným směrem. Vyšel ti tip?
+rows: [Pohyb, A (°), B (°)]
+variants: [Paže dolů, Předloktí nahoru, Můj krok]
+reason: Paže A stlačila píst. Voda vytlačila píst B a ten zvedl paži B. Úhly se liší, protože ramena startují jinak nakloněná. Kapalina tlačí i od pedálu k brzdám auta. Najdeš ten pedál?
+help: Buďte u vody. Propíchněte otvory, zkontrolujte spoje. Jen studená voda. Při odporu či úniku přestaňte. Prsty mimo klouby.
 challenges:
-  - Ukaž rameno, které vede.
-  - O kolik stupňů se tvůj tip minul?
-  - Tipni poloviční krok.
+  teen: Chceš, aby se předloktí B hnulo přesně o 10°. O kolik zvedneš předloktí A? Tipni si a ověř to.
+easier: Mladší pomocník stlačí jen paži A a ukáže, kam šla B.
+next: Teď si na bagru dva klouby podají kuličku.
 how: 🛠️ Sestav dvojici
 why: 💡 Pochop přenos
 test: 🧪 Vyber taneční krok
-improve: 🚀 Vylepši porovnání
-gap: Vedení a kopie
+improve: 🚀 Vylepši tanec
+gap: Vede rameno
 construction:
   - [
-      "Srovnej základny",
-      "Na rovný stůl dej tác. Označ krabice A a B. Přilep je vedle sebe na tác. Obě směřují dopředu, středy mají 16 cm od sebe. 🧑 Popros dospělého o otvor u horního předního rohu stejného boku každé krabice. Zkontroluj, že otvory jsou stejně vysoko.",
+      "Vystřihni díly",
+      "Z kartonu vystřihni 2 paže 200 × 20 mm, 2 předloktí do L vysoká 45 mm, 4 proužky a 4 ouška. Všechny jsou široké 20 mm. Křížky dej podle obrázku doprostřed šířky. Na oušku nakresli ohyb 15 mm od kraje a křížek 10 mm za ním. Máš šablonu? Jen díly obkresli a přenes křížky.",
     ]
   - [
-      "Připrav dolní díly",
-      "Ze šablony obkresli dva stejné dolní díly nebo narýsuj pásky 17 cm. První křížek dej doprostřed šířky 5 mm od konce. Od něj měř po ose 7 cm, 7,5 cm a 16 cm. Vystřihni oba díly. 🧑 Dospělý propíchne křížky. Polož díly na sebe. Vidíš skrz všechny čtyři otvory?",
+      "Označ krabici",
+      "Postav krabici na delší bok, dnem k sobě. Nahoře vlevo i vpravo nakresli dva křížky podle obrázku. Napiš A a B. 🧑 Dospělý propíchne šídlem křížky na krabici i na dílech. Projde každou dírkou spojka?",
     ]
   - [
-      "Přidej lokty",
-      "Vystřihni dva horní díly do L. Od kloubu měří dlouhá část 7 cm, dírka na kolmém oušku je 2,5 cm od kloubu. 🧑 Dospělý udělá oba otvory. Připni první otvor dolního dílu ke krabici a poslední k rohu L. Ouško míří vzhůru. Rozevři nožky volně a přelep je. Totéž udělej na B.",
+      "Spoj paži s krabicí",
+      "Vystřihni 4 papírové stupnice. Bez šablony je narýsuj podle úhloměru: poloměr 55 mm, od 0 do 75°, u křížku nech ocásek na lepení. Na spojku navlékni paži koncem, od kterého je další dírka jen 65 mm. Za ni dej stupnici a krabici. Vzadu nožky rozevři a přelep. Ocásek přilep na krabici tak, aby 30 mířilo vodorovně.",
     ]
   - [
-      "Přilep osm oušek",
-      "Vystřihni osm malých oušek. 🧑 Dospělý propíchne volné konce. Ke každému válci přilep páskou z boku ouško. Přilož červenou měrku ze šablony od špičky ke středu otvoru. Ukazuje 1,45 cm. Druhé ouško přilep na plochý konec pístu. Zkus pístem posunout. Páska se nedotýká pohyblivé tyčky.",
+      "Přidej předloktí",
+      "Zepředu nasaď stupnici, paži a vzadu předloktí. Krátká část L míří nahoru, dlouhá ven z krabice. Nožky rozevři volně a přelep. Ocásek stupnice přilep podél paže. Na A je všechno zrcadlově. Kývnou se oba lokty volně?",
     ]
   - [
-      "Připoj písty",
-      "🧑 Dospělý udělá otvor 1 cm za a 6,5 cm pod kloubem krabice. Připni tam první válec. Píst připni na 7 cm dolního dílu. Z opačné strany připni druhý válec na 7,5 cm. Jeho píst patří nahoru na ouško lokte. Mezi díly navlékni na spojky kousky brčka. Nožky volně rozevři a přelep. Zopakuj na B.",
+      "Nachystej stříkačky",
+      "Zasuň píst nadoraz. Ohni ouško a kratší část přilep na konec pístu. Proužkem prostrč zespodu spojku a polož ho na válec, hlavičkou k válci. Posuň ho, až jsou dírky 70 mm od sebe. Přelep oba konce dokola. Na spojku navlékni 5 mm brčka. Udělej to čtyřikrát.",
     ]
   - [
-      "Najdi nulu dole",
-      "Přilož střed úhloměru nebo stupnice na dolní kloub. Nulu namiř vodorovně dopředu. Čti podél spojnice obou kloubů. Pod nulou máš minus, nad ní plus. Nasucho zkus A na −25° a −10°, na B +3° a −14°. 💡 Píst na dorazu? Zastav. S dospělým ověř otvory i ouška.",
+      "Naplň A",
+      "V každé dvojici patří A k levé paži a B k pravé. Pracuj nad tácem. Ponoř špičku do vody a vytáhni píst k 10 ml. Otoč špičku nahoru a vytlač bublinu. Nasaď kratší hadičku. Její konec drž nad miskou a tlač, až teče voda bez bublin. Ponoř ho. Vytáhni píst k 10 ml a stlač ho na 6 ml.",
     ]
   - [
-      "Nastav start",
-      "Na A nastav dole −25°. Střed stupnice přesuň na loket. Nulu veď dál ve směru dolního dílu. Horní díl nastav na +25°. Teď je vodorovný. 🧑 Popros dospělého, aby podržel B dole na +3°. Nastav jeho horní díl na −20° vůči dolnímu. Vyznač všechny čtyři starty.",
+      "Připoj B",
+      "Zasuň píst B nadoraz. Pod vodou nasuň hadičku na jeho špičku. Pak stlač A na 5 ml. Ukazuje B 1 ml? Osuš obě stříkačky. Stejně naplň druhou dvojici s delší hadičkou. 🧑 Dospělý zkontroluje všechny čtyři spoje. Kape voda, nebo jde píst ztuha? Přestaň tlačit.",
     ]
   - [
-      "Prověř lokty nasucho",
-      "Na A sklop horní díl z +25° na +5°. Vrať ho. Na B zkus nasucho posun z −20° na +2°. Znovu nastav oba starty. Mezi dírkami oušek ověř volný chod podle měrky 7,78–10,54 cm. 🧑 Dospělý označí každý píst u okraje válce. Označ dvojice pro dolní klouby jednou čárkou a pro lokty dvěma.",
+      "Připni dolní dvojici",
+      "Krabici postav na tác a dovnitř polož knihu. Vezmi dvojici s kratší hadičkou a začni u B. Spojku z válce prostrč dolní dírkou v krabici. Ouško přilož zepředu na paži, na dírku blíž ke krabici. Spojku tam prostrč zezadu. Nožky rozevři volně a přelep. Totéž udělej u A.",
     ]
   - [
-      "Naplň válce",
-      "🧑 Dospělý uvolní vždy jednu stříkačku nad tácem. Natáhne studenou vodu. Špičkou vzhůru vytlačí vzduch a přebytek vody po vlastní rysku pístu. Vrátí obě spojky do stejných otvorů. Sleduj špičku. 💡 Bublina? Nech dospělého plnění zopakovat, než připojí hadičku.",
+      "Připni horní dvojici",
+      "Delší hadička patří za paže. Spojku z válce prostrč zezadu druhou dírkou v paži. Ouško přilož zezadu na krátkou část předloktí a spoj ho zepředu. Obě hadičky polož do volného oblouku na tác. Křidélka stříkaček natoč podél ramene. Hýbou se klouby volně?",
     ]
   - [
-      "Naplň hadičky",
-      "🧑 Dospělý uvolní jednu dolní stříkačku a nasadí hadičku. Nad tácem vytlačí vodu hadičkou, až vytéká bez bublin. Konec ponoří do čisté vody a natáhne vodu zpět k rysce pístu. Dospělý ji znovu připne. Drž rameno mimo klouby. Popros dospělého o totéž u lokte.",
+      "Nakresli start",
+      "Nastav obě A na 5 ml. Najdi místo, kde horní hrana dílu protíná oblouk stupnice. Nakresli tam čáru a zapiš číslo. Udělej to na všech čtyřech. Po pohybu odečti nové číslo u stejné hrany. Od většího čísla odečti menší. Teď pokračuj krokem 2 na první straně.",
     ]
-  - [
-      "Spoj dvojice",
-      "🧑 Dospělý napojí plnou dolní hadičku na druhou stříkačku s jednou čárkou. Pak propojí i lokty se dvěma čárkami. Sleduj cestu každé hadičky od A k B. Obě mají volný oblouk. 💡 Hadička táhne za rameno? Zastav a nech dospělého uvolnit smyčku.",
-    ]
-  - [
-      "Zkontroluj rysky",
-      "🧑 Dospělý přidrží B na startu. Srovnej A a ověř všechny rysky pístů. Při pokusu drž druhý kloub A beze změny. Dospělý čte z boku úhel B od jeho vlastní nuly. Od koncového úhlu odečti startovní. 💡 Ujel druhý kloub? Vrať rysky a opakuj. Zkus i poloviční krok od startu.",
-    ]
+checks:
+  - ["V hadičce je bublina", "Bublina se stlačí a B se skoro nehne. Odepni dvojici a nad miskou zopakuj kroky 6 a 7."]
+  - ["Proužek klouže po válci", "Osuš válec. Zasuň píst, vrať dírky na 70 mm a oba konce proužku znovu pevně přelep."]
 craft_title: Dvě ramena a stupnice
 craft_link: Šablona
-craft_hint: Přenes křížky na karton. Červenou měrkou ověř vzdálenost dírky od špičky. Střed stupnice patří na kloub. Malý dílek je 1°.
+craft_hint: Paži, předloktí, proužek a ouško obkresli na karton tolikrát, kolik ukazuje číslo. Křížky propíchne dospělý. Papírové stupnice jen vystřihni. Malý dílek je 1°.

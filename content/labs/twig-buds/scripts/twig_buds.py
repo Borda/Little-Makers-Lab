@@ -95,8 +95,11 @@ def _surface_point(shoot, centre, outward, across, fraction, lateral, clearance)
     return shoot.matrix_world @ surface + (shoot.matrix_world.to_3x3() @ normal) * clearance
 
 
-def _scar(shoot, origin, axis, outward, station, width, height, colours):
-    """Wrap a notched scar and visible bundle dots onto the shoot below a side bud."""
+def _scar(shoot, origin, axis, outward, station, width, height, colour):
+    """Wrap a notched scar onto the shoot below a side bud.
+
+    The dots stay out, so the opening keeps the answer.
+    """
     across = axis.cross(outward)
     outline = [
         (-0.49, 0.31),
@@ -136,7 +139,7 @@ def _scar(shoot, origin, axis, outward, station, width, height, colours):
                 faces.append((lower + column, lower + column + 1, upper + column + 1))
             faces.append((lower + row, upper + row + 1, upper + row))
             lower = upper
-    scar = _mesh("Leaf scar", vertices, faces, colours[0])
+    scar = _mesh("Leaf scar", vertices, faces, colour)
     inverse = shoot.matrix_world.inverted()
     for face in scar.data.polygons:
         found, nearest, normal, _ = shoot.closest_point_on_mesh(inverse @ face.center)
@@ -146,17 +149,6 @@ def _scar(shoot, origin, axis, outward, station, width, height, colours):
     if min(positions) <= 0 or max(positions) >= station + height / 2:
         raise ValueError("Leaf scar crosses its intended station")
 
-    for column, row in [
-        (-0.30, 0.15),
-        (-0.22, -0.04),
-        (-0.12, -0.20),
-        (0, -0.26),
-        (0.12, -0.20),
-        (0.22, -0.04),
-        (0.30, 0.15),
-    ]:
-        dots = [surface(column + 0.043 * cos(i * pi / 6), row + 0.043 * sin(i * pi / 6), 0.041) for i in range(12)]
-        _mesh("Bundle mark", dots, [tuple(range(12))], colours[1])
     return max(positions)
 
 
@@ -178,10 +170,7 @@ def assemble() -> None:
         material("Glossy chestnut bud", (0.21, 0.055, 0.027), (14, 14, 10), 0.014, 0.32),
         material("Dark scale seams", (0.073, 0.018, 0.013), (20, 20, 15), 0.011, 0.44),
     )
-    scar_colours = (
-        material("Warm cork leaf scar", (0.65, 0.40, 0.21), (18, 18, 18), 0.009),
-        material("Dark leaf traces", (0.11, 0.051, 0.026), (18, 18, 18), 0),
-    )
+    scar_colour = material("Warm cork leaf scar", (0.65, 0.40, 0.21), (18, 18, 18), 0.009)
     bpy.ops.mesh.primitive_cone_add(
         vertices=64,
         radius1=d["base_radius"],
@@ -210,9 +199,7 @@ def assemble() -> None:
             bud = _bud("Side bud", base, direction, d["side_bud_length"], d["side_bud_radius"], scales)
             _check_bud(shoot, bud, d["side_bud_length"])
             scar_station = station - d["scar_gap"] - d["scar_height"] / 2
-            scar_end = _scar(
-                shoot, origin, axis, outward, scar_station, d["scar_width"], d["scar_height"], scar_colours
-            )
+            scar_end = _scar(shoot, origin, axis, outward, scar_station, d["scar_width"], d["scar_height"], scar_colour)
             if station - scar_end < d["scar_gap"] - 0.00001:
                 raise ValueError("Leaf scar overlaps the side bud station")
 

@@ -1,6 +1,9 @@
-# Centimetres. Use the same course and starting pose in all three repetitions.
+# Centimetres. Both ends of the course are the near edges of the tapes, the ones the nose crosses first.
 travel: 100
 mark_width: 28
+tape_width: 3
+# Rolling start in front of the first tape, for the drawings and the text.
+run_up: 30
 body: [18, 8.6, 1.4]
 chassis_clearance: 2.0
 wheel_radius: 2.5

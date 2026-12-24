@@ -3,22 +3,25 @@
 Purpose: Give the illustrator a centimetre-scale representation of the six-cell mosaic.
 Scope: Read the cell and paper dimensions from the lab geometry input and check circles, squares and triangles.
 Usage: Run make model gapless-mosaic or make lab gapless-mosaic at the repository root.
-Outputs: Add the postcard, paper triangles, table and lights to the shared Blender scene and report covered areas.
+Outputs: Add the ruled postcard, loose circles, squares and triangles, table and lights to the shared scene and report covered areas.
 Failure: Raise an error when the triangle mesh changes size, moves off its cell or fails to match the intended seam.
 Used by: The local Blender preparation and opening-image render for the gapless mosaic card.
 """
 
-from math import isclose, pi
+from math import cos, isclose, pi, sin
 
 import bpy
 from studio import box, dimensions, light, material
 
 
 def _tile(name, corners, z, thickness, paper):
-    """Make a thin paper prism whose first three vertices define the footprint."""
+    """Make a thin paper prism whose first vertices define the footprint."""
+    count = len(corners)
     mesh = bpy.data.meshes.new(name)
     vertices = [(x, y, height) for height in (z, z + thickness) for x, y in corners]
-    mesh.from_pydata(vertices, [], [(2, 1, 0), (3, 4, 5), (0, 1, 4, 3), (1, 2, 5, 4), (2, 0, 3, 5)])
+    sides = [(i, (i + 1) % count, (i + 1) % count + count, i + count) for i in range(count)]
+    faces = [tuple(reversed(range(count))), tuple(range(count, 2 * count)), *sides]
+    mesh.from_pydata(vertices, [], faces)
     mesh.update()
     tile = bpy.data.objects.new(name, mesh)
     bpy.context.collection.objects.link(tile)
@@ -26,8 +29,25 @@ def _tile(name, corners, z, thickness, paper):
     return tile
 
 
+def _set_out(side, offset, card_height, thickness, papers) -> None:
+    """Rule the six cells on the card and lay two loose pieces of each shape beside it."""
+    ink = material("Pencil line", (0.10, 0.14, 0.18), (11, 11, 17), 0.0)
+    for x in (-side / 2, side / 2):
+        box("Ruled line", (x + offset, 0, card_height), (0.07, 2 * side, 0.01), ink, 0)
+    box("Ruled line", (offset, 0, card_height), (3 * side, 0.07, 0.01), ink, 0)
+    half = side / 2
+    circle = [(half * cos(pi * i / 48), half * sin(pi * i / 48)) for i in range(96)]
+    square = [(-half, -half), (half, -half), (half, half), (-half, half)]
+    shapes = (circle, circle), (square, square), (square[:3], [square[0], square[2], square[3]])
+    for column, pair in enumerate(shapes):
+        for row, outline in enumerate(pair):
+            x, y, turn = 3.2 + column * 6.5, 3.2 - row * 6.4, 0.09 - row * 0.2
+            corners = [(x + a * cos(turn) - b * sin(turn), y + a * sin(turn) + b * cos(turn)) for a, b in outline]
+            _tile("Loose piece", corners, 0, thickness, papers[(column + row) % 2])
+
+
 def assemble() -> None:
-    """Check the circle and square coverage, then build and retain the alternating triangle mosaic."""
+    """Check the coverage of all three shapes, then set out the ruled card and loose pieces before the test."""
     d = dimensions()
     side, columns, rows = d["cell"], d["columns"], d["rows"]
     width, depth = columns * side, rows * side
@@ -66,8 +86,13 @@ def assemble() -> None:
                 raise ValueError("A triangle leaves its grid square")
             if len(set.intersection(*footprints)) != 2:
                 raise ValueError("The diagonal seam is misplaced")
+            for tile in (first, second):
+                bpy.data.objects.remove(tile)
     print(f"Triangles: {columns * rows * 2} triangles, {total:g} of {total:g} cm² covered")
 
+    offset = -9.0
+    card.location.x += offset
+    _set_out(side, offset, card_height, thickness, (gold, teal))
     matte = material("Light periwinkle worktop", (0.45, 0.52, 0.72), (9, 9, 9), 0.007)
     box("Table", (0, 0, -0.5), (140, 120, 1), matte, 0.08)
     light((-13, -10, 20), (0, 0, 0), 4500, 14)

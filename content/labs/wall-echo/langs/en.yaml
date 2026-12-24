@@ -1,28 +1,54 @@
 title: Playground echo
-question: 🔮 Predict – How many echoes will you hear from three claps at each spot?
+question: 🔮 Predict – At which marks will the wall clap back at you?
 materials:
-  - item: 🖍️ 1 stick of washable chalk
-    detail: where marking is allowed
-  - item: 📄 1 activity card
+  - item: 🤍 1 stick of washable chalk
+    alternative: 4 pebbles
+  - item: 📄 1 sheet of paper
+    alternative: this page
 tools:
+  - item: 🧶 1 string
+    detail: 10 m
   - item: 📏 1 tape measure
-    detail: at least 5 m
+    detail: to measure the string
   - item: ✏️ 1 pencil
 steps:
-  - 🧑 Find a wide, smooth wall by a quiet playground with an adult.
-  - 📏 🧑 An adult measures 10, 20 and 40 m straight out from the wall. Mark each spot with chalk, or remember it.
-  - Choose your favourite spot for an echo. At each spot, face the wall and clap 3 times alike. After each clap, count quietly to two and listen.
-  - ✅ Record how many claps you heard twice. Write 0 if you heard no echo.
-rows: [Distance, My guess, Echoes out of 3]
-variants: [10 m, 20 m, 40 m]
-reason: Some of the sound bounces back off the wall. From far away it comes back later, so you hear it as a separate sound. Up close it blends into the clap. A cliff in the mountains answers you the same way.
-help: Check the playground rules. Choose a dry, clear area away from traffic. Stop if it gets noisy or the wind picks up.
+  - 🧑 Find a wide, flat wall at a quiet playground with an adult. 🧑 The adult steps on the string end by the wall. Walk the other end straight out until it is tight.
+  - Draw 🖍️ mark 1. Move the string there and add 2, 3 and 4 the same way. Write a guess for 1, 2 and 4.
+  - Stand on a mark facing the wall. Clap once, hard. Count quietly to two and listen. Do this 3 times.
+  - ✅ How often did one clap sound twice? Write 0 to 3. Go to the next mark.
+rows: [Mark, My guess, Echoes out of 3]
+variants: [1 (10 m), 2 (20 m), 4 (40 m)]
+reason: Sound flies to the wall and bounces back. From far away the trip is longer, so it comes later and you hear it apart. Up close it can blend in. Was your guess right? Try calling to a big house.
+help: Measure 10 m of string first. Check the playground rules. Choose a dry area away from traffic and stay with the child. Postpone in noise, wind or a storm.
 challenges:
-  - Call out when you hear a clap twice.
-  - How many more echoes did your best spot give?
-  - 🧑 Guess the count at 30 m. Repeat step 3 at the same wall.
-how: 🛠️ Set up the clapping spots
+  child: Clap 3 times with cupped hands at your best mark. By how much did the count change?
+  teen: Guess and check the count at mark 3. How close to the wall can you still hear an echo?
+easier: A younger helper raises a hand on hearing a clap twice.
+next: The echo came late. Why does thunder come late too?
+how: 🛠️ Set out the marks
 why: 💡 Understand the echo
-test: 🧪 Compare the spots
+test: 🧪 Compare the marks
 improve: 🚀 Improve the test
 gap: From the wall
+construction:
+  - [
+      "Stretch the string",
+      "🧑 The adult stands by the wall and steps on one end of the string. Take the other end and walk straight away from the wall. Stop when the string is tight. Draw a line at your feet and write 1 beside it.",
+    ]
+  - [
+      "Add more marks",
+      "🧑 The adult takes their end of the string to mark 1. You walk on in the same direction until the string is tight. Draw mark 2. Add 3 and 4 the same way. Are they all in one row? Then roll up the string so nobody trips.",
+    ]
+  - [
+      "Clap and listen",
+      "Stand with your toes on the mark, facing the wall. Clap once, hard, with flat hands. Stay quiet and count to two in your head. Only then clap again, 3 times in all. Start at mark 1, then go to 2 and to 4.",
+    ]
+checks:
+  - [
+      "It is noisy around you",
+      "Wait until it is quiet and clap again. Still nothing, even at mark 4? Clap harder, or try another wall with the adult.",
+    ]
+  - [
+      "The marks run at a slant",
+      "Rub them out and start again. Stand with your back to the wall and walk straight ahead.",
+    ]

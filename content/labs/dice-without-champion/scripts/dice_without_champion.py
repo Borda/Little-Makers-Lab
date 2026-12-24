@@ -28,7 +28,7 @@ def assemble() -> None:
     if not 0 < label < side:
         raise ValueError(f"Tape patch {label} cm does not fit {side} cm face")
     for pos, (letter, colour) in enumerate(
-        zip(marks, ((0.75, 0.88, 1), (1, 0.85, 0.46), (0.73, 0.89, 0.61)), strict=True)
+        zip(marks, ((0.36, 0.66, 0.95), (1, 0.7, 0.16), (0.42, 0.76, 0.3)), strict=True)
     ):
         centre = Vector(((pos - 1) * (side + 1.15), 0, side / 2))
         block = box(f"Die {letter}", centre, (side,) * 3, paint, 0.05)
@@ -60,9 +60,9 @@ def assemble() -> None:
         if wins != (20, 16):
             raise ValueError(f"Unexpected {a} versus {b} counts: {wins}")
         print(f"{a} versus {b}: {wins[0]} to {wins[1]}, no ties.")
-    changed = [*marks["A"][:-1], 3]
-    if sum(left > right for left, right in product(changed, marks["B"])) != 16:
-        raise ValueError("Unexpected count after one label changes")
+    changed = [3 if face == 9 else face for face in marks["A"]]
+    if sum(left > right for left, right in product(changed, marks["B"])) != 12:
+        raise ValueError("Unexpected count after 9 changes to 3")
     worktop = material("Table surface", (0.58, 0.51, 0.43), (0.25, 4, 4), 0.008)
     box("Table surface", (0, 0, -0.5), (120, 120, 1), worktop, 0)
     light((-8, -9, 20), (0, 0, 0), 1600, 18)

@@ -3,25 +3,26 @@ question: 🔮 Odhadni – Která gumička zahraje nejhlubší tón?
 materials:
   - item: 📦 1 pevná kartonová krabička
     detail: bez víka
-  - item: ➰ 3 nepoškozené ploché gumičky
-    detail: podobně dlouhé, různě široké
+  - item: ➰ 3 stejně široké gumičky
+    detail: 11, 12, 13 cm
 tools:
   - item: 🥽 Ochranné brýle pro oba
     alternative: půjčené
-  - item: ✏️ 1 tužka
+  - item: ✏️ 1 tužka a 📏 pravítko
 steps:
-  - Na stole seřaď gumičky od nejužší po nejširší (A–C). Označ svůj tip křížkem.
-  - 🧑 Nasaďte si brýle. Dospělý navlékne gumičky podélně přes otvor podle obrázku.
-  - Zvol první gumičku do znělky. V tichu zlehka brnkni uprostřed každé gumičky. Po doznění zkus další. Zahraj 3 kola.
-  - 📝 Křížkem označ nejhlubší tón. Stejně hluboké označ všechny. Vyšel tip?
+  - Seřaď gumičky od nejkratší A po nejdelší C. Na užší stěnu krabičky napiš A, B, C. Křížkem označ svůj tip.
+  - 🧑 Oba si nasaďte brýle. Dospělý natáhne každou gumičku podél krabičky k jejímu písmenu.
+  - Brýle si nech. Zlehka brnkni doprostřed A. Počkej, až tón dozní. Pak zkus B a C. Zahraj 3 kola.
+  - 📝 Křížkem označ nejhlubší tón. Zní dva stejně? Označ oba.
 rows: [Gumička, Můj tip, Nejhlubší tón]
 variants: [A, B, C]
-reason: Čím pomaleji gumička kmitá, tím hlubší je tón. Záleží i na tom, jak je napnutá.
-help: Gumičky jen mírně napněte. Hlavy držte stranou. Pokud gumička klouže nebo se krabička ohýbá, skončete. Jen hladce otevřená plechovka, okraj zkontrolujte a přelepte.
+reason: Krátkou gumičku krabička napne nejvíc. Proto kmitá rychle a zní vysoko. Dlouhá je volnější, kmitá pomaleji a zní hlouběji. Vyšel ti tip? Najdi na kytaře kolíky, které napínají struny.
+help: Gumičky jen mírně napněte. Hlavy držte stranou. Klouže gumička nebo se krabička ohýbá? Skončete. Plechovka jen hladce otevřená, okraj zkontrolujte a přelepte.
 challenges:
-  - Zabroukej tón ze své znělky.
-  - Který tón vyhrál pozpátku?
-  - 🥽 Odhadni tón u kraje. Brnkni stejně lehce uprostřed i tam.
+  child: 🥽 Slož znělku z pěti tónů. Pozná kamarád zády k tobě ten nejhlubší?
+  teen: 🥽 Vsuň tužku napříč pod gumičky. Tipni, co s tónem udělá její posun.
+easier: Porovnej jen nejkratší a nejdelší gumičku.
+next: Pomalé kmity zněly hluboko. Co udělá s tónem voda?
 how: 🛠️ Postav kytaru
 why: 💡 Pochop výšku tónu
 test: 🧪 Porovnej tóny
@@ -29,21 +30,32 @@ improve: 🚀 Vylepši svou hru
 gap: Délka krabičky
 craft_link: Plechovka
 craft_title: Kytara z plechovky
-craft_hint: Dospělý vystřihne proužek, vybere hladce otevřenou plechovku, zkontroluje a přelepí okraj. Nulu dej na stůl. Je protější okraj v zeleném poli? Přilep ruličku. S brýlemi dospělý navlékne gumičku jako B. Na každé B brnkni stejně 3×. Kde zní hlasitěji? Kde hlouběji?
+craft_hint: Vystřihni proužek. Dospělý zkontroluje a přelepí okraj hladce otevřené plechovky. Proužek veď od stolu přes otvor. Je druhý okraj v zeleném poli? Přilep ruličku. V brýlích dospělý přidá gumičku jako B. Na obě B brnkni 3×. Kde zní hlasitěji a kde hlouběji?
 construction:
   - [
       "Seřaď gumičky",
-      "Polož vedle sebe tři celé gumičky. Bez natahování by měly být asi stejně dlouhé, o kousek delší než krabička. Seřaď je podle šířky od A po C.",
+      "Polož gumičky naplocho a změř je bez natahování. A měří asi 11 cm, B 12 cm a C 13 cm. Máš jinou krabičku? C má být o kousek delší než ona, B a A vždy zase o kousek kratší.",
     ]
   - [
-      "Nasaďte první strunu",
-      "🧑 Oba si nasaďte brýle a držte hlavy stranou. Dospělý navlékne úzkou gumičku A kolem dna a přes obě kratší stěny. Stačí mírné napnutí.",
+      "Napiš písmena",
+      "Polož krabičku otvorem nahoru. Na jednu užší stěnu napiš vedle sebe A, B a C. Napnuté gumičky budou všechny stejně dlouhé. Podle písmen je poznáš.",
     ]
   - [
-      "Přidejte další dvě",
-      "🧑 Dospělý stejně nasadí prostřední gumičku B a pak nejširší C. Nechte mezi nimi místo. Z boku zkontroluj, že se žádná nepřekroutila.",
+      "Natáhněte gumičku A",
+      "🧑 Oba si nasaďte brýle a držte hlavy stranou. Dospělý zvedne krabičku a zahákne gumičku A za jednu užší stěnu. Druhý konec zlehka táhne k písmenu A. Jedna strana gumičky vede nad otvorem, druhá pod dnem.",
     ]
   - [
-      "Připrav kytaru",
-      "Polož krabičku na stůl otvorem nahoru. Nech si brýle. Ukaž nad středem každé struny místo pro prst. Klouže gumička nebo se ohýbá karton? Skonči.",
+      "Zahákněte druhý konec",
+      "🧑 Dospělý přetáhne konec přes stěnu s písmeny a pomalu ho pustí. Vedle písmene A teď vede gumička dolů pod dno. Podívej se z boku. Leží rovně na obou okrajích?",
     ]
+  - [
+      "Přidejte B a C",
+      "🧑 Dospělý stejně natáhne gumičku B a potom C. Mezi gumičkami nechte mezery 2–3 cm. Zkontroluj, že má každá své písmeno a žádná není překroucená.",
+    ]
+  - [
+      "Zahraj první tón",
+      "Postav krabičku na stůl a brýle si nech. Prstem kousek odtáhni střed gumičky A a pusť ho. Poslouchej, až tón zmizí. Klouže gumička nebo se krabička ohýbá? Přestaň hrát.",
+    ]
+checks:
+  - ["Gumička visí a jen pleskne", "Je moc dlouhá. 🧑 Dospělý ji vymění za kratší."]
+  - ["Krabička se prohýbá", "Přestaň hrát. 🧑 Dospělý gumičky sundá. Vezměte pevnější krabičku."]

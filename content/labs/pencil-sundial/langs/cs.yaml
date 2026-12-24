@@ -3,28 +3,46 @@ question: 🔮 Odhadni – Jak daleko se za půl hodiny posune špička stínu?
 materials:
   - item: 📄 1 list papíru A4
   - item: ✏️ 1 krátká tužka
-    detail: asi 8 cm
+    detail: asi 8 cm
   - item: 🟤 1 kulička plastelíny
-    detail: asi 3 cm
+    detail: asi 3 cm
   - item: 🟨 2 proužky pásky
+    detail: asi 4 cm
 tools:
   - item: 🖊️ 1 tenký fix
   - item: 📏 1 pravítko s milimetry
   - item: 🕒 1 budík
     alternative: minutka
 steps:
-  - 🧑 S dospělým najdi doma slunný stůl. Dívej se jen na papír, nikdy do Slunce!
-  - K okraji listu přimáčkni plastelínu. Postav do ní tužku špičkou dolů. Otoč list, aby se na něj vešel celý stín. 🟨 Přilep list ke stolu.
-  - Zvol cílové místo a zapiš tipy. Obkresli stín a špičku označ 0. Nic neposouvej.
-  - Po 10, 20 a 30 minutách označ špičku stínu. 📏 Změř posun od nuly. Počítej dílky po 1 mm. Zapiš ho.
+  - 🧑 S dospělým najdi stůl, kam bude 40 minut svítit slunce. Nikdy se do něj nedívej! Přimáčkni plastelínu u kratšího okraje papíru. Zapíchni do ní tužku špičkou dolů.
+  - Otoč papír, ať se na něj vejde celý stín. 🟨 Přilep kratší okraje ke stolu.
+  - Obkresli stín, špičku označ tečkou 0 a spusť budík. Kam dojde za 30 minut? Nakresli křížek a zapiš tipy.
+  - ⏳ Po 10, 20 a 30 minutách označ špičku stínu. 📏 Změř posun od tečky 0 a zapiš ho.
+construction:
+  - [
+      "Natoč papír",
+      "Postav tužku rovně. Otáčej papírem, dokud stín neleží podél delší strany. Kolem jeho špičky nech místo. Stůj tak, aby na papír nepadal tvůj stín.",
+    ]
+  - [
+      "Obkresli začátek",
+      "Udělej tečku 0 doprostřed konce stínu. Nastav budík na 10 minut. Tip pro 30 minut změř od tečky 0 ke křížku. Papírem ani tužkou už nehýbej.",
+    ]
+  - [
+      "Změř posun od nuly",
+      "Budík zvoní? Označ střed konce stínu, připiš 10 a nastav budík znovu. Přilož nulu pravítka k tečce 0 a hranu k nové tečce. Nejmenší dílek je 1 mm. Stejně změř 20 a 30 minut, vždy od tečky 0.",
+    ]
 rows: [Od startu, Tip (mm), Posun (mm)]
 variants: [10 min, 20 min, 30 min]
-reason: Země se otáčí a unáší tužku s sebou. Slunce proto svítí na tužku pořád z jiného směru a stín se posouvá jako ručička hodin. Stejně se přes den stěhuje stín stromu.
-help: Nechte okno zavřené. Při oslnění či ztrátě stínu skončete.
+reason: Země se otáčí a unáší tužku s sebou. Světlo ze Slunce na ni proto dopadá z jiného směru a špička stínu odešla od nuly. Jak blízko byl křížek? Stejně putuje stín stromu.
+help: Nechte okno zavřené. Když slunce oslňuje nebo stín zmizí, skončete.
+checks:
+  - ["Tužka se naklonila", "Narovnej ji v plastelíně. Začni znovu na čisté straně papíru."]
+  - ["Stín končí mimo papír", "Natoč papír delší stranou podél stínu. Nestačí to? Zkus to v jinou denní dobu."]
 challenges:
-  - Ukaž první a poslední stopu stínu.
-  - Kolik mm chybělo ke tvému cíli?
-  - Tipni nejdelší cestu za 10 min. Změř mezery mezi značkami.
+  child: O kolik mm minula poslední tečka tvůj křížek? Změř to.
+  teen: Začni na čisté straně v jinou denní dobu. Tipni posun a změř ho.
+easier: Udělej jen dvě tečky, na začátku a po 30 minutách.
+next: Jak sklon světla dělá léto a zimu?
 how: 🛠️ Postav hodiny z tužky
 why: 💡 Pochop pohyb stínu
 test: 🧪 Vyzkoušej hodiny

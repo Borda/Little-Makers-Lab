@@ -1,15 +1,19 @@
-# Centimetres. Show the interchangeable fences next to one fanning station.
-width: 12
+# Centimetres. Show the interchangeable fences next to one test track.
+width: 18
 height: 8
-slat: 1.4
+slat: 2
 slat_count: 5
-slat_gap: 1.25
-rail: 0.7
-card: 0.16
+slat_gap: 2
+rail: 1
+card: 0.06
 fan_size: 15
 fan_distance: 15
+fan_stroke: 5
 strip_distance: 8
 strip_height: 4
 strip_width: 1
 strip_length: 3
-pencil_height: 9
+mark_height: 2
+pencil_height: 14
+track_length: 29.7
+track_width: 21

@@ -1,24 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="790" height="380" viewBox="-35 0 790 380">
-  <ellipse cx="357" cy="197" rx="167" ry="153" fill="#141A2C" stroke="#1B2F4D" stroke-width="8"/>
-  <ellipse cx="357" cy="193" rx="165" ry="149" fill="#234673" stroke="#526E96" stroke-width="3"/>
-  <g fill="none" stroke="#A3C6E5" stroke-width="2" stroke-dasharray="6 6">
-    <ellipse cx="357" cy="193" rx="33" ry="30"/>
-    <ellipse cx="357" cy="193" rx="66" ry="60"/>
-    <ellipse cx="357" cy="193" rx="116" ry="104"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 356" stroke-linecap="round" stroke-linejoin="round">
+  <title>A dark blue star wheel lies under the edge of a cardboard strip taped to the table</title>
+  <g transform="translate(0 -36)">
+    <ellipse cx="357" cy="197" rx="167" ry="153" fill="#141A2C" stroke="#1B2F4D" stroke-width="6"/>
+    <ellipse cx="357" cy="193" rx="165" ry="149" fill="#234673" stroke="#526E96" stroke-width="3"/>
+    <path d="M194 193H520M357 46V268" fill="none" stroke="#526E96" stroke-width="2"/>
+    <path d="M348 185L366 201M348 201L366 185" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M324.0 193.0L335.6 179.6L338.9 207.9Z" fill="none" stroke="#FFE5A1" stroke-width="3"/>
+    <circle cx="324" cy="193" r="7" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <circle cx="335.55" cy="179.59" r="5" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <circle cx="338.85" cy="207.9" r="5" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <path d="M357.0 133.4L345.4 145.3L370.2 151.3Z" fill="none" stroke="#FFE5A1" stroke-width="3"/>
+    <circle cx="357" cy="133.4" r="7" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <circle cx="345.45" cy="145.32" r="5" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <circle cx="370.2" cy="151.28" r="5" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <path d="M472.5 193.0L452.7 178.1L431.2 204.9Z" fill="none" stroke="#FFE5A1" stroke-width="3"/>
+    <circle cx="472.5" cy="193" r="7" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <circle cx="452.7" cy="178.1" r="5" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <circle cx="431.25" cy="204.92" r="5" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+    <path d="M191 268H521L571 368H139Z" fill="#AB592D" stroke="#8F4A26" stroke-width="4"/>
+    <path d="M191 268H521L566 358H144Z" fill="#E19556" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M209 342H245L240 386H200Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+    <path d="M467 342H503L512 386H472Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
   </g>
-  <g fill="none" stroke="#FFE5A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M324 193L341 182L344 207Z"/>
-    <path d="M357 133L345 145L370 151Z"/>
-    <path d="M449 256L423 256L420 232Z"/>
-  </g>
-  <g fill="#FFF2BF">
-    <circle cx="357" cy="193" r="5"/>
-    <circle cx="324" cy="193" r="6"/><circle cx="341" cy="182" r="4"/><circle cx="344" cy="207" r="4"/>
-    <circle cx="357" cy="133" r="6"/><circle cx="345" cy="145" r="4"/><circle cx="370" cy="151" r="4"/>
-    <circle cx="449" cy="256" r="6"/><circle cx="423" cy="256" r="4"/><circle cx="420" cy="232" r="4"/>
-  </g>
-  <path d="M191 268H521L571 368H139Z" fill="#AB592D" stroke="#743D29" stroke-width="5"/>
-  <path d="M191 268H521L566 358H144Z" fill="#E19556" stroke="#A85734" stroke-width="3"/>
-  <path d="M174 305H540M158 334H554" stroke="#F0B777" stroke-width="3" fill="none"/>
-  <path d="M542 157Q563 168 561 197L551 188M561 197L568 184" stroke="#19597D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg>

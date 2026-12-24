@@ -1,26 +1,27 @@
 title: Rezonanční skříňka
-question: 🔮 Odhadni – Zazní pravítko silněji, když se dotkne víka?
+question: 🔮 Odhadni – Kde zazní pravítko silněji, ve vzduchu, nebo na víku?
 materials:
   - item: 🗃️ 1 prázdná kartonová krabička
     detail: s víkem, asi 22 × 14 cm
 tools:
   - item: 📏 1 pružné plastové pravítko
-    detail: 30 cm
+    detail: 30 cm, bez prasklin
   - item: ✏️ 1 tužka
   - item: 🥽 2 ochranné brýle
 steps:
-  - Zavři krabičku a polož ji na stůl v tiché místnosti. Kamarád poslouchá z 30 cm.
-  - Sevři pravítko u značky 15 cm. Jeden konec drž těsně nad středem víka, druhý šikmo vzhůru.
-  - Vyšší konec stáhni o 1 cm a pusť. Zopakuj s nižším koncem na víku. Úchop neměň.
-  - Tipni, který zvuk vynikne. Zkus tři dvojice, druhou v opačném pořadí. ✅ Zapiš, co znělo silněji, nebo „stejně“.
+  - Zavři krabičku na stole v tichu. Oba si nasaďte brýle. Kamarád poslouchá ze 30 cm.
+  - Tipni si. Sevři pravítko u rysky 20. Nulu drž těsně nad středem víka.
+  - Kratší volný konec stlač o 1 cm a pusť. Pak nulu lehce opři o víko a zopakuj.
+  - Zkus tři dvojice, druhou v opačném pořadí. ✅ Zapiš, co znělo silněji, nebo „stejně“.
 rows: [Dvojice, Můj tip, Hlasitější]
 variants: [1, 2, 3]
-reason: Dotyk přenese chvění na víko. Velké víko rozhýbe víc vzduchu než pravítko, a proto může znít silněji. Stejně zní dutá kytara.
-help: Oba si nasaďte brýle. Pravítko držte dál od obličeje. Ohýbejte jemně. Při hluku nebo klouzání pokus přerušte.
+reason: Dotyk předá chvění víku. Víko rozhýbe víc vzduchu než pravítko, a proto může znít silněji. Vyšel ti tip? Zabrnkej na kytaru a sáhni na její přední desku.
+help: Oba v brýlích, pravítko dál od obličeje. Ohýbejte jen jemně. Klouže, nebo praská? Přestaňte.
 challenges:
-  - Vyber hlas obra podle tabulky.
-  - Kolikrát dotyk zesílil zvuk?
-  - 🥽 Tipni střed či okraj. Úchop a ohyb 1 cm neměň.
+  child: Zkus další tři dvojice. Kolikrát z šesti vyhrálo víko?
+  teen: 🥽 Tipni si – střed víka, nebo 2 cm od okraje? Úchop a ohyb 1 cm nech stejné.
+easier: Mladší dítě v brýlích zavře oči a ukáže, který zvuk byl silnější.
+next: Dotyk rozezněl víko. Co ti k uším přinesou provázky?
 how: 🛠️ Připrav krabičku
 why: 💡 Pochop přenos chvění
 test: 🧪 Porovnej zvuk
@@ -29,17 +30,38 @@ gap: Od krabičky k posluchači
 construction:
   - [
       "Zavři krabičku",
-      "Vyndej z krabičky všechno, co by mohlo chrastit. Nasaď víko na všechny čtyři rohy. Postav krabičku na rovný stůl a zkus, jestli se nekýve.",
+      "Vyndej z krabičky všechno, co by mohlo chrastit. Nasaď víko rovně shora na všechny čtyři rohy. Zatlač na rohy. Kýve se krabička? Najdi rovnější místo na stole.",
     ]
   - [
-      "Najdi střed pravítka",
-      "Vezmi celé pružné pravítko dlouhé 30 cm. Najdi rysku 15 cm a sevři tam pravítko mezi palcem a prsty. Na obě strany zbývá stejný kus.",
+      "Brýle a posluchač",
+      "Oba si nasaďte ochranné brýle. Kamarád si sedne ke kratší straně krabičky, 30 cm od ní. Vzdálenost odměř pravítkem. Ty budeš hrát u protější strany.",
+    ]
+  - [
+      "Najdi rysku 20",
+      "Najdi na pravítku nulu a potom rysku 20 cm. Sevři pravítko u této rysky mezi palcem a prsty. Kratší kus vyčnívá na druhou stranu než nula. To je volný konec.",
     ]
   - [
       "Nech mezeru",
-      "Drž pravítko dál od obličeje. Jeden konec namiř těsně nad střed víka a druhý zvedni trochu výš. Podívej se z boku, zda pod nižším koncem vidíš škvíru.",
+      "Opři si loket o stůl. Konec s nulou drž těsně nad středem víka a volný konec trochu výš. Podívej se z boku. Vidíš pod nulou úzkou škvíru, asi jako tužka?",
     ]
   - [
-      "Zkus dotyk",
-      "Spusť ruku, až se nižší konec dotkne víka. Drž stále stejnou rysku. Má vyšší konec prostor pro jemné ohnutí o 1 cm dolů? Vrať pravítko nad víko.",
+      "Zahraj ve vzduchu",
+      "Prstem druhé ruky stlač volný konec o 1 cm dolů. Obličej drž stranou. Rychle zvedni prst a poslouchej, než zvuk zmizí. Nula se víka nedotkla?",
+    ]
+  - [
+      "Opři nulu o víko",
+      "Prsty nech u rysky 20. Spusť ruku, až se konec s nulou lehce opře o střed víka. Škvíra zmizela? Pravítko jen polož, víko neprohýbej.",
+    ]
+  - [
+      "Zahraj na víku",
+      "Znovu stlač volný konec o 1 cm a rychle zvedni prst. Konec s nulou nech na víku. Který ze dvou zvuků zněl silněji? Zapiš ho do prvního řádku.",
+    ]
+checks:
+  - [
+      "Konec má viset, ale ťuká",
+      "Ruka je moc nízko. Zvedni ji, až zase vidíš škvíru. Opři si loket o stůl a zkus to znovu.",
+    ]
+  - [
+      "Konec na víku skáče a drnčí",
+      "Drnčení není zvuk víka. Přitlač nulu trochu víc. Volný konec stlač méně, stejně i ve vzduchu.",
     ]

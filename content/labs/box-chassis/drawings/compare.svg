@@ -1,12 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 154">
-<g transform="scale(1 .70)">
-<path d="M147 20h106l-20 46h-66z" fill="#cf9c64" stroke="#263947" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M200 25v171" fill="none" stroke="#ffca48" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M75 179h250m-96 -5v10" fill="none" stroke="#1878a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="176" y="37" width="48" height="24" rx="2" fill="#ad7958" stroke="#263947" stroke-width="2"/>
-<rect x="198" y="155" width="44" height="22" rx="2" fill="#ad7958" stroke="#263947" stroke-width="2"/>
-<path d="M200 66v108m-6 -104l6 -5l6 5m-12 98l6 6l6 -6" fill="none" stroke="#1878a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="254" y="121" fill="#263947" font-family="Noto Sans, sans-serif" font-size="30" font-weight="700" text-anchor="middle">30 cm</text>
-<path d="M200 187h19m-14 -4l-5 4l5 4m9 -8l5 4l-5 4" fill="none" stroke="#b33d55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 96" stroke-linecap="round" stroke-linejoin="round">
+  <title>In one turn the big wheel covers 19 cm of floor and the small wheel 17 cm</title>
+  <rect x="0" y="0" width="400" height="96" rx="10" fill="#EDF6F4"/>
+  <path d="M8 52H192M212 52H392" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <circle cx="32" cy="30.7" r="21.3" fill="#5FB0EA" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M47.3 41.4A18.7 18.7 0 0 1 25.6 48.4" fill="none" stroke="#3F8DCB" stroke-width="3.5"/>
+  <circle cx="32" cy="30.7" r="3.6" fill="#153449"/>
+  <path d="M32 30.700000000000003V48" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="165.835" cy="30.7" r="21.3" fill="#5FB0EA" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M181.2 41.4A18.7 18.7 0 0 1 159.4 48.4" fill="none" stroke="#3F8DCB" stroke-width="3.5"/>
+  <circle cx="165.835" cy="30.7" r="3.6" fill="#153449"/>
+  <path d="M165.8 30.700000000000003V48" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M70 28L131.8 28M124.4 22.92L131.8 28L124.4 33.08" fill="none" stroke="#066E69" stroke-width="4"/>
+  <g data-role="dimension">
+    <path d="M32 63L165.8 63M32 57L32 69M165.8 57L165.8 69" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="98.9175" y="90" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">19 cm</text>
+  </g>
+  <circle cx="238" cy="32.83" r="19.17" fill="#F57D66" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M251.8 42.4A16.9 16.9 0 0 1 232.2 48.7" fill="none" stroke="#D95B46" stroke-width="3.5"/>
+  <circle cx="238" cy="32.83" r="3.6" fill="#153449"/>
+  <path d="M238 32.83V48" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="358.416" cy="32.83" r="19.17" fill="#F57D66" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M372.2 42.4A16.9 16.9 0 0 1 352.7 48.7" fill="none" stroke="#D95B46" stroke-width="3.5"/>
+  <circle cx="358.416" cy="32.83" r="3.6" fill="#153449"/>
+  <path d="M358.4 32.83V48" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M276 28L324.4 28M317 22.92L324.4 28L317 33.08" fill="none" stroke="#066E69" stroke-width="4"/>
+  <g data-role="dimension">
+    <path d="M238 63L358.4 63M238 57L238 69M358.4 57L358.4 69" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="298.208" y="90" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">17 cm</text>
+  </g>
 </svg>

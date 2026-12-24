@@ -1,29 +1,31 @@
 title: Siphon over the rim
-question: "🔮 Predict – Higher inlet: what changes?"
+question: 🔮 Predict – At which line will the upper water stop?
 materials:
   - item: 💧 Clean water
-  - item: 🥤 Clear hose
-    detail: soft, 35 cm, 6 mm bore
-  - item: 🟫 Wide sturdy stand
-    detail: 10 cm high
+    detail: about 600 ml
+  - item: 🌀 Clear hose
+    detail: soft, 35 cm, 6 mm bore
+  - item: 🧱 Sturdy stand
+    detail: 10 cm, wider than the tub
 tools:
-  - item: 🗃️ 2 clear plastic tubs
-    detail: same, shallow, 1 L
-  - item: 🍽️ Deep plastic tray
-  - item: 📏 Ruler
+  - item: 🗃️ 2 same clear tubs
+    detail: both 16 × 12 × 6 cm
+  - item: 🍽️ Deep plastic tray and a cloth
+  - item: 📏 Ruler and 🖊️ felt-tip pen
 steps:
-  - "🧑 Tray on a level table: put a tub with 3 cm water on the stand, the empty one beside."
-  - 🧑 Sink the whole hose, no bubbles. An adult plugs one end underwater with a finger and moves it over the lower tub. Inlet stays underwater.
-  - 🧑 Stand the ruler, zero on the upper tub floor. Hold the inlet at 1 cm and uncover the outlet. When the flow stops, read the depth.
-  - Try 3× at 1 cm, then 3× at 2 cm. 🧑 Each time restore the 3 cm of water and refill the hose. ✅ Guess right?
-rows: [Trial, Inlet 1 cm, Inlet 2 cm]
-variants: ["1.", "2.", "3."]
-reason: Water in the hose runs to an outlet below the surface and pulls more after it. The stream stops when air enters the inlet. Toilet bowls drain this way.
-help: Supervise. Fill by submerging, never by mouth. Stop and wipe up spills.
+  - Draw lines on a tub 1, 2 and 3 cm above its floor. Set it on the stand, the empty one beside. Fill it to 3 cm.
+  - Sink the whole hose and chase out bubbles. Under water, plug an end with a finger. Never suck on it!
+  - 🧑 An adult steadies the upper tub. Move the plugged end over the lower tub. Leave the other end under water.
+  - Write your guess. Hold the upper end at the 1 cm line and lift your finger. ⏳ Stopped? Measure what is left. Refill to 3 cm and the hose. Try 2 cm.
+rows: [Upper end, My guess, Left over]
+variants: [1 cm, 2 cm, My height]
+reason: The upper water sits higher, so it runs down. Once the upper end sucks in air, the flow stops. Guess right? Many toilets work this way. Does yours “glug”?
+help: We strongly recommend your help. Never prime by mouth. Stop and wipe up spills.
 challenges:
-  - Call out when the flow stops.
-  - How many cm apart are the leftover depths?
-  - Inlet at base. Guess what remains. Reset 3 cm and fill tube.
+  child: Repeat 1 cm twice more. How much do the leftovers differ?
+  teen: Hold the lower end 3 cm higher. What changes, leftover or flow time?
+easier: A younger helper counts aloud while the water runs and calls “last drop!”
+next: Down, the water ran by itself. Can you crank it up?
 how: 🛠️ Set up the siphon
 why: 💡 Why the flow stops
 test: 🧪 Watch for the last drop
@@ -31,18 +33,36 @@ improve: 🚀 Improve the siphon
 gap: Water in upper tub
 construction:
   - [
-      "Two levels on a tray",
-      "🧑 Put a sturdy 10 cm stand on the tray. With an adult, set a tub with 3 cm water on it and the empty tub beside it. Does the top tub wobble?",
+      "Draw three lines",
+      "📏 Stand the ruler in the empty tub with zero on the floor. 🖊️ On the outside, draw lines 1, 2 and 3 cm above the floor. Does zero start a little way from the edge? No problem, use the same ruler every time.",
     ]
   - [
-      "Submerge the hose",
-      "🧑 With an adult, form a loose loop. Sink the whole hose in the upper tub. Keep both ends open. Tilt the loop until all the bubbles escape. Never suck on the hose!",
+      "Set up two levels",
+      "Put the tray on a level table and the 10 cm stand on the tray. Set the tub with the lines on the stand. Pour in water up to the 3 cm line. Put the empty tub close beside it on the tray. Is the upper tub steady?",
     ]
   - [
-      "Seal the outlet",
-      "🧑 Point to the right end. Still underwater, the adult covers it with a fingertip. Keep the other end open and submerged. Check the hose for trapped air.",
+      "Chase out the bubbles",
+      "Bend the hose into a loose loop and sink it all in the upper tub. Keep both ends open and under water. Under water, raise one end higher than the loop so the bubbles leave through it. Can you see none in the hose? Never suck on it!",
     ]
   - [
-      "Over the rim",
-      "🧑 The adult moves the sealed end over the lower tub, below the upper water level. Stand the ruler (zero at the upper tub floor) and hold the inlet at 1 cm. Signal the adult to lift the finger. Does water flow down? 💥 Water first climbs over the rim!",
+      "Plug one end",
+      "Under water, press a finger on one end of the hose. This is now the lower end. Leave the other end open under water. This is the upper end. Keep your finger on.",
+    ]
+  - [
+      "Carry the end over the rim",
+      "🧑 An adult steadies the upper tub. With one hand, hold the hose above the upper tub so its end stays under water. With the other, move the plugged end over the lower tub. Is it below the upper water surface, as the dashed line shows?",
+    ]
+  - [
+      "Let the water go",
+      "Look from the front and hold the upper end at the 1 cm line. Grip the hose above the lower end and lift your finger. Hold both ends still until the flow stops. 💥 The water climbs uphill over the rim!",
+    ]
+  - [
+      "Measure and pour back",
+      "Take out the hose. Stand the ruler in the upper tub with zero on the floor, read the height of the water and write it down. Then take the lower tub in both hands and pour the water back up. Top up to the 3 cm line. Fill the hose again before the next try.",
+    ]
+checks:
+  - ["No water runs at all", "There is air in the hose. Sink it all, chase out the bubbles and plug one end again."]
+  - [
+      "The flow stops at once",
+      "The upper end came out of the water. Fill the hose again and hold the end at the line all the time.",
     ]

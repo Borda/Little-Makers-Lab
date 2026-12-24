@@ -1,65 +1,47 @@
-"""Fit three square foundations beneath one rice-filled pot.
+"""Fit three square foundations beneath one rice-filled tower with a single leg.
 
 Purpose: Illustrate the sand settlement experiment and verify the starting geometry.
-Scope: Use centimetres for the pot, tray and three bases. The sand surface starts flat in every trial.
+Scope: Use centimetres for the pot, leg, tray and three bases. The sand surface starts flat in every trial.
 Usage: Run make model sand-foundation from the repository root.
-Outputs: Save the middle base setup after checking all three contact areas and clearances.
-Failure: Raise an error on misplaced parts, a mismatched contact or inadequate tray clearance.
+Outputs: Save the tower on the 3 cm square after checking all three contact areas and clearances.
+Failure: Raise an error on misplaced parts, a mismatched contact, a wrong volume or inadequate tray clearance.
 Used by: The sand foundation card's local model, preview and opening render.
 """
 
-from math import cos, isclose, sin, tau
+from math import isclose, pi
 
 import bpy
-from geometry import box_bounds
+from geometry import box_bounds, smooth_cylinder
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
 
-def _pot(base, height, radius, lid_height):
-    """Build the pot from rings with a flat base and a rounded shoulder."""
-    profile = [(0, 0.96), (0.25, 0.99), (1.2, 1), (height - 1.0, 1), (height - 0.35, 0.94), (height, 0.86)]
-    count = 64
-    points = [
-        (radius * ratio * cos(i * tau / count), radius * ratio * sin(i * tau / count), base + z)
-        for z, ratio in profile
-        for i in range(count)
-    ]
-    faces = [tuple(reversed(range(count)))]
-    for ring in range(len(profile) - 1):
-        for i in range(count):
-            j = (i + 1) % count
-            faces.append((ring * count + i, ring * count + j, (ring + 1) * count + j, (ring + 1) * count + i))
-    faces.append(tuple(range(len(points) - count, len(points))))
-    mesh = bpy.data.meshes.new("Flat-bottom pot")
-    mesh.from_pydata(points, [], faces)
-    mesh.update()
-    body = bpy.data.objects.new("Blue plastic pot", mesh)
-    bpy.context.collection.objects.link(body)
-    body.data.materials.append(material("Blue plastic", (0.026, 0.32, 0.62), (10, 10, 18), 0.012, 0.33))
-    for face in mesh.polygons[1:-1]:
-        face.use_smooth = True
-
-    bpy.ops.mesh.primitive_cylinder_add(
-        vertices=count, radius=radius * 0.93, depth=lid_height, location=(0, 0, base + height + lid_height / 2)
-    )
-    lid = bpy.context.object
-    lid.name = "Aluminium lid"
-    lid.data.materials.append(material("Satin aluminium", (0.75, 0.79, 0.77), (25, 25, 20), 0.014, 0.35))
-    bevel = lid.modifiers.new("Rounded lid lip", "BEVEL")
-    bevel.width = 0.11
-    bevel.segments = 4
-    return body
+def _tower(base: float, d: dict) -> tuple:
+    """Stand the leg on the given height and the full pot centrally on the leg."""
+    leg_side, height, radius = d["leg_side"], d["pot_height"], d["pot_radius"]
+    red = material("Red wooden block", (0.62, 0.075, 0.035), (9, 9, 14), 0.008)
+    leg = box("Single leg", (0, 0, base + leg_side / 2), (leg_side,) * 3, red, 0.07)
+    bottom = base + leg_side
+    pale = material("Cream plastic", (0.80, 0.74, 0.58), (10, 10, 18), 0.008, 0.33)
+    body = smooth_cylinder("Pot of rice", (0, 0, bottom + height / 2), radius, height, pale, sides=64)
+    blue = material("Blue plastic lid", (0.05, 0.30, 0.66), (10, 10, 18), 0.008, 0.33)
+    lid_height = d["lid_height"]
+    top = (0, 0, bottom + height + lid_height / 2)
+    lid = smooth_cylinder("Lid", top, radius + 0.2, lid_height, blue, sides=64)
+    return leg, body, lid
 
 
 def assemble() -> None:
-    """Check all three plates on the same level sand surface beneath the same pot."""
+    """Check the bare leg and both squares on the same level sand surface beneath the same pot."""
     d = dimensions()
     length, width, depth = d["tray_length"], d["tray_width"], d["tray_depth"]
-    sand_depth, plate_depth = d["sand_depth"], d["plate_thickness"]
-    widths = d["plate_widths"]
-    if not (0 < sand_depth < depth and 0 < widths[0] < widths[1] < widths[2]):
+    sand_depth, card_depth, leg_side = d["sand_depth"], d["square_thickness"], d["leg_side"]
+    squares = d["square_widths"]
+    if not (0 < sand_depth < depth and 0 < leg_side < squares[0] < squares[1]):
         raise ValueError("The tray needs freeboard and three increasing base widths")
+    capacity = pi * (d["pot_radius"] - d["pot_wall"]) ** 2 * (d["pot_height"] - d["pot_wall"])
+    if not 250 <= capacity < 260:
+        raise ValueError("The pot must be full with 250 ml of rice")
 
     enamel = material("Teal tray", (0.025, 0.32, 0.29), (11, 11, 11), 0.006, 0.29)
     sand = material("Golden play sand", (0.68, 0.42, 0.19), (25, 25, 25), 0.10, 0.91)
@@ -73,27 +55,32 @@ def assemble() -> None:
     if not isclose(sand_z[0], box_bounds(floor)[2][1], abs_tol=0.00001):
         raise ValueError("The sand must touch the tray floor")
 
-    pot = _pot(sand_depth + plate_depth, d["pot_height"], d["pot_radius"], d["lid_height"])
-    pot_x, pot_y, pot_z = box_bounds(pot)
-    for size in widths:
-        plate = box(
-            "Square card foundation", (0, 0, sand_depth + plate_depth / 2), (size, size, plate_depth), card, 0.02
-        )
-        plate_x, plate_y, plate_z = box_bounds(plate)
-        if not (sand_x[0] < plate_x[0] < plate_x[1] < sand_x[1] and sand_y[0] < plate_y[0] < plate_y[1] < sand_y[1]):
-            raise ValueError("The plate must stand entirely on the sand")
-        for plate_axis, pot_axis in ((plate_x, pot_x), (plate_y, pot_y)):
+    # The tower keeps its height over the 3 cm square. The other trials only change what touches the sand.
+    leg, body, _ = _tower(sand_depth + card_depth, d)
+    leg_x, leg_y, leg_z = box_bounds(leg)
+    if not isclose(leg_z[1], box_bounds(body)[2][0], abs_tol=0.00001):
+        raise ValueError("The pot must rest on the leg")
+    for size in (leg_side, *squares):
+        if size == leg_side:
+            base_x, base_y = leg_x, leg_y
+        else:
+            center = (0, 0, sand_depth + card_depth / 2)
+            square = box("Card foundation", center, (size, size, card_depth), card, 0.02)
+            base_x, base_y, base_z = box_bounds(square)
+            if not (isclose(base_z[0], sand_z[1], abs_tol=0.00001) and isclose(base_z[1], leg_z[0], abs_tol=0.00001)):
+                raise ValueError("The square must contact both the sand and the leg")
+        for base_axis, leg_axis, sand_axis in ((base_x, leg_x, sand_x), (base_y, leg_y, sand_y)):
             if not (
-                isclose(plate_axis[1] - plate_axis[0], size, abs_tol=0.00001)
-                and isclose(sum(plate_axis), sum(pot_axis), abs_tol=0.00001)
+                isclose(base_axis[1] - base_axis[0], size, abs_tol=0.00001)
+                and isclose(sum(base_axis), sum(leg_axis), abs_tol=0.00001)
+                and sand_axis[0] < base_axis[0] < base_axis[1] < sand_axis[1]
             ):
-                raise ValueError("The foundation must have the intended size and centre")
-        if not (isclose(plate_z[0], sand_z[1], abs_tol=0.00001) and isclose(plate_z[1], pot_z[0], abs_tol=0.00001)):
-            raise ValueError("The base must contact both the sand and the pot")
-        margin = min(plate_x[0] - sand_x[0], plate_y[0] - sand_y[0])
-        print(f"Foundation {size:g} cm: {size**2:g} cm² footprint, {margin:g} cm minimum clearance, pot seated")
-        if size != widths[1]:
-            bpy.data.objects.remove(plate, do_unlink=True)
+                raise ValueError("The foundation must have the intended size and centre on the sand")
+        margin = min(base_x[0] - sand_x[0], base_y[0] - sand_y[0])
+        print(f"Foundation {size:g} cm: {size**2:g} cm² footprint, {margin:g} cm minimum clearance")
+        if size == squares[1]:
+            bpy.data.objects.remove(square, do_unlink=True)
+    print(f"Pot: {capacity:.0f} ml, held {leg_side:g} cm above its base, {sand_depth:g} cm of sand below")
 
     table = material("Pale blue worktop", (0.57, 0.68, 0.74), (13, 13, 9), 0.009)
     box("Table", (0, 0, -0.8), (140, 135, 1), table, 0.1)

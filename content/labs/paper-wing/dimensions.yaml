@@ -1,11 +1,13 @@
-# Centimetres. Angles in degrees name the rise of the edge facing the fan.
-wing_span: 16
+# Centimetres. The books lie at the table edge and the wing sticks out past it.
+wing_length: 18
 wing_chord: 6
-paper_thickness: 0.02
-jaw_length: 7
-jaw_width: 1.15
-jaw_thickness: 0.55
-grip_depth: 1
-tilts: [0, 15, -15]
+grip_depth: 3
+wing_droop: 2
+paper_thickness: 0.025
+book_length: 21
+book_width: 15
+book_thickness: 2
+prop_overlap: 3
+mark_distance: 20
 fan_length: 20
 fan_width: 15

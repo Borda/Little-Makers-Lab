@@ -1,9 +1,9 @@
-# Centimetres. Fold the long strip at 2, 10, 14 and 22 cm.
-width: 5
-sloped_panel: 8
-crown: 4
-tab: 2
-pad_length: 4
-initial_gap: 19
-tie_cut: 24
+# Centimetres. Fold the strip at 3, 10, 16 and 23 cm, always to the same side.
+width: 6
+sloped_panel: 7
+crown: 6
+tab: 3
+initial_gap: 16
+tie_cut: 15
+block: 3
 card_thickness: 0.06

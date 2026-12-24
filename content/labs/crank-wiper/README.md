@@ -2,9 +2,9 @@
 
 ## 🔎 Question and controls
 
-Compare the wiper sweep for two connecting-rod holes using the same rigid cardboard crank, rod and base. Set the wiper above the horizontal pivot line before joining the rod. Start the crank from its rim mark and move through one complete turn. Look straight down at the right edge of the wiper where it crosses the 7.5 cm arc. Use that edge at both reversing positions in both settings. Subtract the smaller reading from the larger. Reset from the same start mark for the farther hole and for the optional repeat of the nearer hole. A child can demonstrate the repeatable sweep without changing the speed or adding a motor. Piston and crank shows straight travel instead of angular sweep.
+Compare how far the wiper swings with the rod in the hole nearer its pivot and in the farther hole. Keep the same disc, rod, base and direction of turning. Turn the disc so the rod starts to the right of A, then extend the base line across the left side of the disc in pencil. This start mark meets the line again after one turn. Stop where the wiper turns back, look straight down and read the angle where its right edge crosses the 7.5 cm arc. Subtract the smaller reading from the larger. A child can circle a guess, move the pin and show both sweeps to a friend. The challenge asks for a fly that the wiper reaches from only one hole. Piston and crank shows straight travel instead of an angle.
 
-Build on a clear table. An adult punches the holes and helps move the split pin. Use the same split pin and spacer in both holes. Cover the two underside pin ends with tape and stop if a pin loosens or a link binds. Estimated consumables cost is CZK 10–30 for tape and fasteners with reused card. Use borrowed tools. No purchases recorded.
+Build on a clear table. An adult pierces the 13 holes with an awl on thick card. The child does everything else. Join the rod to the disc and wiper before mounting them, because fingers cannot reach the pin legs once the parts sit 3 mm above the base. Moving the rod means freeing the pin at B, lifting the wiper and refitting it. Tape every spread leg. Stop if a part jams or a pin loosens. Estimated consumables cost is CZK 10–30 for tape and fasteners with reused card. Use borrowed tools. No purchases recorded.
 
 ## 🔬 Checked science
 
@@ -12,10 +12,18 @@ Build on a clear table. An adult punches the holes and helps move the split pin.
 
 ## 📐 Geometry
 
-The fixed pivots are 10 cm apart. The crank throw is 1.5 cm, the rod length 9 cm between holes and the wiper tip radius 8 cm. For each hole, the model checks rigid closure, base fit and clearance at 361 crank positions. At 3.5 cm the sweep is 51.5° with 2.80 cm minimum disc-to-wiper clearance. At 5.5 cm the sweep is 31.8° with 4.20 cm clearance. The card spacers separate the links from the base and from each other. The right edge crosses the 7.5 cm arc 5.36° below the centreline angle in both settings. A plan view sampled at 3,601 crank positions per setting puts the readings at 86.3°–137.8° for the nearer hole and 95.1°–126.9° for the farther hole. The rod clears the reading edge by at least 0.53 cm at the inner and outer ends of the tick marks. Check the real split-pin legs, flex, friction and scale readings in a physical trial.
+The fixed pivots are 10 cm apart. The disc is 6 cm wide with a crank throw of 1.5 cm. The rod measures 9 cm between holes. The rod and wiper are 2 cm wide and the wiper tip reaches 8 cm from its pivot. The spacers are 1.5 cm squares of card 3 mm thick. For each hole the model checks rigid closure, base fit and clearance at 361 crank positions.
+
+| Rod hole (cm from pivot) | Sweep (°) | Scale readings (°) | Joint travel (cm) | Disc to wiper (cm) | Rod to reading edge (cm) |
+| ------------------------ | --------- | ------------------ | ----------------- | ------------------ | ------------------------ |
+| 3.5                      | 51.5      | 84.0–135.5         | 3.04              | 2.00               | 2.19                     |
+| 5.5                      | 31.8      | 92.8–124.6         | 3.01              | 3.40               | 0.33                     |
+
+Both joints travel almost the same distance, which supports the explanation on the card. The right edge crosses the arc 7.66° below the centreline in both settings, so it cancels in the difference. The model also confirms that legs spread sideways under the disc clear the square spacer at A and that the spacer under the rod clears the pin head there. The scale fills the lower half of the cutting sheet, so the moving parts keep their lengths. Check the real pin legs, flex, friction and scale readings in a physical trial.
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Walking linkage*. Redraw the illustrations in the shared style. Rearrange the picture guide into 11 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Wiper parts and angle scale* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Crank wiper* and revise the trial heading.
 - **v1.0** — Introduce *Crank wiper* as a Czech and English activity card with illustrations, a checked 3D model.

@@ -1,16 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <rect data-map="hide" width="400" height="220" fill="#426277"/>
-  <rect x="14" y="12" width="372" height="196" rx="4" fill="#fff9e9" stroke="#30455b" stroke-width="2"/>
-  <circle cx="200" cy="37" r="13" fill="#f3bd46" stroke="#8c5c15" stroke-width="2"/>
-  <path d="M92 124L200 37 200 86M200 37L308 124" fill="none" stroke="#a9a197" stroke-width="2"/>
-  <path d="M92 124Q147 86 200 86T308 124" fill="none" stroke="#30455b" stroke-width="3"/>
-  <path d="M132 100l-11-3m11 3-6 10m103-23-9-6m9 6-10 5m65 16-6-10m6 10-12-1" fill="none" stroke="#30455b" stroke-width="3"/>
-  <circle cx="92" cy="124" r="5" fill="#253b4d"/>
-  <circle cx="200" cy="86" r="5" fill="#253b4d"/>
-  <circle cx="308" cy="124" r="5" fill="#253b4d"/>
-  <text x="93" y="101" text-anchor="middle" fill="#203849" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">A</text>
-  <text x="200" y="113" text-anchor="middle" fill="#203849" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">B</text>
-  <text x="307" y="101" text-anchor="middle" fill="#203849" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">C</text>
-  <circle cx="145" cy="97" r="12" fill="#9d7958" stroke="#61432a" stroke-width="2"/>
-  <path d="M145 97l-36 59" fill="none" stroke="#2b6aa2" stroke-width="9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" stroke-linecap="round" stroke-linejoin="round">
+  <title>Paper comet beside its track</title>
+  <rect data-map="hide" x="0" y="0" width="400" height="180" rx="0" fill="#A8794F"/>
+  <rect x="79.715" y="4.95" width="240.57" height="170.1" rx="2" fill="#FFFDF5" stroke="#4A6273" stroke-width="2"/>
+  <path d="M79.7 90.0L87.0 90.0M92.0 90.0L99.3 90.0M104.3 90.0L111.5 90.0M116.5 90.0L123.8 90.0M128.8 90.0L136.1 90.0M141.1 90.0L148.4 90.0M153.4 90.0L160.7 90.0M165.7 90.0L172.9 90.0M177.9 90.0L185.2 90.0M190.2 90.0L197.5 90.0M202.5 90.0L209.8 90.0M214.8 90.0L222.1 90.0M227.1 90.0L234.3 90.0M239.3 90.0L246.6 90.0M251.6 90.0L258.9 90.0M263.9 90.0L271.2 90.0M276.2 90.0L283.5 90.0M288.5 90.0L295.7 90.0M300.7 90.0L308.0 90.0M313.0 90.0L320.3 90.0" fill="none" stroke="#B4BEC6" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M200.0 5.0L200.0 11.7M200.0 16.7L200.0 23.3M200.0 28.3L200.0 35.0M200.0 40.0L200.0 46.7M200.0 51.7L200.0 58.4M200.0 63.4L200.0 70.0M200.0 75.0L200.0 81.7M200.0 86.7L200.0 93.4M200.0 98.4L200.0 105.1M200.0 110.1L200.0 116.7M200.0 121.7L200.0 128.4M200.0 133.4L200.0 140.1M200.0 145.1L200.0 151.8M200.0 156.8L200.0 163.4M200.0 168.4L200.0 175.1" fill="none" stroke="#B4BEC6" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M200 90L127.1 57.6" fill="none" stroke="#8B98A3" stroke-width="2"/>
+  <path d="M200 90L200.0 114.3" fill="none" stroke="#8B98A3" stroke-width="2"/>
+  <path d="M200 90L272.9 57.6" fill="none" stroke="#8B98A3" stroke-width="2"/>
+  <path d="M127.1 57.6L131.0 63.5L134.9 69.1L138.8 74.3L142.7 79.2L146.5 83.8L150.4 88.1L154.3 92.0L158.2 95.7L162.1 99.0L166.0 102.0L169.9 104.6L173.8 107.0L177.6 109.0L181.5 110.7L185.4 112.0L189.3 113.1L193.2 113.8L197.1 114.2L201.0 114.3L204.9 114.0L208.7 113.5L212.6 112.6L216.5 111.4L220.4 109.9L224.3 108.0L228.2 105.8L232.1 103.3L236.0 100.5L239.9 97.4L243.7 93.9L247.6 90.1L251.5 86.0L255.4 81.6L259.3 76.8L263.2 71.7L267.1 66.3L271.0 60.6L274.8 54.5L278.7 48.2L282.6 41.5" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M136.1 63.7L136.8 71.7L129.4 68.7" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M211.5 109.0L219.4 110.3L214.7 116.7" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M275.6 45.3L282.6 41.5L282.9 49.5" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <circle cx="200" cy="90" r="8.1" fill="#F3BD46" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="127.1" cy="57.6" r="3.078" fill="#153449"/>
+  <circle cx="200" cy="114.3" r="3.078" fill="#153449"/>
+  <circle cx="272.9" cy="57.6" r="3.078" fill="#153449"/>
+  <text data-role="part" x="109.82" y="80.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
+  <text data-role="part" x="290.18" y="80.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">C</text>
+  <text data-role="part" x="183.2" y="137.1" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
+  <g transform="translate(175.7 151.56)">
+    <circle cx="0" cy="0" r="8.1" fill="#C79A6B" stroke="#8F4A26" stroke-width="2"/>
+    <rect x="0" y="-3.24" width="40.5" height="6.48" rx="1" fill="#2B6AA2" stroke="#1F4E86" stroke-width="1.5"/>
+    <rect x="-3.402" y="-4.86" width="6.804" height="9.72" rx="1" fill="#F2DE94" stroke="#8A5A12" stroke-width="1"/>
+  </g>
 </svg>

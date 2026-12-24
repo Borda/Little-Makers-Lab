@@ -1,7 +1,7 @@
 """Build the fingertip matching scene and check its measurement clearances.
 
-Purpose: Show a supported fingertip and a freely hovering fingertip beside an upright scale.
-Scope: Illustrate one seated setup with household books and an example error. The hands
+Purpose: Show a supported and a freely hovering fingertip at one height beside an upright scale.
+Scope: Illustrate one seated setup with household books. The hands
     are posed meshes and the support heights are examples. Centimetres come from out/geometry.json.
 Usage: Run make model mirrored-hands or make lab mirrored-hands from the repository root.
 Outputs: Populate the shared Blender studio with both hands, a stack of books and a ruler in clay.
@@ -10,9 +10,10 @@ Failure: Raise an error if a fingertip misses its support or the scale cannot sh
 Used by: Standalone prints and chapter artwork through the shared studio.
 """
 
-from math import isclose
+from math import isclose, radians
 
 import bpy
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 
@@ -28,20 +29,20 @@ def _oval(name, center, radii, surface):
     return obj
 
 
-def _hand(side, tip, height, skin, fabric, nail):
-    """Pose a palm-down pointing hand and join its overlapping skin volumes."""
+def _hand(side, tip, height, slope, skin, fabric, nail):
+    """Pose a hand pointing down at the given slope and join its overlapping skin volumes."""
     palm_x = tip + 4.7
     parts = [
         _oval("Index pad", (side * tip, 0, height + 0.63), (0.78, 0.67, 0.63), skin),
         _oval("Index finger", (side * (tip + 1.65), 0.03, height + 0.78), (1.95, 0.71, 0.7), skin),
         _oval("Palm", (side * palm_x, 1.65, height + 1.25), (2.76, 2.15, 1.13), skin),
-        _oval("Thumb", (side * (tip + 3.35), -0.5, height + 1.12), (1.6, 0.62, 0.66), skin),
+        _oval("Thumb", (side * (tip + 4.2), -0.75, height + 0.9), (1.55, 0.62, 0.66), skin),
         _oval("Wrist", (side * (palm_x + 2.6), 1.85, height + 1.5), (2.28, 1.64, 1.16), skin),
     ]
     for digit, y, x, length in [
-        ("Middle", 1.43, 2.45, 1.52),
-        ("Ring", 2.61, 2.8, 1.39),
-        ("Little", 3.6, 3.35, 1.32),
+        ("Middle", 1.43, 3.75, 1.4),
+        ("Ring", 2.61, 4.0, 1.3),
+        ("Little", 3.6, 4.35, 1.2),
     ]:
         parts.append(_oval(digit, (side * (tip + x), y, height + 1), (length, 0.66, 0.76), skin))
 
@@ -64,7 +65,18 @@ def _hand(side, tip, height, skin, fabric, nail):
     sleeve = _oval("Knit sleeve", (side * (palm_x + 13.2), 2.5, height + 1.95), (12, 2.22, 1.72), fabric)
     cuff = box("Knit cuff", (side * (palm_x + 4.05), 1.95, height + 1.7), (1.65, 3.78, 2.83), fabric, 0.7)
     fingernail = _oval("Index nail", (side * (tip + 0.32), 0, height + 1.22), (0.64, 0.48, 0.15), nail)
-    return hand, sleeve, cuff, fingernail
+    # Raise the wrist about the fingertip, then set the lowest point of the pad at the wanted height.
+    pivot = Vector((side * tip, 0, height + 0.63))
+    turn = Matrix.Translation(pivot) @ Matrix.Rotation(radians(-side * slope), 4, "Y") @ Matrix.Translation(-pivot)
+    group = (hand, sleeve, cuff, fingernail)
+    bpy.context.view_layer.update()
+    for obj in group:
+        obj.matrix_world = turn @ obj.matrix_world
+    bpy.context.view_layer.update()
+    pad = min(_points(hand), key=lambda v: v.z)
+    for obj in group:
+        obj.location += Vector((side * tip - pad.x, 0, height - pad.z))
+    return group
 
 
 def _book(d, z, cloth, pages):
@@ -115,7 +127,7 @@ def _check_fit(d, cover, ruler, stand, reference, matching, target, difference):
 
 
 def assemble() -> None:
-    """Check all three stack heights and keep the two-book comparison in the opening."""
+    """Check all three stack heights and keep the two-book setup in the opening."""
     d = dimensions()
     book_height = d["book_height"]
     first, middle, last = d["book_counts"]
@@ -126,7 +138,7 @@ def assemble() -> None:
     skin = material("Warm skin", (0.73, 0.38, 0.22), (11, 11, 11), 0.004, 0.60)
     nail = material("Index nails", (0.78, 0.44, 0.35), (9, 9, 9), 0.007, 0.44)
     sleeve = material("Blue cotton knit", (0.049, 0.19, 0.36), (10, 25, 20), 0.038)
-    ruler_color = material("Golden acrylic", (0.95, 0.57, 0.095), (12, 12, 12), 0.005, 0.37)
+    ruler_color = material("Blue acrylic", (0.11, 0.42, 0.78), (12, 12, 12), 0.005, 0.37)
     ink = material("Scale markings", (0.04, 0.029, 0.021), (1, 1, 1), 0, 0.73)
     clay_color = material("Rose modelling clay", (0.53, 0.13, 0.19), (9, 13, 15), 0.035)
     clay_width, clay_depth, clay_height = d["clay_base"]
@@ -142,8 +154,9 @@ def assemble() -> None:
     tip = d["tip_center"]
     setup_height = middle * book_height
     difference = d["example_difference"]
-    supported = _hand(-1, tip, setup_height, skin, sleeve, nail)
-    free = _hand(1, tip, setup_height - difference, skin, sleeve, nail)
+    slope = d["hand_slope"]
+    supported = _hand(-1, tip, setup_height, slope, skin, sleeve, nail)
+    free = _hand(1, tip, setup_height, slope, skin, sleeve, nail)
     for count in (first, last, middle):
         target = count * book_height
         # The same two meshes also check an exact match and an offset at each height.
@@ -151,11 +164,11 @@ def assemble() -> None:
             obj.location.z += target - setup_height
         for offset in (0, difference):
             for obj in free:
-                obj.location.z += target - setup_height + difference - offset
+                obj.location.z += target - setup_height - offset
             bpy.context.view_layer.update()
             _check_fit(d, books[count - 1][0], ruler, stand, supported[0], free[0], target, offset)
             for obj in free:
-                obj.location.z -= target - setup_height + difference - offset
+                obj.location.z -= target - setup_height - offset
         for obj in supported:
             obj.location.z -= target - setup_height
     for obj in books[last - 1][1]:

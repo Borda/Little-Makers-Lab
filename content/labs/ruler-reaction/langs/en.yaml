@@ -1,25 +1,48 @@
 title: Falling ruler
-question: 🔮 Predict – How many cm will the ruler fall before you catch it?
+question: 🔮 Predict – How many cm will the paper ruler fall before you catch it?
 materials:
-  - item: 📄 1 A4 sheet of paper
+  - item: 📄 2 sheets of A4 paper (second to extend it)
 tools:
-  - item: 📏 Ruler
-  - item: ✏️ Pencil
+  - item: 📏 Ruler, ✏️ pencil
+  - item: 🟨 Sticky tape, table to rest your arm on
 steps:
-  - ↪️ Fold the sheet lengthwise three times. Mark a scale on the strip every 1 cm from 0 to 28 cm.
-  - 🧑 Ask for help holding the strip upright with zero down. Put your thumb and index finger at zero without touching it.
-  - Your helper drops the strip without warning. Catch it and read the cm at your thumb.
-  - Pick a secret target in cm. Try three drops from zero with the same hand. ✅ Record cm or a dash for a miss.
+  - ↪️ Fold the sheet in half three times, long edge to long edge. Run a fingernail along the folds.
+  - Lay a ruler along the strip. Draw a line every 1 cm from 0 to 28.
+  - Your helper holds the strip above 28, zero down. Open your fingers, zero at your thumb’s top edge.
+  - Write your guess. Your helper lets go silently. Catch the strip and read the cm at your thumb’s top edge. ✅ Write down the drop. Do it three times.
 rows: [Trial, Guess (cm), Drop (cm)]
 variants: ["1.", "2.", "3."]
-reason: Closing your fingers takes a moment after you see the strip fall. The longer it falls, the farther it goes.
-help: Release the strip over a clear space. Pick it up after it lands.
+reason: Your eye tells your brain about the drop, then your brain tells your finger muscles. That takes a moment, so the strip falls on. Did your guess match? Braking a bike takes a moment too.
+help: A friend can help too. Let go within 5 seconds, at varying moments, over clear floor. Pick the strip up after it lands.
+easier: Your helper counts to three aloud and lets go on ‘three’.
+next: One hand caught. What if each gets its own job?
 challenges:
-  - You are the starter. Show your helper where to line up zero.
-  - Which catch is closest to the target? How many centimetres off was it?
-  - Predict drop lengths. Try three more from zero, with ‘now’. Read at your thumb.
+  child: How many cm apart are your shortest and longest drops?
+  teen: Change only the signal. Your helper says ‘now’ on release. Guess how many cm the drop changes, then try three.
 how: 🛠️ Fold a paper ruler
 why: 💡 Understand the delay
 test: 🧪 Compare three drops
 improve: 🚀 Try another change
 gap: Scale range
+construction:
+  - [
+      "Draw the scale",
+      "Line up the ruler’s zero with the short edge of the strip. Hold the ruler with one hand and draw lines every 1 cm with the other. Write the numbers 0, 5, 10, 15, 20, 25 and 28.",
+    ]
+  - [
+      "Get your hand ready",
+      "Choose a hand and catch all three drops with it. Rest your forearm on a table with your hand past the edge. Your thumb is in front of the strip, your fingers behind it. Leave a gap between them as wide as the strip.",
+    ]
+  - [
+      "Read the drop",
+      "After the catch, do not lift your hand. Find the number at the top edge of your thumb. In the picture it is 7 cm. Then bring zero back to your thumb and try the next drop.",
+    ]
+checks:
+  - [
+      "The strip slips through",
+      "Write a dash. Does it keep slipping through? Fold the second sheet. Tape its short edge onto line 28 and keep drawing lines, 29, 30 up to 56. Your helper now holds the strip above number 56.",
+    ]
+  - [
+      "The strip springs open",
+      "Lay the folded strip on a table. Run a fingernail along every fold once more. A piece of tape across the top end above number 28 helps too.",
+    ]

@@ -1,6 +1,6 @@
 """Build the balloon rocket line and check both balloon sizes at the start flag.
 
-Purpose: Check the string span, the straw bore, each balloon width, the tape reach and the free run to the far chair.
+Purpose: Check the string span, the straw bore, each balloon width, the tape reach, the peg and the free run to the far chair.
 Scope: Work in centimetres from the prepared geometry. Treat the string as taut and the balloon as an ellipsoid
     whose width is the measured size. The straw hangs with its bore resting on the string. Tape follows the
     straw and the balloon section at its own position. The view freezes the start. It does not simulate thrust,
@@ -52,7 +52,7 @@ def _line(d):
     path.points.add(1)
     path.points[0].co = (a, 0, d["line_height"], 1)
     path.points[1].co = (b, 0, d["line_height"], 1)
-    curve.materials.append(material("White cotton", (0.85, 0.83, 0.78), (14, 14, 14), 0.01))
+    curve.materials.append(material("Brown cotton string", (0.36, 0.13, 0.04), (14, 14, 14), 0.01))
     bpy.context.collection.objects.link(bpy.data.objects.new("String", curve))
     check_length("String with knots", path.calc_length() + 2 * d["knot"], d["string"])
     print(f"Span between rails {span:g} cm, {d['knot']:g} cm wound on each rail")
@@ -69,7 +69,7 @@ def _straw_and_flag(d, a):
     box("Start flag", (flag_x, 0, h - d["flag_drop"] / 2 + d["cord_radius"]), (fw, 0.2, d["flag_drop"]), tape, 0.05)
     axis = h + d["cord_radius"] - d["straw_bore"]
     centre = flag_x + fw / 2 + d["straw_length"] / 2
-    straw = material("Blue straw", (0.04, 0.33, 0.75), (20, 20, 20), 0.004, 0.3)
+    straw = material("Teal straw", (0.05, 0.45, 0.4), (20, 20, 20), 0.004, 0.3)
     tube = beveled_cylinder("Straw", (centre, 0, axis), d["straw_radius"], d["straw_length"], straw, horizontal=True)
     (rear, _), _, _ = mesh_bounds(tube)
     check_length("Straw rear at flag", round(rear, 4), round(flag_x + fw / 2, 4))
@@ -104,6 +104,20 @@ def _tape_profile(d, rc, zc, axis):
     return left + list(reversed(arc)) + rim, foot
 
 
+def _peg(d, tip, zc):
+    """Close the twisted neck from behind with one jaw above and one jaw below it."""
+    wood = material("Beech peg", (0.62, 0.4, 0.22), (2, 10, 10), 0.01)
+    r, length, x = d["neck_radius"], d["peg_length"], tip + d["peg_grip"]
+    parts = [box("Peg jaw", (x - length / 2, 0, zc + s * (r + 0.4)), (length, 1, 0.8), wood, 0.12) for s in (-1, 1)]
+    for part in parts:
+        z0, z1 = mesh_bounds(part)[2]
+        _close("Peg jaw on neck", min(abs(z0 - zc), abs(z1 - zc)), r)
+    steel = material("Steel spring", (0.14, 0.17, 0.2), (10, 10, 10), 0.01)
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.55, depth=1.1, location=(x - 3.2, 0, zc), rotation=(pi / 2, 0, 0))
+    bpy.context.object.data.materials.append(steel)
+    return [*parts, bpy.context.object]
+
+
 def _balloon(d, width, centre, axis, tape, chairs):
     """Add one balloon, its neck and two tape strips; check its size, tape reach and clearances."""
     half_length, b = d["stretch"] * width / 2, width / 2
@@ -129,16 +143,17 @@ def _balloon(d, width, centre, axis, tape, chairs):
         profile, foot = _tape_profile(d, rc, zc, axis)
         parts.append(_tape("Tape strip", d, centre + offset, profile, tape))
     tip = mesh_bounds(neck)[0][0]
-    behind = tip - (chairs[0] + d["rail"] / 2)
+    parts += _peg(d, tip, zc)
+    behind = tip + d["peg_grip"] - d["peg_length"] - (chairs[0] + d["rail"] / 2)
     run = chairs[1] - d["rail"] / 2 - x1
     neck_top = mesh_bounds(neck)[2][1]
     if z0 <= 0.2 or behind <= 0 or neck_top >= d["line_height"] - d["flag_drop"]:
-        raise ValueError("Keep the balloon off the floor, the neck clear of the chair and under the flag")
+        raise ValueError("Keep the balloon off the floor, the peg clear of the chair and under the flag")
     if run < d["measure_length"] - d["straw_length"] - d["flag_width"]:
         raise ValueError("Leave a run as long as the tape measure")
     print(
         f"{width:g} cm balloon: {2 * half_length:.2f} cm long, {z0:.1f} cm above floor, "
-        f"neck {behind:.1f} cm from chair, tape foot {foot:.2f} cm, free run {run:.1f} cm"
+        f"peg {behind:.1f} cm from chair, tape foot {foot:.2f} cm, free run {run:.1f} cm"
     )
     return parts
 

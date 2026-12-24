@@ -1,19 +1,43 @@
 """Assemble the flat and crumpled clear map sleeves and fit their droplets.
 
-Purpose: Give the map legibility experiment an editable model illustrating the same route through both covers.
+Purpose: Give the map legibility experiment an editable model with one map that fits either sleeve.
 Scope: Dimensions are nominal centimetres. The film creases and each drop shape describe one admissible
     layout. The model establishes fit and placement, and it has no readability or water-resistance test.
 Usage: Run make model map-case or make render map-case from the repository root.
-Outputs: Add the two film assemblies, route marks, droplets and tray to the usual Blender studio scene.
+Outputs: Add the filled smooth sleeve on a tray and the empty crumpled one on a cloth to the studio scene.
 Failure: Insufficient film overlap, map interference or missing droplet contact stops generation.
 Used by: The illustrated standalone lab and publication overview artwork.
 """
 
-from math import cos, isclose, sin, tau
+from math import cos, hypot, isclose, sin, tau
 
 import bpy
 from mathutils import Vector
 from studio import box, dimensions, light, material
+
+#: Ends of the straight folds left in the crumpled film, in centimetres from its middle.
+FOLDS = [
+    ((-11, 3), (-6.5, 5)),
+    ((-6.5, 5), (-1, 8)),
+    ((-6.5, 5), (-3.5, -1.5)),
+    ((-3.5, -1.5), (-6, -8)),
+    ((-3.5, -1.5), (3.2, -4.2)),
+    ((3.2, -4.2), (5.5, -8)),
+    ((3.2, -4.2), (3.5, 5.2)),
+    ((3.5, 5.2), (1.5, 8)),
+    ((3.5, 5.2), (11, 2.2)),
+    ((3.2, -4.2), (11, -3.2)),
+]
+
+
+def _ridge(x, y):
+    """Rise of the film from 0 beside a fold to 1 on its crest."""
+    nearest = 9.0
+    for (ax, ay), (bx, by) in FOLDS:
+        dx, dy = bx - ax, by - ay
+        along = max(0, min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy)))
+        nearest = min(nearest, hypot(x - ax - along * dx, y - ay - along * dy))
+    return max(0, 1 - nearest / 0.5)
 
 
 def _stroke(name, paths, radius, finish):
@@ -35,18 +59,16 @@ def _stroke(name, paths, radius, finish):
 
 
 def _film(d, center, rumple, finish, crease_finish):
-    """Make a single clear sheet with tapered, non-overlapping diagonal creases."""
+    """Make a single clear sheet with straight folds that flatten towards the welds."""
     w, h = d["sleeve_width"], d["sleeve_depth"]
     base = d["film_thickness"] + d["paper_thickness"] + d["air_gap"]
-    steps = 40
+    steps = 110
     vertices = []
     for i in range(steps + 1):
         for j in range(steps + 1):
             x, y = w * (i / steps - 0.5), h * (j / steps - 0.5)
-            envelope = sin(i * tau / (2 * steps)) * sin(j * tau / (2 * steps))
-            crease = max(0, 1 - abs(x - 0.95 * y + 1.5) / 1.5)
-            diagonal = max(0, 1 - abs(x + 1.8 * y - 2) / 2.2)
-            offset = rumple * envelope * (crease**1.7 + 0.62 * diagonal**1.7)
+            margin = min(w / 2 - abs(x), h / 2 - abs(y))
+            offset = rumple * min(1, margin / 1.5) * _ridge(x, y)
             vertices.append((center + x, y, base + offset))
     faces = []
     row = steps + 1
@@ -69,7 +91,7 @@ def _film(d, center, rumple, finish, crease_finish):
 
 
 def _drop(film, center, radius, height, finish):
-    """Set a domed droplet on the measured film surface over a target."""
+    """Set a domed droplet on the measured film surface over the top line of a symbol."""
     segments = 32
     rings = 9
     x0, y0 = center
@@ -115,24 +137,25 @@ def _drop(film, center, radius, height, finish):
 
 
 def assemble() -> None:
-    """Check both sleeve fits and carry the same three drop positions across them."""
+    """Check the map and six drops in both sleeves, then leave the single map in the smooth one."""
     d = dimensions()
-    table = material("Warm white laminate", (0.82, 0.73, 0.59), (10, 10, 10), 0.009)
+    table = material("Warm white laminate", (0.70, 0.56, 0.40), (10, 10, 10), 0.009)
     tray = material("Deep teal tray", (0.07, 0.27, 0.30), (8, 8, 12), 0.014)
-    paper = material("Ivory map paper", (0.92, 0.85, 0.65), (18, 19, 20), 0.006)
+    paper = material("Ivory map paper", (0.88, 0.74, 0.42), (18, 19, 20), 0.006)
     line = material("Indigo route marker", (0.034, 0.14, 0.31), (15, 15, 15), 0.006)
     ink = material("Warm red symbol ink", (0.50, 0.060, 0.032), (15, 15, 15), 0.006)
     seam = material("Translucent sleeve seam", (0.62, 0.82, 0.84), (18, 18, 18), 0.009, 0.35)
     film_finish = material("Clear sleeve surface", (0.83, 0.94, 0.96), (11, 12, 12), 0.004, 0.16)
     tree = film_finish.node_tree
     look = tree.nodes.new("ShaderNodeMixShader")
-    look.inputs[0].default_value = 0.84
+    look.inputs[0].default_value = 0.93
     tree.links.new(tree.nodes["Principled BSDF"].outputs[0], look.inputs[1])
     tree.links.new(tree.nodes.new("ShaderNodeBsdfTransparent").outputs[0], look.inputs[2])
     tree.links.new(look.outputs[0], tree.nodes["Material Output"].inputs["Surface"])
     crease_finish = film_finish.copy()
     crease_finish.name = "Creased sleeve sheen"
-    crease_finish.node_tree.nodes[look.name].inputs[0].default_value = 0.40
+    crease_finish.node_tree.nodes[look.name].inputs[0].default_value = 0.25
+    cloth = material("Apricot tea towel", (0.72, 0.27, 0.07), (16, 18, 17), 0.03)
     water = material("Clear drop", (0.95, 0.99, 1), (2, 2, 2), 0.0004, 0.12)
     shader = water.node_tree.nodes["Principled BSDF"]
     shader.inputs["Transmission Weight"].default_value = 1.0
@@ -163,23 +186,24 @@ def assemble() -> None:
         ],
     ]
     for centre, rumple in ((-offset, 0), (offset, d["crease_height"])):
+        before = set(bpy.data.objects)
         page = box("A5 route page", (centre, 0, foil + paper_z / 2), (map_w, map_h, paper_z), paper, 0.005)
         z = foil + paper_z
-        _stroke("Drawn route", [([(centre + x, y, z) for x, y in route], False)], 0.075, line)
+        _stroke("Drawn route", [([(centre + x, y, z) for x, y in route], False)], 0.12, line)
         targets = [
             ([(centre + x + dx, y + dy, z + 0.005) for dx, dy in symbol], True)
             for (x, y), symbol in zip(route, landmarks)
         ]
-        _stroke("Six geometric checkpoints", targets, 0.078, ink)
+        _stroke("Six geometric checkpoints", targets, 0.13, ink)
         box("Flat sleeve underside", (centre, 0, foil / 2), (sleeve_w, sleeve_h, foil), seam, 0.007)
         film = _film(d, centre, rumple, film_finish, crease_finish)
         for side in (-1, 1):
-            x = centre + side * (sleeve_w - 0.24) / 2
-            box("Sleeve weld", (x, 0, (z + d["air_gap"]) / 2), (0.24, sleeve_h, z + d["air_gap"]), seam, 0.022)
+            y = side * (sleeve_h - 0.24) / 2
+            box("Sleeve weld", (centre, y, (z + d["air_gap"]) / 2), (sleeve_w, 0.24, z + d["air_gap"]), seam, 0.022)
         box(
-            "Closed lower seam",
-            (centre, (0.24 - sleeve_h) / 2, (z + d["air_gap"]) / 2),
-            (sleeve_w, 0.24, z + d["air_gap"]),
+            "Closed end opposite the opening",
+            (centre + (sleeve_w - 0.24) / 2, 0, (z + d["air_gap"]) / 2),
+            (0.24, sleeve_h, z + d["air_gap"]),
             seam,
             0.022,
         )
@@ -192,17 +216,28 @@ def assemble() -> None:
         min_air = min(v.co.z for v in film.data.vertices) - max(v.z for v in bounds)
         if not isclose(side_margin, requested, abs_tol=0.001) or side_margin <= 0.24 or min_air <= 0.085:
             raise ValueError("Paper or markings touch the panel or run into the sleeve seam")
-        seats = [_drop(film, (centre + x, y), d["drop_radius"], d["drop_height"], water) for x, y in route[:3]]
+        seats = [
+            _drop(film, (centre + x, y + max(dy for _, dy in symbol)), d["drop_radius"], d["drop_height"], water)
+            for (x, y), symbol in zip(route, landmarks)
+        ]
         if min(seats) < z + min_air - 0.001:
             raise ValueError("Every drop must sit on the outside of its sleeve")
         print(
             f"Sleeve fit: {side_margin:.2f} cm side margin, {min_air:.3f} cm paper clearance, {len(seats)} aligned drops"
         )
+        if rumple:
+            # Only one map exists. The crumpled sleeve waits empty on the cloth beside the tray.
+            for obj in set(bpy.data.objects) - before:
+                if obj.name.startswith(("A5 route", "Drawn route", "Six geometric", "Water drop")):
+                    bpy.data.objects.remove(obj)
+                else:
+                    obj.location.z -= 0.3
 
-    box("Shallow tray floor", (0, 0, -0.28), (52, 20, 0.56), tray, 0.25)
+    box("Folded tea towel", (offset + 0.6, 0, -0.45), (25, 19, 0.24), cloth, 0.10)
+    box("Shallow tray floor", (-offset - 0.6, 0, -0.28), (26.5, 20, 0.56), tray, 0.25)
     for side in (-1, 1):
-        box("Long tray rim", (0, side * 9.65, 0.41), (52, 0.7, 1.08), tray, 0.31)
-        box("Short tray rim", (side * 25.65, 0, 0.41), (0.7, 19.8, 1.08), tray, 0.31)
+        box("Long tray rim", (-offset - 0.6, side * 9.65, 0.41), (26.5, 0.7, 1.08), tray, 0.31)
+        box("Short tray rim", (-offset - 0.6 + side * 12.9, 0, 0.41), (0.7, 19.8, 1.08), tray, 0.31)
     box("Table", (0, 0, -1.32), (145, 105, 1.5), table, 0.20)
     light((-23, -15, 34), (0, 0, 0), 18000, 25)
     light((25, 16, 29), (0, 0, 0), 12500, 23)

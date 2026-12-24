@@ -1,30 +1,48 @@
 title: Řezy plastelínou
-question: 🔮 Odhadni – Jak se změní tvar řezu, když nit natočíš šikmo?
+question: 🔮 Odhadni – Jaký tvar odkryje nit, když půjde šikmo?
 materials:
   - item: 🟤 Plastelína pro děti
     detail: na váleček 8 × 4 cm
   - item: 🧶 Zubní nit
     detail: 25 cm
-  - item: 📄 1 list papíru
+  - item: 📄 2 listy papíru
+    detail: stačí A5
 tools:
   - item: 🟫 Prkénko
   - item: 📏 Pravítko
   - item: ✏️ Tužka
 steps:
-  - 📏 Vyválej váleček 8 × 4 cm. Ukaž řez A. Nakresli tři tvary razítka.
-  - 🧑 Popros dospělého, ať napne nit napříč středem a spustí ji přímo dolů.
-  - ✅ Obkresli řez na papír. Změř a zapiš největší šířku.
-  - Před B i C vyválej stejný váleček. 🧑 Ukaž dospělému směr řezu. Změř oba řezy.
-rows: [Řez, Tip tvaru, Šířka (cm)]
+  - ✏️ Nakresli na papír čtverec 8 × 8 cm, pruh a čáry A, B, C.
+  - Vyválej váleček 8 × 4 cm a polož ho na pruh. Do tabulky nakresli tři tipy.
+  - 🧑 Dospělý napne nit nad čarou A a protlačí ji přímo dolů. Ty drž ruce stranou.
+  - Postav půlku řezem na druhý papír a obkresli ji. ✅ Změř obrys v nejširším místě. Vyválej stejný váleček a zopakuj kroky 3 a 4 s čarou B a pak C.
+construction:
+  - [
+      "Nakresli čáry",
+      "Nakresli čtverec 8 × 8 cm. Uprostřed vyznač pruh široký 4 cm, 2 cm od obou krajů. Veď čáru A vodorovně středem a čáru C z rohu do rohu. Čára B začíná vlevo 2 cm pod A a vpravo končí 2 cm nad A.",
+    ]
+  - [
+      "🧑 Rozřízněte váleček",
+      "Konce válečku srovnej ťuknutím o prkénko. Váleček má přesně zakrýt pruh. Dospělý napne nit tak, aby mířila na oba konce čáry. Tlačí ji přímo dolů až k papíru. Ty drž ruce stranou a sleduj nit.",
+    ]
+  - [
+      "Obkresli řez",
+      "Postav jednu půlku řezem dolů a přidrž ji. Když se naklání, nevadí to. Obkresli ji dokola. Pak ji zvedni a změř obrys v nejširším místě.",
+    ]
+checks:
+  - ["Váleček se zploštil", "Prohněť plastelínu v dlaních a vyválej váleček znovu. Dospělý tlačí nit pomaleji."]
+  - ["Řez je vlnitý", "Nit byla povolená. Vyválej váleček znovu. Dospělý nit víc napne."]
+rows: [Řez, Tip tvaru, Šířka (mm)]
 variants: [A · Napříč, B · Šikmo, C · Více šikmo]
-reason: Nit napříč jde válečkem všude stejně daleko, proto je řez kulatý. Šikmá nit jde delší cestou, proto je řez ovál.
-help: U stolu řežte jen vy. Dítě má ruce stranou. Zastavte, když se nit zamotá. Uložte ji mimo dosah batolat.
+reason: Všechny řezy jsou stejně vysoké jako váleček. Šikmá nit ale jde z boku na bok delší cestou, proto se kruh protáhne na ovál. Sedí tvůj tip? Ovál najdeš i na šikmo krájené okurce.
+help: Řežte jen vy, i při vylepšení. Dítě má ruce stranou. Zastavte, když se nit zamotá. Pak ji uložte mimo dosah batolat.
 challenges:
-  - Ukaž otisk pro své razítko.
-  - O kolik je nejširší řez širší než ten nejužší?
-  - 🧑 Tipni šířky. Dospělý řeže stejně šikmo střed a konec. Měř.
+  child: 🧑 Nakresli mezi A a C svou čáru D. Dospělý řeže. O kolik mm se šířka liší od A?
+  teen: 🧑 Posuň čáru B o 1 cm ke konci válečku. Tipni šířku. Dospělý řeže, ty měř.
+easier: Vynech řez B. Obrysy A a C porovnej jen okem.
+next: Teď neřež, ale stav. Kolik kostek se vejde do krabičky?
 how: 🛠️ Vyválej a rozděl váleček
 why: 💡 Pochop tvar řezu
 test: 🧪 Porovnej tři řezy
-improve: 🚀 Posuň řez
+improve: 🚀 Zkus jinou čáru
 gap: Délka × průměr

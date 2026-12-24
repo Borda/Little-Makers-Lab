@@ -57,7 +57,7 @@ def assemble() -> None:
     finishes = {
         "sponge": ((0.95, 0.62, 0.024), 0.15),
         "block": ((0.04, 0.31, 0.71), 0.09),
-        "coaster": ((0.16, 0.51, 0.26), 0.09),
+        "lid": ((0.10, 0.50, 0.46), 0.09),
         "pencil": ((0.64, 0.07, 0.08), 0.16),
         "eraser": ((0.91, 0.22, 0.28), 0.17),
         "spoon": ((0.55, 0.61, 0.63), 0.09),
@@ -67,13 +67,19 @@ def assemble() -> None:
     for name, (color, radius) in finishes.items():
         w, h, t, x, y = d[name]
         surface = material(name, color, (14, 14, 14), 0.025 if name == "sponge" else 0.004)
-        if name == "coaster":
+        if name == "lid":
             parts.append([_oval(name, (x, y, base + t / 2), (w, h, t), surface)])
         elif name == "spoon":
             # Use two touching rounded pieces and measure their union as one object.
             bowl = _oval("Spoon bowl", (x + (w - t * 5) / 2, y, base + t / 2), (t * 5, h, t), surface)
             handle = _oval("Spoon handle", (x - (w - w * 0.77) / 2, y, base + t / 2), (w * 0.77, h * 0.30, t), surface)
             parts.append([bowl, handle])
+        elif name == "eraser":
+            # A red and a blue half touch in the middle and count as one object.
+            blue = material("Eraser blue half", (0.12, 0.38, 0.75), (14, 14, 14), 0.004)
+            left = box(name, (x - w / 4, y, base + t / 2), (w / 2, h, t), surface, radius)
+            right = box("Eraser blue half", (x + w / 4, y, base + t / 2), (w / 2, h, t), blue, radius)
+            parts.append([left, right])
         elif name == "pencil":
             # Three adjoining parts make the example pencil recognisable at card scale.
             wood_tip = material("Pencil wood", (0.73, 0.47, 0.22), (9, 15, 15), 0.008)

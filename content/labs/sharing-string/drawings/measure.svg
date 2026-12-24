@@ -1,12 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="345" height="112" viewBox="0 0 345 112">
-  <path d="M21 6 V83" stroke="#5d778e" stroke-width="2.5" stroke-dasharray="5 5"/>
-  <path d="M21 21 H248" stroke="#de9a35" stroke-width="8" stroke-linecap="round"/>
-  <path d="M21 48 H324" stroke="#994a79" stroke-width="8" stroke-linecap="round"/>
-  <path d="M21 20 H248 M21 47 H324" stroke="#723a45" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="1 5"/>
-  <path d="M21 62 H72 V79 H21Z" fill="#a6d9e3" stroke="#466c81" stroke-width="2"/>
-  <path d="M73 61 H124 V79 H73Z" fill="none" stroke="#466c81" stroke-width="2" stroke-dasharray="4 3"/>
-  <path d="M36 70 H111 M105 65 L112 70 L105 75" stroke="#224b61" stroke-width="2.5" fill="none"/>
-  <text x="53" y="106" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" fill="#224b61">4 cm</text>
-  <text x="230" y="19" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" fill="#624321">18 cm</text>
-  <text x="324" y="78" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" fill="#6a3157">24 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 126" stroke-linecap="round" stroke-linejoin="round">
+  <title>The longer string has one more gauge length than the shorter one</title>
+  <path d="M20 4V82" fill="none" stroke="#153449" stroke-width="3"/>
+  <g>
+    <path d="M20 10H290" fill="none" stroke="#8A5A12" stroke-width="9"/>
+    <path d="M20 10H290" fill="none" stroke="#E9A43C" stroke-width="6"/>
+  </g>
+  <g>
+    <rect x="20" y="18" width="90" height="20" rx="0" fill="#8CC3EA" stroke="#1F4E86" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="110" y="18" width="90" height="20" rx="0" fill="#8CC3EA" stroke="#1F4E86" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="200" y="18" width="90" height="20" rx="0" fill="#8CC3EA" stroke="#1F4E86" stroke-width="2"/>
+  </g>
+  <g>
+    <path d="M20 50H380" fill="none" stroke="#542549" stroke-width="9"/>
+    <path d="M20 50H380" fill="none" stroke="#B65585" stroke-width="6"/>
+  </g>
+  <g>
+    <rect x="20" y="58" width="90" height="20" rx="0" fill="#8CC3EA" stroke="#1F4E86" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="110" y="58" width="90" height="20" rx="0" fill="#8CC3EA" stroke="#1F4E86" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="200" y="58" width="90" height="20" rx="0" fill="#8CC3EA" stroke="#1F4E86" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="290" y="58" width="90" height="20" rx="0" fill="#8CC3EA" stroke="#1F4E86" stroke-width="2"/>
+  </g>
+  <text data-role="count" x="336" y="37" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3×</text>
+  <text data-role="count" x="60" y="114" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4×</text>
+  <path d="M290.0 10.0L290.0 15.6M290.0 20.6L290.0 26.2M290.0 31.2L290.0 36.9M290.0 41.9L290.0 47.5M290.0 52.5L290.0 58.1M290.0 63.1L290.0 68.8M290.0 73.8L290.0 79.4M290.0 84.4L290.0 90.0" fill="none" stroke="#4A6273" stroke-width="2" stroke-linecap="butt"/>
+  <g data-role="dimension">
+    <path d="M290 91L380 91M290 85L290 97M380 85L380 97" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="335" y="121" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
+  </g>
 </svg>

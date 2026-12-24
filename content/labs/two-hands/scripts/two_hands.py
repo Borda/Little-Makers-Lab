@@ -2,10 +2,11 @@
 
 Purpose: Give the illustrator a dimensioned tabletop view of all three drawing tasks.
 Scope: Read centimetres from the staged out/geometry.json file. Lay out the A4 sheet with three trial rows and
-    two hand zones. The coloured marks illustrate the intended shapes and leave observation to the child.
+    two hand zones. Rows A and B hold four finished shapes per working hand. Row C shows
+    a circle and a square just begun and leaves the outcome to the child.
 Usage: Run make model two-hands or make render two-hands from the repository root.
 Outputs: Add the drawing surface, comparison marks, matched pencils and area lights to the shared Blender scene.
-Failure: Invalid dimensions, pencils outside the table or marks outside their zones raise before publication.
+Failure: Invalid dimensions, a wrong pencil length or marks outside their zones raise before publication.
 Used by: The drawing coordination card's standalone model and illustration pipeline.
 """
 
@@ -70,6 +71,15 @@ def _pencil(name, tip, angle, d, colour, wood):
     return measured
 
 
+def _shape(x, y, radius, side, *, square, begun):
+    """Give the outline of one shape, leading over the top and leaving a begun square open below."""
+    if square:
+        corners = [(-1, -1), (-1, 1), (1, 1), (1, -1)]
+        return [(x + a * radius, y + b * radius) for a, b in corners]
+    count = 39 if begun else 64
+    return [(x - side * radius * cos(i * tau / 64), y + radius * sin(i * tau / 64)) for i in range(count)]
+
+
 def assemble() -> None:
     """Set up the three drawing trials on one sheet and measure their usable space."""
     d = dimensions()
@@ -91,35 +101,35 @@ def assemble() -> None:
     for y in (-depth / 6, depth / 6):
         _stroke("Trial divider", [(-width / 2 + 0.15, y), (width / 2 - 0.15, y)], line, thickness, 0.023)
     _stroke("Hand zone divider", [(0, -depth / 2 + 0.15), (0, depth / 2 - 0.15)], line, thickness, 0.023)
-    marks = [("Circle only", (True,)), ("Both circles", (True, True)), ("Circle and square", (True, False))]
-    graph = bpy.context.evaluated_depsgraph_get()
-    for row, (trial, circle_flags) in enumerate(marks):
+    radius, pitch, first = (d[key] for key in ("shape_radius", "shape_pitch", "first_shape"))
+    tips = {}
+    for row, trial in enumerate(("Circles alone", "Circles and circles", "Circles and squares")):
         y = depth * (1 - row) / 3
         letters = bpy.data.curves.new("Trial letter", "FONT")
         letters.body = "ABC"[row]
-        letters.size = 1.77
+        letters.size = 3.4
         label = bpy.data.objects.new(trial, letters)
         bpy.context.collection.objects.link(label)
-        label.location = (-width / 2 + 0.85, y + 0.8, thickness + 0.03)
+        label.location = (-width / 2 + 0.85, y - 1.2, thickness + 0.03)
         letters.materials.append(line)
-        for column, circle in enumerate(circle_flags):
-            x = (-1 if column == 0 else 1) * width / 4
-            if circle:
-                points = [(x + 2.08 * cos(i * tau / 64), y + 2.08 * sin(i * tau / 64)) for i in range(64)]
-            else:
-                points = [(x + dx, y + dy) for dx, dy in [(-2, -2), (2, -2), (2, 2), (-2, 2)]]
-            mark = _stroke(trial, points, [teal, amber][column], thickness, 0.08, closed=True)
-            bpy.context.view_layer.update()
-            corners = mark.evaluated_get(graph).bound_box
-            if any(abs(v[0] - x) >= width / 4 or abs(v[1] - y) >= depth / 6 for v in corners):
-                raise ValueError(f"Trial mark crosses a hand or row divider: {trial}")
+        for side, ink in ((1, teal), (-1, amber)):
+            if row == 0 and side == -1:
+                continue
+            for index in range(1 if row == 2 else 4):
+                x = side * (first + index * pitch)
+                points = _shape(x, y, radius, side, square=row == 2 and side == -1, begun=row == 2)
+                mark = _stroke(trial, points, ink, thickness, 0.08, closed=row < 2)
+                drawn = [point.co for point in mark.data.splines[0].points]
+                if any(not 0.08 < side * v[0] < width / 2 - 3 or abs(v[1] - y) + 0.08 >= depth / 6 for v in drawn):
+                    raise ValueError(f"Trial mark crosses a divider or the row letter: {trial}")
+                tips[side] = points[-1]
 
     lengths = [
-        _pencil("Blue pencil", (-2.0, -12.0), pi + 0.22, d, teal, wood),
-        _pencil("Orange pencil", (2.1, -12.1), -0.22, d, amber, wood),
+        _pencil("Blue pencil", tips[1], -0.65, d, teal, wood),
+        _pencil("Red pencil", tips[-1], pi + 0.65, d, amber, wood),
     ]
     print(
-        f"Drawing fit verified: {sheet.dimensions.x:g} × {sheet.dimensions.y:g} cm, 3 × {depth / 3:g} cm trial rows, 2 × {width / 2:g} cm hand zones, pencil lengths {lengths[0]:g} and {lengths[1]:g} cm"
+        f"Drawing fit verified: {sheet.dimensions.x:g} × {sheet.dimensions.y:g} cm, 3 × {depth / 3:g} cm trial rows, 2 × {width / 2:g} cm hand zones, {2 * radius:g} cm shapes, pencil lengths {lengths[0]:g} and {lengths[1]:g} cm"
     )
     light((-20, 6, 32), (0, 0, 0), 13700, 25)
     light((17, -17, 26), (0, 0, 0), 5600, 20)

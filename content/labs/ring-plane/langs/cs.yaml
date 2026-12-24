@@ -1,45 +1,64 @@
 title: Kruhové letadlo
-question: 🔮 Odhadni – Doletí letadlo dál s menším kroužkem vpředu, nebo vzadu?
+question: 🔮 Odhadni – Který kroužek dáš dopředu, aby letadlo doletělo co nejdál?
 materials:
-  - item: 📄 1 list pevnějšího papíru A4
+  - item: 📄 2 pevnější papíry A4
+    detail: dvou barev
+    alternative: nebo 1 bílý
   - item: 🥤 1 rovné papírové brčko
     detail: 20 cm
-  - item: 🟨 Lepicí páska
+  - item: 🟨 Papírová lepicí páska
+    detail: 7× 5 cm, 1× 30 cm
 tools:
   - item: ✂️ Nůžky s kulatou špičkou
-  - item: 📏 Pravítko a metr
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - 🧑 S dospělým vystřihni pruhy 2,5 × 12 a 2,5 × 24 cm. Slep z nich kroužky s přesahem 1 cm.
-  - 🟨 Spoje přilep shora na konce brčka. Oba otvory míří podél brčka.
-  - 🧑 Dospělý zkontroluje, že je pokoj prázdný. Pošli letadlo od čáry lehce od pasu, vodorovně, malým napřed.
-  - 📏 Kam letadlo poprvé dosedlo, polož kousek pásky. Změř dolet od čáry v celých metrech. Stejně zkus velký kroužek napřed a pak malý znovu.
-rows: [Vpředu, Můj tip (m), Dolet (m)]
+  - ✂️ Vystřihni pruhy široké 25 mm, dlouhé 12 a 24 cm. Slep z nich kroužky s přesahem 1 cm.
+  - 🟨 Postav kroužky spojem dolů na konce brčka. Zespodu je přilep páskou.
+  - 🧑 Dospělý zkontroluje, že je dráha volná. Je někdo před tebou? Počkej. Tipni si. Pošli letadlo od čáry lehce a rovně od pasu, malým napřed.
+  - Označ páskou, kde špička poprvé dosedla. Změř dolet chodidly. Zkus velký napřed a znovu malý.
+rows: [Vpředu, Můj tip, Chodidla]
 variants: [Malý, Velký, Malý znovu]
-reason: Vzduch při letu tlačí na oba kroužky. Na větší tlačí víc než na menší, proto záleží, který letí vpředu. Podobně drží modelová raketa směr díky ploutvím vzadu.
-help: Hlídejte střih a dráhu. Letadlo nepouštějte, když je před ním člověk nebo zvíře.
+reason: Vyšel ti tip? Vzduch brzdí velký kroužek víc než malý. Víc brzděný konec zůstává pozadu, a proto záleží, který letí vpředu. Hoď badmintonový míček sukénkou napřed. Jak se otočí?
+help: Buďte u stříhání. Uvolněte dráhu dlouhou asi 5 m. Letadlo smí letět, jen když před ním není člověk ani zvíře.
 challenges:
-  - Ukaž pásku skutečného přistání.
-  - Kolik m dělí lety s malým napřed?
-  - Tipni delší let z nižší výšky. Uvolni dráhu a zkus oba konce.
+  child: O kolik chodidel se liší oba lety s malým napřed?
+  teen: Vyber si kratší brčko, nebo jinak velký kroužek. Změň jen jednu věc, tipni a ověř.
+easier: Mladší pomocník odpočítá start a položí pásku tam, kde letadlo dosedlo.
+next: Tady otáčíš letadlo. Kluzáku posuneš zátěž. Jak poletí?
 how: 🛠️ Postav letadlo
 why: 💡 Pochop let
-test: 🧪 Tipni místo přistání
-improve: 🚀 Vylepši pokus
+test: 🧪 Změř tři lety
+improve: 🚀 Vylepši letadlo
 gap: Délka brčka
 construction:
   - [
       "Vystřihni dva pruhy",
-      "🧑 S dospělým vystřihni z pevnějšího papíru dva pruhy široké 2,5 cm. Jeden odměř na 12 cm, druhý na 24 cm. Konce stříhej rovně.",
+      "Od okraje jednoho papíru odměř pruh široký 25 mm a dlouhý 12 cm. Na druhém papíru odměř pruh stejně široký a dlouhý 24 cm. Narýsuj čáry a vsedě stříhej podle nich. 🧑 Dospělý je poblízku.",
     ]
   - [
       "Slep dva kroužky",
-      "Každý pruh stoč do kroužku. Konce polož přes sebe o 1 cm a slep je páskou. Pruhy ohýbej do oblouku a nech je bez ostrých skladů.",
+      "Udělej čáru 1 cm od konce pruhu. Stoč pruh dokola, až druhý konec dosáhne k čáře. Přidrž konce a přelep spoj zvenku 5 cm pásky. Stejně slep i druhý pruh. Papír jen ohýbej, neskládej.",
     ]
   - [
-      "Polož kroužky na brčko",
-      "Polož brčko dlouhé 20 cm na stůl. Na každý konec postav jeden kroužek spojem dolů. Jejich otvory mají mířit podél brčka.",
+      "Polož brčko na pásky",
+      "Polož na stůl dva kousky pásky po 5 cm, lepem nahoru. Přes ně polož brčko dlouhé 20 cm. Pásky leží napříč, kousek od jeho konců.",
     ]
   - [
-      "Upevni oba spoje",
-      "Přilep každý spoj k brčku. Zvedni letadlo za střed brčka a podívej se skrz otvory. Srovnej kroužky tak, aby stály rovnoběžně a neviklaly se.",
+      "Přilep kroužky",
+      "Postav malý kroužek spojem dolů na jeden konec brčka. Kroužek přidrž. Oba konce pásky zvedni a přitlač zvenku na papír. Velký kroužek přilep stejným způsobem na druhý konec.",
     ]
+  - [
+      "Podívej se skrz",
+      "Zvedni letadlo a podívej se podél brčka. Vidíš malý kroužek uvnitř velkého? Oba mají stát rovně nad brčkem.",
+    ]
+  - [
+      "Pošli letadlo",
+      "Nalep na podlahu 30 cm pásky jako startovní čáru. Stoupni si za ni. Drž brčko uprostřed, kroužky nahoře. Před tebou nikdo není? Lehce natáhni ruku dopředu a pusť. Letadlo je ve výšce pasu a rovně.",
+    ]
+  - [
+      "Změř dolet",
+      "Sleduj, kde se špička poprvé dotkne podlahy. Nalep tam kousek pásky. Od čáry klaď chodidla těsně za sebou, patu ke špičce. Počítej jen celá chodidla. Pak letadlo otoč druhým koncem dopředu.",
+    ]
+checks:
+  - [Kroužek se naklání, "Pásku odlep. Kroužek narovnej kolmo k brčku a znovu přilep oba konce pásky."]
+  - [Kroužek je zploštělý, "Vytvaruj ho prsty zpátky do kulata. Má papír ostrý sklad? Slep nový kroužek."]

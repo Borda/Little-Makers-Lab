@@ -5,4 +5,12 @@ disc_thickness: 0.12
 support_at: 5
 support_width: 2.5
 support_depth: 4
-heights: [0, 2, 4]
+heights: [0, 1, 2]
+# Tape arrow near the edge that faces the child.
+tape: [2, 1]
+arrow_at: 4.35
+# Side positions from the centre of the flat disc: distance towards the child, height above the table.
+lamp_at: [-17, 36]
+eye_at: [38, 27]
+# Smallest angle between the eye and the mirror image of the lamp, in degrees.
+glare_margin: 15

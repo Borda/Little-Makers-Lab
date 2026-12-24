@@ -1,48 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="620" height="336" viewBox="0 0 620 336">
-  <defs>
-    <g id="shirt">
-      <path d="M-60-50H60V-12H40V50H-40V-12H-60Z" stroke="#153449" stroke-width="4"/>
-      <path d="M-20-48H20L12-38H-12Z" fill="#FFF9E8" stroke="#153449" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 320" stroke-linecap="round" stroke-linejoin="round">
+  <title>A paper doll wears one shirt card and one trouser card with three spare cards around it</title>
+  <rect data-map="hide" x="3" y="3" width="614" height="314" rx="22" fill="#C5E7ED" stroke="#C5E7ED" stroke-width="0"/>
+  <rect x="262" y="14" width="114" height="285" rx="0" fill="#85B8C5" stroke="#85B8C5" stroke-width="0"/>
+  <g transform="translate(256 10) scale(1.93)">
+    <rect x="0" y="0" width="60" height="150" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+    <circle cx="30" cy="23" r="18" fill="#683626" stroke="#683626" stroke-width="1"/>
+    <circle cx="13" cy="28" r="3.6" fill="#FFBA85" stroke="#8F4A26" stroke-width="1.5"/>
+    <circle cx="47" cy="28" r="3.6" fill="#FFBA85" stroke="#8F4A26" stroke-width="1.5"/>
+    <circle cx="30" cy="28" r="17" fill="#FFBA85" stroke="#8F4A26" stroke-width="1.5"/>
+    <path d="M14 22C18 7 42 7 46 22C38 20 34 17 30 14C26 18 21 21 14 22Z" fill="#683626" stroke="#683626" stroke-width="1"/>
+    <circle cx="24" cy="28" r="2" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <circle cx="36" cy="28" r="2" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <path d="M23 35Q30 42 37 35" fill="none" stroke="#153449" stroke-width="2"/>
+    <g transform="translate(0 50)">
+      <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+      <path d="M4 4H22Q30 12 38 4H56V21H46V49H14V21H4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+      <path d="M41 21H45V48H15V44H41Z" fill="#E5A52F" stroke="#E5A52F" stroke-width="0.3"/>
+      <circle cx="30" cy="29" r="9" fill="#153449" stroke="#153449" stroke-width="0.5"/>
     </g>
-    <path id="trousers" d="M-40-50H40V50H6V-13H-6V50H-40Z" stroke="#153449" stroke-width="4"/>
-  </defs>
-  <rect data-map="hide" x="3" y="3" width="614" height="330" rx="22" fill="#C5E7ED"/>
-  <g stroke-linejoin="round" fill="#153449">
-    <g transform="translate(310 168)">
-      <rect x="-53" y="-143" width="120" height="300" fill="#85B8C5"/>
-      <rect x="-60" y="-150" width="120" height="300" fill="#FFF9E8" stroke="#153449" stroke-width="4"/>
-      <circle cy="-100" r="43" fill="#683626"/>
-      <g fill="#FFBA85" stroke="#693625" stroke-width="2">
-        <circle cx="-39" cy="-91" r="8"/>
-        <circle cx="39" cy="-91" r="8"/>
-        <circle cy="-92" r="40"/>
-      </g>
-      <g fill="#683626">
-        <circle cx="-28" cy="-116" r="15"/>
-        <circle cx="-10" cy="-121" r="15"/>
-        <circle cx="8" cy="-122" r="15"/>
-        <circle cx="26" cy="-117" r="15"/>
-      </g>
-      <circle cx="-15" cy="-95" r="4"/>
-      <circle cx="15" cy="-95" r="4"/>
-      <circle cx="-25" cy="-85" r="6" fill="#F36F5C"/>
-      <circle cx="25" cy="-85" r="6" fill="#F36F5C"/>
-      <path d="M-15-82H15Q0-58-15-82Z"/>
-      <use xlink:href="#shirt" fill="#FAC151"/>
-      <circle cy="4" r="21"/>
-      <use xlink:href="#trousers" y="100" fill="#4689DD"/>
+    <g transform="translate(0 100)">
+      <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+      <path d="M14 1H46V46H33V13H27V46H14Z" fill="#4689DD" stroke="#1F4E86" stroke-width="1.8"/>
     </g>
-    <g transform="translate(128 92) rotate(-9)">
-      <use xlink:href="#shirt" fill="#FF7859"/>
-      <path d="M-24 23L0-19L24 23Z"/>
-    </g>
-    <g transform="translate(128 241) rotate(6)">
-      <use xlink:href="#shirt" fill="#38CCAD"/>
-      <rect x="-19" y="-15" width="38" height="38"/>
-    </g>
-    <g transform="translate(489 168) rotate(9)">
-      <use xlink:href="#trousers" fill="#7855BA"/>
-      <path d="M-38-30H-6M6-30H38M-38-8H-8M8-8H38M-38 14H-8M8 14H38M-38 37H-8M8 37H38" stroke="#FFF9E8" stroke-width="8"/>
-    </g>
+  </g>
+  <g transform="translate(72 48) rotate(-8) scale(1.93)">
+    <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M4 4H22Q30 12 38 4H56V21H46V49H14V21H4Z" fill="#FF7859" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M41 21H45V48H15V44H41Z" fill="#E55D40" stroke="#E55D40" stroke-width="0.3"/>
+    <path d="M20.0 37.0H40.0L30 19.0Z" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+  </g>
+  <g transform="translate(82 184) rotate(6) scale(1.93)">
+    <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M4 4H22Q30 12 38 4H56V21H46V49H14V21H4Z" fill="#38CCAD" stroke="#0B5A55" stroke-width="1.8"/>
+    <path d="M41 21H45V48H15V44H41Z" fill="#26B395" stroke="#26B395" stroke-width="0.3"/>
+    <rect x="22" y="21" width="16" height="16" rx="0" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+  </g>
+  <g transform="translate(440 104) rotate(8) scale(1.93)">
+    <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M14 1H46V46H33V13H27V46H14Z" fill="#8A68CC" stroke="#43307A" stroke-width="1.8"/>
+    <path d="M15.5 8H44.5" fill="none" stroke="#FFF9E8" stroke-width="4.4"/>
+    <path d="M15.5 18H26M34 18H44.5" fill="none" stroke="#FFF9E8" stroke-width="4.4"/>
+    <path d="M15.5 28H26M34 28H44.5" fill="none" stroke="#FFF9E8" stroke-width="4.4"/>
+    <path d="M15.5 38H26M34 38H44.5" fill="none" stroke="#FFF9E8" stroke-width="4.4"/>
   </g>
 </svg>

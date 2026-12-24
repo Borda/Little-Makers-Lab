@@ -1,27 +1,29 @@
 title: Dráha do kopce
-question: 🔮 Odhadni – Jak vysoko vyjede míček na druhé straně?
+question: 🔮 Odhadni – Jak vysoko vyjede míček na protější straně?
 materials:
-  - item: 📦 Ohebná čtvrtka 42 × 14 cm
-  - item: 🟨 Lepicí páska
+  - item: 📄 Ohebná čtvrtka 42 × 14 cm
+    detail: z listu A3
+  - item: 🟨 Papírová lepicí páska
 tools:
   - item: ⚽ Hladký lehký míček
     detail: průměr 5 cm
   - item: 📚 2 stohy knih, každý vysoký 8 cm
   - item: 📏 Pravítko, ✏️ tužka a ✂️ nůžky
 steps:
-  - 🧑 Nech nastříhat dlouhé okraje 2 cm hluboko po 3 cm. Zoubky ohni nahoru.
-  - 🟨 Posuň stohy, ať střed hladce dosedne na podlahu. Přilep konce.
-  - 📏 Měř výšku dna svisle od podlahy. Vyznač 3, 5 a 7 cm na startu a po 1 cm naproti.
-  - ✅ Pro každý start zvol na pravé straně cíl. Pusť míček spodkem ze značky. Z boku zapiš nejvyšší značku vpravo (0, když žádnou).
+  - ✏️ Na dlouhé okraje nakresli po 3 cm čárky dlouhé 2 cm. 🧑 Nech je nastříhat. Zoubky ohni nahoru.
+  - 🟨 Přilep konce dráhy na stohy. Sesuň je, až střed lehne na podlahu.
+  - 📏 Měř výšku dna od podlahy. Na zoubcích obou stran vyznač 1 až 7 cm.
+  - ✅ Zapiš tip. Pusť míček od značky 3 a nestrkej. Zboku sleduj, kde se poprvé otočí. Zapiš nejvyšší značku, kam dojel (nebo 0). Pak zkus 5 a 7.
 rows: [Start (cm), Tip (cm), Výjezd (cm)]
 variants: ["3", "5", "7"]
-reason: Z kopce míček zrychlí, výška se mění na rychlost. Do kopce ji mění zpět, jenže tření část energie změní na teplo. Proto nevyjede tak vysoko.
-help: Nastříhejte karton. Uvolněte podlahu a zajistěte stohy. Když míček vyjede bokem, zastavte a srovnejte žlábek.
+reason: Z kopce míček zrychlí, výška se mění na rychlost. Do kopce se rychlost mění zpět na výšku. Tření ale kousek pohybu změní na teplo, a tak vyjede níž. Vyšel ti tip? Proto se zastaví i houpačka, když ji nikdo nestrká.
+help: Nastříhejte čtvrtku. Uvolněte podlahu a zajistěte stohy. Když míček vyjede ven, zastavte a srovnejte dráhu.
 challenges:
-  - Hlásíš dojezd k cíli.
-  - O kolik cm minul cíl ze 5 cm?
-  - Tipni výjezd ze 6 cm. Znovu pusť.
-how: 🛠️ Postav prohnutý žlábek
+  child: Pusť míček třikrát z 5 cm. O kolik cm se výjezdy liší?
+  teen: Změň start na 6 cm. Tipni výjezd a dvakrát ho ověř.
+easier: Mladší pomocník vybere cílovou značku a zavolá, když k ní míček dojede.
+next: Teď pošli pohyb dál. Předá ho jeden míček druhému?
+how: 🛠️ Postav prohnutou dráhu
 why: 💡 Pochop jízdu do kopce
 test: 🧪 Vyzkoušej tři starty
 improve: 🚀 Vylepši dráhu
@@ -29,17 +31,28 @@ gap: Výška stohů
 construction:
   - [
       "Vyznač krátké střihy",
-      "Na čtvrtce 42 × 14 cm narýsuj podél obou dlouhých stran čáru 2 cm od kraje. Po každých 3 cm veď od kraje kolmou čárku až k té dlouhé.",
+      "Na čtvrtce 42 × 14 cm narýsuj podél obou dlouhých okrajů čáru 2 cm od kraje. Pak po každých 3 cm veď krátkou čárku od kraje k té dlouhé čáře.",
     ]
   - [
-      "Zvedni obě řady",
-      "🧑 Popros dospělého o střihy jen po krátkých čárkách. Podle dlouhých čar ohni všechny zoubky nahoru. Mezi nimi nech hladké dno široké 10 cm.",
+      "Nech čárky nastříhat",
+      "🧑 Popros dospělého, ať nastříhá jen krátké čárky. Každý střih končí u dlouhé čáry. Vznikne řada zoubků.",
+    ]
+  - [
+      "Ohni zoubky nahoru",
+      "Ohni každý zoubek podle dlouhé čáry nahoru. Ohni i druhou řadu. Mezi řadami zůstane hladké dno široké 10 cm. Dráha je hotová.",
+    ]
+  - [
+      "Přilep konce na stohy",
+      "Na volné podlaze postav dva stohy vysoké 8 cm, 38 cm od sebe. Polož na ně dráhu zoubky nahoru. Na každém stohu leží 2 cm dráhy. Oba konce přilep.",
     ]
   - [
       "Vytvaruj údolí",
-      "🧑 Na volné podlaze zajistěte dva stohy vysoké 8 cm. Na každý polož 2 cm konce dráhy. Posuňte stohy, až se střed bez zlomu dotkne podlahy. Přilep konce.",
+      "Zlehka zatlač střed dráhy dolů. Sesuň stohy k sobě, až se střed opře o podlahu. Mezi stohy bude asi 33 cm. Zoubky se nahoře trochu překryjí. To je v pořádku.",
     ]
   - [
-      "Změř výšku dna",
-      "Přilož pravítko svisle nulou na podlahu. Tam, kde je dno 3, 5 a 7 cm vysoko, udělej vlevo značky. Na pravé straně znač výšku po 1 cm.",
+      "Vyznač výšky",
+      "Postav pravítko nulou na podlahu těsně k dráze. Najdi místo, kde je dno 1 cm vysoko, a na zoubku tam udělej čárku. Připiš číslo. Pokračuj po 1 cm až do 7 cm. Stejně označ i druhou stranu. Míček stojí u značky, když je čárka proti jeho středu.",
     ]
+checks:
+  - ["Střed visí nad podlahou", "Přisuň stohy blíž k sobě, až se střed opře o podlahu. Pak znovu změř značky."]
+  - ["Míček naráží do kraje", "Zastav pokus. Srovnej stohy rovně proti sobě a narovnej zoubky."]

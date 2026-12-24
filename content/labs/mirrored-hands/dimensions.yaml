@@ -7,6 +7,9 @@ book_inner_edge: 2.8
 ruler_height: 15
 ruler_width: 2.2
 ruler_thickness: 0.27
-clay_base: [4, 3, 0.55]
+clay_base: [4, 3.5, 1.2]
 tip_center: 3.35
-example_difference: 1.6
+# The checks also place the free fingertip this much lower.
+example_difference: 1.0
+# Slope of the pointing hands above the table in degrees.
+hand_slope: 50

@@ -1,27 +1,34 @@
 # 🔦 Light inside a ruler
 
-Compare the same clear ruler with the torch off, on and on with its entry blocked. Observe the markings and the far end from the same place. The bowl and drop activities follow light through a change of material. This card follows light along a piece of plastic.
+Compare the same clear ruler with the torch off, on and on with its short edge blocked. Look at the marks and the far end from the same place at the side, 10 seconds each time. The bowl and drop activities follow light through a change of material. This card follows light along a piece of plastic.
+
+Suggested ages are 7–12. The child folds, snips, tapes and observes. An adult only darkens the room.
 
 ## 🔎 Evidence and setup
 
 Some rays in clear plastic reflect at its boundary with air. At a smooth surface and a large enough incidence angle, all of the ray reflects back into the plastic. Marks and scratches can scatter some of the guided light. A light pipe can carry light to its far end. This card adapts the clear plastic light-pipe example to an existing ruler and diffuse LED. [University of Arizona light pipes](https://wp.optics.arizona.edu/oscoutreach/poptics-light-pipes/), [OpenStax on total internal reflection](https://openstax.org/books/college-physics/pages/25-4-total-internal-reflection)
 
-Work at an indoor table, keep the route around it visible, and watch from the side. Fold the dark paper over the connection to shade stray light. Use a cool, low-power, diffuse LED torch. End the trial if the light warms, dazzles or the setup shifts. Estimated cost is CZK 0–30 for card and dark paper. Borrow a clear ruler and use an ordinary household torch. A flat clear plastic strip with smooth, intact edges can stand in for the ruler. [Swiss Federal Office of Public Health on LED flashlights](https://www.bag.admin.ch/dam/en/sd-web/-wfBOcyhweZh/faktenblatt-led-taschenlampen.pdf)
+The torch lens is about ten times as tall as the ruler edge, so most of its light would miss the edge and shine on the marks from outside. The card wall stops that light. Only light that runs through the ruler reaches the far side, which makes the comparison with the blocker fair. An earlier build used an open paper tunnel, which let the stray light through.
+
+The parts come from one cereal box. Two 6 × 5 cm cards with 15 mm folded down at both ends make rests of equal height. The 12 × 8 cm wall is folded in half, snipped twice for 16 mm from the fold at 15 and 20 mm above its lower edge, and opens to a 32 × 5 mm window. The 4 × 5 cm blocker stands in the 2 mm gap and sticks out above the torch, so fingers can hold it. A strip of tape keeps the round torch from rolling. Any torch whose lens reaches the height of the ruler edge works. A smaller one lies on folded card.
+
+Work at an indoor table, clear the way round it before the room goes dark, and watch from the side. Use a cool, low-power, diffuse LED torch and never look into it. End the trial if the light warms or dazzles. Estimated cost is CZK 0–30. Borrow a clear ruler and use an ordinary household torch. A flat clear plastic strip with smooth, intact edges can stand in for the ruler. [Swiss Federal Office of Public Health on LED flashlights](https://www.bag.admin.ch/dam/en/sd-web/-wfBOcyhweZh/faktenblatt-led-taschenlampen.pdf)
 
 ## 📐 Geometry
 
-The studio stages a clear 20 × 3 cm ruler, two rests, a paper hood and a removable card blocker. `make model light-guide` checked contact with both 1.5 cm rests and clearance for a 1 mm blocker in a 2 mm lens gap. Its lit exit face is illustrative. Actual brightness, print and family trials remain pending.
+`make model light-guide` threads a clear 20 × 3 cm ruler through the wall and lays it on both 1.5 cm rests. The ruler starts 2 cm in front of the wall. The window clears it by 2 mm above and 1 mm at each side. A 0.5 mm card blocker fits the 2 mm lens gap, covers the 3.3 cm lens and stands on the table. The opening picture shows the torch off, so it does not give the result away. Actual brightness, print and family trials remain pending.
 
 ## 🔬 Checked science
 
 - Clear plastic can keep light inside by total internal reflection, so light bounces along it to the far end.[^1] The source uses a purpose-made light pipe with a sheath; a plain ruler also leaks some light through its faces.
-- Light that hits the inside wall at a large or grazing angle is reflected completely, so it stays in the plastic.[^2] The card's "shallow angle" means shallow to the wall, the grazing angle of the source.
+- Light that hits the inside wall at a large or grazing angle is reflected completely, so it stays in the plastic.[^2] The card says the light hits the walls "at a slant", which is the grazing angle of the source.
 - An optical fibre guides light the same way.[^3] A modern fibre adds a cladding layer; the card's one-sentence version leaves that out.
-- Grooves and rough patches in a light guide let some light escape.[^5] This explains why etched or rough ruler marks can glow. The source tests a grooved gelatin guide, so the appearance of printed marks depends on the ruler.
+- Grooves and rough patches in a light guide let some light escape.[^5] This explains why etched or rough ruler marks can glow. The source tests a grooved gelatin guide, so the glow depends on the ruler. Pressed or etched marks are rough. Smooth printed marks may stay dark, and the card therefore speaks of a rough mark.
 - Aim only a low-power diffuse LED torch and stop at glare or heat.[^4] The source gives no limit for a low-power torch; the wording is a design choice.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Glow in the dark*. Set the suggested age to 7–12 instead of 6–12. Set the time to 25 minutes instead of 15. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Light inside a ruler* and revise the trial instructions.
 - Source light leaking through grooves.
 - **v1.1** — List cereal-box card and scissors, rewrite the light reason, and add checked-science sources.

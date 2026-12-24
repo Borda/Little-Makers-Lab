@@ -3,7 +3,8 @@
 Purpose: Check the nesting clearance, the lens height, the slide range for the stated focal lengths,
     and the grip and overlap at both ends of the slide.
 Scope: Work in centimetres from the prepared geometry. Treat the magnifier as a thin lens whose centre lies
-    0.5 cm in front of the front wall and use 1/f = 1/u + 1/v for the sharp screen position. The screen is
+    0.5 cm in front of the front wall and use 1/f = 1/u + 1/v for the sharp screen position. The rim is
+    traced 4.5 cm above the bottom, 2 mm above the centre of the screen window. The screen is
     tracing paper taped inside the front wall of the small box. The child measures the gap between the inner
     face of the large box's front wall and the front of the small box. The view freezes the near test. It does
     not simulate brightness, sharpness, depth of focus or lens faults.
@@ -27,8 +28,11 @@ def _focus(f, u):
 
 
 def _axis(d):
-    """Put the lens axis at the centre of the screen window."""
-    return d["wall"] + d["window_bottom"] + d["window_height"] / 2
+    """Keep the measured lens height close to the centre of the screen window."""
+    centre = d["wall"] + d["window_bottom"] + d["window_height"] / 2
+    if abs(d["lens_height"] - centre) > 0.3:
+        raise ValueError("Keep the lens within 3 mm of the height of the screen centre")
+    return d["lens_height"]
 
 
 def _outer(d, shell, lid):
@@ -81,8 +85,7 @@ def _inner(d, gap, shell, paper):
     parts.append(
         box("Inner lid", (x0 + length / 2, 0, z0 + height + t / 2), (length + 2 * t, width + 2 * t, t), shell, 0)
     )
-    for x in (x0 - t / 2, x0 + length + t / 2):
-        parts.append(box("Inner lid end", (x, 0, top - skirt / 2), (t, width + 2 * t, skirt), shell, 0))
+    parts.append(box("Inner lid end", (x0 - t / 2, 0, top - skirt / 2), (t, width + 2 * t, skirt), shell, 0))
     for side in (-1, 1):
         centre = (x0 + length / 2, side * (width + t) / 2, top - skirt / 2)
         parts.append(box("Inner lid side", centre, (length + 2 * t, t, skirt), shell, 0))
@@ -94,7 +97,8 @@ def _inner(d, gap, shell, paper):
 def _lens(d, axis, tape):
     """Tape a hand magnifier flat on the front wall with its handle to one side."""
     radius, rim, x = d["lens"] / 2, d["lens_rim"], -d["lens_offset"]
-    black = material("Black plastic", (0.02, 0.02, 0.025), (20, 20, 20), 0.002, 0.35)
+    plastic = material("Teal plastic", (0.05, 0.45, 0.41), (20, 20, 20), 0.002, 0.35)
+    grip = material("Yellow plastic", (0.95, 0.53, 0.08), (20, 20, 20), 0.002, 0.35)
     glass = material("Lens glass", (0.72, 0.86, 0.92), (4, 4, 4), 0.0005, 0.04)
     bpy.ops.mesh.primitive_torus_add(
         major_segments=64, minor_segments=16, major_radius=radius - rim, minor_radius=rim, location=(x, 0, axis)
@@ -102,7 +106,7 @@ def _lens(d, axis, tape):
     frame = bpy.context.object
     frame.name = "Lens rim"
     frame.rotation_euler = (0, pi / 2, 0)
-    frame.data.materials.append(black)
+    frame.data.materials.append(plastic)
     beveled_cylinder("Lens", (x, 0, axis), radius - rim, 2 * rim * 0.6, glass, horizontal=True)
     length = d["handle_length"]
     bpy.ops.mesh.primitive_cylinder_add(
@@ -114,33 +118,43 @@ def _lens(d, axis, tape):
     )
     handle = bpy.context.object
     handle.name = "Handle"
-    handle.data.materials.append(black)
+    handle.data.materials.append(grip)
     for z in (axis + radius - rim, axis - radius + rim):
         box("Tape on rim", (x / 2 - 0.05, 0, z), (abs(x) + 0.2, 2, 1.6), tape, 0.02)
     return mesh_bounds(handle)
 
 
 def _scene(d):
-    """Stand the camera on a table and put a window frame 1 m in front of the lens."""
+    """Stand the camera on books on a table and put a window frame 1 m in front of the lens."""
     maple = material("Maple", (0.72, 0.48, 0.27), (0.2, 9, 6), 0.009)
     wall = material("Cream wall", (0.86, 0.82, 0.72), (3, 3, 3), 0.002)
     white = material("Window frame", (0.95, 0.95, 0.93), (8, 8, 8), 0.002, 0.4)
     sky = material("Sky", (0.55, 0.75, 0.95), (1, 1, 1), 0, 0.9)
     length, depth = d["table"]
-    box("Table", (length / 2 - 60, 0, -1.5), (length, depth, 3), maple, 0.3)
-    floorboards(-76)
+    stack, each = d["books"], d["books"] / 3
+    pages = material("Book pages", (0.93, 0.88, 0.74), (4, 4, 40), 0.004)
+    for i, colour in enumerate(((0.75, 0.13, 0.09), (0.05, 0.4, 0.2), (0.35, 0.22, 0.62))):
+        cover = material(f"Book cover {i}", colour, (10, 10, 10), 0.003)
+        low = i * each - stack
+        box("Pages", (17, 0, low + each / 2), (31, 18, each - 0.6), pages, 0)
+        for z in (low + 0.15, low + each - 0.15):
+            box("Cover", (17, 0, z), (32, 19, 0.3), cover, 0)
+        box("Spine", (17, -9.35, low + each / 2), (32, 0.3, each), cover, 0)
+    box("Table", (length / 2 - 95, 0, -stack - 1.5), (length, depth, 3), maple, 0.3)
+    floorboards(-stack - 76)
     face = -d["lens_offset"] - d["near"]
     width, height = d["window"]
     low, high = d["sill"], d["sill"] + height
     box("Wall left", (face - 3, -width / 2 - 60, 60), (6, 120, 280), wall, 0)
-    box("Wall right", (face - 3, width / 2 + 60, 60), (6, 120, 280), wall, 0)
-    box("Wall below", (face - 3, 0, (low - 80) / 2), (6, width, low + 80), wall, 0)
+    box("Wall right", (face - 3, width / 2 + 200, 60), (6, 400, 280), wall, 0)
+    box("Wall below", (face - 3, 0, (low - 90) / 2), (6, width, low + 90), wall, 0)
     box("Wall above", (face - 3, 0, (high + 200) / 2), (6, width, 200 - high), wall, 0)
     for z in (low + 3, high - 3, (low + high) / 2):
         box("Frame bar", (face - 3, 0, z), (6, width, 6), white, 0.2)
     for y in (-width / 2 + 3, width / 2 - 3, 0):
         box("Frame post", (face - 3, y, (low + high) / 2), (6, 6, height), white, 0.2)
     box("Sky", (face - 300, 0, 60), (2, 800, 600), sky, 0)
+    box("Sky beside", (face - 156, 250, 60), (290, 2, 600), sky, 0)
     light((face - 120, 0, 90), (0, 0, 5), 90000, 120)
     light((60, -80, 90), (10, 0, 5), 60000, 80)
     light((40, 70, 70), (10, 0, 5), 25000, 60)
@@ -172,7 +186,7 @@ def assemble() -> None:
     """Check nesting, lens height and focus range, then keep the near test for the opening view."""
     d = dimensions()
     t = d["wall"]
-    shell = material("Teal shoebox", (0.05, 0.36, 0.42), (14, 14, 14), 0.004)
+    shell = material("Blue shoebox", (0.07, 0.32, 0.68), (14, 14, 14), 0.004)
     lid = material("White lid", (0.86, 0.85, 0.8), (14, 14, 14), 0.004)
     orange = material("Orange shoebox", (0.9, 0.38, 0.08), (14, 14, 14), 0.004)
     paper = material("Tracing paper", (0.93, 0.93, 0.88), (30, 30, 30), 0.001, 0.5)

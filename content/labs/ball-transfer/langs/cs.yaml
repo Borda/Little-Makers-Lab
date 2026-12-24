@@ -6,20 +6,21 @@ materials:
 tools:
   - item: ⚽ 2 stejné měkké míčky, 5 cm
   - item: 📚 Kniha vysoká asi 5 cm
-  - item: 📏 Metr a ✏️ tužka
+  - item: 📏 Metr, ✏️ tužka a 🖊️ fix
 steps:
-  - 🧑 Opři karton o knihu na hladké podlaze. Přilep oba konce. Označ míčky A a B.
-  - Dej B 10 cm od paty rampy. Přilož k němu A ze strany rampy. U středu každého udělej značku vedle dráhy. Vyber míček, který má vyhrát na dojezd od značky.
-  - Pusť A z vršku rovně na B bez strčení. Minul nebo trefil B zboku? Zkus to znovu.
-  - ✅ Změř, kam oba dojely od svých značek. Vrať B na značku a opakuj ještě dvakrát.
+  - Na hladké podlaze polož kratší kraj kartonu na knihu. Přilep oba konce. 🧑 Dospělý ověří, že rampa drží. Fixem napiš na míčky A a B.
+  - Polož B 10 cm od dolního kraje rampy. Přisuň k němu A. Vedle dráhy označ na pásce středy obou.
+  - Tipni si. Pusť A těsně pod horní páskou bez strčení. Minul B nebo ho trefil zboku? Zkus to znovu.
+  - ✅ ⏳ Až oba zastaví, změř každý od jeho značky. Vrať B a opakuj ještě dvakrát. Vyjel míček z volného místa? Přestaň.
 rows: [Jízda, Míček A (cm), Míček B (cm)]
 variants: ["1", "2", "3"]
-reason: Při nárazu předá míček A část své energie míčku B. Proto se B může rozjet, i když předtím stál.
-help: Uvolněte podlahu a zajistěte rampu. Když míček opustí volný prostor, pokus zastavte.
+reason: Vyšel ti tip? Míček A strčil do B a předal mu část energie pohybu, proto se B rozjel. Míčku A jí zbylo méně, a tak zpomalil. Podobně to chodí v kulečníku.
+help: Uvolněte podlahu a ověřte, že rampa drží. Když míček opustí volný prostor, pokus zastavte.
 challenges:
-  - Hlas, který míček při předávce čeká na místě.
-  - O kolik cm dojel vítěz dál od své značky?
-  - Tipni dojezdy z nižšího startu. Vrať B na značku a pusť A bez strčení.
+  child: O kolik cm se liší oba dojezdy? Porovnej všechny tři jízdy.
+  teen: Změň jen start. Polož A doprostřed rampy, tipni oba dojezdy a změř je.
+easier: Zkus to bez rampy. Kutálej A rukou do B a sleduj oba míčky.
+next: Kam až vyskočí míček po nárazu do podlahy?
 how: 🛠️ Postav rozjezd
 why: 💡 Pochop předávku energie
 test: 🧪 Změř dojezd
@@ -27,18 +28,17 @@ improve: 🚀 Vylepši pokus
 gap: Výška knihy
 construction:
   - [
-      "Připrav rampu a míčky",
-      "🧑 Spolu uvolněte kus hladké podlahy. Označ dva stejné měkké míčky o průměru 5 cm písmeny A a B. Kratší kraj kartonu 30 × 12 cm opři o knihu.",
-    ]
-  - [
-      "Přilep oba konce",
-      "🧑 S dospělým přilep horní konec ke knize vysoké asi 5 cm a dolní k podlaze. Použij snímatelnou pásku. Uhlaď ji, aby u paty rampy nezůstal hrbolek.",
+      "Postav rampu",
+      "S dospělým uvolni kus hladké podlahy. Kratší kraj kartonu 30 × 12 cm polož na okraj knihy vysoké asi 5 cm. Přilep ho ke knize a dolní kraj k podlaze. Pásku uhlaď prstem. 🧑 Dospělý ověří, že rampa drží. Pak napiš fixem na míčky A a B.",
     ]
   - [
       "Označ místo srážky",
-      "Od středu dolního okraje odměř rovně 10 cm ke středu B. Přisuň A od rampy těsně k B. Vedle dráhy nalep dva kousky pásky a na každém vyznač střed jednoho míčku.",
+      "Od středu dolního kraje odměř rovně 10 cm a polož tam B. Přisuň k němu A ze strany rampy. Vedle dráhy nalep dva kousky pásky. Na každém udělej čárku u středu jednoho míčku.",
     ]
   - [
-      "Srovnej směr",
-      "Nech B u jeho značky a přenes A doprostřed horního okraje. Podívej se shora. Míří A přes střed dolního okraje přímo na B? Obě značky nech vedle dráhy.",
+      "Připrav start",
+      "B nech u jeho značky. Zvedni A a drž ho uprostřed těsně pod horní páskou. Podívej se od A dolů. Míří přímo na B? Pak jen rozevři prsty. Tak začni každou jízdu.",
     ]
+checks:
+  - ["B odjel do strany", "A sjel šikmo a trefil ho zboku. Vrať B na značku. Pusť A pod prostředkem horní pásky."]
+  - ["A dole poskočil", "Páska u podlahy se zvedla. Odlep ji, přilep novou a uhlaď ji prstem."]

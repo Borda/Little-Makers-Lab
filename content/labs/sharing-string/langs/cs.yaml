@@ -1,29 +1,48 @@
 title: Dělení provázků
 question: 🔮 Odhadni – Jaký nejdelší díl vyjde na oba provázky beze zbytku?
 materials:
-  - item: 🧶 2 tenké provázky
-    detail: 18 a 24 cm
-  - item: 📄 1 list papíru
+  - item: 🧶 Tenký provázek
+    detail: 1 m, nesmí pružit
+  - item: 📄 2 listy papíru A4
     alternative: čistý rub obalu
+  - item: 🟨 Papírová páska
 tools:
   - item: 📏 Pravítko 30 cm
   - item: ✂️ Nůžky se zaoblenou špičkou
-  - item: ✏️ Tužka
+  - item: 🖊️ 3 barevné fixy
 steps:
-  - 📏 Nakresli na papír proužky široké 2 cm a dlouhé 4, 6 a 9 cm. 🧑 ✂️ Vystřihni je. Provázky polož rovně.
-  - Vyber první měrku. Tipni, zda vyjde na oba. Posouvej ji od konce bez mezer. Znač konce na papír.
-  - 📏 Změř oba zbytky. Zkus další měrky od stejného konce a zapiš výsledky.
-  - ✅ Měrkou s nulovými zbytky vyznač díly. 🧑 ✂️ Střihni na značkách a porovnej díly.
-rows: [Měrka, Tip pro oba, Zbytky (cm)]
+  - 📏 Ustřihni provázky 18 a 24 cm. Vystřihni papírové měrky dlouhé 4, 6 a 9 cm, široké 2 cm.
+  - Na druhý papír nakresli čáru. Od ní rovně přilep oba provázky.
+  - Vyber měrku. Tipni, zda vyjde na oba. Přikládej ji od čáry, znač konce a změř zbytek. Zkus další měrky.
+  - ✅ Měrkou bez zbytku označ provázky. Odlep je. 🧑 Stříhej vedle dospělého. Porovnej díly.
+rows: [Měrka, Tip pro oba, Oba zbytky (cm)]
 variants: [4 cm, 6 cm, 9 cm]
-reason: Měrka 6 cm vyjde na oba provázky bez zbytku. Taková délka je společný dělitel.
-help: Dohlédněte na stříhání a přidržte provázky na stole, aby neklouzaly.
+reason: Měrka 6 cm vyšla na oba. Delší provázek má navíc také 6 cm. Měrka pro oba musí vyjít i na tenhle kousek, proto nemůže být delší než 6 cm. Vyšel ti tip? Stejně najdeš největší čtvercovou dlaždici, která pokryje podlahu bez řezání.
+help: Buďte u stříhání. Než dítě provázky přilepí, ověřte s ním délky 18 a 24 cm.
 challenges:
-  - Ukaž, kde zbyl kus stuhy.
-  - Kolik stejných dílů vzniklo dohromady?
-  - Tipni zbytky pro 4 a 9 cm. Měř týž provázek před střihem.
-how: 🛠️ Připrav papírové měrky
+  child: Slož díly zpátky do dvou řad. O kolik dílů se liší? Kolik je to cm?
+  teen: Ustřihni provázky 15 a 25 cm. Tipni nejdelší společnou měrku. Vyrob ji a ověř.
+easier: Začni jen s provázkem 18 cm a měrkou 9 cm.
+next: Která čísla nejdou rozdělit? Zachyť je v sítu.
+how: 🛠️ Připrav provázky a měrky
 why: 💡 Pochop společný díl
 test: 🧪 Porovnej zbytky
 improve: 🚀 Vylepši dělení
 gap: Délky provázků
+construction:
+  - [
+      "Vystřihni měrky",
+      "Nakresli na papír tři obdélníky široké 2 cm a dlouhé 4, 6 a 9 cm. Každý vybarvi jiným fixem. Vedle dospělého je vystřihni přesně po čarách.",
+    ]
+  - [
+      "Přilep provázky",
+      "Na provázku odměř 18 cm, udělej značku a střihni. Druhý ustřihni na 24 cm. Druhý papír polož na šířku a nakresli čáru. Začni u ní oba provázky, aspoň 4 cm od sebe. Narovnej je, ale nenatahuj. Přilep je kousek od konců. Vlní se provázek? Odlep jeden konec a narovnej ho.",
+    ]
+  - [
+      "Posouvej měrku",
+      "Zapiš svůj tip. Přilož měrku k čáře pod provázek. Její konec označ stejnou barvou. Posuň začátek měrky přesně na značku, aby nevznikla mezera. Označ další konec. Pokračuj, dokud se vejde celá měrka.",
+    ]
+  - [
+      "Změř zbytek",
+      "Nulu pravítka polož na poslední značku. Zapiš, kde provázek končí. To je zbytek. Zbytek do 3 mm ber jako nulu, vznikl při měření. Stejnou měrkou změř i druhý provázek. Pak vezmi další měrku.",
+    ]

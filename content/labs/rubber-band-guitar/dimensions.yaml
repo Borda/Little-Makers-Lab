@@ -1,12 +1,13 @@
-# Centimetres. Measure the relaxed loop laid flat, from end to end.
+# Centimetres. Measure each relaxed loop laid flat, from end to end.
 length: 12
 width: 9
 height: 2.4
 wall: 0.22
-band_widths: [0.2, 0.4, 0.6]
+band_widths: [0.4, 0.4, 0.4]
 band_centres: [-2.6, 0, 2.6]
 band_thickness: 0.09
-relaxed_flat_length: 13
+# Relaxed loops A, B and C. The shortest is stretched most on the same box.
+relaxed_flat_lengths: [11, 12, 13]
 # Optional tin-can guitar. A twin of band B crosses the opening of an upright can and passes under its base.
 # Outer diameter and height of the widest and the narrowest modelled can, one at each end of can_window.
 can_sizes: [[8.5, 5], [6.5, 8]]

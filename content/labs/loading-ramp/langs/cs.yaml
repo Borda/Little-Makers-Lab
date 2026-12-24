@@ -1,48 +1,50 @@
 title: Stěhovací rampa
-question: 🔮 Odhadni – Na které rampě se gumička při rozjezdu natáhne nejvíc?
+question: 🔮 Odhadni – Na které rampě rozjede autíčko nejmíň mincí?
 materials:
-  - item: 📦 1 tuhý karton
-    detail: 42 × 12 cm
-  - item: 🗃️ 1 lehká krabička
-    detail: 6 × 5 × 3 cm
-  - item: ➰ Tenká gumička 8 cm a 🟨 páska 4 cm
+  - item: 📦 3 pruhy tuhého kartonu
+    detail: 22, 32 a 42 × 10 cm
+  - item: 🧶 Hladký tenký provázek
+    detail: 75 cm
+  - item: 🥛 Papírový kelímek a 🟨 páska
 tools:
+  - item: 🚗 Autíčko s volnými koly, 🧸 malý náklad
+  - item: 🪙 20 stejných mincí a 🛏️ polštář
   - item: 📚 Knihy na sobě
-    detail: celkem 6 cm
-  - item: 📏 Pravítko 50 cm a ✏️ tužka
-  - item: 🥽 2 páry ochranných brýlí
+    detail: celkem 6 cm
+  - item: 📏 Pravítko 50 cm a ✂️ nůžky, ✏️ tužka
 steps:
-  - 📏 Od paty rampy vyznač na boku 20, 30 a 40 cm. 🧑 První značku opři o hranu knih.
-  - 🟨 Přilep konec gumičky na střed čela krabičky. Zadní hranu dej k patě rampy. Vedle gumičky vyznač od čela stupnici po 1 cm do 10 cm.
-  - Nasaďte si brýle. Táhni pomalu podél rampy. 🧑 Při rozjezdu dospělý přečte délku gumičky od čela k prstům.
-  - ✅ Při rozjezdu zvolna povol tah. Zapiš délku. Vrať krabičku k patě. Opakuj pro 30 a 40 cm.
-rows: [Rampa, Tip (cm), Délka (cm)]
+  - 🧑 Dospělý nastříhá tři rampy. Na konci každé ohni 2 cm. Knihy srovnej k hraně stolu.
+  - Přilep ohyb nejkratší rampy na knihy. 🧑 Dospělý udělá dírky do kelímku. Zapřáhni 🚗 autíčko a nalož ho. Kelímek visí ze stolu.
+  - Tipni počet mincí. Postav autíčko k patě rampy. Přidávej 🪙 po jedné. Kdy se samo rozjede?
+  - Nahoře autíčko chyť. ✅ Zapiš počet a vysyp mince. Zkus delší rampu se stejným nákladem.
+rows: [Rampa, Můj tip, Mince]
 variants: [20 cm, 30 cm, 40 cm]
-reason: Na delší rampě krabička na každý centimetr cesty stoupne méně, a tak ji stačí táhnout slaběji. Natáhla se gumička méně? Tření může rozdíl skrýt. Proto má nájezd pro kočárek mírný sklon.
-help: Doma na stole držte rampu. Zkontrolujte gumičku. Dívejte se z boku. Při skluzu či 10 cm tah povolte.
+reason: Na delší rampě autíčko na každý centimetr stoupne méně, a tak ho rozjede lehčí kelímek. Zato jede delší cestu. Stejně tak pomáhá nájezd pro vozík. Najdeš nějaký venku?
+help: Rampu u knih přidržte. Pod kelímek dejte polštář. Mince i provázek držte dál od malých dětí.
 challenges:
-  - "Ohlas rozjezd zásilky."
-  - "Porovnej délky gumičky."
-  - "Stejný náklad. Tipni a změř tah na 25 cm."
+  child: Přidej autíčku náklad. Kolik mincí potřebuje na stejné rampě teď?
+  teen: Tipni počet mincí pro rampu 25 cm. Vyrob ji z dalšího kartonu a ověř to.
+easier: Zapřáhni autíčko bez nákladu a zkus jen dvě rampy.
+next: Autíčko táhly nahoru mince. Kužel jako by jel sám.
 how: 🛠️ Postav rampu
 why: 💡 Pochop sklon
-test: "🧪 Hlídej pohyb zásilky"
+test: "🧪 Počítej mince do rozjezdu"
 improve: 🚀 Vylepši rampu
 gap: Výška knih
 construction:
   - [
-      "Označ bok rampy",
-      "Polož karton 42 × 12 cm naplocho. Přilož pravítko podél dlouhého boku. Od stejného konce udělej čárky ve 20, 30 a 40 cm. Konec u nuly bude pata rampy.",
+      "Připrav tři rampy",
+      "🧑 Dospělý nastříhá pruhy široké 10 cm a dlouhé 22, 32 a 42 cm. Na jednom konci každého narýsuj čáru 2 cm od kraje. Ohni ho podle pravítka. K ohybu teď měříš 20, 30 a 40 cm.",
     ]
   - [
-      "Opři první značku",
-      "🧑 Dospělý přidrží knihy vysoké dohromady 6 cm. Opři karton značkou 20 cm o bližší horní hranu knih. Pata zůstane na stole. 💡 Klouže pata? Povol tah. S dospělým ji vrať na místo a přidržte rampu u knih.",
+      "Opři nejkratší rampu",
+      "🧑 Dospělý srovná knihy vysoké dohromady 6 cm přesně k hraně stolu. Polož ohyb na horní knihu a přilep ho. Druhý konec rampy leží na stole. To je pata rampy.",
     ]
   - [
-      "Přilep gumičku",
-      "🧑 Dospělý zkontroluje gumičku dlouhou 8 cm. Na střed kratšího čela krabičky přilep jeden konec kouskem pásky dlouhým 4 cm. Druhý nech volný.",
+      "Zapřáhni autíčko",
+      "Přilep konec provázku na předek autíčka. Kola nech volná. 🧑 Dospělý udělá pod okrajem kelímku dvě dírky proti sobě. Provaž jimi druhý konec provázku. Od autíčka ke kelímku zbude 60 cm. Visí kelímek rovně?",
     ]
   - [
-      "Vyznač stupnici",
-      "Zadní hranu krabičky srovnej s patou, gumičku polož do kopce. Vedle ní od čela vyznač po 1 cm stupnici až do 10 cm. Oba si před tahem nasaďte ochranné brýle. 💡 Při 10 cm povol tah i bez rozjezdu. Pak piš „bez pohybu“. Čteš pokaždé totéž? Zopakuj 20 a 40 cm se stejnou krabičkou. Stejné výsledky nech v tabulce.",
+      "Zkus první minci",
+      "Postav autíčko k patě. Provázek veď středem rampy, přes knihy a dolů. Polož do kelímku minci a chvilku počkej. Pak přidej další. 💡 Nejede ani s 20 mincemi? Uber náklad. Zkontroluj, že se kola točí a provázek nikde nedrhne.",
     ]

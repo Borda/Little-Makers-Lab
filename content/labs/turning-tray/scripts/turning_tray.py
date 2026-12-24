@@ -12,6 +12,7 @@ Used by: The publication builder when creating or refreshing the standalone lab 
 from math import cos, isclose, pi, sin
 
 import bpy
+from liquids import clear_wall
 from studio import box, dimensions, light, material
 
 
@@ -40,9 +41,7 @@ def assemble() -> None:
     kraft = material("Ochre carton lid", (0.50, 0.27, 0.105), (12, 12, 12), 0.02)
     card = material("Reused amber card", (0.83, 0.66, 0.23), (20, 20, 20), 0.014)
     tray_finish = material("Clear aqua plastic", (0.69, 0.90, 0.96), (1, 1, 1), 0, 0.18)
-    surface = tray_finish.node_tree.nodes.get("Principled BSDF")
-    surface.inputs["Transmission Weight"].default_value = 0.93
-    surface.inputs["IOR"].default_value = 1.47
+    clear_wall(tray_finish)
     glass = material("Blue glass marbles", (0.04, 0.34, 0.68), (1, 1, 1), 0, 0.18)
     yellow = material("Lemon masking tape", (0.95, 0.67, 0.025), (6, 6, 6), 0.009)
 
@@ -87,6 +86,7 @@ def assemble() -> None:
         0.01,
     )
     box("Lid witness mark", (0, -border, floor + d["wall_height"] + 0.014), (0.62, 0.24, 0.028), yellow, 0.01)
+    box("Lid goal mark", (border, 0, floor + d["wall_height"] + 0.014), (0.24, 0.62, 0.028), yellow, 0.01)
 
     # Check the measured support planes before moving the same tray to its slide position.
     bpy.context.view_layer.update()

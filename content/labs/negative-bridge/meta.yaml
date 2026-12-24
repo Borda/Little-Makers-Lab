@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: negative-bridge
 views:
   preview: { position: [-4, -26, 64], target: [0, 0, 0], scale: 28, size: [1440, 900] }
   lab: { position: [1, -22, 68], target: [0, 0, 0], scale: 28, size: [1440, 825] }
 minutes: 15
-age: 6–12
+age: 7–12
+next: salt-ice
 difficulty: medium
 verification: geometry
 layout: card

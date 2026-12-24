@@ -1,20 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="142" viewBox="0 0 500 142">
-<g transform="translate(71 0)">
-<path d="M-34 61v61h68V61" fill="#DEEFF1" stroke="#436674" stroke-width="3" stroke-linejoin="round"/>
-<path d="M-45 19l17 72h56l17-72" fill="#F0F7F6" stroke="#436674" stroke-width="3" stroke-linejoin="round"/>
-<path d="M-24 87h48" stroke="#A08E62" stroke-width="5"/><path d="M0 92v11" stroke="#19799D" stroke-width="4" stroke-dasharray="4 3"/><path d="M-5 105l5 7 5-7Z" fill="#19799D"/><text x="57" y="122" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#153449">A</text>
-</g>
-<g transform="translate(251 0)">
-<path d="M-34 61v61h68V61" fill="#DEEFF1" stroke="#436674" stroke-width="3" stroke-linejoin="round"/>
-<path d="M-45 19l17 72h56l17-72" fill="#F0F7F6" stroke="#436674" stroke-width="3" stroke-linejoin="round"/>
-<path d="M-24 87h48" stroke="#A08E62" stroke-width="5"/><path d="M-34 62h68l-6 22h-56Z" fill="#D2A46E" stroke="#7E5036" stroke-width="2"/>
-<path d="M0 92v11" stroke="#19799D" stroke-width="4" stroke-dasharray="4 3"/><path d="M-5 105l5 7 5-7Z" fill="#19799D"/><text x="57" y="122" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#153449">B</text>
-</g>
-<g transform="translate(421 0)">
-<path d="M-34 61v61h68V61" fill="#DEEFF1" stroke="#436674" stroke-width="3" stroke-linejoin="round"/>
-<path d="M-45 19l17 72h56l17-72" fill="#F0F7F6" stroke="#436674" stroke-width="3" stroke-linejoin="round"/>
-<path d="M-24 87h48" stroke="#A08E62" stroke-width="5"/><path d="M-34 62h68l-6 22h-56Z" fill="#98523D" stroke="#7E5036" stroke-width="2"/>
-<path d="M0 92v11" stroke="#19799D" stroke-width="4" stroke-dasharray="4 3"/><path d="M-5 105l5 7 5-7Z" fill="#19799D"/><text x="57" y="122" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#153449">C</text>
-</g>
-<path d="M295 62h14v22h-14m82-22h-14v22h14" fill="none" stroke="#153449" stroke-width="2.5"/><text x="336" y="52" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#153449">3 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 142" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cloth alone, sand and clay</title>
+  <g>
+    <g transform="translate(60 126)">
+      <path d="M-33.48 -64.8V0A33.48 5.692 0 0 0 33.48 0V-64.8" fill="#CFE6ED" stroke="#4A6273" stroke-width="2.2"/>
+      <path d="M29.48 -56.16V-2.16" fill="none" stroke="#A9CCD7" stroke-width="4"/>
+      <ellipse cx="0" cy="-64.8" rx="33.48" ry="5.692" fill="#F3FAFC" stroke="#4A6273" stroke-width="2"/>
+    </g>
+    <g transform="translate(60 86.364)">
+      <ellipse cx="0" cy="-75.6" rx="43.2" ry="7.344" fill="#F3FAFC" stroke="#4A6273" stroke-width="2"/>
+      <path d="M-43.2 -75.6L-27 0A27 4.59 0 0 0 27 0L43.2 -75.6" fill="#E3F2F6" stroke="#4A6273" stroke-width="2.2"/>
+      <path d="M39.81 -69.12L25.93 -4.32" fill="none" stroke="#C4DEE6" stroke-width="4"/>
+      <ellipse cx="0" cy="-1.296" rx="24.84" ry="4.223" fill="#FBE3A6" stroke="#8A5A12" stroke-width="1.6"/>
+      <rect x="-12.47" y="-67.01" width="24.94" height="24.94" rx="3" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
+      <text data-role="part" x="0" y="-43.81" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+    </g>
+    <g transform="translate(60 126)">
+      <path d="M-33.48 -64.8A33.48 5.692 0 0 0 -2.808 -59.11v5.4h5.616v-5.4A33.48 5.692 0 0 0 33.48 -64.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+    </g>
+  </g>
+  <g>
+    <g transform="translate(210 126)">
+      <path d="M-33.48 -64.8V0A33.48 5.692 0 0 0 33.48 0V-64.8" fill="#CFE6ED" stroke="#4A6273" stroke-width="2.2"/>
+      <path d="M29.48 -56.16V-2.16" fill="none" stroke="#A9CCD7" stroke-width="4"/>
+      <ellipse cx="0" cy="-64.8" rx="33.48" ry="5.692" fill="#F3FAFC" stroke="#4A6273" stroke-width="2"/>
+    </g>
+    <g transform="translate(210 86.364)">
+      <ellipse cx="0" cy="-75.6" rx="43.2" ry="7.344" fill="#F3FAFC" stroke="#4A6273" stroke-width="2"/>
+      <path d="M-43.2 -75.6L-27 0A27 4.59 0 0 0 27 0L43.2 -75.6" fill="#E3F2F6" stroke="#4A6273" stroke-width="2.2"/>
+      <path d="M39.81 -69.12L25.93 -4.32" fill="none" stroke="#C4DEE6" stroke-width="4"/>
+      <ellipse cx="0" cy="-1.296" rx="24.84" ry="4.223" fill="#FBE3A6" stroke="#8A5A12" stroke-width="1.6"/>
+      <path d="M-31.94 -32.4L-25.35 -1.62A25.35 4.309 0 0 0 25.35 -1.62L31.94 -32.4" fill="#D9A15C" stroke="#8F4A26" stroke-width="1.6"/>
+      <ellipse cx="0" cy="-32.4" rx="31.94" ry="5.43" fill="#EBC07F" stroke="#8F4A26" stroke-width="1.6"/>
+      <path d="M-18.36 -21.6h.1M-9.72 -12.96h.1M-2.16 -19.44h.1M7.56 -9.72h.1M16.2 -18.36h.1M3.24 -3.24h.1M-16.2 -7.56h.1M11.88 -3.24h.1M-6.48 -2.16h.1" fill="none" stroke="#8F4A26" stroke-width="2.6"/>
+      <rect x="-12.47" y="-67.01" width="24.94" height="24.94" rx="3" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
+      <text data-role="part" x="0" y="-43.81" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
+    </g>
+    <g transform="translate(210 126)">
+      <path d="M-33.48 -64.8A33.48 5.692 0 0 0 -2.808 -59.11v5.4h5.616v-5.4A33.48 5.692 0 0 0 33.48 -64.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+    </g>
+  </g>
+  <g>
+    <g transform="translate(410 126)">
+      <path d="M-33.48 -64.8V0A33.48 5.692 0 0 0 33.48 0V-64.8" fill="#CFE6ED" stroke="#4A6273" stroke-width="2.2"/>
+      <path d="M29.48 -56.16V-2.16" fill="none" stroke="#A9CCD7" stroke-width="4"/>
+      <ellipse cx="0" cy="-64.8" rx="33.48" ry="5.692" fill="#F3FAFC" stroke="#4A6273" stroke-width="2"/>
+    </g>
+    <g transform="translate(410 86.364)">
+      <ellipse cx="0" cy="-75.6" rx="43.2" ry="7.344" fill="#F3FAFC" stroke="#4A6273" stroke-width="2"/>
+      <path d="M-43.2 -75.6L-27 0A27 4.59 0 0 0 27 0L43.2 -75.6" fill="#E3F2F6" stroke="#4A6273" stroke-width="2.2"/>
+      <path d="M39.81 -69.12L25.93 -4.32" fill="none" stroke="#C4DEE6" stroke-width="4"/>
+      <ellipse cx="0" cy="-1.296" rx="24.84" ry="4.223" fill="#FBE3A6" stroke="#8A5A12" stroke-width="1.6"/>
+      <path d="M-31.94 -32.4L-25.35 -1.62A25.35 4.309 0 0 0 25.35 -1.62L31.94 -32.4" fill="#A5563F" stroke="#8F4A26" stroke-width="1.6"/>
+      <ellipse cx="0" cy="-32.4" rx="31.94" ry="5.43" fill="#BE7159" stroke="#8F4A26" stroke-width="1.6"/>
+      <rect x="-12.47" y="-67.01" width="24.94" height="24.94" rx="3" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
+      <text data-role="part" x="0" y="-43.81" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">C</text>
+    </g>
+    <g transform="translate(410 126)">
+      <path d="M-33.48 -64.8A33.48 5.692 0 0 0 -2.808 -59.11v5.4h5.616v-5.4A33.48 5.692 0 0 0 33.48 -64.8" fill="none" stroke="#4A6273" stroke-width="2"/>
+    </g>
+  </g>
+  <g data-role="dimension">
+    <path d="M262 53.96L262 86.36M268 53.96L256 53.96M268 86.36L256 86.36" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="310" y="86" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+  </g>
+  <path d="M358 53.96V86.36M352 53.96H364M352 86.36H364" fill="none" stroke="#1C62A4" stroke-width="3"/>
 </svg>

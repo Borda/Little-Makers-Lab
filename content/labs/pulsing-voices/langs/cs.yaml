@@ -1,25 +1,55 @@
 title: Vlnění dvou hlasů
 question: 🔮 Odhadni – Jak se změní zvuk, když se k broukání přidá druhý hlas?
 materials:
-  - item: 📄 Papír na poznámky, ✏️ tužka
+  - item: 📄 2 listy papíru
+    detail: lístky a zápis
 tools:
-  - item: 🪑 3 židle, 📏 metr
-  - item: 🕒 Tichá minutka, volitelně telefon
+  - item: 💺 3 židle, 📏 metr, ✏️ tužka
+  - item: 🕒 Stopky bez zvuku, 📱 telefon
+    detail: jen pro dva
 steps:
-  - V tichu postav tři židle do trojúhelníku asi metr od sebe. Poslouchej ze třetí.
-  - A tiše brouká 5 s. Počítej zesílení jako zášlehy motoru. Stálý zvuk vždy zapiš jako 0.
-  - B se přidá co nejpodobnějším tónem na 5 s. A drží tón. Počítej zesílení.
-  - B se od vyššího tónu blíží k A, až lze zesílení počítat. Pak oba drží tón 5 s. ✅ Zapiš počet. Při kolísání tónů či nepočitatelných zesíleních zapiš pomlčku.
-rows: [Hlasy, Tip, Zesílení]
-variants: [A, A + B, A + B výš]
-reason: Vlny skoro stejných tónů se střídavě posilují a zeslabují, takže zvuk pravidelně sílí a slábne. Při ladění piana tak poznáš, že jsou dva tóny kousek od sebe.
-help: Broukejte tiše a bez námahy. Ve dvou nahrajte 5 s ticha na přesednutí a 5 s broukání A. Jeden brouká B, druhý počítá. Z židle A pusťte nahrávku na zkoušku i na každé měření.
+  - V tichu dej tři 💺 židle do trojúhelníku, 1 m od sebe. Na dvě patří lístky A a B a dva kamarádi. Na třetí ty.
+  - Zvedni ruku. Hlas A tiše brouká jeden tón. Za každé zesílení piš čárku. Po 5 s ruku spusť. Nic? Zapiš 0.
+  - Hlas A drží tón, hlas B ho napodobí. Počítej 5 s.
+  - Hlas B začne výš a klouže dolů k A. Až zesílení stihneš počítat, zvedni ruku. Oba drží tón 5 s. ✅ Zapiš počet. Kolísal tón? Zkus to znovu.
+rows: [Hlasy, Můj tip, Zesílení za 5 s]
+variants: [A, A + B stejně, A + B výš]
+reason: Každý hlas posílá vzduchem vlny. Dva hřebeny spolu zvuk zesílí, hřeben s prohlubní ho zeslabí. U trochu jiných tónů se to střídá. Vyšel ti tip? Ladič piana ladí strunu, až vlnění zmizí. Doladíte tak i hlas B?
+help: Broukejte tiše. Škrábe v krku? Přestaňte. Jste dva? Nahrajte 5 s ticha a 10 s broukání A. Nahrávku pusťte ze židle A, vždy stejně hlasitě. Jeden brouká B, druhý počítá.
 challenges:
-  - Ukaž, kdy motor na chvíli zesílí.
-  - O kolik se liší počty u obou dvojic?
-  - Tipni počet pro B níž. Ze stejné židle počítej 5 s.
-how: 🛠️ Rozmísti židle
+  teen: Hlas B zkusí dva tóny pod A, jeden blíž a jeden dál. U kterého bude zesílení víc? Tipni počty a změř oba 5 s.
+easier: Mladší pomocník zvedne palec pokaždé, když zvuk zesílí.
+next: Tóny se potkávaly. Kdy se potkají dvoje hodiny?
+how: 🛠️ Připrav poslech
 test: 🧪 Počítej zesílení
-why: 💡 Pochop střídání hlasitosti
+why: 💡 Pochop vlnění
 improve: 🚀 Zkus nižší tón
-gap: Poslech
+gap: Mezi středy židlí
+construction:
+  - [
+      "Rozestav židle",
+      "Postav tři 💺 židle sedadly k sobě. 📏 Měř od středu jednoho sedadla ke středu dalšího, všude 1 m. Přelož jeden papír, roztrhni ho na dva lístky a napiš A a B. Polož je na dvě židle. Druhý papír a ✏️ tužka patří tobě na třetí. Sedí všechny tři mezery?",
+    ]
+  - [
+      "Nauč ucho počítat",
+      "Broukající si sednou a vezmou si lístky. Hlas A tiše brouká se zavřenou pusou a schválně třikrát na chvilku zesílí. Tlustší čára na obrázku je hlasitější zvuk. Za každé zesílení udělej ✏️ čárku. Máš tři?",
+    ]
+  - [
+      "Poslouchej hlas A",
+      "Polož si 🕒 stopky do klína a tužku na papír. Hlas A se nadechne. Zvedni ruku a zapni stopky. Hlas A drží jeden tón, stejně vysoko a stejně silně. Druhou rukou dělej čárky. Po 5 s ruku spusť a hlas A skončí. Žádné zesílení? Zapiš 0.",
+    ]
+  - [
+      "Přidej hlas B",
+      "Hlas A začne sám. Hlas B si tón chvilku poslouchá a pak brouká co nejpodobněji, stejně silně jako A. Oba tóny jsou na obrázku stejně vysoko. Zvedni ruku a počítej zesílení 5 s. Pak si oba odpočinou. Škrábe někoho v krku? Přestaňte.",
+    ]
+  - [
+      "Sjeď tónem k A",
+      "Hlas A drží svůj tón. Hlas B začne o kousek výš a pomalu klouže dolů jako siréna. Poslouchej, jak rychle zvuk sílí a slábne. Až zesílení stihneš počítat, řekni „stůj“. Hlas B zůstane na svém tónu. Zmizelo vlnění? Hlas B se vrátí o malinko výš.",
+    ]
+  - [
+      "Spočítej zesílení",
+      "Oba se nadechnou a znovu zabroukají stejné tóny. Zvedni ruku a 5 s dělej čárky. Sečti je a zapiš počet. Když tón kolísal nebo se zesílení nedala stihnout, zapiš pomlčku a zkus to znovu.",
+    ]
+checks:
+  - ["Zvuk rychle drnčí", "Tóny jsou moc daleko od sebe. Ať hlas B sjede ještě blíž k A."]
+  - ["Tón kolísá", "Odpočiňte si, nadechněte se a broukejte tišeji. Vyberte tón, který se drží snadno."]

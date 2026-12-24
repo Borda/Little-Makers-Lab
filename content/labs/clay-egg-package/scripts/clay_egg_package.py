@@ -2,7 +2,7 @@
 
 Purpose: Check the egg width, the wrap square, the stalk tape, the landing board and the drop height.
 Scope: Work in centimetres from the prepared geometry. The egg is a sphere. Each wrap is a thin shell around it with a
-    stalk where the four corners are gathered. Paper, cloth and bubble wrap differ in thickness. The view freezes the
+    tuft where the rest of the square stands above the tape. Paper, cloth and bubble wrap differ in thickness. The view freezes the
     packages before the drop. It does not simulate the impact, the squashing of the wrap or the flat spot on the clay.
 Usage: Run make model clay-egg-package or make render clay-egg-package from the project root.
 Outputs: Print measurements and leave the three packages on the landing board in the shared Blender studio.
@@ -53,13 +53,29 @@ def _check_wrap(d):
 
 
 def _stalk(kind, x, y, top, d, surface, tape):
-    """Gather the wrap into a short stalk on top of the egg and tape it."""
+    """Gather the rest of the square into an open tuft with four corners above the egg and tape its neck."""
     r = d["stalk_radius"]
-    bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.9 * r, radius2=2 * r, depth=1.6, location=(x, y, top + 0.6))
-    flare = bpy.context.object
-    flare.name = f"{kind} stalk"
-    flare.data.materials.append(surface)
-    beveled_cylinder(f"{kind} tape", (x, y, top + 0.35), r + 0.06, d["tape_width"] / 2, tape)
+    around = pi * d["ball"] / 2
+    corner, side = d["wrap_side"] / sqrt(2) - around, d["wrap_side"] / 2 - around
+    steps, verts, faces = 64, [], []
+    for i in range(steps):
+        angle = 2 * pi * i / steps
+        tall = side + (corner - side) * abs(cos(2 * angle)) ** 1.5
+        pleat = 1 + 0.12 * cos(8 * angle)
+        for part, wide in ((-0.06, 1.5), (0.1, 1), (0.3, 1), (0.65, 1.7), (1, 2.6)):
+            ring = r * wide * (pleat if part > 0.3 else 1)
+            verts.append((x + ring * cos(angle), y + ring * sin(angle), top + tall * part))
+    for i in range(steps):
+        a, b = 5 * i, 5 * ((i + 1) % steps)
+        faces += [(a + j, b + j, b + j + 1, a + j + 1) for j in range(4)]
+    mesh = bpy.data.meshes.new(f"{kind} stalk")
+    mesh.from_pydata(verts, [], faces)
+    mesh.materials.append(surface)
+    for face in mesh.polygons:
+        face.use_smooth = True
+    bpy.context.collection.objects.link(bpy.data.objects.new(f"{kind} stalk", mesh))
+    beveled_cylinder(f"{kind} tape", (x, y, top + 0.6), r + 0.06, d["tape_width"] / 2, tape)
+    print(f"{kind.capitalize()} stalk: corners {corner:.1f} cm and sides {side:.1f} cm above the egg")
 
 
 def _bubbles(d, x, y, zc, shell):
@@ -86,15 +102,18 @@ def _package(d, kind, x, y, z0, surface, tape):
     (x0, x1), _, (c0, c1) = mesh_bounds(egg)
     _close("Egg width", x1 - x0, d["ball"])
     _close("Egg height", c1 - c0, d["ball"])
-    shell = _sphere(f"{kind} wrap", (x, y, zc), r + thickness, surface)
+    # The film lies on the egg and only the bubbles reach the outer width.
+    film = d["film_thickness"] if kind == "bubble" else thickness
+    shell = _sphere(f"{kind} wrap", (x, y, zc), r + film, surface)
     if kind == "bubble":
         _bubbles(d, x, y, zc, r + thickness)
     _stalk(kind, x, y, zc + r + thickness, d, surface, tape)
     (b0, b1), _, (z_0, _) = mesh_bounds(shell)
-    _close(f"{kind} outer width", b1 - b0, 2 * (r + thickness))
-    _close(f"{kind} package on the board", z_0, z0)
-    print(f"{kind.capitalize()} package: {b1 - b0:.2f} cm wide, egg {c1 - c0:.2f} cm, resting on the board")
-    return b1 - b0
+    _close(f"{kind} wrap width", b1 - b0, 2 * (r + film))
+    _close(f"{kind} package on the board", z_0 - thickness + film, z0)
+    outer = 2 * (r + thickness)
+    print(f"{kind.capitalize()} package: {outer:.2f} cm wide, egg {c1 - c0:.2f} cm, resting on the board")
+    return outer
 
 
 def _table(d):

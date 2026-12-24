@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: paper-pizza
 views:
   preview: { position: [-4, -26, 42], target: [0, 0, 0], scale: 41, size: [1440, 880] }
   lab: { position: [-3, -27, 46], target: [0, 0, 0], scale: 41, size: [1440, 720] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: paper-doubling
 difficulty: easy
 verification: geometry
 layout: card

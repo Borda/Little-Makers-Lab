@@ -27,7 +27,7 @@ def assemble() -> None:
     if not 0 < pitch <= last_tick < length or length - last_tick < 1:
         raise ValueError("The scale must fit on the strip and leave at least 1 cm to hold")
 
-    paper = material("Saffron paper", (0.95, 0.72, 0.31), (17, 18, 19), 0.003)
+    paper = material("Cream paper", (0.98, 0.87, 0.62), (17, 18, 19), 0.003)
     ink = material("Graphite", (0.025, 0.033, 0.038), (18, 18, 18), 0.001)
     table = material("Slate blue tabletop", (0.045, 0.20, 0.26), (0.7, 1, 3), 0.01)
     strip = box("Folded A4 ruler", (0, 0, thickness / 2), (length, width, thickness), paper, 0.025)
@@ -48,7 +48,7 @@ def assemble() -> None:
         tick_length = 1 if long else 0.54
         tick = box(
             f"{measure} cm tick",
-            point(x, width / 2 - tick_length / 2, thickness),
+            point(x, tick_length / 2 - width / 2, thickness),
             (0.045, tick_length, 0.008),
             ink,
             0.004,
@@ -58,12 +58,12 @@ def assemble() -> None:
         if long:
             label = bpy.data.curves.new(f"Label {measure}", "FONT")
             label.body = str(measure)
-            label.size = 0.72
+            label.size = 1.35
             label.align_x = "LEFT" if measure == 0 else "CENTER"
             label.materials.append(ink)
             obj = bpy.data.objects.new(f"Scale label {measure}", label)
             bpy.context.collection.objects.link(obj)
-            obj.location = point(x, -0.75, thickness + 0.005)
+            obj.location = point(x, 0.05, thickness + 0.005)
             obj.rotation_euler.z = angle
 
     extents = [(tick.location.x * cos(angle) + tick.location.y * sin(angle)) for tick in ticks]
@@ -74,5 +74,5 @@ def assemble() -> None:
     print(f"Paper ruler verified: {length:g} × {width:g} cm, ticks {pitch:g} cm apart, grip {length - last_tick:g} cm")
 
     box("Tabletop", (0, 0, -0.5), (180, 160, 1), table, 0.2)
-    light((-16, -14, 30), (0, 0, 0), 1600, 25)
+    light((-16, -14, 30), (0, 0, 0), 2600, 25)
     light((17, 8, 18), (0, 0, 0), 540, 18)

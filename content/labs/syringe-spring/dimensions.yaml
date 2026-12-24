@@ -15,7 +15,7 @@ plate_thickness: 0.25
 start_ml: 20
 push: 2.0
 tape_width: 1.0
-band_thickness: 0.3
+band: [0.6, 3] # width of the wound band, turns
 fingertip: 1.2
 ruler: [30, 2.8, 0.2]
 towel: [36, 22, 0.3]

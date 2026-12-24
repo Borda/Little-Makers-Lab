@@ -1,8 +1,9 @@
-# Centimetres. Diameters are measured across the inside edges.
-length: 18
+# Centimetres. The uncut A4 sheet rolls round its short side.
+# Diameters are measured in the middle of the two long sides.
 throat: 3
-mouth: 9
+mouth: 8.6
 paper_thickness: 0.02
-seam_overlap: 0.7
+layer_gap: 0.03
+smallest_overlap: 0.5
 paper: [21, 29.7]
 listener_distance: 100

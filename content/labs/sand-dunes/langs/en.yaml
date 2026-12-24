@@ -1,28 +1,48 @@
 title: Dune in the lee
 question: 🔮 Predict – Will more or fewer paper grains collect behind an obstacle?
 materials:
-  - item: 📄 20 paper squares
-    detail: about 5 × 5 mm
-  - item: 🟨 Tape and 📦 cardboard, 15 × 15 cm
+  - item: 📄 1 white A4 sheet and 1 coloured sheet
+  - item: 🟨 Tape and 📦 cardboard, 15 × 15 cm
 tools:
-  - item: 🧱 Block about 5 cm wide and 2 cm tall
-  - item: 🍽️ Tray about 40 × 25 cm
-  - item: 📏 Ruler and ✂️ scissors
+  - item: 🧱 Block about 5 cm wide and 2 cm tall
+  - item: 🍽️ Tray about 40 × 25 cm
+  - item: 📏 Ruler, ✂️ scissors and ✏️ pencil
 steps:
-  - Cut and line up paper grains on the tray. Tape out a 5 × 5 cm village 10 cm downwind.
-  - Hold the card 10 cm from the line, with the square beyond it. Fan 5 times towards the square. Count the grains in it.
-  - ✅ Reset the line. Put the block just before the square and do the same.
-  - Record both counts. Try two more pairs. Keep the direction, position and strength of each stroke the same.
+  - Tape the white sheet to the tray. Draw a 15 cm line and, 10 cm away, the village, a 5 × 5 cm square.
+  - Cut 20 coloured grains, 5 × 5 mm. Lay them on the line. Say your guess.
+  - Hold the card upright 10 cm before the line. Sweep it 5 cm towards the line 5×. Count grains in the village.
+  - ✅ Reset the grains. Put the block just before the village and sweep the same way. Note counts. Try three pairs.
 rows: [Trial, Without block, With block]
 variants: ["1.", "2.", "3."]
-reason: Behind the block the air weakens, so a grain that gets over it settles more easily. That is how snow piles up behind a fence.
-help: Work free of draughts. First try a stroke that moves the paper. Stop if any grains escape and collect them.
+reason: Air flies over the block and weakens just behind it. It cannot carry the grains on, so they settle there more easily. Was your guess right? That is how snow piles up behind a fence.
+help: Away from draughts, find a sweep that keeps the grains on the tray. If any escape, stop and pick them up.
 challenges:
-  - Call out the visitor count.
-  - When did most grains collect inside the square?
-  - Reset. Block closer. Guess the count in 5 strokes.
+  child: How far apart are the counts in each pair?
+  teen: Move the block 3 cm nearer the line. Guess the count and check it.
+easier: Sweep just once and show where the grains landed.
+next: Now build a fence. Which tames wind better, solid or with gaps?
 how: 🛠️ Prepare the paper grains
 why: 💡 Understand the shelter
 test: 🧪 Compare the sheltered spot
 improve: 🚀 Improve the dune model
 gap: Distance from row to square
+construction:
+  - [
+      "Draw the start and the village",
+      "Tape the corners of the white sheet to the tray. Draw a line 15 cm long, 8 cm from a shorter edge of the sheet. This is the start. Draw a 5 × 5 cm square 10 cm further on, opposite the middle of the line.",
+    ]
+  - [
+      "Cut the grains",
+      "Cut a strip 10 cm long and 5 mm wide from the coloured paper. Draw a line across it every 5 mm. Cut along the lines to make 20 squares. These are your paper grains.",
+    ]
+  - [
+      "Sweep five times",
+      "Spread the grains along the whole line. Guess the village count without the block and with it. Stand the card 10 cm before the line, with the village on the other side. Move it quickly 5 cm towards the grains and bring it back slowly. Repeat 5×. Count grains lying at least half inside the village.",
+    ]
+  - [
+      "Add the block",
+      "Collect all the grains and lay them on the line again. Stand the block just before the village, on the side facing the grains. Sweep 5× just as fast. Put the block aside before the next pair.",
+    ]
+checks:
+  - ["The grains stayed by the line", "Straighten the card and sweep faster. Then start the whole pair again."]
+  - ["Grains flew off the tray", "Pick them up. Sweep more slowly and start the pair again."]

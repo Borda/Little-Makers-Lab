@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: sand-dunes
 views:
-  preview: { position: [-10, -37, 45], target: [0, -1.0, 1.0], scale: 53, size: [1440, 880] }
-  lab: { position: [-8, -37, 44], target: [0, -1.0, 1.0], scale: 57, size: [1440, 760] }
-minutes: 25
+  preview: { position: [-18, -37, 45], target: [-8, -1.0, 1.0], scale: 64, size: [1440, 880] }
+  lab: { position: [-16, -37, 44], target: [-8, -1.0, 1.0], scale: 66, size: [1440, 760] }
+minutes: 30
 age: 7–12
+next: windbreak-gap
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 comparison: drawings/setups.svg
 caption: 10 cm
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

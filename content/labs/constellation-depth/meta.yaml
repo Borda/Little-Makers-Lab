@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: constellation-depth
 views:
-  preview: { position: [-30, -92, 30], target: [0, -4, 2], lens: 42, size: [1440, 880] }
-  lab: { position: [-30, -92, 30], target: [0, -4, 2], lens: 44, size: [1440, 760] }
-minutes: 30
-age: 6–12
+  preview: { position: [-10, -150, 24], target: [0, -6, 4], lens: 70, size: [1440, 880] }
+  lab: { position: [-10, -150, 24], target: [0, -6, 3], lens: 73, size: [1440, 630] }
+minutes: 40
+age: 7–12
+next: pencil-parallax
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 0 / 20 cm
 comparison: drawings/views.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

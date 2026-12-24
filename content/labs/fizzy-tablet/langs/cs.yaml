@@ -1,33 +1,54 @@
 title: Šumivá tableta
-question: 🔮 Odhadni – Za kolik sekund zmizí půlka tablety ve studené a ve vlažné vodě?
+question: 🔮 Odhadni – Půlky tablety závodí ve studené a ve vlažné vodě. Která zmizí první?
 materials:
-  - item: 💊 3 šumivé tablety vitamínu C
-    detail: z jedné tuby
+  - item: 💊 5 šumivých tablet vitamínu C
+    detail: 2 jsou navíc
   - item: 💧 Studená a vlažná voda
     detail: vlažná nejvýš 35 °C
   - item: 🟨 1 proužek pásky
-    detail: na studený kelímek
+    detail: asi 3 cm
 tools:
   - item: 🥛 2 stejné čiré kelímky
     detail: aspoň 9 cm vysoké
-  - item: 📏 Pravítko a 🍽️ tác
-  - item: 🕒 Stopky
-    alternative: hodiny s vteřinovou ručičkou
+  - item: 🫗 2 džbánky, 📏 pravítko, ✏️ tužka
+  - item: 🍽️ Tác, 🕒 stopky
+    alternative: třeba v telefonu
 steps:
-  - 🧑 Dospělý nalije studenou a vlažnou vodu. 📏 Měř 5 cm ode dna. 🟨 Studený označ páskou.
-  - 🧑 Dospělý rozlomí tabletu. Jsou půlky stejně velké? Do každé ruky vezmi jednu.
-  - 🧑 Dospělý spustí stopky. Pusť obě půlky do vody zároveň. Nemíchej.
-  - ✅ Ohlas a zapiš čas zmizení posledního kousku v každém kelímku. Dvakrát zopakuj. Kelímky vypláchni. 🧑 Dospělý dolije čerstvou vodu jako na začátku.
-rows: [Pokus, Studená (s), Vlažná (s)]
+  - Nahoru na jeden kelímek nalep 🟨 pásku. 🧑 S dospělým do něj nalij studenou vodu, do druhého vlažnou. 📏 V obou 5 cm ode dna.
+  - Suchýma rukama rozlom tabletu napůl. Jsou půlky stejné? Ukaž na kelímek, kterému fandíš.
+  - Do každé ruky vezmi jednu půlku. Pusť obě zároveň a hned zapni stopky. Nemíchej a nic neochutnávej.
+  - ✅ Zmizel v kelímku poslední kousek? Zapiš čas a stopky nech běžet pro druhý. Po 5 minutách skonči, napiš 5+. Vše opláchni a zkus ještě dvě tablety.
+rows: [Kolo, Studená (min:s), Vlažná (min:s)]
 variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? Voda tabletu rozpustí a kyselina se sodou udělá bublinky plynu. Ve vlažné vodě má víc částic dost energie k reakci, a tableta zmizí dřív.
-help: Vlažná z kohoutku, na zápěstí sotva teplá. Tablety schovejte. Směs nepít. Přeteče pěna, rozlije se voda či tableta skončí v puse? Zastavte.
+reason: Vyšel ti tip? Kyselina a soda z tablety dělají ve vodě bublinky. Částice teplejší vody narážejí rychleji a silněji, tak tableta zmizí dřív. Chlad v lednici zpomaluje kažení jídla. Co v ní máte?
+help: Před každým kolem vyměňte vodu ve džbáncích. Vlažná je na zápěstí sotva teplá. Tubu schovejte. Kelímky nezakrývejte, směs nepijte. Zastavte při rozlití, přetečení i tabletě v puse.
 challenges:
-  - Ohlas, kdy tvůj favorit dorazí do cíle.
-  - Kolik sekund dělí časy v prvním řádku?
-  - 🧑 Prohoď strany i značku ve třetím kole. Kdo vyhraje?
-how: 🛠️ Připrav kelímky
-why: 💡 Pochop, proč tableta šumí
-test: 🧪 Změř tři dvojice
-improve: 🚀 Vylepši pokus
-gap: Výška vody v kelímku
+  child: O kolik sekund vyhrál vítěz v každém kole?
+  teen: Smíchej studenou a vlažnou napůl. Tipni a změř čas další půlky.
+easier: Mladší pomocník hlídá jeden kelímek a zavolá „pryč!“, když zmizí poslední kousek.
+next: Teď závodí cukr. Celá kostka proti rozdrcené!
+how: 🛠️ Připrav závod
+why: 💡 Pochop závod
+test: 🧪 Změř tři kola
+improve: 🚀 Vylepši závod
+gap: Výška vody v každém kelímku
+construction:
+  - [
+      "Nalij stejně vody",
+      "Přilep pásku vysoko na jeden kelímek. Vedle něj podrž pravítko nulou dolů. 🧑 Dospělý lije studenou vodu. U čísla 5 zavolej „dost!“. Do druhého kelímku nalijte stejně vlažné vody.",
+    ]
+  - [
+      "Rozlom tabletu",
+      "Má tableta rýhu? Natoč ji nahoru, doprostřed mezi ruce. Chyť tabletu za oba okraje a ohni je dolů, až křupne. Polož jednu půlku na druhou. Jsou stejně velké?",
+    ]
+  - [
+      "Pusť obě zároveň",
+      "Drž půlky těsně nad kelímky. Řekni „tři, dva, jedna, teď!“ a pusť obě najednou. Hned potom zapni stopky. Leží v každém kelímku jedna půlka?",
+    ]
+  - [
+      "Zapiš dva časy",
+      "Dívej se shora do obou kelímků. Vidíš kousek tablety? Čekej dál. Zbyly jen bublinky? Přečti čas a zapiš ho do správného sloupce. Stopky nech běžet, dokud nezmizí i druhá půlka.",
+    ]
+checks:
+  - ["Půlky nejsou stejné", "Dej je stranou a vezmi tabletu navíc. Lámej ji přesně uprostřed."]
+  - ["Kousek plave na hladině", "Závod běží dál. Do kousku nešťouchej. Čas zapiš, až celý zmizí."]

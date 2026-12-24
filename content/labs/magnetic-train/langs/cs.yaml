@@ -2,25 +2,28 @@ title: Vagónky bez spojky
 question: 🔮 Odhadni – Kdy se k sobě vagónky rozjedou samy?
 materials:
   - item: 🟨 Papírová páska
+    detail: 2 kousky po 8 cm, 1 krátký
 tools:
-  - item: 🛒 2 stejné vagónky
-    alternative: volně jedoucí autíčka
-  - item: 🧲 2 velké slabé tyčové magnety
-    detail: kryt s konci N a S
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 🛒 2 stejné ploché vagónky
+    detail: asi 7 cm
+    alternative: autíčka s rovnou střechou
+  - item: 🧲 2 slabé tyčové magnety N–S
+    detail: 8 cm, v krytu
+  - item: 📏 Plastové pravítko a ✏️ tužka
 steps:
-  - Přilep magnety podélně podle obrázku. 🧑 Dospělý ověří kryty a pásku.
-  - "Na rovné podlaze zvol stanici u drženého vozu. Srovnej konce 1 cm od sebe podle obrázku. Tipni pohyb."
-  - 🧑 Dospělý drží první. Druhý pusť bez strčení. Zapiš blíž, dál, nebo stojí.
-  - Pro N–N otoč jen pravý magnet o půl otáčky. Pro S–S otoč oba. Přilep je a nastav mezeru 1 cm.
+  - Na každý vagónek přilep podélně jeden magnet. 🧑 Dospělý ověří kryty a pásku.
+  - "Napiš na krátkou pásku jméno stanice a nalep ji na podlahu. 🧑 Dospělý u ní drží první vagónek. Druhý drž ty: konec S míří k N, mezera je 1 cm."
+  - "Zapiš tip: blíž, dál, nebo stojí. Pusť druhý vagónek bez strčení. Zapiš pohyb."
+  - Pro N–N otoč druhý vagónek. Pro S–S pak otoč oba. Vždy znovu naměř 1 cm a tipni.
 rows: [Konce, Můj tip, Pohyb]
 variants: [N–S, N–N, S–S]
-reason: Dva stejné póly se odtlačují, dva různé se táhnou k sobě. Proto se vagónky u N–S přiblíží a u N–N a S–S odtlačí. Stejně se zavře magnetické zapínání tašky jen správnou stranou.
-help: Dohlížejte. Jen velké slabé magnety v uzavřeném krytu. Praskl kryt či se uvolnil díl? Stop. Nic do úst.
+reason: Různé konce magnetů (póly) se přitahují, proto vagónek u N–S přijel blíž. Stejné se odtlačují, proto u N–N a S–S odjel. Vyšel ti tip? Tak se i konec N střelky kompasu táhne ke konci S magnetu.
+help: Dohlížejte. Jen velké slabé magnety v krytu. Praskl kryt či se uvolnil díl? Stop. Prsty mimo mezeru. Nic do úst, po spolknutí magnetu hned k lékaři.
+easier: Mladší pomocník hlásí „ke stanici“, „od stanice“, nebo „stojí“.
+next: Magnety otáčíš ty. Zkus, jak jeden natočí celá Země!
 challenges:
-  - "Ohlas „k nádraží“, „od nádraží“ či „stojí“."
-  - "Kolik jízd vedlo od nádraží?"
-  - "Tipni odjezdy od 2 cm. Stejné póly, pusť bez strčení."
+  child: Po jízdě N–N i S–S změř mezeru. O kolik se liší?
+  teen: Začni N–N od 2 cm. Tipni, o kolik se změní konečná mezera.
 how: 🛠️ Připrav vagónky
 why: 💡 Pochop, jak působí póly
 test: 🧪 Porovnej tři dvojice
@@ -28,18 +31,21 @@ improve: 🚀 Vylepši zkoušku
 gap: Startovní mezera
 construction:
   - [
-      "Připrav vagónky",
-      "🧑 S dospělým vyber dva stejné vagónky a dva velké slabé magnety v pevném krytu. Dospělý zkontroluje oba kryty. Prasklý magnet nepoužívej.",
+      "Polož magnety",
+      "🧑 Dospělý zkontroluje kryty. Vezmi vagónky bez vlastních magnetů. Prasklý magnet nepoužívej. Polož na každý vagónek magnet podélně doprostřed. Oba konce magnetu kousek přečnívají. Konce N míří na stejnou stranu.",
     ]
   - [
-      "Natoč konce",
-      "Polož magnety podélně na vagónky. Na levém nech kousek konce N přečnívat doprava, na pravém konec S doleva. Oba konce mají mířit proti sobě.",
-    ]
-  - [
-      "Přichyť magnety",
-      "Přes střed každého magnetu přelep proužek pásky až na boky vagónku. Nezakryj písmena. 🧑 Dospělý ověří, že magnety drží a páska nedrhne o kola.",
+      "Přilep magnety",
+      "Odtrhni 8 cm pásky a přelep jí magnet napříč. Konce přihlaď k vagónku na obou stranách. Písmena nech vidět. Stejně přilep druhý magnet. 🧑 Dospělý ověří, že magnety drží a páska nedrhne o kola.",
     ]
   - [
       "Odměř mezeru",
-      "Na rovné podlaze postav vagónky do jedné řady. 🧑 Dospělý drží první. Mezi konci magnetů naměř 1 cm. Druhý vagónek zatím drž a odlož pravítko.",
+      "Najdi tvrdou podlahu, kde vagónek sám stojí. 🧑 Dospělý drží první u stanice. Polož pravítko těsně k magnetům. Nulu dej ke konci N. Konec S druhého vagónku posuň k 1 cm. Drž ho a pravítko odlož.",
     ]
+  - [
+      "Otoč vagónek",
+      "Spojené vagónky s dospělým odtáhni od sebe. Zvedni druhý a otoč ho i s magnetem o půl otáčky. Teď míří N proti N. První vrať ke stanici a znovu naměř 1 cm. Pro S–S pak otočte oba.",
+    ]
+checks:
+  - ["Páska drhne o kolo", "Nalep ji rovně mezi kola. Stále stojí? Všechny tři dvojice zkus od 5 mm."]
+  - ["Vagónky nestojí v řadě", "Srovnej je, ať magnety míří přesně proti sobě. Znovu naměř mezeru."]

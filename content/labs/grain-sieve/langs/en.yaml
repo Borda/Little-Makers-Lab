@@ -1,27 +1,54 @@
 title: Grain size sieves
-question: 🔮 Predict – What will stay in the colander and the sieve? What will reach the tray?
+question: 🔮 Predict – What stays in the colander and sieve? What reaches the tray?
 materials:
-  - item: 🟤 6 pebbles and 6 dried beans
+  - item: 🪨 4 pebbles and 8 dried beans
   - item: 🍚 6 grains of rice
+  - item: 📄 3 paper labels
 tools:
-  - item: 🥣 Colander (about 1 cm) and sieve (about 4 mm)
+  - item: 🥅 Colander and sieve
+    detail: holes 1 cm and 4 mm
+    alternative: paper plates pierced by an adult
   - item: 🍽️ Tray and 3 bowls
   - item: ✏️ Pencil
 steps:
-  - 🧑 Test each piece, edge-on too. Pebbles stay in the colander. Beans pass through it and stay in the sieve. Rice passes through both. Replace any piece that fails.
-  - Pick a grain. Predict for colander, sieve and tray. Mix all 18 pieces. Sieve in the colander over the tray.
-  - Tip the colander into A. Pour the grains from the tray into the sieve. Sieve over the empty tray. Tip the sieve into B and the tray into C.
-  - ✅ Note the counts. Mix all three groups. Sieve again in the same order. Did you get 6 in each group and 18 in all?
-rows: [Where grains stayed, First run, Second run]
+  - Write A, B, C on labels for the bowls. Tip all pieces into C. Keep them out of your mouth. Note guesses.
+  - Lay the colander on the tray and tip in the mixture. Lift it 3 cm above the tray and gently shake 10×. Put what stayed in A.
+  - Lay the sieve on the tray and add the pieces from the tray. Shake again. Put what stayed in B, what fell in C.
+  - ✅ Count the pieces in the bowls. Note the result. Are there 18 in all? If not, search the tray.
+rows: [Where pieces ended, My guess, Result]
 variants: [A · Colander, B · Sieve, C · Tray]
-reason: Grains that fit the holes pass through. Bigger grains stay, so the mix separates. Broken maize is sorted this way.
-help: Help choose sieves and grains. Keep grains out of mouths and away from toddlers. Pick up spills at once.
+reason: A piece falls through only if it fits the hole. Pebbles are wider than colander holes, so they stayed. The sieve stopped the beans. Was your guess right? Colanders hold pasta this way.
+help: Test pieces first, edge-on too. The colander stops only pebbles, the sieve beans too. Swap others. Never eat grains. Keep from toddlers. Clear spills.
 challenges:
-  - Show your grain’s bowl.
-  - Are the counts in A and C different? By how many?
-  - Reverse the sieves. Predict and check counts.
-how: 🛠️ Set up the sieves
+  child: Mix the pieces and sieve again. How far apart are the counts?
+  teen: Use the sieve first, then the colander. Predict and check the counts.
+easier: Mix only pebbles and rice, then part them with the colander.
+next: You can sort grains now. Which soil lets water through?
+how: 🛠️ Mix and sieve
 why: 💡 Understand sieves
 test: 🧪 Measure the mixture
-improve: 🚀 Improve the measurement
+improve: 🚀 Improve the test
 gap: Sieve openings
+construction:
+  - [
+      "Tip the mixture into the colander",
+      "Lay the colander in the middle of the tray. Hold its handle with one hand. Tip bowl C into it with the other hand. Is the bowl empty?",
+    ]
+  - [
+      "Shake above the tray",
+      "Lift the colander 3 cm above the tray. Move it a little way there and back ten times. Did all the falling pieces land on the tray?",
+    ]
+  - [
+      "Tip the rest into bowl A",
+      "Carry the colander over bowl A. Keep tilting it until the pieces slide into the bowl. Is the colander empty?",
+    ]
+  - [
+      "Move the pieces from the tray into the sieve",
+      "Lay the sieve on the tray. Move the pieces from the tray into it with your fingers. Then shake as in picture 2. Tip what stayed in the sieve into B. Put what lies on the tray into C. Is the tray empty?",
+    ]
+checks:
+  - [
+      "A piece is stuck in a hole",
+      "Hold the colander over the tray. Push the piece back up from below with a finger and shake 10× again.",
+    ]
+  - ["Pieces jumped off the tray", "Put them back where they fell from. Shake lower and more slowly."]

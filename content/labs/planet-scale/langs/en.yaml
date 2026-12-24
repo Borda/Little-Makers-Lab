@@ -1,25 +1,28 @@
 title: Planets to scale
 question: 🔮 Predict – How many Earths fit across Jupiter?
 materials:
-  - item: 📄 1 A4 sheet and a paper scrap
+  - item: 📄 1 A4 sheet
+  - item: 📄 Small piece of paper
+    detail: at least 5 × 5 cm
 tools:
-  - item: 📏 Ruler, pencil and compass
-  - item: ✂️ Scissors
+  - item: 📏 20 cm ruler, pencil and compass
+  - item: ✂️ Scissors and coloured pencils
 steps:
-  - 🧑 Draw Jupiter at the middle of the sheet with a radius of 8.4 cm. Draw three lines across its centre, edge to edge.
-  - 🧑 An adult sets the compass to 7.5 mm. Draw and cut out Earth. Pick a route and write three guesses.
-  - Centre Earth on the line at Jupiter’s edge. Mark Earth’s far edge and move Earth up to it. Repeat with no gaps.
-  - ✅ Count the Earths that fit completely. Try the other lines with the same Earth. How close was your guess?
-rows: [Line, My guess, Earths across]
-variants: [First, Second, Third]
-reason: Both planets share one scale, so 1 cm of paper stands for the same number of kilometres on both. So the Earths across Jupiter show how many times wider it is. A map works the same way.
-help: Help with the compass and small cutout at the table. Keep the small piece away from toddlers.
+  - 🧑 An adult uses a compass to draw Jupiter mid-sheet (radius 9 cm) and Earth on the small paper (radius 8 mm). You colour them lightly.
+  - Rule three lines through Jupiter’s hole, edge to edge. Number them. Cut out Earth. Fill in your guesses.
+  - Put Earth’s hole on line 1, touching Jupiter’s edge from inside. Mark the line right behind Earth.
+  - ✅ Move Earth just past the mark. Mark again. Stop when a whole Earth won’t fit. Write the number of marks. Measure lines 2 and 3 too.
+rows: [Line, My guess, Number of Earths]
+variants: ["1", "2", "3"]
+reason: All three lines cross the centre, so they are equally long. Do your guesses match? On both planets 1 cm means about 8,000 km, so as many Earths fit as across the real Jupiter. On a town map, too, each 1 cm means the same distance.
+help: Draw both circles and close the compass. Help cut out Earth. Keep it away from toddlers.
 challenges:
-  - Show Earth crossing Jupiter.
-  - How many mm remain after the last whole Earth?
-  - Predict the Earth count. Use the same Earth on a line 4 cm to one side.
+  child: How many mm are left on each line after the last Earth? How far apart are they?
+  teen: Draw a line 5 cm beside line 1, in the same direction. Guess its number of Earths and measure.
+easier: Measure only line 1. Count each Earth aloud.
+next: Your planets are to scale. Now tilt Saturn’s ring!
 how: 🛠️ Draw the planets
 why: 💡 Understand the scale
 test: 🧪 Compare three lines
 improve: 🚀 Improve the model
-gap: Jupiter's diameter
+gap: Jupiter’s radius

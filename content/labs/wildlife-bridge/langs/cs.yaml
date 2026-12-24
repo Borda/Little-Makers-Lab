@@ -1,26 +1,29 @@
 title: Most pro zvířata
 question: 🔮 Odhadni – Kde jediný most znovu spojí nejvíc stezek?
 materials:
-  - item: 📄 2 listy A4
-    alternative: stejně velký tenký karton
+  - item: 📄 1 zelený list A4
+    alternative: bílý
+  - item: 📄 1 bílý list A4
 tools:
   - item: ✏️ Tužka
-    alternative: pastelka
+  - item: 🌈 Žlutá pastelka
+    alternative: jiná světlá
   - item: 📏 Pravítko
   - item: ✂️ Nůžky
 steps:
-  - Překresli stezky z obrázku na A4 naležato. Protáhni je i přes místo dálnice.
-  - 🧑 Vystřihni dálnici, pruh dlouhý jako list a široký 4 cm. Vystřihni i most 5 × 6 cm. Dálnicí zakryj střed stezek.
-  - Označ B uprostřed dálnice, A a C 9 cm vlevo a vpravo od B. Tipni počty spojených stezek. Vyber cestující zvíře.
-  - ✅ Polož most delší stranou přes dálnici a středem na A, B i C. Zapiš počet stezek, které se ho dotýkají oběma konci.
+  - Polož zelený list naležato. Překresli na něj osm stezek z obrázku.
+  - Z bílého listu vystřihni dálnici, dlouhou jako list a širokou 4 cm. Vystřihni i most 5 × 6 cm a vybarvi ho.
+  - Přehni dálnici napůl a rozlož ji přes střed stezek. Na přehyb napiš B, 9 cm vlevo A, 9 cm vpravo C. Zapiš tipy.
+  - ✅ Polož most přes dálnici na A, pak na B a C. Zapiš, kolika stezek se dotýká nahoře i dole.
 rows: [Místo, Můj tip, Stezky]
 variants: [A, B, C]
-reason: Dálnice přeruší stezky zvířat. Most spojí jen ty, které se ho dotýkají z obou stran, proto záleží, kam ho dáš. Přes ně zvířata dojdou k vodě a potravě.
-help: Pracujte s papírem u stolu. Podle potřeby pomozte se stříháním.
+reason: Dálnice stezky přeruší. Most spojí jen ty, kterých se dotýká nahoře i dole, proto záleží na místě. Vyšel ti tip? I po zeleném mostě přes skutečnou dálnici přejde jen zvíře, které k němu dojde.
+help: Dítě zvládne vše samo. Buďte poblíž, když stříhá.
 challenges:
-  - Proveď zvíře přes most.
-  - O kolik stezek spojilo nejlepší místo víc než druhé?
-  - Tipni počet stezek po otočení mostu na téže značce. Spočítej je.
+  child: O kolik stezek se liší nejlepší a druhé nejlepší místo?
+  teen: Rozstřihni most po délce na dva úzké. Tipni, kolik stezek spojí spolu, a najdi jim místa.
+easier: Nakresli jen tři stezky. Kudy projde tvůj prst po mostě?
+next: Most spojil stezky. Co spojí zvířata s jejich potravou?
 how: 🛠️ Připrav mapu
 why: 💡 Pochop spojení
 test: 🧪 Vyzkoušej tři místa
@@ -29,17 +32,17 @@ gap: Šířka mostu
 construction:
   - [
       "Nakresli osm stezek",
-      "Na papír A4 naležato překresli všech osm stezek. Veď je odshora dolů i přes střed listu. Nech mezi nimi stejné mezery jako na obrázku.",
+      "Kresli tužkou odshora dolů přes celý list. Dvě stezky veď vlevo, tři uprostřed a tři vpravo. Tři prostřední se vejdou do 3 cm. První stezka vlevo uhýbá nejvíc.",
     ]
   - [
-      "Vystřihni dva díly",
-      "🧑 Na druhém listu odměř od dlouhého kraje pruh 29,7 × 4 cm. Vedle narýsuj most 5 × 6 cm. S dospělým vystřihni oba díly a na mostě označ střed křížkem.",
+      "Vystřihni dálnici a most",
+      "U obou konců dlouhého kraje odměř 4 cm. Spoj značky čarou podle pravítka. Pod čáru narýsuj most 5 × 6 cm. Vystřihni oba díly a most vybarvi žlutě.",
     ]
   - [
-      "Překryj stezky",
-      "Polož pruh napříč přes střed mapy. Oba konce zarovnej s kraji listu. Doprostřed pruhu napiš B. Od něj odměř 9 cm doleva pro A a 9 cm doprava pro C.",
+      "Označ tři místa",
+      "Přehni dálnici napůl a rozlož ji. Nakresli na ni přerušovanou čáru. Polož ji přes střed mapy, konce srovnej s kraji. Na přehyb napiš B. Od něj odměř 9 cm vlevo k A a 9 cm vpravo k C.",
     ]
   - [
       "Polož most na A",
-      "Přilož křížek na A. Dlouhé strany mostu míří odshora dolů. Přesahuje most dálnici na každé straně o 1 cm? Nech ho volný, ať ho můžeš přemístit.",
+      "Písmeno zmizí pod středem mostu. Most přečnívá nahoře i dole o 1 cm. Kam vede stezka pod dálnicí? Zvedni papír a přejeď ji prstem. Na každé mapě mohou počty vyjít jinak.",
     ]

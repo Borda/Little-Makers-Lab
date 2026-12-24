@@ -1,21 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 130">
-<line x1="108" y1="31" x2="88" y2="40" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="88" y1="40" x2="88" y2="70" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="88" y1="70" x2="128" y2="70" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="128" y1="70" x2="128" y2="40" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="128" y1="40" x2="108" y2="40" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="48" y1="72" x2="168" y2="72" stroke="#2074b8" stroke-width="3" stroke-linecap="round"/>
-<line x1="158" y1="72" x2="158" y2="87" stroke="#654a37" stroke-width="4" stroke-linecap="round"/>
-<line x1="353" y1="40" x2="333" y2="40" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="333" y1="40" x2="333" y2="70" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="333" y1="70" x2="373" y2="70" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="373" y1="70" x2="373" y2="40" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="373" y1="40" x2="353" y2="40" stroke="#deb785" stroke-width="5" stroke-linecap="round"/>
-<line x1="348.5" y1="40" x2="357.5" y2="40" stroke="#efbc42" stroke-width="3" stroke-linecap="round"/>
-<line x1="293" y1="72" x2="413" y2="72" stroke="#2074b8" stroke-width="3" stroke-linecap="round"/>
-<line x1="403" y1="72" x2="403" y2="87" stroke="#654a37" stroke-width="4" stroke-linecap="round"/>
-<text x="109" y="113" text-anchor="middle" fill="#145b6b" font-family="Noto Sans,sans-serif" font-size="20" font-weight="bold">A</text>
-<text x="354" y="113" text-anchor="middle" fill="#145b6b" font-family="Noto Sans,sans-serif" font-size="20" font-weight="bold">B</text>
-<line x1="211" y1="65" x2="246" y2="65" stroke="#2074b8" stroke-width="3" stroke-linecap="round"/>
-<polygon points="246,59 256,65 246,71" fill="#2074b8" stroke="#2074b8" stroke-width="2" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 72" stroke-linecap="round" stroke-linejoin="round">
+  <title>Free top edges and taped top edges</title>
+  <path d="M122.1 12.0L103.0 23.0L103.0 56.0H147.0V23.0H125.0" fill="none" stroke="#8F4A26" stroke-width="6.4"/>
+  <path d="M122.1 12.0L103.0 23.0L103.0 56.0H147.0V23.0H125.0" fill="none" stroke="#E9BE85" stroke-width="3.4"/>
+  <rect x="15" y="59.2" width="220" height="6.5" rx="2" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <rect x="23.25" y="60.2" width="5.5" height="4.5" rx="0" fill="#BC3B25"/>
+  <path d="M375.0 23.0L353.0 23.0L353.0 56.0H397.0V23.0H375.0" fill="none" stroke="#8F4A26" stroke-width="6.4"/>
+  <path d="M375.0 23.0L353.0 23.0L353.0 56.0H397.0V23.0H375.0" fill="none" stroke="#E9BE85" stroke-width="3.4"/>
+  <rect x="365.1" y="16.3" width="19.8" height="5" rx="1" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="265" y="59.2" width="220" height="6.5" rx="2" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <rect x="273.25" y="60.2" width="5.5" height="4.5" rx="0" fill="#BC3B25"/>
 </svg>

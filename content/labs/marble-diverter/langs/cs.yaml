@@ -1,50 +1,74 @@
 title: Kuličková výhybka
-question: 🔮 Odhadni – Kam dojede kulička?
+question: 🔮 Odhadni – Kam dojede kulička, když na rozcestí přestavíš jazýček?
 materials:
-  - item: 📦 Karton 24 × 24 cm a tenké odřezky
-  - item: 🟨 Lepicí páska
+  - item: 📦 Tlustý karton
+    detail: deska 20 × 20 cm
+  - item: 📦 Tenký karton
+    detail: 22 × 18 cm (od cereálií)
+  - item: 🟩 Lepidlo a 🟨 lepicí páska
   - item: 🥛 2 hranaté kelímky
-    detail: uvnitř min. 7 × 7 cm
+    detail: uvnitř od 7 × 7 cm
 tools:
   - item: ⚽ 1 kulička
-    detail: o průměru 1,5 cm
-  - item: 📚 Kniha silná 4 cm a pevná krabice
+    detail: o průměru 15 mm
+  - item: 📚 Kniha silná 4 cm
+  - item: 📦 Krabice
+    detail: o 1 cm vyšší než kelímky (knihy)
   - item: 📏 Pravítko, fix a nůžky
 steps:
-  - 🧑 Nech si vystřihnout pruhy 24 × 5 cm (dva) a 9 × 5 cm (jeden). Podélně je ohni napůl. Dlouhé přilep 12 cm od sebe, krátký doprostřed dolního okraje.
-  - 🧑 Jazýček 9 × 2,5 cm přilep páskou k hornímu konci přepážky jako list v knize.
-  - "Na stole dej dráhu na krabici 1 cm nad kelímky A a B. Nahoře podlož knihou. Označ start uprostřed 3 cm od horního okraje. Dej zastávce A vlastní jméno."
-  - ✅ Jazýček 1 opři o levou stěnu, 2 o pravou (od startu). Zkus 1, 2, pak 1. Tipni cíl, pusť bez strčení a zapiš A, B či „mimo“.
+  - Nalep šablonu na tenký karton. Vystřihni čtyři díly a tři širší ohni do pravého úhlu.
+  - Na desku přilep bočnice 12 cm od sebe a mezi ně přepážku. K ní připoj páskou jazýček.
+  - Označ start. Dráhu přilep na krabici a knihu. Přisuň kelímky A a B.
+  - Do tabulky zapiš tři tipy, A, nebo B. Opři špičku jazýčku o bočnici u A. Pusť kuličku ze startu bez strčení a zapiš výsledek. Když kulička ujede, zastav a seber ji. Vyndej ji a přestav jazýček na další řádek.
 rows: [Jazýček, Můj tip, Výsledek]
-variants: ["1", "2", 1 znovu]
-reason: Jazýček zavře jednu cestu, a kulička se proto skutálí druhou. Tak funguje výhybka na trati.
-help: Nastříhejte díly. Kuličku držte mimo dosah malých dětí. Když ujede, pokus zastavte a seberte ji.
+variants: ["1 – u A", "2 – u B", "1 znovu"]
+reason: Jazýček zahradí jednu cestu. Kulička do něj narazí a sjede podél něj na druhou. Vyšel ti tip? Výhybka na kolejích také vybírá cestu vlaku.
+help: Předem uřízněte desku 20 × 20 cm. Kulička nepatří malým dětem, hrozí udušení. Když ujede, seberte ji.
+easier: Mladší kamarád vybere kelímek a přestaví jazýček. Kuličku pouštíš ty.
+next: Co když cestu vybere sama velikost kuličky?
 challenges:
-  - "Ohlas příjezd do zastávky. Ukaž i případ, kdy vlak minul obě."
-  - "Má první a třetí cesta stejnou zastávku?"
-  - "Tipni cíl o 2 cm níž. Ze stejné polohy jazýčku zkus oba starty bez strčení."
+  child: "Vrať jazýček k A. Tipni, kolik z 10 jízd skončí ve stejném kelímku. O kolik se tvůj tip liší?"
+  teen: "Namiř jazýček rovně ke startu. Tipni, kolik z 10 jízd skončí v A. Před každou jazýček narovnej."
 how: 🛠️ Postav rozcestí
 why: 💡 Pochop výhybku
 test: 🧪 Vyzkoušej tři jízdy
-improve: 🚀 Vylepši dráhu
+improve: 🚀 Vylepši pokus
 gap: Mezi bočnicemi
 construction:
   - [
-      "Ohni tři pruhy",
-      "Přenes díly ze šablony nebo je narýsuj. 🧑 Dospělý vystřihne dva pruhy 24 × 5 cm, jeden 9 × 5 cm a jazýček 9 × 2,5 cm. Tři širší pruhy ohni podélně napůl do pravého úhlu. Jazýček nech rovný.",
+      "Vystřihni díly",
+      "Nalep list se šablonou na tenký karton. Vystřihni po plných čarách dvě žluté bočnice 20 × 4 cm, fialovou přepážku 7 × 4 cm a červený jazýček 8 × 2 cm. Bez tiskárny si díly narýsuj.",
     ]
   - [
-      "Postav dvě cesty",
-      "Na desce 24 × 24 cm nech mezi dlouhými stěnami 12 cm. Patky přilep směrem ven. Krátkou přepážku přilep doprostřed od dolního okraje 9 cm vzhůru.",
+      "Ohni tři díly",
+      "Obě bočnice a přepážku ohni podélně napůl. Přejeď ohyb prstem tam a zpět. Jedna půlka leží na stole, druhá stojí rovně jako zeď. Jazýček neohýbej.",
+    ]
+  - [
+      "Přilep bočnice",
+      "Polož bočnice na desku od dolního okraje k hornímu. Stojící půlky mají být 12 cm od sebe. Ležící půlky míří ven. Přilep každou dvěma kousky pásky.",
+    ]
+  - [
+      "Přilep přepážku",
+      "Přilož přepážku k dolnímu okraji desky. Její zeď stojí uprostřed, 6 cm od obou bočnic. Ležící půlku přilep páskou.",
     ]
   - [
       "Připoj jazýček",
-      "🧑 S dospělým postav jazýček k hornímu konci přepážky. Přelep svislý spoj páskou. Spodek nech volný. Dosáhne špička střídavě k oběma bočnicím?",
+      "Postav jazýček na delší hranu. Přisuň ho k hornímu konci přepážky a svislý spoj přelep páskou. Spodní hranu nelep. Otáčej jím jako listem v knize. Špička má dosáhnout k oběma bočnicím.",
     ]
   - [
-      "Podepři dráhu",
-      "Na stole podlož horní konec dráhy na krabici knihou silnou 4 cm. Start označ uprostřed 3 cm od horního okraje. Pod každý výjezd dej kelímek. Krabice má být o 1 cm vyšší než kelímky.",
+      "Vyznač start",
+      "Změř 3 cm od horního okraje desky. Uprostřed mezi bočnicemi, tedy 6 cm od každé, nakresli fixem krátkou čáru. Sem budeš pokládat kuličku.",
     ]
+  - [
+      "Podlož dráhu",
+      "Postav krabici na stůl a dozadu na ni polož knihu silnou 4 cm. Dráhu opři o knihu, dolní okraj nech 2 cm před krabicí a boky přilep. Označ kelímky A a B a přisuň je pod oba výjezdy. Mezi deskou a kelímky má být asi 1 cm.",
+    ]
+checks:
+  - [
+      "Kulička proklouzne kolem špičky",
+      "Otoč jazýček, až se špička dotkne bočnice. Když nedosáhne, přelep bočnice znovu 12 cm od sebe.",
+    ]
+  - ["Kulička spadne vedle kelímku", "Seber ji. Přisuň kelímky těsně k sobě pod oba výjezdy, aby stály před krabicí."]
 craft_title: Díly výhybky
 craft_link: Šablona
-craft_hint: Spoj A a B hranami s číslem 1. Dlouhý pruh obkresli dvakrát, krátký pruh i jazýček jednou. Čárkovaně vidíš ohyby. Po pokusu zkus trefit A, B, B, A. Vždy seber kuličku, než přestavíš jazýček.
+craft_hint: Nalep list na tenký karton. Stříhej po plných čarách. Čárkované čáry jsou ohyby. Dva dlouhé díly jsou bočnice, fialový je přepážka a červený jazýček. Čtverec nech být, slouží jen k měření.

@@ -1,25 +1,55 @@
 title: Otisky listů
 question: 🔮 Odhadni – Na které straně listu půjde otisknout víc žilek?
 materials:
-  - item: 🪴 3 rovné listy špenátu
-  - item: 📄 3 bílé papíry A4 a noviny
+  - item: 🪴 4 rovné listy špenátu
+    detail: 9 cm, 1 navíc
+  - item: 📄 3 bílé papíry A5
+    detail: a noviny
   - item: 🎨 Omyvatelná barva
 tools:
   - item: 🖌️ 1 štětec
   - item: ✏️ 1 tužka
 steps:
-  - 🧑 Na stole rozlož noviny. Každý bílý papír rozděl čárou a napiš Vrch a Spodek. Tipni si výsledek. Vyber list na výstavu.
-  - Natři vrch prvního listu tence barvou. Přitiskni ho barvou dolů na první papír pod Vrch. Zvedni ho za řapík.
-  - Na čistých novinách list otoč a stejně otiskni spodek pod Spodek. Druhý list tiskni na druhý papír a začni spodkem. Třetí tiskni na třetí papír a začni vrchem.
-  - ✅ Spočítej a zapiš žilky vybíhající ze střední na každém otisku. Vyšel tip?
-rows: [List, Vrch, Spodek]
-variants: [První, Druhý, Třetí]
-reason: Vystouplé žilky se přitisknou k papíru a nechají na něm barevnou stopu. Čím víc vystupují, tím líp se otisknou. Vyšel ti tip?
-help: Připravte špenát z kuchyně a barvu pro děti. Potřísněný list vyhoďte.
+  - Rozlož noviny. Každý bílý papír přelož napůl. Otevři ho a na půlky nakresli slunce a měsíc. Tipni si vítěze.
+  - Natři tence tmavší stranu listu. Přitiskni ji ke slunci přes kousek novin. Zvedni list za řapík.
+  - Na čistých novinách natři světlejší stranu a otiskni ji k měsíci. Druhý list začni měsícem, třetí sluncem.
+  - ✅ Kde vidíš víc žilek? Udělej tam v tabulce křížek. Stejně? Dej dva. Umyj si ruce.
+rows: [List, Slunce, Měsíc]
+variants: [1. od slunce, 2. od měsíce, 3. od slunce]
+reason: Vystouplá žilka se opře o papír a nechá na něm barvu. Proto se vystouplé žilky otisknou líp. Stejně tiskne razítko. Vyšel ti tip? Přejeď prstem po obou stranách suchého listu.
+help: Připravte suchý špenát z kuchyně, barvu pro děti, půlky A4 a 6 kousků novin. Natřené listy se nejí, vyhoďte je.
+construction:
+  - [
+      "Přelož papír",
+      "Polož kraj papíru na protější kraj. Jednou rukou ho drž. Prstem druhé ruky přejeď po ohybu. Papír otevři a nakresli slunce a měsíc.",
+    ]
+  - [
+      "Natři list",
+      "Na novinách drž list za řapík. Natírej ho od středu ke krajům. Barvy dej tak málo, aby žilky zůstaly vidět.",
+    ]
+  - [
+      "Polož list barvou dolů",
+      "Tmavší strana patří slunci, světlejší měsíci. List polož a už s ním nehýbej. Přikryj ho kouskem novin větším než list. Přejeď po něm dlaní pětkrát.",
+    ]
+  - [
+      "Zvedni list",
+      "Sundej kousek novin. Jednou rukou drž papír. Druhou zvedej list pomalu za řapík. Pro další otisk si vezmi čistý kousek novin.",
+    ]
+checks:
+  - [
+      "Žilky jsou dvojitě",
+      "List se posunul. Natři stejnou stranu znovu a otiskni ji na zadní stranu papíru. Noviny při hlazení přidržuj druhou rukou.",
+    ]
+  - [
+      "Je tu jen skvrna",
+      "Barvy bylo moc. Přitiskni list na staré noviny, natři ho tenčeji a otiskni na zadní stranu papíru. Roztržený list vyměň.",
+    ]
 challenges:
-  - Skryj popisky. Nech druhého poznat spodek.
-  - O kolik bočních žilek se liší dva otisky téhož listu?
-  - Tipni, zda spodek vyhrál při obou pořadích tisku. Ověř počty.
+  young: Otiskni list ještě jednou bez nové barvy. Co se změnilo?
+  child: Spočítej boční žilky. O kolik se liší slunce a měsíc u každého listu?
+  teen: Změň jen tlak ruky. Tipni si nový počet žilek a ověř ho.
+easier: Otiskni jen jeden list z obou stran. Obtáhni žilky prstem.
+next: Žilky už máš na papíře. Kudy jimi poteče voda?
 how: 🛠️ Připrav plochu na tisk
 why: 💡 Pochop stopu žilky
 test: 🧪 Vyzkoušej obě strany

@@ -7,4 +7,5 @@ accordion_span: 6
 paper_thickness: 0.012
 platform_size: [7, 6, 0.10]
 block_size: 3
-drop_heights: [0, 3, 6]
+# Underside of the block above the tabletop. The first trial sets the block on the card.
+release_heights: [5, 8]

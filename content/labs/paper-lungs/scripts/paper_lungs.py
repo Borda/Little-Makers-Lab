@@ -4,7 +4,7 @@ Purpose: Check the air conduit and show the two bag shapes on the same worktop.
 Scope: Read centimetres from the prepared out/geometry.json. The three pairs of bag heights are display geometry.
     The meshes do not predict the pressure, airflow, seam leakage or paper stiffness.
 Usage: Run make model paper-lungs or make render paper-lungs at the repository root.
-Outputs: Populate the shared Blender scene with the mid-stroke arrangement. Report the fit of each connection
+Outputs: Populate the shared Blender scene with the starting arrangement, a full bellows and flat lungs. Report the fit of each connection
     and the silhouette at each stroke before saving the preview.
 Failure: Raise ValueError when bag sizes, the conduit or the contact with the worktop are inconsistent.
 Used by: The lab builder and its illustrated opening workflow.
@@ -63,7 +63,7 @@ def _verify(pouch, width, depth, height, side, edge):
 
 
 def _lung_marks(edge, width, depth, height):
-    """Trace two hand-drawn lobes over the middle of the paper pouch."""
+    """Trace two hand-drawn lobes and a windpipe pointing at the straw."""
     ink = material("Dark red pencil", (0.32, 0.045, 0.055), (14, 14, 14), 0.006)
     curve = bpy.data.curves.new("Two drawn lung lobes", "CURVE")
     curve.dimensions = "3D"
@@ -79,13 +79,21 @@ def _lung_marks(edge, width, depth, height):
             v = 0.5 + side * (0.18 + (0.11 - 0.03 * cos(angle)) * sin(angle))
             z = (height - 0.03) * sin(pi * u) * sin(pi * v) + 0.08
             point.co = (edge + width * u, depth * (v - 0.5), z, 1)
+    for tip in (0.4, 0.6):
+        pipe = curve.splines.new("POLY")
+        pipe.points.add(12)
+        for index, point in enumerate(pipe.points):
+            u = 0.1 + 0.025 * index
+            v = 0.5 + (tip - 0.5) * max(0, index - 6) / 6
+            z = (height - 0.03) * sin(pi * u) * sin(pi * v) + 0.08
+            point.co = (edge + width * u, depth * (v - 0.5), z, 1)
     item = bpy.data.objects.new("Pencil marks on paper lungs", curve)
     bpy.context.collection.objects.link(item)
     curve.materials.append(ink)
 
 
 def assemble() -> None:
-    """Check all three stroke shapes and leave the middle demonstration on the worktop."""
+    """Check all three stroke shapes and leave the starting arrangement on the worktop."""
     d = dimensions()
     radius = d["straw_diameter"] / 2
     length, insertion = d["straw_length"], d["insertion"]
@@ -93,10 +101,11 @@ def assemble() -> None:
     if not 0.06 < radius < insertion / 2 < gap / 2:
         raise ValueError("Each end of the tube needs room for a sleeve of tape")
 
-    pink = material("Rosy thin paper", (0.82, 0.28, 0.27), (18, 24, 19), 0.015)
+    cream = material("Cream thin paper", (0.90, 0.82, 0.66), (18, 24, 19), 0.015)
     green = material("Mint zip bag", (0.10, 0.50, 0.42), (10, 11, 18), 0.003, 0.31)
     blue = material("Blue paper straw", (0.05, 0.26, 0.63), (15, 20, 19), 0.009)
-    tape = material("Ivory masking tape", (0.87, 0.76, 0.43), (18, 22, 23), 0.008)
+    seal = material("Dark green zip", (0.01, 0.16, 0.13), (10, 11, 18), 0.003)
+    tape = material("Yellow masking tape", (0.86, 0.55, 0.10), (18, 22, 23), 0.008)
     # Four rings retain an open bore throughout the two taped necks.
     steps = 32
     rings = [(end, wall) for end in (-length / 2, length / 2) for wall in (radius, radius - 0.06)]
@@ -127,25 +136,28 @@ def assemble() -> None:
         bellows_height = max(bellows_height, 2 * radius + 0.03)
         for name, side, size, height, finish in (
             ("Bellows", -1, d["bellows"], bellows_height, green),
-            ("Paper lungs", 1, d["paper_bag"], paper_height, pink),
+            ("Paper lungs", 1, d["paper_bag"], paper_height, cream),
         ):
-            width, depth = size
+            depth, width = size
             pouch = _pouch(name, side * gap / 2, side, width, depth, height, 2 * radius, finish)
             _verify(pouch, width, depth, height, side, side * gap / 2)
-            if press != 1:
+            if press != 0:
                 bpy.data.objects.remove(pouch, do_unlink=True)
         print(f"Stroke {press}: meshes {bellows_height:g} cm / {paper_height:g} cm, {insertion:g} cm straw overlap")
-    paper_width, paper_depth = d["paper_bag"]
-    _lung_marks(gap / 2, paper_width, paper_depth, d["paper_heights"][1])
+    paper_depth, paper_width = d["paper_bag"]
+    _lung_marks(gap / 2, paper_width, paper_depth, d["paper_heights"][0])
     for side in (-1, 1):
         center = side * (gap / 2 + insertion / 4)
         box("Tape at bag neck", (center, 0, radius), (insertion, 2.4, 2 * radius + 0.12), tape, 0.11)
+    mouth = gap / 2 + insertion / 4
+    for height in (0.03, 0.22):
+        box("Tape across the paper mouth", (mouth, 0, height), (insertion, paper_depth + 0.2, 0.05), tape, 0.01)
     for offset in (0.40, 0.68):
         box(
             "Zip track",
-            (-gap / 2 - d["bellows"][0] + offset, 0, 0.19),
-            (0.15, d["bellows"][1] - 0.4, 0.18),
-            green,
+            (-gap / 2 - d["bellows"][1] + offset, 0, 0.19),
+            (0.15, d["bellows"][0] - 0.4, 0.18),
+            seal,
             0.04,
         )
     table = material("Matte sand", (0.50, 0.43, 0.34), (11, 11, 11), 0.006)

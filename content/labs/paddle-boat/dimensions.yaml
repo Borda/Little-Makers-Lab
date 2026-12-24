@@ -9,10 +9,16 @@ skewer: [24, 0.3]
 skewer_overhang: 7
 skewer_height: 2
 min_taped: 10
-band_from_stern: 6.5
+band_from_stern: 6
 band_flat: 6
 band_thickness: 0.15
-tape_stop: 0.4
+tape_stop: 0.9
+# The smaller paddle for the ten to twelve challenge: width, height.
+small_paddle: [6, 6]
+# Screw cap on the bow: diameter, depth.
+cap: [3, 1.4]
+# Eye on both sides near the bow: distance from the bow, height, diameter.
+eye: [2.15, 4.5, 2.1]
 # Grams for the finished boat. A planning estimate used only to place the waterline.
 mass: 35
 basin: [70, 40, 12]

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: trail-schedule
 views:
-  preview: { position: [0, -25, 59], target: [0, 0, 0], scale: 33, size: [1440, 770] }
-  lab: { position: [0, -25, 59], target: [0, 0, 0], scale: 33, size: [1440, 770] }
-minutes: 15
+  preview: { position: [0, -23.4, 59], target: [0, 1.6, 0], scale: 40, size: [1440, 640] }
+  lab: { position: [0, -23.4, 59], target: [0, 1.6, 0], scale: 40, size: [1440, 640] }
+minutes: 20
 age: 7–12
+next: transfer-timetable
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 5 min
+caption: = 5 min
 comparison: drawings/comparison.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

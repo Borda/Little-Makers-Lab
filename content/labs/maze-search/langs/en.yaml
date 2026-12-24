@@ -1,26 +1,53 @@
 title: Backtracking maze
-question: 🔮 Predict – How many moves will it take to reach the goal?
+question: 🔮 Predict – How many steps will you take to the treasure, trying up first?
 materials:
   - item: 📄 1 A4 sheet of paper
+  - item: 🖊️ 1 coloured marker, ✏️ 1 pencil
 tools:
-  - item: 📏 Ruler, pencil and eraser
-  - item: 🧱 1 counter
+  - item: 🩹 1 eraser, 📏 1 ruler
+    detail: 20 cm or longer
+  - item: 🧱 1 small figure
+    detail: up to 3 cm
     alternative: toy block
 steps:
-  - "🧑 An adult copies the map, points 3 cm apart. Pick a treasure at the cross. Start on the circle."
-  - Move right from the ring. Each move to the next point counts as one step. Mark both ends of each new path.
-  - At each point, read the row from the start. Take the first unmarked path. None left? Retrace your steps to a free turn. Count those steps too.
-  - ✅ Stop at the cross. Write down the number of moves. Erase the marks, return to the ring and try the next row.
-rows: [Order, My guess, Moves]
+  - Draw the maze in marker from the building pictures. The cross is the treasure. Write a guess for each row.
+  - Start row 1. Slide the figure from the ring to the first dot. That is 1 step. Pencil a tick across the path.
+  - At each dot, read the row from the start. Take the first path without a tick and tick it. None left? Go back one dot towards the ring. Count aloud, steps back too.
+  - ✅ At the cross, write your steps. Rub out the ticks, return the figure to the ring, try the next row.
+rows: [Order, My guess, Steps]
 variants: [Up · right · down, Right · down · up, Down · up · right]
-reason: Marks show where you have been. A dead end stops you, so go back to the last turn and try another.
-help: Read the directions afresh at each fork. Start row 1 together. Right, up, back, right. That makes 4 moves. If the counter slips, put it back.
+reason: The figure walks a dead end there and back, so each one adds steps. It does not enter a ticked dead end again. The order sets how many dead ends it walks. Was your guess right? In a park you go back to a fork the same way.
+help: Walk the start of row 1 together. Right, up, back, right. That makes 4 steps.
 challenges:
-  - "Call when you backtrack."
-  - "How far apart are the step counts?"
-  - "Predict backtracks for two orders. Same goal. Erase marks."
+  child: How many steps apart are the shortest and the longest search?
+  teen: Rub out the ticks. Draw a dead end 5 cm up from the dot before the cross. Guess which rows it makes longer. Check.
+easier: Skip the table. Lead the figure to the treasure any way you like and count steps.
+next: Now steer a paper clip through a maze!
 how: 🛠️ Draw the maze
 why: 💡 Understand backtracking
 test: 🧪 Try three orders
 improve: 🚀 Improve the search
-gap: Distance per move
+gap: Step between dots
+construction:
+  - [
+      "Draw the main path",
+      "Lay the paper with a long side towards you. Draw the ring 5 cm from the left edge and 8 cm from the bottom edge. Draw a 20 cm line from it along the ruler. Make a dot every 5 cm. Draw the cross at the end.",
+    ]
+  - [
+      "Add the side paths",
+      "Through the first dot after the ring, draw a line 5 cm up and 5 cm down. Through the second dot, draw a line 10 cm up and 5 cm down. Make dots every 5 cm on these lines too. One path always leads from dot to dot.",
+    ]
+  - [
+      "Choose a path by the row",
+      "Do not turn the paper, down means towards you. The figure cannot see the treasure, the row leads it. Row 1 starts with up and the path there has no tick. Slide the figure up, that is step 2. Draw a tick across the path.",
+    ]
+  - [
+      "Go back from the dead end",
+      "The path ends here. Slide the figure back one dot, that is step 3. Do not draw a second tick. Read the row again from the start. Up has a tick, right has none. Go right, that is step 4.",
+    ]
+checks:
+  - ["The same dead end again", "The path has no tick. Draw one right after the first walk."]
+  - [
+      "The figure stands beside the path",
+      "Put the figure back on its dot. Not sure which one? Rub out the ticks and start the row again from the ring.",
+    ]

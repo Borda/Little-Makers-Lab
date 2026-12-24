@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: bending-train
 views:
-  preview: { position: [10, -25, 19], target: [-3.3, 5.3, 1.5], scale: 26, size: [1440, 800] }
-  lab: { position: [10, -25, 19], target: [-3.3, 5.3, 1.5], scale: 26, size: [1440, 680] }
-minutes: 25
-age: 6–12
+  preview: { position: [17, -25, 30], target: [-0.6, 1.2, 1.2], scale: 45, size: [1440, 800] }
+  lab: { position: [17, -25, 30], target: [-0.6, 1.2, 1.2], scale: 48, size: [1440, 680] }
+minutes: 30
+age: 7–12
+next: spine-model
 difficulty: easy
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 2 cm
 comparison: drawings/loops.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,30 +1,33 @@
 title: Stetoskop z trychtýře
-question: 🔮 Odhadni – Kolik úderů srdce napočítáš za 30 s v klidu a po 20 poskocích?
+question: 🔮 Odhadni – Srdce ti pořád ťuká. Kolik úderů za 30 s uslyšíš u kamaráda v klidu a kolik po 20 poskocích?
 materials:
-  - item: 🔽 2 kuchyňské trychtýře
-    detail: ústí 6–8 cm
-  - item: 🌀 Průhledná hadice 50 cm
-    detail: koupená, uvnitř asi 9 mm, ne tenká akvarijní
-  - item: 🟨 2 proužky pásky
-    detail: 2× 10 cm
+  - item: 🔽 2 trychtýře
+    detail: ústí 6–8 cm, hrdlo asi 1 cm
+  - item: 🌀 Hadice 50 cm
+    detail: průhledná, uvnitř asi 9 mm
+  - item: 🟨 Lepicí páska
+    detail: 2 proužky po 10 cm
   - item: 📄 1 list papíru
 tools:
   - item: 🕒 Stopky
     alternative: kuchyňská minutka
   - item: ✏️ Tužka
+  - item: ✂️ Nůžky
+  - item: 📏 Pravítko
 steps:
-  - "🔽 Nasuň 🌀 hadici na hrdla a omotej spoje 🟨 páskou. Zatáhni: drží?"
-  - Kamarád přitiskne ústí 🔽 na hruď vlevo od středu. Ty si ústí druhého přilož k uchu. Slyšíš dvojité ťuknutí? To je 1 úder.
-  - Zvol značku pro úder. 🧑 Dospělý spustí 🕒 stopky na 30 s. Za každý úder udělej ✏️ značku. Spočítej je.
-  - Kamarád udělá 20 poskoků a hned se posadí. 🧑 Dospělý znovu spustí 🕒. Po ⏳ 2 min klidu měř znovu.
+  - "Postav 🔽 trychtýř ústím na stůl. Nasuň 3 cm 🌀 hadice na hrdlo. Stejně nasaď druhý konec. Omotej spoje 🟨 páskou."
+  - Kamarád sedí a tiskne ústí na hruď, od středu kousek ke své levé paži. Druhé přilož k uchu. Dvojité ťuknutí je 1 úder.
+  - Zapiš tipy do tabulky. Řekni „teď“. 🧑 Dospělý měří 🕒 30 s a řekne „dost“. Za každý úder udělej ✏️ značku na 📄. Zapiš počet.
+  - Kamarád 20× skočí a hned si sedne. Při závrati přestane. Měřte znovu a po ⏳ 2 min klidu potřetí.
 rows: [Stav, Můj tip, Údery za 30 s]
 variants: [V klidu, Po 20 poskocích, Po 2 min klidu]
-reason: Při poskocích svaly potřebují víc kyslíku, který nese krev, proto srdce bije rychleji. Hadice vede jeho zvuk k uchu. Stejně poslouchá lékař. Vyšel ti tip?
-help: Při závrati nebo bolesti skončete. Nic nestrkejte do ucha. Vše umyjte, ústí k uchu má jen jeden posluchač.
+reason: Při poskocích svaly potřebují víc kyslíku. Nosí jim ho krev, proto ji srdce pumpuje rychleji a slyšíš víc úderů. Totéž dělá na schodech. Vyšel ti tip?
+help: Předem ustřihněte hadici, vše umyjte. Nic nestrkejte do ucha. Při závrati nebo bolesti skončete. Kdo nesmí skákat, měří v klidu.
+easier: Mladší dítě si poslechne srdce a vyťuká jeho rytmus na stůl.
+next: Hadice vedla zvuk srdce. Povede za roh i tvůj šepot?
 challenges:
-  - Předveď na stole rytmus srdce v klidu.
-  - O kolik úderů je po odpočinku počet blíž klidu?
-  - Tipni počet. U sedícího srovnej 30 s s volnou a sevřenou hadicí.
+  child: O kolik úderů se liší první a třetí řádek tabulky?
+  teen: Odpočiňte si 2 min. Kolik úderů bude po 10 poskocích? Tipni a změř.
 how: 🛠️ Postav stetoskop
 why: 💡 Pochop své srdce
 test: 🧪 Změř údery za 30 s
@@ -33,17 +36,19 @@ gap: Počet poskoků
 construction:
   - [
       "Nasuň hadici",
-      "Nasuň konec hadice asi 3 cm na hrdlo prvního trychtýře. Totéž udělej s druhým koncem a druhým trychtýřem. Sedí obě těsně?",
+      "Postav trychtýř ústím na stůl a přidrž ho. Uchop hadici blízko konce. Tlač ji dolů a přitom jí otáčej, až je 3 cm hrdla uvnitř. Vidíš hrdlo skrz hadici? Druhý konec nasuň stejně na druhý trychtýř.",
     ]
   - [
       "Omotej spoje",
-      "🟨 Omotej každý spoj proužkem pásky. Páska sevře hadici i holé hrdlo. Zatáhni za trychtýře: drží? 💡 Kde spoj netěsní, zvuk uniká.",
+      "Ustřihni 2 proužky 🟨 pásky po 10 cm. Přilep začátek proužku přes konec hadice i holé hrdlo pod ní. Omotej ho dokola. Stejně omotej druhý spoj. Lehce zatáhni za trychtýře: drží?",
     ]
   - [
       "Najdi tep",
-      "Kamarád přitiskne ústí na hruď vlevo od středu přes tričko. Ty si ústí druhého trychtýře jen přilož k uchu. Do ucha nic nestrkej a do trychtýře nekřič. Slyšíš dvojité ťuknutí? 💡 V tichém pokoji uslyšíš víc.",
+      "Kamarád sedí a přitiskne celý okraj ústí na tričko, vlevo od středu hrudi, blíž ke své levé paži. Druhé ústí přilož zvenku k uchu. U ucha ho má jen jeden posluchač. Do trychtýře nikdo nekřičí ani nefouká. Poslouchej v tichém pokoji. Slyšíš dvojité ťuknutí? Zvol si pro něj značku, třeba tečku. Každé měření piš na papír do nového řádku.",
     ]
+checks:
+  - ["Hadice nejde nasunout", "Podrž její konec minutu pod teplou vodou z kohoutku. Osuš ho a hned ho nasuň otáčením."]
   - [
-      "Počítej údery",
-      "Dvojité ťuknutí je jeden úder. Za každý úder udělej ✏️ tečku na 📄 papír. 🧑 Dospělý měří 🕒 30 s a řekne stop. Spočítej tečky.",
+      "Neslyšíš žádné údery",
+      "Ústí se dotýká jen jedním okrajem. Ať ho kamarád přitiskne celé. Pak ho zkuste posunout o 2 cm.",
     ]

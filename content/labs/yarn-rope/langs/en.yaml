@@ -1,42 +1,63 @@
 title: Three-strand yarn rope
-question: 🔮 Predict – How much shorter will the yarn get as you twist it?
+question: 🔮 Predict – How many millimetres shorter will the yarn get as you twist it?
 materials:
-  - item: 🧶 3 matching lengths of thick yarn, 22 cm each
-  - item: 🟨 Masking tape
+  - item: 🧶 3 lengths of thick yarn, 22 cm each
+  - item: 🟨 Masking tape 2 cm wide, 2 pieces of 5 cm
 tools:
   - item: 📏 30 cm ruler
+  - item: ✏️ Pencil
+  - item: ✂️ Scissors for an adult
 steps:
-  - Tape the left ends to the table and the right ends together. Leave 20 cm between the tabs.
-  - 📏 Set zero at the inside left tape edge. Guess the finish marks on the ruler.
-  - Turn the right tab 5 full turns in one direction. Keep the strands straight with a gentle pull.
-  - ✅ Hold the tab and record the length. Turn 5 more times and measure again. Stop if a loop forms.
-rows: [Turns, Guess (cm), Length (cm)]
+  - Tape the left ends of three strands to the table.
+  - Tape the right ends into a tab 20 cm from the left tape. Mark the top of the tab with a dot.
+  - 📏 Put zero at the left tape and write your guesses. Pull gently and turn the tab 5× one way. A turn ends with the dot on top.
+  - ✅ Press the tab to the table. Count the millimetres from the tab to 20. Add 5 turns and measure again. Stop if a loop forms.
+rows: [Turns, Guess (mm), Shorter by (mm)]
 variants: ["0", "5", "10"]
-reason: A strand winds round the centre like a spiral staircase. The stairs are a longer way than straight up, but the strand hardly stretches, so its ends are pulled closer. That is why a twisted rope is shorter.
+reason: A strand winds round the centre like a spiral staircase. The stairs are a longer way than straight up. But the strand hardly stretches, so it pulls the ends closer. How close was your guess? The strands twisted into a strong rope get shorter in the same way.
 help: Cut the yarn. Keep it on the table and away from necks.
+easier: Turn the tab just 2× and watch the colours wind round each other.
+next: You have a rope. Now look for a knot that holds it firmly.
 challenges:
-  - Call when the tape nears the mark.
-  - How many cm short after 5 turns?
-  - Untwist. Guess the length after 5 turns the other way.
+  child: How many mm shorter did the first 5 turns make it, and the next 5?
+  teen: Untwist the rope. Guess how much 5 turns the other way shorten it, then test.
 how: 🛠️ Twist the rope
 why: 💡 Follow a strand
-test: 🧪 Measure the rope
+test: 🧪 Measure the change
 improve: 🚀 Try another twist
 gap: Length before twisting
 construction:
   - [
       "Line up three strands",
-      "🧑 An adult cuts three 22 cm lengths of yarn. Lay them side by side on the table away from your neck. Align the left ends and check that the right ends line up too.",
+      "🧑 An adult cuts three 22 cm lengths of yarn. Lay them side by side on the table, away from your neck. Line up the left ends. Do the right ends stop level too?",
     ]
   - [
-      "Anchor the left ends",
-      "Bring the left ends close together. Lay tape across the last 1 cm of all three strands. Press both ends of the tape onto the table. Check that no strand slips.",
+      "Tape the left ends",
+      "Slide the strands close together. Lay a 5 cm piece of tape across the last 1 cm of the left ends. Press it to the table above and below. Tug the strands. Do they hold?",
     ]
   - [
-      "Join the right ends",
-      "Straighten the yarn without crossing the strands. Fold tape around the last 1 cm of the right ends and press it together to make a tab you can turn. Keep it free of the table.",
+      "Make a tab",
+      "Lay the other tape sticky side up. Put the right ends 1 cm over its edge, in the middle of the lower half. Fold the top half down and press. The left tape and the tab should be 20 cm apart.",
+    ]
+  - [
+      "Draw a dot",
+      "Draw a big pencil dot on the upper side of the tab. Leave the underside empty. The dot shows you when a full turn is done.",
     ]
   - [
       "Set the ruler",
-      "Pull the strands gently taut. Align zero with the inside edge of the left tape. The inside edge of the right tab should be at 20 cm. Let it move along the ruler as you turn it.",
+      "Pull the strands gently taut. Put zero at the edge of the left tape where the yarn begins. The edge of the tab should be at 20. Write 0 in row 0 and your guesses in the other rows.",
+    ]
+  - [
+      "Turn the tab",
+      "Turn the tab until the dot is on top again. That is one turn. Make 5 turns the same way and keep the strands gently taut. Before you let go, hold the tab with your other hand.",
+    ]
+  - [
+      "Count the millimetres",
+      "Press the tab to the table with a finger. Count the small spaces from the tab edge by the yarn to 20. One space is 1 mm. The picture shows 14 mm. Write down your own result. Then add 5 turns and measure again.",
+    ]
+checks:
+  - ["A loop pops up", "Undo one turn and pull the rope gently taut. Write down the change and stop turning."]
+  - [
+      "One strand hangs loose",
+      "Peel the tab open. Pull all strands equally taut and tape them again 20 cm from the left tape.",
     ]

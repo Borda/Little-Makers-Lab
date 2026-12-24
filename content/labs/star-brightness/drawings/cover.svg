@@ -1,29 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320">
-  <rect data-map="hide" x="1" y="1" width="598" height="318" rx="20" fill="#D6EAF3"/>
-  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
-    <path d="M30 282L145 169H572L461 282Z" fill="#FFFFFF"/>
-    <path d="M435 226V17H479V226Z" fill="#FAC151"/>
-    <path d="M479 17L487 12V221L479 226Z" fill="#C3903B"/>
-    <path d="M435 17L443 12H487L479 17Z" fill="#FFECC3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" stroke-linecap="round" stroke-linejoin="round">
+  <title>Measuring station with a marked carton, a dotted sheet and a torch</title>
+  <rect data-map="hide" x="0" y="0" width="640" height="270" rx="20" fill="#D6EAF3"/>
+  <path data-map="hide" d="M0 130H640V250Q640 270 620 270H20Q0 270 0 250Z" fill="#B9CDD5"/>
+  <path d="M220 262H430L472 162H262Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+  <circle cx="346" cy="212" r="4.5" fill="#153449"/>
+  <path d="M503.8 244L528.24 231.78V48.48L503.8 60.7Z" fill="#BFD3E6" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M438 244H503.8V60.7H438Z" fill="#F4F8FA" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M503.8 60.7L512.354 35.743L528.24 48.48Z" fill="#3A6DB5" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M438 60.7L446.554 35.743H512.354L503.8 60.7Z" fill="#5B8FD6" stroke="#1F4E86" stroke-width="1.7"/>
+  <rect x="446.554" y="21.22" width="65.8" height="22.09" rx="0" fill="#DCEBFB" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M438 197H503.8" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <text data-role="reading" x="470.9" y="193.24" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">5</text>
+  <path d="M438 150H503.8" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <text data-role="reading" x="470.9" y="146.24" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">10</text>
+  <path d="M438 103H503.8" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <text data-role="reading" x="470.9" y="99.24" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">15</text>
+  <g data-symbol="supplies/torch" transform="translate(112 210) rotate(52) scale(1.65 1.65)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-45 32 32)">
+<path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M3.2 36H31.1V40.1H7Q3.5 40.1 3.2 36Z" fill="#DE9F2F"/>
+<path d="M30 23Q38 21 42 13H51V51H42Q38 43 30 41Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M30.9 37Q40 38.5 44.5 45.5H51V50.1H42.5Q38.5 42.3 30.9 40.2Z" fill="#2E968B"/>
+<ellipse cx="51" cy="32" rx="7.5" ry="19" fill="#B5EBE3" stroke="#0B5A55"/>
+<ellipse cx="51.5" cy="32" rx="5" ry="15" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.2"/>
+<rect x="13" y="27" width="11" height="5.5" rx="2.7" fill="#E84A3F" stroke="#9C2F22"/>
+<path d="M38 23Q41.5 21 43.5 17.5" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/torch -->
   </g>
-  <path d="M435 216h11M435 205h11M435 195h11M435 184h11M435 174h26M435 163h11M435 153h11M435 142h11M435 132h11M435 121h26M435 111h11M435 101h11M435 90h11M435 80h11M435 69h26M435 59h11M435 48h11M435 38h11M435 27h11" stroke="#153449" stroke-width="3"/>
-  <path d="M280 122L235 226Q300 247 365 226L320 122Z" fill="#FFDE65" fill-opacity=".41"/>
-  <ellipse cx="300" cy="226" rx="65" ry="24" fill="#FFDE65"/>
-  <ellipse cx="300" cy="226" rx="44" ry="16.5" fill="#FFF6C1"/>
-  <circle cx="300" cy="226" r="4" fill="#153449"/>
-  <g stroke="#153449" stroke-linejoin="round" stroke-width="4">
-    <rect x="280" y="17" width="40" height="85" rx="8" fill="#13AFAD"/>
-    <rect x="279" y="15" width="42" height="10" rx="5" fill="#153449"/>
-    <path d="M280 32h40M280 39h40M280 46h40M280 53h40M280 60h40" stroke-width="5.5"/>
-    <rect x="291" y="68" width="18" height="20" rx="5" fill="#FF9732"/>
-    <rect x="274" y="94" width="52" height="28" rx="6" fill="#13AFAD"/>
-    <path d="M275 100h50" stroke="#FF9732" stroke-width="5"/>
-    <rect x="273" y="114" width="54" height="8" rx="4" fill="#153449"/>
-  </g>
-  <g stroke="#1C62A4" stroke-width="3" fill="none">
-    <path d="M331 122H435M367 226H435" stroke-dasharray="7 5"/>
-    <path d="M378 124V149M378 197V224M369 137L378 124L387 137M369 211L378 224L387 211"/>
-  </g>
-  <rect x="326" y="151" width="104" height="43" rx="8" fill="#FFFFFF"/>
-  <text x="378" y="184" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">10 cm</text>
 </svg>

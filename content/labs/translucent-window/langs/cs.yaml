@@ -4,27 +4,28 @@ materials:
   - item: 📦 Karton 16 × 12 cm
     alternative: krabice od cereálií
   - item: 📄 Pečicí papír 12 × 8 cm
-    detail: 3 kusy
+    detail: 2 kusy
   - item: 📄 Bílá čtvrtka 12 × 10 cm
   - item: 🟨 Lepicí páska
 tools:
-  - item: 📚 2 knihy do 2 cm tloušťky
-  - item: ✂️ Nůžky pro dospělého
-  - item: 📏 Pravítko
-  - item: ✏️ Tmavá fixa
+  - item: 📚 2 knihy tlusté asi 2 cm
+  - item: ✂️ Nůžky
+  - item: 📏 Pravítko aspoň 15 cm
+  - item: 🖊️ Tmavá fixa
 steps:
-  - 🧑 Vyznač otvor 10 × 6 cm uprostřed. Dospělý ho vystřihne. Zezadu nalep pečicí papír.
-  - Vyber, jestli divák hledá tečku, nebo proužky. Nakresli velkou tečku a tři tenké proužky. Čtvrtku i rám přilep svisle ke knihám.
-  - Zapiš tipy. U světlého stolu přisuň obrázek k oknu. Pak ho odsuň na 4 a 12 cm.
-  - ✅ Zapiš, které detaily ještě rozeznáš. Drž hlavu, rám i světlo na místě.
+  - Uprostřed kartonu vyznač otvor 10 × 6 cm. 🧑 Dospělý ho vystřihne.
+  - Zezadu přes otvor přilep pečicí papír. Na čtvrtku nakresli tečku a tři tenké proužky.
+  - Rám i obrázek přilep svisle ke knihám. Nakresli své tipy. Na světlém místě přisuň obrázek k papíru a dívej se zepředu.
+  - ✅ Odsuň obrázek na 4 cm, pak na 12 cm. Pokaždé nakresli, co vidíš. Nehýbej hlavou, rámem ani světlem.
 rows: [Mezera, Můj tip, Co vidím]
 variants: [0 cm, 4 cm, 12 cm]
-reason: Každé místo papíru chytá světlo z kousku obrázku. Čím dál je obrázek, tím větší kousek se slije. Proto za matným sklem poznáš jen dlaň na skle.
-help: Vystřihněte otvor. Zastavte, pokud rámeček nebo obrázek padá.
+reason: Každé místo papíru sbírá světlo z kousku obrázku. Čím dál je obrázek, tím větší kousek se smíchá, a proto se proužky slijí. Vyšel ti tip? Zkus dlaň za matným sklem. Nejdřív na skle, pak dál.
+help: Vystřihněte otvor. Vyberte místo s denním světlem bez přímého slunce. Zastavte, pokud rám nebo obrázek padá.
 challenges:
-  - Hraj na schovávanou s proužky.
-  - Spočítej viditelné proužky při každém odstupu.
-  - Tipni, kde proužek zmizí. Vrať obrázek k oknu. Odsuň ho a měř.
+  child: Posouvej obrázek po 1 cm. U kterého čísla se proužky slijí?
+  teen: Přidej druhý pečicí papír, nebo ztlusti proužky. Tipni, kde se slijí teď.
+easier: Mladší dítě přitiskne dlaň na zadní stranu okénka a pomalu ji oddálí.
+next: Papír rozeslal světlo všude. Teď ho pravítko udrží uvnitř.
 how: 🛠️ Postav okénko
 why: 💡 Pochop rozmazání
 test: 🧪 Porovnej detaily
@@ -32,18 +33,30 @@ improve: 🚀 Vylepši pokus
 gap: Mezera za okénkem
 construction:
   - [
-      "Vyměř otvor",
-      "🧑 Polož karton 16 × 12 cm naležato. Ze všech stran nech okraj 3 cm. Zkontroluj, že otvor bude mít 10 × 6 cm. Dospělý ho vystřihne.",
+      "Vyznač otvor",
+      "Nastříhej karton, pečicí papír i čtvrtku podle seznamu. Karton polož naležato. Na každé straně odměř okraj 3 cm. Nakresli otvor 10 × 6 cm.",
     ]
+  - ["Nech vystřihnout otvor", "🧑 Dospělý vystřihne otvor po čáře. Okraj kolem zůstane vcelku. Vznikl ti rám."]
   - [
       "Přelep otvor zezadu",
-      "Polož rám zadní stranou nahoru. Přes otvor dej pečicí papír 12 × 8 cm. Na každé straně přesahuje o 1 cm. Uhlaď ho a přilep po stranách mimo otvor.",
+      "Přes otvor polož pečicí papír 12 × 8 cm. Na každé straně přesahuje o 1 cm. Uhlaď ho a přilep vlevo i vpravo. Páska nesmí do otvoru.",
     ]
   - [
-      "Postav rám a kresli",
-      "Rám postav přední stranou ke hřbetu zavřené knihy. Přehni pásku z rámu na desky. Na bílou čtvrtku nakresli 6 cm nad stolem tečku a tři tenké proužky.",
+      "Nakresli obrázek",
+      "Čtvrtku 12 × 10 cm polož naležato. Ve výšce 6 cm nakresli tečku širokou 2 cm. Vedle ní nakresli tři tenké proužky 1 cm od sebe.",
     ]
   - [
-      "Nech mezeru volnou",
-      "Záda obrázku přilep stejně ke druhé knize. Obě knihy leží venku. Přisuň obrázek až k papíru. Vidíš zepředu všechny značky? Když něco padá, zastav.",
+      "Přilep rám ke knize",
+      "Pečicí papír je vzadu. Přední stranu rámu opři o hřbet zavřené knihy. Dva kousky pásky přehni z rámu na desky a přitiskni.",
     ]
+  - [
+      "Přilep obrázek ke knize",
+      "Prázdnou zadní stranu obrázku opři o hřbet druhé knihy. Přilep ji dvěma kousky pásky. Tečka a proužky koukají od knihy.",
+    ]
+  - [
+      "Přisuň obrázek k papíru",
+      "Vedle obrázku polož pravítko nulou k rámu. Přisuň knihu s obrázkem až k papíru. Vidíš zepředu tečku i proužky? Když něco padá, přestaň a přilep to znovu.",
+    ]
+checks:
+  - [Obrázek se odklání od knihy, Přitiskni ho ke hřbetu a přilep novou pásku.]
+  - [Papír se vlní a odstává, Uhlaď ho a přilep vlevo i vpravo.]

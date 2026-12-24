@@ -1,46 +1,65 @@
 title: Paper lungs with bellows
-question: 🔮 Predict – How high will the paper lungs rise with each push?
+question: 🔮 Predict – How high will the paper lungs rise with each push of the bellows?
 materials:
   - item: 🛍️ 1 thin paper bag
     detail: about 12 × 16 cm
-  - item: 🛍️ 1 zip bag
+  - item: 👝 1 zip bag for the bellows
     detail: about 16 × 18 cm
-  - item: 🥤 1 straw and 🟨 tape
+  - item: 🥤 1 paper straw 10 cm and 🟨 tape
 tools:
   - item: ✂️ Scissors for an adult
-  - item: 📏 Ruler and ✏️ pencil
+  - item: 📏 Ruler and 🌈 red coloured pencil
+    alternative: pencil
 steps:
-  - 🧑 At the table, ask an adult to snip the seam opposite the zip. Tape in the straw. Seal its other end in the paper bag’s neck.
-  - Draw lungs. Pick a target height. Open the zip bellows to 4 cm and zip it shut. Never blow into the straw.
-  - 📏 Measure lung height. 🧑 An adult holds the bellows at 2 cm. Move the ruler to the lungs and measure their height again.
-  - ✅ Unzip. Flatten the lungs. Open the bellows to 4 cm, zip shut and press flat. Record the heights.
-rows: [Push, Guess (cm), Height (cm)]
-variants: [None, Half, Full]
-reason: "The bellows push air into the bag, so it inflates. When you breathe in, your chest widens, so air flows into your lungs."
-help: Snip the seam to fit the straw. Supervise. Keep bags on the table, away from faces and young children. Stop if air leaks.
+  - Draw lungs on the paper bag. 🧑 An adult cuts a hole in the bellows. Join the bags with straw and tape.
+  - Flatten the lungs. Open the zip, lift the bellows top to 4 cm and zip shut. Never blow into the straw.
+  - Fill in three guesses. Measure the lungs. 🧑 An adult holds the bellows at 2 cm. Measure again.
+  - ✅ Unzip and repeat step 2. Press the bellows flat and hold. Measure the lungs with your other hand.
+rows: [Bellows height, Guess (mm), Lungs (mm)]
+variants: [4 cm, 2 cm, Flat]
+reason: The push drove air from the bellows into the lungs. Air needs room, so it lifted the paper. Was your guess close? Your chest widens instead, so air is sucked in. Put a hand on it and breathe in.
+help: Cut a 10 cm straw and a straw-wide hole in the seam opposite the zip. Supervise. Keep bags on the table, away from faces and young children. Stop if air leaks.
 challenges:
-  - Show what rises.
-  - How many cm off target?
-  - Predict height at a 3 cm press. Measure.
+  child: How many mm apart are the lungs at 2 cm and flat?
+  teen: Pick another bellows height, such as 3 cm. Guess and measure the lungs.
+easier: With an adult, press the bellows with your palm and show what moved.
+next: The bellows pushed air. What draws it into you?
 how: 🛠️ Assemble the paper lungs
 why: 💡 Follow the air
-test: 🧪 Compare three pushes
+test: 🧪 Compare three heights
 improve: 🚀 Improve the bellows test
-gap: Fraction of the push
+gap: Bellows height at the start
 construction:
   - [
-      "Lay out the bags",
-      "Put the zip on the left. Face the paper bag opening towards the opposite seam. Draw lungs on the paper. 🧑 Ask an adult to snip a straw-width slit in the seam opposite the zip.",
+      "Draw the lungs",
+      "Lay the paper bag with its mouth on the left. Draw lungs on it with the red pencil. The little tube between them points to the mouth. The air will come in this way.",
+    ]
+  - [
+      "Prepare the bellows",
+      "Lay the zip bag with its zip on the left. 🧑 An adult cuts a hole as wide as the straw in the middle of the seam opposite the zip. The bellows are ready.",
     ]
   - [
       "Seal the first joint",
-      "🧑 Ask an adult for a 10 cm straw. Make a mark 2 cm from each end. Slide one end into the slit up to the mark. Press tape around the joint on both sides.",
+      "Mark the 10 cm straw 2 cm from each end. Slide the straw into the hole up to the mark. Tape over the joint from above and from below. Is the straw held firmly?",
     ]
   - [
       "Attach the lungs",
-      "Slide the other end into the paper bag up to the mark. Pinch the opening around the straw and tape it from edge to edge. Leave 6 cm of straw between the bags.",
+      "Slide the paper bag onto the other end of the straw up to the mark. Tape its mouth from edge to edge. Turn the bags over and tape the mouth on the other side too. Leave 6 cm of straw between the bags.",
     ]
   - [
       "Fill the bellows",
-      "Keep the bags on the table away from your face. Flatten the lungs. With the zip open, lift the top of the bellows to 4 cm on the ruler. Seal the zip. Never blow. Stop if air leaks.",
+      "Lay the bags on the table, away from your face. Flatten the lungs with your palm and open the zip. Stand the ruler with zero on the table. Lift the top of the bellows by its middle to 4 cm and hold it. Put the ruler down and run a finger along the zip from edge to edge.",
+    ]
+  - [
+      "Press and measure",
+      "Stand the ruler by the lungs. Look from the side and measure their highest point. 🧑 An adult presses the bellows to 2 cm by the ruler and holds them. Move the ruler back to the lungs and measure them again. You can press the bellows flat without help. Write all the heights in the table.",
+    ]
+checks:
+  - [
+      "The bellows sank but the lungs did not rise",
+      "Air is escaping around the mouth. Tape it from edge to edge on both sides. Fill the bellows again.",
+    ]
+  - [
+      "The zip opened as you pressed",
+      "Air is escaping through the zip. Fill the bellows again and run a finger along the whole zip twice.",
     ]

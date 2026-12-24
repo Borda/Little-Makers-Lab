@@ -1,19 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="198" height="66" viewBox="-9 6 198 66">
-  <rect x="-9" y="6" width="198" height="66" rx="8" fill="#edf5fa"/>
-  <path d="M90 10v58" stroke="#c1d9e7" stroke-width="1.5"/>
-  <text x="15" y="24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#284459">A</text>
-  <text x="103" y="24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#284459">B</text>
-  <g fill="#e3b57d" stroke="#795439" stroke-width="1.5">
-    <circle cx="49" cy="52" r="13"/>
-    <circle cx="132" cy="52" r="13"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 74" stroke-linecap="round" stroke-linejoin="round">
+  <title>One strand shortens by five centimetres, two strands shorten by five each</title>
+  <rect x="0" y="0" width="250" height="74" rx="8" fill="#EFF6F9"/>
+  <path d="M106 8V66" fill="none" stroke="#AAC1CC" stroke-width="2"/>
+  <rect x="14" y="64" width="60" height="8" rx="4" fill="#93A5AF"/>
+  <rect x="26.4" y="36.6" width="35.2" height="26.4" rx="0" fill="#F6E6CB"/>
+  <path d="M26.4 36.6L29.9 36.6L29.9 59.5L58.1 59.5L58.1 36.6L61.6 36.6L61.6 63L26.4 63Z" fill="#E9C08A" stroke="#153449" stroke-width="1.8"/>
+  <circle cx="44" cy="41" r="7.92" fill="#F3D9A4" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="44" cy="41" r="4.84" fill="#D9A85C" stroke="#153449" stroke-width="1.28"/>
+  <circle cx="44" cy="41" r="1.672" fill="#158A73" stroke="#153449" stroke-width="1.28"/>
+  <circle cx="44" cy="41" r="5.28" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <path d="M44 35.7L44 4.9" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <circle cx="44" cy="35.72" r="3.15" fill="#BC3B25"/>
+  <path d="M44 13.3L44 35.3" fill="none" stroke="#066E69" stroke-width="5.5"/>
+  <g data-role="dimension">
+    <path d="M53 13.28L53 35.28M56.5 13.28L49.5 13.28M56.5 35.28L49.5 35.28" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="59" y="22.28" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15.5">5 cm</text>
   </g>
-  <g fill="#438976">
-    <circle cx="49" cy="52" r="3.2"/>
-    <circle cx="132" cy="52" r="3.2"/>
+  <text x="13" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">A</text>
+  <rect x="156" y="64" width="60" height="8" rx="4" fill="#93A5AF"/>
+  <rect x="168.4" y="36.6" width="35.2" height="26.4" rx="0" fill="#F6E6CB"/>
+  <path d="M168.4 36.6L171.9 36.6L171.9 59.5L200.1 59.5L200.1 36.6L203.6 36.6L203.6 63L168.4 63Z" fill="#E9C08A" stroke="#153449" stroke-width="1.8"/>
+  <circle cx="186" cy="41" r="7.92" fill="#F3D9A4" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="186" cy="41" r="4.84" fill="#D9A85C" stroke="#153449" stroke-width="1.28"/>
+  <circle cx="186" cy="41" r="1.672" fill="#158A73" stroke="#153449" stroke-width="1.28"/>
+  <path d="M180.7 4.9V41A5.3 5.3 0 0 0 191.3 41V4.9" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <path d="M180.7 18.1L180.7 40.1" fill="none" stroke="#066E69" stroke-width="5.5"/>
+  <g data-role="dimension">
+    <path d="M170.7 18.12L170.7 40.12M174.2 18.12L167.2 18.12M174.2 40.12L167.2 40.12" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="164.72" y="27.12" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15.5">5 cm</text>
   </g>
-  <path d="M49 13v34c-7-8-7 6 0 5s9-12 0-5" fill="none" stroke="#b94d38" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M123 16v36a9 9 0 0 0 18 0V13" fill="none" stroke="#b94d38" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M116 16h14m-12-2 2-4m3 4 2-4m3 4 2-4" stroke="#284459" stroke-width="1.4"/>
-  <path d="M65 36V17m-4 5 4-5 4 5m88 14V17m-4 5 4-5 4 5" fill="none" stroke="#228196" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M29 53h7v7h26v-7h7v15H29Zm83 0h7v7h26v-7h7v15h-40Z" fill="#d6a06d" stroke="#795439" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M191.3 18.1L191.3 40.1" fill="none" stroke="#066E69" stroke-width="5.5"/>
+  <g data-role="dimension">
+    <path d="M201.3 18.12L201.3 40.12M204.8 18.12L197.8 18.12M204.8 40.12L197.8 40.12" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="207.28" y="27.12" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15.5">5 cm</text>
+  </g>
+  <text x="121" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">B</text>
 </svg>

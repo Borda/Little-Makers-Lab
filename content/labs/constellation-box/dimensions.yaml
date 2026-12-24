@@ -6,8 +6,10 @@ wall_thickness: 0.18
 hole_diameter: 0.3
 source_diameter: 0.5
 hole_spacing: 3
-wall_distances: [10, 20, 30, 25]
-cover_distance: 20
+# Example place for the child's own star: to the left and up from the centre, seen from the front.
+own_star: [-2.5, 2]
+wall_distances: [10, 20, 30, 25, 15]
+cover_distance: 15
 screen_width: 25
 screen_height: 20
 torch_length: 9

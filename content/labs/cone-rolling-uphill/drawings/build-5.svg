@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 122" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two stacks of books, 4 and 5 cm high, 24 cm apart</title>
+  <path d="M12 109H388" fill="none" stroke="#8FA3AE" stroke-width="8"/>
+  <rect x="87" y="91.2" width="38" height="12.8" rx="1.5" fill="#FFF4DC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="87" y="91.2" width="38" height="2.5" rx="1" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.4"/>
+  <rect x="87" y="101.5" width="38" height="2.5" rx="1" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.4"/>
+  <rect x="87" y="91.2" width="5" height="12.8" rx="1" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.6"/>
+  <rect x="87" y="78.4" width="38" height="12.8" rx="1.5" fill="#FFF4DC" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="87" y="78.4" width="38" height="2.5" rx="1" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.4"/>
+  <rect x="87" y="88.7" width="38" height="2.5" rx="1" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.4"/>
+  <rect x="87" y="78.4" width="5" height="12.8" rx="1" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="278.6" y="91.2" width="38" height="12.8" rx="1.5" fill="#FFF4DC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="278.6" y="91.2" width="38" height="2.5" rx="1" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.4"/>
+  <rect x="278.6" y="101.5" width="38" height="2.5" rx="1" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.4"/>
+  <rect x="311.6" y="91.2" width="5" height="12.8" rx="1" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.6"/>
+  <rect x="278.6" y="78.4" width="38" height="12.8" rx="1.5" fill="#FFF4DC" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="278.6" y="78.4" width="38" height="2.5" rx="1" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.4"/>
+  <rect x="278.6" y="88.7" width="38" height="2.5" rx="1" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.4"/>
+  <rect x="311.6" y="78.4" width="5" height="12.8" rx="1" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="278.6" y="72" width="38" height="6.4" rx="1.5" fill="#FFF4DC" stroke="#5A3A94" stroke-width="2"/>
+  <rect x="278.6" y="72" width="38" height="2.5" rx="1" fill="#B69CF0" stroke="#5A3A94" stroke-width="1.4"/>
+  <rect x="278.6" y="75.9" width="38" height="2.5" rx="1" fill="#B69CF0" stroke="#5A3A94" stroke-width="1.4"/>
+  <rect x="311.6" y="72" width="5" height="6.4" rx="1" fill="#B69CF0" stroke="#5A3A94" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M125 91L278.6 91M125 85L125 97M278.6 85L278.6 97" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="201.8" y="78" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">24 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M78 104L78 78.4M72 104L84 104M72 78.4L84 78.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="34" y="101" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M328.6 104L328.6 72M322.6 104L334.6 104M322.6 72L334.6 72" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="365.6" y="98" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+  </g>
+</svg>

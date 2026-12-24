@@ -1,28 +1,31 @@
 title: Model kořenové sítě
 question: 🔮 Odhadni – Ze kterého svahu voda spláchne víc písku?
 materials:
-  - item: 🏖️ 400 ml čistého vlhkého písku na hraní
-  - item: 🧶 5 kousků příze po 7 cm
-  - item: 💧 300 ml vody
+  - item: 🏖️ 400 ml čistého vlhkého písku na hraní
+  - item: 🧶 5 kousků vlněné příze 7 cm
+    detail: (výzva 10)
+  - item: 🟨 4 krátké proužky lepicí pásky
+  - item: 💧 300 ml vody
 tools:
   - item: 🍽️ 2 stejné vaničky
-    detail: uvnitř 20 × 10 × 5 cm
-  - item: 🥛 Odměrka s ryskami 50 a 200 ml
+    detail: uvnitř 20 × 10 × 5 cm
+  - item: 🫗 Odměrka s ryskami 50 a 200 ml
   - item: 🥄 Lžička, 🥣 miska a ✏️ tužka
-  - item: 📏 Pravítko a ⏳ stopky
+  - item: 📏 Pravítko, ✂️ nůžky a 🕒 stopky
 steps:
-  - Na stole udělej vzadu v obou vaničkách svah z 200 ml písku podle obrázku.
-  - Vpravo schovej vějíř z příze pod písek. Oba svahy stejně uhlaď. Vyber svah, který hlídáš.
-  - 🧑 S dospělým lij zblízka doprostřed vršku každého svahu 50 ml vody za 5 s. Nech písek stejně dlouho sednout.
-  - Zepředu odeber všechen usazený písek. Nech ho odkapat. Zapiš zarovnané lžičky. Písek odlož do misky. Zalij stejné svahy celkem třikrát. Porovnej součty.
+  - Označ páskou polovinu obou vaniček. Vzadu v každé udělej z 200 ml písku svah vysoký 4 cm.
+  - Na pravý svah rozlož vějíř z 5 vláken příze. Zatlač je těsně pod písek. Oba svahy stejně uhlaď. Zapiš tip.
+  - 🧑 S dospělým opři odměrku o střed zadního okraje. Lij 50 ml vody, než pomalu napočítáš do 5. Stejně zalij druhý svah. ⏳ Počkej 1 minutu.
+  - Naber písek před páskou. Nech ho okapat, zapiš zarovnané lžičky a dej ho do misky. Zalij a naber celkem třikrát. Napiš součty. Umyj si ruce.
 rows: [Kolo, Bez příze, S přízí]
 variants: ["1.", "2.", "3."]
-reason: Příze může zachytit zrnka písku. Na travnatém svahu drží kořeny půdu pohromadě, takže jí voda může odnést méně.
-help: Nastříhejte přízi. Pomozte lít vodu. Při rozlití zastavte a utřete. Pak si umyjte ruce.
+reason: Voda bere volná zrnka. Chlupatá příze jich může část zachytit, takže zůstanou na svahu. Vyšel ti tip? Na stráni drží půdu kořeny trávy, takže jí voda odnese méně.
+help: Pomozte lít vodu. Při rozlití zastavte a utřete. Písek nesypte do odpadu. Pak si umyjte ruce.
 challenges:
-  - Ohlas lžičky ze svého svahu.
-  - O kolik lžiček se liší součty?
-  - Tipni největší rozdíl. Srovnej tři kola.
+  child: O kolik lžiček se liší součty? A ve kterém kole nejvíc?
+  teen: Postav nové svahy, jeden s 10 vlákny a druhý bez příze. Tipni rozdíl.
+easier: Mladší pomocník schová přízi do písku a nahlas počítá lžičky.
+next: Co podrží písek, když chybí kořeny? Postav mu zeď.
 how: 🛠️ Postav dva svahy
 why: 💡 Pochop úlohu kořenů
 test: 🧪 Vyzkoušej a počítej lžičky
@@ -30,18 +33,32 @@ improve: 🚀 Vylepši síť
 gap: Výška obou svahů
 construction:
   - [
-      "Srovnej vaničky",
-      "Postav na stůl dvě stejné vaničky kratší stranou k sobě. Uvnitř mají měřit 20 × 10 × 5 cm. Najdi na dlouhých stěnách polovinu, 10 cm od zadního kraje.",
+      "Označ polovinu",
+      "Postav obě vaničky před sebe tak, aby k tobě mířila kratší strana. Uvnitř měří 20 × 10 × 5 cm. Na obou dlouhých stěnách naměř 10 cm od zadního okraje. Na každé místo přehni přes okraj krátký proužek pásky.",
     ]
   - [
       "Vytvaruj svahy",
-      "Dozadu do každé vaničky dej 200 ml vlhkého písku. U zadní stěny ho navrš do výšky 4 cm po celé šířce. Svaž ho rovnoměrně ke dnu v polovině vaničky.",
+      "Vlhký písek drží tvar, když ho zmáčkneš v dlani. Dozadu do každé vaničky dej 200 ml. U zadní stěny ho navrš po celé šířce do výšky 4 cm a uhlaď ho šikmo dolů až k pásce. Výšku změř pravítkem, které zapíchneš u zadní stěny až na dno. Odměrku vypláchni.",
     ]
   - [
-      "Rozlož vějíř vpravo",
-      "Na pravý svah polož pět vláken příze dlouhých 7 cm. Horní konce dej blízko sebe kousek pod vrchol. Dolní rozevři do vějíře. Všechna vlákna leží na písku.",
+      "Rozlož vějíř",
+      "Ustřihni 5 vláken příze dlouhých 7 cm. Polož je na pravý svah. Nahoře leží skoro u sebe kousek pod vrcholem. Dolů se rozbíhají jako prsty.",
     ]
   - [
       "Schovej vlákna",
-      "Zatlač přízi těsně pod povrch a oba svahy stejně uhlaď. Z boku zkontroluj výšku 4 cm u zadních stěn. V předních půlkách nech čisté dno. Po zalití nech obě vaničky stejně dlouho ustát. Před dalším kolem odeber všechen písek z předních půlek. Svahů se při nabírání nedotýkej.",
+      "Přejeď prstem po každém vláknu a zatlač ho těsně pod povrch. Mezeru zahlaď pískem. Žádná příze nesmí být vidět. Potom stejně uhlaď i svah bez příze. V tabulce dej křížek ke svahu, který podle tebe ztratí víc písku.",
     ]
+  - [
+      "Zalij svah",
+      "Naber 50 ml vody. Opři hubičku odměrky o střed zadního okraje. Pomalu počítej do 5 a vodu při tom vylij. Hned zalij stejně druhý svah. Pak zapni stopky a počkej 1 minutu.",
+    ]
+  - [
+      "Naber a spočítej",
+      "Lžičkou naber písek mezi páskou a přední stěnou. Svahu se nedotýkej. Nech vodu okapat, zarovnej písek prstem a zapiš lžičku. Poslední neplnou lžičku zapiš jako půl. Vysyp ji do misky. Když je přední půlka čistá, zalij další kolo. Svahy neopravuj, vodu v nich nech.",
+    ]
+checks:
+  - [
+      "Svah se sesypal už před zalitím.",
+      "Písek je moc suchý. Přimíchej do každé porce 1 lžičku vody a postav oba svahy znovu.",
+    ]
+  - ["Příze kouká z písku.", "Zatlač ji zpátky a přikryj pískem ze stejného svahu. Potom znovu uhlaď oba svahy."]

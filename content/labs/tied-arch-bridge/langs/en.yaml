@@ -1,50 +1,72 @@
 title: Tied arch bridge
-question: 🔮 Predict – How far apart will the same block push the feet when you release the string?
+question: 🔮 Predict – What will the feet do under the block if you free the string?
 materials:
   - item: 📦 Thin card
+    detail: 26 × 6 cm
     alternative: cereal box
   - item: 🧶 String
-    detail: 24 cm
+    detail: 15 cm
   - item: 🟨 Masking tape
 tools:
-  - item: 📏 Ruler
-  - item: ✏️ Pencil
-  - item: ✂️ Scissors
-  - item: 🧱 Light block
+  - item: 📏 30 cm ruler, ✏️ pencil, ✂️ scissors
+  - item: 🧱 2 equal wooden blocks
+    detail: 3 cm edge
   - item: 🟫 Smooth board
-    detail: at least 30 × 15 cm
+    alternative: smooth table
 steps:
-  - 🧑 Fold the arch from the pictures. Tape it onto sliding feet.
-  - Line up the feet with the marks. Tape the string as in A. Guess the gap under load.
-  - Put the block at the centre. Measure the gap. Take the block off.
-  - Free one string end. Reset the feet to the marks. Repeat with the same block.
-rows: [Tie, Start (cm), Loaded (cm)]
-variants: [Connected, Loose, Repeat]
-reason: The block pushes along the arch and the feet tend to spread. The string pulls the feet together. A tie does this in a real bridge too.
-help: Supervise cutting. Work on a table. Take the block off if the card starts to crease.
+  - 🧑 An adult opens the box out flat. Cut out a strip and draw 4 lines on it. Fold them all to the same side.
+  - Stand the bridge with its feet at the marks. Tape the string onto them, pulled straight.
+  - Guess. Put the 🧱 block in the middle. ✅ Measure between the feet and take the block off.
+  - Free one string end. Put the feet back on the marks. Add the same block and measure again.
+rows: [String, Guess (mm), Measured (mm)]
+variants: [Taped, Free, Free again]
+reason: The block pushes down, so the sloping sides drive the feet apart. The tight string holds them. When you free it, the feet slide away. Was your guess right? Some big bridges have a tie. Can you find one?
+help: Open the box out yourself and supervise cutting. Test on a table. Take the block off if the card starts to crease.
 challenges:
-  - Call out when the string goes tight.
-  - How much wider is the gap without the tie?
-  - Guess the gap with the block off centre. Keep the tie. Reset the feet and measure.
+  child: Swap the string for a strip of paper. How many mm do the feet move now?
+  teen: Set the feet 12 cm apart. Shorten the string. What does a taller bridge change?
+easier: A younger helper puts the block on and calls out whether the feet moved.
+next: String held the feet. Can it hold up a whole bridge?
 how: 🛠️ Fold the bridge
 why: 💡 Understand the tie
-test: 🧪 Measure the gap
+test: 🧪 Measure between the feet
 improve: 🚀 Improve the bridge
-gap: Starting gap
+gap: Feet at the start
 construction:
   - [
-      "One strip and two feet",
-      "🧑 Cut a 24 × 5 cm strip and two 4 × 5 cm feet. Draw lines across the strip at 2, 10, 14 and 22 cm from the same end. Mark the centre of the strip.",
+      "Draw and cut out the strip",
+      "🧑 An adult opens the box out flat. Draw a 26 × 6 cm strip on the inside. Put the zero of the ruler at the left end. Draw dots at 3, 10, 16 and 23 cm. Draw the same dots on the other edge. Join them with lines and cut the strip out. Do not cut the four lines inside, they will be folds.",
     ]
   - [
-      "Arch with feet",
-      "Fold down at the two lines near the centre, over the ruler edge. Fold the short ends out flat. Tape each end to a foot from above. Align the fold with the inner edge of the foot.",
+      "Fold the four lines",
+      "Lay the ruler along a line. Fold the card up over the ruler edge. Take the ruler away, fold the crease right over and run a fingernail along it. Then let it open. Fold the other three lines the same way. All the ends point up.",
     ]
   - [
-      "String between the feet",
-      "Make two marks 19 cm apart on the smooth board. Line up the inside edges of both feet with the marks. Tape the string across the middle of both feet. Keep it straight without pulling the feet in. Tape only to the feet.",
+      "Turn the bridge onto its feet",
+      "Flip the folded strip so the lines face down. Tuck the short ends in under the bridge and rest them on the board. These are the feet. Does each one lie flat on the board?",
     ]
   - [
-      "Same block, different connection",
-      "Measure the gap with the block at the centre of the arch. Remove the block. Free the string from one foot and put it clear of the feet. Reset both feet to the marks and put the block back at the centre. Measure the gap. Show a friend and start from the same marks.",
+      "Line up the feet with the marks",
+      "Stick two bits of tape in front of the bridge. Draw a mark on each, 16 cm apart. Slide the outer fold of each foot exactly to its mark. Keep the tape out from under the feet.",
+    ]
+  - [
+      "Tape on the string",
+      "Cut 15 cm of string. Run it under the bridge from foot to foot. Tape one end on top of the left foot. Straighten the string and tape the other end onto the right foot. Are the feet still at the marks? Is the string straight?",
+    ]
+  - [
+      "Add the block and measure",
+      "Write down your guess. Put the block in the middle and let go. When the bridge is still, measure from outer fold to outer fold. Write it down in millimetres. Take the block off.",
+    ]
+  - [
+      "Free the string and measure again",
+      "Peel the string off the right foot and lay it in front of the bridge. Put the feet back at the marks. Repeat step 6 with the same block. Then do it once more in front of a friend. 💡 Does nothing move at all? Fold the creases over again and put a second block beside the first. Repeat both tests.",
+    ]
+checks:
+  - [
+      "The string hangs loose",
+      "Take the block off. Put the feet back at the marks. Free one end, straighten the string and tape it down again.",
+    ]
+  - [
+      "The bridge leans",
+      "Take the block off. Straighten the folds and the feet. Then put the block exactly in the middle.",
     ]

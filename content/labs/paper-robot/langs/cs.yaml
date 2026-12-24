@@ -1,27 +1,30 @@
 title: Papírový robot zabloudil
-question: 🔮 Odhadni – Který povel dovede robota k hvězdě?
+question: 🔮 Odhadni – Kam robot dojede, když mu vyměníš jediný povel?
 materials:
-  - item: 📄 1 list papíru
+  - item: 📄 1 papír na mapu
     detail: aspoň 17 × 17 cm
-  - item: 📄 7 papírových kartiček
-    detail: 4 × 4 cm
+  - item: 📄 1 papír na kartičky
+    detail: aspoň 16 × 8 cm
+    alternative: barevný
 tools:
   - item: 📏 1 pravítko
-  - item: 🖊️ 1 fix
-    alternative: tužka
+  - item: ✏️ 1 tužka
+    alternative: fix
+  - item: ✂️ Nůžky
 steps:
-  - "🧑 U stolu obkresli mapu. Na kartičku nakresli robota a dej ho na kolečko. Vyber robotovi úkol u hvězdy."
-  - Nakresli šipky na šest karet. Slož řadu 1. Před každou jízdou tipni konec.
-  - Čti zleva. Každá šipka posune robota o políčko. Před křížkem či okrajem zastav.
-  - ✅ Zapiš křížek, okraj či hvězdu. Měň jen šipku 2. Řady 2 a 3 zkus z kolečka.
-rows: [Řada, Můj tip, Konec]
-variants: ["1", "2", "3"]
-reason: Robot zastaví u povelu, který by ho poslal na křížek. Proto víš, kterou kartu vyměnit, a ostatní necháš. Opravě povelů se říká ladění.
-help: Pomozte přenést značky do správných políček. Při posunutí mapy ji srovnejte a začněte znovu. Pro robota z ruličky vystřihněte dva důlky z plata od vajec.
+  - "Narýsuj mapu s devíti políčky. Nakresli kolečko, křížek a hvězdu. 🧑 Dospělý mapu zkontroluje."
+  - Rozstříhej 8 kartiček s robotem, šesti šipkami a křížkem. Křížek odlož na později.
+  - "Slož řadu 1 a dej robota na kolečko. Zapiš tip: křížek, okraj, nebo hvězda?"
+  - Čti šipky zleva. Za každou posuň robota o políčko. Před křížkem i okrajem zastav. ✅ Zapiš konec. Vyměň jen 2. kartu, tipni a zkus z kolečka řadu 2 i 3.
+rows: [Řada a 2. karta, Můj tip, Konec]
+variants: [1 doprava, 2 doleva, 3 nahoru]
+reason: Robot plní karty po jedné. Špatný povel ho zastaví, a tak na další karty nedojde. Stačí vyměnit první špatnou. Tomu se říká ladění. Vyšel ti tip? Tak hledej i chybu ve stavebnici.
+help: Zkontrolujte značky na mapě podle obrázku. Pro robota z ruličky vystřihněte z plata od vajec dva spojené důlky.
+easier: Mladší pomocník řekne směr a posune robota o jedno políčko.
+next: Teď hledej cestu bludištěm. Co když narazíš na zeď?
 challenges:
-  - "Jako navigátor ohlas, kde musí robot zastavit."
-  - "Kolik zatáček má cesta k hvězdě?"
-  - "Tipni první odlišný krok po výměně šipky 2. Z kolečka projdi obě řady na stejné mapě."
+  child: Projeď řady znovu. O kolik políček se liší nejkratší a nejdelší jízda?
+  teen: Dej kartu s křížkem na cestu řady 3. Tipni novou řadu k hvězdě a zkus ji.
 how: 🛠️ Připrav mapu a povely
 why: 💡 Pochop ladění
 test: 🧪 Vyzkoušej opravu
@@ -29,21 +32,21 @@ improve: 🚀 Vylepši program
 gap: Jedno políčko měří
 craft_link: Robot
 craft_title: Robot z ruličky
-craft_hint: Popros dospělého, ať z plata od vajec vystřihne dva důlky vcelku. Otoč je a přilep na ně páskou ruličku. Nakresli obličej. Slep 4 listy A4 a narýsuj mapu s políčky 12 cm. Robota přenášej z kolečka podle stejných karet, obličejem k sobě. Kde skončí každý robot?
+craft_hint: "Vezmi ruličku, plato od vajec, pásku a 4 papíry A4. Dospělý vystřihne dva spojené důlky. Otoč je, přilep na ně ruličku a nakresli obličej. Slep papíry a narýsuj mapu s políčky 12 cm. Robota přenášej podle karet, obličejem směrem k tobě. Kde skončí?"
 construction:
   - [
       "Devět políček",
-      "Na listu aspoň 17 × 17 cm narýsuj čtverec o straně 15 cm. Každou stranu rozděl po 5 cm. Spoj protější značky. Máš tři řady po třech políčkách?",
+      "Na papír narýsuj čtverec o straně 15 cm. Polož pravítko k jedné straně a udělej značku na 5 a 10 cm. Totéž udělej na zbylých třech stranách. Spoj protější značky. Máš tři řady po třech políčkách?",
     ]
   - [
       "Start a cíl",
-      "🧑 S dospělým zkontroluj značky. Kolečko patří vlevo dolů, křížek doprostřed a hvězda vpravo nahoru. Na jednu kartičku 4 × 4 cm nakresli robota.",
+      "Polož mapu před sebe a podívej se na obrázek. Vlevo dole nakresli kolečko, doprostřed křížek a vpravo nahoře hvězdu. Tak mapu nech ležet. 🧑 Dospělý značky zkontroluje.",
     ]
   - [
-      "Šest povelů",
-      "Dej robota na kolečko. Vejde se mezi čáry? Na každou ze šesti zbylých kartiček nakresli jednu šipku. Tři míří doprava, dvě nahoru a jedna doleva.",
+      "Osm kartiček",
+      "Na druhý papír narýsuj obdélník 16 × 8 cm. Rozděl ho na osm čtverců 4 × 4 cm. Do nich nakresli robota, šest šipek a křížek. Rozstříhej je po čarách. Křížek odlož, použiješ ho v 🚀.",
     ]
   - [
-      "První řada",
-      "Napravo od mapy polož zleva šipku nahoru a tři doprava. Zbylé dvě dej pod ně. Ukaž druhou kartu v horní řadě. Jen tu budeš měnit.",
+      "První jízda",
+      "Vedle mapy polož zleva šipku nahoru a tři doprava. Zbylé dvě dej pod ně. Šipka nahoru míří od tebe. Robota za ní posuň o políčko a neotáčej ho. Kartu v modrém rámečku budeš měnit.",
     ]

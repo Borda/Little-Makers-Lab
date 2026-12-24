@@ -1,13 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104">
-  <!-- Three card discs seen from above, each fitted on the same cap. Scale 7 px per cm. -->
-  <path d="M138 4V100M300 4V100" stroke="#C1D5DD" stroke-width="3"/>
-  <circle cx="40" cy="52" r="14" fill="#E0B07A" stroke="#153449" stroke-width="3"/>
-  <circle cx="40" cy="52" r="10.5" fill="#2F6FC0" stroke="#153449" stroke-width="2.5"/>
-  <text x="92" y="62" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">4 cm</text>
-  <circle cx="182" cy="52" r="28" fill="#E0B07A" stroke="#153449" stroke-width="3"/>
-  <circle cx="182" cy="52" r="10.5" fill="#2F6FC0" stroke="#153449" stroke-width="2.5"/>
-  <text x="255" y="62" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">8 cm</text>
-  <circle cx="358" cy="52" r="42" fill="#E0B07A" stroke="#153449" stroke-width="3"/>
-  <circle cx="358" cy="52" r="10.5" fill="#2F6FC0" stroke="#153449" stroke-width="2.5"/>
-  <text x="451" y="62" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">12 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 142" stroke-linecap="round" stroke-linejoin="round">
+  <title>The three discs on the same cap</title>
+  <circle cx="58" cy="51" r="16" fill="#E9C08A" stroke="#153449" stroke-width="3"/>
+  <circle cx="58" cy="51" r="14.56" fill="#FAC151" stroke="#925932" stroke-width="1.8"/>
+  <circle cx="58" cy="51" r="12" fill="#5B8FD6" stroke="#153449" stroke-width="2.4"/>
+  <path d="M58.0 51.0V63.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M42 109L74 109M42 103L42 115M74 103L74 115" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="58" y="136" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">4 cm</text>
+  </g>
+  <circle cx="178" cy="51" r="32" fill="#E9C08A" stroke="#153449" stroke-width="3"/>
+  <circle cx="178" cy="51" r="14.56" fill="#FAC151" stroke="#925932" stroke-width="1.8"/>
+  <circle cx="178" cy="51" r="12" fill="#5B8FD6" stroke="#153449" stroke-width="2.4"/>
+  <path d="M178.0 51.0V63.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M146 109L210 109M146 103L146 115M210 103L210 115" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="178" y="136" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">8 cm</text>
+  </g>
+  <circle cx="326" cy="51" r="48" fill="#E9C08A" stroke="#153449" stroke-width="3"/>
+  <circle cx="326" cy="51" r="14.56" fill="#FAC151" stroke="#925932" stroke-width="1.8"/>
+  <circle cx="326" cy="51" r="12" fill="#5B8FD6" stroke="#153449" stroke-width="2.4"/>
+  <path d="M326.0 51.0V63.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M278 109L374 109M278 103L278 115M374 103L374 115" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="326" y="136" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">12 cm</text>
+  </g>
 </svg>

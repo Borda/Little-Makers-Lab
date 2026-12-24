@@ -1,8 +1,8 @@
-"""Model three outlines traced on a clear sheet against a closed window.
+"""Model the first cloud outline traced on a clear sheet against a closed window.
 
 Purpose: Show how to keep a roof peak as a fixed reference for successive observations.
 Scope: Read centimetres from the isolated lab's out/geometry.json. The view outdoors is a miniature
-    backdrop. The three silhouettes are illustrative positions and shapes chosen for legibility.
+    backdrop. The cloud position and shape are illustrative, chosen for legibility.
 Usage: Run make model cloud-tracing or make render cloud-tracing at the repository root.
 Outputs: Add the pane, frame, clear sheet, tape, marker strokes and outdoor scenery to the Blender scene.
 Failure: Reject a loose sheet, insufficient tape overlap, or marks that miss the usable drawing area.
@@ -15,6 +15,20 @@ from math import atan, isclose, pi
 import bpy
 from geometry import mesh_bounds
 from studio import box, dimensions, light, material
+
+# Cloud profile in centimetres around its middle.
+PROFILE = [
+    (-3.4, 0),
+    (-2.2, 1.3),
+    (-1.9, 1.25),
+    (0, 2.7),
+    (1.8, 1.4),
+    (2.1, 1.45),
+    (3.4, 0.15),
+    (2.8, -0.8),
+    (0, -1.1),
+    (-2.8, -0.8),
+]
 
 
 def _check_fit(pane, film, strips, marks):
@@ -42,7 +56,7 @@ def _check_fit(pane, film, strips, marks):
             if u < x1 and v > x0 and s < z1 and t > z0:
                 raise ValueError(f"Tape obscures {name}")
     print(f"Clear sheet {b - a:g} x {high - low:g} cm, {len(strips)} strips with {min(margins):g} cm minimum overlap")
-    print(f"On the film: roof reference and {(len(marks) - 1) // 2} timed outlines, clear of the tape")
+    print(f"On the film: {len(marks)} marks (roof peak, cloud outline and its 0), clear of the tape")
 
 
 def _outdoors():
@@ -65,63 +79,70 @@ def _outdoors():
         box("Skylight reflection", (x, 5.6, -10.7), (1.84, 0.1, 3.55), blue, 0.02)
 
 
-def _traces(trials, front):
-    """Draw a roof alignment mark and three changing cloud profiles on the room side of the film."""
+def _trace(cloud, front):
+    """Draw the roof mark and the first outline on the film, with the real cloud behind the outline."""
     ink = material("Navy marker", (0.004, 0.012, 0.075), (1, 1, 1), 0)
+    x, z, scale = cloud
     marks = []
 
     def stroke(name, points, closed):
-        """Use rounded pen strokes for clouds and straight lines for the peak."""
+        """Use rounded pen strokes for the cloud and straight lines for the peak."""
         curve = bpy.data.curves.new(name, "CURVE")
         curve.dimensions = "3D"
-        curve.bevel_depth = 0.11
+        curve.bevel_depth = 0.13
         curve.bevel_resolution = 2
-        spline = curve.splines.new("BEZIER")
-        spline.bezier_points.add(len(points) - 1)
-        for point, (x, z) in zip(spline.bezier_points, points):
-            point.co = (x, front - curve.bevel_depth, z)
-            point.handle_left_type = point.handle_right_type = "AUTO" if closed else "VECTOR"
-        spline.use_cyclic_u = closed
-        obj = bpy.data.objects.new(name, curve)
-        bpy.context.collection.objects.link(obj)
-        bpy.context.view_layer.objects.active = obj
-        obj.select_set(True)
-        bpy.ops.object.convert(target="MESH")
-        obj.select_set(False)
-        obj.data.materials.append(ink)
-        marks.append(obj)
+        _spline(curve, [(u, front - curve.bevel_depth, v) for u, v in points], closed)
+        marks.append(_mesh(name, curve, ink))
 
     stroke("Roof peak", [(-2, -4.8), (0, -3.7), (2, -4.8)], False)
-    for minute, (x, z, scale) in zip((0, 2, 5), trials, strict=True):
-        # A growing right lobe distinguishes a change in shape from translation alone.
-        shape = [
-            (-3.4, 0),
-            (-2.2, 1.3),
-            (-1.9, 1.25),
-            (0, 2.7),
-            (1.8, 1.4),
-            (2.1, 1.45),
-            (3.4, 0.15 + minute / 8),
-            (2.8, -0.8),
-            (0, -1.1),
-            (-2.8, -0.8),
-        ]
-        stroke(f"Outline {minute}", [(x + u * scale, z + v * scale) for u, v in shape], True)
-        bpy.ops.object.text_add(location=(x, front - 0.01, z - 3.5), rotation=(pi / 2, 0, 0))
-        label = bpy.context.object
-        label.data.body = str(minute)
-        label.data.align_x = "CENTER"
-        label.data.size = 2.6
-        label.data.extrude = 0.01
-        label.data.materials.append(ink)
-        bpy.ops.object.convert(target="MESH")
-        label.select_set(False)
-        marks.append(label)
+    stroke("Outline 0", [(x + u * scale, z + v * scale) for u, v in PROFILE], True)
+    bpy.ops.object.text_add(location=(x, front - 0.01, z - 2.1 * scale - 1.4), rotation=(pi / 2, 0, 0))
+    label = bpy.context.object
+    label.data.body = "0"
+    label.data.align_x = "CENTER"
+    label.data.size = 3.4
+    label.data.extrude = 0.01
+    label.data.materials.append(ink)
+    bpy.ops.object.convert(target="MESH")
+    label.select_set(False)
+    marks.append(label)
+
+    # The camera stands 100 cm away, so a cloud 7 cm behind the glass is drawn 7% larger to fill the outline.
+    fill = bpy.data.curves.new("Cloud", "CURVE")
+    fill.dimensions = "2D"
+    fill.fill_mode = "BOTH"
+    _spline(fill, [(1.07 * (x + u * scale), 1.07 * (z + v * scale), 0) for u, v in PROFILE], True)
+    white = material("Cloud white", (1, 1, 1), (1, 1, 1), 0)
+    real = _mesh("Cloud", fill, white)
+    real.location.y = 7
+    real.rotation_euler.x = pi / 2
     return marks
 
 
+def _spline(curve, points, closed):
+    """Add one Bezier spline through the points, smooth when closed."""
+    spline = curve.splines.new("BEZIER")
+    spline.bezier_points.add(len(points) - 1)
+    for point, position in zip(spline.bezier_points, points, strict=True):
+        point.co = position
+        point.handle_left_type = point.handle_right_type = "AUTO" if closed else "VECTOR"
+    spline.use_cyclic_u = closed
+
+
+def _mesh(name, curve, surface):
+    """Turn a curve into a mesh object with one material."""
+    obj = bpy.data.objects.new(name, curve)
+    bpy.context.collection.objects.link(obj)
+    bpy.context.view_layer.objects.active = obj
+    obj.select_set(True)
+    bpy.ops.object.convert(target="MESH")
+    obj.select_set(False)
+    obj.data.materials.append(surface)
+    return obj
+
+
 def assemble() -> None:
-    """Tape down four corners and verify all three example readings before rendering."""
+    """Tape down four corners and verify the first tracing before rendering."""
     d = dimensions()
     width, thickness, height = d["pane"]
     length, gauge, _ = d["film"]
@@ -155,7 +176,7 @@ def assemble() -> None:
             layer.thickness = 0.015
             layer.offset = side
             strips.append(strip)
-    marks = _traces(d["traces"], -gauge)
+    marks = _trace(d["cloud"], -gauge)
     _check_fit(pane, film, strips, marks)
     light((-20, -32, 25), (0, 0, 0), 18000, 25)
     light((17, -23, 3), (0, 0, 0), 7800, 16)

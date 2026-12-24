@@ -4,9 +4,11 @@ outer_radius: 2.2
 wall: 0.1
 foil_sheet_length: 60
 foil_cap_square: 9
-coil_radius: 1.68
-coil_wire_radius: 0.30
-coil_turns: 5
+# The rope is wound on a marker about 2 cm thick, so the coil is narrower than the tube and lies on its wall.
+marker_diameter: 2.0
+coil_radius: 1.25
+coil_wire_radius: 0.25
+coil_turns: 6
 rice_ml: 15
 grain: [0.66, 0.23, 0.18]
-tilts: [30, 60, 90]
+tilts: [45, 60, 90]

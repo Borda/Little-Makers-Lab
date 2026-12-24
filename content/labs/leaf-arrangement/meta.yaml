@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: leaf-arrangement
 views:
   preview: { position: [18, -56, 61], target: [0, 0, 6], scale: 26, size: [1440, 880] }
-  lab: { position: [0, -30, 70], target: [0, 0, 7], scale: 25, size: [1440, 760] }
+  lab: { position: [0, -52, 50], target: [0, 0, 5.4], scale: 25, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: mirror-butterfly
 difficulty: easy
 verification: geometry
 layout: card

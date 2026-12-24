@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: pocket-lantern
 views:
-  preview: { position: [4, -123, 12], target: [0, -0.5, 10], lens: 76, size: [1440, 690] }
-  lab: { position: [2, -123, 11], target: [0, -0.5, 10], lens: 78, size: [1440, 690] }
-minutes: 20
+  preview: { position: [0, -56, 9.5], target: [0, -0.5, 9.8], lens: 37, size: [1440, 690] }
+  lab: { position: [0, -56, 9.5], target: [0, -0.5, 9.8], lens: 37, size: [1440, 690] }
+minutes: 30
 age: 7–12
+next: light-code
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 cm
 comparison: drawings/beam.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

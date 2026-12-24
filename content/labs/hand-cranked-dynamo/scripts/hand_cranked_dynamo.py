@@ -34,7 +34,6 @@ def assemble() -> None:
     pale = material("Matte white paper", (0.94, 0.94, 0.90), (13, 15, 15), 0.003)
     tape = material("Yellow masking tape", (0.87, 0.66, 0.16), (11, 11, 12), 0.003)
 
-    box("Table", (0, 0, -0.6), (96, 65, 1.2), oak, 0.15)
     stand_length = d["stand_length"]
     cloth_height = stand_z / 3
     for level in range(3):
@@ -60,8 +59,10 @@ def assemble() -> None:
 
     target_x = mesh_extent(optic, 0)[1] + d["target_distance"]
     side = d["target_side"]
+    table_left, wall_face = -48, target_x + 0.04
+    box("Table", ((table_left + wall_face) / 2, 0, -0.6), (wall_face - table_left, 65, 1.2), oak, 0.15)
     paper = box("Paper target", (target_x + 0.02, 0, axis_z), (0.04, side, side), pale, 0)
-    box("Wall behind the target", (target_x + 0.45, 0, 10), (0.82, 29, 20), wall_finish, 0)
+    box("Wall behind the target", (wall_face + 0.41, 0, 9), (0.82, 65, 22), wall_finish, 0)
     for edge_sign in (-1, 1):
         box(
             "Target mounting tape",
@@ -75,5 +76,5 @@ def assemble() -> None:
     print(
         f"Checked {d['target_distance']:g} cm target distance and {axis_z - radius - knob_radius:g} cm crank clearance over the table"
     )
-    light((-20, -23, 25), (0, 0, 3), 4900, 21)
-    light((10, 14, 22), (0, 0, 3), 2300, 20)
+    light((-20, -23, 25), (0, 0, 3), 7600, 21)
+    light((10, 14, 22), (0, 0, 3), 3400, 20)

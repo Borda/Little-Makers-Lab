@@ -1,22 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 325">
-  <rect width="720" height="325" rx="14" fill="#dbeaf2" data-map="hide"/>
-  <path d="M37 241L650 247 697 285 73 284Z" fill="#b9ced9" data-map="hide"/>
-  <path d="M35 221L82 56 647 56 684 228 684 240 36 237Z" fill="#c6ab78"/>
-  <path d="M35 224L82 52 647 52 684 228Z" fill="#fff3d4" stroke="#ad946b" stroke-width="3"/>
-  <g fill="#f3e5c4" stroke="#57677b" stroke-width="3">
-    <ellipse cx="176" cy="134" rx="82" ry="51"/>
-    <ellipse cx="357" cy="134" rx="82" ry="51"/>
-    <ellipse cx="538" cy="134" rx="82" ry="51"/>
-  </g>
-  <path d="M94 118v14a82 50 0 0 0 164 0v-14Z" fill="#194b49"/>
-  <ellipse cx="176" cy="118" rx="82" ry="50" fill="#308677" stroke="#22574d" stroke-width="3"/>
-  <path d="M114 105v14a62 38 0 0 0 124 0v-14Z" fill="#9d4937"/>
-  <ellipse cx="176" cy="105" rx="62" ry="38" fill="#e57960" stroke="#ab4b38" stroke-width="3"/>
-  <path d="M135 94v13a41 25 0 0 0 82 0V94Z" fill="#a16b20"/>
-  <ellipse cx="176" cy="94" rx="41" ry="25" fill="#f4b745" stroke="#a16b20" stroke-width="3"/>
-  <g fill="#253b52">
-    <text x="176" y="215" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">A</text>
-    <text x="357" y="215" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">B</text>
-    <text x="538" y="215" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">C</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 275" stroke-linecap="round" stroke-linejoin="round">
+  <title>A tower of three discs on spot A of a sheet of paper</title>
+  <rect width="720" height="275" rx="14" fill="#DBEAF2" data-map="hide"/>
+  <g transform="translate(360 83)">
+    <rect x="-258.39" y="-73.08" width="516.78" height="255.78" rx="1.5" fill="#FFF9EA" stroke="#4A6273" stroke-width="2.5"/>
+    <ellipse cx="-156.6" cy="0" rx="69.6" ry="48.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+    <ellipse cx="0" cy="0" rx="69.6" ry="48.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+    <ellipse cx="156.6" cy="0" rx="69.6" ry="48.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+    <text data-role="part" x="-156.6" y="83.12" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">A</text>
+    <text data-role="part" x="0" y="83.12" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">B</text>
+    <text data-role="part" x="156.6" y="83.12" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">C</text>
+    <path d="M-226.2 -5.568V0A69.6 48.72 0 0 0 -87 0V-5.568Z" fill="#1F6E62" stroke="#0B5A55" stroke-width="2.5"/>
+    <ellipse cx="-156.6" cy="-5.568" rx="69.6" ry="48.72" fill="#2F9384" stroke="#0B5A55" stroke-width="2.5"/>
+    <path d="M-208.8 -12.136V-6.568A52.2 36.54 0 0 0 -104.4 -6.568V-12.136Z" fill="#B94A36" stroke="#9C2F22" stroke-width="2.5"/>
+    <ellipse cx="-156.6" cy="-12.136" rx="52.2" ry="36.54" fill="#E8745C" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M-191.4 -18.704V-13.136A34.8 24.36 0 0 0 -121.8 -13.136V-18.704Z" fill="#C48A22" stroke="#8A5A12" stroke-width="2.5"/>
+    <ellipse cx="-156.6" cy="-18.704" rx="34.8" ry="24.36" fill="#F6BC4B" stroke="#8A5A12" stroke-width="2.5"/>
   </g>
 </svg>

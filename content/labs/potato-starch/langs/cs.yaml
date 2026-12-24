@@ -1,28 +1,61 @@
 title: Škrob z brambory
-question: 🔮 Odhadni – Kdy uvidíš světlou vrstvu?
+question: 🔮 Odhadni – Co udělá kalná voda z brambory za 15 min?
 materials:
-  - item: 🧰 1 střední brambora
-  - item: 💧 100 ml studené vody
+  - item: 🥔 1 střední brambora
+  - item: 💧 200 ml studené vody
+    detail: 100 ml na jedno zalití
 tools:
-  - item: 🥣 Miska, jemné sítko, 🥄 lžíce
-  - item: 🧑 Struhadlo, 🕒 minutka
-  - item: 🥛 Odměrka a čirý plastový kelímek
-    detail: od 200 ml
+  - item: 🥅 Miska a jemné sítko
+    detail: sítko sedí na okraji
+  - item: 🧀 Struhadlo, 🥏 talíř a 🥄 lžíce
+  - item: 🥛 Čirý plastový kelímek
+    detail: od 200 ml
+  - item: 🫗 Odměrka, 🍽️ tác, 🕒 minutka a ✏️ tužka
 steps:
-  - 🧑 Dospělý omyje a najemno nastrouhá bramboru do misky.
-  - Odměř 100 ml vody a vmíchej ji. Přelij směs přes sítko do kelímku. Tipni, kde se ukáže světlá čára.
-  - ⏳ Spusť minutku. Z boku zkontroluj dno hned, za 5 a 15 min. Kelímkem nehýbej. Zapiš, zda vidíš světlou vrstvu.
-  - ✅ Vidíš vrstvu? Pomalu slij vodu do misky a prohlédni dno. Jinak počkej ještě 15 min.
-rows: [Čekání, Tip ano/ne, Vidím ano/ne]
+  - 🧑 Dospělý omyje a najemno nastrouhá bramboru na talíř. Polož sítko na misku. Lžící do něj dej kousky.
+  - Zalij je 100 ml vody. Přitlač je lžící 20×. Zvedni sítko, nech ho okapat a odlož.
+  - Do tabulky nakresli tři tipy. Zamíchej vodu v misce a hned ji přelij do kelímku na tácu.
+  - ⏳ Spusť minutku. Kresli, co vidíš teď, za 5 a za 15 min. Kelímkem nehýbej. ✅ Pak vodu pomalu slij. Neochutnávej!
+rows: [Čekání, Můj tip, Vidím]
 variants: [0 min, 5 min, 15 min]
-reason: Sítko zachytí kousky brambory, ale zrnka škrobu projdou. Škrob je těžší než stejně velký kousek vody, proto klesá ke dnu.
-help: U stolu strouhejte vy. Pomozte lít. Rozlité utřete. Bez ochutnávání.
+reason: Sítko zadrží kousky brambory, ale drobná zrnka škrobu projdou. Zrnko je těžší než stejně velká kapka vody, a proto klesá ke dnu. Vyšel ti tip? Co najdeš na dně hrnku s kakaem?
+help: Strouhejte vy a zůstaňte u stolu. Dítě mačká i lije samo. Rozlité hned utřete i z podlahy. Bez ochutnávání.
 challenges:
-  - Hlídej dno. Ohlas světlou čáru.
-  - Mezi kterými časy se vrstva ukázala?
-  - Tipni růst mezi 5 a 15 min. Kelímkem nehýbej.
+  child: Kdy vrstva vyrostla víc, do 5 min, nebo potom?
+  teen: Zalij kousky dalšími 100 ml. Tipni výšku nové vrstvy a porovnej.
+easier: Mladší pomocník tiskne lžící kousky v sítku a počítá do dvaceti.
+next: Škrob už máš. Co udělá hustá směs, když na ni ťukneš?
 how: 🛠️ Připrav bramborovou vodu
 why: 💡 Pochop usazování
-test: 🧪 Pozoruj dno kelímku
+test: 🧪 Kresli kelímek
 improve: 🚀 Prozkoumej vrstvu
 gap: Voda na propláchnutí
+construction:
+  - [
+      "Naplň sítko",
+      "🧑 Dospělý omyje bramboru a najemno ji nastrouhá na talíř. Polož sítko na misku. Lžící do něj přendej kousky. Drží sítko na okraji samo?",
+    ]
+  - ["Zalij kousky", "Odměř 100 ml studené vody. Pomalu ji lij doprostřed sítka. Jsou všechny kousky mokré?"]
+  - [
+      "Vymačkej vodu",
+      "Jednou rukou drž držadlo sítka. Druhou přitlač kousky zadní stranou lžíce. Udělej to 20× a počítej nahlas. Jakou barvu má voda pod sítkem?",
+    ]
+  - [
+      "Zvedni sítko",
+      "Zvedni sítko kousek nad misku. ⏳ Počkej, až přestane kapat. Pak ho i s kousky odlož na talíř. Do tabulky nakresli tři tipy.",
+    ]
+  - [
+      "Přelij vodu",
+      "Postav kelímek na tác. Zamíchej vodu v misce až ode dna. Hned vezmi misku oběma rukama a pomalu přelij vodu do kelímku.",
+    ]
+  - [
+      "Dívej se z boku",
+      "⏳ Hned spusť minutku. Skloň se ke kelímku a nakresli, co vidíš teď, za 5 min a za 15 min. Kelímkem nehýbej.",
+    ]
+  - [
+      "Slij vodu",
+      "Nakláněj kelímek nad miskou jen pomalu. Bílá vrstva má zůstat na dně. Přestaň, než začne téct s vodou. Sáhni prstem na dno. Jaké to je? Neochutnávej a umyj si ruce. Zbytky dej do koše.",
+    ]
+checks:
+  - [Po 15 min žádná vrstva, "Nech kelímek stát ještě 15 min. Pořád nic? Příště vodu v misce zamíchej až ode dna."]
+  - [Bílá teče ven s vodou, "Přestaň lít a postav kelímek. Počkej 15 min a pak ho nakláněj pomaleji."]

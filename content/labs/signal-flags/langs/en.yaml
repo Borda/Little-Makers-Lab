@@ -1,26 +1,52 @@
 title: Two-flag language
-question: 🔮 Predict – How many shapes can you send with one flag and with two?
+question: 🔮 Predict – Flags point forward or outward. How many shapes can two send?
 materials:
-  - item: 📄 Two 5 × 5 cm squares and a sheet
-  - item: 🟨 Tape
+  - item: 📄 3 sheets of A4 paper
+    detail: flags, key, friend
+  - item: ✏️ 2 unsharpened pencils
+    detail: 12 cm+ (or straws)
+  - item: 🟨 Paper tape
 tools:
-  - item: ✏️ 2 pencils of equal length and 🖍️ crayons
-  - item: ✂️ Scissors and 📏 ruler
+  - item: 🌈 Crayons
+    detail: orange, blue, red
+  - item: 📏 1 ruler
+  - item: ✂️ One pair of round-tipped scissors
 steps:
-  - 🧑 An adult cuts out two squares. Colour them as in the key and tape each to the far end of a pencil.
-  - At the table put the flags side by side as in the key. Each points forward (away from you) or outward (to the side). Your friend sits beside you.
-  - Pick a greeting. Send shapes in secret order, first with the left flag, then both. Skip shapes with no code.
-  - ✅ Your friend uses the key and draws each guess. Compare matches after each set. Stay in the same seats.
-rows: [Shape, 1 flag, 2 flags]
-variants: [Circle, Triangle, Square]
-reason: To each position of the left flag you add either position of the right flag, so two flags give 2 × 2 = 4 pairs. One flag gives only 2 positions.
-help: Help with scissors as needed. Use a clear table. Stop if your hands run out of room.
+  - Draw and cut out two 5 × 5 cm paper squares.
+  - Colour an orange and a blue flag. Tape each by its edge to the end of a pencil.
+  - Write guesses in the table. A flag points forward (away from you) or outward (away from the other flag). Count the positions of each alone, then the pairs. Draw each in the key with a new shape.
+  - ✅ Your friend beside you looks away. Set a pair and say “Ready”. They draw its shape from the key. How many are right?
+rows: [Flags, My guess, Number of shapes]
+variants: [Orange only, Blue only, Both flags]
+reason: Each orange position goes with two blue ones, so there are 2 × 2 = 4 pairs. Were you right? Copy your shapes into the boxes. 2 soups and 2 main dishes also make 4 lunches.
+help: Stay nearby while the child cuts. No friend around? Read the flags yourself.
 challenges:
-  - Send your first shape as a greeting.
-  - Which shape needs both flags?
-  - Guess matches for two shapes that differ in one flag.
+  child: Your friend moves to sit opposite. Send the shapes again. How far apart are the two numbers of shapes read?
+  teen: Give both flags a third position, slanted between the two. Guess the number of pairs, then add them to the key.
+easier: Send with the orange flag only. Forward is the sun, outward is the moon.
+next: How many outfits can shirts and trousers make?
+construction:
+  - [
+      "Cut out the squares",
+      "From a corner of the sheet measure 5 and 10 cm along the top edge and 5 cm down the left edge. Draw two squares side by side with the ruler. Hold the paper with one hand and cut along the lines with the other.",
+    ]
+  - [
+      "Tape on the flags",
+      "Add a red stripe to the orange square and leave a white dot on the blue one. Lay the edge of the square on the end of a pencil and tape it along its whole length. The other end of the pencil is the handle.",
+    ]
+  - [
+      "Draw the key",
+      "Lay the orange flag on the table on the left, the blue one on the right. Draw them in the key as coloured lines: forward upright, outward level. Add a shape. Then turn just one flag and make up another. Stop when you find no new pair.",
+    ]
+  - [
+      "Send a secret shape",
+      "Your friend beside you has the key and the third sheet, then looks away. You set a pair and say “Ready”. Your friend looks at the flags and draws the shape. The order of shapes is secret. At the end write on that sheet how many your friend got.",
+    ]
+checks:
+  - ["The paper swings on the pencil", "Tape down the whole edge."]
+  - ["The flags lie across each other", "Turn orange outward, away from blue."]
 how: 🛠️ Make a pair of flags
-test: 🧪 Send three secret shapes
+test: 🧪 Find every pair
 why: 💡 Understand flag positions
 improve: 🚀 Improve your code
-gap: Positions per flag
+gap: Side of a flag

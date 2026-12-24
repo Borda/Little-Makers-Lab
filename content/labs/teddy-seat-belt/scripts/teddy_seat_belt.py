@@ -156,8 +156,11 @@ def assemble() -> None:
     _belts(d, body, sides)
     fabric = material("Mint cushion", (0.13, 0.61, 0.43), (16, 16, 16), 0.055)
     length, width, height = d["cushion"]
+    front = evaluated_box_bounds(ends[1])[0][1]
     # Square the corners and pinch the two fabric panels together at their piping.
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=80, ring_count=64, location=(22, 0, height / 2))
+    bpy.ops.mesh.primitive_uv_sphere_add(
+        segments=80, ring_count=64, location=(front + d["start_gap"] + length / 2, 0, height / 2)
+    )
     pillow = bpy.context.object
     pillow.name = "Cushion"
     pillow.scale = (length / 2, width / 2, height / 2)

@@ -1,26 +1,28 @@
 title: Únava papíru
-question: 🔮 Odhadni – Po kolika přehybech uvidíš na každém papíru trhlinku?
+question: 🔮 Odhadni – Mapa se v ohybu časem natrhne. Kolik přehybů vydrží tři papíry?
 materials:
-  - item: 📄 1 kus kancelářského papíru
+  - item: 📄 1 list kancelářského papíru
   - item: 📄 1 list ze sešitu
-  - item: 📄 1 hladká stěna papírového sáčku
+  - item: 🛍️ 1 hladký kus papírového sáčku
+    detail: 15 × 5 cm
 tools:
   - item: 📏 Pravítko
   - item: ✏️ Tužka
   - item: ✂️ Nůžky se zaoblenou špičkou
 steps:
-  - 🧑 U stolu vystřihni z každého papíru proužek 12 × 2 cm podél delší hrany. Vyber papír na skládací dvířka.
-  - ↪️ Spoj krátké konce, přejeď rýhu prstem a rozevři. Počítej 1 přehyb.
-  - Střídej strany v téže rýze. Vždy stejně přitlač, rozevři a prohlédni rýhu.
-  - ✅ Při první trhlince v rýze zapiš počet. Bez trhlinky po 40 přehybech piš >40.
+  - ✂️ Posaď se ke stolu. Z každého papíru vystřihni podél delší hrany proužek 12 × 2 cm. Na jednu stranu nakresli tečku. Zapiš tipy.
+  - ↪️ Přelož konec na konec, tečka je uvnitř. Přejeď rýhu prstem tam a zpět. Počítej 1 přehyb.
+  - Otoč proužek. V téže rýze ho přehni a uhlaď, tečka je venku. Počítej 2. Strany střídej.
+  - ✅ Pokaždé proužek rozevři, lehce zatáhni za konce a prohlédni rýhu. U první trhlinky zapiš počet. Po 40 přehybech bez trhlinky skonči a piš >40.
 rows: [Papír, Můj tip, Přehyby]
 variants: [Kancelářský, Sešitový, Sáčkový]
-reason: Při přehybu se vlákna v rýze naruší, až papír praskne. Říká se tomu únava materiálu. Stejně se zlomí ohýbaný drátek.
-help: Dohlédněte na stříhání. Ať všechny proužky přehýbá stejný člověk.
+reason: Vlákna drží papír pohromadě. Přehýbání jejich spoje v rýze uvolňuje, takže rýha slábne, až praskne. Říká se tomu únava materiálu. Vyšel ti tip? Ohýbáním se zlomí i kancelářská sponka.
+help: Dohlédněte na stříhání. Když nůžky kloužou, proužek dostřihněte. Vše ať přehýbá jeden člověk.
 challenges:
-  - Dělej hlídače dvířek. Zvedni ruku, jakmile uvidíš trhlinku.
-  - Kolik otevření vydržela tvá dvířka do první trhlinky?
-  - Tipni počet pro stejný proužek napříč listem. Přehýbej stejně, nejvýš 40×.
+  child: O kolik přehybů se liší nejvyšší a nejnižší počet? Vyber papír na skládací dvířka.
+  teen: Vystřihni ze stejného listu proužek podél kratší hrany. Jak se počet změní? Tipni a přehýbej stejně.
+easier: Nech si proužek ustřihnout. Hlídej rýhu a u první trhlinky zvedni ruku.
+next: Rýha slábla přehýbáním. Teď urči, kde se natrhne fólie.
 how: 🛠️ Ohýbej proužky
 why: 💡 Pochop trhlinku
 test: 🧪 Zapiš počet přehybů

@@ -1,46 +1,71 @@
 title: Paper shock absorber
-question: 🔮 Predict – Which drop leaves the card lowest once the block stops moving?
+question: 🔮 Predict – How far will the card sink when you drop a block on it?
 materials:
-  - item: 📄 3 strips cut from A4 paper
-    detail: each 6 × 16 cm
+  - item: 📄 Sheet of A4 paper
+    detail: for 4 strips 6 × 16 cm
   - item: 📦 Card 7 × 6 cm
   - item: 🟨 Masking tape
+    detail: 6 pieces, 8 cm each
 tools:
   - item: 🧱 Light wooden block
     detail: about 3 cm on a side
   - item: 📏 Ruler
+  - item: ✂️ Scissors
+  - item: ✏️ Pencil
 steps:
-  - 🧑 Fold 3 concertinas in 2 cm steps. Each has 3 peaks and 2 flat feet.
-  - Each time, tape down a fresh concertina with feet 6 cm apart. Set the card on top and measure its height. Pick a fold to watch on impact.
-  - Guess the final heights. Set the block down or drop it from 3 or 6 cm between the card and the underside of the block.
-  - ✅ Once the block stops moving, record the card’s height above the table in mm. Remove the block, card and tape. Stop if the block misses.
-rows: [Drop (cm), Guess (mm), Final height (mm)]
-variants: ["0", "3", "6"]
-reason: On impact the block can squash the folds as it comes to a stop. Paper packing inside a parcel can crush in a similar way.
-help: Cut the pieces. Test in the middle of the table and keep fingers clear of the block's path.
+  - Cut out the strips and fold 3 concertinas. Each has 3 peaks and 2 feet.
+  - Tape one down with its feet 6 cm apart. Lay the card on it and measure its height.
+  - Guess the height after landing. First set the block down. Next drop it 5 cm above the table, then 8 cm.
+  - ✅ Leave the block there and note the card’s height in mm. How do the folds look? Then clear it all away and tape down a new concertina. If the block misses, stop and straighten the card.
+rows: [Block, Guess (mm), Card height (mm)]
+variants: ["set down", "from 5 cm", "from 8 cm"]
+reason: The block bends the folds, so it takes longer to stop. It lands more gently than on a hard table. Was your guess close? Crumpled paper protects parcels the same way.
+help: Cut out the card. Check that the block is light. Keep fingers clear of its path. Test mid-table.
+easier: A younger helper counts down from three and shows where the block landed.
+next: Paper stopped the block. What will stop Teddy?
 challenges:
-  - When the block stops, show whether your fold still has a peak.
-  - How many mm lower is the card after a 6 cm drop than when the block is set down?
-  - Guess card height with a fresh thicker-paper spring. Drop the same block as before.
+  child: How many mm apart are the card heights after setting down and after 8 cm?
+  teen: Fold two concertinas from more paper and nest them. Guess the height and drop the block from 8 cm.
 how: 🛠️ Fold the concertina
 why: 💡 Look at the folds
-test: 🧪 Measure the final height
+test: 🧪 Measure after landing
 improve: 🚀 Improve the cushion
 gap: Width of one panel
 construction:
   - [
-      "Divide into eight panels",
-      "🧑 An adult cuts three 6 × 16 cm strips and a 7 × 6 cm card. Measure along the long edge of each strip in 2 cm steps. You should get eight equal panels.",
+      "Cut out the strips",
+      "Lay the A4 sheet with a long side towards you. Use a ruler to draw four strips, 6 cm wide and 16 cm long. Cut them out. You will use three. Keep the fourth as a spare.",
+    ]
+  - [
+      "Fold the strip in half three times",
+      "Fold the strip so that its short edges meet. Fold it in half the same way twice more. Run a finger along every fold. Open the strip. You can see eight panels, each 2 cm wide.",
     ]
   - [
       "Fold three peaks",
-      "Leave the first panel flat. Lift the second, then fold the third back down to the table. Alternate the folds until you see three peaks and two flat feet pointing outwards.",
+      "Leave both end panels flat on the table. Call them feet. Turn the folds between them up and down in turn. From the side you will see three points. Fold the other two strips the same way.",
     ]
   - [
-      "Tape down the feet",
-      "Space the inside edges of the feet 6 cm apart. Lay tape across each foot so both ends stick to the table. Leave the sloping panels free to move.",
+      "Tape down both feet",
+      "Slide the feet until there is 6 cm between them. Stick tape across each one so that both its ends hold to the table. Leave the sloping panels free.",
     ]
   - [
-      "Balance the card",
-      "Rest the card loosely on all three peaks with its 7 cm side running from foot to foot. Centre the card and measure from the table to its top surface.",
+      "Lay the card on top",
+      "Lay the card on all three peaks. Its longer side, 7 cm, runs from foot to foot. Do not stick the card down. Move it to the middle.",
+    ]
+  - [
+      "Measure the height",
+      "Stand the ruler with its zero on the table, right beside the card. Bend down until your eyes are level with the card. Read how many mm it is from the table to the top of the card.",
+    ]
+  - [
+      "Let the block go",
+      "Hold the ruler with one hand. With the other, lift the block above the middle of the card. Its underside is 5 cm above the table, next time 8 cm. Keep your fingers clear of its path and let go. Do not throw it. After measuring, take away the block, the card and the squashed concertina with its tape.",
+    ]
+checks:
+  - [
+      "The card slopes",
+      "One peak is low. Take off the card, run a finger along the folds and bring the peaks to the same height.",
+    ]
+  - [
+      "The block fell off",
+      "Do not write this drop down. Straighten the card. Swap a squashed concertina for the spare and hold the block above the middle.",
     ]

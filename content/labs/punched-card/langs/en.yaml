@@ -1,44 +1,50 @@
 title: Punched card
-question: 🔮 Predict – Which windows will light up as you slide the card?
+question: 🔮 Predict – What will happen to a secret hole code if you turn the card over?
 materials:
-  - item: 📦 Opaque cardstock
-    detail: 9 × 15 cm and 13 × 3 cm
+  - item: 📄 Opaque cardstock
+    detail: for a 9 × 15 cm card and an 11 × 3 cm reader
     alternative: cereal box
+  - item: 📄 Paper for the code
 tools:
   - item: 📏 Ruler and pencil
+  - item: ✂️ Scissors
   - item: 🔪 Knife and mat for an adult
 steps:
-  - 📏 Mark a 3 × 3 grid around the card centre, spaced 3 cm apart. Mark only the middle row on the reader.
-  - 🧑 Show an adult which holes to cut. The adult cuts them. Fold the reader’s ends loosely around the card.
-  - "Predict the pattern. Align row 1 and face a bright wall. Write 1 (light) or 0 (dark) from the left. Choose a row for a secret message."
-  - ✅ Slide the card to read rows 2 and 3. Keep the reader facing the same way.
-rows: [Position, My guess, I see]
+  - 📏 Cut out the card and reader. Draw 3 × 3 cm cells.
+  - Shade squares in the cells for holes. 🧑 An adult cuts them. Fold the reader’s ends behind the card.
+  - Hold the card, lines facing you, against a bright wall, never the sun. Read the rows from the top. On paper, from the left, write 1 for light, 0 for solid card.
+  - ✅ Write your guess for the turned card in the table. Pull it out, turn it like a book page, slide it in and read rows 1, 2 and 3.
+rows: [Card turned over, My guess, I see]
 variants: [Row 1, Row 2, Row 3]
-reason: A hole lets light through, so the window glows and you write 1. Solid card blocks the light, so you write 0. Old computers read data from holes in punched cards in a similar way.
-help: Cut 1 cm squares on a mat. Put the knife away immediately.
+reason: A hole lets light through, so you write 1. Solid card stops it, so you write 0. Turning swaps left and right, so you read each row backwards. Did you guess it? Turn your palm over, your thumb swaps too. Old counting machines read holes.
+help: Cut the 1 × 1 cm squares on a mat. Put the knife away at once. Never point the card at the sun.
+easier: A younger helper calls out “bright” or “not bright” for each window.
+next: You can read holes. Now draw a picture from numbers!
 challenges:
-  - "Say ‘one’ for a bright window and ‘zero’ otherwise. Ask a reader to copy the signal."
-  - "How many ones are in the brightest row?"
-  - "Predict how many code positions change if you cover one hole. Match the same rows in the same light."
+  child: "Compare paper and table. How many digits changed in each row?"
+  teen: "Turn the card’s lines to you, then turn it upside down. Guess and read all rows."
 how: 🛠️ Build a reader
 why: 💡 Understand the light code
-test: 🧪 Read three rows
+test: 🧪 Read the card turned over
 improve: 🚀 Improve the code
-gap: Spacing between centres
+gap: One cell
 construction:
   - [
-      "Draw the grid",
-      "Leave 3 cm clear at the top and bottom of the 9 × 15 cm card. Draw nine 3 × 3 cm cells between them. Centre a row of three matching cells on the 13 × 3 cm strip.",
+      "Draw the cells",
+      "Draw and cut out a 9 × 15 cm card and an 11 × 3 cm reader. Leave 3 cm at the card’s top and bottom and 1 cm at both ends of the reader. Between them draw 3 × 3 cm cells, nine on the card, three on the reader.",
     ]
   - [
-      "Mark the white squares",
-      "🧑 Centre a 1 × 1 cm square in each cell shown in white. An adult cuts five holes in the card and three in the strip on a mat, then puts the knife away.",
+      "Choose your code",
+      "A 1 × 1 cm square goes in the middle of a cell. Shade three on the reader. On the card shade one or two in each row, in row 3 at exactly one edge. 🧑 An adult cuts out the squares and puts the knife away.",
     ]
   - [
-      "Fold both ends back",
-      "Lay the strip across the middle row. Match the centre holes. Fold both ends behind the card, leaving about 1 mm of space at each edge so the card can slide.",
+      "Fold the reader",
+      "Lay the card with its lines up. Lay the reader across the middle row, also lines up. Match the lines. Fold both ends of the reader behind the card, clear of the holes. Leave a 1 mm gap at the edges so the card can slide.",
     ]
   - [
-      "Check the slide",
-      "Hold the reader by its folds. Slide the card down to line up the top row. Can you see both outer holes fully against a bright wall? Loosen the folds if the card sticks.",
+      "Try the slide",
+      "Hold the reader’s fold and the card’s edge. Slide the card down to row 1, at the top. Stop when a window shows a whole hole. Do the same at every row, also when turned over.",
     ]
+checks:
+  - ["The card catches and bends", "Fold the reader 1 mm wider."]
+  - ["A window shows only part of a hole", "Slide the card until the hole is whole."]

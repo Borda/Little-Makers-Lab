@@ -1,43 +1,48 @@
 title: Tlak vzduchu na mapě
-question: 🔮 Odhadni – Na které mapce bude tlak směrem do středu stoupat?
+question: 🔮 Odhadni – Čísla udávají tlak vzduchu. Na které mapce do středu poroste?
 materials:
-  - item: 📄 1 papírový čtverec
-    detail: asi 3 × 3 cm
+  - item: 📄 Šablona se 3 mapkami
+  - item: 📄 Papír A4
+    detail: na 3 čtverce 5 × 5 cm a mapku D
 tools:
-  - item: ✏️ 1 tužka
-    alternative: pastelka
+  - item: 📏 Pravítko, ✏️ tužka
+  - item: ✂️ Nůžky
 steps:
-  - Tipni si, zda tlak směrem do středu roste, nebo klesá.
-  - ↪️ Přehni papírový čtverec po úhlopříčce. Špička trojúhelníku bude ukazovátko.
-  - Jako průvodce zvol, odkud začneš. Špičkou sleduj čáry od vnější dovnitř. Čti čísla v hPa. Stoupají, nebo klesají?
-  - ✅ Zapiš směr změny tlaku. Postup zopakuj na všech mapkách a porovnej s tipem.
-rows: [Mapka, Můj tip, Tlak]
+  - Narýsuj a vystřihni 3 čtverce 5 × 5 cm. Každý přelož roh na roh. Roh naproti přehybu je špička.
+  - 🧑 Dospělý otočí šablonu na šířku a mapky zakryje trojúhelníky, špičkou těsně pod horní číslo.
+  - U každé mapky tipni, zda tlak do středu roste, nebo klesá. Zapiš tipy do tabulky.
+  - Na mapce A stahuj trojúhelník dolů a čti druhé a třetí číslo. ✅ Zapiš roste, nebo klesá. Pak B a C.
+rows: [Mapka, Můj tip, Tlak do středu]
 variants: [A, B, C]
-reason: Izobara spojuje místa se stejným tlakem. Když tlak ke středu roste, je tam tlaková výše, kde vzduch klesá a bývá jasno. Když klesá, je tam tlaková níže, kde vzduch stoupá a tvoří se mraky.
-help: U stolu ukažte dítěti vnější čáru na mapce A. Nechte ho samostatně najít další dvě.
+reason: Čára (izobara) spojuje místa se stejným tlakem. Ve výši tlak do středu roste, vzduch klesá, mraků ubývá a bývá jasno. V níži tlak do středu klesá, vzduch stoupá, chladne a tvoří mraky. Rozhoduje okolí, ne velké číslo. Vyšel ti tip? Najdi čáry na mapě počasí.
+help: Čísla v hPa zakryjte dřív, než je dítě uvidí. Všechna začínají 10, stačí porovnat poslední dvě číslice.
 challenges:
-  - Objeď čáru a ohlas její číslo.
-  - O kolik hPa se liší krajní čáry v A?
-  - V A tipni pořadí při cestě do středu z jiné strany. Ověř ho.
-how: 🛠️ Slož papírové ukazovátko
+  child: Odečti vnitřní číslo od vnějšího na A a na C. O kolik se výsledky liší?
+  teen: Nakresli mapku D, vnější číslo 1016, další po 4 hPa. Vnitřní čísla zakryj. Uhodne kamarád, zda je to výše?
+easier: Mladší dítě stahuje trojúhelník a ukazuje na číslo, které se objeví.
+next: Výši i níži už najdeš. Vyhraje tvoje předpověď?
+how: 🛠️ Zakryj čísla na mapkách
 why: 💡 Pochop tlakové mapy
 test: 🧪 Porovnej tři mapky
 improve: 🚀 Vylepši čtení mapy
 gap: Mapky tlaku vzduchu
 construction:
   - [
-      "Připrav čtverec",
-      "Polož před sebe papírový čtverec asi 3 × 3 cm. Zkus na něj přiložit tužku podél jedné strany. Otoč čtverec o čtvrt otáčky. Jsou strany stejně dlouhé?",
+      "Vystřihni tři čtverce",
+      "Polož papír A4 na šířku. Podél horního okraje narýsuj tři čtverce vedle sebe. Každá strana měří 5 cm. Papír přidržuj a čtverce vystřihni. Zbytek si nech na mapku D.",
     ]
   - [
-      "Spoj protější rohy",
-      "Nech dolní pravý roh na stole. Zvedni levý horní roh a polož ho přesně na ten pravý dolní. Podrž oba rohy u sebe, aby ti papír neujel.",
+      "Přelož je na trojúhelníky",
+      "Otoč čtverec jedním rohem směrem k tobě. Dolní roh přelož přesně na horní. Prstem uhlaď přehyb od jednoho konce k druhému. Stejně slož další dva čtverce. Roh naproti přehybu je špička.",
     ]
   - [
-      "Uhlaď přehyb",
-      "Srovnej okraje obou vrstev. Prstem přejeď po šikmém přehybu od jednoho konce k druhému. Vyber si jeden z jeho ostrých konců jako špičku.",
+      "Nech čísla zakrýt",
+      "Dívej se zatím jinam. 🧑 Dospělý otočí šablonu tak, aby písmeno A bylo vlevo nahoře. Na každou mapku položí trojúhelník. Špička leží těsně pod horním číslem, přehyb dole. Vidíš na každé mapce jen jedno číslo?",
     ]
   - [
-      "Přilož ukazovátko",
-      "Chyť trojúhelník za široký konec. Polož špičku na vnější čáru mapky A ze strany, kde nejsou čísla. Vidíš současně špičku, čáru i její číslo?",
+      "Odkryj číslo po čísle",
+      "Nejdřív zapiš všechny tři tipy. Na mapce A stahuj trojúhelník dolů, dokud se neukáže druhé číslo. Porovnej poslední dvě číslice obou čísel. Pak ho stáhni ještě níž a přečti třetí číslo. Stejně projdi mapky B a C. Mapku D kresli stejně velkou jako A.",
     ]
+craft_link: Šablona
+craft_title: Tři mapky tlaku
+craft_hint: Šablonu nestříhej, jen ji otoč na šířku. Dospělý zakryje na každé mapce dvě vnitřní čísla dřív, než se podíváš.

@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336">
-  <title>Paper motor circuit with a card that swaps the two leads</title>
-  <rect data-map="hide" x="0" y="0" width="640" height="336" rx="18" fill="#b9d1cf"/>
-  <path data-map="hide" d="M75 54H609L588 291H49Z" fill="#8bacaa"/>
-  <path d="M69 45H602L581 283H44Z" fill="#fcf1da" stroke="#293b46" stroke-width="2.5"/>
-  <g fill="none" stroke="#263b49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M195 225V251H215M255 225V251H232M195 125V107L209 91M255 125V107L242 91"/>
-    <path d="M215 236V266M232 241V261"/>
-  </g>
-  <path d="M170 263H184M177 256V270M266 263H280" stroke="#263b49" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="225" cy="85" r="32" fill="#b9d7db" stroke="#263b49" stroke-width="4"/>
-  <path d="M207 89A19 19 0 0 1 240 74L244 82M235 79L244 82L245 72" fill="none" stroke="#31587c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M207 94H243" fill="none" stroke="#7ea8ad" stroke-width="2"/>
-  <rect x="176" y="129" width="104" height="100" rx="5" fill="#c69e64"/>
-  <rect x="173" y="125" width="104" height="100" rx="4" fill="#f3c779" stroke="#60492b" stroke-width="2"/>
-  <rect x="369" y="129" width="104" height="100" rx="5" fill="#c69e64"/>
-  <rect x="366" y="125" width="104" height="100" rx="4" fill="#f3c779" stroke="#60492b" stroke-width="2"/>
-  <path d="M195 125V225M448 125L388 225" fill="none" stroke="#ab372c" stroke-width="6"/>
-  <path d="M255 125V225M388 125L448 225" fill="none" stroke="#263b49" stroke-width="6"/>
-  <path d="M428 158L407 193" fill="none" stroke="#fff1d2" stroke-width="14" stroke-linecap="butt"/>
-  <path d="M428 158L407 193" fill="none" stroke="#ab372c" stroke-width="6" stroke-linecap="butt"/>
-  <path d="M300 176H341M333 168L341 176L333 184M307 168L300 176L307 184" fill="none" stroke="#31587c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#263b49">
-    <text x="220" y="188" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">A</text>
-    <text x="449" y="188" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">B</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" stroke-linecap="round" stroke-linejoin="round">
+  <title>A paper motor circuit with a card of straight leads in place and a card of crossed leads beside it</title>
+  <rect data-map="hide" x="0" y="0" width="400" height="210" rx="10" fill="#B9D1CF"/>
+  <rect x="70.4" y="14.1" width="266.4" height="189" rx="2" fill="#C3CDD2"/>
+  <rect x="66.8" y="10.5" width="266.4" height="189" rx="2" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M124.4 69V52.98M160.4 69V52.98" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <path d="M124.4 141V164.4M160.4 141V164.4" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <circle cx="142.4" cy="41.1" r="21.6" fill="#CDE6EC" stroke="#153449" stroke-width="2.52"/>
+  <path d="M133.328 50.172V32.028L142.4 44.34L151.472 32.028V50.172" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <path d="M124.4 164.4H128.9M160.4 164.4H153.56" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <rect x="128.72" y="161.34" width="2.88" height="6.12" rx="0" fill="#C9D3D8" stroke="#153449" stroke-width="1.512"/>
+  <rect x="131.6" y="157.56" width="21.96" height="13.68" rx="1.44" fill="#E9B44C" stroke="#153449" stroke-width="1.764"/>
+  <path d="M119 182.4H129.8M124.4 177V187.8" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <path d="M155 182.4H165.8" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <rect x="106.4" y="69" width="72" height="72" rx="1.5" fill="#FFD36B" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M124.4 69V141" fill="none" stroke="#C0392B" stroke-width="2.52"/>
+  <path d="M160.4 69V141" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <path d="M136.1 114L142.4 96L148.7 114M138.8 107.25H146" fill="none" stroke="#153449" stroke-width="2.016"/>
+  <rect x="221.6" y="69" width="72" height="72" rx="1.5" fill="#FFD36B" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M239.6 69L254 97.8M261.2 112.2L275.6 141" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <path d="M239.6 141L275.6 69" fill="none" stroke="#C0392B" stroke-width="2.52"/>
+  <path d="M276.5 96V114M276.5 96h4.5q5.4 0 5.4 4.5q0 4.5 -5.4 4.5h-4.5M276.5 105h5.4q5.4 0 5.4 4.5q0 4.5 -5.4 4.5h-5.4" fill="none" stroke="#153449" stroke-width="2.016"/>
+  <g data-role="dimension">
+    <path d="M221.6 154L293.6 154M221.6 148L221.6 160M293.6 148L293.6 160" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="257.6" y="185" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
   </g>
 </svg>

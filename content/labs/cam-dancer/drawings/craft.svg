@@ -1,26 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215">
-  <g stroke-width=".45" stroke-linejoin="round">
-    <circle cx="42" cy="40" r="30" fill="none" stroke="#153449"/>
-    <path d="M40 40h4m-2 -2v4" fill="none" stroke="#153449" />
-    <text x="42" y="24" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">A</text>
-    <circle cx="126" cy="40" r="30" fill="none" stroke="#153449"/>
-    <path d="M114 40h4m-2 -2v4" fill="none" stroke="#153449" />
-    <text x="126" y="24" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">B</text>
-    <path d="M126 37v6" fill="none" stroke="#236baa" />
-    <text x="126" y="55" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">10 mm</text>
-    <text x="42" y="55" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">Ø 60 mm</text>
-    <ellipse cx="46" cy="111" rx="35" ry="25" fill="none" stroke="#153449"/>
-    <path d="M44 111h4m-2 -2v4" fill="none" stroke="#153449" />
-    <text x="46" y="100" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">C</text>
-    <text x="46" y="126" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">70 × 50 mm</text>
-    <rect x="111" y="96" width="30" height="30" fill="none" stroke="#153449"/>
-    <path d="M124 111h4m-2 -2v4" fill="none" stroke="#153449" />
-    <text x="126" y="137" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">30 mm</text>
-    <rect x="101" y="154" width="50" height="50" fill="none" stroke="#153449"/>
-    <text x="126" y="181" text-anchor="middle" fill="#236baa" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">5 × 5 cm</text>
-    <rect x="15" y="159" width="50" height="10" fill="none" stroke="#153449"/>
-    <text x="40" y="181" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">50 mm</text>
-    <path d="M15 196h30m-30 -3v6m30 -6v6" fill="none" stroke="#153449" />
-    <text x="30" y="206" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="5" font-weight="bold">30 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three cams, the square, the crank and the dancer at full size</title>
+  <ellipse cx="41" cy="37" rx="35" ry="35" fill="#7DBBDD" stroke="#153449" stroke-width="0.6"/>
+  <circle cx="41" cy="37" r="4.2" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
+  <ellipse cx="128" cy="37" rx="35" ry="35" fill="#7DBBDD" stroke="#153449" stroke-width="0.6"/>
+  <circle cx="118" cy="37" r="4.2" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
+  <ellipse cx="45" cy="104" rx="40" ry="25" fill="#7DBBDD" stroke="#153449" stroke-width="0.6"/>
+  <circle cx="45" cy="104" r="4.2" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
+  <rect x="8" y="143" width="40" height="40" rx="0" fill="#FAC151" stroke="#153449" stroke-width="0.6"/>
+  <rect x="60" y="140" width="20" height="60" rx="0" fill="#52B9AB" stroke="#153449" stroke-width="0.6"/>
+  <circle cx="70" cy="190" r="4.2" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
+  <path d="M39 37h4M41 35v4" fill="none" stroke="#153449" stroke-width="0.4"/>
+  <path d="M116 37h4M118 35v4" fill="none" stroke="#153449" stroke-width="0.4"/>
+  <path d="M43 104h4M45 102v4" fill="none" stroke="#153449" stroke-width="0.4"/>
+  <path d="M68 190h4M70 188v4" fill="none" stroke="#153449" stroke-width="0.4"/>
+  <text data-role="part" x="41" y="24" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="8">A</text>
+  <text data-role="part" x="128" y="24" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="8">B</text>
+  <text data-role="part" x="45" y="94" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="8">C</text>
+  <path d="M26 163h4M28 161v4" fill="none" stroke="#153449" stroke-width="0.4"/>
+  <path d="M131.5 153.2C131.4 152.2 134.1 151.1 134.8 150.0C135.4 148.9 136.0 146.8 136.0 145.5C136.0 144.2 135.4 142.1 134.8 141.0C134.1 139.9 132.6 138.3 131.5 137.7C130.4 137.1 128.3 136.5 127.0 136.5C125.7 136.5 123.6 137.1 122.5 137.7C121.4 138.3 119.9 139.9 119.2 141.0C118.6 142.1 118.0 144.2 118.0 145.5C118.0 146.8 118.6 148.9 119.2 150.0C119.9 151.1 122.6 152.2 122.5 153.2C122.4 154.2 119.9 157.2 118.4 157.0C116.9 156.8 113.7 154.1 112.0 151.8C110.4 149.5 108.5 142.4 106.9 140.9C105.2 139.3 101.0 138.7 100.5 140.9C100.1 143.0 101.4 152.0 103.4 155.8C105.5 159.7 112.9 164.9 114.9 167.9C117.0 170.9 118.3 174.4 117.8 177.1C117.3 179.8 114.0 184.7 111.5 186.9C108.9 189.1 101.8 190.8 100.0 192.6C98.2 194.4 98.1 198.3 98.8 199.5C99.6 200.8 102.1 202.0 105.2 201.2C108.2 200.5 117.0 195.7 120.1 194.3C123.2 193.0 125.3 191.3 127.0 191.5C128.7 191.6 131.5 193.4 132.2 195.5C132.8 197.6 130.1 204.2 131.6 205.8C133.1 207.5 141.0 209.5 142.5 207.0C144.1 204.5 143.4 192.9 142.5 188.6C141.6 184.3 136.7 180.1 136.2 177.1C135.7 174.1 137.0 170.9 139.1 167.9C141.1 164.9 148.5 159.7 150.6 155.8C152.6 152.0 153.9 143.0 153.4 140.9C153.0 138.7 148.8 139.3 147.1 140.9C145.5 142.4 143.6 149.5 141.9 151.8C140.3 154.1 137.1 156.8 135.6 157.0C134.1 157.2 131.6 154.2 131.5 153.2Z" fill="#F9B9AC" stroke="#153449" stroke-width="0.6"/>
+  <g data-role="dimension">
+    <path d="M104 80H154V130H104Z" fill="none" stroke="#1C62A4" stroke-width="0.6"/>
+    <text data-role="measure" x="129" y="107" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 × 5 cm</text>
   </g>
 </svg>

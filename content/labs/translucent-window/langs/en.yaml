@@ -4,27 +4,28 @@ materials:
   - item: 📦 16 × 12 cm cardboard
     alternative: cereal box
   - item: 📄 12 × 8 cm baking paper
-    detail: 3 sheets
+    detail: 2 sheets
   - item: 📄 12 × 10 cm white card
   - item: 🟨 Sticky tape
 tools:
-  - item: 📚 2 books up to 2 cm thick
-  - item: ✂️ Scissors for an adult
-  - item: 📏 Ruler
-  - item: ✏️ Dark marker
+  - item: 📚 2 books about 2 cm thick
+  - item: ✂️ Scissors
+  - item: 📏 Ruler, at least 15 cm
+  - item: 🖊️ Dark marker
 steps:
-  - 🧑 Mark a 10 × 6 cm opening in the centre. An adult cuts it out. Tape baking paper on the back.
-  - Choose a dot or stripes for your viewer to spot. Draw a big dot and three thin stripes. Tape the picture and frame upright to the books.
-  - Write your guesses. At a well-lit table, slide the picture up to the window, then back to 4 and 12 cm.
-  - ✅ Write down which details you can still see. Keep your head, frame and light still.
+  - Mark a 10 × 6 cm opening in the middle. 🧑 An adult cuts it out.
+  - Tape baking paper on the back. Draw a dot and three thin stripes on the white card.
+  - Tape the frame and picture upright to the books. Draw your guesses. In a bright place, slide the picture up to the paper. Look from the front.
+  - ✅ Slide the picture back to 4 cm, then 12 cm. Draw what you see. Move only the picture, not your head.
 rows: [Gap, My guess, What I see]
 variants: [0 cm, 4 cm, 12 cm]
-reason: Each spot on the paper gathers light from a patch of the picture. The farther the picture, the bigger the patch that blends. That is why frosted glass shows only a hand pressed on it.
-help: Cut out the opening. Stop if the frame or picture falls over.
+reason: Each spot of paper collects light from a patch of the picture. The farther the picture, the bigger the patch, so stripes blur. Was your guess right? Try a hand on frosted glass, then farther away.
+help: Cut out the opening. Use daylight, not direct sun. Stop if a part falls over.
 challenges:
-  - Hide your stripes from a viewer.
-  - Count clear stripes at each gap.
-  - Guess where a stripe vanishes. Slide and measure.
+  child: Move the picture 1 cm at a time. Where do the stripes blur?
+  teen: Add the second paper or thicken the stripes. Guess where they blur now.
+easier: A younger child presses a hand on the back of the window and slowly moves it away.
+next: Paper sent light everywhere. A ruler keeps it inside.
 how: 🛠️ Build the window
 why: 💡 Understand the blur
 test: 🧪 Compare the details
@@ -33,17 +34,32 @@ gap: Gap behind the window
 construction:
   - [
       "Mark the opening",
-      "🧑 Lay the 16 × 12 cm card with a long edge at the bottom. Leave a 3 cm border all round. Check the opening is 10 × 6 cm. An adult cuts it out.",
+      "Cut the cardboard, baking paper and white card to the sizes in the list. Lay the cardboard with a long edge at the bottom. Measure a 3 cm border on every side. Draw a 10 × 6 cm opening.",
     ]
   - [
-      "Cover the back",
-      "Lay the frame face down. Centre the 12 × 8 cm baking paper over the opening with 1 cm to spare all round. Smooth it flat and tape both sides outside the opening.",
+      "Have the opening cut out",
+      "🧑 An adult cuts out the opening along the line. The border around it stays in one piece. Now you have a frame.",
     ]
   - [
-      "Stand the frame up",
-      "Stand the frame with its front against a closed book’s spine. Bend tape from the frame onto the cover. Draw a dot and three thin stripes on the white card 6 cm above its base.",
+      "Cover the opening from behind",
+      "Lay the 12 × 8 cm baking paper over the opening. It overlaps by 1 cm on every side. Smooth it flat and tape it on the left and right. Keep the tape out of the opening.",
     ]
   - [
-      "Keep the gap clear",
-      "Tape the back of the picture to the other book in the same way. Keep both books outside the gap. Slide the picture up to the paper. Can you see all the marks? Stop if either tips.",
+      "Draw the picture",
+      "Lay the 12 × 10 cm white card with a long edge at the bottom. Draw a dot 2 cm wide at a height of 6 cm. Next to it, draw three thin stripes 1 cm apart.",
     ]
+  - [
+      "Tape the frame to a book",
+      "The baking paper is at the back. Rest the front of the frame against the spine of a closed book. Fold two pieces of tape from the frame onto the cover and press them down.",
+    ]
+  - [
+      "Tape the picture to a book",
+      "Rest the blank back of the picture against the spine of the other book. Tape it with two pieces of tape. The dot and stripes face away from the book.",
+    ]
+  - [
+      "Slide the picture up to the paper",
+      "Lay the ruler beside the picture with zero at the frame. Slide the book with the picture right up to the paper. Can you see the dot and stripes from the front? If anything falls, stop and tape it again.",
+    ]
+checks:
+  - [The picture leans away from the book, Press it to the spine and add new tape.]
+  - [The paper is wavy and loose, Smooth it flat and tape it on both sides.]

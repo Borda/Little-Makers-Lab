@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: intestinal-folds
 views:
-  preview: { position: [8, -38, 22], target: [0, 0, 1.6], scale: 30, size: [1440, 720] }
-  lab: { position: [4, -42, 18], target: [0, 0, 1.5], scale: 31, size: [1440, 650] }
+  preview: { position: [1, -30, 30], target: [1, 0, 1.6], scale: 27, size: [1440, 720] }
+  lab: { position: [1, -30, 30], target: [1, 0, 1.6], scale: 27, size: [1440, 650] }
 minutes: 25
 age: 7–12
+next: paper-lungs
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 12 cm
+caption: 5 cm
 comparison: drawings/pleats.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

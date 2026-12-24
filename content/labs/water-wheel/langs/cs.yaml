@@ -1,66 +1,82 @@
 title: Vodní kolo
-question: 🔮 Odhadni – Změní kolo směr, když liješ na druhou stranu?
+question: 🔮 Odhadni – Kam se kolo roztočí, když liješ vlevo, na střed a vpravo?
 materials:
-  - item: 🧢 Korek 4 × 2,4 cm, ⬜ pružný plast
-  - item: 🪵 Špejle 21 cm, 🥤 2 brčka po 3 cm
-  - item: 🥣 2 plastové dózy 6 × 5 × 7,5 cm
-  - item: 🟫 Prkénko 22 × 23 cm, 🟨 páska
+  - item: 🍾 Korek 40 × 24 mm, 🪵 špejle 23 cm
+  - item: 🔳 Tenký plast 15 × 10 cm, 🥤 2 brčka 3 cm
+  - item: 🗃️ 2 plastové dózy 60 × 50 × 75 mm
+  - item: 🟫 Prkénko 22 × 23 cm, 🟨 páska, 🧽 hadřík
 tools:
-  - item: 🍽️ Plastová miska 20 × 9 × 3,2 cm
-  - item: 🥛 Odměrka, 📏 pravítko, ✏️ fix
-  - item: ✂️ Nůžky, 🔪 nůž pro dospělého
-  - item: 💧 Voda, 🧽 hadřík
+  - item: 🥣 Plastová miska 200 × 90 × 32 mm
+  - item: 🫗 Odměrka, 💧 voda, 📏 pravítko
+  - item: ✂️ Nůžky, 🖊️ fix, 📄 šablona
+  - item: 🔪 Nůž a 🪛 šídlo pro dospělého
 steps:
-  - 🧑 Dospělý vyřízne 4 lopatky 3 × 3 cm a 4 drážky podél korku. Středem korku prostrčí osu.
-  - Označ lopatku. Na prkénko postav dózy, usaď kolo, vsuň misku a přilep střechu na jednu dózu podle obrázků.
-  - Otoč kolo do ×, značku nahoru vpravo (start). Lij 100 ml z výšky 5 cm nad osou a 2 cm vlevo.
-  - Stejně rychle lij po 100 ml na střed a 2 cm vpravo. Před každým litím vrať značku na start. Zapiš první pohyb šipkou nebo 0. Vylij misku a mlýnek osuš.
-rows: [Kam liješ, Tip, První pohyb]
-variants: [Vlevo, Nad osu, Vpravo]
-reason: Proud tlačí lopatku dolů. Na opačné straně osy tím tlačí kolo do opačného směru.
-help: S vodou pomozte. Pracujte na suchém stole. Začistěte řezy, zatupte osu. Při úniku vody či pohybu dózy zastavte.
+  - Vystřihni z plastu 4 lopatky a střechu. 🧑 Dospělý nařízne korek a prostrčí jím osu. Zasuň lopatky.
+  - Nakresli na jednu lopatku proužek. Slož mlýn. Točí se?
+  - Dívej se podél osy, střecha je vzadu. Horní lopatky dej do V, proužek vpravo. Kam pojede?
+  - Lij 100 ml na levou lopatku z výšky 5 cm nad osou a počítej do pěti. Zapiš první pohyb šipkou, nebo 0. Vrať V a zkus střed, pak pravou. Misku vylij, mlýn osuš.
+rows: [Kam liješ, Můj tip, Kam jel proužek]
+variants: [Vlevo, Na střed, Vpravo]
+reason: Voda tlačí levou lopatku dolů, a tak pravá jede nahoru. Vpravo naopak. Uprostřed netlačí žádnou víc. Vyšel ti tip? Zatlač dolů na toaletní roli vepředu, pak vzadu.
+help: Korek řežte vy a zatupte osu. U vody zůstaňte. Pracujte na suchém stole. Při úniku vody či pohybu dózy zastavte.
 challenges:
-  - Ohlas směr značky.
-  - Ukaž oba směry pohybu.
-  - Vrať značku. Tipni šipku při pomalejším lití.
+  child: Lij vlevo 50 a pak 100 ml. Kolikrát proužek projede nahoře?
+  teen: Jak blízko k ose smíš lít, aby se směr nezměnil? Zkus 15, 10 a 5 mm.
+easier: Mladší pomocník hlídá proužek a volá „nahoru!“ nebo „dolů!“.
+next: Umíš roztočit lopatky i bez jediné kapky vody?
 how: 🛠️ Sestav kolo
 why: 💡 Pochop směr otáčení
 test: 🧪 Roztoč mlýn
 improve: 🚀 Vylepši mlýnek
-gap: Šířka lopatky
+gap: Lopatka
 construction:
   - [
-      "Označ díly",
-      "Postav korek na kruh šablony. Přenes čtyři značky na okraj. Označ střed obou čel. Na plast obkresli čtyři lopatky. Na každé udělej čáru 4 mm od okraje.",
+      "Obkresli lopatky a střechu",
+      "Polož plast na šablonu a obkresli čtyři lopatky a střechu. Přenes i přerušované čáry. Nevidíš šablonu skrz plast? Vystřihni papírové díly a obkresli je.",
+    ]
+  - [
+      "Vystřihni díly",
+      "Stříhej po plných čarách. Dva rohy lopatky naproti čáře zaobli, ať neškrábou. Máš čtyři lopatky a jednu střechu? Přerušované čáry nestříhej.",
+    ]
+  - [
+      "Označ korek",
+      "Postav korek na kruh šablony. Prodluž čtyři značky z papíru na okraj korku. Otoč korek vzhůru nohama. Vidíš čtyři značky? Udělej tečku doprostřed obou konců.",
     ]
   - [
       "Předej řezání dospělému",
-      "🧑 Dospělý vystřihne lopatky a začistí hrany. Od značek vyřízne podél korku drážky hluboké 4 mm. Středy čel prostrčí špejli a oba konce zatupí. Na obou stranách vyčnívá stejně.",
+      "🧑 Dospělý nařízne od značek podél celého korku čtyři drážky hluboké 4 mm. Šídlem propíchne střed a prostrčí špejli. To je osa. Oba její konce zatupí. Ty zkontroluj, že vyčnívají stejně.",
     ]
   - [
-      "Zasuň čtyři lopatky",
-      "Do každé drážky zatlač hranu jedné lopatky až po čáru. Srovnej lopatky podél korku na střed. Na jedné udělej fixem pruh z obou stran, aby byla při točení dobře vidět. 💡 Pruh poznáš i při rychlé otočce.",
+      "Zasuň lopatky",
+      "Lopatku chyť za zaoblenou stranu. Rovnou stranu zatlač do drážky až po čáru. Stejně zasuň další tři. Na jedné nakresli tlustý proužek po obou stranách a přes hrany. Bude ti ukazovat směr.",
     ]
   - [
-      "Srovnej dózy",
-      "Postav dózy dnem vzhůru na prkénko. Kratší strany leží podél osy. Mezi dózami nech 10 cm na misku. Polož na obě dna papírový pásek. Přenes rovnou čáru středem obou den. Pásek odlož.",
+      "Postav dózy",
+      "Obrať dózy dnem vzhůru. Na obou delších hranách dna odměř 3 cm a značky spoj čárou. Postav dózy na prkénko 10 cm od sebe. Obě čáry leží v jedné přímce.",
     ]
   - [
       "Ulož osu do brček",
-      "Navlékni na osu z obou stran brčka po 3 cm. Brčka přilep na čáru. Páska se nesmí dotknout osy. Kolo dej na střed. Omotej oba konce osy páskou 2 mm od brček. Osa se musí volně točit.",
+      "Navlékni na osu z každé strany jedno brčko. Polož brčka na čáry, konec brčka k vnější hraně dózy. Páskou přilep jen brčka. Osa zůstane volná.",
     ]
   - [
-      "Přehni střechu",
-      "🧑 Dospělý vystřihne plast 72 × 60 mm a začistí hrany. Přehni plast podle čárky. Obě poloviny měří 36 × 60 mm. Hřeben bude nad brčkem.",
+      "Zajisti osu",
+      "Srovnej kolo doprostřed mezi dózy. Omotej osu páskou 2 mm za koncem každého brčka. Páska se nesmí dotknout brčka. Točí se osa lehce?",
     ]
   - [
-      "Zkus otočku nasucho",
-      "Vsuň misku mezi dózy a přilep dózy k prkénku. Oba okraje střechy přilep na jednu dózu. Hřeben vede nad osou. Drhne kolo? Srovnej brčka na čáře a posuň misku doprostřed. Lopatky musí minout okraj.",
+      "Zkus kolo nasucho",
+      "Prostrč misku mezi dózami, až je kolo nad jejím středem. Každou dózu přilep z vnější strany k prkénku. Roztoč kolo prstem. Lopatky musí misku minout. Pak nech kolo zastavit.",
     ]
   - [
-      "Vrať značku na start",
-      "Dívej se podél osy ze strany bez střechy. Pruh dej vpravo nahoru. Před každým litím tipni první pohyb. Lij stejně rychle z výšky 5 cm nad osou. Zapiš i nehybné kolo.",
+      "Nasaď střechu",
+      "Ohni plast podle přerušované čáry. Postav ho jako stan nad brčko na zadní dóze. Oba okraje přilep k dóze. Nakresli mlýnu dveře a okna. Co se v něm bude mlít?",
     ]
-craft_title: Lopatky, korek a střecha
+  - [
+      "Najdi místo a lij",
+      "Vystřihni kartičku. Tečku dole přilož k ose. Modré body ukazují, odkud budeš lít. Kartičku odlož. Horní lopatky nastav do V, proužek vpravo. Lij a počítej do pěti. Po třech litích misku vylij.",
+    ]
+checks:
+  - ["Kolo stojí, i když voda teče", "Páska drží osu i brčko. Sundej ji a omotej jen osu, 2 mm od brčka."]
+  - ["Voda padá vedle lopatky", "Lij blíž k ose. Místo ti znovu ukáže kartička."]
+craft_title: Lopatky, střecha a kartička
 craft_link: Šablona
-craft_hint: Přenes čtyři lopatky s čárou zasunutí a střechu s čárou ohybu. Podle kruhu označ korek. Na pásku srovnej brčka do přímky. Dole přilož střed k ose a ukaž místa pro lití.
+craft_hint: Nahoře jsou čtyři lopatky, pod nimi střecha a kartička pro lití. Na kruh postav korek. Přerušované čáry jen přenes, nestříhej je.

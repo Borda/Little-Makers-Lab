@@ -1,31 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="59" viewBox="0 0 300 59">
-  <defs>
-    <g id="magnet" stroke="#153449" stroke-width="1.7">
-      <rect x="-23" y="-8" width="46" height="8" rx="2" fill="#344E63"/>
-      <rect x="-23" y="-22" width="46" height="16" rx="4" fill="#D94748"/>
-      <path d="M-17 -17H-4" stroke="#FFF1D2" stroke-width="2.4" stroke-linecap="round"/>
-    </g>
-    <rect id="card" x="-46" y="-6" width="92" height="6" fill="#F8CA87" stroke="#153449" stroke-width="1.6"/>
-    <rect id="clip" x="-11" y="0" width="22" height="4" rx="2" fill="#C9DDE7" stroke="#153449" stroke-width="1.6"/>
-  </defs>
-  <g transform="translate(50 36)">
-    <use xlink:href="#clip"/>
-    <use xlink:href="#magnet"/>
-  </g>
-  <g transform="translate(150 36)">
-    <use xlink:href="#clip"/>
-    <use xlink:href="#card"/>
-    <use xlink:href="#magnet" y="-6"/>
-  </g>
-  <g transform="translate(250 36)">
-    <use xlink:href="#clip"/>
-    <use xlink:href="#card"/>
-    <use xlink:href="#card" y="-6"/>
-    <use xlink:href="#magnet" y="-12"/>
-  </g>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18" x="50" y="57">0</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18" x="150" y="57">1</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18" x="250" y="57">2</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 70" stroke-linecap="round" stroke-linejoin="round">
+  <title>A small gap and a larger gap</title>
+  <rect x="73" y="62" width="22" height="4" rx="2" fill="#D5E2E9" stroke="#4A6273" stroke-width="1.2"/>
+  <rect x="38" y="56" width="92" height="6" rx="0" fill="#F8CA87" stroke="#8F4A26" stroke-width="1.2"/>
+  <rect x="61" y="50" width="46" height="6" rx="1" fill="#4A6273" stroke="#153449" stroke-width="1.2"/>
+  <rect x="61" y="28" width="46" height="22" rx="4" fill="#D94748" stroke="#9C2F22" stroke-width="1.2"/>
+  <path d="M138 56H150M138 62H150M144 56V62" fill="none" stroke="#1C62A4" stroke-width="2.2"/>
+  <text data-role="count" x="20" y="64" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1×</text>
+  <rect x="237" y="62" width="22" height="4" rx="2" fill="#D5E2E9" stroke="#4A6273" stroke-width="1.2"/>
+  <rect x="202" y="56" width="92" height="6" rx="0" fill="#F8CA87" stroke="#8F4A26" stroke-width="1.2"/>
+  <rect x="202" y="50" width="92" height="6" rx="0" fill="#F8CA87" stroke="#8F4A26" stroke-width="1.2"/>
+  <rect x="202" y="44" width="92" height="6" rx="0" fill="#F8CA87" stroke="#8F4A26" stroke-width="1.2"/>
+  <rect x="202" y="38" width="92" height="6" rx="0" fill="#F8CA87" stroke="#8F4A26" stroke-width="1.2"/>
+  <rect x="225" y="32" width="46" height="6" rx="1" fill="#4A6273" stroke="#153449" stroke-width="1.2"/>
+  <rect x="225" y="10" width="46" height="22" rx="4" fill="#D94748" stroke="#9C2F22" stroke-width="1.2"/>
+  <path d="M302 38H314M302 62H314M308 38V62" fill="none" stroke="#1C62A4" stroke-width="2.2"/>
+  <text data-role="count" x="184" y="64" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4×</text>
 </svg>

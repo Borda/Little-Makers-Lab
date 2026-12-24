@@ -1,50 +1,70 @@
 title: Cardboard dome
-question: 🔮 Predict – Can a hollow dome hold one block?
+question: 🔮 Predict – How many table corners must you tape to hold 5 blocks?
 materials:
   - item: 📦 Two A4 pieces of thin card
     alternative: cereal box
   - item: 🟨 Sticky tape
+  - item: 🧻 4 matching toilet rolls
+    detail: only for improving
 tools:
-  - item: 📏 Ruler and pencil
+  - item: 📏 Ruler and ✏️ pencil
   - item: ✂️ Scissors
-  - item: 🧱 Lightweight block
+  - item: 🧱 5 matching light blocks
     detail: up to 3 cm wide
 steps:
-  - 🧑 Draw 4 panels and a 4 × 4 cm square. An adult cuts them out.
-  - ↪️ Fold on the dashed lines. Tape short ends to the square, then tape adjacent edges together.
-  - Guess which edge will move. Centre the block on top for 3 s. Stop if it slips or a seam fails.
-  - ✅ Record the result. If the dome holds its shape, repeat twice with the same block for 3 s.
-rows: [Trial, My guess, "Did it hold?"]
-variants: [First, Second, Third]
-reason: Sloping sides carry the block's weight to the table. Did any move under it?
-help: Cut the panels or the toilet-roll rings. Hold the panels while taping. Test away from the edge.
+  - ✏️ Draw one side. ✂️ Cut it out and trace it 3 more times. Cut out a 4 × 4 cm square too.
+  - ↪️ Fold each side back along the line 5 times. 🟨 Tape the sides flat to the square.
+  - Lift the square. 🧑 An adult steadies the sides. 🟨 Tape the 4 upper corners, not those at the table.
+  - Guess. Stack blocks on top, 3 s each. Did a corner open? Stop. ✅ Note the number. Repeat with 2 and 4 taped corners.
+rows: [Taped corners, My guess, Blocks]
+variants: ["0", "2", "4"]
+reason: Blocks push the sloping sides down and apart at the table. Corner tape holds them together, so the top sinks less. Was your guess right? Find a stepladder. What holds its legs?
+help: Watch the cutting. Steady the sides for taping. Build away from the edge.
 challenges:
-  - Watch a join in your roof.
-  - How many mm does the top drop in 3 s?
-  - Guess the unloaded height. Lift the block after 3 s. Measure.
+  child: Peel off the tape. Tape another pair of corners. More blocks or fewer?
+  teen: Build the toilet-roll dome. How many mm does each sink under 5 blocks?
+easier: A younger helper watches the corners and calls “stop!” when one opens.
+next: It carried blocks. Make the next from triangles.
 how: 🛠️ Tape the dome
-test: 🧪 Test the dome
-why: 💡 Follow the load
+test: 🧪 Add the blocks
+why: 💡 See what holds the top
 improve: 🚀 Improve the dome
 gap: Width at the table
-craft_link: Rolls
-craft_title: Toilet-roll dome
-craft_hint: An adult cuts out both parts. Wrap the band round a roll and draw 3 lines along it. Mark 4 matching rolls; the adult cuts them. Tape the tiers. Centre up to 5 matching blocks on each dome, one at a time, 3 s each. Stop if a joint gives. How many does each hold?
-
 construction:
   - [
-      "Draw sides and top",
-      "🧑 Draw 4 matching sides. Centre widths of 18, 12 and 4 cm on three parallel lines 5 cm apart. Join the ends. An adult cuts out the sides and a 4 × 4 cm square.",
+      "Draw a rectangle",
+      "Start in a corner of the card. ✏️ Draw a rectangle 18 cm wide and 10 cm high. Draw a dashed line exactly halfway up. Is it 5 cm to the top and 5 cm to the bottom?",
     ]
   - [
-      "Fold at the shoulder",
-      "Hold a ruler along the middle line, 12 cm wide. Fold each piece against the ruler so the narrow end slopes inward. Match the four folds.",
+      "Join the dots",
+      "On the top line, measure 7 cm in from both ends. On the middle line, measure 3 cm in from both ends. Mark dots. On each side, join the bottom corner, the middle dot and the top dot. You have a side, wide at the bottom and narrow at the top.",
     ]
   - [
-      "Attach the four sides",
-      "Place the shortest edge of each piece against one side of the square. 🧑 Ask an adult to hold the pieces. Tape the joins with the edges touching and the top level.",
+      "Trace and cut out",
+      "✂️ Cut out the first side. Trace it 3 more times, two on each piece of card. Draw the middle line on every one. Add a 4 × 4 cm square. Cut everything out. Do you have 4 sides and 1 square?",
     ]
   - [
-      "Close the corners",
-      "Bring the sloping edges together and tape each seam above and below the fold. Set the dome on the table. All four lower edges should touch and the top should sit steady.",
+      "Fold over the table edge",
+      "↪️ Lay a side with its line facing up, exactly on the table edge. The narrow part sticks out. Hold the wide part with one hand. With the other, fold the narrow part right down and bring it back. Do this 5 times. Does it bend easily? Fold the other sides the same way.",
     ]
+  - [
+      "Tape the parts flat",
+      "Lay the square on the table. Slide the shortest edge of one side against each of its edges, line facing up. 🟨 Tape the joins from above with four 4 cm pieces of tape. The edges touch and do not overlap.",
+    ]
+  - [
+      "Tape the upper corners",
+      "Lift the square and the sides drop down. 🧑 An adult holds them together. 🟨 From above, tape only the 4 corners between the square and the fold, each with a 5 cm piece. Set the dome on the table. Do all the lower edges lie on the table, and is the top level?",
+    ]
+  - [
+      "Try 0, 2 and 4 corners",
+      "Slide the lower edges together but do not tape them. Stack the blocks in the middle, 5 at most. Wait ⏳ 3 s after each one. Note how many the dome held before a corner opened. Did it open with no blocks? Write 0. Take the blocks off. Then tape 2 corners at the table, each with 5 cm of tape. You choose which. Finally tape all 4. 💡 Did only the tower of blocks fall? Build it again.",
+    ]
+checks:
+  - ["The top leans", "One side is taped on crooked. Peel it off, line it up with the square and tape it again."]
+  - [
+      "The corners are loose, yet 5 blocks stay up",
+      "The folds are stiff. Fold each one 5 more times. Try it on a smooth table.",
+    ]
+craft_link: Rolls
+craft_title: Toilet-roll dome
+craft_hint: Cut out both parts. Wrap the band round a roll and draw 3 lines along it. Mark 4 matching rolls; an adult cuts them up. Tape the tiers. Stack up to 5 matching blocks in the middle of each dome, 3 s each. Stop when a joint gives.

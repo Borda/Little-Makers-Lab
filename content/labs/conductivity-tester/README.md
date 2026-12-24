@@ -1,21 +1,25 @@
 # 🥄 Conductivity tester
 
-Compare a plain metal spoon, an uncoated rigid plastic spoon and the open gap. Ask the child to predict light or dark before each trial. Keep the source, bulb and leads fixed. The empty gap is a check on the setup and the metal spoon provides a reference. A dark lamp alone cannot distinguish a poor connection from a material that passes too little current to light it.
+Compare a plain metal spoon, an uncoated rigid plastic spoon and the open gap. The child guesses light or dark before the trials. Keep the source, bulb and leads fixed. The empty gap is a check on the setup and the metal spoon provides a reference. A dark lamp alone cannot distinguish a poor connection from a material that passes too little current to light it.
 
 ## 🧪 Family trial
 
-On a dry indoor table, draw A–C and trace from plus through the lamp. The paper test finds the gap and identifies where material matters. Use a protected classroom kit for any live observation. The adult keeps the 1.5 V incandescent lamp in series at all times, fits one intact 1.5 V AA as the kit recommends, and operates the leads throughout. Use a kit with a fused holder, fitted insulated clips and matching rated parts. Never bridge the holder poles or use mains. Clip to two separated points on a clean dry handle. Remove the cell before swapping samples and keep it out of children's reach. Stop for heating or damage. If metal stays dark, check the unpowered kit and clean contacts before comparing materials. Keep paper results and live observations separate.
+An adult wires a borrowed classroom kit beforehand on a dry indoor table. The kit has a fused AA holder, one 1.5 V incandescent lamp in a socket and three insulated clip leads. The lamp stays in series at all times. The adult operates the clips and the AA throughout. The child finds two places 5 cm apart on each handle, writes the guesses, lays each spoon by the clips, points to the places, watches the bulb and records the result. Trace the path from plus through the lamp to the gap before the first trial.
 
-Allow about 20 minutes. Reuse spoons, paper and a pencil and borrow the circuit set. A compatible cell already on hand keeps the material cost at CZK 0. An optional replacement at about CZK 20 is a planning estimate. No new purchase is required.
+Fit one intact 1.5 V AA only briefly. Remove it before changing the sample and keep it out of children's reach. Never bridge the holder poles or use mains. Stop for heating or damage. If metal stays dark, check that both clips grip bare metal, then the lamp and the cell. If the bulb lights with no spoon, the clips touch. Without a kit, the child draws the path and a spoon in its gap. This finds the gap but does not test the materials.
+
+The 7–9 challenge compares clips 2 cm and 8 cm apart on the metal handle. The 10–12 challenge puts a strip of the paper under one clip. The adult still fits the AA.
+
+Allow about 20 minutes. The adult needs about 5 minutes for the wiring, the child about 5 minutes for the handles and guesses, and the three trials take about 10 minutes. Reuse spoons, paper, a ruler and a pencil and borrow the circuit set. A compatible cell already on hand keeps the material cost at CZK 0. An optional replacement at about CZK 20 is a planning estimate. No new purchase is required.
 
 ## 📐 Model
 
-The [assembly](scripts/conductivity_tester.py) uses the [dimensions](dimensions.yaml) in centimetres. The spoon handle measures 1.25 cm across and the two flat contact pads are 5.50 cm apart. The checked tray fits a 5.00 × 1.44 cm representative AA. The open gap clears both pads. The saved model shows the metal reference. The plastic trial uses the same representative test envelope. The geometry establishes fit only. Electrical performance, print and family trials are pending.
+The [assembly](scripts/conductivity_tester.py) uses the [dimensions](dimensions.yaml) in centimetres. Both spoon handles measure 1.25 cm across and seat under two clips 5.00 cm apart. The holder fits a representative 5.00 × 1.44 cm AA. After these checks the saved model shows the state before the first trial: an empty holder, a dark bulb, an open gap, two spoons and the AA beside them. The geometry establishes fit only. Electrical performance, print and family trials are pending.
 
 ## 📚 Sources
 
 - [OpenStax on conductors and insulators](https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators) explains why charge moves more easily through metal than through plastic. The two spoons and the open gap test that distinction at the same pair of contacts.
-- [OpenStax on electric hazards](https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body) describes short circuits, heat from worn insulation and how wet skin lowers resistance. Dry surfaces, classroom-rated equipment and disconnected power during adjustments are design choices of this lab. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) supplies representative AA dimensions.
+- [OpenStax on electric hazards](https://openstax.org/books/college-physics-2e/pages/20-6-electric-hazards-and-the-human-body) describes short circuits, heat from worn insulation and how wet skin lowers resistance. Dry surfaces, classroom-rated equipment and disconnected power during adjustments are design choices of this lab. [Energizer E91 datasheet](https://data.energizer.com/pdfs/E91_Max_EU.pdf) gives "Nominal Voltage: 1.5 volts", a length of 49.50–50.50 mm and a diameter of 13.70–14.50 mm. Fetched 2026-12-24.
 
 ## 🔬 Checked science
 
@@ -23,9 +27,11 @@ The [assembly](scripts/conductivity_tester.py) uses the [dimensions](dimensions.
 - Glass, rubber and plastic do not let charge move through them; cables use metal wire with a plastic cover.[^2] A plastic spoon stays dark because it passes far too little current to light the bulb, not because it passes exactly none.
 - Current flows only along a closed path from one battery terminal through the load to the other, so the open gap stays dark.[^3]
 - A short circuit is a low-resistance path across a source, so the two holder poles are never linked directly.[^4]
-- Heat from a short circuit can melt or ignite nearby material, so the adult stops at heating or damage.[^5] The page describes a 120 V short; a 1.5 V AA is far weaker, but the same rule is kept for the kit.
+- Heat from a short circuit can melt or ignite nearby material, so the family stops at heating or damage.[^5] The page describes a 120 V short; a 1.5 V AA is far weaker, but the same rule is kept for the kit.
 
 ## 📝 Changelog
+
+- **v3.0** — Add a simpler start and a link to *Two bulbs in series*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Add family play and discovery tasks to *Conductivity tester* and revise the trial instructions.
 

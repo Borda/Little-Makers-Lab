@@ -1,11 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
-  <title>Folded paper caterpillar on its test lane</title>
-  <rect x="7" y="12" width="386" height="174" rx="10" fill="#e2ece9" data-map="hide"/>
-  <path d="M124 147V42h200v105l20 15H144Z" fill="#eee2be" stroke="#153449" stroke-width="3"/>
-  <path d="M130 53h187m-187 69h187" stroke="#857b62" stroke-width="3"/>
-  <path d="M51 165h300" stroke="#8ba4a3" stroke-width="3"/>
-  <path d="M71 160l17-7 32-1 116-89 84 89h26l-18 17h-31l-79-77-103 77Z" fill="#a9c46b" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M120 152 115 169m121-106-18 29m102 60-23 17" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="327" cy="158" rx="3" ry="2" fill="#153449"/>
-  <ellipse cx="319" cy="163" rx="3" ry="2" fill="#153449"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Folded paper caterpillar beside its height guide</title>
+  <rect x="0" y="0" width="720" height="300" rx="14" fill="#E2ECE9" data-map="hide"/>
+  <path data-map="hide" d="M16.2 269.4L676.2 269.4L715.5 151.5L55.5 151.5Z" fill="#E8D3B4" stroke="#8F4A26" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M170.6 205.5L610.6 205.5L622.6 169.5L182.6 169.5Z" fill="#E3CF9F" stroke="#8F4A26" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M143.1 192.0L187.1 192.0L191.9 177.6L147.9 177.6Z" fill="#FFD166" stroke="#8A5A12" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M603.1 192.0L643.1 192.0L647.9 177.6L607.9 177.6Z" fill="#FFD166" stroke="#8A5A12" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M170.6 205.5L610.6 205.5L610.6 45.5L170.6 45.5Z" fill="#F6E9C8" stroke="#8F4A26" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M170.6 165.5L610.6 165.5" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M170.6 65.5L610.6 65.5" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M54.0 246.0L114.0 246.0L126.0 210.0L66.0 210.0Z" fill="#86B34C" stroke="#1F6B45" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M114.0 246.0L283.7 106.0L295.7 70.0L126.0 210.0Z" fill="#A9CF6B" stroke="#1F6B45" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M283.7 106.0L453.4 246.0L465.4 210.0L295.7 70.0Z" fill="#86B34C" stroke="#1F6B45" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M453.4 246.0L513.4 246.0L525.4 210.0L465.4 210.0Z" fill="#A9CF6B" stroke="#1F6B45" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="502.7" cy="236.1" r="4.8" fill="#153449" stroke="none" stroke-width="0"/>
+  <circle cx="508.1" cy="219.9" r="4.8" fill="#153449" stroke="none" stroke-width="0"/>
 </svg>

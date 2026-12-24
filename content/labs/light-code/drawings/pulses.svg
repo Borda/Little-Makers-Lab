@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="158" viewBox="0 0 510 158">
-  <g fill="#193D55" font-size="31">
-    <text x="15" y="39" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="start">E</text>
-    <text x="15" y="88" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="start">T</text>
-    <text x="15" y="137" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="start">A</text>
-    <text x="103" y="30" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" font-size="30">1 s</text>
-    <text x="184" y="79" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" font-size="30">3 s</text>
-    <text x="103" y="128" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" font-size="30">1 s</text>
-    <text x="184" y="128" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" font-size="30">1 s</text>
-    <text x="346" y="128" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" font-size="30">3 s</text>
-  </g>
-  <g stroke="#835315" stroke-width="2.5" fill="#FFC24D">
-    <rect x="62" y="34" width="81" height="13" rx="4"/>
-    <rect x="62" y="83" width="243" height="13" rx="4"/>
-    <rect x="62" y="132" width="81" height="13" rx="4"/>
-    <rect x="224" y="132" width="243" height="13" rx="4"/>
-  </g>
-  <path d="M143 142H224" stroke="#193D55" fill="none" stroke-width="3" stroke-dasharray="7 6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 122" stroke-linecap="round" stroke-linejoin="round">
+  <title>Key of lights for the letters E, T and A</title>
+  <text data-role="part" x="15" y="28" text-anchor="start" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">E</text>
+  <text data-role="part" x="15" y="66" text-anchor="start" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">T</text>
+  <text data-role="part" x="15" y="117" text-anchor="start" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">A</text>
+  <rect x="62" y="9" width="81" height="15" rx="4" fill="#FFC24D" stroke="#8A5A12" stroke-width="2.5"/>
+  <rect x="62" y="47" width="243" height="15" rx="4" fill="#FFC24D" stroke="#8A5A12" stroke-width="2.5"/>
+  <rect x="62" y="99" width="81" height="15" rx="4" fill="#FFC24D" stroke="#8A5A12" stroke-width="2.5"/>
+  <rect x="224" y="99" width="243" height="15" rx="4" fill="#FFC24D" stroke="#8A5A12" stroke-width="2.5"/>
+  <text data-role="measure" x="178" y="28" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">1 s</text>
+  <text data-role="measure" x="340" y="66" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">3 s</text>
+  <text data-role="measure" x="103" y="94" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">1 s</text>
+  <text data-role="measure" x="184" y="94" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">1 s</text>
+  <text data-role="measure" x="400" y="94" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">3 s</text>
+  <path d="M147.0 106.5L154.2 106.5M160.2 106.5L167.3 106.5M173.3 106.5L180.5 106.5M186.5 106.5L193.7 106.5M199.7 106.5L206.8 106.5M212.8 106.5L220.0 106.5" fill="none" stroke="#153449" stroke-width="3" stroke-linecap="butt"/>
 </svg>

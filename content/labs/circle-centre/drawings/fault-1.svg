@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>The two curved edges do not lie on each other after folding</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(222 110)">
+    <g transform="translate(0 0) scale(1.5)">
+      <path d="M18 -63.5A66 66 0 1 0 18 63.5Z" fill="#FFE9B8" stroke="#8A5A12" stroke-width="2.4"/>
+      <path d="M18 -63.5A66 66 0 0 0 18 63.5Z" fill="#FFF8E6" stroke="#8A5A12" stroke-width="2.4"/>
+    </g>
+  </g>
+</svg>

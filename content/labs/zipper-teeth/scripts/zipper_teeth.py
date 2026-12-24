@@ -1,4 +1,4 @@
-"""Build a reference model of a half-closed household zip.
+"""Build a reference model of an almost open household zip.
 
 Purpose: Show the two zip tapes and the change in tooth spacing at the moving slider.
 Scope: Interpret a schematic 14 cm moulded-tooth reference in centimetres from the staged lab dimensions.
@@ -37,7 +37,8 @@ def assemble() -> None:
     """Set the staggered rows on their tapes and measure the three observation zones."""
     d = dimensions()
     half = d["length"] / 2
-    tail, nose = -d["slider_length"] / 2, d["slider_length"] / 2
+    middle = d["slider_position"]
+    tail, nose = middle - d["slider_length"] / 2, middle + d["slider_length"] / 2
     pitch = d["tooth_pitch"]
     closed, opened = d["closed_root"], d["open_root"]
     width = d["tape_width"]
@@ -71,8 +72,8 @@ def assemble() -> None:
     bevel = slider.modifiers.new("Smooth plate edges", "BEVEL")
     bevel.width = 0.055
     bevel.segments = 4
-    box("Pull hinge", (-0.10, 0, top_z + 0.42), (0.32, 0.36, 0.18), enamel, 0.05)
-    box("Pull tab", (-0.88, 0, top_z + 0.46), (1.45, 0.52, 0.13), enamel, 0.05)
+    box("Pull hinge", (middle - 0.10, 0, top_z + 0.42), (0.32, 0.36, 0.18), enamel, 0.05)
+    box("Pull tab", (middle - 0.88, 0, top_z + 0.46), (1.45, 0.52, 0.13), enamel, 0.05)
 
     # Positions 1 and 3 are measured from opposite physical ends of the slider.
     offset = d["observation_offset"]

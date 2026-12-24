@@ -1,38 +1,33 @@
-version: v2.0
+version: v3.0
 model: mechanical-hand
 generator: hand-parts
 views:
-  preview: { position: [-3, -23, 41], target: [0, 0, 1], scale: 25, size: [1300, 910] }
-  lab: { position: [-3, -23, 41], target: [0, 0, 1], scale: 25, size: [1300, 910] }
-minutes: 60–90
+  preview: { position: [-3, -23, 41], target: [0, -1.5, 1], scale: 28.5, size: [1300, 910] }
+  lab: { position: [-3, -23, 41], target: [0, -1.5, 1], scale: 28.5, size: [1300, 910] }
+minutes: 90
 age: 10–12
+next: reaching-grabber
 difficulty: challenging
-verification: geometry
+verification: [geometry, prototype]
 layout: guide
 image: drawings/generated/cover.svg
 illustrations:
-  - drawings/generated/pattern.svg
-  - drawings/generated/pierce.svg
-  - drawings/generated/fold.svg
+  - drawings/glue-cut.svg
+  - drawings/pierce.svg
+  - drawings/fold.svg
   - drawings/parts.svg
-  - drawings/generated/guide.svg
-  - drawings/generated/thread.svg
-  - drawings/generated/anchor.svg
-  - drawings/generated/return.svg
-  - drawings/generated/release.svg
-  - drawings/generated/wrist-grip.svg
-  - drawings/flute-folds.svg
-  - drawings/traced-hand.svg
-  - drawings/generated/pull-setup.svg
-  - drawings/generated/string-pull.svg
-  - drawings/generated/elastic-pull.svg
-  - drawings/generated/fingers.svg
-  - drawings/generated/opposition.svg
+  - drawings/straws.svg
+  - drawings/thread.svg
+  - drawings/knot.svg
+  - drawings/bands.svg
+  - drawings/handle.svg
+  - drawings/fingers.svg
+  - drawings/opposition.svg
 troubleshooting:
   - { image: drawings/crooked-straw.svg, step: 5 }
   - { image: drawings/slack-elastic.svg, step: 8 }
   - { image: drawings/loose-knot.svg, step: 7 }
-  - { image: drawings/missed-grip.svg, step: 17 }
+  - { image: drawings/off-centre.svg, step: 10 }
 trial_values: [A, B]
 sheet:
   image: drawings/generated/template.svg

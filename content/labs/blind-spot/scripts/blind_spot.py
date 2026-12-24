@@ -19,7 +19,7 @@ def assemble() -> None:
     """Place the ink marks on the paper and measure their centres and edges."""
     d = dimensions()
     width, length, thickness = d["sheet"]
-    paper = material("Ivory paper", (0.92, 0.87, 0.74), (16, 16, 20), 0.004)
+    paper = material("Ivory paper", (1.0, 0.96, 0.86), (16, 16, 20), 0.004)
     ink = material("Dark marker", (0.012, 0.019, 0.024), (19, 19, 19), 0.001)
     table = material("Lagoon tabletop", (0.055, 0.25, 0.27), (0.5, 0.5, 4), 0.014)
     sheet = box("Folded A4 sheet", (0, 0, thickness / 2), (width, length, thickness), paper, 0.01)
@@ -42,5 +42,5 @@ def assemble() -> None:
     print(f"Sight card verified: {width:g} × {length:g} cm, marks level and {spacing:g} cm apart")
 
     box("Tabletop", (0, 0, -0.5), (180, 160, 1), table, 0.2)
-    light((-16, -13, 30), (0, 0, 0), 1450, 26)
-    light((17, 7, 18), (0, 0, 0), 480, 18)
+    light((-16, -13, 30), (0, 0, 0), 9000, 26)
+    light((17, 7, 18), (0, 0, 0), 2600, 18)

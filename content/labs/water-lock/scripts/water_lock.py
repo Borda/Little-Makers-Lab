@@ -1,11 +1,13 @@
 """Model a canal lock with a pair of open cups and floating bottle caps.
 
-Purpose: Check the positions of two identical boats relative to a common tabletop at three filling stages.
+Purpose: Check the positions of two identical boats relative to a common tabletop at three filling stages and the marks
+    on the tape that tell the child when to stop pouring.
 Scope: Read centimetres from out/geometry.json. The draft is an illustrative assumption. Water has a recess for the
     submerged portion of each cap. The mesh does not predict displacement, stability or the flow through a gate.
 Usage: Run make model water-lock or make render water-lock from the repository root.
-Outputs: Add the cups, water, caps and lighting to the studio and print measured gaps between the rims.
-Failure: Raise ValueError before export if the cups overlap, a cap does not fit or the trial levels disagree.
+Outputs: Add the cups, marked tapes, water, caps and lighting to the studio and print measured gaps between the rims.
+Failure: Raise ValueError before export if the cups overlap, a cap does not fit, a mark leaves its tape or the trial
+    levels disagree.
 Used by: tools/studio.py during local geometry checks and illustrated builds.
 """
 
@@ -69,8 +71,48 @@ def _boat(d, cup, level, water, orange):
     return fill, cap, high
 
 
+def _patch(name, cup, radius, bottom, top, centre, width, finish):
+    """Wrap a thin upright strip around the outside of a cup, centred at an angle seen from above."""
+    n = 16
+    half = width / radius / 2
+    vertices = []
+    for r in (radius, radius + 0.02):
+        for z in (bottom, top):
+            for i in range(n + 1):
+                a = centre - half + 2 * half * i / n
+                vertices.append((r * cos(a), r * sin(a), z))
+    row = n + 1
+    faces = []
+    for i in range(n):
+        faces.append((i, i + row, i + row + 1, i + 1))
+        faces.append((i + 2 * row, i + 2 * row + 1, i + 3 * row + 1, i + 3 * row))
+        faces.append((i, i + 1, i + 2 * row + 1, i + 2 * row))
+        faces.append((i + row, i + 3 * row, i + 3 * row + 1, i + row + 1))
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], faces)
+    mesh.update()
+    mesh.materials.append(finish)
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    obj.location.x = cup.location.x
+    return obj
+
+
+def _scale(d, cup, marks, tape, ink):
+    """Stick a tape on the front of a cup and mark the levels measured from the table."""
+    radius = d["cup_diameter"] / 2 + 0.01
+    centre = tau * 0.75 - 0.7
+    low, high = 0.1, d["tape_length"] + 0.1
+    if high > d["cup_height"] - 0.2 or not all(low < mark < high for mark in marks):
+        raise ValueError("Every mark must lie on a tape that stays below the cup rim")
+    _patch("Tape", cup, radius, low, high, centre, d["tape_width"], tape)
+    for mark in marks:
+        _patch("Mark", cup, radius + 0.02, mark - 0.05, mark + 0.05, centre, d["tape_width"] - 0.1, ink)
+    print(f"{cup.name}: tape {low:g} to {high:g} cm, marks at {', '.join(f'{mark:g}' for mark in marks)} cm")
+
+
 def assemble() -> None:
-    """Compare the lock with the fixed canal, retaining the middle stage for the opening."""
+    """Compare the lock with the fixed canal, retaining the first stage for the opening."""
     d = dimensions()
     low, middle, high = d["lock_levels"]
     if not 0 < low < middle < high == d["canal_level"]:
@@ -97,14 +139,18 @@ def assemble() -> None:
     _, _, reference = _boat(d, canal, d["canal_level"], water, orange)
     if canal.location.x - lock.location.x <= (lock.dimensions.x + canal.dimensions.x) / 2:
         raise ValueError("Leave a gap between the cups")
-    for level in (low, high, middle):
+    for level in (high, middle, low):
         fill, cap, rim = _boat(d, lock, level, water, orange)
         if not isclose(reference - rim, d["canal_level"] - level, abs_tol=0.00001):
             raise ValueError("The cap rims must rise by the same amount as the water")
         print(f"Rim difference at {level:g} cm: {reference - rim:.2f} cm")
-        if level != middle:
+        if level != low:
             bpy.data.objects.remove(cap, do_unlink=True)
             bpy.data.objects.remove(fill, do_unlink=True)
+    tape = material("Yellow paper tape", (0.96, 0.62, 0.10), (2, 2, 2), 0.004, 0.6)
+    ink = material("Black ink", (0.02, 0.04, 0.07), (1, 1, 1), 0, 0.5)
+    _scale(d, lock, d["lock_levels"], tape, ink)
+    _scale(d, canal, [d["canal_level"]], tape, ink)
     wood = material("Ash", (0.78, 0.63, 0.43), (0.2, 8, 4), 0.014)
     box("Table", (0, 0, -1), (160, 160, 2), wood, 0.1)
     target = Vector((0, 0, 4))

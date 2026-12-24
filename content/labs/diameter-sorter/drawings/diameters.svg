@@ -1,14 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 144" role="img" aria-labelledby="title">
-  <title id="title">Plan of the board with 6, 8 and 10 centimetre holes ordered from left to right</title>
-  <rect x="79" y="3" width="340" height="138" rx="8" fill="#d19961" stroke="#653f2b" stroke-width="3"/>
-  <path d="M80 9h338" stroke="#f8d994" stroke-width="7"/>
-  <circle cx="139" cy="72" r="30" fill="#fff5da" stroke="#653f2b" stroke-width="3"/>
-  <circle cx="229" cy="72" r="40" fill="#fff5da" stroke="#653f2b" stroke-width="3"/>
-  <circle cx="339" cy="72" r="50" fill="#fff5da" stroke="#653f2b" stroke-width="3"/>
-  <path d="M110 72h58m22 0h78m22 0h98" stroke="#1b5369" stroke-width="3"/>
-  <path d="m117 67-7 5 7 5m44-10 7 5-7 5m36-10-7 5 7 5m64-10 7 5-7 5m36-10-7 5 7 5m84-10 7 5-7 5" fill="none" stroke="#1b5369" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="139" y="69" font-family="Noto Sans" font-size="29" font-weight="bold" text-anchor="middle" fill="#153449">6</text>
-  <text x="229" y="69" font-family="Noto Sans" font-size="29" font-weight="bold" text-anchor="middle" fill="#153449">8</text>
-  <text x="339" y="69" font-family="Noto Sans" font-size="29" font-weight="bold" text-anchor="middle" fill="#153449">10</text>
-  <text x="457" y="82" font-family="Noto Sans" font-size="29" font-weight="bold" text-anchor="middle" fill="#153449">cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 102" stroke-linecap="round" stroke-linejoin="round">
+  <title>Side view: a narrower hole catches the ball on its rim, a wider hole lets it pass</title>
+  <path d="M40 62L129.0 62l0 12L40 74q-5 -3.0 0 -6.0q5 -3.0 0 -6.0Z" fill="#E3B27B" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M171.0 62L260 62q5 3.0 0 6.0q-5 3.0 0 6.0L171.0 74Z" fill="#E3B27B" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M180.0 40.6L174.9 55.0L165.0 66.6L150.0 69.7L135.0 66.6L125.3 54.8L120.0 40.6L124.8 26.0L135.0 14.6L150.0 11.8L165.0 14.6L175.2 26.0Z" fill="#6BA878" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M132.0 31.6L142.5 22.0L154.5 27.1L159.0 16.6M154.5 27.1L165.0 31.6M147.0 60.1L159.0 55.6L166.5 60.1" fill="none" stroke="#1F6B45" stroke-width="1.4"/>
+  <path d="M122.1 44.2L144.0 46.0L163.5 40.0L177.0 32.2L178.8 40.0L165.0 48.4L144.6 53.8L123.6 52.0Z" fill="#FBDD8A" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M129.0 92L171.0 92M129.0 84l0 16M171.0 84l0 16" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
+  <path d="M340 62L413.0 62l0 12L340 74q-5 -3.0 0 -6.0q5 -3.0 0 -6.0Z" fill="#E3B27B" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M487.0 62L560 62q5 3.0 0 6.0q-5 3.0 0 6.0L487.0 74Z" fill="#E3B27B" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M480.0 46.0L474.9 60.4L465.0 72.0L450.0 75.1L435.0 72.0L425.3 60.2L420.0 46.0L424.8 31.5L435.0 20.0L450.0 17.2L465.0 20.0L475.2 31.4Z" fill="#6BA878" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M432.0 37.0L442.5 27.4L454.5 32.5L459.0 22.0M454.5 32.5L465.0 37.0M447.0 65.5L459.0 61.0L466.5 65.5" fill="none" stroke="#1F6B45" stroke-width="1.4"/>
+  <path d="M422.1 49.6L444.0 51.4L463.5 45.4L477.0 37.6L478.8 45.4L465.0 53.8L444.6 59.2L423.6 57.4Z" fill="#FBDD8A" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M413.0 92L487.0 92M413.0 84l0 16M487.0 84l0 16" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
+  <path d="M508 8L508 50M514.2 40.92L508 50L501.8 40.92" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

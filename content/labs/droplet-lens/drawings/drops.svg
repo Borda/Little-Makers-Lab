@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="116" viewBox="0 0 500 116">
-  <title>Dry plastic, one drop and two joined drops</title>
-  <defs>
-    <g id="trial">
-      <rect x="-58" y="38" width="116" height="14" rx="5" fill="#cdf2f6" stroke="#21576b" stroke-width="3"/>
-      <rect x="-59" y="53" width="23" height="14" rx="4" fill="#e76943"/>
-      <rect x="36" y="53" width="23" height="14" rx="4" fill="#e1a724"/>
-      <path d="M-65 71H65" stroke="#7595a2" stroke-width="4" stroke-linecap="round"/>
-    </g>
-  </defs>
-  <use href="#trial" x="83"/>
-  <use href="#trial" x="250"/>
-  <use href="#trial" x="417"/>
-  <path d="M230 38C232 28 240 19 250 19S268 28 270 38ZM389 38C391 25 403 14 417 14S443 25 445 38Z" fill="#83d7ea" stroke="#21576b" stroke-width="3" stroke-linejoin="round"/>
-  <g fill="#1c62a4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">
-    <text text-anchor="middle" x="83" y="111">0</text>
-    <text text-anchor="middle" x="250" y="111">1</text>
-    <text text-anchor="middle" x="417" y="111">2</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 116" stroke-linecap="round" stroke-linejoin="round">
+  <title>Dry sheet, one drop and two joined drops from the side</title>
+  <path d="M9 70H161" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <rect x="9" y="56" width="40" height="12" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="121" y="56" width="40" height="12" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="11" y="50.5" width="148" height="4.5" rx="1.5" fill="#DDF0FA" stroke="#4A6273" stroke-width="1.8"/>
+  <text data-role="count" x="85" y="106" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">0×</text>
+  <path d="M174 70H326" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <rect x="174" y="56" width="40" height="12" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="286" y="56" width="40" height="12" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="176" y="50.5" width="148" height="4.5" rx="1.5" fill="#DDF0FA" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M231.4 50.5A19.5 19.5 0 0 1 268.6 50.5Z" fill="#8CCBF3" stroke="#1F4E86" stroke-width="1.8"/>
+  <text data-role="count" x="250" y="106" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">1×</text>
+  <path d="M339 70H491" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <rect x="339" y="56" width="40" height="12" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="451" y="56" width="40" height="12" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="341" y="50.5" width="148" height="4.5" rx="1.5" fill="#DDF0FA" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M390.8 50.5A26.2 26.2 0 0 1 439.2 50.5Z" fill="#8CCBF3" stroke="#1F4E86" stroke-width="1.8"/>
+  <text data-role="count" x="415" y="106" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33">2×</text>
 </svg>

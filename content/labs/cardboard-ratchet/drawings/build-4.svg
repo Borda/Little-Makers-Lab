@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#286795"/></marker></defs>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <rect x="73" y="24" width="252" height="174" rx="5" fill="#aa7950" stroke="#775037" stroke-width="3"/>
-    <rect x="73" y="18" width="252" height="174" rx="5" fill="#e2b280" stroke="#775037" stroke-width="3"/>
-    <path d="M172.0 155.0L172.0 138.2L219.4 135.4L207.5 123.5L239.0 88.0L222.2 88.0L219.4 40.6L207.5 52.5L172.0 21.0L172.0 37.8L124.6 40.6L136.5 52.5L105.0 88.0L121.8 88.0L124.6 135.4L136.5 123.5Z" fill="#72b5d5" stroke="#286795" stroke-width="3" />
-    <ellipse cx="172" cy="88" rx="7" ry="7" fill="#f6d173" stroke="#775037" stroke-width="2"/>
-    <rect x="173" y="145" width="86" height="13" rx="2" fill="#dc7462" stroke="#b14f3d" stroke-width="3"/>
-    <rect x="238" y="136" width="25" height="31" rx="2" fill="#f6d173" stroke="#775037" stroke-width="3"/>
-    <path d="M158 138q-13-19-4-37" fill="none" stroke="#286795" stroke-width="4" />
-    <path d="M155.3 98.3L145.1 107.7L154.0 112.2Z" fill="#286795" stroke="#286795" stroke-width="1" />
-    <path d="M181 175v-11" fill="none" stroke="#286795" stroke-width="4" />
-    <path d="M181.0 161.0L176.0 174.0L186.0 174.0Z" fill="#286795" stroke="#286795" stroke-width="1" />
-    <ellipse cx="291" cy="156" rx="13" ry="13" fill="#e7f2eb" stroke="#28775d" stroke-width="3"/>
-    <path d="M285 156l4 4 8-8" fill="none" stroke="#28775d" stroke-width="3" />
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Turn the base over, open both legs and tape their tips</title>
+  <path d="M12.0 194.0L180.0 194.0L180.0 50.0L12.0 50.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M92.0 170.0L92.0 156.0L131.6 153.6L121.7 143.7L148.0 114.0L134.0 114.0L131.6 74.4L121.7 84.3L92.0 58.0L92.0 72.0L52.4 74.4L62.3 84.3L36.0 114.0L50.0 114.0L52.4 153.6L62.3 143.7Z" fill="#9CCBE6" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M92.0 170.0L92.0 156.0L78.5 158.0Z" fill="#EE7C63" stroke="#9C2F22" stroke-width="1.7"/>
+  <ellipse cx="92.0" cy="114.0" rx="4.0" ry="4.0" fill="#E6C063" stroke="#8A5A12" stroke-width="1.7"/>
+  <circle cx="91.0" cy="113.0" r="1.0" fill="#FFF3CE"/>
+  <path d="M220.0 194.0L388.0 194.0L388.0 50.0L220.0 50.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M291.0 114.0H325.0" fill="none" stroke="#8A5A12" stroke-width="7"/>
+  <path d="M291.0 114.0H325.0" fill="none" stroke="#E6C063" stroke-width="3.8"/>
+  <rect x="281" y="105" width="18" height="18" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+  <rect x="317" y="105" width="18" height="18" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+  <circle cx="308" cy="114" r="3" fill="#F6E2AE" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M300 92L270 92M278.3 97.65L270 92L278.3 86.35" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M316 92L346 92M337.7 86.35L346 92L337.7 97.65" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M150 40Q200 0 250 38m-3 -14l3 14l-14 -1" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

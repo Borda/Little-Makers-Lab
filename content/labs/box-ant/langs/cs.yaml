@@ -1,26 +1,50 @@
 title: Cesta mravence po krabici
-question: 🔮 Odhadni – Kudy vede nejkratší cesta?
+question: 🔮 Odhadni – Přes kterou hranu má mravenec ke křížku nejblíž?
 materials:
   - item: 📦 1 tenká kartonová krabička
-    detail: tři různé délky hran, 6 celých stěn
+    detail: tři různé délky hran do 15 cm
+  - item: 🟨 Lepicí páska
 tools:
-  - item: 📏 Dlouhé pravítko nebo metr, fix
+  - item: 📏 Pravítko
+    detail: 30 cm
+  - item: 🖊️ Fix
   - item: ✂️ Nůžky pro dospělého
 steps:
-  - U stolu označ protilehlé rohy jako na obrázku. Tečku a křížek nakresli na všechny 3 stěny u jejich rohu.
+  - V jednom rohu krabičky nakresli na 3 stěny tečku. V protilehlém rohu nakresli na 3 stěny křížek.
   - 🧑 Popros dospělého, ať krabičku rozstřihne na 6 stěn bez chlopní.
-  - Vyber mravenci první cestu. Vyber stěnu s tečkou a jinak velkou stěnu s křížkem. Přilož je k sobě stejně dlouhou hranou. Značky dej do protilehlých rohů. Podle obrázků tipni nejkratší cestu.
-  - ✅ Změř přímou cestu mezi rohy a zapiš cm. Zkus všechny tři délky společné hrany. Porovnej výsledky.
-rows: [Společná hrana, Můj tip, Délka (cm)]
+  - Slož tři dvojice tečky s křížkem. Spoj stejně dlouhé hrany bez značek. Tipni nejkratší cestu.
+  - ✅ Dvojice slep. Narýsuj a změř přímé cesty z rohu do rohu. Zapiš cm a mm. Porovnej s tipem.
+rows: [Společná hrana, Můj tip, Délka (cm a mm)]
 variants: [1 · Krátká, 2 · Střední, 3 · Dlouhá]
-reason: Po rozložení se cesta přes hranu narovná. Přímka je nejkratší. Šikmo přes trávník je to kratší než kolem dvou stran.
-help: Rozstřihněte tenký karton. Jde ztuha? Vezměte tenčí krabičku.
+reason: Krátká hrana spojí stěny do dlouhého pruhu, takže jsou značky daleko od sebe. Dlouhá dá širší tvar, takže jsou blíž. Vyšel ti tip? I přes trávník je to rovně blíž než kolem dvou stran.
+help: Stříhejte tenký karton po hranách. Jde to ztuha? Vezměte tenčí krabičku.
 challenges:
-  - Veď mravence a ohlas přechod hrany.
-  - O kolik je nejkratší cesta kratší než nejdelší?
-  - Tipni okliku přes konec hrany. Na stejných stěnách ji změř a srovnej s přímou cestou.
+  child: O kolik milimetrů se liší nejdelší a nejkratší cesta?
+  teen: Posuň přechod o 3 cm po společné hraně. Tipni, o kolik se cesta změní. Změř obě její části.
+easier: Mladší pomocník ohne dvojici podle hrany a přejede cestu prstem.
+next: Mravenec zvládl hranu. Zkus pás s jedinou stranou.
 how: 🛠️ Rozlož krabičku
 why: 💡 Pochop zkratku
 test: 🧪 Změř tři cesty
 improve: 🚀 Vylepši trasu
 gap: Příklad krabičky
+construction:
+  - [
+      "Označ dva rohy",
+      "Vyber roh zavřené krabičky. Nakresli k němu tečku na všechny 3 stěny. Otoč krabičku. Najdi roh, kde se potkávají 3 stěny bez tečky. Nakresli k němu 3 křížky. Má každá stěna jednu značku?",
+    ]
+  - [
+      "Rozlož stěny",
+      "🧑 Dospělý rozstřihne krabičku po hranách a odstřihne chlopně. Polož všech 6 stěn na stůl značkami nahoru. Máš 3 stěny s tečkou a 3 s křížkem?",
+    ]
+  - [
+      "Slož tři dvojice",
+      "Vezmi stěnu s tečkou a jinak velkou stěnu s křížkem. Najdi na nich stejně dlouhé hrany, kterých se značka nedotýká. Přisuň je těsně k sobě. Slož tak všechny 3 dvojice. Tvoje můžou být obrácené jako v zrcadle.",
+    ]
+  - [
+      "Slep, narýsuj a změř",
+      "Každou dvojici slep u obou konců společné hrany. Přilož nulu pravítka k rohu s tečkou a pravítko namiř do rohu s křížkem. Přidrž ho a narýsuj cestu. V rohu s křížkem přečti cm a mm.",
+    ]
+checks:
+  - ["Zbyly dvě stejně velké stěny", "Prohoď jejich křížkovou stěnu s křížkovou stěnou z jiné dvojice."]
+  - ["Značka leží u společné hrany", "Otoč stěnu. Přilož ji stejně dlouhou hranou bez značky."]

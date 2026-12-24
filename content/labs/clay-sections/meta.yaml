@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: clay-sections
 views:
-  preview: { position: [0, -17, 15], target: [0, 0, 1], scale: 24, size: [1440, 880] }
-  lab: { position: [0, -18, 19], target: [0, -0.5, 1], scale: 24, size: [1440, 760] }
+  preview: { position: [19, -7, 18], target: [1.2, 0, 0.5], scale: 24, size: [1440, 880] }
+  lab: { position: [19, -7, 18], target: [1.2, 0, 0.5], scale: 24, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: box-volume
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 × 4 cm
 comparison: drawings/cut-directions.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

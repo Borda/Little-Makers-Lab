@@ -1,29 +1,32 @@
 title: Area of a handprint
-question: 🔮 Predict – How many squares will your hand cover up to your wrist?
+question: 🔮 Predict – How many squares will your hand cover down to the wrist?
 materials:
-  - item: 📄 1 sheet of grid paper
-    detail: A4, 1 cm squares
-    alternative: plain sheet with a drawn grid
+  - item: 📄 2 sheets of 1 cm squares
+    detail: template on page 2
+    alternative: 5 mm notebook, go over every 2nd line
 tools:
   - item: ✏️ Pencil
-    alternative: coloured pencil
   - item: 📏 Ruler
-    detail: at least 20 cm
+    detail: 20 cm
 steps:
-  - Sign your outline. ✏️ Trace your hand and fingers. 📏 Close the outline with a ruled line across the wrist. Write your guesses.
-  - ✅ Put a dot in each whole square inside. Count the dots row by row and record the total.
-  - Estimate how many squares the edge pieces make together. Add them and record the total.
-  - Now add 1 square for each partial piece to the whole count. Record the total.
-rows: [How you count, Guess (cm²), Result (cm²)]
-variants: [Whole, Whole and paired, Whole and partial]
-reason: Whole squares miss the edges of your hand, so that count is too small. Counting every piece as a whole square adds more than your hand covers. The real area lies between the two counts.
-help: Help trace the fingers at a table. Use a larger sheet if the hand extends past the grid.
+  - Lay your non-writing hand and wrist on the squares, palm down. ✏️ Trace all round.
+  - Lift your hand. 📏 Close the outline with a line across the wrist. Write three guesses.
+  - Put a dot in each whole square inside. Write how many dots.
+  - Give edge pieces that together make about one whole the same number. Start at 1. Add the last number to the dots. ✅ Then add each numbered square to the dots as 1. Write both totals.
+rows: [What you count, Guess (cm²), Result (cm²)]
+variants: [Only whole, Whole and joined, Whole and partial]
+reason: Whole squares miss the edges of your hand, so there are too few. Partial ones stick out past it, so there are too many. Your hand’s area lies between them. Where is your guess? Tiles often do not fit whole by a wall either.
+help: Print page 2 twice at actual size. Is the hand too big? Tape two sheets together.
+easier: Keep your fingers together, trace your hand and count only the whole squares.
+next: You measured a hand. Now turn a square into a cat!
 challenges:
-  - Let someone guess the number of whole squares.
-  - Guess how many pieces will fill one square.
-  - Estimate edges in halves and quarters. How far apart are the totals on the same outline?
+  child: On the second sheet trace your hand, fingers together, and count. How many cm² apart are the second rows?
+  teen: Estimate each piece in halves, then in quarters. First guess how far apart the totals will be.
 how: 🛠️ Trace your hand
 why: 💡 Understand area
 test: 🧪 Compare three counts
 improve: 🚀 Refine your estimate
 gap: One grid square
+craft_link: Squares
+craft_title: 1 cm squares for your hand
+craft_hint: Measure the blue square. Each side should be 5 cm. Place your hand so that your fingers and wrist lie on the squares.

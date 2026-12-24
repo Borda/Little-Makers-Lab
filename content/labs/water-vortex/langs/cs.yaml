@@ -1,26 +1,29 @@
 title: Vodní vír
-question: 🔮 Odhadni – Jak se změní důlek v hladině, až vyndáš lžíci?
+question: 🔮 Odhadni – Jakou hladinu uvidíš, když vodu roztočíš a zvedneš lžíci?
 materials:
   - item: 💧 Studená voda
-  - item: 📄 Bílý papír za misku
+    detail: asi půl litru
+  - item: 📄 1 list papíru
+    detail: bílý, A4
 tools:
   - item: 🥣 Čirá plastová miska
-    detail: rovné stěny, Ø 14 cm
-  - item: 🥄 Lžíce a 🍽️ tác
+    detail: rovné stěny, Ø 14 cm
+  - item: 🥄 Lžíce, 🥛 hrnek a 🍽️ tác
   - item: 📏 Pravítko, 🕒 stopky, ✏️ tužka
 steps:
-  - Dej misku na tác, za ni papír. Nalij vodu do výšky 3 cm. Tipni tvary hladiny.
-  - Udělej lžící 6 kol za 3 s u stěny. Zvedni lžíci. 🧑 Dospělý spustí stopky.
-  - Hned se podívej z boku lehce shora. Nakresli čáru hladiny od kraje ke kraji.
-  - ⏳ Pokaždé začni s klidnou vodou a míchej stejně. Pozoruj po 3 s, pak v novém kole po 8 s. Nakresli a porovnej s tipy.
-rows: [Čas, Tip (tvar), Vidím]
+  - Přelož papír napůl a ohni patku. Zastrč ji na tácu pod misku. Nalij 3 cm vody. Do tabulky nakresli tři tipy.
+  - Počkej na klidnou vodu. Lžící těsně u stěny udělej 6 rychlých kol stejným směrem. Když voda cáká, zpomal.
+  - Zvedni lžíci rovně nahoru. Hned se podívej z boku. Nakresli čáru hladiny od stěny ke stěně.
+  - ⏳ Počkej na klid a míchej stejně. Zvedni lžíci a spusť 🕒 stopky. Podívej se po 3 s, příště po 8 s.
+rows: [Čas, Můj tip, Vidím]
 variants: [0 s, 3 s, 8 s]
-reason: Točící se voda se tlačí ke stěně, a proto tam stojí výš než uprostřed. Tření o misku ji brzdí a důlek mizí. Stejně voda v otáčeném kbelíku stoupá u stěny.
-help: Pomozte dítěti u stolu a měřte čas. Při cákání zastavte a vodu utřete.
+reason: Točící se voda se tlačí ke stěně, a proto tam stojí výš než uprostřed. Tření o misku ji brzdí a důlek mizí. Vyšel ti tip? Zamíchej vodu v hrnku. Kde je důlek?
+help: Buďte u stolu s vodou, dítě nalévá i míchá samo. Rozlitou vodu hned utřete i z podlahy.
 challenges:
-  - Ukaž nejhlubší místo.
-  - Kdy už důlek nerozeznáš?
-  - Tipni tvar hned po 3 kolech. Začni z klidu, drž tempo.
+  child: Kolik sekund po zvednutí lžíce už důlek nerozeznáš?
+  teen: Vyber si 3, nebo 12 kol. Tipni důlek a pak ho porovnej se 6 koly.
+easier: Mladší pomocník počítá kola nahlas a po šestém zavolá „nahoru!“.
+next: Voda se točila dál sama. Co udělá hustý sirup?
 how: 🛠️ Roztoč vodu
 why: 💡 Pochop vodní vír
 test: 🧪 Nakresli vír
@@ -29,17 +32,28 @@ gap: Výška klidné hladiny
 construction:
   - [
       "Vyber misku",
-      "Na rovný stůl dej tác. Přes střed čiré misky s rovnými stěnami naměř od kraje ke kraji 14 cm. Postav ji doprostřed tácu a vedle si připrav lžíci.",
+      "Polož tác na rovný stůl a na něj čirou misku s rovnými stěnami. Změř ji přes střed. Je široká asi 14 cm?",
     ]
   - [
       "Postav bílé pozadí",
-      "Postav za misku bílý papír. Aby sám stál, ohni mu spodní okraj dozadu jako patku. Podívej se skrz misku. Vidíš bílou plochu za celou její šířkou?",
+      "Přelož papír A4 napůl. U delšího okraje ohni patku 3 cm. Postav papír na tác a patku zastrč pod misku. Stojí papír sám?",
     ]
   - [
-      "Změř hloubku",
-      "🧑 S dospělým nalij studenou vodu. Postav pravítko svisle do misky nulou na dno. Dolij vodu ke značce 3 cm. Vyndej pravítko a počkej, až se hladina uklidní.",
+      "Nalij vodu",
+      "Postav pravítko zvenku k misce, nulou dolů. Hrnkem přilévej studenou vodu až ke 3 cm. Pravítko odlož. ⏳ Počkej, až se hladina uklidní.",
     ]
   - [
-      "Najdi dráhu lžíce",
-      "Ponoř lžíci těsně u stěny. Nech mezi ní a miskou malou mezeru. Zkus, zda dosáhneš kolem dokola. 🧑 Dospělý připraví stopky. Před startem počkej na klidnou vodu.",
+      "Roztoč vodu",
+      "Ponoř lžíci těsně ke stěně. Udělej 6 rychlých kol jedním směrem a počítej nahlas. Drží se lžíce celou dobu u stěny?",
     ]
+  - [
+      "Zvedni lžíci",
+      "Po šestém kole zvedni lžíci rovně nahoru. Pro měření po 3 s a 8 s druhou rukou ve stejné chvíli spusť 🕒 stopky. Je lžíce celá nad vodou?",
+    ]
+  - [
+      "Podívej se a kresli",
+      "Skloň se, aby oči byly kousek nad hladinou. Podívej se skrz stěnu na bílý papír. Do tabulky nakresli čáru hladiny. Kde je nejvýš a kde nejníž?",
+    ]
+checks:
+  - [Voda cáká ven, "Zastav a vodu utři. Doplň ji na 3 cm. Všechna kola pak míchej stejně, ale pomaleji."]
+  - [Vidíš jen vlny, "Lžíce jezdila sem a tam. Počkej na klid. Pak kruž u stěny pořád jedním směrem."]

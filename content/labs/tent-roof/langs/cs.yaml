@@ -1,25 +1,28 @@
 title: Střecha jako stan
-question: 🔮 Odhadni – Vyjede míček z důlku, když snížíš jeden roh střechy?
+question: 🔮 Odhadni – Kam se dostane míček z důlku, když snížíš jeden roh střechy?
 materials:
   - item: 🧵 Pružná látka z trička 22 × 22 cm
-  - item: 🧻 4 ruličky od toaletního papíru (10 cm) a 🟨 páska
+  - item: 🧻 4 ruličky od toaletního papíru (10 cm)
+  - item: 📄 Papír A4 a 🟨 páska
 tools:
   - item: ⚽ Pěnový míček
     detail: průměr 5 cm
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 📏 Pravítko a 🖊️ fix
+  - item: ✂️ Nůžky pro dospělého
 steps:
-  - 📏 Přilep ruličky nastojato na stůl. Vyznač vnitřní úchyty do čtverce 18 × 18 cm.
-  - 🧑 Přilep rohy nahoře. Nech mělký důlek a tipni, kam míček dojede. Vyber cílový roh.
-  - Polož míček do středu bez strčení. ⏳ Po 5 s zapiš, kam dojel.
-  - ✅ Míček sundej. Sniž stejný roh po ruličce vždy o 3 cm a zopakuj měření.
-rows: [Snížení rohu, Můj tip, Kde je míček]
+  - Na papír narýsuj čtverec 18 × 18 cm. K jeho rohům přilep zvenku ruličky.
+  - 🧑 Dospělý přidrží látku. Přilep její rohy nahoru k ruličkám. Uprostřed nech mělký důlek. Zapiš tip.
+  - Polož míček na tečku a pusť ho. ⏳ Pomalu počítej do 5. Změř, jak daleko je jeho střed od tečky.
+  - Sundej míček. Přilep jeden roh o 3 cm níž a měř znovu. Pak zkus 6 cm. ✅ Pokaždé zapiš, kam dojel.
+rows: [Snížení rohu, Můj tip, Od tečky (cm)]
 variants: [0 cm, 3 cm, 6 cm]
-reason: Nižší roh stáhne látku dolů a vznikne svah až k okraji. Míček se kutálí po svahu dolů, a tak vyjede. Proto stany napínáme do všech rohů.
-help: Pomozte přilepit látku. Při posunu ruličky zastavte.
+reason: Nižší roh stáhne látku s sebou. Nejnižší místo se tak posune ze středu k němu a míček se kutálí tam. Vyšel ti tip? Po dešti najdi venku plachtu. Kde na ní stojí voda?
+help: Předem vystřihněte čtverec z trička. Vyberte rovný stůl. Při lepení přidržte látku. Když se rulička pohne, pokus zastavte.
 challenges:
-  - Dostaň míček do vybraného rohu. Ukaž, který roh snížíš.
-  - Po 5 s ukaž, kde míček stojí. O kolik cm je roh níž?
-  - Tipni, zda stačí snížit stejný roh o 4 cm. Vrať míček doprostřed. Po 5 s opět zapiš polohu.
+  child: Vrať roh nahoru a sniž o 3 cm jiný. Dojede míček stejně daleko?
+  teen: Sniž o 3 cm dva sousední rohy. Tipni směr a ověř ho. Míček chytej.
+easier: Zkus jen 0 a 6 cm. Mladší pomocník pouští míček.
+next: Míček našel cestu dolů. Při jakém sklonu steče z plachty voda?
 how: 🛠️ Napni střechu
 why: 💡 Najdi cestu z kopce
 test: 🧪 Sleduj míček
@@ -27,18 +30,39 @@ improve: 🚀 Vylepši sklon
 gap: Rozteč úchytů
 construction:
   - [
-      "Postav čtyři sloupky",
-      "Na rovný stůl postav čtyři stejně vysoké ruličky. Nachystej ke každé dva kousky pásky. Zatím je nech volné, ať můžeš sloupky posouvat.",
+      "Narýsuj čtverec",
+      "Polož papír naležato. Na dolním i horním okraji odměř 18 cm zleva. Na levém i pravém okraji odměř 18 cm zdola. Protější značky spoj čarou. Papír přilep na rovný stůl, dál od kraje.",
     ]
   - [
-      "Vyměř čtverec",
-      "Na horním okraji každé ruličky udělej tečku směrem ke středu střechy. Mezi sousedními tečkami nech 18 cm. Pásku ohni ze stěny ruličky na stůl a přitlač.",
+      "Označ jednu ruličku a postav všechny",
+      "Na jedné ruličce udělej fixem čárky 3 cm a 6 cm pod horním okrajem, jednu pod druhou. Ke každému rohu čtverce postav zvenku jednu ruličku. Vyber si, který roh budeš snižovat. Tam dej ruličku s čárkami a otoč je ke středu. Každou dole přilep dvěma kousky pásky.",
     ]
   - [
-      "Přichyť rohy",
-      "🧑 S dospělým přilož rohy látky 22 × 22 cm k tečkám. Páskou přichyť k ruličkám nejdřív dva protější rohy, pak zbylé dva. Uprostřed nech mělký důlek.",
+      "Připrav látku",
+      "Přelož látku dvakrát napůl a rozlož ji. Kde se přehyby kříží, udělej tečku. Od každé špičky odměř 25 mm směrem k tečce a nakresli tam čáru napříč.",
     ]
   - [
-      "Připrav nižší úchyty",
-      "Na jedné ruličce udělej značky 3 a 6 cm pod tečkou. Nejdřív nech roh nahoře. Zkus, zda míček v důlku zůstane nad stolem. Pokud se rulička pohne, zastav.",
+      "Přilep rohy",
+      "🧑 Dospělý přidrží látku. Ohni špičku na čáře dolů. Ohyb přilož k hornímu okraji ruličky a špičku přelep páskou. Konce pásky přitiskni kolem ruličky. Začni dvěma protějšími rohy, pak přilep zbylé dva.",
+    ]
+  - [
+      "Zkontroluj důlek",
+      "Dřepni si, ať máš oči ve výšce střechy. Prostředek látky má viset asi 2 cm pod okraji ruliček. Visí víc? Odlep jeden roh a látku trochu přitáhni. Visí míň? Trochu ji povol.",
+    ]
+  - [
+      "Změř míček",
+      "Polož míček na tečku a pusť ho. ⏳ Pomalu počítej do 5. Podrž pravítko nad látkou vedle míčku a nulu dej k tečce. Dívej se shora. Které číslo je u středu míčku? Zapiš ho. Zůstal na tečce? Zapiš 0.",
+    ]
+  - [
+      "Sniž roh",
+      "Sundej míček. Odlep roh od ruličky s čárkami. Ohyb přilož k čárce 3 cm a špičku znovu přelep. Změř míček. Pak stejně posuň roh k čárce 6 cm. Ostatní rohy nech nahoře.",
+    ]
+checks:
+  - [
+      Míček při 6 cm zůstal na tečce,
+      "Důlek je moc hluboký. Vrať roh nahoru, látku trochu přitáhni a měř znovu od 0 cm.",
+    ]
+  - [
+      Rulička se naklání,
+      "Zastav a sundej míček. Postav ruličku zpátky k rohu čtverce a dole ji přilep dalším kouskem pásky.",
     ]

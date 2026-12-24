@@ -1,10 +1,27 @@
-# Representative fixture, centimetres. The open and closed angles are illustrative.
-compass_center: [3.4, -0.75]
+# Centimetres. A round compass lies on a thin card square and six turns of bell wire pass over it.
+square: 8
+card_thickness: 0.1
 compass_diameter: 5.2
-compass_height: 0.68
+compass_height: 0.8
+rim: 0.3
 needle_length: 3.8
-bridge_y: [-4.25, 2.75]
-wire_z: 1.65
-wire_radius: 0.12
-return_x: -8.0
-needle_angles: [0, 35, 0]
+needle_width: 0.5
+wire_length: 200
+wire_diameter: 0.11
+gap: 1
+turns_per_side: 3
+wire_pitch: 0.12
+tail: 45
+strip: 1
+# Rounds of slack in each tail and their radii.
+slack: [2.15, 1.9]
+# The square lies left of the bulb and the cell. Iron parts stay at least this far from the compass.
+clearance: 20
+square_at: [-13.7, -0.2]
+tag_at: [-1.3, 5]
+clip_gap: 2.6
+lamp_at: [13.7, 3.6]
+holder: [6.0, 2.05]
+holder_at: [13.9, -3.3]
+cell_length: 5.0
+cell_diameter: 1.44

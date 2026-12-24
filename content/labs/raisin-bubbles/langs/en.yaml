@@ -1,29 +1,54 @@
 title: Bubbles on a raisin
-question: 🔮 Predict – Where on a raisin is the first bubble?
+question: 🔮 Predict – Where on a raisin will the first bubbles pop up?
 materials:
-  - item: 🍇 6 dry raisins of the same size
+  - item: 🍇 8 dry raisins
+    detail: 7 larger, 1 small
   - item: 💧 Sparkling and still water
-    detail: 500 ml each, room temperature
+    detail: 250 ml each
+  - item: 🧾 Paper towel
 tools:
   - item: 🥛 2 matching clear plastic cups
-  - item: 📏 Ruler and 🕒 stopwatch
-  - item: 🔍 Magnifier
-    alternative: or just use your eyes
+  - item: 📏 Ruler, ✏️ pencil and 🕒 stopwatch
+  - item: 🥄 Spoon and 🔍 magnifier
+    alternative: or just your eyes
 steps:
-  - 🧑 With an adult, pour still water on the left, freshly opened sparkling on the right. 📏 Fill each to 4 cm. Close the bottle at once.
-  - 🧑 Drop a raisin in the left cup. An adult times 30 s. 🔍 Watch a crease from the side.
-  - ✅ Write “crease” or “elsewhere”. No bubble? Write 0. Unsure where? Use “?”.
-  - Try the other cup with a new raisin. 🧑 Rinse the cups together. Try two more pairs, each with fresh water and new raisins.
-rows: [Trial, Still, Sparkling]
+  - 🧑 An adult opens new sparkling water. Pour both 📏 4 cm deep, still water on the left. Wipe up spills.
+  - Guess – crease or bump? Drop a larger raisin in on the left. Start the 🕒 stopwatch. Taste nothing.
+  - 🔍 Watch from the side for 30 s. ✅ Where do bubbles first pop up? Write crease, bump or everywhere. None? Write 0.
+  - Lift it out with a 🥄 spoon. Drop a new one in on the right. Test 3 pairs. Watch the last for 2 min. What does it do?
+rows: [Pair, Still, Sparkling]
 variants: ["1.", "2.", "3."]
-reason: Did you guess right? Sparkling water holds dissolved gas. It collects easily on rough spots of the raisin’s skin, so bubbles grow there, as on a lemonade glass.
-help: Help with water and timing at a table indoors. No eating or drinking. Stop and wipe up spills.
+reason: Was your guess right? Sparkling water hides a gas. It gathers at tiny fibres on the skin and makes bubbles. Enough of them carry the raisin up. Find bubbles in a glass of lemonade.
+help: Open the sparkling water and stay close. Toddlers can choke on raisins. Keep them away. Do not eat or drink anything.
 challenges:
-  - Show your bubble’s start.
-  - Which water gave more zeros?
-  - Guess new bubbles. Check at 15 and 30 s.
-how: 🛠️ Build your test station
+  child: Drop a larger and a small raisin into sparkling water. Which floats up more often in 2 min?
+  teen: Drop a torn raisin into sparkling water. Do bubbles start on the skin or in the tear? Guess and check.
+easier: A younger helper watches the clock and calls “stop” at 30 s.
+next: What can a bubble do inside a submarine?
+how: 🛠️ Prepare the cups
 why: 💡 Understand bubbles
 test: 🧪 Test three pairs
 improve: 🚀 Improve the test
 gap: Water depth in each cup
+construction:
+  - [
+      "Pour equal water",
+      "Hold the ruler against the cup. Zero belongs where the water starts inside. Use water of the same warmth. Pour still water on the left up to 4 cm. 🧑 An adult opens the sparkling water. Pour it on the right to the same height and close the bottle at once.",
+    ]
+  - [
+      "Find a crease and a bump",
+      "Look at a dry raisin through the magnifier. A crease goes in. A bump sticks out. Where do you expect the first bubbles? Write down your guess.",
+    ]
+  - [
+      "Watch from the side",
+      "Drop the raisin in and start the stopwatch at once. Bring your eyes level with the raisin and hold the magnifier in front of the cup. Count only bubbles that cling to the raisin. After 30 s, stop and write the place. Does it float up sooner? Keep watching it.",
+    ]
+checks:
+  - [
+      "There is not one bubble in the sparkling water",
+      "The water has gone flat. Pour it away and pour in freshly opened water. Then try a new raisin.",
+    ]
+  - [
+      "Bubbles on the wall hide the raisin",
+      "Turn the cup until you see the raisin between the bubbles. Do not count bubbles on the wall.",
+    ]

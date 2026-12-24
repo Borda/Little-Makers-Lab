@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: mirror-arm
 views:
-  preview: { position: [22, -38, 42], target: [4, 0, 5], scale: 52, size: [1160, 680] }
-  lab: { position: [22, -38, 42], target: [4, 0, 5], scale: 54, size: [1160, 580] }
-minutes: 75
+  preview: { position: [0, -95, 34], target: [0, 0, 10], scale: 82, size: [1160, 680] }
+  lab: { position: [0, -95, 26], target: [0, 0, 9.5], scale: 79, size: [1440, 600] }
+minutes: 90
 age: 10–12
+next: two-joint-excavator
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A + B
+caption: A
 comparison: drawings/angles.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

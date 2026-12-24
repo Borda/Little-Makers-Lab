@@ -3,25 +3,28 @@ question: 🔮 Odhadni – Který směr šustění poznáš nejsnáze?
 materials:
   - item: 📄 1 list papíru
   - item: 🟨 3 proužky pásky
+    detail: 12 cm
 tools:
-  - item: 🪑 Stabilní židle
+  - item: 💺 Stabilní židle
   - item: 📏 Metr
   - item: ✏️ Tužka
 steps:
-  - 🧑 V tichu si sedni. Dospělý odměří 1 m od tvé hlavy a označí páskou 3 místa podle obrázku.
-  - 🧑 Seď čelem vpřed a zavři oči. Spoluhráč zašustí papírem nad značkou ve výšce tvých uší.
-  - Ukaž směr a dej znamení, že máš tip. Otevři oči a ✅ ověř, jestli tam stojí spoluhráč.
-  - Spoluhráč míchá pořadí. Hraj 3× z každého místa. Zapiš trefy.
+  - 🧑 Dospělý přidrží začátek metru pod středem židle. Nalep pásku 1 m od něj vlevo, vpředu i vzadu.
+  - Kolikrát ze 3 poznáš každé místo? Nakresli tečky do sloupce Můj tip. Sedni si čelem k přední pásce.
+  - Zavři oči, zakryj uši a počítej do 10. Spoluhráč si tiše stoupne za pásku s papírem ve výši tvých uší.
+  - Odkryj uši. Až papír zašustí, ukaž směr a otevři oči. ✅ Zapiš trefu tečkou, omyl čárkou. Hraj 3× z každého místa na přeskáčku.
 rows: [Odkud šustí, Můj tip, Trefy z 3]
-variants: [Vlevo, Vpředu, Vpravo]
-reason: Zvuk zleva dorazí do levého ucha dřív než do pravého. Mozek tak pozná směr.
-help: Ukliďte cestu. Šustěte krátce a tiše až po doznění kroků. Při nepohodlí skončete.
+variants: [Vlevo, Vpředu, Vzadu]
+reason: Zvuk zleva dorazí do levého ucha dřív než do pravého, tak mozek pozná stranu. Zepředu i zezadu dorazí k oběma naráz a nápověda chybí. Sedí to s tipem? Tak hledáš i zvonící telefon.
+help: Natrhejte pásku a ukliďte cestu. Šustěte krátce a tiše. Při nepohodlí skončete.
 challenges:
-  - Vyměňte role. Zašusti a počkej na tip.
-  - O kolik tref vede tvůj nejlepší směr?
-  - Tipni trefy. Z jedné značky zkus 3 tichá šustnutí ve výšce uší a 3 níž.
+  young: Vyměňte si role. Zašusti a sleduj, kam spoluhráč ukáže.
+  child: O kolik tref se liší tvé nejlepší a nejhorší místo?
+  teen: Nech pravé ucho zakryté i při šustění. Tipni trefy a hraj znovu.
+easier: Začni jen s páskou vlevo a vpředu. Nic nezapisuj.
+next: Uši našly směr. Odhadnou dvě oči i vzdálenost?
 how: 🛠️ Připrav místa pro šustění
 why: 💡 Pochop, jak slyšíš směr
 test: 🧪 Porovnej odhady směru
 improve: 🚀 Vylepši hru
-gap: Od hlavy ke značce
+gap: Od středu židle k pásce

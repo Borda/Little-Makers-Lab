@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: house-ventilation
 views:
   preview: { position: [50, -88, 52], target: [-3, -3, 5], scale: 50, size: [1440, 880] }
   lab: { position: [48, -92, 48], target: [-3, -3, 5], scale: 50, size: [1440, 760] }
 minutes: 25
-age: 6–12
+age: 7–12
+next: paper-windsock
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 10 cm
 comparison: drawings/windows.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

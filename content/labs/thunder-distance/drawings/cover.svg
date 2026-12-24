@@ -1,25 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="348" viewBox="0 0 660 348">
-  <rect x="8" y="8" width="646" height="333" rx="29" fill="#b8cbdb" data-map="hide"/>
-  <path d="M31 68h596v238H31Z" fill="#748ba0" opacity=".37" data-map="hide"/>
-  <path d="M27 58h601v237H27Z" fill="#fcf1d8" stroke="#577188" stroke-width="3.2"/>
-  <path d="M94 214h474" fill="none" stroke="#283653" stroke-width="5" stroke-linecap="round"/>
-  <path d="M567 205l19 9-19 9Z" fill="#283653"/>
-  <rect x="65" y="89" width="104" height="103" rx="5" fill="#ffe5a0" stroke="#956b31" stroke-width="3"/>
-  <rect x="347" y="89" width="104" height="103" rx="5" fill="#ded5f2" stroke="#75628f" stroke-width="3"/>
-      <g transform="translate(117 139) scale(1.58)">
-        <path d="M2-21-19 4h16l-7 20 26-30H1l9-15Z" fill="#edb631" stroke="#734320" stroke-width="2.7" stroke-linejoin="round"/>
-      </g>
-      <g transform="translate(399 140) scale(1.45)">
-        <circle cx="-24" cy="0" r="4" fill="#514988"/>
-        <path d="M-14-10q12 10 0 20M-3-15q17 15 0 30M10-20q21 20 0 40" fill="none" stroke="#514988" stroke-width="4" stroke-linecap="round"/>
-      </g>
-  <path d="M117 203v23" stroke="#283653" stroke-width="5"/>
-      <text x="117" y="270" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#283653">0</text>
-  <path d="M258 203v23" stroke="#283653" stroke-width="5"/>
-      <text x="258" y="270" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#283653">3</text>
-  <path d="M399 203v23" stroke="#283653" stroke-width="5"/>
-      <text x="399" y="270" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#283653">6</text>
-  <path d="M540 203v23" stroke="#283653" stroke-width="5"/>
-      <text x="540" y="270" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44" fill="#283653">9</text>
-      <text x="592" y="270" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#283653">s</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 276" stroke-linecap="round" stroke-linejoin="round">
+  <title>A time line with lightning on zero and thunder waiting beside it</title>
+  <rect x="4" y="4" width="562" height="268" rx="24" fill="#B8CBDB" data-map="hide"/>
+  <rect x="48" y="12" width="355.2" height="252" rx="2" fill="#FCF1D8" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M117.6 146h216" fill="none" stroke="#153449" stroke-width="3.5"/>
+  <path d="M117.6 139v14" fill="none" stroke="#153449" stroke-width="3.5"/>
+  <path d="M189.6 139v14" fill="none" stroke="#153449" stroke-width="3.5"/>
+  <path d="M261.6 139v14" fill="none" stroke="#153449" stroke-width="3.5"/>
+  <path d="M333.6 139v14" fill="none" stroke="#153449" stroke-width="3.5"/>
+  <text data-role="reading" x="117.6" y="183.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">0</text>
+  <text data-role="reading" x="189.6" y="183.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">3</text>
+  <text data-role="reading" x="261.6" y="183.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">6</text>
+  <text data-role="reading" x="333.6" y="183.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">9</text>
+  <text data-role="reading" x="360" y="184" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">s</text>
+  <rect x="93.6" y="83.2" width="48" height="48" rx="2" fill="#FFE5A0" stroke="#8A5A12" stroke-width="2.4"/>
+  <g transform="translate(117.6 107.2) scale(0.75)">
+    <path d="M2-21-19 4h16l-7 20 26-30H1l9-15Z" fill="#EDB631" stroke="#8A5A12" stroke-width="2.7" stroke-linejoin="round"/>
+  </g>
+  <rect x="466" y="83.2" width="48" height="48" rx="2" fill="#DED5F2" stroke="#514988" stroke-width="2.4"/>
+  <g transform="translate(490 107.2) scale(0.8)">
+    <path d="M-14-10q12 10 0 20M-3-15q17 15 0 30M10-20q21 20 0 40" fill="none" stroke="#514988" stroke-width="4"/>
+  </g>
 </svg>

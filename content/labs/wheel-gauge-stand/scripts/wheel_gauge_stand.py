@@ -1,78 +1,153 @@
-"""Build the two-hole wheel and its gauge stand.
+"""Build the wheel, its two notched boxes and the standing gauge.
 
-Purpose: Check the ideal rim clearances for both axle holes.
-Scope: Model the assembled stand on a level table, in centimetres.
+Purpose: Check the gap under the wheel for each axle hole and the clearances around it.
+Scope: Model the assembled stand on a level table, in centimetres. Friction and bending are left out.
 Usage: Run make model wheel-gauge-stand.
-Outputs: Blender scene and minimum and maximum pointer clearances.
-Failure: Raise if any input creates interference or unusable dimensions.
+Outputs: Blender scene and the smallest and largest gap for holes A and B and the outermost choice for C.
+Failure: Raise if the wheel meets the table, the gauge or a box, or if the skewer leaves a notch.
 Used by: The lab's studio model and render commands.
 """
 
-from math import pi
+from math import cos, hypot, pi, sin
 
 import bpy
-from geometry import check_length, flat_disc, mesh_extent
+from geometry import check_length, mesh_bounds, mesh_object
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
 
-def _axial(name: str, position: tuple, radius: float, length: float, finish: bpy.types.Material) -> bpy.types.Object:
-    """Place a cylindrical part along the axle direction."""
-    result = flat_disc(name, position, radius, length, finish)
-    result.rotation_euler.x = pi / 2
-    return result
+def _along(name: str, x: float, z: float, radius: float, length: float, finish: bpy.types.Material) -> bpy.types.Object:
+    """Place a cylinder along the axle, which runs from left to right."""
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=96, radius=radius, depth=length, location=(x, 0, z), rotation=(0, pi / 2, 0)
+    )
+    part = bpy.context.object
+    part.name = name
+    part.data.materials.append(finish)
+    return part
 
 
-def _bore(part: bpy.types.Object, cutter: bpy.types.Object) -> None:
-    """Remove the tool volume and leave a real opening in the part."""
-    modifier = part.modifiers.new("Axle hole", "BOOLEAN")
-    modifier.object = cutter
-    bpy.context.view_layer.objects.active = part
-    bpy.ops.object.modifier_apply(modifier=modifier.name)
-    bpy.data.objects.remove(cutter, do_unlink=True)
+def _notched_wall(name: str, x: float, d: dict, finish: bpy.types.Material) -> bpy.types.Object:
+    """Cut a V down from the top edge of the wall that faces the wheel."""
+    _, width, height = d["box"]
+    half, notch = width / 2, d["notch_half_width"]
+    outline = [
+        (-half, 0),
+        (half, 0),
+        (half, height),
+        (notch, height),
+        (0, d["notch_height"]),
+        (-notch, height),
+        (-half, height),
+    ]
+    count, wall = len(outline), d["box_wall"] / 2
+    points = [(x + side, y, z) for side in (-wall, wall) for y, z in outline]
+    # Split each face at the notch so that both halves stay convex.
+    halves = [(4, 5, 6, 0), (4, 0, 1), (4, 1, 2, 3)]
+    faces = [tuple(i + shift for i in part) for shift in (0, count) for part in halves]
+    faces += [(i, (i + 1) % count, (i + 1) % count + count, i + count) for i in range(count)]
+    return mesh_object(name, points, faces, finish)
+
+
+def _carton(side: int, d: dict, card: bpy.types.Material, tape: bpy.types.Material) -> None:
+    """Stand an open box beside the wheel and tape its foot to the table."""
+    depth, width, height = d["box"]
+    wall = d["box_wall"]
+    near = side * d["box_gap"] / 2
+    far, middle = near + side * depth, near + side * depth / 2
+    _notched_wall("Notched wall", near + side * wall / 2, d, card)
+    box("Outer wall", (far - side * wall / 2, 0, height / 2), (wall, width, height), card, 0.02)
+    for y in (-1, 1):
+        box("Side wall", (middle, y * (width - wall) / 2, height / 2), (depth, wall, height), card, 0.02)
+        box("Tape on the box", (middle, y * (width / 2 + 0.01), 0.8), (2, 0.03, 1.6), tape, 0)
+        box("Tape on the table", (middle, y * (width / 2 + 0.7), 0.02), (2, 1.4, 0.03), tape, 0)
+    box("Box floor", (middle, 0, wall / 2), (depth, width, wall), card, 0.02)
+
+
+def _gauge(d: dict, white: bpy.types.Material, amber: bpy.types.Material, tape: bpy.types.Material) -> bpy.types.Object:
+    """Fold the foot of the printed gauge towards the reader."""
+    width, height = d["gauge"]
+    foot, x = d["gauge_foot"], d["gauge_gap"] + width / 2
+    card = box("Gauge", (x, 0, height / 2), (width, 0.1, height), white, 0)
+    for z in range(1, int(height), 2):
+        box("Gauge band", (x, -0.055, z + 0.5), (width, 0.02, 1), amber, 0)
+    box("Gauge foot", (x, -foot / 2, 0.05), (width, foot, 0.08), white, 0)
+    box("Tape on the foot", (x, -foot, 0.1), (width + 0.6, 1.6, 0.03), tape, 0)
+    return card
+
+
+def _gap(wheel: bpy.types.Object, hole: float, height: float) -> tuple[float, float]:
+    """Turn the finished wheel once about one hole and measure its lowest point above the table."""
+    lowest = []
+    for step in range(72):
+        turn = 2 * pi * step / 72
+        wheel.location = (0, -hole * cos(turn), height - hole * sin(turn))
+        bpy.context.view_layer.update()
+        lowest.append(mesh_bounds(wheel)[2][0])
+    wheel.location = (0, 0, height)
+    bpy.context.view_layer.update()
+    return min(lowest), max(lowest)
 
 
 def assemble() -> None:
-    """Measure the two rotation ranges and assemble the centred setting."""
+    """Measure one turn about each hole and show the wheel on its centre."""
     d = dimensions()
-    height, radius, offset = d["axle_height"], d["radius"], d["offset"]
-    if not d["axle_radius"] < d["hole_radius"] or not 2 * d["hole_radius"] < offset < radius - d["hole_radius"]:
-        raise ValueError("Both holes must be separate, inside the wheel and clear of the skewer")
-    gap, depth, width = d["stand_gap"], d["box_depth"], d["box_width"]
-    if d["axle_length"] <= gap + 2 * depth or gap <= d["board_thickness"] + 1:
-        raise ValueError("The axle must span both supports and leave room for the wheel and collars")
-    if min(height, d["box_height"] - height, width / 2) <= d["hole_radius"]:
-        raise ValueError("Each support must contain its axle hole")
+    radius, offset, axle = d["radius"], d["offset"], d["axle_radius"]
+    # A round skewer rests on both sloping edges, slightly above the point of the V.
+    rise = d["box"][2] - d["notch_height"]
+    height = d["notch_height"] + axle * hypot(rise, d["notch_half_width"]) / d["notch_half_width"]
+    kraft = material("Kraft cardboard boxes", (0.55, 0.34, 0.16), (6, 14, 14), 0.014)
+    blue = material("Blue printed card", (0.06, 0.36, 0.62), (9, 9, 24), 0.004)
+    pale = material("Pale printed card", (0.42, 0.68, 0.82), (9, 9, 24), 0.004)
+    red = material("Red printed card", (0.75, 0.05, 0.04), (9, 9, 24), 0.004)
+    white = material("White printed card", (0.90, 0.89, 0.84), (9, 9, 24), 0.004)
+    amber = material("Amber printed card", (0.90, 0.52, 0.06), (9, 9, 24), 0.004)
+    tape = material("Yellow tape", (0.88, 0.62, 0.05), (12, 12, 12), 0.003)
+    wood = material("Bamboo skewer wood", (0.72, 0.51, 0.25), (20, 1, 21), 0.005)
+    clay = material("Coral modelling clay", (0.80, 0.16, 0.10), (6, 6, 6), 0.03)
+    dark = material("Dark hole mark", (0.05, 0.09, 0.14), (9, 9, 9), 0)
 
-    kraft = material("Kraft boxes", (0.50, 0.30, 0.13), (6, 14, 14), 0.014)
-    card = material("Blue cardboard", (0.04, 0.33, 0.58), (9, 9, 24), 0.009)
-    tape = material("Yellow tape", (0.82, 0.56, 0.04), (12, 12, 12), 0.003)
-    wood = material("Bamboo", (0.67, 0.48, 0.23), (20, 1, 21), 0.005)
-    wheel = _axial("Cardboard wheel", (0, 0, height), radius, d["board_thickness"], card)
-    for x in (0, offset):
-        _bore(wheel, _axial("Wheel punch", (x, 0, height), d["hole_radius"], 1, wood))
-    pointer_x = d["pointer_x"]
-    stand_top = height - 2
-    box("Gauge support", (pointer_x + 2.5, 0, stand_top / 2), (4, 3.8, stand_top), kraft, 0.03)
-    pointer = box("Cardboard pointer", (pointer_x + 0.3, 0, height - 1), (0.6, 0.22, 2), tape, 0)
-    pointer_tip, _ = mesh_extent(pointer, 0)
-    _, rim = mesh_extent(wheel, 0)
-    centred_gap = pointer_tip - rim
-    check_length("Centred wheel gap", centred_gap, pointer_x - radius)
-    if centred_gap - offset <= 0:
-        raise ValueError("The lowest offset rim must clear the pointer")
-    print(f"Wheel gap A {centred_gap:.2f} cm; gap B {centred_gap - offset:.2f}–{centred_gap + offset:.2f} cm")
+    wheel = _along("Card wheel", 0, height, radius, d["wheel_thickness"], blue)
+    centred = _gap(wheel, 0, height)
+    shifted = _gap(wheel, offset, height)
+    chosen = _gap(wheel, d["own_hole_limit"], height)
+    check_length("Travel at B", shifted[1] - shifted[0], 2 * offset)
+    if chosen[0] <= 0.3:
+        raise ValueError("The outermost hole C must keep the wheel clear of the table")
+    if shifted[1] >= d["gauge"][1]:
+        raise ValueError("The gauge must reach above the largest gap at B")
+    if height - d["clay_radius"] <= d["gauge"][1]:
+        raise ValueError("The clay must turn above the gauge")
+    if d["gauge_gap"] <= d["wheel_thickness"] or d["gauge_gap"] + d["gauge"][0] >= d["box_gap"] / 2:
+        raise ValueError("The gauge must fit between the wheel and the box")
+    if not d["box_gap"] < d["axle_length"] < d["box_gap"] + 2 * d["box"][0]:
+        raise ValueError("Both ends of the skewer must rest inside the boxes")
+    print(f"Skewer {height:.2f} cm above the table")
+    for name, (low, high) in (("A", centred), ("B", shifted), ("outermost C", chosen)):
+        print(f"Gap at {name}: {low:.2f}-{high:.2f} cm")
 
+    # The wheel face turned towards the camera carries the printed marks.
+    face = d["wheel_thickness"] / 2
+    _along("Pale circle", face + 0.005, height, d["own_hole_limit"], 0.01, pale)
+    hole_b = _along("Hole B", face + 0.012, height, d["hole_radius"], 0.02, dark)
+    hole_b.location.y = offset
+    dot = _along("Start dot", face + 0.012, height + 5.2, 0.5, 0.02, red)
+    dot.location.y = 0
+    _along("Skewer", 0, height, axle, d["axle_length"], wood)
     for side in (-1, 1):
-        y = side * (gap + depth) / 2
-        support = box("Cardboard carton", (0, y, d["box_height"] / 2), (width, depth, d["box_height"]), kraft, 0.03)
-        _bore(support, _axial("Carton punch", (0, y, height), d["hole_radius"], depth + 1, wood))
-        _axial("Tape collar", (0, side * 0.42, height), 0.24, 0.38, tape)
-        box("Anchor tape", (0, y, 0.015), (width + 1.4, 1.8, 0.03), tape, 0)
-    _axial("Skewer", (0, 0, height), d["axle_radius"], d["axle_length"], wood)
-    for side in (-1, 1):
-        _axial("Covered end", (0, side * (d["axle_length"] / 2 - 0.2), height), 0.19, 0.4, tape)
+        end = side * (d["axle_length"] / 2 - 0.45)
+        _along("Taped end", end, height, axle + 0.04, 0.9, tape)
+        bpy.ops.mesh.primitive_uv_sphere_add(
+            segments=40, ring_count=20, radius=d["clay_radius"], location=(side * 0.45, 0, height)
+        )
+        ball = bpy.context.object
+        ball.name = "Clay"
+        ball.scale.x = 0.5
+        ball.data.materials.append(clay)
+        bpy.ops.object.shade_smooth()
+        _carton(side, d, kraft, tape)
+    _gauge(d, white, amber, tape)
     table = material("Pale tabletop", (0.70, 0.74, 0.76), (8, 8, 12), 0.008)
-    box("Tabletop", (0, 0, -1), (100, 84, 2), table, 0.08)
-    for position, power in [((-20, -14, 31), 4800), ((15, 17, 26), 2400)]:
-        light(position, Vector((0, 0, 5)), power, 22)
+    box("Tabletop", (0, 0, -1), (120, 100, 2), table, 0.08)
+    for position, power in [((-20, -26, 34), 5200), ((24, 14, 30), 2600)]:
+        light(position, Vector((0, 0, 6)), power, 22)

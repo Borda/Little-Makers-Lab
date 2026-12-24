@@ -1,9 +1,9 @@
 title: Obal pro plastelínové vajíčko
-question: 🔮 Odhadni – Který obal zploští vajíčko nejméně?
+question: 🔮 Odhadni – Ve kterém obalu se vajíčko při pádu zploští nejméně?
 materials:
   - item: 🟤 3 vajíčka z plastelíny
     detail: každé 3 cm
-  - item: 🧵 Látka, 📄 papír, 🔳 bublinky
+  - item: 📄 Papír, 🧵 látka, 🔳 bublinky
     detail: 15 × 15 cm
   - item: 🟨 3 proužky pásky
     detail: po 6 cm
@@ -11,20 +11,21 @@ tools:
   - item: 🟫 Dřevěné prkénko
     alternative: tvrdá podložka
   - item: 🪑 Stůl
-  - item: 📏 Pravítko a ✂️ nůžky
+  - item: 📏 Pravítko, ✏️ tužka a ✂️ nůžky
 steps:
-  - 🟤 Uválej tři vajíčka 3 cm. 🧑 Dospělý ustřihne čtverce.
-  - Zvol první obal. Zabal vejce. Rohy stáhni a 🟨 slep.
-  - 🟫 Prkénko polož k hraně 🪑 stolu. Drž balíček u desky a pusť ho.
-  - Rozbal vajíčko. 📏 Změř plošku v mm.
+  - 🟤 Uválej tři vajíčka široká 3 cm. ✂️ Vystřihni čtverec z papíru. 🧑 Dospělý ustřihne látku a bublinky.
+  - Polož vajíčko na střed čtverce. Stáhni rohy do stopky a 🟨 slep ji. Ke každému obalu si tipni plošku.
+  - 🟫 Polož prkénko na podlahu k hraně 🪑 stolu. Nohy dej stranou. Drž balíček za stopku, spodkem ve výšce desky. Pusť ho.
+  - Rozbal vajíčko. 📏 Změř plošku v mm. Zkus další obal.
 rows: [Obal, Můj tip, Ploška (mm)]
 variants: [Papír, Látka, Bublinky]
-reason: Měkký obal se stlačí, vajíčko zastaví na delší dráze a podlaha ho tlačí slaběji. Vyšel ti tip? Stejně chrání řidiče airbag.
-help: Plastelína a fólie ne pro děti do tří let. Nohy mimo prkénko.
+reason: Náraz vajíčko zploštil. Měkký obal se stlačí, vajíčko brzdí déle, a tak ho prkénko tlačí slaběji. Vyšel ti tip? Stejně chrání airbag lidi v autě.
+help: Plastelína a fólie nepatří dětem do tří let. Nohy patří mimo prkénko.
+easier: Mladší pomocník uválí vajíčka a po pádu na nich hledá plošku.
+next: Měkký obal vajíčko zbrzdil. Teď slož papírový polštář.
 challenges:
-  - Ukaž razítko výletu na vejci.
-  - Porovnej krajní šířky plošek v mm.
-  - Tipni a změř plošku u nového vejce v papírové harmonice.
+  child: Pusť papírový balíček i z výšky kolen. O kolik mm se plošky liší?
+  teen: Slož papír do harmoniky a zabal vajíčko. Tipni plošku a změř ji.
 how: 🛠️ Zabal vajíčko
 why: 💡 Pochop, jak obal chrání
 test: 🧪 Vyzkoušej tři obaly
@@ -32,18 +33,32 @@ improve: 🚀 Vylepši obal
 gap: Šířka vajíčka
 construction:
   - [
-      "Uválej vajíčko",
-      "Uválej z plastelíny kuličku. Přilož ji k pravítku: má být široká 3 cm. Uválej tři stejná vajíčka. Jsou všechna stejně široká?",
+      "Uválej tři vajíčka",
+      "Válej kousek plastelíny pod prsty na všechny strany, až je z něj kulička. Přilož ji k pravítku od nuly. Má být široká 3 cm. Přidej nebo uber plastelínu. Uválej tak tři vajíčka. Jsou všechna stejně široká?",
+    ]
+  - [
+      "Připrav tři čtverce",
+      "Narýsuj do rohu papíru čtverec 15 × 15 cm a vystřihni ho. 🧑 Dospělý podle něj ustřihne látku a bublinkovou fólii. Teď máš tři stejné čtverce.",
     ]
   - [
       "Zabal vajíčko",
-      "🧑 Dospělý ustřihne tři čtverce 15 × 15 cm. Polož vajíčko na střed čtverce. Zvedni všechny čtyři rohy nad vajíčko a stáhni je do stopky. Drží vajíčko uvnitř?",
+      "Polož vajíčko na střed čtverce. Zvedni všechny čtyři rohy nad vajíčko a stáhni je prsty do stopky. Drží vajíčko uvnitř?",
     ]
   - [
       "Slep stopku",
-      "🟨 Omotej stopku proužkem pásky 6 cm. Zabal stejně i zbylá dvě vajíčka. Má každý balíček stopku nahoře a vajíčko uvnitř?",
+      "Jednou rukou drž stopku. Druhou rukou omotej 🟨 proužek pásky 6 cm těsně nad vajíčkem a přitiskni jeho konec. Zabal stejně i zbylá dvě vajíčka.",
     ]
   - [
-      "Pusť u stolu",
-      "🟫 Prkénko polož na podlahu těsně k hraně stolu. Drž balíček nad prkénkem, spodkem ve výšce desky stolu. Pusť ho a nepostrkuj. Dopadl na prkénko?",
+      "Pusť balíček vedle stolu",
+      "🟫 Polož prkénko na podlahu k hraně stolu. Nohy dej stranou. Drž balíček za stopku nad středem prkénka. Jeho spodek je ve výšce desky stolu. Pusť ho a nepostrkuj. Dopadl na prkénko?",
+    ]
+  - [
+      "Změř plošku",
+      "Rozbal vajíčko opatrně a nemačkej ho. Otáčej jím, až najdeš plošku. 📏 Nulu přilož k jednomu okraji plošky v nejširším místě. Na druhém okraji přečti milimetry. Číslo 1 znamená 10 mm. Na obrázku má ploška 14 mm. Zapiš tu svou.",
+    ]
+checks:
+  - ["Balíček se otevřel", "Uválej vajíčko znovu do kuličky. Omotej pásku těsně nad ním a pevně přitiskni její konec."]
+  - [
+      "Balíček minul prkénko",
+      "Uválej vajíčko znovu do kuličky. Posuň prkénko přímo pod balíček a pusť ho ještě jednou.",
     ]

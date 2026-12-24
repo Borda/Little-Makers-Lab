@@ -1,5 +1,5 @@
 title: Tank level switch
-question: 🔮 Predict – How often will the filling pump start with one mark or two?
+question: 🔮 Predict – A tank’s level rises and falls. How many times will you start the pump with one mark, and with two?
 materials:
   - item: 📄 2 sheets of A4 card
     detail: one pale and one blue
@@ -10,18 +10,19 @@ tools:
   - item: 🖊️ Marker
     alternative: pencil
 steps:
-  - Build as shown. Align A with the right wall and tank floor. Show 0 on the token.
-  - "Guess both counts. Read the blue row from the left (8, 6, 4, 6…). Move the water’s top edge to each level in turn. Choose who needs the water in your tank."
-  - For A, show I below 5, else 0. Tally only changes from 0 to I on scrap card. ✅ Record the total.
-  - Fit B. Reset to 8 and 0. Replay the row. Show I below 3 and 0 at 7 or more. At 3–6 keep the last state. Count afresh.
+  - Build the tank as shown. Under My guess, write the number of starts for one mark and for two.
+  - Put the one-mark strip by the wall without numbers. Set the water’s top edge to 8, token to 0.
+  - Slide the water along the blue row, left to right. Each time, match the token to the field by the water’s top edge. At each turn from 0 to I, tally under Starts.
+  - Return the water to 8 and the token to 0. Swap in the other strip. Replay the same row. In the empty field, leave the token. ✅ Count the tallies and write the difference.
 rows: [Strip, My guess, Starts]
-variants: [A, B, Difference]
-reason: Check your guess. Between marks the token keeps its state, so small changes cause no switch. A thermostat can do this for heating.
-help: Help measure and cut at the table as needed. The child moves the paper level by hand.
+variants: [1 mark, 2 marks, Difference]
+reason: Was your guess right? At one mark, a small change starts the pump again. Between two, the token keeps its state, so small changes start nothing. A thermostat can run heating like this.
+help: Show how to put the ruler’s zero at an edge. Choose round-tipped scissors. The child moves water and token.
+easier: A younger helper calls “pump on” when the token shows I.
+next: Can paper also remember how often you tilt it?
 challenges:
-  - "Call ‘pump on’ when you turn the token to I."
-  - "How many pump starts apart are the two rules?"
-  - "Predict the counts with the same row except a final 2 instead of 8. Start both strips at 8 with the token on 0."
+  child: Start again from 8 and 0. Guess the difference for two rows in succession. Play them with each strip.
+  teen: Change one number in the row to 2 or 8. Guess the new counts. Play it from 8 and 0 with both strips.
 how: 🛠️ Build a paper tank
 why: 💡 Understand the switch
 test: 🧪 Compare the starts
@@ -29,10 +30,19 @@ improve: 🚀 Change the test
 gap: Distance between ticks
 construction:
   - - Draw the tank
-    - Cut a 14 × 14 cm square. Draw a tank 8 cm wide and 9 cm high as shown. Mark the ticks on the left wall 1 cm apart. Start with zero at the bottom.
+    - Cut a 14 × 11 cm board from the pale card. Draw the tank floor 1 cm above the lower edge. Start 3 cm from the left edge and make the floor 8 cm long. Draw a wall 9 cm high up from each end of the floor.
+  - - Draw the scale
+    - Hold the ruler along the left wall with its zero on the floor. Draw a tick at every centimetre from 0 to 9. Beside the wall write only the numbers 0, 2, 4, 6 and 8.
   - - Make two strips
-    - Cut two pale strips 2 × 9 cm. Label them A and B. Draw a line on strip A 5 cm from its base. Draw two lines on B at 3 and 7 cm from its base.
-  - - Make the level and token
-    - Cut a blue water strip 7 × 1 cm. Cut a pale token 2 × 2 cm. Write 0 (off) on one side and I (on) on the other.
-  - - Set the start
-    - Place A against the right wall. Align its lower edge with the tank bottom. Lay the blue strip inside with its top edge at 8. Turn the token to show 0.
+    - Cut two strips 2 × 9 cm from the pale card. On the first, draw one mark 5 cm from the lower end. On the second, draw two marks, 3 cm and 7 cm from the lower end.
+  - - Write the fields
+    - On both strips write I in the lowest field and 0 in the top field. Leave the field between the two marks empty.
+  - - Make the water and token
+    - Cut the water 7 × 1 cm from the blue card. Cut a token 2 × 2 cm from the pale card. Write 0 (pump off) on one side and I (pump on) on the other.
+  - - Learn to run the pump
+    - Find the field beside the top edge of the water. At field 0, turn the token to 0. At field I, turn it to I. At the empty field, leave the token as it lies. Try all three fields.
+checks:
+  - - The lower edge shows the number
+    - Slide the water down. Its top edge belongs at the number.
+  - - The mark is not midway between 4 and 6
+    - Slide the strip down until its lower end rests on the tank floor.

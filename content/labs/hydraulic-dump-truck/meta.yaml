@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: hydraulic-dump-truck
 views:
-  preview: { position: [30, -42, 34], target: [0, -2, 7], scale: 42, size: [1160, 680] }
-  lab: { position: [30, -42, 34], target: [0, -2, 7], scale: 46, size: [1160, 580] }
+  preview: { position: [-14, -76, 34], target: [-1, -2, 8.6], scale: 52, size: [1440, 880] }
+  lab: { position: [-14, -76, 30], target: [-1, -2.5, 8.6], scale: 62, size: [1440, 660] }
 minutes: 45
 age: 10–12
+next: mirror-arm
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 0–3 cm
-comparison: drawings/curve.svg
+caption: 5 cm
+comparison: drawings/contact.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

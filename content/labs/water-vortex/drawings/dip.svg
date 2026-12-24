@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="216" height="58" viewBox="0 0 216 58">
-  <title>Read the water profile from one side of the bowl to the other</title>
-  <path d="M48 4V46Q108 63 168 46V4" fill="#e2f2f7" stroke="#2b5b77" stroke-width="2.5"/>
-  <path d="M50 17Q108 50 166 17V45Q108 61 50 45Z" fill="#79c8df"/>
-  <path d="M50 17Q108 50 166 17" fill="none" stroke="#2b5b77" stroke-width="3"/>
-  <path d="M50 17H166" stroke="#245f57" stroke-width="1.5" stroke-dasharray="4 4"/>
-  <path d="M108 18V32" stroke="#245f57" stroke-width="2"/>
-  <path d="M108 18 105 23H111ZM108 32 105 27H111Z" fill="#245f57"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 70" stroke-linecap="round" stroke-linejoin="round">
+  <title>Quick water stands high at the wall, slower water lies almost flat</title>
+  <path d="M8 17.75Q46 47.75 84 17.75V62H8Z" fill="#6FC0E0"/>
+  <path d="M8 17.75Q46 47.75 84 17.75" fill="none" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M8 8V62H84V8" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M31.9 10.9L32.8 10.2L33.9 9.4L35.3 8.8L37.0 8.2L38.8 7.7L40.7 7.4L42.8 7.1L45.0 7.0L47.1 7.0L49.2 7.1L51.3 7.4L53.3 7.8L55.1 8.2L56.7 8.8L58.1 9.5L59.2 10.2L60.1 11.0L60.7 11.8L61.0 12.7L60.9 13.5L60.6 14.4L60.0 15.2L59.0 16.0L57.8 16.7L56.4 17.3L54.7 17.9L52.9 18.3L50.9 18.7L48.8 18.9L46.7 19.0L44.5 19.0L42.4 18.8L40.3 18.6L38.4 18.2L36.6 17.7L35.0 17.1L33.7 16.4L32.6 15.7L31.8 14.9L31.2 14.0M32.6 20.9L31.2 14.0L38.1 15.2" fill="none" stroke="#066E69" stroke-width="2.6"/>
+  <path d="M108 8V62" fill="none" stroke="#B9CDD5" stroke-width="2"/>
+  <path d="M132 24.075Q170 31.075 208 24.075V62H132Z" fill="#6FC0E0"/>
+  <path d="M132 24.075Q170 31.075 208 24.075" fill="none" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M132 8V62H208V8" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M155.9 10.9L156.2 10.6L156.6 10.3L157.0 10.0L157.4 9.7L157.9 9.5L158.4 9.2L159.0 8.9L159.6 8.7L160.2 8.5L160.9 8.2L161.6 8.0L162.3 7.9L163.0 7.7L163.8 7.5L164.6 7.4L165.4 7.3L166.2 7.2L167.0 7.1L167.8 7.1L168.7 7.0L169.5 7.0L170.4 7.0L171.2 7.0L172.1 7.1L172.9 7.1L173.8 7.2L174.6 7.3L175.4 7.4L176.2 7.5L176.9 7.7L177.7 7.8L178.4 8.0L179.1 8.2L179.7 8.4L180.4 8.7L181.0 8.9L181.5 9.2L182.1 9.4L182.5 9.7L183.0 10.0M179.9 3.7L183.0 10.0L176.0 10.6" fill="none" stroke="#066E69" stroke-width="2.6"/>
 </svg>

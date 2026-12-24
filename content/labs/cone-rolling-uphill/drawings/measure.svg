@@ -1,13 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="348" height="132" viewBox="0 0 348 132">
-  <path d="M27 109H313" fill="none" stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M55 75L259 67V74L55 82Z" fill="#FAC151" stroke="#153449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M58 82V109H79V81M235 74V109H257V74" fill="#BE884C" stroke="#153449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <g transform="translate(152 55) scale(0.7)">
-<path d="M-78 0L-10 -25Q8 -28 15 -13L78 0L12 24Q0 28 -12 22Z" fill="#50C4CC" stroke="#153449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M-10 -25Q17 -21 17 0Q17 18 2 25" fill="#FAC151" stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-</g>
-  <path d="M235 106V19H252V106Z" fill="#D8E9EF" stroke="#153449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M235 28H247M235 39H241M235 50H247M235 61H241M235 72H247M235 83H241M235 94H247" fill="none" stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M206 55H234" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="271" y="108" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">0 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 131" stroke-linecap="round" stroke-linejoin="round">
+  <title>At the same height the cone sinks deeper between rulers that are further apart</title>
+  <rect x="78.5" y="59.5" width="24.9" height="4" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="136.6" y="59.5" width="24.9" height="4" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M62.5 35.9L120.0 2.7L177.5 35.9L120.0 69.1Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M120.0 67.9L173.5 35.9L150.0 37.9Z" fill="#2E968B"/>
+  <path d="M112.5 7.0L120.0 2.7L127.5 7.0L127.5 64.8L120.0 69.1L112.5 64.8Z" fill="#FFE08A" stroke="#8A5A12" stroke-width="1.8"/>
+  <g data-role="dimension">
+    <path d="M103.4 98L136.6 98M103.4 92L103.4 104M136.6 92L136.6 104" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="120" y="126" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+  </g>
+  <rect x="305.3" y="59.5" width="24.9" height="4" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="429.8" y="59.5" width="24.9" height="4" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M322.5 55.1L380.0 21.9L437.5 55.1L380.0 88.3Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M380.0 87.1L433.5 55.1L410.0 57.1Z" fill="#2E968B"/>
+  <path d="M372.5 26.2L380.0 21.9L387.5 26.2L387.5 83.9L380.0 88.3L372.5 83.9Z" fill="#FFE08A" stroke="#8A5A12" stroke-width="1.8"/>
+  <g data-role="dimension">
+    <path d="M330.2 98L429.8 98M330.2 92L330.2 104M429.8 92L429.8 104" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="380" y="126" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">12 cm</text>
+  </g>
+  <path d="M185.5 35.9L193.8 35.9M199.8 35.9L208.1 35.9M214.1 35.9L222.5 35.9M228.5 35.9L236.8 35.9M242.8 35.9L251.1 35.9M257.1 35.9L265.4 35.9M271.4 35.9L279.8 35.9M285.8 35.9L294.1 35.9M300.1 35.9L308.4 35.9M314.4 35.9L322.7 35.9M328.7 35.9L337.0 35.9M343.0 35.9L351.4 35.9M357.4 35.9L365.7 35.9M371.7 35.9L380.0 35.9" fill="none" stroke="#066E69" stroke-width="2.6" stroke-linecap="butt"/>
+  <path d="M276 38.88L276 55.05M281.1 47.62L276 55.05L270.9 47.62" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

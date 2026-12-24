@@ -1,13 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <g stroke-width="2.7" stroke-linejoin="round">
-    <rect x="23" y="174" width="354" height="12" fill="#f4cf90" stroke="#153449"/>
-    <rect x="119" y="132" width="162" height="36" fill="#97cce5" stroke="#153449"/>
-    <path d="M189 131Q200 114 211 131H204V190L240 194H160L196 190V131Z" fill="#ec985d" stroke="#153449" />
-    <g transform="translate(200 20) rotate(90)">
-    <path d="M0 0H82m-12 -9l12 9 -12 9" fill="none" stroke="#236baa" stroke-width="5"/>
-    </g>
-    <rect x="221" y="132" width="11" height="36" fill="#ffffff" stroke="#153449"/>
-    <rect x="248" y="132" width="11" height="36" fill="#ffffff" stroke="#153449"/>
-    <text x="302" y="96" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">Ø 4 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 252" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cut two discs and glue them on top of each other</title>
+  <circle cx="104" cy="118" r="84" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="128" cy="118" r="4.6" fill="#153449"/>
+  <circle cx="152" cy="118" r="4.6" fill="#153449"/>
+  <circle cx="104" cy="118" r="4.6" fill="#153449"/>
+  <g data-role="dimension">
+    <path d="M104 22L128 22M104 16L104 28M128 16L128 28" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="96" y="30" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">1 cm</text>
   </g>
+  <path d="M104 26V112M128 26V112" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
+  <g data-role="dimension">
+    <path d="M104 150L152 150M104 144L104 156M152 144L152 156" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="128" y="180" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">2 cm</text>
+  </g>
+  <path d="M104 124V145M152 124V145" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
+  <g data-role="dimension">
+    <path d="M20 214L188 214M20 208L20 220M188 208L188 220" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="104" y="242" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">Ø 7 cm</text>
+  </g>
+  <path d="M230 172V181A76 30 0 0 0 382 181V172Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="2"/>
+  <ellipse cx="306" cy="172" rx="76" ry="30" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M230 96V105A76 30 0 0 0 382 105V96Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="2"/>
+  <ellipse cx="306" cy="96" rx="76" ry="30" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <ellipse cx="306" cy="96" rx="4" ry="2.2" fill="#153449"/>
+  <ellipse cx="328" cy="96" rx="4" ry="2.2" fill="#153449"/>
+  <ellipse cx="350" cy="96" rx="4" ry="2.2" fill="#153449"/>
+  <path d="M306 134L306 158M312.2 148.9L306 158L299.8 148.9" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-symbol="actions/glue" transform="translate(254 36) scale(0.75 0.75)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
+<path fill="none" d="M11 24L24 11M11 39L39 11M12 53L53 12M25 53L53 25M40 53L53 40" stroke="#3DB574" stroke-width="3.4"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="#FFFFFF"/>
+<path d="M44.4 31.5Q46.5 36 45.3 39A13.5 13.5 0 0 1 22.5 46.5Q33 48.5 39 42.5Q43.2 38 44.4 31.5Z" fill="#CDE6D6"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="none" stroke="#1F6B45"/>
+<path fill="none" d="M23.5 35Q24 31.5 26.4 27.8" stroke="#A9E5C3" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end actions/glue -->
+  </g>
+  <text data-role="count" x="316" y="45" text-anchor="start" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">2×</text>
 </svg>

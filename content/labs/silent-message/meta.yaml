@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: silent-message
 views:
   preview: { position: [8, -54, 29], target: [0, 0, 6], scale: 45, size: [1440, 720] }
   lab: { position: [6, -57, 28], target: [0, 0, 6], scale: 45, size: [1440, 650] }
-minutes: 15
+minutes: 20
 age: 7–12
+next: signal-flags
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: "3"
+caption: "6"
 comparison: drawings/lips.svg

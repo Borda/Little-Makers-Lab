@@ -1,17 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="270" viewBox="0 13 540 270">
-  <path d="M167 219q5-18 66-26 56-3 89 16 11 19-16 29-34 11-95 6-45-4-44-25Z" fill="#c6a9c2"/>
-  <path d="M167 197q0-12 75-14 64 0 78 14v23q-10 14-74 17-64 0-79-16Z" fill="#925e83" stroke="#573d61" stroke-width="3"/>
-  <ellipse cx="243" cy="199" rx="76" ry="21" fill="#aa7196" stroke="#573d61" stroke-width="3"/>
-  <ellipse cx="243" cy="197" rx="60" ry="14" fill="#59405c"/>
-  <path d="M335 121q-2 78-83 86-74 4-95-69-13-61 36-92 45-31 93-4 49 24 49 79Z" fill="#4785a0" stroke="#24485d" stroke-width="3"/>
-  <path d="M172 99q16-49 64-59 30-7 58 16-43-13-74 12-20 13-27 36Z" fill="#80b3c4"/>
-  <path d="M156 120q41 33 115 24 43-6 63-28l-2 21q-32 31-96 30-50 0-76-24Z" fill="#f3ebd2" stroke="#736753" stroke-width="2.5"/>
-  <path d="M179 136l9 5 5 11-12-5Z" fill="#397f65"/>
-  <path d="M229 147l13 1v15l-13-1Z" fill="#b94336"/>
-  <path d="M302 137l13-6-2 15-12 6Z" fill="#4a73a7"/>
-  <ellipse cx="244" cy="35" rx="10" ry="3" fill="#dd9c32"/>
-  <path d="m359 264-32-37-11 10-1-30 30 4-11 10 32 37Z" fill="#df9e33" stroke="#885f29" stroke-width="2.5"/>
-  <path d="M319 115l38-9 5 20-40 9Zm66-15 58-15 5 21-58 15Z" fill="#477486" stroke="#213e4d" stroke-width="2.5"/>
-  <path d="M350 102l26-8 13 9 2 32-27 8-11-9Z" fill="#f7e9c9" stroke="#78694f" stroke-width="2.5"/>
-  <path d="M376 94l3 35 12 6m-12-6-26 5m-6-23-20 17m60-17 43-16" fill="none" stroke="#ac9a7a" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A ball Earth on a cardboard ring with a paper satellite on the table</title>
+  <rect data-map="hide" x="0" y="150" width="720" height="150" rx="12" fill="#EFE3D0"/>
+  <g transform="translate(300 98)">
+    <path d="M-54.6 67.5V115.7A54.6 20.5 0 0 0 54.6 115.7V67.5Z" fill="#D9AE7C" stroke="#8F4A26" stroke-width="2"/>
+    <ellipse cx="0" cy="67.5" rx="54.6" ry="20.5" fill="#C1935F" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M-48.1 102.7L-48.1 118.3L-75.4 124.8L-75.4 111.8L-54.6 111.8L-54.6 102.7Z" fill="#FFD166" stroke="#8A5A12" stroke-width="1.5"/>
+    <path d="M48.1 102.7L48.1 118.3L75.4 124.8L75.4 111.8L54.6 111.8L54.6 102.7Z" fill="#FFD166" stroke="#8A5A12" stroke-width="1.5"/>
+    <rect x="-26" y="140.4" width="52" height="39" rx="1" fill="#FFF9E6" stroke="#4A6273" stroke-width="1.5"/>
+    <path d="M0 173.6V148.2M-13.0 159.9L0 147.4L13.0 159.9" fill="none" stroke="#153449" stroke-width="3"/>
+    <circle cx="0" cy="0" r="91" fill="#8FC9DC" stroke="#1F4E86" stroke-width="2.5"/>
+    <path d="M65.5 -62.2A89.5 89.5 0 0 1 -32.8 83.7A104.6 104.6 0 0 0 65.5 -62.2Z" fill="#74B3CA" stroke="none" stroke-width="0"/>
+    <path d="M-87.9 -20.6L-86.5 -17.2L-84.1 -13.9L-80.8 -10.6L-76.6 -7.5L-71.5 -4.6L-65.7 -1.9L-59.2 0.5L-52.0 2.7L-44.2 4.6L-36.0 6.1L-27.3 7.4L-18.4 8.3L-9.2 8.8L0.0 9.0L9.2 8.8L18.4 8.3L27.3 7.4L36.0 6.1L44.2 4.6L52.0 2.7L59.2 0.5L65.7 -1.9L71.5 -4.6L76.6 -7.5L80.8 -10.6L84.1 -13.9L86.5 -17.2L87.9 -20.6L87.9 27.6L86.5 31.0L84.1 34.3L80.8 37.6L76.6 40.7L71.5 43.6L65.7 46.3L59.2 48.7L52.0 50.9L44.2 52.8L36.0 54.4L27.3 55.6L18.4 56.5L9.2 57.0L0.0 57.2L-9.2 57.0L-18.4 56.5L-27.3 55.6L-36.0 54.4L-44.2 52.8L-52.0 50.9L-59.2 48.7L-65.7 46.3L-71.5 43.6L-76.6 40.7L-80.8 37.6L-84.1 34.3L-86.5 31.0L-87.9 27.6Z" fill="#FFF9E6" stroke="#4A6273" stroke-width="2"/>
+    <text data-role="part" x="0" y="47" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">I</text>
+    <path d="M62.5 -0.7L62.5 47.5" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+    <path d="M-62.5 -0.7L-62.5 47.5" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+    <ellipse cx="0" cy="-84.4" rx="15.6" ry="7.3" fill="#FFD166" stroke="#8A5A12" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(545 236)">
+    <path d="M-70 -14L64 -22L78 12L-60 22Z" fill="#FFF9E6" stroke="#4A6273" stroke-width="2.5"/>
+    <path d="M-25 -17L-15 18M20 -19L32 15" fill="none" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-65 3L-20 0M26 -3L71 -6M-55 -15L-45 21M-40 -16L-30 20M35 -20L48 14M50 -21L63 13" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+    <circle cx="3" cy="-1" r="9" fill="#8FA3B5" stroke="#4A6273" stroke-width="2"/>
+  </g>
 </svg>

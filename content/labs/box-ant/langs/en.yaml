@@ -1,26 +1,50 @@
 title: Ant on a box
-question: 🔮 Predict – Where is the shortest path?
+question: 🔮 Predict – Which edge gives the ant the shortest way to the cross?
 materials:
   - item: 📦 1 thin cardboard box
-    detail: three different edge lengths, 6 whole faces
+    detail: three different edge lengths up to 15 cm
+  - item: 🟨 Sticky tape
 tools:
-  - item: 📏 Long ruler or tape measure, marker
+  - item: 📏 Ruler
+    detail: 30 cm
+  - item: 🖊️ Marker
   - item: ✂️ Scissors for an adult
 steps:
-  - At a table, mark the opposite corners as shown. Copy the dot and the cross onto all 3 faces at their corners.
-  - 🧑 Ask an adult to cut the box into 6 faces and trim off the flaps.
-  - Choose the ant's first route. Pick a face with a dot and a different-sized face with a cross. Join them along equal edges. Put the marks in opposite corners. Use the pictures to guess the shortest path.
-  - ✅ Measure the straight path between the corners and record the length in cm. Try all three shared edge lengths and compare results.
-rows: [Shared edge, My guess, Length (cm)]
+  - At one corner of the box, draw a dot on 3 faces. At the opposite corner, draw a cross on 3 faces.
+  - 🧑 Ask an adult to cut the box into 6 faces, no flaps.
+  - Make three pairs of a dot and a cross. Join equal edges without marks. Guess the shortest path.
+  - ✅ Tape the pairs. Draw and measure straight paths from corner to corner. Record cm and mm. Compare with your guess.
+rows: [Shared edge, My guess, "Length (cm, mm)"]
 variants: [1 · Short, 2 · Middle, 3 · Long]
-reason: After unfolding, a path across the edge straightens out. The straight line is shortest. A diagonal across a lawn is shorter than going round two of its sides.
-help: Cut the thin cardboard. Switch to a thinner box if cutting takes force.
+reason: A short edge joins the faces into a long strip, so the marks are far apart. A long one makes a wider shape, so they are closer. Was your guess right? Straight over a lawn is also shorter than round two sides.
+help: Cut thin card along the edges. Is it hard to cut? Use a thinner box.
 challenges:
-  - Guide the ant and call out the edge crossing.
-  - How much shorter is the shortest path than the longest?
-  - Guess a detour via the end of the edge. On the same faces, measure it and compare with the direct route.
+  child: How many millimetres apart are the longest and the shortest path?
+  teen: Move the crossing 3 cm along the shared edge. Guess how much the path changes. Measure both its parts.
+easier: A younger helper bends a pair along the edge and traces the path.
+next: The ant managed an edge. Try a one-sided strip.
 how: 🛠️ Unfold the box
 why: 💡 Understand the shortcut
 test: 🧪 Measure three paths
 improve: 🚀 Improve the route
 gap: Example box
+construction:
+  - [
+      "Mark two corners",
+      "Choose a corner of the closed box. Draw a dot beside it on all 3 faces. Turn the box. Find the corner where 3 faces without a dot meet. Draw 3 crosses beside it. Does every face have one mark?",
+    ]
+  - [
+      "Lay out the faces",
+      "🧑 An adult cuts the box along its edges and trims off the flaps. Lay all 6 faces on the table, marks facing up. Do you have 3 faces with a dot and 3 with a cross?",
+    ]
+  - [
+      "Make three pairs",
+      "Take a face with a dot and a different-sized face with a cross. Find equal edges on them that no mark touches. Slide them tightly together. Make all 3 pairs like this. Yours may be reversed as in a mirror.",
+    ]
+  - [
+      "Tape, draw and measure",
+      "Tape each pair at both ends of the shared edge. Put the zero of the ruler at the corner with the dot and aim the ruler at the corner with the cross. Hold it still and draw the path. Read cm and mm at the corner with the cross.",
+    ]
+checks:
+  - ["Two faces of the same size are left", "Swap their cross face with the cross face of another pair."]
+  - ["A mark lies beside the shared edge", "Turn the face. Join it by an equal edge without a mark."]

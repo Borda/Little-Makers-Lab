@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236" height="82" viewBox="0 0 236 82">
-  <defs>
-    <rect id="card" width="25" height="40" rx="1.5" stroke-width="1.8"/>
-  </defs>
-  <text x="118" y="18" font-family="Noto Sans, sans-serif" font-size="18" font-weight="bold" fill="#153449" text-anchor="middle">10 &gt; 7</text>
-  <g transform="translate(6.5 31)" stroke="#153449" fill="#FFD258">
-    <g opacity="0.45">
-      <use xlink:href="#card"/>
-      <use xlink:href="#card" x="33"/>
-      <use xlink:href="#card" x="66"/>
-    </g>
-    <path d="M-1 35L92 5" stroke="#485865" stroke-width="3.2" stroke-linecap="round"/>
-    <use xlink:href="#card" x="99"/>
-    <text x="111.5" y="28" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-size="23" font-weight="bold" text-anchor="middle">7</text>
-    <rect x="127.5" y="-6" width="100" height="52" rx="6" fill="#E5F4FF" stroke="#2065AA" stroke-width="2.5"/>
-    <use xlink:href="#card" x="132"/>
-    <use xlink:href="#card" x="165"/>
-    <use xlink:href="#card" x="198"/>
-  </g>
-  <path d="M153 11H184V20" stroke="#2065AA" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M177 16L184 25L191 16Z" fill="#2065AA"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 105" stroke-linecap="round" stroke-linejoin="round">
+  <title>One open card rules out the three cards on one side</title>
+  <rect x="219" y="37" width="158" height="66" rx="8" fill="#DDEBFF" stroke="#1C62A4" stroke-width="2.6"/>
+  <rect x="16" y="42" width="44" height="56" rx="2" fill="#FFF1CC" stroke="#C9AE78" stroke-width="1.5"/>
+  <path d="M57.4 45V95.4H19" fill="none" stroke="#F6E3B4" stroke-width="3"/>
+  <rect x="68" y="42" width="44" height="56" rx="2" fill="#FFF1CC" stroke="#C9AE78" stroke-width="1.5"/>
+  <path d="M109.4 45V95.4H71" fill="none" stroke="#F6E3B4" stroke-width="3"/>
+  <rect x="120" y="42" width="44" height="56" rx="2" fill="#FFF1CC" stroke="#C9AE78" stroke-width="1.5"/>
+  <path d="M161.4 45V95.4H123" fill="none" stroke="#F6E3B4" stroke-width="3"/>
+  <rect x="172" y="42" width="44" height="56" rx="2" fill="#FFD258" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M213.4 45V95.4H175" fill="none" stroke="#F0BC3C" stroke-width="3"/>
+  <text data-role="part" x="194" y="82.96" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">7</text>
+  <rect x="224" y="42" width="44" height="56" rx="2" fill="#FFD258" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M265.4 45V95.4H227" fill="none" stroke="#F0BC3C" stroke-width="3"/>
+  <rect x="276" y="42" width="44" height="56" rx="2" fill="#FFD258" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M317.4 45V95.4H279" fill="none" stroke="#F0BC3C" stroke-width="3"/>
+  <rect x="328" y="42" width="44" height="56" rx="2" fill="#FFD258" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M369.4 45V95.4H331" fill="none" stroke="#F0BC3C" stroke-width="3"/>
+  <path d="M10 90L168 50" fill="none" stroke="#4A6273" stroke-width="4.5"/>
+  <text data-role="count" x="90" y="29" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">3×</text>
+  <text data-role="count" x="298" y="29" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">3×</text>
 </svg>

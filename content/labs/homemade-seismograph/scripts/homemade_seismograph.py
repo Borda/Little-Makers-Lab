@@ -8,7 +8,7 @@ Failure: Raise ValueError when the frame overhangs its board, the tip misses the
 Used by: The project model check and illustrated opening generation.
 """
 
-from math import isclose, sin, tau
+from math import isclose
 
 import bpy
 from studio import box, dimensions, light, material
@@ -24,21 +24,6 @@ def _cylinder(name, location, depth, radius, finish, *, pointed=False):
     obj.name = name
     obj.data.materials.append(finish)
     return obj
-
-
-def _example_trace(z, finish):
-    """Put a short example line on the exposed paper without simulating motion."""
-    trace = bpy.data.curves.new("Ink trace", type="CURVE")
-    trace.dimensions = "3D"
-    trace.bevel_depth = 0.045
-    path = trace.splines.new(type="POLY")
-    path.points.add(48)
-    for index, point in enumerate(path.points):
-        fraction = index / 48
-        point.co = (0.50 * sin(tau * 3 * fraction), -1.1 - 7.2 * fraction, z, 1)
-    obj = bpy.data.objects.new("Example trace", trace)
-    bpy.context.collection.objects.link(obj)
-    trace.materials.append(finish)
 
 
 def assemble() -> None:
@@ -81,13 +66,14 @@ def assemble() -> None:
             kraft,
             0.06,
         )
-        box("Tape foot", (sign * width / 2, near + 1.4, deck + 0.035), (2.9, 2.2, 0.07), tape, 0.025)
+        box("Tape on the board", (sign * 7.8, near - 1, deck + 0.035), (2.4, 2.1, 0.07), tape, 0.025)
+        box("Tape on the box floor", (sign * 7.8, near + 0.8, floor + 0.035), (2.4, 1.8, 0.07), tape, 0.025)
     box("Cardboard back", (0, far - wall / 2, deck + height / 2), (width, wall, height), kraft, 0.06)
 
     strip = box("Paper strip", (0, strip_y, floor + strip_h / 2), d["strip"], paper, 0)
     guide_length = d["guide_length"]
     guide_y = near + 0.35 + guide_length / 2
-    guide_width = 0.62
+    guide_width = d["guide_width"]
     guides = [
         box(
             "Paper guide",
@@ -98,6 +84,10 @@ def assemble() -> None:
         )
         for sign in (-1, 1)
     ]
+    for guide in guides:
+        side = 1 if guide.location.x > 0 else -1
+        for back in (1.7, 6.7):
+            box("Guide tape", (guide.location.x + side * 0.9, near + back, floor + 0.3), (2, 1.4, 0.05), tape, 0.02)
     half_gap = guides[1].location.x - guides[1].dimensions.x / 2
     if half_gap <= strip.dimensions.x / 2 or not (
         near < guide_y - guide_length / 2 < pen_y < guide_y + guide_length / 2 < far - wall
@@ -110,11 +100,18 @@ def assemble() -> None:
     nib = _cylinder("Felt tip", (0, pen_y, top + nib_h / 2), nib_h, nib_r, ink, pointed=True)
     pen = _cylinder("Felt-tip pen", (0, pen_y, top + nib_h + pen_h / 2), pen_h, pen_r, barrel)
     pen_top = pen.location.z + pen.dimensions.z / 2
+    if not isclose(near + d["slit"], pen_y, abs_tol=0.001):
+        raise ValueError("The slit must end above the pen")
     if ceiling - pen_top <= 1 or not isclose(nib.location.z - nib.dimensions.z / 2, top, abs_tol=0.0001):
         raise ValueError("Hang the pen below the ceiling with its nib touching the strip")
     _cylinder("Clay collar", (0, pen_y, pen.location.z), 1.9, d["weight_radius"], clay)
-    _cylinder("Suspension string", (0, pen_y, (ceiling + pen_top) / 2), ceiling - pen_top, 0.045, string)
-    box("String tape tab", (0, pen_y, ceiling - 0.03), (1.55, 1.7, 0.06), tape, 0.02)
+    roof = deck + height
+    slit = material("Dark slit", (0.10, 0.045, 0.02), (8, 8, 8), 0)
+    box("Slit in the roof", (0, near + d["slit"] / 2, roof - wall / 2), (0.16, d["slit"] + 0.04, wall + 0.02), slit, 0)
+    _cylinder("Suspension string", (0, pen_y, (roof + pen_top) / 2 + 0.05), roof - pen_top + 0.1, 0.07, string)
+    box("String over the roof", (0, pen_y + 1.6, roof + 0.07), (0.14, 3.2, 0.14), string, 0.03)
+    box("Tape on the roof", (0, pen_y + 1.8, roof + 0.16), (2.6, 1.9, 0.06), tape, 0.02)
+    _cylinder("Tape round the pen", (0, pen_y, pen_top - 1.4), 2.8, pen_r + 0.04, tape)
 
     for offset in (0, d["pull"]):
         strip.location.y = strip_y - offset
@@ -130,10 +127,12 @@ def assemble() -> None:
             raise ValueError("At the shake limit the nib must still clear the guides and contact the paper")
         print(f"Shake offset {amplitude:g} cm; nib centre {margin:.2f} cm inside the paper edge.")
     print(
-        f"Guide opening {2 * half_gap:.2f} cm for {strip.dimensions.x:g} cm paper; string length {ceiling - pen_top:.2f} cm."
+        f"Guide opening {2 * half_gap:.2f} cm for {strip.dimensions.x:g} cm paper; free string {deck + height - pen_top:.2f} cm."
     )
 
-    _example_trace(top + 0.014, ink)
+    pencil = material("Grey pencil line", (0.10, 0.14, 0.18), (8, 8, 8), 0)
+    for line_y in (near, near + d["pull"]):
+        box("Pencil line on the strip", (0, line_y, top + 0.006), (d["strip"][0], 0.11, 0.012), pencil, 0)
     desk = material("Warm amber table", (0.49, 0.29, 0.14), (0.9, 10, 10), 0.02)
     box("Desk", (0, 0, -0.5), (250, 250, 1), desk, 0)
     light((-16, -24, 30), (0, 0, 8), 11600, 25)

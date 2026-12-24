@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: planet-scale
 views:
   preview: { position: [-12, -32, 54], target: [0, 0, 0], scale: 44, size: [1440, 880] }
   lab: { position: [1, -22, 65], target: [0, 0, 0], scale: 43, size: [1440, 760] }
-minutes: 20
+minutes: 25
 age: 7–12
+next: saturn-rings
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 16.8 cm
+caption: 9 cm
 comparison: drawings/diameters.svg

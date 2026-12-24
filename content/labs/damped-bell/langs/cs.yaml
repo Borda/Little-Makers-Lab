@@ -1,8 +1,8 @@
 title: Zvonek s tlumičem
-question: 🔮 Odhadni – Bude poklička znít i s prstem na okraji?
+question: 🔮 Odhadni – Do kolika napočítáš, než poklička ztichne? A co když se jí dotkneš?
 materials:
-  - item: 🍲 1 kovová poklička s uchem
-    detail: 20 cm, provázek projde uchem
+  - item: 🍲 1 kovová poklička s uchem
+    detail: 20 cm, provázek projde uchem
   - item: 🧶 1 pevný provázek
     detail: 20 cm
 tools:
@@ -10,20 +10,40 @@ tools:
   - item: 📏 1 pravítko
     alternative: metr
 steps:
-  - 🧑 Provlékni provázek uchem. Dospělý drží oba konce. Okraj je 2 cm nad stolem.
-  - Zvol signál pro začátek hry. Tupým koncem tužky zlehka ťukni zprava do okraje a hned ji oddal. Zní ještě tón?
-  - ⏳ Počkej na ticho. Přilož prst zleva na okraj. Ťukni stejně jemně na totéž místo.
-  - ✅ Zapiš obě odpovědi (ano/ne). Zvedni prst. Ze stejného místa zkus ještě dvě dvojice.
+  - Protáhni provázek uchem. 🧑 Dospělý zvedne oba konce a drží je. Změř 2 cm pod okrajem.
+  - Uši drž dál. Tupým koncem tužky zlehka ťukni do okraje a hned ji oddal. Počítej pravidelně, dokud slyšíš tón. Zapiš číslo.
+  - ⏳ Počkej na ticho. Přilož prst na protější okraj a nech ho tam. Ťukni stejně jemně na totéž místo. Zase počítej a zapiš.
+  - ✅ Oba pokusy zopakuj ještě dvakrát. Kde máš menší čísla?
 rows: [Dvojice, Volně, S prstem]
 variants: [První, Druhá, Třetí]
-reason: Vyšel tvůj tip? Ťuknutím kov rozkmitáš. Prst mu při každém kmitu vezme kus pohybu, a tón proto rychle zmizí. Tak bubeník ztiší činel.
+reason: Ťuknutí rozkmitá kov a ten rozkmitá vzduch. Prst okraj brzdí a bere mu pohyb, takže tón zmizí dřív. Vyšel ti tip? Zkus prstem ztišit zvonek na kole.
 help: Doma držte lehkou studenou pokličku s hladkým okrajem dál od uší. Při hluku či klouzání skončete. Provázek ukliďte.
 challenges:
-  - Zahraj hlasem delší zvonění.
-  - Kolikrát tón dozníval bez prstu?
-  - Co udělá dotyk až po stejném ťuku? Ověř tip.
+  child: Vyber si jiný tlumič, třeba rukáv. Do kolika teď napočítáš?
+  teen: Ťukni a dotkni se okraje, až řekneš „dvě“. Tipni si, co uslyšíš.
+easier: Mladší pomocník zavelí „Teď!“ a zvedne ruku, až tón zmizí.
+next: Tady tlumil prst. Co dokáže houbička pod krabičkou?
 how: 🛠️ Postav zvonek
 why: 💡 Pochop tlumení
-test: 🧪 Vyzkoušej dozvuk
+test: 🧪 Počítej, jak dlouho zní
 improve: 🚀 Vylepši pokus
 gap: Okraj nad stolem
+construction:
+  - [
+      Protáhni provázek,
+      "Polož pokličku na stůl uchem nahoru. Prostrč provázek pod uchem. Táhni, až budou oba konce stejně dlouhé.",
+    ]
+  - [
+      Zvedni pokličku,
+      "🧑 Dospělý sevře oba konce v jedné ruce a zvedne je. Druhou ruku pod pokličku nedává. Postav pravítko na stůl a změř 2 cm až k okraji. Visí poklička rovně?",
+    ]
+  - [
+      Ťukni a poslouchej,
+      "🧑 Dospělý pořád drží provázek. Ty vezmi tužku uprostřed, tupým koncem k okraji. Nejdřív ťukni bez prstu. Pak polož špičku prstu na protější okraj, jen lehce, a ťukni znovu. Začni počítat při ťuknutí. Skonči, až tón neslyšíš.",
+    ]
+checks:
+  - [Okraj leží na stole, "🧑 Dospělý zvedne pokličku výš a posune provázek doprostřed ucha. Znovu změř 2 cm."]
+  - [
+      Ozve se jen krátké klepnutí,
+      "Tužka zůstala na okraji a tlumí. Hned po ťuknutí ji oddal. Pořád nic? Zkus jinou pokličku.",
+    ]

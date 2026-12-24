@@ -1,26 +1,30 @@
 title: Dilatační spára
-question: 🔮 Odhadni – Kdy se kartonová silnice vyboulí, když její díly tlačíš k sobě?
+question: 🔮 Odhadni – O kolik cm posuneš knihu, než se kartonová silnice zvedne?
 materials:
   - item: 📦 Tenký karton
-    detail: 4 pruhy 12 × 5 cm (2 náhradní)
-  - item: 🟨 Páska
+    detail: 4 pruhy 12 × 5 cm z krabice od cereálií
+  - item: 🟨 Papírová páska
+    detail: asi 30 cm
 tools:
   - item: 📏 Pravítko
-  - item: ✂️ Nůžky
+    detail: aspoň 20 cm
+  - item: ✂️ Nůžky a ✏️ tužka
   - item: 📚 2 malé knihy
+    detail: v pevných deskách
 steps:
-  - 🧑 S dospělým vystřihni 4 pruhy. Na stole přilep po jednom zespodu 2 cm pod kraj každé knihy. Dva schovej.
-  - Srovnej konce 2 cm od sebe. Nulu pravítka srovnej s levým okrajem pravé knihy. Čísla rostou doleva.
-  - Drž levou knihu. Pravou posuň doleva nejvýš o 3 cm. Při vyboulení zastav. Přečti posun u levého okraje pravé knihy. Ohlas první hrbol.
-  - ✅ Zapiš posun při vyboulení nebo „bez vyboulení“. Zkus mezery 1 cm a 0 cm. Ohnuté pruhy vyměň za náhradní.
+  - 🧑 S dospělým vystřihni 4 rovné pruhy 12 × 5 cm. Nakresli jim středovou čáru. Dva schovej.
+  - Otoč knihy spodkem nahoru. Ke každé přilep pruh. 2 cm leží na knize. Otoč je zpátky.
+  - Přilep pravítko ke stolu. Levou knihu dej okrajem k nule. Pravý pruh začíná u 12. Mezera je 2 cm.
+  - ✅ Zapiš tip. Pravou knihu drž, levou pomalu tlač nejvýš ke 3. Zvedla se silnice? Zastav a přečti číslo u okraje levé knihy. Nezvedla? Zapiš „nic“. Zkus mezery 1 a 0 cm.
 rows: [Mezera, Můj tip (cm), Posun (cm)]
 variants: [2 cm, 1 cm, 0 cm]
-reason: Zahřáté díly silnice se mohou prodloužit. Mezera jim dává místo, než na sebe začnou tlačit. Proto mají betonové silnice mezi díly spáry.
-help: Pomozte se stříháním. Pokud se páska odlepí, pokus zastavte.
+reason: Pruhy se dotknou a tlačí na sebe. Dopředu nemohou, a tak uhnou nahoru. Vyšel ti tip? Betonová silnice se teplem prodlouží. Mezera jí dá místo. Najdi z chodníku spáru na kraji mostu.
+help: Pomozte s měřením a stříháním. Když se páska odlepí, zastavte pokus.
 challenges:
-  - Hlídej silnici. Ukaž, kde vyskočí hrbol.
-  - O kolik dál šla kniha s větší mezerou?
-  - Tipni posun při mezeře 1,5 cm. Vezmi rovné pruhy a posuň knihu stejně pomalu, nejvýš 3 cm.
+  child: O kolik cm dál dojela kniha s mezerou 2 cm než s mezerou 0 cm?
+  teen: Vyber si vlastní mezeru, třeba 15 mm. Tipni posun v mm a ověř ho s rovnými pruhy.
+easier: Dívej se zboku na silnici. Zvolej „stop“, jakmile se zvedne.
+next: Jak ohneš papír, aby most unesl víc kostek?
 how: 🛠️ Sestav silnici
 why: 💡 Pochop, k čemu je mezera
 test: 🧪 Změř posun
@@ -28,18 +32,17 @@ improve: 🚀 Vylepši zkoušku
 gap: Největší mezera
 construction:
   - [
-      "Vystřihni silnici",
-      "🧑 S dospělým vystřihni z tenkého kartonu dva pruhy 12 × 5 cm. Polož je na sebe. Sedí všechny rohy? Odděl je a zkontroluj, že oba leží rovně. Stejně vystřihni dva náhradní.",
-    ]
-  - [
       "Přilep pruhy ke knihám",
-      "Otoč knihu spodní stranou nahoru. Na střed jejího okraje polož krátký konec pruhu tak, aby 2 cm ležely na knize. Přelep spoj páskou. Totéž udělej s druhou knihou.",
+      "Polož knihu spodkem nahoru. Pruh polož čárou dolů doprostřed jejího okraje. 2 cm leží na knize. Přelep konec páskou a uhlaď ji. Otoč knihu zpátky. Vidíš čáru a leží pruh na stole? Stejně připrav druhou knihu, její pruh míří proti prvnímu.",
     ]
   - [
-      "Srovnej silnici",
-      "Obrať knihy páskou ke stolu. Pruhy míří k sobě. Přilož pravítko podél silnice a srovnej oba pruhy do jedné řady. Mezi konci odměř 2 cm.",
+      "Nastav mezeru",
+      "Přilep pravítko ke stolu před knihy, čísla rostou doprava. Okraj levé knihy dej k nule. Její pruh teď končí u 10. Posuň pravou knihu, ať její pruh začíná u 12. Tvoří obě čáry jednu? Pro mezeru 1 cm začne pravý pruh u 11, pro mezeru 0 cm u 10. Levou knihu dávej vždy k nule.",
     ]
   - [
-      "Označ start",
-      "Polož pravítko vedle pravé knihy ve směru jízdy. Srovnej nulu s levým okrajem knihy. Čísla rostou doleva. Označ start páskou na stole.",
+      "Tlač a zastav včas",
+      "Jednou rukou drž pravou knihu. Druhou pomalu tlač levou knihu doprava. Zvedla se silnice? Hned zastav. Přečti na pravítku číslo u okraje levé knihy a zapiš ho. Zůstala rovná až ke 3? Zastav a zapiš „nic“. Pak vrať levou knihu k nule. Ohnutý pruh vyměň za náhradní.",
     ]
+checks:
+  - ["Pruh vyjel na druhý", "Také se zvedl, protože neměl místo. Zastav a zapiš posun."]
+  - ["Pruhy míří jinam", "Natoč pravou knihu, ať obě čáry tvoří jednu. Pokus zopakuj."]

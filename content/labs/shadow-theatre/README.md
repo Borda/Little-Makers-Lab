@@ -2,22 +2,24 @@
 
 ## 🧸 Family trial
 
-Can a viewer recognise a seated animal from its shadow? Keep the card and the toy out of the viewer’s sight. Fold the short ends of a landscape A4 sheet towards the audience to make two 4 cm feet. Use a level indoor table in a dim room. An adult points a wide-beam AA torch at the screen with its lens 30 cm away. Keep the beam, screen and room lighting fixed. Centre the seat of a 10 cm toy with distinct ears 8 cm behind the paper.
+Can a viewer recognise a seated animal from its shadow? Keep the card and the toy out of the viewer’s sight. Fold over the short ends of a landscape A4 sheet by the width of the child’s palm, about 6 cm, and open them towards the audience like doors. The palm replaces measuring, so a young child can fold the screen alone. Use a level indoor table in a dim room. Lay a 30 cm ruler from the middle of the paper away from the audience, with zero at the paper. Seat a 10 cm toy with two distinct ears on 8 cm and leave the ruler under it. An adult lays a wide-beam AA torch with its lens at the end of the ruler and switches it on. The ruler keeps both distances fixed while the toy turns.
 
-Turn only the toy. Start facing the paper, turn halfway towards a side view and finish in profile. Predict and count distinct ear shapes in each shadow. Count two ears that merge into a single bump as one visible shape. Ask the viewer to name the animal after all three views. This is a game for one viewer, so a later guess can draw on earlier clues. The ear count gives a separate observation to compare.
+Turn only the toy. Start facing the paper, turn halfway towards a side view and finish in profile. Predict and count distinct ear shapes in each shadow. Count two ears that merge into a single bump as one visible shape. Ask the viewer to name the animal after all three views. This is a game for one viewer, so a later guess can draw on earlier clues. The ear count gives a separate observation to compare. If the screen falls, open both flaps square to it. If the shadow is pale, darken the room.
 
 Allow about 20 minutes. Estimated additional cost is CZK 0 with a spare sheet and an existing or borrowed toy, torch with batteries, ruler and pencil. No purchase or family trial has been recorded.
 
 ## 📐 Geometry
 
-The [model](scripts/shadow_theatre.py) uses the [dimensions](dimensions.yaml) to check a 29.7 × 21 cm sheet with a 21.7 cm central panel. The lens and toy centre are 30 cm and 8 cm from the panel. The assembled bear rests on the table and clears the paper and torch in every pose. The studio shows the toy from backstage, with the bear turned sideways.
+The [model](scripts/shadow_theatre.py) uses the [dimensions](dimensions.yaml) to check a 29.7 × 21 cm sheet with 6 cm flaps and a 17.7 cm central panel. The lens and toy centre are 30 cm and 8 cm from the panel. The assembled bear rests on a ruler 2 mm thick and clears the paper and torch in every pose. The studio shows the toy from backstage, facing the paper, so the opening does not show the sideways result. The shadows in the drawings are projected from the same shapes and distances.
 
 | Pose               | Upper shadow edge above table (cm) | Nearest side margin (cm) |
 | ------------------ | ---------------------------------: | -----------------------: |
-| Facing the screen  |                              13.02 |                     6.29 |
-| Halfway            |                              13.93 |                     5.69 |
-| Sideways           |                              14.38 |                     5.36 |
-| Back to the screen |                              13.02 |                     6.17 |
+| Facing the screen  |                              13.30 |                     4.29 |
+| Halfway            |                              14.23 |                     3.69 |
+| Sideways           |                              14.68 |                     3.36 |
+| Back to the screen |                              13.30 |                     4.17 |
+
+A larger palm still works. With 8 cm flaps the nearest side margin is 1.36 cm.
 
 These fit checks project mesh vertices from an ideal point just in front of the lens. The table intercepts the bottom of the shadow at the feet. Check screen stability, paper translucency, beam coverage, visible ears and audience guesses with real materials. The illustration cannot establish those outcomes.
 
@@ -36,6 +38,8 @@ Never look into the light or aim it at eyes. An adult checks that the battery co
 - Never aim the LED torch at anyone’s eyes.[^5]
 
 ## 📝 Changelog
+
+- **v3.0** — Add a simpler start and a link to *Growing shadows*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Add family play and discovery tasks to *Shadow theatre* and revise the trial instructions.
 

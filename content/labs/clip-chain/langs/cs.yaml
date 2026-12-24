@@ -1,45 +1,49 @@
 title: Řetízek ze sponek
-question: 🔮 Odhadni – Udrží se sponky, když magnet oddálíš?
+question: 🔮 Odhadni – Kolik sponek zůstane viset, když řetízek odtáhneš od magnetu?
 materials:
   - item: 📎 3 stejné ocelové sponky
     detail: po 3 cm
+  - item: 📦 Krabice od bot bez víka
+    detail: uvnitř aspoň 28 × 18 × 10 cm
+  - item: 🟨 2 proužky lepicí pásky
+    detail: po 15 cm
 tools:
   - item: 🧲 1 velký slabý magnet
-    detail: v uzavřeném krytu
-  - item: 📏 Pravítko a ✏️ tužka
-  - item: 🥣 Miska pod řetízek
+    detail: v uzavřeném krytu, šířka asi 45 mm
+  - item: 📏 Pravítko a ✂️ nůžky
+  - item: 🖊️ 1 fix
 steps:
-  - 🧑 Dospělý zkontroluje kryt a podrží magnet nad miskou. Zavěs sponky konci k sobě, bez zaháknutí.
-  - "Sestav stejný řetízek pro každý pokus. Stačí dvě sponky, jestli třetí nedrží. Zapiš tipy. Vyber odstup pro první předpověď."
-  - Drž horní sponku. Druhou rukou přilož pravítko nulou k jejímu vršku. 🧑 Dospělý nechá magnet u sponky nebo ho zvedne ke značce 1 či 5 cm.
-  - ⏳ Po 2 s spočítej sponky pod tou, kterou držíš. Zapiš počet.
+  - 🧑 Dospělý zkontroluje kryt magnetu. Přilep magnet do krabice. Nakresli čáry 1 a 5 cm od něj.
+  - Postav krabici magnetem nahoru. Zavěs pod něj sponky konec ke konci. Jen se dotýkají, bez zaháknutí. Třetí nedrží? Používej vždy dvě.
+  - Zapiš tipy. Chyť horní sponku ze stran. Pomalu ji táhni dolů, až je její vršek u čáry. Při dotyku netahej.
+  - ✅ Počkej ⏳ 2 s. Spočítej sponky pod tou, kterou držíš. Zapiš počet. Pro další řádek sestav řetízek znovu.
 rows: [Odstup, Můj tip, Počet]
 variants: [Dotyk, 1 cm, 5 cm]
-reason: Magnet udělá ze sponky u sebe malý magnet. Ten přitáhne další sponku. Vzdálený magnet táhne slaběji, a tak sponky odpadnou.
-help: Dohlížejte u stolu. Žádné malé či silné magnety. Praskl kryt nebo se uvolnil díl? Stop. Nic do úst.
+reason: Magnet udělá ze sponky malý magnet, a tak přitáhne další. Vzdálený magnet táhne slaběji, takže řetízek snáz povolí. Vyšel ti tip? I ocelová dvířka magnet zmagnetuje, a proto na nich drží.
+help: Dohlížejte. Žádné malé či silné magnety. Prasklý kryt, volný díl? Stop. Nic do úst. Po spolknutí magnetu hned k lékaři.
+easier: Zavěs jen dvě sponky. Vyzkoušej dotyk a čáru 5 cm.
+next: Magnet spojil sponky. Spojí i vagónky, nebo je odstrčí?
 challenges:
-  - "Ohlas „drží“ nebo „spadla“ po dvou sekundách."
-  - "Kolik sponek zůstalo viset při každém odstupu?"
-  - "Tipni počet při 2 cm. S dospělým třikrát sestav stejný řetízek, vždy čekej 2 s."
-how: 🛠️ Sestav řetízek a oddal magnet
+  child: O kolik se liší počet při dotyku a u čáry 5 cm?
+  teen: Přidej čáru 2 cm. Tipni počet a třikrát ho ověř. Vyjde vždy stejně?
+how: 🛠️ Sestav řetízek a odtáhni ho
 why: 💡 Pochop, co drží sponky
 test: 🧪 Počítej visící sponky
 improve: 🚀 Vylepši zkoušku
 gap: Jedna sponka
 construction:
   - [
-      "Porovnej sponky",
-      "Polož tři ocelové sponky vedle sebe. Srovnej jejich konce u nuly na pravítku. Všechny mají sahat ke 3 cm a mít stejný tvar. Nech je zavřené.",
+      "Přilep magnet",
+      "Zkus sponku zvednout jednou a pak druhou stranou magnetu. Vyber stranu, která táhne víc. Polož krabici otvorem nahoru. Přilož magnet doprostřed delší stěny, až ke dnu. Vybraná strana míří do krabice. Odstřihni dva proužky pásky po 15 cm. Veď je vedle sebe přes magnet a přitiskni na stěnu.",
     ]
   - [
-      "Připrav misku",
-      "🧑 Postav misku doprostřed stolu. Dospělý zkontroluje kryt velkého slabého magnetu a podrží ho nad středem misky. Na výšku se pod něj musí vejít celý řetízek.",
+      "Nakresli dvě čáry",
+      "Polož pravítko na dno krabice vedle magnetu. Nulu srovnej s jeho vybranou stranou. Fixem označ 1 cm a 5 cm. Pak pravítko otoč podél stěny s magnetem. U každé značky nakresli čáru dlouhou aspoň 10 cm.",
     ]
   - [
-      "Přidej druhou sponku",
-      "Přilož konec první sponky zespodu k magnetu a pusť ji. K dolnímu obloučku přibliž konec druhé. Obloučky se mají jen dotýkat. Neprovlékej je do sebe.",
+      "Postav krabici a zavěs sponky",
+      "Zvedni stěnu s magnetem nahoru. Otvor teď míří k tobě. Přilož první sponku koncem k magnetu a pusť ji. Zespodu k ní přibliž konec druhé, pak třetí. Konce se jen dotýkají. Dívej se na čáry rovně zepředu.",
     ]
-  - [
-      "Zkontroluj řetízek",
-      "Přidej stejným způsobem třetí sponku. Nedrží? Nech jen dvě. Lehce přidrž horní sponku ze stran. Spodní konec řetízku musí volně viset nad miskou.",
-    ]
+checks:
+  - ["První sponka spadla", "Přilep magnet druhou stranou dolů. Páska na něm musí ležet hladce, bez záhybů."]
+  - ["Sponky jsou zaháknuté", "Vyvlékni je z sebe. Konec spodní sponky se horní jen dotkne."]

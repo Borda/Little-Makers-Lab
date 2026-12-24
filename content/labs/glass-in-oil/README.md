@@ -1,27 +1,36 @@
 # 🥛 Glass in oil
 
-Compare how clearly the same submerged glass outline appears in water and light cooking oil. In [Arrow behind a glass](../arrow-behind-glass/), if available, the curved wall and water move the apparent image. Here the child compares how much the wall itself is revealed with matching levels on both sides.
+A small heat-proof glass stands in a clear tub with water below, oil above and air at the top. The child compares how clearly the same edge shows in all three layers at once. In [Arrow behind a glass](../arrow-behind-glass/) the curved wall and water move the apparent image. Here the question is how much the wall itself is revealed.
 
-Use a stable indoor table away from the edge and keep the striped card, lighting and side viewing position fixed. The adult handles glass, fills inside and outside to the same 4 cm level, clears bubbles and dries both containers between comparisons. Keep a tray under both vessels. Score each submerged line as clear, faint or not visible. The rim above the bath gives a persistent reference. Show a friend both liquids while keeping the same view. Place used oil in a sealed PET bottle and follow local collection rules.[^3]
+The earlier version swapped water for oil, so an adult had to empty and dry the glass between two trials. Oil floats on water,[^4] so one filling now holds both liquids, nothing is moved between the readings and the oil is halved. The child draws the stripes, marks the levels, spoons, pours and looks. An adult hands over undamaged glass, wipes up spills and collects the oil. Place used oil in a sealed PET bottle and follow local collection rules.[^3]
 
-The Exploratorium demonstrates the principle with a Pyrex borosilicate rod and Wesson vegetable oil. Science World describes a similar test with a small glass vessel.[^2] This lab uses a household borosilicate vessel with equal levels inside and outside. The lab remains pending a documented trial of a locally available pair and its oil contrast. The design uses about 300 mL per liquid. A borrowed cup and tray with reused card and the portion of oil are estimated at CZK 15–50.
+The striped paper is taped to the back wall, so it cannot fall over. Its stripes lie 1 cm away from both edges of the glass. The levels count from the outside of the tub's bottom, where the tape strip starts. The opening shows the water layer only and the step pictures cover the glass in the oil with a question mark, so none gives the result away.
+
+Choose clear single-walled heat-proof glass, such as a 50 ml laboratory beaker. The air gap in a double-walled glass stays visible. Ordinary glass can stay visible too,[^4] which the troubleshooting box presents as a finding. The oil and water layers in one tub are this lab's own arrangement. The lab remains pending a trial with a locally available glass and oil, including how fast bubbles clear. A borrowed glass and tub with about 150 ml of oil are estimated at CZK 15–50.
 
 ## 📐 Geometry
 
-The studio stages a straight 10 × 8 × 8 cm bath with a 4 cm diameter, 6 cm high cup on its floor. Both liquid surfaces share height relative to the bath floor, leaving 2 cm of cup above the liquid surface. It renders the water-side setup only. The model establishes no optical performance for the household pair.
+`make model glass-in-oil` measured the nested vessels. The tub is 10 × 8 × 8 cm outside and the glass is 4 cm across and 6 cm tall. Water to the 2 cm mark takes 103 ml around the glass and 14 ml inside. Oil to the 4 cm mark takes 121 ml around and 21 ml inside. The 3 and 4 teaspoons on the page are 5 ml each and the child levels the rest by eye. The rim stands 2.3 cm above the oil and the gap at the sides is 2.8 cm. The model establishes no optical performance for a household glass and oil.
 
 ## 🔬 Checked science
 
-- Reflected and refracted light reveal the glass wall and the familiar outline of a glass on a table.[^1]
-- With a suitable vegetable oil close to the glass in refractive index, the wall bends and reflects less light. The wall can be faint rather than invisible.[^2]
+- Light that bends and bounces at the wall reveals the glass.[^1]
+- Oil and the matching glass carry light almost alike, so light hardly changes direction between them and the edge fades.[^2] It may stay faint rather than vanish, and other kinds of glass remain visible.[^4]
+- Oil floats on water because it is less dense.[^4]
+- An ice cube is hard to see in water because ice (1.309) and water (1.333) have close indices of refraction.[^5]
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Ghost in a box*. Set the suggested age to 7–12 instead of 9–12. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Glass in oil* and revise the trial instructions.
 - **v1.0** — Introduce *Glass in oil* as a Czech and English activity card with illustrations, a checked 3D model.
 
+[^4]: Disappearing Glass Rods, Exploratorium. <https://www.exploratorium.edu/snacks/disappearing-glass-rods>. "In Wesson oil, Pyrex disappears, but other types of glass, such as crown glass or flint glass, remain visible." Also "a lower mass density, so it floats on water." Fetched 2026-12-23.
+
 [^3]: Rostlinné tuky a oleje z domácnosti, Praha 3. <https://www.praha3.cz/samosprava/kompetence-clenu-rmc/zivotni-prostredi/odpady/rostlinne-tuky-a-oleje-z-domacnosti>. "Prosíme, vhazujte pouze v pevně uzavřených PET láhvích!" Fetched 2026-12-20.
+
+[^1]: 6A40.30 Disappearing Glass Tubes, Simon Fraser University. <https://www.sfu.ca/physics/demos/demos-experiments/disappearing-glass-burnaby.html>. "Light refracts and reflects when it reaches a medium with a different index of refraction." Fetched 2026-12-20.
 
 [^2]: The Disappearing Glass, Science World. <https://www.scienceworld.ca/resource/disappearing-glass/>. "some glass beakers won’t “disappear” if their refractive index does not match that of the oil used." Fetched 2026-12-20.
 
-[^1]: 6A40.30 Disappearing Glass Tubes, Simon Fraser University. <https://www.sfu.ca/physics/demos/demos-experiments/disappearing-glass-burnaby.html>. "Light refracts and reflects when it reaches a medium with a different index of refraction." Fetched 2026-12-20.
+[^5]: 16.2 Refraction, Physics, OpenStax. <https://openstax.org/books/physics/pages/16-2-refraction>. "Ice at 0 °C | 1.309" Fetched 2026-12-23.

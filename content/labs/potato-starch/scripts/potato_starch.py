@@ -2,16 +2,18 @@
 
 Purpose: Give the illustrator a consistent view of the nested sieve and the clear settling cup.
 Scope: Read centimetres and rinse millilitres from out/geometry.json. The cylindrical cup and tapered bowl are
-    representative kitchen vessels. Layer thickness and liquid appearance depict a possible outcome for the drawing.
+    representative kitchen vessels. The scene shows the cloudy water just after straining and leaves the result open.
 Usage: Run make model potato-starch or make render potato-starch from the repository root.
 Outputs: Populate the shared Blender studio and print the modelled fit dimensions for the lab README.
 Failure: Raise ValueError when the sieve cannot rest on the bowl or the reference volume cannot fit within the cup.
 Used by: Standalone model checks and the illustrated openings for the potato starch activity.
 """
 
+import random
 from math import cos, isclose, sin, tau
 
 import bpy
+from liquids import clear_wall, liquid
 from studio import box, dimensions, light, material
 
 SIDES = 96
@@ -45,17 +47,15 @@ def _ring(obj, number):
     return max(vertex.co.xy.length for vertex in vertices), sum(vertex.co.z for vertex in vertices) / SIDES
 
 
-def _check_fit(cup, layer, water, bowl, rim, basket, d):
+def _check_fit(cup, water, bowl, rim, basket, d):
     """Measure contact, headroom and the fit of each part from its generated geometry."""
     inner, lip = _ring(cup, 2)
     _, floor = _ring(cup, 3)
-    radius, base = _ring(layer, 0)
-    upper_radius, layer_top = _ring(layer, 1)
-    water_base_radius, water_base = _ring(water, 0)
+    radius, base = _ring(water, 0)
     water_radius, surface = _ring(water, 1)
-    if not (isclose(base, floor, abs_tol=0.00001) and isclose(layer_top, water_base, abs_tol=0.00001)):
-        raise ValueError("The sediment and water must stack on the cup floor")
-    if max(radius, upper_radius, water_base_radius, water_radius) >= inner or not floor < layer_top < surface < lip:
+    if not isclose(base, floor, abs_tol=0.00001):
+        raise ValueError("The water must rest on the cup floor")
+    if max(radius, water_radius) >= inner or not floor < surface < lip:
         raise ValueError("Keep the contents inside the cup and below its rim")
     area = SIDES * radius**2 * sin(tau / SIDES) / 2
     if not isclose(area * (surface - base), d["rinse_ml"], abs_tol=0.001):
@@ -128,6 +128,30 @@ def _sieve(xy, d, steel, handle):
     return rim, basket
 
 
+def _gratings(xy, d, finish):
+    """Heap short potato strips inside the basket, above its wires and below its rim."""
+    rng = random.Random(4)
+    mesh = bpy.data.curves.new("Grated potato", type="CURVE")
+    mesh.dimensions = "3D"
+    mesh.bevel_depth = 0.12
+    mesh.bevel_resolution = 2
+    for _ in range(170):
+        spread, around, turn = 4.0 * rng.random() ** 0.5, tau * rng.random(), tau * rng.random()
+        lift = 0.2 + 1.3 * rng.random() * (1 - (spread / 4.4) ** 2)
+        strand = mesh.splines.new("POLY")
+        strand.points.add(6)
+        for i, point in enumerate(strand.points):
+            along = (i / 6 - 0.5) * 1.7
+            x = spread * cos(around) + along * cos(turn)
+            y = spread * sin(around) + along * sin(turn)
+            floor = d["bowl_height"] - d["sieve_depth"] * (1 - (x * x + y * y) / d["sieve_radius"] ** 2)
+            point.co = (x, y, floor + lift + 0.16 * (1 - along * along), 1)
+    heap = bpy.data.objects.new("Grated potato", mesh)
+    bpy.context.collection.objects.link(heap)
+    heap.location = (*xy, 0)
+    mesh.materials.append(finish)
+
+
 def _ingredient(xy, finish):
     """Shape a slightly irregular potato on the work surface."""
     bpy.ops.mesh.primitive_uv_sphere_add()
@@ -135,7 +159,12 @@ def _ingredient(xy, finish):
     potato.name = "Potato"
     for vertex in potato.data.vertices:
         x, y, z = vertex.co
-        vertex.co = (3.8 * x * (1 + 0.10 * y + 0.06 * z), 2.45 * y * (1 + 0.13 * x), 2.3 * z * (1 + 0.1 * x))
+        lump = 1 + 0.035 * sin(5 * x + 3 * z) + 0.03 * sin(7 * y - 4 * x)
+        vertex.co = (
+            3.9 * x * lump * (1 + 0.10 * y + 0.08 * z),
+            2.1 * y * lump * (1 + 0.16 * x + 0.45 * x * x),
+            2.1 * z * lump * (1 - 0.12 * x + 0.45 * x * x),
+        )
     lowest = min(vertex.co.z for vertex in potato.data.vertices)
     potato.location = (*xy, -lowest)
     potato.rotation_euler.z = -0.23
@@ -145,21 +174,19 @@ def _ingredient(xy, finish):
 
 
 def assemble() -> None:
-    """Stage the separation tools and a cut-free view of the settled sample."""
+    """Stage the sieve on its bowl beside the cup of freshly strained water."""
     d = dimensions()
     cup_xy, bowl_xy = (9, -1.7), (-6.2, 1.6)
-    plastic = material("Clear polypropylene", (0.95, 0.99, 1), (1, 1, 1), 0, 0.11)
-    liquid = material("Potato rinse water", (0.86, 0.78, 0.62), (1, 1, 1), 0, 0.12)
-    for finish, index, transmission in ((plastic, 1.47, 1.0), (liquid, 1.33, 0.87)):
-        shader = finish.node_tree.nodes.get("Principled BSDF")
-        shader.inputs["Transmission Weight"].default_value = transmission
-        shader.inputs["IOR"].default_value = index
-    starch = material("Pale settled starch", (0.95, 0.91, 0.77), (17, 17, 17), 0.006, 0.56)
-    enamel = material("Blue bowl", (0.025, 0.31, 0.40), (3, 3, 3), 0.002, 0.26)
+    plastic = material("Clear plastic", (0.95, 0.99, 1), (1, 1, 1), 0, 0.11)
+    clear_wall(plastic)
+    cloudy = material("Potato rinse water", (0.86, 0.78, 0.62), (1, 1, 1), 0, 0.12)
+    liquid(cloudy, (0.86, 0.76, 0.56), transmission=0.35)
+    shreds = material("Grated potato", (0.93, 0.80, 0.42), (6, 6, 6), 0.004, 0.45)
+    enamel = material("Teal plastic bowl", (0.02, 0.36, 0.32), (3, 3, 3), 0.002, 0.26)
     steel = material("Stainless steel", (0.52, 0.58, 0.63), (5, 5, 16), 0.002, 0.24)
     steel.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.8
     wood = material("Maple grip", (0.74, 0.41, 0.15), (0.6, 8, 11), 0.01, 0.43)
-    skin = material("Russet potato skin", (0.51, 0.27, 0.09), (4, 4, 4), 0.055, 0.73)
+    skin = material("Russet potato peel", (0.30, 0.14, 0.045), (4, 4, 4), 0.055, 0.8)
 
     radius, height, floor = d["cup_radius"], d["cup_height"], d["cup_base"]
     outside = radius + d["cup_wall"]
@@ -170,15 +197,11 @@ def assemble() -> None:
         plastic,
         capped=True,
     )
-    # A tiny rendering clearance avoids coincident walls. Layer depth is illustrative.
+    # A tiny rendering clearance avoids coincident walls.
     fill_radius = radius - 0.012
     fill_area = SIDES * fill_radius**2 * sin(tau / SIDES) / 2
-    layer_top = floor + d["layer_depth"]
     surface = floor + d["rinse_ml"] / fill_area
-    layer = _vessel("Sediment", cup_xy, [(fill_radius, floor), (fill_radius, layer_top)], starch, capped=True)
-    water = _vessel(
-        "Water above sediment", cup_xy, [(fill_radius, layer_top), (fill_radius, surface)], liquid, capped=True
-    )
+    water = _vessel("Cloudy water", cup_xy, [(fill_radius, floor), (fill_radius, surface)], cloudy, capped=True)
 
     top = d["bowl_height"]
     outer, foot = d["bowl_radius"], d["bowl_base_radius"]
@@ -190,10 +213,11 @@ def assemble() -> None:
         capped=True,
     )
     rim, basket = _sieve(bowl_xy, d, steel, wood)
-    _check_fit(cup, layer, water, bowl, rim, basket, d)
-    _ingredient((1.5, 5.5), skin)
+    _check_fit(cup, water, bowl, rim, basket, d)
+    _gratings(bowl_xy, d, shreds)
+    _ingredient((1.2, -6.4), skin)
 
-    counter = material("Muted sea-green worktop", (0.31, 0.48, 0.47), (3, 3, 3), 0.016, 0.71)
+    counter = material("Pale warm worktop", (0.72, 0.62, 0.48), (3, 3, 3), 0.016, 0.71)
     box("Table", (0, 0, -0.7), (150, 150, 1.4), counter, 0.14)
     for position, power, size in [((-6, -16, 29), 6200, 18), ((13, 14, 23), 5400, 14)]:
         light(position, (0, 0, 3.5), power, size)

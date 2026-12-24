@@ -9,7 +9,7 @@ Failure: Incorrectly placed compass arrows, a route beyond the grid or a pawn ou
 Used by: The workspace model and PDF builders.
 """
 
-from math import isclose, radians
+from math import hypot, isclose, radians
 
 import bpy
 from garden import picnic_table
@@ -26,11 +26,12 @@ def _rose(center, size, arrow_length, paper, north, other):
     limit = min(width, length) / 2
     for direction, ink in zip(directions, (north, other, other, other), strict=True):
         dx, dy = direction
-        length = arrow_length if dy == 1 else arrow_length * 0.82
-        shape = [(0.20, -0.10), (length * 0.62, -0.66), (length, 0), (length * 0.62, 0.66), (0.20, 0.10)]
+        length = arrow_length
+        neck = length * 0.63
+        shape = [(0, -0.16), (neck, -0.16), (neck, -0.6), (length, 0), (neck, 0.6), (neck, 0.16), (0, 0.16)]
         points = [(x + dx * along - dy * side, y + dy * along + dx * side, base + 0.003) for along, side in shape]
         mesh = bpy.data.meshes.new("Compass rose arrow")
-        mesh.from_pydata(points, [], [(0, 1, 2, 3, 4)])
+        mesh.from_pydata(points, [], [tuple(range(7))])
         mesh.update()
         if any(abs(point.co.x - x) >= limit or abs(point.co.y - y) >= limit for point in mesh.vertices):
             raise ValueError("An arrow extends off the rose")
@@ -56,8 +57,29 @@ def _grid(center, count, step, base, inks):
     for ink in inks:
         mesh.materials.append(ink)
     for face, (x, y) in zip(mesh.polygons, coords, strict=True):
-        face.material_index = 2 if (x, y) == (0, 0) else (x + y) % 2
+        face.material_index = int((x, y) == (-radius, radius))
     return board, coords
+
+
+def _labels(center, count, step, sheet, size, ink):
+    """Write the column letters above the grid and the row numbers beside it, inside the paper margin."""
+    x, y = center
+    width, _, base = sheet
+    reach = (count * step + width) / 4
+    places = [(chr(65 + index), (x + (index - count // 2) * step, y + reach)) for index in range(count)]
+    places += [(str(index + 1), (x - reach, y + (count // 2 - index) * step)) for index in range(count)]
+    for value, (across, along) in places:
+        bpy.ops.object.text_add()
+        mark = bpy.context.object
+        mark.name = f"Grid label {value}"
+        mark.data.body = value
+        mark.data.size = size
+        mark.data.materials.append(ink)
+        bpy.ops.object.convert(target="MESH")
+        bpy.ops.object.origin_set(type="ORIGIN_GEOMETRY", center="BOUNDS")
+        if max(mark.dimensions.x, mark.dimensions.y) >= (width - count * step) / 2:
+            raise ValueError(f"Label {value} does not fit the paper margin")
+        mark.location = (across, along, base + 0.006)
 
 
 def _walk(board, coords, turns, expected, route, step):
@@ -87,10 +109,9 @@ def _walk(board, coords, turns, expected, route, step):
 def assemble() -> None:
     """Place the reference rose and check the route through all four grid orientations."""
     d = dimensions()
-    paper = material("Warm white drawing paper", (0.91, 0.85, 0.70), (18, 18, 18), 0.007)
-    light_cell = material("Light blue pencil squares", (0.52, 0.70, 0.76), (16, 16, 16), 0.004)
-    dark_cell = material("Dark blue pencil squares", (0.22, 0.40, 0.53), (16, 16, 16), 0.004)
-    center_cell = material("Ochre start square", (0.88, 0.53, 0.075), (16, 16, 16), 0.004)
+    paper = material("Warm white drawing paper", (0.97, 0.94, 0.86), (18, 18, 18), 0.007)
+    plain_cell = material("Plain paper squares", (0.97, 0.94, 0.86), (16, 16, 16), 0.004)
+    corner_cell = material("Red pencil corner square", (0.69, 0.19, 0.09), (16, 16, 16), 0.004)
     north = material("Red north arrow", (0.69, 0.19, 0.09), (13, 13, 13), 0.004)
     other = material("Blue compass arrows", (0.055, 0.22, 0.38), (13, 13, 13), 0.004)
     wood = material("Oiled maple game piece", (0.57, 0.28, 0.10), (2, 9, 12), 0.012)
@@ -99,15 +120,18 @@ def assemble() -> None:
     width, length, base = d["paper_board"]
     if d["cell_count"] * step >= min(width, length) or d["cell_count"] % 2 == 0:
         raise ValueError("A centred odd grid must fit on the paper")
-    # Only the grid rotates. Ensure the separate compass card stays outside its footprint.
-    if d["rose_center"][0] - d["rose_card"][0] / 2 <= center[0] + max(width, length) / 2:
-        raise ValueError("The grid card and fixed rose should not overlap")
+    # Only the grid rotates. Its corners sweep a circle, which must stay clear of the separate compass card.
+    clearance = d["rose_center"][0] - d["rose_card"][0] / 2 - center[0] - hypot(width, length) / 2
+    if clearance <= 0:
+        raise ValueError("The turning grid sheet would hit the fixed rose")
+    print(f"Turning clearance verified: {clearance:.2f} cm between the sheet corner and the rose card")
     box("Squared paper board", (*center, base / 2), d["paper_board"], paper, 0)
-    board, coords = _grid(center, d["cell_count"], step, base, (light_cell, dark_cell, center_cell))
+    board, coords = _grid(center, d["cell_count"], step, base, (plain_cell, corner_cell))
     _rose(d["rose_center"], d["rose_card"], d["rose_arrow"], paper, north, other)
+    _labels(center, d["cell_count"], step, d["paper_board"], d["label_size"], other)
     _walk(board, coords, d["turns"], d["landings"], d["route"], step)
 
-    # Dark pencil edges separate the slightly tinted cells throughout the opening view.
+    # Dark pencil edges separate the cells throughout the opening view.
     grid_width = d["cell_count"] * step
     for index in range(d["cell_count"] + 1):
         offset = index * step - grid_width / 2
@@ -135,4 +159,4 @@ def assemble() -> None:
     if diameter >= cell_width or not isclose(min(point.z for point in pads), base + 0.004, abs_tol=0.00001):
         raise ValueError("The game piece must fit inside the cell and rest on the paper")
     print(f"Compass counter fit verified: {diameter:g} cm across inside a {cell_width:g} cm inked cell")
-    picnic_table(0, 11, cool=True)
+    picnic_table(0, 18)

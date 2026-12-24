@@ -1,28 +1,56 @@
 title: String right angle
-question: 🔮 Predict – Which has a right angle?
+question: 🔮 Predict – How will you divide the loop so it fits the paper corner?
 materials:
   - item: 🧶 Thin non-stretch string
-    detail: about 30 cm
-  - item: 📄 Paper with an uncreased corner
+    detail: 35 cm
+  - item: 📄 A4 paper with an uncreased corner
+  - item: 🟨 Masking tape
+    detail: 2 pieces, 3 cm each
 tools:
   - item: 📏 30 cm ruler
     alternative: tape measure
   - item: 🖊️ Marker
 steps:
-  - 📏 Start 3 cm from the end of the string. Mark 12 sections of 2 cm. 🧑 Ask an adult to tie the first and last marks together.
-  - Write your guesses. Count 4 sections from the knot, then 4 more. 🧑 Pull the loop gently taut at the corners.
-  - Match the corner after the first side to the paper. Point its edge towards the knot. ✅ Guess if the other side fits. Write yes or no.
-  - Try 3, 4, 5 and then 2, 5, 5 sections. Always test between the first two sides.
-rows: [Sections per side, My guess, "Fits?"]
+  - 📏 Leave 5 cm. Then make 13 marks 2 cm apart.
+  - 🧑 An adult ties the end marks together.
+  - Write your guesses. Count 4 sections from the knot. Put this mark on the paper corner and tape the side along the bottom edge.
+  - Count 4 more sections and pull the loop tight by that mark. ✅ Does it follow the left edge too? Write it down. Then try 3, 4, 5 and 2, 5, 5 sections.
+rows: [Sections from knot, My guess, "Fits?"]
 variants: [4 / 4 / 4, 3 / 4 / 5, 2 / 5 / 5]
-reason: Sides of 3, 4 and 5 sections close in exactly a right angle, because 3² + 4² = 5². So the paper edge fitted the corner between sides 3 and 4. Surveyors mark a right angle in a field with a rope like this.
-help: At the table, help tie the knot and hold the corners. Let go if the loop tangles. Store it out of reach of young children.
+reason: The loop of 3, 4 and 5 sections followed both edges. The side of 5 sections opens the corner to exactly a right angle (3 × 3 + 4 × 4 = 5 × 5). Was your guess right? Surveyors do this too.
+help: Cut the string. Tie a double knot at the marks. Let go of a tangled loop. Store it out of reach of young children.
+easier: Take the paper and hunt round the room for corners it fits exactly.
+next: A tree and its shadow make a right angle too!
 challenges:
-  - Point to a corner for the walls.
-  - How many cm is the 5-section side?
-  - Move corner 3–4 by one mark. Guess and check how the paper fits.
+  child: >-
+    For 4 / 4 / 4 and 2 / 5 / 5, measure how far the tip is from the left paper edge. How many cm do they differ by?
+  teen: >-
+    Swap the order. Guess if 4, 3, 5 fits and if 4, 5, 3 fits. Then try both loops.
 how: 🛠️ Shape the triangles
 why: 💡 Understand the right angle
 test: 🧪 Compare the corners
 improve: 🚀 Try more
 gap: Loop length
+construction:
+  - [
+      "Mark the string",
+      "Lay the string along the ruler. Leave 5 cm free and make the first mark at zero. Make the next ones every 2 cm up to number 24. Have you got 13 marks?",
+    ]
+  - [
+      "Tie the loop",
+      "🧑 An adult ties the first and last marks together with a double knot and gives you the loop back. A section runs from mark to mark. Count them all the way round. Are there 12?",
+    ]
+  - [
+      "Tape the first side",
+      "Count 4 sections from the knot. Put the mark on the paper corner and stick tape right beside it. Draw the knot along the bottom edge. Tape the side by the knot too. Does it measure 8 cm?",
+    ]
+  - [
+      "Stretch the tip",
+      "Count 4 more sections from the corner. Hold the paper with one hand and pull the mark with the other until both sides are straight. Does the string follow the left edge of the paper? Write it down, peel off the tape and try the next loop.",
+    ]
+checks:
+  - ["The sides are curved", "Pull the tip until both free sides are straight."]
+  - [
+      "The mark is off the paper corner",
+      "Peel off the tape. Move the mark exactly onto the corner and tape the side along the edge again.",
+    ]

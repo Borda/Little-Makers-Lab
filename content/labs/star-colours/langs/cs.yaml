@@ -1,42 +1,44 @@
 title: Barvy hvězd
-question: 🔮 Odhadni – Která ze tří hvězd má nejteplejší povrch?
+question: 🔮 Odhadni – Červená na kohoutku hřeje. Která hvězda nejvíc?
 materials:
   - item: 📄 1 list papíru A4
+  - item: 🌈 Modrá, červená a oranžová pastelka
 tools:
   - item: ✂️ Nůžky a 📏 pravítko
-  - item: ✏️ Modrá, červená a oranžová pastelka
+  - item: ✏️ Tužka a 🪙 mince široká asi 24 mm
 steps:
-  - Vystřihni tři proužky 5 × 10 cm a přelož je napůl. Nakresli tři stejně velká kolečka podle vzorů A, B a C.
-  - 🧑 Popros dospělého, ať dovnitř napíše tajné údaje ze stavby. Zavřené kartičky rozlož na stůl pod stejné světlo.
-  - Zvol tajnou favoritku. Seřaď odstíny od červené k modré. Zapiš tip od nejchladnější po nejteplejší.
-  - ✅ Otevři karty. Seřaď hvězdy podle hodnot v kelvinech (K). Zapiš pořadí a srovnej s tipem.
-rows: [Kartička, Tip pořadí, Pořadí podle K]
+  - Vystřihni a přelož tři proužky 5 × 10 cm. Obkresli na ně minci. Kolečka vybarvi a označ A, B, C.
+  - 🧑 Dospělý tajně napíše dovnitř teploty a zavřené kartičky ti vrátí.
+  - Seřaď zavřené kartičky od nejchladnější hvězdy po nejteplejší. Zapiš tip do tabulky, 1 je nejchladnější.
+  - ✅ Otevři kartičky. Čím víc kelvinů (K), tím teplejší povrch. Zapiš pořadí podle K a porovnej ho s tipem.
+rows: [Kartička, Můj tip, Pořadí podle K]
 variants: [A, B, C]
-reason: Teplejší povrch hvězdy vysílá větší podíl modrého světla. Tak můžeš podle odstínu odhadnout teplotu.
-help: Údaje zapište tajně. Když se odstíny slévají, pojmenujte je podle značek na kartičkách.
+reason: Nejteplejší je modrá hvězda, nejchladnější červená. Teplejší povrch vyzařuje větší podíl modrého světla, proto barva prozradí teplotu. Zmátl tě kohoutek? Má jen dohodnuté barvy. Plotýnka žhne nejdřív tmavě červeně, pak oranžověji.
+help: Teploty tajně opište z kroku 4 stavby a stranu zakryjte. Pletou se odstíny? Pojmenujte je. Na horkou plotýnku dítě nesahá.
 how: 🛠️ Připrav hvězdné kartičky
 why: 💡 Pochop barvu hvězdy
 test: 🧪 Porovnej barvu a teplotu
-improve: 🚀 Vylepši porovnání
+improve: 🚀 Vylepši řadu
 gap: Hvězdné odstíny
 challenges:
-  - Po tipu odklop kartu.
-  - Kolik K dělí krajní údaje?
-  - Tipni nejbližší karty. Vypočti rozdíly v K mezi dvojicemi.
+  child: O kolik kelvinů se liší nejteplejší a nejchladnější hvězda?
+  teen: Vyrob kartičku D s bílým Sluncem. Tipni její místo v řadě. Pak ověř, Slunce má asi 5 800 K.
+easier: Začni jen s kartičkami A a B. Která hvězda je teplejší?
+next: Rozsviť na stěně celé souhvězdí.
 construction:
   - [
       Vystřihni a přehni,
-      "Vystřihni tři proužky 5 × 10 cm. U každého spoj krátké strany a přehni. Vzniknou tři zavírací kartičky 5 × 5 cm.",
+      "Narýsuj na papír tři proužky 5 × 10 cm a vystřihni je. U každého přilož krátké strany na sebe a přejeď ohyb prstem. Máš tři kartičky 5 × 5 cm.",
     ]
   - [
-      Rozliš kartičky,
-      "Na zavřených kartičkách narýsuj stejná kolečka asi 2,4 cm široká. Vybarvi A bledě modře, B červeně a C oranžově. Písmeno napiš pod kolečko.",
+      Obkresli minci,
+      "Polož zavřenou kartičku ohybem dál od sebe. Minci přidrž blíž k ohybu a obkresli ji. Pod kolečkem nech místo na písmeno.",
     ]
+  - [Vybarvi hvězdy, "Kolečko A vybarvi bledě modře, B červeně a C oranžově. Pod kolečka napiš písmena A, B a C."]
   - [
-      Schovej údaje,
-      "🧑 Dospělý píše dovnitř bez ukazování. A je Rigel, asi 10 000 K. B je Betelgeuse, asi 3 500 K. C je Arcturus, asi 4 500 K. Pak kartičky zavře.",
+      Schovej teploty,
+      "🧑 Dospělý píše tužkou dovnitř, na spodní půlku. A je Rigel, asi 10 000 K. B je Betelgeuse, asi 3 500 K. C je Arcturus, asi 4 500 K. Ty se nedívej. Dospělý kartičky zavře a vrátí ti je.",
     ]
-  - [
-      Ověř svůj tip,
-      "Rozlož zavřené kartičky pod jedno světlo. Tipni pořadí teplot bez koukání dovnitř. Po zapsání tipu je otevři. Po zkoušce je znovu zavři a zamíchej.",
-    ]
+checks:
+  - ["Teplota prosvítá", "Vlož do kartičky odstřižek papíru. Zavři ji a zkus to znovu."]
+  - ["Kartička se sama otevírá", "Zavři ji a přejeď ohyb prstem, až zůstane ležet."]

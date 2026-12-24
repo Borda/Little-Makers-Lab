@@ -1,47 +1,47 @@
 title: Přenos pylu štětečkem
 question: 🔮 Odhadni – Na kolik dalších květů přeneseš žlutou stopu?
 materials:
-  - item: 📄 3 proužky papíru 20 × 5 cm a hadřík
-  - item: 🎨 Žlutá omyvatelná barva
+  - item: 📄 List papíru A4 a 🧽 vlhký hadřík
+  - item: 🎨 Sytě žlutá omyvatelná barva
+    alternative: oranžová
 tools:
-  - item: 🖌️ 1 malý štětec
-    alternative: vatová tyčinka
-  - item: ✏️ 1 pastelka
+  - item: 🖌️ Malý štětec a 🍡 vatová tyčinka
+  - item: 🥄 Lžička, ✏️ tužka a 📏 pravítko
 steps:
-  - Na každý proužek nakresli čtyři stejné květy s bílými středy. Tipni dolet včely v počtu stop.
-  - 🧑 Kápni s dospělým žlutou barvu do prvního středu. Jednou se jí dotkni špičkou štětce.
-  - Stejně ťukni jednou do každého dalšího středu v řadě. Štětec už nenamáčej.
-  - ✅ Zapiš počet nových stop. Otři štětec dočista. 🧑 Na dalším proužku začni novou kapkou.
-rows: [Proužek, Můj tip, Stopy]
-variants: [První, Druhý, Třetí]
-reason: Štětec nese barvu z květu na květ, jako včela nese pyl. Barvy zbývá na každém dalším květu méně. Květ s pylem pak může vytvořit semena a plody.
-help: Připravte omyvatelnou barvu pro děti v lahvičce. Pomozte s jednou malou kapkou na pokus. Vystřihněte kalíšky a propíchněte krabici. Vatové tyčinky jsou malé díly, ne pro batolata.
+  - Polož papír na šířku. Nakresli tři řady po osmi květech. Květ má 3 cm, bílý střed 1 cm.
+  - Tipni si počet stop štětce. Lžičkou kápni do prvního květu barvu jako čočku. Namoč v ní štětec 1×.
+  - Ťukni lehce jednou do každého dalšího středu. Skonči u prvního bez stopy. Dojdou květy? Ťukej dál pod řadou.
+  - ✅ Zapiš počet stop bez první kapky. Ve druhé řadě zkus tyčinku, ve třetí prst. Vždy si nejdřív tipni a kápni novou barvu.
+rows: [Včela, Můj tip, Stopy]
+variants: [Štětec, Vatová tyčinka, Prst]
+reason: Barva se lepí na štětec i na papír. Kousek zůstane na každém květu, takže na další zbude méně. Kdo unese víc barvy, doletí dál. Vyšel ti tip? I včele se pyl lepí na tělo a ona ho nese na další květ.
+help: Připravte dětskou omyvatelnou barvu. Nepatří do pusy ani do očí. Vatové tyčinky držte dál od batolat.
 challenges:
-  - Ukaž poslední žlutý květ.
-  - Zanechal štětec pokaždé stejný počet stop?
-  - Tipni stopy po letu z druhého konce. Zopakuj stejně.
-how: 🛠️ Nakresli řadu květů
+  child: O kolik stop se liší nejdelší a nejkratší let?
+  teen: Kolik stop necháš v květech z plata od vajec? Tipni a ověř stejnou včelou.
+easier: Mladší pomocník ťuká prstem a ukáže poslední žlutý květ.
+next: Pyl doletěl. Teď otevři lusk, který z květu vyroste.
+how: 🛠️ Nakresli louku
 why: 💡 Pochop přenos pylu
-test: 🧪 Spočítej označené květy
-improve: 🚀 Vylepši model
-gap: Na začátku naber barvu jen
+test: 🧪 Porovnej tři včely
+improve: 🚀 Vylepši let
+gap: Pro každý let naber barvu jen
 craft_link: Květy
 craft_title: Květy z plata od vajec
-craft_hint: Místo kroku 1. Dospělý vystřihne 4 kalíšky, 12 koleček a propíchne krabici. Nastřihne lístky. Přitlač pásku k brčku. Zasuň ho ke stolu. Vlož 4 nová kolečka. Dospělý kápne na první. Namoč 1×. Lehce ťukej. Pokaždé čistý konec. Tyčinky nedávej batolatům.
+craft_hint: Potřebuješ čisté suché plato na 10 vajec, nůžky a novou barvu. Vystřihni 10 květů po vnější čáře. Lístky ohni nahoru po přerušovaných čarách. Do každého důlku vlož jeden květ. Do prvního kápni barvu, namoč včelu jednou a ťukej do dalších.
 construction:
   - [
-      "Rozlož proužky",
-      "Polož na stůl tři proužky papíru dlouhou stranou k sobě. Nech mezi nimi mezery. Po ruce měj čistý štětec a vedle něj hadřík na otírání.",
+      "Rozmísti středy",
+      "Polož papír na šířku. První střed dej 26 mm od levého a 35 mm od horního okraje. Odměř vedle něj dalších sedm, vždy po 35 mm. Kolem středů nakresli kolečka široká 1 cm. Stejně nakresli další dvě řady. Mezi řadami nech 7 cm.",
     ]
   - [
-      "Nakresli první řadu",
-      "Na první proužek nakresli čtyři stejně velká kolečka vedle sebe. Kolem každého dokresli šest lístků. Uvnitř koleček nech bílý papír.",
+      "Dokresli lístky",
+      "Kolem každého kolečka nakresli pět lístků. Celý květ bude široký 3 cm. Uvnitř kolečka nech bílý papír. Sousední květy se nemají dotýkat.",
     ]
   - [
-      "Srovnej květy",
-      "Na další dva proužky dokresli stejné řady. Posuň proužky tak, aby byly květy pod sebou. Vejde se špička štětce do každého bílého středu?",
+      "Kápni barvu",
+      "Naber na špičku lžičky trochu barvy. Podrž ji nad prvním květem a nech spadnout jednu kapku velkou jako čočka. Hned leť, než barva zaschne.",
     ]
-  - [
-      "Připrav první kapku",
-      "🧑 Nech před sebou první řadu. S dospělým kápni trochu žluté barvy doprostřed levého květu. Kapka se má vejít do kolečka. Zbylé tři středy zůstanou bílé.",
-    ]
+checks:
+  - ["První kapka přetekla z květu", "Setři ji hadříkem. Začni v jiné řadě s menší kapkou."]
+  - ["Stopy jsou rozmazané", "Netáhni štětcem po papíru. Polož špičku shora a hned ji zvedni."]

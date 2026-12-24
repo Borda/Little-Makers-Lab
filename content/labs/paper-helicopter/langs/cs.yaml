@@ -1,48 +1,64 @@
 title: Papírová helikoptéra
 craft_link: Vystřihovánka
 craft_title: Záchranářská helikoptéra
-craft_hint: S dospělým vystřihni obdélník. Nastřihni ho shora až k přerušované čáře. Drž tečku před sebou. Levý list ohni k sobě, pravý od sebe. Sponku nasuň dole doprostřed.
-question: 🔮 Odhadni – Změní se směr otáčení, když obrátíš oba ohyby?
+craft_hint: S dospělým poblízku vystřihni vsedě obdélník. Nastřihni ho shora jen k přerušované čáře. Drž tečku k sobě. Levý list ohni k sobě, pravý od sebe. Sponku nasuň dole doprostřed.
+question: 🔮 Odhadni – Na kterou stranu se helikoptéra roztočí? A co udělá, když ohyby prohodíš?
 materials:
-  - item: 📄 1 odstřižek papíru
-    detail: aspoň 4 × 12 cm
+  - item: 📄 1 list papíru A4
+    alternative: nebo vystřihovánka
   - item: 📎 1 kancelářská sponka
     detail: asi 3 cm
 tools:
   - item: 📏 Pravítko a ✏️ tužka
   - item: ✂️ Nůžky s kulatou špičkou
 steps:
-  - 🧑 Vystřihni pruh 4 × 12 cm. Shora ho středem nastřihni 7 cm. Pod střih dej tečku.
-  - ↪️ Drž papír tečkou k sobě. Levý list ohni kolmo k sobě, pravý od sebe. Sponku nasuň doprostřed dolního okraje. Zahnutou šipkou vyznač svůj tip. Chyť papír za tečku.
-  - Stůj na zemi. Pusť papír z výšky ramene bez roztočení. Dívej se shora.
-  - ✅ Šipkou zapiš směr otáčení. Nevíš? Dej otazník. Obrať oba ohyby a test zopakuj. Pak je vrať a zkus to potřetí.
+  - 🧑 S dospělým poblízku vystřihni vsedě pruh 6 × 18 cm. Shora ho středem nastřihni 10 cm. Pod střih dej tečku.
+  - ↪️ Drž pruh tečkou k sobě. Levý list ohni k sobě, pravý od sebe. Sponku nasuň dole doprostřed.
+  - Zahnutou šipkou zapiš tip. Stůj na podlaze a drž helikoptéru za tečku ve výšce ramen. Pusť ji. Kam se točí při pohledu shora?
+  - ✅ Nakresli šipku. Nevíš? Let zopakuj. Prohoď oba ohyby, tipni a zkus druhý let. Na třetí let je vrať.
 rows: [Ohyby, Můj tip, Směr]
-variants: [Původní, Obrácené, Zpátky]
-reason: Jak se liší šipky? Při pádu vzduch tlačí na šikmé listy i do stran. Každý list postrčí opačně, a tak se vrtule roztočí.
-help: Hlídejte stříhání vsedě. Zvolte pokoj bez průvanu. Nikam nelezte. Povolí-li sponka, skončete.
+variants: [Původní, Prohozené, Zpátky]
+reason: Vyšel ti tip? Vzduch při pádu listy trochu nadzvedne a tlačí na ně i do strany. Každý list strká opačně, a tak se helikoptéra roztočí. Po prohození strká obráceně. Najdi doma větrák. Jsou jeho lopatky také šikmé?
+help: Buďte poblízku, dítě stříhá vsedě. Zvolte pokoj bez průvanu. Nikam nelezte. Povolí-li sponka, skončete a dejte ji z dosahu malých dětí.
 challenges:
-  - Nakresli první otočení rukou.
-  - Shoduje se první a třetí šipka?
-  - Tipni otočky od pasu a ramene, bez změny ohybů.
+  child: Vyber si ohyby a tipni směr. Vyjde tip ve třech letech po sobě?
+  teen: Ohni oba listy k sobě. Co helikoptéra udělá teď? Tipni si a pusť ji.
+easier: Mladší pomocník hlásí přistání a ukáže rukou, kam se helikoptéra točila.
+next: Dokáže obyčejný ubrousek zpomalit padající figurku?
 how: 🛠️ Postav helikoptéru
 why: 💡 Pochop otáčení
-test: 🧪 Vyber přistávací místo
+test: 🧪 Porovnej tři lety
 improve: 🚀 Vylepši pokus
 gap: Délka jednoho listu
 construction:
   - [
-      "Připrav pruh papíru",
-      "🧑 Vystřihni s dospělým pruh 4 × 12 cm. Od krátkého okraje vystřihni uprostřed rovný nástřih dlouhý 7 cm. Pod jeho konec udělej tečku.",
+      "Vystřihni pruh",
+      "Začni v rohu papíru. Odměř 6 cm na šířku a 18 cm na výšku. Narýsuj pruh a vsedě ho vystřihni. 🧑 Dospělý je poblízku. Máš vystřihovánku? Vystřihni ji a pokračuj krokem 3.",
     ]
   - [
-      "Ohni listy do stran",
-      "Drž pruh tečkou k sobě. Levý list ohneš u konce nástřihu kolmo k sobě a pravý kolmo od sebe. Oba sklady jsou ve stejné výšce.",
+      "Narýsuj čáry a tečku",
+      "Od horního okraje odměř 10 cm a narýsuj čáru napříč. Na horním okraji odměř 3 cm od kraje. Odtud veď čáru rovně dolů k té první. Udělej tečku 2 cm pod čárou napříč.",
+    ]
+  - [
+      "Nastřihni dva listy",
+      "Stříhej shora po prostřední čáře. U čáry napříč zastav. Máš dva stejně dlouhé listy a dole celé tělo?",
+    ]
+  - [
+      "Ohni levý list k sobě",
+      "Otoč pruh tečkou k sobě a drž ho za tělo. Levý list ohni po čáře napříč k sobě. Sklad přejeď prstem. List má trčet rovně k tobě.",
+    ]
+  - [
+      "Ohni pravý list od sebe",
+      "Tečka je pořád u tebe. Pravý list ohni po stejné čáře od sebe. Míří každý list na jinou stranu?",
     ]
   - [
       "Nasuň sponku",
-      "Nasuň asi 3 cm dlouhou kancelářskou sponku doprostřed spodního okraje. Jedna smyčka patří dopředu, druhá dozadu. Sponka má držet pevně.",
+      "Najdi střed spodního okraje. Nasuň na něj zespodu kancelářskou sponku dlouhou asi 3 cm. Jedna smyčka je vpředu, druhá vzadu. Lehce zatáhni. Drží sponka pevně?",
     ]
   - [
-      "Zkontroluj úchop",
-      "Uchop tělo u tečky mezi palec a ukazovák. Oba listy jsou vodorovné, každý na jiné straně. Sponka visí dole uprostřed a nehýbe se.",
+      "Prohoď ohyby",
+      "Prohazuj až po prvním letu. Drž tečku k sobě. Levý list překlop od sebe a pravý k sobě. Sponka zůstává na místě.",
     ]
+checks:
+  - ["Oba listy míří na stejnou stranu", "Drž tečku k sobě. Jeden list nech a druhý překlop na opačnou stranu."]
+  - ["Helikoptéra padá nakřivo", "Posuň sponku doprostřed spodního okraje. Narovnej oba listy."]

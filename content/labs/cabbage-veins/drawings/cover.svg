@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="340" viewBox="0 0 640 340">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="298" viewBox="-40 20 720 298">
   <defs>
     <g id="leaf" stroke-linejoin="round">
       <path d="M -8 250 C -10 217 -12 184 -28 158 C -45 133 -78 110 -71 91 C -82 75 -67 68 -70 55 C -67 43 -50 39 -44 30 C -37 18 -24 22 -13 14 C 1 4 15 15 24 11 C 37 7 39 22 51 24 C 72 26 70 42 79 50 C 91 56 78 71 80 84 C 83 105 60 124 43 143 C 16 172 9 217 8 250 Z" fill="#afcf68" stroke="#688645" stroke-width="2.8"/>
       <path d="M -8 246 C -7 210 -12 177 -18 159 C -23 140 -22 121 -12 105 C -2 88 4 56 13 29 C 10 69 14 92 6 115 C -1 144 10 184 8 245 Z" fill="#eff3bb"/>
-      <path d="M -1 182 Q -24 152 -54 142 M -7 151 Q -37 122 -61 118 M -8 129 Q -35 91 -62 88 M 1 103 Q -22 69 -57 58 M 9 75 Q -7 44 -39 31 M 4 149 Q 26 127 61 118 M 2 131 Q 36 96 73 91 M 8 105 Q 32 67 72 63 M 12 77 Q 32 46 58 34" fill="none" stroke="#e9f4b7" stroke-width="4" stroke-linecap="round"/>
+      <path d="M -1 182 Q -20 158 -34 149 M -7 151 Q -37 122 -61 118 M -8 129 Q -35 91 -62 88 M 1 103 Q -22 69 -57 58 M 9 75 Q -7 44 -39 31 M 4 149 Q 26 127 61 118 M 2 131 Q 36 96 73 91 M 8 105 Q 32 67 72 63 M 12 77 Q 32 46 58 34" fill="none" stroke="#e9f4b7" stroke-width="4" stroke-linecap="round"/>
       <path d="M -61 88 Q -48 88 -43 80 M -43 101 Q -42 84 -34 80 M 38 92 Q 38 75 50 72 M 47 118 Q 50 106 64 103 M -25 68 Q -33 57 -45 55 M 30 55 Q 29 44 39 39" fill="none" stroke="#8baa4a" stroke-width="2" stroke-linecap="round"/>
     </g>
     <g id="cup" stroke="#4e7883" stroke-width="3">
@@ -15,18 +15,19 @@
   <rect x="77" y="286" width="486" height="27" rx="13" fill="#d9c8a9"/>
   <path d="M 89 302 H 551" fill="none" stroke="#a98b63" stroke-width="3"/>
   <g transform="translate(192 11)">
-    <use xlink:href="#leaf"/>
-    <path d="M -53 239 Q 0 253 53 239 L 51 273 Q 0 291 -51 273 Z" fill="#d5ecf1" opacity=".8"/>
+    <use xlink:href="#leaf" y="14"/>
+    <g transform="translate(0 34) scale(.88)">
+    <path d="M -53 239 Q 0 253 53 239 L 51 273 Q 0 291 -51 273 Z" fill="#d5ecf1"/>
     <ellipse cx="0" cy="239" rx="53" ry="10" fill="none" stroke="#86adb6" stroke-width="2"/>
     <use xlink:href="#cup"/>
+    </g>
   </g>
   <g transform="translate(448 11)">
-    <use xlink:href="#leaf"/>
-    <path d="M -1 244 Q 4 171 -7 144 T 0 109 M -2 173 Q -26 151 -53 142 M -6 146 Q -37 122 -61 118 M 0 153 Q 26 127 59 119" fill="none" stroke="#236ba9" stroke-width="4" stroke-linecap="round"/>
+    <use xlink:href="#leaf" y="14"/>
+    <g transform="translate(0 34) scale(.88)">
     <path d="M -53 239 Q 0 253 53 239 L 51 273 Q 0 291 -51 273 Z" fill="#62a6d9"/>
     <ellipse cx="0" cy="239" rx="53" ry="10" fill="#8bbfe2" stroke="#397bad" stroke-width="2"/>
     <use xlink:href="#cup"/>
+    </g>
   </g>
-  <text x="192" y="307" fill="#2f463f" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle">A</text>
-  <text x="448" y="307" fill="#244868" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle">B</text>
 </svg>

@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: missing-bead
 views:
-  preview: { position: [1, -8, 34], target: [0, 0, 0], scale: 30, size: [1440, 880] }
-  lab: { position: [1, -8, 34], target: [0, 0, 0], scale: 35, size: [1440, 760] }
+  preview: { position: [0, -8, 34], target: [0, 0, 0], scale: 38, size: [1440, 880] }
+  lab: { position: [0, -8, 34], target: [0, 0, 0], scale: 52, size: [1440, 640] }
 minutes: 20
 age: 7–12
+next: one-stroke-drawing
 difficulty: easy
 verification: geometry
 layout: card

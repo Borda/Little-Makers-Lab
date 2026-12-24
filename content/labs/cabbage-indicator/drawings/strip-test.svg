@@ -1,14 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="110" viewBox="0 0 390 110">
-  <g fill="#D1BEDB" stroke="#4F355E" stroke-width="3">
-    <rect x="22" y="66" width="87" height="34" rx="3"/><rect x="151" y="66" width="87" height="34" rx="3"/><rect x="280" y="66" width="87" height="34" rx="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 96" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water, lemon and soda each meet the same purple dye on their own strip</title>
+  <rect x="13" y="58" width="104" height="34" rx="2" fill="#CBB2E0" stroke="#5A3A94" stroke-width="1.8"/>
+  <rect x="13" y="58" width="24" height="34" rx="2" fill="#FFFFFF" stroke="#5A3A94" stroke-width="1.8"/>
+  <circle cx="25" cy="75" r="3.4" fill="#153449"/>
+  <text x="77" y="86" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">?</text>
+  <path d="M77 40L77 54M81.52 47.4L77 54L72.48 47.4" fill="none" stroke="#066E69" stroke-width="4"/>
+  <rect x="143" y="58" width="104" height="34" rx="2" fill="#CBB2E0" stroke="#5A3A94" stroke-width="1.8"/>
+  <rect x="143" y="58" width="24" height="34" rx="2" fill="#FFFFFF" stroke="#5A3A94" stroke-width="1.8"/>
+  <circle cx="155" cy="70.25" r="3.4" fill="#153449"/>
+  <circle cx="155" cy="79.75" r="3.4" fill="#153449"/>
+  <text x="207" y="86" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">?</text>
+  <path d="M207 40L207 54M211.5 47.4L207 54L202.5 47.4" fill="none" stroke="#066E69" stroke-width="4"/>
+  <rect x="273" y="58" width="104" height="34" rx="2" fill="#CBB2E0" stroke="#5A3A94" stroke-width="1.8"/>
+  <rect x="273" y="58" width="24" height="34" rx="2" fill="#FFFFFF" stroke="#5A3A94" stroke-width="1.8"/>
+  <circle cx="285" cy="65.5" r="3.4" fill="#153449"/>
+  <circle cx="285" cy="75" r="3.4" fill="#153449"/>
+  <circle cx="285" cy="84.5" r="3.4" fill="#153449"/>
+  <text x="337" y="86" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">?</text>
+  <path d="M337 40L337 54M341.5 47.4L337 54L332.5 47.4" fill="none" stroke="#066E69" stroke-width="4"/>
+  <g data-symbol="supplies/water" transform="translate(77 19) scale(0.58 0.58)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="#5FB4EE"/>
+<path d="M48.5 28C52 33 52.5 36 52.5 39.5A20.5 20.5 0 0 1 16.5 53C31 58.5 49 50 48.5 28Z" fill="#3F8FD0"/>
+<path d="M32 5C29.5 15 11.5 26 11.5 39.5A20.5 20.5 0 0 0 52.5 39.5C52.5 26 34.5 15 32 5Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M18.8 38Q19.3 32.5 23.5 27.5" fill="none" stroke="#CDE9FB" stroke-width="3"/>
+</g>
+</g>
+<!-- end supplies/water -->
   </g>
-  <g fill="#C5E7F5" stroke="#1C62A4" stroke-width="3">
-    <path d="M66 4C61 16 53 24 53 33a13 13 0 0 0 26 0C79 24 71 16 66 4Z"/>
-    <path d="M195 4C190 16 182 24 182 33a13 13 0 0 0 26 0C208 24 200 16 195 4Z"/>
-    <path d="M324 4C319 16 311 24 311 33a13 13 0 0 0 26 0C337 24 329 16 324 4Z"/>
+  <g data-symbol="supplies/lemon" transform="translate(207 19) scale(0.6 0.6)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M4.7 51.4C2.6 48 6.8 45.4 7.3 40.4C8.1 30.4 12.8 22.8 20.4 18C28.9 12.7 37.5 13.3 44 16.2C47.3 17.7 52.1 15.9 54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4Z" fill="#FFD84F"/>
+<path d="M54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4C12.2 50.3 24.3 54.5 37.9 46C49.8 38.6 48.4 28.9 54.7 20.2Z" fill="#EDB233"/>
+<path d="M4.7 51.4C2.6 48 6.8 45.4 7.3 40.4C8.1 30.4 12.8 22.8 20.4 18C28.9 12.7 37.5 13.3 44 16.2C47.3 17.7 52.1 15.9 54.7 20.2C57.4 24.4 53.7 27.9 53.6 31.5C53.4 38.7 50.1 46.7 41.6 52C34 56.7 25.1 57.6 15.7 54C11.1 52.2 6.8 54.8 4.7 51.4Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+<path d="M14.4 37.7Q15.2 29.5 21 24.7" fill="none" stroke="#FFF4C9" stroke-width="2.8"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5C41 2.5 52 7.5 53.5 19Z" fill="#3DB574"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5Q40 14.5 53.5 19Z" fill="#2C935C"/>
+<path d="M53.5 19C44 23 34.5 18 31 6.5C41 2.5 52 7.5 53.5 19Z" fill="none" stroke="#1F6B45" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end supplies/lemon -->
   </g>
-  <path d="M66 49v9m-6-4 6 6 6-6m123-5v9m-6-4 6 6 6-6m123-5v9m-6-4 6 6 6-6" fill="none" stroke="#1C62A4" stroke-width="3"/>
-  <g fill="none" stroke="#573666" stroke-width="2" stroke-dasharray="4 3">
-    <ellipse cx="66" cy="83" rx="17" ry="10"/><ellipse cx="195" cy="83" rx="17" ry="10"/><ellipse cx="324" cy="83" rx="17" ry="10"/>
+  <g data-symbol="supplies/spoon" transform="translate(343.61 17.39) rotate(180) scale(0.62 0.62)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M58.2 5.8C63.1 10.8 59.9 20.3 54.3 26C47.9 32.4 40.1 32.4 36 31.7C27.9 39.2 20 48.3 13.3 57.2C10.2 61.1 7.3 61 5.1 58.9C3 56.7 2.9 53.8 6.8 50.7C15.7 44 24.8 36.1 32.3 28C31.6 23.9 31.6 16.1 38 9.7C43.7 4.1 53.2 0.9 58.2 5.8Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M34.9 31.4C27.3 38.6 19.3 47.6 12.6 56.5C10.1 59.6 7.7 60 6.1 58.4C8.2 58.4 9.8 56.5 11.6 54.1C17.9 46.1 26.2 37.5 33.8 30.2Z" fill="#9FB3BF"/>
+<path d="M55.8 8.2C59.3 11.8 56.5 19.7 52.2 23.9C47.3 28.9 40.5 29.2 37.7 26.3C34.8 23.5 35.1 16.7 40.1 11.8C44.3 7.5 52.2 4.7 55.8 8.2Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.2"/>
+<path d="M42.6 14.3C45.4 11.5 49.3 9.7 51.8 10.1" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/spoon -->
+  </g>
+  <g transform="translate(334 27) scale(0.62)">
+    <path d="M-9 4Q-8 -7 1 -8Q9 -6 9 4Q0 9 -9 4Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.4"/>
+    <circle cx="-4" cy="1" r="0.9" fill="#8FA3AF"/>
+    <circle cx="0" cy="-3" r="0.9" fill="#8FA3AF"/>
+    <circle cx="3" cy="2" r="0.9" fill="#8FA3AF"/>
+    <circle cx="5" cy="-2" r="0.9" fill="#8FA3AF"/>
+    <circle cx="-1" cy="4" r="0.9" fill="#8FA3AF"/>
   </g>
 </svg>

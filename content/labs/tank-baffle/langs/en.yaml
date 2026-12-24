@@ -1,49 +1,64 @@
 title: A baffle in a tank
-question: 🔮 Predict – Will the wave reach the mark more often with or without a baffle?
+question: 🔮 Predict – How many seconds does water rock with a baffle, and without one?
 materials:
-  - item: ⬜ Plastic lid
-    detail: 12 × 10 cm
-  - item: 💧 Water
-    detail: 1 cm deep
-  - item: 🟨 5 strips of tape
+  - item: 🧢 Flat plastic lid
+    detail: 12 × 10 cm
+  - item: 🟤 Modelling clay
+    detail: 2 rolls, 12 cm
+  - item: 🟨 3 strips of tape, 💧 water
 tools:
   - item: 🗃️ Clear plastic tub
-    detail: 24 × 14 × 6 cm inside
-  - item: 📏 Ruler
-    detail: 20 cm
-  - item: ✏️ Pencil
+    detail: 24 × 14 × 6 cm inside
+  - item: 🥛 Cup and 🛀 towel
+  - item: 📏 Ruler 20 cm, ✏️ pencil, 🕒 stopwatch
 steps:
-  - 🟨 Near the centre of a table, tape a start and a finish 20 cm to its right. Tape a mark outside the tub at the right corner, lower edge 2 cm above the base.
-  - 🧑 Add 1 cm of water. An adult slides the corner from start to finish in 1 s and stops.
-  - 👀 Try 3 runs with no lid. Did the first wave after the stop reach the mark? Yes or no?
-  - ⬇️ Stand the lid on its long edge across the middle. 🟨 Tape it to both walls above the rim. Repeat all three runs at the same speed.
-rows: [Run, No lid, With lid]
-variants: ["1", "2", "3"]
-reason: Was your guess close? The tub stops but the water keeps moving. Some hits the lid and some flows around its edges. That is why water in a bucket sloshes forward when you stop.
-help: Stay with the child. Start each run with still water. Stop and wipe up spills. Empty the tub after use.
+  - 🟨 Tape a start on the table and a finish 20 cm right. Tape a mark outside the tub, lower edge 2 cm up.
+  - Stand the lid across the middle of the dry tub on its longer edge. Press it to the base with 🟤 clay on both sides.
+  - 🧑 With an adult, pour water up to the mark. Write your guesses and wait for calm. Slide to the finish in 1 s, stop and start the 🕒 stopwatch.
+  - Stop timing when water stops rocking at the mark. Do 2 runs. Take out the lid and clay. Do 2 more.
+rows: [Run, With lid, No lid]
+variants: ["My guess", "1", "2"]
+reason: Was your guess close? The tub stops, but the water rolls on. The lid blocks and slows it, so it calms down sooner. Stop outside with a full bucket. Where does water slosh?
+help: Stay by the water with the child. Wipe up spills. Empty the tub after play.
 challenges:
-  - Call a hit on the mark.
-  - Compare hit counts.
-  - Lid 6 cm right. Predict hits. Repeat the run.
+  child: Pour out half the water. How many seconds until it is calm now?
+  teen: Empty and dry the tub. Fix the lid 6 cm nearer the mark. Guess and time it.
+easier: A younger helper calls “calm!” when the water stops rocking.
+next: The water rocked. How long does a whirlpool spin?
 how: 🛠️ Build a tank
-why: 💡 Understand the wave
-test: 🧪 Watch the tank
+why: 💡 Understand the water
+test: 🧪 Time the calm
 improve: 🚀 Improve the tank
 gap: Start to finish
 construction:
   - [
       "Mark the track",
-      "Near the middle of the table, tape a strip beside the front right corner of the tub. Place another 20 cm to the right. Measure from the same edge of each strip.",
+      "Stand the empty tub on a level table. Stick the first strip under its front right corner as the start. Stick the second 20 cm to the right as the finish. Measure from right edge to right edge.",
     ]
   - [
-      "Set the wave mark",
-      "Stand the ruler inside the tub at the front right corner. Rest it on the floor of the tub. Stick the third strip outside with its bottom edge level with 2 cm.",
+      "Stick on the mark",
+      "Stand the ruler inside against the front wall with zero on the base. Stick the third strip outside on the right. Its lower edge is 2 cm high. Then take the ruler out.",
     ]
   - [
-      "Line up for the start",
-      "🧑 With an adult, add 1 cm of water. Line up the marked corner with the start. Wait for still water. Can you see a gap between the water and the mark?",
+      "Roll two sausages",
+      "Roll two sausages of clay. They are as long as the longer edge of the lid, 12 cm, and 1 cm thick. Hold them against the lid. Do they match?",
     ]
   - [
-      "Stand the lid across",
-      "After the runs without a lid, stand it across the middle on its longer edge. Tape it to the walls above the rim with two strips. Check for a gap on each side.",
+      "Stand up the baffle",
+      "The tub must be dry or the clay will not stick. Stand the lid across the middle on its longer edge. Hold it with one hand. With the other, press a roll along its foot on the left and then on the right. A gap for the water stays at both walls. Wiggle the lid. Does it hold?",
     ]
+  - [
+      "Pour in the water",
+      "🧑 With an adult, pour water from the cup beside the tub wall, not onto the clay. Stop when the water reaches the lower edge of the mark. Write down your guesses.",
+    ]
+  - [
+      "Slide to the finish",
+      "Put the right corner of the tub at the start. Wait for calm water. Hold the shorter walls with both hands. Say “twenty-one” as you slide it to the finish. Stop there. Spilt water? Wipe it up at once.",
+    ]
+  - [
+      "Time it, then lift the lid",
+      "Start the stopwatch as soon as you stop. Watch the water at the mark. Stop timing when it no longer rocks up and down. Write down the seconds. Go back to the start. After two runs, take out the lid and clay. Leave the water in and do two more.",
+    ]
+checks:
+  - ["The lid leans over", "Empty and dry the tub and lid. Press the clay on again along its whole length."]
+  - ["Water splashes over the rim", "Stop and wipe up. Refill to the mark. Slide slower."]

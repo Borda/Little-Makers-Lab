@@ -1,26 +1,27 @@
 title: Pravítko na hraně stolu
 question: 🔮 Odhadni – Kdy zahraje pravítko nejvyšší tón?
 materials:
-  - item: 📏 1 pružné plastové pravítko
-    detail: 30 cm, bez prasklin
+  - item: 📏 1 plastové pravítko
+    detail: 30 cm, tuhé, bez prasklin
 tools:
   - item: 🪑 1 pevný stůl v tiché místnosti
   - item: 🥽 Ochranné brýle pro oba
     alternative: půjčené
   - item: ✏️ 1 tužka
 steps:
-  - Vyber zvíře pro každý tón. Tipni si pořadí tónů. Do tabulky piš 1 pro nejhlubší tón, 2 pro střední a 3 pro nejvyšší.
-  - 🧑 Nasaďte si brýle. Nulu vysuň přes okraj stolu. Rysku 12 cm srovnej s hranou.
-  - 🧑 Dospělý přitlačí pravítko u hrany. Stlač konec u nuly o 2 mm (2 nejmenší dílky). Pusť.
-  - Stejně zkus rysky 10 a 8 cm. ✅ Zapiš pořadí podle sluchu. Sedí tvůj tip?
+  - Vyber zvíře pro každý tón. Tipni si pořadí. Piš 1 pro nejhlubší tón, 3 pro nejvyšší.
+  - 🧑 Oba si nasaďte brýle. Vysuň nulu přes okraj stolu. Rysku 10 cm srovnej s hranou.
+  - 🧑 Dospělý přitlačí pravítko hned u hrany. Hlavu drž stranou. Stlač konec o 2 mm a pusť. Poslouchej.
+  - Stejně zkus rysky 8 a 6 cm. Klouže nebo praská? Hned přestaň. ✅ Zapiš pořadí podle sluchu.
 rows: [U hrany, Můj tip, Slyším]
-variants: [12 cm, 10 cm, 8 cm]
-reason: Volný konec kmitá nahoru a dolů. Kratší kus kmitá rychleji. Rychlejší kmity slyšíš jako vyšší tón.
-help: Nenaklánějte se nad pravítko. Klouže či praská? Hned přestaňte. Bez brýlí jen broukejte tóny podle obrázku.
+variants: [10 cm, 8 cm, 6 cm]
+reason: Volný konec kmitá nahoru a dolů. Kratší konec kmitá rychleji, a proto zní výš. Vyšel ti tip? Komár zní výš než čmelák. Kdo z nich mává křídly rychleji?
+help: Držte pravítko dlaní u hrany, hlavy stranou. Klouže či praská? Hned přestaňte. Bez brýlí tóny jen broukejte.
 challenges:
-  - Zabroukej tón svého zvířete.
-  - Vyjde stejné pořadí tónů pozpátku?
-  - Kam patří 9 cm? V brýlích pusť konec z 2 mm.
+  child: V brýlích a s dospělým zkus 7 cm. Kam mezi své tři tóny ho zařadíš?
+  teen: Nech 8 cm. Stlač konec o 1 mm, pak o 2 mm. Tipni, co se změní – výška, nebo hlasitost?
+easier: Mladší dítě poslouchá opodál a rukou ukazuje, jak vysoko tón zní.
+next: Tady tón měnila délka. Čím ho změní tvoje gumičky?
 how: 🛠️ Postav si hudební nástroj
 why: 💡 Pochop výšku tónu
 test: 🧪 Vyzkoušej tři tóny
@@ -29,17 +30,38 @@ gap: Ryska u hrany stolu
 construction:
   - [
       "Dvoje brýle",
-      "🧑 S dospělým si nasaďte ochranné brýle. Prohlédněte pružné pravítko dlouhé 30 cm. Má prasklinu nebo vám chybějí brýle? Jen si podle obrázku zabroukejte.",
+      "🧑 S dospělým si nasaďte ochranné brýle. Prohlédněte pravítko z obou stran. Má prasklinu nebo vám chybějí brýle? Nehrajte na něj a tóny si jen zabroukejte.",
     ]
   - [
       "Kde máš nulu?",
-      "Polož pravítko naplocho na pevný stůl. Stupnici otoč nahoru a najdi rysku nuly. Vysuň tento konec přes hranu tak, aby pravítko mířilo kolmo k hraně.",
+      "Polož pravítko naplocho na stůl, čísly nahoru. Najdi nulu. Zatlač do druhého konce, až nula vyjede přes hranu stolu. Míří pravítko rovně ven?",
     ]
   - [
       "Srovnej rysku",
-      "Posouvej pravítko, dokud ryska 12 cm neleží přesně u hrany stolu. Měř od nuly. Před nulou může ještě kousek plastu přečnívat.",
+      "Podívej se shora. Posouvej pravítko, dokud ryska 10 cm neleží přesně na hraně stolu. Počítej od nuly. Před nulou může kousek plastu přečnívat.",
     ]
   - [
       "Pevně u hrany",
-      "🧑 Dospělý přitlačí pravítko těsně u hrany na stole. Nenaklánějte se nad něj. Klouže či praská? Hned skončete. Jinak stlač konec u nuly o 2 mm (2 dílky) a pusť.",
+      "🧑 Dospělý položí dlaň na pravítko těsně vedle hrany a přitlačí ho ke stolu. Prsty nechá nad stolem. Zkus pravítkem lehce pohnout. Drží?",
+    ]
+  - [
+      "Stlač jen maličko",
+      "Hlavu drž stranou, ne nad pravítkem. Polož prst na konec u nuly. Stlač ho dolů o 2 mm. To je asi tolik, jak je pravítko tlusté. Víc ho neohýbej.",
+    ]
+  - [
+      "Pusť a poslouchej",
+      "Zvedni prst rychle nahoru. Poslouchej, než tón dozní, a pak ho zabroukej. Hraje moc tiše? Ztiš místnost a zkus to znovu stejně jemně.",
+    ]
+  - [
+      "Posuň na další rysku",
+      "🧑 Dospělý zvedne dlaň. Zasuň pravítko zpátky na stůl, až bude na hraně ryska 8 cm. Dospělý znovu přitlačí a ty hraješ. Nakonec zkus 6 cm.",
+    ]
+checks:
+  - [
+      "Pravítko klape o stůl",
+      "🧑 Dospělý drží moc daleko. Přisune dlaň až k hraně, aby pod ní pravítko leželo naplocho. Zkus to znovu.",
+    ]
+  - [
+      "Ryska ujela od hrany",
+      "Přestaň hrát. 🧑 Dospělý zkontroluje, že pravítko neprasklo. Srovnej rysku. Klouže znovu? Skonči.",
     ]

@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: cam-dancer
 views:
-  preview: { position: [32, -60, 34], target: [0, 0, 13], scale: 48, size: [1440, 930] }
-  lab: { position: [30, -64, 31], target: [0, 0, 13], scale: 70, size: [1440, 625] }
-minutes: 40
-age: 9–12
+  preview: { position: [32, -60, 34], target: [0, 0, 13.4], scale: 49, size: [1440, 930] }
+  lab: { position: [30, -64, 31], target: [0, 0, 13.4], scale: 72, size: [1440, 625] }
+minutes: 60
+age: 10–12
+next: moving-nut
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 7 cm
+caption: 8 cm
 comparison: drawings/profiles.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

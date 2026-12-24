@@ -1,19 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="270" height="52" viewBox="0 0 270 52">
-  <rect x="1" y="1" width="130" height="50" rx="6" fill="#eaf3f2"/>
-  <rect x="139" y="1" width="130" height="50" rx="6" fill="#eaf3f2"/>
-  <g stroke="#36597a" stroke-width="3" stroke-linecap="round">
-    <path d="M37 40H122M175 40H260"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" stroke-linecap="round" stroke-linejoin="round">
+  <title>Small hoop in front, then large hoop in front</title>
+  <rect x="2" y="2" width="194" height="76" rx="10" fill="#EFF6F9"/>
+  <g>
+    <rect x="48" y="62" width="124" height="3.72" rx="0" fill="#A9D3F2" stroke="#1F4E86" stroke-width="1.8"/>
+    <path d="M50.0 63.9h120.0" fill="none" stroke="#7FB4DE" stroke-width="1.44"/>
+    <ellipse cx="48.0" cy="63.9" rx="0.8" ry="1.9" fill="#1F4E86" stroke="#1F4E86" stroke-width="1.8"/>
+    <g transform="translate(48 62)">
+      <path d="M0 -21.7H15.5A4.6 10.9 0 0 1 15.5 0H0Z" fill="#3EB573" stroke="#1F6B45" stroke-width="1.8"/>
+      <path d="M4.8 -4.9H17.5A4.6 10.9 0 0 1 15.7 -1.1L10.8 -1.8H1.2Z" fill="#2C935B"/>
+      <ellipse cx="0" cy="-10.9" rx="4.6" ry="10.9" fill="#1F6B45" stroke="#1F6B45" stroke-width="1.8"/>
+      <path d="M0.5 -19.5A3.6 8.7 0 0 1 0.5 -2.2A2.1 8.7 0 0 0 0.5 -19.5Z" fill="#2C935B"/>
+      <path d="M3.1 4.7L3.1 0.0L3.7 -0.1L4.2 -0.3L4.7 -0.7L5.2 -1.3L5.7 -1.9L6.1 -2.8L6.5 -3.7L6.9 -4.7L16.2 -4.7L15.8 -3.7L15.4 -2.8L15.0 -1.9L14.5 -1.3L14.0 -0.7L13.5 -0.3L13.0 -0.1L12.4 0.0L12.4 4.7Z" fill="#FFD93A" stroke="#8A5A12" stroke-width="1.53"/>
+    </g>
+    <g transform="translate(156.5 62)">
+      <path d="M0 -45.4H15.5A9.5 22.7 0 0 1 15.5 0H0Z" fill="#F98A3C" stroke="#9C2F22" stroke-width="1.8"/>
+      <path d="M9.0 -10.2H21.7A9.5 22.7 0 0 1 17.9 -2.3L10.8 -1.8H2.5Z" fill="#DE6C28"/>
+      <ellipse cx="0" cy="-22.7" rx="9.5" ry="22.7" fill="#A63F1C" stroke="#9C2F22" stroke-width="1.8"/>
+      <path d="M1.0 -40.9A7.6 18.2 0 0 1 1.0 -4.5A4.3 18.2 0 0 0 1.0 -40.9Z" fill="#DE6C28"/>
+      <path d="M3.1 4.7L3.1 0.0L3.7 -0.0L4.2 -0.2L4.8 -0.3L5.3 -0.6L5.8 -0.9L6.4 -1.4L6.9 -1.8L7.4 -2.4L16.7 -2.4L16.2 -1.8L15.7 -1.4L15.1 -0.9L14.6 -0.6L14.1 -0.3L13.5 -0.2L13.0 -0.0L12.4 0.0L12.4 4.7Z" fill="#FFD93A" stroke="#8A5A12" stroke-width="1.53"/>
+    </g>
   </g>
-  <g fill="#e69a51" stroke="#9b4c23" stroke-width="1.5">
-    <path d="M107 13H122V40H107Z"/>
-    <path d="M175 13H190V40H175Z"/>
+  <path d="M34 63L10 63M19.08 69.21L10 63L19.08 56.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="204" y="2" width="194" height="76" rx="10" fill="#EFF6F9"/>
+  <g>
+    <rect x="250" y="62" width="124" height="3.72" rx="0" fill="#A9D3F2" stroke="#1F4E86" stroke-width="1.8"/>
+    <path d="M252.0 63.9h120.0" fill="none" stroke="#7FB4DE" stroke-width="1.44"/>
+    <ellipse cx="250.0" cy="63.9" rx="0.8" ry="1.9" fill="#1F4E86" stroke="#1F4E86" stroke-width="1.8"/>
+    <g transform="translate(250 62)">
+      <path d="M0 -45.4H15.5A9.5 22.7 0 0 1 15.5 0H0Z" fill="#F98A3C" stroke="#9C2F22" stroke-width="1.8"/>
+      <path d="M9.0 -10.2H21.7A9.5 22.7 0 0 1 17.9 -2.3L10.8 -1.8H2.5Z" fill="#DE6C28"/>
+      <ellipse cx="0" cy="-22.7" rx="9.5" ry="22.7" fill="#A63F1C" stroke="#9C2F22" stroke-width="1.8"/>
+      <path d="M1.0 -40.9A7.6 18.2 0 0 1 1.0 -4.5A4.3 18.2 0 0 0 1.0 -40.9Z" fill="#DE6C28"/>
+      <path d="M3.1 4.7L3.1 0.0L3.7 -0.0L4.2 -0.2L4.8 -0.3L5.3 -0.6L5.8 -0.9L6.4 -1.4L6.9 -1.8L7.4 -2.4L16.7 -2.4L16.2 -1.8L15.7 -1.4L15.1 -0.9L14.6 -0.6L14.1 -0.3L13.5 -0.2L13.0 -0.0L12.4 0.0L12.4 4.7Z" fill="#FFD93A" stroke="#8A5A12" stroke-width="1.53"/>
+    </g>
+    <g transform="translate(358.5 62)">
+      <path d="M0 -21.7H15.5A4.6 10.9 0 0 1 15.5 0H0Z" fill="#3EB573" stroke="#1F6B45" stroke-width="1.8"/>
+      <path d="M4.8 -4.9H17.5A4.6 10.9 0 0 1 15.7 -1.1L10.8 -1.8H1.2Z" fill="#2C935B"/>
+      <ellipse cx="0" cy="-10.9" rx="4.6" ry="10.9" fill="#1F6B45" stroke="#1F6B45" stroke-width="1.8"/>
+      <path d="M0.5 -19.5A3.6 8.7 0 0 1 0.5 -2.2A2.1 8.7 0 0 0 0.5 -19.5Z" fill="#2C935B"/>
+      <path d="M3.1 4.7L3.1 0.0L3.7 -0.1L4.2 -0.3L4.7 -0.7L5.2 -1.3L5.7 -1.9L6.1 -2.8L6.5 -3.7L6.9 -4.7L16.2 -4.7L15.8 -3.7L15.4 -2.8L15.0 -1.9L14.5 -1.3L14.0 -0.7L13.5 -0.3L13.0 -0.1L12.4 0.0L12.4 4.7Z" fill="#FFD93A" stroke="#8A5A12" stroke-width="1.53"/>
+    </g>
   </g>
-  <g fill="#52ada0" stroke="#196057" stroke-width="1.5">
-    <path d="M37 27H52V40H37Z"/>
-    <path d="M245 27H260V40H245Z"/>
-  </g>
-  <g fill="#155c79">
-    <path d="M31 34H18V30L8 37L18 44V40H31Z"/>
-    <path d="M169 34H156V30L146 37L156 44V40H169Z"/>
-  </g>
+  <path d="M236 63L212 63M221.1 69.21L212 63L221.1 56.79" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

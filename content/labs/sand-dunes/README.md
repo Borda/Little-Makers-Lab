@@ -2,11 +2,11 @@
 
 Compare how many paper grains collect in a fixed square after five sweeps of a hand fan, with and without a short obstacle. Repeat the paired comparison three times with the same grains, starting line and fanning technique. The [National Park Service explanation of dune geology](https://www.nps.gov/grsa/learn/nature/geology.htm) describes how wind carries sand and how it can collect where flow slows or encounters an obstacle. Paper grains show transport and deposition on a clean tabletop without blowing sand or powder. The arrangement can reveal differences in deposition. Real dunes involve moving sand, variable winds and changes over time.
 
-Work indoors without draughts and keep paper pieces on the tray. Stop and collect escaped pieces. Estimated consumables are CZK 0–10 for paper scraps, scrap cardboard and tape. Reuse a wooden block, ruler, scissors and tray.
+Work indoors without draughts and keep paper pieces on the tray. Stop and collect escaped pieces. Estimated consumables are CZK 0–10 for two sheets of paper, scrap cardboard and tape. Reuse a wooden block, ruler, scissors and tray.
 
 ## 📐 Geometry
 
-The 40 × 25 cm tray fits 20 paper squares of 5 mm with gaps between neighbours. The 5 × 5 cm counting square begins 10 cm from the paper row and keeps its position with and without the barrier. The fan starts 10 cm upstream of the row and the 5 cm wide, 2 cm tall obstacle clears the square. Deposition, print and family trials are pending.
+A white A4 sheet taped to the 40 × 25 cm tray carries a 15 cm start line and a 5 × 5 cm counting square, with the line 8 cm from a shorter edge, so the child draws both once and every trial uses the same marks. One strip of 10 cm × 5 mm gives all 20 paper squares of 5 mm, and the line fits them with gaps between neighbours. The square begins 10 cm from the line. The upright 15 × 15 cm card starts 10 cm before the line, sweeps 5 cm and stops 5 cm short of the grains. The 5 cm wide, 2 cm tall block stands just before the square without covering it. The opening shows the card resting beside the tray. Deposition, print and family trials are pending. The strength of the sweep is found by trial, and both runs of a pair are repeated when it changes.
 
 ## 🔬 Checked science
 
@@ -16,6 +16,7 @@ The 40 × 25 cm tray fits 20 paper squares of 5 mm with gaps between neighbours.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Windbreak with gaps*. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Dune in the lee* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the fanning steps and the reason about sheltered sand.
 - **v1.0** — Introduce *Dune in the lee* with Czech and English instructions, printable illustrations and a 3D assembly model.

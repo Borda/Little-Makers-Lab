@@ -4,17 +4,19 @@ Can one strip of tape stop a square from leaning both ways? The [paper bridge](.
 
 ## 🧪 Family trial
 
-Work indoors on a smooth table. Use thin, uncreased card cut from a clean box. At 6, 12 and 18 cm, fold the strip across its width in the same direction. Wrap 3 cm of tape around the base of the last corner where the ends meet. Stand the square with that seam at the back left. If the corners stick, work the folds gently before testing.
+Work indoors on a smooth table. Use thin, uncreased card cut from a clean box. At 6, 12 and 18 cm, fold the strip across its width in the same direction. Open and close each fold five times, because stiff folds hold the frame before any tape does. Wrap 3 cm of tape around the base of the last corner where the ends meet, half on each wall, and stand the frame with that corner at the front right. The strip needs a flat piece of card at least 24 cm long. Masking tape wider than 1 cm works in the same place.
 
-1. Hold the front wall in place. Start square for every push. Try to slide the back wall gently to the left, then to the right. Record a yes only if the corners visibly change angle while the walls stay straight. Stop if a wall buckles or a joint peels.
-2. Reset the square. Lay a 12 cm strip of masking tape sticky side down over the open top from front left to back right. Pinch the ends down around the outside corners, leaving no slack. Repeat both pushes with the same hand and light touch.
-3. Square up again and add a matching strip from front right to back left. Repeat the test. Compare the first prediction with the single-strip result. The last challenge moves on to the [toothpick cube](#-toothpick-cube).
+Draw a 6 × 6 cm square on squared paper and stand the frame on it. The square shows whether the frame is square, gives the starting place for every push and shows the 1 cm that counts as a yes.
 
-Age 7–12 and 20 minutes are estimates. Allow under CZK 50 for the tape used with reclaimed card. Assume a borrowed ruler, pencil and round-tipped scissors. No purchases or prices have been verified.
+1. Hold the front wall in place. Gently slide the back wall to the left, put the frame back on the square and slide it to the right. Record a yes only if the back wall moves 1 cm from its line while the walls stay straight. Stop if a wall buckles or a joint peels.
+2. Reset the frame. Stick a 12 cm strip of masking tape over the front left corner and fold its end down. Hold that end, pull the tape tight to the back right corner and press it onto the outside. Repeat both pushes with the same hand and light touch.
+3. Reset again and add a matching strip from front right to back left. Repeat the test. Compare the prediction with the single-strip result. The last challenge moves on to the [toothpick cube](#-toothpick-cube).
+
+Two faults have their own pictures. Round corners show stiff folds. Tape that hangs loose on the square frame was not pulled tight, so the back wall moves before the tape can hold it.
 
 ## 📐 Geometry
 
-The [model](scripts/triangle_brace.py) uses the [dimensions in centimetres](dimensions.yaml). The 24 × 3 cm strip forms four 6 cm walls. Blender checked the square rim and the ends of each added diagonal. Each spans 8.485 cm, leaving 1.757 cm of tape at each end. The saved scene shows the crossed pair. Folds have ideal sharp edges and the tabs approximate the tape pinched over a corner.
+The [model](scripts/triangle_brace.py) uses the [dimensions in centimetres](dimensions.yaml). The 24 × 3 cm strip forms four 6 cm walls. Blender checked the square rim and the ends of each added diagonal. Each spans 8.485 cm, leaving 1.757 cm of tape at each end. The saved scene shows the crossed pair on a 21 × 15 cm sheet of squared paper with 5 mm squares, whose lines meet the 6 cm walls. Folds have ideal sharp edges and the tabs approximate the tape pinched over a corner.
 
 With the front held still, a hypothetical 1 cm shift to the right leaves a depth of √35 cm because each side stays 6 cm long. The front-left to back-right diagonal would need to reach √84 cm (9.165 cm), while the other shortens to √60 cm (7.746 cm). A left shift reverses the lengths. Expect the first strip to resist a right shift and wrinkle during a left shift. The second strip should resist the left shift too.
 
@@ -22,11 +24,11 @@ This is a geometry check. Tape adhesion, crease stiffness, hand pressure and the
 
 ## 🧊 Toothpick cube
 
-The optional [toothpick cube sheet](drawings/craft.svg) takes the same question into three dimensions for older children. Twelve toothpicks join eight balls of modelling clay into a cube, and 10 cm skewer pieces brace its faces. The card keeps its tape route unchanged. Its last challenge now asks which faces of the cube need a brace, and the card footer links to the sheet.
+The optional [toothpick cube sheet](drawings/craft.svg) takes the same question into three dimensions for older children. Twelve toothpicks join eight balls of modelling clay into a cube, and 10 cm skewer pieces brace its faces. The card keeps its tape route unchanged. Its last challenge asks which walls of the cube need a brace, and the card footer links to the sheet.
 
 - Picture 1 shows two plain squares and a full-size pattern for each. Four 2 cm clay balls sit 7.5 cm apart between centres. The sides use 65 mm toothpicks. The ring on the small cube shows where the bottom square goes. Below the pattern, the adult symbol and scissors mark a separate full-size gauge for cutting four 10 cm skewer pieces. Keep fingers clear of the points.
-- Compare the same square without a brace (1) and with one diagonal (2). Hold the near side and give the far side the same gentle push left and right, squaring up before each push. Use the 1 cm bar to judge movement. The two row icons match the two builds. Record yes or no for each direction.
-- Picture 3 shows the diagonal removed. Stand one toothpick in each bottom ball and lower the other plain square onto all four uprights. Compare the bare cube (4), front and back braces (5) and all four wall braces (6). The faded back distinguishes the two faces. Hold the base, push the top right and then away, resetting before each push. Each arrow asks whether the top moved 1 cm. Record yes or no beside it.
+- Compare the same square without a brace (1) and with one diagonal (2). Hold the near side and give the far side the same gentle push left and right, squaring up before each push. Use the 1 cm bar in picture 1 to judge movement here and in pictures 4 to 6. The two row icons match the two builds. Record yes or no for each direction.
+- Picture 3 shows the diagonal removed. Stand one toothpick in each bottom ball and lower the other plain square onto all four uprights. Compare the bare cube (4), front and back braces (5) and all four wall braces (6). The faded back distinguishes the two faces. Hold the base, push the top right and then away, resetting before each push. Each arrow asks whether the top moved as far as the 1 cm bar in picture 1. Record yes or no beside it.
 - Each wall brace runs from the lower left to the upper right corner of its wall seen from outside, so every ball holds three toothpicks and one brace.
 - The clay corners turn freely, which shows which faces keep their shape. A stiff brace can push as well as pull, unlike the tape on the card. Hot glue is left out by design: glued corners could stiffen the bare frame and hide the lean.
 - An adult cuts each skewer piece. The toothpick points and the cut skewer ends go into the clay. The adult box asks for the skewers to be cut and the toothpicks kept from toddlers.
@@ -58,6 +60,7 @@ This is a geometry check. Toothpick length, clay stiffness, how deep a child pus
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Truss tower*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Triangular braces* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toothpick cube*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.

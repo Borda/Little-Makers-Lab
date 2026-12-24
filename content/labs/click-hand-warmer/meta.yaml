@@ -1,13 +1,17 @@
 model: click-hand-warmer
 views:
-  preview: { position: [2, -34, 50], target: [2, -2, 0.5], lens: 36, size: [1440, 880] }
-  lab: { position: [2, -34, 50], target: [2, -2, 0.5], lens: 38, size: [1440, 760] }
+  preview: { position: [6, -34, 50], target: [6, -3.5, 0.5], lens: 40, size: [1440, 880] }
+  lab: { position: [6, -34, 50], target: [6, -3.5, 0.5], lens: 42, size: [1440, 760] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: ice-on-cue
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 s / 60 s
+caption: 12 × 8 cm
 comparison: drawings/times.svg
-version: v2.0
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
+version: v3.0

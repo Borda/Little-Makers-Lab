@@ -1,9 +1,12 @@
 side: 10
 pack: [6, 4]
-gap: 2
-rim: 0.18
-# From the lower left of the floor to the lower left of each pack, quarter turn flag last.
+sheet: [21, 14.8]
+grid: 0.5
+# From the lower left of the base to the lower left of each card, quarter turn flag last.
 arrangements:
   - [[0, 0, 0], [0, 4, 0]]
   - [[0, 0, 0], [0, 4, 0], [6, 0, 1]]
   - [[0, 0, 0], [6, 0, 1], [4, 6, 0], [0, 4, 1]]
+# The extra base of the oldest challenge and one full packing of it.
+long_base: [12, 8]
+long_arrangement: [[0, 0, 0], [6, 0, 0], [0, 4, 0], [6, 4, 0]]

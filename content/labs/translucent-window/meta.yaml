@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: translucent-window
 views:
-  preview: { position: [56, -19, 25], target: [0, 1.9, 5.25], scale: 36, size: [1440, 850] }
-  lab: { position: [56, -19, 25], target: [0, 1.9, 5.25], scale: 40, size: [1440, 710] }
+  preview: { position: [50, -26, 25], target: [2, 3.2, 5], scale: 40, size: [1440, 850] }
+  lab: { position: [50, -26, 25], target: [2, 3.2, 5], scale: 43, size: [1440, 710] }
 minutes: 20
-age: 4–12
+age: 7–12
+next: light-guide
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 0–12 cm
 comparison: drawings/gaps.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

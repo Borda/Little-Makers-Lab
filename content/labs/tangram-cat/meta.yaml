@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: tangram-cat
 generator: tangram-pictures
 views:
@@ -6,9 +6,13 @@ views:
   lab: { position: [0, -16, 48], target: [0, 0, 0], scale: 30, size: [1440, 760] }
 minutes: 35
 age: 7–12
+next: camp-packing
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 3 cm
+caption: 6 cm
 comparison: drawings/generated/shapes.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

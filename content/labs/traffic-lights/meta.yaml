@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: traffic-lights
 views:
   preview: { position: [-10, -27, 38], target: [0, -1.35, 0], scale: 32, size: [1440, 880] }
-  lab: { position: [0, -26, 43], target: [0, -1.4, 0], scale: 34, size: [1440, 760] }
-minutes: 20
-age: 10–12
+  lab: { position: [0, -26, 43], target: [0, -1.4, 0], scale: 30, size: [1440, 700] }
+minutes: 30
+age: 7–12
+next: stair-light
 difficulty: medium
 verification: geometry
 layout: card

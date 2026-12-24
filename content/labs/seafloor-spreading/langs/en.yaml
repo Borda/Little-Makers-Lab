@@ -1,47 +1,63 @@
 title: Spreading sea floor
-question: 🔮 Predict – Where does the first stripe go when you pull another one out of the slit?
+question: 🔮 Predict – The ocean floor keeps growing. Where is its oldest piece?
 materials:
   - item: 📦 Thin A4 cardboard
     alternative: stiff paper
-  - item: 📄 2 paper strips
-    detail: 15 × 4 cm
+  - item: 📄 A4 paper
+    detail: for 2 strips 15 × 4 cm
   - item: 🟨 Tape
 tools:
   - item: 📏 Ruler
-  - item: 🖍️ Coloured pencils
-  - item: ✂️ Scissors for an adult
+  - item: 🌈 Coloured pencils
+    detail: 3 colours
+  - item: ✂️ Scissors
 steps:
-  - Fold the card short sides together. 🧑 Ask for two strips and a 5 × 0.8 cm slit along the crease.
-  - On both strips mark 2 cm bands numbered 1, 2, 3 from the end. Feed the ends with band 1 up from below. Which side will you watch?
-  - Tape the feet of the 4 cm high tent to the table. Hold the strips by their ends marked 1 and pull them down the slope until the next band comes out.
-  - ✅ After each pull, measure from the edge of the slit to the near edge of band 1. Record both distances.
-rows: [Showing, Left (cm), Right (cm)]
+  - Fold the card with its short sides together. 🧑 Ask for a notch 5 cm × 4 mm in the middle of the fold.
+  - Cut out two paper strips. From the end of each, colour three 2 cm bands and number them 1, 2, 3.
+  - Set up the tent. Push the blank strip ends into the slit until only the 1s stay out. Tape it down 4 cm high.
+  - Choose a band 1 and guess how far it will go. Pull both strips until all of band 2 is out. ✅ Measure from the slit to band 1. Repeat with band 3.
+rows: [Showing, My guess (cm), Gap (cm)]
 variants: [A · 1 band, B · 2 bands, C · 3 bands]
-reason: "A new band comes out of the slit and the older bands move to both sides. This is how the ocean floor grows: hot rock rises at the ridge, hardens and the older floor moves aside."
-help: Cut the strips and slit yourself. Stop if the paper catches.
+reason: "Band 1 came out first, so it is farthest away. Ocean floor plates move apart, so hot rock rises into the gap and hardens. Older floor rides away with them. A fingernail also grows at its root, so its tip is oldest. Was your guess right?"
+help: Cut the notch yourself. Stop if the paper catches.
+easier: A younger helper colours the bands and finds both 1s after each pull.
+next: The floor between them grows. Did they once fit together?
 challenges:
-  - Find your band 1.
-  - Find bands of the same age on the two sides.
-  - Reset both. Predict and measure the gap after pulling one.
+  child: Measure the other band 1 too. How many cm apart are the two gaps?
+  teen: Draw three 3 cm bands on the blank ends. Push the strips in the other way. Guess gap C and measure it.
 how: 🛠️ Fold the ridge
 why: 💡 Understand the spreading
 test: 🧪 Follow band 1
-improve: 🚀 Change the pull
-gap: Band positions
+improve: 🚀 Change the bands
+gap: Ridge height
 construction:
   - [
-      "Fold the card",
-      "Bring the short edges of the A4 card together. 🧑 An adult cuts a notch 5 cm long and 4 mm deep in the middle of the fold. Open it to see an 8 mm wide slot.",
+      "Prepare the notch",
+      "Fold the card so that its short sides touch. In the middle of the fold, draw a notch 5 cm long and 4 mm deep. 🧑 An adult cuts it out through both layers. Open the card. You will see a slit 8 mm wide.",
+    ]
+  - ["Cut two strips", "Draw two strips on the paper. Each is 15 cm long and 4 cm wide. Cut them out."]
+  - [
+      "Colour the bands",
+      "From a short end of each strip, measure three bands 2 cm wide. Number them 1, 2, 3 from the end. Use the same colour for the same number. Leave the rest of the strip blank.",
     ]
   - [
-      "Colour two strips",
-      "🧑 Ask an adult to cut two strips 15 × 4 cm each. Mark three bands 2 cm wide from one short end of each strip. Number them from the edge and match the colours.",
-    ]
-  - [
-      "Thread the ends",
-      "Put the strips back to back with the numbers facing out and the first bands at the top. Feed both ends up through the slot. Fold them apart so both first bands show.",
+      "Push in the strips",
+      "Hold a strip by band 1 with the numbers facing up. Push the blank end down into the slit. Catch it under the tent and pull until only band 1 stays out. Bend it onto the slope. Bend the other band 1 onto the other slope.",
     ]
   - [
       "Tape down the tent",
-      "Raise the fold 4 cm above the table. Tuck the tails under the slopes. Tape both corners of each short edge to the table. Leave only the first bands out. Stop if the strips snag.",
+      "Tuck each blank end under the slope where its band 1 lies. Slide the edges of the card together until the ridge is 4 cm above the table. Check the height with a ruler. Tape all four corners to the table.",
+    ]
+  - [
+      "Measure the gap",
+      "Lay the ruler on the slope beside the strip. Put its zero at the edge of the slit. Read it at the edge of band 1 that is nearer to the slit. At start A the gap is 0 cm.",
+    ]
+checks:
+  - [
+      "The strip crumples",
+      "Stop. Smooth the strip and guide it through the middle of the slit. If it still catches, measure it. The strip should be 4 cm wide and the slit 5 cm long. 🧑 An adult corrects a shorter slit.",
+    ]
+  - [
+      "You cannot see the numbers",
+      "Pull the whole strip out from above. Turn it so the numbers face up and push it in again.",
     ]

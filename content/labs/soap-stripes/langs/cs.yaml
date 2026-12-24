@@ -1,31 +1,61 @@
 title: Pruhy na mýdlové bláně
-question: 🔮 Odhadni – Kam se posune první barevný pruh? Zapiš tip.
+question: 🔮 Odhadni – Kde bude tvůj barevný pruh za 15 sekund?
 materials:
-  - item: 💧 Náplň do bublifuku
-  - item: 📄 Tmavý matný karton
-    detail: A4
+  - item: 🫧 Náplň do bublifuku
+  - item: 📄 Tmavá matná čtvrtka
+    detail: A5
+  - item: 🟤 Hrudka plastelíny
+    detail: jako vlašský ořech
 tools:
-  - item: ➰ Očko bublifuku
+  - item: 🫧 Očko bublifuku s držadlem
     detail: otvor asi 4 cm
-  - item: 🥣 Miska od 8 cm
-    alternative: víčko
+  - item: 🥣 Nízká miska od 8 cm
   - item: 🍽️ Tác
-  - item: 🕒 Stopky
+  - item: 🕒 Stopky a ✏️ tužka
 steps:
-  - Ohnutý karton postav za tác. Na stole pracuj mimo přímé slunce, okno měj šikmo za sebou.
-  - 🧑 Popros dospělého o trochu náplně do misky na tácu. Ponoř očko naplocho.
-  - Drž očko svisle nad miskou. 🧑 Dospělý měří čas. Zepředu vyber pruh.
-  - "✅ Po 0, 5 a 10 s zapiš pruh: nahoře, uprostřed, dole, nebo „praskla“."
-rows: [Čas, Tip, Poloha]
-variants: [Hned, Po 5 s, Po 10 s]
-reason: Roztok stéká a blána řídne. Odrazy od obou stran zesílí podle tloušťky jinou barvu.
-help: Pomozte s náplní a měřením. Chraňte oči a ústa před roztokem. Rozlitou náplň hned utřete.
+  - Přelož čtvrtku a postav ji za tác jako knihu. Okno měj šikmo za zády, slunce mimo tác. Zapiš tři tipy.
+  - Držadlem udělej důlek do plastelíny. 🧑 Popros dospělého o 1 cm náplně do misky. Ponoř celé očko.
+  - Zasuň držadlo do důlku. Otáčej hrudkou, až se v bláně zaleskne okno.
+  - Až nahoře uvidíš pruh, zapni stopky. ✅ Po 5, 10 a 15 s řekni nahlas nahoře, uprostřed, dole, nebo praskla. Pak to zapiš.
+rows: [Čas, Můj tip, Kde je pruh]
+variants: [5 s, 10 s, 15 s]
+reason: Roztok stéká, a tak se blána ztenčuje. Světlo se odráží od obou jejích stran a tloušťka určí, která barva zesílí. Pruh jde za svou tloušťkou dolů. Vyšel ti tip? Hledej pruhy na bublině.
+help: Nalijte náplň a buďte poblízku. Nesmí do očí ani do úst. Oko vypláchněte vodou. Rozlitou náplň hned utřete.
 challenges:
-  - Ukaž cíl svého pruhu.
-  - Nakresli jeho dráhu.
-  - Tipni nový pruh. Jde stejně daleko?
+  child: Ujel pruh víc během prvních, nebo posledních 5 s?
+  teen: Po 15 s otoč očko vzhůru nohama. Tipni si, kam pruhy poplují teď.
+easier: Mladší pomocník ukazuje na pruh prstem a volá, když se pohne.
+next: Blána kreslila pruhy. Co nakreslí dvě síťky?
 how: 🛠️ Připrav blánu
 why: 💡 Pochop barvy
 test: 🧪 Sleduj jeden pruh
 improve: 🚀 Zkus víc
 gap: Průměr otvoru asi
+construction:
+  - [
+      Připrav místo,
+      "Přelož čtvrtku napůl, kratší strany k sobě. Pootevři ji a postav za tác jako knihu. Sedni si naproti. Okno měj za zády, trochu stranou. Sluneční paprsky na tác nesmí. Tři tipy zapiš už teď, blána pak nepočká.",
+    ]
+  - [
+      Udělej stojánek,
+      "Přitiskni hrudku plastelíny na tác vedle misky. Zapíchni do ní držadlo očka, až očko stojí rovně. Pak ho vytáhni. Zůstal v hrudce důlek?",
+    ]
+  - [
+      Ponoř očko,
+      "🧑 Dospělý nalije do misky 1 cm náplně. Polož do ní očko. Držadlo se opře o okraj. Je pod hladinou celé očko? Když ne, přidejte náplň. Nesmí do očí ani do úst.",
+    ]
+  - [
+      Zvedni a postav,
+      "Zvedej očko pomalu. Leskne se v něm blána? Nech ho okapat nad miskou. Zasuň držadlo do důlku. Nefoukej na ni a nesahej na ni.",
+    ]
+  - [
+      Najdi okno v bláně,
+      "Dívej se na blánu zepředu. Otáčej hrudkou po kouskách, až se v bláně zaleskne okno. Teď už s ní nehýbej. Drž stopky a čekej na první barevný pruh nahoře.",
+    ]
+  - [
+      Sleduj svůj pruh,
+      "Jakmile pruh uvidíš, zapni stopky. Nespouštěj ho z očí. Po 5, 10 a 15 s řekni nahlas, kde je. Po 15 s skonči a zapiš to. Praskla blána dřív? Zkus novou. Nakonec si umyj ruce.",
+    ]
+checks:
+  - ["Blána je bez barev", "Pootoč hrudkou, až v bláně uvidíš okno. Chvilku počkej, barvy přijdou."]
+  - ["Blána hned praskne", "Zavři okno, ať netáhne. Namoč celé očko i kousek držadla a zkus to znovu."]

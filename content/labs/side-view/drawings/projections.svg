@@ -1,8 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="570" height="155" viewBox="0 0 570 155">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 140" stroke-linecap="round" stroke-linejoin="round">
   <title>Three views of the staircase: 1 top, 2 front, 3 right</title>
-  <text x="93" y="34" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="34" font-weight="bold" fill="#164772">1</text>
-  <text x="280" y="34" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="34" font-weight="bold" fill="#164772">2</text>
-  <text x="468" y="34" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="34" font-weight="bold" fill="#164772">3</text>
-  <path d="M42 145v-34h34V77h68v68Zm187 0v-34h34V77h34V43h34v102Zm205 0V43h34v68h34v34Z" fill="#9cd0d1" stroke="#226572" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M76 111h68M76 111v34m34-68v68m153-34h68m-68 0v34m34-68h34m-34 0v68m137-68h34m-34 34h34v34" fill="none" stroke="#226572" stroke-width="2.5"/>
+  <g transform="translate(0 -8)">
+    <rect x="74" y="77" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="108" y="77" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="40" y="111" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="74" y="111" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="108" y="111" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <text data-role="part" x="91" y="34" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">1</text>
+    <rect x="294" y="43" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="260" y="77" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="294" y="77" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="226" y="111" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="260" y="111" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="294" y="111" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <text data-role="part" x="294" y="34" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">2</text>
+    <rect x="432" y="43" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="432" y="77" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="432" y="111" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <rect x="466" y="111" width="34" height="34" rx="0" fill="#8ED2CB" stroke="#0B5A55" stroke-width="2.5"/>
+    <text data-role="part" x="466" y="34" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">3</text>
+  </g>
 </svg>

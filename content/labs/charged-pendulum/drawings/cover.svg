@@ -1,25 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="292" viewBox="0 0 600 292">
-  <title>Paper pendulum and comb beside a stack of books</title>
-  <rect data-map="hide" width="600" height="292" rx="22" fill="#DCF0F1"/>
-  <path d="M56 228H544" stroke="#90BBC5" stroke-width="4" stroke-linecap="round"/>
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M97 184H258V226H97Q84 226 84 212V198Q84 184 97 184Z" fill="#B5694B"/>
-    <path d="M100 191H255V219H100Q94 219 94 212V198Q94 191 100 191Z" fill="#FFF5DF"/>
-    <path d="M108 143H268V183H108Q95 183 95 169V157Q95 143 108 143Z" fill="#2A807E"/>
-    <path d="M111 150H265V176H111Q105 176 105 170V156Q105 150 111 150Z" fill="#FFF5DF"/>
-    <path d="M93 101H253V142H93Q80 142 80 128V115Q80 101 93 101Z" fill="#B5694B"/>
-    <path d="M96 108H250V135H96Q90 135 90 129V114Q90 108 96 108Z" fill="#FFF5DF"/>
-    <path d="M65 92H390V103H65Z" fill="#D9A95E"/>
-    <path d="M106 52H267V92H106Q93 92 93 78V66Q93 52 106 52Z" fill="#2A807E"/>
-    <path d="M109 59H264V85H109Q103 85 103 79V65Q103 59 109 59Z" fill="#FFF5DF"/>
-    <path d="M390 103H375V110H390Z" fill="#F3C552"/>
-    <path d="M382 110V196" fill="none"/>
-    <path d="M370 199L377 195L386 196L393 203L389 212L381 215L373 212L368 206Z" fill="#FFFDFC"/>
-    <path d="M373 205L379 202L387 206M381 202L383 210" fill="none" stroke="#B6A791" stroke-width="2"/>
-    <path d="M409 199H542Q548 199 548 205V211H409Q403 211 403 205T409 199Z" fill="#578E40"/>
-    <path d="M414 198V173M421 198V173M428 198V173M435 198V173M442 198V173M449 198V173M456 198V173M463 198V173M470 198V173M477 198V173M484 198V173M491 198V173M498 198V173M505 198V173M512 198V173M519 198V173M526 198V173M533 198V173M540 198V173" fill="none" stroke="#578E40" stroke-width="4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A paper ball hangs from a ruler held in a stack of books, a comb lies beside it on the table</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="18" fill="#D5E8EE"/>
+  <path data-map="hide" d="M0 226H720V282Q720 300 702 300H18Q0 300 0 282Z" fill="#9FBCC8"/>
+  <g>
+    <rect x="112" y="212.5" width="210" height="45.5" rx="4.9" fill="#EDB04A" stroke="#8A5A12" stroke-width="2.24"/>
+    <rect x="124.6" y="219.5" width="197.4" height="31.5" rx="0" fill="#FFF7E6" stroke="#8A5A12" stroke-width="1.568"/>
   </g>
-  <path d="M283 94V99M296 94V98M309 94V99M322 94V98M335 94V99M348 94V98M361 94V99M374 94V98" stroke="#74532D" stroke-width="2"/>
-  <path d="M351 108V193M344 108H358M344 193H358M351 194V238L369 248" fill="none" stroke="#14586F" stroke-width="3"/>
-  <text x="400" y="263" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold" fill="#153449">10 cm</text>
+  <g>
+    <rect x="112" y="167" width="210" height="45.5" rx="4.9" fill="#D4604A" stroke="#9C2F22" stroke-width="2.24"/>
+    <rect x="124.6" y="174" width="197.4" height="31.5" rx="0" fill="#FFF7E6" stroke="#9C2F22" stroke-width="1.568"/>
+  </g>
+  <g>
+    <rect x="112" y="121.5" width="210" height="45.5" rx="4.9" fill="#EDB04A" stroke="#8A5A12" stroke-width="2.24"/>
+    <rect x="124.6" y="128.5" width="197.4" height="31.5" rx="0" fill="#FFF7E6" stroke="#8A5A12" stroke-width="1.568"/>
+  </g>
+  <g>
+    <rect x="112" y="76" width="210" height="45.5" rx="4.9" fill="#D4604A" stroke="#9C2F22" stroke-width="2.24"/>
+    <rect x="124.6" y="83" width="197.4" height="31.5" rx="0" fill="#FFF7E6" stroke="#9C2F22" stroke-width="1.568"/>
+  </g>
+  <rect x="42" y="69" width="420" height="7" rx="1" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.82"/>
+  <g>
+    <rect x="112" y="23.5" width="210" height="45.5" rx="4.9" fill="#EDB04A" stroke="#8A5A12" stroke-width="2.24"/>
+    <rect x="124.6" y="30.5" width="197.4" height="31.5" rx="0" fill="#FFF7E6" stroke="#8A5A12" stroke-width="1.568"/>
+  </g>
+  <path d="M449.4 69.0H462.0V181.0" fill="none" stroke="#153449" stroke-width="1.68"/>
+  <g>
+    <path d="M455.0 186.6L457.8 182.1L462.4 181.0L466.9 182.8L469.0 187.7L467.2 192.9L462.4 195.0L457.1 193.2Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.5"/>
+    <path d="M458.5 186.6L461.6 189.1L465.5 186.2M461.3 193.2L464.1 190.8" fill="none" stroke="#A9BAC4" stroke-width="1.2"/>
+  </g>
+  <rect x="459.2" y="180.3" width="5.6" height="3.85" rx="1" fill="#FAD48A" stroke="#8A5A12" stroke-width="1.3"/>
+  <rect x="443.8" y="65.08" width="13.3" height="4.2" rx="1" fill="#FAD48A" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M503.1 261.0V278.5M507.6 261.0V278.5M512.1 261.0V278.5M516.6 261.0V278.5M521.1 261.0V278.5M525.5 261.0V278.5M530.0 261.0V278.5M534.5 261.0V278.5M539.0 261.0V278.5M543.5 261.0V278.5M547.9 261.0V278.5M552.4 261.0V278.5M556.9 261.0V278.5M561.4 261.0V278.5M565.9 261.0V278.5M570.3 261.0V278.5M574.8 261.0V278.5M579.3 261.0V278.5M583.8 261.0V278.5M588.3 261.0V278.5M592.7 261.0V278.5M597.2 261.0V278.5M601.7 261.0V278.5M606.2 261.0V278.5M610.7 261.0V278.5" fill="none" stroke="#0B5A55" stroke-width="2.8"/>
+  <rect x="500" y="252" width="154" height="9.3" rx="4" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="504" y="257.5" width="146" height="2.4" rx="1" fill="#2E968B"/>
+  <g data-role="dimension">
+    <path d="M484 69L484 181M490 69L478 69M490 181L478 181" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="544" y="139" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">8 cm</text>
+  </g>
 </svg>

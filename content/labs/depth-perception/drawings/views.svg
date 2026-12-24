@@ -1,19 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="67" viewBox="0 0 400 67">
-  <defs>
-    <g id="open" stroke="#153449" stroke-width="4">
-      <path d="M-33 0Q0 -37 33 0Q0 37 -33 0Z" fill="#FFFFFF"/>
-      <circle r="16" fill="#84D9CF"/>
-      <circle r="8" fill="#153449"/>
-      <circle cx="4" cy="-5" r="4" fill="#FFFFFF" stroke="none"/>
-    </g>
-  </defs>
-  <g fill="#E4F3EF">
-    <rect width="166" height="65" x="2" y="1" rx="26"/>
-    <rect width="166" height="65" x="232" y="1" rx="26"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 102" stroke-linecap="round" stroke-linejoin="round">
+  <title>Each eye sees the nearer straw end in a different place beside the farther one</title>
+  <rect x="1" y="34" width="194" height="66" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(98 16) scale(0.5)">
+    <path d="M-33 0Q0 -37 33 0Q0 37 -33 0Z" fill="#FFFFFF" stroke="#153449" stroke-width="4"/>
+    <circle cx="0" cy="0" r="16" fill="#84D9CF" stroke="#153449" stroke-width="4"/>
+    <circle cx="0" cy="0" r="8" fill="#153449" stroke="#153449" stroke-width="0"/>
+    <circle cx="4" cy="-5" r="4" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
   </g>
-  <use xlink:href="#open" x="46" y="33"/>
-  <path d="M92 33Q124 58 156 33M103 41L98 48M124 46V54M145 41L150 48" fill="none" stroke="#153449" stroke-width="4.5" stroke-linecap="round"/>
-  <path d="M181 33H218L205 20M218 33L205 46" fill="none" stroke="#066E69" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-  <use xlink:href="#open" x="276" y="33"/>
-  <use xlink:href="#open" x="354" y="33"/>
+  <rect x="12" y="52.5" width="74" height="11" rx="1" fill="#1FA58F" stroke="none" stroke-width="0"/>
+  <path d="M17.6 52.5h7.4l4.6 11h-7.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M36.0 52.5h7.4l4.6 11h-7.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M54.5 52.5h7.4l4.6 11h-7.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M73.0 52.5h7.4l4.6 11h-7.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M12 62.0H86" fill="none" stroke="#16897A" stroke-width="2.42"/>
+  <rect x="12" y="52.5" width="74" height="11" rx="1" fill="none" stroke="#0B5A55" stroke-width="1.8"/>
+  <ellipse cx="86" cy="58" rx="2.6" ry="5.5" fill="#153449" stroke="#0B5A55" stroke-width="1.8"/>
+  <rect x="118" y="62.5" width="66" height="19" rx="1" fill="#E9604A" stroke="none" stroke-width="0"/>
+  <path d="M124.6 62.5h8.8l5.5 19h-8.8Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M146.6 62.5h8.8l5.5 19h-8.8Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M168.6 62.5h8.8l5.5 19h-8.8Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M118 78.8H184" fill="none" stroke="#C94A35" stroke-width="4.18"/>
+  <rect x="118" y="62.5" width="66" height="19" rx="1" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
+  <ellipse cx="118" cy="72" rx="4.6" ry="9.5" fill="#153449" stroke="#9C2F22" stroke-width="2.2"/>
+  <rect x="205" y="34" width="194" height="66" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(302 16) scale(0.5)">
+    <path d="M-33 0Q0 -37 33 0Q0 37 -33 0Z" fill="#FFFFFF" stroke="#153449" stroke-width="4"/>
+    <circle cx="0" cy="0" r="16" fill="#84D9CF" stroke="#153449" stroke-width="4"/>
+    <circle cx="0" cy="0" r="8" fill="#153449" stroke="#153449" stroke-width="0"/>
+    <circle cx="4" cy="-5" r="4" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+  </g>
+  <rect x="216" y="52.5" width="74" height="11" rx="1" fill="#1FA58F" stroke="none" stroke-width="0"/>
+  <path d="M221.6 52.5h7.4l4.6 11h-7.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M240.1 52.5h7.4l4.6 11h-7.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M258.6 52.5h7.4l4.6 11h-7.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M277.1 52.5h7.4l4.6 11h-7.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M216 62.0H290" fill="none" stroke="#16897A" stroke-width="2.42"/>
+  <rect x="216" y="52.5" width="74" height="11" rx="1" fill="none" stroke="#0B5A55" stroke-width="1.8"/>
+  <ellipse cx="290" cy="58" rx="2.6" ry="5.5" fill="#153449" stroke="#0B5A55" stroke-width="1.8"/>
+  <rect x="284" y="62.5" width="104" height="19" rx="1" fill="#E9604A" stroke="none" stroke-width="0"/>
+  <path d="M291.8 62.5h10.4l6.5 19h-10.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M317.8 62.5h10.4l6.5 19h-10.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M343.8 62.5h10.4l6.5 19h-10.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M369.8 62.5h10.4l6.5 19h-10.4Z" fill="#FFFAEF" stroke="none" stroke-width="0"/>
+  <path d="M284 78.8H388" fill="none" stroke="#C94A35" stroke-width="4.18"/>
+  <rect x="284" y="62.5" width="104" height="19" rx="1" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
+  <ellipse cx="284" cy="72" rx="4.6" ry="9.5" fill="#153449" stroke="#9C2F22" stroke-width="2.2"/>
 </svg>

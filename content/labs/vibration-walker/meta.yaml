@@ -1,9 +1,12 @@
-version: v2.0
+version: v3.0
 model: vibration-walker
 verification: geometry
 layout: card
 image: drawings/cover.svg
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
 views:
   preview:
     position:
@@ -31,7 +34,8 @@ views:
     size:
       - 1440
       - 740
-age: 9–12
+age: 7–12
+next: surface-race
 minutes: 25
 difficulty: medium
 caption: 5 s

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: nut-in-balloon
 views:
-  preview: { position: [10, -33, 40], target: [0, 0, 3], scale: 37, size: [1440, 880] }
-  lab: { position: [10, -33, 40], target: [0, 0, 3], scale: 37, size: [1440, 760] }
+  preview: { position: [-3, -36, 26], target: [0, 0, 1], scale: 33, size: [1440, 880] }
+  lab: { position: [-3, -36, 26], target: [0, 0, 1], scale: 33, size: [1440, 625] }
 minutes: 20
-age: 10–12
+age: 7–12
+next: straw-flute
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 6
+caption: 24 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

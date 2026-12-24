@@ -1,24 +1,27 @@
 # 🪢 Waves on a rope
 
-Ages 6–12 with an adult, about 25 minutes, outdoors or in a hall. Does the same rope settle into one arc, two arcs or three arcs depending only on how fast the hand wiggles? The child ties a ribbon at the middle of the free rope, wiggles one end at three speeds and counts the arcs. Where the rope hardly moves the ribbon hardly moves either. The [spring wave](../spring-wave/README.md) sends a single travelling pulse and follows one marked coil. Here the pulse is reflected by the post and the child finds the steady pattern that appears at certain speeds only. The [resonance box](../resonance-box/README.md) shows resonance with a sounding board. This lab lets the child see the resonance in the moving rope itself.
+Ages 7–12, about 25 minutes, outdoors or in a hall. An adult ties one knot and holds the free end there while the child ties the ribbon. The child does the rest. Does the same rope settle into one arc, two arcs or three arcs depending only on how fast the hand wiggles? The child ties a ribbon at the middle of the free rope, wiggles one end at three speeds and counts the arcs. Where the rope hardly moves the ribbon hardly moves either. The [spring wave](../spring-wave/README.md) sends a single travelling pulse and follows one marked coil. Here the pulse is reflected by the post and the child finds the steady pattern that appears at certain speeds only. The [resonance box](../resonance-box/README.md) shows resonance with a sounding board. This lab lets the child see the resonance in the moving rope itself. The [tray breakwater](../tray-breakwater/README.md) goes on with waves in water.
 
 ## 🧪 Family trial
 
-No family trial has been run. Use a flat, smooth surface that is dry and free of walkers, such as a school hall or a quiet paved yard. Provide a skipping rope or 3 m of rope, a 25 cm ribbon or strip of cloth, a 40 cm strip of tape, and a post or bench leg that does not move.
+No family trial has been run. Use a flat, smooth surface that is dry and free of walkers, such as a school hall or a quiet paved yard. Provide a skipping rope or 3 m of rope, a 25 cm ribbon or strip of cloth, a 40 cm strip of tape or a piece of chalk, and a post that reaches above the child's waist and does not move. A railing post away from stairs works too. A bench leg is too short.
 
-1. An adult wraps the rope once round the post at the child's waist height and ties it firmly. About 40 cm of rope goes into the turn and knot, leaving about 260 cm free.
-2. The child brings the handle to the post. The rope folds in half and the ribbon is tied at the fold, which is the middle of the free rope.
-3. The child holds the free end in front at waist height and steps back until the rope is straight. The adult sticks tape at the child's toes to mark the standing position for every run.
-4. Predict, then wiggle the hand side to side slowly and count the arcs. Repeat from the same place faster, and faster still. Note whether the ribbon swings widely or hardly at all.
-5. Challenge: tie the ribbon a third of the way from the post and try again.
+1. The child shows the waist height at the post. An adult wraps the rope once round the post there and ties it firmly. About 40 cm of rope goes into the turn and knot, leaving about 260 cm free.
+2. The adult holds the free end at the knot. The child pulls the fold until both halves are straight. The fold is the middle of the free rope.
+3. The child ties the ribbon at the fold with two knots and lets the rope hang.
+4. The child holds the free end in front at waist height and steps back until the rope is straight. The child keeps both feet still, puts the end down and sticks the tape in front of the toes with both hands. This marks the standing position for every run.
+5. Predict the arcs and the speed at which the ribbon almost stands still. Move the hand about 20 cm from side to side slowly, keep the speed while counting to ten and count the arcs from the post to the hand. Repeat from the same place faster, and faster still.
+6. Challenges: find the speed with the still ribbon again and keep it to twenty, then move the ribbon to a third of the free rope and guess how many arcs leave it still.
 
-Keep the post, rope, ribbon, standing place and height of the hand the same in every row. Only the speed of the hand changes. Stop and rest if the arm tires, then repeat each speed before drawing conclusions.
+A younger helper stands aside and calls out when the ribbon hardly moves.
 
-**Why it works.** A wiggle at the hand sends a wave along the rope. The post reflects it back. The rope is a string fixed at the post and driven at the hand. At certain speeds the returning wave arrives in step with the new one, so the rope settles into a steady pattern of arcs with still points, nodes, in between. For n arcs over a free length L the nodes lie at multiples of L / n from the post, and the hand speed needed grows in step with n. See Halliday, Resnick and Walker, *Fundamentals of Physics*, on standing waves on a stretched string, and Fletcher and Rossing, *The Physics of Musical Instruments*, on vibrating strings. The card states the cause. The speed needed for each arc count depends on how tight the rope is and on its mass per metre, so it needs a physical trial. The hand speeds are not measured in this lab.
+Keep the post, rope, ribbon, standing place, height and width of the hand movement the same in every row. Only the speed of the hand changes. Stop and rest if the arm tires, then repeat each speed before drawing conclusions. The three speeds are the child's own choice, so a family may find other arc counts than one, two and three.
+
+**Why it works.** A wiggle at the hand sends a wave along the rope. The post reflects it back upside down. The rope is a string fixed at the post and driven at the hand. At certain speeds the returning wave arrives in step with the new one, so the rope settles into a steady pattern of arcs with still points, nodes, in between. For n arcs over a free length L the nodes lie at multiples of L / n from the post, and the hand speed needed grows in step with n. See Halliday, Resnick and Walker, *Fundamentals of Physics*, on standing waves on a stretched string, and Fletcher and Rossing, *The Physics of Musical Instruments*, on vibrating strings. The card states the cause and calls the nodes still places, because the Czech word for a node also means a knot. The speed needed for each arc count depends on how tight the rope is and on its mass per metre, so it needs a physical trial. The hand speeds are not measured in this lab.
 
 **Design estimate, not a measurement.** For a 260 cm rope the speed of a wave along it is the square root of the tension divided by the mass per metre, and the first pattern needs the hand to move once per time the wave runs there and back. Two arcs need twice that rate and three arcs three times. This is why the card names three growing speeds. It is not tested here, and a sagging, stretchy or slack rope changes the result.
 
-**Safety.** Only a post that cannot topple is used. An adult ties the knot. Never wrap the rope round a hand, wrist or neck. Keep a 2 m strip around the rope free of walkers and keep toddlers away from cords, following the Consumer Product Safety Commission guidance on strings and straps. Stop in wet weather or on a slippery surface. No fire, no water.
+**Safety.** Only a post that cannot topple is used. An adult ties the knot. Never wrap the rope round a hand, wrist or neck. Keep a lane of two big steps on each side of the rope free of walkers and stop when anyone comes near. Test away from stairs and roads. Untie the rope after the test and keep toddlers away from cords, following the Consumer Product Safety Commission guidance on strings and straps. Stop in wet weather or on a slippery surface. No fire, no water.
 
 **Estimated budget.** Allow about CZK 0–50 for a ribbon and tape. Borrow the skipping rope and use an existing fixed post or bench. These are planning estimates with no purchases or price survey.
 
@@ -26,17 +29,18 @@ Keep the post, rope, ribbon, standing place and height of the hand the same in e
 
 The [model](scripts/rope_nodes.py) reads [centimetres](dimensions.yaml). Running `make model rope-nodes` measured the following.
 
-| Measure                                  | Value                                     |
-| ---------------------------------------- | ----------------------------------------- |
-| Rope length                              | 300 cm                                    |
-| Rope used for the turn and knot          | 40 cm (turn round the 8 cm post is 32 cm) |
-| Free rope from the post face to the hand | 260 cm                                    |
-| Height of rope and handle above ground   | 55 cm                                     |
-| Ribbon position along the free rope      | 130 cm from the post, the middle          |
-| Ribbon length and lowest point           | 25 cm, lowest point 30 cm above ground    |
-| Toe mark from the post face              | 280 cm to its centre, toes 282.5 cm       |
-| Toes behind the rope end                 | 22.5 cm                                   |
-| Swing allowance and free lane            | 40 cm each side, 100 cm each side         |
+| Measure                                  | Value                                        |
+| ---------------------------------------- | -------------------------------------------- |
+| Rope length                              | 300 cm                                       |
+| Rope used for the turn and knot          | 40 cm (turn round the 8 cm post is 32 cm)    |
+| Free rope from the post face to the hand | 260 cm                                       |
+| Height of rope and handle above ground   | 70 cm                                        |
+| Ribbon position along the free rope      | 130 cm from the post, the middle             |
+| Ribbon length and lowest point           | 25 cm, two 10 cm tails, 59.9 cm above ground |
+| Toe mark from the post face              | 280 cm to its centre, toes 282.5 cm          |
+| Toes behind the rope end                 | 22.5 cm                                      |
+| Side-to-side movement of the hand        | 20 cm, a design choice                       |
+| Swing allowance and free lane            | 40 cm each side, 100 cm each side            |
 
 Fit checks for a standing pattern with n arcs, using the amplitude proportional to |sin(n π x / L)|:
 
@@ -50,6 +54,7 @@ So the middle ribbon should stay at a node for two arcs only, and a ribbon tied 
 
 ## 🔬 Checked science
 
+- A wave comes back from a fixed end upside down, which the card shows with the bump on the other side of the rope.[^8]
 - A wave that meets a fixed end comes back as a second wave travelling the other way, and two identical waves moving in opposite directions make a standing wave.[^1][^2] The source shows a plucked string, not a hand-driven skipping rope, so the post as the fixed end is the card's model.
 - The fixed end of a string is a node.[^3] The card's ribbon-at-the-middle trial relies on the same idea.
 - Nodes are points where the rope never moves, with an arc between each pair.[^4] The card calls the arcs "arcs" instead of antinodes.
@@ -59,9 +64,12 @@ So the middle ribbon should stay at a node for two arcs only, and a ribbon tied 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Breakwater in a plastic basin*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Waves on a rope* and revise the trial instructions.
 - **v1.1** — Mark the standing position after tying and straightening the rope.
 - **v1.0** — Introduce *Waves on a rope* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^8]: 16.5 Interference of Waves, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves>. "The reflection at a fixed boundary is inverted." Fetched 2026-12-23.
 
 [^1]: 16.6 Standing Waves and Resonance, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance>. "When two identical waves are moving in opposite directions, the resultant wave is a standing wave." Fetched 2026-12-15.
 

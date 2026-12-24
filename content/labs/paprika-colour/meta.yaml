@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: paprika-colour
 views:
-  preview: { position: [1, -22, 16], target: [0, 0, 0.9], scale: 22, size: [1440, 880] }
-  lab: { position: [1, -22, 16], target: [0, 0, 0.9], scale: 22, size: [1440, 760] }
+  preview: { position: [6, -58, 27], target: [4.2, 0, 4], lens: 50, size: [1440, 880] }
+  lab: { position: [6, -58, 25], target: [4.2, 0, 4.4], lens: 50, size: [1440, 640] }
 minutes: 25
 age: 7–12
+next: grease-trace
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 30 ml
 comparison: drawings/settled.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

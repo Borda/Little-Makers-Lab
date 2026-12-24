@@ -1,13 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="108" viewBox="0 8 330 108">
-  <rect y="8" width="330" height="108" rx="11" fill="#e3eef0"/>
-  <path d="M11 33 H318" stroke="#225789" stroke-width="3.5"/>
-  <path d="M110 10 V114 M220 10 V114" stroke="#bfced4" stroke-width="2"/>
-  <path d="M29 12 V43 M139 12 V61 M249 12 V79" stroke="#342e6b" stroke-width="2.8"/>
-  <path d="M15 51 L29 43 L43 51 M125 69 L139 61 L153 69 M235 87 L249 79 L263 87" fill="none" stroke="#342e6b" stroke-width="2"/>
-  <path d="M14 51 H44 L40 68 H18Z M124 69 H154 L150 86 H128Z M234 87 H264 L260 104 H238Z" fill="#2587a4" stroke="#205472" stroke-width="2.2"/>
-  <path d="M49 51 H61 M159 69 H171 M269 87 H281 M57 35 V48 M167 36 V66 M277 36 V84" fill="none" stroke="#225789" stroke-width="2"/>
-  <path d="M53 45 H61 L57 51Z M163 63 H171 L167 69Z M273 81 H281 L277 87Z" fill="#225789"/>
-  <text x="77" y="75" fill="#245789" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">4 cm</text>
-  <text x="187" y="92" fill="#245789" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">8 cm</text>
-  <text x="296" y="110" fill="#245789" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">12 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 121" stroke-linecap="round" stroke-linejoin="round">
+  <title>The cup rim starts 4, 8 and 12 cm below the blue line</title>
+  <path d="M6 18H138" fill="none" stroke="#1C62A4" stroke-width="5"/>
+  <g data-symbol="supplies/cup" transform="translate(36 54.2727) scale(0.614 0.614)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 12L16.5 52Q17 54 19 54.8Q32 59.5 45 54.8Q47 54 47.5 52L54 12Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M53 13L46.6 51.8Q46.3 53.4 44.7 53.9Q39 56 32 56.2Q38.5 53.5 39.8 49L45 13Z" fill="#3F8FD0"/>
+<ellipse cx="32" cy="12" rx="22" ry="7" fill="#CDE9FB" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="12.6" rx="18" ry="4.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.2"/>
+<path d="M18 26L21 44.5" fill="none" stroke="#CDE9FB" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/cup -->
+  </g>
+  <path d="M24.0 49.2V42.0L36.0 32.4L48.0 42.0V49.2" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <rect x="20.7" y="44.1" width="6.6" height="3.6" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.75"/>
+  <rect x="44.7" y="44.1" width="6.6" height="3.6" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.75"/>
+  <path d="M36 3V32.4" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <g data-role="dimension">
+    <path d="M62 18L62 42M68 18L56 18M68 42L56 42" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="74" y="50" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">4 cm</text>
+  </g>
+  <path d="M174 18H306" fill="none" stroke="#1C62A4" stroke-width="5"/>
+  <g data-symbol="supplies/cup" transform="translate(204 78.2727) scale(0.614 0.614)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 12L16.5 52Q17 54 19 54.8Q32 59.5 45 54.8Q47 54 47.5 52L54 12Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M53 13L46.6 51.8Q46.3 53.4 44.7 53.9Q39 56 32 56.2Q38.5 53.5 39.8 49L45 13Z" fill="#3F8FD0"/>
+<ellipse cx="32" cy="12" rx="22" ry="7" fill="#CDE9FB" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="12.6" rx="18" ry="4.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.2"/>
+<path d="M18 26L21 44.5" fill="none" stroke="#CDE9FB" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/cup -->
+  </g>
+  <path d="M192.0 73.2V66.0L204.0 56.4L216.0 66.0V73.2" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <rect x="188.7" y="68.1" width="6.6" height="3.6" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.75"/>
+  <rect x="212.7" y="68.1" width="6.6" height="3.6" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.75"/>
+  <path d="M204 3V56.4" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <g data-role="dimension">
+    <path d="M230 18L230 66M236 18L224 18M236 66L224 66" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="242" y="54" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">8 cm</text>
+  </g>
+  <path d="M342 18H474" fill="none" stroke="#1C62A4" stroke-width="5"/>
+  <g data-symbol="supplies/cup" transform="translate(372 102.273) scale(0.614 0.614)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 12L16.5 52Q17 54 19 54.8Q32 59.5 45 54.8Q47 54 47.5 52L54 12Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M53 13L46.6 51.8Q46.3 53.4 44.7 53.9Q39 56 32 56.2Q38.5 53.5 39.8 49L45 13Z" fill="#3F8FD0"/>
+<ellipse cx="32" cy="12" rx="22" ry="7" fill="#CDE9FB" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="12.6" rx="18" ry="4.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.2"/>
+<path d="M18 26L21 44.5" fill="none" stroke="#CDE9FB" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/cup -->
+  </g>
+  <path d="M360.0 97.2V90.0L372.0 80.4L384.0 90.0V97.2" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <rect x="356.7" y="92.1" width="6.6" height="3.6" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.75"/>
+  <rect x="380.7" y="92.1" width="6.6" height="3.6" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.75"/>
+  <path d="M372 3V80.4" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <g data-role="dimension">
+    <path d="M398 18L398 90M404 18L392 18M404 90L392 90" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="410" y="66" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">12 cm</text>
+  </g>
 </svg>

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: cream-butter
 views:
   preview: { position: [1, -28, 15], target: [0, 0, 3.2], scale: 24, size: [1440, 880] }
   lab: { position: [1, -28, 15], target: [0, 0, 3.4], scale: 24, size: [1440, 760] }
 minutes: 35
 age: 7–12
+next: oil-emulsion
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 40 ml
-comparison: drawings/shaking-times.svg
+comparison: drawings/fat-drops.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

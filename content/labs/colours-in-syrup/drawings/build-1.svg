@@ -1,10 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans, sans-serif" font-weight="bold">
-<path d="M37 188v9q0 9 10 9h305q10 0 10-9v-9Z" fill="#57939D"/>
-<path d="M97 72v111q0 12 103 12t103-12V72Z" fill="#E0F5F6"/>
-<path d="M174 176v10q0 6 26 6t26-6v-10Z" fill="#D15B48"/>
-<path d="M113 46v123q0 9 87 9t87-9V46Z" fill="#E0F5F6"/><ellipse cx="200" cy="46" rx="87" ry="17" fill="#EAF8F9"/>
-<path d="M62 179h35m206 0h36" stroke="#E8B94F" stroke-width="9"/>
-<path d="M200 5v21m-8-8 8 8 8-8" fill="none" stroke="#087A76" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" stroke-linecap="round" stroke-linejoin="round">
+  <title>Trace the narrow cup in the middle of a 12 cm card, draw two marks and the diagonal</title>
+  <path d="M116.0 210.0L284.0 210.0L284.0 42.0L116.0 42.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M116.0 210.0L123.4 202.6M128.4 197.6L135.8 190.2M140.7 185.3L148.1 177.9M153.1 172.9L160.5 165.5M165.4 160.6L172.8 153.2M177.8 148.2L185.2 140.8M190.1 135.9L197.5 128.5M202.5 123.5L209.9 116.1M214.8 111.2L222.2 103.8M227.2 98.8L234.6 91.4M239.5 86.5L246.9 79.1M251.9 74.1L259.3 66.7M264.2 61.8L271.6 54.4M276.6 49.4L284.0 42.0" fill="none" stroke="#8F4A26" stroke-width="2.4" stroke-linecap="butt"/>
+  <circle cx="200" cy="126" r="49" fill="#BFE3F2" stroke="#4A6273" stroke-width="2.8"/>
+  <circle cx="200" cy="126" r="45.36" fill="#DDF1F8" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M200 179.2V201.6M253.2 126H275.6" fill="none" stroke="#153449" stroke-width="4.8"/>
+  <g data-role="dimension">
+    <path d="M116 228L284 228M116 222L116 234M284 222L284 234" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="200" y="257" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">12 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M302 42L302 210M308 42L296 42M308 210L296 210" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="354" y="136" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">12 cm</text>
+  </g>
+  <g data-symbol="supplies/pen" transform="translate(145.21 71.21) rotate(-90) scale(0.95 0.95)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
 </g>
+</g>
+<!-- end supplies/pen -->
+  </g>
 </svg>

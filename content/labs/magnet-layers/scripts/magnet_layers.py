@@ -1,11 +1,11 @@
-"""Model a covered fridge magnet approaching a steel clip through a strip of card.
+"""Model a covered fridge magnet, six strips of card and a steel clip ready for the lift test.
 
 Purpose: Show how the clip lies across the card so that both ends of the strip remain free to hold.
 Scope: Read centimetres from the isolated lab's out/geometry.json and measure the meshes at contact for each
     layer count. Attraction, flexibility and whether a particular magnet can lift the clip are outside this model.
 Usage: Run make model magnet-layers or make render magnet-layers at the repository root.
-Outputs: Populate the studio scene and report the contact gaps. Leave one layer above the clip before contact
-    so the reader can see the clip without revealing a trial result.
+Outputs: Populate the studio scene and report the contact gaps. Lay every part on
+    the table before the test so the reader can see the clip without revealing a trial result.
 Failure: Reject invalid sizes or misaligned parts before the studio saves the scene.
 Used by: The shared Blender studio for chapter previews and the illustrated lab card.
 """
@@ -91,7 +91,7 @@ def _check_fit(d, clip, strips, base, case):
 
 
 def assemble() -> None:
-    """Check all three stacks, then show the one-strip approach above a blue wooden table."""
+    """Check every stack from no strip to all six, then lay the parts out on a blue wooden table."""
     d = dimensions()
     if min(d.values()) <= 0 or not d["magnet_diameter"] <= d["strip_width"] < d["clip_length"] < d["strip_length"]:
         raise ValueError("Card must cover the magnet, show the clip ends and leave room for fingers")
@@ -111,7 +111,7 @@ def assemble() -> None:
         parts.append(obj)
     base, case = parts
     strips = []
-    for count in range(3):
+    for count in range(int(d["strips"]) + 1):
         z = d["wire_diameter"] + count * d["thickness"]
         if count:
             size = (d["strip_length"], d["strip_width"], d["thickness"])
@@ -119,10 +119,15 @@ def assemble() -> None:
         base.location.z = z + d["base_height"] / 2
         case.location.z = z + d["base_height"] + d["case_height"] / 2
         _check_fit(d, clip, strips, base, case)
-    bpy.data.objects.remove(strips.pop(), do_unlink=True)
+    spare = d["thickness"] * (len(strips) - 1)
     for part in parts:
-        part.location.z += d["approach_gap"] - d["thickness"]
-    strips[0].location.z += d["approach_gap"]
+        part.location.z -= d["wire_diameter"] + spare
+    for strip in strips:
+        strip.location.z -= d["wire_diameter"]
+    for strip in strips[1:]:
+        strip.location += Vector((5, 4.6, -d["thickness"]))
+    clip.location = (6.5, -2.2, 0)
+    clip.rotation_euler.z = pi / 2
     wood = material("Blue stained wood", (0.16, 0.42, 0.59), (0.42, 7, 5), 0.014)
     box("Table", (0, 0, -1), (100, 100, 2), wood, 0.04)
     light((-5, -6, 11), (0, 0, 1), 1150, 7)

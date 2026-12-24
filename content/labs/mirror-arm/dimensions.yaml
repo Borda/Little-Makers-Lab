@@ -1,14 +1,38 @@
-# Lengths in centimetres and angles in degrees.
-base: [12, 8, 9]
-gap: 16
-boom: 16
+# Lengths in centimetres, volumes in millilitres and angles in degrees.
+# A shoebox stands on its long side with its bottom facing the child. The open side faces away.
+box: [30, 11, 18]
+tray: [42, 30]
+# Each shoulder joint sits this far in from the side and the top edge of the box.
+hinge_inset: [1.5, 1.5]
+# The barrel of the lower syringe is pinned this far back from and below the shoulder joint.
+base_pin: [1, 6.5]
+# Holes in the upper arm, measured from the shoulder joint.
+boom: 18
+boom_pin: 6.5
+elbow_pin: 9.5
 end_link: 7
-base_pin: [-1, 2.5]
-boom_pin: 7
-elbow_pin: 7.5
 crank: 2.5
-bore: 1.5
+# Width of every strip and the distance from an end hole to the edge.
+strip: 2
+margin: 1
+card: 0.4
+spacer: 0.5
+fan_radius: 5.5
+fan_range: [-30, 45]
+# Hole to hole with the plunger pushed fully in.
 collapsed_pins: 7
-master_start: [-25, 25]
-follower_start: [3, -20]
-master_trials: [-10, 5]
+# Typical 10 ml oral syringe. Check the real one. Positions run from the barrel hole towards the plunger.
+bore: 1.5
+barrel_wall: 0.1
+tip: -3.6
+barrel_base: -2.6
+zero: -2.3
+flange: 5
+pad_to_hole: 1
+capacity_ml: 10
+start_ml: [5, 1]
+# The short hose joins the lower syringes, the long one the upper pair.
+tube_lengths: [40, 60]
+tube_od: 0.6
+trials: [15, 20]
+own_step: 20

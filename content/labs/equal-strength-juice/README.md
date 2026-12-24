@@ -1,15 +1,15 @@
 # 🥛 Equally sweet juice
 
-Ages 6–12 with an adult, about 25 minutes. Which two of three glasses of syrup and water, 1 + 4, 2 + 8 and 2 + 4 spoons, will have the same colour and taste? The child sets a guess, mixes all three with one spoon size and compares colour from the side and taste. The idea is ratio: two recipes with the same share of syrup match even though one holds twice as much liquid. The closest lab is [Painter's swatch](../colour-mixing/README.md), which adds drops of one paint to another and watches the shade shift step by step. Here the amounts of both liquids change together and the child compares what stays the same, so the learning goal is ratio and proportion, not a colour gradient. [Mixing cold and warm water](../mixing-water/README.md) also blends two liquids, but it measures temperature.
+Ages 7–12; an adult only pours the syrup into a bowl, about 25 minutes. Which two of three glasses of syrup and water, 1 + 4, 2 + 8 and 2 + 4 spoons, will have the same colour and taste? The child sets a guess, mixes all three with one spoon size and compares colour from the side and taste. The idea is ratio: two recipes with the same share of syrup match even though one holds twice as much liquid. The closest lab is [Painter's swatch](../colour-mixing/README.md), which adds drops of one paint to another and watches the shade shift step by step. Here the amounts of both liquids change together and the child compares what stays the same, so the learning goal is ratio and proportion, not a colour gradient. [Mixing cold and warm water](../mixing-water/README.md) also blends two liquids, but it measures temperature.
 
 ## 🧪 Family trial
 
-Use a kitchen table indoors. Provide a fruit syrup with a strong colour (about 5 tablespoons), about 20 tablespoons of drinking water, one A4 sheet of white paper, three identical clear glasses of about 2 dl and 6 cm across, two tablespoons of 15 ml, three teaspoons and a pencil.
+Use a kitchen table indoors. Provide 200 ml of fruit syrup with a strong colour, 500 ml of drinking water, one white A4 card sheet, three identical clear glasses of about 2 dl and 6 cm across, two bowls, two tablespoons of 15 ml, three teaspoons, a pencil and a ruler. The recipes use 5 spoons of syrup and 16 of water, or 20 with the last challenge. The rest keeps the bowls deep enough to scoop a full spoon.
 
-1. Fold the sheet in half and open it as a tent. Write 1 + 4, 2 + 8 and 2 + 4 along the top, one over each glass. Stand the glasses in front of it.
-2. Pour in 4, 8 and 4 level tablespoons of water. An adult fills a spoon with syrup. Add 1, 2 and 2 tablespoons.
-3. Stir each glass with its own teaspoon and leave the teaspoons in. Look from the side at the white tent, not from above. Note which two glasses look the same.
-4. Taste a little from each teaspoon, one glass at a time. Write the strength 1 to 3, with 1 as the weakest, and compare with the guess.
+1. Fold the top half of the sheet down and rub the fold. Write 1 + 4, 2 + 8 and 2 + 4 just below the fold, then open the sheet and stand it up as a tent. Stand one glass under each label.
+2. Scoop 4, 8 and 4 level tablespoons of water from the first bowl. Mark the two mixes expected to match with a cross in the table.
+3. An adult pours syrup into the second bowl. With the clean tablespoon the child adds 1, 2 and 2 level spoons.
+4. Stir each glass from the bottom with its own teaspoon. Look from the side at the white tent, not from above. Taste a little from each teaspoon, mark the two that match and compare with the guess.
 
 Keep the glass type, the spoon, the water and the white backdrop the same. The depth of liquid changes the colour seen from above, so the card tells the child to look from the side. The child holds the guess, the colours and the tasting as separate pieces of evidence.
 
@@ -17,7 +17,7 @@ Keep the glass type, the spoon, the water and the white backdrop the same. The d
 
 **Safety.** The mixtures are drinks, so use clean glasses, drinking water and clean spoons, and taste only a small amount from each glass's own teaspoon. Check the syrup label for allergens before tasting. Strongly recommend adult help with the water and the sticky syrup, and wipe spills at once. These are design choices, not copied from a source.
 
-**Estimated budget.** About CZK 25 for one bottle of syrup, since the lab uses roughly 75 ml. Glasses, spoons, paper and pencil are reused. This is a planning estimate with no price survey.
+**Estimated budget.** About CZK 25 for one bottle of syrup, since the lab pours out 200 ml, uses roughly 75 ml and leaves the rest to drink. Glasses, spoons, paper and pencil are reused. This is a planning estimate with no price survey.
 
 **Sources.** No external source was consulted for the design. The ratio reasoning is general dilution. The depth and viewing advice is a design choice, not a measured result.
 
@@ -49,6 +49,7 @@ The checks establish static fit and volume arithmetic. The look from the side, t
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Dividing a paper pizza*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Equally sweet juice* and revise the trial instructions.
 - **v1.0** — Introduce *Equally sweet juice* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

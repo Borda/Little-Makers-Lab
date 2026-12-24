@@ -1,16 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150">
-<circle cx="94" cy="67" r="47" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<circle cx="94" cy="67" r="3" fill="#263947" stroke="#263947" stroke-width="2"/>
-<circle cx="103.4" cy="67" r="3" fill="#fbfbf6" stroke="#263947" stroke-width="2"/>
-<circle cx="94" cy="67" r="4" fill="#263947" stroke="#263947" stroke-width="2"/>
-<path d="M158 67h12" fill="none" stroke="#ffca48" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M141 75h17" fill="none" stroke="#1878a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="94" y="137" fill="#263947" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle">A</text>
-<circle cx="262" cy="67" r="47" fill="#58afd0" stroke="#263947" stroke-width="2"/>
-<circle cx="262" cy="67" r="3" fill="#263947" stroke="#263947" stroke-width="2"/>
-<circle cx="271.4" cy="67" r="3" fill="#fbfbf6" stroke="#263947" stroke-width="2"/>
-<circle cx="274" cy="67" r="4" fill="#263947" stroke="#263947" stroke-width="2"/>
-<path d="M338 67h12" fill="none" stroke="#ffca48" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M309 75h29" fill="none" stroke="#1878a6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="274" y="137" fill="#263947" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700" text-anchor="middle">B</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 85" stroke-linecap="round" stroke-linejoin="round">
+  <title>The edge below the hole stays equally far at A and comes nearer or farther at B</title>
+  <path d="M4 81H296" fill="none" stroke="#B9CDD5" stroke-width="3"/>
+  <circle cx="50" cy="37.14" r="25.8" fill="#7DBBDD" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M50 37.1V62.9" fill="none" stroke="#C5362C" stroke-width="3"/>
+  <circle cx="50" cy="37.14" r="2.6" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.4"/>
+  <text data-role="part" x="62.5" y="43.14" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17.5">A</text>
+  <path d="M50 66.9V76.5" fill="none" stroke="#FAC151" stroke-width="5"/>
+  <circle cx="150" cy="28.54" r="25.8" fill="#7DBBDD" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M150 37.1V54.3" fill="none" stroke="#C5362C" stroke-width="3"/>
+  <circle cx="150" cy="37.14" r="2.6" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.4"/>
+  <text data-role="part" x="162.5" y="43.14" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17.5">B</text>
+  <path d="M150 58.3V76.5" fill="none" stroke="#FAC151" stroke-width="5"/>
+  <circle cx="250" cy="45.74" r="25.8" fill="#7DBBDD" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M250 37.1V71.5" fill="none" stroke="#C5362C" stroke-width="3"/>
+  <circle cx="250" cy="37.14" r="2.6" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.4"/>
+  <text data-role="part" x="262.5" y="43.14" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17.5">B</text>
+  <path d="M250 75.5V76.5" fill="none" stroke="#FAC151" stroke-width="5"/>
 </svg>

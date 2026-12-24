@@ -1,50 +1,66 @@
 title: Otvírák na víčka
-question: 🔮 Odhadni – Kolik prstů pohne víčkem s kotoučem 4, 8 a 12 cm?
+question: 🔮 Odhadni – S kterým kotoučem otevřeš lahev nejmíň prsty?
 materials:
-  - item: 🍼 1 prázdná PET lahev s víčkem
+  - item: 🍼 Prázdná PET lahev s víčkem
     detail: 0,5 l
-    alternative: lahev s volným víčkem
-  - item: 📦 Tuhý karton
-    detail: 28 × 13 cm
+  - item: 📦 Tuhý karton a 📄 šablona
+    detail: A4
   - item: 🟨 3 proužky pásky
     detail: 13 cm
 tools:
-  - item: 📏 Kružítko a pravítko
-    alternative: provázek a tužka
   - item: ✂️ Nůžky pro dospělého
-  - item: 🖊️ Fix a ✏️ tužka
+  - item: 🟩 Lepidlo a 🖊️ fix
+  - item: 📏 Pravítko
 steps:
-  - 🛠️ 🧑 Dospělý vystřihne kotouče 4, 8 a 12 cm. Změř víčko. 🧑 Dospělý na kotoučích vyznačí kruh o šířce víčka. Střihne 8× od středu k čáře. Ohni cípy nahoru.
-  - 🧑 Dospělý zavře víčko dvěma prsty. Udělá rysku nahoře na víčku a druhou pod ní na hrdle. Nasaď kotouč 4 cm. 🟨 Omotej cípy páskou.
-  - 🧑 Dospělý drží lahev. Jsou rysky nad sebou? Tlač špičkou prstu po horním okraji proti směru hodin. Přidávej prsty, až se víčko pohne.
-  - ✅ Zapiš počet prstů. Sundej kotouč. 🧑 Dospělý vrátí víčko k rysce. Zkus 8 a 12 cm.
+  - Nalep šablonu na karton. 🧑 Dospělý vystřihne kotouče a v každém 8 zářezů. Ohni cípy nahoru.
+  - Zavři víčko dvěma prsty. Nakresli rysku přes víčko i hrdlo. Natlač na víčko kotouč 4 cm. 🟨 Omotej cípy páskou.
+  - Tipni si počet prstů. Drž lahev. Polož prst na okraj kotouče a tlač proti směru hodin. Nejde to? Přidávej prsty, až se víčko pohne.
+  - ✅ Zapiš počet prstů. Nestačí ani pět? Zapiš 5+. Sundej kotouč a utáhni víčko zpět k rysce. Zkus 8 a 12 cm.
 rows: [Kotouč, Můj tip, Prsty]
 variants: [4 cm, 8 cm, 12 cm]
-reason: Prst na okraji velkého kotouče tlačí daleko od středu víčka, a tak víčkem točí silněji. Vyšel ti tip? Proto má auto velký volant.
-help: Odstřihněte pásek víčka. Kotouče i zářezy stříhejte vy. Lahev držte stejně. Víčko nedávejte batolatům.
+reason: Prst na okraji velkého kotouče tlačí dál od středu, a tak víčkem točí silněji. Vyšel ti tip? Stejně pomáhá volant.
+help: Kotouče, zářezy i pásek víčka stříhejte vy. Víčko nedávejte batolatům.
 challenges:
-  - "Zvol signál pro první pohyb."
-  - "Porovnej prsty při 4 a 12 cm."
-  - "Tipni počet prstů blíž středu. 🧑 Srovnejte rysky."
+  child: Tlač na kotouč 12 cm blíž ke středu. Kolik prstů je potřeba?
+  teen: Kde na kotouči 12 cm je potřeba stejně prstů jako na okraji 8 cm?
+easier: Mladší pomocník hlídá rysky a zavolá „jede!“, když se rozejdou.
+next: Kam posadíš jednu kostku, aby zvedla dvě?
 how: 🛠️ Vyrob kotouče
 why: 💡 Pochop kolo na hřídeli
-test: "🧪 Hlídej čáry na lahvi"
+test: "🧪 Počítej prsty"
 improve: 🚀 Vylepši otvírák
 gap: Šířka kotouče
 construction:
   - [
+      "Nalep šablonu na karton",
+      "📏 Změř na šabloně čtverec 5 × 5 cm. Potři karton lepidlem až do rohů. Polož na něj šablonu kotouči nahoru a uhlaď ji rukou. ⏳ Počkej 5 minut. Drží všechny rohy?",
+    ]
+  - [
       "🧑 Dospělý vystřihne kotouče",
-      "🧑 Dospělý narýsuje kružítkem na karton kruhy 12, 8 a 4 cm a vystřihne je. Na každém kotouči vyznač střed. Jsou okraje hladké?",
+      "🧑 Dospělý vystřihne tři kotouče. Do každého udělá 8 zářezů od středu k přerušovanému kruhu. Polož na kruh víčko. Je víčko širší? 🧑 Dospělý zářezy prodlouží k jeho okraji.",
     ]
   - [
-      "Narýsuj víčko",
-      "📏 Změř pravítkem, jak široké je víčko. 🧑 Dospělý narýsuje doprostřed každého kotouče kruh stejně široký.",
+      "Ohni cípy nahoru",
+      "Polož kotouč potiskem nahoru. Ohni každý z 8 cípů nahoru podle přerušovaného kruhu. Stojí jako koruna? Stejně ohni cípy na dalších dvou kotoučích.",
     ]
   - [
-      "🧑 Dospělý nastřihne hvězdičku",
-      "🧑 Dospělý udělá v kruhu 8 zářezů ze středu až k čáře. Ohni vzniklé cípy nahoru. Stojí všechny?",
+      "Nakresli rysku",
+      "Zavři víčko jen dvěma prsty, ať nejde moc ztuha. 🖊️ Nakresli rysku od středu víčka přes okraj dolů až na hrdlo. Podle ní víčko pokaždé zavřeš stejně.",
     ]
   - [
       "Nasaď kotouč",
-      "🧑 Dospělý zavře víčko dvěma prsty. Nakreslí rysku shora přes okraj víčka a další přímo pod ni na hrdlo. Natlač kotouč 4 cm na víčko, až jsou špičky cípů u horního okraje víčka. 🟨 Omotej cípy páskou. Drží pevně?",
+      "Nasaď na víčko kotouč 4 cm, cípy nahoru. Tlač ho dolů, až jsou špičky u horního okraje víčka. 🟨 Omotej všechny cípy páskou. Pootoč kotoučem jen malinko. Drží na víčku? Vrať ho k rysce.",
     ]
+  - [
+      "Tlač a vrať víčko k rysce",
+      "Jednou rukou drž lahev. Druhou tlač shora na okraj proti směru hodin. Další prsty přidávej podél okraje. Rysky se rozešly? Přestaň tlačit. Sundej pásku i kotouč. Utáhni víčko zpět, až na sebe rysky navážou.",
+    ]
+checks:
+  - ["Kotouč se točí, ale víčko ne", "Páska je volná. Omotej cípy znovu a těsně. Pak pokus zopakuj."]
+  - [
+      "Na každý kotouč stačí jeden prst",
+      "Utáhni víčko o kousek víc a nakresli novou rysku. Zkus znovu všechny tři kotouče.",
+    ]
+craft_link: Šablona
+craft_title: Tři kotouče
+craft_hint: Nejdřív nalep celý list na karton. Dospělý pak stříhá po plných čarách. Přerušovaný kruh ukazuje, kde ohneš cípy.

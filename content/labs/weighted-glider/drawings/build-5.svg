@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw a line two centimetres above the lower edge</title>
+  <path d="M40.0 158.0L308.7 46.7L354.8 46.7L354.8 158.0Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M91.2 136.8L354.8 136.8" fill="none" stroke="#153449" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M167.2 158L167.2 136.8M161.2 158L173.2 158M161.2 136.8L173.2 136.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="167.2" y="192" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">2 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M315.6 158L315.6 136.8M309.6 158L321.6 158M309.6 136.8L321.6 136.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="315.6" y="192" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">2 cm</text>
+  </g>
+</svg>

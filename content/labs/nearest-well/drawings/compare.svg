@@ -1,19 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="153" viewBox="0 0 440 153">
-  <title>Three straight distances start at the same dot</title>
-  <path d="M41 122L220 81L399 122M220 25V81" fill="none" stroke="#21789b" stroke-width="5" stroke-dasharray="11 5"/>
-  <circle cx="41" cy="122" r="15" fill="#6ec2ed" stroke="#155078" stroke-width="4"/>
-  <circle cx="399" cy="122" r="15" fill="#ffc28b" stroke="#924525" stroke-width="4"/>
-  <circle cx="220" cy="25" r="15" fill="#cfaae5" stroke="#633981" stroke-width="4"/>
-  <path d="M202 68L220 52L238 68H234V92H206V68Z" fill="#fff3d8" stroke="#283840" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M206 84L220 81L234 84M220 65V81" fill="none" stroke="#21789b" stroke-width="4"/>
-  <g fill="#283840">
-    <circle cx="41" cy="122" r="4"/>
-    <circle cx="399" cy="122" r="4"/>
-    <circle cx="220" cy="25" r="4"/>
-    <circle cx="220" cy="81" r="4"/>
-  </g>
-  <text x="16" y="104" text-anchor="middle" fill="#155078" font-size="27" font-weight="bold" font-family="Noto Sans, sans-serif">A</text>
-  <text x="424" y="104" text-anchor="middle" fill="#924525" font-size="27" font-weight="bold" font-family="Noto Sans, sans-serif">B</text>
-  <text x="253" y="32" text-anchor="middle" fill="#633981" font-size="27" font-weight="bold" font-family="Noto Sans, sans-serif">C</text>
-  <text x="220" y="121" text-anchor="middle" fill="#283840" font-size="27" font-weight="bold" font-family="Noto Sans, sans-serif">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 100" stroke-linecap="round" stroke-linejoin="round">
+  <title>A straight line and a way round between the same two dots</title>
+  <path d="M82.0 1.0V99.0M94.2 1.0V99.0M106.5 1.0V99.0M118.8 1.0V99.0M131.0 1.0V99.0M143.2 1.0V99.0M155.5 1.0V99.0M167.8 1.0V99.0M180.0 1.0V99.0M192.2 1.0V99.0M204.5 1.0V99.0M216.8 1.0V99.0M229.0 1.0V99.0M241.2 1.0V99.0M253.5 1.0V99.0M265.8 1.0V99.0M278.0 1.0V99.0M290.2 1.0V99.0M302.5 1.0V99.0M314.8 1.0V99.0M327.0 1.0V99.0M339.2 1.0V99.0M351.5 1.0V99.0M363.8 1.0V99.0M376.0 1.0V99.0M82.0 1.0H376.0M82.0 13.2H376.0M82.0 25.5H376.0M82.0 37.8H376.0M82.0 50.0H376.0M82.0 62.2H376.0M82.0 74.5H376.0M82.0 86.8H376.0M82.0 99.0H376.0" fill="none" stroke="#C9DAE4" stroke-width="0.7"/>
+  <path d="M82.0 1.0V99.0M106.5 1.0V99.0M131.0 1.0V99.0M155.5 1.0V99.0M180.0 1.0V99.0M204.5 1.0V99.0M229.0 1.0V99.0M253.5 1.0V99.0M278.0 1.0V99.0M302.5 1.0V99.0M327.0 1.0V99.0M351.5 1.0V99.0M376.0 1.0V99.0M82.0 1.0H376.0M82.0 25.5H376.0M82.0 50.0H376.0M82.0 74.5H376.0M82.0 99.0H376.0" fill="none" stroke="#6F8793" stroke-width="1.2"/>
+  <path d="M116.8 85.0L116.8 71.7L113.0 71.7L131.0 56.5L149.1 71.7L145.2 71.7L145.2 85.0Z" fill="#FFFAEF" stroke="#153449" stroke-width="2.4"/>
+  <circle cx="131" cy="74.5" r="3.8" fill="#153449"/>
+  <circle cx="302.5" cy="25.5" r="14" fill="#FFB26B" stroke="#9C2F22" stroke-width="2.4"/>
+  <circle cx="302.5" cy="25.5" r="3.78" fill="#153449"/>
+  <path d="M131.0 74.5L140.2 74.5M147.2 74.5L156.5 74.5M163.5 74.5L172.7 74.5M179.7 74.5L188.9 74.5M195.9 74.5L205.1 74.5M212.1 74.5L221.4 74.5M228.4 74.5L237.6 74.5M244.6 74.5L253.8 74.5M260.8 74.5L270.0 74.5M277.0 74.5L286.3 74.5M293.3 74.5L302.5 74.5M302.5 74.5L302.5 67.5M302.5 60.5L302.5 53.5M302.5 46.5L302.5 39.5M302.5 32.5L302.5 25.5" fill="none" stroke="#8F4A26" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M131.0 74.5L302.5 25.5" fill="none" stroke="#066E69" stroke-width="5"/>
+  <circle cx="131" cy="74.5" r="4.5" fill="#153449"/>
+  <circle cx="302.5" cy="25.5" r="4.5" fill="#153449"/>
 </svg>

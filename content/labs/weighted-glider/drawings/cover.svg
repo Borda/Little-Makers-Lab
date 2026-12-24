@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="592" viewBox="0 0 360 148">
-  <rect data-map="hide" width="360" height="148" rx="12" fill="#edddc9"/>
-  <path d="M37 106L171 68L323 60L329 113L147 137L45 121Z" fill="#ddc3a6"/>
-  <path d="M38 99L152 30L292 22L290 75L66 104Z" fill="#79b5e3" stroke="#1b4e82" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M38 99L66 104L290 75L294 96L206 129L158 130L38 110Z" fill="#1d5e9d" stroke="#173e69" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M66 104L291 75L322 119L176 131Z" fill="#4a8cc8" stroke="#1b4e82" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M44 101L291 75" stroke="#214f80" stroke-width="2" fill="none"/>
-  <path d="M158 37L61 94L269 31" fill="none" stroke="#98c9e8" stroke-width="3" stroke-linecap="round"/>
-  <path d="M72 112C72 107 77 105 82 106C88 107 90 112 86 117C82 120 74 119 72 112Z" fill="#f3a448" stroke="#b65c2b" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 148" stroke-linecap="round" stroke-linejoin="round">
+  <title>Finished glider resting on the floor</title>
+  <rect data-map="hide" width="360" height="148" rx="12" fill="#EDDDC9"/>
+  <path d="M96.4 104.9L204.4 23.5L238.5 11.3L291.5 35.1Z" fill="#D6BB9B" stroke="none" stroke-width="0"/>
+  <path d="M96.4 104.9L310.4 71.0L344.5 58.8L291.5 35.1Z" fill="#D6BB9B" stroke="none" stroke-width="0"/>
+  <path d="M94.4 91.4L204.3 23.1L238.5 11.3L289.9 24.2Z" fill="#E4F0FB" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M94.4 91.4L188.9 58.9L204.3 23.1Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M59.0 123.5L94.4 91.4L289.9 24.2L292.5 43.2Z" fill="#8FB9E0" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M90.5 112.6L89.3 104.1" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M153.3 91.0L152.2 82.5" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M216.2 69.4L215.1 60.8" fill="none" stroke="#153449" stroke-width="2"/>
+  <g transform="translate(90.4598 112.64) scale(0.5)">
+    <circle cx="0" cy="0" r="10" fill="#F47750"/>
+    <path d="M8 -6A10 10 0 0 1 -6 8Q5 7 8 -6Z" fill="#D95B46"/>
+    <circle cx="0" cy="0" r="10" fill="none" stroke="#9C2F22" stroke-width="3.4"/>
+  </g>
+  <path d="M94.4 91.4L307.1 48.8L341.3 37.0L289.9 24.2Z" fill="#E4F0FB" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M94.4 91.4L188.9 58.9L307.1 48.8Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="1.7"/>
 </svg>

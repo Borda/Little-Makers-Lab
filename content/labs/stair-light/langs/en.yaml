@@ -1,39 +1,44 @@
 title: Stair light
-question: 🔮 Predict – How can you turn the light off upstairs or downstairs?
+question: 🔮 Predict – Your light is on downstairs. What will the switch upstairs do?
 materials:
-  - item: 📄 1 A4 sheet of paper
-    alternative: back of a leaflet
+  - item: 📄 Printed template
+    alternative: 1 blank A4 sheet
 tools:
-  - item: 📏 Ruler
-  - item: ✏️ Pencil
   - item: ✂️ Scissors
+  - item: ✏️ Pencil
+  - item: 📏 Ruler
+    alternative: only without the template
 steps:
-  - Draw the circuit on paper using the pictures. Make two paper switch strips.
-  - "Choose left or right lever. Predict the light. Set the outer ends on the end dots, the inner ends on A or B from the table."
-  - Trace from + through the bulb and both strips to −. Stop at a gap. Write yes only if you reach −.
-  - ✅ Try all rows. Return to each and move only the left strip. Reset it and move only the right strip. What happens to the path each time?
+  - Cut the circuit and two levers from the template. Turn the bulb to the bottom. The left lever is the switch downstairs, the right one upstairs.
+  - Choose a row. Put the outer lever ends on the black dots, the inner ends on A or B. Write your guess ‘lit’ or ‘dark’.
+  - Move a finger from + through the bulb to −. Stop at a gap. Write the path ‘whole’ or ‘gap’.
+  - Try all rows. ✅ Set one up again. Hold the outer end of the right lever, move its inner end. Put the right one back and move only the left. What happens to the path?
 rows: [Left–right, My guess, Path]
 variants: [A, B, A–B]
-reason: Each strip selects one of two paths. The loop is complete when both strips select the same line. Moving one strip opens or closes the loop. That is how one bulb can be controlled from either end of the stairs.
-help: Work on a flat table. Help with measuring as needed. This is a paper model. Attach no batteries or wires.
+reason: Your finger reached − only with both levers on the same line. A lever touches only one line, so moving it breaks a whole path and joins a broken one. Current cannot cross the gap. So upstairs you can turn off what is lit downstairs. Was your guess right?
+help: This is only a paper model. Attach no battery or wires. Without the template, help younger children measure.
 challenges:
-  - "Call ‘lit’ when the pencil goes through."
-  - "How many pairs give light?"
-  - "Predict the path after two changes. Flip left, then right. Trace each time."
+  child: How many pairs give light and how many give dark? Compare the counts.
+  teen: Lay a scrap of paper over part of line B. The line is now broken there. Guess and test all the pairs again.
+easier: A younger helper calls ‘lit’ when the finger gets all the way to −.
+next: Two levers decided here. Which bolts open the lock?
 how: 🛠️ Make the paper switches
 test: 🧪 Try all four pairs
 why: 💡 Understand the bulb paths
-improve: 🚀 Improve the drawing
-gap: Switch strip length
+improve: 🚀 Improve the staircase
+gap: Lever length
 construction:
-  - - Mark the contacts
-    - Draw a 20 × 12 cm rectangle. Mark the two outer dots 2 cm from the side edges and 5 cm from the top. Measure horizontally 4 cm inwards from each dot. There, make a dot 3 cm above and 3 cm below that height.
-  - - Join the paths
-    - Join the top pair with line A. Join the bottom pair with line B. Draw down from the outer dots and then across 2 cm from the lower edge. Leave room for the cell symbol on the left and the bulb circle on the right. Draw them as shown.
-  - - Cut the strips
-    - Cut two 6 × 1 cm strips from the spare paper. On each, mark a dot 0.5 cm from both ends, halfway across. Join the dots with a line. Each strip has a 5 cm line.
-  - - Move a strip
-    - Place one dot of a strip on an outer dot of the drawing. The other dot can reach A or B. Try on both sides. Move the inner end and always return the outer end to its dot.
+  - - Without the template, mark the dots
+    - With the template, skip these three pictures. Otherwise draw and cut out a 20 × 11 cm rectangle. Make two black dots 2 cm from the side edges and 4 cm from the top. Measure 4 cm inwards from each. From there make one dot 3 cm higher and another 3 cm lower.
+  - - Join the dots
+    - Join the top pair with a line and write A beside it. Join the bottom pair and write B. Draw lines down from the black dots and join them 2 cm from the bottom edge. Draw the battery into this line on the left and the bulb on the right. The longer battery stroke is +.
+  - - Cut out the levers
+    - Draw two 6 × 1 cm strips on the spare paper. On each, make two dots 5 mm from the ends, halfway across. Join them with a line. It measures 5 cm. Cut out both strips.
+checks:
+  - - The lever lies beside the black dot
+    - Move the outer end back onto the black dot. Hold it with a finger before you move the other end.
+  - - The lever does not reach the line
+    - Measure the line on the lever. If it is not 5 cm, cut out a new lever. Print the template at 100%.
 craft_title: Two switches on the stairs
-craft_link: Levers
-craft_hint: Cut out the circuit and both yellow levers along the red outlines. Turn the sheet so the lamp is at the bottom. Match the outer dot on each lever to the black dot on its side. Which line ends can the other dot reach?
+craft_link: Template
+craft_hint: Cut out the circuit and both yellow levers along the red lines. Turn the circuit so the bulb is at the bottom and the stairs climb to the right. The square is only for checking the size.

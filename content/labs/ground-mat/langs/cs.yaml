@@ -1,27 +1,46 @@
 title: Podložka pod ledem
-question: 🔮 Odhadni – Která podložka nejvíc zpomalí tání?
+question: "🔮 Odhadni – Dáš led do tří misek: na plech, na karton a na pěnu. Kde bude nejmíň vody?"
 materials:
-  - item: 🧊 12 stejných kostek ledu, 6 na kolo
-    detail: z jedné formy
-  - item: 📦 Vlnitý karton a 🧽 kus suché karimatky
+  - item: 🧊 14 stejných kostek ledu
+    detail: 6 na kolo, 2 navíc
+  - item: 📦 Vlnitý karton a 🧽 suchá karimatka
     detail: oba 10 × 10 cm, asi 1 cm silné
+  - item: ⭐ 3 samolepky a 🟨 páska
 tools:
   - item: 🥣 3 stejné plastové misky s víčky
-    detail: ploché dno asi 8 cm
-  - item: 🍽️ Plech, lžička a 🕒 hodiny
+    detail: dno 8 cm
+  - item: 🍽️ Plech
+    detail: aspoň 35 × 15 cm
+  - item: 🥄 Lžička, 🥛 hrnek a 🥏 talíř
+  - item: 🕒 Časovač, 🖊️ fix, 🧵 utěrka a ✂️ nůžky
 steps:
-  - Na plech při pokojové teplotě dej tři misky. Pod B dej karton, pod C pěnu. Tipni nejchladnější kemp.
-  - 🧑 Vlož do každé 2 kostky ledu. Misky zavři. ⏳ Počkej 15 min ve stínu.
-  - 🧑 Vyjmi led. ✅ Změř vodu z každé misky na lžičky. Odhadni i půlky.
-  - Vyprázdni a osuš misky i víčka. Nech je s plechem dojít na pokojovou teplotu. Přesuň každou misku i s podložkou. Použij nový led a suché podložky.
-rows: [Podložka, 1. lžičky, 2. lžičky]
-variants: [A · Žádná, B · Karton, C · Pěna]
-reason: Přes podložku jde od plechu k ledu méně tepla. Karimatka pod spacákem podobně zpomaluje únik tepla do země.
-help: Doma pomozte s ledem a vodou. Při rozlití osušte stůl. Pokud všechen led v misce roztaje, opakujte obě kola s kratším časem.
+  - "Postav misky na plech: A přímo, B na karton, C na pěnu. Do tabulky napiš tipy 1–3 (1 = nejmíň vody)."
+  - Do každé misky dej lžičkou 2 kostky ledu. Zavři víčka a zapni časovač. ⏳ Počkej 20 minut.
+  - 🧑 Dospělý vyndá led. ✅ Nalévej vodu z misky na lžičku. Počítej plné lžičky i půlky a zapiš je.
+  - Vše osuš a nech 10 minut ohřát. Posuň misky s podložkami o místo dál. Měř s novým ledem.
+construction:
+  - - Označ a rozestav misky
+    - Na 3 samolepky napiš fixem A, B, C a nalep je na misky. Dej plech do stínu, dál od topení. Polož na něj karton a pěnu. Misku A postav přímo na plech, misku B na karton, misku C na pěnu. Tipy zapiš do tabulky.
+  - - Vlož led a zavři misky
+    - Kostky ledu ber lžičkou, ne prsty. Do každé misky dej 2. Hned zavři všechna víčka a zapni časovač na 20 minut. Během čekání víčka neotvírej.
+  - - Změř vodu
+    - 🧑 Dospělý vyndá led ze všech misek na talíř. Drž lžičku nad hrnkem a pomalu do ní nalévej vodu z misky A. Plnou lžičku vylij do hrnku a počítej. Poslední může být jen půlka. Počet zapiš do tabulky. Pak změř misku B a C.
+  - - Vyměň místa a měř podruhé
+    - Osuš misky, víčka, plech i podložky. ⏳ Počkej 10 minut, ať se ohřejí. Misku A dej na místo B, misku B s kartonem na místo C a misku C s pěnou na místo A. Vlož nový led a zopakuj obrázky 2 a 3.
+checks:
+  - - V misce není žádný led
+    - Nech zmrznout 12 nových kostek. Začni obě kola znovu a čekej jen 10 minut.
+  - - Podložka je mokrá
+    - Nech ji úplně uschnout. Pak kolo zopakuj s novým ledem.
+rows: [Miska a tip, 1. lžičky, 2. lžičky]
+variants: [A · Plech, B · Karton, C · Pěna]
+reason: Teplejší plech led ohřívá. Karton i pěna s bublinkami vzduchu vedou teplo pomalu, proto nad nimi led taje pomaleji. Vyšel ti tip? Karimatka brzdí i teplo z tebe do studené země.
+help: Nařežte karton a karimatku. Karton navrstvěte do výšky karimatky a slepte páskou. Led přendejte na talíř, vodu nechte v misce. Rozlitou utřete.
 challenges:
-  - Ukaž tábořiště, kde zbyl led.
-  - Bylo nejméně vody dvakrát u stejné misky?
-  - Tipni účinek druhé vrstvy kartonu. Změř lžičky.
+  child: O kolik lžiček se v 1. kole liší miska s nejvíc a s nejmíň vodou?
+  teen: Osuš misku C. Dej pod ni karton i pěnu. Tipni lžičky a po 20 minutách změř vodu ze 2 nových kostek.
+easier: Použij jen misky A a B. Ukaž, kde zbylo víc ledu.
+next: Místo na spaní máš. Teď si v modelu stanu rozsviť!
 how: 🛠️ Připrav podložky
 why: 💡 Pochop izolaci
 test: 🧪 Porovnej tání

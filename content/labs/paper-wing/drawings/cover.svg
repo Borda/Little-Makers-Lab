@@ -1,14 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="592" viewBox="0 0 360 148">
-  <rect data-map="hide" width="360" height="148" rx="12" fill="#dbe7f0"/>
-  <path d="M37 67L96 19L286 32L234 84Z" fill="#c09669" stroke="#a4794d" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M37 63L96 16L286 29L234 79Z" fill="#dbb587" stroke="#a4794d" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M56 59L101 23L266 34" fill="none" stroke="#e9c79e" stroke-width="3" stroke-linecap="round"/>
-  <path d="M94 118L166 84L333 95L304 132Z" fill="#aebfce"/>
-  <path d="M123 80L314 67L336 111L143 126Z" fill="#329b83" stroke="#226450" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M123 80L314 67L318 73L126 89Z" fill="#8bd3b9"/>
-  <path d="M148 119L330 105" fill="none" stroke="#20765f" stroke-width="2"/>
-  <path d="M48 110L120 91L140 92L144 101L62 127Z" fill="#b57f48" stroke="#794e2b" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M48 103L118 85L137 84L141 91L62 114Z" fill="#dbad73" stroke="#794e2b" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M95 92L101 107L95 112L89 97Z" fill="#526675" stroke="#344754" stroke-width="1.5"/>
-  <path d="M57 104L85 97" fill="none" stroke="#f1ca97" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 192" stroke-linecap="round" stroke-linejoin="round">
+  <title>A paper strip held by two books sticks out past the table edge</title>
+  <rect data-map="hide" x="1" y="1" width="398" height="190" rx="14" fill="#8FA5B3"/>
+  <path data-map="hide" d="M1 84V15Q1 1 15 1H385Q399 1 399 15V84Z" fill="#D9E4E9"/>
+  <path data-map="hide" d="M1 84H399V102H1Z" fill="#B9CDD5"/>
+  <path data-map="hide" d="M1 84H399" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M93.4 84.0L102.2 84.0L95.1 76.9L86.3 76.9Z" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.92"/>
+  <path d="M93.4 84.0L102.2 84.0L102.2 97.3L93.4 97.3Z" fill="#C5362C" stroke="#9C2F22" stroke-width="1.92"/>
+  <path d="M57.2 78.2L168.2 78.2L123.8 33.8L12.8 33.8Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M212.5 69.2L323.5 69.2L276.9 22.6L165.9 22.6Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M212.5 84.0L212.5 69.2L165.9 22.6L165.9 37.4Z" fill="#2E968B" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M212.5 84.0L323.5 84.0L323.5 69.2L212.5 69.2Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M217.7 81.4L323.5 81.4L323.5 71.8L217.7 71.8Z" fill="#FFF5DF" stroke="#0B5A55" stroke-width="1.44"/>
+  <path d="M212.5 54.4L323.5 54.4L276.9 7.8L165.9 7.8Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M212.5 69.2L212.5 54.4L165.9 7.8L165.9 22.6Z" fill="#3F8FD0" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M212.5 69.2L323.5 69.2L323.5 54.4L212.5 54.4Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M217.7 66.6L323.5 66.6L323.5 57.0L217.7 57.0Z" fill="#FFF5DF" stroke="#1F4E86" stroke-width="1.44"/>
+  <path d="M245.8 69.2L249.3 72.7L252.7 76.4L256.2 80.1L259.7 84.0L263.1 88.0L266.6 92.1L270.0 96.3L273.5 100.6L276.9 105.0L280.3 109.5L283.7 114.1L287.1 118.8L290.5 123.7L293.9 128.6L297.3 133.6L300.6 138.8L345.0 138.8L341.7 133.6L338.3 128.6L334.9 123.7L331.5 118.8L328.1 114.1L324.7 109.5L321.3 105.0L317.9 100.6L314.4 96.3L311.0 92.1L307.5 88.0L304.1 84.0L300.6 80.1L297.1 76.4L293.7 72.7L290.2 69.2Z" fill="#FAC151"/>
+  <path d="M282.2 69.2L285.7 72.7L289.1 76.4L292.6 80.1L296.1 84.0L299.5 88.0L303.0 92.1L306.4 96.3L309.9 100.6L313.3 105.0L316.7 109.5L320.2 114.1L323.6 118.8L327.0 123.7L330.3 128.6L333.7 133.6L337.1 138.8L345.0 138.8L341.7 133.6L338.3 128.6L334.9 123.7L331.5 118.8L328.1 114.1L324.7 109.5L321.3 105.0L317.9 100.6L314.4 96.3L311.0 92.1L307.5 88.0L304.1 84.0L300.6 80.1L297.1 76.4L293.7 72.7L290.2 69.2Z" fill="#DE9F2F"/>
+  <path d="M245.8 69.2L249.3 72.7L252.7 76.4L256.2 80.1L259.7 84.0L263.1 88.0L266.6 92.1L270.0 96.3L273.5 100.6L276.9 105.0L280.3 109.5L283.7 114.1L287.1 118.8L290.5 123.7L293.9 128.6L297.3 133.6L300.6 138.8L345.0 138.8L341.7 133.6L338.3 128.6L334.9 123.7L331.5 118.8L328.1 114.1L324.7 109.5L321.3 105.0L317.9 100.6L314.4 96.3L311.0 92.1L307.5 88.0L304.1 84.0L300.6 80.1L297.1 76.4L293.7 72.7L290.2 69.2Z" fill="none" stroke="#8A5A12" stroke-width="2.4"/>
 </svg>

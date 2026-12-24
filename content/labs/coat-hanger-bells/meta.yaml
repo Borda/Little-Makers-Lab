@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: coat-hanger-bells
 views:
-  preview: { position: [18, -103, 68], target: [0, -4, 27], scale: 122, size: [1440, 800] }
-  lab: { position: [18, -103, 68], target: [0, -4, 27], scale: 128, size: [1440, 740] }
+  preview: { position: [0, -45, 90], target: [0, -3.5, 0], scale: 72, size: [1440, 800] }
+  lab: { position: [0, -45, 90], target: [0, -3.5, 0], scale: 72, size: [1440, 720] }
 minutes: 20
 age: 7–12
+next: cup-telephone
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 60 cm
 comparison: drawings/contact.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

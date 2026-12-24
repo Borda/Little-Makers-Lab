@@ -1,20 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M14 32h144v90h-144Z" fill="#e2b37d" stroke="#153449" stroke-width="3"/>
-<text x="85" y="75" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#153449">16 × 10</text>
-<text x="85" y="104" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#153449">cm</text>
-<path d="M190 40v90" fill="none" stroke="#196db0" stroke-width="6"/>
-<path d="M203 40v90" fill="none" stroke="#196db0" stroke-width="6"/>
-<path d="M216 40v90" fill="none" stroke="#196db0" stroke-width="6"/>
-<path d="M229 40v90" fill="none" stroke="#196db0" stroke-width="6"/>
-<path d="M242 40v90" fill="none" stroke="#196db0" stroke-width="6"/>
-<path d="M255 40v90" fill="none" stroke="#196db0" stroke-width="6"/>
-<path d="M268 40v90" fill="none" stroke="#196db0" stroke-width="6"/>
-<text x="231" y="28" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#153449">10 cm</text>
-<path d="M314 40v144" fill="none" stroke="#d95520" stroke-width="6"/>
-<path d="M329 40v144" fill="none" stroke="#d95520" stroke-width="6"/>
-<path d="M344 40v144" fill="none" stroke="#d95520" stroke-width="6"/>
-<text x="344" y="28" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#153449">16 cm</text>
-<path d="M19 148h135v14h-135Z" fill="#fac151" stroke="#153449" stroke-width="3"/>
-<path d="M19 176h135v14h-135Z" fill="#fac151" stroke="#153449" stroke-width="3"/>
-<text x="220" y="179" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#153449">15 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>The card and the cut yarn and tape</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="92" y="46" width="128" height="80" rx="2" fill="#E9C394" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M268 50h80" fill="none" stroke="#1F4E86" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268 50h80" fill="none" stroke="#4A9BDD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 62h80" fill="none" stroke="#1F4E86" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268 62h80" fill="none" stroke="#4A9BDD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 74h80" fill="none" stroke="#1F4E86" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268 74h80" fill="none" stroke="#4A9BDD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 86h80" fill="none" stroke="#1F4E86" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268 86h80" fill="none" stroke="#4A9BDD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 98h80" fill="none" stroke="#1F4E86" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268 98h80" fill="none" stroke="#4A9BDD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 110h80" fill="none" stroke="#1F4E86" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268 110h80" fill="none" stroke="#4A9BDD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M268 122h80" fill="none" stroke="#1F4E86" stroke-width="8" stroke-linecap="round"/>
+  <path d="M268 122h80" fill="none" stroke="#4A9BDD" stroke-width="5" stroke-linecap="round"/>
+  <path d="M92 148h128" fill="none" stroke="#9C2F22" stroke-width="8"/>
+  <path d="M92 148h128" fill="none" stroke="#F58A3C" stroke-width="5"/>
+  <path d="M92 161h128" fill="none" stroke="#9C2F22" stroke-width="8"/>
+  <path d="M92 161h128" fill="none" stroke="#F58A3C" stroke-width="5"/>
+  <path d="M92 174h128" fill="none" stroke="#9C2F22" stroke-width="8"/>
+  <path d="M92 174h128" fill="none" stroke="#F58A3C" stroke-width="5"/>
+  <rect x="268" y="143" width="120" height="12" rx="0" fill="#FFD45C" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="268" y="162" width="120" height="12" rx="0" fill="#FFD45C" stroke="#8A5A12" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M92 36L220 36M92 30L92 42M220 30L220 42" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="156" y="27" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">16 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M82 46L82 126M88 46L76 46M88 126L76 126" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="40" y="96" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M268 36L348 36M268 30L268 42M348 30L348 42" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="308" y="27" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  </g>
+  <text data-role="count" x="376" y="96" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">7×</text>
+  <g data-role="dimension">
+    <path d="M92 186L220 186M92 180L92 192M220 180L220 192" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="156" y="213" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">16 cm</text>
+  </g>
+  <text data-role="count" x="62" y="170" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3×</text>
+  <g data-role="dimension">
+    <path d="M268 186L388 186M268 180L268 192M388 180L388 192" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="328" y="213" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
+  </g>
+  <text data-role="count" x="245" y="170" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2×</text>
 </svg>

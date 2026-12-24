@@ -4,13 +4,15 @@ How many tickets get into a pretend cinema when a red **or** round mark is enoug
 
 ## 🧪 Family trial
 
-Use four clean white paper scraps at an indoor table. Choose age-appropriate coloured pencils or crayons and put them down before sorting. An adult supervises. If colours are hard to distinguish, pause and use filled marks for red and outlines for blue. The design assumes existing supplies, with an estimated CZK 0 additional spend. The age range of 7–12 and duration of 15 minutes are estimates.
+Use four white cards or paper scraps of equal size at an indoor table, one red and one blue coloured pencil and a pencil for writing. A child aged 7 or over reads the rules and does every step alone. If the colours are hard to tell apart, the filled shapes stand for red and the empty ones for blue. The design assumes existing supplies, with an estimated CZK 0 additional spend. The age range of 7–12 and the duration of 15 minutes are estimates.
 
-1. Make one circle and one square of each colour. Have an adult read one rule at a time. Record a prediction before moving the tickets.
-2. Slide each matching card forward once. Count the admitted tickets, compare with the prediction and return all four before the next round.
-3. For the last challenge, replace “or” with “and” while keeping the same set. Ask the child to explain what happened to the red circle.
+1. Make a filled red circle, a filled red square, an empty blue circle and an empty blue square. Lay the four tickets in a row.
+2. Write a guess for all three rules before the first round.
+3. Slide each ticket that fits the rule away from the child once. Count them, write the number and put them back in line before the next rule.
+4. In the first challenge the child adds the first two results and compares the sum with the third. The red circle was counted in both of the first two rows.
+5. In the second challenge the child invents a rule with “and”. The answer depends on the chosen rule. “Red and round” lets in one ticket and “red and blue” lets in none.
 
-[Stanford's basic forms of statements](https://web.stanford.edu/~bobonich/terms.concepts/basic.statements.html) includes a match on both conditions. The [drawing](drawings/overlap.svg) puts all red marks inside the left loop and all round marks inside the right loop. The red circle lies in the overlap and counts once. The blue square lies outside both. These are deductions for the specified set, with no family results recorded yet.
+The pictures never show the counts. The [drawing](drawings/overlap.svg) places only the red circle, in both ovals, and leaves the other three for the child. The left oval is for red marks and the right one for round marks. The red square belongs in the left oval alone, the blue circle in the right oval alone and the blue square outside both. The expected counts below are deductions for this set, with no family results recorded yet.
 
 | Rule          | Expected tickets admitted              | Count |
 | ------------- | -------------------------------------- | ----: |
@@ -25,11 +27,12 @@ The [model](scripts/ticket_rule.py) reads the [dimensions](dimensions.yaml) for 
 
 ## 🔬 Checked science
 
-- In logic an “or” statement is true unless both parts are false, so the red circle, which is red and round, is admitted under “red or round”; the card counts it once because each ticket moves once.[^1]
+- In logic an “or” statement is true unless both parts are false, so the red circle, which is red and round, is admitted under “red or round”; the card counts it once because each ticket moves once.[^1] The zoo ticket or pass is an everyday illustration of the same rule.
 - An “and” statement is true only when both parts are true, so only the red circle passes “red and round”.[^2]
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Halving the search*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Ticket sorter* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.
 - **v1.1** — Add checked-science sources on or and and statements, and update the glossary link.

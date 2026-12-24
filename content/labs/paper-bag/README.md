@@ -2,19 +2,21 @@
 
 ## 🧪 Family trial
 
-Compare one gentle puff from 2, 8 and 15 cm with the same lightweight, gusseted paper bag flat on a table. Aim at the centre of its opening with the bottom lip taped down. The adult holds the top lip 4 cm up at every distance and reads the peak lift next to the closed end to the nearest centimetre. Lay the bag flat between puffs and reset the opening each time. The three distances are chosen test settings. Bag stiffness, reflexes at the ruler and how consistently the child blows may change the result. The opening art shows a lifted pose and the comparison shows the three starting distances. Neither depicts measured performance.
+Compare one gentle puff from 2, 8 and 15 cm with the same lightweight, gusseted paper bag lying on a clean floor. The child folds a card gate that holds the opening 4 cm high, so no hand has to hold the bag and every puff meets the same opening. The gate is taped to the lower edge, the floor and the upper edge. Lying down with the chin on the floor keeps the lips near the height of the gate at all three distances.
 
-The [Japan Society of Mechanical Engineers demonstration](https://www.jsme-fed.org/experiment-e/2013_8/004.html) explains why a puff can carry surrounding air into a bag. This adaptation uses a paper bag and a table, measures the lift and leaves the outcome open for the smaller bag.
+A ruler taped to a box stands 1 cm beside the closed end. An adult lies at the side and reads the greatest height of the closed end to the nearest centimetre. This is the only adult job in each trial. Flatten the closed end between puffs. Open the bag fully once before the trial, because a new bag can keep its folds shut. The three distances and the gate size are chosen test settings. Bag stiffness, the quick reading and how evenly the child blows may change the result. The gate has not been tried with a real bag yet. The opening art shows the bag at rest. The comparison shows the moving air as a diagram, not a measured result.
 
-Use a paper bag only and keep it on the table. [Health Canada](https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/consumer-education/your-child-safe/play-time.html) identifies plastic bags as a suffocation hazard. Leave a gap between lips and bag. Choose an indoor table away from draughts and have the adult read from the side. Stop if the child feels dizzy.
+The [Japan Society of Mechanical Engineers demonstration](https://www.jsme-fed.org/experiment-e/2013_8/004.html) explains why a puff can carry surrounding air into a bag. This adaptation uses a paper bag on the floor, measures the lift and leaves the outcome open for the smaller bag.
+
+Use a paper bag only and keep it on the floor. [Health Canada](https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/consumer-education/your-child-safe/play-time.html) identifies plastic bags as a suffocation hazard. Leave a gap between lips and bag and keep the bag off heads. Choose a clean indoor floor away from draughts. The child takes a calm breath between puffs and stops when dizzy.
 
 ## 📐 Geometry
 
-The [model](scripts/paper_bag.py) checks the nominal 18 × 27 cm bag, its 4.00 cm opening height, 16.30 cm clear width between folds, noncontact gaps of 2, 8 and 15 cm and the 10 cm measuring ruler. The 7 cm maximum body height is a display pose. Airflow, physical lift, repeatability and child use await trial.
+The [model](scripts/paper_bag.py) checks the nominal 18 × 27 cm bag with 7 cm side folds. The 3 × 18 cm strip folds at 2, 6, 12 and 16 cm into a gate 6 cm wide and 4 cm high. Its 10 cm footprint fits the 12.26 cm left between the side folds at the opening. The ruler stands 1.00 cm from the bag and its 15 cm scale covers a bag that opens to its full 7 cm. The gaps of 2, 8 and 15 cm fit on the second ruler. Other bags may have deeper folds. Airflow, physical lift, repeatability and child use await trial.
 
 ## 🧰 Cost estimate
 
-Use a lightweight clean paper bag and two short strips of tape. Estimated materials used are under CZK 15 with a reused bag. Borrow two rulers or substitute a tape measure for one. No purchases recorded.
+Use a lightweight clean paper bag, a strip of thin card, a few pieces of tape and any box at least 12 cm tall. Estimated materials used are under CZK 15 with a reused bag. Borrow two rulers or substitute a tape measure for one. No purchases recorded.
 
 ## 🔬 Checked science
 
@@ -25,6 +27,7 @@ Use a lightweight clean paper bag and two short strips of tape. Estimated materi
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Air vortex cannon*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Paper bag in one breath* and revise the construction steps.
 - **v1.2** — Cite the NIOSH jet fan study for air entrainment and spreading.
 - **v1.2** — Add checked-science sources and specify puff distances of 2, 8 and 15 cm.

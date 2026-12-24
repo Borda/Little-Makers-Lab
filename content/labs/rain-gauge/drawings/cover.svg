@@ -1,16 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170" role="img">
-  <title>Cut-bottle rain gauge with a vertical strip of level marks</title>
-  <rect data-map="hide" width="360" height="170" rx="14" fill="#ddd6c9"/>
-  <path d="M0 113h360v43q0 14-14 14H14q-14 0-14-14z" fill="#e9e2d4"/>
-  <ellipse cx="187" cy="150" rx="72" ry="11" fill="#beb4a5"/>
-  <path d="M133 27v108c0 11 19 16 47 16s47-5 47-16V27z" fill="#e5f4f6" stroke="#28596c" stroke-width="2.4"/>
-  <ellipse cx="180" cy="27" rx="47" ry="12" fill="#dbb251" stroke="#73521e" stroke-width="2.4"/>
-  <ellipse cx="180" cy="26" rx="43" ry="8" fill="#e9eef0" stroke="#b28737" stroke-width="1.5"/>
-  <path d="M134 30c23 13 69 13 92 0v9c-21 13-71 13-92 0z" fill="#f3cf70"/>
-  <path d="M136 94v41c0 7 19 13 44 13s44-6 44-13V94z" fill="#42a9cb"/>
-  <ellipse cx="180" cy="94" rx="44" ry="10" fill="#93dcef" stroke="#3186a5" stroke-width="1.7"/>
-  <path d="M139 131q8 11 16 4 8 15 18 2 7 14 14 0 11 13 20-2 8 6 14-5" fill="none" stroke="#216f8e" stroke-width="2"/>
-  <path d="M185 55l20-2v87l-20 2z" fill="#f5db8c"/>
-  <path d="M188 94l13-1m-13 12 13-1m-13 12 13-1m-13 12 13-1" stroke="#343e37" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M148 46v42m0 22v14m6-73v23" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 168" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cut-bottle rain gauge with a zero mark beside one dose of water</title>
+  <rect data-map="hide" width="360" height="168" rx="14" fill="#DDD6C9"/>
+  <path data-map="hide" d="M0 104H360V154Q360 168 346 168H14Q0 168 0 154Z" fill="#E9E2D4"/>
+  <ellipse cx="140" cy="149" rx="58" ry="10" fill="#C3B9A9"/>
+  <path d="M85 22V137Q88 156 132 156T179 137V22Z" fill="#E3F0F6" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M86 127V137Q89 155 132 155T178 137V127Z" fill="#3E8FD0" stroke="none" stroke-width="0"/>
+  <ellipse cx="132" cy="127" rx="46" ry="9.5" fill="#A5D6F5" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M96 147Q106 131 116 149M148 149Q158 131 168 147" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+  <ellipse cx="132" cy="22" rx="47" ry="10" fill="#E9A92B" stroke="#8A5A12" stroke-width="2.2"/>
+  <ellipse cx="132" cy="23" rx="42.5" ry="7.6" fill="#EDF4F7" stroke="#8A5A12" stroke-width="1.3"/>
+  <path d="M84.5 22Q87 32 132 32T179.5 22V33Q177 43 132 43T84.5 33Z" fill="#FFD93B" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="121" y="47" width="22" height="94" rx="1" fill="#FFE27A" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M123 136.5H141" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M96 50V108M102 50V70" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+  <ellipse cx="262" cy="148" rx="38" ry="7" fill="#C3B9A9"/>
+  <g data-symbol="supplies/measuring-jug" transform="translate(258 121)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M47 19H53Q60 19 60 27V36Q60 45 47 45" fill="none" stroke="#4A6273" stroke-width="6"/>
+<path d="M47 19H53Q60 19 60 27V36Q60 45 47 45" fill="none" stroke="#D2E6F3" stroke-width="2.6"/>
+<path d="M5 6Q10 9 11 14L14 55Q14.5 59 18 59H43Q46.5 59 47 55L50 6Z" fill="#EFF6F9" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M12.6 32H47.6L46.1 55Q45.8 58.1 43 58.1H18Q15.2 58.1 14.9 55Z" fill="#5FB4EE"/>
+<path d="M41 32H47.6L46.1 55Q45.8 58.1 43 58.1H37Q42 46 41 32Z" fill="#3F8FD0"/>
+<path d="M12.4 32H47.8" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M22 16H30M22 24H27M22 32H30M22 40H27M22 48H30" fill="none" stroke="#153449" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end supplies/measuring-jug -->
+  </g>
 </svg>

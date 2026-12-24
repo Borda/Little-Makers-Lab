@@ -1,10 +1,10 @@
 # 🌧️ Slanting rain tracks
 
-Compare where three drops land while the strip stays still or slides to the right or left. At the same starting position for each strip, keep the same spoon tip 10 cm above the centre mark. Slide by 2 cm after each of the first two drops while taking care to keep the ruler still. Use an indoor table, keep the tray away from sockets and stop to wipe up any spill. An adult releases the drops while the child moves the paper. Reused paper and tap water cost about CZK 0–10. Borrow a tray, teaspoon, ruler and pencil.
+Compare where three drops land while the strip stays still or slides one way or the other along a ruler. The child does the whole activity: one hand holds the dropper about 5 cm above the strip beside number 15, the other slides the strip. The numbers on the ruler set both the fixed place and each 3 cm slide, so the first mark always lies on the crease. Tape the ruler to the tray so that it cannot move. Use an indoor table, keep the tray away from sockets and stop to wipe up any spill. A teaspoon tilted slowly can replace the dropper. Reused paper, tape and tap water cost about CZK 0–10, a plastic dropper is a small extra. Borrow a tray at least 32 cm long, a 30 cm ruler, scissors and a pencil. The fourth strip is for the challenge in which the dropper moves and the paper rests.
 
 ## 📐 Model and evidence
 
-The Blender fit check measured the positions for three series of drops. The paper has space for both directions of travel on a 35 × 18 cm tray. At paper centres of 0, 2 and 4 cm relative to the starting position, the geometric marks sit at 0, −2 and −4 cm on the paper. Reversing the motion reverses the signs. The checks use the assembled ruler, strip and spoon. The handout shows the result for an ideal fixed drop point. Paper absorbency and hand movement can change the observed spots.
+The Blender fit check measured the positions for three series of drops. The paper stays on a 35 × 23 cm tray in both directions of travel. At paper centres of 0, 3 and 6 cm relative to the starting position, the geometric marks sit at 0, −3 and −6 cm on the paper. Reversing the motion reverses the signs. The checks use the assembled ruler, tape and strip. The opening shows the first drop only, on the crease, so that it does not give the result away. The model does not check the drop height or how a drop behaves. Paper absorbency and hand movement can change the observed spots.
 
 The experiment compares landing positions of successive drops. When a person moves through rain, apparent slant describes how a single drop moves relative to that person. The two observations share the reversal of horizontal motion. The card does not measure a drop's slant angle or the effect of wind. [Relative motion in one and two dimensions, OpenStax](https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions)
 
@@ -15,6 +15,7 @@ The experiment compares landing positions of successive drops. When a person mov
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Bottle rain gauge*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Slanting rain tracks* and revise the trial instructions.
 - **v1.1** — Clarify the paper-centre step, rewrite the reason, and add checked-science sources.
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.

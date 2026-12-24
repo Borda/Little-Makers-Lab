@@ -94,7 +94,8 @@ def _touch(d, nose, finger_colours, *, crossed):
     )
     reach = radius + pad
     sections = []
-    for side in (-1, 1):
+    # The index finger lies on the thumb's side. The middle finger crosses in front of it, on the back of the hand.
+    for side in (1, -1):
         tip_side = -side if crossed else side
         # The crossed shafts separate in depth before meeting at the nose tip.
         crossing_y = y - 2.2 + side * offset / 2 if crossed else y - 2.2
@@ -136,7 +137,7 @@ def _touch(d, nose, finger_colours, *, crossed):
             raise ValueError(f"{finger.name} misses the nose tip by {contact_gap:g} cm")
         contact_points.append(nearest)
     relative_x = [point.x - nose.matrix_world.translation.x for point in contact_points]
-    if (relative_x[0] > 0) != crossed or relative_x[0] * relative_x[1] >= 0:
+    if (relative_x[0] < 0) != crossed or relative_x[0] * relative_x[1] >= 0:
         raise ValueError("The contact sides must exchange only for the crossed pose")
     print(
         f"{'Crossed' if crossed else 'Side-by-side'} contact: {(contact_points[1] - contact_points[0]).length:g} cm between pads, {min(gaps):g} cm minimum section clearance"
@@ -149,6 +150,9 @@ def assemble() -> None:
     d = dimensions()
     skin = material("Terracotta clay", (0.63, 0.32, 0.19), (9, 9, 9), 0.011)
     pad_shade = material("Warm clay", (0.74, 0.42, 0.25), (9, 9, 9), 0.011)
+    # The two finger colours match the drawings, so a child can tell which finger lies on top.
+    index = material("Blue clay", (0.08, 0.27, 0.60), (9, 9, 9), 0.011)
+    middle = material("Orange clay", (0.90, 0.33, 0.04), (9, 9, 9), 0.011)
     cheek = material("Rose clay", (0.64, 0.23, 0.15), (9, 9, 9), 0.008)
     hair = material("Dark plum clay", (0.16, 0.09, 0.13), (11, 11, 11), 0.012)
     cloth = material("Petrol blue jersey", (0.04, 0.32, 0.43), (16, 16, 16), 0.025)
@@ -171,12 +175,12 @@ def assemble() -> None:
     _stroke("Smile", [(-1.3, -2.45, 11.6), (0, -2.67, 11.25), (1.3, -2.45, 11.6)], 0.075, hair)
     _oval("Neck", (0, 0.85, 7.7), (2.4, 2.55, 2.9), skin)
     _oval("Shoulders", (0, 1.6, 5.05), (9.5, 3.4, 3.2), cloth)
-    _oval("Sleeve cuff", (0.32, y - 3.9, z - 10.1), (2.2, 1.65, 1.0), cloth)
-    _oval("Palm", (0.20, y - 3, z - 8.6), (2.0, 1.09, 1.8), skin)
-    _oval("Resting thumb", (-1.52, y - 3.16, z - 8.25), (0.80, 0.75, 1.24), pad_shade, tilt=-0.16)
-    for finger in _touch(d, nose, (pad_shade, skin), crossed=False):
+    _oval("Sleeve cuff", (-0.32, y - 3.9, z - 10.1), (2.2, 1.65, 1.0), cloth)
+    _oval("Palm", (-0.20, y - 3, z - 8.6), (2.0, 1.09, 1.8), skin)
+    _oval("Resting thumb", (1.52, y - 3.16, z - 8.25), (0.80, 0.75, 1.24), pad_shade, tilt=-0.16)
+    for finger in _touch(d, nose, (index, middle), crossed=False):
         bpy.data.objects.remove(finger, do_unlink=True)
-    _touch(d, nose, (pad_shade, skin), crossed=True)
+    _touch(d, nose, (index, middle), crossed=True)
     box("Backdrop", (0, 13, 14), (140, 2, 120), backdrop, 0)
     light((-16, -24, 31), (0, -1, 13), 12500, 21)
     light((17, -14, 17), (0, -1, 13), 5200, 18)

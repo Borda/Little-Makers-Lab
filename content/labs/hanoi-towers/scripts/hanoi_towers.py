@@ -1,6 +1,6 @@
 """Build the three-station tabletop Towers of Hanoi puzzle.
 
-Purpose: Model a liftable tower of solid card discs on a marked paper mat and check
+Purpose: Model a liftable tower of solid card discs on a marked sheet of A4 paper and check
     the clearances shared by the one-, two- and three-disc puzzles.
 Scope: Dimensions are in centimetres. The opening shows the three-disc starting
     position. A breadth-first search of legal moves also checks the comparison's
@@ -57,7 +57,7 @@ def assemble() -> None:
     d = dimensions()
     width, length, thickness = d["mat"]
     spots, diameters = d["stations"], d["disc_diameters"]
-    station = d["station_diameter"]
+    station, row = d["station_diameter"], d["station_row"]
     disc_depth = d["disc_thickness"]
     paper = material("Cream paper", (0.94, 0.88, 0.74), (13, 13, 13), 0.008)
     ink = material("Dark blue ink", (0.035, 0.092, 0.17), (14, 14, 14), 0.004)
@@ -66,18 +66,18 @@ def assemble() -> None:
     gold = material("Gold card", (0.94, 0.56, 0.055), (12, 12, 18), 0.02)
     box("Station mat", (0, 0, thickness / 2), (width, length, thickness), paper, 0.015)
     for letter, x in zip("ABC", spots, strict=True):
-        _disc(f"Station {letter} outline", (x, 0, thickness + 0.005), station + 0.12, 0.01, ink)
-        _disc(f"Station {letter} inside", (x, 0, thickness + 0.009), station, 0.01, paper)
-        bpy.ops.object.text_add(location=(x, -5.2, thickness + 0.007))
+        _disc(f"Station {letter} outline", (x, row, thickness + 0.005), station + 0.12, 0.01, ink)
+        _disc(f"Station {letter} inside", (x, row, thickness + 0.009), station, 0.01, paper)
+        bpy.ops.object.text_add(location=(x, row - 5.3, thickness + 0.007))
         label = bpy.context.object.data
-        label.body, label.align_x, label.align_y, label.size = letter, "CENTER", "CENTER", 1.25
+        label.body, label.align_x, label.align_y, label.size = letter, "CENTER", "CENTER", 2
         label.materials.append(ink)
     stack_floor = thickness + 0.014
     discs = []
     for i, (diameter, finish) in enumerate(zip(reversed(diameters), (teal, coral, gold), strict=True)):
         disc = _disc(
             f"{diameter} cm cardboard disc",
-            (spots[0], 0, stack_floor + (i + 0.5) * disc_depth),
+            (spots[0], row, stack_floor + (i + 0.5) * disc_depth),
             diameter,
             disc_depth,
             finish,
@@ -85,7 +85,7 @@ def assemble() -> None:
         discs.append(disc)
     bpy.context.view_layer.update()
     radii = [disc.dimensions.x / 2 for disc in discs]
-    margin = min(width / 2 - max(abs(x) for x in spots), length / 2) - station / 2 - 0.06
+    margin = min(width / 2 - max(abs(x) for x in spots), length / 2 - row) - station / 2 - 0.06
     gap = min(b - a for a, b in pairwise(spots)) - station - 0.12
     if margin <= 0 or gap <= 0 or radii[0] > station / 2 or any(a <= b for a, b in pairwise(radii)):
         raise ValueError("Keep the three stations separate and the discs strictly nested")

@@ -1,27 +1,28 @@
 title: Towers of Hanoi
 question: 🔮 Predict – How many moves will it take to move a tower of three discs?
 materials:
-  - item: 📄 1 strip of paper
-    detail: about 30 × 12 cm
-  - item: 📦 Card for 3 discs
-    detail: diameters 4, 6 and 8 cm
+  - item: 📄 1 sheet of A4 paper
+  - item: 📦 Cardboard from a box
+    detail: about 20 × 10 cm
 tools:
-  - item: ✂️ Scissors
-  - item: 📏 Ruler
-  - item: ✏️ Pencil
+  - item: 🌈 3 different coloured pencils
+  - item: ✏️ Pencil and 📏 ruler
+  - item: ✂️ For an adult, scissors and compasses
+    alternative: round things
 steps:
-  - "🧑 Mark spots A, B and C. An adult draws and cuts discs 4, 6 and 8 cm across. Sort them from smallest to largest."
-  - Build a tower on A. For 1 disc take the smallest, for 2 the two smallest, for 3 all of them. Put the largest at the bottom.
-  - Move the tower to B. Use C too. Take only the top disc and never put a larger one on a smaller one.
-  - ✅ Predict for 1, 2 and 3 discs. Start at A. Make a tally mark for each move. Record the totals.
+  - "🧑 An adult cuts out 3 discs. Colour each differently. Trace the largest 3× side by side on paper. Mark the circles A, B and C."
+  - "Write three guesses in the table. Put the smallest disc on A, next time the two smaller, then all three. Larger ones always go underneath."
+  - "Move the tower to B. In one move, carry one top disc, perhaps to C. Never larger on smaller."
+  - "✅ Tally each move under the circles. Whole tower on B? Put the total in the table, cross out the tally."
 rows: [Discs, My guess, Moves]
 variants: [1, 2, 3]
-reason: Clear the whole smaller tower before moving the bottom disc. Then rebuild the small tower on top.
-help: Draw and cut the cardboard discs, 4, 6 and 8 cm across. Point to spot C if the child gets stuck.
+reason: You can carry the bottom disc only when nothing lies on it. So the smaller tower moves twice – away and back on. Was your guess right? You free the bottom book in a pile the same way.
+help: In advance, draw and cut out cardboard discs 4, 6 and 8 cm across. If the child gets stuck, point to spot C.
 challenges:
-  - "You run the crane. Point to the discs you can lift."
-  - "How many moves did a second try save?"
-  - "Use two discs to predict for three. Tally before and after you move the biggest disc."
+  child: Put all three discs back on A and try again. By how many moves do your two tries differ?
+  teen: Put the two smaller discs back on A. Go between A and B only through C. Guess, then count the moves.
+easier: Build a tower from largest to smallest. Then move just two discs.
+next: The top disc went first. Who goes first in a queue?
 how: 🛠️ Make three spots
 why: 💡 Free the bottom disc
 test: 🧪 Count the moves

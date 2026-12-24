@@ -1,30 +1,52 @@
 title: Rozpouštění cukru
-question: 🔮 Odhadni – Rozpustí se dřív celá kostka cukru, nebo rozdrcená?
+question: 🔮 Odhadni – Závodí celá kostka cukru a rozdrcená. Která ve vodě zmizí první?
 materials:
-  - item: 🧊 6 stejných kostek cukru
+  - item: 🧊 8 stejných kostek cukru
+    detail: 2 jsou navíc
+  - item: 📄 4 tmavé papíry
+    detail: 10 × 10 cm
   - item: 💧 Voda pokojové teploty
-    detail: z jedné nádoby
-  - item: 📄 6 čistých kousků papíru
+    detail: v džbánku
 tools:
   - item: 🥛 2 stejné čiré plastové kelímky
-  - item: 🥄 Lžička, 📏 pravítko a ✏️ tužka
+  - item: 🥄 Lžička, 📏 pravítko, ✏️ tužka
   - item: 🕒 Stopky
     alternative: hodiny s vteřinovou ručičkou
 steps:
-  - 🧑 Spolu nalijte do obou kelímků 4 cm vody. 📏 Měř ode dna.
-  - 🧑 Dej dvě kostky na dva papíry. Jednu zabal. Dospělý ji rozdrtí lžičkou. Na papíry nakresli tip na pořadí 1 a 2.
-  - 🧑 Vlož celou kostku. Dospělý měří od dotyku s vodou. Míchej u stěny kolo za sekundu. Kostku nemačkej.
-  - ✅ Poslední zrnko zmizelo? Zapiš čas. Stejně změř všechen drcený cukr v druhém kelímku. Nádobí oplachuj. Zkus dvě další dvojice s čerstvou vodou.
+  - 🧑 S dospělým nalij do obou kelímků 4 cm vody. 📏 Měř ode dna.
+  - Jednu kostku zabal do papíru a rozdrť lžičkou. Druhou nech celou. Ke svému tipu polož tužku.
+  - Postav kelímek na tmavý papír. Vhoď do něj celou kostku a hned zapni stopky. Nic neochutnávej.
+  - Drž kelímek a míchej u stěny, jedno kolečko za sekundu. ✅ Zmizelo poslední zrnko? Zapiš čas. Stejně změř drcenou. Vše opláchni a zkus dvě nové dvojice v čerstvé vodě.
 rows: [Pokus, Celá (s), Drcená (s)]
 variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? Po rozdrcení se voda dostane k více zrnkům najednou. Cukr se tak může rozpustit rychleji. Proto se krystalový cukr rozpouští rychleji než kostka.
-help: Doma u stolu pomozte s vodou, drťte cukr a měřte čas. Neochutnávejte. Při rozlití zastavte a vše utřete.
+reason: Vyšel ti tip? Voda rozpouští cukr jen tam, kde se ho dotkne. K drcenému se dostane z více stran, a tak může zmizet dřív. Proto se i krystalový cukr rozpustí dřív než kostka. Najdeš ho doma?
+help: Buďte u stolu a pomozte s vodou. Dítě samo drtí, míchá a měří. Vodu s cukrem nepijte. Rozlitou hned utřete.
 challenges:
-  - Zeptej se na další tip. Ukaž, kde ještě vidíš zrnka.
-  - O kolik sekund se liší časy v prvním řádku?
-  - 🧑 Třetí dvojici začni drceným. Dej 4 cm čerstvé vody. Míchej stejně. Vyjde tvoje pořadí?
-how: 🛠️ Postav kelímky vedle sebe
+  child: O kolik sekund se lišily časy v každé dvojici?
+  teen: Další kostku rozdrť jen na velké kousky. Tipni její čas a změř ho.
+easier: Mladší pomocník hlídá dno a zavolá „teď!“, když zmizí poslední zrnko.
+next: Co udělá voda s barevným bonbonem?
+how: 🛠️ Připrav závod
 why: 💡 Pochop rozpouštění
 test: 🧪 Vyzkoušej tři dvojice
 improve: 🚀 Vylepši pokus
 gap: Výška vody v každém kelímku
+construction:
+  - [
+      "Zabal kostku",
+      "Polož kostku na papír, doprostřed horní půlky. Dolní půlku přehni nahoru přes kostku. Tři otevřené okraje zahni o 1 cm dovnitř. Je balíček zavřený ze všech stran?",
+    ]
+  - [
+      "Rozdrť ji",
+      "Polož lžičku na balíček, vypouklou stranou na kostku. Zatlač na ni dlaní. Nepovoluje? Vstaň a zatlač oběma rukama. Posuň lžičku a tlač znovu, dokud cítíš hrudky. Opatrně rozbal papír. Zbyla jen drobná zrnka?",
+    ]
+  - [
+      "Vsyp a hlídej zrnka",
+      "Prohni papír do žlábku. Vsyp všechen cukr do druhého kelímku na tmavém papíru a hned zapni stopky. Míchej stejně jako celou kostku. Dívej se shora na dno. Vidíš zrnko? Míchej dál. Nevidíš žádné? Zastav stopky.",
+    ]
+checks:
+  - ["Cukr leží vedle kelímku", "Tento pokus nepočítej. Utři stůl, nalij čerstvou vodu a vezmi kostku navíc."]
+  - [
+      "Zrnka leží v hromádce",
+      "Lžička je moc vysoko. Ponoř ji skoro ke dnu a míchej dál stejně rychle. Cukr s ní nemačkej.",
+    ]

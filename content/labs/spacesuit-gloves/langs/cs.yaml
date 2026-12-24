@@ -1,26 +1,28 @@
 title: Práce ve skafandru
-question: 🔮 Odhadni – Změní chňapka čas nakládání?
+question: 🔮 Odhadni – Za jak dlouho naložíš pět víček v chňapce?
 materials:
   - item: 🧢 5 stejných plastových víček asi 5 cm
-  - item: 📄 1 list papíru
+  - item: 📄 1 papír asi 21 × 15 cm
+    alternative: půl A4
 tools:
-  - item: 🧵 1 kuchyňská chňapka
-    alternative: zimní palčák
+  - item: 🧤 1 kuchyňská chňapka
+    alternative: tlustý palčák
   - item: 🗃️ Krabička asi 18 × 14 cm uvnitř
-  - item: 🕒 Stopky a tužka
+  - item: 🕒 Stopky, 📏 pravítko a ✏️ tužka
 steps:
-  - Obkresli víčka vedle krabičky. Zvol cílový čas pro přenos nákladu. Tipni časy.
-  - Na „teď“ přenes holou rukou víčka po jednom. 🧑 Dospělý měří čas do dopadu pátého.
-  - Před každým pokusem vrať víčka na značky. Stejnou rukou zkus chňapku, pak znovu bez ní.
-  - ✅ Zapiš časy. Spadlo víčko? Začni pokus znovu. Krabičku neposouvej.
+  - Polož papír 5 cm od krabičky. Obkresli na něj víčka s mezerami na prst. Do tabulky zapiš tři tipy.
+  - Řekni „teď“. Holou rukou přenes víčka po jednom do krabičky. 🧑 Dospělý měří do dopadu pátého. Zapiš čas.
+  - Vrať víčka na kroužky. Navlékni chňapku na stejnou ruku. Zopakuj to a zapiš čas. Klouže z ruky? Zastav.
+  - Vrať víčka a zkus to znovu holou rukou. ✅ Zapiš čas. Spadlo víčko vedle? Celý pokus zopakuj.
 rows: [Pokus, Můj tip (s), Čas (s)]
 variants: [1 · Holá ruka, 2 · Chňapka, 3 · Holá ruka]
-reason: Silná chňapka brání prstům v ohýbání a víčko skrz ni skoro necítíš, proto ho uchopíš pomaleji. Rukavice ve skafandru je nafouknutá plynem, takže se těžko ohýbá. Stejně hůř zapneš knoflík v zimní rukavici.
-help: Měřte čas. Chňapka je studená a suchá. Klouže z ruky? Zastavte.
+reason: Porovnej časy s tipy. Silná látka brání prstům v ohýbání a tlumí dotek, proto se víčko hůř chytá. Rukavici skafandru navíc nafukuje plyn, takže každé ohnutí stojí sílu. I knoflík jde v rukavici zapnout hůř.
+help: Měřte od „teď“ do dopadu pátého víčka. Chňapka je čistá, studená a suchá. Klouže z ruky? Zastavte pokus.
+easier: Začni bez stopek. Přenes tři víčka holou rukou a pak v chňapce.
+next: Rukavice brzdí. Rozlož panely jedním tahem!
 challenges:
-  - Ukaž úchop nákladu.
-  - O kolik sekund se liší časy bez chňapky?
-  - Tipni čas, začneš-li chňapkou. Přeměř.
+  child: O kolik sekund se liší oba pokusy holou rukou?
+  teen: "Změň jen pořadí: chňapka, holá ruka, chňapka. Nové tipy i časy piš pod tabulku."
 how: 🛠️ Připrav náklad
 why: 💡 Pochop úchop
 test: 🧪 Porovnej tři časy

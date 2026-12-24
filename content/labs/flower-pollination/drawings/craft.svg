@@ -1,254 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215">
-  <defs>
-    <g id="scissors" fill="none" stroke="#BC3B25" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="-2.1" cy="-2.2" r="1.6"/>
-      <circle cx="-2.1" cy="2.2" r="1.6"/>
-      <path d="M-0.7-1.6 6 2.8M-0.7 1.6 6-2.8"/>
-    </g>
-    <!-- The adult action symbol from content/guide/actions/adult.svg, 64 units wide. -->
-    <g id="adult" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <path d="M7 58Q8 37 32 37Q56 37 57 58Z" fill="#ff7c15"/>
-      <circle cx="32" cy="23" r="18" fill="#ffce91"/>
-      <path d="M14 23Q12 4 32 4Q51 4 50 22Q39 20 33 12Q26 20 14 23Z" fill="#a34e28"/>
-      <path d="M24 24V26M40 24V26M28 32Q32 36 36 32M19 56V51M45 56V51"/>
-    </g>
-    <g id="pencil">
-      <path d="M0 0 3.2-1.4V1.4Z" fill="#E8BF90" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
-      <path d="M0 0 1.1-0.48V0.48Z" fill="#153449"/>
-      <path d="M3.2-1.4H17V1.4H3.2Z" fill="#F0AB31" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
-      <path d="M17-1.4H19.5V1.4H17Z" fill="#E57D8C" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
-    </g>
-    <!-- An uncut egg-carton cup, bottom centre at the origin, 1 unit = 1 mm at 2 mm per cm. -->
-    <g id="cup">
-      <path d="M-5 -6 L-2.9 -0.4 Q0 1 2.9 -0.4 L5 -6Z" fill="#BDB5A8" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
-      <ellipse cx="0" cy="-6" rx="5" ry="2" fill="#DDD6C9" stroke="#153449" stroke-width="0.35"/>
-      <ellipse cx="0" cy="-6" rx="4.4" ry="1.6" fill="#8E877B"/>
-    </g>
-    <!-- The same cup with six petals cut into the rim. -->
-    <g id="flower">
-      <path d="M-4.4 -6 L-2.9 -0.4 Q0 1 2.9 -0.4 L4.4 -6Z" fill="#BDB5A8" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
-      <path d="M4.55 -6.00 L4.11 -5.86 L3.62 -5.74 L3.19 -5.66 L3.45 -5.50 L3.74 -5.30 L3.94 -5.09 L4.01 -4.88 L3.92 -4.68 L3.68 -4.53 L3.29 -4.43 L2.81 -4.39 L2.28 -4.42 L1.74 -4.50 L1.26 -4.62 L0.85 -4.72 L0.64 -4.55 L0.36 -4.36 L0.00 -4.18 L-0.43 -4.05 L-0.89 -3.98 L-1.35 -3.99 L-1.75 -4.07 L-2.07 -4.22 L-2.28 -4.42 L-2.37 -4.65 L-2.36 -4.87 L-2.33 -5.07 L-2.82 -5.06 L-3.38 -5.05 L-3.94 -5.09 L-4.44 -5.17 L-4.81 -5.30 L-5.02 -5.46 L-5.04 -5.64 L-4.88 -5.83 L-4.55 -6.00 L-4.11 -6.14 L-3.62 -6.26 L-3.19 -6.34 L-3.45 -6.50 L-3.74 -6.70 L-3.94 -6.91 L-4.01 -7.12 L-3.92 -7.32 L-3.68 -7.47 L-3.29 -7.57 L-2.81 -7.61 L-2.28 -7.58 L-1.74 -7.50 L-1.26 -7.38 L-0.85 -7.28 L-0.64 -7.45 L-0.36 -7.64 L-0.00 -7.82 L0.43 -7.95 L0.89 -8.02 L1.35 -8.01 L1.75 -7.93 L2.07 -7.78 L2.28 -7.58 L2.37 -7.35 L2.36 -7.13 L2.33 -6.93 L2.82 -6.94 L3.38 -6.95 L3.94 -6.91 L4.44 -6.83 L4.81 -6.70 L5.02 -6.54 L5.04 -6.36 L4.88 -6.17Z" fill="#DDD6C9" stroke="#153449" stroke-width="0.35" stroke-linejoin="round"/>
-      <ellipse cx="0" cy="-6" rx="3.1" ry="1.25" fill="#8E877B"/>
-    </g>
-    <!-- The finished flower with a white disc lying on its bottom. -->
-    <g id="flower-disc">
-      <use href="#flower"/>
-      <ellipse cx="0" cy="-5.8" rx="2" ry="0.75" fill="#FFFFFF" stroke="#153449" stroke-width="0.25"/>
-    </g>
-  </defs>
-  <!-- Full-size white discs, one row of four for each trial. Cut them out and lay one in each cup. -->
-  <circle cx="14" cy="13" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="40" cy="13" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="66" cy="13" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="92" cy="13" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="14" cy="37" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="40" cy="37" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="66" cy="37" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="92" cy="37" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="14" cy="61" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="40" cy="61" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="66" cy="61" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <circle cx="92" cy="61" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.7"/>
-  <use href="#scissors" transform="translate(104 6) rotate(155)"/>
-  <use href="#adult" transform="translate(102.5 10) scale(0.15)"/>
-  <path d="M4 76 L24 76" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M4 74.5 L4 77.5" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M24 74.5 L24 77.5" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <text x="32" y="77.7" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#1C62A4">2 cm</text>
-  <!-- Calibration square. -->
-  <rect id="calibration-square" x="114" y="8" width="50" height="50" fill="none" stroke="#153449" stroke-width="0.6"/>
-  <text x="139" y="34.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5" text-anchor="middle" fill="#153449">5 × 5 cm</text>
-  <!-- Turn the empty shoe box open side down. -->
-  <path d="M108 64L113 60H133L128 64Z" fill="#916D4C" stroke="#153449" stroke-width="0.45"/>
-  <path d="M108 64H128L133 60V67L128 71H108ZM128 64V71" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
-  <path d="M134 66Q139 58 144 66" fill="none" stroke="#1C62A4" stroke-width="0.8"/>
-  <path d="M145 68L141.5 65.5L145 64Z" fill="#1C62A4"/>
-  <path d="M146 64L151 60H166L161 64Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.45"/>
-  <path d="M146 64H161L166 60V67L161 71H146ZM161 64V71" fill="#C9A57A" stroke="#153449" stroke-width="0.45"/>
-  <text x="137" y="78" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">30 × 18 × 10 cm</text>
-  <!-- Step 1: an adult cuts four cups out of the egg carton. -->
-  <rect x="0.6" y="84" width="55.5" height="63" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
-  <circle cx="7.5" cy="90.9" r="4.3" fill="#153449"/>
-  <text x="7.5" y="92.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">1</text>
-  <rect x="5.6" y="99" width="45" height="19" rx="2" fill="#BDB5A8" stroke="#153449" stroke-width="0.45"/>
-  <circle cx="10.1" cy="104" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="10.1" cy="104" r="4.3" fill="none" stroke="#BC3B25" stroke-width="0.6"/>
-  <circle cx="19.1" cy="104" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="19.1" cy="104" r="4.3" fill="none" stroke="#BC3B25" stroke-width="0.6"/>
-  <circle cx="28.1" cy="104" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="28.1" cy="104" r="4.3" fill="none" stroke="#BC3B25" stroke-width="0.6"/>
-  <circle cx="37.1" cy="104" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="37.1" cy="104" r="4.3" fill="none" stroke="#BC3B25" stroke-width="0.6"/>
-  <circle cx="46.1" cy="104" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="10.1" cy="113" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="19.1" cy="113" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="28.1" cy="113" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="37.1" cy="113" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="46.1" cy="113" r="3.5" fill="#8E877B" stroke="#153449" stroke-width="0.35"/>
-  <use href="#scissors" transform="translate(46.6 97) rotate(180)"/>
-  <use href="#adult" transform="translate(36 86) scale(0.14)"/>
-  <path d="M22.6 121 L22.60 126.40" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
-  <path d="M0 0 L-2.2 1.21 L-2.2 -1.21Z" fill="#1C62A4" transform="translate(22.6 128) rotate(90.0)"/>
-  <use href="#cup" transform="translate(22.6 142) scale(1.3)"/>
-  <text x="34.6" y="139" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">4×</text>
-  <!-- Step 2: cut six short notches into the rim of each cup to make petals. -->
-  <rect x="57.3" y="84" width="55.5" height="63" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
-  <circle cx="64.2" cy="90.9" r="4.3" fill="#153449"/>
-  <text x="64.2" y="92.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">2</text>
-  <ellipse cx="85" cy="106" rx="11" ry="9" fill="#DDD6C9" stroke="#153449" stroke-width="0.5"/>
-  <ellipse cx="85" cy="106" rx="7" ry="5" fill="#8E877B"/>
-  <path d="M96 106H92 M90.5 98.2L88.5 101.6 M79.5 98.2L81.5 101.6 M74 106H78 M79.5 113.8L81.5 110.4 M90.5 113.8L88.5 110.4" stroke="#BC3B25" stroke-width="0.8"/>
-  <use href="#cup" transform="translate(77.3 138) scale(2)"/>
-  <path d="M83.3422 128.758 L83.0208 132.758" fill="none" stroke="#BC3B25" stroke-width="0.7" stroke-linecap="round"/>
-  <path d="M77.3 129.6 L77.3 133.6" fill="none" stroke="#BC3B25" stroke-width="0.7" stroke-linecap="round"/>
-  <path d="M71.2578 128.758 L71.5792 132.758" fill="none" stroke="#BC3B25" stroke-width="0.7" stroke-linecap="round"/>
-  <use href="#scissors" transform="translate(84.3 136) rotate(-90)"/>
-  <use href="#adult" transform="translate(88 134) scale(0.14)"/>
-  <path d="M63.8 129.6 L63.8 133.6" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M62.3 129.6 L65.3 129.6" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M62.3 133.6 L65.3 133.6" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <text x="59.8" y="142.5" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#1C62A4">1 cm</text>
-  <text x="104" y="108" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">6×</text>
-  <path d="M88.8 128 L92.20 128.00" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
-  <path d="M0 0 L-2.2 1.21 L-2.2 -1.21Z" fill="#1C62A4" transform="translate(93.8 128) rotate(0.0)"/>
-  <use href="#flower" transform="translate(103.3 138) scale(1.7)"/>
-  <!-- Step 3: tape the cup bottom onto the end of a straw with two crossed strips. -->
-  <rect x="114" y="84" width="55.5" height="63" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
-  <circle cx="120.9" cy="90.9" r="4.3" fill="#153449"/>
-  <text x="120.9" y="92.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">3</text>
-  <g transform="translate(-17 7)">
-    <rect x="137.3" y="97" width="1.4" height="41" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-    <rect x="134.8" y="96.7" width="6.4" height="0.9" fill="#F6D44C" stroke="#153449" stroke-width="0.25"/>
-    <rect x="136" y="97" width="4" height="3.4" fill="#F6D44C" stroke="#153449" stroke-width="0.3"/>
-    <use href="#flower" transform="translate(138 97) scale(1.1)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ten flowers for an egg carton</title>
+  <path d="M20.9 17.3C13.4 6.1 21.7 1.8 28.0 2.0C34.3 1.8 42.6 6.1 35.1 17.3C43.3 6.6 50.0 13.2 51.8 19.3C53.9 25.2 52.4 34.5 39.4 30.7C52.1 35.3 47.9 43.7 42.7 47.2C37.7 51.1 28.4 52.5 28.0 39.0C27.6 52.5 18.3 51.1 13.3 47.2C8.1 43.7 3.9 35.3 16.6 30.7C3.6 34.5 2.1 25.2 4.2 19.3C6.0 13.2 12.7 6.6 20.9 17.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M20.9 17.3L22.6 17.3M24.0 17.3L25.8 17.3M27.1 17.3L28.8 17.3M30.2 17.3L31.9 17.3M33.3 17.3L35.0 17.3M35.0 17.3L35.6 18.9M36.0 20.2L36.5 21.9M37.0 23.2L37.5 24.8M37.9 26.1L38.5 27.8M38.9 29.1L39.4 30.7M39.4 30.7L38.0 31.7M36.9 32.5L35.5 33.5M34.4 34.4L33.0 35.4M31.9 36.2L30.5 37.2M29.4 38.0L28.0 39.0M28.0 39.0L26.6 38.0M25.5 37.2L24.1 36.2M23.0 35.4L21.6 34.4M20.5 33.5L19.1 32.5M18.0 31.7L16.6 30.7M16.6 30.7L17.1 29.1M17.5 27.8L18.1 26.1M18.5 24.8L19.0 23.2M19.5 21.9L20.0 20.2M20.4 18.9L20.9 17.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="28" cy="27" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M77.9 17.3C70.4 6.1 78.7 1.8 85.0 2.0C91.3 1.8 99.6 6.1 92.1 17.3C100.3 6.6 107.0 13.2 108.8 19.3C110.9 25.2 109.4 34.5 96.4 30.7C109.1 35.3 104.9 43.7 99.7 47.2C94.7 51.1 85.4 52.5 85.0 39.0C84.6 52.5 75.3 51.1 70.3 47.2C65.1 43.7 60.9 35.3 73.6 30.7C60.6 34.5 59.1 25.2 61.2 19.3C63.0 13.2 69.7 6.6 77.9 17.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M78.0 17.3L79.7 17.3M81.0 17.3L82.8 17.3M84.2 17.3L85.8 17.3M87.2 17.3L89.0 17.3M90.3 17.3L92.0 17.3M92.0 17.3L92.6 18.9M93.0 20.2L93.5 21.9M94.0 23.2L94.5 24.8M94.9 26.1L95.5 27.8M95.9 29.1L96.4 30.7M96.4 30.7L95.0 31.7M93.9 32.5L92.5 33.5M91.4 34.4L90.0 35.4M88.9 36.2L87.5 37.2M86.4 38.0L85.0 39.0M85.0 39.0L83.6 38.0M82.5 37.2L81.1 36.2M80.0 35.4L78.6 34.4M77.5 33.5L76.1 32.5M75.0 31.7L73.6 30.7M73.6 30.7L74.1 29.1M74.5 27.8L75.1 26.1M75.5 24.8L76.0 23.2M76.5 21.9L77.0 20.2M77.4 18.9L78.0 17.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="85" cy="27" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M134.9 17.3C127.4 6.1 135.7 1.8 142.0 2.0C148.3 1.8 156.6 6.1 149.1 17.3C157.3 6.6 164.0 13.2 165.8 19.3C167.9 25.2 166.4 34.5 153.4 30.7C166.1 35.3 161.9 43.7 156.7 47.2C151.7 51.1 142.4 52.5 142.0 39.0C141.6 52.5 132.3 51.1 127.3 47.2C122.1 43.7 117.9 35.3 130.6 30.7C117.6 34.5 116.1 25.2 118.2 19.3C120.0 13.2 126.7 6.6 134.9 17.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M134.9 17.3L136.7 17.3M138.0 17.3L139.8 17.3M141.2 17.3L142.8 17.3M144.2 17.3L146.0 17.3M147.3 17.3L149.1 17.3M149.1 17.3L149.6 18.9M150.0 20.2L150.5 21.9M151.0 23.2L151.5 24.8M151.9 26.1L152.5 27.8M152.9 29.1L153.4 30.7M153.4 30.7L152.0 31.7M150.9 32.5L149.5 33.5M148.4 34.4L147.0 35.4M145.9 36.2L144.5 37.2M143.4 38.0L142.0 39.0M142.0 39.0L140.6 38.0M139.5 37.2L138.1 36.2M137.0 35.4L135.6 34.4M134.5 33.5L133.1 32.5M132.0 31.7L130.6 30.7M130.6 30.7L131.1 29.1M131.5 27.8L132.1 26.1M132.5 24.8L133.0 23.2M133.5 21.9L134.0 20.2M134.4 18.9L134.9 17.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="142" cy="27" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M20.9 71.3C13.4 60.1 21.7 55.8 28.0 56.0C34.3 55.8 42.6 60.1 35.1 71.3C43.3 60.6 50.0 67.2 51.8 73.3C53.9 79.2 52.4 88.5 39.4 84.7C52.1 89.3 47.9 97.7 42.7 101.2C37.7 105.1 28.4 106.5 28.0 93.0C27.6 106.5 18.3 105.1 13.3 101.2C8.1 97.7 3.9 89.3 16.6 84.7C3.6 88.5 2.1 79.2 4.2 73.3C6.0 67.2 12.7 60.6 20.9 71.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M20.9 71.3L22.6 71.3M24.0 71.3L25.8 71.3M27.1 71.3L28.8 71.3M30.2 71.3L31.9 71.3M33.3 71.3L35.0 71.3M35.0 71.3L35.6 72.9M36.0 74.2L36.5 75.9M37.0 77.2L37.5 78.8M37.9 80.1L38.5 81.8M38.9 83.1L39.4 84.7M39.4 84.7L38.0 85.7M36.9 86.5L35.5 87.5M34.4 88.4L33.0 89.4M31.9 90.2L30.5 91.2M29.4 92.0L28.0 93.0M28.0 93.0L26.6 92.0M25.5 91.2L24.1 90.2M23.0 89.4L21.6 88.4M20.5 87.5L19.1 86.5M18.0 85.7L16.6 84.7M16.6 84.7L17.1 83.1M17.5 81.8L18.1 80.1M18.5 78.8L19.0 77.2M19.5 75.9L20.0 74.2M20.4 72.9L20.9 71.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="28" cy="81" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M77.9 71.3C70.4 60.1 78.7 55.8 85.0 56.0C91.3 55.8 99.6 60.1 92.1 71.3C100.3 60.6 107.0 67.2 108.8 73.3C110.9 79.2 109.4 88.5 96.4 84.7C109.1 89.3 104.9 97.7 99.7 101.2C94.7 105.1 85.4 106.5 85.0 93.0C84.6 106.5 75.3 105.1 70.3 101.2C65.1 97.7 60.9 89.3 73.6 84.7C60.6 88.5 59.1 79.2 61.2 73.3C63.0 67.2 69.7 60.6 77.9 71.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M78.0 71.3L79.7 71.3M81.0 71.3L82.8 71.3M84.2 71.3L85.8 71.3M87.2 71.3L89.0 71.3M90.3 71.3L92.0 71.3M92.0 71.3L92.6 72.9M93.0 74.2L93.5 75.9M94.0 77.2L94.5 78.8M94.9 80.1L95.5 81.8M95.9 83.1L96.4 84.7M96.4 84.7L95.0 85.7M93.9 86.5L92.5 87.5M91.4 88.4L90.0 89.4M88.9 90.2L87.5 91.2M86.4 92.0L85.0 93.0M85.0 93.0L83.6 92.0M82.5 91.2L81.1 90.2M80.0 89.4L78.6 88.4M77.5 87.5L76.1 86.5M75.0 85.7L73.6 84.7M73.6 84.7L74.1 83.1M74.5 81.8L75.1 80.1M75.5 78.8L76.0 77.2M76.5 75.9L77.0 74.2M77.4 72.9L78.0 71.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="85" cy="81" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M134.9 71.3C127.4 60.1 135.7 55.8 142.0 56.0C148.3 55.8 156.6 60.1 149.1 71.3C157.3 60.6 164.0 67.2 165.8 73.3C167.9 79.2 166.4 88.5 153.4 84.7C166.1 89.3 161.9 97.7 156.7 101.2C151.7 105.1 142.4 106.5 142.0 93.0C141.6 106.5 132.3 105.1 127.3 101.2C122.1 97.7 117.9 89.3 130.6 84.7C117.6 88.5 116.1 79.2 118.2 73.3C120.0 67.2 126.7 60.6 134.9 71.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M134.9 71.3L136.7 71.3M138.0 71.3L139.8 71.3M141.2 71.3L142.8 71.3M144.2 71.3L146.0 71.3M147.3 71.3L149.1 71.3M149.1 71.3L149.6 72.9M150.0 74.2L150.5 75.9M151.0 77.2L151.5 78.8M151.9 80.1L152.5 81.8M152.9 83.1L153.4 84.7M153.4 84.7L152.0 85.7M150.9 86.5L149.5 87.5M148.4 88.4L147.0 89.4M145.9 90.2L144.5 91.2M143.4 92.0L142.0 93.0M142.0 93.0L140.6 92.0M139.5 91.2L138.1 90.2M137.0 89.4L135.6 88.4M134.5 87.5L133.1 86.5M132.0 85.7L130.6 84.7M130.6 84.7L131.1 83.1M131.5 81.8L132.1 80.1M132.5 78.8L133.0 77.2M133.5 75.9L134.0 74.2M134.4 72.9L134.9 71.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="142" cy="81" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M20.9 125.3C13.4 114.1 21.7 109.8 28.0 110.0C34.3 109.8 42.6 114.1 35.1 125.3C43.3 114.6 50.0 121.2 51.8 127.3C53.9 133.2 52.4 142.5 39.4 138.7C52.1 143.3 47.9 151.7 42.7 155.2C37.7 159.1 28.4 160.5 28.0 147.0C27.6 160.5 18.3 159.1 13.3 155.2C8.1 151.7 3.9 143.3 16.6 138.7C3.6 142.5 2.1 133.2 4.2 127.3C6.0 121.2 12.7 114.6 20.9 125.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M20.9 125.3L22.6 125.3M24.0 125.3L25.8 125.3M27.1 125.3L28.8 125.3M30.2 125.3L31.9 125.3M33.3 125.3L35.0 125.3M35.0 125.3L35.6 126.9M36.0 128.2L36.5 129.9M37.0 131.2L37.5 132.8M37.9 134.1L38.5 135.8M38.9 137.1L39.4 138.7M39.4 138.7L38.0 139.7M36.9 140.5L35.5 141.5M34.4 142.4L33.0 143.4M31.9 144.2L30.5 145.2M29.4 146.0L28.0 147.0M28.0 147.0L26.6 146.0M25.5 145.2L24.1 144.2M23.0 143.4L21.6 142.4M20.5 141.5L19.1 140.5M18.0 139.7L16.6 138.7M16.6 138.7L17.1 137.1M17.5 135.8L18.1 134.1M18.5 132.8L19.0 131.2M19.5 129.9L20.0 128.2M20.4 126.9L20.9 125.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="28" cy="135" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M77.9 125.3C70.4 114.1 78.7 109.8 85.0 110.0C91.3 109.8 99.6 114.1 92.1 125.3C100.3 114.6 107.0 121.2 108.8 127.3C110.9 133.2 109.4 142.5 96.4 138.7C109.1 143.3 104.9 151.7 99.7 155.2C94.7 159.1 85.4 160.5 85.0 147.0C84.6 160.5 75.3 159.1 70.3 155.2C65.1 151.7 60.9 143.3 73.6 138.7C60.6 142.5 59.1 133.2 61.2 127.3C63.0 121.2 69.7 114.6 77.9 125.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M78.0 125.3L79.7 125.3M81.0 125.3L82.8 125.3M84.2 125.3L85.8 125.3M87.2 125.3L89.0 125.3M90.3 125.3L92.0 125.3M92.0 125.3L92.6 126.9M93.0 128.2L93.5 129.9M94.0 131.2L94.5 132.8M94.9 134.1L95.5 135.8M95.9 137.1L96.4 138.7M96.4 138.7L95.0 139.7M93.9 140.5L92.5 141.5M91.4 142.4L90.0 143.4M88.9 144.2L87.5 145.2M86.4 146.0L85.0 147.0M85.0 147.0L83.6 146.0M82.5 145.2L81.1 144.2M80.0 143.4L78.6 142.4M77.5 141.5L76.1 140.5M75.0 139.7L73.6 138.7M73.6 138.7L74.1 137.1M74.5 135.8L75.1 134.1M75.5 132.8L76.0 131.2M76.5 129.9L77.0 128.2M77.4 126.9L78.0 125.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="85" cy="135" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M134.9 125.3C127.4 114.1 135.7 109.8 142.0 110.0C148.3 109.8 156.6 114.1 149.1 125.3C157.3 114.6 164.0 121.2 165.8 127.3C167.9 133.2 166.4 142.5 153.4 138.7C166.1 143.3 161.9 151.7 156.7 155.2C151.7 159.1 142.4 160.5 142.0 147.0C141.6 160.5 132.3 159.1 127.3 155.2C122.1 151.7 117.9 143.3 130.6 138.7C117.6 142.5 116.1 133.2 118.2 127.3C120.0 121.2 126.7 114.6 134.9 125.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M134.9 125.3L136.7 125.3M138.0 125.3L139.8 125.3M141.2 125.3L142.8 125.3M144.2 125.3L146.0 125.3M147.3 125.3L149.1 125.3M149.1 125.3L149.6 126.9M150.0 128.2L150.5 129.9M151.0 131.2L151.5 132.8M151.9 134.1L152.5 135.8M152.9 137.1L153.4 138.7M153.4 138.7L152.0 139.7M150.9 140.5L149.5 141.5M148.4 142.4L147.0 143.4M145.9 144.2L144.5 145.2M143.4 146.0L142.0 147.0M142.0 147.0L140.6 146.0M139.5 145.2L138.1 144.2M137.0 143.4L135.6 142.4M134.5 141.5L133.1 140.5M132.0 139.7L130.6 138.7M130.6 138.7L131.1 137.1M131.5 135.8L132.1 134.1M132.5 132.8L133.0 131.2M133.5 129.9L134.0 128.2M134.4 126.9L134.9 125.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="142" cy="135" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <path d="M20.9 179.3C13.4 168.1 21.7 163.8 28.0 164.0C34.3 163.8 42.6 168.1 35.1 179.3C43.3 168.6 50.0 175.2 51.8 181.3C53.9 187.2 52.4 196.5 39.4 192.7C52.1 197.3 47.9 205.7 42.7 209.2C37.7 213.1 28.4 214.5 28.0 201.0C27.6 214.5 18.3 213.1 13.3 209.2C8.1 205.7 3.9 197.3 16.6 192.7C3.6 196.5 2.1 187.2 4.2 181.3C6.0 175.2 12.7 168.6 20.9 179.3Z" fill="#FFFFFF" stroke="#67438C" stroke-width="0.6"/>
+  <path d="M20.9 179.3L22.6 179.3M24.0 179.3L25.8 179.3M27.1 179.3L28.8 179.3M30.2 179.3L31.9 179.3M33.3 179.3L35.0 179.3M35.0 179.3L35.6 180.9M36.0 182.2L36.5 183.9M37.0 185.2L37.5 186.8M37.9 188.1L38.5 189.8M38.9 191.1L39.4 192.7M39.4 192.7L38.0 193.7M36.9 194.5L35.5 195.5M34.4 196.4L33.0 197.4M31.9 198.2L30.5 199.2M29.4 200.0L28.0 201.0M28.0 201.0L26.6 200.0M25.5 199.2L24.1 198.2M23.0 197.4L21.6 196.4M20.5 195.5L19.1 194.5M18.0 193.7L16.6 192.7M16.6 192.7L17.1 191.1M17.5 189.8L18.1 188.1M18.5 186.8L19.0 185.2M19.5 183.9L20.0 182.2M20.4 180.9L20.9 179.3" fill="none" stroke="#4A6273" stroke-width="0.5" stroke-linecap="butt"/>
+  <circle cx="28" cy="189" r="5" fill="#FFFFFF" stroke="#67438C" stroke-width="0.5"/>
+  <rect x="58" y="163.5" width="53" height="51" rx="2" fill="#EFF6F9"/>
+  <g data-symbol="supplies/egg-carton" transform="translate(85 198) scale(0.55 0.55)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M9 31L11 11Q11.4 7 15.5 7H48.5Q52.6 7 53 11L55 31Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M15 29L16.5 14Q16.7 12 19 12H45Q47.3 12 47.5 14L49 29Z" fill="#D3A066"/>
+<path d="M6 44H58L56 55Q55.4 58 52 58H46Q42.5 58 41 54.5Q39.5 58 36 58H28Q24.5 58 23 54.5Q21.5 58 18 58H12Q8.6 58 8 55Z" fill="#E9BE85"/>
+<path d="M41 44H58L56 55Q55.4 58 52 58H46Q42.5 58 41 54.5Z" fill="#D3A066"/>
+<path d="M6 44H58L56 55Q55.4 58 52 58H46Q42.5 58 41 54.5Q39.5 58 36 58H28Q24.5 58 23 54.5Q21.5 58 18 58H12Q8.6 58 8 55Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M9 29H55L60 42.5Q60.5 46 57 46H7Q3.5 46 4 42.5Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="18" cy="33" rx="5.5" ry="2.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+<ellipse cx="32" cy="33" rx="5.5" ry="2.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+<ellipse cx="46" cy="33" rx="5.5" ry="2.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+<ellipse cx="15" cy="40.5" rx="7" ry="3.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+<ellipse cx="32" cy="40.5" rx="7" ry="3.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+<ellipse cx="49" cy="40.5" rx="7" ry="3.2" fill="#A8683C" stroke="#8F4A26" stroke-width="1.2"/>
+</g>
+</g>
+<!-- end supplies/egg-carton -->
   </g>
-  <text x="131" y="96" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">4×</text>
-  <circle cx="152" cy="107" r="7" fill="#BDB5A8" stroke="#153449" stroke-width="0.5"/>
-  <path d="M140 104H164V110H140Z" fill="#F6D44C" stroke="#153449" stroke-width="0.4"/>
-  <path d="M149 95H155V119H149Z" fill="#F6D44C" stroke="#153449" stroke-width="0.4"/>
-  <circle cx="152" cy="107" r="1.6" fill="#4F9A55" stroke="#153449" stroke-width="0.4"/>
-  <text x="152" y="92" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">2× 6 cm</text>
-  <path d="M116 104V145M115 104H117M115 145H117" stroke="#1C62A4" stroke-width="0.45"/>
-  <!-- Follow the crossed tape from below to the folds beside the straw. -->
-  <g fill="none" stroke="#1C62A4" stroke-width="0.45">
-    <circle cx="121" cy="105" r="4.5" stroke="white" stroke-width="1.5"/>
-    <circle cx="121" cy="105" r="4.5"/>
-    <path d="M125 103L144 115M123 109L130 129"/>
-    <circle cx="138" cy="123" r="10" fill="white"/>
+  <path d="M81 180C77 177 74 172 74 168Q78 167 80.5 173Q82 166 85 166Q88 166 89.5 173Q92 167 96 168C96 172 93 177 89 180Z" fill="#F1E8F7" stroke="#67438C" stroke-width="0.7"/>
+  <path d="M85 182L85 196M86.69 193.5L85 196L83.31 193.5" fill="none" stroke="#066E69" stroke-width="1.2"/>
+  <g data-role="dimension">
+    <path d="M117 164H167V214H117Z" fill="none" stroke="#153449" stroke-width="0.7"/>
+    <text data-role="measure" x="142" y="191" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 × 5 cm</text>
   </g>
-  <g stroke="#153449" stroke-width="0.35" stroke-linejoin="round">
-    <path d="M131 117Q138 119 145 117L144 121H132Z" fill="#BDB5A8"/>
-    <path d="M136.6 121H139.4V131Q139 130 138 131T136.6 131Z" fill="#4F9A55"/>
-    <path d="M132 121H137V128H136V122H132ZM144 121H139V128H140V122H144Z" fill="#F6D44C"/>
-  </g>
-  <path d="M129 125H133V124L135 125.5L133 127V126H129ZM147 125H143V124L141 125.5L143 127V126H147Z" fill="#1C62A4"/>
-  <path d="M155 132H166V136H155Z" fill="#F6D44C" stroke="#153449" stroke-width="0.35"/>
-  <circle cx="158" cy="132" r="4" fill="#F6D44C" stroke="#153449" stroke-width="0.4"/>
-  <circle cx="158" cy="132" r="2" fill="#FFFFFF" stroke="#153449" stroke-width="0.35"/>
-  <text x="136" y="138" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">21 cm</text>
-  <text x="149" y="144" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">Ø 6 mm</text>
-  <!-- Step 4: an adult pokes four holes 6 cm apart into an upturned shoe box. Push each straw down to the table. -->
-  <rect x="0.6" y="151" width="55.5" height="63" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
-  <circle cx="7.5" cy="157.9" r="4.3" fill="#153449"/>
-  <text x="7.5" y="159.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">4</text>
-  <path d="M4.6 195 L8.6 188 L53.6 188 L49.6 195Z" fill="#E3C9A2" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
-  <rect x="4.6" y="195" width="45" height="15" fill="#EDDCC5" stroke="#153449" stroke-width="0.45"/>
-  <ellipse cx="15.6" cy="191.5" rx="0.9" ry="0.5" fill="#153449"/>
-  <rect x="15.15" y="191.5" width="0.9" height="18.5" fill="#4F9A55" stroke="#153449" stroke-width="0.35" opacity="0.75"/>
-  <rect x="15.15" y="175" width="0.9" height="16.5" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <use href="#flower" transform="translate(15.6 175) scale(0.75)"/>
-  <ellipse cx="24.6" cy="191.5" rx="0.9" ry="0.5" fill="#153449"/>
-  <rect x="24.15" y="191.5" width="0.9" height="18.5" fill="#4F9A55" stroke="#153449" stroke-width="0.35" opacity="0.75"/>
-  <rect x="24.15" y="175" width="0.9" height="16.5" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <use href="#flower" transform="translate(24.6 175) scale(0.75)"/>
-  <ellipse cx="33.6" cy="191.5" rx="0.9" ry="0.5" fill="#153449"/>
-  <rect x="33.15" y="191.5" width="0.9" height="18.5" fill="#4F9A55" stroke="#153449" stroke-width="0.35" opacity="0.75"/>
-  <rect x="33.15" y="175" width="0.9" height="16.5" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M2 210H54" stroke="#153449" stroke-width="0.9"/>
-  <use href="#flower" transform="translate(33.6 175) scale(0.75)"/>
-  <ellipse cx="42.6" cy="191.5" rx="0.9" ry="0.5" fill="#153449"/>
-  <ellipse cx="19" cy="158" rx="2.2" ry="1.1" fill="#153449"/>
-  <text x="35" y="159.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">Ø 6 mm</text>
-  <use href="#pencil" transform="translate(42.6 191.2) rotate(-60)"/>
-  <use href="#adult" transform="translate(41 164) scale(0.13)"/>
-  <path d="M24.6 167 L33.6 167" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M24.6 165.5 L24.6 168.5" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <path d="M33.6 165.5 L33.6 168.5" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
-  <text x="29.1" y="164.8" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">6 cm</text>
-  <path d="M10.6 176 L10.60 182.40" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
-  <path d="M0 0 L-2.2 1.21 L-2.2 -1.21Z" fill="#1C62A4" transform="translate(10.6 184) rotate(90.0)"/>
-  <!-- Step 5: lay a white disc in each cup. With an adult, put one yellow drop on the first disc. -->
-  <rect x="57.3" y="151" width="55.5" height="63" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
-  <circle cx="64.2" cy="157.9" r="4.3" fill="#153449"/>
-  <text x="64.2" y="159.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">5</text>
-  <rect x="66.8" y="193" width="1" height="17" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M65.9 209.5 q0.7 -0.9 1.4 0 t1.4 0" fill="none" stroke="#153449" stroke-width="0.35" stroke-linecap="round"/>
-  <use href="#flower-disc" transform="translate(67.3 193)"/>
-  <rect x="78.8" y="193" width="1" height="17" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M77.9 209.5 q0.7 -0.9 1.4 0 t1.4 0" fill="none" stroke="#153449" stroke-width="0.35" stroke-linecap="round"/>
-  <use href="#flower-disc" transform="translate(79.3 193)"/>
-  <rect x="90.8" y="193" width="1" height="17" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M89.9 209.5 q0.7 -0.9 1.4 0 t1.4 0" fill="none" stroke="#153449" stroke-width="0.35" stroke-linecap="round"/>
-  <use href="#flower-disc" transform="translate(91.3 193)"/>
-  <rect x="102.8" y="193" width="1" height="17" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M101.9 209.5 q0.7 -0.9 1.4 0 t1.4 0" fill="none" stroke="#153449" stroke-width="0.35" stroke-linecap="round"/>
-  <use href="#flower" transform="translate(103.3 193)"/>
-  <ellipse cx="67.3" cy="187.2" rx="1.1" ry="0.45" fill="#EDB819"/>
-  <path d="M63 166Q63 164 65 164H69.6Q71.6 164 71.6 166V174L69 177H65.6L63 174Z" fill="#F5B731" stroke="#153449" stroke-width="0.45"/>
-  <path d="M65 171C62 167 69 164 70 169Q71 172 68 171Q68 174 65 171Z" fill="white" stroke="#153449" stroke-width="0.3"/>
-  <circle cx="65.5" cy="169.5" r="0.7" fill="#BC3B25"/>
-  <circle cx="67" cy="168" r="0.7" fill="#1C62A4"/>
-  <circle cx="68.8" cy="169" r="0.7" fill="#4F9A55"/>
-  <rect x="65.5" y="177" width="3.6" height="2" fill="#FFFFFF" stroke="#153449" stroke-width="0.4"/>
-  <path d="M67.3 180Q64 184.8 67.3 185Q70.6 184.8 67.3 180Z" fill="#EDB819" stroke="#153449" stroke-width="0.35"/>
-  <text x="77" y="182" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">1×</text>
-  <use href="#adult" transform="translate(73 166) scale(0.14)"/>
-  <ellipse cx="103.3" cy="173" rx="2" ry="0.75" fill="#FFFFFF" stroke="#153449" stroke-width="0.3"/>
-  <path d="M103.3 175 L103.30 180.90" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linecap="round"/>
-  <path d="M0 0 L-2.2 1.21 L-2.2 -1.21Z" fill="#1C62A4" transform="translate(103.3 182.5) rotate(90.0)"/>
-  <text x="99.8" y="181" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="end" fill="#153449">4×</text>
-  <!-- Step 6: dip a clean cotton-bud end once in the first flower, then tap each next centre once. Count the marked discs. -->
-  <rect x="114" y="151" width="55.5" height="63" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
-  <circle cx="120.9" cy="157.9" r="4.3" fill="#153449"/>
-  <text x="120.9" y="159.6" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.7" text-anchor="middle" fill="#FFFFFF">6</text>
-  <rect x="123.5" y="197" width="1" height="2" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M122.6 199 q0.7 -0.9 1.4 0 t1.4 0" fill="none" stroke="#153449" stroke-width="0.35" stroke-linecap="round"/>
-  <use href="#flower-disc" transform="translate(124 197)"/>
-  <rect x="135.5" y="197" width="1" height="2" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M134.6 199 q0.7 -0.9 1.4 0 t1.4 0" fill="none" stroke="#153449" stroke-width="0.35" stroke-linecap="round"/>
-  <use href="#flower-disc" transform="translate(136 197)"/>
-  <rect x="147.5" y="197" width="1" height="2" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M146.6 199 q0.7 -0.9 1.4 0 t1.4 0" fill="none" stroke="#153449" stroke-width="0.35" stroke-linecap="round"/>
-  <use href="#flower-disc" transform="translate(148 197)"/>
-  <rect x="159.5" y="197" width="1" height="2" fill="#4F9A55" stroke="#153449" stroke-width="0.35"/>
-  <path d="M158.6 199 q0.7 -0.9 1.4 0 t1.4 0" fill="none" stroke="#153449" stroke-width="0.35" stroke-linecap="round"/>
-  <use href="#flower-disc" transform="translate(160 197)"/>
-  <ellipse cx="124" cy="191.2" rx="1.1" ry="0.45" fill="#EDB819"/>
-  <g id="bud">
-  <rect x="123.65" y="174.6" width="0.7" height="15" fill="#FFFFFF" stroke="#153449" stroke-width="0.3"/>
-  <ellipse cx="124" cy="174.6" rx="1.1" ry="1.5" fill="#FFFFFF" stroke="#153449" stroke-width="0.3"/>
-  <ellipse cx="124" cy="189.6" rx="1.1" ry="1.5" fill="#EDB819" stroke="#153449" stroke-width="0.3"/>
-  </g>
-  <g opacity="0.65">
-    <use href="#bud" x="12"/>
-    <use href="#bud" x="24"/>
-    <use href="#bud" x="36"/>
-  </g>
-  <circle cx="142" cy="165" r="6" fill="#FFFFFF" stroke="#153449" stroke-width="0.5"/>
-  <path transform="translate(0 -4)" d="M139 168Q139 165 143 166Q146 167 144 171Q140 174 139 168Z" fill="#EDB819" stroke="#986A13" stroke-width="0.3"/>
-  <text x="152" y="167" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">×</text>
-  <text x="119" y="181" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">1×</text>
-  <text x="131" y="181" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">1×</text>
-  <text x="143" y="181" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">1×</text>
-  <text x="155" y="181" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#153449">1×</text>
-  <path d="M126 188 Q130.75 179 134.6 187.4" fill="none" stroke="#1C62A4" stroke-width="0.7" stroke-linecap="round"/>
-  <path d="M0 0 L-2 1.1 L-2 -1.1Z" fill="#1C62A4" transform="translate(135.5 188) rotate(45)"/>
-  <path d="M138 188 Q142.75 179 146.6 187.4" fill="none" stroke="#1C62A4" stroke-width="0.7" stroke-linecap="round"/>
-  <path d="M0 0 L-2 1.1 L-2 -1.1Z" fill="#1C62A4" transform="translate(147.5 188) rotate(45)"/>
-  <path d="M150 188 Q154.75 179 158.6 187.4" fill="none" stroke="#1C62A4" stroke-width="0.7" stroke-linecap="round"/>
-  <path d="M0 0 L-2 1.1 L-2 -1.1Z" fill="#1C62A4" transform="translate(159.5 188) rotate(45)"/>
-  <circle cx="161" cy="165" r="4.3" fill="#FFFFFF" stroke="#1C62A4" stroke-width="0.6"/>
-  <text x="161" y="167" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.5" text-anchor="middle" fill="#1C62A4">?</text>
-  <path d="M131 200V202H165V200" fill="none" stroke="#1C62A4" stroke-width="0.6"/>
-  <text x="148" y="211" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="middle" fill="#1C62A4">0–3?</text>
 </svg>

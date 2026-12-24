@@ -1,9 +1,15 @@
-# Centimetres. Measure the short ends from the pan floor.
+# Centimetres. Heights start at the tray floor.
 length: 20
 width: 12
 card_thickness: 0.3
 cover_thickness: 0.04
-low_edge: 2
-rises: [0, 3, 6]
+# One large plug-together brick, or two small ones clicked together.
+brick_height: 1.92
+brick_side: 3.2
+stud_height: 0.45
+stud_diameter: 0.94
+# Distance of the outer brick sides from the middle of the tray.
+brick_reach: 9
+extra_bricks: [0, 1, 2]
 tray_length: 28
 tray_width: 19

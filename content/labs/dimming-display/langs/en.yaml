@@ -1,26 +1,61 @@
 title: Dimming display
-question: 🔮 Predict – What changes when you turn dark glasses over a display?
+question: 🔮 Predict – At which mark will the glasses hide the number best?
 materials:
-  - item: 📄 Card 20 × 15 cm
+  - item: 📄 1 sheet of A4 paper
 tools:
-  - item: 🔳 LCD calculator
-  - item: 🔳 Borrowed polarised sunglasses
-  - item: ✏️ Pencil
+  - item: 🔢 Calculator with an LCD
+  - item: 🕶️ Borrowed polarised sunglasses
+  - item: 📏 Ruler and ✏️ pencil
 steps:
-  - Choose a secret digit. Draw the three lines shown. Set the lit calculator on the card.
-  - Fold the arms. Look down at the digits through the lens centre.
-  - Turn the glasses around the lens centre to each line. Keep your head and LCD still.
-  - ✅ Rank your readings. Mark ties =. No glasses? Leave brightness blank.
-rows: [Turn, My guess, Brightness]
-variants: [0°, 45°, 90°]
-reason: A lens turned across the display’s light blocks some of it, just as with glare. The grey example peaks at 0°.
-help: Try the glasses and LCD first. Test at a table in diffuse light.
+  - Fold the paper in half both ways and open it. Write marks A, B and C as shown.
+  - Type a secret three-digit number. Put it where the creases cross. Write your guess.
+  - Hold one lens 2 cm above the number and aim the other at A. Look from above. Then aim at B and at C. Never look at the sun through the glasses.
+  - ✅ Number the marks by brightness. 1 is darkest, 3 is brightest. Ties share a number.
+rows: [Mark, My guess, Brightness]
+variants: [A, B, C]
+reason: Light from the display swings one way. The lens lets through only swings along its own direction. Turned across, it stops them, so the display goes dark. Was your guess right? Dim glare on a table too.
+help: Check first that turning the glasses darkens the display. Make sure the child never looks at the sun.
 challenges:
-  - Hide your secret digit.
-  - Where can you read more digits?
-  - Guess the darkest angle after a 90° turn of the LCD. Check.
+  child: Turn the glasses slowly right round. How often does the display dim?
+  teen: Give the calculator a quarter turn. Guess and test the darkest mark.
+easier: Wear the glasses and turn the calculator. When does the number vanish?
+next: You can darken a display. What will clear tape do to it?
 how: 🛠️ Mark three directions
 why: 💡 Understand the dimming
 test: 🧪 Compare brightness
-gap: Turns in steps of
+gap: Turns of
 improve: 🚀 Improve the test
+construction:
+  - [
+      "Fold the paper sideways",
+      "Lay the paper with its long side towards you. Fold the right edge onto the left and line up the corners. Run a finger along the fold. Then open the paper again.",
+    ]
+  - [
+      "Fold the paper upwards",
+      "Fold the bottom edge onto the top and press the fold. Open the paper and smooth it flat. Can you see a cross in the middle?",
+    ]
+  - [
+      "Write three marks",
+      "On the top edge, measure 6 cm to the right of the crease. Draw a short line and write B. Then measure 6 cm to the left and write C. Write A at the right end of the other crease.",
+    ]
+  - [
+      "Put the number on the cross",
+      "Switch on the calculator and type three digits. Slide it until the number lies where the creases cross. The creases show you the way. Now write your guess.",
+    ]
+  - [
+      "Hold the glasses over the number",
+      "Open the arms of the glasses and point them up towards you. Hold the frame by the right lens. Keep the left lens 2 cm above the number, about two fingers. Look from above. Can you read the number?",
+    ]
+  - [
+      "Turn the glasses to the next mark",
+      "Remember the brightness at A. Slowly aim the right lens at B. The left lens stays above the number. Keep your head still. Compare the brightness and go on to C in the same way. Never look at the sun through the glasses.",
+    ]
+checks:
+  - [
+      "The display does not dim at any mark",
+      "The glasses are probably not polarised. Try other glasses or another display.",
+    ]
+  - [
+      "The lens slipped off the number",
+      "Bring the lens back above the number. Rest your elbow on the table and turn the glasses slowly.",
+    ]

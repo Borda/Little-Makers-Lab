@@ -3,25 +3,28 @@ question: 🔮 Predict – Which direction will be easiest to recognise?
 materials:
   - item: 📄 1 sheet of paper
   - item: 🟨 3 strips of tape
+    detail: 12 cm
 tools:
-  - item: 🪑 Sturdy chair
+  - item: 💺 Sturdy chair
   - item: 📏 Tape measure
   - item: ✏️ Pencil
 steps:
-  - 🧑 Sit in a quiet room. An adult measures 1 m from your head and tapes 3 spots as shown.
-  - 🧑 Face front, eyes shut. A partner rustles paper at ear height above a mark.
-  - Point to the direction and give a signal that you have a guess. Open your eyes and ✅ check whether your partner is there.
-  - Your partner mixes the spots. Play 3 times per spot. Record hits.
-rows: [Source, My guess, Correct out of 3]
-variants: [Left, Front, Right]
-reason: A sound from the left reaches your left ear before your right ear. That tells your brain the direction.
-help: Clear the path. Rustle briefly and quietly after the footsteps fade. Stop if anyone is uncomfortable.
+  - 🧑 An adult holds the tape measure’s start under mid-chair. Stick a strip 1 m left, in front and behind.
+  - How many times in 3 will you find each spot? Draw dots under My guess. Sit facing the front strip.
+  - Shut your eyes, cover your ears, count to 10. A friend tiptoes to a strip, paper at your ear height.
+  - Uncover your ears. When the paper rustles, point, then look. ✅ Mark a hit with a dot, a miss with a dash. Play 3× per spot, mixed up.
+rows: [Rustle from, My guess, Hits out of 3]
+variants: [Left, Front, Behind]
+reason: A sound from the left reaches your left ear first, so your brain can tell the side. From front or behind it reaches both at once, without that clue. Did you guess that? You find a ringing phone this way.
+help: Tear tape, clear the path. Rustle briefly, quietly. Stop if anyone is uneasy.
 challenges:
-  - Swap roles. Rustle and wait for a guess.
-  - By how many hits does your best direction lead?
-  - Predict hits. From one mark try 3 soft rustles at ear height and 3 lower.
-how: 🛠️ Mark the spots
-why: 💡 Hear direction
-test: 🧪 Compare results
+  young: Swap roles. Rustle and watch where your friend points.
+  child: By how many hits do your best and worst spots differ?
+  teen: Keep your right ear covered. Guess the hits and play again.
+easier: Start with only the left and front strips. No writing.
+next: Ears found direction. Can two eyes judge distance?
+how: 🛠️ Set up the spots
+why: 💡 Understand your hearing
+test: 🧪 Compare your guesses
 improve: 🚀 Improve the game
-gap: From head to each mark
+gap: Middle of chair to strip

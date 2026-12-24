@@ -1,25 +1,29 @@
 title: Spektrum na CD
-question: 🔮 Odhadni – Které barvy uvidíš, když CD nakloníš?
+question: 🔮 Odhadni – Kterou barvu ukáže šipka, když CD nadzvedneš?
 materials:
-  - item: 🥏 Nepoškozené CD
-  - item: 🧱 Podložky vysoké 2 a 4 cm
-    alternative: naskládaný karton
+  - item: 💿 1 nepoškozené CD
+  - item: 🧱 Podložky vysoké 1 a 2 cm
+    alternative: kostky, pexeso
+  - item: 🟨 Proužek papírové pásky
+    detail: 2 × 1 cm
 tools:
   - item: 🪔 Bílá LED lampička se stínidlem
   - item: 📏 Pravítko
+  - item: 🖊️ Fix
 steps:
-  - Polož CD leskem nahoru. 🧑 Popros dospělého, ať lampu nastaví šikmo shora.
-  - Připrav podložky podle obrázku. Podkládej vždy stejný okraj CD. Protější okraj nech na stole.
-  - Vyber dvě barvy pro vlajku. Tipni si, při které výšce uvidíš nejvíc barev. Hlavu a lampu drž na místě.
-  - ✅ Zapiš barvy bez podložky a pak s výškou 2 a 4 cm. Kde jich vidíš nejvíc?
-rows: [Podložka, Můj tip, Barvy]
-variants: [Bez podložky, 2 cm, 4 cm]
-reason: Jemné drážky na CD posílají různé barvy světla různými směry. Nakloněním změníš, které ti doletí do očí.
-help: Použijte rozptýlené světlo bez slunce či laseru. Při oslnění zastavte a přesuňte lampu.
+  - Polož CD leskem nahoru. 🧑 Dospělý na něj posvítí shora, až uvidíš barvy bez oslnění.
+  - Nalep šipku z pásky špičkou k jedné barvě. Opři bradu o pěsti a zavři jedno oko. Zapiš tu barvu.
+  - Tipni si barvu pro 1 a 2 cm. Zvedni okraj CD u sebe a zasuň pod něj podložku 1 cm.
+  - ✅ Opři bradu stejně a zapiš barvu u šipky. Pak zkus 2 cm. Není tam barva? Zapiš „žádná“. Oslňuje tě lampa? Zavři oči a řekni stop.
+rows: [Podložka, Můj tip, Barva u šipky]
+variants: [Bez podložky, 1 cm, 2 cm]
+reason: Jemné drážky na CD pošlou každou barvu světla jiným směrem. Když CD nakloníš, směry se otočí, a tak ti do oka doletí jiná barva. Vyšel ti tip? Najdi doma hologram a taky ho nakloň.
+help: Lampu nastavte a posouvejte vy. Slunce ani laser nepoužívejte. Při oslnění hned zhasněte.
 challenges:
-  - Najdi dvě barvy vedle sebe jako na vlajce.
-  - Spočítej viditelné barvy u všech tří výšek. Která jich dala nejvíc?
-  - Tipni pořadí barev při podložení opačné hrany. Vrať CD naplocho. Přesuň podložku stejné výšky. Hlavu a lampu nech.
+  child: Při které výšce napočítáš na celém CD nejvíc barev?
+  teen: Nech podložku 1 cm. Kam posuneš hlavu, aby šipka zase ukázala první barvu?
+easier: Mladší pomocník ukáže, kde na CD svítí jeho oblíbená barva.
+next: Duhu dělaly drážky. Co ji udělá na bláně?
 how: 🛠️ Připrav disk
 why: 💡 Pochop duhové pruhy
 test: 🧪 Porovnej náklony
@@ -27,18 +31,32 @@ improve: 🚀 Vylepši pokus
 gap: Průměr CD
 construction:
   - [
+      "Připrav dvě podložky",
+      "Naskládej kostky nebo pexeso na dvě hromádky. Postav pravítko nulou na stůl a změř je z boku. Jedna má být vysoká 1 cm, druhá 2 cm. Srovnej kraje. Stojí hromádky pevně?",
+    ]
+  - [
       "Lesklá strana nahoru",
-      "Uchop celé nepoškozené CD za okraj a středový otvor. Polož ho na rovný stůl leskem nahoru. Nech kolem něj místo na podložku pod okrajem.",
+      "Drž CD za okraj, ať na lesk nesahají prsty. Polož ho na rovný stůl leskem nahoru a potiskem dolů. Vidíš v něm odraz pokoje? Pak leží správně.",
     ]
   - [
-      "Dvě výšky",
-      "Naskládej karton na dvě hromádky. Postav pravítko nulou na stůl a změř je z boku. Jedna má mít 2 cm, druhá 4 cm. Srovnej kraje, aby se podložky nekývaly.",
+      "🧑 Dospělý nastaví lampu",
+      "Sedni si ke stolu, CD měj před sebou. 🧑 Dospělý postaví lampu za CD a namíří ji na něj shora. Posouvá ji, až na CD uvidíš barvy. Neoslňuje tě? Teď už lampu nechte na místě. Nepoužívej slunce ani laser.",
     ]
   - [
-      "Opora pod okrajem",
-      "Zvedni jeden okraj CD a zasuň pod něj nižší podložku asi 1 cm hluboko. Podkládej pak vždy jen tento okraj. Druhý nech na stole. Ověř, že CD neklouže, a podložku zase vyndej.",
+      "Najdi stálé místo pro oko",
+      "Opři lokty o stůl a bradu o pěsti. Zavři jedno oko. Které barvy vidíš? Zapamatuj si, kde máš lokty. Při každém pokusu se vrátíš na stejné místo.",
     ]
   - [
-      "Lampička ze strany",
-      "🧑 Dospělý namíří zastíněnou bílou LED lampičku na ležící CD šikmo shora. Najdi si místo bez oslnění. Při oslnění přestaňte a lampu posuňte. Nepoužívej slunce ani laser.",
+      "Nalep šipku",
+      "Utrhni kousek pásky 2 × 1 cm. Nakresli na něj šipku. Vyber si na CD jednu barvu na straně u sebe a nalep k ní šipku špičkou. Vrať se na místo. Zapiš barvu u špičky do prvního řádku.",
     ]
+  - [
+      "Podlož okraj u sebe",
+      "Zapiš tipy. Jednou rukou zvedni okraj CD, který máš u sebe. Druhou zasuň podložku 1 cm hluboko. Protější okraj nech na stole. Pusť CD a vrať se na místo. Kterou barvu ukazuje šipka? Totéž zopakuj s podložkou 2 cm.",
+    ]
+checks:
+  - [
+      "Na CD nejsou barvy",
+      "Zatáhni závěs a zhasni ostatní světla. 🧑 Dospělý posune lampu výš nebo dál od CD. Pomalu hýbej hlavou, až barvy najdeš.",
+    ]
+  - ["CD sklouzlo z podložky", "Srovnej podložku a zasuň ji 1 cm pod okraj. Protější okraj musí ležet na stole."]

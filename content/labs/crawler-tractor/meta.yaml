@@ -1,38 +1,18 @@
-version: v3.0
+version: v4.0
 model: crawler-tractor
 verification: geometry
 layout: card
 image: drawings/cover.svg
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
 views:
-  preview:
-    position:
-      - 24
-      - -23
-      - 14
-    target:
-      - 0
-      - 0
-      - 3
-    scale: 24
-    size:
-      - 1440
-      - 880
-  lab:
-    position:
-      - 24
-      - -23
-      - 14
-    target:
-      - 0
-      - 0
-      - 3
-    scale: 25
-    size:
-      - 1440
-      - 740
-age: 9–12
-minutes: 40
+  preview: { position: [15, -30, 17], target: [0.6, -1, 3], scale: 26, size: [1440, 880] }
+  lab: { position: [15, -30, 17], target: [0.6, -1, 3], scale: 32, size: [1440, 620] }
+age: 10–12
+next: wheel-gauge-stand
+minutes: 60
 difficulty: medium
-caption: 2 cm
+caption: 3 cm
 craft: drawings/craft.svg

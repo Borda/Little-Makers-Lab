@@ -1,29 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="108" viewBox="0 0 330 108">
-  <circle cx="65" cy="62" r="40" fill="#fff7e6" stroke="#9d3e2d" stroke-width="3"/>
-  <circle cx="65" cy="62" r="33" fill="#e9f2f5" stroke="#255979" stroke-width="3"/>
-  <circle cx="65" cy="62" r="7" fill="#df9e26"/>
-  <path d="M65 31V11" stroke="#303b4f" stroke-width="3"/>
-  <circle cx="65" cy="30" r="6" fill="#2c7599"/>
-  <circle cx="65" cy="22" r="6" fill="#e88d7b" stroke="#ad4230" stroke-width="3"/>
-  <path d="M17 11h95m-76-5v10m-5-5h10m54-5v10m-5-5h10" stroke="#6b5543" stroke-width="2"/>
-  <path d="M45 87a33 33 0 0 1-12-24" fill="none" stroke="#255979" stroke-width="2"/>
-  <path d="m28 66 5-9 5 9Z" fill="#255979"/>
-  <path d="M129 24H325M128 62H325M128 101H325" stroke="#a9b5b7" stroke-width="1.5"/>
-  <circle cx="140" cy="43" r="8" fill="#2c7599"/>
-  <circle cx="140" cy="83" r="8" fill="#e88d7b" stroke="#ad4230" stroke-width="3"/>
-  <text x="169" y="17" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" font-weight="bold" fill="#25364b">1</text>
-  <text x="205" y="17" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" font-weight="bold" fill="#25364b">2</text>
-  <text x="241" y="17" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" font-weight="bold" fill="#25364b">3</text>
-  <text x="277" y="17" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" font-weight="bold" fill="#25364b">4</text>
-  <text x="312" y="17" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" font-weight="bold" fill="#25364b">5</text>
-  <text x="169" y="51" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#254e6a">8</text>
-  <text x="205" y="51" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#254e6a">10</text>
-  <text x="241" y="51" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#254e6a">12</text>
-  <text x="277" y="51" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#254e6a">2</text>
-  <text x="312" y="51" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#254e6a">4</text>
-  <text x="169" y="91" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#8d3528">10</text>
-  <text x="205" y="91" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#8d3528">11</text>
-  <text x="241" y="91" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#8d3528">12</text>
-  <text x="277" y="91" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#8d3528">1</text>
-  <text x="312" y="91" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="21" font-weight="bold" fill="#8d3528">2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 108" stroke-linecap="round" stroke-linejoin="round">
+  <title>Earth and Mars move the same way; table of the five pairs</title>
+  <circle cx="58" cy="58" r="45.6" fill="#FFF7E6" stroke="#BC3B25" stroke-width="2.5"/>
+  <circle cx="58" cy="58" r="33.44" fill="#EFF6F9" stroke="#1C62A4" stroke-width="2.5"/>
+  <circle cx="58" cy="58" r="6.84" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="29.0401" cy="41.28" r="6.46" fill="#4C8FD0" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="35.2" cy="18.5092" r="6.46" fill="#F0836F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M34.4 34.4L36.0 32.8L37.8 31.4L39.6 30.1L41.5 28.9L43.5 27.8L45.6 26.9L47.7 26.2L49.9 25.6L52.1 25.1L54.4 24.8L56.6 24.6L58.9 24.6M51.9 18.9L58.9 24.6M51.6 29.8L58.9 24.6" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M43.9 14.6L45.1 14.2L46.4 13.9L47.6 13.6L48.9 13.3L50.2 13.1L51.5 12.9L52.7 12.7L54.0 12.6L55.3 12.5L56.6 12.4L57.9 12.4L59.2 12.4M52.2 6.8L59.2 12.4M51.9 17.7L59.2 12.4" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M128 24H325M128 62H325M128 101H325" fill="none" stroke="#8AABB7" stroke-width="1.5"/>
+  <circle cx="140" cy="43" r="8" fill="#4C8FD0" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="140" cy="83" r="8" fill="#F0836F" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="172" y="18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">1</text>
+  <text data-role="reading" x="172" y="51" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">8</text>
+  <text data-role="reading" x="172" y="91" text-anchor="middle" fill="#9C2F22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">10</text>
+  <text data-role="part" x="208" y="18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">2</text>
+  <text data-role="reading" x="208" y="51" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">10</text>
+  <text data-role="reading" x="208" y="91" text-anchor="middle" fill="#9C2F22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">11</text>
+  <text data-role="part" x="244" y="18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">3</text>
+  <text data-role="reading" x="244" y="51" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">12</text>
+  <text data-role="reading" x="244" y="91" text-anchor="middle" fill="#9C2F22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">12</text>
+  <text data-role="part" x="280" y="18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">4</text>
+  <text data-role="reading" x="280" y="51" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">2</text>
+  <text data-role="reading" x="280" y="91" text-anchor="middle" fill="#9C2F22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">1</text>
+  <text data-role="part" x="314" y="18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">5</text>
+  <text data-role="reading" x="314" y="51" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">4</text>
+  <text data-role="reading" x="314" y="91" text-anchor="middle" fill="#9C2F22" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">2</text>
 </svg>

@@ -1,30 +1,33 @@
 title: Sprouting bean jar
-question: 🔮 Predict – Where will the top bean be against the tape after an hour?
+question: 🔮 Predict – Dry beans go into water. Where is the top one after an hour?
 materials:
   - item: 🫘 Dry white beans
-    detail: about 80 g
+    detail: about 80 g in a cup
   - item: 💧 Cold water
-    detail: about 250 ml
+    detail: about 250 ml in a jug
   - item: 🟨 1 strip of tape
     detail: 5 cm
+  - item: 🧾 2 paper towels
+    detail: only for 🚀
 tools:
   - item: 🥛 Clear straight-sided jar
     detail: 6–7 cm wide, 12 cm tall
-  - item: 📏 30 cm ruler
+  - item: 📏 Ruler
   - item: 🕒 Clock and ✏️ pencil
 steps:
-  - 🥛 Pour dry beans up to 3 cm. Stand the 📏 ruler by the jar on the table.
-  - 🟨 Stick the top edge of the tape at the top beans. 🧑 An adult pours water 4 cm above the beans.
-  - 🕒 Guess. After 1 h measure from the tape’s top edge to the top bean.
-  - ⏳ Measure again at 3 h and in the morning. 🧑 An adult tops up as needed.
-rows: [Time, My guess, From tape (cm)]
+  - 🫘 Pour dry beans into the jar. 📏 Stop 3 cm above the table. Do not eat the beans.
+  - 🟨 Stick the tape on the outside. Its top edge is at the top beans.
+  - ✏️ Write three guesses. 🧑 An adult pours water 4 cm above the beans. Write the time. Do not close it.
+  - ⏳ After 1 h measure from the tape’s top edge to the top bean. Write it down. Repeat 3 h after pouring and in the morning.
+rows: [Time, My guess (mm), From tape (mm)]
 variants: [After 1 h, After 3 h, Morning]
-reason: Water soaks into beans and stays, so they swell and the layer rises. Was your guess right? Soup beans swell so too.
-help: Only you pour and drain. Keep beans away from toddlers. No tasting. Leave the jar open.
+reason: Water soaks into the beans and stays there. The beans grow, so the layer rises. Was your guess right? Beans for soup swell like this too.
+help: Only you pour (slowly), top up and drain. No eating raw beans. Keep them away from toddlers. Leave the jar open.
+easier: Soak one bean overnight. In the morning compare it with a dry one.
+next: What will tiny seeds do with water?
 challenges:
-  - Check a guess against the top bean.
-  - From 1 h to morning, how many cm?
-  - 🧑 Drain. Put a bean on damp cloth by the glass. Sketch where the root will go. Check later.
+  child: Compare the readings after an hour and in the morning. How many mm apart are they?
+  teen: 🧑 An adult drains the jar. Press a bean to the glass inside with damp paper towel. Keep it damp daily. Where will its root head?
 how: 🛠️ Prepare the jar
 why: 💡 Understand swelling
 test: 🧪 Measure the beans' level
@@ -33,17 +36,23 @@ gap: Height of dry beans
 construction:
   - [
       "Pour in the beans",
-      "Stand the jar on the table. Pour dry beans into it. The ruler stands by the glass with zero on the table. Pour until the top beans reach 3 cm. Is the layer level?",
+      "Stand the jar on the table. With one hand hold the ruler by the glass, zero down. With the other pour dry beans from the cup. Stop when the top beans reach 3 cm above the table. Is the layer level?",
     ]
   - [
       "Stick on the tape",
-      "🟨 Stick the strip of tape on the outside of the glass. Its top edge lies exactly at the top beans. Do not move the tape again.",
+      "🟨 Hold the jar with one hand. With the other press the strip of tape onto the outside of the glass. Its top edge lies exactly at the top beans.",
     ]
   - [
       "Pour in water",
-      "🧑 An adult pours cold water 4 cm above the beans. Write down the time. ⏳ Wait an hour. Do not move or close the jar.",
+      "✏️ First write three guesses. 🧑 An adult slowly pours cold water 4 cm above the beans. Did the beans shift? Move the tape to the top ones at once. After that do not move the tape or the jar. Write the time.",
     ]
   - [
       "Measure from the tape",
-      "Hold the ruler to the glass. Put zero on the top edge of the tape. Read the number at the top bean and write it down. Read again after 3 hours and in the morning.",
+      "⏳ After an hour hold the ruler to the glass. Zero lies on the top edge of the tape. Keep your eyes level with the top bean. Count the small parts up to its top, each is 1 mm. Do not count a floating bean.",
     ]
+checks:
+  - [
+      The layer of beans slopes,
+      "Before you stick on the tape, gently tap the glass with a finger until the beans lie level.",
+    ]
+  - [Beans stick out of the water, "🧑 An adult adds cold water until all the beans are under the surface."]

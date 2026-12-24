@@ -1,14 +1,14 @@
-# Centimetres. One A4 sheet at landscape orientation, with a cliff drawn on each side.
-paper: [29.7, 21, 0.02]
-cliff_width: 8
-cliff_gap: 6
+# Centimetres. One A5 sheet at landscape orientation, with a cliff drawn on each side.
+paper: [21, 14.8, 0.02]
+cliff_width: 5
+cliff_gap: 4
 # Layer heights and illustrative inks from top to bottom. Fossil keys are stylized.
 left:
   - [3, gold, spiral]
-  - [2.4, green, shell]
-  - [3.6, brown, leaf]
+  - [2, green, shell]
+  - [4, brown, leaf]
 right:
-  - [1.4, pale, null]
-  - [2.8, brown, spiral]
-  - [3.0, gold, shell]
-  - [1.8, green, leaf]
+  - [2, pale, null]
+  - [2, brown, spiral]
+  - [3, gold, shell]
+  - [2, green, leaf]

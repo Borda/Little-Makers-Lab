@@ -4,7 +4,7 @@ Purpose: Check the three turning shafts, the four cap contact points and the pos
 Scope: Read centimetres from out/geometry.json and model the axle bearings, swing pivot, folded cab and deck.
     The fixed pose represents temporary tape restraint with both rear wheels seated, as in the other poses.
 Usage: Run make model rocking-axle or make render rocking-axle from the repository root.
-Outputs: Log sleeve clearances and measured wheel heights. Show the assembled buggy with one wheel on the block.
+Outputs: Log sleeve clearances and measured wheel heights. Show the assembled buggy on level boards with the block still ahead of one wheel.
 Failure: Raise ValueError if a moving part does not fit, or if a rigid pose disagrees with its expected contacts.
 Used by: tools/studio.py during local model generation and illustrated publication builds.
 """
@@ -16,34 +16,56 @@ from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 
-def _sleeve(span, z, outer, inner, finish):
-    """Make the open cylindrical straw with a measurable inner bore."""
-    lo, hi = span
-    profile = [(lo, outer), (hi, outer), (hi, inner), (lo, inner)]
-    count = 64
+def _lathe(name, profile, center, finish, *, turn=0.0, count=64):
+    """Revolve a closed (along, radius) outline around the x axis, then turn it about the vertical axis."""
     points = [
-        (x, radius * sin(tau * i / count), z + radius * cos(tau * i / count))
-        for x, radius in profile
+        (along, radius * sin(tau * i / count), radius * cos(tau * i / count))
+        for along, radius in profile
         for i in range(count)
     ]
+    bands = len(profile)
     faces = [
-        (j * count + i, j * count + (i + 1) % count, ((j + 1) % 4) * count + (i + 1) % count, ((j + 1) % 4) * count + i)
-        for j in range(4)
+        (
+            j * count + i,
+            j * count + (i + 1) % count,
+            ((j + 1) % bands) * count + (i + 1) % count,
+            ((j + 1) % bands) * count + i,
+        )
+        for j in range(bands)
         for i in range(count)
     ]
-    mesh = bpy.data.meshes.new("Straw sleeve")
+    mesh = bpy.data.meshes.new(name)
     mesh.from_pydata(points, [], faces)
     mesh.update()
-    straw = bpy.data.objects.new("Straw sleeve", mesh)
-    bpy.context.collection.objects.link(straw)
+    part = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(part)
+    part.location = center
+    part.rotation_euler.z = turn
     mesh.materials.append(finish)
     for polygon in mesh.polygons:
-        polygon.use_smooth = polygon.index // count % 2 == 0
-    return straw
+        band = polygon.index // count
+        polygon.use_smooth = profile[band][1] == profile[(band + 1) % bands][1]
+    return part
+
+
+def _sleeve(length, center, outer, inner, finish, *, turn=0.0):
+    """Make the open straw with a measurable inner bore."""
+    half = length / 2
+    profile = [(-half, outer), (half, outer), (half, inner), (-half, inner)]
+    return _lathe("Straw sleeve", profile, center, finish, turn=turn)
+
+
+def _wheel(d, x, side, z, finish):
+    """Place an open bottle cap with its flat base towards the deck."""
+    radius, wall, depth = d["wheel_radius"], d["cap_wall"], d["cap_depth"]
+    hole = d["pin_radius"]
+    profile = [(0, hole), (0, radius), (depth, radius), (depth, radius - wall), (wall, radius - wall), (wall, hole)]
+    face = d["axle_sleeve_length"] / 2 + d["wheel_gap"]
+    return _lathe("Cap wheel", profile, (x, side * face, z), finish, turn=side * pi / 2, count=96)
 
 
 def _shaft(name, center, radius, length, angle, finish):
-    """Place a smooth wooden rod or a cylindrical cap on the selected axis."""
+    """Place a smooth wooden rod or the tape stop on the selected axis."""
     bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=radius, depth=length, location=center, rotation=angle)
     obj = bpy.context.object
     obj.name = name
@@ -53,8 +75,8 @@ def _shaft(name, center, radius, length, angle, finish):
     return obj
 
 
-def _cab(d, deck_top, paint, slate, kraft):
-    """Fold a three-panel strip and add the painted windows and lights."""
+def _cab(d, deck_top, paint, slate):
+    """Fold a three-panel strip and add the drawn windscreen."""
     width, roof, height, windshield = d["cab"]
     rear = -4
     front = rear + roof + sqrt(windshield**2 - height**2)
@@ -83,19 +105,14 @@ def _cab(d, deck_top, paint, slate, kraft):
     )
     window.rotation_euler.y = slant
     parts.append(window)
-    for side in (-1, 1):
-        parts.append(box("Paper headlight", (5.4, side * 1.6, deck_top + 0.055), (0.65, 0.72, 0.11), kraft, 0.035))
-        parts.append(
-            box("Painted bonnet stripe", (3.4, side * 0.27, deck_top + 0.016), (3.15, 0.33, 0.032), paint, 0.008)
-        )
     return parts
 
 
 def _pose(base, pivot_z, bump, half_track, *, free):
     """Fit the rear and front cap vertices to the surface heights for one pose."""
     rear, front = base[:2], base[2:]
-    pitch_min, pitch_max = -0.3, 0.0
-    for _ in range(27):
+    pitch_min, pitch_max = -0.3, 0.1
+    for _ in range(30):
         pitch = (pitch_min + pitch_max) / 2
         # Both rollers have the same envelope. Their transverse separation gives their height difference.
         roll = -asin(bump / (2 * half_track * cos(pitch))) if free else 0
@@ -174,13 +191,13 @@ def assemble() -> None:
     d = dimensions()
     _check_conversion(d)
     cardboard = material("Natural cardboard", (0.50, 0.28, 0.12), (5, 8, 28), 0.045)
-    rubber = material("Dark teal plastic caps", (0.017, 0.13, 0.13), (12, 12, 15), 0.008, 0.39)
+    caps = material("Teal plastic caps", (0.02, 0.30, 0.28), (12, 12, 15), 0.008, 0.39)
     blue = material("Blue straw", (0.035, 0.35, 0.63), (15, 15, 16), 0.007)
-    gold = material("Bare wood pin", (0.92, 0.61, 0.13), (0.8, 7, 7), 0.02)
+    wood = material("Bare wood skewer", (0.92, 0.61, 0.13), (0.8, 7, 7), 0.02)
     coral = material("Orange obstacle", (0.94, 0.22, 0.045), (9, 15, 12), 0.018)
     amber = material("Marigold painted paper", (0.95, 0.46, 0.035), (9, 15, 12), 0.013)
     slate = material("Slate pencil windscreen", (0.035, 0.12, 0.18), (8, 10, 4), 0.012)
-    white = material("Cream paper", (0.96, 0.86, 0.62), (9, 12, 9), 0.018)
+    white = material("Cream paper tape", (0.96, 0.86, 0.62), (9, 12, 9), 0.018)
     floor = [
         material(f"Pale wood {tone:g}", (0.75 * tone, 0.60 * tone, 0.43 * tone), (0.25, 12, 18), 0.013)
         for tone in (0.91, 1, 1.07)
@@ -193,101 +210,87 @@ def assemble() -> None:
     pin_z = brace_top + pin_radius
     deck_base = pin_z + outer + d["straw_spacer"]
     deck_top = deck_base + d["deck"][2]
-    body = [box("Cardboard deck", (0, 0, (deck_top + deck_base) / 2), d["deck"], cardboard, 0.07)]
-    body.extend(_cab(d, deck_top, amber, slate, white))
-    body.append(
-        box(
-            "Fixed rear spacer",
-            (-front_x, 0, (deck_base + brace_top) / 2),
-            (brace_length, brace_width, deck_base - brace_top),
-            cardboard,
-            0,
-        )
-    )
-    shell = _sleeve(d["sleeve"], pin_z, outer, inner, blue)
-    body.append(shell)
-    midpoint = sum(d["sleeve"]) / 2
-    body.append(
-        box(
-            "Front straw spacer",
-            (midpoint, 0, deck_base - d["straw_spacer"] / 2),
-            (d["sleeve"][1] - d["sleeve"][0], 1, d["straw_spacer"]),
-            cardboard,
-            0,
-        )
-    )
+    body = [box("Cardboard deck", (0, 0, (deck_top + deck_base) / 2), d["deck"], cardboard, 0.03)]
+    body.extend(_cab(d, deck_top, amber, slate))
+    # Four stacked strips stand in for the pin, straw and pad at the front.
+    rear_z = deck_base - d["rear_layers"] * brace_height - outer
+    for layer in range(d["rear_layers"]):
+        at = (-front_x, 0, deck_base - (layer + 0.5) * brace_height)
+        body.append(box("Cardboard rear strip", at, d["wheel_brace"], cardboard, 0.02))
+    start, end = d["sleeve"]
+    shell = _sleeve(end - start, ((start + end) / 2, 0, pin_z), outer, inner, blue)
+    pad_center = ((start + end) / 2, 0, deck_base - d["straw_spacer"] / 2)
+    pad = box("Cardboard pad", pad_center, (end - start, 1, d["straw_spacer"]), cardboard, 0.02)
+    body.extend([shell, pad])
     lo, hi = d["pin"]
-    pin = _shaft("Wooden pivot pin", ((lo + hi) / 2, 0, pin_z), pin_radius, hi - lo, (0, pi / 2, 0), gold)
-    sleeve_start = d["sleeve"][0]
-    collar = _shaft("Tape stop", (sleeve_start - 0.075, 0, pin_z), outer, 0.15, (0, pi / 2, 0), white)
-    front = [pin, collar]
+    pin = _shaft("Wooden pivot pin", ((lo + hi) / 2, 0, pin_z), pin_radius, hi - lo, (0, pi / 2, 0), wood)
+    stop_lo, stop_hi = d["stop"]
+    collar = _shaft("Tape stop", ((stop_lo + stop_hi) / 2, 0, pin_z), outer, stop_hi - stop_lo, (0, pi / 2, 0), white)
+    brace = box("Cardboard front strip", (front_x, 0, brace_top - brace_height / 2), d["wheel_brace"], cardboard, 0.02)
+    front = [pin, collar, brace]
     wheels = []
     half_sleeve = d["axle_sleeve_length"] / 2
     wheel_gap = d["wheel_gap"]
     track = half_sleeve + wheel_gap + depth / 2
-    shaft_length = 2 * (track + depth / 2)
-    for x, pieces in ((-front_x, body), (front_x, front)):
-        brace = box("Cardboard brace", (x, 0, brace_top - brace_height / 2), d["wheel_brace"], cardboard, 0)
-        sleeve = _sleeve((-half_sleeve, half_sleeve), radius, outer, inner, blue)
-        sleeve.rotation_euler.z = pi / 2
-        sleeve.location.x = x
-        axle = _shaft("Wheel shaft", (x, 0, radius), pin_radius, shaft_length, (pi / 2, 0, 0), gold)
-        pieces.extend([brace, sleeve, axle])
+    for x, z, pieces in ((-front_x, rear_z, body), (front_x, radius, front)):
+        pieces.append(_sleeve(2 * half_sleeve, (x, 0, z), outer, inner, blue, turn=pi / 2))
+        pieces.append(_shaft("Wheel shaft", (x, 0, z), pin_radius, d["axle_length"], (pi / 2, 0, 0), wood))
         for side in (-1, 1):
-            wheel = _shaft("Cap wheel", (x, side * track, radius), radius, depth, (pi / 2, 0, 0), rubber)
-            hub = _shaft(
-                "Cap hub", (x, side * (track + depth / 2 + 0.02), radius), radius * 0.59, 0.04, (pi / 2, 0, 0), amber
-            )
-            pieces.extend([wheel, hub])
+            wheel = _wheel(d, x, side, z, caps)
+            pieces.append(wheel)
             wheels.append(wheel)
 
     bpy.context.view_layer.update()
     vertices = [[wheel.matrix_world @ vertex.co for vertex in wheel.data.vertices] for wheel in wheels]
+    shaft_end = d["axle_length"] / 2
     for points in vertices:
-        face = min(abs(v.y) for v in points)
-        if not isclose(face - half_sleeve, wheel_gap, abs_tol=0.0001) or face <= half_sleeve:
-            raise ValueError("The cap wheels must clear their rotating shaft sleeves")
-    sleeve_vertices = [vertex.co for vertex in shell.data.vertices]
+        face, rim = min(abs(v.y) for v in points), max(abs(v.y) for v in points)
+        if not isclose(face - half_sleeve, wheel_gap, abs_tol=0.0001) or not face + d["cap_wall"] < shaft_end < rim:
+            raise ValueError("Each cap must clear its straw, grip the shaft and hide the shaft end")
+    sleeve_vertices = [shell.matrix_world @ vertex.co for vertex in shell.data.vertices]
     bore = min((v - Vector((v.x, 0, pin_z))).length for v in sleeve_vertices)
     pin_span = [pin.matrix_world @ vertex.co for vertex in pin.data.vertices]
-    pin_radius = max((v - Vector((v.x, 0, pin_z))).length for v in pin_span)
-    sleeve_end = max(v.x for v in sleeve_vertices)
-    overlap = min(sleeve_end, max(v.x for v in pin_span)) - max(sleeve_start, min(v.x for v in pin_span))
-    if not 0 < pin_radius < bore or overlap <= 0 or sleeve_end >= front_x - brace_length / 2:
-        raise ValueError("The wooden pin must engage the straw while the front crossbar clears it")
-    if min(v.x for v in pin_span) > sleeve_start - 0.15 or collar.dimensions.y / 2 <= bore:
-        raise ValueError("The tape collar must retain the pivot pin at the rear of the straw")
-    print(f"Wheel shafts {shaft_length:g} cm; wheel-to-straw gap {wheel_gap:.2f} cm on both sides")
+    pin_reach = max((v - Vector((v.x, 0, pin_z))).length for v in pin_span)
+    if not 0 < pin_reach < bore or not lo <= stop_lo < stop_hi < start < end < front_x - brace_length / 2 < hi:
+        raise ValueError("Keep the tape stop, the short straw and the front strip in order along the pin")
+    if hi > front_x + brace_length / 2 or collar.dimensions.y / 2 <= bore:
+        raise ValueError("The strip must carry the pin and the tape stop must be wider than the straw bore")
+    slide = (start - stop_hi) + (front_x - brace_length / 2 - end)
+    print(f"Wheel shafts {d['axle_length']:g} cm; wheel-to-straw gap {wheel_gap:.2f} cm; pin end play {slide:.2f} cm")
     obstacle = d["bump"][2]
     targets = [
-        (0, True, [0, 0, 0, 0]),
         (obstacle, False, [0, 0, obstacle, obstacle]),
         (obstacle, True, [0, 0, obstacle, 0]),
+        (0, True, [0, 0, 0, 0]),
     ]
     for bump, free, expected in targets:
         body_pose, axle_pose, contact = _pose(vertices, pin_z, bump, track, free=free)
         if any(not isclose(v.z, h, abs_tol=0.0001) for v, h in zip(contact, expected)):
             raise ValueError(f"Unexpected contact heights {contact}")
-        print(
-            f"Block {bump:g} cm, {'free' if free else 'locked'}: wheel heights {', '.join(f'{v.z:.2f}' for v in contact)} cm"
-        )
-
-    upper = contact[2]
-    if abs(upper.y + track) >= d["bump"][1] / 2 or abs(upper.x - front_x) >= d["bump"][0] / 2:
-        raise ValueError("The raised front wheel must land within the block")
-    swing = body_pose.inverted() @ axle_pose
-    brace_top = max((swing @ brace.matrix_world @ vertex.co).z for vertex in brace.data.vertices)
-    wheel_clearance = min(abs((swing @ vertex).y) for wheel in vertices[2:] for vertex in wheel) - d["deck"][1] / 2
-    if brace_top >= deck_base or wheel_clearance <= 0:
-        raise ValueError("The rocking front assembly must clear the deck")
-    print(f"Front cap side clearance {wheel_clearance:.2f} cm from the deck during the free bump pose")
-    print(
-        f"Pin overlaps sleeve {overlap:.2f} cm; radial clearance {bore - pin_radius:.2f} cm; deck clearance {deck_base - brace_top:.2f} cm"
+        heights = ", ".join(f"{v.z:.2f}" for v in contact)
+        print(f"Block {bump:g} cm, {'free' if free else 'locked'}: wheel heights {heights} cm")
+        if bump and (abs(contact[2].y + track) >= d["bump"][1] / 2 or abs(contact[2].x - front_x) >= d["bump"][0] / 2):
+            raise ValueError("The raised front wheel must land within the block")
+        swing = body_pose.inverted() @ axle_pose
+        strip = [swing @ brace.matrix_world @ vertex.co for vertex in brace.data.vertices]
+        clearance = deck_base - max(v.z for v in strip)
+        side_gap = min(abs((swing @ vertex).y) for wheel in vertices[2:] for vertex in wheel) - d["deck"][1] / 2
+        if clearance <= 0 or side_gap <= 0:
+            raise ValueError("The rocking front assembly must clear the deck")
+        print(f"  Strip clears the deck by {clearance:.2f} cm, front caps clear its sides by {side_gap:.2f} cm")
+    # The strip corner reaches the deck at this roll, which limits the height a free axle can follow.
+    limit = next(
+        a / 1000
+        for a in range(1, 800)
+        if brace_width / 2 * sin(a / 1000) >= deck_base - pin_z + pin_radius * cos(a / 1000)
     )
+    print(f"Free axle reaches its stop at {degrees(limit):.1f}°, or a step of about {2 * track * sin(limit):.1f} cm")
+    # Show the level pose before the bump, so the opening picture leaves the prediction open.
     for group, pose in ((body, body_pose), (front, axle_pose)):
         for obj in group:
             obj.matrix_world = pose @ obj.matrix_world
-    box("One-centimetre obstacle", (front_x, -track, obstacle / 2), d["bump"], coral, 0.04)
+    block_x = front_x + radius + d["bump_ahead"] + d["bump"][0] / 2
+    box("One-centimetre block", (block_x, -track, obstacle / 2), d["bump"], coral, 0.04)
     # Narrow seams and staggered ends suggest a pale indoor wood floor without obscuring the supports.
     for row in range(-5, 6):
         for plank in range(-2, 3):

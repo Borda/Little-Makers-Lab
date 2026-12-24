@@ -1,27 +1,28 @@
 title: Která studna je nejblíž
-question: 🔮 Odhadni – Která studna je nejblíž každému domku?
+question: 🔮 Odhadni – Každý domek chce vodu z nejbližší studny. Která to bude?
 materials:
-  - item: 📄 1 list papíru
-    detail: aspoň 14 × 8 cm
+  - item: 📄 1 čtverečkovaný papír
+    detail: čtverečky 5 mm, aspoň 14 × 8 cm
 tools:
   - item: 📏 Pravítko s milimetry
   - item: ✏️ Tužka
-  - item: 🖍️ 3 různé pastelky
+  - item: 🌈 3 různé pastelky
 steps:
-  - 📏 🧑 Narýsuj síť 12 × 6 polí po 1 cm. Podle obrázku přidej studny a domky s tečkami.
-  - 🖍️ Obarvi studny různě. Vyber si domek. U každého domku tipni A, B či C.
-  - Od tečky každého domku změř přímo ke třem studním. Délku napiš k čáře.
-  - ✅ Zapiš písmeno nejbližší studny. Vybarvi každý domek podle výsledku.
+  - ✏️ Na papíru obtáhni rám 12 × 6 cm. Uvnitř obtáhni každou druhou čáru.
+  - Podle úvodní mapy vyznač tečkami studny A, B, C a domky 1, 2, 3. Velká pole počítej od levého dolního rohu doprava a nahoru. Dokresli studny i domky.
+  - Vybarvi každou studnu jinak. U každého domku zapiš tip do tabulky.
+  - 📏 Přilož nulu k tečce domku. Narýsuj čáru ke každé studni a připiš milimetry. ✅ Zapiš nejbližší studnu. Vybarvi domek její barvou.
 rows: [Domek, Můj tip, Nejblíž]
 variants: ["1", "2", "3"]
-reason: Nejkratší cesta mezi dvěma tečkami je přímka. Při shodě použij všechny nejbližší barvy.
-help: U stolu pomozte se sítí a odečtem milimetrů.
+reason: Rovná čára nikde nezachází, proto je mezi dvěma tečkami nejkratší. Její délka ukázala, jestli ti vyšel tip. Stejně si zkrátíš cestu rovně přes hřiště.
+help: Před měřením zkontrolujte polohu teček. Pomozte najít nulu na pravítku a přečíst milimetry.
 challenges:
-  - Ukaž cestu svého domku ke studni.
-  - Který domek má svou studnu nejblíž ze všech?
-  - Posuň C o 5 cm vlevo. Tipni a změř, kolik domků změní studnu.
+  child: Od domku 3 choď prstem jen po čarách. Která studna je nejblíž? O kolik velkých polí?
+  teen: Posuň studnu C o 5 velkých polí doleva. Tipni a změř, kolik domků změní studnu.
+easier: Dospělý nakreslí mapu. Tipni a změř jen studny u domku 1.
+next: Kudy se k vodě dostanou zvířata přes silnici?
 how: 🛠️ Nakresli mapu
 why: 💡 Pochop vzdálenost
 test: 🧪 Porovnej studny
 improve: 🚀 Zkus víc
-gap: Strana pole
+gap: Strana velkého pole

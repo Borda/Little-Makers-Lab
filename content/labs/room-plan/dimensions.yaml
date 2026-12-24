@@ -1,9 +1,11 @@
 # All lengths in centimetres. Furniture and room sizes are full-size footprints.
-scale: 50
+scale: 20
 room: [400, 200]
 desk: [120, 60]
-bed: [200, 90]
+bed: [200, 80]
 # Measurements on paper
-square: 0.2
-offsets: [0, 1, 2]
+paper: [29.5, 21]
+room_corner: [4.5, 3]
+square: 0.5
+offsets: [0, 2.5, 5]
 paper_thickness: 0.018

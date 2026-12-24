@@ -1,30 +1,30 @@
 title: Malířský vzorník
 question: 🔮 Odhadni – Jak se změní žlutá po každé kapce modré?
 materials:
-  - item: 🎨 Tekuté dětské tempery
-    detail: 20 kapek žluté, 2 modré (+ 1 do výzvy)
+  - item: 🎨 Omyvatelné tempery
+    detail: 20 kapek žluté, 5 modré
   - item: 📄 Bílá čtvrtka
-    detail: asi 15 × 6 cm
+    detail: na kartu 15 × 6 cm a odstřižek
+  - item: 🧾 Papírová utěrka
 tools:
-  - item: ⬜ Čisté víčko
-    alternative: paleta
-  - item: 🖌️ Plochý štětec, ✏️ tužka a 📏 pravítko
-  - item: ✂️ Nůžky
-  - item: 🧴 2 kapátka
-    alternative: lahvičky s kapací špičkou
+  - item: 🧢 Čisté ploché víčko
+    detail: Ø asi 6 cm
+  - item: 🖌️ Štětec a 🧴 2 kapátka
+  - item: ✂️ Dětské nůžky, ✏️ tužka a 📏 pravítko
 steps:
-  - Na čtvrtku narýsuj vedle sebe 3 čtverce. Pod ně napiš 0, 1, 2. Zapiš tipy na odstíny. Vyber, pro co mícháš barvu.
-  - 🧑 S dospělým nakapej na víčko 20 kapek žluté. Tence vybarvi políčko 0.
-  - Přidej kapku modré. Štětcem míchej, až zmizí pruhy. Stejně tence vybarvi políčko 1.
-  - Přidej další kapku modré, zamíchej a vybarvi 2. ⏳ Počkej 10 minut, až vše zaschne. Pak porovnej odstíny ve stejném světle a zapiš je.
+  - Vystřihni kartu 15 × 6 cm. Narýsuj tři políčka, pod ně napiš 0, 1, 2. Zapiš tipy a vyber, na co barvu mícháš.
+  - 🧑 Dospělý ověří věk na obalu barev. Nakapej do víčka 20 kapek žluté. Tence vybarvi políčko 0.
+  - Přidej 1 kapku modré. Míchej štětcem, až zmizí pruhy. Stejně tence vybarvi políčko 1.
+  - Přidej druhou kapku, zamíchej a vybarvi políčko 2. ⏳ Počkej 10 minut. Porovnej suché odstíny ve stejném světle a pojmenuj je. Umyj si ruce.
 rows: [Kapek modré, Můj tip, Odstín]
 variants: ["0", "1", "2"]
-reason: Každá tempera pohltí jinou část světla. S každou kapkou se mění světlo, které se od vzorku odráží k tobě.
-help: Doma u stolu ověřte věk na obalu a pomozte s kapáním. Rozlitou barvu hned utřete. Pak si umyjte ruce.
+reason: Barva část světla pohltí a zbytek odrazí k tobě. Modrá pohltí další část, proto se vrátí jiné světlo a vidíš jiný odstín. Vyšel ti tip? Koukni na trávu přes barevný obal od bonbonu. Co se změní?
+help: Pomozte s kapáním. Hustou barvu předem zřeďte vodou. Nesmí do pusy, rozlitou hned utřete.
 challenges:
-  - Vyber barvu na dračí šupiny a dej odstínu jméno.
-  - Seřaď suché odstíny od nejžlutějšího. Které dva jsou si nejblíž?
-  - Tipni odstín. Hned vmíchej 3. modrou kapku do zbytku. Natři tenký vzorek vedle. Srovnej po 10 min.
+  child: Seřaď suché odstíny. Po které kapce se barva změnila víc?
+  teen: Vyber 1 až 3 kapky modré navíc. Tipni odstín a natři odstřižek.
+easier: Mladší malíř počítá kapky nahlas a vymyslí jméno každému odstínu.
+next: Kapky máš spočítané. Co udělají lžíce sirupu?
 how: 🛠️ Postav si malířskou dílnu
 why: 💡 Pochop změnu barvy
 test: 🧪 Vyzkoušej tři vzorky
@@ -32,18 +32,36 @@ improve: 🚀 Vylepši vzorník
 gap: Jedno políčko
 construction:
   - [
-      "Čtvrtka na šířku",
-      "Polož bílou čtvrtku na stůl delší stranou k sobě. Pravítkem zkontroluj, že měří asi 15 × 6 cm. Pod čtverci nech místo na čísla.",
+      "Vystřihni kartu",
+      "Narýsuj na čtvrtku obdélník 15 × 6 cm. Vystřihni ho dětskými nůžkami. Odstřižek si nech na zkoušení. Polož kartu delší stranou k sobě.",
     ]
   - [
-      "Tři okénka",
-      "Narýsuj vedle sebe tři čtverce o straně 3 cm. Nech mezi nimi mezery. Pod ně napiš zleva 0, 1 a 2. Kolik kapek modré bude v každém vzorku?",
+      "Narýsuj tři políčka",
+      "Narýsuj vedle sebe tři políčka se stranou 3 cm. Mezi nimi a na krajích nech 15 mm. Napiš pod ně zleva 0, 1 a 2. Je číslo pod každým políčkem?",
     ]
   - [
-      "Žlutá na víčku",
-      "🧑 S dospělým zkontroluj věk na obalu barev. Do čistého víčka nakapej 20 kapek žluté. Na modrou si odlož druhé kapátko. Rozlitou barvu hned utři.",
+      "Nakapej žlutou",
+      "Stiskni balónek kapátka, ponoř špičku do žluté a balónek pusť. Barva vystoupá nahoru. Nad víčkem tiskni jemně a počítej do 20 kapek. Druhé kapátko nech na modrou. Máš lahvičky s kapací špičkou? Kapej rovnou z nich.",
     ]
   - [
-      "První vzorek",
-      "Namoč jen konec plochého štětce do žluté. Přebytek otři o okraj víčka. Tenkou vrstvou vybarvi čtverec 0. Zbytek žluté nech na víčku pro další směsi.",
+      "Vybarvi políčko 0",
+      "Namoč konec štětce do žluté. Otři ho o okraj víčka, aby nekapal. Tence vybarvi políčko 0. Zbytek žluté nech ve víčku.",
     ]
+  - [
+      "Přikápni modrou",
+      "Kápni do žluté jen 1 kapku modré. Míchej štětcem dokola i u okraje víčka. Přestaň, až neuvidíš žádný pruh. Jaká barva vznikla?",
+    ]
+  - [
+      "Vybarvi políčka 1 a 2",
+      "Otři štětec o okraj a tence vybarvi políčko 1. Pak kápni do víčka druhou kapku modré. Znovu míchej, až zmizí pruhy, a vybarvi políčko 2. Láká tě výzva s kapkami navíc? Zkus ji hned, než zbytek zaschne, a nech odstřižek také uschnout.",
+    ]
+  - [
+      "Nech uschnout",
+      "Nech kartu ležet. ⏳ Počkej 10 minut. Leskne se barva ještě mokře? Čekej dál. Suché odstíny porovnej vedle sebe ve stejném světle a zapiš jejich jména. Který se hodí na to, co chceš malovat?",
+    ]
+checks:
+  - [
+      "V políčku jsou modré pruhy",
+      "Míchej dál i u okraje víčka. Pak natři nový vzorek na odstřižek a polož ho vedle karty.",
+    ]
+  - ["Barva přetekla přes čáry", "Odsaj ji rohem papírové utěrky. Příště otři štětec o okraj víčka a maž tenčeji."]

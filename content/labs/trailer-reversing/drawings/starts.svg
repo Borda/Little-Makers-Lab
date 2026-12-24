@@ -1,38 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 180 62" role="img">
-  <title>Three trailer starts with an aligned, left or right axle dot</title>
-  <defs>
-    <g id="truck">
-      <path d="M-21-6h19v12h-19q-3 0-3-3v-6q0-3 3-3Z" fill="#54aeb3" stroke="#235967" stroke-width="1.5"/>
-      <path d="M-20-4h5v8h-5Z" fill="#205970"/>
-      <path d="M-8-3H0v6h-8Z" fill="#dfb67a" stroke="#805733" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 41.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three starts with the dot on the line, one square to the left and one square to the right</title>
+  <g transform="translate(17 4.5)">
+    <g transform="translate(0 0) rotate(90)">
+      <g>
+        <rect x="-3.8" y="-13.9" width="34.9" height="27.8" rx="0.0" fill="#FFFFFF" stroke="#4A6273" stroke-width="0.7"/>
+        <path d="M-3.8 -13.9V13.9M0.0 -13.9V13.9M3.8 -13.9V13.9M7.5 -13.9V13.9M11.2 -13.9V13.9M15.0 -13.9V13.9M18.8 -13.9V13.9M22.5 -13.9V13.9M26.2 -13.9V13.9M30.0 -13.9V13.9M-3.8 -11.2H31.1M-3.8 -7.5H31.1M-3.8 -3.8H31.1M-3.8 3.8H31.1M-3.8 7.5H31.1M-3.8 11.2H31.1" fill="none" stroke="#A9C4D6" stroke-width="0.5"/>
+        <path d="M-3.8 0H31.1" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
+        <path d="M0.0 -7.5V7.5" fill="none" stroke="#153449" stroke-width="1.2"/>
+        <circle cx="0.0" cy="0.0" r="1.1" fill="#FAC151" stroke="#8A5A12" stroke-width="0.5"/>
+        <path d="M18.8 -7.5V7.5" fill="none" stroke="#153449" stroke-width="1.2"/>
+        <circle cx="18.8" cy="0.0" r="1.1" fill="#FAC151" stroke="#8A5A12" stroke-width="0.5"/>
+      </g>
+      <g>
+        <rect x="22.2" y="-10.9" width="0.7" height="21.8" rx="0.0" fill="#D3A066" stroke="#8F4A26" stroke-width="0.56"/>
+        <rect x="21.4" y="-7.5" width="2.2" height="15.0" rx="0.3" fill="#8FD0F5" stroke="#1F4E86" stroke-width="0.8"/>
+        <rect x="16.9" y="-12.5" width="11.2" height="2.7" rx="0.4" fill="#F57D66" stroke="#9C2F22" stroke-width="0.8"/>
+        <path d="M18.8 -11.8L18.8 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M20.6 -11.8L20.6 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M22.5 -11.8L22.5 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M24.4 -11.8L24.4 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M26.2 -11.8L26.2 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <rect x="16.9" y="9.8" width="11.2" height="2.7" rx="0.4" fill="#F57D66" stroke="#9C2F22" stroke-width="0.8"/>
+        <path d="M18.8 10.4L18.8 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M20.6 10.4L20.6 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M22.5 10.4L22.5 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M24.4 10.4L24.4 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M26.2 10.4L26.2 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <rect x="-2.2" y="-5.6" width="30.0" height="11.2" rx="0.0" fill="#E9BE85" stroke="#8F4A26" stroke-width="0.8"/>
+        <rect x="9.8" y="-5.6" width="15.0" height="11.2" rx="0.0" fill="#FFD27A" stroke="#8A5A12" stroke-width="0.8"/>
+        <rect x="10.6" y="-4.8" width="13.3" height="9.6" rx="0.0" fill="#F2B65C" stroke="#8A5A12" stroke-width="0.56"/>
+        <circle cx="27.0" cy="0.0" r="0.8" fill="#C5362C" stroke="#FFFFFF" stroke-width="0.4"/>
+      </g>
+      <circle cx="0.0" cy="0.0" r="1.2" fill="#FAC151" stroke="#8A5A12" stroke-width="0.8"/>
     </g>
-    <g id="trailer">
-      <path d="M0-3h27v6H0Z" fill="#e4b772" stroke="#805733" stroke-width="1"/>
-      <path d="M23-10v4m0 12v4" stroke="#be4734" stroke-width="3" stroke-linecap="round"/>
-      <rect x="14" y="-6" width="14" height="12" rx="1" fill="#f8a276" stroke="#99543c" stroke-width="1"/>
-      <circle cx="23" cy="0" r="2" fill="#174d71"/>
+  </g>
+  <g transform="translate(71 4.5)">
+    <g transform="translate(0 0) rotate(90)">
+      <g>
+        <rect x="-3.8" y="-13.9" width="34.9" height="27.8" rx="0.0" fill="#FFFFFF" stroke="#4A6273" stroke-width="0.7"/>
+        <path d="M-3.8 -13.9V13.9M0.0 -13.9V13.9M3.8 -13.9V13.9M7.5 -13.9V13.9M11.2 -13.9V13.9M15.0 -13.9V13.9M18.8 -13.9V13.9M22.5 -13.9V13.9M26.2 -13.9V13.9M30.0 -13.9V13.9M-3.8 -11.2H31.1M-3.8 -7.5H31.1M-3.8 -3.8H31.1M-3.8 3.8H31.1M-3.8 7.5H31.1M-3.8 11.2H31.1" fill="none" stroke="#A9C4D6" stroke-width="0.5"/>
+        <path d="M-3.8 0H31.1" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
+        <path d="M0.0 -7.5V7.5" fill="none" stroke="#153449" stroke-width="1.2"/>
+        <circle cx="0.0" cy="0.0" r="1.1" fill="#FAC151" stroke="#8A5A12" stroke-width="0.5"/>
+        <path d="M18.8 -7.5V7.5" fill="none" stroke="#153449" stroke-width="1.2"/>
+        <circle cx="18.8" cy="0.0" r="1.1" fill="#FAC151" stroke="#8A5A12" stroke-width="0.5"/>
+      </g>
+      <g transform="rotate(7.98)">
+        <rect x="22.2" y="-10.9" width="0.7" height="21.8" rx="0.0" fill="#D3A066" stroke="#8F4A26" stroke-width="0.56"/>
+        <rect x="21.4" y="-7.5" width="2.2" height="15.0" rx="0.3" fill="#8FD0F5" stroke="#1F4E86" stroke-width="0.8"/>
+        <rect x="16.9" y="-12.5" width="11.2" height="2.7" rx="0.4" fill="#F57D66" stroke="#9C2F22" stroke-width="0.8"/>
+        <path d="M18.8 -11.8L18.8 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M20.6 -11.8L20.6 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M22.5 -11.8L22.5 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M24.4 -11.8L24.4 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M26.2 -11.8L26.2 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <rect x="16.9" y="9.8" width="11.2" height="2.7" rx="0.4" fill="#F57D66" stroke="#9C2F22" stroke-width="0.8"/>
+        <path d="M18.8 10.4L18.8 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M20.6 10.4L20.6 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M22.5 10.4L22.5 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M24.4 10.4L24.4 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M26.2 10.4L26.2 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <rect x="-2.2" y="-5.6" width="30.0" height="11.2" rx="0.0" fill="#E9BE85" stroke="#8F4A26" stroke-width="0.8"/>
+        <rect x="9.8" y="-5.6" width="15.0" height="11.2" rx="0.0" fill="#FFD27A" stroke="#8A5A12" stroke-width="0.8"/>
+        <rect x="10.6" y="-4.8" width="13.3" height="9.6" rx="0.0" fill="#F2B65C" stroke="#8A5A12" stroke-width="0.56"/>
+        <circle cx="27.0" cy="0.0" r="0.8" fill="#C5362C" stroke="#FFFFFF" stroke-width="0.4"/>
+      </g>
+      <circle cx="0.0" cy="0.0" r="1.2" fill="#FAC151" stroke="#8A5A12" stroke-width="0.8"/>
     </g>
-  </defs>
-  <path d="M2 32h54m6 0h54m6 0h54" stroke="#8ca0a8" stroke-width="1.2" stroke-dasharray="3 2" fill="none"/>
-  <use xlink:href="#truck" transform="translate(25 32)"/>
-  <use xlink:href="#truck" transform="translate(85 32)"/>
-  <use xlink:href="#truck" transform="translate(145 32)"/>
-  <use xlink:href="#trailer" transform="translate(25 32)"/>
-  <use xlink:href="#trailer" transform="translate(85 32) rotate(-9.59)"/>
-  <use xlink:href="#trailer" transform="translate(145 32) rotate(9.59)"/>
-  <g fill="#f8d88a" stroke="#805733" stroke-width="1">
-    <circle cx="25" cy="32" r="2"/>
-    <circle cx="85" cy="32" r="2"/>
-    <circle cx="145" cy="32" r="2"/>
   </g>
-  <g fill="none" stroke="#416c86" stroke-width="1.2" stroke-linecap="round">
-    <path d="M113 28.2H119M116 28.2V32M113.5 32H118.5" stroke-dasharray="none"/>
-    <path d="M173 35.8H179M176 35.8V32M173.5 32H178.5"/>
-    <path d="M119 26V16"/>
-    <path d="M177 38V46"/>
+  <g data-role="dimension">
+    <path d="M67.25 38.5L71 38.5M67.25 36.3L67.25 40.7M71 36.3L71 40.7" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
+    <text data-role="measure" x="88" y="33" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="11.5">1 cm</text>
   </g>
-  <g font-family="Noto Sans, sans-serif" font-weight="bold" font-size="12" fill="#26465e">
-    <text x="119" y="13" text-anchor="middle">1 cm</text>
-    <text x="179" y="58" text-anchor="end">1 cm</text>
+  <g transform="translate(133 4.5)">
+    <g transform="translate(0 0) rotate(90)">
+      <g>
+        <rect x="-3.8" y="-13.9" width="34.9" height="27.8" rx="0.0" fill="#FFFFFF" stroke="#4A6273" stroke-width="0.7"/>
+        <path d="M-3.8 -13.9V13.9M0.0 -13.9V13.9M3.8 -13.9V13.9M7.5 -13.9V13.9M11.2 -13.9V13.9M15.0 -13.9V13.9M18.8 -13.9V13.9M22.5 -13.9V13.9M26.2 -13.9V13.9M30.0 -13.9V13.9M-3.8 -11.2H31.1M-3.8 -7.5H31.1M-3.8 -3.8H31.1M-3.8 3.8H31.1M-3.8 7.5H31.1M-3.8 11.2H31.1" fill="none" stroke="#A9C4D6" stroke-width="0.5"/>
+        <path d="M-3.8 0H31.1" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
+        <path d="M0.0 -7.5V7.5" fill="none" stroke="#153449" stroke-width="1.2"/>
+        <circle cx="0.0" cy="0.0" r="1.1" fill="#FAC151" stroke="#8A5A12" stroke-width="0.5"/>
+        <path d="M18.8 -7.5V7.5" fill="none" stroke="#153449" stroke-width="1.2"/>
+        <circle cx="18.8" cy="0.0" r="1.1" fill="#FAC151" stroke="#8A5A12" stroke-width="0.5"/>
+      </g>
+      <g transform="rotate(-7.98)">
+        <rect x="22.2" y="-10.9" width="0.7" height="21.8" rx="0.0" fill="#D3A066" stroke="#8F4A26" stroke-width="0.56"/>
+        <rect x="21.4" y="-7.5" width="2.2" height="15.0" rx="0.3" fill="#8FD0F5" stroke="#1F4E86" stroke-width="0.8"/>
+        <rect x="16.9" y="-12.5" width="11.2" height="2.7" rx="0.4" fill="#F57D66" stroke="#9C2F22" stroke-width="0.8"/>
+        <path d="M18.8 -11.8L18.8 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M20.6 -11.8L20.6 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M22.5 -11.8L22.5 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M24.4 -11.8L24.4 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M26.2 -11.8L26.2 -10.4" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <rect x="16.9" y="9.8" width="11.2" height="2.7" rx="0.4" fill="#F57D66" stroke="#9C2F22" stroke-width="0.8"/>
+        <path d="M18.8 10.4L18.8 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M20.6 10.4L20.6 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M22.5 10.4L22.5 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M24.4 10.4L24.4 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <path d="M26.2 10.4L26.2 11.8" fill="none" stroke="#9C2F22" stroke-width="0.48"/>
+        <rect x="-2.2" y="-5.6" width="30.0" height="11.2" rx="0.0" fill="#E9BE85" stroke="#8F4A26" stroke-width="0.8"/>
+        <rect x="9.8" y="-5.6" width="15.0" height="11.2" rx="0.0" fill="#FFD27A" stroke="#8A5A12" stroke-width="0.8"/>
+        <rect x="10.6" y="-4.8" width="13.3" height="9.6" rx="0.0" fill="#F2B65C" stroke="#8A5A12" stroke-width="0.56"/>
+        <circle cx="27.0" cy="0.0" r="0.8" fill="#C5362C" stroke="#FFFFFF" stroke-width="0.4"/>
+      </g>
+      <circle cx="0.0" cy="0.0" r="1.2" fill="#FAC151" stroke="#8A5A12" stroke-width="0.8"/>
+    </g>
+  </g>
+  <g data-role="dimension">
+    <path d="M133 38.5L136.8 38.5M133 36.3L133 40.7M136.8 36.3L136.8 40.7" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
+    <text data-role="measure" x="150" y="33" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="11.5">1 cm</text>
   </g>
 </svg>

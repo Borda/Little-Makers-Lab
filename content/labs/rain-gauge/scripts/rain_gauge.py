@@ -1,16 +1,15 @@
 """Build the cut-bottle rain gauge and verify the dose marks in the straight section.
 
-Purpose: Give the illustrator the taped rim, visible water level and marked strip at working scale.
+Purpose: Give the illustrator the taped rim, the water at zero, the marked strip and one waiting dose at working scale.
 Scope: Read centimetres and millilitres from out/geometry.json. The bottle has a simplified tapered foot and a
-    constant cylindrical cross section above it. The scene shows the level after the third calibration dose.
+    constant cylindrical cross section above it. The scene stops before the first dose, so it hides the result.
 Usage: Run make model rain-gauge or make render rain-gauge from the repository root.
-Outputs: Add the gauge and tabletop to the shared studio and print the scale spacings and rim clearance.
+Outputs: Add the gauge, a small jug and the tabletop to the shared studio and print the scale spacings and rim clearance.
 Failure: Raise ValueError if the molded foot or the cut rim encroaches on a dose interval.
 Used by: The shared Blender studio for model checks and illustrated editions of the rain gauge.
 """
 
-from itertools import pairwise
-from math import cos, isclose, sin, tau
+from math import cos, pi, sin, tau
 
 import bpy
 from studio import box, dimensions, light, material
@@ -40,7 +39,7 @@ def _vessel(name, profile, finish, *, ring=False):
 
 
 def assemble() -> None:
-    """Check the three equal dose intervals, then frame the finished collector."""
+    """Check the three equal dose intervals, then frame the gauge at zero beside its first dose."""
     d = dimensions()
     r, h, wall = d["diameter"] / 2, d["height"], d["wall"]
     foot, zero = d["foot_height"], d["zero"]
@@ -60,9 +59,12 @@ def assemble() -> None:
     area = sum(a.co.cross(b.co).z for a, b in zip(opening, opening[1:] + opening[:1])) / 2
     rise = d["dose_ml"] / area
     levels = [zero + i * rise for i in range(d["doses"] + 1)]
-    tape_depth = 0.6
-    if levels[-1] >= h - tape_depth:
-        raise ValueError("The third dose must stay below the rim tape")
+    tape_depth = d["rim_tape"]
+    low, high = d["strip_bottom"], d["strip_bottom"] + d["strip_length"]
+    if levels[-1] >= h - tape_depth or high > h - tape_depth:
+        raise ValueError("The third dose and the strip must stay below the rim tape")
+    if not low < zero < levels[-1] < high:
+        raise ValueError("Every mark must fit on the strip")
     amber = material("Paper tape", (0.95, 0.64, 0.12), (9, 9, 9), 0.005)
     _vessel(
         "Covered cut rim",
@@ -71,21 +73,31 @@ def assemble() -> None:
         ring=True,
     )
     ink = material("Marker", (0.021, 0.025, 0.028), (1, 1, 1), 0)
-    box("Scale tape", (0, -r, (zero + levels[-1]) / 2), (1.2, 0.115, levels[-1] - zero + 1), amber, 0.035)
-    marks = [box("Level mark", (0, -r - 0.067, z), (0.86, 0.033, 0.059), ink, 0.009) for z in levels]
-    for low, high in pairwise(marks):
-        volume = (high.location.z - low.location.z) * area
-        if not isclose(volume, d["dose_ml"], abs_tol=0.001):
-            raise ValueError(f"Marked interval encloses {volume:.3f} ml")
+    box("Scale tape", (0, -r, (low + high) / 2), (d["strip_width"], 0.115, d["strip_length"]), amber, 0.035)
+    mark = box("Zero mark", (0, -r - 0.067, zero), (0.8 * d["strip_width"], 0.033, 0.12), ink, 0.009)
     blue = material("Water in bottle", (0.072, 0.42, 0.65), (1, 1, 1), 0, 0.18)
-    water = _vessel(
-        "Three doses", [(0.8 * r - wall - 0.01, wall), (bore - 0.01, foot), (bore - 0.01, levels[-1])], blue
+    water = _vessel("Water at zero", [(0.8 * r - wall - 0.01, wall), (bore - 0.01, foot), (bore - 0.01, zero)], blue)
+    if abs(max(vertex.co.z for vertex in water.data.vertices) - mark.location.z) > 0.001:
+        raise ValueError("The water surface must align with the zero mark")
+
+    # A small jug holds the first dose. Its level follows from the dose volume.
+    x, jug, jug_h = 9.5, 2.5, 5.5
+    dose = d["dose_ml"] / (pi * (jug - wall) ** 2)
+    if dose >= jug_h:
+        raise ValueError("The jug must hold one dose")
+    glass = _vessel("Jug", [(jug, 0), (jug, jug_h), (jug - wall, jug_h), (jug - wall, wall)], clear)
+    glass.location.x = x
+    fill = _vessel("One dose", [(jug - wall - 0.01, wall), (jug - wall - 0.01, wall + dose)], blue)
+    fill.location.x = x
+    bpy.ops.mesh.primitive_torus_add(
+        major_radius=1.35, minor_radius=0.2, location=(x + jug + 0.95, 0, 0.55 * jug_h), rotation=(pi / 2, 0, 0)
     )
-    if not isclose(max(vertex.co.z for vertex in water.data.vertices), marks[-1].location.z, abs_tol=0.001):
-        raise ValueError("The final water surface must align with the third mark")
+    bpy.context.object.data.materials.append(clear)
+    for share in (0.5, 1):
+        box("Jug mark", (x, -jug - 0.02, wall + share * dose), (1, 0.03, 0.07), ink, 0.009)
     print(f"Dose rise {10 * rise:.2f} mm × 3, cylindrical area {area:.2f} cm², rim clearance {h - levels[-1]:.2f} cm.")
 
-    table = material("Oat laminate", (0.66, 0.58, 0.48), (9, 9, 9), 0.005)
+    table = material("Oat laminate", (0.80, 0.73, 0.63), (9, 9, 9), 0.005)
     box("Table", (0, 0, -0.5), (250, 250, 1), table, 0)
     light((-12, -16, 24), (0, 0, 6), 5200, 14)
     light((15, 11, 20), (0, 0, 5), 3900, 15)

@@ -1,40 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450">
-  <rect data-map="hide" width="900" height="450" rx="25" fill="#244b4b"/>
-  <path d="M56 326 129 98l412-2-29 269z" fill="#173638"/>
-  <path d="M58 303 129 77l414 2-38 262z" fill="#a16b49" stroke="#cc9669" stroke-width="8" stroke-linejoin="round"/>
-  <path d="m105 284 54-177 347 2-30 200z" fill="#cfaa7b" stroke="#704d3a" stroke-width="7" stroke-linejoin="round"/>
-  <g transform="translate(237 191) rotate(-12)">
-    <rect x="-37" y="-35" width="74" height="80" rx="14" fill="#234b78"/>
-    <rect x="-37" y="-43" width="74" height="74" rx="13" fill="#3675aa" stroke="#234b78" stroke-width="4"/>
-    <g transform="translate(0 -6)"><circle cx="-20" cy="-20" r="6.3" fill="#fff5d5"/><circle cx="0" cy="0" r="6.3" fill="#fff5d5"/><circle cx="20" cy="20" r="6.3" fill="#fff5d5"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two dice in a tray beside a tally sheet with its first mark</title>
+  <rect data-map="hide" x="0" y="0" width="900" height="450" rx="25" fill="#4F8580" stroke="none" stroke-width="0"/>
+  <path d="M50 95H478V400H50z" fill="#A16B49" stroke="#8F4A26" stroke-width="6"/>
+  <path d="M64 109H464V386H64z" fill="#CFAA7B" stroke="#8F4A26" stroke-width="4"/>
+  <g transform="translate(202 262) rotate(-14)">
+    <rect x="-29" y="-29" width="58" height="65.25" rx="10.15" fill="#1F4E86" stroke="#1F4E86" stroke-width="2.9"/>
+    <rect x="-29" y="-29" width="58" height="58" rx="10.15" fill="#3675AA" stroke="#1F4E86" stroke-width="2.9"/>
+    <circle cx="-15.95" cy="-15.95" r="5.8" fill="#FFF5D5" stroke="#FFF5D5" stroke-width="0.5"/>
+    <circle cx="0" cy="0" r="5.8" fill="#FFF5D5" stroke="#FFF5D5" stroke-width="0.5"/>
+    <circle cx="15.95" cy="15.95" r="5.8" fill="#FFF5D5" stroke="#FFF5D5" stroke-width="0.5"/>
   </g>
-  <g transform="translate(376 214) rotate(13)">
-    <rect x="-37" y="-35" width="74" height="80" rx="14" fill="#8d452b"/>
-    <rect x="-37" y="-43" width="74" height="74" rx="13" fill="#e6793d" stroke="#8d452b" stroke-width="4"/>
-    <g transform="translate(0 -6)"><circle cx="-20" cy="-20" r="6.3" fill="#fff5d5"/><circle cx="20" cy="-20" r="6.3" fill="#fff5d5"/><circle cx="0" cy="0" r="6.3" fill="#fff5d5"/><circle cx="-20" cy="20" r="6.3" fill="#fff5d5"/><circle cx="20" cy="20" r="6.3" fill="#fff5d5"/></g>
+  <g transform="translate(318 218) rotate(13)">
+    <rect x="-29" y="-29" width="58" height="65.25" rx="10.15" fill="#9C2F22" stroke="#9C2F22" stroke-width="2.9"/>
+    <rect x="-29" y="-29" width="58" height="58" rx="10.15" fill="#E6793D" stroke="#9C2F22" stroke-width="2.9"/>
+    <circle cx="-15.95" cy="-15.95" r="5.8" fill="#FFF5D5" stroke="#FFF5D5" stroke-width="0.5"/>
+    <circle cx="15.95" cy="-15.95" r="5.8" fill="#FFF5D5" stroke="#FFF5D5" stroke-width="0.5"/>
+    <circle cx="0" cy="0" r="5.8" fill="#FFF5D5" stroke="#FFF5D5" stroke-width="0.5"/>
+    <circle cx="-15.95" cy="15.95" r="5.8" fill="#FFF5D5" stroke="#FFF5D5" stroke-width="0.5"/>
+    <circle cx="15.95" cy="15.95" r="5.8" fill="#FFF5D5" stroke="#FFF5D5" stroke-width="0.5"/>
   </g>
-  <path d="M558 97h246l20 260H549z" fill="#173638"/>
-  <path d="M547 87h246l20 260H537z" fill="#fff5dd" stroke="#d4c29f" stroke-width="5"/>
-  <path d="M593 103v228" stroke="#c3a8a0" stroke-width="3"/>
-    <text x="575" y="124" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">2</text>
-    <text x="575" y="145" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">3</text>
-    <path d="M614 133v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="166" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">4</text>
-    <path d="M614 154v14 M635 154v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="187" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">5</text>
-    <path d="M614 175v14 M635 175v14 M656 175v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="208" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">6</text>
-    <path d="M614 196v14 M635 196v14 M656 196v14 M677 196v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="229" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">7</text>
-    <path d="M614 217v14 M635 217v14 M656 217v14 M677 217v14 M698 217v14 M719 217v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="250" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">8</text>
-    <path d="M614 238v14 M635 238v14 M656 238v14 M677 238v14 M698 238v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="271" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">9</text>
-    <path d="M614 259v14 M635 259v14 M656 259v14 M677 259v14 M698 259v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="292" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">10</text>
-    <path d="M614 280v14 M635 280v14 M656 280v14 M677 280v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="313" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">11</text>
-    <path d="M614 301v14 M635 301v14 M656 301v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
-    <text x="575" y="334" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="17" fill="#234256">12</text>
-    <path d="M614 322v14 M635 322v14 M656 322v14" fill="none" stroke="#234256" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M516 0H875A25 25 0 0 1 900 25V425A25 25 0 0 1 875 450H516z" fill="#FFF8E6" stroke="none" stroke-width="0"/>
+  <path d="M516 0V450" fill="none" stroke="#4A6273" stroke-width="4"/>
+  <text data-role="reading" x="570" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="46">4</text>
+  <text data-role="reading" x="570" y="121" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="46">5</text>
+  <text data-role="reading" x="570" y="181" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="46">6</text>
+  <text data-role="reading" x="570" y="241" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="46">7</text>
+  <text data-role="reading" x="570" y="301" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="46">8</text>
+  <text data-role="reading" x="570" y="361" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="46">9</text>
+  <text data-role="reading" x="570" y="421" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="46">10</text>
+  <path d="M640 266.0V304.0" fill="none" stroke="#153449" stroke-width="6"/>
 </svg>

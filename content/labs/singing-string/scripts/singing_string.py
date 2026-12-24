@@ -54,8 +54,9 @@ def assemble() -> None:
     walnut = material("Dark fingerboard", (0.15, 0.066, 0.035), (2, 15, 5), 0.008, 0.30)
     nylon = material("Light nylon strings", (0.88, 0.81, 0.65), (10, 10, 10), 0.005, 0.33)
     trim = material("Fret and tuning hardware", (0.59, 0.55, 0.47), (15, 15, 15), 0.006, 0.28)
-    cloth = material("Green folded cloth", (0.11, 0.39, 0.29), (21, 21, 25), 0.023, 0.8)
-    table = material("Blue tabletop", (0.22, 0.38, 0.44), (8, 8, 8), 0.014)
+    cloth = material("Blue folded cloth", (0.12, 0.38, 0.72), (21, 21, 25), 0.023, 0.8)
+    towel = material("Purple towel cloth", (0.42, 0.33, 0.62), (21, 21, 25), 0.02, 0.85)
+    table = material("Pale tabletop", (0.60, 0.68, 0.70), (8, 8, 8), 0.014)
     _body(d, maple)
     box("Neck", (37, 0, depth - 1.06), (32, 6, 2.45), walnut, 0.25)
     box("Head", (57.5, 0, depth - 1.12), (9, 7.3, 1.55), maple, 0.45)
@@ -70,12 +71,19 @@ def assemble() -> None:
         if fret_x >= 21.3:
             box("Fret", (fret_x, 0, d["fretboard_top"] + 0.05), (0.15, 5.85, 0.1), trim, 0.04)
     for index in range(6):
-        y = (index - 2.5) * string_pitch
+        y = (2.5 - index) * string_pitch
         box("Acoustic string", ((bridge + nut) / 2, y, string_z), (base_length, 0.06, 0.06), nylon, 0.025)
-    pad = box("Folded cloth", (49.8, -0.5, string_z - 0.32), (3.4, 5, 0.64), cloth, 0.19)
-    if pad.location.y + pad.dimensions.y / 2 >= 2.5 * string_pitch - 0.03 or not isclose(base_length, 65):
-        raise ValueError("The folded cloth needs to leave the full example open scale free.")
-    print(f"Open scale {base_length:g} cm; free string clears folded cloth by 0.47 cm.")
-    box("Padded table", (17, 0, -0.5), (125, 80, 1), table, 0.1)
+    # The free string lies nearest to the child, so the cloth comes in from the far side and hangs over the neck there.
+    cloth_x, cloth_edge = d["cloth_x"], d["cloth_edge"]
+    box("Folded cloth", (cloth_x, (cloth_edge + 3.6) / 2, string_z - 0.42), (4, 3.6 - cloth_edge, 0.84), cloth, 0.19)
+    box("Hanging end of the cloth", (cloth_x, 3.5, string_z - 2.4), (4, 0.4, 4.6), cloth, 0.15)
+    string_gap = cloth_edge + 2.5 * string_pitch - 0.03
+    finger_gap = bridge + base_length / 2 ** (2 / 12) - cloth_x - 2
+    if string_gap <= 0.3 or finger_gap <= 5 or not isclose(base_length, 65):
+        raise ValueError("The folded cloth needs to leave the free string and the second fret clear.")
+    print(f"Open scale {base_length:g} cm; free string clears folded cloth by {string_gap:.2f} cm.")
+    print(f"Folded cloth ends {finger_gap:.1f} cm before fret 2.")
+    box("Purple towel", (18, 0, -0.2), (90, 40, 0.4), towel, 0.15)
+    box("Tabletop", (17, 0, -0.9), (125, 80, 1), table, 0.1)
     light((-20, -32, 62), (10, 0, 6), 6200, 23)
     light((42, 30, 48), (22, 0, 6), 5200, 22)

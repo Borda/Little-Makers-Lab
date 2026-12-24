@@ -1,9 +1,18 @@
-# Centimetres. Three teaspoons of extract and one teaspoon of sample fill each cup.
+# Centimetres. Three teaspoons of extract fill each front cup. Four teaspoons of a sample fill each back cup.
 cup_radius: 2
 cup_wall: 0.13
 cup_height: 4.1
 cup_base: 0.23
-dose_ml: 20
+extract_ml: 15
+sample_ml: 20
+spoon_ml: 5
 spacing: 5.85
-paper: [2.4, 4.2, 0.032]
+row_gap: 6.4
+paper: [3, 6, 0.032]
+bare_end: 1.6
+strip_gap: 0.6
 spot_radius: 0.75
+plate_radius: 8.5
+plate_well: 6.5
+plate_height: 1.5
+plate_x: 17.5

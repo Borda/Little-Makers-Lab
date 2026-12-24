@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: cloud-tracing
 views:
   preview: { position: [-7, -100, 2], target: [0, 0, 0], lens: 71, size: [1440, 880] }
   lab: { position: [0, -100, 0], target: [0, 0, 0], lens: 72, size: [1440, 760] }
 minutes: 15
 age: 7–12
+next: tilted-rain
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 min
-comparison: drawings/traces.svg
+comparison: drawings/causes.svg

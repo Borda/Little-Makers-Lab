@@ -1,11 +1,18 @@
-# Centimetres. Each switch joins one branch in the traced paper circuit.
-board_width: 23
-board_depth: 10.5
+# Centimetres from the middle of an A5 sheet. Each switch joins one branch of the drawn circuit.
+board_width: 21
+board_depth: 14.8
 board_thickness: 0.06
+house_width: 14
+floor_height: 4
+house_bottom: -3.6
+roof_height: 2
 tile_size: 3
 tile_thickness: 0.09
-switch_x: 1.8
-branch_rows: [-2.4, 2.4]
-rail_x: 7.8
-lamp_x: -3.2
-lamp_radius: 0.85
+switch_x: 1.5
+branch_rows: [-1.6, 2.4]
+rail_x: 9
+battery_y: -5.6
+battery_width: 4
+battery_height: 1.2
+lamp_x: -3.5
+lamp_radius: 0.8

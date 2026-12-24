@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: saturn-rings
 views:
   preview: { position: [-10, -26, 19], target: [0, 0, 3], scale: 19, size: [1440, 880] }
-  lab: { position: [1, -28, 17], target: [0, 0, 3], scale: 19, size: [1440, 760] }
-minutes: 25
+  lab: { position: [1, -28, 17], target: [0, 0, 3], scale: 22.5, size: [1440, 600] }
+minutes: 35
 age: 7–12
+next: side-view
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 14 cm
 comparison: drawings/views.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

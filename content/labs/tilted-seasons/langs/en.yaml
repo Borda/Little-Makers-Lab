@@ -1,26 +1,31 @@
 title: Seasons on Earth
-question: 🔮 Predict – Which pole will get light?
+question: 🔮 Predict – The Sun always shines. When is each pole dark?
 materials:
-  - item: 🟨 Tape for poles and positions
-  - item: 🟤 Modelling clay ring
-    alternative: small tape roll
+  - item: 🟨 Paper tape
+    detail: 6 torn pieces, 2 × 2 cm
+  - item: 🟤 Modelling clay
+    detail: 15 cm roll
+  - item: 📄 1 stiff paper
+    detail: 10 × 15 cm
+    alternative: postcard
 tools:
   - item: ⚽ 1 pale matte ball, about 8 cm
   - item: 🔦 1 dim, cool LED torch, 📚 books
   - item: 📏 Ruler, 🖊️ marker
 steps:
-  - Mark opposite poles N and S on the ball. Seat it in the ring, N tilted up.
-  - 🧑 In dim light, mark A, B, C as shown. An adult props the torch at ball-centre height.
-  - Pick a pole for a camp. Guess which will be lit. Put the ball and ring on A. 🧑 An adult aims at the centre.
-  - ✅ Record lit poles. Move the ball and ring to B and C. Keep pole N pointing along the arrows.
-rows: [Position, My guess, Light hits]
+  - Stick tapes N and S opposite on the ball. Seat it in the ring on the paper, N slanting up along the arrow.
+  - Stick a cross mid-table. Measure 30 cm from it to A, B and C.
+  - Centre the paper on A. Pick a pole for a camp. Write your guesses. 🧑 An adult props the torch on books. Light only the ball, not eyes.
+  - ✅ What is fully lit? Write N, S, both or none. Slide the paper to B, then C, arrow still right. Turn the torch to the ball.
+rows: [Place, My guess, In light]
 variants: [A, B, C]
-reason: Where light lands steeply, it squeezes onto a smaller area and warms more, so it is summer. Where it slants, it spreads out and winter comes. The low morning Sun warms as weakly.
-help: Aim only at the ball. Stop if dazzled. Pivot the torch about its lens centre.
+reason: The arrow never turned, so first north leaned towards the torch, then south. So does Earth towards the Sun. Steep light lands on a smaller area, warms it more and brings summer. Slanting light spreads out and warms less, like the morning Sun.
+help: Dim the room. Light only the ball, never eyes. If dazzled, switch off.
 challenges:
-  - Point to the camp in light.
-  - How often was camp lit?
-  - At A, point N up. Predict and count lit poles.
+  child: Measure N to the nearest light edge at A and B. How many mm differ?
+  teen: Turn N straight up. Guess the lit poles at A, B and C. Test it.
+easier: Start with A only. Run a finger over the ball where the light ends.
+next: Slanting light spread out. What does faraway light do?
 how: 🛠️ Tilt a model Earth
 why: 💡 Understand the seasons
 test: 🧪 Compare the poles
@@ -28,18 +33,35 @@ improve: 🚀 Try another tilt
 gap: From lens to ball centre
 construction:
   - [
-      "Mark poles",
-      "Write N and S on two tape pieces. Stick them opposite on the ball. From the side, would a line joining them pass through the centre?",
+      "Mark the poles",
+      "Write N and S on two 2 × 2 cm pieces of tape. N is north, S is south. Stick them exactly opposite each other on the ball. Look from the side. Would a line joining the tapes pass through the centre of the ball?",
     ]
   - [
-      "Tilt north",
-      "Shape a clay ring. Seat the ball in it and turn it until N points up and right, halfway between ceiling and wall. Does the ball stay put?",
+      "Close the ring",
+      "Roll the clay into a roll 15 cm long and 1 cm thick, like a finger. Bend it into a ring and press the ends together. Is the hole smaller than the ball?",
     ]
   - [
-      "Mark three spots",
-      "Put the torch mid-table. Measure 30 cm from the lens centre left for A, away from you for B and right for C. Draw a right arrow on each tape mark.",
+      "Seat the ball",
+      "Press the ring onto the middle of the paper. Beside it draw an arrow towards a shorter side of the paper. Seat the ball so that N points along the arrow and up, halfway between ceiling and wall. Does the ball stay put?",
     ]
   - [
-      "Match heights",
-      "Centre ring and ball on A. 🧑 An adult props the torch on books until the lens is level with the ball’s centre. Check where N points. Light only the ball.",
+      "Mark the places",
+      "On four pieces of tape write A, B, C and a cross. Stick the cross in the middle of the table. From it measure 30 cm left to A, away from you to B and right to C. Stick the tapes down.",
+    ]
+  - [
+      "Match the heights",
+      "Centre the paper on A, arrow to the right. 🧑 An adult lays the torch on books. The lens is above the cross and level with the centre of the ball.",
+    ]
+  - [
+      "Turn the torch to the ball",
+      "Slide the paper to B. The arrow still points right. Turn the books with the torch towards the ball. Keep the lens above the cross. Do the same at C. Is the ball still in the middle of the light?",
+    ]
+checks:
+  - [
+      "N does not follow the arrow",
+      "Turn the ball in the ring. N belongs above the arrow, halfway between ceiling and wall.",
+    ]
+  - [
+      "Light passes above the ball",
+      "Switch off and take a book away. The middle of the lens belongs level with the centre of the ball.",
     ]

@@ -1,49 +1,67 @@
 title: Couvání s přívěsem
-question: 🔮 Odhadni s kamarádem – Přiblíží se tečka při couvání k čáře, nebo se vzdálí?
+question: 🔮 Odhadni – Tečka začne 1 čtvereček od čáry. Kde skončí, až couvneš?
 materials:
-  - item: 📦 Karton 8 × 3 cm a 4 × 3 cm
-  - item: 🧢 2 stejná víčka Ø asi 3 cm, špejle 6 cm
-  - item: 🥤 Brčko 4 cm, páska
-  - item: 🔩 Rozevírací spona, krabička 4 × 3 × 1 cm
+  - item: 📄 Šablona a 📦 karton z krabice od bot
+  - item: 🧢 2 stejná víčka Ø asi 3 cm
+  - item: 🪵 Špejle 6 cm a 🥤 brčko 4 cm
+  - item: 🔩 Rozevírací nýt a 🟨 páska
 tools:
-  - item: 🛒 Autíčko s plochou zádí asi 2 cm vysoko
-  - item: ✂️ Nůžky, šídlo pro dospělého
-  - item: 📏 Pravítko 30 cm, tužka, papír A3 s mřížkou po 1 cm
+  - item: 🚗 Autíčko s plochou zádí
+    detail: asi 2 cm vysoko
+  - item: ✂️ Nůžky, 🟩 lepidlo a ✏️ tužka
+  - item: 📏 Pravítko 30 cm a 🧱 2 kostky
+  - item: 🪛 Šídlo pro dospělého
 steps:
-  - 🧑 Sestav kola. Přilep brčko pod delší karton, 14 mm od zadního okraje.
-  - 🧑 Spoj kartony sponou. Přilep korbu. Vyznač tečku podle návodu.
-  - Obtáhni čáru mřížky. Vyznač start a cíl 5 cm od sebe. Srovnej auto i tečku na čáru. Couvni se sponou od startu k cíli.
-  - Shora srovnej hranu pravítka s tečkou podél mřížky. Za korbou spočítej čtverečky k čáře. Vždy vrať sponu na start. Auto nech rovně. Zopakuj s tečkou 1 cm vlevo i vpravo. Kola drhnou? Stop.
-rows: [Start, Můj tip, "Od čáry (cm)"]
-variants: [Rovně, Vlevo, Vpravo]
-reason: Couvající auto tlačí na oj. Vychýlená oj tlačí přívěs do strany, a ten se vychýlí ještě víc.
-help: Zkraťte a zatupte špejli. Propíchněte otvory a přelepte nožky spony. Drobné díly mimo dosah malých dětí.
+  - Vystřihni šablonu. Díly A a B podlep kartonem. Sestav kola a přilep je pod díl A.
+  - 🧑 Dospělý propíchne křížky. Spoj A a B nýtem. Přilep korbu. Vyznač tečku vzadu uprostřed. Díl B přilep na záď.
+  - Dej nýt na start a tečku na čáru. Pravítko přilep na stůl podél auta. Tipni si. Couvej podél něj, až je nýt v cíli.
+  - Shora spočítej čtverečky od čáry k tečce. Vrať nýt na start. Zkus tečku 1 cm vlevo a pak vpravo. Kola drhnou? Zastav.
+rows: [Start tečky, Můj tip, Čtverečky]
+variants: [Na čáře, 1 cm vlevo, 1 cm vpravo]
+reason: Vyšel ti tip? Couvající auto tlačí na oj. Šikmá oj tlačí přívěs i do strany, a tak tečka ujíždí od čáry. Co udělá při jízdě dopředu? Najdi venku auto s přívěsem. Kde má kloub?
+help: Předem zkraťte a zatupte špejli a propíchněte středy víček. Drobné díly držte dál od malých dětí.
 challenges:
-  - "Couvni mezi dvě kostky bez dotyku."
-  - "Porovnej odchylky ve čtverečcích."
-  - "Týž start. Tipni a změř odchylku po 2 cm."
+  child: Začni 2 čtverečky od čáry. O kolik čtverečků uhne tečka teď?
+  teen: Sundej pravítko a natáčej auto. Zacouváš mezi dvě kostky?
+easier: Zkus jen dva starty, na čáře a vlevo. Ukaž, kam tečka uhne.
+next: Uhnul jeden přívěs. Projede zatáčkou celý vláček?
 how: 🛠️ Sestav přívěs
 why: 💡 Pochop zatáčení
-test: "🧪 Zacouvej do garáže"
+test: "🧪 Couvej a počítej čtverečky"
 improve: 🚀 Vylepši manévr
-gap: Dráha spony
+gap: Dráha nýtu
 construction:
   - [
-      "Připrav nápravu",
-      "🧑 Dospělý zatupí konce 6cm špejle a propíchne středy víček. Provlékni špejli brčkem dlouhým 4 cm. Natlač víčka na konce špejle. Nech po obou stranách brčka mezeru. Podrž brčko a zkus roztočit kola.",
+      "Vystřihni díly",
+      "Vystřihni dráhu, korbu a díly A a B. Dráhu dej stranou. Nalep A a B na karton potiskem nahoru. Přitlač je a obstřihni karton podle okrajů.",
     ]
   - [
-      "Umísti nápravu",
-      "Obkresli oba díly ze šablony nebo je narýsuj. Na spodní straně kartonu 8 × 3 cm vyznač čáru 14 mm od zadního okraje. Srovnej střed brčka s čárou. Přelep brčko uprostřed kartonu. Otoč karton koly dolů.",
+      "Sestav kola",
+      "Prostrč špejli brčkem. Na oba konce natlač propíchnutá víčka plochým dnem k brčku. Na každé straně nech mezeru asi 5 mm. Podrž brčko a roztoč kola. Točí se volně?",
     ]
   - [
-      "Připoj oj k autu",
-      "Přilep polovinu kratšího kartonu naplocho na záď. 🧑 Dospělý propíchne oba kartony uprostřed šířky, 6 mm od volných konců. Překryje otvory delším kartonem nahoře. Prostrčí sponu shora a přelepí rozevřené nožky jen zespodu. Zkus přívěsem otočit.",
+      "Přilep kola pod díl A",
+      "Polož brčko na modrou čáru dílu A. Střed brčka patří na modrou značku. Přelep ho páskou. Kola nech volná. Otoč díl A tak, aby stál na kolech a potisk byl dole.",
+    ]
+  - [
+      "Spoj díly nýtem",
+      "🧑 Dospělý obrátí přívěs a propíchne šídlem červené křížky na dílech A i B. Postav přívěs zpátky na kola. Díl B polož potiskem nahoru. Díl A dej na něj a srovnej dírky. Prostrč nýt shora. Dole rozevři nožky a přelep je. Páska drží jen na dílu B.",
     ]
   - [
       "Přilep korbu",
-      "Přilep krabičku otevřenou stranou nahoru. Srovnej ji s boky kartonu a nech vzadu malý okraj. Podívej se shora. Přilož pravítko nad konce špejle. Vyznač v korbě tečku pod hranou pravítka, napůl mezi koly. 💡 Po měření postav na konec mřížky bránu ze dvou kostek. Mezi nimi nech o 2 cm víc, než měří celá náprava. Začni rovně.",
+      "Nastřihni rohy korby po čtyřech krátkých plných čarách. Čárkované čáry ohni nahoru. Zelené rohy natři a přilep zevnitř ke stěnám. Přilep korbu na díl A. Vzadu nech volný proužek 8 mm. Doprostřed zadního okraje udělej tečku.",
     ]
-craft_title: Oj a parkoviště
+  - [
+      "Připoj přívěs k autu",
+      "Polož žlutou půlku dílu B na záď auta a přilep ji páskou. Druhá půlka s nýtem kouká ven. Zatlač přívěs doleva a doprava. Otáčí se lehce?",
+    ]
+  - [
+      "Připrav start",
+      "Přilep rohy dráhy na stůl. Dej nýt nad první příčnou čáru a tečku na dlouhou čáru. Srovnej auto rovně. Přilož k jeho boku pravítko až ke startu a přilep ho ke stolu. Couvej, dokud není nýt nad druhou příčnou čárou.",
+    ]
+checks:
+  - [Kolo drhne o brčko, "Povytáhni víčko. Nech u brčka mezeru asi 5 mm."]
+  - [Auto se stočilo od pravítka, "Vrať nýt na start. Přitiskni auto bokem k pravítku a couvej pomaleji."]
+craft_title: Přívěs a dráha
 craft_link: Šablona
-craft_hint: Plná modrá čára je pro brčko. Čárkovaná dělí krátký díl napůl. Přilož mřížku na A3 a prodluž modrou osu pro auto. Spona jede od 0 k 5. Tečky jsou pro start.
+craft_hint: Všechny díly i dráhu vystřihni po obvodu. Modrá čára na dílu A je pro brčko. Auto stojí na dráze nahoře a couvá dolů. Žluté body jsou start a cíl nýtu. Červené body ukazují, kde začíná tečka.

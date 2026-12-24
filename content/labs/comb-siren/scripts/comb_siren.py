@@ -2,8 +2,9 @@
 
 Purpose: Check the card and the available sweep against a plausible even row of fine comb teeth.
 Scope: Read centimetres from out/geometry.json in the lab working directory, with the comb lying flat.
-    The cardboard corner meets the first tooth tip at rest. Each following tooth has the same position
-    across the comb, presenting the same nominal contact as the card advances along the row.
+    The card rests on the table and its corner meets the tip of the tooth beside the handle. Each
+    following tooth has the same position across the comb, presenting the same nominal contact as
+    the card advances along the row.
 Usage: Run make model comb-siren or make render comb-siren from the repository root.
 Outputs: Add the comb, card, work surface and lights to the current Blender scene.
 Failure: Raise ValueError if the teeth or card miss the expected alignment.
@@ -24,12 +25,12 @@ def assemble() -> None:
     card_stock = material("Marigold carton", (0.85, 0.39, 0.03), (18, 18, 22), 0.004)
     thickness = d["comb_thickness"]
     sweep = (d["teeth"] - 1) * d["pitch"]
-    first = -(sweep + d["grip_length"]) / 2
-    last = first + sweep
     grip = d["grip_length"]
+    first = (grip - sweep) / 2
+    last = first + sweep
     spine = box(
         "Comb spine and handle",
-        ((first + last + grip) / 2, d["spine_width"] / 2, thickness / 2),
+        ((first + last - grip) / 2, d["spine_width"] / 2, thickness / 2),
         (sweep + grip + 0.45, d["spine_width"], thickness),
         plastic,
         0.10,
@@ -47,21 +48,21 @@ def assemble() -> None:
         teeth.append(tooth)
 
     angle = radians(28)
-    tip = Vector((first, -d["tooth_length"], thickness / 2))
     card_length, card_width, card_thickness = d["card_length"], d["card_width"], d["card_thickness"]
-    # Angle the card so one corner meets the tooth and the rest stays clear behind it.
+    # The card lies on the table. Turn it so the hand pulls ahead and the corner trails along the tips.
+    tip = Vector((first, -d["tooth_length"], card_thickness / 2))
     corner = Vector(
         (
-            (card_length * cos(angle) - card_width * sin(angle)) / 2,
+            (card_width * sin(angle) - card_length * cos(angle)) / 2,
             (card_length * sin(angle) + card_width * cos(angle)) / 2,
             0,
         )
     )
     card = box("Card strip", tuple(tip - corner), (card_length, card_width, card_thickness), card_stock, 0)
-    card.rotation_euler.z = angle
+    card.rotation_euler.z = -angle
     bpy.context.view_layer.update()
     world = [card.matrix_world @ Vector(vertex) for vertex in card.bound_box]
-    peak = max(world, key=lambda vertex: vertex.y)
+    peak = max(world, key=lambda vertex: (round(vertex.y, 5), vertex.z))
     if not (isclose(peak.x, first, abs_tol=0.00001) and isclose(peak.y, tip.y, abs_tol=0.00001)):
         raise ValueError("The corner of the card must meet the first tooth")
     for index, tooth in enumerate(teeth):

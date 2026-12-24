@@ -2,32 +2,36 @@
 
 ## 🧪 Family trial
 
-Ask whether raising the torch will make the centre of its spot look brighter. Work indoors at a table with dim, steady lighting. Use the same matte white sheet and a low, steady, diffuse beam throughout. Aim vertically at the centre dot and view the paper from one seat. A helper holds a ruler upright with its zero at the paper surface, outside the spot. Measure to the front of the lens.
+Ask which height makes the brightest spot. Work indoors at a table with dim, steady lighting. Use the same matte white sheet and a low, steady, diffuse beam throughout. A clean one-litre milk carton is the measuring station, so the child needs no helper to hold a ruler.
 
-1. Try 5, 10 and 15 cm. At each height, compare the light next to the dot and mark the left and right edges of the same bright patch. Use the same judgement about where it fades every time. Switch off and measure between the two fresh marks in centimetres.
-2. Rank the three centres from brightest to dimmest, allowing ties. If you cannot see a boundary, record that observation. If the light spills off the paper, start all three trials again with a more suitable borrowed torch.
-3. Compare the ranking with the prediction. For the extra challenge, predict and check the width at 12 cm.
+1. Lay the carton down and draw lines 5, 10 and 15 cm from its base with a permanent marker. Pencil does not write on the coated card. Add the numbers.
+2. Put a dot in the middle of the sheet and write the guess in a corner. Stand the carton against a longer edge with the numbers facing the child.
+3. Hold the torch in one hand, with its lens above the dot and level with a line. Look from the height of that line. Shine straight down and mark both edges of the spot with the other hand. Use the same judgement about where the light ends every time.
+4. Switch off, measure between the two fresh marks and write the width in the table. Repeat at the other lines. The marks of a wider spot lie outside the earlier ones.
+5. Shine from all three heights again in quick succession and rank the brightness next to the dot, allowing ties. Compare the ranking with the guess.
 
-Allow about 15 minutes. Estimated additional cost is CZK 0 with a spare sheet and an existing or borrowed pencil, ruler and AA torch with batteries. No purchases, print trial or family trials have been recorded.
+If you cannot see an edge, record that observation. If the light spills off the paper, start all three trials again with a more suitable borrowed torch. For the extra challenge, add a line at 12 cm, predict the width and check it.
+
+Allow about 15 minutes: 3 for the carton, 2 for each height and 5 for the ranking and the table. Estimated additional cost is CZK 0 with a spare sheet, an empty carton and an existing or borrowed pencil, marker, ruler and AA torch with batteries. No purchases, print trial or family trials have been recorded.
 
 ## 📐 Geometry
 
-The [model](scripts/star_brightness.py) uses the [dimensions](dimensions.yaml) to position a handheld torch over a flat 29.7 × 21 cm sheet. The upright 20 cm ruler begins at the paper surface, with its nearer edge 9.5 cm from the dot. The studio shows the 10 cm trial without hands. The outer edge of a 48° cone gives a clearance check for the drawing.
+The [model](scripts/star_brightness.py) uses the [dimensions](dimensions.yaml) to stand a 7 × 7 cm carton against the longer edge of a flat 21 × 29.7 cm sheet. Its near side is 10.5 cm from the dot. The studio shows the station before the test, with the torch resting on the table and switched off. The torch is 10 cm long with a head 6.4 cm wide. A 48° beam that leaves the whole lens gives a clearance check for each height.
 
-| Lens height (cm) | Illustrative cone width (cm) | Minimum clearance to ruler or paper edge (cm) |
-| ---------------: | ---------------------------: | --------------------------------------------: |
-|                5 |                         4.45 |                                          7.27 |
-|               10 |                         8.90 |                                          5.05 |
-|               15 |                        13.36 |                                          2.82 |
-|               12 |                        10.69 |                                          4.16 |
+| Lens height (cm) | Illustrative patch width (cm) | Minimum clearance to carton or paper edge (cm) |
+| ---------------: | ----------------------------: | ---------------------------------------------: |
+|                5 |                          9.89 |                                           5.55 |
+|               10 |                         14.34 |                                           3.33 |
+|               15 |                         18.80 |                                           1.10 |
+|               12 |                         16.13 |                                           2.44 |
 
-All four mesh placements passed. The beam angle is a design choice. Real optics, ambient light and the observer affect the perceived edge and brightness. The drawing shows one possible pattern. Physical measurements and child usability remain open.
+All four placements passed. The beam angle is a design choice. Real optics, ambient light and the observer affect the perceived edge and brightness. The picture beside the explanation shows the same eight rays falling on two squares or on four. It is a scheme, not a measurement. Physical measurements and child usability remain open.
 
 ## 💡 Science and precautions
 
-[UC Santa Barbara’s astronomy notes](https://web.physics.ucsb.edu/~astro/f2019/f2019_lecture9.pdf) explain how light from a given star spreads over a larger area with distance. [NASA’s Hubble glossary](https://science.nasa.gov/mission/hubble/multimedia/hubble-glossary/) distinguishes apparent brightness from brightness at a standard distance. The comparison here keeps one source and changes its distance. A torch directs light into a beam, and we see reflected light from paper. These observations cannot establish an inverse-square relationship or tell us how far away two different stars are.
+The comparison keeps one source and changes its distance. A torch directs light into a beam, and we see reflected light from paper. These observations cannot establish an inverse-square relationship or tell us how far away two different stars are.
 
-The [Smithsonian Science Education Center’s flashlight exploration](https://ssec.si.edu/sites/default/files/images/How%20to%20Win%20Flashlight%20Tag-.pdf) suggests viewing a spot on a surface from 15 cm. This version adds two shorter distances and a width comparison. Keep the torch pointed at the paper, never into eyes. An adult checks the battery cover and switches off at any discomfort.
+Keep the torch pointed at the paper, never into eyes. An adult checks the battery cover and switches off at any discomfort.
 
 ## 🔬 Checked science
 
@@ -38,6 +42,7 @@ The [Smithsonian Science Education Center’s flashlight exploration](https://ss
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Planet hunt*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Star brightness* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Star brightness* and update the supporting notes.
 - **v1.1** — Add checked-science sources on light spread and reword the brightness reason.

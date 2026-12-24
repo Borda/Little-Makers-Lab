@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: air-or-water-drive
 views:
-  preview: { position: [18, -55, 33], target: [0, -2, 10], scale: 35, size: [1440, 880] }
-  lab: { position: [18, -55, 31], target: [0, -2, 10], scale: 37, size: [1440, 760] }
-minutes: 35
+  preview: { position: [18, -55, 33], target: [2, -2, 12], scale: 41, size: [1440, 880] }
+  lab: { position: [18, -55, 31], target: [2, -2, 12.2], scale: 50, size: [1440, 760] }
+minutes: 45
 age: 10–12
+next: hydraulic-gate
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 3 ml
 comparison: drawings/trials.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

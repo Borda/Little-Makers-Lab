@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: spool-on-string
 verification: geometry
 layout: card
@@ -7,31 +7,36 @@ comparison: drawings/compare.svg
 views:
   preview:
     position:
-      - 17
-      - -35
-      - 18
+      - 36
+      - -23
+      - 21
     target:
-      - 5
+      - 2
       - 0
-      - 4
-    scale: 26
+      - 5
+    scale: 28
     size:
       - 1440
       - 880
   lab:
     position:
-      - 17
-      - -35
-      - 17
+      - 36
+      - -23
+      - 20
     target:
-      - 5
+      - 2
       - 0
-      - 4
-    scale: 28
+      - 5
+    scale: 32
     size:
       - 1440
       - 740
-age: 8–12
-minutes: 25
+age: 7–12
+next: laundry-pulley
+minutes: 30
 difficulty: medium
-caption: 0° / 80°
+caption: 11 cm
+craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,128 +1,181 @@
-"""Build the loading ramp and check its three support positions.
+"""Build the coin-powered loading ramp and check all three ramp lengths.
 
-Purpose: Give the family a side view of the box, pull loop and measuring marks on a movable ramp.
-Scope: Use centimetres from out/geometry.json and place the box at the foot of the same board in each trial.
-    The band is at rest. The model tests contact and clearances without predicting the force needed to start sliding.
+Purpose: Show a toy car on a ramp, with a string over the books to a cup of coins beside the table.
+Scope: Use centimetres from out/geometry.json. Each ramp rises to the same stack of books at the table edge.
+    The model tests contact, clearances and string length. It does not predict how many coins move the car.
 Usage: Run make model loading-ramp or make render loading-ramp at the repository root.
-Outputs: Add the middle pose, tabletop and lighting to the studio scene and print measured geometry.
+Outputs: Add the longest ramp, tabletop and lighting to the studio scene and print measured geometry.
 Failure: Raise ValueError on inconsistent dimensions or measured contact errors before the studio saves the scene.
 Used by: The shared Blender studio through the model entry in this lab's metadata.
 """
 
-from math import asin, cos, isclose, pi, sin
+from math import asin, cos, isclose, pi
 
 import bpy
+from geometry import mesh_bounds, smooth_cylinder
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
-
-def _bounds(obj, frame):
-    """Measure finished mesh vertices in the tabletop or slope coordinate system."""
-    mesh = obj.evaluated_get(bpy.context.evaluated_depsgraph_get())
-    transform = frame @ mesh.matrix_world
-    vertices = [transform @ vertex.co for vertex in mesh.data.vertices]
-    return [(min(axis), max(axis)) for axis in zip(*vertices)]
+KNOTS = 4  # String used up by the tape at the car and the knots at the cup.
+START = 1  # Gap between the foot of the ramp and the back of the car.
+SLAB = 3  # Thickness of the table top.
+CORD = 0.1
 
 
 def _check(label, measured, expected):
     """Allow for Blender's single precision in centimetres."""
-    if not isclose(measured, expected, abs_tol=0.00002):
+    if not isclose(measured, expected, abs_tol=0.0001):
         raise ValueError(f"{label}: measured {measured:g} cm, expected {expected:g} cm")
 
 
-def _loop(start, z, length):
-    """Form a flat resting loop from parallel sides and two half circles."""
-    rubber = material("Berry rubber", (0.66, 0.008, 0.065), (18, 18, 18), 0.002)
-    cord = bpy.data.curves.new("Pull loop", "CURVE")
-    cord.dimensions = "3D"
-    cord.bevel_depth = 0.09
-    cord.bevel_resolution = 4
-    path = cord.splines.new("POLY")
-    path.points.add(33)
-    path.use_cyclic_u = True
-    radius = 0.66
-    for side in range(2):
-        x = start + (length - radius if side else radius) + (1 - 2 * side) * cord.bevel_depth
-        for i in range(17):
-            angle = pi * (i / 16 + 0.5 + side)
-            path.points[17 * side + i].co = (x + radius * cos(angle), radius * sin(angle), z, 1)
-    loop = bpy.data.objects.new("Thin rubber band", cord)
-    bpy.context.collection.objects.link(loop)
-    loop.data.materials.append(rubber)
-    bpy.context.view_layer.objects.active = loop
-    loop.select_set(True)
-    bpy.ops.object.convert(target="MESH")
-    return loop
+def _cord(name, points, finish):
+    """Run a round string through straight segments."""
+    curve = bpy.data.curves.new(name, "CURVE")
+    curve.dimensions = "3D"
+    curve.bevel_depth = CORD
+    curve.bevel_resolution = 4
+    path = curve.splines.new("POLY")
+    path.points.add(len(points) - 1)
+    for point, position in zip(path.points, points, strict=True):
+        point.co = (*position, 1)
+    curve.materials.append(finish)
+    cord = bpy.data.objects.new(name, curve)
+    bpy.context.collection.objects.link(cord)
+    return cord
+
+
+def _books(size):
+    """Stack two books with their near bottom edge at the origin."""
+    depth, breadth, rise = size
+    pages = material("Paper edges", (0.95, 0.84, 0.62), (0.3, 0.3, 26), 0.03)
+    parts = []
+    for i, colour in enumerate([(0.008, 0.32, 0.28), (0.027, 0.12, 0.32)]):
+        cloth = material("Cloth binding", colour, (15, 15, 15), 0.02)
+        z = (i + 0.5) * rise / 2
+        parts.append(box("Pages", (depth / 2, 0, z), (depth - 0.4, breadth - 0.4, rise / 2 - 0.36), pages, 0.04))
+        for sign in (-1, 1):
+            parts.append(box("Cover", (depth / 2, 0, z + sign * (rise / 4 - 0.09)), (depth, breadth, 0.18), cloth, 0))
+    return parts
+
+
+def _car(size, wheel, deck):
+    """Assemble a small car standing on the ramp surface."""
+    length, width, height = size
+    red = material("Vermilion car", (0.87, 0.068, 0.019), (14, 14, 14), 0.004, 0.3)
+    glass = material("Pale windows", (0.55, 0.78, 0.86), (14, 14, 14), 0.002, 0.2)
+    tyre = material("Dark tyres", (0.02, 0.025, 0.03), (12, 12, 12), 0.004)
+    hub = material("Light hubs", (0.85, 0.87, 0.88), (12, 12, 12), 0.002)
+    middle = START + length / 2
+    parts = [
+        box("Body", (middle, 0, deck + 1.1), (length, width, 1.1), red, 0.28),
+        box("Cabin", (middle - 0.4, 0, deck + 1.95), (length * 0.52, width - 0.5, height - 1.5), glass, 0.25),
+        box("Roof", (middle - 0.4, 0, deck + height), (length * 0.46, width - 0.6, 0.18), red, 0.08),
+    ]
+    wheels = []
+    for x in (START + 1.4, START + length - 1.4):
+        for side in (-1, 1):
+            y = side * (width / 2 + 0.05)
+            for name, radius, depth, finish in (("Wheel", wheel / 2, 0.55, tyre), ("Hub", wheel / 4, 0.62, hub)):
+                part = smooth_cylinder(name, (x, y, deck + wheel / 2), radius, depth, finish, sides=48)
+                part.rotation_euler.x = pi / 2
+                (wheels if name == "Wheel" else parts).append(part)
+    return parts, wheels
+
+
+def _cup(size, white, blue):
+    """Make an open tapered cup with the middle of its rim at the origin."""
+    top, base, height = size
+    bpy.ops.mesh.primitive_cone_add(
+        vertices=64,
+        radius1=base / 2,
+        radius2=top / 2,
+        depth=height,
+        end_fill_type="NOTHING",
+        location=(0, 0, -height / 2),
+    )
+    wall = bpy.context.object
+    wall.name = "Cup wall"
+    wall.data.materials.append(white)
+    wall.modifiers.new("Paper", "SOLIDIFY").thickness = 0.06
+    floor = smooth_cylinder("Cup base", (0, 0, 0.05 - height), base / 2, 0.1, white, sides=64)
+    bpy.ops.mesh.primitive_cone_add(
+        vertices=64, radius1=2.27, radius2=2.48, depth=1.6, end_fill_type="NOTHING", location=(0, 0, -2.2)
+    )
+    band = bpy.context.object
+    band.name = "Cup band"
+    band.data.materials.append(blue)
+    return [wall, floor, band]
+
+
+def _pose(d, span, moving, books, cup):
+    """Lean one ramp on the books and measure every contact."""
+    rise = d["books"][2]
+    slope = Matrix.Rotation(-asin(rise / span), 4, "Y")
+    run = span * cos(asin(rise / span))
+    edge = run + d["books"][0]
+    for obj, pose in moving:
+        obj.matrix_world = slope @ pose
+    for obj, pose in books:
+        obj.matrix_world = Matrix.Translation((run, 0, 0)) @ pose
+    front = START + d["car"][0]
+    drop = d["string"] - KNOTS - (span - front) - d["books"][0]
+    rim = rise - drop
+    for obj, pose in cup:
+        obj.matrix_world = Matrix.Translation((edge + CORD, 0, rim)) @ pose
+    bpy.context.view_layer.update()
+
+    contact = slope @ Vector((span, 0, 0))
+    near = min(mesh_bounds(obj)[0][0] for obj, _ in books)
+    top = max(mesh_bounds(obj)[2][1] for obj, _ in books)
+    _check("Fold at the near book edge", contact.x, near)
+    _check("Fold on the top book", contact.z, top)
+    if rim > -SLAB - 1:
+        raise ValueError(f"The cup rubs the table on the {span} cm ramp")
+    landing = rim - (span - front) - d["cup"][2]
+    if landing < -d["table"]:
+        raise ValueError(f"The cup reaches the floor before the car reaches the top of the {span} cm ramp")
+    print(f"Ramp: {span} cm, rise {top:.2f} cm, rim {-rim:.2f} cm below the table, lowest cup base {-landing:.2f} cm")
+    return slope, edge, rim
 
 
 def assemble() -> None:
-    """Pivot the entire assembly around its foot and verify the book edge and start position."""
+    """Check three ramps and leave the longest one in the scene."""
     d = dimensions()
-    length, width, thick = d["ramp"]
-    depth, breadth, rise = d["books"]
-    size, across, height = d["box"]
-    short, middle, long = d["spans"]
-    if not rise < short < middle < long < length or not size + d["band"] < size + d["limit"] < short:
-        raise ValueError("The measuring scale must fit before all three book marks")
-    if not across + 2 < width <= breadth:
-        raise ValueError("Leave a margin for the scale and support the full width")
-
-    table = material("Pale blue table", (0.47, 0.69, 0.86), (4, 17, 15), 0.012)
-    box("Table", (0, 0, -1), (250, 220, 2), table, 0)
-    pages = material("Paper edges", (0.95, 0.84, 0.62), (0.3, 0.3, 26), 0.03)
-    books = []
-    for i, colour in enumerate([(0.027, 0.12, 0.32), (0.008, 0.32, 0.28)]):
-        cloth = material("Cloth binding", colour, (15, 15, 15), 0.02)
-        z = (i + 0.5) * rise / 2
-        books.append(box("Pages", (0, 0, z), (depth - 0.4, breadth - 0.4, rise / 2 - 0.36), pages, 0.04))
-        for sign in (-1, 1):
-            books.append(box("Cover", (0, 0, z + sign * (rise / 4 - 0.09)), (depth, breadth, 0.18), cloth, 0))
-
+    thick, flap, width = d["thick"], d["flap"], d["width"]
+    wood = material("Pale blue table", (0.47, 0.69, 0.86), (4, 17, 15), 0.012)
     card = material("Kraft board", (0.65, 0.37, 0.15), (3, 17, 13), 0.025)
-    ink = material("Dark pencil", (0.022, 0.018, 0.014), (12, 12, 12), 0.005)
-    red = material("Vermilion carton", (0.87, 0.068, 0.019), (14, 14, 14), 0.009)
+    twine = material("Red string", (0.62, 0.03, 0.03), (22, 22, 22), 0.004)
+    gold = material("Brass coins", (0.85, 0.55, 0.12), (12, 12, 12), 0.004, 0.3)
+    white = material("White paper cup", (0.93, 0.93, 0.9), (10, 10, 10), 0.003)
+    blue = material("Blue band", (0.05, 0.42, 0.75), (10, 10, 10), 0.003)
     yellow = material("Yellow tape", (1, 0.71, 0.01), (13, 13, 13), 0.004)
-    board = box("Cardboard", (length / 2, 0, thick / 2), (length, width, thick), card, 0)
-    cargo = box("Parcel", (size / 2, 0, thick + (height - 0.6) / 2), (size, across, height - 0.6), red, 0.05)
-    lid = box("Lid", (size / 2, 0, thick + height - 0.3), (size, across, 0.6), red, 0.07)
-    tape = box("Tape", (size + 0.1, 0, thick + height / 2), (0.2, 4, 1), yellow, 0.015)
-    loop = _loop(size, thick + height / 2, d["band"])
-    marks = [box("Book mark", (x, -width / 2, thick / 2), (0.24, 0.04, thick), ink, 0) for x in d["spans"]]
-    ticks = []
-    for cm in range(d["limit"] + 1):
-        tick = 1.2 if cm % 5 == 0 else 0.65
-        ticks.append(box("Scale", (size + cm, -2 - tick / 2, thick + 0.005), (0.09, tick, 0.01), ink, 0))
-    bpy.context.view_layer.update()
-    poses = [(obj, obj.matrix_world.copy()) for obj in [board, cargo, lid, tape, loop, *marks, *ticks]]
 
-    # The underside rests on the near corner of the cover. The unused end rises above the books.
-    world = Matrix.Identity(4)
-    for span in (short, long, middle):
-        angle = asin(rise / span)
-        slope = Matrix.Rotation(-angle, 4, "Y")
-        for obj, pose in poses:
-            obj.matrix_world = slope @ pose
-        for part in books:
-            part.location.x = span * cos(angle) + depth / 2
-        bpy.context.view_layer.update()
-        local = slope.inverted()
-        (edge, _), _, (_, top) = _bounds(books[-1], world)
-        (start, end), _, (base, deck) = _bounds(board, local)
-        _check("Foot on table", _bounds(board, world)[2][0], 0)
-        _check("Board length", end - start, length)
-        _check("Book height", top, rise)
-        contact = local @ Vector((edge, 0, top))
-        _check("Cover contact", contact.z, base)
-        _check("Supported span", contact.x - start, span)
-        _check("Book mark", sum(_bounds(marks[d["spans"].index(span)], local)[0]) / 2, contact.x)
-        (rear, front), _, (bottom, _) = _bounds(cargo, local)
-        _check("Box on ramp", bottom, deck)
-        _check("Starting edge", rear, start)
-        (left, right), _, _ = _bounds(loop, local)
-        _check("Band attachment", left, front)
-        _check("Resting length", right - left, d["band"])
-        for cm, tick in enumerate(ticks):
-            _check("Scale", sum(_bounds(tick, local)[0]) / 2 - front, cm)
-        print(f"Ramp: span {contact.x:.2f} cm, rise {top:.2f} cm, box starts at {rear:.2f}, loop {right - left:.2f} cm")
-    for pos, power, radius in [((-8, -24, 38), 15000, 25), ((46, 22, 32), 10500, 30)]:
-        light(pos, (20, 0, 3), power, radius)
+    books = _books(d["books"])
+    body, wheels = _car(d["car"], d["wheel"], thick)
+    cup = _cup(d["cup"], white, blue)
+    bpy.context.view_layer.update()
+    for wheel in wheels:
+        _check("Wheel on the ramp", mesh_bounds(wheel)[2][0], thick)
+    parts = [[(obj, obj.matrix_world.copy()) for obj in group] for group in (body + wheels, books, cup)]
+    for span in d["spans"]:
+        slope, edge, rim = _pose(d, span, *parts)
+
+    run = edge - d["books"][0]
+    rise = d["books"][2]
+    ramp = box("Ramp", (span / 2, 0, thick / 2), (span, width, thick), card, 0)
+    bpy.context.view_layer.update()
+    ramp.matrix_world = slope @ ramp.matrix_world
+    box("Fold", (run + flap / 2, 0, rise + thick / 2), (flap, width, thick), card, 0)
+    for side in (-1, 1):
+        box("Tape", (run + flap, side * 3.2, rise + thick + 0.02), (2.4, 1.8, 0.04), yellow, 0)
+    hitch = slope @ Vector((START + d["car"][0], 0, thick + 1))
+    top = rise + thick + CORD
+    path = [hitch, (run, 0, top), (edge, 0, rise + CORD), (edge + CORD, 0, rise), (edge + CORD, 0, rim + 2)]
+    _cord("Pull string", path, twine)
+    for side in (-1, 1):
+        _cord("Cup string", [(edge + CORD, 0, rim + 2), (edge + CORD, side * d["cup"][0] / 2, rim - 0.4)], twine)
+    for i, (x, y) in enumerate([(9, -11), (12.4, -12.2), (15.2, -10.6), (12.1, -9.4)]):
+        smooth_cylinder(f"Coin {i + 1}", (x, y, 0.09), d["coin"] / 2, 0.18, gold, sides=64)
+    box("Table", ((edge - 90) / 2, 0, -SLAB / 2), (edge + 90, 120, SLAB), wood, 0)
+    for pos, power, radius in [((-8, -24, 38), 15000, 25), ((56, 22, 32), 10500, 30)]:
+        light(pos, (25, 0, 2), power, radius)

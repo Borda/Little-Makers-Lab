@@ -1,13 +1,15 @@
-version: v2.0
+version: v3.0
 model: drifting-continents
 views:
-  preview: { position: [1, -8, 24], target: [0, 0, 0], scale: 13.5, size: [1440, 880] }
-  lab: { position: [0, -7, 24], target: [0, 0, 0], scale: 12.7, size: [1440, 760] }
+  preview: { position: [2.5, -20, 60], target: [0, 0, 0], scale: 33.5, size: [1440, 880] }
+  lab: { position: [0, -17.5, 60], target: [0, 0, 0], scale: 32, size: [1440, 760] }
 minutes: 25
 age: 7–12
+next: rock-folds
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: ""
 comparison: drawings/compare.svg
+craft: drawings/craft.svg

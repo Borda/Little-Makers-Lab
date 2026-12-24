@@ -1,29 +1,52 @@
 title: Měření výšky pomocí stínu
-question: 🔮 Odhadni – Jak vysoký je strom podle délky stínu?
+question: 🔮 Odhadni – Kolik metrů měří strom, na jehož vrchol nikdo nedosáhne?
 materials:
-  - item: 📄 Papír na zápis
-  - item: 🧶 Provázek delší než stín tyče
+  - item: 🧶 Provázek
+    detail: 4 m
+  - item: 🧷 Kolíček na prádlo
+  - item: 🪨 10 kamínků
 tools:
-  - item: 📏 Pásmo
-    alternative: delší metr
   - item: 🪵 Rovná tyč
-    detail: 1 m
-  - item: ✏️ Tužka
+    detail: 1 m
+  - item: 📏 Svinovací metr
+    alternative: pásmo
+  - item: 📄 Papír a ✏️ tužka
 steps:
-  - 🧑 S dospělým vyber rovný strom na rovině. Ukaž špičku stínu. Tipni výšku.
-  - 🧑 Dospělý drží tyč svisle na zemi u stínu stromu.
-  - 📏 Hned změř oba stíny od paty po špičku. Zapiš je. Na provázku označ uzlem délku stínu tyče od konce.
-  - Přilož konec k patě stromu. Posouvej ho vždy na místo uzlu až ke špičce stínu. ✅ Počítej 1 m výšky za celý úsek. Odhadni zbytek. Oba stíny změř znovu 2×.
-rows: [Pokus, Stíny (m), Výška (m)]
-variants: [První, Druhý, Třetí]
-reason: Slunce svítí stejně šikmo. Strom je tolikrát vyšší než tyč, kolikrát je delší jeho stín.
-help: Ověřte pravidla a počasí. Do Slunce se nedívejte. Bez stínu zkuste obrázek.
+  - 🧑 S dospělým najdi špičatý strom na rovině. Tipni výšku. Nedívej se do Slunce.
+  - 🧑 Dospělý drží tyč svisle. Napni provázek od její paty ke špičce stínu. Tam připni 🧷 kolíček.
+  - Hned napni provázek od paty stromu po stínu. Ke kolíčku dej 🪨 kamínek.
+  - Přesuň začátek provázku ke kamínku. Opakuj až ke špičce stínu. ✅ Kamínek je 1 m výšky. Změř strom znovu a pak svou věc.
+rows: [Co měříš, Můj tip (m), Výška (m)]
+variants: [Strom, Strom znovu, Moje věc]
+reason: Slunce je tak daleko, že na tyč i strom svítí stejně šikmo. Proto každý metr výšky vrhá stejně dlouhý kus stínu. Kusy ti označily kamínky. Vyšel ti tip? Změř tak i dům.
+help: Ověřte pravidla a počasí. Vyberte strom do 10 m. Do Slunce se nedívejte. Bez stínů počkejte na jasný den.
+easier: Mladší pomocník pokládá kamínky a nahlas je počítá.
+next: Strom máš změřený. Vejde se pokojíček na papír?
 challenges:
-  - Ukaž oba konce stínů.
-  - O kolik metrů se lišil tvůj tip?
-  - Tipni výšku jindy. Stejnou tyčí ji znovu odhadni a porovnej.
+  child: Změř stínem dospělého. Pak ho změř metrem. O kolik se výsledky liší?
+  teen: Tipni, co bude jiné za 2 hodiny – stín tyče, nebo počet kamínků? Změř to.
+construction:
+  - [
+      "Najdi špičku stínu",
+      "Vyber strom, jehož celý stín leží na rovné zemi. Ukaž, kde stín končí. Tam dopadá stín vrcholu. Tipni výšku stromu a zapiš ji.",
+    ]
+  - [
+      "Změř stín tyče",
+      "Ověř metrem, že tyč měří 1 m. 🧑 Dospělý ji drží svisle na zemi. Přidrž začátek provázku u paty tyče. Přesně u špičky stínu připni kolíček.",
+    ]
+  - [
+      "Polož první kamínek",
+      "Jdi hned ke stromu, stíny se posouvají. Přidrž začátek provázku u paty stromu. Napni ho středem stínu. Ke kolíčku polož kamínek.",
+    ]
+  - [
+      "Posouvej provázek",
+      "Přesuň začátek k poslednímu kamínku. Ke kolíčku polož další. U špičky stínu skonči. Spočítej kamínky a výšku zapiš. Zbude půl úseku? Přidej půl metru.",
+    ]
+checks:
+  - ["Stín leze na zeď", "Kamínky by neseděly. Najdi strom s celým stínem na rovině."]
+  - ["Provázek se vlní", "Napni ho rovně středem stínu a kamínek polož znovu."]
 how: 🛠️ Připrav měření
 why: 💡 Pochop výšku ze stínu
-test: 🧪 Změř oba stíny
+test: 🧪 Změř strom a svou věc
 improve: 🚀 Zpřesni odhad
 gap: Výška tyče

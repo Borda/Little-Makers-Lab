@@ -1,10 +1,14 @@
 # Centimetres. Measure across the inner faces of the chair.
-seat_span: 10
-seat_depth: 10
+seat_span: 12
+seat_depth: 12
 seat_height: 5
-card_thickness: 0.25
-seat_thickness: 0.08
-rail: 1
+seat_width: 13
+card_thickness: 0.3
+seat_thickness: 0.05
+support_width: 1
+support_height: 3
 rib_height: 2
-rib_width: 9.8
-rib_length: 9.5
+cross_rib: 11.6
+centre_rib: 11
+slot_from_end: 3
+slot_gap: 5

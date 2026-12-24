@@ -56,6 +56,22 @@ def _disc(name: str, center: tuple, radius: float, depth: float, ink: bpy.types.
     return obj
 
 
+def _towel(x: float, inner: tuple, liner: tuple, floor: float, ink: bpy.types.Material) -> list[bpy.types.Object]:
+    """Stand the towel on edge along the front, left, back and right walls as four rounded folds side by side."""
+    (inner_w, inner_d), (thick, height), folds = inner, liner, 4
+    leaf = thick / folds
+    parts = []
+    for sign in (-1, 1):
+        for i in range(folds):
+            inset = (i + 0.5) * leaf
+            wide = (inner_w - 2 * i * leaf, leaf, height)
+            deep = (leaf, inner_d - 2 * (i + 1) * leaf, height)
+            z = floor + height / 2
+            parts.append(box("Long towel fold", (x, sign * (inner_d / 2 - inset), z), wide, ink, leaf * 0.45))
+            parts.append(box("Short towel fold", (x + sign * (inner_w / 2 - inset), 0, z), deep, ink, leaf * 0.45))
+    return parts
+
+
 def assemble() -> None:
     """Expose the fitted towel and clock while keeping the matching lid in view."""
     d = dimensions()
@@ -65,16 +81,20 @@ def assemble() -> None:
     inner_w, inner_d = width - 2 * t, depth - 2 * t
     radius = d["clock_diameter"] / 2
     casing_depth = d["clock_depth"]
-    x = -width / 2 - 1
+    gap = d["listener_distance"]
+    # The box, the ruler and the table edge follow one another from left to right.
+    x = -gap / 2
+    edge = x + width / 2 + gap
     clock_z = t + d["clock_foot"] + radius
     needed = 2 * (inner_w + inner_d - 2 * liner)
     towel_width, towel_length = d["towel"]
-    if needed > towel_length or towel_width < 4 * liner_height:
-        raise ValueError(f"Towel needs {needed:.2f} cm of length and room for four layers")
+    folds = d["towel_folds"]
+    if needed > towel_length or not isclose(towel_width / 2**folds, liner_height, abs_tol=0.05):
+        raise ValueError(f"Towel needs {needed:.2f} cm of length and {folds} halvings down to {liner_height:.2f} cm")
 
     kraft = material("Brown box board", (0.50, 0.27, 0.11), (0.6, 2, 0.9), 0.033)
     lid_ink = material("Painted card", (0.59, 0.18, 0.09), (0.8, 1.5, 1), 0.025)
-    mint = material("Turquoise terry towel", (0.08, 0.48, 0.41), (4, 4, 4), 0.09)
+    mint = material("Turquoise bath towel", (0.08, 0.48, 0.41), (4, 4, 4), 0.09)
     green = material("Clock enamel", (0.11, 0.29, 0.25), (2, 2, 2), 0.009, 0.34)
     white = material("Clock dial", (0.95, 0.89, 0.74), (3, 3, 3), 0.003)
     ink = material("Clock markings", (0.03, 0.06, 0.06), (3, 3, 3), 0.002)
@@ -83,27 +103,8 @@ def assemble() -> None:
     body = _tray("Shoebox", (x, 0, 0), (width, depth, height), t, kraft)
     cap_w, cap_d = width + 2 * (clear + t), depth + 2 * (clear + t)
     # First measure the upside-down lid on the tabletop. Its local dimensions also describe the closed fit.
-    lid = _tray("Lid", (-x, 0, 0), (cap_w, cap_d, skirt), t, lid_ink)
-    textile = []
-    for sign in (-1, 1):
-        textile.append(
-            box(
-                "Long towel fold",
-                (x, sign * (inner_d - liner) / 2, t + liner_height / 2),
-                (inner_w, liner, liner_height),
-                mint,
-                0.23,
-            )
-        )
-        textile.append(
-            box(
-                "Short towel fold",
-                (x + sign * (inner_w - liner) / 2, 0, t + liner_height / 2),
-                (liner, inner_d - 2 * liner, liner_height),
-                mint,
-                0.23,
-            )
-        )
+    lid = _tray("Lid", (x + 17, depth / 2 + cap_d / 2 + 2, 0), (cap_w, cap_d, skirt), t, lid_ink)
+    textile = _towel(x, (inner_w, inner_d), (liner, liner_height), t, mint)
 
     casing = _disc("Clock casing", (x, 0, clock_z), radius, casing_depth, green)
     dial_y = -casing_depth / 2 - 0.03
@@ -147,8 +148,9 @@ def assemble() -> None:
     lid_side_clearance = min(
         mesh_bounds(lid[1])[1][1] - mesh_bounds(lid[1])[1][0], mesh_bounds(lid[2])[0][1] - mesh_bounds(lid[2])[0][0]
     )
-    clock_to_liner_x = mesh_bounds(textile[3])[0][0] - mesh_bounds(casing)[0][1]
-    clock_to_liner_y = mesh_bounds(dial)[1][0] - mesh_bounds(textile[0])[1][1]
+    # Towel parts alternate long and short, the front and left walls first and the innermost fold last.
+    clock_to_liner_x = mesh_bounds(textile[-1])[0][0] - mesh_bounds(casing)[0][1]
+    clock_to_liner_y = mesh_bounds(dial)[1][0] - mesh_bounds(textile[6])[1][1]
     lid_open_width = mesh_bounds(lid[4])[0][0] - mesh_bounds(lid[2])[0][1]
     lid_open_depth = mesh_bounds(lid[3])[1][0] - mesh_bounds(lid[1])[1][1]
     lid_gap = min(lid_open_width - width, lid_open_depth - depth) / 2
@@ -163,6 +165,14 @@ def assemble() -> None:
     print(f"Quiet box fit: {min(clock_to_liner_x, clock_to_liner_y):.2f} cm minimum horizontal clock clearance")
     print(f"Quiet box fit: {lid_gap:.2f} cm lid clearance each side, {skirt - t:.2f} cm skirt overlap")
 
-    box("Tabletop", (0, 0, -0.5), (140, 140, 1), table, 0.06)
+    print(f"Quiet box fit: {edge - (x + width / 2):.2f} cm from the box wall to the listener at the table edge")
+
+    # The ruler touches the box wall and ends where the listener's ear belongs.
+    yellow = material("Yellow wooden ruler", (0.86, 0.55, 0.12), (1, 1, 1), 0.01)
+    box("Ruler", (edge - gap / 2, 1, 0.15), (gap, 3, 0.3), yellow, 0.04)
+    for mark in range(1, int(gap)):
+        long = 1.6 if mark % 5 == 0 else 0.9
+        box("Ruler mark", (edge - gap + mark, 2.5 - long / 2, 0.31), (0.12, long, 0.02), ink, 0.005)
+    box("Tabletop", (edge - 70, 0, -0.5), (140, 140, 1), table, 0.06)
     light((-30, -25, 52), (0, 0, 4), 6400, 36)
     light((25, 23, 42), (0, 0, 3), 4100, 32)

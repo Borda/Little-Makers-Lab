@@ -1,44 +1,70 @@
 title: Current and a compass
-question: 🔮 Predict – Where will the needle point?
+question: 🔮 Predict – What will a compass needle do when current flows over it?
 materials:
-  - item: 📄 1 sheet of paper
-    alternative: back of a leaflet
+  - item: 〰️ Insulated bell wire
+    detail: 2 m, bare ends
+  - item: 📦 Thin card
+    detail: 8 × 8 cm, cut it out yourself
+  - item: 🟨 6 bits of paper tape
+    detail: 2 cm
+  - item: 🔋 1 alkaline AA cell
+    detail: 1.5 V
 tools:
-  - item: ✏️ Pencil
-  - item: 🧲 Borrowed compass kit
-    alternative: drawings A–C
+  - item: 🧭 Round compass
+    detail: about 5 cm (or borrowed)
+  - item: 🔆 Bulb kit
+    detail: "1.5 V, 2 holders, clip leads: red, black, yellow"
+  - item: ✂️ Scissors, 📏 ruler and ✏️ pencil
 steps:
-  - "At a dry table, pick a direction. Guess the red tip direction in A, B and C."
-  - No kit? Copy the arrows. In a live trial, keep the compass still.
-  - 🧑 An adult lines up the wire over the needle as the manual shows. Watch off, on, off.
-  - ✅ Record each tip direction. Compare A and C.
-rows: [Drawing, Prediction, Tip direction]
-variants: [A · Off, B · On, C · Off]
-reason: Current makes a magnetic field round the wire. It can turn the needle away from north.
-help: On a dry table, use an assembled protected kit rated up to 3 V for this activity. Keep away from mains. Leave the wires fitted. Stop for heat or damage.
+  - Lay the compass on the square. Wind 3 turns of wire, leave a 1 cm gap, wind 3 more. Mark the ends.
+  - 🧑 An adult connects the bulb and puts in the AA. Turn the square so the needle lies in the gap. Tape it. Draw the needle’s direction and two guesses.
+  - Clip black to 2, then red to 1. Is the bulb lit? Wait for a still needle. Draw where the tip points.
+  - Take off the clips. When the needle is still, swap them. Draw. ✅ Were you right? Unclip.
+rows: [Clips, My guess, Where the tip points]
+variants: ["Off", Red on 1, Red on 2]
+reason: The needle is a small magnet. Current makes a magnetic field round the wire, and that turns the needle. Swapped current flows the other way, so the tip turns to the other side. Motors turn this way too.
+help: Strip the wire first. Connect on a dry table, always with the bulb, never to a socket. Stay close. Remove the AA after the test, at once if hot or damaged.
+easier: A younger child calls out when the bulb lights. You watch the needle.
+next: Wind the same wire round a nail. Will it lift clips?
 challenges:
-  - "Signal when the tip moves."
-  - "Which two arrows are closest?"
-  - "Predict which marks will match. After the trial, compare all three."
-how: 🛠️ Set a fixed position
-why: 💡 Understand the field
-test: 🧪 Compare three directions
-improve: 🚀 Refine your comparison
-gap: Sample drawings
+  child: Mark the tip each time. How many mm lie between the marks?
+  teen: Unclip and unwind 3 turns. Guess where the tip will turn. Test it.
+how: 🛠️ Wind wire round a compass
+why: 💡 Understand the turn
+test: 🧪 Compare three connections
+improve: 🚀 Improve the test
+gap: Gap between the wires
 construction:
   - [
-      "Prepare three dials",
-      "Draw three circles of equal size marked A, B and C. Leave room above them for arrows. Without a kit, use the three pictures on the first page as your guide.",
+      "Prepare the square",
+      "Draw a square 8 × 8 cm on thin card and cut it out. Lay the compass in the middle with its glass up. Leave it loose. The wire will hold it.",
     ]
   - [
-      "Let the needle settle",
-      "🧑 An adult sets the protected kit rated up to 3 V on a dry table, switched off with the leads still fitted. Wait for the red tip to stop swinging.",
+      "Wind the first 3 turns",
+      "Measure 45 cm from the start of the wire. 🟨 Tape it there to the top edge of the square, just beside the middle. Hold the square. Lead the longer part down over the compass and back up under the square. Wind 3 turns like this, close together. The small picture shows the square from the side.",
     ]
   - [
-      "Align the wire",
-      "🧑 Following the manual, an adult places the straight wire above the centre of the compass along the needle. Look down to check that the directions match.",
+      "Leave a gap",
+      "Move the wire 1 cm to the other side of the middle. Wind 3 more turns the same way round. You must see the needle through the gap.",
     ]
   - [
-      "Find the starting point",
-      "🧑 The adult keeps the kit off. Draw the direction of the red tip in circle A. Pick a spot where you can see it clearly. Keep the compass still.",
+      "Mark the ends",
+      "After the last pass over the compass, tape the wire to the bottom edge of the square. Stick a strip of tape on the start of the wire and write 1. Stick a strip on the other end and write 2. Leave the bare 1 cm at the ends free.",
+    ]
+  - [
+      "Connect the bulb",
+      "🧑 An adult uses the yellow lead to join + on the battery holder to the bulb in its socket. They clip the red lead to its other side and the black lead to − on the holder. Then they put in the AA. The free clips do not touch.",
+    ]
+  - [
+      "Aim the wires",
+      "Put the battery and the bulb at least 20 cm from the compass. Keep scissors, phones and magnets away too. Turn the square slowly until the wires lie along the needle. Tape the square to the table with two bits of tape.",
+    ]
+checks:
+  - [
+      "The clip holds the coloured cover",
+      "Take it off. Clip it to the bare metal at the end of the wire. Is the bulb still dark? 🧑 An adult checks the AA and the joints.",
+    ]
+  - [
+      "The needle lies across the wires",
+      "Take off the clips. Peel the square loose and turn it until the needle lies in the gap along the wires. Tape it down again.",
     ]

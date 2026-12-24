@@ -1,20 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 99">
-<text x="51" y="31" text-anchor="middle" fill="#21354a" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">A</text>
-<polygon points="57,16 142,16 142,22 57,22" fill="#397691" stroke="#21354a" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="57,77 142,77 142,83 57,83" fill="#b88650" stroke="#21354a" stroke-width="2" stroke-linejoin="round"/>
-<path d="M100 22L100 94" fill="none" stroke="#b04e23" stroke-width="4" stroke-linecap="round"/>
-<polygon points="92,74 108,74 108,84 92,84" fill="#f3ca70" stroke="#21354a" stroke-width="2" stroke-linejoin="round"/>
-<path d="M118 22L118 77" fill="none" stroke="#21354a" stroke-width="2" stroke-linecap="round"/>
-<path d="M113 22L123 22" fill="none" stroke="#21354a" stroke-width="2" stroke-linecap="round"/>
-<path d="M113 77L123 77" fill="none" stroke="#21354a" stroke-width="2" stroke-linecap="round"/>
-<text x="166" y="58" text-anchor="middle" fill="#21354a" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">12 cm</text>
-<text x="251" y="31" text-anchor="middle" fill="#21354a" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">B</text>
-<polygon points="257,16 342,16 342,22 257,22" fill="#397691" stroke="#21354a" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="257,77 342,77 342,83 257,83" fill="#b88650" stroke="#21354a" stroke-width="2" stroke-linejoin="round"/>
-<path d="M300 22L300 94" fill="none" stroke="#b04e23" stroke-width="4" stroke-linecap="round"/>
-<polygon points="292,74 308,74 308,84 292,84" fill="#f3ca70" stroke="#21354a" stroke-width="2" stroke-linejoin="round"/>
-<path d="M318 22L318 77" fill="none" stroke="#21354a" stroke-width="2" stroke-linecap="round"/>
-<path d="M313 22L323 22" fill="none" stroke="#21354a" stroke-width="2" stroke-linecap="round"/>
-<path d="M313 77L323 77" fill="none" stroke="#21354a" stroke-width="2" stroke-linecap="round"/>
-<text x="366" y="58" text-anchor="middle" fill="#21354a" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">13 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 116" stroke-linecap="round" stroke-linejoin="round">
+  <title>The same table with the right string at 12 cm and at 13 cm</title>
+  <path d="M4.0 106.0L116.0 106.0L116.0 109.2L4.0 109.2Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M102.0 106.0L102.0 43.0L60.0 43.0L60.0 57.0L88.0 57.0L88.0 106.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M18.0 22.0L18.0 85.0L60.0 85.0L60.0 71.0L32.0 71.0L32.0 22.0Z" fill="#B79FE0" stroke="#5A3A94" stroke-width="2"/>
+  <path d="M60.0 50.0L60.0 78.0" fill="none" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M60.0 45.8L68.4 45.8L68.4 54.2L60.0 54.2Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M51.6 73.8L60.0 73.8L60.0 82.2L51.6 82.2Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M11.0 22.0L11.0 106.0" fill="none" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M109.0 22.0L109.0 106.0" fill="none" stroke="#BC3B25" stroke-width="2.4"/>
+  <path d="M4.0 22.0L116.0 22.0L116.0 18.9L4.0 18.9Z" fill="#B79FE0" stroke="#5A3A94" stroke-width="2"/>
+  <text data-role="part" x="158" y="32" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">A</text>
+  <g data-role="dimension">
+    <path d="M109 22V106" fill="none" stroke="#BC3B25" stroke-width="2.4"/>
+    <text data-role="measure" x="158" y="70" text-anchor="middle" fill="#BC3B25" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">12 cm</text>
+  </g>
+  <path d="M206.0 106.0L318.0 106.0L318.0 109.2L206.0 109.2Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M304.0 106.0L304.0 43.0L262.0 43.0L262.0 57.0L290.0 57.0L290.0 106.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M220.0 22.0L220.0 85.0L262.0 85.0L262.0 71.0L234.0 71.0L234.0 22.0Z" fill="#B79FE0" stroke="#5A3A94" stroke-width="2"/>
+  <path d="M262.0 50.0L262.0 78.0" fill="none" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M262.0 45.8L270.4 45.8L270.4 54.2L262.0 54.2Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M253.6 73.8L262.0 73.8L262.0 82.2L253.6 82.2Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M213.0 22.0L213.0 106.0" fill="none" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M311.0 22.0C325.0 36.0 325.0 92.0 311.0 106.0" fill="none" stroke="#BC3B25" stroke-width="2.4"/>
+  <path d="M206.0 22.0L318.0 22.0L318.0 18.9L206.0 18.9Z" fill="#B79FE0" stroke="#5A3A94" stroke-width="2"/>
+  <text data-role="part" x="366" y="32" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">B</text>
+  <g data-role="dimension">
+    <path d="M311 22C325 36 325 92 311 106" fill="none" stroke="#BC3B25" stroke-width="2.4"/>
+    <text data-role="measure" x="366" y="70" text-anchor="middle" fill="#BC3B25" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">13 cm</text>
+  </g>
 </svg>

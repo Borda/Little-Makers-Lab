@@ -1,13 +1,13 @@
-"""Draw one spotted butterfly wing and reflect it in a flat upright mirror.
+"""Draw one spotted butterfly wing and stand a flat mirror on the front of a box.
 
-Purpose: Let an illustrator check what the child sees from the side with the drawing.
+Purpose: Check that the box carries the mirror upright and that each stop shows the right spots.
 Scope: Read centimetres from the isolated lab's geometry file. The paper carries a single
-    coloured wing. Cycles supplies the reflected wing through a polished vertical face.
+    coloured wing. Cycles supplies the reflections in a polished vertical face.
 Usage: Run make model mirror-butterfly or make render mirror-butterfly from the project root.
-Outputs: Populate the shared Blender scene with the drawing, mirror and table. Print measured
-    spot clearances for each position before saving the mirror along the body.
-Failure: Raise ValueError if the mirror misses the paper, cuts through a spot or exposes
-    the wrong number of spots to the shiny side.
+Outputs: Populate the shared Blender scene with the drawing, box, mirror and table. Print measured
+    spot clearances and the visible height at each stop, then set the box aside for the opening.
+Failure: Raise ValueError if the mirror misses the paper or the box, cuts through a spot, exposes
+    the wrong number of spots to the shiny side or is too low for the whole second wing.
 Used by: The studio in tools/studio.py for the mirror symmetry card and its chapter.
 """
 
@@ -92,7 +92,7 @@ def _draw(d):
     return outline, body, spots
 
 
-def _check_fit(d, paper, outline, body, spots, mirror):
+def _check_fit(d, paper, outline, body, spots, mirror, carton):
     """Measure the reflective face relative to the sheet and both spots in each trial."""
 
     def bounds(obj):
@@ -105,14 +105,20 @@ def _check_fit(d, paper, outline, body, spots, mirror):
     (tip, root), (tail, head), _ = bounds(outline)
     if not (left < tip < root < right and near < tail < head < far and isclose(root, bounds(body)[0][1])):
         raise ValueError("The wing must fit on the paper and touch the body")
-    for x, expected in zip(d["mirror_x"], (2, 1, 0), strict=True):
+    for x, expected in zip(d["mirror_x"], (0, 1, 2), strict=True):
         mirror.location.x = x + d["mirror_thickness"] / 2
+        carton.location.x = x + d["mirror_thickness"] + d["box_depth"] / 2
         bpy.context.view_layer.update()
         (face, back), (start, end), (base, rim) = bounds(mirror)
         if not (left < face < back < right and near < start < tail < head < end < far):
             raise ValueError("Mirror must span the wing and rest fully on the sheet")
         if not isclose(base, top, abs_tol=1e-5) or not isclose(rim - base, d["mirror_height"], abs_tol=1e-5):
             raise ValueError("The long edge must lie flat on the paper")
+        (front, _), (side, other), (foot, lid) = bounds(carton)
+        if not isclose(back, front, abs_tol=1e-5) or not isclose(base, foot, abs_tol=1e-5):
+            raise ValueError("The mirror must lie against the box with both lower edges on the paper")
+        if side > start + 1e-5 or other < end - 1e-5 or lid < rim - 1e-5:
+            raise ValueError("The box must back the whole mirror")
         if not isclose(face, x, abs_tol=1e-5) or (expected == 2 and not isclose(face, root, abs_tol=1e-5)):
             raise ValueError("Start with the reflecting face at the body")
         edges = [bounds(spot)[0] for spot in spots]
@@ -121,11 +127,38 @@ def _check_fit(d, paper, outline, body, spots, mirror):
         if clearance <= 0 or count != expected:
             raise ValueError("Move the mirror clear of both spots and check the trial order")
         print(f"Mirror at {face:g} cm: {count} spots facing mirror, minimum clearance {clearance:.2f} cm")
-    mirror.location.x = d["mirror_thickness"] / 2
+    # A sight line from the eye to the far tip of the image crosses the mirror below its top edge.
+    reach = -tip
+    needed = d["eye_height"] * reach / (d["eye_distance"] + reach)
+    if needed >= d["mirror_height"]:
+        raise ValueError("The mirror is too low to show the whole second wing")
+    print(f"At the body the whole second wing needs {needed:.1f} cm of the {d['mirror_height']:g} cm mirror")
+
+
+def _lay_pencil(place) -> None:
+    """Lay one coloured pencil in front of the mirror so its reflection shows what the shiny face is."""
+    x, y = place
+    radius, length, tip = 0.4, 7, 1.4
+    parts = [
+        ("Yellow painted wood", (1, 0.5, 0.02), length, 0, radius, radius),
+        ("Bare wood", (0.85, 0.62, 0.36), tip * 0.7, length / 2 + tip * 0.35, radius, radius * 0.3),
+        ("Orange pencil lead", (0.9, 0.2, 0.02), tip * 0.3, length / 2 + tip * 0.85, radius * 0.3, 0.02),
+    ]
+    for name, colour, size, shift, thick, thin in parts:
+        bpy.ops.mesh.primitive_cone_add(
+            vertices=6 if thick == thin else 32,
+            radius1=thick,
+            radius2=thin,
+            depth=size,
+            location=(x, y + shift, radius * 0.87),
+            rotation=(-tau / 4, 0, 0),
+        )
+        bpy.context.object.name = name
+        bpy.context.object.data.materials.append(material(name, colour, (3, 3, 3), 0))
 
 
 def assemble() -> None:
-    """Place the reflective surface at the edge of the body after checking each trial."""
+    """Check each trial, then set the box beside the sheet so the opening keeps the answer hidden."""
     d = dimensions()
     paper = box(
         "Postcard",
@@ -143,14 +176,35 @@ def assemble() -> None:
         backing,
         0,
     )
-    silver = material("Polished silver", (0.92, 0.95, 1), (1, 1, 1), 0, 0.01)
-    silver.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = 1
+    silver = material("Polished silver", (0.92, 0.95, 0.97), (1, 1, 1), 0, 0, finish="metal")
+    # A mirror keeps the room sharp, so drop the grain that dulls ordinary metal.
+    for link in list(silver.node_tree.links):
+        if link.to_node.name == "Principled BSDF":
+            silver.node_tree.links.remove(link)
+    shader = silver.node_tree.nodes["Principled BSDF"]
+    shader.inputs["Base Color"].default_value = (0.92, 0.95, 0.97, 1)
+    shader.inputs["Metallic"].default_value = 1
     mirror.data.materials.append(silver)
     for face in mirror.data.polygons:
         if face.normal.x < -0.99:
             face.material_index = 1
-    _check_fit(d, paper, wing, body, spots, mirror)
-    wood = material("Blue table", (0.06, 0.23, 0.34), (1, 10, 10), 0.018)
+    carton = box(
+        "Tea box",
+        (0, 0, d["box_height"] / 2),
+        (d["box_depth"], d["box_width"], d["box_height"]),
+        material("Green cardboard", (0.05, 0.42, 0.17), (12, 12, 12), 0.004),
+        0,
+    )
+    _check_fit(d, paper, wing, body, spots, mirror, carton)
+    x, y = d["opening"]
+    mirror.location = (x + d["mirror_thickness"] / 2, y, d["mirror_height"] / 2 - d["paper_thickness"])
+    carton.location = (
+        x + d["mirror_thickness"] + d["box_depth"] / 2,
+        y,
+        d["box_height"] / 2 - d["paper_thickness"],
+    )
+    _lay_pencil(d["pencil"])
+    wood = material("Pale blue table", (0.3, 0.5, 0.6), (1, 10, 10), 0.01)
     box("Table", (0, 0, -1 - d["paper_thickness"]), (120, 120, 2), wood, 0.1)
     light((-20, -12, 31), (0, 0, 0), 9500, 24)
     light((-8, 16, 20), (0, 0, 0), 3500, 16)

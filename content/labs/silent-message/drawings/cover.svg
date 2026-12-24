@@ -1,19 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 162">
-  <title>Two people face one another with shuffled word cards between them</title>
-  <path d="M37 145Q38 125 64 115L76 112L118 115Q139 122 149 145Z" fill="#7399bf" stroke="#28496e" stroke-width="2.5"/>
-  <path d="M70 101L73 122Q89 135 104 119L103 100Z" fill="#d99771" stroke="#763d46" stroke-width="2.5"/>
-  <path d="M72 111Q54 102 49 81Q42 47 64 27Q86 7 110 26Q124 36 127 55L136 65Q138 70 127 73L126 79L131 81L128 86L126 89Q126 109 110 114Q96 117 86 110Z" fill="#edae83" stroke="#763d46" stroke-width="2.5"/>
-  <path d="M47 86Q35 72 44 43Q56 19 84 16Q110 11 124 35Q113 33 104 42Q95 53 83 52Q85 61 74 66Q62 65 67 81L71 106Q55 103 47 86Z" fill="#214566" stroke="#17334e" stroke-width="2.5"/>
-  <path d="M73 69Q65 67 66 78Q68 83 73 83 M110 53q6-3 11 1 M114 59h4 M119 83l8 1" fill="none" stroke="#512d42" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M215 145Q226 126 253 115L275 111Q307 120 321 145Z" fill="#b487bf" stroke="#583b70" stroke-width="2.5"/>
-  <path d="M252 101L253 120Q273 135 286 119L282 101Z" fill="#b16a53" stroke="#763d46" stroke-width="2.5"/>
-  <path d="M288 109Q306 101 311 81Q318 47 296 27Q274 7 250 26Q236 36 233 55L224 65Q222 70 233 73L234 79L229 81L232 86L234 89Q234 109 250 114Q264 117 274 110Z" fill="#d99070" stroke="#763d46" stroke-width="2.5"/>
-  <path d="M312 86Q325 72 316 43Q304 19 276 16Q250 11 236 35Q249 32 256 42Q266 56 280 56Q279 63 286 66Q298 65 293 81L289 106Q305 104 312 86Z" fill="#673f5e" stroke="#49283e" stroke-width="2.5"/>
-  <path d="M287 69Q295 67 294 78Q292 83 287 83 M250 53q-6-3-11 1 M246 59h-4 M241 83l-8 1" fill="none" stroke="#512d42" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M146 77q9-9 0-19m10 24q14-14 0-28m13 34q21-20 0-40M143 94l47-55" fill="none" stroke="#3074a6" stroke-width="3.5" stroke-linecap="round"/>
-  <g fill="#f3dfaa" stroke="#815f46" stroke-width="2.5">
-    <rect x="139" y="115" width="32" height="22" rx="2" transform="rotate(-13 155 126)"/>
-    <rect x="173" y="118" width="32" height="22" rx="2" transform="rotate(5 189 129)"/>
-    <rect x="207" y="112" width="32" height="22" rx="2" transform="rotate(12 223 123)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two people face one another with six cards face down between them</title>
+  <rect data-map="hide" x="1" y="1" width="718" height="298" rx="22" fill="#D3E8EA"/>
+  <rect x="212" y="62" width="340" height="176" rx="8" fill="#F8F4E8" stroke="#8F4A26" stroke-width="2"/>
+  <g data-role="person" transform="translate(155 160) scale(1.4 1.4) translate(-129 -81)">
+  <path d="M37 145Q38 125 64 115L76 112L118 115Q139 122 149 145Z" fill="#7399BF" stroke="#28496E" stroke-width="2.4"/>
+  <path d="M70 101L73 122Q89 135 104 119L103 100Z" fill="#D99771" stroke="#763D46" stroke-width="2.4"/>
+  <path d="M72 111Q54 102 49 81Q42 47 64 27Q86 7 110 26Q124 36 127 55L136 65Q138 70 127 73L126 79L131 81L128 86L126 89Q126 109 110 114Q96 117 86 110Z" fill="#EDAE83" stroke="#763D46" stroke-width="2.4"/>
+  <path d="M47 86Q35 72 44 43Q56 19 84 16Q110 11 124 35Q113 33 104 42Q95 53 83 52Q85 61 74 66Q62 65 67 81L71 106Q55 103 47 86Z" fill="#214566" stroke="#17334E" stroke-width="2.4"/>
+  <path d="M119 81Q126 78 131 81Q129 85 119 83.5Z" fill="#B4504E" stroke="#763D46" stroke-width="2.4"/>
+  <path d="M73 69Q65 67 66 78Q68 83 73 83M108 50Q114 46 121 49" fill="none" stroke="#763D46" stroke-width="2.4"/>
+  <ellipse cx="116" cy="59" rx="2.8" ry="4" fill="#153449"/>
+  </g>
+  <g data-role="person" transform="translate(575 160) scale(-1.4 1.4) translate(-129 -81)">
+  <path d="M37 145Q38 125 64 115L76 112L118 115Q139 122 149 145Z" fill="#B487BF" stroke="#583B70" stroke-width="2.4"/>
+  <path d="M70 101L73 122Q89 135 104 119L103 100Z" fill="#B16A53" stroke="#763D46" stroke-width="2.4"/>
+  <path d="M72 111Q54 102 49 81Q42 47 64 27Q86 7 110 26Q124 36 127 55L136 65Q138 70 127 73L126 79L131 81L128 86L126 89Q126 109 110 114Q96 117 86 110Z" fill="#D99070" stroke="#763D46" stroke-width="2.4"/>
+  <path d="M47 86Q35 72 44 43Q56 19 84 16Q110 11 124 35Q113 33 104 42Q95 53 83 52Q85 61 74 66Q62 65 67 81L71 106Q55 103 47 86Z" fill="#673F5E" stroke="#49283E" stroke-width="2.4"/>
+  <path d="M119 81Q126 78 131 81Q129 85 119 83.5Z" fill="#B4504E" stroke="#763D46" stroke-width="2.4"/>
+  <path d="M73 69Q65 67 66 78Q68 83 73 83M108 50Q114 46 121 49" fill="none" stroke="#763D46" stroke-width="2.4"/>
+  <ellipse cx="116" cy="59" rx="2.8" ry="4" fill="#153449"/>
+  </g>
+  <g transform="translate(256 140)">
+    <rect x="-32" y="-22.8571" width="64" height="45.7143" rx="2" fill="#F3DFAA" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <g transform="translate(256 195.714)">
+    <rect x="-32" y="-22.8571" width="64" height="45.7143" rx="2" fill="#F3DFAA" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <g transform="translate(330 140)">
+    <rect x="-32" y="-22.8571" width="64" height="45.7143" rx="2" fill="#F3DFAA" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <g transform="translate(330 195.714)">
+    <rect x="-32" y="-22.8571" width="64" height="45.7143" rx="2" fill="#F3DFAA" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <g transform="translate(404 140)">
+    <rect x="-32" y="-22.8571" width="64" height="45.7143" rx="2" fill="#F3DFAA" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <g transform="translate(404 195.714)">
+    <rect x="-32" y="-22.8571" width="64" height="45.7143" rx="2" fill="#F3DFAA" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <g data-role="dimension">
+    <path d="M298 108L362 108M298 102L298 114M362 102L362 114" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="330" y="96" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">7 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M448 117.1L448 162.9M454 117.1L442 117.1M454 162.9L442 162.9" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="498" y="152" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">5 cm</text>
   </g>
 </svg>

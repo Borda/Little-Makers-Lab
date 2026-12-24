@@ -1,22 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 146">
-  <title>Set a paper corner at the centre, then spin the clip around the pencil</title>
-  <g transform="translate(36 -5) scale(.68)">
-  <circle cx="116" cy="114" r="85" fill="#7eb8cd" stroke="#203c51" stroke-width="3"/>
-  <path d="M116 114V29a85 85 0 0 1 85 85Z" fill="#f3b651" stroke="#203c51" stroke-width="3"/>
-  <path d="M116 114V46h63v68Z" fill="#fcf5e4" stroke="#425354" stroke-width="3"/>
-  <path d="M132 114V98h-16" fill="none" stroke="#425354" stroke-width="2"/>
-  </g>
-  <path d="M228 73H289" stroke="#196384" stroke-width="4"/>
-  <path d="m275 61 17 12-17 12Z" fill="#196384"/>
-  <g transform="translate(131 -5) scale(.68)">
-  <circle cx="392" cy="114" r="85" fill="#7eb8cd" stroke="#203c51" stroke-width="3"/>
-  <path d="M392 114V29a85 85 0 0 1 85 85Z" fill="#f3b651" stroke="#203c51" stroke-width="3"/>
-  <path d="m427 54-12 21h24Z" fill="#22364d"/>
-  <circle cx="357" cy="159" r="11" fill="#22364d"/>
-  <path d="m428 137-39-18a6 6 0 0 1 5-11l38 18a8 8 0 0 1-6 15l-34-16" fill="none" stroke="#304755" stroke-width="6" stroke-linecap="round"/>
-  <path d="m428 137-39-18a6 6 0 0 1 5-11l38 18a8 8 0 0 1-6 15l-34-16" fill="none" stroke="#e1e9e9" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="392" cy="114" r="6" fill="#e4773e" stroke="#63371e" stroke-width="2"/>
-  <path d="M443 143a56 56 0 0 1-29 24" fill="none" stroke="#203c51" stroke-width="3"/>
-  <path d="m417 158-10 12 16 1Z" fill="#203c51"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 116" stroke-linecap="round" stroke-linejoin="round">
+  <title>One quarter against three equal quarters</title>
+  <path d="M130 84L130.0 32.0A52 52 0 0 1 182.0 84.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M151 55.9L142.0 71.2H160.0Z" fill="#153449" stroke="#153449" stroke-width="1.5"/>
+  <text data-role="count" x="88" y="68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">1×</text>
+  <path d="M350 58L402.0 58.0A52 52 0 0 1 350.0 110.0Z" fill="#7FC4E8" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M350 58L350.0 110.0A52 52 0 0 1 298.0 58.0Z" fill="#7FC4E8" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M350 58L298.0 58.0A52 52 0 0 1 350.0 6.0Z" fill="#7FC4E8" stroke="#1F4E86" stroke-width="2"/>
+  <circle cx="327" cy="82" r="6.5" fill="#153449" stroke="#153449" stroke-width="1.5"/>
+  <text data-role="count" x="436" y="68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">3×</text>
 </svg>

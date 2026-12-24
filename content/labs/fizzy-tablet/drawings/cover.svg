@@ -1,22 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316" stroke-linecap="round" stroke-linejoin="round">
-<rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
-<rect data-map="hide" x="1" y="280" width="598" height="35" fill="#C98B55"/>
-<path d="M20 266H580V282H20Z" fill="#6E5A9E" stroke="#153449" stroke-width="3"/>
-<path d="M107.5 262.8H172.5L179.2 201.0H100.8Z" fill="#8CCDEB"/>
-<path d="M106.2 266.0H173.8L186.8 142.5H93.2Z" fill="#FFFFFF" fill-opacity="0.35" stroke="#153449" stroke-width="3"/>
-<path d="M129.6 250.4H150.4V159.4H129.6Z" fill="#FFD23F" stroke="#925932" stroke-width="2"/>
-<path d="M437.5 262.8H502.5L509.2 201.0H430.8Z" fill="#8CCDEB"/>
-<path d="M436.2 266.0H503.8L516.8 142.5H423.2Z" fill="#FFFFFF" fill-opacity="0.35" stroke="#153449" stroke-width="3"/>
-<path d="M196 266.0V201.0M191 266.0H201M191 201.0H201" fill="none" stroke="#1C62A4" stroke-width="3"/>
-<text x="205" y="241.2" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">5 cm</text>
-<path d="M302 201H308V209H302Z" fill="#F0533D" stroke="#153449" stroke-width="2"/>
-<circle cx="305" cy="236" r="28" fill="#F4F8FA" stroke="#153449" stroke-width="3"/>
-<path d="M305.0 213.0L305.0 210.0" stroke="#153449" stroke-width="2"/>
-<path d="M328.0 236.0L331.0 236.0" stroke="#153449" stroke-width="2"/>
-<path d="M305.0 259.0L305.0 262.0" stroke="#153449" stroke-width="2"/>
-<path d="M282.0 236.0L279.0 236.0" stroke="#153449" stroke-width="2"/>
-<path d="M305 236L305.0 214.0" stroke="#F0533D" stroke-width="3"/>
-<circle cx="305" cy="236" r="2.5" fill="#153449"/>
-<path d="M40 259H72V266H40Z" fill="#F5A03A" stroke="#153449" stroke-width="3"/>
-<path d="M540 259H572V266H540Z" fill="#F5A03A" stroke="#153449" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 70 630 214" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two equal cups on a tray with 5 cm of water, tape on one cup, half a tablet beside each and a clock</title>
+  <path d="M62 214H568L606 268H24Z" fill="#B69CF0" stroke="#5A3A94" stroke-width="2.6"/>
+  <path d="M24 268H606V280H24Z" fill="#9678D8" stroke="#5A3A94" stroke-width="2.6"/>
+  <path d="M136.5 88.5L153.5 250.0A42.5 8.5 0 0 0 238.5 250.0L255.5 88.5Z" fill="#F1F8FB"/>
+  <ellipse cx="196.0" cy="88.5" rx="59.5" ry="11.9" fill="#FAFDFE" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M146.6 165.0L155.1 245.8A40.9 8.2 0 0 0 236.9 245.8L245.4 165.0Z" fill="#BFE3F2"/>
+  <path d="M225.6 172.9L220.5 252.3Q236.9 249.8 236.9 245.8L245.4 165.0Z" fill="#93CBE6"/>
+  <ellipse cx="196.0" cy="245.8" rx="38.9" ry="7.8" fill="#D3EDF7"/>
+  <ellipse cx="196.0" cy="165.0" rx="49.4" ry="9.9" fill="#DDF1F8" stroke="#1F4E86" stroke-width="2.1"/>
+  <path d="M136.5 88.5L153.5 250.0A42.5 8.5 0 0 0 238.5 250.0L255.5 88.5" fill="none" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M136.5 88.5A59.5 11.9 0 0 0 255.5 88.5" fill="none" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M171.3 114.0Q196.0 116.1 220.7 114.0L219.4 142.2Q196.0 144.5 172.6 142.2Z" fill="#FFDA3B" stroke="#8A5A12" stroke-width="2.24"/>
+  <path d="M374.5 88.5L391.5 250.0A42.5 8.5 0 0 0 476.5 250.0L493.5 88.5Z" fill="#F1F8FB"/>
+  <ellipse cx="434.0" cy="88.5" rx="59.5" ry="11.9" fill="#FAFDFE" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M384.6 165.0L393.1 245.8A40.9 8.2 0 0 0 474.9 245.8L483.4 165.0Z" fill="#BFE3F2"/>
+  <path d="M463.6 172.9L458.5 252.3Q474.9 249.8 474.9 245.8L483.4 165.0Z" fill="#93CBE6"/>
+  <ellipse cx="434.0" cy="245.8" rx="38.9" ry="7.8" fill="#D3EDF7"/>
+  <ellipse cx="434.0" cy="165.0" rx="49.4" ry="9.9" fill="#DDF1F8" stroke="#1F4E86" stroke-width="2.1"/>
+  <path d="M374.5 88.5L391.5 250.0A42.5 8.5 0 0 0 476.5 250.0L493.5 88.5" fill="none" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M374.5 88.5A59.5 11.9 0 0 0 493.5 88.5" fill="none" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M128.0 250.0H153.5M128.0 165.0H145.0" fill="none" stroke="#1C62A4" stroke-width="1.5"/>
+  <path d="M128 165V250M121 165H135M121 250H135" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <path d="M61.6 244.7A20.4 10.2 0 0 1 102.4 244.7Z" fill="#FFD978" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M61.6 244.7H102.4V254.0H61.6Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M527.6 244.7A20.4 10.2 0 0 1 568.4 244.7Z" fill="#FFD978" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M527.6 244.7H568.4V254.0H527.6Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="2.4"/>
+  <g data-symbol="sections/clock" transform="translate(315 236) scale(0.95 0.95)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="28" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M59 34A27.1 27.1 0 0 1 11.5 49.7A30 30 0 0 0 59 34Z" fill="#2E968B"/>
+<path d="M8.2 26Q10.5 15.5 19.5 10.8" fill="none" stroke="#B5EBE3" stroke-width="2.2"/>
+<circle cx="32" cy="32" r="21.5" fill="#FFFAEF" stroke="#0B5A55"/>
+<path d="M32 14V15.5M50 32H48.5M32 50V48.5M14 32H15.5" fill="none" stroke="#2E968B" stroke-width="2.8"/>
+<path d="M32 32V21.5M32 32L41 37.4" fill="none" stroke="#153449" stroke-width="3.6"/>
+<circle cx="32" cy="32" r="3.2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+</g>
+<!-- end sections/clock -->
+  </g>
 </svg>

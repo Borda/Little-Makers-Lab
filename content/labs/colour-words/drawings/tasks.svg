@@ -1,17 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 125">
-  <title>Tasks one and two use the same words. Task three uses matching dots.</title>
-  <path d="M7 17h116v64H7zm145 0h116v64H152zm145 0h116v64H297z" fill="#fffaf0" stroke="#a49b88" stroke-width="3" stroke-linejoin="round"/>
-  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="m20 51 3-12 6 9 4-9 2 12m3-1 2-8 3 6m122 3 3-12 6 9 4-9 2 12m3-1 2-8 3 6" stroke="#2456aa"/>
-    <path d="m54 51 3-12 6 9 4-9 2 12m3-1 2-8 3 6m122 3 3-12 6 9 4-9 2 12m3-1 2-8 3 6" stroke="#ca3547"/>
-    <path d="m88 51 3-12 6 9 4-9 2 12m3-1 2-8 3 6m122 3 3-12 6 9 4-9 2 12m3-1 2-8 3 6" stroke="#177d51"/>
-    <path d="M131 49h12m133 0h12" stroke="#316d94"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 125" stroke-linecap="round" stroke-linejoin="round">
+  <title>A word brings two colours to mind, a dot brings one</title>
+  <rect x="0" y="0" width="246" height="125" rx="10" fill="#EFF6F9"/>
+  <rect x="254" y="0" width="166" height="125" rx="10" fill="#EFF6F9"/>
+  <path d="M22.9 71.1L30.7 52.9L38.5 71.1L46.3 52.9L54.1 71.1L61.9 52.9L69.7 71.1L77.5 52.9L85.3 71.1L93.1 52.9" fill="none" stroke="#1C62A4" stroke-width="3.9"/>
+  <path d="M98 52L142 36M131.3 33.27L142 36L135.6 44.94" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M98 74L142 90M135.6 81.06L142 90L131.3 92.73" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(188 34) scale(1.35)">
+    <path d="M-17 11Q-28 9-25-1Q-24-10-14-10Q-9-20 2-16Q13-19 16-9Q27-7 25 3Q23 12 13 11Q6 18-3 13Q-11 17-17 11Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+    <circle cx="0" cy="-1" r="8" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.7"/>
   </g>
-  <path d="m142 43 7 6-7 6zm145 0 7 6-7 6z" fill="#316d94"/>
-  <circle cx="322" cy="47" r="8" fill="#2456aa"/>
-  <circle cx="355" cy="47" r="8" fill="#ca3547"/>
-  <circle cx="388" cy="47" r="8" fill="#177d51"/>
-  <text x="65" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27" fill="#182c3f">1</text>
-  <text x="210" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27" fill="#182c3f">2</text>
-  <text x="355" y="115" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27" fill="#182c3f">3</text>
+  <g transform="translate(188 92) scale(1.35)">
+    <path d="M-17 11Q-28 9-25-1Q-24-10-14-10Q-9-20 2-16Q13-19 16-9Q27-7 25 3Q23 12 13 11Q6 18-3 13Q-11 17-17 11Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+    <circle cx="0" cy="-1" r="8" fill="#1C62A4" stroke="#1F4E86" stroke-width="1.7"/>
+  </g>
+  <circle cx="284" cy="62" r="12" fill="#1C62A4" stroke="#1F4E86" stroke-width="1.7"/>
+  <path d="M304 62L330 62M320.9 55.79L330 62L320.9 68.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(374 62) scale(1.35)">
+    <path d="M-17 11Q-28 9-25-1Q-24-10-14-10Q-9-20 2-16Q13-19 16-9Q27-7 25 3Q23 12 13 11Q6 18-3 13Q-11 17-17 11Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+    <circle cx="0" cy="-1" r="8" fill="#1C62A4" stroke="#1F4E86" stroke-width="1.7"/>
+  </g>
 </svg>

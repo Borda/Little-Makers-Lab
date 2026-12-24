@@ -1,76 +1,90 @@
 title: Papírový zámek na dvě podmínky
-subtitle: 🔮 Odhadni – Stačí posunout jednu závoru, aby klíč prošel?
-young_task: Je ti 4–6 let? Posuň jednu závoru podle čísla, které ti ukáže starší sourozenec.
+subtitle: 🔮 Odhadni – Dvě závory jdou nastavit čtyřmi způsoby. Při kolika z nich klíč projde?
+young_task: Mladší kamarád posune jednu závoru k číslu, které mu řekneš.
 materials:
   - item: 📄 1 šablona
     detail: "vytištěná na čtvrtce A4 v měřítku 1 : 1"
     alternative: kancelářský papír přilepený lepicí tyčinkou na čtvrtku
-  - item: 🟨 4 krátké proužky pásky
+  - item: 🟨 Lepicí páska
+    detail: 4 proužky po 3 cm
 tools:
-  - item: 📚 2 stabilní knihy stejné výšky
-    detail: desky aspoň 5 × 13 cm, výška aspoň 3 cm
+  - item: 📚 2 stejně vysoké knihy
+    detail: desky aspoň 7 × 14 cm, výška aspoň 3 cm
   - item: ✂️ Nůžky
-  - item: 📏 Pravítko a tužka
-  - item: 🧑 Pro dospělého
-    detail: řezací podložka a modelářský nůž
-help: Vyřízněte tři vnitřní okénka. Dohlédněte na práci s nůžkami.
-safe: Řežte na podložce a nůž hned ukliďte. Knihy položte naplocho doprostřed stolu.
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
+  - item: 🔪 Nůž na papír a řezací podložka
+    detail: jen pro dospělého
+help: Nožem na řezací podložce vyřízněte tři vnitřní okénka. V dílu M má stranu 24 mm, v dílech A a B 18 mm.
+safe: Nůž hned ukliďte. Dohlédněte na práci s nůžkami.
 pages:
-  - [🛠️ Sestav zámek, "Sleduj písmena M, A, B a K. Každé označuje jeden díl."]
+  - [🛠️ Vyrob díly zámku, "Sleduj písmena M, A, B a K. Každé označuje jeden díl."]
+  - [Sestav zámek, "Podložka M drží páskou. Závory A a B leží volně, aby se mohly posouvat."]
 steps:
   - [
       ✂️ Vystřihni čtyři díly,
-      "Na šabloně přeměř kontrolní čtverec 5 × 5 cm. Vystřihni podložku M, závory A a B a klíč K po vnějších červených čarách. 🧑 Ukaž dospělému tři vnitřní čtverce k vyříznutí.",
+      "Změř čtverec na šabloně. Má strany 5 cm? Pak vystřihni podložku M, závory A a B a klíč K. Stříhej po vnějších červených čarách. Malé čtverce uvnitř nech být.",
     ]
   - [
-      📚 Připevni podložku,
-      "Polož knihy naplocho stejně vysoko. Nech mezi nimi mezeru 4 cm. Přelep čtyři rohy podložky M páskou ke knihám. Okénko musí být uprostřed mezery.",
+      🧑 Nech vyříznout okénka,
+      "🧑 Ukaž dospělému malý červený čtverec v dílech M, A a B. Dospělý čtverce vyřízne. Až nůž uklidí, vezmi si díly zpátky.",
     ]
   - [
-      ✅ Přilož obě závory,
-      "Polož A napříč podložkou po vodorovné čáře. Na ni polož B podél svislé. Písmena nech nahoře. Zkus posunout A vlevo a vpravo a B dopředu a dozadu. Šipku na závoře srovnej s ryskou 1 nebo 2.",
+      📚 Srovnej knihy,
+      "Polož obě knihy naplocho vedle sebe doprostřed stolu. K jejich bližším koncům přilož pravítko, nulou k hraně jedné knihy, a podrž ho. Druhou knihu posouvej, dokud mezera neměří 4 cm.",
+    ]
+  - [
+      🟨 Přilep podložku,
+      "Odlož pravítko. Ustřihni čtyři proužky pásky po 3 cm. Polož podložku M na knihy tak, aby písmeno stálo rovně a okénko bylo uprostřed mezery. Každý roh přilep ke knize.",
+    ]
+  - [
+      ⬇️ Polož obě závory,
+      "Závoru A polož na podložku po čáře, která vede od knihy ke knize. Přes ni polož závoru B po čáře, která vede směrem k tobě. Písmena i šipky jsou nahoře. Obě písmena stojí rovně.",
+    ]
+  - [
+      Posuň závory,
+      "Jedním prstem podrž závoru B. Druhou rukou posuň závoru A, až její šipka ukáže na rysku 2. Pak ji vrať na 1. Potom podrž A a stejně posuň B.",
     ]
 tips:
-  - "Kontrola • Prostřední čáry na A a B se kříží nad okénkem M i po posunutí závor."
-run: 🧪 Vyzkoušej všechny polohy
-runsub: "Nejdřív si tipni, při kterých dvojicích čísel papírový klíč projde. Vyber, co zámek střeží."
+  - "Při stříhání otáčej papírem. Ruku s nůžkami nech na místě."
+  - "Čáry na závorách A a B se kříží vždycky nad okénkem v podložce, i když závory posuneš."
+run: 🧪 Vyzkoušej všechna nastavení
+runsub: "Vymysli, co tvůj zámek střeží. Poklad? Sušenky? Tajný vzkaz?"
 trial_steps:
   - [
-      Nastav první dvojici,
-      "Srovnej šipky A i B s jejich ryskami 1. Podrž prstem kraj horní závory, ať se neposune. Druhou rukou drž klíč špičkou dolů, širokou stranou podél čáry A, přímo nad křížením čar.",
+      ✏️ Tipni si a nastav,
+      "V tabulce dole jsou čtyři nastavení. Do rohu každého políčka napiš malý tip, + projde nebo × neprojde. Pak srovnej šipku na A i šipku na B s jejich ryskou 1.",
     ]
   - [
       ⬇️ Spusť klíč,
-      "Spusť špičku klíče kolmo dolů nad okénkem M. Prošel, když černá ryska klesla až k horní závoře. Klíč vyndej a B posuň na 2. Pak nastav A na 2 a zkus znovu obě polohy B.",
+      "Podrž prstem konec závory B. Klíč K chyť za široký konec, špičkou dolů, naplocho podél závory A. Spusť ho kolmo tam, kde se čáry kříží. Leží široký konec na závoře? Zapiš +. Stojí klíč na špičce? Zapiš ×.",
     ]
 log: Kdy klíč projde?
-measure: "V každé dvojici zkus tři průchody. Zapiš +, pokud klíč prošel, nebo ×, pokud se zastavil. Před každým pokusem srovnej šipky s ryskami. Vpravo sečti průchody v řádku a porovnej se svým tipem."
-columns: [Poloha A, B v poloze 1, B v poloze 2, Průchody celkem]
-stop: "Když se klíč zastaví, netlač. Pokud se ohne nebo se závory posunou mimo rysky, srovnej díly a pokus zopakuj."
+measure: "Každé nastavení zkus třikrát. Před každým pokusem srovnej šipky s ryskami. Pak posuň B na 2. Nakonec dej A na 2 a zkus znovu obě polohy B. Vpravo sečti + v řádku a porovnej je se svým tipem."
+columns: [Šipka na A, Šipka na B u 1, Šipka na B u 2, Kolikrát prošel]
+stop: "Když se klíč zastaví, netlač. Ohnutý klíč nejdřív narovnej."
 science: 💡 Pochop pravidlo „a zároveň“
-explain: "Která závora klíč zastavila? Klíč projde, jen když je nad okénkem M otvor závory A a zároveň otvor závory B. I jediná posunutá závora zakryje cestu. Tohle je pravidlo „a zároveň“."
+explain: "Která závora klíč zastavila? Klíč míří dolů pořád stejným místem. Posunutá závora tam místo okénka nastaví plný papír, a tak se o ni klíč opře. Stačí k tomu jediná. Klíč projde, jen když má nad podložkou okénko závora A a zároveň závora B. Vyšel ti tip? Zahradní světlo s čidlem čeká stejně, na tmu a zároveň na pohyb."
 fix: Když pokus drhne
 checks:
-  - [
-      Podložka se prohýbá,
-      "Přilep její rohy znovu k rovným deskám knih. Mezeru nech 4 cm a okénko nech nad jejím středem.",
-    ]
-  - [
-      Klíč se zachytí o hranu,
-      "Vyjmi klíč a narovnej ho. Srovnej obě závory s čarami a zkus klíč vést svisle v místě, kde se čáry kříží.",
-    ]
+  - [Podložka se prohýbá, "Odlep uvolněné rohy. Podložku napni a znovu ji přilep ke knihám. Mezera má mít 4 cm."]
+  - [Klíč vázne nakřivo, "Vytáhni klíč a narovnej ho. Srovnej šipky s ryskami a spusť klíč kolmo dolů."]
 tasks: 🚀 Vylepši zámek
-improve: "Vymysli situaci, ve které také musí platit dvě podmínky zároveň."
+improve: "Vymysli, kde doma musí také platit dvě věci zároveň."
 challenges:
-  - "Nech druhého zkusit dvojici čísel. Ohlas, jestli klíč klesl k rysce."
-  - "S otevřeným zámkem posuň jen A. O kolik pokusů ze tří klíč projde méně?"
-  - "Tipni počet průchodů po posunu jen B. Třikrát začni od otevřené dvojice a nenuť klíč."
-legend: "M podložka / A a B závory / K klíč / Červeně stříhej nebo požádej dospělého o vyříznutí."
+  child: "Vyměň vrstvy, B dolů a A na ni. Zkus všechna čtyři nastavení. O kolik se liší počet těch, kde klíč projde?"
+  teen: "Nastav závory tak, aby klíč prošel. Tipni, o kolik mm smíš posunout A, než se klíč zastaví. Posouvej ji po 1 mm a zkoušej."
+easier: Nech závoru A u rysky 1. Zkus jen obě polohy závory B.
+next: Tady musely platit obě podmínky. Co když na vstupenku stačí jedna?
+legend: "M podložka / A a B závory / K klíč / Vnější červené čáry stříhej. Malé čtverce vyřízne dospělý."
 everyday_title: Zahradní světlo s čidlem
-everyday: Některá zahradní světla se rozsvítí, jen když je tma a čidlo zachytí pohyb. Zkus na takovém světle najít čidlo.
+everyday: Některá zahradní světla se rozsvítí, jen když je tma a zároveň čidlo zachytí pohyb. Zkus na takovém světle najít čidlo.
 checkpoints:
-  - Po vyříznutí okének v nich nezůstávají volné cáry papíru.
-  - Při pohledu shora vidíš okénkem jen desku stolu.
-  - Když posuneš A, šipka na B má zůstat u stejné rysky.
-trial_hint: Po každé trojici vyznač dvojici rysek, u níž se objevilo + i ×. Tak poznáš nastavení, kde vyšly různé výsledky.
-principle_hint: Sleduj svislou dráhu klíče v obou obrázcích. Která závora mu stojí v cestě, když se jedno okénko posune?
+  - Máš před sebou čtyři díly s písmeny M, A, B a K.
+  - Skrz každé okénko vidíš na stůl. Netrčí do něj žádný papír.
+  - Mezera měří 4 cm u obou konců knih.
+  - Díváš se shora. Okénkem v podložce M vidíš jen stůl.
+  - Šipka na A i šipka na B míří na rysky s čísly.
+  - Když posuneš A, šipka na B zůstane u stejné rysky.
+trial_hint: Je v jednom políčku + i ×? Závory asi ujely. Srovnej šipky a políčko zkus znovu.
+principle_hint: Sleduj cestu klíče dolů. Co mu ve druhém obrázku stojí v cestě?

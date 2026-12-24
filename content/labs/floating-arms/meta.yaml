@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: floating-arms
 views:
-  preview: { position: [45, -250, 158], target: [0, 0, 100], scale: 430, size: [1440, 760] }
-  lab: { position: [38, -250, 140], target: [0, 0, 100], scale: 525, size: [1440, 600] }
-minutes: 15
+  preview: { position: [20, -567, 274], target: [0, -97, 100], scale: 540, size: [1440, 760] }
+  lab: { position: [20, -567, 274], target: [0, -97, 103], scale: 662, size: [1440, 600] }
+minutes: 20
 age: 7–12
+next: pulse-footsteps
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 10 s
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

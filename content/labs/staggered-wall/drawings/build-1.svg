@@ -1,24 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="396" height="216" rx="14" fill="#f1f7fa" stroke="none" stroke-width="0"/>
-<rect x="22" y="41" width="228" height="152" rx="2" fill="#ffca55" stroke="#153449" stroke-width="3"/>
-<path d="M98 41v152M174 41v152M22 79h228M22 117h228M22 155h228" fill="none" stroke="#b23c28" stroke-width="3" stroke-dasharray="6 4"/>
-<path d="M22 27v12m0 -6H98m0 -6v12" fill="none" stroke="#1964a0" stroke-width="2"/>
-<text x="60.0" y="24" fill="#1964a0" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">4 cm</text>
-<text x="322" y="69" fill="#1964a0" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">2 cm</text>
-<path d="M256 41h12m-6 0v38m-6 0h12" fill="none" stroke="#1964a0" stroke-width="2"/>
-<path d="M212 155v38" fill="none" stroke="#153449" stroke-width="3" stroke-dasharray="4 4"/>
-<path d="M257 172L285 172" fill="none" stroke="#1964a0" stroke-width="4"/>
-<g transform="translate(285 172) rotate(0.0) scale(1)">
-<path d="M-12 -7L0 0 -12 7Z" fill="#1964a0" stroke="#1964a0" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Mark twelve blocks on the foam</title>
+  <rect x="2" y="2" width="396" height="216" rx="14" fill="#EFF6F9"/>
+  <rect x="34" y="54" width="228" height="152" rx="2" fill="#DC9C30" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="34" y="48" width="228" height="152" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M110 48v152M186 48v152M34 86h228M34 124h228M34 162h228" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M34 36L110 36M34 30L34 42M110 30L110 42" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="72" y="27" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">4 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M276 48L276 86M282 48L270 48M282 86L270 86" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="320" y="77" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">2 cm</text>
+  </g>
+  <g data-symbol="supplies/pencil" transform="translate(186 162) scale(1.1 1.1)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
 </g>
-<g transform="translate(295 144) rotate(0) scale(1)">
-<path d="M0 0l14 -12h32v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h32l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="32" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
 </g>
-<g transform="translate(344 144) rotate(0) scale(1)">
-<path d="M0 0l14 -12h32v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h32l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="32" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-</g>
+<!-- end supplies/pencil -->
+  </g>
 </svg>

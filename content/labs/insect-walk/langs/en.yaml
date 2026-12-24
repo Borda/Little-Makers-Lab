@@ -1,27 +1,32 @@
 title: Insect gait
-question: 🔮 Predict – On which three legs will the beetle stand level?
+question: 🔮 Predict – A beetle has six legs. Which three are enough to stand on?
 materials:
-  - item: 📦 Cardboard 10 × 6 cm
-  - item: 📄 6 paper strips
-    detail: 6 × 1 cm
-  - item: 🟨 Tape
+  - item: 📦 Thin cardboard 10 × 6 cm
+    detail: cereal box
+  - item: 📄 Blue and orange card
+    detail: 6 × 3 cm each
+    alternative: white, coloured both sides
+  - item: 🟨 Sticky tape
+    detail: 6 pieces of 2 cm
 tools:
   - item: ✂️ Scissors
   - item: 📏 Ruler
   - item: ✏️ Pencil
+  - item: 🌈 Coloured pencils
 steps:
-  - 🧑 Cut a cardboard body. Tape 3 legs under each long edge as shown. Name your insect.
-  - ↪️ Fold each leg 1 cm out from the edge, 3 cm down and the rest out to make a foot.
-  - Set A is the front and back leg on one side and the middle leg on the other. The other three are set B. Bend up the three legs you are not testing. Let go on a flat table.
-  - ✅ Try A, B and three legs on one side. For each, record your guess and result as yes/no.
-rows: [Legs down, My guess, Result]
-variants: [Set A, Set B, One side]
-reason: Most insects lift three legs and rest on the other three. The triangle between the feet surrounds the middle of the body, so the beetle does not fall. Three legs on one side do not surround the middle.
-help: Hold the cardboard for cutting and help with the first folds as needed.
+  - ✂️ Cut out a body and six legs. Name your beetle.
+  - Turn the body eyes down. Tape on and fold the legs. Stand the beetle up.
+  - Choose a row of the table. Leave its three legs down. Fold the others up at the knee. Will it stand? Guess.
+  - ✅ Hold both ends of the body, feet on the table. Let go of both at once and count to three. Standing? Write yes or no. Try the next row.
+rows: [Legs down, My guess, "Standing?"]
+variants: [3 blue, 3 orange, 3 on one side]
+reason: It stands on blue and on orange legs. The middle of the body (+) lies inside the triangle of feet, so it cannot tip. On one side it lies beside the feet, so the weight tips the beetle over. Was your guess right? Most insects walk with at least three legs down. Some stools have three.
+help: A child can cut thin cardboard alone. Cut thicker cardboard beforehand.
 challenges:
-  - Show which legs support it.
-  - Draw a triangle between the feet for A and then B.
-  - Restore A. Predict and test if it stands with one foot bent in.
+  child: Measure its back height on six legs, then three. How many mm apart?
+  teen: In the blue set, swap one leg for orange. Guess and test if it stands.
+easier: A younger helper colours the beetle and points to the legs on the table.
+next: Feet land in a pattern. Now read animal tracks.
 how: 🛠️ Build the beetle
 why: 💡 Understand the supports
 test: 🧪 Test the balance
@@ -29,18 +34,30 @@ improve: 🚀 Improve the gait
 gap: Number of legs
 construction:
   - [
-      "Cut the body and legs",
-      "🧑 With an adult’s help, cut a 10 × 6 cm card body and six 6 × 1 cm paper legs. Draw two eyes at the right end of the body.",
+      "Cut out the body",
+      "Draw a 10 × 6 cm rectangle on thin cardboard. Colour it any way you like. Draw two eyes near one of the shorter edges. Cut out the body.",
     ]
   - [
-      "Mark each leg",
-      "Measure 1, 2 and 5 cm from the same end of each strip. Draw lines across at those marks. The first section goes under the body. The last centimetre will be the foot.",
+      "Draw the legs",
+      "Make a 6 × 3 cm rectangle from each piece of card. Divide it with two long lines into three strips 1 cm wide. Measure 1, 2 and 5 cm from a shorter edge. Draw lines across there.",
+    ]
+  - [
+      "Cut the legs apart",
+      "Cut along the long lines only. You have three blue and three orange legs. The lines across are folds, so do not cut them.",
     ]
   - [
       "Tape the legs underneath",
-      "Turn the eyes face down. Mark the leg centres along both long edges at 1, 5 and 9 cm from the left. Tape the first centimetre of each leg to the card up to the first line.",
+      "Turn the body eyes down. On both long edges make marks 1, 5 and 9 cm from the corner. Centre a leg on each mark. Its first line lies on the body’s edge, the long part points out. Alternate the colours, with orange opposite blue. Tape down each leg.",
     ]
   - [
-      "Fold the six feet",
-      "🧑 Turn the eyes up. With an adult, leave 1 cm straight beyond the edge, bend 3 cm down and turn the foot out. Repeat for each leg. Check that all six feet rest on the table.",
+      "Fold the knee and the foot",
+      "Leave the body lying eyes down. The second line is the knee. Fold the leg up there. At the third line fold the end outwards to make the foot. Do the same with all six legs.",
     ]
+  - ["Stand the beetle up", "Turn the beetle eyes up and stand it on the table. All six feet touch the table."]
+  - [
+      "Lift three legs",
+      "Want to try the blue ones? Hold the body and fold each orange leg up at the knee. Fold them back down before the next row. At the end try three legs of your own choice.",
+    ]
+checks:
+  - ["One foot hangs in the air", "Straighten its fold. Fold it again exactly on the third line."]
+  - ["A leg buckles", "Straighten it and stick tape over it between the knee and the foot. Replace a torn leg."]

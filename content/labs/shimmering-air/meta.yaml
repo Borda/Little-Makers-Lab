@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: shimmering-air
 views:
-  preview: { position: [-248, -404, 275], target: [0, 0, 105], scale: 1380, size: [1440, 850] }
-  lab: { position: [-244, -400, 265], target: [0, 0, 102], scale: 1380, size: [1440, 760] }
+  preview: { position: [-280, -459, 415], target: [0, 0, 105], scale: 1380, size: [1440, 850] }
+  lab: { position: [-280, -459, 412], target: [0, 0, 102], scale: 1380, size: [1440, 760] }
 minutes: 15
-age: 6–12
+age: 7–12
+next: radiator-spiral
 difficulty: easy
 verification: geometry
 layout: card

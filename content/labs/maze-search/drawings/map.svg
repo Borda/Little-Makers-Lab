@@ -1,61 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="235" height="91" viewBox="-10 -6 235 91">
-  <g transform="translate(-6 0) scale(.77)">
-  <path d="M31 70h139M65.75 35.25v69.5M100.5 .5v104.25" fill="none" stroke="#263b4d" stroke-linecap="round" stroke-width="2.6"/>
-  <g fill="#263b4d">
-    <circle cx="65.75" cy="70" r="3.7"/>
-    <circle cx="65.75" cy="35.25" r="3.7"/>
-    <circle cx="65.75" cy="104.75" r="3.7"/>
-    <circle cx="100.5" cy="70" r="3.7"/>
-    <circle cx="100.5" cy="35.25" r="3.7"/>
-    <circle cx="100.5" cy="104.75" r="3.7"/>
-    <circle cx="135.25" cy="70" r="3.7"/>
-  </g>
-  <circle cx="100.5" cy="0.5" r="3.7" fill="#263b4d"/>
-  <circle cx="31" cy="70" r="6.8" fill="#e1f4ec" stroke="#1b6863" stroke-width="3"/>
-  <path d="M164 64l12 12m0-12-12 12" stroke="#aa561b" stroke-width="3.2" stroke-linecap="round"/>
-  <path d="M135.25 54v7m34.75-7v7m-34.75-3.5h34.75" fill="none" stroke="#326286" stroke-width="1.5"/>
-  <text x="151.5" y="52" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20" fill="#326286">3 cm</text>
-  </g>
-  <circle cx="150" cy="8" r="8" fill="#E7AD53" stroke="#9E6128" stroke-width="1.2"/>
-  <text x="150" y="13" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="13" font-weight="bold" fill="#18354B">1</text>
-  <g transform="translate(172 8) rotate(0)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
-  <g transform="translate(192 8) rotate(90)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
-  <g transform="translate(212 8) rotate(180)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
-  <circle cx="150" cy="35" r="8" fill="#E7AD53" stroke="#9E6128" stroke-width="1.2"/>
-  <text x="150" y="40" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="13" font-weight="bold" fill="#18354B">2</text>
-  <g transform="translate(172 35) rotate(90)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
-  <g transform="translate(192 35) rotate(180)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
-  <g transform="translate(212 35) rotate(0)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
-  <circle cx="150" cy="62" r="8" fill="#E7AD53" stroke="#9E6128" stroke-width="1.2"/>
-  <text x="150" y="67" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="13" font-weight="bold" fill="#18354B">3</text>
-  <g transform="translate(172 62) rotate(180)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
-  <g transform="translate(192 62) rotate(0)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
-  <g transform="translate(212 62) rotate(90)">
-  <path d="M0 7V-2" fill="none" stroke="#263b4d" stroke-width="3" stroke-linecap="round"/>
-  <path d="M0 -8L-5.5 -1H5.5Z" fill="#263b4d" stroke="#263b4d" stroke-width="1.8" stroke-linejoin="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 82" stroke-linecap="round" stroke-linejoin="round">
+  <title>A dead end is walked there and back</title>
+  <path d="M40 68L280 68M120 68L120 18" fill="none" stroke="#3FAE9B" stroke-width="4.6"/>
+  <circle cx="40" cy="68" r="9" fill="#FFFFFF" stroke="#3FAE9B" stroke-width="4"/>
+  <path d="M273 61L287 75M287 61L273 75" fill="none" stroke="#3FAE9B" stroke-width="4.6"/>
+  <circle cx="120" cy="68" r="5" fill="#3FAE9B" stroke="#0B5A55" stroke-width="1.4"/>
+  <circle cx="120" cy="18" r="5" fill="#3FAE9B" stroke="#0B5A55" stroke-width="1.4"/>
+  <circle cx="200" cy="68" r="5" fill="#3FAE9B" stroke="#0B5A55" stroke-width="1.4"/>
+  <path d="M78 60L82 76" fill="none" stroke="#153449" stroke-width="3.4"/>
+  <path d="M112 45L128 41" fill="none" stroke="#153449" stroke-width="3.4"/>
+  <path d="M101 58L101 20M94.79 29.08L101 20L107.2 29.08" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M139 20L139 58M145.2 48.92L139 58L132.8 48.92" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

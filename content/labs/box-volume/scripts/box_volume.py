@@ -1,10 +1,10 @@
 """Pack equal cubes into the corner of a cardboard box.
 
-Purpose: Check the nominal dimensions of three layers and show the empty carton beside its complete stack.
+Purpose: Check the nominal dimensions of three layers, then show the empty carton beside three loose cubes.
 Scope: Read centimetres and integer layer counts from out/geometry.json. Use the actual model bounds to
     verify placement, contact between blocks and wall clearance. Slight render bevels round toy edges.
 Usage: Run make model box-volume or make lab box-volume from the repository root.
-Outputs: Add an open carton, coloured cube layers, worktop and lights, and print counts and packed dimensions.
+Outputs: Add an open carton, three loose cubes, worktop and lights, and print counts and packed dimensions.
 Failure: Raise ValueError if any block leaves its square cell or if the completed stack fails to fit the box.
 Used by: tools/studio.py to verify the local geometry and render the opening and cover artwork.
 """
@@ -24,7 +24,7 @@ def _bounds(obj: bpy.types.Object) -> tuple[Vector, Vector]:
 
 
 def assemble() -> None:
-    """Check that the stack fills the reference carton and set it alongside for viewing."""
+    """Check that the stack fills the reference carton and set out the empty carton with loose cubes for viewing."""
     data = dimensions()
     edge, wall = data["edge"], data["wall"]
     columns, rows, layers = data["grid"]
@@ -88,14 +88,19 @@ def assemble() -> None:
             raise ValueError(f"Check the height of {layer} layers")
         print(f"{layer} layer(s): {count} cubes, {measured_height:g} cm high, {count * edge**3:g} cm³")
 
-    # Show the interior and all exposed cube layers in one view as if the stack had been lifted out.
-    carton_centre, stack_centre = data["display_centres"]
-    if stack_centre - carton_centre <= width + wall:
-        raise ValueError("Leave a visible gap between the carton and the displayed stack")
+    # The opening keeps the answer hidden: an empty carton and one loose cube from each checked layer.
+    centre, spots = data["display_carton"], data["display_cubes"]
+    if len(spots) != layers or min(x for x, _ in spots) - edge / 2 <= centre + width / 2 + wall:
+        raise ValueError("Place one loose cube per layer clear of the carton")
+    if any(max(abs(a[0] - b[0]), abs(a[1] - b[1])) <= edge for i, a in enumerate(spots) for b in spots[i + 1 :]):
+        raise ValueError("Leave a visible gap between the loose cubes")
     for part in carton:
-        part.location.x += carton_centre
-    for block, _, _ in blocks:
-        block.location.x += stack_centre
-        block.location.z -= wall
+        part.location.x += centre
+    per_layer = rows * columns
+    for index, (block, _, _) in enumerate(blocks):
+        if index % per_layer:
+            bpy.data.objects.remove(block, do_unlink=True)
+        else:
+            block.location = (*spots[index // per_layer], edge / 2 - wall)
     light((-12, -16, 30), (0, 0, 5), 6800, 15)
     light((14, 6, 24), (0, 0, 5), 3200, 12)

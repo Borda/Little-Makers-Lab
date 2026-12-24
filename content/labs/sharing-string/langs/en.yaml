@@ -1,29 +1,48 @@
 title: Dividing strings
 question: 🔮 Predict – What is the longest piece that fits both strings with no leftovers?
 materials:
-  - item: 🧶 2 thin strings
-    detail: 18 and 24 cm
-  - item: 📄 1 sheet of paper
-    alternative: clean side of a wrapper
+  - item: 🧶 Thin string
+    detail: 1 m, not stretchy
+  - item: 📄 2 sheets of A4 paper
+    alternative: clean wrapper
+  - item: 🟨 Paper tape
 tools:
   - item: 📏 30 cm ruler
   - item: ✂️ Round-ended scissors
-  - item: ✏️ Pencil
+  - item: 🖊️ 3 coloured felt-tip pens
 steps:
-  - 📏 Draw strips on paper 2 cm wide and 4, 6 and 9 cm long. 🧑 ✂️ Cut them out. Lay the strings straight.
-  - Choose a first gauge. Guess if it fits both. Slide from the end without gaps. Mark the ends on paper.
-  - 📏 Measure both leftovers. Try the other gauges from the same end and record the results.
-  - ✅ Mark both strings with the gauge that fits exactly. 🧑 ✂️ Cut at the marks and compare pieces.
-rows: [Gauge, Guess for both, Leftovers (cm)]
+  - 📏 Cut strings of 18 and 24 cm. Cut out paper gauges 4, 6 and 9 cm long and 2 cm wide.
+  - Draw a line on the second sheet. Tape both strings down straight, starting at the line.
+  - Choose a gauge. Guess if it fits both. Step it from the line, mark its ends and measure the leftover. Try others.
+  - ✅ Mark the strings with the gauge that fits both. Peel them off. 🧑 Cut beside an adult. Compare.
+rows: [Gauge, Guess for both, Both leftovers (cm)]
 variants: [4 cm, 6 cm, 9 cm]
-reason: The 6 cm gauge fits both strings with nothing left. Such a length is a common divisor.
-help: Supervise the cutting and hold the strings on the table to keep them from slipping.
+reason: The 6 cm gauge fitted both. The longer string has an extra 6 cm too. A gauge for both must fit this bit too, so it cannot be longer. Was your guess right? You can find the largest square tile for a floor without cutting in this way.
+help: Stay close during cutting. Before taping, check the 18 and 24 cm lengths together.
 challenges:
-  - Show where ribbon is left over.
-  - Count all the equal pieces you made.
-  - Guess leftovers for 4 and 9 cm. Use the same string before cutting.
-how: 🛠️ Make paper gauges
+  child: Put the pieces back in two rows. How many pieces apart are they? How many cm?
+  teen: Cut strings of 15 and 25 cm. Guess the longest gauge for both. Make it and test it.
+easier: Start with just the 18 cm string and the 9 cm gauge.
+next: Which numbers will not split? Catch them in a sieve.
+how: 🛠️ Prepare strings and gauges
 why: 💡 Understand the fit
 test: 🧪 Compare leftovers
 improve: 🚀 Improve the division
 gap: String lengths
+construction:
+  - [
+      "Cut out the gauges",
+      "Draw three rectangles on paper, 2 cm wide and 4, 6 and 9 cm long. Colour each with a different pen. Beside an adult, cut them out exactly along the lines.",
+    ]
+  - [
+      "Tape the strings",
+      "Measure 18 cm of string, make a mark and cut. Cut the second one to 24 cm. Turn the second sheet sideways and draw a line. Start both strings there, at least 4 cm apart. Straighten them, but do not stretch them. Tape them a little way from the ends. Is a string wavy? Peel off one end and straighten it.",
+    ]
+  - [
+      "Step the gauge along",
+      "Write down your guess. Put the gauge at the line below the string. Mark its end in the same colour. Move the start of the gauge exactly to the mark, so there is no gap. Mark the next end. Go on while the whole gauge fits.",
+    ]
+  - [
+      "Measure the leftover",
+      "Put the zero of the ruler on the last mark. Write down where the string ends. That is the leftover. Count a leftover of up to 3 mm as zero, it comes from measuring. Use the same gauge on the second string. Then take the next gauge.",
+    ]

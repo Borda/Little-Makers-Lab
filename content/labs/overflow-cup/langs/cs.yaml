@@ -1,28 +1,29 @@
 title: Přepadová odměrka
-question: 🔮 Odhadni – Který kámen vytlačí nejvíc vody?
+question: 🔮 Odhadni – Který kámen vytlačí nejvíc vody? Plochý, dlouhý, nebo kulatý?
 materials:
-  - item: 🧱 3 hladké kameny
-    detail: různě velké, 4–6 cm
+  - item: 🟤 Plochý, dlouhý a kulatý kámen
+    detail: čisté, hladké, 4–6 cm
   - item: 💧 Studená voda
+    detail: asi 1 litr
 tools:
   - item: 🥣 Plastová miska
-    detail: Ø 12 cm, hluboká aspoň 7 cm
-  - item: 🍽️ Plastový tác s okrajem, 🧽 hadřík
-  - item: 🥛 Čirá plastová odměrka
-    detail: dílky po 5 ml
+    detail: Ø 12 cm, hloubka od 7 cm
+  - item: 🍽️ Plastový tác s okrajem, 🧽 houbička
+  - item: 🥛 Čirá odměrka po 5 ml, 🥛 kelímek a ✏️ tužka
 steps:
-  - Dej misku na suchý tác. Dolij vodu po okraj bez přelití.
-  - 🧑 Spolu spusťte kámen těsně pod hladinu. Držte ho konečky prstů a pusťte. Počkej, až voda přestane stékat.
-  - Vyndej kámen a nech ho okapat do misky. 🧑 Spolu zvedněte misku a slijte vodu z tácu do odměrky.
-  - 🧑 Dospělý přečte rysku, ty zapiš ml. Vyprázdni odměrku, osuš tác hadříkem a začni s dalším kamenem.
+  - Postav misku doprostřed tácu. Kelímkem přilévej vodu, až začne přetékat. ⏳ Počkej na poslední kapku.
+  - Vyždímanou houbičkou vysuš tác kolem misky. Vyber kámen a zapiš tip v ml.
+  - Ponoř kámen konečky prstů těsně pod hladinu a pusť ho. ⏳ Počkej na poslední kapku.
+  - Vyndej kámen a odlož misku. 🧑 Dospělý drží odměrku. Slij do ní vodu přes roh tácu a zapiš nejbližší rysku. Vylij ji a začni znovu s dalším kamenem.
 rows: [Kámen, Tip (ml), Přeteklo (ml)]
-variants: [Malý, Střední, Velký]
-reason: Kámen zabere místo, a voda musí jinam. Vytlačí tolik vody, kolik sám zabírá. Proto stoupne hladina, když ponoříš lžíci.
-help: U stolu pomozte ponořit kámen a slít vodu. Při rozlití zastavte a vodu utřete.
+variants: [Plochý, Dlouhý, Kulatý]
+reason: Kámen zabere místo, a tak vodu odstrčí. Přeteče jí tolik, kolik místa zabere celý kámen. Vyšel ti tip? Ponoř lžíci do hrnku vody. Co udělá hladina?
+help: Buďte u stolu a při slévání držte odměrku. Při rozlití zastavte a vodu utřete.
 challenges:
-  - Ukaž vítěze u odměrky.
-  - O kolik ml vítěz vedl?
-  - Tipni opakování. Doplň misku, osuš tác. Změř ml.
+  child: O kolik ml vyhrál vítěz nad kamenem na druhém místě?
+  teen: Tipni, kolik ml vytlačí dva kameny spolu. Ponoř je po jednom a změř to.
+easier: Mladší pomocník hlásí, kdy spadla poslední kapka.
+next: Kámen zvedl vodu. O kolik? To prozradí plovák.
 how: 🛠️ Připrav přepad
 why: 💡 Pochop vytlačenou vodu
 test: 🧪 Vyber vítězný kámen
@@ -30,18 +31,36 @@ improve: 🚀 Vylepši měření
 gap: Dílek odměrky
 construction:
   - [
-      "Seřaď kameny",
-      "Polož tři hladké kameny velké 4–6 cm na stůl od nejmenšího po největší. Vedle postav prázdnou odměrku. Najdi dvě sousední rysky, mezi kterými je 5 ml.",
+      "Připrav kameny a odměrku",
+      "Najdi tři hladké kameny velké 4–6 cm. Jeden je plochý, druhý dlouhý a třetí kulatý. Umyj je. Na odměrce najdi dvě sousední rysky, mezi kterými je 5 ml.",
     ]
   - [
-      "Nech místo pro vodu",
-      "Postav misku širokou 12 cm a hlubokou aspoň 7 cm doprostřed suchého tácu. Kolem misky nech volné místo až k okraji tácu. Odměrku nech mimo tác.",
+      "Postav misku na tác",
+      "Polož suchý tác na rovný stůl. Doprostřed postav misku širokou 12 cm a hlubokou aspoň 7 cm. Vejde se kolem ní voda, která přeteče? Odměrku nech vedle tácu.",
     ]
   - [
-      "Naplň misku",
-      "🧑 S dospělým naplň misku studenou vodou. Kousek pod okrajem přestaň nalévat. Počkej, až se voda uklidní. Podívej se z boku, kolik ještě chybí k okraji.",
+      "Nalévej, až voda přeteče",
+      "Naber vodu do kelímku a lij ji do misky. U okraje lij už jen tenkým pramínkem. Jakmile voda přeteče na tác, přestaň. Teď je miska opravdu plná.",
     ]
   - [
-      "Doplň po okraj",
-      "🧑 Spolu dolijte vodu po kapkách až k okraji. Zůstal tác suchý? Jestli ne, s dospělým zvedni misku a tác osuš. Připrav první kámen nad střed misky.",
+      "Vysuš tác",
+      "⏳ Počkej, až 10 sekund nespadne žádná kapka. Vyždímej houbičku. Vysuš tác kolem misky a do misky nestrkej. Je tác suchý? Zapiš tip pro první kámen.",
     ]
+  - [
+      "Ponoř kámen",
+      "Drž kámen jen konečky prstů. Pomalu ho spusť těsně pod hladinu a pusť ho. Prsty hned vytáhni. ⏳ Počkej, až 10 sekund nespadne žádná kapka.",
+    ]
+  - [
+      "Vyndej kámen a misku",
+      "Vytáhni kámen konečky prstů. Nech ho okapat nad miskou a odlož ho. Hladina klesla, takže se miska dobře nese. Podeber ji oběma rukama a postav ji vedle tácu.",
+    ]
+  - [
+      "Slij vodu a přečti ml",
+      "🧑 Dospělý drží odměrku. Oběma rukama nakloň tác a slij vodu přes roh. Postav odměrku na stůl. Podívej se na hladinu z boku a zapiš nejbližší rysku. Pak odměrku vylij, vrať misku na tác a znovu nalévej, až voda přeteče.",
+    ]
+checks:
+  - [
+      "Voda z misky nepřetekla",
+      "Hladina byla pod okrajem. Vyndej kámen, dolij misku, až přeteče, a vysuš tác. Zkus to znovu.",
+    ]
+  - ["Voda cákla mimo tác", "Tenhle výsledek nepočítej. Utři stůl a začni znovu. Kámen pusť až pod hladinou."]

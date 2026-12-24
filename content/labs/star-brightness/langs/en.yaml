@@ -1,27 +1,32 @@
 title: Star brightness
-question: 🔮 Predict – At which height will the spot look brightest?
+question: 🔮 Predict – You shine a torch on paper. Which height gives the brightest spot?
 materials:
   - item: 📄 1 sheet of white A4 paper
     alternative: white card
+  - item: 🧃 1 milk carton 1 l
+    detail: clean
+    alternative: or a box at least 16 cm tall
 tools:
   - item: 🔦 1 AA torch
     detail: with a diffuse beam
-  - item: 📏 20 cm ruler and ✏️ pencil
+  - item: 📏 20 cm ruler and ✏️ pencil
+  - item: 🖊️ 1 permanent marker
 steps:
-  - ✏️ In a dim room, put the paper on the table. Mark a target dot in the centre and predict which patch will be widest.
-  - 🧑 An adult holds the ruler upright, zero at the paper. Hold the lens 5 cm above the dot. Shine straight down.
-  - 📏 Check the glow by the dot. Mark both edges. Switch off. Measure the width.
-  - Record the width. Try 10 and 15 cm too. Change only the height. Rank the spots from 1 (brightest). Ties share a rank. Was your guess right?
+  - 🖊️ Lay the carton down. Draw marker lines on it 5, 10 and 15 cm from its base. Add the numbers.
+  - ✏️ Put a dot mid-paper, your guess in a corner. Stand the carton at a longer edge, numbers to you.
+  - 🔦 Dim the room. Hold the torch lens above the dot, level with line 5. Shine straight down, never at eyes. Mark both spot edges.
+  - 📏 Switch off, measure and note the width. Repeat at 10 and 15. Then shine from each height again and rank the glow, 1 is brightest, ties share a number. Guessed right?
 rows: [Height, Width (cm), Rank]
 variants: [5 cm, 10 cm, 15 cm]
-reason: From higher up, the same light spreads over a bigger spot. Each part then gets less light, so the spot looks dimmer. A star looks dimmer from farther away for the same reason.
-help: Check the battery cover. Keep the ruler outside the spot. Aim at paper, never at eyes. Switch off if dazzled.
+reason: From higher up, the same light spreads over a bigger spot. Each little square of paper gets less light, so the spot looks dimmer. A star farther from us looks dimmer for the same reason.
+help: Check the battery cover. Shine only at the paper, never at eyes. Switch off if dazzled. Blurred edge? Agree where the spot ends. Off the paper? Try another torch.
 challenges:
-  - Show a viewer the widest spot.
-  - How much wider at 15 cm than 5 cm?
-  - Guess width at 12 cm. Repeat steps 2–3.
+  child: By how many cm do the spot widths from 5 cm and 15 cm differ?
+  teen: Draw a 12 cm line. Guess the spot width, then measure it.
+easier: Do not measure. Shine at the paper from close up, then from high up. What changes?
+next: Can a planet dim a star too? Set off to find one!
 how: 🛠️ Build a measuring station
 why: 💡 Understand starlight
 test: 🧪 Test three heights
 improve: 🚀 Improve your guess
-gap: Lens to paper
+gap: Lines from the base

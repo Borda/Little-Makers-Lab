@@ -1,13 +1,17 @@
-version: v2.1
+version: v3.0
 model: parcel-loading
 views:
-  preview: { position: [-7, -15, 42], target: [0, 0, 1], scale: 26, size: [1440, 880] }
-  lab: { position: [-2, -18, 43], target: [0, 0, 1], scale: 26, size: [1440, 650] }
+  preview: { position: [-20, -30, 34], target: [-6, 0, 1], scale: 36, size: [1440, 880] }
+  lab: { position: [-20, -30, 34], target: [-6, 0, 1], scale: 36, size: [1440, 650] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: tipping-truck
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 6–8 cm
+caption: 7 cm
 comparison: drawings/order.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

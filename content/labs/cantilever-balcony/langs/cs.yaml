@@ -1,28 +1,30 @@
 title: Balkon bez sloupů
 question: 🔮 Odhadni – Jak daleko může balkon vyčnívat s figurkou na kraji?
 materials:
-  - item: 📦 Karton 25 × 6 cm
+  - item: 📦 Pruh kartonu 25 × 6 cm
     alternative: z krabice od cereálií
-  - item: 🟤 Kousek plastelíny
+  - item: 🟤 Kulička plastelíny
+    detail: 15 mm a kousek navíc
   - item: 🟨 Kousek pásky
 tools:
   - item: 📚 2 pevné knihy
     detail: asi 18 × 12 cm
-  - item: 📏 Pravítko
+  - item: 📏 Pravítko a ✏️ tužka
   - item: ✂️ Nůžky s kulatou špičkou
 steps:
-  - 🧑 Vystřihni karton. Vymodeluj 2 cm vysokou figurku s plochým spodkem. Zapiš tip v cm. Dej figurce jméno.
-  - Na stole sevři karton mezi knihy. Hrany srovnej. Vysuň 5 cm. Na pravítku označ páskou výšku konce.
-  - Dej figurku na kraj. Po 3 s změř, o kolik je konec pod páskou. Drží figurka a je pokles do 1 cm? Zapiš.
-  - Vysuň karton na 10 a pak na 15 cm. Pokaždé přelep pásku a změř se stejnou figurkou. Najdi nejdelší přesah, který obstál.
-rows: [Přesah, Pokles (cm), "Drží?"]
+  - 🧑 Pod dohledem vystřihni pruh. Od konce vyznač 5, 10 a 15 cm. Vymodeluj figurku.
+  - Sevři pruh mezi knihy značkou 5 cm u hrany. Výšku konce označ páskou na pravítku.
+  - Řekni svůj tip v cm. Postav figurku na kraj. ⏳ Po 3 s změř pokles od pásky.
+  - ✅ Figurka stojí a pokles je do 10 mm? Obstál! Sundej ji a zkus další značku. Když figurka klouže nebo se karton láme, přestaň.
+rows: [Přesah, Pokles (mm), "Obstál?"]
 variants: [5 cm, 10 cm, 15 cm]
-reason: Figurka tlačí konec dolů a karton se ohýbá hlavně u hrany knih. Čím dál od knih stojí, tím víc ho tam ohne, stejně jako dveře snáz otevřeš za kliku. Proto unese balkon víc váhy blízko zdi.
+reason: Figurka tlačí konec dolů a karton se u knih ohýbá. Čím dál od knih stojí, tím víc ho ohne a konec klesne níž. Vyšel ti tip? I skutečný balkon drží za jeden konec. Najdeš venku takový?
 help: Dohlédněte na střih. Zastavte, pokud figurka klouže nebo se karton zalomí.
 challenges:
-  - Ukaž, kde se tvá figurka sveze níž.
-  - O kolik cm se liší dva poklesy?
-  - Tipni pokles u knih. Posuň jen figurku. Po 3 s změř konec.
+  child: Přidej figurce batoh z plastelíny. O kolik mm víc klesne konec při 10 cm?
+  teen: Přidej druhý stejný pruh na první. Tipni pokles při 15 cm a změř ho.
+easier: Bez měření posouvej figurku od knih ke kraji a sleduj konec kartonu.
+next: Tady šlo o vzdálenost od knih, teď půjde o pant.
 how: 🛠️ Postav balkon
 why: 💡 Pochop ohyb
 test: 🧪 Vyzkoušej přesah
@@ -31,18 +33,35 @@ gap: Přesah na obrázku
 
 construction:
   - [
-      "Připrav balkon a zátěž",
-      "🧑 Pod dohledem vystřihni z kartonu pruh 25 × 6 cm. Vymodeluj malou figurku vysokou 2 cm. Postav ji na stůl a uprav spodní stranu, aby stála rovně.",
+      "Vystřihni a označ pruh",
+      "🧑 Pod dohledem vystřihni z kartonu pruh 25 × 6 cm. Od jednoho konce naměř 5, 10 a 15 cm. U každé míry udělej čáru přes celou šířku. Tenhle konec bude kraj balkonu.",
     ]
   - [
-      "Sevři karton knihami",
-      "Polož jednu knihu na stůl a doprostřed na ni polož pruh podél dlouhých hran. Přiklop druhou knihou. Krátké hrany obou knih na konci balkonu srovnej.",
+      "Vymodeluj figurku",
+      "Vyval kuličku širokou asi 15 mm. Vytvaruj z ní figurku vysokou 2 cm s širokýma nohama a dej jí jméno. Přitlač ji shora ke stolu, aby měla plochý spodek. Stojí sama?",
     ]
   - [
-      "Vysuň prvních 5 cm",
-      "Pruh vysuň směrem do středu stolu. Podél kartonu od společné krátké hrany knih odměř 5 cm. Přesah srovnej a ověř, že se knihy nepohnuly.",
+      "Sevři pruh knihami",
+      "Polož jednu knihu na stůl a na její střed pruh. Značka 5 cm leží přesně u krátké hrany knihy a kraj balkonu vyčnívá nad stůl. Shora polož druhou knihu. Srovnej hrany obou knih pod sebe.",
     ]
   - [
-      "Postav měřítko k okraji",
-      "Přilož pravítko svisle vedle volného konce, nulou na stůl. Karton se ho nemá dotýkat. Figurku nech zatím vedle. Připravil sis místo, kam ji postavíš celou spodní plochou?",
+      "Označ výšku konce",
+      "Postav pravítko na stůl těsně za konec kartonu, ale nedotýkej se ho. Jednou rukou pravítko drž. Druhou na něj nalep pásku. Její spodní okraj je stejně vysoko jako horní strana kartonu.",
+    ]
+  - [
+      "Postav figurku a měř",
+      "Postav figurku na samý kraj, celýma nohama na karton. Pravítko dál drž druhou rukou. ⏳ Počítej do tří. Na pravítku spočítej milimetry od spodního okraje pásky dolů ke kartonu. Skoro žádný pokles? Zapiš 0.",
+    ]
+  - [
+      "Posuň na další značku",
+      "Sundej figurku i horní knihu. Posuň pruh, až je u hrany knihy značka 10 cm, a knihu vrať. Pravítko postav k novému konci, přelep pásku a měř se stejnou figurkou. Pak zkus 15 cm.",
+    ]
+checks:
+  - [
+      "Konec neklesne ani při 15 cm",
+      "Karton je hodně tuhý. Přidej figurce plastelínu a změř znovu všechny tři přesahy.",
+    ]
+  - [
+      "Figurka sklouzne z kraje",
+      "Tento přesah neobstál. Zapiš to a dál pruh nevysouvej. Zkus ještě délku mezi značkami.",
     ]

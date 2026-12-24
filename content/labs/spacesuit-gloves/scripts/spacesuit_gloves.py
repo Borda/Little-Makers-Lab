@@ -46,13 +46,36 @@ def _lid(diameter: float, height: float, finish: bpy.types.Material) -> bpy.type
     return mesh
 
 
+def _smooth(outline: list[list[float]], parts: int = 6) -> list[tuple[float, float]]:
+    """Round the corners of a closed outline with a curve through all its points."""
+    points = []
+    for i in range(len(outline)):
+        a, b, c, d = (outline[(i + k) % len(outline)] for k in (-1, 0, 1, 2))
+        if i == len(outline) - 1:  # keep the straight wrist opening
+            points.append((b[0], b[1]))
+            continue
+        if i == 0:
+            a = b
+        if i == len(outline) - 2:
+            d = c
+        for step in range(parts):
+            t = step / parts
+            x, y = (
+                0.5 * (2 * q + (r - p) * t + (2 * p - 5 * q + 4 * r - s) * t**2 + (3 * q - p - 3 * r + s) * t**3)
+                for p, q, r, s in zip(a, b, c, d, strict=True)
+            )
+            points.append((x, y))
+    return points
+
+
 def _mitt(
     outline: list[list[float]], origin: list[float], finish: bpy.types.Material, seam: bpy.types.Material
 ) -> None:
     """Show the padded mitt with its thumb and stitched perimeter."""
-    size = len(outline)
+    curve = _smooth(outline)
+    size = len(curve)
     rings = [(0.92, 0.05), (1.0, 0.45), (1.0, 0.72), (0.96, 1.15), (0.87, 1.62), (0.69, 1.90)]
-    vertices = [(x * scale, y * scale, z) for scale, z in rings for x, y in outline]
+    vertices = [(x * scale, y * scale, z) for scale, z in rings for x, y in curve]
     faces = [tuple(reversed(range(size))), tuple(range((len(rings) - 1) * size, len(rings) * size))]
     for ring in range(1, len(rings)):
         for i in range(size):
@@ -82,12 +105,12 @@ def _mitt(
 def assemble() -> None:
     """Build the work station and measure lid clearance at the start and in the bay."""
     d = dimensions()
-    table = material("Slate tabletop", (0.11, 0.18, 0.24), (10, 10, 10), 0.017)
+    table = material("Pale blue tabletop", (0.36, 0.48, 0.56), (10, 10, 10), 0.017)
     paper = material("Natural paper", (0.74, 0.70, 0.58), (35, 36, 36), 0.009)
     bay = material("Blue cargo box", (0.09, 0.42, 0.45), (20, 21, 21), 0.014)
     cloth = material("Saffron woven cotton", (0.72, 0.31, 0.066), (25, 30, 21), 0.09)
     seam = material("Russet binding", (0.34, 0.09, 0.043), (21, 21, 27), 0.044)
-    lids = material("Red and amber plastic", (0.62, 0.19, 0.10), (28, 29, 29), 0.006, 0.29)
+    lids = material("Blue plastic", (0.06, 0.25, 0.58), (28, 29, 29), 0.006, 0.29)
     box("Table", (0, 0, -0.5), (110, 90, 1), table, 0.12)
     start_x, bay_x = d["start_x"], d["bay_x"]
     paper_w, paper_l, paper_h = d["paper"]

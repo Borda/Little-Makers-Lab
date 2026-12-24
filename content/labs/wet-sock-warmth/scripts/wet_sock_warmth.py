@@ -2,7 +2,7 @@
 
 Purpose: Check the water volume, the stretch of the sock around the bottle, the sock length and the gap between the pair.
 Scope: Work in centimetres from the prepared geometry. Treat each bottle as a body of revolution and each sock as a
-    smooth sleeve that follows the bottle outline at a fixed thickness, with a loose toe over the cap. The wet sock
+    ribbed sleeve that follows the bottle outline at a fixed thickness, with a loose toe over the cap. The wet sock
     differs only in its finish. The model freezes the start. It does not simulate heat flow, evaporation, dripping
     or the wrinkling of fabric.
 Usage: Run make model wet-sock-warmth or make render wet-sock-warmth from the project root.
@@ -18,12 +18,17 @@ from geometry import beveled_cylinder, check_length, mesh_bounds, mesh_object
 from playroom import kitchen_table
 from studio import dimensions, light, material
 
-SIDES = 96
+SIDES = 240
 
 
-def _lathe(name, x, profile, finish):
-    """Turn a list of (radius, height) rings into a closed surface around the vertical line through x."""
-    vertices = [(x + r * cos(tau * i / SIDES), r * sin(tau * i / SIDES), z) for r, z in profile for i in range(SIDES)]
+def _lathe(name, x, profile, finish, rib=0.0):
+    """Turn (radius, height) rings into a closed surface around the vertical line through x, with grooves rib deep."""
+    groove = [1 - rib * (1 - cos(30 * tau * i / SIDES)) / 2 for i in range(SIDES)]
+    vertices = [
+        (x + r * groove[i] * cos(tau * i / SIDES), r * groove[i] * sin(tau * i / SIDES), z)
+        for r, z in profile
+        for i in range(SIDES)
+    ]
     faces = []
     for ring in range(len(profile) - 1):
         for i in range(SIDES):
@@ -86,7 +91,8 @@ def _sock(d, x, outline, fabric, band, label):
     top = max(z for _, z in sleeve)
     if d["sock_length"] < top + 1:
         raise ValueError("The sock must be long enough to cover the cap with a little spare toe")
-    body = _lathe(f"{label} sock", x, sleeve, fabric)
+    body = _lathe(f"{label} sock", x, sleeve, fabric, 0.05)
+    _lathe(f"{label} toe", x, [(r + 0.04, z + 0.04 * (i > 0)) for i, (r, z) in enumerate(sleeve[-3:])], band)
     cuff_r = outer + 0.05
     cuff = _lathe(f"{label} cuff", x, [(cuff_r, 0.0), (cuff_r, d["cuff"])], band)
     print(f"{label} sock: x{stretch:.2f} stretch, covers to {top:.1f} cm, length {d['sock_length']:g} cm")
@@ -113,6 +119,7 @@ def _thermometer(d, finish, tip):
     beveled_cylinder(
         "Probe tip", (-d["thermometer_length"] / 2 - 0.5, y, d["thermometer_radius"]), 0.25, 1.0, tip, horizontal=True
     )
+    beveled_cylinder("Handle", (d["thermometer_length"] / 2 - 2, y, 0.8), 0.8, 4.5, tip, horizontal=True)
     if mesh_bounds(stem)[2][0] < -1e-6:
         raise ValueError("The thermometer must lie on the table")
     return y
@@ -124,9 +131,9 @@ def assemble() -> None:
     plastic = material("Clear plastic", (0.54, 0.89, 0.99), (1, 1, 1), 0, 0.16)
     water = material("Warm water", (0.025, 0.44, 0.83), (1, 1, 1), 0, 0.13)
     lid = material("Deep teal", (0.006, 0.18, 0.2), (4, 4, 4), 0.008, 0.29)
-    dry = material("Dry cream wool", (0.93, 0.78, 0.48), (15, 15, 22), 0.09)
-    wet = material("Wet blue wool", (0.1, 0.24, 0.42), (15, 15, 22), 0.03, 0.22)
-    band = material("Coral cuff", (0.83, 0.12, 0.05), (15, 15, 22), 0.09)
+    dry = material("Dry coral wool", (0.86, 0.2, 0.12), (15, 15, 22), 0.09)
+    wet = material("Wet coral wool", (0.27, 0.035, 0.022), (15, 15, 22), 0.03, 0.22)
+    band = material("Yellow cuff and toe", (0.93, 0.52, 0.08), (15, 15, 22), 0.09)
     outer = d["radius"] + d["sock_thickness"] + 0.05
     x = d["gap"] / 2 + outer
     outline = _outline(d)

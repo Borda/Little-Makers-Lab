@@ -1,5 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="96" viewBox="0 0 520 96">
-  <path d="M 28 68 C 96 87 164 83 234 68 S 376 39 492 17" fill="none" stroke="#719349" stroke-width="12" stroke-linecap="round"/>
-  <path d="M 55 74 C 110 75 119 51 149 29 M 154 78 Q 213 72 256 32 M 232 69 Q 284 73 335 86 M 315 47 Q 350 34 370 10 M 386 34 Q 430 35 466 53" fill="none" stroke="#719349" stroke-width="7" stroke-linecap="round"/>
-  <path d="M 30 68 C 96 87 163 83 218 71 M 55 74 C 110 75 119 51 149 29 M 154 78 Q 213 72 256 32" fill="none" stroke="#287cc2" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96" stroke-linecap="round" stroke-linejoin="round">
+  <title>Blue water flows through tubes in the thick vein to the thin branches and water leaves the blade</title>
+  <path d="M118 48C150 18 190 12 214 6Q232 1 250 5T290 4T330 5T372 3T412 6T452 8Q478 10 484 22Q504 26 500 42Q508 54 497 64Q496 80 474 82Q462 92 440 89T398 92T356 91T314 93T272 91T230 91C190 88 150 78 118 48Z" fill="#afcf68" stroke="#688645" stroke-width="2.4" transform="translate(0 4.8) scale(1 .9)"/>
+  <path d="M40 34C150 34 260 40 470 47C260 58 150 64 40 64Z" fill="#eff3bb" stroke="#688645" stroke-width="2"/>
+  <path d="M190 42Q230 30 262 14M190 55Q232 68 264 84M300 44Q340 34 372 20M300 52Q340 62 374 76" fill="none" stroke="#eff3bb" stroke-width="8"/>
+  <path d="M46 42C160 42 280 46 440 48M46 56C160 56 230 52 300 50M170 42Q222 34 262 14M170 55Q226 66 264 84M280 45Q334 36 372 20M280 51Q336 60 374 76" fill="none" stroke="#2C7DC4" stroke-width="3.4"/>
+  <ellipse cx="40" cy="49" rx="8" ry="15" fill="#F7F9DC" stroke="#688645" stroke-width="2"/>
+  <circle cx="40" cy="42" r="3.4" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.2"/>
+  <circle cx="40" cy="56" r="3.4" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.2"/>
+  <path d="M2 49L28 49M18.92 42.79L28 49L18.92 55.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M74 49L134 49M124.9 42.79L134 49L124.9 55.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M420 26L436 6M427.4 8.626L436 6L435.3 14.97" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M462 30L482 12M473.1 13.19L482 12L479.9 20.75" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M436 72L452 91M451.1 82.04L452 91L443.3 88.59" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

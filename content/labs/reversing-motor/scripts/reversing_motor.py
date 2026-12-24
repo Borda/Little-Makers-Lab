@@ -10,7 +10,7 @@ Used by: The studio for the illustrated lab image and chapter artwork.
 """
 
 from itertools import pairwise
-from math import cos, isclose, radians, sin
+from math import isclose, sqrt
 
 import bpy
 from geometry import plan_stroke
@@ -75,7 +75,7 @@ def _make_card(d, x, sheet_top, tone, paint, *, crossed):
     return tile, marks[1], marks[0]
 
 
-def _fixed_diagram(d, z, ink, blue, teal):
+def _fixed_diagram(d, z, ink, amber, teal):
     """Draw the unchanging motor, battery and the four open lead ends."""
     x, y = d["slot_x"], d["slot_y"]
     half, port = d["card_side"] / 2, d["contact_spacing"] / 2
@@ -86,26 +86,23 @@ def _fixed_diagram(d, z, ink, blue, teal):
         )
         bpy.context.object.name = "Motor outline" if scale == 1 else "Motor face"
         bpy.context.object.data.materials.append(finish)
-    arrow = [(x + 0.63 * cos(radians(a)), motor + 0.63 * sin(radians(a))) for a in range(165, 29, -15)]
-    for start, end in pairwise(arrow):
-        plan_stroke("Reference rotation arrow", start, end, z + 0.047, blue)
-    tip = arrow[-1]
-    plan_stroke("Arrow head", (tip[0] + 0.02, tip[1] + 0.30), tip, z + 0.047, blue)
-    plan_stroke("Arrow head", (tip[0] - 0.29, tip[1] + 0.06), tip, z + 0.047, blue)
+    letter = [(-0.5, -0.5), (-0.5, 0.5), (0, -0.18), (0.5, 0.5), (0.5, -0.5)]
+    for start, end in pairwise([(x + a, motor + b) for a, b in letter]):
+        plan_stroke("Motor letter", start, end, z + 0.047, ink)
+    reach = sqrt(radius**2 - port**2)
     for side in (-1, 1):
         rail = x + side * port
-        bar = x + side * 0.38
-        battery_height = 0.45 if side < 0 else 0.28
         for start, end in [
-            ((rail, y + half), (rail, motor - radius)),
-            ((rail, motor - radius), (x + side * radius / 2, motor - 0.84 * radius)),
+            ((rail, y + half), (rail, motor - reach)),
             ((rail, y - half), (rail, source)),
-            ((rail, source), (bar, source)),
-            ((bar, source - battery_height), (bar, source + battery_height)),
-            ((rail - 0.27, source - 0.60), (rail + 0.27, source - 0.60)),
+            ((rail, source), (x + side * 0.62, source)),
+            ((rail - 0.3, source - 1), (rail + 0.3, source - 1)),
         ]:
             plan_stroke("Fixed ink", start, end, z, ink)
-    plan_stroke("Positive cross", (x - port, source - 0.85), (x - port, source - 0.35), z, ink)
+    plan_stroke("Positive cross", (x - port, source - 1.3), (x - port, source - 0.7), z, ink)
+    box("Battery outline", (x, source, z + 0.01), (1.28, 0.8, 0.02), ink, 0.005)
+    box("Battery face", (x, source, z + 0.02), (1.12, 0.64, 0.02), amber, 0.005)
+    box("Battery nub", (x - 0.7, source, z + 0.01), (0.14, 0.34, 0.02), ink, 0.005)
 
 
 def assemble() -> None:
@@ -115,7 +112,6 @@ def assemble() -> None:
     amber = material("Golden card", (0.93, 0.56, 0.18), (15, 15, 17), 0.010)
     ink = material("Blueprint charcoal", (0.024, 0.047, 0.064), (15, 17, 15), 0.003)
     red = material("Red felt pen", (0.59, 0.042, 0.031), (17, 15, 14), 0.003)
-    blue = material("Blue felt pen", (0.054, 0.19, 0.34), (15, 17, 17), 0.003)
     teal = material("Teal motor surround", (0.42, 0.66, 0.67), (17, 17, 16), 0.007)
     table = material("Deep teal tabletop", (0.17, 0.32, 0.32), (11, 12, 12), 0.008)
 
@@ -126,12 +122,12 @@ def assemble() -> None:
     size, port = d["card_side"], d["contact_spacing"] / 2
     if not -width / 2 < x - size / 2 < x + size / 2 < spare - size / 2 < spare + size / 2 < width / 2:
         raise ValueError("Both lead cards must fit beside each other on the sheet")
-    if not -depth / 2 < d["source_y"] - 0.85 < y - size / 2 < y + size / 2 < d["motor_y"] - d["motor_radius"]:
+    if not -depth / 2 < d["source_y"] - 1.3 < y - size / 2 < y + size / 2 < d["motor_y"] - d["motor_radius"]:
         raise ValueError("Keep the card between the battery and the motor")
-    if d["motor_y"] + d["motor_radius"] >= depth / 2 or not 0 < port < size / 2:
+    if d["motor_y"] + d["motor_radius"] >= depth / 2 or not 0 < port < min(size / 2, d["motor_radius"]):
         raise ValueError("Leave room for the motor symbol and the four card endpoints")
 
-    _fixed_diagram(d, sheet_top + 0.013, ink, blue, teal)
+    _fixed_diagram(d, sheet_top + 0.013, ink, amber, teal)
     straight = _make_card(d, x, sheet_top, amber, (red, ink, paper), crossed=False)
     crossed = _make_card(d, spare, sheet_top, amber, (red, ink, paper), crossed=True)
     for trial, active, inactive, swap in [

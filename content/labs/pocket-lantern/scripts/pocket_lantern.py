@@ -4,7 +4,7 @@ Purpose: Model a battery flashlight on the floor of a box with a separate paper 
 Scope: Dimensions are nominal centimetres. The opening shows the arch installed. The bare-beam comparison
     uses the same flashlight and box. This scene does not calculate brightness or temperature.
 Usage: Run make model pocket-lantern or make render pocket-lantern from the repository root.
-Outputs: Add the box, three test marks, flashlight, tape and open paper arch to the studio.
+Outputs: Add the box, nine test crosses, flashlight, tape and open paper arch to the studio.
 Failure: The script stops when the arch contacts the flashlight, exceeds the paper blank or does not fit the box.
 Used by: The publication builder when creating or refreshing the standalone lab artwork.
 """
@@ -66,7 +66,13 @@ def assemble() -> None:
     lens_finish = material("Pale blue lens", (0.58, 0.76, 0.87), (0.5, 1, 1), 0.004, 0.23)
     paper = material("Ivory translucent baking paper", (0.88, 0.81, 0.64), (22, 14, 19), 0.012)
     tape = material("Golden masking tape", (0.96, 0.61, 0.15), (10, 12, 12), 0.008)
-    ink = material("Graphite test crosses", (0.12, 0.067, 0.049), (18, 18, 18), 0.005)
+    # The three pencil strengths run from dark to barely visible.
+    inks = [
+        material("Dark pencil cross", (0.06, 0.04, 0.035), (18, 18, 18), 0.005),
+        material("Lighter pencil cross", (0.26, 0.15, 0.08), (18, 18, 18), 0.005),
+        material("Faint pencil cross", (0.43, 0.27, 0.14), (18, 18, 18), 0.005),
+    ]
+    strokes = (0.42, 0.28, 0.18)
 
     # A shoebox turned on its side is visible through its broad opening.
     floor = box("Box floor", (0, 0, wall / 2), (width, depth, wall), cardboard, 0.07)
@@ -76,10 +82,12 @@ def assemble() -> None:
         centre = side * (width - wall) / 2
         box("Side wall", (centre, 0, height / 2), (wall, depth, height - wall * 2), cardboard, 0.06)
         inside = side * (width / 2 - wall - 0.014)
-        box("Side cross stroke", (inside, 3.7, 11), (0.035, 1.8, 0.22), ink, 0.02)
-        box("Side cross stroke", (inside, 3.7, 11), (0.035, 0.22, 1.8), ink, 0.02)
-    box("Roof cross stroke", (0, 3.7, height - wall - 0.014), (1.8, 0.22, 0.035), ink, 0.02)
-    box("Roof cross stroke", (0, 3.7, height - wall - 0.014), (0.22, 1.8, 0.035), ink, 0.02)
+        for z, ink, stroke in zip((15, 10.5, 6), inks, strokes, strict=True):
+            box("Side cross stroke", (inside, 1, z), (0.035, 3, stroke), ink, 0.02)
+            box("Side cross stroke", (inside, 1, z), (0.035, stroke, 3), ink, 0.02)
+    for x, ink, stroke in zip((-6, 0, 6), inks, strokes, strict=True):
+        box("Roof cross stroke", (x, 1, height - wall - 0.014), (3, stroke, 0.035), ink, 0.02)
+        box("Roof cross stroke", (x, 1, height - wall - 0.014), (stroke, 3, 0.035), ink, 0.02)
 
     lamp_y = -3.4
     base = _cylinder("Flashlight base", 1.35, wall, wall + 0.45, lamp_y, dark)
@@ -93,8 +101,8 @@ def assemble() -> None:
 
     sheet, developed = _arch(d, paper)
     for side in (-1, 1):
-        x = side * (d["arch_half_span"] + d["arch_foot"] * 0.60)
-        box("Arch foot tape", (x, -1.15, wall + d["paper_thickness"] + 0.022), (1.1, 8, 0.044), tape, 0.02)
+        x = side * (d["arch_half_span"] + d["arch_foot"])
+        box("Arch foot tape", (x, -1.15, wall + d["paper_thickness"] + 0.022), (2, 5, 0.044), tape, 0.02)
 
     bpy.context.view_layer.update()
     floor_z = max((floor.matrix_world @ v.co).z for v in floor.data.vertices)
@@ -117,3 +125,5 @@ def assemble() -> None:
     box("Worktop", (0, 0, -1), (112, 90, 2), surface, 0.2)
     light((-20, -25, 30), (0, 0, 7), 16500, 25)
     light((25, -13, 14), (0, 0, 7), 10000, 24)
+    # A broad front light reaches the pencil crosses on the ceiling and side walls.
+    light((0, -58, 6), (0, 0, 11), 26000, 30)

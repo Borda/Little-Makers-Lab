@@ -1,26 +1,30 @@
 title: Stopy šikmého deště
-question: 🔮 Odhadni – Na kterou stranu se posunou stopy kapek?
+question: 🔮 Odhadni – Kam se seřadí stopy kapek, když pod nimi posouváš papír?
 materials:
-  - item: 📄 3 proužky savého papíru
-    detail: asi 18 × 8 cm, třeba z balicího papíru
-  - item: 💧 Trocha vody
+  - item: 📄 4 savé proužky balicího papíru
+    detail: 18 × 8 cm
+  - item: 🟨 2 kousky papírové pásky
+  - item: 💧 Trocha vody v hrnku
 tools:
   - item: 🍽️ Tác
-  - item: 🥄 Lžička
-  - item: 📏 Pravítko a ✏️ tužka
+    detail: delší než pravítko
+  - item: 🧴 Kapátko
+    detail: (nebo lžička)
+  - item: 📏 Pravítko 30 cm, ✂️ nůžky a ✏️ tužka
 steps:
-  - Přehni proužek napůl a rozlož ho. Polož ho na tác těsně k pravítku. Přehyb je střed.
-  - 🧑 Dospělý kápne 3 kapky po jedné z výšky 10 cm nad středem. Papír nech stát.
-  - "Vystřeď nový proužek. Řiď ho podél pravítka: po 1. a 2. kapce vždy 2 cm vpravo. Lžičku neposouvej."
-  - Na třetím proužku posouvej vlevo. ✅ Od první stopy zakresli směr dalších. Sedí tip?
-rows: [Papír, Můj tip, Směr stop]
-variants: [V klidu, Vpravo, Vlevo]
-reason: Kapka padá pořád na stejné místo, ale papír se pod ní posunul. Proto jsou stopy posunuté opačně než papír. Když běžíš, vidíš svislý déšť šikmo ze stejného důvodu. Posunul ses ty.
-help: Kapejte u stolu z jednoho místa, dál od zásuvek. Při rozlití zastavte a utřete vodu.
+  - "Vystřihni proužky, přehni napůl a rozlož. Pravítko přilep na tác. K němu dej proužek přehybem na 15."
+  - "Do tabulky nakresli tipy: tečky, nebo šipky. Naber vodu. Z výšky 5 cm kápni na přehyb 3 kapky. Papír nehýbej. Zakresli směr stop."
+  - "Nový proužek dej na 15. Kápni, posuň přehyb na 18, kápni, posuň na 21, kápni. Kapátko drž u 15. Zakresli šipku od stopy na přehybu k poslední."
+  - "Třetí proužek zkus a zakresli stejně: 15, 12, 9. ✅ Vyšel ti tip?"
+rows: [Přehyb na čísle, Můj tip, Směr stop]
+variants: ["15, 15, 15", "15, 18, 21", "15, 12, 9"]
+reason: Kapky padají na jedno místo, ale papír odveze první stopu. Další dopadne vedle, proto řada stop míří opačně než papír. Když běžíš deštěm, hýbeš se ty. Proto vidíš svislý déšť šikmo.
+help: Kapejte u stolu, dál od zásuvek. Při rozlití zastavte a utřete vodu.
+easier: Mladší dítě posouvá proužek a ty kapeš. Kam utíkají stopy?
+next: Kapky nechaly stopy. Teď je chytej a změř déšť.
 challenges:
-  - Ukaž stopu bez jízdy.
-  - Změř od první do poslední stopy.
-  - Tipni mezeru. Posouvej po 1 cm.
+  child: Změř mezeru krajních stop na 2. a 3. proužku. O kolik se liší?
+  teen: "Nový proužek stojí na 15. Kapátko jede 15, 18, 21. Tipni směr a ověř."
 how: 🛠️ Připrav dráhu pro papír
 why: 💡 Pochop šikmé stopy
 test: 🧪 Porovnej stopy kapek

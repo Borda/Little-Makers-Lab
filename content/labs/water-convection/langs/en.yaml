@@ -7,21 +7,23 @@ materials:
 tools:
   - item: 🥛 3 matching clear cups
     detail: 250 ml
-  - item: 🧊 Ice tray and 🥄 teaspoon
-  - item: 🥛 Measuring jug, 🍽️ tray, ⏳ timer
+  - item: 🧊 Ice tray, 🥄 teaspoon, ✏️ pencil
+  - item: 🫗 Measuring jug, 🍽️ tray, 🕒 timer
 steps:
-  - 🧑 The day before, colour water blue. Fill three matching ice tray wells and freeze overnight.
-  - 🧑 Put the cups on the tray. Pour 150 ml into each, following the table.
-  - Trace your guess in the air. Use a teaspoon to float one cube in cup 1.
-  - ✅ Watch from the side for 30 s. Draw the first trail’s path. Repeat per cup. Don’t stir.
+  - The day before, spoon dark blue water into 6 ice tray wells. 🧑 An adult freezes it. Pour 150 ml of water into cup 2 and leave it in the room.
+  - 🧑 An adult pours 150 ml each of cold water into cup 1 and lukewarm into cup 3. ⏳ Wait 1 min.
+  - Draw your guess as an arrow. Spoon a cube onto the water in cup 1. Start the timer.
+  - ⏳ Watch from the side for 30 s. Don’t stir. ✅ Draw the trail. Try cups 2 and 3.
 rows: [Water, My guess, Trail]
 variants: [1 · Cold tap, 2 · Room temperature, 3 · Lukewarm]
-reason: Meltwater is colder, so it is heavier than the lukewarm water around it. It sinks. Cooled pond surface water sinks too.
-help: Help with water. Use lukewarm water only. Stop and wipe the tray if water spills.
+reason: Water from the cube is colder, so it is heavier than the water around it. It sinks. Does your arrow fit? In cup 1 the gap is small, so the trail may be faint. Cooled water on a pond sinks too.
+help: Pour the cold and lukewarm water, never hot. Colouring stains. If water spills, stop and wipe the tray.
 challenges:
-  - Trace the trail in the air.
-  - Does it reach bottom by 30 s?
-  - Deeper water. Guess the time to the bottom. Test with an adult.
+  young: When does the trail curl? Point to it.
+  child: Time the trail to the bottom in two cups. How many seconds apart?
+  teen: Change only the lukewarm water’s depth. Guess, then time the trail down.
+easier: Put one cube in lukewarm water and follow the blue with your finger.
+next: Now mix the two waters. How warm will the mix be?
 how: 🛠️ Make blue ice
 why: 💡 Understand the current
 test: 🧪 Follow the blue trail
@@ -30,17 +32,26 @@ gap: Water in each cup
 construction:
   - [
       "Colour the water",
-      "🧑 The day before, with an adult, put a little water in the jug. Add a drop of blue food colouring. Stir until the colour is even top to bottom.",
+      "The day before, pour about 150 ml of water into the measuring jug. Drip in blue food colouring and stir with the teaspoon. Keep adding it until the water is dark blue.",
     ]
   - [
-      "Freeze three cubes",
-      "🧑 Fill three matching wells to the same level. With an adult, set the ice tray flat in the freezer. Leave it overnight. Rinse the measuring jug and spoon.",
+      "Freeze six cubes",
+      "Spoon water into 6 wells, all to the same level. 🧑 An adult sets the ice tray flat in the freezer. ⏳ Leave it there overnight. Three cubes are for the test, three for the challenges. Rinse the jug and teaspoon.",
     ]
   - [
-      "Line up the cups",
-      "🧑 Set three matching 250 ml cups on the tray. Together pour 150 ml into each: cold, room-temperature, lukewarm, left to right. Never hot water.",
+      "Pour the water",
+      "Stand the cups in a row on the tray: 1, 2, 3. The day before, pour 150 ml of water into cup 2 and leave it in the room. Before the test, 🧑 an adult pours the same amount of cold water into cup 1 and lukewarm into cup 3. Never use hot water.",
     ]
   - [
-      "Get the first cube ready",
-      "Look from the side: is the water level in all three cups, and still? Get the timer ready. Carry one blue cube on the spoon to just above the left cup’s water.",
+      "Set down the first cube",
+      "⏳ Wait 1 minute until the water stops moving. 🧑 An adult loosens the cubes from the ice tray. Scoop one onto the teaspoon and lower it slowly onto the water in cup 1. Start the timer at once.",
+    ]
+checks:
+  - [
+      "All the water is blue",
+      "The water was still moving, or the cube fell from too high. Pour in clean water, wait 1 minute and set down a new cube slowly.",
+    ]
+  - [
+      "You can hardly see the trail",
+      "The cube has too little colour. Look against a white wall. Next time, colour the water more before you freeze it.",
     ]

@@ -1,4 +1,4 @@
-# Centimetres. Measure from the top of the cup to the blue rim mark.
+# Centimetres. Heights start at the table. The rim height is the blue line of the scale that stands on the box floor.
 frame_width: 14
 frame_depth: 10
 frame_height: 26
@@ -7,28 +7,26 @@ axle_height: 22
 axle_diameter: 0.8
 axle_length: 17
 hole: 1
-wheel_diameter: 7
-handle_offset: 2.45
-rim_height: 17
+rim_height: 17.25
 depths: [4, 8, 12]
 cup_diameter: 4.5
 cup_height: 4
 bail_height: 1.5
 line_diameter: 0.1
 line_length: 30
-# Optional drum on the same pencil: a toilet roll or a can open at both ends, capped by two card discs.
-# The diameters span the narrowest roll and the widest can that still turns below the top of the box.
-drum_diameters: [4, 6.8]
-drum_lengths: [10, 11]
-disc_card: 0.05
+# Printed parts. The disc and the handle are glued on thin card and the scale stays paper.
+wheel_diameter: 9
+wheel_card: 0.1
+wheel_gap: 0.4
+pencil_end: 1
+handle_offset: 3.4
+tab_foot: 1.5
+tab_arm: 3
+tab_width: 3
+scale_width: 3.5
+# Optional thick axle: a corrugated strip rolled onto the same pencil, for thin and thick card.
+strip_length: 30
+strip_width: 5
+strip_thickness: [0.25, 0.4]
 drum_clearance: 0.2
 test_depth: 12
-# Axle hole positions from the middle of the side, negative towards the open front: as modelled and at the middle.
-hole_offsets: [-1.5, 0]
-# Full-size printed parts: a part-turn dial for the crank disc and centring rings for the drum discs.
-# The dial stays inside the 1 cm high foot of the crank tab, so it can be stuck on at any angle.
-tab_foot: 1
-dial_diameter: 3.4
-dial_marks: 8
-finder_rings: [4, 7]
-finder_step: 0.5

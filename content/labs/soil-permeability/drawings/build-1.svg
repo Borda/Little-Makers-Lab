@@ -1,23 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<ellipse cx="79" cy="106" rx="65" ry="65" fill="#bfe7ef" stroke="#153449" stroke-width="3"/>
-<ellipse cx="79" cy="106" rx="41" ry="41" fill="#ffffff" stroke="#153449" stroke-width="3"/>
-<ellipse cx="79" cy="106" rx="4" ry="4" fill="#153449" stroke="#153449" stroke-width="3"/>
-<text x="79" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">Ø 3 mm</text>
-<path d="M79 161L79 119" fill="none" stroke="#165fae" stroke-width="5"/>
-<g transform="translate(79 119) rotate(-90.000)">
-<path d="M-12 -8L0 0 -12 8" fill="none" stroke="#165fae" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Hole and notch made by an adult</title>
+  <rect x="0" y="0" width="196" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="204" y="0" width="196" height="220" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(31 104)">
+    <circle cx="0" cy="0" r="23.6" fill="#E3F2F6" stroke="#4A6273" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="14.75" fill="#C4DEE6" stroke="#4A6273" stroke-width="2"/>
+    <circle cx="0" cy="0" r="0.885" fill="#153449" stroke="#153449" stroke-width="1.4"/>
+  </g>
+  <circle cx="31" cy="104" r="7" fill="none" stroke="#1C62A4" stroke-width="2.4"/>
+  <path d="M31 97L58 24M31 111L58 158" fill="none" stroke="#1C62A4" stroke-width="1.4"/>
+  <rect x="58" y="20" width="132" height="142" rx="8" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2"/>
+  <path d="M75 52H173V126H75Z" fill="#C4DEE6"/>
+  <circle cx="124" cy="80" r="20" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <g data-role="dimension">
+    <path d="M104 112L144 112M104 106L104 118M144 106L144 118" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="124" y="148" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 mm</text>
+  </g>
+  <text data-role="count" x="124" y="204" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3×</text>
+  <g data-symbol="actions/adult" transform="translate(32 32) scale(0.8 0.8)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
+<path d="M50.5 45.5C55.8 48.4 58.5 53 58.5 60.5H46C50 56.5 51.5 51.5 50.5 45.5Z" fill="#DE6C28"/>
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M17 60V54.5M47 60V54.5" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M25.5 35V41.5Q32 51 38.5 41.5V35Z" fill="#E6AB82"/>
+<path d="M24 41.5H25.5Q32 51 38.5 41.5H40" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<ellipse cx="13.6" cy="25.5" rx="4.4" ry="5" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="50.4" cy="25.5" rx="4.4" ry="5" fill="#E6AB82" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M13.0 22.9Q10.6 23.7 11.4 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M51.0 22.9Q53.4 23.7 52.6 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="#F2C09A"/>
+<path d="M48.5 23V25C48.5 35.5 41 42 32 42Q28.5 42 25.3 40.6C37 40 45.5 33.5 48.5 23Z" fill="#E6AB82"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="#A05A38"/>
+<path d="M49.7 15C49.8 18 49.5 21 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C38.5 15.5 44.5 17 49.7 15Z" fill="#7F4227"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="none" stroke="#5E2E18" stroke-width="1.7"/>
+<path d="M19.5 13Q22 9 26.5 7.8" fill="none" stroke="#C98A62" stroke-width="1.7"/>
+<path d="M25 25.4V27.6M39 25.4V27.6" fill="none" stroke="#153449" stroke-width="3"/>
+<path d="M27 33.5Q32 38 37 33.5" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
 </g>
-<g transform="translate(267 67) scale(1.7)">
-<g transform="translate(0 0)">
-<path d="M-34 0V68Q0 81 34 68V0Z" fill="#bde3ed" stroke="#153449" stroke-width="3"/>
-<ellipse cx="0" cy="0" rx="34" ry="8" fill="#e0f3f5" stroke="#153449" stroke-width="3"/>
-<path d="M-4 8V14H4V8" fill="none" stroke="#153449" stroke-width="2"/>
+</g>
+<!-- end actions/adult -->
+  </g>
+  <g transform="translate(236 134)">
+    <path d="M-20.46 -39.6V0A20.46 3.478 0 0 0 20.46 0V-39.6" fill="#CFE6ED" stroke="#4A6273" stroke-width="2.2"/>
+    <path d="M16.46 -34.32V-1.32" fill="none" stroke="#A9CCD7" stroke-width="4"/>
+    <ellipse cx="0" cy="-39.6" rx="20.46" ry="3.478" fill="#F3FAFC" stroke="#4A6273" stroke-width="2"/>
+  </g>
+  <g transform="translate(236 134)">
+    <path d="M-20.46 -39.6A20.46 3.478 0 0 0 -1.716 -36.12v3.3h3.432v-3.3A20.46 3.478 0 0 0 20.46 -39.6" fill="none" stroke="#4A6273" stroke-width="2"/>
+  </g>
+  <circle cx="236" cy="100" r="7" fill="none" stroke="#1C62A4" stroke-width="2.4"/>
+  <path d="M236 93L262 24M236 107L262 158" fill="none" stroke="#1C62A4" stroke-width="1.4"/>
+  <rect x="262" y="20" width="132" height="142" rx="8" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2"/>
+  <path d="M264 76H282V116H322V76H392V146H264Z" fill="#C4DEE6"/>
+  <path d="M264 76H282V116H322V76H392" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+  <g data-role="dimension">
+    <path d="M282 62L322 62M282 56L282 68M322 56L322 68" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="302" y="50" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">5 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M334 76L334 116M340 76L328 76M340 116L328 116" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="326" y="141" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">5 mm</text>
+  </g>
+  <text data-role="count" x="328" y="204" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3×</text>
+  <g data-symbol="actions/adult" transform="translate(236 32) scale(0.8 0.8)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
+<path d="M50.5 45.5C55.8 48.4 58.5 53 58.5 60.5H46C50 56.5 51.5 51.5 50.5 45.5Z" fill="#DE6C28"/>
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M17 60V54.5M47 60V54.5" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M25.5 35V41.5Q32 51 38.5 41.5V35Z" fill="#E6AB82"/>
+<path d="M24 41.5H25.5Q32 51 38.5 41.5H40" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<ellipse cx="13.6" cy="25.5" rx="4.4" ry="5" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="50.4" cy="25.5" rx="4.4" ry="5" fill="#E6AB82" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M13.0 22.9Q10.6 23.7 11.4 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M51.0 22.9Q53.4 23.7 52.6 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="#F2C09A"/>
+<path d="M48.5 23V25C48.5 35.5 41 42 32 42Q28.5 42 25.3 40.6C37 40 45.5 33.5 48.5 23Z" fill="#E6AB82"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="#A05A38"/>
+<path d="M49.7 15C49.8 18 49.5 21 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C38.5 15.5 44.5 17 49.7 15Z" fill="#7F4227"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="none" stroke="#5E2E18" stroke-width="1.7"/>
+<path d="M19.5 13Q22 9 26.5 7.8" fill="none" stroke="#C98A62" stroke-width="1.7"/>
+<path d="M25 25.4V27.6M39 25.4V27.6" fill="none" stroke="#153449" stroke-width="3"/>
+<path d="M27 33.5Q32 38 37 33.5" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
 </g>
 </g>
-<text x="275" y="34" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">5 × 5 mm</text>
-<path d="M323 38L280 79" fill="none" stroke="#165fae" stroke-width="5"/>
-<g transform="translate(280 79) rotate(136.364)">
-<path d="M-12 -8L0 0 -12 8" fill="none" stroke="#165fae" stroke-width="5"/>
-</g>
-<text x="184" y="123" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">3×</text>
+<!-- end actions/adult -->
+  </g>
 </svg>

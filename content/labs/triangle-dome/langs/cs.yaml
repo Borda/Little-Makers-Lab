@@ -1,24 +1,25 @@
 title: Kopule z trojúhelníků
 question: 🔮 Odhadni – Jak se změní výška, když mezi pět dílů přidáš šestý?
 materials:
-  - item: 📦 Tenký karton a papírová páska
-  - item: 📄 1 proužek kartonu na měření
+  - item: 📄 Šablona a 📦 tenký karton A4
+  - item: 🟨 Papírová páska a 🟩 lepidlo na papír
 tools:
-  - item: ✏️ Tužka, 📏 pravítko a školní kružítko
-  - item: ✂️ Nůžky
+  - item: ✏️ Tužka a 📏 pravítko 20 cm (bez tiskárny i kružítko)
+  - item: ✂️ Nůžky pro dospělého
 steps:
-  - 🧑 Narýsuj 6 stejných trojúhelníků se stranami 6 cm. Dospělý je vystřihne.
-  - Slep pět dílů podél hran do vějíře. Všechny špičky se setkají. Spoj krajní hrany páskou.
-  - Vyber, co bys schoval pod kopuli. Postav tvar na stůl. Přenes výšku vrcholu na proužek kartonu a změř ji podle obrázku.
-  - ✅ Rozlep poslední spoj. Přidej šestý díl a zavři tvar. Změř výšku stejným způsobem.
-rows: [Dílů, Odhad (mm), Výška (mm)]
-variants: ["5", "6", "Rozdíl"]
-reason: Pět úhlů po 60° kolem špičky nechá mezeru. Po spojení hran se díly zvednou. Šest úhlů vyplní celý kruh jako vzor na dlaždici.
-help: Vystřihněte díly. Ukažte práci s kružítkem na podložce. Podržte proužek při měření.
+  - Nalep šablonu na tenký karton. 🧑 Dospělý vystřihne 6 trojúhelníků a proužek.
+  - Polož 5 trojúhelníků tečkami k sobě. Slep hrany, které se dotýkají. Zavři mezeru a slep i poslední dvě hrany. Zvedla se špička?
+  - Přehni proužek na červené čáře a přilep ho ke stolu. Tipni výšku kopule. Polož pravítko rovně na špičku. Označ výšku na proužku.
+  - ✅ Rozlep poslední spoj. Tipni novou výšku. Vlož šestý trojúhelník, slep ho a výšku označ stejně. Odlep proužek a obě výšky změř od červené čáry.
+rows: [Dílů, Můj tip (mm), Výška (mm)]
+variants: ["5", "6", "Vlastní pokus"]
+reason: Pět špiček nevyplní celý kruh. Když mezeru stáhneš, díly se nakloní, a tak se špička zvedne. Šest špiček kruh vyplní přesně, proto tvar leží naplocho. Vyšel ti tip? Stejně leží šest trojúhelníkových dlaždic na rovné podlaze.
+help: Vystřihněte díly a proužek. Bez tiskárny ukažte práci s kružítkem.
 challenges:
-  - Ukaž místo pro zvíře pod kopulí.
-  - O kolik milimetrů se liší výšky?
-  - Tipni výšku se čtyřmi díly. Jeden z pěti vyjmi. Zavři spoj a měř stejně.
+  child: O kolik milimetrů se liší obě výšky?
+  teen: Vyber si 3, nebo 4 díly. Tipni výšku, zavři spoj a změř ji stejně.
+easier: Slep jen kopuli z pěti dílů a schovej pod ni malou hračku.
+next: Trojúhelníky umí kopuli. Zpevní i čtverec, který se viklá?
 how: 🛠️ Slep díly kolem špičky
 why: 💡 Pochop výšku
 test: 🧪 Změř dva tvary
@@ -26,21 +27,32 @@ improve: 🚀 Změň počet dílů
 gap: "Strana každého dílu"
 construction:
   - [
-      "Nakresli stejné díly",
-      "Narýsuj úsečku 6 cm. Rozevři kružítko na 6 cm a udělej oblouk z každého konce úsečky. Průsečík oblouků spoj s oběma konci. 🧑 Dospělý první díl vystřihne. Pětkrát ho obkresli. Dospělý vystřihne kopie.",
+      "Připrav díly",
+      "Potři zadní stranu šablony lepidlem a nalep ji na karton. ⏳ Počkej 5 minut. 🧑 Dospělý díly vystřihne. 💡 Nemáš tiskárnu? Narýsuj čáru 8 cm. Z obou konců udělej oblouk kružítkem rozevřeným na 8 cm. Kde se oblouky protnou, je špička. Díl pětkrát obkresli.",
     ]
   - [
-      "Polož hrany k sobě",
-      "Na rovném stole srovnej pět trojúhelníků špičkami k jednomu bodu. Hrany vedle sebe spoj shora krátkými kousky pásky. Hrany se dotýkají a nepřekrývají. Šestý díl odlož.",
+      "Slep vějíř",
+      "Polož pět trojúhelníků na stůl špičkami s tečkou k sobě. Hrany se dotýkají, ale nepřekrývají. Na každou společnou hranu přilep kousek pásky, půlkou na každý díl. Jedna mezera zůstane. Šestý díl odlož.",
     ]
   - [
-      "Zavři poslední spoj",
-      "Přitáhni obě volné hrany, aby se dotkly po celé délce. Slep je shora. Polož tvar otevřeným spodkem na stůl. Zkontroluj, že se všechny spodní hrany dotýkají stolu. 💡 Zůstává schod? Rozlep spoj a srovnej špičky i dolní rohy. Stejné díly najdeš na šabloně.",
+      "Zavři kopuli",
+      "K jedné volné hraně přilep pásku tak, aby půlka přečnívala do mezery. Chyť oba volné rohy a stáhni hrany k sobě. Špička uprostřed se zvedá. Přitiskni pásku i na druhou hranu. Stojí všechny spodní hrany na stole?",
     ]
   - [
-      "Přenes výšku",
-      "Postav proužek kartonu vedle tvaru kolmo ke stolu. Drž pravítko vodorovně v úrovni vrcholu. Na proužek udělej značku u spodní hrany pravítka. Polož proužek a změř od dolního okraje ke značce. Přidej šestý díl místo posledního spoje a zopakuj měření.",
+      "Postav proužek",
+      "Bez šablony nakresli místo červené čáry čáru tužkou, 2 cm od konce. Na druhý konec napiš vlevo 5 a vpravo 6. Kratší konec ohni k sobě. Polož ho na stůl a přilep páskou. Proužek stojí a čára leží u stolu.",
     ]
+  - [
+      "Označ výšku",
+      "Přisuň kopuli k proužku. Polož pravítko na špičku jako most, který sahá až před proužek. Netlač na ně. Podívej se z výšky stolu, jestli je pravítko rovně. Pod jeho spodní hranou udělej na proužku čárku na straně s číslem 5.",
+    ]
+  - [
+      "Přidej šestý díl",
+      "Opatrně odlep pásku z poslední hrany a rozevři vějíř. Zasuň šestý díl špičkou do mezery. Slep ho s oběma sousedy. Změř nový tvar stejně, ale čárku udělej na straně s číslem 6.",
+    ]
+checks:
+  - ["U spodní hrany je schod", "Rozlep poslední spoj. Srovnej k sobě spodní rohy i špičky a znovu ho slep."]
+  - ["Šestý díl leží přes sousední", "Odlep ho. Posuň díly tak, aby se špičky setkaly a hrany se jen dotýkaly."]
 craft_link: Šablona
 craft_title: Šest dílů a proužek na dvě výšky
-craft_hint: "Obkresli díly i proužek na karton. Dospělý je vystřihne. Špičky s tečkou dej k sobě. Proužek postav červeným koncem na stůl. Výšku s pěti díly označ vlevo, se šesti vpravo. Obě měř od stejného konce."
+craft_hint: "Nalep celý list na tenký karton. Dospělý vystřihne šest trojúhelníků a proužek. Špičky s tečkou patří k sobě. Proužek ohni na červené čáře. Výšku s pěti díly označ u čísla 5, se šesti u čísla 6."

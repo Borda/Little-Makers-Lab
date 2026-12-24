@@ -1,16 +1,16 @@
-"""Build printed pressure maps and their folded paper pointer.
+"""Build the printed pressure maps with a folded paper triangle on each.
 
-Purpose: Check the arrangement of the three practice charts and the flat placement of the pointer.
-Scope: Chart sizes and pointer folds are modelled in centimetres. The numbers are illustrative surface pressures in
-    hectopascals. Each paper card has three nested isobars showing pressure increasing or decreasing inward.
+Purpose: Check that one folded square hides the two inner numbers and reveals them one at a time.
+Scope: Map sizes and folds are modelled in centimetres. The numbers are illustrative surface pressures in
+    hectopascals. Each printed map has three nested isobars showing pressure increasing or decreasing inward.
 Usage: Run make model pressure-map or make render pressure-map from the repository root.
-Outputs: Add chart cards, ink, a folded pointer and a table to the shared studio. Report nesting and pointer contact.
-Failure: Stop preparation before saving the model if the contours fail to nest, a pointer overlaps an adjacent card
-    during the inward sequence, or the paper layers lose contact.
+Outputs: Add the page, ink, three folded triangles and a table to the shared studio. Report cover and clearance.
+Failure: Stop preparation before saving the model if the contours fail to nest, a triangle leaves an inner number
+    visible, hides the number just revealed, or touches the triangle on the next map.
 Used by: Standalone builds and the rendered chapter and book editions.
 """
 
-from math import cos, isclose, pi, sin, sqrt
+from math import cos, pi, sin, sqrt
 
 import bpy
 from studio import box, dimensions, light, material
@@ -20,7 +20,7 @@ def _contour(cx, z, rx, ry, ink):
     """Trace one closed ellipse as a thin line of ink."""
     curve = bpy.data.curves.new("Isobar", "CURVE")
     curve.dimensions = "3D"
-    curve.bevel_depth = 0.012
+    curve.bevel_depth = 0.028
     loop = curve.splines.new("POLY")
     loop.points.add(63)
     loop.use_cyclic_u = True
@@ -37,6 +37,7 @@ def _label(text, x, y, z, size, ink):
     font = bpy.data.curves.new(f"Reading {text}", "FONT")
     font.body = str(text)
     font.size = size
+    font.offset = 0.012
     font.align_x = "CENTER"
     font.align_y = "CENTER"
     obj = bpy.data.objects.new(f"Reading {text}", font)
@@ -46,13 +47,13 @@ def _label(text, x, y, z, size, ink):
 
 
 def _triangle(side, thickness, paper, fold):
-    """Build the folded square as a two-ply triangular paper pointer."""
+    """Build the folded square as a two-ply paper triangle."""
     half_base = side / sqrt(2)
     vertices = [(0, 0, 0), (-half_base, -half_base, 0), (half_base, -half_base, 0)]
     mesh = bpy.data.meshes.new("Diagonal paper fold")
     mesh.from_pydata(vertices, [], [(0, 1, 2)])
     mesh.update()
-    pointer = bpy.data.objects.new("Folded pointer", mesh)
+    pointer = bpy.data.objects.new("Folded triangle", mesh)
     bpy.context.collection.objects.link(pointer)
     pointer.data.materials.append(paper)
     modifier = pointer.modifiers.new("Two plies", "SOLIDIFY")
@@ -65,40 +66,62 @@ def _triangle(side, thickness, paper, fold):
     return pointer, half_base
 
 
-def assemble() -> None:
-    """Check all three map faces and place the paper pointer at the first outer line."""
-    d = dimensions()
-    width, depth = d["card_width"], d["card_depth"]
-    pitch, z = width + d["card_gap"], d["card_thickness"]
-    paper = material("Sage paper", (0.65, 0.79, 0.71), (14, 14, 24), 0.007)
-    ink = material("Marine ink", (0.035, 0.10, 0.14), (18, 18, 24), 0.002)
-    amber = material("Orange pointer", (0.93, 0.44, 0.12), (18, 12, 24), 0.004)
-    fold = material("Pointer crease", (0.64, 0.25, 0.07), (12, 12, 18), 0.002)
-    desk = material("Pale clay table", (0.57, 0.36, 0.31), (5, 6, 8), 0.009)
-    box("Table", (0, 0, -1), (80, 60, 2), desk, 0.2)
-    pointer, half_base = _triangle(d["pointer_side"], d["pointer_thickness"], amber, fold)
+def _hides(tip, depth, y, half) -> bool:
+    """Tell whether a triangle with its tip at the given height covers a whole number."""
+    return tip - (y + half[1]) >= half[0] and tip - depth <= y - half[1]
+
+
+def _check(d, depth) -> None:
+    """Follow the triangle from the outer number to the inner one."""
     outer, middle, inner = d["radii"]
-    for axis, half_card in enumerate((width / 2, depth / 2)):
-        if not 0 < inner[axis] < middle[axis] < outer[axis] < half_card:
-            raise ValueError("Isobars must nest on the paper chart")
-    # Keep the tip on the near half of each path, below its printed number.
+    for axis, half_map in enumerate((d["map_width"] / 2, d["map_depth"] / 2)):
+        if not 0 < inner[axis] < middle[axis] < outer[axis] < half_map:
+            raise ValueError("Isobars must nest on the printed map")
+    half = d["number_half"]
+    heights = [ring[1] for ring in d["radii"]]
+    tips = [y - half[1] - d["tip_below_number"] for y in heights]
+    for index, tip in enumerate(tips):
+        if not all(_hides(tip, depth, y, half) for y in heights[index + 1 :]):
+            raise ValueError("The triangle must hide every number nearer to the centre")
+        if tip - depth < -d["map_depth"] / 2:
+            raise ValueError("The triangle must stay on the map")
+    gap = d["map_width"] + d["map_gap"] - 2 * depth
+    if gap <= 0:
+        raise ValueError("Triangles on neighbouring maps must not touch")
+    print(
+        f"Triangle {2 * depth:.2f} x {depth:.2f} cm hides both inner numbers with "
+        f"{heights[2] - half[1] - tips[0] + depth:.2f} cm to spare at the fold, {gap:.2f} cm between triangles"
+    )
+
+
+def assemble() -> None:
+    """Lay the page on a table and cover the two inner numbers of every map."""
+    d = dimensions()
+    width, depth = d["map_width"], d["map_depth"]
+    pitch, z = width + d["map_gap"], d["paper_thickness"]
+    white = material("White paper", (0.95, 0.95, 0.92), (14, 14, 24), 0.007)
+    paper = material("Sage paper", (0.62, 0.82, 0.71), (14, 14, 24), 0.007)
+    ink = material("Marine ink", (0.01, 0.04, 0.06), (18, 18, 24), 0.002)
+    amber = material("Orange paper", (0.90, 0.36, 0.04), (18, 12, 24), 0.004)
+    fold = material("Paper crease", (0.64, 0.28, 0.07), (12, 12, 18), 0.002)
+    desk = material("Pale wooden table", (0.40, 0.25, 0.15), (5, 6, 8), 0.009)
+    half_base = d["pointer_side"] / sqrt(2)
+    _check(d, half_base)
+    box("Table", (0, 0, -1), (80, 60, 2), desk, 0.2)
+    page = d["page"]
+    box("Template page", (0, depth / 2 + 0.6 - page[1] / 2, z / 2), (page[0], page[1], z), white, 0.01)
+    outer = d["radii"][0]
+    tip = outer[1] - d["number_half"][1] - d["tip_below_number"]
     for cx, letter, readings in zip((-pitch, 0, pitch), "ABC", d["pressures"], strict=True):
-        card = box(f"Chart {letter}", (cx, 0, z / 2), (width, depth, z), paper, 0.014)
-        _label(letter, cx + 2.7, 3.40, z + 0.016, 0.60, ink)
+        box(f"Map border {letter}", (cx, 0, z + 0.002), (width, depth, 0.004), ink, 0)
+        box(f"Map {letter}", (cx, 0, z + 0.004), (width - 0.08, depth - 0.08, 0.006), paper, 0)
+        top = z + 0.007
+        _label(letter, cx - 2.75, outer[1], top + 0.016, 0.76, ink)
         for (rx, ry), reading in zip(d["radii"], readings, strict=True):
-            _contour(cx, z + 0.008, rx, ry, ink)
-            box("Clear space under pressure label", (cx, ry, z + 0.023), (1.38, 0.30, 0.009), paper, 0.003)
-            _label(reading, cx, ry, z + 0.035, 0.46, ink)
-            pointer.location = (cx, -ry, z)
-            if not isclose(pointer.location.z, card.location.z + card.dimensions.z / 2, abs_tol=0.00001):
-                raise ValueError("Paper pointer must sit on the chart")
-            if half_base > width / 2 or pointer.location.y - half_base < -card.dimensions.y / 2:
-                raise ValueError("The folded pointer must fit within the chart boundaries")
-        front_clearance = depth / 2 - outer[1] - half_base
-        print(
-            f"Chart {letter}: three nested rings, {width / 2 - half_base:.2f} cm side clearance "
-            f"and {front_clearance:.2f} cm front clearance for folded pointer"
-        )
-    pointer.location = (-pitch, -outer[1], z)
-    light((-12, -9, 30), (0, 0, 0), 7200, 17)
-    light((10, 14, 24), (0, 0, 0), 3100, 16)
+            _contour(cx, top + 0.004, rx, ry, ink)
+            box("Clear space under number", (cx, ry, top + 0.018), (1.95, 0.60, 0.006), paper, 0)
+            _label(reading, cx, ry, top + 0.024, d["number_size"], ink)
+        cover, _ = _triangle(d["pointer_side"], d["pointer_thickness"], amber, fold)
+        cover.location = (cx, tip, top + 0.03)
+    light((-26, -6, 24), (0, 0, 0), 13000, 12)
+    light((28, -10, 24), (0, 0, 0), 6500, 14)

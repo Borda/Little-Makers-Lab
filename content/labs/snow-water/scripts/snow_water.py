@@ -9,7 +9,7 @@ Failure: Raise a fit error if a cup leaves the tray, neighbouring cups overlap, 
 Used by: The shared studio for the snow-water activity. Meltwater depth and packing depend on the physical ice.
 """
 
-from math import cos, hypot, isclose, pi, sin
+from math import asin, cos, hypot, isclose, pi, sin
 from random import Random
 
 import bpy
@@ -51,6 +51,23 @@ def _cup(x, y, d, plastic):
     for face in mesh.polygons[1:-1]:
         face.use_smooth = True
     return cup
+
+
+def _tape(x, y, top, d, paper):
+    """Wrap one strip of paper tape around the front of a cup with its upper edge at the fill mark."""
+    chord, height = d["tape"]
+    r = d["cup_outer_radius"] + 0.03
+    half, steps = asin(chord / 2 / r), 16
+    angles = [-pi / 2 - half + 2 * half * i / steps for i in range(steps + 1)]
+    vertices = [(x + r * cos(a), y + r * sin(a), z) for z in (top - height, top) for a in angles]
+    faces = [(i, i + 1, i + steps + 2, i + steps + 1) for i in range(steps)]
+    mesh = bpy.data.meshes.new("Tape strip")
+    mesh.from_pydata(vertices, [], faces)
+    mesh.update()
+    strip = bpy.data.objects.new("Tape at initial fill", mesh)
+    bpy.context.collection.objects.link(strip)
+    mesh.materials.append(paper)
+    return strip
 
 
 def _ice(x, y, d, packed, shades, rng):
@@ -105,7 +122,7 @@ def assemble() -> None:
     links = plastic.node_tree.links
     transparent = nodes.new("ShaderNodeBsdfTransparent")
     mix = nodes.new("ShaderNodeMixShader")
-    mix.inputs[0].default_value = 0.79
+    mix.inputs[0].default_value = 0.7
     links.new(nodes.get("Principled BSDF").outputs[0], mix.inputs[1])
     links.new(transparent.outputs[0], mix.inputs[2])
     links.new(mix.outputs[0], nodes.get("Material Output").inputs["Surface"])
@@ -117,9 +134,9 @@ def assemble() -> None:
             ("White ice", (0.87, 0.94, 0.99)),
         )
     ]
-    tape = material("Ochre fill marker", (0.89, 0.48, 0.062), (10, 10, 10), 0.007)
-    enamel = material("Navy enamel tray", (0.028, 0.094, 0.16), (2, 2, 2), 0.006, 0.36)
-    table = material("Warm tabletop", (0.47, 0.39, 0.29), (0.25, 3, 5), 0.024)
+    tape = material("Yellow paper tape", (0.95, 0.6, 0.14), (10, 10, 10), 0.007)
+    enamel = material("Navy enamel tray", (0.035, 0.15, 0.25), (2, 2, 2), 0.006, 0.36)
+    table = material("Warm tabletop", (0.72, 0.58, 0.41), (0.25, 3, 5), 0.024)
     tray = box("Tray floor", (0, 0, -0.25), (tray_x, tray_y, 0.5), enamel, 0.2)
     for side in (-1, 1):
         box("Tray side", (0, side * (tray_y / 2 - 0.26), lip / 2), (tray_x, 0.52, lip), enamel, 0.19)
@@ -135,9 +152,7 @@ def assemble() -> None:
             cup = _cup(x, y, d, plastic)
             fill = _ice(x, y, d, side > 0, ice, rng)
             mark_height = d["cup_floor"] + d["fill"]
-            mark = box(
-                "Tape at initial fill", (x, y - radius - 0.015, mark_height - 0.11), (1.24, 0.055, 0.22), tape, 0.02
-            )
+            mark = _tape(x, y, mark_height, d, tape)
             bpy.context.view_layer.update()
             cup_z = [float((cup.matrix_world @ vertex.co).z) for vertex in cup.data.vertices]
             fill_z = [float((fill.matrix_world @ vertex.co).z) for vertex in fill.data.vertices]
@@ -160,5 +175,5 @@ def assemble() -> None:
             if any(hypot(v.co.x - x, v.co.y - y) >= radius - d["cup_wall"] for v in fill.data.vertices):
                 raise ValueError("Ice protrudes through the cup wall")
             print(f"Cup ({x:.1f}, {y:.1f}) cm: ice depth {max(fill_z) - min(fill_z):.2f} cm to tape")
-    light((-20, -23, 39), (0, 0, 2), 2300, 24)
-    light((19, 20, 33), (0, 0, 1), 1850, 15)
+    light((-20, -23, 39), (0, 0, 2), 4200, 24)
+    light((19, 20, 33), (0, 0, 1), 3000, 15)

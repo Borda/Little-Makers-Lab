@@ -52,10 +52,10 @@ def assemble() -> None:
             raise ValueError("The A5 sheet must match the stated dimensions and rest on the table")
 
     x = -0.25
-    tick_length = 1.3
-    box("Thermometer stem", (x, -0.22, top + 0.001), (0.14, 11 * interval, 0.001), ink, 0)
+    tick_length = 0.7
+    box("Thermometer stem", (x, 0, top + 0.001), (0.14, 10 * interval, 0.001), ink, 0)
     bpy.ops.mesh.primitive_circle_add(
-        vertices=48, radius=0.46, fill_type="NGON", location=(x, -5 * interval - 0.78, top + 0.002)
+        vertices=48, radius=0.46, fill_type="NGON", location=(x, -5 * interval - 0.46, top + 0.002)
     )
     bulb = bpy.context.object
     bulb.name = "Thermometer bulb"

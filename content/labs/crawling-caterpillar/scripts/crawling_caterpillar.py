@@ -4,7 +4,7 @@ Purpose: Check the hinge geometry, the tabs on the support and the usable room f
 Scope: Dimensions are centimetres from dimensions.yaml. The model uses straight hinged arms, fixed pinned feet
     and freely sliding unpinned feet. Friction, paper stiffness and the child's hand motion are outside this model.
 Usage: Run make model crawling-caterpillar or make render crawling-caterpillar from the project root.
-Outputs: Add the folded strip, height guide, marked start and work surface to the scene and report geometric travel.
+Outputs: Add the folded strip, height guide, taped guide foot and work surface to the scene and report geometric travel.
 Failure: The model rejects a height beyond reach, a strip beyond the lane or a guide that cannot show both limits.
 Used by: The shared Blender studio and the illustrated crawling-caterpillar lab.
 """
@@ -49,11 +49,11 @@ def assemble() -> None:
     paper = material("Leaf green paper", (0.25, 0.47, 0.12), (22, 22, 22), 0.0)
     pencil = material("Dark pencil marks", (0.095, 0.14, 0.16), (12, 12, 12), 0.01)
     card = material("Warm white height guide", (0.85, 0.81, 0.69), (18, 18, 18), 0.005)
-    tape = material("Blue removable marker tape", (0.075, 0.27, 0.47), (15, 15, 15), 0.007)
+    tape = material("Yellow removable tape", (0.86, 0.6, 0.12), (15, 15, 15), 0.007)
     table = material("Warm pale table", (0.66, 0.51, 0.39), (16, 16, 16), 0.01)
     box("Table surface", (0, 0, -0.75), (130, 100, 1.5), table, 0.1)
 
-    # Show the upper state with the head still aligned with its start mark.
+    # Show the upper state without start marks, so the opening keeps the travel a question.
     initial_head -= lane / 2
     high_tail = initial_head - span_high
     ridge = (initial_head + high_tail) / 2
@@ -77,8 +77,6 @@ def assemble() -> None:
             raise ValueError("The folded arm cannot reach its tab")
     for y in (-0.68, 0.68):
         flat_disc("Pencil eye dot", (initial_head - 0.68, y, thickness + 0.005), 0.22, 0.01, pencil, sides=24)
-    for position in (start - lane / 2, initial_head):
-        box("Low position start marker", (position, 2.8, 0.008), (0.26, 1.1, 0.016), tape, 0)
     guide_y = 3.5
     guide_width, guide_height, guide_foot = d["gauge_width"], d["gauge_height"], d["gauge_foot"]
     if guide_width <= rounds * step:
@@ -95,8 +93,8 @@ def assemble() -> None:
     for sign in (-1, 1):
         box(
             "Tape at gauge foot",
-            (guide_x + sign * (guide_width / 2 - 0.6), guide_y + guide_foot - 0.35, 0.035),
-            (0.9, 1.5, 0.02),
+            (guide_x + sign * (guide_width / 2 + 0.4), guide_y + guide_foot / 2, 0.035),
+            (2.2, 1.5, 0.02),
             tape,
             0,
         )

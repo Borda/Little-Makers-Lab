@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: bottle-diaphragm
 views:
-  preview: { position: [40, -64, 40], target: [0, 0, 17], lens: 35, size: [1440, 880] }
-  lab: { position: [38, -66, 36], target: [0, 0, 17], lens: 37, size: [1440, 760] }
+  preview: { position: [-22, -76, 23], target: [0, 0, 17], lens: 35, size: [1440, 880] }
+  lab: { position: [-20, -76, 21], target: [0, 0, 17], lens: 37, size: [1440, 760] }
 minutes: 35
 age: 7–12
+next: funnel-stethoscope
 difficulty: challenging
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 0 / 2 / 4 cm
 comparison: drawings/pulls.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

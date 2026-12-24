@@ -8,6 +8,7 @@ Failure: Misaligned cube meshes or inconsistent projection sets raise an error.
 Used by: The side view lab's local model and cover renderer.
 """
 
+from itertools import product
 from math import isclose
 
 import bpy
@@ -38,6 +39,16 @@ def _projections(cells):
     )
 
 
+def _matching_builds(*views):
+    """Count the eight-cube builds that agree with the first given views."""
+    count = 0
+    for heights in product(range(5), repeat=6):
+        if sum(heights) == 8:
+            cells = {(i % 3, i // 3, z) for i, height in enumerate(heights) for z in range(height)}
+            count += all(seen == given for seen, given in zip(_projections(cells), views))
+    return count
+
+
 def assemble() -> None:
     """Check cube contacts and show which drawing distinguishes two arrangements."""
     d = dimensions()
@@ -62,7 +73,7 @@ def assemble() -> None:
                 ((x - 1) * side, (y - 0.5) * side, paper_top + (z + 0.5) * side),
                 (side, side, side),
                 blue,
-                0.045,
+                0.12,
             ),
         )
         for y, row in enumerate(d["heights"])
@@ -99,6 +110,10 @@ def assemble() -> None:
     alternate_top, alternate_front, alternate_right = _projections(alternative)
     if len(alternative) != 8 or top != alternate_top or front != alternate_front or right == alternate_right:
         raise ValueError("The comparison must keep the first two drawings and differ in the third")
+    remaining = [_matching_builds(*(top, front, right)[:n]) for n in (1, 2, 3)]
+    if remaining != [35, 4, 1]:
+        raise ValueError(f"Each drawing must rule out more builds and the third must leave one: {remaining}")
+    print(f"Builds that agree with one, two and three views: {remaining}")
     print(f"Staircase verified: eight {side:g} cm cubes, three views with {len(top)}/{len(front)}/{len(right)} cells")
     print("A second eight-cube arrangement matches the top and front views and fails the right view")
 

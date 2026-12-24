@@ -1,20 +1,32 @@
-# 💧 Water Down a Thread
+# 💧 Water down a thread
 
-Can a cotton string guide poured water into a cup off to the side? Compare no string, a dry start and a pre-wetted start. Unlike [Towel Absorption](../towel-absorption/README.md), which counts drops until water passes through a fabric, this activity observes a stream following the outside of a guide.
+Can a cotton string guide poured water into a cup off to the side? Compare no string, a dry string and a wet string. Unlike [Towel Absorption](../towel-absorption/README.md), which counts drops until water passes through a fabric, this activity observes a stream following the outside of a guide. The trail continues with [Water climbing uphill](../water-climb/README.md), where paper lifts the water instead.
 
 ## 🧪 Method and evidence
 
-Water adheres to the fibres. Cohesion helps the poured water stay joined to water already on the fibres as gravity pulls it downhill. A dry string can wet during the pour, so record the water collected and observe where the stream first starts following the thread. [Science World’s Sideways Pour](https://www.scienceworld.ca/resource/sideways-pour/) describes the wet-string setup. [Oregon State University Extension’s Water World kit](https://extension.oregonstate.edu/sites/extd8/files/documents/11171/water-world-spark-kit-march-2021_0.pdf#page=5) also wets the string first, but uses two stationary cups. The dry start here tests what changes before the string is soaked.
+Water adheres to the fibres. Cohesion helps the poured water stay joined to water already on the fibres as gravity pulls it downhill. [Science World’s Sideways Pour](https://www.scienceworld.ca/resource/sideways-pour/) describes the wet-string setup. It tapes the string to the lower cup and pinches it at the upper one. [Oregon State University Extension’s Water World kit](https://extension.oregonstate.edu/sites/extd8/files/documents/11171/water-world-spark-kit-march-2021_0.pdf#page=5) also wets the string first, but uses two stationary cups. The dry string here tests what changes before the string is soaked. It can wet during the pour, so observe where the stream first starts following it.
 
-The card adds a no-string reference and keeps the two clear plastic cups, the 2 cm starting depth, the 15 cm horizontal reach and the 12 cm rim drop fixed. Matching 30 cm pieces of cotton string keep material and length constant. Empty and dry the lower cup after reading the depth. Gently squeeze excess water from the wet string away from the receiving cup to limit carryover. Small differences in hand position, pour speed or residual water can change the result. Depth in the same cup is the comparison measure.
+Clothes pegs replace the taped end and the adult who used to hold it, so one child can hold both cups. The peg on the upper cup sits on the rear rim. The string crosses the mouth and the lip without a finger in the water. The peg on the lower cup sits on the far rim, which lifts the string clear of the near rim. Both string ends hang inside. Two dots 30 cm apart mark where to peg. With the pouring lip above the free tape mark, this length sets the height, so the child measures it once at most.
 
-Use a rimmed plastic tray on a level indoor table, away from electrical appliances. The adult helps with water and holds the lower end of the string while the child pours. Stop to dry the table and floor if water spills. [Family safety guide](../../guide/langs/en.md#-taking-the-workshop-outside)
+The card keeps the two clear plastic cups, the 2 cm starting depth and the 15 cm between the tape marks fixed. The pour without a string comes first, at about 13 cm above the lower rim. One piece of string serves both later pours, first dry and then soaked. Squeeze excess water from the wet string into the upper cup and refill that cup to 2 cm. Empty and dry the lower cup before each pour. Small differences in hand position, pour speed or residual water can change the result. Depth in the same cup is the comparison measure. The cups taper, so the depth compares trials and does not give a volume.
 
-Materials estimate with reused cups and string remnants is CZK 0–10. A household plastic tray and ruler can be borrowed. No purchases or local prices were recorded.
+Use a rimmed plastic tray at least 35 cm long on a level indoor table, away from electrical appliances. Most of the water from the pour without a string lands on the tray, so the rim matters. The adult helps with water. Stop to dry the table and floor if water runs off the tray. [Family safety guide](../../guide/langs/en.md#-taking-the-workshop-outside)
+
+Ages 7–12 mark the string, peg it, pour and read millimetres alone. The adult helps to pour the water into the cup. A younger child watches the string and calls out when it drips. The challenge for ages 10–12 moves the free tape mark to 12 or 17 cm, which makes the string steeper or flatter.
+
+Materials estimate with reused cups and string remnants is CZK 0–10. A household plastic tray, ruler and pegs can be borrowed. No purchases or local prices were recorded.
 
 ## 📐 Geometry
 
-`BLENDER_THREADS=2 make model wet-string` checked a 15 cm horizontal reach and a 12 cm difference between the cup rims. Each 30 cm string had a 20.58 cm sloping span and 9.42 cm tail. Including the cord radius, the route cleared the receiving rim by 1.38 cm and ended 2.00 cm below it. A vertical line from the bare pouring lip missed the receiving opening by 11.40 cm. The model shows clear molded cups on a rounded plastic tray, with a schematic stream and a shallow collected pool. Flow, collection depth, the print and child use await physical trials.
+`make model wet-string` checked the taut string between tapered cups 8 cm tall with a 7.2 cm inner rim. The 30 cm between the dots split into 7.32 cm across the mouth of the upper cup and a 22.68 cm slope.
+
+| Gap between marks (cm) | Lip above lower rim (cm) | String above near rim (cm) | Free stream misses the cup by (cm) |
+| ---------------------- | ------------------------ | -------------------------- | ---------------------------------- |
+| 15                     | 12.98                    | 5.01                       | 11.28                              |
+| 12                     | 16.46                    | 7.62                       | 8.28                               |
+| 17                     | 9.49                     | 3.27                       | 13.28                              |
+
+The upper cup stayed at least 14.09 cm above the tray at 25° and 18.33 cm at the 65° used for pouring. The 2 cm of water stayed below the lip at 25°, the moment shown in the opening. The opening shows no flow, because the card asks the child to predict it. The model omits hands, so the upper cup appears unsupported in the render. The vector pictures show both hands. Flow, collection depth, the hold of the pegs and child use await physical trials.
 
 ## 🔬 Checked science
 
@@ -24,6 +36,7 @@ Materials estimate with reused cups and string remnants is CZK 0–10. A househo
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Water climbing uphill*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Water Down a Thread* and revise the trial heading.
 - **v1.1** — Add checked-science sources on adhesion and cohesion and clarify the cup check and reason.
 - **v1.0** — Introduce *Water Down a Thread* with Czech and English instructions, printable illustrations and a 3D assembly model.

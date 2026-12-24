@@ -1,44 +1,51 @@
 title: Zachytávání deště
-question: 🔮 Odhadni – Která miska zachytí nejvíc deště?
+question: 🔮 Odhadni – Kolik vody chytí v dešti každá ze tří různě širokých misek?
 materials:
-  - item: 💧 Voda z kohoutku
+  - item: 🍼 PET lahev 500 ml s víčkem
+    detail: (nebo konev)
+  - item: 💧 Voda, 🍽️ tác 52 × 24 cm
+    detail: (nebo vana)
+  - item: 🪛 Šídlo a prkénko pro dospělého
 tools:
-  - item: 🥛 3 misky
-    detail: otvor asi 8, 12 a 16 cm, podobná výška
-  - item: 💧 Konev s růžicí, tác a odměrka v ml
-  - item: 📏 Pravítko
+  - item: 🥣 3 misky
+    detail: asi 8, 12 a 16 cm, podobně vysoké
+  - item: 🥛 3 stejné čiré kelímky 300 ml, hrnek
+    detail: 8 cm
+  - item: 🔽 Trychtýř, 📏 pravítko, ✏️ tužka
 steps:
-  - 🧑 Dospělý změří otvory. Na tácu seřaď misky od nejmenší. Tipni vítěze.
-  - 🧑 Popros dospělého, ať přejede růžicí 3× nad celou řadou ze stejné výšky.
-  - ✅ Vodu z každé misky přelij do odměrky. 🧑 Dospělý přečte a zapíše ml. Ukaž, kde bylo nejvíc.
-  - Vyprázdni misky. Zkus ještě dvě kola, vždy posuň první misku na konec.
-rows: [Otvor, Můj tip, Objem (ml)]
-variants: [8 cm, 12 cm, 16 cm]
-reason: Kapky padají na celou řadu stejně hustě. Do širšího otvoru jich proto spadne víc. Proto do kbelíku nateče víc deště než do hrnku.
-help: Pracujte venku, ve vaně nebo na tácu na stole. Pomozte s vodou a rozlitou vodu hned utřete. Tip malého dítěte zapište vy.
+  - Srovnej misky na tác od nejmenší, ať se nedotýkají. Tipy nakresli do tabulky, tři tečky pro nejvíc vody.
+  - Půl kelímku vody nalij trychtýřem do lahve. Zašroubuj děravé víčko. Otoč lahev 10 cm nad misky. Mačkej a jezdi tam a zpět, dokud teče voda.
+  - Vodu v miskách nech. První misku dej na konec, ostatní posuň a znovu zaprš. Udělej to ještě jednou.
+  - ✅ Ke každé misce postav prázdný kelímek a slij do něj její vodu trychtýřem. Porovnej hladiny a zapiš výsledek tečkami.
+rows: [Miska, Můj tip, Výsledek]
+variants: [malá 8 cm, střední 12 cm, velká 16 cm]
+reason: Kapky padají na řadu podobně hustě. Širší otvor jich pustí dovnitř víc, a tak je v misce víc vody. Vyšel ti tip? I kbelík chytí víc deště než hrnek.
+help: Propíchněte šídlem do víčka 8 dírek. Hrajte venku nebo u vany, u vody buďte s dítětem. Rozlitou vodu hned utřete.
+easier: Dej na tác jen malou a velkou misku a zaprš jednou.
+next: Déšť už máš. Vyčistí filtr i zakalenou vodu?
 challenges:
-  - Jako žába tipni vítěznou misku.
-  - Zůstalo pořadí ve všech kolech?
-  - Tipni objem. Zkus 6 přejezdů.
-how: 🛠️ Rozestav misky
+  young: Zaprš znovu do prázdných misek. Jak která zní?
+  child: Změř zvenku vodu v kelímcích. O kolik mm se liší?
+  teen: Změř kelímky, vše vylij. Vyměň malou misku za hrnek, tipni mm a zopakuj.
+how: 🛠️ Spusť déšť
 why: 💡 Pochop záchyt
-test: 🧪 Změř objem
+test: 🧪 Porovnej vodu
 improve: 🚀 Vylepši pokus
 gap: Průměry otvorů
 construction:
   - [
-      "Přeměř otvory",
-      "🧑 Dospělý položí pravítko přes střed každé misky a změří otvor od vnitřního okraje k protějšímu. Spolu vyberte otvory široké asi 8, 12 a 16 cm.",
+      "Dírky do víčka",
+      "🧑 Dospělý položí víčko na prkénko a šídlem do něj propíchne 8 dírek. Změří i otvory misek od vnitřního okraje k protějšímu. Ty zkontroluj, že dírkami prosvítá světlo.",
     ]
   - [
-      "Porovnej okraje",
-      "Postav prázdné misky vedle sebe na rovný stůl. Podívej se z boku. Vyber podobně vysoké misky a zkontroluj, že se žádná nekýve.",
+      "Naplň lahev",
+      "Nasaď trychtýř na lahev a podrž ji. Nalij do ní půl kelímku vody. Sundej trychtýř a pevně zašroubuj víčko s dírkami. Před každým deštěm nalij stejně.",
     ]
   - [
-      "Srovnej řadu",
-      "Na tácu nech nejmenší misku vlevo, největší vpravo. Vyrovnej středy do jedné řady. Mezi okraji nech mezery, aby žádný otvor nezakrýval druhý.",
+      "Zaprš na řadu",
+      "Otoč lahev nad první miskou víčkem dolů. Drž víčko 10 cm nad okrajem misek. Mačkej a pomalu jezdi nad středy misek tam a zpět, dokud teče voda.",
     ]
   - [
-      "Připrav konev",
-      "🧑 Dospělý nasadí růžici na konev a zkusí s prázdnou konví přejet nad řadou. Sleduj, jestli růžice míří dolů a zůstává stejně vysoko od kraje ke kraji.",
+      "Vyměň místa",
+      "Po prvním i druhém dešti přesuň první misku, u které déšť začínal, na konec řady. Ostatní posuň o místo. Vodu v nich nech. Po třetím dešti už misky neposouvej.",
     ]

@@ -1,45 +1,49 @@
 title: Paper doll outfits
-question: 🔮 Predict – How many different outfits can your doll wear?
+question: 🔮 Predict – How many outfits can three shirts and two pairs of trousers make?
 materials:
   - item: 📄 1 sheet of A4 paper
     alternative: back of a leaflet
 tools:
-  - item: ✏️ 1 set of coloured pencils
+  - item: 🌈 1 set of coloured pencils
     alternative: pencil
   - item: 📏 1 ruler
   - item: ✂️ 1 pair of round-tipped scissors
 steps:
-  - 📏 🧑 An adult draws a 6 × 15 cm strip and marks it every 5 cm. Draw a head, body and legs in the three sections.
-  - Copy the three shirts and two pairs of trousers beside it. Make each 5 cm tall.
-  - 🧑 At the table, cut out the pieces with an adult. Put on the circle shirt. Choose a trip.
-  - Try both pairs of trousers. Mark each outfit with a cross. Repeat for every shirt.
+  - 📏 🧑 An adult draws the grid. Draw a head, body and legs in the first column.
+  - Beside it draw shirts with a circle, a triangle and a square. Add plain and striped trousers.
+  - Cut out the doll in one piece. Cut the other boxes into cards.
+  - Draw your guess as dots on an offcut. Dress the doll and put a cross in the table. Swap trousers. Then change shirts. How many crosses?
 rows: [Shirt, Plain, Striped]
 variants: [Circle, Triangle, Square]
-reason: Each shirt sets a row and each pair of trousers a column. Every shirt goes with both pairs, so every row gets two crosses. Three shirts times two pairs make six outfits. How close was your guess?
-help: Draw the 6 × 15 cm strip with marks every 5 cm. Sit beside the child. If the paper slips, have them put down the scissors. Finish the cuts yourself.
+reason: Every shirt goes with both pairs of trousers, so every row gets two crosses. Three rows of two make six outfits. How close was your guess? Your own wardrobe works the same way.
+help: Draw the grid. Older children can do it. Sit beside them for cutting. Paper slips? Scissors down, and you finish the cutting.
 challenges:
-  - Swap trousers for a trip. What stays?
-  - How many more crosses are in a column than in a row?
-  - Keep the trousers. Add a top. Guess and count new crosses.
+  - Dress the doll for a trip. What do you swap and what stays?
+  - How far apart are the numbers of crosses in a row and a column?
+  - Draw a shirt on the empty card, trousers on its back. Guess and test how many outfits each adds.
+easier: Start with two shirts and two pairs of trousers. How many outfits can you make?
+next: Rows and columns now reveal a hidden counter.
 how: 🛠️ Build a wardrobe
 why: 💡 Understand the grid
 test: 🧪 Test the outfits
 improve: 🚀 Improve the wardrobe
-gap: Paper strip
+gap: Strip for the doll
 construction:
   - [
-      "Divide the strip",
-      "🧑 An adult draws a rectangle 6 cm wide and 15 cm tall along the edge of the paper. On both long sides they mark 5 and 10 cm from the top and join the marks. Are all three sections the same height?",
+      "Draw the grid",
+      "An adult or an older child draws. Turn the paper sideways and start in the top left corner. Draw three columns 6 cm wide and three rows 5 cm tall. Have you got nine equal boxes?",
     ]
   - [
-      "Draw the doll",
-      "Draw a head at the top, a body in the middle and legs at the bottom. Where the body meets the legs, draw a waist 4 cm across. Leave 1 cm on each side.",
+      "Cut up the grid",
+      "Sit at the table to cut, with an adult beside you. Cut off the empty edges and keep them. Cut off the first column and leave it whole. Cut the rest along the lines. Does the paper slip? Put down the scissors. Have you got six cards, one of them empty?",
     ]
   - [
-      "Design the clothes",
-      "Beside the strip draw three shirts and two pairs of trousers. Make each piece 5 cm tall and 4 cm across the waist. Give the shirts different shapes. Add stripes to one pair of trousers.",
+      "Change the outfits",
+      "Lay a shirt on the body and the plain trousers on the legs. Find the row of the shirt and the column of the trousers in the table and put a cross there. Leave the shirt and swap the trousers. Do the same with every shirt.",
     ]
+checks:
+  - ["The card lies crooked", "Line it up with the edges of the doll. Does it stick out? Trim a little off."]
   - [
-      "Check the fit",
-      "🧑 At the table with an adult, cut out the whole strip and the five garments. If the paper slips, put down the scissors and let the adult cut. Does the circle shirt line up at the waist?",
+      "Two crosses in one box",
+      "You already have this outfit, so count it once. Find the empty box and make the one that is missing.",
     ]

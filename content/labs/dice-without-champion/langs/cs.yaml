@@ -1,28 +1,54 @@
 title: Kostky bez vítěze
-question: 🔮 Předpověz – Jakou kostku si vybereš proti každé soupeřově kostce?
+question: 🔮 Předpověz – Kterou kostku vybereš proti té, kterou má kamarád?
 materials:
   - item: 🟨 Papírová páska
+    detail: 40 cm, šířka 2 cm
   - item: 📄 Čtverečkovaný papír
+    detail: 1 list
+  - item: 🧱 3 stejné kostky 3 cm
+    alternative: větší hrací kostky
 tools:
-  - item: 🧱 3 hrací kostky
-    alternative: 3 kostky ze stavebnice
-  - item: ✏️ Tužka
+  - item: 🌈 Modrá, žlutá a zelená pastelka
+  - item: 🖊️ Černý fix
   - item: ✂️ Nůžky se zaoblenou špičkou
 steps:
-  - 🧑 Na stole polep všech 6 stěn každé kostky. Opiš značky a čísla z obrázku.
-  - Nakresli tři sítě 6 × 6. První popiš čísly A vlevo a B nahoře. Stejná čísla piš zvlášť.
-  - Ty vybíráš soupeře pro svou kostku. Do políčka napiš písmeno kostky s vyšším číslem. Sečti výhry každé kostky.
-  - ✅ Stejně porovnej B s C a C s A. Zapiš výhry. Kterou kostku vybereš proti kamarádově?
-rows: [Dvojice, Výhry první, Výhry druhé]
+  - Ustřihni z pásky 18 čtverečků 2 × 2 cm. Nalep je na všechny stěny kostek.
+  - Vybarvi čtverečky, A modře, B žlutě, C zeleně. Napiš písmena a čísla. Stejná čísla patří naproti sobě.
+  - Zapiš tip, kdo vyhraje častěji. Nakresli mřížku A proti B. Do políčka napiš písmeno kostky s vyšším číslem.
+  - ✅ Zapiš počty obou písmen. Stejně porovnej B s C a C s A. Kterou kostku vezmeš proti kamarádově?
+rows: [Dvojice, Můj tip, Počty písmen]
 variants: [A proti B, B proti C, C proti A]
-reason: U dvou nezávislých hodů spravedlivými kostkami je všech 36 dvojic stejně možných. Více výher značí větší šanci. I u hry kámen, nůžky, papír záleží na soupeřově volbě.
-help: Pomoz nastříhat pásku a vyznačit tři sítě. Kostky drž mimo dosah malých dětí.
+reason: Číslo je vždy na dvou stěnách, proto má každé políčko stejnou šanci. A má proti B 5 políček z 9, a tak vyhrává častěji. Stejně B poráží C a C poráží A. Výhodu má, kdo vybírá druhý. Vyšel ti tip? Takový kruh má i hra kámen, nůžky, papír.
+help: Kostky ukliďte z dosahu malých dětí. Hrajte soupeře a berte si kostku první.
 challenges:
-  - Ukaž jednu výhru svého závodníka.
-  - O kolik výher je odstup v každé dvojici?
-  - Tipni počet změn. Na kopii A proti B změň jednu 9 na 3 a přepočítej řádek.
+  child: Hoď 20× kostkami A a B. O kolik se liší jejich počty výher?
+  teen: V mřížce A proti B změň 9 na 3. Tipni, kolik písmen se změní. Pak ji vyplň znovu.
+easier: Hoď kostkami A a B. Která ukáže vyšší číslo?
+next: Kolika cestami propadne deskou kulička?
+construction:
+  - [
+      "Polep kostky",
+      "Čtvereček z 🟨 pásky je stejně dlouhý, jako je páska široká. Nalep ho doprostřed stěny a přitlač. Otoč kostku a polep další stěnu. Má každá kostka 6 čtverečků? Vybarvi je na A modře, na B žlutě a na C zeleně.",
+    ]
+  - [
+      "Napiš čísla",
+      "Napiš nahoru A2, dopředu A4 a na bok A9. Překlop kostku dvakrát stejným směrem. A2 je teď dole, proto nahoru napiš také A2. Stejně doplň A4 a A9. Na kostku B patří B1, B6 a B8, na kostku C patří C3, C5 a C7.",
+    ]
+  - [
+      "Vyplň mřížku",
+      "Nakresli mřížku 3 × 3 políčka. Vlevo napiš čísla A, nahoru čísla B. Najdi políčko, kde se potká 9 a 1. Devítka je vyšší, proto napiš A. Vyplň všech 9 políček.",
+    ]
+checks:
+  - [
+      "Stejná čísla jsou vedle sebe",
+      "Přelep jedno z nich novým čtverečkem. Stejné číslo patří na protější stěnu. U každého rohu pak uvidíš tři různá čísla.",
+    ]
+  - [
+      "V políčku je kostka s nižším číslem",
+      "Přečti znovu číslo vlevo a číslo nahoře. Které je vyšší? Přepiš písmeno podle něj.",
+    ]
 how: 🛠️ Označ kostky
 why: 💡 Odhal výhodu
-test: 🧪 Sečti výhry
+test: 🧪 Spočítej výhry
 improve: 🚀 Zkus změnu
 gap: Kostky

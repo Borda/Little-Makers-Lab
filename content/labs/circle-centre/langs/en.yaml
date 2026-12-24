@@ -1,43 +1,56 @@
 title: Finding the centre of a circle
-question: 🔮 Predict – How closely can you find the centre of a paper copy of a lid?
+question: 🔮 Predict – How many millimetres off centre will your dot land?
 materials:
-  - item: 📄 1 sheet of paper and card to work on
+  - item: 📄 1 sheet of A4 paper
+    detail: and another for a new circle
 tools:
-  - item: 🥣 Round lid (about 16 cm)
-  - item: ✏️ Pencil, 📏 ruler and school compass
-  - item: ✂️ Scissors
+  - item: 🧢 Round lid
+    detail: about 16 cm (small plate)
+  - item: 📏 Ruler
+    detail: at least 15 cm
+  - item: ✏️ Pencil and ✂️ round-tipped scissors
 steps:
-  - 🧑 Trace the lid. Pick a centre. An adult cuts out the circle.
-  - Line up the curved edges. Fold the paper in half and open it again.
-  - Fold in half in a different direction, roughly across the first crease. Open it and mark the crossing.
-  - ✅ On card, open the compass from the crossing to A. Keep the span as you check B, C and D. Record any gaps.
-rows: [Point, Lead position, Gap (mm)]
-variants: ["B", "C", "D"]
-reason: When the curved edges match, the crease runs through the centre. Two such creases cross there. Find the centre of a paper plate in the same way.
-help: Cut out the circle. Show how to use the point on the card. Close the compass afterwards.
+  - Trace the lid and cut out the circle. Mark your guess for the centre with a dot.
+  - Fold the circle in half so the edges match exactly. Smooth the crease and open it.
+  - Fold it in half across the first crease too and open it. Draw a cross where the creases meet. Label three crease ends A, B and C.
+  - 📏 Measure from the dot to points A, B and C. Then measure from the cross. ✅ Compare the columns. Also measure from dot to cross.
+rows: [Point, From dot (mm), From cross (mm)]
+variants: ["A", "B", "C"]
+reason: The points are almost equally far from the cross. When the edges match, the crease halves the circle, so it runs through the centre. Both creases meet there. How close was your guess? Find a paper plate's centre in the same way.
+help: Stay close during cutting. Hold the paper if it slips.
 challenges:
-  - Show your guess and nearer fold.
-  - Which point has the biggest gap?
-  - Skew a fold. Guess and check gaps at the same span.
+  child: Guess again on a new circle. How many mm apart are the two dots' distances from the cross?
+  teen: On a new circle, shift the edges 1 cm at the second fold. Guess and measure which distances from the cross change.
+easier: A younger helper adds a guess as a ring. Measure how far apart the guesses are.
+next: The creases gave you a diameter. How many times does it fit round the rim?
 how: 🛠️ Trace and fold
-why: 💡 Understand the crossing
-test: 🧪 Check the rim
-improve: 🚀 Refine the centre
+why: 💡 Understand the cross
+test: 🧪 Measure three ways
+improve: 🚀 Sharpen your guess
 gap: "Lid diameter about"
 construction:
   - [
-      "Copy the outline",
-      "At a table, trace a round lid. Mark your guess for the centre with a small dot. 🧑 An adult cuts along the line.",
+      "Trace and cut out the circle",
+      "Put the lid on the paper and hold it with one hand. Run the pencil all round the rim with the other and take the lid off. Then cut from the edge of the sheet to the line and on along it. Turn the paper and keep the scissors pointing the same way.",
     ]
   - [
-      "Match the curved edges",
-      "Fold the circle in half. Line up both curved edges exactly. Press the crease and open the circle.",
+      "Mark your guess and fold in half",
+      "Without measuring, put a dot where you think the centre is. Bring one curved edge onto the other. When they lie exactly on each other, run a finger along the crease. Open the circle.",
     ]
   - [
-      "Fold across",
-      "Fold in half again, across the first crease. Match the curved edges again. Open the circle. Mark the crossing and the four crease ends A, B, C and D as shown.",
+      "Fold it across",
+      "Fold the circle in half a second time, now across the first crease. Line up the edges again, smooth the crease and open the circle. Draw a cross where the creases meet. Write A, B and C at three ends of the creases as in the picture.",
     ]
   - [
-      "Carry the distance round",
-      "Put the circle on card. Set the compass point at the crossing and the lead at A. Turn to the other three points without changing the span. Record whether the lead is on the rim, inside or outside. Measure the gap. Trace another circle for a fresh test.",
+      "Measure from the dot and the cross",
+      "Put the zero line of the ruler on the dot. Point the edge of the ruler at A. Read the millimetres at the rim of the circle and write them down. Measure B and C in the same way. Then put the zero on the cross and measure all three points again.",
+    ]
+checks:
+  - [
+      "The edges do not lie on each other",
+      "The crease then misses the centre. Open the circle, line up the edges and only then smooth the crease.",
+    ]
+  - [
+      "The rim is jagged",
+      "The distances from the cross then differ a lot. Trace a new circle and cut slowly right along the line.",
     ]

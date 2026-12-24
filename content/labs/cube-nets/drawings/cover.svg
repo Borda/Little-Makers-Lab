@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
-  <rect data-map="hide" x="2" y="2" width="796" height="376" rx="25" fill="#d9e8f4"/>
-  <path d="M87 259L248 132L448 230L286 357Z" fill="#b9cddd"/>
-  <g transform="matrix(1 .49 -.77 .61 205 39)" stroke="#154455" stroke-width="3" stroke-linejoin="round">
-    <path d="M58 0H116V58H232V116H116V174H58V116H0V58H58Z" fill="#b7e5d7"/>
-    <path d="M58 58H116M58 116H116M58 58V116M116 58V116M174 58V116" fill="none" stroke-dasharray="7 5"/>
-  </g>
-  <path d="M480 199C518 208 535 204 560 188" fill="none" stroke="#164550" stroke-width="8" stroke-linecap="round"/>
-  <path d="M551 182L576 177L568 203Z" fill="#164550"/>
-  <path d="M557 255L648 224L758 267L664 309Z" fill="#afc7dc"/>
-  <g stroke="#154455" stroke-width="5" stroke-linejoin="round">
-    <path d="M558 156L644 113L730 156L644 200Z" fill="#bbebd9"/>
-    <path d="M558 156L644 200V298L558 253Z" fill="#4aab94"/>
-    <path d="M644 200L730 156V254L644 298Z" fill="#86c8bc"/>
-  </g>
-  <path d="M567 153L644 115L720 153" fill="none" stroke="#ebfaf0" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A row of four paper squares, two loose squares and a finished cube</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="22" fill="#D9E8F4"/>
+  <path d="M40.3 145.6L403.8 100.3L389.4 28.6L25.9 74.0Z" fill="#B3C8DA"/>
+  <path d="M70.3 248.3L159.1 229.5L135.3 159.5L46.5 178.3Z" fill="#B3C8DA"/>
+  <path d="M220.9 233.2L312.9 233.2L312.9 160.7L220.9 160.7Z" fill="#B3C8DA"/>
+  <path d="M34.0 142.0L124.9 130.7L110.5 59.1L19.6 70.4Z" fill="#BBE5D7"/>
+  <path d="M124.9 130.7L215.7 119.3L201.3 47.7L110.5 59.1Z" fill="#BBE5D7"/>
+  <path d="M215.7 119.3L306.6 108.0L292.2 36.4L201.3 47.7Z" fill="#BBE5D7"/>
+  <path d="M306.6 108.0L397.5 96.6L383.1 25.0L292.2 36.4Z" fill="#BBE5D7"/>
+  <path d="M124.9 130.7L123.5 123.7M122.3 117.8L120.9 110.8M119.7 104.9L118.3 97.8M117.1 92.0L115.7 84.9M114.5 79.0L113.1 72.0M111.9 66.1L110.5 59.1M215.7 119.3L214.3 112.3M213.1 106.4L211.7 99.4M210.5 93.5L209.1 86.4M207.9 80.6L206.5 73.5M205.3 67.6L203.9 60.6M202.7 54.7L201.3 47.7M306.6 108.0L305.2 101.0M304.0 95.1L302.6 88.1M301.4 82.2L300.0 75.1M298.8 69.3L297.4 62.2M296.2 56.3L294.8 49.3M293.6 43.4L292.2 36.4" fill="none" stroke="#0B5A55" stroke-width="2.6" stroke-linecap="butt"/>
+  <path d="M34.0 142.0L397.5 96.6L383.1 25.0L19.6 70.4Z" fill="none" stroke="#0B5A55" stroke-width="3.2"/>
+  <path d="M214.6 229.6L306.6 229.6L306.6 157.1L214.6 157.1Z" fill="#FBDD8B" stroke="#8A5A12" stroke-width="3.2"/>
+  <path d="M64.0 244.7L152.8 225.9L129.0 155.9L40.1 174.7Z" fill="#FBDD8B" stroke="#8A5A12" stroke-width="3.2"/>
+  <path d="M548.0 250.0L656.6 218.2L719.0 208.3L651.1 157.4L588.7 167.2Z" fill="#B3C8DA"/>
+  <path d="M480.2 199.0L548.0 250.0L548.0 137.0L480.2 86.0Z" fill="#7CC4AF" stroke="#0B5A55" stroke-width="3.6"/>
+  <path d="M548.0 137.0L656.6 105.1L588.7 54.2L480.2 86.0Z" fill="#FBDD8B" stroke="#8A5A12" stroke-width="3.6"/>
+  <path d="M548.0 250.0L656.6 218.2L656.6 105.1L548.0 137.0Z" fill="#BBE5D7" stroke="#0B5A55" stroke-width="3.6"/>
 </svg>

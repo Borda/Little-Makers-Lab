@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: fog-visibility
 views:
-  preview: { position: [-42, -72, 32], target: [0, 5, 7.3], scale: 43, size: [1440, 880] }
-  lab: { position: [-41, -80, 37], target: [0, 5, 7.3], scale: 48, size: [1440, 760] }
+  preview: { position: [24, -44, 62], target: [23.6, 3, 0], scale: 53, size: [1440, 880] }
+  lab: { position: [24, -30, 74], target: [23.6, 3.4, 0], scale: 52, size: [1440, 680] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: translucent-window
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 15 cm
+caption: 4 cm
 comparison: drawings/layers.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

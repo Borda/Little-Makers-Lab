@@ -1,31 +1,34 @@
 title: Míchání vlažné a studené vody
-question: 🔮 Jak teplá bude směs?
+question: 🔮 Do teplého čaje dolíváš studenou vodu. Jak teplá bude směs?
 materials:
-  - item: 💧 350 ml vlažné vody
-    detail: z kohoutku, nejvýš 35 °C
-  - item: 💧 350 ml studené vody
-    detail: z lednice
-  - item: 🟨 Páska na označení odměrek
+  - item: 💧 350 ml vlažné vody
+    detail: v lahvi, nejvýš 35 °C
+  - item: 💧 350 ml studené vody
+    detail: v lahvi z lednice
+  - item: 🟨 Páska a 🖊️ fix na značky
 tools:
-  - item: 🥛 2 plastové odměrky a kelímek
-    detail: rysky po 50 ml, kelímek od 250 ml
+  - item: 🫗 2 plastové odměrky
+    detail: s ryskami po 50 ml
+  - item: 🥛 3 stejné plastové kelímky
+    detail: od 250 ml
   - item: 🌡️ Teploměr do vody (volitelný)
-  - item: 🥄 Lžička a 🍽️ tác
+  - item: 🥄 Lžička, 🍽️ tác a 🧽 hadřík
 steps:
-  - 🧑 Na tácu označ 1 (vlažná), 2 (studená). Nalej první řádek. Tipni nejstudenější směs.
-  - Tipni teplotu směsi. 🌡️ Máš teploměr? Změř obě dávky uprostřed do ustálení.
-  - Vlij obě dávky do kelímku a zamíchej. ✅ Změř směs stejně, nebo popiš, jak studí kelímek v dlani.
-  - Vypláchni kelímek vodou z pokoje a osuš. Další řádky zkus při stejných teplotách.
-rows: [1 + 2 (ml), Tip, °C či popis]
-variants: [50 + 150, 100 + 100, 150 + 50]
-reason: Teplejší voda ohřívá studenou, až se teploty srovnají. Stejné díly dají asi průměr. Tak se ohřeje vana po dolití teplé vody.
-help: Voda do 35 °C. Pomozte lít i měřit. Při rozlití zastavte a vodu utřete.
+  - "Páskou označ lahve i odměrky: 1 je vlažná, 2 studená. Kelímky označ A, B, C."
+  - Do odměrky 1 nalej 50 ml, do odměrky 2 150 ml. Oči měj u rysky. 🌡️ S teploměrem obě změř a zapiš.
+  - Tipni teplotu v A. Pak vlij obě vody do A.
+  - 5× zamíchej. ✅ Změř ustálenou teplotu. Stejně udělej B a C. Nemáš teploměr? Nakonec seřaď kelímky podle toho, jak studí v dlani. Rozlitou vodu hned utři.
+rows: [1 + 2 (ml), Tip, °C nebo pořadí]
+variants: ["A: 50 + 150", "B: 100 + 100", "C: 150 + 50"]
+reason: Teplejší voda předává teplo studené, až jsou stejně teplé. Čím víc je studené, tím míň se ohřeje. Stejné díly vyjdou asi uprostřed. Jak blízko byl tvůj tip? Tak teplá voda ohřeje i vanu.
+help: "Vlažnou vodu změřte: nejvýš 35 °C. Bez teploměru místo ní dejte vodu z pokoje."
 challenges:
-  - Ohlas nejstudenější kelímek.
-  - Který tip byl nejblíž?
-  - Tipni výsledek pro 50 + 50 ml. Měř stejně.
-how: 🛠️ Připrav dvě odměrky
+  child: O kolik °C se liší A od B a B od C? Nebo porovnej rozdíly v dlani.
+  teen: Vylij B a smíchej v něm jen 50 + 50 ml. O kolik °C se změní? Tipni a změř.
+easier: Mladší dítě zamíchá a dlaní najde nejstudenější kelímek.
+next: Teplá voda ohřála studenou. Co udrží teplo nejdéle?
+how: 🛠️ Připrav dvě vody
 why: 💡 Pochop teplotu směsi
-test: 🧪 Změř tři směsi
-improve: 🚀 Zkus novou teplotu
-gap: Stejné množství směsi
+test: 🧪 Porovnej tři směsi
+improve: 🚀 Zkus novou směs
+gap: V každém kelímku je

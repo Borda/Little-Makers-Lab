@@ -1,17 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="150" viewBox="0 0 480 150">
-  <!-- Plan views in trial order. The hatched front stays fixed. -->
-  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
-    <g id="frame">
-      <path d="M12 15H136M25 5 12 15 25 25M123 5 136 15 123 25" stroke="#1C62A4" stroke-width="7"/>
-      <path d="M44 145 54 133M60 145 70 133M76 145 86 133M92 145 102 133" stroke="#153449" stroke-width="4"/>
-      <rect x="28" y="38" width="92" height="92" fill="#FFFAEF" stroke="#153449" stroke-width="12"/>
-      <rect x="28" y="38" width="92" height="92" stroke="#46B4AB" stroke-width="5"/>
-    </g>
-    <g id="single" transform="translate(166 0)">
-      <use xlink:href="#frame"/>
-      <path d="M24 134V119L109 34H124V49L39 134Z" fill="#FFDA55" stroke="#153449" stroke-width="4"/>
-    </g>
-    <use xlink:href="#single" x="166"/>
-    <path d="M356 34V49L441 134H456V119L371 34Z" fill="#FFDA55" stroke="#153449" stroke-width="4"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 132" stroke-linecap="round" stroke-linejoin="round">
+  <title>Seen from above, the frame with no tape, one slanting tape and two crossed tapes</title>
+  <path d="M46.0 119.0l-9.8 12.6M65.6 119.0l-9.8 12.6M85.2 119.0l-9.8 12.6M104.8 119.0l-9.8 12.6" fill="none" stroke="#153449" stroke-width="2.5"/>
+  <path d="M32.0 112.0L116.0 112.0L116.0 28.0L32.0 28.0Z" fill="none" stroke="#0B5A55" stroke-width="9"/>
+  <path d="M32.0 112.0L116.0 112.0L116.0 28.0L32.0 28.0Z" fill="none" stroke="#45B8AC" stroke-width="6"/>
+  <path d="M69 11L33 11M42.08 17.21L33 11L42.08 4.789" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M79 11L115 11M105.9 4.789L115 11L105.9 17.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M210.0 119.0l-9.8 12.6M229.6 119.0l-9.8 12.6M249.2 119.0l-9.8 12.6M268.8 119.0l-9.8 12.6" fill="none" stroke="#153449" stroke-width="2.5"/>
+  <path d="M196.0 112.0L280.0 112.0L280.0 28.0L196.0 28.0Z" fill="none" stroke="#0B5A55" stroke-width="9"/>
+  <path d="M196.0 112.0L280.0 112.0L280.0 28.0L196.0 28.0Z" fill="none" stroke="#45B8AC" stroke-width="6"/>
+  <path d="M205.9 112.0L196.0 112.0L196.0 102.1L270.1 28.0L280.0 28.0L280.0 37.9Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M233 11L197 11M206.1 17.21L197 11L206.1 4.789" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M243 11L279 11M269.9 4.789L279 11L269.9 17.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M374.0 119.0l-9.8 12.6M393.6 119.0l-9.8 12.6M413.2 119.0l-9.8 12.6M432.8 119.0l-9.8 12.6" fill="none" stroke="#153449" stroke-width="2.5"/>
+  <path d="M360.0 112.0L444.0 112.0L444.0 28.0L360.0 28.0Z" fill="none" stroke="#0B5A55" stroke-width="9"/>
+  <path d="M360.0 112.0L444.0 112.0L444.0 28.0L360.0 28.0Z" fill="none" stroke="#45B8AC" stroke-width="6"/>
+  <path d="M369.9 112.0L360.0 112.0L360.0 102.1L434.1 28.0L444.0 28.0L444.0 37.9Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M434.1 112.0L444.0 112.0L444.0 102.1L369.9 28.0L360.0 28.0L360.0 37.9Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M397 11L361 11M370.1 17.21L361 11L370.1 4.789" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M407 11L443 11M433.9 4.789L443 11L433.9 17.21" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

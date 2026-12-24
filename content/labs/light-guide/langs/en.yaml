@@ -1,27 +1,29 @@
 title: Light inside a ruler
-question: 🔮 Predict – Where will light come out of the ruler?
+question: 🔮 Predict – Shine into a ruler’s short edge. Where will light come out?
 materials:
-  - item: 📄 Dark paper
-  - item: 📦 Thin card from a cereal box
-    detail: for 2 rests and a blocker about 6 × 4 cm
+  - item: 📦 Thin card
+    detail: wall 12 × 8, blocker 4 × 5, 2 rests 6 × 5 cm
+    alternative: cereal box
+  - item: 🟨 Sticky tape
 tools:
   - item: 📏 Clear 20 cm ruler
     alternative: straight clear strip of plastic
   - item: 🔦 Low-power LED torch
-  - item: ✂️ Scissors
+  - item: ✂️ Scissors and ✏️ a pencil
 steps:
-  - Rest the ruler on the card. Line up its short edge with the torch. Leave room for the blocker.
-  - 🧑 Ask an adult to dim the room. Fold the paper over the join. Guess what will glow.
-  - Look from the side. Switch the torch off, then on, then slide card between it and the edge.
-  - ✅ Record where the ruler glows. Keep the torch and ruler still.
+  - Fold two rests. Fold the wall in half and cut a window at the fold.
+  - Push the ruler through the window and lay it on the rests. Tape the torch 2 mm from the short edge.
+  - Write your guesses. Sit at the side. 🧑 An adult darkens the room. Look for 10 s without light and 10 s with it. Never look into the torch.
+  - Slide the blocker into the gap and look for 10 s. ✅ Note where the ruler glowed. Switch off.
 rows: [Torch, My guess, Where it glows]
 variants: ["Off", "On", On with blocker]
-reason: Light hits the smooth walls of the ruler at a shallow angle and mostly bounces back inside. So it travels to the far end. The marks scatter it, and that is why they glow. An optical fibre guides light the same way.
-help: Aim diffuse LED light into the edge. Avoid sunlight and lasers. Stop if the light causes glare or gets warm.
+reason: Light hits the smooth walls of the ruler at a slant and bounces back inside, so it runs to the end. A rough mark lets a little out, and that is why it glows. Was your guess right? An optical fibre guides light this way too. Try a CD case.
+help: Use a low-power torch, never a laser. Clear the way round the table before you darken the room. Stop at any glare or heat.
 challenges:
-  - Call out when the end glows.
-  - Compare the glow with and without card.
-  - Guess the glow. Slide only the paper.
+  child: Which number on the ruler glows farthest from the torch? Read it from the side.
+  teen: Choose how far to move the torch back. Guess the glow at the end, then check.
+easier: An adult sets up the test. You look from the side for glowing places.
+next: The ruler goes dark with the torch. And a sticker?
 how: 🛠️ Make a path for light
 why: 💡 Understand the light path
 test: 🧪 Watch for the glow
@@ -29,18 +31,33 @@ improve: 🚀 Improve the test
 gap: Ruler length
 construction:
   - [
-      "Two matching rests",
-      "Stack card to make two rests about 1.5 cm high. Put them side by side and compare their heights. Each should be a little wider than the ruler.",
+      "Fold two rests",
+      "Cut two rests 6 × 5 cm, a wall 12 × 8 cm and a blocker 4 × 5 cm from the card. On each rest, draw two lines 15 mm from the shorter edges. Fold both ends down along a ruler. Do both stand level?",
     ]
   - [
-      "Support the ruler",
-      "Lay the clear ruler flat on the rests. Centre each rest about 3 cm from the nearer end. Check that the ruler stays level and both short edges are clear.",
+      "Snip the wall",
+      "Take the 12 × 8 cm wall. Fold it in half. Draw two lines 16 mm long from the fold. The first is 15 mm from the bottom edge, the second 5 mm higher. Snip both layers at once.",
     ]
   - [
-      "Line up the lens",
-      "Lay the unlit torch facing the short edge with the lens centre level with it. Leave a 2 mm gap. Check that a thin card screen fits into the gap, then take it out.",
+      "Open the window",
+      "Lift the strip between the snips and cut it off at its root. Unfold the wall and flatten it. It has a window 32 mm wide in the middle.",
     ]
   - [
-      "Cover the gap",
-      "Fold dark paper into a tunnel over the gap. Leave the far end of the ruler clear. Lift the tunnel to insert the screen. 🧑 An adult dims the room. Stop if dazzled or if the torch gets hot.",
+      "Push the ruler through",
+      "Push the ruler through the window. Leave 2 cm in front of the wall. Put the first rest just behind the wall and the second under the end of the ruler. Does the ruler lie level?",
     ]
+  - [
+      "Tape the torch",
+      "Lay the torch, switched off, in front of the short edge with its switch on top. Leave 2 mm between the lens and the edge. Tape over the torch onto the table. Does it still roll?",
+    ]
+  - [
+      "Look from the side",
+      "Write your guesses and sit beside the end of the ruler. 🧑 An adult darkens the room. Look for 10 s, then switch on and look for 10 s more. Never look into the torch. If it dazzles or feels warm, switch it off.",
+    ]
+  - [
+      "Slide in the blocker",
+      "Take the 4 × 5 cm blocker. Slide it into the gap from above until it stands on the table. Look for 10 s from the same place. Then switch the torch off.",
+    ]
+checks:
+  - ["The light points past the ruler", "Peel off the tape, turn the torch straight and tape it again."]
+  - ["The torch lies too low", "Put folded card under it. The edge should face the lens."]

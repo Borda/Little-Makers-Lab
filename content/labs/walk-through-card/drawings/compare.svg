@@ -1,27 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 110">
-  <rect x="35" y="12" width="144" height="32" rx="2" fill="#e8f4dc" stroke="#203452" stroke-width="2"/>
-  <path d="M 35 44 h 144" fill="none" stroke="#286fa0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 43 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 59 12 v 24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 75 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 91 12 v 24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 107 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 123 12 v 24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 139 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 155 12 v 24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 171 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="223" y="12" width="144" height="32" rx="2" fill="#e8f4dc" stroke="#203452" stroke-width="2"/>
-  <path d="M 223 44 h 144" fill="none" stroke="#286fa0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 231 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 247 12 v 24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 263 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 279 12 v 24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 290 23 l 10 10 m 0 -10 l -10 10" fill="none" stroke="#a34629" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 311 12 v 24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 327 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 343 12 v 24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 359 44 v -24" fill="none" stroke="#a34629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="107" y="73" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700">A</text>
-  <text x="295" y="73" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700">B</text>
-  <path d="M 107 82 V 100 m -5 -5 l 5 5 l 5 -5 M 295 82 V 100 m -5 -5 l 5 5 l 5 -5" fill="none" stroke="#286fa0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 110" stroke-linecap="round" stroke-linejoin="round">
+  <title>The paper path zigzags between the cuts</title>
+  <g transform="translate(14 8)">
+    <path d="M3 -4H174.7V57.9" fill="#a9d186" stroke="#1F6B45" stroke-width="2"/>
+    <rect x="0" y="0" width="171.68" height="60.9" rx="0" fill="#c9e8a8" stroke="#1F6B45" stroke-width="2.4"/>
+    <path d="M16.2 60.9V14.5" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M85.8 0V46.4" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M155.4 60.9V14.5" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M0 60.9H171.7" fill="none" stroke="#1F4E86" stroke-width="4"/>
+    <path d="M8.1 60.9L16.2 7.2L85.8 53.6L155.4 7.2L163.6 60.9" fill="none" stroke="#8A5A12" stroke-width="6"/>
+    <path d="M8.1 60.9L16.2 7.2L85.8 53.6L155.4 7.2L163.6 60.9" fill="none" stroke="#ffb52e" stroke-width="3.4"/>
+  </g>
+  <g transform="translate(214 8)">
+    <path d="M3 -4H174.7V57.9" fill="#a9d186" stroke="#1F6B45" stroke-width="2"/>
+    <rect x="0" y="0" width="171.68" height="60.9" rx="0" fill="#c9e8a8" stroke="#1F6B45" stroke-width="2.4"/>
+    <path d="M16.2 60.9V14.5" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M39.4 0V46.4" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M62.6 60.9V14.5" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M85.8 0V46.4" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M109.0 60.9V14.5" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M132.2 0V46.4" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M155.4 60.9V14.5" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+    <path d="M0 60.9H171.7" fill="none" stroke="#1F4E86" stroke-width="4"/>
+    <path d="M8.1 60.9L16.2 7.2L39.4 53.6L62.6 7.2L85.8 53.6L109.0 7.2L132.2 53.6L155.4 7.2L163.6 60.9" fill="none" stroke="#8A5A12" stroke-width="6"/>
+    <path d="M8.1 60.9L16.2 7.2L39.4 53.6L62.6 7.2L85.8 53.6L109.0 7.2L132.2 53.6L155.4 7.2L163.6 60.9" fill="none" stroke="#ffb52e" stroke-width="3.4"/>
+  </g>
+  <text data-role="part" x="100" y="102" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+  <text data-role="part" x="300" y="102" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
 </svg>

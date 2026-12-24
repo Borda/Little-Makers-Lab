@@ -1,15 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112" role="img">
-<title>Compare both halves of the sticker at zero, ten and thirty seconds</title>
-
-<circle cx="60" cy="38" r="29" fill="#f1f5e9" stroke="#56734b" stroke-width="3"/>
-<path d="M60 9v58" stroke="#56734b" stroke-width="3"/>
-<text x="60" y="104" font-family="Noto Sans" font-size="24" font-weight="700" text-anchor="middle" fill="#234053">0 s</text>
-
-<circle cx="180" cy="38" r="29" fill="#f1f5e9" stroke="#56734b" stroke-width="3"/>
-<path d="M180 9v58" stroke="#56734b" stroke-width="3"/>
-<text x="180" y="104" font-family="Noto Sans" font-size="24" font-weight="700" text-anchor="middle" fill="#234053">10 s</text>
-
-<circle cx="300" cy="38" r="29" fill="#f1f5e9" stroke="#56734b" stroke-width="3"/>
-<path d="M300 9v58" stroke="#56734b" stroke-width="3"/>
-<text x="300" y="104" font-family="Noto Sans" font-size="24" font-weight="700" text-anchor="middle" fill="#234053">30 s</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 108" stroke-linecap="round" stroke-linejoin="round">
+  <title>The open half takes in light and gives it back in the dark</title>
+  <rect x="0" y="0" width="232" height="108" rx="10" fill="#EFF6F9"/>
+  <rect x="14" y="88" width="204" height="10" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="56" y="79" width="120" height="9" rx="0" fill="#DDE8AE" stroke="#1F6B45" stroke-width="2"/>
+  <rect x="116" y="71" width="100" height="8" rx="0" fill="#5F7D8E" stroke="#153449" stroke-width="2"/>
+  <g transform="translate(100 28)">
+    <path d="M-14 -26H14V-8H-14Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+    <path d="M-14 -8L-22 0V10H22V0L14 -8Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  </g>
+  <path d="M84 44L72 72M80.44 66.64L72 72L70.06 62.19" fill="none" stroke="#C98200" stroke-width="4"/>
+  <path d="M98 44L94 72M100.8 64.63L94 72L89.58 63.03" fill="none" stroke="#C98200" stroke-width="4"/>
+  <path d="M114 44L144 72M141.8 62.24L144 72L134.1 70.5" fill="none" stroke="#C98200" stroke-width="4"/>
+  <rect x="248" y="0" width="232" height="108" rx="10" fill="#6E8796"/>
+  <rect x="262" y="88" width="204" height="10" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="304" y="79" width="120" height="9" rx="0" fill="#DDE8AE" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M464 82L442 22" fill="none" stroke="#153449" stroke-width="8"/>
+  <path d="M464 82L442 22" fill="none" stroke="#A9BCC7" stroke-width="4.8"/>
+  <rect x="305" y="80" width="59" height="7" rx="0" fill="#A8F26B"/>
+  <path d="M318 70L306 34M303.3 43.62L306 34L314 40.04" fill="none" stroke="#F7FFD9" stroke-width="4"/>
+  <path d="M336 70L336 34M330.4 42.25L336 34L341.6 42.25" fill="none" stroke="#F7FFD9" stroke-width="4"/>
+  <path d="M354 70L364 34M356.4 40.44L364 34L367.2 43.46" fill="none" stroke="#F7FFD9" stroke-width="4"/>
 </svg>

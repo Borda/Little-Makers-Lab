@@ -4,7 +4,7 @@ Purpose: Let readers match the smooth board, the support, the lanes and the vill
 Scope: Read centimetres from the isolated geometry record. Each smooth patch represents a starting portion on the
     same surface. It supplies neither a predicted travel distance nor a physical comparison of the liquids.
 Usage: Run make model lava-flows or make render lava-flows from the repository root.
-Outputs: Populate the shared Blender studio with a ramp, spill tray, book, two flowing shapes and two tape marks.
+Outputs: Populate the shared Blender studio with a ramp, spill tray, book, two flowing shapes, two edge tapes and their marks.
 Failure: Reject a mark beyond the board, traces too near the edges, or a ramp that misses either of its bearing surfaces.
 Used by: The worksheet build and the standalone studio preparation workflow.
 """
@@ -57,6 +57,15 @@ def _trace(
     return shape
 
 
+def _house(centre: Vector, transform: Matrix, colour: bpy.types.Material) -> None:
+    """Draw the small village house flat on the tape, its roof pointing up the page."""
+    outline = ((-0.65, -0.7), (0.65, -0.7), (0.65, 0.05), (0, 0.75), (-0.65, 0.05))
+    mesh = bpy.data.meshes.new("Village house")
+    mesh.from_pydata([transform @ (centre + Vector((x, y, 0))) for x, y in outline], [], [tuple(range(5))])
+    mesh.materials.append(colour)
+    bpy.context.collection.objects.link(bpy.data.objects.new("Village house", mesh))
+
+
 def assemble() -> None:
     """Seat the ramp and place both flow lanes and marks in its local plane."""
     d = dimensions()
@@ -77,8 +86,9 @@ def assemble() -> None:
     enamel = material("Ink blue baking pan", (0.05, 0.15, 0.27), (10, 10, 10), 0.015, 0.35)
     cloth = material("Deep teal book cover", (0.03, 0.30, 0.34), (11, 11, 11), 0.03)
     paper = material("Book pages", (0.76, 0.69, 0.57), (0.2, 0.2, 16), 0.03)
-    tape = material("Blue tape", (0.04, 0.29, 0.68), (12, 12, 12), 0.008)
-    village = material("Orange tape", (0.84, 0.35, 0.04), (12, 12, 12), 0.008)
+    tape = material("Yellow paper tape", (0.90, 0.66, 0.22), (12, 12, 12), 0.008)
+    pencil = material("Dark pencil mark", (0.03, 0.05, 0.09), (12, 12, 12), 0.004)
+    village = material("Red house drawing", (0.75, 0.10, 0.05), (12, 12, 12), 0.004)
     honey = material("Amber honey", (0.64, 0.20, 0.012), (1, 1, 1), 0.003, 0.21)
     ketchup = material("Tomato ketchup", (0.59, 0.021, 0.015), (2, 2, 2), 0.025, 0.38)
 
@@ -105,10 +115,16 @@ def assemble() -> None:
 
     start = -length / 2 + d["mark_from_top"]
     mark = start + d["village_from_mark"]
-    for x, colour in ((start, tape), (mark, village)):
-        for y in (-width / 2 + 0.55, width / 2 - 0.55):
-            sticker = box("Position marker", surface_pose @ Vector((x, y, 0.02)), (0.31, 1.0, 0.04), colour, 0.01)
-            sticker.rotation_euler.y = slope
+    tape_width = d["tape_width"]
+    if d["lane_offset"] + 1.6 > width / 2 - tape_width:
+        raise ValueError("The portions must stay clear of the edge tapes")
+    for side in (-1, 1):
+        y = side * (width - tape_width) / 2
+        strip = box("Edge tape", surface_pose @ Vector((0, y, 0.02)), (length, tape_width, 0.04), tape, 0.01)
+        strip.rotation_euler.y = slope
+        line = box("Start line", surface_pose @ Vector((start, y, 0.05)), (0.25, tape_width, 0.03), pencil, 0.005)
+        line.rotation_euler.y = slope
+        _house(Vector((mark, y, 0.06)), surface_pose, village)
 
     # Show equal starting portions in separate lanes before either flow advances.
     offset = d["lane_offset"]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>The channel leans at the balance depth</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="78.5" y="200" width="315" height="6.3" rx="2" fill="#9FD3CC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M88.4 160.4L92.9 200.0L206.3 200.0L210.8 160.4Z" fill="#E4F1F5" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M91.8 182.0L93.8 198.8L205.4 198.8L207.4 182.0Z" fill="#74C3EA"/>
+  <path d="M261.2 160.4L265.7 200.0L379.1 200.0L383.6 160.4Z" fill="#E4F1F5" stroke="#4A6273" stroke-width="2.2"/>
+  <rect x="213.5" y="119" width="45" height="81" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <rect x="248.6" y="119.9" width="9" height="79.2" rx="0" fill="#CF9C60"/>
+  <g transform="translate(236 116.3) rotate(-6)">
+    <g transform="translate(-72 -2.7)">
+      <g data-symbol="supplies/bottle" transform="translate(0 35.9264) scale(1.22616 1.22616)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27 10V15Q27 18 23 21Q18.5 24.5 18.5 30V56Q18.5 61 23.5 61H40.5Q45.5 61 45.5 56V30Q45.5 24.5 41 21Q37 18 37 15V10Z" fill="#D2E6F3" stroke="#4A6273"/>
+<path d="M34.5 13H36.1V15Q36.1 18.5 40.5 21.8Q44.6 25 44.6 30V56Q44.6 60.1 40.5 60.1H23.5Q20.8 60.1 19.8 58H35.5Q40 58 40 53.5V30Q40 25.5 37 22.5Q34.5 19.5 34.5 13Z" fill="#A9C4D6"/>
+<path d="M18.5 32H45.5V47H18.5Z" fill="#5FB4EE" stroke="#1F4E86"/>
+<path d="M40 32.9H44.6V46.1H40Z" fill="#3F8FD0"/>
+<path d="M23 29Q23.2 26 26 24" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<path d="M23 51V54.5" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<rect x="24.5" y="3" width="15" height="8.5" rx="2" fill="#F57D66" stroke="#9C2F22"/>
+<path d="M35.5 3.9H37.5Q38.6 3.9 38.6 5V9.5Q38.6 10.6 37.5 10.6H35.5Z" fill="#D95B46"/>
+</g>
+<!-- end supplies/bottle -->
+      </g>
+    </g>
+    <rect x="-108" y="-20.7" width="216" height="18" rx="1" fill="#F8EDCF" stroke="#8F4A26" stroke-width="2.2"/>
+    <path d="M-106.2 -5.9H106.2" fill="none" stroke="#E3CF9E" stroke-width="3.6"/>
+  </g>
+  <circle cx="236" cy="116.3" r="3.78" fill="#EE7F70" stroke="#9C2F22" stroke-width="1.6"/>
+  <circle cx="236" cy="116.3" r="1.26" fill="#D9A05B"/>
+  <g data-role="dimension">
+    <path d="M52 182L52 200M58 182L46 182M58 200L46 200" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="40" y="168" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
+  </g>
+</svg>

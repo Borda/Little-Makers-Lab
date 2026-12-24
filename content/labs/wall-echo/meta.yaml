@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: wall-echo
 views:
-  preview: { position: [2720, -3100, 2250], target: [2040, 0, 65], scale: 4920, size: [1440, 590] }
-  lab: { position: [2720, -3100, 2250], target: [2040, 0, 65], scale: 4920, size: [1440, 590] }
+  preview: { position: [6400, 600, 800], target: [2500, 155, 0], lens: 51, size: [1440, 760] }
+  lab: { position: [6400, 600, 800], target: [2500, 155, 0], lens: 51, size: [1440, 760] }
 minutes: 25
-age: 4–12
+age: 7–12
+next: thunder-distance
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 / 20 / 40 m
+caption: 10 / 20 / 30 / 40 m
 comparison: drawings/return-paths.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

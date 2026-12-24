@@ -2,6 +2,8 @@
 strip_width: 3
 strip_length: 12
 paper_thickness: 0.012
-strip_spacing: 4.5
+# The straight end the child holds, and the dot measured from that end.
+grip: 2.5
+dot_distance: 2
 curl_angle: 1.65
 tray_size: [24, 15]

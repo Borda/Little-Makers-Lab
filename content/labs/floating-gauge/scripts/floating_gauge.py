@@ -1,15 +1,17 @@
-"""Build the three poses of a tabletop float gauge and measure each assembly.
+"""Build the four poses of a tabletop float gauge and measure each assembly.
 
 Purpose: Give the lab opening an editable scene and verify the clearances and spacing of the marks.
 Scope: Read centimetres and millilitres from out/geometry.json. Use an illustrative draft and a tiny rendering gap
     between the clear vessel and the water. Geometry alone cannot determine how a real cap floats or how accurately
     a child can read the marks.
 Usage: Run make model floating-gauge or make render floating-gauge from the repository root.
-Outputs: Populate the shared studio with the 300 ml assembly and print measured geometry for all three poses.
+Outputs: Populate the shared studio with the 100 ml assembly, one mark and a jug holding the next pour.
+    Print measured geometry for all four poses.
 Failure: Raise ValueError before export when the water, cap or marks fail the fit and volume checks.
 Used by: tools/studio.py during local geometry checks and illustrated builds.
 """
 
+from itertools import pairwise
 from math import cos, hypot, isclose, pi, sin, tau
 
 import bmesh
@@ -87,8 +89,44 @@ def _measure(container, fill, cap, mark, volume, radius):
     return mark_height
 
 
+def _jug(place, radius, height, volume, clear, water, ink):
+    """Stand a clear jug with the next pour on the table and draw its measuring line."""
+    x, y, z = place
+    wall = 0.15
+    inside = radius - wall
+    level = z + wall + volume / (pi * inside**2)
+    if level > z + height - 1:
+        raise ValueError("The jug must hold one pour below its rim")
+    _vessel(
+        "Clear measuring jug",
+        [
+            (radius, z, x, y),
+            (radius, z + height, x, y),
+            (inside, z + height, x, y),
+            (inside, z + wall, x, y),
+        ],
+        clear,
+    )
+    _vessel("Next pour", [(inside - 0.002, z + wall, x, y), (inside - 0.002, level, x, y)], water)
+    for step in range(1, 6):
+        mark = z + wall + (level - z - wall) * step / 4
+        line = _strip("Jug line", radius + 0.015, 1.9 if step == 4 else 0.9, mark - 0.04, mark + 0.04, ink)
+        line.location = (x, y, 0)
+    # A handle on the right makes the vessel read as a jug.
+    handle = [(radius - 0.05, 6.3), (radius + 1.2, 6.3), (radius + 1.7, 5.8), (radius + 1.7, 3.2), (radius + 1.2, 2.7)]
+    handle.append((radius - 0.05, 2.7))
+    curve = bpy.data.curves.new("Jug handle", "CURVE")
+    curve.dimensions, curve.bevel_depth, curve.bevel_resolution = "3D", 0.22, 6
+    line = curve.splines.new("POLY")
+    line.points.add(len(handle) - 1)
+    for point, (across, up) in zip(line.points, handle, strict=True):
+        point.co = (x + across, y, z + up, 1)
+    curve.materials.append(clear)
+    bpy.context.collection.objects.link(bpy.data.objects.new("Jug handle", curve))
+
+
 def assemble() -> None:
-    """Check all three measured levels and keep the full gauge in the studio scene."""
+    """Check all four measured levels and keep the first one in the studio scene, so the picture hides the result."""
     d = dimensions()
     radius, height, wall = d["container_radius"], d["container_height"], d["wall"]
     cap_radius, cap_height, cap_wall = d["cap_radius"], d["cap_height"], d["cap_wall"]
@@ -96,6 +134,10 @@ def assemble() -> None:
     x, y = d["cap_offset"]
     clear = material("Clear reusable plastic", (0.90, 0.97, 0.99), (1, 1, 1), 0, 0.09)
     clear_wall(clear)
+    # Weaken the mirror image of the cap on the rear wall, which reads as a second cap.
+    for node in clear.node_tree.nodes:
+        if node.type == "MATH" and node.operation == "MAXIMUM":
+            node.inputs[1].default_value = 0.74
     water = material("Water", (0.60, 0.85, 0.92), (1, 1, 1), 0, 0.06)
     liquid(water)
     orange = material("Tangerine cap", (0.97, 0.24, 0.015), (20, 20, 1.0), 0.025, 0.34)
@@ -155,13 +197,14 @@ def assemble() -> None:
         )
         mark = _strip(f"Mark for {volume} ml", outer + 0.025, 0.68, rim - 0.045, rim + 0.045, ink)
         marks.append(_measure(container, fill, cap, mark, volume, radius))
-        if volume != volumes[-1]:
-            bpy.data.objects.remove(fill, do_unlink=True)
-            bpy.data.objects.remove(cap, do_unlink=True)
-    first, middle, high = marks
-    if not first < middle < high or not isclose(middle - first, high - middle, abs_tol=0.00001):
-        raise ValueError("The three marks must ascend with equal spacing")
-    print(f"Mark spacing: {middle - first:.3f} cm; vessel headroom above top mark: {height - high:.3f} cm")
+        if volume != volumes[0]:
+            for part in (fill, cap, mark):
+                bpy.data.objects.remove(part, do_unlink=True)
+    gaps = [b - a for a, b in pairwise(marks)]
+    if gaps[0] <= 0 or not all(isclose(gap, gaps[0], abs_tol=0.00001) for gap in gaps):
+        raise ValueError("The marks must ascend with equal spacing")
+    print(f"Mark spacing: {gaps[0]:.3f} cm; vessel headroom above top mark: {height - marks[-1]:.3f} cm")
+    _jug((-13.6, -0.6, -0.36), d["jug_radius"], d["jug_height"], volumes[0], clear, water, ink)
 
     tray = material("Slate teal molded plastic tray", (0.12, 0.42, 0.44), (6, 6, 6), 0, 0.27)
     table = material("Pale limestone", (0.74, 0.73, 0.66), (3, 3, 3), 0.014)

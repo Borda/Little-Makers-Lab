@@ -1,29 +1,28 @@
 title: Oblak na chladné pokličce
-question: 🔮 Odhadni – Jak velké kapky budou pod pokličkou bez ledu a s ledem?
+question: 🔮 Odhadni – Jak velké kapky najdeš pod pokličkou bez ledu a s ledem?
 materials:
   - item: 🧊 6 kostek ledu v sáčku
   - item: 💧 Vlažná voda z kohoutku
     detail: 3 cm v misce
-  - item: 🧾 Papírová utěrka
+  - item: 🧾 3 papírové utěrky, ✏️ tužka
 tools:
-  - item: 🥣 Průhledná miska
-    detail: Ø 20 cm
-  - item: 🍲 Skleněná poklička
-    detail: Ø 24 cm
-  - item: 🍽️ Tác a 🕒 minutka
+  - item: 🥣 Průhledná miska Ø 20 cm
+  - item: 🍲 Skleněná poklička Ø 24 cm
+  - item: 🍽️ Tác, 📏 pravítko, 🕒 minutka
 steps:
-  - 🧊 Dej led do sáčku a zavři ho. Misku dej na 🍽️ tác. 🧑 Dospělý nalije 💧 vlažnou vodu z kohoutku 3 cm vysoko.
-  - 🧑 Dospělý přikryje misku 🍲 pokličkou. ⏳ Za 3 minuty ji zvedne. Jako kreslíř kapek vyber zespodu nejpodobnější obrázek 1–3. Zapiš číslo.
-  - 🧑 Dospělý pokličku 🧾 osuší a vrátí. Polož na ni led. ⏳ Za 3 minuty led sundej. 🧑 Dospělý pokličku zvedne. Podívej se a zapiš číslo.
-  - 🧑 Dospělý pokličku osuší a položí vedle misky. ⏳ Za 10 minut zopakuj krok 2. Vyšel ti tip?
+  - 🧊 Zavři led do sáčku. Dej misku na 🍽️ tác. 🧑 Dospělý nalije 💧 vlažnou vodu 3 cm vysoko. ✏️ Do každého řádku tipni obrázek 1–3 pod 💡.
+  - Přikryj misku suchou 🍲 pokličkou. ⏳ Po 3 minutách ji zvedni rovně nad misku. Podívej se zespodu a zapiš číslo podobného obrázku.
+  - 🧾 Osuš pokličku, vrať ji a dej na ni led. ⏳ Po 3 min dej led na tác, zvedni pokličku a zapiš číslo.
+  - 🧾 Osuš pokličku a polož ji na utěrku vedle misky. ⏳ Po 10 minutách zopakuj krok 2. Vyšel ti tip?
 rows: [Poklička, Můj tip, Obrázek 1–3]
 variants: [Bez ledu, S ledem, Bez ledu znovu]
-reason: Z vlažné vody stoupá neviditelná vodní pára. Studenější poklička srazí víc páry v kapičky a ty se slévají ve větší. Mrak nemá pokličku, kapičky v něm vznikají vysoko na prachu. Tak se orosí i ledová limonáda.
-help: Buďte u toho. Nalijte jen vlažnou vodu z kohoutku, nikdy z konvice. Rozlité hned utřete. Praskne-li miska nebo teče voda na zem, přestaňte.
+reason: Z vlažné vody stoupá neviditelná pára a sráží se v kapky. Ze studeného skla se vypařují pomaleji, proto víc rostou a slévají se. Tak se orosí i ledová limonáda. Mrak má místo pokličky zrnka prachu.
+help: Buďte u stolu, pomozte s pokličkou. Lijte jen vlažnou vodu z kohoutku, nikdy z konvice. Rozlité hned utřete. Praskne-li sklo či teče voda na zem, skončete.
 challenges:
-  - Najdi obrázek kapek od své misky.
-  - Liší se obě čísla bez ledu?
-  - Tipni největší rozdíl. Porovnej tři zapsaná čísla po 3 min.
+  child: O kolik se liší číslo s ledem od každého čísla bez ledu?
+  teen: Tipni obrázek. Osuš pokličku, nech ji na misce 6 minut bez ledu a ověř tip.
+easier: Mladší dítě položí led na pokličku a ukáže na podobný obrázek.
+next: Kapky už máš. Jak udělat oblak v lahvi?
 how: 🛠️ Připrav misku a led
 why: 💡 Pochop, odkud jsou kapky
 test: 🧪 Vyzkoušej led na pokličce

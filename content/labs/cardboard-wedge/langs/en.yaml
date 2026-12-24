@@ -1,29 +1,61 @@
 title: Wedge under a book
-question: 🔮 Predict – How high will the book edge rise as you push the wedge in?
+question: 🔮 Predict – Push the wedge in twice as far. How much higher is the book?
 materials:
-  - item: 📦 Thin card 18 × 14 cm
+  - item: 📦 Thin card 18 × 14 cm
     alternative: cereal box
-  - item: 🟨 Tape 14 cm
+  - item: 🟨 Tape 14 cm
 tools:
   - item: 📚 A small, light book
-    detail: under 14 cm wide
+    detail: under 14 cm wide
   - item: ✂️ Scissors for an adult
   - item: 📏 Ruler (mm) and ✏️ pencil
 steps:
-  - 🧑 Mark the card. An adult cuts it out. Mark 8 and 10 cm on the long side. ↪️ Fold at the marks. Tape the loose edges.
-  - Mark 2, 4, 6 cm on the slope from the tip. Guess rises in mm.
-  - "Pick an edge. Slide the tip under its centre to the first mark. Keep the far edge down."
-  - ✅ Record the vertical gap at the wedge in mm. Try the other marks.
+  - 🧑 An adult cuts the card. Draw lines 8 and 10 cm from a short edge. ↪️ Fold there. Tape the loose edges to a tip.
+  - Draw lines across the slope 2, 4 and 6 cm from the tip. Note your guesses in mm.
+  - Hold the far book edge down. With the other hand push the wedge to the first line. Keep fingers out of the gap.
+  - ✅ Measure the gap between table and book in mm. Note it. Try the other lines.
 rows: [Depth, Guess (mm), Rise (mm)]
 variants: [2 cm, 4 cm, 6 cm]
-reason: The deeper the wedge goes, the taller the part under the book. So the edge rises. A wedge also steadies a wobbly table.
-help: Cut the card. Keep fingers out of the gap. Stop if the book slips or the wedge buckles.
+reason: The wedge gets taller from tip to heel. Farther in, a taller part is under the book, so its edge rises. Was your guess right? A doorstop is a wedge too. Find one?
+help: Cut the card. Use a level table. Keep fingers out of the gap. Stop if the book slips or the wedge sags.
 challenges:
-  - "Which mark opens the widest gap?"
-  - "Compare the largest and smallest gaps in mm."
-  - "Use 4 and 6 cm to predict 5 cm. Measure at the same edge."
+  child: Lift the book edge exactly 8 mm. How deep is the wedge now?
+  teen: Use the rises at 4 and 6 cm to predict 5 cm. Add a line and check.
+easier: A younger helper pushes the wedge. You call “stop!” at each line.
+next: The wedge slid under a book. Now a car climbs.
 how: 🛠️ Fold, then slide in
 why: 💡 Why it rises
 test: 🧪 Compare heights
 improve: 🚀 Try another depth
 gap: Depth shown
+construction:
+  - [
+      "Draw two lines",
+      "🧑 An adult cuts an 18 × 14 cm rectangle from a flat side of the box. Lay it with a long side towards you. Measure 8 and 10 cm from the left edge, at the top and at the bottom. Join the marks along the ruler. Between the lines is a narrow strip of 2 cm.",
+    ]
+  - [
+      "Fold both panels",
+      "Lay the ruler along the first line. Fold the large panel up along it. Fold the other one in the same way. Do the two edges meet at the top?",
+    ]
+  - [
+      "Tape the tip",
+      "Lay the wedge on one large panel. Line up the loose edges exactly. Tape them together across the full width. The narrow strip at the back is the heel of the wedge.",
+    ]
+  - [
+      "Mark the depth",
+      "Turn the tip of the wedge to the left. Put the zero of the ruler at the tip. Mark 2, 4 and 6 cm on the slope. Draw a line across the full width at each mark.",
+    ]
+  - [
+      "Slide the wedge in",
+      "Lay the closed book on a level table. Point the tip of the wedge at the middle of its shorter edge. Press the far edge of the book to the table. Push the heel of the wedge with your other hand. Stop when the book edge is on the first line. Keep fingers out of the gap.",
+    ]
+  - [
+      "Measure the gap",
+      "Stand the ruler on the table beside the book edge. Look from table height. How many mm is it from the table to the bottom of the book? 💡 Does the zero not start at the end of the ruler? Stand a strip of card by the book, mark the height on it and measure the strip lying flat.",
+    ]
+checks:
+  - ["The book slides away", "Press its far edge harder to the table. Push the wedge slowly and straight."]
+  - [
+      "The wedge sags under the book",
+      "Stop pushing. Straighten the wedge, take a lighter book and measure all three lines again.",
+    ]

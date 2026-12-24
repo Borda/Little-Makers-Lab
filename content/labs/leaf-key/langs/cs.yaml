@@ -1,24 +1,27 @@
 title: Určovací klíč listů
-question: 🔮 Odhadni – Kolik listů bez jména poznáš?
+question: 🔮 Odhadni – Kolik ze tří bylinek poznáš jen podle listu?
 materials:
   - item: 🪴 Rozmarýn, máta klasnatá a bazalka
-    detail: po 2 listech, máta v květináči
-  - item: 📄 3 papírové kartičky
+    detail: po 2 listech
+  - item: 📄 8 papírových kartiček
+    detail: 7 × 5 cm
 tools:
   - item: ✏️ Tužka
+  - item: 📏 Pravítko
 steps:
-  - 🧑 Na kartičky 1–3 dej rozmarýn, mátu a bazalku. Připiš jména.
-  - Řiď se obrázkem. Jehlicovitý list patří k 1, vrásčitý se zoubky k 2, hladký a lesklý k 3.
-  - 🧑 Nech si podat další tři listy bez jmen. Použij klíč a zapiš tipy. Vyber první případ.
-  - ✅ Nech si prozradit jména. Porovnej je s tipy.
-rows: [Vzorek, Můj tip, Jméno]
-variants: [První list, Druhý list, Třetí list]
-reason: Klíč se ptá na znaky, které vidíš, a každá odpověď listy rozdělí. Okraj listu pomáhá rozeznat rostliny.
-help: Vyberte čisté nepoškozené listy známých kuchyňských bylinek. Při pokusu listy neochutnávejte.
+  - 🧑 Nech si pojmenovat listy. Na kartičky napiš 1 rozmarýn, 2 máta, 3 bazalka a listy na ně polož.
+  - Na další nakresli A s jehlou a B se zoubky. Dolů dej fajfku (ano), vpravo křížek (ne). Slož klíč jako nahoře.
+  - Vyber si neznámý list. Je úzký jako jehla? Ano vede z A dolů, ne doprava na B. Má zoubky? Jdi dál stejně. Zapiš tip a list vrať na jeho kartičku.
+  - ✅ Urči další dva listy. Ve stejném pořadí je pak sundej, otoč kartičky a opiš jména.
+rows: [Neznámý list, Můj tip, Jméno]
+variants: [První, Druhý, Třetí]
+reason: Otázka A oddělí rozmarýn, B zubatou mátu od bazalky, proto každý list skončí u jednoho jména. Kolik tipů vyšlo? Tak uhádneš i zvíře, na které někdo myslí.
+help: Na 3 kartičky napište jména, otočte je, dejte na ně správné listy a zamíchejte. Jen čisté známé kuchyňské bylinky, bazalku hladkou. Neochutnávejte.
 challenges:
-  - Ukaž znak jako důkaz.
-  - Kolik jmen z klíče se shodlo se jmény vzorků?
-  - Otoč svůj list. Tipni číslo a ověř klíčem.
+  child: Změř tři neznámé listy. O kolik mm se liší nejdelší a nejkratší?
+  teen: Ať se otázka A ptá na délku. Tipni, kolik listů klíč určí. Ověř to.
+easier: Přilož neznámý list k listům na kartičkách. Ke kterému patří?
+next: Kolik let prozradí pařez? Spočítej jeho letokruhy.
 how: 🛠️ Sestav klíč
 why: 💡 Pochop klíč
 test: 🧪 Poznej další listy

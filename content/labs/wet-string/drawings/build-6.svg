@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" stroke-linecap="round" stroke-linejoin="round">
+  <title>Read the water depth from the side</title>
+  <path d="M20 180H380" fill="none" stroke="#9C2F22" stroke-width="5"/>
+  <g transform="translate(150.0 172.0) rotate(0)">
+    <path d="M-55.8 -120.0L-44.2 0A44.2 8.8 0 0 0 44.2 0L55.8 -120.0Z" fill="#E4F1F7"/>
+    <path d="M55.8 -120.0L44.2 0A44.2 8.8 0 0 1 19.9 7.8L40.2 -120.0Z" fill="#C6DBE7"/>
+    <path d="M-42.2 -18.0L-40.9 -3.8A40.9 8.2 0 0 0 40.9 -3.8L42.2 -18.0Z" fill="#5FB4EE"/>
+    <g transform="translate(0.0 -18.0) rotate(0)"><ellipse cx="0" cy="0" rx="42.23" ry="8.447" fill="#A9D8F7" stroke="#1F4E86" stroke-width="1.2"/></g>
+    <ellipse cx="0" cy="-120" rx="55.8" ry="11.16" fill="#F7FBFD" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M-55.8 -120.0L-44.2 0A44.2 8.8 0 0 0 44.2 0L55.8 -120.0" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M-41.3 -93.6L-36.3 -48.0" fill="none" stroke="#FFFFFF" stroke-width="3.12"/>
+  </g>
+  <g transform="translate(212.0 177.0) rotate(-90)"><rect x="0" y="0" width="135" height="33" rx="2" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/><path d="M0.0 0V15.0M15.0 0V9.0M30.0 0V9.0M45.0 0V9.0M60.0 0V9.0M75.0 0V15.0M90.0 0V9.0M105.0 0V9.0M120.0 0V9.0M135.0 0V9.0" fill="none" stroke="#1F4E86" stroke-width="1.2"/></g>
+  <path d="M262.0 154.0H282.0" fill="none"/>
+  <g data-symbol="sections/observe" transform="translate(330 152) scale(1.1 1.1)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
+  <path d="M296 154L258 154M265.4 159.1L258 154L265.4 148.9" fill="none" stroke="#066E69" stroke-width="4"/>
+</svg>

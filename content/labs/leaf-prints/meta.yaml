@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: leaf-prints
 views:
-  preview: { position: [8, -16, 45], target: [0, 0, 0], scale: 28, size: [1440, 880] }
-  lab: { position: [0, -9, 45], target: [0, 0, 0], scale: 23, size: [1440, 760] }
-minutes: 20
-age: 6–12
+  preview: { position: [8, -16, 45], target: [4.4, 0, 0], scale: 35, size: [1440, 880] }
+  lab: { position: [4.4, -9, 45], target: [4.4, 0, 0], scale: 34, size: [1440, 760] }
+minutes: 25
+age: 4–12
+next: cabbage-veins
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: ""
 comparison: drawings/veins.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,48 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <title>Lines from the centre carry each hour mark to the inner circle</title>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <ellipse cx="200" cy="108" rx="80" ry="80" fill="#FFF7E6" stroke="#BC3B25" stroke-width="3"/>
-    <ellipse cx="200" cy="108" rx="66.7" ry="66.7" fill="#E9F2F5" stroke="#1C62A4" stroke-width="3"/>
-    <path d="M200 108L200 26" fill="none" stroke="#697C89" stroke-width="2"/>
-    <ellipse cx="200" cy="28" rx="4" ry="4" fill="#153449" stroke="none" stroke-width="0"/>
-    <text x="200" y="19" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#697C89">12</text>
-    <path d="M200 108L271 67" fill="none" stroke="#697C89" stroke-width="2"/>
-    <ellipse cx="269.3" cy="68" rx="4" ry="4" fill="#153449" stroke="none" stroke-width="0"/>
-    <text x="282.3" y="66.5" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#697C89">2</text>
-    <path d="M200 108L271 149" fill="none" stroke="#697C89" stroke-width="2"/>
-    <ellipse cx="269.3" cy="148" rx="4" ry="4" fill="#153449" stroke="none" stroke-width="0"/>
-    <text x="282.3" y="161.5" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#697C89">4</text>
-    <path d="M200 108L200 190" fill="none" stroke="#697C89" stroke-width="2"/>
-    <ellipse cx="200" cy="188" rx="4" ry="4" fill="#153449" stroke="none" stroke-width="0"/>
-    <text x="200" y="209" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#697C89">6</text>
-    <path d="M200 108L129 149" fill="none" stroke="#697C89" stroke-width="2"/>
-    <ellipse cx="130.7" cy="148" rx="4" ry="4" fill="#153449" stroke="none" stroke-width="0"/>
-    <text x="117.7" y="161.5" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#697C89">8</text>
-    <path d="M200 108L129 67" fill="none" stroke="#697C89" stroke-width="2"/>
-    <ellipse cx="130.7" cy="68" rx="4" ry="4" fill="#153449" stroke="none" stroke-width="0"/>
-    <text x="117.7" y="66.5" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#697C89">10</text>
-    <path d="M200 108L159 37" fill="none" stroke="#697C89" stroke-width="2"/>
-    <ellipse cx="160" cy="38.7" rx="4" ry="4" fill="#153449" stroke="none" stroke-width="0"/>
-    <text x="152.5" y="31.7" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#697C89">11</text>
-    <path d="M200 108L241 37" fill="none" stroke="#697C89" stroke-width="2"/>
-    <ellipse cx="240" cy="38.7" rx="4" ry="4" fill="#153449" stroke="none" stroke-width="0"/>
-    <text x="247.5" y="31.7" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#697C89">1</text>
-    <ellipse cx="200" cy="56.3" rx="10" ry="10" fill="#E9F2F5" stroke="none" stroke-width="0"/>
-    <text x="200" y="62.3" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#1C62A4">12</text>
-    <ellipse cx="244.8" cy="82.1" rx="10" ry="10" fill="#E9F2F5" stroke="none" stroke-width="0"/>
-    <text x="244.8" y="88.1" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#1C62A4">2</text>
-    <ellipse cx="244.8" cy="133.8" rx="10" ry="10" fill="#E9F2F5" stroke="none" stroke-width="0"/>
-    <text x="244.8" y="139.8" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#1C62A4">4</text>
-    <ellipse cx="200" cy="159.7" rx="10" ry="10" fill="#E9F2F5" stroke="none" stroke-width="0"/>
-    <text x="200" y="165.7" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#1C62A4">6</text>
-    <ellipse cx="155.2" cy="133.9" rx="10" ry="10" fill="#E9F2F5" stroke="none" stroke-width="0"/>
-    <text x="155.2" y="139.9" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#1C62A4">8</text>
-    <ellipse cx="155.2" cy="82.1" rx="10" ry="10" fill="#E9F2F5" stroke="none" stroke-width="0"/>
-    <text x="155.2" y="88.1" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#1C62A4">10</text>
-    <ellipse cx="174.1" cy="63.2" rx="10" ry="10" fill="#E9F2F5" stroke="none" stroke-width="0"/>
-    <text x="174.1" y="69.2" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#1C62A4">11</text>
-    <ellipse cx="225.8" cy="63.2" rx="10" ry="10" fill="#E9F2F5" stroke="none" stroke-width="0"/>
-    <text x="225.8" y="69.2" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#1C62A4">1</text>
-    <ellipse cx="200" cy="108" rx="5" ry="5" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Sizes of the sheet drawn without a printer</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="105.65" y="10" width="140.7" height="198.99" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M119.7 54.9H232.3" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M121.1 54.9H127.8M122.7 52.0L126.1 57.8M126.1 52.0L122.7 57.8" fill="none" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M141.2 54.9H147.9M142.8 52.0L146.2 57.8M146.2 52.0L142.8 57.8" fill="none" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M204.1 54.9H210.8M205.8 52.0L209.2 57.8M209.2 52.0L205.8 57.8" fill="none" stroke="#8A5A12" stroke-width="1.6"/>
+  <path d="M224.2 54.9H230.9M225.9 52.0L229.3 57.8M229.3 52.0L225.9 57.8" fill="none" stroke="#8A5A12" stroke-width="1.6"/>
+  <ellipse cx="176" cy="148.69" rx="33.5" ry="33.5" fill="none" stroke="#1C62A4" stroke-width="2"/>
+  <ellipse cx="176" cy="148.69" rx="40.2" ry="40.2" fill="none" stroke="#BC3B25" stroke-width="2"/>
+  <circle cx="176" cy="148.69" r="3.35" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M99.6 148.7L105.0 148.7M109.0 148.7L114.4 148.7M118.4 148.7L123.9 148.7M127.9 148.7L133.3 148.7M137.3 148.7L142.7 148.7M146.7 148.7L152.1 148.7M156.2 148.7L161.6 148.7M165.6 148.7L171.0 148.7" fill="none" stroke="#4A6273" stroke-width="1.5" stroke-linecap="butt"/>
+  <g data-role="dimension">
+    <path d="M94 54.89L94 148.7M100 54.89L88 54.89M100 148.7L88 148.7" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="44" y="111.79" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">14 cm</text>
   </g>
+  <g data-role="dimension">
+    <path d="M94 148.7L94 209M100 148.7L88 148.7M100 209L88 209" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="48" y="190" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">9 cm</text>
+  </g>
+  <path d="M176.0 104.7L293 28M176.0 192.7L293 192" fill="none" stroke="#1C62A4" stroke-width="1.5"/>
+  <circle cx="176" cy="148.69" r="44" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+  <circle cx="176" cy="148.69" r="44" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
+  <circle cx="308" cy="110" r="90" fill="#FFFFFF"/>
+  <circle cx="308" cy="110" r="84" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <circle cx="308" cy="110" r="70" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M308 110L238 110M308 116L308 104M238 116L238 104" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="276" y="100" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M308 110L392 110M308 104L308 116M392 104L392 116" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="342" y="137" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">6 cm</text>
+  </g>
+  <circle cx="308" cy="110" r="5" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
 </svg>

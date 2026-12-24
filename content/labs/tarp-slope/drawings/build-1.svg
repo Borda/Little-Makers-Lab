@@ -1,9 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M57 21h286v182h-286Z" fill="#32948e" stroke="#18394d" stroke-width="3"/>
-<path d="M70 34h260v156h-260Z" fill="#efc084" stroke="#18394d" stroke-width="3"/>
-<text x="200" y="111" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#18394d">20 × 12 cm</text>
-<text x="200" y="147" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" fill="#18394d">1 cm</text>
-<g transform="translate(200 194) rotate(90)"><path d="M-42 0H0L-12 -9M0 0L-12 9" fill="none" stroke="white" stroke-width="10"/>
-<path d="M-42 0H0L-12 -9M0 0L-12 9" fill="none" stroke="#176bb2" stroke-width="5"/>
-</g>
+  <title>Card in the middle of the cover</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="80" y="30" width="240" height="160" rx="0" fill="#C9E8E2" stroke="#0B5A55" stroke-width="2.5"/>
+  <rect x="100" y="50" width="200" height="120" rx="0" fill="#EFC188" stroke="#8F4A26" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M100 154L300 154M100 148L100 160M300 148L300 160" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="180" y="145" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">20 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M270 50L270 170M276 50L264 50M276 170L264 170" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="262" y="100" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">12 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M80 78L100 78M80 72L80 84M100 72L100 84" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="72" y="88" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
+  </g>
 </svg>

@@ -1,12 +1,11 @@
 # Centimetres. Leg positions are measured from the centre of the seat.
 seat_side: 10
-floor_side: 16
 card_thickness: 0.3
 foot_side: 2
 corner_offset: 3
-shim_side: 3
+shim_side: 4
 shim_layers: 2
-# Optional toilet-roll stool on the same floor. Four whole rolls from one pack are the legs.
+# Optional toilet-roll stool on the same table. Four whole rolls from one pack are the legs.
 roll_length: 10
 roll_diameters: [4, 5]
 roll_seat_side: 14

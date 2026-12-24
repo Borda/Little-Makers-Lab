@@ -1,14 +1,16 @@
 # Centimetres. Draft is an illustrative setting for checking clearances.
-foam_blank: [17, 10, 3]
+foam_blank: [17, 8, 3]
 hull: [14, 8, 3]
 bow_cut: 3
 cabin: [4, 3, 3]
-shelf_rail: [7, 2, 3]
+# Base diameter and height of the upturned cup under the dry boat.
+stand: [5, 9]
 blade: [3, 0.06, 2]
 blade_gap: 0.3
-shaft: [0.3, 6]
-shaft_from_stern: 1
-shaft_above_deck: 1
+shaft: [0.3, 7]
+shaft_from_stern: 2
+shaft_above_deck: 1.7
+flag: [2, 1]
 basin: [60, 30, 8]
 water_depth: 4
 draft: 0.25

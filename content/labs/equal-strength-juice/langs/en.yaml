@@ -1,31 +1,34 @@
 title: Equally sweet juice
 question: 🔮 Predict – Which two mixes will be equally sweet and the same colour?
 materials:
-  - item: 🍼 Fruit syrup
-    detail: 5 spoons, strong colour
+  - item: 💧 Fruit syrup
+    detail: 200 ml, strong colour
   - item: 💧 Drinking water
-    detail: 20 spoons
-  - item: 📄 1 white A4 sheet
+    detail: 500 ml
+  - item: 📄 1 white A4 card sheet
     alternative: white paper
 tools:
   - item: 🥛 3 identical clear glasses
     detail: 2 dl, Ø 6 cm
-  - item: 🥄 2 large, 3 small spoons
+  - item: 🥣 2 bowls
+    detail: for water and for syrup
+  - item: 🥄 2 tablespoons, 3 teaspoons
     detail: large 15 ml
-  - item: ✏️ Pencil
+  - item: ✏️ Pencil and ruler
 steps:
-  - 📄 Fold the sheet into a tent. ✏️ Write 1 + 4, 2 + 8 and 2 + 4 on it. 🥛 Stand three glasses in front of it.
-  - 💧 Pour 4, 8 and 4 spoons of water into the glasses. 🧑 An adult fills a spoon with syrup. Add 1, 2 and 2 spoons.
-  - Name the drinks after their colours. 🥄 Stir each glass with its own teaspoon. Look from the side. Which two are the same colour?
-  - Taste a little from each teaspoon. Write the strength 1 to 3, 1 is weakest. Was your guess right?
-rows: [Mix, My guess, Strength (1–3)]
-variants: ["1 + 4", "2 + 8", "2 + 4"]
-reason: In 1 + 4 and 2 + 8 each spoon of syrup gets 4 spoons of water, so it thins the same way. In 2 + 4 each spoon gets less water, so the mix is stronger. You thin squash the same way.
-help: Help with the syrup; wipe up spills at once. Use clean glasses and spoons. Check syrup allergens.
+  - 📄 Fold the sheet. ✏️ Below the fold write 1 + 4, 2 + 8 and 2 + 4 (syrup + water). Stand it up as a tent. Put a glass under each label.
+  - 💧 Pour in 4, 8 and 4 spoons of water. In the table, cross the two mixes you guess will match.
+  - 🧑 An adult pours syrup into a bowl. Add 1, 2 and 2 spoons of syrup to the glasses.
+  - 🥄 Stir from the bottom, each with its own teaspoon. Look from the side. Then taste from each spoon. Cross the two that match. Were you right?
+rows: [Mix, My guess, Same]
+variants: ["1 + 4", "2 + 8", "2 + 4"]
+reason: In 1 + 4 and 2 + 8 each spoon of syrup gets 4 spoons of water. It thins equally, so colour and taste match. In 2 + 4 it gets only 2, so the juice is stronger. Iced tea weakens as its ice melts.
+help: Check for a syrup allergy. Provide clean dishes. Wipe up spills at once.
 challenges:
-  - Point to two glasses that look like twins.
-  - How many times more water than syrup in each mix?
-  - Guess the new colour. 🧑 Add 4 spoons of water to 2 + 4. Stir and compare from the side.
+  child: Put 1 + 4 beside 2 + 8. How many mm apart are the levels?
+  teen: Guess the colour of 2 + 4 with 4 more spoons of water. Add, stir, look.
+easier: A younger friend points to two glasses that look like twins.
+next: Twice as much, still the same? Try pizza pieces!
 how: 🛠️ Prepare the mixes
 why: 💡 Understand thinning
 test: 🧪 Test three mixes
@@ -33,18 +36,18 @@ improve: 🚀 Improve the test
 gap: One spoon
 construction:
   - [
-      "Paper tent",
-      "Fold the sheet in half and open it like a little roof. Stand it on the table. Write 1 + 4, 2 + 8 and 2 + 4 at the top, one over each glass. Does the tent stand firmly?",
+      "Fold",
+      "Lay the sheet upright. Fold the top half down, edge to edge. Run a finger along the fold, there and back.",
     ]
   - [
-      "Water in the glasses",
-      "Stand the glasses in front of the tent, each under one label. Pour in water with a spoon: 4, 8 and 4 spoons. Count aloud. Hold the spoon level.",
+      "Three recipes",
+      "Keep the fold at the top. Just below it write 1 + 4, 2 + 8 and 2 + 4 side by side. The first number is spoons of syrup, the second is spoons of water. Open the paper and stand it up as a tent.",
+    ]
+  - [
+      "Water by the spoon",
+      "Pour the water into a bowl. Stand a glass under each label. Scoop a full spoon, hold it level and empty it into the glass. Count aloud: 4, 8 and 4 spoons.",
     ]
   - [
       "Syrup by the spoon",
-      "🧑 An adult fills a spoon with syrup to the brim. You pour it into a glass. Add 1, 2 and 2 spoons. Is every spoon full to the brim? Do the counts match the labels?",
-    ]
-  - [
-      "Stir and look",
-      "Stir each glass with its own teaspoon until the streaks vanish. Leave the teaspoons in the glasses. Look from the side at the white tent. Which two glasses have the same colour?",
+      "🧑 An adult pours syrup into the other bowl. Take a clean spoon. Add 1, 2 and 2 spoons of syrup, each full to the brim. Spoon not full? Scoop again. Do the counts match the labels?",
     ]

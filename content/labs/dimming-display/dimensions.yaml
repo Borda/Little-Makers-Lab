@@ -1,12 +1,15 @@
 # Nominal demonstration sizes in centimetres.
-card_width: 20
-card_length: 15
+sheet_width: 29.7
+sheet_length: 21
+mark_offset: 6
 calculator_width: 6
 calculator_length: 10
 calculator_height: 1
 display_width: 3.2
 display_depth: 1.5
+# The number sits this far above the middle of the calculator.
+display_offset: 3
 lens_width: 5.2
 lens_depth: 3.8
-lens_height: 5
+lens_gap: 2
 lens_spacing: 6.4

@@ -1,54 +1,72 @@
 title: Otočný jeřáb
 craft_link: Věž
 craft_title: Jeřáb s věží z ruličky
-craft_hint: Dospělý stříhá karton, propíchne víčko z PET lahve, volně připne rameno a víčko přilepí tavnou pistolí. Pozor na horkou trysku! ⏳ 5 minut nesahej. Počkej na vychladnutí. Prsty mimo dráhu ramene! V krocích 3–4 měř 4, 8 a 12 cm od hrany podstavce 12 × 12 cm.
-question: 🔮 Odhadni – Ze které značky se kostka spustí přímo do krabičky?
+craft_hint: Nemáš krabici? Postav věž z ruličky a pásky. Dospělý vystřihne z kartonu čtverec i podstavec, propíchne víčko z PET lahve a volně k němu připne rameno. Udělej kříž na obou stranách čtverce. Značky měř od hrany podstavce. Prsty drž mimo dráhu ramene.
+question: 🔮 Odhadni – Na které značce přistane kostka přímo v krabičce?
 materials:
-  - item: 📦 Kartonová věž
-    detail: krabice 12 × 12 × 12 cm
+  - item: 📦 Krabice s víkem
+    detail: 12 × 12 × 12 cm
   - item: 📦 Karton
-    detail: 22 × 4 cm, tenký 3 × 8 cm
-  - item: 📎 1 rozevírací spojka
-  - item: 🧶 Provázek a páska
+    detail: tuhý 22 × 4 cm, tenký 3 × 8 cm
+  - item: 🔩 1 rozevírací nýtek
+  - item: 🧶 Provázek a 🟨 páska
     detail: 20 cm provázku
 tools:
-  - item: 🧽 Pěnová kostka
+  - item: 🧱 Pěnová kostka
     detail: 3 cm
   - item: 📦 Otevřená krabička
-    detail: uvnitř 5 × 5 cm, výška 3 cm
-  - item: 📏 Pravítko, nůžky a fix
+    detail: 5–6 cm, výška 3 cm
+  - item: 📏 Pravítko, ✏️ tužka, ✂️ nůžky
+  - item: 🟤 Plastelína
+    detail: pod děrování
 steps:
-  - 🧑 Dospělý propíchne střed víka a rameno 4 cm od konce. Spoj je volně spojkou.
-  - 🧑 Dospělý propíchne rameno 14 cm od osy. Podle obrázků slož kabinu a zavěs kostku.
-  - "Od stěny věže odměř kolmo 4 cm a tam dej střed krabičky. To je 10 cm od osy. Drž šňůru a natoč rameno. Až se kostka uklidní, spusť ji. Míříš do přístavu."
-  - ✅ Posuň krabičku po téže přímce na 8 a 12 cm od stěny, tedy 14 a 18 cm od osy. Zapiš, kdy se trefíš.
-rows: [Od osy, Tip, "Uvnitř?"]
-variants: [10 cm, 14 cm, 18 cm]
-reason: Rameno otáčením mění směr. Kostka obíhá osu ve stejné vzdálenosti.
-help: Na stole držte věž. Zakryjte nožky spojky. Při viklání zastavte. Ruce mimo náklad, šňůru mimo krk.
+  - Označ střed víka a dvě místa na rameni. 🧑 Dospělý je propíchne a volně spojí nýtkem.
+  - Slož kabinu a přilep ji. Prostrč provázek dírkou a přilep ho na kostku.
+  - Přilep věž ke stolu. Od stěny vyznač 4, 8 a 12 cm. Na první značku dej střed krabičky. Tipni, jestli se trefíš.
+  - Zvedni kostku a otoč rameno nad čáru. Až bude v klidu, spusť ji. ✅ Zapiš zásah a zkus další značku. Když se věž kývá, přestaň.
+rows: [Od věže, Můj tip, "Uvnitř?"]
+variants: [4 cm, 8 cm, 12 cm]
+reason: Rameno drží provázek pořád stejně daleko od nýtku, a tak kostka krouží. Trefí jen krabičku na svém kruhu. Vyšel ti tip? Otevři dveře. Po jaké čáře jede klika?
+help: Věž při pokusu držte. Nožky nýtku zakryjte páskou. Provázek patří dál od krku, nýtek dál od batolat.
 challenges:
-  - "Trefíš přístav napoprvé?"
-  - "Kde se trefíš? Ukaž vzdálenost."
-  - "Jiná stěna, týž odstup. Tipni zásah a zkus to."
+  child: Dej krabičku k jiné stěně věže. Kam přesně, aby se kostka trefila?
+  teen: Kam má dospělý udělat novou dírku, aby kostka přistála na 10 cm?
+easier: Mladší pomocník otáčí ramenem a hlásí „teď!“, když je kostka nad čárou.
+next: Jeřáb krouží kolem nýtku. Kolem čeho tvoje předloktí?
 how: 🛠️ Postav jeřáb
 why: 💡 Pochop dosah
-test: 🧪 Zkus tři vzdálenosti
-improve: 🚀 Vylepši pokus
-gap: Dosah ramene
+test: 🧪 Zkus tři značky
+improve: 🚀 Vylepši jeřáb
+gap: Výška věže
 construction:
   - [
-      "Označ rameno a víko",
-      "🧑 Na rameni 22 × 4 cm označ osu 4 cm od konce. Od osy odměř 14 cm k dírce pro šňůru. Dospělý propíchne obě značky a střed víka.",
+      "Vyznač tři místa",
+      "Vystřihni rameno 22 × 4 cm. Jde to ztuha? 🧑 Dospělý pomůže. Odměř 4 cm od kraje. Tam bude nýtek. O 14 cm dál bude dírka pro provázek. Obě značky udělej v půlce šířky. Na víku spoj protější rohy. Kde se čáry kříží, je střed.",
     ]
   - [
-      "Usaď otočnou spojku",
-      "Přilož otvor u kratšího konce ramene na střed víka. Prostrč spojku shora. 🧑 Popros dospělého, ať nožky pod víkem volně rozevře a přelepí.",
+      "Připrav dírky",
+      "Podlož značku kouskem plastelíny. 🧑 Dospělý ji propíchne hrotem tužky. Tak udělá všechny tři dírky. Pro nýtek jen malé, pro provázek větší. Projde provázek volně?",
+    ]
+  - [
+      "Připni rameno",
+      "Polož rameno na víko, dírku na dírku. Kabina i provázek přijdou na delší stranu. Nýtek prostrč shora. 🧑 Dospělý pod víkem rozevře nožky a přelepí je. Nasaď víko a zkus, jestli se rameno lehce otáčí.",
     ]
   - [
       "Slož kabinu",
-      "Na kartonu 3 × 8 cm vyznač od kratší hrany 3 a 5 cm. Na krajní pole nakresli okna a obě ohni dolů. Kabinu postav doprostřed šířky ramene. Bližší okraj dej 2 cm od osy směrem k dírce. Přichyť oba spodní okraje páskou k rameni.",
+      "Na tenkém kartonu 3 × 8 cm narýsuj čáry 3 a 5 cm od kraje. Na obě krajní pole nakresli okno. Přidej jeřábníka. Okna nech venku a obě pole ohni dolů. Stojí kabina jako stolek?",
     ]
   - [
-      "Zavěs kostku a nastav cíl",
-      "Vnější dírkou provlékni šňůru. Konec přilep doprostřed horní stěny kostky. Volný konec drž nahoře. 🧑 Dospělý přidrží věž. Ověř hladké otáčení i posun šňůry. Měř od stěny věže ke středu krabičky. 4 cm od stěny je 10 cm od osy. 💡 Po měření nech někoho vybrat jednu ze tří značek. Než otočíš ramenem, tipni zásah nebo minutí. Spusť klidnou kostku jen jednou. Za správný tip máš bod.",
+      "Přilep kabinu",
+      "Postav kabinu doprostřed šířky ramene, 2 cm od nýtku směrem k dírce. Přilep páskou oba spodní okraje. Nýtek i dírka zůstanou volné.",
     ]
+  - [
+      "Zavěs kostku",
+      "Prostrč provázek dírkou shora dolů. Spodní konec přilep doprostřed kostky. Horní konec přelep páskou, ať ti neproklouzne. Zatáhni nahoru. Zvedá se kostka?",
+    ]
+  - [
+      "Vyznač přistávací dráhu",
+      "Přilep věž ke stolu na dvou místech. Od středu její stěny nalep rovný pruh pásky. Udělej na něm značky 4, 8 a 12 cm od stěny. Na značku dej vždy střed krabičky. Rameno natoč stranou a můžeš začít.",
+    ]
+checks:
+  - [Kostka se houpe a naráží, "Otáčej pomaleji. Před spuštěním počkej, až bude v klidu."]
+  - [Kostka vždy narazí na okraj, "Posuň krabičku. Na značce má ležet její střed, ne hrana."]

@@ -3,27 +3,30 @@ question: 🔮 Predict – How soon will chocolate soften in the oven, and next 
 materials:
   - item: 📦 1 shoebox with a lid
     detail: 32 × 19 × 11 cm
-  - item: 🩶 Kitchen foil, 📄 2 black sheets and 🟨 tape
+  - item: 🩶 Kitchen foil and 🎞️ cling film
+    detail: 40 cm each
+  - item: 📄 2 black sheets of paper
     detail: A4
-  - item: 🎞️ Cling film and 🍫 3 squares of chocolate
-    detail: from one bar
+  - item: 🍫 3 squares of chocolate and 🟨 tape
 tools:
   - item: 🪑 Outdoor table in the sun
   - item: 🕒 Clock
     alternative: stopwatch
+  - item: ✏️ Pencil
 steps:
   - Build the oven in the shade. 🧑 An adult picks a sunny spot out of the wind.
-  - Set the second 🍫 square on 📄 paper. Pick an edge. Take both into sunlight together, foil facing the Sun.
-  - ⏳ Check every 5 min, up to 30. Look down at an angle away from glare. Note when edges round. Stop for cloud or wind.
-  - 🧑 The oven cools in the shade and the adult peels off the film. Repeat with a new square, no film.
+  - Put the second 🍫 square on 📄 paper. Take both into the sun, foil facing it. Note the time.
+  - ⏳ Every 5 min look down from the side, never at the Sun or glare. Note when the edge rounds. Stop after 30 min, or for cloud or wind.
+  - 🧑 An adult cools the oven in the shade, then peels off the film. Repeat with a new square, no film.
 rows: [Square, My guess (min), Soft in (min)]
 variants: [Next to oven, In the oven, No film]
-reason: Foil reflects light onto black paper, which absorbs it. Film and card trap warm air. Was your guess right? A closed car warms so.
-help: Never look at the Sun or glare. Touch only the hot oven's outside. Clean chocolate only. Aim away from faces.
+reason: Was your guess right? Foil reflects more light onto the black paper. The paper absorbs it, so it warms and heats the chocolate. Warm air stays under the film, as in a closed car in the sun.
+help: Choose the spot. Never look at the Sun or glare. Hot inside, so touch only the outside. Eat only clean chocolate. Cut the bottle, tape its edges. Never aim the trough at eyes, faces or flammables.
 challenges:
-  - Show a rounded edge.
-  - How much earlier did it round?
-  - Guess the time without film. Compare records.
+  child: How many minutes apart are the two times?
+  teen: Add the trough to the oven. Guess the new time and test it.
+easier: A younger helper watches the clock and calls out every 5 min.
+next: The Sun softened it. What will warm water do?
 how: 🛠️ Build the oven
 why: 💡 Understand the solar oven
 test: 🧪 Compare the squares
@@ -31,21 +34,39 @@ improve: 🚀 Improve the test
 gap: Check every
 craft_link: Trough
 craft_title: Bottle trough
-craft_hint: An adult cuts out the strip. Mark the bottle’s straight side. The adult cuts and tapes the edges. Line one half with foil. In the shade, tape it inside the oven. Never aim it at eyes or faces. Aim away from anything flammable. Time each square until soft.
+craft_hint: Take a big straight bottle, marker, scissors and 2 squares. Trace the strip on both sides. An adult cuts it, tapes its edges. Line half with foil. An adult takes film off the cool oven. In shade, tape in trough, add new film. Never aim at eyes, faces or flammables.
 construction:
   - [
-      "Cover the lid",
-      "Lay the 🩶 foil shiny side down. Put the lid on top, flat side down. Fold the foil edges over the rim of the lid and 🟨 tape them. Turn the lid over. Is the foil smooth?",
+      "Put the lid on the foil",
+      "Tear off 40 cm of 🩶 foil. Lay it shiny side down. Put the lid in the middle, flat side down. Does foil stick out on every side?",
+    ]
+  - [
+      "Tape the edges",
+      "Lift the edge of the foil and fold it over the rim into the lid. 🟨 Tape it. Fold the other sides the same way. Turn the lid over. Is the shiny side smooth?",
     ]
   - [
       "Stand up the lid",
-      "Hold the lid, foil forwards, against the outside of the back wall. The bottom 4 cm of the lid overlap the wall. 🟨 Tape them with two long strips. Does the lid stand straight up?",
+      "Rest the lid against the outside of the back wall, foil towards the wall. The bottom 4 cm of the lid are behind the wall. At each corner, 🟨 tape it to the end wall with a long strip. Does the lid stand straight?",
     ]
   - [
-      "Line the floor",
-      "Lay the 📄 black sheet on the floor. Fold the extra edge up against the front wall. 🍫 Put a square in the middle, nearer the lid. Does the sheet lie flat?",
+      "Put in the paper",
+      "Fold up 3 cm along a long side of the 📄 paper. Lay the paper on the floor, folded edge at the front wall. Does the paper lie flat?",
+    ]
+  - [
+      "Pick an edge",
+      "Put a 🍫 square in the middle, a little nearer the lid. Pick an edge that you will watch. Is it sharp now?",
     ]
   - [
       "Stretch the film",
-      "Tear off 40 cm of 🎞️ cling film. Stretch it over the opening and 🟨 tape it to the front and end walls. Tape the back edge onto the foil. Is the film taped all round?",
+      "Tear off 40 cm of 🎞️ cling film and stretch it over the opening. 🟨 Tape it to the front wall and both end walls. Tape the back edge onto the foil. Does the film hold all round?",
     ]
+  - [
+      "Set up the second square",
+      "Fold the second 📄 sheet in half. Put the second 🍫 square in the middle. In the sun, set it beside the oven, clear of any shadow. Is the Sun shining on both?",
+    ]
+checks:
+  - [
+      The square is in the shadow of the lid,
+      "Turn the oven so that the foil faces the Sun. Light should fall on the square.",
+    ]
+  - [The film has come loose, "Let the oven cool in the shade. Stretch the film and stick it down with new tape."]

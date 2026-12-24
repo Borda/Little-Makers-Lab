@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: dark-lens-pendulum
 views:
-  preview: { position: [36, -52, 50], target: [0, 0, 16], scale: 72, size: [1440, 760] }
-  lab: { position: [25, -51, 41], target: [0, 0, 16], scale: 88, size: [1440, 600] }
-minutes: 25
+  preview: { position: [36, -52, 50], target: [0, 0, 16], scale: 84, size: [1440, 760] }
+  lab: { position: [25, -51, 41], target: [0, 0, 16], scale: 108, size: [1440, 600] }
+minutes: 30
 age: 10–12
+next: blind-spot
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 m
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

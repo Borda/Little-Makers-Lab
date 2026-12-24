@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: bottle-bubble
 views:
   preview: { position: [8, -81, 35], target: [0, 0, 10.1], lens: 58, size: [1440, 880] }
   lab: { position: [5, -81, 35], target: [0, 0, 9.6], lens: 48, size: [1440, 650] }
 minutes: 20
 age: 4–12
+next: water-convection
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 500 ml
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,11 +1,11 @@
-"""Show three different batches of kitchen seeds just as they are placed on water.
+"""Show three batches of dry kitchen seeds waiting in front of their bowls of water.
 
-Purpose: Model comparable test vessels and distinct seed shapes during initial placement.
+Purpose: Model comparable test vessels and distinct seed shapes before the test.
 Scope: Illustrate matching clear plastic bowls with equal water depth and five seeds of each
-    kind. Seed positions represent the starting pose only. No float or germination prediction is made.
+    kind. The seeds lie on the table, so the opening does not show which ones float.
 Usage: Run make model floating-seeds or make render floating-seeds from the project root.
 Outputs: Add the bowl, water and seed meshes to the shared studio. Report all three water
-    levels, headroom and the minimum seed-to-wall distance for each group.
+    levels, headroom and the minimum gap between the seeds and the bowl for each group.
 Failure: Raise ValueError when water depths, bowl spacing or seed placement violate the setup.
 Used by: tools/studio.py prepares the preview and lab opening in Blender.
 """
@@ -55,23 +55,23 @@ def _seed(kind, index, location, size, finish):
 
 
 def assemble() -> None:
-    """Place equal batches on matching water levels and check the visible clearances."""
+    """Set equal batches in front of matching bowls and check the visible clearances."""
     d = dimensions()
     radius, height, wall = d["inner_radius"], d["height"], d["wall"]
     depth, spacing = d["water_depth"], d["spacing"]
     if spacing <= 2 * (radius + wall) or not 0 < depth < height - wall:
         raise ValueError("Bowls must be separate, with headroom above the water")
-    table = material("Blue tabletop", (0.15, 0.31, 0.47), (3, 10, 4), 0.014)
+    table = material("Blue tabletop", (0.30, 0.44, 0.52), (3, 10, 4), 0.014)
     clear = material("Clear reusable plastic", (0.96, 0.98, 1), (10, 10, 10), 0, 0.10)
-    water = material("Water", (0.83, 0.97, 1), (10, 10, 10), 0, 0.07)
-    for finish, index in ((clear, 1.46), (water, 1.33)):
+    water = material("Water", (0.42, 0.78, 0.93), (10, 10, 10), 0, 0.07)
+    # Partly opaque water stays light blue against the table instead of turning dark.
+    for finish, index, clarity in ((clear, 1.46, 1), (water, 1.33, 0.45)):
         shader = finish.node_tree.nodes.get("Principled BSDF")
-        shader.inputs["Transmission Weight"].default_value = 1
+        shader.inputs["Transmission Weight"].default_value = clarity
         shader.inputs["IOR"].default_value = index
     box("Table", (0, 0, -0.506), (72, 72, 1), table, 0)
     colors = [(0.80, 0.66, 0.37), (0.50, 0.21, 0.07), (0.37, 0.48, 0.115)]
-    offsets = [(-1.84, 0.77), (1.85, 0.81), (0, 0.70), (-0.95, -0.96), (0.95, -0.96)]
-    level = wall + depth
+    offsets = [(-2.5, -5.9), (0, -5.7), (2.5, -5.9), (-1.25, -7.4), (1.25, -7.4)]
     for i, ((kind, size), color) in enumerate(zip(d["seeds"].items(), colors, strict=True)):
         x = (i - 1) * spacing
         bowl = _bowl(x, radius, height, wall, clear)
@@ -83,25 +83,22 @@ def assemble() -> None:
         fill.name = "Water"
         fill.data.materials.append(water)
         finish = material(kind, color, (15, 15, 15), 0.015, 0.6)
-        seeds = [
-            _seed(kind, index, (x + ox, oy, level + size[2] / 2 - 0.025), size, finish)
-            for index, (ox, oy) in enumerate(offsets)
-        ]
+        seeds = [_seed(kind, index, (x + ox, oy, size[2] / 2), size, finish) for index, (ox, oy) in enumerate(offsets)]
         bpy.context.view_layer.update()
         fill_points = [fill.matrix_world @ v.co for v in fill.data.vertices]
         surface = max(p.z for p in fill_points)
         floor = min(v.co.z for v in bowl.data.vertices if hypot(v.co.x - x, v.co.y) < radius + 0.001)
         rim = max(v.co.z for v in bowl.data.vertices)
         points = [[seed.matrix_world @ v.co for v in seed.data.vertices] for seed in seeds]
-        clearance = radius - max(hypot(p.x - x, p.y) for group in points for p in group)
+        clearance = min(hypot(p.x - x, p.y) for group in points for p in group) - radius - wall
         if not isclose(surface - floor, depth, abs_tol=0.001):
             raise ValueError("Water must sit on the bowl floor at the same depth")
-        if not all(min(p.z for p in group) < surface < max(p.z for p in group) < rim for group in points):
-            raise ValueError(f"{kind} samples must start at the water surface below the rim")
+        if not all(isclose(min(p.z for p in group), 0, abs_tol=0.01) for group in points):
+            raise ValueError(f"{kind} samples must rest on the table")
         if clearance <= 0 or any((a.location - b.location).length <= size[0] for a, b in combinations(seeds, 2)):
-            raise ValueError(f"{kind} samples must clear the wall and each other")
+            raise ValueError(f"{kind} samples must clear the bowl and each other")
         print(
-            f"{kind}: {len(seeds)} seeds, depth {surface - floor:.2f} cm, headroom {rim - surface:.2f} cm, wall clearance {clearance:.2f} cm"
+            f"{kind}: {len(seeds)} seeds, depth {surface - floor:.2f} cm, headroom {rim - surface:.2f} cm, bowl clearance {clearance:.2f} cm"
         )
     light((-16, -12, 24), (0, 0, 1), 4300, 13)
-    light((10, 16, 22), (0, 0, 0), 3500, 12)
+    light((25, 23, 22), (0, 0, 0), 3500, 12)

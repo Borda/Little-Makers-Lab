@@ -1,8 +1,9 @@
-# Centimetres. Origin is the bend in the marked route.
-board_limits: [-4, 17, -14, 5]
+# Centimetres. Origin is the bend in the marked route. The near edge of the A4 sheet lies on the table edge.
+board_limits: [-8, 21.7, -14, 7]
 box_size: [10, 10, 8]
 box_corner_gap: 3
-start_before_turn: 7
-after_turn: [3, 7, 12]
-eye_height: 4
+start_before_turn: 14
+after_turn: [2, 4, 7]
+eye_height: 3
+eye_behind_edge: 3.5
 marker_width: 2

@@ -65,12 +65,12 @@ def _wagon(d, side, deck_finish, rubber, hub, tape, pole_finishes, text_finish):
             pole_finishes["N"],
             0.07,
         )
-        bpy.ops.object.text_add(location=(x + case_side * 0.35, 0, deck_top + case_height + 0.012))
+        bpy.ops.object.text_add(location=(x + case_side * 0.4, 0, deck_top + case_height + 0.012))
         label = bpy.context.object
         label.name = "Pole marking"
         label.data.align_x = "CENTER"
         label.data.align_y = "CENTER"
-        label.data.size = 0.53
+        label.data.size = 1.5
         label.data.materials.append(text_finish)
         poles[position] = (shell, label)
 
@@ -128,8 +128,9 @@ def _check_fit(d, left, right, finishes):
             overhang = abs(inner_bounds[0][end_id] - deck_bounds[0][end_id])
             if not isclose(overhang, d["overhang"], abs_tol=0.0001):
                 raise ValueError("The facing pole must extend beyond the deck")
-            if outer_bounds[0][1] > deck_bounds[0][1] or outer_bounds[0][0] < deck_bounds[0][0]:
-                raise ValueError("The far pole must rest on the deck")
+            far_overhang = abs(outer_bounds[0][1 - end_id] - deck_bounds[0][1 - end_id])
+            if not isclose(far_overhang, overhang, abs_tol=0.0001):
+                raise ValueError("Both poles must extend equally so that a turned carriage keeps its gap")
             if not isclose(inner_bounds[2][0], deck_bounds[2][1], abs_tol=0.0001):
                 raise ValueError("The case must sit flush on the deck")
             casings.append(inner_bounds)

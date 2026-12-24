@@ -1,27 +1,34 @@
 title: Chlazení odpařováním
-question: 🔮 Odhadni – Který teploměr při ovívání ukáže méně?
+question: 🔮 Odhadni – Co udělá vítr se suchým a vlhkým teploměrem?
 materials:
-  - item: 🧵 2 stejné bavlněné proužky
-    alternative: kousky starého trička
-  - item: 💧 Voda pokojové teploty
+  - item: 🧵 2 bavlněné proužky
+    detail: 3 × 10 cm
+  - item: ➰ 2 malé gumičky
   - item: 🟨 Páska
+  - item: 📦 Karton
+    detail: 20 × 10 cm
 tools:
-  - item: 🌡️ 2 stejné voděodolné teploměry
-  - item: 🧱 2 kostky a 📦 karton na ovívání
-  - item: 🕒 Stopky
+  - item: 🌡️ 2 stejné teploměry
+    detail: voděodolné, tupé čidlo
+  - item: 🧱 2 stejné kostky
+    detail: asi 4 × 6 cm
+  - item: 🥣 Miska vody
+    detail: stála 1 h v pokoji
+  - item: 🧵 Utěrka, 🕒 stopky, ✏️ tužka, ✂️ nůžky, 📏 pravítko
 steps:
-  - 🧑 Ve stínu přilep teploměry na stejné kostky. Čidla nech přečnívat.
-  - 🧑 Při shodě údajů obal čidla. Navlhči a vyždímej jeden proužek. Druhý nech suchý. Tipni chladnější.
-  - Ovívej obě čidla zepředu najednou. Po 2 min zapiš oba údaje.
-  - 🧑 Rozbal a osuš čidla. Proužky prohoď. Vlhký znovu namoč a vyždímej. Po shodě údajů zopakuj 2×. ✅ Vyšel tip?
+  - 🧑 S dospělým přilep ve stínu teploměry na kostky. Čidla trčí ven.
+  - ⏳ Ukazují stejně? Namoč a vyždímej jeden proužek. Obal obě čidla, přidej gumičky a tipni si.
+  - ⏳ 2 min mávej kartonem 10 cm před čidly. Zapiš oba údaje.
+  - Osuš čidla, počkej na shodu. Vlhký znovu namoč a vyždímej. Proužky prohoď, opakuj. ✅ Vyšel ti tip?
 rows: [Pokus, Suchý (°C), Vlhký (°C)]
-variants: ["1.", "2.", "3."]
-reason: Voda z proužku se odpařuje a bere čidlu teplo, proto ukáže míň. Ve vlhku se odpařuje pomaleji, takže je rozdíl menší.
-help: Pomozte upevnit čidla a vyždímat látku. Pracujte na suchém stole a při rozlití vodu utřete.
+variants: ["1.", "2. prohozené", "3. bez mávání"]
+reason: Voda z vlhkého proužku se odpařuje a bere čidlu teplo, proto údaj klesne. Vítr sám suché čidlo pod teplotu vzduchu neochladí. Vyšel ti tip? Tak tě chladí i pot.
+help: Nastříhejte proužky a karton. Vyberte tupá čidla, pomozte s přilepením. Pracujte na suchu, vodu hned utřete.
 challenges:
-  - Ohlas chladnější údaj.
-  - O kolik °C se údaje liší?
-  - Tipni rozdíl bez ovívání. Po shodě údajů měř stejně.
+  child: O kolik °C se údaje liší? A o kolik po prohození?
+  teen: Změň jen vítr. Tipni rozdíl po 2 min bez mávání. Změř ho do 3. řádku.
+easier: Obal si jeden prst vlhkým proužkem a druhý suchým. Foukej. Co cítíš?
+next: Tady teplo utíkalo s vodou. Udržíš ho v lahvi šálou?
 how: 🛠️ Obal čidla
 why: 💡 Pochop ochlazování
 test: 🧪 Porovnej teploty
@@ -29,18 +36,35 @@ improve: 🚀 Vylepši pokus
 gap: Ovívej
 construction:
   - [
-      "Srovnej čidla",
-      "🧑 Na suchý stůl ve stínu dej vedle sebe dvě stejné kostky. Na každou s dospělým polož teploměr displejem nahoru. Obě čidla nech stejně daleko přečnívat k sobě.",
+      "Polož teploměry",
+      "Na suchý stůl ve stínu dej 4 cm od sebe dvě stejné kostky. Na každou polož teploměr displejem nahoru. Celé kovové čidlo trčí přes okraj k tobě.",
     ]
   - [
       "Přilep teploměry",
-      "🧑 Spolu přelepte tělo každého teploměru pod displejem. Konce pásky přitiskni k bokům kostky. Čidla se ničeho nedotýkají? Počkej, až oba údaje souhlasí.",
+      "🧑 S dospělým přelep každý teploměr pod displejem. Konce pásky přitiskni k bokům kostky. Čidla se ničeho nedotýkají? ⏳ Počkej, až oba teploměry ukážou stejně.",
     ]
   - [
-      "Navlhči jeden proužek",
-      "🧑 Připrav dva stejné bavlněné proužky. Levý nech suchý. Pravý namoč do vody pokojové teploty a s dospělým ho vyždímej tak, aby z něj nekapalo.",
+      "Vyždímej jeden proužek",
+      "Jeden proužek nech suchý. Druhý namoč v misce. Chyť ho za oba konce a zkrucuj nad miskou. Přestaň, až z něj nekape.",
     ]
   - [
-      "Obal obě špičky",
-      "Omotej každou špičku jejím proužkem. Zastrč cípy pod poslední závit. Oba obaly mají být stejně dlouhé a volně nad stolem. Přilož před ně široký okraj kartonu.",
+      "Obal obě čidla",
+      "Přilož konec proužku ke špičce čidla. Omotej proužek pořád dokola, až dojde. Navrch dvakrát natoč gumičku. Druhé čidlo obal stejně. Obaly se nedotýkají stolu.",
+    ]
+  - [
+      "Mávej k oběma čidlům",
+      "Chyť karton za oba krátké konce. Drž ho svisle jako zeď, 10 cm před čidly. ⏳ 2 min s ním mávej k čidlům a zpět. Čidel se nedotkni. Hned přečti oba údaje.",
+    ]
+  - [
+      "Prohoď proužky",
+      "Sundej oba proužky a čidla osuš utěrkou. ⏳ Počkej, až teploměry ukážou stejně. Vlhký proužek znovu namoč a vyždímej. Obal jím čidlo, které bylo v suchém. Suchým obal to druhé. Pak mávej jako předtím.",
+    ]
+checks:
+  - [
+      "Holá čidla ukazují různě",
+      "Počkej 10 min. Liší se pořád? Zapiš si oba údaje před máváním. Pak porovnej, o kolik který klesl.",
+    ]
+  - [
+      "Po mávání ukazují oba stejně",
+      "Je proužek ještě vlhký a kryje špičku? Pak je možná vlhký vzduch. Voda se v něm odpařuje pomaleji. Zapiš shodu, i to je výsledek.",
     ]

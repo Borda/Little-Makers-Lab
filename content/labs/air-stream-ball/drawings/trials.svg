@@ -1,23 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 106">
-<g transform="translate(48 1) scale(.78)"><g transform="translate(117 43) rotate(0)" stroke-width="2.5" stroke-linejoin="round">
-<path d="M-12 0h24v13l7 8v55q0 8-7 8h-24q-7 0-7-8V21l7-8Z" fill="#38818b" stroke="#234955"/>
-<path d="M-12 1h24v6h-24Z" fill="#253b43"/>
-
-<path d="M-19 35h-37q-8 0-8 7v7q0 7 8 7h37Z" fill="#38818b" stroke="#234955"/>
-
-<path d="M-62 48q-21 4-23 23t-18 25" fill="none" stroke="#434242"/>
-<path d="M-11 72h22m-21 5h20" stroke="#234955"/>
-<circle cx="0" cy="-37" r="13" fill="#f3a332" stroke="#9c5235"/>
-</g></g>
-<g transform="translate(222 1) scale(.78)"><g transform="translate(117 43) rotate(14)" stroke-width="2.5" stroke-linejoin="round">
-<path d="M-12 0h24v13l7 8v55q0 8-7 8h-24q-7 0-7-8V21l7-8Z" fill="#38818b" stroke="#234955"/>
-<path d="M-12 1h24v6h-24Z" fill="#253b43"/>
-
-<path d="M-19 35h-37q-8 0-8 7v7q0 7 8 7h37Z" fill="#38818b" stroke="#234955"/>
-
-<path d="M-62 48q-21 4-23 23t-18 25" fill="none" stroke="#434242"/>
-<path d="M-11 72h22m-21 5h20" stroke="#234955"/>
-
-</g></g>
-<path d="M141 3v26m-7-3 7 3 6-3M314 33l7-27m-8 4 8-4 4 7" fill="none" stroke="#30769d" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 114" stroke-linecap="round" stroke-linejoin="round">
+  <title>Air pushes the ball up from below; calm air beside the stream pushes it back in</title>
+  <g transform="translate(105 70)">
+    <path d="M-15.6 0V15.6Q-15.6 21.6 -21.0 30.0V42.0Q-10.5 37.2 0 42.0T21.0 42.0V30.0Q15.6 21.6 15.6 15.6V0Z" fill="#2FA39A" stroke="#0B5A55" stroke-width="2.2"/>
+    <path d="M10.8 7.2V16.8Q11.4 24.0 16.2 32.4V39.6" fill="none" stroke="#238279" stroke-width="4"/>
+    <path d="M-15.6 7.8Q0 12.6 15.6 7.8" fill="none" stroke="#0B5A55" stroke-width="1.6"/>
+    <ellipse cx="0" cy="0" rx="15.6" ry="3.9" fill="#153449" stroke="#0B5A55" stroke-width="2.2"/>
+  </g>
+  <path d="M95.4 64Q93.5 46 88.7 28V8" fill="none" stroke="#7DB9DE" stroke-width="2.6"/>
+  <path d="M114.6 64Q116.5 46 121.3 28V8" fill="none" stroke="#7DB9DE" stroke-width="2.6"/>
+  <path d="M105 65L105 44M98.79 53.08L105 44L111.2 53.08" fill="none" stroke="#066E69" stroke-width="5"/>
+  <circle cx="105" cy="28" r="12" fill="#F59A3C"/>
+  <path d="M115.4 22.0A12.0 12.0 0 0 1 99.0 38.4Q111.6 34.6 115.4 22.0Z" fill="#DB7A25"/>
+  <circle cx="100.8" cy="23.2" r="1.92" fill="#FFE3C2"/>
+  <circle cx="105" cy="28" r="12" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
+  <g transform="translate(295 70)">
+    <path d="M-15.6 0V15.6Q-15.6 21.6 -21.0 30.0V42.0Q-10.5 37.2 0 42.0T21.0 42.0V30.0Q15.6 21.6 15.6 15.6V0Z" fill="#2FA39A" stroke="#0B5A55" stroke-width="2.2"/>
+    <path d="M10.8 7.2V16.8Q11.4 24.0 16.2 32.4V39.6" fill="none" stroke="#238279" stroke-width="4"/>
+    <path d="M-15.6 7.8Q0 12.6 15.6 7.8" fill="none" stroke="#0B5A55" stroke-width="1.6"/>
+    <ellipse cx="0" cy="0" rx="15.6" ry="3.9" fill="#153449" stroke="#0B5A55" stroke-width="2.2"/>
+  </g>
+  <path d="M284.8 64V38Q284.8 14 302.2 5" fill="none" stroke="#7DB9DE" stroke-width="2.6"/>
+  <path d="M293.8 64L290.8 44Q287.2 18 304.6 14" fill="none" stroke="#7DB9DE" stroke-width="2.6"/>
+  <path d="M354.6 28L322.6 28M331.7 34.21L322.6 28L331.7 21.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <circle cx="304.6" cy="28" r="12" fill="#F59A3C"/>
+  <path d="M315.0 22.0A12.0 12.0 0 0 1 298.6 38.4Q311.2 34.6 315.0 22.0Z" fill="#DB7A25"/>
+  <circle cx="300.4" cy="23.2" r="1.92" fill="#FFE3C2"/>
+  <circle cx="304.6" cy="28" r="12" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
 </svg>

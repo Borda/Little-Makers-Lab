@@ -1,30 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250">
-  <rect x="0" y="0" width="600" height="250" rx="18" fill="#F4F0E7" data-map="hide"/>
-  <g stroke="#456174" stroke-width="3">
-    <g>
-      <path d="M92 49 99 200Q130 220 161 200L168 49Z" fill="#ECF4F5"/>
-      <path d="M97 145Q130 133 163 145L161 199Q130 214 99 199Z" fill="#F3C54C" stroke="none"/>
-      <path d="M95 92Q130 80 165 92L163 145Q130 157 97 145Z" fill="#3286C0" stroke="none"/>
-      <ellipse cx="130" cy="92" rx="35" ry="9" fill="#65B2DA" stroke="none"/>
-      <ellipse cx="130" cy="49" rx="38" ry="12" fill="none"/>
-      <path d="M103 65 108 177" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-    </g>
-    <g transform="translate(170)">
-      <path d="M92 49 99 200Q130 220 161 200L168 49Z" fill="#ECF4F5"/>
-      <path d="M97 145Q130 127 163 145L161 199Q130 214 99 199Z" fill="#F3C54C" stroke="none"/>
-      <path d="M95 92Q130 80 165 92L163 148Q130 136 97 150Z" fill="#3286C0" stroke="none"/>
-      <path d="M97 147Q130 129 163 141L163 152Q130 142 98 160Z" fill="#68AD74" stroke="none"/>
-      <ellipse cx="130" cy="92" rx="35" ry="9" fill="#65B2DA" stroke="none"/>
-      <ellipse cx="130" cy="49" rx="38" ry="12" fill="none"/>
-      <path d="M103 65 108 177" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-    </g>
-    <g transform="translate(340)">
-      <path d="M92 49 99 200Q130 220 161 200L168 49Z" fill="#ECF4F5"/>
-      <path d="M95 92Q130 80 165 92L161 199Q130 214 99 199Z" fill="#80B875" stroke="none"/>
-      <path d="M102 143Q126 125 155 140M105 170Q126 147 153 161" fill="none" stroke="#A8CA87" stroke-width="4"/>
-      <ellipse cx="130" cy="92" rx="35" ry="9" fill="#A4CA91" stroke="none"/>
-      <ellipse cx="130" cy="49" rx="38" ry="12" fill="none"/>
-      <path d="M103 65 108 177" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three cups of blue water and one of yellow behind three narrow glasses with a yellow base</title>
+  <rect data-map="hide" x="1" y="1" width="758" height="258" rx="26" fill="#efe9db"/>
+  <path d="M43.0 25.5V162.0A61.0 13.4 0 0 0 165.0 162.0V25.5Z" fill="#EAF3F7"/>
+  <ellipse cx="104.0" cy="25.5" rx="61.0" ry="13.4" fill="#F6FBFD" stroke="#4A6273" stroke-width="3"/>
+  <path d="M44.4 129.8V158.1A59.6 13.4 0 0 0 163.6 158.1V129.8Z" fill="#5FB4EE"/>
+  <ellipse cx="104.0" cy="129.8" rx="59.6" ry="13.4" fill="#A9D8F7" stroke="#1F4E86" stroke-width="2.1"/>
+  <path d="M43.0 25.5V162.0A61.0 13.4 0 0 0 165.0 162.0V25.5" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M43.0 25.5A61.0 13.4 0 0 0 165.0 25.5" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M52.7 54.8v31.2" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+  <rect x="83.1" y="50" width="41.8" height="38" rx="1.5" fill="#FFF4D2" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="part" x="104" y="82" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36.1">0</text>
+  <path d="M227.0 25.5V162.0A61.0 13.4 0 0 0 349.0 162.0V25.5Z" fill="#EAF3F7"/>
+  <ellipse cx="288.0" cy="25.5" rx="61.0" ry="13.4" fill="#F6FBFD" stroke="#4A6273" stroke-width="3"/>
+  <path d="M228.4 129.8V158.1A59.6 13.4 0 0 0 347.6 158.1V129.8Z" fill="#5FB4EE"/>
+  <ellipse cx="288.0" cy="129.8" rx="59.6" ry="13.4" fill="#A9D8F7" stroke="#1F4E86" stroke-width="2.1"/>
+  <path d="M227.0 25.5V162.0A61.0 13.4 0 0 0 349.0 162.0V25.5" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M227.0 25.5A61.0 13.4 0 0 0 349.0 25.5" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M236.7 54.8v31.2" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+  <rect x="267.1" y="50" width="41.8" height="38" rx="1.5" fill="#FFF4D2" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="part" x="288" y="82" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36.1">1</text>
+  <path d="M411.0 25.5V162.0A61.0 13.4 0 0 0 533.0 162.0V25.5Z" fill="#EAF3F7"/>
+  <ellipse cx="472.0" cy="25.5" rx="61.0" ry="13.4" fill="#F6FBFD" stroke="#4A6273" stroke-width="3"/>
+  <path d="M412.4 129.8V158.1A59.6 13.4 0 0 0 531.6 158.1V129.8Z" fill="#5FB4EE"/>
+  <ellipse cx="472.0" cy="129.8" rx="59.6" ry="13.4" fill="#A9D8F7" stroke="#1F4E86" stroke-width="2.1"/>
+  <path d="M411.0 25.5V162.0A61.0 13.4 0 0 0 533.0 162.0V25.5" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M411.0 25.5A61.0 13.4 0 0 0 533.0 25.5" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M420.7 54.8v31.2" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+  <rect x="451.1" y="50" width="41.8" height="38" rx="1.5" fill="#FFF4D2" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="part" x="472" y="82" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36.1">3</text>
+  <path d="M595.0 25.5V162.0A61.0 13.4 0 0 0 717.0 162.0V25.5Z" fill="#EAF3F7"/>
+  <ellipse cx="656.0" cy="25.5" rx="61.0" ry="13.4" fill="#F6FBFD" stroke="#4A6273" stroke-width="3"/>
+  <path d="M596.4 129.8V158.1A59.6 13.4 0 0 0 715.6 158.1V129.8Z" fill="#F8CE55"/>
+  <ellipse cx="656.0" cy="129.8" rx="59.6" ry="13.4" fill="#FBE08E" stroke="#8A5A12" stroke-width="2.1"/>
+  <path d="M595.0 25.5V162.0A61.0 13.4 0 0 0 717.0 162.0V25.5" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M595.0 25.5A61.0 13.4 0 0 0 717.0 25.5" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M604.7 54.8v31.2" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+  <path d="M154.5 117.0V234.0A41.5 9.1 0 0 0 237.5 234.0V117.0Z" fill="#EAF3F7"/>
+  <ellipse cx="196.0" cy="117.0" rx="41.5" ry="9.1" fill="#F6FBFD" stroke="#4A6273" stroke-width="3"/>
+  <path d="M155.9 214.5V230.1A40.1 9.1 0 0 0 236.1 230.1V214.5Z" fill="#F8CE55"/>
+  <ellipse cx="196.0" cy="214.5" rx="40.1" ry="9.1" fill="#FBE08E" stroke="#8A5A12" stroke-width="2.1"/>
+  <path d="M154.5 117.0V234.0A41.5 9.1 0 0 0 237.5 234.0V117.0" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M154.5 117.0A41.5 9.1 0 0 0 237.5 117.0" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M164.2 146.2v31.2" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+  <rect x="175.1" y="138.5" width="41.8" height="38" rx="1.5" fill="#FFF4D2" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="part" x="196" y="170.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36.1">0</text>
+  <path d="M338.5 117.0V234.0A41.5 9.1 0 0 0 421.5 234.0V117.0Z" fill="#EAF3F7"/>
+  <ellipse cx="380.0" cy="117.0" rx="41.5" ry="9.1" fill="#F6FBFD" stroke="#4A6273" stroke-width="3"/>
+  <path d="M339.9 214.5V230.1A40.1 9.1 0 0 0 420.1 230.1V214.5Z" fill="#F8CE55"/>
+  <ellipse cx="380.0" cy="214.5" rx="40.1" ry="9.1" fill="#FBE08E" stroke="#8A5A12" stroke-width="2.1"/>
+  <path d="M338.5 117.0V234.0A41.5 9.1 0 0 0 421.5 234.0V117.0" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M338.5 117.0A41.5 9.1 0 0 0 421.5 117.0" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M348.2 146.2v31.2" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+  <rect x="359.1" y="138.5" width="41.8" height="38" rx="1.5" fill="#FFF4D2" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="part" x="380" y="170.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36.1">1</text>
+  <path d="M522.5 117.0V234.0A41.5 9.1 0 0 0 605.5 234.0V117.0Z" fill="#EAF3F7"/>
+  <ellipse cx="564.0" cy="117.0" rx="41.5" ry="9.1" fill="#F6FBFD" stroke="#4A6273" stroke-width="3"/>
+  <path d="M523.9 214.5V230.1A40.1 9.1 0 0 0 604.1 230.1V214.5Z" fill="#F8CE55"/>
+  <ellipse cx="564.0" cy="214.5" rx="40.1" ry="9.1" fill="#FBE08E" stroke="#8A5A12" stroke-width="2.1"/>
+  <path d="M522.5 117.0V234.0A41.5 9.1 0 0 0 605.5 234.0V117.0" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M522.5 117.0A41.5 9.1 0 0 0 605.5 117.0" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M532.2 146.2v31.2" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+  <rect x="543.1" y="138.5" width="41.8" height="38" rx="1.5" fill="#FFF4D2" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="part" x="564" y="170.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36.1">3</text>
 </svg>

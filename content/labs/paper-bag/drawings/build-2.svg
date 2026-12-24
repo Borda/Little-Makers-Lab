@@ -1,15 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M8 121L153 21H389L246 199H8Z" fill="#e1f3fa" stroke="#213e50" stroke-width="3" />
-<path d="M74 127L222 43H353L205 127Z" fill="#e2b477" stroke="#213e50" stroke-width="3" />
-<path d="M205 127L353 43V58L205 142Z" fill="#ad6d36" stroke="#213e50" stroke-width="3" />
-<path d="M74 127H205L195 134L205 142H74L83 134Z" fill="#674630" stroke="#213e50" stroke-width="3" />
-<path d="M83 139H103L83 158H61ZM181 139H201L181 158H161Z" fill="#258f91" stroke="#213e50" stroke-width="3" />
-<path d="M39 180L69 154" fill="none" stroke="#1169b6" stroke-width="5" />
-<g transform="translate(69 154) rotate(-40.91438322002512)">
-<path d="M0 0L-14 -8V8Z" fill="#1169b6" stroke="#1169b6" stroke-width="3" />
+  <title>Open the bag once, then flatten it with the folded bottom on top</title>
+  <g data-symbol="supplies/paper-bag" transform="translate(56 92) scale(1.6 1.6)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 14L20 6L24 8.5L28 6L32 8.5L36 6L40 8.5L44 6L48 8.5L55 6L46 14V20H10Z" fill="#A8683C" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M45 14L55 6V50L45 59Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M50 11V43L46 57.5M50 43L54.5 49.5" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M9 14L12.6 17L16.2 14L19.8 17L23.4 14L27 17L30.6 14L34.2 17L37.8 14L41.4 17L45 14V59H11Q9 59 9 57Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M10 49H45" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M13.5 23V33" fill="none" stroke="#F7DDB5" stroke-width="2.2"/>
 </g>
-<path d="M153 187L172 155" fill="none" stroke="#1169b6" stroke-width="5" />
-<g transform="translate(172 155) rotate(-59.30027744918559)">
-<path d="M0 0L-14 -8V8Z" fill="#1169b6" stroke="#1169b6" stroke-width="3" />
 </g>
+<!-- end supplies/paper-bag -->
+  </g>
+  <path d="M114 92L142 92M132.9 85.79L142 92L132.9 98.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M208.0 200.0L367.2 147.7L292.9 97.8L133.7 150.2Z" fill="#A9713D" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M133.7 150.2L292.9 97.8L307.2 104.2L148.0 156.6Z" fill="#B98548" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M133.7 143.8L292.9 91.5L307.2 104.2L148.0 156.6Z" fill="#A9713D" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M208.0 200.0L367.2 147.7L352.9 134.9L193.7 187.2Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M208.0 193.6L367.2 141.3L352.9 134.9L193.7 187.2Z" fill="#B98548" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M208.0 193.6L367.2 141.3L292.9 91.5L133.7 143.8Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M367.2 141.3L292.9 91.5L264.8 113.9L312.7 146.0Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M210.1 188.0L177.9 166.4" fill="none" stroke="#F7DDB5" stroke-width="1.8"/>
+  <g data-role="dimension">
+    <path d="M214 209L373.2 156.7M212.1 203.3L215.9 214.7M371.4 151L375.1 162.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="348" y="212" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">27 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M128.7 160.2L199 207M132 155.2L125.3 165.2M202.3 202L195.7 212" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="119" y="199" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">18 cm</text>
+  </g>
 </svg>

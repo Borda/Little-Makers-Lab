@@ -1,47 +1,67 @@
 title: Foundation on sand
-question: 🔮 Predict – On which base will the same tower sink the deepest?
+question: 🔮 Predict – On which base will a one-legged tower sink deepest?
 materials:
-  - item: 🏖️ 1.6 l of clean play sand
-  - item: 📦 Stiff card and 🟨 tape
-  - item: 🍚 250 ml of rice
+  - item: 🏖️ Clean, dry play sand
+    detail: 1,600 ml
+  - item: 📦 Stiff card 12 × 10 cm and 🟨 tape
+  - item: 🍚 Rice
+    detail: 250 ml
 tools:
   - item: 🍽️ Tray
-    detail: 24 × 16 × 5 cm
-  - item: 🍼 Plastic pot with a lid
-    detail: 250 ml, flat bottom
-  - item: 📏 2 rulers and ✂️ scissors
+    detail: 24 × 16 × 5 cm
+  - item: 🗃️ Pot with a lid
+    detail: 250 ml, 7 cm wide
+  - item: 🧱 Block
+    detail: 2 × 2 × 2 cm
+  - item: 📏 20 cm ruler, ✂️ scissors, ✏️ pencil
 steps:
-  - 🧑 With an adult, pour in 4 cm of sand. Smooth it without packing it down.
-  - Seal the rice inside the pot. Cut squares with sides of 2, 4 and 6 cm.
-  - Choose a base for your tower. Tape a square to the centre of the bottom. Set the pot on the sand. Lift it straight up after 10 s.
-  - ✅ Lay a ruler across the print. Measure its depth with the other. One small mark is 1 mm. Loosen and level the sand. Try the other squares.
-rows: [Base width, Guess (mm), Depth (mm)]
-variants: [2 cm, 4 cm, 6 cm]
-reason: A wider base spreads the same weight over more grains, so it sinks less. Snowshoes use this on snow. Which print came out shallowest?
-help: Check the lid and sand on a table. Stop if there is dust or the pot leans. Wash your hands afterwards.
+  - 🧑 With an adult, pour in 4 cm of sand. Level it, do not pack it. Dusty? Stop.
+  - Close the rice in the pot. Tape the block underneath. Draw two squares and a strip. 🧑 An adult cuts them.
+  - Set the tower on the sand, leg down. Keep your hands close. After ⏳ 10 s, lift it straight up.
+  - ✅ Measure the print with the strip. Loosen and level the sand. Tape on a square and repeat.
+rows: [Base, Guess (mm), Depth (mm)]
+variants: [2 cm · leg only, 3 cm · square, 6 cm · square]
+reason: The tower always pushes just as hard. A wider base shares its push between more grains, so they give way less. Was your guess right? In a sandpit, try your heel, then your whole foot.
+help: Cut the stiff card. Check sand and lid. Stop if it is dusty or the tower leans. Wash hands at the end.
 challenges:
-  - Draw your tower's mark.
-  - Compare two depths in mm.
-  - Same pot and base. Guess depths at 5 and 10 s.
-how: 🛠️ Make the tower and bases
-why: 💡 Understand the pressure
+  child: How many millimetres deeper is the deepest print than the shallowest?
+  teen: Guess the depth for a 4 cm square. Cut one out and test your guess.
+easier: Push a finger and then your palm into the sand equally hard. Which goes deeper?
+next: Your tower stands. Will your stool stand on a bump?
+how: 🛠️ Build the tower and try the bases
+why: 💡 Understand the push on sand
 test: 🧪 Measure the depth
 improve: 🚀 Improve the base
-gap: Layer of sand
+gap: Width of the leg
 construction:
   - [
-      "Prepare the sand",
-      "🧑 With an adult, put 4 cm of sand in the dish on the table. Skim a ruler across without pressing. Check the depth at the wall with the other ruler. Stop if dust rises.",
+      "Level the sand",
+      "🧑 With an adult, pour the sand into the tray on a table. Draw the edge of the ruler along the surface without pressing. Hold the ruler by the wall to check the 4 cm height. If there is dust, stop.",
     ]
   - [
-      "Seal the pot",
-      "Pour 250 ml of rice into the flat-bottomed pot and fit the lid. 🧑 Ask an adult to check that it is secure. Leave the rice inside when changing bases.",
+      "Fill the pot",
+      "Pour rice into the pot right up to the rim. Close the lid. Carefully turn the pot over above the table. Does nothing spill? Leave the rice inside for the whole experiment.",
     ]
   - [
-      "Make three bases",
-      "Cut three squares from the same stiff card with sides of 2, 4 and 6 cm. Check every side with a ruler. None of the squares should rock on the table.",
+      "Prepare the parts",
+      "Draw squares with sides of 6 cm and 3 cm on the card. Add a strip 8 × 1 cm. 🧑 An adult cuts out the parts. Do the squares lie flat on the table?",
     ]
   - [
-      "Attach one square",
-      "Loop tape sticky side out. Press it between the centres of the pot bottom and smallest square. Check underneath for stray tape. Stop if the pot tilts. Then try the other bases.",
+      "Attach the leg",
+      "Turn the pot bottom up. Roll a piece of tape sticky side out and put it in the middle of the bottom. Press the block onto it. This is the leg of the tower. Does it hold when you lift the pot?",
     ]
+  - [
+      "Stand the tower up",
+      "First try the tower without a square. Turn it leg down. Set it in the middle of the sand and let go. Keep your hands close in case it topples. Do not push. Wait 10 s. Then lift it straight up.",
+    ]
+  - [
+      "Measure the print",
+      "Lay the ruler across the print on the sand, not on the rim of the tray. Stand the strip lightly on the bottom of the print. Draw a line at the lower edge of the ruler. Then measure the strip from its end to the line. No print to see? Write 0.",
+    ]
+  - [
+      "Change the base",
+      "Loosen the sand with your fingers down to the bottom and level it again. Turn the tower over and tape the 3 cm square under the leg. Repeat steps 5 and 6. Do the same with the 6 cm square. Wash your hands at the end.",
+    ]
+checks:
+  - [The tower topples, "Move the leg to the exact middle of the bottom. Level the sand and start again."]
+  - [The pot sits on the sand, "Pour out half the rice. Then measure all three bases again."]

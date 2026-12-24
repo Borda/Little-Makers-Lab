@@ -1,45 +1,59 @@
 title: Proud za kamenem
-question: 🔮 Odhadni – Kam míří pěna, když voda obtéká kámen?
+question: 🔮 Odhadni – Kam popluje lístek, který leží na vodě těsně za kamenem?
 materials:
-  - item: 💧 Studená voda na tác
-  - item: 🪴 3 kousky suchého listu
-  - item: 📄 Papír na náčrt
+  - item: 💧 Asi 1 litr studené vody
+  - item: 🍂 3 kousky suchého listu
+    detail: lístky po 2 cm
+  - item: 🛀 Ručník na louže, ✏️ tužka
 tools:
-  - item: 🍽️ Hlubší tác a 🥛 kelímek (plast)
-  - item: 🟤 Kámen velký asi 7 cm
-  - item: ✏️ Tužka
+  - item: 🍽️ Plastový tác
+    detail: asi 32 × 20 cm, okraj 3 cm
+  - item: 🪨 Kámen vysoký 4 cm, široký 7 cm (hrnek)
+  - item: 🥛 Plastový kelímek 200 ml, 📏 pravítko
 steps:
-  - 🧑 S dospělým po boku sleduj pěnu u balvanu zpoza zábradlí. Nic nevhazuj ani nelov.
-  - Tipni a zakresli směr pěny v A, B a C. Pěna chybí? Zkus tác.
-  - Doma dej kámen na tác s 1 cm vody. Rozlož kousky listu podle nákresu.
-  - 🧑 Dospělý pomalu přilije půl kelímku vlevo. Zakresli šipky. Odeberte půl kelímku, vraťte kousky a zopakujte 2×.
-rows: [Místo, Tip, Šipka]
+  - 🧑 S dospělým nalij na tác 1 cm vody. Doprostřed polož kámen.
+  - Stoupni si k dlouhé straně. Polož na vodu lístky A, B a C. Nakresli do tabulky tři tipy šipkou.
+  - Počkej na hladkou hladinu. Pomalu nalij půl kelímku u levé stěny a sleduj jen A. Nakresli jeho první pohyb. Stojí? Udělej tečku.
+  - Naber půl kelímku zpátky a vrať lístky na místa. Stejně vyzkoušej B a pak C. ✅ Který plul jinak než A?
+rows: [Lístek, Můj tip, První pohyb]
 variants: [A · Před, B · Vedle, C · Za]
-reason: Proud obtéká kámen a odnáší vodu zpoza něj. Voda se tam proto vrací ke kameni a točí se ve víru, jako pod peřejemi v řece.
-help: Ověřte pravidla a počasí. U řeky buďte stále přímo u dítěte. Při vysoké vodě, kluzku či bez zábradlí volte tác. I u tácu důrazně doporučujeme pomoc.
+reason: Proud spěchá kolem kamene a za ním voda chybí. Doplní ji voda ze stran a stočí se zpátky ke kameni. Vyšel ti tip? Na tácu vír brzy zmizí. S dospělým ho z mostu najdi v řece za balvanem.
+help: Zůstaňte u vody. U řeky buďte stále přímo u dítěte, jen na suché cestě za zábradlím. Při vysoké vodě či výstraze tam nechoďte.
 challenges:
-  - Prstem veď lístek kolem kamene.
-  - Kolikrát ukázal stejnou šipku?
-  - Na tácu obnov start. Tipni šipky při stejném lití zprava.
-how: 🛠️ Najdi kámen nebo připrav tác
-why: 💡 Pochop vír za kamenem
-test: 🧪 Vyber cestu lístku
+  child: Zopakuj C ještě třikrát. Kolikrát zamíří zpátky ke kameni?
+  teen: Tipni, jak daleko za kámen vír sahá. Dej C 2, 4 a 6 cm za kámen.
+easier: Mladší kapitán vybere lístek a ukáže prstem, kam s ním popluje.
+next: Kámen rozdělil proud na dva. Jak ho rozdělí dvě brčka?
+how: 🛠️ Připrav malou řeku
+why: 💡 Pochop vodu za kamenem
+test: 🧪 Nakresli cestu lístků
 improve: 🚀 Vylepši pozorování
-gap: Místa pozorování
+gap: Voda do výšky
 construction:
   - [
-      "Připrav tác doma",
-      "🧑 Postav hlubší tác na rovný stůl. S dospělým nalij asi 1 cm studené vody. Pohledem z boku ověř, že nad hladinou zbývá místo pro další vodu.",
+      "Nalij vodu",
+      "Dej tác na rovný stůl a vedle něj ručník. Postav pravítko svisle na dno, nulou dolů. 🧑 S dospělým nalévej kelímkem studenou vodu. Přestaň, až sahá do výšky 1 cm. Louži hned utři.",
     ]
   - [
       "Usaď kámen",
-      "Opatrně polož kámen velký asi 7 cm doprostřed tácu. Otoč ho plochou stranou dolů, aby se nekýval. Odtrhni ze suchého listu tři podobně velké kousky.",
+      "Polož kámen opatrně doprostřed tácu, plochou stranou dolů. Zkus do něj ťuknout. Kýve se? Otoč ho jinak. Vršek kamene kouká z vody.",
     ]
   - [
-      "Rozlož kousky listu",
-      "Přítok bude vlevo. Polož kousek A na hladinu vlevo od kamene, B mezi kámen a bližší dlouhou stěnu a C vpravo od kamene. Žádný se nesmí dotýkat kamene ani stěny.",
+      "Polož lístky",
+      "Natrhej ze suchého listu 3 lístky dlouhé 2 cm. Stoupni si k dlouhé straně tácu. A polož 5 cm vlevo od kamene. B polož 3 cm od kamene směrem k sobě. C polož 2 cm vpravo od kamene.",
     ]
   - [
-      "Připrav přítok",
-      "🧑 Dospělý naplní kelímek do poloviny a přidrží ho u levé strany tácu. Ukaž místo u stěny před kouskem A, kam bude pomalu přilévat. Počkej, až se voda uklidní.",
+      "Nakresli tip",
+      "Voda poteče zleva. Kam podle tebe popluje každý lístek? Nakresli do tabulky šipku pro A, B i C. Na obrázku je jen příklad, tvoje šipky můžou mířit jinam.",
     ]
+  - [
+      "Pusť proud",
+      "Natoč do kelímku vodu do poloviny. Počkej, až je hladina hladká. Drž kelímek nízko u středu levé stěny. Lij pomalu a počítej do pěti. Sleduj jen lístek A. Nakresli, kam se pohne nejdřív. Vlnky se pak vracejí od stěn, proto další pohyb nekresli.",
+    ]
+  - [
+      "Vrať vodu i lístky",
+      "Naber u levé stěny půl kelímku zpátky, ať je vody zase 1 cm. Vrať lístky na jejich místa. Až je hladina hladká, zkus to znovu a sleduj B. Potom stejně vyzkoušej C. Jen stojí? Dej ho 1 cm za kámen. 💡 U řeky sleduj místo lístků pěnu. Stůj s dospělým na suché cestě za zábradlím. Nic nevhazuj ani nelov.",
+    ]
+checks:
+  - ["Lístek se drží kamene", "Polož na vodu nový suchý lístek. Mezi ním a kamenem nech 2 cm."]
+  - ["Vlnky honí lístky všude", "Nech vodu uklidnit. Pak lij pomaleji, nízko nad hladinou a u stěny."]

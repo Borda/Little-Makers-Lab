@@ -1,49 +1,65 @@
 title: Balónková raketa
-question: 🔮 Odhadni – Kam dojede balónek na 15 cm a kam na 25 cm?
+question: 🔮 Odhadni – Kam dojede balónek široký 15 cm a kam 25 cm?
 materials:
-  - item: ➰ 1 kulatý balónek
+  - item: 🎈 1 kulatý balónek
     detail: aspoň na 30 cm
-  - item: 🧶 Provázek 4 m a 🥤 1 rovné brčko
+  - item: 🧶 Provázek 4 m, 🥤 rovné brčko
     detail: 20 cm
-  - item: 🟨 3 proužky pásky
+  - item: 🟨 Papírová lepicí páska
     detail: 2× 10 cm, 1× 6 cm
 tools:
-  - item: 🪑 2 židle s opěradlem
+  - item: 💺 2 židle s opěradlem
   - item: 📏 Svinovací metr 3 m
     alternative: krejčovský metr
-  - item: 📏 Pravítko 30 cm a 🧷 kolíček
+  - item: 📏 Pravítko 30 cm, 🧷 kolíček, ✏️ tužka
 steps:
-  - 🧶 Přivaž provázek k židli, navleč 🥤 brčko. 🧑 Dospělý ho napne k druhé židli. 🟨 Praporek 30 cm od židle je start.
-  - 📏 Metr polož pod provázek, nulou k praporku. 🧑 Dospělý nafoukne ➰ balónek na 15 cm a sevře ho 🧷 kolíčkem.
-  - 🟨 Přilep balónek pod brčko, hrdlem k praporku. Posuň brčko k praporku.
-  - Sundej kolíček. Zapiš, kde brčko stojí. 🧑 Zopakuj s 25 cm a znovu s 15 cm.
-rows: [Balónek, Můj tip, Dojezd (cm)]
+  - 🧶 Přivaž provázek k židli a navleč 🥤 brčko. Konec přivaž k druhé židli. Odtáhni ji, až se provázek napne.
+  - 🟨 Přelož 6 cm pásky přes provázek 30 cm od židle. Praporek je start. Pod něj dej nulu 📏 metru.
+  - 🧑 Dospělý nafoukne ➰ balónek na 15 cm a zavře 🧷 kolíčkem. Přilep ho pod brčko, hrdlem k praporku.
+  - Tipni si. Sevři hrdlo, sundej kolíček a pusť. Zapiš číslo pod zadním koncem brčka. S dospělým zkus 25 cm a znovu 15 cm.
+rows: [Balónek, Můj tip (cm), Dojezd (cm)]
 variants: [15 cm, 25 cm, 15 cm znovu]
-reason: Balónek tlačí vzduch dozadu a vzduch tlačí balónek dopředu. Větší balónek má víc vzduchu k vyfouknutí. Vyšel ti tip? Tak startuje i raketa.
-help: Nafukujte jen vy a prasklé kousky hned sesbírejte. Provázek mimo průchod a batolata.
+reason: Balónek tlačí vzduch dozadu a vzduch tlačí balónek dopředu. Širší balónek má víc vzduchu k vyfouknutí. Vyšel ti tip? Stejně tě v bazénu odstrčí stěna, do které se opřeš.
+help: Nafukujte jen vy. Prázdné i prasklé balónky hned ukliďte, hrozí udušení. Provázek držte mimo průchod a batolata.
 challenges:
-  - Ohlas, zda raketa dorazila.
-  - O kolik cm se lišily jízdy při 15 cm?
-  - Dospělý napne šňůru vzhůru. Zachovej šířku balónku. Tipni dojezd.
+  child: O kolik cm se liší obě jízdy s 15 cm? Proč asi?
+  teen: Zastav raketu na 150 cm. Jak široký balónek zvolíš?
+easier: Mladší pomocník odpočítá start a prstem ukáže, kde raketa stojí.
+next: Raketu vedl provázek. Letadlo povedou kroužky.
 how: 🛠️ Postav raketu
 why: 💡 Pochop pohon vzduchem
-test: 🧪 Vyber stanici u metru
+test: 🧪 Změř tři jízdy
 improve: 🚀 Vylepši pokus
 gap: Šířka balónku
 construction:
   - [
       "Navleč brčko",
-      "Přivaž konec provázku k opěradlu židle. Navleč na provázek celé brčko. 🧑 Dospělý provázek napne a přiváže k druhé židli ve stejné výšce. Klouže brčko volně?",
+      "Přivaž jeden konec hladkého provázku k opěradlu židle dvěma uzly. Volný konec prostrč celým brčkem. Teprve potom pokračuj k druhé židli. Klouže brčko lehce?",
+    ]
+  - [
+      "Napni provázek",
+      "Postav židle opěradly proti sobě. Přivaž volný konec k druhé židli ve stejné výšce. Tuto židli pomalu odtahuj. Přestaň, když je provázek rovný. Mezi opěradly je asi 350 cm. Provázek obcházej, nikdy pod ním neprobíhej.",
     ]
   - [
       "Udělej start",
-      "🟨 Přelož proužek pásky 6 cm přes provázek 30 cm od první židle. To je praporek. Pod provázek polož metr. Nula leží přesně pod praporkem.",
+      "🟨 Odměř 30 cm od první židle. Přelož tam přes provázek 6 cm pásky a slep oba konce k sobě. To je praporek. Na podlahu přesně pod praporek dej nulu metru. Metr natáhni pod provázkem k druhé židli.",
     ]
   - [
-      "Nafoukni po značku",
-      "Drž pravítko vodorovně u balónku. 🧑 Dospělý nafukuje, až je balónek v nejširším místě široký 15 cm. Hrdlo nezaváže, sevře ho kolíčkem.",
+      "Změř balónek",
+      "Drž pravítko napříč přes nejširší místo balónku. 🧑 Dospělý fouká, dokud mu neřekneš stop u 15 cm. Pak hrdlo dvakrát zkroutí a sevře kolíčkem. Uzel nedělá. Balónek nikdy nedávej do pusy.",
     ]
   - [
       "Přilep balónek",
-      "Otoč hrdlo k praporku. 🟨 Dvěma proužky 10 cm přilep balónek zespodu k brčku. Posuň brčko až k praporku. Visí balónek volně nad podlahou?",
+      "Posuň brčko k praporku. 🟨 Polož přes brčko dva proužky po 10 cm. Jejich konce visí dolů. Zvedni balónek pod brčko, hrdlem k praporku. Přitlač konce pásky k balónku z obou stran. Míří hrdlo rovně dozadu?",
     ]
+  - [
+      "Pusť raketu",
+      "Stůj vedle provázku a nikoho nenech před raketou. Dvěma prsty sevři hrdlo mezi balónkem a kolíčkem. Druhou rukou sundej kolíček. Otevři prsty a do rakety nestrkej.",
+    ]
+  - [
+      "Přečti dojezd",
+      "Počkej, až raketa stojí. Podívej se shora na zadní konec brčka, ten blíž ke startu. Přečti číslo na metru přesně pod ním. Když raketa narazí do židle, připiš „až na konec“. Vrať brčko k praporku. 🧑 Dospělý přilepený balónek znovu nafoukne, dokud u pravítka neřekneš stop. Odlepenou pásku přitlač.",
+    ]
+checks:
+  - [Provázek se prohýbá, "Odtáhni jednu židli o kousek dál. Zkus rukou, jestli brčko klouže."]
+  - [Hrdlo míří dolů, "Přilep druhý proužek. Balónek narovnej, ať hrdlo míří podél provázku."]

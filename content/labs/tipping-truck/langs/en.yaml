@@ -1,30 +1,31 @@
 title: Tipper lorry
-question: 🔮 Predict – How high before the eraser slips?
+question: 🔮 Predict – Eraser, coin or your own load. Which stays in the bed longest?
 materials:
   - item: 📦 Box for the chassis
     detail: about 20 × 8 × 4 cm
-  - item: 📦 Box for the bed
-    detail: base about 15 × 8 cm
-  - item: 📦 Small box for the cab
-    detail: about 4 × 7 × 3 cm
-  - item: 🟨 Tape, glue and scrap card for wheels
+  - item: 📦 Shallow box for the bed
+    detail: about 15 × 8 cm
+  - item: 📄 Template on stiffer paper
+  - item: 🟨 Tape, 📦 thin card
 tools:
-  - item: 🧽 Flat eraser
-  - item: ✂️ Scissors and 📏 ruler
-  - item: ✏️ Pencil and marker
+  - item: 🩹 Flat eraser
+  - item: 🪙 Coins and a flat load you choose
+  - item: ✂️ Scissors and glue
+  - item: 📏 Ruler and 🖊️ marker
 steps:
-  - 🧑 Glue the cab and wheels to the chassis. Open the bed at the back and hinge it with tape.
-  - Lay the eraser flat in the bed’s centre and trace it.
-  - 🧑 Lift the bed slowly by the cab end. At the first slip, measure from table to front bottom edge. If it stays put, record the highest point and “no slip”.
-  - ✅ Lower the bed. Reset at the mark, same side down. Repeat twice.
-rows: [Trial, My guess, Height (cm)]
-variants: [First, Second, Third]
-reason: Gravity pulls the eraser more along a steeper bed. It slips when friction can’t hold it.
-help: Cut off the rear wall of the bed. Steady the chassis and hold the ruler upright. Stop if the hinge peels off.
+  - 🧑 An adult cuts off the bed’s back wall. Cut out the template. Fold the cab. Fix cab and wheels to the chassis.
+  - Tape the bed to the chassis’ back edge. Draw a line 5 cm from the open end. Note your guesses.
+  - Lay the eraser at the line. Hold the cab. Slowly lift the bed’s front with your other hand. It moved? Stop!
+  - Hold the bed still. Stand the gauge beside it. ✅ Note the height of the bottom edge. Try the other loads.
+rows: [Load, My guess (cm), Height (cm)]
+variants: [Eraser, Coin, My load]
+reason: The steeper the bed, the more weight pulls the load along. Friction holds it while it can. Good guess? What slows you on a slide?
+help: Cut a short wall off the bed, down to the floor. Tape sharp corners. Keep coins from small children.
 challenges:
-  - "Call the first slip."
-  - "Compare heights in cm."
-  - "Paper liner. Test your height guess."
+  child: Put rolled tape between 2 coins. Slip higher, lower or the same?
+  teen: Tape paper into the bed. Guess, then measure the eraser’s slip.
+easier: A younger helper loads at the line and calls “it’s off!” at the first move.
+next: The load slid off the bed. When will a whole van tip?
 how: 🛠️ Make the tipper
 why: 💡 Understand tipping
 test: "🧪 Watch the unloading"
@@ -32,21 +33,36 @@ improve: 🚀 Improve the test
 gap: Length of the bed base
 construction:
   - [
-      "Open the tray",
-      "Choose a box with a base about 15 × 8 cm. 🧑 An adult cuts off one short wall right down to the floor of the box. Check that no lip blocks the opening.",
+      "Open the bed",
+      "🧑 An adult cuts one short wall off the shallow box without a lid, right down to the floor. Run a finger along the floor to the open end. There must be no step left.",
     ]
   - [
-      "Make the cab and wheels",
-      "Glue the 4 × 7 × 3 cm cab at the front of the chassis, with the 4 cm side along its length. Draw a windshield and side windows. Use the template or a round object to trace and cut four card wheels 3 cm across. Glue two to each side above the bottom edge.",
+      "Fold the cab",
+      "Cut out the cab along the solid line. Fold it along all the dashes, windows outwards. Put glue on the green tabs and stick them inside the side walls. The bottom stays open. You can draw a driver in the windows.",
+    ]
+  - [
+      "Fit out the chassis",
+      "Glue the wheels and the height gauge to thin card and cut them out. The chassis is a closed box. Stand the cab at its front edge, lamps outwards. Tape it down along the bottom on both sides. Glue two wheels to each side. They must not stick out below the chassis.",
     ]
   - [
       "Tape the hinge",
-      "Set the open end of the bed on the back edge of the chassis. Stick tape inside the bed and fold it over the back edge onto the chassis. Lift the end of the empty bed next to the cab. Does the hinge hold and the bed clear the cab?",
+      "Line up the open end of the bed with the back edge of the chassis. The tape starts inside, on the bed floor. Fold it down over the edge and press it. Lift the front end. Does the bed hold at the back across its full width?",
     ]
   - [
-      "Load the lorry",
-      "Lay the eraser flat in the middle of the bed and trace around it. 🧑 At a clear table, an adult steadies the chassis and holds the ruler upright by the front edge of the bed floor. Put zero at table level. You can use the template scale too. 💡 Tape the paper lining at the edges out of the eraser’s path. Lift as before.",
+      "Draw the start",
+      "Measure 5 cm along the floor from the open end. Make a mark at both side walls. Join them with a line along the ruler. Every load will start behind it.",
     ]
+  - [
+      "Lift the bed",
+      "Stand the lorry on a table. Leave clear space behind the bed. Lay the eraser flat behind the line, in the middle. Hold the cab with one hand. Grip the front wall of the bed with the other and lift slowly. Watch the line.",
+    ]
+  - [
+      "Measure the height",
+      "Did the load move? Stop your hand and keep holding the bed. Let go of the cab and stand the gauge, zero on the table, at the front corner of the bed. How many cm is it at the bottom edge of the floor? 💡 Is the bed high and the load still holds? Bring up the gauge. Stop at 16 cm and note “holds”.",
+    ]
+checks:
+  - ["The bed slid off the chassis", "Stop lifting. Line up the edges and put new tape across the full width."]
+  - ["The load leans on the side wall", "Put it back in the middle, straight at the line. Lift again, more slowly."]
 craft_title: Tipper parts and height gauge
 craft_link: Template
-craft_hint: Trace the wheels and check the cab footprint. Line the strip up with the ruler, zero down (cm). For another run trim the large rectangle to the bed floor. Copy the eraser outline.
+craft_hint: Cut along solid lines and fold along dashes. Glue the wheels and the height gauge to thin card. The numbers on the gauge are centimetres. Leave the square alone, it only checks the print size.

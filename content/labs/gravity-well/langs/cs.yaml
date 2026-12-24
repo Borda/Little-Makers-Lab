@@ -1,48 +1,52 @@
 title: Gravitační jamka
 question: 🔮 Odhadni – Kolik kol udělá kulička při slabém a při silném šťouchnutí?
 materials:
-  - item: 🧦 1 stará punčocha
-    detail: bez nohavic, aspoň 35 × 35 cm
+  - item: 🧦 Staré punčocháče
+    detail: na díl 35 × 35 cm
     alternative: lycra
   - item: ➰ 1 velká gumička
     detail: obepne mísu
   - item: 🟨 Proužek pásky
     detail: 3 cm
 tools:
-  - item: 🥣 1 hluboká mísa
-    detail: Ø 25 cm
-  - item: ⚽ 1 pomeranč a 1 kulička
-    detail: Ø 8 cm a Ø 1,6 cm
-  - item: 🧣 Ručník
+  - item: 🥣 1 mísa
+    detail: Ø 25 cm, hloubka 11 cm
+  - item: 🍊 1 pomeranč a 1 kulička
+    detail: Ø 8 cm a Ø 16 mm
+  - item: 🛀 Ručník, ✏️ tužka, ✂️ nůžky
 steps:
-  - 🥣 Mísu dej na 🧣 ručník. 🧑 Dospělý napne 🧦 punčochu přes mísu a ➰ gumičku dá pod okraj.
-  - ⚽ Polož pomeranč doprostřed. Kam se látka prohnula? 🟨 Na okraj nalep značku z pásky.
-  - ⚽ Pojmenuj družici. Šťouchni slabě podél okraje od značky. Počítej oběhy pomeranče.
-  - Zopakuj středně a silně ze značky. 🧑 Zapiš oběhy. Když kulička vyjede, zastav.
+  - 🥣 Mísu polož na 🧣 ručník. 🧑 Dospělý přes ni napne 🧦 látku a stáhne ji ➰ gumičkou.
+  - ⚽ Polož pomeranč doprostřed. Co udělá látka?
+  - 🟨 Od okraje k pomeranči nalep 3 cm pásky. To je start. Tři tipy zapiš čárkami do tabulky.
+  - Drž kuličku na pásce dvěma prsty. Slabě ji šťouchni podél okraje a pusť. Kdykoli znovu mine pásku, zapiš čárku. Pak šťouchni středně a silně. Vyletí? Zapiš křížek a najdi ji.
 rows: [Šťouchnutí, Můj tip, Počet kol]
-variants: [Slabě, Středně, Silně]
-reason: "Svah stáčí kuličku k pomeranči. Rychlejší může oběhnout víckrát, nebo vyletět. Tak Země drží Měsíc. Látka v prostoru není: dráhu Měsíce ohýbá gravitace."
-help: Kuličky nepatří k dětem do 3 let, po pokusu je spočítejte. Látku napíná dospělý. Mísa stojí na ručníku.
+variants: [Slabé, Střední, Silné]
+reason: "Kulička by jela rovně, ale svah ji stáčí k pomeranči, a tak krouží. Rychlejší může stihnout víc kol, nebo vyletět. Sedí tvůj tip? Měsíc k Zemi stáčí gravitace, bez látky."
+help: Kuličky nepatří k dětem do 3 let, po pokusu je spočítejte. Stříháte a látku napínáte vy.
+easier: Šťouchej jen slabě a počítej kola nahlas s někým dalším.
+next: Co když kolem sebe zatančí dvě koule?
 challenges:
-  - Ukaž zatáčku družice.
-  - Jak se liší počty kol?
-  - Pomeranč sundej s dospělým. Tipni kola. Zkus slabý start.
+  young: Ukazuj prstem, kudy kulička jede. Kde zrychlí?
+  child: O kolik kol se liší slabé a silné šťouchnutí?
+  teen: Sundej pomeranč. Kudy pojede kulička teď? Nakresli tip pod tabulku a slabě šťouchni.
 how: 🛠️ Napni jamku
-why: 💡 Pochop tah jamky
+why: 💡 Pochop kroužení
 test: 🧪 Porovnej tři šťouchnutí
 improve: 🚀 Vylepši pokus
 gap: Průměr mísy
 construction:
   - [
       "Připrav látku",
-      "🧑 Dospělý odstřihne z punčochy nohavice, zbytek rozstřihne a rozloží do jedné vrstvy. Je látka větší než mísa?",
+      "🧑 Dospělý odstřihne z punčocháčů nohavice. Horní díl rozstřihne shora dolů a rozloží. Ustřihne i 3 cm pásky. Polož mísu na látku. Kouká látka všude kolem?",
     ]
   - [
-      "Napni přes mísu",
-      "Polož mísu na ručník. 🧑 Dospělý přetáhne látku přes okraj, napne ji a ➰ gumičkou ovine pod okrajem. Je látka hladká bez záhybů?",
+      "Napni látku přes mísu",
+      "Polož mísu na ručník. 🧑 Dospělý přes ni napne látku a stáhne ➰ gumičku 2 cm pod okraj. Poklepej na látku. Pruží a nemá záhyby?",
     ]
   - [
-      "Polož pomeranč",
-      "⚽ Polož pomeranč doprostřed napnuté látky. Látka se kolem něj prohne. Dotýká se pomeranč dna mísy? Neměl by.",
+      "Zkus, jestli pomeranč visí",
+      "⚽ Polož pomeranč doprostřed látky. Zlehka ho stiskni dolů a pusť. Zhoupne se? Pak visí nade dnem.",
     ]
-  - ["Označ start", "🟨 Nalep na látku u okraje 3 cm pásky. Tady začne každá jízda kuličky. Vidíš značku shora celou?"]
+checks:
+  - ["Pomeranč leží na dně", "Sundej ho. 🧑 Dospělý látku víc napne a znovu ji stáhne gumičkou."]
+  - ["Kulička uvázla o záhyb", "Sundej pomeranč. 🧑 Dospělý povolí gumičku a vyhladí látku do všech stran."]

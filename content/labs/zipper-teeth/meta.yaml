@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: zipper-teeth
 views:
   preview: { position: [1, -8, 24], target: [0, 0, 0.3], lens: 55, size: [1440, 800] }
-  lab: { position: [1, -8, 24], target: [0, 0, 0.3], lens: 56, size: [1440, 710] }
+  lab: { position: [1, -8, 24], target: [0, 0, 0.3], lens: 56, size: [1440, 620] }
 minutes: 15
-age: 5–12
+age: 4–12
+next: cardboard-loom
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 1 cm
+caption: ""
 comparison: drawings/positions.svg

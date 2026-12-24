@@ -1,33 +1,35 @@
 title: Tiled roof
-question: 🔮 Predict – Which joint will keep the paper dry?
+question: 🔮 Predict – How should two tiles lie to keep the paper under them dry?
 materials:
   - item: 🩶 2 strips of kitchen foil
-    detail: 12 × 8 cm
-  - item: 📄 6 pieces of paper towel
-    detail: 6 × 6 cm
-  - item: 💧 60 drops of water
-  - item: 🧻 Dry napkin
+    detail: 12 × 8 cm
+  - item: 🧾 6 pieces of paper towel
+    detail: 6 × 6 cm, 2 more for the challenge
+  - item: 🥛 Mug with a little water
+    detail: for 80 drops
+  - item: 🧾 Dry napkin
 tools:
   - item: 🍽️ Rimmed tray
-    detail: about 22 × 15 cm
-  - item: 🧱 Block 6 cm tall
+    detail: about 22 × 15 cm
+  - item: 🧱 Block 6 cm tall
     alternative: sturdy box
   - item: 🧴 Plastic dropper
     alternative: spoon tipped slowly
-  - item: 📏 Ruler
+  - item: 📏 Ruler and ✏️ pencil
 steps:
-  - Prop up a short end of the tray on the block. Put dry paper in the centre.
-  - Cover the paper with foil tiles. Lay the top tile 2 cm over (A) or under (B) the other.
-  - Say where you expect a leak. 🧑 An adult holds the tiles. Drip 10 drops in the centre, 3 cm below the top edge.
-  - ⏳ After 10 s, dab the drops on the tiles with the napkin. Do not rub. Then lift the tiles. Is the paper dry or wet? Write it down. Replace the paper and try the other joint.
+  - Prop up a short side of the tray. Centre dry paper in it.
+  - Cover the paper with two foil tiles. Lay the upper one 2 cm over the lower one (A) or under it (B).
+  - Show where the water will go. 🧑 An adult holds the tray. Put a finger on the edge of the joint. Drip 10 drops in the middle, 3 cm from the top edge.
+  - ⏳ Wait 10 s. Soak up the drops, do not rub. Lift the tiles. Is the paper dry? Write it down. Dry it all, change the paper and try the other joint.
 rows: [Round, Joint A, Joint B]
 variants: ["1", "2", "3"]
-reason: Did you guess right? Water runs from the top tile onto the next. The other way, it can slip inside. That is why roof tiles overlap with the upper one lying over the lower.
-help: Please help with the water. Steady the tray and tiles on a table. Stop and wipe up spills at once.
+reason: Did your guess come true? In A, water runs down onto the lower tile and misses the gap. In B it hits that tile's edge and can run under it. Which tile is on top on a roof outside?
+help: Please do help with the water. Hold the tray. If water spills, stop and wipe it up at once.
 challenges:
-  - Announce rain and show the expected leak.
-  - Count dry papers for both joins.
-  - Guess the patch with 3 cm overlap. Check after 10 drops and 10 s.
+  child: How many papers stayed dry with A and how many with B?
+  teen: What will a 3 cm overlap do? Guess. Try both joints.
+easier: A younger helper announces the rain and counts the drops aloud.
+next: Tiles led the rain down a roof. Where will cloth lead it?
 how: 🛠️ Build the roof
 why: 💡 Understand the flow
 test: 🧪 Test both joints
@@ -36,17 +38,38 @@ gap: Tile overlap
 construction:
   - [
       "Raise one end",
-      "Slide a 6 cm tall block under the middle of one short end of the tray. Leave the other end on the table. Check that the tray does not rock.",
+      "On a table, slide a 6 cm tall block under the middle of one short side of the tray. Leave the other end on the table. Check that the tray does not rock.",
     ]
   - [
       "Lay down dry paper",
-      "Place a dry 6 × 6 cm square of paper towel in the middle of the tray. Smooth it flat and check that its sides run parallel to the edges of the tray.",
+      "Put a dry 6 × 6 cm square of paper towel in the middle of the tray. Smooth it flat. Its sides should run parallel to the edges of the tray.",
     ]
   - [
       "Cover the lower part",
-      "Lay the first tile with its long 12 cm side across the slope. Set its upper edge 1 cm uphill from the centre of the paper. A 2 cm strip of paper still shows at the top.",
+      "Lay the lower tile with its long 12 cm side across the slope. A strip of paper 2 cm wide should still show at the top.",
     ]
   - [
-      "Switch the layers",
-      "🧑 An adult holds the tray and tiles. Lay the upper tile 2 cm over the lower one (A). For B, tuck it the same distance underneath. Check that all the paper is hidden.",
+      "Lay the upper tile",
+      "For joint A, lay the upper tile 2 cm over the lower one. For joint B, tuck it 2 cm under the lower one. Is all the paper hidden?",
+    ]
+  - [
+      "Hold and drip",
+      "🧑 An adult holds the tray. Press both tiles down with one finger at the edge of the joint. With your other hand, drip 10 drops on one spot in the middle, 3 cm from the top edge of the roof. Wipe up any spilled water at once.",
+    ]
+  - [
+      "Soak up the drops",
+      "⏳ Wait 10 s after the last drop. Lay the napkin on the wet spots and just press it. Do not rub, so that the tiles stay put. Did the drops stop short of the joint? Smooth the foil and repeat the round.",
+    ]
+  - [
+      "Uncover the paper",
+      "Hold both tiles at the joint and lift them together. Paper with no patch is dry. Even a small patch means wet. Then dry the tray and both sides of the tiles.",
+    ]
+checks:
+  - [
+      "The tiles have slid apart",
+      "Lay them again with a 2 cm overlap and hold them with a finger at the edge of the joint. Take fresh paper and start again.",
+    ]
+  - [
+      "The water runs off to the side",
+      "Move the block exactly under the middle of the short side. Smooth the foil. Take fresh paper and start again.",
     ]

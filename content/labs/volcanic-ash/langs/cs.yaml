@@ -1,31 +1,32 @@
 title: Popel ze sopky
 craft_link: Mapa
 craft_title: Mapa sopky a vesnic
-craft_hint: Každý barevný řádek pod mapou je jeden výbuch. Vypisuje vesnice, kam dopadl jeho popel.
+craft_hint: Každý barevný řádek pod mapou je jeden výbuch. Vypisuje vesnice, kam dopadl jeho popel. Shora jde červený, modrý a zelený.
 question: 🔮 Odhadni – Ke kterému číslu na okraji mapy foukal vítr při červeném výbuchu?
 materials:
-  - item: 📄 Mapa sopky
+  - item: 🗺️ Mapa sopky
     detail: vytiskni ji na 100 %
     alternative: obkresli ji přes okno
 tools:
-  - item: 🖍️ Pastelky
+  - item: 🌈 Pastelky
     detail: červená, modrá, zelená
   - item: 📏 Pravítko
     detail: aspoň 15 cm
   - item: ✏️ Tužka
 steps:
-  - Přečti si červený řádek pod mapou. Tipni číslo větru a zapiš ho.
-  - 🖍️ Vybarvi červeně všechny vesnice z řádku. Kde na mapě leží? Vyber vesnici pro hlášení.
-  - 📏 Přilož hranu pravítka na tečku v sopce a veď ji středem červeného pásu. ✅ Zapiš číslo, kam míří.
-  - Stejně vybarvi modrý a zelený řádek. Porovnej tipy s čísly.
-rows: [Výbuch, Můj tip, Číslo u pravítka]
+  - 🗺️ Najdi na mapě první vesnici z červeného řádku. ✏️ Tipni číslo větru a zapiš ho.
+  - 🌈 Vybarvi červeně všechny vesnice z řádku. Kde kolem sopky leží?
+  - 📏 Polož hranu pravítka na tečku v sopce a otoč ji přes všechny tři vesnice. ✏️ Veď podél ní čáru od tečky přes vesnice k okraji. ✅ Zapiš nejbližší číslo.
+  - Stejně prozkoumej modrý a pak zelený řádek. Nejdřív vždy tipni!
+rows: [Výbuch, Můj tip, Číslo u čáry]
 variants: [Červený, Modrý, Zelený]
-reason: Jemný popel je lehký a vítr ho při pádu odnáší. Proto vybarvené vesnice leží v pásu po větru. Vyšel ti tip? Tak odnáší vítr i kouř z komína. Mapa vynechává výšku, velikost zrn a měnící se vítr.
-help: Mapu vytiskněte, nebo ji dítě obkreslí. Tip nechte na dítěti, nenapovídejte.
+reason: Jemný popel je lehký a vítr ho při pádu odnáší, proto barevné vesnice leží v pásu jen na jedné straně sopky. Vyšel ti tip? Stejně vítr odnáší kouř z komína. Skutečný vítr se mění s výškou.
+help: Mapu vytiskněte na 100 %, nebo ji dítě obkreslí přes okno. Tip nechte na dítěti, nenapovídejte.
 challenges:
-  - Ukaž trasu od vesnice k sopce.
-  - Porovnej tip a číslo u pravítka. O kolik čísel se liší?
-  - Tipni číslo bez své vesnice. Zakryj ji a přeměř směr.
+  child: Změř od tečky v sopce ke středu nejbližší a nejvzdálenější červené vesnice. O kolik mm dál popel doletěl?
+  teen: Zvol nové číslo větru. Od oka nakresli tři vesnice v jeho pásu. Kolik jich protne hrana pravítka?
+easier: Vybarvi jen červené vesnice a ukaž prstem, kam od sopky foukal vítr.
+next: Co staví sopky pod mořem? Nech růst oceánské dno!
 how: 🛠️ Připrav mapu
 why: 💡 Pochop pás popela
 test: 🧪 Najdi směr větru

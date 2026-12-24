@@ -1,52 +1,67 @@
 title: Výložník jeřábu
-question: 🔮 Odhadni – Jak se změní náklon špičky ramene, když slepíš jeho volné okraje?
+question: 🔮 Odhadni – Které rameno jeřábu kolíček víc zkroutí, volné, nebo slepené?
 materials:
-  - item: 📦 Tenký karton
-    detail: 24 × 14 cm a ústřižek
+  - item: 📦 Tenký karton od cereálií
+    detail: 14 × 21 cm
   - item: 🥤 Rovné brčko
-    detail: 12 cm
+    detail: 20 cm
   - item: 🟨 Papírová páska
 tools:
-  - item: 📚 Knihy
-  - item: 📏 Pravítko a úhloměr
-  - item: ✏️ Tužka
-  - item: ✂️ Nůžky
-  - item: 🧷 Lehký kolíček
+  - item: 📚 Knihy na sobě
+    detail: celkem 12 cm, a jedna těžká navrch
+  - item: 📏 Pravítko
+    detail: 30 cm
+  - item: ✏️ Tužka, 🖊️ červený fix a ✂️ nůžky
+  - item: 🧷 2 stejné kolíčky na prádlo
 steps:
-  - 🧑 Přehni karton podle obrázků. Sevři rameno mezi knihy.
-  - Jako jeřábník tipni, který konec klesne. 🧑 Odečti úhel brčka. Připni kolíček. Zapiš nový úhel.
-  - Sundej kolíček. Slep okraje ramene po celé vyčnívající délce.
-  - Odečti úhel znovu bez kolíčku a s ním na stejné značce.
-rows: [Spoj, Bez kolíčku (°), S kolíčkem (°)]
-variants: [Volný, Slepený, Opakování]
-reason: Ve slepeném rameni se při kroucení přenáší síla kolem celé stěny. Rameno se tak kroutí hůř. Podobný tvar mají ramena jeřábů.
-help: Dohlédněte na střih. Při odečtu držte úhloměr. Při posunu knih nebo lámání kartonu kolíček sundejte.
+  - Vystřihni rameno podle šablony. Ohni ho podél čtyř čar.
+  - Přilep brčko pod špičku. Jazyk ramene přiklop těžkou knihou. Jeden okraj nahoře zvedni.
+  - Tipni si. Změř výšku konce brčka se značkou. Připni kolíček na značku a změř ji znovu. O kolik klesla?
+  - Sundej kolíček. Slep okraje po celé délce. Vrať rameno mezi knihy a obě výšky změř znovu.
+rows: [Okraje, Bez kolíčku, S kolíčkem]
+variants: [Volné, Slepené, Do půlky]
+reason: Při kroucení se volné okraje po sobě posouvají podél ramene. Páska posun zastaví, a tak se rameno kroutí hůř. Vyšel ti tip? Zkruť papírovou ruličku. Pak ji podélně rozstřihni a zkus to znovu.
+help: Dohlédněte na stříhání. Knihy postavte dál od kraje stolu. Kývavý stos srovnejte.
 challenges:
-  - Ohlas, když tvůj konec brčka klesne.
-  - Jak se liší pokles úhlu před a po slepení?
-  - Tipni úhel s kolíčkem naproti značce. Přepni a změř s dospělým.
-how: 🛠️ Slož výložník
+  teen: Odlep pásku od špičky do půlky ramene. Tipni pokles a změř obě výšky.
+easier: Mladší pomocník připíná kolíček na značku a hlásí, který konec klesl.
+next: Rameno zpevnila páska. Co zpevní skládanou střechu?
+how: 🛠️ Slož rameno
 why: 💡 Pochop spoj
-test: 🧪 Změř zkroucení
-improve: 🚀 Vylepši výložník
+test: 🧪 Měř výšku v milimetrech
+improve: 🚀 Vylepši rameno
 gap: Vyčnívající délka
 construction:
   - [
-      "Duté rameno",
-      "🧑 Vystřihni karton 24 × 14 cm. Na kratší straně odměř 2, 5, 9 a 12 cm. Podél každé značky narýsuj čáru rovnoběžnou s dlouhou hranou. Přehýbej přes pravítko do pravých úhlů. Dva krajní pásy vytvoří nahoře volný spoj. Jeden pás mírně zvedni, aby se okraje nedotýkaly.",
+      "Vystřihni rameno s jazykem",
+      "Vystřihni šablonu a obkresli ji na karton. Bez šablony narýsuj délky z obrázku. Celý karton měří 14 × 21 cm. Narýsuj i čtyři přerušované čáry. Vystřihni tvar po obrysu. Úzký jazyk nech připojený.",
     ]
   - [
-      "Pevný konec",
-      "Namotej ústřižek do válečku dlouhého 5 cm. Zasuň jej do zadního konce a přimáčkni tak, aby vyplnil dutinu. Na stejném konci vyznač 5 cm. 🧑 Vsuň rameno mezi knihy až po značku. Knihy drž dál od kraje stolu.",
+      "Ohni čtyři čáry",
+      "Přilož pravítko k čáře. Ohni karton podél něj nahoru. Stejně ohni všechny čtyři čáry. Vznikne duté rameno s volnými okraji nahoře. Jeden okraj trochu zvedni. Je mezi okraji mezera?",
     ]
   - [
-      "Brčko s kolíčkem",
-      "Páskou připevni brčko napříč pod špičku ramene. Nech přečnívat stejně na obou stranách. Na jednom konci udělej značku 5 cm od středu. Při zátěži připni kolíček na značku. Mezi okraji ramene musí v prvním pokusu zůstat mezera. Pokud zmizí, sundej kolíček a použij lehčí.",
+      "Přilep brčko",
+      "Otoč rameno dnem nahoru. Najdi střed brčka. Polož ho napříč 1 cm od špičky, středem na střed ramene. Přelep ho páskou. Na jedné straně odměř od středu 9 cm a udělej červenou značku.",
     ]
   - [
-      "Úhel od konce",
-      "Dívej se přímo od volného konce. Dospělý drží úhloměr proti brčku. Při každém odečtu srovná střed úhloměru se středem brčka a spodní hranu se stolem. Otoč stupnici dolů. Odečti úhel na straně kolíčku. Míří-li vzhůru, odečti druhý konec a připiš minus. V pokusu B spoj okraje páskou a odečti oba úhly znovu.",
+      "Sevři jen jazyk",
+      "Postav stos knih vysoký 12 cm. Otoč rameno brčkem dolů. Dutou část polož 2 cm na knihy. Těžkou knihu polož na jazyk těsně za dutou část. Stěn ani okrajů se nedotýká. Drží rameno samo?",
     ]
-craft_title: Ohyby a úhloměr
+  - [
+      "Změř výšku a připni kolíček",
+      "Postav pravítko nulou na stůl vedle konce se značkou. Přečti výšku brčka v milimetrech. Zapiš ji. Připni kolíček na červenou značku. Počkej, až se přestane houpat. Přečti výšku znovu. Rozdíl je pokles.",
+    ]
+  - [
+      "Slep okraje",
+      "Sundej kolíček. Vyndej rameno a polož ho na stůl. Srovnej okraje k sobě. Lep pásku od špičky až k jazyku. Nikde nesmí zbýt mezera. Vrať rameno 2 cm na knihy a měř stejně jako předtím.",
+    ]
+checks:
+  - ["Horní kniha tlačí na stěny", "Okraje se pak nemohou posouvat. Odsuň knihu, ať drží jen jazyk."]
+  - [
+      "S volnými okraji konec skoro neklesl",
+      "Zvedni okraj výš. Nestačí to? Připni hned vedle druhý kolíček. Pro slepené okraje pak použij také oba.",
+    ]
+craft_title: Rameno s jazykem
 craft_link: Šablona
-craft_hint: Obdélník se čtyřmi ohyby obkresli dvakrát za sebou na délku 24 cm. Malý obdélník měří zasunutí. Úhloměr dej za brčko obloukem dolů. Dílek je 5°.
+craft_hint: Vystřihni papírovou šablonu po plné čáře a obkresli ji na tenký karton. Podél přerušovaných čar budeš karton ohýbat. Úzký jazyk neodstřihni, přijde mezi knihy.

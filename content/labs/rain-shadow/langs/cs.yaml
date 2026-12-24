@@ -1,25 +1,26 @@
 title: Déšť za horou
-question: 🔮 Odhadni – Co změní vítr z druhé strany?
+question: 🔮 Odhadni – Na které straně hory naprší víc, když se vítr otočí?
 materials:
-  - item: 📄 Tvrdý papír A4
-  - item: 🟨 Páska
+  - item: 📄 1 tvrdý papír A4
+  - item: 🟨 Papírová páska
 tools:
-  - item: 🥛 Kelímek a 6 velkých žetonů
-    alternative: kolečka z papíru
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 🥛 Nízký kelímek široký 8 cm, 6 žetonů přes 4 cm
+    alternative: nebo papír 5 × 5 cm
+  - item: 📏 Pravítko 30 cm, ✏️ tužka a ✂️ nůžky
 steps:
-  - Přehni list kratšími okraji k sobě. Rozevři je 24 cm od sebe a přilep ke stolu. Označ A a B. Vyber svou vesnici.
-  - Nes kelímek se 6 žetony od A přes vrchol k B. Cestou do kopce polož dvakrát 2 žetony na stůl u paty.
-  - Z kopce nic neodkládej. ✅ Zapiš žetony deště na obou stranách. Vrať všech 6 a začni od B.
-  - Vrať do kelímku 6 žetonů. Jdi po stole kolem hory od A k B. Nikde nestoupáš, nic neodkládej. Zapiš 0 a 0.
-rows: [Trasa, Déšť A, Déšť B]
-variants: [A–B, B–A, Rovina]
-reason: Vzduch stoupá do svahu a chladne, a tak se z páry srazí kapky a prší. Za horou vzduch klesá a ohřívá se. Většinu vody už ztratil, proto tam prší méně. Tomu se říká srážkový stín.
-help: Nabídněte žetony širší než 4 cm. Pomozte odměřit 24 cm a zapsat počty.
+  - Postav horu podle další strany.
+  - Kde víc naprší – u A, u B, nebo nikde? Zapiš tip pro každou cestu. Dej 6 žetonů do kelímku u A.
+  - Nes kelímek od A přes vrchol k B. Na každé zastávce do kopce polož 2 žetony na stůl k A, z kopce žádný.
+  - ✅ Zapiš počty u A i u B a vrať všech 6. Jdi z B do A, žetony dávej k B. Zapiš, vrať všech 6 a posuň kelímek z A do B po stole kolem hory. Tam nic nepokládej.
+rows: [Cesta, Můj tip, Žetony A / B]
+variants: [A–B, B–A, Kolem hory]
+reason: Žetony ubývaly, jen když kelímek stoupal. Vítr tlačí vlhký vzduch do skutečné hory. Vzduch stoupá a chladne, proto se z páry srazí kapky a prší. Za horou klesá a ohřívá se, a tak tam prší méně. To je srážkový stín. Vyšel ti tip?
+help: Žetony pod 4 cm by malé dítě mohlo spolknout. Pomozte odměřit 24 cm.
 challenges:
-  - Tipni déšť u své vsi a ukaž žetony.
-  - Kolik zbude žetonů za horou?
-  - Tipni rozdíl pro svou ves. Začni z každé strany se 6. Porovnej počty.
+  child: O kolik žetonů se liší déšť u A na cestě A–B a na cestě B–A?
+  teen: Hora povyrostla. Přidej na oba svahy zastávku 12 cm od přehybu. Kolik ze 6 žetonů dojede z A do B? Tipni a ověř.
+easier: Mladší dítě dělá déšť. Při stoupání vyndává žetony a nahlas je počítá.
+next: Vzduch chladl a pršelo. Přivolej kapky na pokličku!
 how: 🛠️ Postav horu v cestě větru
 why: 💡 Pochop srážkový stín
 test: 🧪 Spočítej déšť
@@ -28,17 +29,16 @@ gap: Šířka hory
 construction:
   - [
       "Slož list napůl",
-      "Polož tvrdý papír A4 na šířku. Přilož pravý krátký okraj k levému. Srovnej rohy a přejeď prstem po přehybu. Tady bude vrchol.",
+      "Polož papír delší stranou směrem k tobě. Chyť pravý krátký okraj a přilož ho k levému. Srovnej rohy a přejeď prstem po přehybu. Tady bude vrchol. Žetony z papíru? Nastříhej 6 čtverečků se stranou 5 cm.",
     ]
   - [
-      "Rozevři horu",
-      "Otoč list přehybem nahoru. Oba krátké okraje postav na stůl. Roztáhni je 24 cm od sebe. Změř vzdálenost vpředu i vzadu.",
+      "Vyznač zastávky",
+      "List rozlož a otoč, aby přehyb vystupoval nahoru. Přilož nulu pravítka k přehybu u spodního okraje. Na 5 cm a na 10 cm udělej krátkou čáru. Totéž udělej na druhé půlce. Doprostřed levé půlky napiš A, doprostřed pravé B.",
     ]
   - [
-      "Upevni oba svahy",
-      "Přelep každý krátký okraj páskou až na stůl. K levé patě hory napiš A a k pravé B. Pusť vrchol a ověř, že se svahy nerozjíždějí.",
+      "Postav a přilep horu",
+      "Ustřihni 4 kousky pásky. Postav list na oba krátké okraje, přehybem nahoru. Přilep okraj u A dvěma kousky. Změř od něj na stole 24 cm, posuň tam okraj u B a přilep ho také dvěma. Hora stojí sama.",
     ]
-  - [
-      "Naplň kelímek",
-      "Dej do kelímku všech 6 žetonů širších než 4 cm. Postav ho vedle A. U obou svahů nech na stole místo pro žetony, které budou představovat déšť.",
-    ]
+checks:
+  - ["Hora se rozjela", "Páska povolila. Vrať okraje na 24 cm od sebe a přilep je novou páskou."]
+  - ["Žetony leží u A i u B", "Pokládej je jen do kopce. Vrať všech 6 do kelímku a projdi tuto cestu znovu."]

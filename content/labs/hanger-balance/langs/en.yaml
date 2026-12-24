@@ -1,46 +1,61 @@
 title: Coat hanger scales
-question: 🔮 Predict – How many coloured pencils will balance the eraser?
+question: 🔮 Predict – How many pencils balance the eraser?
 materials:
-  - item: 🥛 2 matching cups
-    detail: Ø 7 cm, 7.5 cm tall
-  - item: 🧶 2 strings, 26 cm each, and 🟨 tape
-  - item: 🪝 Symmetric hanger with notches
+  - item: 🥛 2 matching clear cups
+    detail: Ø 7 × 7.5 cm
+  - item: 🧶 2 strings, 26 cm each, and 🟨 tape
+  - item: 👕 Symmetric hanger with notches
 tools:
-  - item: 🪑 Stable drying rack
-  - item: 📏 Ruler and ✂️ scissors
-  - item: ✏️ Matching coloured pencils (9 cm) and 🧽 eraser
+  - item: 🧺 Stable drying rack, 📏 ruler, ✂️ scissors
+  - item: 🌈 12 matching coloured pencils (9 cm)
+  - item: 🩹 Eraser, 🪙 2 coins, 📄 A5 paper
 steps:
-  - 🧑 Hang the hanger on the drying rack. The notches must be equally far from the hook.
-  - 🟨 Tape the ends of each string on opposite sides below the cup rim and the midpoints into the notches. Does one empty cup hang higher? Stick a bit of tape on it.
-  - Put the eraser on the left. Record your guess. Add pencils one at a time on the right and let the scales settle.
-  - ✅ Record the count at balance or both counts at the tipping point. Take out the pencils and repeat.
-rows: [Trial, Guess (pencils), Result (pencils)]
-variants: ["1", "2", "3"]
-reason: Both arms are the same length, so the heavier cup turns the hanger harder and dips. The hanger hangs level only when both cups carry the same weight. Old balance scales worked this way.
-help: Secure the rack. Stop if it moves. Put strings away.
+  - Check that both notches are equally far from the hook. 🧑 An adult secures the rack. Hang the hanger on it.
+  - Tape the string ends on opposite sides below a cup rim. Hook the middle into a notch and tape it. Hang the second cup too. Is one higher? Stick tape on it.
+  - Put the eraser on the left. Record your guess. Add pencils one at a time on the right. Wait each time until they stop.
+  - ✅ Stop when level or tipped over. Record the count. Empty the cups. Weigh the coins and paper ball.
+rows: [Item, Guess (pencils), Price (pencils)]
+variants: [Eraser, 2 coins, Paper ball]
+reason: The notches are equally far from the hook, so the heavier cup turns the hanger harder and sinks. Size does not decide. Did you guess right? Try it on a seesaw.
+help: Secure the rack. If it moves, stop the test. Put the strings away.
 challenges:
-  - "Guess a pencil price."
-  - "Count at the tip."
-  - "Guess the tip count, taking pencils away."
+  child: Choose your own item. Does it cost more than the eraser?
+  teen: Add the eraser and coin prices. Weigh both. Same count?
+easier: Put one thing in each cup. Which one sinks?
+next: Will a hammer stay up when it hangs under a ruler?
 how: 🛠️ Build the scales
 why: 💡 Understand weighing
-test: "🧪 Weigh the shop’s rubber"
+test: "🧪 Weigh the shop’s goods"
 improve: 🚀 Improve the scales
 gap: Notch spacing
 construction:
   - [
-      "Hang the coat hanger",
-      "🧑 An adult secures the drying rack and helps you hang the hanger. Measure from the centre of the hook to each notch. Both distances should match, for example 17 cm.",
+      "Measure the hanger",
+      "Lay the hanger on a table. Measure from the centre of the hook to the right notch, then to the left one. Both numbers should match, for example 17 cm. If they differ, use another hanger.",
     ]
   - [
-      "Make two handles",
-      "Cut two 26 cm strings. Tape the ends of each string to opposite sides of one cup, just below the rim on the outside. Lift the handles and check they are equally high.",
+      "Prepare the strings",
+      "Cut 26 cm of string. Fold it in half, ends together. Colour the bend with a pencil. This is the middle of the handle. Prepare the second string the same way.",
     ]
   - [
-      "Secure the handles",
-      "Lift each handle straight above the centre of its cup to find its midpoint. Hook that point into a notch and tape it there. Check that the strings cannot slip sideways.",
+      "Tape on the handles",
+      "Tape both string ends to the outside of a cup, just below the rim. Seen from above, the tapes sit exactly opposite each other. Lift the cup by the coloured middle. Does it hang straight? Make the second one too.",
+    ]
+  - [
+      "Hang the hanger",
+      "🧑 An adult opens and secures the rack. Hook the hanger over the middle rail from above. Tap it gently. It should swing freely. If the rack moves too, stop and call the adult.",
+    ]
+  - [
+      "Fit the handles",
+      "Slip a handle over the end of the hanger. One string is in front, the other behind. Lay the coloured middle in the notch and tape over it. Fit the second cup the same way.",
     ]
   - [
       "Level the empty scales",
-      "Let the empty cups hang freely. Compare the rim heights. Stick a bit of tape on the cup that hangs higher. Add more until the rims are level. The bottoms should clear the rack even when the hanger tilts a little.",
+      "Wait until the cups stop. Stick a bit of tape on the one that hangs higher. Add more until both rims are level. Now you can weigh.",
     ]
+checks:
+  - [
+      The handle slipped out of the notch,
+      "Put the coloured middle back in the notch. Tape over it with new tape and level the empty scales again.",
+    ]
+  - [A cup leans on the rack, "Slide the hanger along the rail until both cups hang freely. Then weigh again."]

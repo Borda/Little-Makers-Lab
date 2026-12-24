@@ -1,23 +1,44 @@
 title: Interleaved notebooks
-question: 🔮 Predict – How many sheets will hold them together?
+question: 🔮 Predict – How many sheets will hold two notebooks without glue?
 materials:
-  - item: 📚 2 matching A5 notebooks
-    detail: at least 24 sheets each
+  - item: 📄 2 matching A5 notebooks
+    detail: at least 30 sheets each
 tools:
-  - item: 📏 Ruler, 🖊️ pencil
+  - item: 📏 Ruler and ✏️ pencil
 steps:
-  - Open the notebooks on a table, spines out. Overlap the back covers by 8 cm. Fold the sheets aside.
-  - 🧑 With an adult, alternate pages into the middle. Stop at 4 from each. Pick a count for a firm handshake.
-  - Predict first. Pull the spines straight apart, slowly and gently. Record if the sheets slipped.
-  - ✅ Unfold the sheets. Repeat with the same overlap and pull for 12, then 24 sheets each.
-rows: [Sheets per book, My guess, Slipped]
+  - Lay the spines out. Fold sheets and front covers out. Overlap the back covers by 8 cm.
+  - 🧑 Lay the first two sheets with an adult. Go on, left then right. Stop at 4 from each.
+  - Write a guess. Hold both outer edges. Pull gently apart, like opening a drawer. Did sheets slide?
+  - ✅ Unfold the sheets. Try 12, then 24 from each with the same overlap and pull.
+rows: [Sheets per book, My guess, Slid]
 variants: [4 sheets, 12 sheets, 24 sheets]
-reason: When you pull, angled sheets press the layers together. Friction between sheets then slows their sliding. More sheets mean more squeezed layers, so the grip grows fast.
+reason: The pull presses the slanting sheets together and friction slows their sliding. More sheets rub in more places, so they hold more. Was your guess right? Fibres in twisted thread hold similarly.
 help: Help with the first pair of sheets. Work mid-table. Stop pulling if the paper crumples.
+easier: Interleave just 2 sheets from each notebook and pull. What do they do?
+next: More sheets, more friction. What will string do with more turns round a spoon?
 challenges:
-  - Call when the books let go.
-  - How many pages held?
-  - Guess movement at 6 cm. Unweave. Keep the count and pull.
+  child: At what count do the sheets stop sliding? Try between 4 and 24.
+  teen: Change the overlap to 6 cm. Keep count and pull the same. First guess what will change.
+construction:
+  - [
+      "Open them outwards",
+      "Lay the notebooks side by side, back covers down. Spines point outwards. Fold the front cover and all the sheets out over the spine. The back covers stay in the middle.",
+    ]
+  - [
+      "Overlap the covers",
+      "On one back cover, measure 8 cm from the free edge. Make two pencil marks there. Slide the other notebook in until its cover edge lies on the marks.",
+    ]
+  - [
+      "Alternate the sheets",
+      "Take one sheet from the left and lay it in the middle. Lay one sheet from the right on top. Keep swapping sides and count. The spines must not move.",
+    ]
+  - [
+      "Pull the edges",
+      "Hold the outer edges, cover and sheets. Put fingers below, thumbs on top. Pull straight along the table and watch the middle. Stop if the sheets move or the paper crumples.",
+    ]
+checks:
+  - ["Two sheets of one book touch", "Turn the upper one back out. Now use the other notebook."]
+  - ["The paper crumples", "Stop pulling and smooth the sheets. Next time pull straight along the table."]
 how: 🛠️ Interleave sheets
 why: 💡 Understand friction
 test: 🧪 See when they hold

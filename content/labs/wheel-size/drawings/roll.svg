@@ -1,21 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="490" height="158" viewBox="-35 0 490 158">
-  <!-- The centres move one rim length. Each lighter middle view shows the tape halfway round. -->
-  <g transform="translate(30 0)" stroke="#153449" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
-    <path fill="none" d="M-50 86H412M-50 148H412"/>
-    <path d="M48 86H299.3M48 148H205.1" stroke="#066E69" stroke-width="6"/>
-    <g id="large" transform="translate(48 46)">
-      <circle r="40" fill="#2469B4"/>
-      <path d="M-5 0H5V38H-5Z" fill="#FFE155" stroke-width="2.5"/>
-    </g>
-    <use xlink:href="#large" x="251.3"/>
-    <use xlink:href="#large" transform="translate(221.7 92) rotate(180)" opacity=".55"/>
-    <g id="small" transform="translate(48 123)">
-      <circle r="25" fill="#FC7344"/>
-      <path d="M-5 0H5V23H-5Z" fill="#FFE155" stroke-width="2.5"/>
-    </g>
-    <use xlink:href="#small" x="157.1"/>
-    <use xlink:href="#small" transform="translate(174.5 246) rotate(180)" opacity=".55"/>
-    <path d="M98 46H123M114 37L123 46L114 55M224 46H249M240 37L249 46L240 55M80 123H94M88 117L94 123L88 129M159 123H173M167 117L173 123L167 129"
-          fill="none" stroke="#066E69" stroke-width="4.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 146" stroke-linecap="round" stroke-linejoin="round">
+  <title>One turn of a large and a small lid</title>
+  <path d="M20 84H470" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <circle cx="80" cy="44" r="40" fill="#3F8FD0" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M115.0 56.6A37.2 37.2 0 0 1 67.4 79.0A44.6 44.6 0 0 0 115.0 56.6Z" fill="#2A6DB0"/>
+  <path d="M51.2 32.8Q56.8 17.6 72.0 14.0" fill="none" stroke="#CDE9FB" stroke-width="2.6"/>
+  <g transform="translate(80 44)">
+    <rect x="-5" y="0" width="10" height="38.4" rx="0" fill="#FFDB3A" stroke="#8A5A12" stroke-width="1.6"/>
   </g>
+  <circle cx="80" cy="44" r="38" fill="none" stroke="#066E69" stroke-width="6"/>
+  <circle cx="331.3" cy="44" r="40" fill="#3F8FD0" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M366.3 56.6A37.2 37.2 0 0 1 318.7 79.0A44.6 44.6 0 0 0 366.3 56.6Z" fill="#2A6DB0"/>
+  <path d="M302.5 32.8Q308.1 17.6 323.3 14.0" fill="none" stroke="#CDE9FB" stroke-width="2.6"/>
+  <g transform="translate(331.3 44)">
+    <rect x="-5" y="0" width="10" height="38.4" rx="0" fill="#FFDB3A" stroke="#8A5A12" stroke-width="1.6"/>
+  </g>
+  <circle cx="331.3" cy="44" r="38" fill="none" stroke="#066E69" stroke-width="6"/>
+  <path d="M80 84H331.3" fill="none" stroke="#066E69" stroke-width="6"/>
+  <path d="M134 44L277.3 44M268.2 37.79L277.3 44L268.2 50.21" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M20 141H470" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <circle cx="80" cy="116" r="25" fill="#FC7344" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M101.9 123.9A23.2 23.2 0 0 1 72.1 137.9A27.9 27.9 0 0 0 101.9 123.9Z" fill="#C9471F"/>
+  <path d="M62.0 109.0Q65.5 99.5 75.0 97.2" fill="none" stroke="#FFC3AC" stroke-width="2.6"/>
+  <g transform="translate(80 116)">
+    <rect x="-5" y="0" width="10" height="24" rx="0" fill="#FFDB3A" stroke="#8A5A12" stroke-width="1.6"/>
+  </g>
+  <circle cx="80" cy="116" r="23" fill="none" stroke="#066E69" stroke-width="6"/>
+  <circle cx="237.1" cy="116" r="25" fill="#FC7344" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M259.0 123.9A23.2 23.2 0 0 1 229.2 137.9A27.9 27.9 0 0 0 259.0 123.9Z" fill="#C9471F"/>
+  <path d="M219.1 109.0Q222.6 99.5 232.1 97.2" fill="none" stroke="#FFC3AC" stroke-width="2.6"/>
+  <g transform="translate(237.1 116)">
+    <rect x="-5" y="0" width="10" height="24" rx="0" fill="#FFDB3A" stroke="#8A5A12" stroke-width="1.6"/>
+  </g>
+  <circle cx="237.1" cy="116" r="23" fill="none" stroke="#066E69" stroke-width="6"/>
+  <path d="M80 141H237.1" fill="none" stroke="#066E69" stroke-width="6"/>
+  <path d="M119 116L198.1 116M189 109.8L198.1 116L189 122.2" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

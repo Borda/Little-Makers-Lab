@@ -1,45 +1,63 @@
 title: Pasta finger joints
-question: 🔮 Predict – How will adding stops change the bend of a finger?
+question: 🔮 Predict – How far will a pasta finger bend, and how far with added stops?
 materials:
-  - item: 🍝 2 matching pasta tubes
-    detail: straight ends, 12–15 mm in diameter
-  - item: 📦 2 card stops, 2 × 1 cm, 4 mm thick
-  - item: 📄 1 sheet, 🟨 tape
+  - item: 🍝 2 matching dry pasta tubes
+    detail: straight ends, about 4 cm, 12–15 mm wide
+  - item: 📦 4 card pieces 2 × 1 cm, 4 mm thick
+  - item: 📄 1 sheet of A4, 🟨 sticky tape
 tools:
-  - item: 📏 Ruler, ✏️ pencil, 🖍️ marker
-  - item: ✂️ Scissors for an adult
+  - item: 📏 Ruler, ✏️ pencil, 🖊️ marker
+  - item: ✂️ Scissors for tape and card
 steps:
-  - Lay the tubes end to end on a dry table with a 1 cm gap. Tape them together along one side.
-  - 🧑 Ask for the stops. Set them aside. Tape A to the sheet. Draw a mark across the tape onto the sheet.
-  - Pick a target for B. Turn B with its centre mark over the paper mark. At contact, trace B.
-  - ✅ Straighten B. Tape the stops opposite the hinge. Bend and trace again. Restart if the tape slips or buckles.
-rows: [Setup, Guess, Trace]
+  - Mark the tubes A and B. Lay them on the sheet 1 cm apart. Tape the side facing you.
+  - Tape A to the sheet. Dot the start at the end of B. Mark your guess with a cross.
+  - Hold A and gently push B away from you with the tape taut. Stop at the first touch and dot the end of B. Measure from the start to the cross and the dot. Fill in the table.
+  - 🧑 An adult cuts 4 card pieces. Return B to the start. Tape the pieces in pairs to make 2 stops and fix them opposite the tape. ✅ Guess, bend and measure twice more.
+rows: [Setup, Guess (mm), Path (mm)]
 variants: [Without stops, With stops, With stops again]
-reason: The stops touch and limit the bend. The angle at your joint also changes when you curl a finger around a pencil.
-help: Cut the card. Use matching whole dry tubes with straight ends. Stop at contact. Keep tubes out of mouths and away from toddlers.
+reason: The stops are further from the tape than the tube rims. They move further in a bend, so they close the gap sooner and stop B. Does your guess fit? Stretch out your arm. In the elbow, one bone’s end fits into a hollow in the other. Ligaments hold them, not tape.
+help: Cut the card pieces from a parcel box. Leave the tubes whole. Keep them out of mouths and away from toddlers.
+easier: Try it without stops or measuring. Bend B and point to what met.
+next: You can make one finger. Build a whole hand and wave!
 challenges:
-  - Point to both contact faces.
-  - Which trace is nearer the start?
-  - Predict a match. Reset and trace B again with stops.
+  child: How many millimetres apart are the paths without stops and with stops?
+  teen: Leave just 1 card piece in each stop. Guess the new path and test it.
 how: 🛠️ Make a single joint
-why: 💡 Understand what limits the bend
-test: 🧪 Compare two directions
+why: 💡 Understand the stops
+test: 🧪 Compare the path of B’s end
 improve: 🚀 Improve the experiment
 gap: Gap at the start
 construction:
   - [
-      Lay out both bones,
-      "Lay two dry pasta tubes in a straight line. Mark the left one A and the right one B. Measure 1 cm between the straight ends. Bridge the gap with a 3 cm strip of tape along one side. Leave the opposite side free.",
+      Join two tubes,
+      "Lay two tubes on the sheet in a straight line. Use the marker to label the left one A and the right one B. Measure 1 cm between the ends. Cut 3 cm of tape. Stick it across the gap on the side of both tubes facing you. Leave the other side free.",
     ]
   - [
-      Mark the starting line,
-      "Leave the tubes on the sheet. Tape across the middle of A. Use the marker to draw a line across the middle of the tape in the gap. Extend it onto the sheet. Trace the taped edge of B as the start. Turn B towards A on the untaped side. Keep the centre mark on the sheet mark. The tape from the mark to B must stay straight and span 5 mm.",
+      Mark the start and your guess,
+      "Tape across A near its outer end to fix it to the sheet. Leave B free. Make a pencil dot right beside the middle of the free end of B. This is the start. Draw a cross where you guess the end of B will stop.",
     ]
   - [
-      Fit the two stops,
-      "Stop at the first contact and trace the same edge of B. Straighten B along the starting line. 🧑 Ask for two 2 × 1 cm pieces of card, 4 mm thick. Tape one to each tube opposite the hinge. Line up the short edge with the end of the tube at the gap.",
+      Bend the joint,
+      "Hold A with one finger. With another, gently push the side of B near its free end, away from you. The tape must stay taut. Stop at the first touch. Make a dot at the middle of the end of B and write the trial number beside it.",
     ]
   - [
-      Compare the tracks,
-      "Start each trial with a 1 cm gap and the marks lined up. Turn B to first contact and trace the same edge. If the mark slips or the tape buckles, reset B and try again. Stop pushing if you feel resistance. Draw lines parallel to the traces through the end of the mark on the sheet. Compare the angles. Repeat with the stops.",
+      Measure the path,
+      "Return B to the start. Put the zero of the ruler on the starting dot. Measure the distance to the cross and then to the new dot. Write both numbers in the table in millimetres. Cross out the guess so you do not mix it up with the next one.",
+    ]
+  - [
+      Make two stops,
+      "🧑 An adult gives you 4 pieces of box card, 2 × 1 cm and 4 mm thick. Lay two on top of each other and wrap them with tape. Join the other two in the same way. Each stop is now about 8 mm thick.",
+    ]
+  - [
+      Fix the stops,
+      "Stand a stop against the side of A opposite the tape, so that you see both layers from above. Line it up with the end of A at the gap. Stick a piece of tape over the stop and the tube. Fix the other stop to B in the same way. Draw a new cross, bend B and measure the path. Then repeat with the stops.",
+    ]
+checks:
+  - [
+      The tape bulges,
+      "B has slid towards A. Return it to the start so that the gap is 1 cm again. Push more gently and closer to the free end.",
+    ]
+  - [
+      A stop sticks out into the gap,
+      "Peel it off and line it up with the end of the tube. Return B to the start and repeat the trial.",
     ]

@@ -1,13 +1,17 @@
 # Centimetres. Earth is centred at x = 0. Positions are across the beam.
 earth_diameter: 18
-earth_ring_major: 3
+earth_ring_major: 3.35
 earth_ring_minor: 0.65
 moon_diameter: 4
-moon_gap: 6
 moon_positions: [-5, 0, 5]
-base_radius: 2
-base_height: 0.65
-straw_radius: 0.27
+opening_position: -10
+closer_to_torch: 5
+base_radius: 3
+base_height: 1
+straw_radius: 0.3
+straw_length: 9
+paper: [21, 29.7]
 lens_gap: 30
-torch_length: 12
-torch_radius: 1.8
+torch_length: 9.5
+torch_radius: 1.5
+torch_head_radius: 3

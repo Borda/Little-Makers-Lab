@@ -1,28 +1,65 @@
 title: Nasycený solný roztok
-question: 🔮 Odhadni – Kolik dávek soli se rozpustí, než zůstanou zrnka?
+question: 🔮 Odhadni – Kolik dávek soli se ztratí v troše vody? A když je jí dvakrát tolik?
 materials:
-  - item: 🧊 12 lžiček jemné soli
-  - item: 💧 90 ml vody pokojové teploty
+  - item: 🧂 80 g jemné soli a 🧾 ubrousek
+  - item: 💧 200 ml vody pokojové teploty v 🥛 hrnku
+  - item: 📄 Tmavý papír A5 a 📄 kartička
 tools:
   - item: 🥛 3 stejné čiré kelímky
     detail: od 100 ml
-  - item: 🥄 Odměrka na tekutiny a ½ lžičky
-  - item: 🕒 Stopky a ✏️ tužka
+  - item: 🥄 Velká odměrka 15 ml a 🥄 malá ½ lžičky
+  - item: 🥄 Lžička, 🥣 miska, 🕒 stopky, ✏️ tužka
 steps:
-  - 🧑 Do tří kelímků odměř 15, 30 a 45 ml téže vody. Zapiš, po kolika dávkách čekáš zrnka.
-  - V prvním kelímku přidávej rovné půllžičky soli po jedné. Po každé míchej 45 s, pak čekej 15 s. 🧑 Čas hlídá dospělý.
-  - Zrna na dně? Zopakuj míchání i čekání. ✅ Zůstala? Zapiš číslo dávky a skonči.
-  - Po 8 dávkách bez zrnek zapiš >8. Stejně zkus další kelímky s čistou lžičkou.
-rows: [Voda (ml), Můj tip, Číslo dávky]
-variants: ["15", "30", "45"]
-reason: Voda pojme jen určité množství soli. Když je plná, další zrnka se nerozpustí a zůstanou na dně. Víc vody pojme víc soli.
-help: U kuchyňského stolu pomozte s vodou. Neochutnávejte. Při rozlití zastavte a vše utřete.
+  - Postav kelímky na tmavý papír. Nalij do nich 1, 2 a 3 velké odměrky vody. Zapiš tipy.
+  - Naber malou odměrku soli a zarovnej ji kartičkou. Nasyp ji do prvního kelímku. To je jedna dávka.
+  - Míchej 45 s a ⏳ počkej 15 s. Je dno bez zrnek? Přidej další dávku, nejvýš 8. Neochutnávej.
+  - Vidíš zrnka? Zopakuj míchání i čekání. ✅ Zůstala? Zapiš číslo dávky. Stejně zkus další kelímky.
+rows: [Voda, Můj tip, Číslo dávky]
+variants: ["15 ml", "30 ml", "45 ml"]
+reason: Voda trhá ze zrnek částečky soli, které nevidíš. Unese jich jen určitý počet, a tak další zrnka zůstanou. Víc vody unese víc. Vyšel ti tip? Najdi doma starší med. Má taky zrnka?
+help: Buďte u stolu a rozlitou vodu hned utřete. Roztok nikdo nepije. Po pokusu ho vylijte do dřezu.
 challenges:
-  - Hlídej dno. Po druhém míchání ohlas zrnka.
-  - O kolik dávek se liší 15 a 30 ml?
-  - Z prvních dvou tipni dávku pro 45 ml. Ověř zápisem.
-how: 🛠️ Připrav a míchej roztoky
+  child: K zrnkům v prvním kelímku přilij velkou odměrku vody. Tipni a zamíchej.
+  teen: Vyber si 4 odměrky vody, nebo 2 teplé z kohoutku. Tipni dávku a ověř.
+easier: Mladší pomocník počítá dávky nahlas a hledá na dně první zrnka.
+next: Sůl se ve vodě schovala. Využij to a odděl ji od písku!
+how: 🛠️ Přidávej sůl
 why: 💡 Pochop nasycení
 test: 🧪 Porovnej tři množství
 improve: 🚀 Vylepši pokus
 gap: Množství vody
+construction:
+  - [
+      Nalij vodu,
+      "Postav tři kelímky vedle sebe na tmavý papír. Naber vodu z hrnku do velké odměrky až po okraj. Do prvního kelímku nalij jednu, do druhého dvě a do třetího tři. Stoupá hladina od prvního ke třetímu?",
+    ]
+  - [
+      Zarovnej dávku,
+      "Nasyp sůl do misky. Naber malou odměrku soli s kopečkem a drž ji nad miskou. Kartičkou přejeď po okraji, ať přebytek spadne zpátky. Je sůl rovná jako stůl?",
+    ]
+  - [
+      Nasyp dávku,
+      "Vysyp celou malou odměrku do prvního kelímku. Udělej si vedle tabulky čárku. Jedna čárka je jedna dávka. Odměrku nech suchou, ať se na ni sůl nelepí.",
+    ]
+  - [
+      Zamíchej,
+      "Spusť 🕒 stopky. Lžičkou kruž u dna, až uběhne 45 s. Míchej pořád stejně rychle. Slyšíš, jestli sůl pod lžičkou skřípe?",
+    ]
+  - [
+      Počkej a hledej zrnka,
+      "Vyndej lžičku. ⏳ Počkej 15 s, až se voda uklidní. Podívej se shora i z boku na dno proti tmavému papíru. Vidíš zrnka?",
+    ]
+  - [
+      Rozhodni co dál,
+      "Dno je čisté: přidej další dávku a znovu míchej. Na dně jsou zrnka: nic nepřidávej, ještě jednou míchej 45 s a počkej 15 s. Když zmizí, přidej další dávku. Když zůstanou, skonči. Skonči i po 8 dávkách.",
+    ]
+  - [
+      Zapiš a vyměň kelímek,
+      "Spočítej čárky a zapiš číslo poslední dávky. Po 8 dávkách bez zrnek zapiš >8. Opláchni lžičku a osuš ji. U dalšího kelímku začni čárky znovu od jedné.",
+    ]
+checks:
+  - [
+      Na odměrce je kopeček,
+      "Dávka je moc velká. Vždy ji zarovnej kartičkou nad miskou. Kelímek začni znovu s čistou vodou.",
+    ]
+  - [Voda je zakalená, "Počkej, až uvidíš dno. Zákal nevadí. Počítej jen zrnka, která leží na dně."]

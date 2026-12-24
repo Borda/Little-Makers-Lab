@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="113" viewBox="0 0 330 113">
-  <rect width="330" height="113" rx="11" fill="#e3eef0"/>
-  <path d="M110 8 V105 M220 8 V105" stroke="#becfd6" stroke-width="2"/>
-  <circle cx="53" cy="47" r="31" fill="#73b3cf" stroke="#21567b" stroke-width="2.4"/>
-  <circle cx="164" cy="47" r="31" fill="#73b3cf" stroke="#21567b" stroke-width="2.4"/>
-  <ellipse cx="274" cy="47" rx="38" ry="27" fill="#73b3cf" stroke="#21567b" stroke-width="2.4"/>
-  <path d="M151 47 H164 M164 35 V59" stroke="#274d6b" stroke-width="1.9" stroke-dasharray="3 2"/>
-  <path d="M151 47 V73 M164 47 V73 M151 73 H164" fill="none" stroke="#265d8c" stroke-width="1.7"/>
-  <path d="M151 70 L156 73 L151 76Z M164 70 L159 73 L164 76Z" fill="#265d8c"/>
-  <circle cx="53" cy="47" r="4.4" fill="#19384e"/>
-  <circle cx="151" cy="47" r="4.4" fill="#19384e"/>
-  <circle cx="274" cy="47" r="4.4" fill="#19384e"/>
-  <text x="54" y="25" fill="#18384f" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">A</text>
-  <text x="165" y="25" fill="#18384f" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">B</text>
-  <text x="274" y="29" fill="#18384f" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">C</text>
-  <text x="54" y="103" fill="#18384f" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">Ø 6 cm</text>
-  <text x="165" y="103" fill="#18384f" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">1 cm</text>
-  <text x="274" y="103" fill="#18384f" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">7 × 5 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 74" stroke-linecap="round" stroke-linejoin="round">
+  <title>The nearest and the farthest edge from the hole of each cam</title>
+  <ellipse cx="42" cy="37" rx="33.6" ry="33.6" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
+  <circle cx="42" cy="37" r="4.032" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <path d="M42 37L42 3.4" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <path d="M42 37L75.6 37" fill="none" stroke="#153449" stroke-width="4"/>
+  <circle cx="42" cy="37" r="4.032" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+  <text data-role="part" x="42" y="62" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">A</text>
+  <ellipse cx="137.6" cy="37" rx="33.6" ry="33.6" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
+  <circle cx="128" cy="37" r="4.032" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <path d="M128 37L104 37" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <path d="M128 37L171.2 37" fill="none" stroke="#153449" stroke-width="4"/>
+  <circle cx="128" cy="37" r="4.032" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+  <text data-role="part" x="137.6" y="62" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">B</text>
+  <ellipse cx="246" cy="37" rx="38.4" ry="24" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
+  <circle cx="246" cy="37" r="4.032" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <path d="M246 37L246 13" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <path d="M246 37L284.4 37" fill="none" stroke="#153449" stroke-width="4"/>
+  <circle cx="246" cy="37" r="4.032" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+  <text data-role="part" x="224" y="45" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">C</text>
 </svg>

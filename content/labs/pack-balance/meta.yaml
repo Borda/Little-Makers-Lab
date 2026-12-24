@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: pack-balance
 views:
-  preview: { position: [2, -43, 27], target: [0, 0, 2.4], scale: 36, size: [1440, 690] }
-  lab: { position: [2, -43, 27], target: [0, 0, 2.4], scale: 36, size: [1440, 690] }
-minutes: 20
+  preview: { position: [2, -43, 27], target: [0, 0, 2.4], scale: 36, size: [1440, 600] }
+  lab: { position: [2, -43, 27], target: [0, 0, 2.4], scale: 36, size: [1440, 600] }
+minutes: 25
 age: 7–12
+next: boot-grip
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 3 / 6 / 9 cm
 comparison: drawings/comparison.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

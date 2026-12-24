@@ -1,13 +1,14 @@
-version: v3.0
+version: v4.0
 model: hook-and-loop
 views:
   preview: { position: [-4, -19, 16], target: [0, 0, 0.18], lens: 56, size: [1440, 880] }
   lab: { position: [-2, -18, 16], target: [0, 0, 0.18], lens: 58, size: [1440, 640] }
 minutes: 15
 age: 4–12
+next: zipper-teeth
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 2 cm
+caption: 6 cm
 comparison: drawings/pairs.svg

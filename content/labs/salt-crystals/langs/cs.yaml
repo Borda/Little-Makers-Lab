@@ -1,30 +1,60 @@
 title: Krystalky na talířku
-question: 🔮 Odhadni – Ve kterých kolečkách najdeš po uschnutí krystalky?
+question: 🔮 Odhadni – Co najdeš v každém kolečku, až uschne?
 materials:
-  - item: 🧊 ¼ lžičky jemné kuchyňské soli
-  - item: 💧 4 lžičky vody
-    detail: pokojové teploty
+  - item: 🧂 ¼ lžičky jemné soli
+  - item: 💧 Voda pokojové teploty
+    detail: půl kelímku
+  - item: 📄 2 papíry A4, 🧾 ubrousek
 tools:
   - item: 🥏 Tmavý talíř
     detail: rovné dno aspoň 16 cm
-  - item: 🥣 2 kelímky a 🥄 odměrky
-    detail: 1 lžička a ¼ lžičky
-  - item: 📏 Pravítko, 🔍 lupa volitelně
+  - item: 🥛 3 kelímky, 🥄 odměrky
+    detail: 1 lžička a ¼ lžičky
+  - item: 📏 Pravítko, ✏️ tužka, 🔍 lupa
 steps:
-  - 🧑 Vlevo rozetři ¼ lžičky vody do kolečka širokého 4 cm.
-  - V kelímku rozmíchej ¼ lžičky soli ve 2 lžičkách vody, až zrnka zmizí. Vpravo rozetři ¼ lžičky roztoku do stejného kolečka.
-  - Ve druhém kelímku smíchej lžičku roztoku se lžičkou vody. Čistou odměrkou dej ¼ lžičky směsi doprostřed. Rozetři stejně. Kolečka nespojuj.
-  - Vyber kolečko jako tajnou stopu. ⏳ Nech kolečka schnout na rovném stole aspoň do rána. ✅ Suché zbytky prohlédni, třeba lupou, a nakresli.
+  - Na dva papíry napiš 1, 2, 3. Na jeden dej talíř, na druhý kelímky. 🧑 Do kelímku 1 nalij s dospělým vodu. Z něj dej 1 lžičku do 2 a 2 lžičky do 3.
+  - Do 3 nasyp ¼ lžičky soli. Míchej, až zrnka zmizí. Pak dej 1 lžičku ze 3 do 2 a zamíchej. Nic neochutnávej.
+  - Malou odměrku otři. Z každého kelímku nalij ¼ lžičky nad stejné číslo. Rozetři kolečka široká 4 cm. Nesmějí se dotknout.
+  - Zapiš tipy. ⏳ Nech talíř v klidu do rána. Je tam ještě voda? Čekej dál. ✅ Suché zbytky nakresli.
 rows: [Kolečko, Můj tip, Co zbylo]
-variants: [1. Voda, 2. Méně soli, 3. Více soli]
-reason: Vyšel ti tip? Voda se vypařila, ale sůl do vzduchu neodletí. Jak vody ubývá, sůl se do ní už nevejde a skládá se do krystalků. Stejné bílé stopy najdeš po zimě na botách.
-help: Pomozte s vodou. Neochutnávejte. Při rozlití zastavte a stůl utřete. Sušte přes noc či déle bez ohřevu.
+variants: [1. Jen voda, 2. Méně soli, 3. Více soli]
+reason: Voda se ztrácí do vzduchu, sůl zůstává. Do zbytku vody se všechna nevejde, a tak se skládá do krystalků. Vyšel ti tip? Napiš slanou vodou vzkaz na tmavý papír. Co uvidíš, až uschne?
+help: Pomozte s vodou. Nic neochutnávejte. Rozlitou vodu hned utřete. Talíř sušte přes noc či déle bez ohřevu.
 challenges:
-  - Schovej volbu. Nech druhého najít stopu z nákresu.
-  - Ve které stopě vidíš rovné hrany?
-  - Tipni pořadí ploch. Srovnej pokrytí v nákresech.
+  child: Najdi největší krystalek v kolečkách 2 a 3. Kolik měří milimetrů?
+  teen: Do kelímku 2 přidej vodu, nebo roztok ze 3. Udělej 4. kolečko nad kolečkem 2. Mezi která dvě bude patřit?
+easier: Udělej jen kolečka 1 a 3. Kde něco zbude?
+next: Kolik soli se do vody vejde, než zrnka zůstanou na dně?
 how: 🛠️ Připrav tři kolečka
 why: 💡 Pochop krystalky
 test: 🧪 Porovnej suchá kolečka
 improve: 🚀 Vylepši pokus
 gap: Šířka každého kolečka
+construction:
+  - [
+      "Označ místa",
+      "Polož dva 📄 papíry na šířku. Na první napiš dole doprostřed 1, 2, 3, vždy 5 cm od sebe. Těsně nad čísla polož talíř. Na druhý napiš čísla 10 cm od sebe a ke každému postav jeden kelímek. Vidíš všechna čísla?",
+    ]
+  - [
+      "Rozděl vodu",
+      "🧑 S dospělým nalij do kelímku 1 vodu, asi do poloviny. Velkou odměrkou z něj přendej 1 lžičku do kelímku 2. Pak přendej 2 lžičky do kelímku 3. Ve kterém kelímku je vody nejmíň?",
+    ]
+  - [
+      "Rozpusť sůl",
+      "Suchou malou odměrkou naber ¼ lžičky soli a uhlaď ji ubrouskem do roviny. Nasyp sůl do kelímku 3. Míchej velkou odměrkou, až na dně nevidíš žádné zrnko. Nic neochutnávej.",
+    ]
+  - [
+      "Udělej slabší roztok",
+      "Velkou odměrkou přendej 1 lžičku z kelímku 3 do kelímku 2 a zamíchej. Do kelímku 1 už ji nedávej, aby v něm zůstala voda bez soli. Který kelímek je teď nejslanější?",
+    ]
+  - [
+      "Rozetři kolečka",
+      "Malou odměrku otři 🧾 ubrouskem. Naber ¼ lžičky z kelímku 1 a nalij ji na talíř nad číslo 1. Spodkem odměrky ji rozetři do kolečka. Podrž nad ním pravítko: má být široké 4 cm. Pak udělej totéž s kelímkem 2 a nakonec 3. Zůstala mezi kolečky mezera?",
+    ]
+  - [
+      "Nech uschnout a kresli",
+      "Zapiš tři tipy. ⏳ Nech talíř na klidném místě aspoň do rána. Je v kolečku ještě voda? Čekej dál. ✅ Suché zbytky prohlédni zblízka, třeba lupou, a nakresli je. Pozná kamarád z kreseb, kde bylo soli nejvíc?",
+    ]
+checks:
+  - ["Kolečka se slila", "Utři talíř do sucha a udělej všechna tři znovu. Rozetírej pomalu od středu."]
+  - ["Bledá stopa je i v kolečku 1", "Voda z kohoutku v sobě mívá trochu minerálů. Porovnej stopu s kolečky 2 a 3."]

@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="425" height="117" viewBox="0 0 425 117">
-  <g stroke="#644329" stroke-width="2.25">
-    <rect x="14" y="46" width="125" height="31" fill="#e9b880"/>
-    <rect x="14" y="46" width="75" height="31" fill="#c99762"/>
-    <rect x="171" y="27" width="106" height="50" fill="#e9b880"/>
-    <rect x="171" y="27" width="75" height="50" fill="#c99762"/>
-    <rect x="313" y="2" width="81" height="75" fill="#e9b880"/>
-    <rect x="313" y="2" width="50" height="75" fill="#c99762"/>
-  </g>
-  <path d="M89 47v29 M246 28v48 M363 3v73" stroke="#fff4e8" stroke-width="2.5" stroke-dasharray="4 4"/>
-  <path d="M18 73L135 50 M175 73L273 31 M317 73L390 6" fill="none" stroke="#153449" stroke-width="3.3" stroke-linecap="round"/>
-  <g fill="#a22e2d" stroke="#fff4e8" stroke-width="1.5">
-    <circle cx="18" cy="73" r="5"/>
-    <circle cx="175" cy="73" r="5"/>
-    <circle cx="317" cy="73" r="5"/>
-  </g>
-  <path d="M130 45l10 10m0-10-10 10 M268 26l10 10m0-10-10 10 M386 2l8 8m0-8-8 8" fill="none" stroke="#153449" stroke-width="2.9" stroke-linecap="round"/>
-  <text x="76.5" y="109" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#153449">1</text>
-  <text x="224" y="109" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#153449">2</text>
-  <text x="353.5" y="109" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#153449">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>The straight path on each of the three pairs</title>
+  <rect x="22" y="23.6" width="44.8" height="28" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <circle cx="31" cy="42.6" r="5" fill="#BC3B25" stroke="#9C2F22" stroke-width="1.7"/>
+  <rect x="66.8" y="23.6" width="67.2" height="28" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M120.0 27.6L130.0 37.6M130.0 27.6L120.0 37.6" fill="none" stroke="#153449" stroke-width="3.4"/>
+  <path d="M22.0 51.6L134.0 23.6" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <rect x="162" y="15.2" width="28" height="44.8" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <circle cx="171" cy="51" r="5" fill="#BC3B25" stroke="#9C2F22" stroke-width="1.7"/>
+  <rect x="190" y="15.2" width="67.2" height="44.8" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M243.2 19.2L253.2 29.2M253.2 19.2L243.2 29.2" fill="none" stroke="#153449" stroke-width="3.4"/>
+  <path d="M162.0 60.0L257.2 15.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <rect x="282" y="4" width="44.8" height="67.2" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <circle cx="291" cy="62.2" r="5" fill="#BC3B25" stroke="#9C2F22" stroke-width="1.7"/>
+  <rect x="326.8" y="4" width="28" height="67.2" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M340.8 8.0L350.8 18.0M350.8 8.0L340.8 18.0" fill="none" stroke="#153449" stroke-width="3.4"/>
+  <path d="M282.0 71.2L354.8 4.0" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <text data-role="part" x="78" y="97" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1</text>
+  <text data-role="part" x="209.6" y="97" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2</text>
+  <text data-role="part" x="318.4" y="97" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3</text>
 </svg>

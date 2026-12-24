@@ -6,21 +6,24 @@ materials:
     alternative: krabice od cereálií
   - item: 🟨 Malířská páska
 tools:
-  - item: 📏 Pravítko a tužka
+  - item: 📏 Pravítko a ✏️ tužka
   - item: ✂️ Nůžky
+  - item: 🪙 Mince a 🧻 3 ruličky
+    detail: jen na vylepšení
 steps:
-  - 🧑 Vyznač pruhy 3 × 12 cm a 3 × 21 cm. Popros dospělého, ať je vystřihne.
-  - ↪️ Ohni 3 cm kolmo na patky. Přilep je vedle sebe na desku, stejně natočené.
-  - Přilep značky podle obrázku. Vyber věž na hlídání. Posuň desku 5× tam a zpět o 4 cm.
-  - ✅ Který vršek víc kmitá vůči své patce? Zapiš to a zkus ještě 2× stejně.
-rows: [Pokus, Tip, "Která víc?"]
-variants: [První, Druhý, Třetí]
-reason: Patky jedou s deskou. Vršek chce zůstat na místě, a tak se zpozdí a karton se prohne.
-help: Vystřihněte pruhy, nebo díly věží z ruliček. Pomozte s posunem. Při odlepení patky zastavte.
+  - ✂️ Z tenkého kartonu vystřihni 2 pruhy široké 3 cm. Každému ohni patku 3 cm do pravého úhlu.
+  - Přilep obě patky na desku. Obě míří k téže delší hraně.
+  - Na podlaze vyznač dráhu 4 cm. Tipni, která věž se rozkýve víc. Posuň desku pomalu 5× tam a zpět.
+  - Který vršek se kývá dál od místa nad patkou? ✅ Zapiš ho. Počkej, až se věže uklidní, a zrychli.
+rows: [Tempo, Můj tip, "Která víc?"]
+variants: [Pomalu, Svižně, Rychle]
+reason: Patka jede s deskou. Vršek chce zůstat na místě, a tak se zpozdí a karton se ohne. Delší karton se ohne snáz. Vyšel ti tip? Zkus to s pravítkem, které kousek nebo hodně přečnívá přes stůl.
+help: Desku z pevného kartonu vystřihněte předem. U věží z ruliček rozstříhejte ruličky. Minci držte dál od malých dětí.
 challenges:
-  - Ohlas výkyv své věže.
-  - Po zastavení počítej výkyvy.
-  - Tipni počet. Zopakuj pomaleji.
+  child: Přilep minci na vršek nižší věže. Která věž se kývá víc teď?
+  teen: Z pruhu 3 × 16 cm přidej věž vysokou 13 cm. Tipni její výkyv a ověř ho.
+easier: Postav jen vyšší věž. Při jakém tempu se kývá nejvíc?
+next: Otřesy rozkývaly věže. Co udělá půda pod nimi?
 how: 🛠️ Postav dvě věže
 test: 🧪 Porovnej výkyvy
 why: 💡 Pochop, proč se věže hýbou
@@ -28,22 +31,37 @@ improve: 🚀 Vylepši pokus
 gap: Výšky věží
 craft_link: Věže
 craft_title: Věže z ruliček
-craft_hint: Na kartě vynech kroky 1–2. Dospělý vystřihne z krabice proužek a 9 čtverců. Pozor na ostré hrany. Proužkem nakresli čáry, dospělý ruličky rozstříhá. Přilep jen dolní kroužky. Krok 3 z karty opakuj rychleji. Označ věž, která dřív ztratí patro. Stav jako na obr. 4.
+craft_hint: Vystřihni proužek i čtverec. Čtverec obkresli 9× na krabici od cereálií a vystřihni. Proužkem kresli na 3 ruličky čáry po 3 cm, dospělý je rozstříhá. Přilep jen spodní kroužky na desku s dráhou. Zrychluj, až věž ztratí patro. Označ ji a stav znovu.
 
 construction:
   - [
-      "Vyznač dva pruhy",
-      "🧑 Na tenkém kartonu narýsuj pruhy 3 × 12 cm a 3 × 21 cm. Na obou udělej čáru 3 cm od jednoho konce. Popros dospělého, ať vystřihne oba pruhy.",
+      "Narýsuj dva pruhy",
+      "Vezmi tenký karton 6 × 21 cm. Podélnou čarou ho rozděl na dva pruhy široké 3 cm. Na jednom pruhu odměř 12 cm a udělej čáru. Pak na obou pruzích udělej čáru 3 cm od stejného konce.",
     ]
   - [
-      "Zahni obě patky",
-      "Přilož pravítko k čáře a ohni krátký konec do pravého úhlu. Polož obě patky na podložku. Nad jednou má karton čnít 9 cm, nad druhou 18 cm.",
+      "Vystřihni pruhy",
+      "✂️ Vystřihni dlouhý a krátký pruh. Zbylý kousek dej stranou. Čáry 3 cm nestříhej. Podle nich budeš ohýbat.",
+    ]
+  - [
+      "Ohni patky",
+      "Přilož pravítko k čáře 3 cm a přidrž ho. Zvedni krátký konec do pravého úhlu. Stejně ohni druhý pruh. Postav oba na patky. Měří věže 9 a 18 cm?",
     ]
   - [
       "Přilep patky k desce",
-      "Polož patky na desku 30 × 20 cm asi 12 cm od středu ke středu, ohyby vedle sebe. Obě patky natoč stejně a přelep páskou oba jejich boky.",
+      "Polož patky podél delší strany doprostřed desky, 12 cm od středu ke středu. Obě míří k téže delší hraně. Přelep páskou oba boky každé patky a páska ať drží i na desce. Stojí věže rovně?",
     ]
   - [
-      "Vyznač dráhu desky",
-      "Na hladké podlaze přilep značku k bočnímu okraji desky. Vedle na podlahu dej dvě značky 4 cm od sebe, ve směru kolmém k široké ploše věží.",
+      "Vyznač dráhu 4 cm",
+      "Polož desku na hladkou podlahu. Doprostřed kratšího okraje, blíž k nižší věži, nalep úzký proužek pásky. To je ukazatel. Vedle něj nalep na podlahu dvě úzké značky, 4 cm od sebe. Ukazatel je mezi nimi.",
     ]
+  - [
+      "Zatřes deskou",
+      "Sedni si ke značkám a chyť desku za oba delší okraje. Ukazatel posouvej od značky ke značce, 5× tam a zpět. Pomalu: při každém posunu řekni „dvacet jedna“. Svižně: řekni jen „dva“. Rychle: co nejrychleji, ale jen po značky. Když se patka uvolní, zastav.",
+    ]
+  - [
+      "Porovnej oba vršky",
+      "Při třesení sleduj, jak daleko se každý vršek kývá od místa nad svou patkou. Zapiš vyšší, nižší, nebo stejně. Počkej, až se věže zastaví. Není to jasné? Zopakuj stejné tempo.",
+    ]
+checks:
+  - [Věž se naklání, "Srovnej ohyb do pravého úhlu. Pak přilep obě věže páskou i z druhé strany ohybu."]
+  - [Patka se odlepuje, "Zastav desku. Přitlač patku a přelep oba její boky novou páskou."]

@@ -1,59 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="182" viewBox="0 0 480 182">
-  <title>Look through the side for the load. Look from the short end for the uphill wheel gap. Hold the board still and read its upper corner with a vertical ruler.</title>
-  <g transform="scale(1 .91)">
-  <rect x="1" y="1" width="478" height="198" fill="#edf7f6" stroke="none" rx="12"/>
-  <path d="M177 12v176" fill="none" stroke="#bdd3d9" stroke-width="2"/>
-  <g transform="translate(16 18) scale(.83)">
-  <path d="M0 20l25 -19h144l-25 19Z" fill="#99d6bf" stroke="#25584f" stroke-width="2"/>
-  <path d="M144 20l25 -19v60l-25 19Z" fill="#59ad96" stroke="#25584f" stroke-width="2"/>
-  <path d="M150 26l13 -10v15l-13 10Z" fill="#263e57" stroke="#f9e3a9" stroke-width="1.5"/>
-  <path d="M150 56l5 -4v4l-5 4zm10 -8 5-4v4l-5 4Z" fill="#f9e3a9" stroke="none" />
-  <rect x="0" y="20" width="144" height="60" fill="#78c6aa" stroke="#25584f" stroke-width="2"/>
-  <rect x="36" y="26" width="72" height="48" fill="#39665d" stroke="#25584f" stroke-width="2"/>
-  <path d="M37 74l16 -12h54v12Z" fill="#90ccb2" stroke="#25584f" />
-  <path d="M53 34v28" fill="none" stroke="#58897b" />
-  <circle cx="24" cy="68" r="16" fill="#263e57" stroke="#234750" stroke-width="1.5" opacity="1"/>
-  <circle cx="24" cy="68" r="10.88" fill="#537c99" stroke="#263e57" opacity="1"/>
-  <circle cx="120" cy="68" r="16" fill="#263e57" stroke="#234750" stroke-width="1.5" opacity="1"/>
-  <circle cx="120" cy="68" r="10.88" fill="#537c99" stroke="#263e57" opacity="1"/>
-  <path d="M51 60l9 -5h38l-9 5Z" fill="#f69574" stroke="#934236" stroke-width="1.5"/>
-  <path d="M51 60h38l9 -5v9l-9 5h-38Z" fill="#df6c51" stroke="#934236" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 101" stroke-linecap="round" stroke-linejoin="round">
+  <title>On the same slope a load on the roof brings the centre of mass closer to the downhill wheels</title>
+  <g transform="translate(16 97)">
+    <path d="M-8.2 0H164.0" fill="none" stroke="#8B9DA8" stroke-width="3.6"/>
+    <g transform="rotate(-32)">
+      <rect x="0" y="-5.3" width="164" height="5.3" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+      <circle cx="16.4" cy="-8.2" r="2.9" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+      <g transform="translate(19.3 -5.3) rotate(0)">
+        <rect x="5.7" y="-49.2" width="49.2" height="41" rx="0" fill="#66C796" stroke="#1F6B45" stroke-width="2"/>
+        <rect x="8.1" y="-46.7" width="44.3" height="36.1" rx="0" fill="#FFF4C9" stroke="#1F6B45" stroke-width="2"/>
+        <rect x="21.2" y="-20.1" width="18" height="9.4" rx="0" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
+        <rect x="0" y="-32.8" width="5.3" height="32.8" rx="1.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="2"/>
+        <rect x="55.2" y="-32.8" width="5.3" height="32.8" rx="1.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="2"/>
+      </g>
+    </g>
+    <path d="M28.5 -47.9V-24.1" fill="none" stroke="#153449" stroke-width="3"/>
+    <circle cx="28.4881" cy="-47.8728" r="5.5" fill="#153449" stroke="#FFFFFF" stroke-width="1.8"/>
   </g>
-  <g transform="translate(16 110) scale(.83)">
-  <path d="M0 20l25 -19h144l-25 19Z" fill="#99d6bf" stroke="#25584f" stroke-width="2"/>
-  <path d="M144 20l25 -19v60l-25 19Z" fill="#59ad96" stroke="#25584f" stroke-width="2"/>
-  <path d="M150 26l13 -10v15l-13 10Z" fill="#263e57" stroke="#f9e3a9" stroke-width="1.5"/>
-  <path d="M150 56l5 -4v4l-5 4zm10 -8 5-4v4l-5 4Z" fill="#f9e3a9" stroke="none" />
-  <rect x="0" y="20" width="144" height="60" fill="#78c6aa" stroke="#25584f" stroke-width="2"/>
-  <rect x="36" y="26" width="72" height="48" fill="#39665d" stroke="#25584f" stroke-width="2"/>
-  <path d="M37 74l16 -12h54v12Z" fill="#90ccb2" stroke="#25584f" />
-  <path d="M53 34v28" fill="none" stroke="#58897b" />
-  <circle cx="24" cy="68" r="16" fill="#263e57" stroke="#234750" stroke-width="1.5" opacity="1"/>
-  <circle cx="24" cy="68" r="10.88" fill="#537c99" stroke="#263e57" opacity="1"/>
-  <circle cx="120" cy="68" r="16" fill="#263e57" stroke="#234750" stroke-width="1.5" opacity="1"/>
-  <circle cx="120" cy="68" r="10.88" fill="#537c99" stroke="#263e57" opacity="1"/>
-  <path d="M58 4l9 -5h38l-9 5Z" fill="#f69574" stroke="#934236" stroke-width="1.5"/>
-  <path d="M58 4h38l9 -5v9l-9 5h-38Z" fill="#df6c51" stroke="#934236" stroke-width="1.5"/>
-  </g>
-  <path d="M192 174h267" fill="none" stroke="#765842" stroke-width="3" stroke-linecap="round"/>
-  <rect x="192" y="163" width="31" height="9" fill="#73a7c8" stroke="#355a7a" rx="2" stroke-width="1.5"/>
-  <g transform="rotate(-25 224 174)">
-  <rect x="224" y="167" width="228" height="7" fill="#eccb9c" stroke="#795b42" stroke-width="1.6"/>
-  <path d="M437 158q3-10 11-11h13q6 0 6 6t-6 5h-7l-4 8q-8 3-13-1Z" fill="#f1b081" stroke="#8b4e39" stroke-width="1.8"/>
-  <circle cx="291" cy="163" r="4" fill="#e7a74c" stroke="#845d32" stroke-width="1.4"/>
-  <g transform="rotate(-8 296 167)">
-  <rect x="302" y="103" width="71" height="55" fill="#78c6aa" stroke="#25584f" stroke-width="2"/>
-  <rect x="310" y="109" width="55" height="22" fill="#263e57" stroke="#f9e3a9" stroke-width="2"/>
-  <path d="M337 110v20m-27 12h10m35 0h10" fill="none" stroke="#f9e3a9" stroke-width="2"/>
-  <rect x="296" y="140" width="11" height="27" fill="#263e57" stroke="#234750" rx="3" stroke-width="1.5"/>
-  <rect x="368" y="140" width="11" height="27" fill="#263e57" stroke="#234750" rx="3" stroke-width="1.5"/>
-  </g>
-  <path d="M382 153v12m-4 -9 4-4 4 4m-8 6 4 4 4-4" fill="none" stroke="#1766a5" stroke-width="1.6"/>
-  </g>
-  <path d="M427 70h19" fill="none" stroke="#1766a5" stroke-width="1.7" stroke-dasharray="3 2"/>
-  <rect x="446" y="57" width="13" height="117" fill="#f8df83" stroke="#735531" stroke-width="1.5"/>
-  <path d="M446 70h9m-9 10h6m-6 10h6m-6 10h9m-9 10h6m-6 10h6m-6 10h9m-9 10h6m-6 10h6m-6 10h9" fill="none" stroke="#735531" stroke-width="1.3"/>
-  <text x="431" y="170" fill="#234750" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">0</text>
-  <text x="421" y="145" fill="#234750" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">cm</text>
+  <g transform="translate(217 97)">
+    <path d="M-8.2 0H164.0" fill="none" stroke="#8B9DA8" stroke-width="3.6"/>
+    <g transform="rotate(-32)">
+      <rect x="0" y="-5.3" width="164" height="5.3" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+      <circle cx="16.4" cy="-8.2" r="2.9" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+      <g transform="translate(19.3 -5.3) rotate(0)">
+        <rect x="5.7" y="-49.2" width="49.2" height="41" rx="0" fill="#66C796" stroke="#1F6B45" stroke-width="2"/>
+        <rect x="8.1" y="-46.7" width="44.3" height="36.1" rx="0" fill="#FFF4C9" stroke="#1F6B45" stroke-width="2"/>
+        <rect x="21.2" y="-58.6" width="18" height="9.4" rx="0" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
+        <rect x="0" y="-32.8" width="5.3" height="32.8" rx="1.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="2"/>
+        <rect x="55.2" y="-32.8" width="5.3" height="32.8" rx="1.5" fill="#3F8FD0" stroke="#1F4E86" stroke-width="2"/>
+      </g>
+    </g>
+    <path d="M20.8 -60.3V-19.3" fill="none" stroke="#153449" stroke-width="3"/>
+    <circle cx="20.7534" cy="-60.2509" r="5.5" fill="#153449" stroke="#FFFFFF" stroke-width="1.8"/>
   </g>
 </svg>

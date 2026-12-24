@@ -1,26 +1,28 @@
 title: Paper fatigue
-question: 🔮 Predict – How many folds before you see a tear in each paper?
+question: 🔮 Predict – Maps tear along their folds. How many folds will three papers last?
 materials:
-  - item: 📄 1 piece of printer paper
+  - item: 📄 1 sheet of printer paper
   - item: 📄 1 sheet of notebook paper
-  - item: 📄 1 smooth side of a paper bag
+  - item: 🛍️ 1 smooth piece of paper bag
+    detail: 15 × 5 cm
 tools:
   - item: 📏 Ruler
   - item: ✏️ Pencil
   - item: ✂️ Round-tipped scissors
 steps:
-  - 🧑 At a table, cut a 12 × 2 cm strip from each sheet along the longer edge. Choose paper for a folding door.
-  - ↪️ Bring the short ends together, press a finger along the crease and open. Count 1 fold.
-  - Alternate sides at the same crease. Press equally each time, open and check the crease.
-  - ✅ Record the count when the crease first splits. If intact after 40 folds, write >40.
+  - ✂️ Sit at a table. Cut a 12 × 2 cm strip from each paper along the longer edge. Draw a dot on one side. Write down your guesses.
+  - ↪️ Fold end to end with the dot inside. Rub a finger along the crease and back. Count 1 fold.
+  - Turn the strip over. Fold and rub the same crease, dot outside. Count 2. Keep swapping sides.
+  - ✅ Each time, open the strip, pull the ends gently and check the crease. At the first split, write the count. No split after 40 folds? Stop and write >40.
 rows: [Paper, My guess, Folds]
 variants: [Printer, Notebook, Paper bag]
-reason: Folding damages the fibres in the crease until the paper splits. This is called material fatigue. A bent wire breaks the same way.
-help: Supervise cutting. Have the same person fold all the strips.
+reason: Joined fibres hold paper together. Folding loosens their joins in the crease, so it weakens until it splits. This is material fatigue. Was your guess close? Bending breaks a paper clip too.
+help: Supervise cutting. If scissors slip, finish the strip. One person folds all strips.
 challenges:
-  - Guard the door. Raise your hand as soon as you spot a split.
-  - How many openings did your door last before the first split?
-  - Guess the count with a matching strip cut across the sheet. Fold as before, up to 40.
+  child: How many folds apart are the highest and lowest counts? Choose a paper for a folding door.
+  teen: Cut a strip from the same sheet along the shorter edge. How will the count change? Guess, then fold the same way.
+easier: Have a strip cut for you. Watch the crease and raise your hand at the first split.
+next: The crease grew weak. Now choose where foil tears.
 how: 🛠️ Fold the strips
 why: 💡 Understand the tear
 test: 🧪 Record the fold count

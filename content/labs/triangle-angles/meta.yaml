@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: triangle-angles
 views:
-  preview: { position: [-3, -15, 50], target: [0.4, 0, 0], scale: 31, size: [1440, 660] }
-  lab: { position: [-2, -13, 50], target: [0.4, 0, 0], scale: 31, size: [1440, 660] }
-minutes: 20
-age: 6–12
+  preview: { position: [0, -12, 50], target: [0, -0.7, 0], scale: 46, size: [1440, 460] }
+  lab: { position: [0, -10, 50], target: [0, -0.7, 0], scale: 46, size: [1440, 460] }
+minutes: 30
+age: 7–12
+next: string-triangle
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 7–8 cm
+caption: 12 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

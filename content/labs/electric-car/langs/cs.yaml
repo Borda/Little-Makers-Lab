@@ -1,45 +1,58 @@
 title: Elektrické auto
-question: 🔮 Odhadni – Jak slabší baterie změní jízdu na 1 m?
+question: 🔮 Odhadni – Autíčku slábnou baterie. Jak se změní jízda?
 materials:
   - item: 🟨 Páska na dvě čáry
     alternative: omyvatelná křída
   - item: 🔋 Nové a slabší baterie do auta
+    alternative: slabší z hračky, která už zpomalila
 tools:
-  - item: 🛒 Půjčené autíčko ze sady
-    alternative: ukázkový záznam
+  - item: 🚗 Autíčko na baterie
+    alternative: i půjčené
   - item: 📏 Metr, 🕒 stopky a ✏️ tužka
 steps:
-  - "📏 Na suché rovné podlaze vyznač čáry 1 m od sebe. Za cílem nech volno. Vyber jméno pro cílovou čáru."
-  - 🧑 Dej příď auta na start. Spusť stopky, jakmile ho dospělý zapne a pustí bez strčení.
-  - Zastav čas, když příď přejede cíl. Jízdu zopakuj. 🧑 Na třetí dá dospělý slabší baterie.
-  - ✅ Zapiš jen celé sekundy. Bez sady odečti v ukázce startovní údaj od cílového.
+  - "📏 Nalep na suchou rovnou podlahu dvě čáry, start a cíl, 1 m od sebe. Za cílem nech volný další metr."
+  - Dej auto s novými bateriemi 30 cm před start. Zapiš tip. Do jedné ruky vezmi stopky, druhou auto zapni.
+  - Spusť stopky, až příď (předek auta) přejede start. Zastav je, až přejede cíl. Vypni auto a zapiš celé sekundy. Vynuluj stopky a opakuj od kroku 2.
+  - 🧑 Dospělý vymění všechny baterie za slabší. ✅ Zapiš tip a změř třetí jízdu. Co se změnilo?
 rows: [Jízda, Tip (s), Čas (s)]
 variants: [1 · nové, 2 · nové, 3 · slabší]
-reason: Slabší baterie žene do motorku menší proud. Motorek se točí pomaleji, a tak auto jede déle.
-help: Hotové auto do 3 V, bez zásuvky. Baterie měňte naráz. Vodiče neměňte. Stop při vadě či zahřátí.
+reason: Slabší baterie tlačí proud do motorku slaběji. Motorek i kola se točí pomaleji, a tak auto jede k cíli déle. Vyšel ti tip? Proto slábnou i světla auta, když je někdo zapomene zhasnout.
+help: Hotové auto do 3 V, bez zásuvky. Baterie měňte naráz, nemíchejte je. Vodiče neměňte. Stop při vadě či zahřátí.
 challenges:
-  - "Ohlas průjezd přesně ve chvíli, kdy příď přejede cíl."
-  - "O kolik sekund se liší dvě jízdy s novými bateriemi?"
-  - "Tipni opakovaný čas se slabšími bateriemi. 🧑 Stejná dráha a start bez strčení. Porovnej obě jízdy."
-how: 🛠️ Vyznač dráhu
+  child: O kolik sekund se liší dvě jízdy s novými bateriemi? Čím to může být?
+  teen: Nech v autě slabší baterie. Zdvojnásob dráhu. Tipni čas, změř ho a porovnej s jízdou 3.
+easier: Mladší pomocník sedí u cíle a mávne, když příď přejede čáru.
+next: Motorek točil koly. Teď kola obleč do pásu.
+how: 🛠️ Připrav závod
 why: 💡 Pochop sílu baterie
 test: 🧪 Změř tři jízdy
-improve: 🚀 Porovnej baterie
-gap: Ukázkový záznam
+improve: 🚀 Zkus víc
+gap: Od čáry k čáře
 construction:
   - [
-      "Prohlédni auto",
-      "🧑 S dospělým vyber hotové vypnuté auto do 3 V s novými bateriemi. Zkontrolujte kola. Vodiče nechte být. Při závadě nebo zahřátí auto nepoužívejte.",
+      "Vlož baterie",
+      "🧑 Dospělý zkontroluje auto i vodiče a vloží všechny nové baterie. Slabší dej stranou. Auto zapni, nech ho kousek popojet a vypni. Prsty drž dál od kol.",
     ]
   - [
-      "Vyznač start",
-      "Na suché rovné podlaze přilep pásku napříč dráhou. Nulu metru srovnej s okrajem pásky blíž k autu. Natáhni metr ve směru jízdy.",
+      "Nalep start",
+      "Najdi suchou rovnou podlahu. Vyber hladkou, nebo koberec s krátkým vlasem. Všechny jízdy pojedou na stejné. Přilep pásku napříč dráhou a uhlaď ji.",
     ]
   - [
-      "Odměř dráhu",
-      "Druhou pásku přilep tak, aby její bližší okraj ležel u značky 1 m. Přeměř vzdálenost i na druhé straně dráhy. Za cílem nech volné místo.",
+      "Nalep cíl",
+      "Nulu metru dej k okraji startu, který auto přejede první. Natáhni metr rovně. Druhou pásku přilep bližším okrajem ke značce 1 m. Přeměř dráhu i u druhých konců pásek.",
     ]
   - [
-      "Srovnej příď",
-      "Dej metr stranou. Příď vypnutého auta srovnej s bližším okrajem startu. Vynuluj stopky. 🧑 Dospělý auto zapne a za cílem vypne. Při vybočení zastavte.",
+      "Postav auto",
+      "Ukliď metr. Příď je předek auta. Postav vypnuté auto přídí 30 cm před start. Míří rovně k cíli? Vynuluj stopky. Zapiš do tabulky tip.",
     ]
+  - [
+      "Spusť stopky",
+      "Polož si stopky na dlaň. Druhou rukou auto zapni a hned ji dej ke stopkám. Dívej se na příď. Dotkne se pásky? Ťukni na tlačítko. Nestíháš? Vynuluj stopky a dej auto při všech jízdách 60 cm před start.",
+    ]
+  - [
+      "Zastav stopky",
+      "Jdi vedle auta a dál sleduj příď. Dotkne se druhé pásky? Ťukni na tlačítko. Chyť auto shora, dál od kol, a vypni ho. Zapiš čas.",
+    ]
+checks:
+  - ["Auto zatáčí mimo dráhu", "Vypni ho a postav znovu, ať příď míří rovně k cíli. Zatáčí dál? Vyber jiné auto."]
+  - ["Auto je v cíli za chvilku", "Trvá jízda méně než 3 sekundy? Nalep cíl 2 m od startu. Změř znovu všechny jízdy."]

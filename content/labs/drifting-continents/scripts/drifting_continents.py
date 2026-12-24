@@ -70,12 +70,12 @@ def _clearance(west: list[tuple[float, float]], east: list[tuple[float, float]])
 def _check_trials(america: bpy.types.Object, africa: bpy.types.Object, d: dict) -> None:
     """Verify no overlap and three coastal gaps in every trial."""
     east = _coast(africa)
-    for name, angle, extra, expected in (
-        ("apart", 0, d["open_extra_gap"], 0),
-        ("slid", 0, 0, 0),
-        ("turned", d["turn_degrees"], 0, 2),
+    for name, angle, y, extra, expected in (
+        ("apart", 0, d["slide_y"], d["open_extra_gap"], 0),
+        ("slid", 0, d["slide_y"], 0, 0),
+        ("turned", d["turn_degrees"], d["turn_y"], 0, 2),
     ):
-        america.location = (0, d["trial_y"], 0)
+        america.location = (0, y, 0)
         america.rotation_euler.z = radians(angle)
         initial = _coast(america)
         required = d["coast_clearance"] + extra
@@ -93,27 +93,27 @@ def _ink_marks(coast: list, indices: list, side: int, thickness: float, ink: bpy
     for number, index in enumerate(indices, start=1):
         x, y = coast[index]
         z = thickness + 0.006
-        bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.050, depth=0.012, location=(x, y, z))
+        bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.200, depth=0.012, location=(x, y, z))
         bpy.context.object.name = f"Coast dot {number}"
         bpy.context.object.data.materials.append(ink)
         label = bpy.data.curves.new(f"Coast label {number}", "FONT")
         label.body = str(number)
-        label.size = 0.37
+        label.size = 1.6
         label.align_x = "CENTER"
         label.align_y = "CENTER"
         label.materials.append(ink)
         obj = bpy.data.objects.new(label.name, label)
         bpy.context.collection.objects.link(obj)
-        inset_y = {(-1, 1): -0.13, (1, 3): 0.16}.get((side, number), 0)
-        obj.location = (x + side * 0.34, y + inset_y, z)
+        inset_y = {(-1, 1): -0.33, (1, 3): 0.40}.get((side, number), 0)
+        obj.location = (x + side * 1.15, y + inset_y, z)
 
 
 def assemble() -> None:
     """Check all three positions and show the two separated paper cutouts."""
     d = dimensions()
     thickness = d["paper_thickness"]
-    gold = material("Apricot paper", (0.85, 0.31, 0.066), (22, 23, 5), 0.009)
-    green = material("Lime paper", (0.34, 0.60, 0.15), (22, 23, 5), 0.009)
+    gold = material("Apricot paper", (0.80, 0.22, 0.035), (22, 23, 5), 0.009)
+    green = material("Lime paper", (0.22, 0.48, 0.09), (22, 23, 5), 0.009)
     ink = material("Graphite marks", (0.016, 0.021, 0.019), (14, 14, 8), 0.001)
     america = _piece("South America", d["america"]["coast"], thickness, gold)
     africa = _piece("Africa", d["africa"]["coast"], thickness, green)
@@ -123,7 +123,7 @@ def assemble() -> None:
     africa.location = (d["opening_spread"], 0, 0)
     _ink_marks(_coast(america), d["america"]["markers"], -1, thickness, ink)
     _ink_marks(_coast(africa), d["africa"]["markers"], 1, thickness, ink)
-    table = material("Ocean blue tabletop", (0.09, 0.25, 0.40), (12, 12, 8), 0.018)
-    box("Table", (0, 0, -0.5), (70, 60, 1), table, 0.12)
-    light((-8, -4, 13), (0, 0, 0), 1800, 11)
-    light((8, 6, 9), (0, 0, 0), 620, 12)
+    table = material("Pale blue tabletop", (0.36, 0.60, 0.72), (12, 12, 8), 0.018)
+    box("Table", (0, 0, -0.5), (140, 120, 1), table, 0.12)
+    light((-20, -10, 32), (0, 0, 0), 5600, 27)
+    light((20, 15, 22), (0, 0, 0), 2000, 30)

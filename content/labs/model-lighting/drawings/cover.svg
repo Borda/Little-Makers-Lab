@@ -1,28 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="336" viewBox="0 0 640 336">
-  <title>Paper house with two separate lighting branches and square switch cards</title>
-  <rect data-map="hide" x="0" y="0" width="640" height="336" rx="18" fill="#bdd5e0"/>
-  <path data-map="hide" d="M56 60H611L586 295H31Z" fill="#90aebc"/>
-  <path d="M52 49H604L579 286H27Z" fill="#fffae8" stroke="#293e4f" stroke-width="2"/>
-  <path d="M149 99L221 62H431L499 99V255H149Z" fill="#fffdf4" stroke="#ae4e38" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M149 99H499V174H149Z" fill="#f3d9b6"/>
-  <path d="M149 174H499V255H149Z" fill="#d0e7e5"/>
-  <path d="M149 99H499M149 174H499" stroke="#ae4e38" stroke-width="3"/>
-  <path d="M286 268H113V122H219M259 122H330M398 122H531V268H314M113 222H219M259 222H330M398 222H531" fill="none" stroke="#253f50" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M286 255V281M314 260V276M265 259H275M270 254V264M324 262H334" stroke="#253f50" stroke-width="4" stroke-linecap="round"/>
-  <g stroke="#253f50" stroke-width="4" stroke-linecap="round">
-    <circle cx="239" cy="122" r="20" fill="#fffdf4"/>
-    <path d="M228 111L250 133M250 111L228 133"/>
-    <circle cx="239" cy="222" r="20" fill="#fffdf4"/>
-    <path d="M228 211L250 233M250 211L228 233"/>
-  </g>
-  <g stroke="#604016" stroke-width="2">
-    <rect x="330" y="88" width="68" height="68" rx="2" fill="#f8c151"/>
-    <rect x="330" y="188" width="68" height="68" rx="2" fill="#f8c151"/>
-  </g>
-  <path d="M330 122H398M330 222H398" stroke="#253f50" stroke-width="5"/>
-  <g fill="#253f50"><circle cx="113" cy="122" r="6"/><circle cx="113" cy="222" r="6"/><circle cx="531" cy="122" r="6"/><circle cx="531" cy="222" r="6"/></g>
-  <g stroke="#806047" stroke-width="3" fill="none" stroke-linejoin="round">
-    <path d="M430 148H476V164H430ZM441 145V136H460V145M435 159H456M464 159H471"/>
-    <path d="M426 242H481V236L475 229H438V224H429V242M426 245V249M481 242V249M441 232H453"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 336" stroke-linecap="round" stroke-linejoin="round">
+  <title>Paper house with two lamps and two square switches</title>
+  <rect x="0" y="0" width="640" height="336" rx="18" fill="#BDD5E0" stroke="#BDD5E0" stroke-width="0"/>
+  <g transform="translate(108 18) scale(1.44)">
+    <rect x="0" y="0" width="294" height="207.2" rx="3" fill="#FFF9E9" stroke="#4A6273" stroke-width="2"/>
+    <path d="M49.0 42.0L91.0 14.0L203.0 14.0L245.0 42.0Z" fill="#FFFFFF" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M49.0 42.0L245.0 42.0L245.0 98.0L49.0 98.0Z" fill="#FFDEBE" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M49.0 98.0L245.0 98.0L245.0 154.0L49.0 154.0Z" fill="#D4EEE7" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M205.8 93.8L205.8 82.6L236.6 82.6L236.6 93.8" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M211.4 88.2L231.0 88.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M214.2 82.6L214.2 75.6L228.2 75.6L228.2 82.6" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M204.4 151.2L204.4 134.4" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M204.4 145.6L238.0 145.6L238.0 151.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M208.6 145.6L208.6 140.0L218.4 140.0L218.4 145.6" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="98" cy="70" r="11.2" fill="#FFFFFF" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M90.3 77.7L105.7 62.3" fill="none" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M90.3 62.3L105.7 77.7" fill="none" stroke="#19394F" stroke-width="2.5"/>
+    <circle cx="98" cy="126" r="11.2" fill="#FFFFFF" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M90.3 133.7L105.7 118.3" fill="none" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M90.3 118.3L105.7 133.7" fill="none" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M114.8 186.2L114.8 177.8L119.0 177.8L119.0 186.2Z" fill="#FFFFFF" stroke="#19394F" stroke-width="2"/>
+    <path d="M119.0 190.4L119.0 173.6L175.0 173.6L175.0 190.4Z" fill="#FFFFFF" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M124.6 182.0L135.8 182.0" fill="none" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M130.2 187.6L130.2 176.4" fill="none" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M158.2 182.0L169.4 182.0" fill="none" stroke="#19394F" stroke-width="2.5"/>
+    <path d="M114.8 182.0L21.0 182.0L21.0 70.0L86.8 70.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
+    <path d="M21.0 126.0L86.8 126.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
+    <path d="M189.0 126.0L273.0 126.0L273.0 182.0L175.0 182.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
+    <path d="M273.0 126.0L273.0 70.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
+    <path d="M109.2 70.0L147.0 70.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
+    <path d="M109.2 126.0L147.0 126.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
+    <path d="M189.0 70.0L273.0 70.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
+    <path d="M147.0 91.0L189.0 91.0L189.0 49.0L147.0 49.0Z" fill="#FFCB62" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M147.0 70.0L189.0 70.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
+    <path d="M147.0 147.0L189.0 147.0L189.0 105.0L147.0 105.0Z" fill="#FFCB62" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M147.0 126.0L189.0 126.0" fill="none" stroke="#19394F" stroke-width="3.5"/>
   </g>
 </svg>

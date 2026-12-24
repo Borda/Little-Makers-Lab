@@ -104,7 +104,7 @@ def assemble() -> None:
     surface = material("Warm marble desktop", (0.62, 0.55, 0.44), (6, 6, 6), 0.01)
     tape = material("Pale masking tape", (0.85, 0.74, 0.45), (24, 24, 24), 0.012)
     ink = material("Dark pencil", (0.035, 0.042, 0.06), (40, 40, 40), 0)
-    colors = [(0.96, 0.60, 0.09), (0.89, 0.33, 0.22), (0.56, 0.34, 0.75), (0.89, 0.88, 0.76)]
+    colors = [(0.60, 0.42, 0.82), (0.89, 0.33, 0.22), (0.96, 0.60, 0.09), (0.89, 0.88, 0.76)]
     bands = [material(f"Paper band {index}", color, (30, 30, 30), 0.004) for index, color in enumerate(colors, 1)]
     box("Table", (0, 0, -1), (100, 100, 2), surface, 0)
     for side in (-1, 1):
@@ -129,7 +129,7 @@ def assemble() -> None:
             label.data.body = str(number)
             label.data.align_x = "CENTER"
             label.data.align_y = "CENTER"
-            label.data.size = 0.75
+            label.data.size = 1.6
             label.data.materials.append(ink)
     light((-20, -23, 35), (0, 0, 0), 14500, 25)
     light((25, 12, 27), (0, 0, 0), 5500, 22)

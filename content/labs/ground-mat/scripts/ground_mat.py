@@ -3,12 +3,12 @@
 Purpose: Give the illustrator the room-temperature tray, removable layers and identical closed bowls.
 Scope: Read centimetres from the geometry file. Show matching cube geometry and layer thickness without simulating melting. The tray stands in for a common ground surface.
 Usage: Run make model ground-mat or make render ground-mat from the repository root.
-Outputs: Add the bowl and lid meshes, cubes, supports and shared tray to the scene and report their fit.
+Outputs: Add the bowl and lid meshes, lettered stickers, cubes, supports and shared tray to the scene and report their fit.
 Failure: Uneven or overlapping mount geometry, or inadequate lid and ice clearance, invalidates the model.
 Used by: The local Blender artwork preparation for the ground mat experiment.
 """
 
-from math import cos, isclose, pi, sin
+from math import atan2, cos, isclose, pi, sin
 
 import bpy
 from mathutils import Vector
@@ -40,6 +40,30 @@ def _round_part(name: str, origin: tuple, profile: list[tuple], plastic):
     rim.width = 0.025
     rim.segments = 3
     return shape
+
+
+def _sticker(d: dict, tag: str, origin: tuple, paper, ink) -> None:
+    """Put a round lettered sticker flat on the sloping front of one bowl."""
+    slope = d["lid_radius"] - 0.16 - d["bowl_radius"]
+    height = d["bowl_height"] * 0.48
+    tilt = atan2(slope, d["bowl_height"])
+    reach = d["bowl_radius"] + slope * height / d["bowl_height"]
+    x, y, z = origin
+    turn = (pi / 2 + tilt, 0, 0)
+    for offset, kind in ((0.02, "Sticker"), (0.045, "Letter")):
+        place = (x, y - reach - offset * cos(tilt), z + height - offset * sin(tilt))
+        if kind == "Sticker":
+            bpy.ops.mesh.primitive_cylinder_add(
+                vertices=64, radius=d["sticker_radius"], depth=0.04, location=place, rotation=turn
+            )
+        else:
+            bpy.ops.object.text_add(location=place, rotation=turn)
+        part = bpy.context.object
+        part.name = f"{kind} {tag}"
+        if kind == "Letter":
+            part.data.body, part.data.size = tag, 1.9
+            part.data.align_x, part.data.align_y = "CENTER", "CENTER"
+        part.data.materials.append(paper if kind == "Sticker" else ink)
 
 
 def _check_fit(d: dict, bowl, lid, cubes: list, pad, tray) -> None:
@@ -100,6 +124,8 @@ def assemble() -> None:
     lid_color.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = 0.87
     ice = material("Ice cubes", (0.69, 0.90, 0.96), (1.4, 1.4, 1.4), 0.023, 0.23)
     ice.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = 0.34
+    paper = material("White paper sticker", (0.93, 0.93, 0.90), (1, 1, 1), 0.002)
+    ink = material("Black marker ink", (0.01, 0.02, 0.04), (1, 1, 1), 0.002)
     length, width = d["tray_length"], d["tray_width"]
     tray = box("Common metal tray", (0, 0, -0.15), (length, width, 0.3), aluminum, 0.13)
     for side in (-1, 1):
@@ -133,6 +159,7 @@ def assemble() -> None:
             )
             for side in (-1, 1)
         ]
+        _sticker(d, tag, (x, 0, thickness), paper, ink)
         _check_fit(d, bowl, lid, cubes, pad, tray)
     surface = material("Matte sand table", (0.58, 0.42, 0.29), (0.45, 7, 12), 0.009)
     box("Table", (0, 0, -1.3), (170, 140, 2), surface, 0.20)

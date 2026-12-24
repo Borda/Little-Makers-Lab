@@ -1,29 +1,32 @@
 title: Oblak v lahvi
-question: 🔮 Odhadni – Kdy uvidíš pruhy přes lahev nejostřeji?
+question: 🔮 Odhadni – Co se stane s pruhy za lahví, když ji stiskneš a pustíš?
 materials:
-  - item: 💧 Lžíce vody pokojové teploty
-  - item: 📄 Bílý papír a 🖍️ tmavý fix
-  - item: 🟫 Lepicí páska
+  - item: 📄 Bílý papír A5
+    detail: nebo A4 přeložený napůl
+  - item: 🖊️ Tmavý fix a 🟨 lepicí páska
+  - item: 🥄 Lžíce vody pokojové teploty
 tools:
-  - item: 🧴 Čirá měkká PET lahev s víčkem
-    detail: čistá, suchá, bez etikety, 1 l
-  - item: 📦 Krabice jako stojánek
-  - item: 🥄 Polévková lžíce
+  - item: 🍼 Čirá měkká PET lahev s víčkem
+    detail: 1 l, čistá, suchá, bez etikety
+  - item: 📦 Krabice
+    detail: aspoň 22 × 15 cm
+  - item: 📏 Pravítko, 🥄 polévková lžíce, trychtýř
 steps:
-  - Na krabici přilep papír se třemi pruhy. Jeden vyber. Před ní obkresli dno zavřené suché lahve.
-  - 🧑 Lehce stiskněte střed. V té výšce označte boky tečkami na papíře za lahví. Pusť. Po 10 s zapiš ostrost. Stiskni k tečkám na 3 s. Pusť a zapiš.
-  - 🧑 Přidejte lžíci vody a zavřete. Vrať lahev do obrysu. Ze stejné výšky měř dvakrát jako předtím. ⏳ Mezi stisky čekej 10 s.
-  - ✅ Po narovnání sleduj mlhu. Kapky nepočítej. Porovnej s tipem. Na nový pokus lahev vysuš.
-rows: [Lahev, V klidu, Po stisku]
+  - Na papír naležato nakresli tlustý pruh 8 cm od spodního okraje, další dva vždy o 3 cm výš.
+  - Papír přilep na krabici až ke stolu. Před něj postav zavřenou lahev. Do tabulky napiš tři tipy.
+  - S očima ve výšce pruhů stiskni lahev dlaněmi pod nimi, až se boky prohnou. Po 3 s pusť a hned zapiš. Hýbe se víčko? Přestaň. Kapky na stěně nepočítej.
+  - Trychtýřem přidej lžíci vody, zavři a vrať lahev. ⏳ Po 5 min udělej krok 3, počkej 10 s a zopakuj ho. ✅ Vyšly tipy? Lahev nakonec vysuš.
+rows: [Lahev, Můj tip, Po puštění]
 variants: [Suchá, S vodou, S vodou znovu]
-reason: Po puštění se vzduch roztáhne a ochladí. Pára se může srazit na drobných částicích. Hodně kapiček vytvoří mlhu. Oblaky vznikají podobně, když se stoupající vzduch ochladí.
+reason: Po puštění se vzduch v lahvi roztáhne a tím ochladí. Pára se proto sráží na drobných částicích. Pár kapiček neuvidíš, mnoho je mlha. Tak vzniká i oblak, když vzduch stoupá.
 help: Buďte u pokusu. Jen voda a lehký stisk mimo obličej. Skončete, když se víčko hýbe, lahev je poškozená nebo nevrátí tvar.
+easier: Bez tabulky stiskni lahev, pusť a popiš pruhy.
+next: Vzduch se ochladil. Co udělá, když ho zahřeješ?
 challenges:
-  - Ukaž pruh, který poznáš.
-  - Kolikrát se ostrost změnila?
-  - Tipni, kde se pruhy změnily častěji. Porovnej zápisy.
+  child: Stiskni lahev s vodou pětkrát. O kolik se liší počet jasných a mlhavých?
+  teen: Drž stisk lahve s vodou 10 s. Změní se zápis? Tipni a třikrát to zkus.
 how: 🛠️ Připrav lahev a pruhy
 why: 💡 Pochop ochlazení vzduchu
-test: 🧪 Zapiš jasné nebo mlhavé
+test: 🧪 Zapiš jasné, nebo mlhavé
 improve: 🚀 Vylepši pozorování
 gap: Stisk drž

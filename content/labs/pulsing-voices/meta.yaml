@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: pulsing-voices
 views:
-  preview: { position: [110, -155, 190], target: [0, 40, 15], scale: 243, size: [1440, 880] }
-  lab: { position: [110, -155, 190], target: [0, 40, 15], scale: 243, size: [1440, 720] }
+  preview: { position: [0, -280, 350], target: [0, 30, 38], scale: 300, size: [1440, 880] }
+  lab: { position: [0, -280, 350], target: [0, 30, 45], scale: 345, size: [1440, 760] }
 minutes: 15
 age: 10–12
+next: two-ticking-clocks
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 5 s
+caption: 1 m
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

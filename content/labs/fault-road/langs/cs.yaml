@@ -1,43 +1,50 @@
 title: Silnice na zlomu
-question: 🔮 Odhadni – O kolik se minou konce silnice, když krabička popojede?
+question: 🔮 Odhadni – O kolik se minou konce silnice, když krabička popojede o 2 cm?
 materials:
-  - item: 📦 2 stejné krabičky
-    detail: rovné boky, délka aspoň 8 cm
+  - item: 📦 2 stejné prázdné krabičky
+    detail: s pevným víčkem aspoň 8 × 10 cm
 tools:
   - item: 📏 Pravítko
+    detail: aspoň 20 cm
   - item: 🖊️ Fix na kreslení
 steps:
-  - Na stole přilož krabičky dlouhými boky k sobě a srovnej jejich konce.
-  - 🧑 S dospělým narýsuj silnici kolmo přes spoj a vyznač osu. Vyber cíl zásilky.
-  - Levou krabičku nech stát. Na její hraně u spoje udělej od osy čárky 2 a 4 cm. Pravou nejdřív nech na startu, pak ji suň, až osa dojde k čárce.
-  - ✅ Kolik cm dělí konce osy podél spoje? Zapiš každý výsledek.
-rows: [Pokus, Můj tip (cm), Odsazení (cm)]
+  - Na jednu krabičku nakresli domek. Přisuň k ní druhou delším bokem. Srovnej přední hrany.
+  - Narýsuj přes spoj silnici s osou. Na krabičku bez domku udělej u spoje čárky.
+  - Zapiš tip. Krabičku bez domku drž. Tu s domkem suň podél spoje od sebe, až její přední hrana dojde k čárce. V pokusu A ji nech stát.
+  - ✅ Změř podél spoje, jak daleko od sebe jsou konce osy. Zapiš to. Vrať krabičku na start.
+rows: [Posun krabičky, Můj tip (cm), Mezera (cm)]
 variants: [A · 0 cm, B · 2 cm, C · 4 cm]
-reason: Dva bloky zemské kůry se o sebe tlačí a drhnou, až jeden škubnutím popojede. Silnice přes zlom se přetrhne a její konce se ocitnou vedle sebe, jako u tvých krabiček. Tak se po zemětřesení posunou cesty a ploty. Vyšel ti tip?
-help: Narýsujte silnici společně s dítětem a pomozte s prvním měřením. Pokud se krabička naklání, vraťte ji na stůl a srovnejte boky.
+reason: Silnice i přední hrana jsou na téže krabičce, proto popojedou stejně. Vyšel ti tip? Na zlomu se dva bloky zemské kůry zaseknou, až jeden škubnutím popojede. Půlku silnice vezme s sebou, takže se silnice přetrhne. Krabičky jen kloužou, nezaseknou se. Stejně se rozejde obrázek z kostek, když posuneš řadu.
+help: Vyberte krabičky, které leží rovně a mají víčka stejně vysoko.
 challenges:
-  - Doruč zásilku po spojené ose.
-  - Jak se liší odsazení v B a C?
-  - Tipni odsazení. Posuň ze 4 na 2 cm. Změř.
+  child: O kolik cm se liší mezera v pokusech B a C?
+  teen: Na startu přidej silnici šikmo přes spoj. Posuň o 2 cm. Tipni a změř mezeru podél spoje.
+easier: Posuň krabičku bez měření. Ukaž prstem, kde se cesta k domku přeruší.
+next: Silnici přetrhla hýbající se zem. Co s ní udělá horko?
 how: 🛠️ Nakresli silnici
 why: 💡 Pochop zlom
-test: 🧪 Změř odsazení
-improve: 🚀 Změň směr
-gap: Tři polohy
+test: 🧪 Změř mezeru
+improve: 🚀 Zkus jinou silnici
+gap: Krabička popojela o
 construction:
   - [
-      "Přisuň krabičky",
-      "Polož dvě stejné krabičky naplocho na stůl. Dlouhé boky přisuň k sobě. Přejeď prstem přes spoj. Jsou víčka stejně vysoko a bližší konce v jedné řadě?",
+      "Narýsuj osu silnice",
+      "Na vnější kraj každé krabičky udělej tečku 5 cm od přední hrany. Přilož k oběma tečkám pravítko a přidrž ho. Veď fix podél něj přes spoj. To je osa.",
     ]
   - [
-      "Narýsuj první okraj",
-      "Polož pravítko přes obě víčka kousek od středu. 🧑 Dospělý změří, jestli je na obou koncích stejně daleko od bližšího kraje. Podél pravítka veď fix přes spoj.",
+      "Přidej okraje a čárky",
+      "Od ruky nakresli nad osou i pod ní okraj silnice. Na krabičce bez domku odměř od přední hrany podél spoje 2 cm a 4 cm. Na obou místech udělej čárku. Tohle je start.",
     ]
   - [
-      "Přidej druhý okraj",
-      "🧑 Dospělý odměří od první čáry na obou koncích 1 cm k sobě a udělá dvě tečky. Pak je propoj podle pravítka přes obě krabičky. Je silnice všude stejně široká?",
+      "Změř mezeru",
+      "Polož pravítko podél spoje. Nulu dej ke konci osy na krabičce bez domku. Přečti číslo u konce osy na krabičce s domkem.",
+    ]
+checks:
+  - [
+      "Mezi krabičkami je škvíra",
+      "Krabička se při jízdě natočila. Vrať ji na start, přitiskni boky k sobě a posuň ji znovu.",
     ]
   - [
-      "Spoj obě poloviny",
-      "Uprostřed mezi okraji narýsuj osu silnice. U spoje musí její konce mířit přesně na sebe. Tohle je start. Po každé jízdě sem pravou krabičku vrať.",
+      "Na startu osa nenavazuje",
+      "Přední hrany jsou v řadě, ale fix uhnul. Na krabičce s domkem osu škrtni a narýsuj ji znovu podle pravítka.",
     ]

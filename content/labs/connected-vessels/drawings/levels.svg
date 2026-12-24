@@ -1,16 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="134" viewBox="0 0 500 134">
-  <!-- The same tray datum and left rim in each view. Labels identify the right rim. -->
-  <g fill="none">
-    <path d="M18 94H482" stroke="#066E69" stroke-width="4"/>
-    <path d="M54 22V65A24 24 0 0 0 102 65V22M226 22V62A24 24 0 0 0 274 62V16M398 22V59A24 24 0 0 0 446 59V10" stroke="#153449" stroke-width="12"/>
-    <path d="M54 22V65A24 24 0 0 0 102 65V22M226 22V62A24 24 0 0 0 274 62V16M398 22V59A24 24 0 0 0 446 59V10" stroke="#ECF9FF" stroke-width="8"/>
-    <path d="M54 49V65A24 24 0 0 0 102 65V49M226 46V62A24 24 0 0 0 274 62V46M398 43V59A24 24 0 0 0 446 59V43" stroke="#0273BC" stroke-width="7"/>
-    <path d="M60 49H96M232 46H268M404 43H440" stroke="#1C62A4" stroke-width="3.5" stroke-dasharray="6 4"/>
-    <path d="M122 44V22L114 30M122 22L130 30M294 38V16L286 24M294 16L302 24M466 32V10L458 18M466 10L474 18" stroke="#066E69" stroke-width="4" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 148" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water at the start and two empty tubes for a drawn guess</title>
+  <path d="M8 111H492" fill="none" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M42.5 19.2V72.6A29.6 29.6 0 0 0 101.7 72.6V19.2" fill="none" stroke="#4A6273" stroke-width="10.5"/>
+  <path d="M42.5 19.2V72.6A29.6 29.6 0 0 0 101.7 72.6V19.2" fill="none" stroke="#F4F8FA" stroke-width="6.5"/>
+  <path d="M42.5 52.5V72.6A29.6 29.6 0 0 0 101.7 72.6V52.5" fill="none" stroke="#3F8FD0" stroke-width="5.5" stroke-linecap="butt"/>
+  <ellipse cx="42.5" cy="19.2" rx="4.3" ry="1.7" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.6"/>
+  <ellipse cx="101.7" cy="19.2" rx="4.3" ry="1.7" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M28.5 52.5L35.0 52.5M40.0 52.5L46.5 52.5M51.5 52.5L58.1 52.5M63.1 52.5L69.6 52.5M74.6 52.5L81.1 52.5M86.1 52.5L92.7 52.5M97.7 52.5L104.2 52.5M109.2 52.5L115.7 52.5" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M125.7 108L125.7 19.2M120.7 108L130.7 108M120.7 19.2L130.7 19.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="80.1" y="143" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">24 cm</text>
   </g>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="87" y="127">24 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="250" y="127">26 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="410" y="127">28 cm</text>
+  <path d="M208.5 19.2V68.9A29.6 29.6 0 0 0 267.7 68.9V11.8" fill="none" stroke="#4A6273" stroke-width="10.5"/>
+  <path d="M208.5 19.2V68.9A29.6 29.6 0 0 0 267.7 68.9V11.8" fill="none" stroke="#F4F8FA" stroke-width="6.5"/>
+  <ellipse cx="208.5" cy="19.2" rx="4.3" ry="1.7" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.6"/>
+  <ellipse cx="267.7" cy="11.8" rx="4.3" ry="1.7" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M194.5 52.5L201.0 52.5M206.0 52.5L212.6 52.5M217.6 52.5L224.1 52.5M229.1 52.5L235.6 52.5M240.6 52.5L247.1 52.5M252.1 52.5L258.6 52.5M263.6 52.5L270.2 52.5M275.2 52.5L281.7 52.5" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M291.7 108L291.7 11.8M286.7 108L296.7 108M286.7 11.8L296.7 11.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="246.1" y="143" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">26 cm</text>
+  </g>
+  <path d="M374.5 19.2V65.2A29.6 29.6 0 0 0 433.7 65.2V4.4" fill="none" stroke="#4A6273" stroke-width="10.5"/>
+  <path d="M374.5 19.2V65.2A29.6 29.6 0 0 0 433.7 65.2V4.4" fill="none" stroke="#F4F8FA" stroke-width="6.5"/>
+  <ellipse cx="374.5" cy="19.2" rx="4.3" ry="1.7" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.6"/>
+  <ellipse cx="433.7" cy="4.4" rx="4.3" ry="1.7" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M360.5 52.5L367.0 52.5M372.0 52.5L378.6 52.5M383.6 52.5L390.1 52.5M395.1 52.5L401.6 52.5M406.6 52.5L413.1 52.5M418.1 52.5L424.6 52.5M429.6 52.5L436.2 52.5M441.2 52.5L447.7 52.5" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M457.7 108L457.7 4.4M452.7 108L462.7 108M452.7 4.4L462.7 4.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="412.1" y="143" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">28 cm</text>
   </g>
 </svg>

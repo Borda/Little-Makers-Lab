@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: slowly-sinking-block
 views:
-  preview: { position: [10, -27, 21], target: [0, 0, 2.5], scale: 24, size: [1440, 880] }
-  lab: { position: [10, -27, 21], target: [0, 0, 2.5], scale: 24, size: [1440, 720] }
-minutes: 25
+  preview: { position: [46, -46, 27], target: [2, 11, 3], scale: 54, size: [1440, 880] }
+  lab: { position: [46, -46, 27], target: [2, 11, 3], scale: 54, size: [1440, 510] }
+minutes: 30
 age: 7–12
+next: clay-egg-package
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 0 / 5 / 15 min
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

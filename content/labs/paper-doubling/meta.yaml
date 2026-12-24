@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: paper-doubling
 views:
   preview: { position: [1, -22, 38], target: [0, 0, 1], scale: 34, size: [1440, 880] }
   lab: { position: [1, -22, 38], target: [0, 0, 1], scale: 37, size: [1440, 760] }
-minutes: 15
-age: 6–12
+minutes: 20
+age: 7–12
+next: binary-card
 difficulty: easy
 verification: geometry
 layout: card

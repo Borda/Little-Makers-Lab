@@ -2,7 +2,7 @@
 
 Purpose: Check the guides against the back of the cutout and fit two separately anchored cords.
 Scope: Dimensions are nominal centimetres. The opening scene shows the static assembly from
-    the back, where the 4 cm straws and their mirrored slants remain visible.
+    the back, where the straws and their mirrored slants remain visible.
 Usage: Run make model climbing-figure from the repository root.
 Outputs: Add the card, straws, threaded cords and pencil to Blender and report clearances and angles.
 Failure: Raise ValueError if the guides overhang or touch, a cord cannot fit, or there is too little free length.
@@ -16,39 +16,57 @@ import bpy
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
+# Right half of the card figure as fractions of its width and height, from the crown to the crotch.
+PROFILE = [
+    (0.000, 0.500),
+    (0.110, 0.480),
+    (0.180, 0.405),
+    (0.190, 0.320),
+    (0.150, 0.240),
+    (0.170, 0.190),
+    (0.300, 0.200),
+    (0.430, 0.195),
+    (0.495, 0.130),
+    (0.480, 0.050),
+    (0.400, 0.015),
+    (0.345, -0.040),
+    (0.335, -0.150),
+    (0.355, -0.300),
+    (0.370, -0.430),
+    (0.310, -0.495),
+    (0.170, -0.495),
+    (0.105, -0.430),
+    (0.070, -0.310),
+    (0.000, -0.265),
+]
+
+
+def silhouette(steps: int = 6) -> list[tuple[float, float]]:
+    """Round the profile through its points and mirror it into one closed outline."""
+    loop = PROFILE + [(-x, z) for x, z in PROFILE[-2:0:-1]]
+    n = len(loop)
+    points = []
+    for i in range(n):
+        a, b, c, d = (loop[(i + k) % n] for k in (-1, 0, 1, 2))
+        for j in range(steps):
+            t = j / steps
+            x, y = (
+                0.5
+                * (
+                    2 * b[k]
+                    + (c[k] - a[k]) * t
+                    + (2 * a[k] - 5 * b[k] + 4 * c[k] - d[k]) * t**2
+                    + (3 * b[k] - a[k] - 3 * c[k] + d[k]) * t**3
+                )
+                for k in (0, 1)
+            )
+            points.append((x, y))
+    return points
+
 
 def figure(width: float, height: float, depth: float, elevation: float, finish: bpy.types.Material) -> None:
     """Extrude a single recognisable cutout with a wide back for the two guides."""
-    outline = [
-        (-0.15, 0.50),
-        (0.15, 0.50),
-        (0.25, 0.42),
-        (0.24, 0.28),
-        (0.14, 0.21),
-        (0.40, 0.20),
-        (0.50, 0.12),
-        (0.50, 0.02),
-        (0.42, -0.06),
-        (0.425, -0.06),
-        (0.415, -0.28),
-        (0.38, -0.42),
-        (0.32, -0.50),
-        (0.16, -0.50),
-        (0.04, -0.29),
-        (-0.05, -0.29),
-        (-0.17, -0.50),
-        (-0.34, -0.50),
-        (-0.39, -0.42),
-        (-0.415, -0.27),
-        (-0.425, -0.08),
-        (-0.43, -0.08),
-        (-0.50, 0.02),
-        (-0.48, 0.14),
-        (-0.40, 0.20),
-        (-0.14, 0.21),
-        (-0.24, 0.28),
-        (-0.25, 0.42),
-    ]
+    outline = silhouette()
     n = len(outline)
     vertices = [(width * x, y, elevation + height * z) for y in (-depth / 2, depth / 2) for x, z in outline]
     sides = [(i, (i + 1) % n, (i + 1) % n + n, i + n) for i in range(n)]
@@ -106,20 +124,22 @@ def assemble() -> None:
     half = d["straw_length"] / 2
     angle = radians(d["straw_angle"])
     spread = d["straw_spacing"] / 2
+    rise = elevation + d["straw_centre_rise"]
     h = d["support_height"]
     pencil_length, pencil_width = d["pencil"]
     y = -thickness / 2 - outer
-    body = material("Baked orange painted card", (0.68, 0.23, 0.075), (22, 23, 24), 0.008)
-    blue = material("Blue straw", (0.08, 0.47, 0.58), (9, 10, 11), 0.003)
-    yarn = material("Indigo cotton", (0.006, 0.011, 0.034), (30, 30, 27), 0.004)
-    paper = material("Warm paper tape", (0.90, 0.76, 0.48), (22, 22, 22), 0.003)
+    body = material("Orange painted card", (0.80, 0.33, 0.10), (22, 23, 24), 0.008)
+    blue = material("Blue plastic straw", (0.05, 0.36, 0.68), (9, 10, 11), 0.003)
+    yarn = material("Violet cotton", (0.075, 0.035, 0.32), (30, 30, 27), 0.004)
+    paper = material("Yellow sticky tape", (0.95, 0.66, 0.08), (22, 22, 22), 0.003)
     pencil = material("Beech pencil", (0.68, 0.31, 0.066), (17, 15, 15), 0.006)
     stage = material("Cool studio surface", (0.74, 0.84, 0.82), (13, 14, 15), 0.005)
+    worktop = material("Pale maple table", (0.72, 0.50, 0.29), (0.6, 6, 6), 0.004)
 
     # The upper ends sit close together and the outer feet stay within the wide shoulder profile.
     top_x, foot_x = spread - half * sin(angle), spread + half * sin(angle)
-    tip_z, foot_z = elevation + 0.4 + half * cos(angle), elevation + 0.4 - half * cos(angle)
-    if 2 * top_x <= 2 * outer or foot_x + outer >= 0.42 * width or radius >= inner or h <= elevation + height / 2:
+    tip_z, foot_z = rise + half * cos(angle), rise - half * cos(angle)
+    if 2 * top_x <= 2 * outer or foot_x + outer >= 0.33 * width or radius >= inner or h <= elevation + height / 2:
         raise ValueError("Check guide separation, pencil height and cord fit")
     figure(width, height, thickness, elevation, body)
     bpy.ops.mesh.primitive_cylinder_add(
@@ -131,7 +151,7 @@ def assemble() -> None:
     for side in (-1, 1):
         tip, foot = Vector((side * top_x, y, tip_z)), Vector((side * foot_x, y, foot_z))
         anchor = Vector((side * d["anchor_spacing"] / 2, y - pencil_width / 2, h))
-        table = Vector((side * 10, y, radius))
+        table = Vector((side * 9, y, radius))
         path = [anchor, tip, foot, table]
         cord_path_length = sum((b - a).length for a, b in pairwise(path))
         tail = d["cord_length"] - cord_path_length
@@ -140,9 +160,7 @@ def assemble() -> None:
         path.append(table + Vector((side * tail, 0, 0)))
         straw(tip, foot, inner, outer, blue)
         cord(path, radius, yarn)
-        band = box(
-            "Tape across straw", (side * spread, y - outer + 0.01, elevation + 0.4), (1.7, 0.05, 0.7), paper, 0.014
-        )
+        band = box("Tape across straw", (side * spread, y - outer + 0.01, rise), (1.7, 0.05, 0.7), paper, 0.014)
         band.rotation_euler.y = -side * angle
         bpy.ops.mesh.primitive_torus_add(
             major_radius=pencil_width / 2, minor_radius=radius, location=(anchor.x, y, h), rotation=(0, radians(90), 0)
@@ -152,9 +170,12 @@ def assemble() -> None:
 
     print(f"Straws {(tip - foot).length:.2f} cm at {d['straw_angle']:g}°; openings {2 * top_x:.2f} cm apart at top")
     print(
+        f"Head starts {h - elevation - height / 2:.1f} cm below the pencil, feet {elevation - height / 2:.1f} cm above the table"
+    )
+    print(
         f"Cord clearance {(inner - radius):.3f} cm radially, free tail {d['cord_length'] - cord_path_length:.2f} cm per cord"
     )
-    box("Table", (0, 0, -0.5), (95, 95, 1), stage, 0)
-    box("Backdrop", (0, 9.5, 28), (95, 1, 58), stage, 0)
-    light((-13, -27, 38), (0, 0, 15), 6700, 18)
-    light((17, -9, 26), (0, 0, 15), 5300, 12)
+    box("Table", (0, 0, -0.5), (130, 95, 1), worktop, 0)
+    box("Backdrop", (0, 12, 38), (130, 1, 78), stage, 0)
+    light((-16, -34, 48), (0, 0, 20), 11000, 18)
+    light((22, -14, 34), (0, 0, 20), 9000, 12)

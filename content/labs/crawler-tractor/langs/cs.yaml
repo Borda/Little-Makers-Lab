@@ -1,55 +1,86 @@
 title: Pásový traktor
-question: 🔮 Odhadni – Jak daleko se posune značka na pásu vůči podlaze, když traktor popojede?
+question: 🔮 Odhadni – O kolik popojede vlaječka na pásu, když je nahoře? A když je dole?
 materials:
-  - item: 📦 Krabičky 12 × 7 × 3 a 4 × 5 × 2 cm
-  - item: 🧢 4 stejná víčka Ø 4 cm široká asi 11 mm
-  - item: 🥤 2 brčka 7,6 cm a 2 špejle 11 cm
-  - item: 📄 Papír A4 a páska
+  - item: 📄 Šablona
+    detail: vytištěná na 1 list A4
+  - item: 📦 Pevná krabička
+    detail: 12 × 7 × 3 cm
+  - item: 🧢 4 stejná víčka
+    detail: Ø 4 cm, šířka 11 mm
+  - item: 🥤 2 brčka, 🪵 2 špejle a 🟨 páska
 tools:
+  - item: ✂️ Nůžky a 🟩 lepidlo
   - item: 📏 Pravítko
-  - item: ✏️ Fix a tužka
-  - item: ✂️ Nůžky
+    detail: 30 cm
+  - item: ✏️ Tužka
+  - item: 🪛 Šídlo
+    detail: jen pro dospělého
 steps:
-  - 🧑 Přilep brčka pod krabičku. Oviň papírový pás kolem kol na každém boku.
-  - Natoč značku doprostřed horní části pásu. Poznač na pravítku její místo.
-  - Posuň traktor o 2 cm. Změř posun značky proti podlaze.
-  - ✅ Vrať traktor na start. Natoč značku dolů a zopakuj měření.
-rows:
-  - Značka
-  - Můj tip
-  - Posun od startu
-variants:
-  - Nahoře
-  - Dole
-  - Opakování
-reason: Pás dole drží o zem. Nahoře se pohybuje s traktorem i dopředu vůči němu. Tak obíhá i pás bagru.
-help: Připravte víčka a zakryjte hroty. Jezděte po suché podlaze. Zastavte, pokud pás klouže nebo padá.
+  - Vystřihni díly šablony. 🧑 Dospělý propíchne víčka a zkrátí špejle. Přilep brčka pod krabičku a nasaď kola.
+  - Slep dva pásy a oviň je kolem kol. Na pás u pravítka přilep vlaječku. Točí se kola volně?
+  - Natoč vlaječku doprostřed nahoru a zapiš tip. Posuň traktor o 3 cm. O kolik se posunula vlaječka?
+  - ✅ Vrať traktor na start a vlaječku natoč dolů. Změř to znovu. Klouže pás? Zastav a oprav ho.
+rows: [Vlaječka, Můj tip, Posun (cm)]
+variants: [Nahoře, Dole, Co tě překvapilo]
+reason: Dole se pás drží země, a tak vlaječka stojí. Nahoře se pás veze s traktorem a ještě obíhá dopředu, proto ujede víc. Vyšel ti tip? Sleduj pás bagru.
+help: Víčka propíchněte na podložce. Odstřihněte hroty špejlí. Víčka držte dál od malých dětí.
 challenges:
-  - "Ukaž, kde značka sjede dolů."
-  - "Porovnej posun pásu a krabičky."
-  - "Značka zpět nahoru. Tipni a změř její dráhu při posunu 1 cm."
-how: 🛠️ Sestav traktor
-why: 💡 Pochop proč
-test: "🧪 Vyber pás nebo krabičku"
+  teen: Vyber jiný posun do 3 cm. Tipni, kam dojede horní vlaječka. Pak to změř.
+easier: Mladší pomocník posouvá traktor a hlásí, u kterého čísla je vlaječka.
+next: Kola se točila v pásu. Teď zjisti, jestli se kolo točí rovně.
+how: 🛠️ Postav traktor
+why: 💡 Pochop pás
+test: "🧪 Změř cestu vlaječky"
 improve: 🚀 Zkus víc
 gap: Posun traktoru
 construction:
-  - - Najdi středy
-    - "Přilož víčka na kruhy šablony nebo je přeměř. Všechna mají mít průměr 4 cm. 🧑 Dospělý propíchne středy a připraví dvě tupé špejle po 11 cm."
-  - - Sestav nápravy
-    - "Prostrč špejle brčky dlouhými 7,6 cm. Natlač víčka na konce plnou stranou ven. 🧑 Dospělý zakryje konce špejlí. Podrž brčko a roztoč kola. 💡 Drhnou? Odsuň víčka kousek od brčka."
-  - - Rozměř dno
-    - "Otoč krabičku dnem vzhůru. Na obou bocích označ 2 cm od každého konce. Spoj protější značky. Na obou stranách máš mezi čarami 8 cm."
-  - - Přilep brčka
-    - "Srovnej středy brček s čarami a přilep je páskou. Nech špejle volné. Otoč krabičku na kola. Nahoru k zádi přilep malou krabičku. Na příď nakresli tečku."
-  - - Nastříhej pásy
-    - "Na obou krátkých stranách A4 označ od rohu 8 a 16 mm. Spoj odpovídající značky. Ustřihni dva rovné proužky dlouhé 29,7 cm. 💡 Polož je na sebe. Kde se šířka liší, srovnej okraje."
-  - - Spoj konce
-    - "Oviň proužek kolem obou kol na jednom boku. Konce překryj asi o 1 cm. Srovnej dlouhé hrany a slep spoj páskou. Opakuj na druhém boku. Na jednom pásu udělej čárku přes vnější hranu na obě strany papíru."
-  - - Usaď pásy
-    - "Na každé straně nech po krajích víček dva stejně široké volné proužky. Popojeď rovně. 💡 Pás sjíždí? Srovnej kola v řadě. Pás prokluzuje? Zvětši přesah o kousek. Kola se netočí? Přesah zase zmenši."
-  - - Připrav měření
-    - "Přilep pravítko podél pásu na suchou podlahu. Natoč čárku doprostřed horní části pásu. Z boku označ na pravítku její polohu i polohu tečky na přídi. Posuň tečku o 2 cm. Měř od původní polohy čárky."
-craft_title: Rozteč kol a spoj pásu
+  - [
+      "Vystřihni díly",
+      "Vytiskni šablonu na 100 %. Změř modrý čtverec. Má strany 5 cm? Vystřihni zelený podvozek, kabinu, 4 kola, 4 žluté proužky a červenou vlaječku. Čárkované čáry nestříhej.",
+    ]
+  - [
+      "Připrav kola",
+      "Na plochý vršek každého víčka přilep papírové kolo. 🧑 Dospělý na podložce propíchne víčka v křížku. Pak zkrátí dvě špejle na 11 cm a odstřihne hroty. Projde špejle těsně každou dírkou?",
+    ]
+  - [
+      "Přilep brčka",
+      "Přilep zelený podvozek na dno krabičky. Ustřihni dva kusy brčka dlouhé 75 mm. Polož je na bílé pruhy a přilep páskou. Každý kus na obou stranách kousek přečnívá.",
+    ]
+  - [
+      "Nasaď kola",
+      "Prostrč brčky špejle. Na každý konec natlač víčko obrázkem ven, dutou stranou ke krabičce. Konce špejlí oblep páskou. Foukni do kola. 💡 Drhne? Odtáhni víčko kousek od brčka.",
+    ]
+  - [
+      "Slož kabinu",
+      "Ohni kabinu podle čárkovaných čar potiskem ven. Bílé chlopně přilep zevnitř. Postav krabičku na kola. Kabinu přilep nahoru k jednomu konci. Tam má traktor záď.",
+    ]
+  - [
+      "Slep dlouhé pásy",
+      "Polož dva proužky za sebe. Konec jednoho polož přesně přes bílé políčko druhého. Přelep spoj páskou a její konce zahni dolů. Slep i druhý pás. Jsou oba rovné?",
+    ]
+  - [
+      "Oviň kola",
+      "Polož pás potiskem dolů a postav na něj obě kola jednoho boku. Konce zvedni a slep je nahoře přes bílé políčko. Pás má být napnutý uprostřed víček. Totéž udělej na druhém boku.",
+    ]
+  - [
+      "Přilep vlaječku",
+      "Najdi na pásu červené políčko a natoč ho nahoru. Potři lepidlem kratší část vlaječky až k čáře. Přilep ji na políčko špičkou od krabičky. Popojeď. Jede vlaječka s pásem?",
+    ]
+  - [
+      "Připrav start",
+      "Přilep pravítko k suché podlaze. Postav traktor těsně vedle něj, vlaječkou k číslům. Přední špejle ukazuje na 10 cm. Vlaječku natoč nahoru doprostřed. Podívej se shora. Zapiš, kam ukazuje.",
+    ]
+  - [
+      "Popojeď o 3 cm",
+      "Tlač zezadu do krabičky, pomalu a rovně. Zastav, když přední špejle ukazuje na 13 cm. Podívej se znovu shora na vlaječku. O kolik centimetrů se posunula?",
+    ]
+  - [
+      "Vlaječka dolů",
+      "Zvedni traktor. Rukou otáčej pás, až bude vlaječka dole uprostřed. Polož traktor zpátky, přední špejlí na 10 cm. Zapiš tip i start vlaječky. Popojeď zase o 3 cm.",
+    ]
+checks:
+  - ["Pás sjíždí z kola", "Srovnej víčka do řady. Pás posuň zpět doprostřed."]
+  - ["Pás se netočí", "Uvolni kola, která drhnou. Je pás volný? Slep ho o kousek kratší."]
+craft_title: Díly traktoru
 craft_link: Šablona
-craft_hint: Čáry na krabičce přenes podle horního obrázku. Na kruzích zkontroluj víčka. Pod nimi je vzor šířky pásu a žlutý přesah. Celý pás měří 29,7 cm.
+craft_hint: Plné čáry stříhej, čárkované ohni. Bílá políčka na žlutých proužcích patří pod spoj. Červené políčko čeká na vlaječku.

@@ -1,15 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="112" viewBox="0 0 400 112">
-  <!-- Equal scales make it possible to count each row and column. -->
-  <g stroke-linejoin="round">
-    <path d="M6 22H114V58H6ZM166 13H256V67H166ZM320 4H392V76H320Z" fill="#D9F0E7"/>
-    <path d="M6 40H114M24 22V58M42 22V58M60 22V58M78 22V58M96 22V58M166 31H256M166 49H256M184 13V67M202 13V67M220 13V67M238 13V67M320 22H392M320 40H392M320 58H392M338 4V76M356 4V76M374 4V76" fill="none" stroke="#426775" stroke-width="2"/>
-    <path d="M6 22H114V58H6ZM166 13H256V67H166ZM320 4H392V76H320Z" fill="none" stroke="#8F3116" stroke-width="6"/>
-    <path d="M6 22H114V58H6ZM166 13H256V67H166ZM320 4H392V76H320Z" fill="none" stroke="#FF8E37" stroke-width="3"/>
-    <path d="M125 40H153M143 30L153 40L143 50M274 40H302M292 30L302 40L292 50" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three pens from the same fence</title>
+  <rect x="30" y="32" width="84" height="28" rx="0" fill="#D9F0E7"/>
+  <path d="M44 60v-28M58 60v-28M72 60v-28M86 60v-28M100 60v-28M30 46h84" fill="none" stroke="#67899C" stroke-width="2"/>
+  <path d="M30 60H114V32H30V60" fill="none" stroke="#9C2F22" stroke-width="6"/>
+  <path d="M30 60H114V32H30V60" fill="none" stroke="#EE7A2B" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M30 74L114 74M30 68L30 80M114 68L114 80" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="72" y="100" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">6 cm</text>
   </g>
-  <g fill="#1C62A4">
-    <text x="33" y="105" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">2 × 6</text>
-    <text x="184" y="105" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">3 × 5</text>
-    <text x="329" y="105" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold">4 × 4</text>
+  <rect x="170" y="18" width="70" height="42" rx="0" fill="#D9F0E7"/>
+  <path d="M184 60v-42M198 60v-42M212 60v-42M226 60v-42M170 46h70M170 32h70" fill="none" stroke="#67899C" stroke-width="2"/>
+  <path d="M170 60H240V18H170V60" fill="none" stroke="#9C2F22" stroke-width="6"/>
+  <path d="M170 60H240V18H170V60" fill="none" stroke="#EE7A2B" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M170 74L240 74M170 68L170 80M240 68L240 80" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="205" y="100" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">5 cm</text>
+  </g>
+  <rect x="310" y="4" width="56" height="56" rx="0" fill="#D9F0E7"/>
+  <path d="M324 60v-56M338 60v-56M352 60v-56M310 46h56M310 32h56M310 18h56" fill="none" stroke="#67899C" stroke-width="2"/>
+  <path d="M310 60H366V4H310V60" fill="none" stroke="#9C2F22" stroke-width="6"/>
+  <path d="M310 60H366V4H310V60" fill="none" stroke="#EE7A2B" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M310 74L366 74M310 68L310 80M366 68L366 80" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="338" y="100" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">4 cm</text>
   </g>
 </svg>

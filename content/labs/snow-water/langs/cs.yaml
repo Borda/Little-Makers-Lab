@@ -1,27 +1,50 @@
 title: Voda ve sněhu
-question: 🔮 Odhadni – Dá víc vody sypká, nebo stlačená tříšť?
+question: 🔮 Odhadni – Tříšť v jednom kelímku stlačíš, v druhém ne. Kde bude víc vody?
 materials:
-  - item: 🧊 Asi 3 hrnky ledové tříště
-    alternative: dospělý rozdrtí led v sáčku pod utěrkou
-  - item: 🟨 Lepicí páska
+  - item: 🧊 Ledová tříšť, asi 3 hrnky
+    detail: zrna jako hrášek, zbytek dej do mrazáku
+  - item: 🟨 Papírová lepicí páska
+    detail: 6 kousků po 3 cm, natrháš rukou
 tools:
   - item: 🥛 6 stejných průhledných kelímků
     detail: rovné stěny, asi 100 ml
-  - item: 🍽️ Tác, 🥄 lžíce a 📏 pravítko
+  - item: 🍽️ Tác, 📏 pravítko, ✏️ tužka a 🥄 lžíce
+  - item: 👝 Zip sáček, utěrka, váleček
 steps:
-  - Dej tři páry kelímků na tác. Nalep rysky 3 cm nad vnitřní dno. Tipni vítěze v každém páru.
-  - 🧑 Dospělý do levých nasype tříšť po rysku. V pravých ji pěchuje lžící a dosype po rysku.
-  - ⏳ Počkej asi hodinu, až vše roztaje. Změř výšku vody od vnitřního dna v mm.
-  - ✅ Zapiš výšky. Která strana má víc vody? Vyšel tip ve všech dvojicích?
-rows: [Dvojice, Sypký (mm), Upěch. (mm)]
-variants: ["1.", "2.", "3."]
-reason: Mezi zrny ledu i sněhu je vzduch. Pěchováním se mezery zmenší, takže do stejné výšky se vejde víc ledu. Víc ledu dá po roztátí víc vody.
-help: Led drťte a nabírejte jen vy. Bez ochutnávání. Při rozlití zastavte a utřete vodu.
+  - Napiš na pásky A1, A2, A3, B1, B2, B3. Nalep je na kelímky, horní okraj 3 cm nad vnitřní dno.
+  - Do A1 volně nasyp tříšť po horní okraj pásky. Ledu se dotýkej jen lžící.
+  - Do B1 dávej po lžíci a každou stlač, až po horní okraj pásky. Stejně naplň dvojice 2 a 3.
+  - "Do tabulky napiš tip, kde bude víc vody: A, B, nebo stejně. ⏳ Počkej 1 až 2 hodiny, až vše roztaje. ✅ Změř vodu od vnitřního dna a zapiš mm. Vyšel ti tip?"
+construction:
+  - [
+      "Nalep pásku",
+      "Kelímek polož. Nulu pravítka přilož k vnitřnímu dnu. Pásku nalep tak, aby okraj blíž k otvoru byl u 3 cm. Tak označ všech 6 kelímků. Postav je na tác, vždy A vedle B se stejným číslem.",
+    ]
+  - [
+      "Nasyp volně do A",
+      "Lžící nabírej tříšť a nech ji do A1 jen padat. Nemačkej ji a kelímkem netřes. Skonči u horního okraje pásky. Do A nedávej vodu ze sáčku.",
+    ]
+  - [
+      "Stlač v B",
+      "Hned potom dej do B1 jednu lžíci tříště. Kelímek drž druhou rukou a led stlač, dokud klesá. Přidej další lžíci. Skonči u horního okraje pásky, stejně vysoko jako v A1.",
+    ]
+  - [
+      "Změř vodu",
+      "Až nikde neplave led, přilož pravítko zvenku ke kelímku A1. Nula je u vnitřního dna. Oči měj stejně vysoko jako hladinu. Zapiš mm a změř i B1. Pak změř dvojice 2 a 3.",
+    ]
+checks:
+  - ["Tříšť tvoří kopeček", "Led nad horním okrajem pásky uber lžící. V A ho nemačkej."]
+  - ["Nula je výš než vnitřní dno", "Drž kelímek u kraje stolu. Nulu pravítka spusť k vnitřnímu dnu."]
+rows: [Dvojice a tip, A volně (mm), B stlač. (mm)]
+variants: ["1. Tip:", "2. Tip:", "3. Tip:"]
+reason: Mezi zrny tříště je vzduch. Lžíce ho část vytlačí, takže se pod okraj pásky vejde víc ledu a roztaje z něj víc vody. Sedí to s tvým tipem? I ušlapaný sníh dá víc vody než stejně vysoký sypký.
+help: Předem rozdrťte led v sáčku pod utěrkou, vyberte ostré kusy. Led nejezte. Vodu utřete. Praskne-li kelímek, skončete.
+easier: Naplň jen dvojici 1. Po roztátí porovnej hladiny očima.
+next: Tady led tál. Zkus teď nechat jinovatku na hrnku vyrůst!
 challenges:
-  - Ukaž vítězný kelímek.
-  - O kolik mm se liší dvojice?
-  - Tipni, zda vyhraje stejná strana. Srovnej rozdíly v mm.
-how: 🛠️ Připrav dvojice jako model sněhu
+  child: O kolik mm se liší hladiny v každé dvojici? Která dvojice má největší rozdíl?
+  teen: Vylij vodu z A1 a B1. Do obou dej 4 rovné lžíce tříště, jen v B1 ji stlač. Tipni rozdíl v mm, počkej a změř ho.
+how: 🛠️ Připrav tři dvojice
 why: 💡 Pochop vodu ve sněhu
 test: 🧪 Porovnej hladiny vody
 improve: 🚀 Vylepši měření

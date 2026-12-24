@@ -2,27 +2,29 @@ title: Magnetic maze
 question: 🔮 Predict – How narrow a bend can you steer a clip around?
 materials:
   - item: 📦 Smooth thin card
-    detail: 26 × 24 cm
+    detail: larger than 26 × 24 cm
   - item: 📎 1 steel paper clip
     detail: 3 cm
 tools:
-  - item: 🧲 Large weak magnet
-    detail: in a rigid sealed case
-  - item: 📚 2 books of equal height, about 5 cm
-  - item: 📏 Ruler and ✏️ pencil
+  - item: 🧲 Weak magnet in a case
+    detail: 4 cm across
+  - item: 📚 2 equally thick books
+    detail: about 5 cm
+  - item: 📏 Ruler, ✏️ pencil and ✂️ scissors
 steps:
-  - "Draw three paths as shown. Use 6 and 3 cm segments. Mark the start and finish. Choose which route takes your parcel first."
-  - 🧑 Ask an adult to check the case. Support the edges beyond the paths. Predict yes or no.
-  - Put the clip at the start. Steer it slowly with the magnet under the card.
-  - Record yes if you got there without touching a line. Try the other paths using the same clip and magnet.
-rows: [Width, My prediction, Finished]
+  - "Draw a 26 × 24 cm rectangle on card and cut it out."
+  - "Draw three paths on it. Choose the first one to drive. Guess yes or no for each width."
+  - "🧑 An adult checks the case. Rest the top and bottom card edges on the books, not the paths."
+  - "Lay the clip lengthwise on the start. Press the magnet up under it. Steer slowly to the finish. No solid line touched? Write yes, otherwise no. Then try the others."
+rows: [Width, My guess, Finished]
 variants: [2 cm, 3 cm, 4 cm]
-reason: The magnet pulls the steel clip through the card. Friction makes it lag in a bend, so it hits a line.
-help: Supervise. Damaged case or loose part? Stop. Keep small or strong magnets away. Keep parts out of mouths.
+reason: The magnet pulls the steel clip even through card. Friction slows it, so it lags in the bend and swings to the line. Was your guess right? Magnets attract steel fridge doors too.
+help: Supervise. Cracked case, loose part? Stop. No small or strong magnets. Nothing in mouths. If swallowed, see a doctor at once.
+easier: A younger referee calls out when the clip touches a line.
+next: The magnet pulled through one card. Can it do more?
 challenges:
-  - "Point out the bend where the driver should slow down."
-  - "On your route, how many of three trips miss the lines?"
-  - "Predict whether a pause before the bend helps. Same route and kit. Return to the start."
+  child: "Drive the narrowest and widest paths three times each. How far apart are the clean runs?"
+  teen: "Drive one path three times with a pause before the bend, three without. Guess the difference in touches."
 how: 🛠️ Draw paths and steer the clip
 why: 💡 Understand the pull
 test: 🧪 Compare the runs
@@ -31,17 +33,19 @@ gap: Card
 construction:
   - [
       "Mark three starts",
-      "Lay the 26 × 24 cm card with a long edge facing you. Mark three dots 8 cm up from the bottom edge, at 4, 12 and 20 cm from the left. These are your starts.",
+      "Lay the cut card with a long edge towards you. Along the bottom edge measure 4, 12 and 20 cm from the left corner. From each place measure 8 cm up and make a dot. These are the starts.",
     ]
   - [
-      "Draw three bends",
-      "From each dot measure 6 cm up and 3 cm right to the finish. Draw borders 1, 1.5 and 2 cm on either side of the respective routes. Allow 1.5 cm before each start and beyond each finish.",
+      "Draw the middle lines",
+      "From each dot draw a dashed line along the ruler, 6 cm up and then 3 cm to the right. Draw a small square at its end. This is the finish.",
     ]
   - [
-      "Support the board",
-      "Slip two equally thick books, about 5 cm high, under the top and bottom edges. Line them up so the board is level and the space under every path is clear.",
+      "Draw the edges of the paths",
+      "Draw the edges as solid lines on both sides of the dashed one. They are 1 cm from it on the first path, 15 mm on the second and 2 cm on the third. Start 15 mm below the dot and stop 15 mm beyond the square. Leave both ends of the path open.",
     ]
+checks:
   - [
-      "Line up the clip",
-      "🧑 An adult checks the case of the large weak magnet. Centre the clip lengthwise on the first dot. Slide the magnet in from the side directly under the dot. Does the clip clear both lines?",
+      "The clip stayed behind",
+      "Press the whole face of the magnet up against the card. Put the clip back on the start and go more slowly.",
     ]
+  - ["The clip lies across the start", "Turn it along the dashed line. Then it fits between the solid lines."]

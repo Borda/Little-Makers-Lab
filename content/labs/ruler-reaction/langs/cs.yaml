@@ -1,25 +1,48 @@
 title: Padající pravítko
-question: 🔮 Odhadni – Kolik cm pravítko propadne, než ho chytíš?
+question: 🔮 Odhadni – Kolik cm propadne papírové pravítko, než ho chytíš?
 materials:
-  - item: 📄 1 list papíru A4
+  - item: 📄 2 listy papíru A4 (druhý na prodloužení)
 tools:
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
+  - item: 📏 Pravítko, ✏️ tužka
+  - item: 🟨 Lepicí páska, stůl na opření ruky
 steps:
-  - ↪️ Třikrát přelož list podélně. Na proužek vyznač po 1 cm stupnici od 0 do 28 cm.
-  - 🧑 Popros o podržení proužku svisle nulou dolů. Dej palec a ukazovák k nule bez dotyku.
-  - Pomocník pustí proužek bez varování. Chyť ho a odečti cm u palce.
-  - Vyber tajný cíl v cm. Zkus tři pády od nuly stejnou rukou. ✅ Zapiš cm, při minutí pomlčku.
+  - ↪️ Přelož list třikrát na polovinu, vždy delší okraj k delšímu. Ohyby přejeď nehtem.
+  - Přilož k proužku pravítko. Od 0 do 28 udělej čárku po 1 cm.
+  - Pomocník drží proužek nad číslem 28, nulou dolů. Otevři prsty a nulu měj u horního okraje palce.
+  - Zapiš tip. Pomocník proužek mlčky pustí. Chyť ho a přečti cm u horního okraje palce. ✅ Zapiš pád. Opakuj třikrát.
 rows: [Pokus, Tip (cm), Pád (cm)]
 variants: ["1.", "2.", "3."]
-reason: Chvíli trvá, než po zahlédnutí pádu sevřeš prsty. Za delší dobu proužek spadne dál.
-help: Pouštějte nad volným místem. Proužek zvedejte až po dopadu.
+reason: Oko pošle zprávu o pádu do mozku, mozek pak povel svalům prstů. To chvíli trvá, a tak proužek padá dál. Vyšel ti tip? Chvíli trvá i zabrzdit na kole.
+help: Pomáhat může i kamarád. Pouštějte do 5 vteřin, pokaždé jindy, nad volnou zemí. Proužek zvedejte až po dopadu.
+easier: Pomocník nahlas počítá do tří a na „tři“ proužek pustí.
+next: Jedna ruka chytala. Co když dostane každá jinou práci?
 challenges:
-  - Ty hlídáš start. Ukaž pomocníkovi, kam má spustit nulu.
-  - Který chycený pád je nejblíž cíli? O kolik cm minul?
-  - Tipni délky pádů. Ze stejné nuly zkus tři pády s hlasitým „teď“. Změř u palce.
+  child: O kolik cm se liší tvůj nejkratší a nejdelší pád?
+  teen: Změň jen signál. Pomocník při puštění řekne „teď“. Tipni, o kolik cm se pád změní, a zkus tři pády.
 how: 🛠️ Slož papírové pravítko
 why: 💡 Pochop zpoždění
 test: 🧪 Porovnej tři pády
 improve: 🚀 Zkus další změnu
 gap: Rozsah stupnice
+construction:
+  - [
+      "Nakresli stupnici",
+      "Srovnej nulu pravítka s krátkým okrajem proužku. Jednou rukou pravítko drž, druhou kresli čárky po 1 cm. Napiš čísla 0, 5, 10, 15, 20, 25 a 28.",
+    ]
+  - [
+      "Připrav ruku",
+      "Vyber si ruku a chytej jí všechny tři pády. Opři předloktí o stůl, ruka je za okrajem. Palec je před proužkem, prsty za ním. Nech mezi nimi mezeru širokou jako proužek.",
+    ]
+  - [
+      "Přečti pád",
+      "Po chycení ruku nezvedej. Najdi číslo u horního okraje palce. Na obrázku je to 7 cm. Pak vrať nulu k palci a zkus další pád.",
+    ]
+checks:
+  - [
+      "Proužek proletí",
+      "Zapiš pomlčku. Prolétá pořád? Slož druhý list. Jeho krátký okraj přilep na čárku 28 a kresli čárky dál, 29, 30 až 56. Pomocník teď drží proužek nad číslem 56.",
+    ]
+  - [
+      "Proužek se rozevírá",
+      "Složený proužek polož na stůl. Přejeď každý ohyb nehtem ještě jednou. Pomůže i kousek pásky přes horní konec nad číslem 28.",
+    ]

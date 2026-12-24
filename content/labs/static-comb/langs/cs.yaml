@@ -1,44 +1,51 @@
 title: Statická elektřina s hřebenem
 question: 🔮 Odhadni – Jak blízko musí být hřeben, aby papírek vyskočil?
 materials:
-  - item: 📄 1 vrstva papírového kapesníku
-  - item: 📦 1 kartonek
-    detail: 2 × 4 cm
+  - item: 🧾 1 papírový kapesník
+  - item: 📦 1 tenký kartonek
+    detail: 5 × 8 cm, třeba od čaje
 tools:
   - item: 🪮 1 vlastní plastový hřeben
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 📏 Pravítko, ✏️ tužka a ✂️ dětské nůžky
 steps:
-  - 📏 Na kartonku vyznač 1, 2 a 3 cm odspodu. Utrhni 3 papírky asi 0,5 × 0,5 cm.
-  - "🧑 Dospělý drží kartonek na stole svisle. Vedle polož papírek. Zapiš tipy ano či ne. Vyber si značku pro první tip."
-  - Pětkrát jemně pročeš suché vlasy. Pomalu spusť hřeben zuby dolů nad papírek ke značce 3 cm. ⏳ Počkej 2 s.
-  - ✅ Vyskočil? Piš ano či ne. Zkus krok 3 pro 2 a 1 cm, vždy s novým papírkem.
+  - ✂️ Vystřihni kartonek 4 × 4 cm. Nakresli na něj rysky 1, 2 a 3 cm od spodního okraje.
+  - "Kartonek přehni a postav. Z kapesníku utrhni 3 papírky 5 × 5 mm. Jeden polož vedle. U každé výšky napiš Můj tip: ano, nebo ne."
+  - Pětkrát jemně pročeš suché vlasy. Hned spusť hřeben zuby dolů nad papírek k rysce 3 cm. ⏳ Počkej 2 s.
+  - ✅ Vyskočil? Zapiš výsledek. S novým papírkem zopakuj krok 3 u 2 cm a pak u 1 cm.
 rows: [Výška zubů, Můj tip, Výsledek]
-variants: [3 cm, 2 cm, 1 cm]
-reason: Česáním přejdou mezi vlasy a hřebenem drobné částice s nábojem. Nabitý hřeben táhne papírek i bez dotyku, zblízka silněji. Stejně se ti vlasy lepí na svetr.
-help: Doma zamezte průvanu. Hlídejte výšku zubů. Hřeben nesdílejte. Tahá za vlasy? Přestaňte.
+variants: [3 cm, 2 cm, 1 cm]
+reason: Česáním přejdou mezi vlasy a hřebenem drobné částice s nábojem. Nabitý hřeben táhne papírek i bez dotyku, zblízka silněji. Když tah přemůže váhu papírku, papírek vyskočí. Sedí tvůj tip? Třením se nabije i prádlo v sušičce, a tak se lepí.
+help: Zabraňte průvanu. Hřeben nesdílejte. Když tahá za vlasy, přestaňte. Papírky ukliďte před malými dětmi. Neskáčou? Počkejte na suchý den.
+easier: "Bez rysek: pomalu snižuj hřeben a zavolej, až se papírek pohne."
+next: Co udělá papírek na niti, až se hřebenu dotkne?
 challenges:
-  - "Odpočítej skok a ukaž, jestli papírek opustil stůl."
-  - "Kolik skoků jsi předpověděl správně?"
-  - "Tipni a porovnej 1 a 5 tahů od stejné značky. Nový stejný papírek, čekej 2 s."
+  child: "Zopakuj pokus s papírky 10 × 10 mm. O kolik centimetrů se liší nejvyšší ryska, u které vyskočily?"
+  teen: "Změň jen materiál: utrhni 3 kousky 5 × 5 mm z kartonku. Tipni, o kolik centimetrů se výšky skoku budou lišit."
 how: 🛠️ Připrav měřítko
 why: 💡 Pochop sílu náboje
 test: 🧪 Vyzkoušej tři výšky
 improve: 🚀 Vylepši pokus
-gap: Výška zubů nad stolem
+gap: Výška kartonku
 construction:
   - [
-      "Přilož pravítko",
-      "Polož kartonek 2 × 4 cm na výšku. K dlouhé straně přilož pravítko. Srovnej spodní okraj kartonku s ryskou nuly. Pozor, nula může být kousek od konce pravítka.",
+      "Udělej tečky",
+      "Polož vystřižený kartonek 4 × 4 cm na stůl. K jeho boku přilož pravítko a srovnej rysku nuly se spodním okrajem. Udělej tečky u 1, 2 a 3 cm. Totéž zopakuj na druhém boku. Pak podle pravítka spoj tečky ve stejné výšce.",
     ]
   - [
-      "Protáhni rysky",
-      "Udělej tužkou tečky ve výšce 1, 2 a 3 cm. Od každé protáhni čárku k pravému okraji rovnoběžně se spodní hranou. Jsou mezi čárkami stejně velké mezery?",
+      "Přehni kartonek",
+      "Otoč kartonek ryskami dolů. Přelož jednu půlku na druhou, aby se rysky ohnuly napůl. Přejeď prstem po ohybu. Rysky teď vidíš zvenku. Pootevři kartonek jako knížku a postav ho.",
     ]
   - [
-      "Utrhni tři kousky",
-      "Odděl jedinou vrstvu kapesníku. Z jejího okraje utrhni tři stejně velké kousky asi 0,5 × 0,5 cm. Porovnej je s půlkou mezery mezi ryskami a dva odlož.",
+      "Utrhni papírky",
+      "Odděl z kapesníku jednu tenkou vrstvu. Z jejího okraje utrhni tři stejně velké papírky 5 × 5 mm. To je půlka mezery mezi ryskami. Jeden použij hned a dva si nech stranou.",
     ]
   - [
-      "Postav měřítko",
-      "🧑 Dospělý postaví kartonek nulou na stůl a drží ho zleva. Vpravo polož jeden papírek. Zkus nad něj dát vlastní hřeben zuby dolů. Vidíš špičky vedle horní rysky?",
+      "Srovnej zuby s ryskou",
+      "Tahá hřeben za vlasy? Přestaň česat. Pak ho drž na konci. Skloň hlavu, ať máš oči stejně vysoko jako rysku. Spouštěj hřeben, dokud nejsou špičky zubů ve výšce rysky. Napiš ano, jen když papírek vyskočí ke hřebenu, ne když se posune.",
+    ]
+checks:
+  - ["Kartonek spadl", "Rozevři ho víc, aby půlky stály šikmo od sebe jako otevřená knížka."]
+  - [
+      "Zuby se dotkly stolu",
+      "Tenhle pokus nepočítej. Zvedni hřeben, sundej ze zubů papírek a vezmi nový. Znovu se pětkrát učeš.",
     ]

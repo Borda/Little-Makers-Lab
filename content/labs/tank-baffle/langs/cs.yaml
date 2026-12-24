@@ -1,49 +1,64 @@
 title: Přepážka v nádrži
-question: 🔮 Odhadni – Dosáhne vlna ke značce častěji s přepážkou, nebo bez ní?
+question: 🔮 Odhadni – Kolik sekund se voda houpe s přepážkou a kolik bez ní?
 materials:
-  - item: ⬜ Plastové víčko
-    detail: 12 × 10 cm
-  - item: 💧 Voda
-    detail: do výšky 1 cm
-  - item: 🟨 5 proužků pásky
+  - item: 🧢 Ploché plastové víčko
+    detail: 12 × 10 cm
+  - item: 🟤 Plastelína
+    detail: 2 válečky 12 cm
+  - item: 🟨 3 proužky pásky, 💧 voda
 tools:
   - item: 🗃️ Čirá plastová dóza
-    detail: uvnitř 24 × 14 × 6 cm
-  - item: 📏 Pravítko
-    detail: 20 cm
-  - item: ✏️ Tužka
+    detail: uvnitř 24 × 14 × 6 cm
+  - item: 🥛 Kelímek a 🛀 ručník
+  - item: 📏 Pravítko 20 cm, ✏️ tužka, 🕒 stopky
 steps:
-  - 🟨 Uprostřed stolu vyznač páskou start a cíl 20 cm vpravo. Na pravý roh dózy nalep zvenku značku se spodní hranou 2 cm nade dnem.
-  - 🧑 Spolu nalijte 1 cm vody. Dospělý posune roh ze startu do cíle za 1 s a zastaví.
-  - 👀 Jeďte 3× bez víčka. Dosáhla první vlna po zastavení ke značce? Piš ano, nebo ne.
-  - ⬇️ Uprostřed postav víčko napříč na delší hranu. 🟨 Nad okrajem ho přilep páskou k oběma stěnám. Jeďte znovu třikrát stejným tempem.
-rows: [Jízda, Bez víčka, S víčkem]
-variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? Dóza stojí, ale voda se ještě valí dál. Část narazí na víčko, část ho po stranách obteče. Proto voda v kbelíku šplouchne dopředu, když se zastavíš.
-help: U vody stále dohlížejte. Vždy vyjeďte s klidnou hladinou. Při rozlití zastavte a vodu utřete. Po hře dózu vylijte.
+  - 🟨 Na stůl nalep start a 20 cm vpravo cíl. Na dózu zvenku nalep značku, spodek 2 cm nade dnem.
+  - Do suché dózy postav doprostřed víčko napříč na delší hranu. Z obou stran ho přitiskni ke dnu 🟤 plastelínou.
+  - 🧑 S dospělým nalij vodu po značku. Zapiš tipy a počkej na klid. Dojeď za 1 s k cíli, zastav a pusť 🕒 stopky.
+  - Vypni stopky, až se voda u značky přestane houpat. Jeď 2×. Pak víčko i s plastelínou vyndej a jeď zase 2×.
+rows: [Jízda, S víčkem, Bez víčka]
+variants: ["Můj tip", "1.", "2."]
+reason: Vyšel ti tip? Dóza stojí, ale voda se ještě valí dál. Víčko jí stojí v cestě a brzdí ji, a tak se dřív uklidní. Zastav venku s plným kbelíkem. Kam voda šplouchne?
+help: Buďte u vody stále s dítětem. Rozlitou vodu hned utřete. Po hře dózu vylijte.
 challenges:
-  - Ohlas zásah značky.
-  - Srovnej počty zásahů.
-  - Víčko o 6 cm vpravo. Tipni počet. Jeď stejně.
+  child: Odlij půlku vody. Za kolik sekund se uklidní teď?
+  teen: Vylij vodu a osuš dno. Přilep víčko o 6 cm blíž ke značce. Tipni a změř čas.
+easier: Mladší pomocník hlásí „klid!“, když se voda přestane houpat.
+next: Voda se houpala. Jak dlouho se točí vír?
 how: 🛠️ Postav nádrž
 why: 💡 Pochop pohyb vody
-test: 🧪 Hlídej cisternu
+test: 🧪 Změř sekundy do klidu
 improve: 🚀 Vylepši nádrž
 gap: Od startu do cíle
 construction:
   - [
       "Vyznač dráhu",
-      "Uprostřed stolu nalep první proužek vedle pravého předního rohu dózy. Druhý nalep 20 cm vpravo. Měř od stejného okraje obou proužků.",
+      "Postav prázdnou dózu na rovný stůl. Pod její pravý přední roh nalep první proužek. To je start. Druhý nalep 20 cm vpravo. To je cíl. Měř od pravého okraje k pravému okraji.",
     ]
   - [
-      "Nalep značku pro vlnu",
-      "Přilož pravítko zevnitř ke dnu u pravého předního rohu. Zvenku nalep třetí proužek tak, aby jeho spodní okraj lícoval s ryskou 2 cm.",
+      "Nalep značku",
+      "Postav pravítko dovnitř k přední stěně nulou na dno. Zvenku nalep vpravo třetí proužek. Jeho spodní okraj je ve výšce 2 cm. Pak pravítko vyndej.",
     ]
   - [
-      "Vrať roh na start",
-      "🧑 S dospělým nalij do dózy 1 cm vody. Srovnej označený roh se startem. Počkej na klidnou hladinu. Vidíš mezi vodou a značkou mezeru?",
+      "Uválej dva válečky",
+      "Uválej z plastelíny dva válečky. Jsou dlouhé jako delší hrana víčka, 12 cm, a tlusté 1 cm. Přilož je k víčku. Sedí?",
     ]
   - [
-      "Postav víčko napříč",
-      "Po jízdách bez víčka postav víčko uprostřed na delší hranu napříč dózou. Nad okrajem ho přilep dvěma proužky pásky ke stěnám. Zkontroluj, že po obou stranách zbývá mezera.",
+      "Postav přepážku",
+      "Dóza musí být suchá, jinak plastelína nedrží. Postav víčko doprostřed napříč na delší hranu. Jednou rukou ho drž. Druhou přitiskni k jeho patě váleček zleva a pak zprava. U obou stěn zbude mezera pro vodu. Zakývej víčkem. Drží?",
     ]
+  - [
+      "Nalij vodu",
+      "🧑 S dospělým nalévej kelímkem vodu ke stěně dózy, ne na plastelínu. Přestaň, až voda sahá po spodní okraj značky. Zapiš své tipy.",
+    ]
+  - [
+      "Dojeď k cíli",
+      "Pravý roh dózy je na startu. Počkej na klidnou vodu. Chyť dózu oběma rukama za kratší stěny. Řekni „dvacet jedna“ a přitom ji posuň po stole k cíli. Tam ji zastav. Rozlila se voda? Hned ji utři.",
+    ]
+  - [
+      "Měř a vyndej víčko",
+      "Hned po zastavení pusť stopky a sleduj vodu u značky. Vypni je, až se přestane houpat nahoru a dolů. Zapiš sekundy. Vrať dózu na start. Po dvou jízdách víčko i s plastelínou vyndej. Vodu nech v dóze a jeď znovu dvakrát.",
+    ]
+checks:
+  - ["Víčko se naklání", "Vylij vodu a osuš dózu i víčko. Plastelínu přitiskni znovu po celé délce."]
+  - ["Voda šplouchá přes okraj", "Zastav a utři stůl. Dolij vodu po značku a jeď pomaleji."]

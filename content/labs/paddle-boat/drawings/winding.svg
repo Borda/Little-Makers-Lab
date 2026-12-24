@@ -1,26 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104">
-  <title>The same boat wound ten times with the top of the paddle towards the bow and towards the stern</title>
-  <path d="M250 6V98" stroke="#C1D5DD" stroke-width="3"/>
-  <path d="M34.2 59.9L168.6 59.9" fill="none" stroke="#7A5532" stroke-width="4" stroke-linecap="round"/>
-  <path d="M73.4 71.1 182.6 71.1 182.6 34.7 73.4 34.7Z" fill="#F8F8F3" stroke="#263B49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M76.8 52.6 179.2 52.6 179.2 44.8 76.8 44.8Z" fill="#2F6DB5" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M34.2 59.9L168.6 59.9" fill="none" stroke="#D2A262" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M34.2 82.3 39.8 82.3 39.8 37.5 34.2 37.5Z" fill="#F8F8F3" stroke="#263B49" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="37.0" cy="59.9" r="2.6" fill="#D2452F" stroke="#263B49" stroke-width="1.4"/>
-  <path d="M9.6 47.1 12.4 42.4 15.9 38.2 20.2 34.8 25.0 32.2 30.2 30.4 35.7 29.7 41.2 30.0 46.5 31.2 51.5 33.4 56.1 36.5 60.0 40.3" fill="none" stroke="#17678e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M63.2 44.8 60.4 31.4 50.4 39.9Z" fill="#17678e" stroke="#17678e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="87.0" y="28.0" text-anchor="middle" fill="#17394d" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">10×</text>
-  <path d="M6.0 70.0 244.0 70.0 244.0 102.0 6.0 102.0Z" fill="#A4DBE1" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" opacity=".6"/>
-  <path d="M6.0 70.0L244.0 70.0" fill="none" stroke="#79BBC9" stroke-width="2" stroke-linecap="round"/>
-  <path d="M284.2 59.9L418.6 59.9" fill="none" stroke="#7A5532" stroke-width="4" stroke-linecap="round"/>
-  <path d="M323.4 71.1 432.6 71.1 432.6 34.7 323.4 34.7Z" fill="#F8F8F3" stroke="#263B49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M326.8 52.6 429.2 52.6 429.2 44.8 326.8 44.8Z" fill="#2F6DB5" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M284.2 59.9L418.6 59.9" fill="none" stroke="#D2A262" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M284.2 82.3 289.8 82.3 289.8 37.5 284.2 37.5Z" fill="#F8F8F3" stroke="#263B49" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="287.0" cy="59.9" r="2.6" fill="#D2452F" stroke="#263B49" stroke-width="1.4"/>
-  <path d="M314.4 47.1 311.6 42.4 308.1 38.2 303.8 34.8 299.0 32.2 293.8 30.4 288.3 29.7 282.8 30.0 277.5 31.2 272.5 33.4 267.9 36.5 264.0 40.3" fill="none" stroke="#17678e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M260.8 44.8 273.6 39.9 263.6 31.4Z" fill="#17678e" stroke="#17678e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="337.0" y="28.0" text-anchor="middle" fill="#17394d" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">10×</text>
-  <path d="M256.0 70.0 494.0 70.0 494.0 102.0 256.0 102.0Z" fill="#A4DBE1" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" opacity=".6"/>
-  <path d="M256.0 70.0L494.0 70.0" fill="none" stroke="#79BBC9" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 110" stroke-linecap="round" stroke-linejoin="round">
+  <title>Wind the coloured top half towards the bow or towards the stern</title>
+  <path d="M8 86.4H242V109H8Z" fill="#BFE3EF"/>
+  <g transform="translate(84 87.88)">
+    <rect x="148.2" y="-38" width="10.64" height="22.8" rx="1.5" fill="#E84A3F" stroke="#9C2F22" stroke-width="2"/>
+    <rect x="0" y="-49.4" width="148.2" height="49.4" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <path d="M3.0 -2.7H145.2" fill="none" stroke="#E3ECF1" stroke-width="3.42"/>
+    <rect x="4.18" y="-37.24" width="112.48" height="9.12" rx="1" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.4"/>
+    <circle cx="131.86" cy="-34.2" r="7.98" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
+    <circle cx="133.38" cy="-33.44" r="3.42" fill="#153449"/>
+    <g transform="translate(-45.6 -15.2) rotate(0)">
+      <rect x="-1.5" y="0" width="3" height="30.4" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+      <rect x="-1.5" y="-30.4" width="3" height="30.4" rx="0" fill="#F98A3C" stroke="#9C2F22" stroke-width="1.8"/>
+    </g>
+    <path d="M-53.2 -15.2H129.2" fill="none" stroke="#8F4A26" stroke-width="4.68"/>
+    <path d="M-53.2 -15.2H129.2" fill="none" stroke="#E9BE85" stroke-width="1.48"/>
+    <rect x="-53.2" y="-18.24" width="6.84" height="6.08" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    <rect x="-47.12" y="-19" width="3.04" height="7.6" rx="1" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.4"/>
+    <rect x="15.2" y="-22.04" width="15.2" height="13.68" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    <rect x="91.2" y="-22.04" width="15.2" height="13.68" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  </g>
+  <path d="M16.4 47.3Q39.4 23.3 62.4 47.3M60.6 37.5L62.4 47.3L52.6 45.4" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <text data-role="count" x="104.4" y="29" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">10×</text>
+  <path d="M258 86.4H492V109H258Z" fill="#BFE3EF"/>
+  <g transform="translate(334 87.88)">
+    <rect x="148.2" y="-38" width="10.64" height="22.8" rx="1.5" fill="#E84A3F" stroke="#9C2F22" stroke-width="2"/>
+    <rect x="0" y="-49.4" width="148.2" height="49.4" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <path d="M3.0 -2.7H145.2" fill="none" stroke="#E3ECF1" stroke-width="3.42"/>
+    <rect x="4.18" y="-37.24" width="112.48" height="9.12" rx="1" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.4"/>
+    <circle cx="131.86" cy="-34.2" r="7.98" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
+    <circle cx="133.38" cy="-33.44" r="3.42" fill="#153449"/>
+    <g transform="translate(-45.6 -15.2) rotate(0)">
+      <rect x="-1.5" y="0" width="3" height="30.4" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+      <rect x="-1.5" y="-30.4" width="3" height="30.4" rx="0" fill="#F98A3C" stroke="#9C2F22" stroke-width="1.8"/>
+    </g>
+    <path d="M-53.2 -15.2H129.2" fill="none" stroke="#8F4A26" stroke-width="4.68"/>
+    <path d="M-53.2 -15.2H129.2" fill="none" stroke="#E9BE85" stroke-width="1.48"/>
+    <rect x="-53.2" y="-18.24" width="6.84" height="6.08" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    <rect x="-47.12" y="-19" width="3.04" height="7.6" rx="1" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.4"/>
+    <rect x="15.2" y="-22.04" width="15.2" height="13.68" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+    <rect x="91.2" y="-22.04" width="15.2" height="13.68" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  </g>
+  <path d="M312.4 47.3Q289.4 23.3 266.4 47.3M276.2 45.4L266.4 47.3L268.2 37.5" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <text data-role="count" x="354.4" y="29" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">10×</text>
+  <path d="M250 6V109" fill="none" stroke="#B9CDD5" stroke-width="3"/>
 </svg>

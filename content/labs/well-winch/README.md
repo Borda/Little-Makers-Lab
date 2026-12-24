@@ -4,53 +4,40 @@ Wind line onto a crank-driven axle to bring a dry cup to the well's blue rim. Co
 
 ## 🧰 Setup
 
-Keep the axle, line, cup and rim mark fixed. Start at the three marked distances with the full number of turns reset and count from the handle as a position reference. Keep one layer of cord and use the same winding direction each time. If the line overlaps during a run, unwind and repeat. [OpenStax’s wheel and axle example](https://openstax.org/books/physics/pages/9-3-simple-machines) relates the distance moved in one turn to the axle circumference. Here the cord winds in a single layer, so estimate the circumference at the centre of that layer.
+Keep the axle, string, cup and scale fixed. The printed scale stands on the floor of the box, so its blue line is 17 cm above that floor and the three starts lie 4, 8 and 12 cm below the line. Read the rim at eye level, because the scale stands about 5 cm behind the cup. The string is longer than the drop, so the first turns only take up the slack. Turn clockwise, seen from the crank, until the rim reaches the start line. Cut a taller cup off 4 cm above its base. At each start stick a tape flag on the top of the crank disc. The flag at the top marks a whole turn, and its place around the disc shows the last quarter, half or three quarters. Keep one layer of cord and the same winding direction. If the string overlaps during a run, unwind and repeat. [OpenStax’s wheel and axle example](https://openstax.org/books/physics/pages/9-3-simple-machines) relates the distance moved in one turn to the axle circumference. Here the cord winds in a single layer, so estimate the circumference at the centre of that layer.
 
-At a dry indoor table, an adult pierces the holes and checks that the box is stable. Keep fingers clear of the moving shaft and stop if the frame shifts. Estimated cost for consumed card, tape and string is CZK 5–20 using a reused box and cup. Borrow the pencil, scissors, ruler and awl.
+At a dry indoor table, an adult makes three holes: 1 cm wide in each side of the box and a tighter one in the disc. The child cuts, folds, tapes, threads and tests alone. Hold the box with one hand while cranking, keep fingers and hair clear of the moving shaft and stop if the frame shifts. Hold the crank at rest, because a loaded axle may turn back when released. Estimated cost for consumed card, paper, tape and string is CZK 5–20 using a reused box and cup. Borrow the pencil, scissors, ruler and awl.
+
+## ✂️ Template
+
+The [full-size sheet](drawings/craft.svg) holds the depth scale (3.5 × 17.8 cm), the crank disc (9 cm across), the handle (3 × 4.5 cm with a fold 1.5 cm from one end) and the calibration square. The disc and the handle are glued on thin card before cutting. The disc is as large as the 10 cm deep side of the box sensibly allows, so it is easier to turn and its quarters are easier to read. The scale keeps its size because it is a measure. The sheet uses the values in `dimensions.yaml`. Redraw it if they change.
 
 ## 📐 Geometry
 
-The model checked 4, 8 and 12 cm starting depths. The cup had 8.75, 4.75 and 0.75 cm of bottom clearance respectively and there was 3.10 cm between the cup handle and the axle at the rim. Recheck with `make model well-winch`. The figures describe design geometry. Cord grip, fit in reused cardboard, measured turn counts, child trials and the print check are pending.
+The model checks 4, 8 and 12 cm starts. The cup clears the floor of the box by 9.00, 5.00 and 1.00 cm, and 2.85 cm remains between the cup handle and the axle when the rim reaches the line. The bare pencil, 0.8 cm across, needs 1.41, 2.83 and 4.24 turns with one layer of string and no slip. The holes are in the middle of the sides in the text, drawings and model. The disc stands 0.4 cm from the wall, the pencil reaches 1 cm past it and tape stops the other end. Recheck with `make model well-winch`. Cord grip, tape grip on the disc, fit in reused cardboard, measured turn counts, child trials and the print check are pending.
 
-## 🥫 Drum from a roll or can
+## 🌀 Thick axle
 
-The optional [drum sheet](drawings/craft.svg) threads a fatter drum onto the same pencil, so the child can compare turns with the drum width. The card route is unchanged. Its last challenge now asks for a guess with a roll drum, and the card footer links to the sheet.
+The challenge for the oldest group rolls a 5 × 30 cm strip of corrugated card onto the same pencil, so the child can compare turns with the width of the axle. The flutes run along the pencil. The strip needs no extra holes and the crank stays in place. It replaces the earlier drum from a toilet roll or can, which needed an adult to open a can, cut discs and pierce them.
 
-- The drum is a toilet roll or a can narrower than 7 cm. An adult opens the can smoothly at both ends, checks both rims and tapes them. A can is never pierced.
-- The full-size centring rings run from 4 to 7 cm across. Picture 2 shows the order: the child stands the drum on the rings, an adult cuts out the ring it covers, the child lays that paper disc on cereal-box card and draws round it twice, and an adult cuts out the two card discs and pierces each centre with the awl. The child tapes one disc to each end. Both pairs of scissors and the awl have the adult symbol beside them.
-- The child pulls the pencil out, sets the drum between the walls and pushes the pencil back through wall, drum and wall. Tape round the pencil at both discs is meant to make the drum turn with it. This grip is untested.
-- The line moves from the pencil to the top of the drum and hangs from its front, as it does on the pencil. An enlarged detail in picture 4 shows the line end taped to the front of the drum.
-- The full-size dial is 3.4 cm across, so it sits inside the foot of the crank tab at any angle. At each 12 cm start the child sticks it in the middle of the crank disc with a tape loop, 0 at the top. The eighth marks show the part of a turn at the top.
-- The child holds the crank while reading, because a loaded wide drum may turn back when released. This has not been tried.
-- The adult box adds taping the can. The hint and picture 1 repeat that an adult opens the can smoothly and tapes the rims.
+| Check                                                | Card 0.25 cm thick | Card 0.4 cm thick |
+| ---------------------------------------------------- | ------------------ | ----------------- |
+| Rolled axle, calculated diameter (cm)                | 3.19               | 3.99              |
+| Gap under the top of the box, line included (cm)     | 2.05               | 1.66              |
+| Gap to the back wall (cm)                            | 3.15               | 2.76              |
+| Cup rim below the axle when it reaches the line (cm) | 3.27               | 2.77              |
+| Turns from 4, 8 and 12 cm (count)                    | 0.39, 0.77, 1.16   | 0.31, 0.62, 0.93  |
 
-Model results from `make model well-winch`. The script threads each drum on the modelled pencil, checks it at the modelled holes and at the middle of the side, then hides it, so the opening image is unchanged.
-
-| Check                                                       | Roll 4 × 10 cm   | Can 6.8 × 11 cm  |
-| ----------------------------------------------------------- | ---------------- | ---------------- |
-| Gap to each side wall (cm)                                  | 1.70             | 1.20             |
-| Gap under the top of the box, line included (cm)            | 1.65             | 0.25             |
-| Gap to the back wall, modelled holes / middle holes (cm)    | 4.25 / 2.75      | 2.85 / 1.35      |
-| Cup past the open front, modelled holes / middle holes (cm) | 0.80 / 0.00      | 2.20 / 0.70      |
-| Cup rim below the drum when it reaches the line (cm)        | 3.01             | 1.82             |
-| Cup bottom above the box floor at the 12 cm start (cm)      | 0.75             | 0.75             |
-| Turns from 4, 8 and 12 cm (count)                           | 0.31, 0.62, 0.93 | 0.18, 0.37, 0.55 |
-
-- The bare pencil needs 1.41, 2.83 and 4.24 turns from the same starts. These counts assume one layer of line and no slip.
-- The dial has 8 parts and keeps at least 0.2 cm from the tab foot. The 7 centring rings span both drum sizes in 0.5 cm steps.
-- A can 7 cm wide leaves less than 0.2 cm under the top of the 26 cm box once the line is on it. Use the roll if the can is that wide.
-- The sheet uses the values in `dimensions.yaml`. Redraw it if they change.
-
-This is a geometry check. The roll and can sizes are design assumptions, and whether a given can opens at its base depends on the can. The card text asks for the holes in the middle of the side, while the model puts them 1.5 cm towards the opening. Both positions pass the drum check. Disc grip on the pencil, line slip on card or metal, measured turn counts, the print scale of the dial and rings and a child trial are pending. Reused rolls, cans and card keep the material cost at the card's CZK 5–20 estimate. No prices have been checked.
+This is a geometry check. The diameters assume a tight roll, and a loose roll is thicker and needs fewer turns. Rolling the strip and measured turns await a trial.
 
 ## 🔬 Checked science
 
 - A hand crank on an axle with rope wrapped around it is a wheel and axle.[^1] The source gives the ideal force ratio of a wheel and axle. The card compares turns, not force, and keeps one layer of cord so the axle size stays the same.
-- Each turn winds up about the same length of string: unable to verify. No allowed source stating the cord length per turn was found in two attempts. The card says "about" and asks for side-by-side winding, which keeps the layers from growing the axle.
-- A bucket comes up from a well the same way: unable to verify. The source names a hand-powered windlass as a wheel-and-axle example but does not mention wells. Listed for the family.
+- Each turn winds up about the same length of string: unable to verify. No allowed source stating the cord length per turn was found in two attempts. The turn wraps the string once around the pencil, so the length is about one circumference by geometry. The card says "about" and asks for side-by-side winding, which keeps the layers from growing the axle.
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Rotating crane*. Set the suggested age to 7–12 instead of 8–12. Set the time to 40 minutes instead of 35. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Well winch* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Winch drum*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - Drop cutting and craft supervision links and keep the practical notes.

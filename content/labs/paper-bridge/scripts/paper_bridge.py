@@ -127,6 +127,21 @@ def assemble() -> None:
     """Centre the sheet on the two covers before checking the block and supports."""
     d = dimensions()
     covers = _books(d)
+    # The strip runs along the front edge of the books and fills the gap from cover to cover.
+    masking = material("Masking tape", (0.93, 0.80, 0.52), (3, 8, 3), 0.01)
+    front = -d["book_depth"] / 2 + 0.5 + d["tape_width"] / 2
+    tape = box(
+        "Gap tape",
+        (0, front, d["tape_thickness"] / 2),
+        (d["gap"], d["tape_width"], d["tape_thickness"]),
+        masking,
+        0.002,
+    )
+    bpy.context.view_layer.update()
+    ends = [(tape.matrix_world @ Vector(corner)).x for corner in tape.bound_box]
+    if not (isclose(min(ends), -d["gap"] / 2, abs_tol=0.00001) and isclose(max(ends), d["gap"] / 2, abs_tol=0.00001)):
+        raise ValueError("The tape must reach from one book to the other")
+    print(f"Gap tape verified: {max(ends) - min(ends):g} cm from book to book")
     blue = material("Stained beech", (0.055, 0.47, 0.85), (1.3, 12, 12), 0.023)
     size = d["block"]
     z = d["book_height"] + d["paper_thickness"] + size / 2

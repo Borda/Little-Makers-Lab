@@ -1,45 +1,63 @@
 title: Home seismograph
-question: 🔮 Predict – What will a harder shake draw?
+question: 🔮 Predict – How tall a trace will a hanging pen draw when you jolt the board under it?
 materials:
-  - item: 📦 Box and 2 cardboard guides
-  - item: 📄 3 paper strips 5 × 20 cm
-  - item: 🧶 String, tape and modelling clay
+  - item: 📦 Box with no lid, about 20 × 17 × 14 cm
+  - item: 📦 2 thin card guides 1 × 8 cm
+  - item: 📄 4 paper strips 7 × 20 cm
+  - item: 🧶 String 10 cm and 🟤 modelling clay 3 cm
 tools:
   - item: 🟫 Board about 32 × 24 cm
-  - item: 🖊️ Felt-tip pen and ruler
-  - item: ✂️ Scissors for an adult
+  - item: 🖊️ Felt-tip pen, about 13 cm without its cap
+  - item: 📏 Ruler 30 cm
+  - item: ✏️ Pencil, ✂️ scissors and 🟨 tape
 steps:
-  - 🧑 Tape the box to the board, opening towards you. Hang the pen from the top.
-  - Wrap clay around the pen’s middle. Tape guides along the strip. Let the tip just touch it. Name the traces.
-  - 🧑 An adult pulls the strip 10 cm towards them in 4 s. Meanwhile slide the board sideways. A not at all, B 4× gently, C 4× harder. Fresh strip each time.
-  - ✅ Let the pen settle. Measure each trace’s height in mm from bottom to top.
-rows: [Shaking, My guess (mm), Height (mm)]
-variants: [A · Still, B · Gentle, C · Stronger]
-reason: The heavy pen hangs freely, so it stays almost still. The paper slides sideways under it with the board, so the tip draws a wave. A bus pulling away sways you backwards the same way.
-help: Work at a clear table. Cut and pull the paper. Stop if the box wobbles.
+  - Tape the box to the board. Add guides, strip and ruler.
+  - Wrap clay around the pen. Hang it, tip just on the paper.
+  - Write your guess. A helper pulls the strip out from line to line, counting to four. On each number, quickly jolt the board along the ruler and back. A not at all, B 1 cm, C 2 cm.
+  - Lift the pen and change the strip. ✅ Measure the trace’s height in mm, from lowest to highest point.
+rows: [Jolt, My guess (mm), Height (mm)]
+variants: [A · None, B · 1 cm, C · 2 cm]
+reason: The heavy pen hangs freely, so a jolt hardly moves it. The paper under it slides sideways and back, so the tip draws a wave. Was your guess right? A seismograph records ground shaking like this.
+help: Snip the box roof. Clear the table. Stop if the box wobbles. A friend can pull the paper too.
+easier: Leave the paper still. Jolt the board once and point to what the tip drew.
+next: The pen recorded a jolt. Find out what such a movement does to a road!
 challenges:
-  - Hide the names. Point to the strongest trace.
-  - How many mm taller is line C than B?
-  - Predict ripples after two moves. Pull 10 cm in 4 s again.
+  child: How many mm apart are the heights of traces B and C?
+  teen: Take off the clay. Guess the height of trace C and try it on the fourth strip.
 how: 🛠️ Assemble the recorder
-why: 💡 How shaking draws waves
+why: 💡 Understand the record
 test: 🧪 Compare the traces
 improve: 🚀 Improve the record
 gap: Length of paper pulled
 construction:
   - [
       "Secure the box",
-      "Put a board about 32 × 24 cm on a clear table. Face the box opening towards you. Tape both sides to the board. 🧑 An adult checks the box is steady.",
+      "Stand the box on the board with its opening towards you. It is 20 cm wide, 17 cm high and 14 cm deep. Tape the front edge of its floor to the board in two places. Tape the back wall with a third piece. Push the box. Does it hold?",
+    ]
+  - [
+      "Snip the roof",
+      "🧑 An adult snips the roof in the middle of its front edge. The slit is 15 mm long. The string will run through it.",
+    ]
+  - [
+      "Prepare the strips",
+      "Cut out four 7 × 20 cm strips. Use the ruler to draw two lines right across each one. The first is 7 cm from one end, the second 3 cm from the other. They are 10 cm apart.",
+    ]
+  - [
+      "Tape the guides",
+      "Cut two 1 × 8 cm guides out of thin card. Slide a strip into the box, 3 cm end first. The first line lies on the front edge of the box. Tape a guide on each side. Leave a 2 mm gap between paper and guide. The strip must slide freely.",
+    ]
+  - [
+      "Prepare the pen",
+      "Leave the cap on. The string is 10 cm long. Lay 3 cm of string on the top end of the pen and wrap tape around it. 7 cm stays free. Roll a ball of clay 3 cm wide and wrap it around the middle of the pen.",
+    ]
+  - [
+      "Tape the ruler",
+      "Lay the ruler on the table along the front edge of the board. Zero is at the right-hand corner. Tape it to the table only. Put your palm on the board on the side farther from the ruler. Slide the corner to number 1, to number 2 and back to zero.",
     ]
   - [
       "Hang the pen",
-      "Tie string to the top of the pen. Tape the other end inside the box roof near the opening. The nib points down midway between the sides.",
+      "Take the cap off. Slip the string into the slit in the roof. Pull its end until the tip just touches the paper and the string is tight. Tape the end to the roof. Wait until the pen stops swinging and start at once.",
     ]
-  - [
-      "Add the guides",
-      "🧑 An adult cuts three 5 × 20 cm paper strips and two 8 cm cardboard guides. Slide a strip under the pen. Tape the guides to the box floor 5.3 cm apart.",
-    ]
-  - [
-      "Adjust the height",
-      "Wrap clay round the middle of the pen. Adjust the string so the nib just touches the paper. 🧑 An adult tugs the strip gently. Does it slide with 10 cm behind the nib?",
-    ]
+checks:
+  - ["The pen does not draw", "The tip hangs above the paper. Peel the tape off the roof and lower the pen a little."]
+  - ["The pen leans on the paper", "The string is slack. Pull it up until it is tight and tape it again."]

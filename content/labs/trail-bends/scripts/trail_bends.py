@@ -1,19 +1,44 @@
 """Build the sketch map, ruler and thread used to measure winding routes.
 
 Purpose: Check the distance traced by thread on each route and give the illustrator a realistic tabletop view.
-Scope: Record centimetres and corresponding ground lengths at the chosen plan scale. The thread centreline is
-    built from straight segments, with its stops at the endpoints shared by all three routes.
+Scope: Record centimetres and corresponding ground lengths at the chosen plan scale. Each bend is a
+    half circle divided into short segments, and all three routes share their endpoints.
 Usage: Run make model trail-bends or make render trail-bends at the repository root.
-Outputs: Populate the shared Blender studio with a sheet, three traced paths, ruler and reel of thread.
+Outputs: Populate the shared Blender studio with a sheet, three traced paths, ruler and thread with its spare end.
 Failure: Insufficient thread or ruler, misplaced points or incorrect lengths stop the build.
 Used by: The workspace model and PDF builders. Physical measurements can vary with string placement.
 """
 
 from itertools import pairwise
-from math import dist, isclose
+from math import cos, dist, isclose, pi, sin
 
 import bpy
 from studio import box, dimensions, light, material
+
+
+def _route(gap, radii):
+    """Follow the half circles from the left dot, or the straight line when there is no bend."""
+    x = -gap / 2
+    points = [(x, 0.0)]
+    for bend in radii:
+        r = abs(bend)
+        points += [(x + r - r * cos(pi * i / 48), bend * sin(pi * i / 48)) for i in range(1, 48)]
+        x += 2 * r
+        points.append((x, 0.0))
+    return points if radii else [(x, 0.0), (gap / 2, 0.0)]
+
+
+def _tail(gap, shape, spare):
+    """Lay the unused end of the thread to the right of the finish dot."""
+    turn, straight = shape
+    x = gap / 2
+    points = [(x + turn - turn * cos(pi * i / 48), -turn * sin(pi * i / 48)) for i in range(1, 25)]
+    x += turn + straight
+    points += [(x + turn * sin(pi * i / 48), -turn * cos(pi * i / 48)) for i in range(25)]
+    rest = spare - pi * turn - straight
+    if rest < 0:
+        raise ValueError("The spare thread is shorter than its drawn turns")
+    return [*points, (x + turn, rest)]
 
 
 def _trace(name, points, base, radius, ink):
@@ -34,7 +59,7 @@ def _trace(name, points, base, radius, ink):
 
 
 def _disc(name, at, radius, depth, finish):
-    """Model the circular reel flanges and the paper endpoint marks."""
+    """Model a paper endpoint mark."""
     bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=radius, depth=depth, location=at)
     obj = bpy.context.object
     obj.name = name
@@ -44,12 +69,12 @@ def _disc(name, at, radius, depth, finish):
 def assemble() -> None:
     """Place the sketch and verify the three paths against the ruler and available thread."""
     d = dimensions()
-    paper = material("Cream drawing paper", (0.82, 0.74, 0.55), (20, 20, 20), 0.006)
+    paper = material("Cream drawing paper", (0.95, 0.86, 0.62), (20, 20, 20), 0.006)
     wood = material("Beech ruler", (0.72, 0.46, 0.22), (2, 15, 15), 0.014)
-    blue = material("Blue pencil", (0.04, 0.22, 0.40), (15, 15, 15), 0.005)
-    green = material("Green pencil", (0.09, 0.34, 0.20), (15, 15, 15), 0.005)
-    orange = material("Orange cotton thread", (0.91, 0.24, 0.035), (36, 36, 36), 0.018)
-    surface = material("Pale blue desk", (0.11, 0.25, 0.37), (8, 8, 8), 0.014)
+    ink_dot = material("Dark ink", (0.01, 0.03, 0.06), (15, 15, 15), 0.005)
+    graphite = material("Graphite line", (0.04, 0.06, 0.09), (15, 15, 15), 0.005)
+    orange = material("Orange cotton thread", (0.80, 0.11, 0.01), (36, 36, 36), 0.018)
+    surface = material("Pale blue desk", (0.10, 0.27, 0.38), (8, 8, 8), 0.014)
     origin_x, origin_y = d["sheet_center"]
     width, length, base = d["sheet"]
     ruler_width, _, ruler_height = d["ruler"]
@@ -58,19 +83,19 @@ def assemble() -> None:
     for mark in range(int(ruler_width) + 1):
         tick_length = 1.10 if mark % 5 == 0 else 0.65
         x = origin_x - ruler_width / 2 + mark
-        box("Ruler tick", (x, -6.60 - tick_length / 2, base + ruler_height), (0.035, tick_length, 0.005), blue, 0)
+        box("Ruler tick", (x, -6.60 - tick_length / 2, base + ruler_height), (0.08, tick_length, 0.005), ink_dot, 0)
 
     radius = d["thread_diameter"] / 2
     measured = []
     endpoints = []
-    for index, (route, target, ink) in enumerate(
-        zip(d["routes"], d["route_lengths"], (blue, orange, green), strict=True)
+    for index, (radii, target, ink) in enumerate(
+        zip(d["bends"], d["route_lengths"], (graphite, orange, graphite), strict=True)
     ):
-        points = [(origin_x + x, origin_y + y) for x, y in route]
+        points = [(origin_x + x, origin_y + y) for x, y in _route(d["endpoint_gap"], radii)]
         strand = _trace("Route thread", points, base + radius, radius, ink)
         control = [tuple(point.co[:3]) for point in strand.data.splines[0].points]
         span = sum(dist(a, b) for a, b in pairwise(control))
-        if not isclose(span, target, abs_tol=0.00001):
+        if not isclose(span, target, abs_tol=0.01):
             raise ValueError(f"Route {index} measures {span:g} cm, expected {target:g} cm")
         if span > min(d["thread_length"], ruler_width):
             raise ValueError("The route exceeds the measuring supplies")
@@ -80,21 +105,25 @@ def assemble() -> None:
             raise ValueError("The thread crosses a paper edge")
         measured.append(span)
         endpoints.append((control[0], control[-1]))
-        # Keep the orange thread laid on its selected route. Show the other paths as thin pencil lines.
-        if index != 1:
-            bpy.data.objects.remove(strand, do_unlink=True)
-            _trace("Drawn route", points, base + 0.02, 0.065, ink)
+        bpy.data.objects.remove(strand, do_unlink=True)
+        if index == 1:
+            # The whole thread lies on the large bend and its spare end runs on past the finish.
+            tail = _tail(d["endpoint_gap"], d["tail"], d["thread_length"] - span)
+            points += [(origin_x + x, origin_y + y) for x, y in tail]
+            if any(abs(x - origin_x) + radius >= width / 2 for x, _ in points):
+                raise ValueError("The spare thread leaves the paper")
+            _trace("Laid thread", points, base + radius, radius, ink)
+        else:
+            _trace("Drawn route", points, base + 0.02, 0.09, ink)
     if any(pair != endpoints[0] for pair in endpoints):
         raise ValueError("All three routes need common endpoints")
     for x, y, _ in endpoints[0]:
-        _disc("Dark endpoint dot", (x, y, base), 0.16, 0.025, blue)
+        _disc("Dark endpoint dot", (x, y, base + 0.15), 0.30, 0.3, ink_dot)
 
-    for z in (0.16, 2.48):
-        _disc("Wooden spool flange", (14.4, 2.2, z), 2.0, 0.32, wood)
-    _disc("Wound thread", (14.4, 2.2, 1.3), 1.55, 2.1, orange)
-    _disc("Reel core", (14.4, 2.2, 2.65), 0.40, 0.08, blue)
     box("Studio table", (0, 0, -0.5), (150, 100, 1), surface, 0.2)
-    light((-20, -14, 33), (0, 0, 0), 8700, 25)
-    light((24, 7, 25), (0, 0, 0), 2800, 23)
+    light((-20, -14, 33), (0, 0, 0), 9500, 25)
+    light((24, 7, 25), (0, 0, 0), 2000, 23)
     ground = [span * d["ground_cm_per_map_cm"] / 100 for span in measured]
-    print(f"Trail fit verified: {measured} cm on paper, {ground} m on the ground, common endpoints and ruler fit")
+    print(
+        f"Trail fit verified: {[round(v, 1) for v in measured]} cm on paper, {[round(v) for v in ground]} m on the ground, common endpoints and ruler fit"
+    )

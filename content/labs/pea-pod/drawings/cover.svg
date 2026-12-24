@@ -1,23 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="243" viewBox="0 0 460 243">
-  <title>Opened garden pea pod with six short connections to the pod wall</title>
-  <rect data-map="hide" width="460" height="243" rx="8" fill="#b96654"/>
-  <rect x="34" y="34" width="392" height="175" rx="12" fill="#9d5a39"/>
-  <rect x="34" y="29" width="392" height="175" rx="12" fill="#d49d6e"/>
-  <path d="M56 59Q141 53 239 60T404 59M52 115Q118 107 203 116T404 113M53 182Q155 177 251 183T407 181" fill="none" stroke="#bc865e" stroke-width="2" stroke-linecap="round"/>
-  <path d="M82 88C110 63 148 58 198 61C246 60 313 65 357 79L384 88L354 97C317 108 256 115 205 114C152 114 107 104 82 88Z" fill="#578647" stroke="#365d34" stroke-width="2"/>
-  <path d="M84 88C124 69 162 67 202 68C269 68 324 75 372 88C325 101 263 108 204 107C153 107 116 100 84 88Z" fill="#b5c775" stroke="#6b8f51" stroke-width="2"/>
-  <path d="M103 89C156 96 186 99 230 96S319 95 352 89" fill="none" stroke="#90a75c" stroke-width="2" stroke-linecap="round"/>
-  <path d="M82 141C111 115 148 110 198 113C247 112 312 116 358 131L384 140L357 149C321 162 258 174 205 174C151 174 108 158 82 141Z" fill="#578647" stroke="#365d34" stroke-width="2"/>
-  <path d="M84 141C120 122 163 119 202 120C269 119 324 127 371 141C329 156 266 167 203 166C150 166 113 155 84 141Z" fill="#b9ca80" stroke="#6b8f51" stroke-width="2"/>
-  <path d="M84 141Q72 143 66 137" fill="none" stroke="#42663a" stroke-width="6" stroke-linecap="round"/>
-  <path d="M124 141l-3-10m39 12-1-18m41 19v-22m42 23v-22m38 23 2-19m37 18 2-13" fill="none" stroke="#e8e499" stroke-width="5" stroke-linecap="round"/>
-  <g fill="#78a22f" stroke="#426f28" stroke-width="1.7">
-    <circle cx="124" cy="145" r="13"/>
-    <circle cx="160" cy="147" r="14"/>
-    <circle cx="200" cy="148" r="14"/>
-    <circle cx="241" cy="149" r="14"/>
-    <circle cx="279" cy="150" r="13"/>
-    <circle cx="317" cy="146" r="12"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 243" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three closed pea pods on a plate</title>
+  <rect data-map="hide" x="0" y="0" width="460" height="243" rx="8" fill="#E9C9A0" stroke="none" stroke-width="0"/>
+  <path d="M15 121A215 116 0 0 1 445 121A215 116 0 0 1 15 121Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M45.099999999999994 121A184.9 97.44 0 0 1 414.9 121A184.9 97.44 0 0 1 45.099999999999994 121Z" fill="#F3F7F9" stroke="#B9C9D2" stroke-width="1.8"/>
+  <g transform="translate(108 58) scale(0.86)">
+    <path d="M0 0C28 -30 90 -33 150 -33S262 -26 292 -4L306 -8L299 5C262 28 205 31 150 31S30 26 0 0Z" fill="#6FB24A" stroke="#1F6B45" stroke-width="2.4"/>
+    <path d="M37.0 -2A12.0 12.0 0 0 1 61.0 -2A12.0 12.0 0 0 1 37.0 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M41.0 7.0Q51.4 14.4 60.2 0.6000000000000001" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M68 -2A15 15 0 0 1 98 -2A15 15 0 0 1 68 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M73 9Q86 18 97 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M102 -2A15 15 0 0 1 132 -2A15 15 0 0 1 102 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M107 9Q120 18 131 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M135 -2A15 15 0 0 1 165 -2A15 15 0 0 1 135 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M140 9Q153 18 164 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M169 -2A15 15 0 0 1 199 -2A15 15 0 0 1 169 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M174 9Q187 18 198 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M203 -2A15 15 0 0 1 233 -2A15 15 0 0 1 203 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M208 9Q221 18 232 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M239.0 -2A12.0 12.0 0 0 1 263.0 -2A12.0 12.0 0 0 1 239.0 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M243.0 7.0Q253.4 14.4 262.2 0.6000000000000001" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M8 7C40 23 95 25 150 25S255 22 293 3" fill="none" stroke="#1F6B45" stroke-width="1.6"/>
+    <path d="M2 0Q-14 1 -24 -9" fill="none" stroke="#1F6B45" stroke-width="8"/>
+    <path d="M2 0Q-14 1 -24 -9" fill="none" stroke="#58983A" stroke-width="4.5"/>
+    <path d="M-5 -11L16 -9L5 0L16 9L-5 11Q-10 0 -5 -11Z" fill="#58983A" stroke="#1F6B45" stroke-width="2"/>
   </g>
-  <path d="M118 140q4-5 9-4m28 5q4-5 9-4m31 5q4-5 9-4m32 5q4-5 9-4m28 7q4-5 9-4m28 5q4-5 8-4" fill="none" stroke="#adc85c" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(108 121) scale(0.86)">
+    <path d="M0 0C28 -30 90 -33 150 -33S262 -26 292 -4L306 -8L299 5C262 28 205 31 150 31S30 26 0 0Z" fill="#6FB24A" stroke="#1F6B45" stroke-width="2.4"/>
+    <path d="M37.0 -2A12.0 12.0 0 0 1 61.0 -2A12.0 12.0 0 0 1 37.0 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M41.0 7.0Q51.4 14.4 60.2 0.6000000000000001" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M68 -2A15 15 0 0 1 98 -2A15 15 0 0 1 68 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M73 9Q86 18 97 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M102 -2A15 15 0 0 1 132 -2A15 15 0 0 1 102 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M107 9Q120 18 131 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M135 -2A15 15 0 0 1 165 -2A15 15 0 0 1 135 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M140 9Q153 18 164 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M169 -2A15 15 0 0 1 199 -2A15 15 0 0 1 169 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M174 9Q187 18 198 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M203 -2A15 15 0 0 1 233 -2A15 15 0 0 1 203 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M208 9Q221 18 232 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M239.0 -2A12.0 12.0 0 0 1 263.0 -2A12.0 12.0 0 0 1 239.0 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M243.0 7.0Q253.4 14.4 262.2 0.6000000000000001" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M8 7C40 23 95 25 150 25S255 22 293 3" fill="none" stroke="#1F6B45" stroke-width="1.6"/>
+    <path d="M2 0Q-14 1 -24 -9" fill="none" stroke="#1F6B45" stroke-width="8"/>
+    <path d="M2 0Q-14 1 -24 -9" fill="none" stroke="#58983A" stroke-width="4.5"/>
+    <path d="M-5 -11L16 -9L5 0L16 9L-5 11Q-10 0 -5 -11Z" fill="#58983A" stroke="#1F6B45" stroke-width="2"/>
+  </g>
+  <g transform="translate(108 184) scale(0.86)">
+    <path d="M0 0C28 -30 90 -33 150 -33S262 -26 292 -4L306 -8L299 5C262 28 205 31 150 31S30 26 0 0Z" fill="#6FB24A" stroke="#1F6B45" stroke-width="2.4"/>
+    <path d="M37.0 -2A12.0 12.0 0 0 1 61.0 -2A12.0 12.0 0 0 1 37.0 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M41.0 7.0Q51.4 14.4 60.2 0.6000000000000001" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M68 -2A15 15 0 0 1 98 -2A15 15 0 0 1 68 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M73 9Q86 18 97 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M102 -2A15 15 0 0 1 132 -2A15 15 0 0 1 102 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M107 9Q120 18 131 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M135 -2A15 15 0 0 1 165 -2A15 15 0 0 1 135 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M140 9Q153 18 164 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M169 -2A15 15 0 0 1 199 -2A15 15 0 0 1 169 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M174 9Q187 18 198 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M203 -2A15 15 0 0 1 233 -2A15 15 0 0 1 203 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M208 9Q221 18 232 1" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M239.0 -2A12.0 12.0 0 0 1 263.0 -2A12.0 12.0 0 0 1 239.0 -2Z" fill="#85C45C" stroke="none" stroke-width="0"/>
+    <path d="M243.0 7.0Q253.4 14.4 262.2 0.6000000000000001" fill="none" stroke="#58983A" stroke-width="3"/>
+    <path d="M8 7C40 23 95 25 150 25S255 22 293 3" fill="none" stroke="#1F6B45" stroke-width="1.6"/>
+    <path d="M2 0Q-14 1 -24 -9" fill="none" stroke="#1F6B45" stroke-width="8"/>
+    <path d="M2 0Q-14 1 -24 -9" fill="none" stroke="#58983A" stroke-width="4.5"/>
+    <path d="M-5 -11L16 -9L5 0L16 9L-5 11Q-10 0 -5 -11Z" fill="#58983A" stroke="#1F6B45" stroke-width="2"/>
+  </g>
 </svg>

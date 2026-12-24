@@ -1,11 +1,11 @@
 title: Cardboard loom
-question: 🔮 Predict – How many blue strands in a row will orange go over?
+question: 🔮 Predict – Orange yarn skips one dip. How many blue strands in a row will it cross?
 materials:
   - item: 📦 1 piece of card
     detail: 16 × 10 cm
     alternative: from a box
   - item: 🧶 Yarn
-    detail: blue 7×10 cm, orange 3×16 cm
+    detail: 7 blue, each 10 cm; 3 orange, each 16 cm
   - item: 🟨 2 strips of tape
     detail: 15 cm each
 tools:
@@ -13,18 +13,19 @@ tools:
   - item: 📏 1 ruler
   - item: ✏️ 1 pencil
 steps:
-  - 🧑 Measure. Ask an adult to cut. Lay the card on a table, long edge near you.
-  - 🟨 Stretch blue strands vertically every 2 cm from the left. Tape top and bottom.
-  - Write your guesses. From the left, weave orange over and under. Start row two underneath. Repeat row one for row three, but go over the fourth blue strand. Choose a row for a stripe on a flag.
-  - ✅ Find the longest stretch of orange on top in each row. Count the blue strands underneath it. Record the count and check your guess.
+  - 🧑 Measure the parts. An adult cuts them.
+  - 🟨 Make 7 marks every 2 cm along the top and bottom. Lay blue strands on them. Tape the ends.
+  - Write three guesses. Weave from the left. Start row 1 over, then under, in turn. Start row 2 under. Weave row 3 like row 1, but go over blue strand 4.
+  - ✅ In each row find the longest stretch of orange on top. Count the blue strands under it. Was your guess right? Which row suits your flag?
 rows: [Row, My guess, Strands]
-variants: [Top, Middle, Bottom]
-reason: Compare the top and bottom rows. When the orange yarn skips a dip under blue, two visible stretches join up. That is how a pattern forms in woven cloth.
-help: Do the cutting. If the tape lifts, press it down before weaving.
+variants: ["1", "2", "3"]
+reason: In row 1 orange dips under the 4th blue strand, so the stretch is broken. In row 3 it stays on top, so two short stretches join. On jeans, skipped threads draw slanted lines.
+help: Cut the parts at the marks. Then put the scissors away.
 challenges:
-  - Find the orange hiding place in your row. Point to the thread covering it.
-  - How many more blue threads fit under the longest stretch in row 3 than in row 1?
-  - Pull out row 3. Guess then count its longest stretch with pass four back under.
+  child: By how many blue strands do the longest stretches in rows 1 and 3 differ?
+  teen: Pull out row 3. Weave it again and skip two dips. Which will you choose? Guess the longest stretch, then count it.
+easier: Weave only the first two rows. Point to the blue strands that hide orange.
+next: Finished? Now pull cloth slantwise. What will the straight threads do?
 how: 🛠️ Build your loom and weave
 why: 💡 Understand the pattern
 test: 🧪 Test three rows
@@ -32,21 +33,39 @@ improve: 🚀 Improve your pattern
 gap: Space between blue strands
 construction:
   - [
-      "Measure the yarn",
-      "🧑 Ask an adult to cut at your marks. You need a 16 × 10 cm card, seven 10 cm blue strands, three 16 cm orange strands and two 15 cm strips of tape. Sort the yarn by colour.",
+      "Measure the parts",
+      "Mark the lengths in the picture: 7 blue and 3 orange strands, 2 strips of tape and the card. 🧑 An adult cuts them all. Sort the yarn by colour.",
     ]
   - [
-      "Mark the spacing",
-      "Face a long edge of the card towards you. Mark the top and bottom edges every 2 cm from the left, ending at 14 cm. Count seven marks along each edge.",
+      "Make the marks",
+      "Lay the card with a long edge near you. Line the ruler up with the left edge. Make a mark every 2 cm, the last at 14 cm. Do the same along the bottom edge. Can you count 7 marks at the top and bottom?",
     ]
   - [
-      "Fix the top ends",
-      "Place the end of one blue strand on each top mark. Tape all seven ends down with one strip along the top edge. Stretch the loose ends downwards.",
+      "Tape the top ends",
+      "Put the end of one blue strand on each top mark. Lay tape across them along the edge. Run your finger over it from left to right. Are all 7 strands held?",
     ]
   - [
-      "Secure the blue strands",
-      "Line up the strands with the bottom marks. Tape them down with the second strip. Lift one gently in the middle. Will orange yarn fit underneath? Press down any loose tape. Strands slipping? Try the slits on the template.",
+      "Tape the bottom ends",
+      "Straighten each blue strand down to its bottom mark. Do not pull it tight. Tape the ends with the second strip. Lift one strand in the middle. Orange yarn must fit under it.",
     ]
+  - [
+      "Weave row 1",
+      "Start on the left. Lay an orange strand over the 1st blue one. Lift the 2nd blue strand and pull orange under it. Keep going over and under to the right edge.",
+    ]
+  - [
+      "Weave row 2",
+      "Take another orange strand. Now start the opposite way: pull it under the 1st blue strand and go over the 2nd. Take turns again to the right edge.",
+    ]
+  - [
+      "Weave row 3",
+      "Start over, as in row 1. At the 4th blue strand skip the dip and go over it. Go over the 5th too, then under the 6th and over the 7th.",
+    ]
+checks:
+  - [
+      "A strand slipped out",
+      "Put the end back on its mark and press the tape down. Still slipping? An adult snips a 5 mm slit at the mark. Tuck the end in and tape over it.",
+    ]
+  - ["Two rows look the same", "Pull out the lower orange strand. Start again, this time under the 1st blue strand."]
 craft_title: Loom, shuttle and patterns
 craft_link: Template
-craft_hint: Slipping? Lift the yarn. An adult cuts 5 mm slits at the marks. Tuck the ends in and tape as before. An adult can cut a thin card shuttle too. Catch yarn in its slit. Weave from the left, point first. Release the yarn.
+craft_hint: An adult cuts out the parts. Trace the big rectangle and its marks onto the card. Trace the shuttle onto a tea box. Catch orange yarn in its slit and steer the point from the left along pattern 1, 2 or 3. An adult cuts the red slits only if strands slip.

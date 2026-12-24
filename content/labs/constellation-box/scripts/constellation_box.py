@@ -1,4 +1,4 @@
-"""Build and measure a cardboard projector with three openings.
+"""Build and measure a cardboard projector with four openings.
 
 Purpose: Check how the pattern from one small source clears its cardboard mask and scales on a parallel wall.
 Scope: Make the cardboard shell, punched ends, matte rear diffuser, torch and tabletop scene in Blender centimetres.
@@ -96,13 +96,15 @@ def assemble() -> None:
     length, width, height, thickness = (d[key] for key in ("box_length", "box_width", "box_height", "wall_thickness"))
     cardboard = material("Brown paperboard", (0.50, 0.29, 0.14), (3, 8, 8), 0.018)
     edge = material("Lid edge", (0.62, 0.39, 0.19), (3, 8, 8), 0.015)
-    torch = material("Teal torch grip", (0.024, 0.21, 0.27), (10, 10, 10), 0.012)
+    torch = material("Yellow torch handle", (0.86, 0.47, 0.06), (10, 10, 10), 0.012)
+    head = material("Teal torch head", (0.024, 0.27, 0.25), (10, 10, 10), 0.012)
+    button = material("Red torch button", (0.62, 0.06, 0.04), (10, 10, 10), 0.012)
     tape = material("Matte adhesive tape", (0.70, 0.53, 0.31), (10, 10, 10), 0.003)
     wall = material("Warm paper wall", (0.57, 0.55, 0.50), (6, 6, 6), 0.006)
     table = material("Blue tabletop", (0.05, 0.12, 0.21), (3, 3, 3), 0.018)
     centre_z = height / 2
     source_face = -length
-    front = box("Three-hole front", (-thickness / 2, 0, centre_z), (thickness, width, height), cardboard, 0)
+    front = box("Four-hole front", (-thickness / 2, 0, centre_z), (thickness, width, height), cardboard, 0)
     back = box("Rear wall", (source_face + thickness / 2, 0, centre_z), (thickness, width, height), cardboard, 0)
     chamber_length = length - 2 * thickness
     for side in (-1, 1):
@@ -129,7 +131,10 @@ def assemble() -> None:
     source = _measure_opening(back, rear_hole, source_face, d["source_diameter"])
     holes = []
     spacing = d["hole_spacing"]
-    for y, z in ((0, centre_z), (spacing, centre_z), (0, centre_z + spacing)):
+    own_y, own_z = d["own_star"]
+    if min(dist((own_y, own_z), other) for other in ((0, 0), (spacing, 0), (0, spacing))) < 2:
+        raise ValueError("The child's own star must stay 2 cm from the other holes")
+    for y, z in ((0, centre_z), (spacing, centre_z), (0, centre_z + spacing), (own_y, centre_z + own_z)):
         hole = (-thickness / 2, y, z)
         _pierce(front, hole, d["hole_diameter"], thickness)
         holes.append(_measure_opening(front, hole, 0, d["hole_diameter"]))
@@ -144,24 +149,30 @@ def assemble() -> None:
     # The torch glass touches the tape; its body hangs outside the closed case.
     tape_thickness = 0.04
     diffuser = box(
-        "Diffuser tape", (source_face - tape_thickness / 2, 0, centre_z), (tape_thickness, 1.8, 3.2), tape, 0
+        "Diffuser tape", (source_face - tape_thickness / 2, 0, centre_z), (tape_thickness, 3.2, 3.2), tape, 0
     )
     torch_length = d["torch_length"]
     torch_start = source_face - tape_thickness - torch_length
     body = _cylinder(
         "Torch body", (torch_start + torch_length / 2, 0, centre_z), d["torch_diameter"], torch_length, torch
     )
-    for x in (torch_start + 0.4, torch_start + 1.3, source_face - 0.85):
-        _cylinder("Grip ring", (x, 0, centre_z), d["torch_diameter"] + 0.17, 0.35, torch)
-    box("Power button", (torch_start + 5.2, 0, centre_z + d["torch_diameter"] / 2), (0.9, 0.7, 0.32), table, 0.12)
-    box("Upper torch tape", (source_face - 0.5, 0, centre_z + 1.28), (1.25, 1.6, 0.08), tape, 0.025)
+    _cylinder("Torch head", (source_face - 1.64, 0, centre_z), d["torch_diameter"] + 0.2, 3.1, head)
+    box("Power button", (torch_start + 3.2, 0, centre_z + d["torch_diameter"] / 2), (1.4, 0.8, 0.32), button, 0.12)
+    # Three bent strips hold the head: each has one half on the torch and one half on the box.
+    box("Upper strip on torch", (source_face - 1, 0, centre_z + 1.34), (2, 1.6, 0.08), tape, 0.025)
+    box("Upper strip on box", (source_face - 0.08, 0, centre_z + 2.25), (0.08, 1.6, 1.9), tape, 0.025)
+    for side in (-1, 1):
+        box("Side strip on torch", (source_face - 1, side * 1.34, centre_z), (2, 0.08, 1.6), tape, 0.025)
+        box("Side strip on box", (source_face - 0.08, side * 2.25, centre_z), (0.08, 1.9, 1.6), tape, 0.025)
     if not isclose(
         max((body.matrix_world @ v.co).x for v in body.data.vertices),
         min((diffuser.matrix_world @ v.co).x for v in diffuser.data.vertices),
         abs_tol=0.0001,
     ):
         raise ValueError("The torch lens must sit against the diffuser")
-    print("Punched rims: 5 mm rear, three 3 mm front on 3 cm centres; central rays and diffuser contact verified")
+    print(
+        "Punched rims: 5 mm rear, four 3 mm front, three of them on 3 cm centres; central rays and diffuser contact verified"
+    )
 
     projections = {reach: _projection(d, source, holes, reach) for reach in d["wall_distances"]}
     reach = d["cover_distance"]

@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: contour-map
 views:
-  preview: { position: [0, -28, 62], target: [0, 0, 0.4], scale: 38, size: [1440, 880] }
-  lab: { position: [0, -22, 65], target: [0, 0, 0.4], scale: 39, size: [1440, 760] }
-minutes: 35
+  preview: { position: [-6, -44, 36], target: [2.5, 4.5, 0], scale: 34, size: [1440, 880] }
+  lab: { position: [-6, -44, 36], target: [2.5, 4.5, 0], scale: 34, size: [1440, 760] }
+minutes: 40
 age: 7–12
+next: watershed-ridge
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A · B · C
+caption: 14 × 14 cm
 comparison: drawings/spacing.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: water-lock
 views:
   preview: { position: [-7, -47, 21], target: [0, 0, 4.2], lens: 81, size: [1440, 880] }
   lab: { position: [0, -49, 18], target: [0, 0, 4.2], lens: 80, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: connected-vessels
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 6 cm
 comparison: drawings/levels.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,14 +1,18 @@
 base: [27, 17, 0.3]
-wheel_diameter: 6
-wheel_thickness: 0.4
-wing_pivot_offset: 4
+card_layer: 0.3
+wheel_diameter: 7
+wheel_layers: 2
+wing_pivot_offset: 5
 wing_thickness: 0.1
-wing_tip: 7
-wing_tab: 7
-spacer_diameter: 1.4
-spacer_height: [0.8, 1]
-peg_diameter: 0.4
-peg_length: 2
-slot_width: 0.6
-slot_ends: [1.6, 6.4]
+wing_tip: 7.5
+fork_end: 8
+fork_root: 2.5
+fork_width: 2.6
+slot_width: 0.5
+column_width: 2
+column_layers: [3, 4]
+stick_diameter: 0.3
+stick_length: 3
+peg_gap: 0.2
+pin_head: 0.15
 crank_radii: [1, 2]

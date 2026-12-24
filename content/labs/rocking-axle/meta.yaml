@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: rocking-axle
 views:
-  preview: { position: [24, -23, 16], target: [0, 0, 2.3], scale: 22, size: [1440, 790] }
-  lab: { position: [21, -25, 16], target: [0, 0, 2.5], scale: 22.5, size: [1440, 680] }
-minutes: 45
+  preview: { position: [24, -23, 16], target: [1.6, -0.6, 1.5], scale: 24, size: [1440, 790] }
+  lab: { position: [21, -25, 16], target: [1.6, -0.5, 2.1], scale: 27.5, size: [1440, 625] }
+minutes: 60
 age: 7–12
+next: steering-axle
 difficulty: advanced
 verification: geometry
 layout: card
@@ -13,3 +14,6 @@ caption: 1 cm
 comparison: drawings/contact.svg
 reuse: rubber-band-car
 extension: drawings/reuse.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

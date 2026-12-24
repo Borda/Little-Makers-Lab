@@ -1,5 +1,5 @@
 title: Laundry pulley
-question: 🔮 Predict – Which end will you pull to bring the sock back to you?
+question: 🔮 Predict – Which end will you pull to make the sock come to you?
 materials:
   - item: 🧶 Smooth string
     detail: 50 cm
@@ -7,43 +7,46 @@ materials:
   - item: 🧷 1 clothes peg
     detail: 6 cm
 tools:
-  - item: 🥛 1 smooth plastic cup
+  - item: 🥛 1 firm, smooth cup
     detail: base 7 cm across
   - item: 📏 Ruler
     alternative: tape measure
-  - item: ✏️ Pencil
+  - item: ✏️ Pencil and 📄 paper for a message
 steps:
-  - 🧑 An adult holds the cup. Fit the string snugly round the back of its base.
-  - "Lay the ends level on the table. Clip the sock halfway along the right strand, on the outside. The sock carries a message."
-  - Guess each direction. First leave it still. Then pull the left end 3 cm towards you. Let the other end slide freely.
-  - Before the right pull, fit the string snugly and line up the ends again. Pull the same way. ✅ Record an arrow or 0 after each try.
-rows: [Pull, My guess, Sock movement]
-variants: [No pull, Left end, Right end]
-reason: Were you right? The cup turns the string, so pulling one end towards you moves the other end away. On a clothesline a spinning wheel turns the line.
-help: Work indoors. Hold the cup. Keep string away from necks. Let go if it catches. Put it away after use.
+  - Stand the cup on the table. Lead the string snugly round the back of its base. Lay both ends towards you, level.
+  - Lay the sock to the right of the string. Halfway along the right side, clip the cuff and string together.
+  - Guess which way. Hold the cup down with one hand. Pull the left end 3 cm. ✅ Always note an arrow or 0.
+  - Level the ends and try the right one. Level them and gently pull both with one hand. If it catches, let go.
+rows: [End, My guess, Sock movement]
+variants: [Left, Right, Both at once]
+reason: Were you right? The cup turns the string. One end comes to you, so the other moves away. Both at once cannot. A wheel turns a washing line. Try a table leg too.
+help: Stay at the table. Keep string away from necks and toddlers. Let go if it catches. Put it away after use.
 challenges:
-  - "Sock arrived? Say the message."
-  - "Compare hand and peg travel."
-  - "Reset the sock. Guess and measure travel with a 2 cm pull."
+  child: Measure how many cm the peg moved. Compare it with your pull.
+  teen: Clip the sock on the left. Which end brings it now? Guess and check.
+easier: Draw a message, hide it in the sock and show where it goes.
+next: The string ran to and fro. Now lead it round a corner.
 how: 🛠️ Build a pulley model
 why: 💡 Understand the turn
 test: 🧪 Test both ends
 improve: 🚀 Improve the test
-gap: Pull distance
+gap: Base width
 construction:
   - [
-      "Clear the table",
-      "Lay 50 cm of string flat on a smooth table. Undo any knots. Measure across the centre of the cup base. It should be 7 cm wide. Stand the cup at the far end of the table.",
-    ]
-  - [
       "Go behind the cup",
-      "🧑 An adult holds the cup. Lay the middle of the string on the table behind the cup. Bring one end towards you on each side of the base. Keep the two ends apart.",
+      "Stand the cup on a smooth table, away from you. Lay the middle of the string behind it. Bring one end towards you on the left and the other on the right. Do not cross them. Pull both until the string hugs the base. Are the ends level?",
     ]
   - [
-      "Position the sock",
-      "Fit the string snugly round the back of the base. Lay the ends side by side, the same distance from the cup. Lay the small sock flat to the right of the string. Put its cuff halfway along the right strand with the toe towards you.",
+      "Clip the sock",
+      "Lay the sock on the right with its toe towards you. Slide the cuff to the middle of the right side of the string. Lay the peg between the two sides and squeeze it. Grip the string and cuff in its jaws, as in the circle. It touches neither the left side nor the cup.",
     ]
   - [
-      "Clip both layers",
-      "Squeeze the peg between the strands with its jaws pointing right. Grip the string and cuff together. Check that the peg clears the left strand and the cup.",
+      "Pull along the ruler",
+      "Put the ruler’s zero at the end of the string. Press the cup down onto the table with one hand. With the other, pull the end towards you until it reaches 3. Stop. Leave the other end free. Look at the sock. Note only movement towards you or away, not sideways. Never put the string round your neck or fingers.",
+    ]
+checks:
+  - [There is a gap behind the cup, "Pull both ends until the string hugs the base. Level them and try again."]
+  - [
+      The peg hit the cup,
+      "Stop pulling. Level the ends and clip the sock further from the cup, halfway along the right side.",
     ]

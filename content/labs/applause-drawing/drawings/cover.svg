@@ -1,14 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="190" height="76" viewBox="0 0 190 83">
-  <rect x="1" y="1" width="188" height="81" rx="8" fill="#dbebe6" data-map="hide"/>
-  <path d="M23 27 143 5l30 40L49 68Z" fill="#a2c2bf" data-map="hide"/>
-  <g transform="translate(24 9) rotate(-8 71 30)">
-    <rect x="1" y="1" width="144" height="56" rx="3" fill="#fff9ec" stroke="#304857" stroke-width="1.5"/>
-    <path d="M9 10h129M9 19h129M9 37h129M9 46h129" stroke="#b1c7ce" stroke-width=".7" stroke-dasharray="2 2" fill="none"/>
-    <path d="M9 48V7m0 21h130" stroke="#6b858e" stroke-width="1.3" fill="none"/>
-    <path d="M13 28h7l3-1 3 3 2-4 2 6 2-12 3 14 2-10 3 6 2-3 3 1h16l3-2 3 5 2-10 2 17 2-28 3 32 2-22 3 11 2-5 3 2h17l3-1 3 3 2-6 2 11 2-19 3 22 2-15 3 8 2-4 3 1h7" fill="none" stroke="#185a91" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <g transform="rotate(-8 94 67)">
-    <rect x="45" y="64" width="99" height="12" rx="1.3" fill="#eaba70" stroke="#654326" stroke-width="1.1"/>
-    <path d="M51 64v6m4-6v3m4-3v3m4-3v3m4-3v6m4-6v3m4-3v3m4-3v3m4-3v6m4-6v3m4-3v3m4-3v3m4-3v6m4-6v3m4-3v3m4-3v3m4-3v6m4-6v3m4-3v3m4-3v3m4-3v6m4-6v3m4-3v3" fill="none" stroke="#654326" stroke-width=".8"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three claps on a printed card with a ruler</title>
+  <rect x="2" y="2" width="396" height="166" rx="10" fill="#CFE5E0" data-map="hide"/>
+  <path d="M26 168V14H352V168Z" fill="#FFFFFF"/>
+  <path d="M346 14H352V168H346Z" fill="#D3E0E7"/>
+  <path d="M26 168V14H352V168" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M66 52H306" fill="none" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M84 52L87 50.5L90 55L96 25L103.5 70L110.4 40L117 60.4L123 47.2L129 54.4L135 52" fill="none" stroke="#5A3A94" stroke-width="2.2"/>
+  <text x="122.4" y="90.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <path d="M157.5 52L160.5 51.1L163.5 53.8L169.5 37L177 64L183.9 44.5L190.5 56.8L196.5 49.3L202.5 53.2L208.5 52" fill="none" stroke="#5A3A94" stroke-width="2.2"/>
+  <text x="195.9" y="90.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
+  <path d="M231 52L234 50.5L237 55.6L243 31L250.5 85L257.4 37L264 62.8L270 46L276 55L282 52" fill="none" stroke="#5A3A94" stroke-width="2.2"/>
+  <text x="269.4" y="90.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">C</text>
+  <path d="M60 108H392V160H60Z" fill="#7CC4F2"/>
+  <path d="M60 154H392V160H60Z" fill="#4C9FDB"/>
+  <path d="M75 108v15M78 108v7M81 108v7M84 108v7M87 108v7M90 108v11M93 108v7M96 108v7M99 108v7M102 108v7M105 108v15M108 108v7M111 108v7M114 108v7M117 108v7M120 108v11M123 108v7M126 108v7M129 108v7M132 108v7M135 108v15M138 108v7M141 108v7M144 108v7M147 108v7M150 108v11M153 108v7M156 108v7M159 108v7M162 108v7M165 108v15M168 108v7M171 108v7M174 108v7M177 108v7M180 108v11M183 108v7M186 108v7M189 108v7M192 108v7M195 108v15M198 108v7M201 108v7M204 108v7M207 108v7M210 108v11M213 108v7M216 108v7M219 108v7M222 108v7M225 108v15M228 108v7M231 108v7M234 108v7M237 108v7M240 108v11M243 108v7M246 108v7M249 108v7M252 108v7M255 108v15M258 108v7M261 108v7M264 108v7M267 108v7M270 108v11M273 108v7M276 108v7M279 108v7M282 108v7M285 108v15M288 108v7M291 108v7M294 108v7M297 108v7M300 108v11M303 108v7M306 108v7M309 108v7M312 108v7M315 108v15M318 108v7M321 108v7M324 108v7M327 108v7M330 108v11M333 108v7M336 108v7M339 108v7M342 108v7M345 108v15M348 108v7M351 108v7M354 108v7M357 108v7M360 108v11M363 108v7M366 108v7M369 108v7M372 108v7M375 108v15M378 108v7M381 108v7M384 108v7M387 108v7M390 108v11" fill="none" stroke="#153449" stroke-width="1"/>
+  <path d="M392 108H60V160H392" fill="none" stroke="#1F4E86" stroke-width="2"/>
+  <text data-role="reading" x="75" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">0</text>
+  <text data-role="reading" x="105" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">1</text>
+  <text data-role="reading" x="135" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">2</text>
+  <text data-role="reading" x="165" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">3</text>
+  <text data-role="reading" x="195" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">4</text>
+  <text data-role="reading" x="225" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">5</text>
+  <text data-role="reading" x="255" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">6</text>
+  <text data-role="reading" x="285" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">7</text>
+  <text data-role="reading" x="315" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">8</text>
+  <text data-role="reading" x="345" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">9</text>
+  <text data-role="reading" x="375" y="146" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">10</text>
 </svg>

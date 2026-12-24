@@ -1,28 +1,30 @@
 title: Balcony without pillars
 question: 🔮 Predict – How far can the balcony stick out with a figure on the edge?
 materials:
-  - item: 📦 25 × 6 cm card
+  - item: 📦 25 × 6 cm card strip
     alternative: from a cereal box
-  - item: 🟤 A little modelling clay
+  - item: 🟤 Ball of modelling clay
+    detail: 15 mm and a bit extra
   - item: 🟨 A piece of tape
 tools:
   - item: 📚 2 sturdy books
     detail: about 18 × 12 cm
-  - item: 📏 Ruler
+  - item: 📏 Ruler and ✏️ pencil
   - item: ✂️ Round-tipped scissors
 steps:
-  - 🧑 Cut out the card. Mould a 2 cm tall figure with a flat base. Write your guess in cm. Name your figure.
-  - At the table, clamp the card between two books with edges aligned. Slide out 5 cm. Mark the tip height on the ruler with tape.
-  - Put the figure at the edge. After 3 s, measure how far the tip is below the tape. Is it within 1 cm and does the figure stay put? Record it.
-  - Slide the card out to 10 and then 15 cm. Move the tape each time and measure with the same figure. Find the longest overhang that passes.
-rows: [Overhang, Drop (cm), "Holds?"]
+  - 🧑 Cut the strip with an adult watching. Mark 5, 10 and 15 cm from one end. Mould a figure.
+  - Clamp the strip between the books at the 5 cm mark. Mark the end’s height with tape on the ruler.
+  - Say your guess in cm. Stand the figure on the edge. ⏳ After 3 s, measure the drop from the tape.
+  - ✅ Figure standing and drop within 10 mm? It passed! Take it off and try the next mark. Stop if the figure slides or the card creases.
+rows: [Overhang, Drop (mm), "Passed?"]
 variants: [5 cm, 10 cm, 15 cm]
-reason: The figure pushes the tip down, and the card bends mostly at the edge of the books. The farther out it stands, the more it bends the card there, just as a door opens more easily at the handle. That is why a balcony holds more weight close to the wall.
+reason: The figure pushes the end down and the card bends by the books. The farther from the books it stands, the more it bends the card and the end drops lower. Was your guess right? A real balcony is held at one end too. Can you spot one outside?
 help: Supervise cutting. Stop if the figure slides or the card creases.
 challenges:
-  - Show where your figure dips more.
-  - Compare two drops in cm.
-  - Guess the dip near the books. Test.
+  child: Add a clay backpack. How many mm more does the end drop at 10 cm?
+  teen: Lay an equal strip on the first. Guess the drop at 15 cm. Test it.
+easier: Skip measuring. Move the figure out from the books and watch the end.
+next: Here it was distance from the books. Now it is a hinge.
 how: 🛠️ Build the balcony
 why: 💡 Understand the bending
 test: 🧪 Test the overhang
@@ -31,18 +33,35 @@ gap: Overhang shown
 
 construction:
   - [
-      "Prepare deck and load",
-      "🧑 Cut a 25 × 6 cm strip of card with adult supervision. Shape a small figure 2 cm tall. Set it on the table and flatten its underside so it stands upright.",
+      "Cut and mark the strip",
+      "🧑 With an adult watching, cut a 25 × 6 cm strip of card. Measure 5, 10 and 15 cm from one end. Draw a line right across the strip at each one. This end will be the edge of the balcony.",
     ]
   - [
-      "Clamp card between books",
-      "Put one book on the table and centre the strip along its long edges. Put the second book on top. Line up the short edges of both books at the balcony end.",
+      "Mould the figure",
+      "Roll a ball about 15 mm wide. Shape it into a figure 2 cm tall with wide feet and name it. Press it down on the table to flatten its base. Does it stand by itself?",
     ]
   - [
-      "Slide out 5 cm",
-      "Slide the strip towards the middle of the table. Measure 5 cm along the card from the shared short edge of the books. Square up the deck and check that the books have stayed put.",
+      "Clamp the strip with books",
+      "Put one book on the table and the strip across its middle. The 5 cm mark lies exactly at the short edge of the book and the balcony edge sticks out over the table. Lay the second book on top. Line up the edges of both books.",
     ]
   - [
-      "Set a ruler by the tip",
-      "Stand a ruler beside the free end with zero at the table. Leave a gap between ruler and card. Keep the figure aside. Check where its whole base will fit on the tip. For the extra test, move only the figure nearer the books. Measure the drop at the free end after 3 s.",
+      "Mark the height of the end",
+      "Stand the ruler on the table just beyond the end of the card without touching it. Hold the ruler with one hand. Stick the tape on it with the other. The lower edge of the tape is level with the top of the card.",
+    ]
+  - [
+      "Add the figure and measure",
+      "Stand the figure on the very edge with its whole feet on the card. Keep holding the ruler with your other hand. ⏳ Count to three. On the ruler, count the millimetres from the lower edge of the tape down to the card. Hardly any drop? Write 0.",
+    ]
+  - [
+      "Slide to the next mark",
+      "Take off the figure and the top book. Slide the strip until the 10 cm mark is at the edge of the book, then put the book back. Stand the ruler by the new end, move the tape and measure with the same figure. Then try 15 cm.",
+    ]
+checks:
+  - [
+      "The end does not drop even at 15 cm",
+      "The card is very stiff. Add clay to the figure and measure all three overhangs again.",
+    ]
+  - [
+      "The figure slides off the edge",
+      "This overhang did not pass. Write it down and do not slide the strip further. Try a length between the marks.",
     ]

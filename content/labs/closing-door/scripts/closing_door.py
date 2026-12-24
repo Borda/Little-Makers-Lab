@@ -1,15 +1,15 @@
-"""Build the shoebox model of a gravity-driven sliding hatch.
+"""Build the box model of a sliding door closed by a pouch of coins.
 
-Purpose: Model a lightweight hatch, open window, guide rails and a hanging coin
-    pouch so an illustrator can show the complete mechanism at tabletop scale.
-Scope: Dimensions are in centimetres. A fixed circular guide redirects the
-    cord. Fit checks cover the endpoints and ideal cord geometry throughout
-    the slide. Friction, inertia and closure times require a physical trial.
+Purpose: Model a card door, the paper plan with its opening, straw guides and a
+    hanging pouch so an illustrator can show the complete mechanism.
+Scope: Dimensions are in centimetres. A fixed marker pen redirects the cord.
+    Fit checks cover the start and closed positions and the ideal cord path.
+    Friction and the number of coins require a physical trial.
 Usage: Run make model closing-door or make lab closing-door at the repository root.
-Outputs: Add the box, hatch and cord assembly to the shared Blender scene and
-    report the travel, guide clearances and remaining drop above the cloth.
-Failure: Raise ValueError if the hatch misses the opening, the guides obstruct
-    travel, or the pouch meets the box or cloth too soon.
+Outputs: Add the box, door and cord assembly to the shared Blender scene and
+    report the travel, side clearance, cover and remaining drop above the table.
+Failure: Raise ValueError if the door misses the opening, the guides obstruct
+    travel, the load does not fit, or the pouch meets the box or table too soon.
 Used by: tools/studio.py for standalone and collected edition assets.
 """
 
@@ -27,17 +27,26 @@ def _span(x, z, guide_x, guide_z, radius):
     return angle, sqrt(reach * reach - radius * radius) + radius * angle
 
 
-def _lid(d, finish):
-    """Build the lid from four strips meeting at the window corners."""
-    width, length, height = d["box"]
-    thickness = d["card"]
-    hole_width, hole_length = d["window"]
-    z = height - thickness / 2
-    side_width = (width - hole_width) / 2
-    end_length = (length - hole_length) / 2
+def _sheet(name, outline, hole, z, thickness, finish):
+    """Build a flat sheet from four strips that meet at the corners of the opening."""
+    left, right, width = outline
+    hole_width, hole_length = hole
+    end_length = (width - hole_length) / 2
+    for start, end in ((left, -hole_width / 2), (hole_width / 2, right)):
+        box(name, ((start + end) / 2, 0, z), (end - start, width, thickness), finish, 0)
     for side in (-1, 1):
-        box("Lid sides", (side * (hole_width + side_width) / 2, 0, z), (side_width, length, thickness), finish, 0)
-        box("Lid ends", (0, side * (hole_length + end_length) / 2, z), (hole_width, end_length, thickness), finish, 0)
+        box(name, (0, side * (hole_length + end_length) / 2, z), (hole_width, end_length, thickness), finish, 0)
+
+
+def _straw(name, center, length, diameter, finish, *, across=False):
+    """Lay one straw along the box, or across it for a stop."""
+    turn = (pi / 2, 0, 0) if across else (0, pi / 2, 0)
+    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=diameter / 2, depth=length, location=center, rotation=turn)
+    straw = bpy.context.object
+    straw.name = name
+    straw.data.materials.append(finish)
+    for face in straw.data.polygons:
+        face.use_smooth = len(face.vertices) == 4
 
 
 def _cord(start, guide, radius, angle, pouch_top, finish):
@@ -59,8 +68,33 @@ def _cord(start, guide, radius, angle, pouch_top, finish):
     line.data.materials.append(finish)
 
 
+def _guides(d, base, finish, tape):
+    """Tape two long straws along the plan and two short ones as stops."""
+    width = d["box"][0]
+    length, diameter = d["straw"]
+    stop_length = d["stop"][0]
+    z = base + diameter / 2
+    rail_y = d["plan"][1] / 2 - diameter / 2
+    stop_x = d["stop_line"] - width / 2 + diameter / 2
+    for side in (-1, 1):
+        _straw("Turquoise paper straw", (length / 2 - width / 2, side * rail_y, z), length, diameter, finish)
+        _straw("Straw stop", (stop_x, side * d["stop_offset"], z), stop_length, diameter, finish, across=True)
+        for x in (-8.2, 0.8):
+            box("Tape beside straw", (x, side * (rail_y + 0.5), base + 0.12), (2.6, 0.9, 0.24), tape, 0.02)
+
+
+def _pouch(d, x, top, finish, tape):
+    """Fold the paper pouch open at the top behind the taped end of the cord."""
+    depth, width, height = d["pouch"]
+    wall = 0.05
+    for side in (-1, 1):
+        box("Paper pouch", (x + side * depth / 2, 0, top - height / 2), (wall, width, height), finish, 0.01)
+        box("Pouch side tape", (x, side * width / 2, top - height / 2 - 0.2), (depth, 0.06, height - 0.6), tape, 0.01)
+    box("Pouch fold", (x, 0, top - height), (depth + wall, width, wall), finish, 0.01)
+
+
 def assemble() -> None:
-    """Assemble the open hatch and verify both positions and cord travel."""
+    """Assemble the door at the start line and verify both positions and cord travel."""
     d = dimensions()
     width, length, height = d["box"]
     board = d["card"]
@@ -68,77 +102,77 @@ def assemble() -> None:
     hole_x, hole_y = d["window"]
     guide_x, radius, guide_length = d["marker"]
     guide_z = height + radius
-    open_x = d["start_x"]
+    paper = 0.02
+    base = height + paper
+    open_x = d["start_line"] + hx / 2 - width / 2
+    closed_x = d["stop_line"] - hx / 2 - width / 2
     kraft = material("Reclaimed kraft board", (0.50, 0.32, 0.17), (8, 13, 18), 0.021)
-    cut = material("Cut cardboard rails", (0.77, 0.60, 0.36), (11, 12, 14), 0.028)
-    orange = material("Orange card hatch", (0.88, 0.28, 0.085), (15, 18, 19), 0.017)
+    white = material("White paper", (0.86, 0.87, 0.85), (12, 12, 12), 0.006)
+    straw = material("Turquoise paper straw", (0.05, 0.50, 0.47), (10, 10, 10), 0.008)
+    orange = material("Orange card door", (0.88, 0.28, 0.085), (15, 18, 19), 0.017)
+    blue = material("Blue paper pouch", (0.30, 0.55, 0.82), (15, 15, 18), 0.008)
     dark = material("Dark cotton cord", (0.025, 0.036, 0.057), (34, 34, 31), 0.009)
     marker = material("Green marker pen", (0.04, 0.40, 0.29), (10, 10, 10), 0.008, 0.38)
     tape = material("Masking tape", (0.92, 0.68, 0.22), (15, 15, 21), 0.012)
-    pad = material("Blue cotton cloth", (0.29, 0.52, 0.76), (35, 38, 22), 0.025)
+    brass = material("Brass coin", (0.80, 0.55, 0.18), (10, 10, 10), 0.006, 0.3)
     box("Box floor", (0, 0, board / 2), (width, length, board), kraft, 0.06)
     for side in (-1, 1):
         box("Box ends", (side * (width - board) / 2, 0, height / 2), (board, length, height), kraft, 0.045)
         box("Box walls", (0, side * (length - board) / 2, height / 2), (width - 2 * board, board, height), kraft, 0.045)
-    _lid(d, kraft)
-    rail_x, rail_y, rail_z = d["rail"]
-    stop_x, stop_y, stop_z = d["stop"]
-    stop_center = (hx + stop_x) / 2
+    _sheet("Lid", (-width / 2, width / 2, length), d["window"], height - board / 2, board, kraft)
+    plan_x, plan_y = d["plan"]
+    _sheet("Paper plan", (-width / 2, plan_x - width / 2, plan_y), d["window"], height + paper / 2, paper, white)
+    box("Start line", (d["start_line"] - width / 2, 0, base + 0.003), (0.08, 6.4, 0.006), dark, 0)
+    _guides(d, base, straw, tape)
+    hatch = box("Sliding door", (open_x, 0, base + hz / 2), d["hatch"], orange, 0.01)
+    coin_size, coin_height = d["coin"]
     for side in (-1, 1):
-        box(
-            "Hatch rail", (-width / 2 + rail_x / 2, side * d["rail_offset"], height + rail_z / 2), d["rail"], cut, 0.035
+        bpy.ops.mesh.primitive_cylinder_add(
+            vertices=64,
+            radius=coin_size / 2,
+            depth=coin_height,
+            location=(open_x - hx / 2 + 1.4, side * 1.4, base + hz + coin_height / 2),
         )
-        box("Hatch stop", (stop_center, side * d["stop_offset"], height + stop_z / 2), d["stop"], cut, 0.035)
-        box(
-            "Tape around marker end",
-            (guide_x - 0.64, side * (guide_length / 2 - 0.7), height + 0.13),
-            (1.45, 1.45, 0.26),
-            tape,
-            0.025,
-        )
-    hatch = box("Sliding hatch", (open_x, 0, height + hz / 2), d["hatch"], orange, 0.04)
-    box("Open-position mark", (open_x - hx / 2, -2.91, height + 0.004), (0.085, 0.42, 0.008), dark, 0)
-    bpy.ops.mesh.primitive_cylinder_add(
-        vertices=64, radius=radius, depth=guide_length, location=(guide_x, 0, guide_z), rotation=(pi / 2, 0, 0)
-    )
-    pen = bpy.context.object
-    pen.name = "Fixed round marker guide"
-    pen.data.materials.append(marker)
-    for face in pen.data.polygons:
-        face.use_smooth = len(face.vertices) == 4
+        bpy.context.object.name = "Coin on the door"
+        bpy.context.object.data.materials.append(brass)
+    _straw("Fixed round marker guide", (guide_x, 0, guide_z), guide_length, 2 * radius, marker, across=True)
+    for side in (-1, 1):
+        y = side * (guide_length / 2 - 1.1)
+        _straw("Tape around marker end", (guide_x, y, guide_z), 1.2, 2 * radius + 0.05, tape, across=True)
+        box("Tape on lid", (guide_x - radius - 0.75, y, height + 0.02), (1.7, 1.2, 0.04), tape, 0.01)
 
-    # Check that the closed hatch covers the aperture and leaves a straight travel path.
+    # Check that the closed door covers the opening and leaves a straight travel path.
     bpy.context.view_layer.update()
-    w, length_hatch, thickness_hatch = hatch.dimensions
-    rail_clearance = d["rail_offset"] - rail_y / 2 - length_hatch / 2
+    w, door_width, thickness_hatch = hatch.dimensions
+    diameter = d["straw"][1]
+    clearance = plan_y / 2 - diameter - door_width / 2
     open_gap = -hole_x / 2 - (open_x + w / 2)
-    if open_gap <= 0 or open_x - w / 2 < -width / 2 or rail_clearance <= 0 or hx <= hole_x or hy <= hole_y:
-        raise ValueError("The opening must be clear when open and covered at the stops")
-    if stop_center - stop_x / 2 != hx / 2 or not 0 < d["stop_offset"] - stop_y / 2 < hy / 2:
-        raise ValueError("The stops must meet the hatch and keep the cord path clear")
+    cover = min(closed_x + w / 2 - hole_x / 2, -hole_x / 2 - (closed_x - w / 2), (hy - hole_y) / 2 - clearance)
+    if open_gap <= 0 or clearance <= 0 or cover <= 0:
+        raise ValueError("The opening must be clear at the start and covered at the stops")
+    if d["stop_offset"] - d["stop"][0] / 2 <= 0.3 or d["stop_offset"] + d["stop"][0] / 2 > hy / 2:
+        raise ValueError("The stops must meet the door and keep the cord path clear")
+    if 3 * coin_size > hx or 2 * coin_size > hy or d["coins"] != [0, 2, 4]:
+        raise ValueError("Three pairs of coins must fit on the door")
 
-    # The change in the upper cord span is the descent of the pouch.
-    anchor = open_x + w / 2, height + thickness_hatch
-    angle, open_span = _span(*anchor, guide_x, guide_z, radius)
-    _, closed_span = _span(w / 2, anchor[1], guide_x, guide_z, radius)
+    # The free cord runs from the edge of the door over the marker to the top of the pouch.
+    anchor_z = base + thickness_hatch
+    cord_length, taped = d["cord"]
+    angle, open_span = _span(open_x + w / 2, anchor_z, guide_x, guide_z, radius)
+    _, closed_span = _span(closed_x + w / 2, anchor_z, guide_x, guide_z, radius)
     fall = open_span - closed_span
-    pouch_top = d["pouch_top_open"]
-    pouch_x, pouch_y, pouch_h = d["pouch"]
-    pad_h = d["pad"][2]
-    floor_clearance = pouch_top - fall - pouch_h - pad_h
-    wall_clearance = guide_x + radius - pouch_x / 2 - width / 2
-    if floor_clearance <= 0 or wall_clearance <= 0 or d["coins"] != [2, 4, 6]:
-        raise ValueError("Leave room for the loaded pouch to fall freely throughout each trial")
-    weight_x = guide_x + radius
-    box("Cloth beneath weight", (width / 2 + d["pad"][0] / 2, 0, pad_h / 2), d["pad"], pad, 0.08)
-    box("Folded coin pouch", (weight_x, 0, pouch_top - pouch_h / 2), d["pouch"], cut, 0.21)
-    box("Pouch seal", (weight_x - pouch_x / 2, 0, pouch_top - 0.60), (0.04, pouch_y - 0.22, 0.55), tape, 0.015)
-    _cord(anchor, (guide_x, guide_z), radius, angle, pouch_top, dark)
-    print(f"Hatch stroke {-open_x:.2f} cm; per-side rail clearance {rail_clearance:.2f} cm; open gap {open_gap:.2f} cm")
-    print(
-        f"Pouch drops {fall:.2f} cm; clearance above cloth {floor_clearance:.2f} cm and at box side {wall_clearance:.2f} cm"
-    )
-    table = material("Matte slate blue table", (0.06, 0.19, 0.29), (8, 5, 7), 0.021)
+    pouch_top = guide_z - (cord_length - 2 * taped - open_span)
+    pouch_x = guide_x + radius + d["pouch"][0] / 2
+    drop_left = pouch_top - fall - d["pouch"][2]
+    if drop_left <= 0 or guide_x + radius <= width / 2 or pouch_top >= guide_z - radius:
+        raise ValueError("Leave room for the pouch to fall freely throughout each trial")
+    _pouch(d, pouch_x, pouch_top, blue, tape)
+    _cord((open_x + w / 2, anchor_z), (guide_x, guide_z), radius, angle, pouch_top - taped, dark)
+    box("Tape on cord", (open_x + w / 2 - taped / 2, 0, anchor_z + 0.03), (taped, 1.5, 0.05), tape, 0.01)
+    print(f"Door slides {closed_x - open_x:.2f} cm; side clearance {clearance:.2f} cm; open gap {open_gap:.2f} cm")
+    print(f"Closed door covers at least {cover:.2f} cm around the opening")
+    print(f"Pouch starts at {pouch_top:.2f} cm, drops {fall:.2f} cm and stops {drop_left:.2f} cm above the table")
+    table = material("Pale blue table", (0.42, 0.56, 0.64), (8, 5, 7), 0.021)
     box("Table", (0, 0, -0.5), (140, 140, 1), table, 0.08)
     light((-16, -18, 28), (0, 0, 7), 5200, 21)
     light((22, 10, 24), (0, 0, 7), 3800, 19)

@@ -8,18 +8,40 @@ tools:
   - item: 🔍 Magnifier
     detail: if needed
 steps:
-  - 🧑 Peel the mandarin. Pick 3 segments. An adult helps open the membrane on the plate.
-  - Pick a dry spot and make a guess. Lay a whole sac there, then lift it. Draw a drop in the table if you see a mark.
-  - Press it with the back of a teaspoon on a dry spot. Is there a wet mark? If so, draw a drop.
-  - ✅ Repeat with the other 2 segments, using dry spots. Discard the test pieces.
+  - 🧑 Peel the mandarin and pull off 3 segments. An adult helps tear the membrane.
+  - Draw 6 rings on the napkin. Pull a whole sac from a segment. Dry it on the napkin edge.
+  - Say your guess. Lay the sac in the first ring, count to 5, lift it. Draw a drop for wet, a cross for dry.
+  - Lay it in the second ring. Press it with the back of the spoon. ✅ Record it. Wipe the spoon. Try 2 more segments.
 rows: [Segment, Before pressing, After pressing]
 variants: [First, Second, Third]
-reason: The juice is shut inside the tiny cells of the sac, so the napkin stayed dry. The spoon crushes the cells, the juice runs out and the paper soaks it up. Juice squirts out the same way when you bite a segment.
-help: Wash hands and rinse the fruit. Help open the membrane. Do not eat the test pieces.
+reason: A whole sac holds its juice in tiny cells, so the paper stayed almost dry. Pressing squeezes it out of them and the paper soaks it up. Was your guess right? A juicer presses an orange the same way.
+help: Wash hands and rinse the fruit. Tear the membrane. Do not eat test pieces, bin them.
 challenges:
-  - Find the wet mark from the spoon.
-  - How often did a wet mark appear only after pressing?
-  - Press equal-sized sacs for one and three counts. Predict and compare mark widths at once.
+  - Press two sacs at once. What changes about the mark?
+  - For how many of the 3 sacs did the two marks differ?
+  - Press one sac briefly, a same-size one for 10 seconds. Guess, then trace the marks. How much do they differ?
+easier: Pick the biggest sac and just squash it in a ring.
+next: Can a cucumber give juice without any pressing?
+construction:
+  - [
+      "Tear the membrane",
+      "🧑 An adult tears the thin edge of the segment a little. Hold the membrane on both sides of the tear and slowly pull it apart. Can you see the sacs?",
+    ]
+  - [
+      "Draw the rings",
+      "Lightly draw 3 rows of 2 rings with the ✏️ pencil, one row for each segment. On the left just lay the sac, on the right press it. Leave the edge free.",
+    ]
+  - [
+      "Pull out a sac",
+      "Hold the end of the segment with one hand. With the other, take a sac by its thin tip and slowly pull it out. Is it whole?",
+    ]
+  - [
+      "Dry the sac",
+      "Run the sac along the free edge of the napkin. This wipes off juice from the sacs next to it. Do not squeeze it.",
+    ]
+checks:
+  - ["The sac has burst", "Pull out another. Hold it only by the tip and pull more slowly."]
+  - ["The whole sac left a mark", "Record it. The sac was wet outside or has a hole. Dry the next one better."]
 how: 🛠️ Open a segment
 why: 💡 Find where the juice is
 test: 🧪 Compare the marks

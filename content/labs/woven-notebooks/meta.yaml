@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: woven-notebooks
 views:
-  preview: { position: [10, -83, 34], target: [0, -0.5, 0.6], lens: 55, size: [1440, 880] }
-  lab: { position: [12, -86, 35], target: [0, -1.5, 0.6], lens: 55, size: [1440, 690] }
-minutes: 20
+  preview: { position: [6, -84, 66], target: [0, -1.5, 0], lens: 55, size: [1440, 880] }
+  lab: { position: [6, -84, 66], target: [0, -1.5, 0], lens: 55, size: [1440, 690] }
+minutes: 30
 age: 7–12
+next: spoon-friction
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 cm
 comparison: drawings/alternating-sheets.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

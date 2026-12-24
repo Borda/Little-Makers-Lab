@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 12 720 344" role="img">
-  <title>Card with a raised paper flap and tape on its upper edge</title>
-  <rect data-map="hide" x="1" y="12" width="718" height="344" rx="22" fill="#e1edef"/>
-  <path d="M194 67H556L624 337H115Z" fill="#c1d5d7"/>
-  <path d="M163 56H531L595 324H88Z" fill="#8d623b" stroke="#573c2b" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M163 48H531L595 315H88Z" fill="#d9b786" stroke="#573c2b" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M273 135H408L419 223H250Z" fill="#946943" stroke="#573c2b" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M275 142H405L415 220H253Z" fill="#dce8e7"/>
-  <path d="M251 104H441L455 184H203Z" fill="#b68e64"/>
-  <path d="M249 104H442L453 171H215Z" fill="#3a82a9" stroke="#235877" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M215 171H453L453 177H211Z" fill="#235877"/>
-  <path d="M244 88H450L455 111H235Z" fill="#f3cb61" stroke="#8f6c2c" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M235 111L244 104H454L455 111Z" fill="#d5aa4a"/>
-  <path d="M251 229V256M419 229V256M251 249H419" fill="none" stroke="#235877" stroke-width="3"/>
-  <path d="M251 249L265 242V256ZM419 249L405 242V256Z" fill="#235877"/>
-  <text x="335" y="291" text-anchor="middle" fill="#235877" font-family="Noto Sans, sans-serif" font-size="35" font-weight="bold">4 cm</text>
-  <path d="M136 237l24 2m327 43 47-4m-356-12 30-3m246-46 18-1m27-98 17 2" stroke="#b48b58" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" stroke-linecap="round" stroke-linejoin="round">
+  <title>Card with a square hole, a paper flap taped along its top edge</title>
+  <rect data-map="hide" x="0" y="12" width="720" height="344" rx="22" fill="#E1EDEF"/>
+  <path d="M278.8 345.6L545.6 272.5L460.4 51.2L219.2 109.9Z" fill="#C1D5D7"/>
+  <path d="M263.3 337.4L528.7 264.6L530.0 261.5L262.6 334.8Z" fill="#D3A066" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M262.6 334.8L530.0 261.5L444.5 39.8L202.8 98.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M309.6 240.7L439.1 206.5L403.7 106.0L279.9 137.0Z" fill="#D3A066"/>
+  <path d="M329.1 226.9L415.2 204.3L389.5 129.1L306.3 150.1Z" fill="#D3E0E7" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M306.3 150.1L389.5 129.1L389.2 133.4L306.7 154.3Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M269.4 139.5L413.9 103.3L409.2 90.2L265.6 125.8Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M302.4 196.1L441.1 160.3L403.7 106.0L279.9 137.0Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="3"/>
+  <path d="M302.4 196.1L441.1 160.3L439.0 157.3L301.1 192.8Z" fill="#3F8FD0" stroke="#1F4E86" stroke-width="1.5"/>
+  <path d="M271.8 146.1L418.2 109.3L413.9 103.2L269.4 139.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M332.7 239L419.2 216.1M330.4 230.3L335 247.7M416.9 207.4L421.5 224.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="389.925" y="271.522" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">4 cm</text>
+  </g>
 </svg>

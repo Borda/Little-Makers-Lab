@@ -1,16 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke="#153449" stroke-width="0.35">
-<rect x="3" y="5" width="50" height="120" fill="#fff2dc"/>
-<rect x="60" y="5" width="50" height="120" fill="#fff2dc"/>
-<rect x="117" y="5" width="50" height="90" fill="#e1f3ee"/>
-<rect x="7" y="150" width="90" height="25" fill="#ffe6e1"/>
-<path d="M28 5v3M28 10v3M28 15v3M28 20v3M28 25v3M28 30v3M28 35v3M28 40v3M28 45v3M28 50v3M28 55v3M28 60v3M28 65v3M28 70v3M28 75v3M28 80v3M28 85v3M28 90v3M28 95v3M28 100v3M28 105v3M28 110v3M28 115v3M28 120v3M85 5v3M85 10v3M85 15v3M85 20v3M85 25v3M85 30v3M85 35v3M85 40v3M85 45v3M85 50v3M85 55v3M85 60v3M85 65v3M85 70v3M85 75v3M85 80v3M85 85v3M85 90v3M85 95v3M85 100v3M85 105v3M85 110v3M85 115v3M85 120v3M142 5v3M142 10v3M142 15v3M142 20v3M142 25v3M142 30v3M142 35v3M142 40v3M142 45v3M142 50v3M142 55v3M142 60v3M142 65v3M142 70v3M142 75v3M142 80v3M142 85v3M142 90v3" fill="none" stroke="#1C62A4"/>
-<text x="15" y="20" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">A</text>
-<text x="71" y="20" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">B</text>
-<text x="15" y="118" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">1</text>
-<text x="71" y="118" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">1</text>
-<text x="57" y="136" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">12 + 12 = 24 cm</text>
-<text x="142" y="104" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">9 × 5 cm</text>
-<text x="52" y="165" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">9 × 2.5 cm</text>
-<rect x="116" y="155" width="50" height="50" fill="#FFFFFF"/>
-<text x="141" y="182" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 × 5 cm</text>
+<g data-role="dimension">
+<path d="M3 5H43V205H3Z" fill="#FFE3A6"/>
+<text data-role="measure" x="14" y="105" text-anchor="middle" fill="#1F4E86" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.2" transform="rotate(-90 14 105)">20 × 4 cm</text>
+</g>
+<g data-role="dimension">
+<path d="M48 5H88V205H48Z" fill="#FFE3A6"/>
+<text data-role="measure" x="59" y="105" text-anchor="middle" fill="#1F4E86" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.2" transform="rotate(-90 59 105)">20 × 4 cm</text>
+</g>
+<g data-role="dimension">
+<path d="M95 5H135V75H95Z" fill="#E0D4F0"/>
+<text data-role="measure" x="106" y="40" text-anchor="middle" fill="#1F4E86" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.2" transform="rotate(-90 106 40)">7 × 4 cm</text>
+</g>
+<g data-role="dimension">
+<path d="M140 5H160V85H140Z" fill="#FFC9BD"/>
+<text data-role="measure" x="151.8" y="45" text-anchor="middle" fill="#1F4E86" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.2" transform="rotate(-90 151.8 45)">8 × 2 cm</text>
+</g>
+<g data-role="dimension">
+<path d="M110 140H160V190H110Z" fill="#FFFFFF"/>
+<text data-role="measure" x="135" y="167" text-anchor="middle" fill="#1F4E86" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.2">5 × 5 cm</text>
+</g>
+<path d="M23 6v3M23 11v3M23 16v3M23 21v3M23 26v3M23 31v3M23 36v3M23 41v3M23 46v3M23 51v3M23 56v3M23 61v3M23 66v3M23 71v3M23 76v3M23 81v3M23 86v3M23 91v3M23 96v3M23 101v3M23 106v3M23 111v3M23 116v3M23 121v3M23 126v3M23 131v3M23 136v3M23 141v3M23 146v3M23 151v3M23 156v3M23 161v3M23 166v3M23 171v3M23 176v3M23 181v3M23 186v3M23 191v3M23 196v3M23 201v3" fill="none" stroke="#1C62A4"/>
+<path d="M68 6v3M68 11v3M68 16v3M68 21v3M68 26v3M68 31v3M68 36v3M68 41v3M68 46v3M68 51v3M68 56v3M68 61v3M68 66v3M68 71v3M68 76v3M68 81v3M68 86v3M68 91v3M68 96v3M68 101v3M68 106v3M68 111v3M68 116v3M68 121v3M68 126v3M68 131v3M68 136v3M68 141v3M68 146v3M68 151v3M68 156v3M68 161v3M68 166v3M68 171v3M68 176v3M68 181v3M68 186v3M68 191v3M68 196v3M68 201v3" fill="none" stroke="#1C62A4"/>
+<path d="M115 6v3M115 11v3M115 16v3M115 21v3M115 26v3M115 31v3M115 36v3M115 41v3M115 46v3M115 51v3M115 56v3M115 61v3M115 66v3M115 71v3" fill="none" stroke="#1C62A4"/>
 </svg>

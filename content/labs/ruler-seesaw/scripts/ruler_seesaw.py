@@ -1,19 +1,19 @@
 """Model a ruler balanced on a taped pencil with three matching blocks.
 
-Purpose: Check the card's three lever arrangements and illustrate the middle one.
+Purpose: Check the card's three lever arrangements and illustrate the question of the middle one.
 Scope: Read centimetres from the prepared geometry file. The ruler is symmetric, the pencil lies on a flat
     face and the three cubes have equal masses by design. The two-to-one distance ratio is an ideal target
-    for placing the blocks in the scene. The model does not simulate tipping, friction or stability.
+    for the fit checks. The scene then shows the start, with the single cube still on the table. The model does not simulate tipping, friction or stability.
 Usage: Run make model ruler-seesaw or make render ruler-seesaw from the repository root.
 Outputs: Add the table, pencil, tape, ruler, blocks and lights to the current Blender scene.
 Failure: Raise ValueError on an invalid fit before the studio saves the scene or either view.
 Used by: The shared Blender studio when building the ruler seesaw card and its chapter illustration.
 """
 
-from math import isclose, sqrt
+from math import asin, isclose, sqrt
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 
@@ -26,7 +26,7 @@ def _support(d):
     if end - 1.5 * width <= d["width"] / 2:
         raise ValueError("The tape must clear the ruler")
     lacquer = material("Vermilion pencil", (0.87, 0.075, 0.025), (18, 1, 18), 0.007)
-    tape = material("Masking tape", (1, 0.76, 0.26), (14, 14, 14), 0.006)
+    tape = material("Masking tape", (1, 0.87, 0.5), (14, 14, 14), 0.006)
     # Tape follows the top three faces, then drops vertically to each tab.
     tab = (d["tape_length"] - 3 * radius - height) / 2
     if tab <= 0:
@@ -84,6 +84,66 @@ def _ruler(d):
     return ruler
 
 
+def _strip(name, corners, line, tape, ink):
+    """Lay one flat strip of tape with a drawn line on a face, given in world centimetres."""
+    for label, points, paint in ((name, corners, tape), (f"{name} line", line, ink)):
+        mesh = bpy.data.meshes.new(label)
+        mesh.from_pydata(points, [], [(0, 1, 2, 3)])
+        mesh.update()
+        obj = bpy.data.objects.new(label, mesh)
+        bpy.context.collection.objects.link(obj)
+        mesh.materials.append(paint)
+
+
+def _marks(d, distance):
+    """Mark the balance line on the ruler and the middle of the two cubes that are measured."""
+    tape = bpy.data.materials["Masking tape"]
+    ink = material("Red marker", (0.6, 0.04, 0.02), (12, 12, 12), 0)
+    half, gauge = d["tape_width"] / 2, 0.05
+    y = d["width"] / 2
+    z = d["pencil_height"] + d["thickness"]
+    if d["mark_length"] > d["width"] or d["mark_length"] > d["block"]:
+        raise ValueError("The marking strips must fit the ruler and the cube")
+    _strip(
+        "Balance strip",
+        [
+            (-half, -y, z + 0.006),
+            (half, -y, z + 0.006),
+            (half, d["mark_length"] - y, z + 0.006),
+            (-half, d["mark_length"] - y, z + 0.006),
+        ],
+        [
+            (-gauge, -y, z + 0.009),
+            (gauge, -y, z + 0.009),
+            (gauge, d["mark_length"] - y, z + 0.009),
+            (-gauge, d["mark_length"] - y, z + 0.009),
+        ],
+        tape,
+        ink,
+    )
+    front = -d["block"] / 2
+    reach = d["mark_length"] / 2
+    top = z + d["tape_width"]
+    for x in (-distance, 2 * distance):
+        _strip(
+            "Cube strip",
+            [
+                (x - reach, front - 0.006, z),
+                (x + reach, front - 0.006, z),
+                (x + reach, front - 0.006, top),
+                (x - reach, front - 0.006, top),
+            ],
+            [
+                (x - gauge, front - 0.009, z),
+                (x + gauge, front - 0.009, z),
+                (x + gauge, front - 0.009, top),
+                (x - gauge, front - 0.009, top),
+            ],
+            tape,
+            ink,
+        )
+
+
 def _check_fit(d, pencil, ruler, blocks, distance):
     """Measure world-space contact planes, clearances and lever arms in the evaluated meshes."""
     graph = bpy.context.evaluated_depsgraph_get()
@@ -127,8 +187,26 @@ def _check_fit(d, pencil, ruler, blocks, distance):
     )
 
 
+def _show_question(d, single, strips):
+    """Rest the left end on the table under the stack and set the single cube beside the ruler."""
+    height = d["pencil_height"]
+    edge = -height / sqrt(3) / 2
+    reach = d["scale_length"] / 2 + d["border"] + edge
+    bpy.context.view_layer.update()
+    pivot = Matrix.Translation((edge, 0, height))
+    tilt = pivot @ Matrix.Rotation(-asin(height / reach), 4, "Y") @ pivot.inverted()
+    waiting = [single, *strips]
+    fixed = ("Pencil", "Tape")
+    for obj in bpy.context.scene.objects:
+        if obj.type == "MESH" and obj not in waiting and obj.name.split(".")[0] not in fixed:
+            obj.matrix_world = tilt @ obj.matrix_world
+    drop = Matrix.Translation(Vector(d["waiting_cube"]) - Vector((single.location.x, 0, height + d["thickness"])))
+    for obj in waiting:
+        obj.matrix_world = drop @ obj.matrix_world
+
+
 def assemble() -> None:
-    """Check all three trials, leaving the middle arrangement ready to render."""
+    """Check all three trials, then pose the start of the middle one without its answer."""
     d = dimensions()
     pencil = _support(d)
     ruler = _ruler(d)
@@ -143,6 +221,9 @@ def assemble() -> None:
         blocks[0].location.x = blocks[1].location.x = -distance
         blocks[2].location.x = 2 * distance
         _check_fit(d, pencil, ruler, blocks, distance)
+    _marks(d, middle)
+    strips = [obj for obj in bpy.context.scene.objects if obj.name.startswith("Cube strip")][-2:]
+    _show_question(d, blocks[2], strips)
     surface = material("Pale sage", (0.54, 0.71, 0.66), (8, 8, 8), 0.008)
     box("Table", (0, 0, -1), (160, 160, 2), surface, 0.15)
     for position, power, span in [((-21, -16, 29), 11500, 21), ((25, 16, 23), 6500, 26)]:

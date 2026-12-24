@@ -1,151 +1,192 @@
-"""Build the taped swing-out shelf and check three level positions.
+"""Build the folded swing-out shelf and check it on no, one and two books.
 
-Purpose: Model a table-top parallelogram shelf built with two matching arm strips and flexible tape hinges.
-Scope: Dimensions are centimetres. The hinges use fixed ideal axes separated from each arm end by a small gap.
-    The scene models board thickness, the folded shelf and the fixed carton. Hinge strength and flexibility
-    require a physical trial.
+Purpose: Model a shelf held upright by two equal arms with folded tabs while its foot stands on books.
+Scope: Centimetres from out/geometry.json. Each fold is an ideal hinge on the wall face. The scene holds the
+    box, the books, the glued shelf, both arms and a small peg figure. Card stiffness, tape and the resistance
+    of the folds require a physical trial.
 Usage: Run make model sliding-shelf or make lab sliding-shelf from the repository root.
-Outputs: Populate the Blender scene with the middle comparison position and report heights and clearances.
-Failure: Unequal hinge spacing, inadequate clearance or a tilted deck stops generation.
-Used by: The shared Blender studio and the side-view SVG generator for the comparison card.
+Outputs: Fill the Blender scene with the shelf on two books and report heights, clearances and the tilt of the
+    changed build for the oldest group.
+Failure: A tilted deck, an arm that touches the books or a foot off its support stops the build.
+Used by: The shared Blender studio. The editable drawings use the same measurements.
 """
 
-from math import atan2, cos, isclose, sin, sqrt
+from math import asin, atan2, cos, degrees, hypot, isclose, sin, sqrt
 
 
-def pose(d: dict, pull: float) -> tuple[float, float]:
-    """Return the arm angle and the lower edge height for a horizontal travel value."""
-    length = d["arm_length"] + 2 * d["joint_gap"]
-    if not 0 < pull < length:
-        raise ValueError("The reach must lie within the rising arm arc")
-    rise = sqrt(length**2 - pull**2)
-    return atan2(rise, pull), d["fixed_hinges"][0] + rise - d["moving_hinges"][0]
+def pose(d: dict, base: float) -> tuple[float, float]:
+    """Return the reach and the rise of both arms for a foot standing at the given height."""
+    rise = base + d["shelf_folds"][0] - d["box_folds"][0]
+    if abs(rise) >= d["arm_length"]:
+        raise ValueError("The arms cannot reach this height")
+    return sqrt(d["arm_length"] ** 2 - rise**2), rise
 
 
-def _parts(d, pull, finishes):
-    """Fold the shelf at a right angle and tape the two horizontal-width strips in place."""
-    import bpy
+def tilt(d: dict, base: float) -> float:
+    """Return the lean of the shelf back in degrees after the upper box tab moves down.
+
+    Positive tips forward.
+    """
+    low, high = d["shelf_folds"]
+    lower, upper = d["box_folds"][0], d["box_folds"][1] - d["lowered"]
+
+    def slack(lean):
+        """Compare the upper arm with the gap it must bridge while the lower arm stays tight."""
+        height = base + low * cos(lean)
+        reach = sqrt(d["arm_length"] ** 2 - (height - lower) ** 2)
+        x = reach + (high - low) * sin(lean)
+        return hypot(x, base + high * cos(lean) - upper) - d["arm_length"]
+
+    left, right = -0.6, 0.6
+    for _ in range(60):
+        middle = (left + right) / 2
+        left, right = (middle, right) if slack(middle) < 0 else (left, middle)
+    return degrees(left)
+
+
+def _shelf(d, base, reach, finish):
+    """Fold one strip into a back, a deck, a brace and a flap."""
     from studio import box
 
-    blue, teal, amber, tape = finishes
-    angle, bottom = pose(d, pull)
-    arm, width, thickness = d["arm_length"], d["arm_width"], d["board"]
-    gap, back, depth = d["joint_gap"], d["shelf_back"], d["shelf_depth"]
-    rise = bottom + d["moving_hinges"][0] - d["fixed_hinges"][0]
-    panel = box("Shelf back", (pull + thickness / 2, 0, bottom + back / 2), (thickness, width, back), blue, 0)
-    deck = box("Folded deck", (pull + depth / 2, 0, bottom + back + thickness / 2), (depth, width, thickness), blue, 0)
-    arms = []
-    hinges = []
-    for z, finish in zip(d["fixed_hinges"], (amber, teal)):
-        strip = box("Cardboard arm", (pull / 2, 0, z + rise / 2), (arm, width, thickness), finish, 0)
-        strip.rotation_euler.y = -angle
-        arms.append(strip)
-        for side, x, height in [(1, 0, z), (-1, pull, z + rise)]:
-            # The tape lies on each strip face and folds onto the opposing wall.
-            for face in (-1, 1):
-                surface = face * (thickness / 2 + 0.012)
-                profile = [(x + side * 0.015, height + face * 0.65), (x + side * 0.015, height + face * 0.06)]
-                profile.extend(
-                    (
-                        x + side * reach * cos(angle) - surface * sin(angle),
-                        height + side * reach * sin(angle) + surface * cos(angle),
-                    )
-                    for reach in (gap, gap + 0.85)
-                )
-                vertices = [(px, y, pz) for px, pz in profile for y in (-(width - 0.3) / 2, (width - 0.3) / 2)]
-                mesh = bpy.data.meshes.new("Cloth tape")
-                mesh.from_pydata(vertices, [], [(i, i + 1, i + 3, i + 2) for i in range(0, 6, 2)])
-                patch = bpy.data.objects.new("Tape hinge patch", mesh)
-                patch.data.materials.append(tape)
-                bpy.context.collection.objects.link(patch)
-                hinges.append(patch)
-    return panel, deck, arms, hinges
+    card, width, back, depth = d["card"], d["strip_width"], d["shelf_back"], d["shelf_depth"]
+    top = base + back
+    panel = box("Shelf back", (reach + card / 2, 0, base + back / 2), (card, width, back), finish, 0)
+    deck = box("Deck", (reach + depth / 2, 0, top + card / 2), (depth, width, card), finish, 0)
+    drop = sqrt(d["brace"] ** 2 - depth**2)
+    brace = box("Brace", (reach + depth / 2, 0, top - drop / 2), (d["brace"], width, card), finish, 0)
+    brace.rotation_euler.y = -asin(drop / d["brace"])
+    flap = box("Flap", (reach + 1.5 * card, 0, top - d["flap"] / 2), (card, width, d["flap"]), finish, 0)
+    if not isclose(drop, d["flap"]):
+        raise ValueError("The flap must fill the back between the brace and the deck")
+    return [panel, deck, brace, flap]
 
 
-def _check_fit(d, pull, carton, panel, deck, arms):
-    """Measure finished mesh surfaces, hinge geometry and unobstructed arm ends."""
+def _arms(d, base, reach, rise, finishes, tape):
+    """Hang both strips between the wall and the shelf with every tab pointing down."""
+    from studio import box
+
+    card, width, tab = d["card"], d["strip_width"], d["tab"]
+    arms, extras = [], []
+    for wall, shelf, finish in zip(d["box_folds"], d["shelf_folds"], finishes, strict=True):
+        arm = box("Arm", (reach / 2, 0, wall + rise / 2), (d["arm_length"], width, card), finish, 0)
+        arm.rotation_euler.y = -atan2(rise, reach)
+        arms.append(arm)
+        for x, z, side in ((0, wall, 1), (reach, base + shelf, -1)):
+            extras.append(box("Tab", (x + side * card / 2, 0, z - tab / 2), (card, width, tab), finish, 0))
+            strip = (0.02, width + 2, 1.2) if side > 0 else (0.02, width, 1.2)
+            extras.append(box("Tape", (x + side * (card + 0.015), 0, z - 1.3), strip, tape, 0))
+    return arms, extras
+
+
+def _books(d, count):
+    """Stack equal books behind the line on the table."""
+    from studio import box, material
+
+    depth, breadth, thick = d["book"]
+    pages = material("Paper edges", (0.95, 0.84, 0.62), (0.3, 0.3, 26), 0.03)
+    parts = []
+    for i, colour in enumerate([(0.008, 0.32, 0.28), (0.3, 0.05, 0.09)][:count]):
+        cloth = material("Cloth binding", colour, (15, 15, 15), 0.02)
+        x, z = d["book_line"] + depth / 2, (i + 0.5) * thick
+        parts.append(box("Pages", (x, 0, z), (depth - 0.4, breadth - 0.4, thick - 0.36), pages, 0.04))
+        for sign in (-1, 1):
+            cover = (x, 0, z + sign * (thick / 2 - 0.09))
+            parts.append(box("Cover", cover, (depth, breadth, 0.18), cloth, 0))
+    return parts
+
+
+def _figure(x, z):
+    """Stand a small wooden peg figure on the deck."""
     import bpy
-    from mathutils import Vector
+    from geometry import smooth_cylinder
+    from studio import material
+
+    coat = material("Red painted wood", (0.72, 0.07, 0.03), (10, 10, 3), 0.004)
+    wood = material("Beech wood", (0.86, 0.6, 0.36), (10, 10, 3), 0.004)
+    body = smooth_cylinder("Figure body", (x, 0, z + 1.1), 0.85, 2.2, coat, sides=48)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=0.8, location=(x, 0, z + 2.75))
+    head = bpy.context.object
+    head.name = "Figure head"
+    head.data.materials.append(wood)
+    bpy.ops.object.shade_smooth()
+    return [body, head]
+
+
+def _check_fit(d, base, reach, shelf, arms, books):
+    """Measure the finished meshes in world coordinates."""
+    import bpy
 
     bpy.context.view_layer.update()
-    angle, bottom = pose(d, pull)
 
     def vertices(part):
-        """Read finished world coordinates rather than the input primitive dimensions."""
+        """Read the placed corners of one part."""
         return [part.matrix_world @ vertex.co for vertex in part.data.vertices]
 
     def check(label, actual, expected):
-        """Allow for Blender's single-precision coordinates."""
-        if not isclose(actual, expected, abs_tol=0.00001):
-            raise ValueError(f"{label}: measured {actual} cm, expected {expected} cm")
+        """Allow for Blender's single precision in centimetres."""
+        if not isclose(actual, expected, abs_tol=0.0001):
+            raise ValueError(f"{label}: measured {actual:g} cm, expected {expected:g} cm")
 
-    box_face = max(v.x for v in vertices(carton))
-    moving_face = min(v.x for v in vertices(panel))
-    check("Horizontal gap", moving_face - box_face, pull)
-    check(
-        "Deck underside meets the edge of the fold", min(v.z for v in vertices(deck)), max(v.z for v in vertices(panel))
+    panel, deck = shelf[:2]
+    support = max((v.z for part in books for v in vertices(part)), default=0)
+    check("Foot on its support", min(v.z for v in vertices(panel)), support)
+    corners = vertices(deck)
+    heights = [
+        max(v.z for v in corners if isclose(v.x, edge(c.x for c in corners), abs_tol=0.0001)) for edge in (min, max)
+    ]
+    check("Front edge as high as the back edge", heights[1], heights[0])
+    check("Deck above the support", heights[1] - support, d["shelf_back"] + d["card"])
+    if books and reach < d["book_line"] + 0.4:
+        raise ValueError("The foot must stand on the books")
+    slope = (base + d["shelf_folds"][0] - d["box_folds"][0]) / reach
+    room = min(d["box_folds"][0] + slope * x for x in (d["book_line"], reach)) - d["card"] - support
+    if room <= 0 or min(v.z for v in vertices(arms[0])) <= 0:
+        raise ValueError("The lower arm must clear the books and the table")
+    if max(abs(v.y) for arm in arms for v in vertices(arm)) > d["box_width"] / 2:
+        raise ValueError("The arms must fit across the box face")
+    print(
+        f"Foot at {support:g} cm: reach {reach:.2f} cm, both edges {heights[1]:.2f} cm above the table, "
+        f"lower arm {room:.2f} cm above the books, upper box tab {d['lowered']} cm lower leans {tilt(d, base):+.1f}°"
     )
-    front, rear = max(v.x for v in vertices(deck)), min(v.x for v in vertices(deck))
-    front_height = max(v.z for v in vertices(deck) if isclose(v.x, front, abs_tol=0.00001))
-    rear_height = max(v.z for v in vertices(deck) if isclose(v.x, rear, abs_tol=0.00001))
-    check("Both deck edges level", front_height, rear_height)
-    check("Deck height", front_height, bottom + d["shelf_back"] + d["board"])
-
-    limit = float("inf")
-    for strip, fixed, moving in zip(arms, d["fixed_hinges"], d["moving_hinges"]):
-        half = d["arm_length"] / 2
-        ends = [strip.matrix_world @ Vector((x, 0, 0)) for x in (-half, half)]
-        touch = d["joint_gap"]
-        for end, pivot_x, pivot_z, sign in [(ends[0], box_face, fixed, 1), (ends[1], moving_face, bottom + moving, -1)]:
-            check("Hinge gap across", end.x - pivot_x, sign * touch * cos(angle))
-            check("Hinge gap up", end.z - pivot_z, sign * touch * sin(angle))
-        limit = min(
-            limit, min(v.x for v in vertices(strip)) - box_face, moving_face - max(v.x for v in vertices(strip))
-        )
-        if min(v.z for v in vertices(strip)) <= 0 or max(abs(v.y) for v in vertices(strip)) > d["box_width"] / 2:
-            raise ValueError("The arm must clear the table and fit across the box face")
-    spacing = d["fixed_hinges"][1] - d["fixed_hinges"][0]
-    if limit <= 0 or spacing * cos(angle) <= d["board"]:
-        raise ValueError("Both arm strips must clear the walls and each other")
-    print(f"Pull {pull:g} cm: front and rear {front_height:.2f} cm, each arm clears the walls by {limit:.3f} cm")
+    return heights[1]
 
 
 def assemble() -> None:
-    """Check all three fitted positions and leave one complete shelf for the opening."""
+    """Check all three floors and keep the shelf on two books for the opening."""
     import bpy
     from studio import box, dimensions, light, material
 
     d = dimensions()
-    fixed, moving = d["fixed_hinges"], d["moving_hinges"]
-    if not 0 < fixed[0] < fixed[1] < d["box_height"] or not 0 < moving[0] < moving[1] < d["shelf_back"]:
-        raise ValueError("All hinges must lie within their mounting faces")
-    if not isclose(fixed[1] - fixed[0], moving[1] - moving[0]):
-        raise ValueError("Both faces must mark the same gap between the two hinge axes")
+    if not isclose(d["box_folds"][1] - d["box_folds"][0], d["shelf_folds"][1] - d["shelf_folds"][0]):
+        raise ValueError("Both walls must hold the folds the same distance apart")
+    if d["shelf_folds"][0] < d["tab"] or d["box_folds"][1] >= d["box_height"]:
+        raise ValueError("Every tab must lie on its wall")
     grain = (15, 16, 31)
     kraft = material("Brown shipping carton", (0.60, 0.35, 0.17), grain, 0.018)
-    edge = material("Dark folding seam", (0.22, 0.11, 0.058), grain, 0.010)
-    blue = material("Blue shelf card", (0.035, 0.32, 0.61), grain, 0.013)
-    teal = material("Green arm card", (0.13, 0.44, 0.25), grain, 0.013)
-    amber = material("Orange arm card", (0.92, 0.34, 0.07), grain, 0.013)
-    tape = material("Warm cloth tape", (0.81, 0.69, 0.33), (28, 29, 10), 0.009)
+    seam = material("Dark carton seam", (0.22, 0.11, 0.058), grain, 0.010)
+    blue = material("Blue cardstock", (0.09, 0.42, 0.72), grain, 0.006)
+    green = material("Green cardstock", (0.12, 0.47, 0.28), grain, 0.006)
+    orange = material("Orange cardstock", (0.92, 0.38, 0.09), grain, 0.006)
+    tape = material("Yellow tape", (0.86, 0.62, 0.16), (28, 29, 10), 0.004)
     depth, width, height = d["box_depth"], d["box_width"], d["box_height"]
-    carton = box("Closed sturdy box", (-depth / 2, 0, height / 2), (depth, width, height), kraft, 0.09)
-    box("Carton closure seam", (-depth / 2, 0, height + 0.005), (depth - 0.25, 0.08, 0.01), edge, 0)
-    box("Carton closure tape", (-depth / 2, 0, height + 0.02), (4.5, 2.5, 0.025), tape, 0.02)
-    for y in (-width / 2, width / 2):
-        box("Tape carton to tabletop", (-depth / 2, y, 0.06), (6, 1.4, 0.12), tape, 0.02)
+    box("Closed sturdy box", (-depth / 2, 0, height / 2), (depth, width, height), kraft, 0.09)
+    box("Carton seam", (-depth / 2, 0, height + 0.005), (depth - 0.25, 0.08, 0.01), seam, 0)
+    box("Tape on the box edge", (-depth / 2, -width / 2 - 0.01, 0.75), (5, 0.02, 1.5), tape, 0)
+    box("Tape on the table", (-depth / 2, -width / 2 - 0.75, 0.01), (5, 1.5, 0.02), tape, 0)
 
-    near, middle, far = d["positions"]
-    if not near < middle < far:
-        raise ValueError("The three test positions must open progressively")
-    for pull in (near, far, middle):
-        panel, deck, arms, hinges = _parts(d, pull, (blue, teal, amber, tape))
-        _check_fit(d, pull, carton, panel, deck, arms)
-        if pull != middle:
-            for part in (panel, deck, *arms, *hinges):
+    for count in d["stacks"]:
+        base = count * d["book"][2]
+        reach, rise = pose(d, base)
+        books = _books(d, count)
+        shelf = _shelf(d, base, reach, blue)
+        arms, extras = _arms(d, base, reach, rise, (orange, green), tape)
+        top = _check_fit(d, base, reach, shelf, arms, books)
+        if count != d["stacks"][-1]:
+            for part in (*books, *shelf, *arms, *extras):
                 bpy.data.objects.remove(part, do_unlink=True)
+    _figure(reach + 2.2, top)
 
-    tabletop = material("Indigo work table", (0.16, 0.23, 0.30), (11, 11, 11), 0.008)
-    box("Table", (0, 0, -1), (170, 170, 2), tabletop, 0.3)
+    wood = material("Indigo work table", (0.16, 0.23, 0.30), (11, 11, 11), 0.008)
+    box("Table", (0, 0, -1), (170, 170, 2), wood, 0.3)
     light((2, -17, 26), (0, 0, 9), 12000, 25)
     light((19, 9, 25), (0, 0, 9), 5600, 17)

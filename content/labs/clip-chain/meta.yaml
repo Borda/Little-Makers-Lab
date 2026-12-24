@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: clip-chain
 views:
-  preview: { position: [15, -45, 28], target: [0, 0, 7], lens: 65, size: [1440, 880] }
-  lab: { position: [10, -48, 23], target: [0, 0, 6.5], lens: 50, size: [1440, 640] }
+  preview: { position: [9, -60, 11], target: [0, 0, 9], lens: 56, size: [1440, 880] }
+  lab: { position: [8, -60, 11], target: [0, 0, 9], lens: 42, size: [1440, 640] }
 minutes: 20
 age: 7–12
+next: magnetic-train
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 3 cm
 comparison: drawings/gaps.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

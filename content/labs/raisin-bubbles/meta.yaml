@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: raisin-bubbles
 views:
   preview: { position: [-8, -39, 15], target: [0, 0, 2.8], lens: 78, size: [1080, 660] }
   lab: { position: [0, -39, 13], target: [0, 0, 2.9], lens: 79, size: [1080, 530] }
 minutes: 15
 age: 7–12
+next: dropper-submarine
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 cm
 comparison: drawings/creases.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

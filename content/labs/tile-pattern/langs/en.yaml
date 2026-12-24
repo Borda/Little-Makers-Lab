@@ -10,18 +10,19 @@ tools:
   - item: ✂️ 1 pair of scissors for an adult
   - item: 🖊️ 1 black marker
 steps:
-  - 🧑 Use a ruler to mark 5 cm squares. An adult cuts them out. Sort them by colour.
+  - 🧑 An adult marks and cuts out 5 × 5 cm tiles. Sort them by colour.
   - Mark orange tiles with dots and teal ones with crosses. Pick a different sound for each mark.
-  - Copy the row with gaps. Find the shortest repeat. Count from the left, gaps too. Draw all three guesses.
-  - ✅ Fill the gaps. Split the row into threes from the left. Line up the groups below the first one. Fix any mismatches and draw the results beside your guesses.
+  - Copy the row with gaps. What keeps repeating? Count from the left, gaps too. Draw all three guesses.
+  - ✅ Split the row into threes from the left. Line up the groups below the first one. Fill the gaps to match it and draw the results beside your guesses.
 rows: [From left, My guess, Result]
 variants: ["9th", "7th", "11th"]
 reason: The row repeats after every three tiles, so places 3, 6, 9 and onwards show the same tile. Can you see that in the groups under each other?
 help: Put the scissors away after cutting. If the row shifts, help rebuild it.
 challenges:
-  - Tap the row. Who fills each pause?
-  - How many more crosses than dots are there?
-  - Move the first tile of the group to the end. Guess the mark in the 20th spot. Check by counting in threes.
+  child: How many more crosses than dots are there?
+  teen: Move the first tile of the group to the end. Guess the mark in the 19th spot. Check by counting in threes.
+easier: Tap the row in sounds. Who fills the silence in a gap?
+next: Which shape covers a whole floor with no gaps?
 how: 🛠️ Build a row of tiles
 why: 💡 Understand the pattern
 test: 🧪 Test three positions

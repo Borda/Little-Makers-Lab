@@ -3,44 +3,60 @@ question: 🔮 Odhadni – Jak vysoko se zvednou papírové plíce při různém
 materials:
   - item: 🛍️ 1 tenký papírový sáček
     detail: asi 12 × 16 cm
-  - item: 🛍️ 1 sáček se zipem
+  - item: 👝 1 sáček se zipem na měch
     detail: asi 16 × 18 cm
-  - item: 🥤 1 brčko a 🟨 páska
+  - item: 🥤 1 papírové brčko 10 cm a 🟨 páska
 tools:
   - item: ✂️ Nůžky pro dospělého
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 📏 Pravítko a 🌈 červená pastelka
+    alternative: tužka
 steps:
-  - 🧑 U stolu popros dospělého o zářez naproti zipu. Vlep do něj brčko a druhý konec utěsni v hrdle papírového sáčku.
-  - Nakresli plíce. Zvol cílovou výšku. Rozevři měch se zipem na 4 cm a zapni. Do brčka nefoukej.
-  - 📏 Změř výšku plic. 🧑 Dospělý drží stisk na 2 cm. Přesuň pravítko k plicím a změř výšku znovu.
-  - ✅ Rozepni zip. Plíce vyrovnej. Měch roztáhni na 4 cm, zapni a stiskni naplocho. Zapiš výšky.
-rows: [Stisk, Tip (cm), Výška (cm)]
-variants: [Žádný, Poloviční, Celý]
-reason: "Měch tlačí vzduch do sáčku, proto se nafoukne. Při nádechu se hrudník roztáhne, takže vzduch proudí do plic."
-help: Nastřihněte šev na šířku brčka a dohlížejte. Sáčky nechte na stole mimo dosah malých dětí a dál od obličeje. Při úniku zastavte.
+  - Nakresli na papírový sáček plíce. 🧑 Popros dospělého o otvor do měchu. Spoj sáčky brčkem a páskou.
+  - Vyrovnej plíce. Otevři zip, zvedni vrch měchu na 4 cm a zip zapni. Do brčka nefoukej.
+  - Do tabulky zapiš tři tipy. Změř plíce. 🧑 Dospělý stlačí měch na 2 cm a drží. Změř plíce znovu.
+  - ✅ Rozepni zip a zopakuj krok 2. Stlač měch dlaní naplocho a drž. Druhou rukou změř plíce.
+rows: [Výška měchu, Tip (mm), Plíce (mm)]
+variants: [4 cm, 2 cm, Naplocho]
+reason: Stisk vytlačil vzduch z měchu do plic. Vzduch potřebuje místo, proto zvedl papír. Vyšel ti tip? Tvůj hrudník se naopak roztáhne, a tak vzduch nasaje. Polož na něj ruku a nadechni se.
+help: Ustřihněte brčko na 10 cm a do švu naproti zipu otvor na jeho šířku. Dohlížejte. Sáčky patří na stůl, dál od obličeje a malých dětí. Při úniku zastavte.
 challenges:
-  - Ukaž, co se zvedne.
-  - O kolik cm cíl nevyšel?
-  - Tipni výšku při stisku na 3 cm. Změř.
+  child: O kolik mm se liší plíce při 2 cm a naplocho?
+  teen: Zvol jinou výšku měchu, třeba 3 cm. Tipni výšku plic a změř ji.
+easier: S dospělým stiskni měch dlaní a ukaž, co se pohnulo.
+next: Měch vzduch tlačil. Co ho nasává v tobě?
 how: 🛠️ Sestav papírové plíce
 why: 💡 Pochop, kudy jde vzduch
-test: 🧪 Porovnej tři stisky
+test: 🧪 Porovnej tři výšky měchu
 improve: 🚀 Vylepši pokus s měchem
-gap: Část stisku
+gap: Výška měchu na startu
 construction:
   - [
-      "Připrav oba sáčky",
-      "Polož zip vlevo. Otoč hrdlo papírového sáčku k protějšímu švu měchu. Nakresli na papír plíce. 🧑 Popros dospělého o zářez široký jako brčko do švu naproti zipu.",
+      "Nakresli plíce",
+      "Polož papírový sáček hrdlem doleva. Nakresli na něj červenou pastelkou plíce. Trubička mezi nimi míří k hrdlu. Tudy přijde vzduch.",
+    ]
+  - [
+      "Připrav měch",
+      "Polož sáček se zipem tak, aby zip ležel vlevo. 🧑 Dospělý vystřihne doprostřed švu naproti zipu otvor široký jako brčko. Měch je připravený.",
     ]
   - [
       "Utěsni první spoj",
-      "🧑 Popros o brčko dlouhé 10 cm. Na obou koncích udělej značku 2 cm od kraje. Jeden konec zasuň po značku do zářezu. Pásku přitiskni z obou stran.",
+      "Na brčku dlouhém 10 cm udělej značku 2 cm od každého konce. Zasuň brčko do otvoru až po značku. Přelep spoj páskou shora i zespodu. Drží brčko pevně?",
     ]
   - [
       "Připoj plíce",
-      "Druhý konec zasuň po značku do papírového sáčku. Přimáčkni hrdlo kolem brčka a přelep ho od kraje ke kraji. Mezi sáčky zbude 6 cm brčka.",
+      "Nasuň papírový sáček na druhý konec brčka až po značku. Hrdlo přelep od kraje ke kraji. Sáčky otoč a přelep hrdlo i z druhé strany. Mezi sáčky zbude 6 cm brčka.",
     ]
   - [
       "Naplň měch",
-      "Sáčky nech na stole daleko od obličeje. Vyrovnej plíce. Roztáhni otevřený měch do výšky 4 cm podle pravítka a zapni zip. Nefoukej. Při úniku zastav.",
+      "Polož sáčky na stůl, dál od obličeje. Vyrovnej plíce dlaní a otevři zip. Postav pravítko nulou na stůl. Zvedni vrch měchu za střed na 4 cm a drž ho. Odlož pravítko a přejeď zip prstem od kraje ke kraji.",
     ]
+  - [
+      "Stiskni a změř",
+      "Postav pravítko k plicím. Dívej se zboku a změř jejich nejvyšší místo. 🧑 Dospělý stlačí měch na 2 cm podle pravítka a drží ho. Vrať pravítko k plicím a změř je znovu. Naplocho stlačíš měch bez pomoci. Všechny výšky zapiš do tabulky.",
+    ]
+checks:
+  - [
+      "Měch klesl, ale plíce ne",
+      "Vzduch utíká kolem hrdla. Přelep ho páskou od kraje ke kraji z obou stran. Naplň měch znovu.",
+    ]
+  - ["Zip se při stisku rozevřel", "Vzduch utíká zipem. Naplň měch znovu a přejeď celý zip prstem dvakrát."]

@@ -1,15 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104" stroke-linecap="round" stroke-linejoin="round">
-<path d="M12 4V100" fill="none" stroke="#C1D5DD" stroke-width="3"/>
-<path d="M236 4V100" fill="none" stroke="#C1D5DD" stroke-width="3"/>
-<path d="M30.0 30.0L102.0 30.0L102.0 66.0L30.0 66.0Z" fill="#F0533D" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M51.6 36.0L80.4 36.0L80.4 60.0L51.6 60.0Z" fill="#CFE8F2" stroke="#153449" stroke-width="1.5" stroke-linejoin="round"/>
-<path d="M30 92H102M30 92l8 -5m-8 5l8 5M102 92l-8 -5m8 5l-8 5" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
-<text x="168" y="58" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">6 cm</text>
-<path d="M254.0 30.0L326.0 30.0L326.0 66.0L254.0 66.0Z" fill="#F0533D" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M275.6 36.0L304.4 36.0L304.4 60.0L275.6 60.0Z" fill="#CFE8F2" stroke="#153449" stroke-width="1.5" stroke-linejoin="round"/>
-<path d="M326.0 30.0L398.0 30.0L398.0 66.0L326.0 66.0Z" fill="#2D86D1" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M347.6 36.0L376.4 36.0L376.4 60.0L347.6 60.0Z" fill="#CFE8F2" stroke="#153449" stroke-width="1.5" stroke-linejoin="round"/>
-<path d="M322 28h8v40h-8Z" fill="#FFD23F" stroke="#925932" stroke-width="1.8"/>
-<path d="M254 92H398M254 92l8 -5m-8 5l8 5M398 92l-8 -5m8 5l-8 5" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
-<text x="450" y="58" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">12 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>One car and two cars taped together</title>
+  <path d="M20 54H130M196 54H370" fill="none" stroke="#8A9BA8" stroke-width="3"/>
+  <g data-symbol="supplies/toy-car" transform="translate(75 53)">
+<g transform="translate(-32 -54)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 45V34Q5 30 10 29L16 28L22 17Q23.5 14.5 27 14.5H41Q44 14.5 45.5 17L51 28L55 29Q59 30 59 34V45Q59 47 57 47H7Q5 47 5 45Z" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M5.8 39H58.2V45Q58.2 46.2 57 46.2H7Q5.8 46.2 5.8 45Z" fill="#C5362C"/>
+<path d="M21 27.5L25.5 19.5H32V27.5Z" fill="#D9EEF8" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M36 19.5H41.5L46 27.5H36Z" fill="#D9EEF8" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M10.5 33.5Q12 31.5 16 31.3" fill="none" stroke="#FF9C8C" stroke-width="1.7"/>
+<path d="M36.5 33H40" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<circle cx="18" cy="46.5" r="7.5" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<circle cx="18" cy="46.5" r="3" fill="#E6EEF2"/>
+<circle cx="46" cy="46.5" r="7.5" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<circle cx="46" cy="46.5" r="3" fill="#E6EEF2"/>
+</g>
+</g>
+<!-- end supplies/toy-car -->
+  </g>
+  <g data-role="dimension">
+    <path d="M47.5 74L102.5 74M47.5 68L47.5 80M102.5 68L102.5 80" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="75" y="106" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">6 cm</text>
+  </g>
+  <g data-symbol="supplies/toy-car" transform="translate(253 53)">
+<g transform="translate(-32 -54)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 45V34Q5 30 10 29L16 28L22 17Q23.5 14.5 27 14.5H41Q44 14.5 45.5 17L51 28L55 29Q59 30 59 34V45Q59 47 57 47H7Q5 47 5 45Z" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M5.8 39H58.2V45Q58.2 46.2 57 46.2H7Q5.8 46.2 5.8 45Z" fill="#C5362C"/>
+<path d="M21 27.5L25.5 19.5H32V27.5Z" fill="#D9EEF8" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M36 19.5H41.5L46 27.5H36Z" fill="#D9EEF8" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M10.5 33.5Q12 31.5 16 31.3" fill="none" stroke="#FF9C8C" stroke-width="1.7"/>
+<path d="M36.5 33H40" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<circle cx="18" cy="46.5" r="7.5" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<circle cx="18" cy="46.5" r="3" fill="#E6EEF2"/>
+<circle cx="46" cy="46.5" r="7.5" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<circle cx="46" cy="46.5" r="3" fill="#E6EEF2"/>
+</g>
+</g>
+<!-- end supplies/toy-car -->
+  </g>
+  <g data-symbol="supplies/toy-car" transform="translate(307 53)">
+<g transform="translate(-32 -54)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 45V34Q5 30 10 29L16 28L22 17Q23.5 14.5 27 14.5H41Q44 14.5 45.5 17L51 28L55 29Q59 30 59 34V45Q59 47 57 47H7Q5 47 5 45Z" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M5.8 39H58.2V45Q58.2 46.2 57 46.2H7Q5.8 46.2 5.8 45Z" fill="#C5362C"/>
+<path d="M21 27.5L25.5 19.5H32V27.5Z" fill="#D9EEF8" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M36 19.5H41.5L46 27.5H36Z" fill="#D9EEF8" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M10.5 33.5Q12 31.5 16 31.3" fill="none" stroke="#FF9C8C" stroke-width="1.7"/>
+<path d="M36.5 33H40" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<circle cx="18" cy="46.5" r="7.5" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<circle cx="18" cy="46.5" r="3" fill="#E6EEF2"/>
+<circle cx="46" cy="46.5" r="7.5" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<circle cx="46" cy="46.5" r="3" fill="#E6EEF2"/>
+</g>
+</g>
+<!-- end supplies/toy-car -->
+  </g>
+  <rect x="271" y="30" width="18" height="9" rx="1" fill="#FFD23F" stroke="#8A5A12" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M225.5 74L334.5 74M225.5 68L225.5 80M334.5 68L334.5 80" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="280" y="106" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">12 cm</text>
+  </g>
 </svg>

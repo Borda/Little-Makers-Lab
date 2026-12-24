@@ -1,12 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="250" height="59" viewBox="0 0 250 59">
-  <path d="M48 13L145 52H48Z" fill="#E9B670" stroke="#975920" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M54 19L117 44" fill="none" stroke="#921B47" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M45 3V55H245V3" stroke="#066E69" stroke-width="5" fill="none" stroke-linejoin="round"/>
-  <path d="M145 4V52" stroke="#153449" stroke-dasharray="4,3" stroke-width="2"/>
-  <path d="M36 13V52M32 13H40M32 52H40" fill="none" stroke="#1C62A4" stroke-width="2"/>
-  <text x="0" y="37" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15" fill="#1C62A4">4 cm</text>
-  <path d="M153 52Q164 41 173 45T200 52" fill="#E9B670" stroke="#975920" stroke-width="2"/>
-  <path d="M166 29H194L228 9Q234 6 236 11Q237 14 232 16L197 33Q191 43 176 39Q168 37 166 29Z" fill="#CBD7DF" stroke="#153449" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M169 25H193L190 30H172Z" fill="#CA863D"/>
-  <path d="M69 2C70 6 76 9 76 14A7 7 0 0 1 62 14C62 9 68 6 69 2Z" fill="#49BCF2" stroke="#1C62A4" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 59" stroke-linecap="round" stroke-linejoin="round">
+  <title>Grains caught on the yarn and grains washed to the front</title>
+  <rect x="28" y="4.5" width="194" height="48.5" rx="0" fill="#E3F4F1" stroke="none" stroke-width="0"/>
+  <path d="M28.0 14.2L125.0 53.0L28.0 53.0Z" fill="#F0BE78" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M35.7 28.9l4 -10M45.4 32.8l4 -10M55.1 36.7l4 -10M64.8 40.5l4 -10M74.5 44.4l4 -10M84.2 48.3l4 -10" fill="none" stroke="#A01945" stroke-width="1.2"/>
+  <path d="M33.8 22.3L95.9 47.2" fill="none" stroke="#A01945" stroke-width="3.5"/>
+  <circle cx="42.55" cy="21.84" r="2" fill="#B07031" stroke="#8F4A26" stroke-width="0.8"/>
+  <circle cx="52.25" cy="33.72" r="2" fill="#B07031" stroke="#8F4A26" stroke-width="0.8"/>
+  <circle cx="61.95" cy="29.6" r="2" fill="#B07031" stroke="#8F4A26" stroke-width="0.8"/>
+  <circle cx="70.68" cy="41.092" r="2" fill="#B07031" stroke="#8F4A26" stroke-width="0.8"/>
+  <circle cx="81.35" cy="37.36" r="2" fill="#B07031" stroke="#8F4A26" stroke-width="0.8"/>
+  <path d="M144.39999999999998 53Q158.95 41 173.5 44T207.45 53Z" fill="#F0BE78" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M59.04 8.38L117.2 31.66M113.3 25.84L117.2 31.66L110.4 33.18" fill="none" stroke="#066E69" stroke-width="3"/>
+  <path d="M25.5 4.5V55.5H224.5V4.5" fill="none" stroke="#0B5A55" stroke-width="5"/>
+  <path d="M23.0 4.5H227.0" fill="none" stroke="#2E9C98" stroke-width="1.5"/>
 </svg>

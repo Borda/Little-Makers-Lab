@@ -75,9 +75,11 @@ def assemble() -> None:
     if d["edge_gap"] <= d["thread_length"] or d["base_radius"] >= d["edge_gap"]:
         raise ValueError("Keep the threads and their bases clear of the can")
 
-    clay = material("Ochre clay", (0.65, 0.29, 0.095), (5, 5, 5), 0.052)
-    wood = material("Pale pencil wood", (0.82, 0.59, 0.27), (10, 10, 1.4), 0.016)
+    clay = material("Ochre modelling clay", (0.65, 0.29, 0.095), (5, 5, 5), 0.052)
+    wood = material("Yellow painted wood", (0.9, 0.5, 0.04), (10, 10, 1.4), 0.004)
+    marking = material("Yellow marking tape", (0.95, 0.6, 0.02), (14, 14, 14), 0.002)
     cotton = material("Claret thread", (0.46, 0.005, 0.023), (10, 10, 9), 0.008)
+    lead = material("Dark graphite", (0.03, 0.035, 0.045), (10, 10, 10), 0)
     tape = material("Cream masking tape", (0.91, 0.79, 0.55), (14, 14, 14), 0.005)
     radius = d["pencil_radius"]
     height, length = d["thread_height"], d["thread_length"]
@@ -89,9 +91,12 @@ def assemble() -> None:
         # The pencil is offset behind the thread, keeping both thread centres on the can centreline.
         y = radius + 0.04
         foot = _cylinder("Clay stand", x, y, 0, d["base_radius"], d["base_height"], clay, bevel=0.32)
-        pencil = _cylinder("Blunt pencil", x, y, 0.45, radius, d["pencil_height"] - 0.45, wood, vertices=48)
+        # The point sits in the clay, so only the blunt end shows.
+        pencil = _cylinder("Pencil", x, y, 0.45, radius, d["pencil_height"] - 0.45, wood, vertices=48)
+        _cylinder("Pencil lead", x, y, d["pencil_height"] - 0.2, 0.11, 0.21, lead, bevel=0, vertices=24)
         thread = _cylinder("Thread", x, 0, height - length, 0.04, length, cotton, bevel=0, vertices=24)
-        box("Tape over thread end", (x, -0.035, height - 0.05), (0.42, 0.10, 0.20), tape, 0.017)
+        tail = d["thread_under_tape"]
+        box("Tape over thread end", (x, -0.035, height + tail / 2), (0.9, 0.10, tail + 0.1), tape, 0.017)
         (left, right), (front, back), (bottom, top) = _bounds(thread)
         threads.append((left + right) / 2)
         _check("Thread on can centreline", (front + back) / 2, 0)
@@ -109,6 +114,9 @@ def assemble() -> None:
     card = material("Sunflower corrugated card", (0.91, 0.57, 0.075), (0.4, 2.9, 15), 0.029)
     start = near - d["fan_gap"] - thickness / 2
     fan = box("Cardboard fan", (start, 0, size / 2 + 0.8), (thickness, size, size), card, 0.045)
+    # Two strips of tape on the table show where every stroke starts and stops.
+    for gap in (d["fan_gap"], d["fan_gap"] - d["fan_stroke"]):
+        box("Stroke mark", (near - gap - 0.45, 0, 0.01), (0.9, 8, 0.02), marking, 0.005)
     # Check the same motion and rear observation point with the obstacle hidden and present.
     for with_can in (False, True):
         for part in obstacle:

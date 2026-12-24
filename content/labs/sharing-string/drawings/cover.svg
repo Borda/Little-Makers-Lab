@@ -1,18 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="422" viewBox="0 0 800 422">
-  <rect width="800" height="422" rx="22" fill="#20444f" data-map="hide"/>
-  <path d="M66 98 L726 58 L746 332 L88 367Z" fill="#b9aba1"/>
-  <path d="M66 91 L726 51 L746 325 L88 360Z" fill="#f3ebd4" stroke="#a99c8b" stroke-width="2"/>
-  <g transform="translate(104 124) rotate(-3.3)">
-    <path d="M18 -3 V146" fill="none" stroke="#607283" stroke-width="2" stroke-dasharray="6 6"/>
-    <path d="M18 28 H450" fill="none" stroke="#874519" stroke-linecap="round" stroke-width="13"/>
-    <path d="M18 25 H450" fill="none" stroke="#e9a43c" stroke-linecap="round" stroke-width="8"/>
-    <path d="M18 74 H594" fill="none" stroke="#542549" stroke-linecap="round" stroke-width="13"/>
-    <path d="M18 71 H594" fill="none" stroke="#b65585" stroke-linecap="round" stroke-width="8"/>
-    <path d="M18 25 H450 M18 71 H594" fill="none" stroke="#f8d7b8" stroke-linecap="round" stroke-width="2" stroke-dasharray="1 9"/>
-    <path d="M18 107 H114 V145 H18Z" fill="#97d3e2" stroke="#426681" stroke-width="2"/>
-    <path d="M139 107 H283 V145 H139Z" fill="#9aceab" stroke="#42775c" stroke-width="2"/>
-    <path d="M309 107 H525 V145 H309Z" fill="#f6ce79" stroke="#9e6d2d" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two strings taped at one start line above three paper gauges</title>
+  <rect width="720" height="330" rx="20" fill="#20444F" data-map="hide"/>
+  <rect x="143.19" y="11.7" width="433.62" height="306.6" rx="0" fill="#F6F1E2" stroke="#4A6273" stroke-width="2"/>
+  <path d="M184.79999999999998 45.28000000000003V153.32" fill="none" stroke="#153449" stroke-width="3"/>
+  <g>
+    <path d="M184.79999999999998 70.10000000000002H447.6" fill="none" stroke="#8A5A12" stroke-width="10"/>
+    <path d="M184.79999999999998 70.10000000000002H447.6" fill="none" stroke="#E9A43C" stroke-width="7"/>
   </g>
-  <path d="M485 303 L632 287 L635 292 L488 311 L465 309Z" fill="#b2763c"/>
-  <path d="M485 300 L632 283 L635 289 L485 306 L465 306Z" fill="#d78437" stroke="#8a592d" stroke-width="2"/>
+  <g>
+    <path d="M184.79999999999998 128.5H535.2" fill="none" stroke="#542549" stroke-width="10"/>
+    <path d="M184.79999999999998 128.5H535.2" fill="none" stroke="#B65585" stroke-width="7"/>
+  </g>
+  <rect x="192.32" y="49.1" width="20" height="42" rx="0" fill="#FFE68A" stroke="#8A5A12" stroke-width="1.5"/>
+  <rect x="420.08" y="49.1" width="20" height="42" rx="0" fill="#FFE68A" stroke="#8A5A12" stroke-width="1.5"/>
+  <rect x="192.32" y="107.5" width="20" height="42" rx="0" fill="#FFE68A" stroke="#8A5A12" stroke-width="1.5"/>
+  <rect x="507.68" y="107.5" width="20" height="42" rx="0" fill="#FFE68A" stroke="#8A5A12" stroke-width="1.5"/>
+  <g>
+    <rect x="184.8" y="216.1" width="58.4" height="29.2" rx="0" fill="#7CC9BE" stroke="#0B5A55" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="265.1" y="216.1" width="87.6" height="29.2" rx="0" fill="#8CC3EA" stroke="#1F4E86" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="374.6" y="216.1" width="131.4" height="29.2" rx="0" fill="#F2917F" stroke="#9C2F22" stroke-width="2"/>
+  </g>
 </svg>

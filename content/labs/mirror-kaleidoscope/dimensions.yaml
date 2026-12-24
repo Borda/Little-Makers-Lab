@@ -3,12 +3,14 @@ length: 12
 side: 3
 wall: 0.1
 hole: 0.7
-cap: 0.08
+cap: 0.05
+cap_side: 4
 pouch: 0.25
-piece: 0.35
+# Side of the red triangle and of both yellow squares.
+piece: 0.6
 rotations: [0, 90, 180]
-# Optional toilet-roll kaleidoscope: one prism with a 30°, 60° and 90° corner inside one or two rolls.
-# Strips are listed short, long, widest. Each corner faces the strip in the same position.
+# Second tube from the printed net: one prism with a 30°, 60° and 90° corner inside one or two rolls.
+# Fold strips are listed short, long, widest. Each corner faces the strip in the same position.
 roll_length: 10
 roll_diameters: [4, 5]
 roll_wall: 0.1

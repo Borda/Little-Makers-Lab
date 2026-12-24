@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: rain-streaks
 views:
-  preview: { position: [24, -77, 54], target: [0, 0, 4], scale: 44, size: [1440, 880] }
-  lab: { position: [16, -80, 55], target: [0, 0, 4], scale: 45, size: [1440, 760] }
+  preview: { position: [16, -72, 62], target: [0, 3, 1], scale: 42, size: [1440, 880] }
+  lab: { position: [10, -72, 62], target: [0, 3.6, 1], scale: 42, size: [1440, 700] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: rain-gauge
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 2 cm
+caption: 3 cm
 comparison: drawings/tracks.svg

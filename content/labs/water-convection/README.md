@@ -1,10 +1,10 @@
 # 🧊 Currents in coloured water
 
-Follow the first coloured trail from a melting cube. Compare cold tap, room-temperature and lukewarm water using 150 mL in matching clear cups. Freeze equal amounts of the same dyed water overnight. Move one cube gently onto the surface and observe from the side for 30 seconds before testing the next cup. Keep the remaining cubes frozen until needed. Mixing water in the neighbouring activity measures an end temperature after stirring. This activity makes motion visible before the water mixes.
+Follow the first coloured trail from a melting cube. Compare cold tap, room-temperature and lukewarm water using 150 mL in matching clear cups. Freeze equal amounts of the same dyed water in six wells overnight: three cubes for the test and three spare ones for the challenges. Cup 2 also stands filled in the room overnight, so its water reaches room temperature. Let the poured water settle for one minute, then move one cube gently onto the surface and observe from the side for 30 seconds before testing the next cup. Leave the remaining cubes in the ice tray until needed. Mixing water in the neighbouring activity measures an end temperature after stirring. This activity makes motion visible before the water mixes.
 
 ## 📐 Geometry and trial notes
 
-`make model water-convection` measured 150.00 mL and 5.04 cm of water depth in each cup. The 2.4 cm cube crosses the waterline by 0.19 cm, with 3.17 cm to the rim in the nominal pose. Adjacent cup walls clear by 1.98 cm. Dye trails are illustrative. No simulation, print, prototype or child trial is recorded. Confirm trail visibility and timing with the family's cups and tap water.
+`make model water-convection` measured 150.00 mL and 5.04 cm of water depth in each cup. The 2.4 cm cube crosses the waterline by 0.19 cm, with 3.17 cm to the rim in the nominal pose. Adjacent cup walls clear by 1.98 cm. The opening shows no dye trail, so it does not answer the question. The drawn trails in the fault pictures are illustrative. No simulation, print, prototype or child trial is recorded. Confirm trail visibility and timing with the family's cups and tap water.
 
 ## 📚 Sources and supplies
 
@@ -21,6 +21,7 @@ Follow the first coloured trail from a melting cube. Compare cold tap, room-temp
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Lukewarm and cold mix*. Redraw the illustrations in the shared style. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Coloured water flow* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Currents in coloured water* and update the supporting notes.
 - **v1.2** — Reword the cube and water steps and add checked-science sources.

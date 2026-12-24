@@ -1,22 +1,22 @@
-"""Lay out three culinary herb leaves as references for a simple identification key.
+"""Lay out two question cards and three herb cards as a simple identification key.
 
-Purpose: Show the three reference cards as a child would arrange them on a table.
+Purpose: Show the finished key as a child would arrange it on a table. Yes leads down, no leads to the right.
 Scope: Illustrate one representative rosemary, spearmint and sweet basil leaf per card. The sizes are in
     centimetres and describe these model samples. Real samples may use different sizes.
 Usage: Run make model leaf-key or make render leaf-key from the project root.
-Outputs: Add three paper cards, leaf meshes, ink marks, a table and lighting to the shared studio. Report
+Outputs: Add five paper cards, leaf meshes, pencil marks, a table and lighting to the shared studio. Report
     the length, width, minimum support gap and margin of each leaf in the Blender log.
 Failure: Raise ValueError if a modeled blade exceeds its card or if blade measurements disagree with the configured dimensions.
 Used by: tools/studio.py prepares the lab opening and preview in Blender from this assembly.
 """
 
-from math import isclose, pi, sin
+from math import cos, isclose, pi, sin
 
 import bpy
 from studio import box, dimensions, light, material
 
 
-def _leaf(name, x, height, length, width, green, ink):
+def _leaf(name, x, y, height, length, width, green, ink):
     """Build a gently raised blade with the corresponding edge profile."""
     vertices = []
     faces = []
@@ -38,7 +38,8 @@ def _leaf(name, x, height, length, width, green, ink):
     mesh.from_pydata(vertices, [], faces)
     mesh.update()
     blade = bpy.data.objects.new(name, mesh)
-    blade.location = (x, 0.45, height)
+    blade.location = (x + 0.55, y, height)
+    blade.rotation_euler = (0, 0, -pi / 2)
     bpy.context.collection.objects.link(blade)
     mesh.materials.append(green)
     for face in mesh.polygons:
@@ -69,30 +70,66 @@ def _leaf(name, x, height, length, width, green, ink):
     return blade
 
 
+def _stroke(name, points, height, ink, radius=0.045):
+    """Draw one pencil line on a card."""
+    curve = bpy.data.curves.new(name, "CURVE")
+    curve.dimensions = "3D"
+    curve.bevel_depth = radius
+    curve.materials.append(ink)
+    line = curve.splines.new("POLY")
+    line.points.add(len(points) - 1)
+    for point, (px, py) in zip(line.points, points, strict=True):
+        point.co = (px, py, height, 1)
+    bpy.context.collection.objects.link(bpy.data.objects.new(name, curve))
+
+
+def _question(name, x, y, height, ink, yes, no):
+    """Draw the needle or the teeth with yes at the lower edge and no at the right edge."""
+    if name == "A":
+        sign = [(1.4 * cos(pi * k / 20), 0.7 + 0.25 * sin(pi * k / 20)) for k in range(41)]
+    else:
+        sign = [(-1.6 + 0.55 * k, 0.2 if k % 2 == 0 else 1.2) for k in range(7)]
+    _stroke(f"{name} sign", [(x + px, y + py) for px, py in sign], height, ink)
+    _stroke(f"{name} yes", [(x + px, y + py) for px, py in [(-0.4, -1.6), (0, -2), (0.7, -1.1)]], height, yes, 0.06)
+    for slope in (-1, 1):
+        ends = [(x + 2.4, y - 0.35 * slope), (x + 3.1, y + 0.35 * slope)]
+        _stroke(f"{name} no {slope}", ends, height, no, 0.06)
+
+
 def assemble() -> None:
-    """Place and measure the three reference leaves on separate paper cards."""
+    """Place the five cards of the key and measure the three leaves on them."""
     d = dimensions()
     card_width, card_height, thickness = d["card_width"], d["card_height"], d["card_thickness"]
-    spacing = d["card_spacing"]
-    if spacing <= card_width:
-        raise ValueError("Reference cards cannot overlap")
-    paper = material("Warm paper", (0.88, 0.83, 0.68), (12, 12, 12), 0.006)
-    grain = material("Teal tabletop", (0.045, 0.28, 0.32), (3, 22, 8), 0.023)
-    ink = material("Number ink", (0.06, 0.09, 0.12), (15, 15, 15), 0.003)
+    across, down = d["card_spacing"]
+    if across <= card_width or down <= card_height:
+        raise ValueError("Cards of the key cannot overlap")
+    paper = material("White paper", (0.88, 0.87, 0.82), (12, 12, 12), 0.006)
+    top = material("Pale tabletop", (0.36, 0.5, 0.56), (3, 22, 8), 0.02)
+    ink = material("Pencil line", (0.02, 0.04, 0.07), (15, 15, 15), 0.003)
+    yes = material("Teal pencil", (0.0, 0.16, 0.14), (15, 15, 15), 0.003)
+    no = material("Red pencil", (0.5, 0.03, 0.015), (15, 15, 15), 0.003)
     rib = material("Pale veins", (0.43, 0.66, 0.12), (8, 8, 8), 0.006)
-    box("Table", (0, 0, -0.5), (72, 72, 1), grain, 0)
+    box("Table", (0, 0, -0.5), (72, 72, 1), top, 0)
+    places = {"A": (-1, 0.5), "B": (0, 0.5), "3": (1, 0.5), "1": (-1, -0.5), "2": (0, -0.5)}
+    cards = {}
+    for mark, (column, row) in places.items():
+        x, y = column * across, row * down
+        cards[mark] = box(f"Card {mark}", (x, y, thickness / 2), (card_width, card_height, thickness), paper, 0.008)
+        bpy.ops.object.text_add(location=(x - 2.85, y + 1.25, thickness + 0.01))
+        label = bpy.context.object
+        label.data.body = mark
+        label.data.align_x = "CENTER"
+        label.data.size = 1.1
+        label.data.offset = 0.02
+        label.data.materials.append(ink)
+        if mark in "AB":
+            _question(mark, x, y, thickness + 0.02, ink, yes, no)
     colors = [(0.064, 0.22, 0.096), (0.057, 0.32, 0.11), (0.18, 0.45, 0.028)]
     for index, ((name, (length, width)), color) in enumerate(zip(d["leaves"].items(), colors, strict=True), 1):
-        x = (index - 2) * spacing
-        card = box(f"Reference card {index}", (x, 0, thickness / 2), (card_width, card_height, thickness), paper, 0.008)
-        bpy.ops.object.text_add(location=(x, -2.95, thickness + 0.01))
-        number = bpy.context.object
-        number.data.body = str(index)
-        number.data.align_x = "CENTER"
-        number.data.size = 0.68
-        number.data.materials.append(ink)
+        column, row = places[str(index)]
+        card = cards[str(index)]
         color_mat = material(name, color, (8, 8, 8), 0.025 if index == 2 else 0.008, 0.42)
-        blade = _leaf(name, x, thickness, length, width, color_mat, rib)
+        blade = _leaf(name, column * across, row * down, thickness, length, width, color_mat, rib)
         bpy.context.view_layer.update()
         points = [blade.matrix_world @ vertex.co for vertex in blade.data.vertices]
         card_points = [card.matrix_world @ vertex.co for vertex in card.data.vertices]
@@ -105,7 +142,7 @@ def assemble() -> None:
         )
         support_gap = min(p.z for p in points) - max(q.z for q in card_points)
         if margin <= 0 or not isclose(support_gap, 0.012, abs_tol=0.001):
-            raise ValueError(f"{name} must lie just above its reference card")
+            raise ValueError(f"{name} must lie just above its card")
         if not (
             isclose(blade.dimensions.x, width, abs_tol=0.001) and isclose(blade.dimensions.y, length, abs_tol=0.001)
         ):

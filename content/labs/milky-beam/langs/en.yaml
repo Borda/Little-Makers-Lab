@@ -1,32 +1,69 @@
 title: Beam in milky water
-question: 🔮 Predict – When will the light path be easiest to see from the side?
+question: "🔮 Predict – Which shows the path of light best: 0, 3 or 10 drops of milk?"
 materials:
   - item: 💧 Water
     detail: 200 ml
-  - item: 🥛 Milk
-    detail: 10 drops
+  - item: 🥛 Milk in a mug
+    detail: 2 teaspoons
   - item: 📄 Dark paper
+    detail: about 15 × 10 cm
+  - item: 🟨 Sticky tape
 tools:
-  - item: 🔳 Clear container
-    alternative: straight-sided glass
-  - item: 🔦 Narrow-beam torch
-  - item: 🧴 Dropper and measuring jug
-  - item: 🥄 Teaspoon
+  - item: 🥛 Clear container
+    detail: 8 × 8 cm
+    alternative: glass
+  - item: 🔦 Weak narrow-beam torch
+  - item: 🧴 Dropper
+    alternative: small syringe without a needle
+  - item: 🫗 Jug, 🥄 teaspoon and ✏️ pencil
 steps:
-  - 🧑 In a dim room, prop up dark paper behind the container with 200 ml of water. Keep the table dry.
-  - Guess the path. Shine across the water. Rate the path from the side.
-  - Add 3 drops of milk, then 7 more. Stir each time and look from the same spot. Keep the torch still.
-  - ✅ Record visibility (0 invisible, 1 faint, 2 clear) for each trial.
-rows: [Total drops, My guess, Beam 0–2]
+  - Tape the dark paper to the back of the empty container. 🧑 With an adult, pour in 200 ml of water.
+  - Tape the torch to the table 1 cm from the container. Darken the room, switch on. Never shine in eyes.
+  - Write three guesses. Sit facing the paper. Is the path of light 0 none, 1 faint or 2 clear?
+  - Add 3 drops of milk, stir and take the spoon out. ✅ Score it. Repeat with 7 more drops. Switch off.
+rows: [Total drops, My guess, Path 0–2]
 variants: [0 drops, 3 drops, 10 drops]
-reason: Tiny milk particles send light in all directions, so some reaches your eyes from the side. That is why you see the cone of a lamp's light in fog.
-help: Help with the water. Keep the torch dry and away from eyes. Wipe up spills straight away.
+reason: Tiny bits of milk scatter light in all directions. A little reaches you too, so you see its path from the side. Was your guess right? Find the cone of light under a lamp in fog.
+help: Help with the water, wipe up spills. Keep the torch dry and out of eyes, never use a laser. Clear the floor before lights out.
 challenges:
-  - Show the path of the light.
-  - How many points apart are the mixes?
-  - Guess the score with 20 drops. Check.
-how: 🛠️ Set up the beam
-why: 💡 Follow the scattered light
-test: 🧪 Compare the light path
+  young: Put the spoon in the path of light. How far does the light get now?
+  child: Start with clear water. At which drop do you first see the path?
+  teen: Choose 15 to 30 drops. Guess how sharp the path will be. Check.
+easier: Try just two waters, clear and with 10 drops.
+next: Milk showed the light. How much fog hides a house?
+how: 🛠️ Set up the container and torch
+why: 💡 Understand the path of light
+test: 🧪 Compare the path of light
 improve: 🚀 Try more milk
 gap: Water at the start
+construction:
+  - [
+      Tape on the dark paper,
+      "Stand the empty container on the table. Lean the paper against its back wall so that it stands on the table. Tape it to the container on the left and on the right. Does the paper stay up by itself?",
+    ]
+  - [
+      Pour in the water,
+      "🧑 An adult helps you measure 200 ml of water. Pour it slowly into the container. Did any water drip on the table? Wipe it up.",
+    ]
+  - [
+      Tape down the torch,
+      "Lay the torch on the table, switched off, with its switch on top. The lens points at the side of the container, not at the paper. Leave 1 cm between the lens and the container, about the width of a finger. Tape across the torch to the table. Does it still roll?",
+    ]
+  - [
+      Look from the front,
+      "Write three guesses. Close the curtains, turn off the lamp and switch on the torch. Sit facing the paper with your eyes level with the water. Never look into the torch from the other side. What path of light can you see? Write 0, 1 or 2.",
+    ]
+  - [
+      Drip in the milk,
+      "The torch stays on. Dip the tip of the dropper into the milk. Squeeze the rubber bulb and let go. Hold the dropper above the water and squeeze very slowly. Count out loud: one, two, three. Stop!",
+    ]
+  - [
+      Stir and score,
+      "Stir the water with the spoon and take the spoon out. Look from the same place and score the path. Then add 7 more drops, stir and score again. Switch the torch off at the end.",
+    ]
+checks:
+  - ["You see no path even with milk", "The room is too bright. Turn off the lamp and close the curtains."]
+  - [
+      "All the water is white",
+      "There is too much milk. Pour the water away and start again with clear water. Squeeze the dropper more slowly.",
+    ]

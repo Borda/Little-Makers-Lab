@@ -1,19 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<path d="M6.0 60.0H394.0V150.0H6.0Z" fill="#BFE0D6"/>
-<path d="M32.0 81.7H185.0V118.3H32.0Z" fill="#EAF6FB"/>
-<path d="M166.0 86.4H336.0V113.6H166.0Z" fill="#F4F7F8" stroke="#153449" stroke-width="2.8333333333333335"/>
-<path d="M150.7 83.8H166.0V116.2H150.7Z" fill="0.9" stroke="#153449" stroke-width="2.8333333333333335"/>
-<path d="M32.0 81.7H185.0V118.3H32.0Z" fill="none" stroke="#153449" stroke-width="2.8333333333333335"/>
-<path d="M15.0 96.4H32.0V103.6H15.0Z" fill="#EAF6FB" stroke="#153449" stroke-width="2.8333333333333335"/>
-<path d="M32.0 81.7v14.4M61.7 81.7v9.4M91.3 81.7v14.4M121.0 81.7v9.4M150.7 81.7v14.4" fill="none" stroke="#153449" stroke-width="2.0"/>
-<path d="M180.8 66.0H185.0V134.0H180.8Z" fill="#F4F7F8" stroke="#153449" stroke-width="2.8333333333333335"/>
-<path d="M336.0 79.6H340.2V120.4H336.0Z" fill="#F4F7F8" stroke="#153449" stroke-width="2.8333333333333335"/>
-<path d="M342.8 100.0L380.0 100.0" fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round"/>
-<path d="M392.0 100.0L380.0 106.0L380.0 94.0Z" fill="#1C62A4"/>
-<text x="150.7" y="50.0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">20</text>
-<path d="M150.7 56V83.8" fill="none" stroke="#1C62A4" stroke-width="2" stroke-dasharray="4 4"/>
-<ellipse cx="60" cy="190" rx="18" ry="10" fill="none" stroke="#F0533D" stroke-width="5"/>
-<path d="M110.0 184.0H190.0V196.0H110.0Z" fill="#FFC65A" stroke="#925932" stroke-width="2"/>
-<path d="M220.0 180.0H388.0V191.2H220.0Z" fill="#FFD23F" stroke="#925932" stroke-width="1.5"/>
-<path d="M220.0 180.0v9M228.0 180.0v5M236.0 180.0v5M244.0 180.0v5M252.0 180.0v5M260.0 180.0v9M268.0 180.0v5M276.0 180.0v5M284.0 180.0v5M292.0 180.0v5M300.0 180.0v9M308.0 180.0v5M316.0 180.0v5M324.0 180.0v5M332.0 180.0v5M340.0 180.0v9M348.0 180.0v5M356.0 180.0v5M364.0 180.0v5M372.0 180.0v5M380.0 180.0v9M388.0 180.0v5" fill="none" stroke="#153449" stroke-width="1.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pull the plunger until the edge of the seal nearest the tip meets the 20 line</title>
+  <g transform="translate(14 62)">
+    <rect x="17" y="-18.275" width="155.04" height="36.55" rx="0" fill="#F4F8FA"/>
+    <rect x="153.005" y="-13.6" width="170" height="27.2" rx="0" fill="#E3EBEF"/>
+    <rect x="153.005" y="2.04" width="170" height="11.56" rx="0" fill="#C5D3DB"/>
+    <path d="M153.0 -13.6H323.0M153.0 13.6H323.0" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M153.0 0H323.0" fill="none" stroke="#4A6273" stroke-width="1.82"/>
+    <rect x="137.705" y="-17.755" width="15.3" height="35.51" rx="0" fill="#153449"/>
+    <path d="M25.0 -18.3v8.5M30.9 -18.3v8.5M36.8 -18.3v8.5M42.8 -18.3v8.5M48.7 -18.3v17.0M54.6 -18.3v8.5M60.6 -18.3v8.5M66.5 -18.3v8.5M72.4 -18.3v8.5M78.4 -18.3v17.0M84.3 -18.3v8.5M90.2 -18.3v8.5M96.2 -18.3v8.5M102.1 -18.3v8.5M108.0 -18.3v17.0M114.0 -18.3v8.5M119.9 -18.3v8.5M125.8 -18.3v8.5M131.8 -18.3v8.5M137.7 -18.3v17.0" fill="none" stroke="#153449" stroke-width="1.56"/>
+    <rect x="0" y="-3.57" width="17" height="7.14" rx="0" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M172.0 -18.3H17.0V18.3H172.0" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <rect x="167.79" y="-34" width="4.25" height="68" rx="1" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.6"/>
+    <rect x="323.005" y="-18.7" width="4.25" height="37.4" rx="1" fill="#E3EBEF" stroke="#4A6273" stroke-width="2.6"/>
+  </g>
+  <path d="M289.4 94L337 94M327.9 87.79L337 94L327.9 100.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <circle cx="155.105" cy="52" r="24" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+  <circle cx="155.105" cy="52" r="24" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
+  <path d="M134.1 64L118 122M176.1 64L292 122" fill="none" stroke="#1C62A4" stroke-width="2"/>
+  <rect x="118" y="122" width="174" height="94" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(-69.4098 186)">
+    <rect x="200.61" y="-32.3" width="149.6" height="59.5" rx="0" fill="#F4F8FA"/>
+    <rect x="306.01" y="-23.12" width="44.2" height="50.32" rx="0" fill="#E3EBEF"/>
+    <path d="M306.0 -23.1H350.2" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+    <rect x="275.41" y="-30.8" width="30.6" height="58" rx="0" fill="#153449"/>
+    <path d="M200.6 -32.3H350.2" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M204.2 -32.3v17.0M216.1 -32.3v32.3M227.9 -32.3v17.0M239.8 -32.3v17.0M251.7 -32.3v17.0M263.5 -32.3v17.0M275.4 -32.3v32.3" fill="none" stroke="#153449" stroke-width="2.4"/>
+    <path d="M200.6 -36.3q-4 7.9 0 15.9q4 7.9 0 15.9q-4 7.9 0 15.9q4 7.9 0 15.9" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M350.2 -36.3q-4 7.9 0 15.9q4 7.9 0 15.9q-4 7.9 0 15.9q4 7.9 0 15.9" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M200.6 27.2q9.3 -5 18.7 0q9.3 5 18.7 0q9.3 -5 18.7 0q9.3 5 18.7 0q9.3 -5 18.7 0q9.3 5 18.7 0q9.3 -5 18.7 0q9.3 5 18.7 0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  </g>
+  <text data-role="reading" x="206" y="145" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">20</text>
 </svg>

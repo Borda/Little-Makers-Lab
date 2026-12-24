@@ -2,26 +2,28 @@ title: Věž ze špaget
 question: 🔮 Odhadni – Kolik mincí unese věž, když roztáhneš nožky dál od sebe?
 materials:
   - item: 🍝 12 suchých špaget po 25 cm
+    detail: co nejtenčí
   - item: 🟤 Plastelína pro děti
     detail: 4 kuličky, Ø 2 cm
 tools:
   - item: 📏 Pravítko 30 cm
     alternative: skládací metr
   - item: ✏️ Tužka
-  - item: 🧢 Víčko a ⚪ 20 mincí 1 Kč
+  - item: 🧢 Víčko od lahve a 🪙 20 mincí 1 Kč
 steps:
-  - 📏 Doma na stole dej tři kuličky do trojúhelníku. Středy vždy 10 cm od sebe.
-  - 🧑 Dospělý ti přidrží špagety. Do středu každé kuličky zasuň jednu. Horní konce spoj ve čtvrté kuličce.
-  - Vyber favorita na nejvíc mincí. Zapiš tip. Přitlač na kuličku víčko. Dávej mince, dokud věž nespadne, nebo jich není 20.
-  - 📝 Zapiš mince při pádu, bez pádu 20+. Pro 20 a 30 cm zopakuj se 3 novými špagetami.
+  - Polož 🧢 víčko dnem nahoru a přitlač na něj kuličku. Zapíchni do ní tři špagety jako nožky.
+  - 📏 Na stole dej tři kuličky do trojúhelníku. Středy jsou 10 cm od sebe.
+  - 🧑 Dospělý věž otočí a přidrží. Zasuň každou nožku do jedné kuličky.
+  - Zapiš tip. Obličej stranou! Dávej po jedné 🪙 minci, dokud věž nespadne, špageta nepraskne, nebo jich není 20 (zapiš 20+). Zkus 20 a 30 cm s novými špagetami.
 rows: [Rozestup, Tip (mince), Mince při pádu]
-variants: [10 cm, 20 cm, 30 cm]
-reason: Mince tlačí na tři špagety. Čím šikměji stojí, tím víc je ohýbají a tlačí nožky do stran. Stejně se v rozkroku podlamují nohy.
-help: Špagety držte dál od očí, při pádu stranou. Nelámejte je, úlomky ukliďte. Špagety a mince nejezte.
+variants: [10 cm, 20 cm, 30 cm]
+reason: Mince tlačí na tři špagety. Čím šikměji stojí, tím víc se ohýbají a rozjíždějí. Vyšel ti tip? Najdi štafle, nelez na ně. Co drží jejich nohy u sebe?
+help: Pomozte věž otočit. Špagety držte dál od očí. Nelámejte je a úlomky ukliďte sami. Špagety, plastelínu ani mince nejezte.
 challenges:
-  - Ukaž favorita na nejvíc mincí.
-  - O kolik mincí se lišily dva pády?
-  - Tipni počet při 15 cm. Vezmi nové špagety. Počítej nejvýš do 20.
+  child: Porovnej věž 10 cm a 30 cm. O kolik mincí se liší?
+  teen: Tipni počet při 15 cm. Ověř ho s novými špagetami, nejvýš do 20.
+easier: Mladší pomocník vyválí čtyři kuličky a počítá mince nahlas.
+next: Nožky držely věž. Udrží provázky tenký stožár?
 how: 🛠️ Postav věž
 why: 💡 Pochop, co věž unese
 test: 🧪 Vyzkoušej tři rozestupy
@@ -30,18 +32,29 @@ gap: Rozestup nožek
 
 construction:
   - [
-      "Připrav špagety a nožky",
-      "Připrav tři celé suché špagety po 25 cm. Vyválej čtyři kuličky z plastelíny, každou o průměru 2 cm. Třem lehce zplošti spodek, aby se nekutálely.",
+      "Připrav díly",
+      "Připrav tři celé suché špagety po 25 cm a 🧢 víčko. Vyválej čtyři kuličky z plastelíny, každou o průměru 2 cm. Jsou stejně velké?",
     ]
   - [
-      "Rozmísti tři nožky",
-      "Na rovném stole rozlož tři zploštělé kuličky do trojúhelníku. Pravítkem ověř, že každé dva středy jsou 10 cm od sebe. Čtvrtou kuličku nech stranou.",
+      "Přilep kuličku na víčko",
+      "Otoč víčko dnem nahoru a polož ho na stůl. Přitlač doprostřed jednu kuličku. Zvedni víčko. Drží na něm kulička?",
     ]
   - [
-      "Zasuň špagety do nožek",
-      "🧑 Dospělý ti přidrží špagety dál od očí. Zasuň jednu do středu každé nožky, jen do plastelíny. Volné konce nakloň nad střed trojúhelníku.",
+      "Zapíchni tři nožky",
+      "Špagety drž dál od očí. Zapíchni první 1 cm hluboko do kuličky a trochu ji nakloň ven. Druhou a třetí přidej kolem dokola. Vypadá to jako trojnožka vzhůru nohama?",
     ]
   - [
-      "Spoj volné konce",
-      "🧑 S dospělým zasuň tři volné konce do čtvrté kuličky. Konce schovej uvnitř těsně vedle sebe. Přitlač na ni víčko otvorem nahoru. Ověř, že všechny nožky zůstaly na svých místech.",
+      "Rozmísti tři kuličky",
+      "Na rovném stole polož zbylé tři kuličky do trojúhelníku. 📏 Mezi každými dvěma středy naměř 10 cm. Kuličky lehce přitlač ke stolu, aby se nekutálely.",
     ]
+  - [
+      "Postav věž na nožky",
+      "🧑 Dospělý otočí věž víčkem nahoru a drží ji za kuličku u víčka. Zasuň každou nožku 1 cm hluboko do jedné kuličky na stole. Pro širší věž nožky víc rozevři.",
+    ]
+  - [
+      "Pusť věž a přidávej mince",
+      "Znovu změř rozestupy. Pusť věž a napočítej do pěti. Stojí? Obličej dej stranou a polož do víčka první 🪙 minci. Pokračuj po jedné. Skonči při pádu, prasknutí nebo u 20. Před další věží kuličky znovu vyválej. 💡 Unesou všechny věže 20 mincí? Zkus tenčí špagety.",
+    ]
+checks:
+  - [Věž stojí nakřivo, "Zasuň všechny nožky stejně hluboko a znovu změř rozestupy."]
+  - [Nožka vyjela z kuličky, "Zasuň ji znovu 1 cm hluboko. Plastelínu kolem ní stiskni."]

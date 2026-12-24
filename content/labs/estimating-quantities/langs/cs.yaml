@@ -1,26 +1,27 @@
 title: Víčka v kelímku
-question: 🔮 Odhadni – Kolik víček je uvnitř? Vyjdou ti dvě celé desítky?
+question: 🔮 Odhadni – Kolik víček je v kelímku? Zkus to jen od oka.
 materials:
   - item: 🧢 24 čistých víček od lahví
     detail: stejné velikosti
 tools:
   - item: 🥛 1 průhledný plastový kelímek
-    detail: na všech 24 víček
+    detail: půllitrový, na všech 24 víček
   - item: ✏️ 1 tužka
 steps:
-  - 🧑 U stolu zavři oči. Popros dospělého, ať dá do kelímku víčka a zbytek schová.
-  - Jsi obchodník. Z boku odhadni, kolik víček máš. Zapiš tip bez počítání.
-  - Vyndávej po jednom. Každou desítku slož do dvou řad po pěti. Zbytek dej bokem.
-  - ✅ Spočítej desítky, přičti zbytek a zapiš počet. Zkus ještě dvě kola ze stejného místa.
+  - 🧑 U stolu zavři oči a počkej, až dospělý dá do kelímku víčka a zbytek schová.
+  - Otevři oči. Dívej se na kelímek z boku a nepočítej. Zapiš do tabulky, kolik víček v něm podle tebe je.
+  - Vyndávej víčka po jednom. Každou desítku slož do dvou řad po pěti. Zbytek dej bokem.
+  - ✅ Spočítej desítky, přičti zbytek a zapiš počet. Vrať všechna víčka dospělému. Zahraj ještě dvě kola ze stejného místa.
 rows: [Kolo, Můj tip, Počet víček]
 variants: ["1.", "2.", "3."]
-reason: Za jedním víčkem se může skrývat druhé. V řadách vidíš všechna. Kdy byl tvůj tip nejblíž?
-help: Pokaždé dejte do kelímku jiný počet víček od 10 do 24. Víčka držte mimo dosah dětí do 3 let. Když se víčko ztratí, hru přerušte.
+reason: Přední víčka zakrývají zadní, takže z boku vidíš třeba jen 8 ze 13. V řadách se žádné neschová. Byl tvůj tip menší, nebo větší? Stejně se schovají jablka v bedně.
+help: Pokaždé dejte do kelímku jiný počet víček od 10 do 24. Víčka držte mimo dosah dětí do 3 let. Když se víčko ztratí, přerušte hru a najděte ho. Po hře jich spočítejte 24.
 challenges:
-  - Ohlas zásoby mimo celé desítky.
-  - O kolik se tvůj tip v každém kole lišil od výsledku?
-  - Tipni úbytek řad po pěti. Odeber 10 víček. Porovnej řady i zbytky.
-how: 🛠️ Postav desítky z víček
+  child: O kolik se tvůj tip v každém kole lišil od počtu? Ve kterém kole nejméně?
+  teen: "Změň jednu věc: dívej se shora. Zahraj tři kola a piš vedle tabulky. O kolik se tipy liší teď?"
+easier: Začni s 5 až 10 víčky. Kolik celých řad po pěti složíš?
+next: Počet už odhadneš. Uhodneš i barvu, kterou vytáhneš?
+how: 🛠️ Slož desítky
 test: 🧪 Vyzkoušej tři odhady
 why: 💡 Pochop svůj odhad
 improve: 🚀 Vylepši svůj odhad

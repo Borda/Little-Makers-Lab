@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: sharing-string
 views:
-  preview: { position: [-3, -18, 30], target: [0, 0, 0], scale: 31, size: [1440, 880] }
-  lab: { position: [-3, -18, 30], target: [0, 0, 0], scale: 31, size: [1440, 760] }
-minutes: 20
+  preview: { position: [0, -12, 34], target: [0, 0, 0], scale: 40, size: [1440, 880] }
+  lab: { position: [0, -12, 34], target: [0, 0, 0], scale: 46, size: [1440, 660] }
+minutes: 25
 age: 7–12
+next: prime-sieve
 difficulty: easy
 verification: geometry
 layout: card

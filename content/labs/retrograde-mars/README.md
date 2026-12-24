@@ -1,15 +1,17 @@
 # 🪐 Retrograde motion of Mars
 
-At an indoor table, keep the same two circles and star line throughout. Move Earth two clock hours and Mars one per step, in the same direction. Extend each Earth-to-Mars line until it reaches the star line. Compare the direction of change before, during and after Earth overtakes Mars.
+At an indoor table, the child colours five pairs of planet positions on the printed template and draws a line from Earth through Mars to the star line for each pair. Earth moves two clock hours and Mars one per step, in the same direction. The numbered crossings stay on the paper, so the child can compare the direction of the shift before, during and after Earth overtakes Mars.
 
 ## 🔬 Sources and design
 
-- The faster inner planet changes the apparent direction of Mars against the stars when it overtakes the outer planet. This paper model uses coplanar circles and a nearby straight screen to compare directions. It does not predict actual dates, angular speeds or the loop's shape. [NASA Astronomy Picture of the Day](https://science.nasa.gov/image-article/apod-2025-may-30-mars-in-the-loop/)
-- Work on a clear table. Adult help with a drawing compass keeps its point on the paper. If it slips, stop and trace bowls of the given sizes instead. Reuse scraps for the markers. Estimated additional cost CZK 2–10. Borrow the compass or bowls and ruler. No purchases recorded.
+- The faster inner planet changes the apparent direction of Mars against the stars when it overtakes the outer planet. This paper model uses coplanar circles and a nearby straight screen to compare directions. It does not predict actual dates, angular speeds or the loop's shape. The sources are listed under Checked science.
+- The printed template is the main route and needs no compass. Without a printer, the child draws the same sheet on portrait A4 and an adult helps with the compass. If the compass slips, stop and set its point again on a flat pad of paper. Close it after drawing. Estimated additional cost CZK 2–10.
+- The table compares points 2 and 4 because the two rings of pair 3 are only 1 cm apart, so a small slip of the ruler moves point 3 by several millimetres. A fault box shows this slip.
+- For ages 10–12, both planets stand on 11, 12 and 1. Without overtaking, the points keep one direction. The ruler then also passes through the Sun, which helps to aim it.
 
 ## 📐 Geometry
 
-The model checked orbit radii of 5 and 6 cm, a star line 14 cm from the centre, and five crossings at −6.93, +1.34, 0, −1.34 and +6.93 cm from the star-line midpoint. The calculated comparison goes right, left, then right. Physical build, print and child trials are pending.
+The model checked orbit radii of 5 and 6 cm on portrait A4, a star line 14 cm above the centre, and five crossings at −6.93, +1.34, 0, −1.34 and +6.93 cm from the star-line midpoint. The calculated comparison goes right, left, then right. With both planets at the same speed, the crossings fall at −8.08, 0 and +8.08 cm, inside the 16.8 cm star line. The longest sightline fits a 20 cm ruler. Physical build, print and child trials are pending.
 
 ## 🔬 Checked science
 
@@ -19,6 +21,7 @@ The model checked orbit radii of 5 and 6 cm, a star line 14 cm from the centre, 
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Mars rover*. Set the suggested age to 7–12 instead of 8–12. Set the time to 30 minutes instead of 35. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Planet tracks and star line* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Retrograde motion of Mars* and revise the construction steps.
 - **v1.2** — Add step-by-step orbit construction and raise the difficulty to advanced.

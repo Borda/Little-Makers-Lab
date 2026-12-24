@@ -41,7 +41,7 @@ def _mark_trace(outline: list[tuple[float, float]], surface: float, ink: bpy.typ
     """Draw a closed pencil line that shares the measured polygon vertices."""
     curve = bpy.data.curves.new("Closed hand tracing", "CURVE")
     curve.dimensions = "3D"
-    curve.bevel_depth = 0.045
+    curve.bevel_depth = 0.075
     curve.bevel_resolution = 2
     spline = curve.splines.new("POLY")
     spline.points.add(len(outline) - 1)
@@ -66,11 +66,11 @@ def assemble() -> None:
     if any(abs(x) >= grid_width / 2 or abs(y) >= grid_length / 2 for x, y in outline):
         raise ValueError("The complete tracing must fit inside the grid")
 
-    paper = material("Warm paper", (0.9, 0.85, 0.71), (38, 38, 38), 0.002)
+    paper = material("Warm paper", (0.95, 0.92, 0.82), (38, 38, 38), 0.002)
     grid = material("Blue pencil grid", (0.21, 0.34, 0.32), (40, 40, 40), 0.001)
     ink = material("Graphite outline", (0.025, 0.065, 0.072), (40, 40, 40), 0.001)
-    shade = material("Sage colour pencil", (0.38, 0.59, 0.32), (48, 48, 48), 0.002)
-    table = material("Dark teal worktop", (0.04, 0.19, 0.2), (1.3, 14, 14), 0.012)
+    shade = material("Sage colour pencil", (0.3, 0.62, 0.24), (48, 48, 48), 0.002)
+    table = material("Pale blue worktop", (0.13, 0.36, 0.42), (1.3, 14, 14), 0.012)
     box("Worktop", (0, 0, -1), (100, 100, 2), table, 0)
     box("Grid paper", (0, 0, thickness / 2), (width, length, thickness), paper, 0.005)
 
@@ -93,10 +93,10 @@ def assemble() -> None:
                 )
     for column in range(columns + 1):
         x = (column - columns / 2) * cell
-        box("Grid column", (x, 0, thickness + 0.007), (0.018, grid_length, 0.004), grid, 0)
+        box("Grid column", (x, 0, thickness + 0.007), (0.035, grid_length, 0.004), grid, 0)
     for row in range(rows + 1):
         y = (row - rows / 2) * cell
-        box("Grid row", (0, y, thickness + 0.007), (grid_width, 0.018, 0.004), grid, 0)
+        box("Grid row", (0, y, thickness + 0.007), (grid_width, 0.035, 0.004), grid, 0)
     _mark_trace(outline, thickness, ink)
     total = _area(outline)
     lower = sum(isclose(value, cell**2, abs_tol=1e-8) for value in coverage)
@@ -106,23 +106,21 @@ def assemble() -> None:
     print(f"Hand trace: {lower} whole squares; {upper - lower} partial squares; {upper} touched; {total:.2f} cm²")
 
     ruler = material("Beech ruler", (0.76, 0.49, 0.17), (8, 0.6, 8), 0.007)
-    box("20 cm ruler", (9, 0, thickness + 0.13), (2, 20, 0.26), ruler, 0.075)
+    box("20 cm ruler", (13, 0, 0.13), (2, 20, 0.26), ruler, 0.075)
     for mark in range(1, 20):
-        box("Centimetre mark", (8.35, mark - 10, thickness + 0.262), (0.6, 0.034, 0.005), ink, 0)
+        box("Centimetre mark", (12.35, mark - 10, 0.262), (0.6, 0.034, 0.005), ink, 0)
 
     lacquer = material("Ochre pencil lacquer", (0.95, 0.37, 0.044), (30, 30, 30), 0.005)
-    bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=0.36, depth=14, location=(-8.8, 0, thickness + 0.36))
+    bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=0.36, depth=14, location=(-13, 0, 0.36))
     pencil = bpy.context.object
     pencil.name = "Hexagonal pencil"
     pencil.rotation_euler.x = pi / 2
     pencil.data.materials.append(lacquer)
-    bpy.ops.mesh.primitive_cone_add(
-        vertices=6, radius1=0.36, radius2=0.055, depth=1.6, location=(-8.8, -7.8, thickness + 0.36)
-    )
+    bpy.ops.mesh.primitive_cone_add(vertices=6, radius1=0.36, radius2=0.055, depth=1.6, location=(-13, -7.8, 0.36))
     tip = bpy.context.object
     tip.name = "Sharpened pencil wood"
     tip.rotation_euler.x = pi / 2
     tip.data.materials.append(ruler)
-    box("Graphite tip", (-8.8, -8.67, thickness + 0.36), (0.1, 0.16, 0.1), ink, 0.03)
-    light((-13, -12, 31), (0, 0, 0), 7500, 16)
-    light((13, 9, 25), (0, 0, 0), 3400, 15)
+    box("Graphite tip", (-13, -8.67, 0.36), (0.1, 0.16, 0.1), ink, 0.03)
+    light((-13, -12, 31), (0, 0, 0), 11000, 16)
+    light((13, 9, 25), (0, 0, 0), 5000, 15)

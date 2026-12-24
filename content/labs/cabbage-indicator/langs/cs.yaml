@@ -1,38 +1,72 @@
 title: Zelný indikátor
-question: 🔮 Odhadni – Změní citron a soda barvu výluhu i papíru?
+question: 🔮 Odhadni – Co udělá s fialovou vodou ze zelí lžička vody, citronu a sody?
 materials:
   - item: 🪴 Červené zelí (2 listy), 🛍️ zip sáček
-  - item: 🍋 Citronová šťáva a jedlá soda
-  - item: 💧 Voda a 🧾 3 proužky kávového filtru
+  - item: 🍋 Citronová šťáva, 🥄 lžička jedlé sody
+  - item: 🧾 Kávový filtr, 🍡 3 vatové tyčinky, 💧 voda
 tools:
-  - item: 🥛 6 malých čirých plastových kelímků
-  - item: 🥣 Odměrka, 🥄 lžička 5 ml a 🍽️ bílý talíř
-  - item: 🥽 Ochranné brýle
+  - item: 🥽 Ochranné brýle, ✂️ nůžky, 📏 pravítko
+  - item: 🥛 6 malých čirých kelímků, 🖊️ lihový fix
+  - item: 🫗 Odměrka, 🥛 sklenice, 🥄 lžička, 🥏 talíř
 steps:
-  - 🥽 Nasaď brýle. Natrhej zelí do sáčku se 100 ml vody. 🧑 S dospělým ho mačkej 2 min. Výluh rozděl do 3 kelímků po 3 lžičkách.
-  - "Proužky namoč ve zbytku výluhu a polož na talíř. ⏳ Nech je schnout 30 min. Mezitím připrav do řady 3 kelímky: vodu, citronovou šťávu a ¼ lžičky sody ve 4 lžičkách vody."
-  - Kelímky s výluhem postav do řady. Přidej lžičku vody, citronu a sody v tomto pořadí. Lžičku vždy opláchni. ✅ Zapiš barvy.
-  - Kápni vzorky v pořadí na suché proužky. Lžičku oplachuj. Zapiš barvy. Vyber jednu jako kód.
-rows: [Vzorek, Výluh, Papír]
-variants: [Voda, Citron, Jedlá soda]
-reason: Barvivo ze zelí mění barvu podle kyselosti. V citronu zčervená, v sodě zmodrá. Proto se červené zelí vaří s octem.
-help: U stolu pomozte s vodou. Brýle nechte nasazené. Vzorky neochutnávejte. Při rozlití zastavte.
+  - 🥽 Nasaď si brýle. Kelímky a proužky filtru označ tečkami. Natrhej zelí do sáčku, přilij 100 ml vody. Mačkej 2 min.
+  - Proužky namoč ve fialové vodě a polož na talíř. ⏳ Nech je 30 min schnout.
+  - "Do 3 kelímků dej po 3 lžičkách fialové vody. Do dalších 3 dej po 4 lžičkách: 1 tečka voda, 2 citron, 3 voda a ¼ lžičky sody."
+  - Přidej lžičku vzorku k fialové vodě se stejnými tečkami. Lžičku opláchni. Na suché proužky ťukni mokrou tyčinkou. ✅ Zapiš barvy. Neochutnávej!
+rows: [Vzorek, Kelímek, Proužek]
+variants: [1 tečka voda, 2 tečky citron, 3 tečky soda]
+reason: Kyselý citron mění barvivo ze zelí dočervena, jedlá soda domodra až dozelena. Vyšel ti tip? Jakou barvu má červené zelí u oběda? Je kyselé?
+help: Buďte u stolu, dítě pracuje samo. Brýle nechte nasazené, nic neochutnávejte. Louži hned utřete.
 challenges:
-  - Zkus neviditelný dopis na další straně.
-  - Kolik vzorků dalo podobné barvy?
-  - 🧑 V kroku 4 kape dospělý tajně. Kolik proužků přiřadíš k výluhům?
-how: 🛠️ Připrav zelný výluh
+  child: Ťukni na volný kousek proužku jablečnou šťávou. Které barvě se podobá?
+  teen: Kolik kapek citronu změní barvu v kelímku s 1 tečkou? Tipni a kapej po jedné ze lžičky.
+easier: Zkus jen kelímky, bez proužků. Mladší dítě natrhá zelí.
+next: Soda změnila barvu. Co udělá s kyselým octem?
+how: 🛠️ Připrav fialovou vodu
 why: 💡 Pochop změnu barvy
 test: 🧪 Porovnej barvy
 improve: 🚀 Vylepši porovnání
-gap: Zelný výluh na kelímek
+gap: Fialová voda na kelímek
+construction:
+  - [
+      "Označ kelímky a proužky",
+      "Nasaď si 🥽 brýle. Vystřihni z filtru 3 proužky 3 × 6 cm. U kraje je označ fixem: jedna, dvě a tři tečky. Stejně označ 3 kelímky a pak další 3. Má každý proužek dva kelímky se stejnými tečkami?",
+    ]
+  - [
+      "Natrhej zelí a přilij vodu",
+      "Vlož sáček do sklenice a okraj přehni přes sklo. Natrhej do něj 2 listy zelí na malé kousky. Odměř 100 ml vlažné vody a nalij ji na zelí.",
+    ]
+  - [
+      "Mačkej sáček",
+      "Vyndej sáček, vytlač vzduch a pevně ho zavři. Polož ho na stůl. ⏳ Mačkej zelí 2 min. Je voda tmavě fialová? Když ne, mačkej dál.",
+    ]
+  - [
+      "Obarvi proužky",
+      "Vrať sáček do sklenice a otevři ho. Drž proužek za konec s tečkami a ponoř ho. Nech ho okapat a polož na talíř. ⏳ Za 30 min zkus, jestli jsou proužky suché. Když ne, počkej déle.",
+    ]
+  - [
+      "Rozděl fialovou vodu",
+      "Mezitím naber fialovou vodu ze sáčku lžičkou na 5 ml. Do 3 kelímků s jednou, dvěma a třemi tečkami dej po 3 lžičkách. Zbytek si nech. Je ve všech stejně vody?",
+    ]
+  - [
+      "Připrav tři vzorky",
+      "Do dalších 3 kelímků dej po 4 lžičkách: 1 tečka voda, 2 tečky citronová šťáva, 3 tečky voda. K té přidej ¼ lžičky jedlé sody a míchej, až prášek zmizí. Lžičku vždy opláchni.",
+    ]
+  - [
+      "Porovnej kelímky",
+      "Naber lžičku vzorku s jednou tečkou. Vlij ji do fialové vody s jednou tečkou. Lžičku opláchni a pokračuj dvěma a třemi tečkami. ✅ Zapiš tři barvy. Nic neochutnávej!",
+    ]
+  - [
+      "Porovnej proužky",
+      "Namoč vatovou tyčinku ve vzorku s jednou tečkou a ťukni na suchý proužek s jednou tečkou. Pro každý další vzorek vezmi novou tyčinku. ✅ Zapiš barvy hned. Jsou stejné jako v kelímcích?",
+    ]
 extension_title: Neviditelný dopis
-extension_question: 🔮 Odhadni – Jak po přetření výluhem rozeznáš stopy po citronu a po vodě?
+extension_question: 🔮 Odhadni – Jak po přetření fialovou vodou poznáš stopu citronu a stopu vody?
 extension_supplies: Asi 20 min navíc · 2 listy bílého papíru A5, tužka, 2 vatové tyčinky, čistý plochý štětec, omyvatelný tác a čistý kelímek.
-extension_skill: 🥽 Nech si brýle. 🧑 Dospělý pomůže s tekutinami. Nic neochutnávej. Při rozlití zastav.
-extension_step1: Do čistého kelímku odměř lžičku výluhu přímo ze sáčku. Pokud výluh došel, připrav nový podle první strany. Na tác polož papír. Jen tužkou nakresli kapku vlevo a plátek citronu vpravo.
-extension_step2: Namoč jednu tyčinku do čisté vody. Pod kapkou udělej krátkou čáru. Druhou tyčinkou udělej stejnou čáru citronovou šťávou ve stejné výšce. ⏳ Počkej, až obě čáry na vzduchu oschnou.
-extension_step3: Namoč čistý štětec do odloženého výluhu. Otři ho o okraj kelímku, aby nekapal. Jedním tahem přetři obě čáry bez zahřívání.
-extension_test: ✅ Hned se podívej shora. U které čáry vidíš jinou barvu než v okolí? Porovnej výsledek se svým tipem.
-extension_reason: Na místě, kde zaschl citron, je výluh kyselejší. Barvivo tam proto mění barvu k růžové nebo červené, stejně jako v kelímku s citronem.
-extension_prompt: Zapiš barvu obou míst. Na nový papír napiš citronem krátkou zprávu. Po zaschnutí ji odhal nebo ji předej k odhalení.
+extension_skill: Napíšeš zprávu, kterou odhalí jen zelí. 🥽 Nech si brýle. Nic neochutnávej. Při rozlití zastav a utři stůl.
+extension_step1: Do čistého kelímku dej lžičku fialové vody ze sáčku. Když došla, připrav novou podle první strany. Na tác polož papír. Tužkou nakresli kapku vlevo a kolečko citronu vpravo.
+extension_step2: Namoč jednu tyčinku do čisté vody. Pod kapkou udělej krátkou čáru. Druhou tyčinkou udělej stejnou čáru citronovou šťávou pod citronem. ⏳ Počkej, až obě čáry uschnou.
+extension_step3: Namoč čistý štětec do fialové vody. Otři ho o okraj kelímku, aby nekapal. Jedním tahem přetři místo, kde byly obě čáry.
+extension_test: ✅ Hned se podívej shora. Která čára má jinou barvu než papír okolo? Porovnej výsledek se svým tipem.
+extension_reason: Na místě, kde uschl citron, je fialová voda kyselejší. Barvivo tam proto mění barvu k růžové nebo červené, stejně jako v kelímku s citronem.
+extension_prompt: Zapiš barvu obou míst. Na druhý papír napiš citronem krátkou zprávu. Až uschne, odhal ji nebo ji dej někomu k odhalení.

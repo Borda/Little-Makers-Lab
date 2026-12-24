@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: raft-rudder
 views:
-  preview: { position: [-14, -25, 21], target: [0, 3.8, 5], lens: 50, size: [1440, 880] }
-  lab: { position: [-14, -25, 21], target: [0, 3.8, 5], lens: 50, size: [1440, 760] }
+  preview: { position: [-14, -25, 21], target: [-0.8, 1.6, 4.2], lens: 44, size: [1440, 880] }
+  lab: { position: [-14, -25, 21], target: [-0.8, 1.6, 4.2], lens: 44, size: [1440, 760] }
 minutes: 35
 age: 7–12
+next: sail-car
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 3 × 2 cm
 comparison: drawings/settings.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

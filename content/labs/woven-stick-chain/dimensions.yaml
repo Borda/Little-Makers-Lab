@@ -5,4 +5,9 @@ stick_length: 2.45
 stick_width: 0.23
 stick_pitch: 0.96
 stick_angle: 41
-released_counts: [0, 2, 6]
+# Numbers of the released sticks, counted from the left, on each card.
+released_sticks:
+  A: [1, 2]
+  B: [1, 2, 3, 4, 5, 6]
+  C: []
+  D: [3, 4]

@@ -1,11 +1,12 @@
-# Centimetres. Card centres and the available length of yarn.
+# Centimetres. Card centres, the length of each piece of string and the side of a paper arrow.
 card: [5, 5, 0.045]
-string_length: 60
+string_length: 8
+arrow_side: 2
 positions:
-  grass: [-11.5, 0]
-  grasshopper: [0, 4]
-  mouse: [0, -4]
-  owl: [11.5, 0]
+  grass: [-10.5, 0]
+  grasshopper: [0, 5.5]
+  mouse: [0, -5.5]
+  owl: [10.5, 0]
 links:
   - [grass, grasshopper]
   - [grass, mouse]

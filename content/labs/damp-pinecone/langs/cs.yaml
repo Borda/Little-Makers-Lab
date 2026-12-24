@@ -1,29 +1,31 @@
 title: Šiška ve vlhku
-question: 🔮 Odhadni – Co udělá voda s mezerami mezi šupinami šišky?
+question: 🔮 Odhadni – Co se stane s mezerami mezi šupinami, když šišku ponoříš?
 materials:
   - item: 🌳 2 podobné otevřené borové šišky
-    detail: 4–6 cm, z jednoho stromu
+    detail: suché, 4–6 cm
   - item: 💧 Voda pokojové teploty
   - item: 🧶 2 kousky barevné vlny
-    detail: asi 30 cm
+    detail: po 30 cm
 tools:
   - item: 🥣 2 stejné plastové misky
+    detail: hluboké asi 5 cm
   - item: 🥏 Malý těžký podšálek
     detail: vejde se do misky
-  - item: 🕒 Minutka
+  - item: 🕒 Minutka, ✏️ tužka, ✂️ nůžky
 steps:
-  - Dej každou šišku do misky. Kolem středu volně uvaž vlnu. Jako hlídač šupin vyber těsně nad vlnou 3 mezery na každé. Zapiš počty k 0 min.
-  - 🧑 Ponoř jednu šišku do vody. Plave? Přidrž ji podšálkem. Druhou nech nasucho.
-  - ⏳ Po 15 min vyndej mokrou šišku. U obou zapiš, kolik z těch 3 mezer je otevřených. Mokrou zase ponoř.
-  - ✅ Po 30 min od ponoření znovu zapiš počty. Vylij vodu a ověř tip.
+  - Kolem středu každé šišky zastrč vlnu mezi šupiny a zavaž ji. Polož šišky do misek.
+  - Za vlnou ke špičce vyber na každé 3 mezery, kam se vejde nehet. K 0 min zapiš 3, k 15 a 30 min tip s „?“.
+  - 🧑 S dospělým nalij do jedné misky vodu 1 cm pod okraj. Zatiž šišku podšálkem, ať je celá pod vodou. ⏳ Zapni 15 min.
+  - ✅ Polož mokrou šišku na podšálek. U obou zapiš, do kolika z 3 mezer se vejde nehet. Mokrou znovu ponoř, zatiž na 15 min a počítej.
 rows: [Čas, Ve vodě, Nasucho]
 variants: [0 min, 15 min, 30 min]
-reason: Šupina nasákne vodu. Jedna vrstva nabobtná víc než druhá, proto se šupina ohne a mezera se zavře. Spadlé suché šišky se ve vlhku zavírají stejně.
-help: Pomozte s vodou a podšálkem. Při rozlití přerušte pokus a utřete vodu.
+reason: Vnější vrstva šupiny nasaje vodu a natáhne se víc než vnitřní, proto se šupina ohne a mezera se zavírá. Vyšel ti tip? Spadlé šišky zavírá i vlhký vzduch.
+help: Nastříhejte předem vlnu. Buďte u vody. Při rozlití přerušte pokus a utřete ji.
 challenges:
-  - Najdi svou mezeru podle vlny.
-  - Kolik mezer zmizelo po 15 min?
-  - Tipni otevřené mezery po dni schnutí. Spočítej tytéž mezery.
+  child: O kolik otevřených mezer se obě šišky liší po 30 min?
+  teen: Nech mokrou šišku den schnout. Kolik z 3 mezer bude otevřených? Tipni a ověř.
+easier: Hlídej jen jednu mezeru u vlny. Vejde se do ní nehet?
+next: Voda ohnula šupinu. Kam se ohne mokrý papír?
 how: 🛠️ Připrav dvě misky
 why: 💡 Pochop ohyb
 test: 🧪 Spočítej mezery

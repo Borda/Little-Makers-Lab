@@ -1,14 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="143" viewBox="0 0 540 143">
-  <title>Measure height from the underside of the ball to the sand surface</title>
-  <rect width="540" height="143" rx="12" fill="#fff5df"/>
-  <path d="M15 122h510v16H15Z" fill="#dfb17a"/>
-  <path d="M15 122h510" stroke="#8e6447" stroke-width="3"/>
-  <circle cx="116" cy="80" r="12" fill="#bc5432" stroke="#873620" stroke-width="2"/>
-  <circle cx="289" cy="50" r="12" fill="#bc5432" stroke="#873620" stroke-width="2"/>
-  <circle cx="462" cy="20" r="12" fill="#bc5432" stroke="#873620" stroke-width="2"/>
-  <path d="M57 92h61m110-30h62m111-30h62M57 89v32m171-62v62m173-92v92" fill="none" stroke="#19527e" stroke-width="3"/>
-  <path d="M110 100h12v10h6l-12 11-12-11h6zM283 70h12v40h6l-12 11-12-11h6zM456 40h12v70h6l-12 11-12-11h6z" fill="#006876"/>
-  <text x="56" y="74" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#19527e">10 cm</text>
-  <text x="225" y="44" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#19527e">20 cm</text>
-  <text x="357" y="27" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#19527e">30 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" stroke-linecap="round" stroke-linejoin="round">
+  <title>The same ball released from three heights</title>
+  <rect x="0" y="0" width="420" height="96" rx="10" fill="#FFF4DE" stroke="none" stroke-width="0"/>
+  <rect x="8" y="84" width="404" height="8" rx="0" fill="#EBC084" stroke="#B07A3C" stroke-width="1.4"/>
+  <circle cx="118" cy="56.5" r="5.5" fill="#D9512F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M114.6 55.4Q115.2 53.2 117.5 52.8" fill="none" stroke="#F2A07F" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M98 84L98 62M92 84L104 84M92 62L104 62" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="47" y="80" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  </g>
+  <path d="M98 62.0H111" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <path d="M118 65L118 81M122 75.22L118 81L114 75.22" fill="none" stroke="#066E69" stroke-width="4"/>
+  <circle cx="254" cy="34.5" r="5.5" fill="#D9512F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M250.6 33.4Q251.2 31.2 253.4 30.8" fill="none" stroke="#F2A07F" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M234 84L234 40M228 84L240 84M228 40L240 40" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="183" y="76" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">20 cm</text>
+  </g>
+  <path d="M234 40.0H247" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <path d="M254 43L254 81M258 75.22L254 81L250 75.22" fill="none" stroke="#066E69" stroke-width="4"/>
+  <circle cx="390" cy="12.5" r="5.5" fill="#D9512F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M386.6 11.4Q387.2 9.2 389.4 8.8" fill="none" stroke="#F2A07F" stroke-width="2.5"/>
+  <g data-role="dimension">
+    <path d="M370 84L370 18M364 84L376 84M364 18L376 18" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="319" y="65" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">30 cm</text>
+  </g>
+  <path d="M370 18.0H383" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <path d="M390 21L390 81M394 75.22L390 81L386 75.22" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

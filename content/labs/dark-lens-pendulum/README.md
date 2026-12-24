@@ -1,10 +1,12 @@
 # 🕶️ Pendulum through a dark lens
 
-Compare three views of one side-to-side swing from a fixed seat in steady light. Reset from the same left mark without pushing. Look from above to check the true direction of travel. Draw whether each view appears flat or varies in depth. This home adaptation of the Open University demonstration uses a paper bob and a box that is open above and ahead.
+Compare three views of one side-to-side swing from a fixed seat 2 m away in steady light. The child releases the ball from the left mark without a push, looks straight down to check that it stays hidden under the ruler, sits down and watches ten swings. Each guess and each seen path is drawn from above, with the chair at the bottom. This home adaptation of the Open University demonstration (source: unable to verify) uses a paper ball and a box that is open above and in front.
 
 ## 📐 Geometry and trial limits
 
-The model gives 4.60 cm of floor clearance, 4.6 cm of side clearance at the 6 cm release and 2.5 cm of ruler overhang at each side. The bob centre is 7.22 cm above the table at release. The adult needs to check both attachment points, stability and freedom of movement before the observer tries the viewer. A physical pilot needs to check real twisting, steady swings, lens tint and visibility from 2 m. Some observers may see no apparent depth change. The material cost estimate for scrap cardboard, paper, tape and string is CZK 0–30, with a borrowed ruler and sunglasses.
+The model gives 4.60 cm of floor clearance, 4.6 cm of side clearance at the 6 cm release and 2.5 cm of ruler overhang at each side. The ball centre is 7.22 cm above the table at release. The ruler and the ball are both 3 cm wide and the path lies under the middle of the ruler, so a straight swing stays hidden from an eye directly above it. An adult cuts the box in advance and checks that it stands firmly. The child does the rest alone.
+
+A physical trial needs to check that a ball made from half an A4 sheet still swings well after the child has walked back and watched ten swings, that it does not twist, that the lenses are dark enough and that the depth change shows at 2 m and at 1 m. Some observers may see no change in depth. The material cost estimate for scrap cardboard, paper, tape and string is CZK 0–30, with a borrowed ruler and sunglasses.
 
 ## 🔬 Checked science
 
@@ -13,6 +15,7 @@ The model gives 4.60 cm of floor clearance, 4.6 cm of side clearance at the 6 cm
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Blind spot*. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Pendulum through a dark lens* and revise the trial instructions.
 - **v1.0** — Introduce *Pendulum through a dark lens* as a Czech and English activity card with illustrations, a checked 3D model.
 

@@ -5,5 +5,13 @@ outer_diameter: 5.2
 bend_radius: 28
 rib_pitch: 1.15
 rib_depth: 0.30
-box_side: 60
-box_height: 32
+# Each face of the wall shown in the opening.
+wall_width: 170
+wall_height: 150
+skirting_height: 7
+skirting_depth: 1.2
+# Seats. Distance of each head from the corner along the wall and out from the wall.
+seat_from_corner: 60
+head_from_wall: 25
+# Mouth and ear of a seated child above the floor.
+head_height: 50

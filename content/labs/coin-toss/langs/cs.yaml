@@ -2,27 +2,28 @@ title: Hod mincí
 question: 🔮 Odhadni – Kolikrát podle tebe padne každá strana ve 20 hodech?
 materials:
   - item: 📄 1 papírový lístek
-    alternative: použitý papír
+    detail: čistý, asi 11 × 9 cm, druhý na výzvu s roztočením
 tools:
-  - item: 🧰 1 mince
+  - item: 🪙 1 mince
   - item: 🍽️ 1 tác s okrajem
     alternative: víko od krabice
   - item: ✏️ Tužka
 steps:
-  - 🧑 Dej týmům značky. S dospělým před hody připiš Líc a Rub.
-  - Házej nízko nad tácem na stole. Po dopadu udělej čárku u strany, která je nahoře. Pokud mince vypadne nebo zůstane na hraně, hoď znovu bez čárky.
-  - Po 20 čárkách přenes počty pod stejné názvy v řádku 1. Na rub lístku napiš stejné značky i názvy. Zkus dalších 20 hodů.
-  - ✅ Přenes počty pod stejné názvy v řádku 2. Porovnej obě série s odhadem. Sečti zvlášť líce a ruby.
-rows: [Hodů celkem, Líc, Rub]
-variants: ["1 · 20", "2 · 20", "Spolu · 40"]
-reason: U férové mince mají obě strany stejnou šanci. Předchozí hod další hod neovlivní, takže se počty můžou lišit. Totéž platí pro házení mincí před zápasem.
+  - Straně s číslem říkej rub, druhé líc. Rozděl lístek čárou. Sloupce nadepiš Líc a Rub. Do tabulky zapiš svůj tip, dohromady 20.
+  - Polož minci na dlaň. Vyhoď ji nízko nad tácem, ať se přetočí. Spadla mimo, nebo stojí na hraně? Hned ji zvedni a hoď znovu.
+  - Udělej čárku straně, která leží nahoře. Po 20 čárkách celkem skonči a zapiš počty do 1. série.
+  - ✅ Otoč lístek a znovu ho nadepiš. Naházej dalších 20 čárek. Zapiš 2. sérii a porovnej obě s tipem.
+rows: [Hody, Líc, Rub]
+variants: ["Můj tip · 20", "1. série · 20", "2. série · 20"]
+reason: Líc i rub mají v každém hodu stejnou šanci. Mince si ale minulé hody nepamatuje, a tak počty nedorovnává. Jednou proto padne víc líců, jindy víc rubů. Vyšel ti tip? Stejně nejistý je los mincí před zápasem.
 help: Ukážte nízký hod a pomozte rozlišit strany. Minci držte mimo dosah malých dětí.
+easier: Začni 10 hody. Která strana má víc čárek?
+next: Obě strany měly stejnou šanci. Co různě široké díly?
 challenges:
-  - Ohlas čárky po 10 a 20 hodech.
-  - Ve které sérii je mezi počty líců a rubů větší rozdíl? O kolik?
-  - Tipni změnu podílu líců. Po 10 a 20 hodech stejnou mincí podíly porovnej.
+  child: Ve které sérii je mezi počty líců a rubů větší rozdíl? O kolik?
+  teen: Místo házení minci na tácu roztoč. Tipni počty pro 20 roztočení. Čárky dělej na nový lístek a porovnej je s hody.
 how: 🛠️ Připrav si zápis
 why: 💡 Pochop výsledek
 test: 🧪 Házej a počítej
-improve: 🚀 Zkus víc hodů
+improve: 🚀 Zkus to s mincí jinak
 gap: Jedna čárka za každý platný hod

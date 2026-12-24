@@ -1,29 +1,52 @@
 title: Krabice tlumící hluk
-question: 🔮 Odhadni – Uslyšíš tikání stejně dobře s ručníkem uvnitř i bez něj?
+question: 🔮 Odhadni – Kdy tikání skoro zmizí? Bez víka, s víkem, nebo s ručníkem?
 materials:
   - item: 🗃️ 1 krabice s víkem
     detail: asi 28 × 18 × 10 cm
-  - item: 🧣 1 ručník
+  - item: 🛀 1 ručník
     detail: asi 45 × 90 cm
 tools:
   - item: 🕒 1 tikající budík
     detail: do výšky 9 cm
-  - item: 📏 Pravítko a tužka
+  - item: 📏 1 pravítko
+    detail: 30 cm
+  - item: ✏️ 1 tužka
 steps:
-  - Dej budík doprostřed krabice. V tiché místnosti poslouchej 30 cm od krabice.
-  - Zavři víko a poslouchej ze stejného místa.
-  - 🧑 Dospělý složí ručník do pruhu vysokého jako stěna krabice a vloží ho podél stěn. Budík zůstane volně uprostřed. Zavři víko a znovu poslouchej.
-  - Tipni, kdy tajný signál zmizí. ✅ Pokaždé zapiš, jak slyšíš tikání. 0 vůbec, 1 slabě, 2 zřetelně.
+  - Postav krabici 30 cm od okraje stolu. Doprostřed dej budík. Zapiš tři tipy. 0 je nic, 1 slabě, 2 zřetelně.
+  - Ucho měj u okraje stolu. Hlavu o stůl neopírej. Poslouchej, než napočítáš do deseti. Zapiš číslo. Zavři víko a zkus to znovu.
+  - Sundej víko. Přelož ručník třikrát podélně napůl. Postav ho ke stěnám krabice.
+  - Zavři víko a poslouchej z téhož místa. ✅ Zapiš číslo. Kdy byl tik nejslabší?
 rows: [Krabice, Můj tip, Tikání 0–2]
 variants: [Otevřená, Zavřená, S ručníkem]
-reason: Vyšel tvůj tip? Tvrdé stěny odrážejí zvuk zpět. Měkký ručník část zvuku vstřebá, takže ven se ho dostane méně. Proto v bytě se závěsy a koberci slyšíš hlasy tišeji.
-help: Vypněte zvonění. Počkejte, až bude ticho. Při poslechu krabici ani budík neposouvejte.
+reason: Vyšel ti tip? Víko zastaví část zvuku. Tvrdé stěny ho odrážejí zpátky. Měkký ručník část zvuku pohltí, takže ven projde méně. Tleskni v koupelně a pak u závěsů. Co zní jinak?
+help: Vypněte zvonění. Ověřte, že je budík ze 30 cm slyšet. Když je v místnosti hluk, počkejte na ticho.
 challenges:
-  - Zvedni prst, když hlídka slyší tik.
-  - O kolik se liší skóre s ručníkem a bez něj?
-  - Tipni skóre o krok dál. Víko a ručník nech na místě.
+  young: Zavři oči. Kamarád zavírá a otvírá víko. Kdy je tik slabší?
+  child: Zavři víko a pomalu couvej. Kolik kroků ujdeš, než tik zmizí? A bez ručníku?
+  teen: Vyber jinou výstelku, třeba svetr nebo noviny. Tipni skóre a ověř.
+easier: Skóre ukaž na prstech. Starší kamarád ho zapíše.
+next: Tady zvuk schováváš. Co s šepotem udělá kornout?
 how: 🛠️ Připrav a vylož krabici
 why: 💡 Pochop tlumení zvuku
 test: 🧪 Porovnej tikání
-improve: 🚀 Změň výstelku
-gap: Odstup od krabice
+improve: 🚀 Vylepši krabici
+gap: Od krabice k uchu
+construction:
+  - [
+      Najdi místo pro ucho,
+      "Polož pravítko od krabice k okraji stolu. Je tam 30 cm? Budík postav doprostřed krabice. Klekni si k okraji a dej ucho k pravítku. Krabicí ani budíkem už nehýbej.",
+    ]
+  - [
+      Přelož ručník,
+      "Rozlož ručník na stůl. Přelož dlouhý okraj na protější dlouhý okraj. Udělej to ještě dvakrát. Máš dlouhý pruh. Je nižší než stěna krabice?",
+    ]
+  - [
+      Postav pruh ke stěnám,
+      "Sundej víko. Postav pruh na dlouhou hranu a veď ho podél všech čtyř stěn. Zatlač ho až na dno. Je kolem budíku volno? Zavři víko, až dosedne.",
+    ]
+checks:
+  - [
+      Víko leží šikmo,
+      "Ručník trčí nad stěnu. Zatlač ho až na dno a zavři víko znovu. Pořád trčí? Přelož ho ještě jednou napůl.",
+    ]
+  - [Budík se opírá o ručník, "Přitlač ručník ke stěně. Budík postav zpátky doprostřed. Zavři víko a poslouchej znovu."]

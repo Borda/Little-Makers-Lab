@@ -1,33 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="123" viewBox="0 0 500 123">
-  <path d="M250 8V115" stroke="#C1D5DD" stroke-width="3"/>
-  <!-- Left game: three envelopes and two loose cards, 20 cards in total. -->
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M12 22H54V88H12Z" fill="#D9A867"/>
-    <path d="M12 22L33 46L54 22Z" fill="#C98B55"/>
-    <path d="M62 22H104V88H62Z" fill="#D9A867"/>
-    <path d="M62 22L83 46L104 22Z" fill="#C98B55"/>
-    <path d="M112 22H154V88H112Z" fill="#D9A867"/>
-    <path d="M112 22L133 46L154 22Z" fill="#C98B55"/>
-    <path d="M172 30H198V56H172Z" fill="#FFF3D4"/>
-    <path d="M178 62H204V88H178Z" fill="#FFF3D4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 102" stroke-linecap="round" stroke-linejoin="round">
+  <title>Put the two loose cards aside and three equal shares stay</title>
+  <g>
+    <rect x="8" y="4" width="43.32" height="61.56" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M48.72 8V62.96H12" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M8 4L29.66 26.04L51.32 4Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
   </g>
-  <text x="33" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
-  <text x="83" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
-  <text x="133" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
-  <text x="226" y="68" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold">20</text>
-  <!-- Right game: the same row with another secret share, 14 cards in total. -->
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M262 22H304V88H262Z" fill="#D9A867"/>
-    <path d="M262 22L283 46L304 22Z" fill="#C98B55"/>
-    <path d="M312 22H354V88H312Z" fill="#D9A867"/>
-    <path d="M312 22L333 46L354 22Z" fill="#C98B55"/>
-    <path d="M362 22H404V88H362Z" fill="#D9A867"/>
-    <path d="M362 22L383 46L404 22Z" fill="#C98B55"/>
-    <path d="M422 30H448V56H422Z" fill="#FFF3D4"/>
-    <path d="M428 62H454V88H428Z" fill="#FFF3D4"/>
+  <g>
+    <rect x="58" y="4" width="43.32" height="61.56" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M98.72 8V62.96H62" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M58 4L79.66 26.04L101.32 4Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
   </g>
-  <text x="283" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
-  <text x="333" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
-  <text x="383" y="76" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold">?</text>
-  <text x="476" y="68" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold">14</text>
+  <g>
+    <rect x="108" y="4" width="43.32" height="61.56" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M148.72 8V62.96H112" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M108 4L129.66 26.04L151.32 4Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(160 14)">
+    <rect x="0" y="0" width="19" height="19" rx="1" fill="#FFF3D4" stroke="#4A6273" stroke-width="2"/>
+    <path d="M17.8 6.6499999999999995V17.8H6.6499999999999995" fill="none" stroke="#EADBB0" stroke-width="2"/>
+  </g>
+  <g transform="translate(160 42)">
+    <rect x="0" y="0" width="19" height="19" rx="1" fill="#FFF3D4" stroke="#4A6273" stroke-width="2"/>
+    <path d="M17.8 6.6499999999999995V17.8H6.6499999999999995" fill="none" stroke="#EADBB0" stroke-width="2"/>
+  </g>
+  <text data-role="count" x="95" y="96" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">14×</text>
+  <path d="M206 40L256 40M246.9 33.79L256 40L246.9 46.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g>
+    <rect x="290" y="4" width="43.32" height="61.56" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M330.71999999999997 8V62.96H294" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M290 4L311.66 26.04L333.32 4Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
+  </g>
+  <g>
+    <rect x="340" y="4" width="43.32" height="61.56" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M380.71999999999997 8V62.96H344" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M340 4L361.66 26.04L383.32 4Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
+  </g>
+  <g>
+    <rect x="390" y="4" width="43.32" height="61.56" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M430.71999999999997 8V62.96H394" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M390 4L411.66 26.04L433.32 4Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
+  </g>
+  <text data-role="count" x="364" y="96" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">12×</text>
+  <g transform="translate(456 14)">
+    <rect x="0" y="0" width="19" height="19" rx="1" fill="#FFF3D4" stroke="#4A6273" stroke-width="2"/>
+    <path d="M17.8 6.6499999999999995V17.8H6.6499999999999995" fill="none" stroke="#EADBB0" stroke-width="2"/>
+  </g>
+  <g transform="translate(456 42)">
+    <rect x="0" y="0" width="19" height="19" rx="1" fill="#FFF3D4" stroke="#4A6273" stroke-width="2"/>
+    <path d="M17.8 6.6499999999999995V17.8H6.6499999999999995" fill="none" stroke="#EADBB0" stroke-width="2"/>
+  </g>
 </svg>

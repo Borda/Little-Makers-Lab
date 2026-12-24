@@ -1,27 +1,54 @@
 title: Bublinky sody s octem
-question: 🔮 Odhadni – Kde vyskočí první bublinky?
+question: 🔮 Odhadni – Na jedlou sodu vliješ vodu a ocet. Kde vyskočí první bublinky?
 materials:
-  - item: 🥄 1½ lžičky jedlé sody
-  - item: 💧 ½ lžičky octa a ¼ lžičky vody
-    detail: běžný potravinářský ocet
+  - item: 🥡 Jedlá soda, 3 lžičky
+    detail: ne kypřicí prášek
+  - item: 🥛 Kelímek vody a 🥛 kelímek octa
+  - item: 🟨 1 proužek pásky
+    detail: na kelímek s octem
 tools:
-  - item: 🥣 3 stejné misky (dno asi 7 cm), 🍽️ tác
-  - item: 🥄 Odměrná ¼ lžička, 🥽 brýle, 🖊️ tužka
+  - item: 🥣 3 stejné misky
+    detail: ploché dno asi 7 cm
+  - item: 🥄 Odměrka ¼ lžičky, ✏️ tužka
+  - item: 🥽 Brýle pro oba, 🍽️ tác, 🕒 stopky
 steps:
-  - 🧑 Na tác dej 3 otevřené misky. Do každé rozprostři ½ lžičky sody.
-  - Tipni si u všech tří misek. Do středu první misky kápni vodu, do středu druhé ocet. Nabírej čistou lžičkou.
-  - Do třetí kápni ocet u kraje vrstvy sody. Vždy přidej ¼ lžičky tekutiny.
-  - Vyber misku pro hlídku bublinek. ✅ Zapiš místo prvních bublinek, nebo „žádné“. Sedí tvůj tip?
-rows: [Kapka, Můj tip, První bublinky]
-variants: [1 · Voda střed, 2 · Ocet střed, 3 · Ocet kraj]
-reason: Ocet s jedlou sodou tvoří bublinky oxidu uhličitého. Stejný plyn máš v bublinkách perlivé vody.
-help: U stolu pomozte s dávkami. Oba si nasaďte brýle. Misky nechte otevřené. Bez ochutnávání. Při citlivosti vynechte. Rozlito? Zastavte a utřete.
+  - 🧑 Dospělý nalije asi 2 cm vody a octa. 🥽 Nasaď si brýle. Do misek A, B, C na tácu rozprostři po 2 zarovnaných odměrkách sody. Odměrku opláchni.
+  - Zapiš tipy. Doprostřed misky A vlij odměrku vody. Kde je první bublinka? Zapiš místo, nebo „žádná“.
+  - Stejně vlij odměrku octa doprostřed misky B a zapiš. Nic neochutnávej.
+  - V misce C vyber místo u kraje sody a vlij tam odměrku octa. Zapiš. ✅ Sedí tvůj tip?
+rows: [Miska, Můj tip, První bublinka]
+variants: [A · Voda střed, B · Ocet střed, C · Ocet kraj]
+reason: Vyšel ti tip? Ocet je kyselý. Kde se dotkne sody, vznikne plyn oxid uhličitý, a proto tam vyskočí bublinky. Stejný plyn má perlivá voda. Kde začnou bublinky ve sklenici?
+help: U stolu pomozte. Kuchyňský ocet označte páskou. Oba mějte brýle, misky nechte otevřené. Bez ochutnávání. Při citlivosti vynechte. Rozlito? Zastavte a utřete.
 challenges:
-  - Ukaž, odkud vyrazily první bublinky.
-  - V kolika miskách začaly uprostřed?
-  - Tipni vliv místa kapky. Srovnej oba záznamy s octem.
-how: 🛠️ Připrav misky
+  child: Miska B ztichla? Přilij tam další ocet. Kolik sekund šumí?
+  teen: "Nová soda ve 2 miskách. Změř: šumí déle 1, nebo 2 odměrky?"
+easier: Začni jen miskou B a ukaž na první bublinku.
+next: Tableta šumí i v obyčejné vodě. Co v sobě skrývá?
+how: 🛠️ Připrav a zkus misky
 why: 💡 Pochop, odkud je plyn
 test: 🧪 Najdi první bublinky
-improve: 🚀 Zkus další kapku
-gap: Dávka tekutiny
+improve: 🚀 Zkus víc octa
+gap: Dno misky
+construction:
+  - [
+      "Rozprostři sodu",
+      "Postav misky vedle sebe: A, B, C. Vysyp do první 2 zarovnané odměrky jedlé sody. Zadní stranou odměrky ji rozhrň po celém dně. Totéž udělej v dalších dvou miskách. Pak odměrku opláchni. Je vrstva všude stejně tenká?",
+    ]
+  - [
+      "Vlij doprostřed",
+      "Naber plnou odměrku. Drž ji asi 2 cm nad sodou a pomalu ji nakloň. Sody se nedotýkej. Obličej drž dál od misky. Nejdřív vodu do misky A, potom ocet z kelímku s páskou do misky B. Kde je první bublinka?",
+    ]
+  - [
+      "Vyber místo u kraje",
+      "V misce C si vyber jedno místo u kraje sody. Vlij tam odměrku octa stejně pomalu. Hned sleduj celou misku. Kde bublinky začnou a kam se dostanou potom?",
+    ]
+checks:
+  - [
+      "Miska s vodou silně šumí",
+      "Podívej se na obal. Kypřicí prášek šumí i s vodou. Vyměň ho za jedlou sodu a začni znovu.",
+    ]
+  - [
+      "Ocet zalil celou sodu",
+      "První místo už nepoznáš. Misku opláchni a osuš, dej do ní novou sodu a odměrku nakláněj pomaleji.",
+    ]

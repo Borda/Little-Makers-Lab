@@ -1,49 +1,66 @@
 title: Float gauge
-question: 🔮 Predict – Same pours, same gaps?
+question: 🔮 Predict – Where will the cap rise to when you add another 100 ml of water?
 materials:
-  - item: 💧 300 ml of water
+  - item: 💧 400 ml of water
   - item: 🧢 1 clean plastic cap
     detail: from a bottle
   - item: 🟨 Masking tape
 tools:
   - item: 🥛 Clear plastic container
-    detail: vertical sides, at least 400 ml
-  - item: 📏 Measuring jug
-    detail: with a 100 ml mark
-  - item: 📏 Ruler, marker and rimmed tray
+    detail: straight upright sides, 8–10 cm wide, at least 11 cm tall
+  - item: 🫗 Measuring jug
+    detail: with a 100 ml line
+  - item: 📏 Ruler, 🖊️ marker and 🍽️ rimmed tray
 steps:
-  - 🧑 Put the container on a tray on a flat table. Stick tape upright outside.
-  - Pour 100 ml. Float the cap open side up. ⏳ Wait for still water. Free the cap if it sticks to the wall.
-  - Look across the top rim of the cap. Mark its height on the tape. 📏 Measure from the tray.
-  - Pour 100 ml at a time beside the cap. Mark and measure at 200 and 300 ml. Note heights and gaps. Skip the first gap.
-
-rows: [Water, Height (cm), Gap (cm)]
-variants: [100 ml, 200 ml, 300 ml]
-reason: Rising water lifts the cap. Between vertical walls, equal pours lift it equally. A measuring jug has a similar scale.
-help: Stay nearby. Stop and wipe up spills. Empty the container at the end. Keep the cap away from children under three.
+  - Stand the dry container on the tray. Stick the tape upright on the outside.
+  - Pour in the first 100 ml. Put the cap on the water, open side up. ⏳ Wait until it stops rocking.
+  - Look from the side, eyes level with the cap. Draw a line on the tape at its top edge.
+  - Dot your guess and add 100 ml beside the cap. ⏳ When it is still, draw a new line. 📏 Measure the jump from line to line. Repeat up to 4 pours.
+rows: [Pour, My guess (mm), Jump (mm)]
+variants: ["2nd", "3rd", "4th"]
+reason: Water holds the cap up, so it lifts the cap with its surface. The container is equally wide all the way up, so each pour takes up the same height. How close were your dots? Look at the lines on the jug. Are they evenly spaced too?
+help: Stay nearby. Wipe up spills at once. Empty the container at the end. Keep the cap from under-threes.
 challenges:
-  - Show where the float moors at 300 ml.
-  - Measure the difference of two rises in mm.
-  - Guess height. Empty and pour 200 ml at once. Check.
+  child: Empty it. How many ml lift the cap halfway between the first two lines?
+  teen: Guess the jump in a wider container. Pour 100 ml twice and measure.
+easier: A younger captain names the float and points to where it will rise.
+next: Water lifted a cap. In a canal lock it lifts a whole boat.
 how: 🛠️ Set up the gauge
 why: 💡 Understand the rise
-test: 🧪 Predict the next height
-improve: 🚀 Improve the test
+test: 🧪 Guess the next jump
+improve: 🚀 Improve the gauge
 gap: One pour
 construction:
   - [
-      "Tape the container",
-      "🧑 Stand the straight-sided container on the tray. Stick the tape down the dry outside wall from near the rim to the base. Smooth it flat and leave a clear view beside it.",
+      "Stick on the tape",
+      "Find a clear container 8–10 cm wide and at least 11 cm tall. It is as wide at the top as at the bottom. Stand it on the tray on a level table. Stick the tape on the dry outside wall from the rim down. Is the tape upright?",
     ]
   - [
-      "Measure the first dose",
-      "Set the measuring jug on a level table. Fill it to the 100 ml line. Check the water at eye level. Pour the whole amount into the container with the tape.",
+      "Measure one pour",
+      "Put the jug on the table. Fill it with water to the 100 ml line. Bend down until your eyes are level with the line. Does the water touch it? Pour it all into the container with the tape.",
     ]
   - [
-      "Float the cap",
-      "Hold the cap by its rim with the opening facing up. Lower it gently onto the water. Let go and wait until it stops rocking. Is it dry inside?",
+      "Put the cap on the water",
+      "Hold the cap by its rim and turn its open side up. Put it gently on the water and let go. Is it stuck to the wall? Nudge it with a finger. ⏳ Wait until it stops rocking. It should stay dry inside.",
     ]
   - [
-      "Make the first mark",
-      "Look straight across at the top rim of the cap. Mark that height on the tape with the marker. Hold the ruler beside the mark with zero on the tray and read the height.",
+      "Draw the first line",
+      "Bend down until your eyes are level with the top edge of the cap. Draw a line on the tape at the same height. This first line is the start.",
+    ]
+  - [
+      "Guess and pour",
+      "How far will the cap rise? Put a dot there on the tape. Measure from the line to the dot and note your guess in mm. Measure another 100 ml and pour it slowly beside the cap.",
+    ]
+  - [
+      "Measure the jump",
+      "⏳ Wait until the cap is still and draw a new line at its top edge. Put the zero of the ruler at the older line. Read how many mm it is to the new one and note the jump. Do the same with pours 3 and 4. Then stop.",
+    ]
+checks:
+  - [
+      "The cap took in water",
+      "Take it out and tip the water out. Put it back open side up. Next time pour more slowly and further from it.",
+    ]
+  - [
+      "The cap leans on the wall",
+      "Nudge it with a finger until it floats level. ⏳ Wait until it is still. Only then draw the line.",
     ]

@@ -1,16 +1,18 @@
 # ⚽ Energy in a bounce
 
+How high does a ball climb after its first, second and third bounce when it is dropped from 60 cm? The child sticks up three guesses, moves each strip to the height reached and compares the gaps. Ages 7–12, about 20 minutes.
+
 ## 🧪 Family trial
 
-Drop the same bouncy ball without a push beside a vertical scale fixed to a wall above a level, hard indoor floor. Keep the floor, starting height, ball and viewpoint fixed. Compare the three peak heights using the bottom of the ball each time. Slow-motion footage from the side lets the child follow all three peaks in one drop. Without a camera, take each reading on a fresh drop and have a helper watch one numbered bounce. Estimates can vary with parallax and timing, so repeat if two peaks look alike. [Millersville University’s bouncing ball experiment](https://www.millersville.edu/mathphysics/experiment-of-the-month/045/) models the energy lost over successive bounces of a ball. Here the child compares peak heights as a measure of the energy remaining.
+Drop the same bouncy ball without a push beside a vertical scale fixed to a wall above a level, hard indoor floor. Keep the floor, starting height, ball and viewpoint fixed. The child works alone after an adult has fixed the scale. Three numbered strips of tape start as guesses. The child watches one bounce per drop, moves the upper edge of its strip to the lowest point of the ball at the peak and drops again until the strip fits. The strips stay on the wall as the exhibit. Slow-motion footage is optional and lets the child follow all three peaks in one drop. Kneel so that the eyes are near the strip, because parallax changes the reading. [Millersville University’s bouncing ball experiment](https://www.millersville.edu/mathphysics/experiment-of-the-month/045/) models the energy lost over successive bounces of a ball. Here the child compares peak heights as a measure of the energy remaining.
 
 ## 🏠 Supplies and site
 
-Choose a clear, dry indoor floor. An adult attaches the measure securely and checks for nearby people and breakables. Release the ball gently and stop if it rolls out of the cleared area. Estimated expendables cost CZK 5–15 for tape and scrap paper. Reuse or borrow a ball and metre measure. A phone is optional.
+Choose a clear, dry indoor floor. An adult attaches the measure securely and checks for nearby people and breakables. Release the ball gently and stop if it rolls out of the cleared area. Hold the ball 5 cm from the wall so that it does not brush the wall. Estimated expendables cost CZK 5–15 for tape and scrap paper. Reuse or borrow a ball and metre measure. A phone is optional.
 
 ## 📐 Model
 
-The [scene](scripts/rebound_energy.py) checks the scale zero against the floor and the [6 cm ball](dimensions.yaml) at floor contact and both release heights. The scale zero matched the floor, and the ball bottom measured 0, 60 and 80 cm with 5.5 cm lateral clearance from the scale. The three peaks in the comparison drawing are schematic. Bounce heights, use by children and printed legibility await a family trial.
+The [scene](scripts/rebound_energy.py) checks the scale zero against the floor and the [6 cm ball](dimensions.yaml) at floor contact and both release heights. The scale zero matched the floor, and the ball bottom measured 0, 60 and 80 cm with 5.5 cm lateral clearance from the scale and 4.9 cm between the ball and the strips. The opening shows the ball at rest on the floor, with the start strip at 60 cm and three example guesses at 30, 24 and 18 cm. The three peaks in the comparison drawing are schematic. Bounce heights, use by children and printed legibility await a family trial.
 
 ## 🔬 Checked science
 
@@ -19,6 +21,7 @@ The [scene](scripts/rebound_energy.py) checks the scale zero against the floor a
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Craters in sand*. Redraw the illustrations in the shared style. Revise the question, steps, supplies and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Energy in a bounce* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Energy in a bounce* and update the supporting notes.
 - **v1.2** — Add checked-science sources and reword the slow-motion video step and the bounce explanation.

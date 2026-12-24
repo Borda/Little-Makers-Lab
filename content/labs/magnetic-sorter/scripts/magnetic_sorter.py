@@ -2,14 +2,15 @@
 
 Purpose: Show what the child prepares before sorting the three samples by whether the magnet lifts them.
 Scope: Build with the lab's centimetre dimensions. Blue-green wood contrasts with the white sheet, the orange
-    case and the three samples. The aluminium thickness represents a folded packet for illustration.
+    case and the three samples. The foil and thin card are slightly thicker than life so that their edges show.
 Usage: Run make model magnetic-sorter or make render magnetic-sorter at the repository root.
 Outputs: Populate the Blender studio scene and report the clearances and measured dimensions for each sample.
 Failure: Reject samples that overlap or do not sit on the working surface, and sheet fields too small for the layout.
 Used by: The shared Blender studio for chapter previews and the illustrated lab card.
 """
 
-from math import cos, isclose, pi, sin
+from itertools import pairwise
+from math import atan2, cos, hypot, isclose, pi, sin
 
 import bpy
 from studio import box, dimensions, light, material
@@ -43,6 +44,14 @@ def _clip(length, width, wire, x, y, finish):
     clip = bpy.data.objects.new("Steel paper clip", curve)
     bpy.context.collection.objects.link(clip)
     return clip
+
+
+def _mark(name, points, height, finish):
+    """Draw one bent or straight line of the tick or the cross as flat bars on the sheet."""
+    for (ax, ay), (bx, by) in pairwise(points):
+        size = hypot(bx - ax, by - ay) + 0.4, 0.42, 0.01
+        bar = box(name, ((ax + bx) / 2, (ay + by) / 2, height), size, finish, 0)
+        bar.rotation_euler.z = atan2(by - ay, bx - ax)
 
 
 def _bounds(obj, graph):
@@ -83,7 +92,7 @@ def _check_layout(paper, parts, d):
 
 
 def assemble() -> None:
-    """Set up a blank sorting sheet, the three trial objects and one magnet at rest."""
+    """Set up a sorting sheet with its tick and cross, the three trial objects and one magnet at rest."""
     d = dimensions()
     length, width = d["sample_length"], d["sample_width"]
     wire = d["wire_diameter"]
@@ -94,11 +103,12 @@ def assemble() -> None:
 
     steel = material("Bright zinc-coated steel", (0.56, 0.63, 0.68), (10, 10, 10), 0.002, 0.28)
     steel.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = 0.82
-    aluminium = material("Folded kitchen foil", (0.64, 0.69, 0.73), (3, 5, 5), 0.075, 0.29)
+    aluminium = material("Kitchen foil", (0.64, 0.69, 0.73), (3, 5, 5), 0.075, 0.29)
     aluminium.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = 0.88
     card = material("Kraft card", (0.62, 0.39, 0.17), (18, 19, 16), 0.016)
     sheet = material("White paper", (0.91, 0.9, 0.84), (18, 20, 16), 0.002)
     graphite = material("Pencil divider", (0.29, 0.32, 0.31), (22, 24, 16), 0.001)
+    teal = material("Teal crayon", (0.03, 0.36, 0.33), (22, 24, 16), 0.001)
     plastic = material("Orange magnet case", (0.94, 0.23, 0.045), (7, 7, 8), 0.003, 0.29)
     table = material("Teal wood", (0.09, 0.36, 0.39), (0.38, 6, 6), 0.021)
 
@@ -106,11 +116,15 @@ def assemble() -> None:
         "A4 sorting sheet", (0, 3.2, sheet_thickness / 2), (sheet_width, sheet_depth, sheet_thickness), sheet, 0
     )
     box("Pencil divider", (0, 3.2, sheet_thickness + 0.001), (0.05, sheet_depth - 1, 0.002), graphite, 0)
+    mark_height = sheet_thickness + 0.012
+    _mark("Tick", [(-9.4, 3.2), (-7.9, 1.4), (-5.4, 5.4)], mark_height, teal)
+    _mark("Cross", [(5.7, 5), (9.1, 1.4)], mark_height, teal)
+    _mark("Cross", [(9.1, 5), (5.7, 1.4)], mark_height, teal)
     clip = _clip(length, d["clip_width"], wire, -11, -11, steel)
     foil = box(
-        "Folded foil", (-3.5, -11, d["foil_thickness"] / 2), (length, width, d["foil_thickness"]), aluminium, 0.02
+        "Foil sample", (-3.5, -11, d["foil_thickness"] / 2), (length, width, d["foil_thickness"]), aluminium, 0.01
     )
-    carton = box("Card sample", (4, -11, d["card_thickness"] / 2), (length, width, d["card_thickness"]), card, 0.03)
+    carton = box("Card sample", (4, -11, d["card_thickness"] / 2), (length, width, d["card_thickness"]), card, 0.02)
     bpy.ops.mesh.primitive_cylinder_add(
         vertices=96, radius=magnet_diameter / 2, depth=d["magnet_height"], location=(11.5, -11, d["magnet_height"] / 2)
     )

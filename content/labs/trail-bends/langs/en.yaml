@@ -1,28 +1,30 @@
 title: Length of a winding trail
-question: 🔮 Predict – Are two trails equally long?
+question: 🔮 Predict – One large bend or three small ones? Which way is longer?
 materials:
-  - item: 📄 1 sheet of paper
-  - item: 🧵 30 cm of thin string
+  - item: 📄 1 sheet of A4 paper
+  - item: 🧶 30 cm of thin string
     alternative: yarn
 tools:
   - item: ✏️ Pencil
   - item: 📏 Ruler
     detail: 30 cm
+  - item: ✂️ Scissors for the adult
 steps:
-  - Draw a straight line between points 12 cm apart. Add two trails as shown within the string length. Pick one.
-  - Lay the string along the line. Pinch at the end, straighten without stretching and measure from zero.
-  - Measure both trails the same way. Follow each bend’s centre with the string.
-  - ✅ Round each to whole cm. 1 cm on paper is 10 m on the ground, so add a zero. Which trail is longer?
-rows: [Route, Plan (cm), Ground (m)]
-variants: [Straight, Trail 1, Trail 2]
-reason: The string follows each bend. Straighten it to read the length on a ruler. Every bend makes a trail longer, because it leaves the straight way.
-help: Work at a table. Help hold the string in the bends and convert the lengths.
+  - Draw two dots 12 cm apart. Join them by a straight line, trail 1 with a large bend and trail 2 with three small bends.
+  - In the table write a guess for each route. Hold the string’s start on the left dot and lead it along the route to the right dot. Too short? Draw lower bends.
+  - Pinch the string at the right dot. Put its start at zero, pull it straight and read whole cm at your fingers.
+  - ✅ Write the length in the table. Measure all the routes this way. 1 cm is 10 m of ground, so 12 cm is 120 m.
+rows: [Route, My guess (cm), Length (cm)]
+variants: [Straight line, Trail 1, Trail 2]
+reason: In a bend the trail leaves the straight line, so it is longer. A large bend adds a lot at once, small ones bit by bit. Was your guess right? Bends make a river longer too.
+help: Cut 30 cm of string in advance. Help hold it in the bends.
+easier: Draw just one bend and measure it with the string.
+next: You know the trail’s length. How many minutes is it?
 challenges:
-  - Trace your trail with a finger.
-  - How many m longer than straight?
-  - Guess the length with a gentler bend. Keep the ends. Measure m.
+  child: By how many metres do the two trails differ?
+  teen: On the back of the paper draw the same dots and six small bends. Guess the length, then measure.
 how: 🛠️ Draw and measure the trails
 why: 💡 Understand the bends
 test: 🧪 Compare distances
-improve: 🚀 Improve the measurement
+improve: 🚀 Improve measuring
 gap: Scale

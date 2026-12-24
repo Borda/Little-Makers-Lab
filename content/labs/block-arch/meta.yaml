@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: block-arch
 views:
   preview: { position: [8, -39, 16], target: [0, 0, 2.2], scale: 26.5, size: [1440, 880] }
   lab: { position: [8, -42, 12], target: [0, 0, 2.2], scale: 26.5, size: [1440, 760] }
 minutes: 30
-age: 8–12
+age: 7–12
+next: tied-arch-bridge
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 6 cm
-comparison: drawings/wedge-and-form.svg
+comparison: drawings/push.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,10 +1,10 @@
 """Model a clear water tank with a removable baffle and two track marks.
 
 Purpose: Check the width of the bypass channels and the placement of the observation mark for a family experiment.
-Scope: Use the dimensions in centimetres supplied by the studio to build a level tub at the end of its run.
-    The water surface is flat. No waves, friction or hand movements are simulated.
+Scope: Use the dimensions in centimetres supplied by the studio to build a level tub at the start of its run.
+    The clay rolls are drawn as rounded bars. The water surface is flat. No waves, friction or hand movements are simulated.
 Usage: Run make model tank-baffle or make render tank-baffle at the project root.
-Outputs: Add the table, marked tub, water and centred lid to the Blender scene. Print measurements for each setup.
+Outputs: Add the table, marked tub, water, centred lid and its clay to the Blender scene. Print measurements for each setup.
 Failure: Raise ValueError if the tank, marks, water or baffle fail the fit checks before the scene is saved.
 Used by: The local Blender studio in tools/studio.py for standalone and collected editions.
 """
@@ -41,8 +41,13 @@ def assemble() -> None:
     length, width, height = d["tub"]
     wall = d["wall"]
     span, rise, thick = d["lid"]
-    if not 0 < d["water"] < d["mark"] < height < rise <= span < width:
-        raise ValueError("Keep the mark above water, with a lid taller than the tub and narrower than its opening")
+    roll, clay = d["clay"]
+    if not 0 < clay < d["water"] == d["mark"] < height < rise <= span < width:
+        raise ValueError(
+            "Fill to the mark, cover the clay and use a lid taller than the tub and narrower than its opening"
+        )
+    if roll != span:
+        raise ValueError("Roll the clay as long as the foot of the lid")
     if min(wall, thick, d["shift"], d["travel"]) <= 0 or d["shift"] + thick / 2 >= length / 2:
         raise ValueError("Check wall thickness, travel and room beside the shifted lid")
 
@@ -63,11 +68,11 @@ def assemble() -> None:
     front = -width / 2 - wall
     mark = box("Wave mark", (length / 2 - 1.6, front - 0.01, d["mark"] + 0.4), (3, 0.02, 0.8), tape, 0)
     start, stop = [
-        box("Track", (length / 2 + wall - dx, front - 1.65, -wall + 0.01), (0.85, 2.8, 0.02), tape, 0)
-        for dx in (d["travel"], 0)
+        box("Track", (length / 2 + wall + dx, front - 1.65, -wall + 0.01), (0.85, 2.8, 0.02), tape, 0)
+        for dx in (0, d["travel"])
     ]
     check_length("Track", mesh_bounds(stop)[0][0] - mesh_bounds(start)[0][0], d["travel"])
-    check_length("Finish", sum(mesh_bounds(stop)[0]) / 2, right_inside.x + wall)
+    check_length("Start", sum(mesh_bounds(start)[0]) / 2, right_inside.x + wall)
     check_length("Tape contact", mesh_bounds(mark)[1][1], front_inside.y - wall)
     check_length("Tape edge", mesh_bounds(mark)[2][0] - bottom, d["mark"])
     check_length("Rim", top - bottom, height)
@@ -103,6 +108,14 @@ def assemble() -> None:
 
     # The opaque lid hides its submerged part within the rounded optical water volume.
     shallow_fill(length, width, bottom, d["water"], corner, blue)
+    putty = material("Ochre clay", (0.65, 0.29, 0.095), (5, 5, 5), 0.052)
+    for side in (-1, 1):
+        foot = box("Clay roll", (side * (thick + clay) / 2, 0, clay / 2), (clay, roll, clay), putty, clay * 0.42)
+        (a, b), (c, e), (low, high) = mesh_bounds(foot)
+        check_length("Clay on floor", low, bottom)
+        check_length("Clay height", high - low, clay)
+        check_length("Clay against lid", min(abs(a), abs(b)), thick / 2)
+        check_length("Clay length", e - c, roll)
     table = material("Walnut", (0.23, 0.114, 0.065), (0.18, 5, 6), 0.021)
     box("Table", (0, 0, -wall - 1), (125, 125, 2), table, 0.1)
     light((-20, -14, 30), (0, 0, 2), 9800, 22)

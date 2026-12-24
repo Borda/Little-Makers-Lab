@@ -1,8 +1,8 @@
 """Assemble the folded mountain and the rain-shadow counters.
 
-Purpose: Illustrate one tabletop route with four counters at a mountain foot and two still in a cup.
-Scope: Read centimetres from the prepared geometry record. A single folded sheet forms the mountain. The count
-    illustrates the activity's rules and carries no prediction about how much rain a real mountain receives.
+Purpose: Show the start of the tabletop route with all six counters in a low tub beside foot A.
+Scope: Read centimetres from the prepared geometry record. A single folded sheet forms the mountain. The
+    counters follow the activity's rules and carry no prediction about how much rain a real mountain receives.
 Usage: Run make model rain-shadow or make render rain-shadow from the repository root.
 Outputs: Add the paper model, removable tape, blue counters and cup to the studio.
 Failure: Reject a sheet that cannot span the required base or a cup that cannot carry all six counters.
@@ -67,6 +67,21 @@ def _counter(x: float, y: float, base: float, d: dict, blue: bpy.types.Material)
     return token
 
 
+def _letter(name: str, side: int, half_base: float, height: float, lift: float, ink: bpy.types.Material) -> None:
+    """Write the name of a slope on its middle, readable from the front."""
+    location = (side * half_base / 2, 3, height / 2 + lift)
+    bpy.ops.object.text_add(location=location, rotation=(0, side * atan2(height, half_base), 0))
+    label = bpy.context.object
+    label.name = f"Slope letter {name}"
+    label.data.body = name
+    label.data.size = 5
+    label.data.extrude = 0.005
+    label.data.offset = 0.06
+    label.data.align_x = "CENTER"
+    label.data.align_y = "CENTER"
+    label.data.materials.append(ink)
+
+
 def assemble() -> None:
     """Check the fold length and stack capacity before placing the rain counters."""
     d = dimensions()
@@ -93,15 +108,21 @@ def assemble() -> None:
     for side in (-1, 1):
         for y in (-width / 2 + 2, width / 2 - 2):
             box("Anchor tape across foot", (side * half_base, y, 0.037), (1.7, 2.3, 0.074), yellow, 0.013)
-        for fraction in (0.34, 0.69):
+        for distance in d["stop_distances"]:
+            fraction = distance / (span / 2)
             marker = box(
                 "Uphill stop",
-                (side * half_base * fraction, -width / 2 + d["marker_inset"], height * (1 - fraction) + thickness),
-                (0.52, 1.15, 0.02),
+                (
+                    side * half_base * fraction,
+                    -width / 2 + d["marker_inset"] + d["marker_length"] / 2,
+                    height * (1 - fraction) + thickness,
+                ),
+                (0.28, d["marker_length"], 0.02),
                 pencil,
                 0.007,
             )
             marker.rotation_euler.y = side * atan2(height, half_base)
+        _letter("A" if side < 0 else "B", side, half_base, height, thickness, pencil)
 
     first_slope = (mesh.vertices[2].co - mesh.vertices[0].co).length
     second_slope = (mesh.vertices[4].co - mesh.vertices[2].co).length
@@ -112,14 +133,16 @@ def assemble() -> None:
     )
 
     blue = material("Water-blue discs", (0.025, 0.26, 0.73), (11, 11, 11), 0.024)
+    pale = material("Pale water-blue discs", (0.22, 0.55, 0.9), (11, 11, 11), 0.024)
     clay = material("Golden reusable cup", (0.91, 0.52, 0.08), (11, 11, 11), 0.011, 0.36)
-    x, y = half_base + 4, -4.5
+    x, y = -half_base - 6.5, -8
     _cup((x, y), d, clay)
-    for row in range(2):
-        for col in range(2):
-            _counter(-half_base - 3.6 - 0.65 * col, -8 + 4.7 * (2 * row + col), 0, d, blue)
-    for index in range(2):
-        token = _counter(x, y, d["cup_wall"] + index * d["counter_thickness"], d, blue)
+    # Two loose layers of three spread across the floor, so that all six stay in view.
+    for index in range(d["counter_count"]):
+        angle = 2 * pi * index / 3 + (pi / 3 if index > 2 else 0)
+        reach = 1.55 if index > 2 else 1.6
+        base = d["cup_wall"] + index * (d["counter_thickness"] + 0.01)
+        token = _counter(x + reach * cos(angle), y + reach * sin(angle), base, d, pale if index % 2 else blue)
     bpy.context.view_layer.update()
     stack_height = d["counter_count"] * token.dimensions.z
     if token.dimensions.x >= d["cup_inner_diameter"] or stack_height >= d["cup_height"] - d["cup_wall"]:

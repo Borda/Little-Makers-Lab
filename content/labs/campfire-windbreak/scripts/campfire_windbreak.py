@@ -1,14 +1,14 @@
-"""Build the sheltered tealight and check the stone ring and the hair dryer positions.
+"""Build the bare and the sheltered tealight and check the stone ring, the lid and the hair dryer positions.
 
 Purpose: Check that the tealight fits the tin dish, the stones close a ring at the stated clearance and stand
-    taller than the flame, the lying dryer points at flame height and every marked distance leaves the dryer
-    clear of the stones.
+    taller than the flame, the snuffing lid fits inside the ring, the lying dryer points at flame height and every
+    marked distance leaves the dryer clear of the stones.
 Scope: Work in centimetres from the prepared geometry. Model the stones as ellipsoids and the flame as a fixed
     teardrop of the estimated height. The view freezes the set-up. It does not simulate the air stream, the
     flame or heat.
 Usage: Run make model campfire-windbreak or make render campfire-windbreak from the project root.
-Outputs: Print measurements and leave the ring with the dryer at the shown mark in the shared Blender studio.
-Failure: Reject a dish too small, an open or crowded ring, stones lower than the flame, a dryer aimed away from
+Outputs: Print measurements and leave the ring and the bare dish with the dryer at the shown mark in the shared Blender studio.
+Failure: Reject a dish too small, an open or crowded ring, stones lower than the flame, a lid that jams in the ring, a dryer aimed away from
     the flame or a mark that brings the dryer too close to the stones.
 Used by: The studio for the sheltered campfire card and the chapter preview.
 """
@@ -46,14 +46,14 @@ def _paving(d):
     size = d["slab"]
     tones = [material("Concrete slab", (0.52, 0.52, 0.5), (0.9, 0.9, 0.9), 0.01, 0.85)]
     tones.append(material("Concrete slab light", (0.6, 0.59, 0.56), (0.9, 0.9, 0.9), 0.01, 0.85))
-    box("Joint bed", (40, 0, -2.5), (4 * size, 3 * size, 3), material("Grit", (0.2, 0.2, 0.19), (3, 3, 3), 0), 0)
+    box("Joint bed", (40, size / 2, -2.5), (4 * size, 4 * size, 3), material("Grit", (0.2, 0.2, 0.19), (3, 3, 3), 0), 0)
     for i, x in enumerate((-20, 20, 60, 100)):
-        for j, y in enumerate((-size, 0, size)):
+        for j, y in enumerate((-size, 0, size, 2 * size)):
             box("Paving slab", (x, y, -2), (size - 0.5, size - 0.5, 4), tones[(i + j) % 2], 0.3)
 
 
-def _tealight(d):
-    """Stand the tealight in the dish and return the flame's lowest and highest points."""
+def _tealight(d, y, lit):
+    """Stand a tealight in its dish at the given lane and return the flame's lowest and highest points."""
     if d["tealight_radius"] >= d["dish_radius"] - 1:
         raise ValueError("The tealight must stand inside the dish with room around it")
     tin = material("Tin", (0.72, 0.72, 0.7), (20, 20, 20), 0.002, 0.3)
@@ -63,7 +63,7 @@ def _tealight(d):
         radius=d["dish_radius"],
         depth=wall_height,
         end_fill_type="NOTHING",
-        location=(0, 0, wall_height / 2),
+        location=(0, y, wall_height / 2),
     )
     wall = bpy.context.object
     wall.name = "Dish wall"
@@ -71,17 +71,19 @@ def _tealight(d):
     shell = wall.modifiers.new("Sheet", "SOLIDIFY")
     shell.thickness = d["dish_wall"]
     floor = d["dish_wall"]
-    flat_disc("Dish floor", (0, 0, floor / 2), d["dish_radius"], floor, tin)
+    flat_disc("Dish floor", (0, y, floor / 2), d["dish_radius"], floor, tin)
     cup = material("Aluminium cup", (0.8, 0.8, 0.82), (30, 30, 30), 0.001, 0.25)
-    flat_disc("Tealight cup", (0, 0, floor + d["tealight_height"] / 2), d["tealight_radius"], d["tealight_height"], cup)
+    flat_disc("Tealight cup", (0, y, floor + d["tealight_height"] / 2), d["tealight_radius"], d["tealight_height"], cup)
     wax = material("Wax", (0.95, 0.94, 0.9), (8, 8, 8), 0.002, 0.5)
     top = floor + d["tealight_height"]
-    flat_disc("Wax", (0, 0, top + 0.01), d["tealight_radius"] - 0.1, 0.02, wax)
+    flat_disc("Wax", (0, y, top + 0.01), d["tealight_radius"] - 0.1, 0.02, wax)
     wick = material("Wick", (0.08, 0.06, 0.05), (10, 10, 10), 0.001)
-    flat_disc("Wick", (0, 0, top + d["wick"] / 2), 0.06, d["wick"], wick, sides=12)
+    flat_disc("Wick", (0, y, top + d["wick"] / 2), 0.06, d["wick"], wick, sides=12)
     base = top + d["flame_base"]
+    if not lit:
+        return base, base + d["flame_height"]
     bpy.ops.mesh.primitive_uv_sphere_add(
-        segments=32, ring_count=16, radius=1, location=(0, 0, base + d["flame_height"] / 2)
+        segments=32, ring_count=16, radius=1, location=(0, y, base + d["flame_height"] / 2)
     )
     flame = bpy.context.object
     flame.name = "Flame"
@@ -125,6 +127,9 @@ def _ring(d, flame_top):
     lowest = height * min(shape[2] for shape in _SHAPES)
     if lowest - flame_top < d["min_flame_cover"]:
         raise ValueError("The lowest stone must still cover the flame")
+    if not d["dish_radius"] < d["lid_radius"] < min(inner) - 0.5:
+        raise ValueError("The lid must cover the dish and fit inside the ring")
+    print(f"Lid {2 * d['lid_radius']:g} cm in a {2 * min(inner):.2f} cm opening")
     gap = 2 * radius * sin(2 * pi / n) - length
     print(
         f"Ring of {n} stones at {radius:g} cm: joints {joint:.2f} cm, {min(inner) - d['dish_radius']:.2f} cm from dish, "
@@ -134,7 +139,7 @@ def _ring(d, flame_top):
     return radius + depth / 2
 
 
-def _dryer(d, distance, outer, flame):
+def _dryer(d, distance, outer, flame, lane):
     """Lay the dryer on its side with the nozzle tip at the mark and check its aim and clearance."""
     axis = d["dryer_radius"]
     low, high = flame
@@ -142,28 +147,30 @@ def _dryer(d, distance, outer, flame):
         raise ValueError("The lying dryer must point at flame height")
     if distance - outer < d["min_dryer_gap"]:
         raise ValueError(f"The dryer at {distance:g} cm comes too close to the stones")
-    plastic = material("Dryer plastic", (0.05, 0.42, 0.55), (20, 20, 20), 0.003, 0.35)
+    plastic = material("Dryer plastic", (0.8, 0.1, 0.07), (20, 20, 20), 0.003, 0.35)
+    grey = material("Dryer nozzle", (0.08, 0.13, 0.18), (20, 20, 20), 0.003, 0.4)
+    blue = material("Dryer handle", (0.05, 0.3, 0.75), (20, 20, 20), 0.003, 0.35)
     nozzle_x = distance + d["nozzle_length"] / 2
     nozzle = beveled_cylinder(
-        "Nozzle", (nozzle_x, 0, axis), d["nozzle_radius"], d["nozzle_length"], plastic, horizontal=True
+        "Nozzle", (nozzle_x, lane, axis), d["nozzle_radius"], d["nozzle_length"], grey, horizontal=True
     )
     barrel_x = distance + d["nozzle_length"] + d["dryer_length"] / 2
-    beveled_cylinder("Barrel", (barrel_x, 0, axis), d["dryer_radius"], d["dryer_length"], plastic, horizontal=True)
+    beveled_cylinder("Barrel", (barrel_x, lane, axis), d["dryer_radius"], d["dryer_length"], plastic, horizontal=True)
     grip_x = distance + d["nozzle_length"] + 0.6 * d["dryer_length"]
-    grip_y = -(d["dryer_radius"] + d["handle_length"] / 2 - 0.5)
+    grip_y = lane - (d["dryer_radius"] + d["handle_length"] / 2 - 0.5)
     grip_size = (d["handle_width"], d["handle_length"], d["handle_height"])
-    box("Handle", (grip_x, grip_y, d["handle_height"] / 2), grip_size, plastic, 0.8)
+    box("Handle", (grip_x, grip_y, d["handle_height"] / 2), grip_size, blue, 0.8)
     tip = mesh_bounds(nozzle)[0][0]
     _close(f"Nozzle at {distance:g} cm", tip, distance)
     print(f"Dryer at {distance:g} cm: axis {axis:g} cm high, {distance - outer:.2f} cm clear of the stones")
     return grip_x, grip_y - d["handle_length"] / 2
 
 
-def _chalk(d):
-    """Draw chalk lines across the dryer's path at each distance."""
+def _chalk(d, lane):
+    """Draw chalk lines across the dryer's path at each distance from one wick."""
     chalk = material("Chalk", (0.95, 0.95, 0.92), (15, 15, 15), 0)
     for distance in d["distances"]:
-        box("Chalk mark", (distance, 0, 0.01), (d["chalk_width"], d["chalk_length"], 0.02), chalk, 0)
+        box("Chalk mark", (distance, lane, 0.01), (d["chalk_width"], d["chalk_length"], 0.02), chalk, 0)
 
 
 def assemble() -> None:
@@ -172,11 +179,15 @@ def assemble() -> None:
     if sorted(d["distances"], reverse=True) != d["distances"] or d["shown"] not in d["distances"]:
         raise ValueError("List the marks from far to near and show one of them")
     _paving(d)
-    flame = _tealight(d)
+    lane = d["lane_gap"]
+    flame = _tealight(d, lane, True)
+    _tealight(d, 0, False)
     outer = _ring(d, flame[1])
+    if lane - d["dish_radius"] < outer:
+        raise ValueError("The bare dish must stand clear of the ring")
     for distance in d["distances"]:
         before = set(bpy.data.objects)
-        grip = _dryer(d, distance, outer, flame)
+        grip = _dryer(d, distance, outer, flame, lane)
         if distance != d["shown"]:
             for part in set(bpy.data.objects) - before:
                 bpy.data.objects.remove(part, do_unlink=True)
@@ -184,12 +195,13 @@ def assemble() -> None:
             cord = grip
     insulated_lead(
         "Cord",
-        [(cord[0], cord[1], 0.4), (cord[0] + 10, cord[1] - 12, 0.2), (95, -50, 0.2)],
+        [(cord[0], cord[1], 0.4), (cord[0] + 8, cord[1] - 6, 0.2), (110, 10, 0.2)],
         material("Cord", (0.1, 0.1, 0.1), (10, 10, 10), 0.001),
     )
-    _chalk(d)
+    _chalk(d, lane)
+    _chalk(d, 0)
     lid = material("Steel lid", (0.7, 0.7, 0.72), (20, 20, 20), 0.002, 0.3)
-    flat_disc("Snuffing lid", (-12, 32, 0.5), d["lid_radius"], 1, lid)
-    flat_disc("Lid knob", (-12, 32, 1.8), 1.6, 1.6, material("Knob", (0.1, 0.1, 0.1), (10, 10, 10), 0.002))
-    light((-50, -90, 120), (15, 0, 3), 60000, 80)
+    flat_disc("Snuffing lid", (28, 17, 0.5), d["lid_radius"], 1, lid)
+    flat_disc("Lid knob", (28, 17, 1.8), 1.6, 1.6, material("Knob", (0.75, 0.08, 0.06), (10, 10, 10), 0.002))
+    light((-50, -90, 120), (25, 18, 3), 60000, 80)
     light((70, 60, 100), (10, 0, 3), 25000, 70)

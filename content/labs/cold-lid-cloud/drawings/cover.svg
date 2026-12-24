@@ -1,22 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="286" viewBox="0 30 600 286">
-  <rect data-map="hide" x="1" y="31" width="598" height="284" rx="18" fill="#E8F4F7"/>
-  <!-- Kitchen table edge and the tray. Scale about 10.6 px per cm. -->
-  <path data-map="hide" d="M1 276H599V315H1Z" fill="#D9B48A"/>
-  <path d="M110 246H490L478 266H122Z" fill="#C9D3DA" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M104 240H496V248H104Z" fill="#DFE6EA" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <!-- The clear bowl: 20 cm across inside, 9 cm tall. -->
-  <path d="M190 150H410L363 240H237Z" fill="#E3F1F6" fill-opacity="0.75" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <!-- Lukewarm water 3 cm deep. -->
-  <path d="M224 206H376L360 234H240Z" fill="#9FD3E8" stroke="#1C62A4" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M234 214Q252 210 270 214" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
-  <!-- The dry glass lid, 24 cm across, resting on the rim. -->
-  <path d="M173 153Q300 99 427 153Q300 107 173 153Z" fill="#CFE6EE" fill-opacity="0.85" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M281 108H319V127H281Z" fill="#2A2F36" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <!-- Ice cubes in a closed freezer bag around the knob. -->
-  <path d="M244 99H270V125H244Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M330 99H356V125H330Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M265 92H289V114H265Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M312 92H336V114H312Z" fill="#DDF1FF" stroke="#4F8FC0" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M236 124Q232 86 300 84Q368 86 364 124Q300 132 236 124Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M286 84L284 74H316L314 84" fill="#FFFFFF" fill-opacity="0.6" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A bag of ice on the glass lid of a bowl of water</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="18" fill="#E8F4F7"/>
+  <path data-map="hide" d="M0 268H720V282Q720 300 702 300H18Q0 300 0 282Z" fill="#E3C49C"/>
+  <path d="M150.0 247.0L159.8 268.0H560.2L570.0 247.0H558.8L553.2 261.0H166.8L161.2 247.0Z" fill="#DFE6EA" stroke="#4A6273" stroke-width="3"/>
+  <path d="M214.4 135.0L277.4 261.0H442.6L505.6 135.0Z" fill="#E3F1F6" stroke="#4A6273" stroke-width="3"/>
+  <path d="M260.6 210.6L283.0 252.6H437.0L459.4 210.6Z" fill="#9FD3E8" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M424.4 214.8L410.4 248.4H432.8L451.0 214.8Z" fill="#7DBFDC" stroke="#7DBFDC" stroke-width="0.5"/>
+  <path d="M334.8 107.3V75.1H385.2V107.3Z" fill="#3A4650" stroke="#153449" stroke-width="3"/>
+  <path d="M192.0 143.7Q360.0 63.9 528.0 143.7Q360.0 79.3 192.0 143.7Z" fill="#CBE1EA" stroke="#4A6273" stroke-width="3"/>
+  <path d="M269.0 112.6Q267.6 62.2 318.0 60.8Q360.0 58.0 402.0 60.8Q452.4 62.2 451.0 112.6Q360.0 95.8 269.0 112.6Z" fill="#F3FAFD" stroke="#4A6273" stroke-width="3"/>
+  <rect x="334.8" y="74.8" width="50.4" height="32.2" rx="0" fill="#3A4650" stroke="#153449" stroke-width="3"/>
+  <g data-symbol="scene/ice" transform="translate(299.8 107.7) scale(0.813953 0.813953)">
+<g transform="translate(-32 -54)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 24L34 14L54 22V46L30 56L10 46Z" fill="#D8F0FB" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M30 34L54 22V46L30 56Z" fill="#A8D8F0"/>
+<path d="M10 24L30 34L54 22M30 34V56" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
+<path d="M10 24L34 14L54 22V46L30 56L10 46Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 32V41M20 44L24 46" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+</g>
+<!-- end scene/ice -->
+  </g>
+  <g data-symbol="scene/ice" transform="translate(420.2 107.7) scale(0.813953 0.813953)">
+<g transform="translate(-32 -54)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 24L34 14L54 22V46L30 56L10 46Z" fill="#D8F0FB" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M30 34L54 22V46L30 56Z" fill="#A8D8F0"/>
+<path d="M10 24L30 34L54 22M30 34V56" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
+<path d="M10 24L34 14L54 22V46L30 56L10 46Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 32V41M20 44L24 46" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+</g>
+<!-- end scene/ice -->
+  </g>
+  <g data-symbol="scene/ice" transform="translate(337.6 102.1) scale(0.813953 0.813953)">
+<g transform="translate(-32 -54)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 24L34 14L54 22V46L30 56L10 46Z" fill="#D8F0FB" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M30 34L54 22V46L30 56Z" fill="#A8D8F0"/>
+<path d="M10 24L30 34L54 22M30 34V56" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
+<path d="M10 24L34 14L54 22V46L30 56L10 46Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 32V41M20 44L24 46" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+</g>
+<!-- end scene/ice -->
+  </g>
+  <g data-symbol="scene/ice" transform="translate(382.4 102.1) scale(0.813953 0.813953)">
+<g transform="translate(-32 -54)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 24L34 14L54 22V46L30 56L10 46Z" fill="#D8F0FB" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M30 34L54 22V46L30 56Z" fill="#A8D8F0"/>
+<path d="M10 24L30 34L54 22M30 34V56" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
+<path d="M10 24L34 14L54 22V46L30 56L10 46Z" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 32V41M20 44L24 46" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+</g>
+<!-- end scene/ice -->
+  </g>
+  <path d="M274.6 102.8Q276.0 77.6 309.6 74.8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <path d="M449.6 111.2L463.6 108.4V87.4L445.4 87.4Z" fill="#64B5F6" stroke="#1F4E86" stroke-width="2.4"/>
 </svg>

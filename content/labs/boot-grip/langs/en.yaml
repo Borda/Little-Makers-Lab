@@ -1,29 +1,34 @@
 title: Boot sole pattern
-question: 🔮 Predict – Which sole holds on the ribs longer?
+question: 🔮 Predict – How high is the ramp when the smooth or striped sole slides?
 materials:
   - item: 📦 Stiff cardboard
-    detail: 30 × 18 cm ramp and 2 pads, 7 × 4 cm
-  - item: 📦 Corrugated cardboard
-    detail: exposed ridges for the ramp and 3 strips
-  - item: 🟨 Tape
+    detail: 30 × 18 cm, 2 of 7 × 4 cm
+  - item: 📦 Corrugated card
+    detail: 30 × 18 cm, ribs bare
+  - item: 🍝 Dry spaghetti
+    detail: 3 pieces, 4 cm each
+  - item: 🟨 Sticky tape
 tools:
   - item: 🧱 Lightweight block
-  - item: 📏 Ruler and pencil
-  - item: ✂️ Scissors for an adult
+    detail: at most 5 cm long
+  - item: 📏 Ruler
+    detail: 30 cm
+  - item: ✂️ Scissors and pencil
   - item: 🧵 Cloth
 steps:
-  - 🧑 An adult cuts the pieces. Tape ridges across the ramp. Put the cloth at the lower end.
-  - Tape 3 strips to one pad. Tape the block onto the pad you want to test first. Mark the start.
-  - Put the block at the start. 🧑 The adult lifts the ramp to at most 12 cm. Hold the ruler. Call ‘stop’ at a slide.
-  - ✅ Record the height. Swap pads under the same block for 3 rounds. If it never slips, write “above 12 cm”.
-rows: [Round, Smooth (cm), Pattern (cm)]
+  - 🧑 An adult cuts the card. Tape ribs across the ramp and its low end to the floor. Put the cloth there.
+  - Tape 3 pieces of spaghetti to one sole as strips, and just 3 tapes to the other.
+  - Say your guess in cm for both. Tape the block to the smooth sole and set it at the start.
+  - 🧑 An adult holds the ruler. Lift the ramp, to 20 cm at most. Stop at a slide. ✅ Write the height, or “above 20 cm”. Swap soles for 3 rounds.
+rows: [Round, Smooth (cm), With strips (cm)]
 variants: ["1", "2", "3"]
-reason: The strips brace against the ribs; the smooth pad slides. Boot treads grip the same way.
-help: Measure on a dry floor. Cut the parts. Stop if the ramp shifts. Keep feet off it.
+reason: The strips push against the ribs, which hold them back. The smooth sole rests only on the rib tops. Football boot studs push against turf in a similar way. Was your guess right?
+help: Cut the card and bare the ribs beforehand. Test on a dry floor. Stop if the ramp shifts. Keep feet off it.
 challenges:
-  - Call ‘stop’ at the first slide.
-  - How many cm apart were two slides?
-  - Guess a slide with lengthwise strips. Test to 12 cm.
+  child: How many cm separate the smooth sole’s lowest and highest slide?
+  teen: Turn the strips to point downhill. Guess the height and measure it.
+easier: Leave the ramp flat. Slide both soles along it with a finger and compare what you feel.
+next: The sole pushed on ribs. Will notebook pages hold too?
 how: 🛠️ Prepare the soles
 why: 💡 Understand the tread
 test: 🧪 Compare the soles
@@ -32,17 +37,38 @@ gap: Maximum ramp height
 construction:
   - [
       "Prepare the pieces",
-      "🧑 An adult cuts a 30 × 18 cm ramp, two 7 × 4 cm pads, a ribbed cover and three 3 mm × 4 cm strips, then peels the top paper off the cover. Match the pads.",
+      "🧑 An adult cuts the ramp and the corrugated card to 30 × 18 cm and two soles to 7 × 4 cm. They peel the top paper off the corrugated piece. If it sticks, they dampen it and let the cardboard dry. Run a finger over the ribs.",
     ]
   - [
-      "Turn the ribs across",
-      "Lay the ramp on a dry floor. Tape the cover at the edges with the ribs running between the long sides. Put the cloth at the lower end.",
+      "Tape the ribs to the ramp",
+      "Lay the corrugated card on the ramp, ribs up. The ribs run from one long edge to the other. Tape it at the edges. Tape one whole short edge of the ramp to a dry floor. This is the lower edge. Lay the cloth in front of it.",
     ]
   - [
-      "Add three raised strips",
-      "Leave one pad smooth. Tape one strip across the middle of the other pad. Add a strip on either side, spacing their centres 2 cm apart.",
+      "Mark the grooves",
+      "Lay a sole on the ribs with its shorter side along them and hold it still. Mark three grooves on its edge in pencil. Always skip one groove between them. Draw lines from the marks across the sole. Mark the other sole the same way.",
     ]
   - [
-      "Check the grooves",
-      "Find a start where the strips fit the grooves. Choose your first pad and tape the block to its centre. Move the same block when swapping pads. Keep the strips facing down.",
+      "Snap the spaghetti",
+      "Snap off three straight pieces, 4 cm each. Each is as long as the sole is wide. Lay them on the lines of one sole. Leave the other without spaghetti.",
+    ]
+  - [
+      "Tape the strips",
+      "Cut six tapes, 6 cm each. Press three over the pieces of spaghetti and three on the lines of the other sole. Fold the ends to the back. Both soles now have the same tape. Only the strips differ.",
+    ]
+  - [
+      "Find the start",
+      "Lay the sole, strips down, about 3 cm from the upper edge of the ramp. Move it until the strips drop into the grooves. Draw a start line above it. Stick the block to the middle of a sole with a loop of tape. Both soles start at the line, always tapes down.",
+    ]
+  - [
+      "Lift the ramp",
+      "Mark 20 cm on the ruler with tape. 🧑 An adult stands it with zero on the floor at the upper edge. Lift the ramp from below, slowly and without jerks. As soon as the block moves, stop. Read the height of the bottom edge of the ramp. Stop lifting at the 20 cm mark. Then lay the ramp down and move the block to the other sole.",
+    ]
+checks:
+  - [
+      "The sole rocks",
+      "The strips sit on the ribs. Move the sole until they drop into the grooves and correct the start line.",
+    ]
+  - [
+      "The ramp slips away",
+      "Stop lifting at once. Lay the ramp down and tape its lower edge to the floor again. Repeat the round.",
     ]

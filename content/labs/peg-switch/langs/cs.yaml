@@ -1,30 +1,32 @@
 title: Kolíčkový vypínač
-question: 🔮 Odhadni – Kdy žárovka svítí?
+question: 🔮 Odhadni – Co udělá žárovka, když kolíček stiskneš?
 materials:
   - item: 🧷 1 dřevěný kolíček
-    detail: s pružinou
+    detail: s pružinou, 7 cm
   - item: 🩶 2 proužky alobalu
-    detail: 2 × 6 cm
-  - item: 🟨 2 kousky pásky
+    detail: 2 × 6 cm, ustřihni si je
+  - item: 🟨 4 kousky pásky
+    detail: 3 cm, 2 na vylepšení
   - item: 🔋 1 alkalická AA
-    detail: 1,5 V, jen ke stavebnici
+    detail: 1,5 V, jen ke stavebnici
 tools:
-  - item: ✂️ Nůžky a 📏 pravítko
-  - item: 🔆 Půjčená stavebnice
-    detail: držák AA, žárovka 1,5 V v objímce, 3 izolované vodiče s krokosvorkami
+  - item: ✂️ Nůžky, 📏 pravítko a ✏️ tužka
+  - item: 🔆 Půjčená stavebnice (volitelně)
+    detail: držák AA, žárovka 1,5 V v objímce, 3 izolované vodiče s krokosvorkami
 steps:
-  - Přelož alobaly na 2 × 3 cm. 🟨 Přilep je dovnitř čelistí jako na obrázku. Konce nech vyčnívat na opačné strany a místa dotyku odkrytá.
-  - "Vyber polohu pro znamení „vstup“. Tipni světlo. Bez sady sleduj dotyk alobalů."
-  - 🧑 Ukaž cestu od + přes alobaly a žárovku k −. Dospělý zapojí obvod. Ty stiskni držadla a pusť je.
-  - ✅ Dospělý hned vyjme AA. Zapiš ano či ne v každé poloze. Vyšel tip?
+  - Přelož proužky podél na šířku 1 cm. Zasuň první proužek 2 cm mezi čelisti. Ohni ho ven a přilep. Volný konec odehni. Druhý dej na druhou čelist.
+  - "Vyber polohu pro znamení „vstup“. Do tabulky zapiš tipy: svítí, nebo nesvítí?"
+  - 🧑 Dospělý zapojí obvod bez AA. Projeď prstem od + přes alobaly a žárovku k −. 🧑 Dospělý vloží AA.
+  - Sleduj žárovku v klidu. Stiskni držadla. Pusť je. 🧑 Dospělý hned vyjme AA. Zapiš výsledky, bez stavebnice dotyk alobalů. ✅ Vyšel ti tip?
 rows: [Kolíček, Můj tip, Výsledek]
 variants: [V klidu, Stisk držadel, Po puštění]
-reason: Pružina uzavře cestu po alobalu od + k −. Stisk otevře mezeru a cestu přeruší. Tak pracuje i vypínač.
-help: Zapojte bez AA na suchém stole. Nikdy do zásuvky. Nespojte póly přímo. Při zahřátí skončete.
+reason: Pružina tiskne alobaly na sebe. Proud projde od + k −, a tak žárovka svítí. Stisk udělá mezeru, kterou proud neprojde, a tak žárovka zhasne. Mezeru dělá i vypínač na zdi.
+help: Zapojte na suchu bez AA. AA vložte podle značek. Nikdy do zásuvky. Nespojte póly přímo. Při zahřátí skončete.
+easier: Bez baterie mladší dítě mačká kolíček a hlásí, kdy se čelisti otevřou.
+next: Kolíček zavřel mezeru. Zkus ji teď zavřít lžící.
 challenges:
-  - "Dej znamení při stisku a puštění."
-  - "Shoduje se první a třetí zápis?"
-  - "Bez AA tipni šířku mezery. Změř ji při 3 stiscích."
+  child: Bez AA změř 3× mezeru mezi špičkami. O kolik mm se liší?
+  teen: Bez AA přelep alobaly na konce držadel. Kdy se dotknou? Tipni a ověř.
 how: 🛠️ Postav vypínač
 why: 💡 Pochop vypínač
 test: 🧪 Zkus tři polohy
@@ -33,17 +35,34 @@ gap: Do držáku
 construction:
   - [
       "Přelož dva proužky",
-      "Odměř na alobalu dva proužky 2 × 6 cm a ustřihni je. Každý přelož napůl a uhlaď ohyb. Teď měří 2 × 3 cm.",
+      "Na alobal narýsuj tužkou dva proužky 2 × 6 cm. Vystřihni je. Každý přelož podél napůl a přejeď ohyb prstem. Teď měří 1 × 6 cm.",
     ]
   - [
-      "Přilep kontakty",
-      "Stiskni držadla. Na vnitřní stranu každé čelisti přilep jeden obdélník. Pásku dej jen na kraj. Uprostřed se musí potkat holé plochy alobalu.",
+      "Zasuň první proužek",
+      "Polož kolíček na bok. Jednou rukou stiskni držadla. Druhou zasuň proužek 2 cm mezi čelisti. Pružiny se nesmí dotknout. Pusť držadla. Kolíček proužek podrží.",
     ]
   - [
-      "Zkontroluj konce",
-      "Podívej se na kolíček shora. Jeden konec alobalu vyčnívá doleva a druhý doprava. Ani jeden se nesmí dotýkat kovové pružiny.",
+      "Ohni a přilep",
+      "Ohni proužek přes špičku na vnější stranu horní čelisti. Ustřihni 3 cm pásky a přilep ho napříč. Konce pásky přitiskni na boky čelisti. Volný konec alobalu odehni od kolíčku.",
     ]
   - [
-      "Ukaž cestu",
-      "🧑 S prázdným držákem dospělý spojí + s jedním koncem alobalu a druhý konec přes žárovku s −. Svorky drží od sebe. Bez sady sleduj čelisti z boku.",
+      "Přidej druhý proužek",
+      "Stiskni držadla a zasuň druhý proužek 2 cm mezi první proužek a dolní čelist. Pusť držadla. Ohni ho přes dolní čelist a přilep zvenku 3 cm pásky. Holé alobaly teď leží na sobě.",
+    ]
+  - [
+      "Projdi cestu",
+      "🧑 Dospělý nechá držák prázdný. Spojí + s horním alobalem, dolní alobal se žárovkou a žárovku s −. Každá svorka drží volný konec alobalu a jiné svorky se nedotýká. Projeď celou cestu prstem.",
+    ]
+  - [
+      "Vlož baterii",
+      "🧑 Dospělý vloží AA tak, aby + ležel u + a − u −. Ty drž kolíček jen za dřevěná držadla. Vyzkoušej všechny tři polohy. 🧑 Dospělý pak AA hned vyjme.",
+    ]
+checks:
+  - [
+      "Alobaly se dotýkají i při stisku",
+      "🧑 Dospělý vyjme AA. Stiskni držadla a přihlaď odchlíplý konec tužkou zpět k čelisti.",
+    ]
+  - [
+      "Žárovka nesvítí v žádné poloze",
+      "🧑 Dospělý vyjme AA. Svorku přendá z pásky na holý alobal a zkontroluje i ostatní spoje.",
     ]

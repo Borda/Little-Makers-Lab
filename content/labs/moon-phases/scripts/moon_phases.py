@@ -5,7 +5,7 @@ Scope: Read centimetres from out/geometry.json and place the observer at ball he
     edge of the table. The line to the lamp represents its centre, not the spread of light from
     the diffuser. This is a tabletop analogy, not a scale model of the Moon's orbit.
 Usage: Run make model moon-phases or make render moon-phases at the repository root.
-Outputs: Add the central trial to the shared studio and print the measurements for all positions.
+Outputs: Add the first trial to the shared studio and print the measurements for all positions.
 Failure: Raise ValueError on an unsupported ball, incorrect contact or reversed phase order.
 Used by: tools/studio.py in the isolated lab directory prepared by tools/build.py.
 """
@@ -57,7 +57,7 @@ def _lamp(base):
     part("Shade", pivot + 3 * axis, rim, 3, 6.6, paint)
     part("Shade rim", rim - 0.55 * axis, rim, 6.75, 6.75, trim)
     part("Diffuser", rim, rim + 0.08 * axis, 6.25, 6.25, glass)
-    light(rim + 0.1 * axis, rim + axis, 29000, 8)
+    light(rim + 0.1 * axis, rim + axis, 32000, 8)
     source = bpy.context.object
     source.data.shape = "DISK"
     source.data.color = (1, 0.82, 0.57)
@@ -86,7 +86,7 @@ def _tube(bore, wall, height):
 
 
 def assemble() -> None:
-    """Check the three views and the intermediate challenge, then show the centre position."""
+    """Check the three views and the intermediate challenge, then show the first position."""
     d = dimensions()
     r = d["ball_diameter"] / 2
     if not 0 < d["bore"] < 2 * r or min(d["wall"], d["tube_height"], d["reach"]) <= 0:
@@ -101,7 +101,7 @@ def assemble() -> None:
     ball.data.materials.append(material("White foam", (0.88, 0.9, 0.93), (9, 9, 9), 0.02, 0.92))
     bpy.ops.object.shade_smooth()
     angles = {}
-    for angle in (-45, -22.5, 45, 0):
+    for angle in (-22.5, 0, 45, -45):
         tube.location = Vector((sin(radians(angle)), cos(radians(angle)), 0)) * d["reach"]
         ball.location = eye + tube.location
         bpy.context.view_layer.update()
@@ -120,9 +120,11 @@ def assemble() -> None:
         )
     if not angles[-45] > angles[-22.5] > 90 > angles[0] > angles[45] > 0:
         raise ValueError("The three positions must show progressively more of the lit side")
-    desk = material("Midnight blue desk", (0.035, 0.085, 0.18), (0.2, 6, 8), 0.02)
+    desk = material("Midnight blue desk", (0.09, 0.19, 0.34), (0.2, 6, 8), 0.02)
     box("Table", (-15, 47, -1), (156, 94, 2), desk, 0.4)
     box("Backdrop", (0, 96, 40), (700, 4, 240), desk, 0)
-    bpy.context.scene.world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.14
-    light((-72, -15, 51), (-64, 10, 12), 5300, 26)
-    light((4, 52, 33), (0, 34, 11), 950, 20)
+    bpy.context.scene.world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.055
+    # A narrow beam shows the lamp and misses the ball, so only the lamp itself lights the Moon.
+    light((-72, -15, 51), (-64, 10, 12), 6000, 12)
+    bpy.context.object.data.spread = radians(45)
+    light((-21, 43, 33), (-25, 25, 11), 15, 20)

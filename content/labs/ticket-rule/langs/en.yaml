@@ -1,25 +1,27 @@
 title: Ticket sorter
-question: 🔮 Predict – How many tickets get in if the mark must be red or round?
+question: 🔮 Predict – How many tickets get in if a red or round mark is enough?
 materials:
   - item: 📄 4 white cards
-    alternative: clean paper scraps
+    alternative: paper scraps of equal size
 tools:
-  - item: ✏️ 2 pencils
+  - item: 🌈 2 coloured pencils
     detail: – red and blue
     alternative: crayons
+  - item: ✏️ 1 pencil
 steps:
-  - "Line up four cards on a table. Draw a red circle on one and a red square on another. Choose the show you’re inviting people to."
-  - Colour them in. Draw blue outlines of the same shapes on the other two cards. Put the pencils down.
-  - 🧑 Listen to the rule. Write your guess. Slide each match forward.
-  - ✅ Count them. Write it beside your guess. Bring all four back and try the next rule.
-rows: [Mark, My guess, Let in]
+  - Draw a red circle on the first card and a red square on the second. Colour both shapes in.
+  - Draw a blue circle on the third, a blue square on the fourth. Leave both empty. That makes four tickets.
+  - Lay the tickets in a row. In each row of the table, write in pencil how many you think get in.
+  - ✅ Start with the row Red. Slide the tickets that fit the rule away from you. Write how many got in. Put the tickets back in line and try the next row.
+rows: [Rule, My guess, Let in]
 variants: [Red, Round, Red or round]
-reason: In round three, one match is enough. The red circle in the middle matches both. Let it into the cinema just once.
-help: Read one rule at a time. If colours look alike, pause and point out the filled shapes and outlines.
+reason: Was your guess right? “Or” lets in a ticket that fits at least one part of the rule. The left oval is for red, the right for round. The red circle fits both but gets in only once. Where do the other three go? At the zoo, a ticket or a pass will do.
+help: Your child reads the rules alone. Are the colours hard to tell apart? Show that red shapes are filled and blue ones empty.
 challenges:
-  - "Guard the door. Call out the symbol on the first ticket you let in."
-  - "How many more tickets got in during round three than round one?"
-  - "Predict the count after changing ‘or’ to ‘and’. Reset the same cards. Show which no longer get in."
+  child: Add up the results of the first two rows. How far is the sum from the third row? Find the ticket that causes it.
+  teen: Put the tickets back in line. Invent a rule with the word “and”. Say aloud how many will get in, then test it.
+easier: Guard the door and let in only red tickets. How many are there?
+next: One question sorted. Now each one halves the search.
 how: 🛠️ Build a queue of tickets
 why: 💡 Understand “or”
 test: 🧪 Test three rules

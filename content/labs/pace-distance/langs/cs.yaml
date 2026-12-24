@@ -1,28 +1,51 @@
 title: Vzdálenost podle kroků
-question: 🔮 Odhadni – Vyjde ti třikrát stejná vzdálenost, když ji změříš kroky?
+question: 🔮 Odhadni – O kolik cm se spleteš, když novou cestu změříš jen kroky?
 materials:
   - item: 🟨 Snímatelná páska
+    detail: 6 kousků
     alternative: křída
   - item: 📄 1 list papíru
 tools:
   - item: 📏 Svinovací metr
     detail: alespoň 5 m
   - item: ✏️ Tužka
+  - item: 🔢 Kalkulačka
 steps:
-  - 🧑 Na rovině odměř 5 m a označ konce. Přejdi úsek dvakrát běžnou chůzí. Počítej každý došlap včetně prvního na cílové čáře nebo za ní.
-  - 🧑 Dospělý vydělí na kalkulačce 1000 cm (to je 10 m) součtem kroků z obou průchodů. Zapiš délku jednoho kroku na celé cm.
-  - Vyber rovný úsek do 5 m. Označ konce. Přejdi ho 3× stejně a počítej kroky. 🧑 Dospělý násobí každý počet délkou kroku.
-  - ✅ Zapiš odhady v cm. Změř úsek metrem. Který odhad byl nejblíž?
+  - "Na suché rovině nalep pásku. Dej k ní špičky. Udělej 10 běžných kroků. Nalep pásku i před přední špičku."
+  - "Změř metrem od pásky k pásce. 🧑 Dospělý zkontroluje číslo. Škrtni poslední číslici: z 483 cm je krok 48 cm. Zapiš ho na papír."
+  - "Nalep nový start a cíl. Na papír tipni, o kolik cm se spleteš. Přejdi cestu 3×. Zapisuj kroky."
+  - "✅ Zapiš odhady: kroky × délka kroku. Změř cestu metrem. O kolik cm je nejlepší odhad vedle?"
 rows: [Pokus, Kroky, Odhad (cm)]
 variants: ["1", "2", "3"]
-reason: Délku kroku spočítáš z celé trasy a pak ji vynásobíš počtem kroků. Každý krok je ale trochu jiný, proto se odhady liší. Tak si turisté odhadují vzdálenost, když nemají metr.
-help: Ověřte pravidla a počasí. Vyberte suché místo bez provozu. Při změně podmínek zkuste volnou chodbu.
+reason: Kalkulačka počítá, jako by byly všechny kroky stejné. Tvoje jsou ale různě dlouhé a poslední může přesáhnout cíl. Proto bývá odhad kousek vedle. Vyšel ti tip? Kroky měří i lesníci.
+help: Ověřte pravidla a počasí. Vyberte suché místo bez provozu. Při změně podmínek jděte do volné chodby. Metr navíjejte pomalu.
 challenges:
-  - U cíle ohlas počet kroků.
-  - O kolik cm byl nejlepší odhad vedle?
-  - Tipni odhad při kratším kroku. Úsek neměň. Ověř.
-how: 🛠️ Připrav měřicí úsek
+  child: Přejdi cestu pomalu a pak svižně. O kolik kroků se počty liší?
+  teen: Dělej kratší kroky, ale počítej se starou délkou kroku. Tipni, kolik cm vyjde. Ověř.
+easier: Spočítej kroky od dveří ke stolu. Kolik jich bude cestou zpátky?
+next: Počty kroků se liší. Který z nich je uprostřed?
+how: 🛠️ Změř svůj krok
 why: 💡 Pochop rozdíl
 test: 🧪 Porovnej odhady
 improve: 🚀 Vylepši měření
-gap: Měřicí úsek
+gap: Příklad délky kroku
+construction:
+  - [
+      "Udělej 10 kroků",
+      "Utrhni 🟨 pásku dlouhou asi jako dvě tvoje chodidla. Nalep ji napříč jako start. Obě špičky dej těsně k ní. Vykroč. Až dopadne první noha, řekni „jedna“. Zastav se při „deset“.",
+    ]
+  - [
+      "Označ desátý krok",
+      "Nehýbej nohama. Dřepni si a nalep druhou 🟨 pásku napříč, těsně před špičku přední nohy. Dotýká se jí špička?",
+    ]
+  - [
+      "Změř a škrtni",
+      "Začátek 📏 metru přilep k okraji startu, kde byly špičky. Natáhni metr ke druhé pásce. Přečti všechny centimetry u okraje, kterého se dotkla špička. 🧑 Dospělý číslo zkontroluje. Bez poslední číslice je to délka kroku.",
+    ]
+  - [
+      "Projdi novou cestu",
+      "Nový cíl nalep asi stejně daleko jako předtím. Napiš tip. Postav se špičkami ke startu. Počítej i krok, kterým se dotkneš cíle nebo ho překročíš. Počet zapiš do řádku 1. Jdi znovu od startu. Na 🔢 kalkulačce třeba 9 × 48 cm = 432 cm.",
+    ]
+checks:
+  - [Metr nedosáhne k druhé pásce, "Nalep značku třeba u 200 cm. Od ní změř zbytek. Obě čísla sečti."]
+  - [„Jedna“ se ozve už na startu, "Na startu řekni „nula“. „Jedna“ řekni, až dopadne první noha."]

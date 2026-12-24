@@ -1,22 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 79" role="img">
-  <title>Three equal totals with progressively more from cup 1 and less from cup 2</title>
-  <g fill="#c4e7f2" stroke="#233e4b" stroke-width="1.5">
-    <rect x="2" y="2" width="216" height="22" rx="3"/>
-    <rect x="2" y="28" width="216" height="22" rx="3"/>
-    <rect x="2" y="54" width="216" height="22" rx="3"/>
-  </g>
-  <path d="M59 21l16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 12-12M113 47l16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 16-16m2 16 12-12M167 73l16-16m2 16 16-16m2 16 12-12" fill="none" stroke="#8dbdce" stroke-width="1.3"/>
-  <g fill="#f1b77e" stroke="#233e4b" stroke-width="1.5">
-    <path d="M56 2H5q-3 0-3 3v16q0 3 3 3h51Z"/>
-    <path d="M110 28H5q-3 0-3 3v16q0 3 3 3h105Z"/>
-    <path d="M164 54H5q-3 0-3 3v16q0 3 3 3h159Z"/>
-  </g>
-  <g fill="#233e4b">
-    <text text-anchor="middle" x="29" y="19" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">1</text>
-    <text text-anchor="middle" x="137" y="19" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">2</text>
-    <text text-anchor="middle" x="56" y="45" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">1</text>
-    <text text-anchor="middle" x="164" y="45" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">2</text>
-    <text text-anchor="middle" x="83" y="71" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">1</text>
-    <text text-anchor="middle" x="191" y="71" font-family="Noto Sans, sans-serif" font-size="17" font-weight="700">2</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 59" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three equal totals with progressively more water 1 and less water 2</title>
+  <text data-role="part" x="11" y="15.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">A</text>
+  <rect x="26" y="1" width="192" height="17" rx="3" fill="#A9DCF5" stroke="#1F4E86" stroke-width="1.5"/>
+  <path d="M74 1H29Q26 1 26 4V15Q26 18 29 18H74Z" fill="#F5A54A" stroke="#9C2F22" stroke-width="1.5"/>
+  <text data-role="part" x="50" y="14.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14.5">1</text>
+  <text data-role="part" x="146" y="14.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14.5">2</text>
+  <text data-role="part" x="11" y="35.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">B</text>
+  <rect x="26" y="21" width="192" height="17" rx="3" fill="#A9DCF5" stroke="#1F4E86" stroke-width="1.5"/>
+  <path d="M122 21H29Q26 21 26 24V35Q26 38 29 38H122Z" fill="#F5A54A" stroke="#9C2F22" stroke-width="1.5"/>
+  <text data-role="part" x="74" y="34.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14.5">1</text>
+  <text data-role="part" x="170" y="34.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14.5">2</text>
+  <text data-role="part" x="11" y="55.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">C</text>
+  <rect x="26" y="41" width="192" height="17" rx="3" fill="#A9DCF5" stroke="#1F4E86" stroke-width="1.5"/>
+  <path d="M170 41H29Q26 41 26 44V55Q26 58 29 58H170Z" fill="#F5A54A" stroke="#9C2F22" stroke-width="1.5"/>
+  <text data-role="part" x="98" y="54.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14.5">1</text>
+  <text data-role="part" x="194" y="54.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14.5">2</text>
 </svg>

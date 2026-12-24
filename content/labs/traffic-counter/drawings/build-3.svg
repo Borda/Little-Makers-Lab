@@ -1,20 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<!-- Cut the wedge as matching card layers and stack them to meet the side of the car. -->
-<path d="M75 41H131V104Z" fill="#b79be0" stroke="#153449" stroke-width="2.5"/>
-<path d="M75 24H131M75 21V27M131 21V27M146 41V104M143 41H149M143 104H149" stroke="#1c62a4" stroke-width="2"/>
-<text x="103" y="19" font-family="Noto Sans" font-size="23" font-weight="bold" text-anchor="middle" fill="#153449">1.6 cm</text>
-<text x="155" y="79" font-family="Noto Sans" font-size="23" font-weight="bold" fill="#153449">1.8 cm</text>
-<path d="M237 39H267V48H237Z" fill="#b79be0" stroke="#153449" stroke-width="2"/>
-<path d="M237 48H267V57H237Z" fill="#b79be0" stroke="#153449" stroke-width="2"/>
-<path d="M237 57H267V66H237Z" fill="#b79be0" stroke="#153449" stroke-width="2"/>
-<path d="M237 66H267V75H237Z" fill="#b79be0" stroke="#153449" stroke-width="2"/>
-<path d="M237 75H267V84H237Z" fill="#b79be0" stroke="#153449" stroke-width="2"/>
-<path d="M279 39V84M276 39H282M276 84H282" stroke="#1c62a4" stroke-width="2"/>
-<text x="289" y="70" font-family="Noto Sans" font-size="23" font-weight="bold" fill="#153449">1.5 cm</text>
-<!-- The long arm swings at the right hinge, while the left tip drives the tooth. -->
-<path d="M20 120L53 125L47 142L62 149L42 170L29 155L16 161Z" fill="#249492" stroke="#153449" stroke-width="2.5"/>
-<path d="M68 137H355V166H208V191H179V166H68Z" fill="#b79be0" stroke="#153449" stroke-width="2.5"/>
-<path d="M55 151H148" fill="none" stroke="#9a6b26" stroke-width="7"/>
-<path d="M137 142H151V160H137ZM311 130H339V170H311Z" fill="#ffd23f" stroke="#925932" stroke-width="2"/>
-<path d="M133 191H179V215Z" fill="#b79be0" stroke="#153449" stroke-width="2.5"/>
+  <title>Outline of the lever</title>
+  <path d="M100.0 126.8L182.2 126.8L182.2 217.2L248.0 167.9L248.0 126.8L354.8 126.8L360.3 118.6L365.8 126.8L374.0 126.8L374.0 72.0L100.0 72.0Z" fill="#BBA3E8" stroke="#4B3588" stroke-width="2.5"/>
+  <circle cx="319.2" cy="99.4" r="4.384" fill="#FFFFFF" stroke="#4B3588" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M100 27L374 27M100 21L100 33M374 21L374 33" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="209.6" y="18" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">100 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M88 72L88 126.8M94 72L82 72M94 126.8L82 126.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="79" y="107.4" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">20 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M100 137.8L178.2 137.8M100 131.8L100 143.8M178.2 131.8L178.2 143.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="135.62" y="164.76" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">30 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M182.2 117.2L248 117.2M182.2 112.2L182.2 122.2M248 112.2L248 122.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="215.08" y="107.21" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">24 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M258 131.8L258 165.9M264 131.8L252 131.8M264 165.9L252 165.9" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="266.96" y="163.9" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">15 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M258 169.9L258 217.2M264 169.9L252 169.9M264 217.2L252 217.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="266.96" y="200.56" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">18 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M319.2 62L374 62M319.2 56L319.2 68M374 56L374 68" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="346.6" y="53" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">20 mm</text>
+  </g>
 </svg>

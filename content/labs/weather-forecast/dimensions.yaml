@@ -1,12 +1,15 @@
-# Centimetres, except the dates and temperatures in °C.
-sheet_width: 19
-sheet_depth: 9.2
-sheet_thickness: 0.035
-row_pitch: 1.5
-column_pitch: 3.8
-strip_width: 16
-strip_depth: 1.2
-strip_thickness: 0.08
+# Centimetres, except the days in June and the temperatures in °C. The table has the size printed on the card.
+page_width: 10.2
+page_depth: 4.6
+page_thickness: 0.02
+table_width: 7.6
+table_depth: 3.73
+row_pitch: 0.745
+row_depth: 0.67
+column_pitch: 2.04
+strip_width: 9
+strip_depth: 1.125
+strip_thickness: 0.06
 dates: [5, 6, 7]
 daily_highs:
   - [29, 28, 25]

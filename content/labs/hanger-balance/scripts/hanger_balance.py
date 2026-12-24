@@ -2,7 +2,7 @@
 
 Purpose: Check the equal suspension arms and clearance for level and tilted poses.
 Scope: Build a symmetric hanger and two identical cups from geometry in centimetres. The mass
-    arrangement shows how to place the objects. The scene does not calculate their mass, needle
+    arrangement leaves the eraser side down and gives no answer to the question on the card. The scene does not calculate their mass, needle
     sensitivity, hinge friction or tape strength, so it cannot predict the child's pencil count.
 Usage: Run make model hanger-balance or make lab hanger-balance from the repository root.
 Outputs: Add the hook, beam, bridles, cups, reference objects, support and lighting to the studio.
@@ -10,10 +10,11 @@ Failure: Raise ValueError when suspension geometry is unequal or allowed poses l
 Used by: The shared Blender studio for model checks and the chapter and lab opening views.
 """
 
-from math import cos, isclose, pi, radians, sin, sqrt
+from math import atan2, cos, isclose, pi, radians, sin, sqrt
 
 import bpy
-from mathutils import Vector
+from liquids import clear_wall
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 
@@ -83,8 +84,22 @@ def _check_fit(d, cups, hanger, points):
         )
 
 
+def _tip(d, frame, sides):
+    """Turn the hanger about the rail and carry each upright cup with its notch."""
+    turn = Matrix.Rotation(-radians(d["test_tilt_degrees"]), 4, "Y")
+    pivot = Matrix.Translation((0, 0, d["pivot"]))
+    pose = pivot @ turn @ pivot.inverted()
+    for obj in frame:
+        obj.matrix_world = pose @ obj.matrix_world
+    for x, parts in zip((-d["arm"], d["arm"]), sides, strict=True):
+        notch = Vector((x, 0, d["pivot"] - d["drop"]))
+        shift = pose @ notch - notch
+        for obj in parts:
+            obj.matrix_world = Matrix.Translation(shift) @ obj.matrix_world
+
+
 def assemble() -> None:
-    """Leave a level scale with an eraser and coloured pencils in the studio scene."""
+    """Check the level scale, then leave it tipped by the eraser with one pencil on the other side."""
     d = dimensions()
     arm, side, top = d["arm"], d["hanger_width"] / 2, d["pivot"]
     notch = top - d["drop"]
@@ -106,36 +121,56 @@ def assemble() -> None:
     hanger = _rod("Notched hanger", silhouette, 0.43, plastic)
     hook = [(0.0, 0, top - 4.7), (-2.3, 0, top - 2.5)]
     hook.extend((2.3 * cos(pi * (1 - i / 19)), 0, top - 2.5 + 2.3 * sin(pi * (1 - i / 19))) for i in range(20))
-    _rod("Hook", hook, 0.34, plastic)
-    rack = material("Enamel rack", (0.72, 0.83, 0.86), (4, 4, 4), 0.004)
+    hook_wire = _rod("Hook", hook, 0.34, plastic)
+    rack = material("Enamel rack", (0.36, 0.47, 0.52), (4, 4, 4), 0.004)
     _rod("Drying rail", [(0, -26, top - 0.87), (0, 34, top - 0.87)], 0.48, rack)
 
-    paper = material("Oat paper", (0.86, 0.61, 0.34), (11, 11, 11), 0.018)
+    clear = material("Clear plastic", (0.9, 0.95, 1.0), (11, 11, 11), 0.0)
+    clear_wall(clear)
+    edge = material("Blue cup rim", (0.16, 0.42, 0.72), (11, 11, 11), 0.0)
     tape = material("Masking tape", (1.0, 0.8, 0.28), (12, 12, 12), 0.005)
     cord = material("Green twine", (0.045, 0.29, 0.17), (13, 13, 13), 0.038)
     rim = d["cup_rim"] / 2
     end = rim - 0.09
-    # Reserve 1.5 cm at each end for the portions pinned against the cup by tape.
-    rise = sqrt((d["bridle"] / 2 - 1.5) ** 2 - end**2)
+    # Tape pins 1.5 cm at each end. About 0.6 cm bends over the arm, one half in front and one behind.
+    bend = 0.55
+    rise = sqrt((d["bridle"] / 2 - 1.5 - 0.6) ** 2 - (end - bend) ** 2)
     base = notch - rise - d["cup_height"] + 0.45
-    cups = []
+    cups, sides = [], []
     for x in (-arm, arm):
-        cups.append(_cup("Paper cup", d, x, base, paper))
+        before = set(bpy.data.objects)
+        cups.append(_cup("Paper cup", d, x, base, clear))
+        ring = [(x + rim * cos(pi * i / 24), rim * sin(pi * i / 24), base + d["cup_height"]) for i in range(49)]
+        _rod("Cup rim", ring, 0.11, edge)
         end_z = base + d["cup_height"] - 0.45
-        _rod("Cup bridle", [(x - end, 0, end_z), (x, 0, notch), (x + end, 0, end_z)], 0.067, cord)
-        for side in (-1, 1):
-            box("Tape tab", (x + side * end, 0, end_z - 0.67), (0.12, 1.4, 1.55), tape, 0.03)
-        box("Notch tape", (x, 0, notch + 0.16), (0.72, 0.94, 0.19), tape, 0.05)
+        # The handle straddles the arm, then turns the free cup a little toward the reader.
+        fx, fy = -end * sin(radians(35)), -end * cos(radians(35))
+        over = [(x, -bend, notch + 0.1), (x, 0, notch + 0.52), (x, bend, notch + 0.1)]
+        _rod("Cup handle", [(x + fx, fy, end_z), *over, (x - fx, -fy, end_z)], 0.12, cord)
+        for sign in (-1, 1):
+            spot = (x - sign * fx * 1.03, -sign * fy * 1.03, end_z - 0.6)
+            tab = box("Tape tab", spot, (1.4, 0.12, 1.5), tape, 0.03)
+            tab.rotation_euler.z = atan2(fy, fx) + pi / 2
+        box("Notch tape", (x, 0, notch + 0.58), (1.1, 1.3, 0.12), tape, 0.05)
+        sides.append(set(bpy.data.objects) - before)
     eraser = material("Coral eraser", (0.81, 0.11, 0.15), (9, 9, 9), 0.008)
-    box("Eraser", (-arm, -0.5, base + 0.8), (3.3, 2.3, 1.32), eraser, 0.16)
-    for x, y, color in [(0, 0, (0.85, 0.2, 0.03)), (-0.75, -0.45, (0.1, 0.35, 0.79)), (0.72, 0.25, (0.42, 0.08, 0.56))]:
-        pencil = material("Coloured lacquer", color, (15, 15, 4), 0.014)
-        _rod(
-            "Coloured pencil", [(arm + x, y, base + 0.14), (arm + x, y, base + 0.14 + d["pencil_length"])], 0.31, pencil
-        )
+    sides[0].add(box("Eraser", (-arm, -0.3, base + 0.98), (3.3, 2.1, 1.6), eraser, 0.16))
+    # A short pencil leans from the base to the far side of the rim.
+    foot, lean = Vector((arm - 1.3, 0, base + 0.5)), radians(14)
+    tip = Vector((sin(lean), 0, cos(lean)))
+    length = d["pencil_length"]
+    lacquer = material("Red lacquer", (0.75, 0.06, 0.04), (15, 15, 4), 0.014)
+    wood = material("Pencil wood", (0.86, 0.66, 0.42), (15, 15, 4), 0.014)
+    sides[1].add(_rod("Pencil", [foot, foot + tip * (length - 1.5)], 0.37, lacquer))
+    bpy.ops.mesh.primitive_cone_add(radius1=0.37, radius2=0.06, depth=1.5, location=foot + tip * (length - 0.75))
+    point = bpy.context.object
+    point.rotation_euler.y = lean
+    point.data.materials.append(wood)
+    sides[1].add(point)
 
     bpy.context.view_layer.update()
     _check_fit(d, cups, hanger, [silhouette[3], silhouette[7]])
+    _tip(d, [hanger, hook_wire], sides)
     floor = material("Pale sage floor", (0.56, 0.69, 0.60), (9, 9, 9), 0.006)
     box("Floor", (0, 0, -0.75), (170, 170, 1.5), floor, 0.1)
     light((-29, -23, 58), (0, 0, 23), 23000, 25)

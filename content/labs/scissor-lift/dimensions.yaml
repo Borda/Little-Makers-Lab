@@ -1,13 +1,18 @@
-# Centimetres. Measure the horizontal spacing from the centre of one rail to the other.
-strip_length: 15
-strip_width: 2
+# Centimetres. Measure the spacing between the centres of the two bottom straws.
+strip_length: 16.5
+strip_width: 2.5
 board: 0.22
-rail_length: 8
-rail_radius: 0.4
+hole_distance: 14
+rail_length: 10
+rail_radius: 0.3
 rail_wall: 0.04
+pivot_hole_radius: 0.35
+inner_strip_offset: 3
+outer_strip_offset: 3.5
 deck_length: 18
 deck_depth: 8
-split_pin_radius: 0.10
-pivot_hole_radius: 0.15
-pivot_gap: 0.08
+deck_overhang: 4
+track_length: 16
+track_depth: 4.5
 spacings: [13, 11, 9]
+challenge_spacing: 7

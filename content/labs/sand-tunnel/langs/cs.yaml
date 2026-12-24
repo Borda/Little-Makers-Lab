@@ -1,29 +1,43 @@
 title: Tunel pod pískem
-question: 🔮 Odhadni – Zůstane vjezd kulatý, až vytáhneš trubku?
+question: 🔮 Odhadni – Jaký tvar bude mít vjezd, až z tunelu vytáhneš ruličku?
 materials:
-  - item: 🧻 3 stejné kartonové trubky
-    detail: délka 10 cm, průměr 4 cm
-  - item: 🏖️ 250 ml vlhkého písku na hraní
+  - item: 🧻 3 stejné suché ruličky
+    detail: od toaletního papíru, asi 10 cm dlouhé a 4 cm široké
+  - item: 🏖️ Vlhký písek na hraní
+    detail: 350 ml, velký hrnek
 tools:
-  - item: 🍽️ Nízký tác
-    detail: aspoň 24 × 20 cm
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
+  - item: 🍽️ Tác s nízkým okrajem
+    detail: aspoň 24 × 20 cm
+  - item: 📏 Pravítko, ✏️ tužka a 🥄 lžíce vody
 steps:
-  - 🧑 S dospělým dej tác na stůl. Trubku polož tak, aby jeden konec mířil k tobě, 10 cm od bližšího okraje.
-  - Lehce upěchuj písek kolem trubky i 1 cm nad ní. Oba konce nech 2 cm vyčnívat.
-  - Nakresli vjezd. Trubku pomalu přitáhni k sobě a odlož. ⏳ Za 5 s kresli znovu. Vyber, který vjezd nakreslíš.
-  - Stejný písek použij ještě dvakrát. Pokaždé stav stejně se suchou trubkou.
-rows: [Pokus, S trubkou, Bez trubky]
+  - Polož ruličku na tác. Jeden konec míří k tobě, 10 cm od okraje.
+  - Upěchuj písek kolem ruličky i 1 cm nad ni. Oba konce vyčnívají 2 cm. Vyber si lehké, nebo pevné pěchování pro všechny pokusy.
+  - Nakresli vjezd do tabulky. Pak pomalu vytáhni ruličku k sobě.
+  - ⏳ Napočítej do pěti a nakresli vjezd znovu. Platí i zasypaný. Pokus zopakuj ještě dvakrát, vždy se suchou ruličkou. Pak si umyj ruce.
+rows: [Pokus, S ruličkou, Po 5 s bez ní]
 variants: ["1", "2", "3"]
-reason: Vyšel ti tip? Trubka podpírá strop. I bez ní mohou zrnka držet pohromadě díky drobným můstkům z vody. Tak drží i hrad z vlhkého písku.
-help: Ověřte, že je písek čistý a mírně vlhký. Pokud práší, pokus zastavte. Nakonec si s dítětem umyjte ruce.
+reason: Rulička podpírá strop. Když ji vytáhneš, musí se zrnka udržet sama. Spojují je drobné můstky z vody. Kde nestačí, písek spadne. Vyšel ti tip? Najdi na pískovišti hrad. Co ho drží?
+help: Ověřte, že je písek čistý a mírně vlhký. Pokud práší, pokus zastavte. Dohlédněte na mytí rukou.
 challenges:
-  - Nakresli vlak, který by projel tvým vjezdem.
-  - Ukaž oba obrázky. Změř výšku před vytažením a po 5 s.
-  - Tipni nový pokles při silnějším pěchování. Zachovej písek i velikost suché trubky. Změř za 5 s.
+  child: Změř výšku vjezdu před vytažením a po 5 s. O kolik milimetrů se změnila?
+  teen: Změň jen pěchování, lehké za pevné nebo naopak. Tipni výšku po 5 s a změř ji.
+easier: Mladší stavitel pěchuje písek dlaní a nahlas počítá do pěti.
+next: Strop tunelu znáš. Teď nech spadnout strop jeskyně!
 how: 🛠️ Postav tunel
 why: 💡 Pochop, co drží strop
 test: 🧪 Vyzkoušej a nakresli
 improve: 🚀 Vylepši tunel
-gap: Písek nad trubkou
+gap: Písek nad ruličkou
+construction:
+  - [
+      "Vyzkoušej písek",
+      "Naber hrst písku a zmáčkni ji. Otevři dlaň. Drží písek pohromadě? Můžeš stavět. Práší? Přestaň a zavolej dospělého.",
+    ]
+  - [
+      "Zasyp boky",
+      "Nasyp písek z obou stran k ruličce. Přitlač ho dlaní, nejdřív na jedné a pak na druhé straně. Oba konce ruličky vyčnívají 2 cm. Uvnitř není žádný písek.",
+    ]
+  - ["Přidej strop", "Přisypej písek přes ruličku a upěchuj ho. Přilož pravítko zepředu. Sahá písek 1 cm nad ruličku?"]
+checks:
+  - ["Písek se v dlani rozpadá.", "Přimíchej lžíci vody. Zmáčkni novou hrst a zkus to znovu."]
+  - ["Rulička táhne písek s sebou.", "Vezmi suchou ruličku a táhni ji pomaleji, rovně po tácu. Pokus zopakuj."]

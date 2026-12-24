@@ -1,25 +1,34 @@
 title: Vzory na prstech
-question: 🔮 Odhadni – Kam tě dovede čára, když ji sleduješ až do konce?
+question: 🔮 Odhadni – Na bříšku prstu máš tenké čáry. Kam jedna z nich vede?
 materials:
-  - item: 📄 1 kus pauzovacího papíru
+  - item: 📄 1 list se vzory
+    detail: další strana
+  - item: 📄 1 pauzovací papír A4
+    alternative: pečicí papír
+  - item: 📎 2 kancelářské sponky
 tools:
   - item: ✏️ Tužka
     alternative: pastelka
+  - item: 📏 Pravítko
 steps:
-  - Polož kartu na osvětlený stůl. Přilož pauzovací papír přes vzor A.
-  - Vyber jednu dráhu jako hádanku. U A, B a C tipni, kudy vede čára od tečky.
-  - Vyjeď od tečky po její čáře. Obtahuj ji, dokud neskončí nebo se nevrátíš k tečce.
-  - ✅ Zapiš, jestli čára vede napříč, vrací se na stejnou stranu, nebo se uzavře. Posuň papír na další vzor.
-rows: [Vzor, Můj tip, Dráha čáry]
+  - Na list se vzory polož pauzovací papír. Nahoře je sepni dvěma sponkami.
+  - Najdi u A červenou tečku. Kam dojde její čára? Nakresli tam křížek. Zapiš tip, třeba dokola, zpátky, nebo na druhou stranu.
+  - Papír přidrž rukou. Od tečky obtahuj pořád stejnou čáru. Zastav na jejím konci, nebo zpátky u tečky.
+  - ✅ Zapiš, kam čára došla. Potom zkus stejně B a C.
+rows: [Vzor, Můj tip, Kam čára došla]
 variants: [A, B, C]
-reason: Tvar lišty určuje její dráhu. Na prstu tak poznáš vzory jako oblouk, smyčka nebo vír.
-help: Používejte jen vymyšlené kresby z karty. Při únavě očí si dejte pauzu.
+reason: Čáry na prstech vznikly před narozením a srovnaly se podle tvaru bříška. Kulaté bříško dalo vír jako A, nakloněné smyčku jako C a ploché oblouk jako B. Sedl tvůj tip? Který vzor má tvůj palec?
+help: Skutečné otisky nesbírejte. Pečicí papír ustřihněte na A4. Při únavě očí si dejte pauzu.
 challenges:
-  - Ukaž start tajné trasy. Po tipu odkryj obtah.
-  - Kolik tras vede z jedné strany na druhou?
-  - Tipni počty tras. Posuň papír na D, E a F. Trasy obtáhni stejně od teček.
-how: 🛠️ Připrav papír na obkreslení
-why: 💡 Pochop tvary lišt
+  child: Změř, jak daleko je křížek od konce čáry, u A od tečky. U kterého vzoru je to nejvíc?
+  teen: Tipni a obtáhni D, E a F. Které se podobají A nebo C, ale čára končí jinde?
+easier: Jeď po čáře jen prstem, bez pauzovacího papíru. Kde se zastaví?
+next: Prst má čáry, list ze stromu žilky. Jaký otisk nechá?
+craft_title: List se vzory
+craft_link: List se vzory
+craft_hint: Nic nevystřihuj. Polož na list pauzovací papír a obtahuj čáry od červených teček. Rámeček kolem E má stranu 5 cm.
+how: 🛠️ Připrav papír a obtahuj
+why: 💡 Pochop čáry na prstech
 test: 🧪 Sleduj dráhu čáry
 improve: 🚀 Zkus další změnu
 gap: Vymyšlené vzory

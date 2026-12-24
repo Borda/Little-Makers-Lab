@@ -1,28 +1,55 @@
 title: Route by cardinal directions
-question: 🔮 Predict – Where will you land on a turned grid if directions stay fixed?
+question: 🔮 Predict – Where will the same route end if you turn the grid?
 materials:
-  - item: 📄 1 sheet of paper
-    detail: squared
-  - item: 📄 1 scrap of paper
+  - item: 📄 1 sheet of A4 paper
+    detail: 5 mm squares
+  - item: 🌈 Red and blue coloured pencils
 tools:
-  - item: ✏️ Pencil
+  - item: 📏 20 cm ruler, ✏️ pencil, ✂️ scissors
   - item: 🧱 1 counter
-    alternative: bottle cap
+    alternative: small coin
 steps:
-  - Draw a 5 × 5 grid. Label A–E from the left, 1–5 from the top. Dot the top left corner. Centre the counter.
-  - Draw the compass rose on the scrap. Label its arrows N, E, S, W clockwise from the top. Keep the rose still.
-  - "Put the top edge of the grid north. Choose what the figure is looking for and guess the target. Call the route: 2 squares east, 1 north and 1 west."
-  - ✅ Note the landing. Turn only the grid a quarter turn clockwise. Guess, start at the centre and note the landing. Do it again.
-rows: [Grid turn, My guess, Landing]
-variants: [No turn, Quarter turn, Half turn]
-reason: The arrows stay fixed, so turning the grid shifts the square labels. On a walk you can turn your map to line it up with north.
-help: Use a level table. Help label the arrows. Keep the compass rose still.
+  - Cut out two squares. Rule a 5 × 5 grid on the larger one, with 3 cm squares. Colour A1.
+  - Draw the rose on the smaller one. Lay it 5 cm right of the grid, N away from you. Leave it there.
+  - "Put A1 top left and the counter on C3. Route: 2 squares east, 1 north, 1 west. Write three guesses in the table, such as A5. Go by the rose."
+  - ✅ Note the landing. Put the counter back on C3. Turn only the grid a quarter turn clockwise and go again. Repeat once more.
+rows: [Where A1 is, My guess, Landing]
+variants: [Top left, Top right, Bottom right]
+reason: You do not turn the rose, so east always points the same way. The grid turns, so the route ends on a different square. Were your guesses right? On a walk, turn your map's north to the north so its paths line up.
+help: Work on a level table. Watch the cutting. Help label the arrows and make sure the rose stays in place.
+easier: Leave the grid still. Someone calls directions, you move the counter by the rose.
+next: Will your own markers lead a friend round a corner?
 challenges:
-  - Call out what the figure found.
-  - Which coordinates came up?
-  - Guess and test at three quarter turns. Keep the compass fixed.
+  child: Find the first two landings on the grid. How many squares lie between?
+  teen: Put A1 top left, the counter on C3. Turn the grid three quarter turns clockwise. Guess the landing and test it.
 how: 🛠️ Prepare the map
 why: 💡 Understand direction
 test: 🧪 Compare landing squares
 improve: 🚀 Improve the route
 gap: Grid
+construction:
+  - [
+      "Cut out two squares",
+      "Use the ruler to draw a 19 × 19 cm square on the squared paper. Draw a 10 × 10 cm square beside it. Cut out both.",
+    ]
+  - [
+      "Rule the grid",
+      "Leave a 2 cm margin on every side of the larger square. Rule a 15 × 15 cm square inside. Every 3 cm, which is every 6 small squares, rule a line from top to bottom. Then rule the same lines from left to right.",
+    ]
+  - [
+      "Label the squares",
+      "Write A, B, C, D, E above the columns from the left. Write 1, 2, 3, 4, 5 beside the rows from the top. Colour square A1 red. It shows you which way the grid is turned.",
+    ]
+  - [
+      "Draw the compass rose",
+      "From the middle of the smaller square draw four arrows, each 3 cm long: red pointing up, the others blue. Write N for north by the red one. Going clockwise, write E (east), S (south) and W (west) by the blue ones.",
+    ]
+checks:
+  - [
+      "The counter ignores the rose",
+      "Are you going by the grid letters? Put the counter back on C3. Move it the way E points on the rose.",
+    ]
+  - [
+      "The rose turned with the grid",
+      "The red arrow should point away from you. Turn the rose back. Put the counter on C3 and start again.",
+    ]

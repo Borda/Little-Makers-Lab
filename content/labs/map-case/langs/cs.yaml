@@ -2,46 +2,62 @@ title: Mokrý obal mapy
 question: 🔮 Odhadni – Přes který mokrý obal přečteš víc značek?
 materials:
   - item: 📄 Papír A5
+    detail: třeba list ze sešitu
   - item: 🔳 2 stejné průhledné obaly
-    detail: na papír A5
-  - item: 💧 Trocha vody
+    detail: A5 nebo větší
+  - item: 💧 Trocha vody v hrnku
 tools:
-  - item: 🖊️ Tmavý fix
+  - item: 🖊️ Tmavý fix a 📏 pravítko
   - item: 🧴 Kapátko
     alternative: čajová lžička
   - item: 🍽️ Tác a utěrka
 steps:
-  - Nakresli trasu a 6 různých malých značek včetně cíle. Mapu vsuň do hladkého obalu.
-  - 🧑 Dospělý kápne zvenčí po kapce na první 3 značky. Ty shora spočítej, kolik jich vidíš celých.
-  - Obal osuš a přesuň mapu do zmačkaného a rozloženého obalu. Dospělý kápne stejně. Počítej celé tvary.
-  - ✅ Osuš obaly. Zkus a zapiš 3 páry. Střídej pořadí při stejném světle a pohledu.
-rows: [Kolo, Hladký, Pomačkaný]
-variants: ["1", "2", "3"]
-reason: Kapka je jako malá čočka a ohne světlo. Záhyby změní obrys nebo přidají odlesk. Stejně zkreslují výhled kapky na okně.
+  - Nakresli na papír cestu a na ni 6 různých značek vysokých 1 cm. Jeden obal zmačkej a zase rozlož.
+  - Zasuň mapu do hladkého obalu. Kolik značek uvidíš i s kapkami celých? Zapiš tip pro oba obaly.
+  - 🧑 S dospělým kápni jednu kapku na obal, nahoru na čáru každé značky. Shora spočítej celé a zapiš.
+  - ✅ Osuš obal. Přesuň mapu do zmačkaného a opakuj krok 3. Ve 2. kole začni zmačkaným.
+rows: [Kolo, Hladký, Zmačkaný]
+variants: [Můj tip, "1", "2"]
+reason: Kapka má oblý povrch a ohýbá světlo, které jde od čáry do oka. Čára pod ní proto vypadá jinak. Záhyb nakloní plast, a tak může světlo lampy odrazit do oka. Vyšel ti tip? Zkus i kapky na okně.
 help: Pomoc dospělého při práci s vodou důrazně doporučujeme. Pracujte na stole na tácu. Vodu hned utřete.
 challenges:
-  - Najdi cíl pod kapkou.
-  - Spočítej výhry každého obalu.
-  - Tipni počet při dvojité dávce. Osuš obal a ověř.
+  child: Sečti obě kola pro každý obal. O kolik se součty liší?
+  teen: Osuš obal s mapou. Tipni, kolik značek bude celých, když na každou dáš 2 kapky. Ověř.
+easier: Nakresli jen 3 značky a vyzkoušej jedno kolo.
+next: Co udělá kapka s písmenem? Vyrob lupu!
 how: 🛠️ Připrav mapu
 why: 💡 Pochop, co mění obraz
-test: 🧪 Porovnej značky
-improve: 🚀 Změň velikost kapek
+test: 🧪 Porovnej obaly
+improve: 🚀 Zkoumej dál
 gap: Značky na mapě
 construction:
   - [
       "Nakresli cestu",
-      "Polož papír A5 na šířku. Nakresli přes něj cestu se šesti různými značkami. Nech mezi nimi místo a zkus každou poznat podle obrysu.",
+      "Polož papír na šířku a nakresli přes něj cestu. Přikresli na ni 6 různých značek, třeba kolečko nebo hvězdu. Každá je vysoká 1 cm. Nech mezi nimi místo a fix nech zaschnout.",
     ]
   - [
-      "Připrav dva obaly",
-      "Jeden obal nech hladký. Druhý prázdný obal zmačkej v dlaních a zase rozlož. Najdi otvor a odděl obě vrstvy. Záhyby nech na místě.",
+      "Zmačkej jeden obal",
+      "Jeden obal nech hladký. Druhý prázdný obal zmačkej v dlani do koule a zase ho rozlož. Najdi jeho otvor a odděl obě vrstvy. Záhyby v něm nech.",
     ]
   - [
       "Zasuň mapu",
-      "Nech fix zaschnout. Otevři hladký obal a zasuň do něj mapu kresbou nahoru. Srovnej rohy papíru, aby žádná značka nezmizela pod švem.",
+      "Přidrž hladký obal. Chyť mapu za okraj a zasuň ji otvorem dovnitř, kresbou nahoru. Zajela celá? Polož obal na tác a do řádku Můj tip napiš pro každý obal číslo od 0 do 6.",
     ]
   - [
-      "Zaměř kapátko",
-      "🧑 S dospělým polož obal na suchý tác. Dívej se shora. Ukaž prázdným kapátkem na první tři značky zleva. Voda přijde jen na vnější stranu obalu.",
+      "Kápni na každou značku",
+      "🧑 Dospělý je u toho. Stiskni kapátko, ponoř ho do hrnku a povol. Lehkým stiskem kápni na obal jednu kapku tam, kde má značka nejvyšší místo čáry. Udělej to u všech 6 značek.",
+    ]
+  - [
+      "Spočítej celé značky",
+      "Dívej se přímo shora, pokaždé ze stejného místa. Navazuje čára pod kapkou na čáru vedle ní? Značku počítej. Je čára posunutá nebo ji zakrývá bílý odlesk? Značku nepočítej.",
+    ]
+  - [
+      "Osuš obal a vyměň ho",
+      "Přitiskni utěrku na kapky, až je obal suchý. Teprve potom vytáhni mapu a zasuň ji do druhého obalu. Mezi prvním a druhým kolem mapu nepřesouvej. Druhé kolo začíná obalem, ve kterém právě je.",
+    ]
+checks:
+  - ["Kapka spadla vedle čáry", "Osuš ji utěrkou. Drž kapátko těsně nad čárou a kápni znovu."]
+  - [
+      "Voda natekla k mapě a fix se rozpil",
+      "Vyndej mapu a osuš obal i zevnitř. Nakresli novou mapu. Před přesunem vždy osuš obal.",
     ]

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>A shirt card sits too low and crooked on the doll</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(150 20) scale(1.2)">
+    <rect x="0" y="0" width="60" height="150" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+    <circle cx="30" cy="23" r="18" fill="#683626" stroke="#683626" stroke-width="1"/>
+    <circle cx="13" cy="28" r="3.6" fill="#FFBA85" stroke="#8F4A26" stroke-width="1.5"/>
+    <circle cx="47" cy="28" r="3.6" fill="#FFBA85" stroke="#8F4A26" stroke-width="1.5"/>
+    <circle cx="30" cy="28" r="17" fill="#FFBA85" stroke="#8F4A26" stroke-width="1.5"/>
+    <path d="M14 22C18 7 42 7 46 22C38 20 34 17 30 14C26 18 21 21 14 22Z" fill="#683626" stroke="#683626" stroke-width="1"/>
+    <circle cx="24" cy="28" r="2" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <circle cx="36" cy="28" r="2" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <path d="M23 35Q30 42 37 35" fill="none" stroke="#153449" stroke-width="2"/>
+    <g transform="translate(0 50)">
+      <path d="M25 1H35V6H52L57 34H49L45 17V49H15V17L11 34H3L8 6H25Z" fill="#FFBA85" stroke="#8F4A26" stroke-width="1.8"/>
+      <path d="M18 6H24Q30 16 36 6H42L45 17V49H15V17Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+    </g>
+    <g transform="translate(0 100)">
+      <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+      <path d="M14 1H46V46H33V13H27V46H14Z" fill="#4689DD" stroke="#1F4E86" stroke-width="1.8"/>
+    </g>
+  </g>
+  <g transform="translate(164 98) rotate(9) scale(1.2)">
+    <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M4 4H22Q30 12 38 4H56V21H46V49H14V21H4Z" fill="#FF7859" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M41 21H45V48H15V44H41Z" fill="#E55D40" stroke="#E55D40" stroke-width="0.3"/>
+    <path d="M20.0 37.0H40.0L30 19.0Z" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+  </g>
+</svg>

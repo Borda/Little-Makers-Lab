@@ -1,38 +1,48 @@
 title: Markers past a bend
-question: 🔮 Predict – At which gap can you see the whole marker?
+question: 🔮 Predict – How much of the marker will show as you move it past the bend?
 materials:
-  - item: 📄 Paper at least 21 × 19 cm
+  - item: 📄 1 sheet of A4 paper
 tools:
   - item: 📦 Box
-    detail: 10 × 10 × 8 cm
-  - item: 🧱 Light 2 cm block
-  - item: 📏 Ruler and ✏️ pencil
+    detail: about 10 × 10 × 8 cm
+  - item: 🧱 1 light 2 cm block
+    alternative: playing die
+  - item: 📏 20 cm ruler and ✏️ pencil
 steps:
-  - 📏 Draw the L-shaped route. Set the box inside the bend, 3 cm from both lines.
-  - Mark the start 7 cm before the bend and points 3, 7, 12 cm past it (gaps of 10, 14, 19 cm from the start). Guess what you will see.
-  - 🧑 The adult holds the ruler upright at the start. Look for your marker with one eye 4 cm up. A helper moves the block.
-  - ✅ Write where you see the whole block. Repeat at the same eye height.
-rows: [Gap, My guess, Fully visible]
-variants: [10 cm, 14 cm, 19 cm]
-reason: The eye sees along a straight line. At some points the box lies on the line from eye to block and hides it. At others the line is clear, so you see it.
-help: Help set the eye height at a stable table. Lift your head and stop if uncomfortable.
+  - 📏 Lay the paper’s longer side on the table edge. Draw a road from it. Past the bend, mark 2, 4, 7 cm.
+  - Slide the box into the bend, 3 cm from both lines. Write three guesses in the table – whole, part, none.
+  - The block is the marker. Put it on dot 2. Crouch behind the start. Put one eye just above the edge, close the other.
+  - ✅ How much of the block do you see? Stand up and note it. Try dot 4, then 7. Neck hurts? Stop.
+rows: [Past the bend, My guess, I see]
+variants: [2 cm, 4 cm, 7 cm]
+reason: Light from the block flies straight to your eye. The box stops it, so you cannot see the covered part. Was your guess right? A friend hides behind a corner in the same way.
+help: Choose a firm table. The paper must lie exactly at the edge. If the child’s neck or back hurts, they should stop.
+easier: Draw nothing. Hide the block behind the box and find a place where you can see it.
+next: The box hid the block. What will a bear hide from light?
 challenges:
-  - "Call out: “Whole marker!”"
-  - Which spacing worked twice?
-  - Guess and count from 6 cm up.
-how: 🛠️ Set up your trail
-test: 🧪 Check the gaps
-why: 💡 Understand the bend view
+  child: Slide the block from dot 2 along the line until it hides. How many cm did it move?
+  teen: Set the box 6 cm from the first line. Guess and test all three dots again.
+how: 🛠️ Set up your road
+test: 🧪 Check three places
+why: 💡 Understand the view
 improve: 🚀 Improve visibility
-gap: Distance along route
+gap: Past the bend
 construction:
-  - ["Draw the route", "Draw a route with a bend on the paper as in the picture. Draw each line along the ruler."]
-  - ["Place the box", "Set the box in the inside corner of the route. Slide it 3 cm away from both lines."]
   - [
-      "Mark the points",
-      "Measure 7 cm back from the bend and make the start. Beyond the bend, make three dots at 3, 7 and 12 cm from the bend.",
+      "Draw the road",
+      "Lay the longer side of the paper exactly on the table edge. On the edge, measure 8 cm from the left corner and make a dot. This is the start. From it, draw the first line straight ahead, 14 cm. Turn right there and draw the second line, 10 cm. Keep the ruler’s zero at the bend, make dots at 2, 4 and 7 cm and write the numbers by them.",
     ]
   - [
-      "Find eye height",
-      "🧑 An adult holds the ruler upright at the start. Lower your head until your eye is 4 cm above the start. Close the other eye.",
+      "Slide in the box",
+      "Put the box on the paper and slide it into the bend. Use the ruler to measure the gap to the first line and then to the second. Both should be 3 cm.",
     ]
+  - [
+      "Find the place for your eye",
+      "Put the middle of the block on dot 2. Crouch in front of the table behind the start. Put your open eye right behind the start dot, just above the table edge. Your chin stays below the edge. Close the other eye. Return to the same place for each dot.",
+    ]
+checks:
+  - [
+      "The eye is far from the start",
+      "You are looking around the box from the side. Move your head so that your eye is right behind the start dot.",
+    ]
+  - ["The box stands crooked", "Someone bumped it. Line it up with the lines and measure both 3 cm gaps again."]

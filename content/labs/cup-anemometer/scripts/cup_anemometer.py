@@ -27,7 +27,7 @@ def _cylinder(name, location, radius, length, finish):
     return obj
 
 
-def _cup(d, side, arm_top, paper, rim_finish, tape, marker):
+def _cup(d, side, arm_top, paper, rim_finish, tape):
     """Model an open cup with its broad rim touching the cardboard arm."""
     angle = pi * side / 2
     radial = Vector((cos(angle), sin(angle), 0))
@@ -76,11 +76,6 @@ def _cup(d, side, arm_top, paper, rim_finish, tape, marker):
     bpy.context.collection.objects.link(tape_loop)
     band.materials.append(tape)
 
-    if side == 3:
-        # Put the contrasting mark on the top surface where the counter sees it.
-        mark = box("Tracking mark", tuple(rim - 1.15 * tangent + (r - 0.13) * up), (0.8, 1.5, 0.08), marker, 0.035)
-        mark.rotation_euler.z = angle
-
     low = min(mesh.vertices[n : 2 * n], key=lambda v: v.co.z).co
     if not isclose(low.z, arm_top, abs_tol=0.001) or abs(low.dot(tangent)) >= d["arm_width"] / 2:
         raise ValueError(f"{cup.name} rim must meet the top of its arm inside the tape joint")
@@ -102,9 +97,9 @@ def assemble() -> None:
 
     card = material("Brown corrugated card", (0.52, 0.30, 0.13), (16, 6, 12), 0.024)
     paper = material("Cream paper cup", (0.83, 0.74, 0.55), (13, 13, 13), 0.005)
-    rim = material("Cup rolled rim", (0.42, 0.65, 0.69), (10, 10, 10), 0.004)
-    tape = material("Amber tape", (0.89, 0.60, 0.17), (8, 8, 8), 0.003)
-    marker = material("Dark marker", (0.025, 0.065, 0.08), (4, 4, 4), 0.002)
+    rim = material("Cup rolled rim", (0.88, 0.82, 0.68), (10, 10, 10), 0.004)
+    tape = material("Clear tape", (0.66, 0.78, 0.84), (8, 8, 8), 0.003)
+    marked = material("Paper cup coloured red", (0.75, 0.10, 0.05), (13, 13, 13), 0.005)
     parts = []
     for layer, footprint in enumerate(((length, width), (width, length))):
         arm_z = pivot_top + thickness * (layer + 0.5)
@@ -119,7 +114,7 @@ def assemble() -> None:
             if arm.ray_cast(start, Vector((0, 0, -1)), distance=2 * thickness)[0] != should_hit:
                 raise ValueError("Each arm needs a clear bore and intact support beside it")
         for side in (layer, layer + 2):
-            parts.append(_cup(d, side, arm_z + thickness / 2, paper, rim, tape, marker))
+            parts.append(_cup(d, side, arm_z + thickness / 2, marked if side == 3 else paper, rim, tape))
 
     # Bounding rectangles give a conservative separation for each adjacent pair.
     bounds = [

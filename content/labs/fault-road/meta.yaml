@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: fault-road
 views:
   preview: { position: [12, -32, 46], target: [0, 1, 0.9], scale: 23, size: [1440, 880] }
   lab: { position: [12, -32, 46], target: [0, 1, 0.9], scale: 25, size: [1440, 760] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: expansion-joint
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A · B · C
+caption: 2 cm
 comparison: drawings/offsets.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

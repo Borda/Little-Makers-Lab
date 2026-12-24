@@ -1,30 +1,31 @@
 title: Wet sock warmth
-question: "🔮 Predict – Which sock keeps the bottle warmer?"
+question: "🔮 Predict – Which bottle stays warmer, the one in a dry sock or in a wet one?"
 materials:
-  - item: 🍼 2 matching PET bottles
-    detail: 0.5 l, with lids
-  - item: 🧦 2 matching socks
-    detail: identical
-  - item: 💧 Warm tap water
-    detail: not hot
+  - item: 🍼 2 matching bottles with lids
+    detail: 500 ml
+  - item: 🧦 2 matching adult socks
+    detail: 26 cm
+  - item: 💧 Warm tap water, 2 zip bags
+    detail: 3 l each
 tools:
-  - item: 🥣 Bowl and 🥛 jug
+  - item: 🥣 Bowl, 🫗 jug and 🔽 funnel
   - item: 🌡️ Kitchen thermometer
-    alternative: your hand
-  - item: 🕒 Clock or timer
+    alternative: your palms
+  - item: 🕒 Clock, 🛀 towel, 📏 ruler, ✏️ pencil
 steps:
-  - 🧑 An adult pours equal amounts of warm 💧 water from one 🥛 jug into both 🍼 bottles and caps them.
-  - 🧑 In a 🥣 bowl of water from that jug, the adult wets one 🧦 sock and wrings it out. Keep one dry.
-  - Pick a bottle for the trip. Put a sock on each. Set them 20 cm apart on the table.
-  - ⏳ After 20 min take off the socks. Dry the bottles. Feel both. Record which is colder or if they feel alike.
-rows: [Comparison, My guess, After 20 min]
-variants: [Colder bottle, Dry (°C), Wet (°C)]
-reason: Air in a dry sock slows heat loss. Water takes its place in a wet sock and carries heat away faster. Did you guess why wet socks feel cold?
-help: Stay with an adult near water. The adult pours warm tap water, not hot. Stop when your hand feels cold.
+  - 🧑 An adult brings a 🫗 jug and 🥣 bowl of warm water. Fill the 🍼 bottles equally high, close them.
+  - Wet one 🧦 sock in the bowl. Wring it until drips stop. Keep the other dry.
+  - Pull the socks over the lids to the table. Set them 20 cm apart. Mark your guess with a cross.
+  - ⏳ After 20 minutes undress and dry them. Hold one in each palm, then swap. Mark the warmer.
+rows: [Cross by the warmer, Dry, Wet]
+variants: [My guess, After 20 min, Thermometer (°C)]
+reason: Did you guess right? Air between the threads of a dry sock carries heat badly. Water in a wet one carries it better and takes more as it evaporates, so the bottle cools faster. So do wet feet.
+help: Run warm water, not hot. Test it on your wrist. Stay by it and wipe up spills. Does a hand feel cold? Stop. Keep bags away from small children.
+easier: Blow on a dry finger, then on a wet one. What do you feel?
+next: What slows the heat that creeps up to ice from below?
 challenges:
-  - Which sock would you change?
-  - Measure the °C gap if you have a thermometer.
-  - Guess the winner after swapping sides. Repeat with equally warm water.
+  child: Undress the bottles, open them and measure the water. How many °C apart are they?
+  teen: Renew the warm water with an adult. Wet the sock. Seal both dressed bottles in bags. Guess the gap, measure it.
 how: 🛠️ Dress the bottles
 why: 💡 Understand heat loss
 test: 🧪 Compare two socks
@@ -33,17 +34,17 @@ gap: Waiting
 construction:
   - [
       "Pour the water",
-      "🧑 An adult pours the same amount of warm tap water from one jug into both bottles. The adult tests it on the wrist and closes the bottles. Is the water level equally high in both?",
+      "🧑 An adult fills the jug and the bowl with warm water and tests it on the wrist. Put the funnel in the neck of a bottle. Hold the bottle and pour slowly until the water is just below the narrowing. Fill the other one the same way. Is the water equally high in both? Close them tightly.",
     ]
   - [
-      "Wet one sock",
-      "🧑 An adult dips one sock in a bowl of water from the same jug. Then the adult wrings it out. The other sock stays dry. Does the wet sock drip?",
+      "Wet and wring",
+      "Dip one whole sock into the bowl. Then twist it over the bowl: one hand turns towards you, the other away from you. Stop when it no longer drips. Keep the other sock in a dry place.",
     ]
   - [
       "Dress the bottles",
-      "Pull the dry sock over one bottle and the wet sock over the other. The sock reaches from the base over the lid. Is each bottle covered completely?",
+      "With dry hands, pull the dry sock over the lid of the first bottle. Pull the cuff down until it touches the table. Dress the other bottle in the wet sock the same way. Is each bottle covered completely?",
     ]
   - [
       "Stand and wait",
-      "Stand the bottles 20 cm apart, away from a radiator and a window. Put the wet one on the right. ⏳ Wait 20 minutes. Then take the bottles out of the socks and dry them. Compare them in your hands.",
+      "Slide the bottles until there are 20 cm between the sides of the socks. Are they away from a radiator, a window and the sun? In the My guess row, put a cross under the sock whose bottle will stay warmer. Start ⏳ 20 minutes. Then go on with step 4 on the first page. Are the bottles equally warm? Give both a cross.",
     ]

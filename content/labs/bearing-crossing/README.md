@@ -1,22 +1,23 @@
 # 🗺️ Finding my position
 
-A child standing between two landmarks knows one line they are on. A second pair can pinpoint their location. This indoor puzzle explores the intersection of two segments on a single map. The map-by-landmarks activity instead turns a map to match a view. Use the lower diagram as the play area and the upper pair as a worked example. Keep the two threads centred on the symbols. On screen, use two straight paper edges.
+A child who sees one landmark ahead and another exactly behind stands on the line between them. That line still holds many places. A second pair of landmarks leaves one. The child guesses a letter on a large printed map, stretches two threads and reads the letter where they cross. It is a game for the table, not a field method.
 
 ## 📐 Geometry
 
-Run `make model bearing-crossing`. Each 19 × 9 cm model map uses a centre origin. Circles lie on the horizontal axis. Squares and triangles define diagonals with opposite slopes. The three pairs cross at A (−2, 0), B (2, 0) and C (0, 1.5) cm. The lower drawing uses 24 drawing units per centimetre with the vertical axis reversed. Each segment contains two candidate sites and each pair shares exactly one. This geometric construction assumes perfectly aligned landmarks. It is a tabletop puzzle, not a field location method.
+Run `make model bearing-crossing`. The printed map measures 17 × 16 cm and its centre is the origin of all points in `dimensions.yaml`. Each thread passes over three letters. The model checks that circles and squares share only C, circles and triangles only B, and squares and triangles only F. A thread laid over the middle of the lake instead of the upper circle moves the first crossing by 30 mm. The model also rejects crowded letters, signs too close to the edge and threads that leave less than 8 cm for the coins. It does not test how well a child aligns the threads.
 
 ## 🧶 Preparation and trials
 
-Use leftover yarn or paper, an ordinary ruler and a pencil at a table. Estimated consumption under CZK 10. An adult can hold the ends steady. No field trip, electronics or full-size template are needed. Printed readability and child testing remain unverified.
+Lay the threads directly on the printed page. Nothing is cut out and the sheet can be used again. Three small coins on each end replace a helper. Small blocks work as well. Estimated consumption is under CZK 10. The timing, the grip of the coins and the readability for a child have not been tried.
 
 ## 🔬 Checked science
 
-- Straight lines in a plane that never meet are parallel, so two parallel threads give no crossing and no position.[^1] The source defines parallel lines; the card uses it for the challenge about parallel lines.
+- Straight lines in a plane that never meet are parallel, so two parallel threads give no crossing and no position.[^1] The oldest group draws two threads that do not cross, then moves one sign.
 - Two distinct straight lines that cross meet at exactly one point.[^2] The stretched threads model the two lines and pick out the single site they share. In field navigation, the crossing of measured bearings gives an estimated position.[^3]
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Cardboard contour map*. Set the time to 20 minutes instead of 15. Redraw the illustrations in the shared style. Remove the picture guide. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Finding my position* and revise the trial instructions.
 - Source the intersection of two bearings.
 - **v1.1** — Add checked-science section with sources on parallel lines and crossing threads.

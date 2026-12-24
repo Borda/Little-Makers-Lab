@@ -1,43 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="396" height="216" rx="14" fill="#f3f8fa"/>
-<g transform="translate(133 23) scale(1)">
-<path d="M-20 0v100q20 13 40 0V0Z" fill="#e8b87f" stroke="#153449" stroke-width="2.5" />
-<ellipse cx="0" cy="0" rx="20" ry="7" fill="#95603c" stroke="#153449" stroke-width="2.5"/>
-<path d="M-18 25L18 48M-18 66L18 89" fill="none" stroke="#b17f53" stroke-width="2" />
-<path d="M-18 86v15l-16 7h15l14 -6V91Z M9 91v13l14 7h14l-16 -10V86Z" fill="#ffd05d" stroke="#916121" stroke-width="1.7" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cloth square with a dot in the middle and a line across each corner</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="122" y="10" width="156.2" height="156.2" rx="1" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M200.1 12.8L200.1 21.6M200.1 28.6L200.1 37.3M200.1 44.3L200.1 53.1M200.1 60.1L200.1 68.8M200.1 75.8L200.1 84.6M200.1 91.6L200.1 100.4M200.1 107.4L200.1 116.1M200.1 123.1L200.1 131.9M200.1 138.9L200.1 147.6M200.1 154.6L200.1 163.4M124.8 88.1L133.6 88.1M140.6 88.1L149.3 88.1M156.3 88.1L165.1 88.1M172.1 88.1L180.8 88.1M187.8 88.1L196.6 88.1M203.6 88.1L212.4 88.1M219.4 88.1L228.1 88.1M235.1 88.1L243.9 88.1M250.9 88.1L259.6 88.1M266.6 88.1L275.4 88.1" fill="none" stroke="#8FDAD0" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M147.1 10.0L122.0 35.1" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <path d="M253.1 10.0L278.2 35.1" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <path d="M147.1 166.2L122.0 141.1" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <path d="M253.1 166.2L278.2 141.1" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <circle cx="200.1" cy="88.1" r="5" fill="#153449"/>
+  <g data-role="dimension">
+    <path d="M289.2 21L276.6 33.55M292.7 24.54L285.7 17.46M280.2 37.09L273.1 30.02" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="300.2" y="46" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">25 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M122 177.2L278.2 177.2M122 171.2L122 183.2M278.2 171.2L278.2 183.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="200.1" y="205.2" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">22 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M110 10L110 166.2M116 10L104 10M116 166.2L104 166.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="101" y="97.1" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">22 cm</text>
+  </g>
+  <g data-symbol="supplies/pen" transform="translate(228.1 60.1)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
 </g>
-<g transform="translate(347 23) scale(1)">
-<path d="M-20 0v100q20 13 40 0V0Z" fill="#e8b87f" stroke="#153449" stroke-width="2.5" />
-<ellipse cx="0" cy="0" rx="20" ry="7" fill="#95603c" stroke="#153449" stroke-width="2.5"/>
-<path d="M-18 25L18 48M-18 66L18 89" fill="none" stroke="#b17f53" stroke-width="2" />
-<path d="M-18 86v15l-16 7h15l14 -6V91Z M9 91v13l14 7h14l-16 -10V86Z" fill="#ffd05d" stroke="#916121" stroke-width="1.7" />
 </g>
-<g transform="translate(53 92) scale(1)">
-<path d="M-20 0v100q20 13 40 0V0Z" fill="#e8b87f" stroke="#153449" stroke-width="2.5" />
-<ellipse cx="0" cy="0" rx="20" ry="7" fill="#95603c" stroke="#153449" stroke-width="2.5"/>
-<path d="M-18 25L18 48M-18 66L18 89" fill="none" stroke="#b17f53" stroke-width="2" />
-<path d="M-18 86v15l-16 7h15l14 -6V91Z M9 91v13l14 7h14l-16 -10V86Z" fill="#ffd05d" stroke="#916121" stroke-width="1.7" />
-</g>
-<g transform="translate(267 92) scale(1)">
-<path d="M-20 0v100q20 13 40 0V0Z" fill="#e8b87f" stroke="#153449" stroke-width="2.5" />
-<ellipse cx="0" cy="0" rx="20" ry="7" fill="#95603c" stroke="#153449" stroke-width="2.5"/>
-<path d="M-18 25L18 48M-18 66L18 89" fill="none" stroke="#b17f53" stroke-width="2" />
-<path d="M-18 86v15l-16 7h15l14 -6V91Z M9 91v13l14 7h14l-16 -10V86Z" fill="#ffd05d" stroke="#916121" stroke-width="1.7" />
-</g>
-<path d="M149 29Q237 54 331 29Q310 68 251 86Q170 118 69 86Q109 72 149 29Z" fill="#6cc6bd" stroke="#153449" stroke-width="2.5" />
-<path d="M149 29Q178 70 200 75Q251 73 331 29M69 86Q161 100 200 75Q213 86 251 86" fill="none" stroke="#24797b" stroke-width="2" />
-<g transform="translate(149 29) scale(1)">
-<path d="M-9 -6l16 2 3 19 -12 1Z" fill="#ffd05d" stroke="#916121" stroke-width="1.7" />
-</g>
-<g transform="translate(331 29) scale(1)">
-<path d="M-9 -6l16 2 3 19 -12 1Z" fill="#ffd05d" stroke="#916121" stroke-width="1.7" />
-</g>
-<g transform="translate(69 86) scale(1)">
-<path d="M-9 -6l16 2 3 19 -12 1Z" fill="#ffd05d" stroke="#916121" stroke-width="1.7" />
-</g>
-<g transform="translate(251 86) scale(1)">
-<path d="M-9 -6l16 2 3 19 -12 1Z" fill="#ffd05d" stroke="#916121" stroke-width="1.7" />
-</g>
-<path d="M34 28L66 74m-12.6 -5.9L66 74l-1.1 -13.8" fill="none" stroke="#165fa2" stroke-width="4.5" />
-<path d="M237 25L253 73m-10.4 -9.2L253 73l2.8 -13.6" fill="none" stroke="#165fa2" stroke-width="4.5" />
+<!-- end supplies/pen -->
+  </g>
 </svg>

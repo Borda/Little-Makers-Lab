@@ -1,10 +1,10 @@
-# Centimetres. Radii from the pith to each dark outer edge.
-right: [0.8, 2.6, 3.5, 4.3]
-ahead: [0.8, 1.8, 3.6, 4.4]
-left: [0.8, 1.2, 2.7, 4.5]
-height: 2.4
-latewood: 0.12
-bark: 0.35
-strip_length: 8
-strip_width: 1
+# Centimetres. Radii from the pith to each dark outer edge, the same as on the full-size template.
+right: [1.2, 4.2, 5.7, 7.2]
+ahead: [1.2, 3.0, 5.6, 7.2]
+left: [1.2, 2.2, 4.6, 7.4]
+height: 4
+latewood: 0.2
+bark: 0.5
+strip_length: 10
+strip_width: 2
 paper: 0.012

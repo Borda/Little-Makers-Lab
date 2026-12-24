@@ -1,27 +1,66 @@
 title: Colours in clear tape
-question: 🔮 Predict – How will layers of tape look against a white screen?
+question: 🔮 Predict – What colour will one layer of clear tape show, and three?
 materials:
-  - item: 🔳 Smooth clear film, 9 × 5 cm
+  - item: 🔳 Smooth clear film
+    detail: 9 × 5 cm
+    alternative: page sleeve
   - item: 🟨 Glossy clear tape, about 2 cm wide
 tools:
-  - item: 🔳 LCD with a white screen
-  - item: 🔳 Borrowed polarised sunglasses
-  - item: ✂️ Scissors
+  - item: 💻 LCD monitor or laptop
+  - item: 🕶️ Polarised sunglasses
+    alternative: borrowed
+  - item: ✂️ Scissors and a ruler
+  - item: 🖊️ Marker that writes on film
 steps:
-  - Leave the left blank. Align one strip in the middle and three at the right.
-  - Turn the glasses to the darkest white LCD view. Hold them still.
-  - Choose a patch for your colour. Slip the film between LCD and glasses. Tilt the strips diagonally in the film plane. Slide each patch behind one lens.
-  - ✅ Record a colour or “no change”. Remove the film and check the brightness returns.
+  - Stick one strip of tape mid-film and a stack of three at the right. Leave the left empty. Add dots and write guesses.
+  - 🧑 An adult opens a white LCD page. Look through a lens. Turn the glasses until it’s darkest.
+  - Keep the glasses still. Hold the film behind the lens, off the screen. Turn it until the tape is brightest.
+  - ✅ Say the colour of all three areas aloud. Then put everything down and write the colours.
 rows: [Layers, My guess, Colour]
 variants: [0, 1, 3]
-reason: Tape changes how each colour vibrates, so the lens passes more of some colours. This can show strain in clear plastic.
-help: Check the glasses darken the LCD and plain film adds no colour. Swap a tape with no effect.
+reason: White light is a mix of colours. Tape changes how each one vibrates, so the glasses pass some and stop others. More layers change more. Was your guess right? Try a clear ruler.
+help: Check the glasses darken the LCD and tape shows colour. If not, try others.
 challenges:
-  - Name a colour and show its edge.
-  - Add a strip. Compare two and three layers.
-  - Guess the colour after turning the film. Keep the glasses still. Record both.
-how: 🛠️ Prepare the patches
+  child: Pick an area and add a layer. How did its colour change?
+  teen: Guess the colours after a quarter turn of the glasses only. Then check.
+easier: A younger helper turns the film. You hold the glasses and call out the colours.
+next: Tape made these colours. Where does a CD hide them?
+how: 🛠️ Prepare the samples
 test: 🧪 Compare colours
 why: 💡 Understand the colours
 improve: 🚀 Improve the test
 gap: Layer counts
+construction:
+  - [
+      "Cut out the film",
+      "Measure a 9 × 5 cm rectangle on the film and cut it out. Look through it. Is it smooth and clear? Then it will do.",
+    ]
+  - [
+      "Cut four strips",
+      "Unroll a little tape. Cut four strips from it, each 3 cm long. For now, stick just a corner of each to the edge of the table.",
+    ]
+  - [
+      "Stick one and three",
+      "Lay the film on the table with a long side towards you. Stick one strip upright in the middle and smooth it with a finger. At the right, stick three strips exactly on top of each other. All of them point the same way. The left area stays empty.",
+    ]
+  - [
+      "Mark the layers",
+      "Use the marker to draw one dot under the single strip and three dots under the three strips. Now you can tell the areas apart even when you turn the film. Write your guesses now. Your hands will be full later.",
+    ]
+  - [
+      "🧑 Find the darkest position",
+      "🧑 An adult opens a white page on the LCD. Close one eye and look through one lens of the glasses with the other. Turn them slowly like a steering wheel. The screen gets darker and then brighter again. Stop when it is darkest. Hold the glasses like that.",
+    ]
+  - [
+      "Slip in the film and turn it",
+      "Keep the glasses still now. With your other hand, take the film by its empty corner and put it between the glasses and the screen. Don’t touch the screen. Turn only the film. Stop when the tape is brightest. Say aloud the colour of the empty area, one layer and three layers. Then put everything down and write the colours.",
+    ]
+checks:
+  - [
+      "The screen stays bright",
+      "Turn the glasses slowly through a whole half circle. Still nothing? 🧑 An adult tries another screen or another pair of polarised glasses.",
+    ]
+  - [
+      "The tape stays dark",
+      "Keep the glasses still. Keep turning the film slowly, at least a quarter turn. No help? Try another glossy tape.",
+    ]

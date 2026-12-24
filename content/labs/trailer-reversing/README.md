@@ -2,21 +2,25 @@
 
 ## 🚚 Delivery toy
 
-Tape a shallow 4 × 3 cm paper box to the trailer as a 1 cm high cargo bed. Use coloured packing card or decorate the side with a delivery emblem. Look straight down and line up the edge of a ruler with both skewer ends. Mark a dot on the box floor along that edge, halfway between the wheels. After the experiment, put the paper test lane away and use the bed to deliver small building blocks.
+The template holds a test lane with centimetre squares, card parts A and B and the net of a 4 × 3 × 1 cm cargo bed. Decorate the bed with a delivery emblem. After the experiment, use it to deliver small building blocks.
 
 ## 🔎 Question and controls
 
-Does a small offset of the trailer grow as the car backs straight? Test with the bed empty. Keep the towing car aligned, move the split pin the same 5 cm each time and use the same axle dot to judge movement. Compare aligned, 1 cm left and 1 cm right starts. Darken a grid line on A3 paper with 1 cm squares and mark the start and finish across it. Look straight down with the ruler edge along the dot and parallel to the dark line. Count squares between that edge and the dark line beyond the trailer, where the paper is clear. Predict and record whether the offset grows, shrinks or stays the same. Stop if the parts touch, the wheels bind or the tape comes loose.
+Where does the trailer go when the car backs straight? A red dot marks the middle of the trailer’s rear edge. Set the pin above the start line and the dot on the long line, 1 cm left or 1 cm right of it. A ruler taped beside the car keeps the car straight, so only the start of the dot changes. Move the pin the same 5 cm each time, with the bed empty. Look straight down and count the squares from the line to the dot. The numbers at the end of the lane help. Predict and record each result. Stop if the parts touch, the wheels bind or the tape comes loose.
 
-[Garg’s study of truck and trailer motion](https://publikationen.bibliothek.kit.edu/1000180649/158745322) explains why a small change in hitch angle can grow during reversing. This toy fixes the hitch path and uses three starting positions with a small offset. The [MESA Balloon Rocket Cars activity](https://www.plu.edu/mesa/wp-content/uploads/sites/48/2014/09/MESA-Balloon-Rocket-Cars-MS.pdf#page=6) uses bottle caps as wheels and wooden skewers as axles. This trailer uses one such axle inside a straw.[^3] A shared axle may scrub during turns. Surface grip and looseness in the cardboard joint affect a real trial.
+[Garg’s study of truck and trailer motion](https://publikationen.bibliothek.kit.edu/1000180649/158745322) explains why a small change in hitch angle can grow during reversing. This toy fixes the hitch path and uses three starting positions. The [MESA Balloon Rocket Cars activity](https://www.plu.edu/mesa/wp-content/uploads/sites/48/2014/09/MESA-Balloon-Rocket-Cars-MS.pdf#page=6) uses bottle caps as wheels and wooden skewers as axles. This trailer uses one such axle inside a straw.[^3] A shared axle may scrub during turns. Surface grip and looseness in the cardboard joint affect a real trial.
+
+## 🧒 Age and adult help
+
+Ages 7–12 cut, glue, tape and test alone. In advance an adult shortens the skewer to 6 cm, blunts its ends and pierces the cap centres. During the build the adult only pierces the two red crosses with an awl. The older challenge removes the ruler, so the child steers the car to bring the trailer between two blocks.
 
 ## 🧰 Site and budget
 
-Use a level indoor table or a clear area of smooth floor. Fix and blunt the ends of the skewer, cover the bent pin tabs with tape and keep loose caps and the pin away from younger children. [American Academy of Pediatrics guidance](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx) covers detachable small parts. Reuse two matching clean caps, scrap card, a shallow paper box and a toy car with a level rear deck about 2 cm above the surface. Borrow tools. Estimated tape, straw, skewer and split pin cost CZK 10–30. No purchases recorded.
+Use a level indoor table or a clear area of smooth floor. The flat faces of the caps point at the straw, so the open rims cover the skewer ends. Cover the bent pin legs with tape and keep loose caps and the pin away from younger children. [American Academy of Pediatrics guidance](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx) covers detachable small parts. Reuse two matching clean caps, a shoebox and a toy car with a level rear deck about 2 cm above the surface. Borrow tools. Estimated tape, straw, skewer and split pin cost CZK 10–30. No purchases recorded.
 
 ## 📐 Geometry
 
-The model checks a 6 cm skewer through a 4 cm straw, a vertical pivot with a 0.04 cm radial allowance and a 6 cm pivot-to-axle distance. Wheel clearance from the straw ends is 0.64 cm. The 4 × 3 × 1 cm bed fits on the trailer with the axle dot visible. The moving parts clear the tow vehicle body by at least 0.39 cm at the three modeled starts. The straight and 1 cm offset starts (0° and ±9.59°) share the same aligned hitch position. The hitch line marks are 5 cm apart. Steering performance, cargo capacity and family trials remain open.
+The model checks a 6 cm skewer through a 4 cm straw, a vertical pivot with a 0.04 cm radial allowance and a 6 cm pivot-to-axle distance. The gap between each cap and the straw is 0.6 cm, printed as about 5 mm. Each skewer end stays 0.33 cm inside the cap rim. The bed leaves 0.8 cm free at the rear for the dot, which sits 7.2 cm behind the pin. The moving parts clear the car by at least 0.43 cm and the guide ruler by 3.99 cm at the three starts (0° and ±7.98°). The start and finish lines are 5 cm apart. For wheels that roll without slipping, the model calculates that a dot starting 1 cm from the line finishes about 2.3 cm from it. Parts A and B keep their size because the distance from pin to axle sets this growth and the finish must stay on the printed lane. Steering performance, cargo capacity and family trials remain open.
 
 ## 🔬 Checked science
 
@@ -25,6 +29,7 @@ The model checks a 6 cm skewer through a 4 cm straw, a vertical pivot with a 0.0
 
 ## 📝 Changelog
 
+- **v5.0** — Add a simpler start and a link to *Train on a bend*. Set the suggested age to 7–12 instead of 8–12. Set the time to 45 minutes instead of 35. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v4.0** — Add the printable *Tow bar and parking bay* sheet and revise the illustrated instructions.
 - **v3.0** — Add family play and discovery tasks to *Reversing a trailer* and revise the trial heading.
 - **v2.1** — Locate the axle centre inside the bed and read the offset on the exposed grid after each straight reverse. Cite the straw axle construction.

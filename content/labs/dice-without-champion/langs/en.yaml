@@ -1,26 +1,52 @@
 title: Dice without a champion
-question: 🔮 Predict – Which die will you pick against each of your opponent’s dice?
+question: 🔮 Predict – Which die will you choose against your friend’s?
 materials:
   - item: 🟨 Paper tape
+    detail: 40 cm, 2 cm wide
   - item: 📄 Squared paper
+    detail: 1 sheet
+  - item: 🧱 3 equal cubes, 3 cm
+    alternative: larger dice
 tools:
-  - item: 🧱 3 dice
-    alternative: 3 toy building cubes
-  - item: ✏️ Pencil
+  - item: 🌈 Blue, yellow and green pencils
+  - item: 🖊️ Black marker
   - item: ✂️ Round-tipped scissors
 steps:
-  - 🧑 At the table, tape all 6 faces of each die. Copy the letters and numbers shown.
-  - Draw three 6 × 6 grids. In grid 1, list A’s numbers left and B’s on top. Keep repeats.
-  - Pick a die. In each box write the die with the higher number. Tally wins per die.
-  - ✅ Repeat for B vs C and C vs A. Note the wins. What will you pick against a friend’s die?
-rows: [Pair, First die wins, Second die wins]
+  - Cut 18 squares of tape, 2 × 2 cm. Stick them on every face of the cubes.
+  - Colour the squares, A blue, B yellow, C green. Write the letters and numbers. Equal numbers go on opposite faces.
+  - Guess who wins more often. Draw the A against B grid. In each box write the letter of the higher die.
+  - ✅ Note both letter counts. Compare B with C and C with A too. Which will you pick against a friend?
+rows: [Pair, My guess, Letter counts]
 variants: [A against B, B against C, C against A]
-reason: With separate rolls of fair dice, all 36 pairs are equally likely. More wins mean better odds. In rock, paper, scissors your opponent’s choice matters too.
-help: Help cut tape and mark three grids. Keep dice away from small children.
+reason: Each number is on two faces, so all boxes have the same chance. A has 5 of 9 against B, so it wins more often. B beats C and C beats A the same way. Picking second helps. Were you right? Rock, paper, scissors goes in a circle too.
+help: Keep the dice away from small children. Play the opponent and take a die first.
 challenges:
-  - Show one win for your die.
-  - How many wins separate each pair?
-  - Change one 9 to 3 in A vs B. Guess changes and recount its row.
+  child: Roll dice A and B 20×. How far apart are their numbers of wins?
+  teen: Change 9 to 3 in the A against B grid. Guess how many letters will change. Then fill it in again.
+easier: Roll dice A and B. Which one shows the higher number?
+next: How many paths can a marble take down a board?
+construction:
+  - [
+      "Cover the cubes",
+      "A square of 🟨 tape is as long as the tape is wide. Stick it in the middle of a face and press it down. Turn the cube and cover the next face. Does every cube have 6 squares? Colour them blue on A, yellow on B and green on C.",
+    ]
+  - [
+      "Write the numbers",
+      "Write A2 on top, A4 on the front and A9 on the side. Tip the cube over twice in the same direction. A2 is now at the bottom, so write A2 on top as well. Add A4 and A9 in the same way. Die B gets B1, B6 and B8, die C gets C3, C5 and C7.",
+    ]
+  - [
+      "Fill in the grid",
+      "Draw a grid of 3 × 3 boxes. Write A’s numbers on the left and B’s numbers on top. Find the box where 9 meets 1. Nine is higher, so write A. Fill in all 9 boxes.",
+    ]
+checks:
+  - [
+      "Equal numbers are side by side",
+      "Cover one of them with a new square. The equal number belongs on the opposite face. Then you see three different numbers at every corner.",
+    ]
+  - [
+      "A box has the die with the lower number",
+      "Read the number on the left and the number on top again. Which is higher? Change the letter to match it.",
+    ]
 how: 🛠️ Label the dice
 why: 💡 Find the advantage
 test: 🧪 Count the wins

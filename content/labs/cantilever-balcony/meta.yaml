@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: cantilever-balcony
 views:
-  preview: { position: [15, -47, 21], target: [-3, 0, 3], scale: 34, size: [1440, 900] }
-  lab: { position: [13, -47, 20], target: [-3, 0, 3], scale: 34, size: [1440, 655] }
+  preview: { position: [13, -47, 21], target: [-5, 0, 2.6], scale: 34, size: [1440, 900] }
+  lab: { position: [11, -47, 20], target: [-5, 0, 2.6], scale: 34, size: [1440, 655] }
 minutes: 25
 age: 7–12
+next: door-stop
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 cm
+caption: 5 cm
 comparison: drawings/overhangs.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

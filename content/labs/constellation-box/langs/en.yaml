@@ -2,45 +2,56 @@ title: Constellations in a box
 question: 🔮 Predict – What happens to the gap between the stars as you move the box away from the wall?
 materials:
   - item: 📦 1 thin-walled box with a lid
-    detail: about 20 cm long, flat front at least 7 × 7 cm
-  - item: 🟨 Translucent matte tape
+    detail: about 20 cm long, end at least 7 × 7 cm
+  - item: 🟨 Matte translucent tape
+    detail: 4 strips, 4 cm each
 tools:
-  - item: 🔦 Torch with 1 LED
-    detail: wide beam
-  - item: 📏 30 cm ruler and ✏️ pencil
-  - item: 🪵 Skewer and 🔪 cutting board
+  - item: 🔦 Small, light torch with 1 LED
+  - item: 📏 30 cm ruler, ✏️ pencil and ✂️ scissors
+  - item: 🪵 Skewer and 🟫 board
+    detail: fits inside the box
 steps:
-  - ✏️ Mark the centre of one end, a point 3 cm to the right and another 3 cm above the centre. Mark just the centre at the back. Keep the marks clear of seams and the lid.
-  - 🧑 An adult makes three 3 mm holes at the front and one 5 mm hole at the back. Cover the back hole. The adult attaches the torch while it is off.
-  - 🧪 Shut the lid. Pick a pair for your map and predict the horizontal gaps. 🧑 An adult lights a pale wall.
-  - 📏 Slide the front to 10, 20 and 30 cm from the wall. Keep the box facing straight ahead. Measure and record the gap between the centres of the same level pair.
-help: Pierce on a cutting board. Secure the torch and aim only at the wall. Switch off if it comes loose or dazzles anyone.
-rows: [Distance, Guess (cm), Result (cm)]
+  - ✏️ Mark the stars and add your own. 🧑 An adult pierces the holes. Cover the back one with tape and attach the switched-off torch.
+  - 📏 Set the front 10 cm from a pale wall. How many mm will lie between the level stars? Write a guess.
+  - 🧪 Darken the room. 🧑 An adult switches on the torch. Measure the gap between centres. Record it.
+  - Write a guess for 20 cm. Slide the box straight back and measure the same pair. Repeat for 30 cm.
+help: Pierce against the board. Aim the torch only at the wall, never at eyes. Switch off if it comes loose or dazzles.
+rows: [Distance, Guess (mm), Result (mm)]
 variants: [10 cm, 20 cm, 30 cm]
-reason: Rays spread out after the holes, so they land farther apart farther from the box. A cinema image gets bigger in a similar way.
+reason: The stars moved apart. Rays from the back hole keep spreading past the front, so farther away they land farther apart. Was your guess right? Moving a projector back enlarges its picture too.
 challenges:
-  - Match spots to holes.
-  - How many cm farther apart?
-  - Predict the gap at 25 cm. Slide straight and measure.
+  child: By how many mm do the gaps at 10 cm and 30 cm differ?
+  teen: Use the table to guess the gap at 25 cm. Write it below, then measure.
+easier: Try just 10 and 30 cm. Show the gap between the stars with your fingers.
+next: Your stars are shining. Now turn the whole sky!
 how: 🛠️ Build a projector
 why: 💡 Understand enlargement
 test: 🧪 Compare the gaps
 improve: 🚀 Improve your guess
-gap: Gap between holes
+gap: Box length
 construction:
   - [
-      "Mark the two ends",
-      "Join opposite corners of one short end of the box in pencil. Mark points 3 cm right and 3 cm up from the centre. On the other end mark only the centre. The flat front must be at least 7 × 7 cm. Keep the marks clear of seams and the lid.",
+      "Mark the stars",
+      "Take off the lid. On a shorter side, the front end, join opposite corners in pencil. They cross at the centre. From it measure 3 cm to the right and 3 cm up. Draw your own star anywhere higher than the centre, at least 2 cm from the others and 1 cm from the edge. On the back end mark only the centre. Keep the marks off any seam and out from under the lid.",
     ]
   - [
-      "Make four holes",
-      "🧑 An adult backs each end with a board and uses a skewer to make three 3 mm holes at the front and one 5 mm hole at the back. Check that all four are clear.",
+      "Have the holes pierced",
+      "🧑 An adult holds the board against the inside of each end and uses the skewer to pierce four holes 3 mm wide at the front and one at the back. Circling the skewer widens the back one to 5 mm. Look through them. Can you see light through them all?",
     ]
   - [
-      "Cover the rear hole",
-      "Put one layer of frosted translucent tape over the larger hole. Smooth out wrinkles. 🧑 Ask an adult to centre the lens against the covered hole with the torch off.",
+      "Cover the back hole",
+      "Cut four strips of tape, 4 cm each. Stick one over the back hole from the outside. Smooth it with a finger so it has no wrinkles.",
     ]
   - [
-      "Secure the torch",
-      "🧑 An adult tapes the sides of the torch to the box. Close the lid. Set the front 10 cm from a pale wall, parallel to it. Leave the torch off. Turn back to the first page to make your guess.",
+      "Attach the torch",
+      "Shut the lid. Leave the torch off. Press the middle of its glass against the covered hole. Hold the torch with one hand and stick on three strips with the other: on top and on both sides. Half of each strip goes on the torch, half on the box. Let go. Does it stay straight? Go back to the guess on the first page.",
+    ]
+checks:
+  - [
+      You can hardly see the stars on the wall,
+      "Close the curtains and turn off the lights. Switch off the torch and check that the middle of its glass sits on the covered hole.",
+    ]
+  - [
+      The box stands crooked to the wall,
+      "Measure from both front corners to the wall with the ruler. Turn the box until the two distances match.",
     ]

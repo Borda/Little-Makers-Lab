@@ -2,51 +2,68 @@ title: Oblouk z kostek
 question: 🔮 Odhadni – Který klín se pohne první, až vysuneš podpěru?
 materials:
   - item: 🧽 Tuhá obalová pěna
-    detail: tloušťka 2 cm
+    detail: 20 × 5 cm, silná 2 cm
   - item: 📄 1 list tenké lepenky
     alternative: krabice od cereálií
-  - item: 🟨 Páska
+  - item: 🟨 Lepicí páska
 tools:
   - item: 📚 2 těžké knihy
-  - item: 📏 Pravítko a tužka
+    detail: silné aspoň 2 cm
+  - item: 📏 Pravítko a ✏️ tužka
   - item: ✂️ Nůžky s kulatou špičkou
-  - item: ✂️ Nůž a podložka pro dospělého
+  - item: 🔪 Nůž a podložka pro dospělého
 steps:
-  - 🧑 Narýsuj 3 stejné klíny podle obrázku. Popros dospělého, ať je vyřízne z pěny.
-  - ↪️ Z lepenky vystřihni pruh 9 × 8 cm. Ohni ho po 3 cm podle obrázku. Přední konce přilep na zbytek lepenky 6 cm od sebe.
-  - Mezi knihy naskládej klíny na podpěru. Knihy přisuň k patám oblouku.
-  - Vyber klín, který budeš hlídat. ✅ Vysuň lepenku k sobě. Zapiš, co se pohnulo první. Zkus to celkem 3× stejně.
-rows: [Pokus, Můj tip, První pohyb]
-variants: [První, Druhý, Třetí]
-reason: Prostřední klín tlačí na krajní a ty tlačí ven do knih. Knihy tlačí zpátky, a tak se oblouk nerozjede. Zůstaly paty na místě?
-help: Klíny vyřízněte vy. Zkoušejte na rovném stole, dál od kraje. Pokud se knihy posunou, vysouvání zastavte.
+  - Obkresli klín 3× na pěnu. 🧑 Dospělý klíny vyřízne.
+  - Z lepenky vystřihni podpěru a jazýček. ↪️ Podpěru ohni a přilep k jazýčku.
+  - Opři krajní klíny o podpěru. Přisuň k nim knihy. Mezi klíny polož prostřední, krátkou hranou dolů.
+  - Tipni si. Pomalu vysuň podpěru k sobě. Stojí oblouk? Lehce shora zatlač, nejvýš 5 sekund. ✅ Zapiš první pohyb. Zkus to s 1 knihou a bez knih.
+rows: [Knihy, Můj tip, První pohyb]
+variants: [2 knihy, 1 kniha, Bez knih]
+reason: Prostřední klín se tlačí dolů a krajní rozhání od sebe. Knihy tlačí zpátky, a tak drží paty na místě. Vyšel ti tip s jednou knihou? Najdi venku oblouk. Co drží jeho paty?
+help: Klíny vyřízněte vy. Drobky ukliďte. Zkoušejte na rovném stole, dál od kraje. Když se kniha posune, pokus zastavte.
 challenges:
-  - Hlídej bránu. Který klín se pohne?
-  - Kolikrát se tvůj klín pohne první?
-  - Tipni první pohyb při pomalejším tahu. Obnov oblouk a zkus to.
+  child: Postav oblouk se dvěma knihami 3×. Kolikrát se první pohne stejný klín?
+  teen: Jak daleko od pat smí knihy být? Tipni, odsouvej je po 5 mm a zatlač.
+easier: Mladší pomocník přisouvá knihy k patám a hlásí první pohyb.
+next: Tady držely paty knihy. Zvládne to i provázek?
 how: 🛠️ Postav oblouk
 why: 💡 Pochop tlak v oblouku
 test: 🧪 Sleduj první pohyb
 improve: 🚀 Vylepši oblouk
-gap: Vzdálenost mezi konci podpěry
+gap: Dlouhá hrana klínu
 
 construction:
   - [
-      "Připrav tři klíny",
-      "🧑 Na pěnu silnou 2 cm narýsuj tři stejné klíny podle nákresu na kartě. Dlouhá hrana má 6 cm, krátká 3 cm. Dospělý je vyřízne nožem na podložce.",
+      "Obkresli tři klíny",
+      "Vystřihni klín ze šablony. Polož ho na pěnu a 3× ho obkresli. Bez tiskárny narýsuj první klín podle obrázku. 🧑 Dospělý klíny vyřízne nožem na podložce. Jsou všechny tři stejné?",
     ]
   - [
-      "Slož vysouvací podpěru",
-      "Z lepenky vystřihni pruh 9 × 8 cm. Vyznač dva ohyby po 3 cm a zvedni prostředek jako stříšku. Konce přilep 6 cm od sebe na zbytek lepenky, jazýček.",
+      "Vystřihni podpěru a jazýček",
+      "Na lepenku narýsuj podpěru 9 × 8 cm a jazýček 6 × 8 cm. Na podpěře vyznač dvě čáry po 3 cm. Oba díly vystřihni. Čáry nestříhej.",
     ]
   - [
-      "Naskládej tři klíny",
-      "Polož podpěru na stůl jazýčkem k sobě. Přilož krátké hrany krajních klínů ke šikmým plochám. Třetí klín polož krátkou hranou na rovný vršek.",
+      "Ohni podpěru",
+      "Přilož pravítko k čáře a ohni kraj dolů. Stejně ohni druhý kraj. Hladká strana lepenky je venku. Stojí podpěra jako stříška?",
     ]
   - [
-      "Přisuň knihy k patám",
-      "Přisuň knihu k vnějšímu konci každého krajního klínu. Klíny nech dosednout na stůl i na podpěru. Před jazýčkem nech volné místo na vysunutí.",
+      "Přilep jazýček",
+      "Zasuň jazýček 3 cm pod podpěru. Vpředu ho 5 cm vyčnívá. Srovnej spodní kraje podpěry s jeho okraji. Oba přilep páskou zvenku a konec pásky ohni pod jazýček.",
     ]
-craft_title: Klíny a podpěra
+  - [
+      "Opři krajní klíny",
+      "Polož podpěru jazýčkem k sobě. Krátkou hranu klínu opři o šikmou plochu a jeden bok postav na stůl. Totéž udělej na druhé straně. Přisuň knihy až k patám.",
+    ]
+  - [
+      "Polož prostřední klín",
+      "Drž klín krátkou hranou dolů. Spusť ho mezi krajní klíny, až dosedne na podpěru. Dotýkají se klíny celými boky?",
+    ]
+  - [
+      "Vysuň podpěru a zatlač",
+      "Táhni jazýček po stole pomalu k sobě, až je podpěra venku. Co se pohnulo? Když oblouk stojí, tlač jedním prstem lehce doprostřed. Přestaň, jakmile se něco pohne nebo napočítáš do 5. Nepohnulo se nic? Zapiš „nic“. Pak podpěru vrať a postav oblouk znovu s jednou knihou a potom bez knih.",
+    ]
+checks:
+  - ["Klíny jedou s podpěrou", "Vrať je mezi knihy. Táhni pomaleji a zepředu je přidrž prstem. Pak prst dej pryč."]
+  - ["Mezi klíny je mezera", "Přisuň klín i knihu, až se klíny dotknou celými boky. Potom teprve táhni."]
+craft_title: Klín, podpěra a jazýček
 craft_link: Šablona
-craft_hint: Tři klíny obkresli na pěnu. Vyřízne je dospělý. Obdélník přenes na lepenku. Přehni ho na čárkách. Z boku zkontroluj tvar podle malého obrázku vpravo.
+craft_hint: Díly vystřihni. Klín obkresli 3× na pěnu, podpěru a jazýček na lepenku. Čárkované čáry jsou ohyby. Ohnutou podpěru přilož k obrysu vpravo dole.

@@ -1,46 +1,64 @@
 title: Solar water heater
-question: 🔮 Predict – How much will the water warm in sun and in shade?
+question: 🔮 Predict – How many degrees will the water warm in the sun and in the shade?
 materials:
-  - item: 🍼 2 matching wide-neck PET bottles
-    detail: with caps
-  - item: 💧 Water from one jug
-  - item: 📄 Black paper and 🟨 tape
+  - item: 🍼 2 same 300 ml bottles
+    detail: PET, wide neck, caps
+  - item: 🫗 Jug of water
+  - item: 📄 A4 black paper and 🟨 tape
 tools:
-  - item: 📦 Cardboard (20 × 20 cm) and 📚 book
-  - item: 🌡️ Digital water thermometer
-  - item: 🥣 Measuring jug and ⏳ timer
+  - item: 📦 Card 20 × 20 cm, 📚 book, ✏️ pencil
+  - item: 🌡️ Probe thermometer, 🕒 timer
+  - item: 🫗 Measuring jug, ✂️ scissors, 📏 ruler
 steps:
-  - Wrap both in black paper. Add 100 mL water to each.
-  - 🧑 Out of the sun, read and record both temperatures. Keep the probe off the bottle. Recap.
-  - 🧑 With the window shut, set one bottle in Sun and one in the card’s shade at once. Start timing. Pick a favourite.
-  - ✅ ⏳ Read in the same order at 10 and 20 min. How much did they change in °C?
-rows: [Time, Sunlight (°C), Shade (°C)]
+  - Wrap both bottles in black paper strips. Tape them.
+  - Pour 100 ml of water from the jug into each bottle.
+  - Out of the sun, measure and note both temperatures. 🧑 An adult helps with the probe. Close the bottles.
+  - By a closed window, set one bottle in the sun and the other in the card’s shade at the same moment. Start the timer. ⏳ Measure again after 10 and 20 min. ✅ How many °C did the water warm?
+rows: [Time, Sun (°C), Shade (°C)]
 variants: [Before start, 10 min, 20 min]
-reason: Sun warms black paper, which warms the water. A rooftop heater does the same.
-help: Secure the card to the book. Help with the probe. Stop if sunlight changes or water spills.
+reason: Black paper took in sunlight and warmed up. Its heat passed through the bottle to the water. The card kept light off the other one. Rooftop heaters work similarly. Was your guess right?
+help: In advance, tape the card upright to the book’s edge. Help with the probe. Stop if the sunlight changes or water spills.
 challenges:
-  - Point to the card shadow’s edge.
-  - How many °C apart are the gains?
-  - Shade the other bottle. Guess the gains. Refill and test.
+  child: How many °C did sun and shade add? How far apart are they?
+  teen: Unwrap one bottle. Put both in the sun with new water. Guess the warming.
+easier: A younger helper checks that the card’s shadow covers the whole bottle.
+next: The sun warmed water. What can it do in a box with foil and a lid?
 how: 🛠️ Set up two matching bottles
-why: 💡 Explain the warming
-test: 🧪 Compare readings
+why: 💡 Understand the warming
+test: 🧪 Measure the water
 improve: 🚀 Improve the comparison
 gap: Water in each bottle
 construction:
   - [
-      "Prepare two sleeves",
-      "Stand two matching wide-necked bottles side by side. Prepare two equal strips of black paper 6 cm tall. Each strip must reach all the way round a bottle.",
+      "Cut two strips",
+      "Lay the A4 sheet of black paper with its 21 cm side at the top. Measure 6 cm down from the top edge and rule a line. Rule a second line another 6 cm down. Cut along the lines. You have two matching strips.",
     ]
   - [
       "Wrap the bottles",
-      "Line up the lower edge of the paper with the bottle base. Wrap one layer around it and tape the seam. Wrap the second bottle. Do the sleeves reach the same height?",
+      "Stand the strip’s lower edge on the table beside the bottle’s base. Wrap it tightly all the way round and tape the end down. Wrap the second bottle the same way. Do both strips reach the same height?",
+    ]
+  - [
+      "Mark the probe",
+      "Take off the caps. Hold the probe upright beside a bottle, its tip 2 cm above the table. Stick a piece of tape on the probe level with the bottle’s rim. The mark shows you how deep to dip the probe.",
     ]
   - [
       "Share out the water",
-      "🧑 With an adult, measure 100 mL of water from the same jug into each bottle. Set out the caps. An adult tapes the 20 × 20 cm card upright to a book.",
+      "Fill the jug with tap water. Pour 100 ml into the measuring jug and tip it into the first bottle. Measure another 100 ml for the second. Wipe up spilt water at once.",
     ]
   - [
-      "Read and start the timer",
-      "🧑 Out of the sun, record both temperatures. Dip the probe in the middle away from the base and sides. Recap after each reading. By a closed window, place one bottle in the card’s shade and the other in the sun at the same time. Start the timer at once. Go to step 4 on page 1.",
+      "Measure the temperature",
+      "Stay out of the sun. 🧑 With an adult, lower the probe through the middle of the neck until the mark is at the rim. The tip hangs in the water and does not touch the bottle. Wait until the number settles and write it down. Close the bottle. Then measure the second one.",
+    ]
+  - [
+      "Set the bottles by the window",
+      "Stand the card between the sun and the second bottle’s place. Do not look at the sun. Set both bottles down at the same moment, one in the sun, the other fully in the shade. Start the timer at once. After 10 and 20 min, 🧑 measure with an adult: the sunny bottle first, then the shaded one. Close each one again at once.",
+    ]
+checks:
+  - [
+      "The shadow covers only half a bottle",
+      "Move the card until the whole bottle is in the shade. Then start again with fresh water.",
+    ]
+  - [
+      "The temperatures differ before the start",
+      "Tip the water from both bottles back into the jug and stir it. Measure 100 ml into each bottle again.",
     ]

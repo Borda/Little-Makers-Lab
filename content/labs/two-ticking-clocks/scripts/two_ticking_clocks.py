@@ -1,46 +1,71 @@
 """Model paper clocks as marked strips and verify how the intervals align.
 
-Purpose: Check the common origin, scale and coverage for the two comparisons that the child makes at the table.
-Scope: Strips and marks are drawn in centimetres. The 1 cm marks stand for seconds in the activity. The studio view shows
-    the prepared strips before they have been fully marked, so the opening does not give away either meeting time.
+Purpose: Check the strip size, the common zero and the coverage for every pair of strips that the child compares.
+Scope: Strips and lines are drawn in centimetres. One centimetre stands for one second in the activity. The studio view
+    shows the finished strips apart and shifted along the table, so the opening does not give away either meeting time.
 Usage: Run make model two-ticking-clocks or make render two-ticking-clocks from the repository root.
-Outputs: Add three paper strips with visible marks to the scene and log the first two meeting times checked.
-Failure: Raise an error on unexpected paper size, missing meetings or shifted origins.
+Outputs: Add three paper strips with letters and coloured lines to the scene and log the first shared ticks.
+Failure: Raise an error on unexpected paper size, missing meetings or lines away from their measured places.
 Used by: The shared tabletop studio for the standalone guide and its illustrated opening.
 """
+
+from itertools import pairwise
+from math import cos, pi, sin
 
 from geometry import check_length, mesh_extent, plan_stroke
 from studio import box, dimensions, light, material
 
+LETTERS = {
+    "A": [[(-0.42, -0.6), (0, 0.6), (0.42, -0.6)], [(-0.27, -0.2), (0.27, -0.2)]],
+    "B": [
+        [(-0.35, -0.6), (-0.35, 0.6), (0.1, 0.6), (0.3, 0.45), (0.3, 0.2), (0.1, 0.05), (-0.35, 0.05)],
+        [(0.1, 0.05), (0.38, -0.12), (0.38, -0.42), (0.15, -0.6), (-0.35, -0.6)],
+    ],
+    "C": [[(0.05 + 0.45 * cos(pi * turn / 12), 0.6 * sin(pi * turn / 12)) for turn in range(4, 21)]],
+    "0": [[(0.33 * cos(pi * turn / 8), 0.6 * sin(pi * turn / 8)) for turn in range(17)]],
+}
+
+
+def check_meetings(data: dict) -> None:
+    """Check the first shared tick of A with every other strip."""
+    periods, reach = data["periods"], data["strip_length"] - data["zero_margin"]
+    first = periods[0]
+    for other, expected in zip([*periods[1:], data["extra_period"]], (12, 20, 8), strict=True):
+        common = [tick for tick in range(1, int(reach) + 1) if tick % first == 0 and tick % other == 0]
+        if not common or common[0] != expected:
+            raise ValueError(f"{first} and {other} s: expected {expected} s on the strip, found {common}")
+        print(f"{first} and {other} s: shared lines at {common} s. The strip reaches {reach:g} s.")
+
 
 def assemble() -> None:
-    """Place strips and check alignment, scale, and first positive common ticks."""
+    """Lay out the finished strips and check their size and lines."""
     data = dimensions()
-    pitch, ticks = data["pitch"], data["ticks"]
-    width, thickness = data["strip_width"], data["paper_thickness"]
-    periods = data["periods"]
-    marks = [step * pitch for step in range(ticks + 1)]
-    length = (ticks + 1) * pitch
-    graphite = material("Pencil", (0.10, 0.14, 0.20), (1, 1, 1), 0.001)
-    for index, (period, colour) in enumerate(zip(periods, ((0.76, 0.89, 0.98), (1, 0.85, 0.53), (0.71, 0.88, 0.69)))):
-        y = 2.6 - index * 2.6
-        paper = material(f"Strip {index + 1}", colour, (4, 4, 4), 0.01)
-        strip = box("Tick strip", (0, y, thickness / 2), (length, width, thickness), paper, 0)
+    length, width, margin = data["strip_length"], data["strip_width"], data["zero_margin"]
+    thickness = data["paper_thickness"]
+    check_meetings(data)
+    paper = material("White paper", (0.88, 0.87, 0.83), (4, 4, 4), 0.01)
+    graphite = material("Pencil graphite", (0.03, 0.05, 0.09), (1, 1, 1), 0.001)
+    colours = ((0.02, 0.13, 0.45), (0.55, 0.05, 0.02), (0.02, 0.22, 0.08))
+    for name, period, colour, shift, y in zip(
+        "ABC", data["periods"], colours, (0, 1, -0.5), (4.2, 0, -4.2), strict=True
+    ):
+        strip = box(f"Paper strip {name}", (shift, y, thickness / 2), (length, width, thickness), paper, 0)
         left, right = mesh_extent(strip, 0)
-        check_length("Strip length", right - left, 26)
-        for second, distance in enumerate(marks):
-            x = distance - ticks * pitch / 2
-            check_length("Position from strip start", x - left, distance + 0.5)
-            depth = 1.5 if second in (0, period) else 0.55
-            plan_stroke("Second mark", (x, y - 0.9), (x, y - 0.9 + depth), thickness, graphite, 0.05)
-    for other, expected in zip(periods[1:], (12, 20), strict=True):
-        common = set(range(1, ticks + 1)).intersection(range(0, ticks + 1, periods[0]), range(0, ticks + 1, other))
-        if min(common, default=None) != expected or expected == ticks:
-            raise ValueError(
-                f"{periods[0]} and {other} s: expected {expected} s before the end, found {sorted(common)}"
+        check_length("Strip length", right - left, length)
+        crayon = material(f"Coloured pencil {name}", colour, (1, 1, 1), 0.001)
+        zero = left + margin
+        for tick in range(0, int(right - zero) + 1, period):
+            line = plan_stroke(
+                "Tick line", (zero + tick, y - width / 2), (zero + tick, y + width / 2), thickness, crayon, 0.2
             )
-        print(f"{periods[0]} and {other} s: first shared mark at {expected} s. Strip extends to {ticks} s.")
-    worktop = material("Table surface", (0.23, 0.19, 0.15), (0.25, 4, 4), 0.008)
+            low, high = mesh_extent(line, 0)
+            check_length("Tick line from the strip end", (low + high) / 2 - left, margin + tick)
+        for sign, x in ((name, left + margin / 2), ("0", zero + 0.9)):
+            for stroke in LETTERS[sign]:
+                for start, end in pairwise(stroke):
+                    ends = [(x + point[0], y + point[1]) for point in (start, end)]
+                    plan_stroke(f"Letter {sign}", ends[0], ends[1], thickness, graphite, 0.17)
+    worktop = material("Table surface", (0.30, 0.42, 0.50), (0.25, 4, 4), 0.008)
     box("Table surface", (0, 0, -0.5), (120, 120, 1), worktop, 0)
-    light((-8, -9, 20), (0, 0, 0), 1600, 18)
-    light((10, 7, 16), (0, 0, 0), 900, 12)
+    light((-8, -9, 20), (0, 0, 0), 4200, 18)
+    light((10, 7, 16), (0, 0, 0), 2400, 12)

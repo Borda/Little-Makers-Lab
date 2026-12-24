@@ -1,13 +1,18 @@
-version: v3.0
+version: v4.0
 model: nail-electromagnet
 views:
-  preview: { position: [2, -40, 30], target: [1, -6, 0], lens: 36, size: [1440, 880] }
-  lab: { position: [2, -38, 26], target: [1, -6, 0], lens: 36, size: [1440, 760] }
+  preview: { position: [-2, -46, 38], target: [-2, -2, 0], lens: 34, size: [1440, 880] }
+  lab: { position: [-2, -46, 34], target: [-2, -2, 0], lens: 34, size: [1440, 640] }
 minutes: 30
-age: 8–12
+age: 7–12
+next: hand-cranked-dynamo
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 10 / 20
 comparison: drawings/turns.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
+  - { image: drawings/fault-3.svg }

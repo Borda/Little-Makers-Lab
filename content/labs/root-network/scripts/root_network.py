@@ -5,7 +5,7 @@ Scope: Use the centimetres prepared by the studio to measure both wedges and che
     five-strand and ten-strand fans. Treat yarn as straight lengths and sand as a solid
     envelope, ignoring compaction and displacement. The model does not simulate runoff.
 Usage: Run make model root-network or make render root-network from the repository root.
-Outputs: Add trays, sand, five strands, a tabletop and lights to the scene and log fit checks.
+Outputs: Add trays with tape marks, sand, five strands, a tabletop and lights to the scene and log fit checks.
 Failure: Raise ValueError if either tray, slope, yarn placement or water allowance fails.
 Used by: tools/studio.py for the standalone model, chapter preview and lab opening.
 """
@@ -64,6 +64,19 @@ def _tray(d, x, glaze, sand):
     return crest.y, crest.z
 
 
+def _marker(d, x, side, tape):
+    """Fold one strip of tape over the rim at the middle of a long wall."""
+    wall, size, film = d["wall"], d["tape"], 0.04
+    rim = d["height"]
+    centre = x + side * (d["width"] + wall) / 2
+    top = box("Tape", (centre, 0, rim + film / 2), (wall + 4 * film, size, film), tape, 0)
+    for offset in (-1, 1):
+        box("Tape", (centre + offset * (wall + film) / 2, 0, rim - size / 2), (film, size, size), tape, 0)
+    bpy.context.view_layer.update()
+    ys = [(top.matrix_world @ v.co).y for v in top.data.vertices]
+    _check("Tape at midpoint", (min(ys) + max(ys)) / 2, 0)
+
+
 def _fan(d, x, crest, count, yarn):
     """Check the complete circumference of each buried strand against the sand plane."""
     run, rise = crest
@@ -103,6 +116,10 @@ def assemble() -> None:
     glaze = material("Teal plastic", (0.012, 0.27, 0.33), (4, 4, 4), 0.005, 0.31)
     sand = material("Damp sand", (0.76, 0.43, 0.14), (11, 11, 11), 0.13, 0.95)
     yarn = material("Berry yarn", (0.56, 0.005, 0.055), (14, 14, 14), 0.045)
+    marker = material("Yellow tape", (0.9, 0.55, 0.02), (6, 6, 6), 0.002, 0.5)
+    for centre in (-x, x):
+        for side in (-1, 1):
+            _marker(d, centre, side, marker)
     _tray(d, -x, glaze, sand)
     crest = _tray(d, x, glaze, sand)
     for strand in _fan(d, x, crest, 10, yarn):

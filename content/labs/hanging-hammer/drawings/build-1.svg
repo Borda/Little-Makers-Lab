@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236" stroke-linecap="round" stroke-linejoin="round">
+  <title>Roll clay 8 cm long and 4 cm thick and press it over the bowl of a spoon</title>
+  <rect x="30" y="28" width="100" height="50" rx="12.5" fill="#F0705C" stroke="#9C2F22" stroke-width="2.6"/>
+  <rect x="37.5" y="63" width="85" height="10" rx="5" fill="#CF4A3A"/>
+  <g data-role="dimension">
+    <path d="M30 92L130 92M30 86L30 98M130 86L130 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="80" y="120" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">8 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M144 28L144 78M150 28L138 28M150 78L138 78" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="188" y="63" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">4 cm</text>
+  </g>
+  <path d="M238 36Q334 30 344 112M334 101L344 112L351 99" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g transform="translate(20 178)">
+    <rect x="0" y="-7.2" width="300" height="14.4" rx="7.2" fill="#A98BE0" stroke="#5A3A94" stroke-width="2.6"/>
+    <rect x="2" y="2.4" width="294" height="3.36" rx="0" fill="#8361C4"/>
+    <ellipse cx="324" cy="0" rx="36" ry="27.6" fill="#A98BE0" stroke="#5A3A94" stroke-width="2.6"/>
+    <ellipse cx="325.2" cy="0" rx="25.2" ry="18" fill="#8361C4" stroke="#5A3A94" stroke-width="1.56"/>
+  </g>
+</svg>

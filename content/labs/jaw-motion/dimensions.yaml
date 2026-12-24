@@ -5,7 +5,7 @@ pencil_radius: 0.36
 pencil_body: 14
 pencil_point: 1.4
 pencil_centre: [11, -0.5]
-# Movement of the ink drawing, independent of body size and range of motion.
-jaw_slide_open: [0.45, -0.25]
-jaw_turn_open: 17
-jaw_slide_forward: [1.1, -0.1]
+# Movement of the drawn jaw, independent of body size and range of motion.
+jaw_slide_open: [0.3, -0.2]
+jaw_turn_open: 15
+jaw_slide_forward: [0.75, -0.05]

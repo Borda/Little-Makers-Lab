@@ -1,83 +1,84 @@
-"""Measure the slit pattern and model paper loops for a tabletop comparison.
+"""Measure the slit pattern and model one opened paper loop beside an uncut postcard.
 
-Purpose: Check the bridge dimensions and maximum possible opening length for two equal cards with one cut changed.
-Scope: Dimensions are in centimetres. The circular view maps the exact projected opening edge length to a polygon.
-    The irregular outer ribbon is illustrative. Crease stiffness, paper tearing and physical gauge passage are unmodelled.
+Purpose: Check that every cut leaves a joined strip and compare how far loops with three and seven cuts can reach.
+Scope: Dimensions are in centimetres. The reach is the shortest closed path through the unstretched paper, laid double.
+    The opened ring is illustrative. Crease stiffness, paper tearing and the pull of a hand are unmodelled.
 Usage: Run make model walk-through-card or make render walk-through-card from the repository root.
-Outputs: Add both ideal loops and three exact card gauges to the studio and log the unstretched boundary lengths.
-Failure: Raise an error on an interrupted edge, wrong cutting intervals, inconsistent boundary length or incorrect gauge size.
+Outputs: Add loop B and a plain postcard to the studio and log the greatest reach of loops A, B and the third trial.
+Failure: Raise an error on an interrupted end, a cut that parts the paper or a loop that breaks the expected order.
 Used by: The guide's illustrated opening and its geometry proof.
 """
 
-from math import cos, dist, pi, sin
+from itertools import pairwise
+from math import cos, dist, pi, sin, sqrt
 
-from geometry import check_length, mesh_extent, mesh_object
+from geometry import check_length, mesh_object
 from studio import box, dimensions, light, material
 
 
-def _opening_boundary(length: int, reach: int, cuts: list[int]) -> list[tuple[int, int]]:
-    """Trace both sides of the central slit between the two preserved end bridges."""
-    if not 0 < cuts[0] < cuts[-1] < length:
-        raise ValueError(f"Opening breaks the end of the card: {cuts}")
-    upper = [point for cut in cuts for point in ((cut, 0), (cut, reach), (cut, 0))]
-    lower = [point for cut in reversed(cuts) for point in ((cut, 0), (cut, -reach), (cut, 0))]
-    # Both sides of a zero-width slit occupy the same coordinates before the paper opens.
-    return upper + lower
+def _reach(data: dict, count: int, pitch: float) -> float:
+    """Follow the taut paper path from one crease end to the other, touching each cut tip."""
+    folded, depth, first = (data[key] for key in ("folded_width", "cut_depth", "first_cut"))
+    places = [first + pitch * index for index in range(count)]
+    check_length("End left whole", data["length"] - places[-1], first)
+    if count % 2 == 0 or not 0 < folded - depth < depth < folded:
+        raise ValueError(f"{count} cuts of {depth} cm part the paper or leave no zigzag")
+    # Odd cuts rise from the crease and even cuts descend from the open edge.
+    tips = [(x, depth if index % 2 == 0 else folded - depth) for index, x in enumerate(places)]
+    return 2 * depth + sum(dist(p, q) for p, q in pairwise(tips))
+
+
+def _ring(cuts: int, leg: float, width: float) -> tuple[list, list]:
+    """Lay the zigzag strip around a circle with one outer bridge for each crease cut and layer."""
+    joints = 2 * (cuts + 1)
+    inner = 4.9
+    turn = cos(2 * pi / joints)
+    outer = inner * turn + sqrt(inner**2 * (turn**2 - 1) + leg**2)
+    centres = [
+        (r * cos(2 * pi * i / joints), r * sin(2 * pi * i / joints))
+        for i in range(joints)
+        for r in [outer if i % 2 else inner]
+    ]
+    check_length("Leg of the zigzag", dist(centres[0], centres[1]), leg)
+    vertices: list[tuple[float, float, float]] = []
+    faces: list[tuple[int, ...]] = []
+    for i, (x, y) in enumerate(centres):
+        before, after = centres[i - 1], centres[(i + 1) % joints]
+        legs = [((x - before[0]) / leg, (y - before[1]) / leg), ((after[0] - x) / leg, (after[1] - y) / leg)]
+        # The strip bends towards alternate sides, so its notch changes side at each joint.
+        side = -1 if i % 2 else 1
+        normals = [(side * dy * width / 2, -side * dx * width / 2) for dx, dy in legs]
+        across = (normals[0][0] + normals[1][0], normals[0][1] + normals[1][1])
+        size = width**2 / 2 / (across[0] ** 2 + across[1] ** 2)
+        lift = 0.35 if i % 2 else 0.03
+        vertices += [
+            (x + across[0] * size, y + across[1] * size, lift),
+            (x - normals[0][0], y - normals[0][1], lift),
+            (x - normals[1][0], y - normals[1][1], lift),
+        ]
+        here, there = 3 * i, 3 * ((i + 1) % joints)
+        faces += [(here, here + 1, here + 2), (here, here + 2, there, there + 1)]
+    return vertices, faces
 
 
 def assemble() -> None:
-    """Check the altered cut, the uncut bridges and the gauges' geometric limits."""
+    """Check the three cutting patterns and show loop B beside a postcard that is still whole."""
     data = dimensions()
-    length, width, bridge, pitch = (data[key] for key in ("length", "width", "bridge", "pitch"))
-    reach = int(width / 2 - bridge)
-    folded_cuts = list(range(bridge, length, pitch * 2))
-    edge_cuts = list(range(bridge + pitch, length, pitch * 2))
-    check_length("Uncut strip at each cut stop", width / 2 - reach, 1)
-    check_length("End bridge at left", folded_cuts[0], 1)
-    check_length("End bridge at right", length - folded_cuts[-1], 1)
-    cut_order = sorted(folded_cuts + edge_cuts)
-    if cut_order != list(range(1, 18, 2)):
-        raise ValueError(f"Unexpected alternating cutting order: {cut_order}")
-    paper = material("Leaf green paper", (0.53, 0.79, 0.35), (5, 5, 5), 0.017)
-    cutouts = [folded_cuts, [x for x in folded_cuts if x != length // 2]]
-    for index, (cuts, expected) in enumerate(zip(cutouts, (92, 80), strict=True)):
-        boundary = _opening_boundary(length, reach, cuts)
-        perimeter = sum(dist(p, q) for p, q in zip(boundary, boundary[1:] + boundary[:1], strict=True))
-        check_length("Boundary perimeter", perimeter, expected)
-        sides = 144
-        radius = perimeter / (2 * sides * sin(pi / sides))
-        angles = [2 * pi * i / sides for i in range(sides)]
-        inner = [(radius * cos(a), radius * sin(a), data["paper_thickness"]) for a in angles]
-        outer = [
-            ((radius + 0.8) * cos(a), (radius + 0.8) * sin(a), data["paper_thickness"] + 1.3 * sin(a * len(cuts)) ** 2)
-            for a in angles
-        ]
-        check_length(
-            "Rendered inner edge", sum(dist(p, q) for p, q in zip(inner, inner[1:] + inner[:1], strict=True)), expected
-        )
-        ribbon = mesh_object(
-            "Opened paper loop",
-            inner + outer,
-            [(i, (i + 1) % sides, (i + 1) % sides + sides, i + sides) for i in range(sides)],
-            paper,
-        )
-        ribbon.hide_render = bool(index)
-        ribbon.location.x = 35 * index
-        print(f"Loop {index + 1}: {len(cuts)} fold-side slits, continuous cut edge {perimeter} cm.")
-    card = material("Card gauges", (0.85, 0.73, 0.54), (4, 4, 4), 0.012)
-    height = data["gauge_height"]
-    widths = data["gauge_widths"]
-    if not 80 < 2 * (height + widths[-1]) < 92:
-        raise ValueError("The largest gauge does not separate the two geometric limits")
-    for pos, span in enumerate(widths):
-        gauge = box("Card gauge", (0, 27 + 17 * pos, 0.025), (span, height, 0.05), card, 0)
-        gauge.hide_render = True
-        left, right = mesh_extent(gauge, 0)
-        down, up = mesh_extent(gauge, 1)
-        check_length("Gauge width", right - left, span)
-        check_length("Gauge height", up - down, 14)
-    print(f"Gauge perimeters {[2 * (height + span) for span in widths]} cm.")
-    worktop = material("Table surface", (0.29, 0.22, 0.16), (0.25, 4, 4), 0.008)
+    reaches = [_reach(data, count, data[key]) for count, key in ((3, "pitch_a"), (7, "pitch_b"), (13, "pitch_trial"))]
+    for name, reach in zip(("A, 3 cuts", "B, 7 cuts", "Third postcard, 13 cuts"), reaches, strict=True):
+        print(f"{name}: reaches at most {reach:.1f} cm, {2 * reach:.1f} cm around.")
+    if not reaches[0] + 5 < reaches[1] < 30:
+        raise ValueError("Loops A and B are too close to compare or B is longer than the ruler")
+    paper = material("Leaf green paper", (0.53, 0.79, 0.35), (5, 5, 5), 0.004)
+    vertices, faces = _ring(7, 4.4, data["strip_width"])
+    loop = mesh_object("Opened paper loop B", vertices, faces, paper)
+    loop.location.x = 8.6
+    thickness = data["paper_thickness"]
+    card = box(
+        "Uncut paper postcard", (-10.2, 0, 0.03), (data["length"], 2 * data["folded_width"], thickness), paper, 0
+    )
+    check_length("Postcard length", card.dimensions.x, 14.8)
+    worktop = material("Table surface", (0.62, 0.48, 0.34), (0.25, 4, 4), 0.008)
     box("Table surface", (0, 0, -0.5), (120, 120, 1), worktop, 0)
     light((-8, -9, 20), (0, 0, 0), 1600, 18)
     light((10, 7, 16), (0, 0, 0), 900, 12)

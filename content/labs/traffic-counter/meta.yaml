@@ -1,14 +1,18 @@
 model: traffic-counter
 views:
-  preview: { position: [-5, -19, 28], target: [0, -0.8, 0], lens: 42, size: [1440, 880] }
-  lab: { position: [-5, -19, 28], target: [0, -0.8, 0], lens: 42, size: [1440, 760] }
-minutes: 35
-age: 7–12
-difficulty: medium
+  preview: { position: [-3, -23, 35], target: [0, -1.1, 0], lens: 40, size: [1440, 880] }
+  lab: { position: [-3, -23, 35], target: [0, -1.1, 0], lens: 40, size: [1440, 760] }
+minutes: 60
+age: 10–12
+next: bead-abacus
+difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 6 / 12 cm
 comparison: drawings/cars.svg
-version: v3.0
+version: v4.0
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

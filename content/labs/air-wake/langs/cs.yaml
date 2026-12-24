@@ -1,43 +1,64 @@
 title: Vír za překážkou
-question: 🔮 Odhadni – Jak se změní pohyb nitky, když před ni postavíš plechovku?
+question: 🔮 Odhadni – Nitka se schová za plechovku. Co s ní udělá vítr z vějíře?
 materials:
-  - item: 🧵 2 tenké nitě po 3 cm a 🟨 páska
+  - item: 🧶 2 tenké nitě po 4 cm, 🟨 páska
   - item: 🟤 2 hrudky plastelíny
+    detail: velké jako ořech
+  - item: 📦 Karton 15 × 15 cm
+    detail: jako vějíř
 tools:
-  - item: ✏️ 2 tupé tužky a 📏 pravítko
-  - item: 🥤 Plechovka 330 ml, 📦 karton 15 × 15 cm
+  - item: ✏️ 3 tužky
+    detail: 2 asi 12 cm dlouhé, 1 na zápis
+  - item: 📏 Pravítko 20 cm a ✂️ nůžky
+  - item: 🥫 Zavřená plechovka 330 ml
 steps:
-  - Zapíchni tužky gumou dolů do plastelíny. Přilep nitě na stejný bok tužek, 8 cm nad stolem.
-  - 🧑 Bez průvanu dej nitě do řady se středem plechovky, obě 5 cm od její stěny. Nitě se nesmí zachytávat o tužky.
-  - Drž vějíř svisle 20 cm před první nití. Mávni vpřed o 5 cm. Sleduj nit jen při pohybu vějíře vpřed.
-  - ✅ Pro každý řádek tipuj a třikrát mávni. Mezi mávnutími vrať vějíř a ⏳ nech nit ustát. Zapiš klid, jeden směr nebo změnu během mávnutí. V řádku 3 odeber jen plechovku.
-rows: [Nit, Můj tip, Pohyb]
-variants: [1 Před plechovkou, 2 Za plechovkou, 3 Vzadu bez ní]
-reason: Vzduch obtéká plechovku a za ní může měnit směr. Nit ukáže změnu pohybem. Podobně vítr obtéká sloup.
-help: Připravte nitě, karton a neotevřenou plechovku bez poškození. Při kácení zastavte.
+  - Zapíchni dvě tužky hrotem do plastelíny. Na stranu k sobě přilep nitě, 8 cm nad stolem.
+  - Mezi tužky postav plechovku. Nitě A a B visí v řadě s jejím středem, 5 cm od ní.
+  - Nalep na stůl značky 20 cm a 10 cm před nití A. Nakresli tip. Pětkrát mávni od první značky ke druhé. Sleduj jen A.
+  - Kam se nakláněla? Nakresli šipku. ⏳ Až visí klidně, zkus B. Pak odeber jen plechovku a zkus B znovu. ✅ Kdy se B chovala jinak?
+rows: [Nit, Můj tip, Směr nitě]
+variants: [A před plechovkou, B za plechovkou, B bez plechovky]
+reason: Vítr plechovku obtéká a za ní se stáčí zpátky. Proto může nit B zamířit k plechovce. Bez plechovky ji vítr strká pryč od vějíře. Vyšel ti tip? Až bude foukat, sleduj listí za rohem domu.
+help: Vystřihněte vějíř a zavřete okna, ať nefouká. Plechovku dejte zavřenou a nepoškozenou. Když se něco kácí, pokus zastavte.
 challenges:
-  - Ohlas „otočka“, když nit změní směr.
-  - Kolik otoček při třech mávnutích?
-  - Tipni otočky zadní niti v 9 cm. Vše ostatní nech a třikrát mávni stejně.
+  child: Zkus B za plechovkou ještě třikrát. Kolikrát se nakloní k plechovce?
+  teen: Posuň nit B na 9 cm od plechovky. Tipni šipku a ověř ji třikrát.
+easier: Mladší pomocník dělá vítr a ty hlídáš nit. Pak se vystřídejte.
+next: Vzduch nevidíš. Cestu vody ti ale prozradí lístky.
 how: 🛠️ Připrav nitě a vějíř
-why: 💡 Pochop víření vzduchu
-test: 🧪 Vyber nit, kterou hlídáš
+why: 💡 Pochop vítr za plechovkou
+test: 🧪 Nakresli pohyb nitě
 improve: 🚀 Vylepši pokus
 gap: Vějíř před první nití
 construction:
   - [
       "Postav dvě tužky",
-      "🧑 Dospělý připraví nitě, karton a zavřenou nepoškozenou plechovku. Přimáčkni ke stolu dvě hrudky plastelíny. Do každé zapíchni tužku gumou dolů.",
+      "Udělej z plastelíny dvě hrudky velké jako ořech. Přimáčkni je na stůl. Do každé zapíchni tužku hrotem dolů, tupým koncem nahoru. Stojí obě rovně?",
     ]
   - [
-      "Zavěs nitě",
-      "Postav pravítko nulou na stůl. Na bok tužky přilep jen horní konec nitě ve výšce 8 cm. Na druhé tužce zvol stejný bok. Každá 3 cm nit má volně viset.",
+      "Připrav nitě",
+      "Ustřihni dvě nitě po 4 cm. Polož kousek pásky lepem nahoru. Přilep na něj 1 cm nitě. Volné zůstanou 3 cm. Druhou nit připrav stejně.",
     ]
   - [
-      "Srovnej celou řadu",
-      "🧑 S dospělým najdi místo bez průvanu. Mezi nitě postav plechovku. Při pohledu shora mají obě nitě ležet v přímce se středem plechovky, každá 5 cm od její stěny. Nitě mají prostor kývat se podél řady mimo tužky.",
+      "Přilep nitě na tužky",
+      "Postav pravítko k tužce, nulou na stůl. Jednou rukou ho drž. Druhou přilep pásku na stranu tužky, která je k tobě. Její spodní okraj je 8 cm nad stolem. U druhé tužky udělej totéž. Foukni. Houpou se obě nitě volně?",
     ]
   - [
-      "Připrav vějíř",
-      "Drž karton 15 × 15 cm svisle kousek nad stolem. Jeho střed namiř na první nit ze vzdálenosti 20 cm. Zkus si ukázat dráhu 5 cm prstem. Pokud se tužky kácejí, zastav.",
+      "Srovnej řadu",
+      "Tužky jsou vedle sebe, A vlevo a B vpravo. Postav mezi ně plechovku. Podívej se shora. Obě nitě leží v řadě se středem plechovky, každá 5 cm od její stěny.",
     ]
+  - [
+      "Nalep dvě značky",
+      "Naměř 20 cm vlevo od nitě A a nalep na stůl proužek pásky. To je první značka. Druhou nalep 10 cm od nitě A. Drž vějíř svisle nad první značkou, kousek nad stolem. Míří jeho střed na nit A?",
+    ]
+  - [
+      "Udělej vítr",
+      "Nakresli tip. Mávni rychle ke druhé značce a pomalu zpátky. Opakuj to pětkrát za sebou. Dívej se z boku jen na nit A. Kam se nejvíc nakláněla? Nakresli tam šipku. Stála? Udělej tečku. Létala sem a tam? Nakresli dvě šipky. Kdyby se vůbec nehnula, mávej rychleji. Kácí se tužka? Přestaň.",
+    ]
+  - [
+      "Hlídej nit B",
+      "⏳ Počkej, až nitě visí klidně. Mávej stejně rychle a sleduj nit B. Pak odeber plechovku a tužky nech stát. Zkus nit B ještě jednou. 💡 Vyber si jinou překážku, třeba krabičku nebo hrnek. Co udělá nit teď?",
+    ]
+checks:
+  - ["Nit se ovinula kolem tužky", "Odmotej ji a narovnej prsty. Páska ji drží jen nahoře."]
+  - ["Tužka se naklání", "Přidej plastelínu. Rozmáčkni hrudku na stole do šířky."]

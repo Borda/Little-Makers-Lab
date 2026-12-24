@@ -142,25 +142,28 @@ def assemble() -> dict[str, float]:
         # The right end is intentionally close to the axle at the initial tooth gap.
         raise ValueError("Rack endpoints fall outside the guides or leave too few teeth engaged")
     centre = high * pitch / (2 * pi)
-    if centre - d["wheel_tip"] <= d["platform_front"] or centre * 2 + d["wheel_tip"] >= size_y / 2 + d["base_centre_y"]:
-        raise ValueError("The large wheel or its axle support crosses the base boundary")
+    pad_front, pad_back = back + d["spine_width"] + d["guide_slack"], size_y / 2 + d["base_centre_y"]
+    if abs(pad_back - pad_front - d["pad_depth"]) > 1e-6:
+        raise ValueError("The wheel pad does not reach from the slider to the long edge of the base")
+    if centre * 2 + d["wheel_tip"] >= pad_back:
+        raise ValueError("The large wheel crosses the edge of its pad")
     for teeth in d["wheels"]:
         _check_mesh(d, teeth)
 
-    kraft = material("Corrugated base", (0.66, 0.43, 0.24), (25, 30, 65), 0.01)
-    guide = material("Guide card", (0.66, 0.50, 0.30), (10, 55, 60), 0.009)
-    blue = material("Blue cardboard gear", (0.11, 0.34, 0.66), (38, 45, 37), 0.006)
-    green = material("Green cardboard gear", (0.11, 0.43, 0.28), (38, 45, 37), 0.006)
-    yellow = material("Yellow sliding gate", (0.77, 0.51, 0.11), (20, 33, 72), 0.006)
-    white = material("Cream start marks", (0.96, 0.91, 0.76), (12, 14, 14), 0.004)
+    kraft = material("Corrugated base", (0.62, 0.37, 0.17), (25, 30, 65), 0.01)
+    guide = material("Guide card", (0.87, 0.68, 0.42), (10, 55, 60), 0.009)
+    blue = material("Blue cardboard gear", (0.20, 0.50, 0.86), (38, 45, 37), 0.006)
+    green = material("Green cardboard gear", (0.27, 0.62, 0.27), (38, 45, 37), 0.006)
+    yellow = material("Yellow sliding gate", (1, 0.62, 0.05), (20, 33, 72), 0.006)
+    white = material("White paper marks", (0.96, 0.91, 0.76), (12, 14, 14), 0.004)
+    ink = material("Pencil ink", (0.18, 0.13, 0.09), (12, 14, 14), 0.002)
+    desk = material("Blue painted desk", (0.33, 0.52, 0.62), (4, 33, 18), 0.01)
+    box("Desk", (0, 2, -base - 1), (110, 70, 2), desk, 0.14)
     box("Base", (0, d["base_centre_y"], -base / 2), (size_x, size_y, base), kraft, 0.02)
 
-    platform_back = size_y / 2 + d["base_centre_y"]
-    platform_width = platform_back - d["platform_front"]
-    box("Wheel pad", (0, platform_back - platform_width / 2, board / 2), (size_x, platform_width, board), guide, 0.01)
+    box("Wheel pad", (0, (pad_front + pad_back) / 2, board / 2), (size_x, d["pad_depth"], board), guide, 0.01)
     rail = d["rail_width"]
-    for rail_y in (back - rail / 2, back + d["spine_width"] + d["guide_slack"] + rail / 2):
-        box("Fixed rail", (0, rail_y, board / 2), (size_x, rail, board), guide, 0.01)
+    box("Fixed rail", (0, back - rail / 2, board / 2), (size_x, rail, board), guide, 0.01)
     spine = box(
         "Slider under toothed strip",
         (length / 2 - start, back + d["spine_width"] / 2, board / 2),
@@ -174,11 +177,17 @@ def assemble() -> dict[str, float]:
     spare = _wheel(d, high, 3.4, green)
     spare.location.x = 12.2
     shaft = d["shaft_length"]
-    smooth_cylinder("Blunt removable axle", (0, radius, shaft / 2 - base), d["shaft_radius"], shaft, kraft, sides=32)
-    box("Rail start line", (0, back - rail / 2, board + 0.002), (0.1, rail, 0.004), white, 0)
-    box("Strip start line", (0, back + 0.3, 2 * board + 0.002), (0.1, 0.6, 0.004), white, 0)
-    box("Marked tooth line", (0, 0.9, 2 * board + 0.002), (0.1, 0.75, 0.004), white, 0)
-    box("Spare wheel start line", (12.2, 0.8, 2 * board + 0.002), (0.1, 0.75, 0.004), white, 0)
+    smooth_cylinder("Blunt skewer axle", (0, radius, shaft / 2 - base), d["shaft_radius"], shaft, kraft, sides=32)
+    top = 2 * board + 0.002
+    for plank in range(1, 10):
+        x = plank * length / 10 - start
+        box("Ink line between gate planks", (x, back / 2 - 0.45, top), (0.07, -back - 0.9, 0.004), ink, 0)
+    end_line = length - start
+    box("Ink start line", (end_line, d["gauge_top"] / 2, board + 0.002), (0.07, d["gauge_top"], 0.004), ink, 0)
+    for x, y, teeth in ((0, radius, low), (12.2, 3.4, high)):
+        rim = teeth * pitch / (2 * pi)
+        box("White start mark", (x, y - rim + 0.65, top), (0.18, 0.75, 0.004), white, 0)
+        smooth_cylinder("White finger spot", (x, y + 1.1, top), 0.42, 0.004, white, sides=48)
 
     check_length("Spine", mesh_extent(spine, 0)[1] - mesh_extent(spine, 0)[0], length)
     check_length("Matched mesh plane", mesh_extent(wheel, 2)[1], mesh_extent(moving_gate, 2)[1])

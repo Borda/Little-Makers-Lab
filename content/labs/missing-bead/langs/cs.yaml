@@ -1,27 +1,29 @@
 title: Záhada chybějícího korálku
-question: 🔮 Odhadni – Odhalíš chybějící kolečko jen počítáním?
+question: 🔮 Odhadni – Kamarád ti schová jedno kolečko. Podle čeho poznáš, kde leželo?
 materials:
   - item: 📄 1 list papíru A4
-  - item: 📦 Odřezek barevné čtvrtky
+  - item: 📄 1 barevná čtvrtka
+    detail: 10 × 10 cm
 tools:
   - item: 📏 1 pravítko
   - item: ✏️ 1 tužka
   - item: ✂️ 1 nůžky pro dospělého
 steps:
-  - U stolu narýsuj síť 4 × 4 po 3 cm. Označ ji jako na obrázku.
-  - 🧑 Dospělý vystřihne 9 koleček. Rozlož 8 z nich jako na obrázku, dvě v každé řadě i sloupci.
-  - Otoč se. Někdo schová kolečko. Jako detektiv najdi lichou řadu i sloupec.
-  - ✅ Zapiš řadu a sloupec. Ověřte průsečík. Vraťte kolečko a hrajte ještě dvakrát.
-rows: [Kolo, Řada, Sloupec]
+  - Narýsuj čtverec 12 × 12 cm. Po stranách udělej značky po 3 cm a protější spoj. Připiš A–D a 1–4.
+  - 🧑 Dospělý vystřihne 9 koleček. Polož 8 z nich jako na velkém obrázku, dvě do každé řady i sloupce.
+  - Otoč se zády. Kamarád jedno kolečko schová a zapamatuje si místo. Otoč se zpět a spočítej kolečka v každé řadě i sloupci. Kde jedno chybí?
+  - ✅ Zapiš tip, třeba 2 D. Kamarád místo ukáže. Vraťte kolečko a hrajte ještě dvakrát.
+rows: [Kolo, Můj tip, Tady chybělo]
 variants: ["1.", "2.", "3."]
-reason: Každá řada i sloupec měly dvě kolečka. Schované vzalo jedno z řady i ze sloupce, a tak zbyl lichý počet.
-help: Vystřihněte 9 koleček asi 2 cm širokých. Deváté je náhradní. Po hře je ukliďte.
+reason: V řadě i sloupci byla dvě kolečka. Schované patřilo do obou, a tak v obou zbylo jen jedno, lichý počet. Leželo, kde se kříží. Tak najdeš i sedadlo v kině podle řady a čísla.
+help: Vystřihněte 9 koleček širokých asi 2 cm. Deváté je náhradní. Po hře je spočítejte a ukliďte z dosahu malých dětí.
 challenges:
-  - Ukaž, kde začínáš pátrat.
-  - Přidej náhradní kolečko. Najde ho kamarád?
-  - Vrať vzor. Ber dvě z jedné či různých řad. Tipni a ověř liché řady.
+  child: Otoč se, kamarád přidá deváté kolečko. Kolik jich je v jeho řadě a sloupci?
+  teen: Vždy začni s 8 kolečky. Odeber dvě z jedné řady, pak po jednom ze dvou řad. V kolika řadách bude lichý počet? Tipni a ověř.
+easier: Místo rýsování přelož papír dvakrát napříč a dvakrát podél. Hraj na 16 polích.
+next: Lichý počet napoví i to, kde začít kreslit.
 how: 🛠️ Připrav síť
-why: 💡 Pochop průsečík
+why: 💡 Pochop křížení
 test: 🧪 Vyzkoušej tři kola
 improve: 🚀 Vylepši hádanku
-gap: Strana čtverce
+gap: Strana políčka

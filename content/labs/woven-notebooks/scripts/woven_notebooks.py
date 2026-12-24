@@ -82,11 +82,11 @@ def assemble() -> None:
         raise ValueError("Use increasing counts of available sheets and keep the overlap short of the spines")
     cyan = material("Teal card cover", (0.03, 0.30, 0.31), (15, 15, 20), 0.008, 0.55)
     amber = material("Golden card cover", (0.87, 0.35, 0.048), (15, 15, 20), 0.008, 0.55)
-    warm = material("Natural notebook paper", (0.93, 0.86, 0.70), (18, 19, 20), 0.003, 0.71)
-    cool = material("White notebook paper", (0.84, 0.89, 0.89), (18, 19, 20), 0.003, 0.71)
+    warm = material("Cream notebook paper", (0.92, 0.66, 0.26), (18, 19, 20), 0.003, 0.71)
+    cool = material("Pale blue notebook paper", (0.36, 0.62, 0.78), (18, 19, 20), 0.003, 0.71)
     ink = material("Muted rules", (0.20, 0.28, 0.39), (10, 10, 10), 0)
     ruler = material("Maple ruler", (0.67, 0.39, 0.15), (0.5, 11, 12), 0.006, 0.52)
-    desk = material("Smoky blue tabletop", (0.26, 0.35, 0.4), (7, 7, 7), 0.015, 0.76)
+    desk = material("Walnut tabletop", (0.30, 0.17, 0.09), (7, 7, 7), 0.015, 0.76)
     for count in (small, large, middle):
         leaves = [_leaf(d, side, index, finish) for index in range(count) for side, finish in ((-1, cool), (1, warm))]
         _verify_stack(d, leaves, count)
@@ -117,7 +117,7 @@ def assemble() -> None:
             0.012,
         )
         for index in range(-10, 11):
-            box("Notebook rule", (outer_x, 0.85 * index, cover + reserve + 0.001), (width - 1.2, 0.065, 0.002), ink, 0)
+            box("Notebook rule", (outer_x, 0.85 * index, cover + reserve + 0.001), (width - 1.2, 0.09, 0.002), ink, 0)
         box(
             "Woven binding",
             (side * spine, 0, cover + reserve / 2),
@@ -130,5 +130,5 @@ def assemble() -> None:
     for index in range(-7, 8):
         box("Centimetre mark", (index, -11.94, 0.221), (0.035, 0.34, 0.002), ink, 0)
     box("Table", (0, 0, -0.5), (250, 250, 1), desk, 0.1)
-    for position, power, size in [((-19, -20, 42), 12500, 25), ((29, 14, 33), 7500, 20)]:
+    for position, power, size in [((-19, -20, 42), 6500, 18), ((29, 14, 33), 3000, 14)]:
         light(position, (0, 0, 1), power, size)

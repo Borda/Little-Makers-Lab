@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: paper-amplifier
 views:
   preview: { position: [24, -45, 28], target: [0, 0, 4], scale: 30, size: [1440, 650] }
   lab: { position: [24, -45, 28], target: [0, 0, 4], scale: 30, size: [1440, 650] }
 minutes: 15
 age: 4–12
+next: paper-kazoo
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 m
 comparison: drawings/whisper-pairs.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

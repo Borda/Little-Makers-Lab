@@ -1,46 +1,49 @@
 title: Dvě žárovky na jedné cestě
-question: 🔮 Odhadni – Zhasne i druhá žárovka?
+question: 🔮 Odhadni – Co udělá druhá žárovka?
 materials:
-  - item: 📄 1 list papíru
+  - item: 📄 2 listy papíru A4
     alternative: rub letáku
   - item: 🔋 1 baterie AA
-    detail: 1,5 V, jen se sadou
+    detail: 1,5 V, jen se sadou (volitelně)
 tools:
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka, 📏 pravítko, ✂️ nůžky
   - item: 🔆 Půjčená sada
-    detail: jištěný držák AA, 2 stejné žárovky v objímkách, 3 izolované vodiče
+    detail: jištěný držák AA, 2 stejné žárovky s objímkou, 3 izolované vodiče
 steps:
-  - "Tipni, ve kterém nákresu dojdeš od + k −. Křížek v kroužku je žárovka. Vyber nákres pro světelný signál."
-  - Sleduj tužkou cestu v A, B i C. Mezeru nepřeskakuj.
-  - 🧑 Ukaž A–C dospělému. Ať je vyzkouší se sadou. Ztlum v místnosti světlo a sleduj žárovky. Svítí obě jen slabě? I to je světlo.
-  - ✅ Zapiš cestu a světlo zvlášť. V pokusu pokračuj, jen když v A svítí obě.
-rows: [Nákres, Tip, Dojdu k −]
-variants: [A · Obě, B · Bez levé, C · Bez pravé]
-reason: Obě žárovky leží na jediné cestě, proud jde přes jednu a pak přes druhou. Vyndáš-li jednu, cesta se přeruší a druhá zhasne. Proto zhasne celý starý vánoční řetěz s jednou vadnou žárovkou.
-help: Zapojte sami na suchu, bez zásuvky. Póly nespojujte přímo. AA jen krátce, ven před změnou. Při vadě či zahřátí stop.
+  - Vyrob dvě papírové žárovky a narýsuj cestu. Vlož je do mezer tak, aby čáry navazovaly.
+  - V A nech obě. V B vyndáš tu u −, v C tu u +. Předem tipni, kolik jich kdy svítí, a tip zapiš do tabulky.
+  - Jeď prstem po cestě od + k −. V mezeře zastav. Zapiš, kde prst skončil. Před C vrať žárovku z B.
+  - 🧑 Se sadou ti dospělý v šeru ukáže A. Svítí-li obě, i slabě, zkuste B a C. Počty připiš do tabulky.
+rows: [Pokus, Tip · světla, Prst · světla]
+variants: [A · obě, B · chybí u −, C · chybí u +]
+reason: V B i C prst uvízl v mezeře. Proud teče jen po uzavřené cestě a mezera ho zastaví všude naráz. Proto zhasne i druhá žárovka. Vyšel ti tip? Stejně zhasne starý vánoční řetěz s jednou vadnou žárovkou.
+help: Sadu zapojte a ovládejte sami na suchu, bez zásuvky. Póly nespojujte přímo. AA jen krátce, před změnou ven a žárovky nechte vychladnout. Při vadě či zahřátí stop. Nepatří malým dětem.
 challenges:
-  - "Hraj si na poslíčka. Ohlas, kde tužka musí zastavit."
-  - "Kolik mezer zastavilo tužku v B a C dohromady?"
-  - "Na stejnou cestu přikresli třetí žárovku. Tipni, zda stačí jedna mezera. Zkus ji před a za ní."
+  child: Změř cestu prstu od + k mezeře v B a v C. O kolik centimetrů se liší?
+  teen: Na rub narýsuj 3 mezery po 4 cm, čáry po 2 cm. Přidej třetí žárovku. Co udělá mezera uprostřed?
+easier: Mladší pomocník jede po hotové cestě prstem a u mezery zavolá stop.
+next: Teď dej každému pokoji vlastní cestu.
 how: 🛠️ Sestav cestu
 why: 💡 Pochop společnou cestu
 test: 🧪 Zkus, zda cesta vede dál
-improve: 🚀 Vylepši nákres
+improve: 🚀 Vylepši cestu
 gap: Vyjmi jednu žárovku
 construction:
   - [
-      "Rozlož díly",
-      "Na suchém stole si nakresli dvě stejné žárovky v objímkách vedle sebe. Pod ně patří prázdný držák AA s + vpravo. U každé objímky najdi dva kontakty.",
+      "Vyrob papírové žárovky",
+      "Na první list narýsuj dva čtverce 4 × 4 cm. Doprostřed každého nakresli kroužek s křížkem, značku žárovky. Od kroužku veď čáru ke středu dvou protějších stran. Čtverce vystřihni.",
     ]
   - [
-      "Spoj vnitřní kontakty",
-      "Nakresli oblouk mezi kontakty, které jsou k sobě nejblíž. 🧑 Se sadou je dospělý spojí jedním vodičem. U každé objímky zbývá jeden volný kontakt.",
+      "Narýsuj cestu",
+      "Druhý list polož na šířku. Začni 5 cm od horního a levého okraje. Střídej čáru, mezeru, čáru, mezeru a čáru, každou 4 cm. Z obou konců veď čáru 10 cm dolů. Mezi ně nakresli baterii 6 cm s − vlevo a + vpravo. Spoj ji s oběma stranami.",
     ]
   - [
-      "Přidej pravý přívod",
-      "Od + nakresli čáru k pravému okraji pravé objímky. 🧑 Dospělý připojí druhý vodič podle čáry. Podívej se, jestli je držák stále prázdný.",
+      "Podle cesty zapojte sadu",
+      "🧑 Dospělý nechá držák AA prázdný a připojí 3 vodiče. Jeden spojí obě objímky, druhý vede od + a třetí k −. Porovnej sadu se svou cestou. Teprve potom vloží dospělý AA.",
     ]
+checks:
+  - ["Čáry na sebe nenavazují", "Otoč čtverec o čtvrt otáčky. Čára se spojí s cestou na obou stranách."]
   - [
-      "Doplň levou stranu",
-      "Dokresli spoj od levé objímky k −. 🧑 Dospělý připojí třetí vodič. Než vloží AA, ukaž mu, že jediná cesta mezi póly vede přes obě žárovky.",
+      "V A nesvítí žádná žárovka",
+      "🧑 Dospělý vyndá AA, dotáhne obě žárovky a zkontroluje vodiče. Když ani pak nesvítí obě, skončete se sadou a zůstaň u papírové cesty.",
     ]

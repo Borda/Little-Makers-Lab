@@ -1,27 +1,28 @@
 title: Drak na krátké šňůrce
 question: 🔮 Odhadni – Na které dírce vydrží drak ve vzduchu nejdéle?
 materials:
-  - item: 📄 1 list papíru A4
-  - item: 🟨 Páska
-  - item: 🧶 Bavlněná šňůrka
+  - item: 📄 List papíru A4
+  - item: 🟨 Průhledná lepicí páska
+  - item: 🧶 Tenká bavlněná šňůrka
     detail: 150 cm
 tools:
-  - item: 📏 Pravítko a tužka
-  - item: 🧰 Sešívačka a děrovačka
-    detail: pro dospělého
+  - item: 📏 Pravítko a ✏️ tužka
+  - item: 🌈 Pastelky a ✂️ nůžky
+  - item: 🟤 Kousek plastelíny
 steps:
-  - ↪️ Přelož A4 na A5. Cípy u kraje stoč na ohyb 6,5 cm od kraje.
-  - 🧑 Zpevni ohyb páskou. Popros o sešití cípů a dírky A, B a C podle obrázku.
-  - 🧑 Uvaž šňůrku do A. Jdi proti vánku. Dospělý pustí draka, až napneš šňůrku.
-  - ✅ Ujdi 8 kroků. Zapiš, kolik kroků drak letěl podle dospělého. 🧑 Dospělý šňůrku odváže a přiváže do B, pak do C. Jdi stejně rychle a vždy zapiš let.
-rows: [Dírka, Tip (kroky), Let (kroky)]
+  - Přelož list. Vyznač na ohybu 6, 8, 9 a 10 cm. Přelep ho páskou. Nad plastelínou propíchni dírky A, B a C.
+  - Oba rohy stoč zvenku k 6 cm a přilep.
+  - Uvaž šňůrku do A. Jdi na louku, nikdy pod dráty. Postav se tváří k vánku. 🧑 Dospělý pustí draka, až šňůrku napneš.
+  - Ujdi 20 kroků. 🧑 Dospělý počítá kroky, při kterých drak letí. ✅ Zapiš je. Přesuň šňůrku do B, pak do C. Jdi stejně rychle. Drak uvízl? Pusť šňůrku.
+rows: [Dírka, Můj tip (kroky), Let (kroky)]
 variants: [A, B, C]
-reason: Uzel v jiné dírce změní, jak moc je drak nakloněný proti větru. Vítr se o nakloněného draka opře a odkloní se dolů, a tak drak stoupá.
-help: Zvolte povolenou volnou louku daleko od vedení, silnic a lidí. Při dešti, poryvech či hrozbě bouřky let odložte.
+reason: Jiná dírka nakloní draka jinak. Vítr do šikmého draka narazí a odkloní se dolů, a tak drak stoupá. Vyšel ti tip? Drž ve vánku šikmo sešit. Kam ho vítr tlačí?
+help: Vyberte volnou louku, kde se smí pouštět draci, daleko od vedení, silnic, letiště a lidí. Při dešti, poryvech či bouřce let odložte.
 challenges:
-  - Ohlas vzlet.
-  - O kolik letových kroků se liší dvě dírky?
-  - Tipni počet při pomalejší chůzi. Stejná dírka, směr i vánek.
+  child: Zopakuj nejlepší dírku třikrát. O kolik kroků se lety liší?
+  teen: Tipni počet při pomalejší chůzi. Nech stejnou dírku i směr.
+easier: Mladší pomocník vybarví list a při letu volá „letí!“.
+next: Drak křídly nehýbal. Postav ptáka, který jimi mává!
 how: 🛠️ Slož draka
 why: 💡 Pochop let
 test: 🧪 Tipni nejdelší let
@@ -30,17 +31,32 @@ gap: Délka šňůrky
 construction:
   - [
       "Přelož list napůl",
-      "Polož A4 na šířku. Přilož pravý krátký okraj k levému, srovnej rohy a uhlaď ohyb dlouhý 21 cm. Rozevři list a otoč ho ohybem k sobě.",
+      "Vybarvi jednu stranu listu. Polož ho barvami dolů a delší stranou k sobě. Přilož pravý okraj k levému. Srovnej rohy a uhlaď ohyb dlouhý 21 cm. Barvy jsou teď venku.",
     ]
   - [
-      "Stoč oba cípy",
-      "Od horního konce ohybu odměř 6,5 cm a udělej značku. Ohnutý list nech pootevřený. Oba horní rohy stoč každý po své straně ke značce. Oblouky nemačkej.",
+      "Vyznač ohyb",
+      "Otoč složený list ohybem k sobě. Levý konec ohybu je nos draka. Přilož k němu nulu pravítka. Na ohybu udělej čárky 6, 8, 9 a 10 cm. K posledním třem napiš A, B a C. Čárky přetáhni i na druhou stranu.",
     ]
   - [
-      "Zpevni ohyb",
-      "🧑 Dospělý sešije oba cípy na značce. Obal ohyb za sponkou páskou. 🧑 Dospělý proděraví obě vrstvy 5 mm od ohybu ve vzdálenostech 8, 9 a 10 cm od stejného konce.",
+      "Přelep ohyb",
+      "Ustřihni 12 cm průhledné pásky. Přilep polovinu její šířky podél ohybu od nosu. Druhou polovinu přehni na zadní stranu a uhlaď. Vidíš pod páskou všechny čárky?",
+    ]
+  - [
+      "Propíchni dírky",
+      "Podlož ohyb plastelínou. Nad čárkou A nasaď hrot tužky 6 mm od ohybu. Prsty druhé ruky drž stranou. Tlač dolů, až má dírka 4 mm. Stejně propíchni B a C. Vidíš všemi dírkami skrz?",
+    ]
+  - [
+      "Stoč první roh",
+      "Ustřihni dva kousky pásky po 3 cm. Zvedni levý horní roh jen vrchní vrstvy. Stoč ho obloukem dolů k čárce 6 cm. Oblouk nemačkej. Špičku přilep a konec pásky přehni přes ohyb.",
+    ]
+  - [
+      "Stoč druhý roh",
+      "Otoč draka jako stránku knihy. Nos je teď vpravo a ohyb zůstal dole. Stoč druhý roh ke stejné čárce a přilep ho. Podívej se zepředu. Jsou oba oblouky stejně velké?",
     ]
   - [
       "Uvaž šňůrku",
-      "Dírky označ od sponky A, B, C. Protáhni konec šňůrky dlouhé 150 cm dírkou A a přivaž ho dvěma uzly k dlouhé části. Lehce zatáhni. Šňůrku neomotávej kolem prstů.",
+      "Na konci šňůrky uvaž očko dlouhé 3 cm. Prostrč ho dírkou A. Druhý konec šňůrky protáhni očkem a utáhni. Šňůrku drž v dlani, nikdy ji neomotávej kolem ruky. Při změně dírky očko povol a vytáhni.",
     ]
+checks:
+  - ["Drak padá a oblouky jsou zmáčklé", "Zasuň do nich prst a zaobli je. Počkej na vánek a jdi přímo proti němu."]
+  - ["Každý roh končí jinde", "Odlep roh, který není na čárce 6 cm. Stoč ho znovu a přilep přesně na ni."]

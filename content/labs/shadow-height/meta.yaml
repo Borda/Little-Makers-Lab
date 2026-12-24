@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: shadow-height
 views:
   preview: { position: [9, -112, 80], target: [6, 0, 16], scale: 105, size: [1440, 880] }
   lab: { position: [9, -112, 80], target: [6, 0, 16], scale: 115, size: [1440, 720] }
 minutes: 25
-age: 8–12
+age: 7–12
+next: room-plan
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 m
 comparison: drawings/triangles.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

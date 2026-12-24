@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: two-ticking-clocks
 views:
-  preview: { position: [4, -18, 30], target: [0, 0, 0], scale: 34, size: [1440, 880] }
-  lab: { position: [3, -18, 38], target: [0, 0, 0], scale: 30, size: [1440, 760] }
+  preview: { position: [0, -8, 38], target: [0, 0, 0], scale: 35, size: [1440, 760] }
+  lab: { position: [0, -8, 38], target: [0, 0, 0], scale: 34, size: [1440, 580] }
 minutes: 20
 age: 7–12
+next: sharing-string
 difficulty: easy
 verification: geometry
 layout: card

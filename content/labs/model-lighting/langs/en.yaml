@@ -1,44 +1,49 @@
 title: Doll’s house lighting
-question: 🔮 Predict – Will both rooms go dark?
+question: 🔮 Predict – What will the bedroom light do when you switch off the kitchen?
 materials:
-  - item: 📄 1 sheet of paper + scraps
-    alternative: back of a leaflet
+  - item: 📄 1 sheet of A5 paper
+    alternative: half a sheet of A4
+  - item: 📄 1 coloured paper
+    detail: at least 10 × 4 cm
 tools:
   - item: ✏️ Pencil, 📏 ruler, ✂️ scissors
-  - item: 🔆 Borrowed AA kit (optional)
-    detail: one switch per light, 2 lights
+    detail: and 2 lights at home with wall switches
 steps:
-  - Copy the house with 2 gaps of 3 cm. Cut 2 squares of 3 × 3 cm. Draw a line between the midpoints of opposite sides of each square.
-  - "Pick the residents. Set the squares as in A. A quarter turn breaks a path. Predict light for A–C."
-  - In A–C, trace from + through each light to −. Stop at a gap. 🧑 An adult operates the kit.
-  - ✅ Record the complete paths. List the lights that came on in the kit separately.
-rows: [Switches, My guess, Complete paths]
-variants: [A · Both paths, B · Kitchen off, C · Bedroom off]
-reason: Each light has its own branch, its own path from + to −. Break one and current still flows through the other. That is why you can switch off the kitchen and the room stays lit.
-help: Operate the prewired kit yourself on a dry table. Keep away from outlets. Switch off if damaged or warm.
+  - Build the house from the step-by-step page. The lines on the squares meet the paths. This is A.
+  - Write your guesses for where there is light. In A, run a finger from + through each light to −. Get there? It is on.
+  - "For B, give the kitchen square a quarter turn. Trace again and stop at a missing line. For C, turn it back and turn the bedroom one. Note the lit rooms."
+  - ✅ Light two rooms at home. Guess, then switch one off with a dry hand. What does the other do?
+rows: [Switches, My guess, Lit rooms]
+variants: [A · Both paths whole, B · Kitchen turned, C · Bedroom turned]
+reason: In B your finger got stuck in the kitchen but got through the bedroom. Each light has its own branch. A switch breaks only that one, so current still flows through the other. A finger takes one branch, current takes all whole ones at once. Was your guess right at home too?
+help: Your child presses only the wall switch and touches no sockets, bulbs or wires. Never connect the house to electricity.
 challenges:
-  - "Call who still has light."
-  - "Count the paths in B and C."
-  - "Predict the effect on one branch. Close both and test a different gap."
+  child: How many whole paths from + to − have A and B? What is the difference?
+  teen: Cut out a third square with a line. Where will it switch off the whole house? Guess and test with a finger.
+easier: Draw just one floor. When does your finger get from + to −?
+next: Each light had its own path. What if you turn a light round?
 how: 🛠️ Build a paper house
 why: 💡 Understand the two branches
 test: 🧪 Try the switches
 improve: 🚀 Improve the house
-gap: Gap for each switch
+gap: Side of a switch
 construction:
   - [
       "Draw two floors",
-      "Turn the sheet sideways. Draw a kitchen under the roof and a bedroom below it. Leave room along the sides and under the house for lines.",
-    ]
-  - [
-      "Leave two gaps",
-      "Draw a line up the left side from + and another up the right from −. Join them across each floor. Draw a lamp and leave a 3 cm gap on each path.",
+      "Turn the sheet sideways. Draw two floors, one above the other, each 14 cm wide and 4 cm high. Leave 4 cm below them. Add a roof, a kitchen upstairs and a bedroom downstairs.",
     ]
   - [
       "Make the switches",
-      "Draw and cut out two 3 × 3 cm squares from a scrap. Mark the middle of the left and right sides of each. Join the marks with a ruler.",
+      "Draw two 3 × 3 cm squares side by side on the coloured paper. Draw one straight line through the middle of both, from edge to edge. Cut the squares out. Keep the rest of the paper.",
     ]
   - [
-      "Fit both squares",
-      "Lay one square over each gap. Line up the paths at both ends. See if you can slide one switch with your finger without moving the other.",
+      "Place the lights",
+      "Draw a light on the left of each floor, a circle with a cross. Draw a battery under the house, + on the left and − on the right. Lay a square in the middle of each floor with its line lying flat.",
     ]
+  - [
+      "Draw the paths",
+      "Hold the square still. From its line, draw a path left through the light and then down to +. Draw another right and down to −. Do this on both floors.",
+    ]
+checks:
+  - ["The line misses the path", "Slide the square with a finger until its line touches the path on both sides."]
+  - ["Both squares are turned", "Turn both squares back so their lines lie flat. Then turn just one."]

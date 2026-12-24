@@ -1,42 +1,67 @@
 title: Plazení housenky
-question: 🔮 Odhadni – Kdy přidržíš hlavu a kdy zadeček, aby se housenka posunula?
+question: 🔮 Odhadni – Housenka se třikrát ohne a narovná. Kam doleze, když jí držíš jen hlavu, a kam, když konce střídáš?
 materials:
-  - item: 📄 1 papírový pruh 30 × 4 cm
-  - item: 📦 Karton 12 × 22 cm, 🟨 páska
+  - item: 📄 Čtvrtka na housenku
+    detail: 28 × 4 cm
+  - item: 📄 Čtvrtka na měrku
+    detail: 22 × 12 cm
+  - item: 🟨 Lepicí páska
+    detail: 4 kousky
 tools:
-  - item: ✂️ Nůžky, 📏 pravítko, ✏️ tužka
+  - item: ✂️ Nůžky
+  - item: 📏 Pravítko
+    detail: 30 cm
+  - item: ✏️ Tužka
 steps:
-  - Slož housenku a výškovou značku podle obrázků. Při výšce 2 cm označ oba konce na stole. Vyber housence cíl.
-  - Přidrž hlavu. Zvedni hřbet na 7 cm. Drž hřbet nahoře a prst přesuň z hlavy na zadeček. Sniž hřbet na 2 cm.
-  - ✅ Udělej celkem tři takové kroky. Změř posun hlavy i zadečku od jejich značek.
-  - Vrať housenku na značky. Zopakuj tři kroky se stále přidrženou hlavou. Porovnej posun.
-rows: [Jak držíš, Hlava (cm), Zadeček (cm)]
-variants: [Střídáš konce, Jen hlava, Rozdíl]
-reason: Když držíš jeden konec, ohyb přitáhne ten volný. Po výměně úchopu narovnání vysune hlavu. Tak se posouvá housenka píďalky po větvi.
-help: Pracujte na hladkém stole. Pomozte s prvními ohyby. Když se papír trhá, vyměňte pruh.
+  - Slož housenku a měrku podle obrázků. Drž hřbet u čáry 2. Vedle obou konců nalep na stůl pásku.
+  - Zapiš tip. Přidrž hlavu. Zvedni hřbet k čáře 7 a sniž ho k čáře 2. Udělej to třikrát. Posun změř jako v kroku 4.
+  - Vrať housenku k páskám a zapiš tip. Přidrž hlavu a zvedni hřbet. Drž ho nahoře a přesuň prst na zadeček. Sniž hřbet.
+  - ✅ Udělej tři takové kroky. Přitlač zadeček, pusť hřbet a změř posun od pásky. Zapiš rozdíl.
+rows: [Jak držíš, Můj tip (cm), Zadeček (cm)]
+variants: [Jen hlavu, Střídáš konce, Rozdíl]
+reason:
+  Prst drží jeden konec na místě, a tak se hýbe jen ten druhý. Ohyb přitáhne zadeček, narovnání po výměně vysune hlavu.
+  Bez výměny odjede zadeček zase zpět. Vyšel ti tip? Tak leze i housenka píďalky po větvi.
+help: Uvolněte 50 cm hladkého stolu. Pomozte s prvním ohybem. Natrženou čtvrtku vyměňte.
 challenges:
-  - Ukaž cíl a místo zastavení.
-  - Porovnej posuny při obou úchopech.
-  - Obnov start. Tipni posun za tři kroky při ohybu 5 cm. Střídej úchop stejně a srovnej cm.
+  child: Narýsuj čáru 5 cm. Zvedej hřbet jen k ní. O kolik se změní posun?
+  teen: Tipni, jak střídat konce, aby housenka couvala. Udělej tři kroky a změř je.
+easier: Mladší pomocník vybere cíl a zavolá, až k němu hlava doleze.
+next: Housenku drží prst. Co drží chodce, když se celý třese?
 how: 🛠️ Slož housenku
 test: 🧪 Porovnej posun
-why: 💡 Pochop střídání úchopů
+why: 💡 Pochop střídání konců
 improve: 🚀 Vylepši pohyb
 gap: Délka pruhu
 construction:
   - [
-      "Připrav pruh a karton",
-      "Vystřihni papírový pruh 30 × 4 cm. Vyznač střed a čáru 3 cm od každého konce. Na jednom konci nakresli oči. Na kartonu vyznač ohyb 4 cm od delšího okraje.",
+      "Vystřihni housenku",
+      "Vystřihni ze čtvrtky pruh 28 × 4 cm. Narýsuj čáry 3 cm od obou konců a jednu uprostřed, 14 cm od kraje. Na jeden konec nakresli oči. To je hlava. Druhý konec je zadeček.",
     ]
   - [
-      "Slož hřbet a značku",
-      "Přehni pruh ve středu a zvedni ohyb jako hřbet. Oba konce ohni ven tak, aby ležely na stole. Ohnutý karton přilep vedle dráhy. Na stojící karton narýsuj dlouhé vodorovné čáry ve výškách 2 a 7 cm od stolu.",
+      "Narýsuj měrku",
+      "Vystřihni čtvrtku 22 × 12 cm. Narýsuj ohyb 4 cm od delšího okraje. Od ohybu odměř na větší část 2 cm a 7 cm. Narýsuj tam čáry přes celou šířku a připiš k nim 2 a 7.",
     ]
   - [
-      "Zkus jeden krok",
-      "Nech hlavu na stole a zvedni hřbet z 2 na 7 cm. Zadeček se přitáhne. Drž hřbet nahoře, přesuň prst na zadeček a potom sniž hřbet na 2 cm. Hlava se volně vysune.",
+      "Přehni housenku",
+      "Přehni pruh uprostřed, oči nech venku. Ohyb je hřbet a míří nahoru. Potom ohni oba konce na čarách ven, aby ležely na stole. Každý ohyb přejeď prstem.",
     ]
   - [
-      "Srovnej dva úchopy",
-      "Začínej pokaždé se stejnou výškou i konci na stejných značkách. Volnou ruku měj vždy na hřbetu. Vyzkoušej tři ohyby s výměnou a tři bez výměny. Ukaž druhému, co se změnilo.",
+      "Postav dráhu",
+      "Natrhej 4 kousky pásky. Ohni užší část měrky dozadu a dvěma ji po stranách přilep ke stolu. Postav housenku před čáry, hlavou podél měrky. Sevři hřbet mezi palec a prsty u čáry 2, asi 4 cm od kraje měrky. Druhou rukou nalep zbylé dvě pásky na stůl. Hrana každé pásky lícuje s koncem housenky.",
     ]
+  - [
+      "Zvedni hřbet",
+      "Dívej se zepředu z výšky stolu. Přitlač hlavu prsty ke stolu. Druhou rukou zvedni hřbet od čáry 2 k čáře 7. Volný konec netlač ani netahej.",
+    ]
+  - [
+      "Vyměň konec",
+      "Drž hřbet u čáry 7. Zvedni prsty z hlavy a přitlač jimi zadeček. Když držíš jen hlavu, výměnu přeskoč a hřbet hned sniž.",
+    ]
+  - [
+      "Sniž hřbet",
+      "Drž zadeček a pomalu sniž hřbet k čáře 2. To je jeden krok. Před dalším krokem přesuň prsty zpátky na hlavu. Po třetím kroku přitlač zadeček a hřbet pusť. Volnou rukou přilož nulu pravítka k hraně pásky a změř, kde začíná zadeček.",
+    ]
+checks:
+  - ["Tělo se prohýbá", "Vyrovnej obě půlky rukou. Hřbet snižuj pomaleji."]
+  - ["Konec trčí nahoru", "Ohni ho na čáře víc ven, až bude celý ležet na stole."]

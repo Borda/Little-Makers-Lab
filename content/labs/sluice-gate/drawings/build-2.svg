@@ -1,21 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke="#1b4052" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
-  <path d="M15 188L80 122H380L322 188Z" fill="#c5e8eb" stroke="#1b4052" stroke-width="3" />
-  <path d="M15 188H322L380 122V145L322 211H15Z" fill="#358476" stroke="#1b4052" stroke-width="3" />
-  <path d="M322 188V211" fill="none" stroke="#1b4052" stroke-width="3" />
-  <g transform="translate(0 39) scale(.8)">
-  <path d="M45 95L108 54H240V131L177 172H45Z" fill="#e5f7fb" stroke="#1b4052" stroke-width="3" />
-  <path d="M45 95H177L240 54M177 95V172M108 54V131L45 172M108 131H240" fill="none" stroke="#5d94a7" stroke-width="2" />
-  <path d="M197 159V129L220 114V144Z" fill="#ffffff" stroke="#1b4052" stroke-width="3" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw a line 5 mm and a line 3 cm above the bottom of the tub</title>
+  <path d="M122.0 190.0L303.5 190.0L369.5 130.6L369.5 48.1L188.0 48.1L122.0 107.5Z" fill="#E6F2F6"/>
+  <path d="M122.0 190.0L188.0 130.6L369.5 130.6" fill="none" stroke="#A9C3CE" stroke-width="1.4"/>
+  <path d="M188.0 130.6L188.0 48.1" fill="none" stroke="#A9C3CE" stroke-width="1.4"/>
+  <path d="M324.1 167.3L348.9 145.0L348.9 112.0L324.1 134.3Z" fill="none" stroke="#24566E" stroke-width="2.4"/>
+  <path d="M122.0 190.0L303.5 190.0L303.5 107.5L122.0 107.5Z" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M303.5 190.0L369.5 130.6L369.5 48.1L303.5 107.5" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M122.0 107.5L188.0 48.1L369.5 48.1" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M138.5 181.8L188.0 181.8" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M138.5 140.5L188.0 140.5" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M122.0 190.0h-62M120.0 181.8h-18M120.0 140.5h-60" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
+  <g data-role="dimension">
+    <path d="M108 190L108 181.8M102 190L114 190M102 181.8L114 181.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="62" y="214" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">5 mm</text>
   </g>
-  <path d="M175 133L244 133" fill="none" stroke="#1265ae" stroke-width="5" />
-  <g transform="translate(244 133) rotate(0.00)">
-  <path d="M0 0L-14 -7V7Z" fill="#1265ae" stroke="#1265ae" stroke-width="3" />
+  <g data-role="dimension">
+    <path d="M66 190L66 140.5M60 190L72 190M60 140.5L72 140.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="32" y="132" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">3 cm</text>
   </g>
-  <g transform="translate(269 17) scale(.8)">
-  <path d="M0 26L40 0V104L0 130Z" fill="#ffd263" stroke="#1b4052" stroke-width="3" />
-  </g>
-  <path d="M148 15L148 75" fill="none" stroke="#1265ae" stroke-width="5" />
-  <g transform="translate(148 75) rotate(90.00)">
-  <path d="M0 0L-14 -7V7Z" fill="#1265ae" stroke="#1265ae" stroke-width="3" />
+  <g data-symbol="supplies/pen" transform="translate(220.66 111.75) scale(1.15 1.15)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
+</g>
+</g>
+<!-- end supplies/pen -->
   </g>
 </svg>

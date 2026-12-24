@@ -1,14 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 142">
-  <rect x="2" y="2" width="406" height="138" rx="17" fill="#eaf3f3" stroke="#b3cbcb" stroke-width="3"/>
-  <circle cx="196" cy="71" r="54" fill="#fff3d4" stroke="#735234" stroke-width="4"/>
-  <path d="M142 71h108m-72 51 36-102" fill="none" stroke="#436777" stroke-width="3"/>
-  <circle cx="196" cy="71" r="5" fill="#c85439"/>
-  <g fill="#203849" font-family="Noto Sans, sans-serif" font-size="23" font-weight="700">
-    <text x="271" y="78" text-anchor="middle">A</text>
-    <text x="230" y="30" text-anchor="middle">B</text>
-    <text x="121" y="78" text-anchor="middle">C</text>
-    <text x="161" y="131" text-anchor="middle">D</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 142" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three different distances from the dot, three equal distances from the crossing</title>
+  <rect x="0" y="0" width="410" height="142" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(110 71)">
+    <circle cx="0" cy="0" r="60" fill="#FFE9B8"/>
+    <path d="M55.4 -20.2A59 59 0 0 1 -20.2 55.4A66.1 66.1 0 0 0 55.4 -20.2Z" fill="#F6D48F"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#8A5A12" stroke-width="2.4"/>
+    <path d="M-9.0 7.5L0.0 -60.0M-9.0 7.5L-56.4 -20.5M-9.0 7.5L-0.0 60.0" fill="none" stroke="#BC3B25" stroke-width="4"/>
+    <circle cx="-9" cy="7.5" r="6" fill="#BC3B25"/>
   </g>
-  <path d="M198 67 220 39 248 67" stroke="#276597" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-  <circle cx="220" cy="39" r="5" fill="#276597"/>
+  <g transform="translate(300 71)">
+    <circle cx="0" cy="0" r="60" fill="#FFE9B8"/>
+    <path d="M55.4 -20.2A59 59 0 0 1 -20.2 55.4A66.1 66.1 0 0 0 55.4 -20.2Z" fill="#F6D48F"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#8A5A12" stroke-width="2.4"/>
+    <path d="M0.0 0.0L0.0 -60.0M0.0 0.0L-56.4 -20.5M0.0 0.0L-0.0 60.0" fill="none" stroke="#1C62A4" stroke-width="4"/>
+    <path d="M-7 -7L7 7M-7 7L7 -7" fill="none" stroke="#153449" stroke-width="4"/>
+  </g>
 </svg>

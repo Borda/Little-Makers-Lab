@@ -1,27 +1,49 @@
 title: Ruční papír
-question: 🔮 Odhadni – Kolik lžic kaše stačí na list, který zvedneš vcelku?
+question: 🔮 Odhadni – Kolik lžiček kaše stačí na list, který zvedneš vcelku?
 materials:
   - item: 📄 6 dílků čistého toaletního papíru
-  - item: 💧 10 lžic studené vody
+  - item: 💧 Studená voda
+    detail: 150 ml
 tools:
-  - item: 🥣 Miska, tác a hladká utěrka
-  - item: 🍽️ Ploché jemné sítko
-  - item: 🥄 Polévková lžíce a pravítko
+  - item: 🥣 2 misky, tác a hladká utěrka
+  - item: 🥅 Ploché jemné sítko širší než miska
+    alternative: třeba kryt na pánev
+  - item: 🥄 Lžička, odměrka, pravítko a tužka
 steps:
-  - Natrhej papír do vody v misce. ⏳ Po 10 min ho prsty rozmačkej na kaši.
-  - 🧑 S dospělým drž sítko nad miskou. Zamíchej kaši. Rozetři 1 lžíci na sítku do kolečka 5 cm. Vyber, které kolečko chceš na medaili.
-  - ⏳ Nech 5 s odkapat. Překlop sítko kaší dolů na utěrku. Přitlač ho zezadu dlaní a zvedni ho. Stejně udělej kolečka ze 2 a 3 lžic na suchých místech utěrky.
-  - ✅ Nech kolečka přes noc schnout. Až budou suchá, zapiš, která zvedneš vcelku.
-rows: [Lžíce kaše, Můj tip, "Drží?"]
+  - Natrhej papír do misky a zalij ho vodou. ⏳ Za 10 min ho prsty rozmačkej na kaši bez kousků.
+  - Zamíchej kaši. 🧑 Dospělý drží sítko na prázdné misce. Nalij na něj 1 lžičku a prstem ji rozetři do kolečka 5 cm.
+  - ⏳ Až přestane kapat, otoč sítko kaší dolů na utěrku. Přitlač dlaní, napočítej do 5 a sítko zvedni. Vedle udělej kolečko ze 2 a pak ze 3 lžiček.
+  - ✅ K prvnímu polož lžičku. Zapiš tip a nech kolečka přes noc uschnout. Každé pomalu zvedni za okraj a zapiš, jestli drží.
+rows: [Lžičky kaše, Můj tip, "Drží vcelku?"]
 variants: ["1", "2", "3"]
-reason: Voda odteče sítkem a vlákna zůstanou. Tlak a schnutí je spojí do listu a víc vláken na sobě drží list pevněji. Tak vzniká i papír do sešitu.
-help: Pomozte s vodou a sítkem. Pracujte na tácu. Rozlitou vodu hned utřete.
+reason: Voda protekla sítkem, vlákna papíru na něm zůstala. Tlak a schnutí je spojily v list. Víc lžiček dalo na stejné kolečko víc vláken. Vyšel ti tip? Z vláken je i papír v sešitu.
+help: Držte sítko na prázdné misce. Pracujte na tácu. Rozlitou vodu hned utřete. Zbylou kaši sceďte do koše.
 challenges:
-  - Po usušení ukaž, jestli tvou medaili zvedneš vcelku.
-  - Kolik lžic stačilo na nejtenčí celé kolečko?
-  - Tipni, zda zvedneš kolečko z jiné kaše. Počet lžic, šířku i sušení zachovej.
+  child: Změř suchá kolečka. O kolik mm se jejich šířka liší od 5 cm?
+  teen: Udělej stejná kolečka z jiného papíru. Tipni, která zvedneš vcelku.
+easier: Mladší pomocník trhá papír, mačká kaši a vybere kolečko na medaili.
+next: Vlákna drží v listu. Jak pevně drží dva slepené listy?
 how: 🛠️ Vyrob malé listy
 why: 💡 Pochop, jak vznikne list
 test: 🧪 Zkus, který list drží
 improve: 🚀 Vyzkoušej další papír
 gap: Průměr listu
+construction:
+  - [
+      "Rozetři kaši",
+      "Zamíchej kaši až ke dnu a hned naber 1 rovnou lžičku. 🧑 Dospělý drží sítko na prázdné misce. Nalij kaši doprostřed. Prstem ji rozetři do kolečka 5 cm a zaplň díry. Šířku změř pravítkem nad sítkem.",
+    ]
+  - [
+      "Otoč a přitlač",
+      "Počkej, až přestane kapat. Chyť držadlo a otoč sítko nad utěrkou, až kaše míří dolů. Polož ho. Jednou rukou drž držadlo, druhou přitlač dlaň na místo s kaší a ⏳ napočítej do 5.",
+    ]
+  - [
+      "Zvedni sítko",
+      "Zvedni sítko rovně nahoru. Kolečko zůstane na utěrce. Další udělej vedle na suchém místě, nejdřív ze 2, potom ze 3 lžiček. Lžičku nakonec polož k prvnímu, ať ráno poznáš pořadí.",
+    ]
+checks:
+  - [
+      "Kolečko zůstalo na sítku",
+      "Polož sítko zpátky na utěrku. Přitlač celou dlaní přímo na kaši, napočítej do 5 a zvedej pomalu.",
+    ]
+  - ["Vlhké kolečko se trhá", "Ještě neuschlo. Ostatní nech ležet další noc. Zvedej je, až nebudou studit."]

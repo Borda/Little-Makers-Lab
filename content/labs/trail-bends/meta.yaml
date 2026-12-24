@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: trail-bends
 views:
-  preview: { position: [0, -37, 73], target: [0, 0, 0.6], scale: 45, size: [1440, 880] }
-  lab: { position: [0, -36, 74], target: [0, 0, 0.4], scale: 46, size: [1440, 760] }
+  preview: { position: [0, -37, 73], target: [0, 0, 0.6], scale: 40, size: [1440, 880] }
+  lab: { position: [0, -36, 74], target: [0, 0, 0.4], scale: 49, size: [1440, 588] }
 minutes: 20
-age: 8–12
+age: 7–12
+next: trail-schedule
 difficulty: medium
 verification: geometry
 layout: card

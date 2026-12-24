@@ -1,11 +1,12 @@
-# A miniature example at 1:20, in centimetres.
+# A miniature example at 1:20. Site measurements are in centimetres, model parts in miniature centimetres.
 scale: 20
-calibration_length: 500
-test_length: 600
-base: [35, 15, 0.30]
-mark_width: 0.36
-lane_separation: 6
-sole_width: 1.0
-sole_length: 2.45
+stride: 48 # The example step on the page: 10 steps are 480 cm.
 calibration_steps: 10
-test_steps: [10, 11, 12]
+test_length: 560
+test_strides: [46, 48, 52] # The middle one is shown.
+base: [35, 15, 0.30]
+mark_width: 0.25
+mark_length: 2.5
+lane_separation: 6
+sole_width: 0.5
+sole_length: 1.2

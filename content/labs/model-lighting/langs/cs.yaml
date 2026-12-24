@@ -1,44 +1,49 @@
 title: Osvětlení domečku
-question: 🔮 Odhadni – Zhasne s kuchyní i pokoj?
+question: 🔮 Odhadni – Co udělá světlo v pokoji, když zhasneš v kuchyni?
 materials:
-  - item: 📄 1 list papíru + odstřižky
-    alternative: rub letáku
+  - item: 📄 1 papír A5
+    alternative: půlka papíru A4
+  - item: 📄 1 barevný papír
+    detail: aspoň 10 × 4 cm
 tools:
   - item: ✏️ Tužka, 📏 pravítko, ✂️ nůžky
-  - item: 🔆 Půjčená sada na AA (volitelně)
-    detail: vypínač pro každé ze 2 světel
+    detail: a doma 2 světla s vypínači na zdi
 steps:
-  - Obkresli domeček se 2 mezerami 3 cm. Vystřihni 2 čtverce 3 × 3 cm. Na každém spoj čárou středy protějších stran.
-  - "Přilož čtverce jako v A. Čtvrtotáčkou cestu přeruš. Tipni, kde bude v A–C světlo. Vyber, kdo bude v kterém pokoji."
-  - V A–C sleduj tužkou cesty od + přes světla k −. Mezeru nepřeskoč. 🧑 Se sadou zkouší dospělý.
-  - ✅ Zapiš celé cesty a zvlášť světla, která svítila v sadě.
-rows: [Vypínače, Můj tip, Celé cesty]
-variants: [A · Obě cesty, B · Kuchyň vypni, C · Pokoj vypni]
-reason: Každé světlo má svou větev. Přeruš jednu a proud dál teče druhou. Proto zhasneš kuchyň a v pokoji zůstane světlo.
-help: Zapojenou sadu obsluhujte sami na suchu. Bez zásuvky. Při vadě či zahřátí vypněte.
+  - Postav domeček podle stavby krok za krokem. Čáry čtverců navazují na cesty. To je A.
+  - Zapiš tipy, kde se bude svítit. V A jeď prstem od + přes každé světlo k −. Když dojedeš, svítí.
+  - "Pro B otoč čtverec v kuchyni o čtvrt otáčky. Jeď znovu, u chybějící čáry zastav. Pro C ho vrať a otoč čtverec v pokoji. Zapiš, kde se svítí."
+  - ✅ Doma rozsviť ve dvou místnostech. Tipni si a suchou rukou zhasni v jedné. Co dělá druhé světlo?
+rows: [Vypínače, Můj tip, Kde se svítí]
+variants: [A · Obě cesty celé, B · Kuchyň otočená, C · Pokoj otočený]
+reason: V B prst uvízl v kuchyni, ale přes pokoj dojel. Každé světlo má svou větev. Vypínač přeruší jen tu, takže druhou teče proud dál. Prst jede jednou větví, proud všemi celými naráz. Vyšel ti tip i doma?
+help: Dítě mačká jen vypínač na zdi. Na zásuvky, žárovky a dráty nesahá. Domeček nepřipojujte k elektřině.
 challenges:
-  - "Ohlas obyvatelům, kdo ještě může číst při světle."
-  - "Kolik celých cest máš v B a C?"
-  - "Tipni, zda otevření jedné větve ovlivní druhou. Vrať dva spoje, vystřídej mezery a počítej celé cesty."
+  child: Kolik celých cest od + k − má A a kolik B? O kolik se liší?
+  teen: Vystřihni třetí čtverec s čárou. Kam ho dáš, aby jeden vypínač zhasl celý dům? Tipni a ověř prstem.
+easier: Nakresli jen jedno patro. Kdy prst dojede od + až k −?
+next: Každé světlo tu mělo svou cestu. Co se stane, když světýlko otočíš?
 how: 🛠️ Postav domeček na papíře
 why: 💡 Pochop dvě větve
 test: 🧪 Vyzkoušej vypínače
 improve: 🚀 Vylepši domeček
-gap: Mezera pro vypínač
+gap: Strana vypínače
 construction:
   - [
       "Nakresli dvě patra",
-      "Polož papír na šířku. Pod střechou nakresli kuchyň a pod ní pokoj. Po stranách i pod domečkem nech místo na čáry pro přívody.",
-    ]
-  - [
-      "Nech dvě mezery",
-      "Od + veď čáru vlevo nahoru a od − vpravo nahoru. Přes každé patro nakresli jednu cestu mezi nimi. Na každé vyznač světlo a nech mezeru 3 cm.",
+      "Polož papír na šířku. Nakresli dvě patra nad sebou, každé 14 cm široké a 4 cm vysoké. Pod nimi nech 4 cm místa. Přidej střechu, nahoru kuchyň a dolů pokoj.",
     ]
   - [
       "Vyrob vypínače",
-      "Na odstřižku narýsuj dva čtverce 3 × 3 cm a vystřihni je. Na každém označ střed levé a pravé strany. Obě značky spoj podle pravítka.",
+      "Na barevný papír narýsuj vedle sebe dva čtverce 3 × 3 cm. Středem obou veď jednu rovnou čáru od kraje ke kraji. Čtverce vystřihni. Zbytek papíru si nech.",
     ]
   - [
-      "Usaď oba čtverce",
-      "Přilož na každou mezeru jeden čtverec. Srovnej čáry tak, aby na obou koncích navazovaly. Zkus prstem posunout jeden vypínač bez posunutí druhého.",
+      "Rozmísti světla",
+      "V obou patrech nakresli vlevo světlo, kolečko s křížkem. Pod dům nakresli baterii, + vlevo a − vpravo. Doprostřed každého patra polož čtverec s čárou naležato.",
     ]
+  - [
+      "Nakresli cesty",
+      "Čtverec přidrž. Od jeho čáry veď cestu vlevo přes světlo a pak dolů k +. Druhou veď vpravo a dolů k −. Udělej to v obou patrech.",
+    ]
+checks:
+  - ["Čára nenavazuje na cestu", "Posuň čtverec prstem, až se jeho čára na obou stranách dotkne cesty."]
+  - ["Otočené jsou oba čtverce", "Vrať čáry obou čtverců naležato. Pak otoč jen jeden."]

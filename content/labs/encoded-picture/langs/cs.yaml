@@ -1,28 +1,52 @@
 title: Obrázek zakódovaný po řádcích
-question: 🔮 Odhadni – Na který obrázek ti stačí nejméně čísel?
+question: 🔮 Odhadni – Obrázky pošleš jen jako čísla. Na který jich stačí nejméně?
 materials:
-  - item: 📄 3 listy papíru
-    detail: aspoň 14 × 20 cm
+  - item: 📄 Šablona
     alternative: čtverečkovaný papír
+  - item: 📄 1 papír na čísla
+    detail: aspoň 10 × 10 cm
 tools:
-  - item: 📏 1 pravítko
+  - item: ✂️ Dětské nůžky
   - item: 🖊️ 1 černý fix
-    alternative: tmavá tužka
+    alternative: černá pastelka
 steps:
-  - "🧑 Narýsuj na dva listy po třech sítích 6 × 3. Překresli vzory na první. Vyber vzkaz."
-  - Na třetí list zapisuj po řádcích počty políček v úsecích jedné barvy. Čti zleva a začni bílou, třeba 0.
-  - Dej kamarádovi jen čísla a prázdné sítě. Ať podle čísel vybarví řádky odshora. Hraješ sám? Zakryj vzory a vybarvi je sám.
-  - ✅ Porovnejte políčka. U každého obrázku zapiš shodu a počet zapsaných čísel.
-rows: [Obrázek, Čísel, Shoda]
-variants: ["1", "2", "3"]
-reason: Jedno číslo zastoupí souvislý úsek. Střídá-li se barva často, přibývá čísel.
-help: Pomozte s rýsováním. Když součet v řádku není 6, zkontrolujte počty před vybarvením.
+  - "Vystřihni obě karty a nápovědu. V tabulce tipni pořadí obrázků: 1 má nejméně čísel, 3 nejvíc."
+  - Na papír napiš A. V prvním řádku počítej zleva bílá políčka, pak černá a zase bílá. Čísla piš vedle sebe. Začíná řádek černou? Napiš nejdřív 0.
+  - Zapiš všechny řádky A, B, C a schovej obrázky. Kamarád (nebo ty) vybarví z čísel prázdnou kartu.
+  - ✅ Porovnej políčka na obou kartách. Spočítej čísla A, B a C a zapiš je. Vyšel ti tip?
+rows: [Obrázek, Můj tip, Počet čísel]
+variants: ["A", "B", "C"]
+reason: Jedno číslo zastoupí celý úsek stejné barvy, krátký i dlouhý. Každá změna barvy začne nový úsek, a tak přidá číslo. I v obchodě řekneš „tři rohlíky“, ne „rohlík, rohlík, rohlík“.
+help: Vytiskněte šablonu. Bez tiskárny narýsujte obě karty podle šablony na čtverečkovaný papír. Jedno políčko zabere 2 × 2 čtverečky.
+construction:
+  - [
+      "Zapiš řádek čísly",
+      "Jdi po řádku zleva. Tady jsou 3 bílá, 2 černá a 1 bílé políčko, proto napiš 3 2 1. Sečti čísla. Dají dohromady 6?",
+    ]
+  - [
+      "Začíná řádek černou?",
+      "První číslo patří vždy bílé. Tady na začátku žádné bílé políčko není, proto napiš 0. Teprve pak počítej černá. Celý zápis je 0 2 1 3.",
+    ]
+  - [
+      "Vybarvi řádek podle čísel",
+      "Polož si nápovědu vedle prázdné karty. Začni vlevo nahoře. První číslo říká, kolik políček zůstane bílých. Druhé říká, kolik jich vybarvíš černě. Barvy se dál střídají. Po 6 políčkách přejdi na další řádek a začni zase bílou.",
+    ]
+checks:
+  - ["Políčko nemá číslo", "Čísla v řádku musí dát dohromady 6. Spočítej řádek znovu zleva a chybějící číslo připiš."]
+  - [
+      "Barvy jsou prohozené",
+      "Řádek začíná černou, ale v kódu chybí 0. Napiš ji před první číslo. Řádek nakresli znovu na zadní stranu karty.",
+    ]
+craft_title: Karty a nápověda
+craft_link: Šablona
+craft_hint: Vystřihni dvě karty a žlutou nápovědu. Modrá čára měří 50 mm. Bez tiskárny – karta má 83 × 140 mm a tři sítě. Síť má 3 řádky po 6 políčkách, políčko 11 × 11 mm. Na jednu kartu patří vzory.
 challenges:
-  - "Ukaž nejdelší úsek vzkazu."
-  - "Který kód má víc čísel než políček?"
-  - "Tipni, zda jedno políčko zkrátí řádek. Ověř to."
+  child: O kolik čísel se liší nejkratší a nejdelší kód?
+  teen: Vybarvi v obrázku jedno bílé políčko. Přibude čísel, ubude, nebo jich bude stejně? Tipni a přepiš řádek.
+easier: Zakóduj jen první řádek obrázku B. Kamarád ho vybarví.
+next: Po políčkách obrázek pošleš. Zkus ho i zvětšit.
 how: 🛠️ Vytvoř kód
 why: 💡 Pochop zápis
-test: 🧪 Obnov obrázky
+test: 🧪 Spočítej čísla
 improve: 🚀 Vylepši kód
-gap: Jedno políčko měří
+gap: Políčko na kartě měří

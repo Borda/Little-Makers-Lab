@@ -1,49 +1,55 @@
 title: Water xylophone
-question: 🔮 Predict – Which glass will play the lowest note?
+question: 🔮 Predict – Three matching glasses, different water. Which plays the lowest note?
 materials:
-  - item: 💧 225 mL of water
+  - item: 💧 Water
+    detail: about 600 mL
+  - item: 🟨 Paper tape
+    detail: 2 pieces, about 3 cm
+  - item: 🧽 1 cloth
 tools:
-  - item: 🥛 3 identical sturdy glasses
-    detail: min. 200 mL
-  - item: 🥄 1 wooden spoon
-  - item: 🥛 1 measuring jug
-    alternative: kitchen scale
-  - item: ✏️ 1 pencil
+  - item: 🥛 3 matching straight glasses
+    detail: 200–300 mL
+  - item: 🫗 1 small jug
+    alternative: measuring jug
+  - item: ✏️ 1 pencil without a rubber, 📏 1 ruler
 steps:
-  - 🧑 With an adult, set the empty glasses on the table. Tap each one with the wooden spoon. Do they sound alike?
-  - 🧑 With an adult, measure 0, 75 and 150 mL of water into the glasses. On a scale that is 0, 75 and 150 g.
-  - Write your predictions (1 is lowest). Tap each glass gently with the spoon in the same spot.
-  - Pick a note to open an imaginary gate. Let each note fade. Record the rank for each volume, from lowest to highest.
-rows: [Water (mL), My guess, Note rank]
-variants: ["0", "75", "150"]
-reason: The glass vibrates when tapped. The water by the wall moves with it and weighs it down. So a fuller glass vibrates more slowly and sounds lower.
-help: Help with water at the table. Use intact glasses. If water spills, stop and wipe it up. Water only. Tape the tin rims.
+  - 🧑 An adult picks three uncracked glasses. Stand them 4 cm apart. Gently tap the sides below the rim with the pencil’s blunt end. Do they match?
+  - Leave the first one empty. Stick tape 3 cm below the rim on the second and 1 cm below on the third.
+  - Pour water up to the top edge of the tape. Wipe up spills at once. Write guesses, 1 is the lowest.
+  - ✅ Tap each just as gently, just below the rim. Wait until the note fades. Write the order. Broken glass? Do not touch it, call an adult.
+rows: [Water, My guess, Note order]
+variants: [None, 3 cm below rim, 1 cm below rim]
+reason: A tap makes the glass shake. Water by the wall shakes too and weighs it down, so a fuller glass shakes more slowly and sounds lower. Was your guess right? Tap an empty and a full mug.
+help: Pick sturdy glasses. Stay close for pouring, water only. Clear up broken glass, not with bare hands. Tins need smooth, taped rims.
 challenges:
-  - Hum a note to open a gate.
-  - Does playing backwards change the pitch order?
-  - 🧑 Where does 100 ml fit? Replace 75 ml. Tap as before.
+  child: Line the glasses up by note. Which two have the bigger jump between them?
+  teen: Leave just 2 cm of water in the second. Guess which glass it now sounds like.
+easier: A younger helper taps while you guess the glass with your eyes shut.
+next: The glasses rang freely. Can your finger hush a pan lid?
 how: 🛠️ Set up the xylophone
 why: 💡 Understand pitch
 test: 🧪 Rank the notes
 improve: 🚀 Tune your xylophone
-gap: Water in each glass
+gap: Water below the rim
 construction:
   - [
-      "Matching glasses",
-      "🧑 With an adult, choose three identical, undamaged glasses. Leave gaps between them on the table. Tap each empty glass gently with the wooden spoon. Do they sound alike?",
+      Try the empty glasses,
+      "🧑 An adult checks that the glass has no cracks. Stand the glasses in the middle of the table, 4 cm apart. Hold the pencil in the middle. Gently tap just below the rim with the blunt end and pull it away at once. Does one sound different? Swap it.",
     ]
   - [
-      "The first water level",
-      "🧑 Leave the left glass empty. With an adult, measure 75 ml of water and pour it into the middle glass. If you spill any water, stop and wipe it up.",
+      Mark the water levels,
+      "Hold the ruler with its zero at the bottom. On the second glass, slide the 3 to the rim. Stick the tape with its top edge exactly at the zero. On the third glass, put the 1 at the rim and do the same.",
     ]
   - [
-      "The second water level",
-      "🧑 With an adult, pour 150 ml into the right glass. Using scales? Zero them with each empty glass in place. Weigh out 75 g for the middle glass and 150 g for the right.",
+      Pour the water,
+      "Hold the jug firmly and pour slowly. Stop when the water reaches the top edge of the tape. The first glass stays empty. Is the table dry? You can start tapping.",
     ]
+checks:
+  - [The glasses touch, "They clink together and the notes get mixed up. Stand them 4 cm apart again."]
   - [
-      "Where will you tap?",
-      "Look from the side. Do the water levels rise towards the right? Pick a spot on the side of each glass the same distance below the rim. Keep your hands off the glasses as you play.",
+      A hand holds the glass,
+      "The note fades at once. Let go of the glass and tap again. Pull the pencil away right after the tap.",
     ]
 craft_link: Tins
 craft_title: Tin xylophone
-craft_hint: An adult checks and tapes the smooth rims of 4 clean matching tins. Space them on a table. Together pour in water only. Stop if one tips or spills. Wipe spills at once. Tap each dot equally gently. Which is higher at 75 mL? Tune tin 3 to tin 4 by spoonfuls.
+craft_hint: An adult tapes the smooth rims of 3 matching clean tins (10 cm), no sharp ones. Together pour in only water, ruler on the bottom. Spill or tipped tin? Stop and wipe up. Tap below the tape. Top up the middle tin until it sounds like the fuller one.

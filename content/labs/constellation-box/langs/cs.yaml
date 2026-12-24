@@ -2,45 +2,53 @@ title: Souhvězdí z krabice
 question: 🔮 Odhadni – Co udělá rozestup hvězd, když krabici odsuneš od stěny?
 materials:
   - item: 📦 1 tenkostěnná krabice s víkem
-    detail: délka asi 20 cm, rovné čelo aspoň 7 × 7 cm
+    detail: délka asi 20 cm, čelo aspoň 7 × 7 cm
   - item: 🟨 Matná průsvitná páska
+    detail: 4 proužky po 4 cm
 tools:
-  - item: 🔦 Baterka s 1 LED
-    detail: široký kužel
-  - item: 📏 Pravítko 30 cm a ✏️ tužka
-  - item: 🪵 Špejle a 🔪 prkénko
+  - item: 🔦 Malá lehká baterka s 1 LED
+  - item: 📏 Pravítko 30 cm, ✏️ tužka a ✂️ nůžky
+  - item: 🪵 Špejle a 🟫 prkénko
+    detail: vejde se do krabice
 steps:
-  - ✏️ Na čele vyznač střed, bod 3 cm vpravo od středu a bod 3 cm nad středem. Vzadu jen střed. Značky musí být mimo švy i víko.
-  - 🧑 Dospělý udělá tři dírky 3 mm vpředu a jednu 5 mm vzadu. Přelep zadní dírku. Dospělý k ní připevní vypnutou baterku.
-  - 🧪 Zavři víko. Vyber dvojici pro mapu a tipni mezery vodorovné dvojice. 🧑 Dospělý svítí na světlou stěnu.
-  - 📏 Posuň čelo na 10, 20 a 30 cm od stěny. Krabicí neotáčej. Změř a zapiš mezeru mezi středy stejné vodorovné dvojice.
-help: Dírky udělejte na prkénku. Baterku upevněte a sviťte jen na stěnu. Pokud se uvolní nebo oslňuje, zhasněte.
-rows: [Odstup, Tip (cm), Měření (cm)]
+  - ✏️ Vyznač hvězdy a přidej vlastní. 🧑 Dospělý propíchne dírky. Zadní přelep a přilep na ni vypnutou baterku.
+  - 📏 Postav čelo 10 cm od světlé stěny. Kolik mm bude mezi hvězdami ve stejné výšce? Zapiš tip.
+  - 🧪 Zatemni pokoj. 🧑 Dospělý rozsvítí baterku. Změř mezeru od středu ke středu. Zapiš ji.
+  - Zapiš tip pro 20 cm. Odsuň krabici rovně a změř stejnou dvojici. Opakuj pro 30 cm.
+help: Dírky propichujte proti prkénku. Sviťte jen na stěnu, nikdy do očí. Když se baterka uvolní či oslňuje, zhasněte.
+rows: [Odstup, Tip (mm), Měření (mm)]
 variants: [10 cm, 20 cm, 30 cm]
-reason: Paprsky se za dírkami rozbíhají, proto dál od krabice dopadají dál od sebe. Podobně se zvětšuje obraz v kině.
+reason: Hvězdy se rozestoupily. Paprsky ze zadní dírky se za čelem dál rozbíhají, proto dál od krabice dopadnou dál od sebe. Vyšel ti tip? Stejně roste obraz, když promítačku odsuneš od plátna.
 challenges:
-  - Přiřaď hvězdy na zdi k dírkám.
-  - O kolik cm se dvojice rozestoupila?
-  - Tipni mezeru při 25 cm. Posuň čelo rovně, změř stejnou dvojici.
+  child: O kolik mm se liší mezera při 10 cm a při 30 cm?
+  teen: Podle tabulky tipni mezeru při 25 cm. Tip napiš pod tabulku a pak měř.
+easier: Zkus jen 10 a 30 cm. Mezeru mezi hvězdami ukaž prsty.
+next: Souhvězdí už svítí. Teď roztoč celou noční oblohu!
 how: 🛠️ Postav promítačku
 why: 💡 Pochop zvětšení
 test: 🧪 Porovnej rozestupy
 improve: 🚀 Vylepši odhad
-gap: Rozestup dírek
+gap: Délka krabice
 construction:
   - [
-      "Označ obě čela",
-      "Na kratší straně krabice spoj tužkou protější rohy. Od středu odměř 3 cm doprava a 3 cm nahoru. Na opačném čele označ jen střed. Rovné přední čelo musí měřit aspoň 7 × 7 cm. Všechny značky musí ležet mimo švy i víko.",
+      "Vyznač hvězdy",
+      "Sundej víko. Na kratší straně, předním čele, spoj tužkou protější rohy. Kříží se ve středu. Od něj odměř 3 cm doprava a 3 cm nahoru. Vlastní hvězdu nakresli kamkoli výš než střed, aspoň 2 cm od ostatních a 1 cm od okraje. Na zadním čele vyznač jen střed. Značky nesmí ležet na švu ani pod víkem.",
     ]
   - [
-      "Připrav čtyři dírky",
-      "🧑 Dospělý podloží každé čelo prkénkem a špejlí udělá vpředu tři dírky o průměru 3 mm a vzadu jednu o průměru 5 mm. Zkontroluj, že jsou průchozí.",
+      "Nech propíchnout dírky",
+      "🧑 Dospělý opře prkénko zevnitř o čelo a špejlí propíchne vpředu čtyři dírky široké 3 mm a vzadu jednu. Zadní kroužením špejle rozšíří na 5 mm. Podívej se skrz ně. Vidíš všemi světlo?",
     ]
   - [
-      "Přelep zadní otvor",
-      "Přes větší dírku nalep jednu vrstvu matné průsvitné pásky. Uhlaď záhyby. 🧑 Popros dospělého, ať přiloží střed sklíčka vypnuté baterky na přelepenou dírku.",
+      "Přelep zadní dírku",
+      "Nastříhej čtyři proužky pásky po 4 cm. Jeden nalep zvenku přes zadní dírku. Uhlaď ho prstem, aby neměl záhyby.",
     ]
   - [
-      "Upevni baterku",
-      "🧑 Dospělý přilepí boky baterky ke krabici. Zavři víko. Dej čelo 10 cm od světlé stěny, rovnoběžně s ní. Baterku nech vypnutou. Vrať se k odhadu na první straně.",
+      "Přilep baterku",
+      "Zavři víko. Baterku nech vypnutou. Střed sklíčka přitiskni na přelepenou dírku. Jednou rukou baterku drž, druhou přilep tři proužky: nahoru a na oba boky. Půlka proužku patří na baterku, půlka na krabici. Pusť ji. Drží rovně? Vrať se k odhadu na první straně.",
     ]
+checks:
+  - [
+      Hvězdy na stěně skoro nevidíš,
+      "Zatáhni závěsy a zhasni světla. Vypni baterku a zkontroluj, že střed sklíčka leží na přelepené dírce.",
+    ]
+  - [Krabice stojí ke stěně šikmo, "Změř pravítkem odstup obou předních rohů od stěny. Natoč krabici, aby byl stejný."]

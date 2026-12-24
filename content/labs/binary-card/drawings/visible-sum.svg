@@ -1,25 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="103" viewBox="0 0 192 103">
-<title>Cover two fields to leave four plus two</title>
-<rect x="8" y="9" width="121" height="40.33" rx="3" fill="#163245" opacity=".3"/>
-<rect x="5" y="5" width="121" height="40.33" rx="3" fill="#ffe3ad" stroke="#ad805b" stroke-width="1"/>
-<text x="20.125" y="30.945" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#172b38">8</text>
-<path d="M 35.25 6 v 38.33" stroke="#66524c" stroke-width="1.25"/>
-<text x="50.375" y="30.945" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#172b38">4</text>
-<path d="M 65.5 6 v 38.33" stroke="#66524c" stroke-width="1.25"/>
-<text x="80.625" y="30.945" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#172b38">2</text>
-<path d="M 95.75 6 v 38.33" stroke="#66524c" stroke-width="1.25"/>
-<text x="110.875" y="30.945" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#172b38">1</text>
-<rect x="8" y="61" width="121" height="40.33" rx="3" fill="#163245" opacity=".3"/>
-<rect x="5" y="57" width="121" height="40.33" rx="3" fill="#ffe3ad" stroke="#ad805b" stroke-width="1"/>
-<rect x="9.120833333333334" y="64.04124999999999" width="25.208333333333332" height="30.2475" rx="1" fill="#694237" opacity=".45"/>
-<rect x="7.520833333333334" y="62.04125" width="25.208333333333332" height="30.2475" rx="1" fill="#d86745" stroke="#933f2d" stroke-width="1"/>
-<path d="M 35.25 58 v 38.33" stroke="#66524c" stroke-width="1.25"/>
-<text x="50.375" y="82.945" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#172b38">4</text>
-<path d="M 65.5 58 v 38.33" stroke="#66524c" stroke-width="1.25"/>
-<text x="80.625" y="82.945" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17" fill="#172b38">2</text>
-<path d="M 95.75 58 v 38.33" stroke="#66524c" stroke-width="1.25"/>
-<rect x="99.87083333333332" y="64.04124999999999" width="25.208333333333332" height="30.2475" rx="1" fill="#694237" opacity=".45"/>
-<rect x="98.27083333333333" y="62.04125" width="25.208333333333332" height="30.2475" rx="1" fill="#d86745" stroke="#933f2d" stroke-width="1"/>
-<path d="M145 35v23m-6-6 6 6 6-6" fill="none" stroke="#2e6d94" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="134" y="81" text-anchor="start" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14" fill="#172b38">4+2=6</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 95" stroke-linecap="round" stroke-linejoin="round">
+  <title>Covered counts 0 and visible counts 1, so six is 0110</title>
+  <rect x="23" y="4" width="189.6" height="63.2" rx="2" fill="#FFE3AD"/>
+  <path d="M212.60000000000002 4V67.2H23V64.83H210.23000000000002V4Z" fill="#EFC98A"/>
+  <path d="M70.4 4V67.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M117.80000000000001 4V67.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M165.20000000000002 4V67.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="23" y="4" width="189.6" height="63.2" rx="2" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="26.95" y="11.9" width="39.5" height="47.4" rx="1" fill="#D86745"/>
+  <path d="M66.45 11.9V59.300000000000004H26.95V56.93000000000001H64.08V11.9Z" fill="#BD5233"/>
+  <rect x="26.95" y="11.9" width="39.5" height="47.4" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="94.1" y="47.845" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33.97">4</text>
+  <text data-role="part" x="141.5" y="47.845" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33.97">2</text>
+  <rect x="169.15" y="11.9" width="39.5" height="47.4" rx="1" fill="#D86745"/>
+  <path d="M208.65 11.9V59.300000000000004H169.15V56.93000000000001H206.28V11.9Z" fill="#BD5233"/>
+  <rect x="169.15" y="11.9" width="39.5" height="47.4" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="46.7" y="88" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">0</text>
+  <text data-role="part" x="94.1" y="88" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">1</text>
+  <text data-role="part" x="141.5" y="88" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">1</text>
+  <text data-role="part" x="188.9" y="88" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">0</text>
 </svg>

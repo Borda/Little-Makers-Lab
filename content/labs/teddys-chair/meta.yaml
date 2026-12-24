@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: teddys-chair
 views:
-  preview: { position: [20, -35, 18], target: [0, 0, 6], scale: 23, size: [1440, 900] }
-  lab: { position: [20, -35, 18], target: [0, 0, 6], scale: 30, size: [1440, 660] }
-minutes: 45
+  preview: { position: [20, -35, 18], target: [0, 0, 7], scale: 36, size: [1440, 900] }
+  lab: { position: [20, -35, 18], target: [0, 0, 7], scale: 45, size: [1440, 660] }
+minutes: 60
 age: 10–12
+next: lift-bridge
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 cm
+caption: 12 cm
 comparison: drawings/with-and-without.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

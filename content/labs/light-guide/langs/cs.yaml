@@ -1,27 +1,29 @@
 title: Světlo v pravítku
-question: 🔮 Odhadni – Kudy vyjde světlo z pravítka?
+question: 🔮 Odhadni – Posvítíš do krátké hrany pravítka. Kde vyjde světlo ven?
 materials:
-  - item: 📄 Tmavý papír
-  - item: 📦 Tenký karton z krabice od cereálií
-    detail: na 2 podložky a clonu asi 6 × 4 cm
+  - item: 📦 Tenký karton
+    detail: stěna 12 × 8, clona 4 × 5, 2 podložky 6 × 5 cm
+    alternative: krabice od cereálií
+  - item: 🟨 Lepicí páska
 tools:
   - item: 📏 Průhledné pravítko 20 cm
     alternative: rovný čirý proužek plastu
   - item: 🔦 Slabá LED baterka
-  - item: ✂️ Nůžky
+  - item: ✂️ Nůžky a ✏️ tužka
 steps:
-  - Podlož pravítko. Krátkou hranu srovnej s baterkou. Nech mezeru na clonu.
-  - 🧑 Popros dospělého o přítmí. Přehni papír přes spoj. Tipni, kde bude svítit.
-  - Dívej se z boku. Zkus baterku vypnout, zapnout a pak mezi ni a hranu vsuň karton.
-  - ✅ Zapiš, kde pravítko svítí. Baterku ani pravítko neposouvej.
+  - Ohni dvě podložky. Stěnu přelož napůl a u ohybu vystřihni okénko.
+  - Prostrč pravítko okénkem a polož ho na podložky. Baterku přilep 2 mm před krátkou hranu.
+  - Zapiš tipy. Sedni si z boku. 🧑 Dospělý zatemní pokoj. Dívej se 10 s bez světla a 10 s se světlem. Nedívej se do baterky.
+  - Do mezery zasuň clonu a dívej se 10 s. ✅ Zapiš, kde pravítko svítilo. Zhasni.
 rows: [Baterka, Můj tip, "Kde svítí?"]
 variants: [Vypnutá, Zapnutá, Zapnutá s clonou]
-reason: Světlo naráží šikmo na hladké stěny pravítka a většinou se od nich odrazí zpět dovnitř. Tak doputuje až na konec. Rysky ho rozptýlí, a proto svítí. Stejně vede světlo optické vlákno.
-help: Použijte rozptýlené LED světlo. Miřte do hrany, bez slunce či laseru. Při oslnění nebo zahřívání skončete.
+reason: Světlo naráží šikmo na hladké stěny pravítka a odráží se dovnitř, takže doběhne až na konec. Drsná ryska ho kousek pustí ven, a proto svítí. Vyšel ti tip? Tak vede světlo i optické vlákno. Zkus i obal od CD.
+help: Vezměte slabou baterku, nikdy laser. Než zatemníte, ukliďte cestu kolem stolu. Při oslnění nebo zahřátí skončete.
 challenges:
-  - Ohlas svit na konci.
-  - Kde svítí s kartonem a bez něj?
-  - Tipni svit konců. Odsuň jen papír a ověř.
+  child: Které číslo na pravítku svítí nejdál od baterky? Přečti ho z boku.
+  teen: Vyber, jak daleko baterku odsuneš. Tipni svit konce a ověř ho.
+easier: Dospělý postaví pokus. Ty hledej z boku místa, která svítí.
+next: Pravítko zhasne s baterkou. Co samolepka?
 how: 🛠️ Připrav cestu světlu
 why: 💡 Pochop, kudy světlo jde
 test: 🧪 Sleduj svit pravítka
@@ -29,18 +31,33 @@ improve: 🚀 Vylepši pokus
 gap: Délka pravítka
 construction:
   - [
-      "Dvě stejné podložky",
-      "Z kartonu slož dvě podložky vysoké asi 1,5 cm. Polož je vedle sebe a porovnej výšku. Každá má být o něco širší než pravítko.",
+      "Ohni dvě podložky",
+      "Z kartonu vystřihni dvě podložky 6 × 5 cm, stěnu 12 × 8 cm a clonu 4 × 5 cm. Na každé podložce narýsuj dvě čáry 15 mm od kratších krajů. Podle pravítka ohni oba kraje dolů. Stojí obě rovně?",
     ]
   - [
-      "Podepři pravítko",
-      "Polož průhledné pravítko naplocho na podložky. Střed každé dej asi 3 cm od bližšího konce. Ověř, že se pravítko nekýve a obě krátké hrany jsou volné.",
+      "Nastřihni stěnu",
+      "Vezmi stěnu 12 × 8 cm. Přelož ji napůl. Od ohybu narýsuj dvě čáry dlouhé 16 mm. První je 15 mm od spodního kraje, druhá o 5 mm výš. Nastřihni obě vrstvy najednou.",
     ]
   - [
-      "Srovnej sklíčko",
-      "Polož vypnutou baterku proti krátké hraně. Střed sklíčka má být ve výšce hrany. Nech mezeru 2 mm. Vyzkoušej, že se do ní vejde tenká kartonová clona, a vytáhni ji.",
+      "Otevři okénko",
+      "Proužek mezi střihy zvedni a u kořene ho odstřihni. Stěnu rozlož a narovnej. Uprostřed má okénko široké 32 mm.",
     ]
   - [
-      "Zakryj spoj",
-      "Přehni tmavý papír jako tunel přes mezeru. Nech druhý konec pravítka odkrytý. Pro vložení clony tunel nadzvedni. 🧑 Dospělý udělá přítmí. Při oslnění či zahřívání skonči.",
+      "Prostrč pravítko",
+      "Prostrč pravítko okénkem. Nech 2 cm před stěnou. První podložku dej hned za stěnu, druhou pod konec pravítka. Leží pravítko rovně?",
     ]
+  - [
+      "Přilep baterku",
+      "Polož vypnutou baterku před krátkou hranu, vypínačem nahoru. Mezi sklíčkem a hranou nech 2 mm. Přes baterku přilep pásku ke stolu. Kutálí se ještě?",
+    ]
+  - [
+      "Dívej se z boku",
+      "Zapiš tipy a sedni si vedle konce pravítka. 🧑 Dospělý zatemní pokoj. Dívej se 10 s, pak rozsviť a dívej se dalších 10 s. Nikdy se nedívej do baterky. Když oslní nebo hřeje, zhasni.",
+    ]
+  - [
+      "Zasuň clonu",
+      "Vezmi clonu 4 × 5 cm. Zasuň ji shora do mezery, až stojí na stole. Dívej se 10 s ze stejného místa. Pak baterku zhasni.",
+    ]
+checks:
+  - ["Světlo míří vedle pravítka", "Odlep pásku, natoč baterku rovně a znovu ji přilep."]
+  - ["Baterka leží moc nízko", "Podlož ji složeným kartonem. Hrana má být proti sklíčku."]

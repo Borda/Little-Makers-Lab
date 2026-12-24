@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: rubber-band-guitar
 views:
-  preview: { position: [12, -30, 25], target: [0, 0, 1.15], scale: 17, size: [1440, 880] }
-  lab: { position: [12, -32, 23], target: [0, 0, 1.15], scale: 19, size: [1440, 760] }
+  preview: { position: [20, -28, 27], target: [0, 0, 1.15], scale: 17, size: [1440, 880] }
+  lab: { position: [20, -28, 24], target: [0, 0, 1.15], scale: 19, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: water-xylophone
 difficulty: easy
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 12 cm
 comparison: drawings/bands.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

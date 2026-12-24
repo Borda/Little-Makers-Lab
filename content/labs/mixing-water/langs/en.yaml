@@ -1,31 +1,34 @@
 title: Lukewarm and cold mix
-question: 🔮 How warm will the mix be?
+question: 🔮 You add cold water to warm tea. How warm will the mix be?
 materials:
-  - item: 💧 350 mL of lukewarm water
-    detail: from the tap, at most 35 °C
-  - item: 💧 350 mL of cold water
-    detail: from the fridge
-  - item: 🟨 Tape to label the jugs
+  - item: 💧 350 ml lukewarm water
+    detail: bottled, max 35 °C
+  - item: 💧 350 ml cold water
+    detail: bottled, from the fridge
+  - item: 🟨 Tape and a 🖊️ marker for labels
 tools:
-  - item: 🥛 2 plastic measuring jugs and a cup
-    detail: 50 mL marks, cup holds at least 250 mL
+  - item: 🫗 2 plastic measuring jugs
+    detail: with 50 ml marks
+  - item: 🥛 3 matching plastic cups
+    detail: at least 250 ml
   - item: 🌡️ Water thermometer (optional)
-  - item: 🥄 Teaspoon and 🍽️ tray
+  - item: 🥄 Teaspoon, 🍽️ tray and 🧽 cloth
 steps:
-  - 🧑 Label jugs 1 (lukewarm), 2 (cold) on the tray. Pour first row. Guess the coolest mix.
-  - Guess the mix temperature. 🌡️ Have a thermometer? Read both doses mid-water, once steady.
-  - Pour both doses into the cup and stir. ✅ Measure the mix the same way, or say how cool the cup feels.
-  - Rinse with room-temp water and dry. Keep temperatures the same.
-rows: [1 + 2 (mL), Guess, °C or words]
-variants: [50 + 150, 100 + 100, 150 + 50]
-reason: Warmer water heats colder water until both match. Equal parts give about the average. That is how adding hot water warms a bath.
-help: Water up to 35 °C. Help pour and measure. Stop and dry any spills.
+  - "Label the bottles and jugs with tape: 1 is lukewarm, 2 is cold. Label the cups A, B, C."
+  - Pour 50 ml into jug 1 and 150 ml into jug 2, eyes at the mark. 🌡️ Thermometer? Note both readings.
+  - Guess the temperature in A. Then pour both waters into A.
+  - Stir 5×. ✅ Read the °C once steady. Repeat for B and C. No thermometer? At the end, order the cups by how cold they feel in your hand. Wipe up spills at once.
+rows: [1 + 2 (ml), Guess, °C or order]
+variants: ["A: 50 + 150", "B: 100 + 100", "C: 150 + 50"]
+reason: Warmer water passes heat to colder water until both match. The more cold water, the less it warms. Equal parts end about halfway. Was your guess close? Hot water warms a bath too.
+help: "Measure the lukewarm water: 35 °C at most. No thermometer? Use room-temperature water."
 challenges:
-  - Call the coldest cup.
-  - Which guess was closest?
-  - Guess the result for 50 + 50 ml. Test as before.
-how: 🛠️ Set up two jugs
+  child: How many °C apart are A and B, and B and C? Or compare the gaps by hand.
+  teen: Empty B and mix only 50 + 50 ml in it. Guess the change in °C, then test.
+easier: A younger child stirs and finds the coldest cup by hand.
+next: Warm water heated cold. What keeps heat longest?
+how: 🛠️ Set up two waters
 why: 💡 Understand mixing
-test: 🧪 Measure three mixtures
-improve: 🚀 Try a new temperature
-gap: Same total volume
+test: 🧪 Compare three mixtures
+improve: 🚀 Try a new mix
+gap: Each cup holds

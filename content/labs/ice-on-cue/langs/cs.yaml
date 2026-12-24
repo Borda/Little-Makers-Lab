@@ -1,29 +1,51 @@
 title: Led na povel
-question: 🔮 Odhadni – Co udělá led s jednou ze dvou studených kapek?
+question: 🔮 Odhadni – Co se stane, když se led dotkne jen jedné ze dvou studených kapek?
 materials:
   - item: 💧 Destilovaná voda
-  - item: 🧊 Kostka ledu
-  - item: 🟫 Potravinová fólie
+  - item: 🧊 Kostka ledu z mrazáku
+  - item: 🎞️ Potravinářská fólie
+    detail: 3 kusy po 20 cm
 tools:
   - item: 🥣 Tmavá plastová miska
-    detail: ústí široké nejméně 10 cm
+    detail: široká aspoň 10 cm
   - item: 🧴 Kapátko
-  - item: 🍽️ Tác a 🕒 minutka
+  - item: 🍽️ Tác, 🕒 minutka a ✏️ tužka
 steps:
-  - Napni fólii přes suchou misku na tácu. Nakapej na ni 6 oddělených kapek širokých asi 3 mm.
-  - 🧑 Dospělý dá tác vodorovně na ⏳ 5 min do mrazáku. Pak ho dá na stůl. Vyber dvě stejné čiré kapky. Na jednu ukaž.
-  - 🧑 Dospělý se krátce dotkne rohem ledu okraje jedné kapky. Druhou nech být. Sleduj obě 5 s. Změnila se celá kapka?
-  - ✅ Zapiš výsledek a porovnej ho s tipem. Zopakuj pokus s čistou suchou fólií.
+  - Napni fólii přes suchou misku. Nakapej 6 kapek širokých 3 mm, 2 cm od sebe.
+  - Postav misku na tác. 🧑 Dospělý ho dá vodorovně na ⏳ 5 min do mrazáku a pak ho vrátí na stůl.
+  - Hned vyber dvě stejné čiré kapky. Na jednu ukaž bez dotyku. Řekni tip a povel „teď“.
+  - 🧑 Dospělý se rohem ledu dotkne okraje té kapky. Sleduj obě 5 s. ✅ Zapiš obě. Udělej 3 kola, vždy s novou fólií a kapkami.
 rows: [Kolo, S dotykem, Bez dotyku]
 variants: ["1", "2", "3"]
-reason: Voda může být tekutá i pod 0 °C. Je přechlazená. Od kostky ledu začnou v kapce růst krystaly. Přechlazené kapky deště mohou zmrznout i na studeném chodníku.
-help: Držte led a obsluhujte mrazák. Jsou-li kapky bílé už po vyndání, chlaďte o minutu méně. Po dotyku beze změny? Chlaďte o minutu déle. Fólii držte mimo dosah malých dětí.
+reason: Čistá voda může být tekutá i pod 0 °C. Je přechlazená. Led dal kapce první krystalek, a tak od něj rostly další. Vyšel ti tip? Přechlazený déšť zmrzne, když dopadne na studený chodník.
+help: Obsluhujte mrazák a držte led. Tác neste vodorovně. Led vyndejte až nakonec. Fólii držte mimo dosah malých dětí.
 challenges:
-  - Ohlas začátek bílé stopy.
-  - Kolikrát zbělá jen ta s dotykem?
-  - Znovu 1–4. 🧑 Dotyk druhé kapky.
+  child: V kolika kolech ze tří dopadly obě kapky různě?
+  teen: Změň jen dobu chlazení o 1 min. Tipni si, kolik ze 6 kapek zůstane čirých.
+easier: Mladší pomocník volá „teď“ a ukáže, kde vidí první změnu.
+next: Led vyrostl hned. Jak dlouho porostou krystalky soli?
 how: 🛠️ Připrav šest kapek
 why: 💡 Pochop, jak narůstá led
 test: 🧪 Zapiš čirá nebo bílá
 improve: 🚀 Vylepši pokus
 gap: První chlazení
+construction:
+  - [
+      "Napni fólii",
+      "Polož 20 cm fólie přes suchou misku. Chyť dva protější okraje a zatáhni od sebe. Pak okraje přitiskni k bokům misky. Je fólie rovná jako blána bubnu?",
+    ]
+  - [
+      "Nakapej šest kapek",
+      "Zmáčkni kapátko jen trochu, ať na špičce visí malá kapka. Dotkni se s ní fólie. Udělej dvě řady po třech. Kapka je široká 3 mm a další leží 2 cm od ní. Je jich šest?",
+    ]
+  - [
+      "Vychlaď kapky",
+      "Postav misku na tác. 🧑 Dospělý ho dá vodorovně do mrazáku a zavře. Spusť minutku na 5 min. Potom 🧑 dospělý vrátí tác na stůl a vezme led. Bílé kapky už zmrzly. Najdeš dvě čiré?",
+    ]
+  - [
+      "Dej povel",
+      "Hned ukaž na jednu čirou kapku. Prst drž kousek od ní. Pak ruku odtáhni a řekni „teď“. 🧑 Dospělý se rohem ledu lehce dotkne jejího okraje. Porovnej ji 5 s s druhou kapkou.",
+    ]
+checks:
+  - ["Všechny kapky jsou hned bílé", "Vezmi čistou fólii bez prachu a nové kapky. Chlaď je o 1 min méně."]
+  - ["Po dotyku zůstala kapka čirá", "Zapiš to. Udělej nové kapky a chlaď je o 1 min déle."]

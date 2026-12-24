@@ -1,11 +1,12 @@
-# Centimetres. Nominal blunt spindle and 1:1 paper design.
-disc_radius: 4
-disc_thickness: 0.13
+# Centimetres. Sharpened pencil stub with a rounded point and a 1:1 paper design on thin card.
+disc_radius: 7
+disc_thickness: 0.06
 disc_height: 2
 shaft_radius: 0.35
-shaft_length: 7.5
-hole_radius: 0.35
-eraser_height: 0.55
-arc_width: 0.064
-arc_radii: [[0.8, 1, 1.2], [1.6, 1.8, 2], [2.4, 2.6, 2.8], [3.2, 3.4, 3.6]]
+shaft_length: 7
+cone_length: 2
+tip_radius: 0.04
+clay_ring: { radius: 0.62, thickness: 0.28 }
+arc_width: 0.12
+arc_radii: [[1.4, 1.75, 2.1], [2.8, 3.15, 3.5], [4.2, 4.55, 4.9], [5.6, 5.95, 6.3]]
 arc_angles: [[4, 41], [49, 86], [94, 131], [139, 176]]

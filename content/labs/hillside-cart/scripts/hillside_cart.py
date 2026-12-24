@@ -5,7 +5,7 @@ Scope: Read centimetres from out/geometry.json. Check the complete flat setup be
     the cap-to-card tape interfaces, the loading aperture and both marked eraser positions. The opening
     depicts the same low load placement as the first trial.
 Usage: Run make model hillside-cart or make render hillside-cart from the repository root.
-Outputs: Build the van, position marks, eraser, board, pencil and towel, and report their measured fit.
+Outputs: Build the van, position marks, eraser, board, pencil, tape hinges and towel, and report their measured fit.
 Failure: Raise ValueError if the tape, caps, pencil or eraser do not fit their mating parts.
 Used by: tools/studio.py during local model generation and illustrated publication builds.
 """
@@ -181,10 +181,11 @@ def assemble() -> None:
             _check_wheel_bond(side, posts[index] if side < 0 else back, patch, face, radius)
     print(f"Four flat cap faces contact {tape_size:g} × {tape_size:g} cm tape squares on solid cardboard")
     print(f"Clear loading opening: {length - 2 * post:g} × {height - 2 * rim:g} cm")
-    board = box("Board", (0, 0, -d["board"][2] / 2), d["board"], wood, 0)
-    load = box("Eraser cargo", (0, 0, base + height + d["load"][2] / 2), d["load"], rubber, 0.10)
     pencil_length, pencil_radius = d["pencil"]
     pencil_y = -width / 2 - tape_depth - depth - pencil_radius
+    lower_edge = pencil_y - d["pencil_to_edge"]
+    board = box("Board", (0, lower_edge + d["board"][1] / 2, -d["board"][2] / 2), d["board"], wood, 0)
+    load = box("Eraser cargo", (0, 0, base + height + d["load"][2] / 2), d["load"], rubber, 0.10)
     bpy.ops.mesh.primitive_cylinder_add(
         vertices=96,
         radius=pencil_radius,
@@ -196,12 +197,25 @@ def assemble() -> None:
     stop.name = "Pencil stop"
     stop.data.materials.append(gold)
     _check_fit(d, floor, roof, wheels, load, board, stop)
+    print(f"Pencil axis {pencil_y - box_bounds(board)[1][0]:.2f} cm from the taped lower edge")
     load.location.z = base + wall + d["load"][2] / 2
     for x in (-7.1, 7.1):
         box("Pencil tape foot", (x, pencil_y, 0.021), (1.05, 2.4, 0.04), tape, 0.015)
         box("Pencil tape on barrel", (x, pencil_y, 2 * pencil_radius + 0.02), (1.05, 0.48, 0.04), tape, 0.018)
+    hinge_width, hinge_reach, hinge_depth = d["hinge_tape"]
+    ground = -d["board"][2]
+    for side in (-1, 1):
+        x = side * (d["board"][0] - hinge_width) / 2
+        on_board = (x, lower_edge + hinge_reach / 2, hinge_depth / 2)
+        on_edge = (x, lower_edge - hinge_depth / 2, (ground + hinge_depth) / 2)
+        on_floor = (x, lower_edge - hinge_reach / 2, ground + hinge_depth / 2)
+        box("Hinge tape on board", on_board, (hinge_width, hinge_reach, hinge_depth), tape, 0)
+        box("Hinge tape over edge", on_edge, (hinge_width, hinge_depth, hinge_depth - ground), tape, 0)
+        box("Hinge tape on floor", on_floor, (hinge_width, hinge_reach, hinge_depth), tape, 0)
     tw, td, th = d["towel"]
-    low_y = -d["board"][1] / 2 - td / 2 - 0.20
+    if tw / 2 >= d["board"][0] / 2 - hinge_width:
+        raise ValueError("The towel must lie between the two tape hinges")
+    low_y = lower_edge - td / 2 - 0.20
     for layer in range(3):
         box(
             "Folded towel",

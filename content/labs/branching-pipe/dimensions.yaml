@@ -5,9 +5,12 @@ inlet_height: 20
 plug_thickness: 0.55
 inlet_spacing: 1
 # Pairs of radius and height above the top of the clay plug.
-bottle_inner: [[1.13, 0], [1.13, 0.95], [1.39, 1.6], [2.77, 3.1], [3.35, 4.5], [3.35, 8]]
+bottle_inner: [[1.13, 0], [1.13, 0.95], [1.39, 1.6], [2.77, 3.1], [3.35, 4.5], [3.35, 7.45]]
 bottle_wall: 0.045
+# Cut distance from the neck opening, straight down.
+cut_length: 8
 straw_length: 15
+pinch_mark: 3 # from the free end
 straw_id: 0.46
 pinch_per_side: 0.1
 straw_od: 0.6

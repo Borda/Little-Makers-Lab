@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: paper-bridge
 views:
   preview: { position: [-24, -92, 45], target: [0, 0, 2.8], lens: 79, size: [1440, 880] }
   lab: { position: [0, -89, 39], target: [0, 0, 3.2], lens: 82, size: [1440, 760] }
 minutes: 20
 age: 4–12
+next: paper-columns
 difficulty: easy
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 15 cm
 comparison: drawings/folds.svg
 extension: drawings/extension.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

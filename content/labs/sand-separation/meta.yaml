@@ -1,13 +1,17 @@
-version: v2.1
+version: v3.0
 model: sand-separation
 views:
-  preview: { position: [-4, -24, 34], target: [0, -0.7, 3.8], scale: 22, size: [1440, 880] }
-  lab: { position: [0, -29, 36], target: [0, -0.3, 3.8], scale: 28.5, size: [1440, 600] }
+  preview: { position: [0, -46, 34], target: [0.8, 0, 2.6], scale: 56, size: [1440, 880] }
+  lab: { position: [0, -46, 28], target: [0.8, 0.6, 3.6], scale: 54, size: [1440, 640] }
 minutes: 25
 age: 7–12
+next: potato-starch
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 30 ml
 comparison: drawings/drying-drop.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

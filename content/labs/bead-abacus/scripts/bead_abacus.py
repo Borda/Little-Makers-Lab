@@ -111,18 +111,18 @@ def assemble() -> None:
             obj.location = (x, position, z)
         label = bpy.data.curves.new(f"Place label {place}", type="FONT")
         label.body = str(place)
-        label.size = 0.90
+        label.size = 2.4
         label.materials.append(ink)
         label_obj = bpy.data.objects.new(label.name, label)
         bpy.context.collection.objects.link(label_obj)
-        label_obj.location = (x + 0.28, 10.77, thickness + 0.01)
+        label_obj.location = (x + (1.0 if active else 0.3), 9.7, thickness + 0.01)
         for side in (-1, 1):
             box("Tape on reverse", (x, side * (length / 2 - 0.50), -0.035), (1.55, 1.00, 0.09), tape, 0.025)
 
     tabletop = material("Pale blue worktable", (0.50, 0.69, 0.77), (12, 12, 22), 0.009)
     box("Table", (0, 0, -1.14), (160, 160, 2), tabletop, 0.25)
-    light((-30, -15, 41), (0, 0, 0), 15600, 25)
-    light((25, 16, 29), (0, 0, 0), 7900, 29)
+    light((-30, -15, 41), (0, 0, 0), 10500, 25)
+    light((25, 16, 29), (0, 0, 0), 5200, 29)
     print(
         f"Abacus fit: 10 beads per zone, {centre_room:.2f} cm to midline, {edge_room:.2f} cm at end, {hole - cord:.2f} cm bore clearance"
     )

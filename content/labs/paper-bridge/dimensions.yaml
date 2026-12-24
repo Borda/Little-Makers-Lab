@@ -12,3 +12,7 @@ block: 3
 paper_thickness: 0.015
 center_support_width: 5
 center_support_depth: 10
+
+# The strip on the table is as long as the gap, so its ends set the books.
+tape_width: 1.9
+tape_thickness: 0.02

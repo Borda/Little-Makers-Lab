@@ -37,21 +37,22 @@ def _label(text: str, x: float, y: float, z: float, size: float, ink: bpy.types.
 def assemble() -> None:
     """Place the lab in its reset state and measure both overlay positions."""
     d = dimensions()
-    side, width, height = d["board"], d["tank_width"], d["tank_height"]
+    side, depth = d["board_width"], d["board_height"]
+    width, height = d["tank_width"], d["tank_height"]
     interval, thick = d["scale_interval"], d["card_thickness"]
     overlay_width, token_size = d["overlay_width"], d["token"]
 
     table = material("Teal tabletop", (0.046, 0.23, 0.21), (1.2, 13, 16), 0.012)
     paper = material("Pale card", (0.94, 0.87, 0.7), (15, 15, 15), 0.003)
-    cream = material("Cream card", (0.95, 0.79, 0.51), (15, 15, 15), 0.003)
+    cream = material("Cream card", (0.93, 0.6, 0.2), (15, 15, 15), 0.003)
     blue = material("Blue card", (0.035, 0.44, 0.67), (15, 15, 15), 0.003)
     ink = material("Dark marker", (0.018, 0.025, 0.039), (12, 12, 12), 0.002)
     marks = material("Brown marker", (0.34, 0.09, 0.025), (12, 12, 12), 0.002)
 
     box("Table", (0, 0, -1), (160, 160, 2), table, 0.2)
     centre = -4
-    board = box("Tank board", (centre, 0, thick / 2), (side, side, thick), paper, 0)
-    left, floor = centre - side / 2 + 2.5, -side / 2 + 2.5
+    board = box("Tank board", (centre, 0, thick / 2), (side, depth, thick), paper, 0)
+    left, floor = centre - side / 2 + d["wall_margin"], -depth / 2 + d["floor_margin"]
     right = left + width
     for edge in (left, right):
         plan_stroke("Tank wall", (edge, floor), (edge, floor + height), thick + 0.005, ink)
@@ -59,7 +60,8 @@ def assemble() -> None:
     tick_y = [floor + level * interval for level in range(10)]
     for level, y in enumerate(tick_y):
         plan_stroke("Scale mark", (left - 0.43, y), (left, y), thick + 0.006, ink, 0.07)
-        _label(str(level), left - 1.22, y, thick + 0.007, 0.64, ink)
+        if level % 2 == 0:
+            _label(str(level), left - 1.4, y, thick + 0.007, 1.5, ink)
 
     marker = box(
         "Sliding water level",
@@ -68,11 +70,11 @@ def assemble() -> None:
         blue,
         0,
     )
-    box("Pump token", (4.8, 1.5, thick / 2), (token_size, token_size, thick), paper, 0)
-    _label("0", 4.8, 1.5, thick + 0.007, 1.27, ink)
+    box("Pump token", (5, 1.5, thick / 2), (token_size, token_size, thick), paper, 0)
+    _label("0", 5, 1.5, thick + 0.007, 1.6, ink)
 
-    # A and B have identical footprints. Measure B in its parked position and
-    # translate its bounds to the same test position as A.
+    # Both strips have identical footprints. Measure the strip with two marks in
+    # its parked position and translate its bounds to the test position.
     bpy.context.view_layer.update()
     board_x, board_y, board_z = evaluated_box_bounds(board)
     marker_x, marker_y, marker_z = evaluated_box_bounds(marker)
@@ -83,9 +85,12 @@ def assemble() -> None:
         travel = reading - marker_y[1]
         if marker_y[0] + travel < board_y[0] or reading > board_y[1]:
             raise ValueError("The water level needs to fit on the board through its full travel")
-    for name, shift, levels in (("A", 0, (5,)), ("B", 8.5, (3, 7))):
+    for name, shift, levels, fields in (
+        ("with one mark", 0, (5,), (("I", 2.5), ("0", 7))),
+        ("with two marks", 8.5, (3, 7), (("I", 1.5), ("0", 8))),
+    ):
         x = right + shift
-        z = thick * (2 if name == "A" else 1)
+        z = thick * (1 if shift else 2)
         strip = box(
             f"Threshold strip {name}",
             (x + overlay_width / 2, floor + height / 2, z - thick / 2),
@@ -93,7 +98,8 @@ def assemble() -> None:
             cream,
             0,
         )
-        _label(name, x + overlay_width / 2, floor + 0.4, z + 0.007, 0.66, ink)
+        for state, height_on_strip in fields:
+            _label(state, x + overlay_width / 2, floor + height_on_strip, z + 0.007, 1.5, ink)
         threshold_marks = [
             plan_stroke(
                 "Threshold",

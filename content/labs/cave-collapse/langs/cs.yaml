@@ -1,44 +1,65 @@
 title: Když se propadne strop
-question: 🔮 Odhadni – Udrží se strop bez opory?
+question: 🔮 Odhadni – O kolik cm vytáhneš oporu jeskyně, než spadne strop?
 materials:
-  - item: 📦 2 kartičky z tvrdého papíru (6 × 10 cm)
+  - item: 📄 2 kartičky z tvrdého papíru
+    detail: 6 × 10 cm
   - item: 🟨 Papírová páska
+    detail: 2 proužky po 10 cm
+  - item: 🧱 2 lehké kostky
+    detail: asi 2 cm
 tools:
-  - item: 📚 Krabička a 2 stejně vysoké knihy
-  - item: 🧱 2 lehké kostky (asi 2 cm)
-  - item: 📏 Pravítko a ✂️ nůžky
+  - item: 📦 Krabička od zubní pasty
+    detail: asi 4 × 4 × 17 cm
+  - item: 📚 2 knihy
+    detail: vysoké jako krabička
+  - item: 📏 Pravítko, ✂️ nůžky a ✏️ tužka
 steps:
-  - Na stole nech mezi knihami 8 cm. Mezi ně vsuň stejně vysokou úzkou krabičku.
-  - Polož kartičky přes mezeru, ať se uprostřed dotýkají. Přilep vnější 2 cm ke knihám.
-  - Dej po kostce ke spoji. Vyber průzkumníka. ✅ V A za 3 s zapiš, jestli kostky drží.
-  - 🧑 V B vysuň krabičku. Za 3 s zapiš výsledek. Zvedni kartičky, vrať oporu a zkus dvojici ještě dvakrát.
-rows: [Pokus, "A drží?", "B drží?"]
+  - Na každé kartičce přehni pruh 2 cm. Uhlaď přehyb a kartičku narovnej.
+  - Mezi knihy s mezerou 8 cm vsuň krabičku s čárkami po 1 cm. Polož na ni kartičky a přilep je ke knihám.
+  - Doprostřed ke spoji postav na každou kartičku kostku. Jedna je průzkumník. Zapiš tip.
+  - 🧑 Dospělý přidrží knihy. Ty povytáhni krabičku o 1 cm a ⏳ počkej 3 s. Opakuj, dokud kostka nespadne. ✅ Zapiš, kolik cm je venku. Vrať vše a zkus to ještě dvakrát.
+rows: [Pokus, Můj tip (cm), Spadl při (cm)]
 variants: [První, Druhý, Třetí]
-reason: Kostky tlačí strop dolů. Bez opory pod spojem nic nedrží střed stropu, a ten se propadne. Stejně se může propadnout zem nad jeskyní, když voda rozpustí vápenec kolem ní.
+reason: Kostky tlačí strop dolů. Krabička ho nese. Bez ní střed nic nedrží, a tak se strop v přehybech ohne a spadne. Vyšel ti tip? Podobně se může propadnout zem nad jeskyní. Voda tam ale vápenec rozpouští velmi pomalu.
 help: Při vysouvání přidržte knihy. Zastavte, pokud se krabička zasekne.
+easier: Zkus to bez kostek. Vytahuj krabičku a sleduj, kdy se strop prohne.
+next: Plochý strop spadl. Udrží víc šikmá střecha?
 challenges:
-  - Ukaž, kam kostka dosedla.
-  - Kolikrát nahoře zůstaly obě kostky v A? A v B?
-  - Tipni výsledek pro jednu kostku. S dospělým opakuj B.
+  child: O kolik cm se liší tvůj nejmenší a největší výsledek?
+  teen: Posuň obě kostky podél spoje dozadu. Tipni nové číslo a s dospělým ho ověř.
 how: 🛠️ Postav strop nad dutinou
 why: 💡 Pochop propad
-test: 🧪 Porovnej povrch
+test: 🧪 Změř, kdy spadne
 improve: 🚀 Vylepši model
 gap: Mezera
 construction:
   - [
-      "Postav stěny",
-      "Polož dvě stejně vysoké knihy vedle sebe na stůl. Srovnej jejich přední okraje. Mezi knihami nech vpředu i vzadu mezeru širokou 8 cm.",
+      "Přehni kartičky",
+      "Vystřihni 2 kartičky 6 × 10 cm. Na každou nakresli čáru 2 cm od delšího okraje. Podle ní přehni úzký pruh a přejeď po přehybu prstem. Kartičku narovnej a otoč čárou dolů.",
     ]
   - [
-      "Vsuň oporu",
-      "Doprostřed mezery zasuň krabičku stejně vysokou jako knihy. Nech ji vpředu vyčnívat. Polož pravítko napříč. Dotýká se obou knih i krabičky?",
+      "Nakresli čárky",
+      "Od konce krabičky naměř 10 cm. Nakresli tam dlouhou čáru a napiš 0. Odtud až ke konci kresli čárky po 1 cm. Pátou udělej také dlouhou.",
+    ]
+  - [
+      "Vsuň krabičku",
+      "Polož knihy na stůl. Nech mezi nimi mezeru 8 cm. Doprostřed vsuň krabičku, koncem s čárkami napřed. Nula zůstane na horní straně.",
     ]
   - [
       "Polož strop",
-      "Polož kartičky 6 × 10 cm dlouhými stranami k sobě. Spoj veď středem krabičky zepředu dozadu. Kartičky se mají dotýkat, ale nesmějí se překrývat.",
+      "Přehyby polož na hrany knih. Delší okraje kartiček se uprostřed krabičky dotýkají, ale nepřekrývají. Přední okraj stropu srovnej s nulou.",
     ]
   - [
-      "Přilep vnější okraje",
-      "Na každé knize přilep vnější 2 cm kartičky páskou ke knize. Spoj uprostřed nech volný. Těsně vedle něj postav na každou kartičku jednu kostku.",
+      "Přilep strop",
+      "Ustřihni 2 proužky pásky po 10 cm. Na každou stranu nalep jeden. Půlka drží na kartičce, půlka na knize. Přehyby a spoj uprostřed nech volné.",
+    ]
+  - [
+      "Vytahuj a čti",
+      "Po každém tahu spočítej dílky od nuly k okraji stropu. Tady jsou venku 2 cm. Krabička se zasekla? Zastav a zavolej dospělého. Před dalším pokusem nadzvedni strop a zasuň krabičku zpět k nule. Kostky vrať na stejné místo.",
+    ]
+checks:
+  - ["Strop se uprostřed zvedá", "Krabička je vyšší než knihy. Podlož obě knihy stejně silným sešitem."]
+  - [
+      "Strop drží i bez krabičky",
+      "Sundej kostky. Zatlač obě kartičky v přehybech prstem dolů. Pak je narovnej a zkus to znovu.",
     ]

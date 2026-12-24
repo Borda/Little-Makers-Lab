@@ -1,28 +1,49 @@
 title: Pěna z cizrnového nálevu
-question: 🔮 Odhadni – Co zbude z pěny za 5 min?
+question: 🔮 Odhadni – Kolik pěny zbude za 5 min?
 materials:
-  - item: 💧 90 ml nálevu z konzervy cizrny
+  - item: 💧 90 ml nálevu z konzervy cizrny
     detail: pokojové teploty
+  - item: 🧾 Papírová utěrka
 tools:
-  - item: 🥛 Čirý kelímek
-    detail: rovné stěny, 6 cm široký, aspoň 10 cm vysoký
-  - item: 🥄 Úzká metlička a odměrka
-  - item: 📏 Pravítko, 🕒 stopky, 🖊️ tužka
+  - item: 🥛 Čirý rovný plastový kelímek
+    detail: Ø 6 × 10 cm
+  - item: 🍴 Metlička užší než 5 cm
+    alternative: nebo vidlička
+  - item: 🥣 Miska a 🥄 polévková lžíce
+    detail: 15 ml
+  - item: 📏 Pravítko, 🕒 stopky a ✏️ tužka
 steps:
-  - 🧑 Dospělý slije nálev z konzervy. U stolu odměř 30 ml do suchého kelímku.
-  - Dej pěně jméno a odhadni její výšku. Všimni si hladiny nálevu. Šlehej 2 min. Hned přilož nulu pravítka k hladině a odečti pěnu v mm.
-  - ✅ Změř znovu za 5 min od šlehání. Bez pěny zapiš 0. Vyšel tip?
-  - Zkus další dvě dávky. Třetí zkus stejně nebo podle 🚀. Kelímek a metličku vždy umyj a osuš.
-rows: [Dávka, Hned (mm), Za 5 min (mm)]
-variants: ["1", "2", "3"]
-reason: Metlička vhání do nálevu vzduch. Látky z cizrny drží stěny bublinek, podobně jako v bílku.
-help: Konzervu otevřete vy. Pomozte šlehat. Při citlivosti vynechte. Bez ochutnávání. Rozlito? Zastavte a utřete.
+  - 🧑 Dospělý slije nálev do misky. Dej 2 rovné lžíce do kelímku. Neochutnávej.
+  - Drž kelímek a šlehej 🕒 2 min u dna. Vytáhni metličku a znovu spusť stopky.
+  - 📏 Hned změř pěnu od nálevu nahoru. Zapiš mm. Vedle tabulky napiš tip, kolik zbude.
+  - ✅ Za 5 min měř znovu. Bez pěny zapiš 0. Umyj a osuš kelímek i metličku. Zkus druhou dávku. U třetí změň jen čas, nebo tempo.
+rows: [Dávka, Hned (mm), Za 5 min (mm)]
+variants: ["1.", "2.", "3."]
+reason: Vyšel ti tip? Metlička vhání do nálevu vzduch. Látky z cizrny drží stěny bublinek. Nálev z nich ale stéká dolů, a tak se pěna mění. Pozoruj i pěnu ve vaně.
+help: Otevřete konzervu, okraj je ostrý. Při alergii na luštěniny vynechte. Neochutnávat. Rozlitý nálev hned utřete.
 challenges:
-  - Ukaž, kam vyrostl tvůj mrak.
-  - O kolik mm se pěna snížila?
-  - Tipni pokles při šlehání 1 min. Třetí dávku šlehej stejně rychle.
+  child: Které dávce ubylo nejvíc mm? Kde pěna zmizela – nahoře, nebo dole?
+  teen: Tipni, kolik mm ubude pěně po 1 min šlehání. Ověř třetí dávkou stejným tempem.
+easier: Mladší pomocník udává tempo šlehání. Počítá nahlas „raz, dva, raz, dva“.
+next: Co udělají s rozinkou bublinky bez šlehání?
 how: 🛠️ Našlehej nálev
 why: 💡 Pochop, jak vzniká pěna
 test: 🧪 Změř výšku pěny
 improve: 🚀 Vylepši šlehání
 gap: Druhé měření za
+construction:
+  - [
+      "Naber dvě rovné lžíce",
+      "🧑 Dospělý otevře konzervu a slije nálev do misky. Naber plnou lžíci a nech přebytek odkapat. Vylij ji do suchého kelímku. Naber ještě jednu. Další dávky odměř stejně.",
+    ]
+  - [
+      "Drž a šlehej",
+      "Postav kelímek na stůl. Jednou rukou ho drž. Druhou sevři rukojeť metličky. Drátky ponoř až do nálevu. Zapni stopky a pohybuj metličkou rychle sem a tam. Za 2 min přestaň. Oklepej ji o okraj a znovu zapni stopky.",
+    ]
+  - [
+      "Najdi začátek a konec pěny",
+      "Přilož pravítko zvenku ke kelímku. Nulu dej tam, kde končí nálev a začíná pěna. Dej oči do výšky horního okraje pěny a přečti mm. Za 5 min měř na stejném místě. Hranice se mohla posunout, proto nulu nastav znovu.",
+    ]
+checks:
+  - ["Skoro žádná pěna", "Ponoř drátky až do nálevu. Šlehej rychleji celé 2 min."]
+  - ["Pod pěnou není vidět nálev", "Dej nulu pravítka tam, kde uvnitř kelímku začíná pěna."]

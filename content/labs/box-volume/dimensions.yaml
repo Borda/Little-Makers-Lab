@@ -3,4 +3,6 @@ edge: 4
 grid: [2, 2, 3]
 inside: [8, 8, 12]
 wall: 0.18
-display_centres: [-6.4, 6.4]
+# Opening only: carton centre across the table, then the middle of one loose cube from each layer.
+display_carton: -6.4
+display_cubes: [[2.6, -1], [8.4, 0.4], [5, 5.6]]

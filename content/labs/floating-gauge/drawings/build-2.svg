@@ -1,16 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linejoin="round" stroke-linecap="round">
-  <path d="M10 196L36 174H364L390 196V204Q390 213 380 213H20Q10 213 10 204Z" fill="#84BDC2" stroke="#153C52" stroke-width="3" />
-  <path d="M12 197H388" fill="none" stroke="#153C52" stroke-width="2" />
-  <path d="M143 25V185q0 12 100 0V25Z" fill="#e1f4f8" stroke="#153C52" stroke-width="3" />
-  <ellipse cx="193" cy="25" rx="50" ry="8" fill="#f8feff" stroke="#153C52" stroke-width="2.7"/>
-  <path d="M150 36V180" fill="none" stroke="white" stroke-width="3" />
-  <rect x="218" y="43" width="15" height="144" rx="1" fill="#FFCA54" stroke="#955623" stroke-width="2.5"/>
-  <path d="M264 83H352V172Q352 181 343 181H288Q279 181 279 172V103Z" fill="#e7f8ff" stroke="#153C52" stroke-width="3" />
-  <path d="M352 103H369Q389 103 381 129L352 155Z" fill="none" stroke="#153C52" stroke-width="5" />
-  <rect x="281" y="126" width="69" height="53" rx="4" fill="#86d7ee" stroke="none" stroke-width="2.5"/>
-  <path d="M281 126H349" fill="none" stroke="#195C9D" stroke-width="3" />
-  <text x="322" y="62" text-anchor="middle" fill="#195C9D" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">100 ml</text>
-  <path d="M63 171v14q0 8 42 0v-14Z" fill="#fa883b" stroke="#813919" stroke-width="2.5" />
-  <ellipse cx="84" cy="171" rx="21" ry="6" fill="#ffcb71" stroke="#813919" stroke-width="2.5"/>
-  <ellipse cx="84" cy="171" rx="16" ry="3.8" fill="#a24e24" stroke="none" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fill the jug to the 100 ml line and check it at eye level</title>
+  <path d="M40 206H360" fill="none" stroke="#B9CDD5" stroke-width="6"/>
+  <path d="M211.3 72.4h22.8q15.2 0 15.2 15.2v49.4q0 15.2 -15.2 15.2h-22.8" fill="none" stroke="#4A6273" stroke-width="16.15"/>
+  <path d="M211.3 72.4h22.8q15.2 0 15.2 15.2v49.4q0 15.2 -15.2 15.2h-22.8" fill="none" stroke="#EDF4F7" stroke-width="12.31"/>
+  <path d="M99.2 47.7L108.7 70.5V194.0A51.3 11.3 0 0 0 211.3 194.0V49.6Z" fill="#EDF4F7"/>
+  <path d="M99.2 47.7Q134.3 38.3 160.0 38.3Q211.3 38.3 211.3 49.6Q211.3 60.9 160.0 60.9Q134.3 60.9 99.2 47.7Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M111.5 107.5V192.1A48.5 11.3 0 0 0 208.4 192.1V107.5Z" fill="#9FD4F0"/>
+  <path d="M208.4 107.5V192.1A48.5 11.3 0 0 1 193.9 200.0V115.5Z" fill="#7DBFE6"/>
+  <ellipse cx="160.0" cy="107.5" rx="48.5" ry="10.7" fill="#CBE9F8" stroke="#1F4E86" stroke-width="1.68"/>
+  <path d="M115.3 172.4h17.1M115.3 150.8h17.1M115.3 129.2h17.1M115.3 85.9h17.1" fill="none" stroke="#153449" stroke-width="1.68"/>
+  <path d="M115.3 107.5h38.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M99.2 47.7L108.7 70.5V194.0A51.3 11.3 0 0 0 211.3 194.0V49.6" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <text data-role="reading" x="98" y="118" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">100 ml</text>
+  <path d="M298.8 107.5L272 107.5M278.6 112.1L272 107.5L278.6 103" fill="none" stroke="#066E69" stroke-width="3"/>
+  <g data-symbol="sections/observe" transform="translate(330 107.55) scale(0.8 0.8)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
 </svg>

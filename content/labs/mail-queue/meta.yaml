@@ -1,10 +1,11 @@
-version: v2.1
+version: v3.0
 model: mail-queue
 views:
-  preview: { position: [-5, -24, 32], target: [0, 0, 0.1], scale: 35, size: [1440, 880] }
-  lab: { position: [0, -17, 36], target: [0, 0, 0.1], scale: 34, size: [1440, 650] }
+  preview: { position: [0, -14, 60], target: [0, 0, 0], scale: 54, size: [1440, 780] }
+  lab: { position: [0, -14, 60], target: [0, 0, 0], scale: 54, size: [1440, 600] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: cube-dispenser
 difficulty: easy
 verification: geometry
 layout: card

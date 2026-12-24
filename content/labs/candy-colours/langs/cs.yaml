@@ -1,28 +1,46 @@
 title: Barevný kruh z bonbonů
 question: 🔮 Odhadni – Kolikrát se barvy potkají?
 materials:
-  - item: 🍬 9 červených a 9 žlutých bonbonů
-    detail: stejného druhu s cukrovou polevou
+  - item: 🍬 12 červených a 12 žlutých bonbonů
+    detail: jeden druh, cukrová poleva (nebo jiné 2 barvy)
   - item: 💧 Voda pokojové teploty
 tools:
-  - item: 🥏 Bílý talířek s rovným dnem
+  - item: 🥏 Bílý talířek
+    detail: rovné dno široké aspoň 9 cm
   - item: 🥛 Hrnek a 📏 pravítko
   - item: 🕒 Stopky a ✏️ tužka
 steps:
-  - Na suchý talířek rozlož 6 bonbonů podle A. 📏 Mezi středy protějších bonbonů naměř 6 cm. Zapiš tip. Nic neochutnávej.
-  - 🧑 S dospělým nalijte vodu zvolna doprostřed do půlky výšky bonbonů. Nemíchej.
-  - Vyber mezeru, kterou budeš hlídat. ⏳ Po nalití čekej 2 min. V kolika ze 6 mezer se červená dotýká žluté? Zapiš počet.
-  - 🧑 Talířek umyjte a osušte. Stejně zkus B a C s novými bonbony a čistou vodou.
+  - Na suchém talířku slož kruh A. 📏 Středy protějších bonbonů jsou 6 cm od sebe. Zapiš tip. Bonbony nejez.
+  - 🧑 Dospělý je u vody s tebou. Pomalu lij doprostřed. Zastav, když koukají už jen vršky bonbonů.
+  - Vyber si mezeru a hlídej ji. ⏳ Po nalití čekej 2 min. Nemíchej a talířkem nehýbej.
+  - V kolika ze 6 mezer se červená dotýká žluté? Zapiš. 🧑 S dospělým talířek umyj a osuš. Zkus B a C s novými bonbony i vodou.
 rows: [Kruh, Můj tip, Počet míst]
 variants: [A, B, C]
-reason: Voda rozpustí cukr a barvivo z polevy. Sladké barevné proudy se šíří po dně a nemícháš je, proto se na hranici smísí jen pomalu.
-help: Doma u rovného stolu pomozte s vodou. Při rozlití zastavte a vše utřete. Bonbony po pokusu vyhoďte.
+reason: Voda rozpustí cukr a barvu z polevy. Sladká voda je těžší, a tak teče po dně k sousední barvě. Nemícháš, proto se mísí jen pomalu. Vyšel ti tip? Kápni sirup do vody. Kam teče?
+help: Rozlitou vodu hned utřete. Použité bonbony vyhoďte. Malé děti se jimi mohou udusit, hlídejte je.
 challenges:
-  - Ohlas setkání barev ve své mezeře.
-  - O kolik se liší A a C?
-  - Tipni počet spojů v C po 3 min. Talířek nech stát.
-how: 🛠️ Postav barevný kruh
+  child: Slož ze zbylých bonbonů vlastní kruh. Tipni počet míst a ověř ho.
+  teen: Nakresli kruh, kde se barvy potkají 3krát. Co ti v tom brání?
+easier: Mladší pomocník ukáže na jednu mezeru a zavolá, až se v ní barvy potkají.
+next: Umí cukr udržet barvy v patrech?
+how: 🛠️ Slož barevný kruh
 why: 💡 Pochop, jak se barvy šíří
 test: 🧪 Vyzkoušej tři kruhy
 improve: 🚀 Vylepši pokus
 gap: Průměr kruhu
+construction:
+  - [
+      Slož kruh A,
+      "Polož 📏 pravítko přes okraje talířku. Dívej se shora. K číslu 4 dej červený bonbon, k číslu 10 žlutý. Od středu ke středu je to 6 cm. Pravítko sundej. Doplň další čtyři bonbony podle obrázku. Sousední středy jsou 3 cm od sebe. Jsou všechny mezery stejné?",
+    ]
+  - [
+      Nalij vodu,
+      "🧑 Dospělý je u vody s tebou. Nakloň hrnek nad středem talířku a lij tenkým proudem. Nelij na bonbony. Zastav, když z vody koukají už jen jejich vršky. Hned spusť 🕒 stopky.",
+    ]
+  - [
+      Počkej a spočítej místa,
+      "⏳ Čekej 2 min a talířkem nehýbej. Pak obejdi očima všech 6 mezer. Počítej jen mezeru, kde se červená dotýká žluté. Bílý pruh mezi barvami ani dvě stejné barvy nepočítej.",
+    ]
+checks:
+  - [Barvy se nedotýkají, "Nech talířek stát a počítej až po 4 min. U ostatních kruhů pak čekej také 4 min."]
+  - [Barvy se slily do jedné, "Voda tekla moc rychle. Umyj talířek, vezmi nové bonbony a lij tenčím proudem."]

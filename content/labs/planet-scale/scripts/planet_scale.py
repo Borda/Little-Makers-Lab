@@ -4,7 +4,7 @@ Purpose: Give the card an editable view of the paper, the marked Jupiter disk an
 Scope: Record centimetres supplied by dimensions.yaml through the shared studio. The drawings model equatorial
     diameters as circles and leave the planets' axial flattening and orbital separation outside the construction.
 Usage: Run make model planet-scale from the repository root to verify fit and save the scene.
-Outputs: Add the drawing, marking guides and paper cutout to the shared Blender scene and print the diameter checks.
+Outputs: Add the drawing, numbered lines and paper cutout to the shared Blender scene and print the diameter checks.
 Failure: Raise an error before publication if the measured disks miss their prescribed size or the drawing cannot
     fit on the paper.
 Used by: The planet-scale lab's model and rendered opening.
@@ -97,13 +97,22 @@ def assemble() -> None:
             f"Diameter at {degrees:g}°: {width:.2f} cm, {whole_steps} Earths of {measured_earth:.2f} cm, "
             f"{remainder:.2f} cm remaining"
         )
-    for step in range(1, whole_steps + 1):
-        box("Alignment mark", (-radius + step * measured_earth, 0, surface), (0.034, 0.32, 0.004), pencil, 0)
+    # Number the lines on the bare paper. Leave the alignment marks out, because they would show the result.
+    for number, (x, y) in enumerate([(-radius - 1.4, 0), (7.7, 7.2), (-7.7, 7.2)], 1):
+        bpy.ops.object.text_add(location=(x, y, surface))
+        label = bpy.context.object
+        label.name = f"Line number {number}"
+        label.data.body = str(number)
+        label.data.size = 2
+        label.data.align_x = "CENTER"
+        label.data.align_y = "CENTER"
+        label.data.offset = 0.03
+        label.data.materials.append(pencil)
     if (
         not isclose(measured_earth, earth, abs_tol=0.00001)
         or whole_steps != 11
-        or not isclose(remainder, 0.3, abs_tol=0.00002)
+        or not isclose(remainder, 0.4, abs_tol=0.00002)
     ):
-        raise ValueError("The common scale must leave room for eleven Earth disks and a 0.3 cm remainder")
+        raise ValueError("The common scale must leave room for eleven Earth disks and a 0.4 cm remainder")
     light((-20, -14, 28), (0, 0, 0), 8500, 26)
     light((25, 10, 25), (0, 0, 0), 3800, 24)

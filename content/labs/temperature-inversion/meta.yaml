@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: temperature-inversion
 views:
-  preview: { position: [3, -17, 34], target: [0, 0, 0], scale: 23, size: [1440, 760] }
-  lab: { position: [2, -13, 37], target: [0, 0, 0], scale: 23, size: [1440, 760] }
-minutes: 15
-age: 8–12
+  preview: { position: [0.2, -9, 38], target: [0.2, 0, 0], scale: 18.6, size: [1440, 760] }
+  lab: { position: [0.2, -9, 38], target: [0.2, 0, 0], scale: 18.6, size: [1440, 760] }
+minutes: 25
+age: 7–12
+next: weather-fronts
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 100 m
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

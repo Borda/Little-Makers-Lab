@@ -1,10 +1,11 @@
 """Build the string compass and measure the three circles it can trace.
 
-Purpose: Check the compass geometry and show the child where to hold each pencil.
+Purpose: Check the compass geometry and show the taped string beside the largest circle it draws.
 Scope: Dimensions are in centimetres. Model a straight length of taut cord between the stationary
     eraser and the upright drawing pencil. The paths represent ideal traces with a stationary pivot.
+    After the checks both pencils lie on the sheet, because nobody holds them in the opening view.
 Usage: Run make model string-compass or make render string-compass from the repository root.
-Outputs: Add a sheet, the checked traces, the pencils, the longest cord setting and lights to the
+Outputs: Add a sheet, the 8 cm trace, the resting pencils, the longest cord setting and lights to the
     studio scene. The shared studio script saves and frames this assembly.
 Failure: Raise an error if the cord, pencil or circle does not fit the intended placement.
 Used by: The local Blender workflow for the standalone string compass guide and its cover.
@@ -56,13 +57,13 @@ def _check_fit(cord, trace, pivot, attachment, length, radius, paper, line_width
 
 
 def assemble() -> None:
-    """Check all settings and leave the pencils and the longest taut cord in view."""
+    """Check all settings and leave the resting pencils and the longest circle in view."""
     d = dimensions()
     paper = d["paper"]
     top = paper[2]
     box("A4 paper", (0, 0, top / 2), paper, material("Ivory paper", (0.89, 0.85, 0.72), (24, 21, 21), 0.004), 0)
     box("Table", (0, 0, -0.75), (120, 110, 1.5), material("Blue tabletop", (0.075, 0.19, 0.32), (3, 5, 6), 0.009), 0.1)
-    cotton = material("Vermilion cotton", (0.7, 0.058, 0.018), (35, 29, 22), 0.017)
+    cotton = material("Brown cotton", (0.33, 0.115, 0.045), (35, 29, 22), 0.017)
     graphite = material("Graphite", (0.065, 0.061, 0.073), (24, 25, 16), 0.002)
     jade = material("Jade pencil", (0.009, 0.38, 0.30), (11, 12, 3), 0.009)
     ochre = material("Ochre pencil", (0.95, 0.40, 0.028), (11, 12, 3), 0.008)
@@ -99,20 +100,23 @@ def assemble() -> None:
         trace.data.materials.append(graphite)
         bpy.context.view_layer.update()
         _check_fit(cord, trace, pivot, attachment, length, radius, paper, d["trace_radius"])
+        # The smaller circles would give away the answer, so the opening keeps the largest one alone.
+        bpy.data.objects.remove(cord, do_unlink=True)
         if length != d["lengths"][-1]:
-            bpy.data.objects.remove(cord, do_unlink=True)
+            bpy.data.objects.remove(trace, do_unlink=True)
 
-    pencil = direction * radius
-    tip = pencil + Vector((0, 0, top))
+    # The drawing pencil rests beside its circle with the point on the trace.
+    across = Vector((-direction.y, direction.x, 0))
+    axis_height = top + pencil_radius
+    mark = direction * (d["lengths"][-1] + contact_radius)
+    tip = mark - across * reach + Vector((0, 0, axis_height))
     lead_edge = tip_flat + (pencil_radius - tip_flat) * tip_body / tip_height
-    _segment("Graphite point", tip, tip + Vector((0, 0, tip_body)), tip_flat, lead_edge, graphite)
-    _segment(
-        "Cedar cone", tip + Vector((0, 0, tip_body)), tip + Vector((0, 0, tip_height)), lead_edge, pencil_radius, wood
-    )
+    _segment("Graphite point", tip, tip + across * tip_body, tip_flat, lead_edge, graphite)
+    _segment("Cedar cone", tip + across * tip_body, tip + across * tip_height, lead_edge, pencil_radius, wood)
     _segment(
         "Drawing pencil",
-        tip + Vector((0, 0, tip_height)),
-        tip + Vector((0, 0, d["drawing_pencil_height"])),
+        tip + across * tip_height,
+        tip + across * d["drawing_pencil_height"],
         pencil_radius,
         pencil_radius,
         jade,
@@ -122,40 +126,32 @@ def assemble() -> None:
     tape_radius = tip_flat + (pencil_radius - tip_flat) * tape_top / tip_height
     _segment(
         "Tape cuff",
-        tip + Vector((0, 0, reach - 0.10)),
-        tip + Vector((0, 0, tape_top)),
+        tip + across * (reach - 0.10),
+        tip + across * tape_top,
         contact_radius + cord_radius * 0.6,
         tape_radius + 0.025,
         tape,
     )
-    # The short free tail hangs past the taped mark and does not change the working length.
+    attachment = direction * d["lengths"][-1] + Vector((0, 0, axis_height))
+    _segment("Taut cord", pivot, attachment, cord_radius, cord_radius, cotton)
+    # The short free tail lies past the taped mark and does not change the working length.
     tail = d["cord_length"] - d["lengths"][-1]
-    across = Vector((-direction.y, direction.x, 0))
-    bend = attachment - across * 0.55
-    tail_height = top + cord_radius
-    fall = bend.z - tail_height
-    tail_end = bend - across * sqrt((tail - 0.55) ** 2 - fall**2)
-    tail_end.z = tail_height
-    _segment("Cord tail at tape", attachment, bend, cord_radius, cord_radius, cotton)
-    _segment("Cord tail on paper", bend, tail_end, cord_radius, cord_radius, cotton)
+    leave = attachment + direction * 2 * contact_radius
+    tail_end = leave + (direction - across * 0.6).normalized() * (tail - 2 * contact_radius)
+    tail_end.z = top + cord_radius
+    _segment("Cord tail", leave, tail_end, cord_radius, cord_radius, cotton)
 
-    # The turned-over pencil catches the cord under its blunt eraser end.
-    eraser_base = top + 2 * cord_radius
-    eraser_top = eraser_base + d["eraser_height"]
-    ferrule_top = eraser_top + 0.55
-    _segment("Eraser", (0, 0, eraser_base), (0, 0, eraser_top), pencil_radius * 0.94, pencil_radius, rubber)
-    _segment("Eraser ferrule", (0, 0, eraser_top), (0, 0, ferrule_top), pencil_radius, pencil_radius, foil)
-    _segment(
-        "Pivot pencil", (0, 0, ferrule_top), (0, 0, d["pivot_pencil_height"]), pencil_radius, pencil_radius, ochre, 6
-    )
-    _segment(
-        "Pivot pencil cedar",
-        (0, 0, d["pivot_pencil_height"]),
-        (0, 0, d["pivot_pencil_height"] + 0.75),
-        pencil_radius,
-        0.12,
-        wood,
-    )
+    # The second pencil rests with its eraser beside the centre dot.
+    _segment("Centre dot", (0, 0, top), (0, 0, top + 0.012), 0.16, 0.16, graphite)
+    away = Vector((-0.62, 0.78, 0)).normalized()
+    start = away * 0.9 + Vector((0, 0, axis_height))
+    eraser_end = start + away * d["eraser_height"]
+    ferrule_end = eraser_end + away * 0.55
+    body_end = start + away * d["pivot_pencil_height"]
+    _segment("Eraser", start, eraser_end, pencil_radius * 0.94, pencil_radius, rubber)
+    _segment("Eraser ferrule", eraser_end, ferrule_end, pencil_radius, pencil_radius, foil)
+    _segment("Pivot pencil", ferrule_end, body_end, pencil_radius, pencil_radius, ochre, 6)
+    _segment("Pivot pencil cedar", body_end, body_end + away * 0.75, pencil_radius, 0.12, wood)
 
     for position, power, size in [((-20, -14, 35), 17500, 25), ((21, 17, 26), 8400, 23)]:
         light(position, (0, 0, 0), power, size)

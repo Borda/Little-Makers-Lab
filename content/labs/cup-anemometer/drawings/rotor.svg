@@ -1,20 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 113" role="img">
-  <title>Overhead view of all four cup mouths facing around the cross in the same sense, with one cup marked</title>
-  <rect width="300" height="113" rx="10" fill="#edf6f5"/>
-  <defs>
-    <g id="cup">
-      <path d="M-14-13l24 3q4 10 0 20l-24 3z" fill="#f5e8cb" stroke="#786848" stroke-width="2"/>
-      <path d="M-12-10v20" stroke="#237894" stroke-width="4" stroke-linecap="round"/>
-      <path d="M-3-7v14" stroke="#f3ca63" stroke-width="4"/>
-    </g>
-  </defs>
-  <path d="M108 53h84v7h-84zm39-38h7v84h-7z" fill="#b58a5b" stroke="#745330" stroke-width="1.5"/>
-  <circle cx="150.5" cy="56.5" r="4" fill="#f4f4ed" stroke="#445a64" stroke-width="1.4"/>
-  <use href="#cup" transform="translate(150 17)"/>
-  <use href="#cup" transform="translate(189 56) rotate(90)"/>
-  <use href="#cup" transform="translate(150 95) rotate(180)"/>
-  <use href="#cup" transform="translate(111 56) rotate(270)"/>
-  <path d="M110 51v10" stroke="#292f3e" stroke-width="5" stroke-linecap="round"/>
-  <path d="M100 16q-26 15-28 41t25 40m103 0q26-15 28-41t-25-40" fill="none" stroke="#216485" stroke-width="3"/>
-  <path d="M104 13l-12 1 6 10zm92 87 12-1-6-10z" fill="#216485"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>Wind pushes harder into an opening than on a base, so the cross turns</title>
+  <rect x="0" y="0" width="400" height="104" rx="10" fill="#EFF6F9"/>
+  <rect x="169" y="47.4" width="92" height="9.2" rx="0" fill="#DDA66C" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="210.4" y="6" width="9.2" height="92" rx="0" fill="#DDA66C" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="207.18" y="48.32" width="15.64" height="7.36" rx="0" fill="#D3E6EF" stroke="#4A6273" stroke-width="1.08"/>
+  <g transform="translate(215 15.2)">
+    <path d="M-4.1 -11.5L18.9 -8.3V8.3L-4.1 11.5Z" fill="#FBF6E8" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M-2.3 -11.5h4.6V11.5h-4.6Z" fill="#D3E6EF" stroke="#4A6273" stroke-width="1.08"/>
+    <path d="M-4.1 -11.5V11.5" fill="none" stroke="#4A6273" stroke-width="3.96"/>
+  </g>
+  <g transform="translate(251.8 52) rotate(90)">
+    <path d="M-4.1 -11.5L18.9 -8.3V8.3L-4.1 11.5Z" fill="#FBF6E8" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M-2.3 -11.5h4.6V11.5h-4.6Z" fill="#D3E6EF" stroke="#4A6273" stroke-width="1.08"/>
+    <path d="M-4.1 -11.5V11.5" fill="none" stroke="#4A6273" stroke-width="3.96"/>
+  </g>
+  <g transform="translate(215 88.8) rotate(180)">
+    <path d="M-4.1 -11.5L18.9 -8.3V8.3L-4.1 11.5Z" fill="#FBF6E8" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M-2.3 -11.5h4.6V11.5h-4.6Z" fill="#D3E6EF" stroke="#4A6273" stroke-width="1.08"/>
+    <path d="M-4.1 -11.5V11.5" fill="none" stroke="#4A6273" stroke-width="3.96"/>
+  </g>
+  <g transform="translate(178.2 52) rotate(270)">
+    <path d="M-4.1 -11.5L18.9 -8.3V8.3L-4.1 11.5Z" fill="#E8573F" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M-2.3 -11.5h4.6V11.5h-4.6Z" fill="#D3E6EF" stroke="#4A6273" stroke-width="1.08"/>
+    <path d="M-4.1 -11.5V11.5" fill="none" stroke="#9C2F22" stroke-width="3.96"/>
+  </g>
+  <circle cx="215" cy="52" r="2.6" fill="#E6EDF0" stroke="#4A6273" stroke-width="1.2"/>
+  <path d="M90 9L194 9M184.9 2.789L194 9L184.9 15.21" fill="none" stroke="#3F87B5" stroke-width="6"/>
+  <path d="M90 23L194 23M184.9 16.79L194 23L184.9 29.21" fill="none" stroke="#3F87B5" stroke-width="6"/>
+  <path d="M146 89L178 89M171.4 84.48L178 89L171.4 93.52" fill="none" stroke="#3F87B5" stroke-width="4"/>
+  <path d="M274 20q22 14 20 42" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M293.2 72.0L288.5 57.1L300.5 58.2Z" fill="#066E69" stroke="#066E69" stroke-width="1"/>
 </svg>

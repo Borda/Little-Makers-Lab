@@ -1,47 +1,54 @@
 title: Magnetic Sorter
-question: 🔮 Predict – Which will lift, clip, foil or card?
+question: 🔮 Predict – A magnet sticks to the fridge. What will it lift off the table?
 materials:
-  - item: 📄 1 sheet of A4 paper
-  - item: 📎 1 steel paper clip
+  - item: 📄 1 A4 sheet and 📎 1 steel clip
     detail: 5 cm
-  - item: 🩶 Aluminium foil and 📦 card
-    detail: 1 piece of each, 5 × 3 cm
+  - item: 🩶 Aluminium foil and 📦 thin card
+    detail: 10 × 7 cm
+  - item: 🪙 2 coins and a key
+    detail: for the challenge
 tools:
   - item: 🧲 1 ordinary fridge magnet
     detail: in a rigid case, at least 5 cm in diameter
   - item: ✏️ Pencil, 📏 ruler and ✂️ scissors
 steps:
-  - "🧑 An adult checks the case. Draw YES and NO galleries. Pick an exhibit and guess."
-  - "On a wooden table, touch the clip centre with the underside of the magnet. Lift slowly."
-  - "Did the whole clip lift? Write yes or no. If no, try another magnet."
-  - "With the same magnet face, try foil and card separately. Record and sort."
-rows: [Object, My prediction, Result]
+  - "🧑 An adult checks the magnet’s case. Cut out card and foil, 5 × 3 cm each. Put nothing in your mouth."
+  - "Divide the sheet with a line. Draw a tick (YES) on the left, a cross (NO) on the right. Fill in “My guess”."
+  - "Lay the exhibits on a wooden table, two fingers apart. Touch the middle of the clip with the side of the magnet that sticks to the fridge. Lift slowly. Is the whole clip in the air? Write the result."
+  - "Put the clip back. Test the foil, then the card. ✅ Write the results and sort. Case cracked? Stop."
+rows: [Exhibit, My guess, Result]
 variants: [Steel paper clip, Aluminium foil, Card]
-reason: Where does the foil go? A magnet pulls iron. The steel clip contains iron, so it lifts. Aluminium foil has none, so it stays put.
-help: Supervise. No small, loose or strong magnets. Stop if the case cracks. Keep parts away from mouths, noses and young children. Suspect a swallowed magnet? Seek medical care now.
+reason: A magnet attracts iron. The steel clip has iron in it, so the magnet lifted it. Foil is aluminium, a metal without iron. So it stayed put, just like the card. Were your guesses right? A fridge door has iron in it too, so a magnet sticks to it.
+help: Supervise. No small, loose or strong magnets. Case cracked? Stop. Keep parts from mouths, noses and young children. Suspect a swallowed magnet? Get medical care now.
 challenges:
-  - "Sort the exhibits."
-  - "Count your right guesses."
-  - "Test the foil edge and centre. Guess first."
+  child: How many of two coins and a key will the magnet lift? Check your guess.
+  teen: Wrap the clip in the foil. Which area is the parcel for? Guess, then test it.
+easier: Start with just the clip and the foil. Add the card later.
+next: The magnet lifted a clip. Can that clip lift another one?
 how: 🛠️ Set up the sorter
 why: 💡 Explain the result
 test: 🧪 See what lifts off
 improve: 🚀 Improve the sorter
-gap: Sample length
+gap: Length of each exhibit
 construction:
   - [
+      "Cut out the card",
+      "In a corner of the thin card, draw a rectangle 5 cm long and 3 cm wide. Hold the card with one hand and cut along the lines with the other. Keep your fingers away from the scissors.",
+    ]
+  - [
+      "Trace it on the foil",
+      "Put the cut card in a corner of the foil. Hold it with a finger and trace round it lightly with a pencil. Take the card off, cut the foil along the line and smooth it flat.",
+    ]
+  - [
       "Divide the sheet",
-      "Lay an A4 sheet sideways on a wooden table. Use a ruler to draw a vertical line down the middle. Write YES on the left and NO on the right. Leave room in front for testing.",
+      "Lay the A4 sheet sideways. Put the ruler in the middle, hold it still and draw a line along it from top to bottom. Draw a tick in the left area and a cross in the right one.",
+    ]
+checks:
+  - [
+      "The magnet lifted nothing at all",
+      "Turn the magnet over so its other side faces down and try the clip again. Still nothing? Borrow another fridge magnet.",
     ]
   - [
-      "Prepare the samples",
-      "Mark out a 5 × 3 cm rectangle on foil and another on card. Cut out one of each. Smooth them flat. Lay the closed steel clip along a long edge. Does it measure 5 cm too?",
-    ]
-  - [
-      "Leave space around it",
-      "Lay the clip, foil and card separately in front of the two fields. Move the clip towards you so the magnet above it cannot touch either of the other samples.",
-    ]
-  - [
-      "Turn the magnet face down",
-      "🧑 An adult checks the fridge magnet’s sturdy case. Measure across it, at least 5 cm. Turn the flat base towards the table. Look down to check its centre lines up with the middle of the clip.",
+      "The foil hooked on the rim",
+      "That does not count. Take the foil off, smooth the bent corner and lay it flat. Then repeat the test.",
     ]

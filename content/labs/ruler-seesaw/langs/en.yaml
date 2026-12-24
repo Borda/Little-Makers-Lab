@@ -2,28 +2,60 @@ title: Ruler seesaw
 question: 🔮 Predict – How far from the pencil can one block balance two?
 materials:
   - item: ✏️ 1 unsharpened hexagonal pencil
-  - item: 🟨 3 strips of tape
-    detail: 5 cm each
+  - item: 🟨 5 strips of tape
+    detail: 2 of 5 cm, 3 of 3 cm
 tools:
-  - item: 📏 1 stiff ruler
-    detail: 30 × 4 cm
-  - item: 🧱 3 identical light cubes
-    detail: 3 cm on each side
+  - item: 🖊️ 1 marker and 📏 stiff ruler
+    detail: 30 × 4 cm
+  - item: 🧱 3 identical wooden blocks
+    detail: 3 cm edges
 steps:
-  - 🧑 With an adult, tape both ends of the pencil to a level table. Lay the ruler across it.
-  - Slide the empty ruler to balance it. Stick a strip of tape on it above the pencil and draw a line. Count centimetres from the line to the block’s centre.
-  - "Stack two blocks 3 cm left of the line. Guess first. Start the third 3 cm to the right. Move it out in small steps, gently letting go each time. The left side is for the twins."
-  - ✅ Level for 3 s? Record the distance on the right. Try the other rows. If the ruler slips, stop and line up the original mark again.
+  - Mark the middle of two blocks with tape. Tape both ends of the pencil to a level table.
+  - Lay the ruler across it. Slide it to balance. Stick tape on it above the pencil. Draw a line.
+  - Put the twins, two stacked blocks, 3 cm left of the line. Note your guess. Put the third 3 cm right. Move it out bit by bit, gently releasing the ruler. Never press the ends.
+  - ✅ Level for 3 s? Record the distance on the right. Level in more places? Record the middle one. Try the other rows. Slipping? Stop. Put the line back above the pencil.
 rows: [Left, Guess (cm), Right (cm)]
 variants: [3 cm, 4 cm, 5 cm]
-reason: A block far from the pencil turns the ruler harder than a block close to it. So one block balances two when it sits about twice as far away. That is why you push a door at the handle, not by the hinges.
-help: Help fix the pencil in place. Never press on the ruler ends. Keep blocks away from children under three.
+reason: A block far from the pencil turns the ruler harder than a block close to it. So one block balances two when it sits about twice as far away. Was your guess close? Push a door with one finger at the handle, then mid-way. Which is harder?
+help: Make sure nobody presses on the ruler ends. Keep blocks away from children under three.
 challenges:
-  - "Two blocks are twins. Guess which end will go down."
-  - "How many centimetres off was your second guess?"
-  - "Leave one block on the left. Guess where the right block balances it. Measure the distance."
+  child: Find the nearest and the farthest spot where the ruler stays level. How many cm apart are they?
+  teen: How far left can the twins go and still be balanced by one block? Guess and check.
+easier: Put one block on the left. Where does a second one level the seesaw?
+next: How many pencils does an eraser weigh? Ask a hanger.
 how: 🛠️ Build a seesaw
 why: 💡 Understand balance
 test: 🧪 Test three positions
 improve: 🚀 Improve the seesaw
 gap: Ruler scale
+construction:
+  - [
+      "Mark the middle of the blocks",
+      "Stick a 3 cm strip of tape along the bottom edge of a block. Measure 15 mm from the side and draw an upright line right down to the edge. Mark a second block the same way. Leave the third without tape. It goes on top.",
+    ]
+  - [
+      "Tape the pencil down",
+      "Lay the pencil on a level table with one flat side down. Stick a 5 cm strip of tape over each end. Keep the middle free. Try to move the pencil. Does it hold?",
+    ]
+  - [
+      "Balance the empty ruler",
+      "Lay the ruler across the pencil with the scale towards you. Is the left end on the table? Slide the ruler a little to the right. Is the right end down? Slide it left. You are done when both ends float above the table.",
+    ]
+  - [
+      "Draw the line",
+      "Hold the ruler so it cannot slide. Stick the last strip across it, right above the pencil. Draw a line exactly above the middle of the pencil. Let go. Do both ends float?",
+    ]
+  - [
+      "Place the blocks",
+      "Put a marked block 3 cm left of the line with its mark facing you. Stand the block without tape on top. These are the twins. Put the other marked block 3 cm to the right. 💡 Is the line at 15? Look for 12 on the left and 18 on the right.",
+    ]
+  - [
+      "Find the balance",
+      "Move the block on the right half a centimetre farther out and gently let go of the ruler. Did the left end drop? Move it out again. Did the right end drop? Move it back a little. Do both ends float? Count to three. Measure from the line to the mark on the block.",
+    ]
+checks:
+  - [
+      "The line is not above the pencil.",
+      "Take the blocks off. Slide the line back above the pencil and check that the empty ruler balances.",
+    ]
+  - ["The top block fell off.", "Line the twins up edge to edge. Let go of the ruler slowly so it does not jerk."]

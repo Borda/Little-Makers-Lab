@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: folded-plate-roof
 views:
-  preview: { position: [24, -33, 22], target: [0, 0, 4], scale: 40, size: [1440, 920] }
-  lab: { position: [24, -33, 22], target: [0, 0, 4], scale: 42, size: [1440, 660] }
+  preview: { position: [20, -46, 34], target: [0, 0, 5], scale: 40, size: [1440, 920] }
+  lab: { position: [18, -48, 32], target: [0, 0, 5.5], scale: 42, size: [1440, 740] }
 minutes: 35
-age: 10–12
-difficulty: advanced
+age: 7–12
+next: roof-tiles
+difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 12 cm
+caption: 15 cm
 comparison: drawings/end-panels.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

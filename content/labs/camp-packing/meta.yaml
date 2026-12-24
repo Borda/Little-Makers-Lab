@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: camp-packing
 views:
-  preview: { position: [5, -19, 53], target: [0, 0, 0], scale: 41, size: [1440, 880] }
-  lab: { position: [0, -18, 54], target: [0, 0, 0], scale: 44, size: [1440, 396] }
+  preview: { position: [0, -18, 54], target: [0, 0, 0], scale: 40, size: [1440, 720] }
+  lab: { position: [0, -8, 54], target: [0, 0, 0], scale: 41.1, size: [1440, 552] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: pack-balance
 difficulty: medium
 layout: card
-image: drawings/packing.svg
+image: drawings/cover.svg
 caption: 10 × 10 cm
 comparison: drawings/rotation.svg
 verification: geometry

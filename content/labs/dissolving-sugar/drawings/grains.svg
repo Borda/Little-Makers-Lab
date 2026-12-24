@@ -1,27 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="100" viewBox="0 0 480 100">
-  <defs>
-    <g id="piece" stroke="#153449" stroke-width="2.5">
-      <path d="M1 7L22 1L33 8L12 15Z" fill="#FFFFFF"/>
-      <path d="M1 7L12 15V37L1 29Z" fill="#A3C3D7"/>
-      <path d="M12 15L33 8V30L12 37Z" fill="#F9FDFE"/>
-    </g>
-    <path id="drop" d="M0 0C-4 9 -12 16 -12 22A12 12 0 0 0 12 22C12 16 4 9 0 0Z" fill="#58B8E9" stroke="#1C62A4" stroke-width="3"/>
-  </defs>
-  <g stroke-linejoin="round">
-    <rect x="2" y="2" width="476" height="96" rx="22" fill="#DFF5FE"/>
-    <use xlink:href="#piece" transform="translate(66 10) scale(2.1)"/>
-    <use xlink:href="#drop" x="33" y="24"/>
-    <use xlink:href="#drop" x="169" y="40"/>
-    <path d="M207 50H249M235 36L249 50L235 64" stroke="#066E69" fill="none" stroke-linecap="round" stroke-width="7"/>
-    <use xlink:href="#piece" x="272" y="12"/>
-    <use xlink:href="#piece" x="319" y="4"/>
-    <use xlink:href="#piece" x="371" y="16"/>
-    <use xlink:href="#piece" x="414" y="6"/>
-    <use xlink:href="#piece" x="285" y="57"/>
-    <use xlink:href="#piece" x="342" y="53"/>
-    <use xlink:href="#piece" x="393" y="58"/>
-    <use xlink:href="#piece" x="435" y="49"/>
-    <use xlink:href="#drop" x="326" y="44"/>
-    <use xlink:href="#drop" x="383" y="55"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water touches a whole cube on its outside and crushed sugar on every grain</title>
+  <rect x="2" y="2" width="476" height="100" rx="14" fill="#DFF1F9"/>
+  <path d="M46 16c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M34 58c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M158 16c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M170 58c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M65.2 34.0L102.0 47.8V93.8L65.2 80.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M138.8 34.0L102.0 47.8V93.8L138.8 80.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M65.2 34.0L102.0 20.2L138.8 34.0L102.0 47.8Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M208 52L250 52M239.3 44.66L250 52L239.3 59.34" fill="none" stroke="#066E69" stroke-width="6"/>
+  <path d="M276.4 17.0L290.0 22.1V39.1L276.4 34.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M303.6 17.0L290.0 22.1V39.1L303.6 34.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M276.4 17.0L290.0 11.9L303.6 17.0L290.0 22.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M331.4 13.0L345.0 18.1V35.1L331.4 30.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M358.6 13.0L345.0 18.1V35.1L358.6 30.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M331.4 13.0L345.0 7.9L358.6 13.0L345.0 18.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M386.4 19.0L400.0 24.1V41.1L386.4 36.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M413.6 19.0L400.0 24.1V41.1L413.6 36.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M386.4 19.0L400.0 13.9L413.6 19.0L400.0 24.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M436.4 14.0L450.0 19.1V36.1L436.4 31.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M463.6 14.0L450.0 19.1V36.1L463.6 31.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M436.4 14.0L450.0 8.9L463.6 14.0L450.0 19.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M286.4 69.0L300.0 74.1V91.1L286.4 86.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M313.6 69.0L300.0 74.1V91.1L313.6 86.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M286.4 69.0L300.0 63.9L313.6 69.0L300.0 74.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M342.4 65.0L356.0 70.1V87.1L342.4 82.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M369.6 65.0L356.0 70.1V87.1L369.6 82.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M342.4 65.0L356.0 59.9L369.6 65.0L356.0 70.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M396.4 71.0L410.0 76.1V93.1L396.4 88.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M423.6 71.0L410.0 76.1V93.1L423.6 88.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M396.4 71.0L410.0 65.9L423.6 71.0L410.0 76.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M438.4 63.0L452.0 68.1V85.1L438.4 80.0Z" fill="#E9F2F7" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M465.6 63.0L452.0 68.1V85.1L465.6 80.0Z" fill="#B9D3E2" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M438.4 63.0L452.0 57.9L465.6 63.0L452.0 68.1Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M318 8c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M373 6c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M425 8c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M326 50c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M382 52c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M431 50c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M274 50c-3 7 -8.500 11 -8.500 16.500a8.500 8.500 0 0 0 17 0c0 -5.500 -5.500 -9.500 -8.500 -16.500Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.8"/>
 </svg>

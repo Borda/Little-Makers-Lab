@@ -1,14 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="112" viewBox="0 0 500 112">
-  <!-- Example only, wind towards 3: no eruption on the map uses this direction. -->
-  <path d="M392 6A400 400 0 0 1 392 106" fill="none" stroke="#153449" stroke-width="3"/>
-  <path d="M384 60H400" stroke="#153449" stroke-width="3"/>
-  <text x="430" y="70" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">3</text>
-  <path d="M30 70L42 46L54 70Z" fill="#8A5A3C" stroke="#153449" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M42 60H392V76H42Z" fill="#FFD23F" fill-opacity="0.75" stroke="#925932" stroke-width="2.5"/>
-  <circle cx="110" cy="48" r="10" fill="#9AA3AA" stroke="#153449" stroke-width="3"/>
-  <circle cx="215" cy="69" r="10" fill="#9AA3AA" stroke="#153449" stroke-width="3"/>
-  <circle cx="310" cy="53" r="10" fill="#9AA3AA" stroke="#153449" stroke-width="3"/>
-  <circle cx="160" cy="96" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
-  <circle cx="270" cy="20" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="3"/>
-  <circle cx="42" cy="60" r="3" fill="#153449"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 119" stroke-linecap="round" stroke-linejoin="round">
+  <title>Wind carries the falling ash over the villages on one side of the volcano</title>
+  <g transform="translate(60 -5)">
+    <path d="M-56 122H396" fill="none" stroke="#8A5A12" stroke-width="3"/>
+    <path d="M62 122L98 62H118L154 122Z" fill="#8A5A3C" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M102 64C96 44 88 34 104 24C112 8 136 10 144 16C160 4 186 8 194 18C214 8 240 12 246 22C268 14 296 18 300 28C326 24 346 30 348 38C330 48 300 44 286 42C268 52 240 48 230 42C212 52 184 50 176 42C156 52 134 46 128 42C120 48 118 56 116 64Z" fill="#B4BEC4" stroke="#4A6273" stroke-width="2.5"/>
+    <circle cx="170" cy="58" r="2.6" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="196" cy="66" r="2.6" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="222" cy="60" r="2.6" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="184" cy="82" r="2.6" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="212" cy="86" r="2.6" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="240" cy="76" r="2.6" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="262" cy="58" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="268" cy="88" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="290" cy="64" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="300" cy="82" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="318" cy="56" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="326" cy="76" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="344" cy="60" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="350" cy="82" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="242" cy="98" r="2.6" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="318" cy="98" r="2" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <circle cx="176" cy="102" r="2.6" fill="#6B7A84" stroke="#4A6273" stroke-width="1"/>
+    <rect x="17" y="102" width="26" height="20" rx="0" fill="#FFF1D8" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M12 102L30 84L48 102Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
+    <rect x="-41" y="102" width="26" height="20" rx="0" fill="#FFF1D8" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M-46 102L-28 84L-10 102Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
+    <rect x="192" y="102" width="26" height="20" rx="0" fill="#FFF1D8" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M187 102L205 84L223 102Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
+    <path d="M185 102L205 82L225 102L219 103L205 90L191 103Z" fill="#8C979E" stroke="#4A6273" stroke-width="1.5"/>
+    <path d="M179 122Q205 113 231 122Z" fill="#8C979E" stroke="#4A6273" stroke-width="1.5"/>
+    <rect x="267" y="102" width="26" height="20" rx="0" fill="#FFF1D8" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M262 102L280 84L298 102Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
+    <path d="M260 102L280 82L300 102L294 103L280 90L266 103Z" fill="#8C979E" stroke="#4A6273" stroke-width="1.5"/>
+    <path d="M254 122Q280 113 306 122Z" fill="#8C979E" stroke="#4A6273" stroke-width="1.5"/>
+    <rect x="337" y="102" width="26" height="20" rx="0" fill="#FFF1D8" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M332 102L350 84L368 102Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
+    <path d="M330 102L350 82L370 102L364 103L350 90L336 103Z" fill="#8C979E" stroke="#4A6273" stroke-width="1.5"/>
+    <path d="M324 122Q350 113 376 122Z" fill="#8C979E" stroke="#4A6273" stroke-width="1.5"/>
+    <path d="M20 28L74 28M64.92 21.79L74 28L64.92 34.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  </g>
 </svg>

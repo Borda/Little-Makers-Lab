@@ -1,47 +1,67 @@
 title: Glass with a card
-question: 🔮 Predict – How long will the card stay on an upside-down cup?
+question: 🔮 Predict – When will the card let the water out of an upside-down cup?
 materials:
-  - item: 💧 Water to the rim
+  - item: 💧 Water from the tap
   - item: 📄 Smooth stiff card
-    detail: 10 × 10 cm, from a flat plastic lid
+    detail: plastic, 10 × 10 cm
+  - item: 🟨 3 strips of waterproof tape
+    detail: 7 cm
 tools:
-  - item: 🥛 Clear rigid cup
-    detail: plastic, smooth rim up to 8 cm
-  - item: 📏 Ruler, cloth and sink
-  - item: 🧑 Drill, 3 mm bit, clamp, goggles
-    detail: adult only
+  - item: 🥛 Clear plastic cup
+    detail: flat rim up to 8 cm
+  - item: 🧵 Dry cloth, ✂️ scissors and a sink
+  - item: 🛠️ 3 mm drill bit for an adult and ✏️ pencil
+    detail: drill, clamp, goggles
 steps:
-  - 🧑 An adult makes and covers the hole. Fill to the rim.
-  - Cover with the card. 🧑 The adult holds it on and flips the cup over the sink.
-  - After 2 s, signal for release. The adult keeps the hole covered. Count to 5 s.
-  - Refill each time. 🧑 The adult opens the hole only at the second release. Note times (5+ if the card stays).
-rows: [Hole, My guess, Time held (s)]
-variants: [Covered, Open, Covered again]
-reason: Outside air pushes the card up. Air enters through the hole. Then water pushes the card off. A pressure difference also holds a suction cup.
-help: Use plastic. An adult clamps and drills the cup with goggles, away from you. Hold it over the sink. Stop if it leaks before release.
+  - 🧑 An adult prepares the card and drilled cup. Dry the base. Tape over the hole, leaving a tab.
+  - Stand the cup in the sink. Pour in water right to the rim. Press the card on with your palm.
+  - Write your guesses. Hold the card on and turn the cup over the sink. ⏳ Let go after 2 s. Count to five.
+  - Peel off the tape and count again. ✅ Write the times. Still holding? Write 5+. Repeat with new tape.
+rows: [Hole, My guess (s), Time held (s)]
+variants: [Taped, Open, Taped again]
+reason: Air pushes the card up, so it stays. Through the hole air also pushes down, so water knocks the card off. Were you right? Lift water in a straw, finger on top. When does it run out?
+help: Prepare the hole and card beforehand, out of the child’s reach. Never drill glass. Stay by the sink and wipe up water.
 challenges:
-  - Call out when the card drops.
-  - What time repeats with the hole covered?
-  - Guess how often it lasts 5 s. Refill and test both states.
+  child: Tape the hole. How many seconds does a postcard last?
+  teen: Tape the hole and pour in only half a cup. Guess the time and check it.
+easier: A younger helper counts aloud to five and then calls “peel!”.
+next: A suction cup needs no glue. Where would you peel it?
 how: 🛠️ Set up the cup and card
 why: 💡 Understand air pressure
 test: 🧪 Call the splash
-improve: 🚀 Try more
+improve: 🚀 Improve the test
 gap: Hole in the base
 construction:
   - [
-      Prepare the hole,
-      "🧑 The adult drills a 3 mm hole in the middle of the base and smooths the edge. Pour a little water into the cup over the sink. Does it run through the hole?",
+      Prepare the cup and card,
+      "🧑 The adult puts on goggles, clamps the cup and drills a 3 mm hole in the middle of the base. They cut a flat square with 10 cm sides from a plastic lid and round its corners. Pour a little water into the cup over the sink. Does it run through the hole?",
     ]
   - [
-      Fill the cup,
-      "🧑 The adult covers the hole with their index finger and grips the cup with their other fingers. Pour water to the rim. Lay the card flat over the whole rim.",
+      Tape over the hole,
+      "Dry the base. Cut a strip of tape 7 cm long. Fold 1 cm at the end onto itself, sticky side in. That is the tab. Stick the tape over the hole and smooth it down. Let the tab stick out past the edge of the base. Does it hold?",
     ]
   - [
-      Turn the cup over,
-      "🧑 The adult presses the card against the rim with their other hand. They turn the cup over the sink. Stop if water is already leaking. Check that the card lies flat on the smooth rim. Fill to the rim again for a new run.",
+      Fill and cover the cup,
+      "Stand the cup in the sink with the hole at the bottom. Pour in water right to the rim. Lay the card flat on top. Does it stick out on every side?",
     ]
   - [
-      Release the card,
-      "🧑 The adult takes their hand off the card. What do you see within five seconds? On the second run, the adult also lifts the finger from the hole at the same moment. Empty the cup in the sink afterwards.",
+      Press and turn,
+      "Hold the cup with one hand. Press the card with the palm of your other hand and do not let go. Turn both upside down, low over the sink. Is water running out? Turn the cup back and look at the fixes.",
+    ]
+  - [
+      Let go of the card,
+      "Hold the card from below for 2 s more. Then slowly take your hand away. Keep the cup level. ⏳ Count aloud to five. What does the card do?",
+    ]
+  - [
+      Peel off the tape,
+      "Hold the cup with one hand. With the other, pull the tab up until the hole is clear. Count again at once, up to five at most. Pour out the rest of the water. Dry the base, stick on a new strip and try once more.",
+    ]
+checks:
+  - [
+      "Water runs out around the card",
+      "The card is bent. Take a flat one, pour water right to the rim and press the card with your whole palm.",
+    ]
+  - [
+      "Water drips from the hole",
+      "The base was wet. Pour out the water, dry the base and tape the hole with a new strip.",
     ]

@@ -1,8 +1,10 @@
 # Centimetres. Each row is a path of stamp centres within one lane.
 lane_length: 24
-lane_width: 7
-lane_thickness: 0.6
-depth: 0.22
+lane_width: 6
+lane_thickness: 0.5
+folded_sheet: [29.7, 10.5]
+depth: 0.2
 stamp_diameters: [1, 1.6]
 walk_spacing: 3
-bound_spacing: 11
+group_length: 3.5
+bound_spacing: 10.5

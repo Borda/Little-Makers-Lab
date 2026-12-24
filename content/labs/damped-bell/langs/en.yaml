@@ -1,8 +1,8 @@
 title: Bell with a damper
-question: 🔮 Predict – Will the lid still ring with a finger on the rim?
+question: 🔮 Predict – How far can you count until the lid is quiet? And if you touch it?
 materials:
   - item: 🍲 1 metal lid with a loop handle
-    detail: 20 cm, string fits through the handle
+    detail: 20 cm, string fits through the handle
   - item: 🧶 1 piece of strong string
     detail: 20 cm
 tools:
@@ -10,20 +10,43 @@ tools:
   - item: 📏 1 ruler
     alternative: tape measure
 steps:
-  - 🧑 Thread the string through the handle. An adult lifts both ends for a 2 cm gap.
-  - Choose a signal to start a game. Tap the right rim lightly with the pencil’s blunt end. Pull back. Still ringing?
-  - ⏳ Wait for silence. Rest a finger on the left rim. Tap just as gently in the same spot.
-  - ✅ Record yes or no for each tap. Lift your finger. Stay here for two more pairs.
-rows: [Pair, Free, Finger on rim]
+  - Thread the string through the handle. 🧑 An adult lifts and holds both ends. Measure a 2 cm gap.
+  - Keep ears away. Tap the rim lightly with the pencil’s blunt end. Pull back at once. Count steadily while it rings. Write the number.
+  - ⏳ Wait for silence. Keep a finger on the opposite rim. Tap just as gently in the same spot. Count and write again.
+  - ✅ Repeat both tests twice more. Where are your numbers smaller?
+rows: [Pair, Free, With finger]
 variants: [First, Second, Third]
-reason: Did you guess right? Tapping makes the metal vibrate. Your finger takes away some movement on every swing, so the note dies fast. Drummers quiet a cymbal this way.
+reason: A tap shakes the metal and the metal shakes the air. A finger slows the rim and takes its movement, so the note stops sooner. Did you guess right? Hush a bicycle bell with a finger.
 help: Indoors, hold a light, cool, smooth-edged lid away from ears. Stop if it slips or sounds loud. Put the string away.
 challenges:
-  - Copy the longer ring with your voice.
-  - How often did it keep ringing off your finger?
-  - What if you touch the rim after the same tap? Test your guess.
+  child: Choose another damper, such as your sleeve. How far can you count now?
+  teen: Tap, then touch the rim when you say “two”. Guess what you will hear.
+easier: A younger helper calls “Now!” and raises a hand when the note is gone.
+next: Here a finger did it. What can a sponge under a box do?
 how: 🛠️ Build a bell
 why: 💡 Understand damping
-test: 🧪 Test the ringing
+test: 🧪 Count how long it rings
 improve: 🚀 Improve the test
 gap: Rim above table
+construction:
+  - [
+      Pull the string through,
+      "Lay the lid on the table with its handle up. Push the string under the handle. Pull until both ends are the same length.",
+    ]
+  - [
+      Lift the lid,
+      "🧑 An adult grips both ends in one hand and lifts them. The other hand stays out from under the lid. Stand the ruler on the table and measure 2 cm up to the rim. Does the lid hang level?",
+    ]
+  - [
+      Tap and listen,
+      "🧑 An adult keeps holding the string. You hold the pencil in the middle, blunt end towards the rim. First tap without a finger. Then rest a fingertip on the opposite rim, just lightly, and tap again. Start counting at the tap. Stop when you cannot hear the note.",
+    ]
+checks:
+  - [
+      The rim rests on the table,
+      "🧑 An adult lifts the lid higher and slides the string to the middle of the handle. Measure 2 cm again.",
+    ]
+  - [
+      You hear only a short click,
+      "The pencil stayed on the rim and dampens it. Pull it away right after the tap. Still nothing? Try another lid.",
+    ]

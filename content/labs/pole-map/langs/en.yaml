@@ -1,29 +1,30 @@
 title: Compass pole map
-question: 🔮 Predict – Where will the red tip point?
+question: 🔮 Predict – Where will the red tip of the needle point beside a magnet?
 materials:
   - item: 📄 1 sheet of paper
-    detail: A5 landscape
+    detail: A5 or larger, landscape
 tools:
   - item: 🧲 1 large weak bar magnet
-    detail: enclosed case, N and S ends
-  - item: ⬜ 1 borrowed compass
-    detail: about 4 cm, red north tip
-  - item: 📏 Ruler and ✏️ pencil
+    detail: cased, N and S
+  - item: 🧭 1 borrowed compass
+    detail: about 4 cm, red N
+  - item: 📏 1 ruler and ✏️ 1 pencil
 steps:
-  - "Trace the magnet. Label N and S. Mark one point 3 cm out from S, the middle of the long side and N, in order 1–3."
-  - "Pick a point and guess. 🧑 An adult checks the case. Reset the magnet, N at N."
-  - "Centre the compass on point 1. Let it settle. Draw the red tip’s direction."
-  - ✅ Repeat at 2 and 3 with the magnet still. No tools? Use the example needles.
-rows: [Point, My prediction, Needle direction]
+  - Trace the magnet in the middle of the paper. Write N and S in the outline. Put the magnet back, N on N.
+  - Measure 3 cm from the S end, nearer long side and N end. Draw crosses 1, 2 and 3 there, wider than the compass. Draw guess arrows in the table.
+  - Put the middle of the compass on cross 1. ⏳ Once the needle stops, mark a dot at its red tip.
+  - Take the compass away. Draw an arrow from the middle of the cross to the dot, also in the table. ✅ Repeat on 2 and 3. Leave the magnet still.
+rows: [Cross, My guess, Needle direction]
 variants: ["1", "2", "3"]
-reason: The needle is a small magnet. The big magnet turns it, so its red tip shows the field direction there. Earth turns it the same way, so it points north.
-help: Work indoors away from steel. Supervise. Only a large weak magnet in a case. Stop if it cracks or a part loosens.
+reason: The needle is a small magnet with an N pole at its red tip. The big magnet’s N pushes it away and its S pulls it, so it turned. Was your guess right? Earth turns it too, so it points north.
+help: Supervise. Away from steel. Check the case and that the magnet turns the needle. Cracked? Put away. Swallowed? See a doctor at once.
+easier: Skip the table. Point to show your guess and try only cross 2.
+next: The magnet turned the needle. Can current in a wire do it too?
 challenges:
-  - "Show your guess, then the arrow."
-  - "Which arrows agree?"
-  - "Predict a half turn. Recheck."
+  child: Add cross 4, 3 cm from the other long side. Which arrow is its arrow like?
+  teen: Give the magnet a half turn, N on S. Guess the new arrows and check every cross.
 how: 🛠️ Prepare the map
-why: 💡 Understand the field
+why: 💡 Understand the needle
 test: 🧪 Map three places
 improve: 🚀 Improve the map
-gap: From edge to compass centre
+gap: From magnet to middle of cross

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: glow-in-dark
 views:
-  preview: { position: [5, -17, 25], target: [0, 0, 5], scale: 31, size: [1440, 880] }
-  lab: { position: [5, -17, 25], target: [0, 0, 5], scale: 31, size: [1440, 760] }
-minutes: 15
+  preview: { position: [3, -18, 40], target: [0, 0.2, 3], scale: 39, size: [1440, 880] }
+  lab: { position: [3, -18, 40], target: [0, 0.2, 3], scale: 45, size: [1440, 760] }
+minutes: 25
 age: 7–12
+next: colour-filters
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 60 s
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

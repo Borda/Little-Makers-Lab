@@ -1,11 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <path d="M50 65h12v123H50ZM337 65h12v123h-12Z" fill="#DEB785" stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M62 113h30v8H70v22h-8ZM337 113h-30v8h22v22h8Z" fill="#F3CA70" stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M24 53h351v12H24Z" fill="#F0F6FA" stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M42 48h26v12H42ZM329 48h26v12h-26Z" fill="#F3CA70" stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M200 53v12" fill="none" stroke="#B04E23" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M200 23v23l-7-8m7 8 7-8" fill="none" stroke="#2074B8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M283 66v46m-6 0h12m-12 -46h12" fill="none" stroke="#153449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="230" y="98" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">2 cm</text>
-  <text x="195" y="184" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">10 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fold a support into a bench</title>
+  <rect x="6" y="62" width="144" height="84" rx="1" fill="#6CC58D" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M6.0 98.0L15.0 98.0M21.0 98.0L30.0 98.0M36.0 98.0L45.0 98.0M51.0 98.0L60.0 98.0M66.0 98.0L75.0 98.0M81.0 98.0L90.0 98.0M96.0 98.0L105.0 98.0M111.0 98.0L120.0 98.0M126.0 98.0L135.0 98.0M141.0 98.0L150.0 98.0" fill="none" stroke="#1F6B45" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M6.0 110.0L15.0 110.0M21.0 110.0L30.0 110.0M36.0 110.0L45.0 110.0M51.0 110.0L60.0 110.0M66.0 110.0L75.0 110.0M81.0 110.0L90.0 110.0M96.0 110.0L105.0 110.0M111.0 110.0L120.0 110.0M126.0 110.0L135.0 110.0M141.0 110.0L150.0 110.0" fill="none" stroke="#1F6B45" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M164 104L204 104M194.9 97.79L204 104L194.9 110.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M238.0 170.0L238.0 119.0L255.0 119.0L255.0 170.0Z" fill="#2B7A4E"/>
+  <path d="M255.0 170.0L328.4 118.6L328.4 67.6L255.0 119.0Z" fill="#46A46B" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M238.0 119.0L255.0 119.0L328.4 67.6L311.4 67.6Z" fill="#93DAAC" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M238.0 170.0L238.0 119.0L255.0 119.0L255.0 170.0L250.4 170.0L250.4 123.6L242.6 123.6L242.6 170.0Z" fill="#6CC58D" stroke="#1F6B45" stroke-width="1.5"/>
+  <g data-role="dimension">
+    <path d="M228 170L228 119M222 170L234 170M222 119L234 119" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="220" y="154" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">3 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M238 186L255 186M238 180L238 192M255 180L255 192" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="246" y="214" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">1 cm</text>
+  </g>
 </svg>

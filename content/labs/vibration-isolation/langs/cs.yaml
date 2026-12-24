@@ -1,48 +1,47 @@
 title: Jak ztišit vibrace
-question: 🔮 Odhadni – Kdy ucítíš ve stole slabší chvění?
+question: 🔮 Odhadni – Co ucítí tvůj prst na stole, když krabička stojí na houbičce?
 materials:
   - item: 🗃️ 1 prázdná papírová krabička s víčkem
-    detail: 8 × 5 cm
+    detail: asi 8 × 5 cm
   - item: 🧽 1 čistá suchá houbička
-    detail: větší než dno
+    detail: asi 10 × 7 cm
     alternative: měkký molitan
 tools:
   - item: 🪑 1 pevný dřevěný stůl
   - item: 📏 1 pravítko
-    alternative: metr
   - item: ✏️ 1 tužka
 steps:
-  - Vyber jméno pro tajný signál. Krabičku zavři a postav na stůl. Doprostřed víčka nakresli křížek.
-  - 📏 Prst polož na stůl 3 cm od kratší strany. Druhou rukou zlehka ťukni do křížku.
-  - 🧑 Prst nech na místě. Dospělý podloží krabičku houbičkou. Ťukni stejně jemně.
-  - ✅ Zapiš, co cítíš (0 nic, 1 slabě, 2 silně). Zkus ještě dvě dvojice na stejném místě. Ve druhé dvojici začni s houbičkou.
+  - Zavři krabičku a postav ji na stůl. ✏️ Doprostřed víčka nakresli křížek.
+  - 📏 Polož prst na stůl 3 cm od kratší strany. Druhou rukou jemně ťukni do křížku. Zapiš signál – 0 žádný, 1 slabý, 2 silný.
+  - Prst nech ležet. Volnou rukou podlož krabičku houbičkou. Ťukni stejně jemně a zapiš číslo.
+  - ✅ Zkus ještě dvě dvojice. Druhou začni s houbičkou. Kolikrát byl signál s houbičkou slabší?
 rows: [Dvojice, Bez houbičky, S houbičkou]
 variants: [První, Druhá, Třetí]
-reason: Vyšel tvůj tip? Ťuknutí rozchvěje krabičku a chvění běží do stolu. Houbička se stlačuje a spotřebuje část chvění, takže stolem může proběhnout méně. Proto stojí stroje na izolátorech chvění.
-help: Doma vraťte krabičku na stejné místo. Houbička se nesmí dotýkat prstu. Při klouzání či hluku skončete.
+reason: Vyšel ti tip? Ťuknutí rozchvěje krabičku a chvění běží stolem k prstu. Houbička se stlačuje a spotřebuje část chvění, takže do stolu ho může přijít méně. Polož na houbičku vibrující telefon. Co se změní?
+help: Zkoušejte doma u pevného stolu. Když krabička klouže nebo ťukání sílí, pokus zastavte.
 challenges:
-  - Prstem ohlas sílu tajného signálu.
-  - Kdy byl s houbičkou slabší? Sečti dvojice.
-  - Tipni sílu v 6 cm. Zkus oba stejně lehké ťuky.
+  child: Podlož krabičku složenou ponožkou. Co tlumí víc?
+  teen: Tipni sílu signálu 6 cm od krabičky. Pak ťukni stejně jemně bez houbičky a s ní.
+easier: Zavři oči a prst nech na stole. Kamarád ťuká. Ucítíš ťuk? Zvedni druhou ruku.
+next: Co udělá ručník s tikáním budíku?
 how: 🛠️ Postav krabičku na stůl
 why: 💡 Pochop přenos chvění
 test: 🧪 Vyzkoušej dotykem
 improve: 🚀 Vylepši pokus
-gap: Prst od krabičky
+gap: Délka houbičky
 construction:
   - [
-      "Zavři krabičku",
-      "Na pevný dřevěný stůl postav prázdnou krabičku. Nasaď víčko tak, aby jeho okraje překryly všechny čtyři stěny. Sedí rovně?",
-    ]
-  - [
-      "Kam ťukat?",
-      "Otoč krabičku delší stranou k sobě. Víčko měří asi 8 × 5 cm. Najdi jeho střed a nakresli tam tužkou malý křížek. Do něj budeš pokaždé ťukat.",
+      "Kam budeš ťukat?",
+      "Nasaď víčko, aby sedělo rovně. Polož krabičku na stůl delší stranou k sobě. Najdi střed víčka a nakresli tam tužkou křížek. Do něj ťukej pokaždé.",
     ]
   - [
       "Místo pro prst",
-      "Od středu kratší strany odměř po stole 3 cm doleva. Polož tam špičku prstu a dej pravítko stranou. Zkus první jemné ťuknutí bez houbičky.",
+      "Přilož pravítko nulou ke kratší straně. Polož špičku levého prstu na stůl k 3 cm. Pravítko odlož. Pravou rukou jednou jemně ťukni do křížku. Necítíš nic? Ťukni o trochu silněji a tuhle sílu si pamatuj. Když zase nic, zapiš 0.",
     ]
   - [
-      "Podlož krabičku",
-      "🧑 Prst nech na místě. Dospělý vrátí krabičku na stejné místo na suchou houbičku. Houbička přesahuje dno na všech stranách. Zůstala mezi ní a prstem mezera?",
+      "Houbička pod krabičku",
+      "Levý prst nech ležet. Pravou rukou odlož krabičku a na její místo dej houbičku. Mezi prstem a houbičkou nech asi 2 cm. Krabičku postav doprostřed houbičky. Čouhá houbička na všech stranách? Ťukni. Klouže krabička? Skonči.",
     ]
+checks:
+  - ["Krabička visí přes okraj", "Posuň ji doprostřed houbičky. Stojí rovně? Ťukni znovu."]
+  - ["Prst se dotýká houbičky", "Nech ho na místě a houbičku odsuň o 2 cm. Pak ťukni znovu."]

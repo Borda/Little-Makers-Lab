@@ -1,20 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-
-<path d="M45 163H220V198H45Z" fill="#d39a61" stroke="#744822" stroke-width="3"/>
-<path d="M124 161V89A72 72 0 0 1 196 161Z" fill="#c4e7ef" stroke="#39708c" stroke-width="3"/>
-<path d="M124 161H196M124 161L190 133M124 161L172 108M124 161L150 94" stroke="#39708c" stroke-width="2"/>
-<path d="M124 161L218 107" stroke="#8a562b" stroke-width="6"/>
-<circle cx="124" cy="161" r="5" fill="#eaba4a"/>
-<text x="202" y="156" font-family="sans-serif" font-size="16" fill="#243a47">0°</text>
-<path d="M251 66H309V87H251Z" fill="#c2e6ef" stroke="#39708c" stroke-width="2"/>
-<path d="M309 77H371m0 -9v18" stroke="#39708c" stroke-width="4"/>
-<path d="M277 96H371V129H277Z" fill="#edce78" stroke="#a87528" stroke-width="2"/>
-<path d="M311 96v11m20 -11v11m20 -11v11m20 -11v11" stroke="#a87528" stroke-width="2"/>
-<text x="371" y="123" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">0</text>
-<text x="350" y="123" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">1</text>
-<text x="330" y="123" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">2</text>
-<text x="310" y="123" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">3</text>
-<text x="278" y="54" text-anchor="middle" fill="#243a47" font-family="sans-serif" font-size="17" font-weight="bold">A</text>
-<path d="M370 52h-32m8 -6l-8 6l8 6" fill="none" stroke="#39708c" stroke-width="3"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Push the tube 6 mm onto the tip of B under water</title>
+  <path d="M14.4 125.2H141.6L124.2 178.0H31.8Z" fill="#A9D8F4"/>
+  <path d="M14.4 125.2H141.6" fill="none" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M10.0 112.0L31.8 178.0H124.2L146.0 112.0" fill="none" stroke="#0B5A55" stroke-width="4"/>
+  <g transform="translate(52 28) rotate(90)">
+    <rect x="-2.7" y="-106.301" width="5.4" height="57.6" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.53"/>
+    <path d="M-7.6 -68.0V-8.5H-1.9V0H1.9V-8.5H7.6V-68.0Z" fill="#F4F8FA"/>
+    <rect x="-7.65" y="-46.9007" width="15.3" height="38.3507" rx="0" fill="#5FB4EE"/>
+    <rect x="3.825" y="-46.9007" width="3.825" height="38.3507" rx="0" fill="#3F8FD0"/>
+    <rect x="-1.89" y="-9" width="3.78" height="9" rx="0" fill="#5FB4EE"/>
+    <rect x="-2.7" y="-67.95" width="5.4" height="18.5293" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.071"/>
+    <rect x="-7.65" y="-49.6007" width="15.3" height="3" rx="0" fill="#153449"/>
+    <path d="M-7.6 -68.0V-8.5H-1.9V0H1.9V-8.5H7.6V-68.0" fill="none" stroke="#4A6273" stroke-width="1.53"/>
+    <path d="M-7.6 -16.3h3.8M-7.6 -21.4h3.8M-7.6 -26.5h3.8M-7.6 -31.6h3.8M-7.6 -36.7h6.8M-7.6 -41.8h3.8M-7.6 -46.9h3.8M-7.6 -52.0h3.8M-7.6 -57.1h3.8M-7.6 -62.2h6.8" fill="none" stroke="#153449" stroke-width="0.9"/>
+    <rect x="-11.25" y="-67.95" width="22.5" height="3" rx="1" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.53"/>
+    <rect x="-8.28" y="-108.101" width="16.56" height="3.4" rx="1" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.53"/>
+  </g>
+  <path d="M57 28H42Q26 28 26 46Q26 150 46 150H66" fill="none" stroke="#4A6273" stroke-width="7.848" stroke-linecap="butt"/>
+  <path d="M57 28H42Q26 28 26 46Q26 150 46 150H66" fill="none" stroke="#F4F8FA" stroke-width="5.4" stroke-linecap="butt"/>
+  <path d="M57 28H42Q26 28 26 46Q26 150 46 150H66" fill="none" stroke="#5FB4EE" stroke-width="3.78" stroke-linecap="butt"/>
+  <g transform="translate(78 150) rotate(72)">
+    <rect x="-2.7" y="-70.65" width="5.4" height="57.6" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.53"/>
+    <path d="M-7.6 -68.0V-8.5H-1.9V0H1.9V-8.5H7.6V-68.0Z" fill="#F4F8FA"/>
+    <rect x="-1.89" y="-9" width="3.78" height="9" rx="0" fill="#5FB4EE"/>
+    <rect x="-2.7" y="-67.95" width="5.4" height="54.18" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.071"/>
+    <rect x="-7.65" y="-13.95" width="15.3" height="3" rx="0" fill="#153449"/>
+    <path d="M-7.6 -68.0V-8.5H-1.9V0H1.9V-8.5H7.6V-68.0" fill="none" stroke="#4A6273" stroke-width="1.53"/>
+    <path d="M-7.6 -16.3h3.8M-7.6 -21.4h3.8M-7.6 -26.5h3.8M-7.6 -31.6h3.8M-7.6 -36.7h6.8M-7.6 -41.8h3.8M-7.6 -46.9h3.8M-7.6 -52.0h3.8M-7.6 -57.1h3.8M-7.6 -62.2h6.8" fill="none" stroke="#153449" stroke-width="0.9"/>
+    <rect x="-11.25" y="-67.95" width="22.5" height="3" rx="1" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.53"/>
+    <rect x="-8.28" y="-72.45" width="16.56" height="3.4" rx="1" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.53"/>
+  </g>
+  <text x="84" y="66" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">A</text>
+  <text x="112" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">B</text>
+  <circle cx="73" cy="150" r="15" fill="none" stroke="#FFFFFF" stroke-width="8"/>
+  <circle cx="73" cy="150" r="15" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <path d="M84 139L246 34M84 161L246 184" fill="none" stroke="#1C62A4" stroke-width="2"/>
+  <rect x="246" y="26" width="146" height="166" rx="10" fill="#EFF6F9"/>
+  <rect x="252" y="92" width="92" height="52" rx="0" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.6"/>
+  <rect x="252" y="101" width="92" height="34" rx="0" fill="#5FB4EE"/>
+  <rect x="300" y="101" width="62" height="34" rx="0" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.6"/>
+  <rect x="300" y="109" width="62" height="18" rx="0" fill="#5FB4EE"/>
+  <path d="M362 101V68H391M362 135V168H391" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M252 86q-5 8 0 16t0 16t0 16t0 16" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M300 82L344 82M300 76L300 88M344 76L344 88" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="312" y="68" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">6 mm</text>
+  </g>
+  <path d="M384 182L340 182M349.1 188.2L340 182L349.1 175.8" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

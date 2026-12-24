@@ -1,21 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-<g transform="translate(63 163) ">
-<path d="M0 0h62v-40H0Z" fill="#e7b577" stroke="#19384d" stroke-width="3" />
-<path d="M62 0l23 -14v-40l-23 14Z" fill="#aa6a3a" stroke="#19384d" stroke-width="3" />
-<path d="M0 -40l23 -14h62l-23 14Z" fill="#ffe0a6" stroke="#19384d" stroke-width="3" />
-<path d="M0 -10h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -20h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -30h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-</g>
-<g transform="translate(247 163) ">
-<path d="M0 0h62v-40H0Z" fill="#e7b577" stroke="#19384d" stroke-width="3" />
-<path d="M62 0l23 -14v-40l-23 14Z" fill="#aa6a3a" stroke="#19384d" stroke-width="3" />
-<path d="M0 -40l23 -14h62l-23 14Z" fill="#ffe0a6" stroke="#19384d" stroke-width="3" />
-<path d="M0 -10h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -20h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -30h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-</g>
-<path d="M43 123H350" fill="none" stroke="#1173ba" stroke-width="3" stroke-dasharray="7 6"/>
-<text x="194" y="74" text-anchor="middle" font-family="Noto Sans" font-weight="bold" font-size="26" fill="#19384d">1.5 cm</text>
-<path d="M182 123h18m-9 0v40m-9 0h18" fill="none" stroke="#1173ba" stroke-width="3" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fold two card rests 15 mm high</title>
+  <rect x="82" y="56" width="114" height="95" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M110.5 56.0L110.5 64.4M110.5 70.4L110.5 78.9M110.5 84.9L110.5 93.3M110.5 99.3L110.5 107.7M110.5 113.7L110.5 122.1M110.5 128.1L110.5 136.6M110.5 142.6L110.5 151.0M167.5 56.0L167.5 64.4M167.5 70.4L167.5 78.9M167.5 84.9L167.5 93.3M167.5 99.3L167.5 107.7M167.5 113.7L167.5 122.1M167.5 128.1L167.5 136.6M167.5 142.6L167.5 151.0" fill="none" stroke="#8F4A26" stroke-width="2.4" stroke-linecap="butt"/>
+  <g data-role="dimension">
+    <path d="M82 44L110.5 44M82 38L82 50M110.5 38L110.5 50" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="84" y="32" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">15 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M167.5 44L196 44M167.5 38L167.5 50M196 38L196 50" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="194" y="32" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">15 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M82 165L196 165M82 159L82 171M196 159L196 171" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="139" y="193" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">6 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M68 56L68 151M74 56L62 56M74 151L62 151" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="60" y="112" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 cm</text>
+  </g>
+  <path d="M208 104L236 104M226.9 97.79L236 104L226.9 110.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M361.0 149.6L317.0 114.4L317.0 81.4L361.0 116.6Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M295.0 149.6L251.0 114.4L251.0 81.4L295.0 116.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M295.0 116.6L361.0 116.6L317.0 81.4L251.0 81.4Z" fill="#F3D3A4" stroke="#8F4A26" stroke-width="2.4"/>
+  <g data-role="dimension">
+    <path d="M376 117.5L376 150.5M382 117.5L370 117.5M382 150.5L370 150.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="356" y="182" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">15 mm</text>
+  </g>
+  <text data-role="count" x="310" y="52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">2×</text>
 </svg>

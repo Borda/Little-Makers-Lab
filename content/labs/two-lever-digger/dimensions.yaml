@@ -1,8 +1,17 @@
 # Lengths in centimetres and angles in degrees.
 base: [14, 11, 9]
-boom: 16
-boom_angles: [-25, -11, 3]
-bucket: [5, 5, 1.5]
-bucket_angles: [-20, 0, 25]
-lever_lengths: [6, 5]
-side_mark: 6
+# From the front edge of the box and up from the table.
+hinge: [1, 8]
+arm: 15
+strip: 1.2
+# Lever A from its hole to the tip, lever B from the bucket floor to the tip.
+levers: [6, 6]
+bucket: [5, 5, 2.5]
+# The pin sits this far from the back wall and from the floor.
+pin_inset: 0.6
+lever_b_width: 2
+# Lever A lifts the arm from the table until it is level.
+arm_level: 0
+bucket_angles: [-24, 28]
+target: 5
+target_gap: 2

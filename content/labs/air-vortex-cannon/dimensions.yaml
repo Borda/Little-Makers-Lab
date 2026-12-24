@@ -4,8 +4,9 @@ height: 14
 wall: 0.18
 opening: 6
 strip_width: 2
-strip_length: 9
+strip_length: 10
+strip_overlap: 1
 support_height: 13
-support_gap: 20
+overhang: 10
 ruler_length: 30
 gaps: [10, 20, 30]

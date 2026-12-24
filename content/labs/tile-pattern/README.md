@@ -1,6 +1,6 @@
 # 🟧 Tile pattern
 
-Which gap takes the dot? A child finds the shortest repeating group in a row of paper tiles and uses it to predict three missing marks. Allow about 20 minutes for ages 4–12 with an adult. Timing and age suitability are estimates.
+Which gap takes the dot? A child finds the shortest repeating group in a row of paper tiles and uses it to predict three missing marks. Allow about 20 minutes for ages 7–12 with an adult. Timing and age suitability are estimates.
 
 ## 🧪 Family trial
 
@@ -31,6 +31,7 @@ Estimated additional cost is CZK 0 with coloured paper offcuts and a borrowed ru
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Mosaic without gaps*. Set the suggested age to 7–12 instead of 4–12. Redraw the illustrations in the shared style. Revise the steps.
 - **v2.1** — Pair tile markings with sounds to play the pattern.
 - **v2.0** — Add family play and discovery tasks to *Tile pattern* and revise the trial instructions.
 - **v1.2** — Show the adult cutting the tiles and the child marking and counting both sets.

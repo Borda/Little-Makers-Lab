@@ -1,26 +1,29 @@
 title: Klíč ke kamínkům
-question: 🔮 Odhadni – Změní lupa, do které skupiny kamínek zařadíš?
+question: 🔮 Odhadni – Kolik ze 6 kamínků změní pod lupou skupinu?
 materials:
-  - item: 📄 6 kartiček a ✏️ tužka
+  - item: 📄 6 kartiček
+    detail: 7 × 11 cm
+  - item: ✏️ Tužka a ✂️ nůžky
 tools:
-  - item: 🟤 6 čistých různých oblázků
+  - item: 🪨 6 čistých různých oblázků
     detail: asi 4 cm
   - item: 🔍 Lupa a 🪔 lampička
 steps:
-  - Na stole připrav dvě řady kartiček A, B a C. Tipni, kde bude nejvíc kamínků. Vyber kámen do muzea.
-  - Třiď do první řady bez lupy. Vidíš pruhy? Dej kámen na A. Jinak vidíš jednotlivá zrna? Na B. Ostatní dej na C.
-  - ✅ Zapiš počty. S lupou třiď do druhé řady podle stejného klíče. Světlo neměň.
-  - Při přesunu sleduj, který kámen změnil skupinu. Zapiš nové počty.
+  - Vystřihni kartičky. Napiš A, B, C na dvě řady. Rozsviť lampičku. Lupu nedávej na slunce.
+  - Vidíš na kameni bez lupy pruhy? Dej ho nahoře k A. Jen zrna? K B. Nic? Ke C. Roztřiď všech 6.
+  - Zapiš počty. Tipni, kolik kamínků změní pod lupou skupinu. Číslo napiš vedle tabulky.
+  - ✅ Zvedej lupu nad kamenem, dokud ho neuvidíš ostře. Podle klíče dej dolů všech 6, stejnou stranou nahoru. Změnu písmene označ čárkou u tipu. Zapiš počty.
 rows: [Skupina, Bez lupy, S lupou]
 variants: [A · Pruhy, B · Zrna, C · Ostatní]
-reason: Lupa zvětší drobné části, takže uvidíš pruhy a zrna, které očima splývají. Jeden znak na určení horniny nestačí.
-help: Dejte dětem čisté oblé kameny, některé s pruhy či zrny. Ostré kusy odložte. Kameny držte mimo dosah batolat.
+reason: Lupa zvětší zrna a pruhy, takže rozlišíš i ty, které splývaly. Kámen pak může změnit skupinu. Vyšel ti tip? Stejně přečteš drobná písmenka na obalu. Horninu z jednoho znaku neurčíš.
+help: Vyberte suché kameny bez ostrých hran, s pruhy i s málo viditelnými zrny. Kameny držte mimo dosah batolat, lupu mimo slunce.
 challenges:
-  - Ukaž jeho pruhy či zrna.
-  - O kolik se změnil počet na kartičce B?
-  - Tipni skupinu po otočení. Ověř se stejnou lupou i světlem.
+  child: O kolik se liší počty u kartičky B bez lupy a s lupou?
+  teen: Otoč všech 6 kamínků. Tipni, kolik jich změní skupinu. Ověř to stejnou lupou i světlem.
+easier: Vyber kámen do muzea. Ukaž na něm prstem pruhy nebo zrna.
+next: Kamínky vypadají různě. Který je nejtvrdší?
 how: 🛠️ Připrav kartičky
-why: 💡 Pochop stavbu hornin
+why: 💡 Pochop, co ukázala lupa
 test: 🧪 Porovnej počty
 improve: 🚀 Vylepši pozorování
 gap: Skupiny

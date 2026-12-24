@@ -1,30 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="250" viewBox="0 0 490 250">
-  <title>Foam cabin boat with a swivelling rudder in a shallow plastic basin</title>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <rect data-map="hide" x="2" y="2" width="486" height="246" rx="24" fill="#EEE5D8"/>
-    <path data-map="hide" d="M37 3l34 68M141 3l21 74M258 3l7 72M374 3l-8 70M2 32l486 12" fill="none" stroke="#D3C5B3" stroke-width="2"/>
-    <path data-map="hide" d="M25 92Q28 63 58 57l372-15q46 0 51 35l7 132q1 23-26 30L45 244q-35-1-36-26z" fill="#5D9489"/>
-    <path data-map="hide" d="M38 99Q40 77 63 72l365-15q33-1 35 24l7 126q1 13-16 16l-405 7q-20 1-21-17z" fill="#C5E7E0"/>
-    <path data-map="hide" d="M46 109q1-19 20-23l360-16q20-1 21 18l7 116q0 8-11 9l-384 7q-17 1-17-10z" fill="#9ED7DF"/>
-    <path data-map="hide" d="M45 73Q62 61 85 61l40-2m287-8 22-1q19 0 29 10" fill="none" stroke="#90BFB5" stroke-width="2.5"/>
-    <path d="M65 190q38-16 95-17l227-25q25-1 32 12t-40 23l-221 34q-56 5-93-11z" fill="#A4DBE1"/>
-    <path d="M75 186q36-16 76-15l252-35q26-3 32 7t-23 23l-245 38q-47 8-92-4z" fill="#79BBC9"/>
-    <g stroke="#223743" stroke-width="2.8">
-      <path d="M113 144l222-43 50 14 29 31-37 34-221 29-43-39z" fill="#A55B24"/>
-      <path d="M156 180l221-30 37-30v26l-37 34-221 29z" fill="#D88B31"/>
-      <path d="M113 144l43 36v29l-43-39z" fill="#B56B27"/>
-      <path d="M113 144l222-43 50 6 29 13-37 30-221 30z" fill="#FFC85B"/>
-      <path d="M227 92l48-10 37 25-46 12z" fill="#FDF2CD"/>
-      <path d="M227 92l39 27v33l-39-22z" fill="#D9C197"/>
-      <path d="M266 119l46-12v33l-46 12z" fill="#F0DBAA"/>
-    </g>
-    <path d="M271 129l14-4v12l-14 3zm19-5l14-4v12l-14 4zm-58-20l24 16v12l-24-14z" fill="#28495A"/>
-    <path d="M246 93l25 16m-17-18l26 16m-17-18l26 16" stroke="#28495A" stroke-width="3"/>
-    <path d="M128 145l196-38m-162 78l206-28" stroke="#FFE195" stroke-width="2.5"/>
-    <path d="M132 167l5 4" stroke="#223743" stroke-width="4"/>
-    <path d="M147 148v-12m0 53v12" fill="none" stroke="#80512D" stroke-width="4"/>
-    <path d="M146 133l-17-2v9l17 3zm2 65l-22-9-24 14 22 17 26-11z" fill="#DD4E38" stroke="#713126" stroke-width="2.5"/>
-    <path d="M103 204l24-12 21 9" fill="none" stroke="#FF956B" stroke-width="2.5"/>
-    <path d="M86 200q12 4 22 1m43 12q45 2 95-11m50-3l62-9m48-30q9-2 17-11" fill="none" stroke="#E4F8F8" stroke-width="3"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Foam cabin boat with a rudder in a shallow plastic basin</title>
+  <rect data-map="hide" x="2" y="2" width="486" height="246" fill="#EEE5D8"/>
+  <path d="M2.0 214.7L40.4 248.0L267.8 248.0L488.0 184.4L488.0 2.0L76.8 2.0L2.0 23.6Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.5" data-map="hide"/>
+  <path d="M2.0 91.0L310.4 2.0L118.4 2.0L2.0 35.6Z" fill="#B5EBE3" data-map="hide"/>
+  <path d="M2.0 248.0L418.2 248.0L488.0 227.9L488.0 2.0L310.4 2.0L2.0 91.0Z" fill="#BFE3EF" data-map="hide"/>
+  <path d="M191.6 224.7L368.9 173.5L389.8 132.4L377.0 121.3L262.0 154.5L148.4 187.3Z" fill="#9CCFE2" data-map="hide"/>
+  <path d="M234.9 227.0L318.0 203.0" fill="none" stroke="#FFFFFF" stroke-width="3" data-map="hide"/>
+  <path d="M356.9 204.7L412.3 188.7" fill="none" stroke="#FFFFFF" stroke-width="3" data-map="hide"/>
+  <path d="M384.6 100.7L453.8 80.7" fill="none" stroke="#FFFFFF" stroke-width="3" data-map="hide"/>
+  <path d="M98.9 109.3L195.9 81.3" fill="none" stroke="#FFFFFF" stroke-width="3" data-map="hide"/>
+  <path d="M429.6 147.7L471.2 135.7" fill="none" stroke="#FFFFFF" stroke-width="3" data-map="hide"/>
+  <path d="M52.0 196.7L93.6 184.7" fill="none" stroke="#FFFFFF" stroke-width="3" data-map="hide"/>
+  <path d="M192.7 182.2L151.1 194.2L151.1 221.9L192.7 209.9Z" fill="#D98A95" stroke="#8C4E63" stroke-width="2.5"/>
+  <path d="M192.7 209.9L192.7 178.0" fill="none" stroke="#8C7060" stroke-width="6.8"/>
+  <path d="M192.7 209.9L192.7 178.0" fill="none" stroke="#C9B79A" stroke-width="2.8"/>
+  <path d="M195.5 184.1L180.2 188.5L180.2 210.7L195.5 206.3Z" fill="#D9C08F" stroke="#8F7A4A" stroke-width="2"/>
+  <path d="M197.0 210.2L349.4 166.2L349.4 128.1L197.0 172.1Z" fill="#E3ECF1" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M349.4 166.2L367.0 133.5L367.0 95.4L349.4 128.1Z" fill="#E3ECF1" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M133.0 154.8L197.0 210.2L197.0 172.1L133.0 116.7Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M197.0 172.1L349.4 128.1L367.0 95.4L351.0 81.5L285.4 72.7L133.0 116.7Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M187.9 137.8L165.0 144.4" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M187.1 136.4L155.8 136.4" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M189.9 138.9L174.2 152.4" fill="none" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="192.7" cy="136.4" rx="4.0" ry="2.2" fill="#153449"/>
+  <path d="M246.3 134.8L301.7 118.8L301.7 77.3L246.3 93.3Z" fill="#E3ECF1" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M222.3 114.0L246.3 134.8L246.3 93.3L222.3 72.5Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M246.3 93.3L301.7 77.3L277.7 56.5L222.3 72.5Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M255.3 114.2L269.2 110.2L269.2 96.4L255.3 100.4Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M278.8 107.4L292.7 103.4L292.7 89.6L278.8 93.6Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M247.6 86.4L289.2 74.4" fill="none" stroke="#1F4E86" stroke-width="2.25"/>
+  <path d="M241.2 80.9L282.8 68.9" fill="none" stroke="#1F4E86" stroke-width="2.25"/>
+  <path d="M234.8 75.3L276.4 63.3" fill="none" stroke="#1F4E86" stroke-width="2.25"/>
+  <path d="M192.7 136.4L192.7 112.9" fill="none" stroke="#8F4A26" stroke-width="6.8"/>
+  <path d="M192.7 136.4L192.7 112.9" fill="none" stroke="#E9BE85" stroke-width="2.8"/>
+  <path d="M195.5 113.5L165.0 122.3L165.0 136.1L195.5 127.3Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M267.8 248.0L488.0 184.4L488.0 248.0Z" fill="#2E968B" stroke="#0B5A55" stroke-width="2.5" data-map="hide"/>
+  <path d="M226.2 248.0L488.0 172.4L488.0 184.4L267.8 248.0Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.5" data-map="hide"/>
+  <path d="M2.0 248.0L2.0 214.7L40.4 248.0Z" fill="#2E968B" stroke="#0B5A55" stroke-width="2.5" data-map="hide"/>
+  <path d="M2.0 193.9L64.4 248.0L40.4 248.0L2.0 214.7Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.5" data-map="hide"/>
 </svg>

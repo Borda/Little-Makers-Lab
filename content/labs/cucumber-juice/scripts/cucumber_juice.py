@@ -1,15 +1,15 @@
 """Build the paired cucumber comparison and verify that each slice rests on a separate saucer.
 
 Purpose: Give the opening illustration an editable model of the six samples before the timed wait.
-Scope: Read centimetres from the geometry prepared by the shared studio. The salt grains identify the
-    treated row and are illustrative, since the trial uses pinches rather than a counted number of grains.
+Scope: Read centimetres from the geometry prepared by the shared studio. The salt grains and the bowl beside
+    them identify the treated column. The grains are illustrative, since the trial uses pinches rather than a counted number of grains.
 Usage: Run make model cucumber-juice or make lab cucumber-juice from the repository root.
 Outputs: Add the six checked assemblies, tabletop and lamps to the current Blender scene.
 Failure: Raise ValueError if slice dimensions, support or clearances disagree with the setup.
 Used by: tools/studio.py during model preparation and the illustrated Czech lab build.
 """
 
-from math import cos, isclose, sin, tau
+from math import cos, isclose, sin, sqrt, tau
 
 import bpy
 from studio import box, dimensions, light, material
@@ -48,18 +48,19 @@ def assemble() -> None:
     if not 0 < radius < r - 0.8 or not 0 < floor < rim or min(spacing_x, spacing_y) <= 2 * r:
         raise ValueError("The slices must fit on the inner floors and each saucer needs clear space around it")
 
-    glaze = material("Blue ceramic glaze", (0.32, 0.62, 0.85), (3, 3, 3), 0.005, 0.25)
+    glaze = material("White china saucer", (0.86, 0.88, 0.9), (3, 3, 3), 0.005, 0.25)
+    teal = material("Teal china bowl", (0.05, 0.42, 0.38), (3, 3, 3), 0.005, 0.25)
     rind = material("Dark cucumber rind", (0.049, 0.21, 0.023), (13, 13, 19), 0.019, 0.49)
-    flesh = material("Cut cucumber", (0.61, 0.80, 0.28), (10, 10, 5), 0.014, 0.37)
-    core = material("Seed core", (0.72, 0.84, 0.42), (10, 10, 5), 0.009, 0.4)
+    flesh = material("Cut cucumber", (0.36, 0.58, 0.1), (10, 10, 5), 0.014, 0.37)
+    core = material("Seed core", (0.52, 0.7, 0.2), (10, 10, 5), 0.009, 0.4)
     seed = material("Flat cucumber seeds", (0.95, 0.91, 0.69), (16, 16, 9), 0.004)
     salt = material("Salt crystals", (0.98, 0.96, 0.9), (16, 16, 16), 0.004, 0.29)
     top = floor + thickness
 
     for side in (-1, 1):
-        y = side * spacing_y / 2
-        for column in (-1, 0, 1):
-            x = column * spacing_x
+        x = side * spacing_x / 2
+        for row in (-1, 0, 1):
+            y = row * spacing_y
             dish = _profile(
                 "Saucer",
                 x,
@@ -73,17 +74,24 @@ def assemble() -> None:
             _profile("Slice flesh", x, y, [(radius - 0.11, top), (radius - 0.1, top + 0.012)], flesh)
             _profile("Faint seed core", x, y, [(1.37, top + 0.012), (1.36, top + 0.016)], core)
             for index in range(9):
-                angle = tau * index / 9 + column * 0.2
+                angle = tau * index / 9 + row * 0.2
                 cx, cy = cos(angle), sin(angle)
                 kernel = box(
                     "Cucumber seed", (x + 0.91 * cx, y + 0.91 * cy, top + 0.029), (0.38, 0.13, 0.032), seed, 0.014
                 )
                 kernel.rotation_euler.z = angle
-                if side == 1:
-                    grain = box(
-                        "Salt grain", (x + 1.65 * cx, y + 1.55 * cy, top + 0.062), (0.11, 0.10, 0.10), salt, 0.015
-                    )
-                    grain.rotation_euler.z = 2 * angle
+
+            # Scatter the pinch over the whole cut with the even spiral of a sunflower head.
+            for index in range(26 if side == 1 else 0):
+                angle, reach = index * 2.4 + row, 2.2 * sqrt((index + 0.5) / 26)
+                grain = box(
+                    "Salt grain",
+                    (x + reach * cos(angle), y + reach * sin(angle), top + 0.09),
+                    (0.17, 0.16, 0.15),
+                    salt,
+                    0.02,
+                )
+                grain.rotation_euler.z = 2 * angle
 
             # Check the measured bounds of the separate supporting and supported meshes.
             low, high = min(v.co.z for v in skin), max(v.co.z for v in skin)
@@ -93,11 +101,32 @@ def assemble() -> None:
             if clearance <= 0 or min(spacing_x, spacing_y) <= 2 * max(v.co.xy.length for v in dish):
                 raise ValueError("Neither the slice nor the saucer may extend into a neighbouring setup")
 
+    bowl_x, bowl_r, bowl_top = d["bowl_x"], d["bowl_radius"], d["bowl_height"]
+    bowl = _profile(
+        "Salt bowl",
+        bowl_x,
+        0,
+        [
+            (bowl_r * 0.55, 0),
+            (bowl_r * 0.85, bowl_top * 0.35),
+            (bowl_r, bowl_top),
+            (bowl_r - 0.25, bowl_top),
+            (bowl_r * 0.72, bowl_top * 0.45),
+            (bowl_r * 0.45, bowl_top * 0.3),
+        ],
+        teal,
+    )
+    _profile("Salt crystals in the bowl", bowl_x, 0, [(1.25, 0.88), (1.1, 1.0), (0.6, 1.12), (0.2, 1.15)], salt)
+    gap = bowl_x - max(v.co.xy.length for v in bowl) - spacing_x / 2 - r
+    if gap <= 0:
+        raise ValueError("The salt bowl must stand clear of the salted saucers")
+
     print(
         f"Six slices measured {high - low:g} cm thick with {clearance:.2f} cm to their inner rims; "
-        f"saucers at least {min(spacing_x, spacing_y) - 2 * r:.2f} cm apart"
+        f"saucers at least {min(spacing_x, spacing_y) - 2 * r:.2f} cm apart; "
+        f"salt bowl {gap:.2f} cm from the nearest saucer"
     )
-    table = material("Warm slate tabletop", (0.42, 0.28, 0.17), (8, 8, 4), 0.008)
+    table = material("Warm wooden tabletop", (0.42, 0.28, 0.17), (8, 8, 4), 0.008)
     box("Tabletop", (0, 0, -0.5), (140, 120, 1), table, 0.12)
-    light((-19, -11, 24), (0, 0, 0), 6600, 15)
-    light((16, 10, 19), (0, 0, 0), 4200, 12)
+    light((-19, -11, 24), (4, 0, 0), 6600, 15)
+    light((22, 10, 19), (4, 0, 0), 4200, 12)

@@ -1,29 +1,62 @@
 title: Pátrání po tuku
-question: 🔮 Odhadni – Kterou stopou po uschnutí projde víc světla?
+question: 🔮 Odhadni – Která stopa bude po zaschnutí nejvíc prosvítat?
 materials:
   - item: 📄 Půl listu A4
     detail: obyčejný papír
   - item: 🪴 1 loupané slunečnicové semínko
-  - item: 🍎 Kousek jablka a 💧 kapka vody
+  - item: 🍎 Kousek jablka
+    detail: 1 cm
+  - item: 🧾 Papírový ubrousek
 tools:
-  - item: 🔪 Nůž a prkénko
+  - item: 🔪 Nůž a prkénko pro dospělého
   - item: 🥄 Lžíce
-  - item: 🕒 Hodiny a 🖊️ tužka
+  - item: 🥛 Kelímek s trochou vody
+  - item: 🕒 Hodiny a ✏️ tužka
 steps:
-  - 🧑 Dospělý ukrojí kousek jablka (1 cm). U stolu přehni papír napůl. Dovnitř napiš vedle sebe A, B, C s mezerami.
-  - Na A dej semínko, na B jablko. Papír zavři. Rozmáčkni každý vzorek hřbetem lžíce.
-  - Tipni si stopu, která zůstane průsvitná. Otevři papír. Vzorky vyhoď a na C kápni vodu. Papír nech otevřený.
-  - ✅ Po 20 min a zaschnutí C zvedni papír proti světlu z okna. Zapiš, které stopy prosvítají.
+  - 🧑 Dospělý ukrojí 1 cm jablka. Přelož papír napůl a otevři ho. Dolů napiš A, B, C.
+  - Nad A dej semínko, nad B jablko. Nic neochutnávej. Papír zavři. Zatlač na oba vzorky lžící.
+  - Otevři papír a ubrouskem seber drobky. Umyj si ruce. Nad C kápni z prstu vodu. Zapiš své tipy.
+  - ⏳ Čekej 20 min. Sáhni na B a C. Jsou suché? Zvedni papír k oknu. ✅ Co prosvítá?
 rows: [Vzorek, Můj tip, Průsvit]
 variants: [A semínko, B jablko, C voda]
-reason: Voda se vypaří. Tuk zůstane v papíru, a proto stopou projde víc světla. Tak poznáš mastný flek na papírovém sáčku.
-help: Krájejte vy. Při citlivosti vynechte. Bez ochutnávání. Skončete, když se papír protrhne.
+reason: Tuk i voda zaplní mezírky v papíru, a proto jimi projde víc světla. Voda se vypaří, tuk zůstane. Vyšel ti tip? Najdi mastný sáček od pečiva.
+help: Ukrojte jablko. Při alergii vzorek vynechte. Semínka držte mimo dosah malých dětí.
 challenges:
-  - Hraj na pátrače. Ukaž průsvitnou stopu.
-  - Kolik stop prosvítá, když C uschne?
-  - Tipni, která prosvítá nejvíc. Prohlédni je u téhož okna.
+  child: Polož papír na tmavý stůl. Je průsvitná stopa světlejší, nebo tmavší než okolí?
+  teen: Vyber s dospělým jiný vzorek, třeba sýr či okurku. Tipni a otestuj ho.
+easier: Mladší dítě kápne vodu a hlídá, kdy stopa C uschne.
+next: Tuk zůstal v papíru. Co udělá s kapkou vody vosk?
 how: 🛠️ Otiskni vzorky
 why: 💡 Pochop průsvitnou stopu
 test: 🧪 Zkontroluj stopy
 improve: 🚀 Vylepši pátrání
 gap: První kontrola po
+construction:
+  - [
+      "Přelož papír",
+      "Půl listu A4 polož na stůl delší stranou k sobě. Horní okraj přehni k dolnímu. Přejeď ohyb prstem a papír zase otevři. Vidíš ohyb uprostřed?",
+    ]
+  - [
+      "Napiš písmena",
+      "Na dolní půlku napiš ✏️ tužkou A, B, C. Piš k dolnímu okraji a mezi písmeny nech velké mezery. Je nad každým písmenem volné místo?",
+    ]
+  - ["Polož vzorky", "Nad A dej semínko. Nad B dej kousek jablka. Nic neochutnávej. Místo nad C nech zatím prázdné."]
+  - [
+      "Zavři a zatlač",
+      "Horní půlku přehni přes vzorky. Jednou rukou papír drž. Hřbet 🥄 lžíce polož na hrbolek a zatlač. Když se papír trhá, přestaň. Totéž udělej s druhým hrbolkem. Jsou oba ploché?",
+    ]
+  - [
+      "Seber drobky",
+      "Papír otevři. 🧾 Ubrouskem seber nejdřív jablko, potom čistým rohem semínko. Drobky zvedej, neroztírej. Ubrousek vyhoď a umyj si ruce.",
+    ]
+  - [
+      "Kápni vodu",
+      "Namoč čistý prst do 🥛 kelímku. Nech z něj spadnout jednu kapku nad C. Papír nech ležet otevřený. Zapiš své tipy.",
+    ]
+  - [
+      "Sáhni a prohlédni",
+      "⏳ Po 20 minutách se dotkni stop B a C. Když nestudí a jsou suché, zvedni otevřený papír k oknu. Které stopy prosvítají? Zapiš ano, trochu, nebo ne.",
+    ]
+checks:
+  - [Papír se protrhl, Vezmi nový papír a vzorky. Lžící zatlač slaběji.]
+  - [Stopa je ještě vlhká, Počkej dalších 10 minut a sáhni na ni znovu.]

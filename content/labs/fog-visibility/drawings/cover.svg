@@ -1,26 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380">
-  <title>Three house outlines viewed through a tracing-paper window</title>
-  <path d="M7 198 139 37H696Q712 37 710 63L707 335Q705 366 674 373H36Q8 372 7 342Z" fill="#e5edf0" data-map="hide"/>
-  <path d="M263 178 534 205 640 139 375 118Z" fill="#b5c3c4" data-map="hide"/>
-  <path d="M247 178 540 220 640 170 345 124Z" fill="#503e68" stroke="#32304a" stroke-width="5"/>
-  <path d="M247 177 540 219 640 170V189L543 235 247 194Z" fill="#e9ddc9" stroke="#32304a" stroke-width="5"/>
-  <path d="M269 191 533 229M551 222 625 187" fill="none" stroke="#a38770" stroke-width="3"/>
-  <path d="M302 23 599 62 599 199 302 160Z" fill="#f9f6e8" stroke="#575060" stroke-width="5"/>
-  <path d="M328 122 329 89 357 70 385 97 385 130Z" fill="none" stroke="#233f54" stroke-width="6" stroke-linejoin="round"/>
-  <path d="M414 135 415 102 443 83 471 110 471 143Z" fill="none" stroke="#82898d" stroke-width="6" stroke-linejoin="round"/>
-  <path d="M500 147 501 114 529 95 557 122 557 155Z" fill="none" stroke="#babcba" stroke-width="6" stroke-linejoin="round"/>
-  <path d="M317 149 346 153 346 177 317 173ZM559 183 584 186 584 210 559 207Z" fill="#e4b85e"/>
-  <path d="M45 287 351 335 452 282 146 236Z" fill="#174d58" stroke="#183848" stroke-width="5"/>
-  <path d="M45 287 351 334 452 281V301L351 351 45 305Z" fill="#e5d7bb" stroke="#183848" stroke-width="5"/>
-  <path d="M69 300 337 342M361 339 439 299" fill="none" stroke="#977f64" stroke-width="3"/>
-  <path d="M95 121 386 165 386 309 95 264Z" fill="#dfad61" stroke="#70482d" stroke-width="6"/>
-  <path d="M128 153 352 187 352 274 128 240Z" fill="#c6dce1" stroke="#81543a" stroke-width="5"/>
-  <path d="M144 221 144 202 164 192 184 207 184 227Z" fill="none" stroke="#829da4" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M207 230 207 211 226 201 246 217 246 237Z" fill="none" stroke="#9eb1b4" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M269 240 269 221 289 210 309 227 309 246Z" fill="none" stroke="#b3c5c6" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M138 166 344 197M139 176 343 207M139 187 342 215M139 231 342 263" fill="none" stroke="#edf9f7" stroke-width="4" stroke-linecap="round"/>
-  <path d="M109 252 137 256 137 278 109 274ZM338 287 366 291 366 313 338 309Z" fill="#edc97d"/>
-  <path d="M411 278 546 221M419 264 407 280 429 283M525 218 550 218 536 235" fill="none" stroke="#153449" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="484" y="263" width="163" height="48" rx="12" fill="#f5faf8" data-map="hide"/>
-  <text x="568" y="299" text-anchor="middle" fill="#174569" font-size="37" font-family="Noto Sans, sans-serif" font-weight="bold">15 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 306" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three houses drawn dark, grey and faint with loose tracing sheets</title>
+  <rect data-map="hide" x="2" y="2" width="716" height="302" rx="26" fill="#EAD9BF"/>
+  <rect x="62" y="20" width="256.2" height="180.56" rx="0" fill="#FFFBEF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M92.5 140.8L92.5 104.2L116.9 79.8L141.3 104.2L141.3 140.8L92.5 140.8Z" fill="none" stroke="#153449" stroke-width="5.124"/>
+  <path d="M165.7 140.8L165.7 104.2L190.1 79.8L214.5 104.2L214.5 140.8L165.7 140.8Z" fill="none" stroke="#66707A" stroke-width="3.5868"/>
+  <path d="M238.9 140.8L238.9 104.2L263.3 79.8L287.7 104.2L287.7 140.8L238.9 140.8Z" fill="none" stroke="#AEB6BD" stroke-width="2.562"/>
+  <rect x="99.82" y="111.5" width="256.2" height="180.56" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M354.52 113.5V290.56H101.82" fill="none" stroke="#C9D9E1" stroke-width="3"/>
+  <path d="M92.5 113.5V140.8H141.3V113.5" fill="none" stroke="#6C808E" stroke-width="5.124"/>
+  <path d="M165.7 113.5V140.8H214.5V113.5" fill="none" stroke="#97A3AB" stroke-width="3.5868"/>
+  <path d="M238.9 113.5V140.8H287.7V113.5" fill="none" stroke="#BCC8CF" stroke-width="2.562"/>
+  <g data-role="dimension">
+    <path d="M92.5 70.02L141.3 70.02M92.5 64.02L92.5 76.02M141.3 64.02L141.3 76.02" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="116.9" y="57.82" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">4 cm</text>
+  </g>
+  <rect x="399.3" y="60" width="256.2" height="180.56" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M654.0 62.0V239.06H401.29999999999995" fill="none" stroke="#C9D9E1" stroke-width="3"/>
+  <rect x="395.8" y="56.5" width="256.2" height="180.56" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M650.5 58.5V235.56H397.79999999999995" fill="none" stroke="#C9D9E1" stroke-width="3"/>
+  <rect x="392.3" y="53" width="256.2" height="180.56" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M647.0 55.0V232.06H394.29999999999995" fill="none" stroke="#C9D9E1" stroke-width="3"/>
+  <rect x="388.8" y="49.5" width="256.2" height="180.56" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M643.5 51.5V228.56H390.79999999999995" fill="none" stroke="#C9D9E1" stroke-width="3"/>
+  <rect x="385.3" y="46" width="256.2" height="180.56" rx="0" fill="#DDE9EF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M640.0 48.0V225.06H387.29999999999995" fill="none" stroke="#C9D9E1" stroke-width="3"/>
 </svg>

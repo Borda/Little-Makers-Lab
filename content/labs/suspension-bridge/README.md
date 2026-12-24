@@ -1,22 +1,25 @@
 # 🌉 Suspension bridge
 
-Hang a small deck from two strings. Keep the span, hangers and foam block fixed. Measure how far below book height the loaded deck sits with three lengths of string between the books. Take up 5 mm at each end to shorten the length across the gap by 1 cm. The shortest string has the least room to sag. This tabletop model adapts the tension and sag principle in the [Princeton suspension bridge notes](https://courses.edx.org/assets/courseware/v1/dd1b6cecfa6e90acabb9338c13b8a608/asset-v1:PrincetonX+CEE262.1x+1T2019+type@asset+block/Br-Suspension2_v31Jan19__1_.pdf).
+Hang a small deck from two strings held between book stacks. Keep the gap and the block fixed. Measure how high the loaded deck hangs above the table with three lengths of string between the books. Pulling each end 5 mm farther under its top book shortens the string in the gap by 1 cm. This tabletop model was adapted from the [Princeton suspension bridge notes](https://courses.edx.org/assets/courseware/v1/dd1b6cecfa6e90acabb9338c13b8a608/asset-v1:PrincetonX+CEE262.1x+1T2019+type@asset+block/Br-Suspension2_v31Jan19__1_.pdf).
 
 ## 📐 Build and evidence
 
-- Put two equal, stable stacks on a level indoor table. Fix both strings 6 cm apart and mark the 23 cm in each gap before taping. Fold four equal tape strips over the strings and attach their ends under the card. Place the strips symmetrically, about 2 cm in from each short end.
-- Tape, string and reused card are estimated at CZK 10–30 if already available. Books, a ruler and a borrowed foam block are reusable. Purchases and prices remain unverified.
-- `make model suspension-bridge` checked the 20 cm gap, the 10 × 6 cm deck and tape sling contact. The 23, 22 and 21 cm paths leave 2.00, 2.95 and 4.13 cm under the deck in the idealized symmetric arrangement. These checks cover geometric fit. Real sag, tape adhesion and repeatability need a physical build.
-- The adult holds the upright ruler. Stop if tape lifts or a stack shifts. Keep the block light and the model well back from the table edge.
+- The child does every step. All fastening happens with the deck flat on the table. Two paper hangers run under the deck, fold over the strings and close with tape. The deck and scale from the sheet are glued to thin card, which ordinary scissors cut.
+- Each string is folded in half and dotted 105, 110 and 115 mm from the fold, so matching dots lie 21, 22 and 23 cm apart. The top books press the ends down. Changing the length needs no tape on the books and no fresh measuring.
+- Card, tape and string are estimated at CZK 10–30 if already available. Books, scissors and the block are reusable. Purchases and prices remain unverified.
+- `make model suspension-bridge` checked the 20 cm gap, the 12 × 8 cm deck, the 2 cm hangers and the space for the 2.6 cm wide scale between the deck and the books. The 23, 22 and 21 cm paths put the top of the deck 2.60, 3.49 and 4.60 cm above the table in the idealized symmetric arrangement. These checks cover geometric fit. Real sag, string stiffness, grip under the books and repeatability need a physical build.
+- The deck hangs low and the load is one small block. Stop if a book shifts. Keep the model well back from the table edge.
 
 ## 🔬 Checked science
 
-- In an ideal cable under an even load, the horizontal pull is H = qL2/8d, so a smaller sag d means a larger pull.[^1] The card uses a string with one block, not an even load, so the numbers only show the trend. The earlier statement that real cables are "pulled tight for this reason" was overstated and now says that less sag means more stretch.
+- The card explains the result by geometry. A string has to be longer than the gap to sag, and less spare length leaves less sag. The model figures above show the size of the change.
+- In an ideal cable under an even load, the horizontal pull is H = qL2/8d, so a smaller sag d means a larger pull.[^1] The card no longer states this, because the child measures height and not pull.
 - The sag of a cable turns vertical load into horizontal reaction.[^2]
 - Cables are flexible and carry load in pure tension.[^3]
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Table on strings*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Strings, loops and ruler* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Suspension bridge* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the sag measurement and difficulty level.

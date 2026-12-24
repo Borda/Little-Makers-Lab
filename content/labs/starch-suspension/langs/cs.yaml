@@ -1,26 +1,48 @@
 title: Škrobová suspenze
-question: 🔮 Odhadni – Kdy směs víc zatlačí na prst?
+question: 🔮 Odhadni – Voda pustí prst až na dno. Kam ho pustí škrobová směs?
 materials:
-  - item: 🧰 100 ml kukuřičného škrobu
+  - item: 🥡 100 ml kukuřičného škrobu
+    detail: a 2 lžíce navíc
   - item: 💧 50 ml studené vody
+    detail: a trochu navíc
 tools:
-  - item: 🥣 Miska od 250 ml a tác
-  - item: 🥄 Lžíce a odměrka
+  - item: 🥣 Miska od 250 ml, ✏️ tužka
+    detail: dno asi 8 cm
+  - item: 🍽️ Tác, 🥄 lžíce, 🫗 odměrka, 🧾 papírová utěrka
 steps:
-  - 🧑 Na tácu po troškách vmíchej vodu do škrobu. Rozmáčkni hrudky.
-  - Tipni odpor. Řekni „ponor“ a pomalu ponoř bříško ukazováku. Vyndej prst.
-  - Až bude hladina klidná, rychle a lehce ťukni na stejné místo týmž prstem. Pak ho tam zase pomalu ponoř.
-  - ✅ Zapiš u každého pokusu, jestli směs kladla malý, nebo velký odpor. Zbytky dej do koše a umyj si ruce.
-rows: [Pohyb, Můj tip, Odpor]
+  - Nasyp škrob do misky na tácu. Po lžících přidej vodu a pomalu míchej. Neochutnávej. 🧑 Dospělý pomůže s hrudkami.
+  - Tipni, kam prst dojde. Drž ho 2 cm nad směsí a pomalu jeď dolů, dokud se nezastaví. Utři ho.
+  - ⏳ Až je hladina klidná, ťukni ze stejné výšky rychle a zlehka na stejné místo.
+  - Ponoř prst znovu pomalu. ✅ Vždy zakresli, kde se zastavil. Směs vyhoď do koše. Umyj si ruce.
+rows: [Pohyb, Můj tip, Kam došel]
 variants: [Pomalu, Rychle, Znovu pomalu]
-reason: Při rychlém ťuknutí voda nestihne protéct mezi zrnky škrobu, a tak se zrnka zaklesnou. Při pomalém ponoření se voda mezi zrnky rozteče a ta kolem prstu proklouznou.
-help: Pomozte míchat a hned utřete kapky. Bez ochutnávání. Směs nepatří do dřezu.
+reason: Rychlé ťuknutí nažene zrnka škrobu k sobě, a tak se zaklesnou a prst zastaví. Pomalému stihnou uhnout, a proto klesne ke dnu. Vyšel ti tip? Stejně vázne lžíce při rychlém míchání.
+help: Pomozte odměřit a rozmíchat směs. Kapky hned utřete. Směs nepatří do pusy ani do dřezu.
 challenges:
-  - Kdy směs prst víc brzdí?
-  - Byl odpor při ponorech stejný?
-  - Tipni odpor s lžící vody navíc. Znovu stejně ťukni.
+  young: Zmáčkni nad miskou hrst směsi. Co udělá, když povolíš?
+  child: Jeď prstem dolů 1, 3 a 6 vteřin. O kolik se liší délka bílé špičky?
+  teen: Přidej lžíci vody. Kam dojde stejné ťuknutí? Tipni a ověř.
+easier: Jen míchej, nejdřív pomalu a pak rychleji. Kdy jde lžíce hůř?
+next: Jak se do modelíny zaboří kostka?
 how: 🛠️ Namíchej suspenzi
 why: 💡 Pochop odpor
 test: 🧪 Porovnej pohyby
 improve: 🚀 Změň směs
 gap: Škrob a voda
+construction:
+  - [
+      "Přidej vodu po lžících",
+      "Nasyp do misky 100 ml škrobu. Odměř 50 ml vody. Přidej jednu lžíci vody a zamíchej ji. Pak teprve další.",
+    ]
+  - [
+      "Míchej pomalu",
+      "Jednou rukou drž misku. Druhou veď lžíci pomalu po dně a kolem stěn. Vázne ti? Zpomal. Míchej, až zmizí všechen suchý prášek.",
+    ]
+  - ["Zkus, jak směs teče", "Naber plnou lžíci a nakloň ji nad miskou. Stéká směs pomalu a hladce? Je hotová."]
+  - [
+      "Nachystej prst",
+      "Natáhni ukazovák. Špičku drž 2 cm nad směsí. Odtud začni každý pokus. Ťukej zlehka, jako na displej.",
+    ]
+checks:
+  - ["Směs je suchá a drolí se", "Přidej půl lžíce vody a pomalu míchej. Opakuj to, dokud směs neteče."]
+  - ["Směs při ťuknutí šplouchá", "Zamíchej ji ode dna. Šplouchá pořád? Přidej lžíci škrobu a rozmíchej ho."]

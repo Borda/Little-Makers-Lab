@@ -1,48 +1,65 @@
 title: Duch v krabici
-question: 🔮 Odhadni – Uvidíš figurku v prázdné krabici, když ji osvětlíš z boku?
+question: 🔮 Odhadni – Kde se objeví duch, když posvítíš na papírovou figurku?
 materials:
-  - item: 📦 1 tmavá krabice od bot
-  - item: 📄 Bílá plochá figurka asi 4 cm
-    alternative: vystřižená z papíru
-  - item: 📦 Tmavá čtvrtka na clonu
-    detail: proužek 20 × 5 cm
+  - item: 📦 Krabice od bot
+    detail: asi 30 × 18 × 11 cm
+  - item: 📄 2 tmavé čtvrtky A4
+  - item: 📄 Bílý papír A4
+  - item: 🟨 Malířská páska
 tools:
-  - item: ⬜ 1 rovné čiré plastové víčko
-    detail: asi 18 × 18 cm
+  - item: 🔳 Rovný čirý plast
+    detail: asi 18 × 18 cm
+    alternative: víčko krabičky
   - item: 🔦 1 baterka na AA
-  - item: ✂️ Nůžky
+  - item: ✂️ Nůžky, 📏 pravítko a ✏️ tužka
 steps:
-  - V přítmí otoč krabici na stole otvorem k sobě. Před ni polož figurku lícem nahoru.
-  - ↪️ Před figurkou vztyč přehnutou čtvrtku asi 3 cm vysoko. Zakryje přímý pohled.
-  - 🧑 Dospělý přidrží víčko na dně krabice, horním okrajem k tobě. Dívej se přes něj nad clonou.
-  - Dej pokyn k rozsvícení. 🧑 Dospělý drží víčko a svítí z boku jen na figurku. ✅ Zkus řádky a zapiš výsledky. Víčkem ani hlavou nehýbej.
-rows: [Baterka, Můj tip, Vidím ducha]
-variants: [Vypnutá, Zapnutá, Zase vypnutá]
-reason: Víčko propustí světlo z krabice a odrazí část světla z figurky. Vidíš krabici i odraz. Stejně vidíš ve výloze zboží i sebe.
-help: Přidržte víčko z plastu. Namiřte baterku jen na figurku. Při oslnění zhasněte.
+  - Polož krabici na bok otvorem k sobě. Jednu čtvrtku opři uvnitř vzadu, druhou polož před krabici.
+  - ↪️ Přelož roh papíru na 45°. Plast přilep ke dnu, opři o papír a zavěs dvěma páskami.
+  - Papír vytáhni. Pod plast polož vystřiženou figurku hlavou k sobě. Před ni postav clonu ze čtvrtky, vysokou 5 cm.
+  - Zatemni. Bradu polož na stůl a dívej se přes clonu. Tipni si a z boku posviť na figurku. Do baterky se nedívej. ✅ Zkus tři řádky.
+rows: [Baterka, Můj tip, Kde vidím ducha]
+variants: [Nesvítí, Svítí na figurku, Svítí bez figurky]
+reason: Figurka odrazí světlo k plastu a plast ho kousek pošle do tvého oka. Proto se zdá, že duch stojí za ním. Vyšel ti tip? Najdi svého ducha ve výloze.
+help: Vyberte plast bez ostrých hran, nikdy sklo. Nesviťte do očí. Než začnete chodit, rozsviťte.
 challenges:
-  - Zavolej ducha. Kde se objeví?
-  - Kolikrát ze tří zapnutí se ukáže stejně?
-  - Tipni polohu hlavy při jiném sklonu. Dospělý nakloní jen víčko.
-how: 🛠️ Připrav krabici
-test: 🧪 Rozsviť a zhasni
+  child: Posuň figurku o 2 cm k sobě. Kam se pohne duch?
+  teen: Přidej menší figurku. Jak dostaneš jejího ducha velkému na hlavu?
+easier: Začni bez figurky. Posviť pod plastem na svou ruku. Kde ti zamává?
+next: Odraz přičaroval ducha. Co přičaruje voda v misce?
+how: 🛠️ Postav krabici pro ducha
+test: 🧪 Přivolej ducha
 why: 💡 Odhal, odkud jde světlo
 improve: 🚀 Rozpohybuj ducha
-gap: Výchozí sklon víčka
+gap: Sklon plastu
 construction:
   - [
-      "Figurka před krabicí",
-      "Polož tmavou krabici na bok otvorem k sobě. Asi 4 cm před střed otvoru polož bílou figurku. Hlavičku otoč k sobě a obličej nech nahoře.",
+      "Vystřihni figurku a proužek",
+      "Rozstřihni bílý papír napůl. Na jednu půlku nakresli ducha vysokého 5 cm a vystřihni ho. To je figurka. Druhou půlku si nech. Od jedné tmavé čtvrtky odstřihni podél delší strany proužek široký 7 cm.",
+    ]
+  - [
+      "Přelož úhel",
+      "Vezmi druhou půlku bílého papíru. Kratší stranu přelož přesně na delší a přejeď ohyb prstem. Ostrá špička má 45°. Podle ní nakloníš plast.",
+    ]
+  - [
+      "Připrav tmavé jeviště",
+      "Polož krabici na dlouhou stěnu, otvorem k sobě. Celou tmavou čtvrtku opři uvnitř o zadní stěnu. Spodek ohni na dno. Zkrácenou čtvrtku polož na stůl těsně před otvor.",
+    ]
+  - [
+      "Přilep plast ke dnu",
+      "Polož plast před krabici. Jeho zadní hranu zasuň 2 cm dovnitř. Tuhle hranu přilep ke dnu dlouhým kusem pásky. Zvedni a polož přední hranu. Otáčí se plast jako dvířka?",
+    ]
+  - [
+      "Zavěs plast",
+      "Ustřihni dva pásky po 20 cm. Pod zvednutý plast postav přeložený papír, ostrou špičkou k pásce na dně. Plast o něj opři a přidrž. Druhou rukou nalep oba pásky. Každý vede shora z plastu na střechu krabice. Papír vytáhni. Drží plast sám?",
     ]
   - [
       "Schovej figurku",
-      "Ohni spodní 2 cm tmavého proužku k sobě jako patku. Asi 3 cm vysokou clonu postav mezi sebe a figurku. Z místa diváka má skrýt figurku, ale ne celý otvor.",
+      "Polož figurku pod střed plastu, očima nahoru a hlavou k sobě. Nohy jsou na šířku prstu od krabice. Na tmavém proužku ohni 2 cm jako patku. Clonu vysokou 5 cm postav na přední okraj čtvrtky, patkou k sobě.",
     ]
   - [
-      "Průhledné víčko",
-      "🧑 Dospělý přidrží čiré víčko spodním okrajem na dně kousek uvnitř krabice. Horní okraj nakloňte k sobě nad figurku. Z boku má víčko se stolem svírat asi 45°.",
+      "Najdi místo a posviť",
+      "Zatáhni závěsy. Asi 30 cm od krabice polož bradu na hranu stolu. Přes clonu vidíš do krabice, ale figurku ne. Napiš tip. Drž baterku u boku krabice, níž než plast, a posviť jen na figurku. Do baterky se nedívej. Kde je duch?",
     ]
-  - [
-      "Světlo ze strany",
-      "Dívej se nad clonou přes víčko do krabice. 🧑 Dospělý drží víčko a namíří baterku z boku jen na figurku. Ověř, že clona nestojí v cestě světlu. Při oslnění zhasněte.",
-    ]
+checks:
+  - ["Krabice zůstala prázdná", "Zhasni lampu a zatáhni závěsy. Zkontroluj, že baterka svítí přímo na figurku."]
+  - ["Vidíš papírovou figurku", "Díváš se moc shora. Polož bradu na stůl, až se figurka schová za clonu."]

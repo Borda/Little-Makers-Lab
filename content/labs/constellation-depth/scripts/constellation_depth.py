@@ -1,4 +1,4 @@
-"""Hang five paper stars from a card and check what an eye on the floor sees from three places.
+"""Hang five paper stars under a card and check what an eye on the floor sees from three places.
 
 Purpose: Check the card, the four tubes, the five star positions and heights, and the order of the stars seen from the centre, 20 cm left and 20 cm right.
 Scope: Work in centimetres from the prepared geometry. Treat each star as a ball on a vertical thread, the eye as a point
@@ -70,8 +70,6 @@ def _check_layout(d, stars):
         for b in stars[i + 1 :]:
             if hypot(hypot(a["x"] - b["x"], a["y"] - b["y"]), a["z"] - b["z"]) < 2 * r + 0.5:
                 raise ValueError(f"The {a['name']} and {b['name']} stars touch")
-    if d["tube_height"] - min(s["hang"] for s in stars) < d["eye_height"] - 1:
-        raise ValueError("Keep the stars below the eye line so the card does not hide them")
 
 
 def _view(d, stars, label, eye_x):
@@ -80,8 +78,9 @@ def _view(d, stars, label, eye_x):
     seen = {}
     for s in stars:
         run = hypot(s["x"] - eye[0], s["y"] - eye[1])
-        top = max(s["z"] + d["star_radius"], eye[2])
-        if top >= d["tube_height"] - 0.5:
+        star_top = s["z"] + d["star_radius"]
+        under_edge = eye[2] + (star_top - eye[2]) * d["eye_distance"] / (d["eye_distance"] + s["y"])
+        if max(star_top, under_edge) >= d["tube_height"]:
             raise ValueError(f"The card hides the {s['name']} star from {label}")
         for tx in (-d["tube_x"], d["tube_x"]):
             for ty in d["tube_y"]:
@@ -118,13 +117,27 @@ def _check_views(d, stars):
     return views
 
 
+def _check_challenge(d):
+    """Check the 10-12 challenge: the yellow star moved straight back to the last line keeps its place from the
+    right."""
+    back = d["rows"][-1]
+    moved = [{**star, "row": back} if star["name"] == "yellow" else star for star in d["stars"]]
+    stars = _stars({**d, "stars": moved})
+    _check_layout(d, stars)
+    seen = _view(d, stars, "the right with yellow at the back", d["shift"])
+    order = sorted(seen, key=lambda name: seen[name]["across"])
+    if order != d["expected"]["centre"]:
+        raise ValueError(f"With yellow at the back the order from the right is {order}")
+    print("Yellow moved to the last line, from the right: " + ", ".join(order))
+
+
 def _frame(d, stars):
     """Build the card, the four tubes and the five stars on their threads."""
     kraft = material("Kraft card", (0.5, 0.32, 0.16), (0.4, 8, 6), 0.01)
     core = material("Roll core", (0.72, 0.58, 0.38), (0.3, 10, 8), 0.006)
     tape = material("Paper tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
     ink = material("Pencil line", (0.08, 0.08, 0.1), (10, 10, 10), 0.001)
-    thread = material("Cotton thread", (0.88, 0.86, 0.8), (14, 14, 14), 0.01)
+    thread = material("Cotton thread", (0.12, 0.2, 0.28), (14, 14, 14), 0.01)
     height, thick = d["tube_height"], d["card_thickness"]
     for tx in (-d["tube_x"], d["tube_x"]):
         for ty in d["tube_y"]:
@@ -143,7 +156,7 @@ def _frame(d, stars):
     ):
         raise ValueError("The card does not rest on the tubes at the planned height")
     for row in d["rows"]:
-        box("Row line", (0, row, height + thick + 0.01), (d["card_width"] - 2, 0.15, 0.02), ink, 0)
+        box("Row line", (0, row, height - 0.01), (d["card_width"] - 2, 0.15, 0.02), ink, 0)
     for s in stars:
         r = d["star_radius"]
         rubber = material(f"Paper {s['name']}", COLOURS[s["name"]], (30, 30, 30), 0.012, 0.8)
@@ -153,13 +166,14 @@ def _frame(d, stars):
         ball.data.materials.append(rubber)
         for face in ball.data.polygons:
             face.use_smooth = True
-        length = height + thick - (s["z"] + r)
+        length = height - (s["z"] + r)
         bpy.ops.mesh.primitive_cylinder_add(
             vertices=8, radius=d["thread_radius"], depth=length, location=(s["x"], s["y"], s["z"] + r + length / 2)
         )
         bpy.context.object.name = "Thread"
         bpy.context.object.data.materials.append(thread)
-        box("Tape", (s["x"], s["y"], height + thick + 0.03), (d["tape_square"], d["tape_square"], 0.06), tape, 0.01)
+        behind = s["y"] + d["tape_square"] / 2
+        box("Tape", (s["x"], behind, height - 0.03), (d["tape_square"], d["tape_square"], 0.06), tape, 0.01)
 
 
 def _floor_marks(d, views):
@@ -178,6 +192,7 @@ def assemble() -> None:
     stars = _stars(d)
     _check_layout(d, stars)
     views = _check_views(d, stars)
+    _check_challenge(d)
     floorboards(0)
     _frame(d, stars)
     _floor_marks(d, views)
@@ -185,5 +200,5 @@ def assemble() -> None:
         f"Card {d['card_width']:g} by {d['card_depth']:g} cm at {d['tube_height']:g} cm, "
         f"tubes {2 * d['tube_x']:g} cm apart, eye {d['eye_distance']:g} cm from the front edge"
     )
-    light((-70, -110, 150), (0, 6, 5), 180000, 120)
-    light((90, -40, 130), (0, 6, 5), 100000, 100)
+    light((-70, -110, 150), (0, 6, 5), 160000, 120)
+    light((90, -40, 130), (0, 6, 5), 90000, 100)

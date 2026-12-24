@@ -1,4 +1,5 @@
-# Centimetres. A tealight in a tin dish stands on paving. A hair dryer lies on its side with its nozzle at a chalk mark.
+# Centimetres. Two tealights in tin dishes stand on paving, one inside a ring of stones. A hair dryer lies on its side
+# with its nozzle at a chalk mark.
 dish_radius: 5
 dish_height: 2
 dish_wall: 0.08
@@ -13,10 +14,11 @@ stone_length: 8
 stone_depth: 6
 stone_height: 7
 clearance: 3
+lane_gap: 40
 max_joint: 1.5
 min_flame_cover: 2
 distances: [60, 40, 20]
-shown: 20
+shown: 40
 dryer_radius: 3.5
 dryer_length: 18
 nozzle_radius: 2.5
@@ -27,7 +29,7 @@ handle_height: 3.5
 min_dryer_gap: 5
 chalk_width: 1
 chalk_length: 14
+lid_radius: 6.5
 
 # Illustration only.
 slab: 40
-lid_radius: 11

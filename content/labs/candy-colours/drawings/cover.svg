@@ -1,32 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="198" viewBox="0 0 400 198">
-  <defs>
-    <g id="cherry">
-      <ellipse rx="17" ry="12" fill="#ac163e" stroke="#74152a" stroke-width="2"/>
-      <ellipse cy="-2" rx="15.5" ry="9.5" fill="#dd2042"/>
-      <path d="M-11 -4 Q-9 -8 -3 -8" fill="none" stroke="#ffb5af" stroke-width="3" stroke-linecap="round"/>
-    </g>
-    <g id="lemon">
-      <ellipse rx="17" ry="12" fill="#efa019" stroke="#945611" stroke-width="2"/>
-      <ellipse cy="-2" rx="15.5" ry="9.5" fill="#ffdf25"/>
-      <path d="M-11 -4 Q-9 -8 -3 -8" fill="none" stroke="#fff9cd" stroke-width="3" stroke-linecap="round"/>
-    </g>
-  </defs>
-  <ellipse cx="204" cy="111" rx="170" ry="84" fill="#dce8ee"/>
-  <path d="M26 94 C26 143 101 191 200 191 S374 143 374 94" stroke="#18384d" stroke-width="3" fill="#aac0cf"/>
-  <ellipse cx="200" cy="93" rx="174" ry="89" fill="#fffdf8" stroke="#18384d" stroke-width="3"/>
-  <ellipse cx="200" cy="93" rx="167" ry="85" fill="none" stroke="#225d9e" stroke-width="3"/>
-  <ellipse cx="200" cy="96" rx="136" ry="69" fill="#b9cddd" stroke="#6b96ac" stroke-width="2"/>
-  <ellipse cx="200" cy="100" rx="134" ry="65" fill="#dbf5ff" stroke="#5da4c4" stroke-width="1.5"/>
-  <path d="M90 73 Q112 49 170 43 M218 157 Q276 153 300 135" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
-  <use xlink:href="#lemon" x="161" y="65"/>
-  <use xlink:href="#cherry" x="239" y="65"/>
-  <use xlink:href="#cherry" x="122" y="100"/>
-  <use xlink:href="#lemon" x="278" y="100"/>
-  <use xlink:href="#lemon" x="161" y="135"/>
-  <use xlink:href="#cherry" x="239" y="135"/>
-  <path d="M122 100H278" stroke="#fff" stroke-width="5"/>
-  <path d="M122 100H278" stroke="#1c62a4" stroke-width="2.5"/>
-  <path d="M122 100l13 -5v10z M278 100l-13 -5v10z" fill="#1c62a4"/>
-  <rect x="177" y="86" width="46" height="27" rx="6" fill="white"/>
-  <text x="200" y="107" text-anchor="middle" fill="#1c62a4" font-family="Noto Sans, sans-serif" font-size="20" font-weight="bold">6 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" stroke-linecap="round" stroke-linejoin="round">
+  <title>Six sweets, red and yellow in turn, stand in a ring in a white plate of water</title>
+  <rect data-map="hide" x="1" y="1" width="758" height="328" rx="26" fill="#9CCFC9"/>
+  <path d="M71.8 158.0C85.6 250.0 214.4 314.1 380.0 316.7S674.4 250.0 688.2 158.0Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="3.4"/>
+  <ellipse cx="380.0" cy="158.0" rx="308.2" ry="132.5" fill="#D3E0E7"/>
+  <ellipse cx="376.3" cy="153.4" rx="301.3" ry="128.6" fill="#F4F8FA"/>
+  <ellipse cx="380.0" cy="158.0" rx="308.2" ry="132.5" fill="none" stroke="#4A6273" stroke-width="3.4"/>
+  <ellipse cx="380.0" cy="158.0" rx="239.2" ry="102.9" fill="#CDE9FB" stroke="#3F8FD0" stroke-width="2.72"/>
+  <path d="M190 112Q222 86 282 72M480 246Q540 236 572 212" fill="none" stroke="#F4FBFE" stroke-width="6"/>
+  <ellipse cx="311.0" cy="108.0" rx="37.7" ry="24.8" fill="#F4FBFE"/>
+  <ellipse cx="311.0" cy="106.6" rx="29.9" ry="17.9" fill="#E3A92B"/>
+  <ellipse cx="309.2" cy="103.9" rx="27.5" ry="15.8" fill="#FFD84A"/>
+  <ellipse cx="311.0" cy="106.6" rx="29.9" ry="17.9" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M292.6 101.5q3.7 -6.3 13.8 -7.5" fill="none" stroke="#FFF4C9" stroke-width="3.9"/>
+  <ellipse cx="449.0" cy="108.0" rx="37.7" ry="24.8" fill="#F4FBFE"/>
+  <ellipse cx="449.0" cy="106.6" rx="29.9" ry="17.9" fill="#C5362C"/>
+  <ellipse cx="447.2" cy="103.9" rx="27.5" ry="15.8" fill="#E84A3F"/>
+  <ellipse cx="449.0" cy="106.6" rx="29.9" ry="17.9" fill="none" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M430.6 101.5q3.7 -6.3 13.8 -7.5" fill="none" stroke="#FF9C8C" stroke-width="3.9"/>
+  <ellipse cx="242.0" cy="159.4" rx="37.7" ry="24.8" fill="#F4FBFE"/>
+  <ellipse cx="242.0" cy="158.0" rx="29.9" ry="17.9" fill="#C5362C"/>
+  <ellipse cx="240.2" cy="155.2" rx="27.5" ry="15.8" fill="#E84A3F"/>
+  <ellipse cx="242.0" cy="158.0" rx="29.9" ry="17.9" fill="none" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M223.6 152.9q3.7 -6.3 13.8 -7.5" fill="none" stroke="#FF9C8C" stroke-width="3.9"/>
+  <ellipse cx="518.0" cy="159.4" rx="37.7" ry="24.8" fill="#F4FBFE"/>
+  <ellipse cx="518.0" cy="158.0" rx="29.9" ry="17.9" fill="#E3A92B"/>
+  <ellipse cx="516.2" cy="155.2" rx="27.5" ry="15.8" fill="#FFD84A"/>
+  <ellipse cx="518.0" cy="158.0" rx="29.9" ry="17.9" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M499.6 152.9q3.7 -6.3 13.8 -7.5" fill="none" stroke="#FFF4C9" stroke-width="3.9"/>
+  <ellipse cx="449.0" cy="210.8" rx="37.7" ry="24.8" fill="#F4FBFE"/>
+  <ellipse cx="449.0" cy="209.4" rx="29.9" ry="17.9" fill="#C5362C"/>
+  <ellipse cx="447.2" cy="206.6" rx="27.5" ry="15.8" fill="#E84A3F"/>
+  <ellipse cx="449.0" cy="209.4" rx="29.9" ry="17.9" fill="none" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M430.6 204.3q3.7 -6.3 13.8 -7.5" fill="none" stroke="#FF9C8C" stroke-width="3.9"/>
+  <ellipse cx="311.0" cy="210.8" rx="37.7" ry="24.8" fill="#F4FBFE"/>
+  <ellipse cx="311.0" cy="209.4" rx="29.9" ry="17.9" fill="#E3A92B"/>
+  <ellipse cx="309.2" cy="206.6" rx="27.5" ry="15.8" fill="#FFD84A"/>
+  <ellipse cx="311.0" cy="209.4" rx="29.9" ry="17.9" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M292.6 204.3q3.7 -6.3 13.8 -7.5" fill="none" stroke="#FFF4C9" stroke-width="3.9"/>
+  <g data-role="dimension">
+    <path d="M242 158L518 158M242 146L242 170M518 146L518 170" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="380" y="147" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">6 cm</text>
+  </g>
 </svg>

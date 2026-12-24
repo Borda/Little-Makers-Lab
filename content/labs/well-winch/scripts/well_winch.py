@@ -1,16 +1,16 @@
 """Model a dry tabletop well with a pencil axle and a small suspended cup.
 
 Purpose: Check the frame holes, crank sweep and travel for all three start depths.
-    Also check the optional drum threaded on the same pencil for the narrowest roll and the widest can.
-Scope: Read centimetres from the well geometry and assemble the card walls, captured axle, crank,
-    line and cup. Treat the first layer of string as adjacent turns and let the cup hang vertically.
-    The line leaves the front of the drum as it does on the pencil, so a wide drum lets the cup hang out of the open front.
+    Also check the optional thick axle made from a corrugated strip rolled onto the same pencil.
+Scope: Read centimetres from the well geometry and assemble the card walls, captured axle, printed scale,
+    crank, tape stop, line and cup. Treat the first layer of string as adjacent turns and let the cup hang vertically.
+    The line leaves the front of the thick axle as it does on the pencil.
     Geometry does not establish available torque, attachment strength, cord friction or run counts.
 Usage: Run make model well-winch or make lab well-winch from the repository root.
 Outputs: Add the rigid parts, winding line, tabletop and lighting to the studio.
-    Report the drum's gaps to the box, the cup clearances and the turns for every start depth.
+    Report the thick axle's gaps to the box, the cup clearances and the turns for every start depth.
 Failure: Raise ValueError if any of the three positions interferes with the frame or consumes the line.
-    Raise ValueError if a drum rubs the box, the cup touches the drum or a wall, or the printed parts misfit.
+    Raise ValueError if the thick axle rubs the box, the cup touches it or a wall, or the printed parts misfit.
 Used by: The shared Blender studio for model checks and the lab and chapter opening views.
 """
 
@@ -149,29 +149,22 @@ def _check_fit(d, sides, axle, crank, bucket, barrel_y):
         print(f"Start {depth:g} cm below rim: floor clearance {lowest:.2f} cm, top cord clearance {space:.2f} cm")
 
 
-def _drum(d: dict, y: float, size: tuple[float, float], finishes: tuple) -> list[bpy.types.Object]:
-    """Cap a drum tube with two card discs threaded on the pencil.
+def _drum(d: dict, y: float, size: tuple[float, float], finish: bpy.types.Material) -> list[bpy.types.Object]:
+    """Roll the corrugated strip onto the pencil as a plain cylinder.
 
     Args:
         d: Lab dimensions in centimetres.
         y: Axle position from the open front towards the back of the box.
-        size: Outer drum diameter and drum length along the pencil.
-        finishes: Materials for the drum and for the card discs.
+        size: Outer diameter and length along the pencil.
+        finish: Material for the rolled strip.
 
     Returns:
-        The tube followed by its two end discs.
+        The rolled strip.
 
     Examples:
-        >>> parts = _drum(d, -1.5, (4, 10), (roll, card))  # doctest: +SKIP
+        >>> parts = _drum(d, 0, (3.5, 5), card)  # doctest: +SKIP
     """
-    diameter, length = size
-    tube_finish, disc_finish = finishes
-    z = d["axle_height"]
-    parts = [_tube("Drum tube", (0, y, z), diameter / 2, length, tube_finish)]
-    for sign in (-1, 1):
-        x = sign * (length + d["disc_card"]) / 2
-        parts.append(_tube("Drum end disc", (x, y, z), diameter / 2, d["disc_card"], disc_finish))
-    return parts
+    return [_tube("Thick axle", (0, y, d["axle_height"]), size[0] / 2, size[1], finish)]
 
 
 def _drum_gaps(d: dict, parts: list[bpy.types.Object]) -> tuple[float, float, float, float]:
@@ -267,101 +260,104 @@ def _drum_turns(d: dict, diameter: float, length: float) -> list[float]:
     return [depth / lift for depth in d["depths"]]
 
 
-def _check_printed_parts(d: dict) -> int:
-    """Fit the printed dial inside the crank tab and match the centring rings to the drum range.
+def _check_printed_parts(d: dict) -> None:
+    """Fit the handle foot on the crank disc, the disc beside the box and the scale inside it.
 
     Args:
         d: Lab dimensions in centimetres.
 
-    Returns:
-        The number of centring rings on the printed target.
-
     Raises:
-        ValueError: If the dial would reach the tab foot or the rings miss a drum size.
-
-    Examples:
-        >>> _check_printed_parts({"dial_diameter": 3.4, "handle_offset": 2.45, "tab_foot": 1,
-        ...     "drum_clearance": 0.2, "finder_rings": [4, 7], "finder_step": 0.5, "drum_diameters": [4, 6.8]})
-        7
+        ValueError: If a printed part overhangs its support or the scale does not fit the back wall.
     """
-    # The tab foot is centred handle_offset from the axle, so the dial may turn to any angle below it.
-    if d["dial_diameter"] / 2 + d["drum_clearance"] > d["handle_offset"] - d["tab_foot"] / 2:
-        raise ValueError("The printed dial must stay inside the foot of the crank tab")
-    low, high = d["finder_rings"]
-    count = (high - low) / d["finder_step"]
-    if low > min(d["drum_diameters"]) or high < max(d["drum_diameters"]) or not isclose(count, round(count)):
-        raise ValueError("The centring rings must span every drum in whole steps")
-    return round(count) + 1
+    reach = sqrt((d["handle_offset"] + d["tab_foot"] / 2) ** 2 + (d["tab_width"] / 2) ** 2)
+    if reach > d["wheel_diameter"] / 2:
+        raise ValueError("The foot of the handle must stay on the crank disc")
+    if d["wheel_diameter"] > d["frame_depth"]:
+        raise ValueError("The crank disc must stay within the side of the box")
+    if d["rim_height"] + 0.8 > d["frame_height"] - 2 * d["card"] or d["scale_width"] > d["frame_width"] / 2:
+        raise ValueError("The scale must stand inside the box beside the cup")
 
 
-def _drum_variants(d: dict, finishes: tuple) -> None:
-    """Check the drum for the narrowest roll and the widest can at each hole position, then hide it.
+def _rolled_diameter(d: dict, thickness: float) -> float:
+    """Estimate the diameter of the strip rolled onto the pencil from its edge area."""
+    return sqrt(d["axle_diameter"] ** 2 + 4 * d["strip_length"] * thickness / pi)
+
+
+def _drum_variants(d: dict, finish: bpy.types.Material) -> None:
+    """Check the thick axle for thin and thick corrugated card, then hide it.
 
     Args:
         d: Lab dimensions in centimetres.
-        finishes: Materials for the drum and for the card discs.
+        finish: Material for the rolled strip.
 
     Raises:
-        ValueError: If any drum, cup or printed part fails its fit check.
-
-    Examples:
-        >>> _drum_variants(d, (roll, card))  # doctest: +SKIP
+        ValueError: If the thick axle or the cup fails its fit check.
     """
-    rings = _check_printed_parts(d)
     pencil = [depth / (pi * (d["axle_diameter"] + d["line_diameter"])) for depth in d["depths"]]
     print(f"Pencil turns from {d['depths']} cm: " + ", ".join(f"{turn:.2f}" for turn in pencil))
-    for y in d["hole_offsets"]:
-        for size in zip(d["drum_diameters"], d["drum_lengths"], strict=True):
-            parts = _drum(d, y, size, finishes)
-            bpy.context.view_layer.update()
-            side, top, back, front = _drum_gaps(d, parts)
-            cup, (floor, rim, ahead) = _drum_cup(d, y, size[0])
-            turns = _drum_turns(d, *size)
-            for part in (*parts, cup):
-                part.hide_render = True
-                part.hide_set(True)
-            print(
-                f"Holes at {y:g} cm, drum {size[0]:g} × {size[1]:g} cm: gaps {side:.2f} side, {top:.2f} top, "
-                f"{back:.2f} back, {front:.2f} past the front; cup {floor:.2f} above the floor, {rim:.2f} below "
-                f"the drum, {ahead:.2f} past the front; turns " + ", ".join(f"{turn:.2f}" for turn in turns)
-            )
-    print(f"Printed dial {d['dial_diameter']:g} cm in {d['dial_marks']} parts, {rings} centring rings")
+    for thickness in d["strip_thickness"]:
+        size = (_rolled_diameter(d, thickness), d["strip_width"])
+        parts = _drum(d, 0, size, finish)
+        bpy.context.view_layer.update()
+        side, top, back, front = _drum_gaps(d, parts)
+        cup, (floor, rim, ahead) = _drum_cup(d, 0, size[0])
+        turns = _drum_turns(d, *size)
+        for part in (*parts, cup):
+            part.hide_render = True
+            part.hide_set(True)
+        print(
+            f"Strip {thickness:g} cm thick, axle {size[0]:.2f} cm: gaps {side:.2f} side, {top:.2f} top, "
+            f"{back:.2f} back, {front:.2f} past the front; cup {floor:.2f} above the floor, {rim:.2f} below "
+            f"the axle, {ahead:.2f} past the front; turns " + ", ".join(f"{turn:.2f}" for turn in turns)
+        )
 
 
 def assemble() -> None:
-    """Check a shoebox frame and leave the bucket at the middle start mark."""
+    """Check a shoebox frame and leave the bucket at the deepest start mark."""
     d = dimensions()
     w, h, depth, card = d["frame_width"], d["frame_height"], d["frame_depth"], d["card"]
-    z, y = d["axle_height"], -1.5
+    z, y = d["axle_height"], 0
     stock = material("Tan corrugated card", (0.57, 0.31, 0.13), (14, 14, 30), 0.043)
     sides = [_side("Left wall", -w / 2 + card / 2, d, y, stock), _side("Right wall", w / 2 - card / 2, d, y, stock)]
     box("Back panel", (0, (depth - card) / 2, h / 2), (w, card, h), stock, 0.08)
     for height in (card / 2, h - card / 2):
         box("End panel", (0, 0, height), (w, depth, card), stock, 0.08)
     blue = material("Blue line", (0.015, 0.19, 0.63), (15, 15, 15), 0.002)
-    box("Well rim mark", (0, depth / 2 - card - 0.02, d["rim_height"]), (w - 2 * card, 0.045, 0.23), blue, 0.008)
+    white = material("White paper", (0.86, 0.86, 0.82), (15, 15, 15), 0.002)
+    wide, wall = d["scale_width"], depth / 2 - card
+    scale_x = -w / 2 + card + 0.4 + wide / 2
+    paper_height = d["rim_height"] - card + 0.8
+    box("Depth scale", (scale_x, wall - 0.02, card + paper_height / 2), (wide, 0.03, paper_height), white, 0.004)
+    box("Well rim mark", (scale_x, wall - 0.05, d["rim_height"]), (wide, 0.03, 0.23), blue, 0.008)
     for start in d["depths"]:
-        box(
-            "Start mark",
-            (-w / 2 + 1.65, depth / 2 - card - 0.02, d["rim_height"] - start),
-            (1.45, 0.045, 0.16),
-            blue,
-            0.008,
-        )
+        box("Start mark", (scale_x, wall - 0.05, d["rim_height"] - start), (wide * 0.8, 0.03, 0.12), blue, 0.008)
 
     yellow = material("Yellow pencil", (0.88, 0.46, 0.04), (12, 12, 3), 0.01)
-    axle = _tube("Round pencil", (0, y, z), d["axle_diameter"] / 2, d["axle_length"], yellow)
-    x = d["axle_length"] / 2
-    crank = _tube("Card circle", (x + card / 2, y, z), d["wheel_diameter"] / 2, card, stock)
-    offset = d["handle_offset"]
+    # The crank end sticks out further, because it carries the disc and its tape.
+    wheel_x = w / 2 + d["wheel_gap"] + d["wheel_card"] / 2
+    end = wheel_x + d["wheel_card"] / 2 + d["pencil_end"]
+    axle = _tube("Round pencil", (end - d["axle_length"] / 2, y, z), d["axle_diameter"] / 2, d["axle_length"], yellow)
+    tape = material("Yellow tape", (0.95, 0.62, 0.10), (12, 12, 12), 0.004)
+    stop_x = -w / 2 - d["wheel_gap"] - 0.4
+    if end - d["axle_length"] >= stop_x - 0.4:
+        raise ValueError("The pencil needs room for the tape stop outside the left wall")
+    _tube("Tape stop", (stop_x, y, z), d["hole"] / 2 + 0.2, 0.8, tape)
+    paper = material("Cream paper", (0.90, 0.80, 0.55), (15, 15, 15), 0.002)
+    crank = _tube("Card circle", (wheel_x, y, z), d["wheel_diameter"] / 2, d["wheel_card"], paper)
+    offset, foot, face = d["handle_offset"], d["tab_foot"], wheel_x + d["wheel_card"] / 2
     handle = material("Teal handle", (0.025, 0.34, 0.31), (13, 13, 14), 0.018)
-    box("Crank tab foot", (x + card * 1.5, y, z + offset), (card, 2, 1), handle, 0.06)
-    box("Crank tab", (x + card * 2 + 1, y, z + offset + 0.34), (2, 2, card), handle, 0.06)
+    box("Crank tab foot", (face + 0.05, y, z + offset), (0.1, d["tab_width"], foot), handle, 0.02)
+    arm = d["tab_arm"]
+    box("Crank tab", (face + arm / 2, y, z + offset - foot / 2), (arm, d["tab_width"], 0.1), handle, 0.02)
+    for turn in (0.25, 0.75):
+        strip = box("Crank tape", (face + 0.03, y, z), (0.04, 0.6, 3.2), tape, 0.01)
+        if strip is not None:
+            strip.rotation_euler = (turn * pi, 0, 0)
 
     cord_radius = d["line_diameter"] / 2
     barrel = d["axle_diameter"] / 2 + cord_radius
-    string = material("Indigo cotton", (0.07, 0.04, 0.44), (20, 20, 15), 0.035)
-    top = d["rim_height"] - d["depths"][1]
+    string = material("Red cotton", (0.50, 0.04, 0.02), (20, 20, 15), 0.035)
+    top = d["rim_height"] - d["depths"][2]
     line_y = y - barrel
     bucket = _bucket(d, line_y, top)
     bail = d["bail_height"]
@@ -372,8 +368,8 @@ def assemble() -> None:
     _cord("Lifting line", [*helix, (0, line_y, top + bail)], cord_radius, string)
     bpy.context.view_layer.update()
     _check_fit(d, sides, axle, crank, bucket, y)
-    roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
-    _drum_variants(d, (roll, stock))
+    _check_printed_parts(d)
+    _drum_variants(d, stock)
     table = material("Cool grey table", (0.52, 0.68, 0.73), (11, 11, 11), 0.011)
     box("Table", (0, 0, -0.75), (150, 150, 1.5), table, 0.14)
     light((-20, -23, 35), (0, 0, 12), 16000, 14)

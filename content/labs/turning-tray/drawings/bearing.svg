@@ -1,20 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 182">
-  <rect x="4" y="4" width="532" height="174" rx="19" fill="#f3f5fc"/>
-  <circle cx="87" cy="91" r="63" fill="#e5b969" stroke="#80522f" stroke-width="4"/>
-  <circle cx="135" cy="91" r="8" fill="#ffffff" stroke="#80522f" stroke-width="3"/>
-  <circle cx="111" cy="133" r="8" fill="#ffffff" stroke="#80522f" stroke-width="3"/>
-  <circle cx="63" cy="133" r="8" fill="#ffffff" stroke="#80522f" stroke-width="3"/>
-  <circle cx="39" cy="91" r="8" fill="#ffffff" stroke="#80522f" stroke-width="3"/>
-  <circle cx="63" cy="49" r="8" fill="#ffffff" stroke="#80522f" stroke-width="3"/>
-  <circle cx="111" cy="49" r="8" fill="#ffffff" stroke="#80522f" stroke-width="3"/>
-  <path d="M163 40H519M163 111H519" stroke="#d4dfeb" stroke-width="3" stroke-dasharray="6 5"/>
-  <path d="M176 30h130v24H176Z M350 30h130v24H350Z" fill="#add5df" stroke="#32606c" stroke-width="4"/>
-  <path d="M175 58h132v13H175Z M349 79h132v13H349Z" fill="#b77c40" stroke="#80522f" stroke-width="4"/>
-  <path d="M349 75h132" stroke="#e5b969" stroke-width="4" stroke-dasharray="11 4"/>
-  <circle cx="378" cy="65" r="11" fill="#619bc6" stroke="#356e8f" stroke-width="3"/>
-  <circle cx="453" cy="65" r="11" fill="#619bc6" stroke="#356e8f" stroke-width="3"/>
-  <path d="M197 128h84M373 128h84" stroke="#256d9d" stroke-width="5"/>
-  <path d="M282 128l-16-9v18Z M458 128l-16-9v18Z" fill="#256d9d"/>
-  <text x="242" y="161" font-family="Noto Sans, sans-serif" font-weight="700" font-size="29" text-anchor="middle" fill="#194d71">0 ●</text>
-  <text x="418" y="161" font-family="Noto Sans, sans-serif" font-weight="700" font-size="29" text-anchor="middle" fill="#194d71">6 ●</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>Without marbles the tray rubs on the lid. On marbles it rolls</title>
+  <path d="M6 94H242" fill="none" stroke="#B9CDD5" stroke-width="5"/>
+  <path d="M11.0 74.5H14.0V86.0H234.0V74.5H237.0V90.5H11.0Z" fill="#C99555" stroke="#153449" stroke-width="2.5"/>
+  <rect x="29" y="81" width="190" height="5" rx="2" fill="#CDE9EC" stroke="#2A6372" stroke-width="2.5"/>
+  <path d="M34 85L44 89L54 85L64 89L74 85L84 89L94 85L104 89L114 85L124 89L134 85L144 89L154 85L164 89L174 85L184 89L194 85L204 89L214 85" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <path d="M90 52L158 52M148.9 45.79L158 52L148.9 58.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <text data-role="count" x="120" y="34" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">0 ×</text>
+  <circle cx="144" cy="23" r="11" fill="#548CB3" stroke="#153449" stroke-width="2"/>
+  <circle cx="140.5" cy="19.5" r="2.8" fill="#FFFFFF"/>
+  <path d="M258 94H494" fill="none" stroke="#B9CDD5" stroke-width="5"/>
+  <path d="M263.0 74.5H266.0V86.0H486.0V74.5H489.0V90.5H263.0Z" fill="#C99555" stroke="#153449" stroke-width="2.5"/>
+  <rect x="296" y="83" width="11" height="3" rx="0" fill="#F5D77A" stroke="#153449" stroke-width="1.2"/>
+  <rect x="325" y="83" width="12" height="3" rx="0" fill="#F5D77A" stroke="#153449" stroke-width="1.2"/>
+  <rect x="355" y="83" width="42" height="3" rx="0" fill="#F5D77A" stroke="#153449" stroke-width="1.2"/>
+  <rect x="415" y="83" width="12" height="3" rx="0" fill="#F5D77A" stroke="#153449" stroke-width="1.2"/>
+  <rect x="445" y="83" width="11" height="3" rx="0" fill="#F5D77A" stroke="#153449" stroke-width="1.2"/>
+  <circle cx="316" cy="78" r="8" fill="#548CB3" stroke="#153449" stroke-width="2"/>
+  <circle cx="313.4" cy="75.4" r="2" fill="#FFFFFF"/>
+  <circle cx="346" cy="78" r="8" fill="#548CB3" stroke="#153449" stroke-width="2"/>
+  <circle cx="343.4" cy="75.4" r="2" fill="#FFFFFF"/>
+  <circle cx="406" cy="78" r="8" fill="#548CB3" stroke="#153449" stroke-width="2"/>
+  <circle cx="403.4" cy="75.4" r="2" fill="#FFFFFF"/>
+  <circle cx="436" cy="78" r="8" fill="#548CB3" stroke="#153449" stroke-width="2"/>
+  <circle cx="433.4" cy="75.4" r="2" fill="#FFFFFF"/>
+  <rect x="281" y="65" width="190" height="5" rx="2" fill="#CDE9EC" stroke="#2A6372" stroke-width="2.5"/>
+  <path d="M342 52L410 52M400.9 45.79L410 52L400.9 58.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <text data-role="count" x="372" y="34" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">6 ×</text>
+  <circle cx="396" cy="23" r="11" fill="#548CB3" stroke="#153449" stroke-width="2"/>
+  <circle cx="392.5" cy="19.5" r="2.8" fill="#FFFFFF"/>
 </svg>

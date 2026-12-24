@@ -1,5 +1,5 @@
 title: Vlny na laně
-question: 🔮 Odhadni – Kolik oblouků se zvlní na švihadle při pomalém a při rychlejším kmitání?
+question: 🔮 Odhadni – Kolik oblouků vykouzlíš na švihadle pomalým kmitáním a kolik rychlým?
 materials:
   - item: 🧶 1 švihadlo
     detail: asi 3 m
@@ -8,41 +8,55 @@ materials:
     detail: 25 cm
   - item: 🟨 1 proužek pásky
     detail: 40 cm
+    alternative: čára křídou
 tools:
   - item: 🌳 Pevný sloupek
-    detail: nebo noha lavičky
+    detail: vyšší než tvůj pas
+    alternative: sloupek zábradlí
 steps:
-  - 🧑 Dospělý uváže 🧶 švihadlo ke 🌳 sloupku ve výšce tvého pasu.
-  - Volný konec přilož ke sloupku. 🧵 Do ohybu přivaž stužku.
-  - Drž konec v pase. Ustup, až se švihadlo narovná. 🧑 Popros o 🟨 pásku ke špičkám. Kmitej pomalu do stran. Spočítej oblouky.
-  - Vyber, kdy stužka podle tebe zůstane stát. Kmitej rychleji, pak ještě rychleji. ✅ Zapiš oblouky. Kde se stužka skoro nehýbe?
+  - 🧑 Dospělý uváže 🧶 švihadlo ke 🌳 sloupku ve výšce tvého pasu a k uzlu přidrží i volný konec.
+  - Natáhni přehnuté švihadlo. 🧵 Do ohybu přivaž stužku.
+  - Drž volný konec, ruku si jím neomotávej. Couvej, až se švihadlo narovná. 🟨 Nalep pásku před špičky.
+  - Tipni oblouky. Kdy bude stužka skoro stát? Kmitej rukou do stran pomalu, rychleji, ještě rychleji. Pokaždé napočítej do deseti a ✅ zapiš oblouky.
 rows: [Ruka, Můj tip, Oblouky (počet)]
 variants: [Pomalu, Rychleji, Ještě rychleji]
-reason: Ruka pošle po švihadle vlnu a sloupek ji odrazí. Ve správném tempu se vlny potkají a švihadlo se zvlní do oblouků. Mezi nimi stojí uzly. Stejně se chvěje struna.
-help: Uzel váže dospělý. Švihadlo neomotávejte kolem ruky ani krku. Okolí nechte volné, batolata mimo.
+reason: Sloupek vlnu vrátí převrácenou. Kde jedna vlna táhne doleva a druhá doprava, švihadlo skoro stojí. Mezi klidnými místy kmitá oblouk. Vyšel ti tip? Brnkni na kytaru. Kde struna stojí?
+help: Švihadlo nepatří kolem ruky ani krku. Batolata mimo. Zkoušejte na suchu, dál od schodů a silnice. Pak uzel rozvažte.
 challenges:
-  - Ohlas, když stužka stojí.
-  - Při kolika obloucích stála?
-  - Tipni počet při návratu k pomalému tempu. Začni u značky.
+  child: Při kolika obloucích stužka skoro stála? Najdi to tempo znovu a udrž ho do dvaceti.
+  teen: Převaž stužku do třetiny volné části. Tipni, při kolika obloucích bude skoro stát. Ověř to.
+easier: Mladší pomocník stojí stranou a volá „stojí!“, když se stužka skoro nehýbe.
+next: Vlny se potkaly na laně. Co udělají ve vodě?
 how: 🛠️ Připrav švihadlo
-why: 💡 Pochop uzly a oblouky
+why: 💡 Pochop klidná místa
 test: 🧪 Zkus tři tempa
 improve: 🚀 Vylepši pokus
 gap: Délka švihadla před uvázáním
 construction:
   - [
       "Uvaž ke sloupku",
-      "🧑 Dospělý ve výšce tvého pasu jednou ovine sloupek švihadlem a pevně ho uváže. Zatáhni za volný konec. Drží uzel?",
+      "Postav se ke sloupku a ukaž, kde máš pas. 🧑 Dospělý v té výšce jednou ovine švihadlo kolem sloupku a pevně ho uváže. Zatáhni za volný konec. Drží uzel?",
     ]
   - [
-      "Najdi střed",
-      "Přilož volný konec ke sloupku. Švihadlo se přehne napůl. 🧵 Do ohybu přivaž stužku. Visí stužka volně dolů?",
+      "Přelož napůl",
+      "🧑 Dospělý přidrží volný konec u uzlu. Je za tebou volno? Chyť švihadlo v ohybu a couvej, až jsou obě půlky rovné. Ohyb je střed volné části.",
     ]
   - [
-      "Vyznač místo",
-      "Drž volný konec v pase před sebou. Ustup, až se švihadlo narovná. 🧑 Popros dospělého, ať nalepí pásku na zem ke špičkám bot.",
+      "Přivaž stužku",
+      "Obtoč stužku kolem ohybu. Zavaž ji na dva uzly a zatáhni za oba konce. Pak švihadlo pusť z ohybu. Drží stužka na místě, když do ní šťouchneš?",
     ]
   - [
-      "Napni a drž",
-      "Postav se špičkami k pásce. Volný konec drž v pase. Napni švihadlo, ale netahej. Je stužka uprostřed mezi sloupkem a rukou?",
+      "Označ své místo",
+      "Drž volný konec před sebou v pase. Couvej, až se švihadlo narovná. Zůstaň stát na místě, konec polož a nalep pásku před špičky bot. Dotýkají se špičky pásky?",
     ]
+  - [
+      "Kmitej do stran",
+      "Rozhlédni se. Je kolem švihadla volno na dva velké kroky? Stůj u pásky a drž konec v pase. Pohybuj rukou doleva a doprava, pokaždé asi 20 cm. Měň jen tempo. Když se někdo přiblíží, přestaň.",
+    ]
+  - [
+      "Spočítej oblouky",
+      "Udrž tempo a pomalu napočítej do deseti. Teď se dívej od sloupku k ruce. Jeden oblouk vede od klidného místa k dalšímu. Sloupek a ruka jsou kraje. Kolik oblouků vidíš?",
+    ]
+checks:
+  - ["Švihadlo leží na zemi", "Couvej, až se narovná. Pásku přelep před špičky."]
+  - ["Švihadlo se jen klikatí", "Zpomal. Pak tempo zrychluj po troškách, až se oblouky ustálí."]

@@ -1,48 +1,64 @@
 title: Skládací panely družice
-question: 🔮 Odhadni – Jak daleko otevřeš panely, když anténu přesuneš?
+question: 🔮 Odhadni – Jak daleko rozložíš panel, když vedle družice postavíš anténu?
 materials:
-  - item: 📦 Krabička a kartonová podložka
-    detail: 6 × 6 × 4 cm, 30 × 20 cm
-  - item: 📄 Papír, 🟨 páska, zbytky kartonu
-    detail: 2× 3 × 1 cm a 10 × 1,5 cm
+  - item: 📦 Krabička
+    detail: asi 6 × 6 × 4 cm
+  - item: 📦 Silný karton
+    detail: podložka 30 × 20 cm
+  - item: 📦 Tenký karton
+    detail: 12 × 5 cm
+  - item: 📄 Papír A4 a 🟨 lepicí páska
 tools:
   - item: ✂️ Nůžky
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
 steps:
-  - Přilep krabičku doprostřed podložky. Ze dvou pásků 9 × 3 cm slož harmoniky. Přilep je k horním protějším hranám.
-  - Připrav anténu a držáky. Zasuň nožku do A. Tipni, kde pravý panel otevřeš celý.
-  - Rozkládej panel rovně ve výšce víka. Při dotyku zastav. Zapiš výsledek.
-  - ✅ Slož oba panely. Přesuň anténu do B a zkus totéž. Pak zopakuj pokus v A.
-rows: [Držák, Tip, Dotyk / rozložení]
-variants: [A, B, A znovu]
-reason: Anténa v cestě zastaví panel. Složené panely se vejdou do rakety a rozloží se až ve vesmíru.
-help: Podložku položte na stůl. Pomozte s řezáním silného kartonu. Pokus zastavte při dotyku.
-how: 🛠️ Sestav skládací družici
+  - Slož panely. Přilep je na krabičku a tu na podložku.
+  - Narýsuj stupnici. Vyrob anténu a držáky A a B. Zasuň anténu do A.
+  - Tipni, ke kterému číslu dojede konec panelu. Tip zapiš. Panel zvedni k víku a táhni rovně ven. Zastav, když narazí nebo je celý napnutý.
+  - ✅ Shora přečti nejbližší číslo a zapiš dosah. Panel slož. Přesuň anténu do B a zkus to znovu. Pak si vyber místo C, přilep tam třetí držák a zkus to i tam.
+rows: [Držák, Můj tip (cm), Dosah (cm)]
+variants: [A, B, C – moje místo]
+reason: Panel při rozkládání projíždí pruhem místa. Co v pruhu stojí, to ho zastaví. Vyšel ti tip? Stejně zastaví dveře židle v cestě. Skutečné panely letí složené, aby se vešly do rakety.
+help: Předem uřízněte podložku ze silného kartonu. Hlídejte práci s nůžkami.
+how: 🛠️ Sestav družici
 why: 💡 Pochop místo pro pohyb
-test: 🧪 Porovnej dva držáky
+test: 🧪 Porovnej tři místa
 improve: 🚀 Vylepši rozkládání
-gap: Místa pro anténu
+gap: Od krabičky k anténě
+easier: Mladší pomocník zavolá „stop“, když se panel dotkne antény.
+next: Panely jsou venku. Teď se podívej, nad čím družice letí.
 challenges:
-  - Ukaž první dotyk.
-  - Který držák dovolí výsuv?
-  - Tipni dosah bez antény. Změř.
+  child: O kolik centimetrů se liší dosah u A a u B?
+  teen: Vrať anténu do A. Zkracuj ji shora po 1 cm. Kdy panel projde nad ní?
 construction:
   - [
       Slož dva panely,
-      "Vystřihni dva papírové pásky 9 × 3 cm. Označ na každém 3 a 6 cm. První ohyb přehni dolů a druhý nahoru. Slož harmoniku naplocho.",
+      "Vystřihni dva papírové pásky 9 × 3 cm. Na každém označ 3 cm a 6 cm. V první značce ohni pásek dolů, ve druhé nahoru. Vznikne harmonika. Přejeď ohyby prstem a slož ji naplocho.",
     ]
   - [
-      Přilep závěsy,
-      "Krabičku přilep doprostřed podložky. Přilož krátkou hranu harmoniky k prostředku horní hrany krabičky. Přelep ten spoj zvenku. Na protější straně udělej totéž. Obě harmoniky se sklápějí k bokům.",
+      Přilep panely,
+      "Přilož složený panel k boku krabičky. Jeho volná krátká hrana je nahoře a na vnější straně. Srovnej ji s hranou víka. Přelep hranu páskou, půlka pásky drží na víku a půlka na panelu. Druhý panel přilep na protější bok.",
     ]
   - [
-      Připrav držáky,
-      "Z kartonu vystřihni anténu 10 × 1,5 cm a ohni 2 cm na nožku. Na pravé straně označ A ve směru panelu, 6 cm od krabičky. Označ B o 4 cm dál od sebe. Přes nožku přilož proužek kartonu 3 × 1 cm napříč směrem panelu. Přilep jen konce. Vytáhni nožku a stejně udělej druhý držák. Použij šablonu. 💡 Drží nožka příliš pevně? Uvolni pásku uprostřed držáku. Zkus nožku vysunout zprava a zase zasunout.",
+      Narýsuj stupnici,
+      "Přilep krabičku doprostřed podložky. Panely míří ke kratším stranám. Polož pravítko podél přední stěny, nulu srovnej s rohem krabičky. Narýsuj čáru 10 cm a udělej čárky po 1 cm. Připiš k nim čísla od 0 do 10.",
     ]
   - [
-      Vyzkoušej chod,
-      "Zasuň nožku antény z pravé strany pod držák až k ohybu. Zvedni složenou harmoniku do výšky víka. Táhni za volný konec ven. Při dotyku zastav. Po zkoušce harmoniku slož a sklop.",
+      Ohni anténu,
+      "Z tenkého kartonu vystřihni anténu 10 cm dlouhou a 15 mm širokou. Ohni poslední 2 cm. To je nožka. Pak vystřihni tři proužky 3 × 1 cm na držáky.",
     ]
+  - [
+      Přilep držáky,
+      "Postav anténu naproti středu panelu, 6 cm od krabičky. Nožka míří ke krabičce. Polož přes nožku proužek a přilep jen jeho konce. Napiš k němu A. Vytáhni nožku. Stejně udělej držák B, o 4 cm dál od stupnice. Pak zasuň anténu do A. Třetí proužek si nech na místo C.",
+    ]
+  - [
+      Rozlož panel nad stupnicí,
+      "Jednou rukou drž krabičku. Druhou zvedni složený panel do výšky víka. Chyť jeho volný konec za okraj a táhni ho pomalu rovně ven. Po zkoušce panel slož podle ohybů a sklop ho k boku.",
+    ]
+checks:
+  - [Nožka nejde zasunout pod držák, "Odlep pásku z prostředku proužku. Přilep jen oba konce."]
+  - [Panel jede šikmo, "Odlep ho. Srovnej jeho krátkou hranu s hranou víka a přilep ho znovu."]
 craft_link: Šablona
-craft_title: Panely, anténa a poloha držáků
-craft_hint: "Polož křížek do středu podložky. Přenes rohy krabičky i držáků. Modré hrany patří k sobě na víku. Ohýbej od modré hrany dolů a pak nahoru. Držáky obkresli na karton. Přilep jen žluté konce. Ohyb nožky patří k červené čáře."
+craft_title: Plán, panely, anténa a držáky
+craft_hint: "Nalep plán číslem 10 ke středu kratší strany podložky. Krabička patří na hnědý čtverec, modré hrany panelů k víku. Anténu a tři držáky obkresli na tenký karton. Ohyb antény patří k červené čáře. Přilep jen žluté konce držáků."

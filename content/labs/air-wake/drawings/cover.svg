@@ -1,49 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="445" viewBox="0 0 1000 445">
-  <title>Cardboard fan, two hanging threads and a sealed can</title>
-  <rect data-map="hide" x="4" y="4" width="992" height="437" rx="26" fill="#edf6f8"/>
-  <path d="M183 331L222 379L894 379L865 331Z" fill="#a5c2cf" opacity=".23"/>
-  <path d="M243 303H922" stroke="#7195a4" stroke-width="3" stroke-dasharray="9 10" opacity=".6"/>
-
-  <path d="M78 40L186 96V369L78 313Z" fill="#f4be65" stroke="#754c27" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M186 96L197 92V365L186 369Z" fill="#a5652d" stroke="#754c27" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M89 62L176 107M89 74L176 119M89 86L176 131M89 281L176 326M89 292L176 337" stroke="#ffe0a2" stroke-width="3" opacity=".7"/>
-  <path d="M217 172H304" fill="none" stroke="#225c86" stroke-width="7" stroke-linecap="round"/>
-  <path d="M288 159L309 172L288 185Z" fill="#225c86"/>
-
-  <g stroke-width="3">
-    <ellipse cx="535" cy="315" rx="33" ry="9" fill="#a66c3a" stroke="#744b2b"/>
-    <path d="M502 314Q524 289 568 314Q555 332 502 314Z" fill="#cd9356" stroke="#744b2b"/>
-    <path d="M529 101H541V309Q535 315 529 309Z" fill="#f3b84e" stroke="#7e5025"/>
-    <path d="M533 109V302" stroke="#ffde90"/>
-    <path d="M522 180V233" stroke="#a51a37" stroke-width="6" stroke-linecap="round"/>
-    <path d="M517 175H543V189H517Z" fill="#f2dfa0" stroke="#9e845c" stroke-width="2"/>
-
-    <path d="M619 134H741V302Q740 325 680 325Q620 325 619 302Z" fill="#25898b" stroke="#184c57" stroke-width="4"/>
-    <path d="M628 146Q640 151 649 152V305Q637 302 628 298Z" fill="#75c5be" opacity=".38"/>
-    <path d="M722 148L740 142V302L722 311Z" fill="#114f60" opacity=".28"/>
-    <path d="M619 284Q678 303 741 284V300Q681 320 619 300Z" fill="#eeba54"/>
-    <path d="M621 305Q678 328 739 305Q731 325 680 325Q632 325 621 305Z" fill="#bccfd5" stroke="#567385"/>
-    <ellipse cx="680" cy="134" rx="61" ry="22" fill="#bccfd5" stroke="#526d7d" stroke-width="4"/>
-    <ellipse cx="680" cy="134" rx="51" ry="14" fill="#b9c9cf" stroke="#e2ecef"/>
-    <path d="M661 128H682Q695 129 695 135Q694 141 682 141H661Q651 138 651 134Q651 130 661 128Z" fill="#dbe6e7" stroke="#5b7684"/>
-    <path d="M661 134H673" stroke="#5b7684" stroke-width="4" stroke-linecap="round"/>
-
-    <ellipse cx="835" cy="315" rx="33" ry="9" fill="#a66c3a" stroke="#744b2b"/>
-    <path d="M802 314Q824 289 868 314Q855 332 802 314Z" fill="#cd9356" stroke="#744b2b"/>
-    <path d="M829 101H841V309Q835 315 829 309Z" fill="#f3b84e" stroke="#7e5025"/>
-    <path d="M833 109V302" stroke="#ffde90"/>
-    <path d="M822 180V233" stroke="#a51a37" stroke-width="6" stroke-linecap="round"/>
-    <path d="M817 175H843V189H817Z" fill="#f2dfa0" stroke="#9e845c" stroke-width="2"/>
-  </g>
-
-  <g fill="none" stroke="#225c86" stroke-width="3">
-    <path d="M197 373V418M522 243V417M619 324V379M741 324V379M822 244V377" stroke-dasharray="6 6"/>
-    <path d="M205 398H257M459 398H515M529 365H612M749 365H815"/>
-    <path d="M878 184H850M878 319H870M877 193V311"/>
-  </g>
-  <path d="M197 398L209 392V404ZM522 398L510 392V404ZM522 365L534 359V371ZM619 365L607 359V371ZM741 365L753 359V371ZM822 365L810 359V371ZM877 184L871 196H883ZM877 319L871 307H883Z" fill="#225c86"/>
-  <text x="359" y="412" text-anchor="middle" fill="#163d5a" font-family="Noto Sans, sans-serif" font-size="47" font-weight="700">20 cm</text>
-  <text x="572" y="358" text-anchor="middle" fill="#163d5a" font-family="Noto Sans, sans-serif" font-size="47" font-weight="700">5 cm</text>
-  <text x="778" y="358" text-anchor="middle" fill="#163d5a" font-family="Noto Sans, sans-serif" font-size="47" font-weight="700">5 cm</text>
-  <text x="930" y="268" text-anchor="middle" fill="#163d5a" font-family="Noto Sans, sans-serif" font-size="47" font-weight="700" transform="rotate(-90 930 268)">8 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 258" stroke-linecap="round" stroke-linejoin="round">
+  <title>A cardboard fan stands before a thread, a drink can and a second thread</title>
+  <rect x="0" y="0" width="640" height="258" rx="10" fill="#EFF6F9"/>
+  <rect x="0" y="150" width="640" height="108" rx="10" fill="#D9E6EC"/>
+  <path d="M98.6 237.2L108.5 237.2L134.9 210.8L125.0 210.8Z" fill="#FFD93B" stroke="#8A5A12" stroke-width="1.82"/>
+  <path d="M208.6 237.2L218.5 237.2L244.9 210.8L235.0 210.8Z" fill="#FFD93B" stroke="#8A5A12" stroke-width="1.82"/>
+  <rect x="337.52" y="92" width="8.36" height="114.4" rx="0" fill="#FAC151"/>
+  <rect x="342.954" y="92" width="2.926" height="114.4" rx="0" fill="#DE9F2F"/>
+  <rect x="337.52" y="92" width="8.36" height="114.4" rx="1.672" fill="none" stroke="#8A5A12" stroke-width="2.08"/>
+  <path d="M321.9 224.0C320.8 209.7 329.6 202.0 341.7 202.0C353.8 202.0 362.6 209.7 361.5 224.0C356.0 230.1 327.4 230.1 321.9 224.0Z" fill="#CF8A57"/>
+  <path d="M360.6 224.0C356.0 229.5 328.5 229.5 323.0 224.0C337.3 225.1 351.6 220.7 354.9 208.6C359.3 213.0 360.9 218.5 360.6 224.0Z" fill="#B06C3E"/>
+  <path d="M321.9 224.0C320.8 209.7 329.6 202.0 341.7 202.0C353.8 202.0 362.6 209.7 361.5 224.0C356.0 230.1 327.4 230.1 321.9 224.0Z" fill="none" stroke="#8F4A26" stroke-width="2.6"/>
+  <path d="M341.7 136.0V169.0" fill="none" stroke="#FFFFFF" stroke-width="5.72"/>
+  <path d="M341.7 136.0V169.0" fill="none" stroke="#C5362C" stroke-width="3.12"/>
+  <rect x="334.88" y="123.9" width="13.64" height="12.1" rx="1" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.82"/>
+  <rect x="520.12" y="92" width="8.36" height="114.4" rx="0" fill="#FAC151"/>
+  <rect x="525.554" y="92" width="2.926" height="114.4" rx="0" fill="#DE9F2F"/>
+  <rect x="520.12" y="92" width="8.36" height="114.4" rx="1.672" fill="none" stroke="#8A5A12" stroke-width="2.08"/>
+  <path d="M504.5 224.0C503.4 209.7 512.2 202.0 524.3 202.0C536.4 202.0 545.2 209.7 544.1 224.0C538.6 230.1 510.0 230.1 504.5 224.0Z" fill="#CF8A57"/>
+  <path d="M543.2 224.0C538.6 229.5 511.1 229.5 505.6 224.0C519.9 225.1 534.2 220.7 537.5 208.6C541.9 213.0 543.5 218.5 543.2 224.0Z" fill="#B06C3E"/>
+  <path d="M504.5 224.0C503.4 209.7 512.2 202.0 524.3 202.0C536.4 202.0 545.2 209.7 544.1 224.0C538.6 230.1 510.0 230.1 504.5 224.0Z" fill="none" stroke="#8F4A26" stroke-width="2.6"/>
+  <path d="M524.3 136.0V169.0" fill="none" stroke="#FFFFFF" stroke-width="5.72"/>
+  <path d="M524.3 136.0V169.0" fill="none" stroke="#C5362C" stroke-width="3.12"/>
+  <rect x="517.48" y="123.9" width="13.64" height="12.1" rx="1" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.82"/>
+  <ellipse cx="433.0" cy="222.9" rx="33.5" ry="10.2" fill="#9FB3BF" stroke="#4A6273" stroke-width="2.1"/>
+  <path d="M396.7 103.0V218.5A36.3 10.2 0 0 0 469.3 218.5V103.0Z" fill="#45B8AC"/>
+  <path d="M453.0 103.0V226.9A36.3 10.2 0 0 0 469.3 218.5V103.0Z" fill="#2E968B"/>
+  <path d="M396.7 188.8A36.3 10.2 0 0 0 469.3 188.8V199.8A36.3 10.2 0 0 1 396.7 199.8Z" fill="#FAC151"/>
+  <path d="M408.3 123.9V156.9" fill="none" stroke="#B5EBE3" stroke-width="3.64"/>
+  <path d="M396.7 103.0V218.5A36.3 10.2 0 0 0 469.3 218.5V103.0Z" fill="none" stroke="#0B5A55" stroke-width="2.6"/>
+  <ellipse cx="433.0" cy="101.9" rx="36.3" ry="10.2" fill="#C5D3DB" stroke="#4A6273" stroke-width="2.6"/>
+  <ellipse cx="433.0" cy="102.5" rx="29.8" ry="7.7" fill="#E4ECF1"/>
+  <ellipse cx="433.0" cy="104.1" rx="10.9" ry="3.0" fill="#9FB3BF" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M92.0 239.9L92.0 74.9L141.5 25.4L146.4 25.4L96.9 74.9L96.9 239.9Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.6"/>
+  <path d="M96.9 239.9L146.4 190.4L146.4 25.4L96.9 74.9Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.6"/>
 </svg>

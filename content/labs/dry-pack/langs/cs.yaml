@@ -1,25 +1,26 @@
 title: Sáček s rolovacím uzávěrem
-question: 🔮 Odhadni – Kolik přehybů udrží kapesník suchý při polití?
+question: 🔮 Odhadni – Kolik přehybů sáčku udrží při polití kapesník suchý?
 materials:
-  - item: 🔳 3 stejné průhledné sáčky bez zipu
+  - item: 🎞️ 3 stejné průhledné sáčky bez zipu
     detail: třeba 15 × 22 cm
   - item: 🧾 6 papírových kapesníků a 💧 voda
 tools:
-  - item: 🧷 2 kolíčky, 🍽️ tác a lžička
-  - item: 📏 Pravítko a utěrka
+  - item: 🧷 6 kolíčků, 🍽️ tác a 🥄 čajová lžička
+  - item: 📏 Pravítko, 🖊️ lihový fix, utěrka a ✏️ tužka
 steps:
-  - Polož sáčky naplocho. Do každého dej na dno složený suchý kapesník jako výletní lístek. Vyber, kterému uzávěru ho svěříš.
-  - Srovnej hrany otvoru. Přehni je po 2 cm jednou, dvakrát či třikrát. Konce sepni kolíčky.
-  - 🧑 Na suchém tácu nalij ze stejné výšky 10 cm lžičku vody přes střed přehybu.
-  - ✅ Osuš sáček i ruce. Otevři. Zapiš, jestli je kapesník suchý, nebo mokrý. Opakuj se suchým sáčkem a novým kapesníkem.
-rows: [Přehyby, 1. stav, 2. stav]
-variants: [1 přehyb, 2 přehyby, 3 přehyby]
-reason: Každý přehyb stáčí cestu vody k otvoru. Dostala se voda dál u všech uzávěrů stejně?
-help: Na stole pomáhejte s vodou, při rozlití zastavte a utřete stůl. Sáčky držte mimo dosah malých dětí.
+  - Na dva sáčky nakresli fixem čáru 4 cm od otvoru. Do všech tří zasuň až na dno složený kapesník.
+  - Jeden sáček nepřehýbej. Dvěma polož okraj na čáru. Jeden z nich přehni ještě jednou. Konce všech sepni kolíčky.
+  - Zapiš tipy „suchý“, nebo „mokrý“. 🧑 Dospělý drží nad tácem sáček bez přehybu. Nalij 3 lžičky vody z 10 cm doprostřed uzávěru.
+  - ✅ Osuš sáček i ruce. Otevři ho, sáhni na kapesník a zapiš, jaký je. Pak zkus další sáčky.
+rows: [Uzávěr, Můj tip, Kapesník]
+variants: [Bez přehybu, 1 přehyb, 2 přehyby]
+reason: Bez přehybu míří otvor vzhůru. Jeden přehyb ho otočí dolů, druhý ho schová dovnitř. Voda teče dolů, a tak po přehybu steče ven. Vyšel ti tip? Stejně kryje kapsu bundy chlopeň.
+help: Držte sáček za boky pod kolíčky. Rozlitou vodu hned utřete. Sáčky nepatří na hlavu ani malým dětem.
+easier: Zkus jen sáček bez přehybu a sáček se dvěma přehyby.
+next: Přečteš mapu i přes mokrý obal?
 challenges:
-  - Ukaž, jestli lístek zůstal suchý.
-  - Byly oba lístky stejně suché?
-  - Tipni počet přehybů pro polití u kolíčku. Zkus nový lístek a stejnou dávku z 10 cm.
+  child: Změř na každém kapesníku nejdelší mokré místo. O kolik cm se liší?
+  teen: Vytři sáčky, dej do nich suché kapesníky a zavři je stejně. Tipni a zkus 10 lžiček.
 how: 🛠️ Přehni uzávěr
 why: 💡 Pochop cestu vody
 test: 🧪 Ověř suchý kapesník
@@ -27,18 +28,18 @@ improve: 🚀 Vylepši uzávěr
 gap: Šířka přehybu
 construction:
   - [
-      "Vlož kapesník",
-      "Polož tři stejné sáčky naplocho. Do každého zasuň jeden složený suchý kapesník až k uzavřenému dnu. U otvoru nech místo na přehyby.",
+      "Nakresli čáru",
+      "Polož sáček naplocho. U obou boků odměř od otvoru 4 cm a udělej fixem tečku. Spoj tečky podle pravítka. Stejnou čáru nakresli na druhý sáček. Třetí nech bez čáry. Pak do každého zasuň složený suchý kapesník až na dno.",
     ]
   - [
-      "Srovnej otvor",
-      "Přitiskni oba okraje otvoru k sobě. Odměř od nich 2 cm. Přehni obě vrstvy najednou směrem ke kapesníku a uhlaď přehyb po celé šířce.",
-    ]
-  - [
-      "Roluj stejným směrem",
-      "První sáček už nepřehýbej. Na druhém otoč celý přehyb ještě jednou, na třetím ještě dvakrát. Každý nový přehyb má opět 2 cm.",
+      "Přehni okraj",
+      "Na sáčku s čárou chyť obě vrstvy okraje a polož je přesně na čáru. Uhlaď první přehyb, má 2 cm. Je šikmý? Rozbal ho a zkus to znovu. Na druhém sáčku s čárou udělej totéž. Potom jeho přehnutý pruh otoč ještě jednou stejným směrem.",
     ]
   - [
       "Sepni oba konce",
-      "Připrav na suchý tác vždy jeden sáček. Kolíčky sevři všechny vrstvy na obou koncích přehybu. Střed nech volný. Na další sáček použij stejné kolíčky.",
+      "Stiskni kolíček a nasuň ho na konec přehybu přes všechny vrstvy. Druhý kolíček dej na opačný konec. Střed nech volný. Stejně sepni i okraj sáčku bez přehybu.",
+    ]
+  - [
+      "Polij uzávěr",
+      "🧑 Dospělý drží sáček oběma rukama za boky, kolíčky nahoře. Ty naber lžičku vody a pomalu ji vylij z 10 cm na střed uzávěru. Opakuj, až vyliješ 3 lžičky. Tác pak vytři utěrkou.",
     ]

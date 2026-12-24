@@ -3,41 +3,59 @@ question: 🔮 Predict – Which knot comes undone when you gently pull both end
 materials:
   - item: 🧶 3 matching non-stretch cords
     detail: 25 cm each
+  - item: 🟨 Sticky tape
+    detail: 3 strips 1 × 3 cm
 tools:
   - item: 📏 Ruler
   - item: ✂️ Scissors for the adult
+  - item: ✏️ Pencil
 steps:
-  - 🧑 Ask an adult for three equal lengths. Make a loop in the first and pass its end through the loop (1).
-  - In the second, pass only a fold of the end through the loop (2). Tie the third the same way as the second.
-  - Pick a gift knot. On the table, pull the loose ends gently apart. Stop when it opens or tightens.
-  - ✅ Record which knot held and which came undone. Did both trials with a fold give the same result?
-rows: [Pass through, My guess, "Holds?"]
-variants: [End, Fold, Fold again]
-reason: Did the whole end pass through the loop, or a fold? The loop holds a whole end, so the knot tightens. A fold draws back out, so it comes undone. A bow on a shoelace undoes the same way.
-help: Prepare short pieces. Supervise gentle pulls at the table. Keep string away from necks.
+  - 🧑 An adult cuts the cords and tape. Wrap tape around one end of each cord.
+  - Loop the first. Pull the whole taped end through.
+  - Loop the second. Push only a fold through. The tape stays outside. Tie the third like the second.
+  - Make a guess for each knot. On the table, pull both ends gently apart. Stop when it opens or tightens. Keep it away from your neck. ✅ Record which knots hold. Which knot will you put on a present?
+rows: [Through the loop, My guess, "Holds?"]
+variants: [Whole end, Fold, Fold again]
+reason: Was your guess right? The pull makes the loop grip the whole end, so the knot holds. But it draws a fold back out. The loop has nothing to grip, so the knot opens. A shoelace bow opens the same way.
+help: Cut the short cords and the tape. Supervise gentle pulls at the table. Keep the cord away from necks.
+easier: A younger helper pulls both ends and calls out what the knot did.
+next: You can tie knots. Now tie a loop that will not shrink.
 challenges:
-  - Call if your gift knot holds.
-  - How many looped knots came undone?
-  - Guess if the knot holds in thicker string. Pull as before.
+  child: Measure a cord with a knot that holds. How much shorter is it than untied?
+  teen: Push the taped end through the fold too. Guess what changes, then pull gently.
 how: 🛠️ Tie the knots
 why: 💡 Why a knot releases
 test: 🧪 Find out which holds
 improve: 🚀 Try more knots
-gap: String length
+gap: Cord length
 construction:
   - [
-      "Cross the ends",
-      "🧑 An adult prepares three 25 cm cords. Bend the first into an arch on the table. Bring the right end over the left towards the left side. Leave a large loop in the middle.",
+      "Mark the ends with tape",
+      "🧑 An adult cuts three 25 cm cords and three 1 × 3 cm strips of tape. Wrap a strip around one end of each cord. Press the tape on firmly. Leave the other end without tape.",
     ]
   - [
-      "Pass the whole end",
-      "Slip the end that lies on top at the crossing under the left side of the loop. Bring it all the way up through the opening. Leave the knot loose with both ends free.",
+      "Make a loop",
+      "Lay the cord on the table. Bend it into a large loop. Lay the taped end across the cord. The tape now lies on top.",
     ]
   - [
-      "Push a fold through",
-      "Start the second cord the same way. Double the upper end back. Slip just the fold under the left side and up through the opening. Leave the tip outside beside the other end.",
+      "Pull the whole end through",
+      "Slip the taped end under the nearer side of the loop. Bring it up inside the loop and lay it over the opposite side. All the tape is outside the loop. Do not tighten the knot yet.",
     ]
   - [
-      "Compare the three knots",
-      "Tie the third like the second. Lay them side by side. Look for a single tip through the first opening and a loop through each of the others. Find the two free ends on each cord.",
+      "Make a fold in the second",
+      "Take the second cord and make the same loop. Bend the taped end back along the cord. This makes a fold. Hold it between your fingers close to the bend.",
     ]
+  - [
+      "Push only the fold through",
+      "Slip the fold under the nearer side of the loop and bring it up inside. The tape stays outside. Tie the third cord the same way as the second.",
+    ]
+  - [
+      "Pull both ends",
+      "Lay the knot on the table. Take the taped end in one hand and the end without tape in the other. Pull slowly apart. Try all three knots just as gently.",
+    ]
+checks:
+  - [
+      "The end only lies on the loop",
+      "The end did not go under the side of the loop, so there is no knot. Slip it under the nearer side and bring it up inside the loop.",
+    ]
+  - ["The tape went through too", "Pull the taped end back out. Leave only the fold in the loop."]

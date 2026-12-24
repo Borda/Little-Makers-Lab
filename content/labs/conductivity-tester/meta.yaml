@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: conductivity-tester
 views:
-  preview: { position: [-9, -38, 42], target: [0, 0, 0.8], lens: 70, size: [1440, 900] }
-  lab: { position: [0, -38, 38], target: [0, 0, 0.9], lens: 68, size: [1440, 790] }
+  preview: { position: [0.9, -32, 33], target: [0.9, -1.5, 0.4], lens: 67, size: [1440, 900] }
+  lab: { position: [0.9, -32, 33], target: [0.9, -1.5, 0.4], lens: 67, size: [1440, 790] }
 minutes: 20
 age: 7–12
+next: series-bulbs
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: A · B · C
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

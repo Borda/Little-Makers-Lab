@@ -14,7 +14,7 @@ from itertools import product
 from math import isclose, pi
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 
@@ -69,15 +69,16 @@ def _settings(d, mat, across, along, shaft, books):
     ):
         raise ValueError("The mat must rest flat on both books with its window over the measured gap.")
 
-    # The key line reaches the upper face only after its tip clears the full paper stack.
+    # The key handle rests on the upper bolt only after the tip clears the full paper stack.
     lip = _bounds(along)[2][1]
     shaft_x, shaft_y, shaft_z = _bounds(shaft)
     if not (
         isclose(lip - shaft_z[0], d["key_insertion"], abs_tol=0.00001)
-        and 0 < shaft_z[0] < support < lip < shaft_z[1]
+        and 0 < shaft_z[0] < support
+        and isclose(shaft_z[1], lip, abs_tol=0.00001)
         and isclose(lip - support, 3 * thickness, abs_tol=0.00001)
     ):
-        raise ValueError("The key insertion line must reach the top face with the tip clear of the base and table.")
+        raise ValueError("The key handle must rest on the top bolt with the tip clear of the base and table.")
 
     rays = tuple(Vector((x, y, lip + 0.1)) for x, y in product(shaft_x, shaft_y))
     down = Vector((0, 0, -1))
@@ -97,7 +98,7 @@ def _settings(d, mat, across, along, shaft, books):
 
 
 def _letter(body, center, size, stock, rotation=(0, 0, 0)):
-    """Mark the cardboard part while keeping its mesh available for fit checks."""
+    """Mark the cardboard part and return the mark, so that it can move with the part."""
     text = bpy.data.curves.new(body, "FONT")
     text.body = body
     text.size = size
@@ -107,6 +108,7 @@ def _letter(body, center, size, stock, rotation=(0, 0, 0)):
     obj.location = center
     obj.rotation_euler = rotation
     obj.data.materials.append(stock)
+    return obj
 
 
 def assemble() -> None:
@@ -139,21 +141,30 @@ def assemble() -> None:
     width, length = d["key_shaft"]
     grip_width, grip_height = d["key_grip"]
     shaft = box("Key blade", (0, 0, tip + length / 2), (width, thickness, length), clay, 0)
-    box("Key handle", (0, 0, tip + length + grip_height / 2), (grip_width, thickness, grip_height), clay, 0)
+    handle = box("Key handle", (0, 0, tip + length + grip_height / 2), (grip_width, thickness, grip_height), clay, 0)
     bpy.context.view_layer.update()
     _settings(d, mat, across, along, shaft, books)
+    # The opening shows both bolts at mark 1 and the key beside the lock, so it does not give a passing pair away.
+    shift = -d["bolt_travel"]
+    along.location.y = shift
 
     for x, y in product((-6.5, 6.5), (-6.0, 6.0)):
         box("Paper tape", (x, y, height + thickness), (1.1, 0.52, 0.016), tape, 0.004)
     _letter("M", (5.9, -5.9, height + 1.1 * thickness), 0.66, ink)
     _letter("A", (4.5, 0.6, height + 2.1 * thickness), 0.68, ink)
-    _letter("B", (0.7, -4.7, top + 0.004), 0.71, ink)
-    _letter("K", (0, -thickness / 2 - 0.004, tip + length + 0.56), 0.79, ink, (pi / 2, 0, 0))
-    box("Depth line", (0, -thickness / 2 - 0.001, top), (width, 0.003, 0.065), ink, 0)
+    _letter("B", (0.7, -4.7 + shift, top + 0.004), 0.71, ink)
+    mark = _letter("K", (0, -thickness / 2 - 0.004, tip + length + 0.56), 0.79, ink, (pi / 2, 0, 0))
+    bpy.context.view_layer.update()
+    middle = Vector((0, 0, tip + length))
+    lay = (
+        Matrix.Translation((4.7, -9.4, thickness)) @ Matrix.Rotation(-pi / 2, 4, "Z") @ Matrix.Rotation(-pi / 2, 4, "X")
+    )
+    for part in (shaft, handle, mark):
+        part.matrix_world = lay @ Matrix.Translation(-middle) @ part.matrix_world
     # Centre lines extend along the visible ends of both strips to identify the key path even when a window is covered.
     for end in (-1, 1):
         box("A centre line", (end * 3.8, 0, height + 2.1 * thickness), (2.8, 0.045, 0.003), ink, 0)
-        box("B centre line", (0, end * 3.8, top + 0.004), (0.045, 2.8, 0.003), ink, 0)
+        box("B centre line", (0, end * 3.8 + shift, top + 0.004), (0.045, 2.8, 0.003), ink, 0)
     surface = material("Warm grey tabletop", (0.62, 0.60, 0.56), (9, 9, 9), 0.009, 0.87)
     box("Table", (0, 0, -1), (160, 140, 2), surface, 0.1)
     target = Vector((0, 0, height))

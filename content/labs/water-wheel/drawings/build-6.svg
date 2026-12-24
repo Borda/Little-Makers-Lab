@@ -1,13 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" fill="none" stroke="#193949" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-  <rect x="15" y="55" width="132" height="110" fill="#bde4f2"/>
-  <path d="M81 55V165" stroke-dasharray="6 6"/>
-  <text x="81" y="43" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">72 mm</text>
-  <text x="81" y="195" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">60 mm</text>
-  <path d="M163 110h46l-10 10m10 -10l-10 -10"/>
-  <rect x="236" y="120" width="132" height="80" fill="#edc181"/>
-  <path d="M236 120l66 -45l66 45" stroke="#17648c" stroke-width="8"/>
-  <circle cx="302" cy="111" r="8" fill="#bde4f2"/>
-  <circle cx="302" cy="111" r="4" fill="#edc181"/>
-  <rect x="231" y="115" width="16" height="24" fill="#ffdb59"/>
-  <rect x="357" y="115" width="16" height="24" fill="#ffdb59"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw a middle line on both tubs and stand them 10 cm apart</title>
+  <path d="M48.4 188.1L22.1 155.5L22.1 78.7L48.4 111.3Z" fill="#F6E3B4" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M48.4 188.1L116.6 170.0L116.6 93.2L48.4 111.3Z" fill="#E3C888" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M48.4 111.3L116.6 93.2L90.4 60.6L22.1 78.7Z" fill="#FFF4D6" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M82.5 102.3L56.2 69.6" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <g data-symbol="supplies/pen" transform="translate(106.5 78.3) scale(0.9 0.9)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
+</g>
+</g>
+<!-- end supplies/pen -->
+  </g>
+  <g data-role="dimension">
+    <path d="M19.5 75.41L53.62 66.37M17.96 69.61L21.04 81.21M52.09 60.57L55.16 72.17" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="35.5" y="57.4067" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">3 cm</text>
+  </g>
+  <path d="M164 130L190 130M180.9 123.8L190 130L180.9 136.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M267.3 216.0L202.6 135.5L202.6 131.1L267.3 211.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M267.3 216.0L401.4 180.5L401.4 176.1L267.3 211.6Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M267.3 211.6L401.4 176.1L336.7 95.6L202.6 131.1Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M269.6 141.0L255.6 123.5L255.6 82.3L269.6 99.8Z" fill="#F6E3B4" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M269.6 141.0L306.2 131.3L306.2 90.1L269.6 99.8Z" fill="#E3C888" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M269.6 99.8L306.2 90.1L292.2 72.6L255.6 82.3Z" fill="#FFF4D6" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M287.9 95.0L273.9 77.5" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M311.8 193.4L297.8 175.9L297.8 134.8L311.8 152.3Z" fill="#F6E3B4" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M311.8 193.4L348.4 183.7L348.4 142.6L311.8 152.3Z" fill="#E3C888" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M311.8 152.3L348.4 142.6L334.4 125.1L297.8 134.8Z" fill="#FFF4D6" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M330.1 147.4L316.1 129.9" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <g data-role="dimension">
+    <path d="M289.2 178.2L261.1 143.2M284.6 182L293.9 174.4M256.4 147L265.8 139.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="204" y="226" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">10 cm</text>
+  </g>
 </svg>

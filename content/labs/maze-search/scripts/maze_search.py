@@ -12,6 +12,7 @@ Used by: The shared studio during local geometry and illustrated lab builds.
 
 from math import hypot, isclose
 
+from geometry import beveled_cylinder
 from studio import box, dimensions, light, material
 
 
@@ -30,11 +31,10 @@ def assemble() -> None:
         if abs(x) + size / 2 > width / 2 or abs(y) + size / 2 > length / 2:
             raise ValueError("Each counter pose must fit on the paper")
 
-    paper = material("Cream drawing paper", (0.92, 0.83, 0.65), (10, 10, 16), 0.013)
-    graphite = material("Dark pencil", (0.036, 0.063, 0.082), (17, 17, 17), 0.013)
-    amber = material("Amber goal mark", (0.73, 0.28, 0.011), (7, 7, 7), 0.005)
-    green = material("Sea green wooden counter", (0.065, 0.52, 0.38), (11, 14, 14), 0.019)
-    table = material("Slate blue tabletop", (0.22, 0.41, 0.53), (4, 4, 11), 0.01)
+    paper = material("White drawing paper", (0.9, 0.89, 0.85), (10, 10, 16), 0.013)
+    marker = material("Teal marker line", (0.005, 0.17, 0.12), (17, 17, 17), 0.013)
+    orange = material("Orange wooden cube", (0.8, 0.15, 0.008), (11, 14, 14), 0.019)
+    table = material("Slate blue tabletop", (0.1, 0.25, 0.36), (4, 4, 11), 0.01)
     box("Paper", (0, 0, paper_z / 2), (width, length, paper_z), paper, 0.009)
     for left, right in d["edges"]:
         (x1, y1), (x2, y2) = points[left], points[right]
@@ -48,23 +48,23 @@ def assemble() -> None:
         for point in merged:
             forest[point] = merged
         box(
-            "Pencil corridor",
+            "Marker corridor",
             ((x1 + x2) / 2, (y1 + y2) / 2, paper_z + 0.005),
-            (max(dx, 0.11), max(dy, 0.11), 0.01),
-            graphite,
+            (max(dx, 0.3), max(dy, 0.3), 0.01),
+            marker,
             0.002,
         )
     if len(forest[0]) != len(points):
         raise ValueError("The starting point must reach each branch and the goal")
 
     for x, y in points[1:-1]:
-        box("Pencil point", (x, y, paper_z + 0.011), (0.28, 0.28, 0.021), graphite, 0.105)
+        beveled_cylinder("Marker point", (x, y, paper_z + 0.011), 0.45, 0.021, marker)
     for angle in (-0.7854, 0.7854):
-        mark = box("Goal cross", (*goal, paper_z + 0.013), (0.12, 1.04, 0.021), amber, 0.008)
+        mark = box("Goal cross", (*goal, paper_z + 0.013), (0.3, 2.2, 0.021), marker, 0.008)
         mark.rotation_euler.z = angle
-    box("Wooden counter", (*start, paper_z + size / 2), (size,) * 3, green, 0.11)
+    box("Wooden cube", (*start, paper_z + size / 2), (size,) * 3, orange, 0.11)
     box("Table", (0, 0, -1), (90, 90, 2), table, 0.1)
     print(f"Maze fit: {len(points)} distinct points; {len(d['edges'])} corridors of {step:g} cm; connected, no loops")
-    print(f"Counter footprint: {size:g} cm square; narrowest paper margin: {length / 2 - 1.5 * step - size / 2:.3f} cm")
-    light((-16, -12, 24), (0, 0, 0), 5900, 17)
-    light((10, 16, 18), (0, 0, 0), 4100, 14)
+    print(f"Cube footprint: {size:g} cm square; narrowest paper margin: {length / 2 - 1.5 * step - size / 2:.3f} cm")
+    light((-26, -20, 34), (0, 0, 0), 15000, 14)
+    light((24, 22, 30), (0, 0, 0), 7000, 14)

@@ -1,27 +1,31 @@
 title: Fáze Měsíce
-question: 🔮 Odhadni – Kde uvidíš největší kus osvětlené strany míčku?
+question: 🔮 Odhadni – Jaké tvary Měsíce uvidíš na míčku ve světle lampy?
 materials:
-  - item: ⚽ 1 bílý matný neprůsvitný míček
+  - item: ⚽ 1 bílý matný míček
+    detail: asi 12 cm, neprůsvitný
   - item: 🧻 1 rulička od toaletního papíru
+  - item: 📄 1 papír A4
 tools:
   - item: 🪔 1 LED lampička
     detail: teplé bílé světlo
   - item: ✏️ 1 tužka
+  - item: 📏 1 pravítko
 steps:
-  - 🧑 Doma u stolu ti dospělý rozsvítí lampu po levici. Nedívej se do světla.
-  - Postav ruličku šikmo vlevo. Posaď na ni míček. Ten hraje Měsíc, lampička je Slunce a ty se díváš ze Země.
-  - ✏️ Vyber tvar na měsíční pohlednici a načrtni tři tipy. Skloň se do výšky míčku a nakresli tvar světlé části.
-  - Přesuň míček i s ruličkou obloukem před sebe a pak šikmo vpravo. Kresli vždy ze stejného místa. Vyšel ti tip?
-rows: [Míček, Můj tip, Vidím]
-variants: [1. Šikmo vlevo, 2. Před sebou, 3. Šikmo vpravo]
-reason: Slunce osvětluje polovinu Měsíce. Jak Měsíc obíhá Zemi, vidíme z té poloviny různě velký kus. Tak vznikají fáze.
-help: V přítmí namiřte lampičku přes stůl na míček, mimo oči. Nechte ji na místě. Při oslnění ji vypněte.
+  - ✏️ Obkresli ruličku na papír šestkrát. Nahoře budou tři kroužky na tipy, dole tři na výsledky.
+  - Polož předloktí od kraje stolu šikmo k lampě. K prstům dej ruličku a na ni míček, to je místo 1. Nahoře vystínuj, co bude tmavé v místech 1, 2 a 3.
+  - 🧑 Dospělý zhasne a rozsvítí lampu. Nedívej se do ní. Bradu opři o pěst na stole. Dole vystínuj tmu.
+  - "Posuň ruličku s míčkem na místo 2, pak 3. Brada zůstane. Stínuj. Do tabulky zapiš tip i výsledek: svítí míň, půl, nebo víc?"
+rows: [Místo míčku, Můj tip, Vidím]
+variants: [1 – blíž k lampě, 2 – před tebou, 3 – dál od lampy]
+reason: Lampa svítí jen na stranu míčku, která je k ní. Po posunutí z ní vidíš víc, nebo míň. Vyšel ti tip? Slunce svítí na půlku Měsíce. Ten obíhá Zemi, a proto mění tvar.
+help: Vypnutou lampu dejte asi 60 cm vlevo od dítěte. Namiřte ji na míček, mimo oči. Nehýbejte s ní. Při oslnění ji vypněte.
 challenges:
-  - Ukaž zastávku pro měsíční pohlednici.
-  - Seřaď kresby podle šířky světlých částí.
-  - Tipni tvar mezi 1 a 2. Posuň po oblouku a srovnej šířku při stejném výhledu.
+  child: O kolik mm se na tvých kresbách liší nejširší a nejužší světlá část?
+  teen: Přidej kroužek pro místo mezi 1 a 2. Tipni šířku světlé části a změř ji.
+easier: Mladší dítě posouvá ruličku. Kde je podle něj míček nejsvětlejší?
+next: Světlá část se měnila. Mění se i strana, kterou vidíme?
 how: 🛠️ Postav model Měsíce
 why: 💡 Pochop fáze Měsíce
-test: 🧪 Vyzkoušej tři polohy
+test: 🧪 Vyzkoušej tři místa
 improve: 🚀 Vylepši svůj odhad
 gap: Průměr míčku asi

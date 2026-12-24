@@ -1,11 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="246" height="65" viewBox="0 0 246 65">
-  <rect x="28" y="6" width="210" height="54" rx="7" fill="#c7e9ef" stroke="#367386" stroke-width="2"/>
-  <path d="M4 35h43" stroke="#285879" stroke-width="2.5"/>
-  <path d="M45 29l8 6-8 6z" fill="#285879"/>
-  <path d="M111 30l7-9 13-4 11 4 5 8-7 8-17 2-12-5z" fill="#8f9388" stroke="#444d47" stroke-width="1.6"/>
-  <path d="M118 21l13-4 11 4 1 5-12 5-14-2z" fill="#bdc2b5"/>
-  <path d="M72 36q4-8 13-6-4 8-13 6zm60 15q4-8 13-6-4 8-13 6zm52-17q5-7 14-4-5 7-14 4z" fill="#d28d31" stroke="#794e27" stroke-width="1.2"/>
-  <text x="64" y="37" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#344967">A</text>
-  <text x="121" y="55" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#344967">B</text>
-  <text x="209" y="37" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16" fill="#344967">C</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 106" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water enters on the left. A lies before the stone, B beside it and C behind it</title>
+  <rect x="121.04" y="2.24" width="157.92" height="101.52" rx="14" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="124.8" y="6" width="150.4" height="94" rx="11" fill="#A9DBF0" stroke="#0B5A55" stroke-width="1.6"/>
+  <path d="M184.3 55.6Q183.6 51.6 186.1 46.9Q188.7 42.2 193.9 40.5Q199.1 38.9 204.7 40.1Q210.3 41.2 213.4 45.7Q216.4 50.2 215.3 55.6Q214.1 61.0 209.4 64.0Q204.7 67.1 198.6 66.4Q192.5 65.7 188.7 62.6Q185.0 59.6 184.3 55.6Z" fill="#B4BDBB" stroke="#4A6273" stroke-width="2"/>
+  <path d="M149.1 54.0C151.5 48.9 157.6 48.8 160.7 52.0C158.3 57.0 152.2 57.2 149.1 54.0Z" fill="#E08E32" stroke="#8F4A26" stroke-width="1.4"/>
+  <path d="M147.0 54.5L157.9 52.5" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+  <text data-role="part" x="154.88" y="78.78" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
+  <path d="M194.2 85.5C196.6 80.4 202.7 80.3 205.8 83.5C203.4 88.4 197.3 88.7 194.2 85.5Z" fill="#E08E32" stroke="#8F4A26" stroke-width="1.4"/>
+  <path d="M192.2 86.0L203.1 84.0" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+  <text data-role="part" x="183.34" y="92.65" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
+  <path d="M225.2 54.0C227.6 48.9 233.7 48.8 236.8 52.0C234.4 57.0 228.3 57.2 225.2 54.0Z" fill="#E08E32" stroke="#8F4A26" stroke-width="1.4"/>
+  <path d="M223.2 54.5L234.1 52.5" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+  <text data-role="part" x="247.68" y="61.16" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">C</text>
+  <path d="M74 53L136 53M127.7 47.35L136 53L127.7 58.65" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

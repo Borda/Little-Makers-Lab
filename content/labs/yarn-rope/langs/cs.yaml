@@ -1,42 +1,60 @@
 title: Stočený provázek
-question: 🔮 Odhadni – O kolik se příze při stáčení zkrátí?
+question: 🔮 Odhadni – O kolik milimetrů se příze při stáčení zkrátí?
 materials:
   - item: 🧶 3 kusy silné příze po 22 cm
-  - item: 🟨 Papírová páska
+  - item: 🟨 Papírová páska široká 2 cm, 2 kousky po 5 cm
 tools:
   - item: 📏 Pravítko 30 cm
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky pro dospělého
 steps:
-  - Levé konce přilep ke stolu a pravé slep k sobě. Nech mezi páskami 20 cm.
-  - 📏 Nulu pravítka dej k vnitřnímu okraji levé pásky. Tipni cíle na pravítku.
-  - Otoč pravou páskou 5× v jednom směru. Prameny lehce napínej.
-  - ✅ Drž pásku a zapiš délku. Přidej 5 otáček a měř znovu. Při smyčce přestaň.
-rows: [Otáčky, Tip (cm), Délka (cm)]
+  - Levé konce tří pramenů přilep ke stolu.
+  - Pravé konce slep do ouška 20 cm od levé pásky. Nahoře ouško označ tečkou.
+  - 📏 Nulu pravítka dej k levé pásce a zapiš tipy. Lehce táhni a otoč ouškem 5× jedním směrem. Otáčka končí tečkou nahoře.
+  - ✅ Přitiskni ouško ke stolu. Spočítej milimetry od ouška ke 20. Přidej 5 otáček a měř znovu. Při smyčce přestaň.
+rows: [Otáčky, Tip (mm), Zkrácení (mm)]
 variants: ["0", "5", "10"]
-reason: Pramen se ovíjí kolem středu jako točité schody. Po schodech je to dál než rovně, ale pramen se skoro neprotáhne, a tak se jeho konce přiblíží. Proto je zkroucené lano kratší.
+reason: Pramen se ovíjí kolem středu jako točité schody. Po schodech je to dál než rovně nahoru. Pramen se ale skoro neprotáhne, a tak přitáhne konce k sobě. Jak blízko byl tvůj tip? Stejně se zkrátí i prameny, ze kterých se stáčí silné lano.
 help: Nastříhejte přízi. Nechte ji na stole, mimo dosah krku.
+easier: Otoč ouškem jen 2× a sleduj, jak se barvy ovinou.
+next: Provázek máš. Teď hledej uzel, který ho pevně udrží.
 challenges:
-  - Ohlas dojezd ke značce.
-  - Kolik cm chybí po 5 otáčkách?
-  - Rozmotej přízi a tipni délku po 5 otočkách opačně.
+  child: O kolik mm zkrátilo provázek prvních 5 otáček a o kolik dalších 5?
+  teen: Rozmotej provázek. Tipni zkrácení po 5 otáčkách opačně a ověř ho.
 how: 🛠️ Stoč provázek
 why: 💡 Sleduj cestu pramene
-test: 🧪 Změř délku provázku
+test: 🧪 Změř zkrácení
 improve: 🚀 Zkus další stočení
 gap: Délka před stočením
 construction:
   - [
       "Srovnej tři prameny",
-      "🧑 Dospělý nastříhá tři kusy příze po 22 cm. Polož je vedle sebe na stůl dál od krku. Srovnej levé konce a podívej se, jestli pravé končí stejně daleko.",
+      "🧑 Dospělý nastříhá tři kusy příze po 22 cm. Polož je vedle sebe na stůl, dál od krku. Srovnej levé konce do jedné řady. Končí stejně daleko i vpravo?",
     ]
   - [
-      "Upevni levou stranu",
-      "Posuň levé konce těsně k sobě. Přes poslední 1 cm všech tří polož pásku napříč. Oba konce pásky přitlač ke stolu. Zkus, jestli žádná nit neklouže.",
+      "Přilep levé konce",
+      "Přisuň prameny těsně k sobě. Přes poslední 1 cm levých konců polož napříč pásku dlouhou 5 cm. Přitlač ji ke stolu nahoře i dole. Zatáhni za prameny. Drží?",
     ]
   - [
-      "Spoj pravé konce",
-      "Urovnej přízi bez křížení. Kolem posledního 1 cm pravých konců přehni pásku a slep ji k sobě. Vznikne ouško, kterým můžeš otáčet. Ke stolu ho nelep.",
+      "Slep ouško",
+      "Druhou pásku polož lepem nahoru. Pravé konce dej 1 cm přes její okraj, doprostřed spodní poloviny. Horní polovinu přehni dolů a stiskni. Od levé pásky k oušku má být 20 cm.",
+    ]
+  - [
+      "Nakresli tečku",
+      "Na horní stranu ouška udělej tužkou velkou tečku. Spodní stranu nech prázdnou. Podle tečky poznáš celou otáčku.",
     ]
   - [
       "Přilož pravítko",
-      "Lehce napni prameny. Srovnej nulu s vnitřní hranou levé pásky. Vnitřní hrana pravé pásky má být u 20 cm. Při otáčení ji nech posouvat podél pravítka.",
+      "Lehce napni prameny. Nulu pravítka přilož k hraně levé pásky, kde začíná příze. Hrana ouška má ležet u 20. Do řádku 0 zapiš 0 a do dalších řádků své tipy.",
     ]
+  - [
+      "Otáčej ouškem",
+      "Otoč ouškem, až je tečka zase nahoře. To je jedna otáčka. Udělej jich 5 stejným směrem a prameny drž lehce napnuté. Než ouško pustíš, chyť ho druhou rukou.",
+    ]
+  - [
+      "Spočítej milimetry",
+      "Přitiskni ouško prstem ke stolu. Od hrany ouška u příze počítej malé dílky až ke 20. Jeden dílek je 1 mm. Na obrázku je to 14 mm. Zapiš svůj výsledek. Pak přidej 5 otáček a měř znovu.",
+    ]
+checks:
+  - ["Vyskočila smyčka", "Vrať jednu otáčku a provázek jemně napni. Zapiš zkrácení a dál už netoč."]
+  - ["Jeden pramen visí", "Odlep ouško. Napni všechny prameny stejně a slep je znovu 20 cm od levé pásky."]

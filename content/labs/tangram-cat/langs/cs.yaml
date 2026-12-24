@@ -1,28 +1,62 @@
 title: Kočka z tangramu
-question: 🔮 Odhadni – Je kočka vyšší s ocasem nahoru, nebo dolů?
+question: 🔮 Odhadni – Kočka spustí ocas dolů. Co to udělá s její výškou?
 materials:
   - item: 📄 1 čtvrtka 12 × 12 cm
     alternative: kus krabičky
+  - item: 📄 1 list papíru A4
 tools:
   - item: 📏 Pravítko
     detail: aspoň 20 cm
   - item: ✏️ Tužka a pastelky
   - item: ✂️ Nůžky pro dospělého
 steps:
-  - 📏 Narýsuj síť 4 × 4 s políčky po 3 cm. Překresli silné čáry ze čtverce dole.
-  - 🧑 Popros dospělého, ať stříhá jen po silných čarách. Vybarvi obě strany dílků.
-  - Pojmenuj kočku. Zapiš tipy na výšku. Skládej tvary podle obrázků zleva. Vždy spoj všech 7 dílků hranami k sobě bez překrývání.
-  - ✅ Měř odspodu nahoru podle šipek. Výšku zapiš vedle tipu.
+  - 📏 Na čtvrtku narýsuj síť 4 × 4 s políčky po 3 cm. Obtáhni silné čáry podle obrázku.
+  - 🧑 Popros dospělého, ať stříhá jen po silných čarách. Vybarvi dílky, ocas z obou stran.
+  - Slož kočku ze všech 7 dílků. Přisuň hrany k sobě, nic nepřekrývej. Zapiš tři tipy na výšku. Pak pod tlapky přisuň papír.
+  - ✅ Pravítko přilož k uchu, nulu dej na kraj papíru. Přečti výšku. Překlop ocas, přisuň papír a měř znovu. Nakonec slož a změř čtverec.
 rows: [Tvar, Tip (cm), Výška (cm)]
-variants: [Ocas nahoru, Čtverec, Ocas dolů]
-reason: Dílky jen přesouváš, žádný nepřibude ani neubude. Proto pokryjí pořád stejnou plochu, i když se výška mění.
-help: Doma u stolu opravte chybné čáry před stříháním. Nůžky pak ukliďte.
+variants: [Ocas nahoru, Ocas dolů, Čtverec]
+reason: Vyšel ti tip? Spuštěný ocas sahá pod tlapky, a tak je kočka vyšší. Dílky ale jen přesouváš. Proto z nich zase složíš celý čtverec a zakryjí stejně velký kus stolu. Stejné je to se čtyřmi knihami v řadě a ve čtverci.
+help: Předem vystřihněte čtverec 12 × 12 cm. Před stříháním dílků opravte chybné čáry. Nůžky pak ukliďte.
 challenges:
-  - Ukaž divákovi uši. Najde je ve čtverci?
-  - O kolik centimetrů se liší výšky obou koček?
-  - Tipni výšku kočky po čtvrtotáčce. Otoč celý obrys a přeměř ho.
+  child: O kolik centimetrů se liší výšky obou koček?
+  teen: Přesuň jediný dílek tak, ať kočka co nejvíc vyroste. Tipni výšku a změř ji.
+easier: Mladší pomocník skládá kočku z hotových dílků přímo podle obrázku.
+next: Dílky ležely bez mezer. Sbalíš tak i svačinu do krabičky?
 how: 🛠️ Postav kočku ze sedmi dílků
 why: 💡 Pochop obsah
 test: 🧪 Vyzkoušej tři tvary
 improve: 🚀 Vylepši skládačku
-gap: Strana jednoho políčka
+gap: Rovná hrana ucha
+construction:
+  - [
+      "Narýsuj síť",
+      "Na každé straně čtverce udělej značky po 3, 6 a 9 cm. Protější značky spoj podle pravítka tenkou čarou. Vyjde ti 16 stejných políček.",
+    ]
+  - [
+      "Obtáhni silné čáry",
+      "Obtáhni čáry 1 až 5 silně podle obrázku. Začni čárou 1 z rohu do rohu. U každé další spočítej políčka. Napočítáš 7 dílků?",
+    ]
+  - [
+      "Předej nůžky dospělému",
+      "🧑 Dospělý rozstříhá čtverec po silných čarách. Tenké čáry nestříhá. Nůžky pak uklidí. Spočítej dílky, má jich být 7.",
+    ]
+  - [
+      "Vybarvi dílky",
+      "Vybarvi dílky podle kočky nahoře na první straně. Ocas otoč a vybarvi stejně i zezadu. Za chvíli ho budeš překlápět.",
+    ]
+  - [
+      "Slož kočku",
+      "Začni tělem ze tří větších trojúhelníků. Přidej žlutou hlavu a dvě oranžové uši. Nakonec přisuň ocas delší hranou k fialovému dílku. Nikde není mezera.",
+    ]
+  - [
+      "Změř výšku",
+      "Přisuň papír delší hranou těsně pod tlapky. Pravítko polož podél rovné hrany ucha. Nula leží na kraji papíru. Přečti číslo u špičky ucha a zapiš ho.",
+    ]
+  - [
+      "Překlop ocas",
+      "Odsuň papír dolů. Překlop ocas tak, aby horní špička mířila dolů. Ostatní dílky nech ležet. Přisuň papír rovně ke špičce ocasu a měř znovu. Pak slož čtverec podle obrázku na první straně a změř i ten.",
+    ]
+checks:
+  - ["U ocasu je schod", "Přilož ocas k fialovému dílku delší hranou. Míří jinam než na obrázku? Překlop ho."]
+  - ["Pravítko leží šikmo", "Srovnej ho s rovnou hranou ucha. Nulu vrať na kraj papíru."]

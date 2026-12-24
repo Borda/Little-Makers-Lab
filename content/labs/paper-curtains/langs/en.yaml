@@ -3,44 +3,60 @@ question: 🔮 Predict – What will the gap between curtains do when you blow i
 materials:
   - item: 📄 1 sheet of A4 paper
   - item: 📦 Thin cardboard
-    detail: 18 × 14 cm
+    detail: 17 × 20 cm
   - item: 🟨 Tape
+    detail: 2× 6 cm
 tools:
   - item: ✂️ Scissors
   - item: 📏 Ruler and ✏️ pencil
+  - item: 📚 Heavy book
 steps:
-  - 🧑 An adult marks and cuts a 5 × 8 cm notch centred on one card edge. Check it is 5 cm wide.
-  - ✂️ Cut two strips 8 × 16 cm. Fold 1 cm along one short edge of each strip.
-  - 🟨 Tape the folds on top by the notch. 🧑 Adult holds the frame level.
-  - ✅ Watch the bottom edges at rest, as you blow briefly down into the gap and once they settle. Write how the gap changes.
-
-rows: [When, My guess, Gap]
-variants: [A · Before, B · While blowing, C · After]
-reason: The fast jet in the gap drags air away. Air outside then pushes harder, so the curtains close in. So stand behind the line on a platform when a train passes.
-help: Mark and cut the notch and hold the frame at a table. Help with scissors. Stop if a strip comes loose.
+  - Mark a 5 × 8 cm notch in the middle of a shorter card edge. 🧑 An adult cuts it out.
+  - ✂️ Cut two paper curtains 8 × 16 cm. Fold 1 cm at the top of each.
+  - Lay half the card on a table under the book. 🟨 Tape the curtain folds beside the notch.
+  - Write your guess. Blow briefly down into the notch, gently (A), then rest and blow hard (B). ✅ Watch the lower edges. Write narrower, same or wider. Once they are still, fill in C and finish the pictures.
+rows: [Try, My guess, Gap]
+variants: [A · Gentle, B · Hard, C · At rest]
+reason: Were you right? Air speeds up in the narrow gap and pushes the curtains less than still air outside. So that air presses them together. Blow between two sheets in your hands too.
+help: Prepare the 17 × 20 cm card and cut the notch. Watch the scissors. Stop if the child feels dizzy.
 challenges:
-  - From the side call “opening” or “closing”.
-  - Compare the still gap before and after.
-  - Predict motion from higher up.
+  child: Measure the still gap before and after. How much do they differ?
+  teen: Blow just as hard from 10 and 20 cm above the card. What changes?
+easier: Someone older hangs the curtains. You blow and call “opening” or “closing”.
+next: Did your breath move the curtains? See how high it lifts a paper bag.
 how: 🛠️ Hang the curtains
 why: 💡 Understand air pressure
 test: 🧪 Predict the curtain motion
 improve: 🚀 Try more
-gap: Notch width
+gap: Gap between the curtains
 construction:
   - [
-      "Cut a notch",
-      "🧑 An adult leaves 6.5 cm at each end of the 18 cm edge, then marks and cuts a notch 5 cm wide, 8 cm deep between. Check it is 5 cm wide.",
+      "Mark the notch",
+      "On a shorter edge of the card, measure 6 cm from each corner. Draw an 8 cm line in from both marks and join the ends. 🧑 An adult cuts out the notch.",
     ]
   - [
-      "Fold the strips",
-      "Cut two matching 8 × 16 cm rectangles from the A4 sheet. Bend 1 cm of each short top edge at a right angle. 15 cm of paper hangs down.",
+      "Cut the curtains",
+      "Start in a corner of the A4 paper. Draw two 8 × 16 cm rectangles side by side and cut them out. Lay one on the other. Do they match?",
     ]
   - [
-      "Tape the tabs",
-      "Slide the strips into the notch. Rest the tabs on top of the card, one left, one right. Tape along each tab. Keep tape out of the gap.",
+      "Fold the top edge",
+      "Measure 1 cm from a short edge and draw a line. Hold the ruler along it and fold the edge to a right angle. Fold the second curtain the same way.",
     ]
   - [
-      "Let the strips hang",
-      "🧑 An adult holds the frame level about 22 cm above the table. Let the strips settle. Check they hang 5 cm apart, bottom edges clear of the table. Predict what changes when blowing from higher up. Keep the frame level, let the paper settle and give the same quick puff. Compare gaps.",
+      "Weigh down the card",
+      "Lay the card on the table with the notch towards you. Slide it 10 cm over the table edge. Put a heavy book on the back half. Does the card stay level when you let go?",
     ]
+  - [
+      "Tape a curtain",
+      "Stick 6 cm of tape on top of the fold. Let part of its width stick out. Lower the curtain through the notch until its fold rests on the card beside the notch. Press the tape down. Tape the second curtain opposite, with its fold facing the other way.",
+    ]
+  - [
+      "Measure the gap and blow",
+      "Wait until the curtains are still. Their lower edges should be 5 cm apart. Stand on the floor, lean over the notch and blow down once, briefly. As you blow, look through the notch at the lower edges of the curtains. Fill in row C once they hang still again. Has a curtain come loose or do you feel dizzy? Stop.",
+    ]
+checks:
+  - [
+      The curtains hang at an angle and touch.,
+      Peel off the tape. Line up the fold with the notch edge and tape it again.,
+    ]
+  - [The card falls over the table edge., Put a heavy book on the back half of the card.]

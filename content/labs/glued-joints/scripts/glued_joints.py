@@ -1,64 +1,52 @@
-"""Assemble three paper lap joints and measure their bonded areas.
+"""Assemble a chain of four paper strips and measure its three bonded areas.
 
-Purpose: Give the glued-joints card a tabletop model of the three glued specimens.
-Scope: Read centimetre measurements from out/geometry.json and place the paper strips, glue layers and grip marks.
+Purpose: Give the glued-joints card a tabletop model of the glued paper chain.
+Scope: Read centimetre measurements from out/geometry.json and place the paper strips and glue layers.
 Usage: Run make model glued-joints from the repository root or use the illustrated lab build to request renders.
-Outputs: Provide the shared studio with a scene and report the overlap, contact area and grip spacing for each pair.
-Failure: Raise an error when the measured paper and glue surfaces or the grip marks do not fit their intended positions.
-Used by: The glued-joints lab opening and the geometry verification workflow. The scene represents the dry layout only.
+Outputs: Provide the shared studio with a scene and report the overlap and contact area of each joint and the chain length.
+Failure: Raise an error when the measured paper and glue surfaces do not fit their intended positions.
+Used by: The glued-joints lab opening and the geometry verification workflow. The scene represents the layout only.
 """
 
-from math import isclose
+from math import isclose, radians
 
 from geometry import box_bounds
+from mathutils import Matrix
 from studio import box, dimensions, light, material
 
 
 def assemble() -> None:
-    """Place strips on the table and check all three overlap configurations."""
+    """Place the chain on the table and check all three overlaps."""
     d = dimensions()
     length, width, thickness = d["strip_length"], d["strip_width"], d["paper_thickness"]
-    glue = d["glue_thickness"]
-    lower = material("Ivory paper", (0.87, 0.76, 0.52), (20, 20, 20), 0.001)
-    upper = material("White paper", (0.93, 0.91, 0.80), (20, 20, 20), 0.001)
-    adhesive = material("Dry school glue", (0.51, 0.63, 0.47), (15, 15, 15), 0.001)
-    graphite = material("Pencil marks", (0.08, 0.12, 0.15), (10, 10, 10), 0.001)
-    for row, overlap in enumerate(d["overlaps"], start=-1):
-        y = row * d["row_pitch"]
-        shift = (length - overlap) / 2
-        left = box("Lower strip", (-shift, y, thickness / 2), (length, width, thickness), lower, 0)
-        right_z = thickness + glue
-        right = box("Upper strip", (shift, y, right_z + thickness / 2), (length, width, thickness), upper, 0)
-        bond = box("Lap glue", (0, y, thickness + glue / 2), (overlap, width, glue), adhesive, 0)
-        grip = overlap / 2 + d["grip_offset"]
-        marks = [
-            box("Grip mark", (x, y, top + 0.001), (0.04, width * 0.92, 0.002), graphite, 0)
-            for x, top in [(-grip, thickness), (grip, right_z + thickness)]
-        ]
-        lx, ly, lz = box_bounds(left)
-        rx, ry, rz = box_bounds(right)
-        bx, by, bz = box_bounds(bond)
-        measured = min(lx[1], rx[1]) - max(lx[0], rx[0])
-        checks = (
-            (measured, overlap),
-            (bx[0], rx[0]),
-            (bx[1], lx[1]),
-            (by[0], ly[0]),
-            (by[1], ry[1]),
-            (by[1] - by[0], width),
-            (bz[0], lz[1]),
-            (bz[1], rz[0]),
-        )
-        mark_x = [sum(box_bounds(mark)[0]) / 2 for mark in marks]
-        if not (
-            all(isclose(actual, target, abs_tol=0.00001) for actual, target in checks)
-            and lx[0] < mark_x[0] < bx[0] < bx[1] < mark_x[1] < rx[1]
-            and isclose(mark_x[1] - mark_x[0] - measured, 2 * d["grip_offset"], abs_tol=0.00001)
-        ):
-            raise ValueError(f"{overlap:g} cm lap or pull marks do not fit the strip meshes")
-        print(
-            f"Lap verified: {measured:g} cm × {width:g} cm = {measured * width:g} cm², grip span {mark_x[1] - mark_x[0]:g} cm"
-        )
+    glue, overlaps = d["glue_thickness"], d["overlaps"]
+    white = material("White paper", (0.93, 0.92, 0.88), (20, 20, 20), 0.001)
+    orange = material("Orange paper", (0.93, 0.45, 0.12), (20, 20, 20), 0.001)
+    adhesive = material("School glue", (0.51, 0.63, 0.47), (15, 15, 15), 0.001)
+    total = (len(overlaps) + 1) * length - sum(overlaps)
+    start, strips, bonds = -total / 2, [], []
+    for index, overlap in enumerate([*overlaps, 0]):
+        bottom = index * (thickness + glue)
+        center = (start + length / 2, 0, bottom + thickness / 2)
+        strips.append(box("Paper strip", center, (length, width, thickness), orange if index % 2 else white, 0))
+        if overlap:
+            place = (start + length - overlap / 2, 0, bottom + thickness + glue / 2)
+            bonds.append(box("Joint glue", place, (overlap, width, glue), adhesive, 0))
+        start += length - overlap
+    for lower, upper, bond, overlap in zip(strips, strips[1:], bonds, overlaps, strict=False):
+        (lx, _, lz), (ux, uy, uz), (bx, by, bz) = box_bounds(lower), box_bounds(upper), box_bounds(bond)
+        checks = ((lx[1] - ux[0], overlap), (bx[0], ux[0]), (bx[1], lx[1]), (by[1] - by[0], uy[1] - uy[0]))
+        contacts = ((bz[0], lz[1]), (bz[1], uz[0]))
+        if not all(isclose(actual, target, abs_tol=0.00001) for actual, target in checks + contacts):
+            raise ValueError(f"{overlap:g} cm joint does not fit the strip meshes")
+        print(f"Joint verified: {overlap:g} cm × {width:g} cm = {overlap * width:g} cm²")
+    measured = box_bounds(strips[-1])[0][1] - box_bounds(strips[0])[0][0]
+    if not isclose(measured, total, abs_tol=0.00001):
+        raise ValueError(f"Chain measures {measured:g} cm instead of {total:g} cm")
+    print(f"Chain length {measured:g} cm")
+    turn = Matrix.Rotation(radians(d["display_angle"]), 4, "Z")
+    for part in strips + bonds:
+        part.matrix_world = turn @ part.matrix_world
     surface = material("Blue tabletop", (0.08, 0.27, 0.36), (11, 11, 11), 0.015)
     box("Table", (0, 0, -0.5), (100, 100, 1), surface, 0)
     light((-16, -8, 24), (0, 0, 0), 6200, 16)

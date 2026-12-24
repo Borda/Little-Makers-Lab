@@ -1,19 +1,20 @@
-"""Assemble an opaque bowl, a coin, and the water levels for the refraction card.
+"""Assemble an opaque bowl with a marked strip of tape, a coin and a cup of water for the refraction card.
 
-Purpose: Give the illustrator a centimetre-scale setup and check that all still-water levels fit.
+Purpose: Give the illustrator a centimetre-scale setup and check that both water levels fit.
 Scope: Make a slightly tapered bowl on a spill tray. Keep the coin fixed at its centre through all trials.
-    The saved scene illustrates the highest water level from above. Its viewpoint differs from the child's
-    low observation point. The geometry checks do not predict whether the rim hides the coin.
+    The saved scene shows the dry bowl before the test, so the picture does not give the result away.
+    The sight line check assumes flat water, one eye and a thin coin that has just vanished behind the rim.
 Usage: Run make model coin-refraction or make render coin-refraction from the repository root.
-Outputs: Populate the shared Blender scene with the bowl, coin, highest water layer and tray.
-Failure: Raise ValueError if the coin misses the floor, the bowl exceeds the tray or a water level reaches the rim.
+Outputs: Populate the shared Blender scene with the bowl, tape strip, coin, tray and a cup of water.
+Failure: Raise ValueError if a part misses its place, a water level reaches the rim or the coin stays hidden at 4 cm.
 Used by: Standalone, chapter and book builds through the shared studio.
 """
 
-from math import cos, isclose, pi, sin
+from math import asin, atan2, cos, isclose, pi, sin, tan
 
 import bpy
-from geometry import evaluated_box_bounds
+from geometry import evaluated_box_bounds, mesh_object
+from liquids import clear_wall, liquid
 from studio import box, dimensions, light, material
 
 
@@ -41,8 +42,58 @@ def _lathe(name, profile, finish, *, caps=False):
     return part
 
 
+def _visible_share(radius: float, depth: float, coin: float, water: float) -> float:
+    """Return the visible share of the coin when the rim just hid all of it in the dry bowl."""
+    angle = atan2(radius + coin / 2, depth)
+    below = asin(sin(angle) / 1.333)
+    nearest = -radius + (depth - water) * tan(angle) + water * tan(below)
+    return max(0.0, min(1.0, (coin / 2 - nearest) / coin))
+
+
+def _marked_strip(d: dict, foot: float, floor: float) -> None:
+    """Lay the strip along the inside of the far wall and draw its two level marks."""
+    rise = d["bowl_diameter"] / 2 - foot
+    half = d["strip_width"] / 2
+
+    def band(name, low, high, half_width, lift, finish):
+        def at(x, z, off):
+            return (x, foot + rise * z / d["bowl_depth"] - 0.09 - off, floor + z)
+
+        corners = [(-half_width, low), (half_width, low), (half_width, high), (-half_width, high)]
+        front = [at(x, z, lift) for x, z in corners]
+        back = [at(x, z, lift - 0.02) for x, z in corners]
+        faces = [(0, 1, 2, 3), (7, 6, 5, 4), (0, 4, 5, 1), (1, 5, 6, 2), (2, 6, 7, 3), (3, 7, 4, 0)]
+        return mesh_object(name, front + back, faces, finish)
+
+    tape = material("Yellow masking tape", (0.92, 0.63, 0.10), (12, 12, 12), 0.004)
+    ink = material("Marker line", (0.02, 0.03, 0.06), (12, 12, 12), 0)
+    strip = band("Tape strip", 0.03, d["strip_length"] - 0.25, half, 0.02, tape)
+    for level in d["water_depths"][1:]:
+        band("Level mark", level - 0.06, level + 0.06, half * 0.85, 0.045, ink)
+    _, (_, back), (base, top) = evaluated_box_bounds(strip)
+    if back > foot + rise or base < floor or top > floor + d["bowl_depth"]:
+        raise ValueError("The strip must stay on the inside wall below the rim")
+
+
+def _cup_of_water(d: dict) -> None:
+    """Stand a clear cup beside the tray with enough water for the deeper level."""
+    x, radius, height = d["tray_width"] / 2 + 6.5, d["cup_diameter"] / 2, d["cup_height"]
+    clear = material("Clear plastic cup", (0.85, 0.95, 1), (1, 1, 1), 0)
+    clear_wall(clear)
+    water = material("Clear water", (0.19, 0.61, 0.78), (1, 1, 1), 0)
+    liquid(water, tint=(0.40, 0.75, 0.94), ripple=0.02)
+    low = 0.8 * radius
+    cup = _lathe("Cup", [(low, 0), (radius, height), (radius - 0.12, height), (low - 0.12, 0.2)], clear, caps=True)
+    fill = 0.8 * height
+    wide = low + (radius - low) * fill / height - 0.13
+    pool = _lathe("Water in the cup", [(low - 0.13, 0.21), (wide, fill)], water, caps=True)
+    for part in (cup, pool):
+        part.location.x = x
+        part.location.y = -1.5
+
+
 def assemble() -> None:
-    """Check the bowl, coin and all three water levels before saving the full trial."""
+    """Check the bowl, coin and both water levels before saving the dry setup."""
     d = dimensions()
     wall = d["bowl_wall"]
     dry_base = d["tray_base"]
@@ -50,14 +101,14 @@ def assemble() -> None:
     rim = floor + d["bowl_depth"]
     radius = d["bowl_diameter"] / 2
     foot_radius = 0.82 * radius
-    teal = material("Dark teal bowl", (0.025, 0.31, 0.32), (20, 20, 20), 0.004, 0.3)
+    teal = material("Dark teal plastic bowl", (0.025, 0.31, 0.32), (20, 20, 20), 0.004, 0.3)
     bowl = _lathe(
         "Opaque bowl",
         [(foot_radius + wall, dry_base), (radius + wall, rim), (radius, rim), (foot_radius, floor)],
         teal,
         caps=True,
     )
-    tray_mat = material("Sand coloured tray", (0.77, 0.57, 0.28), (18, 19, 20), 0.006, 0.45)
+    tray_mat = material("Sand coloured wooden tray", (0.77, 0.57, 0.28), (18, 19, 20), 0.006, 0.45)
     w, h, lip = d["tray_width"], d["tray_depth"], d["tray_lip"]
     tray = box("Tray floor", (0, 0, dry_base / 2), (w, h, dry_base), tray_mat, 0.07)
     for side in (-1, 1):
@@ -81,13 +132,7 @@ def assemble() -> None:
     dry, low, high = d["water_depths"]
     if not dry == 0 < coin_t < low < high < top - floor + 1e-5:
         raise ValueError("Compare the dry floor and two increasing levels below the rim")
-    water_mat = bpy.data.materials.new("Clear water")
-    water_mat.use_nodes = True
-    water_shader = water_mat.node_tree.nodes["Principled BSDF"]
-    water_shader.inputs["Base Color"].default_value = (0.85, 0.99, 1.0, 1)
-    water_shader.inputs["Transmission Weight"].default_value = 1
-    water_shader.inputs["Roughness"].default_value = 0.075
-    water_shader.inputs["IOR"].default_value = 1.333
+    water_mat = material("Clear water for the level check", (0.19, 0.61, 0.78), (1, 1, 1), 0)
     for level in (low, high):
         # The water shares the inner wall's taper. An imperceptible inset avoids coplanar faces.
         fill_radius = foot_radius + (radius - foot_radius) * level / d["bowl_depth"]
@@ -100,8 +145,12 @@ def assemble() -> None:
         ):
             raise ValueError("Water must submerge the coin and remain clear of the rim")
         print(f"Water depth {surface - floor:.2f} cm; {top - surface:.2f} cm below rim")
-        if level == low:
-            bpy.data.objects.remove(water, do_unlink=True)
+        bpy.data.objects.remove(water, do_unlink=True)
+        print(f"Coin in view at that depth {_visible_share(radius, top - floor, 2 * cr, level):.0%}")
+    if _visible_share(radius, top - floor, 2 * cr, high) < 1:
+        raise ValueError("The whole coin must come into view at the deeper level")
+    _marked_strip(d, foot_radius, floor)
+    _cup_of_water(d)
     print(f"Coin diameter {coin_right - coin_left:.2f} cm, centred on bowl floor; dry level 0 cm")
     desk = material("Dusty blue tabletop", (0.10, 0.17, 0.27), (18, 18, 18), 0.008)
     box("Desk", (0, 0, -1), (100, 100, 2), desk, 0.08)

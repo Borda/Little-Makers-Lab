@@ -1,11 +1,15 @@
-# Centimetres except the water and oil volumes in ml.
+# Centimetres except the water and oil volumes in ml, for each of the three cups.
 inner_radius: 3
-cup_height: 6.5
+cup_height: 8.5
 wall: 0.12
 base: 0.25
-water_volume: 80
-oil_volume: 20
+water_volume: 100
+oil_volume: 30
+cup_spacing: 8.4
+cup_row: 2.4
 whisk_length: 5
 whisk_width: 2.8
-handle_length: 9
+handle_length: 13
 wire_radius: 0.065
+whisk_position: [-9.5, -4.6]
+tray: [30, 17]

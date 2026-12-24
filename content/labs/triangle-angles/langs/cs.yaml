@@ -1,28 +1,49 @@
 title: Úhly z papírového trojúhelníku
-question: 🔮 Odhadni – Utvoří tři rohy rovnou hranu?
+question: 🔮 Odhadni – Jaký okraj složí tři odtržené rohy trojúhelníku?
 materials:
   - item: 📄 1 list papíru A4
-    alternative: barevné ústřižky
+    alternative: starý výtisk
 tools:
   - item: ✏️ Tužka
-  - item: 🖍️ Pastelka
+  - item: 🌈 3 pastelky různých barev
   - item: 📏 Pravítko
   - item: ✂️ Dětské nůžky
 steps:
-  - 📏 Nakresli tři tvary podle obrázku. 🧑 Vystřihni je pod dohledem.
-  - Vyber barvy rohů. Zapiš tipy. Každý roh vybarvi. Pak ho odtrhni. Vybarvená špička zůstane celá.
-  - Slož rohy jednoho trojúhelníku špičkami k sobě. Přisuň k sobě jejich rovné hrany.
-  - ✅ Přilož pravítko ke dvěma volným rovným hranám. Zapiš, zda tvoří přímku. Ověř další dva tvary.
-rows: [Tvar, Můj tip, "Rovná hrana?"]
-variants: [Trojúhelník 1, Trojúhelník 2, Trojúhelník 3]
-reason: Rohy složené špičkami k sobě tvoří přímku, ať je trojúhelník jakýkoli. Tři vnitřní úhly proto dají půl otočky, tedy 180°.
+  - 📏 Nakresli pod sebe tři různé trojúhelníky. Spodní strana měří 12 cm, výška 8 cm. 🧑 Vystřihni je pod dohledem.
+  - 🌈 Vybarvi rohy trojúhelníku 1. ✏️ Ke špičkám dej puntíky. Tipni si okraj a nakresli ho. Pak rohy odtrhni.
+  - Slož rohy puntíky k sobě. Špičky i rovné hrany se dotýkají.
+  - ✅ Přisuň 📏 pravítko k volnému okraji. Nakresli výsledek. Vyzkoušej trojúhelníky 2 a 3.
+construction:
+  - [
+      "Nakresli tři trojúhelníky",
+      "Papír polož na výšku. 📏 Nakresli čáru 12 cm. ✏️ Tečku udělej 8 cm nad ní a spoj ji s oběma konci čáry. U trojúhelníku 2 dej tečku nad konec čáry. U trojúhelníku 3 ji posuň ještě o 3 cm dál. Kresli je pod sebe. Všechny tři očísluj a ✂️ vystřihni.",
+    ]
+  - [
+      "Vybarvi a odtrhni rohy",
+      "🌈 Každý roh vybarvi jinou barvou do 3 cm od špičky. ✏️ Ke každé špičce udělej puntík. Jednou rukou drž papír. Druhou pomalu odtrhni roh na konci barvy. Špička musí zůstat celá.",
+    ]
+  - [
+      "Přisuň špičky k sobě",
+      "Polož dva rohy barvou nahoru, puntíky k sobě. Otáčej jimi, dokud se jejich rovné hrany nedotknou po celé délce. Potom prstem přisuň třetí roh. Zubaté strany míří ven.",
+    ]
+  - [
+      "Přilož pravítko",
+      "Dvě rovné hrany zůstaly volné. Pomalu k nim přisuň 📏 pravítko a rohy neposouvej. Dotkne se obou hran po celé délce? Nakresli okraj do tabulky.",
+    ]
+checks:
+  - ["Mezi rohy zůstala mezera", "Nech špičky u sebe. Otáčej rohem, dokud se rovné hrany nedotknou."]
+  - ["Jeden puntík míří ven", "Otoč roh puntíkem k ostatním. Zubatá strana patří ven."]
+rows: [Trojúhelník, Nakresli tip, Nakresli výsledek]
+variants: ["1", "2", "3"]
+reason: Okraj je pokaždé rovný. Když je jeden roh širší, zbylé dva jsou dohromady o stejný kus užší. Všechny tři proto dají vždy půl otočky, 180°. Díky tomu jdou i trojúhelníkové dlaždice skládat bez mezer.
 help: Dohlédněte na stříhání vsedě u stolu. Pokud papír klouže, stříhání přerušte.
+easier: Dospělý vystřihne jeden velký trojúhelník. Odtrhni rohy a přisuň puntíky k sobě.
+next: Tři rohy daly půl otočky. Vykouzlíš z provázku čtvrtinu?
 challenges:
-  - Předveď, kde se barevné špičky setkají.
-  - Kolik pravých úhlů složené rohy nahradí?
-  - Přeskup stejné rohy. Tipni a změř mezeru u pravítka v obou pořadích.
+  child: Odtrhni i dva rohy ze zbytku listu a slož je. Jak se jejich okraj liší od trojúhelníku?
+  teen: Vystřihni ze zbytku čtyřúhelník. Tipni, co složí jeho čtyři rohy, a ověř to.
 how: 🛠️ Připrav a slož rohy
 why: 💡 Pochop součet úhlů
 test: 🧪 Porovnej tři tvary
 improve: 🚀 Zkus víc
-gap: Základny
+gap: Spodní strana

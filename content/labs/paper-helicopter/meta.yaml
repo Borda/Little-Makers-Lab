@@ -1,14 +1,18 @@
-version: v2.0
+version: v3.0
 model: paper-helicopter
 views:
-  preview: { position: [36, -28, 17], target: [0, 0, 3], scale: 16, size: [1440, 880] }
-  lab: { position: [40, -25, 16], target: [0, 0, 3], scale: 16, size: [1440, 760] }
+  preview: { position: [36, -28, 19], target: [0, 0, 4.4], scale: 23, size: [1440, 880] }
+  lab: { position: [40, -25, 18], target: [0, 0, 4.4], scale: 23, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: toy-parachute
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 7 cm
+caption: 10 cm
 comparison: drawings/folds.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
 craft: drawings/craft.svg

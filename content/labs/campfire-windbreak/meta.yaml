@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: campfire-windbreak
 views:
-  preview: { position: [-40, -82, 62], target: [12, -4, 3], lens: 50, size: [1440, 880] }
-  lab: { position: [-40, -86, 52], target: [12, -4, 4], lens: 52, size: [1440, 760] }
+  preview: { position: [10, -86, 88], target: [24, 14, 0], lens: 42, size: [1440, 880] }
+  lab: { position: [10, -86, 88], target: [24, 14, 0], lens: 45, size: [1440, 760] }
 minutes: 30
 age: 7–12
+next: wet-sock-warmth
 difficulty: medium
 verification: geometry
 layout: card

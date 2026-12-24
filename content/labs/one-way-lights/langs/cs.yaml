@@ -1,25 +1,29 @@
 title: Jednosměrná světýlka
-question: 🔮 Odhadni – Co udělá LED, když ji otočíš?
+question: 🔮 Odhadni – Co udělá světýlko LED, když ho otočíš?
 materials:
-  - item: 📄 1 list papíru + odstřižek
+  - item: 📄 1 list papíru A4
     alternative: rub letáku
+  - item: 📄 Barevný papír
+    detail: 6 × 6 cm
+    alternative: odstřižek
 tools:
   - item: ✏️ Tužka, 📏 pravítko, ✂️ nůžky
   - item: 🔆 Půjčená sada na AA (volitelně)
-    detail: přepólování LED, omezení proudu
+    detail: otočná LED, omezený proud
 steps:
-  - Obkresli obvod s mezerou 4 cm. Vystřihni kartu 4 × 4 cm se značkou LED jako na obrázku.
-  - "Polož kartu do mezery jako v A, v B ji otoč o půl otáčky a v C ji vrať. Kdy bude LED svítit? Vyber si první tip pro světlo."
-  - Veď tužku od + k −. Značkou projdi po směru špičky. 🧑 Sadu zkouší dospělý.
-  - ✅ Zapiš, kdy dojdeš k −. Zvlášť zapiš, kdy LED svítila v sadě.
-rows: [Karta LED, Tip, Dojdu k −]
+  - Nakresli obvod na půlku listu. Vystřihni kartu LED.
+  - "Do sloupce Tip napiš pro A, B i C „svítí“, nebo „nesvítí“. Polož kartu do mezery jako na obrázku A."
+  - Veď tužku nad čárou od + k LED. Do široké strany trojúhelníku vjeď a jeď až k −. U zarážky stůj.
+  - "✅ Zapiš, kam dojdeš. LED svítí, jen když dojdeš k −. Pro B otoč kartu na stole o půl otáčky, pro C zpátky. Pokaždé jeď znovu od +. 🧑 V sadě otočí LED dospělý."
+rows: [Karta LED, Tip, Kam dojdu]
 variants: [A · Poprvé, B · Otočená, C · Jako v A]
-reason: LED pustí proud jedním směrem. Otočená LED cestu zavře, proud neteče a nesvítí. Proto baterie do LED svítilny vkládáš podle značek + a −.
+reason: V B tě zastavila zarážka. LED pouští proud jen směrem špičky. Otočenou LED proud neprojde, a tak nesvítí. Vyšel ti tip? Papírem proud neteče, tužka ho jen hraje. I do svítilny s LED proto dávej baterie podle + a −.
 help: Zapojenou sadu obsluhujte sami na suchu. Bez zásuvky. Při vadě či zahřátí vypněte.
 challenges:
-  - "Pusť tužku jako vlak. Ohlas „volno“ nebo „stůj“ u LED."
-  - "Má tužka v A a C stejný cíl?"
-  - "Tipni počet průjezdů po prohození + a − na papíře. Polohy karty opakuj ve stejném pořadí."
+  child: Změř pravítkem cestu tužky v A a v B. O kolik cm se liší?
+  teen: Na druhou půlku listu nakresli obvod s obrácenou baterií. Tipni si a projdi A i B znovu od +.
+easier: Mladší pomocník jede po obvodu prstem a u zarážky zavolá „stůj“.
+next: LED už umíš otočit správně. Teď ji zkus rozsvítit citrony!
 how: 🛠️ Sestav obvod na papíře
 why: 💡 Pochop směr LED
 test: 🧪 Zkus natočení LED
@@ -27,18 +31,24 @@ improve: 🚀 Vylepši obvod
 gap: Místo pro kartu LED
 construction:
   - [
-      "Vynech místo pro LED",
-      "Obkresli obvod na papír. Dole vyznač + vlevo a − vpravo. Nahoře za malým obdélníkem nech v čáře mezeru 4 cm. Přeměř ji pravítkem.",
+      "Nakresli dráhu",
+      "Přestřihni list A4 napůl. Podle pravítka nakresli dráhu 16 × 8 cm. Nahoře za sebou narýsuj 2 cm čáry, 2 cm mezeru, 4 cm čáry a 4 cm mezeru pro LED. Dole uprostřed vynech 1 cm.",
+    ]
+  - [
+      "Dokresli rezistor a baterii",
+      "Do mezery 2 cm nakresli obdélník, značku rezistoru. Dole nakresli dvě svislé čáry, značku baterie. Na straně rezistoru je delší, 2 cm, a patří k ní +. Kratší měří 1 cm a patří k ní −.",
     ]
   - [
       "Vystřihni kartu",
-      "Na odstřižku narýsuj čtverec 4 × 4 cm a vystřihni ho. Na levé i pravé straně udělej značku 2 cm od horního rohu. Značky leží proti sobě.",
+      "Do rohu barevného papíru narýsuj čtverec 4 × 4 cm. Čáry protáhni až na kraj papíru a střihej po nich. Na dvou protějších stranách karty udělej tečku 2 cm od rohu, přesně v polovině strany.",
     ]
   - [
-      "Dokresli značku LED",
-      "Spoj značky uprostřed karty. Na čáru nakresli trojúhelník špičkou doprava. U špičky udělej svislou čárku a nahoru přidej dvě malé šipky.",
+      "Nakresli značku LED",
+      "Spoj tečky čarou. Doprostřed na ni nakresli trojúhelník a vybarvi ho. U špičky udělej kolmou čárku, zarážku. Vedle přidej dvě malé šipky. Ty znamenají světlo.",
     ]
+checks:
   - [
-      "Usaď kartu do mezery",
-      "Polož kartu do mezery špičkou doprava jako v A. Podívej se, zda oba konce čáry navazují na obvod. Karta musí jít zvednout, proto ji nelep.",
+      "Čára na kartě nenavazuje na obvod",
+      "Otoč kartu na stole o čtvrt otáčky. Čára karty se má dotýkat obou konců dráhy.",
     ]
+  - ["Zarážka je na široké straně", "Nakresli značku LED znovu na druhou stranu karty. Zarážka patří ke špičce."]

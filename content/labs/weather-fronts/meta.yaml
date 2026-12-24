@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: weather-fronts
 views:
   preview: { position: [3, -27, 24], target: [0, 0, 0], scale: 26, size: [1440, 760] }
   lab: { position: [2, -25, 25], target: [0, 0, 0], scale: 26, size: [1440, 760] }
-minutes: 20
+minutes: 30
 age: 7–12
+next: pressure-map
 difficulty: medium
 verification: geometry
 layout: card

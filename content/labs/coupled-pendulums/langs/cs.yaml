@@ -1,24 +1,25 @@
 title: Spřažená kyvadla
-question: 🔮 Odhadni – Rozhoupe se víc i kyvadlo, kterého se nedotkneš?
+question: 🔮 Odhadni – Rozhoupeš jednu ponožku. Co udělá ta druhá?
 materials:
-  - item: 🧵 Šňůra 1 m a 2 provázky po 30 cm
-  - item: 🧦 2 stejné srolované ponožky
+  - item: 🧶 Šňůra 150 cm a 2 provázky po 50 cm
+  - item: 🧦 2 stejně velké ponožky (různé barvy)
 tools:
-  - item: 🪑 2 stabilní židle s opěradlem
-  - item: 📏 Pravítko a 🕒 stopky
+  - item: 💺 2 stabilní židle s opěradlem
+  - item: 📏 Pravítko, 🖊️ fix a 🕒 stopky
 steps:
-  - 🧑 Mezi opěradly napni šňůru. Přivaž na ni provázky 15 cm od sebe a dolů přivaž ponožky.
-  - Srovnej obě délky na 20 cm od šňůry po střed ponožky.
-  - Tipni čas. Přitáhni A o 5 cm k sobě kolmo ke šňůře. Pusť ho a spusť stopky. Dej ponožkám taneční jména.
-  - ✅ Zapiš, kdy se B zhoupne víc než A, nebo „ne“ po 30 s. Obě zastav a pokus ještě dvakrát zopakuj.
+  - 🧑 Dospělý přiváže šňůru mezi opěradla dvou židlí.
+  - Sroluj a ovaž ponožky A a B. Na provázcích označ fixem 20 cm od středu ponožky.
+  - Značkami přivaž provázky na šňůru 15 cm od sebe. Šňůra se má prohnout asi o 2 cm.
+  - Tipni čas. Přitáhni A o 5 cm k sobě, pusť ho a spusť stopky. ✅ Zapiš, kdy se B poprvé zhoupne víc než A, nebo „ne“ po 30 s. Obě zastav. Zkus to celkem 3×.
 rows: [Pokus, Tip (s), B vede (s)]
 variants: ["1", "2", "3"]
-reason: Když se A houpe, tahá za společnou šňůru. Šňůra postrkuje B ve stejném rytmu, jakým se B sám houpá, protože kyvadla jsou stejně dlouhá. Proto se B rozhoupe, i když na něj nesaháš.
-help: Upevněte šňůru a zajistěte židle. Pohnou-li se židle nebo uzly, zastavte.
+reason: Když se A houpe, tahá za společnou šňůru a ta postrkuje B. Obě kyvadla jsou stejně dlouhá, takže postrčení přicházejí ve správnou chvíli a B se houpe čím dál víc. Tak rozhoupeš i kamaráda na houpačce. Vyšel ti tip?
+help: Zajistěte židle. Šňůru veďte mimo průchod a po pokusu ji sundejte. Pohnou-li se židle nebo uzly, zastavte.
+easier: Mladší pomocník ukazuje na ponožku, která se právě houpe víc.
+next: Vyjede kulička tak vysoko, odkud se rozjela?
 challenges:
-  - Ohlas, kdy předá A tanec B.
-  - O kolik s se časy liší?
-  - Tipni čas s B o 5 cm kratším. Zastav obě. Pusť A stejně.
+  child: O kolik sekund se liší tvůj nejkratší a nejdelší čas?
+  teen: Uvaž B na nové značce 15 cm od středu ponožky. Tipni nový čas a změř ho.
 how: 🛠️ Zavěs dvě kyvadla
 why: 💡 Pochop, jak se rozhoupe B
 test: 🧪 Změř předávku
@@ -26,18 +27,18 @@ improve: 🚀 Vylepši pokus
 gap: Délka kyvadel
 construction:
   - [
-      "Spoj židle",
-      "🧑 Dospělý zajistí dvě židle opěradly k sobě a napne mezi nimi šňůru dlouhou 1 m. Mezi opěradly nech asi 52 cm. Zkontroluj, že sedáky míří ven.",
+      "Připrav židle",
+      "Postav dvě židle opěradly k sobě, 52 cm od sebe. Sedáky míří ven. 🧑 Dospělý přiváže šňůru k oběma opěradlům ve stejné výšce.",
     ]
   - [
-      "Přivaž dva závěsy",
-      "🧑 Najdi střed napnuté šňůry. S dospělým přivaž po jeho stranách dva provázky dlouhé 30 cm. Mezi uzly naměř 15 cm. Volné konce nech viset.",
+      "Ovaž ponožky a označ délku",
+      "Sroluj každou ponožku do klubíčka. Oviň ji jednou provázkem a zavaž dva uzly. Polož ji na stůl a provázek narovnej. Od středu ponožky naměř 20 cm a udělej značku. Druhou připrav stejně.",
     ]
   - [
-      "Vyrob závaží",
-      "Sroluj dvě stejné ponožky do stejně velkých klubíček. Každé přivaž dole k jednomu provázku. Levá ponožka bude A a pravá B.",
+      "Přivaž provázky",
+      "Přilož značku ke šňůře a provázek tam zavaž dvěma uzly. Druhý přivaž 15 cm od prvního. Uprostřed má být šňůra asi o 2 cm níž než u židlí. 🧑 Dospělý podle toho o kousíček posune židli. Pak obě židle zajistí.",
     ]
   - [
-      "Srovnej délky",
-      "Změř od šňůry ke středu každé ponožky 20 cm. 🧑 Dospělý posune spodní uzel a utáhne ho. Nech ponožky ustát. Když se židle nebo uzel pohne, zastav.",
+      "Pusť A",
+      "Stoupni si před šňůru. Nech obě ponožky viset v klidu. Jednu chyť za provázek těsně nad ní. To je A, druhá je B. Přitáhni A rovně k sobě o 5 cm, tedy asi o šířku ponožky, a pusť. Když se B skoro nehýbe, zkontroluj prohnutí šňůry. Když se pohne židle nebo uzel, zastav.",
     ]

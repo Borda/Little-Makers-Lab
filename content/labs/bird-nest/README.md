@@ -2,36 +2,42 @@
 
 ## 🧪 Indoor tilt trial
 
-Weave a 6 cm square from three 2 × 12 cm strips in each direction and fold the tabs up by 3 cm. Weave three bands around the perimeter and tape each band’s ends together. Keep the seam on the back of the basket, away from the rolling egg. Paper from a sturdy bag works. Tape the base to a 9 cm square of cardboard. Make one clay egg about 4.5 cm long and roughly 3.4 cm wide. Smooth its surface and set it with its long axis parallel to the lower rim when tilting.
+Suggested age 7–12, about 60 minutes. The child cuts six 2 × 12 cm and three 1 × 26 cm strips from one sturdy A4 sheet and a 9 × 9 cm square from thin cardboard, then does the whole build and test. An adult only holds the corners if the weaving slips.
 
-Work at a table. Place the board over a tray to catch the egg, and have an adult steady it. Start flat and raise the same side slowly to vertical. Record whether the egg stays in. Undo the tape on the top band and slide the band out. Trim the tabs to the level of the next row. If the remaining bands shift, straighten and resecure their seams before repeating. Use the same egg, orientation, release and tilt for all three heights. If the egg sticks to the base or changes shape, record the problem and repeat the comparison with a smoothly shaped egg after rebuilding the rim.
+- Weave a 6 cm square from three wide strips in each direction and bend the twelve 3 cm ends up.
+- Tape the start of each narrow strip outside an end, weave it round and overlap it by 2 cm. The second row starts one end further than the first, and the third starts like the first, so the rows alternate.
+- Tape each wall to the cardboard and draw a dot by one edge. This edge always stays down on the tray.
+- Roll a smooth egg 45 mm long and 35 mm wide. Lay it in the middle with its long side along the dotted edge.
+- Raise the opposite edge slowly to vertical and count to five. Record whether the egg stays in.
+- Take the egg out and cut round just below the top row. Test 2 cm, then cut again and test 1 cm.
+
+Use the same egg, orientation and tilt for all three heights. If the egg sticks or changes shape, smooth it and repeat that height before cutting. The rim cannot be made taller again. Tilting a cardboard square over a tray needs no adult.
 
 ## 📐 Model and evidence
 
-The 1, 2 and 3 cm rims share a measured 6 × 6 cm base. A 9 × 9 cm backing leaves 1.50 cm around the base. The modelled egg gives at least 0.71 cm of side clearance. The 26 cm strips allow about 1.80 cm of overlap around the 6 cm square after allowing for paper thickness. The static model checks dimensions and illustrates the weave. The tilt result depends on egg size, friction, paper stiffness and build quality. Estimated consumables cost is CZK 10–60. Use existing scissors, a ruler and a tray. Physical, print and family trials are pending.
+The 1, 2 and 3 cm rims share a measured 6 × 6 cm base. A 9 × 9 cm backing leaves 1.50 cm around the base. The modelled 4.5 × 3.5 cm egg gives at least 0.71 cm of side clearance. The 26 cm strips allow about 1.80 cm of overlap around the 6 cm square after allowing for paper thickness. The static model checks dimensions and illustrates the weave. The tilt result depends on egg size, friction, paper stiffness and build quality. Estimated consumables cost is CZK 10–60. Use existing scissors, a ruler and a tray. Physical, print and family trials are pending.
 
 [The Smithsonian’s National Zoo](https://nationalzoo.si.edu/animals/american-robin) describes the cup-shaped nest of the American robin. Keep the paper model indoors and leave real nests undisturbed. [NestWatch guidance on avoiding disturbance](https://nestwatch.org/learn/how-to-nestwatch/faqs/can-i-move-a-birds-nest/)
 
 ## 🥚 Egg-carton nest
 
-The optional [egg-carton nest sheet](drawings/craft.svg) adds a recognisable 3D nest cup, a cotton-wool lining and a second comparison. The paper-strip route is unchanged. Its last challenge now asks what flat spot a drop into cotton wool makes, the adult box adds the cotton-wool precaution, and the card footer links to the sheet.
+The optional [egg-carton nest sheet](drawings/craft.svg) adds a cup nest with a cotton-wool lining and a second question, whether cotton wool protects a falling egg. The paper-strip route is unchanged and the card footer links to the sheet.
 
-- An adult cuts two cups from a clean egg carton and trims both to 3 cm (picture 1). The child rolls a smaller clay egg between their palms before each drop and matches it to the full-size 35 × 27 mm outline, because a single carton cup is too narrow for the 4.5 cm card egg lying on its side (picture 2). One cup gets a 1 cm layer of cotton wool and the other stays bare (picture 3).
-- For each drop, centre the egg horizontally over the cup and release it with its lowest point 5 cm above what it lands on, the cup floor or the top of the cotton (pictures 4 and 6). A ruler stands beside the cup. The child turns the egg over and matches the width of the flat spot (shown in red) to the printed 5, 10, 15 and 20 mm circles, writes the size beside the matching cup and rolls the egg smooth again before the next drop (pictures 5 and 7). Two cups mean the lining never has to be removed between drops.
-- Tape the bare cup to the 9 × 9 cm card with yellow tape and repeat the tilt over the tray with an adult at each height (picture 8). Remove the egg before the adult trims the rim along each red line, first to 2 cm and then to 1 cm.
-- Safety: cotton wool is a small part, so the adult box and the sheet both say to keep it away from toddlers. The existing adult-box sentences are unchanged and its cutting help covers the carton. Tape only, with no hot glue.
+- An adult cuts two cups from a clean egg carton and trims both to 3 cm (picture 1). The child rolls a smaller clay egg to the full-size 35 × 27 mm outline, because a single carton cup is too narrow for the card egg lying on its side (picture 2). One cup gets a 1 cm layer of cotton wool and the other stays bare (picture 3).
+- Hold the lowest point of the egg 5 cm above the table for the bare cup and 6 cm for the lined one, so the fall onto the floor or the cotton is almost the same (pictures 4 and 5). After each drop, compare the flat spot with the printed 5, 10, 15 and 20 mm circles, write it down and roll the egg smooth again (picture 6).
+- Safety: cotton wool is a small part, so the adult box and the sheet both say to keep it away from toddlers. The adult box also keeps the cutting of the carton for the adult. Tape only, with no hot glue.
 - Cost: a reused egg carton and a little cotton wool from an existing pack. No prices have been checked.
 
 Model results from `make model bird-nest`. The script builds the bare and lined cups beside the paper baskets and hides them from renders, so the opening image is unchanged. Egg-carton cups vary, so it checks two assumed inner mouth widths with a 3.2 cm flat floor and 0.15 cm walls. These are design assumptions, not measurements of local cartons.
 
-| Check                                                        | 4.5 cm mouth          | 5 cm mouth            |
-| ------------------------------------------------------------ | --------------------- | --------------------- |
-| Mouth wider than the 3.5 cm egg (cm)                         | 1.00                  | 1.50                  |
-| Smallest gap between egg and wall, bare / lined (cm)         | 0.12 / 0.35           | 0.20 / 0.52           |
-| Rim above the egg centre, bare / lined (cm)                  | 1.50 / 0.50           | 1.50 / 0.50           |
-| Release height above the table, bare / lined (cm)            | 5.15 / 6.15           | 5.15 / 6.15           |
-| Outside width at the rim / card margin round the cup (cm)    | 4.80 / 2.10           | 5.30 / 1.85           |
-| Trimmed rim above the bare egg centre, 3 / 2 / 1 cm rim (cm) | +1.50 / +0.50 / −0.50 | +1.50 / +0.50 / −0.50 |
+| Check                                                     | 4.5 cm mouth | 5 cm mouth  |
+| --------------------------------------------------------- | ------------ | ----------- |
+| Mouth wider than the 3.5 cm egg (cm)                      | 1.00         | 1.50        |
+| Smallest gap between egg and wall, bare / lined (cm)      | 0.12 / 0.35  | 0.20 / 0.52 |
+| Rim above the egg centre, bare / lined (cm)               | 1.50 / 0.50  | 1.50 / 0.50 |
+| Release height above the table, bare / lined (cm)         | 5.15 / 6.15  | 5.15 / 6.15 |
+| Outside width at the rim / card margin round the cup (cm) | 4.80 / 2.10  | 5.30 / 1.85 |
+| Rim above the bare egg centre (cm)                        | 1.50         | 1.50        |
 
 - The model raises an error if the lying egg cannot pass the mouth with 0.5 cm to spare, wedges on the taper instead of resting on the floor or lining, sits with its centre above the rim, or starts its drop below the rim.
 - The 4.5 cm card egg does not fit a cup of this size lying down, which is why the sheet uses its own egg outline.
@@ -40,11 +46,12 @@ This is a geometry check. The size of the flat spot, whether the cotton changes 
 
 ## 🔬 Checked science
 
-- Weight acts as a downward pull on the object's centre, and without support it can turn the object, while an object whose centre lies over its support stays upright.[^1][^2] The egg also rolls and rubs on paper, which this simple rule leaves out, so the tilt test needs a trial.
-- A higher rim keeps eggs in when wind rocks a branch: unable to verify, no allowed source found for this everyday example.
+- Weight acts at the middle of an object. When the middle lies over its support, the object stays. Without support there, the weight turns it over the edge.[^1][^2] In an upright nest the rim is that support, so a rim longer than half the egg’s 35 mm width can hold it. The same rule covers the book at the edge of a table. Bending paper, rolling and rubbing are left out, so the result needs a trial.
 - Real nests are left alone.[^3][^4] The first source is Czech protected-area guidance and the second is US nest guidance, which treats an active nest as protected by law there.
 
 ## 📝 Changelog
+
+- **v4.0** — Add a simpler start and a link to *Camouflage in nature*. Set the suggested age to 7–12 instead of 8–12. Set the time to 60 minutes instead of 40. Redraw the illustrations in the shared style. Rearrange the picture guide into 8 steps. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v3.0** — Add family play and discovery tasks to *Bird’s nest* and revise the trial instructions.
 

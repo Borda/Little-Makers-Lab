@@ -1,21 +1,30 @@
 # 🌬️ Ball in an air stream
 
-Compare a vertical and slightly tilted cool air stream with the same ball, dryer and speed. A paper guide stands beside the tray and provides a repeatable reference without touching the dryer or obstructing any opening. Unlike Wing in an air stream, this test watches a freely supported object. The drawings were made for this arrangement.
+Compare an upright and a leaning stream of cool air with the same ball, dryer and speed. A folded paper stand beside the box carries three lines: straight up, 3 cm to the side and one the child chooses. The adult only holds, leans and switches the dryer. The child makes the stand, releases the ball, gives the commands, counts and records. Unlike Wing in an air stream, this test watches a freely supported object. The drawings were made for this arrangement.
 
 ## 🔬 Checked science
 
-- Air pushes up on the ball. The ball can stay at the same height when that force balances its weight. A museum exhibit shows the same effect with a larger blower.[^1]
-- Use a dry site with an intact lead and clear openings. Unplug at the end.[^2]
+- Air hits the ball from below and carries it.[^1] The ball can stay at a steady height when the push balances its weight. A museum exhibit shows the same effect with a larger blower.[^2]
+- When the ball drifts to the edge of the stream, the calm air beside it pushes it back in.[^3]
+- A ball can stay up in a tilted stream. The card asks about this and does not promise a result, because it depends on the dryer.[^4]
+- Use the dryer away from water, with an undamaged cable and clear openings. Unplug it at the end.[^5]
 
 ## 📐 Geometry and trial status
 
-The Blender model checks two guide positions, vertical and 14.04° from vertical, and a 5 cm gap from nozzle to the near surface of the ball. The pictured ball marks the intended release point. Airflow, equilibrium, catch performance, physical handling and child trials are pending.
+The Blender model checks the ball over the box at three positions: upright, 14.04° for the 3 cm line and 22.62° for an example of the child's own line 5 cm to the side. The gap from the outlet to the near surface of the ball is 5 cm. The front of the stand is 9.7 cm wide between folds 10 cm from each short edge, and all three lines fit on it. The stand is 2.5 cm from the box. The pictured ball marks the release point. Airflow, equilibrium, the largest lean, physical handling and child trials are pending. A dryer with a weak cool setting may not lift the ball.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Swirling air behind an obstacle*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Ball in an air stream* and revise the construction steps.
 - **v1.0** — Introduce *Ball in an air stream* as a Czech and English activity card with illustrations, a checked 3D model.
 
-[^1]: Levitating Ball, Museum of Engineering and Technology in Kraków. <https://www.mit.krakow.pl/en/levitating-ball/>. "When this force balances the ball’s weight (acting downward), the ball stays at a steady height." Fetched 2026-12-20.
+[^1]: Balancing Ball, Exploratorium. <https://www.exploratorium.edu/snacks/balancing-ball>. "The high-pressure region of air under the ball holds the ball up against the pull of gravity." Fetched 2026-12-23.
 
-[^2]: Electrical Safety Advice for Hair Dryers, Electrical Safety First. <https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/beauty-hygiene/hair-dryers/>. "A hair dryer must not be used in the bathroom or near a sink full of water." Fetched 2026-12-20.
+[^2]: Levitating Ball, Museum of Engineering and Technology in Kraków. <https://www.mit.krakow.pl/en/levitating-ball/>. "When this force balances the ball’s weight (acting downward), the ball stays at a steady height." Fetched 2026-12-23.
+
+[^3]: Balancing Ball, Exploratorium. <https://www.exploratorium.edu/snacks/balancing-ball>. "allowing the normal atmospheric pressure of the calm air on the other side of the ball to push the ball back into the air stream." Fetched 2026-12-23.
+
+[^4]: Balancing Ball, Exploratorium. <https://www.exploratorium.edu/snacks/balancing-ball>. "Tilt the air stream to one side and notice that the ball can still be suspended." Fetched 2026-12-23.
+
+[^5]: Electrical Safety Advice for Hair Dryers, Electrical Safety First. <https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/beauty-hygiene/hair-dryers/>. "A hair dryer must not be used in the bathroom or near a sink full of water." Fetched 2026-12-23.

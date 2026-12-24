@@ -1,7 +1,7 @@
 """Assemble the cardboard tower and verify the geometry of its two brace settings.
 
 Purpose: Check that the same lengths of string fit on adjacent and opposite faces and that the
-    roof pointers hang outside the base and straddle the pull axis.
+    roof pointer hangs outside the base below the pulled corner.
 Scope: Dimensions are in centimetres. The test applies an illustrative rigid horizontal
     shift to the top attachment points. Card stiffness, elastic force and physical
     deflections remain to be tested on a real model.
@@ -11,6 +11,7 @@ Failure: Raise ValueError if either brace arrangement or pointer geometry cannot
 Used by: The shared Blender studio and the lab's illustrated opening.
 """
 
+from itertools import pairwise
 from math import hypot
 
 from geometry import check_length, smooth_cylinder
@@ -31,12 +32,15 @@ def assemble() -> None:
     d = dimensions()
     base, roof, gap = d["base"], d["roof"], d["post_spacing"]
     thickness, height, width = d["card_thickness"], d["post_height"], d["post_width"]
-    if not gap + width < base < roof:
+    if not gap + width <= base < roof:
         raise ValueError("Posts must fit the base and the roof must overhang the base")
     card = material("Reused cardboard", (0.66, 0.39, 0.17), (8, 24, 21), 0.007)
     tape = material("Masking tape", (0.95, 0.65, 0.14), (22, 23, 23), 0.004)
     teal = material("Teal string", (0.05, 0.22, 0.28), (32, 32, 32), 0.01)
-    blue = material("Blue string", (0.02, 0.2, 0.65), (32, 32, 32), 0.01)
+    red = material("Red string", (0.65, 0.06, 0.03), (32, 32, 32), 0.01)
+    purple = material("Purple string", (0.16, 0.05, 0.5), (32, 32, 32), 0.01)
+    metal = material("Steel wire", (0.45, 0.5, 0.55), (32, 32, 32), 0.0)
+    elastic = material("Elastic band", (0.8, 0.18, 0.1), (32, 32, 32), 0.0)
     graph = material("Graph paper", (0.78, 0.85, 0.81), (24, 24, 24), 0.015)
     surface = material("Table", (0.55, 0.62, 0.63), (0.5, 14, 14), 0.006)
     paper = 0.02
@@ -58,7 +62,7 @@ def assemble() -> None:
     pull_direction = Vector((1, -1, 0)).normalized()
     pairs = {
         "front": (Vector((-half, -half, low)), Vector((half, -half, high))),
-        "right": (Vector((half, half, low)), Vector((half, -half, high))),
+        "right": (Vector((base / 2, half, low)), Vector((base / 2, -half, high))),
         "back": (Vector((-half, half, low)), Vector((half, half, high))),
     }
     nominal_span = hypot(height, gap)
@@ -69,24 +73,36 @@ def assemble() -> None:
         check_length(f"{face} diagonal", (end - start).length, nominal_span)
         if (end + pull_direction - start).length <= nominal_span:
             raise ValueError(f"Pull along the marked diagonal must tighten the {face} string")
-        brace = _rod(f"{face} string", start, end, 0.045, teal if face == "front" else blue)
+        brace = _rod(f"{face} string", start, end, 0.045, red if face == "front" else purple)
         brace.hide_render = face == "back"
     print(f"Adjacent and opposite braces: {nominal_span:.2f} cm span and {grip:.2f} cm string tail per end")
 
-    for sign in (-1, 1):
-        p = sign * (roof / 2 - 0.2)
-        top = Vector((p, p, high))
-        end = Vector((p, p, paper + d["plumb_clearance"] + 1.5))
-        if abs(p) <= base / 2 or abs(top.dot(pull_direction)) > 1e-5:
-            raise ValueError("Pointers must overhang the base on the perpendicular diagonal")
-        _rod("Plumb thread", top, end, 0.019, teal)
-        box("Paper-clip indicator", (p, p, end.z - 0.75), (0.35, 0.08, 1.5), teal, 0.025)
+    p = roof / 2 - 0.5
+    if p <= base / 2:
+        raise ValueError("The pointer must hang outside the base")
+    clip_top = paper + d["plumb_clearance"] + d["clip_length"]
+    _rod("Pointer thread", Vector((p, -p, high)), Vector((p, -p, clip_top)), 0.03, teal)
+    for x, bottom, top in ((-0.35, 0.3, 2.5), (0.35, 0.3, 2.5), (-0.18, 0.7, 2.7), (0.18, 0.7, 2.2)):
+        foot = clip_top - d["clip_length"]
+        _rod("Clip wire", Vector((p + x, -p, foot + bottom)), Vector((p + x, -p, foot + top)), 0.045, metal)
+    for x, z in ((0.0, 0.3), (0.0, 2.6)):
+        foot = clip_top - d["clip_length"] + z
+        _rod("Clip bend", Vector((p + x - 0.35, -p, foot)), Vector((p + x + 0.35, -p, foot)), 0.045, metal)
     print(
-        f"Pointers overhang each base edge by {abs(p) - base / 2:.2f} cm, target clearance {d['plumb_clearance']:.2f} cm"
+        f"The pointer hangs {p - base / 2:.2f} cm outside two base edges, {d['plumb_clearance']:.2f} cm above the paper"
     )
 
     band_height = high + thickness + 0.05
-    _rod("Elastic band", Vector((5.5, -5.5, band_height)), Vector((9, -9, band_height)), 0.07, tape)
-    box("Band tape", (5.5, -5.5, band_height), (1.8, 1.0, 0.025), tape, 0.01)
+    start = Vector((p, -p, band_height))
+    end = start + pull_direction * (d["band_reach"] + 0.7)
+    # The slack band droops from the roof edge. The checks below use its straightened end.
+    droop = [start + (end - start) * (i / 8) - Vector((0, 0, 3.2 * max(0, i / 8 - 0.15) ** 2)) for i in range(9)]
+    for a, b in pairwise(droop):
+        _rod("Elastic band", a, b, 0.12, elastic)
+    box("Band tape", (p - 0.2, 0.2 - p, band_height), (1.8, 1.0, 0.04), tape, 0.01)
+    cross = end + pull_direction * d["band_stretch"]
+    if max(abs(cross.x), abs(cross.y)) > base / 2 + 9:
+        raise ValueError("The cross must stay on an A4 sheet with the base 2 cm from two edges")
+    print(f"The cross lies {cross.x - base / 2:.2f} cm outside the base corner along each axis")
     light((-12, -16, 25), (0, 0, 5), 2600, 14)
     light((15, 15, 20), (0, 0, 5), 1100, 12)

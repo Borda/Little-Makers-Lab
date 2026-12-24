@@ -1,30 +1,32 @@
 title: Detektiv materiálů
-question: 🔮 Odhadni – Kolik ze šesti věcí z domu se prohne, pustí světlo nebo vsákne kapku?
+question: 🔮 Odhadni – Kolik ze 6 věcí z domu se prohne, pustí světlo nebo vsákne kapku?
 materials:
-  - item: 🩶 Alobal, 🎞️ sáček, 🧵 látka
+  - item: 🩶 Alobal, 🎞️ sáček, 🧵 látka, 🧾 kapesník, 📦 karton, 🍼 plast z lahve
     detail: 5 × 12 cm
-  - item: 🧾 Kapesník, 📦 karton, 🔳 plast z lahve
-    detail: 5 × 12 cm
-  - item: 💧 Trocha vody
+  - item: 💧 Trocha vody a 📄 bílý papír
+    detail: 15 × 20 cm
 tools:
   - item: 🔦 Svítilna a 🧴 kapátko
     alternative: svítilna v mobilu
-  - item: 🥏 Talířek a 🥛 kelímek
+  - item: 🥏 Talířek, 🥛 kelímek a ✏️ tužka
   - item: 🗃️ 3 krabice od bot
-    detail: okno, utěrka, pláštěnka
+    alternative: 3 papíry
+  - item: ✂️ Nůžky, 📏 pravítko, 🖊️ fix
 steps:
-  - Vyber okno a tipni počty. 📏 Přitlač každý proužek s převisem 5 cm. Které konce visí dolů?
-  - 🔦 Přikryj svítilnu proužkem, světlem nahoru. Dívej se na strop nebo bílý papír nad ní, ne do svítilny. Vidíš světlou skvrnu? Zkus všech 6.
-  - 🧑 Dospělý nalije vodu. 🧴 Kápni jednu kapku z výšky 1 cm. ⏳ Počítej do 10. Zmizela? Zkus všech 6.
-  - 📦 Roztřiď proužky do krabic okno, utěrka, pláštěnka. Sedí do dvou? Vyber lepší. Spočítej výsledky.
+  - Zapiš si tři tipy. Každou zkoušku udělej se všemi 6 proužky. Dej čáru na okraj stolu a přitlač kratší konec. Visí delší konec dolů?
+  - 🔦 Polož proužek na svítilnu. Drž nad ním bílý papír. Dívej se jen na papír. Vidíš světlou skvrnu?
+  - 🧑 Dospělý nalije vodu. 🧴 Kápni na proužek jednu kapku z výšky 2 cm. ⏳ Počítej do 10. Vsákla se?
+  - ✏️ Nakresli na krabice okno, utěrku a pláštěnku. Dej každý proužek tam, kde poslouží nejlíp. Nehodí se? Nech ho venku.
 rows: [Zkouška, Můj tip, Kolik ze 6]
 variants: [Prohne se, Pustí světlo, Vsákne kapku]
-reason: Voda se vsákne, když smáčí vlákna a vtáhne se do úzkých mezer mezi nimi. Hladký plast je nemá, proto kapka zůstane nahoře. Světlo projde jen tím, co ho nezastaví. Vyšel ti tip?
+reason: Vlákna kapesníku mají mezi sebou úzké mezery. Ty vodu vtáhnou, proto se kapka vsákne. Stejně saje utěrka. Světlo, které proužek odrazí nebo pohltí, na papír nedojde. Vyšel ti tip?
 help: Dospělý stříhá proužky a zaoblí rohy. S vodou určitě pomozte. Nesviťte do očí. Drobnosti mimo děti do 3 let.
 challenges:
-  - Ukaž, co dáš do okna domečku.
-  - Kolik proužků pustilo světlo?
-  - Dva proužky udržely kapku. Tipni ohyb při témž převisu.
+  young: Který proužek dáš do okna domečku? Ukaž proč.
+  child: Která zkouška vyšla nejvíc proužkům? O kolik vede?
+  teen: Přelož suchý kapesník jednou, pak dvakrát. Tipni, kdy skvrna zmizí.
+easier: Začni jen kapesníkem a alobalem. Kam se schová kapka?
+next: Vlastnosti znáš. Zjisti, co drží dva proužky pevně u sebe.
 how: 🛠️ Zkus tři zkoušky
 why: 💡 Pochop světlo a vodu
 test: 🧪 Zapiš výsledky
@@ -33,17 +35,17 @@ gap: Věcí × zkoušek
 construction:
   - [
       "Připrav šest proužků",
-      "🧑 Dospělý ustřihne z každé věci proužek 5 × 12 cm a zaoblí rohy. Polož proužky do řady. Jsou všechny stejně velké?",
+      "🧑 Dospělý ustřihne z každé věci proužek 5 × 12 cm, z lahve podél její výšky. Zaoblí rohy. Fixem nakreslí čáru 8 cm od konce. Polož proužky do řady. Leží všechny čáry vedle sebe?",
     ]
   - [
       "Zkus ohnutí",
-      "📏 Polož proužek na stůl tak, že 7 cm leží na stole a 5 cm čnějí přes okraj. Přitlač ho prstem u okraje. Visí konec dolů, nebo čnějí rovně?",
+      "Polož čáru přesně na okraj stolu. Delší konec nech venku. Kratší konec přitlač ke stolu. Visí delší konec dolů, nebo trčí rovně?",
     ]
   - [
       "Zkus světlo",
-      "🔦 Postav svítilnu světlem nahoru. Přikryj čočku proužkem ze všech stran. Přidrž proužek rukou. Dívej se na strop nebo bílý papír nad proužkem, nikdy do svítilny. Vidíš světlou skvrnu?",
+      "🔦 Postav svítilnu v přítmí světlem nahoru. Mobil polož. Zakryj proužkem celé světlo. Drž papír kousek nad ním, pokaždé stejně vysoko. Dívej se jen na papír, nikdy do svítilny. Vidíš na něm světlou skvrnu?",
     ]
   - [
       "Zkus kapku",
-      "🥏 Polož proužek na talířek. 🧴 Kápni jednu kapku z výšky 1 cm. ⏳ Počítej do 10. Zmizela kapka? Osuš talířek a vezmi další proužek.",
+      "🧴 Stiskni balonek kapátka, ponoř špičku do vody a pusť. Polož proužek na 🥏 talířek, plast prohnutý jako miska. Zlehka stiskni balonek 2 cm nad proužkem. ⏳ Počítej do 10. Je kapka pořád nahoře? Osuš talířek pro další proužek.",
     ]

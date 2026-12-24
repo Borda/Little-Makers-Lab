@@ -63,6 +63,6 @@ def assemble() -> None:
     print(
         f"Pendulum: release centre {release_height:.2f} cm high, floor clearance {minimum_clearance:.2f} cm, side clearance {side_clearance:g} cm, ruler overhang {overhang:g} cm"
     )
-    box("Tabletop", (0, 0, -0.5), (240, 190, 1), table, 0.2)
+    box("Tabletop", (0, 0, -0.5), (320, 300, 1), table, 0.2)
     light((-23, -29, 47), (0, 0, 14), 3100, 35)
     light((25, 14, 40), (0, 0, 14), 950, 24)

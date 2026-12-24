@@ -1,6 +1,6 @@
 # Centimetres. Nominal box, card flap, sticker and torch position.
-width: 18
-length: 24
+width: 24
+length: 16
 height: 8
 wall: 0.3
 sticker_radius: 2
@@ -9,5 +9,6 @@ flap_width: 5
 flap_length: 6
 flap_thickness: 0.07
 torch_height: 15
-torch_radius: 1.4
-torch_length: 7
+torch_radius: 1.7
+torch_grip_radius: 1.2
+torch_length: 9.5

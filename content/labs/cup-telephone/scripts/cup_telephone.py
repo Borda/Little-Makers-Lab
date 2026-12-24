@@ -15,7 +15,7 @@ Used by: The model and render workflow for the cup telephone lab.
 """
 
 from itertools import pairwise
-from math import ceil, cos, isclose, pi, sin
+from math import atan2, ceil, cos, isclose, pi, sin
 
 import bpy
 from geometry import check_length, mesh_extent, mesh_object
@@ -53,7 +53,8 @@ def _wire(name, points, radius, finish):
 def _cup(d, base, direction, finish, steel):
     """Revolve the cup shell and fit the clip inside the central hole."""
     radial = Vector((-direction.y, direction.x, 0))
-    up = Vector((0, 0, 1))
+    radial.normalize()
+    up = direction.cross(radial).normalized()
     base_radius, rim_radius, height = (d[key] for key in ("base_radius", "rim_radius", "cup_height"))
     wall, floor, hole = (d[key] for key in ("paper", "base", "hole_radius"))
     profile = [
@@ -385,8 +386,12 @@ def assemble() -> None:
     orange = material("Apricot paper", (0.91, 0.30, 0.11), (8, 8, 10), 0.003)
     cotton = material("Indigo cotton", (0.12, 0.07, 0.26), (10, 10, 25), 0.012)
     steel = material("Clip steel", (0.50, 0.52, 0.55), (21, 21, 21), 0.002, 0.27)
-    directions = [Vector((-0.81, -0.59, 0)).normalized(), Vector((0.81, -0.59, 0)).normalized()]
-    bases = [Vector((-11, 0, 4.06)), Vector((11, 0, 4.06))]
+    # A cup on its side rests on its base edge and its rolled rim, so the axis leans down towards the base.
+    lean = atan2(d["rim_radius"] + 0.06 - d["base_radius"], d["cup_height"] + 0.06)
+    directions = [
+        Vector((side * 0.81, -0.59, 0)).normalized() * cos(lean) + Vector((0, 0, sin(lean))) for side in (-1, 1)
+    ]
+    bases = [Vector((x, 0, d["base_radius"] * cos(lean))) for x in (-11, 11)]
     anchors = [
         _cup(d, base, direction, finish, steel) for base, direction, finish in zip(bases, directions, (orange, blue))
     ]
@@ -410,9 +415,10 @@ def assemble() -> None:
     for _ in range(28):
         radius = (inner + outer) / 2
         coil = [
-            Vector((radius * cos(angle), -0.5 + radius * 0.94 * sin(angle), 0.13 + 0.0024 * index))
+            Vector((loop * cos(angle) + 0.5 * sin(0.31 * angle), 0.94 * loop * sin(angle) - 0.5, 0.13 + 0.0024 * index))
             for index in range(361)
             for angle in (pi - 11 * pi * index / 360,)
+            for loop in (radius * (1 + 0.11 * sin(0.63 * angle) + 0.05 * sin(2.3 * angle)),)
         ]
         free_cord = [bases[0], *coil, bases[1]]
         coiled = sum((right - left).length for left, right in pairwise(free_cord))

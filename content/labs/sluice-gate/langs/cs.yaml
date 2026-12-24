@@ -1,48 +1,66 @@
 title: Přehrada se stavidlem
-question: 🔮 Odhadni – Kam dopluje lístek, když pootevřeš stavidlo?
+question: 🔮 Odhadni – Kam dopluje lístek a o kolik klesne voda, když zvedneš stavidlo?
 materials:
-  - item: 🥣 Plastová dóza
-    detail: rovné stěny, 11 × 8 × 5 cm
-  - item: ⬜ Destička 5 × 7 cm
-    detail: z plastového víčka
-  - item: 🪴 Lístek 2 cm, 💧 studená voda
+  - item: 🗃️ Průhledná dóza s víčkem
+    detail: hranatá, 11 × 8 × 5 cm
+  - item: 💧 Studená voda a 🪴 lístek ze suchého listu
+    detail: 2 cm
 tools:
   - item: 🍽️ Hluboký plastový tác
-    detail: aspoň 31 × 17 × 2 cm
+    detail: aspoň 31 × 17 × 2 cm
   - item: 📏 Pravítko, 🖊️ fix, 🕒 stopky
-  - item: 🔪 Nůž pro dospělého
+  - item: 🥛 Papírový kelímek, 🔪 nůž pro dospělého
 steps:
-  - 🧑 Dospělý vyřízne v krátké stěně u dna otvor 3 × 2 cm. Dózu dej na kraj tácu, otvorem dovnitř.
-  - Přitiskni destičku na otvor zevnitř. Do dózy nalij 3 cm vody a do tácu 5 mm.
-  - Lístek dej 2 cm před otvor. Zvedni destičku k čárce z tabulky. 🧑 Dospělý hlásí 2 s. Ukaž prstem, kde je lístek, a změř posun.
-  - Pro každý pokus obnov hladiny i start lístku. Narazí-li do okraje, připiš ×.
-rows: [Mezera, Tip (cm), Posun (cm)]
+  - 🧑 Dospělý vyřízne dole v krátké stěně dózy otvor a z víčka stavidlo. Nakresli na ně čárky.
+  - Dózu postav na konec tácu. Zevnitř zakryj otvor stavidlem a drž ho. Nalij do dózy 3 cm vody a na tác 5 mm.
+  - Polož před otvor lístek. Tipni, o kolik klesne voda. Zvedni stavidlo k čárce. 🧑 Dospělý odpočítá 2 s. Zavři.
+  - ✅ Změř, o kolik mm voda klesla. Kam doplul lístek? Kelímkem vrať vodu z tácu do dózy. Zkus další mezeru.
+rows: [Mezera, Tip (mm), Pokles (mm)]
 variants: [0 mm, 5 mm, 10 mm]
-reason: Voda v dóze je hlubší než na tácu a tlačí se otvorem ven. Stavidlo mění velikost otvoru. Lístek ukazuje, kam voda proudí po hladině.
-help: Pomáhejte u stolu. Začistěte řezy. Zastavte, uniká-li voda z tácu nebo zavřeným stavidlem.
+reason: Voda v dóze je hlubší než na tácu. Tlačí silněji, a tak teče ven. Větší mezera jí za 2 s pustí víc. Vyšel ti tip? Stavidla mívají i velké přehrady. Najdeš nějakou?
+help: Vyřízněte díly a začistěte řezy. Zůstaňte u vody. Zastavte, teče-li voda přes okraj tácu.
 challenges:
-  - Ohlas, jestli lístek doplul k cíli.
-  - Kolik cm dělí oba posuny?
-  - Tipni další posun.
-how: 🛠️ Postav stavidlo
-why: 💡 Pochop proudění
-test: 🧪 Vyber přístav
-improve: 🚀 Vylepši zkoušku
+  child: Nalij do dózy jen 2 cm vody. O kolik mm klesne teď při mezeře 5 mm?
+  teen: Tipni pokles pro mezeru 3 mm. Přikresli na stavidlo čárku a ověř to.
+easier: Mladší pomocník vybere lístku přístav a ukáže, kam opravdu doplul.
+next: Tady hlídáš vodu ty. Umí to i plovák?
+how: 🛠️ Postav přehradu
+why: 💡 Pochop, co vodu žene
+test: 🧪 Otevři na 2 sekundy
+improve: 🚀 Vylepši přehradu
 gap: Šířka otvoru
 construction:
   - [
-      "Připrav otvor a desku",
-      "🧑 Dospělý vyřízne v krátké stěně u dna otvor 3 × 2 cm a z víčka destičku 5 × 7 cm. Začistí hrany. Zkontroluj, že dolní okraj otvoru lícuje s vnitřním dnem.",
+      "Připrav otvor a stavidlo",
+      "Nakresli dole na krátkou stěnu dózy otvor 3 × 2 cm. Začni hned u dna. Na víčko nakresli obdélník 7 × 5 cm. 🧑 Dospělý oba díly vyřízne a začistí hrany. Obdélník z víčka je tvoje stavidlo.",
     ]
   - [
-      "Otoč dózu",
-      "Na rovný stůl dej hluboký tác. K jednomu konci postav dózu. Otvor namiř po délce tácu k protějšímu konci. Před otvorem nech volnou cestu pro lístek.",
+      "Označ hladiny",
+      "Na dlouhou stěnu dózy nakresli zvenku dvě čárky. Spodní je 5 mm od stolu. Ukáže vodu na tácu. Horní je 3 cm od stolu. Ukáže vodu v dóze.",
     ]
   - [
-      "Zasuň stavidlo",
-      "Spusť destičku užší stranou napřed dovnitř dózy až na dno. Přitiskni ji zevnitř na otvor. Zvenčí zkontroluj, že zakrývá celý otvor a nahoře se dá uchopit. Zvenku vedle otvoru udělej fixem čárky 5 a 10 mm nad jeho dolním okrajem.",
+      "Označ stavidlo",
+      "Zasuň stavidlo do dózy na výšku až na dno. Přitiskni ho na otvor. Nakresli na ně čárku podle horního okraje dózy. To je 0 mm. Vyndej ho. Pod čárku přidej další 5 mm a 10 mm od ní.",
     ]
   - [
-      "Nastav hladiny",
-      "Drž stavidlo zavřené. S dospělým nalij do dózy 3 cm vody a na tác 5 mm. Pokud voda uniká, zastav. Na tác polož lístek na hladinu 2 cm před otvor. Vyber výšku otvoru a tipni posun za 2 s. Obnov obě hladiny a start. Porovnej dva posuny.",
+      "Zavři přehradu",
+      "Na rovný stůl dej tác. Na jeden konec postav dózu. Otvor míří k druhému konci tácu. Zasuň stavidlo čárkami k otvoru. Přitiskni ho ke stěně. Vidíš první čárku přesně u okraje dózy?",
     ]
+  - [
+      "Nalij vodu",
+      "Jednou rukou drž stavidlo zavřené. Druhou nalij kelímkem vodu do dózy k horní čárce. Pak nalij na tác vodu ke spodní čárce. Polož lístek na vodu před otvor. Ukaž, do kterého přístavu na okraji tácu dopluje.",
+    ]
+  - [
+      "Otevři a zavři",
+      "Zvedni stavidlo, až se čárka 5 mm dostane k okraji dózy. Pořád ho tiskni ke stěně. 🧑 Dospělý odpočítá na stopkách 2 s. Hned stavidlo stlač dolů. Teče voda přes okraj tácu? Zavři a přestaň.",
+    ]
+  - [
+      "Změř pokles a vrať vodu",
+      "Drž stavidlo zavřené. Přilož nulu pravítka zvenku k hladině v dóze. Kolik mm chybí k horní čárce? Pak zmáčkni okraj kelímku naplocho a naber vodu z tácu. Lij ji do dózy, až je zase u horní čárky.",
+    ]
+checks:
+  - [
+      "Voda teče i pod zavřeným stavidlem",
+      "Pár kapek nevadí. Teče víc? Stlač stavidlo až na dno a přitiskni ho. Drsné hrany začistí dospělý.",
+    ]
+  - ["Lístek stojí na místě", "Leží na dně. Přilij na tác vodu ke spodní čárce. Zkus menší a sušší lístek."]

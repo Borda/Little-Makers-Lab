@@ -1,39 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-<g transform="translate(41 181) ">
-<path d="M0 0h62v-40H0Z" fill="#e7b577" stroke="#19384d" stroke-width="3" />
-<path d="M62 0l23 -14v-40l-23 14Z" fill="#aa6a3a" stroke="#19384d" stroke-width="3" />
-<path d="M0 -40l23 -14h62l-23 14Z" fill="#ffe0a6" stroke="#19384d" stroke-width="3" />
-<path d="M0 -10h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -20h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -30h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Shiny side up, printed side down</title>
+  <rect x="3" y="3" width="193" height="244" rx="10" fill="#EFF6F9"/>
+  <rect x="204" y="3" width="193" height="244" rx="10" fill="#EFF6F9"/>
+  <ellipse transform="translate(100.0 175.6) rotate(-0.0)" rx="78.0" ry="41.3" fill="#A9C4D6" stroke="#4A6273" stroke-width="2"/>
+  <ellipse transform="translate(100.0 173.7) rotate(0.0)" rx="78.0" ry="41.3" fill="#D2E6F3" stroke="#4A6273" stroke-width="2"/>
+  <path d="M123.4 182.4L130.0 184.8A36.6 19.4 0.0 0 0 136.3 171.3L128.4 171.8A28.6 15.2 0.0 0 1 123.4 182.4Z" fill="#E84A3F"/>
+  <path d="M130.0 184.8L136.6 187.2A44.6 23.7 0.0 0 0 144.3 170.8L136.3 171.3A36.6 19.4 0.0 0 1 130.0 184.8Z" fill="#F98A3C"/>
+  <path d="M136.6 187.2L143.1 189.7A52.7 27.9 0.0 0 0 152.3 170.3L144.3 170.8A44.6 23.7 0.0 0 1 136.6 187.2Z" fill="#FAC151"/>
+  <path d="M143.1 189.7L149.7 192.1A60.7 32.1 0.0 0 0 160.2 169.8L152.3 170.3A52.7 27.9 0.0 0 1 143.1 189.7Z" fill="#3DB574"/>
+  <path d="M149.7 192.1L156.3 194.6A68.7 36.4 0.0 0 0 168.2 169.2L160.2 169.8A60.7 32.1 0.0 0 1 149.7 192.1Z" fill="#5FB4EE"/>
+  <path d="M156.3 194.6L162.8 197.0A76.7 40.6 0.0 0 0 176.1 168.7L168.2 169.2A68.7 36.4 0.0 0 1 156.3 194.6Z" fill="#9678D8"/>
+  <path d="M49.5 150.0Q56.1 141.6 75.4 140.6" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <ellipse transform="translate(100.0 173.7) rotate(0.0)" rx="26.0" ry="13.8" fill="#EFF6F9" stroke="#4A6273" stroke-width="1.4"/>
+  <ellipse transform="translate(100.0 173.7) rotate(0.0)" rx="9.8" ry="5.2" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.4"/>
+  <g data-symbol="actions/check" transform="translate(100 48) scale(0.95 0.95)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 5H46C53.2 5 59 10.8 59 18V46C59 53.2 53.2 59 46 59H18C10.8 59 5 53.2 5 46V18C5 10.8 10.8 5 18 5Z" fill="#3DB574" stroke="#1F6B45"/>
+<path d="M58.1 22V46C58.1 52.7 52.7 58.1 46 58.1H20Q41 56.5 48.7 48.7Q56.5 41 58.1 22Z" fill="#2C935C"/>
+<path d="M11.5 22V19Q11.5 11.5 19 11.5H25" fill="none" stroke="#A9E5C3" stroke-width="2.6"/>
+<path d="M17.5 33.5L27.5 43.5L47 21.5" fill="none" stroke="#FFFFFF" stroke-width="7.5"/>
 </g>
-<g transform="translate(244 181) ">
-<path d="M0 0h62v-80H0Z" fill="#e7b577" stroke="#19384d" stroke-width="3" />
-<path d="M62 0l23 -14v-80l-23 14Z" fill="#aa6a3a" stroke="#19384d" stroke-width="3" />
-<path d="M0 -80l23 -14h62l-23 14Z" fill="#ffe0a6" stroke="#19384d" stroke-width="3" />
-<path d="M0 -10h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -20h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -30h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -40h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -50h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -60h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-<path d="M0 -70h62l23 -14" fill="none" stroke="#aa6a3a" stroke-width="2" />
-</g>
-<rect x="168" y="61" width="40" height="120" fill="#ffcf58" stroke="#19384d"/>
-<path d="M168 61h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 71h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 81h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 91h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 101h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 111h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 121h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 131h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 141h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 151h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 161h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 171h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<path d="M168 181h10m20 0h10" fill="none" stroke="#19384d" stroke-width="2" />
-<text x="87" y="100" text-anchor="middle" font-family="Noto Sans" font-weight="bold" font-size="26" fill="#19384d">2 cm</text>
-<text x="293" y="56" text-anchor="middle" font-family="Noto Sans" font-weight="bold" font-size="26" fill="#19384d">4 cm</text>
-<path d="M128 141H166M210 101H242" fill="none" stroke="#1173ba" stroke-width="3" stroke-dasharray="7 6"/>
+<!-- end actions/check -->
+  </g>
+  <ellipse transform="translate(300.0 175.6) rotate(-0.0)" rx="78.0" ry="41.3" fill="#A9C4D6" stroke="#4A6273" stroke-width="2"/>
+  <ellipse transform="translate(300.0 173.7) rotate(0.0)" rx="78.0" ry="41.3" fill="#F98A3C" stroke="#4A6273" stroke-width="2"/>
+  <ellipse transform="translate(300.0 173.7) rotate(0.0)" rx="68.9" ry="36.5" fill="#F57D66"/>
+  <ellipse transform="translate(300.0 173.7) rotate(0.0)" rx="46.8" ry="24.8" fill="#FAC151"/>
+  <ellipse transform="translate(300.0 173.7) rotate(0.0)" rx="26.0" ry="13.8" fill="#EFF6F9" stroke="#4A6273" stroke-width="1.4"/>
+  <ellipse transform="translate(300.0 173.7) rotate(0.0)" rx="9.7" ry="5.2" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.4"/>
+  <path d="M283 31L317 65M317 31L283 65" fill="none" stroke="#BC3B25" stroke-width="7"/>
 </svg>

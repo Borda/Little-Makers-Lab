@@ -1,24 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
-  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#2C6A80"/>
-  <rect data-map="hide" x="30" y="260" width="540" height="2" fill="#4D8DA3"/>
-  <!-- Three identical closed envelopes stand in a row with their flaps towards the player. -->
-  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
-    <path d="M70 36H190V206H70Z" fill="#D9A867"/>
-    <path d="M70 36L130 108L190 36Z" fill="#C98B55"/>
-    <path d="M240 36H360V206H240Z" fill="#D9A867"/>
-    <path d="M240 36L300 108L360 36Z" fill="#C98B55"/>
-    <path d="M410 36H530V206H410Z" fill="#D9A867"/>
-    <path d="M410 36L470 108L530 36Z" fill="#C98B55"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three closed envelopes, two loose cards and a pencil</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="18" fill="#CFE6EA"/>
+  <g>
+    <rect x="130" y="18" width="125.4" height="178.2" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M252.8 22V193.6H134" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M130 18L192.7 81.8L255.4 18Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
   </g>
-  <!-- Two loose cards lie in front of the row. -->
-  <g stroke="#153449" stroke-width="3.5" stroke-linejoin="round">
-    <path d="M150 226H202V278H150Z" fill="#FFF3D4" transform="rotate(-6 176 252)"/>
-    <path d="M226 230H278V282H226Z" fill="#FFF3D4" transform="rotate(8 252 256)"/>
+  <g>
+    <rect x="297" y="18" width="125.4" height="178.2" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M419.79999999999995 22V193.6H301" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M297 18L359.7 81.8L422.4 18Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
   </g>
-  <!-- A pencil lies to the right. -->
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M356 252H478V266H356Z" fill="#FAC151"/>
-    <path d="M478 252L500 259L478 266Z" fill="#F6E7B0"/>
-    <path d="M356 252H346V266H356Z" fill="#F0533D"/>
+  <g>
+    <rect x="464" y="18" width="125.4" height="178.2" rx="1" fill="#D9A867" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M586.8 22V193.6H468" fill="none" stroke="#C4904F" stroke-width="3"/>
+    <path d="M464 18L526.7 81.8L589.4 18Z" fill="#C98B55" stroke="#8F4A26" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(214 222) rotate(-6)">
+    <rect x="0" y="0" width="55" height="55" rx="1" fill="#FFF3D4" stroke="#4A6273" stroke-width="2"/>
+    <path d="M53.8 19.25V53.8H19.25" fill="none" stroke="#EADBB0" stroke-width="2"/>
+  </g>
+  <g transform="translate(300 226) rotate(8)">
+    <rect x="0" y="0" width="55" height="55" rx="1" fill="#FFF3D4" stroke="#4A6273" stroke-width="2"/>
+    <path d="M53.8 19.25V53.8H19.25" fill="none" stroke="#EADBB0" stroke-width="2"/>
+  </g>
+  <g data-symbol="supplies/pencil" transform="translate(440 284) scale(1.1 1.1)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
+</g>
+</g>
+<!-- end supplies/pencil -->
   </g>
 </svg>

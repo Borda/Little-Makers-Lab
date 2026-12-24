@@ -1,26 +1,50 @@
 title: Scent detective
-question: 🔮 Predict – With matching lids, how many cups can you recognise by smell?
+question: 🔮 Predict – How many of three covered cups will you recognise by smell?
 materials:
-  - item: 🪴 A bit of orange peel and 3 mint leaves
-  - item: 📄 3 card circles (8 cm across), sticky tape, paper
+  - item: 🪴 Orange peel and 3 mint leaves
+  - item: 🧾 1 white paper napkin
+    detail: 33 × 33 cm
+  - item: ➰ 3 rubber bands, 🟨 tape, 📄 A4 paper
 tools:
-  - item: 🥤 3 matching opaque cups (mouths about 7 cm wide)
-  - item: ✏️ Marker, sharp pencil and scissors
+  - item: 🥛 3 matching opaque cups
+    detail: Ø about 7 cm, 9 cm tall or more
+  - item: 🖊️ 1 marker and ✂️ scissors
 steps:
-  - 🧑 An adult marks the bases A, B, 0 and pierces the lids. Put peel in A and mint in B. Leave 0 empty.
-  - Tape the lid rims. Keep holes clear. 🧑 Close your eyes as the adult shuffles the cups.
-  - Eyes shut, sniff each cup gently once, from 2 cm. Note your guess. Wait ⏳ 15 s between cups.
-  - ✅ Read labels and count hits. Shuffle the sealed cups for the next detective.
-rows: [Cups, Guess, Mark]
-variants: [First, Second, Third]
-reason: Your nose catches tiny particles from the cup and tells your brain. Your brain recognises the smell, as it does with food from the kitchen.
-help: Use familiar foods only if there’s no suspected allergy or sensitivity. Pierce a 3 mm hole in each lid. No tasting. Stop at any discomfort.
+  - "Prepare the cups as shown on the next page. A has peel, B mint, 0 nothing. Are your hands washed?"
+  - "Say how many cups you will get. Close your eyes. 🧑 An adult shuffles the cups onto 1, 2, 3."
+  - "Open your eyes. Sniff cup 1 gently once from 2 cm (two fingers). Guess and note peel, mint or nothing. Count ⏳ 15 s before 2 and 3. No tasting."
+  - "✅ Lift cup 1 and copy the letter on its base into the table. Then lift 2 and 3. How many guesses match?"
+rows: [Cup on number, My guess, Letter on base]
+variants: ["1", "2", "3"]
+reason: Peel and mint release tiny particles into the air you breathe. Your nose tells your brain, which recognises the smell. Was your guess right? You smell food from the kitchen the same way.
+help: Choose foods with no known or possible allergy. Taste nothing. Stop at any discomfort. Wash the cups afterwards.
 challenges:
-  - Point to the empty cup. Check its base.
-  - Was your surest clue correct?
-  - Predict hits. After a minute ask for a shuffle. Follow the same procedure.
+  child: Have the cups shuffled again. How many hits apart are the two rounds?
+  teen: Leave one small piece in A and in B. Wash your hands. Guess hits and check.
+easier: Play with cups A and 0 only. Which one holds the peel?
+next: Your nose had its turn. Can your fingers be fooled?
 how: 🛠️ Prepare three cups
 why: 💡 Follow the smell
-test: 🧪 Check guesses against marks
-improve: 🚀 Swap a smell
-gap: Distance from nose to lid
+test: 🧪 Check guesses against letters
+improve: 🚀 Play another round
+gap: Napkin on the cup
+construction:
+  - [
+      "Cut the napkin",
+      "Unfold the whole napkin. Its creases make a cross. Cut along them until you have 4 squares of 16 × 16 cm. You will use three.",
+    ]
+  - [
+      "Mark the bases",
+      "Tear off 3 pieces of paper tape 4 cm long. Write A, B and 0 on them with the marker. Turn the cups upside down and stick one piece on each base. Does all of it fit on the base?",
+    ]
+  - [
+      "Fill the cups",
+      "Stand the cups in the order A, B, 0. Tear a piece of peel about 3 × 3 cm into A and the mint into B. Leave cup 0 empty. Wash your hands with soap and dry them so that they do not smell.",
+    ]
+  - [
+      "Cover the cups",
+      "Lay the middle of a square on the cup. Bend the edges down. Stretch a rubber band with both hands and pull it down to 1 cm below the rim. Cover them all like this. Do they look the same? Turn the paper sideways and write 1, 2, 3 on it, far apart.",
+    ]
+checks:
+  - ["You can see into the cup", "Take off the rubber band. Centre the napkin on the cup and put the band back."]
+  - ["The tape sticks out", "Peel it off and stick all of it on the base so that the letter is hidden."]

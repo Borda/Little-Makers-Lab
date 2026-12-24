@@ -1,31 +1,34 @@
 # 🍼 Bottle cap opener
 
-Ages 5–10 with an adult, about 25 minutes. How many fingertips pushing on the rim does it take to start a bottle cap turning when a card disc 4, 8 or 12 cm across sits on it? The child feels and counts the difference, then shows a friend that a push far from the middle turns the same cap more strongly. The [well winch](../well-winch/README.md) also turns a crank around an axle, but there the child counts turns per depth. Here the child compares the push needed with three wheel sizes on one axle.
+Ages 7–12, about 25 minutes. An adult cuts the card; the child does the rest. How many fingertips pushing on the rim does it take to start a bottle cap turning when a card disc 4, 8 or 12 cm across sits on it? The child feels and counts the difference, then shows a friend that a push far from the middle turns the same cap more strongly. The [well winch](../well-winch/README.md) also turns a crank around an axle, but there the child counts turns per depth. Here the child compares the push needed with three wheel sizes on one axle.
 
 ## 🧪 Family trial
 
-Work at a kitchen table. Provide an empty, dry 0.5 l PET bottle with its screw cap (EU bottle caps are now tethered to the neck: the adult snips the strap, or use a loose cap from an older bottle or a jar lid), stiff corrugated card of 28 × 13 cm, three 13 cm strips of tape, compasses (or a string and pencil), a ruler, scissors for the adult, a marker and a pencil.
+Work at a kitchen table. Provide an empty, dry 0.5 l PET bottle with its screw cap, an A4 sheet of stiff corrugated card, the printed [template](drawings/craft.svg), glue, three 13 cm strips of tape, a ruler, scissors for the adult and a marker. EU bottle caps are now tethered to the neck, so the adult snips the strap first.
 
-1. The adult draws circles of 12, 8 and 4 cm on the card, cuts them out and the child marks each centre.
-2. The child measures the width of the cap with the ruler, and the adult draws a circle just as wide on the centre of each disc. The adult cuts 8 slits from the centre to that line. The child bends the points up. Measuring instead of tracing also works for caps tethered to the neck, which EU drink bottles have used since 2024.
-3. The adult closes the bare cap gently with two fingers, then draws one marker line across the cap and the neck. This line fixes the tightness for every trial.
-4. The child stands the bottle on the table and pushes the 4 cm disc over the cap until the tips of the points reach the top of the cap, then wraps the points with tape.
-5. The adult holds the bottle with one hand around the body. The child predicts, then rests one fingertip on the top face at the rim and pushes it round anticlockwise (seen from above). A push against the edge points at the middle and barely turns the disc. If the cap does not move, the child adds one fingertip at a time, all on the rim, until it turns. Record the number of fingertips. Write "more than 5" if a whole hand on the rim is not enough.
-6. The child takes off the disc and the adult closes the bare cap back to the line. Repeat with the 8 cm and then the 12 cm disc. Keep the bottle, cap, line, hold and pushing direction the same.
+1. The child measures the 5 × 5 cm square on the template, glues the whole sheet to the card with the discs facing up and waits 5 minutes.
+2. The adult cuts out the 12, 8 and 4 cm discs and 8 slits in each, from the middle to the broken 3 cm circle. The child sets the cap on the circle. If the cap is wider, the adult lengthens the slits to its edge.
+3. The child folds the 8 tabs of each disc up towards the print.
+4. The child closes the bare cap gently with two fingers, then draws one marker line from the middle of the cap over its edge and down onto the neck. This line fixes the tightness for every trial.
+5. The child pushes the 4 cm disc over the cap until the tips of the tabs reach the top of the cap, then wraps the tabs with tape. A tiny turn shows whether the disc holds the cap; the marks must meet again before the test.
+6. The child guesses, holds the bottle around the body with one hand, then rests one fingertip of the other hand on the top face at the rim and pushes it round anticlockwise (seen from above). A push against the edge points at the middle and barely turns the disc. If the cap does not move, the child adds one fingertip at a time along the rim. Stop as soon as the marks part. Record the number of fingertips, or 5+ when five are not enough.
+7. The child takes off the disc and tightens the bare cap back to the line. Repeat with the 8 cm and then the 12 cm disc. Keep the bottle, cap, line, hold and pushing direction the same.
 
-Finger count is a coarse measure. Two discs may need the same number, and a strong child may turn every disc with one finger. In that case, the child compares how hard the single push felt and the adult can close the cap slightly further for all three discs, marking a new line. Repeat the whole set before drawing conclusions.
+The first challenge moves the push on the 12 cm disc towards the middle. The second looks for the spot that needs as many fingers as the rim of the 8 cm disc. By the lever rule that spot should lie near 4 cm, the radius of the 8 cm disc.
+
+Finger count is a coarse measure. Two discs may need the same number, and a strong child may turn every disc with one finger. In that case, the child closes the cap slightly further for all three discs and draws a new line. Repeat the whole set before drawing conclusions.
 
 **Why it turns.** A push on the rim of a large disc acts far from the middle of the cap, so the same push gives a larger turning effect on the cap.[^1] The disc and cap act as a wheel and axle.[^2] The same rule appears in the [ruler seesaw](../ruler-seesaw/README.md) as balance at a distance. A car steering wheel uses the same principle.[^4]
 
-**Safety.** The adult does all cutting with scissors. A loose bottle cap is a small part, so keep caps away from children under three. The bottle stays empty and dry, so no water precautions apply.
+**Safety.** The adult does all cutting with scissors, including the strap. A loose bottle cap is a small part, so keep caps away from children under three. The bottle stays empty and dry, so no water precautions apply.
 
-**Estimated budget.** About CZK 0–30: reuse a drink bottle and a cardboard box, and allow for a little tape. Borrow compasses, scissors, the marker and the pencil. These are planning estimates with no purchases or price survey.
+**Estimated budget.** About CZK 0–30: reuse a drink bottle and a cardboard box, and allow for a little tape. Borrow the glue, scissors, ruler and marker. These are planning estimates with no purchases or price survey.
 
 ## 📐 Geometry
 
-The [model](scripts/cap_opener_disc.py) reads [centimetres](dimensions.yaml). It assumes a common 28 mm neck: the cap is 3.0 cm across and 1.6 cm tall, and the neck ring is 3.3 cm across. Measure the actual cap before cutting; a cap wider than 3.2 cm leaves less than the 0.4 cm minimum ring on the 4 cm disc.
+The [model](scripts/cap_opener_disc.py) reads [centimetres](dimensions.yaml). It assumes a common 28 mm neck: the cap is 3.0 cm across and 1.6 cm tall, and the neck ring is 3.3 cm across. Measure the actual cap before cutting; the template circle is 3 cm wide, and a cap wider than 3.2 cm leaves less than the 0.4 cm minimum ring on the 4 cm disc.
 
-Running `make model cap-opener-disc` measured the following with the disc pushed down until the 1.39 cm points reach the top of the cap. The 13 cm tape wraps the points with 1.56 cm to spare, and the 28 × 13 cm card holds the three discs side by side with 0.5 cm margins (26 × 13 cm).
+Running `make model cap-opener-disc` measured the following with the disc pushed down until the 1.39 cm points reach the top of the cap. The 13 cm tape wraps the points with 1.56 cm to spare, and the A4 template keeps the three discs at least 0.98 cm apart. The discs keep their 4, 8 and 12 cm widths because the comparison and the 17 × 21.5 cm drawing area leave no room for larger ones in the same 1 : 2 : 3 steps.
 
 | Disc (cm) | Card ring around the cap (cm) | Rim radius / cap radius | Gap above neck ring (cm) | Gap above shoulder at the cap edge (cm) |
 | --------- | ----------------------------- | ----------------------- | ------------------------ | --------------------------------------- |
@@ -46,6 +49,7 @@ The checks establish static fit. Thread friction, the closing torque at the line
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Ruler seesaw*. Set the suggested age to 7–12 instead of 5–10. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Show the cap fit, adult cuts, folded tabs and reset marks.
 - **v2.0** — Add family play and discovery tasks to *Bottle cap opener* and revise the trial heading.
 - Source the steering-wheel leverage analogy.

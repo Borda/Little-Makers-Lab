@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: box-section-jib
 views:
-  preview: { position: [30, -32, 24], target: [0, 0, 5], scale: 31, size: [1440, 920] }
-  lab: { position: [30, -32, 24], target: [0, 0, 5], scale: 37, size: [1440, 660] }
+  preview: { position: [34, -40, 30], target: [1, 0, 8.2], scale: 42, size: [1440, 920] }
+  lab: { position: [34, -40, 28], target: [1.5, 0, 8.7], scale: 50, size: [1440, 720] }
 minutes: 35
 age: 10–12
+next: folded-plate-roof
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 19 cm
+caption: 14 cm
 comparison: drawings/seam-settings.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

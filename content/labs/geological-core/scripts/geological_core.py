@@ -1,10 +1,10 @@
-"""Build and measure a layered clay block and three geological core samples.
+"""Build and measure a layered clay block with its paper strip and a geological core sample.
 
-Purpose: Give the lab an editable tabletop scene that shows the block and its cores at the same scale.
-Scope: Read centimetres from out/geometry.json. Check the three vertical bores, the layer contacts and the
-    wall thickness and length of the clear tubes. The layer colours represent one of three possible concealed layouts.
+Purpose: Give the lab an editable tabletop scene that shows the covered block and the first core at the same scale.
+Scope: Read centimetres from out/geometry.json. Check the three vertical bores, the layer contacts, the strip and
+    the wall thickness and length of the clear tubes. The scene shows only the first bore and hides the middle layer.
 Usage: Run make model geological-core or make lab geological-core from the repository root.
-Outputs: Populate the shared Blender scene with the clay, clear tubes, paper and lighting.
+Outputs: Populate the shared Blender scene with the clay, strip, clear tubes, paper and lighting.
 Failure: Report an invalid bore, sample or tube fit before publishing the local model.
 Used by: The geological core sample lab and the default print edition.
 """
@@ -96,8 +96,44 @@ def _sample_tube(d: dict, centre: float, inner: float, outer: float, clear: bpy.
     _check("Tube length", max(v.z for v in vertices) - min(v.z for v in vertices), length)
 
 
+def _measure_bores(positions: tuple[float, ...], size: tuple[float, float, float], radius: float) -> None:
+    """Drill all three places in a trial block, measure them and take the block away again."""
+    length, width, thickness = size
+    trial = material("Trial clay", (0.5, 0.5, 0.5), (15, 15, 15), 0.012)
+    for index in range(3):
+        slab = box(f"Trial layer {index}", (0, 0, (index + 0.5) * thickness), (length, width, thickness), trial, 0)
+        for centre in positions:
+            _bore(slab, centre, radius, 3 * thickness, thickness)
+        bpy.data.objects.remove(slab, do_unlink=True)
+
+
+def _strip(d: dict, height: float) -> None:
+    """Wrap the paper strip round the four sides and check that it hides the middle layer."""
+    length, width, wall, tall = d["length"], d["width"], 0.02, d["strip_width"]
+    overlap = d["strip_length"] - 2 * (length + width)
+    if not (2 * d["layer"] < tall < height and 1 <= overlap < length):
+        raise ValueError("The strip must hide the middle layer, stay below the top and overlap itself")
+    white = material("White paper strip", (0.9, 0.88, 0.82), (20, 20, 20), 0.001)
+    for side in (-1, 1):
+        box("Strip long side", (0, side * (width + wall) / 2, tall / 2), (length + 2 * wall, wall, tall), white, 0)
+        box("Strip short side", (side * (length + wall) / 2, 0, tall / 2), (wall, width, tall), white, 0)
+    box("Strip overlap", ((overlap - length) / 2, -(width + 3 * wall) / 2, tall / 2), (overlap, wall, tall), white, 0)
+
+
+def _mark(letter: str, centre: float, height: float, ink: bpy.types.Material) -> None:
+    """Write the letter of a drilling place into the cap beside its dot."""
+    bpy.ops.object.text_add(location=(centre - 1.05, -0.33, height + 0.004))
+    sign = bpy.context.object
+    sign.name = f"Mark {letter}"
+    sign.data.body = letter
+    sign.data.size = 0.95
+    sign.data.align_x = "CENTER"
+    sign.data.offset = 0.02
+    sign.data.materials.append(ink)
+
+
 def assemble() -> None:
-    """Build the example block, then lay the matching cores in order on the paper."""
+    """Build the example block, then lay the first core and two empty tubes on the paper."""
     d = dimensions()
     length, width, thickness = d["length"], d["width"], d["layer"]
     inner, outer = d["straw_inner"] / 2, d["straw_outer"] / 2
@@ -117,11 +153,18 @@ def assemble() -> None:
     }
     brown, yellow, green, blue = clay.values()
     positions = (-section, 0, section)
+    _measure_bores(positions, (length, width, thickness), outer)
+    ink = material("Pencil mark", (0.02, 0.04, 0.08), (15, 15, 15), 0.001)
     for name, bottom, colour in (("Base", 0.0, brown), ("Cap", 2 * thickness, blue)):
         slab = box(name, (0, 0, bottom + thickness / 2), (length, width, thickness), colour, 0.09)
-        for centre in positions:
-            _bore(slab, centre, outer, depth, thickness)
+        _bore(slab, positions[0], outer, depth, thickness)
         _measure_layer(slab, bottom, (length, width, thickness))
+    for letter, centre in zip("ABC", positions):
+        _mark(letter, centre, depth, ink)
+    for centre in positions[1:]:
+        dot = _cylinder("Drilling dot", 0.13, 0.01, (centre, 0, depth + 0.003))
+        dot.data.materials.append(ink)
+    _strip(d, depth)
 
     clear = bpy.data.materials.new("Clear drinking straw")
     clear.use_nodes = True
@@ -133,9 +176,12 @@ def assemble() -> None:
     # Touching cylindrical sample faces show the colour order through the wall.
     for site, (centre, colour) in enumerate(zip(positions, (yellow, green, yellow)), start=1):
         middle = box(f"Middle {site}", (centre, 0, 1.5 * thickness), (section, width, thickness), colour, 0)
-        _bore(middle, centre, outer, depth, thickness)
+        if site == 1:
+            _bore(middle, centre, outer, depth, thickness)
         _measure_layer(middle, thickness, (section, width, thickness))
         _sample_tube(d, centre, inner, outer, clear)
+        if site > 1:
+            continue
         for layer, tint in enumerate((brown, colour, blue)):
             y = -1.9 - (layer + 0.5) * thickness
             core = _cylinder(f"Core {site} layer {layer + 1}", inner, thickness, (centre, y, outer))
@@ -149,7 +195,9 @@ def assemble() -> None:
             _check("Core contact with inner wall", min(vertex.z for vertex in vertices), outer - inner)
 
     paper = material("Off-white work paper", (0.86, 0.82, 0.75), (20, 20, 20), 0.001)
-    box("Paper", (0, -2.5, -0.01), (13.7, 10.1, 0.02), paper, 0)
+    # The rest of the A4 sheet, folded in half, reaches past the front of the picture.
+    sheet = (21 - d["strip_width"], d["strip_length"] / 2)
+    box("Paper", (0, 3 - sheet[0] / 2, -0.01), (sheet[1], sheet[0], 0.02), paper, 0)
     surface = material("Cool charcoal worktop", (0.09, 0.125, 0.15), (3, 3, 3), 0.006)
     box("Worktop", (0, 0, -0.52), (100, 100, 1), surface, 0.1)
     target = (0, 0, 0.8)

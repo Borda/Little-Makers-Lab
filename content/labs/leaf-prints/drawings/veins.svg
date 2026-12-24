@@ -1,18 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84">
-  <defs>
-    <path id="half" d="M0 42C-34 24-51 9-45-8C-38-25-18-29 0-43C25-27 53-18 50 2C48 23 24 33 0 42Z"/>
-    <path id="veins" d="M0 51V-39M0 30Q-30 20-40 6M0 13Q-31 6-38-12M0-6Q-20-10-23-21M0 30Q28 22 44 6M0 12Q30 5 41-9M0-8Q18-13 25-23"/>
-  </defs>
-  <g transform="scale(1 .75)">
-  <g transform="translate(68 55)">
-    <use href="#half" fill="#a4cbb4"/>
-    <use href="#veins" fill="none" stroke="#245d4a" stroke-width="4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84" stroke-linecap="round" stroke-linejoin="round">
+  <title>Raised veins touch the paper and leave paint</title>
+  <g transform="translate(88 0)">
+    <rect x="-80" y="62" width="160" height="10" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+    <path d="M-70 28H70V42H56Q50 58 40 58Q30 58 24 42H16Q10 58 0 58Q-10 58 -16 42H-24Q-30 58 -40 58Q-50 58 -56 42H-70Z" fill="#B9D58C" stroke="#1F6B45" stroke-width="2"/>
+    <path d="M70 43H56Q50 59 40 59Q30 59 24 43H16Q10 59 0 59Q-10 59 -16 43H-24Q-30 59 -40 59Q-50 59 -56 43H-70" fill="none" stroke="#2FA79B" stroke-width="5"/>
   </g>
-  <path d="M137 61C145 11 219 11 224 56" fill="none" stroke="#246195" stroke-width="5" stroke-linecap="round"/>
-  <path d="M214 50L226 66L234 47Z" fill="#246195"/>
-  <g transform="translate(291 55) scale(-1 1)">
-    <use href="#half" fill="#c3ddce"/>
-    <use href="#veins" fill="none" stroke="#337960" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(268 0)">
+    <rect x="-80" y="62" width="160" height="10" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+    <path d="M-70 8H70V22H56Q50 38 40 38Q30 38 24 22H16Q10 38 0 38Q-10 38 -16 22H-24Q-30 38 -40 38Q-50 38 -56 22H-70Z" fill="#B9D58C" stroke="#1F6B45" stroke-width="2"/>
+    <path d="M70 23H56Q50 39 40 39Q30 39 24 23H16Q10 39 0 39Q-10 39 -16 23H-24Q-30 39 -40 39Q-50 39 -56 23H-70" fill="none" stroke="#2FA79B" stroke-width="5"/>
+    <path d="M-48 60H-32M-8 60H8M32 60H48" fill="none" stroke="#2FA79B" stroke-width="5"/>
   </g>
-  </g>
+  <path d="M181 60L181 24M174.8 33.08L181 24L187.2 33.08" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

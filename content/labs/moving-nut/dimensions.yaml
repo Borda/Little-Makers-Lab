@@ -7,6 +7,13 @@ head_width: 1.7
 head_depth: 0.64
 nut_width: 1.7
 nut_depth: 0.80
-axis_height: 1.15
-start: 4.05
+axis_height: 1.6
+# Gap from the free thread end to the outer face of the nut at the start.
+start: 0.15
+shortest_thread: 4.0
 turns: [2, 5, 10]
+paper: [14.0, 7.0]
+clay: [1.9, 2.8, 1.6]
+clay_gap: 0.20
+finger: 1.0
+pencil_radius: 0.35

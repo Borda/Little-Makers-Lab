@@ -1,22 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="338" viewBox="0 0 640 338" stroke-linecap="round" stroke-linejoin="round">
-  <rect data-map="hide" x="1" y="1" width="638" height="336" rx="22" fill="#326777"/>
-  <g transform="translate(24 5) skewX(-10)">
-    <g fill="#234755">
-      <path d="M66 107h159v127H66zM248 107h159v127H248zM430 107h159v127H430z"/>
-    </g>
-    <g fill="#AA6B3D" stroke="#67472F" stroke-width="2">
-      <path d="M66 217h155v14H66zM248 217h155v14H248zM430 217h155v14H430z"/>
-      <path d="m221 217 0 14 4-5V103l-4 5zM403 217v14l4-5V103l-4 5zM585 217v14l4-5V103l-4 5z"/>
-    </g>
-    <g stroke="#67472F" stroke-width="2" fill="#D6A368">
-      <path d="M66 102h155v115H66zM248 102h155v115H248zM430 102h155v115H430z"/>
-    </g>
-    <g fill="none" stroke="#A4754A" stroke-width="1.5">
-      <path d="M74 113h137M74 161h137M74 207h137M261 112v95m42-95v95m43-95v95m43-95v95M443 112v95m42-95v95m43-95v95m43-95v95" stroke-dasharray="3 7"/>
-    </g>
-    <g stroke="#63472A" stroke-width="1.7" fill="none">
-      <path d="M67 224h153m29 0h153m29 0h153"/>
-      <path d="M249 220q5-6 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0M431 220q5-6 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0m-150 8q5-6 10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0t10 0"/>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 272" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three pairs of cardboard layers</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="272" rx="18" fill="#DCE8EC"/>
+  <path d="M122 214H272L188 38H38Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M136.1 208.7L57.19 43.28M152.8 208.7L73.85 43.28M169.5 208.7L90.52 43.28M186.1 208.7L107.2 43.28M202.8 208.7L123.9 43.28M219.5 208.7L140.5 43.28M236.1 208.7L157.2 43.28M252.8 208.7L173.9 43.28" fill="none" stroke="#B9783F" stroke-width="1.6"/>
+  <path d="M80.0 126.0h150" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M272 214L188 38v13L272 227Z" fill="#C98F55" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="122" y="214" width="150" height="13" rx="0" fill="#F8E7C8" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M122 227L130.33 214L138.67 227L147 214L155.33 227L163.67 214L172 227L180.33 214L188.67 227L197 214L205.33 227L213.67 214L222 227L230.33 214L238.67 227L247 214L255.33 227L263.67 214L272 227" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M272 227L188 51v13L272 240Z" fill="#C98F55" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="122" y="227" width="150" height="13" rx="0" fill="#F8E7C8" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M122 240L130.33 227L138.67 240L147 227L155.33 240L163.67 227L172 240L180.33 227L188.67 240L197 227L205.33 240L213.67 227L222 240L230.33 227L238.67 240L247 227L255.33 240L263.67 227L272 240" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M328 214H478L394 38H244Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M328.5 206.7h142M325 199.3h142M321.5 192h142M318 184.7h142M314.5 177.3h142M311 170h142M307.5 162.7h142M304 155.3h142M300.5 148h142M297 140.7h142M293.5 133.3h142M290 126h142M286.5 118.7h142M283 111.3h142M279.5 104h142M276 96.67h142M272.5 89.33h142M269 82h142M265.5 74.67h142M262 67.33h142M258.5 60h142M255 52.67h142M251.5 45.33h142" fill="none" stroke="#B9783F" stroke-width="1.6"/>
+  <path d="M286.0 126.0h150" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M478 214L394 38v13L478 227Z" fill="#F8E7C8" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M476.2 212.3v9M472.8 205v9M469.2 197.7v9M465.8 190.3v9M462.2 183v9M458.8 175.7v9M455.2 168.3v9M451.8 161v9M448.2 153.7v9M444.8 146.3v9M441.2 139v9M437.8 131.7v9M434.2 124.3v9M430.8 117v9M427.2 109.7v9M423.8 102.3v9M420.2 95v9M416.8 87.67v9M413.2 80.33v9M409.8 73v9M406.2 65.67v9M402.8 58.33v9M399.2 51v9M395.8 43.67v9" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="328" y="214" width="150" height="13" rx="0" fill="#C98F55" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M478 227L394 51v13L478 240Z" fill="#C98F55" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="328" y="227" width="150" height="13" rx="0" fill="#F8E7C8" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M328 240L336.33 227L344.67 240L353 227L361.33 240L369.67 227L378 240L386.33 227L394.67 240L403 227L411.33 240L419.67 227L428 240L436.33 227L444.67 240L453 227L461.33 240L469.67 227L478 240" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M534 214H684L600 38H450Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M534.5 206.7h142M531 199.3h142M527.5 192h142M524 184.7h142M520.5 177.3h142M517 170h142M513.5 162.7h142M510 155.3h142M506.5 148h142M503 140.7h142M499.5 133.3h142M496 126h142M492.5 118.7h142M489 111.3h142M485.5 104h142M482 96.67h142M478.5 89.33h142M475 82h142M471.5 74.67h142M468 67.33h142M464.5 60h142M461 52.67h142M457.5 45.33h142" fill="none" stroke="#B9783F" stroke-width="1.6"/>
+  <path d="M492.0 126.0h150" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M684 214L600 38v13L684 227Z" fill="#F8E7C8" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M682.2 212.3v9M678.8 205v9M675.2 197.7v9M671.8 190.3v9M668.2 183v9M664.8 175.7v9M661.2 168.3v9M657.8 161v9M654.2 153.7v9M650.8 146.3v9M647.2 139v9M643.8 131.7v9M640.2 124.3v9M636.8 117v9M633.2 109.7v9M629.8 102.3v9M626.2 95v9M622.8 87.67v9M619.2 80.33v9M615.8 73v9M612.2 65.67v9M608.8 58.33v9M605.2 51v9M601.8 43.67v9" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="534" y="214" width="150" height="13" rx="0" fill="#C98F55" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M684 227L600 51v13L684 240Z" fill="#F8E7C8" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M682.2 225.3v9M678.8 218v9M675.2 210.7v9M671.8 203.3v9M668.2 196v9M664.8 188.7v9M661.2 181.3v9M657.8 174v9M654.2 166.7v9M650.8 159.3v9M647.2 152v9M643.8 144.7v9M640.2 137.3v9M636.8 130v9M633.2 122.7v9M629.8 115.3v9M626.2 108v9M622.8 100.7v9M619.2 93.33v9M615.8 86v9M612.2 78.67v9M608.8 71.33v9M605.2 64v9M601.8 56.67v9" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="534" y="227" width="150" height="13" rx="0" fill="#C98F55" stroke="#8F4A26" stroke-width="1.8"/>
 </svg>

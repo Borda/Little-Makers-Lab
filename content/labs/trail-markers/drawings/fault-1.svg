@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>The eye is far to the side of the start dot</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#DDE7EB"/>
+  <path d="M10 0H390Q400 0 400 10V204H0V10Q0 0 10 0Z" fill="#B9CDD5"/>
+  <rect x="0" y="196" width="400" height="9" rx="0" fill="#93ADB8"/>
+  <path d="M36 0V196H362.7V0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M124 196V42H234" fill="none" stroke="#153449" stroke-width="4"/>
+  <circle cx="124" cy="196" r="6" fill="#153449"/>
+  <circle cx="146" cy="42" r="5.5" fill="#153449"/>
+  <circle cx="168" cy="42" r="5.5" fill="#153449"/>
+  <circle cx="201" cy="42" r="5.5" fill="#153449"/>
+  <g transform="translate(212 130)">
+    <rect x="-55" y="-55" width="110" height="110" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <rect x="-53.5" y="-11" width="107" height="22" rx="0" fill="#F6DFB5"/>
+    <path d="M-55.0 -11H55.0M-55.0 11H55.0" fill="none" stroke="#B98B52" stroke-width="1.5"/>
+  </g>
+  <rect x="190" y="31" width="22" height="22" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M33.8 198.2L41.2 190.2M46.0 185.1L53.5 177.1M58.2 172.0L65.7 164.1M70.4 158.9L77.9 151.0M82.7 145.9L90.1 137.9M94.9 132.8L102.3 124.8M107.1 119.7L114.5 111.7M119.3 106.6L126.7 98.6M131.5 93.5L138.9 85.5M143.7 80.4L151.2 72.5M155.9 67.3L163.4 59.4M168.1 54.3L175.6 46.3M180.4 41.2L187.8 33.2" fill="none" stroke="#BC3B25" stroke-width="4" stroke-linecap="butt"/>
+  <g data-symbol="sections/observe" transform="translate(27.2 202.9) scale(0.56 0.56)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
+</svg>

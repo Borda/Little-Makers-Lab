@@ -1,37 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 334" role="img">
-  <title>Three towers of equal cubes behind numbered paper labels</title>
-  <defs>
-    <g id="cube" stroke="#794c28" stroke-width="2.4" stroke-linejoin="round">
-      <path d="M0 0 31-19h76L76 0z" fill="#ffdc96"/>
-      <path d="M76 0l31-19v52L76 52z" fill="#ae6b2e"/>
-      <rect width="76" height="52" rx="2" fill="#e1a553"/>
-      <path d="M7 16c10-4 18 2 28-1s22-5 33-1M8 31c16-5 25 3 35 0s15-4 25-2M11 43c9-4 15 0 24 0s16-2 23-3" fill="none" stroke="#976238" stroke-opacity=".37" stroke-width="1.7" stroke-linecap="round"/>
-    </g>
-    <g id="paper">
-      <path d="M0 34 17 0h111l-17 34v3H0z" fill="#cfc6ac"/>
-      <path d="M0 34 17 0h111l-17 34z" fill="#fff2cd" stroke="#6e7775" stroke-width="1.5" stroke-linejoin="round"/>
-    </g>
-  </defs>
-  <rect data-map="hide" x="1" y="1" width="598" height="332" rx="21" fill="#cfdee2"/>
-  <path d="M1 222c184-29 395-24 598 0v90a21 21 0 0 1-21 21H22a21 21 0 0 1-21-21z" fill="#b7ced3"/>
-  <g fill="#789da6" opacity=".55">
-    <ellipse cx="142" cy="265" rx="74" ry="15"/>
-    <ellipse cx="312" cy="265" rx="74" ry="15"/>
-    <ellipse cx="482" cy="265" rx="74" ry="15"/>
-  </g>
-  <use x="88" y="208" xlink:href="#cube"/>
-  <use x="88" y="156" xlink:href="#cube"/>
-  <use x="88" y="104" xlink:href="#cube"/>
-  <use x="88" y="52" xlink:href="#cube"/>
-  <use x="258" y="208" xlink:href="#cube"/>
-  <use x="258" y="156" xlink:href="#cube"/>
-  <use x="258" y="104" xlink:href="#cube"/>
-  <use x="428" y="208" xlink:href="#cube"/>
-  <use x="428" y="156" xlink:href="#cube"/>
-  <use x="74" y="282" xlink:href="#paper"/>
-  <use x="244" y="282" xlink:href="#paper"/>
-  <use x="414" y="282" xlink:href="#paper"/>
-  <text x="138" y="305" text-anchor="middle" fill="#18384a" font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold">1</text>
-  <text x="308" y="305" text-anchor="middle" fill="#18384a" font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold">2</text>
-  <text x="478" y="305" text-anchor="middle" fill="#18384a" font-family="Noto Sans, sans-serif" font-size="30" font-weight="bold">3</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 334" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three towers of equal cubes behind three paper slips with an apple, a lemon and a plum</title>
+  <rect data-map="hide" x="1" y="1" width="598" height="332" rx="21" fill="#CFDEE2"/>
+  <path data-map="hide" d="M1 200H599V312A21 21 0 0 1 578 333H22A21 21 0 0 1 1 312Z" fill="#B7CED3"/>
+  <path d="M150 262h60l14 -28h22l-20 30Z" fill="#8FB0B8"/>
+  <path d="M150 210l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M210 210l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M150 210h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M157 224c10-4 16 2 25-1s14-4 21-1M158 238c13-4 20 3 28 0s10-3 16-1M157 252c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M150 158l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M210 158l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M150 158h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M157 172c10-4 16 2 25-1s14-4 21-1M158 186c13-4 20 3 28 0s10-3 16-1M157 200c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M150 106l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M210 106l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M150 106h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M157 120c10-4 16 2 25-1s14-4 21-1M158 134c13-4 20 3 28 0s10-3 16-1M157 148c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M150 54l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M210 54l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M150 54h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M157 68c10-4 16 2 25-1s14-4 21-1M158 82c13-4 20 3 28 0s10-3 16-1M157 96c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M122 308l16 -40h100l-16 40Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M180.0 277.4L185.7 270.9" fill="none" stroke="#8F4A26" stroke-width="2.4"/>
+  <ellipse cx="180.0" cy="289.0" rx="19.0" ry="12.9" fill="#E84A3F" stroke="#9C2F22" stroke-width="2.6"/>
+  <path d="M260 262h60l14 -28h22l-20 30Z" fill="#8FB0B8"/>
+  <path d="M260 210l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M320 210l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M260 210h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M267 224c10-4 16 2 25-1s14-4 21-1M268 238c13-4 20 3 28 0s10-3 16-1M267 252c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M260 158l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M320 158l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M260 158h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M267 172c10-4 16 2 25-1s14-4 21-1M268 186c13-4 20 3 28 0s10-3 16-1M267 200c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M260 106l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M320 106l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M260 106h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M267 120c10-4 16 2 25-1s14-4 21-1M268 134c13-4 20 3 28 0s10-3 16-1M267 148c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M232 308l16 -40h100l-16 40Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7" stroke-linejoin="round"/>
+  <ellipse cx="269.1" cy="289.0" rx="5.7" ry="3.9" fill="#FFD25A" stroke="#8A5A12" stroke-width="2.6"/>
+  <ellipse cx="310.9" cy="289.0" rx="5.7" ry="3.9" fill="#FFD25A" stroke="#8A5A12" stroke-width="2.6"/>
+  <ellipse cx="290.0" cy="289.0" rx="20.9" ry="10.3" fill="#FFD25A" stroke="#8A5A12" stroke-width="2.6"/>
+  <path d="M370 262h60l14 -28h22l-20 30Z" fill="#8FB0B8"/>
+  <path d="M370 210l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M430 210l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M370 210h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M377 224c10-4 16 2 25-1s14-4 21-1M378 238c13-4 20 3 28 0s10-3 16-1M377 252c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M370 158l14 -28h60l-14 28Z" fill="#FFDC96" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M430 158l14 -28v52l-14 28Z" fill="#B8722F" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M370 158h60v52h-60Z" fill="#E9B264" stroke="#8F4A26" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M377 172c10-4 16 2 25-1s14-4 21-1M378 186c13-4 20 3 28 0s10-3 16-1M377 200c9-3 15 0 23 0s13-2 20-2" fill="none" stroke="#C98B45" stroke-width="1.5"/>
+  <path d="M342 308l16 -40h100l-16 40Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M400.0 277.4L405.7 270.9" fill="none" stroke="#8F4A26" stroke-width="2.4"/>
+  <ellipse cx="400.0" cy="289.0" rx="14.2" ry="12.9" fill="#5B8FD6" stroke="#1F4E86" stroke-width="2.6"/>
 </svg>

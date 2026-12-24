@@ -1,46 +1,63 @@
 title: Kolik jízd zvládne autobus?
-question: 🔮 Odhadni – Na kolik jízd převezeš 12 cestujících, když máš jen dvě místa?
+question: 🔮 Odhadni – Kolikrát pojede autobus pro 12 cestujících, když má 2, 4 nebo 6 míst?
 materials:
-  - item: 📄 1 kus tenkého kartonu A4
-    alternative: rovná část krabice od cereálií
-  - item: 🟩 Lepidlo na papír
+  - item: 📦 Tenký karton
+    detail: třeba od cereálií, 22 × 18 cm
+  - item: 📄 Šablona a 🟩 lepidlo na papír
 tools:
-  - item: 📏 1 pravítko
-  - item: ✂️ 1 nůžky pro dospělého
-  - item: ✏️ Pastelky
-    alternative: tužka
+  - item: ✂️ Nůžky pro dospělého a 🌈 pastelky
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - 🧑 Podle obrázků vyznač díly a šest oken. Dospělý je vystřihne. Pak ohni a slep autobus.
-  - Označ zastávky A a B. Na 12 kartiček nakresli tváře. Seřaď je u A podle toho, kdo pojede první.
-  - Polož dvě tváře na dno, každou k jinému oknu. Posuň autobus k B, vylož je a zapiš jízdu. Čeká někdo v A? Vrať se prázdný a zapiš návrat.
-  - ✅ Je všech 12 v B? Vyšel tip? Vrať všechny do A a voz je po 4. Pak totéž zkus po 6.
-rows: [Míst, Jízdy do B, Návraty do A]
+  - Nalep šablonu na karton. 🧑 Dospělý vystřihne díly. Ohni autobus po čárkách a slep mu rohy.
+  - Nakresli 12 tváří. Obkresli na dno šest sedadel. Seřaď cestující u A, jak pojedou.
+  - Tipni počet jízd. Posaď dva cestující. Posuň autobus do B, vylož je a udělej čárku do tabulky. Vrať se prázdný.
+  - ✅ Je všech 12 v B? Skonči a spočítej čárky. Vrať všechny do A. Zkus to po 4 a pak po 6.
+rows: [Míst, Můj tip, Jízdy do B]
 variants: ["2", "4", "6"]
-reason: Kdy zbylo v A po první jízdě nejméně lidí? Čím víc jich odvezeš najednou, tím méněkrát se pro ně vracíš.
-help: Vystřihněte díly i okna a ukliďte nůžky. Kartičky držte mimo dosah batolat. Pokud některá chybí, hru přerušte.
+reason: Čím víc lidí odvezeš najednou, tím méně jich čeká v A. Proto se méněkrát vracíš. Vyšel ti tip? Zkus doma nosit nákup po jedné tašce a pak po dvou.
+help: Vystřihněte díly a ukliďte nůžky. Kartičky držte mimo dosah batolat. Pokud některá chybí, hru přerušte.
 challenges:
-  - "Ohlas, kdo čeká na spoj."
-  - "Kolik jízd ušetří 4 místa proti 2?"
-  - "Vrať 12 do A. Při 5 místech tipni počet jízd do B a volných míst při poslední jízdě. Ověř obojí."
+  child: Kdy ušetříš víc jízd? Když ze 2 míst uděláš 4, nebo když ze 4 uděláš 6?
+  teen: Vyber si 1, 3 nebo 5 míst. Tipni počet jízd i volná sedadla v té poslední. Ověř to.
+easier: Mladší řidič posouvá autobus a hlásí, kolik lidí ještě čeká.
+next: Lidé nastoupí, jak chtějí. Dá se tak naložit i dodávka?
 how: 🛠️ Postav autobus a vyjeď
 why: 💡 Pochop, proč jízd ubývá
-test: "🧪 Vyber první cestující"
+test: 🧪 Počítej jízdy do B
 improve: 🚀 Vylepši dopravu
-gap: Karton na autobus
+gap: Délka autobusu
 construction:
   - [
-      "Vyznač díly",
-      "🧑 Na A4 narýsuj obdélník 23 × 15 cm a vedle něj 14 čtverců 2,5 × 2,5 cm. Popros dospělého, ať je vystřihne. Na obdélníku vyznač čáry ohybu 3,5 cm od všech okrajů.",
+      "Připrav díly",
+      "🧑 Dospělý odstřihne prázdné okraje listu. Nalep celou šablonu na tenký karton. ⏳ Počkej, až lepidlo zaschne. Pak dospělý vystřihne díly po plných čarách. V každém rohu autobusu nastřihne jednu krátkou čáru, jen k čárkám.",
     ]
   - [
-      "Otevři okna",
-      "🧑 Dospělý nastřihne čtyři rohy po červených čarách. Do každého dlouhého boku vystřihne tři okna od okraje. Okna jsou široká 3,2 cm, hluboká 1,5 cm a mají mezi sebou 1,8 cm.",
+      "Ohni karton",
+      "Přilož pravítko k čárkám a přejeď je tužkou. Otoč autobus obrázky dolů. Zvedni oba dlouhé boky. Čtyři zelené chlopně na jejich koncích ohni dovnitř.",
     ]
   - [
-      "Slep karoserii",
-      "Zvedni boky, ohni jejich rohové chlopně dovnitř a zvedni čela. Chlopně přilep zevnitř k čelům. Až drží, nakresli kola na boky a na jedno čelo čelní sklo a světla.",
+      "Slep rohy",
+      "Potři lepidlem šrafy na dvou chlopních. Zvedni čelo a přitiskni ho k nim zvenku. Drž a počítej do 30. Stejně přilep druhé čelo.",
     ]
   - [
-      "Připrav zastávky",
-      "Napiš A a B na dva čtverce a polož je dál od sebe. Na ostatních 12 nakresli tváře. K A nalož zkusmo dvě kartičky naplocho k oknům. Jde autobus plynule posunout a kartičky vyložit?",
+      "Obkresli sedadla",
+      "Polož šest kartiček na dno, ke každému oknu jednu. Obkresli je tužkou a zase vyndej. Teď má každý cestující své místo.",
     ]
+  - [
+      "Nakresli cestující",
+      "Do kroužků nakresli 12 různých tváří. Zastávky A a B polož na stůl daleko od sebe. Cestující seřaď u A. Kdo pojede první?",
+    ]
+  - [
+      "Odvez první dva",
+      "Polož dva cestující na sedadla. Každý má svoje. Chyť autobus za bok a posuň ho po stole do B. Zůstali oba na místě?",
+    ]
+  - [
+      "Vrať se pro další",
+      "V B oba vylož a udělej čárku do tabulky. Čárka patří jen k jízdě do B. Zpátky jeď prázdný. Až skončíš, spočítej všech 14 kartiček a ukliď je.",
+    ]
+checks:
+  - [Čelo se odlepilo, "Přidej lepidlo na obě chlopně. Čelo znovu přitiskni a počítej do 30."]
+  - [Cestující leží na sobě, "Zastav. Každého polož na jeho sedadlo. Pak jeď pomaleji."]
+craft_title: Autobus a cestující
+craft_link: Šablona
+craft_hint: Odstřihni prázdné okraje listu a šablonu nalep na tenký karton. Stříhej po plných čarách a ohýbej po čárkách, obrázky ven. Šrafované chlopně přijdou dovnitř za čela. Čtverec uprostřed autobusu nevystřihuj, je jen na měření.

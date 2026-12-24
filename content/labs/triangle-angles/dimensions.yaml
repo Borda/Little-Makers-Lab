@@ -1,9 +1,11 @@
 # Centimetres. Counterclockwise vertices and table placements.
 paper_thickness: 0.016
-corner_fraction: 0.30
+# Each corner is torn off this far from its tip along both edges.
+corner_length: 3
+tip_dot: [0.75, 0.13]
 triangles:
-  - [[0, 0], [8, 0], [3, 5]]
-  - [[0, 0], [7, 0], [0, 5]]
-  - [[0, 0], [8, 0], [10, 4]]
-offsets: [[-13, -3], [-4.3, -1.7], [3.8, -2.8]]
-tear_gap: 0.45
+  - [[0, 0], [12, 0], [4, 8]]
+  - [[0, 0], [12, 0], [0, 8]]
+  - [[0, 0], [12, 0], [15, 8]]
+offsets: [[-22, -4], [-8.4, -4], [5.9, -4]]
+tear_gap: 0.9

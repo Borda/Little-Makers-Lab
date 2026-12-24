@@ -1,13 +1,15 @@
-version: v2.0
+version: v3.0
 model: pressure-map
 views:
-  preview: { position: [4, -26, 49], target: [0, 0, 0], scale: 26.5, size: [1440, 880] }
-  lab: { position: [1, -24, 58], target: [0, 0, 0], scale: 26.5, size: [1440, 760] }
+  preview: { position: [2, -26, 46], target: [0, 0, 0], scale: 28, size: [1440, 880] }
+  lab: { position: [0, -20, 58], target: [0, 0, 0], scale: 32, size: [1440, 560] }
 minutes: 20
-age: 8–12
+age: 7–12
+next: weather-forecast
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: A · B · C
 comparison: drawings/isobars.svg
+craft: drawings/craft.svg

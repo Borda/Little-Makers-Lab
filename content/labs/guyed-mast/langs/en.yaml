@@ -1,28 +1,28 @@
 title: Guyed straw mast
 question: 🔮 Predict – Which way will the mast lean if you loosen one guy line?
 materials:
-  - item: 📦 20 × 20 cm card
-  - item: 🥤 12 cm paper straw
+  - item: 📦 20 × 20 cm card and 🟤 modelling clay
+  - item: 🥤 12 cm paper straw and 🟨 tape
   - item: 🧶 3 strings, 16 cm each
   - item: ➰ 3 fabric hair ties
-    detail: identical, about 3 cm
-  - item: 🟨 Tape and a little modelling clay
+    detail: identical, 3 cm
 tools:
   - item: 📏 Ruler and pencil
   - item: ✂️ Round-tipped scissors
 steps:
-  - 📏 At the table, mark anchors A–C. Rest the straw in a clay dimple at the centre.
-  - Knot a tie onto each string. Tape the free string ends 1 cm below the straw tip.
-  - Tape the ties to the anchors so they pull lightly and the straw stands upright. Write your guesses.
-  - Pick an anchor. 🧑 Release its band and draw the tilt. Reset the band on its mark, straighten the straw and try another.
+  - Mark the centre, anchors A–C and lines. Press clay with a dimple onto the centre.
+  - Knot a tie onto each string. Tape the marks 10 cm from the knots 1 cm below the straw top.
+  - Stand the straw in the dimple and hold it upright. Tape the ties to the anchors.
+  - Pick an anchor and draw an arrow for your guess. Keep your face back! 🧑 An adult slowly loosens the tie. Draw the lean. Put the tie back. Try another.
 rows: [Anchor, My guess, Lean]
 variants: [A, B, C]
-reason: Loosen one line and the other two pull the top towards their anchors. Tall radio masts stand the same way.
-help: Hold the tie as you peel its tape. Stop if another anchor comes loose.
+reason: A line can only pull. Loosen one and the other two pull the top towards them. Did you guess right? Find a mast with guy lines outdoors.
+help: Cut stiff card in advance. Grip the tie as you peel its tape. Stop if another anchor lifts.
 challenges:
-  - Point where the mast leans.
-  - Compare the three lines.
-  - Guess the lean. Try the same anchor.
+  child: With an adult, loosen two anchors at once. Which way does the straw lean now?
+  teen: Try just two lines. Where will you anchor them? Blow from every side.
+easier: A younger helper holds the straw upright, then points where it leaned.
+next: Lines held a mast from three sides. Now anchor a tent.
 how: 🛠️ Build the mast
 why: 💡 Understand the guy lines
 test: 🧪 Test the lean
@@ -31,18 +31,36 @@ gap: Straw height
 
 construction:
   - [
+      "Find the centre of the card",
+      "✂️ Cut a 20 × 20 cm card. An adult cuts stiff card for you. Measure 10 cm from two edges that meet. Make a pencil dot where the two measurements meet.",
+    ]
+  - [
       "Mark three anchors",
-      "Mark the centre of 20 × 20 cm card. Put A 8 cm behind it. On a line 4 cm in front of the centre, mark B 7 cm left and C 7 cm right of the centre line.",
+      "Put anchor A 8 cm from the centre, away from you. Then measure 4 cm from the centre towards you. From there mark B 7 cm to one side and C 7 cm to the other. Draw a line from the centre through each anchor to the edge.",
     ]
   - [
-      "Seat the straw",
-      "Press a small piece of clay onto the card centre. Make a shallow dimple with the tip of the straw and put the 12 cm straw in it. The straw can tilt in the dimple.",
+      "Tie on the hair ties",
+      "Cut three strings, 16 cm each. Thread the end of a string through a hair tie and knot it twice. Measure 10 cm from the knot and make a mark. Prepare the other two lines the same way. Are all three marks equally far away?",
     ]
   - [
-      "Attach three lines",
-      "Tie a matching fabric hair tie to each of the 16 cm cords. Tape the free ends of the three cords around the straw 1 cm below its top.",
+      "Tape the lines to the straw",
+      "Cut a straw 12 cm long and lay it on the table. Place the marks on the lines 1 cm below its top. Fix them one by one with a small piece of tape, evenly around the straw. Then wrap tape round them just above the marks. Snip off what sticks out at the top.",
     ]
   - [
-      "Stretch ties at anchors",
-      "Hold the straw upright. Tape one tie at each mark so it stretches only a few millimetres. Let go of the straw slowly and check that it stays upright.",
+      "Stand the straw in a dimple",
+      "Press a piece of clay as big as a hazelnut onto the centre. Make a shallow dimple in it with the bottom of the straw. Circle the straw to widen the dimple. Does the straw tilt easily to every side?",
+    ]
+  - [
+      "Tighten three lines",
+      "Put a piece of tape on each hair tie first. Hold the straw upright with one hand. With the other, tape the ties to A, B and C. Stretch each one from 3 cm to 35–40 mm. Slowly let go of the straw. Is it upright? Then you can start testing.",
+    ]
+  - [
+      "Loosen one anchor",
+      "Draw an arrow for your guess. Keep your face back! 🧑 An adult grips the tie, peels off its tape and slowly moves it towards the straw. Do not touch the straw. Watch its top from a distance. As soon as the straw leans or falls, draw an arrow for the direction. Return the tie to its anchor and straighten the straw.",
+    ]
+checks:
+  - [A line sags, "Hold the straw. Tape the tie of this line further from the straw along its pencil line."]
+  - [
+      The straw leans at the start,
+      "Hold the straw. Tape the tie on the side it leans to closer to the straw along its pencil line.",
     ]

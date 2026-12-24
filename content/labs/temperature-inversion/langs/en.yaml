@@ -1,26 +1,50 @@
 title: Temperature inversion
-question: 🔮 Predict – Which profile shows warmer air above cooler air?
+question: 🔮 Predict – Three balloons fly up. Which one flies into warmer air?
 materials:
-  - item: 📄 Squared paper
+  - item: 📄 1 A4 squared sheet
+    detail: 5 mm squares
 tools:
-  - item: ✏️ Pencil
-  - item: 📏 Ruler
-    alternative: card edge
+  - item: ✏️ 1 pencil and 📏 1 ruler
+  - item: 🌈 Red and blue coloured pencils
 steps:
-  - Mark height up the side from 0 to 300 m in equal 100 m steps. Along the base, mark 8 to 14 °C in equal 1 °C steps.
-  - Plot the four points in A. Join them from the bottom. Report which section slopes up to the right.
-  - ✅ Note the start and end heights and the rise in °C. Write a dash if there is no rise.
-  - Plot B and C on separate graphs. Count two rises in a row as one.
-rows: [Profile, Range (m), Rise (°C)]
+  - Guess yes or no for A, B and C in the lower table. Draw an upright 4 cm line. To its left, from the bottom, write 0, 100, 200 and 300 m.
+  - Find flight A in the table at the top. From the line, fill 1 square for 1 °C at every height.
+  - From the bottom, join the ends of the bars. Draw in red to a longer bar and in blue to a shorter one.
+  - ✅ Fly your finger up the coloured line from 0 m. Note where the red starts and ends and its rise in °C. If there is no red, write a dash. Draw B and C too.
+rows: [Flight, My guess, "Red (m, °C)"]
 variants: [A, B, C]
-reason: Air higher up can be warmer when air near the ground cools. In an inversion, valleys can be colder than slopes.
-help: Help with axes at a table. These numbers are for practice.
+reason: Where the line is red, it is warmer higher up. This is an inversion. On a clear night the ground often cools and chills the air by it. That air is denser, so it stays low. Valleys are then colder. Were you right?
+help: Check the first bar together. The temperatures are made up for practice.
+construction:
+  - [
+      "Draw the line",
+      "Turn the paper upright. Place the ruler 3 cm from the left edge. Hold it and draw an upright 4 cm pencil line, which is 8 squares.",
+    ]
+  - [
+      "Write the heights",
+      "Write 0 beside the lowest square of the line. Skip one square each time and write 100, 200 and 300. Add m for metres at the top.",
+    ]
+  - [
+      "Fill the bars",
+      "Start at 300 m. Every bar starts at the line. One square is 1 °C, so 10 °C is 10 squares. Fill the other heights in pencil too.",
+    ]
+  - [
+      "Join the ends",
+      "Start at 0 m and join the right-hand ends of the bars. Draw in red to a longer bar and in blue to a shorter one. Join equal bars in pencil. Leave 4 squares below the graph and draw the next flight.",
+    ]
+checks:
+  - ["0 m is at the top", "The heights are upside down. Draw a new graph and write 0 at the bottom."]
+  - [
+      "A bar does not start at the line",
+      "You cannot compare the lengths. Draw a new graph and start every bar at the line.",
+    ]
 challenges:
-  - Report the coldest floor in B.
-  - By how many °C do B and C rise?
-  - Guess and check the rise in °C after changing one point in A.
-how: 🛠️ Set up your notes
+  child: How many °C apart are the rises in B and C?
+  teen: Invent flight D. Copy A and change one temperature. Guess if the line turns red. Draw it to check.
+easier: Draw only flight B. Point to a bar longer than the one below it.
+next: What will cold air do when it bumps into warm air?
+how: 🛠️ Draw a flight
 why: 💡 Understand an inversion
-test: 🧪 Compare profiles
-improve: 🚀 Improve the comparison
+test: 🧪 Compare three flights
+improve: 🚀 Improve the flights
 gap: Step in height

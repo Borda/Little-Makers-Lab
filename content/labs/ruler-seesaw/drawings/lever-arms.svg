@@ -1,16 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="105" viewBox="0 0 500 105">
-  <!-- End-on view of the pencil. The stack moves left by one centimetre each time. -->
-  <g stroke-linejoin="round" stroke-linecap="round" stroke="#153449" stroke-width="2.4">
-    <path d="M8 41H156V47H8ZM176 41H324V47H176ZM344 41H492V47H344Z" fill="#FAC151"/>
-    <path d="M79 47H85L88 52L85 57H79L76 52ZM247 47H253L256 52L253 57H247L244 52ZM415 47H421L424 52L421 57H415L412 52Z" fill="#F36542"/>
-    <path d="M61 13H75V41H61ZM224 13H238V41H224ZM387 13H401V41H387ZM103 27H117V41H103ZM281 27H295V41H281ZM458 27H472V41H458Z" fill="#3C9CDB"/>
-    <path d="M61 27H75M224 27H238M387 27H401" fill="none"/>
-    <path d="M68 45V62M68 55H76M231 45V62M231 55H244M394 45V62M394 55H412" fill="none" stroke="#1C62A4"/>
-    <path d="M91 13H129M97 7L91 13L97 19M123 7L129 13L123 19M269 13H307M275 7L269 13L275 19M301 7L307 13L301 19M446 13H484M452 7L446 13L452 19M478 7L484 13L478 19" fill="none" stroke="#066E69" stroke-width="3.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 109" stroke-linecap="round" stroke-linejoin="round">
+  <title>The pair starts 3, 4 or 5 cm from the line and the single cube looks for its place</title>
+  <path d="M3 66L155 66" fill="none" stroke="#B9CDD5" stroke-width="3"/>
+  <path d="M75.6 63.1L77.3 60.1L80.7 60.1L82.4 63.1L80.7 66.0L77.3 66.0Z" fill="#F36542" stroke="#153449" stroke-width="1.6"/>
+  <path d="M6.8 63.3L151.2 56.7L151.3 53.8L7.0 60.4Z" fill="#FFD47E" stroke="#153449" stroke-width="1.8"/>
+  <path d="M41.4 58.8L66.5 57.7L67.7 32.5L42.5 33.7Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M42.5 33.7L67.7 32.5L68.9 7.3L43.7 8.5Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M91.7 56.5L116.9 55.4L118.0 30.2L92.9 31.4Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M122.5 42.37L141.5 42.37M134.9 37.85L141.5 42.37L134.9 46.89" fill="none" stroke="#066E69" stroke-width="3.5"/>
+  <g data-role="dimension">
+    <path d="M53.8 76L79 76M53.8 71L53.8 81M79 71L79 81" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="66.4" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
   </g>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="75" y="95">3 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="240" y="95">4 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="406" y="95">5 cm</text>
+  <path d="M170 66L322 66" fill="none" stroke="#B9CDD5" stroke-width="3"/>
+  <path d="M242.6 63.1L244.3 60.1L247.7 60.1L249.4 63.1L247.7 66.0L244.3 66.0Z" fill="#F36542" stroke="#153449" stroke-width="1.6"/>
+  <path d="M173.8 63.3L318.2 56.7L318.3 53.8L174.0 60.4Z" fill="#FFD47E" stroke="#153449" stroke-width="1.8"/>
+  <path d="M200.0 59.2L225.2 58.1L226.3 32.9L201.1 34.0Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M201.1 34.0L226.3 32.9L227.5 7.7L202.3 8.9Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M267.1 56.1L292.3 55.0L293.4 29.8L268.3 31.0Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M297.9 41.99L316.9 41.99M310.3 37.47L316.9 41.99L310.3 46.5" fill="none" stroke="#066E69" stroke-width="3.5"/>
+  <g data-role="dimension">
+    <path d="M212.4 76L246 76M212.4 71L212.4 81M246 71L246 81" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="229.2" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+  </g>
+  <path d="M337 66L489 66" fill="none" stroke="#B9CDD5" stroke-width="3"/>
+  <path d="M409.6 63.1L411.3 60.1L414.7 60.1L416.4 63.1L414.7 66.0L411.3 66.0Z" fill="#F36542" stroke="#153449" stroke-width="1.6"/>
+  <path d="M340.8 63.3L485.2 56.7L485.3 53.8L341.0 60.4Z" fill="#FFD47E" stroke="#153449" stroke-width="1.8"/>
+  <path d="M358.6 59.6L383.8 58.5L384.9 33.3L359.7 34.4Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M359.7 34.4L384.9 33.3L386.1 8.1L360.9 9.3Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M442.5 55.8L467.7 54.6L468.8 29.4L443.7 30.6Z" fill="#3C9CDB" stroke="#153449" stroke-width="2.2"/>
+  <path d="M473.3 41.6L492.3 41.6M485.7 37.08L492.3 41.6L485.7 46.12" fill="none" stroke="#066E69" stroke-width="3.5"/>
+  <g data-role="dimension">
+    <path d="M371 76L413 76M371 71L371 81M413 71L413 81" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="392" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
   </g>
 </svg>

@@ -1,15 +1,16 @@
-"""Stage edge illumination of a clear ruler with a paper hood and a removable blocker.
+"""Stage edge illumination of a clear ruler threaded through a card wall.
 
-Purpose: Check how the torch aperture, ruler, supports and opaque card meet before illustrating the three trials.
+Purpose: Check how the torch aperture, ruler, wall window, folded rests and blocker meet before illustrating the trials.
 Scope: Read centimetres from the staged lab geometry and assemble the same ruler and torch for each condition.
-    The rendered exit has a softly lit finish as an illustration of what the child can look for.
+    The torch is off and nothing glows, so the opening picture does not give the result away.
 Usage: Run make model light-guide or make render light-guide from the repository root.
-Outputs: Populate the shared Blender scene with the ruler on rests, flashlight, paper hood and hidden blocker.
-Failure: Raise ValueError before saving if a support misses the ruler, the lens is misaligned, or the blocker misses the entry.
+Outputs: Populate the shared Blender scene with the ruler on rests, wall, taped torch and the blocker lying ready.
+Failure: Raise ValueError before saving if a support misses the ruler, the window is too tight, the lens is misaligned,
+    or the blocker misses the gap.
 Used by: Standalone lab, chapter and book builds through the shared studio.
 """
 
-from math import hypot, isclose, pi
+from math import cos, hypot, isclose, pi, sin
 
 import bpy
 from mathutils import Vector
@@ -23,8 +24,22 @@ def _bounds(obj):
     return [(min(axis), max(axis)) for axis in zip(*corners, strict=True)]
 
 
+def _sheet(name, points, faces, thickness, finish):
+    """Turn flat faces into a thin sheet."""
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(points, [], faces)
+    mesh.update()
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    obj.data.materials.append(finish)
+    solid = obj.modifiers.new("Thickness", "SOLIDIFY")
+    solid.thickness = thickness
+    solid.offset = 0
+    return obj
+
+
 def _ruler(d):
-    """Make a clear marked ruler and highlight its far edge for the illustration."""
+    """Make a clear marked ruler."""
     base = d["rest_height"]
     length, width, thickness = d["ruler_length"], d["ruler_width"], d["ruler_thickness"]
     acrylic = material("Clear pale blue acrylic", (0.50, 0.86, 0.91), (18, 19, 20), 0.001, 0.17)
@@ -32,14 +47,6 @@ def _ruler(d):
     surface.inputs["Transmission Weight"].default_value = 0.86
     surface.inputs["IOR"].default_value = 1.49
     ruler = box("Clear ruler", (0, 0, base + thickness / 2), (length, width, thickness), acrylic, 0.025)
-    exit_face = material("Soft highlight at exit", (0.46, 0.88, 0.96), (12, 12, 12), 0.001, 0.36)
-    exit_surface = exit_face.node_tree.nodes["Principled BSDF"]
-    exit_surface.inputs["Emission Color"].default_value = (0.60, 0.87, 0.90, 1)
-    exit_surface.inputs["Emission Strength"].default_value = 0.75
-    ruler.data.materials.append(exit_face)
-    for face in ruler.data.polygons:
-        if face.normal.x > 0.99:
-            face.material_index = 1
     ink = material("Ruler marks", (0.018, 0.054, 0.09), (15, 15, 22), 0.001)
     for index in range(1, int(length)):
         tick = 0.8 if index % 5 == 0 else 0.45
@@ -54,20 +61,21 @@ def _ruler(d):
 
 
 def _torch(d, front):
-    """Model the lamp lying on the table with its switch outside the cover."""
-    radius = d["torch_radius"]
-    length = d["torch_length"]
-    navy = material("Teal rubber grip", (0.029, 0.33, 0.35), (9, 15, 19), 0.014)
-    lens = material("Frosted lens", (0.68, 0.79, 0.81), (21, 21, 23), 0.002, 0.27)
-    for name, depth, end, size, finish in (
-        ("Torch grip", length - 0.14, front - 0.14, radius, navy),
-        ("Torch lens", 0.14, front, radius, lens),
+    """Lay the torch on the table with its switch on top."""
+    radius, grip, length = d["torch_radius"], d["torch_grip_radius"], d["torch_length"]
+    yellow = material("Yellow plastic grip", (0.90, 0.50, 0.06), (9, 15, 19), 0.004)
+    teal = material("Teal plastic head", (0.05, 0.42, 0.38), (9, 15, 19), 0.004)
+    lens = material("Frosted plastic lens", (0.80, 0.86, 0.87), (21, 21, 23), 0.002, 0.27)
+    for name, start, end, size, finish in (
+        ("Torch grip", front - length, front - 2.6, grip, yellow),
+        ("Torch head", front - 2.6, front - 0.14, radius, teal),
+        ("Torch lens", front - 0.14, front, radius, lens),
     ):
         bpy.ops.mesh.primitive_cylinder_add(
-            vertices=64,
+            vertices=96,
             radius=size,
-            depth=depth,
-            location=(end - depth / 2, 0, radius),
+            depth=end - start,
+            location=((start + end) / 2, 0, radius),
             rotation=(0, pi / 2, 0),
         )
         part = bpy.context.object
@@ -75,75 +83,95 @@ def _torch(d, front):
         part.data.materials.append(finish)
         for polygon in part.data.polygons:
             polygon.use_smooth = len(polygon.vertices) == 4
-    box("Torch switch", (front - 5, 0, 2 * radius), (0.95, 0.62, 0.26), lens, 0.10)
+    red = material("Red plastic switch", (0.72, 0.06, 0.04), (9, 15, 19), 0.002)
+    box("Torch switch", (front - 7, 0, radius + grip), (1.2, 0.6, 0.26), red, 0.10)
     return part
 
 
-def _cover(d, entrance, finish):
-    """Set folded paper over the joint and verify clearance for the blocker."""
-    length, width, height = d["hood_length"], d["hood_width"], d["hood_height"]
-    thickness = d["hood_thickness"]
-    box("Paper shade roof", (entrance, 0, height), (length, width + thickness, thickness), finish, 0)
+def _tape(d, x):
+    """Hold the grip down with one strip that runs over it onto the table."""
+    reach, middle = d["torch_grip_radius"] + 0.02, d["torch_radius"]
+    # The strip leaves the grip along a tangent and meets the table on both sides.
+    arc = [(reach * cos(pi * k / 24), middle + reach * sin(pi * k / 24)) for k in range(-2, 27)]
+    path = [(3.4, 0.02), (2.1, 0.02), *arc, (-2.1, 0.02), (-3.4, 0.02)]
+    points = [(x + side * 0.75, y, z) for y, z in path for side in (-1, 1)]
+    faces = [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(len(path) - 1)]
+    _sheet("Tape strip", points, faces, 0.015, material("Yellow tape", (0.93, 0.68, 0.08), (9, 9, 9), 0.001))
+
+
+def _wall(d, card):
+    """Cut the window for the ruler out of an upright card."""
+    half, slot = d["wall_width"] / 2, d["window_width"] / 2
+    low, high = d["window_bottom"], d["window_bottom"] + d["window_height"]
+    across, up = (-half, -slot, slot, half), (0, low, high, d["wall_height"])
+    points = [(d["wall_at"], y, z) for z in up for y in across]
+    faces = [
+        (4 * row + col, 4 * row + col + 1, 4 * row + col + 5, 4 * row + col + 4)
+        for row in range(3)
+        for col in range(3)
+        if (row, col) != (1, 1)
+    ]
+    _sheet("Card wall with window", points, faces, d["card_thickness"], card)
+    return (-slot, slot), (low, high)
+
+
+def _rest(d, x, card):
+    """Fold both ends of a small card down into legs."""
+    length, width, height, thin = d["rest_length"], d["rest_width"], d["rest_height"], d["card_thickness"]
     for side in (-1, 1):
-        box("Paper shade side", (entrance, side * width / 2, height / 2), (length, thickness, height), finish, 0)
-    thickness = d["blocker_thickness"]
-    blocker = box(
-        "Opaque input blocker",
-        (entrance - d["entry_gap"] / 2, 0, d["blocker_height"] / 2),
-        (thickness, d["blocker_width"], d["blocker_height"]),
-        finish,
-        0,
-    )
-    return blocker
+        box("Rest leg", (x + side * (length - thin) / 2, 0, height / 2), (thin, width, height), card, 0)
+    return box("Rest top", (x, 0, height - thin / 2), (length, width, thin), card, 0)
 
 
 def assemble() -> None:
-    """Check aperture alignment, rest contact and blocked-entry clearance."""
+    """Check aperture alignment, window clearance, rest contact and blocked-entry clearance."""
     d = dimensions()
     ruler = _ruler(d)
     run, across, height = _bounds(ruler)
     entrance, exit_edge = run
     torch = _torch(d, entrance - d["entry_gap"])
+    _tape(d, entrance - 5)
     lens_x, _, lens_z = _bounds(torch)
     opening = entrance - lens_x[1]
     center = sum(lens_z) / 2
     corner = max(hypot(y, z - center) for y in across for z in height)
     if not isclose(opening, d["entry_gap"], abs_tol=1e-5) or corner >= d["torch_radius"]:
         raise ValueError("The short edge must sit just inside the torch aperture")
-    kraft = material("Reused cardboard", (0.56, 0.32, 0.14), (11, 12, 34), 0.012)
+    card = material("Thin cereal-box cardboard", (0.62, 0.40, 0.20), (11, 12, 34), 0.004)
+    window_y, window_z = _wall(d, card)
+    if not (
+        window_y[0] < across[0] < across[1] < window_y[1]
+        and window_z[0] <= height[0] + 1e-5
+        and height[1] < window_z[1]
+    ):
+        raise ValueError("The ruler must pass through the window")
     for x in d["rests_at"]:
-        support = box(
-            "Cardboard rest",
-            (x, 0, d["rest_height"] / 2),
-            (d["rest_length"], d["rest_width"], d["rest_height"]),
-            kraft,
-            0.03,
-        )
-        support_x, support_y, support_z = _bounds(support)
+        support_x, support_y, support_z = _bounds(_rest(d, x, card))
         if not (
-            entrance < support_x[0] < support_x[1] < exit_edge
+            d["wall_at"] < support_x[0] < support_x[1] < exit_edge
             and support_y[0] < across[0] < across[1] < support_y[1]
             and isclose(support_z[1], height[0], abs_tol=1e-5)
         ):
-            raise ValueError("A rest must meet the ruler and reach across its full width")
-    ink = material("Charcoal paper", (0.025, 0.032, 0.038), (18, 20, 23), 0.006)
-    blocker = _cover(d, entrance, ink)
+            raise ValueError("A rest must meet the ruler behind the wall and reach across its full width")
+    thin, wide, tall = d["card_thickness"], d["blocker_width"], d["blocker_height"]
+    dark = material("Blocker cardboard", (0.36, 0.20, 0.09), (11, 12, 34), 0.004)
+    blocker = box("Blocker in the gap", (entrance - opening / 2, 0, tall / 2), (thin, wide, tall), dark, 0)
     blocked_x, blocked_y, blocked_z = _bounds(blocker)
     if not (
         lens_x[1] < blocked_x[0] < blocked_x[1] < entrance
         and blocked_y[1] > d["torch_radius"]
         and blocked_z[1] > lens_z[1]
-        and d["blocker_width"] < d["hood_width"] - d["hood_thickness"]
-        and d["blocker_height"] < d["hood_height"] - d["hood_thickness"] / 2
     ):
-        raise ValueError("The blocker must cover the aperture and fit beneath the paper")
+        raise ValueError("The blocker must fit the gap and cover the lens")
     blocker.hide_set(True)
     blocker.hide_render = True
+    box("Blocker lying ready", (2.5, -5, thin / 2), (tall, wide, thin), dark, 0)
     print(
-        f"Ruler {exit_edge - entrance:g} cm; aligned on {height[0]:g} cm rests; "
-        f"{opening:g} cm lens gap fits {d['blocker_thickness']:g} cm card."
+        f"Ruler {exit_edge - entrance:g} cm on {height[0]:g} cm rests; {d['wall_at'] - entrance:g} cm before the wall; "
+        f"window clears it by {window_z[1] - height[1]:.1f} cm above and {window_y[1] - across[1]:.1f} cm at each side; "
+        f"{opening:.1f} cm lens gap fits {thin:g} cm card."
     )
-    table = material("Muted stone-blue tabletop", (0.105, 0.26, 0.35), (8, 9, 8), 0.011)
+    table = material("Pale blue tabletop", (0.42, 0.58, 0.64), (8, 9, 8), 0.004)
     box("Table", (0, 0, -1), (100, 100, 2), table, 0.08)
     light((-8, -8, 18), (0, 0, 1), 2550, 13)
     light((10, 4, 15), (0, 0, 1), 1450, 14)

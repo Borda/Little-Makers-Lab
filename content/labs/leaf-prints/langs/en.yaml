@@ -1,27 +1,57 @@
 title: Leaf prints
 question: 🔮 Predict – Which side of the leaf will print more veins?
 materials:
-  - item: 🪴 3 flat spinach leaves
-  - item: 📄 3 sheets of white A4 paper and newspaper
+  - item: 🪴 4 flat spinach leaves
+    detail: 9 cm, 1 spare
+  - item: 📄 3 sheets of white A5 paper
+    detail: and newspaper
   - item: 🎨 Washable paint
 tools:
   - item: 🖌️ 1 paintbrush
   - item: ✏️ 1 pencil
 steps:
-  - 🧑 Spread newspaper on a table. Draw a line across each white sheet and write Top and Bottom. Predict the result. Pick a leaf to exhibit.
-  - Paint the top of the first leaf in a thin coat. Press it paint side down on the first sheet under Top. Lift by the stalk.
-  - Turn the leaf on clean newspaper and print the bottom under Bottom. Print leaf two on sheet two, bottom first. Print leaf three on sheet three, top first.
-  - ✅ Count and record the veins branching from the middle vein in each print. Did your prediction match?
-rows: [Leaf, Top, Bottom]
-variants: [First, Second, Third]
-reason: Raised veins press onto the paper and leave a paint mark. The more they stand out, the better they print. Did your guess hold?
-help: Set out kitchen spinach and children's paint. Throw away each painted leaf.
+  - Spread newspaper. Fold each white sheet in half and open it. Draw a sun and a moon on the halves. Guess the winner.
+  - Paint the darker side of a leaf thinly. Press it by the sun through newspaper. Lift it by the stalk.
+  - On clean newspaper, paint the paler side. Print it by the moon. Start leaf 2 with the moon, leaf 3 with the sun.
+  - ✅ Where can you see more veins? Put a cross there in the table. The same? Put two. Wash your hands.
+rows: [Leaf, Sun, Moon]
+variants: [1. sun first, 2. moon first, 3. sun first]
+reason: A raised vein presses on the paper and leaves paint there. So raised veins print better. A rubber stamp works like this. Was your guess right? Feel both sides of a dry leaf.
+help: Set out dry kitchen spinach, child-safe paint, A4 halves, 6 bits of newspaper. Bin painted leaves, do not eat them.
+construction:
+  - [
+      "Fold the paper",
+      "Lay one edge of the sheet on the opposite edge. Hold it with one hand. Run a finger of the other hand along the fold. Open the sheet and draw the sun and the moon.",
+    ]
+  - [
+      "Paint the leaf",
+      "Hold the leaf by its stalk on the newspaper. Paint from the middle to the edges. Use so little paint that you can still see the veins.",
+    ]
+  - [
+      "Lay the painted side down",
+      "The darker side belongs to the sun, the paler side to the moon. Lay the leaf down and do not move it again. Cover it with a piece of newspaper bigger than the leaf. Rub it with your palm five times.",
+    ]
+  - [
+      "Lift the leaf",
+      "Take off the piece of newspaper. Hold the sheet with one hand. With the other, lift the leaf slowly by its stalk. Take a clean piece of newspaper for the next print.",
+    ]
+checks:
+  - [
+      "The veins are doubled",
+      "The leaf slid. Paint the same side again and print it on the back of the sheet. Hold the newspaper still with your other hand as you rub.",
+    ]
+  - [
+      "There is only a blot",
+      "There was too much paint. Press the leaf on old newspaper, paint it more thinly and print it on the back of the sheet. Swap a torn leaf.",
+    ]
 challenges:
-  - Hide the labels. Let someone find the underside.
-  - How many more side veins does one print of the same leaf show?
-  - Guess if the underside won in both printing orders. Check counts.
+  young: Print the leaf once more without new paint. What has changed?
+  child: Count the side veins. How far apart are sun and moon for each leaf?
+  teen: Change only how hard you press. Guess the new vein count. Check it.
+easier: Print both sides of just one leaf. Trace the veins with a finger.
+next: The veins are on paper. Where will water run through them?
 how: 🛠️ Prepare a print area
 why: 💡 See what leaves a mark
 test: 🧪 Test both sides
 improve: 🚀 Improve the print
-gap: Branches off the middle vein
+gap: Side veins branch off the middle vein

@@ -1,27 +1,28 @@
 title: Binary counting card
-question: 🔮 Predict – Which numbers add to ten?
+question: 🔮 Predict – Which numbers will you leave uncovered to make ten?
 materials:
-  - item: 📄 1 cardboard card
+  - item: 📦 1 cardboard card
     detail: 24 × 8 cm
     alternative: stiff paper
-  - item: 📄 4 opaque paper scraps
-    detail: 5 × 6 cm
+  - item: 📄 1 opaque sheet of paper
+    detail: 10 × 12 cm
 tools:
   - item: 📏 Ruler and pencil
-  - item: ✂️ Scissors for the adult
+  - item: ✂️ Children's scissors
 steps:
-  - At a table, divide the card into four equal spaces. Write 8, 4, 2, 1 from the left.
-  - Choose a secret target. For each target, first write which numbers you'd show.
-  - Cover the others with scraps. Add the visible numbers and write the sum.
-  - ✅ Missed the target? Move the covers and retry. Uncover all before the next target.
+  - Make the card and covers (next page). Write 8, 4, 2, 1 from the left. Digits must be smaller than a cover.
+  - Read a target in the table. Which numbers will stay uncovered? Write a guess, say 4 + 2 for 6.
+  - Cover the other numbers completely. Add the uncovered numbers and write the sum.
+  - ✅ Did you hit the target? If not, move the covers and add again. Then take all off. Make up the last target from 0 to 15.
 rows: [Target, My guess, Sum]
-variants: ["10", "7", "0"]
-reason: Each space is worth double its neighbour. Visible adds its value, covered adds zero.
-help: Prepare the scraps. If one slips, help cover the whole number again.
+variants: ["10", "7", "My target"]
+reason: An uncovered space adds its number, a covered one doesn't. So 4 and 2 make 6. Did your guess help? Write uncovered as 1, covered as 0. Six is 0110. In a price of 205, zero also says “no tens”.
+help: Cut the 24 × 8 cm card and the 10 × 12 cm sheet beforehand.
+easier: Cover 8 and 4. Use 2 and 1 to make targets 1, 2 and 3.
+next: Can you read ones and zeros from holes in a card?
 challenges:
-  - Cover 8. Point to the numbers left.
-  - Show 5, 6 and 7 in order.
-  - Start with only 8. Add 1, 2 or 4. Guess and check the changes in total.
+  child: Uncover only 8. Then only 4, 2 and 1. How far apart are the sums?
+  teen: How many different sums can the card show? Write a guess. Move one cover at a time and list new sums.
 how: 🛠️ Make a counting card
 why: 💡 Understand the sum
 test: 🧪 Try three sums
@@ -29,18 +30,18 @@ improve: 🚀 Improve your counting
 gap: Width of one space
 construction:
   - [
-      "Measure four spaces",
-      "Place the 24 × 8 cm card with a long side facing you. Mark 6, 12 and 18 cm from the left corner. Do the same on the opposite edge, again from the left.",
+      "Mark the spaces",
+      "Place the card with a long side facing you. Line up the ruler's zero with the left edge. Make marks at 6, 12 and 18 cm by the top side of the card. Make the same marks by the bottom side, again from the left edge.",
     ]
   - [
       "Join the marks",
-      "Line up the ruler with the first pair of marks. Join them from top to bottom with a pencil. Draw two more lines the same way. Measure all four spaces. Is each 6 cm wide?",
+      "Line up the ruler with a top and a bottom mark. Hold it with one hand. Draw a line from top to bottom with the other. Join all three pairs of marks this way. Can you see four equal spaces?",
     ]
   - [
-      "Write the values",
-      "Write one digit in the centre of each space. Start on the left with 8, then write 4, 2, 1. Make each digit about 4 cm tall and leave a clear margin all around it.",
+      "Fold the paper",
+      "Fold the paper so the shorter sides touch. You get a 10 × 6 cm rectangle. Run a finger along the fold and open the paper. Now bring the longer sides together and run along that fold too.",
     ]
   - [
-      "Fit the covers",
-      "🧑 An adult prepares four 5 × 6 cm paper covers. Lay one over each number with a short edge at the bottom. Can you see all the dividers? Use thicker paper if the numbers show through.",
+      "Cut the paper",
+      "Open the paper. Cut it along both folds. Do you have four 5 × 6 cm covers? Lay them on the card with a short side at the bottom. If a number shows through, use darker paper.",
     ]

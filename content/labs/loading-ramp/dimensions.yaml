@@ -1,7 +1,13 @@
-# Centimetres. Measure from the low end to the book edge along the board.
-ramp: [42, 12, 0.5]
+# Centimetres. Measure each ramp from its foot to the fold.
 spans: [20, 30, 40]
+width: 10
+flap: 2
+thick: 0.3
 books: [13, 17, 6]
-box: [6, 5, 3]
-band: 8
-limit: 10
+car: [7, 3, 2.4]
+wheel: 1.4
+# From the car to the cup. The family cuts 75 cm, which leaves 15 cm for tape and knots.
+string: 64
+cup: [5.2, 3.8, 5.4]
+coin: 2
+table: 70

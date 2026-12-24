@@ -63,6 +63,8 @@ def assemble() -> None:
         if elbow.length < 2 * d["pin_radius"] or distance < 2 * d["pin_radius"]:
             raise ValueError(f"{name} needs clearance around the shoulder pins")
         locked = abs(distance - (front + tip)) < 1e-5
+        if not locked and abs(distance - (front + tip)) <= 2 * d["target_radius"]:
+            raise ValueError(f"{name} is too close to the straight reach to tell a hit from a miss")
         if locked != (name == "C"):
             raise ValueError(f"{name} landed on the wrong side of the straight reach test")
         print(f"Target {name}: {distance:g} cm; {'both settings' if locked else 'free elbow only'}")
@@ -71,16 +73,18 @@ def assemble() -> None:
         raise ValueError("The spacer must clear the underside fastener and support its head")
     print(f"Elbow brad clearance above the map: {clearance:g} cm")
 
-    board = material("Ivory map card", (0.87, 0.82, 0.69), (16, 16, 17), 0.01)
+    board = material("Kraft map card", (0.74, 0.56, 0.35), (16, 16, 17), 0.01)
     shoulder_card = material("Blue cardboard link", (0.06, 0.28, 0.49), (18, 19, 20), 0.02)
     tip_card = material("Terracotta cardboard link", (0.65, 0.20, 0.10), (18, 19, 20), 0.02)
     brass = material("Brass split pins", (0.8, 0.62, 0.22), (12, 12, 12), 0.004, 0.32)
     paper = material("Pale masking tape", (0.96, 0.78, 0.39), (16, 18, 20), 0.01)
+    paint = material("White target middle", (0.95, 0.95, 0.92), (16, 16, 16), 0.002)
     ink = material("Graphite marks", (0.085, 0.12, 0.14), (16, 16, 16), 0.002)
     box("Map", (0, 0, base / 2), d["map"], board, 0.03)
     box("Shoulder spacer", (shoulder.x, shoulder.y, base + lift / 2), (spacer_w, spacer_d, lift), board, 0.01)
     for xy in d["targets"].values():
-        flat_disc("Pencil target", (xy[0], xy[1] + shoulder.y, base + 0.007), 0.10, 0.014, ink)
+        flat_disc("Drawn target", (xy[0], xy[1] + shoulder.y, base + 0.007), d["target_radius"], 0.014, ink)
+        flat_disc("Target middle", (xy[0], xy[1] + shoulder.y, base + 0.010), d["target_radius"] - 0.09, 0.020, paint)
     for x in (-map_w / 2, map_w / 2):
         for y in (-map_d / 2, map_d / 2):
             box("Map corner tape", (x, y, base + 0.015), (2, 1, 0.03), paper, 0.01)
@@ -93,8 +97,8 @@ def assemble() -> None:
     _link("Pointed link", upper_elbow, end, d["width"], thickness, tip_card, d["end_margin"], True)
     for pin in (shoulder + Vector((0, 0, thickness)), upper_elbow + Vector((0, 0, thickness))):
         flat_disc("Split pin head", (pin.x, pin.y, pin.z + 0.05), d["pin_radius"], 0.10, brass)
-    box("Removable elbow tape", (elbow.x, elbow.y, upper_elbow.z + thickness + 0.12), (1.1, 1.65, 0.03), paper, 0.01)
-    timber = material("Pale timber tabletop", (0.58, 0.45, 0.31), (5, 24, 21), 0.014)
-    box("Table", (0, 0, -0.75), (110, 110, 1.5), timber, 0.1)
+    box("Removable elbow tape", (elbow.x, elbow.y, upper_elbow.z + thickness + 0.12), d["elbow_tape"], paper, 0.01)
+    tabletop = material("White tabletop", (0.80, 0.81, 0.80), (5, 24, 21), 0.014)
+    box("Table", (0, 0, -0.75), (110, 110, 1.5), tabletop, 0.1)
     light((-20, -14, 33), (0, 0, 0), 9500, 23)
     light((24, 18, 26), (0, 0, 0), 5800, 21)

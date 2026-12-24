@@ -1,14 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<path d="M59 106L119 76 303 93 325 133Z" fill="#E3F0FF" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M40 124L59 106 325 133 325 151Z" fill="#A1DDF1" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M59 106L325 133 347 168 163 151Z" fill="#B5E4F6" stroke="#153449" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M40 124L325 151" fill="none" stroke="#153449" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="78" cy="128" rx="8" ry="7" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-<ellipse cx="78" cy="181" rx="8" ry="7" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-<path d="M78 166V142" fill="none" stroke="#066E69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M78,142 84.0,156.0 72.0,156.0Z" fill="#066E69" stroke="#066E69" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M117 131l-1-11 M155 135l-1-11" fill="none" stroke="#BC3B25" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M40 200L78 200 M40.0 206.0L40.0 194.0 M78.0 206.0L78.0 194.0" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="124" y="213" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" fill="#153449">4 cm</text>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lift the lower half over the upper half</title>
+  <path d="M10.0 112.0L154.5 52.1L179.3 52.1L179.3 171.8L154.5 171.8Z" fill="#E4F0FB" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M10.0 112.0L94.6 112.0L154.5 52.1Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M10.0 112.0L94.6 112.0L154.5 171.8Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M94.6 112.0L103.7 112.0M109.7 112.0L118.8 112.0M124.8 112.0L133.9 112.0M139.9 112.0L149.1 112.0M155.1 112.0L164.2 112.0M170.2 112.0L179.3 112.0" fill="none" stroke="#1C62A4" stroke-width="2.6" stroke-linecap="butt"/>
+  <path d="M135.4 154.2Q173.0 112.0 135.4 69.8M136.8 80.7L135.4 69.8L146.1 72.5" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M190 112L214 112M206.6 106.9L214 112L206.6 117.1" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M222.0 142.0L366.5 82.2L391.3 82.2L391.3 142.0Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="2.4"/>
 </svg>

@@ -1,28 +1,29 @@
 title: Lodička s kormidlem
-question: 🔮 Odhadni – Kam zatočí loď s kormidlem doleva?
+question: 🔮 Odhadni – Kam se stočí příď, když kormidlo natočíš doleva?
 materials:
   - item: 🧽 Tuhá nenasákavá pěna
-    detail: 17 × 10 × 3 cm
-  - item: 🧢 Pružné plastové víčko
+    detail: 17 × 8 × 3 cm
+  - item: 🧢 Pružné plastové víčko a 📄 šablona
   - item: 🪵 Špejle Ø 3 mm, 🟨 voděodolná páska
 tools:
-  - item: 🥣 Plastový lavor nebo vana
-    detail: 💧 4 cm vody
-  - item: ✂️ Nůž a nůžky (dospělý)
-  - item: 📏 Pravítko a fix
+  - item: 🥣 Lavor
+    detail: 60 × 30 cm nebo vana
+  - item: 🔪 Nůž (dospělý), ✂️ nůžky, 🛀 ručník
+  - item: 📏 Pravítko, 🖊️ voděodolný fix, 🥛 kelímek
 steps:
-  - 🧑 Dospělý připraví díly i otvor. Přilep kabinu doprostřed a pojmenuj loď.
-  - Osu zasuň do těsného otvoru 1 cm od zádi. Dole přilep list, nahoře směrovku z pásky. Obě míří vzad.
-  - "✅ Loď se nenaklání a list nedrhne. Za osu nakresli čárky: rovně, vlevo, vpravo."
-  - 🔄 Měň jen úhel. Za zádí nech 5 cm. Miř doprostřed. Postrč střed zádi stejně. Než loď narazí do stěny, zakresli směr přídě. Osuš ji a vystav na lištách.
-rows: [Kormidlo, Můj tip, Příď]
+  - Obkresli šablonu na pěnu a víčko. ✂️ List vystřihni. 🧑 Dospělý vyřízne pěnu a propíchne otvor.
+  - Přilep list ke špejli a zasuň ji zdola do otvoru. Přilep kabinu a nahoru vlaječku. Míří stejně jako list.
+  - "🧑 S dospělým napusť 4 cm vody. Otoč vlaječku na každou čárku. ✅ Otáčí se i list a plave loď rovně?"
+  - Tipni si. Postrč střed zádi a hned pusť. Než loď dopluje ke stěně, zakresli, kam míří příď. 🔄 Změň jen úhel kormidla.
+rows: [Kormidlo, Můj tip, Kam míří příď]
 variants: [Rovně, Doleva, Doprava]
-reason: Voda proudí kolem lodi dozadu a naráží do šikmého listu. List zatlačí záď do strany, a proto se příď stočí na druhou.
-help: Začistěte díly. Lavor dejte na zem. Stále hlídejte zblízka. Dítě vypouští loď z okraje. Utřete louže. Vodu hned vylijte.
+reason: Voda tlačí šikmý list i záď do strany. Příď se proto stočí na druhou stranu. Vyšel ti tip? Táhni vodou šikmou dlaň. Kam uhne?
+help: Řežte na prkénku, drobky ukliďte. Lavor dejte na zem. Hlídejte stále zblízka. Louže utřete, vodu hned vylijte.
 challenges:
-  - "Ukaž směr k přístavu."
-  - "Která šipka uhnula víc?"
-  - "Menší úhel. 🧑 Tipni a zakresli směr před stěnou."
+  child: Označ na okraji přístav páskou. Jak do něj loď navedeš?
+  teen: Natoč vlaječku mezi dvě čárky. Tipni, kam zamíří příď. Ověř to.
+easier: Mladší kapitán pojmenuje loď a ukáže rukou, kam míří příď.
+next: Voda tlačila na šikmý list. Co udělá vítr s plachtou?
 how: 🛠️ Postav a vypusť loď
 why: 💡 Pochop zatáčení
 test: "🧪 Najdi směr k přístavu"
@@ -30,21 +31,36 @@ improve: 🚀 Vylepši řízení
 gap: List kormidla z víčka
 construction:
   - [
-      "Vyznač díly",
-      "🧑 Podle šablony nebo pravítka vyznač na pěně trup 14 × 8 cm, kabinu 4 × 3 cm a dvě lišty 7 × 2 cm. Dospělý díly vyřízne, na přídi seřízne dva rohy 3 × 3 cm a z víčka vystřihne list 3 × 2 cm.",
+      "Obkresli díly",
+      "Vystřihni papírové díly ze šablony. Trup a kabinu obkresli na pěnu, list na víčko. Křížek propíchni fixem až na pěnu a veď od něj tři čárky k okraji. List vystřihni a zakulať mu rohy. Špičatý konec trupu je příď, rovný je záď.",
     ]
   - [
-      "Usaď kabinu",
-      "🧑 Označ na ose trupu bod 1 cm od rovné zádi. Dospělý tam udělá těsný svislý otvor pro špejli o průměru 3 mm. Na záď přenes ze šablony směry nebo udělej po stranách rovné rysky dvě značky stejně daleko od ní. Na suchý trup doprostřed přilep kabinu a dokresli jí okna.",
+      "Připrav trup",
+      "🧑 Dospělý vyřízne trup i kabinu. Ostrou špejlí propíchne křížek rovně dolů a vytáhne ji. Zkrátí ji na 7 cm a oba konce začistí. Až dospělý odloží nůž, vysbírej drobky pěny a vyhoď je.",
     ]
   - [
-      "Sestav kormidlo",
-      "🧑 Dospělý zkrátí a začistí špejli na 6 cm. Zasuň ji tak, aby 1 cm vyčníval. Páskou přichyť k ose přední hranu listu 3 mm pod trupem. Nahoře přidej směrovku. Obě míří vzad. 💡 Směrovka ukáže i polohu listu pod vodou.",
+      "Přilep list ke špejli",
+      "Polož špejli na stůl. Kratší stranu listu přilož k jejímu konci. Omotej pásku kolem špejle a přitlač ji na list z obou stran. Zvedni špejli a zkus listem zakývat. Drží?",
     ]
   - [
-      "Zkontroluj vůli",
-      "Otoč směrovkou. List drží úhel a nedrhne? S dospělým ověř ve 4 cm vody, že loď plave rovně a list míjí dno. Po hře dej lišty volně podél boků pod střed suché lodi. List visí volně.",
+      "Zasuň kormidlo",
+      "Jednou rukou drž trup čárkami nahoru. Druhou zasuň špejli zdola do otvoru. Mezi trupem a listem nech mezeru 3 mm, tedy na tloušťku špejle. Otoč listem. Nesmí drhnout o trup. Protáčí se sám? Obtoč špejli v otvoru jednou páskou.",
     ]
-craft_title: Trup a směry kormidla
+  - [
+      "Přilep kabinu",
+      "Nakresli kabině okna. Smotej kousek pásky lepem ven a dej ho doprostřed paluby. Kabinu na něj přitlač. Na bok lodi napiš její jméno.",
+    ]
+  - [
+      "Přidej vlaječku",
+      "Natoč list rovně dozadu. Ustřihni 5 cm pásky širokou asi 1 cm. Přehni ji kolem horního konce špejle a slep k sobě. Vlaječka míří přesně jako list. 💡 Ukáže ti, kam je list natočený pod vodou. Vlevo a vpravo urči při pohledu od zádi k přídi.",
+    ]
+  - [
+      "Vyzkoušej loď ve vodě",
+      "🧑 S dospělým napusť 4 cm vody. Otoč vlaječku na čárku, kterou zkoušíš. List se nesmí dotýkat dna. Záď dej 5 cm od kratší stěny, příď míří doprostřed lavoru. Počkej, až se voda uklidní, a pak teprve postrč záď. Po hře loď osuš a vystav ji na obráceném kelímku.",
+    ]
+checks:
+  - ["Vlaječka se otočí, list ne", "Vytáhni špejli a osuš ji i list. Pásku omotej znovu a pevně přitlač."]
+  - ["Příď se potápí", "Odlep kabinu a posuň ji kousek k zádi, až loď plave rovně."]
+craft_title: Trup, kabina a list kormidla
 craft_link: Šablona
-craft_hint: Obkresli trup, kabinu a lišty na pěnu. Malý list patří na víčko. Přenes křížek a tři čárky na záď. Dole vidíš směry zvětšené.
+craft_hint: Vystřihni tři díly. Díly se žlutou pěnou obkresli na pěnu, díl s víčkem na víčko. Přerušovaný obdélník ukazuje místo pro kabinu.

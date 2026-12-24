@@ -1,28 +1,45 @@
 title: Dělení papírové pizzy
 question: 🔮 Odhadni – Kolik osmin zakryje půl pizzy?
 materials:
-  - item: 📄 2 listy papíru A4
-    alternative: jeden barevný
+  - item: 📄 1 žlutý list papíru A4
+    alternative: nebo jiná barva
+  - item: 📄 1 bílý list papíru A4
 tools:
   - item: 🥏 1 malý talíř
     detail: průměr asi 16 cm
   - item: ✏️ Tužka
   - item: ✂️ Nůžky
+    detail: s kulatou špičkou
 steps:
-  - 🧑 Obkresli talíř na dva listy. Popros dospělého o vystřižení obou kruhů.
-  - 🧑 První kruh přelož napůl, pak ještě dvakrát napůl. Teprve potom ho rozlož. Popros dospělého o rozstříhání po ohybech.
-  - Přelož druhý kruh dvakrát napůl a rozlož. Tipni porce hosta na čtvrt, půl a celý kruh v osminách.
-  - ✅ Zakryj každou část bez mezer a překryvů. Zapiš počet dílků a před dalším měřením je sundej.
+  - Obkresli talíř na žlutý i bílý papír. 🧑 Dospělý vystřihne oba kruhy.
+  - Žlutý kruh přelož třikrát napůl. Vždy srovnej okraje a uhlaď ohyb. Rozlož ho a rozstřihni po všech ohybech.
+  - Bílý kruh přelož dvakrát napůl a rozlož. Kolik dílků zakryje čtvrt, půl a celý kruh? Zapiš tipy.
+  - ✅ Zakryj čtvrt kruhu bez mezer a překryvů, špičky patří na střed. Zapiš počet. Dílky sundej a zkus další části.
 rows: [Zakryj, Můj tip, Počet osmin]
-variants: [Čtvrt, Polovinu, Celý kruh]
-reason: Tři ohyby rozdělí kruh na osm stejných dílků, takže každý je osmina. Polovina kruhu je půlka z nich, a proto ji zakryjí právě čtyři osminy. Půl pizzy sníš jako jeden velký kus, nebo jako čtyři malé.
-help: Vystřihněte kruhy a dílky. Ukažte, jak při překládání srovnat okraje.
+variants: [Čtvrt (1/4), Půl (1/2), Celý kruh]
+reason: Vyšel ti tip? Celý kruh zakrylo osm stejných dílků, takže každý je osmina. Do půlky se vejde polovina z nich, a proto ji zakryjí čtyři. Půl pravé pizzy je stejně velké vcelku i jako čtyři kousky.
+help: Vystřihněte oba kruhy. Ukažte, jak srovnat okraje. Pak ukliďte nůžky.
 challenges:
-  - Dej hostovi porci ze dvou osmin.
-  - Kolik osmin zbylo po zakrytí čtvrtiny?
-  - Tipni osminy na čtvrt a tři čtvrtě. Ověř na stejném kruhu.
+  child: O kolik osmin je půl pizzy větší než čtvrt? Ověř to dílky.
+  teen: Rozstřihni dva dílky podélně napůl. Tipni, kolik těchto malých dílků zakryje čtvrt. Ověř.
+easier: Přelož a rozstřihni žlutý kruh jen na čtvrtky. Kolik jich zakryje půl?
+next: Ohyby přidaly dílky. Kolik jich vykouzlí na proužku?
 how: 🛠️ Připrav papírovou pizzu
 why: 💡 Pochop díly celku
 test: 🧪 Přikládej a počítej
 improve: 🚀 Slož další porce
 gap: Průměr kruhu
+construction:
+  - [
+      "Dva kruhy",
+      "Polož talíř na žlutý papír a přidrž ho. Veď tužku těsně kolem okraje. Totéž udělej na bílém papíru. 🧑 Dospělý vystřihne oba kruhy po čáře.",
+    ]
+  - [
+      "Třikrát napůl",
+      "Vezmi žlutý kruh. Přelož ho napůl, okraj na okraj. Uhlaď ohyb prstem. Pak přelož napůl půlku a nakonec i čtvrtku.",
+    ]
+  - [
+      "Osm dílků",
+      "Kruh rozlož a přidrž. Rozstřihni ho po jednom ohybu na dvě půlky. Pak rozstřihni každou půlku po ostatních ohybech. Máš osm dílků? Nůžky vrať dospělému.",
+    ]
+  - ["Bílý kruh", "Bílý kruh přelož napůl a potom ještě jednou. Rozlož ho a už ho nestříhej. Ohyby se kříží uprostřed."]

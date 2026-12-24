@@ -8,17 +8,18 @@ rack_tip: 0.43
 rack_root: -0.58
 wheel_tip: 0.32
 wheel_root: -0.55
-rack_back: -3.60
+rack_back: -4.0
 spine_width: 2
 guide_slack: 0.04
-rail_width: 0.8
+rail_width: 3
 start_tooth_gap: 19
 board: 0.2
 base_thickness: 0.6
-base_size: [50, 12]
-base_centre_y: 1
-platform_front: 0.7
+base_size: [50, 14]
+base_centre_y: 0.04
+pad_depth: 9
+gauge_top: 4.4
 shaft_radius: 0.15
 bore_radius: 0.16
-shaft_length: 1.4
+shaft_length: 3
 profile_tolerance: 0.025

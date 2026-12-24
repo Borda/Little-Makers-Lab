@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: cardboard-loom
 views:
-  preview: { position: [6, -20, 34], target: [0, 0, 0.4], scale: 22, size: [1440, 880] }
-  lab: { position: [0, -22, 32], target: [0, 0, 0.4], scale: 19, size: [1440, 708] }
+  preview: { position: [6, -20, 34], target: [0, -0.7, 0.4], scale: 22, size: [1440, 880] }
+  lab: { position: [0, -22, 32], target: [0, -0.7, 0.4], scale: 22, size: [1440, 708] }
 minutes: 30
 age: 7–12
+next: diagonal-fabric
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 2 cm
 comparison: drawings/crossings.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

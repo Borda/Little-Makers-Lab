@@ -1,7 +1,7 @@
 title: Mystery egg
 question: 🔮 Predict – What happens when you stop a spinning egg for a moment and let go?
 materials:
-  - item: 2 eggs
+  - item: 🐣 2 eggs
     detail: same size, 1 raw and 1 hard-boiled
 tools:
   - item: 🥏 Flat plate
@@ -10,22 +10,23 @@ tools:
   - item: 🖊️ Marker
 steps:
   - 🧑 An adult hard-boiled one egg and dotted both. They do not say which. Guess which one is raw.
-  - Lay the egg with 1 dot on its side in the middle of the 🥏 plate. The other waits in the 🥣 bowl. Spin it with two fingers like a top. Pick your favourite.
+  - Lay the 1-dot egg on its side in the middle of the 🥏 plate. The other waits in the 🥣 bowl. Spin it with both index fingers like a top.
   - Touch it from above and stop it. Say one out loud and lift your finger.
-  - ⏳ Time the spin and write it down. Repeat with 2 dots. 🧑 Finally, an adult cracks the raw one in the bowl.
+  - ⏳ Count the seconds until it stops. No movement? Write 0. Repeat with 2 dots, then 1 again. 🧑 An adult cracks the raw one into the bowl. Wash your hands.
 rows: [Egg, My guess, Spins (s)]
 variants: [1 dot, 2 dots, 1 dot again]
-reason: The raw egg's liquid spins on and turns the shell again. A boiled egg stops. Was your guess right? Earthquake waves showed Earth's liquid outer core. Earth is no egg.
-help: Boil one egg for 10 minutes beforehand; let it cool. Do not tell which is which. Wash hands after the raw egg. Throw away a cracked one.
+reason: Liquid in the raw egg spins on and turns the shell again. The boiled one stops. Was your guess right? Stir water in a mug and take the spoon out. What does the water do?
+help: Boil one egg for 10 minutes beforehand; let it cool. Keep it secret. Wash hands after the raw egg. Throw away a cracked one.
 challenges:
-  - Call “it’s moving!” if it spins again.
-  - Compare both. How many seconds longer did one spin?
-  - Before cracking, predict and compare spin times after stops of 1 and 5 s on the same egg.
+  child: Compare both. How many seconds longer did one spin?
+  teen: Before cracking, stop one for 1 s, then 5 s. Guess, then time both.
+easier: Spin only the boiled egg first.
+next: What is inside the Earth?
 how: 🛠️ Prepare the eggs
 why: 💡 Understand what is inside
 test: 🧪 Test both eggs
 improve: 🚀 Improve the test
-gap: Dots on the eggs
+gap: Plate diameter
 construction:
   - [
       "Mark the eggs",
@@ -37,9 +38,9 @@ construction:
     ]
   - [
       "Spin it like a top",
-      "Put two fingers on the sides of the egg. Move them quickly against each other and let go. Does it spin smoothly or wobble?",
+      "Put your index fingers on the egg, one at each end. Move them quickly in opposite directions and let go. Does it spin smoothly or wobble?",
     ]
   - [
       "Stop it and let go",
-      "Touch the spinning egg from above with a fingertip and stop it. Say one out loud and lift your finger. ⏳ Count how long the egg spins. Write it down.",
+      "Touch the spinning egg from above with a fingertip and stop it. Say one out loud and lift your finger. ⏳ Count the seconds while it spins. If it does not move, write 0.",
     ]

@@ -1,13 +1,18 @@
-version: v2.1
+version: v3.0
 model: bus-capacity
 views:
-  preview: { position: [28, -40, 36], target: [0, -0.5, 0.5], scale: 33, size: [1440, 880] }
-  lab: { position: [25, -40, 42], target: [0, -0.7, 0.5], scale: 40, size: [1440, 600] }
-minutes: 35
+  preview: { position: [12, -40, 44], target: [-2, 0.6, 0.4], scale: 39, size: [1440, 880] }
+  lab: { position: [12, -40, 46], target: [-2, 0.6, 0.4], scale: 41, size: [1440, 590] }
+minutes: 45
 age: 7–12
+next: parcel-loading
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 23 × 15 cm
+caption: 16 cm
 comparison: drawings/seats.svg
+craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

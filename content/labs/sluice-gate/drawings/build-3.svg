@@ -1,29 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke="#1b4052" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
-  <path d="M15 188L80 122H380L322 188Z" fill="#c5e8eb" stroke="#1b4052" stroke-width="3" />
-  <path d="M15 188H322L380 122V145L322 211H15Z" fill="#358476" stroke="#1b4052" stroke-width="3" />
-  <path d="M322 188V211" fill="none" stroke="#1b4052" stroke-width="3" />
-  <g transform="translate(0 39) scale(.8)">
-  <path d="M45 95L108 54H240V131L177 172H45Z" fill="#e5f7fb" stroke="#1b4052" stroke-width="3" />
-  <path d="M45 95H177L240 54M177 95V172M108 54V131L45 172M108 131H240" fill="none" stroke="#5d94a7" stroke-width="2" />
-  <path d="M197 159V129L220 114V144Z" fill="#ffffff" stroke="#1b4052" stroke-width="3" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw a line on the gate along the rim, then lines 5 mm and 10 mm below it</title>
+  <path d="M4.0 190.0L122.8 190.0L166.0 151.1L166.0 97.1L47.2 97.1L4.0 136.0Z" fill="#E6F2F6"/>
+  <path d="M4.0 190.0L47.2 151.1L166.0 151.1" fill="none" stroke="#A9C3CE" stroke-width="1.4"/>
+  <path d="M47.2 151.1L47.2 97.1" fill="none" stroke="#A9C3CE" stroke-width="1.4"/>
+  <path d="M128.2 180.0L155.2 155.7L155.2 80.1L128.2 104.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M136.3 175.2L152.5 160.6L152.5 139.0L136.3 153.6Z" fill="none" stroke="#24566E" stroke-width="2.4"/>
+  <path d="M4.0 190.0L122.8 190.0L122.8 136.0L4.0 136.0Z" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M122.8 190.0L166.0 151.1L166.0 97.1L122.8 136.0" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M4.0 136.0L47.2 97.1L166.0 97.1" fill="none" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M131.4 125.8L152.0 107.3" fill="none" stroke="#153449" stroke-width="3"/>
+  <g data-symbol="supplies/pen" transform="translate(178.94 83.576) scale(0.95 0.95)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
+</g>
+</g>
+<!-- end supplies/pen -->
   </g>
-  <g transform="translate(149 64) scale(.8)">
-  <path d="M0 26L40 0V104L0 130Z" fill="#ffd263" stroke="#1b4052" stroke-width="3" />
+  <path d="M176 176L204 176M194.9 169.8L204 176L194.9 182.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="213" y="34" width="115" height="161" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <rect x="322" y="36" width="5" height="157" rx="0" fill="#E9A93A"/>
+  <path d="M226.8 85.8H314.2" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M226.8 97.2H314.2" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M226.8 108.8H314.2" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <g data-role="dimension">
+    <path d="M338 85.75L338 97.25M343 85.75L333 85.75M343 97.25L333 97.25" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="367" y="77.75" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">5 mm</text>
   </g>
-  <path d="M158 166V142L176 130V154Z" fill="none" stroke="#1b4052" stroke-width="2" />
-  <path d="M102 140L146 140" fill="none" stroke="#1265ae" stroke-width="5" />
-  <g transform="translate(146 140) rotate(0.00)">
-  <path d="M0 0L-14 -7V7Z" fill="#1265ae" stroke="#1265ae" stroke-width="3" />
+  <g data-role="dimension">
+    <path d="M237.2 85.75L237.2 108.8M242.2 85.75L232.2 85.75M242.2 108.8L232.2 108.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="270.5" y="138.75" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">10 mm</text>
   </g>
-  <path d="M166 20L166 63" fill="none" stroke="#1265ae" stroke-width="5" />
-  <g transform="translate(166 63) rotate(90.00)">
-  <path d="M0 0L-14 -7V7Z" fill="#1265ae" stroke="#1265ae" stroke-width="3" />
-  </g>
-  <path d="M182 144L191 138" fill="none" stroke="#c2361f" stroke-width="3" />
-  <path d="M182 138L191 132" fill="none" stroke="#c2361f" stroke-width="3" />
-  <path d="M191 132L199 120" fill="none" stroke="#c2361f" stroke-width="1.6" />
-  <path d="M191 138L199 152" fill="none" stroke="#c2361f" stroke-width="1.6" />
-  <text x="202" y="120" fill="#c2361f" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="20">10 mm</text>
-  <text x="202" y="160" fill="#c2361f" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="20">5 mm</text>
-  <text x="287" y="68" text-anchor="middle" fill="#1b4052" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="26">5 × 7 cm</text>
 </svg>

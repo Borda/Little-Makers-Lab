@@ -6,20 +6,21 @@ materials:
 tools:
   - item: ⚽ 2 identical soft balls, 5 cm
   - item: 📚 Book about 5 cm thick
-  - item: 📏 Tape measure and ✏️ pencil
+  - item: 📏 Tape measure, ✏️ pencil, 🖊️ felt pen
 steps:
-  - 🧑 Prop the card on the book on a smooth floor. Tape both ends. Mark balls A and B.
-  - Set B 10 cm from the ramp foot. Touch A to B on the ramp side. Mark both centres beside the track. Pick a ball to roll furthest from its mark.
-  - Release A at the top without a push. Aim straight at B. Retry if A misses or clips B.
-  - ✅ Measure each roll from its own mark. Reset B and repeat twice.
+  - On a smooth floor, rest a short edge of the card on the book. Tape both ends. 🧑 An adult checks that the ramp holds. Mark balls A and B.
+  - Set B 10 cm from the lower edge of the ramp. Touch A to it. Beside the track, mark both centres on tape.
+  - Pick a winner. Let A go just below the upper tape. No push! Did it miss or clip B? Try again.
+  - ✅ ⏳ When both stop, measure each from its own mark. Reset B and repeat twice. Did a ball leave the clear space? Stop.
 rows: [Run, Ball A (cm), Ball B (cm)]
 variants: ["1", "2", "3"]
-reason: A gives B some of its energy at impact. That gets B rolling.
-help: Clear the floor and secure the ramp. Stop the test if a ball leaves the clear space.
+reason: Was your guess right? Ball A pushed B and gave it some of its energy of motion, so B rolled off. A had less left, so it slowed down. Pool balls do much the same.
+help: Clear the floor. Check that the ramp holds. Stop if a ball leaves the clear space.
 challenges:
-  - Call which ball waits in place for the pass.
-  - How many cm further from its mark did the winner go?
-  - Guess both distances from lower on the ramp. Reset B and release A without pushing.
+  child: How many cm apart are the two rolls? Compare all three runs.
+  teen: Change only the start. Put A halfway up the ramp, guess both rolls and measure them.
+easier: Try it without a ramp. Roll A into B by hand and watch both balls.
+next: How high will a ball bounce when it hits the floor?
 how: 🛠️ Build the ramp
 why: 💡 Follow the energy
 test: 🧪 Measure the rolls
@@ -27,18 +28,23 @@ improve: 🚀 Improve the test
 gap: Book height
 construction:
   - [
-      "Set out the ramp and balls",
-      "🧑 Together, clear a stretch of smooth floor. Mark two matching soft balls 5 cm across with A and B. Rest a short edge of the 30 × 12 cm card on a book.",
-    ]
-  - [
-      "Tape down both ends",
-      "🧑 With an adult, use removable tape to fix the top to a book about 5 cm thick and the bottom to the floor. Smooth the tape so there is no bump at the foot.",
+      "Build the ramp",
+      "With an adult, clear a stretch of smooth floor. Rest a short edge of the 30 × 12 cm card on the edge of a book about 5 cm thick. Tape it to the book and tape the lower edge to the floor. Smooth the tape with a finger. 🧑 An adult checks that the ramp holds. Then write A and B on the balls with a felt pen.",
     ]
   - [
       "Mark the collision point",
-      "Measure 10 cm straight ahead from the middle of the lower edge to the centre of B. Touch A to B on the ramp side. Put two bits of tape beside the lane and mark each ball’s centre on one.",
+      "Measure 10 cm straight ahead from the middle of the lower edge and put B there. Touch A to it on the ramp side. Stick two bits of tape beside the track. On each, draw a line level with the centre of one ball.",
     ]
   - [
-      "Check the aim",
-      "Leave B at its mark. Move A to the middle of the top edge. Look down. Does A line up with the middle of the lower edge and B? Keep both marks beside the lane.",
+      "Get ready to start",
+      "Leave B at its mark. Lift A and hold it in the middle, just below the upper tape. Look down from A. Does it point straight at B? Then just open your fingers. Start every run this way.",
+    ]
+checks:
+  - [
+      "B rolled off sideways",
+      "A rolled down at a slant and hit its side. Put B back at its mark. Let A go below the middle of the upper tape.",
+    ]
+  - [
+      "A hopped at the bottom",
+      "The tape by the floor has lifted. Peel it off, stick down a new piece and smooth it with a finger.",
     ]

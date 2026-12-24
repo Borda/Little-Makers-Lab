@@ -46,7 +46,8 @@ def _sleeve(name, start, end, inner, outer, height, finish):
 
 
 def _spiral(d, height, finish):
-    """Shape the long foil rope with checked room for both sealed end caps."""
+    """Shape the long foil rope, resting on the lower wall, with checked room for both end caps."""
+    height -= d["outer_radius"] - d["wall"] - d["coil_radius"] - d["coil_wire_radius"] - 0.01
     turn_extent = d["length"] / 2 - d["coil_wire_radius"]
     radius, turns = d["coil_radius"], d["coil_turns"]
     curve = bpy.data.curves.new("Coiled foil", "CURVE")
@@ -103,6 +104,8 @@ def _measure(d, tube, caps, foil, foil_length, sample, height):
             raise ValueError("Both foil caps must meet and cover the cardboard ends")
     if max(coil_reach, sample_reach) > tube_inner or max(coil_end, sample_end) > tube_end + 0.00001:
         raise ValueError("The foil coil and sample grains must stay inside the sealed tube")
+    if not isclose(2 * (d["coil_radius"] - d["coil_wire_radius"]), d["marker_diameter"], abs_tol=0.01):
+        raise ValueError("The coil must keep the width of the marker it was wound on")
     if foil_length > d["foil_sheet_length"] or d["foil_cap_square"] < 2 * outer:
         raise ValueError("A foil piece is too small for its assembly")
     capacity = pi * (tube_inner**2 * length - d["coil_wire_radius"] ** 2 * foil_length)
@@ -128,9 +131,9 @@ def assemble() -> None:
     half, radius = d["length"] / 2, d["outer_radius"]
     height = radius + 0.08
     kraft = material("Spiral-wound kraft board", (0.50, 0.29, 0.12), (7, 11, 8), 0.035)
-    tape = material("Turquoise paper tape", (0.036, 0.40, 0.48), (22, 22, 22), 0.006)
+    tape = material("Yellow paper tape", (0.93, 0.60, 0.05), (22, 22, 22), 0.006)
     grain = material("Dry white rice", (0.92, 0.81, 0.59), (15, 15, 15), 0.01)
-    ink = material("Marker ink", (0.026, 0.064, 0.093), (10, 10, 10), 0.001)
+    ink = material("Teal marker ink", (0.005, 0.10, 0.09), (10, 10, 10), 0.001)
     metal = material("Scrunched aluminium foil", (0.71, 0.74, 0.80), (4.1, 4.1, 4.1), 0.075, 0.32)
     metal.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.85
     tube = _sleeve("Cardboard tube", -half, half, radius - d["wall"], radius, height, kraft)
@@ -149,7 +152,16 @@ def assemble() -> None:
         caps.append(cap)
         start, end = sorted((side * (half + 0.045), side * (half - 1.4)))
         _sleeve("Sealing tape", start, end, radius, radius + 0.08, height, tape)
-    box("Marked end", (-half - 0.048, 0, height), (0.008, 1.0, 0.19), ink, 0)
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=48,
+        radius=0.75,
+        depth=0.02,
+        rotation=(radians(62), 0, 0),
+        location=(-half + 5, -(radius + 0.004) * sin(radians(62)), height + (radius + 0.004) * cos(radians(62))),
+    )
+    dot = bpy.context.object
+    dot.name = "Marker dot beside the first cap"
+    dot.data.materials.append(ink)
     foil, foil_length = _spiral(d, height, metal)
     sample = _grain_sample(d, height, grain)
     bpy.context.view_layer.update()

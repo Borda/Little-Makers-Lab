@@ -1,45 +1,60 @@
 title: Canal lock
-question: 🔮 Predict – When will the boats be level?
+question: 🔮 Predict – How high will the left boat rise as you fill the lock?
 materials:
   - item: 🧢 2 identical clean bottle caps
-    detail: 3 cm across
-  - item: 💧 750 ml of water in a bottle
+    detail: 3 cm across
+  - item: 💧 750 ml of cold water
+  - item: 🟨 2 strips of paper tape
+    detail: 8 cm
 tools:
   - item: 🥛 2 matching clear plastic cups
-    detail: 8 cm across, 9 cm tall
-  - item: 📏 15 cm ruler
+    detail: 8 cm wide, 9 cm high
+  - item: 🥛 Small cup, 🥣 big water bowl, 🧽 sponge
+  - item: 📏 15 cm ruler and 🖊️ marker pen
 steps:
-  - On a level table, set the lock cup left and the upper canal right.
-  - 🧑 An adult pours. 📏 Measure from the table. Say stop a few mm below 2 cm on the left and 6 cm on the right.
-  - Float both caps open side up. 🧑 With the caps afloat, top up to 2 cm and 6 cm. ⏳ Let the water settle. Measure and record both cap rim heights.
-  - 🧑 An adult tops up only the left cup. Say stop at 4 cm, then 6 cm. ⏳ After each top-up, let the water settle and measure both caps.
-rows: [Left level, Left cap (cm), Right cap (cm)]
+  - 🟨 Stick tape on the cups. 📏 From the table up, mark 2, 4 and 6 cm left, 6 cm right. Lock on the left.
+  - 🧑 An adult stays at the table. With the small cup, pour water to 2 cm on the left and 6 cm on the right.
+  - Float the caps open side up. ⏳ Once they settle, measure their top rims from the table. Draw your guess for the left boat below.
+  - Slowly fill only the left cup to 4 cm, then 6 cm. ⏳ Each time, wait and measure both boats. Are they level? Move the left one across.
+rows: [Lock, Left (mm), Right (mm)]
 variants: [2 cm, 4 cm, 6 cm]
-reason: Water supports the boat, so it lifts it. The model shows only the heights. In a real lock the gates open once the levels match.
-help: Pour down the side. Stop to wipe spills. Empty the cups afterwards. Keep caps away from children under three.
+reason: Water holds the boat up, so it lifts it. Was your guess right? Real gates wait for equal levels. What does a cap do as a washbasin fills?
+help: Stay close. Wipe spills at once. Empty the cups. Keep caps away from under-threes.
 challenges:
-  - Call out when both rims line up.
-  - How many cm did the boat rise?
-  - Guess the match with 5 cm right. From 2 cm left add 1 cm at a time.
+  child: How many mm did the boat rise from 2 to 4 cm? And from 4 to 6 cm?
+  teen: Pick a new canal level, 7 cm at most. Guess the rim in mm and test it.
+easier: A younger helper names the boats and calls “stop!” at every mark.
+next: You matched the levels. A hose does it by itself!
 how: 🛠️ Build the lock
 why: 💡 Understand the lift
-test: 🧪 Name the boats
+test: 🧪 Raise the boat
 improve: 🚀 Improve the lock
 gap: Upper canal level
 construction:
   - [
-      "Two cups side by side",
-      "Stand two matching cups on a level table where you can see both from the side. The left cup is the lock and the right one is the upper canal. Set a cap beside each.",
+      "Stick on the tape",
+      "Stand two matching cups side by side on a level table. Stick an 8 cm strip of tape upright on the front of each. Its lower end almost touches the table. You must be able to see inside beside the tape.",
     ]
   - [
-      "Two water levels",
-      "🧑 Put the ruler beside the cup with zero at the table. The adult pours slowly. Say stop a few mm below 2 cm on the left and 6 cm on the right.",
+      "Mark the levels",
+      "Stand the ruler on the table right beside the tape, zero at the bottom. On the left cup, draw marks 2, 4 and 6 cm above the table. On the right cup, draw only the 6 cm mark. The lock is on the left, the upper canal on the right.",
+    ]
+  - [
+      "Pour the water",
+      "🧑 An adult stays at the table. Scoop water from the bowl with the small cup. Steady the left cup with one hand and pour slowly down its wall with the other. Stop at the 2 cm mark. Fill the right cup to the 6 cm mark. Scoop more water whenever you need it.",
     ]
   - [
       "Launch the boats",
-      "Turn both caps open side up. Hold each by the rim and lower it into the middle of its cup. Let go as it touches the water. Are both caps dry inside? 🧑 The adult now tops up down the side to 2 cm on the left and 6 cm on the right.",
+      "Turn a cap open side up and hold it by the rim. Lower it slowly into the middle of the left cup and let go only on the water. Put the other cap in the right cup. Are both still dry inside?",
     ]
   - [
-      "Find the top rim",
-      "Wait for the boats to stop rocking. Hold the ruler outside the cup with zero on the table. Look straight across at the top rim of the cap. Move the ruler to the other boat.",
+      "Measure the boat",
+      "⏳ Wait until the cap stops rocking. Stand the ruler on the table beside the cup, zero at the bottom. Bring your eyes level with the top rim of the cap. Read the mm on the ruler. Then measure the other boat.",
     ]
+  - [
+      "Fill the lock",
+      "Pour a thin stream down the wall of the left cup only, not onto the cap. Stop at the 4 cm mark. ⏳ Wait and measure both boats. Then pour up to the 6 cm mark and measure again. Are the rims level? Call “Open the gates!” and move the left boat across.",
+    ]
+checks:
+  - ["Water is inside the cap", "Take it out, empty it and dry it. Pour more slowly and away from the cap."]
+  - ["The cap leans on the wall", "Push it to the middle with a finger. Measure once it settles."]

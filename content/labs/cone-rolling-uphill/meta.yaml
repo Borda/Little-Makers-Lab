@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: cone-rolling-uphill
 views:
-  preview: { position: [-25, -40, 35], target: [12, 0, 3], scale: 31, size: [1440, 880] }
-  lab: { position: [-20, -45, 37], target: [12, 0, 3], scale: 31, size: [1440, 720] }
+  preview: { position: [-25, -40, 35], target: [12, 0, 2], scale: 60, size: [1440, 880] }
+  lab: { position: [-20, -45, 37], target: [12, 0, 2], scale: 60, size: [1440, 720] }
 minutes: 35
-age: 9–12
-difficulty: advanced
+age: 7–12
+next: turning-tray
+difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 24 cm
 comparison: drawings/measure.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

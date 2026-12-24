@@ -1,16 +1,17 @@
-"""Check how the feet of the small cardboard stool meet its model floor.
+"""Check how the feet of the small cardboard stool meet the table and the bump.
 
 Purpose: Measure the seat, cubes and bump and distinguish a three-point contact plane from a rocking square.
-    Also measure the optional taller stool that stands on four whole toilet rolls on the same floor.
+    Also measure the optional taller stool that stands on four whole toilet rolls on the same table.
 Scope: Dimensions are in centimetres. The analysis treats the middle of each foot as a point and compares
-    support heights. The scene uses real cube meshes and rotates them to touch the raised and lower surfaces.
+    support heights. The tilted check uses real cube meshes that touch the table and the bump. It stays hidden
+    from the opening render, which shows the level stool with the loose bump beside it.
     The roll stool is checked for the narrowest and widest roll and hidden from the opening render.
     Card compression, tape stretch, hand force and slipping are outside this geometry check.
 Usage: Run make model uneven-stool or make render uneven-stool from the repository root.
-Outputs: Create the assembled four-legged stool on the raised floor in Blender and print contact measurements.
+Outputs: Create the level four-legged stool and the loose bump in Blender and print contact measurements.
     Report the roll positions, edge gaps, bump margin, clearances and seat tilt of the roll stool.
 Failure: Raise ValueError when the model would place a block outside its seat or the trials lack distinct contacts.
-    Raise ValueError when a roll leaves its seat or bump, a card square reaches a foot on the floor,
+    Raise ValueError when a roll leaves its seat or bump, a card square reaches a foot on the table,
     or a press mark leaves the three-legged footprint.
 Used by: The shared Blender studio for this lab's preview and illustrated opening.
 """
@@ -24,7 +25,8 @@ from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 #: Press marks on the seat, in centimetres from its centre. Both stools use the same two marks.
-PRESS_MARKS = ((-0.7, -0.7), (0.7, 0.7))
+#: They lie on the middle line from front to back, on opposite sides of either diagonal, so the stool may be turned.
+PRESS_MARKS = ((0, -1.5), (0, 1.5))
 #: Smallest card rim left round a roll on its square, so a slightly misplaced square still lifts the whole foot.
 MIN_SQUARE_RIM = 0.5
 #: Smallest gap between a card square and a roll that must stand on the floor beside it.
@@ -109,10 +111,10 @@ def _roll_layout(d: dict, diameter: float) -> RollLayout:
 
     Raises:
         ValueError: If rolls crowd each other or the seat, a square misses its roll or reaches a foot on the floor,
-            a part leaves the floor, or a press mark leaves the three-legged footprint.
+            or a press mark leaves the three-legged footprint.
 
     Examples:
-        >>> keys = {"roll_seat_side": 14, "roll_edge_gap": 1, "roll_square_side": 6, "floor_side": 16}
+        >>> keys = {"roll_seat_side": 14, "roll_edge_gap": 1, "roll_square_side": 6}
         >>> _roll_layout({**keys, "shim_layers": 2, "card_thickness": 0.3, "roll_length": 10}, 5).offset
         3.5
     """
@@ -136,8 +138,8 @@ def _roll_layout(d: dict, diameter: float) -> RollLayout:
         raise ValueError(f"Rolls {diameter:g} cm across crowd each other on the seat")
     if layout.square_rim < MIN_SQUARE_RIM or layout.foot_clearance < MIN_FOOT_CLEARANCE or layout.square_gap <= 0:
         raise ValueError(f"Card squares do not fit round rolls {diameter:g} cm across")
-    if a + max(radius, side / 2) > d["floor_side"] / 2 or not 0 < rise < d["roll_length"]:
-        raise ValueError("The roll stool and its squares must stay on the floor card")
+    if not 0 < rise < d["roll_length"]:
+        raise ValueError("The bump must stay lower than the rolls")
     tripod = (rear_left, rear_right, front_middle)
     if not all(_inside_triangle(mark, tripod) for mark in PRESS_MARKS):
         raise ValueError("Both press marks must stay inside the three-legged roll stool")
@@ -176,7 +178,7 @@ def _check_rocking(d: dict, a: float) -> None:
 
 
 def _build_roll_stool(d: dict, layout: RollLayout, finishes: tuple) -> float:
-    """Stand the four-legged roll stool level on the floor card, measure it and hide it from renders.
+    """Stand the four-legged roll stool level on the table, measure it and hide it from renders.
 
     Args:
         d: Lab dimensions in centimetres.
@@ -184,7 +186,7 @@ def _build_roll_stool(d: dict, layout: RollLayout, finishes: tuple) -> float:
         finishes: Materials for the rolls, the seat and the card squares.
 
     Returns:
-        Measured height of the seat top above the floor card.
+        Measured height of the seat top above the table.
 
     Raises:
         ValueError: If a measured edge gap, square rim or stool height differs from the plan.
@@ -195,20 +197,20 @@ def _build_roll_stool(d: dict, layout: RollLayout, finishes: tuple) -> float:
     roll, board, kraft = finishes
     card, length, side = d["card_thickness"], d["roll_length"], d["roll_square_side"]
     a, radius = layout.offset, layout.diameter / 2
-    seat = box("Roll stool seat", (0, 0, card + length + card / 2), (d["roll_seat_side"],) * 2 + (card,), board, 0)
+    seat = box("Roll stool seat", (0, 0, length + card / 2), (d["roll_seat_side"],) * 2 + (card,), board, 0)
     (sx0, sx1), (sy0, sy1), (_, seat_top) = mesh_bounds(seat)
     parts, edge_gaps = [seat], []
     for x, y in ((-a, a), (a, a), (a, -a), (-a, -a)):
-        leg = smooth_cylinder("Toilet-roll leg", (x, y, card + length / 2), radius, length, roll, sides=48)
+        leg = smooth_cylinder("Toilet-roll leg", (x, y, length / 2), radius, length, roll, sides=48)
         (rx0, rx1), (ry0, ry1), (bottom, _) = mesh_bounds(leg)
-        check_length("Roll foot on the floor card", bottom, card)
+        check_length("Roll foot on the table", bottom, 0)
         edge_gaps.append(min(rx0 - sx0, sx1 - rx1, ry0 - sy0, sy1 - ry1))
         parts.append(leg)
     check_length("Roll edge gap", min(edge_gaps), d["roll_edge_gap"])
     # The bump squares share the back left roll's plan position. Only their rim round the roll is measured here;
     # the tilted resting pose on the bump is checked in plan by _check_rocking.
     for layer in range(d["shim_layers"]):
-        square = box("Roll stool bump", (-a, a, card * (1.5 + layer)), (side, side, card), kraft, 0)
+        square = box("Roll stool bump", (-a, a, card * (0.5 + layer)), (side, side, card), kraft, 0)
         (bx0, bx1), (by0, by1), _ = mesh_bounds(square)
         check_length("Bump rim round the roll", min(-a - radius - bx0, bx1 - (-a + radius)), layout.square_rim)
         check_length("Bump rim round the roll", min(a - radius - by0, by1 - (a + radius)), layout.square_rim)
@@ -216,7 +218,7 @@ def _build_roll_stool(d: dict, layout: RollLayout, finishes: tuple) -> float:
     for part in parts:
         part.hide_render = True
         part.hide_set(True)
-    return seat_top - card
+    return seat_top
 
 
 def _roll_stools(d: dict, board: bpy.types.Material, kraft: bpy.types.Material) -> None:
@@ -246,14 +248,44 @@ def _roll_stools(d: dict, board: bpy.types.Material, kraft: bpy.types.Material) 
         )
 
 
+def _check_tilted(d: dict, finish: bpy.types.Material) -> None:
+    """Rest the four-legged stool on the bump, confirm two feet on the table and hide this trial pose.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        finish: Material for the hidden parts.
+
+    Raises:
+        ValueError: If a cube misses the table or the top of the bump.
+
+    Examples:
+        >>> _check_tilted(dimensions(), board)  # doctest: +SKIP
+    """
+    foot, offset, card = d["foot_side"], d["corner_offset"], d["card_thickness"]
+    rise = d["shim_layers"] * card
+    angle = asin(rise / (2 * offset))
+    rotation = Matrix.Rotation(angle, 3, "Y")
+    lift = Vector((0, 0, -(rotation @ Vector((offset + foot / 2, 0, 0))).z))
+    for x, y in ((-offset, offset), (offset, offset), (offset, -offset), (-offset, -offset)):
+        leg = box("Tilted cube leg", rotation @ Vector((x, y, foot / 2)) + lift, (foot,) * 3, finish, 0)
+        leg.rotation_euler = rotation.to_euler()
+        underside = min((leg.rotation_euler.to_matrix() @ Vector(v) + leg.location).z for v in leg.bound_box)
+        # The back left cube stands on the bump. The front left cube stays the same height above the table.
+        expected = rise if x < 0 else 0
+        if not isclose(underside, expected, abs_tol=0.00001):
+            raise ValueError(f"Cube at {x, y} has underside {underside:g} cm, expected {expected:g} cm")
+        leg.hide_render = True
+        leg.hide_set(True)
+
+
 def assemble() -> None:
-    """Check all floor layouts and show one resting pose on the raised floor."""
+    """Check all trial layouts and show the level stool with the loose bump beside it."""
     d = dimensions()
-    seat, floor, card = d["seat_side"], d["floor_side"], d["card_thickness"]
+    seat, card = d["seat_side"], d["card_thickness"]
     foot, offset, shim = d["foot_side"], d["corner_offset"], d["shim_side"]
     rise = d["shim_layers"] * card
-    if not 0 < foot < shim < 2 * offset or offset + foot / 2 >= seat / 2 or seat >= floor:
-        raise ValueError("The feet and bump need room within the seat and floor")
+    if not 0 < foot < shim < 2 * offset - foot / 2 or offset + foot / 2 >= seat / 2:
+        raise ValueError("The feet need room on the seat and the bump must clear the next foot")
     if not 0 < rise < foot:
         raise ValueError("The bump must remain below the stool seat")
 
@@ -269,46 +301,43 @@ def assemble() -> None:
     if isclose(normal.z, 0) or high_midpoint.z <= low_midpoint.z:
         raise ValueError("The tripod needs three non-collinear feet and the square needs a high diagonal")
     # At both marked press points, the line of force remains within the tripod.
-    for x, y in ((-0.7, -0.7), (0.7, 0.7)):
-        if not -offset < y < offset or abs(x) >= (y + offset) / 2:
-            raise ValueError("Press points must stay inside the tripod")
+    tripod = tuple((p.x, p.y) for p in (rear_left, rear_right, front_middle))
+    if not all(_inside_triangle(mark, tripod) for mark in PRESS_MARKS):
+        raise ValueError("Press points must stay inside the tripod")
+    # The seat rocks only when the marks lie on opposite sides of the raised diagonal, whichever corner is raised.
+    (x1, y1), (x2, y2) = PRESS_MARKS
+    if (x1 + y1) * (x2 + y2) >= 0 or (x1 - y1) * (x2 - y2) >= 0:
+        raise ValueError("The press points must lie on opposite sides of both diagonals")
     print(f"Flat: 4 level feet. Bump: {rise:g} cm; opposing midpoints differ by {high_midpoint.z:g} cm.")
     print(f"Tripod: all 3 feet define a plane; contact triangle area {abs(normal.z) / 2:g} cm².")
+    print(
+        f"Press marks {abs(y1 - seat / -2) * 10:g} mm from the edges, {abs(x1 + y1) / 2**0.5:.2f} cm from the diagonal."
+    )
+    print(f"Bump to the nearest foot on the table: {2 * offset - foot / 2 - shim / 2:g} cm.")
 
-    board = material("Blue cardboard seat", (0.035, 0.32, 0.52), (20, 20, 12), 0.009)
-    kraft = material("Corrugated kraft", (0.53, 0.33, 0.19), (17, 16, 11), 0.012)
-    wood = material("Gold painted cubes", (0.88, 0.47, 0.042), (13, 11, 6), 0.009)
-    ink = material("Press marks", (0.055, 0.13, 0.17), (8, 8, 8), 0.002)
+    board = material("Corrugated cardboard seat", (0.62, 0.36, 0.17), (20, 20, 12), 0.009)
+    pale = material("Pale corrugated cardboard", (0.86, 0.66, 0.40), (17, 16, 11), 0.012)
+    paint = material("Coral painted wood cubes", (0.80, 0.16, 0.11), (13, 11, 6), 0.006)
+    ink = material("Black ink press marks", (0.008, 0.012, 0.018), (8, 8, 8), 0)
+    tape = material("Masking tape paper", (0.90, 0.62, 0.16), (12, 12, 12), 0.002)
     desk = material("Matte blue-grey worktop", (0.30, 0.40, 0.46), (0.5, 15, 13), 0.004)
-    base = box("Cardboard floor", (0, 0, card / 2), (floor, floor, card), kraft, 0.012)
-    for layer in range(d["shim_layers"]):
-        z = card * (1.5 + layer)
-        box("Cardboard bump layer", (-offset, offset, z), (shim, shim, card), kraft, 0.012)
 
-    # In this resting pose, the two feet on the right touch the floor. The rear left sits on the bump.
-    angle = asin(rise / (2 * offset))
-    rotation = Matrix.Rotation(angle, 3, "Y")
-    lowest_corner = rotation @ Vector((offset + foot / 2, 0, 0))
-    translation = Vector((0, 0, max(v[2] for v in base.bound_box) + base.location.z - lowest_corner.z))
-
-    def place(name, center, size, finish):
-        """Apply the seat's common tilt to a block or card part."""
-        part = box(name, rotation @ Vector(center) + translation, size, finish, 0.008)
-        part.rotation_euler = rotation.to_euler()
-        return part
-
-    top = place("Stiff square seat", (0, 0, foot + card / 2), (seat, seat, card), board)
+    top = box("Stiff square seat", (0, 0, foot + card / 2), (seat, seat, card), board, 0.02)
     if not isclose(top.dimensions.y, seat, abs_tol=0.00001):
         raise ValueError("The seat does not match the specified width")
     for x, y in ((-offset, offset), (offset, offset), (offset, -offset), (-offset, -offset)):
-        leg = place("Equal cube leg", (x, y, foot / 2), (foot, foot, foot), wood)
-        underside = min((leg.rotation_euler.to_matrix() @ Vector(v) + leg.location).z for v in leg.bound_box)
-        expected = card + (rise if x < 0 else 0)
-        if not isclose(underside, expected, abs_tol=0.00001):
-            raise ValueError(f"Cube at {x, y} has underside {underside:g} cm, expected {expected:g} cm")
-    for mark in (-0.7, 0.7):
-        place("Dot to press", (mark, mark, foot + card + 0.015), (0.22, 0.22, 0.03), ink)
+        box("Equal cube leg", (x, y, foot / 2), (foot, foot, foot), paint, 0.05)
+        # Tape runs down the front and back of each cube and turns onto the underside of the seat.
+        for side in (-1, 1):
+            face = y + side * foot / 2
+            box("Tape on the cube", (x, face + side * 0.01, foot * 0.62), (0.7, 0.02, foot * 0.74), tape, 0)
+            box("Tape on the seat", (x, face + side * 0.4, foot - 0.01), (0.7, 0.8, 0.02), tape, 0)
+    for x, y in PRESS_MARKS:
+        smooth_cylinder("Dot to press", (x, y, foot + card + 0.005), 0.22, 0.02, ink, sides=32)
+    for layer in range(d["shim_layers"]):
+        box("Loose cardboard bump", (6.2, -7.2, card * (0.5 + layer)), (shim, shim, card), pale, 0.012)
     box("Indoor worktable", (0, 0, -1), (80, 80, 2), desk, 0)
     light((-12, -9, 17), (0, 0, 1), 4200, 13)
     light((10, 4, 12), (0, 0, 1), 1250, 11)
-    _roll_stools(d, board, kraft)
+    _check_tilted(d, board)
+    _roll_stools(d, board, pale)

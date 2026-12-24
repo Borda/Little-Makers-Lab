@@ -1,46 +1,67 @@
 title: Větrná korouhev
-question: 🔮 Odhadni – Kam ukáže šipka, když změníš směr větru?
+question: 🔮 Odhadni – Kam se natočí šipka, když na ni mávneš kartonem?
 materials:
-  - item: 🥤 Rovné brčko 20 cm
-  - item: 📄 Tenký karton, 🟨 páska
-  - item: 🔩 Špendlík 15 mm, 🟤 plastelína
+  - item: 🥤 Rovné brčko 20 cm, 🟨 páska
+  - item: 📦 Tenký karton
+    detail: A4
+    alternative: krabice od cereálií
+  - item: 📌 Špendlík 15 mm, 🟤 plastelína
+    detail: 150 g
 tools:
-  - item: ✏️ Tupá tužka s gumou
-  - item: ✂️ Nůžky, 📏 pravítko
-  - item: 📦 Karton 15 × 15 cm
-    detail: vějíř
+  - item: ✏️ Neořezaná tužka s gumou
+  - item: 🖊️ Fix, ✂️ nůžky
+  - item: 📏 Pravítko
+    detail: 30 cm
 steps:
-  - Přilep na konce brčka svislou špičku 3 × 3 cm a ocas 5 × 6 cm. Vyvaž brčko na prstu.
-  - 🧑 Dospělý v tom bodě přišpendlí brčko ke gumě. Zapíchni tužku do plastelíny.
-  - Natoč šipku od sebe. Sleduj ji v klidu. Jako vítr ukaž svůj tip a zleva z 25 cm třikrát mávni kartonem.
-  - Vrať šipku na start. Mávni stejně zprava. Po každé zkoušce zapiš směr špičky.
-rows: [Ovívání, Můj tip, Směr špičky]
-variants: [Žádné, Zleva, Zprava]
-reason: Vítr víc tlačí na široký ocas. Ocas se stočí po větru a špička ukáže, odkud fouká.
-help: Skryjte hrot v gumě. Hlavička nesmí svírat brčko. Uvolněný špendlík vyjměte.
+  - "Vystřihni díly a slep šipku. Podepři ji prstem. Kde zůstane vodorovně, udělej na brčko tečku."
+  - "🧑 Dospělý v tečce připíchne brčko ke gumě tužky. Postav tužku do plastelíny."
+  - "Nalep 25 cm od tužky značku 1 vlevo a 2 vpravo. Natoč trojúhelník od sebe. Do tabulky nakresli tipy."
+  - "Bez větru počítej ⏳ do 10 a šipku nakresli. Od značky 1 mávni 3× kartonem k tužce. Zastavenou šipku nakresli. Vrať trojúhelník a mávej od 2."
+rows: [Mávání, Můj tip, Kam ukázala]
+variants: [Bez větru, Od značky 1, Od značky 2]
+reason: "Vítr tlačí víc na široký ocas než na trojúhelník. Ocas uhne po větru, proto trojúhelník míří proti němu jako korouhev na střeše. Vyšel ti tip?"
+help: "Špendlík zapíchněte svisle, hrot schovejte v gumě. Pod hlavičkou nechte 1 mm. Uvolněný špendlík hned vyjměte."
 challenges:
-  - Ukaž tip prstem jako šipka.
-  - Který závan šipku otočil víc?
-  - Tipni směr z nového natočení. Mávni 3× zleva z 25 cm.
+  child: "Natoč trojúhelník od sebe. Počítej mávnutí od 1 do čtvrt kruhu. Vrať ho, zkus to od 2. O kolik se liší?"
+  teen: "Natoč trojúhelník od sebe. Vyber nové místo 25 cm od tužky, nakresli tip a třikrát mávni."
+easier: "Mladší pomocník zavolá „teď“, když se šipka po mávání zastaví."
+next: "Vítr stočil korouhev. Co stočí ohon komety?"
 how: 🛠️ Sestav korouhev
 why: 💡 Pochop směr větru
 test: 🧪 Porovnej směry
-improve: 🚀 Vylepši šipku
-gap: Vzdálenost vějíře
+improve: 🚀 Vylepši pokus
+gap: Vzdálenost kartonu
 construction:
   - [
-      "Vystřihni oba konce",
-      "Z tenkého kartonu vystřihni špičku ve tvaru trojúhelníku 3 × 3 cm a obdélníkový ocas 5 × 6 cm. Mezi ně polož rovné brčko dlouhé 20 cm.",
+      "Vystřihni díly",
+      "Z tenkého kartonu vystřihni trojúhelník 3 × 3 cm, ocas 5 × 6 cm a čtverec na mávání 15 × 15 cm. Brčko zkrať na 20 cm.",
     ]
   - [
-      "Spoj šipku",
-      "Přilož brčko podél středů obou dílů a přilep je páskou. Hrot míří ven a ocas je vysoký 6 cm. Když brčko zvedneš, oba díly mají stát svisle.",
+      "Slep šipku",
+      "Polož trojúhelník hrotem ven a ocas výškou 6 cm napříč. Polož brčko přes jejich středy. Jeho konce sahají k hrotu a k vnějšímu okraji ocasu. Přidrž brčko a oba díly k němu přilep.",
     ]
   - [
       "Najdi rovnováhu",
-      "Podepři brčko jedním prstem. Posouvej prst k těžšímu konci, až šipka zůstane vodorovná. Ukaž dospělému, kde přesně máš prst.",
+      "Polož brčko na natažený prst. Když jeden konec klesne, posuň prst kousek k němu. Až šipka zůstane vodorovně, druhou rukou udělej fixem na brčko tečku přímo nad prstem.",
+    ]
+  - [
+      "Připíchni šipku",
+      "🧑 Dospělý drží tužku gumou nahoru. Tečkou zapíchne špendlík shora přes brčko do gumy. Pod hlavičkou nechá 1 mm. Trojúhelník i ocas přitom stojí svisle.",
     ]
   - [
       "Postav korouhev",
-      "🧑 Sundej brčko z prstu. Dospělý ho v tom místě připíchne ke gumě tužky. Hrot schová a pod hlavičkou nechá vůli. Postav tužku do plastelíny. Otáčí se šipka?",
+      "Uválej z plastelíny koláč 8 cm široký a 2 cm vysoký. Drž tužku, ne šipku, a zatlač ji doprostřed skoro až na stůl. Lehce šťouchni do ocasu. Šipka se má volně otáčet. Když se špendlík viklá, přestaň a zavolej dospělého.",
+    ]
+  - [
+      "Připrav zkoušku",
+      "Vyber místo bez průvanu. Polož pravítko nulou k tužce. Ve 25 cm vlevo nalep značku 1 a vpravo značku 2. Čísla napiš fixem. Natoč trojúhelník od sebe. Do sloupce Můj tip nakresli tři šipky. Při mávání drž karton svisle, aby se šipky nedotkl.",
+    ]
+checks:
+  - [
+      "Šipka visí šikmo",
+      "🧑 Dospělý vyjme špendlík. Najdi rovnováhu znovu, udělej novou tečku a nech šipku připíchnout.",
+    ]
+  - [
+      "Šipka se ani po šťouchnutí neotočí",
+      "Hlavička svírá brčko. 🧑 Dospělý špendlík povytáhne, až je pod hlavičkou 1 mm.",
     ]

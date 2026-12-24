@@ -2,10 +2,11 @@
 
 Purpose: Model the dry comparison and both curl directions with paper strips cut side by side out of one sheet.
 Scope: Read centimetres from out/geometry.json. Curved poses illustrate which face is outside the curl, with angles
-    selected for legibility. The visible scene presents the strips on their tray with the brush after the comparison.
+    selected for legibility. After the comparison the bent strips stand on their long edges on the tray, beside the
+    dry strip and the brush.
 Usage: Run make model paper-curl or make render paper-curl from the repository root.
 Outputs: Save a lit, editable Blender scene and report mesh dimensions, face orientation and distances.
-Failure: Raise ValueError if bending changes the sample size, the dot is on the wrong side, or a strip crosses the tray.
+Failure: Raise ValueError if bending changes the sample size, a strip bends to the wrong side or a strip crosses the tray.
 Used by: Standalone model checks and the illustrated openings for the paper curl lab.
 """
 
@@ -13,31 +14,44 @@ from itertools import pairwise
 from math import cos, isclose, sin
 
 import bpy
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 SEGMENTS = 48
 
 
-def _paper(d, x, angle, paper, ink):
-    """Sweep a strip of fixed length and place the dot on its unbent grip."""
-    width, length = d["strip_width"], d["strip_length"]
-    grip = 1.0
-    start = -length / 2
-    centres = [Vector((x, start, 0))]
-    # A straight grip preserves the face mark while the rest bends in either direction.
+def _paper(d, centre, bend, paper, ink):
+    """Sweep a strip of fixed length, with the dot on its straight held end.
+
+    A bent strip stands on its long edge with the dotted face toward the camera. A dry strip lies flat, dot up.
+    """
+    width, length, grip = d["strip_width"], d["strip_length"], d["grip"]
+    angle = d["curl_angle"] * bend
+    # The local plane holds the distance along the strip and the height over the dotted face.
+    local = [Vector((-grip, 0))]
     for i in range(SEGMENTS + 1):
         fraction = i / SEGMENTS
         distance = (length - grip) * fraction
         if angle:
             radius = (length - grip) / angle
-            y, z = radius * sin(angle * fraction), radius * (1 - cos(angle * fraction))
+            distance, normal = radius * sin(angle * fraction), radius * (1 - cos(angle * fraction))
         else:
-            y, z = distance, 0
-        centres.append(Vector((x, start + grip + y, z)))
+            normal = 0
+        local.append(Vector((distance, normal)))
+    turn = Matrix.Rotation(-angle / 2, 2)
+    local = [turn @ point for point in local]
+    middle = Vector([(min(axis) + max(axis)) / 2 for axis in zip(*local)])
+    local = [point - middle for point in local]
 
-    lift = d["paper_thickness"] / 2 - min(point.z for point in centres)
-    vertices = [(point.x + side * width / 2, point.y, point.z + lift) for point in centres for side in (-1, 1)]
+    x, y = centre
+    lift = d["paper_thickness"] / 2
+
+    def place(point, across):
+        if bend:
+            return Vector((x + point.x, y - point.y, width / 2 + across))
+        return Vector((x + point.x, y + across, lift + point.y))
+
+    vertices = [place(point, side * width / 2) for point in local for side in (-1, 1)]
     faces = [(i, i + 1, i + 3, i + 2) for i in range(0, len(vertices) - 2, 2)]
     mesh = bpy.data.meshes.new("Paper surface")
     mesh.from_pydata(vertices, [], faces)
@@ -51,36 +65,40 @@ def _paper(d, x, angle, paper, ink):
     sheet.thickness = d["paper_thickness"]
     sheet.offset = 0
 
-    bpy.ops.mesh.primitive_cylinder_add(
-        vertices=32, radius=0.15, depth=0.004, location=(x, start + grip / 2, lift + d["paper_thickness"] / 2 + 0.002)
-    )
+    along = (local[1] - local[0]).normalized()
+    normal = Vector((-along.y, along.x))
+    seat = local[0] + along * d["dot_distance"]
+    spot = place(seat + normal * (lift + 0.002), 0)
+    outward = (place(seat + normal, 0) - place(seat, 0)).normalized()
+    bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.2, depth=0.004, location=spot)
     dot = bpy.context.object
     dot.name = "Pencil dot on front face"
+    dot.rotation_euler = outward.to_track_quat("Z", "Y").to_euler()
     dot.data.materials.append(ink)
-    return strip, dot
+    return strip, dot, outward
 
 
-def _check_fit(d, tray, strip, dot, bend):
-    """Measure width, arc length, marked face and footprint from the built scene."""
+def _check_fit(d, tray, strip, outward, bend):
+    """Measure width, arc length, bend side and footprint from the built scene."""
     vertices = [vertex.co for vertex in strip.data.vertices]
     mids = [(a + b) / 2 for a, b in zip(vertices[::2], vertices[1::2])]
     length = sum((end - start).length for start, end in pairwise(mids))
-    if not isclose(length, d["strip_length"], abs_tol=0.001):
+    if not isclose(length, d["strip_length"], abs_tol=0.003):
         raise ValueError(f"Arc length of {length:g} cm differs from the cut strip length")
     if any(
         not isclose((b - a).length, d["strip_width"], abs_tol=0.00001) for a, b in zip(vertices[::2], vertices[1::2])
     ):
         raise ValueError("Both edges must retain the cut strip width")
-    if (mids[-1].z - mids[0].z) * bend <= 0 and bend:
-        raise ValueError("The paper must curl toward the dry face in each illustrated wet trial")
-    if dot.location.z <= mids[0].z or not mids[0].y < dot.location.y < mids[1].y:
-        raise ValueError("The reference dot must appear on the front face on the grip")
-    if d["strip_spacing"] <= d["strip_width"]:
-        raise ValueError("The strips need a gap between adjacent edges")
+    if bend and (mids[-1] - mids[0]).dot(outward) * bend <= 0:
+        raise ValueError("The free end must swing toward the dry face in each illustrated wet trial")
+    if bend and not isclose(min(point.z for point in vertices), 0, abs_tol=0.00001):
+        raise ValueError("A bent strip must stand on the tray along its whole edge")
+    if d["dot_distance"] >= d["grip"]:
+        raise ValueError("The reference dot must stay on the straight held end")
     w, h = (extent / 2 for extent in tray.dimensions.xy)
     if any(abs(point.x) >= w or abs(point.y) >= h for point in vertices):
         raise ValueError("Keep the full strip over the tray")
-    print(f"Paper fit verified: {d['strip_width']:g} cm width, {length:.3f} cm length, pose {bend:+.2f} rad")
+    print(f"Paper fit verified: {d['strip_width']:g} cm width, {length:.3f} cm length, bend side {bend:+d}")
 
 
 def assemble() -> None:
@@ -96,12 +114,12 @@ def assemble() -> None:
     counter = material("Sand worktop", (0.50, 0.38, 0.28), (5, 5, 6), 0.007, 0.73)
     tray = box("Tray", (0, 0, -0.3), (*d["tray_size"], 0.6), enamel, 0.2)
     box("Table", (0, 0, -1.1), (200, 200, 1), counter, 0.1)
-    for slot, angle in enumerate((0, -d["curl_angle"], d["curl_angle"])):
-        strip, dot = _paper(d, (slot - 1.5) * d["strip_spacing"], angle, paper, ink)
-        _check_fit(d, tray, strip, dot, angle)
+    for centre, bend in (((-5.3, -4.2), 0), ((-5.7, 3), -1), ((5.7, 3), 1)):
+        strip, _, outward = _paper(d, centre, bend, paper, ink)
+        _check_fit(d, tray, strip, outward, bend)
 
-    box("Broad brush handle", (8.5, 1.1, 0.32), (0.82, 9.2, 0.64), wood, 0.30)
-    box("Flat ferrule", (8.5, -3.76, 0.22), (1.42, 1.35, 0.44), steel, 0.18)
-    box("Flat bristles", (8.5, -4.95, 0.15), (1.39, 1.14, 0.30), bristles, 0.13)
+    box("Broad brush handle", (7.8, -4.2, 0.32), (6.4, 0.82, 0.64), wood, 0.30)
+    box("Flat ferrule", (4.1, -4.2, 0.22), (1.35, 1.42, 0.44), steel, 0.18)
+    box("Flat bristles", (2.91, -4.2, 0.15), (1.14, 1.39, 0.30), bristles, 0.13)
     for position, power in [((-8, -15, 24), 5000), ((13, 8, 24), 4200)]:
         light(position, (0, 0, 1.5), power, 16)

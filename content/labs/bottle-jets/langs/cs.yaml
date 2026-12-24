@@ -1,50 +1,63 @@
 title: Láhev se třemi dírkami
 question: 🔮 Odhadni – Který ze tří proudů dostříkne nejdál?
 materials:
-  - item: 🍼 1 prázdná PET lahev 1,5 l s víčkem
-    detail: rovné boky
-  - item: 💧 1,5 l vody v konvici
-  - item: 🟨 3 pruhy balicí pásky
-    detail: 20 × 5 cm
+  - item: 🍼 Rovná PET láhev 1,5 l s víčkem
+  - item: 💧 2,5 l vody v kbelíku
+  - item: 🟨 3 kusy balicí pásky
+    detail: 20 × 5 cm, na 3 pokusy
 tools:
   - item: 🪑 Plastová stolička
     detail: výška 30 cm
-    alternative: kbelík dnem vzhůru
-  - item: 📏 Svinovací metr a 🖊️ lihový fix
-  - item: 🧢 3 víčka a 🧑 hřebík 2 mm pro dospělého
+  - item: 📏 Svinovací metr, 🖊️ lihový fix a ✂️ nůžky
+  - item: 🥛 Kelímek, 🔽 trychtýř, 🧢 3 víčka, 🧑 šídlo
 steps:
-  - 🖊️ Nakresli na lahev tečky 5, 10 a 15 cm ode dna, každou o 1 cm vpravo. Ve 20 cm udělej čáru.
-  - 🧑 Dospělý tečky propíchne. 🟨 Přelep všechny dírky jednou páskou.
-  - Venku postav lahev na 🪑 stoličku, dírkami ven. 📏 Metr polož od stoličky. 🧑 Dospělý nalije vodu po čáru.
-  - 🧑 Dospělý drží hrdlo. Strhni pásku. 🧢 Víčka dej na konce mokrých stop. Odečti cm.
-
+  - 🖊️ Nakresli na láhev tečky 5, 10 a 15 cm ode dna, každou o 1 cm víc vpravo. Vlevo ve 20 cm udělej čárku.
+  - 🧑 Dospělý tečky propíchne. 🟨 Přelep je jednou páskou.
+  - Venku dej láhev bez víčka na kraj stoličky, dírkami ven. 📏 Metr veď od stoličky. Nalij vodu po čárku. Zapiš tipy.
+  - Stůj z boku, drž hrdlo a strhni pásku dolů. ⏳ Počítej do 30. 🧢 Na konec každé mokré stopy dej víčko. Odečti cm.
 rows: [Dírka, Můj tip, Dopad (cm)]
 variants: [Horní, Prostřední, Dolní]
-reason: Voda nad dírkou tlačí. Nad dolní je vody nejvíc, tak proud stříká nejrychleji. Dolet ale zvětšuje i delší pád z vyšší dírky. Vyšel ti tip? Proto je hráz dole nejtlustší.
-help: Dírky propíchněte vy, s víčkem. Buďte u pokusu. Při strhávání držte hrdlo. Mokrá dlažba klouže. Víčka mimo děti do tří let.
+reason: Voda nad dírkou tlačí. Nad dolní je jí nejvíc, a tak z ní proud stříká nejrychleji a tady i nejdál. Vyšel ti tip? Porovnej kohoutek u plného a skoro prázdného sudu.
+help: Píchejte šídlem od těla. Buďte u pokusu. Mokrá dlažba klouže. Víčka nepatří dětem do tří let.
 challenges:
-  - Ze sucha ohlas první ztrátu proudu.
-  - O kolik cm vedla nejdelší stopa?
-  - Tipni vítěze ze země. Zalep díry a doplň po čáru.
-how: 🛠️ Připrav lahev
+  child: O kolik cm dál dopadl nejdelší proud než nejkratší?
+  teen: Zalep dírky znovu a postav láhev na zem. Který proud vyhraje teď?
+easier: Mladší pomocník hlídá proudy a ohlásí, který zmizí první.
+next: Umí dírka v nádobě měřit čas? Postav z vody hodiny.
+how: 🛠️ Připrav láhev
 why: 💡 Pochop tlak vody
-test: 🧪 Vyber dostřel
+test: 🧪 Změř dostřik
 improve: 🚀 Vylepši pokus
-gap: Hloubka pod čárou
+gap: Dírky ode dna
 construction:
   - [
-      "Nakresli tečky",
-      "Postav lahev vedle metru. 🖊️ Nakresli tečku 5 cm ode dna. Další tečky dej na 10 a 15 cm, vždy o 1 cm vpravo. Ve 20 cm nakresli kolem lahve čáru.",
+      "Nakresli tři tečky",
+      "📏 Postav metr vedle láhve, nulou na stůl. 🖊️ Nakresli tečku 5 cm ode dna. Další dej do 10 cm, o 1 cm víc vpravo. Třetí dej do 15 cm, zase o 1 cm víc vpravo.",
+    ]
+  - [
+      "Označ výšku vody",
+      "Nakresli krátkou čárku ve výšce 20 cm. Dej ji vlevo od teček, až k boku láhve. Páska ji pak nezakryje.",
     ]
   - [
       "🧑 Dospělý propíchne dírky",
-      "🧑 Dospělý zašroubuje víčko, aby lahev byla pevná. Pak hřebíkem propíchne všechny tři tečky. Jsou dírky stejně malé?",
+      "Zašroubuj víčko, ať je láhev pevná. 🧑 Dospělý propíchne šídlem všechny tři tečky. Každá dírka má asi 2 mm. Vidíš skrz všechny tři?",
     ]
   - [
       "Přelep dírky",
-      "🟨 Nalep pásku svisle přes všechny tři dírky a přitlač ji prstem. Horní konec přehni, ať ho snadno chytíš. Odšroubuj víčko.",
+      "✂️ Ustřihni 20 cm pásky. Horní 2 cm přehni lepem na lep. Tenhle konec nelepí a dobře se chytá. Nalep pásku svisle přes všechny tři dírky. Přitlač ji i po krajích.",
     ]
   - [
       "Postav a naplň",
-      "Venku postav stoličku na suchou dlažbu. Lahev dej k přední hraně, dírkami ven. 📏 Metr polož na zem, nulou ke stoličce. 🧑 Dospělý nalije vodu po čáru. Nic neteče?",
+      "Venku postav stoličku na suchou dlažbu. Láhev dej k jejímu kraji, dírkami ven. 📏 Metr polož na zem, nulou ke stoličce. Odšroubuj víčko. Drž 🔽 trychtýř a nalévej vodu kelímkem až po čárku.",
     ]
+  - [
+      "Strhni pásku",
+      "Stoupni si z boku, ať tě voda netrefí. Jednou rukou drž láhev za hrdlo. Nemačkej ji. Druhou rukou strhni pásku dolů jedním tahem. ⏳ Počítej do 30. Proudy se zatím zkrátí.",
+    ]
+  - [
+      "Najdi konec stopy",
+      "Choď pomalu, mokrá dlažba klouže. 🧢 Na nejvzdálenější konec každé mokré stopy polož víčko. Od víčka jdi prstem rovně k metru. Kolik cm tam čteš? Zapiš to.",
+    ]
+checks:
+  - ["Voda teče zpod pásky", "Vylij vodu a osuš láhev. Nalep nový kus pásky a přitlač kraje."]
+  - ["Voda jen stéká po láhvi", "🧑 Dospělý dírku znovu protáhne šídlem. Pak dej novou pásku."]

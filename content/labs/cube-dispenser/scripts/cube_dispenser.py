@@ -17,6 +17,19 @@ from geometry import box_bounds
 from studio import box, dimensions, light, material
 
 
+def mark_details(d: dict, tape: bpy.types.Material) -> None:
+    """Show the glued flap of the chute and the start line on the box."""
+    flap = material("Flap highlight", (0.98, 0.62, 0.10), (12, 12, 12), 0.012)
+    ink = material("Marker line", (0.02, 0.04, 0.07), (10, 10, 10), 0.002)
+    _, width, deck = d["base"]
+    middle = deck + d["chute_height"] / 2
+    face = -(d["chute_inside"] / 2 + d["wall"])
+    box("Glued flap", (-d["flap"] / 2, face - 0.04, middle), (d["flap"], 0.08, d["chute_height"]), flap, 0.01)
+    box("Tape along flap", (-d["flap"], face - 0.1, middle), (1.4, 0.03, d["chute_height"] - 0.8), tape, 0.01)
+    start = -d["chute_inside"] - 3 * d["block"]
+    box("Start mark", (start, 1.7 - width / 2, deck + 0.01), (0.2, 2.2, 0.02), ink, 0.005)
+
+
 def assemble() -> None:
     """Check that the pusher passes the hopper while the taller stop contacts it."""
     d = dimensions()
@@ -32,6 +45,7 @@ def assemble() -> None:
     tape = material("Paper tape", (0.89, 0.76, 0.39), (16, 16, 16), 0.008)
     surface = material("Blue laminate", (0.32, 0.50, 0.63), (17, 17, 17), 0.007)
 
+    mark_details(d, tape)
     base = box("Cardboard platform", (-length / 2, 0, deck / 2), (length, width, deck), kraft, 0.05)
     walls = []
     for side in (-1, 1):
@@ -78,17 +92,25 @@ def assemble() -> None:
             red,
             0.014,
         )
+        foot = box(
+            "Taped foot of stop",
+            (stop_x - travel - (wall + d["stop_foot"]) / 2, 0, deck + size + wall / 2),
+            (d["stop_foot"], size, wall),
+            red,
+            0.014,
+        )
         bpy.context.view_layer.update()
-        (start, contact), _, (_, top) = box_bounds(stop)
+        (_, contact), _, (_, top) = box_bounds(stop)
         distance = box_bounds(shutters[0])[0][0] - contact
         pusher_front = box_bounds(pusher[0])[0][1]
-        if start < box_bounds(pusher[-1])[0][0] or contact > pusher_front or top <= roof:
+        if box_bounds(foot)[0][0] < box_bounds(pusher[-1])[0][0] or contact > pusher_front or top <= roof:
             raise ValueError("The stop must sit on the pusher and meet the opening rim")
         if not isclose(distance, travel, abs_tol=0.00001):
             raise ValueError("The stop does not limit travel to the intended distance")
         print(f"Stop travel {distance:.1f} cm; lowest block back edge after stroke: {-size + distance:.1f} cm from lip")
         if travel != d["travel"][-1]:
-            bpy.data.objects.remove(stop, do_unlink=True)
+            for part in (stop, foot):
+                bpy.data.objects.remove(part, do_unlink=True)
     print(f"Opening clearance: {throat - size:.1f} cm across, {roof - deck - size:.1f} cm high")
 
     box("Tray floor", (4.1, 0, 0.2), (8.2, 10, 0.4), mint, 0.09)

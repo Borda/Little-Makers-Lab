@@ -1,17 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="101" viewBox="0 0 360 101">
-  <title>Inlets one and two centimetres above the source floor</title>
-  <g stroke="#235269" stroke-width="2.6" stroke-linejoin="round">
-    <path d="M8 21h155v72H8Zm189 0h155v72H197Z" fill="#e5f7f8"/>
-    <path d="M8 38h155v55H8Zm189 0h155v55H197Z" fill="#9dddee"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 101" stroke-linecap="round" stroke-linejoin="round">
+  <title>Upper end held at the one and the two centimetre mark</title>
+  <rect x="6" y="19" width="166" height="77" rx="0" fill="#EAF6FA"/>
+  <rect x="6" y="54" width="166" height="42" rx="0" fill="#A6DDF0"/>
+  <path d="M58 82V34Q58 11 86 11H156" fill="none" stroke="#1F4E86" stroke-width="13" stroke-linecap="butt"/>
+  <path d="M58 82V34Q58 11 86 11H156" fill="none" stroke="#6FC3E4" stroke-width="9.6" stroke-linecap="butt"/>
+  <path d="M8 54H170" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M6 19V96H172V19" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M14 82h30" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <path d="M14 68h30" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <path d="M14 54h30" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M78 96L78 82M72 96L84 96M72 82L84 82" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="88" y="85" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">1 cm</text>
   </g>
-  <path d="M51 71V26C51 6 80 7 110 7h30m101 45V26c0-20 29-19 59-19h30" fill="none" stroke="#234b63" stroke-width="9"/>
-  <path d="M51 71V26C51 6 80 7 110 7h30m101 45V26c0-20 29-19 59-19h30" fill="none" stroke="#7ad0e9" stroke-width="5"/>
-  <g fill="none" stroke="#1b5b79" stroke-width="2.5">
-    <path d="M53 72h25m-13 0v21m176-40h28m-15 0v40"/>
-    <path d="m61 76 4-4 4 4m-8 13 4 4 4-4m181-32 4-4 4 4m-8 32 4 4 4-4"/>
+  <path d="M65 82h8" fill="none" stroke="#1C62A4" stroke-width="2"/>
+  <rect x="188" y="19" width="166" height="77" rx="0" fill="#EAF6FA"/>
+  <rect x="188" y="54" width="166" height="42" rx="0" fill="#A6DDF0"/>
+  <path d="M240 68V34Q240 11 268 11H338" fill="none" stroke="#1F4E86" stroke-width="13" stroke-linecap="butt"/>
+  <path d="M240 68V34Q240 11 268 11H338" fill="none" stroke="#6FC3E4" stroke-width="9.6" stroke-linecap="butt"/>
+  <path d="M190 54H352" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+  <path d="M188 19V96H354V19" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M196 82h30" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <path d="M196 68h30" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <path d="M196 54h30" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M260 96L260 68M254 96L266 96M254 68L266 68" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="270" y="85" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">2 cm</text>
   </g>
-  <g fill="#183c53">
-    <text x="113" y="84" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle">1 cm</text>
-    <text x="302" y="81" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle">2 cm</text>
-  </g>
+  <path d="M247 68h8" fill="none" stroke="#1C62A4" stroke-width="2"/>
 </svg>

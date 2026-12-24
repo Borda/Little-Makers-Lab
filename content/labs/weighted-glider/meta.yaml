@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: weighted-glider
 views:
-  preview: { position: [-39, -51, 42], target: [0, 0, 2], scale: 35, size: [1440, 880] }
-  lab: { position: [-26, -57, 28], target: [0, 0, 2], scale: 36, size: [1440, 592] }
-minutes: 20
+  preview: { position: [-36, -46, 36], target: [0.5, 0, 1.2], scale: 32, size: [1440, 880] }
+  lab: { position: [-36, -46, 32], target: [0.5, 0, 1.2], scale: 36, size: [1440, 592] }
+minutes: 25
 age: 7–12
+next: short-kite
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 cm
 comparison: drawings/positions.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,15 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 55 400 160" stroke-linecap="round" stroke-linejoin="round">
-  <title>Enclosed hand torch on a folded towel facing an unlit white target</title>
-  <rect x="9" y="58" width="382" height="153" rx="14" fill="#e1edee" data-map="hide"/>
-  <rect x="16" y="187" width="371" height="17" rx="5" fill="#c89d6e" stroke="#153449" stroke-width="2.5"/>
-  <rect x="77" y="157" width="88" height="30" rx="5" fill="#bad9cb" stroke="#153449" stroke-width="2.5"/>
-  <path d="M80 167h82m-82 10h82" fill="none" stroke="#70aa8c" stroke-width="4"/>
-  <rect x="65" y="124" width="101" height="34" rx="5" fill="#e36a56" stroke="#153449" stroke-width="2.5"/>
-  <rect x="153" y="125" width="22" height="31" rx="5" fill="#42646d" stroke="#153449" stroke-width="2.5"/>
-  <rect x="169" y="132" width="9" height="16" rx="5" fill="#daebf2" stroke="#153449" stroke-width="2.5"/>
-  <path d="M65 141H51v-32H33" fill="none" stroke="#153449" stroke-width="7"/>
-  <path d="M33 109h14" fill="none" stroke="#8ba0a7" stroke-width="9"/>
-  <path d="M321 76l50 18v91l-50-17Z" fill="#aed1df" stroke="#153449" stroke-width="2.5"/>
-  <path d="M326 95l36 12v58l-36-12Z" fill="#fffdf3" stroke="#153449" stroke-width="2.5"/>
-  <path d="M327 94l9 3v10l-9-3Zm27 9 8 3v10l-8-3Z" fill="#f3c45f" stroke="#153449" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Enclosed hand torch on a folded towel facing an unlit paper target</title>
+  <rect width="720" height="300" rx="20" fill="#E1EDEE" data-map="hide"/>
+  <g transform="translate(12 -66) scale(1.74)">
+    <path d="M362 48L396 62V192L362 178Z" fill="#C3DAE6" stroke="#1F4E86" stroke-width="1.8"/>
+    <path d="M4 178H362L396 192H4Z" fill="#E2BC8C" stroke="#8F4A26" stroke-width="1.8"/>
+    <rect x="4" y="192" width="392" height="12" rx="0" fill="#C89D6E" stroke="#8F4A26" stroke-width="1.8"/>
+    <path d="M366 77L390 87V167L366 157Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M366 71L373 74V86L366 83Z" fill="#F3C45F" stroke="#8A5A12" stroke-width="1.2"/>
+    <path d="M383 78L390 81V93L383 90Z" fill="#F3C45F" stroke="#8A5A12" stroke-width="1.2"/>
+    <rect x="44" y="138" width="80" height="16" rx="6" fill="#8CC5A6" stroke="#1F6B45" stroke-width="1.6"/>
+    <rect x="44" y="154" width="80" height="16" rx="6" fill="#72AF8E" stroke="#1F6B45" stroke-width="1.6"/>
+    <rect x="44" y="170" width="80" height="16" rx="6" fill="#8CC5A6" stroke="#1F6B45" stroke-width="1.6"/>
+    <rect x="38" y="185" width="14" height="5" rx="1" fill="#F3C45F" stroke="#8A5A12" stroke-width="1.2"/>
+    <rect x="116" y="185" width="14" height="5" rx="1" fill="#F3C45F" stroke="#8A5A12" stroke-width="1.2"/>
+    <rect x="28" y="118" width="9" height="8" rx="0" fill="#42646D" stroke="#153449" stroke-width="1.6"/>
+    <rect x="25" y="95" width="7" height="32" rx="3" fill="#42646D" stroke="#153449" stroke-width="1.6"/>
+    <rect x="12" y="93" width="14" height="10" rx="4" fill="#8BA0A7" stroke="#153449" stroke-width="1.6"/>
+    <rect x="36" y="106" width="92" height="32" rx="5" fill="#E36A56" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M40 132H124" fill="none" stroke="#C9523F" stroke-width="5"/>
+    <rect x="127" y="108" width="6" height="28" rx="2" fill="#42646D" stroke="#153449" stroke-width="1.6"/>
+    <rect x="133" y="111" width="4" height="22" rx="2" fill="#DAEBF2" stroke="#4A6273" stroke-width="1.4"/>
+  </g>
 </svg>

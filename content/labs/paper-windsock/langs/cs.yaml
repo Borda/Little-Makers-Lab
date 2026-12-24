@@ -1,46 +1,66 @@
 title: Větrný rukáv
-question: 🔮 Odhadni – Kam se zhoupne ocas, když mávneš vějířem zleva?
+question: 🔮 Odhadni – Kam se zhoupne rukáv, když mávneš vějířem zleva?
 materials:
-  - item: 📄 1 list papíru A5 a 🧶 provázek 16 cm
-  - item: 🟨 2 proužky pásky
-    detail: každý 22 × 2 cm
+  - item: 📄 1 list papíru A5
+    alternative: půlka A4
+  - item: 🧶 Provázek 16 cm
+  - item: 🟨 Lepicí páska
+    detail: široká asi 2 cm
 tools:
-  - item: 📦 Karton jako vějíř
+  - item: 📦 Karton na vějíř
     detail: 15 × 15 cm
     alternative: čtvrtka
-  - item: 📏 Pravítko 30 cm a ✏️ tužka
+  - item: ✏️ Tužka s gumou
+    detail: aspoň 16 cm
+  - item: ✂️ Nůžky, 📏 pravítko 30 cm
 steps:
-  - Sviň papír do trubky. Kratší strany přilož k sobě. 🟨 Dolní okraj obtoč páskou.
-  - Přilož oba konce provázku zvenku proti sobě. Každý sahá 2 cm pod horní okraj. 🟨 Obtoč ho páskou a přitiskni ji přes provázek.
-  - 🧑 Doma u stolu bez průvanu popros dospělého, ať drží střed provázku. Tipni si směr. Sleduj ocas (dolní okraj) nejdřív bez mávnutí.
-  - ⏳ Vždy počkej, až se ocas zastaví. Namiř karton na ocas zleva ze 20 cm a krátce mávni. Zopakuj stejně zprava. Zapiš první pohyb – vlevo, vpravo, nebo žádný.
-rows: [Mávnutí, Můj tip, Pohyb]
+  - 🟨 Oblep dolní okraj papíru, ať páska vpravo 1 cm přečnívá. Nahoře tak přilep i konce provázku.
+  - Otoč papír páskou dolů. Sviň ho do trubky a slep ji konci pásky.
+  - 🟨 Přilep tužku ke stolu, guma kouká ven. Zavěs rukáv. Na obou stranách označ 20 cm. Sleduj ocas (dolní okraj) bez mávnutí.
+  - Vyber stranu a tipni si. Mávni vějířem od značky k ocasu a zastav v půli cesty. Zapiš první pohyb – vlevo, vpravo, žádný. ⏳ Až ocas stojí, zkus druhou stranu.
+rows: [Mávnutí, Můj tip, První pohyb]
 variants: [Žádné, Zleva, Zprava]
-reason: Vzduch od vějíře tlačí na papír, a tak pohne ocasem. Rukáv na letišti se za větrem otáčí.
-help: Držte ruku v klidu nad stolem. Při dotyku kartonu s rukávem zastavte. Provázek nepatří do rukou batolat.
+reason: Vyšel ti tip? Vějíř tlačí vzduch do papíru, a tak se ocas hne od vějíře. Stejně vítr tlačí do vlajky. Najdi ji venku. Odkud dnes fouká?
+help: Zavřete okna. Tužka trčí ze stolu, proto ji po pokusu sundejte. Provázek ukliďte z dosahu batolat.
 challenges:
-  - Ohlas první zhoupnutí ocasu.
-  - Kolikrát se ze tří pokusů zhoupne doleva?
-  - Tipni pohyb z 30 cm. Nech ustát a stejně mávni ze stejné strany.
+  child: Mávni stejně z 20 cm a pak z 30 cm. Kdy se ocas zhoupne dál?
+  teen: Dej vějíř těsně k ocasu a rychle ho odtáhni. Kam se ocas hne teď?
+easier: Menší pomocník drží prst nad stolem a ukáže první pohyb ocasu.
+next: Směr větru už poznáš. Kde ale fouká silněji?
 how: 🛠️ Postav rukáv
 why: 💡 Pochop směr větru
-test: 🧪 Dej znamení letadlu
+test: 🧪 Dej znamení pilotovi
 improve: 🚀 Vylepši pokus
-gap: Vzdálenost před mávnutím
+gap: Od tužky k vějíři
 construction:
   - [
-      "Sviň list A5",
-      "Polož papír delší stranou k sobě. Zvedni oba krátké okraje a stoč je k sobě. Podrž je těsně vedle sebe bez překrytí. Oba otvory zůstanou volné.",
+      "Ustřihni karton a provázek",
+      "Narýsuj na karton čtverec 15 × 15 cm a vystřihni ho. To je vějíř. Odměř a ustřihni 16 cm provázku.",
     ]
   - [
       "Oblep dolní okraj",
-      "Přidrž spoj. Prvním proužkem pásky 22 × 2 cm obtoč trubku zvenku těsně u dolního okraje. Přes sebe polož jen konce pásky. Tady bude ocas.",
+      "Polož papír delší stranou k sobě. Ustřihni 22 cm pásky. Přilep ji podél dolního okraje. Začni přesně vlevo. Vpravo má přečnívat 1 cm. Tady bude ocas.",
     ]
   - [
-      "Přilož provázek",
-      "Najdi střed provázku dlouhého 16 cm. Konce spusť zvenku proti sobě, oba 2 cm pod horní okraj. Obtoč je druhým proužkem pásky a dobře přitiskni.",
+      "Přilep provázek",
+      "Polož oba konce provázku 2 cm přes horní okraj. Každý leží 5 cm od kraje papíru. Smyčka zůstane nad papírem. Přelep konce dalšími 22 cm pásky. Vpravo zase přečnívá 1 cm.",
     ]
   - [
-      "Zkontroluj závěs",
-      "🧑 Dospělý drží střed provázku v klidu nad stolem bez průvanu. Visí ocas volně? Namiř širokou plochu vějíře na ocas ze vzdálenosti 20 cm. Při dotyku s rukávem zastav.",
+      "Otoč papír",
+      "Opatrně odlep konce pásky od stolu. Otoč papír jako stránku v knize. Smyčka zůstane nahoře. Konce pásky teď míří vlevo a lepí směrem k tobě.",
     ]
+  - [
+      "Sviň trubku",
+      "Zvedni levý a pravý okraj a přibližuj je k sobě. Až se dotknou, přelep spoj nahoře i dole volnými konci pásky. Provázek je zvenku. Vidíš trubkou skrz?",
+    ]
+  - [
+      "Zavěs rukáv",
+      "Polož tužku přes okraj stolu. Půlka s gumou kouká ven, hrot leží na stole. Přilep ji dvěma kousky pásky. Navlékni smyčku přes gumu a posuň ji kousek za ni. Rukáv se nemá dotýkat stolu.",
+    ]
+  - [
+      "Připrav mávnutí",
+      "Páskou označ na stole 20 cm od tužky vlevo i vpravo. Drž vějíř pod značkou ve výšce ocasu, širokou stranou k němu. Mávni jednou a zastav v půli cesty. Rukávu se nedotkni.",
+    ]
+checks:
+  - ["Rukáv visí šikmo", "Posouvej provázek po tužce, až jsou obě strany smyčky stejně dlouhé."]
+  - ["Vějíř narazil do rukávu", "Tenhle pokus neplatí. Počkej, až se ocas zastaví. Mávni znovu a zastav dřív."]

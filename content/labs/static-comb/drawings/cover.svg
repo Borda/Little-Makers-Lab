@@ -1,43 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="250" viewBox="0 0 560 250">
-  <defs>
-    <g id="tooth">
-      <rect x="-4" y="46" width="8" height="100" rx="4" fill="#F97D31" stroke="#813E2D" stroke-width="2"/>
-      <path d="M-1 60v74" stroke="#FFB76D" stroke-width="2" stroke-linecap="round"/>
-    </g>
-    <g id="five">
-      <use xlink:href="#tooth"/>
-      <use xlink:href="#tooth" x="13"/>
-      <use xlink:href="#tooth" x="26"/>
-      <use xlink:href="#tooth" x="39"/>
-      <use xlink:href="#tooth" x="52"/>
-    </g>
-  </defs>
-  <rect data-map="hide" x="1" width="558" height="249" rx="17" fill="#E4F3EF"/>
-  <path d="M1 202h558v30q0 17-17 17H18Q1 249 1 232Z" fill="#387986"/>
-  <ellipse cx="296" cy="219" rx="216" ry="9" fill="#215161" opacity=".6"/>
-  <g stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <path d="M36 74h72v144H36Z" fill="#FFDC93"/>
-    <path d="M108 74l4-2v144l-4 2Z" fill="#C68C46"/>
-    <path d="M60 110h48M60 146h48M60 182h48" fill="none" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>A folded card with three lines stands behind a comb and three scraps of tissue on the table</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="18" fill="#8FB3C1"/>
+  <path d="M110.0 184.0L70.0 144.6L70.0 13.4L110.0 52.8Z" fill="#E9B762" stroke="#8A5A12" stroke-width="2.6"/>
+  <path d="M110.0 184.0L190.0 184.0L190.0 52.8L110.0 52.8Z" fill="#FAD48A" stroke="#8A5A12" stroke-width="2.6"/>
+  <path d="M70.0 111.8L110.0 151.2L190.0 151.2" fill="none" stroke="#153449" stroke-width="3.2"/>
+  <path d="M70.0 79.0L110.0 118.4L190.0 118.4" fill="none" stroke="#153449" stroke-width="3.2"/>
+  <path d="M70.0 46.2L110.0 85.6L190.0 85.6" fill="none" stroke="#153449" stroke-width="3.2"/>
+  <path d="M360.0 189.7L362.0 179.4L372.0 177.8L380.0 179.0L378.8 190.4Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M420.0 189.7L422.0 179.4L432.0 177.8L440.0 179.0L438.8 190.4Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M480.0 189.7L482.0 179.4L492.0 177.8L500.0 179.0L498.8 190.4Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M216.4 219.0V285.6M229.2 219.0V285.6M242.0 219.0V285.6M254.8 219.0V285.6M267.6 219.0V285.6M280.4 219.0V285.6M293.2 219.0V285.6M306.0 219.0V285.6M318.8 219.0V285.6M331.6 219.0V285.6M344.4 219.0V285.6M357.2 219.0V285.6M370.0 219.0V285.6M382.8 219.0V285.6M395.6 219.0V285.6M408.4 219.0V285.6M421.2 219.0V285.6M434.0 219.0V285.6M446.8 219.0V285.6M459.6 219.0V285.6M472.4 219.0V285.6M485.2 219.0V285.6M498.0 219.0V285.6M510.8 219.0V285.6M523.6 219.0V285.6" fill="none" stroke="#0B5A55" stroke-width="7.6"/>
+  <path d="M216.4 219.0V285.6M229.2 219.0V285.6M242.0 219.0V285.6M254.8 219.0V285.6M267.6 219.0V285.6M280.4 219.0V285.6M293.2 219.0V285.6M306.0 219.0V285.6M318.8 219.0V285.6M331.6 219.0V285.6M344.4 219.0V285.6M357.2 219.0V285.6M370.0 219.0V285.6M382.8 219.0V285.6M395.6 219.0V285.6M408.4 219.0V285.6M421.2 219.0V285.6M434.0 219.0V285.6M446.8 219.0V285.6M459.6 219.0V285.6M472.4 219.0V285.6M485.2 219.0V285.6M498.0 219.0V285.6M510.8 219.0V285.6M523.6 219.0V285.6" fill="none" stroke="#45B8AC" stroke-width="3.6"/>
+  <rect x="210" y="196.6" width="440" height="29.44" rx="9" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.6"/>
+  <rect x="220" y="215.04" width="420" height="6" rx="3" fill="#2E968B"/>
+  <g data-role="dimension">
+    <path d="M206 52.8L206 184M212 52.8L200 52.8M212 184L200 184" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="266" y="132.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">4 cm</text>
   </g>
-  <g transform="translate(134)">
-    <use xlink:href="#five"/>
-    <use xlink:href="#five" x="65"/>
-    <use xlink:href="#five" x="130"/>
-    <use xlink:href="#five" x="195"/>
-    <use xlink:href="#five" x="260"/>
-    <use xlink:href="#five" x="325"/>
-    <use xlink:href="#tooth" x="390"/>
-    <rect x="-6" y="24" width="402" height="32" rx="10" fill="#F9762B" stroke="#813E2D" stroke-width="3"/>
-    <path d="M8 32h370" stroke="#FFD7A1" stroke-width="4" stroke-linecap="round"/>
-  </g>
-  <path d="M314 223l6-11 5 1 7-2 8 2 4 9-12 2-6-2Z" fill="white" stroke="#153449" stroke-width="2"/>
-  <g fill="#1C62A4" stroke="#1C62A4" stroke-width="3">
-    <path d="M236 190v28M220 218h32" stroke="#FFFFFF" stroke-width="8" fill="none"/>
-    <path d="M230 206l6 10 6-10Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8"/>
-    <path d="M108 146h223" stroke-dasharray="6 6" fill="none"/>
-    <path d="M236 153v58M220 218h32" fill="none"/>
-    <path d="M230 158l6-10 6 10ZM230 206l6 10 6-10Z"/>
-  </g>
-  <text x="220" y="192" text-anchor="end" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#1C62A4">2 cm</text>
 </svg>

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: tarp-slope
 views:
-  preview: { position: [36, -44, 38], target: [0, 0, 2], scale: 37, size: [1440, 880] }
-  lab: { position: [13, -54, 22], target: [0, 0, 2], scale: 39, size: [1440, 566] }
-minutes: 20
+  preview: { position: [20, -50, 34], target: [0, 0, 2.5], scale: 37, size: [1440, 880] }
+  lab: { position: [9, -50, 28], target: [0, 0, 2.5], scale: 38, size: [1440, 566] }
+minutes: 25
 age: 7–12
+next: rain-catcher
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 20 cm
 comparison: drawings/rises.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

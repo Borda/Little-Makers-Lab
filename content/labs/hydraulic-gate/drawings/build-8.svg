@@ -1,13 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" fill="none" stroke="#193949" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
-  <rect x="119" y="129" width="22" height="72" fill="#edc181"/>
-  <rect x="23" y="173" width="29" height="28" fill="#edc181"/>
-  <rect x="320" y="129" width="24" height="72" fill="#edc181"/>
-  <path d="M12 160L329 42L333 53L16 171Z" fill="#edc181"/>
-  <path d="M237 100V201m-7 -94l7 -7l7 7m-14 87l7 7l7 -7M9 201H388"/>
-  <text x="204" y="154" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">cm</text>
-  <rect x="247" y="118" width="65" height="83" fill="#bde4f2"/>
-  <circle cx="259" cy="199" r="9" fill="#35424a"/>
-  <circle cx="300" cy="199" r="9" fill="#35424a"/>
-  <path d="M25 42h24v83H25Z M37 125v27m-13 0h26" fill="#96cde5"/>
-  <text x="37" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle" fill="#155c92" stroke="none">B</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lay the mat against the box, tape post C at its corner and stand D under the short end</title>
+  <rect x="-8.76" y="4" width="144.76" height="56" rx="0" fill="#A9DACB"/>
+  <path d="M-8.8 60H136V4" fill="none" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M-8.8 4q5 7 0 14t0 14t0 14t0 14" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  <rect x="55.92" y="60" width="246.4" height="115.5" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M205.3 60.0V175.5" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M251.5 60.0V175.5" fill="none" stroke="#153449" stroke-width="3"/>
+  <rect x="136" y="64.62" width="38.5" height="38.5" rx="0" fill="#E8BE84" stroke="#8F4A26" stroke-width="2.2"/>
+  <text x="155.25" y="93.88" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">C</text>
+  <rect x="259.2" y="64.62" width="38.5" height="38.5" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.2"/>
+  <text x="278.45" y="93.88" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">D</text>
+  <rect x="59" y="64.62" width="38.5" height="38.5" rx="0" fill="#E8BE84" stroke="#8F4A26" stroke-width="2.2"/>
+  <text x="78.25" y="93.88" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">D</text>
+  <g data-role="dimension">
+    <path d="M136 120.1L205.3 120.1M136 114.1L136 126.1M205.3 114.1L205.3 126.1" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="159.1" y="147.78" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">45 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M205.3 186.3L251.5 186.3M205.3 180.3L205.3 192.3M251.5 180.3L251.5 192.3" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="228.4" y="214.28" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">3 cm</text>
+  </g>
+  <g data-symbol="actions/tape" transform="translate(25.12 106.2) scale(0.7 0.7)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g transform="translate(32 30) rotate(-18)">
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="#FFDA38"/>
+<path d="M-23.4 9.8H23.4L27 13H-27Z" fill="#E9A92A"/>
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="none" stroke="#8A5A12"/>
+<path fill="none" d="M-18 -7H12" stroke="#FFF4C9" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end actions/tape -->
+  </g>
 </svg>

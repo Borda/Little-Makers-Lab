@@ -1,30 +1,51 @@
 title: Clay cross-sections
-question: 🔮 Predict – How will a slanted cut look?
+question: 🔮 Predict – What shape will a slanted cut uncover?
 materials:
   - item: 🟤 Children's modelling clay
     detail: for a roll 8 × 4 cm
   - item: 🧶 Dental floss
     detail: 25 cm
-  - item: 📄 1 sheet of paper
+  - item: 📄 2 sheets of paper
+    detail: A5 is enough
 tools:
   - item: 🟫 Board
   - item: 📏 Ruler
   - item: ✏️ Pencil
 steps:
-  - 📏 Roll a cylinder 8 × 4 cm. Point to A. Draw three stamp guesses.
-  - 🧑 An adult pulls floss taut across the middle and cuts straight down.
-  - ✅ Trace the cut on paper. Measure and note the width.
-  - Reroll the cylinder for B and C. 🧑 Show the adult the cut direction. Measure both.
-rows: [Cut, Shape guess, Width (cm)]
+  - ✏️ On paper, draw a square 8 × 8 cm, a lane and lines A, B, C.
+  - Make a roll 8 × 4 cm. Lay it in the lane. Draw three guesses in the table.
+  - 🧑 An adult pushes taut floss straight down onto line A. Keep your hands clear.
+  - Stand one half, cut face down, on the other sheet. Trace it. ✅ Measure its widest place. Make the same roll again. Repeat steps 3 and 4 for B, then C.
+construction:
+  - [
+      "Draw the lines",
+      "Draw a square 8 × 8 cm. Mark a lane 4 cm wide down the middle, 2 cm from both sides. Draw line A level across the middle and line C from corner to corner. Line B starts 2 cm below A on the left and ends 2 cm above A on the right.",
+    ]
+  - [
+      "🧑 Cut the roll",
+      "Tap both ends of the roll on the board to flatten them. The roll should just cover the lane. An adult pulls the floss taut so that it points at both ends of the line. They push it straight down to the paper. Keep your hands clear and watch the floss.",
+    ]
+  - [
+      "Trace the cut",
+      "Stand one half on its cut face and hold it still. It does not matter if it leans. Trace all the way round. Then lift it and measure the outline at its widest place.",
+    ]
+checks:
+  - [
+      "The roll went flat",
+      "Knead the clay in your palms and make the roll again. The adult pushes the floss more slowly.",
+    ]
+  - ["The cut is wavy", "The floss was slack. Make the roll again. The adult pulls the floss tighter."]
+rows: [Cut, Shape guess, Width (mm)]
 variants: [A · Across, B · Slanted, C · Steeper]
-reason: Straight floss cuts the same distance everywhere, so the cut is round. Slanted floss goes further, so the cut is oval.
-help: Make the cuts yourself at the table. Keep the child's hands clear. Stop if the floss tangles. Keep it from toddlers.
+reason: Every cut is as tall as the roll. But slanted floss goes further from side to side, so the circle stretches into an oval. Does your guess match? Cucumber sliced at a slant shows an oval too.
+help: Only you cut, in the challenges too. Keep the child's hands clear. Stop if the floss tangles. Then store it out of toddlers' reach.
 challenges:
-  - Choose a print for your stamp.
-  - How much wider is the widest cut than the narrowest?
-  - 🧑 Adult cuts at one slant. Middle or end wider? Check.
+  child: 🧑 Draw your own line D between A and C. An adult cuts. By how many mm does the width differ from A?
+  teen: 🧑 Move line B 1 cm towards one end of the roll. Guess the width. An adult cuts, you measure.
+easier: Leave out cut B. Compare outlines A and C just by eye.
+next: Now build instead of cutting. How many cubes fit in the box?
 how: 🛠️ Roll and slice
 why: 💡 Understand the shape
 test: 🧪 Compare three cuts
-improve: 🚀 Move the cut
+improve: 🚀 Try another line
 gap: Length × diameter

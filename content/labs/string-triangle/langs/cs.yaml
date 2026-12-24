@@ -1,28 +1,53 @@
 title: Pravý úhel z provázku
-question: 🔮 Odhadni – Který tvar má pravý úhel?
+question: 🔮 Odhadni – Jak rozdělíš smyčku, aby seděla na roh papíru?
 materials:
   - item: 🧶 Tenký nepružný provázek
-    detail: asi 30 cm
-  - item: 📄 Papír s neohnutým rohem
+    detail: 35 cm
+  - item: 📄 Papír A4 s neohnutým rohem
+  - item: 🟨 Papírová lepicí páska
+    detail: 2 kousky po 3 cm
 tools:
   - item: 📏 Pravítko 30 cm
     alternative: metr
   - item: 🖊️ Fix
 steps:
-  - 📏 Začni 3 cm od konce provázku. Vyznač 12 dílků po 2 cm. 🧑 Popros dospělého, ať sváže první a poslední značku k sobě.
-  - Zapiš tipy. Od uzlu odpočítej 4 dílky, pak další 4. 🧑 Lehce napněte smyčku v rozích.
-  - Roh u konce první strany přilož k papíru. Hranu namiř k uzlu. ✅ Tipni, zda sedí druhá strana, a zapiš ano či ne.
-  - Zkus 3, 4, 5 a pak 2, 5, 5 dílků. Vždy porovnej roh mezi prvními dvěma stranami.
-rows: [Dílky na stranách, Můj tip, "Sedí?"]
+  - 📏 Vynech 5 cm. Pak udělej 13 značek po 2 cm.
+  - 🧑 Dospělý sváže krajní značky k sobě.
+  - Zapiš tipy. Od uzlu odpočítej 4 dílky. Tuhle značku dej na roh papíru a stranu přilep podél dolní hrany.
+  - Odpočítej další 4 dílky a za značku smyčku napni. ✅ Vede i podél levé hrany? Zapiš. Pak zkus 3, 4, 5 a 2, 5, 5 dílků.
+rows: [Dílky od uzlu, Můj tip, "Sedí?"]
 variants: [4 / 4 / 4, 3 / 4 / 5, 2 / 5 / 5]
-reason: Strany 3, 4 a 5 dílků se uzavřou přesně v pravém úhlu, protože 3² + 4² = 5². Proto hrana papíru sedla do rohu mezi stranami 3 a 4. Zeměměřiči tak vytyčují pravý úhel v terénu provazem.
-help: U stolu pomozte s uzlem a přidržte rohy. Smyčku při zamotání pusťte. Uložte ji mimo dosah malých dětí.
+reason: Smyčka 3, 4 a 5 dílků vedla podél obou hran. Strana z 5 dílků rozevře roh přesně do pravého úhlu (3 × 3 + 4 × 4 = 5 × 5). Seděl ti tip? Tak měří pravý úhel i zeměměřiči.
+help: Ustřihněte provázek. Ve značkách udělejte dvojitý uzel. Zamotanou smyčku pusťte. Uložte ji mimo dosah malých dětí.
+easier: Vezmi papír a hledej po pokoji rohy, do kterých přesně sedne.
+next: I strom a jeho stín svírají pravý úhel!
 challenges:
-  - Ukaž roh pro stěny domu.
-  - Kolik centimetrů měří strana s 5 dílky?
-  - Posuň roh 3–4 o dílek. Tipni a zkus, jak sedne papír.
+  child: >-
+    U 4 / 4 / 4 a 2 / 5 / 5 změř, jak daleko je špička od levé hrany papíru. O kolik cm se liší?
+  teen: >-
+    Prohoď pořadí. Tipni, zda sedne 4, 3, 5 a zda 4, 5, 3. Pak obě smyčky vyzkoušej.
 how: 🛠️ Slož trojúhelníky
 why: 💡 Pochop pravý úhel
 test: 🧪 Porovnej rohy
 improve: 🚀 Zkus víc
 gap: Délka smyčky
+construction:
+  - [
+      "Označ provázek",
+      "Polož provázek podél pravítka. Nech 5 cm volných a první značku udělej u nuly. Další dělej po 2 cm až k číslu 24. Máš 13 značek?",
+    ]
+  - [
+      "Svaž smyčku",
+      "🧑 Dospělý sváže první a poslední značku k sobě dvojitým uzlem a smyčku ti vrátí. Dílek vede od značky ke značce. Spočítej je kolem dokola. Je jich 12?",
+    ]
+  - [
+      "Přilep první stranu",
+      "Od uzlu odpočítej 4 dílky. Značku dej na roh papíru a hned vedle ní přilep pásku. Uzel odtáhni podél dolní hrany. Přilep stranu i u uzlu. Měří 8 cm?",
+    ]
+  - [
+      "Napni špičku",
+      "Od rohu odpočítej další 4 dílky. Jednou rukou drž papír, druhou táhni za značku, až jsou obě strany rovné. Vede provázek podél levé hrany papíru? Zapiš to, odlep pásku a zkus další smyčku.",
+    ]
+checks:
+  - ["Strany jsou prohnuté", "Táhni za špičku, dokud se obě volné strany nenarovnají."]
+  - ["Značka není na rohu papíru", "Odlep pásku. Posuň značku přesně na roh a stranu znovu přilep podél hrany."]

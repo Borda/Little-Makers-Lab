@@ -1,27 +1,30 @@
 title: Jak se zaoblují oblázky
-question: 🔮 Odhadni – Co se stane s rohy křídy při opakovaných nárazech?
+question: 🔮 Odhadni – Kolik ostrých rohů zbude křídě po 100 pohybech v dóze?
 materials:
-  - item: 🖍️ 3 hranaté kusy křídy
-    detail: 3 cm
-  - item: 📄 Tmavý papír
+  - item: 🤍 3 hranaté křídy
+    detail: každá aspoň 6 cm
+  - item: 📄 1 tmavý papír
+    detail: aspoň 20 × 13 cm
 tools:
-  - item: 🗃️ Průhledná plastová dóza
-    detail: asi 15 cm dlouhá, s pevným víkem
+  - item: 🗃️ 1 průhledná dóza
+    detail: asi 15 cm, pevné čiré víko
+  - item: 📏 1 pravítko
 steps:
-  - 🧑 Dej křídu do dózy. Dospělý zacvakne víko. Pod dózu polož tmavý papír.
-  - Tipni si výsledek. Zapiš počet kusů s oblým rohem, které vidíš přes stěnu. Vyber roh na průzkum.
-  - Dózou zlehka pohybuj 30× tam a zpět nad stolem. Nech prach usadit.
-  - ✅ Po 30 pohybech zapiš počet a nové úlomky. Přidej 30 stejných pohybů a znovu zapiš.
-rows: [Pohybů, S oblým rohem, Úlomky]
-variants: [0×, 30×, 60×]
-reason: Když se křída bije o stěnu a o další kusy, úder dopadne na malou plošku ostrého rohu. Měkká křída se tam odlomí, proto jsou rohy oblejší a na dně je prach. V řece kamínky obrušuje proud, který je valí po dně.
-help: Nachystejte křídu z jedné tyčinky a ověřte víko. Povolí? Zastavte. Po usazení prachu dózu bez dětí vytřete navlhko.
+  - Ze dvou kříd odměř a odlom 4 kusy po 3 cm. Jeden nech na stole jako vzor, 3 dej do dózy.
+  - 🧑 Dospělý zacvakne víko. Polož dózu na papír. Shora spočítej ostré rohy, 4 na kus. Zapiš počet a tip pro 50×.
+  - Oběma rukama pohni dózou nad stolem 50× tam a zpět, ať křída ťuká o konce. Víko povolí? Přestaň.
+  - ✅ Polož dózu na papír, neotvírej ji. Ťukni na víko a ⏳ počkej 1 min. Kolik rohů je ostrých jako vzor? Zapiš. Tipni si a přidej 50 pohybů.
+rows: [Pohybů, Můj tip, Ostrých rohů]
+variants: [0×, 50×, 100×]
+reason: Roh trčí ven, takže do stěny a do ostatních kusů často narazí první. Úder dopadne na malé místo, a tak se tam měkká křída odrolí. Vyšel ti tip? I kameny v potoce se nárazy zaoblí.
+help: Ověřte víko. Křída nepatří do pusy. Usazený prach vytřete navlhko bez dětí.
 challenges:
-  - Najdi svůj roh přes stěnu.
-  - Po které sérii se změnilo víc kusů?
-  - Tipni, která třicítka obrousí víc kusů. Srovnej přírůstky.
+  child: Kolik ostrých rohů ubylo v první padesátce a kolik ve druhé?
+  teen: Dej do vytřené dózy 1 kus ze třetí křídy. Tipni, kolik ze 4 rohů zůstane ostrých po 100 pohybech. Srovnej to s třetinou výsledku tří kusů.
+easier: Dej do dózy jeden kus křídy a sleduj jediný roh.
+next: Teď sleduj, jak řeka stěhuje písek.
 how: 🛠️ Připrav dózu
 why: 💡 Pochop obrušování
-test: 🧪 Porovnej rohy
+test: 🧪 Spočítej ostré rohy
 improve: 🚀 Vylepši zkoušku
-gap: Jemné pohyby dózou
+gap: Pohyby dózou

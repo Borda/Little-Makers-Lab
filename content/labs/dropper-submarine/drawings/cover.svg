@@ -1,21 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="190" viewBox="0 0 360 190">
-  <path data-map="hide" d="M56 158l221-12 30 22-218 13z" fill="#d6d4e4"/>
-  <path d="M58 139q-5 3 2 10l26 22q6 5 15 4l198-12q10-1 10-11l-29-24z" fill="#8270b8" stroke="#453770" stroke-width="2.5"/>
-  <path d="M62 134l211-12q7 0 11 4l22 21q7 7-5 10l-199 13q-9 0-15-5l-27-23q-6-5 2-8z" fill="#c0b2e8" stroke="#453770" stroke-width="2.5"/>
-  <path d="M68 139l204-12q5 0 9 4l19 18-199 13q-8 0-13-4z" fill="#a899d4" stroke="#68568f" stroke-width="1.5"/>
-  <path d="M61 139l29 23q4 4 12 3l191-12" fill="none" stroke="#f0eafa" stroke-width="2" stroke-linecap="round"/>
-  <path d="M95 139V66q0-16 18-26l13-8q4-3 4-9V13h25v10q0 6 4 9l13 8q17 10 17 26v73q0 12-47 12t-47-12z" fill="#e2f5f8" stroke="#225669" stroke-width="3"/>
-  <path d="M99 138V66q0-14 17-24l13-8q3-2 4-5q10 3 19 0q1 3 4 5l13 8q16 10 16 24v72q0 9-43 9t-43-9z" fill="#a1dce9"/>
-  <path d="M133 29q9 3 19 0" fill="none" stroke="#2f849e" stroke-width="1.6"/>
-  <path d="M99 130c17 8 68 8 86 0v9q0 9-43 9t-43-9zM101 68c14 6 65 6 82 0v7c-17 6-68 6-82 0zM101 111c16 6 65 6 82 0v5c-17 6-68 6-82 0z" fill="#66b8cd"/>
-  <path d="M106 119V68q0-10 7-17m5-5 11-7m50 37v38" fill="none" stroke="#f4fcfe" stroke-width="4" stroke-linecap="round"/>
-  <rect x="126" y="13" width="34" height="13" rx="3" fill="#d46328" stroke="#7d4023" stroke-width="2.5"/>
-  <path d="M131 16v7m5-7v7m5-7v7m5-7v7m5-7v7m5-7v7" stroke="#f8a24d" stroke-width="1.5"/>
-  <path d="M134 52q0-11 8-11t8 11v17l-5 5v15h-6V74l-5-5z" fill="#faedaa" stroke="#385263" stroke-width="2"/>
-  <path d="M136 59h12v10l-5 4v15h-2V73l-5-4z" fill="#5babc3"/>
-  <path d="M136 77h12l2 5-2 5h-12l-2-5z" fill="#727d85" stroke="#394852" stroke-width="1.8"/>
-  <path d="M208 97l7 42c2 11 55 11 57 0l8-42z" fill="#218087" stroke="#20545a" stroke-width="2.5"/>
-  <ellipse cx="244" cy="97" rx="36" ry="11" fill="#9ad5d4" stroke="#20545a" stroke-width="2.5"/>
-  <ellipse cx="244" cy="98" rx="29" ry="7" fill="#347f95"/>
-  <path d="M218 98q26 10 52 0m-53 14 5 22m-8-38q9-7 26-7" fill="none" stroke="#d0edeb" stroke-width="2.5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" stroke-linecap="round" stroke-linejoin="round">
+  <title>A one-litre bottle with a floating dropper and a cup on a tray</title>
+  <path d="M62 146H286L322 178H26Z" fill="#C0B2E8" stroke="#5A3A94" stroke-width="2"/>
+  <path d="M75 151H275L298 172H51Z" fill="#A899D4"/>
+  <path d="M26 178H322V181Q321 186 314 186H34Q27 186 26 181Z" fill="#8270B8" stroke="#5A3A94" stroke-width="2"/>
+  <g transform="translate(120 172) scale(0.72)">
+    <path d="M-11.6 -230V-207C-13.6 -196 -39 -190 -39 -168V-160V-12Q-39 -0 -30 -0H30Q39 -0 39 -12V-160V-168C39 -190 13.6 -196 11.6 -207V-230Z" fill="#EAF4FA"/>
+    <path d="M-10.1 -228V-207C-12.1 -196 -37.5 -190 -37.5 -168V-160V-12Q-37.5 -1.5 -28.5 -1.5H28.5Q37.5 -1.5 37.5 -12V-160V-168C37.5 -190 12.1 -196 10.1 -207V-228Z" fill="#BFE3F7"/>
+    <path d="M27 -12Q31 -80 27 -160H35V-12Q35 -4 28 -4Q26 -5 27 -12Z" fill="#A3D3EF"/>
+    <g transform="translate(0 -194)">
+      <path d="M-2.9 15V0Q-7.01 -2 -8.25 -8V-26Q-8.25 -33 0 -33Q8.25 -33 8.25 -26V-8Q7.01 -2 2.9 0V15Z" fill="#FFF1BF" stroke="#8A5A12" stroke-width="1.9"/>
+      <path d="M-1.8 14.7V-.4Q-5.64 -2.4 -7.05 -8.2V-16.5H7.05V-8.2Q5.64 -2.4 1.8 -.4V14.7Z" fill="#5FB4EE"/>
+      <path d="M3.17 -16.5H7.05V-8.2Q5.64 -2.4 1.8 -.4H.9Q2.82 -4 3.17 -9Z" fill="#3F8FD0"/>
+      <path d="M-4.54 -20Q-4.95 -27 -1.65 -29.5" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+      <path d="M-6 1.8L-5 1.0H5L6 1.8V5.4L5 6.2H-5L-6 5.4Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.9"/>
+      <path d="M3 1.5H5L5.6 2.0V5.2L5 5.7H3Z" fill="#9FB3BF"/>
+      <path d="M-3 1.2000000000000002V6.0M3 1.2000000000000002V6.0" fill="none" stroke="#4A6273" stroke-width="1.33"/>
+    </g>
+    <path d="M-11.6 -230V-207C-13.6 -196 -39 -190 -39 -168V-160V-12Q-39 -0 -30 -0H30Q39 -0 39 -12V-160V-168C39 -190 13.6 -196 11.6 -207V-230" fill="none" stroke="#4A6273" stroke-width="2.77778"/>
+    <path d="M-29 -150V-105" fill="none" stroke="#FFFFFF" stroke-width="4.16667"/>
+    <g transform="translate(0 -221)">
+      <path d="M-13.1 0V-9Q-13.1 -12 -10 -12H10Q13.1 -12 13.1 -9V0Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2.77778"/>
+      <path d="M7 -.6V-11.2H10Q12.4 -11 12.4 -9V-.6Z" fill="#D95B46"/>
+      <path d="M-9 -2.5V-9M-4.5 -2.5V-9M0 -2.5V-9M4.5 -2.5V-9M9 -2.5V-9" fill="none" stroke="#9C2F22" stroke-width="1.66667"/>
+    </g>
+  </g>
+  <g transform="translate(236 170) scale(0.72)">
+    <path d="M-38 -85L-30 -5C-24 3 24 3 30 -5L38 -85Z" fill="#3FAFA6" stroke="#0B5A55" stroke-width="2.8"/>
+    <path d="M20 -78L15 -1Q26 -2 29 -6L37 -80Z" fill="#2C948A"/>
+    <ellipse cx="0" cy="-85" rx="38" ry="9" fill="#A8E3DC" stroke="#0B5A55" stroke-width="2.8"/>
+    <ellipse cx="0" cy="-83" rx="32" ry="6" fill="#5FB4EE"/>
+    <path d="M-26 -64L-21 -22" fill="none" stroke="#B9EDE6" stroke-width="4"/>
+  </g>
 </svg>

@@ -1,27 +1,51 @@
 title: Model of rock folding
-question: 🔮 Predict – How high will the yellow layer reach as you push the ends together?
+question: 🔮 Predict – Squeeze the layers twice by 2 cm. How high will the yellow rise each time?
 materials:
   - item: 🟤 3 pieces of children’s modelling clay
-    detail: one yellow and two darker colours
+    detail: yellow and two darker, each a 25 mm ball
+  - item: 📄 1 sheet of A4 paper and 1 thin card
 tools:
   - item: 📏 1 ruler with mm marks
-    detail: at least 15 cm
-  - item: ✏️ 1 pencil and 📄 1 sheet of paper
+    detail: at least 15 cm
+  - item: ✏️ 1 pencil and ✂️ 1 pair of scissors
 steps:
-  - On a smooth table indoors, make a 12 × 2 cm strip of each colour, about 3 mm thick.
-  - Stack the strips on the paper, yellow in the middle. At each end draw a line, then two more 1 cm apart going inward. Write your guesses. Name your peak.
-  - 🧑 Look from the side. With an adult, measure from the table to the highest point of the yellow layer. Record it.
-  - ✅ Push both ends slowly to the 1 cm lines (gap 10 cm) and measure. Then to the 2 cm lines (8 cm) and measure again.
+  - Make each colour into a roll 12 cm long. Press it into a strip 2 cm wide and about 3 mm thick.
+  - Draw lines on paper at 0, 1, 2, 10, 11 and 12 cm. Stack the strips from 0 to 12, yellow in the middle.
+  - Cut a card 2 × 10 cm. Stand it by the layers. Mark the top of the yellow, measure it and write two guesses.
+  - ✅ Slowly push the ends to lines 1 and 11. Mark the top and measure. Repeat at 2 and 10.
+construction:
+  - [
+      "Make three strips",
+      "Roll a roll 12 cm long and about 9 mm thick. Press it with your fingers from one end to the other until it is 2 cm wide and about 3 mm thick. Is it longer than 12 cm? Push the end back in. Make one of each colour.",
+    ]
+  - [
+      "Draw the lines",
+      "Hold the ruler still. At 0, 1, 2, 10, 11 and 12 cm draw a line 3 cm long and write its number. Then lay the strips across the lines, from 0 to 12.",
+    ]
+  - [
+      "Mark the height",
+      "Hold the card upright with its bottom edge on the paper. Look from the side and draw a short line at the top of the yellow layer. Then lay the card down and measure the millimetres from the bottom edge to the line. Keep using the same card.",
+    ]
+checks:
+  - [
+      "The ends get thick and the middle stays flat",
+      "The layers have probably stuck to the paper. Peel them off and straighten them back to 12 cm. Push again, more slowly.",
+    ]
+  - [
+      "The layers cracked at the top",
+      "Stop pushing. The clay is too stiff. Warm it in your palms and shape new strips.",
+    ]
 rows: [Gap, Guess (mm), Height (mm)]
 variants: [12 cm, 10 cm, 8 cm]
-reason: The strips do not get shorter, their ends just move closer, so the middle bulges. This is how pressure bends layers of rock into a fold. Did your guess hold?
-help: Check the age label. Hold the ruler upright with zero at the table. Stop if a strip tears. Wash hands afterwards.
+reason: "The ends moved closer, but there is still as much clay. The table stops it going down, so it bulged up. Did your guess hold? A pushed rug wrinkles like this too. Pressure can also bend layers of rock: this makes a fold. The model shows only the shape."
+help: Check the age on the clay packet. Keep clay out of mouths. Prepare a washable table. Wash hands afterwards.
 challenges:
-  - Show where you expected the peak.
-  - How much did the height change in millimetres?
-  - Remake the 12 cm stack. Guess and test its height at 9 cm.
+  child: How many millimetres did the yellow layer rise in the first push? And in the second?
+  teen: Shape new strips. Hold one end and push the other in by 2 cm. Where do you expect the peak? Test your guess.
+easier: Start with just two colours. Push them and point to the peak.
+next: Find the same layer in two cliffs!
 how: 🛠️ Build a layered model
 why: 💡 Understand folds
 test: 🧪 Test the squeeze
 improve: 🚀 Improve the model
-gap: Starting length
+gap: Gap between the ends

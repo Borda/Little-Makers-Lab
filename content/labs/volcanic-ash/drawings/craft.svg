@@ -13,18 +13,18 @@
   <path d="M34.77 48.00L31.31 46.00" stroke="#153449" stroke-width="0.6"/>
   <path d="M56.00 26.77L54.00 23.31" stroke="#153449" stroke-width="0.6"/>
   <path d="M85.00 19.00L85.00 15.00" stroke="#153449" stroke-width="0.6"/>
-  <text x="120.00" y="18.18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">1</text>
-  <text x="145.62" y="43.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">2</text>
-  <text x="155.00" y="78.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">3</text>
-  <text x="145.62" y="113.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">4</text>
-  <text x="120.00" y="139.42" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5</text>
-  <text x="85.00" y="148.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">6</text>
-  <text x="50.00" y="139.42" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">7</text>
-  <text x="24.38" y="113.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">8</text>
-  <text x="15.00" y="78.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">9</text>
-  <text x="24.38" y="43.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">10</text>
-  <text x="50.00" y="18.18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">11</text>
-  <text x="85.00" y="8.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">12</text>
+  <text data-role="reading" x="120.00" y="18.18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">1</text>
+  <text data-role="reading" x="145.62" y="43.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">2</text>
+  <text data-role="reading" x="155.00" y="78.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">3</text>
+  <text data-role="reading" x="145.62" y="113.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">4</text>
+  <text data-role="reading" x="120.00" y="139.42" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5</text>
+  <text data-role="reading" x="85.00" y="148.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">6</text>
+  <text data-role="reading" x="50.00" y="139.42" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">7</text>
+  <text data-role="reading" x="24.38" y="113.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">8</text>
+  <text data-role="reading" x="15.00" y="78.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">9</text>
+  <text data-role="reading" x="24.38" y="43.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">10</text>
+  <text data-role="reading" x="50.00" y="18.18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">11</text>
+  <text data-role="reading" x="85.00" y="8.80" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">12</text>
   <path d="M80.50 79.70L85.00 72.50L89.50 79.70Z" fill="#8A5A3C" stroke="#153449" stroke-width="0.48" stroke-linejoin="round"/>
   <circle cx="85" cy="77" r="0.60" fill="#153449"/>
   <circle id="village-A" cx="108.64" cy="81.17" r="3.50" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
@@ -48,7 +48,7 @@
   <circle id="village-J" cx="74.11" cy="60.23" r="3.50" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
   <text x="78.91" y="62.03" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">J</text>
   <circle id="village-K" cx="127.86" cy="51.25" r="3.50" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
-  <text x="132.66" y="53.05" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">K</text>
+  <text x="118.60" y="53.05" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">K</text>
   <circle id="village-L" cx="59.89" cy="83.73" r="3.50" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
   <text x="64.69" y="85.53" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">L</text>
   <circle id="village-M" cx="59.76" cy="119.00" r="3.50" fill="#FFFFFF" stroke="#153449" stroke-width="0.48"/>
@@ -67,5 +67,8 @@
   <circle cx="10" cy="204.2" r="4.5" fill="#3C9A4A" stroke="#153449" stroke-width="0.6"/>
   <text x="21" y="206" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="7">E  J  O</text>
   <rect id="calibration-square" x="118" y="160" width="50" height="50" fill="none" stroke="#153449" stroke-width="0.6"/>
-  <text x="143" y="186.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 × 5 cm</text>
+  <g data-role="dimension">
+    <path d="M118 194H168M118 191V197M168 191V197" stroke="#1C62A4" stroke-width="0.6"/>
+    <text data-role="measure" x="143" y="186.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 × 5 cm</text>
+  </g>
 </svg>

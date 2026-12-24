@@ -1,19 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215">
-  <circle cx="33" cy="31" r="25" fill="none" stroke="#153449" stroke-width="0.45"/>
-  <path d="M31 31h4m-2 -2v4" fill="none" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
-  <path d="M33 6v10" fill="none" stroke="#b33d55" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M8 31h5M58 31h-5M33 56v-5" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linejoin="round"/>
-  <circle cx="95" cy="31" r="25" fill="none" stroke="#153449" stroke-width="0.45"/>
-  <path d="M93 31h4m-2 -2v4" fill="none" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
-  <path d="M95 6v10" fill="none" stroke="#b33d55" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M70 31h5M120 31h-5M95 56v-5" fill="none" stroke="#1C62A4" stroke-width="0.8" stroke-linejoin="round"/>
-  <rect x="5" y="66" width="60" height="18" fill="none" stroke="#153449" stroke-width="0.45"/>
-  <text x="35" y="77" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">6 × 1,8 cm</text>
-  <path d="M6 97H106V197" fill="none" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
-  <path d="M6 97V197H106" fill="none" stroke="#153449" stroke-width="0.45" stroke-linejoin="round"/>
-  <path d="M6 109H18V97" fill="none" stroke="#1C62A4" stroke-width="0.45" stroke-linejoin="round"/>
-  <text x="71" y="112" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">90°</text>
-  <text x="55" y="207" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">10 cm</text>
-  <rect x="114" y="147" width="50" height="50" fill="none" stroke="#153449" stroke-width="0.45"/>
-  <text x="139" y="174" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 × 5 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two wheels and a handle at full size</title>
+  <circle cx="55" cy="55" r="50" fill="#BFE3F9" stroke="#153449" stroke-width="0.7"/>
+  <rect x="52" y="5.399999999999999" width="6" height="43.6" fill="#E4452F"/>
+  <path d="M51 55H59M55 51V59" fill="none" stroke="#153449" stroke-width="0.7"/>
+  <circle cx="55" cy="55" r="1.8" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <g data-role="dimension">
+    <path d="M5 55H49M61 55H105M5 53V57M105 53V57" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="55" y="69" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">10 cm</text>
+  </g>
+  <circle cx="115" cy="160" r="50" fill="#BFE3F9" stroke="#153449" stroke-width="0.7"/>
+  <rect x="112" y="110.4" width="6" height="43.6" fill="#E4452F"/>
+  <path d="M111 160H119M115 156V164" fill="none" stroke="#153449" stroke-width="0.7"/>
+  <circle cx="115" cy="160" r="1.8" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <g data-role="dimension">
+    <path d="M65 160H109M121 160H165M65 158V162M165 158V162" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="115" y="174" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">10 cm</text>
+  </g>
+  <rect x="5" y="110" width="25" height="100" fill="#F3D5A6" stroke="#153449" stroke-width="0.7"/>
+  <g data-role="dimension">
+    <path d="M12 110V210M10 110H14M10 210H14" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="21" y="162" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M116 4H166V54H116Z" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="141" y="31" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 × 5 cm</text>
+  </g>
 </svg>

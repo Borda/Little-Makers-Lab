@@ -1,5 +1,5 @@
 title: Bzučák z papíru
-question: 🔮 Odhadni – Uslyšíš bzukot, když dírku zakryješ prstem?
+question: 🔮 Odhadni – Co se stane s bzukotem, když dírku zakryješ prstem?
 materials:
   - item: 🧻 1 čistá papírová trubička
     detail: 10 cm, Ø 4 cm
@@ -12,18 +12,19 @@ tools:
   - item: ✏️ 1 tužka
   - item: ✂️ Jedny nůžky pro dospělého
 steps:
-  - 🧑 Dospělý vystřihne čtverec a tužkou udělá dírku do boku trubičky v půlce délky.
-  - Přikryj jeden konec středem papíru. Okraje ohni dolů a zajisti gumičkou.
-  - Vyber, které zvíře vítá tvoje „ú“. Zapiš ke každému řádku tip. Do otevřeného konce tiše broukej „ú“. Dírku nech volnou.
-  - Drž stejný tón. Zakryj dírku bříškem prstu a zase ji odkryj. Bzučí? Zapiš ano/ne.
+  - 🧑 Dospělý vystřihne čtverec a 5 cm od kraje udělá tužkou dírku.
+  - Přikryj jeden konec středem papíru. Okraje ohni dolů a přetáhni přes ně gumičku.
+  - Vyber hluboké medvědí, nebo vysoké komáří „ú“. Zapiš tipy ano/ne. Opři trubičku kolem úst a tiše broukej. Nefoukej.
+  - Drž tón a v duchu počítej. Na 3 dírku zakryj, na 5 ji odkryj. Kdy papír bzučí? Zapiš to. Když gumička klouže, skonči.
 rows: [Dírka, Můj tip, "Bzučí?"]
 variants: [Volná, Zakrytá, Zase volná]
-reason: Hlas rozechvěje papír jako blánu bubnu a papír přidá k tónu bzukot. Dírka pouští vzduch z trubičky ven. Zakrytá dírka vzduch zadrží, takže se blána může chvět hůř. Tvoje „ú“ ale tvoří hlas, ne papír. Zní dál?
-help: Doma vystřihněte papír a udělejte dírku. Trubičky nesdílejte. Při hluku či sklouznutí gumičky skončete.
+reason: Hlas rozechvěje papír jako blánu bubnu, a papír proto přidá k tónu bzukot. Vzduch uniká dírkou. Zakrytá dírka ho zadrží, takže se papír může chvět méně. Vyšel ti tip? Polož prst na krk a zabroukej. Co cítíš?
+help: Doma vystřihněte papír a udělejte dírku. Každý má svou trubičku. Při hluku či sklouznutí gumičky skončete.
 challenges:
-  - Kdy zvířeti zabzučí pozdrav?
-  - Bzučí stejně před zakrytím a po něm?
-  - Tipni bzukot při dírce napůl kryté. Tón neměň.
+  child: Zakryj dírku pětkrát při stejném tónu. Kolikrát se bzukot změní?
+  teen: Tipni bzukot při dírce napůl kryté. Tón neměň.
+easier: Zabroukej trubičkou jako zvíře. Kdo ho pozná?
+next: Hlas rozechvěl papír. Rozskáče ťukání rýži na fólii?
 how: 🛠️ Postav bzučák
 why: 💡 Pochop bzukot
 test: 🧪 Vyzkoušej dírku
@@ -31,18 +32,30 @@ improve: 🚀 Vylepši pokus
 gap: Od kraje ke středu dírky
 construction:
   - [
-      "Najdi půlku",
-      "🧑 Na čisté trubičce dlouhé 10 cm vyznač tužkou bod 5 cm od kraje. Dospělý tam tužkou udělá dírku jen do jedné stěny.",
+      "Označ místo",
+      "Polož čistou trubičku k pravítku. Její kraj patří k nule. Tužkou udělej tečku 5 cm od kraje, tedy v půlce délky.",
     ]
   - [
-      "Přilož papír",
-      "🧑 Dospělý vystřihne z pečicího papíru čtverec 8 × 8 cm. Přilož ho na jeden konec trubičky. Nech na všech stranách stejný přesah.",
+      "Udělej dírku",
+      "🧑 Otoč tečku nahoru. Dospělý drží trubičku na stole a protlačí tužku jen horní stěnou. Vidíš dovnitř?",
+    ]
+  - ["Vystřihni čtverec", "🧑 Dospělý vystřihne z pečicího papíru čtverec 8 × 8 cm. Je hladký a bez dírek?"]
+  - [
+      "Přikryj konec",
+      "Postav trubičku na stůl. Papír polož na horní konec tak, aby přečníval na všech stranách stejně.",
     ]
   - [
-      "Ohni rohy",
-      "Přidrž papír u okraje trubičky. Rohy ohni podél ní a přitiskni záhyby k boku. Střed nech hladký. Přes papír navlékni gumičku.",
+      "Ohni okraje",
+      "Jednou rukou drž papír nahoře. Druhou ohni okraje dolů a uhlaď je kolem trubičky. Papír teď drží jako čepička.",
     ]
   - [
-      "Zkontroluj blánu",
-      "Gumičku nech kousek od okraje přes všechny záhyby. Vidíš dírku i otevřený konec? Uchop trubičku vedle dírky. Když gumička klouže, skonči.",
+      "Nasaď gumičku",
+      "Roztáhni gumičku oběma rukama. Stáhni ji 1 cm pod horní kraj. Je volná? Omotej ji dvakrát. Je papír hladký a dírka volná?",
     ]
+  - [
+      "Broukej",
+      "Otevřený konec opři o kůži kolem úst. Rty nech volné. Jednou rukou drž trubičku dole a prst druhé ruky měj u dírky. Broukej, nefoukej. Když gumička klouže nebo zvuk vadí, skonči.",
+    ]
+checks:
+  - ["Papír je zmačkaný a nebzučí", "Sundej gumičku, uhlaď papír a nasaď ji znovu. Pak broukej, nefoukej."]
+  - ["Papír zakrývá dírku", "Sundej gumičku a posuň papír, aby na všech stranách přečníval stejně."]

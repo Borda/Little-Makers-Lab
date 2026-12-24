@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: nearest-well
 views:
-  preview: { position: [-2, -10, 52], target: [0, 0, 0], scale: 17.8, size: [1440, 790] }
-  lab: { position: [-1, -8, 52], target: [0, 0, 0], scale: 16.6, size: [1440, 790] }
-minutes: 20
+  preview: { position: [0, -4, 52], target: [0, 0, 0], scale: 14.6, size: [1440, 790] }
+  lab: { position: [0, -4, 52], target: [0, 0, 0], scale: 14.4, size: [1440, 790] }
+minutes: 25
 age: 7–12
+next: wildlife-bridge
 difficulty: medium
 verification: geometry
 layout: card

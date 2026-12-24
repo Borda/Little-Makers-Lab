@@ -3,46 +3,69 @@ question: 🔮 Predict – How far will Teddy move when the wagon stops?
 materials:
   - item: 🧵 1 strip of cloth
     detail: about 2 × 16 cm
-  - item: 🟨 Masking tape
+    alternative: ribbon
+  - item: 🟨 Masking tape and 📄 smooth paper
   - item: 🛒 Toy wagon
     detail: with a bed about 10 cm wide
 tools:
   - item: 🧸 Small teddy that can sit up
-  - item: 🛏️ Cushion
-  - item: 📏 Ruler
+  - item: 🛏️ Cushion and ✂️ scissors
+  - item: ✏️ Pencil and 📏 ruler
     detail: 30 cm
 steps:
-  - "📏 On a level floor, put the wagon 30 cm from the cushion. Sit Teddy facing the cushion, back to the rear wall. Name the stop by the pillow."
-  - 🧑 Run one has no belt. With an adult, tape the ends inside the side walls 2 cm in front of the tummy. For run three, move the belt to the tummy.
-  - Reset, guess and push the wagon gently the same way each time.
-  - 📏 Measure the gap behind Teddy’s back in cm. Mark a cross for a fall.
+  - "📏 Indoors on a level floor, put the wagon 30 cm from the cushion. Sit Teddy against the rear wall. Is he facing the cushion?"
+  - Write your guess for no belt. Is the path clear? Push the wagon gently and let go at once.
+  - 📏 When the wagon stops, measure the gap behind his back. Mark a cross for a fall.
+  - "🟨 Reset the wagon and Teddy. Tape the belt 2 cm in front of his tummy. It is only for a toy. Guess and ride the same way. For run three, move it to his tummy."
 rows: [Belt, Guess (cm), Shift (cm)]
 variants: [No belt, 2 cm gap, Touching]
-reason: When was the shift smallest? The cushion stops the wagon, but Teddy keeps moving because nothing stops him. The belt slows him. That is why we buckle up in a car.
+reason: Was your guess right? The cushion stops only the wagon. Teddy goes on until friction or the belt slows him. That is why we buckle up. Where does your car belt go?
 help: Belt for toys only. Check the wheels and belt. Stop for loose parts or if anyone enters the path.
 challenges:
-  - "Call the stop by the pillow."
-  - "Compare the gaps behind the bear with each belt."
-  - "Guess the shift with a 1 cm tummy gap. Measure from the same start."
+  child: Choose another toy. How many cm does it move without a belt?
+  teen: Guess the shift for a 1 cm tummy gap. Use the same start.
+easier: Ride only without a belt. Call out the stop and point to where Teddy moved.
+next: The wagon stopped. Teddy did not. What will water do?
 how: 🛠️ Build a track
 why: 💡 Understand the stop
 test: 🧪 Test three runs
 improve: 🚀 Improve the ride
-gap: Wagon front to cushion
+gap: At the start, to the cushion
 construction:
   - [
-      "Set up the stop",
-      "Lay a cushion on a level floor. Measure 30 cm from its edge to the front of the wagon. Point the wagon straight at the middle of the cushion.",
+      "Mark the start",
+      "Lay the cushion on a level floor. Measure 30 cm from it and stick a strip of tape there. Line up the front wall of the wagon with the tape. Does the wagon have a handle? Turn it to the back so that it does not hit first.",
     ]
   - [
-      "Seat the teddy",
-      "Sit the teddy facing the cushion with its back against the rear wall. Check that there is no gap behind its back. This is the starting position for the first ride without a belt.",
+      "Seat Teddy",
+      "Sit Teddy facing the cushion. Gently press his back against the rear wall. Is there no gap behind his back? Then he is ready for the ride without a belt.",
     ]
   - [
-      "Fold the belt ends",
-      "For the next rides, take a fabric strip about 2 × 16 cm. Lay it across the wagon bed, about 10 cm wide. Fold both ends that stick out in the same direction.",
+      "Push and let go",
+      "Put your hand on the rear wall. Push the wagon gently and let go at once. It should reach the cushion by itself. If it does not, move the start closer and use it for every ride.",
     ]
   - [
-      "Tape the belt inside",
-      "🧑 With an adult, tape the ends inside the side walls at tummy height. Leave 2 cm in front of the tummy. For the last ride, move the belt up to the tummy. Use it only on a toy.",
+      "Measure the shift",
+      "Wait until the wagon stops. Lay the ruler on the side wall of the bed. Put zero at the rear wall. Look from above to see which number is level with Teddy’s back. That is the shift.",
+    ]
+  - [
+      "Cut and fold the belt",
+      "Cut a strip of cloth 2 × 16 cm. Fold 3 cm at both ends in the same direction. Is your wagon bed a different width? The strip should be 6 cm longer than its width.",
+    ]
+  - [
+      "Tape the belt in place",
+      "Put Teddy back against the rear wall. Run the belt above his legs from side to side. The folded ends point to the cushion. Tape them inside, 2 cm in front of his tummy. Do both ends hold?",
+    ]
+  - [
+      "Move the belt to the tummy",
+      "After the second ride, seat Teddy again. Peel off both ends. Move the belt until it touches his tummy and tape it again. His back stays at the wall. Ride a third time. Never put the belt on yourself or an animal.",
+    ]
+checks:
+  - [
+      Teddy did not move at all,
+      "Put smooth paper under him so that he slides more easily. Push a little harder. Then repeat all three rides in the same way.",
+    ]
+  - [
+      The belt came off,
+      "Do not count this ride. Press new tape onto both ends. Put Teddy back at the start and ride again.",
     ]

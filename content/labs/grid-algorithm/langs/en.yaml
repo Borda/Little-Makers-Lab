@@ -1,30 +1,32 @@
 title: Algorithm on a square grid
-question: 🔮 Predict – How many turns on each route to the treasure?
+question: 🔮 Predict – How many times will the block turn if you reorder the same arrows?
 materials:
-  - item: 📄 1 sheet of paper
+  - item: 📄 1 paper for the map
     detail: at least 17 × 17 cm
-  - item: 📄 4 paper cards
-    alternative: paper scraps
+  - item: 📄 1 coloured paper
+    detail: at least 16 × 8 cm
+  - item: 🧱 1 block
+    detail: with sides of 4 cm at most
 tools:
   - item: 📏 1 ruler
   - item: 🖊️ 1 marker
     alternative: pencil
-  - item: 🧱 1 block
-    detail: with 4 cm sides
+  - item: ✂️ Scissors
 steps:
-  - "Draw a 3 × 3 grid of 5 cm squares. Mark X at top right. Name the treasure."
-  - Draw two right and two up arrows, one per card. Copy row 1.
-  - "Start the block at bottom left and write a guess. Read left to right, one square per arrow."
-  - "✅ Note the finish and turns. The first step has no turn. Reset. Try rows 2 and 3."
+  - "Draw a 15 × 15 cm square. Mark 5 and 10 cm on each side and join opposite marks. Draw a cross at top right, the treasure."
+  - "Draw 4 cards, 4 × 4 cm, on coloured paper. Draw two right arrows and two up arrows. Cut them apart."
+  - "Guess and write the turns per row. Put the block at bottom left. Copy row A. Never turn a card."
+  - "Read from the left. Move one square per arrow. A new direction is a turn. ✅ Note the finish and turns. Reset the block, try B and C."
 rows: [Row, My guess, Finish and turns]
-variants: ["1", "2", "3"]
-reason: The block turns when the arrow changes, so order sets the turns. A floor robot follows steps too.
-help: Sit beside a friend. One moves the block, one counts turns.
+variants: [A, B, C]
+reason: "The block turns when the next arrow differs from the last. So the order changes the turns. Same arrows, so the same finish. Was your guess right? A floor robot follows order too."
+help: Put scissors away after cutting. In a pair, sit side by side to see the arrows alike.
+easier: A younger helper moves the block. You show them one arrow at a time.
+next: Now find the command that confuses a robot.
 challenges:
-  - "Call each turn."
-  - "Compare turns in 1 and 3."
-  - "Swap adjacent arrows. Predict turns."
-how: 🛠️ Build a route
+  child: Reset the block and lay the 4 arrows in a new order. By how many turns does the route differ from row C?
+  teen: Put a paper scrap on the middle square as a pond. Which rows drive into it? Guess, test, then go around it.
+how: 🛠️ Build a route of arrows
 why: 💡 Understand the algorithm
 test: 🧪 Test three routes
 improve: 🚀 Improve the route

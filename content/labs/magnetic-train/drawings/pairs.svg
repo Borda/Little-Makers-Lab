@@ -1,13 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 59">
-  <title>Three starting pole arrangements: north facing south, north facing north and south facing south</title>
-  <rect x="1" y="1" width="298" height="57" rx="4" fill="#ecf1f2"/>
-  <path d="M100 6v47m100-47v47" fill="none" stroke="#d1dde0" stroke-width="1.8"/>
-  <path d="M7 17h38v25H7zM55 17h38v25H55zM107 17h38v25h-38zM155 17h38v25h-38zM207 17h38v25h-38zM255 17h38v25h-38z" fill="#367f9a" stroke="#243e4d" stroke-width="1.4"/>
-  <path d="M26 17h19v25H26zM74 17h19v25H74zM126 17h19v25h-19zM155 17h19v25h-19zM207 17h19v25h-19zM274 17h19v25h-19z" fill="#c44545" stroke="#243e4d" stroke-width="1.4"/>
-  <text x="35.5" y="35" text-anchor="middle" fill="#fffaf1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">N</text>
-  <text x="64.5" y="35" text-anchor="middle" fill="#fffaf1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">S</text>
-  <text x="135.5" y="35" text-anchor="middle" fill="#fffaf1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">N</text>
-  <text x="164.5" y="35" text-anchor="middle" fill="#fffaf1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">N</text>
-  <text x="235.5" y="35" text-anchor="middle" fill="#fffaf1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">S</text>
-  <text x="264.5" y="35" text-anchor="middle" fill="#fffaf1" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">S</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 59" stroke-linecap="round" stroke-linejoin="round">
+  <title>The three starting pairs: N to S, N to N and S to S</title>
+  <rect x="1" y="1" width="298" height="57" rx="4" fill="#ECF1F2"/>
+  <path d="M100 7V52M200 7V52" fill="none" stroke="#B9CDD5" stroke-width="1.8"/>
+  <rect x="4" y="17" width="20" height="25" rx="0" fill="#2F7FC0" stroke="#1F4E86" stroke-width="1.4"/>
+  <rect x="24" y="17" width="20" height="25" rx="0" fill="#D64A3C" stroke="#9C2F22" stroke-width="1.4"/>
+  <text data-role="part" x="34" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">N</text>
+  <rect x="56" y="17" width="20" height="25" rx="0" fill="#2F7FC0" stroke="#1F4E86" stroke-width="1.4"/>
+  <rect x="76" y="17" width="20" height="25" rx="0" fill="#D64A3C" stroke="#9C2F22" stroke-width="1.4"/>
+  <text data-role="part" x="66" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">S</text>
+  <rect x="104" y="17" width="20" height="25" rx="0" fill="#2F7FC0" stroke="#1F4E86" stroke-width="1.4"/>
+  <rect x="124" y="17" width="20" height="25" rx="0" fill="#D64A3C" stroke="#9C2F22" stroke-width="1.4"/>
+  <text data-role="part" x="134" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">N</text>
+  <rect x="156" y="17" width="20" height="25" rx="0" fill="#D64A3C" stroke="#9C2F22" stroke-width="1.4"/>
+  <rect x="176" y="17" width="20" height="25" rx="0" fill="#2F7FC0" stroke="#1F4E86" stroke-width="1.4"/>
+  <text data-role="part" x="166" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">N</text>
+  <rect x="204" y="17" width="20" height="25" rx="0" fill="#D64A3C" stroke="#9C2F22" stroke-width="1.4"/>
+  <rect x="224" y="17" width="20" height="25" rx="0" fill="#2F7FC0" stroke="#1F4E86" stroke-width="1.4"/>
+  <text data-role="part" x="234" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">S</text>
+  <rect x="256" y="17" width="20" height="25" rx="0" fill="#2F7FC0" stroke="#1F4E86" stroke-width="1.4"/>
+  <rect x="276" y="17" width="20" height="25" rx="0" fill="#D64A3C" stroke="#9C2F22" stroke-width="1.4"/>
+  <text data-role="part" x="266" y="36" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">S</text>
 </svg>

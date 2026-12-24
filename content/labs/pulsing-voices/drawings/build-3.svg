@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" stroke-linecap="round" stroke-linejoin="round">
+  <title>Raised hand starts, lowered hand stops</title>
+  <rect x="0" y="0" width="400" height="230" rx="10" fill="#EFF6F9"/>
+  <g data-role="person" transform="translate(66 60) scale(1.05 1.05)">
+    <path d="M-48 60Q-48 27-29 23H-13Q4 27 6 60Z" fill="#F2B84B" stroke="#8A5A12" stroke-width="1.7"/>
+    <path d="M-29 12V26Q-21 32-13 26V12Z" fill="#E3A67C" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M-38-14C-38-32-8-34-4-18L-3-11L3-5Q3-2-1-2L-1 2L-1 6Q-2 15-14 14Q-38 14-38-14Z" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M-34 6Q-46-6-42-20Q-36-42-14-37Q0-34-2-19Q-12-19-18-23Q-18-12-24-8Q-26 4-34 6Z" fill="#7A4524" stroke="#5B3218" stroke-width="1.7"/>
+    <path d="M-23-6Q-29-7-28-1Q-27 4-22 2" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.5"/>
+    <path d="M-8-10V-7" fill="none" stroke="#153449" stroke-width="2.6"/>
+    <path d="M-7 4H-1.5" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+  </g>
+  <text data-role="part" x="43.95" y="110.73" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">A</text>
+  <path d="M110.0 53.5L340.0 53.5L340.0 62.5L110.0 62.5Z" fill="#F2B84B" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M110 72V112M340 72V112" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <path d="M110 112V124M110 118H340M340 112V124" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <g data-symbol="sections/clock" transform="translate(191 139) scale(0.5 0.5)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="28" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M59 34A27.1 27.1 0 0 1 11.5 49.7A30 30 0 0 0 59 34Z" fill="#2E968B"/>
+<path d="M8.2 26Q10.5 15.5 19.5 10.8" fill="none" stroke="#B5EBE3" stroke-width="2.2"/>
+<circle cx="32" cy="32" r="21.5" fill="#FFFAEF" stroke="#0B5A55"/>
+<path d="M32 14V15.5M50 32H48.5M32 50V48.5M14 32H15.5" fill="none" stroke="#2E968B" stroke-width="2.8"/>
+<path d="M32 32V21.5M32 32L41 37.4" fill="none" stroke="#153449" stroke-width="3.6"/>
+<circle cx="32" cy="32" r="3.2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+</g>
+<!-- end sections/clock -->
+  </g>
+  <text data-role="measure" x="237" y="150" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">5 s</text>
+  <g data-role="person" transform="translate(110 168) scale(0.8 0.8)">
+    <path d="M-24 62Q-26 28-12 25H12Q26 28 24 62Z" fill="#6CC08B" stroke="#1F6B45" stroke-width="1.7"/>
+    <path d="M-6 14V25Q0 31 6 25V14Z" fill="#E3A67C" stroke="#8F4A26" stroke-width="1.7"/>
+    <circle cx="-18" cy="-1" r="4" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.5"/>
+    <circle cx="18" cy="-1" r="4" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.5"/>
+    <path d="M-17-6Q-17-22 0-22Q17-22 17-6V2Q15 18 0 18Q-15 18-17 2Z" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M-18-3Q-22-27 0-28Q22-27 18-3Q15-13 9-14Q-3-10-12-13Q-17-10-18-3Z" fill="#D08A3C" stroke="#8A5A12" stroke-width="1.7"/>
+    <path d="M-7-3V0M7-3V0" fill="none" stroke="#153449" stroke-width="2.8"/>
+    <path d="M-5 9Q0 12 5 9" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M17 34L30 20L31-8" fill="none" stroke="#1F6B45" stroke-width="11"/>
+    <path d="M17 34L30 20L31-8" fill="none" stroke="#6CC08B" stroke-width="8"/>
+    <circle cx="31" cy="-13" r="5.5" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+  </g>
+  <g data-role="person" transform="translate(340 168) scale(0.8 0.8)">
+    <path d="M-24 62Q-26 28-12 25H12Q26 28 24 62Z" fill="#6CC08B" stroke="#1F6B45" stroke-width="1.7"/>
+    <path d="M-6 14V25Q0 31 6 25V14Z" fill="#E3A67C" stroke="#8F4A26" stroke-width="1.7"/>
+    <circle cx="-18" cy="-1" r="4" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.5"/>
+    <circle cx="18" cy="-1" r="4" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.5"/>
+    <path d="M-17-6Q-17-22 0-22Q17-22 17-6V2Q15 18 0 18Q-15 18-17 2Z" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M-18-3Q-22-27 0-28Q22-27 18-3Q15-13 9-14Q-3-10-12-13Q-17-10-18-3Z" fill="#D08A3C" stroke="#8A5A12" stroke-width="1.7"/>
+    <path d="M-7-3V0M7-3V0" fill="none" stroke="#153449" stroke-width="2.8"/>
+    <path d="M-5 9Q0 12 5 9" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+    <path d="M18 35L28 48L27 58" fill="none" stroke="#1F6B45" stroke-width="11"/>
+    <path d="M18 35L28 48L27 58" fill="none" stroke="#6CC08B" stroke-width="8"/>
+    <circle cx="27" cy="62" r="5.5" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+  </g>
+  <path d="M150 188L150 156M144.9 163.4L150 156L155.1 163.4" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M380 182L380 214M385.1 206.6L380 214L374.9 206.6" fill="none" stroke="#066E69" stroke-width="4"/>
+</svg>

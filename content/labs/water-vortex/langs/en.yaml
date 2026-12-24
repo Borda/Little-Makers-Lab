@@ -1,26 +1,29 @@
 title: Water vortex
-question: 🔮 Predict – How will the dip change once you lift out the spoon?
+question: 🔮 Predict – How will the water look when you spin it and lift the spoon?
 materials:
   - item: 💧 Cold water
-  - item: 📄 White paper behind the bowl
+    detail: about half a litre
+  - item: 📄 1 sheet of paper
+    detail: white, A4
 tools:
   - item: 🥣 Clear plastic bowl
-    detail: straight sides, Ø 14 cm
-  - item: 🥄 Spoon and 🍽️ tray
+    detail: straight sides, Ø 14 cm
+  - item: 🥄 Spoon, 🥛 mug and 🍽️ tray
   - item: 📏 Ruler, 🕒 stopwatch, ✏️ pencil
 steps:
-  - Put the bowl on the tray with paper behind it. Fill to 3 cm. Predict the surface shapes.
-  - Stir 6 circles in 3 s near the wall. Lift the spoon. 🧑 An adult starts the timer.
-  - Look right away from the side and slightly above. Sketch the surface from edge to edge.
-  - ⏳ Start each run with still water and stir the same way. Look at 3 s, then at 8 s in a new run. Sketch and compare with your guesses.
-rows: [Time, My shape, I see]
+  - Fold the paper in half. Bend a foot and tuck it under the bowl. Add 3 cm of water. Draw three guesses in the table.
+  - Wait for still water. Stir 6 quick circles one way, right by the wall. If water splashes, slow down.
+  - Lift the spoon straight up. Look from the side at once. Draw the line of the surface from wall to wall.
+  - ⏳ Let it settle, then stir the same way. Lift the spoon and start the 🕒 stopwatch. Look at 3 s, next run at 8 s.
+rows: [Time, My guess, I see]
 variants: [0 s, 3 s, 8 s]
-reason: Spinning water is pushed to the wall, so it stands higher there than in the middle. Friction with the bowl slows it, so the dip fades. Water in a spinning bucket does too.
-help: Help at the table and time the runs. Stop and wipe up if water splashes.
+reason: Spinning water pushes to the wall, so it stands higher there. Friction with the bowl slows it and the dip fades. Good guess? Stir water in a mug. Where is the dip?
+help: Stay close. The child pours and stirs alone. Wipe up spills at once, on the floor too.
 challenges:
-  - Point to the deepest spot.
-  - When can you no longer spot the dip?
-  - Guess the shape right after 3 stirs. Start still, keep pace.
+  child: How many seconds after you lift the spoon does the dip vanish?
+  teen: Choose 3 or 12 circles. Guess the dip, then compare it with 6 circles.
+easier: A younger helper counts the circles aloud and calls “up!” after the sixth.
+next: Water kept spinning by itself. What will syrup do?
 how: 🛠️ Get the water spinning
 why: 💡 Understand the vortex
 test: 🧪 Sketch the swirl
@@ -29,17 +32,31 @@ gap: Still water depth
 construction:
   - [
       "Choose a bowl",
-      "Set a tray on a level table. Measure across the centre of a clear, straight-sided bowl. It should be 14 cm across. Centre it on the tray and set a spoon beside it.",
+      "Put the tray on a level table and a clear, straight-sided bowl on it. Measure across the middle. Is it about 14 cm?",
     ]
   - [
-      "Stand up a backdrop",
-      "Stand white paper behind the bowl. Fold its bottom edge back to make a foot so it stands up by itself. Look through the bowl. Can you see white all the way across?",
+      "Stand up a white backdrop",
+      "Fold the A4 paper in half. Bend a 3 cm foot along a longer edge. Stand the paper on the tray and tuck the foot under the bowl. Does the paper stand by itself?",
     ]
   - [
-      "Check the depth",
-      "🧑 Add cold water with an adult. Stand a ruler upright in the bowl with zero on the bottom. Fill to the 3 cm mark. Take the ruler out and let the water settle.",
+      "Pour in the water",
+      "Stand the ruler against the outside of the bowl, zero down. Pour in cold water from the mug until it reaches 3 cm. Put the ruler away. ⏳ Wait for the surface to settle.",
     ]
   - [
-      "Find the spoon’s path",
-      "Dip the spoon near the wall, leaving a small gap. Check you can reach all the way round. 🧑 An adult gets the timer ready. Let the water settle before you start.",
+      "Spin the water",
+      "Dip the spoon in right by the wall. Stir 6 quick circles in one direction and count aloud. Does the spoon stay by the wall all the way?",
+    ]
+  - [
+      "Lift the spoon",
+      "After the sixth circle, lift the spoon straight up. For the 3 s and 8 s runs, start the 🕒 stopwatch with your other hand at the same moment. Is the whole spoon above the water?",
+    ]
+  - [
+      "Look and draw",
+      "Bend down until your eyes are just above the surface. Look through the wall at the white paper. Draw the line of the surface in the table. Where is it highest and where is it lowest?",
+    ]
+checks:
+  - [Water splashes out, "Stop and wipe it up. Top up to 3 cm. Then stir every run the same way, but more slowly."]
+  - [
+      You only see waves,
+      "The spoon went back and forth. Wait for still water. Then circle by the wall in one direction.",
     ]

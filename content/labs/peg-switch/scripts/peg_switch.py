@@ -1,16 +1,18 @@
 """Show a spring clothes peg interrupting a lamp circuit.
 
 Purpose: Let readers match the peg's contact faces and insulated leads to the materials on the card.
-Scope: Build a representative peg and one-cell kit from centimetres in out/geometry.json. The lower jaw
-    rests on the table and the upper jaw turns about the spring. Measure the folded contacts in each of
+Scope: Build a representative peg and one-cell kit from centimetres in out/geometry.json. The peg
+    lies on its side and one jaw turns about the upright spring. Measure the folded contacts in each of
     the three positions. The scene does not calculate contact resistance, spring forces or heat.
 Usage: Run make model peg-switch or make render peg-switch from the repository root.
-Outputs: Report contact overlap and open clearance and leave the resting circuit for the opening render.
+Outputs: Report contact overlap and open clearance and leave the peg at rest beside an empty holder
+    and an unlit bulb for the opening render.
 Failure: Raise ValueError on an invalid placement before the scene is published.
 Used by: The shared studio script for the lab and chapter illustration workflows.
 """
 
-from math import cos, isclose, pi, radians, sin
+from itertools import pairwise
+from math import cos, hypot, isclose, pi, radians, sin, sqrt
 
 import bpy
 from geometry import mesh_bounds
@@ -19,9 +21,9 @@ from studio import box, dimensions, light, material
 
 
 def _profile(name, points, width, finish):
-    """Extrude the side outline of one wooden jaw."""
+    """Extrude the side outline of one wooden jaw upwards from the table."""
     count = len(points)
-    vertices = [(x, y, z) for y in (-width / 2, width / 2) for x, z in points]
+    vertices = [(x, y, z) for z in (width, 0) for x, y in points]
     faces = [tuple(range(count)), tuple(range(2 * count - 1, count - 1, -1))]
     faces.extend((i, i + count, (i + 1) % count + count, (i + 1) % count) for i in range(count))
     mesh = bpy.data.meshes.new(name)
@@ -66,64 +68,89 @@ def _lead(name, points, radius, finish):
     bpy.context.collection.objects.link(bpy.data.objects.new(name, curve))
 
 
+def _strip(name, points, thickness, width, height, finish):
+    """Stand a folded foil strip on its edge along a path of centreline points."""
+    normals = []
+    for (x0, y0), (x1, y1) in pairwise(points):
+        length = hypot(x1 - x0, y1 - y0)
+        normals.append(Vector(((y0 - y1) / length, (x1 - x0) / length, 0)))
+    corners = []
+    for i, (x, y) in enumerate(points):
+        first, second = normals[max(i - 1, 0)], normals[min(i, len(normals) - 1)]
+        corner = (first + second) / (1 + first.dot(second)) * thickness / 2
+        corners.append([(x + side * corner.x, y + side * corner.y) for side in (-1, 1)])
+    ring = [(x, y, z) for left, right in corners for x, y in (left, right) for z in (height, height + width)]
+    faces = [(0, 1, 3, 2), tuple(len(ring) - 4 + i for i in (0, 2, 3, 1))]
+    for start in range(0, len(ring) - 4, 4):
+        faces.extend(
+            tuple(start + i for i in side) for side in ((0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3))
+        )
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(ring, [], faces)
+    mesh.update()
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    mesh.materials.append(finish)
+    return obj
+
+
 def _peg(d, wood, metal, tape):
-    """Assemble two wooden jaws, offset foil contacts and a wire spring."""
-    half = d["peg_length"] / 2
-    width, thickness, pivot = d["peg_width"], d["foil_thickness"], d["pivot_height"]
+    """Lay the peg on its side, wrap one foil strip over each jaw tip and tape it outside."""
+    half, width, thickness = d["peg_length"] / 2, d["peg_width"], d["foil_thickness"]
     peg_x = -3.2
     outline = [
-        (-half, pivot - 1.10),
-        (-1.30, pivot - 0.96),
-        (0.25, pivot - 0.84),
-        (half, pivot - 1.10),
-        (half, pivot - 0.49),
-        (0.55, pivot - 0.35),
-        (-0.62, pivot - 0.49),
-        (-1.49, pivot - thickness),
-        (-half, pivot - thickness),
+        (-half, -1.10),
+        (-1.30, -0.96),
+        (0.25, -0.84),
+        (half, -1.10),
+        (half, -0.49),
+        (0.55, -0.35),
+        (-0.62, -0.49),
+        (-1.49, -thickness),
+        (-half, -thickness),
     ]
     lower = _profile("Lower beech jaw", outline, width, wood)
-    upper = _profile("Upper beech jaw", [(x, 2 * pivot - z) for x, z in reversed(outline)], width, wood)
+    upper = _profile("Upper beech jaw", [(x, -y) for x, y in reversed(outline)], width, wood)
     lower.location.x = upper.location.x = peg_x
     radius = 0.46
     spring = []
     for i in range(121):
         angle = i * pi / 15
-        spring.append((peg_x + radius * cos(angle), -0.65 + 1.3 * i / 120, pivot + radius * sin(angle)))
+        spring.append((peg_x + radius * cos(angle), radius * sin(angle), 0.06 + 1.08 * i / 120))
     _lead("Wound steel spring", spring, 0.055, metal)
 
-    contact_x = peg_x - half + d["foil_width"] / 2 + 0.14
-    contacts = []
-    tabs = []
-    upper_parts = [upper]
+    inside, strip = d["foil_inside"], d["foil_strip_width"]
+    base = (width - strip) / 2
+    contacts, tabs, upper_parts = [], [], [upper]
     for side in (-1, 1):
-        center_y = side * d["foil_side_offset"]
-        center_z = pivot + side * thickness / 2
         contact = box(
-            "Folded foil contact",
-            (contact_x, center_y, center_z),
-            (d["foil_width"], d["foil_length"], thickness),
+            "Foil contact",
+            (peg_x - half + inside / 2, side * thickness / 2, width / 2),
+            (inside, thickness, strip),
             metal,
             0.003,
         )
         contacts.append(contact)
-        # Tape secures the rear margin to wood. The uncovered front faces can meet.
-        adhesive = box(
-            "Masking tape",
-            (contact_x + d["foil_width"] / 2 - 0.02, side * 0.26, pivot - side * 0.005),
-            (0.52, 0.56, 0.014),
-            tape,
-            0.004,
+        tip, bend, outer = -half - thickness / 2, -half + 1.2, 1.10 + thickness
+        used = inside + outer + (bend - tip)
+        tail = d["foil_length"] - used
+        if tail < 1.2:
+            raise ValueError("The foil needs a free tail for the clip")
+        run = tail * sqrt(0.5)
+        path = [(tip, thickness / 2), (tip, outer), (bend, outer - 0.04), (bend + run, outer - 0.04 + run)]
+        wrap = _strip("Foil strip", [(peg_x + x, side * y) for x, y in path], thickness, strip, base, metal)
+        patch_x = peg_x - half + 0.68
+        band = box(
+            "Tape outside", (patch_x, side * (1.10 + 2 * thickness), width / 2), (0.85, 0.014, 1.21), tape, 0.004
         )
-        tabs.append((contact_x, center_y + side * (d["foil_length"] / 2 - 0.25), center_z))
+        flap = box("Tape over the side", (patch_x, side * 0.68, width + 0.007), (0.85, 0.86, 0.014), tape, 0.004)
+        reach = tail - 0.25
+        grip = (peg_x + bend + reach * sqrt(0.5), side * (outer - 0.04 + reach * sqrt(0.5)), width / 2)
+        tabs.append((grip, side * pi / 4))
+        print(f"Free foil tail measures {tail:.2f} cm")
         if side > 0:
-            upper_parts.extend((contact, adhesive))
-    _check_contacts(d, contacts, upper_parts, (peg_x, 0, pivot))
-    for side, contact, (tip_x, tip_y, tip_z) in zip((-1, 1), contacts, tabs, strict=True):
-        (x0, x1), (y0, y1), (z0, z1) = mesh_bounds(contact)
-        if not (x0 < tip_x < x1 and y0 < tip_y < y1 and z0 < tip_z < z1 and side * tip_y > width / 2):
-            raise ValueError("A clip must grip a foil tab clear of the wooden jaws")
-        print(f"Foil clip tip lies {side * tip_y - width / 2:.2f} cm beyond the jaw edge")
+            upper_parts.extend((contact, wrap, band, flap))
+    _check_contacts(d, contacts, upper_parts, (peg_x, 0, 0))
     return tabs
 
 
@@ -134,23 +161,27 @@ def _check_contacts(d, contacts, upper_parts, hinge):
     originals = [part.matrix_world.copy() for part in upper_parts]
     around = Matrix.Translation(hinge)
     for label, angle in [("Rest", 0), ("Squeezed", d["open_angle_degrees"]), ("Released", 0)]:
-        motion = around @ Matrix.Rotation(radians(angle), 4, "Y") @ around.inverted()
+        motion = around @ Matrix.Rotation(-radians(angle), 4, "Z") @ around.inverted()
         for part, original in zip(upper_parts, originals, strict=True):
             part.matrix_world = motion @ original
         bpy.context.view_layer.update()
         (lx, ly, lz), (ux, uy, uz) = map(mesh_bounds, contacts)
         overlap_x = min(lx[1], ux[1]) - max(lx[0], ux[0])
-        overlap_y = min(ly[1], uy[1]) - max(ly[0], uy[0])
-        gap = uz[0] - lz[1]
-        if overlap_x <= 0 or overlap_y <= 0:
+        overlap_z = min(lz[1], uz[1]) - max(lz[0], uz[0])
+        gap = uy[0] - ly[1]
+        if overlap_x <= 0 or overlap_z <= 0:
             raise ValueError(f"{label}: foil pads must face one another")
         if (angle and gap < 0.25) or (not angle and not isclose(gap, 0, abs_tol=0.00001)):
             raise ValueError(f"{label}: unexpected clearance of {gap:.4f} cm")
-        print(f"{label}: foil overlap {overlap_x:.2f} × {overlap_y:.2f} cm, gap {abs(gap):.3f} cm")
+        print(f"{label}: foil overlap {overlap_x:.2f} × {overlap_z:.2f} cm, smallest gap {abs(gap):.3f} cm")
+    spread = d["peg_length"] / 2 * sin(radians(d["open_angle_degrees"]))
+    if spread >= 0.98:
+        raise ValueError("The handles must stay apart when squeezed")
+    print(f"Squeezed jaw tips stand {spread:.2f} cm apart")
 
 
 def _cell(d, body, metal, teal):
-    """Seat one AA between the holder's contact faces."""
+    """Check that one AA fits the holder, then lay it on the table beside the empty holder."""
     x, y = 4.7, 2.2
     width, depth = d["holder_length"], d["holder_depth"]
     cell_length, radius = d["cell_length"], d["cell_diameter"] / 2
@@ -172,14 +203,19 @@ def _cell(d, body, metal, teal):
         and isclose(mesh_bounds(end_faces[1])[0][0], negative, abs_tol=0.00001)
     ):
         raise ValueError("Both holder contacts must meet the AA")
+    loose = [shell, button]
     for offset in (-1.79, 1.79):
-        box("Polarity mark", (x + offset, y, z + radius), (0.46, 0.09, 0.018), metal, 0.007)
-    box("Plus mark", (x - 1.79, y, z + radius - 0.018), (0.09, 0.46, 0.057), metal, 0.007)
+        mark = box("Polarity mark", (x + offset, y, z + radius), (0.46, 0.09, 0.018), metal, 0.007)
+        loose.append(mark)
+    plus = box("Plus mark", (x - 1.79, y, z + radius - 0.018), (0.09, 0.46, 0.057), metal, 0.007)
     print(f"AA spans {negative - positive:.2f} cm and touches both holder terminals")
+    for part in (*loose, plus):
+        part.location.y += 2.15
+        part.location.z -= 0.25
 
 
 def _lamp(metal, orange, glass):
-    """Seat the frosted bulb upright above two socket terminals."""
+    """Seat the unlit bulb upright above two socket terminals."""
     x, y = 4.6, -2.05
     box("Socket base", (x, y, 0.22), (4.1, 2.35, 0.44), orange, 0.14)
     for z, radius, height, finish in [
@@ -193,23 +229,32 @@ def _lamp(metal, orange, glass):
         _cylinder("Lamp terminal", (x + end * 1.54, y, 0.61), 0.30, 0.34, metal)
     bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=0.84, location=(x, y, 2.02))
     bulb = bpy.context.object
-    bulb.name = "Lit bulb"
+    bulb.name = "Unlit bulb"
     bulb.data.materials.append(glass)
     bpy.ops.object.shade_smooth()
 
 
-def _clip(name, tip, direction, metal, sleeve, foil_thickness):
+def _clip(name, tip, angle, metal, sleeve, foil_thickness):
     """Show the two steel jaws and insulated boot of one crocodile clip."""
-    x, y, z = tip
     jaw_thickness = 0.11
+    parts = []
     for side in (-1, 1):
-        jaw_z = z + side * (foil_thickness + jaw_thickness) / 2
-        jaw = box(name + " steel jaw", (x, y + direction * 0.24, jaw_z), (0.35, 0.69, jaw_thickness), metal, 0.04)
-        contact_z = mesh_bounds(jaw)[2][side < 0]
-        if not isclose(contact_z, z + side * foil_thickness / 2, abs_tol=0.00001):
+        jaw = box(
+            name + " steel jaw",
+            (0.24, side * (foil_thickness + jaw_thickness) / 2, 0),
+            (0.69, jaw_thickness, 0.35),
+            metal,
+            0.04,
+        )
+        if not isclose(mesh_bounds(jaw)[1][side < 0], side * foil_thickness / 2, abs_tol=0.00001):
             raise ValueError(f"{name} must close against the foil")
-    box(name + " boot", (x, y + direction * 0.87, z), (0.54, 0.90, 0.38), sleeve, 0.15)
-    return (x, y + direction * 1.30, z)
+        parts.append(jaw)
+    parts.append(box(name + " boot", (0.87, 0, 0), (0.90, 0.38, 0.54), sleeve, 0.15))
+    place = Matrix.Translation(tip) @ Matrix.Rotation(angle, 4, "Z")
+    bpy.context.view_layer.update()
+    for part in parts:
+        part.matrix_world = place @ part.matrix_world
+    return tuple(place @ Vector((1.30, 0, 0)))
 
 
 def assemble() -> None:
@@ -224,19 +269,16 @@ def assemble() -> None:
     blue = material("Blue wire insulation", (0.018, 0.31, 0.66), (9, 9, 9), 0.001, 0.36)
     teal = material("Teal AA jacket", (0.016, 0.33, 0.38), (8, 8, 8), 0.002, 0.31)
     orange = material("Amber socket", (1.0, 0.28, 0.035), (8, 8, 8), 0.002, 0.32)
-    glass = material("Warm frosted bulb", (1.0, 0.83, 0.48), (22, 22, 22), 0.002, 0.19)
-    shader = glass.node_tree.nodes["Principled BSDF"]
-    shader.inputs["Emission Color"].default_value = (1, 0.68, 0.17, 1)
-    shader.inputs["Emission Strength"].default_value = 1.9
-    lower, upper = _peg(d, wood, metal, tape)
+    glass = material("Unlit frosted bulb", (0.90, 0.92, 0.93), (22, 22, 22), 0.002, 0.19)
+    (lower_grip, lower_angle), (upper_grip, upper_angle) = _peg(d, wood, metal, tape)
     _cell(d, charcoal, metal, teal)
     _lamp(metal, orange, glass)
 
     # The wires run from the cell through both separate contacts and the lamp back to the cell.
-    from_cell = _clip("Positive clip at top foil", upper, 1, metal, red, d["foil_thickness"])
-    to_lamp = _clip("Lower foil clip", lower, -1, metal, blue, d["foil_thickness"])
-    _lead("Cell to upper foil", [from_cell, (-4.2, 3.9, 0.3), (-0.9, 3.6, 0.14), (1.7, 2.2, 0.97)], 0.10, red)
-    _lead("Lower foil to lamp", [to_lamp, (-4.1, -4.18, 0.3), (0.8, -3.7, 0.13), (3.06, -2.05, 0.78)], 0.10, blue)
+    from_cell = _clip("Positive clip at upper foil", upper_grip, upper_angle, metal, red, d["foil_thickness"])
+    to_lamp = _clip("Lower foil clip", lower_grip, lower_angle, metal, blue, d["foil_thickness"])
+    _lead("Cell to upper foil", [from_cell, (-1.4, 3.7, 0.16), (0.6, 2.9, 0.4), (1.7, 2.2, 0.97)], 0.10, red)
+    _lead("Lower foil to lamp", [to_lamp, (-1.4, -3.7, 0.16), (1.2, -3.3, 0.13), (3.06, -2.05, 0.78)], 0.10, blue)
     _lead(
         "Lamp to cell", [(6.14, -2.05, 0.78), (7.94, -1.65, 0.20), (8.22, 0.47, 0.15), (7.7, 2.2, 0.97)], 0.10, charcoal
     )

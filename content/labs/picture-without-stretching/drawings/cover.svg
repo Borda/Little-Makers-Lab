@@ -1,16 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 213">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 213" stroke-linecap="round" stroke-linejoin="round">
+  <title>A ball and a sloping line on a grid of six by four cells</title>
   <g transform="translate(128 18)">
-    <rect x="-18" y="-10" width="300" height="196" rx="5" fill="#fdfcf7" stroke="#a1acb4" stroke-width="2"/>
-    <circle cx="88" cy="88" r="44" fill="#f6bf66" stroke="#6b3b13" stroke-width="4"/>
-    <path d="M132 132L220 44" fill="none" stroke="#235b6d" stroke-width="5" stroke-linecap="round"/>
-    <path d="M0 0H264V176H0ZM44 0V176M88 0V176M132 0V176M176 0V176M220 0V176M0 44H264M0 88H264M0 132H264" fill="none" stroke="#506c8c" stroke-width="1.5" opacity=".8"/>
-    <g fill="#255986" stroke="#fff" stroke-width="1.5">
-      <circle cx="44" cy="88" r="4.5"/>
-      <circle cx="88" cy="44" r="4.5"/>
-      <circle cx="132" cy="88" r="4.5"/>
-      <circle cx="88" cy="132" r="4.5"/>
-      <circle cx="132" cy="132" r="4.5"/>
-      <circle cx="220" cy="44" r="4.5"/>
-    </g>
+    <rect x="-18" y="-10" width="300" height="196" rx="5" fill="#FDFCF7" stroke="#A1ACB4" stroke-width="2"/>
+    <circle cx="88" cy="88" r="44" fill="#F6BF66" stroke="#8A5A12" stroke-width="4"/>
+    <path d="M0 0h264v176h-264ZM44 0v176M88 0v176M132 0v176M176 0v176M220 0v176M0 44h264M0 88h264M0 132h264" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+    <path d="M132 132l88 -88" fill="none" stroke="#0B5A55" stroke-width="5"/>
+    <circle cx="44" cy="88" r="5" fill="#1F4E86" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="88" cy="44" r="5" fill="#1F4E86" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="132" cy="88" r="5" fill="#1F4E86" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="88" cy="132" r="5" fill="#1F4E86" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="132" cy="132" r="5" fill="#1F4E86" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="220" cy="44" r="5" fill="#1F4E86" stroke="#FFFFFF" stroke-width="1.2"/>
   </g>
 </svg>

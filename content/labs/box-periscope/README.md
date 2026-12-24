@@ -2,32 +2,46 @@
 
 ## 📬 Family trial
 
-Cut two 28 × 4 cm strips from a recycled box. Mark a 4 × 4 cm square at each end of one strip and draw parallel rising diagonals. Use two intact flat plastic mirrors 6 × 5.6 cm across. For an optional contrast trial, use two smooth 6 × 5.6 cm pieces of card. Stretch an 8 × 8 cm square of kitchen foil over each, shinier side out. Fold the margins behind and tape them down. Retain protective frames. Line up the shorter edges with the diagonals, faces towards each other. Tape the backs to both side strips.
+An adult cuts two 21 × 5 cm sides from a recycled box. The child traces them from the sheet or draws them with a ruler. The marked side gets a 5 × 5 cm square at each end and a diagonal in each square, both sloping the same way. Use two intact flat plastic mirrors, 7 × 7 cm. A square mirror fits either way round and its edge matches the 7 cm diagonal. Keep a protective frame. A smaller square mirror stands in the middle of its line. For the foil route, stretch a 10 × 10 cm square of kitchen foil over each 7 × 7 cm card, shinier side out, and tape the margins behind.
 
-Tape a bold arrow to a wall 26 cm above a steady indoor table. Keep the eye 2 cm above the tabletop. Place the 20 cm high box close enough to hide the arrow. Try the unaided view, both reflectors and the top reflector covered with paper. Record the direction, a blur or no image. Remove the cover and check again. For a second demonstration have someone turn the arrow between guesses. A written message is an extra challenge.
+Stick tape to the back of each mirror along two opposite edges and bend the free halves backwards. The child can then stand a mirror on its line with one hand and press the tape with the other. The second side lands on the bent upper tapes and is pressed from the open ends.
+
+Tape the arrow to a wall with its centre 18 cm above a steady indoor table. Stand a box 12–15 cm tall in front of it and lean the periscope on the box. The child kneels with an eye just above the table. Compare the view without the periscope, through the mirrors and with a 16 × 10 cm paper cap folded over the top. Record the direction, a blur or nothing. The child chooses the direction of the arrow. A friend can turn it between guesses.
 
 Estimated additional cost is CZK 0–10 with reused packaging, paper, foil or intact household mirrors and existing tape and tools. Try borrowed compact mirrors if acrylic mirrors are unavailable. No purchase or test recorded.
 
 ## 📐 Geometry
 
-The [model](scripts/box_periscope.py) checks the fitted mirror edges and [dimensions](dimensions.yaml), obstruction of a direct ray and the two reflections of a centre ray to the same eye. The 45° faces are 24.00 cm apart. The box rises 8.09 cm above the unaided ray at its front edge, while the upper ray clears it by 6.00 cm. A sheet over the upper mirror intercepts the ray. The arrow sits on a wall. The two routes share the same nominal face geometry. The minimum foil margin is 1 cm on each side before folding. The model tests the ideal ray and the fit. It cannot predict how clearly the foil will show the arrow. Mirror attachment, field of view at a real eye and the legibility of a message still need a family trial.
+The [model](scripts/box_periscope.py) reads the [dimensions](dimensions.yaml) and passes these checks.
+
+| Check                                                    | Result (cm) |
+| -------------------------------------------------------- | ----------- |
+| Distance between the centres of the two 45° mirrors      | 16.00       |
+| Box top above the highest direct sight line to the arrow | 5.43        |
+| Visible height at the wall, for an arrow card 8 cm high  | 10.00       |
+| Lowest sight line to the card above the box top          | 0.25        |
+| Length of the paper cap over the 5 cm high upper opening | 5.50        |
+| Foil margin on each edge before folding                  | 1.50        |
+
+A box taller than 15 cm starts to hide the bottom of the arrow card, so 15 cm is the upper limit. From an eye 2.5 cm above the table a 12 cm box still hides the whole card, by 2.43 cm. The sheet holds the whole side at full size, so nothing has to be joined. The model tests ideal rays and the fit. It cannot predict how clearly foil shows the arrow. Taped joints, the slope a child achieves and the view of a real eye still need a family trial.
 
 ## 💡 Sources and precautions
 
-The [Exploratorium periscope activity](https://annex.exploratorium.edu/science-explorer/periscope.html) uses two mirrors at 45°. This version uses open cardboard side rails and tests the device with and without a single covered mirror.
+The [Exploratorium periscope activity](https://annex.exploratorium.edu/science-explorer/periscope.html) uses two mirrors at 45°. This version uses two open cardboard sides and compares the view with and without a paper cap over the top.
 
-The adult cuts cardboard and secures intact mirrors. Use plastic mirrors when available. Stop if a mirror slips, chips or cracks. Keep the periscope indoors and aim at the message in ordinary room light. [Exploratorium's instructions for adult and child construction](https://annex.exploratorium.edu/science-explorer/periscope.html).
+The adult cuts the cardboard and checks the joints. Use plastic mirrors when available. Stop if a mirror slips, chips or cracks. Keep the periscope indoors, aim at the arrow in ordinary room light and never point it at the sun. [Exploratorium's instructions for adult and child construction](https://annex.exploratorium.edu/science-explorer/periscope.html).
 
 ## 🔬 Checked science
 
 - Light reflects away from a mirror at the same angle at which it hits it.[^1]
-- In a periscope the light hits the top mirror at 45 degrees, bounces down to the second mirror and reflects into your eye.[^2] The card's rails and 24 cm gap are this lab's own geometry; the source builds a milk-carton version and notes a longer tube gives a smaller image.
-- Covering the top mirror breaks the light path, so the message disappears: this follows directly from the two-mirror path in the source, and no separate claim needs a source.
+- In a periscope the light hits the top mirror at 45 degrees, bounces down to the second mirror and reflects into your eye.[^2] The cardboard sides and the 16 cm gap are this lab's own geometry; the source builds a milk-carton version and notes a longer tube gives a smaller image.
+- Covering the top opening breaks the light path, so the arrow disappears: this follows directly from the two-mirror path in the source, and no separate claim needs a source.
 - Have an adult cut the cardboard and use intact mirrors, ideally plastic: the source asks a grown-up to do all the cutting, but gives no rule for glass mirrors, so the plastic advice is a design choice.
 - The direction of a reflection depends on the local surface angle. Wrinkles may blur the image, much like ripples on water.[^3] Kitchen foil is a household trial material. The cited optical principle does not guarantee a readable image.
 
 ## 📝 Changelog
 
+- **v5.0** — Add a simpler start and a link to *Mirrored film kaleidoscope*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v4.0** — Add the printable *Sides and secret arrows* sheet and revise the illustrated instructions.
 - **v3.0** — Add family play and discovery tasks to *Cardboard periscope* and revise the trial instructions.
 - **v2.0** — Add a kitchen foil build alongside mirrors and test the reflected arrow with the upper plate covered and uncovered.

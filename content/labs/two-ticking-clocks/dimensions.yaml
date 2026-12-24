@@ -1,6 +1,7 @@
-# Centimetres. Zero and the final graduation each have a half-centimetre margin.
-pitch: 1
-ticks: 25
-strip_width: 2
+# Centimetres. Each strip runs the whole length of an A4 sheet. The zero line lies 2 cm from the left end.
+strip_length: 29.7
+strip_width: 3
+zero_margin: 2
 paper_thickness: 0.02
 periods: [4, 6, 5]
+extra_period: 8

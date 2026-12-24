@@ -1,70 +1,43 @@
-"""Build a soap-film wand and its dip tray in the tabletop studio.
+"""Lay the open string loop in its tray of soapy water on the lawn.
 
-Purpose: Give the card an editable view of the string path through the two tubes and the opening between them.
-Scope: Import dimensions from the builder's prepared centimetre data. The wand shows the shared geometry for all
-    three paces. The coloured bubble shape represents one possible observation and is a static illustration.
+Purpose: Show the finished loop, opened to the distance that every trial uses, inside the tray it is dipped in.
+Scope: Import dimensions from the builder's prepared centimetre data. Measure the straws, the string path and the
+    clearance in the tray. The round bubbles above the grass are static decoration and show no walking pace.
 Usage: Run make model string-bubbles to measure the fit, or make render string-bubbles to inspect the two views.
-Outputs: Add the tube meshes, threaded loop, soap film, tray and lights before the studio saves the scene.
-Failure: Raise an error before publishing if the string cannot fit the tubes or the assembly cannot fit the tray.
+Outputs: Add the straw meshes, threaded loop, tray, solution, lawn, bubbles and lights before the studio saves the scene.
+Failure: Raise an error before publishing if the string cannot fit the straws or the open loop cannot fit the tray.
 Used by: The studio loader for the string bubbles experiment.
 """
 
-from math import cos, isclose, pi, sin
+from math import cos, isclose, pi, radians, sin, tau
+from random import Random
 
 import bpy
+from geometry import mesh_object
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
 
 def _tube(x, z, outer, inner, length, paper):
-    """Make an open-ended straw with a lumen the string can pass through."""
-    rings = [(outer, z), (outer, z + length), (inner, z + length), (inner, z)]
+    """Make an open-ended straw along the tray with a bore the string can pass through."""
+    rings = [(outer, -length / 2), (outer, length / 2), (inner, length / 2), (inner, -length / 2)]
     sides = 48
     vertices = [
-        (x + radius * cos(2 * pi * index / sides), radius * sin(2 * pi * index / sides), level)
-        for radius, level in rings
+        (x + radius * cos(tau * index / sides), along, z + radius * sin(tau * index / sides))
+        for radius, along in rings
         for index in range(sides)
     ]
     faces = [
-        (a * sides + index, a * sides + following, b * sides + following, b * sides + index)
+        (a * sides + index, b * sides + index, b * sides + (index + 1) % sides, a * sides + (index + 1) % sides)
         for a, b in ((0, 1), (1, 2), (2, 3), (3, 0))
         for index in range(sides)
-        for following in ((index + 1) % sides,)
     ]
-    mesh = bpy.data.meshes.new("Straw shell")
-    mesh.from_pydata(vertices, [], faces)
-    mesh.update()
-    straw = bpy.data.objects.new("Open drinking straw", mesh)
-    bpy.context.collection.objects.link(straw)
-    straw.data.materials.append(paper)
-    return straw
+    return mesh_object("Open drinking straw", vertices, faces, paper)
 
 
-def assemble() -> None:
-    """Fit the wand through its straws and onto the shallow tray."""
-    d = dimensions()
-    length, spread = d["straw_length"], d["opening"]
-    outer = d["straw_diameter"] / 2
-    inner = outer - d["straw_wall"]
-    radius = d["string_diameter"] / 2
-    paper = material("Saffron paper straws", (0.95, 0.44, 0.025), (18, 18, 2), 0.006)
-    twine = material("Cotton twine", (0.88, 0.80, 0.61), (36, 36, 36), 0.008)
-    tray_material = material("Deep teal tray", (0.02, 0.35, 0.35), (7, 7, 7), 0.009)
-    bench = material("Lilac work surface", (0.57, 0.56, 0.69), (10, 10, 10), 0.009)
-    z = 9
-    for side in (-1, 1):
-        straw = _tube(side * spread / 2, z, outer, inner, length, paper)
-        if not isclose(straw.dimensions.z, length, abs_tol=0.00001):
-            raise ValueError(f"{straw.name} length differs from the string path")
-    coords = [
-        (-spread / 2, 0, z),
-        (-spread / 2, 0, z + length),
-        (spread / 2, 0, z + length),
-        (spread / 2, 0, z),
-    ]
-    perimeter = sum((Vector(after) - Vector(before)).length for before, after in zip(coords, coords[1:] + coords[:1]))
-    if radius >= inner or not isclose(perimeter, d["string_cut"] - d["knot_allowance"]):
-        raise ValueError("The loop must pass through both straws with the ends reserved for a knot")
+def _loop(spread, length, level, radius, twine):
+    """Thread one closed cord through both straws and return its length."""
+    coords = [(side * spread / 2, end * length / 2, level) for side, end in ((-1, -1), (-1, 1), (1, 1), (1, -1))]
     curve = bpy.data.curves.new("Closed cord path", "CURVE")
     curve.dimensions = "3D"
     curve.bevel_depth = radius
@@ -76,73 +49,103 @@ def assemble() -> None:
     loop = bpy.data.objects.new("Threaded cotton loop", curve)
     bpy.context.collection.objects.link(loop)
     loop.data.materials.append(twine)
-    box("Knot", (2.5, 0, z), (0.46, 0.30, 0.36), twine, 0.12)
+    box("Knot", (2.5, length / 2, level + 0.05), (0.62, 0.46, 0.46), twine, 0.2)
+    return sum((Vector(after) - Vector(before)).length for before, after in zip(coords, coords[1:] + coords[:1]))
 
-    tray_w, tray_d = d["tray_inner"]
-    if tray_w < spread + 2 * outer or tray_d < length + 2 * radius:
-        raise ValueError("The horizontal frame must fit below the tray rim")
-    print(f"Loop {perimeter:g} cm; opening {spread:g} × {length:g} cm; tray {tray_w:g} × {tray_d:g} cm")
-    tray_y = -7
-    rim = 0.55
-    box("Tray base", (0, tray_y, 0.3), (tray_w + 2 * rim, tray_d + 2 * rim, 0.6), tray_material, 0.15)
+
+def _tray(width, depth, plastic):
+    """Build the open tray around its inner size and return the height of its floor."""
+    rim, base, wall = 0.55, 0.3, 2.4
+    box("Tray base", (0, 0, base / 2), (width + 2 * rim, depth + 2 * rim, base), plastic, 0.1)
     for side in (-1, 1):
-        box("Tray end", (side * (tray_w + rim) / 2, tray_y, 1.25), (rim, tray_d, 1.90), tray_material, 0.20)
-        box(
-            "Tray side",
-            (0, tray_y + side * (tray_d + rim) / 2, 1.25),
-            (tray_w + 2 * rim, rim, 1.90),
-            tray_material,
-            0.20,
-        )
-    solution = material("Soapy water", (0.14, 0.67, 0.62), (0.7, 0.7, 0.7), 0.004, 0.19)
-    box("Soap mixture", (0, tray_y, 0.75), (tray_w, tray_d, 0.30), solution, 0.09)
-    _film(spread, length, z)
-    box("Table", (0, 0, -1), (290, 240, 2), bench, 0.10)
-    light((-30, -22, 38), (0, 0, 9), 17000, 32)
-    light((26, 15, 30), (0, 0, 9), 9000, 25)
+        box("Tray end", (side * (width + rim) / 2, 0, wall / 2), (rim, depth + 2 * rim, wall), plastic, 0.2)
+        box("Tray side", (0, side * (depth + rim) / 2, wall / 2), (width + 2 * rim, rim, wall), plastic, 0.2)
+    return base
 
 
-def _film(spread, height, bottom):
-    """Curve an illustrative soap film back from the measured rectangular loop."""
-    segments = 40
-    rings = 20
-    # The film leaves each straw/cord edge in place, then becomes circular as it swells.
-    vertices = []
-    for row in range(rings):
-        t = row / rings
-        for col in range(segments):
-            angle = 2 * pi * col / segments
-            x, vertical = cos(angle), sin(angle)
-            squaring = (1 - t) / max(abs(x), abs(vertical)) + t
-            taper = cos(t * pi / 2)
-            vertices.append(
-                (
-                    x * squaring * taper * spread / 2,
-                    -19 * sin(t * pi / 2),
-                    bottom + height / 2 + vertical * squaring * taper * height / 2,
-                )
-            )
-    vertices.append((0, -19, bottom + height / 2))
-    faces = [
-        (row * segments + col, row * segments + nxt, (row + 1) * segments + nxt, (row + 1) * segments + col)
-        for row in range(rings - 1)
-        for col in range(segments)
-        for nxt in ((col + 1) % segments,)
-    ]
-    faces.extend(
-        ((rings - 1) * segments + col, (rings - 1) * segments + (col + 1) % segments, len(vertices) - 1)
-        for col in range(segments)
-    )
-    mesh = bpy.data.meshes.new("Swept soap film")
-    mesh.from_pydata(vertices, [], faces)
-    mesh.update()
-    film = bpy.data.objects.new("Bubble film illustration", mesh)
-    bpy.context.collection.objects.link(film)
-    for face in mesh.polygons:
+def _lawn(width, depth):
+    """Grow short grass blades around the tray and leave its footprint free."""
+    turf = material("Short turf", (0.09, 0.16, 0.03), (0.7, 0.9, 1), 0.4)
+    blades = material("Grass blades", (0.17, 0.36, 0.05), (3, 5, 3), 0.03)
+    box("Lawn floor", (0, 0, -1), (300, 300, 2), turf, 0)
+    rng = Random(7)
+    vertices: list[tuple[float, float, float]] = []
+    faces: list[tuple[int, ...]] = []
+    for _ in range(9000):
+        x, y = rng.uniform(-62, 62), rng.uniform(-75, 45)
+        if abs(x) < width / 2 + 1.8 and abs(y) < depth / 2 + 1.8:
+            continue
+        angle, tall = rng.uniform(0, tau), rng.uniform(1.4, 3.2)
+        across = Vector((cos(angle), sin(angle), 0)) * 0.13
+        lean = Vector((-sin(angle), cos(angle), 0)) * rng.uniform(0.1, 0.9)
+        root = Vector((x, y, -0.05))
+        middle, tip = root + lean * 0.4 + Vector((0, 0, tall * 0.6)), root + lean + Vector((0, 0, tall))
+        first = len(vertices)
+        vertices.extend(tuple(point) for point in (root - across, root + across, middle + across, tip, middle - across))
+        faces.append(tuple(range(first, first + 5)))
+    mesh_object("Lawn blades", vertices, faces, blades)
+
+
+def _bubble(center, radius, soap):
+    """Float one round bubble as a thin, clear shell."""
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=64, ring_count=32, radius=radius, location=center)
+    ball = bpy.context.object
+    ball.name = "Floating bubble"
+    ball.data.materials.append(soap)
+    for face in ball.data.polygons:
         face.use_smooth = True
-    soap = material("Soap film", (0.27, 0.72, 0.62), (1, 1, 1), 0.002, 0.15)
-    shader = soap.node_tree.nodes.get("Principled BSDF")
-    shader.inputs["Transmission Weight"].default_value = 0.35
-    shader.inputs["Coat Weight"].default_value = 0.7
-    shader.inputs["Thin Film Thickness"].default_value = 370
-    film.data.materials.append(soap)
+
+
+def _soap_skin():
+    """Return a clear skin that turns white and coloured only towards its rim."""
+    soap = material("Soap skin", (0.8, 0.93, 1), (1, 1, 1), 0, 0.03, finish="glass")
+    tree = soap.node_tree
+    shader = tree.nodes.get("Principled BSDF")
+    shader.inputs["Transmission Weight"].default_value = 0
+    shader.inputs["Thin Film Thickness"].default_value = 420
+    edge = tree.nodes.new("ShaderNodeLayerWeight")
+    edge.inputs["Blend"].default_value = 0.25
+    span = tree.nodes.new("ShaderNodeMapRange")
+    span.inputs["To Min"].default_value = 0.03
+    span.inputs["To Max"].default_value = 0.85
+    tree.links.new(edge.outputs["Facing"], span.inputs["Value"])
+    tree.links.new(span.outputs["Result"], shader.inputs["Alpha"])
+    return soap
+
+
+def assemble() -> None:
+    """Fit the string through its straws and the open loop into the shallow tray."""
+    d = dimensions()
+    length, spread = d["straw_length"], d["opening"]
+    outer, radius = d["straw_diameter"] / 2, d["string_diameter"] / 2
+    inner = outer - d["straw_wall"]
+    width, depth = d["tray_inner"]
+    paper = material("Saffron paper straws", (0.95, 0.44, 0.025), (18, 18, 2), 0.006)
+    twine = material("Coral cotton twine", (0.83, 0.14, 0.041), (8, 8, 13), 0.008)
+    plastic = material("Teal plastic tray", (0.02, 0.35, 0.35), (7, 7, 7), 0.004)
+    surface = _tray(width, depth, plastic) + 0.5
+    # The light straws float, so the whole cord stays in view just above the solution.
+    level = surface + radius + 0.05
+    for side in (-1, 1):
+        straw = _tube(side * spread / 2, level, outer, inner, length, paper)
+        if not isclose(straw.dimensions.y, length, abs_tol=0.00001):
+            raise ValueError(f"{straw.name} length differs from the string path")
+    perimeter = _loop(spread, length, level, radius, twine)
+    if radius >= inner or not isclose(perimeter, d["string_cut"] - d["knot_allowance"]):
+        raise ValueError("The loop must pass through both straws with the ends reserved for a knot")
+    if width < spread + 2 * outer or depth < length + 2 * radius:
+        raise ValueError("The open loop must fit inside the tray")
+    print(f"Loop {perimeter:g} cm; opening {spread:g} × {length:g} cm; tray {width:g} × {depth:g} cm")
+    print(
+        f"Clearance {(width - spread) / 2 - outer:.1f} cm at each end and {(depth - length) / 2 - radius:.1f} cm at each side"
+    )
+    solution = material("Soapy water", (0.55, 0.80, 0.86), (0.7, 0.7, 0.7), 0.002, 0.12)
+    box("Soap mixture", (0, 0, surface - 0.25), (width, depth, 0.5), solution, 0)
+    _lawn(width, depth)
+    soap = _soap_skin()
+    for center, size in (((-19, -9, 10), 3.6), ((-19, 6, 7), 2.0), ((19, -13, 10), 2.7)):
+        _bubble(center, size, soap)
+    bpy.ops.object.light_add(type="SUN", rotation=(radians(38), radians(-24), pi / 5))
+    bpy.context.object.data.energy = 4.6
+    bpy.context.object.data.angle = radians(3)
+    light((-30, 30, 45), (0, 0, 0), 9000, 40)

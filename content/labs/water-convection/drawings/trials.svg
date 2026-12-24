@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="81" viewBox="0 0 240 81">
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="65" viewBox="0 16 240 65">
   <title>Same water level and cube in three temperature trials</title>
   <defs>
     <g id="vessel">
@@ -22,7 +22,7 @@
   <circle cx="63" cy="48" r="3" fill="#267cb2"/>
   <circle cx="140" cy="48" r="3" fill="#478471"/>
   <circle cx="217" cy="48" r="3" fill="#bd573a"/>
-  <text x="35" y="78" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">1</text>
-  <text x="112" y="78" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">2</text>
-  <text x="189" y="78" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">3</text>
+  <text data-role="part" x="35" y="78" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">1</text>
+  <text data-role="part" x="112" y="78" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">2</text>
+  <text data-role="part" x="189" y="78" fill="#163751" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="16" font-weight="bold">3</text>
 </svg>

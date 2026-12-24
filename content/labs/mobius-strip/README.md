@@ -4,13 +4,15 @@ Predict how many trips around each loop bring a continuous pencil line back to i
 
 ## 📐 Evidence
 
-The [University of Wisconsin physics museum](https://www.physics.wisc.edu/ingersollmuseum/exhibits/mechanics/mobiusstrip/) shows how a half-twist gives the strip one side that can be traced with a line. This card adds zero- and full-turn controls. Count seam crossings from a dot just past the tape until the pencil reaches the original dot on the same paper surface.
+The [University of Wisconsin physics museum](https://www.physics.wisc.edu/ingersollmuseum/exhibits/mechanics/mobiusstrip/) shows how a half-twist gives the strip one side that can be traced with a line. This card adds zero- and full-turn controls. Count seam crossings from a dot beside the join until the pencil reaches the original dot on the same paper surface.
 
 In the 3D model each ribbon measures 28 cm along its middle and 3 cm across. The butt seam closes in all three trials. The end cross sections align directly for A and C and in reverse order for B. The traced face returns after 1, 2 and 1 laps respectively. The model describes a smoothly twisted ideal strip. Real paper may bend and crease unevenly. Tape adhesion, physical handling and A4 printing remain to be tried.
 
+A cross at the top of both ends of the front shows the turn before the test. The crosses meet at the join of A and C. On B a cross meets blank paper. In the drawings the back of the paper is shaded darker so that the turn is visible; real paper is the same colour on both sides. The belt in the explanation is the same construction in another material: a flat strip closed after a half turn.
+
 ## 🧰 Supplies and site
 
-Work on a dry indoor table. Paper and short strips of paper tape cost an estimated CZK 0–15. Use a household pencil, ruler and round-tipped scissors. The figure is a planning estimate, with no purchase recorded. An adult helps with scissors. Stop and re-tape the join if it lifts.
+Work on a dry indoor table. Paper and eight 3 cm pieces of paper tape cost an estimated CZK 0–15. Six pieces join loops A to C and two are for the chosen strip D. Use a household pencil, a trouser belt if there is one, a 30 cm ruler and round-tipped scissors. The figure is a planning estimate, with no purchase recorded. An adult helps with scissors. Stop and re-tape the join if it lifts.
 
 ## 🔬 Checked science
 
@@ -20,6 +22,7 @@ Work on a dry indoor table. Paper and short strips of paper tape cost an estimat
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Paper flexagon*. Redraw the illustrations in the shared style. Revise the steps, supplies and explanation.
 - **v2.0** — Add family play and discovery tasks to *Möbius strip* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Add checked-science sources and have an adult cut the three strips, with labelled strips A to C.

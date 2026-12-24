@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 122" stroke-linecap="round" stroke-linejoin="round">
+  <title>A lander on level ground and a lander with one foot in a crater</title>
+  <rect x="0" y="0" width="226" height="122" rx="8" fill="#EAF1F6" stroke="none" stroke-width="0"/>
+  <rect x="234" y="0" width="226" height="122" rx="8" fill="#EAF1F6" stroke="none" stroke-width="0"/>
+  <path d="M0 94H226V122H0Z" fill="#C9BBAE" stroke="none" stroke-width="0"/>
+  <path d="M0 94H226" fill="none" stroke="#6B5A52" stroke-width="3"/>
+  <path d="M234 94H350C358 94 362 109 376 109H398C412 109 416 94 424 94H460V122H234Z" fill="#C9BBAE" stroke="none" stroke-width="0"/>
+  <path d="M234 94H350C358 94 362 109 376 109H398C412 109 416 94 424 94H460" fill="none" stroke="#6B5A52" stroke-width="3"/>
+  <g transform="translate(113 91)">
+    <path d="M-16 -26L-40 -3M16 -26L40 -3M-14 -34L-32 -11M14 -34L32 -11" fill="none" stroke="#4A6273" stroke-width="4"/>
+    <path d="M-49 0H-31M31 0H49" fill="none" stroke="#4A6273" stroke-width="6"/>
+    <path d="M-7 -24L-11 -12H11L7 -24Z" fill="#B9C8D1" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-24 -44H24L18 -24H-18Z" fill="#F4C54A" stroke="#8A5A12" stroke-width="2.5"/>
+    <path d="M8 -44H24L18 -24H4Z" fill="#DE9F2F" stroke="none" stroke-width="0"/>
+    <path d="M-20 -44L-15 -72H15L20 -44Z" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.5"/>
+    <path d="M8 -72H15L20 -44H11Z" fill="#D3E0E7" stroke="none" stroke-width="0"/>
+    <circle cx="-2" cy="-58" r="6.5" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+    <path d="M0 -72V-84M-8 -84H8" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  </g>
+  <g transform="translate(308 91) rotate(10.8067)">
+    <g transform="translate(40 0)">
+      <path d="M-16 -26L-40 -3M16 -26L40 -3M-14 -34L-32 -11M14 -34L32 -11" fill="none" stroke="#4A6273" stroke-width="4"/>
+      <path d="M-49 0H-31M31 0H49" fill="none" stroke="#4A6273" stroke-width="6"/>
+      <path d="M-7 -24L-11 -12H11L7 -24Z" fill="#B9C8D1" stroke="#4A6273" stroke-width="2"/>
+      <path d="M-24 -44H24L18 -24H-18Z" fill="#F4C54A" stroke="#8A5A12" stroke-width="2.5"/>
+      <path d="M8 -44H24L18 -24H4Z" fill="#DE9F2F" stroke="none" stroke-width="0"/>
+      <path d="M-20 -44L-15 -72H15L20 -44Z" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.5"/>
+      <path d="M8 -72H15L20 -44H11Z" fill="#D3E0E7" stroke="none" stroke-width="0"/>
+      <circle cx="-2" cy="-58" r="6.5" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+      <path d="M0 -72V-84M-8 -84H8" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

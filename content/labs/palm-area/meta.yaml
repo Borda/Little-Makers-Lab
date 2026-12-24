@@ -1,13 +1,15 @@
-version: v2.0
+version: v3.0
 model: palm-area
 views:
   preview: { position: [0, -18, 30], target: [0, 0, 0], scale: 31, size: [1440, 880] }
-  lab: { position: [0, -24, 30], target: [0, 0, 0], scale: 33, size: [1440, 760] }
-minutes: 20
+  lab: { position: [0, -24, 30], target: [0, 0, 0], scale: 46, size: [1440, 700] }
+minutes: 30
 age: 7–12
+next: tangram-cat
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 × 1 cm
 comparison: drawings/partial-squares.svg
+craft: drawings/craft.svg

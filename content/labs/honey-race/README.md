@@ -2,9 +2,11 @@
 
 ## 🧪 Family trial
 
-Compare equal half-teaspoon portions of liquid honey from the same jar. Chill one cup in the fridge and warm the other in lukewarm tap water without diluting the honey. Place the two portions side by side on a level, dry plate. Mark the common start with tape on the side. Raise the end nearest the drops with a 4 cm book and time one minute from the tilt. Measure along the plate from the common start to the front of each trail. Clean and dry the plate between three paired runs. Keep the bath and chilled cup conditions consistent. Swap the lanes between runs to check for a sideways slope.
+Compare equal half-teaspoon portions of liquid honey from the same jar. Chill one cup in the fridge and warm the other in lukewarm tap water without diluting the honey. Place the two portions side by side on a level, dry plate. Mark the common start with tape on the side. Raise the end nearest the drops with a 4 cm book and time one minute from the tilt. Then slide the book out and lay the plate flat, so the honey slows almost to a stop while the child measures from the common start to the front of each trail. Clean and dry the plate between three paired runs. Keep the bath and chilled cup conditions consistent. Swap the lanes between runs to check for a sideways slope.
 
 Honey usually flows more readily as its temperature rises. Composition and crystals also affect its resistance to flowing. A one-minute trail length compares the two samples under these conditions. It is not a measurement of absolute viscosity. [Review of honey rheology](https://pmc.ncbi.nlm.nih.gov/articles/PMC8391245/) and [measured temperature effects](https://pmc.ncbi.nlm.nih.gov/articles/PMC4745488/).
+
+The child aged 7–12 does the whole race. An adult only prepares the lukewarm bath and checks that the empty plate does not slip. The 35 minutes cover 15 minutes of cooling and warming, during which the support is tried, and three runs with washing of about 6 minutes each. Three runs use one and a half of the two teaspoons in each cup. The remaining half teaspoon is enough for the oldest group's run on a lower book.
 
 ## 🏠 Supplies and site
 
@@ -21,6 +23,7 @@ The [model](scripts/honey_race.py) checks the illustrated [22 × 16 cm plate](di
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Two lava flows*. Set the time to 35 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *Honey race* and revise the trial instructions.
 - **v2.1** — Shorten the Czech room-temperature race challenge to keep the guide on two pages.
 - **v2.0** — Replace the lower-support challenge with a ketchup-against-honey race at room temperature.

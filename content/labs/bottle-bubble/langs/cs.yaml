@@ -2,44 +2,62 @@ title: Bublina na hrdle
 question: 🔮 Odhadni – Kam se vyboulí blána, když lahev ohřeješ dlaněmi?
 materials:
   - item: 🍼 3 stejné pevné PET lahve
-    detail: prázdné a pokojově teplé, bez víček
-  - item: 🧴 Roztok do bublifuku
+    detail: 500 ml, prázdné, pokojově teplé, bez víček
+  - item: 🫧 Roztok do bublifuku
   - item: 💧 Studená voda
 tools:
   - item: 🥣 Miska, 🥏 talířek a 🍽️ tác
-  - item: 🥽 Ochranné brýle a ⏳ stopky
+    detail: lahev se do misky vejde celým dnem
+  - item: 🥽 Ochranné brýle a 🕒 stopky
+  - item: ✏️ Tužka
 steps:
-  - 🧑 Nasaď si brýle. Na tác dej talířek s roztokem a misku se 3 cm studené vody.
-  - Před každým pokusem namoč hrdlo do roztoku. Lahev zvedni hrdlem vzhůru.
-  - První nech na tácu. Druhou hřej dlaněmi bez mačkání. Třetí drž v misce za hrdlo. Vyber pokus, ve kterém čekáš první pohyb blány.
-  - ✅ Po 30 s nakresli tvar blány. Praskne-li dřív, zkus pokus s novou.
+  - 🧑 Dospělý nalije na talířek roztok a do misky 3 cm studené vody. Nasaď si brýle.
+  - Nakresli tři tipy. Před každým pokusem namoč celý okraj hrdla do roztoku a lahev otoč.
+  - Lahev 1 nech na tácu. Lahev 2 obejmi dlaněmi a nemačkej. Lahev 3 přitlač za hrdlo ke dnu misky.
+  - ✅ U každé sleduj 30 s hrdlo z boku a nakresli blánu. Praskla? Namoč znovu.
 rows: [Lahev, Můj tip, Tvar blány]
 variants: [1 · Na tácu, 2 · V dlaních, 3 · Ve vodě]
-reason: Ohřátý vzduch zabere víc místa a vyduje blánu ven. Chladnutím se stáhne.
-help: Dohlížejte u vody. Roztok držte dál od očí a úst. Při rozlití zastavte a tác utřete.
+reason: Dlaně ohřály vzduch. Zabral víc místa, a tak vytlačil blánu ven. Ve vodě vychladl a smrštil se, a tak blána klesla. Vyšel ti tip? Stejně se v lednici zmenší balonek.
+help: Nalijte roztok i vodu a buďte poblíž. Roztok nepatří do očí ani úst. Při rozlití zastavte a tác utřete.
 challenges:
-  - Ukaž rukou, kam se blána vyklene.
-  - První pohyb v dlaních za kolik s?
-  - Tipni čas s jednou dlaní. Obnov blánu a nemačkej.
+  young: Ukaž rukou, jak se blána v dlaních mění.
+  child: Kolik sekund trvá první pohyb s jednou dlaní a kolik se dvěma?
+  teen: Dej do misky vlažnou vodu z kohoutku. Tipni tvar a ověř ho.
+easier: Zkus jen lahev 1 a 2. Čas ti někdo nahlas odpočítá.
+next: Vzduch pohnul blánou. Co pohne obarvenou vodou?
 how: 🛠️ Připrav blánu
-why: 💡 Pochop rozpínání vzduchu
+why: 💡 Pochop pohyb blány
 test: 🧪 Sleduj tvar blány
 improve: 🚀 Vylepši pozorování
 gap: Objem lahve
 construction:
   - [
-      "Nasaď si brýle",
-      "🧑 S dospělým připrav tři stejné pevné PET lahve bez víček. Nech je prázdné při pokojové teplotě. Nasaď si brýle, roztok drž dál od očí a úst.",
-    ]
-  - [
-      "Rozděl tác",
-      "🧑 Na jednu stranu tácu dej talířek s tenkou vrstvou roztoku, na druhou misku se 3 cm studené vody. S dospělým zkontroluj, že mezi nimi zbývá místo pro lahev.",
+      "Připrav tác",
+      "🧑 Dospělý zakryje roztokem dno talířku a nalije do misky 3 cm studené vody. Nasaď si brýle. Lahev 1 postav na tác mezi talířek a misku. Lahve 2 a 3 nech vedle.",
     ]
   - [
       "Namoč celý okraj",
-      "Otoč první lahev dnem vzhůru. Spusť ji kolmo k talířku, až se celý okraj hrdla dotkne roztoku. Zvedni ji bez mačkání a otoč hrdlem nahoru.",
+      "Chyť lahev 1 blízko dna a otoč ji hrdlem dolů. Spusť ji rovně na talířek. Celý okraj hrdla se musí dotknout roztoku. Zvedni ji rovně nahoru.",
     ]
   - [
       "Najdi lesklou blánu",
-      "Postav první lahev na tác. Je přes celý otvor vidět lesklá blána? Když praskne, namoč hrdlo znovu. Další lahve namoč až těsně před jejich pokusem.",
+      "Pomalu otoč lahev hrdlem vzhůru. Vidíš přes celý otvor lesklou blánu? Když ne, namoč okraj znovu.",
+    ]
+  - [
+      "Sleduj lahev 1",
+      "Postav lahev 1 na tác a pusť ji. Zapni stopky. Dívej se na hrdlo 30 s z boku, ne shora. Nakresli tvar blány do tabulky.",
+    ]
+  - [
+      "Obejmi lahev 2",
+      "Lahev 1 postav vedle tácu. Namoč okraj lahve 2 a postav ji na tác. Obejmi ji oběma dlaněmi. Drž ji zlehka, aby se plast nepromáčkl. Sleduj blánu 30 s a nakresli ji.",
+    ]
+  - [
+      "Ochlaď lahev 3",
+      "Lahev 2 postav vedle tácu. Namoč okraj lahve 3 a postav ji do misky. Dvěma prsty ji za hrdlo přitlač ke dnu, aby neplavala. Sleduj blánu 30 s a nakresli ji. Nakonec si umyj ruce.",
+    ]
+checks:
+  - ["Hrdlo je prázdné", "Blána praskla. Namoč celý okraj znovu, zvedej lahev pomalu a otoč ji bez trhnutí."]
+  - [
+      "Bok lahve je promáčklý",
+      "Blánu vytlačil stisk, ne teplo. Povol prsty, počkej, až se plast narovná, a začni s novou blánou.",
     ]

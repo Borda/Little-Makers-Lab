@@ -19,7 +19,10 @@ shoulder_clear: 1.0
 tape_length: 13
 tape_width: 1.2
 tape_overlap: 1
-sheet: [28, 13]
+# An A4 sheet glued to card. The 17 × 21.5 cm drawing starts 2 cm from the left and 6 cm from the top.
+sheet: [21, 29.7]
+sheet_origin: [2, 6]
+sheet_centres: [[14.8, 2.2], [4.2, 17], [6.2, 6.2]]
 sheet_margin: 0.5
 mark_width: 0.15
 

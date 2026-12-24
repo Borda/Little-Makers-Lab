@@ -1,25 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="292" viewBox="0 0 600 292">
-  <title>Three equal gaps marked from the bar magnet to the centre of the compass</title>
-  <rect data-map="hide" width="600" height="292" rx="20" fill="#DCF0F1"/>
-  <rect x="101" y="12" width="398" height="268" rx="8" fill="#FFFDF5" stroke="#90BBC5" stroke-width="3"/>
-  <path d="M228 108H174M372 108H426M300 126V180" fill="none" stroke="#617285" stroke-width="2.5" stroke-dasharray="6 6"/>
-  <path d="M228 90V82M372 90V82M426 108V82M372 82H426" fill="none" stroke="#14586F" stroke-width="3"/>
-  <path d="M375 78V87M423 78V87" fill="none" stroke="#14586F" stroke-width="3"/>
-  <path d="M234 90H300V126H234Q228 126 228 120V96Q228 90 234 90Z" fill="#2869AE" stroke="#153449" stroke-width="3"/>
-  <path d="M300 90H366Q372 90 372 96V120Q372 126 366 126H300Z" fill="#C64F47" stroke="#153449" stroke-width="3"/>
-  <circle cx="174" cy="108" r="5" fill="#153449"/>
-  <circle cx="426" cy="108" r="5" fill="#153449"/>
-  <circle cx="300" cy="180" r="36" fill="#153449"/>
-  <circle cx="300" cy="180" r="31" fill="#C58438"/>
-  <circle cx="300" cy="180" r="27" fill="#355B6D"/>
-  <path d="M300 174L278 180L300 186Z" fill="#F36D60"/>
-  <path d="M300 174L322 180L300 186Z" fill="#FFF3D1"/>
-  <path d="M300 157V162M300 198V203M276 180H281M319 180H324" stroke="#F6EEDA" stroke-width="2"/>
-  <circle cx="300" cy="180" r="4" fill="#EDBF66"/>
-  <text x="399" y="69" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="33" font-weight="bold" fill="#153449">3 cm</text>
-  <text x="174" y="151" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" fill="#153449">1</text>
-  <text x="300" y="248" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" fill="#153449">2</text>
-  <text x="426" y="151" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="29" font-weight="bold" fill="#153449">3</text>
-  <text x="265" y="117" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">S</text>
-  <text x="335" y="117" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">N</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" stroke-linecap="round" stroke-linejoin="round">
+  <title>Map with a bar magnet and three crosses, the compass waits beside the paper</title>
+  <rect data-map="hide" x="0" y="0" width="600" height="280" rx="20" fill="#DCEBEE"/>
+  <rect x="55" y="6.8" width="378" height="266.4" rx="4" fill="#FFFDF5" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M73.0 140H163.0M118 95.0V185.0" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M199.0 212H289.0M244 167.0V257.0" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M325.0 140H415.0M370 95.0V185.0" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <rect x="172" y="122" width="72" height="36" rx="3" fill="#2869AE" stroke="#1F4E86" stroke-width="2.5"/>
+  <text data-role="part" x="208" y="151.16" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">S</text>
+  <rect x="244" y="122" width="72" height="36" rx="3" fill="#D9503C" stroke="#9C2F22" stroke-width="2.5"/>
+  <text data-role="part" x="280" y="151.16" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">N</text>
+  <text data-role="part" x="92" y="126" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1</text>
+  <text data-role="part" x="268" y="248" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2</text>
+  <text data-role="part" x="394" y="176" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3</text>
+  <g data-role="dimension">
+    <path d="M316 108L370 108M316 102L316 114M370 102L370 114" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="343" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">3 cm</text>
+  </g>
+  <circle cx="492.4" cy="185" r="34.8" fill="#E0A24A" stroke="#8A5A12" stroke-width="2.5"/>
+  <circle cx="492.4" cy="185" r="28.8" fill="#F4FAFC" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M496.8 188.1L477.9 205.6L488.0 181.9Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.2"/>
+  <path d="M496.8 188.1L506.9 164.4L488.0 181.9Z" fill="#D9503C" stroke="#9C2F22" stroke-width="1.2"/>
+  <circle cx="492.4" cy="185" r="3.34" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
 </svg>

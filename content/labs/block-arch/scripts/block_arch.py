@@ -44,11 +44,12 @@ def assemble() -> None:
         [(0, 1, 3, 2), (2, 3, 5, 4), (4, 5, 7, 6)],
         paper,
     )
-    # The pull tab joins the form ahead of the wedge faces, leaving both feet on the table.
+    # The pull tab ends ahead of the wedge faces, leaving both feet on the table.
+    tab_back = form_front + d["tab_overlap"]
     sheet = box(
-        "Sliding card base",
-        (0, form_front + depth / 2, d["card_thickness"] / 2),
-        (d["opening"], depth, d["card_thickness"]),
+        "Pull tab",
+        (0, tab_back - d["tab_length"] / 2, d["card_thickness"] / 2),
+        (d["opening"], d["tab_length"], d["card_thickness"]),
         paper,
         0.01,
     )
@@ -79,10 +80,14 @@ def assemble() -> None:
             if (Vector((part.x, part.z)) - Vector((contact[edge].x, contact[edge].z))).length > 0.00001:
                 raise ValueError("Folded card does not match the wedge underside")
 
+    if tab_back > -depth / 2:
+        raise ValueError("The pull tab reaches under the wedges")
     pull = form_back + depth / 2
     if not (form_front < -depth / 2 < depth / 2 < form_back and sheet.dimensions.x < 2 * outer):
         raise ValueError("The form does not cover the wedges or clear the book faces")
-    print(f"Arch fit verified: 3 matched seams of the paper form, 2 block seams, 2 stops, {pull:g} cm withdrawal")
+    print(
+        f"Arch fit verified: 3 matched seams of the paper form, 2 block seams, 2 stops, {pull:g} cm withdrawal, {-depth / 2 - tab_back:g} cm from tab to wedges"
+    )
     table = material("Pale blue worktop", (0.57, 0.70, 0.73), (8, 8, 8), 0.008)
     box("Table", (0, 0, -0.5), (145, 145, 1), table, 0.1)
     target = Vector((0, 0, 2))

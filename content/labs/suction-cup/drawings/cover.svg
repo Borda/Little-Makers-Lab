@@ -1,14 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 172">
-  <title>Small orange suction cup with a centre grip and an edge tab, seated on a blue tray</title>
-  <rect data-map="hide" x="2" y="2" width="356" height="168" rx="15" fill="#ebe4d9"/>
-  <path d="M92 26h167q10 0 15 8l37 83q7 14-9 19H61q-15-2-9-17l29-83q3-10 11-10z" fill="#c6b8a7"/>
-  <path d="M93 23h165q12 0 16 11l31 73q8 17-11 20H61q-17-1-11-18l29-74q4-12 14-12z" fill="#215f72" stroke="#154253" stroke-width="3"/>
-  <path d="M97 31h156q10 0 13 9l27 65q3 10-8 10H67q-9-1-6-10l26-66q3-8 10-8z" fill="#408497" stroke="#70afbb" stroke-width="2.5"/>
-  <ellipse cx="176" cy="80" rx="35" ry="15" fill="#245e71"/>
-  <path d="M142 78c13-1 19-12 33-12 12 0 20 9 30 11l11 1q8 1 8 4l-10 5q-7 1-12-1c-12 10-52 10-61 0-5-5-3-7 1-8z" fill="#ea9627" stroke="#8d481f" stroke-width="2.5"/>
-  <path d="M143 79c15 6 46 7 62 0" fill="none" stroke="#ffca66" stroke-width="2"/>
-  <path d="M170 66v-8c-5-1-6-6-3-8q10-6 20 0c3 2 2 7-3 8v8c-2 4-11 5-14 0z" fill="#e87521" stroke="#8d481f" stroke-width="2"/>
-  <ellipse cx="177" cy="51" rx="10" ry="3" fill="#ffb448"/>
-  <path d="M142 141h63m-63-7v14m63-14v14" fill="none" stroke="#153449" stroke-width="2"/>
-  <text x="250" y="149" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19" text-anchor="middle" fill="#153449">3–4 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 176" stroke-linecap="round" stroke-linejoin="round">
+  <title>Suction cup with a grip in the middle and a tab at the edge, seated on a tray</title>
+  <rect data-map="hide" x="2" y="2" width="356" height="172" rx="15" fill="#F3EADB"/>
+  <path d="M36.6 58.8Q38.5 48.2 49.3 48.2L310.7 48.2Q321.5 48.2 323.4 58.8L337.6 134.4Q339.5 145.0 328.8 145.0L31.2 145.0Q20.5 145.0 22.4 134.4Z" fill="#5A9DB3" stroke="#1F4E86" stroke-width="1.72"/>
+  <path d="M36.6 50.2Q38.5 39.6 49.3 39.6L310.7 39.6Q321.5 39.6 323.4 50.2L337.6 125.8Q339.5 136.4 328.8 136.4L31.2 136.4Q20.5 136.4 22.4 125.8Z" fill="#7DB9CC" stroke="#1F4E86" stroke-width="1.72"/>
+  <path d="M47.0 56.0Q48.6 47.6 57.2 47.6L302.8 47.6Q311.4 47.6 313.0 56.0L326.5 124.3Q328.1 132.7 319.5 132.7L40.5 132.7Q31.9 132.7 33.5 124.3Z" fill="#A9D5E2" stroke="#1F4E86" stroke-width="1.032"/>
+  <ellipse cx="184" cy="89" rx="48" ry="19" fill="#5A9DB3"/>
+  <path d="M222.8 75.4A46.8 21.1 0 1 0 222.8 92.6C234.6 90.4 242.4 88.9 242.4 84.0C242.4 79.1 234.6 77.6 222.8 75.4Z" fill="#F0762B" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M144.1 79.8C156.6 74.3 168.3 71.3 172.2 64.3H187.8C191.7 71.3 203.4 74.3 215.9 79.8A35.9 16.1 0 0 1 144.1 79.8Z" fill="#F0762B" stroke="#9C2F22" stroke-width="1.12"/>
+  <path d="M213.8 79.8A34.8 15.7 0 0 1 172.2 95.2C193.0 91.1 199.5 82.9 199.5 74.3Z" fill="#D25A17"/>
+  <path d="M172.2 53.9V65.5A7.8 3.5 0 0 0 187.8 65.5V53.9Z" fill="#D25A17" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M166.5 48.1V53.2A13.5 6.1 0 0 0 193.5 53.2V48.1Z" fill="#D25A17" stroke="#9C2F22" stroke-width="1.6"/>
+  <ellipse cx="180.0" cy="48.1" rx="13.5" ry="6.1" fill="#FFB27A" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M133.2 87V118M226.8 91V118" fill="none" stroke="#1C62A4" stroke-width="1.5"/>
+  <g data-role="dimension">
+    <path d="M133.2 118L226.8 118M133.2 112L133.2 124M226.8 112L226.8 124" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="278" y="125" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="19">3–4 cm</text>
+  </g>
 </svg>

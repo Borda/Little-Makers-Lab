@@ -1,30 +1,30 @@
 title: Olovnice pro zedníka
-question: 🔮 Odhadni – Kdy bude mezera mezi nití a stěnou dole širší než nahoře?
+question: "🔮 Odhadni – Kde bude nit dál od stěny, když dům nakloníš: nahoře, nebo dole?"
 materials:
   - item: 📦 Zavřená krabice
-    detail: čelo 20 × 15 cm
-  - item: 🥤 Brčko 20 cm a 🟨 2 proužky pásky
-  - item: 🧶 Nit 20 cm a 🟤 kulička plastelíny
-    detail: 2 cm
+    detail: čelo 20 × 15 cm
+  - item: 🥤 Rovné brčko 20 cm a 🟨 3 proužky pásky
+  - item: 🧶 Nit 20 cm a 🟤 kulička plastelíny
+    detail: 2 cm
 tools:
   - item: 📚 Kniha
-    detail: tloušťka 2 cm
-  - item: 📏 Pravítko
-    detail: 20 cm
+    detail: tloušťka 2 cm, pro výzvu i 1 cm
+  - item: 📏 Pravítko 20 cm a ✂️ nůžky
   - item: ✏️ Tužka
 steps:
-  - Na stole postav krabici na šířku. Nakresli okna a dveře. 🟨 Podél přední hrany střechy přilep rovné brčko. Vpravo nech přečnívat 4 cm.
-  - 🧑 Dospělý uváže nit na pravý konec brčka. Spodní uzlík obal plastelínou.
-  - Vyber, kterou stranu podložíš první. Tipni si. Zkus to bez knihy, pak ji zasuň 2 cm pod levý kraj a pak pod pravý.
-  - ⏳ Až se nit zastaví, zepředu porovnej mezeru nad kuličkou s mezerou u brčka. Pokaždé zapiš, jestli je dole širší, stejná, nebo užší.
-rows: [Kniha, Můj tip, Dole]
+  - Nakresli na krabici dům. Dole udělej čárky 2 cm od rohů. 🟨 Přilep brčko, vpravo nech přečnívat 4 cm.
+  - Nit uvaž na konec brčka a uzlík přelep. Obal ji 11 cm pod brčkem plastelínou. Visí volně?
+  - Zapiš tipy. Zkus to bez knihy. Pak ji zasuň až k čárce na straně, kterou si vybereš, a potom na druhé.
+  - ⏳ Až nit stojí, porovnej zepředu mezeru u brčka a nad kuličkou. Zapiš, jestli je dole širší, stejná, nebo užší.
+rows: [Kniha, Můj tip, Mezera dole]
 variants: [Bez knihy, Vlevo, Vpravo]
-reason: Země táhne kuličku dolů. Klidná nit ukazuje svislý směr, podle kterého zedník hlídá zdi. Je dole víc místa? Střecha se naklání doprava. Je ho méně? Naklání se doleva.
-help: Udělejte uzlík 11 cm pod brčkem. Díly držte dál od batolat. Pokud kulička nevisí volně, zastavte pokus.
+reason: Země táhne kuličku dolů, takže nit visí svisle, i když se dům nakloní. Když se nakloní k niti, je mezera dole širší. Když od niti, je užší. Vyšel ti tip? Podrž nit s kuličkou u dveří. Stojí rovně?
+help: S uzlíkem pomozte, jen když je potřeba. Nit a kuličku držte dál od batolat, po pokusu je ukliďte. Klouže dům, nebo kulička nevisí volně? Zastavte pokus.
 challenges:
-  - Ukaž, kterou stranou by se naklonil domek pro myš.
-  - Až nit stojí, změř obě mezery. O kolik se liší?
-  - Tipni rozdíl pro knihu silnou 1 cm. Zasuň ji pod stejnou stranu 2 cm. Počkej, až nit stojí, a měř.
+  child: Až nit stojí, změř obě mezery v milimetrech. O kolik se liší?
+  teen: Tipni rozdíl mezer pro knihu silnou 1 cm. Zasuň ji k čárce na stejné straně a měř.
+easier: Mladší kamarád zasune knihu a ukáže, na kterou stranu se dům naklonil.
+next: Zeď stojí rovně. Jak ale poskládat cihly, aby držely?
 how: 🛠️ Postav domek s olovnicí
 why: 💡 Pochop olovnici
 test: 🧪 Vyzkoušej náklon
@@ -33,17 +33,28 @@ gap: Přesah brčka
 construction:
   - [
       "Nakresli dům",
-      "Postav zavřenou krabici na stůl. Otoč k sobě stranu širokou 20 cm a vysokou 15 cm. Nakresli na ni okna a dveře. Podívej se, jestli dům stojí rovně.",
+      "Postav zavřenou krabici na stůl. Otoč k sobě stranu širokou 20 cm a vysokou 15 cm. Nakresli na ni okna a dveře. Od obou dolních rohů odměř 2 cm a udělej krátké čárky.",
     ]
   - [
       "Přilep brčko",
-      "Polož brčko podél přední hrany střechy. Vpravo nech 4 cm vyčnívat. Na dvou místech přitiskni pásku přes brčko ze střechy na přední stěnu.",
+      "Polož brčko podél přední hrany střechy. Vpravo nech 4 cm vyčnívat. Na dvou místech přitiskni pásku přes brčko ke střeše. Hýbe se brčko? Přitiskni ji víc.",
     ]
   - [
-      "Zavěs nit",
-      "🧑 Dospělý uváže nit kolem brčka těsně u pravého konce. Přilož nulu pravítka k brčku. Dospělý udělá na niti druhý uzlík 11 cm pod brčkem.",
+      "Uvaž nit",
+      "Ustřihni 20 cm nitě. Obtoč ji kolem konce brčka, zkřiž oba konce a utáhni. Zauzluj to ještě jednou. Delší konec nech viset dolů. Uzlík přelep třetím proužkem pásky.",
     ]
   - [
-      "Schovej uzlík",
-      "Obal spodní uzlík plastelínou. Vytvaruj kuličku širokou 2 cm a zbytek nitě zamáčkni dovnitř. Kulička se nesmí dotýkat stolu ani domu. Pokud se dotýká, zastav.",
+      "Obal nit plastelínou",
+      "Přilož nulu pravítka k brčku. Ve výšce 11 cm pod ním obal nit plastelínou. Zbytek nitě ohni nahoru a zamáčkni dovnitř. Vytvaruj kuličku širokou 2 cm. Visí volně?",
     ]
+  - [
+      "Porovnej mezery",
+      "Začni bez knihy. ⏳ Počkej, až nit stojí. Dívej se rovně zepředu. Drž pravítko vodorovně, nulu u stěny. Přečti číslo u nitě pod brčkem a pak těsně nad kuličkou. Nitě se nedotýkej. Které číslo je větší?",
+    ]
+  - [
+      "Zasuň knihu",
+      "Třeba vlevo. Nadzvedni okraj domu a zasuň knihu až k čárce. Dům pomalu polož. Počkej a znovu porovnej mezery. Pak knihu vytáhni a stejně podlož druhý okraj. Klouže dům? Přestaň.",
+    ]
+checks:
+  - ["Kulička leží na stole", "Sundej plastelínu. Obal nit znovu, 11 cm pod brčkem."]
+  - ["Kulička se opírá o stěnu", "Posuň uzlík zpátky na konec brčka a přelep ho páskou."]

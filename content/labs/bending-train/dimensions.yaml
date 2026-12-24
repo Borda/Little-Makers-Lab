@@ -1,7 +1,7 @@
 # Centimetres. Each box length follows one leg of a 90 degree bend.
 box_size: [8, 6, 3]
 cab_size: [2.4, 4.4, 2.7]
-cab_offset: 1.65
+cab_offset: 0.6
 cab_roof_length: 2.8
 cab_roof_fold: 0.45
 cab_roof_thickness: 0.04
@@ -9,9 +9,15 @@ chimney_radius: 0.62
 chimney_height: 1.85
 chimney_offset: -2.55
 fixed_end: 2
+# Front end of the carriage before each trial, measured from the crossing of the creases.
+start: 7
 couplings: [2, 3, 6]
-string_radius: 0.045
-paper: [29.7, 21, 0.02]
+# Each folded string hides 1 cm of both ends under its tape tab. Tab length lies along the string.
+string_ends: 1
+tab: [1.5, 2]
+string_radius: 0.07
+# The sheet stands upright and is folded in half both ways, so the creases cross in its middle.
+paper: [21, 29.7, 0.02]
 # Optional toilet-roll carriages lie on their sides along the track. The two diameters are design limits, not measured rolls.
 roll_length: 10
 roll_diameters: [4, 5]

@@ -1,29 +1,31 @@
 title: Algoritmus na čtvercové síti
-question: 🔮 Odhadni – Kolikrát kostka cestou k pokladu změní směr?
+question: 🔮 Odhadni – Kolikrát kostka zatočí, když stejné šipky seřadíš jinak?
 materials:
-  - item: 📄 1 list papíru
+  - item: 📄 1 papír na mapu
     detail: aspoň 17 × 17 cm
-  - item: 📄 4 papírové kartičky
-    alternative: útržky papíru
+  - item: 📄 1 barevný papír
+    detail: aspoň 16 × 8 cm
+  - item: 🧱 1 kostka
+    detail: se stranou nejvýš 4 cm
 tools:
   - item: 📏 1 pravítko
   - item: 🖊️ 1 fix
     alternative: tužka
-  - item: 🧱 1 kostka
-    detail: se stranou 4 cm
+  - item: ✂️ Nůžky
 steps:
-  - "Narýsuj síť 3 × 3 po 5 cm. Vpravo nahoře nakresli křížek. Pojmenuj poklad."
-  - Na dvě kartičky nakresli šipku doprava, na dvě nahoru. Slož řadu 1 podle obrázku.
-  - "Začni s kostkou vlevo dole. Tip zapiš. Čti zleva a posuň ji o políčko za každou šipku."
-  - "✅ Zapiš cíl a počet zatáček. První krok nepočítej jako zatáčku. Vrať kostku. Zkus řady 2 a 3."
+  - "Narýsuj čtverec 15 × 15 cm. Na každé straně označ 5 a 10 cm a spoj protější značky. Vpravo nahoře nakresli křížek, poklad."
+  - "Na barevný papír narýsuj 4 kartičky 4 × 4 cm. Na dvě nakresli šipku doprava, na dvě nahoru. Rozstříhej je."
+  - "Ke každé řadě napiš tip, kolik bude zatáček. Kostku dej vlevo dolů. Slož řadu A z obrázku, šipky neotáčej."
+  - "Čti zleva. Za každou šipku posuň kostku o políčko. Jede jinam než minule? To je zatáčka. ✅ Zapiš konec a zatáčky. Vrať kostku, zkus B a C."
 rows: [Řada, Můj tip, Konec a zatáčky]
-variants: ["1", "2", "3"]
-reason: Sousední různé šipky změní směr. Pořadí šipek tak určí zatáčky. Podlahový robot také čte postup krok za krokem.
-help: S kamarádem seďte vedle sebe. Jeden posouvá kostku, druhý počítá zatáčky.
+variants: [A, B, C]
+reason: "Kostka zatočí, když je další šipka jiná než ta před ní. Proto pořadí změní počet zatáček. Šipky jsou ale pořád stejné, a tak je stejný i cíl. Vyšel ti tip? Podle pořadí povelů jezdí i podlahový robot."
+help: Po stříhání ukliďte nůžky. Ve dvou seďte vedle sebe, ať vidíte šipky stejně.
+easier: Mladší pomocník posouvá kostku. Ty mu ukazuj jednu šipku po druhé.
+next: Teď najdi povel, který robota splete.
 challenges:
-  - "Ohlas zatáčku."
-  - "Srovnej zatáčky 1 a 3."
-  - "Prohoď sousední šipky. Tipni zatáčky."
+  child: Vrať kostku a slož 4 šipky v novém pořadí. O kolik zatáček se cesta liší od řady C?
+  teen: Dej na prostřední políčko zbytek papíru jako rybník. Které řady do něj vjedou? Tipni, zkus a slož cestu kolem.
 how: 🛠️ Postav cestu ze šipek
 why: 💡 Pochop algoritmus
 test: 🧪 Vyzkoušej tři cesty

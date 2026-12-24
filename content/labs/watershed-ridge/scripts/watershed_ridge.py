@@ -1,10 +1,10 @@
 """Build the foil watershed and check both slopes against the supporting roll.
 
 Purpose: Give the publication an editable opening view of a drainage divide with two contrasting catchments.
-Scope: Read nominal centimetre dimensions from the lab geometry record. The sculpted foil, towel and blue water
-    patches show one illustrative setup and are never used as a fluid simulation or a field map.
+Scope: Read nominal centimetre dimensions from the lab geometry record. The sculpted foil, towel and two start
+    marks show the setup before the first drop and are never used as a fluid simulation or a field map.
 Usage: Use make model watershed-ridge or make render watershed-ridge from the repository root.
-Outputs: Add the baking tray, foil, cloth roll, collected water and tabletop lighting to the shared studio.
+Outputs: Add the baking tray, foil, cloth roll, start marks and tabletop lighting to the shared studio.
 Failure: Reject geometry with an uncovered roll, a slope that climbs toward its hollow, or a foil rim outside the tray.
 Used by: The worksheet build and standalone model tools.
 """
@@ -51,7 +51,10 @@ def _landscape(d: dict, base: float, surface: bpy.types.Material) -> None:
             inward = 1 - abs(x) / edge
             # Keep the basin centres at the measured level while breaking up the broad facets.
             crease = 0 if col in (2, 7, 12) else 0.042 * ((row * 7 + col * 3) % 5 - 2)
-            vertices.append((x + 0.60 * shift * inward, y, base + height + crease + rim * (1 - height / ridge)))
+            # Close each valley floor toward its ends so that it reads as a hollow.
+            bowl = 0.35 * ((row - 6) / 6) ** 2 if col in (1, 2, 3, 11, 12, 13) else 0
+            z = base + height + crease + bowl + rim * (1 - height / ridge)
+            vertices.append((x + 0.60 * shift * inward, y, z))
     faces: list[tuple[int, ...]] = []
     for row in range(12):
         for col in range(sections - 1):
@@ -82,7 +85,7 @@ def _landscape(d: dict, base: float, surface: bpy.types.Material) -> None:
     longest_strip = max(
         sum(dist(a, b) for a, b in pairwise(vertices[row * sections : (row + 1) * sections])) for row in range(13)
     )
-    if longest_strip > foil_width:
+    if longest_strip > foil_width - 2 * d["foil_fold"]:
         raise ValueError(f"The developed foil needs {longest_strip:.2f} cm across the ridge")
     # Sample the cylinder's upper envelope against the triangulated foil, including between cross-sections.
     envelope = BVHTree.FromPolygons(vertices, faces, all_triangles=True)
@@ -102,16 +105,23 @@ def _landscape(d: dict, base: float, surface: bpy.types.Material) -> None:
     fall = paths[1].z - paths[0].z
     print(f"Foil fit verified: {extent[0] * 2:g} × {extent[1] * 2:g} cm; opposing hollows {fall:.2f} cm below ridge")
     print(f"Developed strip: {longest_strip:.2f} cm; closest sampled clearance above the roll: {min(clearance):.2f} cm")
-    # Leave the two narrow pools deliberately within the bottom facets.
-    water = material("Water under blue light", (0.008, 0.37, 0.60), (1, 1, 2), 0.0, 0.22)
-    for position in (paths[0], paths[2]):
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, location=position)
-        pool = bpy.context.object
-        pool.name = "Collected water"
-        pool.scale = 0.85, 2.38, 0.15
-        pool.data.materials.append(water)
-        for face in pool.data.polygons:
-            face.use_smooth = True
+    # Mark one start on each slope at the printed distance from the crest, measured along the foil.
+    ink = material("Black marker dot", (0.002, 0.004, 0.008), (1, 1, 1), 0.0, 0.9)
+    first = dist(profile[7], profile[8])
+    share = (d["start_distance"] - first) / dist(profile[8], profile[9])
+    if not 0 < share < 1:
+        raise ValueError("The start must lie on the steep part of the slope")
+    offset = profile[8][0] + share * (profile[9][0] - profile[8][0])
+    for side in (-1, 1):
+        point, normal, _, _ = envelope.ray_cast((side * offset, 0, base + ridge + 1), (0, 0, -1))
+        if point is None:
+            raise ValueError("A start mark misses the foil")
+        bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.42, depth=0.09, location=point)
+        dot = bpy.context.object
+        dot.name = "Start mark"
+        dot.rotation_euler = normal.to_track_quat("Z", "Y").to_euler()
+        dot.data.materials.append(ink)
+    print(f"Start marks: {d['start_distance']} cm along the foil, {offset:.2f} cm beside the crest")
 
 
 def assemble() -> None:
@@ -130,7 +140,7 @@ def assemble() -> None:
 
     radius = d["towel_radius"]
     length = d["towel_length"]
-    cloth = material("Turquoise cotton towel", (0.04, 0.40, 0.37), (11, 11, 10), 0.08)
+    cloth = material("Apricot cotton towel", (0.85, 0.47, 0.13), (11, 11, 10), 0.08)
     bpy.ops.mesh.primitive_cylinder_add(
         vertices=48, radius=radius, depth=length, location=(0, 0, base + radius), rotation=(pi / 2, 0, 0)
     )

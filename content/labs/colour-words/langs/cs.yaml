@@ -1,26 +1,28 @@
 title: Barevná slova
-question: 🔮 Odhadni – Půjde ti rychleji číst slova, nebo říkat jejich barvy?
+question: 🔮 Odhadni – Půjde ti rychleji číst slova, nebo říkat barvy jejich písma?
 materials:
-  - item: 📄 1 list papíru A4
+  - item: 📄 1 list papíru A4 na šířku
 tools:
-  - item: ✏️ 3 různobarevné fixy
-  - item: ⏳ Stopky
-    alternative: hodiny se sekundami
+  - item: 🌈 3 pastelky různých barev
+    alternative: fixy
+  - item: 🕒 Stopky
+    alternative: mobil
 steps:
-  - Vyber 3 barvy, které snadno rozlišíš. Napiš každý název 3× v jiné barvě, než říká. Názvy promíchej.
-  - Pod řadu slov nakresli 9 teček. Kopíruj pořadí barev inkoustu.
-  - 🧑 Vyber řádek, kde čekáš nejvíc oprav. Nech si měřit čas. Přečti slova nahlas. Pak říkej jen barvy písma.
-  - Nakonec říkej barvy teček. Vždy se hned oprav. ✅ Zapiš všechny tři časy.
-rows: [Úkol, Můj tip (s), Čas (s)]
-variants: [Čtu slova, Říkám barvy slov, Říkám barvy teček]
-reason: Význam slova ti při čtení naskočí hned a může ti plést barvu, kterou vidíš.
-help: Měřte od „teď“ do poslední odpovědi. Pokud hra unaví, dejte pauzu.
+  - Vyber 3 barvy, které snadno rozlišíš. Do horní půlky papíru napiš jejich názvy, každý 3×, ale vždy jinou z těch barev. Slovo ČERVENÁ třeba modře. Promíchej je do 3 řad.
+  - Dole nakresli 9 teček. Dej jim stejné pořadí barev, jaké má písmo nahoře.
+  - Do tabulky napiš tip, 1 je nejrychlejší. Spusť stopky, čti slova nahlas a po posledním je zastav.
+  - Vynuluj stopky a stejně změř barvy písma, pak barvy teček. Chybu vždy hned oprav. ✅ Zapiš tři časy do tabulky.
+rows: [Úkol, Tip (1–3), Čas (s)]
+variants: [Čtu slova, Říkám barvy písma, Říkám barvy teček]
+reason: Číst slova trénuješ víc než říkat barvy. Slovo ti proto naskočí samo, plete se do barvy písma a zdržuje. Tečka nic neříká. Sedí ti tip? Zkus nepřečíst nápis na krabici.
+help: Ukažte, jak stopky spustit, zastavit a vynulovat. Pokud hra unaví, dejte pauzu.
+easier: Mladší pomocník nakreslí tečky a řekne jejich barvy.
+next: Čtení se ti pletlo do hry? Teď přečti slova jen ze rtů!
 challenges:
-  - Jako míchač barev přiřaď fixy k tečkám.
-  - O kolik sekund se lišily barvy slov a teček?
-  - Tipni čas. Přepiš 9 slov ve správných barvách. Změř čas jmenování barev obou řad slov.
-how: 🛠️ Připrav barevnou řadu
+  child: O kolik sekund se liší barvy písma a barvy teček?
+  teen: Otoč papír vzhůru nohama. Tipni si, jak se změní čas u barev písma. Změř ho znovu.
+how: 🛠️ Připrav barevná slova
 why: 💡 Pochop střet slova a barvy
 test: 🧪 Porovnej časy
 improve: 🚀 Vylepši porovnání
-gap: V každé řadě
+gap: Slova i tečky

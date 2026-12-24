@@ -3,9 +3,9 @@
 Purpose: Let a child match each lead in the paper diagrams to a separate contact on the lamp holder.
 Scope: Use representative kit dimensions in centimetres from out/geometry.json. Check the seated AA and
     the two removable connectors in all three trials. The plugs meet flat terminals in this simplified
-    model. It does not simulate electricity, brightness, heat, internal wiring or the spring contacts.
+    model. The opening shows the wired holder empty with the cell on the table beside it. It does not simulate electricity, brightness, heat, internal wiring or the spring contacts.
 Usage: Run make model bulb-circuit or make render bulb-circuit from the repository root.
-Outputs: Report the measured gaps and leave the fully connected assembly in the shared Blender scene.
+Outputs: Report the measured gaps and leave both plugs connected to the empty holder in the shared Blender scene.
 Failure: Raise ValueError on an invalid fit before the scene can be saved.
 Used by: tools/studio.py for the illustrated card and chapter opening.
 """
@@ -33,7 +33,7 @@ def _round_part(name, center, radius, length, finish, *, horizontal=False):
 
 
 def _holder(d, dark, nickel, gold):
-    """Seat the jacket and end cap of one AA between opposed contact blocks."""
+    """Check that one AA fits between the contact blocks, then lay it on the table beside the empty holder."""
     length, depth, y = d["holder_length"], d["holder_depth"], d["holder_y"]
     radius, span = d["cell_diameter"] / 2, d["cell_length"]
     if length <= span + 0.4 or depth <= 2 * radius + 0.3:
@@ -44,7 +44,8 @@ def _holder(d, dark, nickel, gold):
     white = material("Printed marks", (0.98, 0.98, 0.94), (8, 8, 8), 0)
     cell = _round_part("Cell", (-0.08, y, z), radius, span - 0.16, teal, horizontal=True)
     button = _round_part("Positive button", (span / 2 - 0.08, y, z), 0.25, 0.16, nickel, horizontal=True)
-    _round_part("Gold band", (span / 2 - 1.0, y, z), radius + 0.004, 0.16, gold, horizontal=True)
+    band = _round_part("Gold band", (span / 2 - 0.96, y, z), radius + 0.004, 1.55, gold, horizontal=True)
+    loose = [cell, button, band]
     check_length("AA length", mesh_extent(button, 0)[1] - mesh_extent(cell, 0)[0], span)
     check_length("Cell rests on tray", mesh_extent(cell, 2)[0], mesh_extent(floor, 2)[1])
     for side in (-1, 1):
@@ -55,14 +56,21 @@ def _holder(d, dark, nickel, gold):
         check_length(
             "AA contact", mesh_extent(pad, 0)[side < 0], mesh_extent(button if side > 0 else cell, 0)[side > 0]
         )
-        box("Polarity", (side * 1.87, y, z + radius), (0.43, 0.09, 0.012), white, 0.004)
-    box("Positive mark", (1.87, y, z + radius - 0.015), (0.09, 0.43, 0.045), white, 0.004)
+        loose.append(
+            box("Polarity", (side * 1.6, y, z + radius), (0.43, 0.09, 0.012), dark if side > 0 else white, 0.004)
+        )
+        box("Tray mark", (side * 1.6, y, 0.21), (0.6, 0.13, 0.03), white, 0.004)
+    loose.append(box("Positive mark", (1.6, y, z + radius - 0.015), (0.09, 0.43, 0.045), dark, 0.004))
+    box("Tray plus", (1.6, y, 0.21), (0.13, 0.6, 0.03), white, 0.004)
+    for part in loose:
+        part.location.x += 9
+        part.location.z -= 0.2
 
 
 def _lamp(d, nickel, gold):
     """Mount a frosted miniature bulb between the two side terminals."""
     y = d["socket_y"]
-    base = material("Orange enamel", (0.94, 0.22, 0.025), (12, 12, 12), 0.002, 0.32)
+    base = material("Teal enamel", (0.02, 0.42, 0.38), (12, 12, 12), 0.002, 0.32)
     porcelain = material("Ceramic", (0.92, 0.86, 0.71), (8, 8, 8), 0.001, 0.26)
     glass = material("Frosted glass", (0.75, 0.78, 0.82), (20, 20, 20), 0.001, 0.19)
     box("Lamp base", (0, y, 0.21), (d["contact_spacing"] + 0.6, 2.45, 0.42), base, 0.15)

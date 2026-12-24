@@ -1,29 +1,48 @@
 title: Softening chocolate
-question: 🔮 Predict – Which bath will soften it?
+question: 🔮 Predict – After which bath will the chocolate smear?
 materials:
   - item: 🍫 1 strip of milk chocolate
     detail: no filling, at room temperature
-  - item: 💧 Water for three baths
+  - item: 💧 Water, 🧾 paper towels
 tools:
-  - item: 🥣 Large bowl and small metal bowl
-  - item: 🥄 Teaspoon, 📏 ruler and 🕒 clock
-  - item: 🌡️ Borrowed water thermometer
-    detail: optional
+  - item: 🥣 Large bowl, heavier small metal bowl
+  - item: 🥏 Plate, 🥄 teaspoon and 🫗 small jug
+  - item: 📏 Ruler, 🕒 clock and ✏️ pencil
 steps:
-  - 🧑 An adult spoons off three equal curls. Set one in the dry metal bowl. Guess the first bath to leave a smear.
-  - 🧑 At a table indoors, stand it in the large bowl. An adult adds 1 cm of cool water around it. Record the water temperature if you have a thermometer.
-  - ⏳ After 2 minutes, gently drag the spoon over the curl. Smear? Write yes or no.
-  - 🧑 Try room temperature water, then lukewarm water. Start each bath with a fresh curl and clean, dry equipment at room temperature.
-rows: [Water, Start (°C), "Smear?"]
+  - Scrape 3 equal thin curls onto a plate with the spoon. No tasting. Write your guesses.
+  - Put one in the dry small bowl. Stand this in the middle of the large bowl.
+  - Pour 1 cm of cool water around the small bowl.
+  - ⏳ After 2 min gently draw the spoon once across the curl. ✅ Brown streak? Write yes or no. Empty the water, wipe all, wait 3 min. With a fresh curl try room temperature water, then lukewarm. 🧑 An adult pours it.
+rows: [Water, My guess, "Smear?"]
 variants: [Cool, Room temp., Lukewarm]
-reason: Did you guess right? Heat passes through the metal. The curl softens as the fat in it starts to melt.
-help: Check allergens. No tasting. Measure the water yourself. Lukewarm at most! Stop and dry spills.
+reason: Did you guess right? Heat from the water passes through the metal to the curl. When fat in it starts to melt, the curl softens and the spoon smears it. So chocolate melts in your mouth too.
+help: Check allergens. No tasting. Prepare all the water. Let one jug stand in the room. Lukewarm at most! Stop and dry spills.
 challenges:
-  - Show the first smear with the spoon.
-  - Which bath gave a smear at 2 min?
-  - Guess if 1 min is enough. An adult sets up the same bath.
+  child: Measure the smears before you wipe them. How many mm apart are they?
+  teen: Is 1 min enough? Guess. Test it with an adult on a fresh curl in a lukewarm bath.
+easier: Try just two baths, cool and lukewarm.
+next: Now race cold and lukewarm honey downhill.
 how: 🛠️ Build a water bath
 why: 💡 Understand softening
 test: 🧪 Test three baths
 improve: 🚀 Improve the test
-gap: Water depth around the bowl
+gap: Water around the small bowl
+construction:
+  - [
+      "Scrape the curls",
+      "Lay the chocolate on the plate and hold it still with one hand. Pull the edge of the spoon along the chocolate, away from that hand. Make three equal thin curls, each about as long as a finger joint.",
+    ]
+  - [
+      "Pour the water",
+      "The small bowl with the curl stands on the bottom of the large bowl. Stand the ruler beside it with its zero on the bottom. Pour water slowly from the jug beside the small bowl until it is 1 cm deep. Keep water out of the small bowl. 🧑 An adult pours the lukewarm water, as for a bath.",
+    ]
+  - [
+      "Try for a smear",
+      "Wait 2 minutes after pouring. Put the spoon beside the curl and draw it gently across once. Press equally in every bath. An unbroken brown streak is a smear. Before the next bath take out the small bowl, empty the water and dry both bowls and the spoon.",
+    ]
+checks:
+  - ["The small bowl floats", "Take it out. Use a heavier dry bowl and a fresh curl."]
+  - [
+      "The curl stays whole or crumbles",
+      "Write no, that is a result too. Was it no in every bath? Repeat them with thinner curls. Never use hot water.",
+    ]

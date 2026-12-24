@@ -60,6 +60,7 @@ def assemble() -> None:
         material("Ivory wool", (0.88, 0.78, 0.58), (19, 20, 20), 0.03),
     ]
     tape = material("Masking tape", (0.78, 0.55, 0.22), (15, 15, 15), 0.011)
+    ink = material("Ruler marks", (0.06, 0.04, 0.02), (1, 1, 1), 0)
     spans = []
     for turns in d["turns"]:
         visible = turns == d["turns"][1]
@@ -72,17 +73,21 @@ def assemble() -> None:
                 raise ValueError(f"{name}: strand misses its tape tab")
         print(f"Yarn fit verified: {name}, {length:g} cm per strand, tab span {span:.2f} cm")
         if visible:
+            tab_height = height + radius + thickness
             for side in (-1, 1):
                 x = side * (span + tape_width) / 2
-                tab_height = height + radius + thickness
-                box("Tape tab", (x, 0, tab_height / 2), (tape_width, tape_depth, tab_height), tape, 0.02)
+                box("Tape over the strands", (x, 0, tab_height / 2), (tape_width, tape_depth, tab_height), tape, 0.02)
+            # The fixed tape continues flat on the table on both sides of the strands.
+            left = -(span + tape_width) / 2
+            box("Tape on the table", (left, 0, thickness / 2), (tape_width, d["tape_length"], thickness), tape, 0.01)
+            box("Dot", (span / 2 + 1.4, 0, tab_height + 0.005), (0.45, 0.45, 0.01), ink, 0)
             wood = material("Beech ruler", (0.66, 0.43, 0.20), (1, 15, 15), 0.02)
-            ink = material("Ruler marks", (0.06, 0.04, 0.02), (1, 1, 1), 0)
-            zero = -span / 2
-            box("Ruler", (zero + 10, -2.95, 0.13), (21, 2.4, 0.26), wood, 0.04)
+            # The ruler lies aside, so the opening does not give the result away.
+            zero = -7.5
+            box("Ruler", (zero + 10, -5.4, 0.13), (21, 2.4, 0.26), wood, 0.04)
             for mark in range(21):
                 depth = 1.0 if mark % 5 == 0 else 0.5
-                box("Centimetre mark", (zero + mark, -1.85 - depth / 2, 0.265), (0.045, depth, 0.01), ink, 0)
+                box("Centimetre mark", (zero + mark, -4.3 - depth / 2, 0.265), (0.045, depth, 0.01), ink, 0)
         else:
             for obj in tuple(bpy.context.collection.objects):
                 if obj.name.startswith(f"{name} strand"):

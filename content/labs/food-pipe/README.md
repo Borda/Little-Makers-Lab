@@ -4,14 +4,15 @@ This dry model asks whether a linked series of gentle squeezes can move a soft b
 
 ## 🧪 Family trial
 
-- An adult holds the same stretched sock over an indoor table, toe 15 cm above the cuff. Use the same ball, 6 cm starting distance from the cuff and 6-second counting window in all trials. The starting distance and final reading are measured along the sock from the cuff to the centre of the bulge.
-- Compare zero, one and three squeezes. The same child pinches just behind the ball each time and leaves room ahead. The zero-squeeze trial checks whether the ball moves with the incline alone. End positions greater than 6 cm show net uphill movement. Grip and fabric friction will affect the result. The drawings show example positions and make no prediction about actual travel distances.
-- Test the model on the table. Use an intact 6 cm soft ball or a similarly sized tightly rolled sock. Keep all props away from mouths and stop if the ball jams or sheds pieces. The size is a design choice that avoids small balls. [CPSC choking hazards](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs)
-- Estimated supplies are CZK 0 with reused socks and a borrowed ruler or tape measure. No purchases or physical trials have been recorded.
+- One child does the whole build and test. The sock leads from the table up to a stack of books 15 cm high. A heavy book holds 4 cm of the toe on the stack and another one holds 3 cm of the cuff on the table, so both hands stay free. The child slides the lower book away from the stack until the sock is straight.
+- A sticker above the middle of the ball marks the start, 10 cm from the cuff edge. The child measures the trip from the sticker to the middle of the ball along the sock and pushes the ball back under the sticker before the next row.
+- Compare zero, one and three squeezes. Two fingers pinch just behind the ball on the cuff side and let go before the next squeeze. The zero row waits 6 seconds and checks that the ball does not move by itself. Grip and fabric friction affect the result. The drawings show example positions and make no prediction about actual distances.
+- An adult checks that the stack stands firmly. Use an intact soft ball 6 cm across or a tightly rolled sock of that size. Keep it away from mouths and replace it if it sheds pieces. The size is a design choice that avoids small balls.
+- Estimated supplies are CZK 0 with a reused sock, books and a borrowed ruler. No purchases or physical trials have been recorded. A trial still needs to show that two household books hold the taut sock.
 
 ## 📐 Geometry
 
-`make model food-pipe` checked the 35 cm held length, 15 cm rise and 6.4 cm cuff opening for a 6 cm ball. The assembled inner mesh cleared the ball by 0.06 cm at each of the 6, 12 and 24 cm illustrative centre positions. The two squeezed poses each had a 0.86 cm gap across the compressed sock behind the ball. These are geometric measurements. A physical build needs to check that the chosen sock fits, holds the starting position and advances the ball with gentle squeezes.
+`make model food-pipe` checked a 35 cm sock along its middle line, a 15 cm rise and five books of 3 cm in the stack. The inner mesh cleared the 6 cm ball by 0.07 cm with its middle at 10, 14 and 20 cm. At the start the sock around the ball stays 0.8 cm above the table and 14.7 cm before the stack, with 4 cm between the lower book and the ball for two fingers. The squeezed poses had a 0.8 cm gap behind the ball. These are geometric measurements. They do not show that the books hold, or that a gentle squeeze moves the ball.
 
 ## 🔬 Checked science
 
@@ -21,6 +22,7 @@ This dry model asks whether a linked series of gentle squeezes can move a soft b
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Folds inside the intestine*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Food in the oesophagus* and revise the trial instructions.
 - **v1.2** — Add checked-science sources on peristalsis and clarify the six-second count and pinch steps.
 - **v1.1** — Shorten the English title and copy to fit the printable layout.

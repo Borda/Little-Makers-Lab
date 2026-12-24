@@ -1,58 +1,74 @@
 title: Tajný číselník
-question: 🔮 Odhadni – Kam se posune X, když v abecedě popojdeš o 3 písmena?
+question: 🔮 Odhadni – Za X už v abecedě zbývá jen Y a Z. Kam dojdeš o 3 písmena dál?
 materials:
-  - item: 📄 2 listy tvrdého papíru
-    alternative: karton z krabice
+  - item: 📄 2 listy tvrdého papíru A4
+    alternative: krabice od cereálií
 tools:
   - item: 🥣 2 misky
-    detail: asi 18 a 12 cm
+    detail: široké asi 18 a 12 cm
   - item: ✂️ Nůžky se zaoblenou špičkou
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka s gumou
 steps:
-  - Obkresli obě misky. Menší kruh obkresli i doprostřed většího. Nebo vytiskni šablonu. 🧑 ✂️ Vystřihni oba kotouče.
-  - Malý kotouč polož do obrysu. Na ruční kotouče napiš A–Z rovnoměrně po směru hodinových ručiček. Stejná písmena zarovnej.
-  - 🔄 Otoč vnitřní kotouč doleva. Zastav, až je jeho D u vnějšího A.
-  - ✅ Vyber favorita z W, X a Z. Tipni znaky pro všechny. Najdi je venku a zapiš protějšky uvnitř.
-rows: [Původní znak, Můj tip, Nový znak]
+  - Obkresli každou misku na jiný papír. Menší obkresli i doprostřed velkého kruhu. Nebo použij šablonu. 🧑 Kotouče vystřihni s dospělým.
+  - Polož malý kotouč na velký. Přes jeho okraj nakresli 26 čárek. K nim napiš na oba kotouče A–Z.
+  - Srovnej obě A. 🔄 Otáčej malým kotoučem proti směru hodinových ručiček, až bude jeho D u velkého A.
+  - ✅ Zapiš tipy pro W, X a Z. Najdi je na velkém kotouči a opiš sousedy z malého.
+rows: [Velký kotouč, Můj tip, Malý kotouč]
 variants: [W, X, Z]
-reason: Po 26 písmenech se kruh uzavře, a proto za Z přijde A. Otočený vnitřní kotouč posune všechna písmena stejně, takže šifruješ pořád stejně.
-help: Dohlédněte na stříhání a pomozte rozložit 26 znaků kolem kruhu.
+reason: Na kruhu leží hned za Z zase A, proto krok přes konec abecedy vede na její začátek. Vyšel ti tip? Písmena drží na kotouči, a tak je otočení posune všechna stejně. I na hodinách je po 12 zase 1.
+help: Buďte u stříhání. Zkontrolujte, že je na kruhu 26 čárek.
 challenges:
-  - Ukaž, kde po Z znovu najdeš A.
-  - Zašifruj své jméno bez diakritiky.
-  - Tipni posun Y o 1 a 2 kroky. Mezi pokusy srovnej stejná písmena.
+  child: Zašifruj své jméno bez háčků a čárek. Kolik písmen v něm přešlo přes Z?
+  teen: Změň posun na 13, tedy N u velkého A. Co vznikne, když slovo zašifruješ dvakrát? Tipni a ověř.
+easier: Vystřihni šablonu s hotovými písmeny a zašifruj jen první písmeno svého jména.
+next: Skrýt písmeno už umíš. Vypátráš i korálek, který zmizel?
 how: 🛠️ Slož číselník
 why: 💡 Pochop návrat na začátek
-test: 🧪 Vyzkoušej tři znaky
+test: 🧪 Vyzkoušej tři písmena
 improve: 🚀 Vylepši šifru
-gap: Posun
+gap: Počet písmen
 craft_title: Kotouče k vystřižení
-craft_hint: Vytiskni na tvrdý papír. S dospělým vystřihni kotouče 1 a 2 po silném obrysu. Menší polož do tenkého kruhu na větším. Srovnej obě A.
+craft_hint: Vytiskni na tvrdý papír. S dospělým vystřihni kotouče 1 a 2 po silném obrysu. Malý polož do tenkého kruhu na velkém. Srovnej obě A.
 craft_link: Šablona
 extension_title: Zpráva pro kamaráda
-extension_question: 🔮 Odhadni – Jak se změní krátký vzkaz, když každé písmeno posuneš o tři místa?
+extension_question: 🔮 Odhadni – Přečte kamarád vzkaz, ve kterém je každé písmeno posunuté o tři místa? Jak na to půjde?
 extension_supplies: Asi 10 min navíc · číselník, tužka a dva kousky papíru
-extension_skill: Při šifrování čti zvenku dovnitř. Při čtení vzkazu postupuj opačně.
-extension_step1: Zarovnej vnitřní D s vnějším A. Hraješ s kamarádem? Ukaž mu nastavení. Na jeden papír napiš krátký vzkaz bez háčků a čárek, třeba pozvání na svačinu.
-extension_step2: Najdi písmena vzkazu na vnějším kotouči. Na druhý papír přepiš jejich vnitřní protějšky. Mezery ponech. Předej kamarádovi přepsaný vzkaz a číselník.
-extension_step3: Kamarád přidrží kotouče ve stejném nastavení. Písmena vzkazu hledá uvnitř a zapíše jejich vnější protějšky. Zkoušíš to bez pomoci? Zakryj původní vzkaz a přečti přepsaný stejným postupem.
-extension_test: Odkryj původní vzkaz. Shodují se písmena i mezery? Pak zarovnej obě A a začni znovu s jiným vzkazem.
-extension_reason: Ve stejném nastavení zůstanou dvojice vedle sebe. Když je čteš opačným směrem, vrátíš se ke stejným písmenům jako na počátku.
-extension_prompt: Zapiš svůj tip a porovnej ho s přepsaným vzkazem.
+extension_skill: Šifruj z velkého kotouče na malý. Čti opačně, z malého na velký.
+extension_step1: Nastav D malého kotouče k velkému A. Ukaž nastavení kamarádovi. Na první papír napiš tajně krátký vzkaz bez háčků a čárek, třeba pozvání na svačinu.
+extension_step2: Každé písmeno vzkazu najdi na velkém kotouči. Na druhý papír napiš jeho souseda z malého. Mezery nech. Podej kamarádovi druhý papír i číselník.
+extension_step3: Kamarád nechá kotouče ve stejném nastavení. Písmena hledá na malém kotouči a zapisuje sousedy z velkého. Hraješ bez kamaráda? Zakryj první papír a přečti druhý stejně.
+extension_test: Porovnej přečtený vzkaz s prvním papírem. Shodují se písmena i mezery? Pak srovnej obě A a začni znovu s jiným vzkazem.
+extension_reason: Dokud se kotouče nepohnou, leží vedle sebe pořád stejné dvojice. Proto tě cesta opačným směrem vrátí k písmenu, od kterého šifra vyšla.
+extension_prompt: Zapiš svůj tip a potom i to, co kamarád přečetl.
 construction:
   - [
       "Obkresli misky",
-      "Na každý list tvrdého papíru polož jednu misku dnem vzhůru. Tužkou objeď okraje. Velký kruh bude mít napříč asi 18 cm a malý asi 12 cm.",
+      "Na každý papír polož jednu misku dnem vzhůru. Jednou rukou ji drž a druhou objeď tužkou její okraj. Velký kruh měří napříč asi 18 cm, malý asi 12 cm.",
     ]
   - [
-      "Připrav lůžko",
-      "Malou misku posaď doprostřed velkého kruhu. Je okraj všude stejně široký? Obkresli ji. 🧑 Pod dohledem dospělého vystřihni jen vnější obrys na každém listu.",
+      "Obkresli střed",
+      "Polož menší misku doprostřed velkého kruhu. Posouvej ji, až je mezera kolem dokola stejná, asi 3 cm. Obkresli ji. Tenhle kruh nestříhej.",
     ]
   - [
-      "Spáruj písmena",
-      "Polož menší kotouč do obrysu. 🧑 S dospělým napiš A nahoru a N dolů. Do pravé půlky rozmísti B až M, do levé O až Z, v každé čtvrtině 6 písmen. Piš je ve dvojicích na oba kotouče po směru hodinových ručiček.",
+      "Vystřihni kotouče",
+      "🧑 Stříhej, když je dospělý u tebe. Jeď po obrysu a papír pomalu otáčej. Z jednoho listu vystřihni velký kotouč, z druhého malý.",
     ]
   - [
-      "Nastav posun",
-      "Přidrž velký kotouč. Malým otoč doleva o tři místa, až bude jeho D u velkého A. Kotouče nespojuj. Přidrž prstem střed malého kotouče. 💡 Ujel ti? Srovnej jeho okraj s obrysem po celém kruhu. Znovu zkontroluj D u A.",
+      "Rozděl kruh",
+      "Polož malý kotouč do nakresleného kruhu a přidrž ho. Nahoře a dole udělej čárku přes jeho okraj, ať je na obou kotoučích. Vpravo a vlevo, přesně v půlce, udělej tečku.",
     ]
+  - [
+      "Přidej čárky",
+      "Mezi čárku a tečku nakresli 6 čárek se stejnými mezerami. Jen u tečky nech půl mezery. Udělej to ve všech čtyřech dílech. Pak čárky spočítej. Je jich 26? Když ne, oprav díl, kde jich není 6.",
+    ]
+  - [
+      "Napiš písmena",
+      "Zvedni malý kotouč. Na velký napiš k horní čárce A a po směru hodinových ručiček pokračuj do Z. Papír otáčej, ať je spodek písmen vždy ke středu. Stejně popiš malý kotouč. 💡 Česká abeceda má i Č nebo CH. Šifra je vynechá.",
+    ]
+  - [
+      "Posuň o tři",
+      "Vrať malý kotouč do kruhu a srovnej obě A. Velký přidrž. Malým otáčej prsty proti směru hodinových ručiček, až je jeho D u velkého A. Kotouče nespojuj.",
+    ]
+checks:
+  - ["Jedna čárka je bez písmena", "Najdi, které písmeno v řadě chybí. Od něj dál písmena vygumuj a napiš je znovu."]
+  - ["Malý kotouč ujel", "Posuň ho zpátky do nakresleného kruhu. Znovu srovnej D s velkým A a přidrž střed prstem."]

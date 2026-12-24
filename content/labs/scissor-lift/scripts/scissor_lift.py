@@ -1,9 +1,9 @@
-"""Build the crossed cardboard linkage and check room for the rails and deck.
+"""Build the double crossed cardboard linkage and check room for the straws and deck.
 
-Purpose: Give the scissor lift card an editable view and verify that the three marked rail spacings fit.
-Scope: Read centimetres from the studio geometry. Model straight round-ended strips, hollow rails across the
-    ends and a loose lightweight platform. The check is geometric. It does not simulate friction, tape
-    deformation, loading, finger motion or the tendency of the platform to tip.
+Purpose: Give the scissor lift card an editable view and verify that the marked straw spacings fit.
+Scope: Read centimetres from the studio geometry. Model two crossed frames of round-ended strips, five hollow
+    straws through their holes, a paper track and an empty platform. The check is geometric. It does not simulate
+    friction, tape, cardboard bending or finger motion.
 Usage: Run make model scissor-lift or make lab scissor-lift from the repository root.
 Outputs: Populate the shared Blender scene with the middle comparison position, tabletop and lighting.
 Failure: Raise ValueError on an invalid pose or insufficient clearance.
@@ -17,7 +17,7 @@ from studio import box, dimensions, light, material
 
 
 def _strip(name, d, offset, z, angle, finish):
-    """Round the ends so the strips clear the tabletop at the shallowest angle."""
+    """Round the ends around the outer holes so each foot rests on the table at every angle."""
     radius = d["strip_width"] / 2
     end = d["strip_length"] / 2 - radius
     outline = []
@@ -62,56 +62,72 @@ def _rail(x, z, d, finish):
     obj.data.materials.append(finish)
 
 
-def assemble() -> None:
-    """Check all spacings and draw the centre trial with the rails level."""
-    d = dimensions()
-    rail = d["rail_radius"]
-    cap = d["strip_width"] / 2
-    diagonal = d["strip_length"] + 2 * rail
-    offset = (d["board"] + d["pivot_gap"]) / 2
-    grip = d["rail_length"] / 2 - offset - d["board"] / 2
-    if d["pivot_hole_radius"] <= d["split_pin_radius"] or grip < 3 or rail <= d["rail_wall"]:
-        raise ValueError("Provide a loose pivot, hollow rails and at least 3 cm of grip beyond the strips")
+def _check(d: dict) -> None:
+    """Reject poses in which a strip, straw or the deck loses its support."""
+    foot, rail, diagonal = d["strip_width"] / 2, d["rail_radius"], d["hole_distance"]
+    side_gap = d["outer_strip_offset"] - d["inner_strip_offset"] - d["board"]
+    grip = d["rail_length"] / 2 - d["outer_strip_offset"] - d["board"] / 2
+    if abs(d["strip_length"] - diagonal - 2 * foot) > 1e-6:
+        raise ValueError("Centre each rounded end on its outer hole")
+    if d["pivot_hole_radius"] <= rail or rail <= d["rail_wall"] or foot - d["pivot_hole_radius"] < 0.8:
+        raise ValueError("The middle straw needs a loose hole with solid cardboard around it")
+    if side_gap < 0.2 or grip < 1:
+        raise ValueError("The two frames need side clearance and straw ends to hold")
     if len(d["spacings"]) != 3 or sorted(d["spacings"], reverse=True) != d["spacings"]:
         raise ValueError("Set three descending comparison spacings")
-    for spacing in d["spacings"]:
-        if not 2 * rail < spacing < diagonal:
-            raise ValueError("Both rails need space and must fit within the strip diagonal")
+    centre = d["deck_length"] / 2 - d["deck_overhang"]
+    for spacing in [*d["spacings"], d["challenge_spacing"]]:
+        if not 2 * foot < spacing < diagonal:
+            raise ValueError("Both feet need space and must fit within the strip diagonal")
         rise = sqrt(diagonal**2 - spacing**2)
-        strip_gap = rail + (rail + cap) * rise / diagonal - cap
-        if strip_gap <= 0 or d["deck_length"] <= spacing + 2 * rail or d["deck_depth"] > d["rail_length"]:
-            raise ValueError("Both strips must clear the table and deck while the upper rails support the deck")
+        # The nearest straw of one frame must stay clear of the strips of the other frame.
+        straw_gap = rise * spacing / diagonal - foot - rail
+        if straw_gap <= 0 or not 0 < centre < spacing or d["deck_length"] - d["deck_overhang"] < spacing:
+            raise ValueError("Straws must clear the strips and the deck must balance on both top ends")
         print(
-            f"Centre spacing {spacing:g} cm, top {rise + 2 * rail + d['board']:.2f} cm, "
-            f"minimum strip clearance {strip_gap:.2f} cm, grip {grip:.2f} cm per end"
+            f"Spacing {spacing:g} cm, top {rise + 2 * foot + d['board']:.2f} cm, straw clearance {straw_gap:.2f} cm, "
+            f"deck centre {spacing - centre:.2f} cm inside, side gap {side_gap:.2f} cm, grip {grip:.2f} cm per end"
         )
 
+
+def assemble() -> None:
+    """Check all spacings and draw the middle trial."""
+    d = dimensions()
+    _check(d)
+    foot = d["strip_width"] / 2
     gap = d["spacings"][1]
-    rise = sqrt(diagonal**2 - gap**2)
-    mid = rail + rise / 2
+    rise = sqrt(d["hole_distance"] ** 2 - gap**2)
+    mid = foot + rise / 2
     angle = atan2(rise, gap)
     kraft = material("Deck cardboard", (0.65, 0.42, 0.21), (10, 11, 34), 0.019)
-    sky = material("Teal card", (0.018, 0.35, 0.39), (10, 19, 34), 0.012)
+    teal = material("Teal card", (0.018, 0.35, 0.39), (10, 19, 34), 0.012)
     amber = material("Orange card", (0.87, 0.31, 0.047), (10, 18, 30), 0.012)
     straw = material("Blue paper straw", (0.055, 0.38, 0.65), (18, 19, 1), 0.010)
-    brass = material("Brass head", (0.77, 0.44, 0.12), (24, 24, 24), 0.003, 0.3)
-    _strip("Teal strip", d, -offset, mid, -angle, sky)
-    _strip("Orange strip", d, offset, mid, angle, amber)
+    paper = material("Track paper", (0.86, 0.88, 0.86), (12, 12, 12), 0.004)
+    ink = material("Track line", (0.02, 0.10, 0.30), (12, 12, 12), 0.002)
+    for side in (-1, 1):
+        _strip("Teal strip", d, side * d["inner_strip_offset"], mid, -angle, teal)
+        _strip("Orange strip", d, side * d["outer_strip_offset"], mid, angle, amber)
+    _rail(0, mid, d, straw)
     for x in (-gap / 2, gap / 2):
-        for z in (rail, rail + rise):
+        for z in (foot, foot + rise):
             _rail(x, z, d, straw)
-    bpy.ops.mesh.primitive_cylinder_add(
-        vertices=48,
-        radius=0.38,
-        depth=0.16,
-        location=(0, -offset - d["board"] / 2 - 0.08, mid),
-        rotation=(pi / 2, 0, 0),
+    top = 2 * foot + rise
+    left = -gap / 2 - d["deck_overhang"]
+    deck = (d["deck_length"], d["deck_depth"], d["board"])
+    box("Empty platform", (left + deck[0] / 2, 0, top + d["board"] / 2), deck, kraft, 0.06)
+    front = 0.7 - d["outer_strip_offset"] - d["track_depth"] / 2
+    start = -gap / 2 - 1
+    box(
+        "Track",
+        (start + d["track_length"] / 2, front, -0.01),
+        (d["track_length"], d["track_depth"], 0.02),
+        paper,
+        0.004,
     )
-    bpy.context.object.name = "Split pin head"
-    bpy.context.object.data.materials.append(brass)
-    top = 2 * rail + rise
-    box("Empty platform", (0, 0, top + d["board"] / 2), (d["deck_length"], d["deck_depth"], d["board"]), kraft, 0.06)
+    for mark in (0, *d["spacings"]):
+        box("Track line", (-gap / 2 + mark, front, 0.004), (0.09, d["track_depth"], 0.008), ink, 0.001)
     surface = material("Warm grey tabletop", (0.47, 0.52, 0.56), (12, 12, 12), 0.008)
-    box("Table", (0, 0, -1), (250, 250, 2), surface, 0.2)
+    box("Table", (0, 0, -1.02), (250, 250, 2), surface, 0.2)
     light((-20, -17, 26), (0, 0, 6), 10500, 19)
     light((17, 6, 32), (0, 0, 6), 5000, 25)

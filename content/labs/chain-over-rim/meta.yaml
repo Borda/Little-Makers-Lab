@@ -1,13 +1,17 @@
-version: v2.1
+version: v3.0
 model: chain-over-rim
 views:
-  preview: { position: [49, -105, 117], target: [0, 0, 55], scale: 100, size: [1440, 880] }
-  lab: { position: [51, -115, 122], target: [0, 0, 55], scale: 125, size: [1440, 740] }
-minutes: 20
-age: 9–12
+  preview: { position: [12, -112, 108], target: [-4, 0, 66], scale: 124, size: [1440, 1040] }
+  lab: { position: [12, -112, 108], target: [-2, 0, 66], scale: 158, size: [1440, 734] }
+minutes: 30
+age: 7–12
+next: corner-cable
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 20 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,28 +1,48 @@
 title: Barva ze sladké papriky
-question: 🔮 Odhadni – Zbarví paprika víc vodu, nebo olej?
+question: 🔮 Odhadni – Jakou barvu bude mít voda s paprikou a jakou olej?
 materials:
   - item: 🪴 2 špetky sladké mleté papriky
   - item: 💧 2 lžíce vody a 4 lžíce světlého oleje
-  - item: 📄 1 bílý list
+  - item: 📄 1 bílý list A4 a 🧾 papírová utěrka
 tools:
   - item: 🥛 3 stejné průhledné kelímky
-  - item: 🥄 Lžíce a čistá lžička
-  - item: 🕒 Hodiny a ✏️ tužka
+    detail: dno 4 až 5 cm
+  - item: 🥄 Lžíce, lžička a 🥣 miska
+  - item: 📦 Krabice
+    detail: vyšší než 11 cm
+  - item: 🕒 Hodiny, 🖊️ fix a 🌈 pastelky
 steps:
-  - Doma na bílý list dej kelímky. Nalij 2 lžíce vody do prvního a po 2 lžících oleje do dalších. Zapiš barvy.
-  - 🧑 Popros dospělého o stejnou špetku papriky do prvních dvou. Třetí nech čistý.
-  - V každém 10× zamíchej. Lžičku mezi kelímky utři dočista. Nech 15 minut stát.
-  - Vyber kelímek, kde čekáš největší změnu. Dívej se z boku na tekutinu nad zrníčky. Zapiš barvy a porovnej změny.
-rows: [Vzorek, Před, Po 15 min]
-variants: [Voda s paprikou, Olej s paprikou, Čistý olej]
-reason: Barviva papriky se rozpouštějí v oleji, ve vodě mnohem hůř. Proto se na guláši lesknou oranžová oka. Vyšel ti tip?
-help: Ověřte alergie a pomozte nalévat. Sypte těsně nad hladinou. Bez čichání a ochutnávání. Při rozlití zastavte.
+  - Opři přehnutý list o krabici. K písmenům A, B, C postav kelímky. Do A dej 2 lžíce vody. Osušenou lžící dej 2 lžíce oleje do B a 2 do C.
+  - Vybarvi tip do tabulky. 🧑 Dospělý nasype po špetce papriky do A a B. Nečichej k ní a neochutnávej.
+  - Zamíchej A 10× až u dna. Lžičku utři a stejně zamíchej B. C nech být.
+  - ⏳ Nech je 15 min stát. ✅ Dívej se z boku nad zrníčka. Vybarvi výsledek.
+rows: [Kelímek, Můj tip, Po 15 min]
+variants: [A voda + paprika, B olej + paprika, C čistý olej]
+reason: Vyšel ti tip? Barviva papriky se rozpouštějí v oleji, ve vodě mnohem hůř. Proto obarví hlavně olej. Jakou barvu mají mastná oka na guláši?
+help: Ověřte alergie. Lijte olej do lžíce, kterou drží dítě. Papriku sypte těsně nad hladinou. Rozlité hned utřete. Olej pak slijte do lahve.
 challenges:
-  - Pojmenuj barvu vítěze. Ukaž ji nad zrníčky.
-  - K čemu je čistý olej?
-  - Tipni barvu po 30 min. Bez míchání znovu srovnej z boku.
+  child: Dej lžičku oleje z B do A. Kde barva zůstane?
+  teen: Vyber si dvě špetky, nebo 30 min čekání. Tipni barvu a ověř ji v novém oleji.
+easier: Mladší pomocník počítá nahlas deset zamíchání a hlídá hodiny.
+next: Jakou stopu nechá olej na papíru?
 how: 🛠️ Připrav tři vzorky
 why: 💡 Pochop barvu
-test: 🧪 Porovnej odstíny
+test: 🧪 Porovnej barvy
 improve: 🚀 Vylepši pokus
 gap: V každém kelímku
+construction:
+  - [
+      Postav bílé pozadí,
+      "Přehni list napůl a zase ho rozevři do pravého úhlu. Jednu půlku polož na stůl, druhou opři o krabici. Dopředu napiš A, B, C. Stojí zadní půlka rovně?",
+    ]
+  - [
+      Naplň kelímky,
+      "Postav kelímky za písmena. Do A dej 2 lžíce vody a lžíci osuš. Pak ji drž rovně nad B. 🧑 Dospělý do ní lije olej. Plnou lžíci vylij do B a přidej druhou. Stejně naplň C. Je v B i C stejně oleje?",
+    ]
+  - [
+      Podívej se nad zrníčka,
+      "Nejdřív přidej papriku a zamíchej ji podle kroků 2 a 3 na první straně. ⏳ Počkej 15 min. Skloň se, až máš oči stejně vysoko jako tekutinu. Najdi zrníčka na dně a dívej se těsně nad ně. Vybarvi do tabulky tekutinu v A, B i C. Který kelímek se změnil nejvíc?",
+    ]
+checks:
+  - [Paprika plave nahoře, "Vtlač ji lžičkou pod hladinu a znovu 10× zamíchej. Pak počkej celých 15 min."]
+  - [Tekutina je zakalená, "Zrníčka ještě plavou. Nemíchej, nech kelímek stát dalších 15 min a podívej se znovu."]

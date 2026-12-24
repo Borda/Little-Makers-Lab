@@ -47,7 +47,7 @@ def _tape(centre, angle, side, radius, finish):
     path.extend([(0.65, radius), (1.1, radius)])
     mesh = bpy.data.meshes.new("Masking tape")
     mesh.from_pydata(
-        [(x, side * 0.9 + shift, z) for x, z in path for shift in (-0.4, 0.4)],
+        [(x, side * 0.9 + shift, z) for x, z in path for shift in (-0.5, 0.5)],
         [],
         [(i, i + 1, i + 3, i + 2) for i in range(0, 2 * len(path) - 2, 2)],
     )

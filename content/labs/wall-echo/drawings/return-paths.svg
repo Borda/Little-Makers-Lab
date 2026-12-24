@@ -1,18 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="100" viewBox="0 0 500 100">
-  <!-- One wall and two of the three departure points on the same axis. -->
-  <path d="M8 5H40V95H8Z" fill="#b86548" stroke="#6b4139" stroke-width="3"/>
-  <path d="M8 27H40M8 51H40M8 75H40M20 5V27M30 27V51M20 51V75M30 75V95" fill="none" stroke="#ebbf99" stroke-width="2"/>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
-    <path d="M130 14H43m8-6-8 6 8 6m349 42H43m8-6-8 6 8 6" stroke="#066e69"/>
-    <path d="M43 32h85m-85 48h355" stroke="#1c62a4" stroke-dasharray="6 6"/>
-    <path d="m120 26 8 6-8 6m270 36 8 6-8 6" stroke="#1c62a4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 110" stroke-linecap="round" stroke-linejoin="round">
+  <title>Sound travels from mark 1 to the wall and back, and four times as far from mark 4</title>
+  <rect x="6" y="4" width="32" height="102" rx="0" fill="#C96A4B"/>
+  <path d="M29.7 4H38V106H29.7Z" fill="#B05539"/>
+  <path d="M6 21H38M6 38H38M6 55H38M6 72H38M6 89H38M26.8 4v17M17.2 21v17M26.8 38v17M17.2 55v17M26.8 72v17M17.2 89v17" fill="none" stroke="#F0D9C4" stroke-width="1.7"/>
+  <rect x="6" y="4" width="32" height="102" rx="0" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+  <path d="M137 20H46m9 -7l-9 7l9 7" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M46 37H137m-9 -7l9 7l-9 7" fill="none" stroke="#D08A17" stroke-width="4"/>
+  <g data-symbol="ages/child" transform="translate(163 28) scale(0.68 0.68)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="8" cy="37.5" rx="5.4" ry="6.4" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="56" cy="37.5" rx="5.4" ry="6.4" fill="#E6AB82" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M7.4 34.9Q5.0 35.7 5.8 39.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M56.6 34.9Q59.0 35.7 58.2 39.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M10.5 31V36C10.5 51 20 60 32 60S53.5 51 53.5 36V31C53.5 16 44 10 32 10S10.5 16 10.5 31Z" fill="#F2C09A"/>
+<path d="M53.5 34V36C53.5 51 44 60 32 60Q27 60 22.6 57.8C39 57.5 49.5 49 53.5 34Z" fill="#E6AB82"/>
+<path d="M10.5 31V36C10.5 51 20 60 32 60S53.5 51 53.5 36V31C53.5 16 44 10 32 10S10.5 16 10.5 31Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M15.5 43.5H18.5M45.5 43.5H48.5" fill="none" stroke="#F0887C" stroke-width="3"/>
+<path d="M23 35V37.6M41 35V37.6" fill="none" stroke="#153449" stroke-width="3"/>
+<path d="M25.5 46Q32 52.5 38.5 46" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M10.5 33C4.5 20 10 11.8 22.5 10.8C21.5 8 18.8 6.4 15.5 6.6C21 2.4 28 3.4 32 7.8C48 4.8 59.5 16 53.5 33C48.5 30 44.5 25.5 42 18.5C36 25.2 28 27.6 21.5 25.6C23 23.6 24 21.4 24.3 19.2C22 25.5 17 30.8 10.5 33Z" fill="#A05A38"/>
+<path d="M54.6 21C55.2 25 54.9 29 53.5 33C48.5 30 44.5 25.5 42 18.5C46 23 50.5 24.5 54.6 21Z" fill="#7F4227"/>
+<path d="M10.5 33C4.5 20 10 11.8 22.5 10.8C21.5 8 18.8 6.4 15.5 6.6C21 2.4 28 3.4 32 7.8C48 4.8 59.5 16 53.5 33C48.5 30 44.5 25.5 42 18.5C36 25.2 28 27.6 21.5 25.6C23 23.6 24 21.4 24.3 19.2C22 25.5 17 30.8 10.5 33Z" fill="none" stroke="#5E2E18" stroke-width="1.7"/>
+<path d="M16 17.5Q18.5 14.8 22.5 14.2" fill="none" stroke="#C98A62" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end ages/child -->
   </g>
-  <g fill="#fac151" stroke="#153449" stroke-width="2.5">
-    <circle cx="130" cy="23" r="5"/>
-    <circle cx="400" cy="71" r="5"/>
+  <text data-role="part" x="201" y="39" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">1</text>
+  <path d="M410 74H46m9 -7l-9 7l9 7" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M46 91H410m-9 -7l9 7l-9 7" fill="none" stroke="#D08A17" stroke-width="4"/>
+  <g data-symbol="ages/child" transform="translate(436 82) scale(0.68 0.68)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="8" cy="37.5" rx="5.4" ry="6.4" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="56" cy="37.5" rx="5.4" ry="6.4" fill="#E6AB82" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M7.4 34.9Q5.0 35.7 5.8 39.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M56.6 34.9Q59.0 35.7 58.2 39.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M10.5 31V36C10.5 51 20 60 32 60S53.5 51 53.5 36V31C53.5 16 44 10 32 10S10.5 16 10.5 31Z" fill="#F2C09A"/>
+<path d="M53.5 34V36C53.5 51 44 60 32 60Q27 60 22.6 57.8C39 57.5 49.5 49 53.5 34Z" fill="#E6AB82"/>
+<path d="M10.5 31V36C10.5 51 20 60 32 60S53.5 51 53.5 36V31C53.5 16 44 10 32 10S10.5 16 10.5 31Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M15.5 43.5H18.5M45.5 43.5H48.5" fill="none" stroke="#F0887C" stroke-width="3"/>
+<path d="M23 35V37.6M41 35V37.6" fill="none" stroke="#153449" stroke-width="3"/>
+<path d="M25.5 46Q32 52.5 38.5 46" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M10.5 33C4.5 20 10 11.8 22.5 10.8C21.5 8 18.8 6.4 15.5 6.6C21 2.4 28 3.4 32 7.8C48 4.8 59.5 16 53.5 33C48.5 30 44.5 25.5 42 18.5C36 25.2 28 27.6 21.5 25.6C23 23.6 24 21.4 24.3 19.2C22 25.5 17 30.8 10.5 33Z" fill="#A05A38"/>
+<path d="M54.6 21C55.2 25 54.9 29 53.5 33C48.5 30 44.5 25.5 42 18.5C46 23 50.5 24.5 54.6 21Z" fill="#7F4227"/>
+<path d="M10.5 33C4.5 20 10 11.8 22.5 10.8C21.5 8 18.8 6.4 15.5 6.6C21 2.4 28 3.4 32 7.8C48 4.8 59.5 16 53.5 33C48.5 30 44.5 25.5 42 18.5C36 25.2 28 27.6 21.5 25.6C23 23.6 24 21.4 24.3 19.2C22 25.5 17 30.8 10.5 33Z" fill="none" stroke="#5E2E18" stroke-width="1.7"/>
+<path d="M16 17.5Q18.5 14.8 22.5 14.2" fill="none" stroke="#C98A62" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end ages/child -->
   </g>
-  <g fill="#153449">
-    <text x="142" y="34" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31" text-anchor="start">10 m</text>
-    <text x="412" y="82" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31" text-anchor="start">40 m</text>
-  </g>
+  <text data-role="part" x="474" y="93" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">4</text>
 </svg>

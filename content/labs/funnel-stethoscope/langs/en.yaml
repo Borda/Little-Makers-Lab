@@ -1,30 +1,33 @@
 title: Funnel stethoscope
-question: 🔮 Predict – How many heartbeats in 30 s at rest and after 20 jumps?
+question: 🔮 Predict – Your heart keeps tapping. How many beats in 30 s will you hear from a friend at rest and after 20 jumps?
 materials:
-  - item: 🔽 2 kitchen funnels
-    detail: mouth 6–8 cm
-  - item: 🌀 50 cm clear hose
-    detail: bought, about 9 mm inside, not thin aquarium tubing
-  - item: 🟨 2 strips of tape
-    detail: 2× 10 cm
+  - item: 🔽 2 funnels
+    detail: mouth 6–8 cm, stem about 1 cm
+  - item: 🌀 50 cm hose
+    detail: clear, about 9 mm inside
+  - item: 🟨 Sticky tape
+    detail: 2 strips of 10 cm
   - item: 📄 1 sheet of paper
 tools:
   - item: 🕒 Stopwatch
     alternative: kitchen timer
   - item: ✏️ Pencil
+  - item: ✂️ Scissors
+  - item: 📏 Ruler
 steps:
-  - "🔽 Push the 🌀 hose onto the stems, wrap the joints with 🟨 tape. Tug: does it hold?"
-  - A friend presses one 🔽 on the chest, left of the middle. You hold the other to your ear. Hear a double thump? That is 1 beat.
-  - Pick a beat mark. 🧑 An adult times 30 s. Make a mark for each beat and count.
-  - The friend does 20 jumps and sits down at once. 🧑 An adult starts the 🕒 again. After ⏳ 2 min of rest, measure again.
+  - "Stand a 🔽 funnel mouth down. Push 3 cm of 🌀 hose onto the stem. Fit the other end. Wrap the joints in 🟨 tape."
+  - A friend sits and presses a mouth on the chest, from the middle a little towards their own left arm. Hold the other to your ear. A double thump is 1 beat.
+  - Write guesses in the table. Say “now”. 🧑 An adult times 🕒 30 s, says “stop”. Mark beats ✏️ on 📄. Write the total.
+  - The friend jumps 20 times, sits at once, stops if dizzy. Measure again, and after ⏳ 2 min rest.
 rows: [State, My guess, Beats in 30 s]
 variants: [At rest, After 20 jumps, After 2 min rest]
-reason: When you jump, your muscles need more oxygen from the blood, so the heart beats faster. The hose guides the heart's sound to your ear. A doctor listens the same way. Was your guess right?
-help: Stop if anyone feels dizzy or in pain. Nothing goes into the ear. Wash everything; one listener per funnel.
+reason: Jumping muscles need more oxygen. Blood brings it, so the heart pumps faster and beats more. Stairs do the same. Was your guess right?
+help: First cut the hose, wash everything. Put nothing in the ear. Stop if dizzy or in pain. Not allowed to jump? Measure at rest.
+easier: A younger child listens to the heart and taps its rhythm on the table.
+next: The hose led a heart sound. Will it lead whispers too?
 challenges:
-  - Tap the resting beat.
-  - How many beats closer after rest?
-  - Pinch hose. Guess and compare.
+  child: How many beats apart are the first and third rows of the table?
+  teen: Rest for 2 min. How many beats follow 10 jumps? Guess and measure.
 how: 🛠️ Build the stethoscope
 why: 💡 Understand your heart
 test: 🧪 Measure the beats in 30 s
@@ -33,17 +36,19 @@ gap: Number of jumps
 construction:
   - [
       "Push on the hose",
-      "Push one end of the hose about 3 cm onto the stem of the first funnel. Do the same with the other end and the second funnel. Do both fit snugly?",
+      "Stand the funnel mouth down on the table and hold it. Grasp the hose near its end. Push it down and twist it until 3 cm of the stem is inside. Can you see the stem through the hose? Push the other end onto the second funnel in the same way.",
     ]
   - [
       "Wrap the joints",
-      "🟨 Wrap each joint with a strip of tape. The tape grips the hose and the bare stem. Tug the funnels apart: does it hold? 💡 Where a joint leaks, the sound escapes.",
+      "Cut 2 strips of 🟨 tape, 10 cm each. Stick the start of a strip over the end of the hose and the bare stem below it. Wrap it round and round. Wrap the second joint in the same way. Tug the funnels gently: do they hold?",
     ]
   - [
       "Find the beat",
-      "A friend presses the mouth on the chest, left of the middle, over a T-shirt. You only rest the mouth of the other funnel against your ear. Never push anything into the ear or shout into the funnel. Do you hear a double thump? 💡 You hear more in a quiet room.",
+      "Your friend sits and presses the whole rim of the mouth on the T-shirt, left of the middle of the chest, nearer their own left arm. Hold the other mouth against the outside of your ear. Only one listener uses it. Nobody shouts or blows into the funnel. Listen in a quiet room. Do you hear a double thump? Choose a mark for it, such as a dot. Start a new line on the paper for each measurement.",
     ]
+checks:
+  - ["The hose will not go on", "Hold its end under warm tap water for a minute. Dry it and twist it on straight away."]
   - [
-      "Count the beats",
-      "A double thump is one beat. Make a ✏️ dot on the 📄 paper for each beat. 🧑 An adult times 🕒 30 s and says stop. Count the dots. For the hose challenge, keep your friend seated and count twice for 30 s each, first with the hose open and then pinched.",
+      "You hear no beats",
+      "Only one edge of the mouth is touching. Ask your friend to press all of it down. Then try moving it 2 cm.",
     ]

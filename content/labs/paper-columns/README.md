@@ -4,12 +4,15 @@ Can a narrow tube carry as many cubes as a wide one before its wall dents or the
 
 ## 🧪 Family trial
 
-1. Clear a level indoor table. Cut one uncreased sheet of wrapping tissue into 6, 10 and 14 cm widths across its 30 cm edge. All three strips stand 18 cm high. An adult helps cut and hold the edges flush as the child tapes each full seam. A strip’s width becomes the distance around the column. Wider tubes use more of the sheet.
-2. Predict a count from zero to four for each strip. Centre the same light 7 × 7 cm card on each tube in turn. Place the same four light 4 cm cubes in the same order, centred one on top of another. Release gently and give each load three seconds. Keep faces clear and stop at a dent, a tilt or four cubes.
-3. Record the last stable count, including zero if the card alone dents the tube. Note whether the paper buckled or the stack simply tipped. A tilt alone cannot establish buckling. Four is a lower bound when all four stay up. Keep ties and never add heavier objects to break one.
-4. For the optional height test, make fresh 9 cm tubes of the same widths from matching tissue with 9 cm seams. Compare each with its own full-height result. Log creases, placement problems and help needed before drawing conclusions.
+1. Clear a level indoor table. An adult cuts the 7 × 7 cm card square beforehand. The child marks one uncreased 30 × 18 cm sheet of wrapping tissue at 6 cm and 16 cm along both long edges. An adult holds the sheet taut, away from the scissors, while the child cuts between the marks. All three strips stand 18 cm high. A strip’s width becomes the distance around the column.
+2. Stick half the width of an 18 cm tape strip along one 18 cm edge, with the other half on the table. Peel the tape and paper off the table together and turn them over, so the sticky half faces up on the right. Roll the left edge over and lay it on the sticky half, corners level and edges touching without overlap. The seam now lies underneath, so one child can close it without a helper. Press it from inside with a pencil, half from each end.
+3. Write a guess from zero to four for each strip. Centre the same square on each tube in turn. Place the same four light 4 cm cubes one on top of another. Release gently and give each load three seconds. Keep faces clear and stop at a dent, a tilt or four cubes.
+4. Record the last stable count, including zero if the square alone dents the tube. Note whether the paper buckled or the stack simply tipped. A tilt alone cannot establish buckling. Four is a lower bound when all four stay up. Keep ties and never add heavier objects to break one. If every column holds four, press the same small dent halfway up each and repeat.
+5. The challenges need new tissue. The first places a finger dent at a spot the child chooses in a new 10 cm column. The second uses a 10 cm wide strip only 9 cm tall. Compare each with the full-height 10 cm result. Log creases, placement problems and help needed before drawing conclusions.
 
-Allow about 30 minutes for ages 7–12 with help. Reusing clean wrapping tissue, packaging card, household tape and borrowed blocks, ruler and scissors gives an estimated consumable cost below CZK 20 and no new tool purchases. No prices or family results have been measured.
+A younger helper can count the three seconds and call out a dent. The four card pictures leave the taping unclear, so two picture pages show it in seven stages. Two troubleshooting pictures cover a seam with uneven ends and a tie at four cubes.
+
+Allow about 30 minutes for ages 7–12. The child marks, cuts, tapes and tests. The adult prepares the square and holds the sheet for two cuts. Reusing clean wrapping tissue, packaging card, household tape and borrowed blocks, ruler, pencil and scissors gives an estimated consumable cost below CZK 20 and no new tool purchases. No prices or family results have been measured.
 
 ## 📐 Geometry
 
@@ -32,6 +35,7 @@ The seam colour represents tape. The static model checks fit only. Load capacity
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Spaghetti tower*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Paper columns* and revise the trial instructions.
 - **v1.1** — Cite Caltech research on how shell imperfections affect buckling.
 - **v1.1** — Add checked-science sources on paper buckling and the choking-hazard safety wording.

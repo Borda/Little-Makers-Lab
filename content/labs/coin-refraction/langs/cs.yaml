@@ -1,28 +1,46 @@
 title: Lom světla v misce
-question: 🔮 Odhadni – Objeví se mince po dolití vody?
+question: 🔮 Odhadni – Co uvidíš ze schované mince, když přibude voda?
 materials:
   - item: 💧 Studená voda
-  - item: 🟨 Páska, 🧾 ubrousek
+    detail: asi půl litru
+  - item: 🟨 Papírová páska, 🧾 ubrousek
 tools:
-  - item: 🥣 Neprůhledná plastová miska
-    detail: asi 12 cm široká, uvnitř hluboká aspoň 5 cm
-  - item: 🧰 Mince, 📏 pravítko
+  - item: 🥣 Plastová miska
+    detail: neprůhledná, uvnitř široká 12 cm, hluboká 5 cm
+  - item: 🪙 Mince, 📏 pravítko, 🖊️ lihový fix
   - item: 🥛 Hrnek, 🍽️ tác s okrajem
 steps:
-  - Tipni první stopu pokladu. Postav misku na tác. Přilep minci doprostřed suchého dna. Zapiš tipy.
-  - Polož bradu na pěsti. Posouvej se dozadu, až mince zmizí za okrajem. Bradu nech na pěstech.
-  - 🧑 Dospělý pomalu dolévá u zadní stěny do hloubky 2 cm, pak 4 cm.
-  - ✅ Ke každé hloubce zapiš, jestli vidíš celou minci, kousek, nebo nic.
+  - Na 🟨 pásce označ 2 cm a 4 cm od konce. Přilep ji dovnitř na stěnu misky, tím koncem dolů. Minci přilep na střed dna.
+  - "Zapiš tipy: celá, kousek, nebo nic. Postav misku na tác. Polož bradu na pěsti. Couvej. Jakmile mince zmizí, zastav a nehýbej hlavou."
+  - 🧑 Dospělý pomalu lije vodu k zadní stěně. U značky 2 cm řekni stop.
+  - ✅ Řekni, kolik mince vidíš. Totéž u značky 4 cm. Pak výsledky zapiš a rozlitou vodu utři.
 rows: [Hloubka, Můj tip, Vidím]
 variants: [0 cm, 2 cm, 4 cm]
-reason: Světlo od mince na hladině zahne a projde nad okrajem k tvému oku. Stejně vypadá slámka ve sklenici zalomená.
-help: Dolévejte a měřte vodu. Při rozlití zastavte a utřete stůl. Minci ukliďte mimo dosah batolat.
+reason: Bez vody okraj zakryl přímou cestu od mince k oku. Na hladině se světlo ohne, a tak projde nad okrajem. Vyšel ti tip? Ponoř lžičku do sklenice vody. Co vidíš z boku?
+help: Nalévejte vodu. Při rozlití zastavte a utřete. Minci ukliďte před batolaty.
 challenges:
-  - Ohlas první stopu pokladu.
-  - Při jaké hloubce uvidíš celou minci?
-  - Tipni výsledek při 3 cm. Začni se suchou miskou. Neměň pohled.
+  child: Začni za sucha. Řekni stop, až uvidíš celou minci. Změř hloubku.
+  teen: Couvni o 10 cm dál a začni za sucha. Tipni si, co uvidíš při 4 cm. Ověř to.
+easier: Vynech značky. Dospělý pomalu lije a ty voláš, co z mince vidíš.
+next: Voda světlo ohnula. Dokáže to i teplý vzduch?
 how: 🛠️ Schovej minci
 why: 💡 Pochop lom světla
 test: 🧪 Sleduj minci
 improve: 🚀 Vylepši pozorování
-gap: Největší hloubka vody
+gap: Šířka misky
+construction:
+  - [
+      "Označ hloubku na pásce",
+      "Utrhni 5 cm 🟨 pásky a polož ji k 📏 pravítku. Konec pásky dej přesně k nule. 🖊️ Fixem udělej čárky u 2 cm a 4 cm. Přilep pásku zevnitř na stěnu misky. Konec, který byl u nuly, patří ke dnu. Dotýká se ho?",
+    ]
+  - [
+      "Přilep minci",
+      "Z kousku pásky stoč kroužek lepivou stranou ven. Polož ho doprostřed suchého rovného dna. Přitiskni na něj minci. Lehce do ní strč prstem. Drží na místě?",
+    ]
+  - [
+      "Najdi místo pro oči",
+      "Postav misku na tác 40 cm od kraje stolu. Značky jsou na stěně naproti tobě. Polož pěsti na stůl a na ně bradu. Pomalu couvej i s pěstmi. Vidíš ještě kousek mince? Couvej dál. Zmizel poslední kousek? Hned zastav.",
+    ]
+checks:
+  - ["Minci vidíš už bez vody", "Miska je moc blízko. Couvej, až mince zmizí. Nestačí stůl? Posuň tác dál od sebe."]
+  - ["Hlava se při lití zvedla", "Tenhle výsledek nepočítej. Vylij vodu, osuš misku a znovu couvej, až mince zmizí."]

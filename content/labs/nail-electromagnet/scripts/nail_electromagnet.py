@@ -2,8 +2,8 @@
 
 Purpose: Check that 10 and 20 single-layer turns fit the nail with a bare tip, that the coil and both leads use
     exactly the 2 m of wire, and that the AA holder sits well away from the nail with the circuit open.
-Scope: Work in centimetres from the prepared geometry. The nail lies on its head and shank. The coil is an ideal
-    helix of touching turns. The leads lie on the table as straight runs with one flat loop of slack. The view
+Scope: Work in centimetres from the prepared geometry. The nail lies on its head and coil. The coil is an ideal
+    helix of touching turns. The leads lie on the table as straight runs with flat loops of slack. The view
     freezes the open circuit before a trial. It does not simulate current, heating or magnetism.
 Usage: Run make model nail-electromagnet or make render nail-electromagnet from the project root.
 Outputs: Print measurements and leave the 20-turn coil, the open circuit and both dishes in the shared studio.
@@ -74,41 +74,40 @@ def _nail(d, steel):
 
 
 def _coil(d, turns, axis, insulation):
-    """Wind touching turns from the coil start towards the point in the nail's own frame."""
+    """Wind touching turns from the tape near the point towards the head in the nail's own frame."""
     pitch = d["wire_diameter"]
     radius = d["shank_diameter"] / 2 + pitch / 2
-    x0 = d["head_thickness"] + d["coil_start"]
+    x0 = d["nail_length"] - d["coil_start"]
     steps = 24 * turns
     points = [
-        (x0 + pitch * i / 24, radius * sin(2 * pi * i / 24), axis + radius * cos(2 * pi * i / 24))
+        (x0 - pitch * i / 24, radius * sin(2 * pi * i / 24), axis + radius * cos(2 * pi * i / 24))
         for i in range(steps + 1)
     ]
     coil, length = _wire(f"Coil {turns} turns", points, pitch / 2, insulation)
-    end = x0 + pitch * turns + pitch / 2
-    if end > d["nail_length"] - d["free_tip"]:
-        raise ValueError("The coil must leave the tip bare for the clips")
-    print(
-        f"{turns} turns: coil {pitch * turns:.2f} cm long, {length:.1f} cm of wire, tip bare {d['nail_length'] - end:.2f} cm"
-    )
+    bare = d["coil_start"] - d["tape_width"]
+    if bare < d["free_tip"]:
+        raise ValueError("The tape must leave the tip bare for the clips")
+    if x0 - pitch * d["most_turns"] < d["grip"]:
+        raise ValueError("The longest coil must leave room to hold the nail by its head")
+    print(f"{turns} turns: coil {pitch * turns:.2f} cm long, {length:.1f} cm of wire, tip bare {bare:.2f} cm")
     return coil, length, points[0], points[-1]
 
 
-def _rest(parts, pivot, axis, d):
-    """Tip the nail until the head rim and the shank both touch the table, then check the contact."""
-    shank_end = d["nail_length"] - d["point_length"]
-    pivot.rotation_euler.y = atan((axis - d["shank_diameter"] / 2) / shank_end)
+def _rest(parts, coil, pivot, axis, d):
+    """Tip the nail until the head rim and the coil both touch the table, then check the contact."""
+    coil_radius = d["shank_diameter"] / 2 + d["wire_diameter"]
+    pivot.rotation_euler.y = atan((axis - coil_radius) / (d["nail_length"] - d["coil_start"]))
     bpy.context.view_layer.update()
     low = min(_bounds(part)[2][0] for part in parts)
     pivot.location.z -= low
     bpy.context.view_layer.update()
-    shank_low = _bounds(parts[1])[2][0]
-    if not isclose(shank_low, 0, abs_tol=0.02):
-        raise ValueError("The nail must rest on its head and shank")
-    print(f"Nail tilted {pivot.rotation_euler.y * 180 / pi:.1f} degrees, resting on head and shank")
+    if not isclose(_bounds(coil)[2][0], 0, abs_tol=0.02):
+        raise ValueError("The nail must rest on its head and coil")
+    print(f"Nail tilted {pivot.rotation_euler.y * 180 / pi:.1f} degrees, resting on head and coil")
 
 
-def _route(start, side, end, target, loop_x):
-    """Run a lead down to the table, lay its slack as one flat loop on the given side and run on to its end."""
+def _route(start, side, end, target, loop_x, rounds, wire):
+    """Run a lead down to the table, lay its slack as stacked loops on the given side and run on to its end."""
     corner = (start[0], start[1] + 1.5 * side, 0.055)
     via = (loop_x, corner[1], corner[2])
     path = [start, corner, via, end]
@@ -116,11 +115,11 @@ def _route(start, side, end, target, loop_x):
     if used > target:
         raise ValueError("The lead is too short to reach the holder")
     sides = 48
-    radius = (target - used) / (2 * sides * sin(pi / sides))
+    radius = (target - used) / (2 * sides * rounds * sin(pi / sides))
     x, y, z = via
     loop = [
-        (x + radius * sin(2 * pi * i / sides), y + side * radius * (1 - cos(2 * pi * i / sides)), z)
-        for i in range(sides + 1)
+        (x + radius * sin(2 * pi * i / sides), y + side * radius * (1 - cos(2 * pi * i / sides)), z + wire * i / sides)
+        for i in range(sides * rounds + 1)
     ]
     return path[:2] + loop + path[3:], radius
 
@@ -185,9 +184,11 @@ def _leads(d, pivot, start, end, coil_length, insulation, tips):
     """Route both leads, check the 2 m budget, the holder clearance and the open contact."""
     world = [pivot.matrix_world @ Vector(p) for p in (start, end)]
     a_tip, b_end = Vector(tips[0]), Vector(tips[1]) + Vector((d["contact_gap"], 0, 0))
-    lead_a, ra = _route(tuple(world[0]), -1, tuple(a_tip), d["lead_a"], world[0].x - 3)
+    lead_a, ra = _route(tuple(world[0]), -1, tuple(a_tip), d["lead_a"], world[0].x - 3, 1, d["wire_diameter"])
     lead_b_length = d["wire_length"] - d["lead_a"] - coil_length
-    lead_b, rb = _route(tuple(world[1]), 1, tuple(b_end), lead_b_length, world[1].x)
+    lead_b, rb = _route(
+        tuple(world[1]), 1, tuple(b_end), lead_b_length, world[1].x, d["slack_loops"], d["wire_diameter"]
+    )
     print(f"Slack loops: {ra:.1f} cm radius in front, {rb:.1f} cm radius behind the nail")
     _, a_len = _wire("Lead to holder", lead_a, d["wire_diameter"] / 2, insulation)
     _, b_len = _wire("Free lead", lead_b, d["wire_diameter"] / 2, insulation)
@@ -212,7 +213,13 @@ def assemble() -> None:
         if turns != d["turns"][-1]:
             print(f"{turns} turns leave {d['wire_length'] - d['lead_a'] - length:.1f} cm for the free lead")
             bpy.data.objects.remove(coil, do_unlink=True)
-    _rest(parts, pivot, axis, d)
+    tape_x = d["nail_length"] - d["coil_start"] + d["tape_width"] / 2
+    yellow = material("Yellow tape", (0.9, 0.55, 0.08), (16, 16, 16), 0.002, 0.5)
+    tape = beveled_cylinder(
+        "Tape", (tape_x, 0, axis), d["shank_diameter"] / 2 + 0.05, d["tape_width"], yellow, horizontal=True
+    )
+    tape.parent = pivot
+    _rest(parts, coil, pivot, axis, d)
     plastic = material("Black holder", (0.05, 0.05, 0.06), (14, 14, 14), 0.003, 0.5)
     cell = material("Blue AA cell", (0.06, 0.2, 0.55), (16, 16, 16), 0.002, 0.3)
     tips = _holder(d, plastic, cell)

@@ -1,27 +1,29 @@
 title: Missing bead puzzle
-question: 🔮 Predict – Can you spot the missing counter by counting?
+question: 🔮 Predict – A friend hides one counter. How can you tell where it was?
 materials:
   - item: 📄 1 A4 sheet of paper
-  - item: 📦 Scrap of coloured card
+  - item: 📄 1 piece of coloured card
+    detail: 10 × 10 cm
 tools:
   - item: 📏 1 ruler
   - item: ✏️ 1 pencil
   - item: ✂️ 1 pair of scissors for the adult
 steps:
-  - Draw a 4 × 4 grid at a table, with 3 cm squares. Label it as shown.
-  - 🧑 An adult cuts 9 counters. Lay out 8 of them as shown, two in every row and column.
-  - Turn away. Someone hides a counter. Play detective and find the odd row and column.
-  - ✅ Record the row and column. Check where they cross. Return the counter and play twice more.
-rows: [Round, Row, Column]
+  - Draw a 12 × 12 cm square. Mark every 3 cm on each side. Join opposite marks. Add A–D and 1–4.
+  - 🧑 An adult cuts out 9 counters. Lay out 8 of them as in the big picture, two in each row and column.
+  - Turn away. A friend hides one counter and remembers its place. Turn back. Count the counters in each row and column. Where is one missing?
+  - ✅ Write your guess, such as 2 D. Your friend shows the place. Put it back and play twice more.
+rows: [Round, My guess, Missing from]
 variants: ["1.", "2.", "3."]
-reason: Each row and column had two counters. The hidden one took one from its row and column, so each has an odd count left.
-help: Cut out 9 counters about 2 cm across. Keep the ninth spare. Put them away after play.
+reason: The row and column each had two counters. The hidden one belonged to both, so each has just one left, an odd count. It lay where they cross. You find a cinema seat by row and number too.
+help: Cut out 9 counters about 2 cm across. The ninth is a spare. Afterwards count them and keep them from small children.
 challenges:
-  - Show where you start looking.
-  - Add the spare counter. Can a friend find it?
-  - Reset each time. Take two from one row or two. Guess and check odd rows.
+  child: Turn round while a friend adds the ninth counter. How many are in its row and column?
+  teen: Always start with 8 counters. Take two from one row, then one each from two rows. How many rows will be odd? Guess and check.
+easier: Skip the drawing. Fold the paper twice across and twice lengthways to get 16 boxes.
+next: An odd count also hints where to start drawing.
 how: 🛠️ Prepare the grid
 why: 💡 Understand the crossing
 test: 🧪 Try three rounds
 improve: 🚀 Improve the puzzle
-gap: Square side
+gap: Small square side

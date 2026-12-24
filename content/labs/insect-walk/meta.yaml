@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: insect-walk
 views:
-  preview: { position: [-3, -34, 18], target: [0, 0, 2.6], scale: 19, size: [1440, 880] }
-  lab: { position: [-2, -34, 18], target: [0, 0, 2.6], scale: 19, size: [1440, 760] }
-minutes: 25
+  preview: { position: [-10, -34, 11], target: [0, 0, 1.8], scale: 16, size: [1440, 880] }
+  lab: { position: [-10, -34, 11], target: [0, 0, 1.8], scale: 16, size: [1440, 760] }
+minutes: 35
 age: 7–12
+next: animal-tracks
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: "6"
 comparison: drawings/tripods.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

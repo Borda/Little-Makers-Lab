@@ -1,24 +1,27 @@
 title: Papírový zesilovač
-question: 🔮 Odhadni – Bude šepot přes kornout znít hlasitěji?
+question: 🔮 Odhadni – Který šepot uslyší kamarád líp, z pusy, nebo z kornoutu?
 materials:
   - item: 📄 2 listy papíru A4
+    detail: druhý pro výzvu
   - item: 🟨 Lepicí páska
 tools:
-  - item: 📏 Pravítko a metr
+  - item: 📏 1 metr
   - item: ✏️ 1 tužka
 steps:
-  - Sviň list do kornoutu. 🧑 Dospělý ověří otvory asi 3 a 9 cm. 🟨 Přelep spoj.
-  - V tiché místnosti si stoupněte 1 m od sebe. Kamarád zavře oči.
-  - Vyber si krátkou zprávu do hry. Zašeptej ji do úzkého konce. Pak i bez kornoutu. Šeptej stejně tiše a stejným směrem.
-  - Prohoď pořadí při druhé dvojici. Zkus tři dvojice. ✅ Zapiš, co znělo hlasitěji, nebo „stejně“.
+  - 🧑 Dospělý utrhne 2 kousky pásky. Sviň list do kornoutu. Do úzkého konce projde prst, do širokého ruka. 🟨 Přelep spoj.
+  - Natáhni metr po zemi do délky 1 m. Postavte se na konce. Kamarád si zakryje oči, uši nechá volné.
+  - Vyber krátkou zprávu a zapiš tip. Zašeptej ji do úzkého konce a pak bez kornoutu. Šeptej stejně tiše. Mezi pusou a papírem nech mezeru na prst.
+  - Kamarád řekne „první“, „druhý“, nebo „stejně“. ✅ Nakresli vítěze. Prohoď pořadí a hraj další dvojici. Po třech skonči.
 rows: [Dvojice, Můj tip, Hlasitější]
 variants: [1, 2, 3]
-reason: Stěny kornoutu nepustí šepot do stran a vedou ho dopředu. Kamarád před tebou proto slyší víc. Povedou stěny šepot i kolem rohu?
-help: Zůstaňte u šepotu. Kornout držte dál od rtů i uší. Když je v místnosti hluk, počkejte.
+reason: Z pusy se šepot rozbíhá i do stran. Stěny kornoutu ho vedou dopředu, takže ke kamarádovi dorazí víc zvuku. Vyšel ti tip? Zkus místo kornoutu dlaně kolem pusy.
+help: Zůstaňte u šepotu. Kornout nedávejte k uchu ani mezi rty. Když je v místnosti hluk, počkejte.
 challenges:
-  - Pošli šeptanou zprávu. Ukaž kudy.
-  - Kolikrát vyhrál kornout?
-  - Tipni počet výher z ½ m. Zopakuj tři dvojice.
+  young: Miř kornoutem vedle kamaráda. Co se změní?
+  child: Kolikrát vyhraje kornout ze 2 m? Zkus tři dvojice.
+  teen: Sviň druhý kornout s užším předkem. Tipni, který vyhraje.
+easier: Mladší dítě poslouchá se zakrytýma očima a volá „první“, nebo „druhý“.
+next: Papír vedl tvůj hlas. Teď hlas rozbzučí papír.
 how: 🛠️ Sviň kornout
 why: 💡 Pochop směr zvuku
 test: 🧪 Porovnej šepot
@@ -26,18 +29,26 @@ improve: 🚀 Vyzkoušej další směr
 gap: Od úst k posluchači
 construction:
   - [
-      "Sviň papír",
-      "Polož list A4 na stůl delší stranou k sobě. Zvedni protější dlouhý okraj a stáčej ho k sobě. Vlevo papír stoč víc než vpravo.",
+      "Polož papír",
+      "Polož list A4 na stůl delší stranou k sobě. Strana u tebe bude široký konec. Strana dál od tebe bude úzký konec.",
+    ]
+  - ["Zvedni okraje", "Chyť levý a pravý okraj. Zvedni je a přibližuj k sobě. Papír se prohne jako korýtko."]
+  - [
+      "Překryj rohy",
+      "Přetáhni jeden okraj přes druhý. Na úzkém konci ho stoč hodně, na širokém jen kousek. Vypadá papír jako kornout?",
     ]
   - [
-      "Nech dva otvory",
-      "Přetáhni bližší okraj přes stočený papír. Vlevo nech okraje přes sebe víc než vpravo. Podívej se skrz kornout. Vidíš na druhou stranu?",
+      "Zkus oba konce",
+      "Kamarád přidrží spoj. Strč do úzkého konce prst. Zbylo kolem něj místo? Strč do širokého konce ruku. Vejde se? Když ne, kornout trochu povol.",
     ]
   - [
-      "Uprav šířku",
-      "🧑 Dospělý přiloží pravítko přes oba otvory. Menší má asi 3 cm, větší asi 9 cm. Ty posouvej okraje papíru, dokud dospělý neřekne „stačí“.",
+      "Přelep spoj",
+      "🧑 Dospělý utrhne 2 kousky pásky. Kamarád pořád drží kornout. Přilep první kousek přes spoj u širokého konce. Druhý přilep přes spoj uprostřed. Pusťte. Drží kornout tvar?",
     ]
   - [
-      "Zajisti spoj",
-      "Přidrž okraje a přelep je kouskem pásky napříč přes spoj. Pusť je. Drží kornout tvar? Namiř široký konec ke kamarádovi. Nech mezeru mezi rty a papírem.",
+      "Namiř kornout",
+      "Chyť kornout zespodu. Dej úzký konec před pusu a nech mezeru na prst. Širokým koncem miř na kamaráda. Jen šeptej. Nikdy nemluv kornoutem přímo do ucha.",
     ]
+checks:
+  - ["Úzký konec se zavřel", "Odlep pásku. Povol úzký konec, až do něj projde prst. Znovu ho přelep."]
+  - ["Široký konec se rozevřel", "Přetáhni okraje přes sebe. Kamarád je podrží a ty je přelepíš."]

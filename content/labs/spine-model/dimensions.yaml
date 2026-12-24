@@ -1,4 +1,4 @@
-# Centimetres. The cord extends beyond each end for rethreading.
+# Centimetres. The cord extends beyond each end for the clothes pegs and for opening a gap.
 card_width: 4
 card_thickness: 0.3
 foam_width: 2
@@ -7,11 +7,17 @@ hole_radius: 0.22
 cord_radius: 0.10
 cord_length: 18
 cards: 6
+# A slit from one edge to the centre lets each foam piece sit astride the cord.
+foam_slit: 1
+# Two clothes pegs hold the cord next to the end cards. The first one sits this far from the cord end.
+peg_length: 7
+peg_width: 1
+peg_tail: 5
 insert_after:
   - []
   - [3]
   - [1, 2, 3, 4, 5]
-# Optional toilet-roll spine: six closed drums on a longer knotted cord, with the same foam inserts.
+# Optional toilet-roll spine: six closed drums on a longer cord, with the same foam inserts.
 ring_height: 2
 roll_length: 10
 roll_diameters: [4, 5]
@@ -20,6 +26,7 @@ lid_thickness: 0.05
 marking_band: [16, 2]
 band_overlap: 0.25
 drum_cord: 30
-knot_reserve: 3
+# Cord taken by the peg and its tail at each end.
+end_reserve: 3
 clip_gap: 2
 min_foam_margin: 0.3

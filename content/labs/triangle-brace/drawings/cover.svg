@@ -1,24 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330">
-  <!-- Oblique view of the folded 6 cm square. The far left corner closes the strip. -->
-  <g stroke="#153449" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M170 144 290 12 540 73 420 205Z" fill="#FFF5DF"/>
-    <path d="M290 12 540 73V189L290 128Z" fill="#277E7B"/>
-    <path d="M170 144 290 12V128L170 260Z" fill="#299693"/>
-    <path d="M170 144 420 205V321L170 260Z" fill="#72D4C8"/>
-    <path d="M420 205 540 73V189L420 321Z" fill="#46B4AB"/>
-    <g fill="#FFDA55">
-      <path d="M170 144 184 128 510 66 540 73 526 89 200 151Z"/>
-      <path d="M290 12 320 19 434 189 420 205 390 198 276 28Z"/>
-      <path d="M170 144 200 151V219L170 212Z"/>
-      <path d="M390 198 420 205V273L390 266Z"/>
-    </g>
-    <path d="M420 205 434 189V257L420 273ZM526 89 540 73V141L526 157Z" fill="#F2B239"/>
-    <path d="M296 24 407 190M209 131 315 111M386 97 501 76" stroke="#FFF1AE" stroke-width="6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 336" stroke-linecap="round" stroke-linejoin="round">
+  <title>A square card frame, 6 cm wide and 3 cm high, with two crossed strips of tape on squared paper</title>
+  <path d="M0 0H720V336H0Z" fill="#E3F0F4" data-map="hide"/>
+  <path d="M55.7 318.5L530.7 318.5L677.8 138.8L202.8 138.8Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.1" data-map="hide"/>
+  <path d="M74.7 318.5L221.8 138.8M93.7 318.5L240.8 138.8M112.7 318.5L259.8 138.8M131.7 318.5L278.8 138.8M150.7 318.5L297.8 138.8M169.7 318.5L316.8 138.8M188.7 318.5L335.8 138.8M207.7 318.5L354.8 138.8M226.7 318.5L373.8 138.8M245.7 318.5L392.8 138.8M264.7 318.5L411.8 138.8M283.7 318.5L430.8 138.8M302.7 318.5L449.8 138.8M321.7 318.5L468.8 138.8M340.7 318.5L487.8 138.8M359.7 318.5L506.8 138.8M378.7 318.5L525.8 138.8M397.7 318.5L544.8 138.8M416.7 318.5L563.8 138.8M435.7 318.5L582.8 138.8M454.7 318.5L601.8 138.8M473.7 318.5L620.8 138.8M492.7 318.5L639.8 138.8M511.7 318.5L658.8 138.8M64.3 308.1L539.3 308.1M72.8 297.6L547.8 297.6M81.4 287.2L556.4 287.2M89.9 276.7L564.9 276.7M98.5 266.3L573.5 266.3M107.0 255.8L582.0 255.8M115.6 245.4L590.6 245.4M124.1 234.9L599.1 234.9M132.7 224.5L607.7 224.5M141.2 214.0L616.2 214.0M149.8 203.6L624.8 203.6M158.3 193.1L633.3 193.1M166.9 182.7L641.9 182.7M175.4 172.2L650.4 172.2M184.0 161.8L659.0 161.8M192.5 151.3L667.5 151.3" fill="none" stroke="#B9D3E0" stroke-width="0.8" data-map="hide"/>
+  <path d="M282.6 180.6L510.6 180.6L510.6 66.6L282.6 66.6Z" fill="#1F7D74" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M180.0 306.0L282.6 180.6L282.6 66.6L180.0 192.0Z" fill="#278A80" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M180.0 306.0L408.0 306.0L408.0 192.0L180.0 192.0Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M408.0 306.0L510.6 180.6L510.6 66.6L408.0 192.0Z" fill="#2E968B" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M351.0 306.0L408.0 306.0L408.0 268.0L351.0 268.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M408.0 306.0L433.6 274.6L433.6 236.6L408.0 268.0Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M180.0 258.8L206.9 258.8L206.9 192.0L180.0 192.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M510.6 133.4L498.5 148.1L498.5 81.4L510.6 66.6Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M206.9 192.0L180.0 192.0L192.1 177.2L483.7 66.6L510.6 66.6L498.5 81.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M381.1 258.8L408.0 258.8L408.0 192.0L381.1 192.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M408.0 258.8L420.1 244.0L420.1 177.2L408.0 192.0Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M381.1 192.0L408.0 192.0L420.1 177.2L309.5 66.6L282.6 66.6L270.5 81.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M157.2 306L157.2 192M149.2 306L165.2 306M149.2 192L165.2 192" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="143.2" y="261" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">3 cm</text>
   </g>
-  <g fill="none" stroke="#1C62A4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M159 144H113M159 260H113M132 149V255M124 164 132 149 140 164M124 240 132 255 140 240"/>
-    <path d="M551 189H595M431 321H475M580 194 470 316M563 200 580 194 576 211M474 299 470 316 487 310"/>
+  <g data-role="dimension">
+    <path d="M434.6 306L537.2 180.6M428.4 300.9L440.8 311.1M531 175.5L543.4 185.7" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="503.9" y="269.3" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">6 cm</text>
   </g>
-  <text x="12" y="214" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold" fill="#1C62A4">3 cm</text>
-  <text x="565" y="273" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold" fill="#1C62A4">6 cm</text>
 </svg>

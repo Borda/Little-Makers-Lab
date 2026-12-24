@@ -1,15 +1,19 @@
-base: [12, 12, 0.6]
-axle_diameter: 0.8
-axle_height: 4.8
-bore: 0.9
+base: [13, 13, 0.6]
+axle_diameter: 0.3
+axle_length: 5
+bore: 0.4
+straw_diameter: 0.6
+straw_height: 1
 cap_diameter: 3.2
 cap_height: 1.2
 cap_wall: 0.12
-disc_diameter: 6
-disc_thickness: 0.2
-bearing_diameter: 1.2
-bearing_height: 0.4
-washer_bore: 0.85
-washer_diameter: 2
-washer_thickness: 0.15
+disc_diameter: 8
+disc_thickness: 0.3
+washer_bore: 0.84
+washer_diameter: 2.4
+washer_thickness: 0.2
 washer_count: 6
+brake_length: 6.9
+brake_height: 2
+brake_foot: [1.6, 2.4]
+brake_thickness: 0.05

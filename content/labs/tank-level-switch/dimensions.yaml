@@ -1,4 +1,7 @@
-board: 14
+board_width: 14
+board_height: 11
+wall_margin: 3
+floor_margin: 1
 tank_width: 8
 tank_height: 9
 scale_interval: 1

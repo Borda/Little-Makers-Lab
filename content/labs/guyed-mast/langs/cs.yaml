@@ -1,28 +1,28 @@
 title: Stožár s kotvicími lanky
 question: 🔮 Odhadni – Kam se nakloní stožár, když povolíš jedno lanko?
 materials:
-  - item: 📦 Karton 20 × 20 cm
-  - item: 🥤 Papírové brčko 12 cm
+  - item: 📦 Karton 20 × 20 cm a 🟤 plastelína
+  - item: 🥤 Papírové brčko 12 cm a 🟨 páska
   - item: 🧶 3 provázky po 16 cm
   - item: ➰ 3 látkové gumičky do vlasů
-    detail: stejné, asi 3 cm
-  - item: 🟨 Páska a kousek plastelíny
+    detail: stejné, 3 cm
 tools:
   - item: 📏 Pravítko a tužka
   - item: ✂️ Nůžky s kulatou špičkou
 steps:
-  - 📏 Na stole označ kotvy A–C. Brčko opři v důlku z plastelíny uprostřed.
-  - Na každé lanko navaž gumičku. Volné konce lanek přilep 1 cm pod vršek brčka.
-  - Přilep gumičky ke kotvám tak, aby mírně táhly a brčko stálo rovně. Zapiš tipy.
-  - Vyber kotvu. 🧑 Povol gumičku a zakresli úklon. Vrať ji na značku, srovnej brčko a zkus další.
+  - Vyznač střed, kotvy A–C a čáry. Na střed přimáčkni plastelínu s důlkem.
+  - Na každý provázek navaž gumičku. Značky 10 cm od uzlů přilep 1 cm pod vršek brčka.
+  - Postav brčko do důlku a drž ho rovně. Gumičky přilep ke kotvám.
+  - Vyber kotvu a nakresli šipkou tip. Obličej drž dál! 🧑 Dospělý gumičku pomalu povolí. Zakresli úklon. Gumičku vrať a zkus další kotvu.
 rows: [Kotva, Můj tip, Úklon]
 variants: [A, B, C]
-reason: Povolíš lanko a zbylá dvě táhnou vršek ke svým kotvám. Tak drží i vysoký stožár.
-help: Gumičku držte při odlepení. Povolí-li další kotva, zastavte.
+reason: Lanko umí jen táhnout. Jedno povolíš a zbylá dvě přetáhnou vršek k sobě. Vyšel ti tip? Najdi venku stožár s lanky.
+help: Tuhý karton ustřihněte předem. Gumičku při odlepení pevně držte. Povolí-li další kotva, zastavte.
 challenges:
-  - Ukaž, kam brčko míří.
-  - Porovnej tři čáry.
-  - Tipni směr. Zkus tutéž kotvu.
+  child: S dospělým povol dvě kotvy naráz. Kam se brčko nakloní teď?
+  teen: Zkus jen dvě lanka. Kam je ukotvíš? Foukni ze všech stran.
+easier: Mladší pomocník drží brčko rovně a pak ukáže, kam se naklonilo.
+next: Lanka držela stožár ze tří stran. Teď ukotvi stan.
 how: 🛠️ Postav stožár
 why: 💡 Pochop tah lanek
 test: 🧪 Vyzkoušej náklon
@@ -31,18 +31,33 @@ gap: Výška brčka
 
 construction:
   - [
+      "Najdi střed kartonu",
+      "✂️ Ustřihni karton 20 × 20 cm. Tuhý karton ti ustřihne dospělý. Od dvou sousedních okrajů odměř 10 cm. V místě, kde se obě míry potkají, udělej tužkou tečku.",
+    ]
+  - [
       "Vyznač tři kotvy",
-      "Označ střed kartonu 20 × 20 cm. Značku A dej 8 cm za střed. Na čáře 4 cm před středem vyznač B 7 cm vlevo a C 7 cm vpravo od středové osy.",
+      "Kotvu A dej 8 cm od středu směrem od sebe. Potom odměř 4 cm od středu směrem k sobě. Odtud vyznač B 7 cm na jednu stranu a C 7 cm na druhou. Od středu protáhni přes každou kotvu čáru až k okraji.",
     ]
   - [
-      "Usaď brčko do důlku",
-      "Doprostřed kartonu přimáčkni kousek plastelíny. Špičkou brčka udělej mělký důlek a usaď do něj brčko dlouhé 12 cm. Brčko se v důlku může naklánět.",
+      "Navaž gumičky",
+      "Ustřihni tři provázky po 16 cm. Provlékni konec provázku gumičkou a zavaž ho na dva uzly. Od uzlu odměř 10 cm a udělej značku. Stejně připrav i zbylá dvě lanka. Jsou všechny tři značky stejně daleko?",
     ]
   - [
-      "Připevni tři lanka",
-      "Na každý z provázků dlouhých 16 cm navaž stejnou látkovou gumičku. Volné konce všech tří provázků přilep páskou po obvodu 1 cm pod vrškem brčka.",
+      "Přilep lanka k brčku",
+      "Ustřihni brčko dlouhé 12 cm a polož ho na stůl. Značky na lankách dej 1 cm pod jeho vršek. Jedno po druhém je přichyť malým kouskem pásky, rovnoměrně kolem brčka. Pak je přelep páskou dokola těsně nad značkami. Co přečnívá nahoře, odstřihni.",
     ]
   - [
-      "Napni gumičky u kotev",
-      "Přidrž brčko rovně. Každou gumičku přilep páskou k jedné značce tak, aby se protáhla jen o pár milimetrů. Pomalu pusť brčko a zkontroluj, že stojí rovně.",
+      "Postav brčko do důlku",
+      "Na střed přimáčkni plastelínu velkou jako lískový oříšek. Spodkem brčka v ní udělej mělký důlek. Zakruž brčkem, ať je důlek širší. Naklání se v něm brčko lehce na všechny strany?",
     ]
+  - [
+      "Napni tři lanka",
+      "Na každou gumičku nalep předem kousek pásky. Jednou rukou drž brčko rovně. Druhou přilep gumičky k A, B a C. Každou natáhni ze 3 cm na 35–40 mm. Pomalu brčko pusť. Stojí rovně? Pak můžeš začít zkoušet.",
+    ]
+  - [
+      "Povol jednu kotvu",
+      "Nakresli šipkou svůj tip. Obličej drž dál! 🧑 Dospělý chytí gumičku, odlepí její pásku a pomalu ji posune k brčku. Brčka se nedotýkej a zpovzdálí sleduj jeho vršek. Jakmile se brčko nakloní nebo spadne, zakresli směr šipkou. Gumičku vrať ke kotvě a brčko srovnej.",
+    ]
+checks:
+  - [Lanko visí, "Přidrž brčko. Gumičku tohoto lanka přelep po čáře dál od brčka."]
+  - [Brčko stojí nakřivo, "Přidrž brčko. Gumičku na straně, kam se kloní, přelep po čáře blíž k brčku."]

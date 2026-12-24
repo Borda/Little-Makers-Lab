@@ -1,26 +1,60 @@
 title: Obrys horských vrcholů
-question: 🔮 Odhadni – Poznáš podle obrysu kopců, odkud se kamarád díval?
+question: 🔮 Odhadni – Jak se změní obrys kopců, když je obejdeš?
 materials:
-  - item: 📦 Karton 20 × 20 cm a 📄 papír
-  - item: 🟤 Modelína asi 300 g na 3 kopce
+  - item: 📦 Karton 20 × 20 cm, 📄 papír A4
+  - item: 🟤 Modelína asi 300 g
     alternative: zmuchlaný alobal
 tools:
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 📏 Pravítko, ✏️ tužka
+  - item: 🪑 Stůl, ✂️ nůžky pro dospělého
 steps:
-  - Na kartonu vyznač strany 1 až 3 jako v mapce. Vymodeluj kopce vysoké 4, 6 a 8 cm a rozestav je podle ní.
-  - 🧑 Dospělý pomůže nastavit pohled kreslíře od středu strany, 20 cm od hrany a asi 5 cm nad stolem. Karton neotáčejte.
-  - Kamarád tajně zvolí pořadí stran a kreslí obrysy. Nedívej se. Hraješ sám? Nakresli tři strany sám.
-  - ✅ Přiřaď kresby, nebo sám počítej vrcholy. Ověř u modelu. Zkus jiné pořadí.
-rows: [Kresba, Můj tip, Skutečná strana]
+  - Napiš na 📦 karton čísla stran a udělej 3 tečky. Postav na ně kopce vysoké 4, 6 a 8 cm.
+  - ✏️ Zapiš tip, kolik vrcholů uvidíš ze strany 1, 2 a 3.
+  - Dej karton 20 cm od kraje stolu, stranou 1 směrem k tobě. Klekni si, nos u hrany. Spočítej vrcholy a nakresli obrys na 📄 lístek. Otoč karton na stranu 2 a pak 3. Bolí tě krk? Přestaň.
+  - ✅ Zamíchej lístky. Pozná kamarád u modelu, která strana je na každém?
+rows: [Strana, Můj tip (vrcholy), Vidím (vrcholy)]
 variants: ["1", "2", "3"]
-reason: Oko vidí po přímkách. Z jiné strany leží kopce za sebou jinak, a proto se změní pořadí vrcholů a bližší kopec může zakrýt vzdálený. Podle obrysu hor tak poznáš, odkud se díváš.
-help: Použijte volný stůl. Pomozte s výškou pohledu. Při nepohodlí zvedněte hlavu a skončete.
+reason: Světlo letí od kopce k oku rovně. Když mu stojí v cestě bližší velký kopec, vzdálený vrchol nevidíš. Z jiné strany je cesta volná. Sedí to s tvým tipem? Z vlaku se takhle kopce schovávají za sebe.
+help: Vystřihněte karton 20 × 20 cm. Hlídejte, aby dítě klečelo pohodlně. Když ho bolí krk, skončete.
 challenges:
-  - Ukaž vrchol, který prozradí stranu.
-  - Kde vidíš nejméně vrcholů?
-  - Tipni vrcholy z větší výšky. Ověř.
+  child: Nakresli i stranu bez čísla. O kolik vrcholů se liší od strany 2?
+  teen: Kam dát kopec 4 cm, aby ze strany 1 zmizel? Označ tip tečkou a ověř ho.
+easier: Začni jen s kopci 4 a 8 cm. Kresli strany 1 a 2.
+next: Obrys prozradil, kde stojíš. Teď podle orientačních bodů natoč mapu.
 how: 🛠️ Vymodeluj krajinu
-test: 🧪 Přiřaď tři výhledy
+test: 🧪 Spočítej vrcholy
 why: 💡 Pochop změnu obrysu
 improve: 🚀 Vylepši nákres
-gap: Místa pozorování
+gap: Karton
+construction:
+  - [
+      "Označ karton",
+      "Napiš ✏️ tužkou ke třem hranám kartonu čísla 1, 2 a 3 jako na obrázku. Čtvrtá strana zůstane bez čísla. 📏 Změř vzdálenosti od hran a udělej 3 tečky. Připiš k nim 4, 6 a 8. Tak vysoký kopec na tečku přijde.",
+    ]
+  - [
+      "Vymodeluj kopce",
+      "Uhněť z 🟤 modelíny 3 špičaté kopce, klidně každý z jiné barvy. Mají být vysoké 4, 6 a 8 cm a dole široké 4 až 5 cm. Nahoře uštípni ostrou špičku. Postav 📏 pravítko vedle kopce a změř ho. Stojí každý kopec sám?",
+    ]
+  - [
+      "Postav je na tečky",
+      "Postav každý kopec na jeho tečku. Špička má být přesně nad ní. Dole kopec trochu přitlač, aby držel. Sedí výšky s čísly na kartonu?",
+    ]
+  - [
+      "Najdi místo pro oči",
+      "Polož karton 20 cm od kraje stolu. Strana 1 míří k tobě. Klekni si před její střed a dej nos ke hraně stolu. Oči tak máš asi 5 cm nad deskou stolu. Zavři jedno oko. Vidíš kopce zepředu, ne shora?",
+    ]
+  - [
+      "Nakresli obrys",
+      "Spočítej vrcholy a číslo ✏️ zapiš do tabulky. Roztrhni 📄 papír na 4 lístky. Na jeden nakresli jen horní okraj kopců. Jeď jednou čarou zleva doprava. Nakonec napiš na druhou stranu lístku číslo strany, kterou kreslíš.",
+    ]
+  - [
+      "Otoč karton",
+      "Otoč karton, až k tobě míří strana 2. Kopce se na tečkách nehýbou. Je to stejné, jako když hory obejdeš. Klekni si zase před střed, spočítej vrcholy a nakresli nový lístek. Totéž udělej se stranou 3.",
+    ]
+  - [
+      "Zahraj si s kamarádem",
+      "Zamíchej 3 lístky a polož je číslem dolů. Kamarád otáčí karton, dívá se s nosem u hrany stolu a ke každému obrysu řekne stranu. Pak lístek otočí. Sedí číslo? Hraješ bez kamaráda? Hádej lístky druhý den.",
+    ]
+checks:
+  - [Kopec se naklání, "Narovnej špičku nad tečku. Dole přidej modelínu, aby byl kopec širší."]
+  - [V kresbě je moc čar, "Obtáhni silně jen horní okraj kopců. Podle něj kamarád hádá."]

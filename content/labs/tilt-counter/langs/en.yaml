@@ -1,25 +1,26 @@
 title: Paper tilt counter
-question: 🔮 Predict – How many points will you get from one long tilt?
+question: 🔮 Predict – You tilt a board and hold it. How many points does the counter add?
 materials:
-  - item: 📄 1 A4 sheet for the cards
+  - item: 📄 1 A4 sheet for the cards and strip
     alternative: thin card
 tools:
   - item: ✂️ Scissors
   - item: 📏 Ruler
-  - item: ✏️ Pencil
+  - item: ✏️ Pencil, blue and red coloured pencils
 steps:
-  - 🧑 Cut 5 cards, each 5 × 5 cm. Draw a level board on one side and a tilted board on the other.
-  - "Lay out row 1 on a table. Draw both positions on a strip. Point at the flat board. Predict the score from 0."
-  - Read from the left. Score a point only when your finger is on level and the card shows a tilted board. Move your finger to match the card. Record the running score.
-  - ✅ Compare the score with your guess. Try the other rows. Always reset to zero with your finger on level.
+  - Cut out 5 cards, 5 × 5 cm, and a strip, 14 × 5 cm. Draw a flat board on the cards, a tilted one on the back. Draw both on the strip.
+  - Lay out row A below, a long tilt. Write guesses for A, B and C. Put a finger under flat on the strip.
+  - Read from the left. Is your finger under flat and the card tilted? Draw a dot on the strip, that is a point. After every card put your finger under its board.
+  - ✅ Write the number of dots. Compare it with your guess. Cross out the dots, put your finger back under flat. Try B, then C.
 rows: [Row, My guess, Points]
-variants: ["1", "2", "3"]
-reason: Your finger marks the last position, so a held tilt scores once. A counter can count a long button press as one press in the same way.
-help: Help with scissors as needed. Use a level table.
+variants: [A, B, C]
+reason: "Did your guess match? At the next tilted card your finger is already under tilted, so no point is added. A device can also count a long button press once."
+help: Help with the scissors as needed. Put them away after cutting.
 challenges:
-  - "Clap for each point."
-  - "Which row starts a tilt most often?"
-  - "Predict slopes together and with a flat card between. Start from 0."
+  child: "In row A turn the second card to flat, then the first one instead. How many points apart are the results?"
+  teen: "Change the rule: give a point for going back from tilted to flat. Guess the points for A, B and C, then test."
+easier: Lean to one side and hold it. Clap for each new tilt.
+next: What will a long press do to paper traffic lights?
 how: 🛠️ Make the cards
 test: 🧪 Try the counter
 why: 💡 Understand when to score
@@ -27,18 +28,35 @@ improve: 🚀 Improve the rule
 gap: One card
 construction:
   - [
-      "Measure five cards",
-      "Stand an A4 sheet in portrait orientation. Draw a strip 5 cm wide along the long edge. Starting at the corner, mark both sides every 5 cm up to 25 cm.",
+      "Mark out the cards and strip",
+      "Lay the A4 sheet with its long edge at the top. Along that edge draw 📏 a band 25 cm long and 5 cm wide. Divide it every 5 cm into five cards. Below it draw a strip 14 × 5 cm. Is every side of each card 5 cm?",
     ]
   - [
-      "Cut out the squares",
-      "Join opposite marks with a ruler. 🧑 Cut out five squares with help from an adult if needed. Stack them and check that all the corners line up.",
+      "Cut out the parts",
+      "First cut out ✂️ the whole long band. Then cut it into five cards. Finally cut out the strip and put the scissors down. Stack the cards. Do the corners line up?",
     ]
   - [
-      "Draw both positions",
-      "On each card draw a line parallel to the bottom edge. Turn the card over like a page in a book. On the back draw a line sloping up to the right.",
+      "Draw both boards",
+      "On a card draw 🌈 a level blue line. This is the flat board. Turn the card over like a page in a book. On the back draw a red line that rises to the right. This is the tilted board. Make all five cards like this.",
     ]
   - [
-      "Set up the first row",
-      "Lay out five cards on the table and match row 1. Cut a 14 × 4 cm strip from the spare paper. Draw both positions on the left. Leave space for scores on the right.",
+      "Prepare the strip",
+      "On the left of the strip draw a blue flat board and a red tilted board side by side. Leave space on the right for ✏️ pencil dots. Put your index finger under the flat board. Now the strip remembers the last position.",
+    ]
+  - [
+      "Decide on a point",
+      "Look at the first card on the left. Is your finger under the flat board while the card shows a tilted one? A tilt has just started. With your other hand draw a dot on the right of the strip. In every other case draw no dot.",
+    ]
+  - [
+      "Move your finger",
+      "Move your finger under the same board as on the card. If it is already there, leave it there. Then read the next card and decide on a point again. Stop after the fifth card. Does your finger show the same board as the last card?",
+    ]
+checks:
+  - [
+      The card is tilted and the finger stayed under flat,
+      "Move your finger after every card. Cross out the dots, put your finger back under the flat board and start the row again.",
+    ]
+  - [
+      The flat board stands upright,
+      "Turn the card on the table by a quarter turn. The blue line should lie level, as on the strip.",
     ]

@@ -1,27 +1,28 @@
 title: Vozítko na Marsu
-question: 🔮 Odhadni – Kdy poslat STOP, když povel dorazí až za 10 s?
+question: 🔮 Odhadni – Kdy říct STOP, aby vozítko zastavilo u kamene, když povel letí 10 s?
 materials:
-  - item: 📄 Pruh papíru 55 × 6 cm
-    alternative: slepené odstřižky
-  - item: 📄 Papírová koule jako kámen
+  - item: 📄 1 list papíru A4
+  - item: 🟩 Lepidlo
+    alternative: lepicí páska
 tools:
-  - item: ⬜ Víčko do 4 cm
-  - item: 📏 Pravítko a ✏️ tužka
+  - item: 🧢 Víčko široké 3 až 4 cm
+  - item: 📏 Pravítko 30 cm, ✏️ tužka a ✂️ nůžky
   - item: 🕒 Stopky
-    alternative: počítej nahlas
+    alternative: hodiny s vteřinovou ručičkou
 steps:
-  - Pojmenuj vozítko. Na pruhu vyznač 0 až 10 po 5 cm. Vedle značky 8 dej kámen jako cíl. Na 0 postav víčko.
-  - Po startu parťák posune víčko každé 2 s o jednu značku.
-  - Hned po dojetí na 1 řekni STOP. Parťák ujede ještě pět kroků (10 s) a zastaví.
-  - ✅ Zapiš značku zastavení. Znovu vyjeď z 0. Zkus povel na 3 a 5 stejným tempem.
-rows: [STOP na značce, Tip, Zastávka]
-variants: ["1", "3", "5"]
-reason: Signál k Marsu letí několik minut, i když je rychlý jako světlo. Vozítko mezitím jede dál, proto musíš STOP poslat dřív. Auto také zastaví až kus za místem, kde šlápneš na brzdu.
-help: Pohlídejte tempo a počítejte kroky po povelu. Pokud se ztratíte, začněte pokus znovu.
+  - Postav dráhu podle další strany. Pojmenuj vozítko z víčka a polož ho středem na 0.
+  - Parťák je řidič. Vždy řekne „jedna, dva“ a posune víčko středem na další čáru. Změř cvičnou jízdu od 0 do 10. ⏳ Má trvat 20 s, jinak ji zopakujte.
+  - Vrať víčko na 0. Zapiš tip, kde zastaví. Jakmile parťák dojede na 1, řekni STOP. Povel letí 10 s, proto parťák stejným tempem ujede ještě pět značek a odpočítává „5, 4, 3, 2, 1“.
+  - ✅ Zapiš zastávku. Od 0 tipni a zkus povel na 5. Pak vyber značku 1 až 5, aby vozítko stálo u kamene.
+rows: [STOP na značce, Můj tip, Zastávka]
+variants: ["1", "5", "moje:"]
+reason: Vyšel ti tip? Než povel dorazí, vozítko jede dál, proto musíš STOP říct dřív. K opravdovému Marsu letí signál několik minut, proto vozítko dostane plán předem. I auto ujede kus, než řidič zareaguje a šlápne na brzdu.
+help: Chybí parťák? Buďte řidičem. Po chybě v počítání jeďte znovu od 0.
 challenges:
-  - Ty jsi velitel. Ukaž řidiči start i místo, kde má vozítko zastavit.
-  - O kolik značek minul cíl každý povel? Který se trefil?
-  - Na 0 začni znovu. Tipni, kam dojedeš po povelu na 3 se zpožděním 6 s. Zachovej krok za 2 s. O kolik značek se zastávka posune?
+  child: Kolik značek od kamene stálo vozítko po povelu na 1? A na 5?
+  teen: Povel teď letí jen 6 s. Kde říct STOP kvůli kameni? Tipni a ověř.
+easier: "Hrajte nejdřív bez zpoždění: na STOP řidič zastaví hned."
+next: Teď naplánuj šipkami předem celou cestu.
 how: 🛠️ Připrav dráhu a povel
 why: 💡 Pochop zpoždění
 test: 🧪 Zaznamenej zastávky
@@ -29,18 +30,18 @@ improve: 🚀 Vylepši řízení
 gap: Vzdálenost značek
 construction:
   - [
-      "Polož dráhu",
-      "Rozlož pruh 55 × 6 cm na rovný stůl. Uhlaď spoje, aby se o ně víčko nezachytilo. Od každého krátkého konce odměř 2,5 cm a udělej značku.",
+      "Nastříhej pruhy",
+      "Na obou kratších okrajích listu odměř shora 8 cm a dalších 8 cm. Spoj značky dvěma dlouhými čarami. Rozstříhej list podle čar. Máš dva široké pruhy na dráhu a úzký zbytek na kámen.",
     ]
   - [
-      "Očísluj zastávky",
-      "Na levé značce začni nulou. Po 5 cm kresli čáry napříč pruhem a vedle nich piš čísla až do 10. Vyšla desítka přesně na pravou značku?",
+      "Slep dráhu",
+      "Potři lepidlem 3 cm na konci jednoho pruhu. Přilož na ně konec druhého pruhu. Srovnej okraje do roviny a spoj uhlaď. Dráha je dlouhá asi 56 cm.",
     ]
   - [
-      "Umísti kámen",
-      "Zmačkej kousek papíru do koule široké asi 3 cm. Polož ji vedle osmičky mimo pruh. Pohledem shora ověř, že kámen nezasahuje do dráhy.",
+      "Nakresli značky",
+      "Polož pravítko na dráhu podél dolního okraje, nulou k levému konci. Nad pravítkem nakresli čáry u 3, 8, 13, 18, 23 a 28 cm. Pak posuň nulu na poslední čáru a pokračuj u 5, 10, 15, 20 a 25 cm.",
     ]
   - [
-      "Zaparkuj na nule",
-      "Víčko široké nejvýš 4 cm polož středem na nulu. Zkontroluj, že po stranách zbývá místo. Připrav stopky a s parťákem si nacvič rytmus po 2 s.",
+      "Očísluj je a přidej kámen",
+      "Sundej pravítko. Pod čáry napiš zleva čísla 0 až 10. Úzký zbytek papíru zmačkej do pevné koule. To je kámen. Polož ho nad značku 8, těsně vedle dráhy.",
     ]

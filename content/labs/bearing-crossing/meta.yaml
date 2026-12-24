@@ -1,13 +1,15 @@
-version: v2.0
+version: v3.0
 model: bearing-crossing
 views:
-  preview: { position: [4, -17, 58], target: [0, 0, 0], scale: 45, size: [1440, 880] }
-  lab: { position: [0, -6, 60], target: [0, 0, 0], scale: 44, size: [1440, 378] }
-minutes: 15
+  preview: { position: [4, -17, 58], target: [5.4, 0, 0], scale: 38, size: [1440, 760] }
+  lab: { position: [5.4, -24, 56], target: [5.4, 0, 0], scale: 40.4, size: [1440, 600] }
+minutes: 20
 age: 7–12
+next: contour-map
 difficulty: medium
 layout: card
-image: drawings/align.svg
-caption: A · B · C
-comparison: drawings/map.svg
+image: drawings/cover.svg
+caption: 30 cm
+comparison: drawings/streets.svg
+craft: drawings/craft.svg
 verification: geometry

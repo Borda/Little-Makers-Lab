@@ -1,15 +1,19 @@
-version: v3.0
+version: v4.0
 model: secret-dial
 views:
   preview: { position: [1, -6, 32], target: [0, 0, 0], scale: 36.5, size: [1440, 880] }
   lab: { position: [1, -6, 32], target: [0, 0, 0], scale: 40, size: [1440, 760] }
-minutes: 25
+minutes: 35
 age: 7–12
+next: missing-bead
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: "+3"
+caption: "26"
 comparison: drawings/shift.svg
 extension: drawings/extension.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

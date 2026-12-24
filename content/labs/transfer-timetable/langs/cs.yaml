@@ -1,27 +1,47 @@
 title: Stihneš přestup?
-question: 🔮 Odhadni – Vyhraje kratší trasa, když na ní čekáš na spoj?
+question: 🔮 Odhadni – Která cesta tě doveze do C dřív, delší přímá, nebo kratší s přestupem?
 materials:
-  - item: 📄 1 list papíru
+  - item: 📄 1 list čtverečkovaného papíru
+    detail: A4
   - item: 🧢 1 větší víčko
+    detail: asi 4 cm
     alternative: složený papírek
 tools:
-  - item: ✏️ Pastelky
-    alternative: tužka
+  - item: 🌈 Pastelky
+    detail: 3 barvy
+  - item: ✏️ Tužka
 steps:
-  - "Překresli mapu a pod ni časovou čáru 9.00–9.30 s čárkou na každou minutu. Víčko je cestující: jede po mapě, čas počítej na čáře. Startuj z A v 9.00. Pojmenuj zastávku B."
-  - Přímá jízda do C trvá 20 min. V kolik tam budeš?
-  - Zkus jet přes B. Do B jedeš 7 min. Další spoj jede v 9.09. Počkej na něj v B. Do C pojedeš 8 min.
-  - ✅ Zapiš čekání a příjezd do C. Opakuj s odjezdem z B v 9.12 a 9.16. Kdy vyhraje přímá jízda?
+  - Nakresli mapu a časovou čáru. Čtvereček je 1 minuta. Hvězdičkou označ cestu, která podle tebe vyhraje.
+  - Víčko je cestující. V 9.00 vyráží z A. Posuň ho přímou cestou do C. Pod čárou vybarvi 20 čtverečků.
+  - Vrať víčko do A. Teď jeď do B a vybarvi 7 čtverečků v novém řádku. Počkej do 9.09. Pak jeď do C a vybarvi dalších 8.
+  - ✅ Zapiš čekání a příjezd. Zkus odjezd z B v 9.12 a 9.16. Pokaždé začni nový řádek v 9.00. Která cesta vyhrála?
 rows: [Odjezd z B, Čekání (min), Příjezd do C]
 variants: ["9.09", "9.12", "9.16"]
-reason: Cesta přes B zabere jízdu i čekání na spoj. Když ti první spoj ujede, čekání se prodlouží a přímá jízda dorazí dřív. Znáš to ze zastávky, kde ti autobus ujel.
-help: Pomozte počítat minuty po čárkách. Místo víčka dejte malým dětem složený papír.
+reason: Obě jízdy přes B trvají pořád stejně. Když druhý autobus odjede později, déle čekáš, a proto později dojedeš. Vyšel ti tip? Zjisti na zastávce, jak dlouho se čeká na další spoj.
+help: Pomozte najít první čtvereček za 9.00. Jsou poblízku batolata? Dejte místo víčka složený papírek.
 challenges:
-  - "Ohlas, na který spoj čekáš."
-  - "Porovnej příjezdy pro 9.09 a 9.16."
-  - "Start vždy A v 9.00. Který odjezd z B dá shodu? Ověř tip."
-how: 🛠️ Nakresli mapu a vyraz
+  child: Vymysli další odjezd z B po 9.07. Tipni, kdo vyhraje, a vybarvi ho.
+  teen: První autobus dojel do B o 3 min později. Který odjezd ti ujel? Najdi nový, se kterým přestup ještě vyhraje.
+easier: Mladší kamarád vozí víčko po mapě a na každé zastávce zavolá její písmeno.
+next: Autobus dojel. Jaký sklon doveze do stanice lanovku?
+how: 🛠️ Nakresli jízdy
 why: 💡 Započítej čekání
 test: 🧪 Porovnej tři odjezdy
 improve: 🚀 Vylepši spojení
-gap: Trasa
+gap: 1 čtvereček
+construction:
+  - [
+      "Nakresli mapu",
+      "Polož papír na šířku. Do horní poloviny nakresli tři zastávky a označ je A, B, C. Přímou cestu z A do C veď obloukem nahoře. Kratší cesta jde přes B. Pro každou jízdu vezmi jinou barvu a připiš k ní minuty. Dole nech volné místo.",
+    ]
+  - [
+      "Narýsuj časovou čáru",
+      "Pod mapou obtáhni čáru dlouhou 30 čtverečků. Na začátek napiš 9.00. Odpočítej 10 čtverečků, udělej čárku a napiš 9.10. Stejně přidej 9.20 a 9.30. Počítej čtverečky, ne čáry mezi nimi.",
+    ]
+  - [
+      "Vybarvi jízdy a nech místo na čekání",
+      "Přímou jízdu vybarvi v prvním řádku. Jeden řádek vynech. Do dalšího vybarvi 7 čtverečků od 9.00. Teď čekáš v B, proto nech čtverečky prázdné až do 9.09. To je jeden čtvereček před 9.10. Odtud vybarvi druhou jízdu. Kde skončí, tam je příjezd. Počítej minuty od 9.10.",
+    ]
+checks:
+  - ["Mezi jízdami není mezera", "Chybí čekání v B. Začni nový řádek a druhou jízdu vybarvi až od jejího odjezdu."]
+  - ["Jízda nezačíná v 9.00", "Příjezd by vyšel pozdě. Začni nový řádek hned pod první čárkou."]

@@ -1,10 +1,11 @@
 # Centimetres from the upper face of the paper. The beam angle is illustrative.
-paper: [29.7, 21, 0.02]
+paper: [21, 29.7, 0.02]
 heights: [5, 10, 15]
 extra_height: 12
 torch_length: 10
-torch_radius: 1.8
+torch_radius: 1.6
+torch_head_radius: 3.2
 beam_degrees: 48
-ruler_height: 20
-ruler_width: 3
-ruler_offset: 11
+# Body of a one-litre milk carton: width, depth and height to the fold. The sloping top adds the rest.
+carton: [7, 7, 19.5]
+carton_top: 4.5

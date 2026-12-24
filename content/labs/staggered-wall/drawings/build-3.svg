@@ -1,61 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="396" height="216" rx="14" fill="#f1f7fa" stroke="none" stroke-width="0"/>
-<g transform="translate(37 145) rotate(0) scale(1)">
-<path d="M0 0l14 -12h64v32l-14 12Z" fill="#2080ad" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h64l-14 12Z" fill="#a0e3ff" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="64" height="32" rx="2" fill="#59b5e3" stroke="#153449" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw two lines across the middle of the paper</title>
+  <rect x="2" y="2" width="396" height="216" rx="14" fill="#EFF6F9"/>
+  <rect x="22" y="20" width="255.42" height="180.6" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M22 110.3h255.4M22 97.4h255.4" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <g data-symbol="supplies/pencil" transform="translate(190 97.4)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
 </g>
-<g transform="translate(101 145) rotate(0) scale(1)">
-<path d="M0 0l14 -12h64v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h64l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="64" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
 </g>
-<g transform="translate(213 145) rotate(0) scale(1)">
-<path d="M0 0l14 -12h64v32l-14 12Z" fill="#2080ad" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h64l-14 12Z" fill="#a0e3ff" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="64" height="32" rx="2" fill="#59b5e3" stroke="#153449" stroke-width="2"/>
-</g>
-<g transform="translate(277 145) rotate(0) scale(1)">
-<path d="M0 0l14 -12h64v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h64l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="64" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-</g>
-<g transform="translate(37 113) rotate(0) scale(1)">
-<path d="M0 0l14 -12h64v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h64l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="64" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-</g>
-<g transform="translate(101 113) rotate(0) scale(1)">
-<path d="M0 0l14 -12h64v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h64l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="64" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-</g>
-<g transform="translate(213 113) rotate(0) scale(1)">
-<path d="M0 0l14 -12h32v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h32l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="32" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-</g>
-<g transform="translate(245 113) rotate(0) scale(1)">
-<path d="M0 0l14 -12h64v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h64l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="64" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-</g>
-<g transform="translate(309 113) rotate(0) scale(1)">
-<path d="M0 0l14 -12h32v32l-14 12Z" fill="#d28a24" stroke="#153449" stroke-width="2"/>
-<path d="M0 0l14 -12h32l-14 12Z" fill="#ffe395" stroke="#153449" stroke-width="2"/>
-<rect x="0" y="0" width="32" height="32" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-</g>
-<path d="M229 40L229 94" fill="none" stroke="#1964a0" stroke-width="4"/>
-<g transform="translate(229 94) rotate(90.0) scale(1)">
-<path d="M-12 -7L0 0 -12 7Z" fill="#1964a0" stroke="#1964a0" stroke-width="2"/>
-</g>
-<path d="M325 40L325 94" fill="none" stroke="#1964a0" stroke-width="4"/>
-<g transform="translate(325 94) rotate(90.0) scale(1)">
-<path d="M-12 -7L0 0 -12 7Z" fill="#1964a0" stroke="#1964a0" stroke-width="2"/>
-</g>
-<path d="M101 40L101 94" fill="none" stroke="#1964a0" stroke-width="4"/>
-<g transform="translate(101 94) rotate(90.0) scale(1)">
-<path d="M-12 -7L0 0 -12 7Z" fill="#1964a0" stroke="#1964a0" stroke-width="2"/>
-</g>
-<path d="M277 149v24" fill="none" stroke="#1964a0" stroke-width="3" stroke-dasharray="4 4"/>
+<!-- end supplies/pencil -->
+  </g>
+  <g data-role="dimension">
+    <path d="M292 110.3L292 97.4M286 110.3L298 110.3M286 97.4L298 97.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="350" y="113.3" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">15 mm</text>
+  </g>
 </svg>

@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: retaining-wall
 views:
-  preview: { position: [39, -56, 49], target: [1, -2, 3.2], lens: 52, size: [1440, 880] }
-  lab: { position: [41, -62, 54], target: [1, -2, 3.2], lens: 50, size: [1440, 760] }
+  preview: { position: [39, -56, 49], target: [0.8, -3, 1.2], lens: 62, size: [1440, 880] }
+  lab: { position: [41, -62, 54], target: [0.8, -3, 1], lens: 65, size: [1440, 760] }
 minutes: 35
-age: 8–12
+age: 7–12
+next: sand-tunnel
 difficulty: medium
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: 50 ml
 comparison: drawings/heels.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

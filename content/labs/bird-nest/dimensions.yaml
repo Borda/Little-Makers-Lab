@@ -4,16 +4,16 @@ band_width: 1
 band_length: 26
 rim_heights: [1, 2, 3]
 egg_length: 4.5
-egg_diameter: 3.4
+egg_diameter: 3.5
 board_side: 9
 board_thickness: 0.14
 board_spacing: 10.1
-# Optional egg-carton nest: two cups cut from one carton and trimmed, one of them lined with cotton wool.
+# Optional egg-carton nest: two cups cut from one carton and trimmed to 3 cm, one of them lined with cotton wool.
 # Cup widths are assumed inner widths, not measured from local cartons.
 cup_mouths: [4.5, 5]
 cup_floor: 3.2
 cup_wall: 0.15
-cup_rims: [3, 2, 1]
+cup_rims: [3]
 cotton_layer: 1
 small_egg: [3.5, 2.7]
 drop_height: 5

@@ -1,8 +1,8 @@
 """Build the sprouting jar at the start and check that the beans, tape and water fit it.
 
 Purpose: Check the bean bed height, the tape edge, the water depth and the headroom for swelling in a clear jar.
-Scope: Work in centimetres from the prepared geometry. Beans are ellipsoids stacked in layers. The jar is open, the
-    tape edge lies on the top of the dry beans and the ruler stands beside the glass. The model freezes the start. It does
+Scope: Work in centimetres from the prepared geometry. Beans are ellipsoids stacked in layers. The jar is open and the
+    tape edge lies on the top of the dry beans. The model freezes the start. It does
     not simulate water uptake. Packing, swelling and the cover left after soaking are design estimates in
     dimensions.yaml and need a physical trial.
 Usage: Run make model bean-sprout-jar or make render bean-sprout-jar from the project root.
@@ -149,27 +149,20 @@ def _headroom(d, area, bean_top, level):
     )
 
 
-def _ruler(d, x, wood, ink):
-    """Stand a centimetre ruler beside the jar with zero on the table."""
-    width, length = d["ruler_width"], d["ruler_length"]
-    box("Ruler", (x, 0, length / 2), (width, 0.2, length), wood, 0.05)
-    for cm in range(int(length) + 1):
-        size = width * (0.5 if cm % 5 == 0 else 0.3)
-        box("Ruler tick", (x - width / 2 + size / 2, -0.11, max(cm, 0.03)), (size, 0.03, 0.07), ink, 0)
-
-
 def assemble() -> None:
     """Check the dry bed, the tape and the first pour, then keep the jar for the opening view."""
     d = dimensions()
     r, height, wall = d["jar_radius"], d["jar_height"], d["wall"]
     clear = material("Clear glass", (0.90, 0.97, 0.99), (1, 1, 1), 0, 0.09)
     clear_wall(clear)
+    # A real glass index mirrors the bed above the water, which reads as a second pile of beans.
+    for node in clear.node_tree.nodes:
+        if node.type == "BSDF_PRINCIPLED":
+            node.inputs["IOR"].default_value = 1.08
     water = material("Water", (0.60, 0.85, 0.92), (1, 1, 1), 0, 0.06)
     liquid(water)
     bean = material("White beans", (0.95, 0.88, 0.70), (30, 30, 30), 0.012, 0.5)
     tape_finish = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
-    wood = material("Pale bamboo", (0.77, 0.67, 0.32), (14, 0.1, 12), 0.011)
-    ink = material("Blue black marker", (0.023, 0.067, 0.10), (28, 28, 28), 0.004)
     table = material("Pale limestone", (0.74, 0.73, 0.66), (3, 3, 3), 0.014)
 
     outer = r + wall
@@ -226,10 +219,8 @@ def assemble() -> None:
     print(f"Tape {d['tape_width']:g} by {d['tape_height']:g} cm, top edge at {top - wall:.2f} cm above the jar floor")
     _headroom(d, area, top, level)
 
-    ruler_x = outer + d["ruler_width"] / 2
-    _ruler(d, ruler_x, wood, ink)
     box("Table", (0, 0, -1), (140, 130, 2), table, 0.1)
-    target = (1.6, 0, 5)
+    target = (0, 0, 5)
     light((-20, -11, 24), target, 7200, 15)
     light((14, 15, 22), target, 6500, 14)
     light((17, -15, 10), target, 2600, 12)

@@ -1,27 +1,28 @@
 title: Which well is closest?
-question: 🔮 Predict – Which well is closest to each house?
+question: 🔮 Predict – Each house wants water from its nearest well. Which will it be?
 materials:
-  - item: 📄 1 sheet of paper
-    detail: at least 14 × 8 cm
+  - item: 📄 1 sheet of squared paper
+    detail: 5 mm squares, at least 14 × 8 cm
 tools:
   - item: 📏 Millimetre ruler
   - item: ✏️ Pencil
-  - item: 🖍️ 3 different crayons
+  - item: 🌈 3 different colouring pencils
 steps:
-  - 📏 🧑 Draw a 12 × 6 grid of 1 cm squares. Use the picture to add wells and houses with dots.
-  - 🖍️ Give each well a colour. Choose your house. Guess A, B or C for each house.
-  - Measure straight from each house dot to the three wells. Write the length by the line.
-  - ✅ Write the nearest well’s letter. Colour each house to match its result.
+  - ✏️ Trace a 12 × 6 cm frame on the paper. Inside it, trace every second line.
+  - Copy wells A, B, C and houses 1, 2, 3 from the opening map as dots. Count big squares right and up from the bottom left corner. Draw the wells and houses.
+  - Give each well its own colour. Write your guess for each house in the table.
+  - 📏 Put zero on the house dot. Draw a line to each well and write its millimetres. ✅ Write the nearest well. Colour the house to match.
 rows: [House, My guess, Nearest]
 variants: ["1", "2", "3"]
-reason: The shortest way between two dots is a straight line. For a tie, use all the closest colours.
-help: Help with the grid and millimetre readings at a table.
+reason: A straight line makes no detour, so it is the shortest way between two dots. Its length tested your guess. Walking straight across a playground saves steps too.
+help: Check the dots before measuring. Help to find zero on the ruler and read the millimetres.
 challenges:
-  - Show your house's route to its well.
-  - Which house is closest to its own well?
-  - Move C 5 cm left. Guess and measure how many houses switch wells.
+  child: From house 3, move your finger only along the lines. Which well is nearest? By how many big squares?
+  teen: Move well C 5 big squares left. Guess and measure how many houses change wells.
+easier: An adult draws the map. Guess and measure the wells for house 1 only.
+next: How do animals cross a road to reach water?
 how: 🛠️ Draw the map
 why: 💡 Understand distance
 test: 🧪 Compare the wells
 improve: 🚀 Try more
-gap: Square side
+gap: Big square side

@@ -3,7 +3,7 @@ question: 🔮 Odhadni – Kolik sponek zvedne hřebík s 10 závity a kolik s 2
 materials:
   - item: 🔩 1 ocelový hřebík
     detail: 10 cm, ne nerezový
-  - item: ➰ Izolovaný zvonkový drát
+  - item: 〰️ Izolovaný zvonkový drát
     detail: 2 m, měděný
   - item: 🔋 1 alkalická baterie AA
     detail: 1,5 V, ne nabíjecí
@@ -13,22 +13,22 @@ tools:
   - item: 🔋 Držák na 1 AA se 2 vodiči
   - item: 📎 20 ocelových sponek
     detail: po 3 cm
-  - item: 🥣 2 misky
-  - item: ✂️ Odizolovací kleště pro dospělého
-    alternative: nůžky
+  - item: 🥣 2 nekovové misky, 🗜️ štípací kleště
+  - item: 🕒 Stopky, 📏 pravítko 30 cm, ✏️ tužka
 steps:
-  - 🟨 Přilep drát 30 cm od konce pod hlavičku. Navin 10 těsných závitů k hrotu.
-  - "Dej 20 sponek do jedné misky. 🧑 Dospělý spojí kratší konec s držákem. Zapiš tipy."
-  - 🧑 Dospělý spojí obvod nejvýš na 5 s. Přenes sponky hrotem nad prázdnou misku. 🧑 Dospělý odpojí obvod. Spočítej sponky.
-  - ⏳ Po odpojení čekej vždy 1 min. Teplou baterii nepřipojuj. Přidej 10 závitů a zkus to znovu. Odviň 10 a pokus zopakuj.
+  - Přilep drát 🟨 páskou 2 cm od hrotu. Kratší konec má 30 cm. Delším oviň 10 závitů směrem k hlavičce.
+  - 🧑 Dospělý připojí držák, obvod nechá rozpojený. Dej 20 sponek do jedné misky. Zapiš tři tipy.
+  - Hrot ponoř do sponek a řekni „teď“. 🧑 Dospělý spojí obvod nejvýš na 5 s. Přenes hrot nad prázdnou misku. Zapiš, kolik sponek v ní je.
+  - Vrať sponky a ⏳ počkej 1 min. Teplou baterii nech odpojenou. Přidej 10 závitů a pokus zopakuj. Pak je odviň a zkus to potřetí.
 rows: [Závity, Můj tip, Sponky]
 variants: [10 závitů, 20 závitů, 10 znovu]
-reason: Proud v závitech dělá z hřebíku magnet. Každý závit přidá pole, takže 20 závitů táhne víc. Vyšel ti tip? Stejně zvedá šrot jeřáb.
+reason: Proud v drátu dělá z hřebíku magnet. Každý závit přidá trochu síly, takže 20 závitů táhne víc. Bez proudu sponky spadnou. Vyšel ti tip? Tak pouští auta i jeřáb na šrotišti.
 help: Jen 1 alkalická AA, nikdy lithiová ani zásuvka. Spojte nejvýš na 5 s, hřeje-li, hned odpojte. Hrot od obličeje, sponky od malých dětí, mobil a karty dál.
+easier: Zkus jen 10 závitů a sleduj, kdy sponky spadnou.
+next: Proud tu udělal magnet. Umí magnet udělat proud?
 challenges:
-  - "Ohlas počet sponek v nákladu."
-  - "Kolik sponek navíc uneslo 20 závitů?"
-  - "Tipni rozdíl dvou jízd s 10 závity. Po pokusu ho porovnej s rozdílem pro 10 a 20."
+  child: "O kolik se liší 10 a 20 závitů? A o kolik oba pokusy s 10 závity?"
+  teen: "Zvol si jiný počet závitů, nejvýš 30. Tipni náklad a ověř ho."
 how: 🛠️ Postav elektromagnet
 why: 💡 Pochop magnet z proudu
 test: 🧪 Vyzkoušej dva počty závitů
@@ -36,34 +36,33 @@ improve: 🚀 Vylepši pokus
 gap: Počet závitů
 construction:
   - [
-      "Připrav drát",
-      "🧑 Dospělý odizoluje 1 cm na obou koncích drátu. Od jednoho konce odměř 30 cm. 🟨 Tam přilep drát páskou k hřebíku těsně pod hlavičku.",
+      "Přilep drát",
+      "🧑 Dospělý odizoluje 1 cm na obou koncích drátu. Od jednoho konce odměř 30 cm. Tam drát polož napříč přes hřebík. 🟨 Přilep ho páskou tak, aby hrot zůstal 2 cm holý. Přitiskni pásku prstem dokola.",
     ]
   - [
       "Navin 10 závitů",
-      "Drž hřebík za hlavičku hrotem od sebe. Veď drát kolem hřebíku k hrotu, závit těsně vedle závitu, stále stejným směrem. Napočítej 10. Zbytek drátu nech volně.",
+      "Drž hřebík u hlavičky. Vezmi delší konec drátu. Hned za páskou ho oviň kolem hřebíku. Pokračuj směrem k hlavičce, závit těsně vedle závitu a stále stejným směrem. Napočítej 10. Zbytek drátu nech volně ležet.",
     ]
   - [
-      "Připoj baterii",
-      "🧑 Dospělý vloží baterii do držáku podle + a −. Stočí kratší konec drátu s jedním vodičem držáku. Delší konec nechá ležet 2 cm od druhého vodiče.",
+      "Připoj držák",
+      "🧑 Dospělý vloží baterii podle + a −. Holý konec kratšího drátu stočí s jedním vodičem držáku. Druhý vodič nechá ležet 2 cm od delšího konce drátu. Obvod je teď rozpojený. Polož držák aspoň 20 cm od hřebíku.",
     ]
   - [
-      "Zkontroluj obvod",
-      "Leží závity těsně vedle sebe bez křížení? Je hrot holý? Leží držák aspoň 20 cm od hřebíku? Ve všech pokusech použij stejnou baterii. Obvod zůstane rozpojený. Dospělý ho spojí jen na chvíli, nikdy natrvalo.",
+      "Přenes sponky",
+      "Drž hřebík u hlavičky a hrot ponoř do sponek. Řekni „teď“. 🧑 Jen dospělý přitiskne holé konce k sobě a nahlas počítá, nejvýš do 5. Ty mezitím přenes hrot nad prázdnou misku. 🧑 Dospělý konce rozpojí a sponky spadnou. Hřeje-li něco, rozpojí je hned.",
     ]
   - [
-      "Vrací se drát zpátky?",
-      "Nech obvod rozpojený. Najdi první závit, který se kříží s předchozím nebo míří opačně. Odviň drát až k němu. Naviň ho znovu stejným směrem jako na začátku. Vidíš deset stejně skloněných závitů?",
+      "Vrať sponky a čekej",
+      "Zapiš počet sponek do tabulky. Potom vrať všech 20 sponek do první misky. ⏳ Po každém rozpojení počkej aspoň 1 min. Je baterie pořád teplá? Nech ji odpojenou, dokud nevychladne.",
     ]
   - [
-      "Hlídej čas s dospělým",
-      "🧑 Jen dospělý spojí obvod, nejvýš na 5 s. Při zahřátí ho hned rozpojí. Po každém rozpojení počkej aspoň 1 min. Je baterie pořád teplá? Nechte ji odpojenou.",
+      "Přidej 10 závitů",
+      "Měň závity jen s rozpojeným obvodem. Navin dalších 10 těsně za první, stejným směrem k hlavičce. Vyzkoušej 20 závitů. Vrať sponky, počkej 1 min a posledních 10 závitů odviň. Vyzkoušej 10 závitů znovu. Po hře dospělý vyndá baterii z držáku.",
     ]
+checks:
+  - ["Drát se kříží", "Nech obvod rozpojený. Odviň drát až k místu, kde se kříží. Navin ho znovu, závit vedle závitu."]
+  - ["Sponka visí i bez proudu", "Hřebík zůstal trochu zmagnetovaný. Sponku sundej a přičti ji k ostatním v misce."]
   - [
-      "Drží sponka i bez proudu?",
-      "Přenes sponky na hrotu nad prázdnou misku. 🧑 Dospělý rozpojí obvod nejpozději po 5 s, i když ještě nejsi nad miskou. Zůstala na něm sponka? Započítej ji do nákladu jen jednou. Nech dospělého sponku sundat. Před dalším pokusem vrať všech 20 sponek do první misky.",
-    ]
-  - [
-      "Vrať se k deseti",
-      "Měň závity jen s rozpojeným obvodem. Přidej dalších 10 těsně vedle prvních. Pokračuj stejným směrem k hrotu. Po pokusu s 20 závity odviň posledních 10. Jsou ty první pořád na místě? Zopakuj pokus s 10 závity. Počet sponek zapiš do posledního řádku.",
+      "Hřebík nic nezvedl",
+      "🧑 Dospělý zkontroluje, že se dotýká holý kov, ne barevný obal. Potom počkej 1 min a zkus to znovu.",
     ]

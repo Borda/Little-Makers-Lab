@@ -1,21 +1,21 @@
 # Lengths in centimetres.
-ladder_length: 54
-incline_rise: 12
-deck: [17, 9]
-deck_height: 0.8
-body_rear_to_axle: 5
-channel_width: 9.2
-rung_pitch: 2
-rung_depth: 0.4
-rung_width: 6
-rung_height: 0.4
-start_rung: 10
-stop_rung: 46
-tip_height: 0.25
-drive_offset: 6.7
-crank_radii: [1.6, 3.0]
-crank_disc_diameter: 8
-drive_pin_diameter: 0.3
-yoke: [14, 8]
-yoke_slot: [0.4, 6.4]
-drive_opening: [3.3, 11.4]
+board: [50, 10, 0.3]
+slope_rise: 10
+first_rung: 4
+rung_pitch: 1.6
+rung_count: 24
+straw_diameter: 0.6
+rail: [50, 1.5, 0.6]
+car: [8, 6.5, 0.1]
+car_tail_to_pin: 5.5
+catch_tip_from_tail: 2
+catch: [2, 3]
+catch_free_length: 1
+catch_drop: 0.4
+spacer: [2, 2, 0.9]
+wheel_diameter: 8
+wheel_holes: [1.6, 3.2]
+rod_hole_distance: 12
+rod: [14, 2, 0.1]
+turns: 5
+last_number: 18

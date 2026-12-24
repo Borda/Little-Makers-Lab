@@ -1,19 +1,20 @@
-# Centimetres. A card rests on four cardboard tubes on the floor, and five paper stars hang from it.
+# Centimetres. A card stands on four cardboard tubes taped to its underside, and five paper stars hang from it.
+# hang_near and hang_far are the free thread from the underside to the top of a ball.
 card_width: 38
 card_depth: 22
 card_thickness: 0.4
 tube_radius: 2.2
 tube_height: 10
-tube_x: 16.5
-tube_y: [6, 16]
+tube_x: 16.8
+tube_y: [4, 16]
 rows: [4, 10, 16]
 hang_near: 6
 hang_far: 2
 star_radius: 1.25
-thread_radius: 0.05
+thread_radius: 0.09
 tape_square: 2
 eye_distance: 30
-eye_height: 8
+eye_height: 10
 shift: 20
 tape_width: 2
 tape_length: 56

@@ -1,25 +1,341 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="100" viewBox="0 0 500 100">
-  <defs>
-    <g id="cap">
-      <circle r="15" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-      <path d="M-9 -3Q-6 -10 3 -9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
-    </g>
-    <g id="five">
-      <use xlink:href="#cap"/>
-      <use xlink:href="#cap" x="39"/>
-      <use xlink:href="#cap" x="78"/>
-      <use xlink:href="#cap" x="117"/>
-      <use xlink:href="#cap" x="156"/>
-    </g>
-  </defs>
-  <rect x="4" y="4" width="212" height="92" rx="19" fill="#E5F8F3" stroke="#066E69" stroke-width="4" stroke-dasharray="10 5"/>
-  <use xlink:href="#five" x="32" y="30"/>
-  <use xlink:href="#five" x="32" y="70"/>
-  <g fill="#1C62A4" text-anchor="start">
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40" x="232" y="64">+</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40" x="398" y="64">= 13</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 108" stroke-linecap="round" stroke-linejoin="round">
+  <title>Eight caps show at the front of the cup, thirteen lie in rows</title>
+  <g data-symbol="sections/observe" transform="translate(38 60) scale(0.75 0.75)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
   </g>
-  <use xlink:href="#cap" x="292" y="50"/>
-  <use xlink:href="#cap" x="331" y="50"/>
-  <use xlink:href="#cap" x="370" y="50"/>
+  <path d="M64 60L84 60M74.92 53.79L84 60L74.92 66.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M94.336 23.4V90A39.664 16.66 0 0 0 173.664 90V23.4Z" fill="#EAF5FA"/>
+  <ellipse cx="134" cy="23.4" rx="39.664" ry="16.66" fill="#F7FCFE" stroke="#4A6273" stroke-width="2.2"/>
+  <g transform="translate(109.58 87.78)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(134 96.66)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(158.42 87.78)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(119.94 77.42) rotate(-14)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(145.84 78.16) rotate(10)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(109.58 64.84) rotate(12)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(157.68 65.58) rotate(-12)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(134 64.1) rotate(6)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <path d="M94.336 23.4V90A39.664 16.66 0 0 0 173.664 90V23.4" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M94.336 23.4A39.664 16.66 0 0 0 173.664 23.4" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <text data-role="count" x="208" y="70" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">8×</text>
+  <g transform="translate(276 28)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(301.9 28)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(327.8 28)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(353.7 28)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(379.6 28)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(276 60.56)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(301.9 60.56)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(327.8 60.56)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(353.7 60.56)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(379.6 60.56)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(276 93.12)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(301.9 93.12)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <g transform="translate(327.8 93.12)">
+    <g data-symbol="supplies/bottle-cap" transform="translate(0 -4.884) scale(0.444 0.444)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22Z" fill="#5FB4EE"/>
+<path d="M42 32V53.1C50.4 51.6 57 48.3 57 43V22Q54 30 42 32Z" fill="#3F8FD0"/>
+<path d="M12 33V43M18.5 35.5V46M25 36.8V47.5M32 37V48M39 36.8V47.5M45.5 35.5V46M52 33V43" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M7 22V43C7 57.5 57 57.5 57 43V22" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
+<ellipse cx="32" cy="22" rx="25" ry="11.5" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M16 21Q19 16.5 28 15.5" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/bottle-cap -->
+    </g>
+  </g>
+  <text data-role="count" x="436" y="70" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">13×</text>
 </svg>

@@ -1,30 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="300" viewBox="0 15 700 300">
-  <rect data-map="hide" x="1" y="16" width="698" height="298" rx="18" fill="#D6F1EE"/>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M75 64H669L625 295H31Z" fill="#99C5C6"/>
-    <path d="M75 56H669L625 287H31Z" fill="#FFFAEF" stroke="#153449" stroke-width="4"/>
-    <path d="M7 236H87L83 256H3ZM613 87H693L689 107H609Z" fill="#FAC151" stroke="#94651D" stroke-width="2"/>
-    <!-- Narrow ink outline of the first shadow and the current shadow on the same sheet. -->
-    <path d="M149 173L484 141Q489 145 482 149L152 181Z" fill="none" stroke="#1C62A4" stroke-width="2.8"/>
-    <path d="M151 167H474Q484 171 474 176H151Z" fill="#455869"/>
-    <path d="M151 149Q215 150 243 169Q251 185 190 190H150Z" fill="#455869"/>
-    <g fill="#1C62A4" stroke="#FFFFFF" stroke-width="1">
-      <circle cx="485" cy="145" r="4.3"/>
-      <circle cx="482" cy="154" r="4.3"/>
-      <circle cx="480" cy="163" r="4.3"/>
-      <circle cx="478" cy="172" r="4.3"/>
-    </g>
-    <path d="M491 142L505 123" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
-    <text x="498" y="116" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-size="36" font-weight="bold">0</text>
-    <!-- Clay, hexagonal shaft, ferrule and eraser. -->
-    <path d="M111 171Q111 137 151 137Q190 138 191 171C191 198 111 198 111 171Z" fill="#2284C5" stroke="#153449" stroke-width="4"/>
-    <path d="M117 166Q120 139 150 142Q173 141 180 157Q172 169 143 171Q126 171 117 166Z" fill="#52B5DE"/>
-    <ellipse cx="151" cy="146" rx="12" ry="5" fill="#145483"/>
-    <path d="M142 49H160V145Q151 151 142 145Z" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-    <path d="M153 55H158V144L153 146Z" fill="#E87529"/>
-    <path d="M145 58V143" stroke="#FFF1D8" stroke-width="2.5"/>
-    <rect x="142" y="34" width="18" height="15" rx="5" fill="#ED686D" stroke="#153449" stroke-width="3"/>
-    <path d="M141 43Q151 46 161 43V55Q151 58 141 55Z" fill="#A2BFCF" stroke="#153449" stroke-width="3"/>
-    <path d="M145 49H157" stroke="#FFFFFF" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pencil sundial at the start of the test</title>
+  <rect data-map="hide" x="1" y="1" width="698" height="298" rx="18" fill="#D6F1EE"/>
+  <path d="M46.9 285.7L611.2 285.7L653.1 66.3L88.8 66.3Z" fill="#FFFAEF" stroke="#4A6273" stroke-width="4.2"/>
+  <path d="M606.3 112.3L682.3 112.3L685.9 93.4L609.9 93.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3.4"/>
+  <path d="M14.1 258.6L90.1 258.6L93.7 239.7L17.7 239.7Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3.4"/>
+  <path d="M242.1 169.4L240.2 165.0L235.2 161.1L227.7 158.1L218.0 156.0L206.8 155.2L194.9 155.5L183.1 157.1L172.2 159.7L162.9 163.3L155.9 167.5L151.7 172.1L150.5 176.8L152.4 181.2L157.3 185.1L164.9 188.1L174.6 190.1L185.8 191.0L197.7 190.7L209.5 189.1L220.4 186.5L229.6 182.9L236.6 178.7L240.9 174.1Z" fill="#A9B8C2" stroke="none" stroke-width="0"/>
+  <path d="M159.7 172.2L478.1 146.6L478.7 154.2L160.3 179.8Z" fill="#A9B8C2" stroke="none" stroke-width="0"/>
+  <path d="M232.1 165.0L478.0 145.2L478.8 155.6L232.9 175.3" fill="none" stroke="#0B5A55" stroke-width="4.6"/>
+  <circle cx="478.388" cy="150.398" r="9.12" fill="#0B5A55" stroke="#0B5A55" stroke-width="0"/>
+  <text data-role="part" x="480.288" y="137.097" text-anchor="middle" fill="#0B5A55" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">0</text>
+  <path d="M520.2 177.4L548.2 195.4M520.2 195.4L548.2 177.4" fill="none" stroke="#0B5A55" stroke-width="5"/>
+  <path d="M122.0 176.0C122.0 147.5 139.1 139.9 160.0 139.9C180.9 139.9 198.0 147.5 198.0 176.0C198.0 203.6 122.0 203.6 122.0 176.0Z" fill="#5AA0E6" stroke="#1F4E86" stroke-width="4.2"/>
+  <path d="M196.7 179.8C192.3 200.7 137.2 200.7 127.7 185.5C152.4 191.2 182.8 187.4 196.7 179.8Z" fill="#3B7FC4" stroke="none" stroke-width="0"/>
+  <g transform="translate(160 176)">
+    <rect x="-7.98" y="-110.39" width="15.96" height="85.9465" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="3.4"/>
+    <rect x="2.394" y="-110.39" width="5.586" height="85.9465" rx="0" fill="#E39B2E" stroke="#8A5A12" stroke-width="0"/>
+    <path d="M-8.0 -24.4V-110.4M8.0 -24.4V-110.4" fill="none" stroke="#8A5A12" stroke-width="3.4"/>
+    <rect x="-7.98" y="-126.16" width="15.96" height="8.6735" rx="2.28" fill="#E8707A" stroke="#9C2F22" stroke-width="3.4"/>
+    <rect x="-7.98" y="-118.275" width="15.96" height="8.6735" rx="0" fill="#D3E0E7" stroke="#4A6273" stroke-width="3.4"/>
   </g>
 </svg>

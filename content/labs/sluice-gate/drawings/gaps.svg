@@ -1,12 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 107" role="img">
-  <rect width="320" height="107" rx="8" fill="#eef8f3"/>
-  <path d="M16 38h79v41H16Zm104 0h79v41h-79Zm104 0h79v41h-79Z" fill="#86cbe6"/>
-  <path d="M16 37v43h79V37m25 0v43h79V37m25 0v43h79V37" fill="none" stroke="#42624f" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M25 42h19v38H25Zm60 0H67v38h18Zm44 0h19v38h-19Zm60 0h-18v38h18Zm44 0h19v38h-19Zm60 0h-18v38h18Z" fill="#ffdfae" stroke="#6b5231" stroke-width="2"/>
-  <path d="M39 22h33v58H39Zm104-9h33v58h-33Zm104-9h33v58h-33Z" fill="#e6a037" stroke="#6e4b22" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M149 76h21m83 0h21" stroke="#277cac" stroke-width="3" stroke-linecap="round"/>
-  <path d="m166 73 7 3-7 3Zm104 0 7 3-7 3Z" fill="#277cac"/>
-  <text x="55" y="103" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#164971">0 mm</text>
-  <text x="160" y="103" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#164971">5 mm</text>
-  <text x="265" y="103" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#164971">10 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 91" stroke-linecap="round" stroke-linejoin="round">
+  <title>The gate shut, lifted 5 mm and lifted 10 mm, one line at the rim each time</title>
+  <rect x="0" y="0" width="320" height="91" rx="8" fill="#EEF8F3"/>
+  <rect x="23.2" y="29.425" width="61.6" height="36.575" rx="2" fill="#E6F2F6"/>
+  <rect x="34.75" y="12.1" width="38.5" height="53.9" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M39.4 29.4H68.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M39.4 33.3H68.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M39.4 37.1H68.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <rect x="42.45" y="50.6" width="23.1" height="15.4" rx="0" fill="none" stroke="#24566E" stroke-width="1.6"/>
+  <rect x="23.2" y="29.425" width="61.6" height="36.575" rx="2" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M73.5 66.0V66.0M69.5 66.0h8M69.5 66.0h8" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <text data-role="measure" x="54" y="86" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">0 mm</text>
+  </g>
+  <rect x="129.2" y="29.425" width="61.6" height="36.575" rx="2" fill="#E6F2F6"/>
+  <rect x="140.75" y="8.25" width="38.5" height="53.9" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M145.4 25.6H174.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M145.4 29.4H174.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M145.4 33.3H174.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <rect x="148.45" y="62.15" width="23.1" height="3.85" rx="0" fill="#3D9CCB"/>
+  <rect x="148.45" y="50.6" width="23.1" height="15.4" rx="0" fill="none" stroke="#24566E" stroke-width="1.6"/>
+  <rect x="129.2" y="29.425" width="61.6" height="36.575" rx="2" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M179.6 66.0V62.1M175.6 66.0h8M175.6 62.1h8" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <text data-role="measure" x="160" y="86" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">5 mm</text>
+  </g>
+  <rect x="235.2" y="29.425" width="61.6" height="36.575" rx="2" fill="#E6F2F6"/>
+  <rect x="246.75" y="4.4" width="38.5" height="53.9" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M251.4 21.7H280.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M251.4 25.6H280.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M251.4 29.4H280.6" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <rect x="254.45" y="58.3" width="23.1" height="7.7" rx="0" fill="#3D9CCB"/>
+  <rect x="254.45" y="50.6" width="23.1" height="15.4" rx="0" fill="none" stroke="#24566E" stroke-width="1.6"/>
+  <rect x="235.2" y="29.425" width="61.6" height="36.575" rx="2" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M285.6 66.0V58.3M281.6 66.0h8M281.6 58.3h8" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <text data-role="measure" x="266" y="86" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">10 mm</text>
+  </g>
 </svg>

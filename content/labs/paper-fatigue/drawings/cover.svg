@@ -1,14 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="190" viewBox="0 0 360 190">
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="180" viewBox="-36 3 432 180">
   <title>Three equal paper strips at a table</title>
-  <rect data-map="hide" width="360" height="190" fill="#326577"/>
+  <rect data-map="hide" x="-36" y="3" width="432" height="180" fill="#326577"/>
   <path d="M37 150l198-34 75 20-204 38zM56 96l92-18 126-23 47 20-130 21-105 27zM76 53l92-17 116-17 53 24-124 18-99 18z" fill="#265162"/>
   <!-- The strips span equal lengths: the folded strips project shorter onto the table. -->
-  <path d="M31 141l218-39 49 25-218 40z" fill="#fffdf3" stroke="#234b59" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M140 122l49 25" stroke="#849397" stroke-width="2" stroke-dasharray="4 3"/>
-  <path d="M55 86l97 3 48 25-97-2z" fill="#a3c9df" stroke="#234b59" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M152 89l97-37 47 24-96 38z" fill="#d2e7f2" stroke="#234b59" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M31 141l218-39 49 25-218 40z" fill="#fffdf3" stroke="#4A6273" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M140.00 122.00L143.70 123.89M146.47 125.30L150.17 127.19M152.94 128.60L156.64 130.49M159.42 131.91L163.11 133.79M165.89 135.21L169.58 137.09M172.36 138.51L176.06 140.40M178.83 141.81L182.53 143.70M185.30 145.11L189.00 147.00" fill="none" stroke-linecap="butt" stroke="#849397" stroke-width="2"/>
+  <path d="M55 86l97 3 48 25-97-2z" fill="#a3c9df" stroke="#1F4E86" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M152 89l97-37 47 24-96 38z" fill="#d2e7f2" stroke="#1F4E86" stroke-width="2" stroke-linejoin="round"/>
   <path d="M153 90l47 24" stroke="#5d889d" stroke-width="2"/>
-  <path d="M80 49l97-35 48 25-96 37z" fill="#eac88d" stroke="#234b59" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M177 14l98 1 50 25-100-1z" fill="#cc9c65" stroke="#234b59" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M80 49l97-35 48 25-96 37z" fill="#eac88d" stroke="#8F4A26" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M177 14l98 1 50 25-100-1z" fill="#cc9c65" stroke="#8F4A26" stroke-width="2" stroke-linejoin="round"/>
   <path d="M179 15l45 24" stroke="#987147" stroke-width="2"/>
+  <!-- One pencil dot marks the same face of every strip. -->
+  <ellipse cx="110" cy="144" rx="9" ry="5" transform="rotate(-10 110 144)" fill="#153449"/>
+  <ellipse cx="127" cy="100" rx="9" ry="5" transform="rotate(6 127 100)" fill="#153449"/>
+  <ellipse cx="153" cy="44" rx="9" ry="5" transform="rotate(-12 153 44)" fill="#153449"/>
 </svg>

@@ -1,18 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380">
-  <rect x="0" y="0" width="720" height="380" rx="20" fill="#DCEBE4" data-map="hide"/>
-  <path d="M66 103L303 97L370 121L641 110L556 312L165 306Z" fill="#C5DED3" data-map="hide"/>
-  <g stroke="#843C2A" stroke-linejoin="round" stroke-width="2.6">
-    <!-- The left fan has 14 panels. The right fan has 7. Both open to the same width. -->
-    <path d="M82 61L101 53L118 59L138 51L154 57L174 49L190 55L210 49L226 55L246 51L262 57L282 53L298 60L319 56L337 62L227 294L205 294Z" fill="#F19470"/>
-    <path d="M101 53L118 59L211 268Z M138 51L154 57L213 268Z M174 49L190 55L215 268Z M210 49L226 55L217 268Z M246 51L262 57L220 268Z M282 53L298 60L222 268Z M319 56L337 62L224 268Z" fill="#C85640" stroke="none"/>
-    <path d="M101 53L211 268M138 51L213 268M174 49L215 268M210 49L217 268M246 51L220 268M282 53L222 268M319 56L224 268" fill="none" stroke="#BC5840" stroke-width="1.5"/>
-    <path d="M383 62L421 49L454 58L492 46L525 56L563 49L597 60L637 55L529 294L507 294Z" fill="#F19470"/>
-    <path d="M421 49L454 58L512 268Z M492 46L525 56L517 268Z M563 49L597 60L522 268Z" fill="#C85640" stroke="none"/>
-    <path d="M421 49L512 268M492 46L517 268M563 49L522 268" fill="none" stroke="#BC5840" stroke-width="2"/>
-    <path d="M199 254L230 254L227 295Q216 300 205 295Z M499 254L532 254L529 295Q519 300 507 295Z" fill="#E5BE7C"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two paper fans, a ruler and a feather</title>
+  <rect x="8" y="8" width="944" height="504" rx="24" fill="#DCEBE4"/>
+  <path d="M284.1 330.4L285.0 343.6L152.4 132.1L132.5 136.5Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M285.0 343.6L285.8 330.4L173.5 111.7L152.4 132.1Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M285.8 330.4L286.6 343.6L195.6 111.0L173.5 111.7Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M286.6 343.6L287.5 330.4L218.5 94.6L195.6 111.0Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M287.5 330.4L288.3 343.6L242.0 98.0L218.5 94.6Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M288.3 343.6L289.2 330.4L265.9 85.8L242.0 98.0Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M289.2 330.4L290.0 343.6L290.0 93.6L265.9 85.8Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M290.0 343.6L290.8 330.4L314.1 85.8L290.0 93.6Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M290.8 330.4L291.7 343.6L338.0 98.0L314.1 85.8Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M291.7 343.6L292.5 330.4L361.5 94.6L338.0 98.0Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M292.5 330.4L293.4 343.6L384.4 111.0L361.5 94.6Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M293.4 343.6L294.2 330.4L406.5 111.7L384.4 111.0Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M294.2 330.4L295.0 343.6L427.6 132.1L406.5 111.7Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M295.0 343.6L295.9 330.4L447.5 136.5L427.6 132.1Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M279.5 333.9L300.5 333.9L300.5 400.0L279.5 400.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M667.1 323.8L667.9 350.2L553.2 126.0L512.5 134.7Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M667.9 350.2L668.7 323.8L598.2 90.8L553.2 126.0Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M668.7 323.8L669.6 350.2L645.8 99.0L598.2 90.8Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M669.6 350.2L670.4 323.8L694.2 81.7L645.8 99.0Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M670.4 323.8L671.3 350.2L741.8 108.1L694.2 81.7Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M671.3 350.2L672.1 323.8L786.8 108.7L741.8 108.1Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M672.1 323.8L672.9 350.2L827.5 152.0L786.8 108.7Z" fill="#D9694C" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M659.5 333.9L680.5 333.9L680.5 400.0L659.5 400.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="3"/>
+  <rect x="60" y="430" width="651" height="46" rx="5" fill="#5FB4EE" stroke="#1F4E86" stroke-width="3"/>
+  <path d="M70 430V454M91 430V444M112 430V444M133 430V444M154 430V444M175 430V454M196 430V444M217 430V444M238 430V444M259 430V444M280 430V454M301 430V444M322 430V444M343 430V444M364 430V444M385 430V454M406 430V444M427 430V444M448 430V444M469 430V444M490 430V454M511 430V444M532 430V444M553 430V444M574 430V444M595 430V454M616 430V444M637 430V444M658 430V444M679 430V444M700 430V454" fill="none" stroke="#1F4E86" stroke-width="2"/>
+  <g transform="translate(738 462) rotate(-8) scale(2.1)">
+    <path d="M14 -1C20 -11 38 -15 58 -11C68 -9 76 -5 80 0C68 7 50 12 32 9C24 7 17 4 14 -1Z" fill="#C98A5B" stroke="#8F4A26" stroke-width="1.38013"/>
+    <path d="M14 -1C17 4 24 7 32 9C50 12 68 7 80 0C60 2 36 2 14 -1Z" fill="#A9683C"/>
+    <path d="M0 0C20 -2 50 0 80 0" fill="none" stroke="#F7DDB5" stroke-width="3"/>
+    <path d="M30 -12L37 -1M46 -13L52 -1M38 9L44 0M55 9L60 0" fill="none" stroke="#8F4A26" stroke-width="1.6"/>
   </g>
-  <rect x="93" y="315" width="420" height="23" rx="3" fill="#D7AA6C" stroke="#724B2F" stroke-width="2"/>
-  <path d="M106 316V333M119 316V325M132 316V325M145 316V325M158 316V325M171 316V333M184 316V325M197 316V325M210 316V325M223 316V325M236 316V333M249 316V325M262 316V325M275 316V325M288 316V325M301 316V333M314 316V325M327 316V325M340 316V325M353 316V325M366 316V333M379 316V325M392 316V325M405 316V325M418 316V325M431 316V333M444 316V325M457 316V325M470 316V325M483 316V325M496 316V333" stroke="#724B2F" stroke-width="2"/>
-  <path d="M548 338Q581 308 629 320Q602 342 558 335Z" fill="#644433" stroke="#392920" stroke-width="2"/>
-  <path d="M534 341Q580 326 622 321M570 331L583 318M581 329L595 316M594 327L605 318M580 329L597 333M593 327L608 329" fill="none" stroke="#DDBB91" stroke-width="1.8" stroke-linecap="round"/>
 </svg>

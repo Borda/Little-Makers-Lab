@@ -1,26 +1,50 @@
 title: Čichová hádanka
-question: 🔮 Odhadni – Kolik hrnků poznáš po čichu, když mají stejná víčka?
+question: 🔮 Odhadni – Kolik ze tří zakrytých hrnků poznáš po čichu?
 materials:
-  - item: 🪴 Kousek pomerančové kůry a 3 lístky máty
-  - item: 📄 3 kartonová kolečka (průměr 8 cm), páska, papír
+  - item: 🪴 Pomerančová kůra a 3 lístky máty
+  - item: 🧾 1 bílý papírový ubrousek
+    detail: 33 × 33 cm
+  - item: ➰ 3 gumičky, 🟨 páska, 📄 papír A4
 tools:
-  - item: 🥤 3 stejné neprůhledné hrnky (ústí kolem 7 cm)
-  - item: ✏️ Fix, ostrá tužka a nůžky
+  - item: 🥛 3 stejné neprůhledné hrnky
+    detail: Ø asi 7 cm, výška od 9 cm
+  - item: 🖊️ 1 fix a ✂️ jedny nůžky
 steps:
-  - 🧑 Dospělý označí dna A, B, 0 a prorazí víčka. Dej kůru do A a mátu do B. Hrnku 0 nic nedávej.
-  - Přilep víčka po obvodu. Dírky nech volné. 🧑 Zavři oči, dospělý přehází hrnky.
-  - Ke každému hrnku jednou lehce přičichni ze 2 cm se zavřenýma očima. Zapiš tip. Mezi hrnky počkej ⏳ 15 s.
-  - ✅ Přečti dna a spočítej trefy. Zavřené hrnky zamíchej pro dalšího detektiva.
-rows: [Hrnky, Tip, Značka]
-variants: [První, Druhý, Třetí]
-reason: Drobné částice z hrnku zachytí nos. Pošle zprávu mozku, který pozná vůni. Tak ucítíš i jídlo z kuchyně.
-help: Vyberte známé suroviny bez podezření na alergii či citlivost. Prorazte dírky 3 mm. Bez ochutnávání. Při nepohodlí skončete.
+  - "Připrav hrnky podle obrázků na další straně. V A je kůra, v B máta, 0 je prázdný. Máš umyté ruce?"
+  - "Řekni, kolik hrnků poznáš, a zavři oči. 🧑 Dospělý hrnky zamíchá a postaví na papír k číslům."
+  - "Otevři oči. Skloň nos 2 cm (dva prsty) nad hrnek 1 a jednou lehce přičichni. Zapiš tip: kůra, máta, nebo nic. Před 2 i 3 počítej ⏳ 15 s. Nic neochutnávej."
+  - "✅ Zvedni hrnek 1 a opiš písmeno ze dna do tabulky. Pak zvedni 2 a 3. Kolik tipů sedí?"
+rows: [Hrnek na čísle, Můj tip, Písmeno na dně]
+variants: ["1", "2", "3"]
+reason: Kůra a máta pouštějí do vzduchu drobné částice, které vdechneš. Nos pošle zprávu mozku a mozek vůni pozná. Sedí tvůj odhad? Stejně poznáš, co se vaří v kuchyni.
+help: Vyberte suroviny bez známé či možné alergie. Nic neochutnávejte. Při nepohodlí skončete. Hrnky pak umyjte.
 challenges:
-  - Ukaž prázdný hrnek. Ověř dno.
-  - Seděl tip u nejjistější stopy?
-  - Tipni trefy. Po minutě nech zamíchat hrnky. Zkus stejný postup.
+  child: Nech hrnky znovu zamíchat. O kolik tref se kola liší?
+  teen: Nech v A i B jen jeden malý kousek a umyj si ruce. Tipni trefy a ověř je.
+easier: Hraj jen s hrnky A a 0. Ve kterém je kůra?
+next: Nos hádanku zkusil. Nechají se teď oklamat tvoje prsty?
 how: 🛠️ Připrav tři hrnky
 why: 💡 Sleduj cestu vůně
-test: 🧪 Porovnej tipy se značkami
-improve: 🚀 Vyměň vůni
-gap: Vzdálenost nosu od víčka
+test: 🧪 Porovnej tipy s písmeny
+improve: 🚀 Zahraj další kolo
+gap: Ubrousek na hrnku
+construction:
+  - [
+      "Rozstřihni ubrousek",
+      "Ubrousek celý rozlož. Přehyby na něm tvoří kříž. Stříhej po nich, až máš 4 čtverce 16 × 16 cm. Použiješ tři.",
+    ]
+  - [
+      "Označ dna",
+      "Utrhni 3 kousky papírové pásky dlouhé 4 cm. Fixem na ně napiš A, B a 0. Otoč hrnky dnem vzhůru a na každé dno nalep jeden kousek. Vejde se tam celý?",
+    ]
+  - [
+      "Naplň hrnky",
+      "Postav hrnky v pořadí A, B, 0. Do A natrhej kousek kůry asi 3 × 3 cm, do B mátu. Hrnek 0 nech prázdný. Umyj si ruce mýdlem a osuš je, ať nevoní.",
+    ]
+  - [
+      "Zakryj hrnky",
+      "Polož střed čtverce na hrnek a okraje ohni dolů. Oběma rukama roztáhni gumičku a stáhni ji 1 cm pod okraj hrnku. Zakryj tak všechny. Vypadají stejně? Papír otoč na šířku a napiš na něj daleko od sebe 1, 2, 3.",
+    ]
+checks:
+  - ["Do hrnku je vidět", "Sundej gumičku. Posuň ubrousek středem na hrnek a gumičku vrať."]
+  - ["Páska vykukuje", "Odlep ji a nalep ji celou na dno, aby písmeno nebylo vidět."]

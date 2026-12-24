@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: ice-on-cue
 views:
   preview: { position: [8, -24, 21], target: [0, 0, 2], scale: 24, size: [1440, 880] }
   lab: { position: [4, -26, 17], target: [0, 0, 2], scale: 28, size: [1440, 590] }
-minutes: 20
+minutes: 30
 age: 7–12
+next: salt-crystals
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 5 min
 comparison: drawings/states.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

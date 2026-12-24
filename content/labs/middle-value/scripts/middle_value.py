@@ -36,7 +36,6 @@ def assemble() -> None:
         raise ValueError(f"Example summary mismatch for {values} and {changed}")
 
     paper = material("Ivory scrap paper", (0.95, 0.88, 0.75), (32, 32, 32), 0.003)
-    middle = material("Golden scrap paper", (0.95, 0.63, 0.22), (32, 32, 32), 0.003)
     ink = material("Graphite", (0.035, 0.051, 0.068), (22, 22, 22), 0.002)
     width, depth, thickness = (d["slip_width"], d["slip_depth"], d["slip_thickness"])
     edges = []
@@ -46,7 +45,7 @@ def assemble() -> None:
             f"Paper slip {index + 1}",
             (x, 0, thickness / 2),
             (width, depth, thickness),
-            middle if index == 2 else paper,
+            paper,
             0.012,
         )
         (left, right), (front, back), (bottom, top) = _bounds(slip)

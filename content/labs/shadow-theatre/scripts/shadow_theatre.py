@@ -4,7 +4,7 @@ Purpose: Check the fixed distances, folds, toy placement and room above and besi
 Scope: Read centimetres from out/geometry.json. A single ideal source locates the edges of the projection.
     The table intercepts light at the feet. This geometry does not establish shadow contrast or recognition.
 Usage: Run make model shadow-theatre or make render shadow-theatre at the repository root.
-Outputs: Add the folded sheet, toy, torch and lights to the scene and print measurements for each pose.
+Outputs: Add the folded sheet, ruler, toy, torch and lights to the scene and print measurements for each pose.
 Failure: Raise ValueError before saving if a prop collides, misses the table or exceeds the viewing area.
 Used by: tools/studio.py in a temporary copy of the lab.
 """
@@ -64,13 +64,27 @@ def _torch(d):
     return lens, lamp
 
 
+def _ruler(d):
+    """Lay the ruler from the paper to the lens.
+
+    It carries the bear and marks both distances.
+    """
+    length, width, height = d["ruler_length"], d["ruler_width"], d["ruler_thickness"]
+    wood = material("Wood ruler", (0.86, 0.62, 0.3), (2, 14, 14), 0.002)
+    ink = material("Ruler ink", (0.06, 0.05, 0.04), (10, 10, 10), 0)
+    box("Ruler", (-length / 2, 0, height / 2), (length, width, height), wood, 0.05)
+    for mark in range(1, int(length)):
+        reach = 1.1 if mark % 5 == 0 else 0.6
+        box("Mark", (-mark, width / 2 - reach / 2, height), (0.08, reach, 0.02), ink, 0)
+
+
 def _teddy(d):
     """Seat a soft bear with two distinct round ears above a common turning point."""
     fur = material("Cinnamon fleece", (0.64, 0.214, 0.036), (45, 45, 45), 0.17, 0.9)
     cream = material("Oatmeal plush", (1, 0.69, 0.36), (34, 34, 34), 0.095)
     thread = material("Dark embroidery", (0.02, 0.008, 0.004), (11, 11, 11), 0.01)
     ribbon = material("Teal ribbon", (0.004, 0.32, 0.29), (14, 14, 14), 0.008)
-    bpy.ops.object.empty_add(location=(-d["toy_distance"], 0, 0))
+    bpy.ops.object.empty_add(location=(-d["toy_distance"], 0, d["ruler_thickness"]))
     toy = bpy.context.object
     toy.name = "Turn here"
     toy.scale = (d["toy_height"] / 10,) * 3
@@ -107,10 +121,11 @@ def _vertices(obj):
 
 
 def assemble() -> None:
-    """Check all three views and the reverse challenge, leaving the bear in profile."""
+    """Check every pose and leave the bear facing the paper, so the opening does not show the profile."""
     d = dimensions()
     paper = _screen(d)
     lens, lamp = _torch(d)
+    _ruler(d)
     toy = _teddy(d)
     bpy.context.view_layer.update()
     end, _, left, _, right, _, far, _ = _vertices(paper)
@@ -122,25 +137,29 @@ def assemble() -> None:
     if not (isclose(left.x - front, 30, abs_tol=1e-5) and isclose(left.x - toy.location.x, 8, abs_tol=1e-5)):
         raise ValueError("Measure 30 cm to the lens and 8 cm to the toy centre")
     print(f"Screen: {width:.2f} cm across, {total:.2f} cm unfolded, lens at {-front:.2f} cm")
-    for angle in (0, 45, 180, 90):
+    narrowest = d["sheet_width"] / 2 - max(d["fold_range"])
+    for angle in (180, 90, 45, 0):
         toy.rotation_euler.z = -radians(angle)
         bpy.context.view_layer.update()
         points = [p for part in toy.children for p in _vertices(part)]
         if not (front < min(p.x for p in points) and max(p.x for p in points) < left.x):
             raise ValueError("Bear must clear the torch and paper")
         if not (
-            isclose(min(p.z for p in points), 0, abs_tol=1e-5) and isclose(max(p.z for p in points), 10, abs_tol=1e-5)
+            isclose(min(p.z for p in points), d["ruler_thickness"], abs_tol=1e-5)
+            and isclose(max(p.z for p in points), d["ruler_thickness"] + d["toy_height"], abs_tol=1e-5)
         ):
-            raise ValueError("Seat the 10 cm toy on the table")
+            raise ValueError("Seat the 10 cm toy on the ruler")
         # Project from the lens to the paper. The table cuts off rays below its surface.
         source = lamp.location
         outline = [source + (p - source) * ((left.x - source.x) / (p.x - source.x)) for p in points]
-        margin = width / 2 - max(abs(p.y) for p in outline)
+        reach = max(abs(p.y) for p in outline)
+        margin = width / 2 - reach
         top = max(p.z for p in outline)
-        if margin <= 0 or top >= paper.dimensions.z:
+        if reach >= narrowest or top >= paper.dimensions.z:
             raise ValueError(f"Bear outline exceeds the screen at {angle} degrees")
+        print(f"Side clearance with the widest folds {narrowest - reach:.2f} cm")
         print(f"Pose {angle} degrees: upper edge {top:.2f} cm, side clearance {margin:.2f} cm")
     table = material("Blue tabletop", (0.055, 0.17, 0.28), (0.2, 8, 12), 0.017)
-    box("Table", (0, 0, -1), (320, 320, 2), table, 0.15)
+    box("Table", (0, 0, -1), (700, 700, 2), table, 0.15)
     light((-29, -26, 30), (-13, 0, 4), 2500, 27)
     light((2, 25, 30), (-10, 0, 6), 3000, 22)

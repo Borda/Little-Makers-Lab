@@ -2,7 +2,8 @@
 
 Purpose: Give the illustrator matching transparent cups with a measurable water line and blue floating cubes.
 Scope: Read centimetres and millilitres via out/geometry.json. Keep cup walls, the rim and the water footprint on
-    the same polygonal profile. The scene uses a fixed idealised position for the cubes and illustrative dye trails.
+    the same polygonal profile. The scene uses a fixed idealised position for the cubes and
+    shows no dye trail, because the opening must not answer the question.
 Usage: Run make model water-convection or make render water-convection at the repository root.
 Outputs: Populate the shared Blender scene and log cup spacing, geometric capacity, fill depth and ice headroom.
 Failure: Raise ValueError when water, ice or cup placement violates the designed geometric clearances.
@@ -42,35 +43,12 @@ def _cup(name, x, d, plastic):
     return cup
 
 
-def _dye(x, surface, depth, blue):
-    """Show an illustrative streak inside the water without implying a measured path."""
-    path = bpy.data.curves.new("Coloured meltwater", "CURVE")
-    path.dimensions = "3D"
-    path.bevel_depth = 0.16
-    path.bevel_resolution = 4
-    spline = path.splines.new("BEZIER")
-    spline.bezier_points.add(3)
-    for point, position, radius in zip(
-        spline.bezier_points,
-        [(x, -0.38, surface), (x + 0.3, -0.8, surface - 1), (x - 0.45, -1.1, surface - 2.2), (x - 0.16, -1, depth)],
-        [1.4, 1.2, 0.72, 0.1],
-    ):
-        point.co = position
-        point.radius = radius
-        point.handle_left_type = "AUTO"
-        point.handle_right_type = "AUTO"
-    obj = bpy.data.objects.new("Blue dye trail", path)
-    bpy.context.collection.objects.link(obj)
-    path.materials.append(blue)
-
-
 def assemble() -> None:
     """Check all three station positions using the cup, water and cube meshes."""
     d = dimensions()
     plastic = material("Clear cups", (0.89, 0.97, 0.99), (1, 1, 1), 0, 0.13)
     water = material("Clear water", (0.9, 0.98, 1), (1, 1, 1), 0, 0.055)
     ice = material("Frozen blue dye", (0.02, 0.29, 0.82), (11, 12, 12), 0.045, 0.19)
-    blue = material("Blue food colouring", (0.015, 0.22, 0.72), (1, 1, 1), 0, 0.22)
     for finish, index, transmission in ((plastic, 1.47, 1), (water, 1.33, 1), (ice, 1.31, 0.36)):
         shader = finish.node_tree.nodes.get("Principled BSDF")
         shader.inputs["Transmission Weight"].default_value = transmission
@@ -122,7 +100,6 @@ def assemble() -> None:
             f"Cup {number}: {volume:.2f} mL, {depth:.2f} cm water depth, {top - surface:.2f} cm ice above water, "
             f"{rim - top:.2f} cm to rim, {spacing:.2f} cm between cups"
         )
-        _dye(x, surface, 1.1, blue)
 
     tray = material("Pale sage tray", (0.45, 0.68, 0.61), (13, 13, 13), 0.002, 0.54)
     box("Tray", (0, 0, -0.24), (w, length, 0.48), tray, 0.19)

@@ -1,45 +1,69 @@
-title: Water Down a Thread
-question: 🔮 Guess the water depth for each trial.
+title: Water down a thread
+question: 🔮 Predict – How much can a cup catch if you pour beside it?
 materials:
-  - item: 🧶 2 matching cotton strings
-    detail: 30 cm each, thick thread
-  - item: 💧 Cold water
+  - item: 🧶 Cotton string
+    detail: 36 cm, about 2 mm thick
+  - item: 💧 Cold water and 🟨 2 bits of tape
 tools:
-  - item: 🥛 2 clear plastic cups
-    detail: about 8 cm wide
-  - item: 🍽️ Rimmed plastic tray, 📏 ruler and ✏️ pencil
+  - item: 🥛 2 matching clear plastic cups
+    detail: 8 cm wide
+  - item: 🍽️ Rimmed plastic tray
+    detail: at least 35 cm
+  - item: 🧷 2 pegs, 📏 ruler, ✂️ scissors, 🖊️ permanent marker, 🧽 cloth
 steps:
-  - 🧑 Set a cup in the tray. Hold the other rim 12 cm higher and 15 cm from the lower cup’s centre. Check it with the ruler before each trial.
-  - Fill the upper cup to 2 cm. Pour slowly without a string and measure the depth below in mm (the small marks).
-  - Pinch the string inside the upper rim. 🧑 Your adult pulls it taut just inside the lower cup.
-  - Pour the same way along the dry string, then the soaked and squeezed string. Record the depths. Always dry the lower cup first.
+  - Mark two dots on the string, 30 cm apart. Stick two bits of tape on the tray, 15 cm apart. Stand the lower cup on one.
+  - 🧑 With an adult, pour 2 cm of water into the upper cup. Slowly pour it out, lip above the other tape. Measure below in mm.
+  - Empty and dry the lower cup. Peg on the dry string. Add 2 cm of water, pull the string taut and pour slowly.
+  - Note the depth. Empty and dry the lower cup. Soak and squeeze the string. Try a third time.
 rows: [String, Guess (mm), Water (mm)]
-variants: [No string, Starts dry, Starts wet]
-reason: Water clings to the fibres and to water already on them, so it runs diagonally down the string instead of falling straight down. Raindrops cling to a window the same way. Did your guess match?
-help: Please help with the water. If water spills, stop and wipe it up.
+variants: [No string, Dry string, Wet string]
+reason: Water clings to the fibres and to the water on them, so it runs down the slanted string, not straight down. Drops cling to glass too. Find some after rain! Did you guess it?
+help: Please help with the water. Stop and wipe if it spills off the tray.
 challenges:
-  - Spot where water left the thread.
-  - How many mm did the wet thread lead by?
-  - Dry the cup. Guess mm and pour more slowly.
-how: 🛠️ Set up two cups
+  child: How many mm apart are the dry and wet string results?
+  teen: Move the free tape to 12 or 17 cm. Guess mm for the wet string. Test it.
+easier: A younger helper watches the string and calls “drip!” when water falls to the side.
+next: Water slid down. Now send it up through paper!
+how: 🛠️ Make a string path
 why: 💡 Watch water on the string
 test: 🧪 Guide water to the finish
 improve: 🚀 Improve the water path
 gap: Horizontal gap
 construction:
   - [
-      "Prepare two strings",
-      "🧑 Stand the cups side by side on the tray. Measure 2 cm of water into the left one. Compare your two 30 cm strings. Leave them aside for the first pour.",
+      "Mark dots on the string",
+      "🖊️ Mark a dot 3 cm from the end of the string. Stretch the string along the ruler. Mark the second dot 30 cm farther on. ✂️ Cut the string 3 cm past it.",
     ]
   - [
-      "Find the pouring point",
-      "🧑 With an adult, lift the left cup. Measure 15 cm horizontally from the pouring point to the centre of the right cup. The rims should be 12 cm apart vertically.",
+      "Prepare the tray and water",
+      "🟨 Stick two bits of tape on the tray. Their centres are 15 cm apart. Stand an empty cup on one. This is the lower cup. 🧑 With an adult, pour 2 cm of water into the other cup. This is the upper cup.",
     ]
   - [
-      "Pinch the string",
-      "After pouring without a string, dry the lower cup. Refill the upper cup to 2 cm. Pin the dry string just inside the pouring lip with a finger. Hand the loose end to the adult.",
+      "Pour without the string",
+      "Lift the lip of the upper cup above the free tape, about 13 cm above the lower rim. Make a guess. Slowly pour out all the water. Water on the floor? Stop and wipe it up.",
     ]
   - [
-      "Stretch the string",
-      "🧑 The adult holds the string inside the lower cup about 2 cm below its rim. Pull it taut. Before pouring, check that the string runs over the upper lip.",
+      "Peg the string",
+      "Empty the lower cup. Dry it and the tray. Put 2 cm of water in the upper cup again. 🧷 Peg one dot to each cup. The peg goes on the rim farther from the other cup. The string runs across the opening. Both ends hang inside.",
+    ]
+  - [
+      "Pull the string taut and pour",
+      "Hold the lower cup. Lift the lip of the upper cup above the free tape until the string is taut. Does the string lie on the lip where the water will run out? Pour out all the water in a thin trickle.",
+    ]
+  - [
+      "Measure the water",
+      "📏 Take off the pegs and string. Stand the ruler with zero down beside the lower cup. Look from the side, level with the water. Write down the mm. Is the cup empty? Write 0.",
+    ]
+  - [
+      "Soak the string and try again",
+      "Put fresh water in the upper cup. Dip in the whole string and squeeze it with your fingers. 🧽 Empty and dry the lower cup. Fill the upper cup back to 2 cm. Peg the string and pour as slowly as before.",
+    ]
+checks:
+  - [
+      "Water falls right at the lip",
+      "Pour more slowly, in a thin trickle. Move the string to where the water runs over.",
+    ]
+  - [
+      "The string sags and drips",
+      "Lift the upper cup higher until the string is straight. Keep its lip above the tape.",
     ]

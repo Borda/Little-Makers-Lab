@@ -8,6 +8,8 @@ holes: [5, 10, 15]
 hole_shift: 1
 hole_diameter: 0.2
 fill: 20
+# Distance along the wall from the middle of the tape to both ends of the water mark, on the left.
+mark: [3.5, 6.5]
 stand: 30
 inset: 1
 tape_length: 20

@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: canopy-window
 views:
   preview: { position: [1, -7, -25], target: [0, 0, 0], lens: 31, size: [1440, 900] }
   lab: { position: [0, -6, -25], target: [0, 0, 0], lens: 31, size: [1440, 840] }
 minutes: 25
-age: 8–12
+age: 7–12
+next: meadow-frame
 difficulty: medium
 verification: geometry
 layout: card

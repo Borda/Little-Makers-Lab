@@ -1,24 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="123" viewBox="0 0 500 123">
-  <!-- One scale for all three flat strips. Each arrow ends at a top view of the taped seam. -->
-  <g stroke="#153449" stroke-width="3" fill="#6CD8CF">
-    <rect x="23" y="5" width="24" height="72"/>
-    <rect x="181" y="5" width="40" height="72"/>
-    <rect x="345" y="5" width="56" height="72"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 150" stroke-linecap="round" stroke-linejoin="round">
+  <title>The width of each flat strip becomes the way round the column</title>
+  <rect x="28" y="6" width="30" height="90" rx="0" fill="#6CD8CF" stroke="#0B5A55" stroke-width="2.5"/>
+  <rect x="56" y="6" width="4" height="90" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M28 109L58 109M28 103L28 115M58 103L58 115" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="43" y="143" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">6 cm</text>
   </g>
-  <g stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="M56 42Q68 22 85 42M71 41L85 42L84 28"/>
-    <path d="M230 42Q242 22 259 42M245 41L259 42L258 28"/>
-    <path d="M407 42Q416 26 426 42M416 41L426 42L427 32"/>
+  <path d="M70 50L96 50M87.75 44.35L96 50L87.75 55.65" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M108.0 6.0V96.0A4.8 1.3 0 0 0 117.5 96.0V6.0Z" fill="#6CD8CF" stroke="#0B5A55" stroke-width="2.5"/>
+  <path d="M115.4 6.0H116.3V96.0Q116.6 96.8 115.4 97.0Z" fill="#45B8AC"/>
+  <ellipse cx="112.8" cy="6.0" rx="4.8" ry="1.3" fill="#1F857C" stroke="#0B5A55" stroke-width="2.5"/>
+  <path d="M110.1 7.3H115.4V97.2H110.1Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.75"/>
+  <rect x="168.549" y="6" width="50" height="90" rx="0" fill="#6CD8CF" stroke="#0B5A55" stroke-width="2.5"/>
+  <rect x="216.549" y="6" width="4" height="90" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M168.5 109L218.5 109M168.5 103L168.5 115M218.5 103L218.5 115" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="193.549" y="143" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">10 cm</text>
   </g>
-  <g fill="#FFFFFF" stroke="#153449" stroke-width="6">
-    <circle cx="109" cy="40" r="13"/>
-    <circle cx="291" cy="40" r="21.66"/>
-    <circle cx="464" cy="40" r="30.33"/>
+  <path d="M230.5 50L256.5 50M248.3 44.35L256.5 50L248.3 55.65" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M268.5 6.0V96.0A8.0 2.2 0 0 0 284.5 96.0V6.0Z" fill="#6CD8CF" stroke="#0B5A55" stroke-width="2.5"/>
+  <path d="M280.9 6.0H283.2V96.0Q282.9 97.3 280.9 97.7Z" fill="#45B8AC"/>
+  <ellipse cx="276.5" cy="6.0" rx="8.0" ry="2.2" fill="#1F857C" stroke="#0B5A55" stroke-width="2.5"/>
+  <path d="M272.8 8.2H280.3V98.0H272.8Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.75"/>
+  <rect x="325.465" y="6" width="70" height="90" rx="0" fill="#6CD8CF" stroke="#0B5A55" stroke-width="2.5"/>
+  <rect x="393.465" y="6" width="4" height="90" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M325.5 109L395.5 109M325.5 103L325.5 115M395.5 103L395.5 115" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="360.465" y="143" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">14 cm</text>
   </g>
-  <path d="M102 51Q109 55 116 51M284 60Q291 63 298 60M457 69Q464 71 471 69" fill="none" stroke="#FAC151" stroke-width="8"/>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="68" y="112">6 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="247" y="112">10 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="414" y="112">14 cm</text>
-  </g>
+  <path d="M407.5 50L433.5 50M425.2 44.35L433.5 50L425.2 55.65" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M445.5 6.0V96.0A11.1 3.1 0 0 0 467.7 96.0V6.0Z" fill="#6CD8CF" stroke="#0B5A55" stroke-width="2.5"/>
+  <path d="M462.7 6.0H466.5V96.0Q465.5 97.9 462.7 98.3Z" fill="#45B8AC"/>
+  <ellipse cx="456.6" cy="6.0" rx="11.1" ry="3.1" fill="#1F857C" stroke="#0B5A55" stroke-width="2.5"/>
+  <path d="M452.9 9.1H460.4V98.8H452.9Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.75"/>
 </svg>

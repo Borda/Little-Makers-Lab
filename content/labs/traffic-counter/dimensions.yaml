@@ -1,32 +1,37 @@
 # Centimetres. Plan view: x runs right along the lane, y runs up the card, z is the height above the table.
-base: [20, 13, 0.3]
-wheel_centre: [-4, 2]
+base: [22, 18, 0.3]
+wheel_centre: [-5, 4]
 wheel_diameter: 6
 root_diameter: 4.8
 teeth: 8
 wheel_thickness: 0.3
 brad_diameter: 0.25
 hole_diameter: 0.32
+# Rest gap between the pushing tongue and the tooth it will push.
 margin: 0.25
+# Path of the pushing tongue's tip between rest and push.
 stroke: 2.7
-hold_strip: [4, 0.8, 0.05]
+contact_radius: 2.45
+# Thin card. It lies flat as the lever and stands on its long edge as a tongue.
+card_depth: 0.05
+# Tongue: length, height, length of the folded foot, width of the foot.
+tongue: [4, 0.8, 1.5, 1]
+push_angle: 50
 hold_angle: 35
 hold_gap_deg: 1.5
-lever_tip: -1.25
-lever_end: 8.4
-lever_width: 1
-lever_y: 2
-pivot_x: 7.4
-lever_depth: 0.05
-toothpick_radius: 0.1
-toothpick_tip: -1.55
-toothpick_length: 3.5
-arm_x: 2.9
-arm_width: 1
-arm_bottom: -1.7
-wedge_length: 1.6
-wedge_depth: 1.8
-wedge_height: 1.5
+# Lever: a strip with a pad under the wedge. Lengths run from its left end.
+pivot: [6.5, 1]
+lever: [10, 2]
+lever_hole: 8
+pad_start: 3
+pad_depth: 1.5
+notch: 9.5
+# Wedge: length along the lane, depth into the lane, height.
+wedge: [2.4, 1.8, 1.5]
+friction: 0.5
+stop: [1.5, 1]
+band_diameter: 4
+slit_depth: 1
 ruler_width: 2.4
 car_width: 3
 car_height: 1.8

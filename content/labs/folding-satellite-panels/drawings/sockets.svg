@@ -1,8 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="14" y="12" width="372" height="196" rx="4" fill="#f3ecd9" stroke="#30455b" stroke-width="2"/>
-  <rect x="130" y="70" width="100" height="100" fill="#caa271" stroke="#6b4c32" stroke-width="2"/>
-  <path d="M30 98h100v44H30zM230 98h140v44H230z" fill="#c5d7e1" stroke="#456996" stroke-width="2"/>
-  <path d="M310 102v36m0-118v36" stroke="#6b4c32" stroke-width="13"/><path d="M304 102h12m-12 36h12m-12-118h12m-12 36h12" stroke="#e9b64d" stroke-width="6"/>
-  <text x="310" y="169" text-anchor="middle" fill="#203849" font-family="Noto Sans, sans-serif" font-size="23" font-weight="bold">A</text>
-  <text x="335" y="46" text-anchor="middle" fill="#203849" font-family="Noto Sans, sans-serif" font-size="23" font-weight="bold">B</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 116" stroke-linecap="round" stroke-linejoin="round">
+  <title>The band beside the box that the panel sweeps, with two sockets</title>
+  <rect x="40" y="3" width="300" height="110" rx="0" fill="#F3ECD9"/>
+  <path d="M40 3H340V113H40" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="220" y="59" width="90" height="30" rx="0" fill="#C9DCEF" stroke="#8FB4DC" stroke-width="1.6"/>
+  <rect x="160" y="44" width="60" height="60" rx="0" fill="#E2BB8A" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="154" y="59" width="6" height="30" rx="0" fill="#5B86BD" stroke="#1F4E86" stroke-width="1.6"/>
+  <rect x="157" y="59" width="9" height="30" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="220" y="59" width="6" height="30" rx="0" fill="#5B86BD" stroke="#1F4E86" stroke-width="1.6"/>
+  <rect x="214" y="59" width="9" height="30" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M220.0 104.0L320.0 104.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M220.0 104.0L220.0 95.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M230.0 104.0L230.0 98.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M240.0 104.0L240.0 98.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M250.0 104.0L250.0 98.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M260.0 104.0L260.0 98.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M270.0 104.0L270.0 95.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M280.0 104.0L280.0 98.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M290.0 104.0L290.0 98.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M300.0 104.0L300.0 98.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M310.0 104.0L310.0 98.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M320.0 104.0L320.0 95.0" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <rect x="270" y="59" width="10" height="30" rx="0" fill="#E0F0F5" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="269" y="85" width="12" height="7" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="269" y="56" width="12" height="7" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="270" y="19" width="10" height="30" rx="0" fill="#E0F0F5" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="269" y="45" width="12" height="7" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="269" y="16" width="12" height="7" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M231 74L261 74M251.9 67.79L261 74L251.9 80.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <text data-role="part" x="297" y="84" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+  <text data-role="part" x="297" y="44" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
 </svg>

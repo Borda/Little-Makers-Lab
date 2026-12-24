@@ -3,27 +3,30 @@ question: 🔮 Odhadni – Za kolik minut změkne čokoláda v pícce a vedle n�
 materials:
   - item: 📦 1 krabice od bot s víkem
     detail: 32 × 19 × 11 cm
-  - item: 🩶 Alobal, 📄 2 černé papíry a 🟨 páska
+  - item: 🩶 Alobal a 🎞️ potravinářská fólie
+    detail: po 40 cm
+  - item: 📄 2 černé papíry
     detail: A4
-  - item: 🎞️ Fólie a 🍫 3 kostičky
-    detail: z jedné tabulky
+  - item: 🍫 3 kostičky čokolády a 🟨 páska
 tools:
   - item: 🪑 Stůl venku na slunci
   - item: 🕒 Hodiny
     alternative: stopky
+  - item: ✏️ Tužka
 steps:
   - Ve stínu postav pícku. 🧑 Dospělý vybere slunné místo bez větru.
-  - Dej druhou 🍫 kostičku na 📄 papír. Zvol hranu. Vynes obě naráz na slunce, víkem od něj.
-  - ⏳ Každých 5 min až do 30 min sleduj šikmo shora mimo odlesk. Zapiš čas zakulacení. Za mraku či větru skonči.
-  - 🧑 Pícka ve stínu vychladne a dospělý odlepí fólii. Zopakuj s novou kostičkou bez fólie.
+  - Druhou 🍫 kostičku dej na 📄 papír. Obě vynes na slunce, pícku alobalem k němu. Zapiš čas.
+  - ⏳ Každých 5 min se podívej šikmo shora, nikdy do slunce ani odlesku. Zapiš, kdy se hrana zakulatí. Skonči po 30 min, za mraku či větru.
+  - 🧑 Dospělý dá pícku do stínu a z vychladlé odlepí fólii. Zopakuj s novou kostičkou bez fólie.
 rows: [Kostička, Můj tip (min), Změkla za (min)]
 variants: [Vedle pícky, V pícce, Bez fólie]
-reason: Alobal na víku odrazí na černý papír víc světla a ten ho pohltí, takže se ohřeje. Fólie a karton drží teplý vzduch uvnitř. Vyšel ti tip? Tak se hřeje zavřené auto.
+reason: Vyšel ti tip? Alobal odráží na černý papír víc světla. Papír světlo pohltí, takže se ohřeje a hřeje čokoládu. Teplý vzduch zůstane pod fólií jako v zavřeném autě na slunci.
 help: Místo vyberte vy. Nehleďte do slunce ani odlesku. Uvnitř pálí, sahejte zvenku. Jezte jen čistou čokoládu. Lahev řežte a hrany olepte vy. Žlábkem nemiřte na oči, obličej ani hořlaviny.
 challenges:
-  - Ukaž zakulacenou hranu.
-  - O kolik minut dřív se zakulatila?
-  - Tipni čas bez fólie. Srovnej záznamy.
+  child: O kolik minut se liší čas v pícce a vedle ní?
+  teen: Přidej do pícky žlábek. Tipni nový čas a ověř ho.
+easier: Mladší pomocník hlídá hodiny a každých 5 min zavolá.
+next: Čokoláda změkla na slunci. Co s ní udělá teplá voda?
 how: 🛠️ Postav pícku
 why: 💡 Pochop sluneční pícku
 test: 🧪 Porovnej kostičky
@@ -31,21 +34,36 @@ improve: 🚀 Vylepši pokus
 gap: Podívej se každých
 craft_link: Žlábek
 craft_title: Žlábek z lahve
-craft_hint: Popros dospělého, ať vystřihne proužek. Vyznač čáry na rovném boku lahve. Dospělý ji rozřízne a hrany přelepí. Půlku vylep alobalem. Ve stínu ji přilep do pícky. Nemiř žlábkem na oči, obličej ani nic hořlavého. Zapiš, kdy každá kostička změkne.
+craft_hint: Vezmi velkou rovnou lahev, fix, nůžky a 2 kostičky. Obkresli na ni proužek z obou stran. Dospělý ji rozřízne a hrany přelepí. Půlku vylep alobalem. Dospělý sundá z vychladlé pícky fólii. Ve stínu přilep žlábek a napni novou. Nemiř jím na oči, obličej ani hořlaviny.
 construction:
   - [
-      "Polep víko",
-      "Polož 🩶 alobal lesklou stranou dolů. Navrch polož víko rovnou stranou dolů. Přehni okraje alobalu přes okraj víka a 🟨 přilep je. Otoč víko. Je alobal hladký?",
+      "Polož víko na alobal",
+      "Utrhni 40 cm 🩶 alobalu. Polož ho lesklou stranou dolů. Doprostřed polož víko rovnou stranou dolů. Kouká alobal ven na všech stranách?",
+    ]
+  - [
+      "Přilep okraje",
+      "Zvedni okraj alobalu a přehni ho přes okraj víka dovnitř. 🟨 Přilep ho. Stejně přehni i ostatní strany. Otoč víko. Je lesklá strana hladká?",
     ]
   - [
       "Postav víko",
-      "Přilož víko alobalem dopředu na zadní stěnu krabice zvenku. Dolní 4 cm víka překrývají stěnu. 🟨 Přilep je dvěma dlouhými proužky. Stojí víko rovně nahoru?",
+      "Opři víko zvenku o zadní stěnu krabice, alobalem k ní. Dolní 4 cm víka jsou za stěnou. Na každém rohu ho 🟨 přilep k boční stěně dlouhým proužkem. Stojí víko rovně?",
     ]
   - [
-      "Vylož dno",
-      "Polož 📄 černý papír na dno. Přečnívající okraj přehni nahoru k přední stěně. 🍫 Kostičku polož doprostřed, blíž k víku. Leží papír rovně?",
+      "Vlož papír",
+      "Ohni nahoru 3 cm podél delší strany 📄 papíru. Polož papír na dno, ohnutým okrajem k přední stěně. Leží papír rovně?",
+    ]
+  - [
+      "Vyber hranu",
+      "Polož 🍫 kostičku doprostřed, o kousek blíž k víku. Vyber si hranu, kterou budeš sledovat. Je teď ostrá?",
     ]
   - [
       "Napni fólii",
-      "Utrhni 🎞️ fólii dlouhou 40 cm. Napni ji přes otvor a 🟨 přilep ji k přední a bočním stěnám. Zadní okraj přilep na alobal. Je fólie všude přilepená?",
+      "Utrhni 40 cm 🎞️ fólie a napni ji přes otvor. 🟨 Přilep ji k přední stěně a k oběma bočním. Zadní okraj přilep na alobal. Drží fólie všude?",
     ]
+  - [
+      "Připrav druhou kostičku",
+      "Přelož druhý 📄 papír napůl. Polož doprostřed druhou 🍫 kostičku. Na slunci ji dej vedle pícky, kam nepadá stín. Svítí slunce na obě?",
+    ]
+checks:
+  - [Kostička leží ve stínu víka, "Otoč pícku alobalem ke slunci. Světlo má dopadat na kostičku."]
+  - [Fólie se odlepila, "Nech pícku ve stínu vychladnout. Napni fólii a přilep ji novou páskou."]

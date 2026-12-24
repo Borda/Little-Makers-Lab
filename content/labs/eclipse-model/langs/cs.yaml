@@ -1,45 +1,61 @@
 title: Model zatmění
-question: 🔮 Odhadni – Kam se posune stín?
+question: 🔮 Odhadni – Na které čáře zastíní Měsíc tvého pozorovatele na Zemi?
 materials:
   - item: ⚽ 1 světlý matný míč
-    detail: asi 18 cm
+    detail: asi 18 cm
     alternative: glóbus
-  - item: 🟤 Modelína, 🥤 1 brčko a 📄 1 list A4
+  - item: 🟤 200 g modelíny, 🥤 1 brčko a 📄 1 list A4
 tools:
   - item: 🔦 1 širokoúhlá baterka na AA a 📚 knihy
-  - item: 📏 Pravítko, ✏️ tužka a ✂️ tupé nůžky
+  - item: 📏 Pravítko 30 cm, ✏️ tužka a ✂️ nůžky
 steps:
-  - Usaď míč do kroužku z modelíny. 🧑 Dospělý podloží baterku a osvítí střed.
-  - Nasaď Měsíc (kuličku 4 cm) na brčko v ploché modelíně. ✂️ Zkracuj brčko po kouscích, až jsou oba středy stejně vysoko.
-  - 📏 Na papír napříč kuželem vyznač B v ose, 6 cm od bližšího okraje Země. Od baterky vyznač A 5 cm vlevo od B a C 5 cm vpravo od B.
-  - Vyber místo pro pozorovatele na míči. Zapiš tři tipy. Posouvej Měsíc po značkách. Z místa nad baterkou zapiš, kde je stín. Zemí ani baterkou nehýbej.
-rows: [Měsíc, Můj tip, Kde je stín]
+  - Posaď Zemi (velký míč) do kroužku z modelíny. 🧑 Dospělý ji z 30 cm osvítí baterkou na knihách.
+  - Napíchni Měsíc (kuličku 4 cm) na brčko 9 cm v placce z modelíny. Srovnej ho do výšky sklíčka baterky.
+  - Přelož papír napůl oběma směry. Kratší ohyb je čára B. Narýsuj A a C 5 cm od ní. Přisuň papír ke kroužku.
+  - Přilep na osvětlenou Zemi modelínový hrášek, svého pozorovatele. Ke každé čáře napiš tip ano, nebo ne. Posouvej Měsíc po dlouhém ohybu. Zapiš, kdy je hrášek ve stínu.
+rows: [Měsíc, Můj tip, "Je ve stínu?"]
 variants: [A, B, C]
-reason: Měsíc zakryje část světla a jeho stín dopadne na malé místo na Zemi. Kdo v tom stínu stojí, vidí Slunce zakryté. Stín je malý, proto zatmění vidí jen část Země.
-help: Doma sviťte slabě, mimo oči. Do Slunce se nedívejte.
+reason: Měsíc zastaví část světla, a tak za ním vznikne stín. Kdo v něm stojí, vidí Slunce zakryté. Stín je menší než Země, proto zatmění nevidí všichni. Vyšel ti tip? Tak stíní i ruka před lampou. Skutečný Měsíc je mnohem dál.
+help: Sviťte doma, slabě a nikdy do očí. Když baterka oslňuje nebo klouže, vypněte ji. Do Slunce se nedívejte ani při zatmění.
 challenges:
-  - Ukaž, kde stojí tvůj pozorovatel. Našel ho stín?
-  - Na kolika zastávkách dopadl stín na míč?
-  - Tipni zásah 5 cm za C. Posuň tam Měsíc bez změny výšky či světla. Zapiš zásah.
+  child: Označ hráškem střed stínu u B a pak u C. Změř, jak daleko jsou od sebe. O kolik se posunul Měsíc?
+  teen: Postav Měsíc na B a posuň ho o 5 cm blíž k baterce. Jak se změní stín? Tipni a ověř.
+easier: Mladší dítě posouvá Měsíc a hlásí, kdy se hrášek schoval do stínu.
+next: Teď pošli Měsíc na cestu kolem celé Země!
 how: 🛠️ Sestav model
 why: 💡 Pochop zatmění
-test: 🧪 Vyzkoušej tři polohy
+test: 🧪 Vyzkoušej tři čáry
 improve: 🚀 Vylepši model
 gap: Od baterky k Zemi
 construction:
   - [
-      "Postav Zemi a Měsíc",
-      "Usaď velký míč do kroužku z modelíny. Z modelíny udělej placku a kuličku o průměru 4 cm. Do placky zapíchni brčko a nahoru nasaď kuličku.",
+      "Posaď Zemi",
+      "Z modelíny vyválej hada. Stoč ho do kroužku širokého 8 cm a konce spoj. Polož kroužek na stůl. Oběma rukama na něj posaď velký míč. Pusť ho. Míč stojí a nekutálí se.",
     ]
   - [
-      "Zamiř na Zemi",
-      "🧑 Dospělý položí baterku na knihy, sklíčkem 30 cm od nejbližšího okraje Země. Z boku ověř, že míří na střed. Sviťte slabě, mimo oči.",
+      "Namiř světlo",
+      "🧑 Dospělý naskládá knihy asi 8 cm vysoko a položí na ně baterku. Mezi sklíčko a míč se vejde celé pravítko 30 cm. Světlo míří na střed míče. Sviťte slabě, mimo oči. Pak baterku zhasněte.",
     ]
   - [
-      "Srovnej středy",
-      "Postav Měsíc mezi baterku a Zemi. Je moc vysoko? Sundej kuličku, zkrať brčko o kousek a nasaď ji zpět. Z boku porovnej výšku obou středů.",
+      "Vyrob Měsíc",
+      "Ustřihni 9 cm brčka. Z modelíny udělej placku širokou 6 cm a vysokou 1 cm. Zapíchni do ní brčko až ke stolu. Vyválej kuličku širokou 4 cm. Shora ji napíchni asi 1 cm hluboko.",
     ]
   - [
-      "Vyznač dráhu",
-      "Polož papír napříč paprskem. Na jeho ose vyznač B 6 cm od bližšího okraje Země. Při pohledu od baterky dej A 5 cm vlevo a C 5 cm vpravo od B. Brčko postav nad A.",
+      "Srovnej výšku",
+      "Postav Měsíc těsně před zhasnutou baterku. Podívej se z boku. Je kulička výš než střed sklíčka? Zatlač ji níž. Je níž? Povytáhni ji.",
     ]
+  - [
+      "Narýsuj tři čáry",
+      "Přelož papír kratší stranou na kratší a rozlož ho. Pak ho přelož delší stranou na delší a rozlož ho. Kratší ohyb obtáhni a označ B. Na každé jeho straně narýsuj čáru 5 cm daleko. Označ je A a C.",
+    ]
+  - [
+      "Přisuň papír",
+      "Otoč papír dlouhou stranou k míči. Zasuň ho pod míč, až se dotkne kroužku. Čára B míří od středu baterky ke středu míče. Zemí, papírem ani baterkou už nehýbej.",
+    ]
+  - [
+      "Přilep pozorovatele",
+      "Udělej z modelíny hrášek. Přilep ho na stranu míče u baterky, doprostřed výšky. Vyber, jestli bude u čáry A, B, C, nebo mezi nimi. Rozsviť. Postav Měsíc tam, kde se čára A kříží s dlouhým ohybem. Dívej se na míč, ne do baterky.",
+    ]
+checks:
+  - ["Stín je moc vysoko", "Zatlač kuličku níž na brčko. Znovu ji srovnej se sklíčkem zhasnuté baterky."]
+  - ["Měsíc se naklání", "Narovnej brčko. Zmáčkni kolem něj modelínu a placku přitiskni ke stolu."]

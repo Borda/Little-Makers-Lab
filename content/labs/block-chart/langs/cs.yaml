@@ -1,26 +1,30 @@
 title: Graf z kostek
-question: 🔮 Odhadni – Které ovoce vyhraje?
+question: 🔮 Odhadni – Devět hlasů pro svačinu. Které ovoce vyhraje?
 materials:
   - item: 📄 12 papírových lístků
-    alternative: útržky z použitého papíru
+    detail: asi 5 × 4 cm
+  - item: 🧸 Plyšáci
+    detail: když je vás méně
 tools:
   - item: 🧱 9 stejných lehkých kostek
     detail: hrana asi 3 cm
-    alternative: pěnové kostky
-  - item: ✏️ Tužka
+  - item: 🌈 3 pastelky
+    detail: červená, žlutá, modrá
 steps:
-  - Na tři lístky napiš 1, 2 a 3. Nakresli k nim jablko, hrušku a hrozny. Dej je vedle sebe na rovný stůl.
-  - 🧑 Každý z devíti lidí dá na lístek jedno číslo. Je vás méně? Vymysli devět hlasů.
-  - Vyber ovoce, kterému fandíš. Čti lístky po jednom. Za každý hlas přidej kostku za jeho číslo, od stolu nahoru.
-  - ✅ Po 3, 6 a 9 hlasech zapiš všechna vedoucí čísla a jejich počet kostek. Vyšel ti tip?
-rows: [Hlasů celkem, Vede číslo, Má hlasů]
+  - Na tři lístky nakresli červené jablko, žlutý citron a modrou švestku. Polož je na stůl vedle sebe.
+  - Každý z devíti lidí nakreslí na lístek tečku v barvě svého ovoce. Je vás méně? Hlasuj za plyšáky.
+  - Zamíchej lístky tečkou dolů a tipni vítěze. Otáčej je po jednom. Za ovoce té barvy stav kostky na sebe.
+  - ✅ Po 3, 6 a 9 lístcích nakresli do tabulky, kdo vede (při shodě všechny), a čárku za každou jeho kostku. Vyšel ti tip?
+rows: [Otočených lístků, Kdo vede, Má kostek]
 variants: ["3", "6", "9"]
-reason: Každý hlas je jedna kostka, a tak víc hlasů dá vyšší věž. Věže porovnáš pohledem od stolu, stejně jako sloupce v grafu na zdi třídy. Místo bez kostek znamená nulu hlasů.
-help: Pomozte s lístky. Když se věž viklá, porovnejte délky řad od stejné čáry.
+reason: Každý hlas je jedna kostka, a tak víc hlasů dá vyšší věž. Po 3 hlasech jsou věže nízké, takže pár dalších kostek může změnit, kdo vede. Vedl tvůj tip pořád? Stejně čteš i sloupce v grafu ve třídě.
+help: Pomozte sehnat hlasy. Když se věž viklá, skládejte kostky do řad od stejné čáry.
 challenges:
-  - Po třetím hlasu ohlas, které ovoce vede.
-  - O kolik kostek se liší nejvyšší a nejnižší věž?
-  - Rozeber věže a zamíchej stejné hlasy. Tipni vedení po 3 a 6 a ověř ho.
+  young: Po každém lístku ukaž, kdo vede. Kdy se to změní?
+  child: O kolik kostek se liší nejvyšší a nejnižší věž po 3, 6 a 9?
+  teen: Zamíchej stejné lístky a stav znovu. Který řádek tabulky vyjde stejně? Tipni a ověř.
+easier: Hlasuj jen za tři plyšáky. Které ovoce má nejvíc kostek?
+next: Kdo vyhraje venku? Sčítej ptáky na zahradě.
 how: 🛠️ Postav graf
 why: 💡 Přečti graf
 test: 🧪 Sleduj, kdo vede

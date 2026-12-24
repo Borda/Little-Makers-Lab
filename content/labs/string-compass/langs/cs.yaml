@@ -1,10 +1,11 @@
 title: Kružítko z provázku
-question: 🔮 Odhadni – Co udělá poloviční délka provázku s průměrem?
+question: 🔮 Odhadni – Jak se změní kruh, když provázek zkrátíš na polovinu?
 materials:
   - item: 📄 1 list papíru A4
   - item: 🧶 Tenký nepružný provázek
-    detail: asi 10 cm
-  - item: 🟨 Kousek pásky
+    detail: 10 cm
+  - item: 🟨 Papírová lepicí páska
+    detail: 3 kousky po 3 cm
 tools:
   - item: ✏️ 2 tužky
     detail: jedna s gumou na konci
@@ -12,37 +13,43 @@ tools:
     detail: aspoň 20 cm
   - item: 🖊️ Fix na značky
 steps:
-  - Označ střed listu. Na provázku vyznač od konce 4, 6 a 8 cm. Zapiš tipy.
-  - 🧑 Dospělý drží konec gumou na středu. Značku 4 cm přilep nad druhý hrot.
-  - Drž tužku kolmo, napni provázek a opiš kružnici. Přelep na 6 a 8 cm. Střed neměň.
-  - Vyber dráhu pro svou planetu. 📏 Změř a zapiš průměry přes střed. Porovnej 4 a 8 cm. ✅ Vyšel tip?
+  - Od konce provázku vyznač 4, 6 a 8 cm. Doprostřed listu udělej tečku. Zapiš odhady.
+  - Značku 4 cm přilep těsně nad hrot tužky. 🧑 Dospělý přitlačí konec provázku gumou druhé tužky na tečku.
+  - Napni provázek, drž tužku kolmo a objeď kruh. Pásku pak přelep na 6 a 8 cm. Tečka zůstává.
+  - 📏 Změř každý kruh přes tečku. Zaokrouhli na celé centimetry. ✅ Porovnej 4 a 8 cm.
 rows: [Provázek (cm), Odhad (cm), Průměr (cm)]
 variants: ["4", "6", "8"]
-reason: Provázek drží hrot stejně daleko od středu, proto vznikne kruh. Průměr měří dva poloměry.
-help: U stolu držte gumu na tečce. Když se střed posune, zastavte a pokus zopakujte. Provázek uložte mimo dosah batolat.
+reason: Provázek drží hrot stejně daleko od tečky, proto vznikne kruh. Do průměru se provázek vejde dvakrát, proto jeho polovina dá půlku průměru. Vyšel ti tip? Tak krouží i hodinová ručička.
+help: Ustřihněte provázek. U stolu držte gumu na tečce a otáčejte ji s provázkem. Když se střed posune, zastavte a pokus zopakujte. Provázek uložte mimo dosah batolat.
 challenges:
-  - Oběhni prstem dráhu a ukaž její střed.
-  - Změř stejný průměr i v jiném směru. Vyšel stejně?
-  - Použij stejných 4 cm u nového středu. Tipni a přeměř oba průměry.
+  child: Změř jeden kruh přes tečku ve dvou směrech. O kolik se průměry liší?
+  teen: Vyznač i 5 cm. Tipni průměr a nakresli kruh. O kolik se tip liší?
+easier: Mladší pomocník objede hotový kruh prstem a nakreslí na něj planetu.
+next: Provázek má jednu délku. Kam dosáhne ruka s loktem?
 how: 🛠️ Sestav kružítko
-why: 💡 Pochop poloměr a průměr
+why: 💡 Pochop průměr
 test: 🧪 Změř tři průměry
 improve: 🚀 Zkus víc
 gap: Značky
 construction:
   - [
-      "Označ provázek",
-      "Polož asi 10 cm provázku podél pravítka. Jeden konec srovnej s nulou. Fixem udělej na provázku značky u 4, 6 a 8 cm. Pamatuj si, kde byla nula.",
-    ]
-  - [
-      "Přitlač konec gumou",
-      "Uprostřed listu udělej tečku. Polož na ni konec provázku od nuly. 🧑 Popros dospělého, ať ho na tečce přidrží gumou na konci první tužky.",
-    ]
-  - [
       "Přilep první značku",
-      "Přilož značku 4 cm těsně nad hrot druhé tužky. Páskou ji přichyť k tužce. Hrot nech volný, aby mohl kreslit. Delší konec provázku nech volně stranou.",
+      "Polož tužku na stůl. Značku 4 cm přilož těsně nad její hrot. Pásku přitlač a konce ohni kolem tužky. Hrot nech volný, aby kreslil. Zkus zatáhnout, provázek má držet.",
     ]
   - [
-      "Napni provázek",
-      "Postav druhou tužku hrotem na papír. Táhni ji od gumy, až se provázek narovná. Zkontroluj, že obě tužky stojí kolmo a guma zůstala na tečce.",
+      "Přitlač konec na tečku",
+      "Uprostřed listu udělej tečku. Polož na ni konec, který je blíž ke značce 4 cm. 🧑 Popros dospělého, ať na něj shora přitlačí gumu druhé tužky. Při kreslení ji nechá otáčet s provázkem.",
+    ]
+  - [
+      "Objeď celý kruh",
+      "Postav svou tužku na papír a odtáhni ji, až se provázek narovná. Jeď kolem gumy, dokud se čára nespojí. Pak pásku přelep na značku 6 cm a nakonec na 8 cm.",
+    ]
+checks:
+  - [
+      "Čára se nespojila",
+      "Střed se posunul nebo se guma neotáčela s provázkem. Udělej tečku na druhé straně listu. Dospělý na ni znovu přitlačí konec provázku. Nakresli kruh znovu.",
+    ]
+  - [
+      "Provázek je prohnutý",
+      "Čára pak uhýbá dovnitř. Odtáhni hrot od gumy, až se provázek narovná. Nakresli kruh znovu.",
     ]

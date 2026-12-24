@@ -1,47 +1,62 @@
 title: Paper flexagon
-question: 🔮 Predict – How will the hexagon change if you pinch it in different places?
+question: 🔮 Predict – A sheet of paper has two sides. How many faces can you find on a folded hexagon?
 materials:
-  - item: 📄 1 template on thin paper
+  - item: 📄 1 template on A4 office paper
   - item: 🟩 Glue stick
 tools:
   - item: ✂️ Round-tipped scissors
   - item: ✏️ Pencil
   - item: 📏 Ruler
 steps:
-  - 🧑 At the table, cut out the strip. Copy the numbers onto the back. Crease the dashed lines first.
-  - Fold and glue as shown. Put 1 at the upper left and check the number behind it. Choose a face to hide.
-  - Which pinch opens the centre? Try A. Release if the paper resists.
-  - ✅ Undo the flex. Line up 1 and its back as before. Try B. Note when the centre opens. Mark the new faces.
-rows: [Pinch, Guess, Centre movement]
-variants: [A, B, Next flex]
-reason: When the centre opens, the inner faces of the layers come into view. Unfold a map to see hidden panels in the same way.
-help: Help cut and make the first fold. Stop pressing if the paper resists. Glue only the marked faces.
+  - Cut out the strip. Fold and glue it as shown on the next page. Let it dry for ⏳ 5 minutes.
+  - Choose two patterns. Draw rings, say, on every triangle on top and waves on every one underneath.
+  - Guess what corner A, between 7 and 8, will do. Pinch it and push the opposite corner to the centre. Try to open the centre from above. Let go if it resists.
+  - ✅ Flatten the paper. Try corner B, between 8 and a triangle with no number, in the same way. Note which pattern is on top. Which one is underneath?
+rows: [Corner, My guess, What is on top]
+variants: [A, B, Next opening]
+reason: The folds hid a third face between the layers. At corner B the top layer lifts, so this face turns up. At corner A a fold holds the top layer, so the centre stays closed. Was your guess right? A map also hides its panels in folds.
+help: Show the child how the thumb and first finger pinch a ridge. Do not push if the paper resists.
 challenges:
-  - Hide a face and find it again.
-  - Repeat. How many faces can you find?
-  - Guess faces after two openings. Start on the same face and change the first pinch.
+  teen: Keep opening, always at the next corner. Guess how many openings bring the first pattern back on top.
+easier: A younger child draws the patterns and guesses which one each opening will show.
+next: Folds hid a whole face. Can you climb through a postcard now?
 how: 🛠️ Fold the strip
 why: 💡 Find the hidden layers
-test: 🧪 Try the pinch
-improve: 🚀 Return to the start
+test: 🧪 Try two corners
+improve: 🚀 Keep opening
 gap: Triangle edge
 craft_title: Flexagon strip
 craft_link: Template
-craft_hint: Print the template at 100%. Measure the square. Cut out one strip along the solid line. Fold along the dashed lines.
+craft_hint: Cut out the strip along the solid line. The dashed lines are creases. You will fold the strip over at the three thick red ones.
 construction:
   - [
-      "Prepare the strip",
-      "🧑 Cut the strip from the template. Copy each number onto the same triangle on the back. Fold and flatten every dashed line.",
+      "Cut out the strip and crease the lines",
+      "Cut out the strip from the template. Fold 1 onto 2, run your finger along the crease and fold it back the other way. Crease all nine lines like this. Flatten the strip with the numbers up. Without a printer, draw it from the picture and write the numbers on one side only.",
     ]
   - [
-      "Fold four and seven",
-      "Keep 1 at the left and match the triangle points to the picture. Fold the tail until 4 sits on 3. Fold the rest until 7 sits on 6.",
+      "Fold the strip after three",
+      "Lay the strip with 1 on the left and its flat edge at the bottom. Take the end with 10. Fold it along the red line until 4 lies on 3. You can still see 1 and 2.",
     ]
   - [
-      "Tuck and glue the end",
-      "Lift 1. Slide 9 under 1. Fold 10 round the outside edge. Glue only the touching faces of 10 and 1. All other folds move freely.",
+      "Fold the strip after six",
+      "Count three white triangles from the fold. After the third one, fold the rest of the strip up. Now you see 7, 8, 9 and 10 again. Nine has covered one.",
     ]
   - [
-      "Raise a ridge",
-      "Turn 1 to the upper left. Start at the side mark. Pinch two faces there into a ridge above the table. Bring the second corner in. Tuck the third in underneath. If the centre opens, spread it out. Release if it resists. Before B, reverse the moves back to flat.",
+      "Fold one over nine",
+      "Lift 9 and 10 and fold 1 out from under them onto 2. Lay 9 back on the table. Then fold 1 over it. Ten sticks out of the hexagon.",
     ]
+  - [
+      "Glue ten down",
+      "Spread glue on 1 only. Fold 10 onto it and press it down. You have a whole hexagon and can see 2, 7 and 8. Glue nothing else.",
+    ]
+  - [
+      "Pinch a ridge",
+      "Put your thumb on one triangle at the corner and your first finger on the other. Squeeze until a ridge rises between them. Push the opposite corner to the centre with a finger. You get a star with three arms.",
+    ]
+  - [
+      "Open the centre",
+      "Look into the centre of the star from above. Gently pull the upper tips apart. If the centre opens, spread the paper flat. If it holds, let go and flatten it.",
+    ]
+checks:
+  - [Nine lies on top, "Lift 9 and 10. Pull out 1 and fold it over 9. Only then use the glue."]
+  - [The centre stayed closed, "Let go and flatten the hexagon. Pinch the next corner."]

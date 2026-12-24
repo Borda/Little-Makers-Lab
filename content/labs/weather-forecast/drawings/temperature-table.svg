@@ -1,29 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="538" height="295" viewBox="0 0 538 295">
-    <rect x="14" y="6" width="510" height="282" rx="14" fill="#faf5e8" stroke="#637584" stroke-width="2.5"/>
-    <text x="153" y="45" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="37" fill="#28364a">5. 6.</text>
-    <text x="290" y="45" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="37" fill="#28364a">6. 6.</text>
-    <text x="427" y="45" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="37" fill="#28364a">7. 6.</text>
-    <text x="51" y="45" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36" fill="#28364a">°C</text>
-    <rect x="23" y="55" width="492" height="50" rx="8" fill="#d9ece7"/>
-    <text x="51" y="92" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39" fill="#28364a">A</text>
-    <text x="153" y="93" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">29</text>
-    <text x="290" y="93" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">28</text>
-    <text x="427" y="93" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">25</text>
-    <rect x="23" y="111" width="492" height="50" rx="8" fill="#e7e4f6"/>
-    <text x="51" y="148" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39" fill="#28364a">B</text>
-    <text x="153" y="149" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">31</text>
-    <text x="290" y="149" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">27</text>
-    <text x="427" y="149" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">22</text>
-    <rect x="23" y="167" width="492" height="50" rx="8" fill="#f7e8d6"/>
-    <text x="51" y="204" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39" fill="#28364a">C</text>
-    <text x="153" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">27</text>
-    <text x="290" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">26</text>
-    <text x="427" y="205" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">28</text>
-    <rect x="23" y="223" width="492" height="50" rx="8" fill="#dce9f5"/>
-    <path d="M47 253v-17a4 4 0 0 1 8 0v17a9 9 0 1 1-8 0Z" fill="#fffdf3" stroke="#28364a" stroke-width="3.2"/>
-    <path d="M51 259v-18" fill="none" stroke="#b84237" stroke-width="3.6" stroke-linecap="round"/>
-    <circle cx="51" cy="259" r="4.3" fill="#b84237"/>
-    <text x="153" y="261" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">30</text>
-    <text x="290" y="261" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">26</text>
-    <text x="427" y="261" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42" fill="#28364a">25</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538 262" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three practice forecasts above the measured temperatures</title>
+  <rect x="14" y="6" width="510" height="250" rx="14" fill="#FAF5E8" stroke="#4A6273" stroke-width="2.5"/>
+  <text x="51" y="45" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39">°C</text>
+  <rect x="129" y="10" width="48" height="42" rx="5" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <rect x="129" y="10" width="48" height="9" rx="3" fill="#E2604C" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="153" y="49" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39">5</text>
+  <rect x="266" y="10" width="48" height="42" rx="5" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <rect x="266" y="10" width="48" height="9" rx="3" fill="#E2604C" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="290" y="49" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39">6</text>
+  <rect x="403" y="10" width="48" height="42" rx="5" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <rect x="403" y="10" width="48" height="9" rx="3" fill="#E2604C" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="427" y="49" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39">7</text>
+  <rect x="23" y="54" width="492" height="45" rx="8" fill="#D9ECE7" stroke="#D9ECE7" stroke-width="0"/>
+  <text data-role="part" x="51" y="90" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39">A</text>
+  <text data-role="reading" x="153" y="90" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">29</text>
+  <text data-role="reading" x="290" y="90" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">28</text>
+  <text data-role="reading" x="427" y="90" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">25</text>
+  <rect x="23" y="104" width="492" height="45" rx="8" fill="#E7E4F6" stroke="#E7E4F6" stroke-width="0"/>
+  <text data-role="part" x="51" y="140" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39">B</text>
+  <text data-role="reading" x="153" y="140" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">31</text>
+  <text data-role="reading" x="290" y="140" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">27</text>
+  <text data-role="reading" x="427" y="140" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">22</text>
+  <rect x="23" y="154" width="492" height="45" rx="8" fill="#F7E8D6" stroke="#F7E8D6" stroke-width="0"/>
+  <text data-role="part" x="51" y="190" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="39">C</text>
+  <text data-role="reading" x="153" y="190" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">27</text>
+  <text data-role="reading" x="290" y="190" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">26</text>
+  <text data-role="reading" x="427" y="190" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">28</text>
+  <rect x="23" y="204" width="492" height="45" rx="8" fill="#DCE9F5" stroke="#DCE9F5" stroke-width="0"/>
+  <g data-symbol="supplies/thermometer" transform="translate(51 226.5) scale(0.72 0.72)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M21 14A11 11 0 0 1 43 14V35.4A14.5 14.5 0 1 1 21 35.4Z" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M42.1 35.8A13.6 13.6 0 0 1 23.2 55.3Q38 55 39.4 36.6Q39.6 20 42.1 14Z" fill="#D3E0E7"/>
+<path d="M28.5 18A3.5 3.5 0 0 1 35.5 18V37.8A8.6 8.6 0 1 1 28.5 37.8Z" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M26.5 46Q26.6 42.8 29.2 41.5" fill="none" stroke="#FF9C8C" stroke-width="2.2"/>
+<path d="M38.5 15H42.5M38.5 21H42.5M38.5 27H42.5M38.5 33H42.5" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end supplies/thermometer -->
+  </g>
+  <text data-role="reading" x="153" y="240" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">30</text>
+  <text data-role="reading" x="290" y="240" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">26</text>
+  <text data-role="reading" x="427" y="240" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">25</text>
 </svg>

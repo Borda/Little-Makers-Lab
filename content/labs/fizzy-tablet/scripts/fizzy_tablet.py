@@ -16,6 +16,7 @@ from math import cos, isclose, pi, sin, sqrt, tau
 import bmesh
 import bpy
 from geometry import check_length, flat_disc, mesh_bounds, mesh_object
+from liquids import clear_wall, liquid
 from studio import box, dimensions, light, material
 
 SIDES = 96
@@ -46,13 +47,16 @@ def _revolve(name, rings, location, finish, *, bottom=True, top=True):
 
 
 def _tape_strip(d, x, top, tape):
-    """Stick a vertical strip of tape on the front of the wall, following the slope and the curve of the cup."""
+    """Stick a short strip of tape on the front of the wall above the water, following the slope and the curve of the
+    cup."""
     half, z0, z1 = d["tape_width"] / 2, d["tape_from"], d["tape_to"]
     points = []
+    n = 12
     for z in (z0, z1):
         outer = _radius(d, z) + d["wall"] + 0.03
-        points += [(x + u, -sqrt(outer**2 - u**2), top + z) for u in (-half, 0, half)]
-    faces = [(0, 1, 4, 3), (1, 2, 5, 4)]
+        across = [half * (2 * i / n - 1) for i in range(n + 1)]
+        points += [(x + u, -sqrt(outer**2 - u**2), top + z) for u in across]
+    faces = [(i, i + 1, i + n + 2, i + n + 1) for i in range(n)]
     return mesh_object("Yellow tape", points, faces, tape)
 
 
@@ -171,10 +175,8 @@ def assemble() -> None:
     top, (inner_x, inner_y) = _tray(d)
     plastic = material("Clear plastic", (0.66, 0.88, 0.95), (1, 1, 1), 0, 0.11)
     water = material("Water", (0.39, 0.81, 0.95), (1, 1, 1), 0, 0.05)
-    for finish, index in ((plastic, 1.47), (water, 1.33)):
-        shader = finish.node_tree.nodes.get("Principled BSDF")
-        shader.inputs["Transmission Weight"].default_value = 1
-        shader.inputs["IOR"].default_value = index
+    clear_wall(plastic)
+    liquid(water, (0.4, 0.78, 0.97))
     tablet = material("Orange tablet", (0.96, 0.62, 0.2), (30, 30, 30), 0.03, 0.7)
     tape = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
 
@@ -190,6 +192,8 @@ def assemble() -> None:
             z0, z1 = d["tape_from"], d["tape_to"]
             if z0 < d["base"] + 0.5 or z1 > d["cup_height"] - 0.5:
                 raise ValueError("Keep the tape on the wall between the floor and the rim")
+            if z0 <= d["water_level"]:
+                raise ValueError("Keep the tape above the water so that it never hides the tablet")
             _tape_strip(d, x, top, tape)
     if not isclose(volumes[0], volumes[1], rel_tol=1e-9):
         raise ValueError("Both cups must hold the same volume of water")

@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: bird-nest
 views:
   preview: { position: [-4, -26, 34], target: [0, 0, 1], scale: 34, size: [1440, 880] }
-  lab: { position: [1, -28, 38], target: [0, 0, 1], scale: 34, size: [1440, 760] }
-minutes: 40
-age: 8–12
+  lab: { position: [1, -28, 38], target: [0, 0, 1], scale: 34, size: [1440, 540] }
+minutes: 60
+age: 7–12
+next: animal-camouflage
 difficulty: medium
 verification: geometry
 layout: card

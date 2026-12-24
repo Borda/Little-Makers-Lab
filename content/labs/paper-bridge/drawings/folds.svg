@@ -1,17 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="100" viewBox="0 0 500 100">
-  <!-- End views at 6 units per centimetre. Dashed extensions mark the flat edges. -->
-  <g fill="none" stroke-linejoin="round">
-    <path d="M187 44H199M301 44H313M359 44H383M461 44H485" stroke="#153449" stroke-width="3" stroke-dasharray="5 3"/>
-    <path d="M15 44H141M199 32V44H301V32M383 20V44H461V20" stroke="#153449" stroke-width="9"/>
-    <path d="M15 44H141M199 32V44H301V32M383 20V44H461V20" stroke="#FAC151" stroke-width="5"/>
-    <g stroke="#066E69" stroke-width="4" stroke-linecap="round">
-      <path d="M174 40Q174 22 192 22M185 15L192 22L185 29M326 40Q326 22 308 22M315 15L308 22L315 29"/>
-      <path d="M350 39Q350 11 376 11M369 4L376 11L369 18M494 39Q494 11 468 11M475 4L468 11L475 18"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 106" stroke-linecap="round" stroke-linejoin="round">
+  <title>A flat sheet and sheets with upright edges of 2 cm and 4 cm</title>
+  <path d="M8.7 71.0L147.3 71.0L166.9 31.8L28.3 31.8Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M171.9 71.0L284.1 71.0L303.7 31.8L191.5 31.8Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M284.1 71.0L303.7 31.8L303.7 18.6L284.1 57.8Z" fill="#FFE19A" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M171.9 71.0L191.5 31.8L191.5 18.6L171.9 57.8Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="2.2"/>
+  <g data-role="dimension">
+    <path d="M310.1 71L310.1 57.8M305.1 71L315.1 71M305.1 57.8L315.1 57.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="310.1" y="102" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">2 cm</text>
   </g>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="78" y="88">0 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="250" y="88">2 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="422" y="88">4 cm</text>
+  <path d="M339.1 71.0L424.9 71.0L444.5 31.8L358.7 31.8Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M424.9 71.0L444.5 31.8L444.5 5.4L424.9 44.6Z" fill="#FFE19A" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M339.1 71.0L358.7 31.8L358.7 5.4L339.1 44.6Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="2.2"/>
+  <g data-role="dimension">
+    <path d="M450.9 71L450.9 44.6M445.9 71L455.9 71M445.9 44.6L455.9 44.6" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="450.9" y="102" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">4 cm</text>
   </g>
 </svg>

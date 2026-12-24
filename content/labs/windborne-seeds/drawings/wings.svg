@@ -1,22 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="130" viewBox="0 0 500 130">
-  <g fill="#CAEA49" stroke="#153449" stroke-width="3" stroke-linejoin="round">
-    <rect x="4" y="5" width="80" height="120"/>
-    <rect x="188" y="65" width="80" height="60"/>
-    <rect x="362" y="95" width="80" height="30"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 132" stroke-linecap="round" stroke-linejoin="round">
+  <title>The same paper folded twice</title>
+  <rect x="4" y="30" width="64" height="96" rx="0" fill="#CAEA49" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M28 119q4 -14 22 -11q-3 14 -22 11Z" fill="#9A6236" stroke="#8F4A26" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M80 30L80 126M86 30L74 30M86 126L74 126" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="88" y="88" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">12 cm</text>
   </g>
-  <path d="M4 65h8m6 0h8m6 0h8m6 0h8m6 0h8m6 0h8M188 95h8m6 0h8m6 0h8m6 0h8m6 0h8m6 0h8" stroke="#153449" stroke-width="3"/>
-  <g fill="#533D30">
-    <ellipse cx="44" cy="110" rx="15" ry="9"/>
-    <ellipse cx="228" cy="110" rx="15" ry="9"/>
-    <ellipse cx="402" cy="110" rx="15" ry="9"/>
+  <rect x="182" y="78" width="64" height="48" rx="0" fill="#CAEA49" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M206 119q4 -14 22 -11q-3 14 -22 11Z" fill="#9A6236" stroke="#8F4A26" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M258 78L258 126M264 78L252 78M264 126L252 126" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="266" y="112" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
   </g>
-  <g fill="none" stroke="#066E69" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M92 6C144 6 144 123 92 123L103 111M92 123L107 126"/>
-    <path d="M276 66C312 66 312 123 276 123L286 112M276 123L290 126"/>
-    <path d="M142 78H173L161 68M173 78L161 88M320 99H349L337 89M349 99L337 109"/>
-  </g>
-  <g fill="#1C62A4">
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="226" y="47">6 cm</text>
-    <text text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" x="403" y="77">3 cm</text>
+  <rect x="342" y="102" width="64" height="24" rx="0" fill="#CAEA49" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M366 119q4 -14 22 -11q-3 14 -22 11Z" fill="#9A6236" stroke="#8F4A26" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M418 102L418 126M424 102L412 102M424 126L412 126" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="426" y="124" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
   </g>
 </svg>

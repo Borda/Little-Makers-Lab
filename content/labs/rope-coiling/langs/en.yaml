@@ -1,44 +1,49 @@
 title: Figure-eight cord coil
-question: 🔮 Predict – Which shape will snag more often as you pull?
+question: 🔮 Predict – How many times will the straight cord flip after a circle and an eight?
 materials:
-  - item: 🧶 Thick soft cord
-    detail: 120 cm
+  - item: 🧶 Flat cord
+    detail: 150 cm
+    alternative: shoelace, ribbon
+  - item: 🟨 Sticky tape
 tools:
-  - item: 🥛 2 paper cups
-    detail: about 8 cm across
-  - item: 📏 Ruler
+  - item: 🥫 2 equal full tins
+    detail: about 7 cm wide
+  - item: 📏 30 cm ruler, ✂️ scissors and ✏️ pencil
 steps:
-  - 🧑 Wind around one cup on the table. Lay the loops on top of each other and keep the end on top. Pick the coil you would take on a trip.
-  - Lift away the cup. Pull the top end slowly along the table. Count each time you have to free a snag by hand.
-  - Straighten the cord. Set the cups 4 cm apart. Wind around them in a figure eight. Lift them away and pull the same way.
-  - ✅ Record both counts. Try the pair 3 times, starting with the figure eight in round two.
-rows: [Round, Circle, Figure eight]
-variants: ["1", "2", "3"]
-reason: The loops go the same way in a circle. In a figure eight they turn in alternating directions.
-help: Stay with the child. Keep the cord on the table and away from necks and young children. Ease snags by hand.
+  - Write both guesses in the table. Tape the start of the cord flat to a smooth floor. Wind it 4× round a tin, always the same way.
+  - Lift the tin straight up. Leave the coil lying there.
+  - Slowly pull the free end away from the tape. Do not turn it in your fingers. Tape down the end of the straight cord. Count the flips and write round 1.
+  - Peel off the cord and lay it flat. Wind 2 figure eights round two tins. ✅ Lift them, pull the cord straight, count and write. Repeat both.
+rows: [Flips, Circle, Figure eight]
+variants: ["My guess", "Round 1", "Round 2"]
+reason: Was your guess right? Pulled straight, each loop twists the cord, so it flips. In a circle the loops go the same way, so the flips add up. In an eight the direction alternates, so the next loop undoes the twist. So long cables are laid in eights.
+help: Stay nearby. Keep the cord on the floor, away from necks and young children. Put it away after. Keep tins closed.
+easier: A younger helper counts the turns aloud and lifts the tins.
+next: All coiled! Now tie the cord to a stick so it holds.
 challenges:
-  - Make a tally at each snag.
-  - Add up the snags for each shape.
-  - Guess the count for a wider figure eight. Straighten the cord, pull as before and count.
+  child: Wind the circle 2× instead of 4×. How many flips apart are they?
+  teen: Find the rule. Guess the flips for circles of 3 and 5 turns, then test.
 how: 🛠️ Coil the cord
-why: 💡 Understand the turns
-test: 🧪 Compare snags
+why: 💡 Understand the loops
+test: 🧪 Compare the flips
 improve: 🚀 Improve the coil
-gap: Gap between the cups
+gap: Gap between the tins
 construction:
   - [
-      "Start with a circle",
-      "🧑 With an adult, straighten the 120 cm cord on the table. Turn one cup upside down. Hold one end at its rim and take the cord all the way round once.",
+      "Wind the circle",
+      "Lay the ruler along the cord 5× end to end, which makes 150 cm, and cut it there. Tape the start of the cord flat to the floor. Stand the tin 10 cm from the tape. Lead the cord along the side nearer to you first, then 4× round. Lay it flat on the wall, each loop above the last one. Leave the free end on top.",
     ]
   - [
-      "Stack the turns",
-      "Keep winding in the same direction. Put each turn on top of the last one. Leave the final end loose on top. Lift the cup straight up and try the circle.",
+      "Pull straight and count the flips",
+      "Hold the free end between thumb and forefinger and pull it away from the tape until the cord is straight. Tape it down and run a finger from one tape to the other. A narrow place where you see only the edge is one flip. Then peel off both tapes and lay the cord flat, with no flips.",
     ]
   - [
-      "Cross the gap",
-      "Straighten the cord again. Leave 4 cm between the rims of the upside-down cups. Wind around the outside of the left cup and go diagonally through the gap to the right cup.",
+      "Wind two figure eights",
+      "Stand the first tin 10 cm from the tape and the second one 4 cm beyond it. Lead the cord in front of the first, through the gap behind the second, round it to the front and through the gap behind the first. That is one figure eight. Wind it 2×. Bring the end out to the front.",
     ]
+checks:
   - [
-      "Finish the eight",
-      "Go round the right cup the opposite way and cross the cord in the gap. Repeat the same path. Leave the end on top and lift both cups without shifting the coil.",
+      "A loop has pulled into a tight curl",
+      "Stop pulling. Loosen the curl with your fingers and do not turn the free end. Then pull more slowly.",
     ]
+  - ["The cord is already flipped on the tin", "Unwind it back to the flip. Lay it flat and wind it again."]

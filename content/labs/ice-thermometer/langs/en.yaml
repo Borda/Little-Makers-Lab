@@ -1,26 +1,27 @@
 title: Thermometer in ice
-question: 🔮 Predict – What will water’s temperature do while ice floats?
+question: 🔮 Predict – Ice floats in a drink. What will the temperature do until it melts?
 materials:
-  - item: 💧 50 mL room-temperature water
-  - item: 🧊 15 g of crushed ice
+  - item: 💧 50 g room-temperature water
+  - item: 🧊 Crushed ice, 20 g and a little extra
   - item: 📄 Paper for readings each minute
 tools:
-  - item: 🥛 Clear cup (4–5 cm), 🥣 measuring jug
-  - item: 🌡️ Digital thermometer and 📏 scale
-  - item: 🥄 Spoon, 🍽️ tray, ⏳ timer, ✏️ pencil
+  - item: 🥛 Clear cup (4–5 cm), 🫗 measuring jug
+  - item: 🌡️ Digital thermometer and ⚖️ scale
+  - item: 🥄 Spoon, 🍽️ tray, 🕒 timer and ✏️ pencil
 steps:
-  - 🧑 Add crushed ice. Stir and time. Guess the minute it vanishes.
-  - 🧑 Measure mid-water, above the bottom. Wait for a steady reading.
-  - Stir and note the reading each minute. Copy the first and last readings with ice into the table.
-  - ✅ Measure 5 min after the ice melts. When did the temperature change most?
+  - Zero the scale with the cup on. Pour in 50 g water. Zero it again and spoon in 20 g ice.
+  - Move the cup to the tray, stir and start the timer. Guess the minute the ice will go.
+  - Measure mid-water and note it. Stir and measure again every minute.
+  - ✅ When the ice has gone, wait ⏳ 5 min and measure. Fill in the table. When did the reading change most?
 rows: [Reading, Time (min), Temp. (°C)]
 variants: [First with ice, Last with ice, Melted + 5 min]
-reason: Heat first melts the ice, so water with ice stays near 0 °C. Once the ice is gone, the temperature rises.
-help: Crush the ice in a bag. Help with the probe at a shaded table. If water spills, stop and dry the tray.
+reason: Room heat melts the ice first, so the reading stays near 0 °C. Once the ice has gone, heat warms the water and the reading rises. So floating ice keeps lemonade cold. Were you right?
+help: Crush the ice in a sealed bag under a tea towel. Show how to hold the probe. Work in the shade, wipe up spills.
 challenges:
-  - Call when the ice goes.
-  - How many minutes off was your guess?
-  - More change in 5 min with ice or after?
+  child: How many minutes off was your guess?
+  teen: Put 25 g of ice in fresh water. Guess and time how long it lasts.
+easier: Measure only at the start, at the last ice and 5 min after melting.
+next: Ice held the reading near zero. Now dive below it!
 how: 🛠️ Prepare the ice bath
 why: 💡 Understand melting
 test: 🧪 Watch the temperature
@@ -28,18 +29,23 @@ improve: 🚀 Improve the observation
 gap: Ice for the cup
 construction:
   - [
-      "Measure water",
-      "🧑 Set a 4–5 cm cup on a tray in the shade. With an adult, measure 50 mL of room-temperature water. Check the mark at eye level, then pour it into the cup.",
-    ]
-  - [
-      "Weigh just the ice",
-      "🧑 Set an empty bag on the scale and zero it. Weigh in 15 g of ice. An adult seals the bag and crushes the ice.",
+      "Pour the water",
+      "Stand an empty cup, 4–5 cm wide, on the scale. Zero it so it shows 0 g. Pour in water slowly until the scale shows 50 g.",
     ]
   - [
       "Add the ice",
-      "🧑 Ready the timer and thermometer. With an adult, spoon in all the ice. Stir gently, start the timer. Rest the spoon on the tray.",
+      "Leave the cup on the scale and zero it again. Spoon crushed ice into the water until the scale shows 20 g.",
     ]
   - [
-      "Lower the probe tip",
-      "🧑 With an adult, hold the probe mid-cup. From the side, check the tip is under water, above the bottom and away from the sides. Keep the display above the rim.",
+      "Stir and measure",
+      "Move the cup to a tray in the shade. Stir five circles and start the timer. Hold the probe tip in the middle of the cup, about 2 cm above the bottom. When the number stops changing, write it down. Has water spilled? Stop and wipe it up.",
+    ]
+checks:
+  - [
+      "The tip is at the bottom or the side",
+      "Move the tip back to the middle of the water, about 2 cm above the bottom. Stir and measure again.",
+    ]
+  - [
+      "The ice went before the second reading",
+      "Start with fresh water. Add 25 g of crushed ice and measure straight after stirring.",
     ]

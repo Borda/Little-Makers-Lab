@@ -15,10 +15,11 @@ window_bottom: 1.5
 paper_width: 15
 paper_height: 7
 lens: 7.5
+lens_height: 4.5
 lens_range: [5, 8]
 lens_rim: 0.45
 lens_offset: 0.5
-hole_margin: 1.5
+hole_margin: 2
 handle_length: 10
 handle_radius: 0.7
 focal: 15
@@ -32,4 +33,5 @@ min_shift: 0.8
 # Illustration only.
 table: [140, 90]
 window: [100, 120]
-sill: 5
+sill: 3
+books: 12

@@ -1,27 +1,66 @@
 title: Barevná lepicí páska
-question: 🔮 Odhadni – Jak budou vypadat vrstvy čiré pásky před bílou obrazovkou?
+question: 🔮 Odhadni – Jakou barvu ukáže jedna vrstva čiré pásky a jakou tři?
 materials:
-  - item: 🔳 Hladká čirá fólie 9 × 5 cm
+  - item: 🔳 Hladká čirá fólie
+    detail: 9 × 5 cm
+    alternative: obal na papíry
   - item: 🟨 Lesklá čirá páska široká asi 2 cm
 tools:
-  - item: 🔳 LCD s bílou plochou
-  - item: 🔳 Vypůjčené polarizační brýle
-  - item: ✂️ Nůžky
+  - item: 💻 LCD monitor nebo notebook
+  - item: 🕶️ Polarizační brýle
+    alternative: půjčené
+  - item: ✂️ Nůžky a pravítko
+  - item: 🖊️ Fix, který píše na fólii
 steps:
-  - Nech fólii vlevo čistou. Doprostřed nalep jeden proužek, vpravo tři na sebe. Zarovnej je.
-  - Natoč brýle před bílým LCD na nejtmavší polohu. Tam je drž.
-  - Vyber pole pro svou barvu. Vsuň fólii mezi LCD a brýle. Natoč ji šikmo. Všechna místa posuň pod stejným sklem.
-  - ✅ Zapiš barvu nebo „beze změny“. Vysuň fólii a ověř návrat jasu.
+  - Nalep na fólii doprostřed jeden proužek pásky, vpravo tři na sebe. Vlevo nech prázdno. Přidej tečky a zapiš tipy.
+  - 🧑 Dospělý rozsvítí na LCD bílou stránku. Dívej se jedním sklem a otáčej brýlemi. Zastav, až obrazovka nejvíc ztmavne.
+  - Brýle drž. Dej fólii mezi brýle a obrazovku, ale nedotýkej se jí. Otáčej fólií, až páska nejvíc zesvětlá.
+  - ✅ Řekni nahlas barvu všech tří polí. Pak vše odlož a barvy zapiš.
 rows: [Vrstvy, Můj tip, Barva]
 variants: [0, 1, 3]
-reason: Páska různě otočí kmitání různých barev. Brýle jich pak propustí různé množství. Podobně uvidíš napětí v čirém plastu.
-help: Ověřte, že brýle ztmaví bílé LCD a fólie ho neobarví. Pásku bez účinku vyměňte.
+reason: Bílé světlo je směs barev. Páska změní kmitání každé jinak, a tak brýle některé pustí a jiné zadrží. Víc vrstev mění víc. Vyšel ti tip? Zkus i čiré pravítko.
+help: Předem ověřte, že brýle LCD ztmaví a páska se barví. Když ne, zkuste jiné.
 challenges:
-  - Ukaž hranici barvy a pojmenuj ji.
-  - Dolep vrstvu. Porovnej 2 a 3 vrstvy.
-  - Tipni barvu po otočení fólie. Brýle nech. Zapiš oba odstíny.
+  child: Vyber pole a přidej mu vrstvu. Jak se jeho barva změnila?
+  teen: Fólii drž a otoč brýle o čtvrt kruhu. Tipni, co udělají barvy, a ověř to.
+easier: Mladší pomocník otáčí fólií. Ty držíš brýle a hlásíš barvy.
+next: Tady barvy udělala páska. Kde je schovává CD?
 how: 🛠️ Připrav vzorky
 test: 🧪 Porovnej barvy
 why: 💡 Pochop barvy pásky
 improve: 🚀 Vylepši pokus
 gap: Počty vrstev
+construction:
+  - [
+      "Vystřihni fólii",
+      "Naměř na fólii obdélník 9 × 5 cm a vystřihni ho. Podívej se přes něj. Je hladký a průhledný? Pak se hodí.",
+    ]
+  - [
+      "Nastříhej čtyři proužky",
+      "Odviň kousek pásky. Ustřihni z ní čtyři proužky dlouhé 3 cm. Přilep je zatím jen růžkem na kraj stolu.",
+    ]
+  - [
+      "Nalep jeden a tři",
+      "Polož fólii na stůl delší stranou k sobě. Doprostřed nalep jeden proužek na výšku a vyhlaď ho prstem. Vpravo nalep tři proužky přesně na sebe. Všechny míří stejným směrem. Levé pole zůstane prázdné.",
+    ]
+  - [
+      "Označ počet vrstev",
+      "Pod jeden proužek nakresli fixem jednu tečku, pod tři proužky tři tečky. Tak pole poznáš, i když fólii otočíš. Hned teď zapiš své tipy. Pak budeš mít plné ruce.",
+    ]
+  - [
+      "🧑 Najdi nejtmavší polohu",
+      "🧑 Dospělý rozsvítí na LCD bílou stránku. Zavři jedno oko a druhým se dívej jedním sklem brýlí. Pomalu jimi otáčej jako volantem. Obrazovka tmavne a zase světlá. Zastav, až je nejtmavší. Takhle brýle drž.",
+    ]
+  - [
+      "Vsuň fólii a otáčej jí",
+      "Brýlemi už nehýbej. Druhou rukou chyť fólii za prázdný roh a dej ji mezi brýle a obrazovku. Obrazovky se nedotýkej. Otáčej jen fólií. Zastav, až páska nejvíc zesvětlá. Řekni nahlas barvu prázdného pole, jedné vrstvy a tří vrstev. Pak vše odlož a barvy zapiš.",
+    ]
+checks:
+  - [
+      "Obrazovka netmavne",
+      "Otoč brýle pomalu o celý půlkruh. Pořád nic? 🧑 Dospělý zkusí jinou obrazovku nebo jiné brýle s polarizací.",
+    ]
+  - [
+      "Páska je pořád tmavá",
+      "Brýlemi nehýbej. Otáčej fólií dál, pomalu aspoň o čtvrt kruhu. Nepomohlo to? Zkus jinou lesklou pásku.",
+    ]

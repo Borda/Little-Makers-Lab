@@ -1,8 +1,8 @@
-"""Model a paper spinner with its pencil axis and unbent clip.
+"""Model a paper spinner with its unbent clip and the pencil that will hold it.
 
 Purpose: Show how a paper clip turns over two unequal sectors of the same circle.
 Scope: Dimensions in centimetres define a flat sheet, dial, round wire and a blunt pencil.
-    The clip rests on the page with the pencil tip inside one end of the wire loop.
+    The clip rests on the page with one round end over the centre. The pencil lies beside the sheet.
 Usage: Run make model fortune-wheel for dimensional checks or make render fortune-wheel for artwork.
 Outputs: Populate the Blender scene for the shared studio and print the sector sizes and fit measurements.
 Failure: Raise ValueError if the dial spills off the paper or the clip cannot clear the axis and rim.
@@ -67,6 +67,31 @@ def _clip(d, steel):
     return clip, path
 
 
+def _pencil(d):
+    """Lay the pencil on the table beside the sheet, resting on one flat side."""
+    tip_height = 0.72
+    radius = d["pencil_diameter"] / 2
+    shaft = d["pencil_length"] - tip_height
+    x, height = d["paper_width"] / 2 + 2, radius * cos(pi / 6)
+    paint = material("Yellow pencil paint", (0.95, 0.5, 0.05), (6, 6, 6), 0.002)
+    wood = material("Pencil cedar", (0.63, 0.35, 0.13), (15, 15, 5), 0.008)
+    # A quarter turn about X lays the axis along Y and keeps a flat side of the hexagon below.
+    lying = (-pi / 2, 0, 0)
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=6, radius=radius, depth=shaft, location=(x, -tip_height / 2, height), rotation=lying
+    )
+    bpy.context.object.data.materials.append(paint)
+    bpy.ops.mesh.primitive_cone_add(
+        vertices=6,
+        radius1=radius,
+        radius2=d["pencil_tip_diameter"] / 2,
+        depth=tip_height,
+        location=(x, shaft / 2, height),
+        rotation=lying,
+    )
+    bpy.context.object.data.materials.append(wood)
+
+
 def _check_fit(d, paper, sectors, clip, path):
     """Check dial and wire fit against the paper, pencil tip and sweep radius."""
     radius = d["dial_diameter"] / 2
@@ -98,7 +123,7 @@ def _check_fit(d, paper, sectors, clip, path):
 
 
 def assemble() -> None:
-    """Draw the dial and set a short pencil in the paper clip loop."""
+    """Draw the dial, lay the clip loop over its centre and put the pencil beside the sheet."""
     d = dimensions()
     paper_ink = material("Off-white paper", (0.88, 0.86, 0.83), (19, 19, 19), 0.003)
     top = d["paper_thickness"]
@@ -123,23 +148,7 @@ def assemble() -> None:
     steel = material("Steel wire", (0.62, 0.68, 0.73), (8, 8, 8), 0.001, 0.27)
     steel.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.8
     clip, path = _clip(d, steel)
-    tip_height = 0.72
-    pencil_radius = d["pencil_diameter"] / 2
-    shaft = d["pencil_length"] - tip_height
-    paint = material("Orange pencil paint", (0.88, 0.24, 0.06), (6, 6, 6), 0.002)
-    wood = material("Pencil cedar", (0.63, 0.35, 0.13), (15, 15, 5), 0.008)
-    bpy.ops.mesh.primitive_cone_add(
-        vertices=6,
-        radius1=d["pencil_tip_diameter"] / 2,
-        radius2=pencil_radius,
-        depth=tip_height,
-        location=(0, 0, top + tip_height / 2),
-    )
-    bpy.context.object.data.materials.append(wood)
-    bpy.ops.mesh.primitive_cylinder_add(
-        vertices=6, radius=pencil_radius, depth=shaft, location=(0, 0, top + tip_height + shaft / 2)
-    )
-    bpy.context.object.data.materials.append(paint)
+    _pencil(d)
     _check_fit(d, paper, sectors, clip, path)
     tabletop = material("Sage worktop", (0.14, 0.28, 0.23), (4, 17, 18), 0.014)
     box("Table", (0, 0, -0.6), (160, 160, 1.2), tabletop, 0.08)

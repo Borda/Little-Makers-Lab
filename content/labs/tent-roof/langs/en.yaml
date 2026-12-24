@@ -1,25 +1,28 @@
 title: Tent roof
-question: 🔮 Predict – Will the ball roll out of the hollow if you lower one roof corner?
+question: 🔮 Predict – Where will the ball go from the hollow when you lower one roof corner?
 materials:
   - item: 🧵 Stretchy T-shirt cloth, 22 × 22 cm
-  - item: 🧻 4 toilet roll tubes (10 cm tall), and 🟨 tape
+  - item: 🧻 4 toilet roll tubes (10 cm)
+  - item: 📄 A4 paper and 🟨 tape
 tools:
   - item: ⚽ Foam ball
     detail: 5 cm diameter
-  - item: 📏 Ruler and ✏️ pencil
+  - item: 📏 Ruler and 🖊️ felt-tip pen
+  - item: ✂️ Scissors for an adult
 steps:
-  - 📏 Tape the tubes upright on a table. Mark an 18 × 18 cm square between the inner attachment points.
-  - 🧑 Tape the corners at the top. Leave a shallow dip and predict where the ball will roll. Pick a corner to aim for.
-  - Release the ball at the centre without pushing. ⏳ After 5 s, record where it went.
-  - ✅ Remove the ball. Lower the same corner by 3 cm down the tube each time and repeat the trial.
-rows: [Corner drop, My guess, Ball location]
+  - Draw an 18 × 18 cm square on the paper. Tape the tubes outside its corners.
+  - 🧑 An adult holds the cloth. Tape its corners to the tube tops. Leave a shallow hollow. Write your guess.
+  - Let go of the ball on the dot. ⏳ Count slowly to 5. How far is its middle from the dot? Measure.
+  - Take the ball off. Tape one corner 3 cm lower. Measure again. Try 6 cm. ✅ Write each result.
+rows: [Corner drop, My guess, From the dot (cm)]
 variants: [0 cm, 3 cm, 6 cm]
-reason: A lower corner pulls the cloth down and makes a slope to the edge. The ball rolls down the slope, so it escapes. That is why tents are stretched at every corner.
-help: Help tape the cloth. Stop if a tube moves.
+reason: A lower corner pulls the cloth down with it. The lowest spot moves towards that corner, so the ball rolls there. Was your guess right? After rain, find a tarp outside. Where does water sit?
+help: Cut the square from a T-shirt in advance. Choose a level table. Hold the cloth during taping. Stop the test if a tube moves.
 challenges:
-  - Get the ball to your corner. Point to the corner you will lower.
-  - Point where the ball stops after 5 s. How many cm lower is the corner?
-  - Guess if dropping the same corner by 4 cm is enough. Reset the ball at the centre. Record its position after 5 s.
+  child: Raise that corner. Lower another by 3 cm. Does the ball go as far?
+  teen: Lower two neighbouring corners by 3 cm. Guess the direction and test it. Catch the ball.
+easier: Try only 0 and 6 cm. A younger helper lets go of the ball.
+next: The ball found a way down. What slope makes water run off a tarp?
 how: 🛠️ Stretch the roof
 why: 💡 Find the downhill path
 test: 🧪 Watch the ball
@@ -27,18 +30,39 @@ improve: 🚀 Adjust the slope
 gap: Gap between attachments
 construction:
   - [
-      "Stand up four posts",
-      "Stand four tubes of equal height on a level table. Set two pieces of tape beside each tube. Keep the tubes loose so you can adjust their positions.",
+      "Draw a square",
+      "Lay the paper with a long side towards you. Measure 18 cm from the left on the bottom and top edges. Measure 18 cm up on the left and right edges. Join opposite marks with a line. Tape the paper to a level table, away from the edge.",
     ]
   - [
-      "Measure a square",
-      "Dot the top rim of each tube on the side facing the centre. Leave 18 cm between neighbouring dots. Bend each piece of tape from the tube down onto the table and press.",
+      "Mark one tube and stand up all four",
+      "On one tube draw short lines 3 cm and 6 cm below the top rim, one under the other. Stand one tube outside each corner of the square. Choose which corner you will lower. Put the tube with the lines there and turn them towards the middle. Tape each tube at the bottom with two pieces of tape.",
     ]
   - [
-      "Fasten the corners",
-      "🧑 With an adult, match the corners of the 22 × 22 cm fabric to the dots. Tape two opposite corners to the tubes, then the other two. Leave a shallow dip in the middle.",
+      "Prepare the cloth",
+      "Fold the cloth in half twice and open it out. Draw a dot where the folds cross. From each tip, measure 25 mm towards the dot and draw a line across.",
     ]
   - [
-      "Mark the lower positions",
-      "Mark one tube 3 and 6 cm below the dot. Leave the corner at the top first. Check that the ball in the dip stays clear of the table. Stop if a tube moves.",
+      "Tape the corners",
+      "🧑 An adult holds the cloth. Bend a tip down along its line. Put the bend at the top rim of the tube and tape over the tip. Press the ends of the tape around the tube. Start with two opposite corners, then tape the other two.",
+    ]
+  - [
+      "Check the hollow",
+      "Crouch until your eyes are level with the roof. The middle of the cloth should hang about 2 cm below the tube rims. Does it hang lower? Peel off one corner and pull the cloth a little. Does it hang less? Loosen it a little.",
+    ]
+  - [
+      "Measure the ball",
+      "Put the ball on the dot and let go. ⏳ Count slowly to 5. Hold the ruler above the cloth beside the ball with zero at the dot. Look from above. Which number is at the middle of the ball? Write it down. Did it stay on the dot? Write 0.",
+    ]
+  - [
+      "Lower the corner",
+      "Take the ball off. Peel the corner from the tube with the lines. Put the bend at the 3 cm line and tape over the tip again. Measure the ball. Then move the corner to the 6 cm line in the same way. Leave the other corners at the top.",
+    ]
+checks:
+  - [
+      The ball stayed on the dot at 6 cm,
+      "The hollow is too deep. Put the corner back up, pull the cloth a little and measure again from 0 cm.",
+    ]
+  - [
+      A tube is leaning,
+      "Stop and take the ball off. Stand the tube back at the corner of the square and tape the bottom with another piece.",
     ]

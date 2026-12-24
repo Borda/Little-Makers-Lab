@@ -1,31 +1,33 @@
 # 💧 Dam with a sluice gate
 
-Follow a leaf downstream of the same small reservoir with the gate closed, lifted 5 mm and lifted 10 mm. Reset both depths and the leaf's starting point. The canal lock compares standing water levels while the sluice links a gate opening to a surface current.
+Shut a small dam, lift its gate 5 mm or 10 mm for two seconds, then shut it and measure how far the water in the tub dropped. A dry leaf shows where the current runs. The canal lock compares standing water levels, while the sluice links a gate opening to the amount of water it lets through.
 
 ## 📚 Sources and setup
 
-- A sluice gate slides vertically and releases water under its lower edge. Its opening and the water levels on both sides affect flow. The card gives children a plastic tub and hand-held plate instead of a fixed flume. [US Army Corps of Engineers spillway manual](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/reservoir-modeling/reservoir-modeling-concepts-and-equations/spillways)
-- A floating marker traces surface movement. This short run observes distance and route over the first two seconds. Contact with the rim truncates the observation. [US Bureau of Reclamation float measurement](https://www.usbr.gov/tsc/techreferences/mands/wmm/chap13_10.html)
-- Work on a level indoor table, away from electrical equipment. An adult cuts and smooths both the opening and plate. Choose a flat-sided tub, align the bottom of the opening with the inside floor and hold the plate flat from the inside. Check the closed setting before timing. Stop if water comes through a closed gate or escapes the tray, and wipe up spills. [Czech State Health Institute home injury prevention](https://epoz.szu.cz/vyukove-materialy/graficke-podklady/prevence-urazu/)
-- Reuse the clear plastic tub, plastic lid and deep plastic catch tray. Estimate materials at under CZK 5 when using existing containers and a fallen leaf. Borrow a ruler, stopwatch and adult craft knife. No purchases recorded.
+- A sluice gate slides vertically and releases water under its lower edge. Its opening and the water levels on both sides affect flow. The card gives children a plastic tub and hand-held gate instead of a fixed flume. [US Army Corps of Engineers spillway manual](https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/reservoir-modeling/reservoir-modeling-concepts-and-equations/spillways)
+- The measured result is the drop of the water in the tub, read with the gate shut, so nobody has to follow a moving leaf with a ruler. An estimate from the gate equation in the manual gives about 13 mm at the 5 mm gap and 21 mm at the 10 mm gap after two seconds. The same estimate puts the leaf at the rim in both runs, so its travel in centimetres could not separate the two gaps. The leaf now shows only the route.
+- The gate carries three lines, 0, 5 and 10 mm below the rim when it is shut. Lifting the gate until a line meets the rim sets the gap above the water, where it is easy to see. The tub carries two lines, 5 mm and 3 cm above its underside, for the starting levels in the tray and the tub.
+- Work on a level indoor table, away from electrical equipment. The child marks both parts, and an adult cuts them and smooths the edges. Choose a box-shaped clear tub, start the opening level with the inside floor and hold the gate flat against the wall from the inside. A few drops at the closed setting do no harm. Stop if water runs over the edge of the tray, and wipe up spills. [Czech State Health Institute home injury prevention](https://epoz.szu.cz/vyukove-materialy/graficke-podklady/prevence-urazu/)
+- Reuse the clear plastic tub with its lid, the deep plastic catch tray and a paper cup. Squeeze the rim of the cup flat to scoop water from the tray. Estimate materials at under CZK 5 when using existing containers and a fallen leaf. Borrow a ruler, marker, stopwatch and adult craft knife. No purchases recorded.
 
 ## 📐 Geometry
 
-The model uses a molded plastic reservoir with a cutout in its short wall and a rounded plastic catch tray. The gate opens to 0, 5 and 10 mm, with geometric outlet areas of 0, 1.5 and 3.0 cm². The tray retains 1.41 cm of wall above the combined water if the tub drains completely. The leaf has 15.4 cm of clear travel before its front edge touches the rim. Seal quality, leaf travel and timed results need a household trial.
+The model uses a molded plastic reservoir with a cutout in its short wall and a rounded plastic catch tray. The gate opens to 0, 5 and 10 mm, with geometric outlet areas of 0, 1.5 and 3.0 cm². The tub starts with 2.75 cm of water above its inside floor, because the 3 cm line is measured from the underside. The tray retains 1.46 cm of wall above the combined water if the tub drains completely. The leaf has 15.4 cm of clear travel before its front edge touches the rim. Seal quality, the timed drop and the route of the leaf need a household trial.
 
 ## 🔬 Checked science
 
-- A sluice gate slides up and down and the water passes under its lower edge, so the opening height controls the flow.[^1] The source is about dams and spillways; the card uses a small tub and a hand-held plate, so no flow rate is claimed.
+- A sluice gate slides up and down and the water passes under its lower edge, and its equation multiplies the flow by the height of the opening, so a bigger gap lets more water through in the same time.[^1] The source is about dams and spillways; the card uses a small tub and a hand-held gate, so it prints no flow rate.
 - Pressure in water increases with depth, which is why the deeper water in the tub pushes out through the opening toward the shallower tray.[^2] The source gives the rule for pressure; the card states no speed.
-- A floating object such as an orange, ping-pong ball or pine cone moves with the stream, so its track shows the surface flow.[^3] The source adds that a surface float reads a faster speed than the water's average, so the card uses the leaf only to compare routes, not to give a flow speed.
+- A floating object such as an orange, ping-pong ball or pine cone moves with the stream, so its track shows the surface flow.[^3] The source adds that a surface float reads a faster speed than the water's average, so the card uses the leaf only to show the route, not to give a flow speed.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Float controller*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Dam with a sluice gate* and revise the construction steps.
 - **v1.1** — Add a marker to the items, an adult-called timer and checked-science sources.
 - **v1.0** — Introduce *Dam with a sluice gate* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Spillways, HEC-HMS Technical Reference Manual, US Army Corps of Engineers Hydrologic Engineering Center. <https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/reservoir-modeling/reservoir-modeling-concepts-and-equations/spillways>. "A sluice gate moves up and down in a vertical plane above the spillway in order to control flow." Fetched 2026-12-15.
+[^1]: Spillways, HEC-HMS Technical Reference Manual, US Army Corps of Engineers Hydrologic Engineering Center. <https://www.hec.usace.army.mil/confluence/hmsdocs/hmstrm/reservoir-modeling/reservoir-modeling-concepts-and-equations/spillways>. "A sluice gate moves up and down in a vertical plane above the spillway in order to control flow." Fetched 2026-12-23.
 
 [^2]: 14.1 Fluids, Density, and Pressure, University Physics Volume 1, OpenStax. <https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure>. "since pressure increases linearly with depth" Fetched 2026-12-15.
 

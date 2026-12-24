@@ -1,49 +1,68 @@
 title: Periskop z krabice
-question: 🔮 Odhadni – Co rozeznáš za krabicí, když necháš hlavu dole?
+question: 🔮 Odhadni – Šipku schovala krabice. Co z ní uvidíš, když necháš hlavu dole?
 materials:
-  - item: 📦 Hladký karton, 🟨 páska
-  - item: 🩶 2 plastová zrcátka 6 × 5,6 cm
-    alternative: nebo 2 kusy alobalu 8 × 8 cm
-  - item: 📄 Bílý papír na vzkaz a zakrytí
+  - item: 📦 Tuhý karton, 🟨 páska
+    detail: 2 pruhy 21 × 5 cm
+  - item: 🪞 2 plastová zrcátka
+    detail: 7 × 7 cm
+    alternative: nebo alobal
+  - item: 📄 Papír
+    detail: šipka 8 × 8 cm, čepička 16 × 10 cm
 tools:
-  - item: 📦 Krabice vysoká asi 20 cm
-  - item: 📏 Pravítko, ✏️ tužka, tmavý fix
-  - item: ✂️ Nůžky pro dospělého
+  - item: 📦 Krabice vysoká 12–15 cm
+  - item: 📏 Pravítko, ✏️ tužka, 🖊️ tmavý fix
+  - item: ✂️ Nůžky
 steps:
-  - 🧑 Sestav periskop podle obrázků. Obě zrcátka otoč leskem k sobě.
-  - Vyber tajný směr šipky. Na bílý papír nakresli velkou tmavou šipku. Za krabicí ji přilep na stěnu 26 cm nad stolem.
-  - Oko nech 2 cm nad stolem. Skryj šipku za krabicí. Před ni postav periskop. Nahoře miř k šipce, dole k oku.
-  - ✅ Tipni si pro každý řádek. Horní plochu zakryj papírem a zase odkryj. Zapiš směr šipky, skvrnu nebo nic.
+  - 🧑 Dospělý vystřihne dvě bočnice. Na jednu nakresli dvě stejně šikmé čáry. Přilep na ně zrcátka leskem k sobě. Navrch přilep druhou bočnici.
+  - Nakresli šipku a natoč ji, kam chceš. Přilep ji na stěnu 18 cm nad stůl. Postav před ni krabici.
+  - Klekni si, oko těsně nad stůl. Před každým pohledem si tipni. Dívej se bez periskopu. Pak ho opři o krabici a dívej se do dolního zrcátka.
+  - Přehni papír přes vršek jako čepičku a dívej se potřetí. ✅ Zapiš směr šipky, skvrnu nebo nic.
 rows: [Pohled, Můj tip, Co vidím]
-variants: [Bez periskopu, Periskopem, Nahoře zakryto]
-reason: Světlo od šipky se odráží dolů a pak k oku. Záhyby ho odrážejí různými směry. Podobně se obraz vlní na hladině.
-help: Vystřihněte díly. Zrcátka jen celá, nejlépe plastová. Ověřte spoje. Při uvolnění zastavte.
+variants: [Bez periskopu, S periskopem, S čepičkou]
+reason: Horní zrcátko odrazí světlo od šipky dolů a dolní k oku, proto šipku vidíš. Čepička mu zavře cestu. Sedí tvůj tip? Najdi doma zrcadlo, které ukáže, co je za rohem.
+help: Vystřihněte bočnice, ověřte spoje. Zrcátka jen celá, nejlépe plastová. Při prasknutí nebo uvolnění skončete.
 challenges:
-  - Veď diváka tajnou šipkou.
-  - Kolikrát ze tří otočení divák pozná směr?
-  - Tipni, zda při zakrytí půlky vršku poznáš hrot. Odkryj a porovnej.
+  child: Kamarád třikrát tajně otočí šipku. Kolikrát poznáš směr?
+  teen: Zakryj čepičkou jen půlku vršku. Tipni, co ze šipky zbude. Ověř to.
+easier: Mladší dítě tajně otáčí šipku a hlídá, jestli ji čteš správně.
+next: Dvě zrcátka obraz přenesla. Jiná ho rozmnoží.
 how: 🛠️ Sestav periskop
 test: 🧪 Hledej šipku
 why: 💡 Sleduj dva odrazy
-improve: 🚀 Vyzkoušej vzkaz
-gap: Sklon ploch
+improve: 🚀 Vyzkoušej víc pohledů
+gap: Sklon zrcátek
 construction:
   - [
-      "Připrav dvě lesklé plochy",
-      "🧑 Dospělý vystřihne dvě bočnice 28 × 4 cm. Připrav dvě plochá zrcátka. Chceš porovnat obraz s alobalem? 🧑 Dospělý přidá dvě destičky 6 × 5,6 cm. Na každou destičku napni jeden kus alobalu lesklejší stranou ven. Okraje zahni a přilep vzadu. Vepředu nemají být vrásky.",
+      "Připrav díly",
+      "🧑 Dospělý vystřihne dvě bočnice 21 × 5 cm. Vezmi dvě zrcátka 7 × 7 cm. Nemáš je? 🧑 Dospělý vystřihne dva kartony 7 × 7 cm. Na každý napni alobal 10 × 10 cm lesklejší stranou ven. Okraje zahni a přilep vzadu.",
     ]
   - [
-      "Nakresli vodítka",
-      "Na oba konce jedné bočnice narýsuj čtverce 4 × 4 cm. V každém spoj levý dolní roh s pravým horním. Obě čáry stoupají stejně. Nestříhej je. Polož bočnici čarami nahoru.",
+      "Nakresli dvě šikmé čáry",
+      "Polož jednu bočnici naležato. Od každého konce odměř 5 cm a udělej svislou čárku. Vznikly dva čtverce. V každém spoj levý dolní roh s pravým horním. Stoupají obě čáry stejným směrem?",
     ]
   - [
-      "Leskem k sobě",
-      "Kratší hranu zrcátka (5,6 cm) postav přesně na šikmou čáru. Lesk míří ke druhé čáře. Přilep záda zrcátka páskou přes okraj bočnice. Druhé upevni leskem k prvnímu. Alobalové destičky upevníš stejně.",
+      "Nalep pásku na záda",
+      "Otoč zrcátko leskem dolů. Na horní i dolní okraj nalep kus pásky. Půlka pásky přečnívá. Volné půlky ohni dozadu, pryč od lesku. Stejně připrav druhé zrcátko.",
     ]
   - [
-      "Přilož druhou bočnici",
-      "Přilož druhou bočnici na volné hrany zrcátek. Srovnej konce bočnic a přelep oba spoje zezadu. 🧑 Dospělý ověří, že obě plochy drží. Vidíš jen skvrnu? Zkontroluj sklon obou ploch. Při výměně za alobal nech šipku i oko na místě.",
+      "Postav první zrcátko",
+      "Polož bočnici čarami nahoru. Postav zrcátko dolním okrajem na pravou čáru. Lesk míří k levé čáře. Přitiskni pásku za zrcátkem na karton. Zrcátko neohýbej. Kdyby prasklo, nesahej na něj a zavolej dospělého.",
     ]
-craft_title: Bočnice a tajné šipky
+  - [
+      "Postav druhé zrcátko",
+      "Druhé zrcátko postav na levou čáru. Lesk míří k prvnímu. Přitiskni pásku za ním. Dívají se lesklé strany na sebe?",
+    ]
+  - [
+      "Přilep druhou bočnici",
+      "Polož druhou bočnici navrch. Srovnej ji s dolní. Přitiskni ji k páskám na obou koncích. 🧑 Dospělý zkusí, jestli zrcátka drží.",
+    ]
+  - [
+      "Opři periskop o krabici",
+      "Střed šipky přilep 18 cm nad stůl. Krabici postav před ni. Periskop postav na konec a opři o krabici. Horní otvor míří k šipce, dolní k tobě. Klekni si a dívej se do dolního zrcátka. Nikdy nemiř na slunce.",
+    ]
+checks:
+  - [Vidíš strop nebo krabici, "Zrcátko stojí mimo čáru. Odlep ho a narovnej podle čáry."]
+  - [Vidíš jen skvrnu, "Alobal je pomačkaný. Vyměň ho za hladký, nebo použij zrcátko."]
+craft_title: Bočnice a tajná šipka
 craft_link: Šablona
-craft_hint: Dospělý vystřihne šablony. Spoj pásky 1 a 2 konci A k sobě. Obkresli je dvakrát na karton jako celé bočnice. Na jednu přenes šikmé čáry. Obdélník použij na destičky pro alobal. Vyber šipku. Po výměně nech její střed ve stejné výšce.
+craft_hint: Vystřihni papírové šablony. Obkresli bočnici dvakrát na karton. Na jednu přenes obě šikmé čáry. Karton stříhá dospělý. Čtverec se zrcátkem je pro destičky na alobal. Šipku přilep na stěnu a otáčej ji, jak chceš.

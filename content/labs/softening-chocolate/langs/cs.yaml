@@ -1,29 +1,48 @@
 title: Měknutí čokolády
-question: 🔮 Odhadni – Která lázeň ji změkčí?
+question: 🔮 Odhadni – Po které lázni půjde čokoláda rozetřít?
 materials:
   - item: 🍫 1 proužek mléčné čokolády
     detail: pokojové teploty, bez náplně
-  - item: 💧 Voda na tři lázně
+  - item: 💧 Voda, 🧾 papírové utěrky
 tools:
-  - item: 🥣 Velká miska a kovová mistička
-  - item: 🥄 Lžička, 📏 pravítko a 🕒 hodiny
-  - item: 🌡️ Půjčený teploměr do vody
-    detail: nepovinný
+  - item: 🥣 Velká miska, těžší kovová mistička
+  - item: 🥏 Talíř, 🥄 lžička a 🫗 džbánek
+  - item: 📏 Pravítko, 🕒 hodiny a ✏️ tužka
 steps:
-  - 🧑 Dospělý seškrábne lžičkou tři stejné hoblinky. Jednu dej do suché mističky. Tipni první šmouhu.
-  - 🧑 Doma u stolu ji postav do velké misky. Dospělý kolem nalije 1 cm chladné vody a změří teplotu. Zapiš ji. Bez teploměru políčko přeskoč.
-  - ⏳ Za 2 minuty zlehka přejeď hoblinku lžičkou. Šmouha na dně? Zapiš ano či ne.
-  - 🧑 Zkus vodu pokojové teploty a pak vlažnou. Vždy začni s novou hoblinkou a čistým suchým nádobím pokojové teploty.
-rows: [Voda, Start (°C), "Šmouha?"]
+  - Na talíři seškrábni lžičkou 3 stejné tenké hoblinky. Neochutnávej. Zapiš tipy.
+  - Jednu dej do suché mističky. Tu postav doprostřed velké misky.
+  - Nalij kolem mističky 1 cm chladné vody.
+  - ⏳ Za 2 min jednou zlehka přejeď lžičkou přes hoblinku. ✅ Zůstal hnědý pruh? Zapiš ano či ne. Vylij vodu, vše utři a počkej 3 min. S novou hoblinkou zkus vodu z pokoje, pak vlažnou. 🧑 Tu nalije dospělý.
+rows: [Voda, Můj tip, "Šmouha?"]
 variants: [Chladná, Z pokoje, Vlažná]
-reason: Vyšel ti tip? Teplo z vody projde kovem. Když tuk v čokoládě začne tát, hoblinka změkne.
-help: Ověřte alergeny. Neochutnávejte. Vodu měřte vy. Nejvýš vlažnou! Při rozlití zastavte a vše utřete.
+reason: Vyšel ti tip? Teplo z vody projde kovem k hoblince. Když v ní začne tát tuk, hoblinka změkne a lžička ji rozetře. Proto čokoláda taje i v puse.
+help: Ověřte alergeny. Neochutnávejte. Vodu připravte vy, i odstátou z pokoje. Nejvýš vlažnou! Při rozlití zastavte a vše utřete.
 challenges:
-  - Ukaž lžičkou první šmouhu.
-  - Kde vznikla šmouha za 2 min?
-  - Tipni šmouhu po 1 min. S dospělým ověř v téže lázni.
+  child: Změř šmouhy dřív, než je utřeš. O kolik mm se liší?
+  teen: Bude stačit 1 min? Tipni si. S dospělým to ověř na nové hoblince ve vlažné lázni.
+easier: Vyzkoušej jen dvě lázně, chladnou a vlažnou.
+next: Teď pusť z kopce závodit studený a vlažný med.
 how: 🛠️ Postav vodní lázeň
 why: 💡 Pochop měknutí
 test: 🧪 Vyzkoušej tři lázně
 improve: 🚀 Vylepši pokus
 gap: Výška vody kolem mističky
+construction:
+  - [
+      "Seškrábni hoblinky",
+      "Polož čokoládu na talíř a jednou rukou ji přidrž. Hranou lžičky táhni po čokoládě směrem od té ruky. Udělej tři stejné tenké hoblinky, dlouhé asi jako článek prstu.",
+    ]
+  - [
+      "Nalij vodu",
+      "Mistička s hoblinkou stojí na dně velké misky. Postav vedle ní pravítko nulou na dno. Ze džbánku lij vodu pomalu vedle mističky, až sahá 1 cm vysoko. Do mističky voda nesmí. 🧑 Vlažnou, jako na koupel, nalije dospělý.",
+    ]
+  - [
+      "Zkus šmouhu",
+      "Od nalití počkej 2 minuty. Polož lžičku vedle hoblinky a jednou zlehka přejeď přes ni. V každé lázni tlač stejně. Souvislý hnědý pruh je šmouha. Před další lázní vyndej mističku, vylij vodu a obě misky i lžičku utři do sucha.",
+    ]
+checks:
+  - ["Mistička plave", "Vyndej ji. Vezmi těžší suchou mističku a novou hoblinku."]
+  - [
+      "Hoblinka je celá nebo se drobí",
+      "Zapiš ne, i to je výsledek. Vyšlo ne ve všech lázních? Zopakuj je s tenčími hoblinkami. Nikdy neber horkou vodu.",
+    ]

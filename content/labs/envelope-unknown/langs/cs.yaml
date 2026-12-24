@@ -1,28 +1,29 @@
 title: Honba za neznámou
-question: 🔮 Odhadni – Kolik kartiček ukrývá jedna obálka, když znáš jen počet celkem?
+question: 🔮 Odhadni – Kolik kartiček ukrývá každá ze tří stejně plných obálek?
 materials:
   - item: 📄 3 stejné obálky
     detail: aspoň 11 × 16 cm
     alternative: papírové sáčky
   - item: 📄 1 list papíru A4
-    detail: na 20 kartiček
+    alternative: 2 výtisky šablony
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko 30 cm
   - item: ✏️ Tužka
 steps:
-  - 📏 Na A4 narýsuj mřížku 4 × 5 po 5 cm. ✂️ Vystřihni 20 kartiček. 🧑 Dospělý dohlédne na nůžky.
-  - Vyber, kdo bude hádat jako první. Kamarád se otočí. Dej do každé obálky stejný počet kartiček, 2 až 6. Dvě nech volné, zbylé schovej. 🧑 Sám? Naplní je dospělý.
-  - Spočítej kartičky v obálkách i dvě volné a řekni jen číslo celkem. Kamarád zapíše tip na jednu obálku.
-  - ✅ Otevřete obálky. Vyšel tip? Zapiš, jak jste na to přišli.
+  - 📏 Na A4 narýsuj 4 × 5 čtverců po 5 cm. ✂️ Vystřihni 20 kartiček. 🧑 Dospělý je nablízku.
+  - Kamarád se nedívá. Do každé obálky dej stejně, 2 až 6 kartiček. Dvě volné polož ven, zbytek schovej.
+  - Spočítej kartičky v obálkách i dvě volné. Zavři klopy, nelep je. Řekni třeba „Celkem 14, v obálkách stejně“. Kamarád zapíše tip, na obálky nesahá.
+  - ✅ Otevřete obálky. Vyšel tip? Vysypte je, vyměňte si role a hrajte s jiným počtem.
 rows: [Hra, Celkem, Tip / pravda]
 variants: ["1.", "2.", "3."]
-reason: Dvě volné kartičky v obálkách nejsou, proto je odložíš. Zbytek jsou tři stejné hromádky, takže obálka je jeho třetina. Takhle se hledá neznámé číslo.
-help: Když je dítě samo, naplňte obálky vy a dvě kartičky nechte venku. Dohlédněte na nůžky. Papírky držte dál od batolat.
+reason: Dvě volné kartičky v obálkách nejsou, tak je odečti. Obálky jsou stejně plné, proto zbytek rozděl na tři hromádky. Sedí tip? Tři stejné rohlíky a taška za 2 Kč stojí 14 Kč. Cenu rohlíku zjistíš stejně.
+help: Buďte u stříhání nablízku. Hraje dítě samo? Naplňte obálky vy, dvě kartičky nechte venku. Papírky patří z dosahu batolat.
 challenges:
-  - Ukaž volné kartičky. Pak si vyměňte role.
-  - Porovnej dvě hry. O kolik se liší celkem a obálka?
-  - Nech obálky plné stejně. Přidej volné karty. Tipni a porovnej součty bez nich.
+  child: Dej do obálek po 3 a pak po 4 kartičkách. O kolik se liší celkem?
+  teen: Tajně změň počet volných a schovej je. Které počty v obálce sedí k celkem? Tipni a ověř.
+easier: Volné kartičky vynech. Do každé obálky dej jen 1 až 3.
+next: Skryté číslo už vypátrat umíš. Teď zkus skryté slovo!
 how: 🛠️ Připrav hru
 why: 💡 Pochop neznámou
 test: 🧪 Zahraj tři hry
@@ -30,21 +31,23 @@ improve: 🚀 Vylepši hádanku
 gap: Celkem kartiček
 construction:
   - [
+      "Narýsuj čtverce",
+      "Nulu pravítka přilož k rohu papíru. Na horním i dolním okraji udělej značky po 5 cm: 5, 10, 15 a 20. Spoj je čarami. Na obou bočních okrajích udělej od horního rohu značky 5, 10, 15, 20 a 25 a taky je spoj. Vpravo a dole zbude pruh navíc. Vidíš čtyři sloupce a pět řad?",
+    ]
+  - [
       "Vystřihni kartičky",
-      "📏 Na list A4 narýsuj čtyři sloupce a pět řad po 5 cm. Dole zbude volný pruh. ✂️ Vystřihni čtverce podle čar. 🧑 Dospělý dohlédne na nůžky. Je jich dvacet a každý má 5 cm?",
+      "🧑 Dospělý je nablízku. ✂️ Odstřihni oba pruhy navíc. Papír rozstříhej podle svislých čar na čtyři dlouhé pásy. Z každého pásu nastříhej pět čtverců. Máš dvacet kartiček?",
     ]
   - [
-      "Naplň obálky",
-      "Kamarád se otočí. Do první obálky dej 2 až 6 kartiček. Do druhé i třetí dej stejně. Zavři klopy. 🧑 Sám? Obálky naplní dospělý. Jsou všechny stejně naběhlé? 💡 Nemáš jistotu, že je v každé stejně? Rozdávej po jedné do všech tří obálek. Na kartičky můžeš použít dva výtisky šablony.",
+      "Rozdej do obálek",
+      "Kamarád se nedívá. Dej jednu kartičku do první obálky, jednu do druhé a jednu do třetí. To je jedno kolo. Vyber si, kolik kol rozdáš: 2 až 6. V každé obálce je pak stejně. Hraješ bez kamaráda? 🧑 Obálky potají naplní dospělý.",
     ]
+checks:
+  - ["V obálkách není stejně", "Vysyp je a rozdej kartičky znovu, po jedné do každé obálky."]
   - [
-      "Přidej volné",
-      "Obálky polož do řady, klopou k sobě. Dvě kartičky polož před ně. Spočítej kartičky v obálkách i ty dvě venku. Zbylé schovej mimo hru. Zapiš číslo do sloupce Celkem.",
-    ]
-  - [
-      "Řekni celkem",
-      "Otoč se ke kamarádovi. Řekni mu jen číslo celkem. Kamarád zapíše tip na jednu obálku. Teprve pak obálku otevřete. Sedí tip?",
+      "Řečený počet nesedí",
+      "Otevřete obálky a spočítejte všechny kartičky znovu. Nezapomeňte na dvě volné. Pak začněte novou hru.",
     ]
 craft_link: Šablona
 craft_title: Deset kartiček na každý výtisk
-craft_hint: "Vytiskni šablonu dvakrát. Pod dohledem vystřihni jen velké čtverce. Proužek s obálkami si nech. Do rámečku za rovnítkem napiš součet. Až po tipu piš pod obálky počty. Co dostaneš, když je sečteš a přidáš dvě volné?"
+craft_hint: "Vytiskni šablonu dvakrát. Dospělý je nablízku. Vystřihni jen velké čtverce s kolečkem. Obrázek s obálkami si nech na jednu hru. Za rovnítko napiš počet celkem. Po otevření obálek zapiš pod každou její počet. Sedí součet i s dvěma volnými?"

@@ -1,10 +1,12 @@
 # Centimetres.
 bottle_radius: 3.1
 height: 20
-neck_radius: 1
-wall: 0.13
-sleeve: [10, 10, 6]
-board: 0.26
-sleeve_clearance: 0.2
-card: [5, 6, 0.07]
-overlap: 0.5
+neck_radius: 1.25
+neck_height: 2.4
+shoulder: 4.4
+wall: 0.165
+# Length along the fold, depth across it, thickness.
+card: [5, 4, 0.05]
+fold: 1.5
+fold_teen: 1
+min_gap: 0.6

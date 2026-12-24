@@ -3,27 +3,28 @@ question: 🔮 Predict – Which window lets air out when you fan the doorway?
 materials:
   - item: 📦 Shoebox with lid
     detail: about 26 × 16 × 12 cm
-  - item: 🧾 Paper tissue
-  - item: 🟨 Tape and card
-    detail: for a fan and 2 covers
+  - item: 📦 Thin card
+    detail: 10 × 10 cm and 5 × 4 cm
+  - item: 🧾 Paper tissue and 🟨 tape
 tools:
   - item: ✏️ Pencil
   - item: 📏 Ruler
   - item: ✂️ Scissors
-    detail: for the adult
+    detail: for you and an adult
 steps:
-  - Mark a 6 × 6 cm door and windows A and B (4 × 3 cm) as shown. 🧑 Ask an adult to cut them out.
-  - 🟨 Tape tissue fringes 2 cm long above the windows. Tape a cover inside over B and close the lid.
-  - Now only A is open. Fan the door three times from 10 cm. Lift the lid, move the cover onto A, close the lid. Try only B. Then remove the cover, close the lid and try A + B.
-  - ✅ Record which fringes move out. Use a dash if neither does.
-rows: [Open, My guess, Moves out]
+  - Draw a door and windows A and B on the box. 🧑 An adult cuts them out. You cut out the fan and the cover.
+  - 🟨 Tape a fringe above each window. Tape the cover inside over B. Put the lid on.
+  - Now only A is open. Make a guess. From 10 cm, fan the door three times.
+  - ✅ Record which fringes bent outwards. Move the cover to A and fan again. The third time, leave it out.
+rows: [Open, My guess, Points out]
 variants: [A, B, A + B]
-reason: Air from the door seeks a way out through an open window and bends its fringes. A covered window blocks it, so those fringes stay still. That is a draught.
-help: Cut the openings away from the child. Use a table out of draughts.
+reason: The fan pushes air in at the door. It leaves by the open window and bends the fringe. The cover blocks its way. Was your guess right? Hold a tissue strip by the gap under a room door. Which way does it bend?
+help: Cut the box openings yourself, away from the child. Use a table out of draughts.
 challenges:
-  - Call the window that flutters out.
-  - Count your correct guesses.
-  - Predict fringe A with both open.
+  child: Open A + B. Which fringe bends more?
+  teen: Change only the fan distance, to 20 cm. What will fringe A do? Guess and check.
+easier: A younger helper watches the fringes and calls “out!” when they bend.
+next: A fan blew indoors. What will the wind show outside?
 how: 🛠️ Build a house
 why: 💡 Understand the airflow
 test: 🧪 Pick a window
@@ -31,18 +32,36 @@ improve: 🚀 Improve the house
 gap: Fan distance
 construction:
   - [
-      "Mark the openings",
-      "On the long wall mark a 6 × 6 cm door at bottom left and window A on the right. Centre B on the right end wall. Both windows are 4 × 3 cm with sills 5 cm above the base.",
+      "Draw the door and windows",
+      "Draw the door and window A on the long wall and window B on the short wall to its right. The door stands on the base of the box. Both windows are 4 cm wide, 3 cm high and start 5 cm above the base.",
     ]
   - [
-      "Hang the fringes",
-      "🧑 An adult cuts out the openings and snips the tissue into fringes. Tape them above both windows on the outside. Leave four strips hanging 2 cm down at each window.",
+      "Cut out the parts",
+      "🧑 An adult cuts out the door and both windows. Meanwhile, cut a 10 × 10 cm fan and a 5 × 4 cm cover from thin card.",
     ]
   - [
-      "Fit the covers inside",
-      "🧑 Ask an adult to cut two 5 × 4 cm card covers and a card fan. Take off the lid. Hold each cover against the inside of a window. It should overlap all four edges.",
+      "Snip the fringes",
+      "Cut two 4 × 3 cm pieces of tissue. Make three snips 2 cm long in each. Leave 1 cm whole at the top. Do you have four strips?",
     ]
   - [
-      "Close the lid",
-      "Tape a cover inside over B. Leave A open. For the next trial move the cover to A. Close the lid and check the fringes hang freely. On a draught-free table, measure 10 cm from the door for the fan. Predict fringe A’s motion after opening B. Fan three times from 10 cm with only A, let the fringes settle and open B.",
+      "Tape on the fringes",
+      "Lay the whole edge of a fringe on the outside, just above window A. Tape over it. The strips hang across the window and the tape does not touch them. Tape a fringe above B the same way. Blow on them. Do they move freely?",
     ]
+  - [
+      "Cover window B",
+      "The lid is still off. Hold the cover against window B from inside. The dashed line shows the window beneath it. The cover overlaps on every side. Tape it down at both sides.",
+    ]
+  - [
+      "Put the lid on",
+      "Press the lid down all round. Stick a strip of tape on the table 10 cm from the door. You will fan from there.",
+    ]
+  - [
+      "Wave the fan",
+      "Stand the fan on the strip of tape. Give three short waves towards the door and watch the fringes. Record A, B, both or a dash. Wait until the fringes stop. Then take off the lid, move the cover to A and put the lid back. The third time, leave the cover out.",
+    ]
+checks:
+  - [
+      Fringes on the covered window move,
+      Air is going round the house too. Aim at the middle of the door and wave more gently.,
+    ]
+  - [No fringes move, Close the gap under the lid. Then try a stronger wave.]

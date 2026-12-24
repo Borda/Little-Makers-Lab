@@ -85,6 +85,7 @@ def _cabin(d, straw, tape):
     if abs(centre.x) > 1e-5 or abs(centre.y) > 1e-5 or centre.z >= roof:
         raise ValueError("The paper cabin must balance directly below the centred straw")
 
+    zoom = width / 6
     for i, (skin, shirt) in enumerate(portrait_colours):
         colours = [
             material(f"Portrait {i} {name}", rgb, (12, 12, 12), 0.003)
@@ -93,17 +94,18 @@ def _cabin(d, straw, tape):
         x = (i - 1) * width * 0.30
         for direction in (-1, 1):
             y = direction * depth / 2
-            pane = box("White window", (x, y, middle + 0.25), (1.42, 0.02, 1.65), white, 0.045)
+            pane = box("White window", (x, y, middle + 0.25 * zoom), (1.42 * zoom, 0.02, 1.65 * zoom), white, 0.045)
             pane.parent = straw
             for name, dx, z, w, h, color in (
-                ("Shoulders", 0, middle - 0.12, 0.83, 0.43, colours[1]),
-                ("Face", 0, middle + 0.32, 0.55, 0.66, colours[0]),
-                ("Hair", 0, middle + 0.57, 0.56, 0.17, ink),
-                ("Left eye", -0.11, middle + 0.37, 0.06, 0.075, ink),
-                ("Right eye", 0.11, middle + 0.37, 0.06, 0.075, ink),
-                ("Smile", 0, middle + 0.20, 0.15, 0.05, ink),
+                ("Shoulders", 0, -0.12, 0.83, 0.43, colours[1]),
+                ("Face", 0, 0.32, 0.55, 0.66, colours[0]),
+                ("Hair", 0, 0.57, 0.56, 0.17, ink),
+                ("Left eye", -0.11, 0.37, 0.06, 0.075, ink),
+                ("Right eye", 0.11, 0.37, 0.06, 0.075, ink),
+                ("Smile", 0, 0.20, 0.15, 0.05, ink),
             ):
-                mark = box(name, (x + dx, y + direction * 0.018, z), (w, 0.011, h), color, min(w, h) * 0.15)
+                centre = (x + dx * zoom, y + direction * 0.018, middle + z * zoom)
+                mark = box(name, centre, (w * zoom, 0.011, h * zoom), color, min(w, h) * 0.15)
                 mark.parent = straw
 
     # Show each paper join as a narrow strip wrapped across both touching faces.

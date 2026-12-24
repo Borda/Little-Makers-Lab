@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: spring-wave
 views:
-  preview: { position: [-10, -85, 100], target: [0, 0, 2], scale: 99, size: [1440, 640] }
-  lab: { position: [-5, -55, 96], target: [0, 0, 2], scale: 94, size: [1440, 640] }
+  preview: { position: [-14, -62, 34], target: [0, 0, 5.5], scale: 44, size: [1440, 640] }
+  lab: { position: [-3, -70, 46], target: [0, 0, 3], scale: 87, size: [1440, 640] }
 minutes: 20
 age: 7–12
+next: rope-nodes
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 80 cm
 comparison: drawings/travelling-pulse.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

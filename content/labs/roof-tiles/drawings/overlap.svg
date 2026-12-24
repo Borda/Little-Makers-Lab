@@ -1,20 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="114" viewBox="0 0 500 114">
-  <!-- Whole side profiles. Exaggerate layer thickness to make the two edges legible. -->
-  <g stroke="#153449" stroke-width="4" stroke-linejoin="round">
-    <g transform="translate(36 36) rotate(17)">
-      <rect x="60" y="22" width="90" height="10" fill="#FFF2CC"/>
-      <rect x="90" y="10" width="120" height="12" fill="#819DB2"/>
-      <rect x="0" y="-2" width="120" height="12" fill="#ECF4F7"/>
-      <path d="M38 -21H97L85 -31M97 -21L85 -11" stroke="#1C62A4" stroke-width="6" fill="none"/>
-    </g>
-    <g transform="translate(288 36) rotate(17)">
-      <rect x="60" y="22" width="90" height="10" fill="#FFF2CC"/>
-      <rect x="0" y="10" width="120" height="12" fill="#ECF4F7"/>
-      <rect x="90" y="-2" width="120" height="12" fill="#819DB2"/>
-      <path d="M38 -9H78L66 -19M78 -9L66 1" stroke="#1C62A4" stroke-width="6" fill="none"/>
-    </g>
-    <path d="M69 4Q45 41 69 41Q93 41 69 4ZM321 16Q297 53 321 53Q345 53 321 16Z" fill="#56C7F3" stroke="#1C62A4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Side view of both joints with a drop above the joint</title>
+  <g transform="translate(140 72) rotate(17)">
+    <rect x="-45" y="-8" width="90" height="8" rx="1" fill="#FFF3D0" stroke="#4A6273" stroke-width="1.6"/>
+    <rect x="-105" y="-24" width="120" height="8" rx="1" fill="#EAF1F5" stroke="#4A6273" stroke-width="1.6"/>
+    <rect x="-15" y="-16" width="120" height="8" rx="1" fill="#A9BBC7" stroke="#4A6273" stroke-width="1.6"/>
+    <path d="M-46 -34L-24 -34M-31.43 -39.08L-24 -34L-31.43 -28.92" fill="none" stroke="#066E69" stroke-width="4"/>
   </g>
-  <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" fill="#153449" x="4" y="48">A</text>
-  <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" fill="#153449" x="256" y="48">B</text>
+  <path d="M82.0 0.4C86.2 8.8 91.8 13.0 91.8 20.0A9.8 9.8 0 0 1 72.2 20.0C72.2 13.0 77.8 8.8 82.0 0.4Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <text data-role="part" x="40" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">A</text>
+  <g transform="translate(390 72) rotate(17)">
+    <rect x="-45" y="-8" width="90" height="8" rx="1" fill="#FFF3D0" stroke="#4A6273" stroke-width="1.6"/>
+    <rect x="-105" y="-16" width="120" height="8" rx="1" fill="#EAF1F5" stroke="#4A6273" stroke-width="1.6"/>
+    <rect x="-15" y="-24" width="120" height="8" rx="1" fill="#A9BBC7" stroke="#4A6273" stroke-width="1.6"/>
+    <path d="M-46 -26L-24 -26M-31.43 -31.08L-24 -26L-31.43 -20.92" fill="none" stroke="#066E69" stroke-width="4"/>
+  </g>
+  <path d="M329.6 8.0C333.8 16.4 339.4 20.6 339.4 27.6A9.8 9.8 0 0 1 319.8 27.6C319.8 20.6 325.4 16.4 329.6 8.0Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <text data-role="part" x="290" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
 </svg>

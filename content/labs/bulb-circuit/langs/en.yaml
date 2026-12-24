@@ -1,46 +1,47 @@
 title: A bulb circuit
-question: 🔮 Predict – Can one wire light the bulb?
+question: 🔮 Predict – When will the bulb light?
 materials:
-  - item: 📄 1 sheet of paper
+  - item: 📄 1 sheet of A4 paper
     alternative: back of a leaflet
-  - item: 🔋 1 AA battery
-    detail: 1.5 V, for the kit only
+  - item: 🔋 1 alkaline AA
+    detail: 1.5 V, for the kit only
 tools:
-  - item: ✏️ 1 pencil
-  - item: 🔆 Optional borrowed kit
-    detail: protected AA holder, 2 insulated wires, 1.5 V bulb in a socket
+  - item: ✏️ 1 pencil and 📏 ruler
+  - item: 🔆 Borrowed kit (optional)
+    detail: protected AA holder, 2 insulated wires, socketed 1.5 V bulb
 steps:
-  - "Copy the three circuits. The crossed circle is the bulb. Write your guesses. Choose a path for your messenger."
-  - Trace from plus through the bulb to minus. Stop at a gap.
-  - 🧑 An adult tests each circuit separately. You only watch the bulb.
-  - ✅ Record when you reach minus. With a kit, record when the bulb lights separately.
-rows: [Wires, My guess, Pencil path]
-variants: [Left only, Both, Right only]
-reason: A gap breaks the path for current, so the bulb goes out. A torch switch breaks the circuit in the same way.
-help: Wire it yourself on a dry table. No mains or direct links between poles. Fit AA briefly as marked. Remove it before each change. Stop if warm.
+  - "Draw the three circuits shown. The crossed circle is the bulb. Guess in the table which would light."
+  - "Choose a circuit. Move your pencil from + through the bulb to −. Stop at a gap. Write “to −” or “gap”. Trace the other two."
+  - "Do you have a kit? 🧑 An adult tests the circuits one by one. You watch the bulb."
+  - "✅ Draw rays around the bulb that lit. Without a kit, choose the one where your pencil reached −."
+rows: [Circuit, My guess, Pencil path]
+variants: [Gap on the right, No gap, Gap on the left]
+reason: Current flows only if the path from + to − has no gap. One gap stops the whole circuit, so the bulb stays dark. Your pencil reaches the gap, but the current never starts. A torch switch makes a gap too. Was your guess right?
+help: Wire it yourselves, dry, without the AA. Insert it briefly as marked. Remove it before a change. Never use a wall outlet or join the poles. Stop if warm.
+easier: A younger child follows one circuit with a finger and calls stop at a gap.
+next: A gap stopped the current. Make one with a peg.
 challenges:
-  - "Call the end of the journey. Can the pencil reach minus?"
-  - "How many diagrams stop the messenger at a gap?"
-  - "Predict whether moving the only gap next to the battery lets the pencil through. Start at plus again."
+  child: "Measure from + to the gap in both circuits. How many cm differ?"
+  teen: "Draw a circuit with a gap between two bulbs. How many would light? Trace it."
 how: 🛠️ Build a paper circuit
-why: 💡 Understand the path
+why: 💡 Understand the circuit
 test: 🧪 Test three paths
 improve: 🚀 Improve your drawing
 gap: In the holder
 construction:
   - [
       "Draw the parts",
-      "Lay your paper sideways on a dry table. Draw three batteries in a row, − on the left and + on the right. Above each draw a circle with a cross and a contact dot on each side.",
+      "Lay the paper sideways. Near the bottom draw a 4 × 2 cm battery, − on the left, + on the right. Draw a crossed circle 2 cm wide, 3 cm higher. Add a dot on a short line at each side. Draw the same set twice more, with 5 cm between batteries.",
     ]
   - [
       "Add the wires",
-      "On the left connect only minus to the left dot. On the right connect only plus to the right dot. Draw both wires in the middle picture. Leave clear gaps at unused dots.",
+      "From each dot draw a line 2 cm sideways, down and in to the battery. In the first circuit leave out 1 cm at the right dot, in the third 1 cm at the left dot. These are the gaps. The middle circuit has no gap.",
     ]
   - [
-      "Lay out the kit",
-      "🧑 Have a kit? An adult sets out the empty holder and a 1.5 V bulb in its socket. Point to where the two insulated wires go. Without a kit, point to their ends on paper.",
+      "Wire the first circuit",
+      "Show the adult where the gap is on your paper. 🧑 The adult leaves the holder empty and runs both wires from it. They plug the left one into the socket. They keep the end of the right one at least 1 cm from its contact.",
     ]
   - [
-      "Check the connections",
-      "🧑 In the middle drawing an adult connects each terminal of the empty holder to a different socket contact. Then they test all three drawings separately on page one. They remove the AA before each change. You only watch.",
+      "Put in the battery",
+      "🧑 The adult puts in the AA with + at + and − at −. You watch the bulb. 🧑 The adult takes the AA out at once. They test both wires in the same way, then only the right one.",
     ]

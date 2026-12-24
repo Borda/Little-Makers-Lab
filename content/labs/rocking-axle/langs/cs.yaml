@@ -1,57 +1,93 @@
 title: Výkyvná náprava
-question: 🔮 Odhadni – Kolik kol dosedne?
+question: 🔮 Odhadni – Auto stojí jedním kolem na kostce. Kolik kol se něčeho dotýká?
 materials:
-  - item: 📦 Karton 12 × 6 cm, odřezky, páska
+  - item: 📦 2 kusy kartonu z krabice
+    detail: 12 × 6 cm
   - item: 🧢 4 stejná víčka
-    detail: Ø asi 4 cm
-  - item: 🥤 3 kusy brčka (8, 8, 2 cm)
-  - item: 🪵 3 špejle (9,6, 9,6, 4 cm)
+    detail: Ø 4 cm, třeba od mléka
+  - item: 🥤 Rovné brčko a 🟨 páska
+    detail: díly 8, 8 a 2 cm
+  - item: 🪵 2 špejle a 📄 čtvrtka
+    detail: 8 × 4 cm
 tools:
-  - item: ✂️ Nůžky, pravítko, fix
-  - item: 🧑 Šídlo pro dospělého
-  - item: 🧱 Podložka vysoká 1 cm
+  - item: ✂️ Nůžky, 📏 pravítko a 🖊️ fix
+  - item: 🧱 Kostka vysoká 1 cm
+  - item: 🪛 Šídlo, 🗜️ štípací kleště a 🟧 smirkový papír
+    detail: pro dospělého
 steps:
-  - 🧑 Máš auto na gumičku? Přejdi na Vylepšení. Jinak s dospělým sestav kola podle návodu.
-  - Na brčka přilep proužky 6 × 1,3 cm. Slep karton na 8 mm a přilep vlevo pod desku. Na něj dej zadní nápravu. Mezera u kol 1,5 mm.
-  - Vsuň čep do krátkého brčka. Vzadu ho oviň páskou, vpředu přilep k přednímu dílu. Brčko přilep podélně na karton 2 × 1 cm, silný 4 mm.
-  - Přidrž zadní kola. Počítej kola na stole i na podložce. Na rovině zablokuj výkyv dvěma páskami mimo kola. Podlož stejné kolo.
+  - 🧑 Dospělý zkrátí špejle a propíchne víčka. Nastříhej karton a brčko. Slož dvě nápravy.
+  - Na levý konec desky slep čtyři proužky na sebe. Navrch přilep nápravu.
+  - Na pátý proužek přilep krátkou špejli jako čep. Navlékni krátké brčko a připoj druhou nápravu. K desce přilep jen krátké brčko.
+  - Tipni si. Přitlač zadek auta ke stolu a spočítej opřená kola. ✅ Podlož jedno přední kolo a počítej znovu, i to na kostce. Pak nápravu zajisti páskou. Uvolní se díl? Přestaň.
 rows: [Náprava, Můj tip, Počet kol]
-variants: ["Volná, rovina", "Volná, podložka", "Pevná, podložka"]
-reason: Čep nakloní přední nápravu, a tak dosednou všechna kola. Pevná náprava se nenaklání.
-help: Propíchněte středy víček. Zkraťte a začistěte špejle. Malé díly mimo dosah batolat. Povolí-li díl, zastavte.
+variants: ["Volná, bez kostky", "Volná, kostka", "Zajištěná, kostka"]
+reason: Volná náprava se na čepu nakloní, a tak druhé kolo dosáhne na stůl. Páska ji drží, a proto kolo visí. Vyšel ti tip? Postav židli na hrboly. Kolik noh se opře?
+help: Propíchněte víčka na podložce. Zkraťte a zahlaďte špejle. Malé díly držte dál od batolat. Když se díl uvolní, zastavte.
 challenges:
-  - "Ohni kabinu z odřezku. Přilep ji. Uvolni výkyv a jeď."
-  - "Porovnej dotyky u volné a pevné nápravy."
-  - "Volná náprava. Tipni a spočítej dotyky u druhého kola na podložce."
+  child: Zajisti nápravu. Změř mezeru pod visícím kolem. Je vysoká jako kostka?
+  teen: Uvolni nápravu a zvyšuj kostku kartonem. Tipni, kdy začne kolo viset.
+easier: Mladší pomocník nakreslí na kabinu okna a ukáže kolo, které visí.
+next: Náprava se už kývá. Teď s ní zatoč kolem kelímku.
 how: 🛠️ Sestav nápravy
 why: 💡 Pochop výkyv
-test: "🧪 Převez cestující přes hrbol"
+test: "🧪 Spočítej opřená kola"
 improve: 🚀 Vylepši podvozek
-gap: Výška podložky
+gap: Výška kostky
 construction:
   - [
-      "Navlékni čtyři kola",
-      "🧑 Dospělý začistí špejle a propíchne středy víček. Dvě špejle po 9,6 cm prostrč brčky po 8 cm. Natlač víčka. Mezi každým víčkem a brčkem nech 1,5 mm. Točí se kola? 💡 Stejnou mezeru zkus na obou koncích.",
+      "Nasaď kola",
+      "🧑 Dospělý zkrátí špejle na 10, 10 a 5 cm, zahladí konce a propíchne středy víček. Nastříhej brčko na 8, 8 a 2 cm. Dlouhou špejli prostrč brčkem 8 cm. Na oba konce natlač víčka dnem k brčku. U každého nech mezeru 2 mm. Stejně slož druhou nápravu. Točí se kola?",
     ]
   - [
-      "Upevni zadní nápravu",
-      "Přilep na každé brčko podél něj proužek 6 × 1,3 cm. Otoč desku spodkem vzhůru. Vyznač čáry 1 cm od konců. Na levou přilep stejně velké proužky do výšky 8 mm a na ně zadní nápravu.",
+      "Naskládej čtyři proužky",
+      "Jeden kus kartonu je deska. Druhý rozstříhej na šest proužků širokých 2 cm. Kousek pásky smotej lepem ven. Přilep jím první proužek zarovnaný s levým koncem desky. Stejně na něj přilep další tři. Drží sloupek pevně?",
     ]
   - [
-      "Nasaď výkyvný čep",
-      "Na pravou čáru polož přední díl. Přilep na něj jen konec čepu 4 cm. Navlékni brčko 2 cm. Za ním omotej čep páskou. Pod brčko vlep karton 2 × 1 cm silný 4 mm. Přilep brčko, čep nech volný.",
+      "Přilep zadní nápravu",
+      "Polož brčko první nápravy doprostřed sloupku. Kola se opřou o stůl, proto desku k brčku nadzvedni. Přelep brčko na dvou místech páskou až na sloupek. Kola nech volná. Točí se?",
     ]
   - [
-      "Prověř volný výkyv",
-      "Otoč vozík na kola. Přidrž zadní kola na stole. Podlož jedno přední kolo. Čep se má v brčku pootočit. Pak na rovině přelep oba konce předního proužku k desce. Zkus stejnou překážku. 💥 Které kolo teď visí ve vzduchu?",
+      "Přilep čep na proužek",
+      "Na pátém proužku vyznač střed, 3 cm od kraje. Polož tam krátkou špejli napříč. Jeden konec zarovnej s hranou proužku, druhý přečnívá o 3 cm. Přelep špejli jen na proužku. Teď je z ní čep.",
     ]
+  - [
+      "Navlékni krátké brčko",
+      "Nasuň brčko dlouhé 2 cm na volný konec čepu. Na obou stranách brčka nech škvírku. Za brčkem omotej čep úzkým páskem pásky. Ta brčko nepustí ven. Točí se brčko na čepu?",
+    ]
+  - [
+      "Spoj čep s přední nápravou",
+      "Postav druhou nápravu na kola. Na její dlouhé brčko polož proužek čepem nahoru. Oba konce proužku k brčku přelep páskou. Čepu se páska nedotýká.",
+    ]
+  - [
+      "Připrav místo pro čep",
+      "Přední nápravu otoč čepem dolů a proužek zarovnej s pravým koncem desky. Podívej se, kam sahá krátké brčko. Tam přilep kousek 2 × 1 cm ze šestého proužku. Krátké brčko na něj polož.",
+    ]
+  - [
+      "Přilep krátké brčko",
+      "Nadzvedni desku, až se kousek kartonu dotkne krátkého brčka. Přelep ho páskou až na desku. Nepřilep čep ani proužek. 💡 Čep se musí v brčku volně otáčet.",
+    ]
+  - [
+      "Zhoupni nápravou",
+      "Otoč auto na kola. Jednou rukou drž desku. Druhou lehce zatlač na jedno přední kolo, pak na druhé. Kývá se náprava na obě strany?",
+    ]
+  - [
+      "Přidej kabinu",
+      "Na čtvrtku nakresli dvě čáry, 2 cm a 5 cm od kraje. Nakresli okno. Ohni čtvrtku podle čar. Oba konce přilep na desku oknem dopředu.",
+    ]
+  - [
+      "Zajisti nápravu",
+      "Udělej to až po dvou pokusech s volnou nápravou. Postav auto na rovný stůl. Desku a proužek pod ní vpředu spoj dvěma páskami, každou na jedné straně čepu. 💥 Podlož stejné kolo. Které teď visí?",
+    ]
+checks:
+  - [Náprava se nekývá, "Páska drží i čep nebo proužek. Odlep ji a znovu přilep jen krátké brčko."]
+  - [Kolo se netočí, "Víčko se opírá o brčko. Odtáhni ho, ať je mezi nimi mezera 2 mm."]
 extension_title: Druhý život autíčka
-extension_question: "Máš už Autíčko na gumičku? Vynech první dva kroky stavby. Obě nápravy s koly už máš. Změníš jen uchycení přední."
-extension_supplies: "Asi 15 min navíc · páska, karton 6 × 1,3 cm, podložka 2 × 1 cm silná 4 mm, brčko 2 cm a čep 4 cm. 🧑 Dospělý čep zkrátí a začistí."
+extension_question: "Máš už Autíčko na gumičku? Obě nápravy s koly už máš. Změníš jen uchycení přední."
+extension_supplies: "Asi 20 min navíc · páska, karton 6 × 2 cm a 2 × 1 cm, brčko 2 cm a špejle 5 cm. 🧑 Dospělý špejli zkrátí a zahladí."
 extension_skill: "Přestavíš podvozek 16 × 8 cm. Zůstane ti zadní náprava i všechna čtyři kola o průměru 5 cm. Zkus předem ukázat, co se bude kývat."
 extension_step1: "Nech gumičku pomalu odvinout. Odlep patky a sejmi karoserii, pokud ji máš. Sundej gumičku i kolíček. Otoč auto spodkem vzhůru, výřezem vlevo. Pásku u zadních kol nech na místě."
-extension_step2: "Odlep jen přední brčko s osou a koly. Přilep podél jeho středu proužek 6 × 1,3 cm. Vrať celou nápravu na původní čáru 2 cm od pravého okraje."
-extension_step3: "Podle kroku 3 na předchozí straně přidej čep, brčko a podložku. Podložka překryje otvor po kolíčku. Vycentruj osy, aby u kol zůstaly mezery 4 mm."
-extension_test: "Otoč auto na kola. Pokud při výkyvu drhnou, vycentruj je znovu. Bez gumičky zopakuj tři zkoušky z tabulky se stejnou podložkou 1 cm."
-extension_reason: "Čep zvedne příď a dovolí přední nápravě naklánět se. Zadní kola se dál otáčejí, ale zadní náprava se nekýve."
-extension_prompt: "Nakresli, kde se jedno kolo odlepí od země, když výkyv zajistíš páskou."
+extension_step2: "Odlep jen přední brčko s osou a koly. Podle kroků 4, 5 a 6 Stavby krok za krokem mu přidej proužek s čepem a krátkým brčkem."
+extension_step3: "Otoč nápravu čepem dolů a vrať ji na původní čáru 2 cm od pravého okraje. Podle kroků 7 a 8 přilep krátké brčko. Kousek kartonu překryje otvor po kolíčku. U kol nech mezery 4 mm."
+extension_test: "Otoč auto na kola. Pokud při výkyvu drhnou, posuň osu doprostřed. Bez gumičky zopakuj tři pokusy z tabulky se stejnou kostkou."
+extension_reason: "Přední náprava se teď otáčí na čepu, a tak se nakloní podle země. Zadní náprava je přilepená k desce, takže se nekýve. Její kola se točí dál."
+extension_prompt: "Nakresli, kde se jedno kolo odlepí od země, když nápravu zajistíš páskou."

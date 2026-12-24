@@ -2,25 +2,28 @@ title: Uncoupled carriages
 question: 🔮 Predict – When do the carriages meet on their own?
 materials:
   - item: 🟨 Masking tape
+    detail: 2 pieces of 8 cm, 1 short
 tools:
-  - item: 🛒 2 matching carriages
-    alternative: free-rolling toy cars
-  - item: 🧲 2 large weak bar magnets
-    detail: case, N and S ends
-  - item: 📏 Ruler and ✏️ pencil
+  - item: 🛒 2 matching flat carriages
+    detail: about 7 cm
+    alternative: flat-roofed toy cars
+  - item: 🧲 2 weak N–S bar magnets
+    detail: 8 cm, in cases
+  - item: 📏 Plastic ruler and ✏️ pencil
 steps:
-  - Tape magnets lengthwise as shown. 🧑 An adult checks cases and tape.
-  - "Name the station at the held wagon. Line up the ends 1 cm apart as shown on a level floor. Predict motion."
-  - 🧑 An adult holds one. Release the other, no push. Write closer, away or still.
-  - For N–N turn only the right magnet half a turn; for S–S turn both. Tape them, set a 1 cm gap.
+  - Tape one magnet lengthwise onto each carriage. 🧑 An adult checks the cases and tape.
+  - "Write a station name on the short tape. Stick it to the floor. 🧑 An adult holds the first carriage there. You hold the second: its S end faces N, 1 cm apart."
+  - "Write your guess: closer, away or still. Let go of the second carriage, no push. Write its motion."
+  - For N–N turn the second carriage. For S–S then turn both. Measure 1 cm and guess again each time.
 rows: [Ends, My guess, Motion]
 variants: [N–S, N–N, S–S]
-reason: Matching poles push apart; different poles pull together. So the carriages approach at N–S and push away at N–N and S–S. A magnetic bag clasp closes only on the right side.
-help: Supervise. Use large weak magnets in sealed cases. Cracked case or loose part? Stop. Nothing in mouths.
+reason: Different magnet ends (poles) attract, so at N–S the carriage came closer. Matching ends repel, so at N–N and S–S it left. Were you right? A compass’s N end is pulled to a magnet’s S end too.
+help: Supervise. Only large weak magnets in cases. Cracked case or loose part? Stop. Fingers out of the gap. Nothing in mouths. Magnet swallowed? See a doctor at once.
+easier: A younger helper calls “to the station”, “away from it” or “still”.
+next: You turn magnets. See the whole Earth turn one!
 challenges:
-  - "Call ‘towards’, ‘away’ or ‘still’."
-  - "How many runs went away?"
-  - "Predict from 2 cm. Same poles, no push."
+  child: Measure the gap after N–N and S–S. How much do they differ?
+  teen: Start N–N from 2 cm. Guess how much the final gap changes.
 how: 🛠️ Set up carriages
 why: 💡 How poles interact
 test: 🧪 Compare three pairs
@@ -28,18 +31,21 @@ improve: 🚀 Improve the test
 gap: Starting gap
 construction:
   - [
-      "Prepare carriages",
-      "🧑 With an adult, pick two matching carriages and two large weak magnets in sturdy cases. The adult checks both cases. Never use a cracked magnet.",
+      "Lay the magnets",
+      "🧑 An adult checks the cases. Use carriages with no magnets of their own. Never use a cracked magnet. Lay a magnet lengthwise in the middle of each carriage. Both ends of the magnet stick out a little. The N ends point the same way.",
     ]
   - [
-      "Aim the ends",
-      "Lay a magnet along each carriage. On the left one, let the N end stick out right; on the right one, the S end out left. The ends face each other.",
-    ]
-  - [
-      "Tape magnets on",
-      "Tape a strip over each magnet's middle and down the sides. Keep letters visible. 🧑 An adult checks the magnets hold and the tape clears the wheels.",
+      "Tape the magnets",
+      "Tear off 8 cm of tape and stick it across the magnet. Smooth the ends onto the carriage on both sides. Keep the letters visible. Tape the second magnet the same way. 🧑 An adult checks that the magnets hold and the tape does not rub the wheels.",
     ]
   - [
       "Measure the gap",
-      "Line up the carriages on a level floor. 🧑 An adult holds the first. Measure 1 cm between the magnet ends. Hold the second and put the ruler aside.",
+      "Find a hard floor where a carriage stays still. 🧑 An adult holds the first by the station. Lay the ruler right against the magnets. Put zero at the N end. Move the S end of the second carriage to 1 cm. Hold it and put the ruler away.",
     ]
+  - [
+      "Turn the carriage",
+      "Pull joined carriages apart with the adult. Lift the second and turn it half a turn with its magnet. Now N faces N. Put the first back by the station and measure 1 cm again. For S–S then turn both.",
+    ]
+checks:
+  - ["The tape rubs a wheel", "Stick it straight between the wheels. Still stuck? Try all three pairs from 5 mm."]
+  - ["The carriages are not in line", "Point the magnets exactly at each other. Measure the gap again."]

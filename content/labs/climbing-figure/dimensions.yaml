@@ -1,13 +1,14 @@
 # Centimetres, except the straw angle in degrees.
-figure: [10, 12, 0.18]
-figure_centre_height: 15
-straw_length: 4
+figure: [15, 18, 0.1]
+figure_centre_height: 16
+straw_length: 5
 straw_angle: 30
 straw_inner_diameter: 0.46
 straw_outer_diameter: 0.62
-straw_spacing: 5.2
+straw_spacing: 6
+straw_centre_rise: 0.8
 cord_diameter: 0.22
-cord_length: 40
-support_height: 31
-anchor_spacing: 3
+cord_length: 50
+support_height: 40
+anchor_spacing: 4
 pencil: [18, 0.72]

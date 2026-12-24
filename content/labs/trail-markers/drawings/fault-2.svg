@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>The box stands crooked and far from the lines</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#DDE7EB"/>
+  <path d="M10 0H390Q400 0 400 10V204H0V10Q0 0 10 0Z" fill="#B9CDD5"/>
+  <rect x="0" y="196" width="400" height="9" rx="0" fill="#93ADB8"/>
+  <path d="M36 0V196H362.7V0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M124 196V42H234" fill="none" stroke="#153449" stroke-width="4"/>
+  <circle cx="124" cy="196" r="6" fill="#153449"/>
+  <circle cx="146" cy="42" r="5.5" fill="#153449"/>
+  <circle cx="168" cy="42" r="5.5" fill="#153449"/>
+  <circle cx="201" cy="42" r="5.5" fill="#153449"/>
+  <g transform="translate(247.2 143.2) rotate(17)">
+    <rect x="-55" y="-55" width="110" height="110" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <rect x="-53.5" y="-11" width="107" height="22" rx="0" fill="#F6DFB5"/>
+    <path d="M-55.0 -11H55.0M-55.0 11H55.0" fill="none" stroke="#B98B52" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,8 +1,8 @@
 """Model the paper buzzer and measure its finger and vent clearances.
 
-Purpose: Check the assembled instrument and all three listening positions before illustrating the card.
+Purpose: Check the assembled instrument and the room for a finger on its hole before illustrating the card.
 Scope: Read centimetres from the studio's prepared geometry. The square is represented by a flat membrane and
-    an idealised pleated skirt. The fingertip is a temporary probe. No membrane dynamics or sound are simulated.
+    an idealised pleated skirt. The fingertip is a temporary flat probe over the vent. No membrane dynamics or sound are simulated.
 Usage: Run make model paper-kazoo or make render paper-kazoo at the repository root.
 Outputs: Leave the instrument on a blue table in the Blender studio and print the measured clearances.
 Failure: Raise ValueError for a blocked hole, poor paper fit or incorrect fingertip position before saving.
@@ -34,7 +34,7 @@ def _shell(name, rings, finish, cap=False):
 
 
 def _check_fit(d, tube, paper, band):
-    """Measure the open bore, vent, paper overlap, band seat and fingertip gaps in local coordinates."""
+    """Measure the open bore, vent, paper overlap, band seat and room for a fingertip in local coordinates."""
 
     def check(label, actual, expected):
         """Allow for Blender's single precision in centimetres."""
@@ -63,21 +63,13 @@ def _check_fit(d, tube, paper, band):
     check("Band seat", seat, d["diameter"] / 2 + d["paper_thickness"])
     surface = paper.data.polygons[0].center.x
     check("Membrane at rim", surface - rim, d["paper_thickness"])
+    # A fingertip centred on the vent must cover it and stay clear of the paper.
     radius = d["finger_radius"]
-    if radius >= point.y:
-        raise ValueError("The fingertip must fit inside the free span")
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=radius)
-    finger = bpy.context.object
-    for gap in (1, 0, 1):
-        finger.location.x = surface + radius + gap
-        bpy.context.view_layer.update()
-        tip = min((finger.matrix_world @ v.co for v in finger.data.vertices), key=lambda p: p.x)
-        hit, contact, _, _ = paper.ray_cast(finger.location, (-1, 0, 0))
-        if not hit:
-            raise ValueError("Missing paper at the centre")
-        check("Finger clearance", tip.x - contact.x, gap)
-        print(f"Fingertip to membrane: {tip.x - contact.x:.3f} cm")
-    bpy.data.objects.remove(finger, do_unlink=True)
+    overlap = radius - d["hole"] / 2
+    room = min(v.co.x for v in paper.data.vertices) - (max(hole) + min(hole)) / 2 - radius
+    if overlap <= 0 or room <= 0:
+        raise ValueError("The fingertip must cover the vent without touching the paper")
+    print(f"Fingertip over the vent: {overlap:.3f} cm past its edge, {room:.3f} cm clear of the paper")
     print(f"Vent centre {rim:g} cm from rim, paper clearance {clearance:.3f} cm, band radius {seat:g} cm")
 
 

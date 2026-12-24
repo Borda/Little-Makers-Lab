@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw the arrow in the middle of the upper part, then fold the foot back so that the card stands</title>
+  <rect x="4" y="4" width="392" height="242" rx="10" fill="#EFF6F9"/>
+  <rect x="96" y="20" width="140" height="210" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.2"/>
+  <rect x="97" y="160" width="138" height="69" rx="0" fill="#D9E4EA"/>
+  <path d="M96.0 160.0L104.6 160.0M110.6 160.0L119.2 160.0M125.2 160.0L133.8 160.0M139.8 160.0L148.4 160.0M154.4 160.0L163.0 160.0M169.0 160.0L177.6 160.0M183.6 160.0L192.2 160.0M198.2 160.0L206.8 160.0M212.8 160.0L221.4 160.0M227.4 160.0L236.0 160.0" fill="none" stroke="#4A6273" stroke-width="2.2" stroke-linecap="butt"/>
+  <path d="M152.9 86.8L166.9 86.8L166.9 79.8L179.1 90.0L166.9 100.2L166.9 93.2L152.9 93.2Z" fill="#1F4E86" stroke="#1F4E86" stroke-width="1"/>
+  <g data-role="dimension">
+    <path d="M84 90L84 158M90 90L78 90M90 158L78 158" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="42" y="135" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M84 162L84 230M90 162L78 162M90 230L78 230" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="42" y="205" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M152.9 72.5L179.1 72.5M152.9 66.5L152.9 78.5M179.1 66.5L179.1 78.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="166" y="62" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 mm</text>
+  </g>
+  <path d="M244 128L266 128M256.9 121.8L266 128L256.9 134.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M275.6 156.1L360.4 175.9L386.9 160.0L302.1 140.2Z" fill="#D9E4EA" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M275.6 156.1L360.4 175.9L360.4 83.2L275.6 63.4Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M310.0 115.7L318.5 117.7L318.5 113.0L326.0 121.5L318.5 126.5L318.5 121.9L310.0 119.9Z" fill="#1F4E86" stroke="#1F4E86" stroke-width="1"/>
+</svg>

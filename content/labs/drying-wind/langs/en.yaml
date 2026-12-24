@@ -1,29 +1,48 @@
 title: Drying in the wind
-question: 🔮 Predict – Which wet patch is smaller after 5 min?
+question: 🔮 Predict – How much of a wet stripe is left when you fan it for 2 min?
 materials:
-  - item: 🧵 6 matching cotton squares, 5 × 5 cm
-    alternative: from an old pale T-shirt
-  - item: 💧 A little room-temperature water
+  - item: 📄 2 darker coloured papers
+    detail: 10 × 15 cm
+  - item: 🟨 Paper tape and 🧾 napkin
+  - item: 🥣 Bowl with a little water
 tools:
-  - item: 🥏 2 matching saucers and 📦 card 15 × 15 cm
-  - item: 🧴 Dropper
-    alternative: spoon; drip off its edge
-  - item: 📏 Ruler and 🕒 timer
+  - item: 📦 Cardboard 15 × 15 cm
+  - item: 🖌️ Paintbrush
+    detail: about 1 cm wide
+  - item: 📏 Ruler, ✏️ pencil, 🕒 timer, ✂️ scissors
 steps:
-  - 🧑 On a dry, draught-free table, put dry squares on saucers 30 cm apart.
-  - Add 2 equal drops to the centre of each square. Wait 1 min for the patches to spread.
-  - Pick the sail to fan. Fan it for 5 min from 10 cm. Take turns with an adult. Aim away from the other sail.
-  - ✅ Measure each dark patch at its widest in mm. Dry = 0 mm. Repeat twice with fresh squares, swapping sides.
-rows: [Trial, Still (mm), Wind (mm)]
+  - Rule lines on two papers. Tape the papers to a draught-free table, 30 cm apart.
+  - In the table, write your guess for trial 1. Wet the brush and go over the top line on both papers. Press the napkin on both right away.
+  - ⏳ Start the timer. For 2 min, wave the cardboard between the papers, 10 cm from one and towards it.
+  - ✅ Now measure both dark stripes. Dry = 0 mm. In trial 2, guess again and repeat on the next lines, fan the other paper. In trial 3, the first.
+rows: [Trial, Guess / wind (mm), No wind (mm)]
 variants: ["1.", "2.", "3."]
-reason: Moving air carries vapour off the wet cloth and brings drier air. So water evaporates faster and the patch shrinks sooner. Washing dries faster in wind too.
-help: Help make equal drops. If water spills, stop and dry the table. Slow the fanning if the cloth moves.
+reason: Water leaves the paper as invisible vapour. In still air it stays close and slows the rest. Wind carries it away and brings drier air, so the paper dries faster. Was your guess right? Washing dries this way.
+help: First cut the cardboard and papers. Water spilt? Stop and dry the table.
 challenges:
-  - Point to the wetter sail.
-  - Did it hold after swapping sides?
-  - Guess the mm gap at 3 min. Try a fresh pair.
-how: 🛠️ Make wet patches
+  child: How many mm apart are the stripes in trial 1? And in trial 2?
+  teen: Paint the 4th lines, but skip the napkin. Guess the mm left after 2 min of fanning. Measure.
+easier: Paint one stripe on each paper. Fan one and show what changed.
+next: Wind dries paper. Can it cool things too? Measure it!
+how: 🛠️ Make wet stripes
 why: 💡 Understand drying in wind
-test: 🧪 Measure the patches
+test: 🧪 Compare the stripe lengths
 improve: 🚀 Improve the test
-gap: Fanning distance
+gap: Gap between papers
+construction:
+  - [
+      "Rule the lines",
+      "On each paper, rule 4 pencil lines, each 5 cm long. Leave a gap of two fingers between the lines.",
+    ]
+  - [
+      "Tape the papers",
+      "Lay the papers on the table, 30 cm apart. Tape each one at the top and the bottom, so the wind cannot lift it.",
+    ]
+  - [
+      "Paint the stripes",
+      "Wet the brush and wipe it on the bowl. Go over the top line on one paper. Then do the same on the other.",
+    ]
+  - [
+      "Press the napkin",
+      "Straight away, press the napkin on one stripe and count to three. Then use a dry part of it on the other. They should be dark, not shiny. Still shiny, or drops on top? Press the napkin on both again.",
+    ]

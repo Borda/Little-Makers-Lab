@@ -1,19 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<path d="M163 53v132c0 20 78 20 78 0v-132Z" fill="#f67949" stroke="#183650" stroke-width="3"/>
-<ellipse cx="202" cy="53" rx="39" ry="12" fill="#f67949" stroke="#183650" stroke-width="3"/>
-<ellipse cx="202" cy="53" rx="37" ry="10" fill="#a84131" stroke="#183650" stroke-width="3"/>
-<path d="M203 66V196" fill="none" stroke="#925932" stroke-width="2"/>
-<path d="M163 179c0 16 78 16 78 0v14c0 16 -78 16 -78 0Z" fill="#ffc65a" stroke="#925932" stroke-width="2"/>
-<path d="M162 76V53L202 4L242 53V76" fill="none" stroke="#183650" stroke-width="5"/>
-<path d="M249 53h18m-9 0V76m-9 0h18" fill="none" stroke="#1265b8" stroke-width="3"/>
-<text x="305" y="76" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="26">2 cm</text>
-<text x="74" y="38" text-anchor="middle" fill="#183650" font-family="sans-serif" font-weight="bold" font-size="26">16 cm</text>
-<path d="M106 74L151 66" fill="none" stroke="#1265b8" stroke-width="5"/>
-<g transform="translate(151 66) rotate(-10.08)">
-<path d="M0 0L-14 -7V7Z" fill="#1265b8" stroke="#1265b8" stroke-width="3"/>
-</g>
-<path d="M285 115L248 81" fill="none" stroke="#1265b8" stroke-width="5"/>
-<g transform="translate(248 81) rotate(-137.42)">
-<path d="M0 0L-14 -7V7Z" fill="#1265b8" stroke="#1265b8" stroke-width="3"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 196" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lay the string ends 2 cm onto the upper edge, 5 cm from each side, and tape over them</title>
+  <path d="M154.0 54.0V34.0C158.0 3.0 260.0 3.0 264.0 34.0V54.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M104 34h210v148.0h-210Z" fill="#F47750"/>
+  <path d="M104 177.0h210v5h-210Z" fill="#D95B46"/>
+  <path d="M104 34h210v148.0h-210Z" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
+  <rect x="104" y="34" width="220" height="20" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="104" y="162" width="220" height="20" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M154.0 34V54.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="149" y="37" width="10" height="14" rx="2" fill="#FFE88A"/>
+  <path d="M154.0 36V52.0" fill="none" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M264.0 34V54.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="259" y="37" width="10" height="14" rx="2" fill="#FFE88A"/>
+  <path d="M264.0 36V52.0" fill="none" stroke="#8A5A12" stroke-width="1.8"/>
+  <g data-role="dimension">
+    <path d="M104 76L154 76M104 70L104 82M154 70L154 82" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="144" y="110" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M264 76L314 76M264 70L264 82M314 70L314 82" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="276" y="110" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M90 34L90 54M96 34L84 34M96 54L84 54" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="80" y="54" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
+  </g>
 </svg>

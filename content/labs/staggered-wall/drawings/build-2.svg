@@ -1,26 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="396" height="216" rx="14" fill="#f1f7fa" stroke="none" stroke-width="0"/>
-<rect x="61" y="14" width="278" height="192" rx="2" fill="#fffdf8" stroke="#153449" stroke-width="3"/>
-<rect x="76" y="100" width="52" height="26" rx="2" fill="#59b5e3" stroke="#153449" stroke-width="2"/>
-<rect x="128" y="100" width="52" height="26" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-<rect x="219" y="100" width="52" height="26" rx="2" fill="#59b5e3" stroke="#153449" stroke-width="2"/>
-<rect x="271" y="100" width="52" height="26" rx="2" fill="#ffca55" stroke="#153449" stroke-width="2"/>
-<path d="M76 100h52M76 80.5h52" fill="none" stroke="#153449" stroke-width="3"/>
-<path d="M102 166L102 130" fill="none" stroke="#1964a0" stroke-width="4"/>
-<g transform="translate(102 130) rotate(-90.0) scale(1)">
-<path d="M-12 -7L0 0 -12 7Z" fill="#1964a0" stroke="#1964a0" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>An adult cuts the blocks and halves one</title>
+  <rect x="2" y="2" width="396" height="216" rx="14" fill="#EFF6F9"/>
+  <g data-symbol="supplies/cutting-board" transform="translate(78 134) scale(1.7 1.7)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 16Q4 9 11 9H53Q60 9 60 16V50Q60 57 53 57H11Q4 57 4 50Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M4 16Q4 9 11 9H53Q60 9 60 16V45Q60 52 53 52H11Q4 52 4 45Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M59.1 40V45Q59.1 51.1 53 51.1H22Q50 50 59.1 40Z" fill="#D3A066"/>
+<path d="M12.5 18.5H22" fill="none" stroke="#8F4A26" stroke-width="4.6"/>
+<path d="M12.5 18.5H22" fill="none" stroke="#F4F8FA" stroke-width="1.6"/>
+<path d="M10 29H17" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M45 44H53" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M10.7 49.3L34.8 25.3L41.5 32C32.3 42.6 21 49.7 10.7 49.3Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M18 48.1C25.6 45.9 33.7 39.8 40.3 32.1L38.3 30.1C31.3 38.8 25.2 44 18 48.1Z" fill="#9FB3BF"/>
+<path d="M34.8 25.3L47.3 12.3C50.1 9.5 54.2 12.2 54 15.5C53.6 17.9 51.1 17.6 49 19.7L39.5 30Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+<path d="M38.5 27.6L48.1 17.4C50.3 15.3 52.4 15.4 52.7 13.5C53.9 15.6 52.9 16.6 51.4 17C48.7 18 46.9 20.5 39.5 28.6Z" fill="#2E968B"/>
 </g>
-<path d="M219 100h52M219 80.5h52" fill="none" stroke="#153449" stroke-width="3"/>
-<path d="M245 166L245 130" fill="none" stroke="#1964a0" stroke-width="4"/>
-<g transform="translate(245 130) rotate(-90.0) scale(1)">
-<path d="M-12 -7L0 0 -12 7Z" fill="#1964a0" stroke="#1964a0" stroke-width="2"/>
 </g>
-<text x="146" y="62" fill="#1964a0" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">15 mm</text>
-<path d="M132 80.5h12m-6 0V100m-6 0h12" fill="none" stroke="#1964a0" stroke-width="2"/>
-<g transform="translate(271 80) rotate(-30) scale(1)">
-<path d="M0 0L17 -8H89V8H17Z" fill="#ffca55" stroke="#153449" stroke-width="3"/>
-<path d="M0 0L17 -8V8Z" fill="#ffe0ac" stroke="#153449" stroke-width="3"/>
-<path d="M0 0L7 -3V3Z" fill="#153449" stroke="#153449" stroke-width="3"/>
-<rect x="86" y="-8" width="13" height="16" rx="2" fill="#eb867d" stroke="#153449" stroke-width="3"/>
+<!-- end supplies/cutting-board -->
+  </g>
+  <g data-symbol="actions/adult" transform="translate(78 44)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
+<path d="M50.5 45.5C55.8 48.4 58.5 53 58.5 60.5H46C50 56.5 51.5 51.5 50.5 45.5Z" fill="#DE6C28"/>
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M17 60V54.5M47 60V54.5" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M25.5 35V41.5Q32 51 38.5 41.5V35Z" fill="#E6AB82"/>
+<path d="M24 41.5H25.5Q32 51 38.5 41.5H40" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<ellipse cx="13.6" cy="25.5" rx="4.4" ry="5" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="50.4" cy="25.5" rx="4.4" ry="5" fill="#E6AB82" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M13.0 22.9Q10.6 23.7 11.4 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M51.0 22.9Q53.4 23.7 52.6 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="#F2C09A"/>
+<path d="M48.5 23V25C48.5 35.5 41 42 32 42Q28.5 42 25.3 40.6C37 40 45.5 33.5 48.5 23Z" fill="#E6AB82"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="#A05A38"/>
+<path d="M49.7 15C49.8 18 49.5 21 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C38.5 15.5 44.5 17 49.7 15Z" fill="#7F4227"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="none" stroke="#5E2E18" stroke-width="1.7"/>
+<path d="M19.5 13Q22 9 26.5 7.8" fill="none" stroke="#C98A62" stroke-width="1.7"/>
+<path d="M25 25.4V27.6M39 25.4V27.6" fill="none" stroke="#153449" stroke-width="3"/>
+<path d="M27 33.5Q32 38 37 33.5" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
 </g>
+</g>
+<!-- end actions/adult -->
+  </g>
+  <path d="M148 122L184 122M174.9 115.8L184 122L174.9 128.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M204.0 88.0L292.0 88.0L292.0 44.0L204.0 44.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M204.0 44.0L292.0 44.0L310.5 27.3L222.5 27.3Z" fill="#FFE39A" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M292.0 88.0L310.5 71.3L310.5 27.3L292.0 44.0Z" fill="#DC9C30" stroke="#8A5A12" stroke-width="2"/>
+  <text data-role="count" x="350" y="82" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">11×</text>
+  <path d="M204.0 176.0L248.0 176.0L248.0 132.0L204.0 132.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M204.0 132.0L248.0 132.0L266.5 115.3L222.5 115.3Z" fill="#FFE39A" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M248.0 176.0L266.5 159.3L266.5 115.3L248.0 132.0Z" fill="#DC9C30" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M270.0 176.0L314.0 176.0L314.0 132.0L270.0 132.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M270.0 132.0L314.0 132.0L332.5 115.3L288.5 115.3Z" fill="#FFE39A" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M314.0 176.0L332.5 159.3L332.5 115.3L314.0 132.0Z" fill="#DC9C30" stroke="#8A5A12" stroke-width="2"/>
+  <text data-role="count" x="364" y="170" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">2×</text>
 </svg>

@@ -1,13 +1,14 @@
 model: material-detective
 views:
-  preview: { position: [4, -100, 88], target: [4, -9, 0], lens: 36, size: [1440, 880] }
-  lab: { position: [4, -104, 84], target: [4, -9, 0], lens: 36, size: [1440, 760] }
+  preview: { position: [2, -66, 64], target: [2, 9, 0], lens: 32, size: [1440, 880] }
+  lab: { position: [2, -66, 60], target: [2, 11, 1], lens: 33, size: [1440, 760] }
 minutes: 30
 age: 4–12
+next: hook-and-loop
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 6 × 3
 comparison: drawings/tests.svg
-version: v2.0
+version: v3.0

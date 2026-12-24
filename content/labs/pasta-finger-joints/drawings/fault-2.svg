@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" stroke-linecap="round" stroke-linejoin="round">
+  <title>A stop sticks out into the gap</title>
+  <rect x="0" y="0" width="400" height="180" rx="10" fill="#EFF6F9"/>
+  <rect x="47" y="87.4" width="136" height="47.6" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
+  <rect x="48.5" y="124.8" width="133" height="8.7" rx="0" fill="#E3AE3C"/>
+  <path d="M50 123.1H180M50 111.2H180M50 99.3H180" fill="none" stroke="#C99630" stroke-width="1.4"/>
+  <rect x="55.5" y="60.2" width="40.8" height="105.4" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="2"/>
+  <text data-role="part" x="125.2" y="120.2" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">A</text>
+  <g transform="translate(200 135)">
+    <rect x="17" y="-47.6" width="136" height="47.6" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
+    <rect x="18.5" y="-10.2" width="133" height="8.7" rx="0" fill="#E3AE3C"/>
+    <path d="M20 -11.9H150M20 -23.8H150M20 -35.7H150" fill="none" stroke="#C99630" stroke-width="1.4"/>
+    <rect x="17" y="-74.8" width="68" height="27.2" rx="1.5" fill="#C98A5B" stroke="#8F4A26" stroke-width="2.5"/>
+    <rect x="18.5" y="-52.7" width="65" height="4.1" rx="0" fill="#B07146"/>
+    <path d="M17 -61.2h68" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <rect x="29.58" y="-79.9" width="19.04" height="59.5" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="2"/>
+    <text data-role="part" x="91.8" y="-14.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">B</text>
+  </g>
+  <path d="M149 138.4L200 138.4L251 138.4" fill="none" stroke="#1F4E86" stroke-width="10.88"/>
+  <path d="M149 138.4L200 138.4L251 138.4" fill="none" stroke="#9CC7F0" stroke-width="6.88"/>
+  <rect x="130.3" y="60.2" width="68" height="27.2" rx="1.5" fill="#C98A5B" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="131.8" y="82.3" width="65" height="4.1" rx="0" fill="#B07146"/>
+  <path d="M130.3 73.8h68" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="156.48" y="55.1" width="19.04" height="59.5" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="2"/>
+</svg>

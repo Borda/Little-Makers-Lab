@@ -1,29 +1,34 @@
 title: Vzorek na podrážce
-question: 🔮 Odhadni – Která podrážka se na žebrech udrží déle?
+question: 🔮 Odhadni – V jaké výšce rampy sjede hladká podrážka a v jaké ta s proužky?
 materials:
   - item: 📦 Pevný karton
-    detail: rampa 30 × 18 cm a 2 podložky 7 × 4 cm
-  - item: 📦 Žebrovaný karton
-    detail: odkrytá žebra na rampu a 3 proužky
-  - item: 🟨 Páska
+    detail: 30 × 18 cm a 2 kusy 7 × 4 cm
+  - item: 📦 Vlnitý karton
+    detail: 30 × 18 cm, s odkrytými žebry
+  - item: 🍝 Suchá špageta
+    detail: 3 kousky po 4 cm
+  - item: 🟨 Lepicí páska
 tools:
   - item: 🧱 Lehká kostka
-  - item: 📏 Pravítko a tužka
-  - item: ✂️ Nůžky pro dospělého
+    detail: dlouhá nejvýš 5 cm
+  - item: 📏 Pravítko
+    detail: 30 cm
+  - item: ✂️ Nůžky a tužka
   - item: 🧵 Utěrka
 steps:
-  - 🧑 Dospělý nastříhá díly. Přilep žebra napříč rampou. Dole polož utěrku.
-  - Na jednu podložku přilep 3 proužky. Přilep kostku na podložku, kterou zkusíš první. Označ start.
-  - Dej kostku na start. 🧑 Dospělý zvedá rampu do 12 cm. Drž pravítko. Při skluzu volej „stop“.
-  - ✅ Zapiš výšku. Ve 3 kolech měň podložky pod stejnou kostkou. Bez skluzu piš „nad 12 cm“.
-rows: [Kolo, Hladká (cm), Vzorek (cm)]
+  - 🧑 Dospělý nastříhá karton. Přilep žebra napříč rampou a rampu dole k podlaze. Před ni dej utěrku.
+  - Na jednu podrážku přilep 3 kousky špagety jako proužky, na druhou jen 3 pásky.
+  - Řekni svůj tip v cm pro obě. Na hladkou podrážku přilep kostku a polož ji ke startu.
+  - 🧑 Dospělý drží pravítko. Zvedej rampu, nejvýš do 20 cm. Při skluzu zastav. ✅ Zapiš výšku, jinak „nad 20 cm“. Střídej podrážky 3 kola.
+rows: [Kolo, Hladká (cm), S proužky (cm)]
 variants: ["1", "2", "3"]
-reason: Proužky se zapřou o žebra, hladká podložka klouže. Tak drží i vzorek bot.
-help: Měřte na suché podlaze. Stříhejte vy. Při posunu rampy zastavte. Nestoupejte na ni.
+reason: Proužky se opřou o žebra a ta je brzdí. Hladká podrážka leží jen na vrcholcích. Kolíky kopaček se podobně opírají o trávník. Vyšel ti tip?
+help: Předem nastříhejte karton a odkryjte žebra. Zkoušejte na suché podlaze. Na rampu nestoupejte. Když ujede, zastavte.
 challenges:
-  - Při skluzu volej „stop“.
-  - O kolik cm se lišily dva skluzy?
-  - Tipni skluz s proužky podél. Zkus do 12 cm.
+  child: O kolik cm se liší nejnižší a nejvyšší skluz hladké podrážky?
+  teen: Otoč podrážku tak, aby proužky mířily z kopce. Tipni výšku a změř ji.
+easier: Nech rampu ležet. Posouvej po ní prstem obě podrážky a porovnej, co cítíš.
+next: Podrážka se opřela o žebra. Udrží se i listy dvou sešitů?
 how: 🛠️ Připrav podrážky
 why: 💡 Pochop vzorek
 test: 🧪 Porovnej podrážky
@@ -32,17 +37,32 @@ gap: Nejvyšší zdvih rampy
 construction:
   - [
       "Připrav díly",
-      "🧑 Dospělý vystřihne rampu 30 × 18 cm, dvě podložky 7 × 4 cm, žebrovaný povrch a tři proužky 3 mm × 4 cm. Z povrchu strhne horní papír. Porovnej podložky.",
+      "🧑 Dospělý nastříhá rampu a vlnitý karton 30 × 18 cm a dvě podrážky 7 × 4 cm. Z vlnitého kartonu sloupne horní papír. Když drží, navlhčí ho a nechá karton uschnout. Přejeď prstem po žebrech.",
     ]
   - [
-      "Otoč žebra napříč",
-      "Polož rampu na suchou podlahu. Přilep povrch u krajů tak, aby žebra vedla od jednoho dlouhého okraje ke druhému. K dolnímu konci dej utěrku.",
+      "Přilep žebra na rampu",
+      "Polož vlnitý karton na rampu žebry nahoru. Žebra vedou od jednoho dlouhého okraje ke druhému. Přilep ho na krajích. Jeden krátký okraj rampy přilep celý k suché podlaze. To je dolní okraj. Před něj polož utěrku.",
     ]
   - [
-      "Sestav vzorek",
-      "Jednu podložku nech hladkou. Na druhou přilep proužek napříč středem. Další dva dej po stranách, vždy 2 cm od středu k dalšímu středu.",
+      "Označ žlábky",
+      "Polož podrážku na žebra tak, aby její kratší strana ležela podél nich, a přidrž ji. Tužkou označ na okraji tři žlábky. Mezi nimi vždy jeden vynech. Od značek nakresli čáry napříč podrážkou. Stejně označ i druhou.",
     ]
   - [
-      "Zkontroluj mezery",
-      "Najdi start, kde proužky zapadnou mezi žebra. Vyber první podložku. Přilep kostku doprostřed. Při výměně přelep stejnou kostku. Proužky patří dolů.",
+      "Nalámej špagetu",
+      "Ulom tři rovné kousky po 4 cm. Každý je tak dlouhý, jak je podrážka široká. Na jednu podrážku je polož na čáry. Druhou nech bez špagety.",
     ]
+  - [
+      "Přilep proužky",
+      "Ustřihni šest pásek po 6 cm. Tři přitiskni přes kousky špagety a tři na čáry druhé podrážky. Konce ohni dozadu. Obě podrážky teď mají stejnou pásku. Liší se jen proužky.",
+    ]
+  - [
+      "Najdi start",
+      "Polož podrážku proužky dolů asi 3 cm od horního okraje rampy. Posouvej ji, až proužky zapadnou do žlábků. Nad ní nakresli startovní čáru. Kostku lep doprostřed podrážky smyčkou pásky. U čáry startují obě podrážky, vždy páskami dolů.",
+    ]
+  - [
+      "Zvedni rampu",
+      "Na pravítku označ páskou 20 cm. 🧑 Dospělý ho postaví nulou na podlahu k hornímu okraji. Zvedej rampu zespodu, pomalu a bez trhání. Jakmile se kostka pohne, zastav. Přečti výšku spodní hrany rampy. U značky 20 cm zvedat přestaň. Pak rampu polož a kostku přelep na druhou podrážku.",
+    ]
+checks:
+  - ["Podrážka se kýve", "Proužky leží na žebrech. Posuň podrážku, až zapadnou do žlábků, a oprav startovní čáru."]
+  - ["Rampa ujíždí", "Hned přestaň zvedat. Polož rampu a dolní okraj znovu přilep k podlaze. Kolo zopakuj."]

@@ -1,37 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 325">
-  <rect data-map="hide" x="2" y="2" width="716" height="321" rx="20" fill="#e1eff7"/>
-  <path d="M92 235L164 85H639L580 245Z" fill="#c2d7e4"/>
-  <g stroke="#48423a" stroke-width="4" stroke-linejoin="round">
-    <path d="M130 219L204 103H630L558 219Z" fill="#d2a96c"/>
-    <path d="M204 103V76H630V103Z" fill="#bf9257"/>
-    <path d="M558 219L630 103V76L558 192Z" fill="#a77748"/>
-    <path d="M130 219V239H565L558 219Z" fill="#b1824e"/>
-    <path d="M176 190L220 117H319L275 190Z" fill="#bb4734"/>
-    <path d="M176 190V154L220 81V117Z" fill="#ac3e2e"/>
-    <path d="M176 154L220 81H319L275 154Z" fill="#e87556"/>
-    <path d="M176 154H275V190H176Z" fill="#cb4e39"/>
-    <path d="M294 192L331 111H442L400 192Z" fill="#b67720"/>
-    <path d="M294 192V170L331 89V111Z" fill="#b67720"/>
-    <path d="M294 170L331 89H442L400 170Z" fill="#edb947"/>
-    <path d="M294 170H400V192H294Z" fill="#d6982b"/>
-    <path d="M424 193L466 111H578L537 193Z" fill="#397b70"/>
-    <path d="M424 193V141L466 59V111Z" fill="#337b72"/>
-    <path d="M424 141L466 59H578L537 141Z" fill="#7fc0aa"/>
-    <path d="M424 141H537V193H424Z" fill="#4a9b88"/>
-    <path d="M144 203H181V229H144ZM205 81H233V101H205Z" fill="#f2bc4c"/>
-  </g>
-  <g fill="#f9f1dc">
-    <rect x="223" y="96" width="45" height="40" rx="4"/>
-    <rect x="343" y="110" width="45" height="40" rx="4"/>
-    <rect x="479" y="75" width="45" height="40" rx="4"/>
-  </g>
-  <g fill="#263544">
-    <text x="245" y="129" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" text-anchor="middle">1</text>
-    <text x="365" y="143" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" text-anchor="middle">2</text>
-    <text x="501" y="108" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" text-anchor="middle">3</text>
-  </g>
-  <path d="M144 172H78V157L43 182L78 207V193H144Z" fill="#167b89"/>
-  <path d="M212 271H604M212 260V282M604 260V282" fill="none" stroke="#1b5b79" stroke-width="4"/>
-  <rect x="349" y="249" width="118" height="43" rx="6" fill="#e1eff7"/>
-  <text x="408" y="282" fill="#1b5b79" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35" text-anchor="middle">17 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 325" stroke-linecap="round" stroke-linejoin="round">
+  <title>An empty cardboard van with its door open and three numbered parcels waiting</title>
+  <rect data-map="hide" x="2" y="2" width="716" height="321" rx="20" fill="#E1EFF7"/>
+  <path d="M338.0 262.0L678.0 262.0L627.6 175.2L287.6 175.2Z" fill="#F2D6AC" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M287.6 175.2L627.6 175.2L627.6 136.8L287.6 136.8Z" fill="#D2A06A" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M678.0 262.0L627.6 175.2L627.6 136.8L678.0 223.6Z" fill="#D9AB72" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M286.6 175.2L303.6 175.2L303.6 136.8L286.6 136.8Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M338.0 262.0L352.0 262.0L301.6 175.2L287.6 175.2Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M338.0 262.0L678.0 262.0L678.0 223.6L338.0 223.6Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M337.0 262.0L354.0 262.0L354.0 223.6L337.0 223.6Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <circle cx="406" cy="245.2" r="15.6" fill="#4A5B68" stroke="#153449" stroke-width="3"/>
+  <circle cx="406" cy="245.2" r="6" fill="#DCE5EA" stroke="#4A6273" stroke-width="2.1"/>
+  <circle cx="590" cy="245.2" r="15.6" fill="#4A5B68" stroke="#153449" stroke-width="3"/>
+  <circle cx="590" cy="245.2" r="6" fill="#DCE5EA" stroke="#4A6273" stroke-width="2.1"/>
+  <path d="M630.0 246.0L668.0 246.0L668.0 229.2L640.0 229.2Z" fill="#BFE3F5" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M175.8 209.9L136.2 141.7L136.2 77.7L175.8 145.9Z" fill="#43907C" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M175.8 209.9L275.8 209.9L275.8 145.9L175.8 145.9Z" fill="#53A48F" stroke="#0B5A55" stroke-width="3"/>
+  <path d="M175.8 145.9L275.8 145.9L236.2 77.7L136.2 77.7Z" fill="#8CCDB6" stroke="#0B5A55" stroke-width="3"/>
+  <text data-role="part" x="205.96" y="126.22" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">3</text>
+  <path d="M73.6 237.2L35.4 171.5L35.4 120.3L73.6 186.0Z" fill="#C24A34" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M73.6 237.2L153.6 237.2L153.6 186.0L73.6 186.0Z" fill="#D9583F" stroke="#9C2F22" stroke-width="3"/>
+  <path d="M73.6 186.0L153.6 186.0L115.4 120.3L35.4 120.3Z" fill="#F08A6C" stroke="#9C2F22" stroke-width="3"/>
+  <text data-role="part" x="94.52" y="167.54" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">1</text>
+  <path d="M208.0 293.0L164.8 218.6L164.8 186.6L208.0 261.0Z" fill="#CF9026" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M208.0 293.0L290.0 293.0L290.0 261.0L208.0 261.0Z" fill="#E3A535" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M208.0 261.0L290.0 261.0L246.8 186.6L164.8 186.6Z" fill="#F9CC62" stroke="#8A5A12" stroke-width="3"/>
+  <text data-role="part" x="227.4" y="238.2" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">2</text>
 </svg>

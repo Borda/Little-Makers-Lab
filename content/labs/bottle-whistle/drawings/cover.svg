@@ -1,13 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 268">
-  <g stroke-width="4" stroke-linejoin="round">
-    <path d="M170 195l62-38h232l-58 38v48H170z" fill="#d9b685" stroke="#674a37"/>
-    <path d="M406 195l58-38v48l-58 38z" fill="#aa8050" stroke="#674a37"/>
-    <ellipse cx="314" cy="177" rx="76" ry="17" fill="#937252" stroke="#674a37"/>
-    <path d="M246 176v-42q0-24 47-57V46h44v30q48 32 48 58v42q-66 31-139 0Z" fill="#68a994" stroke="#386452"/>
-    <path d="M271 151v-13q0-17 22-38" fill="none" stroke="#a9dbc9" stroke-linecap="round"/>
-    <ellipse cx="315" cy="46" rx="22" ry="13" fill="#a5d6c6" stroke="#386452"/>
-    <ellipse cx="315" cy="46" rx="15" ry="8" fill="#2f625b"/>
-    <path d="M303 41l51-26 82 9-51 26z" fill="#e4846e" stroke="#934c42"/>
-    <path d="M309 38l83 9" stroke="#934c42" stroke-width="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" stroke-linecap="round" stroke-linejoin="round">
+  <title>An empty bottle without its cap and a card folded across</title>
+  <rect x="0" y="0" width="1000" height="400" rx="28" fill="#E1EAF2" data-map="hide"/>
+  <ellipse cx="397.5" cy="372.0" rx="87.3" ry="13.0" fill="#BFCFDB"/>
+  <g transform="translate(350 30)">
+    <path d="M0 0V41.3C0 68.8 -31.8 86.0 -31.8 117.0V335.4Q-31.8 344.0 -23.2 344.0H66.2Q74.8 344.0 74.8 335.4V117.0C74.8 86.0 43.0 68.8 43.0 41.3V0Z" fill="#CBE6F6"/>
+    <path d="M52.5 117.0H74.8V335.4Q74.8 344.0 66.2 344.0H45.6Q54.2 326.8 52.5 117.0Z" fill="#A3CDE8"/>
+    <path d="M-16.3 130.7V275.2" fill="none" stroke="#FFFFFF" stroke-width="5.44"/>
+    <path d="M-31.8 189.2Q21.5 201.2 74.8 189.2M-31.8 258.0Q21.5 270.0 74.8 258.0" fill="none" stroke="#7FB0D3" stroke-width="2.72"/>
+    <path d="M0 12.9L43.0 18.1M0 24.9L43.0 30.1" fill="none" stroke="#1F4E86" stroke-width="2.38"/>
+    <path d="M0 0V41.3C0 68.8 -31.8 86.0 -31.8 117.0V335.4Q-31.8 344.0 -23.2 344.0H66.2Q74.8 344.0 74.8 335.4V117.0C74.8 86.0 43.0 68.8 43.0 41.3V0Z" fill="none" stroke="#1F4E86" stroke-width="3.4"/>
+    <ellipse cx="21.5" cy="0.0" rx="21.5" ry="5.2" fill="#CBE6F6" stroke="#1F4E86" stroke-width="3.4"/>
+    <ellipse cx="21.5" cy="0.0" rx="18.7" ry="3.9" fill="#7FB0D3" stroke="#1F4E86" stroke-width="2.38"/>
   </g>
+  <path d="M520 372H630l24 -25h44l-40 32H532Z" fill="#BFCFDB"/>
+  <path d="M520 368H630L654.2 342.7H544.2Z" fill="#F08A6C" stroke="#9C2F22" stroke-width="3.4"/>
+  <path d="M544.2 342.7H654.2V309.7H544.2Z" fill="#D66B4F" stroke="#9C2F22" stroke-width="3.4"/>
 </svg>

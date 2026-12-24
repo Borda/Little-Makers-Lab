@@ -1,4 +1,4 @@
-# Centimetres. Cut the annulus from thin card. Run the tests with the ball held up.
+# Centimetres. Cut the annulus from thin card. Run the tests with the ring held by its edges at arm’s length.
 ball_diameter: 6
 card: [15, 15, 0.06]
 ring_inner: 6.2
@@ -6,3 +6,5 @@ ring_outer: 14
 tape_length: 3
 rest_angle: 12
 view_angles: [90, 45, 0]
+# Two piles of books hold the ring at half the ball while the child tapes it.
+book_piles: 3

@@ -2,7 +2,12 @@
 lengths: [7, 12, 17]
 outer_radius: 0.4
 inner_radius: 0.35
-spacing: 1.25
+# The gap between neighbours equals one straw.
+spacing: 1.6
 cap_thickness: 0.04
-band_width: 1.6
-band_start: 2.2
+# One piece folds over the closed end and another of the same length wraps the sides.
+seal_tape: 3
+# One strip under the straws and one over them, both 2 cm from the open ends.
+band_width: 1.8
+band_start: 2
+band_overhang: 0.5

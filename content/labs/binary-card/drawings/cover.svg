@@ -1,20 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220">
-<title>Counting card with the 8 and 1 fields covered</title>
-<rect data-map="hide" x="1" y="1" width="478" height="218" rx="12" fill="#d8eaf2" stroke="#b3cfde" stroke-width="2"/>
-<ellipse cx="243" cy="167" rx="175" ry="28" fill="#bdd5e2"/>
-<rect x="81" y="22" width="324" height="108" rx="3" fill="#163245" opacity=".3"/>
-<rect x="78" y="18" width="324" height="108" rx="3" fill="#ffe3ad" stroke="#ad805b" stroke-width="1"/>
-<rect x="86.35" y="33.5" width="67.5" height="81.0" rx="1" fill="#694237" opacity=".45"/>
-<rect x="84.75" y="31.5" width="67.5" height="81.0" rx="1" fill="#d86745" stroke="#933f2d" stroke-width="1"/>
-<path d="M 159.0 19 v 106" stroke="#66524c" stroke-width="1.25"/>
-<text x="199.5" y="86.62" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="43" fill="#172b38">4</text>
-<path d="M 240.0 19 v 106" stroke="#66524c" stroke-width="1.25"/>
-<text x="280.5" y="86.62" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="43" fill="#172b38">2</text>
-<path d="M 321.0 19 v 106" stroke="#66524c" stroke-width="1.25"/>
-<rect x="329.35" y="33.5" width="67.5" height="81.0" rx="1" fill="#694237" opacity=".45"/>
-<rect x="327.75" y="31.5" width="67.5" height="81.0" rx="1" fill="#d86745" stroke="#933f2d" stroke-width="1"/>
-<rect x="168" y="135" width="67.5" height="81" rx="2" fill="#829eac"/>
-<rect x="165" y="132" width="67.5" height="81" rx="2" fill="#d86745" stroke="#933f2d" stroke-width="1.5"/>
-<rect x="249" y="135" width="67.5" height="81" rx="2" fill="#829eac"/>
-<rect x="246" y="132" width="67.5" height="81" rx="2" fill="#d86745" stroke="#933f2d" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Counting card with the 8 and 1 fields covered</title>
+  <rect data-map="hide" x="1" y="1" width="718" height="298" rx="14" fill="#D8EAF2" stroke="#1F4E86" stroke-width="1"/>
+  <rect x="144" y="14" width="432" height="144" rx="2" fill="#FFE3AD"/>
+  <path d="M576 14V158H144V152.6H570.6V14Z" fill="#EFC98A"/>
+  <path d="M252 14V158" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M360 14V158" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M468 14V158" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="144" y="14" width="432" height="144" rx="2" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="153" y="32" width="90" height="108" rx="1" fill="#D86745"/>
+  <path d="M243.0 32V140H153.0V134.6H237.6V32Z" fill="#BD5233"/>
+  <rect x="153" y="32" width="90" height="108" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="306" y="113.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="77.4">4</text>
+  <text data-role="part" x="414" y="113.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="77.4">2</text>
+  <rect x="477" y="32" width="90" height="108" rx="1" fill="#D86745"/>
+  <path d="M567.0 32V140H477.0V134.6H561.6V32Z" fill="#BD5233"/>
+  <rect x="477" y="32" width="90" height="108" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="261" y="176" width="90" height="108" rx="1" fill="#D86745"/>
+  <path d="M351 176V284H261V278.6H345.6V176Z" fill="#BD5233"/>
+  <rect x="261" y="176" width="90" height="108" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="369" y="176" width="90" height="108" rx="1" fill="#D86745"/>
+  <path d="M459 176V284H369V278.6H453.6V176Z" fill="#BD5233"/>
+  <rect x="369" y="176" width="90" height="108" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
 </svg>

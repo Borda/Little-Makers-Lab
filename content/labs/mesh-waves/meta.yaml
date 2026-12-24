@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: mesh-waves
 views:
   preview: { position: [0.8, -15, 23], target: [0.8, -0.9, 0], scale: 27, size: [1440, 880] }
   lab: { position: [0.8, -20, 25], target: [0.8, -0.9, 0], scale: 29.5, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: black-white-spinner
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 10 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

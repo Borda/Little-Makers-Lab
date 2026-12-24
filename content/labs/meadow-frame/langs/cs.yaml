@@ -1,34 +1,60 @@
 title: Louka v rámečku
-question: 🔮 Odhadni – Najdeš víc druhů rostlin na trávníku, nebo pod stromem?
+question: 🔮 Odhadni – Kde najdeš víc druhů rostlin? Na trávníku, nebo pod stromem?
 materials:
-  - item: 🧶 Asi 210 cm provázku
-  - item: 📄 1 list papíru a 🪵 4 klacíky
+  - item: 🧶 Provázek
+    detail: 220 cm
+  - item: 🪵 4 pevné klacíky
+    detail: asi 20 cm
+  - item: 📄 Papír
+    detail: 2 listy A4
 tools:
-  - item: 📏 Metr a ✏️ tužka
-  - item: 🖊️ Fix a ⏳ minutka
+  - item: 📏 Svinovací metr
+  - item: ✂️ Nůžky a 🖊️ fix
+  - item: ✏️ Tužka a 🕒 minutka
 steps:
-  - Z provázku a 4 klacíků udělej čtverec 50 cm podle obrázků.
-  - 🧑 S dospělým vyber 3 dvojice míst, vždy jedno na trávníku a jedno pod stromem. Pojmenuj svůj čtverec.
-  - ⏳ Na každém místě hledej 2 min uvnitř čtverce. Rozlišuj rostliny podle listů a květů.
-  - ✅ Stejný druh počítej jen jednou v každém čtverci. Zapiš počty a vše sbal.
+  - Připrav smyčku podle obrázků 1–3.
+  - 🧑 S dospělým vyber 3 dvojice míst, vždy na trávníku a pod stromem. Řekni svůj tip.
+  - ⏳ Na prvním místě napni čtverec podle obrázků 4–6. Zapni minutku na 2 min.
+  - Než zazvoní, načrtni list každého druhu uvnitř, stejný druh jen jednou. Netrhej. Spadané listí vynech. ✅ Zapiš počet a čtverec přenes dál. Nakonec vše sbal.
 rows: [Dvojice, Trávník, Pod stromem]
 variants: ["1", "2", "3"]
-reason: Rostliny rostou tam, kde mají světlo. Pod stromem je stín, na trávníku slunce. Stejné čtverce srovnají počty spravedlivě.
-help: Ověřte pravidla a počasí. V bouřce zůstaňte doma s obrázky rostlin. Rostliny neochutnávejte.
+reason: Listy stromu zachytí část světla, takže pod ním rostou spíš druhy, kterým stín nevadí. Tak stíní i keř u plotu. Vyšel ti tip?
+help: Ověřte pravidla a počasí. Za bouřky zůstaňte doma s obrázky rostlin. Nic neochutnávejte. Doma hledejte klíšťata.
 challenges:
-  - Nakresli list jako znak louky.
-  - Vyhrálo stejné místo ve všech dvojicích?
-  - Tipni počet druhů od jiného rohu. Ve stejném čtverci hledej opět 2 min.
+  child: O kolik druhů se liší trávník a zem pod stromem v každé dvojici?
+  teen: Hledej 4 min. Po 2 min udělej čáru. Kolik druhů tipuješ pod ní?
+easier: Mladší pomocník ukazuje ve čtverci listy různých tvarů.
+next: Teď z počtů postav věže z kostek.
 how: 🛠️ Rozlož provázek
-why: 💡 Pochop stejnou plochu
+why: 💡 Pochop světlo a stín
 test: 🧪 Porovnej počty druhů
 improve: 🚀 Vylepši průzkum
 gap: Strana čtverce
 construction:
-  - ["Svaž smyčku", "Svaž konce provázku 210 cm pevným uzlem. Konce za uzlem nech krátké."]
+  - ["Ustřihni provázek", "Polož provázek rovně podél metru. Odměř 220 cm a ustřihni ho."]
   - [
-      "Vyznač rohy",
-      "Od uzlu odměř po provázku 50, 100 a 150 cm. Na každé místo udělej fixou značku. Uzel je čtvrtý roh.",
+      "Udělej 5 teček",
+      "Fixem udělej první tečku 10 cm od konce provázku. Další 4 tečky dělej vždy po 50 cm. Za poslední zbude zase 10 cm.",
     ]
-  - ["Napni čtverec", "Do trávy zapíchni 4 klacíky. Provázek napni kolem nich, u každého je značka nebo uzel."]
-  - ["Zkontroluj strany", "Metrem změř všechny 4 strany. Každá má 50 cm."]
+  - [
+      "Svaž smyčku",
+      "Přilož první tečku k poslední. Oba konce drž spolu jako jeden provázek. Udělej z nich očko, prostrč je a utáhni uzel těsně vedle teček.",
+    ]
+  - [
+      "Zapíchni dva klacíky",
+      "Na místě polož smyčku na zem. První klacík zapíchni dovnitř smyčky k uzlu. Druhý zapíchni k další tečce tak, aby byl provázek napnutý.",
+    ]
+  - [
+      "Napni čtverec",
+      "Třetí a čtvrtý klacík zapíchni ke zbylým tečkám. Všechny klacíky stojí uvnitř smyčky a provázek leží napnutý na zemi.",
+    ]
+  - [
+      "Zkontroluj roh",
+      "Přisuň roh papíru ke klacíku. Hrany papíru vedou podél provázku? Máš čtverec. Rostlinu počítej, když je uvnitř aspoň kousek z ní.",
+    ]
+checks:
+  - [
+      "Provázek utíká od papíru",
+      "Oba klacíky dál od tebe posuň o kousek ke stejné straně, až provázek povede podél papíru.",
+    ]
+  - ["Klacík nejde do země", "Země je tvrdá nebo plná kamenů. Zkus to o krok dál a celý čtverec přesuň také."]

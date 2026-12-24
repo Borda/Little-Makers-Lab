@@ -1,16 +1,19 @@
 # ⛵ Sail car
 
-Turn one sail across, diagonally and edge-on to the car's direction. Keep the floor, car, fan, starting marks and number of waves the same. Press the straw back into the clay at the same depth after each turn. The three strokes start 20 cm behind the rear bumper. Measure from the front-wheel start line to the stopped front axle, and record zero if the car stays put. An adult can prepare the marked lane and keep the car still while the mast is fitted.
+How does the position of a sail change how far the wind pushes a car? A child of 7–12 builds the sail and runs the test alone. An adult clears the floor, watches the cutting and keeps the clay and straw away from small children.
+
+Turn one sail across, diagonally and edge-on to the car's direction. Keep the floor, car, fan, starting marks and number of waves the same. Hold the straw below the sail, twist it and press the clay down again after each turn. One tape beside a front wheel marks the start. A second tape 20 cm behind the car is the line that the cardboard must not cross. Wave three times, quickly towards the sail and slowly back. Measure from the start to the same front wheel after the car stops, and record zero if it stays put.
 
 ## 🔎 Design and sources
 
 - [The OpenStax drag equation](https://openstax.org/books/college-physics-2e/pages/5-2-drag-forces) treats the area projected across the airflow as the frontal reference area. This test turns the same sail in a hand-fanned flow. The body also catches air, and the wheels and fan strokes influence the result. Motion in any position is a question for the trial.
-- Mark a clear, level indoor floor away from feet and pets. Stop when the sail loosens, the lane is occupied or the wheels reach the end of the lane. Use the same person to wave the cardboard at the same pace. A cardboard fan needs no powered equipment.
-- Estimated consumables cost is CZK 5–20 for scrap paper, straw, tape and clay. Borrow an existing toy car and tape measure. No purchases recorded.
+- The 12 × 10 cm sail offers 2.5 times the area of the earlier 8 × 6 cm one, so a hand-fanned gust has more to push against. The sail stands in front of the straw on the side of the fan, and the air presses it onto the mast. Whether a given toy car rolls is still a question for the trial, so the guide includes a check for a car that stays put.
+- Mark a clear, level indoor floor away from stairs, feet and pets. Stop when the sail loosens or the lane is occupied. Use the same person to wave the cardboard at the same pace. A cardboard fan needs no powered equipment.
+- Estimated consumables cost is CZK 5–20 for stiff paper, straw, tape and clay. Borrow an existing toy car and tape measure. No purchases recorded.
 
 ## 📐 Geometry
 
-The modeled 9 cm straw seats on the flat cabin roof. The 8 × 6 cm sail clears the clay by 2.30 cm in each position. The mesh projects widths of 8.00, 5.69 and 0.05 cm across the airflow at 90°, 45° and 0° to the airflow. Physical performance, print and child trials are pending.
+The modelled 13 cm straw stands in a clay seat 2.3 cm wide on the 4.2 × 3.9 cm flat roof. The 12 × 10 cm sail clears the clay by 1.80 cm in each position. The mesh projects widths of 12.00, 8.52 and 0.05 cm across the airflow when the sail stands across, diagonally and edge-on. The opening shows the diagonal position so that it favours no answer. Physical performance, print and child trials are pending.
 
 ## 🔬 Checked science
 
@@ -19,6 +22,7 @@ The modeled 9 cm straw seats on the flat cabin roof. The 8 × 6 cm sail clears t
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Wing in an air stream*. Set the suggested age to 7–12 instead of 6–12. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Sail car* and revise the trial instructions.
 - **v1.1** — Clarify the sail reason as less air hitting the narrow edge, and add checked-science sources.
 - **v1.0** — Introduce *Sail car* with Czech and English instructions, printable illustrations and a 3D assembly model.

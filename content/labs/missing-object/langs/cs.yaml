@@ -1,27 +1,32 @@
 title: Co zmizelo z tácu
-question: 🔮 Odhadni – Poznáš, co zmizelo z plného tácu?
+question: 🔮 Odhadni – Z kolika věcí na tácu ještě poznáš tu, která zmizela?
 materials:
-  - item: 📄 Papír na výsledky
+  - item: 📄 Kousek papíru
+    detail: utržený, asi 5 × 5 cm
 tools:
-  - item: 🟨 Tác
-    alternative: víko od krabice
-  - item: 🧱 7 různých větších věcí
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka a 🍽️ tác
+    detail: 30 × 20 cm
+    alternative: víko krabice
+  - item: 🧽 Houbička, 🧱 kostka, 🧢 víčko
+    alternative: jiné věci
+  - item: 🌈 Pastelka, 🩹 guma, 🥄 lžička
 steps:
-  - Vyber 3 poklady na tác. Spoluhráč počítá pomalu do deseti. Dívej se, pak se vsedě otoč.
-  - 🧑 Popros spoluhráče, ať schová jednu věc a další nechá na místě.
-  - Otoč se zpět a řekni, co chybí. ✅ Ověř to, věc vrať. Hraj 3 kola.
-  - Stejně hraj s 5 a se 7 věcmi. Za každou správnou odpověď udělej čárku. Čárky ze 3 kol spočítej do tabulky.
-rows: [Věcí na tácu, Můj tip, Správně z 3]
+  - Polož na tác 3 věci. Kolikrát ze 3 poznáš, co zmizí? Zapiš tip čárkami do tabulky.
+  - Spoluhráč pomalu počítá do deseti. Dívej se na tác, pak se otoč zády.
+  - Spoluhráč schová jednu věc za záda. Ostatní nechá ležet a zavolá „Teď!“
+  - Otoč se zpět a řekni, co chybí. ✅ Spoluhráč věc vrátí. Za trefu udělej v tabulce čárku. Hraj 3 kola. Přidej 2 věci, tipni a hraj zas 3. Pak ještě 2.
+rows: [Věcí na tácu, Můj tip, Trefy ze 3]
 variants: [3 věci, 5 věcí, 7 věcí]
-reason: Porovnáváš tác s tím, co si pamatuješ. S více věcmi si musíš všimnout víc detailů.
-help: U klidného stolu nabídněte lehké věci bez ostrých hran. V každém kole schovejte jinou. Když hra nebaví, dejte si pauzu.
+reason: Zmizelou věc poznáš, když si ji pamatuješ. Najednou jich ale udržíš jen pár, proto ti ze 7 některá snáz vypadne. Zmizí právě ta? Hádáš. Vyšel ti tip? Proto píšeme nákupní seznam.
+help: Dejte lehké věci od 4 cm bez ostrých hran. Schovejte kteroukoli, i stejnou znovu. Nebaví? Dejte si pauzu.
 challenges:
-  - Schovej poklad a po tipu ho odhal.
-  - O kolik tref se lišily 3 a 7 věcí?
-  - Tipni trefy. Zkus 5 věcí 3× v řadě a 3× ve skupině.
-how: 🛠️ Připrav tác
-why: 💡 Pochop, jak hledáš změnu
+  young: Teď schovávej ty. Kterou věc spoluhráč nepoznal?
+  child: O kolik tref se liší 3 a 7 věcí?
+  teen: Hraj se 7. Spoluhráč zbylých 6 přemíchá. Tipni trefy ze 3.
+easier: Začni jen se 2 věcmi a hraj bez tabulky.
+next: Oči už hrály. Najdeš dvojice poslepu, jen hmatem?
+how: 🛠️ Připrav tác a hraj
+why: 💡 Pochop, co udrží paměť
 test: 🧪 Najdi chybějící věc
 improve: 🚀 Vylepši hru
 gap: Na prohlížení v každém kole

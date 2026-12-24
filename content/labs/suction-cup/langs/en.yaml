@@ -1,27 +1,46 @@
 title: Suction cup with a tab
-question: 🔮 Predict – Which part will be easier to pull to release the cup?
+question: 🔮 Predict – Which frees the suction cup more easily, the grip or the tab?
 materials:
-  - item: 🪝 Small suction cup
-    detail: Ø 3–4 cm, with a centre grip and an edge tab
+  - item: 🪠 Small suction cup
+    detail: Ø 3–4 cm, with a grip and a tab
 tools:
   - item: 🍽️ Smooth plastic tray
     alternative: flat box lid
   - item: 🧵 Dry tea towel
+  - item: ✏️ Pencil
 steps:
-  - At the table, wipe the suction cup and tray. Find the centre grip and the edge tab.
-  - Press the cup onto the tray for 2 s. 🧑 Ask an adult to hold the tray on the table.
-  - Pull the grip gently straight up. ✅ Write down whether it came off. If it stays stuck, release it using the tab.
-  - Press the cup onto the same spot for 2 s. This time lift the tab just as gently. Repeat the pull at the grip. Write down both results.
-rows: [Pull point, My guess, "Came off?"]
-variants: [A · Centre, B · Tab, C · Centre]
-reason: Air outside pushes harder than air under the cup. Lifting the edge lets air in underneath.
-help: Hold the tray on the table. Use a soft suction cup. Stop if the tray shifts or the pull becomes forceful.
+  - Wipe under the cup and the tray with the towel. Find the middle grip and the edge tab.
+  - "🧑 An adult holds the tray on the table. Press the cup onto it for 2 s. Never stick it on your face. Draw guesses: circle lets go, line stuck."
+  - Pull the grip (A) gently up for 2 s, then stop. Did it let go? Draw your mark.
+  - Press for 2 s again. Lift the tab just as gently (B). Press and repeat the grip (C). ✅ Three marks?
+rows: [Where you pull, My guess, "Did it let go?"]
+variants: [A · Grip, B · Tab, C · Grip again]
+reason: Pressing squeezes air out from under the cup. Air above holds it down. Air under a lifted edge pushes up too, so the cup lets go. Good guess? Where is a bathroom hook’s tab?
+help: Hold the tray down. Stop if it shifts or the pull is hard. Keep the cup from mouths, faces and children under 3.
 challenges:
-  - Call out when the rim lifts.
-  - How often did the centre hold?
-  - Predict the centre after 4 s pressing instead of 2. Wipe, pull as gently.
+  young: Lift the tab slowly. What do you hear when the cup lets go?
+  child: Try the grip and the tab five times each. How often does each work?
+  teen: Put the towel under the cup. What will a pull on the grip do? Why?
+easier: Press the cup onto the tray and free it any way you like.
+next: Dip a cup upside down. What will the air do?
 how: 🛠️ Prepare the suction cup
 why: 💡 Understand air pressure
-test: 🧪 Pick the grip that releases
+test: 🧪 Try three pulls
 improve: 🚀 Try more
 gap: Cup diameter
+construction:
+  - [
+      Press the cup down,
+      "Stand the clean cup in the middle of the dry tray, grip up. 🧑 An adult holds the edge of the tray. Push the grip straight down and slowly say one, two. Does the edge touch the tray all the way round?",
+    ]
+  - [
+      Pull the grip,
+      "Hold the grip with two fingers. Pull gently straight up and slowly say one, two. Then stop, even if the cup is still stuck. Did it let go? Draw a circle for A. Still stuck? Draw a line.",
+    ]
+  - [
+      Lift the tab,
+      "Press the cup for 2 s again. Hold the tab with two fingers and lift it just as gently. No tab? Lift the edge with a fingernail. Draw your mark for B. Then press the cup and repeat step 2 for C.",
+    ]
+checks:
+  - ["The edge is not touching the tray", "Crumbs let air in under the edge. Wipe the cup and the tray and try again."]
+  - ["The tray lifts with the cup", "Stop pulling. 🧑 An adult presses the tray onto the table. Then pull more gently."]

@@ -4,16 +4,20 @@ Can the water stand higher on one side when that end of the tube is higher? Each
 
 ## 🧪 Family trial
 
-1. Set a sturdy box upright on a level plastic spill tray indoors. Use a clean, flexible 54 cm tube with an 8 mm bore. Check that the U bends smoothly without flattening. Tape the two open ends to the box, with their centres 16 cm apart and both rims 24 cm above the tray floor.
-2. Predict which surface will be higher when the right rim moves up. An adult uses a dropper to fill from above until the water reaches 15 cm above the tray floor. The 30 ml supply includes spare water. Tap out bubbles and check that both ends are open.
-3. Read both surfaces at eye level once still. Move only the right rim vertically, first to 26 cm and then to 28 cm. Keep the same water, left rim and horizontal spacing. Record both readings each time and compare with the prediction. Try 25 cm as an extra prediction.
-4. Stop on spills and wipe up at once. If water is lost, reset the initial fill with both rims at 24 cm. Empty the tube and tray after the activity.
+1. Lay a sturdy box with its largest face up. Draw two upright lines 16 cm apart, the first one 5 cm from the left edge. Measure from the bottom edge of the box and mark 15 and 24 cm on both lines, then 26 and 28 cm on the right line. The marks are 4 cm wide, so they stay visible behind the tube.
+2. Stand the box on a level plastic spill tray indoors. Use a clean, flexible 54 cm tube with an 8 mm bore. Tape both open ends with their rims at the 24 cm marks. Check that the U bends smoothly without flattening and hangs clear of the tray.
+3. Tint the water with a little watercolour paint so the levels show up. With an adult beside them, the child drips it in from above until it reaches the 15 cm marks. The 30 ml supply includes spare water. Tap out bubbles. If the water ends up above the marks, draw new marks at the two levels and measure from those.
+4. Draw a guess in the empty tubes on the card. While an adult steadies the box, move only the right rim, first to 26 cm and then to 28 cm. Hold the end upright before peeling the tape. Keep the same water and the left rim.
+5. Wait until the water is still. Put the ruler's zero at the 15 cm mark and read both surfaces at eye level in millimetres. Measuring from a pencil mark avoids the blank strip before zero on many rulers. In the first position both readings are 0.
+6. Stop on spills and wipe up at once. If water is lost, return both rims to 24 cm and refill to the marks. Empty the tube and tray after the activity.
+
+The card does not show the result before the test. The opening picture shows the starting position, the small pictures hide the water after the lift, and the row of tubes under the explanation is left empty for a drawn guess. Construction step 7 shows a reading of 5 mm as an example of using the ruler. It belongs to a right rim at 25 cm, so it gives away neither tested height.
 
 ## 📐 Model
 
 The [model](scripts/connected_vessels.py) uses a semicircular bend of radius 8 cm. Its [dimensions](dimensions.yaml) leave a 36 cm water column measured along the bore, or about 18 ml. The model fixes the surfaces at the same height and preserves the filled length as the bend rises. Real tubing may bend differently.
 
-The Blender fit check measured the following clearances to the tray floor. For each pose, the measured centreline lengths of tube and water were within 0.002 cm of 54 and 36 cm. The saved view uses the second trial. Blue distinguishes the water in the illustrations.
+The Blender fit check measured the following clearances to the tray floor. For each pose, the measured centreline lengths of tube and water were within 0.002 cm of 54 and 36 cm. The saved view uses the starting position with both rims at 24 cm. The pencil lines and marks are part of the model. Blue distinguishes the water in the illustrations.
 
 | Right rim height (cm) | Drawn water height (cm) | Clearance under bend (cm) |
 | --------------------- | ----------------------- | ------------------------- |
@@ -22,13 +26,13 @@ The Blender fit check measured the following clearances to the tray floor. For e
 | 28                    | 17                      | 3.066                     |
 | 25                    | 15.5                    | 1.566                     |
 
-Only geometry has been checked. Kinking, tape adhesion, visibility, settling, the estimated 25 minutes and suitability for ages 7–12 need a family trial.
+Only geometry has been checked. Kinking, tape adhesion and removal, the tint, visibility, settling, the estimated 25 minutes and suitability for ages 7–12 need a family trial.
 
 ## 📚 Sources and supplies
 
 - [Stony Brook University’s equilibrium tubes](https://labdemos.physics.sunysb.edu/f.-fluid-mechanics/f1.-pressure-in-static-fluids/water-seeks-its-own-level) illustrate how depth determines water pressure. We vary one rim of a single tube with both surfaces open to air.
-- [Louisiana State University’s teaching lab safety rules](https://apa.lsu.edu/ehs/safety/research/general_teaching_labs_safety_rules.php) call for reporting spills immediately and prohibit mouth suction when pipetting. Follow the [family water guidance](../../guide/langs/en.md) and have an adult fill the tube from above with a dropper. Never use mouth suction.
-- Clear 8 × 10 mm tubing was listed at CZK 35 per metre. Allow about CZK 40 with tape if buying a metre and reusing a box, tray, ruler and dropper. Ask for a 54 cm offcut or have an adult prepare it beforehand. This estimate excludes delivery. No purchase or physical test is recorded.
+- [Louisiana State University’s teaching lab safety rules](https://apa.lsu.edu/ehs/safety/research/general_teaching_labs_safety_rules.php) call for reporting spills immediately and prohibit mouth suction when pipetting. Follow the [family water guidance](../../guide/langs/en.md) and have an adult beside the child who fills the tube from above with a dropper. Never use mouth suction.
+- Clear 8 × 10 mm tubing was listed at CZK 35 per metre. Allow about CZK 40 with tape if buying a metre and reusing a box, tray, cup, ruler, pencil and dropper. Ask for a 54 cm offcut or have an adult prepare it beforehand. This estimate excludes delivery. No purchase or physical test is recorded.
 
 ## 🔬 Checked science
 
@@ -39,6 +43,7 @@ Only geometry has been checked. Kinking, tape adhesion, visibility, settling, th
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Siphon over the rim*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Connected vessels* and revise the trial instructions.
 - **v1.1** — Cite Stony Brook’s demonstration of equal water levels and pressure at depth.
 - Drop shop and craft supervision links and keep the practical notes.

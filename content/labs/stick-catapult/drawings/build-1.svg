@@ -1,35 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="570" height="278" viewBox="0 0 570 278">
-  <path d="M25 219h473l37-42H65z" fill="#cf9a67" stroke="#2e5d7c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M25 219v12h473l37-42v-12l-37 42z" fill="#b48660" stroke="#2e5d7c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M43 213h447" fill="none" stroke="#486479" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M223 213l6 -12" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M237 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M251 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M265 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M279 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M293 213l6 -12" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M307 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M321 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M335 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M349 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M363 213l6 -12" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M377 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M391 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M405 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M419 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M433 213l6 -12" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M447 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M461 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M475 213l6 -6" fill="none" stroke="#486479" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M54 181h467" fill="none" stroke="#16688e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M127 172v19m30-19v19m66-19v19" fill="none" stroke="#16688e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="127" y="161" text-anchor="middle" fill="#204866" font-family="Noto Sans,sans-serif" font-weight="bold" font-size="25">A</text>
-  <text x="157" y="161" text-anchor="middle" fill="#204866" font-family="Noto Sans,sans-serif" font-weight="bold" font-size="25">B</text>
-  <text x="223" y="161" text-anchor="middle" fill="#204866" font-family="Noto Sans,sans-serif" font-weight="bold" font-size="25">0</text>
-  <path d="M45 198v-48h82m30 30v-59H45m178 51v-75H45" fill="none" stroke="#476a85" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="85" y="144" text-anchor="middle" fill="#204866" font-family="Noto Sans,sans-serif" font-weight="bold" font-size="25">6 cm</text>
-  <text x="102" y="116" text-anchor="middle" fill="#204866" font-family="Noto Sans,sans-serif" font-weight="bold" font-size="25">8 cm</text>
-  <text x="134" y="92" text-anchor="middle" fill="#204866" font-family="Noto Sans,sans-serif" font-weight="bold" font-size="25">13 cm</text>
-  <text x="270" y="258" text-anchor="middle" fill="#204866" font-family="Noto Sans,sans-serif" font-weight="bold" font-size="25">32 cm</text>
-  <text x="518" y="217" text-anchor="middle" fill="#204866" font-family="Noto Sans,sans-serif" font-weight="bold" font-size="25">14 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 212" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw line A 4 cm and line B 8 cm from one end of a stick</title>
+  <rect x="42" y="64.2" width="330" height="39.6" rx="16.632" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <rect x="57.84" y="93.504" width="298.32" height="5.148" rx="0" fill="#D3A066"/>
+  <path d="M284.0 64.2V103.8M196.0 64.2V103.8" fill="none" stroke="#153449" stroke-width="3"/>
+  <text data-role="part" x="299" y="93" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">A</text>
+  <text data-role="part" x="211" y="93" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">B</text>
+  <g data-role="dimension">
+    <path d="M284 122L372 122M284 116L284 128M372 116L372 128" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="328" y="151" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">4 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M196 170L372 170M196 164L196 176M372 164L372 176" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="284" y="199" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">8 cm</text>
+  </g>
+  <g data-symbol="supplies/pen" transform="translate(220 40)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
+</g>
+</g>
+<!-- end supplies/pen -->
+  </g>
 </svg>

@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: triangle-dome
 views:
-  preview: { position: [-4, -18, 30], target: [0, 0, 0], scale: 23, size: [1440, 880] }
-  lab: { position: [-4, -20, 33], target: [0, 0, 0], scale: 23, size: [1440, 760] }
-minutes: 35
-age: 9–12
+  preview: { position: [-3, -30, 23], target: [2.4, -1, 1], scale: 27, size: [1440, 880] }
+  lab: { position: [-3, -30, 23], target: [2.4, -1, 1], scale: 27, size: [1440, 760] }
+minutes: 40
+age: 7–12
+next: triangle-brace
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 6 cm
+caption: 8 cm
 comparison: drawings/angles.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

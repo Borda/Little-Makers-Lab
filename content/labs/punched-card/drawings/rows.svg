@@ -1,15 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 126" role="img" aria-labelledby="title">
-  <title id="title">Cut the five pale squares on the card and the three pale reader windows. Fold the reader ends.</title>
-  <rect width="500" height="126" rx="14" fill="#f6edda"/>
-  <rect x="141" y="6" width="72" height="114" rx="3" fill="#d5975e" stroke="#724325" stroke-width="3"/>
-  <path d="M153 35h46m-46 28h46m-46 28h46M153 35v56m23-56v56m23-56v56" fill="none" stroke="#885532" stroke-width="1.5" stroke-dasharray="2 3"/>
-  <path d="M147 29h12v12h-12Zm46 0h12v12h-12Zm-23 28h12v12h-12Zm-23 28h12v12h-12Zm23 0h12v12h-12Z" fill="#fffaf0" stroke="#724325" stroke-width="2"/>
-  <path d="m170 29 12 12m0-12-12 12m-23 16 12 12m0-12-12 12m34 0 12-12m0 12-12-12m0 28 12 12m0-12-12 12" fill="none" stroke="#784524" stroke-width="1.8"/>
-  <text x="116" y="41" font-family="Noto Sans" font-size="29" font-weight="bold" text-anchor="middle" fill="#153449">1</text>
-  <text x="116" y="70" font-family="Noto Sans" font-size="29" font-weight="bold" text-anchor="middle" fill="#153449">2</text>
-  <text x="116" y="99" font-family="Noto Sans" font-size="29" font-weight="bold" text-anchor="middle" fill="#153449">3</text>
-  <rect x="260" y="45" width="142" height="36" rx="4" fill="#397c78" stroke="#194649" stroke-width="3"/>
-  <path d="M280 45v36m102-36v36" stroke="#122d43" stroke-dasharray="4 4" stroke-width="2.5"/>
-  <path d="M295 57h12v12h-12Zm30 0h12v12h-12Zm30 0h12v12h-12Z" fill="#fffaf0" stroke="#194649" stroke-width="2"/>
-  <path d="M274 89q0 17 20 17m-8-7 8 7-8 7m102-24q0 17-20 17m8-7-8 7 8 7" fill="none" stroke="#153449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Light passes through a hole and a window, and solid card stops it</title>
+  <rect x="0" y="0" width="500" height="112" rx="14" fill="#F6EDDA"/>
+  <rect x="436" y="6" width="58" height="100" rx="4" fill="#FFF2B3" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="250" y="6" width="11" height="15" rx="0" fill="#E8B480" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="250" y="43" width="11" height="63" rx="0" fill="#E8B480" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="200" y="6" width="11" height="15" rx="0" fill="#3E9F96" stroke="#0B5A55" stroke-width="1.8"/>
+  <rect x="200" y="43" width="11" height="26" rx="0" fill="#3E9F96" stroke="#0B5A55" stroke-width="1.8"/>
+  <rect x="200" y="91" width="11" height="15" rx="0" fill="#3E9F96" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M432 32H118" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M432 32H118" fill="none" stroke="#FAC151" stroke-width="2.8"/>
+  <path d="M127 25L117 32L127 39" fill="none" stroke="#8A5A12" stroke-width="2.6"/>
+  <path d="M432 80H266" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M432 80H266" fill="none" stroke="#FAC151" stroke-width="2.8"/>
+  <path d="M275 73L265 80L275 87" fill="none" stroke="#8A5A12" stroke-width="2.6"/>
+  <g data-symbol="sections/observe" transform="translate(78 34) scale(0.9 0.9)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
 </svg>

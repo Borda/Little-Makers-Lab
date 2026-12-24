@@ -5,13 +5,13 @@ Purpose: Check the seating depth, air space, outlet size and liquid capacity for
 Scope: Make dry geometry from the studio dimensions in centimetres. The material meshes
     illustrate different fills without computing their permeability or breakthrough times.
 Usage: Run make model soil-permeability or make render soil-permeability from the repository root.
-Outputs: Add clear cups, cloth, sample fills and a catch tray to the scene and print measured fits.
+Outputs: Add clear cups, lettered stickers, cloth, sample fills and a catch tray to the scene and print measured fits.
 Failure: Raise ValueError when a cup does not seat, the outlet is obstructed by its holder or
     the dose would exceed the available space.
 Used by: tools/studio.py for fit verification and the illustrated lab opening.
 """
 
-from math import cos, isclose, pi, sin, tau
+from math import atan, cos, isclose, pi, sin, tau
 
 import bpy
 from studio import box, dimensions, light, material
@@ -52,6 +52,34 @@ def _disc(name, x, low, high, bottom, top, finish):
     obj.name = name
     obj.data.materials.append(finish)
     return obj
+
+
+def _sticker(letter, x, base, gradient, seat, low, high, paper, ink):
+    """Wrap a lettered paper sticker around the front of a cup above its fill."""
+    count, half_width, gap = 24, 0.9, 0.02
+    vertices = []
+    for z in (low, high):
+        radius = base + gradient * (z - seat) + gap
+        for i in range(count + 1):
+            angle = 1.5 * pi + (2 * i / count - 1) * half_width / radius
+            vertices.append((x + radius * cos(angle), radius * sin(angle), z))
+    faces = [(i, i + 1, i + count + 2, i + count + 1) for i in range(count)]
+    mesh = bpy.data.meshes.new(f"Sticker {letter}")
+    mesh.from_pydata(vertices, [], faces)
+    mesh.update()
+    part = bpy.data.objects.new(f"Sticker {letter}", mesh)
+    bpy.context.collection.objects.link(part)
+    part.data.materials.append(paper)
+    middle = (low + high) / 2
+    front = base + gradient * (middle - seat) + 2.5 * gap
+    bpy.ops.object.text_add(location=(x, -front, middle), rotation=(pi / 2 + atan(gradient), 0, 0))
+    mark = bpy.context.object
+    mark.name = f"Letter {letter}"
+    mark.data.body = letter
+    mark.data.size = 1.7
+    mark.data.offset = 0.03
+    mark.data.align_x, mark.data.align_y = "CENTER", "CENTER"
+    mark.data.materials.append(ink)
 
 
 def _check_fit(d, x, receiver, cup, cloth, sample):
@@ -133,11 +161,17 @@ def assemble() -> None:
     ]
     cloth_top = floor + d["cloth_height"]
     sample_base = base - wall + gradient * (cloth_top - seat)
-    for x, depth, finish in zip((-9.5, 0, 9.5), d["sample_layers"], (None, sand, clay)):
+    paper = material("White paper sticker", (0.95, 0.95, 0.92), (2, 2, 2), 0.002)
+    ink = material("Dark ink", (0.01, 0.03, 0.06), (2, 2, 2), 0.002)
+    sticker_low, sticker_high = seat + d["sticker_bottom"], seat + d["sticker_top"]
+    if not cloth_top + d["challenge_layer"] < sticker_low < sticker_high < top:
+        raise ValueError("The stickers must stay above the fill and below the cup rim")
+    for x, letter, depth, finish in zip((-9.5, 0, 9.5), "ABC", d["sample_layers"], (None, sand, clay)):
         receiver = _turned_part(
             "Catch container", x, receiver_profile, plastic, d["vent_depth"], d["vent_width"] / (2 * radius)
         )
         cup = _turned_part("Cup with centre hole", x, cup_profile, plastic)
+        _sticker(letter, x, base, gradient, seat, sticker_low, sticker_high, paper, ink)
         cloth = _disc("Thin cotton liner", x, floor, cloth_top, d["cloth_radius"], d["cloth_radius"], linen)
         sample = None
         if finish:

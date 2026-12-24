@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: vibrating-ruler
 views:
   preview: { position: [-39, -56, 49], target: [4, 0, 0], lens: 78, size: [1440, 880] }
   lab: { position: [-34, -60, 53], target: [4, 0, 0], lens: 82, size: [1440, 704] }
 minutes: 15
 age: 7–12
+next: rubber-band-guitar
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 10 cm
+caption: 8 cm
 comparison: drawings/notes.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

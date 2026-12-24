@@ -60,23 +60,23 @@ def _die(centre, edge, top, finish, pip_finish, turn):
 
 
 def _record(d, paper, ink):
-    """Fit the line of eleven sums and sample marks inside one sheet."""
-    x = 10
+    """Fit the column of eleven sums and the first mark, beside the sum of the shown roll, inside one sheet."""
+    x = 14
     thickness = d["paper_thickness"]
     record = box("Record sheet", (x, 0, thickness / 2), (d["record_width"], d["record_depth"], thickness), paper, 0.01)
     (left, right), (front, back), (_, top) = mesh_bounds(record)
-    for index, count in enumerate([0, 1, 2, 3, 4, 6, 5, 5, 4, 3, 3], 2):
-        y = 5.7 - 1.12 * (index - 2)
-        bpy.ops.object.text_add(location=(left + 1.0, y, thickness + 0.002))
+    for index, count in enumerate([0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0], 2):
+        y = 2.25 * (7 - index)
+        bpy.ops.object.text_add(location=(left + 2.4, y, thickness + 0.002))
         label = bpy.context.object
         label.name = f"Sum {index}"
         label.data.body = str(index)
         label.data.align_x = "CENTER"
         label.data.align_y = "CENTER"
-        label.data.size = 0.73
+        label.data.size = 1.7
         label.data.materials.append(ink)
         for mark in range(count):
-            tally = box("Tally mark", (left + 2.45 + 0.65 * mark, y, thickness + 0.004), (0.055, 0.69, 0.008), ink, 0)
+            tally = box("Tally mark", (left + 5.5 + 0.8 * mark, y, thickness + 0.004), (0.2, 1.5, 0.008), ink, 0)
             (x0, x1), (y0, y1), (base, _) = mesh_bounds(tally)
             if not (left < x0 < x1 < right and front < y0 < y1 < back and isclose(base, top, abs_tol=0.00001)):
                 raise ValueError("A tally mark extends off the sheet")
@@ -90,7 +90,7 @@ def assemble() -> None:
     width, depth = d["tray_width"], d["tray_depth"]
     wall, rim = d["wall"], d["rim_height"]
     if d["faces"] != [[3, 5], [5, 3], [2, 4]]:
-        raise ValueError("Keep the top faces in sync with the comparison and cover drawings")
+        raise ValueError("Keep the top faces in sync with the cover drawing")
     copper = material("Warm board tray", (0.44, 0.23, 0.105), (13, 13, 13), 0.016)
     navy = material("Blue die", (0.032, 0.19, 0.42), (10, 10, 10), 0.008, 0.38)
     orange = material("Orange die", (0.74, 0.20, 0.046), (10, 10, 10), 0.008, 0.38)
@@ -134,4 +134,4 @@ def assemble() -> None:
     tabletop = material("Cool green tabletop", (0.13, 0.33, 0.31), (13, 13, 13), 0.007, 0.84)
     box("Table", (0, 0, -1), (150, 150, 2), tabletop, 0.18)
     light((-20, -8, 28), (0, 0, 0), 7800, 22)
-    light((16, -14, 24), (0, 0, 0), 4500, 18)
+    light((16, -14, 24), (6, 0, 0), 9000, 18)

@@ -1,26 +1,28 @@
 title: Kolik nebe zakrývají mraky
-question: 🔮 Odhadni – Na kterém obrázku zabírají mraky největší část oblohy?
+question: 🔮 Odhadni – Zakryje víc nebe jeden velký mrak, nebo spousta malých?
 materials:
-  - item: 📄 1 kousek papíru
-    detail: širší než jeden obrázek
+  - item: 📄 1 papírek
+    detail: 9 × 9 cm, třeba z bločku
 tools:
   - item: ✏️ 1 tužka
     alternative: pastelka
 steps:
-  - Vyber obrázek pro výlet. U každého tipni, kolik ze 16 teček je v mraku.
-  - ↪️ Přehni papír na proužek s rovnou hranou. Přilož ji těsně pod první řadu teček.
-  - Za každou tečku v bílém mraku udělej na proužek čárku. Okrajová tečka se počítá, když je víc než půlka v bílé. Posouvej proužek pod další řady. Čárky spočítej.
-  - ✅ Zapiš součet z 16. Stejně projdi B i C. Vyšel ti tip, kde je mraků nejvíc?
-rows: [Obrázek, Tip z 16, Počet z 16]
+  - Bez počítání tipni, kolik ze 16 teček leží v mraku na obloze A, B i C nahoře. Tipy zapiš do tabulky.
+  - ↪️ Přelož papírek třikrát napůl, vždy stejným směrem. Proužek dlouhý 9 cm polož pod oblohy a pod každou na něj napiš její písmeno.
+  - Posuň proužek těsně pod první řadu teček. Za každou tečku v mraku udělej čárku k písmenu její oblohy.
+  - Tak projdi i další tři řady. ✅ Sečti čárky a zapiš počty. Jak blízko byly tvé tipy?
+rows: [Obloha, Tip z 16, Počet z 16]
 variants: [A, B, C]
-reason: Každá tečka zastupuje stejně velký dílek oblohy, proto víc teček v mraku znamená víc zakrytého nebe.
-help: Pracujte uvnitř s obrázky. Připomeňte dítěti, aby se nikdy nedívalo přímo do Slunce.
+reason: >-
+  Každá tečka zastupuje stejně velký čtvereček oblohy, proto víc teček v mraku znamená víc zakrytého nebe. Vyšel ti tip? Stejně odhadneš louži: spočítáš mokré dlaždice.
+help: Bez bločku ustřihněte papír 9 × 9 cm. Pracujte uvnitř. Připomeňte dítěti, aby se nikdy nedívalo přímo do Slunce.
 challenges:
-  - Ohlas tečku v mraku a mimo něj.
-  - Kde mraky kryjí půlku či víc?
-  - Tipni součet B, když počítáš i dotyky s mrakem.
+  child: O kolik teček se liší obloha s nejvíc a s nejméně zakrytým nebem?
+  teen: Na B počítej čtverečky, kam sahá aspoň kousek mraku. Napřed tipni, o kolik se součet změní.
+easier: Ukazuj na tečky oblohy A a říkej „mrak“, nebo „modrá“.
+next: Teď si vyber jeden opravdový mrak a zjisti, kam putuje.
 how: 🛠️ Slož proužek
 why: 💡 Pochop odhad plochy
 test: 🧪 Porovnej tři oblohy
 improve: 🚀 Vylepši odhad
-gap: Obrázky oblohy
+gap: Oblohy

@@ -1,21 +1,25 @@
 # Centimetres except tooth count and pressure angle.
 teeth: 12
-pitch_radius: 3
-tip_radius: 3.5
-root_radius: 2.37
+pitch_radius: 4
+tip_radius: 4.65
+root_radius: 3.15
 pressure_degrees: 25
-pitch_tooth_width: 0.72
-centre_spacing: 6
-board: 0.2
+pitch_tooth_width: 0.96
+centre_spacing: 8
+board: 0.3
 axle_radius: 0.3
 bore_radius: 0.375
 axle_length: 3
-base_size: 2
+base_size: 3
 base_height: 1.5
 axle_embed: 1
-support_radius: 1
+support_radius: 1.5
+# The printed fish swims clockwise around the axle. Its length, height and distance from the axle.
+fish: [3, 1.5]
+fish_radius: 2
 # Optional bottle-cap gears. Twelve blunt half toothpicks lie on each cap with their tips on a printed circle.
 caps: [[3, 1.2], [3.5, 1.5]]
+cap_spacing: 6
 cap_wall: 0.1
 cap_teeth: 12
 tooth_length: 2.8

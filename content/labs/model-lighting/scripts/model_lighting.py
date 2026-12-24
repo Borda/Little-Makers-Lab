@@ -59,49 +59,55 @@ def assemble() -> None:
     rail, bulb, radius = d["rail_x"], d["lamp_x"], d["lamp_radius"]
     bed, kitchen = d["branch_rows"]
     a, b = x - size / 2, x + size / 2
-    if not -width / 2 < -rail < bulb - radius < bulb + radius < a < b < rail < width / 2:
+    side, floor, bottom = d["house_width"] / 2, d["floor_height"], d["house_bottom"]
+    middle, top = bottom + floor, bottom + 2 * floor
+    if not -width / 2 < -rail < -side < bulb - radius < bulb + radius < a < b < side < rail < width / 2:
         raise ValueError("Fit both lamps, switches and branch ends on the sheet")
-    if min(kitchen, -bed) <= size / 2 or max(kitchen, -bed) + size / 2 >= depth / 2:
-        raise ValueError("Switch cards must fit on separate rooms on the sheet")
+    if not (isclose(bed, bottom + floor / 2) and isclose(kitchen, middle + floor / 2) and size < floor):
+        raise ValueError("Centre each switch card on its own floor")
+    source_y, half, tall = d["battery_y"], d["battery_width"] / 2, d["battery_height"] / 2
+    if source_y - size / 2 < -depth / 2 or source_y + tall >= bottom or top + d["roof_height"] >= depth / 2:
+        raise ValueError("Leave room for the roof, the battery and a main switch on the sheet")
 
     for y, wash in [(bed, mint), (kitchen, yellow)]:
-        box("Room colour", (0, y * 0.87, board_top + 0.008), (14.4, 4.12, 0.016), wash, 0)
-    outline = [(-7.2, -4.15), (-7.2, 4.15), (-3.9, 5), (3.9, 5), (7.2, 4.15), (7.2, -4.15), (-7.2, -4.15)]
+        box("Room colour", (0, y, board_top + 0.008), (2 * side, floor, 0.016), wash, 0)
+    ridge = top + d["roof_height"]
+    outline = [(-side, bottom), (-side, top), (-4, ridge), (4, ridge), (side, top), (side, bottom), (-side, bottom)]
     for start, end in pairwise(outline):
         plan_stroke("House outline", start, end, z, roof, 0.16)
-    plan_stroke("Roof base", (-7.2, 4.15), (7.2, 4.15), z, roof, 0.16)
-    plan_stroke("Room divider", (-7.2, 0), (7.2, 0), z, roof, 0.14)
+    plan_stroke("Roof base", (-side, top), (side, top), z, roof, 0.16)
+    plan_stroke("Room divider", (-side, middle), (side, middle), z, roof, 0.14)
 
     # Room marks sit clear of the pencil paths and match the printed house.
-    stove = [(4.35, 1.05), (6.55, 1.05), (6.55, 1.9), (4.35, 1.9), (4.35, 1.05)]
-    bed_mark = [
-        (4.3, -3.72),
-        (6.65, -3.72),
-        (6.65, -3.46),
-        (6.25, -3.16),
-        (4.68, -3.16),
-        (4.68, -2.91),
-        (4.3, -2.91),
-        (4.3, -3.72),
-    ]
-    for outline, name in [(stove, "Kitchen stove"), (bed_mark, "Bedroom bed")]:
-        for start, end in pairwise(outline):
-            plan_stroke(name, start, end, z, roof, 0.095)
-    plan_stroke("Oven door", (4.63, 1.37), (5.55, 1.37), z, roof, 0.12)
-    plan_stroke("Oven knob", (5.91, 1.37), (6.30, 1.37), z, roof, 0.12)
-    plan_stroke("Bed foot", (6.55, -3.72), (6.55, -3.97), z, roof, 0.11)
-    plan_stroke("Bed head foot", (4.39, -3.72), (4.39, -3.97), z, roof, 0.11)
+    marks = {
+        "Cooker": [(4.2, 0.7), (4.2, 1.5), (6.4, 1.5), (6.4, 0.7)],
+        "Oven door": [(4.6, 1.1), (6.0, 1.1)],
+        "Pot": [(4.8, 1.5), (4.8, 2.0), (5.8, 2.0), (5.8, 1.5)],
+        "Bed head": [(4.1, -3.4), (4.1, -2.2)],
+        "Bed": [(4.1, -3.0), (6.5, -3.0), (6.5, -3.4)],
+        "Pillow": [(4.4, -3.0), (4.4, -2.6), (5.1, -2.6), (5.1, -3.0)],
+    }
+    for name, points in marks.items():
+        for start, end in pairwise(points):
+            plan_stroke(name, start, end, z, roof, 0.1)
 
-    source_y = -4.78
+    low, high = source_y - tall, source_y + tall
+    case = [(-half, low), (-half, high), (half, high), (half, low), (-half, low)]
+    nub = [
+        (-half, source_y - 0.3),
+        (-half - 0.3, source_y - 0.3),
+        (-half - 0.3, source_y + 0.3),
+        (-half, source_y + 0.3),
+    ]
+    for start, end in [*pairwise(case), *pairwise(nub)]:
+        plan_stroke("Battery outline", start, end, z, ink)
+    plan_stroke("Positive dash", (-1.6, source_y), (-0.8, source_y), z, ink)
+    plan_stroke("Positive cross", (-1.2, source_y - 0.4), (-1.2, source_y + 0.4), z, ink)
+    plan_stroke("Negative dash", (0.8, source_y), (1.6, source_y), z, ink)
     plan_stroke("Common return rail", (rail, source_y), (rail, kitchen), z, ink)
     plan_stroke("Common supply rail", (-rail, source_y), (-rail, kitchen), z, ink)
-    plan_stroke("Battery positive lead", (-rail, source_y), (-0.38, source_y), z, ink)
-    plan_stroke("Battery negative lead", (0.38, source_y), (rail, source_y), z, ink)
-    plan_stroke("Long battery bar", (-0.38, source_y - 0.39), (-0.38, source_y + 0.39), z, ink)
-    plan_stroke("Short battery bar", (0.38, source_y - 0.23), (0.38, source_y + 0.23), z, ink)
-    plan_stroke("Positive dash", (-1.11, source_y + 0.33), (-0.67, source_y + 0.33), z, ink)
-    plan_stroke("Positive cross", (-0.89, source_y + 0.11), (-0.89, source_y + 0.55), z, ink)
-    plan_stroke("Negative dash", (0.67, source_y + 0.33), (1.11, source_y + 0.33), z, ink)
+    plan_stroke("Battery positive lead", (-rail, source_y), (-half - 0.3, source_y), z, ink)
+    plan_stroke("Battery negative lead", (half, source_y), (rail, source_y), z, ink)
 
     switches = []
     for y in (kitchen, bed):

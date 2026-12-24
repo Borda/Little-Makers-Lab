@@ -40,7 +40,7 @@ def _card(size, opening, thickness):
     mesh.update()
     card = bpy.data.objects.new("Card with square aperture", mesh)
     bpy.context.collection.objects.link(card)
-    card.data.materials.append(material("Kraft fibres", (0.46, 0.26, 0.10), (28, 28, 28), 0.008))
+    card.data.materials.append(material("Kraft card", (0.46, 0.26, 0.10), (28, 28, 28), 0.008))
     return card
 
 

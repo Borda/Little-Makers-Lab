@@ -2,26 +2,33 @@ title: Třídění podle průměru
 question: 🔮 Odhadni – Kterým nejmenším otvorem každá koule propadne?
 materials:
   - item: 📦 Karton 34 × 14 cm
+    alternative: víko od bot, 33 cm
   - item: 📦 Krabice
     detail: asi 30 × 12 × 11 cm uvnitř
-  - item: 📄 Starý papír a páska
+  - item: 📄 Starý papír
+    detail: 20 listů A4
+    alternative: noviny
+  - item: 📄 Šablona
+    alternative: papír a kružítko
 tools:
-  - item: 📏 Pravítko a kružítko
-    alternative: šablona místo kružítka
+  - item: 📏 Pravítko, ✏️ tužka a ✂️ nůžky
+  - item: 🟨 Lepicí páska
+  - item: 📚 Dvě knihy
   - item: 🔪 Nůž a podložka pro dospělého
 steps:
-  - 📏 Vyznač kruhy o průměru 6, 8 a 10 cm. Mezi kruhy nech 2 cm.
-  - 🧑 Ukaž kruhy k vyříznutí. Přilep delší okraj kartonu k otevřené krabici jako víko.
-  - "Zmačkej papír a oblep ho páskou. Vytvoř pevné koule o průměru asi 5, 7 a 9 cm. Vyber posádku pro první nástup."
-  - ✅ Tipni první otvor. Zkoušej od nejmenšího. Netlač. Zapiš výsledek a vyndej kouli.
+  - ✂️ Vystřihni ze šablony tři kruhy. Obkresli je na karton 2 cm od sebe.
+  - 🧑 Dospělý vyřízne otvory. Polož karton na krabici jako víko a přilep ho vzadu.
+  - Zmačkej z papíru koule 5, 7 a 9 cm a oblep je páskou. Změř je mezi dvěma knihami.
+  - "Ke každé kouli zapiš tip: 6, 8, nebo 10 cm. Polož kouli 5 cm na otvor 6 cm a pusť ji. Netlač. Drží? Zkus větší otvor. ✅ Zapiš první, kterým propadla. Odklop víko a vyndej ji. Stejně zkus 7 a 9 cm."
 rows: [Koule, Můj tip, První otvor]
 variants: [5 cm, 7 cm, 9 cm]
-reason: Průměr měří šířku přes střed. Koule propadne otvorem, který je širší než ona. Podobně třídí mince i automat.
-help: Řežte na podložce. Ukliďte nůž. Koule aspoň 5 cm. Prohýbá se víko? Zastavte.
+reason: Průměr je šířka přes střed. Užší otvor kouli zachytí okrajem, širší ji pustí, a tak spadne. Vyšel ti tip? Průměr mince měří i automat.
+help: Karton i otvory řežte na podložce a nůž ukliďte. Žádná koule ani váleček pod 5 cm. Když se víko prohýbá, zastavte.
+easier: Mladší pomocník vybere otvor a pustí do něj kouli.
+next: Třídily otvory. Co by asi vytřídil magnet?
 challenges:
-  - "Ukaž bránu, kterou posádka projela. Co udělala u menší?"
-  - "O kolik je první průchozí otvor širší než koule?"
-  - "Tipni počet zkoušek od největšího otvoru. Použij stejnou kouli bez tlačení a porovnej s původním pořadím."
+  child: "Odečti průměr koule od průměru jejího prvního otvoru. Jak se liší rozdíly u tří koulí?"
+  teen: "Vyndej koule. Zmačkej váleček široký 5 cm a dlouhý 8 cm. Tipni a zkus první otvor nastojato a naležato."
 how: 🛠️ Postav třídírnu
 why: 💡 Pochop průměr
 test: 🧪 Vyzkoušej tři koule
@@ -29,21 +36,38 @@ improve: 🚀 Vylepši třídění
 gap: Průměry otvorů
 construction:
   - [
-      "Vyznač tři středy",
-      "Polož karton 34 × 14 cm na šířku. V polovině výšky, 7 cm od okraje, veď čáru. Na ní vyznač tři středy ve vzdálenosti 6, 15 a 26 cm od levé hrany.",
+      "Vystřihni tři kruhy",
+      "Vystřihni ze šablony kruhy o průměru 10, 8 a 6 cm. Bez tiskárny je nakresli na papír: rozevři kružítko na 5, 4 a 3 cm. Každým středem veď čáru přes celý kruh.",
     ]
   - [
-      "Obkresli otvory",
-      "Obkresli kruhy ze šablony. Nebo postupuj takto. 🧑 S dospělým rozevři kružítko na polovinu průměru: 3, 4 a 5 cm. Kolem středů nakresli zleva kruhy o průměru 6, 8 a 10 cm. Mezi sousedními kruhy mají zbýt 2 cm kartonu.",
+      "Vyznač čáru a tři značky",
+      "Polož karton 34 × 14 cm na stůl. V polovině výšky, 7 cm od dlouhého okraje, nakresli čáru. Od jednoho krátkého okraje na ní vyznač 3, 11 a 21 cm. Na víko od krabice na boty kresli shora a čáru veď jeho středem.",
     ]
   - [
-      "Připevni víko",
-      "🧑 Dospělý vyřízne kruhy na podložce a uklidí nůž. Vycentruj víko na krabici. Páskou spoj zadní dlouhé hrany. Zkus víko odklopit. Prohýbá se? Zastav.",
+      "Obkresli kruhy",
+      "Polož modrou čáru kruhu na čáru na kartonu. Její konec patří na značku: kruh 6 cm na 3 cm, kruh 8 cm na 11 cm a kruh 10 cm na 21 cm. Kruh přidrž a obkresli. Mezi kruhy zbudou 2 cm.",
     ]
   - [
-      "Změř papírové koule",
-      "Zmačkej papír a každou kouli zpevni páskou. U pravítka změř nejširší místo. Připrav koule široké asi 5, 7 a 9 cm. Žádná nesmí být menší než 5 cm.",
+      "Přilep víko",
+      "🧑 Dospělý vyřízne otvory na podložce a uklidí nůž. Polož víko doprostřed krabice a srovnej zadní okraje. Přilep asi 16 cm pásky napůl na víko a napůl na zadní stěnu. Zkus víko odklopit. Víko od bot jen nasaď.",
+    ]
+  - [
+      "Zmačkej tři koule",
+      "Zmačkej papír co nejpevněji. Přidávej další listy, dokud koule nemá skoro správnou velikost. Oblep ji páskou kolem dokola. Udělej kouli 5, 7 a 9 cm. Žádná nesmí být menší než 5 cm.",
+    ]
+  - [
+      "Změř kouli mezi knihami",
+      "Postav knihy k oběma stranám koule a jemně je přisuň. Pravítkem změř mezeru mezi knihami. Kouli pootoč a změř ji znovu. Je moc široká? Stlač ji. Je moc úzká? Přidej papír a pásku.",
+    ]
+checks:
+  - [
+      "Koule se zachytí hrbolem",
+      "Stlač hrbol dlaněmi a přelep ho páskou. Změř kouli mezi knihami ze dvou stran. Pak ji zkus znovu.",
+    ]
+  - [
+      "V otvoru je vidět stěna krabice",
+      "Odlep pásku. Srovnej zadní okraj víka se zadní stěnou krabice. Přilep ho znovu.",
     ]
 craft_title: Tři kruhy na víko
 craft_link: Šablona
-craft_hint: Dospělý vystřihne papírové kruhy. Přilož je na čáru na víku. Srovnej boční rysky s čárou a křížky se středy v 6, 15 a 26 cm. Obkresli kruhy. Mezi obvody zbývají 2 cm.
+craft_hint: Vystřihni tři kruhy. Modrou čáru polož na čáru na kartonu. Její konec dej na značku, kruh 6 cm na 3 cm, kruh 8 cm na 11 cm a kruh 10 cm na 21 cm. Obkresli je.

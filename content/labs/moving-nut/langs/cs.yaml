@@ -1,45 +1,57 @@
 title: Putující matice
-question: 🔮 Odhadni – Jak daleko za 10 otáček?
+question: 🔮 Odhadni – Jak daleko dojede matice, když ji otočíš desetkrát?
 materials:
   - item: 🟤 Kousek plastelíny
   - item: 📄 Kousek papíru
 tools:
-  - item: 🔩 Šroub M10 s maticí
-    detail: alespoň 4 cm závitu
-  - item: 📏 Pravítko s mm
-  - item: 🖊️ Smyvatelný fix
+  - item: ⚙️ Šroub M10 s maticí
+    detail: závit aspoň 4 cm
+  - item: 📏 Pravítko s mm a ✏️ tužka
+  - item: 🖊️ Smývatelný fix
 steps:
-  - 🧑 Dospělý usadí hlavu šroubu do plastelíny. Nasaď matici a označ ji tečkou.
-  - 📏 Podél šroubu dej papír a pravítko. Na papír přenes polohu levé hrany matice.
-  - 🔄 Drž šroub. Toč maticí k hlavě a počítej, kolikrát se tečka vrátí nahoru.
-  - ✅ Po 2, 5 a 10 otáčkách udělej na papíře čárku u levé hrany matice. 🧑 Dospělý změří posun od startu v mm. Zapiš ho.
-rows: [Otáčky, Můj tip (mm), Posun (mm)]
+  - Přitiskni plastelínu na papír. Zatlač do ní hlavu šroubu. Vejde se ti pod závit prst?
+  - Našroubuj matici na volný konec. Nahoru dej 🖊️ tečku.
+  - Opři ✏️ tužku svisle o levý bok matice. Udělej na papír čárku. To je start. Zapiš si tipy.
+  - "🔄 Vršek matice toč k sobě. Tečka je zas nahoře? To je jedna otáčka. ✅ Po 2, 5 a 10 otáčkách udělej čárku. Změř ji od startu."
+rows: [Otáčky, Můj tip (mm), Od startu (mm)]
 variants: ["2", "5", "10"]
-reason: Závit je dráha stočená dokola. Za každou celou otáčku posune matici o stejný kousek. Stejně se po závitu posouvá víčko lahve.
-help: Pracujte u stolu. Vyřaďte drhnoucí či ostré díly. Uložte je mimo dosah malých dětí.
+reason: Závit je svah stočený kolem šroubu. Při otáčení tlačí matici dál, a tak ji každá otáčka posune o stejný kousek. Vyšel ti tip? Zkus víčko lahve.
+help: Předem zkuste, zda jde matice lehce otáčet a nepíchá. Drobné díly držte dál od malých dětí.
 challenges:
-  - "Ohlas návrat tečky nahoru."
-  - "Porovnej dráhu při 5 a 10 otáčkách."
-  - "Tipni odchylku po dvou otočkách tam a zpět. Změř ji."
+  child: Blíž než 2 cm od startu nakresli stanici. Kolik otáček k ní vede?
+  teen: Z 10 otáček spočítej dráhu jedné. Předpověz dráhu po 7 a ověř ji.
+easier: Neměř. Ukaž prstem, kam matice dojede, a zkus to.
+next: Závit je stočený svah. Co zvedne rovný klín?
 how: 🛠️ Připrav šroub
 why: 💡 Pochop závit
 test: "🧪 Doveď matici na stanici"
 improve: 🚀 Vylepši pokus
-gap: Poslední měření
+gap: Tloušťka šroubu
 construction:
   - [
-      "Podepři hlavu šroubu",
-      "🧑 Dospělý na stole usadí hlavu šroubu do plastelíny. Závit dlouhý aspoň 4 cm míří vodorovně doleva. Pod ním nech volno, aby matice nenarážela do stolu.",
+      "Postav šroub",
+      "Přitiskni kus plastelíny velký jako vlašský ořech na papír. Vezmi šroub za hlavu a zatlač ji shora do plastelíny. Závit míří doleva a leží vodorovně. Zkus pod něj strčit prst. Vejde se?",
     ]
   - [
-      "Nasaď matici",
-      "Přilož otvor matice rovně ke konci šroubu. Lehce otáčej maticí, až se chytí a drží celá na závitu. 🧑 Pokud díly drhnou nebo jsou ostré, předej je dospělému.",
+      "Našroubuj matici",
+      "Přilož matici rovně k volnému konci šroubu. Vršek matice toč k sobě. Přestaň, až bude celá na závitu. Drhne nebo píchá? Dej ji 🧑 dospělému.",
     ]
   - [
       "Udělej tečku",
-      "Přidrž šroub. Na horní plošku matice udělej smývatelným fixem velkou tečku. Při pohledu shora ji musíš dobře vidět. Odtud budeš počítat otáčky.",
+      "Přidrž hlavu šroubu. Natoč matici ploškou nahoru. Na plošku udělej 🖊️ fixem velkou tečku. Vidíš ji shora?",
     ]
   - [
       "Označ start",
-      "Polož papír a pravítko podél šroubu. Dívej se shora. Přesně u levé hrany matice udělej na papíře čárku. Než začneš, ověř, že tečka je pořád nahoře.",
+      "Opři ✏️ tužku svisle o levý bok matice, z té strany, kde sedíš. Hrot stojí na papíře. Udělej krátkou čárku. To je start. Tužku drž při každé čárce stejně.",
     ]
+  - [
+      "Toč a počítej",
+      "Drž hlavu šroubu. Vršek matice toč k sobě. Tečka zmizí a zase se vrátí nahoru. To je jedna otáčka. Počítej nahlas. Po 2 otáčkách zastav s tečkou nahoře.",
+    ]
+  - [
+      "Změř cestu",
+      "Udělej další čárku stejně jako na startu. Nulu pravítka dej ke startu. Přečti milimetry u nové čárky a zapiš je. Pak toč dál a počítej 3, 4, 5. Nezačínej znovu od jedné.",
+    ]
+checks:
+  - [Matice se zasekla nakřivo, "Netoč silou. Vyšroubuj ji zpátky. Přilož ji ke konci šroubu rovně a začni znovu."]
+  - [Šroub klesl k papíru, "Zvedni ho a přitiskni pod hlavu víc plastelíny. Pak udělej nový start."]

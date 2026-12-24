@@ -1,5 +1,5 @@
 title: Spínač hladiny nádrže
-question: 🔮 Odhadni – Čerpadlo doplňuje nádrž. Kolikrát se zapne s jednou značkou a kolikrát se dvěma?
+question: 🔮 Odhadni – Hladina v nádrži kolísá. Kolikrát zapneš čerpadlo s jednou značkou a kolikrát se dvěma?
 materials:
   - item: 📄 2 listy čtvrtky A4
     detail: světlý a modrý
@@ -10,18 +10,19 @@ tools:
   - item: 🖊️ Fix
     alternative: tužka
 steps:
-  - Sestav model podle obrázků. Přilož proužek A k pravé stěně až ke dnu. Otoč žeton na 0.
-  - "Zapiš tip pro oba proužky. Čti modrou řadu zleva (8, 6, 4, 6…). Horní hranu hladiny posuň vždy rovnou k dalšímu číslu v řadě. Vyber, koho zásobuje tvoje nádrž."
-  - S A ukazuje žeton pod 5 stav I, jinak 0. Dělej čárku na odstřižek jen při změně z 0 na I. ✅ Zapiš počet čárek.
-  - Vyměň A za B. Vrať hladinu na 8 a žeton na 0. Zopakuj řadu. Nastav I pod 3 a 0 od 7 výš. Při 3 až 6 žeton nech. Počítej znovu od nuly.
+  - Postav nádrž podle obrázků. Do sloupce Můj tip napiš počet zapnutí pro jednu a pro dvě značky.
+  - Přilož proužek s jednou značkou ke stěně bez čísel. Horní hranu hladiny dej k 8. Žeton otoč na 0.
+  - Posouvej hladinu podle modré řady zleva doprava. Pokaždé nastav žeton podle pole vedle její horní hrany. Při otočení z 0 na I zapiš čárku pod Zapnutí.
+  - Vrať hladinu k 8 a žeton na 0. Vyměň proužek za druhý. Přehraj stejnou řadu. V prázdném poli žeton neotáčej. ✅ Spočítej čárky a zapiš rozdíl.
 rows: [Proužek, Můj tip, Zapnutí]
-variants: [A, B, Rozdíl]
-reason: Jak vyšel tip? Mezi dvěma značkami žeton drží poslední stav, takže malé výkyvy čerpadlo znovu nespustí. Podobně může termostat doma ovládat topení.
-help: U stolu dítěti pomozte s měřením a stříháním podle potřeby. Model používá jen papír, hladinu posouvá dítě.
+variants: [1 značka, 2 značky, Rozdíl]
+reason: Vyšel ti tip? U jedné značky stačí malý výkyv a čerpadlo znovu zapne. Mezi dvěma žeton drží poslední stav, takže malé výkyvy nic nezapnou. Stejně může termostat řídit topení.
+help: Ukažte, jak přiložit nulu pravítka k okraji. Nůžky vyberte s kulatou špičkou. Hladinu i žeton posouvá dítě.
+easier: Mladší pomocník hlásí „čerpadlo běží“, když žeton ukáže I.
+next: Umí si papír zapamatovat i počet náklonů?
 challenges:
-  - "Když žeton otočíš na I, ohlas „čerpadlo běží“."
-  - "O kolik startů čerpadla se pravidla liší?"
-  - "Tipni počty se stejnou řadou kromě poslední 2 místo 8. Oba proužky začni na 8 se žetonem 0."
+  child: Začni znovu od 8 a 0. Tipni rozdíl pro dvě řady za sebou. Přehraj je s každým proužkem.
+  teen: Změň v řadě jedno číslo na 2 nebo 8. Tipni nové počty. Přehraj ji od 8 a 0 s oběma proužky.
 how: 🛠️ Sestav papírovou nádrž
 why: 💡 Pochop spínání
 test: 🧪 Porovnej zapnutí
@@ -29,10 +30,19 @@ improve: 🚀 Změň zkoušku
 gap: Rozestup dílků
 construction:
   - - Nakresli nádrž
-    - Vystřihni čtverec 14 × 14 cm. Narýsuj nádrž 8 cm širokou a 9 cm vysokou podle obrázku. Na levé stěně vyznač dílky po 1 cm. Začni nulou u dna.
+    - Ze světlé čtvrtky vystřihni podložku 14 × 11 cm. Nakresli dno nádrže 1 cm nad spodním okrajem. Začni 3 cm od levého okraje a dno udělej 8 cm dlouhé. Z obou konců dna veď nahoru stěnu vysokou 9 cm.
+  - - Nakresli stupnici
+    - Přilož pravítko k levé stěně nulou na dno. Udělej čárku na každém centimetru od 0 do 9. Vedle stěny napiš jen čísla 0, 2, 4, 6 a 8.
   - - Připrav dva proužky
-    - Vystřihni dva světlé proužky 2 × 9 cm. Označ je A a B. Na proužek A nakresli čárku 5 cm odspodu. Na B nakresli čárky 3 a 7 cm odspodu.
+    - Ze světlé čtvrtky vystřihni dva proužky 2 × 9 cm. Na první nakresli jednu značku 5 cm od spodního konce. Na druhý nakresli dvě značky, 3 cm a 7 cm od spodního konce.
+  - - Napiš pole
+    - Na obou proužcích napiš do spodního pole I a do horního pole 0. Pole mezi dvěma značkami nech prázdné.
   - - Připrav hladinu a žeton
-    - Vystřihni modrou hladinu 7 × 1 cm. Vystřihni světlý žeton 2 × 2 cm. Na jednu stranu napiš 0 (vypnuto), na druhou I (zapnuto).
-  - - Nastav začátek
-    - Přilož A k pravé stěně. Zarovnej jeho spodní okraj se dnem. Polož hladinu do nádrže horní hranou k 8. Otoč žeton 0 nahoru.
+    - Z modré čtvrtky vystřihni hladinu 7 × 1 cm. Ze světlé vystřihni žeton 2 × 2 cm. Na jednu stranu napiš 0 (čerpadlo stojí), na druhou I (čerpadlo běží).
+  - - Nauč se řídit čerpadlo
+    - Najdi pole vedle horní hrany hladiny. U pole 0 otoč žeton na 0. U pole I ho otoč na I. U prázdného pole nech žeton tak, jak leží. Vyzkoušej si všechna tři pole.
+checks:
+  - - Číslo ukazuje spodní hrana
+    - Posuň hladinu dolů. K číslu patří její horní hrana.
+  - - Značka neleží uprostřed mezi 4 a 6
+    - Posuň proužek dolů, až jeho spodní konec leží na dně nádrže.

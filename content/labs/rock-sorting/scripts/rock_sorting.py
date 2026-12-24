@@ -27,14 +27,14 @@ def _texture(name, base, accent, pattern):
     surface = nodes.get("Principled BSDF")
     if pattern == "bands":
         texture = nodes.new("ShaderNodeTexWave")
-        texture.bands_direction = "Z"
-        texture.inputs["Scale"].default_value = 0.9
-        texture.inputs["Distortion"].default_value = 4
+        texture.bands_direction = "DIAGONAL"
+        texture.inputs["Scale"].default_value = 1.1
+        texture.inputs["Distortion"].default_value = 1.5
         field = texture.outputs["Fac"]
-        start, end = 0.18, 0.27
+        start, end = 0.32, 0.40
     else:
         texture = nodes.new("ShaderNodeTexVoronoi")
-        texture.inputs["Scale"].default_value = 13
+        texture.inputs["Scale"].default_value = 7
         field = texture.outputs["Distance"]
         start, end = 0.24, 0.30
     ramp = nodes.new("ShaderNodeValToRGB")
@@ -70,20 +70,21 @@ def _pebble(index, center, size, stone):
 
 
 def _magnifier(diameter):
-    """Place a clear round lens and a grip along the sorting mat."""
+    """Lay a clear round lens beside the cards with its handle towards the child."""
     rim = material("Teal handle", (0.025, 0.28, 0.26), (3, 3, 3), 0.01)
     clear = bpy.data.materials.new("Polished lens")
     clear.use_nodes = True
     surface = clear.node_tree.nodes.get("Principled BSDF")
     surface.inputs["Transmission Weight"].default_value = 1
-    surface.inputs["Roughness"].default_value = 0.11
-    bpy.ops.mesh.primitive_torus_add(location=(0, -7.7, 0.29), major_radius=diameter / 2, minor_radius=0.25)
+    surface.inputs["Roughness"].default_value = 0
+    surface.inputs["IOR"].default_value = 1.1
+    bpy.ops.mesh.primitive_torus_add(location=(15.6, 1.6, 0.29), major_radius=diameter / 2, minor_radius=0.25)
     bpy.context.object.data.materials.append(rim)
-    bpy.ops.mesh.primitive_uv_sphere_add(location=(0, -7.7, 0.28))
+    bpy.ops.mesh.primitive_uv_sphere_add(location=(15.6, 1.6, 0.28))
     lens = bpy.context.object
     lens.scale = (diameter / 2, diameter / 2, 0.13)
     lens.data.materials.append(clear)
-    box("Magnifier handle", (4.8, -7.7, 0.27), (4.8, 1, 0.54), rim, 0.22)
+    box("Magnifier handle", (15.6, -3.2, 0.27), (1, 4.8, 0.54), rim, 0.22)
 
 
 def assemble() -> None:

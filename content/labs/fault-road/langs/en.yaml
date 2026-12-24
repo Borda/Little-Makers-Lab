@@ -1,43 +1,50 @@
 title: Road across a fault
-question: 🔮 Predict – How far apart will the road ends be when one box slides?
+question: 🔮 Predict – How far apart will the road ends be when one box slides 2 cm?
 materials:
-  - item: 📦 2 matching boxes
-    detail: straight sides, at least 8 cm long
+  - item: 📦 2 matching empty boxes
+    detail: with firm lids, at least 8 × 10 cm
 tools:
   - item: 📏 Ruler
+    detail: at least 20 cm
   - item: 🖊️ Felt-tip pen
 steps:
-  - On a table, press the long sides of the boxes together and line up their ends.
-  - 🧑 Draw a road at right angles across the join with an adult. Mark its centre line. Pick a delivery destination.
-  - Keep the left box still. On its join edge, mark ticks 2 and 4 cm from the centre line. Start with the right box in place, then slide it until its centre line reaches a tick.
-  - ✅ How many cm apart are the line ends along the join? Record each result.
-rows: [Trial, My guess (cm), Offset (cm)]
+  - Draw a house on one box. Push the long side of the other box against it. Line up the front edges.
+  - Rule a road with a centre line across the join. Mark ticks by the join on the box without the house.
+  - Write your guess. Hold the box without the house. Slide the house box away from you along the join until its front edge meets a tick. In A leave it still.
+  - ✅ Measure the gap between the centre line ends along the join. Note it. Return the box to the start.
+rows: [Box slides, My guess (cm), Gap (cm)]
 variants: [A · 0 cm, B · 2 cm, C · 4 cm]
-reason: Two blocks of Earth’s crust press and grind until one jerks forward. A road across the fault breaks and its ends sit side by side, like the lines on your boxes. Did your guess hold?
-help: Draw the road together and help with the first reading. If a box tips, set it flat and line up the sides.
+reason: The road and the front edge are on one box, so they move equally far. Did your guess hold? At a fault, two blocks of crust stick until one jerks forward. It takes half the road along, so the road breaks. Boxes only slide, they never stick. A block puzzle splits like this when you shift a row.
+help: Choose boxes that lie flat and have lids at the same height.
 challenges:
-  - Deliver along the joined line.
-  - How do the offsets in B and C differ?
-  - Predict the offset. Slide back from 4 to 2 cm. Measure.
+  child: How many cm do the gaps in trials B and C differ by?
+  teen: At the start, add a road slanting across the join. Slide 2 cm. Guess and measure the gap along the join.
+easier: Slide the box without measuring. Point to where the way to the house breaks.
+next: Moving ground broke the road. What will heat do to it?
 how: 🛠️ Draw the road
 why: 💡 Understand the fault
-test: 🧪 Measure the offset
-improve: 🚀 Change the direction
-gap: Three positions
+test: 🧪 Measure the gap
+improve: 🚀 Try another road
+gap: The box has moved
 construction:
   - [
-      "Bring the boxes together",
-      "Lay two matching boxes flat. Bring the long sides together. Run a finger across the join. Are the tops level and the near ends in line?",
+      "Rule the centre line",
+      "Make a dot on the outer side of each lid, 5 cm from the front edge. Lay the ruler against both dots and hold it. Run the pen along it across the join. This is the centre line.",
     ]
   - [
-      "Draw the first edge",
-      "Lay the ruler across both lids just off centre. 🧑 An adult checks both ends are the same distance from the near edge. Draw along the ruler across the join.",
+      "Add the edges and ticks",
+      "Draw a road edge by hand above and below the centre line. On the box without the house, measure 2 cm and 4 cm from the front edge along the join. Make a tick at both places. This is the start.",
     ]
   - [
-      "Add the second edge",
-      "🧑 An adult marks a dot 1 cm towards you at each end of the first line. Join the dots across both boxes with the ruler. Is the road equally wide everywhere?",
+      "Measure the gap",
+      "Lay the ruler along the join. Put zero at the centre line end on the box without the house. Read the number at the centre line end on the house box.",
+    ]
+checks:
+  - [
+      "A gap opens between the boxes",
+      "The box turned as it moved. Return it to the start, press the sides together and slide it again.",
     ]
   - [
-      "Match the two halves",
-      "Draw a line midway between the road edges. Its ends must meet at the join. This is the start. Return the right box here after each slide.",
+      "The centre line does not meet at the start",
+      "The front edges are level, but the pen slipped. Cross out the centre line on the house box and rule it again.",
     ]

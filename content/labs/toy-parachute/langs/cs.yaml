@@ -12,37 +12,53 @@ tools:
   - item: 🖊️ Fix
     alternative: tužka
 steps:
-  - ✂️ Rozpůl list. Zmačkej půlky do koulí asi 5 cm velkých. Jedné nakresli obličej.
-  - 🧑 Ty drž kouli, dospělý figurku. Obě dejte vedle sebe do výšky tvého pasu. Tipni si vítěze. Na „teď“ je pusťte naráz bez hodu. Zapiš vítěze nebo remízu.
-  - 🟨 Rozlož ubrousek. Do rohů přilep po niti, druhé konce na hlavu figurky.
-  - 🧑 Dospělý drží padák roztažený za protější okraje. Srovnej obě koule zase u pasu. Zopakujte závod dvakrát. Při nestejném startu pokus opakujte.
+  - ✂️ Rozpůl list. Z půlek zmačkej koule široké 5 cm. Jedné nakresli obličej. To je figurka.
+  - Stůj na volné podlaze. Drž figurku a kouli stejně vysoko u hrudi. Tipni si vítěze. Pusť obě naráz. Vyhrává, kdo dřív ťukne o zem. Může být i remíza.
+  - 🟨 Přilep do každého rohu ubrousku nit. Druhé konce přilep figurce na hlavu.
+  - Chyť ubrousek za střed. Srovnej figurku s koulí zase u hrudi. Tipni si a pusť obě naráz. Závoď dvakrát. Zamotané nitě nejdřív rozmotej.
 rows: [Figurka, Můj tip, Vítěz]
 variants: [Bez padáku, S padákem, Ještě jednou]
-reason: Kdy byla figurka ve vzduchu déle? Do roztaženého ubrousku se zespodu opře vzduch a brzdí pád.
+reason: Vyšel ti tip? Rozevřený ubrousek je široký. Vzduch do něj zespodu tlačí a brzdí ho, a tak figurka padá déle. Zkus pustit list papíru naplocho a pak zmačkaný.
 help: Doma bez průvanu uvolněte podlahu. Nikam nelezte. Nitě dejte z dosahu batolat. Při zamotání zastavte.
 challenges:
-  - Ohlas první přistání.
-  - Vyhrál v obou kolech stejný závodník?
-  - Tipni vítěze od kolen. Srovnej nitě a pusťte naráz.
+  child: Kde je figurka, když koule ťukne o zem? Ukaž to dlaní na své noze.
+  teen: Sbal ubrousek a přilep ho k figurce. Kdo vyhraje teď?
+easier: Menší pomocník zavolá „teď“ a ukáže, co dopadlo první.
+next: Kam až vzduch odnese papírové semínko?
 how: 🛠️ Postav padák
 why: 💡 Pochop brzdění
-test: 🧪 Dej znamení ke startu
+test: 🧪 Závoď k zemi
 improve: 🚀 Vylepši pokus
-gap: Délka každé nitě
+gap: Strana ubrousku
 construction:
   - [
-      "Zmačkej dvě koule",
-      "Přelož A4 napůl a rozstřihni ho po skladu. Každou půlku zmačkej do koule široké asi 5 cm. Na jednu nakresli obličej a druhou si odlož.",
+      "Rozpůl list",
+      "Přelož A4 tak, aby se kratší okraje potkaly. Zmáčkni sklad a list rozevři. Rozstřihni ho po skladu. Máš dvě stejné půlky?",
     ]
   - [
-      "Připrav stříšku a nitě",
-      "Rozlož ubrousek na čtverec 25 × 25 cm. Podél pravítka odměř a ustřihni čtyři nitě dlouhé 25 cm. Polož je vedle sebe a srovnej jejich konce.",
+      "Zmačkej závodníky",
+      "Zmačkej každou půlku do koule. Přilož pravítko. Koule má být široká asi 5 cm. Na jednu nakresli obličej. To je figurka. Teď běž zpátky na kartu a zkus první závod bez padáku.",
+    ]
+  - [
+      "Připrav ubrousek a nitě",
+      "Rozlož ubrousek na čtverec 25 × 25 cm. Větší zastřihni. Odměř a ustřihni čtyři nitě po 25 cm. Polož je vedle sebe. Jsou stejně dlouhé?",
     ]
   - [
       "Přilep nitě do rohů",
-      "Polož na každý roh ubrousku konec jedné nitě. Přelep asi 2 cm nitě páskou. Každá nit má vycházet z jiného rohu a volně viset ven.",
+      "Nech ubrousek ležet na stole. Polož konec nitě na roh a zbytek natáhni ke středu. Přelep poslední 2 cm nitě páskou. Stejně přilep ostatní tři nitě.",
     ]
   - [
-      "Připevni figurku",
-      "Seber volné konce nití k sobě. Přilep poslední 2 cm všech čtyř na hlavu figurky. 🧑 Dospělý rozestře ubrousek a ty zkontroluj, zda se nitě nekříží.",
+      "Přilep nitě na hlavu",
+      "Postav figurku doprostřed ubrousku. Vezmi jednu nit a přilep její poslední 2 cm shora na hlavu. Pak přilep druhou, třetí a čtvrtou. Žádná nit nemá křížit jinou.",
     ]
+  - [
+      "Otoč padák",
+      "Zvedni figurku za hlavu. Ubrousek visí pod ní. Druhou rukou ho zespodu chyť uprostřed. Pusť figurku a zvedni ubrousek nahoru. Visí teď figurka dole a rovně?",
+    ]
+  - [
+      "Připrav se ke startu",
+      "Stůj oběma nohama na podlaze. Jednou rukou zvedni střed ubrousku, rohy nech volně viset. Druhou rukou drž kouli u hrudi, stejně vysoko jako figurku. Pusť obě naráz a neházej.",
+    ]
+checks:
+  - ["Ubrousek se neotevřel", "Uhlaď ho. Drž jen střed a nech rohy volně viset. Pak závod opakuj."]
+  - ["Nitě se zamotaly", "Zastav závod. Polož ubrousek na stůl, rozmotej nitě a znovu padák otoč."]

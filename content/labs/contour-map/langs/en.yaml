@@ -1,46 +1,54 @@
 title: Cardboard contour map
-question: 🔮 Predict – On which side of the hill will the map lines be closest?
+question: 🔮 Predict – On which side of the hill will the map lines be closest together?
 materials:
-  - item: 📦 Cardboard of equal thickness
-    detail: enough for 4 squares
   - item: 📄 Graph paper
-    detail: at least 16 × 16 cm
+    detail: 2× A4, 5 mm squares
+  - item: 📦 Flat cardboard
+    detail: at least 21 × 30 cm
 tools:
-  - item: 📏 Ruler
-  - item: ✏️ Pencil
-  - item: ✂️ Scissors for an adult
+  - item: 📏 Ruler and ✏️ pencil
+  - item: 🟩 Glue
+  - item: ✂️ Scissors
+    detail: for an adult
 steps:
-  - On cardboard draw squares 14, 11, 8 and 5 cm and number them. 🧑 An adult cuts them out.
-  - Build the hill on the paper. Leave a 1 cm step on the right and 1.5 cm at the front. Pick a lookout corner.
-  - Trace square 1 and set the hill aside. From the bottom right corner mark a dot 1 cm left and 1.5 cm up. Mark two more the same way.
-  - Put squares 2, 3 and 4 by their corners on the dots and trace them. ✅ Measure gaps A, B and C on the left and on the right.
-rows: [Line pair, Left (cm), Right (cm)]
-variants: [A, B, C]
-reason: A line joins places of equal height. A steep slope rises fast, so the lines sit closer together. Did your guess hold?
-help: Cut the cardboard. Line the layers up again on a flat table if they shift. Cut the egg-carton cups and slit the corners. Keep cotton wool away from toddlers.
+  - Along the paper’s lines draw squares of 14, 11, 8 and 5 cm. Number them 1 to 4. Glue the sheet to cardboard. 🧑 An adult cuts them out.
+  - "On the other sheet draw a sun near the edge. Build the hill beside it: 10 mm steps by the sun, 15 mm near you. Put a cross where you guess closest lines."
+  - Trace square 1 and take the hill apart. Put square 2 inside the line with the same steps. Trace it, then 3 and 4.
+  - ✅ Measure gaps A, B and C on both sides.
+rows: [Lines, By the sun (mm), Opposite (mm)]
+variants: [A (1 and 2), B (2 and 3), C (3 and 4)]
+reason: By the sun the gaps are narrower. That steep slope climbs an equal layer over a shorter way, so its lines sit closer. Did your guess hold? Spot steep hills this way on a hiking map.
+help: Cut the cardboard. For egg-carton hills cut the cups and slit the corners. Keep cotton wool away from toddlers.
 challenges:
-  - Point to the corner on map and hill.
-  - How much wider is the step on the left?
-  - Guess the narrowest gap. Measure both sides for all lines.
+  child: By how many mm does gap A differ by the sun and opposite?
+  teen: Change the step by the sun to 5 mm. Guess the gaps opposite. Draw a new map on the back.
+easier: Point to a layer of the hill. A younger friend finds its line on the map.
+next: The lines gave away the slopes. Where will rain run?
 how: 🛠️ Stack the hill
 why: 💡 Understand the map
 test: 🧪 Compare the gaps
 improve: 🚀 Change the slope
-gap: Gaps between lines
+gap: Bottom layer
 craft_link: Hills
 craft_title: Egg-carton hills
-craft_hint: An adult cuts 2 egg-carton cups and slits 4 corners of one. Press it by hand to 2 cm. Tape both to A4 paper. Fill gaps with cotton wool. Rest a pencil on the card’s squares. Draw round each hill. Trace from above onto clear film. No cotton wool near toddlers.
+craft_hint: Egg carton, cotton wool, tape, marker, film, books. An adult cuts 2 cups, slits 4 corners of one. Press it to 2 cm. Tape both. Fill gaps with cotton wool, not near toddlers. Rest a pencil on square 1, then 1 to 3. Draw round both. Trace from above. Measure.
 construction:
-  - ["Cut the layers", "On cardboard draw squares 14, 11, 8 and 5 cm. Number them 1 to 4. 🧑 An adult cuts them out."]
   - [
-      "Build the hill",
-      "Put square 1 on the paper. Put 2 on top so a 1 cm step stays on the right and 1.5 cm at the front. Add 3 and 4 the same way.",
+      "Draw the squares",
+      "Go over the paper’s lines to make squares of 14, 11, 8 and 5 cm. Leave one small square between them. Write the numbers 1 to 4 in them.",
     ]
   - [
-      "Mark the corners",
-      "Trace square 1. Set the hill aside. From the bottom right corner of the outline mark a dot 1 cm left and 1.5 cm up. Mark two more from that dot the same way.",
+      "Glue and hand over",
+      "Spread glue over the whole cardboard. Lay the paper on it and smooth it from the middle to the edges. 🧑 An adult cuts out the squares along the lines and gives them back to you.",
+    ]
+  - [
+      "Build the hill",
+      "Put square 1 on the other sheet beside the sun, with its edge on a line. Put 2 on top. By the sun count a 10 mm step, which is 2 small squares. Near you count 15 mm, which is 3 small squares. Add 3 and 4 the same way.",
     ]
   - [
       "Trace the layers",
-      "Put square 2 by its bottom right corner on the first dot and trace it. Trace 3 and 4 the same way. Label the gaps A, B and C.",
+      "Hold the hill still and trace square 1. Take the hill apart. Put square 2 inside the line: 10 mm from the line by the sun and 15 mm from the line near you. Trace it. Put 3 and then 4 inside the newest line the same way.",
     ]
+checks:
+  - ["The lines cross", "Square 2 stuck out. Turn the paper over and next time put it fully inside."]
+  - ["All the gaps are the same", "Move square 2 to 10 mm from the line by the sun and trace it again."]

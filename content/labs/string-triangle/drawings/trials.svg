@@ -1,14 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="89" viewBox="0 0 300 89">
-  <title>Paper-corner comparison for the three string triangles</title>
-  <rect width="300" height="89" rx="10" fill="#eff4f4"/>
-  <path d="M100 6v76m100-76v76" stroke="#c4d5d9" stroke-width="1.5"/>
-  <path d="M25 21h34v42H25zM127 21h34v42h-34zM215 21h34v42h-34z" fill="#ffebbc" stroke="#bf995e" stroke-width="1.5"/>
-  <path d="M25 63h48L49 21.43zM127 63h36l-36-48zM215 63h24l-12-58.79z" fill="none" stroke="#b65c24" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M25 63V49h12m90 14V49h12m76 14V49h12" fill="none" stroke="#284b66" stroke-width="2.5"/>
-  <circle cx="73" cy="63" r="3.6" fill="#284b66"/>
-  <circle cx="163" cy="63" r="3.6" fill="#284b66"/>
-  <circle cx="239" cy="63" r="3.6" fill="#284b66"/>
-  <text x="50" y="83" fill="#182d42" font-family="Noto Sans, sans-serif" font-weight="700" font-size="18" text-anchor="middle">4 / 4 / 4</text>
-  <text x="150" y="83" fill="#182d42" font-family="Noto Sans, sans-serif" font-weight="700" font-size="18" text-anchor="middle">3 / 4 / 5</text>
-  <text x="250" y="83" fill="#182d42" font-family="Noto Sans, sans-serif" font-weight="700" font-size="18" text-anchor="middle">2 / 5 / 5</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 89" stroke-linecap="round" stroke-linejoin="round">
+  <title>The three ways to share twelve sections</title>
+  <rect x="0" y="0" width="300" height="89" rx="10" fill="#EFF4F4" stroke="none" stroke-width="0"/>
+  <path d="M100 6v76M200 6v76" fill="none" stroke="#C4D5D9" stroke-width="1.5"/>
+  <g>
+    <path d="M73.6 65.0L26.4 65.0L50.0 24.1Z" fill="none" stroke="#9C2F22" stroke-width="5"/>
+    <path d="M73.6 65.0L26.4 65.0L50.0 24.1Z" fill="none" stroke="#F08A3C" stroke-width="3.4"/>
+  </g>
+  <path d="M73.6 68.4L73.6 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M61.8 68.4L61.8 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M50.0 68.4L50.0 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M38.2 68.4L38.2 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M26.4 68.4L26.4 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M29.4 53.1L35.2 56.5" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M35.3 42.9L41.1 46.3" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M41.2 32.6L47.0 36.0" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M47.1 22.4L52.9 25.8" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M58.8 32.6L53.0 36.0" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M64.7 42.9L58.9 46.3" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M70.6 53.1L64.8 56.5" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M76.5 63.3L70.7 66.7" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="73.6" cy="65" r="4" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <text data-role="part" x="50" y="85" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">4 / 4 / 4</text>
+  <g>
+    <path d="M167.7 65.0L132.3 65.0L132.3 17.8Z" fill="none" stroke="#9C2F22" stroke-width="5"/>
+    <path d="M167.7 65.0L132.3 65.0L132.3 17.8Z" fill="none" stroke="#F08A3C" stroke-width="3.4"/>
+  </g>
+  <path d="M167.7 68.4L167.7 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M155.9 68.4L155.9 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M144.1 68.4L144.1 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M132.3 68.4L132.3 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M128.9 53.2L135.7 53.2" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M128.9 41.4L135.7 41.4" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M128.9 29.6L135.7 29.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M128.9 17.8L135.7 17.8" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M142.1 25.2L136.7 29.3" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M149.2 34.6L143.7 38.7" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M156.3 44.1L150.8 48.2" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M163.3 53.5L157.9 57.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M170.4 63.0L165.0 67.0" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="167.7" cy="65" r="4" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <text data-role="part" x="150" y="85" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">3 / 4 / 5</text>
+  <g>
+    <path d="M261.8 65.0L238.2 65.0L250.0 7.2Z" fill="none" stroke="#9C2F22" stroke-width="5"/>
+    <path d="M261.8 65.0L238.2 65.0L250.0 7.2Z" fill="none" stroke="#F08A3C" stroke-width="3.4"/>
+  </g>
+  <path d="M261.8 68.4L261.8 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M250.0 68.4L250.0 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M238.2 68.4L238.2 61.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M237.2 52.8L243.9 54.1" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M239.6 41.2L246.3 42.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M241.9 29.6L248.6 31.0" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M244.3 18.1L251.0 19.4" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M246.7 6.5L253.3 7.9" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M255.7 18.1L249.0 19.4" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M258.1 29.6L251.4 31.0" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M260.4 41.2L253.7 42.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M262.8 52.8L256.1 54.1" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M265.1 64.3L258.5 65.7" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="261.8" cy="65" r="4" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <text data-role="part" x="250" y="85" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">2 / 5 / 5</text>
 </svg>

@@ -1,12 +1,13 @@
 """Build matching stainless mugs for the ice and ice-plus-salt comparison.
 
-Purpose: Show where the child can observe the outside wall with the mugs standing on the same tray.
+Purpose: Show the start of the test, two dry mugs of ice on one tray with a spoon marking the salted mug.
 Scope: Turn measured single-layer shells, check the inner chilled volume and make each mug's open handle.
-    Sparse droplets and little crystals illustrate two kinds of exterior deposit for identification.
+    The outside walls stay bare so that the opening does not show the child's result.
 Usage: Run make model frost-patterns or make render frost-patterns from the repository root.
-Outputs: Add two mugs, their tray, illustrated surface deposits and room lighting to the studio.
-Failure: Raise a fit error if the ice crosses the shell, a handle misses the wall or either foot misses the tray.
-Used by: The shared studio for the frost card. Surface details are examples and do not predict when frost appears.
+Outputs: Add two mugs, their tray, the marker spoon and room lighting to the studio.
+Failure: Raise a fit error if the ice crosses the shell, a handle misses the wall, either foot misses the tray
+    or the spoon touches a mug or the rim.
+Used by: The shared studio for the frost card. The model does not predict when or where frost appears.
 """
 
 from math import cos, hypot, isclose, pi, sin
@@ -107,42 +108,74 @@ def _ice(x, d, frozen, rng):
     return chips
 
 
-def _surface(x, d, salt, finish, rng):
-    """Make an illustrative wet or crystalline patch on the exterior facing the viewer."""
-    base_radius = d["cup_outer_radius"]
-    vertices, faces = [], []
-    for _ in range(460 if salt else 68):
-        angle = rng.uniform(-pi * 0.88, -pi * 0.04)
-        z = rng.uniform(0.78, d["ice_fill"] + 0.35)
-        n = len(vertices)
-        size = rng.uniform(0.043, 0.13) if salt else rng.uniform(0.045, 0.105)
-        for offset, up, radial in ((-size, 0, 0), (size, 0, 0), (0, -size, 0), (0, size, 0), (0, 0, size * 0.72)):
-            a = angle + offset / base_radius
-            r = base_radius + radial + 0.012
-            vertices.append((x + r * cos(a), r * sin(a), z + up))
-        faces.extend(((n, n + 2, n + 4), (n + 2, n + 1, n + 4), (n + 1, n + 3, n + 4), (n + 3, n, n + 4)))
-    mesh = bpy.data.meshes.new("Exterior coating")
+def _spoon(x, d, metal):
+    """Lay a tablespoon flat in front of the salted mug, clear of the mug and the tray rim."""
+    length, width, y = d["spoon"]
+    tray_x, tray_y, _ = d["tray"]
+    if abs(y) - width / 2 <= d["cup_outer_radius"] or abs(y) + width / 2 >= tray_y / 2 - 0.52:
+        raise ValueError("The spoon must lie clear between the mug and the tray rim")
+    if x + length / 2 >= tray_x / 2 - 0.52:
+        raise ValueError("The spoon is too long for its place on the tray")
+    bowl_length = width * 1.45
+    rings, segments = 6, 40
+    middle = x + length / 2 - bowl_length / 2
+    vertices = [(middle, y, 0.12)]
+    for ring in range(1, rings + 1):
+        share = ring / rings
+        for i in range(segments):
+            angle = 2 * pi * i / segments
+            vertices.append(
+                (
+                    middle + share * bowl_length / 2 * cos(angle),
+                    y + share * width / 2 * sin(angle),
+                    0.12 + 0.6 * share**2,
+                )
+            )
+    faces = [(0, 1 + i, 1 + (i + 1) % segments) for i in range(segments)]
+    for ring in range(rings - 1):
+        for i in range(segments):
+            a, b = 1 + ring * segments + i, 1 + ring * segments + (i + 1) % segments
+            faces.append((a, a + segments, b + segments, b))
+    mesh = bpy.data.meshes.new("Spoon bowl")
     mesh.from_pydata(vertices, [], faces)
     mesh.update()
-    dots = bpy.data.objects.new("Illustrative frost" if salt else "Illustrative dew", mesh)
-    bpy.context.collection.objects.link(dots)
-    mesh.materials.append(finish)
+    for face in mesh.polygons:
+        face.use_smooth = True
+    mesh.materials.append(metal)
+    bowl = bpy.data.objects.new("Spoon bowl", mesh)
+    bpy.context.collection.objects.link(bowl)
+    shell = bowl.modifiers.new("Steel sheet", "SOLIDIFY")
+    shell.thickness = 0.12
+    start = x - length / 2
+    end = middle - bowl_length / 2 + 0.1
+    curve = bpy.data.curves.new("Spoon handle", "CURVE")
+    curve.dimensions = "3D"
+    curve.bevel_depth = 0.2
+    curve.bevel_resolution = 4
+    curve.use_fill_caps = True
+    line = curve.splines.new("POLY")
+    line.points.add(2)
+    for point, (px, pz, size) in zip(
+        line.points, ((start, 0.36, 1.7), (start + 3, 0.34, 1.2), (end, 0.66, 0.9)), strict=True
+    ):
+        point.co = (px, y, pz, 1)
+        point.radius = size
+    curve.materials.append(metal)
+    bpy.context.collection.objects.link(bpy.data.objects.new("Spoon handle", curve))
 
 
 def assemble() -> None:
-    """Check matching cup and ice dimensions and put the two examples side by side."""
+    """Check matching cup and ice dimensions and put the two mugs and the marker spoon on the tray."""
     d = dimensions()
     tray_x, tray_y, lip = d["tray"]
-    metal = material("Brushed stainless steel", (0.45, 0.48, 0.51), (2, 2, 49), 0.011, 0.28)
-    metal.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.91
+    metal = material("Brushed stainless steel", (0.72, 0.75, 0.78), (2, 2, 49), 0.011, 0.28)
+    metal.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.55
     frozen = (
         material("Blue ice shadows", (0.33, 0.57, 0.69), (10, 10, 10), 0.012, 0.3),
         material("White ice facets", (0.78, 0.9, 0.95), (9, 9, 9), 0.015, 0.4),
     )
-    crystals = material("White frost sparkles", (0.91, 0.97, 1), (20, 20, 20), 0.01, 0.23)
-    dew = material("Water bead shadows", (0.11, 0.25, 0.31), (7, 7, 7), 0, 0.17)
-    tray_mat = material("Terracotta tray", (0.49, 0.15, 0.069), (1, 1, 1), 0.01)
-    table = material("Muted blue worktop", (0.26, 0.33, 0.4), (1, 1, 1), 0.026)
+    tray_mat = material("Terracotta tray", (0.62, 0.27, 0.13), (1, 1, 1), 0.01)
+    table = material("Pale blue worktop", (0.55, 0.64, 0.7), (1, 1, 1), 0.026)
     tray = box("Tray floor", (0, 0, -0.24), (tray_x, tray_y, 0.48), tray_mat, 0.18)
     for side in (-1, 1):
         box("Tray side", (0, side * (tray_y / 2 - 0.26), lip / 2), (tray_x, 0.52, lip), tray_mat, 0.19)
@@ -156,7 +189,6 @@ def assemble() -> None:
         x = side * gap
         mug, handle = _mug(x, side, d, metal)
         ice = _ice(x, d, frozen, rng)
-        _surface(x, d, side > 0, crystals if side > 0 else dew, rng)
         bpy.context.view_layer.update()
         foot = min(v.co.z for v in mug.data.vertices)
         top = max(v.co.z for v in mug.data.vertices)
@@ -173,5 +205,6 @@ def assemble() -> None:
         if not (radius - d["cup_wall"] < inward < radius and outward < tray_x / 2 - 0.52):
             raise ValueError("Each handle must meet the side of its mug and stay above the tray")
         print(f"Mug {side:+}: {top - foot:.2f} cm high, {fill:.2f} cm ice depth, handle inset {radius - inward:.3f} cm")
+    _spoon(gap, d, metal)
     light((-21, -25, 40), (0, 0, 3), 2800, 22)
     light((17, 12, 31), (0, 0, 4), 1800, 21)

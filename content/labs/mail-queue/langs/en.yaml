@@ -1,29 +1,29 @@
 title: Post office queue
-question: 🔮 Predict – Will the same letter go out first from the line and from the pile?
+question: 🔮 Predict – Letter A came first. When will it leave the line, and when the pile?
 materials:
-  - item: 📄 1 strip of paper for a mat
-    detail: about 30 × 12 cm
-  - item: 📦 Card for 4 letters
-    detail: each 4.5 × 6 cm
+  - item: 📄 1 sheet of A4 paper
+    detail: for 8 letters
+  - item: 🌈 4 coloured pencils
+    detail: one for each letter
 tools:
   - item: ✂️ Scissors
   - item: ✏️ Pencil
-  - item: 📏 Ruler
 steps:
-  - "🧑 Mark 4 letters, 4.5 × 6 cm. An adult cuts them. Label A–D. Show where they go."
-  - Place the letters in the given order from left to right. Always deliver the one on the far left. Put it below the mat in a new row.
-  - Pile the same letters on top of each other in the same order. Deliver from the top and put each letter below the mat in a second row.
-  - ✅ Record both orders from the delivered rows. Start the next trial with an empty line and pile.
-rows: [Arrival, From line, From pile]
-variants: [ABCD, BDAC, DCBA]
-reason: Take the oldest letter from the line. The newest letter sits on top of the pile. Cars waiting at a toll booth form a line like this.
-help: Cut the letters. Point to where the child can take the next letter.
+  - "Fold the paper in half three times, always short side to short side. Unfold it and cut along the folds. Write A, B, C and D twice. Add coloured stamps."
+  - "Lay the line ABCD from left to right. Put the pile below it: A at the bottom, then B, C and D on top."
+  - In the table, write three guesses for the order of letters. Always take the far left letter from the line. Lay letters above it from left to right.
+  - ✅ Always take the top letter from the pile. Lay letters to its right. Write the results. Then build and deliver the pile BDAC, B at the bottom.
+rows: [Post, My guess, Result]
+variants: [Line ABCD, Pile ABCD, Pile BDAC]
+reason: Nothing lies in front of A in the line, so it leaves first. In the pile later letters cover it, so it must wait until you remove them. Was your guess right? At a toll booth the front car goes first too.
+help: Clear a 60 × 30 cm space on the table. Put the scissors away after cutting.
 challenges:
-  - "Ask a viewer to guess what comes first. Show them."
-  - "How many places did A shift?"
-  - "Move the last arrival to the front. Guess its shift in both delivery orders. Test."
+  child: Find A's place in the table. How many places apart is it in line and pile ABCD? And in the two piles?
+  teen: Start with A and B. Deliver one from line and pile. Then add C and D at the right and on top. Guess both orders and test.
+easier: Deliver the pile to your family from the top. Who gets post last?
+next: Can a box release one block while others wait?
 how: 🛠️ Open your post office
-why: 💡 See which letter waits longest
+why: 💡 See what is in the way
 test: 🧪 Record the delivery order
 improve: 🚀 Change the arrivals
 gap: Letters

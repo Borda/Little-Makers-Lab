@@ -1,40 +1,60 @@
 title: A one-sheet bridge
-question: 🔮 Predict – How many blocks can paper hold with folded edges?
+question: 🔮 Predict – How many blocks can a flat sheet hold? And one with folded edges?
 materials:
   - item: 📄 3 sheets of A4 paper
-  - item: 🟨 Tape
-    detail: if the paper slips
+    detail: 3 more to improve
+  - item: 🟨 Masking tape
+    detail: about 15 cm
 tools:
-  - item: 📚 2 books of equal height
-    alternative: sturdy boxes
+  - item: 📚 2 equally tall books
+    detail: about 4 cm
+    alternative: boxes
   - item: 📏 Ruler and ✏️ pencil
-  - item: 🧱 Identical light blocks
-    alternative: foam cubes
+  - item: 🧱 10 identical light blocks
+    detail: about 3 cm
 steps:
-  - 🧑 With an adult, set books 15 cm apart on a table. Lay the flat sheet equally over both books.
-  - 🧑 An adult marks lines 2 cm in from both long edges on sheet two, 4 cm on sheet three. ↪️ Fold both edges up.
-  - Choose a bridge to test. Write your guess. Add blocks in the middle one at a time. ⏳ Wait 3 s after each.
-  - ✅ When the sheet touches the table or a block falls, write the last number held. Remove the blocks. Swap sheets.
-rows: [Bridge shape, My guess, Result]
+  - 🧑 An adult first sticks 15 cm of tape on the table and draws the lines. Slide a book to each end.
+  - ↪️ Fold the long edges of both sheets up along the lines. Run a fingernail along the folds. Keep one sheet flat.
+  - Lay a bridge equally on both books. Write your guess. Add blocks one by one in the middle. ⏳ Wait 3 s.
+  - ✅ Paper on the table, a block falls, or it holds 10? Stop. Write how many it held. Zero counts. Next!
+rows: [Bridge shape, My guess, Blocks held]
 variants: [Flat sheet, 2 cm sides, 4 cm sides]
-reason: A flat sheet bends easily. A folded edge stands tall, so it bends less and props the whole sheet. Metal shelves have folded edges too.
-help: Give young children big blocks. Help measure and record. 🟨 Paper slips? Tape each sheet alike.
+reason: A flat sheet bends easily under a block. A folded edge stands tall, so it bends less and holds the sheet up. Were you right? Find a metal shelf. Are its edges folded?
+help: First draw lines along the long edges, 2 cm in on one sheet, 4 cm on the other. School-age children can do it alone. Give young children big blocks.
 challenges:
-  - Deliver a block. Will your bridge hold it?
-  - How many more blocks did one bridge hold?
-  - Guess their order at 10 cm. Load fresh sheets alike.
+  young: Choose a light toy. Which bridge holds it?
+  child: Pick two bridges. How many blocks apart?
+  teen: Set a 10 cm gap, new sheets. Guess and test the order.
+easier: Start with just two bridges, the flat one and the 4 cm one.
+next: What can paper rolled into a column hold?
 how: 🛠️ Build the bridge
 why: 💡 Understand the folds
 test: 🧪 Test the load
 improve: 🚀 Improve the bridge
 gap: Gap between books
+construction:
+  - [
+      Slide the books to the tape,
+      "The tape on the table is 15 cm long. Slide one book up to each end of it. Do both books touch the tape? Now the gap is right. Leave the tape on the table so that every bridge gets the same gap.",
+    ]
+  - [
+      Fold the edges,
+      "Lay the sheet with the lines facing up. Lift a long edge and fold it exactly along the line. Run a fingernail along the fold. Then raise the edge so it stands like a wall. Fold the opposite edge the same way. The second sheet has lines 4 cm from the edge, so its walls will be taller.",
+    ]
+  - [
+      Add the blocks,
+      "Lay the bridge with its walls up, equally far onto both books. Put the first block in the middle and the next ones close beside it, across the bridge. No more room? Start a second layer. Place the blocks the same way on every bridge. 💡 Did two bridges hold all 10 blocks? Set the books 20 cm apart and try every bridge again.",
+    ]
+checks:
+  - ["The walls lean out", "Fold the edge right down, run a fingernail along the fold again and stand it up."]
+  - ["The sheet slid off a book", "Lay it equally on both books. Still slipping? Tape both ends of every bridge."]
 extension_title: A bridge with a middle support
-extension_question: 🔮 Predict – Will the same bridge bend less under the same load with a middle support?
+extension_question: 🔮 Predict – How many mm higher will the block stay when you prop up the middle of the bridge?
 extension_supplies: About 10 min extra · cardboard scraps, tape, a ruler and light blocks
-extension_skill: Measure bending in mm. 🧑 An adult holds the ruler upright next to the block, with zero at the table.
-extension_step1: A · On a table, use 2 cm folds and a 15 cm gap. Put one light block in the middle.
-extension_step2: After 3 s, look from the side with your eyes level with the top of the block. Read its height in mm. Remove the block.
-extension_step3: B · Tape card to the books’ height. Slide it under the centre. Repeat with the same load.
-extension_test: Wait 3 s in B. If the paper stays bent, repeat both tests with a new sheet and a lighter load.
-extension_reason: The support carries part of the load from the middle of the bridge straight down to the table.
+extension_skill: Measure bending in mm. Stand the ruler upright on the table in front of the bridge, zero at the bottom.
+extension_step1: A · Set the bridge with 2 cm edges over a 15 cm gap. Put one light block in the middle. ⏳ Wait 3 s.
+extension_step2: Look from the side with your eyes level with the top of the block. Read its height in mm on the ruler and write it down. Remove the block.
+extension_step3: B · Stack scraps of cardboard to the height of the books and tape them together. Slide the stack under the middle of the bridge. Measure again with the same block.
+extension_test: Wait 3 s in B too. Did the paper stay bent? Repeat both tests with a new sheet and a lighter block.
+extension_reason: The support carries part of the weight from the middle of the bridge straight down to the table, so the paper bends less. How much higher did your block stay?
 extension_prompt: Record both heights in mm. Draw how the load travels from the blocks to the table.

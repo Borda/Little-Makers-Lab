@@ -1,6 +1,6 @@
 """Construct the paper stair-light model and verify its two switch choices.
 
-Purpose: Give the publication an editable tabletop model with two loose switch strips and a printed circuit.
+Purpose: Give the publication an editable tabletop model with two loose switch strips and a circuit printed over a staircase.
 Scope: Dimensions are in centimetres. The card parts model an ideal two-way circuit. They do not model real wiring or
     lamp behaviour. Each strip can bridge its shared contact and exactly one of two alternate contact marks.
 Usage: Run make model stair-light or make render stair-light from the repository root.
@@ -22,7 +22,7 @@ def _label(text: str, x: float, y: float, z: float, ink: bpy.types.Material) -> 
     """Place a polarity or path label on the printed board."""
     curve = bpy.data.curves.new(f"Printed {text}", "FONT")
     curve.body = text
-    curve.size = 0.7
+    curve.size = 1.2
     curve.align_x = "CENTER"
     curve.materials.append(ink)
     label = bpy.data.objects.new(f"Printed {text}", curve)
@@ -57,10 +57,10 @@ def _check_switches(
 
 
 def assemble() -> None:
-    """Draw the printed contacts and paths and set both movable strips below the board."""
+    """Draw the printed contacts and paths and set both movable strips beside the board."""
     d = dimensions()
     width, height, thick = d["board_width"], d["board_height"], d["paper_thickness"]
-    pivot_y = height / 2 - 5
+    pivot_y = height / 2 - 4
     pivot_x = width / 2 - d["common_inset"]
     branch_x = pivot_x - d["branch_run"]
     rise = d["branch_rise"]
@@ -80,12 +80,17 @@ def assemble() -> None:
     table = material("Blue tabletop", (0.21, 0.45, 0.49), (13, 14, 16), 0.01)
     box("Table", (0, 0, -1), (120, 120, 2), table, 0.05)
     box("Circuit board", (0, 0, thick / 2), (width, height, thick), paper, 0)
+    stairs = material("Pale staircase", (0.88, 0.74, 0.47), (14, 17, 18), 0.006)
+    foot, tread = pivot_y - rise - 0.6, 1.6
+    for i in range(5):
+        tall = 1.2 * (i + 1)
+        box("Printed stair", (-4 + tread * (i + 0.5), foot + tall / 2, thick + 0.002), (tread, tall, 0.003), stairs, 0)
     z = thick + 0.006
     for (left, right), colour in zip(zip(*contacts, strict=True), (blue, rust), strict=True):
         plan_stroke("Traveller path", left, right, z, colour, 0.16)
         for x, y in (left, right):
             box("Alternate contact", (x, y, z), (0.31, 0.31, 0.012), colour, 0.004)
-    _label("A", 0, pivot_y + rise + 0.25, z, blue)
+    _label("A", 0, pivot_y + rise - 1.15, z, blue)
     _label("B", 0, pivot_y - rise + 0.25, z, rust)
     y = -height / 2 + 2
     _label("−", -5.45, y + 0.45, z, ink)
@@ -102,8 +107,8 @@ def assemble() -> None:
         plan_stroke("Lamp symbol", start, end, z, ink)
     for sign in (-1, 1):
         plan_stroke("Lamp cross", (1.55, y - sign * 0.45), (2.45, y + sign * 0.45), z, ink)
-    y = -height / 2 - 1.5
-    for x in (-5, 5):
+    x = width / 2 + 0.8 + length / 2
+    for y in (height / 2 - 3.5, height / 2 - 7):
         box("Parked paper switch", (x, y, thick / 2), (length, strip_width, thick), yellow, 0)
         a, b = x - length / 2 + inset, x + length / 2 - inset
         plan_stroke("Switch line", (a, y), (b, y), z, ink)

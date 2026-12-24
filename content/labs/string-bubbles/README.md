@@ -1,14 +1,16 @@
 # 🫧 Bubbles on a string
 
-Try three walking paces for the same four-second interval. Re-dip the same frame and start with the same opening, solution and travel direction. The adult estimates the maximum attached bubble length in widths of the child's palm, using the same reference for each attempt. Record zero if the film fails to become a bubble. Light outdoor air currents can change the result, so repeat inconsistent trials and postpone gusty sessions.
+Step back 0, 2 or 4 equal steps during the same slow count to four. Dip the same loop again before each try and keep the opening, the solution and the direction. The straw at the root of the bubble is the ruler, so the child records the greatest length in straw lengths, half lengths included. Record zero if the film stays flat. A helper sees the length best from the side, but the child can also judge it alone. Light outdoor air currents can change the result, so repeat inconsistent trials and postpone gusty sessions.
+
+The child does everything except mixing and pouring the solution. Stepping back keeps the bubble in front of the child's eyes and leaves the wet, slippery patch around the tray ahead of the feet. Check the grass behind first.
 
 ## 📐 Design and checks
 
-The [Exploratorium bubble tray activity](https://instructional-resources.physics.uiowa.edu/sites/instructional-resources.physics.uiowa.edu/files/field/demos/documents/Bubble-Tray_Creating-Giant-Bubbles.pdf) shows how to swing a hoop carrying a soap film through the air to make a large bubble. This activity uses the museum’s alternative loop of string threaded through two drinking straws and compares walking speeds. [Poison Control's bubble solution guidance](https://www.poison.org/articles/bubble-solution) informs the hand dish soap substitution and adult precautions. Test on a clear, level patch of grass where bubbles are allowed. Wipe spills before walking nearby, and bring all supplies and leftover solution home.
+The [Exploratorium bubble tray activity](https://instructional-resources.physics.uiowa.edu/sites/instructional-resources.physics.uiowa.edu/files/field/demos/documents/Bubble-Tray_Creating-Giant-Bubbles.pdf) shows how to swing a hoop carrying a soap film through the air to make a large bubble. This activity uses the museum’s alternative loop of string threaded through two drinking straws and compares backward paces. [Poison Control's bubble solution guidance](https://www.poison.org/articles/bubble-solution) informs the hand dish soap substitution and adult precautions. Test on a clear, level patch of grass where bubbles are allowed. Wipe spills before walking nearby, and bring all supplies and leftover solution home.
 
-Use a wide household tray, cotton string and two straight drinking straws. The estimated amount of consumed or incorporated household materials costs CZK 5–30. Tray, ruler and scissors are reusable. Matching solution and framing matters more than exact absolute length estimates.
+Use a wide household tray, cotton string and two straight drinking straws. The estimated amount of consumed or incorporated household materials costs CZK 5–30. Tray, ruler and scissors are reusable. Half a litre of solution stands about 1 cm deep in the tray. Matching solution and framing matters more than exact absolute length estimates.
 
-The assembled loop spans 20 × 16 cm with a measured 72 cm cord path inside a 25 × 20 cm tray opening. The remaining 2 cm of the cut string is allowed for the knot. The scene does not verify how long the film lasts or which walking pace works best.
+The open loop spans 20 × 16 cm with a measured 72 cm cord path. It lies in a 25 × 20 cm tray opening with 2.1 cm clear at each end and 1.9 cm at each side. The remaining 2 cm of the cut string is allowed for the knot. The round bubbles in the opening picture are decoration. The scene does not verify how long the film lasts or which backward pace works best.
 
 ## 🔬 Checked science
 
@@ -19,6 +21,7 @@ The assembled loop spans 20 × 16 cm with a measured 72 cm cord path inside a 25
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Chickpea foam*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Bubbles on a string* and revise the construction steps.
 - **v1.1** — Refresh the sources and supporting notes for *Bubbles on a string*.
 - **v1.1** — Make the adult help and pace steps clearer, and rewrite the bubble reason.

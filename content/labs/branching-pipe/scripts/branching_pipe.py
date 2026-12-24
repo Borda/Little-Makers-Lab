@@ -133,12 +133,12 @@ def assemble() -> None:
     slate = material("Slate molded plastic", (0.117, 0.31, 0.35), (5, 5, 5), 0, 0.23)
     kraft = material("Corrugated kraft", (0.54, 0.30, 0.13), (11, 18, 8), 0.022)
     gold = material("Yellow masking tape", (0.94, 0.62, 0.11), (12, 12, 15), 0.004)
-    straw = material("Blue bendable straw", (0.067, 0.51, 0.72), (1, 1, 1), 0, 0.29)
+    straw = material("Coral bendable straw", (0.85, 0.20, 0.13), (1, 1, 1), 0, 0.29)
     clear = material("Translucent PET", (0.64, 0.86, 0.93), (1, 1, 1), 0, 0.18)
     clear_wall(clear)
     water = material("Bright blue water", (0.04, 0.39, 0.63), (1, 1, 1), 0, 0.24)
     liquid(water, (0.73, 0.90, 0.98), ripple=0.02)
-    clay = material("Warm orange modelling clay", (0.78, 0.37, 0.095), (4, 4, 4), 0.007)
+    clay = material("Purple modelling clay", (0.27, 0.15, 0.58), (4, 4, 4), 0.007)
     label = material("Deep teal ink", (0.025, 0.079, 0.089), (1, 1, 1), 0)
     spill_tray = molded_basin(tray_w, tray_d, 0.44, 0.22, 0.8, 1.8, slate)
     spill_tray.location.z = -0.44
@@ -146,9 +146,12 @@ def assemble() -> None:
     box("Cardboard stand", (0, stand_front + stand_d / 2, stand_h / 2), d["stand"], kraft, 0.13)
     box("Folded box lid", (0, stand_front + stand_d / 2, stand_h - 0.2), (stand_w, stand_d, 0.38), kraft, 0.07)
     tape_z = top + 5.2
-    if tape_z + 0.5 >= stand_h:
+    if tape_z + 0.7 >= stand_h:
         raise ValueError("The tape must anchor to the side of the box")
     neck = [(plug_radius, top - plug_depth), *inner_profile]
+    cut = neck[-1][1] - neck[0][1]
+    if not isclose(cut, d["cut_length"], abs_tol=0.001):
+        raise ValueError(f"The bottle top is {cut:.2f} cm long instead of {d['cut_length']} cm")
     bottle = [(r + wall, z) for r, z in neck] + list(reversed(neck))
     _profile("Open cut bottle", 0, y, [*bottle, bottle[0]], clear, close=False)
     rim = top + d["bottle_inner"][-1][1]
@@ -156,11 +159,12 @@ def assemble() -> None:
     wrap = [(tape_r, rim - 0.35), (tape_r + 0.04, rim - 0.35), (tape_r + 0.04, rim + 0.045)]
     wrap.extend([(widest - 0.03, rim + 0.045), (widest - 0.03, rim - 0.17), (widest, rim - 0.17)])
     _profile("Tape over cut edge", 0, y, [*wrap, wrap[0]], gold, close=False)
-    # The fixing strip wraps from the flat box face around the near side of the bottle.
-    tape_points = [(-5, stand_front)]
+    # The fixing strip runs round the near side of the bottle, along the box face and onto both box sides.
+    side_x, face_y = stand_w / 2 + 0.02, stand_front - 0.02
+    tape_points = [(-side_x, face_y + 3), (-side_x, face_y), (-5, face_y)]
     tape_points.extend((tape_r * cos(i * tau / 48), y + tape_r * sin(i * tau / 48)) for i in range(24, 49))
-    tape_points.append((5, stand_front))
-    vertices = [(x, sy, tape_z + dz) for x, sy in tape_points for dz in (-0.38, 0.38)]
+    tape_points.extend(((5, face_y), (side_x, face_y), (side_x, face_y + 3)))
+    vertices = [(x, sy, tape_z + dz) for x, sy in tape_points for dz in (-0.7, 0.7)]
     faces = [(i, i + 1, i + 3, i + 2) for i in range(0, len(vertices) - 2, 2)]
     tape_mesh = bpy.data.meshes.new("Bottle fixing strip")
     tape_mesh.from_pydata(vertices, [], faces)
@@ -225,6 +229,13 @@ def assemble() -> None:
         mesh_inlet = max(v.co.z for v in tube.data.vertices)
         if not isclose(length, d["straw_length"], abs_tol=0.01) or not isclose(mesh_inlet, top, abs_tol=0.001):
             raise ValueError("Each 15 cm straw must start flush with the plug surface")
+        # A pen ring shows where the fingers press, so both straws narrow at the same place.
+        straight = (outlet - bend_end).normalized()
+        if excess <= d["pinch_mark"]:
+            raise ValueError("The pinch mark must sit on the straight part of the straw")
+        ring_end = outlet - straight * (d["pinch_mark"] - 0.15)
+        ring = [ring_end - straight * 0.3 * i / 5 for i in range(6)]
+        _tube(ring, straw_r + 0.002, straw_r + 0.012, label)
         cup_x = side * outlet_x
         profile = [
             (cup_base - 0.08, 0),
@@ -266,6 +277,7 @@ def assemble() -> None:
         hit, _, _, _ = plug.ray_cast(origin, Vector((0, 0, -1)))
         if hit != expected_hit:
             raise ValueError("The plug must retain two open bores separated by clay")
+    print(f"Bottle top {cut:.2f} cm from the neck opening, pinch mark {d['pinch_mark']} cm from each outlet.")
     print(
         f"Straw centres {spacing:.2f} cm apart; cup rim clearance {outlet_z - cup_h:.2f} cm. "
         f"Reservoir capacity {capacity:.0f} ml, each cup {cup_capacity:.0f} ml, dose {dose} ml."

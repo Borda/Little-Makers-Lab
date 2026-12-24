@@ -1,38 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="550" height="280" viewBox="0 0 550 280">
-  <rect data-map="hide" x="1" y="1" width="548" height="278" rx="18" fill="#E0F2F7"/>
-  <g stroke="#153449" stroke-width="2.8" stroke-linejoin="round">
-    <!-- The cards stand on their long edges, with both sets of wings pointing away from the torch. -->
-    <path d="M368 19L402 14V215L368 220Z" fill="#A4C0CF"/>
-    <path d="M368 19L472 47V248L368 220Z" fill="#FFFAEF"/>
-    <path d="M472 47L506 42V243L472 248Z" fill="#B5CCD6"/>
-    <path d="M368 20V220M472 47V247" stroke="#1C62A4" stroke-dasharray="6 5"/>
-    <ellipse cx="420" cy="138" rx="8" ry="15" fill="#FFF1B6" stroke="#F0A02D"/>
-    <ellipse cx="420" cy="138" rx="4" ry="8" fill="#FAC151" stroke="none"/>
-    <path d="M232 30L266 25V226L232 231Z" fill="#485162"/>
-    <path d="M232 30L336 58V259L232 231Z" fill="#222F42"/>
-    <path d="M336 58L370 53V254L336 259Z" fill="#455067"/>
-    <path d="M233 31V230M335 58V258" stroke="#9BB5C6" stroke-dasharray="6 5"/>
-    <ellipse cx="284" cy="149" rx="30" ry="61" fill="#6F6046" stroke="none"/>
-    <path d="M152 50L174 48V240L152 242Z" fill="#FAC151"/>
-    <path d="M173 58H166M173 67H166M173 77H166M173 86H166M173 96H158M173 106H166M173 115H166M173 125H166M173 134H166M173 144H158M173 154H166M173 163H166M173 173H166M173 182H166M173 192H158M173 202H166M173 211H166M173 221H166M173 230H166"/>
-    <path d="M148 145L284 88A30 61 0 0 1 284 210L148 175Z" stroke="none" fill="#FFD686" opacity=".54"/>
-    <path d="M148 160L284 149" stroke="#FFF1B6" stroke-width="4"/>
-    <ellipse cx="284" cy="149" rx="3" ry="5" stroke="#FAC151" fill="#FFFFFF"/>
-    <path d="M40 156L119 149V176L40 183Q28 172 40 156Z" fill="#239BC4"/>
-    <path d="M45 155Q35 168 45 183M52 155Q42 168 52 182M59 154Q49 168 59 181M66 154Q56 167 66 181M73 153Q63 167 73 180M80 153Q70 166 80 180M87 152Q77 166 87 179" fill="none" stroke-width="4"/>
-    <path d="M119 146L143 144Q133 159 143 176L119 178Q108 162 119 146Z" fill="#FAC151"/>
-    <path d="M143 144Q133 159 143 176L150 176Q140 160 150 144Z" fill="#153449"/>
-    <rect x="94" y="159" width="14" height="9" rx="4" fill="#FAC151"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 256" stroke-linecap="round" stroke-linejoin="round">
+  <title>A torch lies on books in front of a black card with a tiny hole; a blank white card stands behind</title>
+  <rect data-map="hide" x="1" y="1" width="548" height="254" rx="18" fill="#E0F2F7"/>
+  <path data-map="hide" d="M1 150H549V237Q549 255 531 255H19Q1 255 1 237Z" fill="#C9E3DC"/>
+  <path d="M70.6 233.0L173.8 233.0L173.8 217.5L70.6 217.5Z" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2.6"/>
+  <path d="M70.6 220.5L173.8 220.5L173.8 217.5L70.6 217.5Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.56"/>
+  <path d="M70.6 233.0L173.8 233.0L173.8 230.0L70.6 230.0Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.56"/>
+  <path d="M70.6 217.5L173.8 217.5L173.8 202.0L70.6 202.0Z" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2.6"/>
+  <path d="M70.6 205.0L173.8 205.0L173.8 202.0L70.6 202.0Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.56"/>
+  <path d="M70.6 217.5L173.8 217.5L173.8 214.5L70.6 214.5Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.56"/>
+  <path d="M70.6 202.0L173.8 202.0L173.8 180.5L70.6 180.5Z" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2.6"/>
+  <path d="M70.6 183.5L173.8 183.5L173.8 180.5L70.6 180.5Z" fill="#3DB574" stroke="#1F6B45" stroke-width="1.56"/>
+  <path d="M70.6 202.0L173.8 202.0L173.8 199.0L70.6 199.0Z" fill="#3DB574" stroke="#1F6B45" stroke-width="1.56"/>
+  <path d="M70.6 180.5L173.8 180.5L173.8 159.0L70.6 159.0Z" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2.6"/>
+  <path d="M70.6 162.0L173.8 162.0L173.8 159.0L70.6 159.0Z" fill="#B69CF0" stroke="#5A3A94" stroke-width="1.56"/>
+  <path d="M70.6 180.5L173.8 180.5L173.8 177.5L70.6 177.5Z" fill="#B69CF0" stroke="#5A3A94" stroke-width="1.56"/>
+  <path d="M70.6 159.0L173.8 159.0L123.4 131.1L20.2 131.1Z" fill="#B69CF0" stroke="#5A3A94" stroke-width="2.6"/>
+  <path d="M187.3 110.6L312.0 75.4L312.0 190.6L187.3 155.4Z" fill="#FFEFB8"/>
+  <path d="M399.0 195.7L433.4 195.7L433.4 15.1L399.0 15.1Z" fill="#D3E0E7" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M399.0 195.7L483.0 242.3L483.0 61.7L399.0 15.1Z" fill="#FFFDF6" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M483.0 242.3L517.4 242.3L517.4 61.7L483.0 61.7Z" fill="#D3E0E7" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M270.0 195.7L304.4 195.7L304.4 15.1L270.0 15.1Z" fill="#334354" stroke="#153449" stroke-width="2.6"/>
+  <path d="M270.0 195.7L354.0 242.3L354.0 61.7L270.0 15.1Z" fill="#46566A" stroke="#153449" stroke-width="2.6"/>
+  <path d="M354.0 242.3L388.4 242.3L388.4 61.7L354.0 61.7Z" fill="#334354" stroke="#153449" stroke-width="2.6"/>
+  <path d="M337.9 147.4L337.6 138.2L336.7 128.9L335.1 119.7L333.0 110.8L330.3 102.4L327.2 94.9L323.8 88.2L320.0 82.7L316.1 78.3L312.0 75.4L307.9 73.8L304.0 73.7L300.2 75.1L296.8 77.9L293.7 82.1L291.0 87.5L288.9 94.0L287.3 101.5L286.4 109.8L286.1 118.6L286.4 127.8L287.3 137.1L288.9 146.3L291.0 155.2L293.7 163.6L296.8 171.1L300.2 177.8L304.0 183.3L307.9 187.7L312.0 190.6L316.1 192.2L320.0 192.3L323.8 190.9L327.2 188.1L330.3 183.9L333.0 178.5L335.1 172.0L336.7 164.5L337.6 156.2Z" fill="#8E8A70"/>
+  <circle cx="312" cy="133" r="2.58" fill="#FFF4C9" stroke="#FFFFFF" stroke-width="0.86"/>
+  <g data-symbol="supplies/torch" transform="translate(156.856 133) rotate(45) scale(1.376 1.376)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-45 32 32)">
+<path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M3.2 36H31.1V40.1H7Q3.5 40.1 3.2 36Z" fill="#DE9F2F"/>
+<path d="M30 23Q38 21 42 13H51V51H42Q38 43 30 41Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M30.9 37Q40 38.5 44.5 45.5H51V50.1H42.5Q38.5 42.3 30.9 40.2Z" fill="#2E968B"/>
+<ellipse cx="51" cy="32" rx="7.5" ry="19" fill="#B5EBE3" stroke="#0B5A55"/>
+<ellipse cx="51.5" cy="32" rx="5" ry="15" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.2"/>
+<rect x="13" y="27" width="11" height="5.5" rx="2.7" fill="#E84A3F" stroke="#9C2F22"/>
+<path d="M38 23Q41.5 21 43.5 17.5" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/torch -->
   </g>
-  <g stroke="#1C62A4" stroke-linecap="round" fill="none">
-    <path d="M148 189V255M284 214V255M420 168V255" stroke-width="2" stroke-dasharray="5 5"/>
-    <path d="M150 250H282M158 244L150 250L158 256M274 244L282 250L274 256M286 250H418M294 244L286 250L294 256M410 244L418 250L410 256" stroke-width="3"/>
-  </g>
-  <g fill="#1C62A4">
-    <rect x="176" y="235" width="80" height="32" rx="8" fill="#FFFFFF"/>
-    <rect x="312" y="235" width="80" height="32" rx="8" fill="#FFFFFF"/>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27" x="179" y="259">15 cm</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27" x="315" y="259">15 cm</text>
-  </g>
-  <path d="M122 91V50M115 57L122 49L129 57M122 199V235M115 228L122 236L129 228" stroke="#066E69" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M355.7 242.4L183.7 242.4L193.8 248.0L365.8 248.0Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M357.2 248.0L354.5 246.5M348.6 248.0L345.9 246.5M340.0 248.0L337.3 246.5M331.4 248.0L328.7 246.5M322.8 248.0L318.1 245.4M314.2 248.0L311.5 246.5M305.6 248.0L302.9 246.5M297.0 248.0L294.3 246.5M288.4 248.0L285.7 246.5M279.8 248.0L275.1 245.4M271.2 248.0L268.5 246.5M262.6 248.0L259.9 246.5M254.0 248.0L251.3 246.5M245.4 248.0L242.7 246.5M236.8 248.0L232.1 245.4M228.2 248.0L225.5 246.5M219.6 248.0L216.9 246.5M211.0 248.0L208.3 246.5M202.4 248.0L199.7 246.5" fill="none" stroke="#1F4E86" stroke-width="1.43"/>
 </svg>

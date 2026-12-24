@@ -1,8 +1,8 @@
-"""Build the three equally spaced rustling positions around a seated listener.
+"""Build the three rustling positions at one distance around a seated listener.
 
 Purpose: Give the paper-rustling guide a measured setup view of the chair, floor marks and source.
 Scope: Read centimetres from out/geometry.json. Wooden figures identify the listener and helper, with the
-    paper model at the listener's ear height over the right tape mark. The scene checks placement only.
+    paper model at the listener's ear height over the left tape mark. The scene checks placement only.
 Usage: Run make model sound-direction for a geometry check or make render sound-direction for local artwork.
 Outputs: Add the chair, markers, paper and wooden position figures. Report the checked distance and height.
 Failure: Raise ValueError if any source position is at an unequal distance or fails to clear the chair.
@@ -84,7 +84,7 @@ def assemble() -> None:
         _oval("Listener calf", (side * 7, 23, seat / 2 + 3), (8, 10, seat - 10), blue)
         _oval("Listener shoe", (side * 7, 27, 5), (10, 21, 10), walnut)
 
-    # Build the helper facing the chair, then turn the setup onto the right-hand mark.
+    # Build the helper facing the chair, then turn the setup onto the left-hand mark.
     helper = [
         _oval("Helper head", (0, reach + 26, 132), (19, 19, 21), beech),
         _oval("Helper torso", (0, reach + 26, 101), (37, 24, 49), red),
@@ -98,36 +98,36 @@ def assemble() -> None:
         helper.append(forearm)
     sheet = _paper(d, white)
     bpy.context.view_layer.update()
-    turn = Matrix.Rotation(-pi / 2, 4, "Z")
+    turn = Matrix.Rotation(pi / 2, 4, "Z")
     for item in [*helper, sheet]:
         item.matrix_world = turn @ item.matrix_world
 
     marks = [
         box("Left position", (-reach, 0, 0.03), (tape_d, tape_w, 0.06), gold, 0.015),
         box("Front position", (0, reach, 0.03), (tape_w, tape_d, 0.06), gold, 0.015),
-        box("Right position", (reach, 0, 0.03), (tape_d, tape_w, 0.06), gold, 0.015),
+        box("Back position", (0, -reach, 0.03), (tape_w, tape_d, 0.06), gold, 0.015),
     ]
     graph = bpy.context.evaluated_depsgraph_get()
     head_x, head_y, head_z = (sum(axis) / 2 for axis in _bounds(listener, graph))
-    (west, east), (_, front), _ = _bounds(chair, graph)
+    (west, east), (back, front), _ = _bounds(chair, graph)
     for mark in marks:
         (x0, x1), (y0, y1), (floor, _) = _bounds(mark, graph)
         radius = hypot((x0 + x1) / 2 - head_x, (y0 + y1) / 2 - head_y)
         if not isclose(radius, reach, abs_tol=1e-4) or not isclose(floor, 0, abs_tol=1e-5):
             raise ValueError(f"{mark.name} must be flat and {reach:g} cm from the listener")
-        if not (x1 < west or x0 > east or y0 > front):
+        if not (x1 < west or x0 > east or y0 > front or y1 < back):
             raise ValueError(f"{mark.name} overlaps the chair")
         print(f"{mark.name}: {radius:g} cm from listener, source height {head_z:g} cm")
     px, py, pz = (sum(axis) / 2 for axis in _bounds(sheet, graph))
     if not (
-        isclose(px, marks[2].location.x, abs_tol=1e-4)
-        and isclose(py, marks[2].location.y, abs_tol=1e-4)
+        isclose(px, marks[0].location.x, abs_tol=1e-4)
+        and isclose(py, marks[0].location.y, abs_tol=1e-4)
         and isclose(pz, head_z, abs_tol=0.03)
     ):
-        raise ValueError("The paper must be over the right mark and level with the listener's ears")
-    print(f"Paper source checked: height {pz:.2f} cm above the right mark")
+        raise ValueError("The paper must be over the left mark and level with the listener's ears")
+    print(f"Paper source checked: height {pz:.2f} cm above the left mark")
 
     floor = material("Quiet blue-green room floor", (0.26, 0.45, 0.46), (4, 6, 9), 0.06)
     box("Floor", (0, 0, -1), (620, 620, 2), floor, 0.8)
-    light((-150, -120, 330), (0, 40, 35), 1150000, 190)
-    light((150, 155, 220), (0, 40, 35), 550000, 135)
+    light((120, 170, 330), (0, 40, 35), 1150000, 190)
+    light((-190, 120, 220), (0, 40, 35), 550000, 135)

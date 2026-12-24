@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: coupled-pendulums
 views:
-  preview: { position: [-11, -151, 100], target: [0, 0, 40], scale: 172, size: [1440, 850] }
-  lab: { position: [-8, -156, 100], target: [0, 0, 40], scale: 172, size: [1440, 760] }
+  preview: { position: [-11, -151, 100], target: [0, 0, 41], scale: 150, size: [1440, 850] }
+  lab: { position: [-8, -156, 100], target: [0, 0, 41], scale: 156, size: [1440, 700] }
 minutes: 25
 age: 7–12
+next: uphill-track
 difficulty: medium
 verification: geometry
 layout: card

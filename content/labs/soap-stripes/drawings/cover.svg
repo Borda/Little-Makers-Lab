@@ -1,22 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
-  <rect x="1" y="1" width="758" height="398" rx="26" fill="#dbeaf2" data-map="hide"/>
-  <path d="M100 302 585 276 711 334 184 376Z" fill="#ce9570" stroke="#795845" stroke-width="4"/>
-  <path d="M100 295 586 269 711 327 184 366Z" fill="#f3d9b8" stroke="#795845" stroke-width="4"/>
-  <path d="M132 113 599 59 599 277 132 301Z" fill="#242936" stroke="#151821" stroke-width="5"/>
-  <path d="M132 300 599 276 638 293 165 321Z" fill="#414b56" stroke="#151821" stroke-width="4"/>
-  <ellipse cx="324" cy="320" rx="111" ry="29" fill="#694d40"/>
-  <path d="M218 300 C226 348 421 346 428 299Z" fill="#5a9e90" stroke="#2b5b59" stroke-width="5"/>
-  <ellipse cx="323" cy="298" rx="106" ry="28" fill="#afd2bf" stroke="#2b5b59" stroke-width="5"/>
-  <ellipse cx="323" cy="299" rx="89" ry="17" fill="#89b7a9"/>
-  <path d="M322 290q20-6 44-1M356 304q17-2 30-7" fill="none" stroke="#d7efe5" stroke-width="3" stroke-linecap="round"/>
-  <path d="m385 183 165-9q15 0 16 11t-14 15l-167 8z" fill="#ed9347" stroke="#89472c" stroke-width="5"/>
-  <circle cx="319" cy="188" r="77" fill="#ed9347" stroke="#89472c" stroke-width="5"/>
-  <circle cx="319" cy="188" r="66" fill="#142039" stroke="#fdd57d" stroke-width="3"/>
-  <path d="M257 167Q295 150 329 156T381 173Q382 177 383 185Q353 164 320 163T255 177Z" fill="#ad9ba6"/>
-  <path d="M254 178Q287 171 314 178T385 185Q386 201 381 210Q344 198 317 191T254 194Z" fill="#67aaae"/>
-  <path d="M255 194Q282 184 320 198T382 205Q379 218 370 229Q338 221 313 213T261 215Z" fill="#e1ae61"/>
-  <path d="M264 215Q285 209 316 222T370 229Q365 236 352 244Q330 242 312 234T278 233Z" fill="#bf627d"/>
-  <path d="M278 235Q300 228 322 242L346 247Q307 263 278 235Z" fill="#8078a6"/>
-  <path d="M273 149Q289 127 309 124" fill="none" stroke="#f1f0ed" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
-  <path d="M410 131Q430 120 448 123" fill="none" stroke="#5b6678" stroke-width="2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" stroke-linecap="round" stroke-linejoin="round">
+  <title>A soap film stands in its loop in a lump of clay, in front of a dark folded card</title>
+  <rect x="2" y="2" width="756" height="356" rx="26" fill="#DCEBF3" data-map="hide"/>
+  <g>
+    <g>
+      <path d="M380.0 235.8L246.0 260.4V31.7L380.0 7.1Z" fill="#33435A" stroke="#153449" stroke-width="2.2"/>
+      <path d="M380.0 235.8L514.0 260.4V31.7L380.0 7.1Z" fill="#283648" stroke="#153449" stroke-width="2.2"/>
+    </g>
+    <g>
+      <path d="M187.5 342.0H572.5V349.7H187.5Z" fill="#DFC08F" stroke="#8F4A26" stroke-width="2.2"/>
+      <path d="M222.2 255.8H537.9L572.5 342.0H187.5Z" fill="#F3DDB5" stroke="#8F4A26" stroke-width="2.2"/>
+    </g>
+    <g transform="translate(444.68 151.696) rotate(0) scale(1 1)">
+      <rect x="-5.544" y="33.42" width="11.088" height="107.8" rx="3.3264" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+      <path d="M2.5 40.4V137.2" fill="none" stroke="#DE9F2F" stroke-width="2.772"/>
+      <circle cx="0" cy="0" r="35.42" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
+      <circle cx="0" cy="0" r="30.8" fill="#42546D" stroke="#8A5A12" stroke-width="2.2"/>
+      <path d="M-23.4 -18.5Q0 -12.5 23.4 -18.5A29.8 29.8 0 0 1 27.6 -11.3Q0 -5.4 -27.6 -11.3A29.8 29.8 0 0 1 -23.4 -18.5Z" fill="#F06FA6"/>
+      <path d="M-27.6 -11.3Q0 -5.4 27.6 -11.3A29.8 29.8 0 0 1 28.9 -7.5Q0 -1.5 -28.9 -7.5A29.8 29.8 0 0 1 -27.6 -11.3Z" fill="#F7CB5E"/>
+      <path d="M-28.9 -7.5Q0 -1.5 28.9 -7.5A29.8 29.8 0 0 1 29.5 -3.9Q0 2.1 -29.5 -3.9A29.8 29.8 0 0 1 -28.9 -7.5Z" fill="#5CC8C0"/>
+      <circle cx="0" cy="0" r="30.8" fill="none" stroke="#8A5A12" stroke-width="2.2"/>
+    </g>
+    <g>
+      <path d="M407.7 302.0Q405.5 262.0 444.7 262.0Q483.9 262.0 481.6 302.0Q444.7 312.3 407.7 302.0Z" fill="#F08A6E" stroke="#9C2F22" stroke-width="2.2"/>
+      <path d="M463.2 269.2Q479.8 282.0 480.6 302.0Q463.2 307.2 448.4 306.8Q471.3 294.0 463.2 269.2Z" fill="#D96F54"/>
+    </g>
+    <g>
+      <path d="M219.8 289.7Q225.0 311.2 245.7 317.7Q284.5 324.2 323.3 317.7Q344.0 311.2 349.2 289.7" fill="#A5E0D3" stroke="#0B5A55" stroke-width="2.2"/>
+      <path d="M346.2 296.1Q341.4 311.2 322.0 315.8Q303.9 319.6 284.5 319.6Q329.8 309.9 346.2 296.1Z" fill="#7CC7B8"/>
+      <ellipse cx="284.52" cy="289.7" rx="64.7" ry="15.5" fill="#A5E0D3" stroke="#0B5A55" stroke-width="2.2"/>
+      <ellipse cx="284.52" cy="291.2" rx="56.9" ry="12.4" fill="#D9F1FA" stroke="#4A6273" stroke-width="1.7"/>
+    </g>
+  </g>
 </svg>

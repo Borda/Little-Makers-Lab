@@ -1,12 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="126" viewBox="0 0 500 126">
-  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M20 74H124Q136 74 136 62T124 50H89M185 74H290Q302 74 302 62T290 50H254Q248 50 248 45T254 39H289M351 74H456Q468 74 468 62T456 50H420Q414 50 414 45T420 39H452Q459 39 459 34T452 28H425" stroke="#153449" stroke-width="6"/>
-    <path d="M20 74H124Q136 74 136 62T124 50H89M185 74H290Q302 74 302 62T290 50H254Q248 50 248 45T254 39H289M351 74H456Q468 74 468 62T456 50H420Q414 50 414 45T420 39H452Q459 39 459 34T452 28H425" stroke="#61B5ED" stroke-width="3"/>
-    <path d="M97 30Q127 16 144 37M131 33L145 39L143 25M259 20Q289 7 309 30M296 26L310 32L307 19M425 12Q455-1 478 25M465 22L480 28L477 14" stroke="#1C62A4" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cross sections of a mouth without a fold, with one and with two folds</title>
+  <rect x="4" y="0" width="152" height="130" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(72 0)">
+    <path d="M0 112V42" fill="none" stroke="#1F4E86" stroke-width="11"/>
+    <path d="M0 112V42V32" fill="none" stroke="#EEF7FA" stroke-width="5.5"/>
   </g>
-  <g fill="#1C62A4">
-    <text x="83" y="116" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">1</text>
-    <text x="250" y="116" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">2</text>
-    <text x="416" y="116" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">3</text>
+  <g transform="translate(72 20) scale(1.1)">
+    <path d="M0 -9C4 -3 6 0 6 4A6 6 0 0 1 -6 4C-6 0 -4 -3 0 -9Z" fill="#61B5ED" stroke="#1F4E86" stroke-width="1.6"/>
   </g>
+  <text data-role="count" x="128" y="116" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">0×</text>
+  <rect x="164" y="0" width="152" height="130" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(224 0)">
+    <path d="M0 112V52Q0 42 9 42T18 52V84" fill="none" stroke="#1F4E86" stroke-width="11"/>
+    <path d="M0 112V52Q0 42 9 42T18 52V84V94" fill="none" stroke="#EEF7FA" stroke-width="5.5"/>
+  </g>
+  <g transform="translate(233 20) scale(1.1)">
+    <path d="M0 -9C4 -3 6 0 6 4A6 6 0 0 1 -6 4C-6 0 -4 -3 0 -9Z" fill="#61B5ED" stroke="#1F4E86" stroke-width="1.6"/>
+  </g>
+  <text data-role="count" x="288" y="116" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1×</text>
+  <rect x="324" y="0" width="152" height="130" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(384 0)">
+    <path d="M0 112V58Q0 40 17 40T34 58V86Q34 95 26 95T18 86V66" fill="none" stroke="#1F4E86" stroke-width="11"/>
+    <path d="M0 112V58Q0 40 17 40T34 58V86Q34 95 26 95T18 86V66V56" fill="none" stroke="#EEF7FA" stroke-width="5.5"/>
+  </g>
+  <g transform="translate(393 20) scale(1.1)">
+    <path d="M0 -9C4 -3 6 0 6 4A6 6 0 0 1 -6 4C-6 0 -4 -3 0 -9Z" fill="#61B5ED" stroke="#1F4E86" stroke-width="1.6"/>
+  </g>
+  <text data-role="count" x="448" y="116" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2×</text>
 </svg>

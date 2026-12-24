@@ -1,9 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <g transform="translate(-20 -2) scale(1.1)">
-  <path d="M200 25L234 8" fill="none" stroke="#789BA3" stroke-width="12"/>
-  <path d="M200 47V33C178 29 187 9 202 12Q216 13 212 24M200 47L301 79L307 89L313 83L326 88V100H74V88L87 83L93 89L99 79Z" fill="none" stroke="#153449" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Equal distances from the middle of the hook to both notches</title>
+  <path d="M40.0 126.4L40.0 106.8L58.4 105.6L64.0 113.6L69.6 101.6L200.0 45.6L330.4 101.6L336.0 113.6L341.6 105.6L360.0 106.8L360.0 126.4ZM200.0 45.6L200.0 39.2L190.4 35.2L189.7 33.9L186.9 30.8L185.0 27.1L184.1 23.0L184.2 18.8L185.5 14.8L187.7 11.3L190.8 8.5L194.5 6.6L198.6 5.7L202.8 5.8L206.8 7.1L210.3 9.3L213.1 12.4L215.0 16.1L215.9 20.2" fill="none" stroke="#1F4E86" stroke-width="9.6"/>
+  <path d="M40.0 126.4L40.0 106.8L58.4 105.6L64.0 113.6L69.6 101.6L200.0 45.6L330.4 101.6L336.0 113.6L341.6 105.6L360.0 106.8L360.0 126.4ZM200.0 45.6L200.0 39.2L190.4 35.2L189.7 33.9L186.9 30.8L185.0 27.1L184.1 23.0L184.2 18.8L185.5 14.8L187.7 11.3L190.8 8.5L194.5 6.6L198.6 5.7L202.8 5.8L206.8 7.1L210.3 9.3L213.1 12.4L215.0 16.1L215.9 20.2" fill="none" stroke="#6FB1E0" stroke-width="4.8"/>
+  <g data-role="dimension">
+    <path d="M64 148L200 148M64 142L64 154M200 142L200 154" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="132" y="184" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">17 cm</text>
   </g>
-  <path d="M82 124V141M200 124V141M318 124V141M82 133H318" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
-  <text x="141" y="173" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" text-anchor="middle" fill="#1C62A4">17 cm</text>
-  <text x="259" y="173" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" text-anchor="middle" fill="#1C62A4">17 cm</text>
+  <g data-role="dimension">
+    <path d="M200 148L336 148M200 142L200 154M336 142L336 154" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="268" y="184" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">17 cm</text>
+  </g>
 </svg>

@@ -42,7 +42,7 @@ def _clip(d, x, y, z):
     spline.points.add(len(path) - 1)
     for point, (px, py) in zip(spline.points, path):
         point.co = (px, py, 0, 1)
-    steel = material("Nickel finish", (0.54, 0.59, 0.63), (18, 18, 18), 0.001, 0.22)
+    steel = material("Nickel finish", (0.2, 0.24, 0.28), (18, 18, 18), 0.001, 0.22)
     steel.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = 0.83
     curve.materials.append(steel)
     clip = bpy.data.objects.new("Steel paper clip", curve)
@@ -73,6 +73,21 @@ def _route(d, start, width, height, ink):
     bpy.context.collection.objects.link(route)
     mesh.materials.append(ink)
     return route
+
+
+def _lines(d, start, width, height, pencil):
+    """Draw the solid edges, open at both ends, and the dashed middle line of one route."""
+    half, line = width / 2, 0.12
+    first, turn, end = d["start_y"], d["turn_y"], start + d["run_x"]
+    near, far = first - d["clip_length"] / 2, end + d["clip_length"] / 2
+    for side in (-1, 1):
+        x, y = start - side * half, turn + side * half
+        box("Path edge", (x, (near + y) / 2, height), (line, y - near, 0.01), pencil, 0.001)
+        box("Path edge", ((x + far) / 2, y, height), (far - x, line, 0.01), pencil, 0.001)
+    for i in range(6):
+        box("Middle dash", (start, first + i + 0.5, height), (0.08, 0.6, 0.01), pencil, 0.001)
+    for i in range(3):
+        box("Middle dash", (start + i + 0.5, turn, height), (0.6, 0.08, 0.01), pencil, 0.001)
 
 
 def _bounds(obj):
@@ -128,8 +143,9 @@ def assemble() -> None:
     d = dimensions()
     table = material("Blue painted wood", (0.19, 0.37, 0.49), (0.4, 7, 5), 0.008)
     board = material("Kraft card", (0.76, 0.44, 0.21), (18, 18, 19), 0.01)
-    ink = material("Teal pencil routes", (0.12, 0.31, 0.31), (22, 22, 25), 0.005)
-    marker = material("Cream path marks", (0.94, 0.84, 0.60), (21, 21, 20), 0.003)
+    ink = material("Cream routes", (0.93, 0.76, 0.52), (22, 22, 25), 0.005)
+    marker = material("Dark pencil marks", (0.03, 0.09, 0.14), (21, 21, 20), 0.003)
+    pencil = material("Brown pencil lines", (0.22, 0.08, 0.03), (20, 20, 20), 0.003)
     cloth = material("Navy cloth", (0.043, 0.15, 0.24), (15, 15, 15), 0.023)
     pages = material("Paper edges", (0.82, 0.76, 0.63), (1, 1, 35), 0.02)
     red = material("Coral case", (0.75, 0.047, 0.034), (21, 21, 22), 0.002, 0.29)
@@ -149,15 +165,16 @@ def assemble() -> None:
     routes = []
     for x, width in zip(d["route_starts"], d["route_widths"]):
         routes.append(_route(d, x, width, surface + 0.002, ink))
+        _lines(d, x, width, surface + 0.006, pencil)
         bpy.ops.mesh.primitive_cylinder_add(
             vertices=32, radius=0.25, depth=0.01, location=(x, d["start_y"], surface + 0.01)
         )
         bpy.context.object.data.materials.append(marker)
         box("Finish mark", (x + d["run_x"], d["turn_y"], surface + 0.01), (0.5, 0.5, 0.01), marker, 0.001)
-    clip = _clip(d, d["route_starts"][1], -1, surface)
-    # Park the same case in front so its intact housing is visible in the opening.
+    clip = _clip(d, d["route_starts"][1], d["start_y"], surface)
+    # Park the same case beside the gap so its intact housing is visible in the opening.
     h = d["magnet_height"]
-    bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=d["magnet_diameter"] / 2, depth=h, location=(9, -15, h / 2))
+    bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=d["magnet_diameter"] / 2, depth=h, location=(19, -4, h / 2))
     case = bpy.context.object
     case.name = "Sealed magnet case"
     case.data.materials.append(red)

@@ -9,9 +9,9 @@ Used by: The staggered brickwork card's model and render targets.
 """
 
 from itertools import pairwise
-from math import isclose
+from math import isclose, pi
 
-from geometry import box_bounds
+from geometry import box_bounds, flat_disc
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -22,11 +22,11 @@ def assemble() -> None:
     length, height, depth = d["block_length"], d["block_height"], d["block_depth"]
     width = 2 * length
     sheet_top = d["paper_thickness"]
-    foam = material("Ochre foam", (0.91, 0.56, 0.12), (18, 18, 18), 0.035)
-    pushed = material("Blue foam", (0.08, 0.36, 0.63), (18, 18, 18), 0.035)
+    foam = material("Ochre foam", (0.80, 0.40, 0.05), (18, 18, 18), 0.035)
     paper = material("Warm white paper", (0.87, 0.90, 0.88), (18, 18, 18), 0.006)
-    line = material("Pencil", (0.16, 0.20, 0.20), (10, 10, 10), 0.005)
-    sheet = box("A4 sheet", (0, 0, sheet_top / 2), (d["paper_length"], d["paper_width"], sheet_top), paper, 0)
+    line = material("Pencil", (0.03, 0.05, 0.08), (10, 10, 10), 0.005)
+    front = -depth / 2
+    sheet = box("A4 sheet", (0, front, sheet_top / 2), (d["paper_length"], d["paper_width"], sheet_top), paper, 0)
     sheet_x, sheet_y, _ = box_bounds(sheet)
     for side in (-1, 1):
         centre = side * (width + d["wall_gap"]) / 2
@@ -36,14 +36,14 @@ def assemble() -> None:
             cursor = left
             parts = (length / 2, length, length / 2) if row == 1 and side == 1 else (length, length)
             course = []
-            for index, part in enumerate(parts):
+            for part in parts:
                 z = sheet_top + (row + 0.5) * height
                 block = box(
                     "Foam block",
                     (cursor + part / 2, 0, z),
                     (part, depth, height),
-                    pushed if row == 0 and index == 0 else foam,
-                    0.047,
+                    foam,
+                    0.11,
                 )
                 course.append(box_bounds(block))
                 cursor += part
@@ -66,11 +66,16 @@ def assemble() -> None:
             if any(not isclose(abs(end - seam), length / 2, abs_tol=0.00001) for end in bridge_x):
                 raise ValueError("The middle block must share equal overlap on both sides")
         push_x, push_y, _ = courses[0][0]
-        target = push_y[1] + d["push_distance"]
-        if not (sheet_x[0] < push_x[0] < right < sheet_x[1] and sheet_y[0] < push_y[0] < target < sheet_y[1]):
+        far_edge = push_y[1] + d["push_distance"]
+        if not (sheet_x[0] < push_x[0] < right < sheet_x[1] and sheet_y[0] < push_y[0] < far_edge < sheet_y[1]):
             raise ValueError("The wall or push path extends beyond the paper")
-        for y in (push_y[1], target):
-            box("Pencil mark", (left + length / 2, y, sheet_top + 0.001), (length, 0.043, 0.002), line, 0)
+        if not isclose(push_y[0], front, abs_tol=0.00001):
+            raise ValueError("The wall does not stand on the front line")
+        dot = flat_disc("Pencil dot", (left + length / 2, front, sheet_top + height / 2), 0.3, 0.02, line)
+        dot.rotation_euler.x = pi / 2
+
+    for y in (front, front + d["push_distance"]):
+        box("Pencil line", (0, y, sheet_top + 0.001), (d["paper_length"], 0.14, 0.002), line, 0)
 
     print(
         f"Wall fit verified: two {width:g} × {depth:g} × {3 * height:g} cm walls; "

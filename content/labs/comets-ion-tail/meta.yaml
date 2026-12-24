@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: comets-ion-tail
 views:
   preview: { position: [1, -28, 46], target: [0, 0, 0], scale: 35, size: [1440, 832] }
-  lab: { position: [1, -28, 46], target: [0, 0, 0], scale: 35, size: [1440, 832] }
+  lab: { position: [1, -20, 50], target: [0, 0, 0], scale: 49, size: [1440, 648] }
 minutes: 25
-age: 9–12
+age: 7–12
+next: two-focus-ellipse
 difficulty: medium
 verification: geometry
 layout: card

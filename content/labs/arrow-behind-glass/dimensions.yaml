@@ -5,8 +5,13 @@ glass_wall: 0.22
 glass_base: 0.48
 fill_height: 7
 eye_height: 4
-eye_gap: 35
+# From the fold of the window card to the front wall of the glass.
+window_gap: 30
+# The eye sits between the wings, behind the fold.
+eye_behind: 8
 window: 1
-arrow_width: 2.5
+wing: 6
+arrow_width: 1.5
 stand: 8
-marks: [2, 10, 20]
+foot: 4
+marks: [0, 5, 10]

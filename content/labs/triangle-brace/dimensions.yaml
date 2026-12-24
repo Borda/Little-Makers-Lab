@@ -6,6 +6,9 @@ card_thickness: 0.045
 tape_width: 1
 tape_length: 12
 tape_thickness: 0.01
+# Squared paper with the drawn 6 cm square that the frame stands on.
+paper: [21, 15]
+grid: 0.5
 # Optional toothpick cube. Clay balls join toothpick edges; skewer pieces brace the faces.
 toothpick_length: 6.5
 toothpick_diameter: 0.2

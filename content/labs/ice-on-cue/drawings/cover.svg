@@ -1,21 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 30 640 280">
-  <g stroke="#223b45" stroke-width="5" stroke-linejoin="round">
-    <path d="M92 101h438l70 165v22H31v-22Z" fill="#57937e"/>
-    <path d="M102 116h416l60 150H51Z" fill="#b9d1c3"/>
-    <path d="M104 146h258l-20 89q-108 61-218 0Z" fill="#263e6b"/>
-    <ellipse cx="233" cy="146" rx="129" ry="62" fill="#435a81"/>
-    <ellipse cx="233" cy="146" rx="122" ry="55" fill="#5b7798"/>
-    <path d="M111 157q122 69 244-6" fill="none" stroke="#90cbd9" stroke-width="3"/>
-    <path d="m435 208 38-17 42 17v50l-41 17-39-18Z" fill="#bbbfe6"/>
-    <path d="m435 208 39 17 41-17-42-17Z" fill="#e1f6fc"/>
-    <path d="m474 225 41-17v50l-41 17Z" fill="#82bed7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Six clear drops on film over a bowl, with an ice cube on the same tray</title>
+  <g transform="translate(276 74)">
+    <g>
+      <path d="M-177.5 183.8V205.8H347.5V183.8Z" fill="#2E968B" stroke="#0B5A55" stroke-width="3"/>
+      <path d="M-151.2 16.75H321.2L347.5 183.8H-177.5Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="3"/>
+      <path d="M-132 30.5H302L317.2 170H-147.2Z" fill="#B5EBE3" stroke="#0B5A55" stroke-width="1.7"/>
+    </g>
+    <g>
+      <path d="M-142.5 0L-109.7 90.25A109.7 46.08 0 0 0 109.7 90.25L142.5 0Z" fill="#2C4A7C" stroke="#153449" stroke-width="3"/>
+      <path d="M88.35 47.88L72.42 123.4A109.7 46.08 0 0 0 108.2 90.25L140.5 8.977Z" fill="#223A63" stroke="none" stroke-width="0"/>
+      <path d="M-142.5 0L-135.4 37.5Q-131.3 56.36 -127.2 57.36Q-115.5 60.73 -103.7 74.82Q-85.7 90.23 -67.69 87.78Q-45.6 85.87 -23.51 94.67Q7.105e-15 103.6 23.51 94.67Q45.6 85.87 67.69 87.78Q85.7 90.23 103.7 74.82Q115.5 60.73 127.2 57.36Q131.3 56.36 135.4 37.5L142.5 0A142.5 59.85 0 0 1 -142.5 0Z" fill="#3F5F8E" stroke="#A9CDE4" stroke-width="2"/>
+      <ellipse cx="0" cy="0" rx="142.5" ry="59.85" fill="#4F709C" stroke="#A9CDE4" stroke-width="3"/>
+      <path d="M-111.2 -13.17Q-88.35 -37.11 -42.75 -45.49" fill="none" stroke="#DCEEF8" stroke-width="2.5"/>
+      <g>
+        <ellipse cx="-50" cy="-13.12" rx="5.062" ry="3.544" fill="#7FC4F0" stroke="#E6F4FB" stroke-width="1.2"/>
+      </g>
+      <g>
+        <ellipse cx="0" cy="-13.12" rx="5.062" ry="3.544" fill="#7FC4F0" stroke="#E6F4FB" stroke-width="1.2"/>
+      </g>
+      <g>
+        <ellipse cx="50" cy="-13.12" rx="5.062" ry="3.544" fill="#7FC4F0" stroke="#E6F4FB" stroke-width="1.2"/>
+      </g>
+      <g>
+        <ellipse cx="-50" cy="13.12" rx="5.062" ry="3.544" fill="#7FC4F0" stroke="#E6F4FB" stroke-width="1.2"/>
+      </g>
+      <g>
+        <ellipse cx="0" cy="13.12" rx="5.062" ry="3.544" fill="#7FC4F0" stroke="#E6F4FB" stroke-width="1.2"/>
+      </g>
+      <g>
+        <ellipse cx="50" cy="13.12" rx="5.062" ry="3.544" fill="#7FC4F0" stroke="#E6F4FB" stroke-width="1.2"/>
+      </g>
+    </g>
   </g>
-  <g fill="#b9f1fb" stroke="#274967" stroke-width="2">
-    <ellipse cx="182" cy="131" rx="6" ry="4"/>
-    <ellipse cx="233" cy="131" rx="6" ry="4"/>
-    <ellipse cx="284" cy="131" rx="6" ry="4"/>
-    <ellipse cx="182" cy="161" rx="6" ry="4"/>
-    <ellipse cx="233" cy="161" rx="6" ry="4"/>
-    <ellipse cx="284" cy="161" rx="6" ry="4"/>
+  <g data-symbol="supplies/cube" transform="translate(488.5 164)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M8.5 16.6L30 5.8Q32 4.8 34 5.8L55.5 16.6Q57.5 17.6 57.5 19.8V44.5Q57.5 46.5 55.7 47.4L34 58.4Q32 59.4 30 58.4L8.3 47.4Q6.5 46.5 6.5 44.5V19.8Q6.5 17.6 8.5 16.6Z" fill="#FBFDFE"/>
+<path d="M7 18.3L32 30V58.9Q31 58.8 30 58.2L8.5 47.2Q7 46.4 7 44.5Z" fill="#DDEDF6"/>
+<path d="M57 18.3L32 30V58.9Q33 58.8 34 58.2L55.5 47.2Q57 46.4 57 44.5Z" fill="#B9D3E2"/>
+<path d="M8.5 16.6L30 5.8Q32 4.8 34 5.8L55.5 16.6Q57.5 17.6 57.5 19.8V44.5Q57.5 46.5 55.7 47.4L34 58.4Q32 59.4 30 58.4L8.3 47.4Q6.5 46.5 6.5 44.5V19.8Q6.5 17.6 8.5 16.6Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M7.4 18.2L32 30L56.6 18.2M32 30V58.6" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M12.5 34V26.5L18.5 29.3" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end supplies/cube -->
   </g>
 </svg>

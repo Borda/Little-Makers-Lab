@@ -1,46 +1,49 @@
 title: Cívka na provázku
-question: 🔮 Odhadni – Kam se rozjede cívka, když změníš směr tahu za provázek?
+question: 🔮 Odhadni – Kam se rozjede cívka, když zatáhneš vodorovně, šikmo a skoro svisle?
 materials:
-  - item: 📦 Karton a papírová rulička Ø asi 4,5 cm
-  - item: 🧶 Bavlněný provázek 45 cm
-  - item: 🟨 Páska
+  - item: 📦 Karton od cereálií
+    detail: 2 kusy 13 × 13 cm
+  - item: 🧻 Rulička od toaletního papíru
+  - item: 🧶 60 cm provázku, 🟨 páska a 🟩 lepidlo
 tools:
+  - item: 📄 Vytištěná šablona
   - item: ✂️ Nůžky
-  - item: 📏 Pravítko a úhloměr
-  - item: ✏️ Tužka a kružítko
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - 🧑 S dospělým postav cívku podle obrázků.
-  - Postav cívku na hrany na stole. Provázek vychází zespodu ruličky.
-  - Tipni si směr. Jemně táhni skoro vodorovně. Sleduj první pohyb značky.
-  - ✅ Vrať cívku i provázek na start. Táhni strmě nahoru. Nakresli směr obou jízd.
+  - Nalep oba kruhy ze šablony na karton a vystřihni je. Na holou stranu jednoho nakresli obličej.
+  - Přilep ruličku mezi kruhy. Obličej kouká ven.
+  - Naviň provázek dvakrát na ruličku. Postav cívku doprostřed stolu. Provázek vede zespodu k tobě. Páskou vyznač start.
+  - Tipni směr. Jemně zatáhni vodorovně, 3 cm nad stolem. Přestaň, jakmile se cívka rozjede. ✅ Směr nakresli šipkou. Vrať ji na start. Zkus šikmý tah a pak skoro svislý.
 rows:
-  - Směr tahu
+  - Tah
   - Můj tip
-  - První pohyb
+  - Kam jela
 variants:
   - Vodorovně
-  - Strmě vzhůru
-  - Znovu
-reason: Tah míjí oporu cívky z jedné či druhé strany. Proto se cívka otočí opačně, stejně jako cívka s kabelem.
-help: Připravte kruhy a ruličku. Zkoušejte uprostřed stolu. Provázek držte volně. Při smyku nebo zvednutí cívky pokus přerušte.
+  - Šikmo
+  - Skoro svisle
+reason: Vodorovný tah vede nad místem, kde cívka stojí, a tak ji převalí k tobě. Skoro svislý zvedá její předek, proto jede od tebe. Vyšel ti tip? Zkus i cívku nití.
+help: Dohlédněte na stříhání. Provázek nepatří ke krku ani k batolatům. Když se cívka zvedne nebo klouže, tah zastavte.
 challenges:
-  - "Ukaž cíl dřív, než zatáhneš."
-  - "Opakoval se první směr?"
-  - "Týž start. Tipni a ověř úhel změny směru."
+  child: "Posuň ruku vodorovně o 10 cm. O kolik cm popojela cívka? Tipni a změř."
+  teen: "Naviň provázek přes vršek. Který tah pošle cívku od tebe teď? Tipni a ověř."
+easier: Postrč cívku rukou a sleduj, jak se obličej kutálí.
+next: Provázek rozjel cívku. Teď poveze ponožku.
 how: 🛠️ Sestav cívku
 why: 💡 Pochop proč
-test: "🧪 Tipni cíl cívky"
+test: "🧪 Vyzkoušej tři tahy"
 improve: 🚀 Zkus víc
-gap: Sklon provázku
+gap: Průměr kruhu
 construction:
-  - - Boky cívky
-    - Narýsuj dva kruhy o průměru 10 cm. U obou nech značku ve středu. 🧑 Dospělý vystřihne kruhy a zkrátí ruličku na 4 cm.
-  - - Rulička
-    - Přilep páskou ruličku doprostřed obou kruhů. Pásku dej na vnitřní strany. Na vnější stranu jednoho kruhu nakresli čáru
-      od středu k okraji.
-  - - Provázek
-    - Přilep konec provázku k ruličce. Naviň ho dvakrát stejným směrem, aby volný konec vycházel zespodu. Na stole vyznač páskou
-      start vedle okraje cívky.
-  - - Dva směry
-    - Při prvním tahu drž provázek vodorovně. Při druhém měj ruku výš a kousek před cívkou, asi v úhlu 80° ke stolu. Cívka zůstává
-      na stole. Když značka na kruhu ukáže první otočení, přestaň táhnout.
+  - - Vystřihni dva kruhy
+    - Vystřihni ze šablony oba kruhy i s kouskem okraje. Každý nalep na jeden kus kartonu a uhlaď. Teprve potom stříhej přesně po čáře. Otáčej kartonem, ne nůžkami. Na holou stranu jednoho kruhu nakresli obličej.
+  - - Přilep ruličku
+    - Polož kruh s obličejem na stůl, obličejem dolů. Postav ruličku na bílé kolečko. Přilep ji dokola čtyřmi kousky pásky. Otoč ji i s kruhem a postav na druhé bílé kolečko. Zase ji přilep dokola. Drží oba kruhy pevně?
+  - - Naviň provázek
+    - Přilep konec provázku doprostřed ruličky. Postav cívku před sebe. Provázek veď přes vršek od sebe a spodem zpátky k sobě. Naviň ho tak dvakrát. Volný konec vede zespodu k tobě. Nikdy si ho nedávej kolem krku ani prstů.
+checks:
+  - [Provázek vede přes vršek, "Otoč celou cívku čelem vzad. Provázek veď pod ruličkou k sobě."]
+  - [Cívka se zvedá nebo klouže, "Povol provázek. Zatáhni slaběji a pomaleji. Na hladký stůl dej list papíru."]
+craft_link: Šablona
+craft_title: Dva kruhy na cívku
+craft_hint: Kruhy vystřihni nahrubo a nalep na karton. Pak stříhej po tmavé čáře. Bílé kolečko nevystřihuj. Ukazuje, kam postavíš ruličku.

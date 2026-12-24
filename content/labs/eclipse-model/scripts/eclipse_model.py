@@ -49,26 +49,31 @@ def _limits(obj, axis):
 
 def _torch(d, front, height):
     """Seat a recognisable horizontal torch on two flat books and add its wide beam."""
-    orange = material("Orange housing", (0.95, 0.22, 0.032), (14, 14, 14), 0.007, 0.32)
-    rubber = material("Charcoal rubber", (0.016, 0.026, 0.035), (18, 18, 18), 0.012, 0.68)
+    yellow = material("Yellow housing", (0.95, 0.50, 0.06), (14, 14, 14), 0.007, 0.32)
+    rubber = material("Teal head", (0.05, 0.42, 0.37), (18, 18, 18), 0.012, 0.68)
+    red = material("Red switch", (0.75, 0.05, 0.04), (18, 18, 18), 0.004, 0.4)
     glass = material("Pale lens", (1, 0.87, 0.56), (4, 4, 4), 0, 0.24)
     cloth = material("Teal bookcloth", (0.022, 0.28, 0.29), (14, 18, 16), 0.02)
     paper = material("Page edges", (0.77, 0.71, 0.57), (0.5, 0.5, 22), 0.02)
     r = d["torch_radius"]
+    head = d["torch_head_radius"]
     length = d["torch_length"]
     support = height - r
-    x = front - length / 2
+    x = front - 4.5 - 4.35
     for h in (support / 4, 3 * support / 4):
-        box("Pages", (x, 0, h), (15.8, 11.6, support / 2 - 0.4), paper, 0.10)
-        box("Spine", (x, 5.86, h), (16, 0.28, support / 2 - 0.15), cloth, 0.07)
+        box("Pages", (x, 0, h), (8.3, 11.6, support / 2 - 0.4), paper, 0.10)
+        box("Spine", (x, 5.86, h), (8.5, 0.28, support / 2 - 0.15), cloth, 0.07)
         for z in (h - support / 4 + 0.1, h + support / 4 - 0.1):
-            top = box("Cover", (x, 0, z), (16.25, 12, 0.2), cloth, 0.07)
-    body = box("Torch body", (x - 0.45, 0, height), (length - 1.15, 2 * r, 2 * r), orange, 0.7)
-    for offset in (3.4, 8.6):
-        box("Rubber grip", (front - offset, 0, height), (1.3, 2 * r + 0.14, 2 * r), rubber, 0.44)
-    box("Switch", (front - 5.25, 0, height + r + 0.05), (1.4, 0.85, 0.28), rubber, 0.12)
-    _cylinder("Front rim", (front - 0.42, 0, height), 0.68, r, rubber, horizontal=True)
-    lens = _cylinder("Lens", (front - 0.10, 0, height), 0.20, r * 0.83, glass, horizontal=True)
+            top = box("Cover", (x, 0, z), (8.7, 12, 0.2), cloth, 0.07)
+    body = box("Torch body", (front - 3.2 - (length - 3.2) / 2, 0, height), (length - 3.2, 2 * r, 2 * r), yellow, 0.7)
+    bpy.ops.mesh.primitive_cone_add(
+        vertices=64, radius1=r, radius2=head, depth=2.4, location=(front - 2, 0, height), rotation=(0, pi / 2, 0)
+    )
+    bpy.context.object.name = "Flared head"
+    bpy.context.object.data.materials.append(rubber)
+    box("Switch", (front - 5.4, 0, height + r + 0.05), (1.6, 0.85, 0.28), red, 0.12)
+    _cylinder("Front rim", (front - 0.45, 0, height), 0.70, head, rubber, horizontal=True)
+    lens = _cylinder("Lens", (front - 0.10, 0, height), 0.20, head * 0.83, glass, horizontal=True)
 
     bpy.ops.object.light_add(type="SPOT", location=(front + 0.04, 0, height), rotation=(0, -pi / 2, 0))
     lamp = bpy.context.object.data
@@ -95,7 +100,9 @@ def _check_fit(d, earth, ring, moon, stem, stand, sheet, lens, torch, book):
     check("Earth diameter", far - near, d["earth_diameter"])
     check("Moon diameter", moon_far - moon_near, d["moon_diameter"])
     check("Lens gap", near - lens_front, d["lens_gap"])
-    check("Moon centre gap", near - (moon_near + moon_far) / 2, d["moon_gap"])
+    check("Paper reaches the clay ring", _limits(sheet, 0)[1], _limits(ring, 0)[0])
+    check("Moon over the middle of the paper", (moon_near + moon_far) / 2, sum(_limits(sheet, 0)) / 2)
+    check("Straw length", _limits(stem, 2)[1] - _limits(stem, 2)[0], d["straw_length"])
     check("Book contact", _limits(torch, 2)[0], _limits(book, 2)[1])
     check("Earth ring on table", _limits(ring, 2)[0], 0)
     check("Moon base on paper", _limits(stand, 2)[0], _limits(sheet, 2)[1])
@@ -103,7 +110,7 @@ def _check_fit(d, earth, ring, moon, stem, stand, sheet, lens, torch, book):
     if abs(nearest_ring_point - d["earth_diameter"] / 2) > 0.002:
         raise ValueError("Earth must touch the clay ring")
     stem_bottom, stem_top = _limits(stem, 2)
-    if not (_limits(stand, 2)[0] < stem_bottom < _limits(stand, 2)[1] < _limits(moon, 2)[0] < stem_top):
+    if not (_limits(stand, 2)[0] <= stem_bottom < _limits(stand, 2)[1] < _limits(moon, 2)[0] < stem_top):
         raise ValueError("Straw must insert into the clay base and the Moon")
 
     source = Vector((lens_front, 0, lens.location.z))
@@ -134,10 +141,18 @@ def _check_fit(d, earth, ring, moon, stem, stand, sheet, lens, torch, book):
         print(f"Mark {mark} at {offset:+g} cm: centre ray reaches Earth at {point.y:+.2f} cm across the beam")
     if not intercepts[0] < -4 < intercepts[1] < 4 < intercepts[2]:
         raise ValueError("The three positions must illuminate three distinct landing areas")
-    challenge = Vector((moon.location.x, d["moon_positions"][2] + 5, moon.location.z))
-    if earth.ray_cast(inverse @ source, challenge - source)[0]:
-        raise ValueError("The extra position beyond C should take the centre ray off Earth")
-    stand.location.y = stem.location.y = moon.location.y = 0
+    if (
+        moon_near - d["closer_to_torch"] <= lens_front
+        or moon.location.x - d["closer_to_torch"] - d["base_radius"] <= _limits(sheet, 0)[0]
+    ):
+        raise ValueError("The Moon moved nearer the torch must stay on the paper and clear the lens")
+    inner = Vector((moon.location.x, d["opening_position"] + d["moon_diameter"] / 2, moon.location.z))
+    if earth.ray_cast(inverse @ source, inner - source)[0]:
+        raise ValueError("In the opening the Moon must wait beside the light that reaches Earth")
+    stand.location.y = stem.location.y = moon.location.y = d["opening_position"]
+    bpy.context.view_layer.update()
+    if not _limits(sheet, 1)[0] < _limits(stand, 1)[0]:
+        raise ValueError("The waiting Moon must stand on the paper")
 
 
 def assemble() -> None:
@@ -152,7 +167,7 @@ def assemble() -> None:
         r,
         material("Blue foam", (0.24, 0.59, 0.79), (15, 15, 15), 0.028),
     )
-    clay = material("Green modelling clay", (0.20, 0.33, 0.19), (9, 9, 9), 0.025)
+    clay = material("Brown modelling clay", (0.55, 0.25, 0.10), (9, 9, 9), 0.025)
     bpy.ops.mesh.primitive_torus_add(
         major_segments=96,
         minor_segments=96,
@@ -166,32 +181,33 @@ def assemble() -> None:
     bpy.ops.object.shade_smooth()
 
     moon_radius = d["moon_diameter"] / 2
-    moon_x = -r - d["moon_gap"]
+    paper_depth, paper_width = d["paper"]
+    moon_x = -ring_major - ring_minor - paper_depth / 2
     sheet = box(
         "Paper track",
         (moon_x, 0, 0.01),
-        (9, 17, 0.02),
+        (paper_depth, paper_width, 0.02),
         material("Ivory paper", (0.88, 0.85, 0.77), (12, 12, 12), 0.01),
         0,
     )
     ink = material("Pencil marks", (0.08, 0.09, 0.09), (13, 13, 13), 0.002)
-    box("Centreline", (moon_x, 0, 0.021), (0.035, 13, 0.002), ink, 0)
+    box("Long fold", (moon_x, 0, 0.021), (0.035, paper_width, 0.002), ink, 0)
     for offset in d["moon_positions"]:
-        box("Position mark", (moon_x, offset, 0.021), (5.9, 0.055, 0.002), ink, 0)
+        box("Position line", (moon_x, offset, 0.021), (paper_depth - 0.4, 0.09, 0.002), ink, 0)
     base_height = d["base_height"]
     stand = _cylinder("Sliding clay base", (moon_x, 0, 0.02 + base_height / 2), base_height, d["base_radius"], clay)
     bevel = stand.modifiers.new("Rounded clay", "BEVEL")
     bevel.width = 0.22
     bevel.segments = 4
-    bottom, top = 0.30, height - moon_radius + 0.20
-    straw = material("Paper straw", (0.84, 0.64, 0.36), (14, 14, 14), 0.013)
+    bottom, top = 0.02, 0.02 + d["straw_length"]
+    straw = material("Paper straw", (0.30, 0.66, 0.60), (14, 14, 14), 0.013)
     stem = _cylinder("Paper straw", (moon_x, 0, (bottom + top) / 2), top - bottom, d["straw_radius"], straw)
-    moon_clay = material("Warm grey clay", (0.53, 0.44, 0.33), (8, 8, 8), 0.04)
+    moon_clay = material("Grey modelling clay", (0.50, 0.48, 0.45), (8, 8, 8), 0.04)
     moon = _ball("Clay Moon", (moon_x, 0, height), moon_radius, moon_clay)
     lens, torch, book = _torch(d, -r - d["lens_gap"], height)
     _check_fit(d, earth, ring, moon, stem, stand, sheet, lens, torch, book)
 
-    wood = material("Muted aubergine tabletop", (0.20, 0.13, 0.20), (0.7, 5, 8), 0.025, 0.8)
+    wood = material("Wooden tabletop", (0.44, 0.27, 0.15), (0.7, 5, 8), 0.025, 0.8)
     box("Table", (0, 0, -1), (250, 220, 2), wood, 0.10)
     light((-26, -32, 38), (-20, 0, 5), 3300, 24)
     light((2, 24, 24), (-10, 0, 7), 1700, 18)

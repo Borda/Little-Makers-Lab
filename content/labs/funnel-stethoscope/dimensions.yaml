@@ -1,4 +1,4 @@
-# Centimetres. Two kitchen funnels stand mouth down on the table, joined by one hose that arches between the stems.
+# Centimetres. The finished stethoscope lies on the table, its hose in a flat U between the two funnels.
 mouth_radius: 3.5
 cone_height: 5
 stem_length: 4
@@ -9,6 +9,7 @@ hose_length: 50
 hose_bore: 0.45
 hose_wall: 0.2
 overlap: 3
+hose_bend: 8 # Radius of the gentle bend where the hose comes down to the table.
 tape_length: 10
 tape_width: 2
 tape_below: 0.5
@@ -20,9 +21,11 @@ cone_min: 4
 # Illustration only.
 mat: [70, 45]
 paper: [21, 14.8]
-paper_x: -8
-paper_y: -7
+device_x: -14
+rim_y: -12
+paper_x: 19.5
+paper_y: -5
 pencil_length: 14
-timer_x: 25
-timer_y: -6
+timer_x: 19.5
+timer_y: 9
 timer_radius: 3.2

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: sugar-layers
 views:
-  preview: { position: [-4, -26, 13], target: [0, -0.5, 2.4], scale: 22, size: [1440, 880] }
-  lab: { position: [0, -30, 16], target: [0, -0.4, 2.1], scale: 22, size: [1440, 600] }
-minutes: 20
+  preview: { position: [0, -46, 30], target: [0, 0, 3.6], scale: 36, size: [1440, 800] }
+  lab: { position: [0, -46, 26], target: [0, 0, 3.6], scale: 36, size: [1440, 520] }
+minutes: 30
 age: 7–12
+next: colours-in-milk
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 10 ml
-comparison: drawings/spoon-transfer.svg
+comparison: drawings/density.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -4,11 +4,11 @@ The child follows a single juice sac from a fresh segment to a dry paper napkin,
 
 ## 🧪 Family trial
 
-Use one ripe, easy-peeling mandarin and a white paper napkin at a clean kitchen table. Borrow a plate and teaspoon. A magnifier is optional. Wash hands and rinse the fruit before peeling. Use fingertips to open the thin segment membrane over the plate. If the sac ruptures while being removed, find another intact sac. Change fruit if the segments are too dry or difficult to open. Compare one sac at a time on two fresh areas of the napkin. Note dampness in both spots after moving or pressing the sac, and write down any inconclusive result. Repeat with sacs from two other segments of the same fruit. These are three observations within one fruit. Discard only the test pieces and clean the table and tools afterward. Allow about 20 minutes. Estimated consumables cost is under CZK 20, with no price or purchase checks recorded.
+Use one ripe, easy-peeling mandarin and a white paper napkin at a clean kitchen table. Borrow a plate and teaspoon. A magnifier is optional. Wash hands and rinse the fruit before peeling. An adult starts a tear in the thin segment membrane and the child pulls it open over the plate. The child draws six pencil rings on the napkin, two for each segment, and pulls out one sac by its thin tip. Wiping the sac on the free edge of the napkin removes juice from its neighbours, so a mark in the first ring comes from this sac alone. The whole sac lies in the first ring while the child counts to five. The same sac is then pressed in the second ring. A drop records a wet mark and a cross a dry spot. If a sac bursts while being removed, take another. If a whole sac leaves a mark, record it and dry the next one more carefully. Change fruit if the segments are too dry or difficult to open. Wipe the spoon and repeat with sacs from the other two segments. These are three observations within one fruit. Discard only the test pieces and clean the table and tools afterward. Allow about 20 minutes. Estimated consumables cost is under CZK 20, with no price or purchase checks recorded.
 
 ## 📐 Geometry
 
-The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dimensions.yaml) to place three separate segments and the remaining fruit on one plate. The 4.6 cm wedges sit at least 1.12 cm inside the rim. The contrasting napkin holds an isolated 0.49 cm sac and a separate representation of the pressed result. The dimensions describe the illustration. Pressing, soaking, wet-mark visibility, print proof and child trials are pending.
+The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dimensions.yaml) to place three separate segments and the remaining fruit on one plate. The 4.6 cm wedges sit at least 1.12 cm inside the rim. The napkin holds one isolated 1 cm sac. The opening shows no wet mark, so it does not answer the question. The dimensions describe the illustration. Pressing, soaking, wet-mark visibility, print proof and child trials are pending.
 
 ## 📚 Sources
 
@@ -20,10 +20,11 @@ The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dim
 
 - A juice sac is built from layers of cells, and the juice sits in a very large compartment (the vacuole) inside the sac's cells.[^1][^2] The card's picture of a sealed sac is simplified: the source calls "sac of juice" misleading, so the card now says the juice is shut inside tiny cells.
 - Wash your hands and rinse the fruit under running water before preparing it.[^3][^4] The source says no soap or produce wash for the fruit, so the card says only "rinse".
-- A spoon crushes the cells, so the juice runs out onto the napkin, and juice squirts out the same way when you bite a segment: unable to verify, no allowed source found that describes the cells breaking.
+- Pressing brings the juice out of the cells of a fruit, on the napkin and in a citrus juicer.[^5] The picture of round cells and open cells is simplified. The source does not say how the cells break, so the card does not either. How dry a whole wiped sac leaves the paper is an observation to confirm in a trial, so the card says "almost dry".
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Cucumber juice*. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the steps, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Clarify how to compare juice sacs on dry spots and record drops.
 - **v2.0** — Add family play and discovery tasks to *Inside a mandarin* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the juice sac steps, prediction and reason.
@@ -36,3 +37,5 @@ The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dim
 [^3]: Safe recipe style guide, Health Canada. <https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/education/safe-recipe-style-guide.html>. "Wash hands with soap and warm water" Fetched 2026-12-20.
 
 [^4]: Safe recipe style guide, Health Canada. <https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/education/safe-recipe-style-guide.html>. "under cool running water just before eating, even if you plan to peel them." Fetched 2026-12-20.
+
+[^5]: Fruit and vegetable processing, chapter 8, Food and Agriculture Organization of the United Nations. <https://www.fao.org/4/V5030e/V5030E0o.htm>. "obtained by the extraction of cellular juice from fruit, this operation can be done by pressing or by diffusion." Fetched 2026-12-24.

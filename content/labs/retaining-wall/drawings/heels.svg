@@ -1,15 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="660" height="155" viewBox="0 0 660 155" role="img" aria-labelledby="title">
-  <title id="title">Side sections of three walls, showing the sand pushing sideways on the wall and downward on each foot</title>
-  <g stroke="#704d35" stroke-width="2.4" stroke-linejoin="round">
-    <path d="M64 45H75V115H64Z M284 45H295V115H284Z M504 45H515V115H504Z" fill="#946245"/>
-    <path d="M295 107H332V115H295Z M515 107H589V115H515Z" fill="#dd9c47"/>
-    <path d="M75 61Q103 61 125 86L150 113H75Z M295 61Q323 61 345 86L370 107H295Z M515 61Q543 61 565 86L590 107H515Z" fill="#e7bc7d" stroke="#b58852"/>
-    <path d="M295 107V88L318 107Z M515 107V88L538 107Z" fill="#b47e57"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 168" stroke-linecap="round" stroke-linejoin="round">
+  <title>Sand pushes each wall sideways and presses down on each foot</title>
+  <path d="M40 105H178" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M72.3 31.0Q80.3 31.0 97.4 49.3L172.6 104H72.3Z" fill="#F3D48A" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="65.44" y="12.8" width="8.208" height="91.2" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M118 55.8L80 55.8M88.25 61.45L80 55.8L88.25 50.15" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M260 105H398" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M292.3 31.0Q300.3 31.0 317.4 49.3L392.6 104H292.3Z" fill="#F3D48A" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="292.28" y="94.88" width="34.2" height="9.12" rx="0" fill="#F6B45C" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M292.3 94.9H326.5L292.3 60.7Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="285.44" y="12.8" width="8.208" height="91.2" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M338 55.8L300 55.8M308.3 61.45L300 55.8L308.3 50.15" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M311.7 74L311.7 92M316.7 84.57L311.7 92L306.6 84.57" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M292.3 120L326.5 120M292.3 114L292.3 126M326.5 114L326.5 126" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="309.38" y="162" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">3 cm</text>
   </g>
-  <path d="M54 115H179 M274 115H399 M494 115H619" stroke="#35516a" stroke-width="3"/>
-  <path d="M125 86H81 M345 86H301 M565 86H521 M323 73V103 M545 73V103" fill="none" stroke="#2159a2" stroke-width="3"/>
-  <path d="M77 86 87 80V92Z M297 86 307 80V92Z M517 86 527 80V92Z M323 107 317 97H329Z M545 107 539 97H551Z" fill="#2159a2"/>
-  <text x="110" y="38" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="42" fill="#293b50">0 cm</text>
-  <text x="330" y="38" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="42" fill="#293b50">3 cm</text>
-  <text x="550" y="38" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="42" fill="#293b50">6 cm</text>
+  <path d="M480 105H618" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M512.3 31.0Q520.3 31.0 537.4 49.3L612.6 104H512.3Z" fill="#F3D48A" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="512.28" y="94.88" width="68.4" height="9.12" rx="0" fill="#F6B45C" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M512.3 94.9H546.5L512.3 60.7Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="505.44" y="12.8" width="8.208" height="91.2" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M558 55.8L520 55.8M528.3 61.45L520 55.8L528.3 50.15" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M531.7 74L531.7 92M536.7 84.57L531.7 92L526.6 84.57" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M563.6 74L563.6 92M568.7 84.57L563.6 92L558.5 84.57" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M512.3 120L580.7 120M512.3 114L512.3 126M580.7 114L580.7 126" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="546.48" y="162" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">6 cm</text>
+  </g>
 </svg>

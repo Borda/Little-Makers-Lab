@@ -1,14 +1,17 @@
-version: v3.0
+version: v4.0
 model: stick-catapult
 views:
-  preview: { position: [16, -35, 29], target: [15, 0, 3.2], scale: 36, size: [1440, 880] }
-  lab: { position: [14, -48, 37], target: [16, 0, 3.2], scale: 41, size: [1440, 760] }
+  preview: { position: [16, -34, 26], target: [-3, 0, 0.5], scale: 34, size: [1440, 880] }
+  lab: { position: [16, -34, 26], target: [-3, 0, 0.5], scale: 36, size: [1440, 700] }
 minutes: 35
-age: 9–12
+age: 7–12
+next: vibrating-ruler
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: A / B
 comparison: drawings/compare.svg
-craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,4 +1,4 @@
-# Centimetres. The example marks illustrate one possible track.
+# Centimetres. The first mark is the zero dot. The later ones only prove that a track fits on the sheet.
 paper: [29.7, 21, 0.02]
 tape: [4, 1.8, 0.02]
 pencil_length: 8
@@ -7,3 +7,4 @@ pencil_x: -10
 clay_radius: 2
 clay_height: 1.6
 marks: [[6.5, 2.45], [6.4, 1.62], [6.38, 0.81], [6.37, 0]]
+guess: [9.8, -1]

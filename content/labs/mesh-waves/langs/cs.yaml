@@ -1,29 +1,48 @@
 title: Pohyblivé vlny ze síťky
-question: 🔮 Odhadni – Jak se změní mezery mezi vlnami, když síťku pootočíš víc?
+question: 🔮 Odhadni – Jak se změní mezery mezi tmavými pásy, když síťku pootočíš víc?
 materials:
-  - item: 🧵 2 kusy stejné plastové síťky
+  - item: 🥅 2 kusy stejné plastové síťky
     detail: 10 × 10 cm, pravidelná oka
   - item: 📄 Bílý papír A5
     alternative: přeložený A4
+  - item: 🟨 Lepicí páska
+    detail: 2 kousky po 3 cm
 tools:
   - item: ✂️ Nůžky pro dospělého
   - item: 📏 Pravítko
   - item: ✏️ Tužka
 steps:
-  - 🧑 Popros dospělého o dva stejné díly síťky. Na bílém papíře srovnej jejich oka.
-  - Vyber, který pás budeš sledovat. Vpravo označ horní roh a 1 cm a 2 cm pod ním udělej rysky. Zapiš tipy.
-  - Drž levý horní roh. Pravý horní roh vrchní síťky natoč postupně k oběma ryskám.
-  - ✅ Shora změř a zapiš rozestup pásů uprostřed. Bez pásů dej pomlčku.
-rows: [Pokles rohu, Tip, Rozestup (cm)]
+  - 🧑 Dospělý vystřihne dva čtverce síťky. Jeden přilep 🟨 páskou za dolní rohy na papír.
+  - Vedle pravého horního rohu nakresli rysku. Další dvě přidej 1 cm a 2 cm pod ni. Zapiš tipy.
+  - Polož druhou síťku přesně na první. Drž levý horní roh. Pravý stáhni k rysce 1 cm, potom 2 cm.
+  - ✅ U každé rysky změř mezeru od středu tmavého pásu ke středu dalšího. Bez pásů napiš pomlčku.
+rows: [Pokles rohu, Můj tip, Mezera (mm)]
 variants: [0 cm, 1 cm, 2 cm]
-reason: Kde se vlákna kryjí, prosvítá víc papíru. Světlá a tmavá místa tvoří vlny.
-help: Nastříhejte zbytek plastové okenní síťky. Díl s ostrým okrajem vyměňte. Pracujte na stole v rozptýleném světle.
+reason: Kde vlákno leží na vlákně, je víc světla. Kde kryje díru, je tmavý pás. Když otočíš víc, střídá se to častěji, proto jsou pásy blíž. Vyšel ti tip? Zkus i dvě vrstvy záclony.
+help: Zbytek okenní síťky stříhejte podél vláken. Díl s ostrým okrajem vyměňte. Pracujte u stolu, ne v ostrém světle.
 challenges:
-  - Ukaž, kam pluje tvá „vlna“.
-  - O kolik se liší rozestupy pásů?
-  - Tipni rozestup v půli mezi ryskami. Drž roh. Otoč do půli a změř.
+  child: Porovnej mezery u 1 cm a 2 cm. O kolik mm se liší?
+  teen: Nakresli vlastní rysku, nejvýš 3 cm pod první. Tipni mezeru a změř ji.
+easier: Jen pomalu otáčej síťku a ukazuj, kam pásy plují.
+next: Dva vzory udělaly třetí. Co když se jeden roztočí?
 how: 🛠️ Připrav síťky
-why: 💡 Pochop vlny
-test: 🧪 Porovnej pásy
+why: 💡 Pochop pásy
+test: 🧪 Porovnej mezery
 improve: 🚀 Zkus víc
 gap: Strana síťky
+construction:
+  - [
+      "Přilep a označ",
+      "Přejeď okem okraje síťky. Je některý ostrý? Popros o jiný díl. Polož síťku na 📄 papír a přilep dolní rohy. Horní nech volné. Vedle pravého horního rohu nakresli rysku. Pak přidej další vždy o 1 cm níž. Máš tři rysky?",
+    ]
+  - [
+      "Srovnej vlákna",
+      "Polož druhou síťku na první, roh na roh. Posouvej ji, až vlákna leží na vláknech a tmavé pásy zmizí. Vpravo nahoře ukazuje roh na první rysku. To je 0 cm.",
+    ]
+  - [
+      "Otoč, pusť a změř",
+      "Prstem drž levý horní roh. Druhou rukou stáhni pravý roh k rysce 1 cm a obě ruce zvedni. Dívej se shora doprostřed. Polož 📏 nulu na střed tmavého pásu a přečti, kde je střed dalšího. Stejně změř 2 cm.",
+    ]
+checks:
+  - ["Pásy vidíš už u první rysky", "Síťky ještě neleží vlákno na vlákně. Pootoč vrchní, až pásy zmizí."]
+  - ["Pásy jsou pokroucené", "Vrchní síťka se zvedá. Uhlaď ji dlaní, ať leží celá na spodní."]

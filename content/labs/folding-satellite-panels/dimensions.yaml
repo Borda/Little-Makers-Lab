@@ -7,3 +7,6 @@ foot: 2
 socket_x: 9
 socket_y: [0, 4]
 socket: [1, 3, 0.1]
+# The folded panels hang 0.9 cm out from the box, the scale starts at its front corner.
+flap: 0.9
+scale: 10

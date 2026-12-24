@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: two-joint-excavator
 views:
-  preview: { position: [15, -45, 37], target: [0, 0, 5], scale: 37, size: [1160, 680] }
-  lab: { position: [15, -45, 37], target: [0, 0, 5], scale: 40, size: [1160, 580] }
-minutes: 75
+  preview: { position: [20, -48, 32], target: [4, 0, 4], scale: 46, size: [1440, 900] }
+  lab: { position: [19, -48, 30], target: [4, 0, 3.8], scale: 48, size: [1440, 740] }
+minutes: 90
 age: 10–12
+next: two-lever-digger
 difficulty: advanced
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: A + B
 comparison: drawings/trials.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

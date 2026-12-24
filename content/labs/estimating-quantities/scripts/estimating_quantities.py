@@ -87,7 +87,7 @@ def assemble() -> None:
     bpy.context.collection.objects.link(cup)
     cup.location = (-9.5, 0, 0)
     radius, height = d["cap_diameter"] / 2, d["cap_height"]
-    gold = material("Sunflower plastic", (1, 0.44, 0.012), (24, 24, 24), 0.003, 0.37)
+    blue = material("Blue plastic", (0.08, 0.36, 0.8), (24, 24, 24), 0.003, 0.37)
     profile = [
         (radius - t, height - t),
         (radius - t, 0),
@@ -96,7 +96,7 @@ def assemble() -> None:
         (radius - 0.045, height - 0.025),
         (radius - 0.12, height),
     ]
-    cap_mesh = _shell("Ribbed cap", profile, gold, fluted=True)
+    cap_mesh = _shell("Ribbed cap", profile, blue, fluted=True)
     caps = []
     for i in range(24):
         layer, slot = divmod(i, 7)
@@ -112,7 +112,7 @@ def assemble() -> None:
         row, column = divmod(i, 5)
         cap.location = (5.5 + (column - 2) * pitch, (row - 0.5) * pitch - 1.3, 0)
     _check_fit(cup, caps, 10, d)
-    teal = material("Teal worktop", (0.018, 0.22, 0.24), (1, 13, 9), 0.008)
-    box("Table", (0, 0, -1), (150, 150, 2), teal, 0.1)
+    cream = material("Cream worktop", (0.72, 0.52, 0.3), (1, 13, 9), 0.008)
+    box("Table", (0, 0, -1), (150, 150, 2), cream, 0.1)
     light((-16, -14, 33), (0, 0, 3), 11000, 19)
     light((17, 8, 24), (0, 0, 3), 6000, 16)

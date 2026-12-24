@@ -1,24 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke="#1b4052" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
-  <rect x="58" y="132" width="105" height="73" rx="2" fill="#dea568" stroke="#1b4052" stroke-width="3"/>
-  <path d="M163 132L179 119V191L163 205Z" fill="#b47244" stroke="#1b4052" stroke-width="3" />
-  <path d="M58 132L74 119H179L163 132Z" fill="#facf94" stroke="#1b4052" stroke-width="3" />
-  <path d="M182 151Q191 203 216 205H340Q363 203 378 151Z" fill="#358476" stroke="#1b4052" stroke-width="3" />
-  <ellipse cx="280" cy="151" rx="98" ry="15" fill="#acdcd7" stroke="#1b4052" stroke-width="3"/>
-  <g transform="translate(119 17) scale(.8)">
-  <path d="M-55 0V140Q0 154 55 140V0Z" fill="#e5f7fb" stroke="#1b4052" stroke-width="3" />
-  <ellipse cx="0" cy="0" rx="55" ry="10" fill="#ffffff" stroke="#1b4052" stroke-width="3"/>
-  <path d="M-45 19V115" fill="none" stroke="#ffffff" stroke-width="6" />
-  <ellipse cx="47" cy="131" rx="3" ry="3" fill="#1b4052" stroke="#1b4052" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Stick on an upright strip and mark the start line at eleven centimetres</title>
+  <path d="M114.0 23.6V183.2A62.7 12.5 0 0 0 239.4 183.2V23.6Z" fill="#EDF6FA"/>
+  <path d="M114.0 183.2A62.7 12.5 0 0 1 239.4 183.2" fill="none" stroke="#A9C4D6" stroke-width="1.32"/>
+  <path d="M114.0 23.6V183.2A62.7 12.5 0 0 0 239.4 183.2V23.6" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <ellipse cx="176.7" cy="23.6" rx="62.7" ry="12.5" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M125.3 53.2V103.4" fill="none" stroke="#FFFFFF" stroke-width="2.86"/>
+  <path d="M230.3 188.5L232.0 187.9L233.5 187.3L234.9 186.7L236.1 186.1L237.1 185.4L237.9 184.7L238.6 184.1L239.0 183.4L239.3 182.7L239.4 182.0L239.4 161.5L239.3 162.2L239.0 162.9L238.6 163.5L237.9 164.2L237.1 164.9L236.1 165.5L234.9 166.2L233.5 166.8L232.0 167.4L230.3 168.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.76"/>
+  <path d="M230.3 188.5L217.8 194.8V174.3L230.3 168.0Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.76"/>
+  <path d="M165.8 190.9L168.0 191.0L170.1 191.1L172.3 191.1L174.5 191.1L176.7 191.1L178.9 191.1L181.1 191.1L183.3 191.1L185.4 191.0L187.6 190.9L187.6 45.0L185.4 45.1L183.3 45.2L181.1 45.2L178.9 45.2L176.7 45.2L174.5 45.2L172.3 45.2L170.1 45.2L168.0 45.1L165.8 45.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.76"/>
+  <path d="M166.9 70.1H186.5" fill="none" stroke="#153449" stroke-width="2.75"/>
+  <rect x="190.4" y="24.7" width="25.1" height="171" rx="1.5" fill="#CDE9FB" stroke="#1F4E86" stroke-width="1.76"/>
+  <path d="M190.4 184.3h6.8M190.4 172.9h6.8M190.4 161.5h6.8M190.4 150.1h6.8M190.4 138.7h10.8M190.4 127.3h6.8M190.4 115.9h6.8M190.4 104.5h6.8M190.4 93.1h6.8M190.4 81.7h10.8M190.4 70.3h6.8M190.4 58.9h6.8M190.4 47.5h6.8M190.4 36.1h6.8" fill="none" stroke="#1F4E86" stroke-width="1.32"/>
+  <g data-symbol="supplies/pen" transform="translate(151.231 40.4) scale(-1.15 1.15)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10.7 49.9L6.4 54.2Q4.3 56.3 6 58T9.8 57.6L14.1 53.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="#F4F8FA"/>
+<path d="M12.6 53.3L21.1 46.3L24 49.1L14.1 54.7Z" fill="#D3E0E7"/>
+<path d="M9.3 49.9L14.9 40L24 49.1L14.1 54.7Z" fill="none" stroke="#4A6273"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#45B8AC"/>
+<path d="M21.8 47L58.6 10.2L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="#2E968B"/>
+<path d="M19.9 32.3L36.8 15.3L48.7 27.2L31.7 44.1Z" fill="#F4F8FA"/>
+<path d="M28.2 40.6L45.2 23.6L48.7 27.2L31.7 44.1Z" fill="#D3E0E7"/>
+<path d="M19.9 32.3L31.7 44.1M36.8 15.3L48.7 27.2" fill="none" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M42.2 15L47.9 9.4" fill="none" stroke="#B5EBE3"/>
+<path d="M13.5 38.6L47.4 4.7Q50.3 1.9 53.1 4.7L59.3 10.9Q62.1 13.7 59.3 16.6L25.4 50.5Z" fill="none" stroke="#0B5A55"/>
+</g>
+</g>
+<!-- end supplies/pen -->
   </g>
-  <rect x="148" y="113" width="17" height="18" rx="2" fill="#ffd263" stroke="#1b4052" stroke-width="3"/>
-  <path d="M79 41V126Q113 133 146 126V110H159V41Z" fill="#80d6eb" stroke="none" stroke-width="3" />
-  <ellipse cx="119" cy="41" rx="40" ry="6" fill="#80d6eb" stroke="#1265ae" stroke-width="2"/>
-  <rect x="117" y="24" width="17" height="103" rx="2" fill="#ffd263" stroke="#1b4052" stroke-width="3"/>
-  <path d="M114 42H137" fill="none" stroke="#1b4052" stroke-width="4" />
-  <path d="M69 41H54V130H69" fill="none" stroke="#1265ae" stroke-width="2" />
-  <text x="248" y="66" text-anchor="middle" fill="#1b4052" stroke="none" font-family="Noto Sans" font-weight="bold" font-size="26">11 cm</text>
-  <path d="M199 42L146 42" fill="none" stroke="#1265ae" stroke-width="5" />
-  <g transform="translate(146 42) rotate(180.00)">
-  <path d="M0 0L-14 -7V7Z" fill="#1265ae" stroke="#1265ae" stroke-width="3" />
+  <path d="M216.6 70.3H262M216.6 195.7H262" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M262 195.7L262 70.3M256 195.7L268 195.7M256 70.3L268 70.3" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="318" y="134" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">11 cm</text>
   </g>
 </svg>

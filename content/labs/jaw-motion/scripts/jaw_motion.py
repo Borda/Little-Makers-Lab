@@ -33,17 +33,37 @@ _HEAD = (
 )
 _EAR = ((-1.6, 0.05), (-2.4, 0.3), (-2.7, 1.7), (-2.15, 2.2), (-1.5, 1.9), (-1.5, 1.2), (-1.9, 1))
 _JOINT = (-1.05, 0.85)
+_CHIN = (2.55, -3.2)
 _JAW = (_JOINT, (-1.3, -1.55), (-0.6, -2.75), (0.95, -3.4), (2.4, -3.35), (3.0, -2.55), (2.8, -1.35), (2.9, -0.3))
+
+
+def _smooth(points: tuple) -> list[tuple[float, float]]:
+    """Round a stroke like a drawn line while it still passes through every given point."""
+    if len(points) < 3:
+        return list(points)
+    padded = (points[0], *points, points[-1])
+    line = []
+    for a, b, c, d in zip(padded, padded[1:], padded[2:], padded[3:]):
+        for step in range(8):
+            t = step / 8
+            line.append(
+                tuple(
+                    q + t * (r - p) / 2 + t * t * (p - 2.5 * q + 2 * r - s / 2) + t**3 * (1.5 * (q - r) + (s - p) / 2)
+                    for p, q, r, s in zip(a, b, c, d)
+                )
+            )
+    return [*line, points[-1]]
 
 
 def _stroke(name: str, points: tuple, origin: float, z: float, ink: bpy.types.Material, width: float) -> None:
     """Place rounded pencil strokes just over the paper surface."""
+    line = _smooth(points)
     curve = bpy.data.curves.new(name, "CURVE")
     curve.dimensions = "3D"
     curve.bevel_depth = width
     spline = curve.splines.new("POLY")
-    spline.points.add(len(points) - 1)
-    for vertex, (x, y) in zip(spline.points, points):
+    spline.points.add(len(line) - 1)
+    for vertex, (x, y) in zip(spline.points, line):
         vertex.co = (x + origin, y, z, 1)
     obj = bpy.data.objects.new(name, curve)
     bpy.context.collection.objects.link(obj)
@@ -128,21 +148,21 @@ def assemble() -> None:
     d = dimensions()
     _check_sketch(d)
     paper = material("Warm sketch paper", (0.89, 0.84, 0.70), (22, 23, 16), 0.009)
-    ink = material("Blue pencil line", (0.045, 0.115, 0.235), (18, 19, 2), 0.006)
+    ink = material("Blue pencil line", (0.02, 0.055, 0.13), (18, 19, 2), 0.006)
     teal = material("Teal joint mark", (0.025, 0.31, 0.30), (18, 19, 2), 0.006)
     table = material("Blue linoleum worktop", (0.07, 0.25, 0.30), (0.25, 1.7, 12), 0.018)
     thickness = d["paper_size"][2]
     box("Sketch paper", (d["paper_x"], 0, thickness / 2), tuple(d["paper_size"]), paper, 0.005)
     box("Table", (0, 0, -1), (160, 150, 2), table, 0.2)
     for name, points in (("Head contour", _HEAD), ("Ear", _EAR), ("Lower jaw", _JAW)):
-        _stroke(name, points, d["paper_x"], thickness + 0.025, ink, 0.055)
-    _stroke("Eye", ((0.75, 2.4), (1.28, 2.45)), d["paper_x"], thickness + 0.025, ink, 0.045)
-    joint_x, joint_y = _JOINT
-    bpy.ops.mesh.primitive_cylinder_add(
-        vertices=48, radius=0.24, depth=0.02, location=(d["paper_x"] + joint_x, joint_y, thickness + 0.01)
-    )
-    bpy.context.object.name = "Joint location marked on paper"
-    bpy.context.object.data.materials.append(teal)
+        _stroke(name, points, d["paper_x"], thickness + 0.025, ink, 0.085)
+    _stroke("Eye", ((0.75, 2.4), (1.28, 2.45)), d["paper_x"], thickness + 0.025, ink, 0.07)
+    for name, (x, y) in (("Joint dot", _JOINT), ("Resting chin dot", _CHIN)):
+        bpy.ops.mesh.primitive_cylinder_add(
+            vertices=48, radius=0.3, depth=0.02, location=(d["paper_x"] + x, y, thickness + 0.01)
+        )
+        bpy.context.object.name = name
+        bpy.context.object.data.materials.append(teal)
     _pencil(d)
     light((-20, 7, 41), (0, 0, 0), 18000, 25)
     light((17, -19, 32), (0, 0, 0), 6500, 26)

@@ -1,27 +1,35 @@
 title: Čelo ledovce
 question: 🔮 Odhadni – Kam se posune tmavý kamínek, když se ledovec rozjede?
 materials:
-  - item: 🟤 Hrouda těsta široká 6 cm
+  - item: 🟤 Hrouda těsta
+    detail: jako mandarinka
     alternative: plastelína
-  - item: 🧱 5 kamínků (1 tmavý)
+  - item: 🪨 5 kamínků (1 tmavý)
     detail: asi 1 cm
-  - item: 📄 Papír a 2 alobalové válečky
+  - item: 📄 Papír
+    detail: 26 × 13 cm
+  - item: 🩶 Alobal
+    detail: 2 kusy 30 × 30 cm a proužek
 tools:
-  - item: 🍽️ Tác asi 26 × 13 cm
-  - item: 📏 Pravítko a tužka
+  - item: 🍽️ Tác
+    detail: aspoň 27 × 14 cm
+  - item: 📏 Pravítko
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky
 steps:
-  - Vylož tác papírem. Válečky dej 8 cm od sebe. Narýsuj čáry pro 0, 5 a 10 cm.
-  - 🧑 Dej těsto na start. Kamínky rozlož jako na obrázku. Označ jejich místa. Označ cíl tmavého kamínku.
-  - Tipni si posun tmavého. Posuň čelo o 0, 5 nebo 10 cm a zvedni těsto kolmo.
-  - ✅ Zapiš posun tmavého v cm. Hledej hráz. Vrať vše na start. Těsto znovu vytvaruj.
+  - Narýsuj na papír čáry 0, 5 a 10. Dej ho na tác. Z alobalu udělej dva válečky a polož je 8 cm od sebe.
+  - 🧑 S dospělým dej čelo těsta k čáře 0 a rozlož kamínky. Každý obkresli.
+  - Zapiš tip pro tmavý kamínek. Dotlač čelo k čáře. Při 0 cm ho nech stát. Zvedni těsto rovně nahoru.
+  - ✅ Změř, jak daleko je tmavý kamínek od středu svého kroužku. Pak vrať vše na start a uhlaď čelo.
 rows: [Posun čela, Můj tip (cm), Kamínek (cm)]
 variants: [0 cm, 5 cm, 10 cm]
-reason: Čelo ledovce tlačí kamení před sebou, proto se před ním nahrne hráz. Když led roztaje, hráz zůstane a říká se jí čelní moréna. Stejně se hromadí sníh před sněžným pluhem.
-help: U stolu hlídejte kamínky. Spadnou-li, zastavte a najděte je. Těsto nejezte.
+reason: Čelo se ke kamínku nejdřív muselo dostat. Pak ho tlačilo, proto se před ním nahrnula hráz. Vyšel ti tip? Skutečný ledovec teče vlastní vahou. Když roztaje, zůstane hráz, čelní moréna. Tak hrne hlínu i buldozer.
+help: Předem utrhněte alobal. Kamínky hlídejte, malé dítě se jimi může udusit. Spadnou-li, zastavte a najděte je. Těsto nejezte.
+easier: Mladší pomocník ukáže prstem, kde tmavý kamínek skončí.
+next: Led hrnul kamínky. Kde nechá zrnka písku vítr?
 challenges:
-  - Ukaž cíl a dojezd.
-  - O kolik dál se posunul tmavý kamínek při delší jízdě?
-  - Přesuň kámen ke kraji. Tipni jeho posun při 5 cm jízdy a porovnej s B.
+  child: O kolik centimetrů se liší cesta čela a cesta tmavého kamínku?
+  teen: Vytvaruj čelo do špičky. Tipni si, kam se kamínky rozjedou, a zkus 5 cm.
 how: 🛠️ Postav údolí
 why: 💡 Pochop vznik hráze
 test: 🧪 Vyzkoušej tři posuny
@@ -29,18 +37,33 @@ improve: 🚀 Vylepši model
 gap: Šířka údolí
 construction:
   - [
-      "Vylož údolí",
-      "Na dno tácu polož papír a uhlaď ho. Podél dlouhých stran polož alobalové válečky. Na obou koncích mezi jejich vnitřními kraji naměř 8 cm.",
+      "Narýsuj tři čáry",
+      "Vystřihni papír 26 × 13 cm. Od jeho krátkého kraje odměř 7, 12 a 17 cm. Udělej tečky u obou dlouhých stran. Spoj je třemi čarami. Čáry pojmenuj 0, 5 a 10. Od jedné ke druhé je 5 cm.",
     ]
   - [
-      "Vyznač tři čáry",
-      "Od levého konce válečků odměř 6 cm a přes údolí narýsuj startovní čáru 0. Od ní odměř doprava 5 a 10 cm. V obou místech udělej další čáru.",
+      "Postav údolí",
+      "Polož papír na tác. Každý kus alobalu zmuchlej do válečku dlouhého 24 cm. Polož válečky podél dlouhých stran papíru. Mezi nimi nech všude 8 cm.",
     ]
   - [
       "Vytvaruj ledovec",
-      "Z těsta udělej bochánek dlouhý 6 cm a široký 6 cm. Vpravo ho zplošti do rovného čela. Přilož čelo k nule. Mezi těstem a každým válečkem nech 1 cm.",
+      "Z těsta udělej bochánek 6 × 6 cm, vysoký 2 až 3 cm. Polož ho mezi krátký kraj a čáru 0. Dlaní srovnej ploché čelo přesně na čáru. U válečků nech mezery 1 cm.",
     ]
   - [
       "Rozmísti kamínky",
-      "🧑 S dospělým dej 2 cm před čelo tři kamínky, tmavý doprostřed. O další 2 cm dál dej dva naproti mezerám. Obkresli je tužkou, ať je umíš vrátit.",
+      "🧑 S dospělým udělej 2 cm před čelem tři tečky. O další 2 cm dál udělej dvě tečky naproti mezerám. Na každou polož kamínek, tmavý doprostřed první řady. Každý obkresli tužkou.",
     ]
+  - [
+      "Dotlač čelo k čáře",
+      "Jednou rukou přidrž papír. Druhou tlač těsto zezadu, pomalu a rovně. Zastav, až se čelo dotkne čáry 5. V další jízdě ho dotlač k čáře 10. Při 0 cm netlač.",
+    ]
+  - [
+      "Zvedni ledovec",
+      "Pohled zepředu. Chyť těsto za oba boky, ne za čelo. Zvedni ho rovně nahoru. Kamínky zůstanou ležet.",
+    ]
+  - [
+      "Změř cestu kamínku",
+      "Přilož nulu pravítka ke středu prázdného kroužku. Pravítko míří podél údolí. Přečti nejbližší celý centimetr u středu tmavého kamínku. Zapiš ho. Po poslední jízdě spočítej všech 5 kamínků.",
+    ]
+checks:
+  - ["Kamínek visí na těstě", "Vrať vše na start. Zakryj čelo hladkým proužkem alobalu. Nech ho tam při všech jízdách."]
+  - ["Ledovec se stočil", "Vrať vše na start. Tlač pomaleji a přesně uprostřed zadní strany."]

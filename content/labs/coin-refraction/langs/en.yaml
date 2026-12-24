@@ -1,28 +1,52 @@
 title: Refraction in a bowl
-question: 🔮 Predict – Will the coin appear when you add water?
+question: 🔮 Predict – What will you see of the hidden coin as water is added?
 materials:
   - item: 💧 Cold water
-  - item: 🟨 Tape, 🧾 napkin
+    detail: about half a litre
+  - item: 🟨 Masking tape, 🧾 napkin
 tools:
   - item: 🥣 Opaque plastic bowl
-    detail: inside about 12 cm wide, at least 5 cm deep
-  - item: 🧰 Coin, 📏 ruler
+    detail: Ø 12 cm, 5 cm deep
+  - item: 🪙 Coin, 📏 ruler, 🖊️ permanent marker
   - item: 🥛 Cup, 🍽️ rimmed tray
 steps:
-  - Guess the first clue to the treasure. Set the bowl on the tray. Tape the coin to the middle of the dry base. Write your guesses.
-  - Rest your chin on your fists. Slide back till the rim hides the coin. Keep your chin there.
-  - 🧑 An adult pours slowly down the far wall to 2 cm, then 4 cm deep.
-  - ✅ At each depth, record how much you see. All, part or none?
-rows: [Depth, My prediction, I can see]
+  - Mark 🟨 tape 2 cm and 4 cm from its end. Stick it inside the bowl, that end down. Tape down the coin in the middle.
+  - "Write your guesses: all, part or none. Set the bowl on the tray. Rest your chin on your fists. Move back. As soon as the coin is hidden, stop and keep still."
+  - 🧑 An adult slowly pours water down the far wall. Say stop at the 2 cm mark.
+  - ✅ Say how much of the coin you see. Repeat at the 4 cm mark. Write the results and wipe up spills.
+rows: [Depth, My guess, I see]
 variants: [0 cm, 2 cm, 4 cm]
-reason: Light from the coin bends at the water surface and passes over the rim to your eye.
-help: Pour and measure the water. Stop and wipe the table if water spills. Keep the coin away from toddlers.
+reason: Without water the rim blocked the path from coin to eye. Light bends at the water surface, so it clears the rim. Was your guess right? Dip a teaspoon in a glass of water. What shows from the side?
+help: Pour the water. Stop and wipe up spills. Keep the coin away from toddlers.
 challenges:
-  - Call out when the treasure first shows.
-  - At which depth do you see the whole coin?
-  - Guess what shows at 3 cm. Start with a dry bowl. Keep your view.
+  child: Start dry. Say stop once you see the whole coin. Measure the depth.
+  teen: Move 10 cm further back. Start dry. Guess the result at 4 cm. Test it.
+easier: Skip the marks. An adult pours slowly and you call out what you see.
+next: Water bent the light. Can warm air do it too?
 how: 🛠️ Hide the coin
 why: 💡 Understand refraction
 test: 🧪 Watch the coin
 improve: 🚀 Improve the observation
-gap: Greatest water depth
+gap: Bowl width
+construction:
+  - [
+      "Mark the depth on tape",
+      "Tear off 5 cm of 🟨 tape and lay it by the 📏 ruler. Put the end of the tape exactly at zero. Use the 🖊️ marker to draw lines at 2 cm and 4 cm. Stick the tape to the inside wall of the bowl. The end that was at zero goes to the base. Does it touch?",
+    ]
+  - [
+      "Tape the coin down",
+      "Roll a bit of tape into a ring, sticky side out. Put it in the middle of the dry, flat base. Press the coin onto it. Nudge the coin with a finger. Does it stay in place?",
+    ]
+  - [
+      "Find the place for your eyes",
+      "Set the bowl on the tray 40 cm from the table edge. The marks are on the wall opposite you. Put your fists on the table and your chin on top. Slowly move back, fists too. Still see a bit of the coin? Keep going. Has the last bit gone? Stop at once.",
+    ]
+checks:
+  - [
+      "You see the coin before any water",
+      "The bowl is too close. Move back until the coin is hidden. Out of table? Push the tray further away.",
+    ]
+  - [
+      "Your head came up during the pour",
+      "Do not count this result. Pour out the water, dry the bowl and move back again until the coin is hidden.",
+    ]

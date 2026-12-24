@@ -1,13 +1,17 @@
-version: v2.1
+version: v3.0
 model: hanging-hammer
 views:
-  preview: { position: [15, -72, 39], target: [0, 0, 10], scale: 54, size: [1440, 880] }
-  lab: { position: [12, -85, 39], target: [0, 0, 11], scale: 59, size: [1440, 740] }
-minutes: 20
-age: 8–12
+  preview: { position: [-5, -72, 34], target: [0, 0, 10], scale: 54, size: [1440, 880] }
+  lab: { position: [-6, -85, 37], target: [0, 0, 11], scale: 59, size: [1440, 740] }
+minutes: 30
+age: 7–12
+next: stick-catapult
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 30 cm
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

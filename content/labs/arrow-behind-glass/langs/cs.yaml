@@ -1,27 +1,59 @@
 title: Šipka za sklenicí
-question: 🔮 Odhadni – Kam míří šipka za sklenicí s vodou?
+question: 🔮 Odhadni – Kam bude mířit šipka, když se na ni podíváš přes sklenici s vodou?
 materials:
-  - item: 📄 2 kusy kartonu 8 × 12 cm
-  - item: 💧 Voda po značku ve výšce 7 cm
+  - item: 📄 2 čtvrtky 8 × 12 cm
+  - item: 🟨 Papírová páska, 🧾 ubrousek
+  - item: 💧 Voda
+    detail: asi čtvrt litru
 tools:
-  - item: 🥛 Hladká rovná sklenice Ø 7 cm
-  - item: 📏 Pravítko a fix
-  - item: ✂️ Nůžky pro dospělého
+  - item: 🥛 Hladká sklenice Ø 7 cm
+    detail: s rovnými stěnami, vysoká 10 cm
+  - item: 📏 Pravítko 30 cm, 🖊️ fix
+  - item: ✂️ Dětské nůžky, 🫗 džbánek
 steps:
-  - Karty přehni 4 cm od kratší hrany. Na první nakresli tajnou šipku širokou 2,5 cm se středem 4 cm nad stolem.
-  - 🧑 Dospělý do druhé karty vystřihne čtverec 1 × 1 cm se středem 4 cm nad stolem. Postav ji 35 cm před sklenici.
-  - Šipku otoč k průzoru a srovnej ji za střed sklenice. Dívej se jedním okem ve výšce průzoru. Posouvej jen šipku na 2, 10 a 20 cm od zadní stěny sklenice.
-  - 🧑 Dospělý dolije do výšky 7 cm. Zopakuj odstupy. ✅ Zapiš „vlevo“, „vpravo“ nebo „neostrá“. S dospělým vodu vylij.
-rows: [Odstup, Prázdná, S vodou]
-variants: [2 cm, 10 cm, 20 cm]
-reason: Voda ve sklenici ohne paprsky. Když se cestou k oku zkříží, šipka vypadá obráceně. Podobně může obraz převrátit lupa.
-help: Dospělý vystřihne průzor a zachází se sklenicí. Pracujte dál od kraje stolu a utřete rozlitou vodu.
+  - Na čtvrtce ohni dozadu patku 4 cm. Nakresli tlustou šipku. Vyber, kam míří.
+  - Druhou čtvrtku přelož napůl. V ohybu vystřihni malý průzor. Na sklenici přilep pásku 7 cm vysoko.
+  - Srovnej do řady průzor, sklenici a šipku. Klekni si a dívej se průzorem jedním okem. Dej šipku na 0, 5 a 10 cm od skla. Míří pořád stejně?
+  - Nakresli tipy. 🧑 Dospělý nalije vodu k pásce. ✅ Znovu projdi 0, 5 a 10 cm a nakresli, co vidíš.
+rows: [Od skla, Můj tip, S vodou]
+variants: [0 cm, 5 cm, 10 cm]
+reason: Oblá sklenice s vodou ohýbá světlo. Když je šipka dost daleko, světlo z jejích konců se cestou k oku zkříží. Konce si tak vymění místo. Vyšel ti tip? Najdi přes sklenici kliku dveří. Na které je straně?
+help: Sklenici postavte, naplňte i vylijte. Rozlitou vodu hned utřete. Prasklé sklo vyřaďte. Zkoušejte mimo přímé slunce.
 challenges:
-  - Ukaž divákovi tajný směr.
-  - Změř odstupy s opačnými směry.
-  - Tipni obrat kratší šipky. Změř.
+  child: Posouvej šipku od 5 cm po 1 cm dál. Kde je zase ostrá?
+  teen: Nakresli šipku nahoru. Tipni si, co s ní udělá voda při 10 cm. Ověř to.
+easier: Vynech průzor. Hýbej šipkou za sklenicí s vodou a říkej, co dělá.
+next: Voda si hrála se šipkou. Co provede olej se sklem?
 how: 🛠️ Srovnej průzor a šipku
 test: 🧪 Porovnej směr
 why: 💡 Pochop změnu směru
 improve: 🚀 Vylepši pokus
 gap: Výška šipky a průzoru
+construction:
+  - [
+      "Nakresli šipku",
+      "Změř 4 cm od kratší hrany a udělej čáru. To bude patka. Další 4 cm nad čarou nakresli tlustou šipku dlouhou 15 mm, doprostřed šířky. Ohni patku dozadu. Stojí karta sama?",
+    ]
+  - [
+      "Vystřihni průzor",
+      "Přelož druhou čtvrtku napůl kratšími hranami k sobě. Na ohybu udělej tečku 4 cm od spodní hrany. Kolem ní vystřihni trojúhelník vysoký 1 cm a hluboký 5 mm. Rozevři kartu. Vidíš okénko?",
+    ]
+  - [
+      "Postav průzor a sklenici",
+      "Postav průzor na kraj stolu, ohybem ke sklenici. Od ohybu odměř 30 cm. 🧑 Dospělý tam postaví prázdnou sklenici. Přilep na ni pásku. Její spodní hrana je 7 cm nad stolem.",
+    ]
+  - [
+      "Přidej šipku a pravítko",
+      "Postav šipku těsně za sklenici, patkou od ní. Vedle polož pravítko. Jeho nula je u zadní stěny sklenice. Stojí průzor, sklenice a šipka v jedné řadě?",
+    ]
+  - [
+      "Dívej se bez vody",
+      "Klekni si k průzoru a zavři jedno oko. Najdi šipku přes prázdnou sklenici. Pak ji posuň na 5 cm a na 10 cm. Hýbej jen šipkou. Na každém místě se podívej, kam míří.",
+    ]
+  - [
+      "Nalij vodu a kresli",
+      "Do sloupce Můj tip nakresli tři šipky. 🧑 Dospělý nalije vodu po spodní hranu pásky a sklenicí nehne. Dej šipku zase na 0, 5 a 10 cm a kresli. Je rozmazaná? Nakresli vlnovku. Rozlije se voda? Zastav a hned ji utřete.",
+    ]
+checks:
+  - ["Okraj skla šipku přeřízl", "Šipka stojí stranou. Posuň ji, až bude uprostřed sklenice. Patka míří rovně dozadu."]
+  - ["Hladina šipku přeřízla", "Vody je málo. Dospělý dolije po pásku. Pak se podívej znovu."]

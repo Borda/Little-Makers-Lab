@@ -1,19 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="120" viewBox="0 0 360 120">
-  <title>Possible wavefront shapes behind narrow and wide gaps</title>
-  <g fill="#c8eef3" stroke="#234b63" stroke-width="2">
-    <rect x="3" y="3" width="168" height="86" rx="8"/>
-    <rect x="189" y="3" width="168" height="86" rx="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 106" stroke-linecap="round" stroke-linejoin="round">
+  <title>The same straight ripple meets a narrow gap and a wide gap</title>
+  <rect x="4" y="4" width="170" height="98" rx="9" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="14" y="8" width="150" height="90" rx="5" fill="#A9DBF0" stroke="#1F4E86" stroke-width="1.6"/>
+  <rect x="84" y="88" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="84" y="78" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="84" y="68" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="84" y="58" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="84" y="38" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="84" y="28" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="84" y="18" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="84" y="8" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M30 16V90" fill="none" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M44 16V90" fill="none" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M58 16V90" fill="none" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M36 53L74 53M67.4 48.48L74 53L67.4 57.52" fill="none" stroke="#066E69" stroke-width="4"/>
+  <g data-role="dimension">
+    <path d="M101 48L101 58M105 48L97 48M105 58L97 58" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="133" y="62" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">2 cm</text>
   </g>
-  <g fill="#d47a52" stroke="#713624" stroke-width="2">
-    <path d="M70 4h11v35H70Zm0 49h11v35H70Zm186-49h11v24h-11Zm0 62h11v21h-11Z"/>
-  </g>
-  <path d="M70 12h11m-11 8h11m-11 8h11m-11 33h11m-11 9h11m-11 9h11m175-67h11m-11 8h11m-11 54h11m-11 8h11" fill="none" stroke="#713624" stroke-width="1.5"/>
-  <g fill="none" stroke="#127694" stroke-width="3" stroke-linecap="round">
-    <path d="M25 25v40m13-42v45m13-44v44m-27-50h27m-5-5 5 5-5 5m38 12a14 14 0 0 1 0 22m3-34a25 25 0 0 1 0 46m3-55a34 34 0 0 1 0 64"/>
-    <path d="M211 25v40m13-42v45m13-44v44m-27-50h27m-5-5 5 5-5 5m45 7q11 16 0 32m9-43q13 10 12 19v13q0 12-12 20m11-61q16 12 16 25v18q0 13-16 24"/>
-  </g>
-  <g fill="#153d55">
-    <text x="86" y="115" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle">2 cm</text>
-    <text x="273" y="115" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24" text-anchor="middle">6 cm</text>
+  <rect x="186" y="4" width="170" height="98" rx="9" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="196" y="8" width="150" height="90" rx="5" fill="#A9DBF0" stroke="#1F4E86" stroke-width="1.6"/>
+  <rect x="266" y="88" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="266" y="78" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="266" y="68" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="266" y="28" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="266" y="18" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <rect x="266" y="8" width="10" height="10" rx="1" fill="#F57D66" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M212 16V90" fill="none" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M226 16V90" fill="none" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M240 16V90" fill="none" stroke="#1F4E86" stroke-width="2.6"/>
+  <path d="M218 53L256 53M249.4 48.48L256 53L249.4 57.52" fill="none" stroke="#066E69" stroke-width="4"/>
+  <g data-role="dimension">
+    <path d="M283 38L283 68M287 38L279 38M287 68L279 68" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="315" y="62" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">6 cm</text>
   </g>
 </svg>

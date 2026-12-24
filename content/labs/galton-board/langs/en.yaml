@@ -1,50 +1,88 @@
 title: Galton marble board
-question: 🔮 Predict – Which bin will win?
+question: 🔮 Predict – Where will the marble end up most often among the caps?
 materials:
-  - item: 📦 Cardboard 23 × 30 cm and strips
+  - item: 📦 Stiff cardboard
+    detail: 23 × 30 cm
+  - item: 📦 Thin card
+    detail: 20 × 30 cm
   - item: 🧢 10 identical bottle caps
-    detail: 2.8 cm diameter
-  - item: 🟨 Adhesive tape
+    detail: 28 mm across
+  - item: 🟨 Sticky tape and 2 sheets of A4
 tools:
-  - item: 📏 Ruler, pencil and scissors
+  - item: 📏 Ruler, scissors and pencil
   - item: ⚽ 1 marble
-    detail: 1 cm diameter
-  - item: 🍽️ Rimmed tray and 4 cm book
+    detail: 10–15 mm across
+  - item: 🍽️ Rimmed tray
+    detail: at least 25 × 35 cm
+  - item: 📚 Book
+    detail: 4 cm thick
 steps:
-  - 🧑 Ask an adult to cut the pieces. Tape 4 staggered rows of 1, 2, 3 and 4 caps to the card as shown.
-  - 🧑 Tape on the rim and 4 dividers as shown, all 2 cm tall. Raise the top of the board on the book inside the tray.
-  - Pick a station. Release the marble from the mark without pushing. Stop if it escapes.
-  - ✅ After each run, tally the bin and return the marble to the start. After 10, 20 and 30 runs, record the leading bins and counts.
-rows: [Total finishes, Leading bins, Tallies each]
+  - 🧑 An adult cuts out the board. Tape the template to it and stick 10 caps on the circles.
+  - Fold 3 walls and 4 dividers from thin card. Tape them on. In the tray, rest the board on the book.
+  - Write down which bin you think will win. Hold the marble on the mark. Let go without pushing.
+  - ✅ Draw a tally under the bin’s number. Return the marble to the mark. After 10, 20 and 30 runs, fill in the table. If the marble escapes, stop and get it.
+rows: [Runs so far, Leading bin, Its tallies]
 variants: ["10", "20", "30"]
-reason: The marble turns left or right. Four matching turns reach an edge. Six paths reach the middle, so it usually leads.
-help: Supervise at the tray. Store the marble away from young children. Toothpicks and beads are small parts. Snip tips.
+reason: Each cap sends the marble left or right. One path leads to an edge, six to the middle. So after many runs it usually has the most tallies. Were you right? Two dice also make 7 more often than 12. More pairs lead to it.
+help: Cut out the board. Watch the marble, as a young child could swallow it.
 challenges:
-  - Call out a finish at your station.
-  - How many finishes missed bins 1 and 5?
-  - Same start and tilt. Guess edge counts for 30 more runs.
+  child: After 30 runs, how many tallies apart are the fullest and the emptiest bin?
+  teen: Move the start 1 cm towards 5. Guess where the tallies shift. Do 30 runs.
+easier: A younger helper calls out the bin number and draws the tallies.
+next: Here the caps decided. Now you steer the marble.
 how: 🛠️ Build the board
-test: 🧪 Count the finishes
+test: 🧪 Count the runs
 why: 💡 Understand the paths
 improve: 🚀 Try more paths
-gap: Centre-to-centre spacing
-craft_link: Toothpicks
-craft_title: Standing toothpick board
-craft_hint: An adult cuts the parts and 5 egg-box cups, pokes toothpicks through the template and snips the points. Tape on triangles, cups and dividers. In the tray, drop 30 beads one by one from the mark. Compare both boards. Toothpicks and beads are small parts.
+gap: Between cap centres
+craft_link: Templates
+craft_title: Templates for caps and toothpicks
+craft_hint: Cut out the large template with circles for the caps. The small one with dots is for the standing toothpick board. The blue triangle goes at the middle of the board’s top edge.
 construction:
   - [
-      "Mark the centres",
-      "🧑 An adult cuts a 23 × 30 cm board. Halfway across, mark the start 3 cm from the top and the first centre 6 cm down. Space rows and centres within each row 4.5 cm apart.",
+      "Cut the strips",
+      "A cereal box works well. Divide the thin card into 5 strips, 30 × 4 cm. Leave two whole and shorten one to 23 cm. From the other two, cut 4 pieces 8 cm long. Put the grey leftovers aside.",
     ]
   - [
-      "Tape on the caps",
-      "Add one cap to each new row. Each cap above points to a gap between two below. Tape all 10 caps, each 2.8 cm across, to the board. Keep the gaps clear.",
+      "Tape on the template",
+      "Cut out the large template. Line it up with the top edge of the board, halfway across, and tape it down. Without a printer, draw the start mark and the cap centres from the picture. Measure each row from the middle of the board.",
     ]
   - [
-      "Build the bins",
-      "🧑 An adult cuts strips 2 cm wide. Hold each strip upright and tape it to the board on both sides. Build the rim around the edges this way. Below each cap in the last row, run a divider from 23 cm down the board to the bottom rim.",
+      "Stick on the caps",
+      "Roll a piece of tape into a loop, sticky side out. Stick it to the flat bottom of a cap. Turn the cap with its opening up and press it onto a circle. Stick on all 10 caps this way.",
+    ]
+  - [
+      "Fold the strips",
+      "Fold each strip in half lengthwise, edge to edge. Run a finger along the fold. Then open the strip to a right angle. One half stands, the other lies flat.",
+    ]
+  - [
+      "Tape on three walls",
+      "Stand the two long strips along the sides of the board. Stand the 23 cm strip at the bottom edge. The lying half points inwards. Tape it down. Leave the top edge open.",
+    ]
+  - [
+      "Tape on the dividers",
+      "Stand one 8 cm strip under the centre of each cap in the last row. It touches the wall at the bottom. Tape down the lying half. The marble must roll freely through every bin.",
     ]
   - [
       "Tilt the board",
-      "🧑 With an adult, place the board on a tray and slip a 4 cm thick book under the start. Number the bins 1 to 5 from the left. Check the caps and rim. Stop if anything moves.",
+      "Put the board on the tray. Lift the top edge and slide the book straight under it. Write the numbers 1 to 5 in the bins and the same numbers on the paper. Check that the caps and walls hold.",
     ]
+checks:
+  - [
+      "The marble stops at a cap",
+      "Tuck in or press down the tape that sticks out. Do not count this run and release the marble again.",
+    ]
+  - [
+      "Nearly all tallies are at one edge",
+      "Line the book up with the top edge of the board. Take clean paper and start counting from the beginning.",
+    ]
+extension_title: Standing toothpick board
+extension_question: 🔮 Predict – Will the cups fill up like the bins between the caps?
+extension_supplies: "About 60 min more · stiff cardboard 23 × 30 cm and a piece for two triangles, thin card 20 × 30 cm, 10 toothpicks 65 mm long, a row of 5 egg-box cups, 30 round 1 cm beads, tape, the tray and the small template."
+extension_skill: Find out if other obstacles spread the beads much as the caps spread the marble. Keep toothpicks and beads away from young children.
+extension_step1: 🧑 An adult lines up the small template with the board’s top edge and pushes a toothpick through each dot until 1 cm shows behind, then snips off both points. Tape over the back ends (1).
+extension_step2: 🧑 An adult cuts two triangles, 15 × 26 cm, and a row of 5 cups. Tape the triangles behind the board’s sides so it stands at a slant (2). Tape on the cups, openings up, 25 cm from the top.
+extension_step3: Tape folded 25 × 4 cm strips along the sides. Fold four 15 × 4 cm strips. Run each from a bottom toothpick to between two cups (3). Stand the board on the tray.
+extension_test: ✅ Drop 30 beads from the mark, one at a time (4). Then count the beads in each cup and compare them with the first board’s tallies. Finally, check that you have all 30.
+extension_reason: A toothpick also sends the bead left or right. So again more paths lead to the middle than to an edge. The beads stay in the cups, so you see the result without tallies.
+extension_prompt: Draw how high cups 1 to 5 filled up.

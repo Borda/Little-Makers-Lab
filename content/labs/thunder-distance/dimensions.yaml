@@ -1,7 +1,8 @@
 # Centimetres, except the simulated delays and tick labels in seconds.
-sheet_width: 13.8
-sheet_depth: 6.1
-sheet_thickness: 0.035
+# An A4 sheet folded in half twice.
+sheet_width: 14.8
+sheet_depth: 10.5
+sheet_thickness: 0.04
 tick_pitch: 3
 tick_seconds: [0, 3, 6, 9]
 trial_seconds: [6, 9, 3]

@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: tray-breakwater
 views:
-  preview: { position: [-14, -33, 38], target: [0, 0, 1], scale: 46, size: [1440, 880] }
-  lab: { position: [-14, -30, 43], target: [0, 0, 1], scale: 62, size: [1440, 650] }
-minutes: 25
-age: 6–12
+  preview: { position: [-27, -31, 27], target: [0, 0, 1], scale: 46, size: [1440, 880] }
+  lab: { position: [-27, -31, 27], target: [0, 0, 1], scale: 62, size: [1440, 650] }
+minutes: 35
+age: 7–12
+next: bottle-jets
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 cm
 comparison: drawings/gaps.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

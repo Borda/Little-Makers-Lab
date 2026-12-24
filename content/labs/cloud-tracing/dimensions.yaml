@@ -4,8 +4,5 @@ film: [29.7, 0.01, 21]
 tape_length: 5
 tape_width: 1.8
 tape_height: 8.5
-# Example cloud centres and scale in the plane of the film at 0, 2 and 5 minutes.
-traces:
-  - [-8.7, 1, 0.92]
-  - [-0.8, 2.4, 1]
-  - [8.2, 3.2, 1.14]
+# Example cloud centre and scale in the plane of the film at the first tracing.
+cloud: [-6.5, 2.7, 1.5]

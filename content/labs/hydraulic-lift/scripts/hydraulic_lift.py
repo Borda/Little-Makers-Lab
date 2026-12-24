@@ -2,16 +2,15 @@
 
 Purpose: Model a lift with either a matching dispenser or a wider 20 ml output on the same support.
 Scope: Read centimetres and millilitres from out/geometry.json. Check the ideal travel for the three transferred
-    volumes and the fit of the tubing and platform. Air, deformation, friction and seal quality need a bench trial.
+    volumes and the fit of the tubing, platform and card tower. Air, deformation, friction and seal quality need a bench trial.
 Usage: Run make model hydraulic-lift or make render hydraulic-lift from the project root.
-Outputs: Show the matching pair at 2 ml and keep the alternate pair in a hidden collection. Log both sets of rises.
+Outputs: Show the matching pair at the ground floor and keep the alternate pair in a hidden collection. Log both sets of rises.
 Failure: Raise ValueError before export on an invalid bend, blocked outlet, insufficient travel or part collision.
 Used by: The shared Blender studio for model checks and illustrated editions.
 """
 
 from itertools import pairwise
 from math import cos, hypot, isclose, pi, sin, tau
-from xml.etree import ElementTree
 
 import bpy
 from basin import molded_basin
@@ -155,26 +154,19 @@ def _check_travel(d, second, area_a, area_b):
             and output_ml + displaced <= second["capacity_ml"]
             and d["barrel_top"] < left + d["shaft_length"]
             and second["barrel_top"] < right + shaft
-            and platform_top < d["ruler"]
+            and platform_top < d["tower"][0]
             and right + shaft > d["support"][2]
         ):
-            raise ValueError("The seals must stay in the barrels and the platform within ruler travel")
+            raise ValueError("The seals must stay in the barrels and the platform below the top of the tower")
         pushed = (left_start - left) * area_a
         rise = platform_top - initial_height
         if not isclose(pushed, displaced, abs_tol=1e-6) or not isclose(rise * area_b, pushed, abs_tol=1e-6):
             raise ValueError("B must receive exactly the volume pushed from A")
         print(f"{displaced} ml pose: rise {rise * 10:.2f} mm, platform at {platform_top:.2f} cm.")
-    if second is not d:
-        # The answer lives on the picture guide so the child can guess on the card first.
-        picture = ElementTree.parse("drawings/build-8.svg")
-        volume = picture.findtext(".//*[@id='challenge-volume']")
-        answer = picture.findtext(".//*[@id='challenge-rise']")
-        if second["capacity_ml"] != 20 or volume != f"{displaced} ml ↑" or answer != f"≈ {round(rise * 10)} mm":
-            raise ValueError("Check the printed 3 ml prediction against the 20 ml bore")
 
 
-def _pair(d, second, scale_y):
-    """Fit the selected outlet to the box and assemble both pistons at the middle trial."""
+def _pair(d, second, tower_y):
+    """Fit the selected outlet to the box and assemble both pistons at the ground floor."""
     support_w, support_d, support_h = d["support"]
     tray_w, tray_d = d["tray"]
     half_spacing, y_front = d["barrel_spacing"] / 2, -support_d / 2
@@ -185,8 +177,8 @@ def _pair(d, second, scale_y):
         raise ValueError("Leave sufficient box surface for the tape on both barrels")
     if half_spacing + platform_w / 2 >= tray_w / 2 - 0.36 or y_b - platform_d / 2 <= -1 - tray_d / 2 + 0.36:
         raise ValueError("The platform must fit over the tray")
-    if y_b + platform_d / 2 >= scale_y - 0.1:
-        raise ValueError("Keep the vertical ruler out of the platform path")
+    if y_b + platform_d / 2 >= tower_y - 0.1:
+        raise ValueError("Keep the card tower out of the platform path")
 
     print(f"Output B: {second['capacity_ml']} ml")
     clear = material("Clear dispenser plastic", (0.63, 0.90, 0.98), (1, 1, 1), 0, 0.14)
@@ -199,15 +191,14 @@ def _pair(d, second, scale_y):
     _check_travel(d, second, pi * r_a**2, pi * r_b**2)
 
     tape = material("Yellow masking tape", (0.98, 0.73, 0.24), (12, 12, 12), 0.002)
-    shaft_mat = material("Onyx plunger", (0.032, 0.055, 0.07), (1, 1, 1), 0, 0.37)
+    shaft_mat = material("White plunger plastic", (0.80, 0.84, 0.86), (1, 1, 1), 0, 0.3)
     gasket = material("Dark rubber seal", (0.03, 0.034, 0.038), (2, 2, 2), 0.002)
     ink = material("Graduation ink", (0.022, 0.032, 0.038), (1, 1, 1), 0)
     board = material("Orange card platform", (0.87, 0.40, 0.12), (13, 7, 3), 0.006)
-    displayed = d["trials_ml"][1]
     output_ml = d["primed_ml"] - d["start_ml"]
     for x, y, barrel, r, volume in (
-        (-half_spacing, y_a, d, r_a, d["start_ml"] - displayed),
-        (half_spacing, y_b, second, r_b, output_ml + displayed),
+        (-half_spacing, y_a, d, r_a, d["start_ml"]),
+        (half_spacing, y_b, second, r_b, output_ml),
     ):
         wall, zero, shaft = barrel["barrel_wall"], barrel["barrel_zero"], barrel["shaft_length"]
         area = pi * r**2
@@ -235,10 +226,12 @@ def assemble() -> None:
     d = dimensions()
     support_w, support_d, support_h = d["support"]
     tray_w, tray_d = d["tray"]
-    ruler, scale_y = d["ruler"], -2.3
-    ruler_x = support_w / 2 + 1.1
-    if tray_w < support_w + 2 or tray_d < support_d + 6 or ruler_x + 0.85 >= tray_w / 2 - 0.36:
-        raise ValueError("The tray must hold the box, dispensers and ruler")
+    tower_h, flap, taped, card = d["tower"]
+    tower_y = -2.3
+    if tray_w < support_w + 2 or tray_d < support_d + 6 or support_w / 2 + flap >= tray_w / 2 - 0.36:
+        raise ValueError("The tray must hold the box, dispensers and tower")
+    if not 0 <= d["barrel_top"] - 0.19 - support_h < 0.02 or tower_y + taped > support_d / 2:
+        raise ValueError("Rest the wings on the box edge and tape the whole flap of the tower to its side")
 
     # Keep the challenge inspectable in Blender without superimposing the two assemblies.
     layer = bpy.context.view_layer
@@ -247,7 +240,7 @@ def assemble() -> None:
         pair = bpy.data.collections.new(f"{second['capacity_ml']} ml outlet")
         bpy.context.scene.collection.children.link(pair)
         layer.active_layer_collection = layer.layer_collection.children[pair.name]
-        _pair(d, second, scale_y)
+        _pair(d, second, tower_y)
         layer.active_layer_collection = original
         pair.hide_render = pair.hide_viewport = second is not d
 
@@ -255,11 +248,19 @@ def assemble() -> None:
     box("Support box", (0, 0, support_h / 2), d["support"], teal, 0.15)
     edge = material("Teal box lid", (0.11, 0.40, 0.33), (4, 4, 4), 0.002)
     box("Support lid", (0, 0, support_h - 0.28), (support_w + 0.05, support_d, 0.42), edge, 0.07)
-    rule = material("Maple ruler", (0.90, 0.71, 0.37), (8, 24, 6), 0.008)
-    ink = material("Ruler ink", (0.022, 0.032, 0.038), (1, 1, 1), 0)
-    box("Ruler", (ruler_x, scale_y, ruler / 2), (1.7, 0.16, ruler), rule, 0.03)
-    for cm in range(int(ruler) + 1):
-        box("Centimetre mark", (ruler_x - 0.35, scale_y - 0.085, max(0.02, cm - 0.02)), (0.81, 0.02, 0.038), ink, 0.005)
+    board = material("Folded card tower", (0.86, 0.66, 0.40), (13, 7, 3), 0.004)
+    side_x = support_w / 2 + 0.03
+    box(
+        "Tower flap on the box",
+        (side_x + card / 2, tower_y + taped / 2, tower_h / 2),
+        (card, taped, tower_h),
+        board,
+        0.01,
+    )
+    box("Tower front", (side_x + flap / 2, tower_y, tower_h / 2), (flap, card, tower_h), board, 0.01)
+    tape = material("Yellow masking tape", (0.98, 0.73, 0.24), (12, 12, 12), 0.002)
+    for z in (4, 13):
+        box("Tower tape", (side_x + card + 0.01, tower_y + taped + 0.2, z), (0.02, 1.6, 0.8), tape, 0)
 
     tray = material("Blue-grey molded plastic", (0.15, 0.26, 0.35), (3, 3, 3), 0, 0.23)
     spill_tray = molded_basin(tray_w, tray_d, 0.44, 0.22, 0.78, 1.8, tray)

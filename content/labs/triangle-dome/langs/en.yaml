@@ -1,46 +1,64 @@
 title: Triangle dome
 question: 🔮 Predict – How will the height change when you add a sixth piece?
 materials:
-  - item: 📦 Thin card and masking tape
-  - item: 📄 1 strip of card for measuring
+  - item: 📄 Template and 📦 thin A4 card
+  - item: 🟨 Masking tape and 🟩 paper glue
 tools:
-  - item: ✏️ Pencil, 📏 ruler and school compass
-  - item: ✂️ Scissors
+  - item: ✏️ Pencil and 📏 20 cm ruler (without a printer also a compass)
+  - item: ✂️ Scissors for the adult
 steps:
-  - 🧑 Draw 6 matching triangles with 6 cm sides. An adult cuts them out.
-  - Tape five edge to edge into a fan. All the tips meet. Tape the two open edges together.
-  - Pick something to shelter under the dome. Put the shape on the table. Transfer the height of the tip to the card strip and measure as shown.
-  - ✅ Open the last joint. Add the sixth piece and close the shape. Measure the same way.
-rows: [Pieces, Guess (mm), Height (mm)]
-variants: ["5", "6", "Difference"]
-reason: Five 60° angles leave a gap round the tip. Closing the gap raises the faces. Six angles fill a full turn, as in a tile pattern.
-help: Cut the pieces. Show safe compass use on a backing board. Hold the card strip for measuring.
+  - Glue the template to thin card. 🧑 An adult cuts out 6 triangles and the strip.
+  - Lay 5 triangles with their dots together. Tape the edges that touch. Close the gap and tape the last joint. Did the tip rise?
+  - Fold the strip on the red line and tape it to the table. Guess the dome height. Rest the ruler level on the tip. Mark the height on the strip.
+  - ✅ Open the last joint. Guess the new height. Tape in the sixth triangle and mark its height the same way. Peel off the strip and measure both from the red line.
+rows: [Pieces, My guess (mm), Height (mm)]
+variants: ["5", "6", "My own trial"]
+reason: Five tips do not fill a circle. When you close the gap, the pieces tilt, so the tip rises. Six tips fill it exactly, so the shape lies flat. Was your guess right? Six triangular floor tiles lie flat too.
+help: Cut out the pieces and the strip. Without a printer, show how to use the compass.
 challenges:
-  - Show where an animal could shelter.
-  - How many millimetres apart are the heights?
-  - Guess the height with four pieces. Remove one of five, close the join and measure as before.
+  child: How many millimetres apart are the two heights?
+  teen: Choose 3 or 4 pieces. Guess the height, close up and measure again.
+easier: Tape just the five-piece dome and hide a small toy under it.
+next: Triangles make a dome. Can they steady a square?
 how: 🛠️ Join pieces round one tip
 why: 💡 Understand the height
 test: 🧪 Measure the two shapes
-improve: 🚀 Change the number of pieces
+improve: 🚀 Change the count
 gap: "Side of each piece"
 construction:
   - [
-      "Draw matching pieces",
-      "Draw a 6 cm line. Open the compass to 6 cm and draw an arc from each end. Join the crossing of the arcs to both ends of the line. 🧑 An adult cuts out this piece. Trace it five times. The adult cuts out the copies.",
+      "Get the pieces ready",
+      "Spread glue on the back of the template and stick it to the card. ⏳ Wait 5 minutes. 🧑 An adult cuts out the pieces. 💡 No printer? Draw an 8 cm line. From each end draw an arc with the compass opened to 8 cm. The tip is where the arcs cross. Trace the piece five times.",
     ]
   - [
-      "Lay edges together",
-      "On a level table, lay five triangles with their tips at the same spot. Join adjacent edges with short strips of tape on top. The edges touch without overlapping. Set the sixth piece aside.",
+      "Tape the fan",
+      "Lay five triangles on the table with their dotted tips together. The edges touch but do not overlap. Stick a piece of tape along each shared edge, half on each piece. One gap is left. Set the sixth piece aside.",
     ]
   - [
-      "Close the last joint",
-      "Bring the two free edges together until they touch all along. Tape them from above. Set the open bottom on the table. Check that all the bottom edges touch the table. 💡 Uneven edge? Undo the joint and match both the tips and the bottom corners. The template has matching pieces.",
+      "Close the dome",
+      "Stick tape to one free edge so that half of it hangs over the gap. Hold both free corners and pull the edges together. The tip in the middle rises. Press the tape onto the other edge too. Do all the bottom edges stand on the table?",
+    ]
+  - [
+      "Stand up the strip",
+      "Without the template, draw a pencil line in place of the red one, 2 cm from one end. At the other end write 5 on the left and 6 on the right. Bend the shorter end towards you. Lay it on the table and tape it down. The strip stands up and the line is at the table.",
     ]
   - [
       "Mark the height",
-      "Stand the card strip upright beside the shape. Hold the ruler level with the tip. Mark the strip at the underside of the ruler. Lay the strip down and measure from the bottom to the mark. Add the sixth piece at the last joint and measure again.",
+      "Slide the dome next to the strip. Rest the ruler on the tip like a bridge that reaches across the front of the strip. Do not press on it. Look from table height to see if the ruler is level. Under its lower edge, draw a line on the strip on the side with the 5.",
+    ]
+  - [
+      "Add the sixth piece",
+      "Carefully peel the tape off the last edge and open the fan. Slide the sixth piece into the gap, tip first. Tape it to both neighbours. Measure the new shape the same way, but draw the line on the side with the 6.",
+    ]
+checks:
+  - [
+      "There is a step at the bottom edge",
+      "Open the last joint. Line up the bottom corners and the tips and tape it again.",
+    ]
+  - [
+      "The sixth piece lies over its neighbour",
+      "Peel it off. Move the pieces so that the tips meet and the edges only touch.",
     ]
 craft_link: Template
-craft_title: Six pieces and a height strip
-craft_hint: "Trace the pieces and strip onto card. An adult cuts them out. Bring the dotted tips together. Stand the red end of the strip on the table. Mark the height for five pieces on the left and six on the right. Measure both from the same end."
+craft_title: Six pieces and a strip for two heights
+craft_hint: "Glue the whole sheet to thin card. An adult cuts out six triangles and the strip. The dotted tips belong together. Bend the strip on the red line. Mark the height for five pieces by the 5 and for six by the 6."

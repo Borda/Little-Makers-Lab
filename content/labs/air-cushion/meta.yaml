@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: air-cushion
 views:
-  preview: { position: [17, -63, 35], target: [0, 0, 9.2], scale: 42, size: [1440, 880] }
-  lab: { position: [15, -64, 34], target: [0, 0, 9.2], scale: 47, size: [1440, 760] }
+  preview: { position: [17, -63, 35], target: [0, 0, 8], scale: 41, size: [1440, 880] }
+  lab: { position: [15, -64, 34], target: [0, 0, 7.8], scale: 43, size: [1440, 760] }
 minutes: 35
-age: 8–12
+age: 7–12
+next: balloon-rocket
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 12 cm
 comparison: drawings/airflow.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

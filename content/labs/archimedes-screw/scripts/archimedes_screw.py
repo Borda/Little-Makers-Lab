@@ -2,7 +2,7 @@
 
 Purpose: Check the tube length, the windings on the straight bottle wall, the water pockets at the set tilt,
     the inlet dipping and rising each turn, the bottle clearing the bowl rim and the outlet over the box
-    through its swing.
+    through its swing, and the guide triangle showing the same tilt.
 Scope: Work in centimetres from the prepared geometry. The tube centreline follows a right-handed helix on the
     bottle wall. The bowl is a frustum, the catch a box and the bottle a solid of revolution. The view freezes the start
     with an empty tube and box. The pocket volume is a static upper bound; it does not simulate flow, the water
@@ -10,7 +10,7 @@ Scope: Work in centimetres from the prepared geometry. The tube centreline follo
 Usage: Run make model archimedes-screw or make render archimedes-screw from the project root.
 Outputs: Print measurements and leave the tilted screw in the bowl beside the empty box in the shared studio.
 Failure: Reject a tube too short, windings off the straight wall, a tilt with no water pockets, a dry inlet,
-    a bottle touching the bowl rim, an outlet missing the box or a tray too small.
+    a bottle touching the bowl rim, an outlet missing the box, a guide triangle at another slope or a tray too small.
 Used by: The studio for the Archimedes screw card and the chapter preview.
 """
 
@@ -131,6 +131,24 @@ def _catch(d, floor, rim_x):
     ):
         box("Catch wall", (x, y, floor + height / 2), (sx, sy, height), plastic, 0.1)
     return centre_x
+
+
+def _guide(d, floor, catch_x, tilt):
+    """Stand the card triangle behind the box and check that its slope matches the tilt and clears the bottle."""
+    length, height = d["guide"]
+    slope = atan(height / length)
+    if abs(degrees(slope - tilt)) > 1:
+        raise ValueError(f"The triangle slopes {degrees(slope):.1f} deg instead of the working tilt")
+    if length > d["catch"][0]:
+        raise ValueError("The triangle must fit on the long side of the box")
+    x, y, thick = catch_x - length / 2, d["catch"][1] / 2, 0.1
+    if y < d["bottle_radius"] + 2 * d["tube_radius"] + 0.5:
+        raise ValueError("The triangle must stand clear of the turning bottle")
+    corners = [(x, floor), (x + length, floor), (x + length, floor + height)]
+    vertices = [(cx, side, cz) for side in (y, y + thick) for cx, cz in corners]
+    faces = [(0, 1, 2), (5, 4, 3), (0, 3, 4, 1), (1, 4, 5, 2), (2, 5, 3, 0)]
+    mesh_object("Guide triangle", vertices, faces, material("Cream card", (0.98, 0.88, 0.62), (10, 10, 10), 0.003, 0.7))
+    print(f"Guide triangle {length:g} x {height:g} cm slopes {degrees(slope):.1f} deg")
 
 
 def _bottle(d, frame):
@@ -266,6 +284,7 @@ def assemble() -> None:
     bowl_x, inner_floor = _tray_bowl_water(d, tray_floor)
     rim_x = bowl_x + d["bowl_top_radius"] + d["bowl_wall"]
     cup_x = _catch(d, tray_floor, rim_x)
+    _guide(d, tray_floor, cup_x, tilt)
     left = bowl_x - d["bowl_top_radius"] - d["bowl_wall"]
     right = cup_x + d["catch"][0] / 2
     tx, ty = d["tray"]

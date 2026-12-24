@@ -1,11 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="425" viewBox="0 0 720 425">
-  <rect width="720" height="425" rx="18" fill="#dbe4f3" data-map="hide"/>
-  <path d="M142 342L603 361 591 86 136 67Z" fill="#b4c1d9" data-map="hide"/>
-  <g transform="translate(134 60) matrix(1 .04 .03 .91 0 0)" stroke="#153449" stroke-width="2.25" stroke-linejoin="round">
-    <rect width="453" height="302" rx="2" x="-1" y="-1" fill="#faf2d9"/>
-    <path d="M0 0H150V150Z M300 0H450V150Z M150 150H300V300Z" fill="#f3aa49"/>
-    <path d="M0 0V150H150Z M300 0V150H450Z M150 150V300H300Z" fill="#57b6b0"/>
-    <path d="M150 0H300L150 150Z M0 150H150L0 300Z M300 150H450L300 300Z" fill="#52aca7"/>
-    <path d="M300 0V150H150Z M150 150V300H0Z M450 150V300H300Z" fill="#ed9b3c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Card with six squares marked beside loose paper circles, squares and triangles</title>
+  <rect x="0" y="0" width="720" height="300" rx="18" fill="#DBE4F3" data-map="hide"/>
+  <rect x="39" y="65" width="270" height="180" rx="2" fill="#B4C1D9" data-map="hide"/>
+  <rect x="34" y="58" width="270" height="180" rx="1" fill="#FFFAEF" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M124 58V238M214 58V238M34 148H304" fill="none" stroke="#4A6273" stroke-width="1.82"/>
+  <g transform="translate(397 90) rotate(-6)">
+    <circle cx="0" cy="0" r="44.4" fill="#F3AA49" stroke="#8A5A12" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(397 211) rotate(5)">
+    <circle cx="0" cy="0" r="44.4" fill="#57B6B0" stroke="#0B5A55" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(516 90) rotate(-6)">
+    <rect x="-45" y="-45" width="90" height="90" rx="1" fill="#57B6B0" stroke="#0B5A55" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(516 211) rotate(5)">
+    <rect x="-45" y="-45" width="90" height="90" rx="1" fill="#F3AA49" stroke="#8A5A12" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(635 90) rotate(-6)">
+    <path d="M-45 -45V45H45Z" fill="#F3AA49" stroke="#8A5A12" stroke-width="2.4"/>
+  </g>
+  <g transform="translate(635 211) rotate(5)">
+    <path d="M-45 -45H45V45Z" fill="#57B6B0" stroke="#0B5A55" stroke-width="2.4"/>
   </g>
 </svg>

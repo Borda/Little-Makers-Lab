@@ -1,15 +1,22 @@
-# Centimetres. Measure from the table to the top face of the frame.
-frame_width: 18
-frame_depth: 14
-frame_thickness: 0.13
-frame_z: 22
+# Centimetres. Measure heights from the floor to the top face of the card.
+frame_width: 17
+frame_depth: 20
+frame_thickness: 0.06
+frame_z: 72
+overhang: 10
 notch_width: 5
 notch_depth: 8
 strip_width: 8
 strip_length: 16
 fold: 1
 paper_thickness: 0.012
-tape_width: 1.4
+tape_width: 1.8
 tape_length: 6
+# The book stands on the back half of the card, measured from the middle of the card.
+book_width: 14
+book_depth: 20
+book_height: 2.6
+book_y: 11.5
+min_book_seat: 5
 # One illustrative inward pose. No airflow simulation.
 posed_tip_shift: 1.5

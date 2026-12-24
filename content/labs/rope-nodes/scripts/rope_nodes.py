@@ -34,10 +34,22 @@ def _limb(name, start, end, radius, finish):
     return part
 
 
+def _ball(name, centre, radius, finish, stretch=(1, 1, 1)):
+    """Place a smooth ball, stretched along the axes when needed."""
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=radius, location=centre)
+    part = bpy.context.object
+    part.name = name
+    part.scale = stretch
+    part.data.materials.append(finish)
+    for face in part.data.polygons:
+        face.use_smooth = True
+    return part
+
+
 def _pavement(d):
     """Lay slabs with dark joints under the whole lane."""
-    stone = material("Grey slab", (0.55, 0.55, 0.53), (1.2, 1.2, 1.2), 0.1, 0.8)
-    joint = material("Slab joint", (0.12, 0.12, 0.12), (1, 1, 1), 0.01)
+    stone = material("Grey slab", (0.8, 0.78, 0.72), (1.2, 1.2, 1.2), 0.1, 0.8)
+    joint = material("Slab joint", (0.4, 0.38, 0.34), (1, 1, 1), 0.01)
     box("Pavement", (150, 0, -3), (520, 360, 6), stone, 0.3)
     for x in range(-60, 421, 60):
         box("Joint", (x, 0, 0.03), (0.8, 360, 0.06), joint, 0)
@@ -48,7 +60,7 @@ def _pavement(d):
 def _post_and_rope(d):
     """Tie the rope round the post and run it straight to the handle; return the rope's end."""
     wood = material("Fence post", (0.55, 0.38, 0.22), (0.4, 8, 6), 0.02)
-    cord = material("Cotton rope", (0.2, 0.6, 0.3), (14, 14, 14), 0.01)
+    cord = material("Cotton rope", (0.02, 0.38, 0.13), (14, 14, 14), 0.01)
     side, h = d["post_side"], d["line_height"]
     post = box("Post", (-side / 2, 0, d["post_height"] / 2), (side, side, d["post_height"]), wood, 0.3)
     (_, px1), _, _ = mesh_bounds(post)
@@ -60,6 +72,20 @@ def _post_and_rope(d):
     box("Rope turn", (-side / 2, 0, h), (side + 1.4, side + 1.4, 1.4), cord, 0.4)
     if d["wrap"] + d["span"] != d["rope"]:
         raise ValueError("The wrap and the free span must use the whole rope")
+    # The knot leaves the second handle hanging down the near side of the post.
+    blue = material("Blue plastic handle", (0.1, 0.4, 0.8), (6, 6, 6), 0.005, 0.4)
+    knot_y = -side / 2 - 1.2
+    _ball("Post knot", (-side / 2, knot_y, h), 1.5, cord)
+    spare = beveled_cylinder(
+        "Spare handle",
+        (-side / 2, knot_y, h - 3 - d["handle_length"] / 2),
+        d["handle_radius"],
+        d["handle_length"],
+        blue,
+    )
+    if mesh_bounds(spare)[1][1] > -side / 2 + 0.01:
+        raise ValueError("The spare handle must hang clear of the post")
+    _limb("Rope tail", (-side / 2, knot_y, h), (-side / 2, knot_y, h - 3.5), d["rope_radius"], cord)
     curve = bpy.data.curves.new("Rope", "CURVE")
     curve.dimensions = "3D"
     curve.bevel_depth = d["rope_radius"]
@@ -75,7 +101,7 @@ def _post_and_rope(d):
         (d["span"] + d["handle_length"] / 2, 0, h),
         d["handle_radius"],
         d["handle_length"],
-        material("Blue handle", (0.1, 0.4, 0.8), (6, 6, 6), 0.005, 0.4),
+        blue,
         horizontal=True,
     )
     check_length("Handle starts at the rope end", round(mesh_bounds(handle)[0][0], 4), d["span"])
@@ -87,15 +113,24 @@ def _ribbon(d):
     """Hang the ribbon at the middle of the free rope, found by folding the rope back to the post."""
     h, mid = d["line_height"], d["span"] / 2
     strip = material("Red ribbon", (0.9, 0.05, 0.12), (10, 10, 10), 0.003, 0.35)
-    ribbon = box(
-        "Ribbon", (mid, 0, h - d["ribbon_length"] / 2), (d["ribbon_width"], 0.15, d["ribbon_length"]), strip, 0.03
-    )
-    box("Ribbon knot", (mid, 0, h), (1.2, 1.2, 1.2), strip, 0.3)
-    (x0, x1), _, (z0, _) = mesh_bounds(ribbon)
-    check_length("Ribbon at middle of free rope", round((x0 + x1) / 2, 4), d["span"] / 2)
+    # The knot takes ribbon_knot; the rest hangs as two equal tails.
+    tail = (d["ribbon_length"] - d["ribbon_knot"]) / 2
+    bounds = []
+    for lean in (-1, 1):
+        part = box("Ribbon tail", (mid, 0, h - tail / 2), (d["ribbon_width"], 0.15, tail), strip, 0.03)
+        part.rotation_euler.y = lean * 0.16
+        part.location.x -= lean * tail / 2 * sin(0.16)
+        bpy.context.view_layer.update()
+        bounds.append(mesh_bounds(part))
+    box("Ribbon knot", (mid, 0, h), (2, 2, 2), strip, 0.5)
+    x0, x1 = min(b[0][0] for b in bounds), max(b[0][1] for b in bounds)
+    z0 = min(b[2][0] for b in bounds)
+    check_length("Ribbon at middle of free rope", round((x0 + x1) / 2, 3), d["span"] / 2)
     if z0 < 10:
         raise ValueError("Keep the ribbon well off the ground")
-    print(f"Ribbon {d['ribbon_length']:g} cm long at {mid:g} cm from the post, lowest point {z0:.1f} cm above ground")
+    print(
+        f"Ribbon {d['ribbon_length']:g} cm long, two tails of {tail:g} cm, at {mid:g} cm from the post, lowest point {z0:.1f} cm above ground"
+    )
     for n in d["loops"]:
         # Amplitude is proportional to |sin(n * pi * x / span)|.
         at_middle = abs(sin(n * pi * mid / d["span"]))
@@ -118,39 +153,37 @@ def _child(d, hand_x, handle):
     mark_box = box("Toe mark", (mark, 0, 0.1), (d["mark_width"], d["mark_length"], 0.2), tape, 0.02)
     if hand_x + d["handle_length"] > mark:
         raise ValueError("The handle must stay held in front of the body")
-    shoe = material("Green shoe", (0.1, 0.55, 0.3), (6, 6, 6), 0.005, 0.5)
-    trouser = material("Navy trousers", (0.12, 0.2, 0.45), (6, 6, 6), 0.005)
-    jacket = material("Orange jacket", (0.95, 0.4, 0.1), (6, 6, 6), 0.005)
+    shoe = material("Purple shoe", (0.42, 0.28, 0.7), (6, 6, 6), 0.005, 0.5)
+    trouser = material("Blue cotton trousers", (0.1, 0.32, 0.68), (6, 6, 6), 0.005)
+    jacket = material("Green cotton jacket", (0.2, 0.55, 0.3), (6, 6, 6), 0.005)
     skin = material("Skin", (0.85, 0.62, 0.5), (8, 8, 8), 0.003, 0.5)
+    hair = material("Brown hair", (0.2, 0.09, 0.04), (8, 8, 8), 0.01, 0.7)
     foot_x = mark + d["foot_length"] / 2 + d["mark_width"] / 2
     toe = None
     for side in (-1, 1):
         y = side * d["foot_gap"] / 2
         foot = box("Shoe", (foot_x, y, 3), (d["foot_length"], d["foot_width"], 6), shoe, 1.2)
         toe = mesh_bounds(foot)[0][0]
-        _limb("Leg", (foot_x + 4, y, 6), (foot_x + 6, y, d["leg_height"]), 3.4, trouser)
+        _limb("Leg", (foot_x + 5, y, 5), (foot_x + 3, y * 0.8, d["leg_height"]), 4.2, trouser)
     check_length("Toes against the mark", round(toe, 4), round(mark + d["mark_width"] / 2, 4))
-    top = d["child_height"]
-    torso_x = foot_x + 6
-    box("Jacket", (torso_x, 0, (d["leg_height"] + top - 16) / 2 + 6), (14, 26, top - 16 - d["leg_height"]), jacket, 3)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=48, ring_count=24, radius=8.5, location=(torso_x - 1, 0, top - 8))
-    head = bpy.context.object
-    head.name = "Head"
-    head.data.materials.append(skin)
-    for face in head.data.polygons:
-        face.use_smooth = True
-    grip = Vector((hand_x + d["handle_length"] / 2, 0, h))
-    elbow = Vector((torso_x + 2, -9, h - 8))
-    shoulder = Vector((torso_x, -12, top - 25))
-    _limb("Forearm", elbow, grip + Vector((3, 0, 0)), 2.2, jacket)
-    _limb("Upper arm", shoulder, elbow, 2.6, jacket)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=3, location=grip)
-    fist = bpy.context.object
-    fist.name = "Fist"
-    fist.scale = (1.2, 1, 1)
-    fist.data.materials.append(skin)
-    for face in fist.data.polygons:
-        face.use_smooth = True
+    top, hip = d["child_height"], d["leg_height"]
+    torso_x, head_radius = foot_x + 3, 10.5
+    neck = top - 2 * head_radius
+    box("Jacket", (torso_x, 0, (hip + neck) / 2 - 2), (15, 25, neck - hip + 2), jacket, 6)
+    _limb("Neck", (torso_x, 0, neck - 5), (torso_x, 0, neck + 4), 3.6, skin)
+    _ball("Head", (torso_x - 1.5, 0, top - head_radius), head_radius, skin, (0.95, 0.9, 1))
+    _ball("Hair", (torso_x + 1.2, 0, top - head_radius + 1.8), head_radius, hair, (0.97, 0.98, 0.94))
+    _ball(
+        "Eye", (torso_x - 7, -7.6, top - head_radius + 0.5), 1.2, material("Dark eye", (0.02, 0.02, 0.03), (1, 1, 1), 0)
+    )
+    grip = Vector((hand_x + d["handle_length"] / 2 + 2, 0, h))
+    elbow = Vector((torso_x + 1, -13, h - 1))
+    shoulder = Vector((torso_x, -13, neck - 7))
+    _limb("Sleeve", shoulder, elbow, 3.4, jacket)
+    _ball("Shoulder", shoulder, 3.6, jacket)
+    _ball("Elbow", elbow, 3.4, jacket)
+    _limb("Forearm", elbow, grip, 2.6, skin)
+    _ball("Fist", grip, 3.6, skin, (1.15, 1, 1))
     gap = mark + d["mark_width"] / 2 - d["span"]
     print(f"Toes {gap:g} cm behind the rope end, against the mark, handle held {h:g} cm above the ground")
     return mark_box
@@ -160,6 +193,9 @@ def _lane(d):
     """Check that the widest swing fits into the free lane beside the rope."""
     if d["swing"] >= d["lane_half"]:
         raise ValueError("Keep the lane wider than the swing of the rope")
+    if not 0 < d["hand_width"] < d["mark_length"]:
+        raise ValueError("Keep the hand movement narrower than the toe mark")
+    print(f"Hand moves {d['hand_width']:g} cm from side to side, {d['mark_length']:g} cm toe mark")
     print(f"Swing allowance {d['swing']:g} cm each side, free lane {d['lane_half']:g} cm each side")
 
 

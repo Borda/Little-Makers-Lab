@@ -1,25 +1,47 @@
 title: Floating arms
-question: 🔮 Predict – Where will the adult's wrists be after they step out?
+question: 🔮 Predict – What will an adult's hands do after pushing on a door frame?
 materials:
-  - item: 📄 Paper and tape
+  - item: 📄 1 sheet of A4 paper
+  - item: 🟨 Paper tape
 tools:
-  - item: 🟫 Clear frame without a swinging door
-  - item: 📏 Ruler, marker and stopwatch
+  - item: 🚪 Frame without a swinging door
+  - item: 📏 30 cm ruler, marker, stopwatch
 steps:
-  - Mark the start and a spot one step ahead. Tape a scale with 5 cm bands to a sturdy cupboard beside that spot. Set zero at the hanging wrist. Mark a spot straight ahead to see wrist and scale side by side.
-  - 🧑 The adult rests the backs of both hands on the frame for 10 s. They step to the next mark and relax their arms. From your mark, watch the wrist nearest the scale for 10 s. Note its highest band.
-  - 🧑 The same adult repeats with a light push for 10 s. Stay put. Note the highest band in 10 s.
-  - ✅ Compare both bands with your guess. A tie counts. Point to both upper edges.
-rows: [Contact, Guess, Band]
-variants: [No pressure, Gentle pressure, Difference]
-reason: After a push, shoulder muscles may keep working briefly, so the wrist can rise. Your arm may feel lighter after you stop pushing a wall and step away.
-help: Only the adult pushes, gently and once. Clear the area. Skip for shoulder trouble. Stop at once if it hurts or feels uncomfortable.
+  - Make the scale and marks on the next page. In the table, guess the highest line for touch and push.
+  - 🧑 The adult stands in the frame and only touches it with the backs of both hands. ⏳ Time 10 s.
+  - Say “Now!” They step onto the nearer mark and let their hands hang. ⏳ Watch the fingers by the scale for 20 s. Note the highest line.
+  - ✅ 🧑 The adult goes back and gently pushes outwards for 10 s. Repeat step 3. Compare lines and guesses.
+rows: [Trial, My guess, Line]
+variants: [Touch, Gentle push, Difference]
+reason: During a push, shoulder muscles pull the arms outwards. In some people they then work on by themselves, so the hands rise. In others not. Did your guess fit? An arm may also feel lighter once you put down a bag held out from the body.
+help: Only the adult pushes, gently and once. Clear the area. Skip for shoulder trouble. Stop at once if it feels uncomfortable.
+construction:
+  - [
+      Draw the scale,
+      "Lay the paper upright. From the bottom edge up, make marks every 3 cm on both sides. Join them and number the lines 1 to 9 from the bottom. The bottom edge is line 0.",
+    ]
+  - [
+      Hang the scale,
+      "The adult stands in the frame with hands hanging loose. Tape the paper to the clear wall just beside it. Put the bottom edge as high as their fingertips.",
+    ]
+  - [
+      Tape two marks,
+      "In front of the middle of the frame, measure 30 cm and stick down tape for the adult. Measure 150 cm straight on, so five times the ruler. Stick down tape for yourself.",
+    ]
+  - [
+      Find your place,
+      "Sit on the farther mark, facing the frame. Your eyes are roughly level with the adult's fingers. Sit here in both trials. Do the fingers stay below line 1? Write 0. Do they rise above the paper? Write 9+.",
+    ]
+checks:
+  - [The fingers hang far below the paper, Move the paper down to the fingertips.]
+  - [The adult hides the scale, "Ask them to stand on the mark."]
 challenges:
-  - Pick a line. Did the wrist reach it?
-  - How many 5 cm bands apart are the peaks?
-  - Pair bands from zero. Guess if the gap goes. Re-sort both readings.
-how: 🛠️ Set up the marks
+  child: How many lines apart are the two trials? How many centimetres is that?
+  teen: Wait 5 minutes. Guess the line, then repeat only the touch.
+easier: Draw nothing. Say “Now!” and point to where the hands moved.
+next: Try another muscle. What does a heart do on a walk?
+how: 🛠️ Prepare the scale
 why: 💡 Explain the after-effect
-test: 🧪 Compare wrist heights
-improve: 🚀 Record the movement
+test: 🧪 Compare heights
+improve: 🚀 Explore further
 gap: Length of contact

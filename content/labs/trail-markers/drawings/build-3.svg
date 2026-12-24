@@ -1,19 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<g transform="translate(77 0)">
-<path d="M15 6H246V215H15Z" fill="#FFFDF5" stroke="#153449" stroke-width="3"/>
-<path d="M45 117V40H197" fill="none" stroke="#066E69" stroke-width="4"/>
-<path d="M78 73H188V183H78Z" fill="#D9EDE1" stroke="#153449" stroke-width="3"/>
-<path d="M45 44H207V62H45Z" fill="#FFE9A8" stroke="#153449" stroke-width="3"/>
-<path d="M45 44V54M56 44V50M67 44V54M78 44V54M89 44V50M100 44V54M111 44V50M122 44V54M133 44V50M144 44V54M155 44V50M166 44V54M177 44V54M188 44V50M199 44V54" fill="none" stroke="#153449" stroke-width="2"/>
-<circle cx="45" cy="117" r="8" fill="#1C62A4" stroke="#153449" stroke-width="3"/>
-<circle cx="78" cy="40" r="6" fill="#FFFFFF" stroke="#1C62A4" stroke-width="4"/>
-<circle cx="122" cy="40" r="6" fill="#FFFFFF" stroke="#1C62A4" stroke-width="4"/>
-<circle cx="177" cy="40" r="6" fill="#FFFFFF" stroke="#1C62A4" stroke-width="4"/>
-<text x="78" y="26" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">3</text>
-<text x="122" y="26" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">7</text>
-<text x="177" y="26" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">12 cm</text>
-<path d="M45 40H-20M45 117H-20" fill="none" stroke="#94A9B2" stroke-width="2" stroke-dasharray="4 4"/>
-<path d="M-8 42V115M-8 42L-13 50M-8 42L-3 50M-8 115L-13 107M-8 115L-3 107" fill="none" stroke="#1265b8" stroke-width="3"/>
-<text x="-20" y="78" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22" transform="rotate(-90 -20 78)">7 cm</text>
-</g>
+  <title>One eye just above the table edge at the start dot</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#DDE7EB"/>
+  <path d="M10 60.2H205.2V207.5H0V70.2Q0 60.2 10 60.2Z" fill="#B9CDD5"/>
+  <path d="M0 208.0H205.2V220H10Q0 220 0 210Z" fill="#93ADB8"/>
+  <path d="M5.7 198.0L205.2 198.0L205.2 93.5L5.7 93.5Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M205.2 160.0L72.2 160.0L72.2 112.5" fill="none" stroke="#153449" stroke-width="4"/>
+  <ellipse cx="201.2" cy="160.0" rx="6" ry="3.4" fill="#153449"/>
+  <ellipse cx="72.2" cy="150.5" rx="6" ry="3" fill="#153449"/>
+  <ellipse cx="72.2" cy="141.0" rx="6" ry="3" fill="#153449"/>
+  <ellipse cx="72.2" cy="126.8" rx="6" ry="3" fill="#153449"/>
+  <path d="M100.7 79.6L195.7 79.6L195.7 32.1L100.7 32.1Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M100.7 145.8L195.7 145.8L195.7 79.6L100.7 79.6Z" fill="#B97A3E" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M62.7 138.7L81.7 138.7L81.7 129.2L62.7 129.2Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M62.7 155.2L81.7 155.2L81.7 138.7L62.7 138.7Z" fill="#E3A32F" stroke="#8A5A12" stroke-width="2.5"/>
+  <g data-role="person">
+    <path d="M229.9 81.5Q218.5 110.0 222.3 126.2Q226.1 133.8 224.2 141.4L210.9 162.3Q210.0 169.9 222.3 169.9Q216.6 176.5 221.4 181.3Q218.5 187.9 225.2 190.8Q219.5 207.9 232.8 214.5Q249.9 220.2 290.7 205.0L295.5 220.0L365.8 220.0L362.0 176.5L352.5 72.0Z" fill="#F2BE99" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M225.2 98.6Q229.0 47.3 295.5 43.5Q390.5 43.5 390.5 133.8Q390.5 176.5 365.8 195.5Q343.0 195.5 333.5 172.7L318.2 129.0Q300.2 123.3 295.5 148.0Q282.2 123.3 282.2 96.7Q253.7 104.3 225.2 98.6Z" fill="#7A4524" stroke="#5B3218" stroke-width="2.5"/>
+    <path d="M299.2 148.0Q301.2 129.0 318.2 131.9Q331.6 142.3 322.1 159.4Q314.5 176.5 305.0 167.0Z" fill="#F2BE99" stroke="#8F4A26" stroke-width="2.2"/>
+    <path d="M223.3 187.0Q232.8 190.8 240.4 186.0" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M228.0 120.5Q242.3 111.0 256.5 119.5" fill="none" stroke="#5B3218" stroke-width="3"/>
+    <path d="M229.0 139.5Q241.3 124.3 256.5 140.4Q242.3 148.0 229.0 139.5Z" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+    <circle cx="236.55" cy="137.561" r="4.6" fill="#153449"/>
+  </g>
 </svg>

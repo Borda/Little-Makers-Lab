@@ -1,28 +1,29 @@
 title: Median vs mean
-question: 🔮 Predict – What does +1 m on the last slip change?
+question: 🔮 Predict – You write the longest jump a metre too long by mistake. What will that do to the middle number and the mean?
 materials:
-  - item: 📄 5 paper slips and 1 sheet
+  - item: 📄 5 equal paper slips and 1 sheet
     alternative: scrap paper
-  - item: 🟨 Tape for the start line
+  - item: 🟨 Tape for the line and a marker
 tools:
   - item: 📏 Tape measure
     detail: at least 2 m
   - item: ✏️ Pencil
+  - item: 👟 Shoes that do not slip
 steps:
-  - 🧑 Mark a line on a dry, level, clear surface. Make five standing jumps from it.
-  - 📏 Measure with an adult from the line to the nearer heel. Write each length in cm on a slip.
-  - Name the contest. Sort slips shortest first. Add lengths and divide by five. Note the third and the mean.
-  - ✅ Add 100 cm to the last slip only. Note new results and changes. Guess right?
+  - 🧑 An adult checks the place is dry, level and clear. Tape a line. Hold a tape marker. Jump from behind the line, feet together, no run-up.
+  - 📏 Stay put. Stick the marker behind the nearer heel. Measure line to marker in cm. Note it on a slip. Clear measure and marker. Jump five times.
+  - "Sort slips, shortest first. The third is the median. Total divided by five is the mean. Note both."
+  - Note a guess. Flip the last slip and write a number 100 larger. ✅ Find both again. Guess right?
 rows: [Record, Median, Mean]
-variants: [Before (cm), After (cm), Change (cm)]
-reason: Of five sorted numbers the median is the third. The extra 100 cm left the order alone, so the third stays. The mean rose 20 cm, as 100 cm is shared by five slips.
-help: Check the surface is nonslip. Keep the tape out of the landing zone. If slippery or hard, use the picture numbers.
+variants: [Before (cm), My guess (cm), After (cm)]
+reason: The order did not change, so the third number is the same. The mean splits the total into five equal shares. The extra metre adds 20 cm to each, so the mean rose. Likewise, one traffic jam raises your mean trip time.
+help: Check floor and shoes for grip. Keep the tape measure clear of landings. If slippery or hard, use picture numbers.
 challenges:
-  - Find the middle slip.
-  - Try two equal lengths. Which value is third after sorting?
-  - Reset. Guess the effect of +100 cm to the shortest. Check.
+  teen: Turn the slip back. Now add 100 cm to the shortest jump only. Guess the median and mean, sort the slips again and recalculate.
+easier: Sort five coloured pencils by length. Which one lies in the middle?
+next: One jump upset the mean. Will timing ten swings help?
 how: 🛠️ Make and sort slips
 why: 💡 What changed?
 test: 🧪 Compare results
 improve: 🚀 Try another change
-gap: 5 lengths, shortest first
+gap: Five jumps in centimetres

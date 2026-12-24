@@ -1,50 +1,50 @@
 title: A bedroom plan
-question: 🔮 Predict – How wide is the gap?
+question: 🔮 Predict – How far can the bed slide before it hits the desk?
 materials:
-  - item: 📄 1 paper sheet
-    detail: 10 × 5 cm
-    alternative: scrap paper
-  - item: 📄 1 coloured scrap
-    detail: at least 4 × 2 cm
+  - item: 📄 1 sheet of squared paper
+    detail: A4, 5 mm squares
+    alternative: template
+  - item: 🌈 1 coloured pencil
 tools:
-  - item: 📏 Ruler with millimetre marks
+  - item: 📏 Ruler
   - item: ✏️ Pencil
   - item: ✂️ Child scissors
 steps:
-  - 📏 Draw an 8 × 4 cm room. Add a 2.4 × 1.2 cm desk in the top right corner. Keep both long sides horizontal.
-  - From the desk, draw a row of ten 2 mm squares to the left along the top wall.
-  - 🧑 Draw a 4 × 1.8 cm bed on the scrap. Cut it out with an adult. Guess each gap.
-  - ✅ Lay the bed along the top wall, starting on the left. Slide it right twice by 1 cm. For each position, record the squares to the desk or mark a cross for an overlap. Choose who lives in the room.
-rows: [From left, My guess, Squares]
-variants: [0 cm, 1 cm, 2 cm]
-reason: Was your guess close? Each 2 mm square means 10 cm. How wide is the real gap after one move?
-help: At a table, help read the millimetres on the ruler and supervise cutting while seated. Stop cutting if the paper slips.
+  - 📏 Lay the paper sideways. Near the top, draw a 20 × 10 cm room. Add a 6 × 3 cm desk at its top right.
+  - 🧑 Draw a 10 × 4 cm bed in the bottom right corner of the paper. Colour it. Cut it out with an adult.
+  - Lay the bed in the top left corner of the room, long side against the top wall. Write a guess of the free squares after each move.
+  - ✅ Count the squares from bed to desk. Slide the bed 5 squares towards the desk and count again. Then 5 more. Desk covered? Write a cross.
+rows: [Move, My guess, Free squares]
+variants: [0 squares, 5 squares, 10 squares]
+reason: Was your guess close? Moving 5 squares took 5 from the gap, so 8 became 3. The plan shrinks everything equally, so each square is 10 cm in the room and the gap is 30 cm. A map shrinks a town the same way.
+help: Supervise cutting while seated at a table. Stop cutting if the paper slips.
 challenges:
-  - Call out where your character has most room.
-  - How many squares long is the bed? Check with a ruler.
-  - Start on the left. Move the bed 2 and 4 mm. Guess and count the free squares.
+  child: Turn the bed upright against the left wall. How many squares wider is the gap to the desk than at the start?
+  teen: Change the length of the bed. Guess how many squares it can slide to the desk. Check it.
+easier: Use the template. Choose who lives in the room and find the best place for their bed.
+next: On another plan, find out which well is closer to you.
 how: 🛠️ Build a room on paper
 why: 💡 Understand the scale
 test: 🧪 Test three positions
 improve: 🚀 Improve the plan
-gap: Scale of the plan
+gap: One square stands for
 construction:
   - [
       "Draw the room",
-      "Lay the 10 × 5 cm paper sideways. Draw an 8 × 4 cm rectangle inside it. Check that the two longer walls are the same length and run horizontally. Or use the first plan on the template. 💡 Lost count? Count the spaces between the lines, not the lines.",
+      "Lay the paper sideways and start a little below the top edge. Hold the ruler still and draw along the printed lines. The room is 40 squares long and 20 squares high.",
     ]
   - [
-      "Add the fixed desk",
-      "From the top right corner of the room, measure 24 mm left and 12 mm down. Complete the desk rectangle. Two sides should touch the walls along their full length.",
+      "Add the desk",
+      "From the top right corner of the room, measure 6 cm left and 3 cm down. Draw the two missing sides of the desk. The desk measures 12 × 6 squares.",
     ]
   - [
-      "Draw a measuring strip",
-      "Measure 20 mm left from the desk along the top wall. Draw a strip 2 mm wide there. Mark it every 2 mm to make ten equal squares.",
+      "Cut out the bed",
+      "🧑 Draw the bed right in the corner of the paper, so two cuts are enough. Colour it in. Cut exactly along the lines with an adult watching. The bed measures 20 × 8 squares. 💡 Does the bed end halfway across a square? Measure it and trim it.",
     ]
   - [
-      "Position the bed",
-      "🧑 Draw a 40 × 18 mm bed on the coloured scrap. Cut it out with an adult watching. Set it in the top left corner, long side along the squares. Leave it loose.",
+      "Slide the bed",
+      "Start in the top left corner of the room. Press the bed with a finger and slide it along the top wall until 5 squares show behind it. Keep the whole long side touching the wall. Count the free squares to the desk in the top row.",
     ]
 craft_link: Template
-craft_title: "Room and furniture at 1 : 50"
-craft_hint: "Move only the bed on plan 1. Red ticks mark its starting positions. With an adult watching, cut out the desk and wardrobe too. Leave room on plan 2 for the door to swing to the blue line. Draw a path to the desk on plan 3."
+craft_title: "Room and bed template"
+craft_hint: "The template replaces the squared paper. Do not cut the room, just turn the sheet so that the desk is at the top right. Colour the bed, cut it out with an adult watching and go on with step 3. Red ticks show where the bed starts for each move."

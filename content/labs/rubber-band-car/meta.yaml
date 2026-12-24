@@ -1,31 +1,32 @@
-version: v4.0
+version: v5.0
 model: rubber-band-car
 generator: car-parts
 views:
   preview: { position: [24, -25, 19], target: [8, 0, 0.8], scale: 23, size: [1500, 930] }
   lab: { position: [24, -27, 14], target: [8, 0, 0.8], scale: 22, size: [1500, 1100] }
 minutes: 60–90
-age: 7–12
+age: 10–12
+next: paddle-boat
 difficulty: master
-verification: geometry
+verification: [geometry, prototype]
 layout: guide
 image: drawings/cover.svg
 illustrations:
-  - drawings/generated/body-parts.svg
-  - drawings/generated/body-assembly.svg
-  - drawings/cover.svg
-  - drawings/generated/cut.svg
-  - drawings/generated/base.svg
-  - drawings/generated/pair.svg
+  - drawings/trace-base.svg
+  - drawings/cut-base.svg
+  - drawings/glue-wheels.svg
   - drawings/cut-lengths.svg
   - drawings/generated/straw.svg
   - drawings/generated/axle.svg
-  - drawings/generated/parts.svg
+  - drawings/pierce-wheels.svg
   - drawings/wheel-spacing.svg
   - drawings/generated/roll.svg
   - drawings/elastic-loop.svg
   - drawings/generated/pin.svg
   - drawings/generated/rear.svg
+  - drawings/generated/body-parts.svg
+  - drawings/generated/body-assembly.svg
+  - drawings/fit-shell.svg
   - drawings/bottle-prepare.svg
   - drawings/bottle-caps.svg
   - drawings/bottle-belts.svg
@@ -36,9 +37,9 @@ illustrations:
   - drawings/wheel-turns.svg
 troubleshooting:
   - { image: drawings/loose-wheel.svg, step: 19 }
-  - { image: drawings/slipping-band.svg, step: 15 }
+  - { image: drawings/slipping-band.svg, step: 12 }
   - { image: drawings/roll-back.svg, step: 23 }
-  - { image: drawings/short-run.svg, step: 12 }
+  - { image: drawings/short-run.svg, step: 9 }
 trial_values: [1, 2]
 sheet:
   image: drawings/generated/template.svg

@@ -58,7 +58,7 @@ def assemble() -> None:
     track, y = d["track"], d["track_y"]
     if (
         not 5 <= small < large <= 8
-        or not 2.5 <= cap_small < cap_large <= 8
+        or not 3 <= cap_small < cap_large <= 8
         or not 0 < track <= min(width, d["ruler"][0])
         or abs(y) + max(d["depth"], d["cap_depth"]) / 2 >= depth / 2
     ):
@@ -68,8 +68,7 @@ def assemble() -> None:
     tape = material("Yellow tape", (1, 0.69, 0.008), (6, 6, 6), 0.003)
     sheet = box("A4", (0, 0, -thickness / 2), d["sheet"], paper, 0)
     line = box("Track", (0, y, 0), (track, 0.08, 0.001), ink, 0)
-    for x in (-track / 2, track / 2):
-        box("End mark", (x, y, 0), (0.08, 2.8, 0.001), ink, 0)
+    box("Start mark", (-track / 2, y, 0), (0.08, 2.8, 0.001), ink, 0)
 
     orange, blue = (0.96, 0.083, 0.015), (0.009, 0.065, 0.36)
     for diameter, height, tint, illustrated in (

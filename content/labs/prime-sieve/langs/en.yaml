@@ -6,21 +6,47 @@ tools:
   - item: 📏 1 ruler
     detail: 30 cm
   - item: ✏️ 1 pencil
-  - item: ✏️ 1 coloured pencil
-    alternative: pencil
+    detail: with an eraser
 steps:
-  - At a table, draw a 20 × 20 cm grid of 2 cm squares. Write 1 to 100 in it, left to right, row by row. Cross out 1.
-  - Cheer for a number from 2 to 100. Guess counts after 2, after 2 and 3, and after all four.
-  - Cross out every second number from 4. Then count in threes from 6, fives from 10 and sevens from 14. Stop when the next number would be over 100.
-  - ✅ After each of those three stages, count the numbers left and compare with your guess.
+  - Turn the paper sideways. Draw a 20 × 20 cm grid with 2 cm squares from the top left corner.
+  - Write 1 to 100 row by row. Cross out 1. Circle a number to cheer for. Write three guesses in the table of how many will stay.
+  - "Pass 2: leave 2, cross out 4, 6, 8 up to 100. Count the numbers left and write the count."
+  - "Pass 3: leave 3, cross out in threes from 6. Count again. ✅ Then go in fives from 10 and sevens from 14. Count what is left. Did your number stay?"
+construction:
+  - [
+      "Make marks",
+      "Put the zero of the ruler at the top left corner of the paper. Hold the ruler and make a mark every 2 cm, from 2 to 20 cm. Make the same marks along the bottom edge.",
+    ]
+  - [
+      "Join the marks",
+      "Join each top mark to the bottom mark below it. Then make marks every 2 cm on the left edge and on the last upright line. Join them with 10 lines across.",
+    ]
+  - [
+      "Write the numbers",
+      "Write 1 to 10 in the first row. The number 11 goes back on the left, under 1. Finish with 100 in the tenth row.",
+    ]
+  - [
+      "Jump in threes",
+      "Count the crossed-out squares too. 6 is already crossed out, so jump on and cross out 9. At the end of a row, keep counting on the next one: 10, 11, 12. Finish when a jump would go over 100. Jump in fives and in sevens the same way.",
+    ]
+checks:
+  - [
+      "11 is not under 1",
+      "The row is one square short. Count the upright lines, there should be 10. Draw the missing line and write the numbers again.",
+    ]
+  - [
+      "3 is crossed out too",
+      "The first jump goes from 3 to 6. Rub out the line through 3. Leave the numbers 2, 5 and 7 alone too.",
+    ]
 rows: [Passes done, My guess, Left]
 variants: ["2", "2, 3", "2, 3, 5, 7"]
-reason: A crossed-out number can be split into equal rows. Seven pebbles cannot, so 7 stays. A prime has only two divisors, one and itself.
-help: Help with the grid. If the child loses their place, list the multiples and find them in order.
+reason: "You can lay 6 pebbles in equal rows, so 6 dropped out. With 7, one is left over, so 7 stayed. Primes are left: only 1 and the prime itself divide it exactly. Did their count surprise you? Two children cannot share 7 biscuits evenly either."
+help: A child can do it all alone. Lost the place? Let the child list the multiples by the grid and find them in order.
 challenges:
-  - Call when your number goes.
-  - Which pass crossed out 49? Find it.
-  - Copy after 2 and 3. Swap 5 and 7. Guess and compare survivors.
+  child: How many new numbers did pass 2 cross out? And pass 3? Find the difference.
+  teen: Write 101 to 130 on the back. After all passes, are only primes left? Guess, then divide what is left by 11.
+easier: Draw only five rows and look for primes up to 50.
+next: You can spot equal rows. Now share cards between equal envelopes and guess the unknown.
 how: 🛠️ Make and use the sieve
 why: 💡 Understand primes
 test: 🧪 Count after the passes

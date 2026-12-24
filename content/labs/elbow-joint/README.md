@@ -4,14 +4,17 @@ What path does a wrist follow as the forearm turns? The [triangle frame](../tria
 
 ## 🧪 Family trial
 
-Work indoors at a clear table. Cut two 12 × 4 cm strips from a clean cereal box. Label the upper arm A and the forearm B. Mark the centre of one end square on A and both end squares on B. Each centre lies 2 cm from the short edge and 2 cm from either side. Use a landscape A4 sheet with its centre marked.
+Work indoors at a clear table. The child cuts a clean 12 × 8 cm card into two 12 × 4 cm strips, labels the upper arm A and the forearm B, and marks one dot on A and two on B. Each dot lies 2 cm from the short edge and 2 cm from either side. Folding an A4 sheet in half both ways gives its middle without a long ruler.
 
-1. An adult uses a pencil over a lump of modelling clay to make the three card holes and one separate hole in the paper. Keep fingers clear. Only the free wrist hole in B needs to admit the pencil tip while drawing.
-2. The adult joins B over A over the sheet at its centre with a 1.5 cm split pin. Spread its legs under the paper, cover both with 4 cm of tape and check that B turns without tearing. Stop if the fastening loosens or a sharp edge appears. Keep the pin and model away from toddlers.
-3. Hold A pointing left. Aim B right, diagonally up to the right, then straight up. For each pose, predict and measure from the centre of the pin head to the centre of the wrist hole. Write centimetres in the table. Check whether the differences exceed the width of the marks.
-4. Return to the right. Keep the pencil upright through the wrist hole and sweep B upwards gently. Compare the trace with the prediction. For the last challenge build the [toilet-roll arm](#-toilet-roll-arm) and predict where the wrist stops.
+1. An adult uses a pencil over a lump of modelling clay to make the three card holes and one separate hole in the paper. Keep fingers clear. The wrist hole at the end of B must admit the pencil tip.
+2. The child stacks the sheet, A and B and pushes the blunt 15 mm split pin down through them. The adult spreads its legs under the paper, covers both with 4 cm of tape and checks that B turns without tearing. Stop if the fastening loosens or a sharp edge appears. Keep the pin and model away from toddlers.
+3. Set B straight in line with A. The child draws a guess of the wrist's path on the sheet, holds A and the sheet with one hand and sweeps B upwards with the pencil in the wrist hole.
+4. Set B straight, slanting and up. For each pose write a guess, then measure from the centre of the pin head to the centre of the wrist hole in centimetres. Compare the differences in millimetres with the width of the marks.
+5. For the challenge for ages 10–12 build the [toilet-roll arm](#-toilet-roll-arm) and guess where the wrist stops.
 
-Allow about 25 minutes for ages 7–12 with an adult. Estimate under CZK 50 for the sheet, one fastener and tape with reclaimed card. Assume a shared pencil, ruler, round-tipped scissors and reusable clay. Prices, timing and suitability await a family trial.
+The first challenge compares the shortest and longest length. The pictures beside the explanation show the three poses only, so they do not give away the line. A pin that jams the paper and a sheet that turns with B each have a fault box.
+
+Allow about 25 minutes for ages 7–12 with an adult, without the toilet-roll arm. Estimate under CZK 50 for the sheet, one fastener and tape with reclaimed card. Assume a shared pencil, ruler, round-tipped scissors and reusable clay. Prices, timing and suitability await a family trial.
 
 ## 📐 Geometry
 
@@ -21,15 +24,15 @@ The model checked the aligned holes through a 0.152 cm stack. The ideal circular
 
 ## 🧻 Toilet-roll arm
 
-An optional printable page, *Ruka z ruliček* (*Toilet-roll arm*), turns the finished card elbow into a rounded arm. The pin, the holes, the sheet and the trace stay as they are, so the card route remains complete and the reach stays 8 cm. The page text opens by telling the child to start from the finished elbow, so the pin joint is made only on the card and the construction page. The page holds full-size 6 cm and 4 cm gauges, the 5 × 5 cm calibration square and five pictures.
+An optional printable page, *Ruka z ruliček* (*Toilet-roll arm*), turns the finished card elbow into a rounded arm. The pin, the holes, the sheet and the trace stay as they are, so the card route remains complete and the reach stays 8 cm. The pin joint is made only on the card and the construction pages. The page holds full-size 6 cm and 4 cm gauges, the 5 × 5 cm calibration square and five pictures.
 
 1. Use a 10 cm toilet roll, 4–5 cm across. An adult flattens it and cuts along both folds into two halves.
 2. The child lays each half dome up on its gauge and marks the end. The adult cuts it to 6 cm and 4 cm.
 3. Prepare four 14 cm strips of 15 mm wide tape. The 6 cm half sits flush with the free end of A. Press two strips over it and onto the sheet to hold A still.
 4. The top view shows the 4 cm half on B with a 2 cm gap from each end of the half to the centre of the pin or wrist hole. Wrap the other two strips of tape over the half and under B as shown in the end view.
-5. The blue arrows on the tape show where to press it flat. The question mark shows a guess on the arc. Return B to the right, put the pencil through the wrist hole at the dot and follow the old line on the same sheet. Keep turning until B stops.
+5. Press the tape flat onto the sheet. The red cross shows an example of a guess and is not the true stopping point. Set B straight, put the pencil through the wrist hole, follow the old line on the same sheet and keep turning until B stops.
 
-The third challenge on the card points to the page and replaces the open-ended "turn B further". The adult box adds cutting the roll. Taping the shells to the strips makes both strips stiffer, and the reset is to lift B back to the right.
+The challenge for ages 10–12 points to the page. The page says that the adult cuts the roll. Taping the shells to the strips makes both strips stiffer, and the reset is to lift B back to the right.
 
 The [model](scripts/elbow_joint.py) presses each half onto the 4 cm strip as a circular arch with its cut edges on the strip edges. It checks the narrowest and widest roll and hides the parts from the opening render. It turns B a degree at a time and finds where any part of B first reaches the upper-arm shell or its tape.
 
@@ -47,8 +50,8 @@ Both sizes leave the three test positions and the whole trace from the right to 
 
 ## 📚 Sources
 
-- [BBC Bitesize, How do your muscles work?](https://bam.files.bbci.co.uk/bam/live/content/zytv7v4/pdf) shows a card arm joined at a split pin. This version replaces the elastic muscle with a fixed paper background and a wrist hole for tracing.
-- [US Consumer Product Safety Commission, Toys](https://www.cpsc.gov/id/Safety-Education/Toys) advises keeping small parts away from children under three.
+- [BBC Bitesize, How do your muscles work?](https://bam.files.bbci.co.uk/bam/live/content/zytv7v4/pdf) is the earlier design source for a card arm joined at a split pin; unable to verify, the page could not be fetched on 2026-12-24. This version replaces the elastic muscle with a fixed paper background and a wrist hole for tracing.
+- [US Consumer Product Safety Commission, Toys](https://www.cpsc.gov/id/Safety-Education/Toys) advises keeping small parts away from children under three.[^3]
 
 ## 🔬 Checked science
 
@@ -57,11 +60,14 @@ Both sizes leave the three test positions and the whole trace from the right to 
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Muscle pair arm*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *Elbow joint* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll arm*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
 - **v1.1** — Remove the split-pin source line and add checked-science sources on the hinge and circle geometry.
 - **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Elbow joint* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^3]: Toys, US Consumer Product Safety Commission. <https://www.cpsc.gov/id/Safety-Education/Toys>. "Keep small balls and toys with small parts away from children younger than age 3" Fetched 2026-12-24.
 
 [^1]: 9.4 Synovial Joints, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints>. "The hinge joint of the elbow works like a door hinge." Fetched 2026-12-15.
 

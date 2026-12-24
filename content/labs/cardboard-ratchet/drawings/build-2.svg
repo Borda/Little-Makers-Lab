@@ -1,15 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#286795"/></marker></defs>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <rect x="73" y="24" width="252" height="174" rx="5" fill="#aa7950" stroke="#775037" stroke-width="3"/>
-    <rect x="73" y="18" width="252" height="174" rx="5" fill="#e2b280" stroke="#775037" stroke-width="3"/>
-    <path d="M179.0 150.0L179.0 134.8L222.1 132.1L211.4 121.4L240.0 89.0L224.8 89.0L222.1 45.9L211.4 56.6L179.0 28.0L179.0 43.2L135.9 45.9L146.6 56.6L118.0 89.0L133.2 89.0L135.9 132.1L146.6 121.4Z" fill="#72b5d5" stroke="#286795" stroke-width="3" />
-    <ellipse cx="179" cy="89" rx="8" ry="8" fill="#f5ead1" stroke="#775037" stroke-width="3"/>
-    <path d="M175 88h8" fill="none" stroke="#775037" stroke-width="2" />
-    <path d="M179 54v24" fill="none" stroke="#286795" stroke-width="2" stroke-dasharray="6 6"/>
-    <ellipse cx="179" cy="47" rx="9" ry="5" fill="#f6d173" stroke="#775037" stroke-width="3"/>
-    <path d="M217 54v25" fill="none" stroke="#286795" stroke-width="4" />
-    <path d="M217.0 82.0L222.0 69.0L212.0 69.0Z" fill="#286795" stroke="#286795" stroke-width="1" />
-    <text x="261" y="172" fill="#24384b" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="25" font-weight="700">14 × 12 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>An adult pierces the base, the small square and the wheel</title>
+  <path d="M11.2 190.4L212.8 190.4L212.8 17.6L11.2 17.6Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M11.2 94.4L102.2 94.4M11.2 88.4L11.2 100.4M102.2 88.4L102.2 100.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="59.2" y="126.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M107.2 17.6L107.2 89.4M113.2 17.6L101.2 17.6M113.2 89.4L101.2 89.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="153.2" y="65" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">8 cm</text>
+  </g>
+  <circle cx="107.2" cy="94.4" r="4" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <g data-symbol="actions/adult" transform="translate(368 34) scale(0.75 0.75)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
+<path d="M50.5 45.5C55.8 48.4 58.5 53 58.5 60.5H46C50 56.5 51.5 51.5 50.5 45.5Z" fill="#DE6C28"/>
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M17 60V54.5M47 60V54.5" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M25.5 35V41.5Q32 51 38.5 41.5V35Z" fill="#E6AB82"/>
+<path d="M24 41.5H25.5Q32 51 38.5 41.5H40" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<ellipse cx="13.6" cy="25.5" rx="4.4" ry="5" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="50.4" cy="25.5" rx="4.4" ry="5" fill="#E6AB82" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M13.0 22.9Q10.6 23.7 11.4 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M51.0 22.9Q53.4 23.7 52.6 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="#F2C09A"/>
+<path d="M48.5 23V25C48.5 35.5 41 42 32 42Q28.5 42 25.3 40.6C37 40 45.5 33.5 48.5 23Z" fill="#E6AB82"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="#A05A38"/>
+<path d="M49.7 15C49.8 18 49.5 21 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C38.5 15.5 44.5 17 49.7 15Z" fill="#7F4227"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="none" stroke="#5E2E18" stroke-width="1.7"/>
+<path d="M19.5 13Q22 9 26.5 7.8" fill="none" stroke="#C98A62" stroke-width="1.7"/>
+<path d="M25 25.4V27.6M39 25.4V27.6" fill="none" stroke="#153449" stroke-width="3"/>
+<path d="M27 33.5Q32 38 37 33.5" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end actions/adult -->
+  </g>
+  <rect x="262" y="20" width="38.4" height="38.4" rx="0" fill="#F3D5A8" stroke="#8F4A26" stroke-width="2"/>
+  <circle cx="281.2" cy="39.2" r="4" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M262 72L300.4 72M262 66L262 78M300.4 66L300.4 78" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="281" y="102" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+  </g>
+  <path d="M300.0 211.0L300.0 198.8L334.6 196.6L326.0 188.0L349.0 162.0L336.8 162.0L334.6 127.4L326.0 136.0L300.0 113.0L300.0 125.2L265.4 127.4L274.0 136.0L251.0 162.0L263.2 162.0L265.4 196.6L274.0 188.0Z" fill="#9CCBE6" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M300.0 211.0L300.0 198.8L288.2 200.5Z" fill="#EE7C63" stroke="#9C2F22" stroke-width="1.7"/>
+  <ellipse cx="300.0" cy="162.0" rx="2.4" ry="2.4" fill="#FFFFFF" stroke="#153449" stroke-width="1.7"/>
+  <g data-symbol="supplies/awl" transform="translate(320 142) scale(0.9 0.9)">
+<g transform="translate(-32 -32)">
+<g transform="rotate(45 32 32)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 32H34L32.6 60L32 62L31.4 60Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M32.6 33H33.4L32.4 58Z" fill="#9FB3BF"/>
+<path d="M27.5 27H36.5V33H27.5Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M33 28H35.6V32.1H33Z" fill="#9FB3BF"/>
+<path d="M27 27Q21 20 22 11Q23 2 32 2Q41 2 42 11Q43 20 37 27Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M35 26.1H36.6Q42 19.5 41.1 11Q40.4 5 36 3.6Q39 14 35 26.1Z" fill="#D95B46"/>
+<path d="M26.5 14Q26 8 29.5 6" fill="none" stroke="#FF9C8C" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end supplies/awl -->
   </g>
 </svg>

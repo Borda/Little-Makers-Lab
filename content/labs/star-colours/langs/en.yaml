@@ -1,42 +1,44 @@
 title: Star colours
-question: 🔮 Predict – Which of these three stars has the hottest surface?
+question: 🔮 Predict – Red on a tap means hot. Which star is hottest?
 materials:
   - item: 📄 1 A4 sheet of paper
+  - item: 🌈 Blue, red and orange pencils
 tools:
   - item: ✂️ Scissors and 📏 ruler
-  - item: ✏️ Blue, red and orange pencils
+  - item: ✏️ Pencil and 🪙 coin about 24 mm across
 steps:
-  - Cut three 5 × 10 cm strips and fold them in half. Draw three circles of the same size, matching A, B and C.
-  - 🧑 Ask an adult to write the secret facts from the build page inside. Lay the closed cards under the same light.
-  - Pick a favourite. Order colours red to blue. Predict a ranking, coolest first.
-  - ✅ Open the cards. Rank the stars by their values in kelvins (K). Record the order and compare with your guess.
-rows: [Card, Guess for rank, Rank by K]
+  - Cut and fold three 5 × 10 cm strips. Trace the coin on them. Colour the circles and mark them A, B, C.
+  - 🧑 An adult secretly writes the temperatures inside and gives you back the closed cards.
+  - Order the closed cards from the coolest star to the hottest. Write your guess in the table, 1 is coolest.
+  - ✅ Open the cards. More kelvins (K) mean a hotter surface. Write the order by K and compare it with your guess.
+rows: [Card, My guess, Order by K]
 variants: [A, B, C]
-reason: A hotter star surface gives off a greater share of blue light. Its colour helps you estimate the temperature.
-help: Write the values in secret. If shades are hard to tell apart, name them using the marks on the cards.
+reason: The blue star is hottest, the red one coolest. A hotter surface gives off a greater share of blue light, so its colour shows the temperature. Did the tap mislead you? Its colours are only agreed signs. A hotplate glows dark red at first, then more orange.
+help: Secretly copy the temperatures from build step 4, then cover that page. Shades mixed up? Name them. Your child must not touch a hot hotplate.
 how: 🛠️ Make star cards
 why: 💡 Understand a star’s colour
-test: 🧪 Compare colour and temperature
-improve: 🚀 Improve your comparison
+test: 🧪 Test your guess
+improve: 🚀 Improve your row
 gap: Star colours
 challenges:
-  - Open after a guess.
-  - How many K apart are the extremes?
-  - Pick the closest pair. Check the gaps in K.
+  child: How many kelvins apart are the hottest and the coolest star?
+  teen: Make card D with a white Sun. Guess its place in the row. Then check, the Sun is about 5,800 K.
+easier: Start with cards A and B only. Which star is hotter?
+next: Light up a whole constellation on the wall.
 construction:
   - [
       Cut and fold,
-      "Cut three 5 × 10 cm strips. Bring the short sides of each strip together and fold. You get three 5 × 5 cm cards that open.",
+      "Draw three 5 × 10 cm strips on the paper and cut them out. On each one put the short sides together and run a finger along the fold. You have three 5 × 5 cm cards.",
     ]
   - [
-      Mark the cards,
-      "On each closed card draw the same circle about 2.4 cm across. Colour A pale blue, B red and C orange. Write the letter under the circle.",
+      Trace the coin,
+      "Lay a closed card with its fold away from you. Hold the coin nearer the fold and trace it. Leave room for a letter under the circle.",
     ]
+  - [Colour the stars, "Colour circle A pale blue, B red and C orange. Write the letters A, B and C under the circles."]
   - [
-      Hide the values,
-      "🧑 The adult writes inside without showing you. A is Rigel at about 10,000 K. B is Betelgeuse at about 3,500 K. C is Arcturus at about 4,500 K. The adult closes the cards.",
+      Hide the temperatures,
+      "🧑 The adult writes inside in pencil, on the lower half. A is Rigel, about 10,000 K. B is Betelgeuse, about 3,500 K. C is Arcturus, about 4,500 K. Do not look. The adult closes the cards and gives them back to you.",
     ]
-  - [
-      Check your guess,
-      "Spread the closed cards under one light. Guess the temperature order without looking inside. Write your guess then open the cards. Close and shuffle them to reset.",
-    ]
+checks:
+  - ["The temperature shows through", "Put a paper offcut inside the card. Close it and try again."]
+  - ["The card opens by itself", "Close it and run a finger along the fold until it stays down."]

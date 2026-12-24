@@ -1,27 +1,50 @@
 title: Can you make the connection?
-question: 🔮 Predict – Will the shorter route win if you wait for another bus?
+question: 🔮 Predict – Which way reaches C first, longer direct or shorter with a change?
 materials:
-  - item: 📄 1 sheet of paper
+  - item: 📄 1 sheet of squared paper
+    detail: A4
   - item: 🧢 1 large lid
-    alternative: folded scrap of paper
+    detail: about 4 cm
+    alternative: folded paper
 tools:
-  - item: ✏️ Coloured pencils
-    alternative: pencil
+  - item: 🌈 Coloured pencils
+    detail: 3 colours
+  - item: ✏️ Pencil
 steps:
-  - "Copy the map and draw a time line 9:00–9:30 under it, one tick per minute. The lid is your passenger: it rides the map, you count time on the line. Start at A at 9:00. Name stop B."
-  - The direct ride to C takes 20 min. When will you arrive?
-  - Now go via B. A to B takes 7 min. The next bus leaves at 9:09. Wait at B, then ride 8 min to C.
-  - ✅ Record the wait and arrival at C. Repeat for 9:12 and 9:16. When does the direct bus win?
+  - Draw the map and the time line. A square is 1 minute. Put a star by the way you think will win.
+  - The lid is your passenger. It leaves A at 9.00. Slide it the direct way to C. Colour 20 squares under the line.
+  - Put the lid back at A. Ride to B and colour 7 squares in a new row. Wait until 9.09. Ride to C and colour 8 more.
+  - ✅ Note the wait and arrival. Try leaving B at 9.12 and 9.16. Start each new row at 9.00. Which way won?
 rows: [Leave B, Wait (min), Reach C]
-variants: ["9:09", "9:12", "9:16"]
-reason: The trip via B takes the ride and the wait. If the first bus leaves without you, the wait grows and the direct ride arrives first. You know this from a missed bus.
-help: Help count the minutes along the ticks. Give younger children folded paper in place of a lid.
+variants: ["9.09", "9.12", "9.16"]
+reason: Rides via B never change. If the second bus leaves later, you wait longer, so you arrive later. Did you guess right? At a stop, check the wait for the next bus.
+help: Help find the first square after 9.00. Are toddlers nearby? Swap the lid for folded paper.
 challenges:
-  - "Announce your next service."
-  - "Compare arrivals for 9.09 and 9.16."
-  - "Start at A at 9.00. Guess and check which departure from B gives a tie."
-how: 🛠️ Draw the map and set off
+  child: Invent a departure from B after 9.07. Guess who wins. Colour it.
+  teen: The first bus reached B 3 min late. Which departure did you miss? Find a new one that still lets the change win.
+easier: A younger friend drives the lid around the map and calls out the letter at each stop.
+next: The bus made it. Which slope will a cable car need?
+how: 🛠️ Draw the rides
 why: 💡 Include the wait
 test: 🧪 Compare three departures
 improve: 🚀 Improve the connection
-gap: Route
+gap: 1 square
+construction:
+  - [
+      "Draw the map",
+      "Turn the paper sideways. Draw three stops on the top half and mark them A, B and C. Take the direct way from A to C around the top. The shorter way goes through B. Use a different colour for each ride and write its minutes beside it. Leave space below.",
+    ]
+  - [
+      "Draw the time line",
+      "Under the map, trace a line 30 squares long. Write 9.00 at its start. Count 10 squares, make a mark and write 9.10. Add 9.20 and 9.30 the same way. Count the squares, not the lines between them.",
+    ]
+  - [
+      "Colour the rides and leave room for the wait",
+      "Colour the direct ride in the first row. Skip one row. In the next one, colour 7 squares from 9.00. Now you are waiting at B, so leave the squares empty until 9.09. That is one square before 9.10. Colour the second ride from there. Its end is the arrival. Count the minutes on from 9.10.",
+    ]
+checks:
+  - [
+      "No gap between the rides",
+      "The wait at B is missing. Start a new row and colour the second ride only from its departure.",
+    ]
+  - ["The ride does not start at 9.00", "You would arrive too late. Start a new row right under the first mark."]

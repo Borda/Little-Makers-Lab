@@ -1,17 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="166" viewBox="0 0 500 166">
-  <path d="M43 103A49 49 0 1 1 102 103M220 103A49 49 0 1 1 279 103M398 103A49 49 0 1 1 457 103" fill="#254678" stroke="#163558" stroke-width="3"/>
-  <g fill="none" stroke="#9BC4E7" stroke-width="2" stroke-dasharray="4 4">
-    <circle cx="72" cy="64" r="10"/><circle cx="249" cy="64" r="20"/><circle cx="427" cy="64" r="35"/>
-  </g>
-  <g fill="#FFF2BF" stroke="#FFF2BF" stroke-width="1.5">
-    <path d="M62 64L69 60L69 68Z"/><circle cx="62" cy="64" r="2.9"/>
-    <path d="M249 44L245 53L254 54Z"/><circle cx="249" cy="44" r="2.9"/>
-    <path d="M455 85L447 85L446 77Z"/><circle cx="455" cy="85" r="2.9"/>
-    <path d="M69 64H75M72 61V67M246 64H252M249 61V67M424 64H430M427 61V67"/>
-  </g>
-  <path d="M16 89H128V112H16ZM193 89H305V112H193ZM371 89H483V112H371Z" fill="#DC9B60" stroke="#874F2F" stroke-width="2"/>
-  <path d="M402 89A35 35 0 0 0 452 89" fill="none" stroke="#62391F" stroke-width="2.2" stroke-dasharray="5 4"/>
-  <text x="72" y="152" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#174E6D">A</text>
-  <text x="249" y="152" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#174E6D">B</text>
-  <text x="427" y="152" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32" fill="#174E6D">C</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130" stroke-linecap="round" stroke-linejoin="round">
+  <title>A star near the pole star stays above the hills and a far one passes behind them</title>
+  <rect x="1" y="1" width="498" height="128" rx="10" fill="#234673" stroke="#153449" stroke-width="2"/>
+  <path d="M280.0 66.0L279.4 60.0M278.0 55.2L275.3 49.8M272.2 45.8L267.7 41.8M263.4 39.1L257.8 37.0M252.8 36.1L246.8 36.2M241.8 37.1L236.2 39.4M231.9 42.1L227.5 46.1M224.5 50.2L221.9 55.6M220.5 60.5L220.0 66.5M220.5 71.5L222.2 77.3M224.5 81.8L228.1 86.5M231.9 89.9L237.0 93.1M241.8 94.9L247.7 95.9M252.8 95.9L258.6 94.7M263.4 92.9L268.4 89.7M272.2 86.2L275.7 81.4M278.0 76.8L279.6 71.1" fill="none" stroke="#9FBFE5" stroke-width="2"/>
+  <path d="M296.0 104.6L299.6 99.8M302.2 95.6L304.9 90.3M306.7 85.7L308.3 80.0M309.3 75.2L309.9 69.2M310.0 64.3L309.5 58.3M308.7 53.5L307.2 47.7M305.5 43.1L302.9 37.7M300.4 33.5L296.9 28.6M293.7 24.9L289.4 20.8M285.6 17.7L280.6 14.4M276.3 12.1L270.8 9.7M266.1 8.2L260.3 6.9M255.4 6.2L249.4 6.0M244.6 6.2L238.6 7.1M233.9 8.2L228.2 10.1M223.7 12.1L218.4 15.0M214.4 17.7L209.8 21.5M206.3 24.9L202.4 29.5M199.6 33.5L196.6 38.7M194.5 43.1L192.5 48.8M191.3 53.5L190.4 59.4M190.0 64.3L190.2 70.3M190.7 75.2L191.9 81.1M193.3 85.7L195.6 91.3M197.8 95.6L201.0 100.7" fill="none" stroke="#9FBFE5" stroke-width="2"/>
+  <path d="M2 116Q60 96 130 108Q200 116 262 106Q350 96 420 106Q470 110 498 102V119Q498 128 489 128H11Q2 128 2 119Z" fill="#1F6B45" stroke="#174F35" stroke-width="2"/>
+  <rect x="395" y="88" width="26" height="22" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M390 89L408 74L426 89Z" fill="#BC3B25" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="404" y="95" width="8" height="8" rx="0" fill="#FFE5A1" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M250.0 54.0L253.0 61.9L261.4 62.3L254.8 67.6L257.1 75.7L250.0 71.0L242.9 75.7L245.2 67.6L238.6 62.3L247.0 61.9Z" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="1"/>
+  <path d="M224.0 43.0L226.0 48.3L231.6 48.5L227.2 52.0L228.7 57.5L224.0 54.4L219.3 57.5L220.8 52.0L216.4 48.5L222.0 48.3Z" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="1"/>
+  <path d="M312.0 30.0L314.0 35.3L319.6 35.5L315.2 39.0L316.7 44.5L312.0 41.4L307.3 44.5L308.8 39.0L304.4 35.5L310.0 35.3Z" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="1"/>
+  <circle cx="40" cy="40" r="1.8" fill="#CFE6FF" stroke="#CFE6FF" stroke-width="0.5"/>
+  <circle cx="95" cy="82" r="1.8" fill="#CFE6FF" stroke="#CFE6FF" stroke-width="0.5"/>
+  <circle cx="130" cy="28" r="1.8" fill="#CFE6FF" stroke="#CFE6FF" stroke-width="0.5"/>
+  <circle cx="380" cy="34" r="1.8" fill="#CFE6FF" stroke="#CFE6FF" stroke-width="0.5"/>
+  <circle cx="440" cy="66" r="1.8" fill="#CFE6FF" stroke="#CFE6FF" stroke-width="0.5"/>
+  <circle cx="475" cy="25" r="1.8" fill="#CFE6FF" stroke="#CFE6FF" stroke-width="0.5"/>
+  <circle cx="355" cy="78" r="1.8" fill="#CFE6FF" stroke="#CFE6FF" stroke-width="0.5"/>
 </svg>

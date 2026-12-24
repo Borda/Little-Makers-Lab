@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: food-web
 views:
-  preview: { position: [-2, -15, 42], target: [0, 0, 0], scale: 35, size: [1440, 880] }
-  lab: { position: [0, -8, 40], target: [0, 0, 0], scale: 35, size: [1440, 660] }
-minutes: 25
-age: 6–12
+  preview: { position: [-2, -15, 42], target: [0, 0, 0], scale: 34, size: [1440, 880] }
+  lab: { position: [0, -8, 40], target: [0, 0, 0], scale: 40, size: [1440, 660] }
+minutes: 40
+age: 7–12
+next: flower-pollination
 difficulty: easy
 verification: geometry
 layout: card

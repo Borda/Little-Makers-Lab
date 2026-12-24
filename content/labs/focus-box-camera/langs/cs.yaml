@@ -1,31 +1,32 @@
 title: Fotoaparát z krabic
-question: 🔮 Odhadni – Kam posuneš plátno, až zaostříš z krajiny na rám okna 1 m od lupy?
+question: 🔮 Odhadni – Kam posuneš plátno, až místo domu venku zaostříš na rám okna?
 materials:
-  - item: 📦 2 krabice od bot
-    detail: 32 a 25 cm dlouhé
+  - item: 📦 2 krabice od bot s víkem
+    detail: 32 a 25 cm
   - item: 🔍 1 lupa
-    detail: sklo 5–8 cm
+    detail: průměr 5–8 cm
   - item: 📄 Pauzovací papír
     detail: 15 × 7 cm
     alternative: pečicí papír
   - item: 🟨 Lepicí páska
 tools:
-  - item: ✂️ Nůž a 🔪 prkénko
-    detail: pro dospělého
   - item: 📏 Pravítko 30 cm a ✏️ tužka
+  - item: ✂️ Pevné nůžky a 📚 knihy
+  - item: 🔪 Nůž a 🟫 prkénko
+    detail: pro dospělého
 steps:
-  - 🔍 Ve 3 m od okna bez přímého slunce drž lupu a za ní papír. Nikdy nemiř do slunce! Jasná skvrna? Odvrať lupu. Až je venku ostré, změř lupa–papír. Hodí se 10–20 cm.
-  - 🧑 Dospělý vyřízne otvory. Postav fotoaparát podle návodu, 3 m od okna.
-  - Vyber detail, podle kterého zaostříš. Zapiš tip. Zezadu sleduj plátno a posuň malou krabici, až je venku ostré. Sundej víko. 📏 Změř mezeru u přední stěny.
-  - Zopakuj s rámem 1 m od lupy. Pak znovu zaostři na krajinu venku.
+  - Seď 1 m od okna, kam nesvítí slunce. Nikdy na něj nemiř! Jasná skvrna? Odvrať lupu. 🔍 Lupu drž u nuly 📏 pravítka. Posouvej za ní papír, až je dům venku ostrý. Hodí se 10–20 cm.
+  - Postav fotoaparát. 🧑 Dospělý vyřízne otvory.
+  - Podlož ho 📚 knihami, ať míří na dům i rám. Zezadu sleduj plátno. Posouvej malou krabici, až je dům ostrý. Sundej víko a změř mezeru.
+  - Zapiš tip pro rám. Zaostři na něj a změř. Co se stalo s domem? Nakonec zaostři znovu na dům.
 rows: [Cíl, Můj tip, Mezera (cm)]
-variants: [Venku, Rám 1 m, Venku znovu]
-reason: Lupa ohne paprsky z každého bodu do jednoho bodu za sebou. Jen tam je obraz ostrý. Z blízkého rámu se paprsky víc rozbíhají, a tak se sejdou dál. Vyšel ti tip? Tak zaostřuje i fotoaparát.
-help: Řežte vy. Nikdy nemiřte na slunce, lupa zapálí papír. Při jasné skvrně lupu odvraťte. Lupu ukládejte zakrytou, mimo okno.
+variants: [Dům venku, Rám 1 m, Dům znovu]
+reason: Lupa ohne paprsky z každého bodu tak, že se za ní sejdou. Tam je obraz ostrý. Z blízkého rámu se víc rozbíhají, a tak se sejdou dál. Vyšel ti tip? Tak ostří i fotoaparát s posuvnou čočkou. Máš ho doma?
+help: Nožem řežte vy. Nemiřte na slunce, lupa zapálí papír. Jasná skvrna? Lupu odvraťte. Uložte ji zakrytou mimo okno.
 challenges:
-  - Řekni „cvak“, až vidíš detail ostře.
-  - O kolik cm se mezera změnila?
-  - Tipni mezeru pro rám ve 2 m. Zaostři na stejnou hranu a změř.
+  teen: Dej lupu 2 m od rámu. Tipni mezeru, zaostři na rám a změř ji.
+easier: Mladší pomocník sleduje plátno a zavolá „ostrý!“, když uvidí dům jasně.
+next: Lupa otočila dům. Co udělá voda s šipkou?
 how: 🛠️ Postav fotoaparát
 why: 💡 Pochop zaostření
 test: 🧪 Zaostři daleko a blízko
@@ -33,34 +34,36 @@ improve: 🚀 Vylepši pokus
 gap: Rám okna od lupy
 construction:
   - [
-      "Nejdřív vyzkoušej lupu",
-      "Zůstaň 3 m od okna bez přímého slunce. Nikdy nemiř na slunce. Jasná skvrna? Hned odvrať lupu. Posouvej papír za lupou, až na něm rozeznáš vzdálenou střechu. Změř vzdálenost od skla k papíru. Mimo 10–20 cm? Před řezáním zkus jinou lupu.",
+      "Narýsuj výřez",
+      "Vejde se malá krabice s víkem do velké? Sundej víka. ✏️ Na přední stěnu malé krabice narýsuj doprostřed výřez 13 × 5 cm, 15 mm nade dnem. Nasaď malé víko. Zůstal výřez celý vidět? Víko zase sundej.",
     ]
   - [
-      "Plátno v malé krabici",
-      "Zkus, jestli malá krabice s víkem vjede do velké. Přilep jí víko páskou. 🧑 Dospělý odřízne zadní čelo. V předním čele vyřízne okno 13 × 5 cm, 1,5 cm nade dnem. 🟨 Zevnitř přes okno přilep 📄 pauzovací papír.",
+      "Obkresli lupu",
+      "Velkou krabici postav přední stěnou nahoru. Uprostřed stěny udělej křížek 45 mm nade dnem krabice. 🔍 Polož na něj lupu, rukojeť do strany. Vidíš křížek uprostřed skla? Obkresli obrubu.",
     ]
   - [
-      "Značka pro lupu",
-      "Postav malou krabici oknem před čelo velké. ✏️ Na boku velké označ výšku středu okna a přenes ji doprostřed čela. 🧑 Dospělý tu vyřízne kruh o 1,5 cm menší než sklo lupy a odřízne zadní čelo krabice i víka.",
+      "Otevři zadní stěny",
+      "✂️ Nastřihni zadní stěnu velké krabice v obou rozích až ke dnu. Odklop ji a odstřihni podél ohybu. Stejně otevři malou krabici. Z obou vík odstřihni zadní okraj. Vidíš zezadu až na přední stěny?",
+    ]
+  - [
+      "Předej řezání",
+      "🧑 Dospělý podloží stěnu prkénkem a nožem vyřízne výřez v malé krabici. Ve velké vyřízne kruh 1 cm uvnitř tvé čáry. Potom přilož lupu na čáru. Zakrývá sklo celou díru?",
+    ]
+  - [
+      "Přilep plátno a víko",
+      "📄 Pauzovací papír přilož na výřez zevnitř. Napni ho a 🟨 přilep všechny čtyři okraje. To je plátno. Nasaď malé víko a přilep ho. Je plátno hladké, bez záhybů?",
     ]
   - [
       "Přilep lupu",
-      "Přilož lupu zvenku na kruh, rukojetí do strany. 🟨 Přilep obrubu páskou nahoře i dole. Podívej se zezadu dovnitř. Svítí světlo jen přes sklo?",
+      "Přilož lupu zvenku na čáru. 🟨 Přilep obrubu nahoře i dole. Páska nesmí na sklo. Nasaď velké víko, ale nelep ho. Zakryj sklo dlaní a nahlédni zezadu. Kde prosvítá světlo, přelep škvíru.",
     ]
   - [
-      "Najdi škvíry",
-      "Nasaď víko. Zakryj sklo dlaní a nahlédni zezadu. Prosvítají rohy? Přelep škvíry páskou přes kousek kartonu z odřezků. Spoje víka přelep jen dočasně. Po zkoušce musí jít víko sundat. Uvolni sklo.",
+      "Zasuň a změř",
+      "Sundej velké víko. Vlož malou krabici plátnem k lupě a víko vrať. Po zaostření malou krabici přidrž a víko sundej. Polož na ni 📏 pravítko, nulu opři zevnitř o přední stěnu. Přečti číslo nad přední hranou malé krabice.",
     ]
+checks:
+  - [Obraz je bledý, "Přelep škvíry a zastiň zadní otvor dlaněmi. Miř na dům, na který svítí denní světlo."]
   - [
-      "Zasuň krabici",
-      "Vsuň malou krabici oknem napřed. Mezi předními stěnami nech přibližně tolik místa, kolik bylo mezi lupou a papírem. Krabice drhne? Uhlaď odstávající pásku. Plátno se po puštění nehýbe.",
-    ]
-  - [
-      "Hledej ostrou hranu",
-      "S víkem na místě sleduj plátno zezadu. Posouvej malou krabici po kouscích tam a zpět. Kde je hrana střechy nejostřejší? Obraz je bledý? Zastiň zadní otvor dlaněmi ze stran. Je tmavý? Zkontroluj, zda páska nezakrývá sklo.",
-    ]
-  - [
-      "Odečti mezeru shora",
-      "Přidrž malou krabici. Sundej víko velké. Přilož nulu pravítka k vnitřní straně stěny s lupou. Čti u přední hrany malé krabice. Vrať víko. Zůstal okraj střechy ostrý? Stejně měř i při ostření na rám. Nakonec lupu zakryj a ulož mimo okno.",
+      Dům je pořád rozmazaný,
+      "Nastav mezeru podle vzdálenosti papíru v kroku 1 na první straně. Pak krabici posouvej po kouscích.",
     ]

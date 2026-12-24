@@ -2,7 +2,14 @@
 width: 12
 height: 6
 cell: 1
+paper_square: 0.5
 margin: 0.6
 paper_thickness: 0.012
-wells: [[1, 1], [11, 1], [6, 5]]
-houses: [[3, 2], [9, 2], [6, 3]]
+wells: [[2, 2], [9, 1], [6, 5]]
+houses: [[4, 3], [7, 3], [11, 5]]
+# Nearest well of houses 1, 2 and 3, first on the map and then with well C moved.
+nearest: ACB
+moved_well_c: [1, 5]
+nearest_after_move: ABB
+# Smallest gap between the two nearest wells that a child can tell with a millimetre ruler.
+readable_gap: 0.5

@@ -1,27 +1,31 @@
 title: Letokruhy na pařezu
-question: 🔮 Odhadni – Bude ve všech třech směrech nejširší stejný letokruh?
+question: 🔮 Odhadni – Kolikátý letokruh od středu bude na každé straně nejširší?
 materials:
   - item: 📄 3 proužky papíru
-    detail: z okrajů starých výtisků, dlouhé aspoň od středu ke kůře
+    detail: 10 × 2 cm ze starého výtisku, na větší pařez delší
 tools:
   - item: 🌳 1 malý pařez
-    alternative: kresba dole
-  - item: ✏️ Tužka a 📏 pravítko s milimetry
+    alternative: šablona
+  - item: ✏️ Tužka, ✂️ nůžky a 📏 pravítko s mm
 steps:
-  - 🧑 S dospělým vyber pařez či kresbu. Najdi střed a vyber kroužek na pátrání.
-  - Přilož roh proužku ke středu. Dlouhou hranu veď doprava až ke kůře.
-  - Na papír vyznač vnější okraj každého tmavého pásku. Mezery čísluj od středu.
-  - 📏 Nulu pravítka dej na roh, pak vždy na předchozí čárku. Změř mezery a zapiš číslo a šířku nejširší. Ze stejného místa stejně změř proužky před sebe a doleva.
-rows: [Směr, Letokruh č., Šířka (mm)]
-variants: [Doprava, Před sebe, Doleva]
-reason: Vyšel ti tip? Strom přiloží každý rok nový kroužek dřeva. Světlý a tmavý pásek spolu obvykle tvoří jeden letokruh. V dobrém roce naroste širší.
-help: Na zahradě jen se svolením a za sucha. Vyberte hladký pařez bez třísek. Nic neřežte. Za deště či při nejasných kruzích měřte doma.
+  - Vystřihni 3 proužky 10 × 2 cm a napiš na ně A, B, C. 🧑 S dospělým vyber pařez, nebo vezmi šablonu.
+  - Zapiš tři tipy. Roh proužku A dej na střed, dlouhou hranu veď ke kůře. Přidrž ho.
+  - Na vnějším okraji každého tmavého pásku udělej čárku. Skonči u kůry nebo po páté čárce. Mezery očísluj od středu.
+  - 📏 Najdi nejširší mezeru a změř ji. Zapiš číslo a mm. Stejně změř ze středu B a C na jiných stranách.
+rows: [Proužek, Můj tip (č.), Výsledek (č. a mm)]
+variants: [A, B, C]
+reason: Vyšel ti tip? Strom přidá každý rok pod kůru světlý a tmavý pásek. Ve větru mu dřevo na jedné straně roste rychleji, a tak je tam stejný letokruh širší. Najdi poleno. Má střed uprostřed?
+help: Na zahradě jen se svolením a za sucha. Vyberte hladký pařez bez třísek. Nic neřežte. Prší, nebo kruhy nejsou vidět? Vezměte šablonu.
 challenges:
-  - Sleduj svůj kroužek.
-  - Najdi nejužší mezeru. Kolik měří?
-  - Tipni širší stranu kruhu a změř ji.
-how: 🛠️ Postav si papírové měřítko
+  child: Najdi letokruh 2 na proužku A i C. O kolik mm se liší?
+  teen: Otoč proužek B a polož ho na čtvrtou stranu. Tipni nejširší letokruh a ověř.
+easier: Mladší pomocník najde střed a objede prstem jeden letokruh dokola.
+next: Kmen si píše roky do kruhů. Kam si je píše větvička?
+how: 🛠️ Vyrob papírové měřítko
 why: 💡 Pochop letokruhy
-test: 🧪 Vyzkoušej tři směry
+test: 🧪 Vyzkoušej tři strany
 improve: 🚀 Vylepši měření
-gap: Příklad proužku
+gap: Proužek
+craft_link: Šablona
+craft_title: Pařez ve skutečné velikosti
+craft_hint: Nic nevystřihuj. Roh proužku dej na černou tečku a dlouhou hranu na přerušovanou čáru A. Pak zkus B a C. Dole vidíš, kam patří čárky a čísla.

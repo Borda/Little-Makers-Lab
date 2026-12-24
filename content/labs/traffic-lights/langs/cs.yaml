@@ -1,27 +1,30 @@
 title: Papírový semafor
-question: 🔮 Odhadni – Kam se semafor posune, když tlačítko 3 s podržíš?
+question: 🔮 Odhadni – Kam se semafor přepne, když jeho tlačítko podržíš 3 sekundy?
 materials:
-  - item: 📄 1 list A4 na karty
+  - item: 📄 1 list A4
     alternative: tenký karton
+  - item: 🖊️ 4 fixy
+    detail: červený, žlutý, zelený, modrý
 tools:
-  - item: ✂️ Nůžky
   - item: 📏 Pravítko
-  - item: 🖍️ Barevné fixy
+  - item: ✏️ Tužka
+  - item: ✂️ Nůžky
 steps:
-  - 🧑 Vystřihni 4 karty po 5 × 8 cm. Nakresli tři světla na každou a vybarvi je podle obrázku.
-  - Seřaď karty 1–4. Na zbytek papíru nakresli tlačítko a vystřihni šipku. Šipku dej pod 1.
-  - Stiskni a pusť tlačítko. Pak posuň šipku o kartu. Po 4 se vrať na 1.
-  - "✅ Začni na 1. Vyber signál „stůj“. Tipni konec, zkus stisky z tabulky a čísla zapiš. Zkus celý oběh."
+  - Narýsuj 4 karty 5 × 8 cm, čtverec a šipku užší než karta. Vše vystřihni.
+  - Do rohu karet napiš modře 1–4. Na každou nakresli tři kolečka a vybarvi je podle obrázku nahoře. Na čtverec nakresli tlačítko.
+  - Dej karty 1–4 do řady a šipku pod kartu 1. Stiskni tlačítko, šipka zatím stojí. Zvedni prst a posuň šipku o jednu kartu. Po kartě 4 jdi na kartu 1.
+  - "✅ Zapiš 3 tipy. Před každým řádkem dej šipku na 1. Stiskni krátce, zapiš kartu. Pak drž a pomalu počítej do tří. Nakonec stiskni dvakrát."
 rows: [Tlačítko, Můj tip, Karta]
 variants: [Krátce, Podrž 3 s, Dvakrát krátce]
-reason: Šipka si pamatuje, které světlo svítí, proto semafor ví, kde pokračovat. Posune se až po puštění tlačítka, a tak dlouhý stisk počítá jako jeden.
+reason: Šipku posune až zvednutí prstu. Dlouhý stisk má jedno zvednutí, proto platí jako krátký. Šipka si pamatuje místo, kde pokračovat. Vyšel ti tip? Na puštění čeká i kliknutí myší na webu.
 help: Podle potřeby pomozte s nůžkami. Použijte model jen doma u stolu.
 challenges:
-  - "U svého signálu ohlas „stůj“."
-  - "Kolik stisků od zelené k červené?"
-  - "Tipni kartu po dlouhém stisku a po dvou krátkých. Začni na 1."
+  child: Kolik stisků je z karty 1 na 2 a kolik z karty 2 na 1? O kolik se počty liší?
+  teen: Vrať šipku na 1. Nové pravidlo – posuň ji po každé sekundě držení. Tipni kartu po 3 s a ověř.
+easier: Tiskni jen krátce. U každé karty řekni nahlas, která světla svítí.
+next: Zvládnou dva vypínače ovládat jedno světlo?
 how: 🛠️ Postav semafor
 test: 🧪 Zkus tlačítko
-why: 💡 Pochop pořadí světel
+why: 💡 Pochop pravidlo šipky
 improve: 🚀 Vylepši pravidlo
 gap: Jedna karta

@@ -1,15 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="70" viewBox="0 0 240 70" role="img" aria-labelledby="name">
-  <title id="name">Soft balls before and at the head-on collision</title>
-  <path d="M5 51H113M127 51H235" stroke="#575b60" stroke-width="3"/>
-  <path d="M150 52V64M183 52V64" stroke="#008477" stroke-width="4"/>
-  <circle cx="23" cy="33" r="16" fill="#df602c" stroke="#84351b" stroke-width="2"/>
-  <circle cx="90" cy="33" r="16" fill="#2b82bc" stroke="#194b70" stroke-width="2"/>
-  <circle cx="150" cy="33" r="16" fill="#df602c" stroke="#84351b" stroke-width="2"/>
-  <circle cx="183" cy="33" r="16" fill="#2b82bc" stroke="#194b70" stroke-width="2"/>
-  <path d="M44 33H66M204 33H227" stroke="#008477" stroke-width="4" stroke-linecap="round"/>
-  <path d="m70 33-11-7v14zM232 33l-11-7v14z" fill="#008477"/>
-  <g fill="#ffffff">
-    <text x="23" y="39" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" font-weight="bold">A</text>
-    <text x="90" y="39" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="17" font-weight="bold">B</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 70" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ball A pushes ball B at the head-on contact</title>
+  <path d="M4 58H112M128 58H236" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <circle cx="26" cy="38" r="18" fill="#F07A3C" stroke="#9C2F22" stroke-width="2.5"/>
+  <path d="M39.7 36.6A14.4 14.4 0 0 1 24.6 51.7" fill="none" stroke="#D9602A" stroke-width="3.06"/>
+  <text data-role="part" x="26" y="48" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">A</text>
+  <circle cx="92" cy="38" r="18" fill="#3F8FD2" stroke="#1F4E86" stroke-width="2.5"/>
+  <path d="M105.7 36.6A14.4 14.4 0 0 1 90.6 51.7" fill="none" stroke="#2F76B5" stroke-width="3.06"/>
+  <text data-role="part" x="92" y="48" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">B</text>
+  <path d="M48 38L68 38M61.4 33.48L68 38L61.4 42.52" fill="none" stroke="#066E69" stroke-width="4"/>
+  <circle cx="150" cy="38" r="18" fill="#F07A3C" stroke="#9C2F22" stroke-width="2.5"/>
+  <path d="M163.7 36.6A14.4 14.4 0 0 1 148.6 51.7" fill="none" stroke="#D9602A" stroke-width="3.06"/>
+  <text data-role="part" x="150" y="48" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">A</text>
+  <circle cx="187" cy="38" r="18" fill="#3F8FD2" stroke="#1F4E86" stroke-width="2.5"/>
+  <path d="M200.7 36.6A14.4 14.4 0 0 1 185.6 51.7" fill="none" stroke="#2F76B5" stroke-width="3.06"/>
+  <text data-role="part" x="187" y="48" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">B</text>
+  <path d="M208 38L232 38M225.4 33.48L232 38L225.4 42.52" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

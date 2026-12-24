@@ -2,8 +2,8 @@
 
 Purpose: Check that a wall corner hides the listener from every mark and keep the marks far from the listener's ears.
 Scope: Work in centimetres from the prepared geometry. The wall is one solid block. A step is 45 cm. The people
-    are simple figures sized for a five-year-old caller, a seated listener and an adult. The view freezes the
-    second mark. It does not model sound, wind or the real surroundings.
+    are simple figures sized for a five-year-old caller, a seated listener and an adult. The caller whistles at
+    the first mark. It does not model sound, wind or the real surroundings.
 Usage: Run make model whistle-signal or make render whistle-signal from the project root.
 Outputs: Print measurements and leave the wall, marks and people in the shared Blender studio.
 Failure: Reject a wall that is too short, a mark whose line of sight reaches the listener, a first mark nearer
@@ -72,37 +72,64 @@ def _stones(d):
     return marks
 
 
-def _person(name, position, height, colour, seated=False):
-    """Stand a simple figure with legs, body, arms and head; the head top sits at the given height."""
+def _person(name, position, height, colour, heading=1, seated=False):
+    """Stand a simple figure that looks along x; the head top sits at the given height."""
     x, y = position
     cloth = material(f"{name} clothes", colour, (1, 1, 1), 0.1)
     skin = material(f"{name} skin", (0.86, 0.62, 0.48), (1, 1, 1), 0.05)
-    head_r = height * 0.075
+    hair = material(f"{name} hair", (0.13, 0.07, 0.04), (1, 1, 1), 0.2)
+    head_r = height * 0.1
     shoulder = height - 2 * head_r
-    hip = shoulder * (0.38 if not seated else 0.0)
-    box(f"{name} body", (x, y, hip + (shoulder - hip) / 2), (height * 0.3, height * 0.17, shoulder - hip), cloth, 2)
+    hip = shoulder * (0.45 if not seated else 0.0)
+    box(f"{name} body", (x, y, hip + (shoulder - hip) / 2), (height * 0.15, height * 0.26, shoulder - hip), cloth, 4)
     legs = material(f"{name} trousers", (0.17, 0.22, 0.38), (1, 1, 1), 0.1)
-    if seated:
-        box(f"{name} legs", (x + height * 0.15, y, 5), (height * 0.45, height * 0.2, 10), legs, 2)
-    else:
-        box(f"{name} legs", (x, y, hip / 2), (height * 0.22, height * 0.14, hip), legs, 2)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=head_r, location=(x, y, height - head_r))
-    head = bpy.context.object
-    head.name = f"{name} head"
-    head.data.materials.append(skin)
+    for side in (-1, 1):
+        leg_y = y + side * height * 0.065
+        if seated:
+            box(f"{name} leg", (x + heading * height * 0.24, leg_y, 6), (height * 0.55, height * 0.1, 12), legs, 3)
+        else:
+            box(f"{name} leg", (x, leg_y, hip / 2), (height * 0.11, height * 0.1, hip), legs, 3)
+            arm = (x, y + side * height * 0.16, shoulder - height * 0.17)
+            if name != "Caller" or side > 0:
+                box(f"{name} arm", arm, (height * 0.07, height * 0.06, height * 0.32), cloth, 2)
+    for part, look, radius, back in (("hair", hair, head_r, 0.22), ("head", skin, head_r, 0.0)):
+        place = (x - heading * back * head_r, y, height - head_r + (0.12 * head_r if back else 0))
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=radius, location=place)
+        head = bpy.context.object
+        head.name = f"{name} {part}"
+        head.data.materials.append(look)
     top = mesh_bounds(head)[2][1]
     if abs(top - height) > 0.1:
         raise ValueError(f"{name}: head top {top:.2f} cm, expected {height:g} cm")
 
 
+def _tools(caller, listener, d):
+    """Give the caller a whistle at the mouth and the listener a book with the result sheet."""
+    whistle = material("Blue whistle", (0.12, 0.45, 0.8), (1, 1, 1), 0.1)
+    x, y = caller
+    height = d["child_height"]
+    mouth = height * 0.86
+    sleeve = material("Caller sleeve", (0.9, 0.3, 0.25), (1, 1, 1), 0.1)
+    skin = material("Caller hand", (0.86, 0.62, 0.48), (1, 1, 1), 0.05)
+    reach = height * 0.1
+    box("Whistle", (x + reach + 3.5, y, mouth), (7, 3, 4), whistle, 1)
+    box("Caller hand", (x + reach + 4, y - 2, mouth - 5), (6, 6, 7), skin, 2)
+    box("Caller forearm", (x + reach + 2, y - 5, mouth - 17), (6, 6, 20), sleeve, 2)
+    box("Caller upper arm", (x + 4, y - 12, mouth - 25), (20, 6, 7), sleeve, 2)
+    x, y = listener
+    box("Book", (x + 26, y, 14), (24, 30, 3), material("Brown book", (0.55, 0.3, 0.15), (1, 1, 1), 0.1), 0.5)
+    box("Sheet", (x + 26, y, 15.7), (21, 27, 0.4), material("White sheet", (0.95, 0.95, 0.93), (1, 1, 1), 0.05), 0.1)
+
+
 def _people(d, marks):
-    """Place the caller at the second mark, the listener behind the corner and the adult in view of both."""
-    caller = marks[1]
+    """Place the caller at the first mark, the listener behind the corner and the adult in view of both."""
+    caller = marks[0]
     listener = (d["listener_x"], d["listener_y"])
     adult = (d["adult_x"], d["adult_y"])
     _person("Caller", caller, d["child_height"], (0.9, 0.3, 0.25))
+    _tools(caller, listener, d)
     _person("Listener", listener, d["seated_height"], (0.2, 0.55, 0.75), seated=True)
-    _person("Adult", adult, d["adult_height"], (0.35, 0.5, 0.3))
+    _person("Adult", adult, d["adult_height"], (0.1, 0.45, 0.42), heading=-1)
     return listener, adult
 
 

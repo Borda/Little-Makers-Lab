@@ -1,45 +1,52 @@
 title: Plachta ve svahu
-question: 🔮 Odhadni – Z kterého sklonu skápne první kapka nejdřív?
+question: 🔮 Odhadni – Po kolika kapkách přeteče voda přes okraj šikmé plachty?
 materials:
-  - item: 📦 Pevný karton 20 × 12 cm
+  - item: 📦 Pevný karton
+    detail: 20 × 12 cm
   - item: 🟨 Páska a omyvatelný ubrus
-    detail: 22 × 14 cm
-  - item: 💧 Voda
+    detail: 24 × 16 cm (nebo igelitová taška)
+  - item: 🥛 Kelímek s vodou a 🧵 utěrka
 tools:
-  - item: 🍽️ Tác, lžička a utěrka
-  - item: 📏 Pravítko, fix a 🕒 stopky
+  - item: 🧱 8 kostek stavebnice
+    detail: 2 cm (malých 16)
+  - item: 🍽️ Tác s okrajem
+    detail: aspoň 28 × 19 cm
+  - item: 🧴 Kapátko (nebo stříkačka bez jehly)
+  - item: 📏 Pravítko, 🖊️ fix a ✂️ nůžky
 steps:
-  - Potáhni karton ubrusem. Napni ho, okraje přilep zespodu. Označ střed.
-  - 🧑 U stolu dospělý drží oba krátké okraje 2 cm nad dnem tácu.
-  - "Jako hlídač střechy tipni okraj první kapky. Nalij lžičku vody zblízka na značku. Měř do kapky na tácu. Po 10 s bez kapky napiš „–“. "
-  - ✅ Před každou zkouškou plachtu osuš. 🧑 Dospělý podrží druhý konec výš o 3 a pak o 6 cm. Vše zopakuj.
-rows: [Zvednutí, 1. čas (s), 2. čas (s)]
-variants: [0 cm, 3 cm, 6 cm]
-reason: Na svahu táhne gravitace vodu k nižšímu okraji. Jak dlouho zůstala voda na vodorovné plachtě?
-help: Pomozte s vodou a držením. Při rozlití zastavte a osušte stůl.
+  - Potáhni karton ubrusem a přilep ho zespodu. Navrch doprostřed udělej fixem tečku.
+  - Postav do tácu 4 kostky a polož na ně rohy plachty. Do tabulky napiš tři tipy na počet kapek.
+  - Začni s 0 kostkami navíc. Naber vodu, kapej na tečku z výšky 1 cm a počítej. Až kápne z okraje, přestaň a zapiš počet. Po 30 skonči a zapiš „–“.
+  - ✅ Před každým pokusem plachtu sundej a osuš. Pod jeden krátký okraj přidej na obě kostky po 1 kostce, pak po druhé. Vše zopakuj jako 2. pokus.
+rows: [Kostky navíc, Můj tip, 1. a 2. pokus]
+variants: ["0", "1", "2"]
+reason: Voda se drží plachty, proto malá louže zůstane. Po strmějším svahu ji gravitace táhne víc, a tak se rozjede i menší louže. Vyšel ti tip? Tak teče déšť ze stanu.
+help: Vystřihněte karton a ubrus. Buďte u vody. Při rozlití zastavte a osušte stůl.
+easier: Dej pod jeden konec 2 kostky navíc, kapej a ukaž prstem cestu vody.
+next: Voda utekla. Chyť déšť a porovnej misky.
 challenges:
-  - Ukaž okraj první kapky.
-  - Lišily se časy u stejného sklonu?
-  - Tipni čas pro konec výš o 1 cm. Osuš plachtu a měř další pokus do 10 s.
-how: 🛠️ Napni plachtu
+  child: O kolik kapek se liší tvoje dva pokusy s 1 kostkou navíc?
+  teen: Osuš plachtu a dej 1 kostku navíc. Udělej druhou tečku 5 cm od nízkého okraje. Tipni počet kapek a ověř ho.
+how: 🛠️ Postav plachtu
 why: 💡 Pochop odtok
-test: 🧪 Změř první kapku
+test: 🧪 Spočítej kapky
 improve: 🚀 Vylepši sklon
-gap: Délka střechy
+gap: Délka plachty
 construction:
-  - [
-      "Polož karton doprostřed",
-      "Rozlož ubrus 22 × 14 cm hladkou stranou ke stolu. Polož na něj karton 20 × 12 cm. Kolem dokola nech vyčnívat 1 cm ubrusu.",
-    ]
-  - [
-      "Zajisti okraje",
-      "Přehni obě dlouhé strany přes karton. Napni ubrus a přelep spoje páskou. Založ rohy dovnitř a stejně připevni krátké strany.",
-    ]
-  - [
-      "Najdi střed",
-      "Otoč plachtu hladkou stranou nahoru. Vyhlaď případné záhyby. Odměř 10 cm od krátké a 6 cm od dlouhé hrany. Tady udělej fixem tečku.",
-    ]
-  - [
-      "Změř výšku nad tácem",
-      "🧑 Dospělý drží plachtu za rohy nad tácem. Změř výšku obou krátkých hran od dna. Začni na 2 cm. Nízkou hranu nech uprostřed volnou pro kapky.",
-    ]
+  - - Polož karton doprostřed
+    - Rozlož ubrus 24 × 16 cm hladkou stranou ke stolu. Polož na něj karton 20 × 12 cm. Na každé straně má vyčnívat 2 cm ubrusu.
+  - - Ohni dlouhé okraje
+    - Přehni jeden dlouhý okraj ubrusu přes karton. Přejeď prstem po hraně. Totéž udělej s druhým dlouhým okrajem.
+  - - Přilep okraje
+    - Oba dlouhé okraje napni a přilep páskou ke kartonu. Pak přehni krátké okraje i s rohy. Také je napni a přilep.
+  - - Najdi střed
+    - Otoč plachtu hladkou stranou nahoru a vyhlaď ji. Odměř 10 cm od krátké a 6 cm od dlouhé hrany. Tady udělej fixem tečku.
+  - - Polož plachtu na kostky
+    - Postav do tácu 4 kostky vysoké 2 cm. Malé kostky spoj po dvou. Polož na ně rohy plachty tečkou nahoru. Kostky posuň tak, aby krátké okraje přečnívaly na šířku prstu. Plachta teď leží rovně.
+  - - Přidej kostky pro svah
+    - Sundej plachtu. U jednoho krátkého okraje tácu nacvakni na obě kostky po 1 kostce navíc. Osušenou plachtu vrať. Pro strmější svah přidej na obě ještě po 1 kostce. Rozlila se voda? Přestaň a utři ji.
+checks:
+  - - Plachta sklouzla přes okraj tácu
+    - Přestaň kapat a utři stůl. Vrať plachtu nad tác. Její nízký konec přilep páskou k oběma nízkým kostkám.
+  - - Voda teče k dlouhému okraji
+    - Spočítej kostky pod vyšším koncem. Oba sloupky mají být stejně vysoké. Tác má stát na rovném stole.

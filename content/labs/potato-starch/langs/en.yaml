@@ -1,28 +1,67 @@
 title: Starch from a potato
-question: 🔮 Predict – When will a pale layer show?
+question: 🔮 Predict – What will cloudy potato water do in 15 min?
 materials:
-  - item: 🧰 1 medium potato
-  - item: 💧 100 ml of cold water
+  - item: 🥔 1 medium potato
+  - item: 💧 200 ml of cold water
+    detail: 100 ml for each rinse
 tools:
-  - item: 🥣 Bowl, fine sieve, 🥄 spoon
-  - item: 🧑 Grater, 🕒 timer
-  - item: 🥛 Measuring jug and clear plastic cup
-    detail: cup from 200 ml
+  - item: 🥅 Bowl and fine sieve
+    detail: sieve rests on the rim
+  - item: 🧀 Grater, 🥏 plate and 🥄 spoon
+  - item: 🥛 Clear plastic cup
+    detail: from 200 ml
+  - item: 🫗 Jug, 🍽️ tray, 🕒 timer and ✏️ pencil
 steps:
-  - 🧑 An adult washes and finely grates the potato into the bowl.
-  - Stir in 100 ml of water. Pour the mix through the sieve into the cup. Guess where a pale line will appear.
-  - ⏳ Start the timer. Look at the bottom from the side now, at 5 and 15 min. Keep the cup still. Record any pale layer.
-  - ✅ See a layer? Pour the water slowly into the bowl and inspect the bottom. If not, wait 15 min more.
-rows: [Wait, Prediction yes/no, Seen yes/no]
+  - 🧑 An adult washes the potato and grates it finely onto a plate. Spoon it into the sieve on the bowl.
+  - Pour on 100 ml of water. Press the pieces with a spoon 20×. Lift the sieve, let it drip and set it aside.
+  - Draw three guesses. Stir the water in the bowl and pour it into the cup on the tray at once.
+  - ⏳ Start the timer. Draw what you see now, at 5 and at 15 min. Keep the cup still. ✅ Slowly pour off the water. No tasting!
+rows: [Wait, My guess, I see]
 variants: [0 min, 5 min, 15 min]
-reason: The sieve catches potato pieces, but starch grains pass through. Starch is heavier than the same size of water, so it sinks.
-help: At the table, grate. Help pour. Wipe spills. No tasting.
+reason: The sieve holds potato pieces, but tiny starch grains pass. A grain is heavier than a water drop of its size, so it sinks. Did you guess it? What lies at the bottom of cocoa?
+help: You grate and stay at the table. The child presses and pours alone. Wipe up spills at once, floor too. No tasting.
 challenges:
-  - Watch the bottom. Call out when a pale line appears.
-  - Between which times did the layer show up?
-  - Guess the growth from 5 to 15 min. Keep the cup still.
+  child: When did the layer grow more, up to 5 min or later?
+  teen: Rinse them with 100 ml again. Guess the new layer’s height. Compare.
+easier: A younger helper presses the pieces in the sieve with a spoon and counts to twenty.
+next: You have starch. What does a thick mix do if you tap it?
 how: 🛠️ Prepare the potato water
 why: 💡 Understand settling
-test: 🧪 Watch the cup bottom
+test: 🧪 Draw the cup
 improve: 🚀 Explore the layer
 gap: Water for rinsing
+construction:
+  - [
+      "Fill the sieve",
+      "🧑 An adult washes the potato and grates it finely onto a plate. Put the sieve on the bowl. Spoon the pieces into it. Does the sieve stay on the rim by itself?",
+    ]
+  - [
+      "Wet the pieces",
+      "Measure 100 ml of cold water. Pour it slowly into the middle of the sieve. Are all the pieces wet?",
+    ]
+  - [
+      "Press out the water",
+      "Hold the sieve handle with one hand. With the other, press the pieces with the back of the spoon. Do it 20× and count aloud. What colour is the water under the sieve?",
+    ]
+  - [
+      "Lift the sieve",
+      "Lift the sieve a little above the bowl. ⏳ Wait until it stops dripping. Then set it on the plate with the pieces inside. Draw three guesses in the table.",
+    ]
+  - [
+      "Pour the water",
+      "Stand the cup on the tray. Stir the water in the bowl right from the bottom. At once take the bowl in both hands and slowly pour the water into the cup.",
+    ]
+  - [
+      "Look from the side",
+      "⏳ Start the timer at once. Bend down to the cup and draw what you see now, at 5 min and at 15 min. Keep the cup still.",
+    ]
+  - [
+      "Pour off the water",
+      "Tilt the cup over the bowl only slowly. The white layer should stay on the bottom. Stop before it starts to flow with the water. Touch the bottom with a finger. What does it feel like? Do not taste it, and wash your hands. Put the leftovers in the bin.",
+    ]
+checks:
+  - [
+      No layer after 15 min,
+      "Leave the cup for another 15 min. Still nothing? Next time stir the water in the bowl right from the bottom.",
+    ]
+  - [White flows out with the water, "Stop pouring and stand the cup up. Wait 15 min, then tilt it more slowly."]

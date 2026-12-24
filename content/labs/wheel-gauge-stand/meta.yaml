@@ -1,37 +1,18 @@
-version: v2.1
+version: v3.0
 model: wheel-gauge-stand
+views:
+  preview: { position: [36, -44, 40], target: [0, 0, 6.6], scale: 31, size: [1440, 880] }
+  lab: { position: [38, -48, 38], target: [0, 0, 6.5], scale: 45, size: [1440, 700] }
+minutes: 45
+age: 7–12
+next: cam-dancer
+difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
+caption: 10 cm
 comparison: drawings/compare.svg
-views:
-  preview:
-    position:
-      - 30
-      - -40
-      - 29
-    target:
-      - 0
-      - 0
-      - 6
-    scale: 24
-    size:
-      - 1440
-      - 880
-  lab:
-    position:
-      - 30
-      - -40
-      - 24
-    target:
-      - 0
-      - 0
-      - 6
-    scale: 26
-    size:
-      - 1440
-      - 740
-age: 9–12
-minutes: 25
-difficulty: medium
-caption: 7 cm
+craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

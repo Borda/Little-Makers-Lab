@@ -1,90 +1,140 @@
-"""Arrange cabbage indicator cups above their corresponding test strips.
+"""Set out the cabbage indicator test before the first drop.
 
-Purpose: Show the three liquid tests and their paper counterparts at a consistent tabletop scale.
-Scope: Make matching open cups and place an illustrative colour in each. The 20 ml combined volume, 15 ml of
-    extract and 5 ml of sample, sets the fill depth. The shades are examples for the opening illustration.
+Purpose: Show three samples, three cups of extract and three dyed strips without revealing any result.
+Scope: Matching open cups hold 20 ml of a sample or 15 ml of extract. One, two or three dots pair each sample with its
+    cup and strip. The strips lie on a white plate. Liquid colours are examples.
 Usage: Run make model cabbage-indicator or make render cabbage-indicator from the project root.
-Outputs: Add the cups, paper and stained regions to the shared studio and report clearances and dose volume.
-Failure: Raise ValueError if the cups overlap, a fill exceeds its cup or a stain extends past its strip.
+Outputs: Add the cups, plate and strips to the shared studio and report volumes and clearances.
+Failure: Raise ValueError if cups touch, a fill or the added spoonful passes the rim, or a strip leaves the plate well.
 Used by: tools/studio.py for the local model and illustrated covers.
 """
 
-from math import cos, isclose, pi, sin, tau
+from math import cos, hypot, isclose, pi, sin, tau
 
 import bpy
+from liquids import clear_wall, liquid
 from playroom import kitchen_table
 from studio import box, dimensions, light, material
 
+SIDES = 96
 
-def _cup(x, radius, wall, height, base, plastic):
-    """Build the vessel from concentric rings, with a solid base and a clear mouth."""
-    count = 96
-    rings = [(radius + wall, 0), (radius + wall, height), (radius, height), (radius, base)]
-    vertices = [(r * cos(tau * i / count), r * sin(tau * i / count), z) for r, z in rings for i in range(count)]
-    faces = [tuple(reversed(range(count))), tuple(range(3 * count, 4 * count))]
-    for start in range(0, 3 * count, count):
-        for i in range(count):
-            a, b = start + i, start + (i + 1) % count
-            faces.append((a, b, b + count, a + count))
-    mesh = bpy.data.meshes.new("Open cup shell")
+
+def _lathe(name, profile, place, finish, *, capped=False):
+    """Sweep a radial profile.
+
+    A capped profile closes its first and last ring.
+    """
+    vertices = [(r * cos(tau * i / SIDES), r * sin(tau * i / SIDES), z) for r, z in profile for i in range(SIDES)]
+    faces = [
+        (start + i, start + (i + 1) % SIDES, start + (i + 1) % SIDES + SIDES, start + i + SIDES)
+        for start in range(0, len(vertices) - SIDES, SIDES)
+        for i in range(SIDES)
+    ]
+    if capped:
+        faces.extend((tuple(reversed(range(SIDES))), tuple(range(len(vertices) - SIDES, len(vertices)))))
+    mesh = bpy.data.meshes.new(name)
     mesh.from_pydata(vertices, [], faces)
     mesh.update()
-    mesh.materials.append(plastic)
-    cup = bpy.data.objects.new("Clear cup", mesh)
-    cup.location.x = x
-    bpy.context.collection.objects.link(cup)
+    mesh.materials.append(finish)
     for face in mesh.polygons:
-        face.use_smooth = abs(face.normal.z) < 0.01
-    return cup
+        face.use_smooth = abs(face.normal.z) < 0.99
+    part = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(part)
+    part.location = place
+    return part
+
+
+def _filled_cup(d, x, y, volume, count, finishes):
+    """Stand one dotted cup on the table and check the liquid and the spoonful still to come."""
+    clear, contents, ink = finishes
+    radius, wall, height, base = (d[key] for key in ("cup_radius", "cup_wall", "cup_height", "cup_base"))
+    profile = [(radius + wall, 0), (radius + wall, height), (radius, height), (radius, base)]
+    cup = _lathe("Clear cup", profile, (x, y, 0), clear, capped=True)
+    inner = radius - 0.01
+    depth = volume / (pi * inner**2)
+    fill = _lathe("Liquid", [(inner, base), (inner, base + depth)], (x, y, 0), contents, capped=True)
+    front = -(radius + wall)
+    for i in range(count):
+        angle = (i - (count - 1) / 2) * 0.36
+        spot = (x - front * sin(angle), y + front * cos(angle), 2.95)
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=0.25, location=spot)
+        dot = bpy.context.object
+        dot.name = "Pen dot"
+        dot.scale = (1, 0.12, 1)
+        dot.rotation_euler.z = angle
+        dot.data.materials.append(ink)
+    bpy.context.view_layer.update()
+    measured = pi * (fill.dimensions.x / 2) ** 2 * fill.dimensions.z
+    if not isclose(measured, volume, rel_tol=0.001):
+        raise ValueError(f"The fill measures {measured:.2f} ml instead of {volume} ml")
+    room = cup.dimensions.z - base - fill.dimensions.z - d["spoon_ml"] / (pi * inner**2)
+    if room <= 0:
+        raise ValueError("One more teaspoon would overflow the cup")
+    if cup.dimensions.x >= min(d["spacing"], d["row_gap"]):
+        raise ValueError("Neighbouring cups touch")
+    return measured, fill.dimensions.z, room
+
+
+def _strips(d, finishes, ink):
+    """Lay three dyed strips with their bare dotted ends at the back of the plate."""
+    white, dyed = finishes
+    width, length, thick = d["paper"]
+    bare, step = d["bare_end"], width + d["strip_gap"]
+    level = 0.42
+    corner = hypot(step + width / 2, length / 2)
+    if corner >= d["plate_well"]:
+        raise ValueError("The strips do not fit in the flat part of the plate")
+    if 2 * d["spot_radius"] >= min(width, length - bare):
+        raise ValueError("The wet spot is larger than the dyed part of a strip")
+    for i in range(3):
+        x = d["plate_x"] + (i - 1) * step
+        box("Dyed strip", (x, -bare / 2, level + thick / 2), (width, length - bare, thick), dyed, 0.008)
+        end = length / 2 - bare / 2
+        box("Bare strip end", (x, end, level + thick / 2), (width, bare, thick), white, 0.008)
+        for k in range(i + 1):
+            place = (x + (k - i / 2) * 0.75, end, level + thick)
+            bpy.ops.mesh.primitive_cylinder_add(vertices=40, radius=0.25, depth=0.008, location=place)
+            bpy.context.object.name = "Pen dot"
+            bpy.context.object.data.materials.append(ink)
+    return d["plate_well"] - corner
 
 
 def assemble() -> None:
-    """Set each stained strip beside its measured liquid sample."""
+    """Place the samples behind the extract and the strips beside them."""
     d = dimensions()
-    radius, height, base, wall = (d[key] for key in ("cup_radius", "cup_height", "cup_base", "cup_wall"))
-    depth = d["dose_ml"] / (pi * radius**2)
-    width, length, paper_depth = d["paper"]
-    strip_y = -radius - wall - length / 2 - 0.35
-    plastic = material("Clear plastic", (0.92, 0.97, 0.99), (1, 1, 1), 0, 0.10)
-    shader = plastic.node_tree.nodes.get("Principled BSDF")
-    shader.inputs["Transmission Weight"].default_value = 1
-    shader.inputs["IOR"].default_value = 1.47
-    paper = material("Cabbage tinted paper", (0.52, 0.34, 0.61), (17, 17, 17), 0.017)
-    shades = (("Water", (0.23, 0.07, 0.37)), ("Lemon", (0.65, 0.045, 0.17)), ("Baking soda", (0.051, 0.28, 0.50)))
-    for index, (name, shade) in enumerate(shades):
-        x = (index - 1) * d["spacing"]
-        cup = _cup(x, radius, wall, height, base, plastic)
-        solution = material(name, shade, (1, 1, 1), 0, 0.19)
-        solution.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = 0.18
-        bpy.ops.mesh.primitive_cylinder_add(vertices=96, radius=radius, depth=depth, location=(x, 0, base + depth / 2))
-        fill = bpy.context.object
-        fill.name = name + " test"
-        fill.data.materials.append(solution)
-        for face in fill.data.polygons:
-            face.use_smooth = abs(face.normal.z) < 0.01
+    clear = material("Clear plastic", (0.95, 0.99, 1), (1, 1, 1), 0, 0.10)
+    clear_wall(clear)
+    ink = material("Pen ink", (0.012, 0.03, 0.06), (1, 1, 1), 0, 0.5)
+    extract = material("Cabbage water", (0.21, 0.06, 0.36), (1, 1, 1), 0, 0.15)
+    liquid(extract, (0.26, 0.08, 0.44), transmission=0.35)
+    samples = []
+    for name, tint, clarity in (
+        ("Water", (0.70, 0.90, 0.99), 0.95),
+        ("Lemon juice", (0.93, 0.80, 0.30), 0.35),
+        ("Soda water", (0.86, 0.90, 0.92), 0.70),
+    ):
+        finish = material(name, tint, (1, 1, 1), 0, 0.12)
+        liquid(finish, tint, transmission=clarity)
+        samples.append(finish)
 
-        strip = box("Filter strip", (x, strip_y, paper_depth / 2), (width, length, paper_depth), paper, 0.012)
-        bpy.ops.mesh.primitive_cylinder_add(
-            vertices=48, radius=d["spot_radius"], depth=0.004, location=(x, strip_y, paper_depth + 0.002)
-        )
-        spot = bpy.context.object
-        spot.name = name + " paper test"
-        spot.data.materials.append(material(name + " stain", shade, (21, 21, 21), 0.005))
-        bpy.context.view_layer.update()
+    for i, sample in enumerate(samples):
+        x = (i - 1) * d["spacing"]
+        back = _filled_cup(d, x, d["row_gap"] / 2, d["sample_ml"], i + 1, (clear, sample, ink))
+        front = _filled_cup(d, x, -d["row_gap"] / 2, d["extract_ml"], i + 1, (clear, extract, ink))
+    print(f"Sample: {back[0]:.2f} ml at {back[1]:.2f} cm")
+    print(f"Extract: {front[0]:.2f} ml at {front[1]:.2f} cm, {front[2]:.2f} cm to the rim after one more teaspoon")
 
-        actual_volume = pi * (fill.dimensions.x / 2) ** 2 * fill.dimensions.z
-        headroom = cup.dimensions.z - base - fill.dimensions.z
-        if headroom <= 0 or cup.dimensions.x >= d["spacing"] or fill.dimensions.x > 2 * radius + 1e-5:
-            raise ValueError(f"{name} sample does not fit its cup")
-        if not isclose(actual_volume, d["dose_ml"], abs_tol=0.001):
-            raise ValueError(f"{name} sample measures {actual_volume:.3f} ml")
-        if spot.dimensions.x >= min(strip.dimensions.x, strip.dimensions.y):
-            raise ValueError(f"{name} stain exceeds the filter strip")
-        if abs(strip.location.y) <= (strip.dimensions.y + cup.dimensions.y) / 2:
-            raise ValueError(f"{name} filter strip touches its cup")
-        print(f"{name}: {actual_volume:.2f} ml at {fill.dimensions.z:.2f} cm, {headroom:.2f} cm to rim")
+    radius, well, height = d["plate_radius"], d["plate_well"], d["plate_height"]
+    china = material("White china", (0.93, 0.94, 0.95), (1, 1, 1), 0, 0.2)
+    profile = [(well * 0.8, 0), (well, 0.06), (radius, height - 0.18), (radius + 0.08, height - 0.06), (radius, height)]
+    _lathe("White plate", [*profile, (well, 0.42), (0.02, 0.42)], (d["plate_x"], 0, 0), china, capped=True)
+    if d["plate_x"] - radius <= d["spacing"] + d["cup_radius"] + d["cup_wall"]:
+        raise ValueError("The plate touches the cups")
+    bare = material("Filter paper", (0.93, 0.91, 0.86), (17, 17, 17), 0.017)
+    dyed = material("Cabbage dyed paper", (0.40, 0.21, 0.56), (17, 17, 17), 0.017)
+    print(f"Strips: {_strips(d, (bare, dyed), ink):.2f} cm inside the edge of the plate well")
 
-    table = material("Pale maple", (0.75, 0.58, 0.40), (0.4, 9, 8), 0.009)
-    kitchen_table(20, 18, table)
-    light((-8, -8, 15), (0, 0, 1), 2200, 10)
-    light((10, 7, 13), (0, 0, 1), 1600, 9)
+    top = material("Teal tabletop", (0.20, 0.40, 0.42), (2, 2, 2), 0.002)
+    kitchen_table(60, 34, top)
+    light((-8, -8, 15), (6, 0, 1), 2400, 10)
+    light((18, 7, 13), (8, 0, 1), 1800, 9)

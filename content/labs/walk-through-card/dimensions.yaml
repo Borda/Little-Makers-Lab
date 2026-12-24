@@ -1,8 +1,10 @@
-# Centimetres. Cut stops leave 1 cm of paper by the opposite edge.
-length: 18
-width: 8
-bridge: 1
-pitch: 2
+# Centimetres. One quarter of an A4 sheet, folded along its long side.
+length: 14.8
+folded_width: 5.25
+cut_depth: 4
+first_cut: 1.4
+pitch_a: 6
+pitch_b: 2
+pitch_trial: 1
+strip_width: 1.75
 paper_thickness: 0.015
-gauge_height: 14
-gauge_widths: [12, 20, 28]

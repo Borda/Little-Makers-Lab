@@ -1,13 +1,17 @@
-# In centimetres. Measure from pouring lip to the receiving cup's centre.
+# In centimetres. The floor of the tray is at zero and the lower cup stands on one tape mark.
 reach: 15
-drop: 12
+string_between: 30
+string_tail: 3
+string_diameter: 0.2
 cup_height: 8
 cup_radius: 3.6
+cup_base_radius: 2.85
 cup_wall: 0.12
 cup_floor: 0.24
-tip_inset: 2
-string_length: 30
-string_diameter: 0.18
-tilt: 65
 fill_depth: 2
-tray: [39, 15]
+# The angle shown just before the water reaches the lip, and the angle while pouring.
+tilt: 25
+pour_tilt: 65
+# The flatter route in the challenge for ages 10 to 12, and the steeper one.
+other_reach: [12, 17]
+tray: [35, 15]

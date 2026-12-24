@@ -1,19 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
-<rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
-<path d="M40.0 150.0H560.0V290.0H40.0Z" fill="#BFE0D6" stroke="#6FA89A" stroke-width="3" stroke-linejoin="round"/>
-<path d="M395.0 60.0L403.0 130.0H537.0L545.0 60.0Z" fill="#FFFFFF" stroke="#153449" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M399.4 81.0L404.0 128.0H536.0L540.6 81.0Z" fill="#7CC4EA"/>
-<path d="M46.0 174.2H262.0V225.8H46.0Z" fill="#EAF6FB"/>
-<path d="M235.1 180.8H475.1V219.2H235.1Z" fill="#F4F7F8" stroke="#153449" stroke-width="4.0"/>
-<path d="M213.5 177.1H235.1V222.9H213.5Z" fill="0.9" stroke="#153449" stroke-width="4.0"/>
-<path d="M46.0 174.2H262.0V225.8H46.0Z" fill="none" stroke="#153449" stroke-width="4.0"/>
-<path d="M22.0 195.0H46.0V205.0H22.0Z" fill="#EAF6FB" stroke="#153449" stroke-width="4.0"/>
-<path d="M46.0 174.2v20.4M87.9 174.2v13.2M129.8 174.2v20.4M171.6 174.2v13.2M213.5 174.2v20.4" fill="none" stroke="#153449" stroke-width="2.8"/>
-<path d="M141.5 171.3H165.5V228.7H141.5Z" fill="#FFC65A" stroke="#925932" stroke-width="3.2"/>
-<path d="M256.0 152.0H262.0V248.0H256.0Z" fill="#F4F7F8" stroke="#153449" stroke-width="4.0"/>
-<path d="M475.1 171.2H481.1V228.8H475.1Z" fill="#F4F7F8" stroke="#153449" stroke-width="4.0"/>
-<path d="M262.0 177.2H269.2V222.8H262.0Z" fill="#F0533D" stroke="#153449" stroke-width="3.2"/>
-<path d="M262.0 246.0H490.0V271.6H262.0Z" fill="#FFD23F" stroke="#925932" stroke-width="1.5"/>
-<path d="M262.0 246.0v9M286.0 246.0v5M310.0 246.0v5M334.0 246.0v5M358.0 246.0v5M382.0 246.0v9M406.0 246.0v5M430.0 246.0v5M454.0 246.0v5M478.0 246.0v5" fill="none" stroke="#153449" stroke-width="1.2"/>
-<text x="213.5" y="156.0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">20</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 284" stroke-linecap="round" stroke-linejoin="round">
+  <title>Syringe at the start with a rubber band and a tape target on the plunger</title>
+  <rect data-map="hide" x="1" y="1" width="598" height="282" rx="18" fill="#E8F4F7"/>
+  <path data-map="hide" d="M58 82H542L586 270H14Z" fill="#BFE0D6" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M393.3 43.4H530.7L516.0 98.0H408.0Z" fill="#A9D8F4"/>
+  <path d="M393.3 43.4H530.7" fill="none" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M387.0 20.0L408.0 98.0H516.0L537.0 20.0" fill="none" stroke="#0B5A55" stroke-width="3.6"/>
+  <g transform="translate(40 178)">
+    <rect x="26.5" y="-28.4875" width="241.68" height="56.975" rx="0" fill="#F4F8FA"/>
+    <rect x="238.508" y="-21.2" width="265" height="42.4" rx="0" fill="#E3EBEF"/>
+    <rect x="238.508" y="3.18" width="265" height="18.02" rx="0" fill="#C5D3DB"/>
+    <path d="M238.5 -21.2H503.5M238.5 21.2H503.5" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M238.5 0H503.5" fill="none" stroke="#4A6273" stroke-width="1.82"/>
+    <rect x="214.658" y="-27.9675" width="23.85" height="55.935" rx="0" fill="#153449"/>
+    <path d="M38.9 -28.5v13.2M48.2 -28.5v13.2M57.4 -28.5v13.2M66.7 -28.5v13.2M75.9 -28.5v26.5M85.2 -28.5v13.2M94.4 -28.5v13.2M103.7 -28.5v13.2M112.9 -28.5v13.2M122.2 -28.5v26.5M131.4 -28.5v13.2M140.7 -28.5v13.2M149.9 -28.5v13.2M159.2 -28.5v13.2M168.4 -28.5v26.5M177.7 -28.5v13.2M186.9 -28.5v13.2M196.2 -28.5v13.2M205.4 -28.5v13.2M214.7 -28.5v26.5" fill="none" stroke="#153449" stroke-width="1.56"/>
+    <rect x="0" y="-5.565" width="26.5" height="11.13" rx="0" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M268.2 -28.5H26.5V28.5H268.2" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <rect x="261.555" y="-53" width="6.625" height="106" rx="1" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.6"/>
+    <rect x="503.508" y="-29.15" width="6.625" height="58.3" rx="1" fill="#E3EBEF" stroke="#4A6273" stroke-width="2.6"/>
+    <rect x="268.18" y="-23.85" width="5.3" height="47.7" rx="2.65" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.56"/>
+    <rect x="273.48" y="-23.85" width="5.3" height="47.7" rx="2.65" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.56"/>
+    <rect x="278.78" y="-23.85" width="5.3" height="47.7" rx="2.65" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.56"/>
+    <rect x="337.08" y="-22.79" width="26.5" height="45.58" rx="0" fill="#FFD45E" stroke="#8A5A12" stroke-width="2.08"/>
+  </g>
+  <text data-role="reading" x="254.658" y="134" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">20</text>
+  <path d="M254.7 139V148" fill="none" stroke="#153449" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M324.1 216L377.1 216M324.1 210L324.1 222M377.1 210L377.1 222" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="362.58" y="252" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">2 cm</text>
+  </g>
 </svg>

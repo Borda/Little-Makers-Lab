@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: turning-tray
 views:
   preview: { position: [15, -29, 32], target: [0, 0, 0.6], scale: 45, size: [1440, 760] }
   lab: { position: [8, -29, 36], target: [0, 0, 0.6], scale: 45, size: [1440, 760] }
 minutes: 30
 age: 7–12
+next: air-cushion
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 18 mm
+caption: 19 cm
 comparison: drawings/bearing.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

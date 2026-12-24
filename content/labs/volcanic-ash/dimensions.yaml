@@ -24,7 +24,6 @@ eruptions:
   red: 2
   blue: 7
   green: 11
-example_wind: 3
 villages:
   A: [100, 2.4]
   B: [57, 1.8]
@@ -42,7 +41,10 @@ villages:
   N: [285, 4.4]
   O: [329, 5.2]
   P: [20, 5.2]
+# These letters stand on the left of their village, clear of the rim.
+left_letters: [K]
 
-# Illustration only.
-pencil: [17, 0.4]
+# Illustration only. Pencil length without its tip, then its radius; label sizes of the printed map.
+pencil: [11, 0.35]
+label: 0.5
 table: [90, 60]

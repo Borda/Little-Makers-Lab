@@ -1,19 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="166" viewBox="0 0 500 166">
-  <!-- Edge views show one repeated pleat, with dashed guides back to equal flat sheets. -->
-  <path d="M12 39L26 27L40 39L54 27L68 39L82 27L96 39L110 27L124 39L138 27L152 39L166 27L180 39L194 27L208 39M292 39L320 15L348 39L376 15L404 39L432 15L460 39L488 15" fill="none" stroke="#AD3420" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M12 47V64M26 40V64M12 57H26M292 47V64M320 32V64M292 57H320" fill="none" stroke="#1C62A4" stroke-width="2.8"/>
-  <g fill="#173A50">
-    <text x="34" y="69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 mm</text>
-    <text x="328" y="69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">30 mm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 170" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two fans open to the same width, one with narrow and one with wide pleats</title>
+  <path d="M122.8 25.5L123.1 30.5L72.6 109.5L65.0 101.0Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M123.1 30.5L123.4 25.5L80.6 110.5L72.6 109.5Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M123.4 25.5L123.7 30.5L89.0 117.5L80.6 110.5Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M123.7 30.5L124.0 25.5L97.8 117.0L89.0 117.5Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M124.0 25.5L124.4 30.5L106.7 122.4L97.8 117.0Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M124.4 30.5L124.7 25.5L115.8 120.3L106.7 122.4Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M124.7 25.5L125.0 30.5L125.0 124.1L115.8 120.3Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M125.0 30.5L125.3 25.5L134.2 120.3L125.0 124.1Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M125.3 25.5L125.6 30.5L143.3 122.4L134.2 120.3Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M125.6 30.5L126.0 25.5L152.2 117.0L143.3 122.4Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M126.0 25.5L126.3 30.5L161.0 117.5L152.2 117.0Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M126.3 30.5L126.6 25.5L169.4 110.5L161.0 117.5Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M126.6 25.5L126.9 30.5L177.4 109.5L169.4 110.5Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M126.9 30.5L127.2 25.5L185.0 101.0L177.4 109.5Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M121.0 29.2L129.0 29.2L129.0 4.0L121.0 4.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M65 133L185 133M65 127L65 139M185 127L185 139" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="125" y="164" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">15 cm</text>
   </g>
-  <!-- Side view. The feather starts at the end of the 15 cm gap. -->
-  <path d="M13 131H485" fill="none" stroke="#173A50" stroke-width="3"/>
-  <path d="M95 77L105 77L105 100L99 128L90 127L95 99Z" fill="#F19470" stroke="#843C2A" stroke-width="3"/>
-  <path d="M95 77H105V89H95Z" fill="#E5BE7C" stroke="#843C2A" stroke-width="2"/>
-  <path d="M116 106H305M293 98L305 106L293 114" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="192" y="94" text-anchor="middle" fill="#173A50" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
-  <path d="M410 128Q425 111 456 116Q447 127 413 128Z" fill="#644433" stroke="#392920" stroke-width="2"/>
-  <path d="M403 129Q432 121 454 117" fill="none" stroke="#DDBB91" stroke-width="2"/>
-  <path d="M102 137V153M414 137V153M102 145H182M331 145H414" fill="none" stroke="#1C62A4" stroke-width="2.7"/>
-  <text x="257" y="155" text-anchor="middle" fill="#173A50" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
+  <path d="M373.9 23.0L374.2 33.0L330.5 115.0L315.0 98.5Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M374.2 33.0L374.5 23.0L347.6 115.2L330.5 115.0Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M374.5 23.0L374.8 33.0L365.8 125.3L347.6 115.2Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M374.8 33.0L375.2 23.0L384.2 118.7L365.8 125.3Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M375.2 23.0L375.5 33.0L402.4 121.8L384.2 118.7Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M375.5 33.0L375.8 23.0L419.5 108.4L402.4 121.8Z" fill="#F28F6F" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M375.8 23.0L376.1 33.0L435.0 105.1L419.5 108.4Z" fill="#D9694C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M371.0 29.2L379.0 29.2L379.0 4.0L371.0 4.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M315 133L435 133M315 127L315 139M435 127L435 139" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="375" y="164" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">15 cm</text>
+  </g>
 </svg>

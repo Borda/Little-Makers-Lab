@@ -1,7 +1,7 @@
 """Model a labelled grid and eight removable paper counters.
 
 Purpose: Give the child a visible starting arrangement and show how each counter lies in one cell.
-Scope: A four-by-four grid sits on a paper board. The starting positions give exactly two counters
+Scope: A four-by-four grid sits on a whole A4 sheet. The starting positions give exactly two counters
     in every row and column. The model also checks the row and column clues for every single removal.
 Usage: Run make model missing-bead to verify the geometry or make render missing-bead to make the opening.
 Outputs: Populate the shared studio scene and print the counter clearance and starting arrangement checks.
@@ -22,7 +22,7 @@ def _label(body, x, y, top, ink):
     """Place an upright row or column label on the sheet."""
     text = bpy.data.curves.new(body, "FONT")
     text.body = body
-    text.size = 0.9
+    text.size = 1.9
     text.align_x = "CENTER"
     text.align_y = "CENTER"
     label = bpy.data.objects.new(body, text)
@@ -35,7 +35,7 @@ def _check_fit(d, counters, grid_width):
     """Check all measured counters and test the clue from each possible removal."""
     step = d["square_side"]
     top = d["paper_thickness"]
-    if grid_width >= d["board_side"]:
+    if grid_width + 4 > d["board_depth"]:
         raise ValueError("The grid must leave space for labels")
     clearances = []
     for (row, column), part in counters.items():
@@ -64,19 +64,18 @@ def assemble() -> None:
     """Lay the labelled board flat and set out the eight counters."""
     d = dimensions()
     step, top = d["square_side"], d["paper_thickness"]
-    side = d["board_side"]
     grid_width = 4 * step
     paper = material("Soft ivory paper", (0.91, 0.85, 0.7), (15, 15, 15), 0.003)
     ink = material("Pencil grid", (0.065, 0.13, 0.15), (10, 10, 10), 0.001)
     card = material("Ochre card", (0.95, 0.42, 0.06), (9, 9, 9), 0.008)
-    box("Paper board", (0, 0, top / 2), (side, side, top), paper, 0)
+    box("Paper board", (0, 0, top / 2), (d["board_width"], d["board_depth"], top), paper, 0)
     for index in range(5):
         edge = (index - 2) * step
-        box("Column line", (edge, 0, top), (0.038, grid_width, 0.002), ink, 0)
-        box("Row line", (0, edge, top), (grid_width, 0.038, 0.002), ink, 0)
+        box("Column line", (edge, 0, top), (0.07, grid_width, 0.002), ink, 0)
+        box("Row line", (0, edge, top), (grid_width, 0.07, 0.002), ink, 0)
     for index in range(4):
         distance = (index - 1.5) * step
-        outer = (grid_width + side) / 4
+        outer = grid_width / 2 + 1.2
         _label("ABCD"[index], distance, outer, top, ink)
         _label(str(index + 1), -outer, -distance, top, ink)
     counters = {}

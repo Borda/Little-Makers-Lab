@@ -1,49 +1,52 @@
 title: Hřejivý polštářek
-question: 🔮 Odhadni – Co uvidíš a ucítíš po 10 s a po 60 s od kliknutí?
+question: 🔮 Odhadni – Který roh se po cvaknutí změní poslední a za jak dlouho?
 materials:
-  - item: 🛏️ 1 ohřívač rukou
-    detail: znovupoužitelný, s plíškem
+  - item: ♨️ 1 ohřívač rukou
+    detail: s plíškem, asi 12 × 8 cm
   - item: 📄 List papíru A4
   - item: 🧦 1 ponožka
     alternative: látka
 tools:
-  - item: ⏳ Stopky
+  - item: 🕒 Stopky
     alternative: telefon
   - item: ✏️ Tužka a 📏 pravítko 30 cm
   - item: 🍲 Hrnec s vodou
     detail: jen dospělý
 steps:
-  - 📄 Obkresli polštářek na papír. Posuň ho vedle obrysu bez otočení. Překresli plíšek.
-  - 📏 Zapiš tip. Ohni plíšek, až cvakne, a ⏳ spusť stopky. Na obrysu vyber místo, kde čekáš první bílou.
-  - 👀 Po 10 s a 60 s překresli okraj bílé do obrysu. Dlaň přilož na 🧦 ponožku přes polštářek.
+  - 📄 Obkresli polštářek na papír. Očísluj rohy obrysu 1–4. Posuň prstem plíšek uvnitř, kam chceš. Zapiš tipy.
+  - Vezmi polštářek a ohni plíšek, až cvakne. Rychle ho polož na obrys a spusť 🕒 stopky.
+  - Zastav je, až zbělá poslední roh. Dej na polštářek 🧦 ponožku a na ni dlaň. Co cítíš?
   - 🧑 Dospělý ho vrátí do vroucí vody. Vezmi ho, až vychladne.
-rows: [Kdy, Můj tip, Vidím a cítím]
-variants: [Před klikem, 10 s po kliku, 60 s po kliku]
-reason: Cvaknutí spustí růst krystalků u plíšku. Krystalky rostou a uvolňují teplo jako při zamrzání louže. Šířila se bílá jako v ukázce?
+rows: [Co sleduješ, Můj tip, Výsledek]
+variants: [Poslední roh, Čas v sekundách, Teplo pod dlaní]
+reason: Cvaknutí spustí krystalky u plíšku. Další rostou na jejich kraji, proto vzdálený roh zbělá později. Vyšel ti tip? Růst krystalků uvolňuje teplo, jako když mrzne louže.
 help: "Neprobodávejte. Do vroucí vody ho vrací jen dospělý: pálí! Sáhne první. Plíšek: ne dětem do 3 let."
 challenges:
-  - Ukaž na obrysu, kde bílá začala.
-  - Kolik rohů zbělalo v 10 a 60 s?
-  - Tipni posun od plíšku. Změř jej na obou kresbách.
+  child: Příště změř předem cestu od plíšku k rohům 1 a 3. O kolik cm se liší?
+  teen: Půlku teplého polštářku dej do ponožky. Tipni, jak se půlky budou lišit za ⏳ 10 min.
+easier: Rohy nečísluj. Ukaž prstem, kde bílá začala a kde skončila.
+next: Krystalky spustilo cvaknutí. Zvládne to i kousek ledu?
 how: 🛠️ Připrav polštářek
 why: 💡 Pochop, odkud je teplo
-test: 🧪 Sleduj tuhnutí
+test: 🧪 Sleduj bílou
 improve: 🚀 Vylepši pokus
-gap: Čas od kliknutí
+gap: Velikost našeho polštářku
 construction:
   - [
       "Obkresli polštářek",
-      "Polož polštářek na papír A4 a obtáhni ho tužkou. Posuň polštářek vedle obrysu bez otočení. Překresli do obrysu kovový plíšek. Je blíž ke kraji, nebo ke středu?",
-    ]
-  - [
-      "Připrav měření",
-      "Vedle papíru polož pravítko a ⏳ stopky. Zapiš tip do tabulky. Ponožku měj po ruce. Je tužka na papíře?",
+      "Drž polštářek na papíru A4 a obtáhni ho tužkou. Náš měří 12 × 8 cm, tvůj může být jiný. K rohům obrysu napiš 1, 2, 3 a 4. Pak posuň prstem přes obal plíšek k rohu, který si vybereš. Nejde to? Nech ho na místě. Vidíš všechna čtyři čísla?",
     ]
   - [
       "Ohni plíšek",
-      "Vezmi polštářek do obou rukou. Palci ohni plíšek, až uslyšíš cvak. Hned spusť stopky a polož polštářek vedle obrysu. Je plíšek na stejné straně jako na papíře?",
+      "Připrav si stopky. Vezmi polštářek do obou rukou. Prsty dej pod plíšek a palce na něj. Tlač palci, až uslyšíš cvak. Rychle polož polštářek na obrys, plíšek u stejného rohu, a spusť stopky.",
     ]
   - [
-      "Překresli bílou",
-      "Dívej se shora. Po 10 s překresli okraj bílé do obrysu. Po 60 s přidej druhou čáru. Pak přilož dlaň na 🧦 ponožku přes polštářek. Je teplo?",
+      "Zastav čas",
+      "Dívej se shora, kam bílá postupuje. Zastav stopky, až zbělá poslední roh. Zapiš jeho číslo a čas. Pak přikryj polštářek ponožkou a polož na ni dlaň. Je to moc horké? Dej ruku pryč.",
+    ]
+checks:
+  - ["Polštářek zůstal čirý", "Plíšek se málo prohnul. Ohni ho znovu a víc, až uslyšíš cvak. Stopky spusť od nuly."]
+  - [
+      "Polštářek je bílý už před pokusem",
+      "Zůstaly v něm krystalky. 🧑 Dospělý ho ohřeje ve vroucí vodě, až bude celý čirý. Počkej, až vychladne.",
     ]

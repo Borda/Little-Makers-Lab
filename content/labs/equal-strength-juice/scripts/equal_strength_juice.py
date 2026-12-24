@@ -11,7 +11,7 @@ Failure: Reject a glass that overflows or is too shallow to read, unequal syrup 
 Used by: The studio for the juice card and the chapter preview.
 """
 
-from math import cos, isclose, pi, radians, sin, tan, tau
+from math import asin, cos, isclose, pi, radians, sin, tan, tau
 
 import bpy
 from geometry import beveled_cylinder, evaluated_box_bounds, mesh_object
@@ -42,7 +42,7 @@ def _liquid(name, x, d, spoons, colour):
     ml = spoons * d["spoon_ml"]
     depth = ml / (pi * d["cup_radius"] ** 2)
     bpy.ops.mesh.primitive_cylinder_add(
-        vertices=96, radius=d["cup_radius"], depth=depth, location=(x, 0, d["cup_base"] + depth / 2)
+        vertices=96, radius=d["cup_radius"] - 0.02, depth=depth, location=(x, 0, d["cup_base"] + depth / 2)
     )
     fill = bpy.context.object
     fill.name = name
@@ -189,7 +189,15 @@ def _spoon(d, x, y):
         raise ValueError("The spoon bowl must fit in a glass")
     length, width, thick = d["handle"]
     bowl.location = (x, y, c + 0.1)
-    box("Spoon handle", (x + a + length / 2 - 0.4, y, thick / 2 + 0.1), (length, width, thick), steel, 0.1)
+    slope = asin((c - thick) / length)
+    handle = box(
+        "Spoon handle",
+        (x + a - 0.2 + length / 2 * cos(slope), y, (c + thick) / 2 + 0.1),
+        (length, width, thick),
+        steel,
+        0.1,
+    )
+    handle.rotation_euler = (0, slope, 0)
     print(f"Spoon bowl {2 * a:.1f} × {2 * b:.1f} cm, {c:.2f} cm deep, holds {volume:.2f} ml")
 
 

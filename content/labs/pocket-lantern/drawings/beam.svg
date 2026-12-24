@@ -1,12 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 125">
-  <path d="M9 101V17h142v84Zm160 0V17h142v84Z" fill="#d2a775" stroke="#78583c" stroke-width="3"/>
-  <path d="M72 81 63 18h34l-9 63Z" fill="#fff1ba"/>
-  <path d="M228 81l-53-56 4-6 61 39 61-39 6 6-54 56Z" fill="#fff1ba"/>
-  <path d="M24 50v14m-7-7h14m105-7v14m-7-7h14M80 27v14m-7-7h14m97 16v14m-7-7h14m105-7v14m-7-7h14m-56-30v14m-7-7h14" fill="none" stroke="#6b4d38" stroke-width="3" stroke-linecap="round"/>
-  <path d="M67 83h26v24H67Zm160 0h26v24h-26Z" fill="#26616b" stroke="#23404c" stroke-width="3"/>
-  <path d="M68 83h24m136 0h24" stroke="#c7e9ef" stroke-width="4" stroke-linecap="round"/>
-  <path d="M194 104l30-54h32l30 54" fill="none" stroke="#fff4d8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M194 104l30-54h32l30 54" fill="none" stroke="#947747" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M240 58v18m-4-13 4-5 4 5m-8 8 4 5 4-5" fill="none" stroke="#366997" stroke-width="2" stroke-linecap="round"/>
-  <text x="269" y="122" text-anchor="middle" fill="#173f63" font-family="Noto Sans, sans-serif" font-weight="700" font-size="20">5 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 76" stroke-linecap="round" stroke-linejoin="round">
+  <title>Light goes straight up without paper and spreads out through paper</title>
+  <path d="M59.5 61.7L130.5 61.7L130.5 14.3L59.5 14.3Z" fill="#C98F5E" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M41.8 73.5L148.2 73.5L130.5 61.7L59.5 61.7Z" fill="#F0CD9F" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M41.8 2.5L148.2 2.5L130.5 14.3L59.5 14.3Z" fill="#E9BC86" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M41.8 73.5L59.5 61.7L59.5 14.3L41.8 2.5Z" fill="#E9BC86" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M148.2 73.5L130.5 61.7L130.5 14.3L148.2 2.5Z" fill="#DDAA72" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M41.8 73.5L148.2 73.5L148.2 2.5L41.8 2.5Z" fill="none" stroke="#8F4A26" stroke-width="5"/>
+  <rect x="90.7837" y="51.3979" width="8.43255" height="17.8021" rx="3" fill="#25485C" stroke="#153449" stroke-width="2"/>
+  <rect x="89.8468" y="44.2147" width="10.3065" height="7.18328" rx="3" fill="#2E8F88" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M90.8 45.2H99.2" fill="none" stroke="#D9ECF2" stroke-width="4"/>
+  <path d="M89.8 42.8H100.2" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+  <circle cx="95" cy="54.5211" r="1.71774" fill="#FFCF45" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M90.8 40.2L84.5 11.0" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M95.0 40.2L95.0 11.0" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M99.2 40.2L105.5 11.0" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M189.5 61.7L260.5 61.7L260.5 14.3L189.5 14.3Z" fill="#C98F5E" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M171.8 73.5L278.2 73.5L260.5 61.7L189.5 61.7Z" fill="#F0CD9F" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M171.8 2.5L278.2 2.5L260.5 14.3L189.5 14.3Z" fill="#E9BC86" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M171.8 73.5L189.5 61.7L189.5 14.3L171.8 2.5Z" fill="#E9BC86" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M278.2 73.5L260.5 61.7L260.5 14.3L278.2 2.5Z" fill="#DDAA72" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M171.8 73.5L278.2 73.5L278.2 2.5L171.8 2.5Z" fill="none" stroke="#8F4A26" stroke-width="5"/>
+  <path d="M189.9 73.1L182.9 73.1L194.8 63.1L199.9 63.1Z" fill="#FBE7B4" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M189.9 73.1L218.0 24.5L220.0 28.3L199.9 63.1Z" fill="#FFF6DC" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M260.1 73.1L267.1 73.1L255.2 63.1L250.1 63.1Z" fill="#FBE7B4" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M260.1 73.1L232.0 24.5L230.0 28.3L250.1 63.1Z" fill="#F6E2B0" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M218.0 24.5L232.0 24.5L230.0 28.3L220.0 28.3Z" fill="#FFFBEF" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="220.784" y="51.3979" width="8.43255" height="17.8021" rx="3" fill="#25485C" stroke="#153449" stroke-width="2"/>
+  <rect x="219.847" y="44.2147" width="10.3065" height="7.18328" rx="3" fill="#2E8F88" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M220.8 45.2H229.2" fill="none" stroke="#D9ECF2" stroke-width="4"/>
+  <path d="M219.8 42.8H230.2" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+  <circle cx="225" cy="54.5211" r="1.71774" fill="#FFCF45" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M221.0 40.2L219.8 23.2" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M225.0 40.2L225.0 23.2" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M229.0 40.2L230.2 23.2" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M219.0 21.5L207.0 7.5" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M225.0 19.5L225.0 5.5" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M231.0 21.5L243.0 7.5" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M211.0 31.5L189.0 23.5" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M239.0 31.5L261.0 23.5" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M206.0 43.5L183.0 45.5" fill="none" stroke="#FFE14D" stroke-width="3"/>
+  <path d="M244.0 43.5L267.0 45.5" fill="none" stroke="#FFE14D" stroke-width="3"/>
 </svg>

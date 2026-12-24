@@ -5,4 +5,6 @@ bin_wall: 0.35
 hole_centres: [-11, -2, 9]
 hole_diameters: [6, 8, 10]
 ball_diameters: [5, 7, 9]
+# The balls wait in mixed order, so the opening does not match them to their holes.
+ball_x: [-2, 11, -11]
 ball_y: -12

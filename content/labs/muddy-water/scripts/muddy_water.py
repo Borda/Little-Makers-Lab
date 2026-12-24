@@ -1,7 +1,7 @@
 """Model two filter assemblies and a matching unfiltered sample cup.
 
 Purpose: Check the fitted funnels, clear cups and equal-depth inspection positions for the visibility comparison.
-Scope: Revolved meshes describe hollow clear cups, two funnel liners, matching sample volumes and a tray.
+Scope: Revolved meshes describe hollow clear cups, two funnel liners, matching marked water levels, a sheet with crosses and a tray.
     The static scene locates the components before observations are scored and makes no performance prediction.
 Usage: Run make model muddy-water or make render muddy-water from the repository root.
 Outputs: Populate the studio with cups, funnels, liners, cross targets, tray and lighting.
@@ -82,30 +82,36 @@ def assemble() -> None:
     d = dimensions()
     h, outer, wall = d["cup_height"], d["cup_outer_radius"], d["cup_wall"]
     cup_radius = outer - wall
-    fill_depth = d["sample_ml"] / (pi * (cup_radius - 0.09) ** 2)
-    if not 0 < wall < fill_depth < h - wall:
+    level = d["mark_height"]
+    dose_level = wall + d["dose_ml"] / (pi * (cup_radius - 0.09) ** 2)
+    if not 0 < wall < level < dose_level < h - wall:
         raise ValueError("The common sample fill must lie inside the cup")
     xs = d["cup_centres"]
     if min(b - a for a, b in pairwise(xs)) <= 2 * d["funnel_radius"]:
         raise ValueError("Funnels need clearance from one another")
     clear = material("Clear rigid plastic", (0.87, 0.94, 0.95), (9, 9, 9), 0.0005, 0.10)
-    clear.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = 0.91
+    clear.node_tree.nodes.get("Principled BSDF").inputs["Alpha"].default_value = 0.12
     funnel = material("Teal plastic", (0.025, 0.47, 0.42), (10, 10, 10), 0.004, 0.36)
     paper = material("Coffee paper", (0.82, 0.63, 0.38), (21, 21, 21), 0.012)
-    cotton = material("Natural cotton", (0.87, 0.84, 0.69), (35, 40, 4), 0.014)
+    cotton = material("Blue cotton", (0.42, 0.60, 0.82), (35, 40, 4), 0.014)
     ink = material("Black target", (0.024, 0.02, 0.018), (15, 15, 15), 0)
-    suspension = material("Unscored water samples", (0.32, 0.19, 0.09), (0.5, 0.5, 0.5), 0.0005, 0.18)
-    suspension.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = 0.42
+    suspension = material("Unscored water samples", (0.36, 0.16, 0.05), (0.5, 0.5, 0.5), 0.0005, 0.18)
+    mark = material("Red pen mark", (0.72, 0.05, 0.03), (15, 15, 15), 0)
     sheet = material("Target paper", (0.94, 0.91, 0.80), (20, 20, 20), 0.003)
     tray_finish = material("Slate tray", (0.14, 0.25, 0.42), (9, 9, 9), 0.006)
     tw, td = d["tray"]
     box("Tray", (0, 0, -0.4), (tw, td, 0.7), tray_finish, 0.24)
     if max(map(abs, xs)) + d["funnel_radius"] >= tw / 2 or d["funnel_radius"] >= td / 2:
         raise ValueError("The whole assembly must fit above the tray")
+    sw, sd = d["sheet"]
+    line = d["cross_length"]
+    if sw >= tw or sd >= td or max(map(abs, xs)) + line / 2 >= sw / 2:
+        raise ValueError("The sheet must lie on the tray and hold all three crosses")
+    box("Target sheet", (0, 0, -0.027), (sw, sd, 0.042), sheet, 0.005)
     for x in xs:
-        box("Target card", (x, 0, -0.027), (6.6, 6.6, 0.042), sheet, 0.005)
-        box("Cross horizontal", (x, 0, -0.004), (2.1, 0.38, 0.004), ink, 0)
-        box("Cross vertical", (x, 0, -0.004), (0.38, 2.1, 0.004), ink, 0)
+        box("Cross horizontal", (x, 0, -0.004), (line, 0.38, 0.004), ink, 0)
+        box("Cross vertical", (x, 0, -0.004), (0.38, line, 0.004), ink, 0)
+        box("Level mark", (x, -outer + 0.12, level), (1.3, 0.08, 0.14), mark, 0)
         _lathe(
             "Clear cup",
             x,
@@ -115,15 +121,15 @@ def assemble() -> None:
         _lathe(
             "Sample",
             x,
-            [(cup_radius - 0.21, wall), (cup_radius - 0.19, wall + fill_depth)],
+            [(cup_radius - 0.21, wall), (cup_radius - 0.19, level)],
             suspension,
         )
     tip = _funnels(d, cup_radius, funnel, [paper, cotton])
-    if tip <= wall + fill_depth:
-        raise ValueError("The funnel stem must stay above the marked sample volume")
+    if tip <= dose_level:
+        raise ValueError("The funnel stem must stay above a full dose")
     top = material("Pale warm worktop", (0.68, 0.64, 0.54), (12, 9, 10), 0.005)
     box("Table", (0, 0, -1.75), (160, 140, 2), top, 0.12)
     light((-17, -16, 29), (0, 0, 5), 11000, 21)
     light((21, 7, 26), (0, 0, 4), 5400, 20)
     print(f"Two funnels seat on {2 * cup_radius:g} cm openings, stem tips {tip:.2f} cm above the tray")
-    print(f"Three matching cup meshes and samples at {fill_depth:.2f} cm nominal depth")
+    print(f"Three matching cup meshes and marks {level:g} cm above the tray, full dose at {dose_level:.2f} cm")

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Press the ball over both sides of the lower edge</title>
+  <path d="M45.8 78.4L189.4 91.7L219.9 91.7L219.9 78.4Z" fill="#8FB9E0" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M12.0 92.0L45.8 78.4L219.9 78.4L219.9 92.0Z" fill="#A9CDEE" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M45.8 78.4L189.4 65.0L219.9 65.0L219.9 78.4Z" fill="#E4F0FB" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M40.0 92.0L40.0 85.9" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M96.0 92.0L96.0 85.9" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M152.0 92.0L152.0 85.9" fill="none" stroke="#153449" stroke-width="3"/>
+  <g transform="translate(40 92) scale(0.35)">
+    <circle cx="0" cy="0" r="10" fill="#F47750"/>
+    <path d="M8 -6A10 10 0 0 1 -6 8Q5 7 8 -6Z" fill="#D95B46"/>
+    <circle cx="0" cy="0" r="10" fill="none" stroke="#9C2F22" stroke-width="4.85714"/>
+  </g>
+  <path d="M46 79.0L254 26M46 105.0L254 134" fill="none" stroke="#1C62A4" stroke-width="1.7"/>
+  <circle cx="40" cy="92" r="14" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <circle cx="40" cy="92" r="14" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M260 34H318V106" fill="none" stroke="#1F4E86" stroke-width="4"/>
+  <path d="M380 34H322V106" fill="none" stroke="#1F4E86" stroke-width="4"/>
+  <circle cx="320" cy="106" r="19" fill="#F47750"/>
+  <path d="M336 96A19 19 0 0 1 310 122Q331 119 336 96Z" fill="#D95B46"/>
+  <circle cx="320" cy="106" r="19" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+  <path d="M320 84V105" fill="none" stroke="#1F4E86" stroke-width="6"/>
+  <path d="M262 106L294 106M284.9 99.79L294 106L284.9 112.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M378 106L346 106M355.1 112.2L346 106L355.1 99.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M301 140L339 140M301 134L301 146M339 134L339 146" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="320" y="176" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">1 cm</text>
+  </g>
+</svg>

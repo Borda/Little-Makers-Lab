@@ -1,44 +1,70 @@
 title: Proud a střelka
-question: 🔮 Odhadni – Kam se otočí střelka, když zapneš proud?
+question: 🔮 Odhadni – Co udělá střelka kompasu, když nad ní poteče proud?
 materials:
-  - item: 📄 1 list papíru
-    alternative: rub letáku
+  - item: 〰️ Izolovaný zvonkový drát
+    detail: 2 m, holé konce
+  - item: 📦 Tenký karton
+    detail: 8 × 8 cm, vystřihni si ho
+  - item: 🟨 6 kousků papírové pásky
+    detail: 2 cm
+  - item: 🔋 1 alkalická AA
+    detail: 1,5 V
 tools:
-  - item: ✏️ Tužka
-  - item: 🧲 Půjčená sada s kompasem
-    alternative: nákresy A–C
+  - item: 🧭 Kulatý kompas
+    detail: asi 5 cm, může být půjčený
+  - item: 🔆 Stavebnice s žárovkou
+    detail: "1,5 V, 2 držáky, svorkové vodiče: červený, černý, žlutý"
+  - item: ✂️ Nůžky, 📏 pravítko a ✏️ tužka
 steps:
-  - "Na suchém stole si tipni směr červené špičky v A, B a C. Vyber směr, který ukážeš jako svůj tip."
-  - Bez sady překresli šipky z nákresů. V pokusu kompas neposouvej.
-  - 🧑 Popros dospělého, ať dá vodič podle návodu nad střelku podél ní. Sleduj vypnuto, zapnuto, vypnuto.
-  - ✅ Zapiš směr špičky v každém kroku. Porovnej A s C.
-rows: [Nákres, Tip směru, Směr špičky]
-variants: [A · Vypnuto, B · Zapnuto, C · Vypnuto]
-reason: Proud ve vodiči vytváří magnetické pole. To může střelku odchýlit od severu.
-help: Použijte na suchu hotovou jištěnou sadu do 3 V pro tento pokus. Bez zásuvky. Vodiče nepřepojujte. Při zahřátí či vadě stop.
+  - Polož kompas na čtverec. Oviň 3 závity drátu, nech mezeru 1 cm, oviň další 3. Označ konce.
+  - 🧑 Dospělý zapojí žárovku a vloží AA. Natoč čtverec, ať střelka leží v mezeře. Přilep ho. Zakresli směr střelky a dva tipy.
+  - Připni černou svorku na 2, pak červenou na 1. Svítí žárovka? Počkej na klid střelky. Zakresli směr špičky.
+  - Odepni svorky. Až se střelka uklidní, prohoď je. Zakresli směr. ✅ Vyšel ti tip? Svorky odepni.
+rows: [Svorky, Můj tip, Kam míří špička]
+variants: [Odepnuté, Červená na 1, Červená na 2]
+reason: Střelka je malý magnet. Proud vytvoří kolem drátu magnetické pole a to střelku pootočí. Prohozený proud teče opačně, a tak špička uhne na druhou stranu. Tak se točí i motorek.
+help: Drát předem odizolujte. Zapojte na suchu, vždy se žárovkou, nikdy do zásuvky. Buďte u pokusu. AA vyjměte po něm, při zahřátí či vadě hned.
+easier: Mladší dítě hlásí, kdy se žárovka rozsvítí. Ty hlídej střelku.
+next: Stejný drát teď oviň kolem hřebíku. Zvedne sponky?
 challenges:
-  - "Zvedni ruku v okamžiku, kdy se špička odchýlí."
-  - "Které dvě ze tří šipek si jsou nejblíž?"
-  - "Tipni, jestli se po vypnutí šipka vrátí. Po pokusu srovnej všechny tři zápisy."
-how: 🛠️ Připrav stejnou polohu
-why: 💡 Pochop pole kolem vodiče
-test: 🧪 Porovnej tři směry
-improve: 🚀 Vylepši porovnání
-gap: Vzorové nákresy
+  child: U špičky udělej při každém zapojení čárku. Kolik mm je mezi nimi?
+  teen: Odepni svorky a odviň 3 závity. Tipni, kam špička uhne teď, a ověř to.
+how: 🛠️ Oviň kompas drátem
+why: 💡 Pochop otočení střelky
+test: 🧪 Porovnej tři zapojení
+improve: 🚀 Vylepši pokus
+gap: Mezera mezi dráty
 construction:
   - [
-      "Připrav tři ciferníky",
-      "Na papír nakresli tři stejně velké kruhy A, B a C. Nech nad nimi místo na šipky. Bez sady použij jako vzor tři obrázky na první stránce.",
+      "Připrav čtverec",
+      "Na tenký karton narýsuj čtverec 8 × 8 cm a vystřihni ho. Kompas polož doprostřed sklíčkem nahoru. Nech ho ležet volně, podrží ho drát.",
     ]
   - [
-      "Nech střelku ustálit",
-      "🧑 Dospělý položí na suchý stůl vypnutou jištěnou sadu do 3 V. Vodiče nechá připojené. Počkej, až se červená špička kompasu přestane kývat.",
+      "Oviň první 3 závity",
+      "Odměř od začátku drátu 45 cm. Tam ho 🟨 přilep k hornímu okraji čtverce, kousek vedle středu. Drž čtverec. Delší část veď přes kompas dolů a pod čtvercem zpátky nahoru. Tak oviň 3 závity těsně vedle sebe. Malý obrázek ukazuje čtverec z boku.",
     ]
   - [
-      "Srovnej směr",
-      "🧑 Dospělý podle návodu umístí rovnou část vodiče nad střed kompasu podél střelky. Podívej se shora, jestli vodič míří stejně jako střelka.",
+      "Nech mezeru",
+      "Posuň drát o 1 cm na druhou stranu středu. Oviň další 3 závity stejným směrem. Mezerou musíš vidět střelku.",
     ]
   - [
-      "Najdi výchozí polohu",
-      "🧑 Dospělý nechá sadu vypnutou. Do kruhu A zakresli směr červené špičky. Vyber si místo, odkud ji dobře vidíš. Kompas už neposouvej.",
+      "Označ konce",
+      "Po posledním přejezdu přes kompas přilep drát ke spodnímu okraji čtverce. Na začátek drátu nalep proužek pásky a napiš 1. Na druhý konec nalep proužek a napiš 2. Holý 1 cm na koncích nech volný.",
+    ]
+  - [
+      "Zapojte žárovku",
+      "🧑 Dospělý spojí žlutým vodičem + držáku baterie se žárovkou v objímce. Na její druhou stranu připne červený vodič, na − držáku černý. Potom vloží AA. Volné svorky se nedotýkají.",
+    ]
+  - [
+      "Zamiř dráty",
+      "Baterii a žárovku dej aspoň 20 cm od kompasu. Dál patří i nůžky, mobil a magnety. Pomalu otáčej čtvercem, až dráty leží podél střelky. Čtverec přilep dvěma kousky pásky ke stolu.",
+    ]
+checks:
+  - [
+      "Svorka drží barevný obal",
+      "Odepni ji. Připni ji na holý kov na konci drátu. Nesvítí žárovka ani teď? 🧑 Dospělý zkontroluje AA a spoje.",
+    ]
+  - [
+      "Střelka leží napříč přes dráty",
+      "Odepni svorky. Odlep čtverec a otáčej jím, až střelka leží v mezeře podél drátů. Znovu ho přilep.",
     ]

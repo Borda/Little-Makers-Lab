@@ -1,28 +1,29 @@
 title: Kdo je uprostřed
-question: 🔮 Odhadni – Co změní metr navíc na posledním lístku?
+question: 🔮 Odhadni – Nejdelší skok omylem zapíšeš o metr delší. Co to udělá s prostředním číslem a s průměrem?
 materials:
-  - item: 📄 5 papírových lístků a 1 list
+  - item: 📄 5 stejných papírových lístků a 1 list
     alternative: použitý papír
-  - item: 🟨 Páska na startovní čáru
+  - item: 🟨 Páska na čáru a na značku
 tools:
   - item: 📏 Metr
     detail: alespoň 2 m
   - item: ✏️ Tužka
+  - item: 👟 Boty, které nekloužou
 steps:
-  - 🧑 Vyznač čáru na suchém, rovném a volném místě. Skoč od ní pětkrát z místa.
-  - 📏 Po dopadu změř s dospělým od čáry k bližší patě. Každou délku v cm zapiš na zvláštní lístek.
-  - Pojmenuj skokanský závod. Seřaď lístky od nejkratšího skoku. Na listu sečti délky a vyděl pěti. Zapiš třetí číslo a průměr.
-  - ✅ Jen poslednímu přičti 100 cm. Zapiš nové výsledky a rozdíly. Vyšel tip?
+  - 🧑 Dospělý ověří, že je místo suché, rovné a volné. Nalep čáru. Vezmi si do ruky značku z pásky. Skoč zpoza čáry snožmo bez rozběhu.
+  - 📏 Zůstaň stát a za bližší patu nalep značku. Změř délku od čáry ke značce. Napiš ji v cm na lístek. Metr i značku ukliď. Skoč takto pětkrát.
+  - "Seřaď lístky od nejkratšího skoku. Třetí číslo je medián. Součet vyděl pěti: máš průměr. Obojí zapiš."
+  - Zapiš tip. Otoč poslední lístek a napiš číslo o 100 větší. ✅ Urči medián i průměr. Vyšel ti tip?
 rows: [Zápis, Medián, Průměr]
-variants: [Před (cm), Po (cm), Rozdíl (cm)]
-reason: Z pěti seřazených čísel je medián třetí. Přičtených 100 cm nezměnilo pořadí, a tak je třetí číslo stejné. Průměr stoupl o 20 cm, protože se 100 cm rozdělí mezi pět lístků.
-help: Ověřte, že povrch neklouže. Držte metr mimo doskok. Při klouzání či potížích použijte čísla z obrázku.
+variants: [Před (cm), Můj tip (cm), Po (cm)]
+reason: Pořadí se nezměnilo, a tak je třetí číslo stejné. Průměr dělí součet na pět stejných dílů. Metr navíc přidá každému 20 cm, a tak průměr stoupl. Stejně jedna kolona aut zvedne průměrnou dobu cesty do školy.
+help: Ověřte, že povrch ani boty nekloužou. Metr držte mimo doskok. Při klouzání či potížích použijte čísla z obrázku.
 challenges:
-  - Nech diváka najít třetí lístek.
-  - Zkus dvě stejné délky. Která hodnota je po seřazení třetí?
-  - Vrať délky. Přidej 100 cm jen nejkratšímu. Tipni třetí číslo i průměr a přepočítej.
+  teen: Otoč lístek zpět. Teď přidej 100 cm jen nejkratšímu skoku. Tipni medián i průměr, lístky znovu seřaď a přepočítej.
+easier: Seřaď pět pastelek podle délky. Která leží uprostřed?
+next: Jeden skok změnil průměr. Pomůže měřit deset kyvů?
 how: 🛠️ Připrav a seřaď lístky
 why: 💡 Co se změnilo?
 test: 🧪 Porovnej výsledky
 improve: 🚀 Zkus další změnu
-gap: Pět délek od nejkratší
+gap: Pět skoků v centimetrech

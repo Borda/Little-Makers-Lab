@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: tank-level-switch
 views:
-  preview: { position: [1, -14, 43], target: [0, 0, 0], lens: 46, size: [1440, 880] }
-  lab: { position: [1, -12, 49], target: [0, 0, 0], lens: 46, size: [1440, 760] }
-minutes: 20
+  preview: { position: [0, -10, 34], target: [0, 0, 0], lens: 46, size: [1440, 880] }
+  lab: { position: [0, -9, 38], target: [0, 0, 0], lens: 46, size: [1440, 680] }
+minutes: 30
 age: 7–12
+next: tilt-counter
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 cm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

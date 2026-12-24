@@ -1,10 +1,10 @@
 # 🔍 Zip under a magnifying glass
 
-Watch a single household zip close and compare tooth alignment behind the slider, at its mouth and ahead of it. Open the zip halfway to reset and repeat. The one-centimetre observations are an adaptation for a child using a ruler at the table. Use large, visible moulded teeth. A coil zip can look different.
+Watch a single household zip close and compare the teeth behind the slider, at its wide mouth and ahead of it. Draw a guess first, close the zip halfway, look and draw again. Closing it a little further repeats the test. Opening the zip resets it. Use large, visible moulded or metal teeth. A coil zip can look different.
 
 ## 📐 Geometry
 
-The studio stages a 14 cm zip with a tooth pitch of 0.34 cm. The two rows are offset by 0.17 cm and interleave on the closed side. The open tips have a gap of 0.68 cm. The checked observation positions lie 1 cm outside each end of the slider. The static model simplifies the tooth profile and omits the slider's internal mechanism. It establishes spacing for the illustration. It does not test sliding or how firmly the teeth grip.
+The studio stages a 14 cm zip that is almost fully open, as at the start of the test, so the opening does not show how the teeth sit behind the slider. The tooth pitch is 0.34 cm. The two rows are offset by 0.17 cm and interleave on the closed side. The open tips have a gap of 0.68 cm. The model checks that points 1 cm outside each end of the slider lie on the tapes. The static model simplifies the tooth profile and omits the slider's internal mechanism. It establishes spacing for the illustration. It does not test sliding or how firmly the teeth grip.
 
 ## 🧰 Supplies and setting
 
@@ -16,6 +16,7 @@ Use a zip already attached to a bag or jacket. Estimated consumables cost is CZK
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Cardboard loom*. Set the suggested age to 4–12 instead of 5–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Zip under a magnifying glass* and revise the trial instructions.
 - **v1.1** — Pause at the slider mouth and compare the same three points again after resetting the zip.
 - **v1.0** — Introduce *Zip under a magnifying glass* with Czech and English instructions, printable illustrations and a 3D assembly model.

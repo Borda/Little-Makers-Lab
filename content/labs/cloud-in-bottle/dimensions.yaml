@@ -4,8 +4,9 @@ wall: 0.05
 cap_radius: 1.53
 cap_height: 1.5
 water_volume: 15
-card_size: [12, 15]
+# A5 paper lying lengthwise with its lower edge on the table.
+card_size: [21, 14.8]
 card_back: 4.7
-card_floor: 2.5
+card_floor: 0
 stripe_centres: [8, 11, 14]
 stripe_width: 1

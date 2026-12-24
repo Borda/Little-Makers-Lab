@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: equal-strength-juice
 views:
   preview: { position: [2, -58, 27], target: [2.5, 1, 6.2], lens: 48, size: [1440, 880] }
   lab: { position: [2, -58, 27], target: [2.5, 1, 6.2], lens: 48, size: [1440, 760] }
 minutes: 25
-age: 6–12
+age: 7–12
+next: paper-pizza
 difficulty: easy
 verification: geometry
 layout: card

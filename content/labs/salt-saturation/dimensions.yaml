@@ -5,3 +5,8 @@ wall: 0.12
 base: 0.25
 pitch: 6.7
 fill_volumes: [15, 30, 45]
+# Dark A5 paper under the cups, lying across.
+paper: [21, 14.8]
+# Bowl of salt beside the paper and the level half-teaspoon measure (2.5 ml).
+salt_bowl: { radius: 4, height: 3.2 }
+dose_volume: 2.5

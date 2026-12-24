@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: string-bubbles
 views:
-  preview: { position: [62, 94, 41], target: [0, -4, 12], scale: 61, size: [1440, 880] }
-  lab: { position: [68, 96, 38], target: [0, -4, 12], scale: 61, size: [1440, 760] }
+  preview: { position: [20, -66, 50], target: [0, -1, 4], lens: 52, size: [1440, 880] }
+  lab: { position: [20, -66, 46], target: [0, -1, 4], lens: 52, size: [1440, 760] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: chickpea-foam
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 20 cm
 comparison: drawings/loop.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

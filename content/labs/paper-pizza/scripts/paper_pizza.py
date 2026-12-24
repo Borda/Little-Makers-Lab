@@ -1,7 +1,7 @@
 """Build the paper pizza and check that equal slices fill its reference circle.
 
 Purpose: Model independently cut eighths and the same-sized paper circle they cover.
-Scope: Read centimetres from out/geometry.json. Check the radial seams, surface contact, angular span and area of every slice against the reference circle. Measure coverage for a quarter, half and whole, then keep the half-covered arrangement with all the loose slices visible.
+Scope: Read centimetres from out/geometry.json. Check the radial seams, surface contact, angular span and area of every slice against the reference circle. Measure coverage for a quarter, half and whole, then show one slice on the creased circle beside the seven loose slices, so the opening never shows how many cover half.
 Usage: Run make model paper-pizza or make lab paper-pizza from the repository root.
 Outputs: Provide the shared Blender studio with checked meshes of the paper shapes and their table.
 Failure: Raise an error on inconsistent dimensions, off-centre pieces or unequal coverage.
@@ -62,7 +62,7 @@ def _check_fit(wedges, reference, radius, base, thickness):
 
 
 def assemble() -> None:
-    """Measure three coverages and move four slices aside for the opening image."""
+    """Measure three coverages and move seven slices aside for the opening image."""
     d = dimensions()
     thickness = d["paper_thickness"]
     radius, count = d["diameter"] / 2, d["piece_count"]
@@ -72,7 +72,7 @@ def assemble() -> None:
     yellow = material("Marigold paper", (0.99, 0.58, 0.09), (42, 42, 42), 0.006)
     gold = material("Marigold paper in the fold", (0.92, 0.43, 0.065), (42, 42, 42), 0.006)
     graphite = material("Soft crease shade", (0.40, 0.32, 0.23), (38, 38, 38), 0.002)
-    centre = (-8.9, 0)
+    centre = (-9.2, 0)
     circle = _paper("Uncut second paper circle", centre, radius, 0, thickness, 0, tau, cream)
     wedges = [
         _paper(f"Paper eighth {i + 1}", centre, radius, thickness, thickness, i * pi / 4, pi / 4, finish)
@@ -92,11 +92,11 @@ def assemble() -> None:
     for turn in (0, pi / 2):
         crease = box("Crease", (*centre, thickness + 0.002), (2 * radius - 0.15, 0.035, 0.004), graphite, 0)
         crease.rotation_euler.z = turn
-    for i, wedge in enumerate(wedges[4:]):
-        angle = -pi / 2 + i * pi / 4
-        direction = angle + pi / 8
-        wedge.location = (7.0 + 1.1 * cos(direction), 1.1 * sin(direction), 0)
-        wedge.rotation_euler.z = pi / 2
+    for i, wedge in enumerate(wedges):
+        if i == 4:
+            continue
+        direction = i * pi / 4 + pi / 8
+        wedge.location = (9.2 + 0.4 * cos(direction), 0.4 * sin(direction), 0)
 
     tabletop = material("Matte slate blue", (0.13, 0.27, 0.39), (10, 10, 10), 0.009, 0.85)
     box("Table", (0, 0, -1), (160, 160, 2), tabletop, 0.18)

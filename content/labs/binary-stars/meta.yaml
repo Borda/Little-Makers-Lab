@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: binary-stars
 views:
   preview: { position: [10, -29, 23], target: [0, 0, 4], scale: 24, size: [1440, 880] }
   lab: { position: [8, -29, 22], target: [0, 0, 4.7], scale: 28, size: [1440, 760] }
 minutes: 25
-age: 6–12
+age: 7–12
+next: retrograde-mars
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 16 cm
 comparison: drawings/balance.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

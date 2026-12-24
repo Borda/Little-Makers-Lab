@@ -1,30 +1,54 @@
 title: Discovering pi
-question: 🔮 Predict – Will a larger lid fit more of its own diameters around its rim?
+question: 🔮 Predict – How many times does a small or a large lid’s width fit round its rim?
 materials:
-  - item: ⬜ 3 round plastic lids
-    detail: different sizes 5–9 cm, smooth straight sides at least 6 mm
+  - item: 🧢 3 round plastic lids
+    detail: different sizes, 5–9 cm wide, with straight sides about 1 cm high
   - item: 📄 1 sheet of A4 paper
     alternative: old printout
 tools:
   - item: 📏 Ruler
-    detail: 30 cm
+    detail: 30 cm
   - item: ✏️ Pencil
   - item: ✂️ Round-tipped scissors
 steps:
-  - 🧑 With an adult, cut three strips 6 mm wide along the long edge of the sheet.
-  - 📏 Choose a lid. Measure its widest point through the centre. Note the diameter.
-  - Wrap a strip snugly round the lid once. Mark where it meets its start.
-  - Flatten the strip. Record the length to the mark. Divide this circumference by the diameter. Write the answer on the strip. Compare all three lids.
-rows: [Lid, Diameter (cm), Around (cm)]
+  - 📏 Draw three strips 1 cm wide along the long edge of the paper. ✂️ Cut them out.
+  - Wrap a strip snugly round the lid once and hold it. ✏️ Mark where it meets its own start. Cut it there.
+  - Lay the strip across the widest part of the lid. Hold its start on the edge. Bend the strip over the opposite edge.
+  - Keep folding it into parts of the same length. Note the number of whole parts. Try the other lids too.
+construction:
+  - [
+      "Wrap and mark",
+      "Put the lid on the table. Wrap the strip round its side. Pull it snug so that it touches all the way round, and hold it with a finger. ✏️ Draw a line where the strip reaches its own start. Take the strip off, flatten it and ✂️ cut it at the line. Now it is exactly as long as the rim of the lid.",
+    ]
+  - [
+      "Find the widest place",
+      "Put the start of the strip on the edge of the lid and hold it with a finger. Slowly swing the other end to and fro. Stop when the strip runs across the middle. That is where the lid under the strip is widest.",
+    ]
+  - [
+      "Bend the strip over the edge",
+      "Keep holding the start. With your other hand, bend the strip down over the opposite edge. Take it off and run a finger along the fold. The first part is now as long as the lid is wide.",
+    ]
+  - [
+      "Fold and count",
+      "Fold the rest of the strip back over the first part. Make the next fold where the first part ends. Keep folding back and forth while a whole part still fits. How many whole parts do you have? Do not count the short piece at the end, but leave it on.",
+    ]
+checks:
+  - ["The strip is loose", "Wrap it again and pull it snug. Then draw a new line."]
+  - [
+      "The strip misses the middle",
+      "Hold the start on the edge. Swing the other end until the lid under the strip is widest.",
+    ]
+rows: [Lid, My guess, Whole parts]
 variants: [Small, Medium, Large]
-reason: Every lid is just a bigger or smaller copy of another, so the edge is always about 3.14 times longer than the width. We call that number pi (π).
-help: Supervise cutting at a table indoors. Help divide to two decimal places. Avoid cracked lids.
+reason: Was your guess right? Every strip has three parts and a short piece. A circle twice as wide has a rim twice as long, so the number of parts does not change. The rim is always about 3.14 times longer than the width. That number is pi (π). It works for a bicycle wheel too.
+help: Supervise cutting at a table indoors. Avoid cracked lids.
+easier: Use only the largest lid. A friend holds the start of the strip.
+next: Circles share one number. Find a circle in clay!
 challenges:
-  - Point to the longest trace of a rim.
-  - How much further around is the largest lid than the smallest?
-  - Wrap the same lid loosely. Guess and recalculate the ratio.
+  child: Measure the short pieces on the strips. How many millimetres apart are the small and the large lid?
+  teen: Measure the flat strip and the lid’s width in millimetres and divide them. What will a loose wrap change? Guess and test.
 how: 🛠️ Build a paper tape measure
 why: 💡 Understand pi
 test: 🧪 Test three lids
-improve: 🚀 Improve your measurements
-gap: Sample diameters
+improve: 🚀 Improve measuring
+gap: Sample widths

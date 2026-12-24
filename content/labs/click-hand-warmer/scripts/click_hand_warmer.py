@@ -18,7 +18,7 @@ from studio import box, dimensions, light, material
 
 def _pad(d, top):
     """Lay the pad on the sheet and check that its disc sits inside the film with a margin."""
-    film = material("Clear blue film", (0.25, 0.6, 0.85), (30, 30, 30), 0.002, 0.22)
+    film = material("Clear blue film", (0.06, 0.36, 0.72), (30, 30, 30), 0.002, 0.22)
     steel = material("Steel disc", (0.72, 0.74, 0.76), (40, 40, 40), 0.001, 0.25)
     z = top + d["pad_thick"] / 2
     pad = box("Warmer pad", (d["pad_x"], 0, z), (d["pad_length"], d["pad_width"], d["pad_thick"]), film, d["pad_edge"])
@@ -71,7 +71,7 @@ def _sheet(d, bounds):
 def _tools(d, top, sheet):
     """Add the stopwatch and pencil on the sheet and the ruler beside it."""
     s0, s1, t0, t1 = sheet
-    steel = material("Dark case", (0.22, 0.25, 0.3), (30, 30, 30), 0.001, 0.3)
+    steel = material("Teal case", (0.03, 0.36, 0.33), (30, 30, 30), 0.001, 0.3)
     face = material("Watch face", (0.95, 0.95, 0.92), (30, 30, 30), 0.001, 0.5)
     watch = flat_disc(
         "Stopwatch", (d["stop_x"], d["stop_y"], top + d["stop_depth"] / 2), d["stop_radius"], d["stop_depth"], steel
@@ -89,7 +89,7 @@ def _tools(d, top, sheet):
     (a0, a1), (b0, b1), _ = mesh_bounds(watch)
     if a1 > s1 or a0 < s0 or b1 > t1 or b0 < t0:
         raise ValueError("Keep the stopwatch on the sheet")
-    wood = material("Pencil wood", (0.9, 0.7, 0.2), (20, 20, 20), 0.002, 0.5)
+    wood = material("Yellow lacquer", (0.92, 0.52, 0.04), (20, 20, 20), 0.002, 0.5)
     pen = box(
         "Pencil",
         (4, d["pencil_y"], top + d["pencil_radius"]),
@@ -133,7 +133,7 @@ def _cloth(d):
     if d["ruler_length"] < d["pad_length"]:
         raise ValueError("The ruler must be longer than the pad")
     side = d["cloth"] / d["cloth_fold"]
-    wool = material("Blue wool cloth", (0.18, 0.4, 0.62), (60, 60, 60), 0.02, 0.9)
+    wool = material("Coral wool cloth", (0.8, 0.16, 0.1), (60, 60, 60), 0.02, 0.9)
     x = d["mat_width"] / 2 - side / 2 - 1
     cloth = box("Folded cloth", (x, 0, d["cloth_thick"] / 2), (side, side, d["cloth_thick"]), wool, 0.3)
     (c0, c1), _, _ = mesh_bounds(cloth)
@@ -152,7 +152,7 @@ def assemble() -> None:
     top, sheet = _sheet(d, bounds)
     _tools(d, top, sheet)
     _cloth(d)
-    mat = material("Slate mat", (0.5, 0.64, 0.72), (30, 30, 30), 0.004, 0.8)
+    mat = material("Sand mat", (0.62, 0.42, 0.24), (30, 30, 30), 0.004, 0.8)
     kitchen_table(d["mat_width"], d["mat_depth"], mat)
     light((-25, -45, 55), (0, 0, 1), 17500, 40)
     light((35, -20, 45), (0, 0, 1), 10500, 35)

@@ -1,10 +1,30 @@
-# Centimetres except the marked syringe volumes.
+# Centimetres, except syringe volumes in millilitres. Check the real dispenser tips before fitting a tube.
 bore: 1.5
-swing_arm: [14, 2.5, 0.18]
-hinge_height: 3
-input_lever: 4
-lane_offset: 6
-lane_width: 3
-toy_height: 4.5
-stroke_stop: 1.85
+barrel_wall: 0.1
+tip_od: 0.42
+tube_id: 0.4
+tube_od: 0.6
+tube_length: 28
+tip_insertion: 0.6
+# Distances along one syringe, measured from the end of its tip.
+barrel_base: 0.95
+barrel_zero: 1.25
+barrel_top: 7.55
+shaft_length: 6.6
+pad: [0.92, 0.2]
+# Box width, depth and height. The hinge line meets its right front corner.
+support: [18, 8, 16]
+tray: [32, 19]
+# Length, width and thickness of the barrier, then the part to the left of the hinge.
+barrier: [14, 2.5, 0.3]
+short_arm: 5
+contact: 4
+post: [2.5, 2.5, 3]
+# Left edge of post D, lane edges and centre of A, measured from the hinge.
+far_post: 8
+lane: [4.5, 7.5]
+a_centre: 14
+load_height: [4, 5]
+primed_ml: 7
+start_ml: 6
 trials_ml: [1, 2, 3]

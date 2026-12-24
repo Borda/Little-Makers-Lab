@@ -1,17 +1,17 @@
 # 🍃 Windborne seeds
 
-Which wing carries a paper seed farthest downwind? This one-page comparison takes about 25 minutes for ages 7–12 with an adult. The [paper helicopter](../paper-helicopter/README.md) tests rotation and the [paper windsock](../paper-windsock/README.md) shows wind direction. Here the child measures how far a seed travels away from its starting point.
+Which wing carries a paper seed farthest downwind? This one-page comparison takes about 25 minutes for ages 7–12. The child cuts, waves the fan and lets go alone; an adult helps to find a table without draughts and cuts any thick card. The [paper helicopter](../paper-helicopter/README.md) tests rotation and the [paper windsock](../paper-windsock/README.md) shows wind direction. Here the child measures how far a seed travels away from its starting point.
 
 ## 🧪 Family trial
 
-Use a clear table indoors away from draughts. Provide an 8 × 12 cm rectangle of light paper, a 20 cm square of clean stiff card, a 30 cm ruler and a pencil. The adult can prepare the rectangles in advance. If cutting is needed, use rounded scissors, seated and supervised.
+Use a clear table indoors away from draughts. Provide light paper for an 8 × 12 cm wing and a 4 × 12 cm wing for the older challenge, thin card from a cereal box for a 20 cm square fan and an 8 × 12 cm post, tape, a 30 cm ruler, round-tipped scissors and a pencil. The child cuts sitting down.
 
-1. Draw a seed within the bottom 3 cm of the wing. Set the ruler alongside the flight path, pointing away from the fan. Predict a distance in centimetres before each drop.
-2. Hold the paper by its top edge with the lower edge 12 cm above the table at the ruler's zero. Face its broad side towards the upright card. The adult centres the card at the height of the lower edge. Agree on a signal to release and make one simultaneous stroke from 20 cm to 10 cm away at a consistent pace. Stop if the card touches the paper or a hand.
+1. Draw a seed within the bottom 3 cm of the wing. Stick three 10 cm tape lines 10 cm apart. The first is the start of the fan, the second its stop and the third marks zero of the ruler, which points away from the fan. Fold the post lengthwise and tape it behind the third line. Predict a distance in centimetres before each drop.
+2. Hold the paper by its top edge with the lower edge level with the top of the 12 cm post, above the ruler's zero. The seed faces away from the fan. Hold the card in the other hand above the first line, 2 cm above the table. Practise the wave twice without letting go. Say “now”, wave to the second line at a consistent pace and let go at the same moment. Do not count a flight when the card passes the second line.
 3. Read the ruler level with the first point of contact on the table. Ignore sideways movement and any sliding. If the paper goes past the ruler, mark the spot with a finger and move the ruler end to end to finish measuring.
-4. Fold the top edge back to the bottom and press the crease flat. Repeat the test, then fold and test again. Keep the seed visible and the width, release height, fan and timing the same. If a fold opens or the stroke starts late, reset and repeat that drop. Compare the three distances with the predictions.
+4. Lay the wing seed side down, fold the top edge to the bottom and press the crease flat. Repeat the test, then fold and test again. Keep the seed visible and the width, release height, fan and timing the same. If a fold opens or the stroke starts late, reset and repeat that drop. Compare the three distances with the predictions.
 
-**Estimated cost.** Allow CZK 0–10 for paper. Reuse a cereal box panel and borrow the ruler and pencil at no cost. These are planning estimates. No purchases or price survey were made.
+**Estimated cost.** Allow CZK 0–10 for paper. Reuse a cereal box and borrow the ruler, scissors, tape and pencil at no cost. These are planning estimates. No purchases or price survey were made.
 
 ## 🌱 What the test can show
 
@@ -21,7 +21,7 @@ The same strip keeps the amount of paper constant. Folding reduces the area faci
 
 ## 📐 Geometry
 
-Running `make model windborne-seeds` checked the [Blender model](scripts/windborne_seeds.py) against the [dimensions](dimensions.yaml). The 8 cm wide wing measured 12, 6 and 3 cm long with one, two and four touching layers. Each stack retained 12 cm of paper length. The bottom corner lined up with zero at 12 cm above the table. The 20 cm square fan cleared the table and left gaps of 20 and 10 cm in each trial. The saved scene shows the unfolded wing at the start.
+Running `make model windborne-seeds` checked the [Blender model](scripts/windborne_seeds.py) against the [dimensions](dimensions.yaml). The 8 cm wide wing measured 12, 6 and 3 cm long with one, two and four touching layers. Each stack retained 12 cm of paper length. The bottom corner lined up with zero at 12 cm above the table. The 20 cm square fan cleared the table and left gaps of 20 and 10 cm in each trial. The 12 cm post stands behind the third line and its top matches the release height. The saved scene shows the parts at rest, with the wing leaning on the post and the fan flat on the table.
 
 Only geometry is verified. Airflow, landing distances, print readability and use by children still need physical trials. No flight simulation was run.
 
@@ -33,6 +33,7 @@ Only geometry is verified. Airflow, landing distances, print readability and use
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Floating seeds*. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Windborne seeds* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Windborne seeds* and update the supporting notes.

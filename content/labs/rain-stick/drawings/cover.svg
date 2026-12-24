@@ -1,15 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="191" viewBox="0 0 510 191">
-  <title>Finished rainstick with a marked cap and a schematic view of the spiral inside</title>
-  <rect data-map="hide" x="2" y="2" width="506" height="187" rx="18" fill="#d9e8ee"/>
-  <ellipse cx="259" cy="142" rx="209" ry="28" fill="#b9d1da"/>
-  <path d="M66 79q-18 25 3 57l363 5q26 0 26-31t-25-31z" fill="#ba824c" stroke="#67472f" stroke-width="4"/>
-  <path d="M83 88h348" stroke="#e5b981" stroke-width="10" stroke-linecap="round"/>
-  <path d="M94 134l333 4q16 0 22-12l-353-5z" fill="#8f6039"/>
-  <path d="M71 80h28v57H70q-9-5-13-24 0-22 14-33zm344 0h19q23 3 23 30t-23 31h-19z" fill="#4295a5" stroke="#236278" stroke-width="3"/>
-  <path d="M434 87q13 6 13 22t-13 25M83 87l1 44" fill="none" stroke="#8bd0d4" stroke-width="3"/>
-  <ellipse cx="69" cy="108" rx="17" ry="28" fill="#d8e6e9" stroke="#426e78" stroke-width="3"/>
-  <path d="M59 109l9-3 10 3" fill="none" stroke="#274655" stroke-width="4" stroke-linecap="round"/>
-  <path d="M110 101h298v27H110z" fill="#f2d6ac" stroke="#926542" stroke-width="2" stroke-dasharray="6 4"/>
-  <path d="M111 115q15-24 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 28 0" fill="none" stroke="#5d7783" stroke-width="6" stroke-linecap="round"/>
-  <path d="M120 124l5-3m13 5 5-3m10-1 5-1m15 4 5-1m16 0 4-2" stroke="#fff9dc" stroke-width="4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 156" stroke-linecap="round" stroke-linejoin="round">
+  <title>A closed rainstick lies on a table</title>
+  <rect data-map="hide" x="0" y="0" width="480" height="156" rx="14" fill="#DDE9EF"/>
+  <ellipse data-map="hide" cx="246" cy="119" rx="186" ry="13" fill="#B9CDD5"/>
+  <g transform="translate(75 89)">
+    <path d="M0 -29A8.7 29 0 0 1 0 29L330 29A8.7 29 0 0 0 330 -29Z" fill="#E9BE85"/>
+    <path d="M7.8 13.1A8.7 29 0 0 1 0 29L330 29A8.7 29 0 0 0 337.8 13.1Z" fill="#D3A066"/>
+    <path d="M0 -29A8.7 29 0 0 1 0 29L330 29A8.7 29 0 0 0 330 -29Z" fill="none" stroke="#8F4A26" stroke-width="2.6"/>
+    <path d="M0 -29.4A8.8 29.4 0 0 1 0 29.4L29 29.4A8.8 29.4 0 0 0 29 -29.4Z" fill="#D2E6F3"/>
+    <path d="M7.9 13.2A8.8 29.4 0 0 1 0 29.4L29 29.4A8.8 29.4 0 0 0 36.9 13.2Z" fill="#A9C4D6"/>
+    <path d="M0 -29.4A8.8 29.4 0 0 1 0 29.4L29 29.4A8.8 29.4 0 0 0 29 -29.4Z" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M10.6 -29.9A9 29.9 0 0 1 10.6 29.9L35.6 29.9A9 29.9 0 0 0 35.6 -29.9Z" fill="#FFDA38"/>
+    <path d="M18.6 13.5A9 29.9 0 0 1 10.6 29.9L35.6 29.9A9 29.9 0 0 0 43.7 13.5Z" fill="#E5A82B"/>
+    <path d="M10.6 -29.9A9 29.9 0 0 1 10.6 29.9L35.6 29.9A9 29.9 0 0 0 35.6 -29.9Z" fill="none" stroke="#8A5A12" stroke-width="2.6"/>
+    <path d="M301 -29.4A8.8 29.4 0 0 1 301 29.4L330 29.4A8.8 29.4 0 0 0 330 -29.4Z" fill="#D2E6F3"/>
+    <path d="M308.8 13.2A8.8 29.4 0 0 1 301 29.4L330 29.4A8.8 29.4 0 0 0 337.9 13.2Z" fill="#A9C4D6"/>
+    <path d="M301 -29.4A8.8 29.4 0 0 1 301 29.4L330 29.4A8.8 29.4 0 0 0 330 -29.4Z" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M294.4 -29.9A9 29.9 0 0 1 294.4 29.9L319.4 29.9A9 29.9 0 0 0 319.4 -29.9Z" fill="#FFDA38"/>
+    <path d="M302.4 13.5A9 29.9 0 0 1 294.4 29.9L319.4 29.9A9 29.9 0 0 0 327.5 13.5Z" fill="#E5A82B"/>
+    <path d="M294.4 -29.9A9 29.9 0 0 1 294.4 29.9L319.4 29.9A9 29.9 0 0 0 319.4 -29.9Z" fill="none" stroke="#8A5A12" stroke-width="2.6"/>
+    <ellipse cx="73.8" cy="-3.5" rx="9.9" ry="11.9" fill="#0B5A55"/>
+    <ellipse cx="0" cy="0" rx="8.7" ry="29.4" fill="#E3EFF6" stroke="#4A6273" stroke-width="2.6"/>
+    <path d="M-3.5 -14.5L0.9 -1.5L-2.6 14.5M0.9 -1.5L4.8 5.8" fill="none" stroke="#A9C4D6" stroke-width="1.56"/>
+  </g>
+  <g data-role="dimension">
+    <path d="M75 36H405M75 28V44M405 28V44" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="240" y="30" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">25 cm</text>
+  </g>
 </svg>

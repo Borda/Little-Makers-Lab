@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" stroke-linecap="round" stroke-linejoin="round">
+  <title>The box has the letter of the die with the lower number</title>
+  <rect x="0" y="0" width="200" height="120" rx="10" fill="#EFF6F9"/>
+  <rect x="100" y="10" width="46" height="46" rx="0" fill="#FFD978" stroke="#8A5A12" stroke-width="1.6"/>
+  <text data-role="part" x="123" y="43" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">6</text>
+  <rect x="54" y="56" width="46" height="46" rx="0" fill="#BFE0F7" stroke="#1F4E86" stroke-width="1.6"/>
+  <text data-role="part" x="77" y="89" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">4</text>
+  <rect x="100" y="56" width="46" height="46" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
+  <text data-role="part" x="123" y="89" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">A</text>
+</svg>

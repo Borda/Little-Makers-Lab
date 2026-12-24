@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 136" stroke-linecap="round" stroke-linejoin="round">
+  <title>Five lines in one box of the table</title>
+  <rect x="0" y="0" width="400" height="136" rx="10" fill="#EFF6F9"/>
+  <rect x="70" y="8" width="260" height="120" rx="6" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <path d="M200 8V128M70 58H330" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g transform="translate(125 32)">
+    <g data-role="person">
+      <path d="M0 -15A15 15 0 0 1 14.25 -4.5Q19.8 1.8 14.55 3.6A15 15 0 0 1 0 15A15 15 0 0 1 0 -15Z" fill="#F2C09A" stroke="#8F4A26" stroke-width="2"/>
+      <path d="M12.3 -9Q7.5 -18.75 -3 -16.8Q-17.25 -15 -16.8 0.75Q-16.5 7.5 -11.25 10.8Q-9 3 -4.5 -3Q1.5 -8.25 12.3 -9Z" fill="#5A3A22" stroke="#3A2A20" stroke-width="1.6"/>
+      <path d="M-4.2 0Q-8.25 3 -3.75 6.3" fill="#F2C09A" stroke="#8F4A26" stroke-width="2"/>
+      <circle cx="7.8" cy="-0.9" r="1.5" fill="#153449"/>
+      <ellipse cx="9.9" cy="7.5" rx="3" ry="3.6" fill="#7A1F1A" stroke="#8F4A26" stroke-width="1.6"/>
+    </g>
+  </g>
+  <path d="M148.9 29.4A17.25 17.25 0 0 1 148.9 46.6" fill="none" stroke="#1C62A4" stroke-width="2.4"/>
+  <path d="M154.8 26.0A24.0 24.0 0 0 1 154.8 50.0" fill="none" stroke="#1C62A4" stroke-width="2.4"/>
+  <g data-symbol="supplies/whistle" transform="translate(262 32) scale(0.8 0.8)">
+<g transform="translate(-32 -32)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 22H40C52 22 56 30 56 36C56 46 48 52 40 52C31 52 25 46 25 36L8 33Z" fill="#4FA8E0" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M56 36C56 46 48 52 40 52C34 52 30 50 27.500 46C44 48 52 40 52 27C55 30 56 33 56 36Z" fill="#2F7FBC"/>
+<path d="M27 22H35L32 30H25Z" fill="#153449"/>
+<circle cx="41" cy="37" r="5" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.2"/>
+<circle cx="52" cy="19" r="4" fill="none" stroke="#4A6273" stroke-width="2"/>
+</g>
+<!-- end supplies/whistle -->
+  </g>
+  <path d="M96 74V112M114 74V112M132 74V112M150 74V112M168 74V112" fill="none" stroke="#153449" stroke-width="5"/>
+  <circle cx="132" cy="93" r="0.1" fill="none"/>
+</svg>

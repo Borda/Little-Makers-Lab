@@ -1,27 +1,30 @@
 title: How pebbles round
-question: 🔮 Predict – What do repeated knocks do to chalk corners?
+question: 🔮 Predict – How many sharp corners will chalk have after 100 moves in a tub?
 materials:
-  - item: 🖍️ 3 angular chalk pieces
-    detail: 3 cm
-  - item: 📄 Dark paper
+  - item: 🤍 3 square chalk sticks
+    detail: each at least 6 cm
+  - item: 📄 1 sheet of dark paper
+    detail: at least 20 × 13 cm
 tools:
-  - item: 🗃️ Clear plastic tub
-    detail: about 15 cm long, with a secure lid
+  - item: 🗃️ 1 clear tub
+    detail: about 15 cm, secure clear lid
+  - item: 📏 1 ruler
 steps:
-  - 🧑 Put chalk in the tub. An adult snaps on the lid. Set it on dark paper.
-  - Guess the result. Note pieces with a rounded corner seen through the side. Choose a corner to track.
-  - Gently move the tub back and forth 30× over the table. Let dust settle.
-  - ✅ After 30 moves, record the count and new chips. Do 30 more and record again.
-rows: [Movements, Rounded corner, Chips]
-variants: [0×, 30×, 60×]
-reason: When chalk hits the wall and other pieces, each hit lands on a tiny spot of a sharp corner. Soft chalk breaks off there, so corners round and dust collects. A river's current rolls pebbles the same way.
-help: Use pieces from one stick; check the lid. Loosens? Stop. After dust settles, wipe damp, children away.
+  - Measure and break four 3 cm pieces off two sticks. Leave one on the table as a sample. Put 3 in the tub.
+  - 🧑 An adult snaps on the lid. Set the tub on the paper. From above, count sharp corners, 4 per piece. Note the count and a guess for 50×.
+  - Use both hands to move the tub back and forth 50× over the table. Chalk must tap the ends. Loose lid? Stop.
+  - ✅ Set the closed tub on the paper. Tap the lid, ⏳ wait 1 min. How many corners match the sharp sample? Note it. Guess, add 50 moves.
+rows: [Moves, My guess, Sharp corners]
+variants: [0×, 50×, 100×]
+reason: A corner sticks out, so it often hits the wall and the other pieces first. The knock lands on a small spot, so the soft chalk crumbles there. Did your guess match? Knocks round stones in a stream too.
+help: Check the lid. Keep chalk out of mouths. Wipe settled dust damp, children away.
 challenges:
-  - Find your corner through the tub.
-  - After which round did more change?
-  - Guess which 30 moves round more pieces. Compare the gains.
+  child: How many sharp corners went in the first fifty moves and how many in the second?
+  teen: Put 1 piece of the third stick in the wiped tub. Guess how many of its 4 corners stay sharp after 100 moves. Compare that with a third of the result for three pieces.
+easier: Put one piece of chalk in the tub and watch a single corner.
+next: Now watch a river move sand.
 how: 🛠️ Set up the tub
 why: 💡 Understand abrasion
-test: 🧪 Compare corners
+test: 🧪 Count sharp corners
 improve: 🚀 Improve the trial
-gap: Gentle tub moves
+gap: Tub moves

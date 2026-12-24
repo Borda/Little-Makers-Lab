@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: volcanic-ash
 views:
   preview: { position: [1, -26, 55], target: [1, 0.5, 0], scale: 36, size: [1440, 880] }
-  lab: { position: [1, -28, 54], target: [1, 1, 0], scale: 34, size: [1440, 760] }
+  lab: { position: [1, -28, 54], target: [1, 1, 0], scale: 30, size: [1440, 760] }
 minutes: 20
 age: 7–12
+next: seafloor-spreading
 difficulty: medium
 verification: geometry
 layout: card

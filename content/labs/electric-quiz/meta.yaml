@@ -1,14 +1,18 @@
-version: v3.0
+version: v4.0
 model: electric-quiz
 views:
-  preview: { position: [-8, -51, 79], target: [0, 0, 1], scale: 30, size: [1440, 900] }
-  lab: { position: [1, -42, 75], target: [0, -1.02, 0.9], scale: 36.5, size: [1440, 700] }
-minutes: 30
-age: 8–12
+  preview: { position: [-8, -51, 79], target: [0, -0.8, 1], scale: 44, size: [1440, 900] }
+  lab: { position: [1, -42, 75], target: [0, -0.8, 1], scale: 43, size: [1440, 700] }
+minutes: 40
+age: 7–12
+next: bulb-circuit
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: A · B · C
 comparison: drawings/board.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }
 craft: drawings/craft.svg

@@ -1,38 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="316" viewBox="0 0 600 316">
-  <rect data-map="hide" x="1" y="1" width="598" height="314" rx="18" fill="#E8F4F7"/>
-  <!-- Concrete paving is the non-flammable test site. -->
-  <path data-map="hide" d="M1 118H599V297Q599 315 581 315H19Q1 315 1 297Z" fill="#C9CED1"/>
-  <path d="M1 176H599M1 250H599M150 118L120 315M420 118L450 315" fill="none" stroke="#AEB5BA" stroke-width="3"/>
-  <!-- The steel lid for putting the tealight out waits beside the site. -->
-  <ellipse cx="62" cy="140" rx="44" ry="17" fill="#B9C0C6" stroke="#153449" stroke-width="3"/>
-  <path d="M54 130H70V138H54Z" fill="#2B2F33" stroke="#153449" stroke-width="2"/>
-  <!-- Back stones of the ring. -->
-  <path d="M80 188C80 152 92 137 108 137C124 137 136 152 136 188Z" fill="#8C7B6B" stroke="#153449" stroke-width="3"/>
-  <path d="M129 156C129 120 145 106 162 106C179 106 195 120 195 156Z" fill="#9A8877" stroke="#153449" stroke-width="3"/>
-  <path d="M205 156C205 121 221 107 238 107C255 107 271 121 271 156Z" fill="#8C7B6B" stroke="#153449" stroke-width="3"/>
-  <path d="M263 188C263 151 276 137 291 137C307 137 319 151 319 188Z" fill="#9A8877" stroke="#153449" stroke-width="3"/>
-  <!-- The tin dish holds the tealight. -->
-  <path d="M155 195V210A45 27 0 0 0 245 210V195Z" fill="#AEB7BF" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="200" cy="195" rx="45" ry="27" fill="#D5DBE0" stroke="#153449" stroke-width="3"/>
-  <path d="M183 198V208A17 10 0 0 0 217 208V198Z" fill="#E4E8EC" stroke="#153449" stroke-width="2.5"/>
-  <ellipse cx="200" cy="198" rx="17" ry="10" fill="#FFF8E8" stroke="#153449" stroke-width="2.5"/>
-  <path d="M200 198V192" fill="none" stroke="#153449" stroke-width="2.5"/>
-  <path d="M200 168C206 179 208 188 200 194C192 188 194 179 200 168Z" fill="#FF9F1C" stroke="#C2410C" stroke-width="2"/>
-  <path d="M200 180C203 185 203 189 200 192C197 189 197 185 200 180Z" fill="#FFD23F"/>
-  <!-- Front stones of the ring. -->
-  <path d="M80 232C80 194 92 181 108 181C124 181 136 194 136 232Z" fill="#9A8877" stroke="#153449" stroke-width="3"/>
-  <path d="M129 264C129 226 145 213 162 213C179 213 195 226 195 264Z" fill="#8C7B6B" stroke="#153449" stroke-width="3"/>
-  <path d="M205 264C205 227 221 214 238 214C255 214 271 227 271 264Z" fill="#9A8877" stroke="#153449" stroke-width="3"/>
-  <path d="M263 232C263 195 276 181 291 181C307 181 319 195 319 232Z" fill="#8C7B6B" stroke="#153449" stroke-width="3"/>
-  <!-- Chalk lines mark where the dryer nozzle may stand. -->
-  <path d="M380 196V226M560 196V226" fill="none" stroke="#FFFFFF" stroke-width="5"/>
-  <!-- The hair dryer lies on its side with the nozzle on the nearest line. -->
-  <path d="M380 172H416V196H380Z" fill="#1E8584" stroke="#153449" stroke-width="3"/>
-  <path d="M416 160H566Q580 160 580 184Q580 208 566 208H416Z" fill="#249492" stroke="#153449" stroke-width="3"/>
-  <path d="M488 206L472 268H508L524 206Z" fill="#249492" stroke="#153449" stroke-width="3"/>
-  <path d="M490 268C500 292 560 292 598 300" fill="none" stroke="#2B2F33" stroke-width="4"/>
-  <path d="M372 150H336" fill="none" stroke="#1C62A4" stroke-width="5" stroke-linecap="round"/>
-  <path d="M322 150L340 141V159Z" fill="#1C62A4"/>
-  <text x="380" y="250" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">20</text>
-  <text x="560" y="250" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">40</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 316" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lit tealight, hair dryer and a ring of stones on paving</title>
+  <rect data-map="hide" x="0" y="0" width="600" height="316" rx="18" fill="#D3D8DB"/>
+  <path d="M0 164H600M262 0V316M536 0V316" fill="none" stroke="#AEB7BC" stroke-width="3"/>
+  <path d="M250 50.8V101.2" fill="none" stroke="#FFFFFF" stroke-width="5.6"/>
+  <path d="M390 50.8V101.2" fill="none" stroke="#FFFFFF" stroke-width="5.6"/>
+  <path d="M530 50.8V101.2" fill="none" stroke="#FFFFFF" stroke-width="5.6"/>
+  <path d="M250 218.8V269.2" fill="none" stroke="#FFFFFF" stroke-width="5.6"/>
+  <path d="M390 218.8V269.2" fill="none" stroke="#FFFFFF" stroke-width="5.6"/>
+  <path d="M530 218.8V269.2" fill="none" stroke="#FFFFFF" stroke-width="5.6"/>
+  <path d="M75 64.8V76A35 21 0 0 0 145 76V64.8Z" fill="#B4C0C8" stroke="#4A6273" stroke-width="2"/>
+  <ellipse cx="110" cy="64.8" rx="35" ry="21" fill="#E6ECF0" stroke="#4A6273" stroke-width="2"/>
+  <ellipse cx="110" cy="73.2" rx="30.1" ry="18.06" fill="#CBD5DC" stroke="#4A6273" stroke-width="1"/>
+  <path d="M96.7 67.04V76A13.3 7.98 0 0 0 123.3 76V67.04Z" fill="#DCE4EA" stroke="#4A6273" stroke-width="1.8"/>
+  <ellipse cx="110" cy="67.04" rx="13.3" ry="7.98" fill="#FFF8E8" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M110 67.04V61.44" fill="none" stroke="#153449" stroke-width="1.8"/>
+  <g transform="translate(110 64.24)">
+    <path d="M0 -22.4C3.36 -14.56 5.6 -8.96 5.6 -4.48C5.6 1.344 -5.6 1.344 -5.6 -4.48C-5.6 -8.96 -3.36 -14.56 0 -22.4Z" fill="#FF9F1C" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M0 -11.2C2.8 -5.6 2.24 -1.12 0 -1.12C-2.24 -1.12 -2.8 -5.6 0 -11.2Z" fill="#FFD23F" stroke="#FFD23F" stroke-width="0.5"/>
+  </g>
+  <path d="M481.4 176C486 226 540 200 600 214" fill="none" stroke="#153449" stroke-width="3"/>
+  <g transform="translate(390 76)">
+    <g data-symbol="supplies/hair-dryer" transform="translate(77.1429 22.8571) scale(2.85714 2.85714)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 34L31.5 57Q31.2 60 34.2 60H41Q44 60 44.4 57L48 34Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M43 36H46.8L43.4 57Q43 59.1 41 59.1H39.5Z" fill="#3F8FD0"/>
+<path d="M4 13H14V34H4Z" fill="#4A6273" stroke="#153449" stroke-width="1.7"/>
+<path d="M14 14L38 7Q58 7 58 23.5T38 40L14 33Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M55 15Q57.1 19 57.1 23.5Q57.1 39.1 38 39.1L16 32.8Q47 36 55 15Z" fill="#D95B46"/>
+<circle cx="42" cy="23" r="7" fill="#FFE27A" stroke="#8A5A12" stroke-width="1.7"/>
+<path d="M39 20.5H45M38.5 23.5H45.5" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+<path d="M19 17.5L31 14" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="36.5" y="44" width="4.5" height="7" rx="1.5" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.2"/>
+</g>
+</g>
+<!-- end supplies/hair-dryer -->
+    </g>
+  </g>
+  <g data-symbol="supplies/pan-lid" transform="translate(312 168) scale(1.45 1.45)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 41V44C3 51.5 16 57.5 32 57.5C48 57.5 61 51.5 61 44V41Z" fill="#9FB3BF" stroke="#4A6273" stroke-width="1.7"/>
+<ellipse cx="32" cy="41" rx="29" ry="13" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M7 40.5C8 29.5 19 21.5 32 21.5C45 21.5 56 29.5 57 40.5C57 46.5 46 50.5 32 50.5C18 50.5 7 46.5 7 40.5Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M56 40.5C56 45.8 45 49.6 32 49.6C29 49.6 26 49.4 23 48.9C38 47.5 48.5 41.5 50.5 30.5C54 33.7 55.8 37 56 40.5Z" fill="#A9C4D6"/>
+<path d="M12.8 38C13.8 33 17 29.8 21.5 27.8" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<ellipse cx="43" cy="32.5" rx="2.2" ry="1.5" fill="#4A6273"/>
+<path d="M28 16L27 24.5Q32 27 37 24.5L36 16Z" fill="#C5362C" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M22 12.5C22 8.5 26.5 6.5 32 6.5C37.5 6.5 42 8.5 42 12.5C42 15.8 37.5 17.5 32 17.5C26.5 17.5 22 15.8 22 12.5Z" fill="#E84A3F" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M41.1 12.5C41.1 15.2 37 16.6 32 16.6C30.5 16.6 29.5 16.5 28.5 16.3C34.5 15.7 38.5 13.5 39.2 9.5C40.4 10.3 41.1 11.3 41.1 12.5Z" fill="#C5362C"/>
+<path d="M26 11.3Q27.3 9.8 30 9.4" fill="none" stroke="#FF9C8C" stroke-width="1.9"/>
+</g>
+</g>
+<!-- end supplies/pan-lid -->
+  </g>
+  <path d="M53.45 194.4C53.45 176.1 65.63 168.9 80.53 168.9C96.79 168.9 107.6 178 107.6 194.4C107.6 208.5 53.45 208.5 53.45 194.4Z" fill="#B09C88" stroke="#5E4B3A" stroke-width="2.2"/>
+  <path d="M97.33 180.5Q100 196.2 88.66 203.1" fill="none" stroke="#7F6C5A" stroke-width="2.8"/>
+  <path d="M112.4 193.9C112.4 174.9 124.6 167.3 139.5 167.3C155.7 167.3 166.6 176.8 166.6 193.9C166.6 208.5 112.4 208.5 112.4 193.9Z" fill="#A08D7A" stroke="#5E4B3A" stroke-width="2.2"/>
+  <path d="M156.3 179.4Q159 195.8 147.6 203" fill="none" stroke="#7F6C5A" stroke-width="2.8"/>
+  <path d="M159 220C159 201.4 168.9 194 181.1 194C194.4 194 203.3 203.3 203.3 220C203.3 235.1 159 235.1 159 220Z" fill="#B09C88" stroke="#5E4B3A" stroke-width="2.2"/>
+  <path d="M194.9 205.9Q197.1 221.9 187.8 229" fill="none" stroke="#7F6C5A" stroke-width="2.8"/>
+  <path d="M16.7 219.4C16.7 199.8 26.67 192 38.86 192C52.16 192 61.03 201.8 61.03 219.4C61.03 235.1 16.7 235.1 16.7 219.4Z" fill="#A08D7A" stroke="#5E4B3A" stroke-width="2.2"/>
+  <path d="M52.6 204.5Q54.82 221.4 45.51 228.8" fill="none" stroke="#7F6C5A" stroke-width="2.8"/>
+  <path d="M75 232.8V244A35 21 0 0 0 145 244V232.8Z" fill="#B4C0C8" stroke="#4A6273" stroke-width="2"/>
+  <ellipse cx="110" cy="232.8" rx="35" ry="21" fill="#E6ECF0" stroke="#4A6273" stroke-width="2"/>
+  <ellipse cx="110" cy="241.2" rx="30.1" ry="18.06" fill="#CBD5DC" stroke="#4A6273" stroke-width="1"/>
+  <path d="M96.7 235V244A13.3 7.98 0 0 0 123.3 244V235Z" fill="#DCE4EA" stroke="#4A6273" stroke-width="1.8"/>
+  <ellipse cx="110" cy="235" rx="13.3" ry="7.98" fill="#FFF8E8" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M110 235V229.4" fill="none" stroke="#153449" stroke-width="1.8"/>
+  <path d="M16.7 255.4C16.7 236.8 26.67 229.3 38.86 229.3C52.16 229.3 61.03 238.6 61.03 255.4C61.03 270.5 16.7 270.5 16.7 255.4Z" fill="#B09C88" stroke="#5E4B3A" stroke-width="2.2"/>
+  <path d="M52.6 241.2Q54.82 257.2 45.51 264.3" fill="none" stroke="#7F6C5A" stroke-width="2.8"/>
+  <path d="M159 254.8C159 235.2 168.9 227.4 181.1 227.4C194.4 227.4 203.3 237.2 203.3 254.8C203.3 270.5 159 270.5 159 254.8Z" fill="#A08D7A" stroke="#5E4B3A" stroke-width="2.2"/>
+  <path d="M194.9 239.9Q197.1 256.8 187.8 264.2" fill="none" stroke="#7F6C5A" stroke-width="2.8"/>
+  <path d="M53.45 279.3C53.45 260.3 65.63 252.6 80.53 252.6C96.79 252.6 107.6 262.2 107.6 279.3C107.6 293.9 53.45 293.9 53.45 279.3Z" fill="#A08D7A" stroke="#5E4B3A" stroke-width="2.2"/>
+  <path d="M97.33 264.8Q100 281.2 88.66 288.4" fill="none" stroke="#7F6C5A" stroke-width="2.8"/>
+  <path d="M112.4 279.7C112.4 261.5 124.6 254.2 139.5 254.2C155.7 254.2 166.6 263.3 166.6 279.7C166.6 293.9 112.4 293.9 112.4 279.7Z" fill="#B09C88" stroke="#5E4B3A" stroke-width="2.2"/>
+  <path d="M156.3 265.9Q159 281.6 147.6 288.5" fill="none" stroke="#7F6C5A" stroke-width="2.8"/>
 </svg>

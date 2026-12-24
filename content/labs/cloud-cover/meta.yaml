@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: cloud-cover
 views:
-  preview: { position: [-3, -23, 55], target: [0, 0, 0], scale: 24, size: [1440, 880] }
-  lab: { position: [0, -14, 58], target: [0, 0, 0], scale: 24, size: [1440, 760] }
+  preview: { position: [-1.5, -9, 22], target: [0, -0.37, 0], scale: 9.8, size: [1440, 880] }
+  lab: { position: [0, -4, 24], target: [0, -0.37, 0], scale: 9.4, size: [1440, 747] }
 minutes: 15
-age: 6–12
+age: 7–12
+next: cloud-tracing
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: A · B · C
-comparison: drawings/sample-skies.svg
+comparison: drawings/dot-tiles.svg

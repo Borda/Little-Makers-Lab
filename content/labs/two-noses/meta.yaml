@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: two-noses
 views:
   preview: { position: [12, -65, 24], target: [0, -2, 13], scale: 37, size: [1440, 880] }
-  lab: { position: [9, -64, 21], target: [0, -2, 12.5], scale: 42, size: [1440, 760] }
+  lab: { position: [9, -64, 21], target: [0, -2, 12.5], scale: 47, size: [1440, 620] }
 minutes: 15
-age: 6–12
+age: 7–12
+next: mirrored-hands
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A–B–C
+caption: B
 comparison: drawings/positions.svg

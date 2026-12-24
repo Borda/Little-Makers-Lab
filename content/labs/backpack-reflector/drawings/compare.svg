@@ -1,15 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 174">
-  <path d="M179 19H558" stroke="#627d8b" stroke-width="4" stroke-dasharray="6 9"/>
-  <path d="M162 19q17-21 34 0-17 21-34 0Z" fill="#f2f7fa" stroke="#315372" stroke-width="4"/>
-  <circle cx="180" cy="19" r="5" fill="#315372"/>
-  <path d="M223 47 548 24m-314 70 314-66m-291 115 291-111" stroke="#b17d17" stroke-width="4" fill="none"/>
-  <path d="m530 20 18 4-17 7m-2-6 19 3-16 9m-3-8 19 3-15 13" stroke="#b17d17" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M534 32 228 54m302-20-287 67M529 38 263 151" stroke="#2d6d86" stroke-width="4" stroke-dasharray="8 7" fill="none"/>
-  <path d="m244 46-16 8 17 4m13 34-15 9 17 1m16 39-13 10 20-2" stroke="#2d6d86" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M179 41h31l13-6v26l-13-6h-31zm11 45 30-7 12-8 5 25-15-2-30 7zm22 49 28-11 11-11 9 25h-15l-28 11z" fill="#466783" stroke="#253d51" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M548 13h34v44h-34z" fill="#dce7ee" stroke="#243e57" stroke-width="4"/>
-  <path d="m553 45 22-24m-21 33 22-24m-10 23 10-11" stroke="#91a8ba" stroke-width="3"/>
-  <text x="88" y="64" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="40" font-weight="bold" fill="#273b51">5 cm</text>
-  <text x="88" y="111" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="40" font-weight="bold" fill="#273b51">40 cm</text>
-  <text x="88" y="160" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="40" font-weight="bold" fill="#273b51">80 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Light returns to the torch. Beside the torch the eye receives some of it, far away it receives little</title>
+  <path d="M200 6V114" fill="none" stroke="#C1D5DD" stroke-width="3"/>
+  <rect x="166" y="8" width="22" height="84" rx="4" fill="#4C88C4" stroke="#1F4E86" stroke-width="1.7"/>
+  <rect x="160" y="22" width="8" height="32" rx="1" fill="#C6D3DC" stroke="#4A6273" stroke-width="1.7"/>
+  <g data-symbol="sections/observe" transform="translate(30 26) scale(0.62 0.62)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
+  <g data-symbol="supplies/torch" transform="translate(34 58) rotate(36.2538) scale(0.55 0.55)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-45 32 32)">
+<path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M3.2 36H31.1V40.1H7Q3.5 40.1 3.2 36Z" fill="#DE9F2F"/>
+<path d="M30 23Q38 21 42 13H51V51H42Q38 43 30 41Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M30.9 37Q40 38.5 44.5 45.5H51V50.1H42.5Q38.5 42.3 30.9 40.2Z" fill="#2E968B"/>
+<ellipse cx="51" cy="32" rx="7.5" ry="19" fill="#B5EBE3" stroke="#0B5A55"/>
+<ellipse cx="51.5" cy="32" rx="5" ry="15" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.2"/>
+<rect x="13" y="27" width="11" height="5.5" rx="2.7" fill="#E84A3F" stroke="#9C2F22"/>
+<path d="M38 23Q41.5 21 43.5 17.5" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/torch -->
+  </g>
+  <path d="M59.7 57.05L155 41M145.9 36.8L155 41L147.8 47.94" fill="none" stroke="#C98512" stroke-width="4"/>
+  <path d="M155 31L58 28M66.07 33.9L58 28L66.42 22.61" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M155 35L62.7 48.05M71.66 52.48L62.7 48.05L70.08 41.3" fill="none" stroke="#066E69" stroke-width="4"/>
+  <rect x="366" y="8" width="22" height="84" rx="4" fill="#4C88C4" stroke="#1F4E86" stroke-width="1.7"/>
+  <rect x="360" y="22" width="8" height="32" rx="1" fill="#C6D3DC" stroke="#4A6273" stroke-width="1.7"/>
+  <g data-symbol="sections/observe" transform="translate(230 26) scale(0.62 0.62)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
+  <g data-symbol="supplies/torch" transform="translate(234 94) rotate(21.6951) scale(0.55 0.55)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-45 32 32)">
+<path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M3.2 36H31.1V40.1H7Q3.5 40.1 3.2 36Z" fill="#DE9F2F"/>
+<path d="M30 23Q38 21 42 13H51V51H42Q38 43 30 41Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M30.9 37Q40 38.5 44.5 45.5H51V50.1H42.5Q38.5 42.3 30.9 40.2Z" fill="#2E968B"/>
+<ellipse cx="51" cy="32" rx="7.5" ry="19" fill="#B5EBE3" stroke="#0B5A55"/>
+<ellipse cx="51.5" cy="32" rx="5" ry="15" fill="#FFF4C9" stroke="#8A5A12" stroke-width="1.2"/>
+<rect x="13" y="27" width="11" height="5.5" rx="2.7" fill="#E84A3F" stroke="#9C2F22"/>
+<path d="M38 23Q41.5 21 43.5 17.5" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/torch -->
+  </g>
+  <path d="M257.9 86.71L355 41M345.1 39.41L355 41L349.9 49.62" fill="none" stroke="#C98512" stroke-width="4"/>
+  <path d="M353 32L258.9 74.71M268.7 76.44L258.9 74.71L264.1 66.16" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

@@ -1,51 +1,68 @@
 title: Ptačí hnízdo
-question: 🔮 Odhadni – Jak vysoký okraj udrží vajíčko při naklonění?
+question: 🔮 Odhadni – Jak vysoký okraj udrží vajíčko, když vítr nakloní hnízdo?
 materials:
-  - item: 📄 6 pruhů 2 × 12 cm
-    detail: a 3 pruhy 1 × 26 cm
-  - item: 🟤 Vajíčko z plastelíny
-    detail: vyválej na 4,5 cm
-  - item: 📦 Karton 9 × 9 cm a páska
+  - item: 📄 Pevnější papír A4
+    detail: na 9 pruhů
+  - item: 🟤 Plastelína
+    detail: na vajíčko 45 × 35 mm
+  - item: 📦 Tenký karton 9 × 9 cm a páska
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko a ✏️ tužka
   - item: 🍽️ Tác
     alternative: víko krabice
 steps:
-  - Upleť 3 a 3 široké pruhy střídavě přes a pod. Konce zvedni.
-  - Propleť 3 úzké řady kolem dokola a slep jejich konce. Dno přilep ke kartonu.
-  - 🧑 Dej vajíčko napříč doprostřed. Tipni cílový okraj. Nad tácem zvedej stejný kraj kartonu do svisla.
-  - ✅ Zapiš, jestli drží. 🧑 Sundej horní řadu a zkrať konce. Opakuj pro 2 a 1 cm.
+  - Upleť dno ze 3 a 3 širokých pruhů. Ohni 12 konců vzhůru.
+  - Opleť konce 3 úzkými řadami. Přilep dno na karton. U jednoho kraje udělej tečku.
+  - Postav hnízdo na tác. Vajíčko polož doprostřed hnízda, delší stranou podél kraje s tečkou. Zapiš tip.
+  - Kraj s tečkou nech na tácu. Protější zvedej do svisla a ⏳ počítej do 5. ✅ Zapiš, jestli drží. Odstřihni horní řadu a zkus 2 cm, pak 1 cm.
 rows: [Okraj, Můj tip, "Udržel?"]
 variants: [3 cm, 2 cm, 1 cm]
-reason: Tíha táhne nakloněné vajíčko k nižšímu okraji. Vyšší okraj ho zadrží, proto vejce nevypadnou, když vítr kývá větví.
-help: Pomozte s pletením, stříháním a nakláněním nad tácem. Skutečná hnízda nechte být. Vatu držte z dosahu batolat.
+reason: Svislé hnízdo má z okraje poličku. Když sahá až pod střed vajíčka, podepře jeho tíhu a udrží ho. Z kratší se vajíčko převalí ven. Vyšel ti tip? Stejně padá kniha z kraje stolu.
+help: Při pletení přidržte rohy. Důlky z plata stříhejte vy. Vatu držte z dosahu batolat. Skutečná hnízda nechte být.
+easier: Mladší kamarád uválí vajíčko a ukáže, kam se v hnízdě dokutálelo.
+next: Ptáci hnízda schovávají. Která barva schová housenku?
 challenges:
-  - Ukaž, kde vajíčko zastavilo.
-  - Jaký nejnižší okraj vajíčko udržel?
-  - Při 3 cm tipni a zkus vejce podélně.
+  child: Válej menší a menší vajíčka. Kolik mm je široké to, které okraj 1 cm udrží?
+  teen: Udrž velké vajíčko i za okrajem 1 cm. Změň jen jednu věc a tipni si.
 how: 🛠️ Upleť hnízdo
 why: 💡 Pochop roli okraje
 test: 🧪 Porovnej výšky
-improve: 🚀 Vylepši zkoušku
+improve: 🚀 Vylepši hnízdo
 gap: Šířka dna
 craft_link: Plato
 craft_title: Hnízdo z plata
-craft_hint: Dospělý vystřihne z čistého plata 2 důlky a zkrátí je na 3 cm. Jeden vystel vatou. Vždy v dlaních vyválej vajíčko podle obrysu. Pusť ho do středu. Zapiš šířku plošky podle kroužků. Nakláněj jako na str. 1. Okraj stříhá dospělý. Vatu drž z dosahu batolat.
+craft_hint: Ochrání vata vajíčko při pádu? Dospělý vystřihne z čistého plata 2 důlky. Do jednoho dej vatu. Vyválej vajíčko podle obrysu, tipni si a pusť ho z 5 cm. Plošku vespod změř kroužky a zapiš. Znovu ho vyválej a pusť do vaty ze 6 cm. Vatu drž z dosahu batolat.
 construction:
   - [
+      "Nastříhej pruhy",
+      "Narýsuj na papír 3 úzké pruhy 1 × 26 cm a 6 širokých pruhů 2 × 12 cm. Všechny vystřihni. Z tenkého kartonu vystřihni čtverec 9 × 9 cm.",
+    ]
+  - [
       "Propleť první pruh",
-      "Polož tři pruhy 2 × 12 cm těsně vedle sebe. Čtvrtý veď napříč přes první, pod druhým a přes třetí. Na obou stranách nech vyčnívat 3 cm.",
+      "Polož tři široké pruhy těsně vedle sebe a přidrž je. Čtvrtý protáhni přes první, pod druhým a přes třetí. Na obou stranách má vyčnívat 3 cm.",
     ]
   - [
-      "Zvedni konce",
-      "Další pruh začni zespodu, poslední shora. Přisuň řady k sobě doprostřed. Kolem čtverce 6 × 6 cm ohni všech dvanáct volných konců vzhůru. Každý měří 3 cm.",
+      "Přidej další dva",
+      "Pátý pruh veď opačně, tedy pod, přes a pod. Šestý veď zase přes, pod a přes. Přisuň pruhy k sobě, ať mezi nimi nejsou mezery.",
     ]
   - [
-      "Opleť stěny",
-      "🧑 S dospělým propleť pruh 1 × 26 cm u dna střídavě před a za konci. Přehni ho v rozích. Překryj konce pruhu o 2 cm a slep páskou. Další dvě řady začni opačně než předchozí.",
+      "Ohni konce vzhůru",
+      "Uprostřed vznikl čtverec 6 × 6 cm. Kolem něj ohni všech 12 volných konců vzhůru. Každý je dlouhý 3 cm. Ohyby přejeď prstem.",
+    ]
+  - [
+      "Opleť první řadu",
+      "Začátek úzkého pruhu přilep zvenku dole na první konec. Veď pruh za druhým, před třetím a tak dál kolem dokola. V rozích ho přehni.",
+    ]
+  - [
+      "Začni o konec dál",
+      "Pruh se sejde se svým začátkem. Překryj ho o 2 cm a přilep. Druhou řadu začni na druhém konci, třetí zase na prvním. Řady vypadají jako šachovnice.",
     ]
   - [
       "Připevni hnízdo",
-      "Přilep dno páskou doprostřed kartonu 9 × 9 cm. Všechny stěny měří 3 cm. 🧑 S dospělým polož karton na tác a dej vajíčko dlouhé 4,5 cm napříč doprostřed hnízda.",
+      "Postav hnízdo doprostřed kartonu. Každou stěnu dole přilep kouskem pásky. K jednomu kraji nakresli tečku. Vyválej hladké vajíčko 45 mm dlouhé a 35 mm široké.",
+    ]
+  - [
+      "Zkrať okraj",
+      "Nejdřív vyzkoušej okraj 3 cm. Pak vyndej vajíčko. Začni v rohu a stříhej těsně pod horní řadou kolem dokola. Zbude okraj 2 cm. Po dalším pokusu stejně ustřihni druhou řadu.",
     ]

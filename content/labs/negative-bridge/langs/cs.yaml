@@ -1,26 +1,27 @@
 title: Teploměr pod nulou
-question: 🔮 Odhadni – Co ukáže teploměr po poklesu o 5 °C z +3 °C?
+question: 🔮 Odhadni – Je +3 °C a ochladí se o 5 °C. Co ukáže teploměr?
 materials:
   - item: 📄 1 list papíru A5
     alternative: přeložený list A4
-  - item: 📄 1 papírek na ukazatel
-    detail: 2 × 1 cm
+  - item: 📄 1 zbytek barevného papíru
+    detail: aspoň 3 × 3 cm
 tools:
-  - item: 📏 Pravítko a tužka
-  - item: ✂️ Nůžky se zaoblenou špičkou
+  - item: 📏 Pravítko, ✏️ tužka a ✂️ dětské nůžky
+  - item: 🌈 Červená a modrá pastelka
 steps:
-  - U stolu narýsuj stupnici po 1 cm. Nad 0 piš +1 až +5, pod 0 piš −1 až −5.
-  - 🧑 ✂️ Vystřihni papírek 2 × 1 cm. Nakresli na něj šipku a přilož ji k rysce +3 °C.
-  - Tipni každou teplotu. Posouvej šipku dolů, počítej mezery a ohlas cíl.
-  - ✅ Zapiš teplotu i s případným minusem a porovnej ji s tipem. Vrať šipku na +3 °C.
+  - Polož papír na šířku. Nakresli svislou čáru 10 cm. Od horního konce po dolní udělej po 1 cm rysky. Je jich 11?
+  - K prostřední rysce napiš 0. Nahoru piš červeně +1 až +5, dolů modře −1 až −5.
+  - ✂️ Vystřihni papírek 2 × 1 cm. Nakresli na něj šipku a polož ji k +3 °C.
+  - Zapiš tip. Za každý stupeň poklesu posuň šipku o mezeru dolů. ✅ Zapiš výsledek i s minusem, porovnej ho s tipem a vrať šipku na +3 °C.
 rows: [Pokles (°C), Tip (°C), Výsledek (°C)]
-variants: ["2", "3", "5"]
-reason: Pod nulou je mráz. Každá mezera dolů je o stupeň chladněji, proto píšeme minus.
-help: Pomozte se znaménky. Posunula se značka? Začněte znovu u +3 °C.
+variants: ["2", "5", "můj, 1 až 8"]
+reason: Vyšel ti tip? Každá mezera je jeden stupeň, i pod nulou, proto se šipka u nuly nezastaví. Minus znamená pod nulou, jako v mrazu na teploměru za oknem.
+help: Dohlédněte na stříhání. Posunula se šipka omylem? Začněte znovu u +3 °C.
 challenges:
-  - Ohlas teplotu jednu rysku od nuly.
-  - Zkus od +3 °C dojít dolů na −3 °C. Kolik je to mezer?
-  - Tipni pokles o 3 °C. Ze startů +3 a −2 °C porovnej konce.
+  child: Dojdi z +3 °C na −3 °C. O kolik mezer je to víc než z +3 °C na nulu?
+  teen: Začni na −2 °C. Klesni o 3 °C. Vrať se na −2 °C a stoupni o 3 °C. Tipni, jak daleko jsou oba konce od sebe.
+easier: Začni na +5 °C. Klesej po jedné mezeře a nahlas čti čísla.
+next: Pod nulou voda mrzne. Co udělá s ledem špetka soli?
 how: 🛠️ Sestav teploměr
 why: 💡 Pochop minus
 test: 🧪 Zkus tři poklesy

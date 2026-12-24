@@ -1,15 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="174" viewBox="0 0 600 174">
-  <rect x="3" y="3" width="594" height="168" rx="17" fill="#eff5f5"/>
-  <path d="M59 137q27-24 54 0-27 24-54 0z" fill="#ffffff" stroke="#213844" stroke-width="4"/>
-  <circle cx="90" cy="137" r="8" fill="#284e65"/>
-  <path d="M194 13h44v147h-44z" fill="#ecd2b0" stroke="#68482d" stroke-width="3"/>
-  <path d="M194 57h44m-44 57h44" stroke="#946c45" stroke-width="2" stroke-dasharray="5 5"/>
-  <path d="M194 57l44-44m-44 147 44-44" stroke="#2b6275" stroke-width="6" stroke-linecap="round"/>
-  <path d="M379 63h86v96h-86z" fill="#d5aa7d" stroke="#68482d" stroke-width="3"/>
-  <path d="M531 16h31v43h-31z" fill="#fff2c2" stroke="#40505d" stroke-width="3"/>
-  <path d="M536 37h20m-9-9 9 9-9 9" fill="none" stroke="#287081" stroke-width="3"/>
-  <path d="M531 35H216v102H112" fill="none" stroke="#c47d27" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M362 35l16-9v18zm-146 60-9-16h18zm-74 42 16-9v18z" fill="#c47d27"/>
-  <path d="M261 13v44m-5-44h10m-10 44h10" stroke="#283945" stroke-width="2"/>
-  <text x="315" y="80" fill="#263e4a" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="37" font-weight="bold">4 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" stroke-linecap="round" stroke-linejoin="round">
+  <title>Light from the arrow bounces off the upper and the lower mirror into the eye</title>
+  <rect x="3" y="3" width="594" height="154" rx="14" fill="#EFF6F9"/>
+  <path d="M214.4 151.0L433.3 151.0" fill="none" stroke="#8FA3AE" stroke-width="5"/>
+  <rect x="434" y="3.8" width="8" height="147.2" rx="0" fill="#E3ECEF" stroke="#A9BAC3" stroke-width="2"/>
+  <rect x="268.8" y="55" width="64" height="96" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="236.8" y="16.6" width="32" height="134.4" rx="0" fill="#F7E6CC" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="429" y="10.2" width="5" height="51.2" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M236.8 149.7L268.8 119.0" fill="none" stroke="#4A6273" stroke-width="6"/>
+  <path d="M236.8 48.6L268.8 17.9" fill="none" stroke="#4A6273" stroke-width="6"/>
+  <path d="M428.2 32.6L252.8 32.6L252.8 135.0L191.4 135.0" fill="none" stroke="#C47D27" stroke-width="4"/>
+  <path d="M-9 -7L7 0L-9 7Z" transform="translate(368.0 32.6) rotate(180)" fill="#C47D27"/>
+  <path d="M-9 -7L7 0L-9 7Z" transform="translate(252.8 87.0) rotate(90)" fill="#C47D27"/>
+  <path d="M-9 -7L7 0L-9 7Z" transform="translate(217.6 135.0) rotate(180)" fill="#C47D27"/>
+  <g data-symbol="sections/observe" transform="translate(170.9 135) scale(0.8 0.8)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
 </svg>

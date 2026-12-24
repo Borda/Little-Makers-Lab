@@ -1,24 +1,27 @@
 title: Leaf identification key
-question: 🔮 Predict – How many unnamed leaves will you name?
+question: 🔮 Predict – How many of three herbs can you name from a leaf alone?
 materials:
   - item: 🪴 Rosemary, spearmint and basil
-    detail: 2 leaves each, mint in a pot
-  - item: 📄 3 paper cards
+    detail: 2 leaves each
+  - item: 📄 8 paper cards
+    detail: 7 × 5 cm
 tools:
   - item: ✏️ Pencil
+  - item: 📏 Ruler
 steps:
-  - 🧑 Put rosemary, mint and basil on cards 1–3. Write their names.
-  - Follow the drawing. Needle-shaped leaves go to 1, wrinkled toothed ones to 2, smooth shiny ones to 3.
-  - 🧑 Ask for three more leaves, names hidden. Use the key and write your guesses. Choose your first case.
-  - ✅ Ask for the names. Compare with your guesses.
-rows: [Sample, My guess, Name]
-variants: [First leaf, Second leaf, Third leaf]
-reason: The key asks about features you can see, and each answer splits the leaves. Leaf edges help tell plants apart.
-help: Choose clean, undamaged leaves of known culinary herbs. Skip tasting during the activity.
+  - 🧑 Ask for the leaves’ names. Write 1 rosemary, 2 mint, 3 basil on cards. Add the leaves.
+  - Draw A with a needle, B with teeth. Add a tick (yes) below, a cross (no) right. Lay the key as above.
+  - Pick a mystery leaf. Is it needle-thin? Go down for yes, right to B for no. Has it teeth? Same again. Write a guess. Put the leaf back on its card.
+  - ✅ Work out the other two. In the same order, lift them, turn the cards, copy the names.
+rows: [Mystery leaf, My guess, Name]
+variants: [First, Second, Third]
+reason: Question A parts off rosemary, B parts toothed mint from basil, so each leaf ends at one name. How many guesses were right? You can find an animal someone is thinking of this way.
+help: Write the names on 3 cards, turn them over, lay the right leaves on them and mix them up. Only clean, known kitchen herbs, smooth basil. Do not taste.
 challenges:
-  - Show a feature as evidence.
-  - How many names from the key matched the samples?
-  - Turn your leaf. Predict its number and check the key.
+  child: Measure the mystery leaves. How many mm longer is the longest than the shortest?
+  teen: Make question A about length. Predict how many leaves it will name. Test it.
+easier: Hold a mystery leaf beside the leaves on the cards. Which one matches?
+next: How many years does a stump reveal? Count its rings.
 how: 🛠️ Make a key
 why: 💡 Understand the key
 test: 🧪 Identify more leaves

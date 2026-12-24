@@ -1,4 +1,4 @@
-# Centimetres. Water depths are measured from the inside floor of the left bowl.
+# Centimetres. Water depths are measured from the inside floor of the bowl with the bottle.
 trough_length: 24
 blank_width: 9
 fold: 2
@@ -8,8 +8,13 @@ bowl_center: 9.6
 bowl_depth: 4.2
 wall: 0.16
 floor: 0.24
-pivot: 9.5
-pencil_radius: 0.36
+box_height: 9
+box_width: 5
+box_depth: 8
+straw_length: 4
+straw_radius: 0.3
+skewer_length: 8
+skewer_radius: 0.13
 float_offset: 8
 float_height: 8
 float_radius: 2.1

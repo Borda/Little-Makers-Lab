@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: bulb-circuit
 views:
-  preview: { position: [-4, -24, 26], target: [0, 0, 1.1], lens: 78, size: [1440, 900] }
-  lab: { position: [0, -26, 26], target: [0, 0, 1.25], lens: 77, size: [1440, 790] }
-minutes: 20
+  preview: { position: [0.5, -24, 26], target: [2.9, -0.3, 1.1], scale: 19.6, size: [1440, 900] }
+  lab: { position: [2.9, -26, 27], target: [2.9, -0.3, 1.2], scale: 19.6, size: [1440, 620] }
+minutes: 25
 age: 7–12
+next: peg-switch
 difficulty: easy
 verification: geometry
 layout: card

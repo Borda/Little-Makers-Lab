@@ -1,48 +1,66 @@
 title: Odbočka v potrubí
-question: 🔮 Odhadni – Kam nateče víc po sevření brčka?
+question: 🔮 Odhadni – Kam poteče víc vody, když stiskneš brčko A?
 materials:
   - item: 🍼 Čistá PET lahev
-    detail: 0,5 l
+    detail: 0,5 l
   - item: 🥤 2 stejná ohebná brčka
-    detail: po 15 cm
+    detail: aspoň 15 cm
   - item: 🟨 Páska, 🟤 plastelína, 💧 voda
 tools:
-  - item: 🗃️ Pevná vyšší krabice
-    detail: asi 26 cm
-  - item: 🍽️ Plastový tác, 🥛 2 čiré plastové kelímky po 150 ml
-  - item: 🥛 Odměrka, ✂️ nůžky
+  - item: 🗃️ Pevná krabice
+    detail: asi 26 × 16 cm
+  - item: 📚 Těžší kniha, 🍽️ plastový tác, ✂️ nůžky
+  - item: 🥛 2 čiré plastové kelímky
+    detail: 150 ml
+  - item: 🫗 Odměrka, 📏 pravítko, 🖊️ lihový fix
 steps:
-  - 🧑 Dospělý odřízne horních 8 cm lahve a oblepí řez. Odšroubuj víčko.
-  - Utěsni dvě brčka plastelínou v hrdle. Otvory nech volné. 🟨 Přilep nálevku hrdlem dolů ke krabici.
-  - Namiř konce stejně vysoko nad kelímky A a B. Tipni, nalij 100 ml. Po dotečení přelij každý kelímek do odměrky.
-  - Zapiš objemy a vylij kelímky. Zopakuj s A sevřeným, pak s B sevřeným. 🧑 Dospělý sevře brčko prsty 3 cm od konce, vždy stejně. ✅ Voda musí téct oběma.
-rows: [Brčka, A (ml), B (ml)]
-variants: [Volná, Sevřené A, Sevřené B]
-reason: Sevřené brčko je užší, a proto jím voda protéká hůř. Voda z nálevky si hledá snazší cestu, takže víc jí odteče druhým brčkem. Podobně se voda dělí v domovním potrubí.
-help: S vodou pomozte. Přidržte krabici na tácu. Při úniku pokus zastavte a vodu utřete.
+  - Označ na lahvi 8 cm od hrdla. 🧑 Dospělý vršek odřízne a řez oblepí. Utěsni v hrdle dvě 15cm brčka plastelínou.
+  - 🟨 Přilep nálevku hrdlem dolů ke krabici s knihou. Pod brčka postav kelímky A a B.
+  - Nech brčka volná a nalij 100 ml. Až voda dokape, změř v obou kelímcích hloubku v mm. ✅ Je podobná?
+  - Vylij kelímky a tipni si. Stiskni A u značky asi napůl a nalij 100 ml. Po dokapání změř. Pak stiskni B.
+rows: [Brčka, A (mm), B (mm)]
+variants: [Volná, Stisknuté A, Stisknuté B]
+reason: Stisknuté brčko je užší, takže jím teče míň vody. Víc jí odteče druhým. Vyšel ti tip? Doma zúží cestu vody kohoutek. Přivírej ho a sleduj proud.
+help: S vodou pomozte. Při úniku pokus zastavte a vodu utřete.
 challenges:
-  - Ukaž, kde se proud rozdělil.
-  - O kolik ml vedl plnější kelímek?
-  - Tipni změnu v B.
+  child: Stiskni A víc než předtím. O kolik mm se změní voda v B?
+  teen: Stiskni obě brčka stejně, lije dospělý. Jak se voda rozdělí?
+easier: Mladší pomocník pojmenuje kelímky a ukáže, ve kterém je víc vody.
+next: Voda si vybrala volnější brčko. Teď ji pošli po niti!
 how: 🛠️ Sestav odbočku
 why: 💡 Pochop rozdělení vody
 test: 🧪 Kterému kelímku fandíš?
-improve: 🚀 Vylepši porovnání
+improve: 🚀 Vylepši odbočku
 gap: Jedna dávka vody
 construction:
   - [
       "Připrav nálevku",
-      "🧑 Dospělý odřízne horních 8 cm čisté PET lahve a celý řez zakryje páskou. Odšroubuj víčko a otoč díl hrdlem dolů. Široký otvor zůstane nahoře.",
+      "Odšroubuj víčko. Naměř 8 cm od hrdla dolů a lihovým fixem udělej kolem lahve čáru. 🧑 Dospělý lahev na čáře odřízne a ostrý řez zakryje páskou. Otoč vršek hrdlem dolů. Máš nálevku.",
+    ]
+  - [
+      "Zkrať brčka",
+      "Polož brčka vedle sebe. Měř od konce, který je blíž k ohybu. ✂️ Obě ustřihni na 15 cm. 🖊️ Udělej na každém značku 3 cm od ustřiženého konce. Tam budeš brčko tisknout.",
     ]
   - [
       "Utěsni hrdlo",
-      "Zasuň dvě brčka dlouhá 15 cm vedle sebe do hrdla. Vtlač plastelínu kolem nich i mezi ně. Podívej se shora do nálevky. Vidíš oba volné otvory?",
+      "Drž brčka ohyby od sebe. 🟤 Obal konce u ohybů plastelínou, i mezi brčky. Otvory nech volné. Zatlač zátku zdola do hrdla a okraj uhlaď. Podívej se shora. Vidíš oba otvory?",
+    ]
+  - [
+      "Postav krabici a kelímky",
+      "📚 Dej do krabice knihu, ať se nepřevrhne. Krabici zavři a postav na tác. Na kelímky nalep písmena A a B. Postav je těsně před krabici, středy 16 cm od sebe.",
     ]
   - [
       "Přilep nálevku",
-      "Na tác postav krabici vysokou asi 26 cm. Popros dospělého, ať ji drží. Přilep k ní širokou část nálevky tak, aby obě brčka visela před krabicí.",
+      "🟨 Nalep dlouhý pruh pásky zepředu na nálevku. Konce mají dosáhnout až na boky krabice. Zvedni nálevku, ať brčka visí 1–2 cm nad kelímky, stejně vysoko. Přitlač oba konce pásky.",
     ]
   - [
-      "Srovnej vývody",
-      "Ohnutá brčka nasměruj každé nad střed jednoho kelímku. Levý je A, pravý B. Podívej se z boku, zda jsou oba konce stejně vysoko nad okraji. Při úniku vody zastav. Tipni ml v B při silnějším sevření A. Vyprázdni kelímky. 🧑 Dospělý sevře A silněji na stejném místě, 3 cm od konce. Přilij 100 ml. Oběma brčky musí téct voda. Po dotečení změř ml v B.",
+      "Nalij a změř",
+      "Brčka nech volná. Nalij doprostřed nálevky najednou 100 ml vody. Počkej, až dokape. Postav pravítko nulou dolů vedle kelímku. Dívej se z boku a zapiš hloubku v mm. Změř i druhý kelímek. Liší se hodně? Srovnej výšku brček a zkus to znovu.",
     ]
+  - [
+      "Stiskni brčko",
+      "Vylij kelímky a vrať je pod brčka. Ukaž, kde bude víc vody. Jednou rukou stiskni A u značky asi napůl. Druhou rukou nalij 100 ml. Tiskni pořád stejně, dokud voda teče. ✅ Teče oběma? Změř hloubky. Potom to zkus s B.",
+    ]
+checks:
+  - ["Voda kape z hrdla", "Vylij vodu a hrdlo osuš. Přitlač plastelínu kolem brček i mezi ně."]
+  - ["Teče jen jedno brčko", "Netiskneš ho moc? Povol prsty. Jinak vytáhni zátku a uvolni ucpaný otvor."]

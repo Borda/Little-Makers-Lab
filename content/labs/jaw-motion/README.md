@@ -1,35 +1,39 @@
 # 🦴 Jaw in motion
 
-How does the chin travel as the mouth opens a little and as the jaw slides forward? The [elbow joint](../elbow-joint/README.md) traces a circle around a fixed pivot. Here the child compares turning with sliding and notices the movement in front of one ear.
+Which way does the chin go as the mouth opens a little, and what happens in front of the ear? The [elbow joint](../elbow-joint/README.md) traces a circle around a fixed pivot. Here the child compares turning with sliding at the end of the lower jaw.
 
 ## 🧪 Family trial
 
-Use a pencil and a sheet of A5 paper or a similar scrap. Sit indoors at a table. Draw one side of the head and mark the point in front of the ear. In the card table, predict a chin direction for each pose and use a dot for rest.
+Use a pencil and a sheet of A5 paper or a similar scrap. Sit indoors at a table. Draw one side of a head with one dot in front of the ear and one on the resting chin. In the card table, guess with an arrow for a direction or a dot for no movement.
 
-1. Ask an adult to observe the chin from the side. Keep the same head position, finger and light touch in front of one ear. Start with the teeth apart in a comfortable resting position.
-2. Open the mouth slightly and notice any movement under the fingertip. Return to the resting position before moving the chin a little forward. Use small, unforced motions and keep the hand still. Stop at any discomfort and use the drawings to compare the poses.
-3. For each pose, draw the direction of the chin and note what the fingertip felt. Record a question mark if the sensation is unclear. Compare the observed directions with the guesses. In the drawings, dashed lines show the resting jaw and the solid line shows its new position. These are qualitative observations. The skin can move over the joint and the shapes exaggerate the two motions for clarity.
+1. Sit with the teeth apart. Rest the fingertips of one hand lightly in front of one ear. Touch the chin with the forefinger of the other hand and let it ride along.
+2. Open the mouth about a finger’s width, twice. Follow the chin first and the place by the ear second. Draw both results as arrows from the dots and in the table.
+3. Put the fingers back. Slide the chin a little forward and return. Record what happened by the ear, or a question mark if the sensation is unclear.
 
-The card is designed for ages 7–12 and about 15 minutes. A sheet of paper should cost under CZK 5. Reuse a pencil or budget under CZK 30 for one. The family has yet to confirm costs, timing or the readability of the printed card.
+Use small, unforced movements and stop at any discomfort. The child can then watch an adult’s chin from the side instead. An adult otherwise only checks the direction from the side. These are qualitative observations. The skin can move over the joint. The explanation picture enlarges the end of the jaw and exaggerates both motions. It also leaves out the small slide during opening.
+
+The card is designed for ages 7–12 and about 15 minutes: 7 for the sketch and guesses, 5 for the movements and 3 for the results. A sheet of paper should cost under CZK 5. Reuse a pencil or budget under CZK 30 for one. The family has yet to confirm costs, timing or the readability of the printed card.
 
 ## 📐 Geometry
 
 The [Blender model](scripts/jaw_motion.py) reads [centimetres](dimensions.yaml) and places the sketch on a 21 × 14.8 cm sheet. The measured pencil spans 15.72 cm and has 3.19 cm of clearance from the paper. Its shaft touches the table and both point faces meet their adjacent pieces.
 
-The resting, slightly open and forward schematic outlines all fit the sheet. The model preserves each point’s distance from the relocated joint dot. The opening sketch turns 17° with a joint shift of 0.45 cm forward and 0.25 cm down. The forward sketch shifts 1.1 cm forward and 0.1 cm down, with the jaw at the resting angle. These numbers specify the illustrations. The model does not measure a person’s joint or its motion.
+The resting, slightly open and forward outlines all fit the sheet. The model preserves each point’s distance from the relocated joint dot. The open jaw turns 15° with a joint shift of 0.3 cm forward and 0.2 cm down. The forward jaw shifts 0.75 cm forward and 0.05 cm down at the resting angle. These numbers specify the illustrations. The model does not measure a person’s joint or its motion.
 
 ## 📚 Sources
 
-- [National Institute of Dental and Craniofacial Research, Temporomandibular Disorders](https://www.nidcr.nih.gov/health-info/tmd) places a jaw joint just in front of each ear and describes locating it by touch during opening. This observation uses gentle contact at one point and switches to the diagram if the movements feel uncomfortable.
-- [Chen et al., three-dimensional mandibular movement during opening and protrusion](https://scholars.lib.ntu.edu.tw/entities/publication/4c78732c-0325-4ad4-a780-7847b82fa431) measured jaw kinematics in healthy young adults with 3D fluoroscopy. Opening combined rotation and translation, while translation dominated forward protrusion. The illustration uses two simplified end poses and does not infer a kid’s range of motion or the exact sequence of motion from those adult measurements.
+- [National Institute of Dental and Craniofacial Research, Temporomandibular Disorders](https://www.nidcr.nih.gov/health-info/tmd) places a jaw joint just in front of each ear and describes locating it by touch during opening. This observation uses gentle contact in front of one ear.
+- [Chen et al., three-dimensional mandibular movement during opening and protrusion](https://scholars.lib.ntu.edu.tw/entities/publication/4c78732c-0325-4ad4-a780-7847b82fa431) measured jaw kinematics in healthy young adults with 3D fluoroscopy. Opening combined rotation and translation, while translation dominated forward protrusion. The illustrations use two simplified end poses and do not infer a child’s range of motion or the exact sequence of motion from those adult measurements.
 
 ## 🔬 Checked science
 
 - The jaw joint lies in front of each ear, and you can feel it by placing fingers there and opening your mouth.[^1]
-- Opening the mouth is mostly a turning (rotation) of the lower jaw.[^2] Measured in healthy young individuals, not in children. The card now says the jaw mostly turns and slides a little.
+- Opening the mouth is mostly a turning (rotation) of the lower jaw.[^2] Measured in healthy young individuals, not in children. The card says that the jaw mostly turns. The curved path of the chin follows from turning around a place behind and above it.
 - Moving the chin forward is mostly a sliding (translation) of the jaw joint.[^3] Same study and group as above.
 
 ## 📝 Changelog
+
+- **v3.0** — Add a simpler start and a link to *Food in the oesophagus*. Redraw the illustrations in the shared style. Revise the question, steps, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Add family play and discovery tasks to *Jaw in motion* and revise the trial instructions.
 

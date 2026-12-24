@@ -1,26 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="123" viewBox="0 0 500 123">
-  <defs>
-    <g id="tube" stroke="#153449" stroke-width="3.5" stroke-linejoin="round">
-      <path d="M-19 28L0 0L19 28" fill="none"/>
-      <path d="M-19 28H19V108H-19Z" fill="#FA7049"/>
-      <path d="M-19 28H19V39H-19Z M-19 97H19V108H-19Z" fill="#FAC151"/>
-      <circle r="4" fill="#153449"/>
-    </g>
-    <g id="fan" stroke-linejoin="round">
-      <path d="M0 39L25 28V102L0 113Z" fill="#168E90" stroke="#153449" stroke-width="4"/>
-      <path d="M36 51H71M36 70H92M36 89H71M78 59L92 70L78 81" fill="none" stroke="#066E69" stroke-width="5" stroke-linecap="round"/>
-    </g>
-  </defs>
-  <path d="M107 4V119M304 4V119" stroke="#C1D5DD" stroke-width="3"/>
-  <g transform="translate(53 7)"><use href="#tube"/></g>
-  <g transform="translate(120 0)">
-    <use href="#fan"/>
-    <path d="M111 12V115" stroke="#153449" stroke-dasharray="5 6" stroke-width="2.5"/>
-    <use href="#tube" transform="translate(111 7) rotate(-23)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 123" stroke-linecap="round" stroke-linejoin="round">
+  <title>At rest, the tail hangs straight down. Air from the card pushes it away from either side</title>
+  <rect x="1" y="1" width="162" height="121" rx="10" fill="#EFF6F9"/>
+  <rect x="169" y="1" width="162" height="121" rx="10" fill="#EFF6F9"/>
+  <rect x="337" y="1" width="162" height="121" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(82 14)">
+    <ellipse cx="0" cy="22.9" rx="15.4" ry="3.7" fill="#B83728" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V91.0Q0 98.3 -15.4 91.0Z" fill="#F47750"/>
+    <path d="M15.4 22.9Q12.3 25.5 8.5 25.9V93.9Q12.3 92.8 15.4 91.0Z" fill="#D95B46"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V91.0Q0 98.3 -15.4 91.0Z" fill="none" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V32.1Q0 39.5 -15.4 32.1Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.53"/>
+    <path d="M-15.4 81.8Q0 89.1 15.4 81.8V91.0Q0 98.3 -15.4 91.0Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.53"/>
+    <path d="M-15.4 23.9L0 0L15.4 23.9" fill="none" stroke="#153449" stroke-width="2"/>
   </g>
-  <g transform="translate(488 0) scale(-1 1)">
-    <use href="#fan"/>
-    <path d="M111 12V115" stroke="#153449" stroke-dasharray="5 6" stroke-width="2.5"/>
-    <use href="#tube" transform="translate(111 7) rotate(-23)"/>
+  <circle cx="82" cy="14" r="4.8" fill="#F57D66" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M256.0 14.0L256.0 19.7M256.0 24.7L256.0 30.4M256.0 35.4L256.0 41.1M256.0 46.1L256.0 51.8M256.0 56.8L256.0 62.5M256.0 67.5L256.0 73.2M256.0 78.2L256.0 83.9M256.0 88.9L256.0 94.6M256.0 99.6L256.0 105.3M256.0 110.3L256.0 116.0" fill="none" stroke="#4A6273" stroke-width="1.8" stroke-linecap="butt"/>
+  <g transform="translate(256 14) rotate(-20)">
+    <ellipse cx="0" cy="22.9" rx="15.4" ry="3.7" fill="#B83728" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V91.0Q0 98.3 -15.4 91.0Z" fill="#F47750"/>
+    <path d="M15.4 22.9Q12.3 25.5 8.5 25.9V93.9Q12.3 92.8 15.4 91.0Z" fill="#D95B46"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V91.0Q0 98.3 -15.4 91.0Z" fill="none" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V32.1Q0 39.5 -15.4 32.1Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.53"/>
+    <path d="M-15.4 81.8Q0 89.1 15.4 81.8V91.0Q0 98.3 -15.4 91.0Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.53"/>
+    <path d="M-15.4 23.9L0 0L15.4 23.9" fill="none" stroke="#153449" stroke-width="2"/>
   </g>
+  <circle cx="256" cy="14" r="4.8" fill="#F57D66" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M184.0 48.0L196.0 38.0L196.0 100.0L184.0 110.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M204 56L228 56M220.6 50.92L228 56L220.6 61.08" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M204 74L224 74M216.6 68.92L224 74L216.6 79.08" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M204 92L230 92M222.6 86.92L230 92L222.6 97.08" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M412.0 14.0L412.0 19.7M412.0 24.7L412.0 30.4M412.0 35.4L412.0 41.1M412.0 46.1L412.0 51.8M412.0 56.8L412.0 62.5M412.0 67.5L412.0 73.2M412.0 78.2L412.0 83.9M412.0 88.9L412.0 94.6M412.0 99.6L412.0 105.3M412.0 110.3L412.0 116.0" fill="none" stroke="#4A6273" stroke-width="1.8" stroke-linecap="butt"/>
+  <g transform="translate(412 14) rotate(20)">
+    <ellipse cx="0" cy="22.9" rx="15.4" ry="3.7" fill="#B83728" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V91.0Q0 98.3 -15.4 91.0Z" fill="#F47750"/>
+    <path d="M15.4 22.9Q12.3 25.5 8.5 25.9V93.9Q12.3 92.8 15.4 91.0Z" fill="#D95B46"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V91.0Q0 98.3 -15.4 91.0Z" fill="none" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M-15.4 22.9Q0 30.3 15.4 22.9V32.1Q0 39.5 -15.4 32.1Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.53"/>
+    <path d="M-15.4 81.8Q0 89.1 15.4 81.8V91.0Q0 98.3 -15.4 91.0Z" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.53"/>
+    <path d="M-15.4 23.9L0 0L15.4 23.9" fill="none" stroke="#153449" stroke-width="2"/>
+  </g>
+  <circle cx="412" cy="14" r="4.8" fill="#F57D66" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M484.0 48.0L472.0 38.0L472.0 100.0L484.0 110.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M464 56L440 56M447.4 61.08L440 56L447.4 50.92" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M464 74L444 74M451.4 79.08L444 74L451.4 68.92" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M464 92L438 92M445.4 97.08L438 92L445.4 86.92" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

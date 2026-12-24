@@ -1,12 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<ellipse cx="117" cy="79" rx="68" ry="68" fill="#144575" stroke="#153449" stroke-width="3"/>
-<ellipse cx="113" cy="87" rx="68" ry="68" fill="#2469B4" stroke="#153449" stroke-width="3"/>
-<path d="M62.0 66.6q13.600000000000001 -30.6 44.2 -34.0" fill="none" stroke="#fff5cd" stroke-width="4" />
-<ellipse cx="291" cy="102" rx="42" ry="42" fill="#B83719" stroke="#153449" stroke-width="3"/>
-<ellipse cx="287" cy="110" rx="42" ry="42" fill="#FC7344" stroke="#153449" stroke-width="3"/>
-<path d="M255.5 97.4q8.4 -18.900000000000002 27.3 -21.0" fill="none" stroke="#fff5cd" stroke-width="4" />
-<path d="M45 177h136m0 -7v14M45 170v14" fill="none" stroke="#1C62A4" stroke-width="3" />
-<path d="M245 177h84m0 -7v14M245 170v14" fill="none" stroke="#1C62A4" stroke-width="3" />
-<text x="113" y="208" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#153449">8 cm</text>
-<text x="287" y="208" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#153449">5 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 224" stroke-linecap="round" stroke-linejoin="round">
+  <title>Measure two lids across the middle</title>
+  <circle cx="116" cy="92" r="74" fill="#3F8FD0" stroke="#1F4E86" stroke-width="2.4"/>
+  <path d="M180.7 115.4A68.8 68.8 0 0 1 92.6 156.7A82.6 82.6 0 0 0 180.7 115.4Z" fill="#2A6DB0"/>
+  <path d="M62.7 71.3Q73.1 43.2 101.2 36.5" fill="none" stroke="#CDE9FB" stroke-width="3.12"/>
+  <circle cx="296" cy="119.8" r="46.25" fill="#FC7344" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M336.4 134.4A43.0 43.0 0 0 1 281.4 160.2A51.6 51.6 0 0 0 336.4 134.4Z" fill="#C9471F"/>
+  <path d="M262.7 106.8Q269.2 89.3 286.8 85.1" fill="none" stroke="#FFC3AC" stroke-width="3.12"/>
+  <g data-role="dimension">
+    <path d="M42 186L190 186M42 180L42 192M190 180L190 192" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="116" y="216" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">8 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M249.8 186L342.2 186M249.8 180L249.8 192M342.2 180L342.2 192" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="296" y="216" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">5 cm</text>
+  </g>
 </svg>

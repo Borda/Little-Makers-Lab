@@ -161,7 +161,7 @@ def assemble() -> None:
     d = dimensions()
     teal = material("Teal tray", (0.025, 0.37, 0.33), (9, 9, 9), 0.004)
     paper = material("Orange paper", (0.91, 0.26, 0.062), (25, 25, 25), 0.004)
-    yellow = material("Golden stoneware", (0.92, 0.55, 0.093), (10, 10, 10), 0.006, 0.30)
+    glaze = material("Green stoneware", (0.06, 0.48, 0.41), (10, 10, 10), 0.006, 0.30)
     wood = material("Beech peg", (0.60, 0.32, 0.14), (3, 35, 35), 0.012)
     steel = material("Brushed steel", (0.57, 0.67, 0.73), (3, 96, 96), 0.003, 0.24)
     steel.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.68
@@ -186,7 +186,7 @@ def assemble() -> None:
         (13.5, 1.5),
         (d["bowl_diameter"],) * 2,
         [(0.62, 0), (0.75, 0.16), (0.90, 0.85), (1, height), (0.94, height), (0.84, 0.92), (0.62, 0.35)],
-        yellow,
+        glaze,
     )
     jaws = _peg(-16.5, -12.4, d["peg_length"], wood, steel)
     spoon_x, spoon_y = 0, -13.1

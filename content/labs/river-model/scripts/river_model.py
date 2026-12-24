@@ -2,7 +2,7 @@
 
 Purpose: Check the family can fit a winding channel and three pours in the tray.
 Scope: Use the centimetre dimensions and water volume prepared by the studio. The meshes
-    describe the starting banks, a strip of water in the channel and a shallow pool.
+    describe the starting banks, a furrow behind each bank, a strip of water in the channel and a shallow pool.
     All pours use the same slope. No sediment transport, absorption or flow is simulated.
 Usage: Run make model river-model or make render river-model from the repository root.
 Outputs: Populate the Blender scene and print channel measurements and basin levels.
@@ -66,9 +66,31 @@ def _river(d):
     bpy.context.collection.objects.link(stream)
     blue = material("Water", (0.015, 0.38, 0.66), (1.2, 2.8, 1), 0.08, 0.14)
     stream.data.materials.append(blue)
+    dark = material("Furrow", (0.3, 0.14, 0.04), (16, 16, 16), 0.05, 0.96)
+    for side in (-1, 1):
+        _furrow(d, side).data.materials.append(dark)
     length = d["tray_length"] - d["slope_length"]
     box("Pool", (x + length / 2, 0, 0.1), (length, 2 * edge, 0.2), blue, 0.015)
     return slope
+
+
+def _furrow(d, side):
+    """Scratch a shallow line behind one bank at the first bend, following the bank."""
+    start, crest = -d["tray_length"] / 2, d["slope_length"] / 4
+    gap = d["channel_width"] / 2 + d["furrow_gap"]
+    strip = []
+    for i in range(13):
+        run = crest + d["furrow_length"] * (i / 12 - 0.5)
+        fraction = run / d["slope_length"]
+        y = d["bend_offset"] * sin(tau * fraction) + side * gap
+        z = d["high_end"] + (d["low_end"] - d["high_end"]) * fraction + 0.03
+        strip.extend([(start + run, y + width, z) for width in (-0.1, 0.1)])
+    mesh = bpy.data.meshes.new("Furrow")
+    mesh.from_pydata(strip, [], [(i, i + 2, i + 3, i + 1) for i in range(0, len(strip) - 2, 2)])
+    mesh.update()
+    line = bpy.data.objects.new("Furrow", mesh)
+    bpy.context.collection.objects.link(line)
+    return line
 
 
 def _check_fit(d, tray, rim, slope):
@@ -115,6 +137,8 @@ def _check_fit(d, tray, rim, slope):
         last_bed = left.z
     check("First bend", max(bends), d["bend_offset"])
     check("Second bend", min(bends), -d["bend_offset"])
+    if max(bends) + d["channel_width"] / 2 + d["furrow_gap"] >= max(ys):
+        raise ValueError("The furrow behind the outer bank must fit inside the tray")
     area = (max(xs) - vertices[-1].x) * (max(ys) - min(ys))
     if area <= 0 or d["pour_ml"] <= 0:
         raise ValueError("Leave a collecting basin and supply water")

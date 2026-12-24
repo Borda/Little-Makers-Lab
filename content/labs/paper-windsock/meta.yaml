@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: paper-windsock
 views:
-  preview: { position: [39, -87, 38], target: [-11, 0, 13.4], scale: 42, size: [1440, 880] }
-  lab: { position: [48, -83, 34], target: [-11, 0, 13.4], scale: 44, size: [1440, 760] }
-minutes: 20
+  preview: { position: [30, -90, 82], target: [-8, 0, 60.5], scale: 46, size: [1440, 880] }
+  lab: { position: [30, -90, 80], target: [-8, 0, 60.5], scale: 50, size: [1440, 760] }
+minutes: 30
 age: 7–12
+next: cup-anemometer
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 20 cm
 comparison: drawings/airflow.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

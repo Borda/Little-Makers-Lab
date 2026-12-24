@@ -1,13 +1,16 @@
 # Representative centimetres. The water path is straight and no deflection is simulated.
-sink_width: 34
+sink_width: 28
 sink_depth: 23
 sink_floor: -5
-jet_x: 9
+rim_height: 3
+# Turned sideways so that the pipe does not stand behind the stream.
+jet_x: -6
+pipe_x: 1
+spout_height: 19
+# Squared paper with 5 mm squares, its lower edge level with the rim.
 grid_size: 12
-guide_length: 12
-guide_width: 3
-comb_length: 12
-stop_gap: 2
-read_height: 3.5
-guide_height: 3
-spout_height: 13
+line_from_edge: 6
+row_height: 2
+dot_height: 7
+dot_gap: 2
+comb_length: 11

@@ -1,11 +1,11 @@
 # Centimetres. Representative wooden peg and classroom kit.
 peg_length: 7.3
 peg_width: 1.2
-pivot_height: 1.10
-foil_length: 3.0
-foil_width: 2.0
+# Each strip is cut 2 cm wide and folded lengthwise.
+foil_length: 6.0
+foil_strip_width: 1.0
+foil_inside: 2.0
 foil_thickness: 0.016
-foil_side_offset: 1.04
 open_angle_degrees: 12
 cell_length: 5.0
 cell_diameter: 1.44

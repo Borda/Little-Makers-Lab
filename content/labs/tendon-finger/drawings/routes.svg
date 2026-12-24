@@ -1,54 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="124" viewBox="0 0 630 124">
-  <!-- Start with the finger straight. The yellow patch is the selected string endpoint. -->
-  <g transform="translate(0 0)">
-    <rect x="3" y="7" width="200" height="110" rx="13" fill="#EAF3F7"/>
-    <path d="M85 56V88M135 56V88" stroke="#8C9BA3" stroke-width="2" stroke-dasharray="5 4"/>
-    <rect x="38" y="49" width="45" height="33" rx="3" fill="#D6A274" stroke="#875A40" stroke-width="2"/>
-    <text x="60.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">A</text>
-    <rect x="88" y="49" width="45" height="33" rx="3" fill="#E5C69D" stroke="#875A40" stroke-width="2"/>
-    <text x="110.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">B</text>
-    <rect x="138" y="49" width="45" height="33" rx="3" fill="#E5C69D" stroke="#875A40" stroke-width="2"/>
-    <text x="160.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">C</text>
-    <rect x="47" y="59" width="24" height="12" rx="3" fill="#79CBB8" stroke="#21685D" stroke-width="2"/>
-    <rect x="97" y="59" width="24" height="12" rx="3" fill="#79CBB8" stroke="#21685D" stroke-width="2"/>
-    <path d="M18 65H76" stroke="#8B392A" stroke-width="6" stroke-linecap="round"/>
-    <rect x="71" y="55" width="10" height="20" rx="2" fill="#F3C467" stroke="#875A40" stroke-width="2"/>
-    <path d="M22 55L8 65L22 75Z" fill="#8B392A"/>
-    <text x="85" y="108" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">1</text>
-    <text x="135" y="108" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>The string ends on A, on B or on C</title>
+  <rect x="0" y="0" width="132" height="104" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(20 34) scale(0.46)">
+    <rect x="71" y="7" width="11" height="40" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="152" y="7" width="11" height="40" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="0" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M68 5V50H5" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="81" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M149 5V50H86" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="162" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M230 5V50H167" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <g>
+      <path d="M-24 34.5H65" fill="none" stroke="#9C2F22" stroke-width="6"/>
+      <path d="M-24 34.5H65" fill="none" stroke="#E2694E" stroke-width="3"/>
+    </g>
+    <rect x="18" y="28" width="36" height="13" rx="3" fill="#7FD0C3" stroke="#0B5A55" stroke-width="2.5"/>
+    <path d="M24.0 37.5H51.0" fill="none" stroke="#4FAE9F" stroke-width="3"/>
+    <ellipse cx="18" cy="34.5" rx="3.5" ry="6.5" fill="#2F8478" stroke="#0B5A55" stroke-width="2"/>
+    <rect x="31" y="23" width="10" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="99" y="28" width="36" height="13" rx="3" fill="#7FD0C3" stroke="#0B5A55" stroke-width="2.5"/>
+    <path d="M105.0 37.5H132.0" fill="none" stroke="#4FAE9F" stroke-width="3"/>
+    <ellipse cx="99" cy="34.5" rx="3.5" ry="6.5" fill="#2F8478" stroke="#0B5A55" stroke-width="2"/>
+    <rect x="112" y="23" width="10" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="57" y="23" width="12" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
   </g>
-  <g transform="translate(210 0)">
-    <rect x="3" y="7" width="200" height="110" rx="13" fill="#EAF3F7"/>
-    <path d="M85 56V88M135 56V88" stroke="#8C9BA3" stroke-width="2" stroke-dasharray="5 4"/>
-    <rect x="38" y="49" width="45" height="33" rx="3" fill="#D6A274" stroke="#875A40" stroke-width="2"/>
-    <text x="60.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">A</text>
-    <rect x="88" y="49" width="45" height="33" rx="3" fill="#D6A274" stroke="#875A40" stroke-width="2"/>
-    <text x="110.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">B</text>
-    <rect x="138" y="49" width="45" height="33" rx="3" fill="#E5C69D" stroke="#875A40" stroke-width="2"/>
-    <text x="160.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">C</text>
-    <rect x="47" y="59" width="24" height="12" rx="3" fill="#79CBB8" stroke="#21685D" stroke-width="2"/>
-    <rect x="97" y="59" width="24" height="12" rx="3" fill="#79CBB8" stroke="#21685D" stroke-width="2"/>
-    <path d="M18 65H126" stroke="#8B392A" stroke-width="6" stroke-linecap="round"/>
-    <rect x="121" y="55" width="10" height="20" rx="2" fill="#F3C467" stroke="#875A40" stroke-width="2"/>
-    <path d="M22 55L8 65L22 75Z" fill="#8B392A"/>
-    <text x="85" y="108" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">1</text>
-    <text x="135" y="108" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">2</text>
+  <text data-role="part" x="36.56" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
+  <text data-role="part" x="73.82" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
+  <text data-role="part" x="111.08" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">C</text>
+  <text data-role="part" x="55.19" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">1</text>
+  <text data-role="part" x="92.45" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">2</text>
+  <rect x="134" y="0" width="132" height="104" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(154 34) scale(0.46)">
+    <rect x="71" y="7" width="11" height="40" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="152" y="7" width="11" height="40" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="0" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M68 5V50H5" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="81" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M149 5V50H86" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="162" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M230 5V50H167" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <g>
+      <path d="M-24 34.5H146" fill="none" stroke="#9C2F22" stroke-width="6"/>
+      <path d="M-24 34.5H146" fill="none" stroke="#E2694E" stroke-width="3"/>
+    </g>
+    <rect x="18" y="28" width="36" height="13" rx="3" fill="#7FD0C3" stroke="#0B5A55" stroke-width="2.5"/>
+    <path d="M24.0 37.5H51.0" fill="none" stroke="#4FAE9F" stroke-width="3"/>
+    <ellipse cx="18" cy="34.5" rx="3.5" ry="6.5" fill="#2F8478" stroke="#0B5A55" stroke-width="2"/>
+    <rect x="31" y="23" width="10" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="99" y="28" width="36" height="13" rx="3" fill="#7FD0C3" stroke="#0B5A55" stroke-width="2.5"/>
+    <path d="M105.0 37.5H132.0" fill="none" stroke="#4FAE9F" stroke-width="3"/>
+    <ellipse cx="99" cy="34.5" rx="3.5" ry="6.5" fill="#2F8478" stroke="#0B5A55" stroke-width="2"/>
+    <rect x="112" y="23" width="10" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="138" y="23" width="12" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
   </g>
-  <g transform="translate(420 0)">
-    <rect x="3" y="7" width="200" height="110" rx="13" fill="#EAF3F7"/>
-    <path d="M85 56V88M135 56V88" stroke="#8C9BA3" stroke-width="2" stroke-dasharray="5 4"/>
-    <rect x="38" y="49" width="45" height="33" rx="3" fill="#D6A274" stroke="#875A40" stroke-width="2"/>
-    <text x="60.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">A</text>
-    <rect x="88" y="49" width="45" height="33" rx="3" fill="#D6A274" stroke="#875A40" stroke-width="2"/>
-    <text x="110.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">B</text>
-    <rect x="138" y="49" width="45" height="33" rx="3" fill="#D6A274" stroke="#875A40" stroke-width="2"/>
-    <text x="160.5" y="37" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">C</text>
-    <rect x="47" y="59" width="24" height="12" rx="3" fill="#79CBB8" stroke="#21685D" stroke-width="2"/>
-    <rect x="97" y="59" width="24" height="12" rx="3" fill="#79CBB8" stroke="#21685D" stroke-width="2"/>
-    <path d="M18 65H176" stroke="#8B392A" stroke-width="6" stroke-linecap="round"/>
-    <rect x="171" y="55" width="10" height="20" rx="2" fill="#F3C467" stroke="#875A40" stroke-width="2"/>
-    <path d="M22 55L8 65L22 75Z" fill="#8B392A"/>
-    <text x="85" y="108" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">1</text>
-    <text x="135" y="108" font-family="Noto Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#153449">2</text>
+  <text data-role="part" x="170.56" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
+  <text data-role="part" x="207.82" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
+  <text data-role="part" x="245.08" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">C</text>
+  <text data-role="part" x="189.19" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">1</text>
+  <text data-role="part" x="226.45" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">2</text>
+  <rect x="268" y="0" width="132" height="104" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(288 34) scale(0.46)">
+    <rect x="71" y="7" width="11" height="40" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="152" y="7" width="11" height="40" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="0" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M68 5V50H5" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="81" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M149 5V50H86" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <rect x="162" y="0" width="72" height="54" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M230 5V50H167" fill="none" stroke="#D3A268" stroke-width="3"/>
+    <g>
+      <path d="M-24 34.5H227" fill="none" stroke="#9C2F22" stroke-width="6"/>
+      <path d="M-24 34.5H227" fill="none" stroke="#E2694E" stroke-width="3"/>
+    </g>
+    <rect x="18" y="28" width="36" height="13" rx="3" fill="#7FD0C3" stroke="#0B5A55" stroke-width="2.5"/>
+    <path d="M24.0 37.5H51.0" fill="none" stroke="#4FAE9F" stroke-width="3"/>
+    <ellipse cx="18" cy="34.5" rx="3.5" ry="6.5" fill="#2F8478" stroke="#0B5A55" stroke-width="2"/>
+    <rect x="31" y="23" width="10" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="99" y="28" width="36" height="13" rx="3" fill="#7FD0C3" stroke="#0B5A55" stroke-width="2.5"/>
+    <path d="M105.0 37.5H132.0" fill="none" stroke="#4FAE9F" stroke-width="3"/>
+    <ellipse cx="99" cy="34.5" rx="3.5" ry="6.5" fill="#2F8478" stroke="#0B5A55" stroke-width="2"/>
+    <rect x="112" y="23" width="10" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
+    <rect x="219" y="23" width="12" height="23" rx="1" fill="#FFDF7E" stroke="#8A5A12" stroke-width="2"/>
   </g>
+  <text data-role="part" x="304.56" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
+  <text data-role="part" x="341.82" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
+  <text data-role="part" x="379.08" y="27" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">C</text>
+  <text data-role="part" x="323.19" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">1</text>
+  <text data-role="part" x="360.45" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">2</text>
 </svg>

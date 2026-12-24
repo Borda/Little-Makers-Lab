@@ -1,14 +1,14 @@
-"""Lay out dance cards and verify the clearance of the written instructions.
+"""Sort the finished set of dance cards and verify that it is enough for every loop.
 
-Purpose: Model a literal eight-card dance and three cards that express repetitions
-    of the same two gestures, with readable symbols on every card at scale.
+Purpose: Model four circle cards, four triangle cards, three loop cards and one blank
+    card, all cut from one sheet, with readable symbols on every card at scale.
 Scope: Inspect the dimensions, tabletop contact and separation of the cards and
     fit of their printed marks. The gestures are performed by a child at the table.
 Usage: Run make model dance-loop or make render dance-loop from the repository root.
-Outputs: Add cream movement cards, purple loop cards, ink and lights to the
-    shared studio. Report tightest gaps and compare the written gesture orders.
+Outputs: Add twelve cream cards, ink and lights to the shared studio. Report
+    the tightest gaps and the gestures that each loop asks for.
 Failure: Raise ValueError if any card overlaps, leaves the tabletop or has missing
-    or misplaced ink, or if any comparison changes the sequence.
+    or misplaced ink, or if a loop needs more gesture cards than the set holds.
 Used by: The Blender studio for lab, chapter and book opening images.
 """
 
@@ -78,36 +78,39 @@ def _check_fit(cards):
 
 
 def assemble() -> None:
-    """Set out the literal dance above three one-card versions of its repeated pair."""
+    """Set out the circles, the loops with the blank card and the triangles in three groups."""
     d = dimensions()
     card, gap, thick = d["card"], d["gap"], d["thickness"]
     pitch = card + gap
     table = material("Dusty plum wood", (0.32, 0.13, 0.18), (0.2, 5, 6), 0.01)
     cream = material("Cream card", (0.94, 0.84, 0.64), (17, 17, 17), 0.004)
-    violet = material("Lavender card", (0.65, 0.56, 0.86), (17, 17, 17), 0.004)
-    ink = material("Plum ink", (0.071, 0.019, 0.08), (9, 9, 9), 0.002)
     teal = material("Teal ink", (0.02, 0.17, 0.17), (9, 9, 9), 0.002)
     box("Table", (0, 0, -1), (160, 160, 2), table, 0.1)
 
-    moves = ["Clap", "Tap"] * 4
+    z = thick + 0.002
+    rows = (("Clap", "Clap", 2, 3, "Tap", "Tap"), ("Clap", "Clap", 4, "Blank", "Tap", "Tap"))
     cards = []
-    for i, move in enumerate(moves):
-        x, y = (i - 3.5) * pitch, 0.7 * pitch
-        stock = box(f"{move} card", (x, y, thick / 2), (card, card, thick), cream, thick / 4)
-        mark = _symbol(move, x, y, thick + 0.002, 0.27 * card, 32 if move == "Clap" else 3, teal)
-        cards.append((stock, [mark]))
+    for row, kinds in enumerate(rows):
+        for column, kind in enumerate(kinds):
+            x = (column - 2.5) * pitch + (column // 2 - 1) * d["group_gap"]
+            y = (0.5 - row) * pitch
+            name = "Loop" if isinstance(kind, int) else kind
+            stock = box(f"{name} card", (x, y, thick / 2), (card, card, thick), cream, thick / 4)
+            marks = []
+            if isinstance(kind, int):
+                marks = [
+                    _symbol("Clap", x - 0.21 * card, y + 0.20 * card, z, 0.13 * card, 32, teal),
+                    _symbol("Tap", x + 0.21 * card, y + 0.20 * card, z, 0.15 * card, 3, teal),
+                    _label(x, y - 0.16 * card, z, 0.40 * card, kind, teal),
+                ]
+            elif kind != "Blank":
+                marks = [_symbol(kind, x, y, z, 0.27 * card, 32 if kind == "Clap" else 3, teal)]
+            cards.append((stock, marks))
     for repeats in (2, 3, 4):
-        x, y = (repeats - 3) * pitch, -0.65 * pitch
-        z = thick + 0.002
-        stock = box("Loop card", (x, y, thick / 2), (card, card, thick), violet, thick / 4)
-        circle = _symbol("Clap", x - 0.21 * card, y + 0.20 * card, z, 0.13 * card, 32, teal)
-        triangle = _symbol("Tap", x + 0.21 * card, y + 0.20 * card, z, 0.15 * card, 3, teal)
-        count = _label(x, y - 0.16 * card, z, 0.40 * card, repeats, ink)
-        cards.append((stock, [circle, triangle, count]))
-        expanded = [circle.name.split(".")[0], triangle.name.split(".")[0]] * repeats
-        if moves[: 2 * repeats] != expanded:
-            raise ValueError(f"Loop {repeats} does not match the gesture row")
-        print(f"Repeat {repeats}: {len(expanded)} gestures match in order")
+        for move in ("Clap", "Tap"):
+            if sum(kinds.count(move) for kinds in rows) < repeats:
+                raise ValueError(f"Loop {repeats} needs more {move} cards")
+        print(f"Repeat {repeats}: {2 * repeats} gestures, enough cards")
     _check_fit(cards)
     light((-20, 15, 32), (0, 0, 0), 16000, 25)
     light((22, -21, 33), (0, 0, 0), 8400, 20)

@@ -1,28 +1,55 @@
 title: Trasa podle světových stran
-question: 🔮 Odhadni – Změní otočení mřížky cíl, když směry zůstanou stejné?
+question: 🔮 Odhadni – Kde skončí stejná trasa, když otočíš mřížku?
 materials:
-  - item: 📄 1 list papíru
-    detail: čtverečkovaný
-  - item: 📄 1 kousek papíru
+  - item: 📄 1 list papíru A4
+    detail: čtverečky 5 mm
+  - item: 🌈 Červená a modrá pastelka
 tools:
-  - item: ✏️ Tužka
+  - item: 📏 Pravítko 20 cm, ✏️ tužka, ✂️ nůžky
   - item: 🧱 1 figurka
-    alternative: víčko
+    alternative: malá mince
 steps:
-  - Nakresli mřížku 5 × 5. Zleva piš A–E, shora 1–5. Do levého horního rohu udělej tečku. Dej figurku doprostřed.
-  - Na druhý papír nakresli růžici. Odshora po směru hodin piš S, V, J, Z. Růžicí neotáčej.
-  - "Horní okraj mřížky dej k severu. Vyber, co figurka hledá, a tipni cíl. Hlas pokyny: 2 pole na východ, 1 na sever a 1 na západ."
-  - ✅ Zapiš cíl. Dvakrát otoč jen mřížku o čtvrt doprava. Pokaždé tipni cíl, vyjdi ze středu a zapiš, kam dojdeš.
-rows: [Otočení, Můj tip, Cíl]
-variants: [Bez otočení, Čtvrt otáčky, Půl otáčky]
-reason: Šipky ukazují stále stejné směry po stole. Otočením mřížky se mění označení políček. I na výletě můžeš natočit mapu podle severu.
-help: Pracujte na rovném stole. Pomozte označit šipky a pohlídejte, že růžice zůstává na místě.
+  - Vystřihni dva čtverce. Na větší narýsuj mřížku 5 × 5, políčka po 3 cm. A1 vybarvi.
+  - Na menší nakresli růžici. Polož ji 5 cm vpravo od mřížky, S míří od tebe. Dál s ní nehýbej.
+  - "Dej A1 vlevo nahoru a figurku na C3. Trasa: 2 políčka na východ, 1 na sever, 1 na západ. Do tabulky napiš tři tipy, třeba A5. Pak jdi podle růžice."
+  - ✅ Zapiš cíl. Vrať figurku na C3. Otoč jen mřížku o čtvrt otáčky po směru hodinových ručiček a jdi znovu. Totéž ještě jednou.
+rows: [Kde je A1, Můj tip, Cíl]
+variants: [Vlevo nahoře, Vpravo nahoře, Vpravo dole]
+reason: Růžicí neotáčíš, takže východ míří po stole pořád stejně. Mřížka se otočí, a tak je na konci trasy jiné políčko. Vyšly ti tipy? Na výletě natoč mapu severem k severu, ať cesty míří jako venku.
+help: Pracujte na rovném stole. Dohlédněte na stříhání. Pomozte popsat šipky a hlídejte, ať růžice leží na místě.
+easier: Nech mřížku ležet. Někdo hlásí směry a ty podle růžice posouváš figurku.
+next: Dovedou tvoje značky kamaráda za roh?
 challenges:
-  - Ohlas, co našla figurka v cíli.
-  - Které souřadnice se vystřídaly?
-  - Tipni a ověř cíl po třech čtvrtotáčkách. Vyjdi ze středu, růžici neotáčej.
+  child: Najdi na mřížce první dva cíle. Kolik políček leží mezi nimi?
+  teen: Dej A1 vlevo nahoru, figurku na C3. Otoč mřížku třikrát o čtvrt po směru hodin. Tipni cíl a ověř ho.
 how: 🛠️ Připrav mapu
 why: 💡 Pochop směr
 test: 🧪 Porovnej cíle
 improve: 🚀 Vylepši trasu
 gap: Mřížka
+construction:
+  - [
+      "Vystřihni dva čtverce",
+      "Na čtverečkovaný papír narýsuj podle pravítka čtverec 19 × 19 cm. Vedle něj narýsuj čtverec 10 × 10 cm. Oba vystřihni.",
+    ]
+  - [
+      "Narýsuj mřížku",
+      "Na větším čtverci nech na každé straně okraj 2 cm. Uvnitř narýsuj čtverec 15 × 15 cm. Po každých 3 cm, tedy po 6 čtverečcích, veď čáru shora dolů. Pak veď stejné čáry i zleva doprava.",
+    ]
+  - [
+      "Popiš políčka",
+      "Nad sloupce napiš zleva A, B, C, D, E. Vedle řad napiš shora 1, 2, 3, 4, 5. Políčko A1 vybarvi červeně. Podle něj poznáš, jak je mřížka natočená.",
+    ]
+  - [
+      "Nakresli růžici",
+      "Z prostředka menšího čtverce nakresli čtyři šipky dlouhé 3 cm: nahoru červenou, ostatní modré. K červené napiš S jako sever. K modrým napiš po směru hodinových ručiček V (východ), J (jih) a Z (západ).",
+    ]
+checks:
+  - [
+      "Figurka jde jinam než růžice",
+      "Nejspíš jdeš podle písmen na mřížce. Vrať figurku na C3. Najdi na růžici V a posuň figurku stejným směrem.",
+    ]
+  - [
+      "Růžice se otočila s mřížkou",
+      "Červená šipka má mířit od tebe. Natoč růžici zpět, vrať figurku na C3 a projdi trasu znovu.",
+    ]

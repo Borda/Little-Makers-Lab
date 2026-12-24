@@ -1,13 +1,23 @@
-# Centimetres. Measure travel horizontally from the box face to the upright shelf back.
+# Centimetres. The box face is x = 0. The shelf stands on 0, 1 or 2 books.
 box_depth: 13
 box_width: 12
 box_height: 14
-arm_length: 8
-arm_width: 6
-board: 0.2
-joint_gap: 0.5
-fixed_hinges: [4, 10]
-moving_hinges: [1, 7]
+card: 0.05
+# Each arm strip is 2 + 9 + 2 cm. Both tabs fold down.
+arm_length: 9
+tab: 2
+strip_width: 5
+box_folds: [5, 11]
+shelf_folds: [2, 8]
+# The shelf strip is 8 + 4 + 5 + 3 cm. The flap ends in the corner under the deck.
 shelf_back: 8
-shelf_depth: 5
-positions: [4, 6, 8]
+shelf_depth: 4
+brace: 5
+flap: 3
+# Depth, breadth and thickness of one book.
+book: [13, 17, 3]
+# The books stay behind a line on the table.
+book_line: 7
+stacks: [0, 1, 2]
+# The oldest group moves the upper tab on the box down by this much.
+lowered: 2

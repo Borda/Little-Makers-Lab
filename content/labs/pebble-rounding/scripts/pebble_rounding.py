@@ -4,7 +4,7 @@ Purpose: Show the child where to see three angular chalk pieces through a latche
 Scope: Geometry comes from the lab dimensions in centimetres. This model checks free space around the starting
     pieces and the fit of the lid. It does not simulate abrasion or claim a result at either shake count.
 Usage: Run make model pebble-rounding or make render pebble-rounding from the repository root.
-Outputs: Add a clear container, overfitting lid, latches, chalk, contrasting paper and lit tabletop to Blender.
+Outputs: Add a clear container, overfitting lid, latches, chalk, fresh sample, contrasting paper and lit tabletop to Blender.
 Failure: Raise an error for a chalk piece crossing a wall, overlapping another piece or having no headroom.
 Used by: The shared studio renderer that prepares the opening for the chalk abrasion card.
 """
@@ -79,6 +79,11 @@ def assemble() -> None:
             raise ValueError("Starting chalk pieces overlap")
         previous.append((left, right, near, far))
         print(f"Chalk {index + 1}: {ceiling - top:.2f} cm headroom, inside walls")
+    sample = box("Fresh sample", (*d["sample_center"], chalk_height / 2), d["chalk"], chalk, 0.045)
+    sample.rotation_euler.z = radians(15)
+    bpy.context.view_layer.update()
+    if _limits(sample)[0][0] <= d["paper"][0] / 2:
+        raise ValueError("The fresh sample must lie clear of the paper")
     if not isclose(_limits(lid)[2][0], ceiling, abs_tol=0.00001):
         raise ValueError("Lid underside must meet the top of the tub")
     print(f"Lid seated at {ceiling:.2f} cm with latches on both ends")

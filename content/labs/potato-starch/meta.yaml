@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: potato-starch
 views:
   preview: { position: [1, -52, 25], target: [-1.6, 0, 4], lens: 57, size: [1440, 880] }
   lab: { position: [1, -55, 24], target: [-1.6, 0, 3.8], lens: 57, size: [1440, 690] }
 minutes: 25
 age: 7–12
+next: starch-suspension
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 100 ml
 comparison: drawings/settling.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

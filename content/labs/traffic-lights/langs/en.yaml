@@ -1,27 +1,30 @@
 title: Paper traffic lights
-question: 🔮 Predict – Where do the lights go when you hold the button 3 s?
+question: 🔮 Predict – Where do the lights go when you hold their button for 3 s?
 materials:
-  - item: 📄 1 A4 sheet for the cards
+  - item: 📄 1 A4 sheet
     alternative: thin card
+  - item: 🖊️ 4 markers
+    detail: red, yellow, green, blue
 tools:
-  - item: ✂️ Scissors
   - item: 📏 Ruler
-  - item: 🖍️ Coloured markers
+  - item: ✏️ Pencil
+  - item: ✂️ Scissors
 steps:
-  - 🧑 Cut four 5 × 8 cm cards. Draw and colour 3 lights on each as shown.
-  - Lay out cards 1–4. Draw a button on spare paper. Cut out an arrow and put it under card 1.
-  - Press and release the button to move the arrow. After 4, go to 1.
-  - "✅ Start at 1. Pick a ‘stop’ signal. Predict the end, try the table presses and record. Try a full loop."
+  - Draw 4 cards 5 × 8 cm, a square and an arrow narrower than a card. Cut them out.
+  - Write 1–4 in blue in the card corners. Draw three circles on each and colour them as at the top. Draw a button on the square.
+  - Put cards 1–4 in a row and the arrow under card 1. Press the button; the arrow stays. Lift your finger and move the arrow one card on. After 4, go to 1.
+  - "✅ Write 3 guesses. Put the arrow on 1 before each row. Press briefly, write the card. Next hold and slowly count to 3. Last, press twice."
 rows: [Button, My guess, Card]
-variants: [Short, Hold 3 s, Short ×2]
-reason: The arrow remembers which light is on, so the lights know where to carry on. They move only when you let go, so a long press counts as one.
-help: Help with scissors as needed. Use the model indoors at a table.
+variants: [Short, Hold 3 s, Short twice]
+reason: The arrow moves when you lift your finger. A long press has one lift, so it counts as a short one. The arrow remembers the place. Was your guess right? A web click waits for release too.
+help: Help with scissors as needed. Use the model only at home at a table.
 challenges:
-  - "Call ‘stop’ at your signal."
-  - "How many presses from green to red?"
-  - "Predict the card after a long press and after two short ones. Start at 1."
+  child: How many presses from card 1 to 2 and from 2 to 1? How far apart are the counts?
+  teen: Put the arrow back on 1. New rule – move it after each second you hold. Guess the card after 3 s and test.
+easier: Use short presses only. At each card, say aloud which lights are on.
+next: Can two switches control one light?
 how: 🛠️ Build the lights
 test: 🧪 Try the button
-why: 💡 Understand the order
+why: 💡 Understand the arrow rule
 improve: 🚀 Improve the rule
 gap: One card

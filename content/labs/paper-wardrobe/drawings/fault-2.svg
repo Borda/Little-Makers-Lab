@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>One cell holds two crosses and another none</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(112 8) scale(1.45)">
+    <rect x="0" y="0" width="130" height="140" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="3"/>
+    <path d="M40 0V140M85 0V140M0 35H130M0 70H130M0 105H130" fill="none" stroke="#4A6273" stroke-width="2"/>
+    <g transform="translate(45 4) scale(0.58)">
+      <path d="M14 1H46V46H33V13H27V46H14Z" fill="#4689DD" stroke="#1F4E86" stroke-width="1.8"/>
+    </g>
+    <g transform="translate(90 4) scale(0.58)">
+      <path d="M14 1H46V46H33V13H27V46H14Z" fill="#8A68CC" stroke="#43307A" stroke-width="1.8"/>
+      <path d="M15.5 8H44.5" fill="none" stroke="#FFF9E8" stroke-width="4.4"/>
+      <path d="M15.5 18H26M34 18H44.5" fill="none" stroke="#FFF9E8" stroke-width="4.4"/>
+      <path d="M15.5 28H26M34 28H44.5" fill="none" stroke="#FFF9E8" stroke-width="4.4"/>
+      <path d="M15.5 38H26M34 38H44.5" fill="none" stroke="#FFF9E8" stroke-width="4.4"/>
+    </g>
+    <circle cx="20" cy="52.5" r="9" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <path d="M10 95.5H30L20 77.5Z" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <rect x="12" y="114.5" width="16" height="16" rx="0" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+    <path d="M49 45.5L61 59.5M61 45.5L49 59.5" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M66 45.5L78 59.5M78 45.5L66 59.5" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M101.5 45.5L113.5 59.5M113.5 45.5L101.5 59.5" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M56.5 80.5L68.5 94.5M68.5 80.5L56.5 94.5" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M56.5 115.5L68.5 129.5M68.5 115.5L56.5 129.5" fill="none" stroke="#066E69" stroke-width="4"/>
+    <path d="M101.5 115.5L113.5 129.5M113.5 115.5L101.5 129.5" fill="none" stroke="#066E69" stroke-width="4"/>
+  </g>
+</svg>

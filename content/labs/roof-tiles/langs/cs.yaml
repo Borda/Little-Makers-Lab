@@ -1,33 +1,35 @@
 title: Střecha z tašek
-question: 🔮 Odhadni – U kterého spoje zůstane papír suchý?
+question: 🔮 Odhadni – Jak položit dvě tašky, aby pod nimi zůstal papír suchý?
 materials:
   - item: 🩶 2 pruhy alobalu
-    detail: 12 × 8 cm
-  - item: 📄 6 kousků papírové utěrky
-    detail: 6 × 6 cm
-  - item: 💧 60 kapek vody
-  - item: 🧻 Suchý ubrousek
+    detail: 12 × 8 cm
+  - item: 🧾 6 kousků papírové utěrky
+    detail: 6 × 6 cm, na výzvu ještě 2
+  - item: 🥛 Hrnek s trochou vody
+    detail: na 80 kapek
+  - item: 🧾 Suchý ubrousek
 tools:
   - item: 🍽️ Tác s okrajem
-    detail: asi 22 × 15 cm
-  - item: 🧱 Kostka vysoká 6 cm
+    detail: asi 22 × 15 cm
+  - item: 🧱 Kostka vysoká 6 cm
     alternative: pevná krabička
   - item: 🧴 Plastové kapátko
     alternative: lžička po kapkách
-  - item: 📏 Pravítko
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
   - Na stole podlož kratší stranu tácu kostkou. Doprostřed dej suchý papír.
-  - Přes papír dej tašky z alobalu. Horní polož 2 cm přes dolní (A) nebo pod ni (B).
-  - Ohlaš, kudy čekáš únik vody. 🧑 Dospělý přidrží tašky. Kápni 10 kapek na střed 3 cm od horního okraje střechy.
-  - ⏳ Po 10 s kapky na taškách jen přitiskni ubrouskem a netři. Pak tašky zvedni. Je papír suchý, nebo mokrý? Zapiš to. Vyměň papír a zkus druhý spoj.
+  - Přikryj papír dvěma taškami z alobalu. Horní polož 2 cm přes dolní (A), nebo pod ni (B).
+  - Ukaž, kudy podle tebe voda poteče. 🧑 Dospělý drží tác. Prstem přidrž kraj spoje. Kápni 10 kapek doprostřed, 3 cm od horního okraje.
+  - ⏳ Počkej 10 s. Kapky vysaj ubrouskem, netři. Zvedni tašky. Je papír suchý? Zapiš to. Vše osuš, dej nový papír a zkus druhý spoj.
 rows: [Kolo, Spoj A, Spoj B]
 variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? Když horní taška kryje dolní, voda po ní steče dál. Opačně může vtéct do spáry. Proto se tašky na střeše překrývají tak, že horní leží přes dolní.
-help: S vodou určitě pomozte. Přidržte tác i tašky. Při rozlití zastavte pokus a vodu hned utřete.
+reason: Vyšel ti tip? Voda teče dolů. U A přejede na dolní tašku a spáru mine. U B narazí na její okraj a může zatéct pod něj. Která taška leží navrchu na střeše venku?
+help: S vodou určitě pomozte. Držte tác na stole. Při rozlití zastavte pokus a vodu hned utřete.
 challenges:
-  - Ohlaš déšť a ukaž čekaný průsak.
-  - Spočítej suché papíry pod oběma spoji.
-  - Tipni skvrnu při přesahu 3 cm. Kápni 10 kapek a odkryj po 10 s.
+  child: Kolik papírů zůstalo suchých u A a kolik u B?
+  teen: Co udělá přesah 3 cm? Tipni si. Zkus oba spoje.
+easier: Mladší pomocník ohlásí déšť a nahlas počítá kapky.
+next: Tašky vedly déšť po střeše. Kudy ho povede látka?
 how: 🛠️ Postav střechu
 why: 💡 Pochop cestu vody
 test: 🧪 Vyzkoušej oba spoje
@@ -36,17 +38,38 @@ gap: Přesah tašek
 construction:
   - [
       "Zvedni kraj tácu",
-      "Na stole zasuň kostku vysokou 6 cm pod střed jedné kratší strany tácu. Druhý konec nech na stole. Zkus, jestli se tác nekýve.",
+      "Na stole zasuň kostku vysokou 6 cm pod střed jedné kratší strany tácu. Druhý konec nech na stole. Zkus, jestli se tác nekýve.",
     ]
   - [
       "Polož suchý papír",
-      "Doprostřed tácu polož suchý čtvereček utěrky 6 × 6 cm. Uhlaď ho a podívej se, jestli jsou jeho strany rovnoběžné s okraji tácu.",
+      "Doprostřed tácu polož suchý čtvereček utěrky 6 × 6 cm. Uhlaď ho. Jeho strany mají být rovnoběžné s okraji tácu.",
     ]
   - [
       "Přikryj dolní část",
-      "Polož první tašku napříč svahem. Delší strana měří 12 cm. Horní hranu posuň 1 cm nad střed papíru. Nahoře z papíru ještě vykukuje proužek široký 2 cm.",
+      "Polož dolní tašku delší stranou 12 cm napříč svahem. Nahoře má z papíru vykukovat proužek široký 2 cm.",
     ]
   - [
-      "Vyměň pořadí tašek",
-      "🧑 Dospělý drží tác i tašky. Horní tašku polož 2 cm přes dolní (A). Pro spoj B ji zasuň stejně daleko pod dolní. Papír musí být celý schovaný.",
+      "Polož horní tašku",
+      "Pro spoj A polož horní tašku 2 cm přes dolní. Pro spoj B ji zasuň 2 cm pod dolní. Je papír celý schovaný?",
+    ]
+  - [
+      "Přidrž a kapej",
+      "🧑 Dospělý drží tác. Jedním prstem přitiskni obě tašky na kraji spoje. Druhou rukou kápni 10 kapek na jedno místo uprostřed, 3 cm od horního okraje střechy. Rozlitou vodu hned utři.",
+    ]
+  - [
+      "Vysaj kapky",
+      "⏳ Po poslední kapce počkej 10 s. Polož ubrousek na mokrá místa a jen ho přitiskni. Netři, ať se tašky neposunou. Nedotekly kapky ke spoji? Uhlaď alobal a kolo zopakuj.",
+    ]
+  - [
+      "Odkryj papír",
+      "Chyť obě tašky u spoje a zvedni je najednou. Papír beze skvrny je suchý. I malá skvrna znamená mokrý. Pak osuš tác i tašky z obou stran.",
+    ]
+checks:
+  - [
+      "Tašky se rozjely",
+      "Polož je znovu s přesahem 2 cm a drž je prstem u kraje spoje. Vezmi nový papír a začni znovu.",
+    ]
+  - [
+      "Voda utíká do strany",
+      "Posuň kostku přesně pod střed kratší strany. Uhlaď alobal. Vezmi nový papír a začni znovu.",
     ]

@@ -45,6 +45,8 @@ def assemble() -> None:
     return_width = (flat_width - face_width) / 2 - guide_height
     if not (0 < face_width - width < d["hole_side"] and thickness < guide_height and 0 < return_width):
         raise ValueError("Folded guides must clear the card and still hold its edges")
+    if face_width / 2 - return_width < d["pitch"] + d["hole_side"] / 2:
+        raise ValueError("Folded ends must not cover the outer holes")
     z = guide_height + reader_thickness / 2
     card_stock = material("Terracotta cereal box", (0.63, 0.27, 0.07), (28, 28, 28), 0.008)
     reader_stock = material("Dark teal cereal box", (0.016, 0.20, 0.24), (28, 28, 28), 0.008)
@@ -82,6 +84,15 @@ def assemble() -> None:
             raise ValueError(f"Row {slot} reads {actual}, expected {expected}")
         print(f"Row {slot}: {''.join(map(str, actual))} at {card.location.y:g} cm offset")
     card.location.y = 0
+
+    # Pencil lines mark the cells on the side that faces the child.
+    pencil = material("Pencil line", (0.10, 0.05, 0.03), (28, 28, 28), 0)
+    grid = 1.5 * pitch
+    for offset in (-grid, -pitch / 2, pitch / 2, grid):
+        box("Row line", (0, offset, card_z + thickness / 2), (width, 0.05, 0.01), pencil, 0)
+    for offset in (-pitch / 2, pitch / 2):
+        box("Card cell line", (offset, 0, card_z + thickness / 2), (0.05, 2 * grid, 0.01), pencil, 0)
+        box("Reader cell line", (offset, 0, z + reader_thickness / 2), (0.05, reader_depth, 0.01), pencil, 0)
 
     surface = material("Pale limestone", (0.82, 0.78, 0.60), (8, 8, 8), 0.009)
     box("Table", (0, 0, -1.05), (90, 90, 2), surface, 0.05)

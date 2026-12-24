@@ -1,8 +1,8 @@
 """Build the bottle and soap-film experiment in the shared Blender studio.
 
-Purpose: Give the illustrator three matching bottles and show the film meeting the inside of each neck.
-Scope: Read centimetres via out/geometry.json and show three illustrative film poses. Check the ring geometry,
-    nominal retained volume and clearances for the dipping dish, tray and cold-water bowl.
+Purpose: Give the illustrator three matching bottles ready for the trials without showing the result.
+Scope: Read centimetres via out/geometry.json and lay a flat film on the first bottle. Check the ring geometry,
+    nominal retained volume, drawn film shapes and clearances for the dipping dish, tray and cold-water bowl.
 Usage: Run make model bottle-bubble or make render bottle-bubble from the repository root.
 Outputs: Populate the tabletop scene and print measured film and vessel fit information.
 Failure: Raise ValueError if the neck, dish, bowl or bottle positions fail the geometry checks.
@@ -10,7 +10,7 @@ Used by: Standalone proof and optional illustrated opening rendering for the bub
 """
 
 from itertools import pairwise
-from math import acos, cos, dist, isclose, sin, tau
+from math import cos, dist, isclose, pi, sin, tau
 
 import bpy
 from mathutils import Vector
@@ -43,31 +43,34 @@ def _lathe(name, origin, profile, finish, *, caps=(False, False)):
     return obj
 
 
-def _film(name, origin, mouth, height, finish):
-    """Finish a plane or a spherical cap on the actual inside edge of the neck."""
-    if height == 0:
-        bpy.ops.mesh.primitive_circle_add(vertices=SIDES, radius=mouth, fill_type="NGON", location=origin)
-        film = bpy.context.object
-        film.name = name
-        film.data.materials.append(finish)
-        return film
-    cap_radius = (mouth**2 + height**2) / (2 * abs(height))
-    angle = acos(1 - abs(height) / cap_radius)
-    fraction = 1 if height > 0 else -1
-    rings = [
-        (cap_radius * sin(angle * i / 18), height - fraction * cap_radius * (1 - cos(angle * i / 18)))
-        for i in range(1, 19)
-    ]
-    return _lathe(name, origin, rings, finish, caps=(True, False))
+def _film(name, origin, mouth, finish):
+    """Span the inside edge of the neck with a flat film."""
+    bpy.ops.mesh.primitive_circle_add(vertices=SIDES, radius=mouth, fill_type="NGON", location=origin)
+    film = bpy.context.object
+    film.name = name
+    film.data.materials.append(finish)
+    return film
+
+
+def _check_bulges(heights, mouth, volume, neck):
+    """Print the air that each drawn film shape moves and the warming that would move it."""
+    for index, height in enumerate(heights, 1):
+        if height <= -neck:
+            raise ValueError("The inward film must clear the neck shoulder")
+        moved = pi * height * (3 * mouth**2 + height**2) / 6
+        kelvin = 293 * moved / volume
+        print(
+            f"Trial {index}: film {height:+.2f} cm, {moved:+.1f} mL of air, about {kelvin:+.1f} K at constant pressure"
+        )
 
 
 def assemble() -> None:
-    """Check all three poses and stage the same bottles on a dry tray and in a shallow bowl."""
+    """Check the trials and stage three bottles beside the saucer and the cold-water bowl."""
     d = dimensions()
-    pet = material("Slightly green PET", (0.62, 0.93, 0.90), (3, 3, 3), 0.009, 0.17)
-    soap = material("Soap film", (0.28, 0.80, 0.70), (1, 1, 1), 0.001, 0.08)
-    bath = material("Cold tap water", (0.55, 0.75, 0.96), (1, 1, 1), 0, 0.08)
-    for surface, index, transmission in ((pet, 1.47, 0.87), (soap, 1.33, 0.42), (bath, 1.33, 0.70)):
+    pet = material("Slightly green PET", (0.80, 0.96, 0.94), (3, 3, 3), 0.009, 0.17)
+    soap = material("Soap film", (0.95, 0.42, 0.66), (1, 1, 1), 0.001, 0.08)
+    bath = material("Cold tap water", (0.35, 0.70, 0.98), (1, 1, 1), 0, 0.08)
+    for surface, index, transmission in ((pet, 1.47, 0.87), (soap, 1.33, 0.15), (bath, 1.33, 0.35)):
         shader = surface.node_tree.nodes.get("Principled BSDF")
         shader.inputs["Transmission Weight"].default_value = transmission
         shader.inputs["IOR"].default_value = index
@@ -84,14 +87,14 @@ def assemble() -> None:
         raise ValueError(f"Nominal 500 mL bottle section has {volume:.1f} mL capacity")
     outside = max(r for r, _ in profile)
     w, length = d["tray"]
-    y = (2.8, -0.9, 2.8)
-    x = (-10.9, -0.5, 9.6)
+    bottles = ((-13.2, 3.6), (-6.4, 3.6), (0.2, 3.6))
+    bowl_place = (10.0, 2.4)
+    dish_place = (-5.0, -5.2)
     bowl_radius = d["bowl_inside"] + d["bowl_wall"]
     stations = [
-        (x[0], y[0], outside),
-        (x[1], y[1], outside),
-        (x[2], y[2], bowl_radius),
-        (-9.1, -6.0, d["soap_dish_radius"]),
+        *((bx, by, outside) for bx, by in bottles),
+        (*bowl_place, bowl_radius),
+        (*dish_place, d["soap_dish_radius"]),
     ]
     for i, (sx, sy, footprint) in enumerate(stations):
         if abs(sx) + footprint >= w / 2 or abs(sy) + footprint >= length / 2:
@@ -104,27 +107,22 @@ def assemble() -> None:
     if mouth <= 0 or radius >= d["soap_dish_radius"]:
         raise ValueError("The opening needs a clear bore and has to dip into the soap dish")
 
-    for index, height in enumerate(d["bulges"]):
-        z = d["bowl_floor"] if index == 2 else 0
-        bottle = _lathe(
-            f"Bottle {index + 1}", (x[index], y[index], z), [*profile, *reversed(inside)], pet, caps=(True, True)
-        )
+    _check_bulges(d["bulges"], mouth, volume, rim - profile[-4][1])
+    for index, place in enumerate(bottles, 1):
+        bottle = _lathe(f"Bottle {index}", (*place, 0), [*profile, *reversed(inside)], pet, caps=(True, True))
+        print(f"Bottle {index}: {volume:.1f} mL nominal capacity, mouth {2 * mouth:.2f} cm")
+        if index > 1:
+            continue
         bottle_rim = bottle.data.vertices[(len(profile) - 1) * SIDES]
-        film = _film(f"Film {index + 1}", (x[index], y[index], z + bottle_rim.co.z), mouth, height, soap)
-        edge = [v for v in film.data.vertices if abs(v.co.z) < 0.00001]
-        if len(edge) != SIDES or not all(isclose(v.co.xy.length, mouth, abs_tol=0.00001) for v in edge):
+        film = _film(f"Film {index}", (*place, bottle_rim.co.z), mouth, soap)
+        if not all(isclose(v.co.xy.length, mouth, abs_tol=0.00001) for v in film.data.vertices):
             raise ValueError("Film must meet the bottle all around the inner rim")
-        if height < 0 and min(v.co.z for v in film.data.vertices) <= 17.83 - rim:
-            raise ValueError("The inward film must clear the neck shoulder")
-        print(
-            f"Bottle {index + 1}: {volume:.1f} mL nominal capacity, mouth {2 * mouth:.2f} cm, film pose {height:+.2f} cm"
-        )
 
     bowl = material("Coral bowl", (0.85, 0.31, 0.20), (8, 8, 8), 0.004, 0.44)
     inner = d["bowl_inside"]
     floor = d["bowl_floor"]
     height = d["bowl_height"]
-    bowl_position = (x[2], y[2], 0)
+    bowl_position = (*bowl_place, 0)
     _lathe(
         "Bowl",
         bowl_position,
@@ -133,21 +131,10 @@ def assemble() -> None:
         caps=(True, True),
     )
     level = floor + d["water_depth"]
-    _lathe(
-        "Shallow water around the bottle",
-        bowl_position,
-        [
-            (inner - 0.001, floor),
-            (inner - 0.001, level),
-            (outside + 0.003, level),
-            (outside + 0.003, floor),
-            (inner - 0.001, floor),
-        ],
-        bath,
-    )
+    _lathe("Shallow water", bowl_position, [(inner - 0.001, floor), (inner - 0.001, level)], bath, caps=(True, True))
 
     dish = d["soap_dish_radius"]
-    dish_origin = (-9.1, -6.0, 0)
+    dish_origin = (*dish_place, 0)
     _lathe(
         "Dipping saucer",
         dish_origin,
@@ -166,10 +153,10 @@ def assemble() -> None:
         f"Cold-water depth {d['water_depth']:g} cm, radial bottle clearance {clearance:.2f} cm, saucer radius {dish:g} cm"
     )
 
-    tray = material("Pale blue tray", (0.42, 0.62, 0.75), (14, 14, 14), 0.01)
+    tray = material("Teal tray", (0.22, 0.60, 0.53), (14, 14, 14), 0.01)
     box("Tray", (0, 0, -0.25), (w, length, 0.5), tray, 0.22)
     table = material("Light birch", (0.74, 0.57, 0.37), (1, 7, 4), 0.012, 0.53)
     box("Table", (0, 0, -1.51), (180, 155, 2), table, 0.19)
     focus = Vector((0, 0, 10))
-    light((-20, -17, 42), focus, 20500, 25)
-    light((17, 20, 35), focus, 17000, 22)
+    light((-20, -17, 42), focus, 30000, 25)
+    light((17, 20, 35), focus, 25000, 22)

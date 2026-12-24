@@ -1,8 +1,8 @@
 """Build a tabletop sundial with the pencil point buried in modelling clay.
 
-Purpose: Let the family see an upright pencil, a traced shadow and four example tip marks on one sheet.
-Scope: Work in centimetres from the isolated lab's out/geometry.json. The light illustrates the last position
-    only. Earlier marks are drawing coordinates, with no geographic or time model.
+Purpose: Let the family see an upright pencil, the first traced shadow, its zero dot and a guess cross on one sheet.
+Scope: Work in centimetres from the isolated lab's out/geometry.json. The light illustrates the start of the
+    test. Later marks are only checked for room on the sheet, with no geographic or time model.
 Usage: Run make model pencil-sundial or make render pencil-sundial at the repository root.
 Outputs: Add the table, paper, pencil, clay, markings and directional light to the shared studio scene.
 Failure: Reject parts that miss the paper, insufficient clay coverage and marks outside the usable page before
@@ -11,7 +11,7 @@ Used by: tools/studio.py when preparing the illustrated pencil sundial.
 """
 
 from itertools import combinations
-from math import atan2, dist, isclose
+from math import atan2, dist, isclose, pi
 
 import bpy
 from geometry import mesh_bounds
@@ -19,7 +19,7 @@ from mathutils import Vector
 from studio import box, dimensions, material
 
 
-def _check_fit(d, sheet, clay, pencil, marks):
+def _check_fit(d, sheet, clay, pencil, dot):
     """Check the contact heights and clearance for the entire trail on the paper."""
     (left, right), (front, back), (base, paper) = mesh_bounds(sheet)
     (x0, x1), (y0, y1), (floor, crown) = mesh_bounds(clay)
@@ -45,22 +45,25 @@ def _check_fit(d, sheet, clay, pencil, marks):
         if not (x0 < part[0][0] < part[0][1] < x1 and y0 < part[1][0] < part[1][1] < y1):
             raise ValueError("Keep the pencil within the footprint of its base")
 
-    centres = []
-    for mark in marks:
-        (a, b), (c, e), (bottom, _) = mesh_bounds(mark)
-        if not (x1 < a < b < right and front < c < e < back and isclose(bottom, paper, abs_tol=0.00001)):
+    (a, b), (c, e), (bottom, _) = mesh_bounds(dot)
+    if not isclose(bottom, paper, abs_tol=0.00001):
+        raise ValueError("The zero dot must lie on the paper")
+    if dist(((a + b) / 2, (c + e) / 2), d["marks"][0]) > 0.001:
+        raise ValueError("The zero dot must sit at the tip of the first shadow")
+    half = (b - a) / 2
+    for x, y in (*d["marks"], d["guess"]):
+        if not (x1 < x - half < x + half < right and front < y - half < y + half < back):
             raise ValueError("Each mark must lie on the exposed paper")
-        centres.append(((a + b) / 2, (c + e) / 2))
-    if len(centres) != 4 or any(dist(a, b) <= 0.3 for a, b in combinations(centres, 2)):
-        raise ValueError("Show the starting dot and three separate readings")
+    if len(d["marks"]) != 4 or any(dist(p, q) <= 0.3 for p, q in combinations(d["marks"], 2)):
+        raise ValueError("Leave room for the starting dot and three separate readings")
     print(
         f"Sheet {right - left:g} x {back - front:g} cm, pencil {height:g} cm, clay {x1 - x0:g} x {crown - floor:g} cm"
     )
-    print("Example distances from zero (cm):", [round(dist(centres[0], xy), 3) for xy in centres[1:]])
+    print("Example distances from zero (cm):", [round(dist(d["marks"][0], xy), 3) for xy in d["marks"][1:]])
 
 
 def assemble() -> None:
-    """Place the pencil near a short edge and light the final mark along the sheet."""
+    """Place the pencil near a short edge and light the first shadow along the sheet."""
     d = dimensions()
     length, width, z = d["paper"]
     x, radius, height = d["pencil_x"], d["pencil_radius"], d["pencil_length"]
@@ -99,22 +102,29 @@ def assemble() -> None:
         cylinder("Ferrule", (x, 0, top - 0.7), radius, 0.6, silver),
         cylinder("Eraser", (x, 0, top - 0.2), radius, 0.4, pink),
     ]
-    ink = material("Blue ink", (0.005, 0.04, 0.28), (12, 12, 12), 0.005)
-    marks = [cylinder("Dot", (a, b, z + 0.006), 0.15, 0.012, ink) for a, b in d["marks"]]
-    # Draw the outline of the first shadow, leaving the later dots visible below.
+    ink = material("Teal ink", (0.003, 0.1, 0.09), (12, 12, 12), 0.005)
     end, offset = d["marks"][0]
+    dot = cylinder("Dot", (end, offset, z + 0.006), 0.25, 0.012, ink)
+    bpy.ops.mesh.primitive_torus_add(location=(end, offset + 1.3, z + 0.004), major_radius=0.55, minor_radius=0.12)
+    zero = bpy.context.object
+    zero.name = "Written zero"
+    zero.scale = (0.75, 1.1, 0.03)
+    zero.data.materials.append(ink)
+    for turn in (-1, 1):
+        stroke = box("Guess cross", (*d["guess"], z + 0.002), (1.7, 0.16, 0.004), ink, 0)
+        stroke.rotation_euler.z = turn * pi / 4
+    # Draw the outline of the first shadow. The later dots stay hidden, because they are the child's result.
     angle = atan2(offset, end - x)
     span = dist((x, 0), (end, offset))
     for side in (-1, 1):
         centre = ((x + end) / 2, offset / 2 + side * radius, z + 0.002)
-        line = box("Trace", centre, (span, 0.065, 0.004), ink, 0)
+        line = box("Trace", centre, (span, 0.1, 0.004), ink, 0)
         line.rotation_euler.z = angle
     box("Trace end", (end, offset, z + 0.002), (0.065, radius * 2, 0.004), ink, 0)
-    _check_fit(d, sheet, clay, pencil, marks)
+    _check_fit(d, sheet, clay, pencil, dot)
 
-    last_x, last_y = d["marks"][-1]
     bpy.ops.object.light_add(type="SUN", location=(x - 20, 0, 12))
     sun = bpy.context.object
-    sun.rotation_euler = Vector((last_x - x - radius, last_y, -height)).to_track_quat("-Z", "Y").to_euler()
+    sun.rotation_euler = Vector((end - x - radius, offset, -height)).to_track_quat("-Z", "Y").to_euler()
     sun.data.energy = 5
     sun.data.angle = 0.009

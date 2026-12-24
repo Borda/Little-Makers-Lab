@@ -1,10 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="260" height="99" viewBox="0 0 260 99">
-  <title>A seed at the surface and another under the water, with the water depth marked</title>
-  <path d="M13 14v50q0 17 18 17h127q18 0 18-17V14" fill="#f2f7f8" stroke="#4c6778" stroke-width="3" stroke-linecap="round"/>
-  <path d="M15 35v29q0 15 16 15h127q16 0 16-15V35Z" fill="#9ad7e7"/>
-  <path d="M15 35H174" fill="none" stroke="#237397" stroke-width="2.6"/>
-  <path d="M46 35q4-8 17-8 6 0 7 4-5 10-17 10-7 0-7-6Z" fill="#edc37f" stroke="#755028" stroke-width="1.9"/>
-  <path d="M112 66q5-8 16-8 6 0 7 4-5 10-17 10-6 0-6-6Z" fill="#dec095" stroke="#677060" stroke-width="1.9"/>
-  <path d="M177 35h23m-23 45h23m-10-43v41m-4-36 4-5 4 5m-8 31 4 5 4-5" fill="none" stroke="#28608a" stroke-width="1.9" stroke-linejoin="round"/>
-  <text x="202" y="65" fill="#263e57" font-family="Noto Sans, sans-serif" font-size="17" font-weight="bold">2 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 116" stroke-linecap="round" stroke-linejoin="round">
+  <title>A lighter seed floats and a heavier seed of the same size lies on the bottom</title>
+  <path d="M50 6V96Q50 110 64 110H336Q350 110 350 96V6Z" fill="#F4FAFC"/>
+  <path d="M53 30V96Q53 107 64 107H336Q347 107 347 96V30Z" fill="#A9DBF0"/>
+  <path d="M62 104H338" fill="none" stroke="#7FC0DF" stroke-width="5"/>
+  <path d="M53 30H347" fill="none" stroke="#1F4E86" stroke-width="3"/>
+  <g transform="translate(130 29) scale(3.2)">
+    <path d="M-7.3 0C-7.3 -4 -3 -4.4 0 -3.8C3 -3.2 6 -1.4 7.4 0C6 1.4 3 3.2 0 3.8C-3 4.4 -7.3 4 -7.3 0Z" fill="#F3D9A1" stroke="#8A5A12" stroke-width="0.46875"/>
+    <path d="M-6 1.6C-3 3.2 2 2.4 5.6 .6C3.4 2 1.6 2.8 0 3.1C-2.6 3.6 -5.2 3.2 -6 1.6Z" fill="#DDB56C"/>
+  </g>
+  <g transform="translate(270 94) scale(3.2)">
+    <path d="M-7.3 0C-7.3 -4 -3 -4.4 0 -3.8C3 -3.2 6 -1.4 7.4 0C6 1.4 3 3.2 0 3.8C-3 4.4 -7.3 4 -7.3 0Z" fill="#B98A4E" stroke="#8F4A26" stroke-width="0.46875"/>
+    <path d="M-6 1.6C-3 3.2 2 2.4 5.6 .6C3.4 2 1.6 2.8 0 3.1C-2.6 3.6 -5.2 3.2 -6 1.6Z" fill="#9A6C38"/>
+  </g>
+  <path d="M130 94L130 54M123.8 63.08L130 54L136.2 63.08" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M270 38L270 72M276.2 62.92L270 72L263.8 62.92" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M50 6V96Q50 110 64 110H336Q350 110 350 96V6" fill="none" stroke="#4A6273" stroke-width="4"/>
 </svg>

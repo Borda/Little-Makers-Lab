@@ -1,5 +1,5 @@
 title: Sčítání ptáků na zahradě
-question: 🔮 Odhadni – Uvidíš při každém pohledu stejně ptáků?
+question: 🔮 Odhadni – Třikrát se podíváš z okna. Kolik ptáků uvidíš najednou?
 materials:
   - item: 📄 1 list papíru
     alternative: sešit
@@ -8,20 +8,22 @@ tools:
     alternative: hodiny se sekundami
   - item: ✏️ Tužka
 steps:
-  - 🧑 U zavřeného okna vyber výřez zahrady či dvora. Zůstaň na zemi a ptáky nelákej.
-  - Ty hlásíš stav při každém signálu. Zapiš si tipy pro 1., 2. a 3. minutu. 🧑 Dospělý spustí stopky a po každé minutě řekne „teď“.
-  - ⏳ Dívej se pořád do stejného výřezu. Na každé „teď“ zapiš, kolik ptáků právě vidíš. Bez ptáků zapiš 0.
-  - ✅ Sečti zápisy a zakroužkuj nejvyšší z nich. Mohl se stejný pták objevit víckrát?
-rows: [Minuta, Můj tip, Ptáci naráz]
+  - Stůj na zemi u zavřeného okna. Vyber místo venku, třeba mezi stromem a plotem. Ptáky nelákej.
+  - Nakresli tabulku se třemi řádky. V každém řádku dej vlevo tečku za každého ptáka, kterého čekáš.
+  - ⏳ Řekni „start“. 🧑 Dospělý spustí stopky a po každé ze 3 minut řekne „teď“. Hned dej do dalšího řádku čárku za každého ptáka, kterého vidíš. Bez ptáků napiš 0.
+  - ✅ Zakroužkuj řádek s nejvíce čárkami. Spočítej i všechny čárky. Kolik různých ptáků tam určitě bylo?
+rows: [Minuta, Můj tip, Ptáci najednou]
 variants: [1, 2, 3]
-reason: Stejný pták může být v několika zápisech. Nejvyšší počet naráz říká, kolik různých ptáků tam bylo přinejmenším.
-help: Zvolte výhled ze země. Okno nechte zavřené. Při špatné viditelnosti počkejte na lepší světlo.
+reason: Ptáci vidění najednou jsou různí, a tak kroužek říká, kolik jich bylo nejméně. Vyšel ti tip? Kdo zůstal nebo se vrátil, má víc čárek, a proto součet může počítat jednoho ptáka víckrát. Stejně spočítáš i děti na hřišti.
+help: Zvolte výhled ze země. Okno nechte zavřené, zůstaňte u dítěte. Je špatně vidět? Počkejte na lepší světlo. Samé nuly platí, zkuste to i jindy.
 challenges:
-  - Při signálu ukaž ptáka, nebo ohlas nulu.
-  - O kolik je součet větší než nejvyšší zápis?
-  - Jindy tipni maximum. Ze stejného místa sleduj stejný výřez 3 min. Porovnej počty.
+  young: Co dělali ptáci při dalším „teď“ jinak? Zahraj to.
+  child: Jaký je rozdíl mezi všemi čárkami a zakroužkovaným řádkem?
+  teen: Změň jen denní dobu. Tipni nejvyšší počet. Sleduj stejné místo 3 min. Porovnej.
+easier: Podívej se jen jednou a za každého ptáka zvedni prst.
+next: Ptáky máš spočítané. Teď zkus, co který zobák uloví.
 how: 🛠️ Připrav si zápis
 why: 💡 Pochop opakované zápisy
-test: 🧪 Spočítej ptáky naráz
+test: 🧪 Spočítej ptáky najednou
 improve: 🚀 Vylepši pozorování
 gap: Odstup zápisů

@@ -4,9 +4,11 @@ The child estimates a partly hidden collection, then checks the exact total usin
 
 ## 🧪 Family trial
 
-Use one indoor table, the same clear plastic cup and one set of equal-sized clean bottle caps. Check that all 24 fit loosely before play. The adult chooses three different totals from 10 to 24 and hides unused caps before each look. Include at least one group below 20 and one of 20 or more, in an order unknown to the child. Keep the cup and viewer in the same places. Ask for the total before touching any caps.
+Use one indoor table, the same clear plastic cup and one set of equal-sized clean bottle caps. Check that all 24 fit loosely before play. The adult chooses three different totals from 10 to 24 and hides unused caps before each look. Include at least one group below 20 and one of 20 or more, in an order unknown to the child. Keep the cup and viewer in the same places. The child returns every cap to the adult before the next round. Ask for the total before touching any caps.
 
 For each round, compare the guess with the count by subtracting the smaller number from the larger. Equal differences tie. Moving each cap once from the cup to the table separates counted caps from uncounted ones. Removing one complete ten leaves the same number of loose caps. A smaller difference in a later round alone cannot show whether practice helped. The contents and visibility also change.
+
+The challenge for ages 10–12 changes only the viewpoint, from the side to above, and asks for three more rounds. The easier start uses 5 to 10 caps. The drawings use 13 caps as the example: eight show at the front of the cup and five lie behind them. The real number in view depends on how the caps fall.
 
 ## 🧰 Supplies and safety
 
@@ -29,6 +31,7 @@ The saved view shows the first ten caps on the table, in two rows of five with c
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *The colour draw*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Caps in a cup* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the grouping step for tens.
 - **v1.0** — Introduce *Caps in a cup* with Czech and English instructions, printable illustrations and a 3D assembly model.

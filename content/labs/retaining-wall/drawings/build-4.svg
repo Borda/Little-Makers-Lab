@@ -1,30 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="396" height="216" rx="14" fill="#f3f8fa"/>
-<path d="M45 174L135 84H357L267 174Z" fill="#6cc6bd" stroke="#153449" stroke-width="2.5" />
-<path d="M45 174V119L135 29H357V84H135Z" fill="#a0dad6" stroke="#153449" stroke-width="2.5" />
-<g transform="translate(-20 -8) scale(1.08)">
-<path d="M104 26h190v96h-190Z" fill="#ce9963" stroke="#153449" stroke-width="2.5" />
-<path d="M104 26l6 -5h190l-6 5Z" fill="#e8b87f" stroke="#153449" stroke-width="2.5" />
-<path d="M294 26l6 -5v96l-6 5Z" fill="#986232" stroke="#153449" stroke-width="2.5" />
-<path d="M104 122h190l-18 18H86Z" fill="#eda94f" stroke="#153449" stroke-width="2.5" />
-<path d="M86 140h190v5h-190Z" fill="#ad6e39" stroke="#153449" stroke-width="2.5" />
-<g transform="translate(117 122) scale(1)">
-<path d="M-8 -14h16V0l-9 9h-16l9 -9Z" fill="#ffd05d" stroke="#916121" stroke-width="1.8" />
-<path d="M0 0v-24l-12 36Z" fill="#fff2c4" stroke="#153449" stroke-width="2.5" />
-<path d="M0 -24l5 1 -12 36 -5 -1Z" fill="#c7874a" stroke="#153449" stroke-width="2.5" />
-<path d="M-3 -8l6 1 -4 11 -7 -1Z" fill="#ffd05d" stroke="#916121" stroke-width="1.2" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>The wall stands, slides or leans</title>
+  <rect x="2" y="2" width="396" height="216" rx="14" fill="#EFF6F9"/>
+  <path d="M14 164H126" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M60.5 101.0Q69.2 101.0 87.8 116.5L120.0 163H60.5Z" fill="#F3D48A" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="53.04" y="63.8" width="8.928" height="99.2" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M140 164H252" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M161.7 101.0Q170.4 101.0 189.0 116.5L246.0 163H161.7Z" fill="#F3D48A" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M179.0 163.0L179.0 156.4M179.0 151.4L179.0 144.8M179.0 139.8L179.0 133.3M179.0 128.3L179.0 121.7M179.0 116.7L179.0 110.1M179.0 105.1L179.0 98.5M179.0 93.5L179.0 87.0M179.0 82.0L179.0 75.4M179.0 70.4L179.0 63.8M179.0 63.8L186.5 63.8M186.5 63.8L186.5 70.4M186.5 75.4L186.5 82.0M186.5 87.0L186.5 93.5M186.5 98.5L186.5 105.1M186.5 110.1L186.5 116.7M186.5 121.7L186.5 128.3M186.5 133.3L186.5 139.8M186.5 144.8L186.5 151.4M186.5 156.4L186.5 163.0" fill="none" stroke="#8F4A26" stroke-width="1.4"/>
+  <rect x="154.24" y="63.8" width="8.928" height="99.2" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M196 46L160 46M167.4 51.08L160 46L167.4 40.92" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M272 164H384" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <path d="M293.7 103.5Q313.5 107.2 340.8 125.8L378.0 163H318.5Z" fill="#F3D48A" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M311.0 163.0L311.0 156.4M311.0 151.4L311.0 144.8M311.0 139.8L311.0 133.3M311.0 128.3L311.0 121.7M311.0 116.7L311.0 110.1M311.0 105.1L311.0 98.5M311.0 93.5L311.0 87.0M311.0 82.0L311.0 75.4M311.0 70.4L311.0 63.8M311.0 63.8L318.5 63.8M318.5 63.8L318.5 70.4M318.5 75.4L318.5 82.0M318.5 87.0L318.5 93.5M318.5 98.5L318.5 105.1M318.5 110.1L318.5 116.7M318.5 121.7L318.5 128.3M318.5 133.3L318.5 139.8M318.5 144.8L318.5 151.4M318.5 156.4L318.5 163.0" fill="none" stroke="#8F4A26" stroke-width="1.4"/>
+  <g transform="rotate(-21.8 311.0 163)">
+    <rect x="311.04" y="63.8" width="8.928" height="99.2" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  </g>
+  <path d="M328 46L292 46M299.4 51.08L292 46L299.4 40.92" fill="none" stroke="#066E69" stroke-width="4"/>
+  <g data-symbol="actions/check" transform="translate(58 192) scale(0.6 0.6)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 5H46C53.2 5 59 10.8 59 18V46C59 53.2 53.2 59 46 59H18C10.8 59 5 53.2 5 46V18C5 10.8 10.8 5 18 5Z" fill="#3DB574" stroke="#1F6B45"/>
+<path d="M58.1 22V46C58.1 52.7 52.7 58.1 46 58.1H20Q41 56.5 48.7 48.7Q56.5 41 58.1 22Z" fill="#2C935C"/>
+<path d="M11.5 22V19Q11.5 11.5 19 11.5H25" fill="none" stroke="#A9E5C3" stroke-width="2.6"/>
+<path d="M17.5 33.5L27.5 43.5L47 21.5" fill="none" stroke="#FFFFFF" stroke-width="7.5"/>
 </g>
-<g transform="translate(281 122) scale(1)">
-<path d="M-8 -14h16V0l-9 9h-16l9 -9Z" fill="#ffd05d" stroke="#916121" stroke-width="1.8" />
-<path d="M0 0v-24l-12 36Z" fill="#fff2c4" stroke="#153449" stroke-width="2.5" />
-<path d="M0 -24l5 1 -12 36 -5 -1Z" fill="#c7874a" stroke="#153449" stroke-width="2.5" />
-<path d="M-3 -8l6 1 -4 11 -7 -1Z" fill="#ffd05d" stroke="#916121" stroke-width="1.2" />
-</g>
-</g>
-<path d="M45 174V119H267L357 29V84L267 174Z" fill="#378b91" stroke="#153449" stroke-width="2.5" fill-opacity=".23"/>
-<path d="M87 71h12v8h-12Z" fill="#ffd05d" stroke="#916121" stroke-width="1.8" />
-<path d="M311 71h12v8h-12Z" fill="#ffd05d" stroke="#916121" stroke-width="1.8" />
-<path d="M41 63L99 106m-13.8 -1.5L99 106l-5.5 -12.8" fill="none" stroke="#165fa2" stroke-width="4.5" />
-<path d="M361 24L292 103m2.6 -13.6L292 103l13.2 -4.4" fill="none" stroke="#165fa2" stroke-width="4.5" />
-<text x="188" y="203" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26" text-anchor="middle" fill="#165fa2">3 cm / 6 cm</text>
+<!-- end actions/check -->
+  </g>
 </svg>

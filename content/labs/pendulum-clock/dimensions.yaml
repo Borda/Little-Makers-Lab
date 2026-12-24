@@ -1,6 +1,7 @@
 # Centimetres from the upper front edge to the centre of the clay.
 lengths: [30, 20, 10]
-offsets: [3, 2, 1]
+# The same sideways shift for every length, one ball width.
+offsets: [3, 3, 3]
 clay_diameter: 3
 string_length: 40
 knot_allowance: 3
@@ -11,3 +12,7 @@ board_thickness: 1.6
 overhang: 5
 tape_width: 2
 tape_length: 6
+# Two books rest behind the table edge with a gap for the string.
+book_size: [10.5, 18, 2.5]
+book_gap: 2
+book_start: 7

@@ -1,6 +1,10 @@
-# Centimetres. Nominal size of a small paper bag with side folds.
+# Centimetres. Nominal size of a small paper bag with side folds, lying on the floor before a puff.
 width: 18
 length: 27
-mouth_height: 4
+gusset: 7
+rest_height: 1
 body_height: 7
+gate: { width: 6, height: 4, depth: 3, foot: 2 }
+ruler_gap: 1
+box: [11, 6, 14]
 gaps: [2, 8, 15]

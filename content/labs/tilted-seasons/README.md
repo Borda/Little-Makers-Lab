@@ -1,20 +1,22 @@
 # 🌍 Seasons on a tilted axis
 
-Move a ball around a cool LED torch while keeping the north pole tipped towards one wall. Predict and record which poles receive direct light at each stop. The three centre-to-lens distances are equal. Keep the beam aimed at the ball's centre and keep the tilt, flashlight setting and room light unchanged. Perform the trial indoors in partial light with an adult controlling the torch.
+Slide a ball around a cool LED torch while an arrow on the paper under it keeps the north pole tipped towards the same wall. Predict and record which pole mark is fully in the light at each place. The three distances from the lens to the ball are equal. Do the trial indoors in dim light. An adult props the torch on books and stays near. The child switches it on, aims only at the ball and turns it.
 
-## 🔬 Sources and design
+## 🔧 Design
 
-- Earth's rotation axis keeps nearly the same direction as it orbits the Sun. One hemisphere has longer days and receives more direct sunlight during its summer. The model compares the poles with an exaggerated tilt of 45° to make it easy to repeat. It does not measure sunlight intensity, day length or temperature. [NASA Space Place on the seasons](https://spaceplace.nasa.gov/seasons/en/)
-- The point source in the model is much closer to the ball than the Sun is to Earth. At B the pictured beam points perpendicular to the horizontal component of the tilt, putting the centres of both tape marks just on the dark side of the geometric boundary. The edge of a mark can catch light, and the room and torch optics affect how sharply the boundary appears. [NASA on Earth's tilt and orbit](https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/)
-- Use a weak, cool LED torch with the cover secure and a broad beam. Keep the beam away from eyes and switch off if anyone is dazzled. [NASA afterschool activities, “How Does Light Travel?”, p. 16](https://science.nasa.gov/wp-content/uploads/2023/09/Sun_as_a_Star-_Afterschool_Learning_Activities.pdf#page=16)
-- Estimated material use CZK 5–20 for tape and clay. Borrow a small ball, torch, books, ruler and marker. No purchases or physical trials recorded.
+- The model compares the poles with an exaggerated tilt of 45° to make it easy to repeat. It does not measure sunlight intensity, day length or temperature.
+- The torch is much closer to the ball than the Sun is to Earth. At B the beam points across the tilt, so the edge of the light runs close to both marks and the centres of both marks lie just on the dark side. The edge of a mark can still catch light. The card therefore counts only a mark that is fully lit.
+- The stiff paper carries the ring and the ball, so the ball keeps its seat while the paper slides. The arrow shows where N belongs.
+- Use a weak, cool LED torch with a broad beam and a closed battery cover. Keep the beam away from eyes and switch off if anyone is dazzled.
+- Estimated material use CZK 5–20 for tape, clay and paper. Borrow a small ball, torch, books, ruler and marker. No purchases or physical trials recorded.
 
 ## 📐 Geometry
 
-The Blender check measured an 8.00 cm sphere seated 0.43 cm into the clay ring, with the lens centre 30 cm from the sphere centre at the same height. A and C put the complete N and S marks, respectively, in direct light. At B, the mean projection along each mark's surface normal is −4.00 cm, corresponding to the shadow side of the ideal point source. Physical visibility, print proof and child trials remain pending.
+The Blender check measured an 8.00 cm sphere seated 0.43 cm into a clay ring 5.6 cm wide and 1 cm high on stiff paper. A roll 15 cm long and 1 cm thick closes into this ring. The lens centre is 30 cm from the sphere centre at the same height. A and C put the complete N and S marks, respectively, in direct light. At B, the mean projection along each mark's surface normal is −4.00 cm, corresponding to the shadow side of the ideal point source. Physical visibility, print proof and child trials remain pending.
 
 ## 🔬 Checked science
 
+- As Earth orbits the Sun, its axis keeps pointing in the same direction.[^7] The arrow on the paper copies this.
 - Earth's tilted axis causes the seasons, not its distance from the Sun.[^1] The card tilts the ball by about 45 degrees to make the effect easy to see.
 - In the Northern Hemisphere winter comes when Earth is closest to the Sun.[^2] This shows that the distance does not decide the seasons.
 - Earth's axis is tilted by about 23.4 degrees.[^3]
@@ -24,9 +26,12 @@ The Blender check measured an 8.00 cm sphere seated 0.43 cm into the clay ring, 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Star brightness*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Seasons on Earth* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the torch steps with a clearer adult role.
 - **v1.0** — Introduce *Seasons on Earth* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^7]: What Causes the Seasons?, NASA Space Place. <https://spaceplace.nasa.gov/seasons/en/>. "As Earth orbits the Sun, its tilted axis always points in the same direction." Fetched 2026-12-24.
 
 [^1]: What Causes the Seasons?, NASA Space Place. <https://spaceplace.nasa.gov/seasons/en/>. "Throughout the year, different parts of Earth receive the Sun's most direct rays." Fetched 2026-12-15.
 

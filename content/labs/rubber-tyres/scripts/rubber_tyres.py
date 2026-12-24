@@ -75,10 +75,10 @@ def assemble() -> None:
     wood = material("Birch board", (0.79, 0.60, 0.35), (0.15, 21, 21), 0.012)
     card = material("Book pages", (0.83, 0.77, 0.62), (8, 8, 50), 0.012)
     book = material("Blue book cloth", (0.044, 0.13, 0.27), (12, 12, 11), 0.009)
-    blue = material("Plastic lid", (0.08, 0.27, 0.53), (12, 12, 12), 0.006, 0.38)
+    plastic = material("Plastic lid", (0.60, 0.79, 0.90), (12, 12, 12), 0.006, 0.38)
     rubber = material("Orange rubber", (0.92, 0.24, 0.045), (10, 10, 10), 0.005)
-    marker = material("Tape and arrow", (0.98, 0.76, 0.11), (12, 12, 12), 0.004)
-    stripe = material("Tape line", (0.04, 0.25, 0.36), (14, 14, 14), 0.003)
+    marker = material("Red marker", (0.62, 0.06, 0.03), (12, 12, 12), 0.004)
+    stripe = material("Marker line", (0.04, 0.25, 0.36), (14, 14, 14), 0.003)
     ramp = box("Board", board_center, (length, width, thick), wood, 0.06)
     ramp.rotation_euler.y = slope
     for index in range(4):
@@ -96,7 +96,7 @@ def assemble() -> None:
     bands = []
     for sign in (-1, 1):
         across = Vector((0, sign * depth / 2, 0))
-        lids.append(_ring("Lid rim", deck + normal * radius + across, radius - 0.19, radius, depth, blue))
+        lids.append(_ring("Lid rim", deck + normal * radius + across, radius - 0.19, radius, depth, plastic))
         bands.append(
             _ring(
                 "Rubber band",
@@ -117,7 +117,7 @@ def assemble() -> None:
         vertices=128, radius=radius - 0.075, depth=0.16, location=center, rotation=(pi / 2, 0, 0)
     )
     bpy.context.object.name = "Joined closed lid faces"
-    bpy.context.object.data.materials.append(blue)
+    bpy.context.object.data.materials.append(plastic)
     box("Arrow stem", center + Vector((0, -0.085, 0.72)), (0.24, 0.025, 1.44), marker, 0.007)
     for angle in (-pi / 4, pi / 4):
         half = box(
@@ -128,10 +128,10 @@ def assemble() -> None:
             0.012,
         )
         half.rotation_euler.y = angle
-    towel = material("Cotton towel", (0.76, 0.54, 0.23), (22, 27, 22), 0.06)
-    for z, x in ((0.18, 11.6), (0.48, 11.75)):
-        box("Folded towel", (x, 0, z), (7.2, 13.1, 0.36), towel, 0.17)
-    surface = material("Slate floor", (0.16, 0.23, 0.25), (5, 5, 5), 0.02)
+    towel = material("Cotton towel", (0.80, 0.30, 0.24), (22, 27, 22), 0.06)
+    for z, x in ((0.22, 11.2), (0.66, 11.3), (1.10, 11.2)):
+        box("Folded towel", (x, 0, z), (7.2, 11.6, 0.44), towel, 0.21)
+    surface = material("Slate floor", (0.42, 0.50, 0.52), (5, 5, 5), 0.02)
     box("Floor", (0, 0, -0.9), (130, 130, 1.8), surface, 0.1)
     light((-16, -24, 26), (0, 0, 5), 5400, 16)
     light((17, 15, 23), (0, 0, 5), 3400, 16)

@@ -1,21 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380">
-  <rect data-map="hide" x="2" y="2" width="796" height="376" rx="25" fill="#abcac0"/>
-  <path d="M143 307L224 118L675 122L734 334Z" fill="#8cae9f"/>
-  <path d="M117 296L201 105H666L716 319Z" fill="#fbf8eb" stroke="#719487" stroke-width="3"/>
-  <ellipse cx="429" cy="205" rx="173" ry="82" fill="none" stroke="#7985ad" stroke-width="3"/>
-  <ellipse cx="429" cy="205" rx="148" ry="66" fill="none" stroke="#55658e" stroke-width="3"/>
-  <ellipse cx="429" cy="205" rx="118" ry="51" fill="none" stroke="#384c7c" stroke-width="4"/>
-  <path d="M346 207L514 207Q529 211 513 218L442 256Q432 262 422 254L341 219Q326 210 346 207Z" fill="none" stroke="#bb452f" stroke-width="6" stroke-linejoin="round"/>
-  <g stroke="#273953" stroke-width="3">
-    <path d="M340 79V212C340 225 362 225 362 212V79Z" fill="#308589"/>
-    <ellipse cx="351" cy="79" rx="11" ry="5" fill="#5bb2a8"/>
-    <path d="M497 69V211C497 224 519 224 519 211V69Z" fill="#429292"/>
-    <ellipse cx="508" cy="69" rx="11" ry="5" fill="#62b5ab"/>
-    <path d="M423 123V235L433 257L443 235V123Z" fill="#edb33e"/>
-    <path d="M423 235L433 257L443 235Z" fill="#e1b382"/>
-    <path d="M429 249L433 257L437 249Z" fill="#273953"/>
-    <ellipse cx="433" cy="123" rx="10" ry="4" fill="#f3cf5e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" stroke-linecap="round" stroke-linejoin="round">
+  <title>Loop, two markers and one traced oval</title>
+  <rect data-map="hide" x="2" y="2" width="796" height="376" rx="25" fill="#ABCAC0"/>
+  <g transform="translate(-40 -118) scale(2.2)">
+    <path d="M66 88H334L350 214H50Z" fill="#FBF8EB" stroke="#8F4A26" stroke-width="1"/>
+    <path d="M100 150H300" fill="none" stroke="#153449" stroke-width="1.2"/>
+    <path d="M142.600 150A57.400 24.700 0 0 1 257.400 150A57.400 24.700 0 0 1 142.600 150Z" fill="none" stroke="#153449" stroke-width="1.8"/>
+    <path d="M154 150A46 13 0 0 1 246 150A46 13 0 0 1 154 150Z" fill="none" stroke="#9C2F22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M154 150A46 13 0 0 1 246 150A46 13 0 0 1 154 150Z" fill="none" stroke="#E0603A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M155.5 90V149Q160 153 164.5 149V90Z" fill="#3FB3AC" stroke="#0B5A55" stroke-width="1.8"/>
+    <path d="M154.8 78V92H165.2V78Q160 74 154.8 78Z" fill="#26738C" stroke="#0B5A55" stroke-width="1.8"/>
+    <path d="M235.5 90V149Q240 153 244.5 149V90Z" fill="#3FB3AC" stroke="#0B5A55" stroke-width="1.8"/>
+    <path d="M234.8 78V92H245.2V78Q240 74 234.8 78Z" fill="#26738C" stroke="#0B5A55" stroke-width="1.8"/>
+    <g data-symbol="supplies/pencil" transform="translate(262 196) rotate(20) scale(1.1 1.1)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
+</g>
+</g>
+<!-- end supplies/pencil -->
+    </g>
   </g>
-  <path d="M337 215Q342 221 351 220M505 221Q514 221 521 215M426 249Q434 251 441 249" fill="none" stroke="#bb452f" stroke-width="5" stroke-linecap="round"/>
-  <path d="M342 104H361M500 94H518" stroke="#23545e" stroke-width="5"/>
 </svg>

@@ -1,27 +1,29 @@
 title: Tmavá a světlá plocha
-question: 🔮 Odhadni – Pod kterým papírem naměříš na slunci víc stupňů?
+question: 🔮 Odhadni – Která střecha zůstane na slunci chladnější, černá, nebo bílá?
 materials:
-  - item: 📄 Černý a bílý papír
-    detail: 10 × 10 cm, stejně silné
+  - item: 📄 Černý, bílý a barevný papír
+    detail: stejně silný
   - item: 📦 Karton
-    detail: asi 24 × 18 cm
+    detail: asi 24 × 18 cm
   - item: 🟨 Páska
 tools:
   - item: 🌡️ 2 stejné teploměry s čidlem
   - item: 🕒 Stopky
+  - item: ✂️ Nůžky, pravítko a tužka
 steps:
-  - 🧑 Přilep papíry vedle sebe. Čidla dej zespodu ke středům. Zvol chladnější střechu.
-  - 🧑 Až se údaje ve stínu shodnou, dej karton na slunce za oknem. Spusť stopky.
-  - Když slunce svítí na oba papíry stejně, zapiš po 4 min oba údaje bez zastínění.
-  - 🧑 Ve stínu nech údaje srovnat. Opakuj 2× stejně. ✅ Vyšel tip?
+  - Vystřihni černý a bílý čtverec 10 × 10 cm. Přilep je vedle sebe na karton jen za horní rohy.
+  - 🧑 S dospělým zasuň čidla pod papíry, hroty doprostřed.
+  - Nech karton ve stínu, dokud oba teploměry neukážou stejně.
+  - Posuň karton na slunce za zavřeným oknem. Spusť stopky. Nestiň mu a nedívej se do slunce. ⏳ Po 4 min zapiš obě čísla. Pokus ještě 2× zopakuj, vždy od kroku 3. ✅ Vyšel ti tip?
 rows: [Pokus, Černý (°C), Bílý (°C)]
 variants: ["1.", "2.", "3."]
-reason: Bílý papír odráží víc světla. Černý víc pohltí a zahřeje se.
-help: U zavřeného okna pomozte s čidly. Vyhněte se radiátoru i pohledu do slunce. Nerovný svit? Pokus odložte.
+reason: Černý papír pohltí víc světla, a tím se zahřeje. Bílý víc světla odrazí, proto zůstane chladnější. Stejně tak střecha, která světlo odráží, přijme ze slunce méně tepla.
+help: U zavřeného okna pomozte s čidly, mohou mít ostrý hrot. Vyhněte se radiátoru i pohledu do slunce. Nerovný svit? Pokus odložte.
 challenges:
-  - Ukaž střechu chladného domku.
-  - O kolik °C se údaje liší?
-  - Otoč karton o 180°. Tipni rozdíl. Měř jako prve.
+  child: O kolik °C se čísla liší? Porovnej všechny tři pokusy.
+  teen: Vyměň bílý papír za barevný. Tipni nový rozdíl a změř ho.
+easier: Nech oba papíry 4 min na slunci. Dospělý je zkontroluje, pak na ně sáhni.
+next: Slunce umí zahřát papír. Dokáže ohřát i vodu v lahvi?
 how: 🛠️ Připrav papíry a čidla
 why: 💡 Pochop barvu a teplo
 test: 🧪 Porovnej teploty
@@ -29,18 +31,35 @@ improve: 🚀 Vylepši pokus
 gap: Měř po
 construction:
   - [
-      "Porovnej čtverce",
-      "Přilož k sobě černý a bílý papír. Všechny rohy mají lícovat. Zkontroluj, že jsou oba stejně silné a každá strana měří 10 cm.",
+      "Vystřihni stejné čtverce",
+      "Na bílý papír narýsuj čtverec 10 × 10 cm a vystřihni ho. Polož ho na černý papír přesně do rohu, přidrž a obkresli. Vystřihni černý čtverec. Stejně připrav barevný čtverec na později.",
     ]
   - [
-      "Přilep vzdálené okraje",
-      "🧑 S dospělým polož oba čtverce vedle sebe na karton ve stínu. Nech mezi nimi mezeru. Přilep jen vzdálené rohy, aby šly bližší okraje zvednout.",
+      "Přilep horní rohy",
+      "Polož karton ve stínu na stůl. Černý a bílý čtverec dej vedle sebe k hornímu okraji a nech mezi nimi mezeru na prst. Každý přilep jen za dva horní rohy. Dolní okraj musí jít zvednout.",
     ]
   - [
-      "Ukaž středy",
-      "🧑 Zvedni volné okraje. Dospělý zasune pod každý papír stejné čidlo. Špička patří doprostřed, 5 cm od bližšího kraje. Oba displeje nech venku.",
+      "Označ 5 cm",
+      "🧑 Dospělý drží teploměr. Odměř 5 cm od hrotu a obtoč tam proužek pásky. Stejně označ druhý teploměr. Páska ti ukáže, kdy je hrot uprostřed papíru.",
     ]
   - [
-      "Přiklop papíry",
-      "🧑 Spusť oba papíry na čidla. S dospělým z boku ověř, že se oba hroty dotýkají papíru zespodu. Nech karton ve stínu, dokud obě čísla nejsou stejná.",
+      "Zasuň čidla",
+      "Zvedni dolní okraj papíru. 🧑 Dospělý pod něj zasune čidlo doprostřed, až páska dojde k okraji papíru. Polož papír zpátky na čidlo. Stejně připravte druhý. Displeje zůstanou venku.",
+    ]
+  - [
+      "Počkej ve stínu",
+      "⏳ Nech karton ležet asi 5 min ve stínu. Čti oba displeje. Začít můžeš, až se čísla přestanou měnit a budou stejná. Číslo na obrázku je jen příklad.",
+    ]
+  - [
+      "Posuň karton na slunce",
+      "Posuň karton za zavřené okno tak, aby slunce svítilo na oba papíry stejně. Hned spusť stopky. ⏳ Po 4 min přečti obě čísla. Karton nech ležet a nestiň mu.",
+    ]
+checks:
+  - [
+      "Čísla se ve stínu pořád liší",
+      "Počkej ještě 5 min. Když se rozdíl nemění, zapiš si ho. Teploměr, který ukazuje víc, má náskok. Ten od jeho výsledku na slunci odečti.",
+    ]
+  - [
+      "Na papír padl stín",
+      "Zastav stopky. Odstraň, co stíní, nebo karton posuň. Vrať ho do stínu, počkej na stejná čísla a začni pokus znovu.",
     ]

@@ -1,46 +1,68 @@
 title: Wheel of fortune
-question: 🔮 Predict – Which sector will lead after 20 hits?
+question: 🔮 Predict – How many of 20 spins will stop in the narrow sector?
 materials:
-  - item: 📄 15 × 12 cm paper and a scrap
+  - item: 📄 1 sheet of paper
+    detail: 15 × 12 cm
+  - item: 📄 1 paper scrap
+    detail: 6 × 6 cm
   - item: 📎 1 round-ended paper clip
     detail: about 3 cm
 tools:
   - item: ✏️ 1 blunt pencil
+  - item: 🌈 2 coloured pencils, yellow and blue
   - item: 📏 1 ruler
   - item: 🥛 1 mug
     detail: rim about 10 cm
 steps:
-  - Trace the mug rim at a table. Mark the centre.
-  - Put the paper corner at the centre and trace the angle out to the rim. Mark the narrow sector with a triangle.
-  - 🧑 Hold the pencil inside the clip as shown. Flick the clip. Name both teams.
-  - ✅ Tally the sector at the free end. Spin again on a line. After 20 hits, record totals and compare with your guess. Repeat twice.
-rows: [Round, Wide, Narrow]
+  - Trace the mug on the paper. Find the centre with a ruler and make a dot.
+  - Trace the scrap corner at the dot. Draw a triangle (narrow) and a circle (wide). Colour both sectors.
+  - Write your guess. Lay a round clip end on the dot, pencil tip inside. Hold it upright. Flick the free end.
+  - ✅ When the clip stops, tally the sector under its free end on the scrap. On a border, spin again. After 20 marks, write the totals. Play twice more.
+rows: ["Game, guess", Narrow, Wide]
 variants: ["1.", "2.", "3."]
-reason: The wide sector covers more directions and has a better chance in a fair spin.
-help: Hold the blunt pencil at the centre. Put the clip out of young children's reach.
+reason: Where did the clip stop more? The wide sector is three quarters of the wheel. More directions point to it, so its chance is better. A short game can differ. Was your guess close? A funfair wheel works the same way.
+help: Put the clip away after play. A young child could choke on it.
+easier: A younger child calls where the clip stops and makes the marks.
+next: Do some dice totals have a better chance too?
 challenges:
-  - Call out the score or a draw.
-  - When was the gap widest?
-  - Guess the margin for two halves. Count 20 hits with the same clip.
-how: 🛠️ Build the spinner
+  child: Add up the narrow sector over three games, then the wide one. How far apart are they?
+  teen: On the back of the paper, split a new wheel into two halves. Guess the gap after 20 hits and test it.
+how: 🛠️ Build the wheel
 why: 💡 Understand the chances
-test: 🧪 Try three rounds
-improve: 🚀 Improve the spinner
-gap: Dial diameter
+test: 🧪 Play three games
+improve: 🚀 Improve the wheel
+gap: Wheel diameter
 construction:
   - [
       "Trace the mug",
-      "Lay the 15 × 12 cm sheet on a flat table. Stand the mug upside down in the middle. Hold it still and trace the rim with a pencil until the ends of the line meet.",
+      "Lay the paper on a flat table. Stand the mug upside down in the middle. Hold it with one hand and trace all round the rim with the other. Then lift the mug.",
     ]
   - [
       "Find the centre",
-      "Slide the ruler across the circle to find the widest span from edge to edge. It should be about 10 cm. Make a dot halfway along that span.",
+      "Put the zero of the ruler on the edge of the circle. Slowly swing the other end to find where the circle is widest. You will measure about 10 cm. Make a dot halfway, at 5 cm.",
     ]
   - [
-      "Mark the smaller sector",
-      "Put a corner of the paper scrap on the dot. Trace both straight edges from the dot to the circle. Lift the scrap and draw a triangle in the smaller sector.",
+      "Trace the corner",
+      "Put the corner of the scrap exactly on the dot. Hold it and draw along both edges from the dot out to the circle. Lift the scrap and keep it for your marks.",
+    ]
+  - [
+      "Mark and colour the sectors",
+      "Draw a triangle in the narrow sector and a circle in the wide one. Colour the narrow one yellow and the wide one blue. Draw the same signs side by side on the scrap. Make your marks under them, with a new row for each game.",
     ]
   - [
       "Fit the clip",
-      "Lay a rounded end of the clip over the dot. 🧑 An adult rests the blunt pencil on the dot inside the loop. Move the free end gently. If it catches, stop and adjust it.",
+      "Lay the clip on the wheel so that the dot is inside its round end. Stand the pencil tip in the clip on the dot.",
+    ]
+  - [
+      "Spin the clip",
+      "Hold the pencil upright with one hand. Flick the free end from the side with a finger of the other hand. The clip should turn at least once all the way round.",
+    ]
+checks:
+  - [
+      "The clip flew off",
+      "Put it back on the dot and stand the tip in the round end again. Flick more gently. Do not count this try.",
+    ]
+  - [
+      "The clip will not turn",
+      "Straighten the pencil and lift your finger off the clip. Smooth the paper. Still catching? Stop and change the clip.",
     ]

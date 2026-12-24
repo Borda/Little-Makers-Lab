@@ -2,26 +2,27 @@ title: Solární ohřívač vody
 question: 🔮 Odhadni – O kolik stupňů se ohřeje voda na slunci a ve stínu?
 materials:
   - item: 🍼 2 stejné PET lahve s víčky
-    detail: široké hrdlo
-  - item: 💧 Voda z jednoho džbánu
-  - item: 📄 Černý papír a 🟨 páska
+    detail: 300 ml, široké hrdlo
+  - item: 🫗 Džbán vody
+  - item: 📄 Černý papír A4 a 🟨 páska
 tools:
-  - item: 📦 Karton (20 × 20 cm) a 📚 kniha
-  - item: 🌡️ Digitální teploměr do vody
-  - item: 🥣 Odměrka a ⏳ stopky
+  - item: 📦 Karton 20 × 20 cm, 📚 kniha, ✏️ tužka
+  - item: 🌡️ Teploměr se sondou, 🕒 stopky
+  - item: 🫗 Odměrka, ✂️ nůžky, 📏 pravítko
 steps:
-  - Obě lahve stejně oviň černým papírem. Do každé odměř 100 mL vody.
-  - 🧑 Mimo slunce změř a zapiš obě teploty. Sondou se nedotýkej lahví. Zavři víčka.
-  - 🧑 U zavřeného okna položte lahve naráz, jednu na slunce a druhou do stínu kartonu. Spusť stopky. Zvol favorita.
-  - ✅ ⏳ Zapiš teploty ve stejném pořadí po 10 a 20 min. O kolik °C se změnily?
+  - Oviň obě lahve pruhem černého papíru. Přelep ho páskou.
+  - Ze džbánu nalij do každé lahve 100 ml vody.
+  - Mimo slunce změř a zapiš obě teploty. 🧑 Dospělý ti pomůže se sondou. Lahve zavři.
+  - U zavřeného okna postav naráz jednu lahev na slunce a druhou do stínu kartonu. Spusť stopky. ⏳ Po 10 a 20 min znovu měř. ✅ O kolik °C se voda ohřála?
 rows: [Čas, Slunce (°C), Stín (°C)]
 variants: [Před startem, 10 min, 20 min]
-reason: Slunce ohřeje černý papír a ten předá teplo vodě. Podobně pracuje střešní ohřívač.
-help: Přilepte karton ke knize. Pomozte se sondou. Při změně oslunění nebo rozlití zastavte.
+reason: Černý papír pohltil sluneční světlo a zahřál se. Teplo z něj přešlo lahví do vody. K druhé lahvi světlo nepustil karton. Podobně pracuje ohřívač na střeše. Vyšel ti tip?
+help: Předem přilepte karton nastojato k hraně knihy. Pomozte se sondou. Při změně oslunění nebo rozlití pokus zastavte.
 challenges:
-  - Ukaž, kde končí stín kartonu.
-  - O kolik °C se liší oteplení?
-  - Zastiň druhou lahev. Tipni oteplení. Začni znovu s čerstvou vodou.
+  child: Kolik °C přibylo na slunci a kolik ve stínu? O kolik se čísla liší?
+  teen: Jedné lahvi sundej papír. Obě s novou vodou dej na slunce. Tipni oteplení.
+easier: Mladší pomocník hlídá, aby stín kartonu zakrýval celou lahev.
+next: Slunce ohřálo vodu. Co dokáže v krabici s fólií a víkem?
 how: 🛠️ Připrav dvě stejné lahve
 why: 💡 Pochop ohřev sluncem
 test: 🧪 Změř teplotu vody
@@ -29,18 +30,32 @@ improve: 🚀 Vylepši porovnání
 gap: Voda v každé lahvi
 construction:
   - [
-      "Připrav dva obaly",
-      "Postav vedle sebe dvě stejné lahve se širokým hrdlem. Připrav dva stejně dlouhé pruhy černého papíru vysoké 6 cm. Každý musí obejmout celou lahev.",
+      "Vystřihni dva pruhy",
+      "Polož list černého papíru A4 na šířku 21 cm. Od horního okraje naměř 6 cm a narýsuj čáru. O dalších 6 cm níž narýsuj druhou. Rozstřihni papír po čarách. Máš dva stejné pruhy.",
     ]
   - [
       "Oviň lahve",
-      "Dolní okraj papíru zarovnej se spodkem lahve. Oviň ji jednou vrstvou a spoj přelep páskou. Obleč i druhou lahev. Sahají oba obaly stejně vysoko?",
+      "Postav pruh spodním okrajem na stůl vedle dna lahve. Pevně ho oviň kolem dokola a konec přelep páskou. Stejně oviň druhou lahev. Sahají oba pruhy stejně vysoko?",
+    ]
+  - [
+      "Označ sondu",
+      "Sundej víčka. Drž sondu svisle vedle lahve, hrot 2 cm nad stolem. Tam, kde je okraj hrdla, nalep na sondu kousek pásky. Značka ti ukáže, jak hluboko máš sondu ponořit.",
     ]
   - [
       "Rozděl vodu",
-      "🧑 S dospělým odměř ze stejného džbánu do každé lahve 100 mL vody. Připrav víčka. Dospělý přilepí karton 20 × 20 cm nastojato ke knize.",
+      "Naplň džbán vodou z kohoutku. Do odměrky nalij 100 ml a přelij je do první lahve. Odměř dalších 100 ml do druhé. Rozlitou vodu hned utři.",
     ]
   - [
-      "Změř a spusť stopky",
-      "🧑 Mimo slunce zapiš teplotu obou lahví. Sondu ponoř doprostřed vody mimo dno i stěny. Po odečtu lahev zavři. U zavřeného okna dejte současně jednu lahev do stínu kartonu a druhou na slunce. Hned spusť stopky. Pokračuj krokem 4 na první straně.",
+      "Změř teplotu",
+      "Zůstaň mimo slunce. 🧑 S dospělým spusť sondu doprostřed hrdla, až je značka u okraje. Hrot visí ve vodě a nedotýká se lahve. Počkej, až se číslo ustálí, a zapiš ho. Lahev zavři. Pak změř druhou.",
+    ]
+  - [
+      "Postav lahve k oknu",
+      "Karton postav mezi slunce a místo pro druhou lahev. Do slunce se nedívej. Postav obě lahve naráz, jednu na slunce, druhou celou do stínu. Hned spusť stopky. Po 10 a 20 min změř 🧑 s dospělým nejdřív lahev na slunci, pak ve stínu. Každou hned zase zavři.",
+    ]
+checks:
+  - ["Stín zakrývá jen půl lahve", "Posuň karton, aby byla celá lahev ve stínu. Pak začni znovu s čerstvou vodou."]
+  - [
+      "Teploty se liší už před startem",
+      "Vlij vodu z obou lahví zpět do džbánu a zamíchej ji. Znovu odměř 100 ml do každé lahve.",
     ]

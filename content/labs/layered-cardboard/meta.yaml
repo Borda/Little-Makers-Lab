@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: layered-cardboard
 views:
-  preview: { position: [11, -32, 39], target: [0, 0, 0.2], scale: 33, size: [1440, 880] }
-  lab: { position: [11, -32, 39], target: [0, 0, 0.2], scale: 33, size: [1440, 760] }
+  preview: { position: [9, -34, 33], target: [0, 0, 0.2], scale: 32, size: [1440, 880] }
+  lab: { position: [9, -34, 33], target: [0, 0, 0.2], scale: 32, size: [1440, 760] }
 minutes: 40
 age: 7–12
+next: box-section-jib
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 8 cm
+caption: 16 cm
 comparison: drawings/flutes.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

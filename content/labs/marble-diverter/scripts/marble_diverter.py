@@ -2,14 +2,14 @@
 
 Purpose: Give the illustrator a centimetre-scale view of how one movable flap splits a marble track into two paths.
 Scope: Read dimensions from out/geometry.json. Position both folded rails, the divider, the switch, the supports,
-    receiving tubs and one marble in the shared Blender studio. Check static fit in both switch positions.
+    receiving tubs and one waiting marble in the shared Blender studio. Check static fit in both switch positions.
 Usage: Run make model marble-diverter or make render marble-diverter at the repository root.
 Outputs: Leave the first switch position in the saved studio scene and print the measurements used for the lab stamp.
 Failure: Raise an error before publishing the scene when a piece no longer fits or a branch cannot be selected.
 Used by: The standalone lab build and chapter artwork workflow for the Automation and logic chapter.
 """
 
-from math import asin, atan, isclose
+from math import asin, atan, isclose, pi
 
 import bpy
 from mathutils import Vector
@@ -79,7 +79,10 @@ def assemble() -> None:
     sea = material("Sea green plastic", (0.055, 0.54, 0.48), (9, 9, 9), 0.008, 0.34)
     blue = material("Periwinkle plastic", (0.21, 0.32, 0.75), (9, 9, 9), 0.008, 0.36)
     dark = material("Pencil mark", (0.08, 0.13, 0.17), (28, 28, 28), 0.004)
-    yellow = material("Golden glass marble", (0.96, 0.33, 0.02), (4, 17, 7), 0.004, 0.19)
+    glass = material("Blue glass marble", (0.02, 0.27, 0.62), (4, 17, 7), 0.004, 0.19)
+
+    green = material("Green book cloth", (0.16, 0.45, 0.29), (28, 28, 28), 0.004)
+    white = material("White marker", (0.93, 0.95, 0.94), (28, 28, 28), 0.004)
 
     width = d["board"]
     half = width / 2
@@ -111,8 +114,8 @@ def assemble() -> None:
         x = side * (gap + card / 2)
         rails.append(on_ramp("Folded side rail", (x, 0, rail_height / 2), (card, width, rail_height), golden))
         on_ramp("Outward fold", (side * (gap + rail_height / 2), 0, card / 2), (rail_height, width, card), golden)
-        for y in (-7.5, 6):
-            on_ramp("Tape across rail foot", (side * (gap + 2.45), y, card + 0.017), (1.3, 2, 0.034), tape, 0.01)
+        for y in (-2.5, 6):
+            on_ramp("Tape across rail foot", (side * (gap + rail_height), y, card + 0.017), (1.3, 2, 0.034), tape, 0.01)
     divider_length = d["divider_length"]
     divider_y = -half + divider_length / 2
     divider = on_ramp("Fixed divider", (0, divider_y, rail_height / 2), (card, divider_length, rail_height), violet)
@@ -127,7 +130,7 @@ def assemble() -> None:
     marble = bpy.context.object
     marble.name = "Glass marble"
     marble.parent = ramp
-    marble.data.materials.append(yellow)
+    marble.data.materials.append(glass)
     for face in marble.data.polygons:
         face.use_smooth = True
 
@@ -145,7 +148,7 @@ def assemble() -> None:
     book_y = book_front + book_depth / 2
     book_top = box_top + d["book_height"]
     for z in (box_top + 0.06, book_top - 0.06):
-        cover = box("Book cover", (0, book_y, z), (19, book_depth, 0.12), violet, 0)
+        cover = box("Book cover", (0, book_y, z), (19, book_depth, 0.12), green, 0)
     book_thickness = d["book_height"] - 0.24
     box("Book page block", (0, book_y, (box_top + book_top) / 2), (18.7, book_depth - 0.32, book_thickness), tape, 0.04)
     receivers = _receivers(d, (sea, blue))
@@ -170,8 +173,12 @@ def assemble() -> None:
         y_exit = (orientation @ Vector((0, -half, 0))).y
         if min(x_clearance, y_exit - y_min - d["cup_wall"] - radius, y_max - y_exit - d["cup_wall"] - radius) < 0:
             raise ValueError(f"{tub.name} does not cover its exit with enough space for the marble")
+        if y_max > box_front:
+            raise ValueError(f"{tub.name} runs into the support box")
         _check(f"{tub.name} drop", exit_height - rim, d["exit_height_above_cups"])
 
+    if pivot_y + flap_length + radius >= start_y:
+        raise ValueError("The flap pointing at the start touches the waiting marble")
     for side in (1, -1):
         direction = Vector((side * (gap - card / 2), 0, 0))
         direction.y = (flap_length**2 - direction.x**2) ** 0.5
@@ -193,6 +200,34 @@ def assemble() -> None:
             bpy.data.objects.remove(flap, do_unlink=True)
     on_ramp("Tape hinge", (0, pivot_y - card / 2, rail_height - 0.16), (card + 0.14, 0.66, 0.29), tape, 0.015)
     print(f"Marble fits both {exit_lanes[0][1] - exit_lanes[0][0]:.2f} cm exit centre ranges; tub rims 1 cm below deck")
+
+    # Letters lean with the tapered front walls.
+    taper = 0.6 / d["cup_height"]
+    front_y = d["cup_centre_y"] - d["cup_depth"] / 2 + 0.6 - taper * 3.6 - d["cup_wall"]
+    for side, letter in zip((-1, 1), "AB"):
+        bpy.ops.object.text_add(
+            location=(side * (d["cup_width"] / 2 + d["cup_wall"]), front_y - 0.03, 3.6),
+            rotation=(pi / 2 + atan(taper), 0, 0),
+        )
+        sign = bpy.context.object
+        sign.name = f"Letter {letter}"
+        sign.data.body = letter
+        sign.data.size = 4.6
+        sign.data.offset = 0.06
+        sign.data.extrude = 0.01
+        sign.data.align_x = "CENTER"
+        sign.data.align_y = "CENTER"
+        sign.data.materials.append(white)
+
+    # Tape over both edges keeps the track from sliding off its box.
+    for side in (-1, 1):
+        on_ramp("Tape on the track", (side * (half - 0.45), -6.6, 0.02), (0.9, 1.8, 0.04), tape, 0.01)
+        on_ramp("Tape over the edge", (side * (half + 0.02), -6.6, -thickness / 2), (0.04, 1.8, thickness), tape, 0.01)
+        box("Tape on the box", (side * (half + 0.45), -6.45, box_top + 0.02), (0.9, 1.8, 0.04), tape, 0.01)
+
+    # The checks above use the start mark. In the picture the marble waits on the level table.
+    marble.parent = None
+    marble.location = (*d["marble_rest"], radius)
 
     surface = material("Pale mist tabletop", (0.61, 0.73, 0.77), (12, 12, 12), 0.012, 0.74)
     box("Table", (0, 0, -1), (150, 150, 2), surface, 0.24)

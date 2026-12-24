@@ -1,29 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104" stroke-linecap="round" stroke-linejoin="round">
-<rect x="2" y="2" width="240" height="100" rx="12" fill="#eff6f9"/>
-<path d="M48.4 47.1L71.8 90.1L122 48.7L172.2 90.1L195.6 47.1" fill="none" stroke="#8aa0ad" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="48.4" cy="47.1" r="10" fill="#e0442f" stroke="#183650" stroke-width="2.5"/>
-<circle cx="45.2" cy="43.9" r="3" fill-opacity="0.45"/>
-<circle cx="71.8" cy="90.1" r="10" fill="#f7c11f" stroke="#183650" stroke-width="2.5"/>
-<circle cx="68.6" cy="86.9" r="3" fill-opacity="0.45"/>
-<circle cx="122" cy="48.7" r="10" fill="#2e7fd6" stroke="#183650" stroke-width="2.5"/>
-<circle cx="118.8" cy="45.5" r="3" fill-opacity="0.45"/>
-<circle cx="172.2" cy="90.1" r="10" fill="#2a9d4f" stroke="#183650" stroke-width="2.5"/>
-<circle cx="169" cy="86.9" r="3" fill-opacity="0.45"/>
-<circle cx="195.6" cy="47.1" r="10" fill="#f08a2c" stroke="#183650" stroke-width="2.5"/>
-<circle cx="192.4" cy="43.9" r="3" fill-opacity="0.45"/>
-<text x="14" y="26" text-anchor="start" fill="#183650" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">0 cm</text>
-<rect x="258" y="2" width="240" height="100" rx="12" fill="#eff6f9"/>
-<path d="M293.1 47.1L362.3 86.2L378.9 47.6L418.2 45.8L437.5 80.5" fill="none" stroke="#8aa0ad" stroke-width="2" stroke-dasharray="4 4"/>
-<circle cx="293.1" cy="47.1" r="10" fill="#e0442f" stroke="#183650" stroke-width="2.5"/>
-<circle cx="289.9" cy="43.9" r="3" fill-opacity="0.45"/>
-<circle cx="362.3" cy="86.2" r="10" fill="#f7c11f" stroke="#183650" stroke-width="2.5"/>
-<circle cx="359.1" cy="83" r="3" fill-opacity="0.45"/>
-<circle cx="378.9" cy="47.6" r="10" fill="#2e7fd6" stroke="#183650" stroke-width="2.5"/>
-<circle cx="375.7" cy="44.4" r="3" fill-opacity="0.45"/>
-<circle cx="418.2" cy="45.8" r="10" fill="#f08a2c" stroke="#183650" stroke-width="2.5"/>
-<circle cx="415" cy="42.6" r="3" fill-opacity="0.45"/>
-<circle cx="437.5" cy="80.5" r="10" fill="#2a9d4f" stroke="#183650" stroke-width="2.5"/>
-<circle cx="434.3" cy="77.3" r="3" fill-opacity="0.45"/>
-<text x="270" y="26" text-anchor="start" fill="#183650" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">20 cm</text>
-<path d="M250 8V96" fill="none" stroke="#C1D5DD" stroke-width="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Walking left: the near tree shifts more than the far house</title>
+  <rect x="0" y="0" width="242" height="112" rx="10" fill="#EFF6F9"/>
+  <rect x="258" y="0" width="242" height="112" rx="10" fill="#EFF6F9"/>
+  <path d="M8 66H234M266 66H492" fill="none" stroke="#9DB8A5" stroke-width="3"/>
+  <rect x="100" y="34" width="42" height="32" rx="0" fill="#F6E7B0" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M94 34L121 12L148 34Z" fill="#E0745C" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="116" y="48" width="11" height="18" rx="0" fill="#A8683C" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="55" y="62" width="10" height="30" rx="1" fill="#A8683C" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M38.0 64.0C24.0 44.0 42.0 14.0 60.0 16.0C78.0 14.0 96.0 44.0 82.0 64.0Z" fill="#5FB878" stroke="#1F6B45" stroke-width="2"/>
+  <rect x="384" y="34" width="42" height="32" rx="0" fill="#F6E7B0" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M378 34L405 12L432 34Z" fill="#E0745C" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="400" y="48" width="11" height="18" rx="0" fill="#A8683C" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="459" y="62" width="10" height="30" rx="1" fill="#A8683C" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M442.0 64.0C428.0 44.0 446.0 14.0 464.0 16.0C482.0 14.0 500.0 44.0 486.0 64.0Z" fill="#5FB878" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M326 98L420 98M410.9 91.79L420 98L410.9 104.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M344 24L370 24M360.9 17.79L370 24L360.9 30.21" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

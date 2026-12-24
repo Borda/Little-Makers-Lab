@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: woven-stick-chain
 views:
-  preview: { position: [1, -22, 38], target: [0, 0, 0], scale: 34, size: [1440, 880] }
-  lab: { position: [1, -20, 42], target: [0, 0, 0], scale: 34, size: [1440, 590] }
-minutes: 15
+  preview: { position: [1, -22, 38], target: [0, 0, 0], scale: 30, size: [1440, 880] }
+  lab: { position: [1, -20, 42], target: [0, 0, 0], scale: 31, size: [1440, 590] }
+minutes: 20
 age: 7–12
+next: ball-transfer
 difficulty: easy
 verification: geometry
 layout: card

@@ -1,43 +1,65 @@
 title: Fans with varied folds
-question: 🔮 Predict – Which fan moves the feather more?
+question: 🔮 Predict – Which blows the feather further, a fan with narrow or wide pleats?
 materials:
   - item: 📄 2 identical A5 sheets
   - item: 🟨 Tape and 1 clean feather
-    alternative: tissue
+    alternative: a scrap of tissue
 tools:
   - item: 📏 30 cm ruler and ✏️ pencil
 steps:
-  - 🧑 An adult rules lines 1.5 cm apart on sheet one, 3 cm on sheet two. Fold each like an accordion.
-  - 🟨 Pinch and tape 3 cm at one end. Open both fans to a width of 15 cm.
-  - Indoors, out of draughts, put the feather on a smooth table beside a tape start mark. 🧑 An adult holds the ruler. Hold the fan upright just above the table, 15 cm from the feather, and wave 10 cm towards it.
-  - Measure the feather's travel in cm. Reset it. Wave the other fan at the same speed, then the first again.
+  - Rule lines 15 mm apart on one sheet, 30 mm on the other. Fold each into a zigzag.
+  - 🟨 Squeeze the pleats and wrap 3 cm in tape. That is the handle. Open the other end to 15 cm.
+  - Indoors, out of draughts, tape three marks on a table at 0, 10 and 15 cm. Put the feather just past the last. Guess its travel. Hold the fan handle up, just above the table. Wave once from 0 to 10 cm.
+  - ✅ Measure from the last mark to the feather. Put it back. Try fan two at the same speed, then the first again.
 rows: [Pleat, My guess, Travel (cm)]
-variants: [1.5 cm, 3 cm, 1.5 cm again]
-reason: The stroke pushes air, and the air pushes the feather. Pleats stiffen paper like the ridges in cardboard. A bending fan may push air less. Which bent less in your hand?
-help: Rule the fold lines. Hold the ruler along the stroke. Keep the feather away from mouths. Stop if the fan touches it.
+variants: [15 mm, 30 mm, 15 mm again]
+reason: The fan pushes the air ahead of it and the air nudges the feather. A sheet bends against the air. Pleats stiffen it. Was your guess right? Find pleats inside corrugated cardboard too.
+help: Keep the feather away from mouths. Clear space for the wave. Hold the ruler if ruling is tricky.
 challenges:
-  - Call out if the feather reached its goal.
-  - How many cm ahead was the better fan?
-  - Predict travel from 20 cm.
+  child: Open the same fan to just 10 cm. How much does the travel change?
+  teen: Fold a third fan from a new sheet. Choose its pleats and test your guess.
+easier: Fold just the wide fan and send the feather over a line.
+next: Your fan can send a draught through a little house.
 how: 🛠️ Fold two fans
 why: 💡 Understand moving air
-test: 🧪 Point to the feather’s target
+test: 🧪 Move the feather
 improve: 🚀 Improve the test
 gap: Open width
 construction:
   - [
-      "Count the strips",
-      "Lay two A5 sheets long edge towards you. 🧑 An adult rules lines every 15 mm on the first sheet and every 30 mm on the second. Count the strips. Twice as many on the first?",
+      "Rule the lines",
+      "Lay both sheets with the long edge towards you. Make pencil marks along the top and bottom edges. Space them 15 mm apart on one sheet and 30 mm apart on the other. On your ruler that is one and a half centimetres and 3 cm. Join the marks with straight lines.",
     ]
   - [
-      "Alternate the folds",
-      "Fold the first strip towards you. Turn the sheet over and fold the next strip towards you. Repeat to the end. Look for a zigzag from the side. Fold the other sheet too.",
+      "Fold the first strip",
+      "Take the sheet with the wide strips. Fold the end strip over onto the sheet along the line. Run your finger along the crease.",
     ]
   - [
-      "Tape the handles",
-      "Squeeze the pleats into a narrow stack. Measure 3 cm from one end. Wrap tape tightly around just that part. Make the other fan’s handle the same way.",
+      "Turn and fold the next",
+      "Turn the sheet over. The folded strip is now underneath. Follow its edge and fold both strips back onto the sheet. Keep turning the sheet and folding the next strip. Finish at the last one.",
     ]
   - [
-      "Check the span",
-      "Spread the loose ends of both fans. Measure across the outer corners of each. Adjust each to 15 cm. Keep the handles tightly wrapped. Predict travel when the fan starts 5 cm further away. Reset the feather to the start. Hold the same fan 20 cm from the feather and move it 10 cm towards it at the same speed. Compare travel in cm.",
+      "Check the zigzag",
+      "Loosen the pleats and look at the edge. Can you see a zigzag? Fold the other sheet the same way. You can count 7 wide strips and 14 narrow ones.",
+    ]
+  - [
+      "Make the handles",
+      "Squeeze the zigzag back together. Measure 3 cm at one end and wrap it tightly in tape. Leave the rest free. Do the same with the other zigzag.",
+    ]
+  - [
+      "Open the fan",
+      "Hold the two outer corners and pull them apart. Stop when they are 15 cm apart. Open the other fan the same way. Check the opening before every wave.",
+    ]
+  - [
+      "Set up the track",
+      "Stick three strips of tape on a smooth table at 0, 10 and 15 cm. Put the feather just past the third and keep it away from your mouth. Hold the fan by its handle over the first mark, wide side facing the feather. Wave and stop at the second mark. 💡 Did the fan touch the feather? That try does not count. Put the feather back and wave again.",
+    ]
+checks:
+  - [
+      "The pleats are crooked",
+      "Unfold the sheet and find the lines. Fold exactly along them and run a finger along each crease.",
+    ]
+  - [
+      "The feather did not move",
+      "Hold the fan lower, just above the table. Point its wide side straight at the feather.",
     ]

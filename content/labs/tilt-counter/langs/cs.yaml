@@ -1,25 +1,26 @@
 title: Počítadlo náklonů
-question: 🔮 Odhadni – Kolik bodů získáš při jednom dlouhém náklonu?
+question: 🔮 Odhadni – Nakloníš desku a držíš ji. Kolik bodů počítadlo přidá?
 materials:
-  - item: 📄 1 list A4 na karty
+  - item: 📄 1 list A4 na karty a proužek
     alternative: tenký karton
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka, modrá a červená pastelka
 steps:
-  - 🧑 Vystřihni 5 karet po 5 × 5 cm. Na líc nakresli vodorovnou desku, na rub nakloněnou.
-  - "Na stole slož řadu 1. Na proužek nakresli obě polohy. Prst dej na vodorovnou. Ze stavu 0 odhadni skóre."
-  - Čti zleva. Přičti bod, jen když je pod prstem vodorovná deska a na kartě je šikmá deska. Pak přesuň prst na polohu z karty. Zapiš stav bodů.
-  - ✅ Porovnej body s tipem. Zkus další řady. Vždy začni od nuly s prstem na vodorovné desce.
+  - Vystřihni 5 karet 5 × 5 cm a proužek 14 × 5 cm. Na karty nakresli rovnou desku, na rub šikmou. Na proužek obě.
+  - Slož řadu A z obrázku dole, dlouhý náklon. Zapiš tip pro A, B i C. Na proužku dej prst pod rovnou.
+  - Čti karty zleva. Je prst pod rovnou a karta šikmá? Nakresli na proužek tečku, to je bod. Po každé kartě dej prst pod stejnou desku, jakou má karta.
+  - ✅ Zapiš počet teček a porovnej ho s tipem. Tečky škrtni, prst vrať pod rovnou. Zkus řadu B, pak C.
 rows: [Řada, Můj tip, Body]
-variants: ["1", "2", "3"]
-reason: Prst drží minulou polohu, takže stejný náklon znovu neboduje. Dlouhé stisknutí tlačítka se dá stejně spočítat jako jeden stisk.
-help: Podle potřeby pomozte s nůžkami. Použijte rovný stůl.
+variants: [A, B, C]
+reason: "Vyšel ti tip? U další šikmé karty už prst čeká pod šikmou, takže bod nepřibude. Stejně může přístroj spočítat dlouhý stisk tlačítka jen jednou."
+help: Podle potřeby pomozte s nůžkami. Po stříhání je ukliďte.
 challenges:
-  - "Tleskni za každý bod."
-  - "Která řada má nejvíc začátků náklonu?"
-  - "Tipni skóre šikmých karet spolu a oddělených rovnou. Začni na 0."
+  child: "V řadě A otoč na rovnou druhou kartu, pak místo ní první. O kolik bodů se výsledky liší?"
+  teen: "Změň pravidlo: bod dej za návrat ze šikmé na rovnou. Tipni body pro A, B i C a ověř je."
+easier: Nakloň se do strany a chvíli drž. Za každý nový náklon tleskni.
+next: Co udělá dlouhý stisk s papírovým semaforem?
 how: 🛠️ Připrav karty
 test: 🧪 Zkus počítat
 why: 💡 Pochop, kdy bod přibude
@@ -27,18 +28,32 @@ improve: 🚀 Vylepši pravidlo
 gap: Jedna karta
 construction:
   - [
-      "Rozměř pět karet",
-      "Polož list A4 na výšku. Podél delší hrany narýsuj pruh široký 5 cm. Od rohu udělej na obou stranách pruhu značku po každých 5 cm až do 25 cm.",
+      "Narýsuj karty a proužek",
+      "Polož list A4 na šířku. Podél horní hrany narýsuj 📏 pruh dlouhý 25 cm a široký 5 cm. Rozděl ho po 5 cm na pět karet. Pod něj narýsuj proužek 14 × 5 cm. Má každá karta všechny strany 5 cm?",
     ]
   - [
-      "Odděl čtverce",
-      "Spoj protější značky pravítkem. 🧑 Vystřihni pět čtverců, podle potřeby s dospělým. Polož je na sebe. Sedí všechny rohy na sobě?",
+      "Vystřihni díly",
+      "Nejdřív vystřihni ✂️ celý dlouhý pruh. Pak z něj odstřihni pět karet. Nakonec vystřihni proužek a nůžky odlož. Polož karty na sebe. Sedí rohy na sobě?",
     ]
   - [
-      "Nakresli obě polohy",
-      "Na každou kartu nakresli čáru rovnoběžnou s dolním okrajem. Obrať kartu jako stránku v knize. Na rub nakresli čáru, která stoupá doprava.",
+      "Nakresli obě desky",
+      "Na kartu nakresli 🌈 modře vodorovnou čáru. To je rovná deska. Obrať kartu jako stránku v knize. Na rub nakresli červeně čáru, která stoupá doprava. To je šikmá deska. Připrav tak všech pět karet.",
     ]
   - [
-      "Připrav první řadu",
-      "Rozlož pět karet na stole a otoč je podle řady 1. Ze zbytku papíru vystřihni proužek 14 × 4 cm. Vlevo na něj nakresli obě polohy. Vpravo nech místo na body.",
+      "Připrav proužek",
+      "Vlevo na proužek nakresli vedle sebe modrou rovnou a červenou šikmou desku. Vpravo nech místo na tečky ✏️ tužkou. Ukazováček dej pod rovnou desku. Teď si proužek pamatuje minulou polohu.",
     ]
+  - [
+      "Rozhodni o bodu",
+      "Podívej se na první kartu zleva. Je prst pod rovnou deskou a karta ukazuje šikmou? Náklon právě začal. Druhou rukou nakresli vpravo na proužek tečku. V každém jiném případě tečku nekresli.",
+    ]
+  - [
+      "Posuň prst",
+      "Posuň prst pod stejnou desku, jakou ukazuje karta. Když už tam je, nech ho tam. Pak čti další kartu a znovu rozhodni o bodu. Skonči po páté kartě. Ukazuje prst stejnou desku jako poslední karta?",
+    ]
+checks:
+  - [
+      Karta je šikmá a prst zůstal pod rovnou,
+      "Posouvej prst po každé kartě. Tečky škrtni, prst vrať pod rovnou desku a začni řadu znovu.",
+    ]
+  - [Rovná deska stojí svisle, "Otoč kartu na stole o čtvrt otáčky. Modrá čára má ležet vodorovně jako na proužku."]

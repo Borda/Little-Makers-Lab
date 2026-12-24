@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="103" viewBox="0 0 320 103" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="1" y="1" width="318" height="101" rx="11" fill="#EBF4F4"/>
-  <!-- Edge-on detail exaggerates sheet thickness to show one leaf at a time. -->
-  <g stroke-width="4" fill="none">
-    <path d="M18 61H97L113 55H207M18 57H97L113 45H207M18 53H97L113 35H207M18 49H97L113 25H207" stroke="#237E93"/>
-    <path d="M302 61H223L207 50H113M302 57H223L207 40H113M302 53H223L207 30H113M302 49H223L207 20H113" stroke="#BC6D34"/>
-  </g>
-  <g fill="#1B668D">
-    <path d="M76 28H40V22L25 32L40 42V36H76Z"/>
-    <path d="M244 28H280V22L295 32L280 42V36H244Z"/>
-  </g>
-  <path d="M113 63V77M207 58V77M117 72H203" fill="none" stroke="#1B668D" stroke-width="2"/>
-  <path d="M113 72 120 68V76ZM207 72 200 68V76Z" fill="#1B668D"/>
-  <text x="160" y="93" fill="#1B668D" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">8 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 110" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pulling presses the slanting leaves together</title>
+  <rect x="0" y="0" width="320" height="110" rx="10" fill="#EFF6F9"/>
+  <path d="M32 61.0H88L110 76.0H210" fill="none" stroke="#237E93" stroke-width="4"/>
+  <path d="M288 61.0H232L210 70.0H110" fill="none" stroke="#BC6D34" stroke-width="4"/>
+  <path d="M32 57.0H88L110 64.0H210" fill="none" stroke="#237E93" stroke-width="4"/>
+  <path d="M288 57.0H232L210 58.0H110" fill="none" stroke="#BC6D34" stroke-width="4"/>
+  <path d="M32 53.0H88L110 52.0H210" fill="none" stroke="#237E93" stroke-width="4"/>
+  <path d="M288 53.0H232L210 46.0H110" fill="none" stroke="#BC6D34" stroke-width="4"/>
+  <path d="M32 49.0H88L110 40.0H210" fill="none" stroke="#237E93" stroke-width="4"/>
+  <path d="M288 49.0H232L210 34.0H110" fill="none" stroke="#BC6D34" stroke-width="4"/>
+  <path d="M66 28L30 28M39.08 34.21L30 28L39.08 21.79" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M254 28L290 28M280.9 21.79L290 28L280.9 34.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M160 7L160 26M165.1 18.57L160 26L154.9 18.57" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M160 103L160 84M154.9 91.43L160 84L165.1 91.43" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

@@ -1,27 +1,51 @@
 title: Síta na zrna
 question: 🔮 Odhadni – Co zůstane v cedníku a v sítu? Co propadne až na tác?
 materials:
-  - item: 🟤 6 oblázků a 6 suchých fazolí
+  - item: 🪨 4 oblázky a 8 suchých fazolí
   - item: 🍚 6 zrnek rýže
+  - item: 📄 3 papírky na písmena
 tools:
-  - item: 🥣 Cedník (asi 1 cm) a síto (asi 4 mm)
+  - item: 🥅 Cedník a síto
+    detail: díry asi 1 cm a 4 mm
+    alternative: papírové talíře, díry propíchne dospělý
   - item: 🍽️ Tác a 3 misky
   - item: ✏️ Tužka
 steps:
-  - 🧑 Zkus každý kus i na hraně. Oblázek zůstane v cedníku. Fazole jím projde, ale zůstane v sítu. Rýže projde oběma. Kus, který neprojde zkouškou, vyměň.
-  - Vyber zrno. Zapiš tip pro cedník, síto i tác. Smíchej 18 kusů. Prosej je cedníkem nad tácem.
-  - Cedník vysyp do A. Směs z tácu přesyp do síta. Prosij ji nad prázdným tácem. Síto vysyp do B, tác do C.
-  - ✅ Zapiš počty. Smíchej všechny tři skupiny a znovu je prosij ve stejném pořadí. Vyšlo 6 kusů v každé skupině a 18 dohromady?
-rows: [Kde zrna zbyla, Poprvé, Podruhé]
+  - Napiš na papírky A, B, C a dej je k miskám. Do C nasyp všechny kusy. Nic nedávej do pusy. Zapiš tip, kolik jich kde bude.
+  - Cedník polož na tác, nasyp do něj směs. Zvedni ho 3 cm nad tác a 10× zlehka zatřes. Co v něm zůstalo, vysyp do A.
+  - Polož na tác síto a dej do něj kusy z tácu. Zatřes stejně. Co zůstalo, dej do B. Co propadlo, dej do C.
+  - ✅ Spočítej kusy v miskách a zapiš výsledek. Je jich dohromady 18? Když ne, hledej na tácu.
+rows: [Kde kusy skončily, Můj tip, Výsledek]
 variants: [A · Cedník, B · Síto, C · Tác]
-reason: Otvorem projde zrno, které se do něj vejde. Větší zrno zůstane na sítu, takže můžeš směs roztřídit. Podobně se třídí zlomky kukuřice.
-help: Pomozte vybrat síta a zrna. Zrna nejezte a držte je mimo dosah batolat. Rozsypaná hned sesbírejte.
+reason: Kus propadne, jen když se vejde do otvoru. Oblázek je širší než otvor cedníku, proto zůstal. Fazoli zadrželo až síto. Vyšel ti tip? Cedník takhle zadrží i těstoviny.
+help: Předem zkuste kusy i na hraně. Cedník zadrží jen oblázky, síto i fazole. Jiné vyměňte. Zrna nejezte, držte je od batolat, rozsypaná hned seberte.
 challenges:
-  - Ukaž misku svého zrna.
-  - Liší se počty v A a C? O kolik?
-  - Otoč pořadí sít. Tipni a ověř počty.
-how: 🛠️ Připrav síta
+  child: Smíchej kusy a prosej je znovu. O kolik se liší počty?
+  teen: Začni sítem, pak vezmi cedník. Tipni nové počty a ověř je.
+easier: Smíchej jen oblázky s rýží a rozděl je cedníkem.
+next: Zrna už roztřídíš. Kterou půdou proteče voda?
+how: 🛠️ Připrav směs a prosej ji
 why: 💡 Pochop síta
 test: 🧪 Změř složení směsi
 improve: 🚀 Vylepši měření
 gap: Otvory sít
+construction:
+  - [
+      "Nasyp směs do cedníku",
+      "Cedník polož doprostřed tácu. Jednou rukou ho drž za držadlo. Druhou rukou do něj vysyp misku C. Je miska prázdná?",
+    ]
+  - [
+      "Zatřes nad tácem",
+      "Zvedni cedník 3 cm nad tác. Desetkrát jím krátce pohni tam a zpátky. Spadly všechny propadlé kusy na tác?",
+    ]
+  - [
+      "Vysyp zbytek do misky A",
+      "Přenes cedník nad misku A. Nakláněj ho, dokud kusy nesklouznou dolů. Je cedník prázdný?",
+    ]
+  - [
+      "Přendej kusy z tácu do síta",
+      "Polož síto na tác. Kusy z tácu do něj přendej prsty. Pak zatřes jako na obrázku 2. Co zůstalo v sítu, vysyp do B. Co leží na tácu, dej do C. Je tác prázdný?",
+    ]
+checks:
+  - ["Kus uvízl v otvoru", "Drž cedník nad tácem. Prstem kus zespodu vytlač zpátky a znovu 10× zatřes."]
+  - ["Kusy vyskočily vedle tácu", "Vrať je tam, odkud vypadly. Třes níž a pomaleji."]

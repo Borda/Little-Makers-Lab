@@ -1,18 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="140" viewBox="0 0 500 140">
-  <rect x="17" y="8" width="466" height="124" rx="4" fill="#e4edcf" stroke="#74915a" stroke-width="2.5"/>
-  <path d="M18 53H482V86H18Z" fill="#dbe0e2"/>
-  <path d="M18 53H482M18 86H482" stroke="#5d6871" stroke-width="2"/>
-  <g fill="none" stroke="#35653c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M58 25L47 38V53M119 25L103 39V53M215 24L224 37V53M247 25L250 39V53M280 25L275 40V53M386 25L380 42V53M411 25L399 41V53M457 25L450 39V53"/>
-    <path d="M54 86V99L41 115M113 86V102L127 115M225 86V99L216 115M250 86V103L244 115M272 86V99L287 115M369 86V99L356 115M397 86V100L401 115M444 86V101L459 115"/>
-    <path d="M47 54L54 86M103 54L113 86M224 54L225 86M250 54V86M275 54L272 86M380 54L369 86M399 54L397 86M450 54L444 86" stroke-width="2" stroke-dasharray="4 4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" stroke-linecap="round" stroke-linejoin="round">
+  <title>A trail joined at both ends and a trail joined at one end</title>
+  <g transform="translate(125 70)">
+    <rect x="-108" y="-62" width="216" height="124" rx="6" fill="#D5E6B5"/>
+    <rect x="-108" y="-22" width="216" height="44" rx="0" fill="#FFFFFF"/>
+    <path d="M-108 -22H108M-108 22H108" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+    <rect x="-27.5" y="-33" width="55" height="66" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2.5"/>
+    <path d="M8 -58L0 -44V-33" fill="none" stroke="#1F6B45" stroke-width="4"/>
+    <path d="M0.0 -30.0L0.0 -22.2M0.0 -16.2L0.0 -8.4M0.0 -2.4L0.0 5.4M0.0 11.4L0.0 19.2M0.0 25.2L0.0 33.0" fill="none" stroke="#1F6B45" stroke-width="4" stroke-linecap="butt"/>
+    <path d="M0 33V44L-8 58" fill="none" stroke="#1F6B45" stroke-width="4"/>
   </g>
-  <g fill="#e4edcf" stroke="#7f8e71" stroke-width="1">
-    <rect x="96" y="12" width="26" height="23" rx="4"/>
-    <rect x="237" y="12" width="26" height="23" rx="4"/>
-    <rect x="378" y="12" width="26" height="23" rx="4"/>
+  <g transform="translate(375 70)">
+    <rect x="-108" y="-62" width="216" height="124" rx="6" fill="#D5E6B5"/>
+    <rect x="-108" y="-22" width="216" height="44" rx="0" fill="#FFFFFF"/>
+    <path d="M-108 -22H108M-108 22H108" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+    <rect x="-27.5" y="-33" width="55" height="66" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2.5"/>
+    <path d="M-3 -58L-11 -44V-33" fill="none" stroke="#1F6B45" stroke-width="4"/>
+    <path d="M-60.5 24V44L-68.5 58" fill="none" stroke="#1F6B45" stroke-width="4"/>
+    <path d="M-69.5 -10l18 18m0 -18l-18 18" fill="none" stroke="#BC3B25" stroke-width="5"/>
   </g>
-  <text x="109" y="31" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23" fill="#153449">A</text>
-  <text x="250" y="31" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23" fill="#153449">B</text>
-  <text x="391" y="31" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23" fill="#153449">C</text>
 </svg>

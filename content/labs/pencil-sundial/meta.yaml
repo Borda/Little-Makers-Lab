@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: pencil-sundial
 views:
   preview: { position: [10, -70, 52], target: [0, 0, 0.8], scale: 37, size: [1440, 880] }
   lab: { position: [7, -70, 49], target: [0, 0, 0.6], scale: 36.5, size: [1440, 620] }
 minutes: 40
 age: 7–12
+next: tilted-seasons
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 8 cm
 comparison: drawings/marks.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

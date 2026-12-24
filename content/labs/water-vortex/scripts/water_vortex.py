@@ -4,7 +4,7 @@ Purpose: Let the illustrator show the water surface from the side and verify ass
 Scope: Read centimetres from out/geometry.json and model water surfaces around the same mean depth.
     Shapes are static illustrations for observations of a stirred bowl, with no speed or timing assigned to a pose.
 Usage: Run make model water-vortex or make render water-vortex from the project root.
-Outputs: Add the bowl, spoon, tray, paper and strongest illustrative dip to the shared studio. Log each pose's
+Outputs: Add the bowl, spoon, tray, paper and still water to the shared studio. Log each pose's
     mesh volume, dip and rim clearance.
 Failure: Raise ValueError when water crosses the bowl edges, its volume changes or accessories do not fit.
 Used by: The shared Blender studio for model checks and illustrated editions.
@@ -116,7 +116,8 @@ def _spoon(length, width, finish):
 
 
 def assemble() -> None:
-    """Check all teaching poses and retain the strongest dip in the opening view."""
+    """Check all teaching poses and keep still water in the opening view, so the picture does not answer the
+    question."""
     d = dimensions()
     r, h, wall = d["bowl_radius"], d["bowl_height"], d["wall"]
     tray_x, tray_y = d["tray"]
@@ -141,7 +142,8 @@ def assemble() -> None:
     ]
     _lathe("Clear bowl", bowl_profile, plastic)
     blue = material("Blue water", (0.055, 0.42, 0.64), (1, 1, 1), 0, 0.18)
-    liquid(blue, ripple=0.012)
+    # A stronger tint than real water keeps the still level legible through two clear walls.
+    liquid(blue, (0.36, 0.72, 0.9), ripple=0.012, transmission=0.9)
     for index, dip in enumerate(d["dip_depths"]):
         surface = _water_pose(r - 0.012, wall, d["water_depth"], dip, h, blue)
         if index:
@@ -166,7 +168,15 @@ def assemble() -> None:
         box("Tray lip", (sign * (tray_x / 2 - 0.18), 0, 0.25), (0.36, tray_y, 0.5), tray, 0.12)
         box("Tray lip", (0, sign * (tray_y / 2 - 0.18), 0.25), (tray_x - 0.72, 0.36, 0.5), tray, 0.12)
     paper = material("Paper backdrop", (0.97, 0.93, 0.83), (15, 15, 15), 0.001)
-    box("Paper", (_BOWL_X, 9.0, 5.25), (19, 0.09, 10.5), paper, 0.02)
+    paper_x, paper_z = d["paper"]
+    paper_y = _BOWL_Y + outer + 0.6
+    front = paper_y - d["paper_foot"]
+    if paper_y >= tray_y / 2 - 0.4 or front >= _BOWL_Y + outer - 1 or abs(_BOWL_X) + paper_x / 2 >= tray_x / 2 - 0.4:
+        raise ValueError("The paper must stand on the tray with its foot at least 1 cm under the bowl")
+    print(f"Paper foot reaches {_BOWL_Y + outer - front:.2f} cm under the bowl.")
+    box("Paper", (_BOWL_X, paper_y, paper_z / 2), (paper_x, 0.09, paper_z), paper, 0.02)
+    # The two layers of the foot are too thin to lift the bowl visibly.
+    box("Paper foot", (_BOWL_X, (paper_y + front) / 2, 0.01), (paper_x, d["paper_foot"], 0.04), paper, 0)
     table = material("Warm tabletop", (0.65, 0.47, 0.32), (3, 10, 4), 0.009)
     box("Table", (0, 0, -0.97), (300, 300, 1), table, 0)
     light((-20, -27, 38), (0, 0, 3), 9000, 27)

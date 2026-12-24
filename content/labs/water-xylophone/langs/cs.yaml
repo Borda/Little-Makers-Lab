@@ -1,49 +1,52 @@
 title: Vodní xylofon
-question: 🔮 Odhadni – Která sklenička zahraje nejhlubší tón?
+question: 🔮 Odhadni – Tři stejné sklenice, jiná voda. Která zahraje nejhlubší tón?
 materials:
-  - item: 💧 225 ml vody
+  - item: 💧 Voda
+    detail: asi 600 ml
+  - item: 🟨 Papírová páska
+    detail: 2 kousky, asi 3 cm
+  - item: 🧽 1 hadřík
 tools:
-  - item: 🥛 3 stejné pevné sklenice
-    detail: min. 200 ml
-  - item: 🥄 1 dřevěná lžička
-  - item: 🥛 1 odměrka
-    alternative: kuchyňská váha
-  - item: ✏️ 1 tužka
+  - item: 🥛 3 stejné rovné sklenice
+    detail: 200–300 ml
+  - item: 🫗 1 malý džbánek
+    alternative: odměrka
+  - item: ✏️ 1 dřevěná tužka bez gumy, 📏 1 pravítko
 steps:
-  - 🧑 S dospělým postav prázdné skleničky na stůl. Dřevěnou lžičkou ťukni do každé. Znějí podobně?
-  - 🧑 S dospělým odměř do skleniček 0, 75 a 150 ml vody. Na váze je to 0, 75 a 150 g.
-  - Zapiš tipy (1 je nejhlubší). Lžičkou zlehka ťukni do každé skleničky na stejném místě.
-  - Vyber tón jako signál k otevření brány. Nech tóny doznít. Ke každému objemu zapiš pořadí tónu, od nejhlubšího.
-rows: [Voda (ml), Můj tip, Pořadí tónu]
-variants: ["0", "75", "150"]
-reason: Když ťukneš, sklo se chvěje. Voda u stěny se chvěje s ním a zatěžuje ho. Proto plnější sklenice kmitá pomaleji a zní hlouběji.
-help: U stolu pomozte s vodou. Použijte sklo bez vad. Při rozlití zastavte a utřete vodu. Jen voda. Hladké okraje plechovek zkontrolujte a přelepte páskou.
+  - 🧑 Dospělý vybere tři sklenice bez prasklin. Postav je 4 cm od sebe. Tupým koncem tužky jemně ťukni zboku pod okraj každé. Znějí stejně?
+  - První nech prázdnou. Na druhou nalep pásku 3 cm pod okraj, na třetí 1 cm pod okraj.
+  - Nalij vodu až k hornímu kraji pásky. Rozlitou vodu hned utři. Zapiš tipy, 1 je nejhlubší tón.
+  - ✅ Ťukni do každé stejně jemně, vždy těsně pod okraj. Počkej, až tón zmizí. Zapiš pořadí. Prasklo sklo? Nesahej na něj, zavolej dospělého.
+rows: [Voda, Můj tip, Pořadí tónu]
+variants: [Žádná, 3 cm pod okraj, 1 cm pod okraj]
+reason: Ťuknutí rozechvěje sklo. Voda u stěny se chvěje s ním a přitěžuje ho, takže plnější sklenice kmitá pomaleji a zní hlouběji. Vyšel ti tip? Ťukni doma do prázdného hrnku a pak do hrnku s vodou.
+help: Vyberte pevné sklo. U lití buďte poblízku, stačí jen voda. Střepy ukliďte vy, ne holou rukou. Plechovky jen s hladkým přelepeným okrajem.
 challenges:
-  - Zabroukej tón pro otevření brány.
-  - Změní se pořadí tónů pozpátku?
-  - 🧑 Kam patří 100 ml? Nahraď 75 ml. Ťukej stejně.
+  child: Seřaď sklenice podle tónu. Mezi kterými dvěma je větší skok?
+  teen: Nech ve druhé jen 2 cm vody u dna. Tipni, které sklenici se tón podobá.
+easier: Mladší pomocník ťuká a ty se zavřenýma očima hádáš sklenici.
+next: Sklenice zněly volně. Umíš prstem ztišit pokličku?
 how: 🛠️ Sestav xylofon
 why: 💡 Pochop výšku tónu
 test: 🧪 Seřaď tóny
 improve: 🚀 Vylaď xylofon
-gap: Voda ve skleničce
+gap: Voda pod okrajem
 construction:
   - [
-      "Stejné skleničky",
-      "🧑 S dospělým vyber tři stejné skleničky bez vad. Na stole mezi nimi nech mezery. Do každé prázdné zlehka ťukni dřevěnou lžičkou. Znějí podobně?",
+      Zkus prázdné sklenice,
+      "🧑 Dospělý zkontroluje, že sklo nemá praskliny. Postav sklenice doprostřed stolu, 4 cm od sebe. Tužku drž uprostřed. Tupým koncem jemně ťukni těsně pod okraj a hned ji oddal. Zní jedna jinak? Vyměň ji.",
     ]
   - [
-      "První hladina",
-      "🧑 Levou skleničku nech prázdnou. S dospělým odměř 75 ml vody a nalij ji do prostřední. Když se voda rozlije, zastav a utři ji.",
+      Označ hladiny,
+      "Přilož pravítko nulou dolů. U druhé sklenice posuň trojku k okraji. Horní kraj pásky nalep přesně k nule. U třetí sklenice dej k okraji jedničku a udělej totéž.",
     ]
   - [
-      "Druhá hladina",
-      "🧑 S dospělým nalij do pravé skleničky 150 ml vody. Používáš váhu? S každou prázdnou skleničkou ji vynuluj. Odvaž 75 g doprostřed a 150 g vpravo.",
+      Nalij vodu,
+      "Džbánek drž pevně a lij pomalu. Přestaň, když voda sahá k hornímu kraji pásky. První sklenice zůstane prázdná. Je stůl suchý? Můžeš ťukat.",
     ]
-  - [
-      "Kde budeš ťukat?",
-      "Podívej se na skleničky z boku. Stoupají hladiny směrem doprava? Na boku každé skleničky si vyber místo stejně daleko pod okrajem. Sklo při hraní nedrž.",
-    ]
+checks:
+  - [Sklenice se dotýkají, "Cinkají o sebe a tóny se pletou. Postav je zase 4 cm od sebe."]
+  - [Ruka drží sklenici, "Tón hned zmizí. Pusť sklo a ťukni znovu. Tužku po ťuknutí hned oddal."]
 craft_link: Plechovky
 craft_title: Plechovkový xylofon
-craft_hint: Dospělý zkontroluje a páskou přelepí hladké okraje 4 stejných čistých plechovek. Na stole nech mezery. Spolu nalijte jen vodu. Při převržení či rozlití přestaň. Rozlitou hned utři. Ťukej stejně lehce na značku. Co zní výš při 75 ml? Laď 3. podle 4. po lžičkách.
+craft_hint: Dospělý přelepí hladké okraje 3 stejných čistých plechovek (10 cm), ostré vyřadí. S ním nalij jen vodu, pravítko stojí na dně. Rozlila se nebo spadla plechovka? Přestaň a utři stůl. Ťukej tužkou pod pásku. Do prostřední přilévej, až zní jako plnější.

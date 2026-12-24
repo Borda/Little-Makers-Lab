@@ -1,10 +1,11 @@
 title: String drawing compass
-question: 🔮 Predict – What does halving the string do to the diameter?
+question: 🔮 Predict – How will the circle change when you halve the string?
 materials:
   - item: 📄 1 sheet of A4 paper
   - item: 🧶 Thin, non-stretch string
-    detail: about 10 cm
-  - item: 🟨 Piece of tape
+    detail: 10 cm
+  - item: 🟨 Masking tape
+    detail: 3 pieces, 3 cm each
 tools:
   - item: ✏️ 2 pencils
     detail: one with an eraser tip
@@ -12,37 +13,43 @@ tools:
     detail: at least 20 cm
   - item: 🖊️ Marker pen
 steps:
-  - Mark the sheet centre. Mark 4, 6 and 8 cm from one string end. Write your guesses.
-  - 🧑 An adult pins that end to the centre with the eraser. Tape the 4 cm mark above the other pencil’s tip.
-  - Draw a circle with the pencil upright and string taut. Repeat at 6 and 8 cm from the same centre.
-  - Choose an orbit for your planet. 📏 Measure across each circle through the centre. Record the diameters and compare 4 and 8 cm. ✅ Check your guess.
+  - Mark 4, 6 and 8 cm from one end of the string. Make a dot mid-sheet. Write your guesses.
+  - Tape the 4 cm mark just above a pencil’s point. 🧑 An adult presses the string end onto the dot with the other pencil’s eraser.
+  - Pull the string taut, hold the pencil upright and draw a circle. Then tape it at 6 and 8 cm. The dot stays.
+  - 📏 Measure each circle through the dot. Round to whole centimetres. ✅ Compare 4 and 8 cm.
 rows: [String (cm), Guess (cm), Diameter (cm)]
 variants: ["4", "6", "8"]
-reason: The string keeps the pencil tip equally far from the centre, so you get a circle. The diameter is two radii.
-help: Hold the eraser on the dot at the table. If the centre moves, stop and repeat. Keep the string from toddlers.
+reason: The string keeps the point equally far from the dot, so you get a circle. It fits into the diameter twice, so half the string gives half the diameter. Was your guess right? A clock hand does this too.
+help: Cut the string. At a table, hold the eraser on the dot and turn it with the string. If the dot moves, repeat. Keep the string away from toddlers.
 challenges:
-  - Orbit with your finger and show the centre.
-  - Measure across a circle another way. Same diameter?
-  - Reuse 4 cm at a new centre. Guess and measure both diameters.
+  child: Measure one circle through the dot in two directions. How far apart are the diameters?
+  teen: Mark 5 cm too. Guess the diameter and draw the circle. How far off were you?
+easier: A younger helper traces a finished circle with a finger and draws a planet on it.
+next: String has one length. How far can your arm reach?
 how: 🛠️ Build the compass
-why: 💡 Radius and diameter
+why: 💡 Understand diameter
 test: 🧪 Measure 3 diameters
 improve: 🚀 Try more
 gap: Marks
 construction:
   - [
-      "Mark the string",
-      "Lay about 10 cm of string along the ruler. Line one end up with zero. Use the marker to mark 4, 6 and 8 cm on the string. Remember which end was at zero.",
-    ]
-  - [
-      "Pin the end down",
-      "Make a dot in the middle of the sheet. Lay the zero end on it. 🧑 Ask an adult to press that end against the dot with the eraser of the first pencil.",
-    ]
-  - [
       "Tape the first mark",
-      "Hold the 4 cm mark just above the point of the second pencil. Tape the mark to the pencil. Leave the point clear to draw and the extra string loose to one side.",
+      "Lay a pencil on the table. Place the 4 cm mark just above its point. Press the tape on and fold its ends around the pencil. Leave the point clear to draw. Give a tug, the string should hold.",
     ]
   - [
-      "Pull the string taut",
-      "Rest the second pencil point on the paper. Move it away from the eraser until the string is straight. Check that both pencils stand upright and the eraser stays on the dot.",
+      "Press the end on the dot",
+      "Make a dot in the middle of the sheet. Lay the end nearest the 4 cm mark on it. 🧑 Ask an adult to press the other pencil’s eraser onto it from above. While you draw, the adult lets it turn with the string.",
+    ]
+  - [
+      "Draw the whole circle",
+      "Stand your pencil on the paper and move it away until the string is straight. Go around the eraser until the line joins up. Then move the tape to the 6 cm mark and finally to 8 cm.",
+    ]
+checks:
+  - [
+      "The line does not join",
+      "The centre moved or the eraser did not turn with the string. Make a dot on the other side of the sheet. The adult presses the string end onto it again. Draw the circle again.",
+    ]
+  - [
+      "The string sags",
+      "The line then drifts inwards. Move the point away from the eraser until the string is straight. Draw the circle again.",
     ]

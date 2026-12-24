@@ -1,25 +1,52 @@
 title: Plánek podle orientačních bodů
-question: 🔮 Odhadni – Kolikrát ze 3 pokusů trefíš cíl před natočením plánku a kolikrát po něm?
+question: 🔮 Odhadni – Jak přesně ukáže plánek k cíli, když srovnáš jen dva jiné body?
 materials:
   - item: 📄 1 list papíru
+    detail: A4
 tools:
-  - item: ✏️ Tužka
-    alternative: pastelka
+  - item: ✏️ Tužka, 📏 pravítko
+    detail: aspoň 15 cm
+  - item: 🪑 Stůl
+    alternative: hladká podlaha
 steps:
-  - 🧑 Dospělý schválí stanoviště doma či na tábořišti. Vyber dva pevné body různými směry a třetí jako cíl výpravy.
-  - Nakresli vše shora. Na stanovišti drž plánek naplocho. 🧑 Dospělý ti ho pootočí.
-  - Ukaž k cíli podle listu. 🔄 Natoč list podle obou bodů a ukaž znovu.
-  - ✅ Míří ruka na cíl? 🧑 Dospělý to posoudí. Zapiš + nebo – před i po otočení. Zkus 3 různé počáteční polohy.
-rows: [Pokus, Před, Po]
-variants: ["1", "2", "3"]
-reason: Natočený plánek leží stejně jako okolí, a tak každý směr na papíře míří i ke skutečnému místu. Jeden bod plánek natočí, druhý prozradí, jestli sedí.
+  - 🧑 Dospělý schválí místo. Polož 📄 papír na stůl. Vyber dva pevné body a cíl, každý jiným směrem a aspoň 2 m od stolu.
+  - Doprostřed papíru udělej ✏️ tečku. Papírem nehýbej a narýsuj z ní čáru k oběma bodům i k cíli.
+  - "Do každého řádku tabulky zapiš tip, jestli třetí čára trefí cíl (+), nebo mine (–). 🔄 Pootoč plánek o čtvrt otáčky."
+  - ✅ Otáčej plánek, až dvě čáry zase míří na své body. Míří třetí na cíl? Zapiš + nebo –. Zkus další řádky.
+rows: [Pootočení, Můj tip, Výsledek]
+variants: [Čtvrt otáčky, Půl otáčky, Poslepu]
+reason: Čáry se na papíře otáčejí všechny spolu. Když dvě zase míří na své body, leží plánek stejně jako okolí, a tak třetí míří k cíli. Vyšel ti tip? Takhle natočíš i plánek v zoo.
 help: Ověřte pravidla a počasí. Vyberte místo mimo provoz a vodu. Při zhoršení počasí přejděte dovnitř.
 challenges:
-  - Nakresli svou značku pro cíl.
-  - Kolik + máš před a po otočení?
-  - Tipni, zda pomůže i malá otočka. Ze stejného místa zkus malou a velkou. Zapiš + či –.
+  child: Pootoč plánek trochu. Kolik pěstí natažené ruky je mezi směrem třetí čáry a cílem? A po srovnání?
+  teen: Přejdi s plánkem 4 kroky stranou. Drž ho naplocho a srovnej první čáru. Kam míří další dvě? Tipni a ověř.
+easier: Narýsuj čáru jen k jednomu bodu a k cíli. Pak plánek pootoč a srovnej.
+next: Plánek leží správně. Teď po něm pošli figurku.
 how: 🛠️ Nakresli plánek
 why: 💡 Pochop směr
-test: 🧪 Porovnej zásahy
+test: 🧪 Najdi směr k cíli
 improve: 🚀 Vylepši plánek
-gap: Počet bodů
+gap: Body a cíl aspoň
+construction:
+  - [
+      "Zamiř pravítko",
+      "Pevné body se nehýbou. Venku to může být lavička a ukazatel, doma dveře a okno. Cílem je třeba stan nebo židle. Polož 📏 pravítko hranou přes tečku. Skloň se k tečce a dívej se podél hrany. Otáčej pravítkem, až hrana míří na první bod.",
+    ]
+  - [
+      "Narýsuj čáru",
+      "Jednou rukou přitlač pravítko i papír. Druhou veď ✏️ tužku podél hrany od tečky ven. Na konec čáry nakresli značku bodu. Stejně narýsuj čáru k druhému bodu a k cíli. Vedou z tečky tři čáry se značkami?",
+    ]
+  - [
+      "Pootoč plánek",
+      "Tečka zůstává uprostřed stolu. Okraj papíru, který máš u sebe, posuň dokola. Po čtvrt otáčce je na boku stolu, po půl otáčce naproti tobě. Poslepu zavři oči a pomalu otáčej, než napočítáš do pěti. Pak se podívej podél třetí čáry. Na co míří teď?",
+    ]
+  - [
+      "Srovnej plánek",
+      "Otáčej papír kolem tečky, až první čára míří na první bod. Na cíl se nedívej. Míří druhá čára na druhý bod? Pak papír pusť. Přilož pravítko ke třetí čáře a podívej se podél něj od tečky ven. Na co míří?",
+    ]
+checks:
+  - [
+      Jedna čára sedí a druhá míří vedle,
+      "Vrať tečku doprostřed stolu. Nepomohlo to? Narýsuj čáry znovu na druhou stranu.",
+    ]
+  - [Čáry nevedou z tečky, "Narýsuj je znovu na druhou stranu. Hrana pravítka má jít přes tečku."]

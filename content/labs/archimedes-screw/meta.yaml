@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: archimedes-screw
 views:
   preview: { position: [-34, -78, 52], target: [2, 0, 7], lens: 50, size: [1440, 880] }
   lab: { position: [-32, -80, 46], target: [2, 0, 7], lens: 54, size: [1440, 760] }
 minutes: 40
-age: 8–12
+age: 7–12
+next: water-wheel
 difficulty: advanced
 verification: geometry
 layout: card
@@ -12,3 +13,6 @@ image: drawings/cover.svg
 caption: "20"
 comparison: drawings/directions.svg
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

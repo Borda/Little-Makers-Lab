@@ -1,25 +1,26 @@
 title: Větrolam s mezerami
-question: 🔮 Odhadni – Za kterým plotem se proužek zvedne méně často?
+question: 🔮 Odhadni – Za kterým plotem zvedne vítr proužek víckrát, za plným, nebo s mezerami?
 materials:
-  - item: 📦 Karton 12 × 8 cm, 🟤 plastelína
-  - item: 📦 5 latěk 1,4 × 8 cm, 2 lišty 12 × 0,7 cm a měrka 1,25 × 8 cm
-  - item: 🧾 Ubrousek 1 × 3 cm a 🟨 páska
+  - item: 📦 Krabice od müsli, 2 plochy 18 × 18 cm
+  - item: 📄 List A4, 🟤 plastelína, 🟨 páska
+  - item: 🧾 Ubrousek 1 × 3 cm, jedna vrstva
 tools:
-  - item: ✂️ Nůžky, 📏 pravítko a ✏️ tužka
-  - item: 📦 Karton 15 × 15 cm na ovívání
+  - item: ✂️ Nůžky, 📏 pravítko 30 cm a ✏️ tužka
+  - item: 🌈 Dlouhá pastelka na stojan
 steps:
-  - 🧑 Dospělý nastříhá díly. Přilep laťky na lišty, mezery drž měrkou. Oba ploty postav do plastelíny.
-  - Do plastelíny zapíchni tužku. Přilep proužek 4 cm nad stolem, 8 cm za středem plného plotu.
-  - Bez průvanu drž vějíř jako plot, 15 cm před ním. Mávni 5× o 5 cm vpřed. Proužek vždy nech ustát.
-  - ✅ Vyber plot pro zahrádku. Zapiš počet zvednutí. Vyměň plot a znovu počítej. Zkus celkem tři dvojice měření.
+  - Nastříhej díly a slep plot s mezerami. Oba ploty postav do plastelíny.
+  - Na papír nakresli čáry 5, 15 a 23 cm od kratšího okraje. Ten je start. Papír přilep ke stolu.
+  - Na čáru 23 cm postav pastelku s proužkem. Zkus mávnutí bez plotu. Pak dej plný plot na čáru 15 cm.
+  - Vedle čáry 23 cm napiš tip 0 až 5 pro každý plot. Kartou 5× mávni od startu k čáře 5 cm. Proužek nech vždy ustát. ✅ Do řádku 1 zapiš, kolikrát vyletěl nad značku. Vyměň plot. Vyplň i řádky 2 a 3.
 rows: [Pokus, Plný, S mezerami]
 variants: ["1.", "2.", "3."]
-reason: Přes plný plot se vzduch přelije a za ním víří. Proud z mezer vír zeslabí. Tak brzdí vítr i řada stromů u pole. Co ukázal proužek?
-help: Nastříhejte laťky, lišty a měrku. Zastavte, když se plot nebo tužka nakloní.
+reason: Plný plot vítr zastaví. Vzduch se ale přelije přes okraj, stočí se dolů a víří. Mezerami část větru projde, a tak víří méně. Vítr brzdí i řada stromů. Vyšel ti tip?
+help: Rozstřihněte krabici na rovné plochy. Zavřete okna. Zbytek zvládne dítě.
+easier: Začni bez plotu. Mávej kartou a sleduj, kam proužek letí.
+next: Plot vítr brzdí. A jak rychle vítr usuší papír?
 challenges:
-  - Tipni plot, za kterým schováš zahrádku.
-  - Který plot vyhrál ve třech dvojicích?
-  - Tipni počet zvednutí dál za týmž plotem. Ovívej stejně a počítej.
+  child: Sečti tři pokusy za každým plotem. O kolik se součty liší?
+  teen: Dej pastelku 28 cm od startu. Tipni nová čísla a znovu změř oba ploty.
 how: 🛠️ Sestav dva ploty
 why: 💡 Pochop proud za plotem
 test: 🧪 Porovnej závětří
@@ -27,18 +28,29 @@ improve: 🚀 Vylepši zkoušku
 gap: Proužek za plotem
 construction:
   - [
-      "Spoj laťky s lištami",
-      "🧑 Dospělý nastříhá 5 latěk, 2 lišty a měrku. Polož lišty rovnoběžně a přilep na ně konce latěk. Krajní laťky srovnej s konci lišt. Mezery nastav měrkou.",
+      "Nastříhej díly",
+      "Z krabice vystřihni dva čtverce 18 × 18 cm. Díly si na ně narýsuj podle obrázku. Z prvního nastříhej plný plot 18 × 8 cm, 2 lišty 18 × 1 cm a 6 proužků 2 × 8 cm. Pět proužků jsou laťky, šestý je měrka. Z druhého čtverce vystřihni kartu 15 × 15 cm na mávání.",
+    ]
+  - [
+      "Slep plot s mezerami",
+      "Polož lišty 6 cm od sebe. První laťku polož přes jejich konce a přilep ji nahoře i dole. Vedle ní polož měrku a k ní přisuň další laťku. Přilep ji a měrku posuň dál. Poslední laťka končí na konci lišt.",
     ]
   - [
       "Postav oba ploty",
-      "Porovnej plot s plným kartonem 12 × 8 cm. Zatlač dolní rohy každého plotu do dvou kousků plastelíny. Oba ploty musí stát rovně.",
+      "Udělej 4 kuličky plastelíny velké jako lískový ořech. Dole je zploštni. Do dvou zatlač dolní rohy plného plotu a do dvou rohy plotu s mezerami. Oba ploty musí stát rovně. Přenášej je i s plastelínou.",
+    ]
+  - [
+      "Nakresli dráhu pro vítr",
+      "Kratší okraj papíru je start. Na obou delších okrajích naměř od startu 5, 15 a 23 cm. Stejné značky spoj čarou přes celý papír. Rohy papíru přilep ke stolu.",
     ]
   - [
       "Zavěs proužek",
-      "Postav tužku do plastelíny. Ve výšce 4 cm nad stolem přilep k tužce jen horní konec proužku z ubrousku. Dolní konec se musí volně houpat.",
+      "Udělej pátou kuličku plastelíny a dej ji doprostřed čáry 23 cm. Zatlač do ní pastelku hrotem dolů. Ve výšce 2 cm nad stolem ji ovaž páskou. To je značka. Z jedné vrstvy ubrousku ustřihni proužek 1 × 3 cm. Ve výšce 4 cm přilep jen jeho horní konec tak, aby visel volně vedle pastelky.",
     ]
   - [
-      "Srovnej sestavu",
-      "Dej plný plot mezi vějíř a tužku. Proužek je 8 cm za středem plotu, vějíř 15 cm před ním. Druhý plot dej stranou. Když se něco nakloní, zastav.",
+      "Zkus mávnutí bez plotu",
+      "Kartu drž svisle nad startem, těsně nad papírem. Rychle ji posuň k čáře 5 cm a zastav. Konec proužku má vyletět nad značku. Když nevyletí, mávni rychleji. Stejně rychle pak mávej u obou plotů.",
     ]
+checks:
+  - ["Plot se naklání", "Přestaň mávat. Přidej plastelínu k oběma dolním rohům a plot narovnej."]
+  - ["Proužek se lepí na pastelku", "Odlep ho. Přilep jen jeho horní konec, ať proužek visí celý vedle pastelky."]

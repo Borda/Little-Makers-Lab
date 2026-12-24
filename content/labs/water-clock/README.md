@@ -1,17 +1,17 @@
 # 💧 Water clock
 
-Predict the gap between each pair of minute marks, then measure how much the water level drops during each minute. Keep the same clear, straight-sided container and open outlet for all three intervals. The changing variable is the height of water over the outlet. The neighbouring float gauge tracks additions and connected vessels compare still levels.
+Predict how far the water level drops in each of three minutes, then draw a line every minute and measure the gaps. The child fills the tub about 1 cm above a start line, peels the tape off the hole and starts the stopwatch when the falling level meets the line, so one person can do the whole test. The marked strip then works as a clock without a stopwatch. Keep the same clear, straight-sided container and open outlet for all three intervals. The changing variable is the height of water over the outlet. The neighbouring float gauge tracks additions and connected vessels compare still levels.
 
 ## 📚 Sources and setup
 
 - Science World demonstrates a draining water clock. Here children mark the **falling** level inside the upper vessel, with a fixed-width body making the gaps directly comparable. [Science World](https://www.scienceworld.ca/resource/water-clock/)
 - An ideal open tank drains more slowly as the height of water above the hole falls. The marking sketch shows illustrative gaps. Hole shape, surface tension and manual timing can affect the real readings. [FizziQ water-clock activity](https://www.fizziq.org/en/activities/water-clock/)
-- Work on a level indoor table, away from electrical equipment. Cold tap water and plastic containers suit an indoor session in any weather. An adult drills and smooths the 2 mm outlet. Stand the vessel on a broad stable support, with the hole facing the bowl, and stop if water misses the bowl. [Czech State Health Institute home injury prevention](https://epoz.szu.cz/wp-content/uploads/2023/03/Prevence-%C3%BAraz%C5%AF-v-dom%C3%A1cnosti.pdf#page=17)
-- Reuse the clear plastic container, stand, plastic catch bowl and stopwatch. Tape and water are estimated at under CZK 10 per run. Borrow the marker, ruler and drill with a 2 mm bit. Costs are planning estimates, with no purchases recorded.
+- Work on a level indoor table, away from electrical equipment. Cold tap water and plastic containers suit an indoor session in any weather. An adult drills and smooths the 2 mm outlet. Stand the vessel at the edge of a broad, sturdy box, with the hole facing the bowl. Cover the hole with a finger if water misses the bowl. After the third line, stand the tub in the bowl to drain. [Czech State Health Institute home injury prevention](https://epoz.szu.cz/wp-content/uploads/2023/03/Prevence-%C3%BAraz%C5%AF-v-dom%C3%A1cnosti.pdf#page=17)
+- Reuse the clear plastic container, sturdy box, plastic catch bowl, cup, cloth and stopwatch. Tape and water are estimated at under CZK 10 per run. Borrow the marker, ruler, scissors and drill with a 2 mm bit. Costs are planning estimates, with no purchases recorded.
 
 ## 📐 Geometry
 
-The drilled mesh has a 2 mm open bore. The four model levels give illustrative gaps of 24, 20 and 17 mm. The ideal stream reach clears the inside of the bowl rim by at least 6.34 cm in these poses. A family prototype still needs to confirm visible marks and usable timing.
+The drilled mesh has a 2 mm open bore. The box measures 16 × 15 × 10 cm and the vessel stands 2.5 mm from its edge, so the stream clears it. The four model levels, checked but not shown, give illustrative gaps of 24, 20 and 17 mm. The ideal stream reach clears the inside of the bowl rim by at least 6.34 cm in these poses. A family prototype still needs to confirm visible marks and usable timing.
 
 ## 🔬 Checked science
 
@@ -20,6 +20,7 @@ The drilled mesh has a 2 mm open bore. The four model levels give illustrative g
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Dam with a sluice gate*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Synchronise the timer with the adult release and measure neighbouring marks.
 - **v2.0** — Add family play and discovery tasks to *Water clock* and revise the trial instructions.
 - **v1.2** — Add checked sources for water pressure and outflow speed.

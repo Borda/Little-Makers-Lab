@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: spoon-friction
 views:
   preview: { position: [8, -54, 29], target: [0, -0.5, 6], scale: 50, size: [1440, 692] }
-  lab: { position: [3, -54, 26], target: [0, -0.5, 6], scale: 46, size: [1440, 692] }
+  lab: { position: [3, -54, 26], target: [0, -0.5, 6], scale: 47, size: [1440, 610] }
 minutes: 25
 age: 7–12
+next: bottle-cap-clutch
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 14 cm
 comparison: drawings/wraps.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

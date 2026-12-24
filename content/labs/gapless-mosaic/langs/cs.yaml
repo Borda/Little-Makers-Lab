@@ -1,28 +1,48 @@
 title: Mozaika bez mezer
 question: 🔮 Odhadni – Které tvary zakryjí kartičku bez mezer?
 materials:
-  - item: 📄 4 proužky ve dvou barvách
-    detail: po 5 × 15 cm
-  - item: 📦 Kartička
+  - item: 📄 2 papíry různých barev
+    detail: po 10 × 15 cm
+  - item: 📄 Kartička
     detail: 10 × 15 cm
 tools:
-  - item: 📏 Pravítko, tužka, víčko 5 cm
-  - item: ✂️ Nůžky pro dospělého
+  - item: 📏 Pravítko, tužka
+  - item: 🧢 Kulaté víčko
+    detail: 5 cm (nebo kružítko)
+  - item: ✂️ Dětské nůžky
 steps:
-  - 🧑 Popros dospělého, ať na kartičku narýsuje čtverce 5 × 5 cm a na proužky 3 čtverce nebo 3 kruhy podle víčka. Spočítej čtverce.
-  - 🧑 Popros dospělého, ať kruhy a čtverce vystřihne. Roztřiď je podle tvaru.
-  - Tipni, kolik celých polí zakryje podlaha domečku. Začni 6 kruhy, pak 6 čtverci.
-  - ✅ Zapiš počet a porovnej ho s tipem. 🧑 Dospělý pak čtverce rozstřihne z rohu do rohu. Polož 12 trojúhelníků.
-rows: [Tvar, Můj tip, Zakryto]
-variants: [1 · Kruhy, 2 · Čtverce, 3 · Trojúhelníky]
-reason: Kruh nemá rohy ani rovné hrany, a tak mezi kruhy zůstane mezera. Čtverce a trojúhelníky se dotýkají celými hranami a jejich rohy vyplní celé kolečko. Tak sedí i dlaždice v koupelně.
-help: Narýsujte čtverce na kartičku a čtverce či kruhy na proužky. Vystřihněte je a nůžky ukliďte.
+  - Na kartičku i na oba papíry narýsuj pole 5 × 5 cm.
+  - Rozstříhej papíry na 12 čtverců. Na 6 z nich obkresli víčko a vystřihni kruhy. Odstřižené rožky si nech.
+  - Tipni, kolik polí každý tvar úplně zakryje. Do každého pole polož kruh a zapiš počet. Totéž udělej se čtverci.
+  - Čtverce rozstřihni z rohu do rohu. Zakryj pole trojúhelníky, vzor barev si vymysli. ✅ Porovnej počty s tipy.
+rows: [Tvar, Můj tip, Zakrytá pole]
+variants: [6 kruhů, 6 čtverců, 12 trojúhelníků]
+reason: Vyšel ti tip? Kruh nemá rohy, a tak v rozích polí zůstaly mezery. Čtverce i trojúhelníky přiléhají celými hranami a jejich rohy vyplní celé modré kolečko, a tak nic neprosvítá. Stejně kryjí podlahu dlaždice.
+help: Předem připravte papíry a kartičku 10 × 15 cm. U stříhání buďte poblíž, dítě ať při něm sedí. Nůžky pak ukliďte.
+easier: Mladší dítě skládá na kartičku hotové kruhy a čtverce a hledá díry.
+next: Co složíš ze tří rohů jednoho trojúhelníku?
 challenges:
-  - Projdi podlahu prstem. Najdi díru.
-  - Kolik čtverců se stýká v jednom rohu?
-  - Dva čtverce zakryj trojúhelníky. Otoč jeden. Tipni a počítej.
+  child: Kolik odstřižených rožků vyplní mezery kolem jednoho kruhu? Tipni a slož je.
+  teen: Z dalšího papíru vystřihni 8 stejných trojúhelníků bez pravého rohu. Tipni, jestli je složíš bez mezer.
+construction:
+  - [
+      "Narýsuj pole",
+      "Polož kartičku na šířku. Na obou delších stranách udělej značky 5 a 10 cm od kraje. Na obou kratších udělej značku 5 cm od kraje. Přidrž pravítko a spoj protější značky. Máš 6 polí. Stejně narýsuj oba barevné papíry.",
+    ]
+  - [
+      "Rozstříhej papíry",
+      "Sedni si a stříhej přesně po čarách. Z každého papíru vznikne 6 čtverců. 💡 Přečnívá čtverec přes pole na kartičce? Zastřihni ho podle čáry.",
+    ]
+  - [
+      "Vyrob kruhy",
+      "Vezmi 3 čtverce od každé barvy. Polož doprostřed víčko, přidrž ho a obkresli. Papírem při stříhání pomalu otáčej. Rožky schovej na 🚀 výzvu. Vyzkoušej kruhy i čtverce na kartičce, teprve pak pokračuj.",
+    ]
+  - [
+      "Rozstřihni čtverce",
+      "Narýsuj na každý čtverec čáru z rohu do protějšího rohu a stříhej po ní. Do jednoho pole patří 2 trojúhelníky. 💡 Prosvítá kartička nebo se trojúhelníky překrývají? Otoč je nejdelšími stranami k sobě.",
+    ]
 how: 🛠️ Připrav mozaiku
 why: 💡 Pochop, jak dílky zapadnou
 test: 🧪 Vyzkoušej tři tvary
 improve: 🚀 Vylepši mozaiku
-gap: Strana čtverce
+gap: Strana pole

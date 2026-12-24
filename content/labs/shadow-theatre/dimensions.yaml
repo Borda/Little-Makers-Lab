@@ -1,9 +1,14 @@
 # Centimetres. Measure from the flat centre of the standing screen.
 sheet_width: 29.7
 sheet_height: 21
-fold: 4
+# A child's palm sets the fold, so 5 to 8 also have to fit the shadow.
+fold: 6
+fold_range: [5, 8]
 toy_distance: 8
 toy_height: 10
+ruler_length: 30
+ruler_width: 3
+ruler_thickness: 0.2
 lens_distance: 30
 torch_length: 12
 torch_radius: 1.8

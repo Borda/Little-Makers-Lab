@@ -1,8 +1,8 @@
 """Assemble the uphill rolling track and check the ball at every release mark.
 
-Purpose: Give the lab illustration a dimensioned card track with matched supports and a clear view of the three starts.
+Purpose: Give the lab illustration a dimensioned card track with matched supports and a clear view of the height marks.
 Scope: Read centimetres from the isolated lab's prepared geometry. The curved deck models a smooth sag between stacks.
-    The checked ball touches the deck and clears both rims in each release position.
+    The checked ball touches the deck and clears both rims in each release position, then rests in the valley.
 Usage: Run make model uphill-track or make render uphill-track from the project root.
 Outputs: Populate the shared Blender studio with the track, tab rims, book stacks, tape, height marks and ball.
 Failure: Invalid dimensions and failed mesh checks propagate before the studio saves or renders the scene.
@@ -53,7 +53,7 @@ def _surface(name: str, vertices: list, faces: list, finish, thickness: float = 
 
 
 def assemble() -> None:
-    """Build the static scene and leave the ball on the middle release line."""
+    """Build the static scene and leave the ball at rest in the valley."""
     d = dimensions()
     length, thickness = d["card_length"], d["card_thickness"]
     overlap, height = d["end_overlap"], d["support_height"]
@@ -74,6 +74,12 @@ def assemble() -> None:
         if abs(s) <= half_arc:
             return radius * sin(s / radius), thickness + radius * (1 - cos(s / radius))
         return (-1 if s < 0 else 1) * (span + abs(s) - half_arc), thickness + height
+
+    def tab_point(s: float, lift: float) -> tuple[float, float]:
+        """Move a deck point along the fold's upward normal, as a real tab stands."""
+        x, z = deck_point(s)
+        angle = s / radius if abs(s) <= half_arc else 0
+        return x - lift * sin(angle), z + lift * cos(angle)
 
     paper = material("Ochre card", (0.95, 0.40, 0.018), (15, 15, 15), 0.009)
     pencil = material("Graphite marks", (0.046, 0.038, 0.026), (10, 10, 10), 0.002)
@@ -98,9 +104,10 @@ def assemble() -> None:
         for start, end in pairwise(cuts):
             # A narrow visible slit separates the folded tabs without breaking the bed.
             points = [
-                deck_point(s) for s in [start + 0.035, *[s for s in deck_sections if start < s < end], end - 0.035]
+                [tab_point(s, lift) for lift in (0, rim)]
+                for s in [start + 0.035, *[s for s in deck_sections if start < s < end], end - 0.035]
             ]
-            wall = [(x, sign * half_width, z + lift) for x, z in points for lift in (0, rim)]
+            wall = [(x, sign * half_width, z) for pair in points for x, z in pair]
             _surface("Folded rim tab", wall, [(i, i + 2, i + 3, i + 1) for i in range(0, len(wall) - 2, 2)], paper)
 
     covers = []
@@ -144,11 +151,15 @@ def assemble() -> None:
         angle = sign * acos(1 - (mark - thickness) / radius)
         return Vector((radius * sin(angle), 0, mark)), Vector((-sin(angle), 0, cos(angle)))
 
-    for sign, marks in ((-1, starts), (1, range(1, height + 1))):
-        for mark in marks:
+    for sign in (-1, 1):
+        for mark in d["height_marks"]:
             point, normal = above_mark(mark, sign)
-            line = box("Pencil height mark", (point.x, 0, mark + 0.011), (0.15, 2 * half_width, 0.021), pencil, 0)
-            line.rotation_euler.y = -sign * acos(normal.z)
+            middle = point + normal * rim / 2
+            for face in (-1, 1):
+                line = box(
+                    "Pencil height mark", (middle.x, face * (half_width + 0.02), middle.z), (0.18, 0.03, rim), pencil, 0
+                )
+                line.rotation_euler.y = -sign * acos(normal.z)
 
     bpy.ops.mesh.primitive_uv_sphere_add(radius=ball_radius, segments=64, ring_count=32)
     ball = bpy.context.object
@@ -192,6 +203,8 @@ def assemble() -> None:
         if clearance <= 0:
             raise ValueError("The ball must clear both rims at every mark")
         print(f"Start {mark:g} cm: deck contact at {nearest.z:.2f} cm, rim clearance {clearance:.2f} cm on both sides")
+    ball.location = Vector((0, 0, thickness + ball_radius))
+    _check("Gap between stacks", 2 * span, d["support_gap"], 0.5)
     print(
         f"Track fit verified: {length:g} cm card, {height:g} cm supports, {overlap:g} cm overlap per end, {2 * half_width:g} cm bed"
     )

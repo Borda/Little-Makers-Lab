@@ -8,4 +8,16 @@ mirror_thickness: 0.18
 spot_radius: 0.46
 spot_x: [-3.6, -1.6]
 spot_y: 1.45
-mirror_x: [0, -2.6, -4.55]
+# Stops A, B and C, from the wing edge to the body.
+mirror_x: [-4.55, -2.6, 0]
+# A full tea box carries the mirror on its front.
+box_width: 12
+box_height: 7
+box_depth: 6
+# A seated child's eye above the table and in front of the body line.
+eye_height: 30
+eye_distance: 35
+# Front and centre of the mirror in the opening picture, beside the sheet.
+opening: [-1.5, -16.5]
+# Centre of the pencil that the mirror reflects in the opening picture.
+pencil: [-3.2, -16.5]

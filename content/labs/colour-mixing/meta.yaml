@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: colour-mixing
 views:
-  preview: { position: [-5, -24, 42], target: [3.45, 0.8, 0], scale: 24.7, size: [1440, 880] }
-  lab: { position: [3.45, -24, 49], target: [3.45, 0.8, 0], scale: 24, size: [1440, 640] }
-minutes: 20
+  preview: { position: [-5, -24, 42], target: [3.45, 1.4, 0], scale: 26, size: [1440, 880] }
+  lab: { position: [1, -24, 46], target: [3.45, 1.7, 0], scale: 26.5, size: [1440, 720] }
+minutes: 30
 age: 7–12
+next: equal-strength-juice
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 3 × 3 cm
 comparison: drawings/drops.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

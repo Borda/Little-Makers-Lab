@@ -1,30 +1,67 @@
 title: Dry tissue under water
-question: 🔮 Predict – When will the tissue stay dry?
+question: 🔮 Predict – Which dip will bring the tissue up dry?
 materials:
   - item: 🧾 3 dry tissues
+    detail: 2 more for challenges
   - item: 💧 Water
-    detail: about 11 cm deep
+    detail: 10 cm deep
 tools:
   - item: 🥛 Clear plastic cup
     detail: about 6 cm tall
-  - item: 🥣 Clear plastic tub
-    detail: at least 12 cm deep
-  - item: 🧵 Tea towel
+  - item: 🥣 Clear tub (plastic)
+    detail: 13 cm deep, 20 cm wide
+  - item: 🧵 Dry tea towel and ✏️ pencil
 steps:
-  - Wedge a tissue in the bottom of the cup so it stays put when you turn the cup over.
-  - 🧑 At the table, lower the whole cup straight down under water, opening first. Hold it straight for 5 s and lift it straight out.
-  - ✅ Dry your hands and the cup. Touch the tissue and write down whether it is dry or wet.
-  - Put in a fresh tissue. 🧑 Dip the cup to the same depth and tilt it. Lift it after 5 s and touch the tissue. Dry the cup and dip a third tissue straight.
-rows: [Dip, My guess, Tissue]
-variants: [A · Straight, B · Turn, C · Straight]
-reason: The air has no way out, so it keeps the water off the tissue. When you tilt the cup, the air bubbles out and water flows in.
-help: Stay beside the child and help with the water. If water spills, stop and dry the table and floor.
+  - Crumple a tissue and push it to the cup’s bottom. Turn the cup upside down. Does it stay?
+  - "Draw a guess: circle dry, drop wet. 🧑 With an adult, dip the whole cup straight under water. ⏳ Count to five."
+  - Lift it straight. Dry the cup and your hands. ✅ Touch the tissue. Draw a circle or a drop.
+  - With a new tissue, lay the cup on its side in the water. Count, touch, draw. Dry the cup inside too. Dip the third tissue straight.
+rows: [Cup, My guess, Tissue]
+variants: [Straight, On its side, Straight again]
+reason: Air has no way out of the straight cup, so it keeps water out. On its side, air bubbles out and water flows in. Right guess? Dip an upside-down bowl in the sink. When does it bubble?
+help: First pour 10 cm of water into the tub on a table. Always stay by the child. Wipe up spills at once. Empty the tub.
 challenges:
-  - Call “dry” or “wet”.
-  - Did both straight dives match?
-  - First bubble only. Predict dryness.
+  young: At the first bubble call “blub!”.
+  child: Straight, 5 s or 20 s? Which is drier?
+  teen: How much tilt can a dry tissue take?
+easier: Try just one straight dip. Is the tissue dry?
+next: Air kept the water out. Now give it a way out!
 how: 🛠️ Prepare the cup
 why: 💡 Understand the air pocket
 test: 🧪 Deliver the diver’s letter
 improve: 🚀 Try more
 gap: Water depth
+construction:
+  - [
+      Push the tissue to the bottom,
+      "Crumple a whole dry tissue into a ball. Push it with your fingers right to the bottom of the dry cup. Turn the cup upside down and shake it gently. Does the tissue stay?",
+    ]
+  - [
+      Dip the cup straight,
+      "Hold the cup from above by its base. The opening points straight down. Push it slowly into the water until all of it is below the surface. What does your hand feel? ⏳ Count aloud to five. Lift the cup out just as straight. Did water spill on the table? Stop and call an adult.",
+    ]
+  - [
+      Dry it and touch,
+      "Let the cup drip over the tub. Stand it upside down on the table and dry it with the tea towel. Dry your hands too. Only now turn the cup over and take out the tissue. Does it feel dry or wet?",
+    ]
+  - [
+      Draw the result,
+      "Is the tissue dry? Draw a circle in the table. Is it wet? Draw a drop. Then push a new dry tissue to the bottom of the cup.",
+    ]
+  - [
+      Lay the cup on its side,
+      "Dip the cup straight again, all of it under water. Now slowly lay it on its side under water. What do you see? ⏳ Count to five and lift it out. Touch the tissue and draw your mark.",
+    ]
+  - [
+      Try straight again,
+      "Take out the wet tissue. Dry the cup inside and outside and dry your hands. Push the third dry tissue to the bottom. Repeat the straight dip. Did it turn out like the first one?",
+    ]
+checks:
+  - [
+      "The tissue fell out",
+      "The ball was too small. Loosen the tissue a little so it presses on the sides, and push it in again.",
+    ]
+  - [
+      "Wet even after a straight dip",
+      "Did a bubble escape? Dry the cup and your hands, take a new tissue and dip it slowly and straight.",
+    ]

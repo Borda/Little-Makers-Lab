@@ -1,27 +1,31 @@
 title: Model řeky v pekáči
-question: 🔮 Odhadni – Kde ubude písku?
+question: 🔮 Odhadni – Voda poteče zatáčkou. Kde ubude písku?
 materials:
-  - item: 🏖️ 1,1 l čistého vlhkého písku na hraní
-  - item: 💧 150 ml vody
+  - item: 🏖️ Čistý písek na hraní
+    detail: 1 100 ml, vlhký
+  - item: 💧 Voda
+    detail: 3 × 50 ml
+  - item: 📄 Papír na zápis mezer
 tools:
   - item: 🍽️ Pekáč
-    detail: uvnitř 30 × 18 × 5 cm
+    detail: uvnitř 30 × 18 × 5 cm
     alternative: vanička
-  - item: 🥛 Odměrka s ryskou 50 ml
+  - item: 🫗 Odměrka s ryskou 50 ml
   - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - V pekáči upěchuj svah zleva doprava ze 4 na 2 cm. Vpravo nech 10 cm bez písku.
-  - Prstem vyhlub z kopce koryto podle obrázku, 2 cm široké a 1 cm hluboké.
-  - 🧑 Zapiš tip pro první zatáčku. S dospělým nalij zblízka na začátek koryta 50 ml za 5 s. Vyber břeh, který budeš hlídat.
-  - Zapiš, kde ubyl písek (A, B, oba, žádný). Koryto neopravuj. Ještě dvakrát tipuj, nalij stejně a zapiš.
-rows: [Nalití, Můj tip, Úbytek]
+  - Upěchuj z písku svah vysoký 4 cm, na druhém konci 2 cm. Zbylých 10 cm nech prázdných.
+  - Prstem vyhlub zatáčky. Tužkou udělej rýhu 1 cm od břehu A i B. Obě mezery zapiš.
+  - Zapiš tip (A, B, oba, žádný). 🧑 Dospělý stojí u tebe. Nalij 50 ml na vysoký konec koryta a počítej do pěti.
+  - Změř mezery od rýh ke korytu. Kde se mezera zúžila, ubyl písek. Zapiš to. Koryto neopravuj. Ještě dvakrát tipuj, nalij a měř.
+rows: [Nalití, Můj tip, Kde ubylo]
 variants: ["1.", "2.", "3."]
-reason: Vyšel ti tip? Proud v zatáčce tlačí na vnější břeh A a vymílá ho. U vnitřního břehu B teče voda pomaleji, písek neunese a nechá ho ležet. Stejně se mění zatáčky skutečných řek.
-help: U stolu pomáhejte s naléváním. Při rozlití přestaňte a vodu utřete. Pak si spolu umyjte ruce.
+reason: Vyšel ti tip? U vnějšího břehu A teče voda rychleji, a tak ho vymílá. U vnitřního břehu B teče pomaleji, písek neunese, a tak ho tam nechá ležet. Stejně se posouvá zatáčka potoka.
+help: Při nalévání buďte u stolu. Při rozlití přestaňte a vodu utřete. Písek nesypte do odpadu. Umyjte si spolu ruce.
 challenges:
-  - Proveď návštěvu kolem nánosu. Ukaž, odkud písek zmizel.
-  - Změř šířku mezi A a B před pokusem a po něm. Liší se?
-  - Tipni nejvíc zasažený břeh. Spočítej jeho úbytky po třech stejných dávkách.
+  child: Změř šířku koryta mezi A a B před prvním nalitím a po třetím. O kolik mm se liší?
+  teen: Druhá zatáčka se stáčí opačně. Udělej před litím rýhy i u ní a tipni, který břeh ustoupí.
+easier: Mladší pomocník si vybere břeh a hlásí, když z něj spadne písek.
+next: Písek ti odnášel proud. Co udělá se svahem déšť?
 how: 🛠️ Postav koryto
 why: 💡 Pochop zatáčku
 test: 🧪 Vyzkoušej proud
@@ -30,17 +34,35 @@ gap: Na jedno nalití
 construction:
   - [
       "Nech místo pro vodu",
-      "Polož pekáč na stůl delší stranou k sobě. Od pravé stěny odměř 10 cm. Tuhle část nech prázdnou. Do zbylých 20 cm rozhrň vlhký písek.",
+      "Zmáčkni písek v hrsti. Když drží tvar, je dost vlhký. Polož pekáč na stůl delší stranou k sobě. Nahrň písek na 20 cm délky. Zbylých 10 cm nech prázdných.",
     ]
   - [
-      "Uhlaď svah",
-      "Písek přitlač dlaní. Vlevo má sahat 4 cm ode dna a u prázdné části 2 cm. Přilož pravítko podél svahu. Kde pod ním vidíš důlek, přidej písek.",
+      "Upěchuj svah",
+      "Přitlač písek dlaní. U stěny má sahat 4 cm ode dna, u prázdné části 2 cm. Výšku změř pravítkem. Do důlků přidej písek.",
     ]
   - [
       "Nakresli prstem esíčko",
-      "Začni uprostřed levé stěny. Veď prst 3 cm od střední čáry směrem od sebe, pak 3 cm na druhou stranu od čáry. Skonči uprostřed dolního okraje písku.",
+      "Začni uprostřed vysokého konce. Veď prst obloukem 3 cm od střední čáry směrem od sebe. Pak ho veď 3 cm na druhou stranu, k sobě. Skonči uprostřed nízkého konce.",
     ]
   - [
-      "Otevři ústí",
-      "Prohlub stopu na 1 cm a rozšiř ji na 2 cm. Na konci rozhrň písek až k prázdné části. V první zatáčce najdi vnější břeh A a naproti němu vnitřní břeh B.",
+      "Vyhlub koryto a otevři konec",
+      "Projížděj stopu prstem, až je 2 cm široká a 1 cm hluboká. Na nízkém konci odhrň písek, ať voda vyteče do prázdné části.",
     ]
+  - [
+      "Udělej dvě rýhy",
+      "Najdi první zatáčku od vysokého konce. Vnější břeh A je dál od tebe, vnitřní břeh B blíž k tobě. Za každým břehem udělej tužkou mělkou rýhu 1 cm od koryta. Obě mezery změř a zapiš na papír v mm. Než naliješ, přečti si i výzvy v části Vylepši řeku.",
+    ]
+  - [
+      "Nalij vodu",
+      "Naplň odměrku po rysku 50 ml. Drž ji nízko nad vysokým koncem koryta. Lij rovnoměrně a počítej nahlas do pěti. Lij nejvýš třikrát, víc vody se do prázdné části nevejde.",
+    ]
+  - [
+      "Změř mezery",
+      "Počkej, až voda odteče. Polož pravítko nulou na rýhu A a přečti, kolik mm zbývá ke korytu. Stejně změř mezeru u B. Obě čísla zapiš na papír a porovnej s mezerami před nalitím.",
+    ]
+checks:
+  - [
+      "Voda zmizí, než doteče na konec",
+      "Písek je moc kyprý. Přitlač prstem dno i stěny koryta. Změř mezery a pokračuj dalším nalitím.",
+    ]
+  - ["Voda stojí v korytě", "Konec ucpal písek. Odhrň ho prstem do prázdné části. Pokračuj dalším nalitím."]

@@ -1,27 +1,28 @@
 title: Obvod se žárovkou
-question: 🔮 Odhadni – Stačí žárovce jeden vodič?
+question: 🔮 Odhadni – Kdy se žárovka rozsvítí?
 materials:
-  - item: 📄 1 list papíru
+  - item: 📄 1 list papíru A4
     alternative: rub letáku
-  - item: 🔋 1 baterie AA
-    detail: 1,5 V, jen ke stavebnici
+  - item: 🔋 1 alkalická AA
+    detail: 1,5 V, jen ke stavebnici
 tools:
-  - item: ✏️ 1 tužka
+  - item: ✏️ 1 tužka a 📏 pravítko
   - item: 🔆 Půjčená stavebnice (volitelně)
-    detail: jištěný držák AA, 2 izolované vodiče, žárovka 1,5 V v objímce
+    detail: jištěný držák AA, 2 izolované vodiče, žárovka 1,5 V v objímce
 steps:
-  - "Překresli tři obvody. Křížek v kruhu je žárovka. Zapiš tipy. Vyber cestu, kterou má projet poslíček."
-  - Veď tužku od plusu přes žárovku k minusu. U mezery zastav.
-  - 🧑 Dospělý zkusí každý obvod zvlášť. Ty jen sleduj žárovku.
-  - ✅ Zapiš, kdy dojdeš k minusu. Se stavebnicí zvlášť zapiš, kdy žárovka svítí.
-rows: [Vodiče, Můj tip, Cesta tužky]
-variants: [Jen levý, Oba, Jen pravý]
-reason: Mezera přeruší cestu proudu, takže žárovka zhasne. Stejně vypínač rozpojí obvod v baterce.
-help: Zapojte sami na suchu. Žádná zásuvka ani přímý spoj pólů. AA podle značek jen krátce. Vyndejte ji před každou změnou. Při zahřátí stop.
+  - "Nakresli tři obvody podle stavby. Kroužek s křížkem je žárovka. Do tabulky tipni, která by svítila."
+  - "Vyber si obvod. Veď tužku od + přes žárovku k −. U mezery zastav. Zapiš „k −“, nebo „mezera“. Projeď i zbylé dva."
+  - "Máš stavebnici? 🧑 Dospělý zkouší obvody po jednom. Ty sleduj žárovku."
+  - "✅ Dokresli paprsky k žárovce, která svítila. Bez stavebnice k té, kde tužka došla k −."
+rows: [Obvod, Můj tip, Cesta tužky]
+variants: [Mezera vpravo, Bez mezery, Mezera vlevo]
+reason: Proud obíhá, jen když cesta od + k − nemá mezeru. Jediná mezera zastaví celý obvod, takže žárovka nesvítí. Tužka k mezeře dojede, proud se ani nerozběhne. Mezeru dělá i vypínač baterky. Vyšel ti tip?
+help: Zapojte sami na suchu bez AA. Vložte ji podle značek jen krátce, před změnou ji vyndejte. Nikdy do zásuvky. Nespojte póly přímo. Při zahřátí skončete.
+easier: Mladší dítě jede prstem po jednom obvodu a u mezery zavolá stop.
+next: Mezera zastavila proud. Udělej ji teď stiskem kolíčku.
 challenges:
-  - "Ohlas konec cesty. Má tužka volno až k minusu?"
-  - "Kolik nákresů zastaví poslíčka u mezery?"
-  - "Tipni, zda tužka projde po přesunu jediné mezery k baterii. Znovu začni u plusu."
+  child: "Změř cestu od + k mezeře v obou obvodech. O kolik cm se liší?"
+  teen: "Nakresli obvod s mezerou mezi dvěma žárovkami. Kolik by jich svítilo? Ověř tužkou."
 how: 🛠️ Postav obvod na papíře
 why: 💡 Pochop obvod
 test: 🧪 Vyzkoušej tři cesty
@@ -30,17 +31,17 @@ gap: Do držáku
 construction:
   - [
       "Nakresli díly",
-      "Na suchém stole si dej papír na šířku. Třikrát vedle sebe nakresli dole baterii s − vlevo a + vpravo. Nad každou udělej kroužek s křížkem a po stranách dvě tečky pro kontakty.",
+      "Polož papír na šířku. Dolů nakresli baterii 4 × 2 cm, vlevo −, vpravo +. O 3 cm výš nakresli kroužek s křížkem, široký 2 cm. Po stranách mu přidej tečky na čárkách. Vedle nakresli totéž ještě dvakrát. Mezi bateriemi nech 5 cm.",
     ]
   - [
       "Doplň vodiče",
-      "Vlevo spoj jen minus s levou tečkou, vpravo jen plus s pravou. Uprostřed nakresli oba vodiče. Na obrázcích s jedním vodičem nech u druhé tečky jasnou mezeru.",
+      "Od každé tečky veď čáru 2 cm do strany, dolů a k baterii. V prvním obvodu pak vynech 1 cm u pravé tečky, ve třetím 1 cm u levé. To jsou mezery. Prostřední obvod mezeru nemá.",
     ]
   - [
-      "Rozlož stavebnici",
-      "🧑 Máš stavebnici? Dospělý připraví prázdný držák a žárovku 1,5 V v objímce. Ukaž, kam patří oba izolované vodiče. Bez stavebnice ukaž jejich konce na papíře.",
+      "Zapojte první obvod",
+      "Ukaž dospělému na papíře, kde je mezera. 🧑 Dospělý nechá držák prázdný a oba vodiče vede z držáku. Levý zapojí do objímky. Konec pravého nechá aspoň 1 cm od kontaktu.",
     ]
   - [
-      "Zkontroluj spoje",
-      "🧑 Podle prostřední kresby dospělý spojí každý pól prázdného držáku s jiným kontaktem objímky. Na první straně pak vyzkouší všechny tři kresby zvlášť. Před každou změnou vyjme AA. Ty jen pozoruj.",
+      "Vložte baterii",
+      "🧑 Dospělý vloží AA tak, aby + ležel u + a − u −. Ty sleduj žárovku. 🧑 Dospělý AA hned vyjme. Stejně zkusí oba vodiče a pak jen pravý.",
     ]

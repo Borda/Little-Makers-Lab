@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: water-convection
 views:
   preview: { position: [8, -54, 27], target: [0, 0, 4], lens: 63, size: [1440, 880] }
   lab: { position: [3, -54, 25], target: [0, 0, 4], lens: 62, size: [1440, 650] }
 minutes: 20
 age: 4–12
+next: mixing-water
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 150 ml
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

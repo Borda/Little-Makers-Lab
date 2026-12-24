@@ -1,15 +1,17 @@
 # Centimetres. Guide bore and cord thickness represent household supplies.
-base: [8, 8, 0.12]
+base: [10, 10, 0.05]
 joint_gap: 0.3
-digit_lengths: [5, 6, 5]
-digit_width: 2
-lane_pitch: 2.5
-guide_length: 2
+digit_lengths: [7, 8, 7]
+digit_width: 2.5
+lane_pitch: 3.2
+# From the crosses, where the cords are taped, to the fingertips.
+tip_free: 2.5
+guide_length: 3
 guide_radius: 0.32
 guide_wall: 0.05
-cord_length: 25
+cord_length: 22
 cord_radius: 0.04
-tab_width: 2
+tab_width: 2.5
 tab_foot: 2
 tab_wall: 1
-bend_degrees: 30
+bend_degrees: 45

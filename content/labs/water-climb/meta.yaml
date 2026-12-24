@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: water-climb
 views:
-  preview: { position: [18, -42, 30], target: [0, 0, 4], scale: 37, size: [1440, 880] }
-  lab: { position: [16, -42, 29], target: [0, 0, 4], scale: 41, size: [1440, 760] }
+  preview: { position: [-15, -40, 32], target: [-0.6, 0, 7.9], scale: 45, size: [1440, 880] }
+  lab: { position: [-15, -40, 32], target: [-0.6, 0, 7.9], scale: 56, size: [1440, 600] }
 minutes: 20
-age: 4–12
+age: 7–12
+next: towel-absorption
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 2 cm
 comparison: drawings/reading.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

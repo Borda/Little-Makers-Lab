@@ -1,25 +1,28 @@
 title: Proplétaný řetěz z dřívek
-question: 🔮 Odhadni – Když se uvolní levý konec řetězu, v jakém pořadí se změní jeho části?
+question: 🔮 Odhadni – Řetěz z dřívek se vlevo uvolní. Která kartička o něm lže?
 materials:
-  - item: 📄 List papíru a 3 kartičky
+  - item: 📄 1 list papíru
+    detail: na zakrytí
+  - item: 📄 4 kartičky
     detail: asi 9 × 6 cm
 tools:
   - item: ✏️ Tužka
 steps:
-  - Zakryj papírem obrázek v části Pochop. Na každou kartičku přepiš jiné písmeno z obrázků.
-  - Na každou kartičku překresli dřívka u jejího písmene. Zakroužkuj levý konec řetězu na obrázku C.
-  - Seřaď kartičky podle toho, jak čekáš, že se řetěz rozplete od levého konce. Zapiš písmena ve svém pořadí. Vyber první kartičku jako začátek příběhu.
-  - ✅ Odkryj obrázek dole. Porovnej pořadí s pozorováním. Zamíchej kartičky pro dalšího hráče.
+  - Zakryj papírem celou část Pochop. Na každou kartičku napiš jedno písmeno z obrázků nahoře.
+  - Pod písmeno překresli tužkou jeho šest dřívek. Zkřížená drží při sobě, stojící už jsou volná.
+  - Polož C jako první. Představ si, že se řetěz vlevo uvolní. Kartičku, která lže, dej stranou. Zbylé dvě seřaď za C. Zapiš svůj tip.
+  - ✅ Odkryj Pochop a porovnej pořadí. Zamíchej kartičky a vyzvi kamaráda.
 rows: [Kdy, Můj tip, Podle obrázku]
-variants: [Nejdřív, Potom, Nakonec]
-reason: Ohnutá dřívka drží sousedy na místě. Když první dřívko vyskočí, soused se může narovnat a uvolnit další. Pohyb tak projde řetězem. Energii ohnuté pružiny využívá i natahovací hračka.
-help: Pracujte jen s papírem. Skutečná dřívka neproplétejte ani nevypouštějte. Mohou vyletět. Obrázky zachycují pořadí, bez měření rychlosti.
+variants: [Hned po C, Nakonec, Lže]
+reason: Ohnutá dřívka drží sousedy. Když krajní dřívko vyskočí, přestane držet souseda. Ten se narovná a uvolní dalšího, takže pohyb běží zleva doprava. Na D povolil střed dřív než levý kraj, proto lže. Vyšel ti tip? Ohnutá pružina pohání i natahovací hračku.
+help: Hrajte jen s papírem. Skutečná dřívka neproplétejte ani nevypouštějte, mohou vyletět. Obrázky ukazují pořadí, ne rychlost.
 challenges:
-  - Zahraj na vypravěče. Ukaž na obrázku, odkud vyrazí pohyb.
-  - O kolik dřívek je v řetězu na A méně než na C?
-  - Prohoď dvě kartičky. Kde už počty dřívek nesedí? Porovnej s obrázkem a zamíchej.
+  child: Spočítej volná dřívka na A a na B. O kolik se počty liší?
+  teen: Teď se řetěz uvolní vpravo. Nakresli, jak se změní kartička A. Vysvětli svůj tip podle sousedů.
+easier: Vynech kreslení. Ukazuj na obrázky nahoře a vyprávěj, co se s řetězem děje.
+next: Pohyb běžel mezi dřívky. Skočí i z míče na míč?
 how: 🛠️ Nakresli kartičky
 why: 💡 Pochop postup pohybu
 test: 🧪 Seřaď kartičky
-improve: 🚀 Vylepši model
+improve: 🚀 Vylepši příběh
 gap: ""

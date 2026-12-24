@@ -1,13 +1,17 @@
-version: v3.0
+version: v4.0
 model: stair-light
 views:
-  preview: { position: [-2, -15, 33], target: [0, -1.0, 0], scale: 27, size: [1440, 900] }
-  lab: { position: [0, -13, 36], target: [0, -1.0, 0], scale: 27, size: [1440, 820] }
+  preview: { position: [1.4, -15, 33], target: [3.4, 0, 0], scale: 30, size: [1440, 760] }
+  lab: { position: [3.4, -13, 36], target: [3.4, 0, 0], scale: 30, size: [1440, 634] }
 minutes: 25
-age: 9–12
+age: 7–12
+next: paper-lock
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 6 cm
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

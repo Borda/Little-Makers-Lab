@@ -1,26 +1,31 @@
 title: Páka batohu
-question: 🔮 Odhadni – Kdy musíš přidat víc kostek, aby se model batohu překlopil?
+question: 🔮 Odhadni – Kolik kostek zvedne batoh, když náklad posuneš dál od zad?
 materials:
-  - item: 📦 2 stejné lehké krabičky
-    detail: délka asi 12 cm
-  - item: 🟨 Páska
+  - item: 📄 1 list papíru
+    detail: na 2 proužky 12 × 3 cm
+  - item: 🟨 Papírová páska
+  - item: 🖊️ Kulatý fix
+    detail: 15 mm (nebo tyčinka lepidla)
 tools:
-  - item: 📏 Pravítko 30 cm, kulatá tužka
-  - item: 🧱 Stejné lehké kostky
-    detail: asi 2 cm, 6 kusů
+  - item: 📏 Rovné pravítko 30 cm
+    detail: široké aspoň 3 cm
+  - item: ✏️ Tužka, 🌈 modrá pastelka, ✂️ nůžky
+  - item: 🧱 6 stejných kostek
+    detail: dřevo 2 cm (nebo mince)
 steps:
-  - 🧑 Sestav páku podle návodu na další straně. Vyvaž ji naprázdno.
-  - Vyber náklad, který kostka představuje. Tipni počet. Dej ji 3 cm od tužky do pravé krabičky. Vlevo přidávej kostky na sebe 3 cm od tužky.
-  - ✅ Zapiš počet při prvním zvednutí batohu. Sundej hromádku. Posuň stejnou pravou kostku na 6 cm, pak na 9 cm.
-  - Každou zkoušku začínej s prázdnou levou krabičkou. Místo pro hromádku neměň.
+  - Postav páku podle dalších stran. Vyvaž ji bez kostek.
+  - Co batoh veze? Náklad je 1 kostka. Zapiš do tabulky tip pro každou čáru.
+  - Polož náklad středem na čáru 3 cm. Konec s batohem klesne na stůl. Na bílém proužku stav hromádku středem na čáře 4 cm, kostku po kostce.
+  - ✅ Zvedl se konec s batohem? Přestaň. Zapiš počet kostek v hromádce. Sundej ji a posuň náklad na 6 cm. Stav znovu. Pak zkus 9 cm.
 rows: [Vzdálenost, Můj tip, Počet kostek]
 variants: [3 cm, 6 cm, 9 cm]
-reason: Stejný náklad dál od tužky silněji otáčí pravítkem. I dveře se snáz otáčejí, když tlačíš dál od pantu.
-help: Na stole pomozte s lepením. Zastavte, když se lehké kostky sesouvají.
+reason: Vyšel ti tip? Stejný náklad dál od fixu otáčí pravítkem silněji, proto ho zvedne až vyšší hromádka. I dveře jdou snáz, když tlačíš dál od pantů.
+help: Pomozte vyvážit páku. Když kostky kloužou, pokus zastavte. Mince a kostky držte dál od malých dětí.
+easier: Zkus jen 9 cm. Kolik kostek zvedne batoh?
+next: Batoh tě umí převážit. Která podrážka ti neujede?
 challenges:
-  - Ukaž, kdy se tvůj batoh zvedne.
-  - Vyšly stejné počty ve druhém kole?
-  - Tipni úsporu kostek, když hromádku posuneš dál. Pravou kostku nech na místě. Začni vlevo bez kostek.
+  child: Sundej vše. Dej na čáru 3 cm náklad ze 2 kostek na sobě. O kolik se hromádka liší od té pro 6 cm?
+  teen: Sundej hromádku, náklad nech na 9 cm. Na bílý proužek přidej čáru 7 cm. Kolik kostek na ní stačí? Tipni a ověř.
 how: 🛠️ Postav model batohu
 why: 💡 Pochop otáčení
 test: 🧪 Porovnej počty
@@ -28,18 +33,32 @@ improve: 🚀 Vylepši páku
 gap: Vzdálenost od zad
 construction:
   - [
-      "Připevni tužku",
-      "🧑 S dospělým polož kulatou tužku na stůl. Přes oba konce nalep pásku až na stůl. Střed tužky nech volný. Zkus, zda se tužka nekutálí.",
+      "Vystřihni dva proužky",
+      "Narýsuj na papír dva obdélníky 12 × 3 cm. Vystřihni je. Druhou rukou drž papír dál od nůžek. Máš dva stejné proužky?",
     ]
   - [
-      "Najdi střed",
-      "Polož pravítko dlouhé 30 cm napříč přes tužku. Ryska 15 cm má ležet přesně nad tužkou. Pravítko nech volné, aby se mohlo houpat.",
+      "Označ vzdálenosti",
+      "Na jeden proužek nakresli modrý batoh. Kratší kraj jsou jeho záda. Od zad udělej tužkou čáry na 3, 6 a 9 cm. Druhý proužek nech bílý. Od jeho kratšího kraje udělej jednu čáru na 4 cm.",
     ]
   - [
-      "Přidej krabičky",
-      "Postav na pravítko dvě stejné krabičky dlouhé 12 cm. Kratší stěny se dotýkají nad tužkou. Vnější konce přilep k pravítku.",
+      "Přilep proužky na pravítko",
+      "Najdi na pravítku 15 cm. Tam se dotknou záda batohu a kraj bílého proužku, který je blíž k čáře. Vnější konce proužků přilep stejně dlouhými kousky pásky.",
+    ]
+  - [
+      "Přilep fix ke stolu",
+      "Zavři fix a polož ho na rovný stůl. Přes oba konce nalep pásku až na stůl. Mezi páskami nech aspoň 6 cm volných, bez víčka. Zkus fix kutálet. Drží?",
+    ]
+  - [
+      "Polož pravítko na fix",
+      "Polož pravítko napříč na volnou část fixu. Místo, kde se proužky dotýkají, patří přesně nad fix. Pravítko nelep, musí se houpat.",
     ]
   - [
       "Vyvaž prázdnou páku",
-      "Několikrát pusť prázdnou páku z vodorovné polohy. Klesá vždy stejná strana? Srovnej krabičky i pásku nebo přidej kousek pásky na lehčí stranu. Ověř to znovu. Pak označ 3, 6 a 9 cm od tužky vpravo a 3 cm vlevo.",
+      "Srovnej pravítko vodorovně a pusť ho. Udělej to 5×. Klesá pokaždé stejný konec? Přilep na zvednutý konec malý kousek pásky a zkus to znovu. Hotovo je, když pravítko zůstane skoro rovně nebo klesá jednou tam a jednou sem.",
+    ]
+checks:
+  - ["Hromádka se kácí", "Přestaň. Srovnej kostky přesně na sebe a přidávej je pomalu. Kloužou dál? Vezmi mince."]
+  - [
+      "Proužky se nedotýkají nad fixem",
+      "Sundej kostky. Posuň pravítko tak, aby se proužky dotýkaly přesně nad fixem. Zkus stejnou vzdálenost znovu.",
     ]

@@ -4,6 +4,8 @@ cell_diameter: 1.44
 holder_length: 6.0
 holder_depth: 2.2
 holder_y: -3.4
+# The AA waits on the table between its empty holder and the sockets.
+loose_cell_y: -0.95
 socket_y: 1.5
 socket_spacing: 7.6
 terminal_spacing: 4.0
@@ -11,3 +13,10 @@ socket_bore_radius: 0.59
 bulb_shell_radius: 0.54
 centre_contact_height: 0.64
 unseated_lift: 1.5
+# Paper path drawn by the child: the line and the gaps share the width of one paper bulb.
+paper_bulb: 4.0
+paper_path_width: 20.0
+paper_path_height: 10.0
+paper_battery: 6.0
+paper_margin: 5.0
+paper_third_line: 2.0

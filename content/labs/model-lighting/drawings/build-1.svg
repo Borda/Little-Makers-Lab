@@ -1,13 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-<rect x="13" y="12" width="376" height="202" fill="#d7e3e7" stroke="#d7e3e7" rx="4"/>
-<rect x="10" y="8" width="376" height="202" fill="#fff9e9" stroke="#7c929d" rx="4"/>
-<rect x="63" y="49" width="274" height="57" fill="#ffdebe" stroke="#b55e3c" rx="0"/>
-<rect x="63" y="106" width="274" height="57" fill="#d4eee7" stroke="#b55e3c" rx="0"/>
-<path d="M63 49L130 16H270L337 49Z" stroke="#b55e3c" stroke-width="3" fill="#fff" />
-<path d="M281 95V86H313V95ZM288 86V80H304V86M282 154V141M282 147H316V154M287 147V142H295V147" stroke="#885032" stroke-width="2" fill="none" />
-<g transform="translate(216 106) rotate(-36) scale(1)">
-<path d="M0 0L17 -8H72V8H17Z" stroke="#19394f" stroke-width="2" fill="#ffcb62" />
-<path d="M17 -8V8M0 0H7" stroke="#19394f" stroke-width="3" fill="none" />
-<rect x="70" y="-8" width="11" height="16" fill="#ee9181" stroke="#19394f" rx="4"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" stroke-linecap="round" stroke-linejoin="round">
+  <title>Draw a house with two floors</title>
+  <rect x="0" y="0" width="400" height="200" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(8 4) scale(0.93)">
+    <rect x="0" y="0" width="294" height="207.2" rx="3" fill="#FFF9E9" stroke="#4A6273" stroke-width="2"/>
+    <path d="M49.0 42.0L91.0 14.0L203.0 14.0L245.0 42.0Z" fill="#FFFFFF" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M49.0 42.0L245.0 42.0L245.0 98.0L49.0 98.0Z" fill="#FFDEBE" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M49.0 98.0L245.0 98.0L245.0 154.0L49.0 154.0Z" fill="#D4EEE7" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M205.8 93.8L205.8 82.6L236.6 82.6L236.6 93.8" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M211.4 88.2L231.0 88.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M214.2 82.6L214.2 75.6L228.2 75.6L228.2 82.6" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M204.4 151.2L204.4 134.4" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M204.4 145.6L238.0 145.6L238.0 151.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M208.6 145.6L208.6 140.0L218.4 140.0L218.4 145.6" fill="none" stroke="#8F4A26" stroke-width="2"/>
+    <g data-role="dimension">
+      <path d="M49 163.8L245 163.8M49 157.8L49 169.8M245 157.8L245 169.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <text data-role="measure" x="147" y="193.2" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">14 cm</text>
+    </g>
+    <g data-role="dimension">
+      <path d="M254.8 42L254.8 98M260.8 42L248.8 42M260.8 98L248.8 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <text data-role="measure" x="345" y="79.8" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">4 cm</text>
+    </g>
+    <g data-role="dimension">
+      <path d="M254.8 98L254.8 154M260.8 98L248.8 98M260.8 154L248.8 154" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <text data-role="measure" x="345" y="135.8" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="31">4 cm</text>
+    </g>
+  </g>
 </svg>

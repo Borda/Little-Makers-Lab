@@ -1,15 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 126">
-  <title>Place a smaller disc on a larger disc</title>
-  <rect x="7" y="12" width="226" height="109" rx="9" fill="#FFF3D4" stroke="#ad946b" stroke-width="3"/>
-  <rect x="247" y="12" width="226" height="109" rx="9" fill="#FFF3D4" stroke="#ad946b" stroke-width="3"/>
-  <path d="M37 78v15q50 29 100 0V78Z" fill="#066E69" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="87" cy="78" rx="50" ry="15" fill="#066E69" stroke="#153449" stroke-width="3"/>
-  <path d="M62 57v10q25 18 50 0V57Z" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="87" cy="57" rx="25" ry="10" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-  <path d="M171 67l12 12 23-25" fill="none" stroke="#286795" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M302 85v10q25 18 50 0V85Z" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="327" cy="85" rx="25" ry="10" fill="#FAC151" stroke="#153449" stroke-width="3"/>
-  <path d="M277 62v15q50 29 100 0V62Z" fill="#066E69" stroke="#153449" stroke-width="3"/>
-  <ellipse cx="327" cy="62" rx="50" ry="15" fill="#066E69" stroke="#153449" stroke-width="3"/>
-  <path d="M413 54l28 28m0-28-28 28" stroke="#BC3B25" stroke-width="7" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 106" stroke-linecap="round" stroke-linejoin="round">
+  <title>The bottom disc is free only when no disc lies on it</title>
+  <g transform="translate(7 -6)">
+    <rect x="0" y="8" width="226" height="102" rx="9" fill="#EFF6F9"/>
+    <path d="M207 26H8V104H207" fill="#FFF9EA" stroke="#4A6273" stroke-width="2"/>
+    <path d="M207 26q-6 10 0 19.5t0 19.5t0 19.5t0 19.5" fill="#FFF9EA" stroke="#4A6273" stroke-width="1.5"/>
+    <ellipse cx="58" cy="65" rx="38.4" ry="26.88" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <ellipse cx="144.4" cy="65" rx="38.4" ry="26.88" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <path d="M19.6 61.928V65A38.4 26.88 0 0 0 96.4 65V61.928Z" fill="#1F6E62" stroke="#0B5A55" stroke-width="2"/>
+    <ellipse cx="58" cy="61.928" rx="38.4" ry="26.88" fill="#2F9384" stroke="#0B5A55" stroke-width="2"/>
+    <path d="M29.2 58.456V61.528A28.8 20.16 0 0 0 86.8 61.528V58.456Z" fill="#B94A36" stroke="#9C2F22" stroke-width="2"/>
+    <ellipse cx="58" cy="58.456" rx="28.8" ry="20.16" fill="#E8745C" stroke="#9C2F22" stroke-width="2"/>
+    <path d="M38.8 54.984V58.056A19.2 13.44 0 0 0 77.2 58.056V54.984Z" fill="#C48A22" stroke="#8A5A12" stroke-width="2"/>
+    <ellipse cx="58" cy="54.984" rx="19.2" ry="13.44" fill="#F6BC4B" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M100 65L138.4 65M129.3 58.79L138.4 65L129.3 71.21" fill="none" stroke="#066E69" stroke-width="5"/>
+    <path d="M150.39999999999998 57l16 16m0-16l-16 16" fill="none" stroke="#BC3B25" stroke-width="6"/>
+  </g>
+  <g transform="translate(247 -6)">
+    <rect x="0" y="8" width="226" height="102" rx="9" fill="#EFF6F9"/>
+    <path d="M207 26H8V104H207" fill="#FFF9EA" stroke="#4A6273" stroke-width="2"/>
+    <path d="M207 26q-6 10 0 19.5t0 19.5t0 19.5t0 19.5" fill="#FFF9EA" stroke="#4A6273" stroke-width="1.5"/>
+    <ellipse cx="58" cy="65" rx="38.4" ry="26.88" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <ellipse cx="144.4" cy="65" rx="38.4" ry="26.88" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <path d="M19.6 61.928V65A38.4 26.88 0 0 0 96.4 65V61.928Z" fill="#1F6E62" stroke="#0B5A55" stroke-width="2"/>
+    <ellipse cx="58" cy="61.928" rx="38.4" ry="26.88" fill="#2F9384" stroke="#0B5A55" stroke-width="2"/>
+    <path d="M100 65L138.4 65M129.3 58.79L138.4 65L129.3 71.21" fill="none" stroke="#066E69" stroke-width="5"/>
+    <path d="M151.39999999999998 66l8 8 14-17" fill="none" stroke="#1F6B45" stroke-width="6"/>
+  </g>
 </svg>

@@ -1,31 +1,32 @@
 title: Volcanic ash trail
 craft_link: Map
 craft_title: Volcano and village map
-craft_hint: Each coloured row under the map is one eruption. It lists the villages where its ash fell.
+craft_hint: Each coloured row under the map is one eruption. It lists the villages where its ash fell. From the top they are red, blue and green.
 question: 🔮 Predict – Towards which rim number did the wind blow in the red eruption?
 materials:
-  - item: 📄 Volcano map
+  - item: 🗺️ Volcano map
     detail: print it at 100%
     alternative: trace it against a window
 tools:
-  - item: 🖍️ Coloured pencils
+  - item: 🌈 Coloured pencils
     detail: red, blue, green
   - item: 📏 Ruler
     detail: at least 15 cm
   - item: ✏️ Pencil
 steps:
-  - Read the red row under the map. Guess the wind number and write it down.
-  - 🖍️ Colour every village in the row red. Where on the map do they lie? Pick a village to report from.
-  - 📏 Lay the ruler on the volcano dot through the middle of the red trail. ✅ Write the number it points to.
-  - Colour the blue and green rows the same way. Compare your guesses with the numbers.
-rows: [Eruption, My guess, Number at the ruler]
+  - 🗺️ Find the red row’s first village on the map. ✏️ Guess and write the wind number.
+  - 🌈 Colour every village in the row red. Where around the volcano do they lie?
+  - 📏 Lay the ruler’s edge on the volcano dot and turn it across all three villages. ✏️ Draw a line from dot to rim through them. ✅ Write the nearest number.
+  - Repeat for blue, then green. Always guess first!
+rows: [Eruption, My guess, Number at line]
 variants: [Red, Blue, Green]
-reason: Fine ash is light and the wind carries it along as it falls, so the coloured villages lie in a trail downwind. Was your guess right? Wind carries chimney smoke the same way. The map leaves out height, grain size and changing wind.
-help: Print the map or let the child trace it. Let the child guess without hints.
+reason: Fine ash is light and wind carries it as it falls, so the coloured villages lie in a trail on one side. Was your guess right? Wind carries chimney smoke the same way. Real wind changes with height.
+help: Print the map at 100%, or let the child trace it on a window. Give no hints.
 challenges:
-  - Trace the route from village to volcano.
-  - Compare your guess with the ruler number. How far apart?
-  - Guess the number without your village. Cover it and check the direction.
+  child: Measure from the volcano dot to the nearest and farthest red village centres. How many mm farther did ash fly?
+  teen: Choose a new wind number. By eye, draw three villages in its trail. How many does the ruler’s edge cross?
+easier: Colour only the red villages and point where the wind blew.
+next: What do sea volcanoes build? Make it grow!
 how: 🛠️ Prepare the map
 why: 💡 Understand the ash trail
 test: 🧪 Find the wind direction

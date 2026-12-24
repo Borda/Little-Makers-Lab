@@ -1,22 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
-  <polygon points="360.00,191.00 206.00,191.00 283.00,57.63" fill="#afd9f1" stroke="#203452" stroke-width="2.4"/>
-  <text x="283.00" y="159.80" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">9</text>
-  <polygon points="206.00,191.00 283.00,57.63 360.00,191.00" fill="#f4d0a6" stroke="#203452" stroke-width="2.4"/>
-  <text x="283.00" y="159.80" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">10</text>
-  <polygon points="206.00,191.00 283.00,57.63 360.00,191.00" fill="#96cdeb" stroke="#203452" stroke-width="2.4"/>
-  <text x="283.00" y="159.80" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">1</text>
-  <polygon points="283.00,57.63 360.00,191.00 437.00,57.63" fill="#e2f1f8" stroke="#203452" stroke-width="2.4"/>
-  <text x="360.00" y="115.35" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">2</text>
-  <polygon points="360.00,191.00 437.00,57.63 514.00,191.00" fill="#b8def0" stroke="#203452" stroke-width="2.4"/>
-  <text x="437.00" y="159.80" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">3</text>
-  <polygon points="437.00,57.63 514.00,191.00 360.00,191.00" fill="#9bcce4" stroke="#203452" stroke-width="2.4"/>
-  <text x="437.00" y="159.80" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">4</text>
-  <polygon points="514.00,191.00 360.00,191.00 437.00,324.37" fill="#e2f1f8" stroke="#203452" stroke-width="2.4"/>
-  <text x="437.00" y="248.72" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">5</text>
-  <polygon points="360.00,191.00 437.00,324.37 283.00,324.37" fill="#b8def0" stroke="#203452" stroke-width="2.4"/>
-  <text x="360.00" y="293.17" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">6</text>
-  <polygon points="437.00,324.37 283.00,324.37 360.00,191.00" fill="#9bcce4" stroke="#203452" stroke-width="2.4"/>
-  <text x="360.00" y="293.17" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">7</text>
-  <polygon points="283.00,324.37 360.00,191.00 206.00,191.00" fill="#e2f1f8" stroke="#203452" stroke-width="2.4"/>
-  <text x="283.00" y="248.72" text-anchor="middle" fill="#203452" font-family="Noto Sans, sans-serif" font-size="39" font-weight="700">8</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Finished paper hexagon</title>
+  <rect x="0" y="0" width="720" height="300" rx="10" fill="#EFF6F9"/>
+  <path d="M360.0 150.0L430.0 28.8L500.0 150.0Z" fill="#CFE5F2" stroke="#1F4E86" stroke-width="2.5"/>
+  <text data-role="reading" x="430" y="129.025" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="54">3</text>
+  <path d="M430.0 28.8L500.0 150.0L360.0 150.0Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <circle cx="430" cy="109.585" r="32.9" fill="none" stroke="#B4541A" stroke-width="4.9"/>
+  <path d="M500.0 150.0L360.0 150.0L430.0 271.2Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <circle cx="430" cy="190.415" r="32.9" fill="none" stroke="#B4541A" stroke-width="4.9"/>
+  <path d="M360.0 150.0L430.0 271.2L290.0 271.2Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M430.0 271.2L290.0 271.2L360.0 150.0Z" fill="#CFE5F2" stroke="#1F4E86" stroke-width="2.5"/>
+  <circle cx="360" cy="230.829" r="32.9" fill="none" stroke="#B4541A" stroke-width="4.9"/>
+  <text data-role="reading" x="360" y="250.269" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="54">7</text>
+  <path d="M290.0 271.2L360.0 150.0L220.0 150.0Z" fill="#CFE5F2" stroke="#1F4E86" stroke-width="2.5"/>
+  <circle cx="290" cy="190.415" r="32.9" fill="none" stroke="#B4541A" stroke-width="4.9"/>
+  <text data-role="reading" x="290" y="209.855" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="54">8</text>
+  <path d="M360.0 150.0L220.0 150.0L290.0 28.8Z" fill="#CFE5F2" stroke="#1F4E86" stroke-width="2.5"/>
+  <text data-role="reading" x="290" y="129.025" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="54">9</text>
+  <path d="M220.0 150.0L290.0 28.8L360.0 150.0Z" fill="#CFE5F2" stroke="#1F4E86" stroke-width="2.5"/>
+  <text data-role="reading" x="290" y="129.025" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="54">1</text>
+  <path d="M290.0 28.8L360.0 150.0L430.0 28.8Z" fill="#CFE5F2" stroke="#1F4E86" stroke-width="2.5"/>
+  <circle cx="360" cy="69.171" r="32.9" fill="none" stroke="#B4541A" stroke-width="4.9"/>
+  <text data-role="reading" x="360" y="88.611" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="54">2</text>
+  <path d="M220.0 150.0L290.0 28.8L360.0 150.0Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
+  <circle cx="290" cy="109.585" r="32.9" fill="none" stroke="#B4541A" stroke-width="4.9"/>
 </svg>

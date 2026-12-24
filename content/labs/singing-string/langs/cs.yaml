@@ -2,25 +2,54 @@ title: Rozezpívaná struna
 question: 🔮 Odhadni – Na který tón ti kytara odpoví, až ztichneš?
 materials:
   - item: 🧵 Proužek měkké látky
-  - item: ✏️ Tužka
+    detail: 4 × 20 cm
 tools:
-  - item: 🪵 Akustická kytara s nepoškozenými strunami
-    detail: půjčená
+  - item: 🎸 Půjčená akustická kytara
+    detail: naladěná
+  - item: 🛀 Ručník, 📏 pravítko, ✏️ tužka
 steps:
-  - 🧑 Polož kytaru naplocho. Látkou podlož pět silnějších strun u hlavy. Nejtenčí nech volnou.
-  - Brnkni na nejtenčí strunu. Zapamatuj si tón a nech ho doznít. Zazpívej „á“ nad otvorem. Po 3 s ztichni a poslouchej.
-  - 🧑 Dospělý přitlačí nejtenčí strunu těsně u 2. pražce ze strany hlavy a brnkne. Zapamatuj si tón. Dospělý strunu pustí. Po ztichnutí zazpívej tón ze stejného místa stejně dlouho a silně.
-  - Ohlas, když struna odpoví. ✅ Zapiš, jestli se po zpěvu ozve struna. Zkus 3 dvojice, druhou v opačném pořadí.
+  - 🧑 S dospělým polož kytaru na ručník. Pod pět silnějších strun zasuň látku. Nejtenčí nech volnou.
+  - Brnkni na volnou strunu a broukej s ní stejný tón. Pak ji ztiš prstem.
+  - Ústa měj 10 cm od otvoru, vedle strun. Zpívej ten tón „á“ 3 s a ztichni. Zní něco? Dotkni se volné struny. Ztichla? ✅ Zapiš ano.
+  - Přitiskni volnou strunu mezi pražci 1 a 2, brnkni a pusť. Tento vyšší tón zazpívej stejně dlouho a silně. Zkus 3 dvojice, druhou obráceně.
 rows: [Dvojice, Stejný tón, Vyšší tón]
 variants: [1, 2, 3]
-reason: Hlas rozhýbe vzduch. Při správné výšce tónu vzduch opakovaně postrčí strunu do chvění. Podobně jeden tón rozezní jinou strunu naladěnou stejně.
-help: Zkoušejte v tichu. Přidržte kytaru. Struny nenapínejte a obličej držte stranou od nich. Zpívejte bez námahy.
+reason: Hlas rozhýbe vzduch a ten strká do struny. Když tón sedí, strká v jejím rytmu, takže se struna rozkmitá a zní i po tobě. Vyšel ti tip? Strkej houpačku v jejím rytmu. Co udělá, když přestaneš?
+help: Ověřte, že kytara leží pevně. Poškozené struny nepoužívejte a žádnou nedotahujte. Obličej patří vedle strun, ne nad ně. Zpívejte v tichu a bez námahy.
 challenges:
-  - Vyber tón a tipni odpověď struny.
-  - Sečti odpovědi u obou tónů.
-  - Tipni počet odpovědí o dlaň dál. Třikrát zkus stejný tón po 3 s.
+  teen: Vytáhni látku a zazpívej tón jiné struny. Tipni, které struny odpoví. Dotýkej se jich po jedné, až zvuk skončí.
+easier: Mladší pomocník zavře oči a zvedne ruku, když kytara po zpěvu zní.
+next: Co se ozve, když dva hlasy zpívají skoro stejný tón?
 how: 🛠️ Nech jednu strunu volnou
-why: 💡 Pochop souznění
+why: 💡 Pochop, proč struna zní
 test: 🧪 Poslouchej po ztichnutí
-improve: 🚀 Zkus víc
-gap: Pražec pro druhý tón
+improve: 🚀 Zkus jinou strunu
+gap: Od úst k otvoru
+construction:
+  - [
+      "Polož kytaru",
+      "🧑 Dospělý rozloží na stole ručník a položí na něj kytaru strunami nahoru. Najdi nejtenčí strunu. Na obrázcích je červená. Sedni si k ní.",
+    ]
+  - [
+      "Zasuň látku",
+      "Přelož látku napůl na kus 4 × 10 cm. Zasouvej ji od nejsilnější struny pod pět strun. Zastav před nejtenčí. V rámečku se díváš podél krku. Brnkni na všechny struny. Pět jen ťukne a nejtenčí zní dlouho.",
+    ]
+  - [
+      "Najdi stejný tón",
+      "Brnkni na nejtenčí strunu. Broukej s ní a posouvej hlas výš nebo níž, až tóny splynou. Zapamatuj si svůj tón. Pak se struny lehce dotkni, aby ztichla.",
+    ]
+  - [
+      "Zazpívej strunu",
+      "Odměř 10 cm od kraje otvoru k ústům. Obličej měj vedle strun, ne nad nimi. Zpívej svůj tón „á“ a v duchu napočítej do tří. Nekřič.",
+    ]
+  - [
+      "Poslouchej a dotkni se",
+      "Ztichni a nehýbej se. Slyšíš slabý tón? Lehce se dotkni volné struny. Když zvuk skončí, zněla struna. ✅ Zapiš ano. Když nic neslyšíš, zapiš ne.",
+    ]
+  - [
+      "Přidej vyšší tón",
+      "Pražce jsou kovové proužky. Počítej je od hlavy kytary. Přitiskni volnou strunu mezi pražci 1 a 2, těsně u 2. Druhou rukou brnkni. Zabroukej ten tón, strunu pusť a ztiš ji. Zopakuj kroky 4 a 5. To je jedna dvojice.",
+    ]
+checks:
+  - ["Nejtenčí struna jen ťukne", "Látka se jí dotýká. Povytáhni látku o kousek zpátky."]
+  - ["Silné struny zní dlouho", "Látka je moc tenká. Přelož ji ještě jednou, ať se strun dotýká."]

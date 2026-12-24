@@ -1,11 +1,12 @@
 # Centimetres in the tabletop proof.
 cell_count: 5
 cell_width: 3
-paper_board: [17, 17, 0.035]
-grid_center: [-6, 0]
-rose_center: [10, 0]
+paper_board: [19, 19, 0.035]
+grid_center: [-8, 0]
+rose_center: [11.5, 0]
 rose_card: [10, 10, 0.035]
-rose_arrow: 3.5
+rose_arrow: 3
+label_size: 2.1
 pawn_radius: 0.82
 pawn_height: 1.65
 route:

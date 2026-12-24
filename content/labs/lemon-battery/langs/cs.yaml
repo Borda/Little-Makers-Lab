@@ -1,84 +1,71 @@
 title: Citronová baterie
-question: 🔮 Odhadni – Kolik citronů za sebou rozsvítí červenou LED?
+question: 🔮 Odhadni – Kolik citronů v řadě rozsvítí červenou LED?
 materials:
   - item: 🍋 4 šťavnaté citrony
     detail: potom je nejez
-  - item: 4 pozinkované hřebíky a 4 holé měděné dráty
-    detail: 5 cm a 8 cm
-  - item: 1 červená LED
-    detail: 5 mm
+  - item: 🔩 4 pozinkované hřebíky
+    detail: 5 cm
+  - item: 〰️ 4 tuhé holé měděné dráty
+    detail: 8 cm, ustřižené
 tools:
-  - item: 🍽️ Tác a 5 vodičů s krokosvorkami
-    detail: 50 cm
-  - item: Multimetr
-    detail: nepovinný, půjčený
+  - item: 🔴 1 červená LED
+    detail: 5 mm
+  - item: 🍽️ Plastový tác a 5 vodičů s krokosvorkami
+    detail: 50 cm, červený, černý a 3 jiné
+  - item: 🗜️ Štípačky pro dospělého a ✏️ tužka
 steps:
-  - 🍋 Polož citrony na tác. 🧑 Dospělý do každého ⬇️ zapíchne hřebík a drát, 3 cm hluboko a 3 cm od sebe.
-  - Spoj vodičem drát 1. citronu s hřebíkem 2. Stejně 2. s 3. a 3. se 4.
-  - "Vyber tým. Krátkou nožku LED spoj s hřebíkem 1. citronu, dlouhou s jeho drátem. Zhasni v pokoji. ⏳ Po 1 min si zapamatuj záři pro srovnání."
-  - Přesuň jen svorku od dlouhé nožky na měděný drát 2., pak 3. a 4. citronu. Dívej se z boku. Zapiš i slabou záři nebo tmu. Umyj si ruce.
-rows: [Citrony, Můj tip, Záře LED]
+  - 🍋 Každý citron převal dlaní po stole. Polož je do řady na tác. 🧑 Dospělý do každého zapíchne hřebík a měděný drát, 3 cm hluboko a 3 cm od sebe.
+  - Spoj vodičem měděný drát citronu 1 s hřebíkem citronu 2. Stejně spoj 2 s 3 a 3 se 4.
+  - Červený vodič připni na delší nožku LED. Kratší spoj černým s hřebíkem citronu 1.
+  - Ke každému řádku zapiš tip „světlo“, nebo „tma“. Volnou červenou svorku připni na měď citronu 2. Zhasni. ⏳ Za 1 min se podívej na LED. Rozsviť a zapiš záři. Zopakuj s citronem 3, pak 4. Umyj si ruce.
+rows: [V řadě, Můj tip, Záře LED]
 variants: [2 citrony, 3 citrony, 4 citrony]
-reason: Zinek z hřebíku se v kyselé šťávě rozpouští a žene proud přes LED. Citrony za sebou svá postrčení sčítají. Vyšel ti tip? Tak se sčítají i články v baterce.
-help: Kovy zapichujte vy. Bez zásuvky a baterií. Kovy a svorky mimo ústa a malé děti. Na LED z boku, ne zblízka.
+reason: Kyselá šťáva rozpouští zinek z hřebíku. Jeho elektrony se tlačí vodičem k mědi. Každý citron přidá své postrčení. LED svítí, až když je postrčení dost. Vyšel ti tip? Stejně se sčítají články v baterce.
+help: Dráty štípejte, kovy zapichujte i vytahujte vy. Bez zásuvky a baterií. Kovy a svorky mimo ústa a malé děti. LED jen z boku a zdálky.
+easier: Mladší pomocník zhasíná, odpočítá minutu a hlásí, co vidí.
+next: Proud ti daly citrony. Zkus ho teď získat ze světla.
 challenges:
-  - "Ohlas, jestli tvůj tým poslal signál."
-  - "Který nejmenší tým už vidíš svítit?"
-  - "Tipni, zda při zkoušce 3–4–3 uvidíš záři dvakrát stejně. Dívej se ze stejného místa."
+  teen: Nech zapojené 4 citrony. Tipni si, co uvidíš, když na nožkách LED prohodíš červenou a černou svorku. Zkus to a pak svorky vrať.
 how: 🛠️ Postav baterii
 why: 💡 Pochop, odkud jde proud
 test: 🧪 Porovnej 2, 3 a 4 citrony
 improve: 🚀 Vylepši pokus
-gap: Počet citronů
+gap: Citronů v řadě
 construction:
   - [
       "Polož citrony do řady",
-      "Polož 4 citrony na tác vedle sebe, 10 cm od sebe. První citron je vlevo. Leží každý citron pevně a nekutálí se?",
+      "Každý citron převal dlaní po stole, ať se uvnitř uvolní šťáva. Slupka nesmí prasknout. Polož citrony na tác, 9 cm od středu ke středu. Citron 1 je na kraji, vedle něj nech místo pro LED. Leží všechny pevně?",
     ]
   - [
-      "Zapíchni kovy",
-      "🧑 Dospělý zapíchne do každého citronu hřebík vlevo a měděný drát vpravo. Oba jdou 3 cm hluboko a 3 cm od sebe. Nedotýkají se?",
+      "Nech zapíchnout kovy",
+      "🧑 Dospělý zapíchne do každého citronu hřebík a měděný drát, 3 cm hluboko a 3 cm od sebe. Hřebík patří vždy na stranu blíž k LED. Zkontroluj, že se kovy nikde nedotýkají.",
     ]
   - [
-      "Najdi první spoj",
-      "Na prvním citronu najdi měděný drát (Cu, +). Připni na něj jednu svorku. Druhou připni na pozinkovaný hřebík (Zn, −) druhého citronu. Na prvním citronu musí zůstat hřebík volný.",
+      "Zapoj první spoj",
+      "Stiskni svorku, otevře se. Připni ji na měděný drát citronu 1. Druhou svorku stejného vodiče připni na hřebík citronu 2. Hřebík citronu 1 zůstane volný.",
     ]
   - [
       "Dokonči řadu",
-      "Spoj drát druhého citronu s hřebíkem třetího. Pak spoj drát třetího s hřebíkem čtvrtého. Spočítej vodiče mezi citrony. Jsou tři? Přejeď očima každý spoj od mědi k hřebíku.",
+      "Dalším vodičem spoj měděný drát citronu 2 s hřebíkem citronu 3. Třetím spoj měděný drát citronu 3 s hřebíkem citronu 4. Přejeď každý spoj prstem. Vede vždy od mědi k hřebíku?",
     ]
   - [
-      "Porovnej nožky LED",
-      "Než připneš vodiče, polož LED nožkami k sobě. Najdi delší nožku (+) a kratší (−). Na každou připni jiný vodič. Kovové svorky se nesmějí dotýkat. Který vodič vede od kratší nožky?",
+      "Připrav nožky LED",
+      "Polož nožky LED vedle sebe a najdi delší. Potom je opatrně roztáhni do tvaru V. Na delší připni červený vodič, na kratší černý. Svorky se nesmějí dotýkat.",
     ]
   - [
-      "Ukotvi krátkou nožku",
-      "Druhý konec vodiče od krátké nožky připni na hřebík prvního citronu. Tenhle spoj nech při každém měření na místě. Vidíš na LED z boku a z odstupu?",
+      "Připni černý vodič",
+      "Polož LED na tác vedle citronu 1. Volnou svorku černého vodiče připni na hřebík citronu 1. Tenhle spoj nech na místě při všech měřeních. Červená svorka zatím leží volně.",
     ]
   - [
-      "Připrav jeden citron",
-      "Volnou svorku od dlouhé nožky připni na měděný drát prvního citronu. Teď jsou na tomhle drátu dvě svorky. Obě mají sevřít přímo měď. Zkontroluj, že svorka na hřebíku zůstala zvlášť.",
+      "Měř od dvou citronů",
+      "Volnou červenou svorku připni na měděný drát citronu 2. Teď proud prochází dvěma citrony. Zhasni a dívej se na LED z boku a zdálky. Rozsviť a zapiš záři: žádná, slabá, nebo jasná. Pak přesuň jen tuhle svorku na citron 3, pak na citron 4. Ostatní vodiče nech být.",
+    ]
+checks:
+  - [
+      "Vodič spojuje měď s mědí",
+      "Přesuň jednu jeho svorku na hřebík téhož citronu. Každý vodič mezi citrony vede od mědi k hřebíku.",
     ]
   - [
-      "Která svorka cestuje?",
-      "Najdi svorku od dlouhé nožky na mědi. Ukaž prstem další tři místa, kam ji při pokusu přesuneš. Krátká nožka patří pořád k prvnímu hřebíku. Ostatní vodiče nech na místě.",
+      "Svorky na LED se dotýkají",
+      "Roztáhni nožky víc od sebe. Ověř, že černý vodič drží kratší nožku. Pořád tma? I tmu zapiš, baterii nepřidávej.",
     ]
-  - [
-      "Tma? Projdi spoje",
-      "Při světle odpoj LED. Hledej spoj jako vlevo, kde jsou spolu dva měděné dráty. Přesuň pravou svorku na hřebík téhož citronu. Zkontroluj všechny tři spoje. Vede každý od + k sousednímu −?",
-    ]
-  - [
-      "Zkontroluj obě nožky",
-      "S odpojenou LED znovu porovnej délky nožek. Posuň svorky od sebe tak, aby se nedotýkaly. Krátkou nožku spoj s prvním hřebíkem. Dlouhou vrať na měď u stejného počtu citronů jako před opravou.",
-    ]
-  - [
-      "Jen slabý bod?",
-      "Zhasni v pokoji a nech oči minutu zvykat na tmu. Dívej se na LED z boku ze stejného místa. Nepřibližuj oči. I sotva viditelný bod zapiš jako slabou záři. Co vidíš po opravě se stejnou řadou?",
-    ]
-  - [
-      "Stále nic?",
-      "Zapiš do tabulky tmu, i když nesvítí ani čtyři citrony. Nepřidávej baterii. Po pokusu odpoj svorky. Kovy nech vyndat dospělého. Citrony nejez. Umyj si ruce.",
-    ]
-craft_title: Rozteč kovů a hloubka vpichu
-craft_link: Měrka
-craft_hint: Na suchém listu porovnej rozestupy středů citronů a obou kovů. Žlutý úsek ukazuje, kolik kovu schová dospělý do citronu na tácu. Na modrou čáru dole polož okraj LED u nožek. Která nožka sahá dál?

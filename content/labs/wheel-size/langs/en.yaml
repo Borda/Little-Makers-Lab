@@ -1,48 +1,68 @@
 title: Wheel size test
-question: 🔮 Predict – Which wheel will travel further in one turn?
+question: 🔮 Predict – How far will the large lid and the small lid get in just one turn?
 materials:
-  - item: ⬜ 2 clean round plastic lids
-    detail: 2 sizes, Ø 2.5–8 cm, smooth straight sides
-    alternative: small water and large milk bottle caps
+  - item: 🧢 2 plastic lids, large and small
+    detail: Ø 3–8 cm, side at least 1 cm
+    alternative: water, milk caps
   - item: 📄 1 sheet of A4 paper
     alternative: old printout
   - item: 🟨 2 strips of coloured tape
+    detail: about 1 cm wide
 tools:
   - item: 📏 Ruler
-    detail: 30 cm
+    detail: 30 cm
   - item: ✏️ Pencil
 steps:
-  - 🧑 Tape a stripe from each lid’s centre to its edge.
-  - 📏 Draw a 27 cm line on paper. Stand the large lid at the start, stripe down.
-  - 🔄 Roll along the line. When the stripe points down again, mark that spot.
-  - Measure and note start to mark. Try the small lid too. Repeat both twice. If a lid slips, redo the run.
+  - Tape a 🟨 strip on top of each lid from the centre to the edge. Keep the side bare.
+  - 📏 Draw a 27 cm line on paper. Cross it on the left for the start. Write a guess for each lid.
+  - Stand the large lid on the start, tape down. Push it along the line. Stop! Tape down again? Add a ✏️ mark there.
+  - ✅ Measure from start to mark. Write whole centimetres. Now race the small lid. Repeat both runs.
 rows: [Run, Large (cm), Small (cm)]
-variants: ["1", "2", "3"]
-reason: Were you right? With no slip, one turn covers the rim length. Bigger wheels have longer rims.
-help: At a table indoors, reject cracked or sharp lids. Keep tape off the rim.
+variants: [My guess, "1", "2"]
+reason: In one turn, the lid’s whole edge touches the paper bit by bit. The large lid has a longer edge, so it gets further. Was your guess right? Which wheel at home would win?
+help: Reject cracked or sharp lids. Keep small lids away from small children.
 challenges:
-  - "Point where the mark ends."
-  - "Compare the whole turns in cm."
-  - "Reset. Guess and measure half a turn."
+  child: Find a third lid up to 8 cm. Where does it get to? Compare the marks.
+  teen: Guess the distance for half a turn. The tape will point up. Measure it.
+easier: A younger helper calls “Stop!” when the tape points down again.
+next: A larger wheel goes further. Can that help a train steer?
 how: 🛠️ Build a test track
 why: 💡 Understand one turn
-test: "🧪 Guess the racing finish"
-improve: 🚀 Improve your measurements
+test: 🧪 Guess and measure
+improve: 🚀 Improve the race
 gap: Track length
 construction:
   - [
       "Choose two wheels",
-      "🧑 With an adult, pick two undamaged lids with smooth, straight sides. Measure each across the centre. Try 5 and 8 cm as shown, or use a cap from a small water bottle and a larger milk bottle cap.",
+      "Find two round lids of different sizes. They have a straight side without a tab. Measure them across the centre. They should be 3 to 8 cm. The picture shows 8 and 5 cm. Stand each one on its side. Does it stay up?",
     ]
   - [
       "Add the markers",
-      "🧑 Lay the lids top side up. With an adult, stick a strip from the centre to the edge of each lid. Run a finger around each side to check it is free of tape.",
+      "Lay the lid top side up. Tear a strip of tape as long as from the centre to the edge. Stick it on and press. Do the same with the other lid. Run a finger around the side. There must be no tape on it.",
     ]
   - [
       "Draw the track",
-      "Lay the A4 sheet with a long edge facing you. Draw along the ruler from 0 to 27 cm. Make a short line across the track at each end.",
+      "Lay the paper with a long edge facing you. Draw along the ruler from 0 to 27 cm. Make a short line across the beginning. This is the start. Then put the ruler aside.",
     ]
   - [
-      "Line up the wheel",
-      "Set the small lid aside. Stand the large one on its side at the left mark. Can you see the whole strip? Point it straight down so its tip meets the mark.",
+      "Put the wheel on the start",
+      "Stand the large lid on its side right on the line. Keep the tape facing you. Turn it straight down so it points at the start. The small lid waits for now.",
+    ]
+  - [
+      "Set the wheel rolling",
+      "Touch the lid from behind with a finger, halfway up. Push it slowly along the line. Can you see the tape rising? At the top it is only half a turn. Keep going.",
+    ]
+  - [
+      "Stop and mark the finish",
+      "Stop! The tape points straight down again. Hold the lid with one hand. With the other, make a mark on the paper right under the tape. Then put the lid aside.",
+    ]
+  - [
+      "Measure the trip",
+      "Lay the ruler just below the line. Zero belongs at the start. Read the number at the new mark and write whole centimetres. Now it is the small lid’s turn. It starts from the same place.",
+    ]
+checks:
+  - ["The lid slides and the tape does not turn", "Put it back on the start. Push more slowly and lightly."]
+  - [
+      "The lid curves off the line",
+      "Line it up with the line at the start. Still curving? Choose a lid with a straight side.",
     ]

@@ -1,10 +1,12 @@
 sector_radius: 8
 baseline: 24
 ruler_length: 30
-ruler_width: 2.5
+ruler_width: 3
 ruler_thickness: 0.3
-low_height: 4
-high_height: 5
+low_books: 4
+high_books: 5
+book_length: 21
+book_width: 11
 near_gap: 4
 far_gap: 12
-marks: [6, 18]
+start: 12

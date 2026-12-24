@@ -1,44 +1,44 @@
 title: Rain behind a mountain
-question: 🔮 Predict – What changes when the wind reverses?
+question: 🔮 Predict – Which side of a mountain gets more rain when the wind turns?
 materials:
-  - item: 📄 Stiff A4 paper
-  - item: 🟨 Tape
+  - item: 📄 1 sheet of stiff A4 paper
+  - item: 🟨 Paper tape
 tools:
-  - item: 🥛 Cup and 6 large counters
-    alternative: paper discs
-  - item: 📏 Ruler and ✏️ pencil
+  - item: 🥛 Low 8 cm wide tub, 6 tokens over 4 cm
+    alternative: or paper 5 × 5 cm
+  - item: 📏 30 cm ruler, ✏️ pencil and ✂️ scissors
 steps:
-  - Fold the short edges of the sheet together. Open them 24 cm apart and tape them down. Label A and B. Pick your village.
-  - Carry the cup with 6 counters from A over the peak to B. On the way up, put 2 counters on the table at the foot, twice.
-  - Leave nothing on the way down. ✅ Record rain counters on each side. Put all 6 back and start at B.
-  - Put all 6 tokens back. Carry the cup around the mountain from A to B. There is no climb, so leave no tokens. Record 0 and 0.
-rows: [Route, Rain at A, Rain at B]
-variants: [A–B, B–A, Flat]
-reason: Air climbing the slope cools, so vapour turns into drops and it rains. Behind the mountain the air sinks and warms. It has lost most of its water, so less rain falls. This is a rain shadow.
-help: Offer counters wider than 4 cm. Help measure 24 cm and record the counts.
+  - Build the mountain as the next page shows.
+  - Where will it rain more – at A, B or nowhere? Write a guess for each route. Put 6 tokens in the tub at A.
+  - Carry the tub from A over the top to B. At each stop going up, put 2 tokens on the table at A. Going down, none.
+  - ✅ Write the counts at A and B. Put all 6 back. Go from B to A, tokens at B. Write, put all 6 back and slide the tub from A around the mountain to B on the table. Put none down.
+rows: [Route, My guess, Tokens A / B]
+variants: [A–B, B–A, Around]
+reason: Tokens left only while the tub climbed. Wind pushes moist air up a real mountain. It rises and cools, so vapour turns into drops and it rains. Behind, it sinks and warms, so less rain falls. This is a rain shadow. Was your guess right?
+help: A small child could swallow tokens under 4 cm. Help measure 24 cm.
 challenges:
-  - Guess rain in your village and show the tokens.
-  - How many tokens are left past the mountain?
-  - Guess the gap for your village. Start with 6 from each side. Compare counts.
+  child: By how many tokens does the rain at A differ on routes A–B and B–A?
+  teen: The mountain grew. Add a stop 12 cm from the fold on both slopes. How many of 6 tokens will get from A to B? Test your guess.
+easier: A younger child makes the rain, taking out tokens on the climb and counting aloud.
+next: Air cooled and it rained. Now summon drops onto a lid!
 how: 🛠️ Put a mountain in the wind's path
 why: 💡 The rain shadow
 test: 🧪 Count the rain
-improve: 🚀 Improve the weather model
+improve: 🚀 Improve the model
 gap: Mountain width
 construction:
   - [
       "Fold the sheet in half",
-      "Lay the A4 card with a long edge towards you. Bring the right short edge to the left one. Match the corners and press the fold to make the ridge.",
+      "Lay the paper with a long side towards you. Take the right short edge and bring it to the left one. Match the corners and run a finger along the fold. This will be the top. Paper tokens? Cut 6 squares, 5 × 5 cm.",
     ]
   - [
-      "Open the mountain",
-      "Turn the fold upwards. Stand both short edges on the table and spread them 24 cm apart. Check the distance at the front and back.",
+      "Mark the stops",
+      "Open the sheet and turn it over so that the fold sticks up. Put the zero of the ruler on the fold at the bottom edge. Draw a short line at 5 cm and at 10 cm. Do the same on the other half. Write A in the middle of the left half and B in the middle of the right one.",
     ]
   - [
-      "Fix both slopes",
-      "Tape each short edge to the table. Mark the left foot of the mountain A and the right one B. Let go of the ridge and check that the slopes stay put.",
+      "Stand and tape the mountain",
+      "Cut 4 pieces of tape. Stand the sheet on both short edges with the fold on top. Fix the edge at A with two pieces. Measure 24 cm from it on the table, slide the edge at B there and fix it with two as well. The mountain stands by itself.",
     ]
-  - [
-      "Fill the cup",
-      "Put all 6 counters wider than 4 cm in the cup. Stand it beside A. Leave space on the table by both slopes for the counters that will stand for rain.",
-    ]
+checks:
+  - ["The mountain has slid flat", "The tape came loose. Put the edges back 24 cm apart and fix them with new tape."]
+  - ["Tokens lie at both A and B", "Put them down only on the way up. Return all 6 to the tub and repeat this route."]

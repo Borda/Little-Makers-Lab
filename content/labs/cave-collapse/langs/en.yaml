@@ -1,44 +1,65 @@
 title: When a cave roof falls
-question: 🔮 Predict – Will the roof hold unsupported?
+question: 🔮 Predict – How many cm can you pull out the cave support before the roof falls?
 materials:
-  - item: 📦 2 pieces of stiff card (6 × 10 cm)
+  - item: 📄 2 pieces of stiff card
+    detail: 6 × 10 cm
   - item: 🟨 Masking tape
+    detail: 2 strips, 10 cm each
+  - item: 🧱 2 light blocks
+    detail: about 2 cm
 tools:
-  - item: 📚 Box and 2 matching books
-  - item: 🧱 2 light blocks (about 2 cm)
-  - item: 📏 Ruler and ✂️ scissors
+  - item: 📦 Toothpaste box
+    detail: about 4 × 4 × 17 cm
+  - item: 📚 2 books
+    detail: as tall as the box
+  - item: 📏 Ruler, ✂️ scissors and ✏️ pencil
 steps:
-  - Set two books 8 cm apart on a table. Slide in a narrow box as tall as the books.
-  - Lay the cards across the gap so they meet. Tape the outer 2 cm to each book.
-  - Put a block on each card by the seam. Pick an explorer. ✅ In A, record after 3 s if both stay up.
-  - 🧑 In B, pull the box out. Record the result after 3 s. Lift the cards, restore the support and repeat twice more.
-rows: [Trial, "A holds?", "B holds?"]
+  - Fold over a 2 cm strip on each card. Smooth the fold and open the card.
+  - Set books 8 cm apart. Slide in the box with 1 cm lines. Lay on the cards and tape them to the books.
+  - Stand a block on each card at the middle of the seam. One is the explorer. Write your guess.
+  - 🧑 An adult holds the books. Pull the box out 1 cm and ⏳ wait 3 s. Repeat until a block falls. ✅ Write how many cm are out. Reset and try twice more.
+rows: [Trial, My guess (cm), Fell at (cm)]
 variants: [First, Second, Third]
-reason: The blocks press the roof down. Without support under the join, nothing holds up the middle, so it falls in. Ground above a cave can fall the same way when water dissolves the limestone.
-help: Hold the books as the box slides out. Stop if it catches.
+reason: The blocks press the roof down. The box carries it. Without the box, nothing holds the middle, so the roof bends at the folds and falls. Was your guess right? Ground above a cave can fall in a similar way. But there, water dissolves the limestone very slowly.
+help: Hold the books as the box slides out. Stop if the box catches.
+easier: Try it without blocks. Pull the box and watch when the roof sags.
+next: The flat roof fell. Can a sloping roof hold more?
 challenges:
-  - Show where your block landed.
-  - How often did both blocks stay up in A? In B?
-  - Predict for one block. Repeat B with an adult.
+  child: How many cm apart are your smallest and largest results?
+  teen: Move both blocks back along the seam. Guess the new number and test it with an adult.
 how: 🛠️ Build a roof over a cavity
 why: 💡 Understand collapse
-test: 🧪 Compare surfaces
+test: 🧪 Measure when it falls
 improve: 🚀 Improve the model
 gap: Gap
 construction:
   - [
-      "Set the walls",
-      "Place two equally tall books side by side on the table. Line up their front edges. The gap must be 8 cm wide at front and back.",
+      "Fold the cards",
+      "Cut out 2 cards of 6 × 10 cm. On each, draw a line 2 cm from a long edge. Fold the narrow strip over along it and run a finger down the fold. Open the card and turn the line face down.",
     ]
   - [
-      "Add the support",
-      "Slide a box as tall as the books into the middle of the gap. Let the front stick out. Lay a ruler across. Does it touch both books and the box?",
+      "Draw the lines",
+      "Measure 10 cm from one end of the box. Draw a long line there and write 0. From there to the end, draw a line every 1 cm. Make the fifth one long too.",
+    ]
+  - [
+      "Slide in the box",
+      "Lay the books on the table. Leave a gap of 8 cm between them. Slide the box into the middle, the end with the lines first. The zero stays on top.",
     ]
   - [
       "Lay the roof",
-      "Lay two 6 × 10 cm cards with long edges together. Run the seam down the middle of the box, front to back. The edges touch but must not overlap.",
+      "Put the folds on the edges of the books. The long edges of the cards touch in the middle of the box but do not overlap. Line up the front of the roof with the zero.",
     ]
   - [
-      "Tape the outer edges",
-      "Tape the outer 2 cm of each card to its book. Keep the seam free. Place one block on each card right beside the seam.",
+      "Tape the roof",
+      "Cut 2 strips of tape, 10 cm each. Stick one on each side. Half holds the card and half holds the book. Keep the folds and the middle seam free.",
+    ]
+  - [
+      "Pull and read",
+      "After each pull, count the spaces from zero to the edge of the roof. Here 2 cm are out. Has the box caught? Stop and call the adult. Before the next trial, lift the roof and slide the box back to zero. Put the blocks back in the same place.",
+    ]
+checks:
+  - ["The roof rises in the middle", "The box is taller than the books. Put an equally thick notebook under each book."]
+  - [
+      "The roof holds without the box",
+      "Take off the blocks. Push both cards down at the folds with a finger. Then flatten them and try again.",
     ]

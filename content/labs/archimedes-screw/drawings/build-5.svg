@@ -1,12 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-<g transform="translate(40 3) scale(1.7)">
-<rect x="0" y="0" width="188" height="126" rx="12" fill="#EFF6F9"/>
-<path d="M4.0 106.8L9.5 116.0H178.5L184.0 106.8" fill="#B7D3E6" stroke="#153449" stroke-width="3"/>
-<path d="M15.3 99.9L96.7 99.9L88.2 116.0L23.8 116.0Z" fill="#9FD8EA" stroke="#3587A4" stroke-width="2"/>
-<path d="M10.0 88.4L23.8 116.0L88.2 116.0L102.0 88.4" fill="none" stroke="#153449" stroke-width="3"/>
-<path d="M7.0 88.4H13.0M99.0 88.4H105.0" fill="none" stroke="#153449" stroke-width="4" stroke-linecap="round"/>
-<path d="M106.0 91.2V116.0H172.2V91.2" fill="none" stroke="#153449" stroke-width="3"/>
-<path d="M56 115V102M50 115H62M50 102H62" fill="none" stroke="#1C62A4" stroke-width="3"/>
-<text x="56.0" y="88.0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">3 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 196" stroke-linecap="round" stroke-linejoin="round">
+  <title>Water 3 cm deep in the bowl, an empty box beside it and the card triangle taped upright to the far side of the box</title>
+  <path d="M12.2 168.6L15.7 190.3L391.5 190.3L395.0 168.6L389.8 168.6L386.3 186.0L20.9 186.0L17.4 168.6Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M236.7 185.1L358.5 185.1L358.5 99.9Z" fill="#FFF3D2" stroke="#8F4A26" stroke-width="1.76"/>
+  <path d="M228.0 133.8L228.0 186.0L367.2 186.0L367.2 133.8L364.5 133.8L364.5 183.4L230.6 183.4L230.6 133.8Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.76"/>
+  <rect x="255.8" y="178.17" width="22.62" height="9.57" rx="1" fill="#FFDD55" stroke="#8A5A12" stroke-width="1.1"/>
+  <rect x="335.84" y="145.98" width="22.62" height="9.57" rx="1" fill="#FFDD55" stroke="#8A5A12" stroke-width="1.1"/>
+  <path d="M47.0 133.8L73.1 183.4L194.9 183.4L221.0 133.8Z" fill="#F4F8FA"/>
+  <path d="M59.4 157.3L73.1 183.4L194.9 183.4L208.6 157.3Z" fill="#8CCBF2"/>
+  <path d="M59.4 157.3L208.6 157.3" fill="none" stroke="#1F4E86" stroke-width="1.76"/>
+  <path d="M41.8 133.8L69.6 186.0L198.4 186.0L226.2 133.8L221.0 133.8L194.9 183.0L73.1 183.0L47.0 133.8Z" fill="#D3E0E7" stroke="#4A6273" stroke-width="1.76"/>
+  <g data-role="dimension">
+    <path d="M107.9 182.5L107.9 157.3M101.9 182.5L113.9 182.5M101.9 157.3L113.9 157.3" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="107.9" y="143.29" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">3 cm</text>
+  </g>
+  <g data-symbol="actions/tape" transform="translate(348.02 55.5) scale(0.9 0.9)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g transform="translate(32 30) rotate(-18)">
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="#FFDA38"/>
+<path d="M-23.4 9.8H23.4L27 13H-27Z" fill="#E9A92A"/>
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="none" stroke="#8A5A12"/>
+<path fill="none" d="M-18 -7H12" stroke="#FFF4C9" stroke-width="3.4"/>
 </g>
+</g>
+<!-- end actions/tape -->
+  </g>
+  <path d="M348 79.86L348 139M354.2 129.9L348 139L341.8 129.9" fill="none" stroke="#066E69" stroke-width="4.5"/>
 </svg>

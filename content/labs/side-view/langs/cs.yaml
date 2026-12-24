@@ -1,25 +1,27 @@
 title: Pohled shora a z boku
-question: 🔮 Odhadni – Kolik kostek se bude shodovat při každém pokusu?
+question: 🔮 Odhadni – Kolik kostek postaví kamarád správně podle nákresu?
 materials:
-  - item: 📄 3 listy čtverečkovaného papíru
+  - item: 📄 2 listy papíru A4 na mřížky
+  - item: 📄 3 čtverečkované lístky na nákresy
 tools:
   - item: 🧱 16 stejných kostek
     alternative: krychlové krabičky
   - item: ✏️ Tužka
-  - item: 📚 Kniha jako clona
+  - item: 📚 Kniha vyšší než 3 kostky
 steps:
-  - Nakresli dvě mřížky 3 × 2 se šipkami. Podle obrázků postav schody za knihou.
-  - Kresli zpříma shora, zepředu a zprava. Každá viditelná kostka je čtverec.
-  - Ty rozdáváš obrazové vzkazy. Zapiš tipy. Dej dospělému nebo kamarádovi pohled 1, pak 1 a 2, pak 1 až 3. Pokaždé postaví kopii z 8 kostek.
-  - ✅ Srovnej šipky. Zapiš počet kostek na shodných místech. Vzor odkryj nakonec.
-rows: [Pohledy, Můj tip, Shoda (kostky)]
+  - Na každý list A4 obkresli kostku šestkrát, 3 políčka ve 2 řadách. Připiš šipky 2 a 3. Kamarád se nedívá. Postav na jednu mřížku schody z 8 kostek.
+  - Každý nákres patří na jiný lístek. Nakresli schody shora (1), od šipky 2 a od šipky 3.
+  - Schovej schody za knihu. Zapiš tip a podej kamarádovi nákres 1. Postaví kopii z 8 kostek.
+  - ✅ Potichu spočítej shodné kostky a zapiš je. Přidej nákres 2, potom 3. Knihu odlož až nakonec.
+rows: [Nákresy, Můj tip, Shoda (kostky)]
 variants: ["1", 1 a 2, 1 až 3]
-reason: Shora vidíš, kde sloupky stojí, ne jak jsou vysoké. Zepředu a zprava vidíš výšky, proto každý pohled vyřadí víc špatných staveb.
+reason: Shora vidíš, kde sloupky stojí, ne jak jsou vysoké. Podle nákresu 1 proto kamarád výšky jen hádal. Nákresy 2 a 3 výšky ukazují, a tak vyřadí špatné stavby. I hrnek je shora jen kruh.
 help: Nabídněte velké lehké kostky. Přestaňte, pokud se stavba viklá.
 challenges:
-  - Vyber nákres a ukaž na něm jednu kostku.
-  - Který pohled nejvíc pomohl?
-  - Tipni, kolik pohledů změní přesun jedné kostky. Kresli z týchž stran a porovnej.
+  child: O kolik kostek se liší shoda s jedním nákresem a se třemi?
+  teen: Odlož nákres 3. Kolik různých staveb z 8 kostek odpovídá nákresům 1 a 2? Tipni a postav je.
+easier: Postav schody jen ze 4 kostek a podej kamarádovi rovnou všechny tři nákresy.
+next: Každá strana má jiný obrys. A co hory?
 how: 🛠️ Postav a nakresli schody
 why: 💡 Pochop tři pohledy
 test: 🧪 Porovnej stavby
@@ -27,9 +29,29 @@ improve: 🚀 Vylepši nákres
 gap: Počet kostek
 construction:
   - [
-      "Nakresli mřížky",
-      "Nakresli dvě mřížky 3 × 2. Šipka dole ukazuje dopředu, šipka vpravo ukazuje pohled zprava. Obě mřížky mají stejné šipky.",
+      "Obkresli mřížky",
+      "Polož kostku na list a obkresli ji. Posuň ji těsně vedle a obkresli znovu, až máš 3 políčka ve 2 řadách. Připiš šipky 2 a 3 podle obrázku. Stejnou mřížku nakresli na druhý list.",
     ]
-  - ["Postav schody", "Za knihou postav na první mřížce schody z 8 kostek. Nejvyšší sloupek stojí vpravo vpředu."]
-  - ["Nakresli pohledy", "Kresli zpříma shora (1), zepředu (2) a zprava (3). Každá viditelná kostka je čtverec."]
-  - ["Porovnej kopii", "Kopie stojí na druhé mřížce. Srovnej šipky a spočítej kostky na shodných místech."]
+  - [
+      "Postav schody",
+      "Pošli kamaráda na chvíli pryč. Číslo v políčku říká, kolik kostek na něj postavíš. Stojí jich tam 8? Když se sloupek viklá, přestaň a srovnej ho.",
+    ]
+  - [
+      "Nakresli pohled shora",
+      "Podívej se na schody přímo shora. Za každý sloupek nakresli na lístek jeden čtverec. Připiš číslo 1 a dolů šipku 2.",
+    ]
+  - [
+      "Nakresli pohledy od šipek",
+      "Dej oči do výšky stolu k šipce 2 a zavři jedno oko. Každou kostku, kterou vidíš, nakresli jako čtverec. Totéž udělej na nový lístek od šipky 3. Lístky označ čísly 2 a 3.",
+    ]
+  - [
+      "Podej první nákres",
+      "Postav knihu vedle schodů a schovej i tento návod. Kamarád si sedne vedle tebe za knihu. Šipky na obou listech míří stejně. Podej mu nákres 1 a 8 kostek. Nic neprozraď.",
+    ]
+  - [
+      "Spočítej shodu",
+      "Porovnej políčko po políčku. Kostka se shoduje, když stojí ve schodech i v kopii na stejném políčku a ve stejné výšce. Tady se shoduje 7 kostek, žlutá ne. Potom přidej další nákres. Kamarád kopii opraví.",
+    ]
+checks:
+  - ["Šipky míří každá jinam", "Otoč kamarádův list, aby šipky 2 mířily stejně. Potom počítej znovu."]
+  - ["V nákresu vidíš i vrchy kostek", "Tvoje oči jsou moc vysoko. Skrč se k desce stolu a nakresli jen čtverce."]

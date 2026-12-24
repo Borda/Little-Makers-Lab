@@ -1,13 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <rect x="3" y="3" width="394" height="214" rx="12" fill="#F4F7FA"/>
-  <g stroke-linecap="round" stroke-linejoin="round">
-    <g transform="translate(39 44)"><path d="M0 102L18 60L42 18H66L90 60L108 102Z" fill="#E8BF90" stroke="#A63E2D" stroke-width="3" />
-    <path d="M18 60H90" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-dasharray="6 6"/>
-    </g><path d="M65 118Q56 92 72 77" fill="none" stroke="#1C62A4" stroke-width="3" />
-    <path d="M69 83L72 77M72.0 88.2L72 77L63.1 83.7" fill="none" stroke="#1C62A4" stroke-width="3" />
-    <path d="M163 110L211 110M201.0 115.0L211 110L201.0 105.0" fill="none" stroke="#1C62A4" stroke-width="3" />
-    <path d="M233 165L274 113L304 77L330 82L350 127L376 192Z" fill="#F4D6AE" stroke="#153449" stroke-width="3" />
-    <path d="M274 113L304 77L330 82L350 127Z" fill="#E8BF90" stroke="none" stroke-width="3" />
-    <path d="M274 113L350 127" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Mark points on the two lines and join them</title>
+  <rect x="3" y="3" width="434" height="244" rx="10" fill="#EFF6F9"/>
+  <rect x="72" y="66" width="295.2" height="164" rx="0" fill="#F8E8CC" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M72 230L367.2 230L318 148L252.4 66L186.8 66L121.2 148Z" fill="#EBC48E" stroke="#153449" stroke-width="3"/>
+  <path d="M121.2 148.0L133.5 148.0M141.7 148.0L154.0 148.0M162.2 148.0L174.5 148.0M182.7 148.0L195.0 148.0M203.2 148.0L215.5 148.0M223.7 148.0L236.0 148.0M244.2 148.0L256.5 148.0M264.7 148.0L277.0 148.0M285.2 148.0L297.5 148.0M305.7 148.0L318.0 148.0" fill="none" stroke="#153449" stroke-width="3" stroke-linecap="butt"/>
+  <g data-role="dimension">
+    <path d="M72 53L186.8 53M72 47L72 59M186.8 47L186.8 59" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="129.4" y="40" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">7 cm</text>
   </g>
+  <g data-role="dimension">
+    <path d="M252.4 53L367.2 53M252.4 47L252.4 59M367.2 47L367.2 59" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="309.8" y="40" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">7 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M72 148L121.2 148M72 142L72 154M121.2 142L121.2 154" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="38" y="157" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">3 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M318 148L367.2 148M318 142L318 154M367.2 142L367.2 154" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="401.2" y="157" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">3 cm</text>
+  </g>
+  <circle cx="186.8" cy="66" r="5" fill="#BC3B25"/>
+  <circle cx="252.4" cy="66" r="5" fill="#BC3B25"/>
+  <circle cx="121.2" cy="148" r="5" fill="#BC3B25"/>
+  <circle cx="318" cy="148" r="5" fill="#BC3B25"/>
 </svg>

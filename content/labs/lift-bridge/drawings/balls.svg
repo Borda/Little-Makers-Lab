@@ -1,28 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="104" viewBox="0 0 500 104" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M165 6V98M335 6V98" stroke="#C1D5DD" stroke-width="3"/>
-  <!-- The same closed bridge three times at 3 px per cm: skewer roll, deck, far roll and the tail mark. -->
-  <path d="M5 88H120" stroke="#B1C9CA" stroke-width="2"/>
-  <path d="M18.25 58H31.75V88H18.25Z" fill="#D9BE94" stroke="#183650" stroke-width="2"/>
-  <path d="M91 58H104.5V88H91Z" fill="#D9BE94" stroke="#183650" stroke-width="2"/>
-  <path d="M7 56.5L97 54.5V51.5L7 53.5Z" fill="#A87A4C" stroke="#183650" stroke-width="2"/>
-  <circle cx="25" cy="57" r="2" fill="#DDB36F" stroke="#183650" stroke-width="1.5"/>
-  <path d="M95 52L60 18" fill="none" stroke="#7A8A96" stroke-width="2"/>
-  <text x="145" y="64" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">0</text>
-  <path d="M175 88H290" stroke="#B1C9CA" stroke-width="2"/>
-  <path d="M188.25 58H201.75V88H188.25Z" fill="#D9BE94" stroke="#183650" stroke-width="2"/>
-  <path d="M261 58H274.5V88H261Z" fill="#D9BE94" stroke="#183650" stroke-width="2"/>
-  <path d="M177 56.5L267 54.5V51.5L177 53.5Z" fill="#A87A4C" stroke="#183650" stroke-width="2"/>
-  <circle cx="195" cy="57" r="2" fill="#DDB36F" stroke="#183650" stroke-width="1.5"/>
-  <circle cx="183" cy="47.5" r="5.5" fill="#D8311F" stroke="#183650" stroke-width="2"/>
-  <path d="M265 52L230 18" fill="none" stroke="#7A8A96" stroke-width="2"/>
-  <text x="315" y="64" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">1</text>
-  <path d="M345 88H460" stroke="#B1C9CA" stroke-width="2"/>
-  <path d="M358.25 58H371.75V88H358.25Z" fill="#D9BE94" stroke="#183650" stroke-width="2"/>
-  <path d="M431 58H444.5V88H431Z" fill="#D9BE94" stroke="#183650" stroke-width="2"/>
-  <path d="M347 56.5L437 54.5V51.5L347 53.5Z" fill="#A87A4C" stroke="#183650" stroke-width="2"/>
-  <circle cx="365" cy="57" r="2" fill="#DDB36F" stroke="#183650" stroke-width="1.5"/>
-  <circle cx="356" cy="45.5" r="5.5" fill="#B0261A" stroke="#183650" stroke-width="2"/>
-  <circle cx="353" cy="47.5" r="5.5" fill="#D8311F" stroke="#183650" stroke-width="2"/>
-  <path d="M435 52L400 18" fill="none" stroke="#7A8A96" stroke-width="2"/>
-  <text x="482" y="64" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-size="26" font-weight="bold">2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>The tail with no ball, one ball and two balls side by side</title>
+  <rect x="8" y="11.75" width="126.5" height="80.5" rx="0" fill="#F3D9AE"/>
+  <path d="M134.5 11.8H8V92.2H134.5q-6 -10 0 -20t0 -20t0 -20t0 -20.5" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M77.0 11.8V4M77.0 92.2V100" fill="none" stroke="#8F4A26" stroke-width="5"/>
+  <path d="M77.0 11.8V4M77.0 92.2V100" fill="none" stroke="#E9BE85" stroke-width="2.4"/>
+  <path d="M77.0 11.8L77.0 17.5M77.0 22.5L77.0 28.2M77.0 33.2L77.0 38.8M77.0 43.8L77.0 49.5M77.0 54.5L77.0 60.2M77.0 65.2L77.0 70.8M77.0 75.9L77.0 81.5M77.0 86.5L77.0 92.2" fill="none" stroke="#0B5A55" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M25.0 46.0L37.0 58.0M25.0 58.0L37.0 46.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="180" y="11.75" width="126.5" height="80.5" rx="0" fill="#F3D9AE"/>
+  <path d="M306.5 11.8H180V92.2H306.5q-6 -10 0 -20t0 -20t0 -20t0 -20.5" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M249.0 11.8V4M249.0 92.2V100" fill="none" stroke="#8F4A26" stroke-width="5"/>
+  <path d="M249.0 11.8V4M249.0 92.2V100" fill="none" stroke="#E9BE85" stroke-width="2.4"/>
+  <path d="M249.0 11.8L249.0 17.5M249.0 22.5L249.0 28.2M249.0 33.2L249.0 38.8M249.0 43.8L249.0 49.5M249.0 54.5L249.0 60.2M249.0 65.2L249.0 70.8M249.0 75.9L249.0 81.5M249.0 86.5L249.0 92.2" fill="none" stroke="#0B5A55" stroke-width="2" stroke-linecap="butt"/>
+  <circle cx="203" cy="52" r="11.5" fill="#B69CF0" stroke="#5A3A94" stroke-width="2"/>
+  <path d="M198.0 49Q199.0 45 203.0 45" fill="none" stroke="#E4DAFB" stroke-width="2"/>
+  <rect x="352" y="11.75" width="126.5" height="80.5" rx="0" fill="#F3D9AE"/>
+  <path d="M478.5 11.8H352V92.2H478.5q-6 -10 0 -20t0 -20t0 -20t0 -20.5" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M421.0 11.8V4M421.0 92.2V100" fill="none" stroke="#8F4A26" stroke-width="5"/>
+  <path d="M421.0 11.8V4M421.0 92.2V100" fill="none" stroke="#E9BE85" stroke-width="2.4"/>
+  <path d="M421.0 11.8L421.0 17.5M421.0 22.5L421.0 28.2M421.0 33.2L421.0 38.8M421.0 43.8L421.0 49.5M421.0 54.5L421.0 60.2M421.0 65.2L421.0 70.8M421.0 75.9L421.0 81.5M421.0 86.5L421.0 92.2" fill="none" stroke="#0B5A55" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M369.0 46.0L381.0 58.0M369.0 58.0L381.0 46.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <circle cx="375" cy="38.775" r="11.5" fill="#B69CF0" stroke="#5A3A94" stroke-width="2"/>
+  <path d="M370.0 35.775Q371.0 31.775 375.0 31.775" fill="none" stroke="#E4DAFB" stroke-width="2"/>
+  <circle cx="375" cy="65.225" r="11.5" fill="#B69CF0" stroke="#5A3A94" stroke-width="2"/>
+  <path d="M370.0 62.224999999999994Q371.0 58.224999999999994 375.0 58.224999999999994" fill="none" stroke="#E4DAFB" stroke-width="2"/>
 </svg>

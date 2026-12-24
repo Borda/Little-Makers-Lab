@@ -1,47 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
-  <title>Roll the chimney, fold the roof, and finish the locomotive and carriage</title>
-  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
-    <g fill="#e2bb8a" stroke="#69462d">
-      <path d="m17 42 21-15 28 9-21 17Z" fill="#588381"/>
-      <path d="M75 41c10-11 20-10 26-4" fill="none" stroke="#1766a5"/>
-      <path d="m96 40 7-1-2-7" fill="none" stroke="#1766a5"/>
-      <path d="M112 39v-17h20v17c0 6-20 6-20 0Z" fill="#32666a"/>
-      <ellipse cx="122" cy="22" rx="10" ry="4" fill="#274446"/>
-      <path d="M118 33v10" stroke="#e9c77d"/>
-      <path d="m233 28 22-13 48 7-23 13Z" fill="#588381"/>
-      <path d="m244 29 22-12m3 16 22-13" fill="none" stroke="#f8f2db" stroke-dasharray="3 3"/>
-      <path d="M306 29q11-1 16 8m-7-1 7 3 2-7" fill="none" stroke="#1766a5"/>
-      <path d="m330 45 18-11 28 4-17 12Z" fill="#32666a" stroke="#214c51"/>
-      <path d="m330 45 29 5v9l-29-5Zm29 5 17-12v9l-17 12Z" fill="#32666a" stroke="#214c51"/>
-      <path d="m332 60 26 5v13l-26-5Zm26 5 17-12v13l-17 12Z" fill="#c89461"/>
-      <path d="M356 50v13" stroke="#e9c77d" stroke-width="4"/>
-    </g>
-    <path d="M115 53 73 94m-1-10-2 14 13-5m249-10-169 4m9-7-13 7 14 6" fill="none" stroke="#1766a5"/>
-    <g stroke="#69462d">
-      <path d="m19 131 25-16 149 8-24 17Z" fill="#dab17e"/>
-      <path d="m169 140 24-17v46l-24 18Z" fill="#9d673e"/>
-      <path d="m19 131 150 9v47l-150-10Z" fill="#ba8653"/>
-      <path d="m112 101 19-16 45 3-18 17Zm0 0 46 4v29l-46-4Zm46 4 18-17v28l-18 18Z" fill="#c68e5e"/>
-      <path d="m109 98 21-17 48 4-19 18Zm0 0 50 5v7l-50-5Zm50 5 19-18v7l-19 18Z" fill="#32666a" stroke="#214c51"/>
-      <path d="m123 109 23 2v12l-23-2Z" fill="#7fb2bf" stroke="#304e57"/>
-      <path d="M58 120V98h21v22c0 5-21 5-21 0Z" fill="#32666a" stroke="#214c51"/>
-      <ellipse cx="68.5" cy="98" rx="10.5" ry="4" fill="#274446" stroke="#214c51"/>
-      <path d="M62 112v10m88-2v12" fill="none" stroke="#e9c77d" stroke-width="4"/>
-      <path d="m216 131 24-16 149 8-24 17Z" fill="#e9c397"/>
-      <path d="m365 140 24-17v46l-24 18Z" fill="#a16b42"/>
-      <path d="m216 131 149 9v47l-149-10Z" fill="#c89665"/>
-      <path d="m241 140 23 1v13l-23-1Zm36 2 23 2v13l-23-2Zm36 2 23 2v13l-23-2Z" fill="#7fb2bf" stroke="#304e57"/>
-      <path d="m241 157 95 6" stroke="#eac17d"/>
-    </g>
-    <g fill="#203744">
-      <circle cx="49" cy="162" r="9"/><circle cx="137" cy="167" r="9"/>
-      <circle cx="245" cy="162" r="9"/><circle cx="333" cy="168" r="9"/>
-    </g>
-    <g fill="#e8b675">
-      <circle cx="49" cy="162" r="3.5"/><circle cx="137" cy="167" r="3.5"/>
-      <circle cx="245" cy="162" r="3.5"/><circle cx="333" cy="168" r="3.5"/>
-    </g>
-    <path d="M217 184v9m149-1v9m-149-13 149 9" fill="none" stroke="#1766a5" stroke-width="2.2"/>
-    <text x="295" y="218" text-anchor="middle" fill="#203744" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">8 × 6 cm</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Roll a paper chimney and fold a paper roof over the small box</title>
+  <rect x="0" y="0" width="400" height="106" rx="10" fill="#EFF6F9"/>
+  <rect x="0" y="114" width="400" height="106" rx="10" fill="#EFF6F9"/>
+  <rect x="28" y="22" width="66" height="50" rx="0" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M40 82C52 94 70 94 82 82M71 80L83 81L81 93" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M116 53L152 53M142.9 46.79L152 53L142.9 59.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M195.0 48.8L195.1 46.2L196.1 43.7L197.8 41.4L200.3 39.5L203.4 37.9L206.9 36.9L210.6 36.4L214.4 36.5L218.1 37.1L221.5 38.3L224.4 40.0L226.7 42.0L228.3 44.4L229.0 46.9L227.4 81.1L227.3 83.5L226.5 85.7L224.9 87.8L222.6 89.6L219.8 91.0L216.7 92.0L213.3 92.4L209.8 92.3L206.4 91.8L203.4 90.7L200.7 89.2L198.6 87.3L197.2 85.1L196.6 82.9Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M226.2 54.2L227.9 52.0L228.9 49.5L229.0 46.9L228.3 44.4L226.7 42.0L224.4 40.0L221.5 38.3L218.1 37.1L214.4 36.5L210.6 36.4L206.9 36.9L203.4 37.9L200.3 39.5L197.8 41.4L196.1 43.7L195.1 46.2L195.0 48.8L195.7 51.3L197.3 53.6L199.6 55.7L202.5 57.4L205.9 58.6L209.6 59.2L213.4 59.3L217.1 58.8L220.6 57.7L223.7 56.2Z" fill="#2E968B" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M256 53L292 53M282.9 46.79L292 53L282.9 59.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M323.0 48.8L323.1 46.2L324.1 43.7L325.8 41.4L328.3 39.5L331.4 37.9L334.9 36.9L338.6 36.4L342.4 36.5L346.1 37.1L349.5 38.3L352.4 40.0L354.7 42.0L356.3 44.4L357.0 46.9L355.4 81.1L355.3 83.5L354.5 85.7L352.9 87.8L350.6 89.6L347.8 91.0L344.7 92.0L341.3 92.4L337.8 92.3L334.4 91.8L331.4 90.7L328.7 89.2L326.6 87.3L325.2 85.1L324.6 82.9Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M354.2 54.2L355.9 52.0L356.9 49.5L357.0 46.9L356.3 44.4L354.7 42.0L352.4 40.0L349.5 38.3L346.1 37.1L342.4 36.5L338.6 36.4L334.9 36.9L331.4 37.9L328.3 39.5L325.8 41.4L324.1 43.7L323.1 46.2L323.0 48.8L323.7 51.3L325.3 53.6L327.6 55.7L330.5 57.4L333.9 58.6L337.6 59.2L341.4 59.3L345.1 58.8L348.6 57.7L351.7 56.2Z" fill="#2E968B" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M332.6 62.9L333.4 86.1" fill="none" stroke="#8A5A12" stroke-width="13"/>
+  <path d="M332.6 62.9L333.4 86.1" fill="none" stroke="#FAC151" stroke-width="9.4"/>
+  <path d="M32.4 201.7L57.1 212.9L57.1 188.1L32.4 176.9Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M57.1 212.9L87.6 182.3L87.6 157.6L57.1 188.1Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M32.4 176.9L57.1 188.1L87.6 157.6L62.9 146.4Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M24.8 170.6L53.7 183.6L95.2 142.0L66.3 128.9Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M30.4 165.0L34.9 167.0M38.5 168.7L43.0 170.7M46.6 172.4L51.1 174.4M54.7 176.1L59.2 178.1" fill="none" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M60.8 134.5L65.3 136.5M68.9 138.2L73.4 140.2M77.0 141.8L81.5 143.8M85.1 145.5L89.6 147.5" fill="none" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M116 167L152 167M142.9 160.8L152 167L142.9 173.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M184.4 201.7L209.1 212.9L209.1 188.1L184.4 176.9Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M209.1 212.9L239.6 182.3L239.6 157.6L209.1 188.1Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M184.4 176.9L209.1 188.1L239.6 157.6L214.9 146.4Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M182.4 175.5L211.2 188.6L241.6 158.1L212.8 145.0Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M176.8 183.4L205.7 196.4L211.2 188.6L182.4 175.5Z" fill="#2E968B" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M171 187C167 197 171 205 182 210M170 212L182 210L178 199" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <path d="M256 167L292 167M282.9 160.8L292 167L282.9 173.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M312.4 201.7L337.1 212.9L337.1 188.1L312.4 176.9Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M337.1 212.9L367.6 182.3L367.6 157.6L337.1 188.1Z" fill="#D3A066" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M312.4 176.9L337.1 188.1L367.6 157.6L342.9 146.4Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M310.4 180.6L339.2 193.6L339.2 189.1L310.4 176.0Z" fill="#2E968B" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M310.4 176.0L339.2 189.1L369.6 158.5L340.8 145.5Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.2"/>
+  <path d="M319.8 194.5L329.1 198.7L329.1 186.8L319.8 182.6Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
 </svg>

@@ -1,28 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="540" height="128" viewBox="0 0 540 128">
-  <!-- Top views, 18 units per centimetre. Only the bed moves. -->
-  <defs>
-    <g id="room" stroke="#153449" stroke-width="3" stroke-linejoin="round">
-      <rect width="144" height="72" fill="#FFF9EC"/>
-      <rect x="100.8" width="43.2" height="21.6" fill="#289E98"/>
-      <rect x="108" y="4" width="13" height="14" fill="#FFF9EC" stroke-width="1.2"/>
-      <path d="M125 5v12" fill="none" stroke="#FAC151"/>
-    </g>
-    <g id="bed" stroke="#153449" stroke-width="2.5" stroke-linejoin="round">
-      <rect width="72" height="32.4" fill="#F16B47"/>
-      <rect x="3" y="5" width="11" height="22" rx="2" fill="#FFF9EC" stroke-width="1.5"/>
-      <path d="M18 1h6v30h-6zM28 4h41v2H28zM28 10h41v2H28zM28 16h41v2H28zM28 22h41v2H28zM28 28h41v2H28z" fill="#FAC151" stroke="none"/>
-    </g>
-  </defs>
-  <use xlink:href="#room" x="4" y="5"/>
-  <use xlink:href="#bed" x="4" y="5"/>
-  <use xlink:href="#room" x="198" y="5"/>
-  <use xlink:href="#bed" x="216" y="5"/>
-  <use xlink:href="#room" x="392" y="5"/>
-  <use xlink:href="#bed" x="428" y="5"/>
-  <path d="M158 40h29m-11-11 11 11-11 11M352 40h29m-11-11 11 11-11 11" fill="none" stroke="#066E69" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
-  <g fill="#1C62A4">
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" x="38" y="117">0 cm</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" x="232" y="117">1 cm</text>
-    <text font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34" x="426" y="117">2 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Eight free squares are 80 cm in the room and three are 30 cm</title>
+  <rect x="4" y="5" width="174" height="58" rx="0" fill="#FFFFFF"/>
+  <path d="M14 5V61M22 5V61M30 5V61M38 5V61M46 5V61M54 5V61M62 5V61M70 5V61M78 5V61M86 5V61M94 5V61M102 5V61M110 5V61M118 5V61M126 5V61M134 5V61M142 5V61M150 5V61M158 5V61M166 5V61M174 5V61M6 13H178M6 21H178M6 29H178M6 37H178M6 45H178M6 53H178" fill="none" stroke="#BCD6E6" stroke-width="1.1"/>
+  <g transform="translate(4 5)">
+    <rect x="0" y="0" width="50" height="50" rx="0" fill="#F8A05F"/>
+    <rect x="0" y="42" width="50" height="8" rx="0" fill="#E2843F"/>
+    <path d="M0 50H50V0" fill="none" stroke="#9C2F22" stroke-width="2.4"/>
   </g>
+  <rect x="118" y="5" width="60" height="36" rx="0" fill="#7CCBC0"/>
+  <path d="M178 41H118V5" fill="none" stroke="#0B5A55" stroke-width="2.4"/>
+  <rect x="54" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="62" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="70" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="78" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="86" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="94" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="102" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="110" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M4 5H178" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M4 4Q7.0 7.6 4.0 11.2Q1.0 14.9 4.0 18.5Q7.0 22.1 4.0 25.8Q1.0 29.4 4.0 33.0Q7.0 36.6 4.0 40.2Q1.0 43.9 4.0 47.5Q7.0 51.1 4.0 54.8Q1.0 58.4 4.0 62.0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M178 4Q181.0 7.6 178.0 11.2Q175.0 14.9 178.0 18.5Q181.0 22.1 178.0 25.8Q175.0 29.4 178.0 33.0Q181.0 36.6 178.0 40.2Q175.0 43.9 178.0 47.5Q181.0 51.1 178.0 54.8Q175.0 58.4 178.0 62.0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M4 62Q10.2 59.5 16.4 62.0Q22.6 64.5 28.9 62.0Q35.1 59.5 41.3 62.0Q47.5 64.5 53.7 62.0Q59.9 59.5 66.1 62.0Q72.4 64.5 78.6 62.0Q84.8 59.5 91.0 62.0Q97.2 64.5 103.4 62.0Q109.6 59.5 115.9 62.0Q122.1 64.5 128.3 62.0Q134.5 59.5 140.7 62.0Q146.9 64.5 153.1 62.0Q159.4 59.5 165.6 62.0Q171.8 64.5 178.0 62.0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  <g data-role="dimension">
+    <path d="M54 76L118 76M54 70L54 82M118 70L118 82" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="86" y="105" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">80 cm</text>
+  </g>
+  <rect x="222" y="5" width="174" height="58" rx="0" fill="#FFFFFF"/>
+  <path d="M232 5V61M240 5V61M248 5V61M256 5V61M264 5V61M272 5V61M280 5V61M288 5V61M296 5V61M304 5V61M312 5V61M320 5V61M328 5V61M336 5V61M344 5V61M352 5V61M360 5V61M368 5V61M376 5V61M384 5V61M392 5V61M224 13H396M224 21H396M224 29H396M224 37H396M224 45H396M224 53H396" fill="none" stroke="#BCD6E6" stroke-width="1.1"/>
+  <g transform="translate(222 5)">
+    <rect x="0" y="0" width="90" height="50" rx="0" fill="#F8A05F"/>
+    <rect x="0" y="42" width="90" height="8" rx="0" fill="#E2843F"/>
+    <path d="M0 50H90V0" fill="none" stroke="#9C2F22" stroke-width="2.4"/>
+  </g>
+  <rect x="336" y="5" width="60" height="36" rx="0" fill="#7CCBC0"/>
+  <path d="M396 41H336V5" fill="none" stroke="#0B5A55" stroke-width="2.4"/>
+  <rect x="312" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="320" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <rect x="328" y="5" width="8" height="8" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M222 5H396" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M222 4Q225.0 7.6 222.0 11.2Q219.0 14.9 222.0 18.5Q225.0 22.1 222.0 25.8Q219.0 29.4 222.0 33.0Q225.0 36.6 222.0 40.2Q219.0 43.9 222.0 47.5Q225.0 51.1 222.0 54.8Q219.0 58.4 222.0 62.0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M396 4Q399.0 7.6 396.0 11.2Q393.0 14.9 396.0 18.5Q399.0 22.1 396.0 25.8Q393.0 29.4 396.0 33.0Q399.0 36.6 396.0 40.2Q393.0 43.9 396.0 47.5Q399.0 51.1 396.0 54.8Q393.0 58.4 396.0 62.0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M222 62Q228.2 59.5 234.4 62.0Q240.6 64.5 246.9 62.0Q253.1 59.5 259.3 62.0Q265.5 64.5 271.7 62.0Q277.9 59.5 284.1 62.0Q290.4 64.5 296.6 62.0Q302.8 59.5 309.0 62.0Q315.2 64.5 321.4 62.0Q327.6 59.5 333.9 62.0Q340.1 64.5 346.3 62.0Q352.5 59.5 358.7 62.0Q364.9 64.5 371.1 62.0Q377.4 59.5 383.6 62.0Q389.8 64.5 396.0 62.0" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  <g data-role="dimension">
+    <path d="M312 76L336 76M312 70L312 82M336 70L336 82" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="324" y="105" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">30 cm</text>
+  </g>
+  <path d="M185 34L213 34M203.9 27.79L213 34L203.9 40.21" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

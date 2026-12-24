@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: moon-landing
 views:
-  preview: { position: [-6, -29, 34], target: [0, 0, 0], scale: 28, size: [1440, 880] }
-  lab: { position: [0, -22, 38], target: [0, 0, 0], scale: 28, size: [1440, 760] }
+  preview: { position: [0, -22, 38], target: [0, 0, 0], scale: 40, size: [1440, 720] }
+  lab: { position: [0, -22, 38], target: [0, 0, 0], scale: 40, size: [1440, 720] }
 minutes: 20
 age: 7–12
+next: spacesuit-gloves
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 4 cm
-comparison: drawings/sites.svg
+comparison: drawings/tilt.svg

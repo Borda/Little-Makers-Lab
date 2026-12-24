@@ -3,27 +3,28 @@ question: 🔮 Odhadni – Které okno pustí vzduch ven, když ovíváš dveře
 materials:
   - item: 📦 Krabice s víkem
     detail: asi 26 × 16 × 12 cm
-  - item: 🧾 Papírový kapesníček
-  - item: 🟨 Páska a karton
-    detail: na vějíř a 2 krytky
+  - item: 📦 Tenký karton
+    detail: 10 × 10 cm a 5 × 4 cm
+  - item: 🧾 Papírový kapesníček a 🟨 páska
 tools:
   - item: ✏️ Tužka
   - item: 📏 Pravítko
   - item: ✂️ Nůžky
-    detail: pro dospělého
+    detail: pro tebe i dospělého
 steps:
-  - Vyznač dveře 6 × 6 cm a okna A, B (4 × 3 cm). 🧑 Popros dospělého o vystřižení.
-  - 🟨 Přilep nad okna třásně z kapesníčku dlouhé 2 cm. Přilep krytku zevnitř přes B a zavři víko.
-  - Teď je otevřené jen A. Z 10 cm třikrát mávni kartonem do dveří. Sundej víko, přelep krytku zevnitř na A a víko vrať. Zkus jen B. Pak krytku vyndej, víko vrať a zkus A + B.
-  - ✅ Zapiš okna, kde třásně míří ven. Když žádné, udělej čárku.
-rows: [Otevři, Můj tip, Pohyb ven]
+  - Narýsuj na krabici dveře a okna A a B. 🧑 Dospělý je vystřihne. Ty vystřihni vějíř a krytku.
+  - 🟨 Přilep nad obě okna třásně. Krytku přilep zevnitř na B. Nasaď víko.
+  - Teď je otevřené jen A. Tipni si. Z 10 cm mávni vějířem třikrát do dveří.
+  - ✅ Zapiš, které třásně se ohnuly ven. Přelep krytku na A a mávej znovu. Potřetí ji nech venku.
+rows: [Otevři, Můj tip, Ven míří]
 variants: [A, B, A + B]
-reason: Vzduch ze dveří hledá cestu ven. Otevřeným oknem proudí a ohne tam třásně. Zakryté okno ho nepustí, proto se jeho třásně nehnou. Tak vzniká průvan.
-help: Vystřihněte otvory mimo dosah dítěte. Zkoušejte na stole bez průvanu.
+reason: Vějíř vžene vzduch dveřmi dovnitř. Otevřeným oknem jde zase ven a ohne třásně. Krytka mu cestu zavře. Vyšel ti tip? Přidrž proužek kapesníčku u škvíry pod dveřmi pokoje. Kam se ohne?
+help: Otvory v krabici vystřihněte vy, mimo dosah dítěte. Pracujte na stole bez průvanu.
 challenges:
-  - Ohlas okno s třásněmi ven.
-  - Při kolika nastaveních ti vyšel tip?
-  - Tipni třásně A při A + B.
+  child: Otevři A + B. Které třásně se ohnou víc?
+  teen: Změň jen vzdálenost vějíře na 20 cm. Co udělají třásně A? Tipni a ověř.
+easier: Mladší pomocník hlídá třásně a volá „ven!“, když se ohnou.
+next: Uvnitř foukal vějíř. Co ukáže vítr venku?
 how: 🛠️ Postav domeček
 why: 💡 Pochop proudění
 test: 🧪 Tipni okno
@@ -31,18 +32,30 @@ improve: 🚀 Vylepši domeček
 gap: Vzdálenost vějíře
 construction:
   - [
-      "Vyznač otvory",
-      "Na dlouhé stěně vyznač vlevo u dna dveře 6 × 6 cm, vpravo okno A. Okno B patří doprostřed pravé stěny. Obě okna mají 4 × 3 cm a začínají 5 cm nad dnem.",
+      "Narýsuj dveře a okna",
+      "Na dlouhou stěnu narýsuj dveře a okno A, na pravou krátkou stěnu okno B. Dveře stojí na dně krabice. Obě okna jsou 4 cm široká, 3 cm vysoká a začínají 5 cm nade dnem.",
     ]
   - [
-      "Zavěs třásně",
-      "🧑 Dospělý vystřihne otvory a nastříhá kapesníček na třásně. Přilep je zvenčí nad obě okna. Nech vždy čtyři proužky viset 2 cm volně dolů.",
+      "Vystřihni díly",
+      "🧑 Dospělý vystřihne dveře a obě okna. Ty zatím vystřihni z tenkého kartonu vějíř 10 × 10 cm a krytku 5 × 4 cm.",
     ]
   - [
-      "Krytky dovnitř",
-      "🧑 Popros o dvě kartonové krytky 5 × 4 cm a vějíř z kartonu. Sundej víko. Přilož každou krytku zevnitř přes okno. Musí přesahovat na všech stranách.",
+      "Nastříhej třásně",
+      "Vystřihni z kapesníčku dva kousky 4 × 3 cm. Do každého udělej tři střihy dlouhé 2 cm. Nahoře nech 1 cm vcelku. Máš čtyři proužky?",
     ]
   - [
-      "Zavři víko",
-      "Přichyť páskou krytku zevnitř přes B. A nech volné. Při dalším pokusu krytku přelepíš na A. Nasaď víko a ověř, že třásně volně visí. Na stole bez průvanu odměř 10 cm od dveří pro vějíř. Tipni pohyb třásní A po otevření B. Mávni třikrát z 10 cm jen s A, nech třásně ustát a přidej B.",
+      "Přilep třásně",
+      "Polož celý okraj třásní zvenčí těsně nad okno A. Přelep ho páskou. Proužky visí přes okno a páska se jich nedotýká. Stejně přilep třásně nad B. Foukni na ně. Hýbou se volně?",
     ]
+  - [
+      "Zakryj okno B",
+      "Krabice je pořád bez víka. Přilož krytku zevnitř na okno B. Čárkovaně vidíš okno pod ní. Krytka přesahuje na všech stranách. Přilep ji po obou bocích.",
+    ]
+  - ["Nasaď víko", "Přitiskni víko dokola. Na stůl nalep proužek pásky 10 cm od dveří. Odtud budeš mávat."]
+  - [
+      "Mávni vějířem",
+      "Postav vějíř na proužek pásky. Mávni třikrát krátce ke dveřím a sleduj třásně. Zapiš A, B, obojí, nebo čárku. Počkej, až se třásně zastaví. Pak sundej víko, přelep krytku na A a víko vrať. Potřetí krytku nech venku.",
+    ]
+checks:
+  - [Třásně na zakrytém okně se hýbou, Vzduch jde i kolem domečku. Miř na střed dveří a mávej mírněji.]
+  - [Žádné třásně se nehnou, Zavři škvíru pod víkem. Pak zkus mávnout silněji.]

@@ -1,47 +1,60 @@
 title: Průchod pohlednicí
-question: 🔮 Předpověz – Jak široká kartička se protáhne otvorem A a jak široká otvorem B?
+question: 🔮 Předpověz – Jak daleko se natáhne pohlednice se třemi řezy a jak daleko se sedmi?
 materials:
   - item: 📄 1 list papíru A4
-  - item: 📄 Tenký karton na 3 kartičky
+  - item: 🟨 Lepicí páska
+  - item: 🧸 Malý plyšák
 tools:
   - item: ✂️ Nůžky se zaoblenou špičkou
   - item: ✏️ Tužka
-  - item: 📏 Pravítko
+  - item: 📏 Pravítko 30 cm
 steps:
-  - 🧑 U stolu připrav dva listy 18 × 8 cm. Přelož je na 18 × 4 cm. Vyznač řezy podle obrázků.
-  - 🧑 Prostříhej A i B podle další strany. Na B vynech jen prostřední řez od přehybu.
-  - "🧑 Připrav cestující: kartičky 14 cm vysoké a 12, 20 a 28 cm široké. Zapiš odhady."
-  - ✅ Rozevři každé oko. Zkoušej kartičky od nejmenší, naplocho a bez tahu. Zapiš největší, která projde, nebo nulu.
-rows: [Oko, Odhad (cm), Výsledek (cm)]
+  - Papír přelož dvakrát na čtvrtiny. Rozstříhej ho v přehybech na čtyři pohlednice.
+  - Dvě pohlednice přelož podél delší strany. Vyznač na nich řezy A a B podle další strany.
+  - Nastřihni značky. Pak pohlednice rozevři a prostřihni přehyb mezi krajními řezy.
+  - ✅ Zapiš tipy. Jeden konec oka přilep ke stolu, druhý opatrně natáhni. Změř oko A i B.
+rows: [Oko, Tip (cm), Délka (cm)]
 variants: [A, B, Vlastní pokus]
-reason: Střihy prodlouží okraj otvoru. Při rozevření delší okraj obepne větší kartičku. Dlouhý okraj je podobně složený i v záhybu papírové tašky.
-help: Dohlížej na nůžky. Přidrž rozevřené oko na stole. Při trhání přestaňte. Oko zkoušejte jen s kartičkami.
+reason: Řezy změnily pohlednici v klikatý pásek. Každý řez přidá zatáčku, takže je pásek delší a oko dosáhne dál. Vyšel ti tip? Dlouhý papír se podobně skládá i v boku papírové tašky.
+help: Dohlížejte na nůžky. Když se papír trhá, přestaňte. Oko nepatří na krk ani na hlavu.
 challenges:
-  - Vyber cestujícího. Kudy projde?
-  - Vyndej kartičky. Ukaž kamarádovi rozdíl šířek.
-  - Tipni rozdíl šířek. Stejnými kartičkami naplocho ověř obě oka.
-how: 🛠️ Nastříhej papír
-why: 💡 Odhal delší okraj
-test: 🧪 Změř průchod
+  child: Kterým okem projde plyšák? O kolik centimetrů se liší délky A a B?
+  teen: Na třetí pohlednici dej 13 řezů po 10 mm. Tipni délku a změř ji. Pravítko přilož dvakrát.
+easier: Začni jen okem A. Stačí na něj tři řezy.
+next: Natáhni oko, nebo ho rozlož do kruhu. Kdy ohradí víc místa?
+how: 🛠️ Nastříhej pohlednice
+why: 💡 Odhal klikatý pásek
+test: 🧪 Změř natažené oko
 improve: 🚀 Zkus další střih
-gap: Papírová oka
+gap: Papírové oko
 construction:
   - [
-      "Přelož a vyznač řezy",
-      "Přehni list podél delší strany. Přehyb měj dole. Na konce napiš A a B, každé na jiný list. První značku udělej 1 cm od boku. Další dělej po 2 cm. Střídej dolní a horní okraj podle obrázku.",
+      "Rozděl papír",
+      "Papír A4 přelož napůl a ještě jednou napůl. Rozevři ho a rozstříhej v přehybech. Máš čtyři pohlednice 148 × 105 mm. Třetí je na vlastní pokus, čtvrtá je náhradní.",
     ]
   - [
-      "Stříhej od obou okrajů",
-      "🧑 U pěti řezů zdola nech 1 cm nahoře. U řezů shora nech 1 cm dole. Na B vynech jen prostřední řez zdola. Všechny ostatní řezy jsou stejné. 💡 Ztrácíš se? Na šabloně dej modrou hranu dolů. U B chybí právě řez 9 cm od boku.",
+      "Přelož pohlednici",
+      "Polož delší stranu na delší stranu. Přejeď prstem po přehybu. Totéž udělej s druhou pohlednicí. Na jednu napiš A, na druhou B.",
     ]
   - [
-      "Prořízni jen prostředek přehybu",
-      "🧑 Rozevři papír jako knihu, ať vidíš přehyb. Stříhej podél přehybu od prvního do posledního řezu zdola. Oba konce ponech vcelku. Na A i B opatrně rozevři oko.",
+      "Vyznač řezy",
+      "Přehyb měj dole. První čáru nakresli 14 mm od kraje. Další dělej na A po 60 mm, na B po 20 mm. První čára vede od přehybu nahoru, druhá od horního okraje dolů. Tak je střídej. Každá měří 40 mm. Můžeš použít šablonu.",
     ]
   - [
-      "Protáhni každou kartičku",
-      "Popros dospělého, ať přidrží oko. Protahuj kartičku celou plochou k otvoru. Hrany drž rovně a při odporu povol. Vyndej kartičku a zkoušej další.",
+      "Nastřihni čáry",
+      "Stříhej přes obě vrstvy papíru. Na konci každé čáry zastav. Kousek papíru musí vždy zůstat vcelku. A má tři řezy, B jich má sedm.",
     ]
+  - [
+      "Prostřihni přehyb",
+      "Pohlednici rozevři jako knížku. Stříhej po přehybu od prvního řezu k poslednímu. Na obou koncích nech 14 mm přehybu vcelku. Z pohlednice je oko.",
+    ]
+  - [
+      "Natáhni a změř oko",
+      "Jeden konec přilep ke stolu. Nulu pravítka dej k tomuto konci. Druhý konec pomalu táhni, dokud se oko nenapne. Přečti délku. Když se papír natrhne, přestaň. Oko si nedávej na krk ani na hlavu.",
+    ]
+checks:
+  - ["Oko má volné konce", "Řez došel až ke kraji pohlednice. Slep konce páskou, nebo vezmi náhradní pohlednici."]
+  - ["Oko drží uprostřed pohromadě", "Kousek přehybu zůstal vcelku. Najdi ho a prostřihni."]
 craft_link: Šablona
 craft_title: Kam až stříhat na A a B
-craft_hint: "Polož vzor modrou hranou na přehyb. Pod dohledem stříhej oba listy zvlášť. Stříhej přes obě vrstvy jen po červenou tečku. Pak papír rozevři. Přehyb prostřihni mezi krajními řezy. Na obou koncích nech 1 cm vcelku."
+craft_hint: "Vystřihni vzor A i B. Polož vzor modrou hranou na přehyb pohlednice a přilep ho kouskem pásky. Stříhej po červených čarách skrz vzor i pohlednici, jen k tečce. Potom vzor sundej."

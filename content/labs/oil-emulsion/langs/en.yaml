@@ -1,29 +1,67 @@
 title: Oil and water emulsion
-question: 🔮 Predict – After which whisking time will two layers return first?
+question: 🔮 Predict – Oil floats on water. After which whisking does it separate first?
 materials:
-  - item: 💧 240 ml of water and 60 ml of cooking oil
-  - item: 📄 Paper towels
+  - item: 💧 300 ml water, 6 tbsp cooking oil
+    detail: yellow
+  - item: 🧾 Paper towels
+  - item: 🍼 1 empty PET bottle
+    detail: for the used oil
 tools:
-  - item: 🥛 Clear cup, at least 150 ml
-    detail: 6 cm wide or more
-  - item: 🥄 Narrow whisk
+  - item: 🥛 3 matching clear cups
+    detail: at least 200 ml
+  - item: 🥄 Tablespoon and narrow whisk
     alternative: fork
-  - item: 🕒 Stopwatch, 🧰 tray, jug, bottle
+  - item: 🫗 Jug, 🍽️ tray, 🕒 stopwatch, ✏️ pencil
 steps:
-  - 🧑 On the tray, pour 80 ml of water and 20 ml of oil into the cup. Guess how long the oil will take to return.
-  - Whisk below the surface for 5 s. 🧑 An adult times the whisking and restarts the stopwatch as it ends.
-  - ✅ Record the seconds until a continuous band of oil appears on top. Already visible? Record 0. If still absent after 120 s, record >120.
-  - 🧑 Pour into the bottle and wipe the equipment. Whisk fresh batches for 10 and 15 s at the same pace.
-rows: [Whisking (s), My guess (s), Time (s)]
-variants: ["5", "10", "15"]
-reason: In an emulsion the oil is scattered in drops. Oil is lighter than water, so the drops rise and join into a layer. Salad dressing in a bottle separates the same way.
-help: Help with water and timing at home. Stop and wipe up spills. Skip tasting. Keep oil out of the sink.
+  - Put the cups on the tray. Pour 100 ml of water and 2 tbsp of oil into each. Write three guesses.
+  - Hold the first cup. Whisk at the bottom 10×, there and back. If it splashes, slow down.
+  - Lift out the whisk. Start the 🕒 stopwatch at once. Yellow band from wall to wall? Write the time. After 120 s, write >120.
+  - Wipe the whisk. Whisk and time cup two 20×, cup three 40×. No tasting. 🧑 Last, pour all in the bottle.
+rows: [Whisking, My guess (s), Time (s)]
+variants: [10×, 20×, 40×]
+reason: Whisking tears the oil into drops. Oil is lighter than water, so the drops rise and join in a band. Small ones rise more slowly. Was your guess right? Shake salad dressing and watch.
+help: Stay at the table while the child works. Wipe up spills at once, floor too. Drink nothing, pour nothing down the sink. Take the bottle to oil collection.
 challenges:
-  - Pick a favourite. Call out when its oil band returns.
-  - How far apart are the times for 5 and 10 s of whisking?
-  - Guess the time for 15 s. Whisk a fresh batch at the same pace.
+  child: How many seconds apart are the times for the first and second cups?
+  teen: Choose 5 or 80 whisks. Guess the time and measure it in a new mixture.
+easier: A younger helper watches the cup and calls “band!” when the oil joins up.
+next: Oil or water? Which one takes paprika's colour?
 how: 🛠️ Whisk oil into water
 why: 💡 Understand emulsions
-test: 🧪 Time the layer's return
+test: 🧪 Time the oil's return
 improve: 🚀 Improve the test
-gap: Water / oil per trial
+gap: Water and spoons of oil
+construction:
+  - [
+      "Pour the water",
+      "Stand three cups on the tray. Put the jug on the table and fill it with water to the 100 ml mark. Pour it into the first cup. Fill the second and third the same way. Is the water equally high in all of them?",
+    ]
+  - [
+      "Add the oil",
+      "Pour 2 full tablespoons of oil into each cup. Look from the side. Where is the oil? In the table, write how many seconds you think it will take to return after each whisking.",
+    ]
+  - [
+      "Whisk the first cup",
+      "Hold the cup with one hand. With the other, stand the whisk on the bottom. Whisk quickly there and back. There and back counts as one. Count aloud to 10. Can you see yellow drops all through the water?",
+    ]
+  - [
+      "Start the stopwatch",
+      "After ten, lift the whisk straight up. Start the 🕒 stopwatch at once with your other hand. Lay the whisk on the tray. Do not touch or shake the cup now. Is the time running?",
+    ]
+  - [
+      "Watch for the yellow band",
+      "Look from the side. Are there only islands at the top? ⏳ Wait. Has the oil joined from wall to wall? Write the seconds. Is the band there at once? Write 0. After 120 s stop timing and write >120.",
+    ]
+  - [
+      "Wipe and go on",
+      "Wipe the whisk with a paper towel. Whisk the second cup 20× and time it. Wipe the whisk again. Whisk the third 40× and time it. Keep the same speed each time. Which band came back first?",
+    ]
+checks:
+  - [
+      The mixture splashes out,
+      "Stop and wipe the tray. Keep the whisk at the bottom and whisk more slowly. Whisk the other cups the same way.",
+    ]
+  - [
+      There are bubbles on top,
+      "Do not wait for them to go. Look from the side just below them. Time when the oil there joins in a band.",
+    ]

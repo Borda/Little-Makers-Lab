@@ -1,26 +1,28 @@
 title: Zkouška tvrdosti
-question: 🔮 Odhadni – Na čem nechá hrana mince nejhlubší rýhu?
+question: 🔮 Odhadni – Mýdlo, vosk, křída. Kde udělá mince nejhlubší rýhu?
 materials:
-  - item: 🧽 Kousek mýdla
-  - item: 🖍️ Kousek vosku
-  - item: 🧱 Kousek školní křídy
+  - item: 🧼 1 suché mýdlo
+  - item: 🕯️ 1 kus vosku
+    detail: dno široké svíčky
+  - item: 🤍 1 kus hranaté křídy
 tools:
-  - item: 🟫 Prkénko a hadřík
-  - item: ⚪ Jedna hladká mince
-  - item: 📏 Pravítko
+  - item: 🟫 Prkénko a vlhký hadřík
+  - item: 🪙 1 mince s hladkou hranou
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - Na prkénko dej suché vzorky. 🧑 Popros o rovné plošky dlouhé aspoň 3 cm.
-  - 📏 Tipni nejhlubší rýhu. Jeď hranou mince 2 cm po mýdle. Prsty stranou. Zastav, když vzorek klouže.
-  - Stejnou hranou a sklonem zkus jedním tahem vosk a křídu. Tlač podobně.
-  - ✅ Prach z křídy setři vlhkým hadříkem. Mýdla se nedotýkej. Porovnej rýhy z boku a zapiš hluboká, mělká nebo drolí se.
-rows: [Vzorek, Můj tip, Hloubka]
+  - Polož mýdlo, vosk a křídu na prkénko rovnou plochou nahoru. Zapiš tip.
+  - 📏 Před mýdlo dej pravítko. Drž mýdlo za bok. Hranou mince táhni 2 cm k prstům, ale nedotkni se jich. Klouže? Zastav a chyť ho pevněji.
+  - Přejeď jednou i vosk a křídu. Tlač pokaždé stejně.
+  - ✅ Prach z křídy setři hadříkem, nefoukej. Přejeď nehtem přes rýhy. Zapiš hluboká, mělká, drolí se.
+rows: [Vzorek, Můj tip, Rýha]
 variants: [Mýdlo, Vosk, Křída]
-reason: Mince tlačí na malou plošku. Kde částečky drží pevně, vznikne mělká rýha, kde slabě, hluboká nebo drolení. Ocelový hřebík poškrábe sklo, nehet ne.
-help: Připravte vzorky bez řezání a ohřívání. Na minci dohlédněte. Prach z křídy nesfukujte.
+reason: Mince odsouvá částečky od sebe. Kde drží pevně, je rýha mělká. Kde slabě, je hluboká nebo se drolí. Vyšel ti tip? Nehet je měkčí než sklo, a tak okno nepoškrábe.
+help: Najděte vzorky s aspoň 3 cm dlouhou rovnou plochou. Neřežte je ani neohřívejte. Mince ani křída nesmí do pusy.
 challenges:
-  - Ukaž stopu ve světle.
-  - Kolik stop je vidět?
-  - Tipni pořadí při tahu opačně. Rýhuj jako prve.
+  child: Kolik tahů potřebuje nejmělčí rýha, aby dohnala nejhlubší?
+  teen: Změň jen sklon mince. Tipni novou rýhu v mýdle a ověř ji vedle.
+easier: Přejeď mincí jen mýdlo a vosk. Kde zapadne nehet víc?
+next: Měkký vzorek povolil minci. Obrušuj teď hrany křídy a sleduj, jak se kulatí.
 how: 🛠️ Připrav zkoušku
 why: 💡 Pochop, co ukazuje rýha
 test: 🧪 Porovnej hloubku

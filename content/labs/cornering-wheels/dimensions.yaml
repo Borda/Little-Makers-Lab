@@ -3,12 +3,18 @@ chassis:
   - 10
   - 7
   - 3
+handle:
+  - 10
+  - 2.5
+  - 0.35
 track: 10
-wheel_radius: 2.5
+wheel_radius: 5
 wheel_thickness: 0.35
 axle_length: 12
 axle_radius: 0.15
 sleeve_length: 9
 sleeve_inner: 0.2
 sleeve_outer: 0.28
+stop_radius: 0.42
 lane_radius: 30
+lane_marks: 9

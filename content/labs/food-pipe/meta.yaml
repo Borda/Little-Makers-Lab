@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: food-pipe
 views:
-  preview: { position: [4, -78, 35], target: [0, 0, 10.5], scale: 46, size: [1440, 880] }
-  lab: { position: [3, -95, 29], target: [0, 0, 10.5], scale: 48, size: [1440, 708] }
+  preview: { position: [-22, -88, 42], target: [0, 0, 8.8], scale: 58, size: [1440, 880] }
+  lab: { position: [-20, -92, 36], target: [0, 0, 8.8], scale: 60, size: [1440, 708] }
 minutes: 15
 age: 7–12
+next: intestinal-folds
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 15 cm
 comparison: drawings/squeezes.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

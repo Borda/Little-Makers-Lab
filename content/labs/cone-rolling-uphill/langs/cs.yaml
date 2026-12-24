@@ -1,47 +1,66 @@
 title: Kužel do kopce
-question: 🔮 Odhadni – Kam se po puštění rozjede dvojitý kužel?
+question: 🔮 Odhadni – Dráha stoupá. Kam se rozjede kužel, když ho pustíš uprostřed?
 materials:
-  - item: 📄 1 list tužšího papíru A4
+  - item: 📄 2 listy tužšího papíru
+    detail: A4
   - item: 🟨 Papírová páska
+  - item: 🥛 Papírový kelímek
+    detail: nahoře 7 cm
 tools:
-  - item: 📏 2 pevná pravítka (30 cm), 1 pravítko k měření
-  - item: 📦 Kartonové podložky (dvě do výšky 4 cm, dvě do 5 cm)
-  - item: ✂️ Nůžky, kružítko a tužka
+  - item: 📏 2 stejná pevná pravítka
+    detail: 30 cm
+  - item: 📚 Starší knihy na sobě
+    detail: 4 cm a 5 cm
+  - item: ✂️ Nůžky, ✏️ tužka, 📏 krátké pravítko
+    detail: a bez tiskárny i kružítko
 steps:
-  - Postav dvě stejně nakloněná pravítka podle obrázků.
-  - U obou značek změř výšku špičky od podlahy. Výšku z dolní značky piš první.
-  - Polož kužel na dolní značku. Pusť ho bez postrčení a zapiš první směr.
-  - ✅ Odlep horní podložky. Přisuň je s pravítky k sobě na mezeru 4 cm a znovu je přilep. Zopakuj měření i puštění.
-rows: [Horní mezera, Výšky (cm), Směr]
-variants: [12 cm, 4 cm, 7 cm]
-reason: Vyšel ti tip? Do širší mezery kužel klesá hlouběji, takže střed může klesat i na stoupající dráze. Kulička na šikmé desce jede také tam, kde její střed klesá.
-help: Začněte na volné podlaze. Přidržte podložky při lepení. Při posunutí dráhy pokus zastavte.
+  - Vystřihni dva půlkruhy ze šablony. Z každého stoč kužel. Slep je širokými konci k sobě.
+  - Polož pravítka na knihy. Na nižší straně nech mezeru 4 cm, na vyšší 12 cm. Přilep je.
+  - Drž kužel uprostřed. Na přeložené kartičce označ výšku špičky. Tipni směr a pusť ho bez postrčení.
+  - ✅ Knihy kužel zastaví. Znovu označ špičku. Změř, oč se posunula. Totéž zkus s horní mezerou 4 cm.
+rows: [Horní mezera, Kam jel, Posun špičky (mm)]
+variants: [12 cm, 4 cm, Moje]
+reason: Vyšel ti tip? V širší mezeře sedí kužel hlouběji. Klesne víc, než dráha stoupne. Jede tedy k vyšším knihám, ale jeho střed klesá. Dolů se kutálí i míč z kopce. Najdeš takový?
+help: Vyberte knihy, kterým páska neublíží. Stavte na rovné podlaze, kudy se nechodí.
 challenges:
-  - "Ukaž cíl závodníka."
-  - "Porovnej výšky špičky v cm."
-  - "Mezera 7 cm. Tipni směr. Pusť z dolní značky."
+  child: Vyber si mezeru mezi 5 a 11 cm. Kam kužel pojede teď?
+  teen: Najdi mezeru, při které kužel zůstane stát. Měň ji po 5 mm.
+easier: Nic neměř. Jen ukaž, kam kužel pojede, a zkus obě dráhy.
+next: Kužel se rozjel sám. Teď kuličky povezou celý tác.
 how: 🛠️ Postav dráhu a kužel
-why: 💡 Pochop výšku středu
-test: "🧪 Vyber cíl kužele"
-improve: 🚀 Vylepši porovnání
-gap: Rozestup podložek
+why: 💡 Pochop, co klesá
+test: "🧪 Porovnej dvě dráhy"
+improve: 🚀 Vylepši dráhu
+gap: Mezi knihami
 construction:
   - [
-      "Vystřihni dva půlkruhy",
-      "Na list narýsuj dva půlkruhy s poloměrem 8 cm. Každý vystřihni i podél rovné strany. Na rovné straně najdi střed.",
+      "Vystřihni díly",
+      "Vytiskni šablonu na tužší papír a vystřihni oba půlkruhy. Bez tiskárny je narýsuj kružítkem s poloměrem 8 cm. Z druhého listu vystřihni kartičku 10 × 10 cm a přelož ji napůl.",
     ]
   - [
-      "Slep dva kužely",
-      "U každého půlkruhu přilož rovné poloviny k sobě, hranu k hraně. Spoj je páskou zevnitř. Uprostřed vznikne špička. Přilož kruhové okraje obou kuželů k sobě a spoj je páskou kolem dokola. 💡 Kužel při každé otáčce nadskočí? Uhlaď záhyby pásky a zkontroluj, že se hrany papíru nepřekrývají.",
+      "Stoč kužel",
+      "Stáhni obě půlky rovné strany k sobě, pruhy ven. Kraje se jen dotknou, nepřekrývají se. Spoj je zvenku páskou. Z krátké rysky je špička. Stejně stoč druhý kužel.",
     ]
   - [
-      "Zvedni pravítka",
-      "Na podlaze polož dolní a horní pár podložek 24 cm od sebe podél dráhy. Polož na ně pravítka. Horní plocha je dole ve výšce 4 cm, nahoře 5 cm. Nad každým párem změř mezeru mezi vnitřními hranami: dole 4 cm, nahoře 12 cm. Přilep pravítka k podložkám a podložky k podlaze.",
+      "Nalep čtyři pásky",
+      "Postav jeden kužel špičkou do kelímku. Na okraj nalep kolem dokola čtyři krátké pásky. Spodní půlka každé drží na kuželu, horní trčí nad okraj.",
     ]
   - [
-      "Označ a změř výšku",
-      "Udělej dvě značky napříč dráhou, 6 cm a 18 cm od dolní řady. Namiř špičky kužele do stran. Drž je nad dvojicí značek. Postav pravítko vedle špičky. Nulu dej k podlaze. Zastav kužel dlaní, než dojede ke konci dráhy.",
+      "Spoj oba kužely",
+      "Postav druhý kužel na první, okraj na okraj. Pootoč ho, ať spoje nejsou nad sebou. Přitlač k němu všechny čtyři pásky. Vyndej kužel z kelímku. Oblep spoj páskou kolem dokola a uhlaď ji. Točí se hladce v prstech?",
     ]
+  - ["Postav knihy", "Na podlaze srovnej dva komínky knih. Jeden je vysoký 4 cm, druhý 5 cm. Mezi komínky nech 24 cm."]
+  - [
+      "Polož pravítka",
+      "Polož pravítka z jednoho komínku na druhý, čísla ven. Na každé knize leží konec dlouhý asi 3 cm. Mezi pravítky změř dole 4 cm a nahoře 12 cm. Přilep všechny čtyři konce. Trčí obě pravítka do stran stejně?",
+    ]
+  - [
+      "Označ výšku špičky",
+      "Polož kužel napříč. Obě špičky ukazují na číslo 15. Jednou rukou kužel drž. Kartičku postav těsně ke špičce a ve stejné výšce udělej čárku. Pak kužel pusť. Až se zastaví, postav kartičku zase ke špičce a udělej druhou čárku.",
+    ]
+checks:
+  - [Kužel poskakuje nebo stojí, "Uhlaď pásku na širokém spoji. Nic z ní nesmí trčet."]
+  - [Kužel se stočí šikmo, "Srovnej pravítka. Obě mají mířit do stran stejně."]
 craft_title: Dvě poloviny dvojitého kužele
 craft_link: Šablona
-craft_hint: Vystřihni oba půlkruhy z tužšího papíru. Krátká ryska ukazuje budoucí špičku. Nestříhej do ní. Než slepíš kruhové okraje, pootoč jeden kužel tak, aby se oba rovné spoje nesešly na stejném místě.
+craft_hint: Vystřihni oba půlkruhy z tužšího papíru. Krátká ryska ukazuje budoucí špičku. Nestříhej do ní. Než kužely spojíš, pootoč jeden tak, aby se rovné spoje nesešly na stejném místě.

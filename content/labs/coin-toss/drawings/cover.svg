@@ -1,19 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450">
-  <rect data-map="hide" width="900" height="450" rx="24" fill="#294965"/>
-  <path d="M75 328 165 118l382 2-38 222z" fill="#193647"/>
-  <path d="M65 305 151 96l396 2-60 230z" fill="#a24435" stroke="#f0ad82" stroke-width="8" stroke-linejoin="round"/>
-  <path d="m105 282 68-157 335 2-48 172z" fill="#ce785b" stroke="#77362b" stroke-width="7" stroke-linejoin="round"/>
-  <ellipse cx="288" cy="216" rx="42" ry="33" fill="#8f4f2e"/>
-  <ellipse cx="286" cy="208" rx="39" ry="30" fill="#e1a739" stroke="#935126" stroke-width="4"/>
-  <ellipse cx="286" cy="208" rx="32" ry="24" fill="#f3cb66" stroke="#9d6529" stroke-width="3"/>
-  <text x="286" y="221" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="35" fill="#633e22">1</text>
-  <path d="m590 115 236 28-23 213-254-27z" fill="#193647"/>
-  <path d="m580 103 236 28-23 211-254-27z" fill="#fff4d8" stroke="#d4c29f" stroke-width="5"/>
-  <g transform="translate(665 218) rotate(7)" stroke="#33485c" stroke-width="5" stroke-linecap="round">
-    <path d="M13-76v153" stroke="#a9b5b4"/>
-    <path d="M-59-16v21m13-21v21m13-21v21m13-21v21m-43-5 47-13M-59 15v20m13-20v20m13-20v20M-59 44v20m13-20v20m13-20v20m13-20v20"/>
-    <path d="M37-16v21m13-21v21m13-21v21m13-21v21m-43-5 47-13M37 15v20m13-20v20M37 44v20m13-20v20m13-20v20"/>
-    <circle cx="56" cy="-49" r="13" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Coin in a tray and a tally slip with five marks</title>
+  <rect data-map="hide" width="720" height="300" rx="18" fill="#D9E6EF"/>
+  <rect x="56" y="33" width="342" height="234" rx="6" fill="#B9543C" stroke="#9C2F22" stroke-width="3"/>
+  <rect x="68" y="45" width="318" height="210" rx="3" fill="#D98A6C" stroke="#9C2F22" stroke-width="2"/>
+  <g>
+    <circle cx="242" cy="159" r="21.6" fill="#F4C54A" stroke="#8A5A12" stroke-width="2"/>
+    <circle cx="242" cy="159" r="18.144" fill="#FAD872" stroke="#8A5A12" stroke-width="1.2"/>
+    <text data-role="reading" x="242" y="171.96" text-anchor="middle" fill="#623E23" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">1</text>
   </g>
-  <text x="616" y="166" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="700" font-size="27" fill="#33485c">1</text>
+  <rect x="458" y="62" width="198" height="162" rx="2" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M557 72V214" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <g>
+    <circle cx="508" cy="96" r="22" fill="#F4C54A" stroke="#8A5A12" stroke-width="2"/>
+    <circle cx="508" cy="96" r="18.48" fill="#FAD872" stroke="#8A5A12" stroke-width="1.2"/>
+    <path d="M508.0 83.2L511.6 91.9L521.0 92.7L513.8 98.8L516.0 107.9L508.0 103.0L500.0 107.9L502.2 98.8L495.0 92.7L504.4 91.9Z" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.6"/>
+  </g>
+  <g>
+    <circle cx="607" cy="96" r="22" fill="#F4C54A" stroke="#8A5A12" stroke-width="2"/>
+    <circle cx="607" cy="96" r="18.48" fill="#FAD872" stroke="#8A5A12" stroke-width="1.2"/>
+    <text data-role="reading" x="607" y="108.96" text-anchor="middle" fill="#623E23" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">1</text>
+  </g>
+  <path d="M496 140v36M509 140v36M522 140v36" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M600 140v36M613 140v36" fill="none" stroke="#153449" stroke-width="4"/>
 </svg>

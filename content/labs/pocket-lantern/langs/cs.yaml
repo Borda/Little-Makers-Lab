@@ -1,48 +1,69 @@
 title: Lucerna do stanu
-question: 🔮 Odhadni – Pomůže papír vidět víc značek?
+question: 🔮 Odhadni – Kolik křížků v krabici uvidíš s papírovou stříškou a kolik bez ní?
 materials:
   - item: 📦 Krabice od bot
     detail: asi 30 × 20 × 15 cm
-  - item: 📄 Průsvitný pečicí papír
-    detail: asi 40 × 12 cm
-  - item: 🟨 Páska
+  - item: 📄 Pečicí papír
+    detail: 2 pruhy 40 × 12 cm
+  - item: 🟨 Malířská páska
+    detail: 2 kousky po 5 cm
 tools:
-  - item: 🔦 Chladná LED baterka
-    detail: uzavřená, asi 8 cm
+  - item: 🔦 LED baterka
+    detail: nejvýš 8 cm vysoká
   - item: 📏 Pravítko
-  - item: ✏️ Tmavá tužka
+  - item: ✂️ Nůžky
+  - item: ✏️ Obyčejná tužka
 steps:
-  - Otoč otvor k sobě. Nakresli stejné křížky vlevo, vpravo a nahoře. Zvol první cíl pátrání.
-  - 🧑 Postav baterku čelem nahoru doprostřed u vchodu. Přehni papír do stříšky, patky přichyť malým kouskem pásky. Nad sklem nech aspoň 5 cm.
-  - V přítmí sviť krátce na nejnižší výkon. Ze stejného místa spočítej zřetelné křížky s papírem i bez něj. Stříšku jen zvedni za patky. Baterku neposouvej.
-  - ✅ Zapiš oba počty ve 3 kolech. Střídej, čím začínáš. Mezi pokusy zhasni.
-rows: [Kolo, Bez papíru, S papírem]
+  - Na strop a obě boční stěny krabice nakresli po 3 křížcích, silný, slabší a sotva viditelný.
+  - Postav baterku sklem vzhůru. Nasuň nad ni složenou stříšku a přilep patky. 🧑 Dospělý změří mezeru, aspoň 5 cm.
+  - Napiš tipy pod tabulku. Zatemni pokoj, zapni nejnižší výkon a zepředu počítej křížky. Nehleď do skla.
+  - ✅ Zhasni baterku, rozsviť v pokoji a zapiš počet. Vysuň stříšku a počítej znovu. Udělej 3 kola, ve 2. začni bez ní. Hřeje baterka? Zhasni a skonči.
+rows: [Kolo, Se stříškou, Bez stříšky]
 variants: ["1", "2", "3"]
-reason: Papír rozptýlí světlo do stran, a tak osvítí i stěny. Nad baterkou ho může dopadnout méně. Stejně svítí stan s lampou.
-help: Nechte oba konce stříšky otevřené. Při zahřátí hned vypněte. Nemiřte do očí a nepoužívejte plamen.
+reason: Papír část světla propustí a rozptýlí do mnoha směrů, proto ho víc míří na boční stěny. Vyšel ti tip? Podobně svítí světlý stan s lampou uvnitř.
+help: LED baterka nesmí hřát, jinak ji hned vypněte. Konce stříšky nechte volné. Nikdo se nedívá do skla. Žádný plamen.
+easier: Nakresli jen silné křížky a ukaž ten, který vidíš první.
+next: Lucerna svítí. Teď baterkou vyblikej tajné písmeno!
 challenges:
-  - Ohlas první nalezený křížek.
-  - Kolikrát pomohl papír k vyššímu počtu?
-  - Tipni a spočítej křížky s jiným papírem.
+  child: O kolik křížků se liší oba počty v každém kole?
+  teen: Polož na stříšku druhou, dospělý přeměří mezeru. Tipni počet křížků a ověř ho.
 how: 🛠️ Postav model stanu
 why: 💡 Pochop rozptyl světla
 test: 🧪 Porovnej osvětlení
 improve: 🚀 Změň stříšku
-gap: Volný odstup alespoň
+gap: Mezera nad sklem aspoň
 construction:
   - [
-      "Označ vnitřek",
-      "Postav krabici otvorem k sobě, delší stranou na stůl. Nakresli dovnitř po jednom stejně velkém křížku na levou stěnu, pravou stěnu a strop.",
+      "Nakresli křížky",
+      "Postav krabici na delší bok, otvorem směrem k tobě. Na strop, pravou stěnu a levou stěnu nakresli po 3 křížcích velkých 3 cm. První přitlač silně, druhý slabě a třetí tak, aby byl sotva vidět.",
     ]
   - [
       "Postav baterku",
-      "🧑 S dospělým postav zhasnutou LED baterku vysokou asi 8 cm na dno doprostřed u vchodu. Sklo míří vzhůru. Ověř, že baterka sama stojí.",
+      "Postav zhasnutou baterku doprostřed otvoru, asi 2 cm od jeho okraje. Sklo míří vzhůru. Musí sama stát a měřit nejvýš 8 cm. Obkresli její dno tužkou.",
+    ]
+  - [
+      "Označ ohyby",
+      "Vystřihni 2 pruhy pečicího papíru 40 × 12 cm. Jeden si nech na vylepšení. Na druhém od každého kratšího konce odměř 2 cm a 18 cm. Čárky udělej na obou dlouhých okrajích.",
     ]
   - [
       "Slož stříšku",
-      "Rozlož papír 40 × 12 cm. Uprostřed nech rovný pás široký asi 4 cm. Po obou stranách ohni 16 cm dolů. Poslední 2 cm na každém konci ohni ven.",
+      "Ohni papír u čárek 18 cm dolů. Prst veď od jedné čárky k protější. Kousky dlouhé 2 cm ohni ven. To jsou patky. Nahoře zůstane rovný pás.",
     ]
   - [
-      "Zkontroluj mezeru",
-      "🧑 S dospělým přichyť obě patky ke dnu jen malým kouskem pásky asi 20 cm od sebe. Obě čela nech otevřená. Změř mezeru nad sklem. Je-li menší než 5 cm, před rozsvícením střechu zvedni.",
+      "Přilep patky",
+      "Nasuň stříšku otvorem krabice nad baterku. Ohyby u patek dej 20 cm od sebe. Každou patku přilep ke dnu jedním kouskem pásky. Obkresli obě patky.",
     ]
+  - [
+      "Změř mezeru",
+      "🧑 Dospělý drží pravítko svisle před baterkou. Nula je u horního okraje skla. Papír musí být aspoň 5 cm nad sklem. Pak začni pokus ty.",
+    ]
+  - [
+      "Vyměň stříšku",
+      "Zhasni baterku, rozsviť v pokoji a zapiš počet. Odlep pásku ode dna a vysuň stříšku směrem k tobě. Baterku nech stát. Při návratu polož patky na jejich obrys a přilep je. 🧑 Dospělý znovu změří mezeru, pak sviť ty. Na vylepšení slož stejně druhý pruh a polož ho na stříšku.",
+    ]
+checks:
+  - [
+      "Stříška se prohýbá ke sklu",
+      "Zhasni baterku. Znovu ohni papír u čárek. Přilep patky 20 cm od sebe. 🧑 Dospělý znovu změří mezeru.",
+    ]
+  - ["Vždycky vidíš všech 9 křížků", "Zhasni lampu v pokoji a zatáhni závěsy. Potom začni znovu 1. kolem."]

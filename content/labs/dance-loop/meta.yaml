@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: dance-loop
 views:
-  preview: { position: [0, -16, 48], target: [0, 0, 0], scale: 41, size: [1440, 880] }
-  lab: { position: [0, -18, 48], target: [0, 0, 0], scale: 41, size: [1440, 760] }
-minutes: 20
-age: 6–12
+  preview: { position: [0, -16, 48], target: [0, 0, 0], scale: 33, size: [1440, 780] }
+  lab: { position: [0, -18, 48], target: [0, 0, 0], scale: 32, size: [1440, 560] }
+minutes: 25
+age: 7–12
+next: hanoi-towers
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 4 × 4 cm
+caption: 4 cm
 comparison: drawings/loops.svg

@@ -5,20 +5,21 @@ materials:
 tools:
   - item: 📏 1 ruler
   - item: ✏️ 1 pencil
-  - item: ✂️ 1 pair of scissors for the adult
+  - item: ✂️ 1 pair of round-tipped scissors
 steps:
-  - 🧑 At a table, get 3 strips measuring 24 × 4 cm from an adult.
-  - Write your guesses for one, two and three folds. ↪️ Bring the short ends of the first strip together and press the fold.
-  - Fold the second twice and the third three times. Each time fold the whole stack in half.
-  - Choose a strip for an accordion. ✅ Open the strips. Count every section, including the ends, and compare with your guesses.
+  - ✏️ Rule 4 strips of 24 × 4 cm. ✂️ Cut them out. Save the fourth for the challenge.
+  - How many sections after 1, 2 and 3 folds? Write your guesses.
+  - ↪️ On the first strip, bring one short end to the other and smooth the fold. Fold the second twice, the third three times. Each time fold the whole stack in half.
+  - ✅ Open the strips. Count the end sections too. Choose a strip and draw a carriage on each section.
 rows: [Folds, My guess, Sections]
-variants: [One, Two, Three]
-reason: Each fold splits every section in half, so the count doubles. The layers double too, so the next fold is harder.
-help: Cut out three matching strips. Stop when the paper is hard to fold.
+variants: [1×, 2×, 3×]
+reason: Was your guess right? A new fold goes through all the layers at once. It halves every section, so there are twice as many. Look for such sections on an opened napkin.
+help: Help to rule the first strip. Put the scissors away after use. Stop when it is hard to fold.
 challenges:
-  - Open the accordion and call out the sections.
-  - How many creases sit between the sections?
-  - Guess and compare sections and creases from 2 and 3 folds of the same strip.
+  child: Measure one section on each strip. How many times does the shortest fit into the longest?
+  teen: Fold the fourth strip into thirds, then the stack into thirds. How many sections do you guess? Check.
+easier: Start with one strip. After each fold, open it and count the sections.
+next: Numbers that keep doubling can write all the others.
 how: 🛠️ Prepare and fold
 why: 💡 Understand doubling
 test: 🧪 Compare section counts

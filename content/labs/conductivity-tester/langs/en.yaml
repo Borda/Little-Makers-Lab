@@ -1,28 +1,29 @@
 title: Conductivity tester
-question: 🔮 Predict – Which spoon conducts current?
+question: 🔮 Predict – What will light the bulb?
 materials:
   - item: 📄 1 sheet of paper
     alternative: back of a leaflet
   - item: 🔋 1 AA battery
-    detail: 1.5 V, for the kit only
+    detail: 1.5 V, fitted only by an adult
 tools:
   - item: 🥄 Metal and plastic spoons
-  - item: ✏️ Pencil
-  - item: 🔆 Optional borrowed kit
-    detail: fused AA holder, 1.5 V bulb, 3 insulated clip leads
+  - item: ✏️ Pencil and ruler
+  - item: 🔆 Borrowed kit
+    detail: fused AA holder, 1.5 V bulb in a socket, 3 insulated clip leads
 steps:
-  - "Pick a favourite. Predict light or dark. Trace + through the bulb to −."
-  - 🧑 Show the adult the metal handle (A). The adult clips on both leads and briefly fits the AA. Watch the bulb.
-  - 🧑 The adult removes the AA, clips both leads onto plastic handle (B) and briefly fits the AA. In C the clips stay apart.
-  - ✅ Record light or dark. With paper alone, draw a possible path.
-rows: [In the gap, My guess, Light]
-variants: [A · Metal, B · Plastic, C · Empty]
-reason: Current must pass from one clip to the other. Bare metal lets it through, so the bulb lights. Plastic and an empty gap block it. So cables have metal wire and plastic cover.
-help: Wire it dry, no mains. Bulb stays in circuit. AA in briefly, out before changes. Stop if hot or faulty.
+  - "Guess light or dark for A, B and C. Write your guesses in the table."
+  - "The AA holder is empty. Lay the metal spoon by the clips (A). Point to two spots 5 cm apart on it."
+  - "🧑 The adult clips on there, briefly fits the AA and removes it. Only watch the bulb and note the result."
+  - "✅ Repeat steps 2 and 3 with plastic (B). Then try the clips 5 cm apart with no spoon (C). Compare your notes with your guesses."
+rows: [In the gap, My guess, Result]
+variants: [A · Metal, B · Plastic, C · Nothing]
+reason: Metal lets current through from clip to clip, so the bulb lights. Plastic and the empty gap break its path, so it stays dark. Was your guess right? So cables have metal inside, plastic outside.
+help: Wire the kit first as in the build, dry, no mains. Join poles only through the bulb. AA in briefly, out before changes. Stop if faulty or warm.
 challenges:
-  - "Announce the winning spoon."
-  - "Compare plastic with the gap."
-  - "Predict the light with foil. Trace the link."
+  child: "Point to spots 2 cm, then 8 cm apart on metal. Compare the light."
+  teen: "Put a paper strip under one clip on the metal. Guess and test."
+easier: A younger helper calls out light or dark in every trial.
+next: You know what conducts. Now send current through two bulbs!
 how: 🛠️ Set up the tester
 why: 💡 Understand conductivity
 test: 🧪 Compare three trials
@@ -30,18 +31,23 @@ improve: 🚀 Improve the test
 gap: Trials
 construction:
   - [
-      "Compare handles",
-      "Lay the two dry spoons side by side. Find two spots well apart on each handle. On the metal spoon, check that both spots are bare metal.",
-    ]
-  - [
-      "Start with the bulb",
-      "Draw an AA holder with a bulb in its socket above it. 🧑 With a kit, an adult joins + on the empty holder to one socket terminal. Draw the connection.",
+      "Connect the bulb",
+      "The AA holder is empty. 🧑 An adult uses the first lead to join + on the holder to one socket contact. Find the + and − marks on the holder.",
     ]
   - [
       "Leave a gap",
-      "🧑 An adult attaches a lead to the other socket terminal and another to −. They keep the free clips apart. Leave room for a spoon between them in your drawing.",
+      "🧑 An adult joins the second lead to the free socket contact and the third to −. They lay the free clips 5 cm apart. Move your finger from + through the bulb to the gap. No kit? Draw this path on paper and add a spoon in the gap.",
     ]
   - [
-      "Add the metal spoon",
-      "🧑 With the AA out, an adult clips onto the two chosen spots on the metal handle. Look to check that the clips stay apart. Without a kit, draw the spoon.",
+      "Put a spoon in the gap",
+      "Use the ruler to find two places 5 cm apart on the dry metal handle. They must be bare metal. Lay the handle under the clips and point to the places. 🧑 With no AA, an adult clips onto them. Look to check that the clips grip the metal and do not touch.",
+    ]
+checks:
+  - [
+      "Dark with metal, and a clip lies beside it",
+      "🧑 An adult takes the AA out and clips onto bare metal. Still dark? They check the bulb and the battery.",
+    ]
+  - [
+      "It lights with no spoon",
+      "The clips touch. 🧑 An adult takes the AA out and lays them 5 cm apart. Repeat trial C.",
     ]

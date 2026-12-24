@@ -1,17 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <g stroke-width="2.7" stroke-linejoin="round">
-    <rect x="32" y="171" width="332" height="24" fill="#f4cf90" stroke="#153449"/>
-    <rect x="178" y="157" width="44" height="14" fill="#f4cf90" stroke="#153449"/>
-    <rect x="190" y="20" width="20" height="151" fill="#f4cf90" stroke="#153449"/>
-    <rect x="95" y="148" width="210" height="9" fill="#fff5d5" stroke="#153449"/>
-    <path d="M144 148V108H256V148H249V115H151V148Z" fill="#ed596b" stroke="#153449" />
-    <path d="M144 68V108H256V68H249V101H151V68Z" fill="#066e69" stroke="#153449" />
-    <rect x="189" y="20" width="22" height="137" fill="#f4cf90" stroke="#153449"/>
-    <rect x="311" y="148" width="28" height="23" fill="#f4cf90" stroke="#153449"/>
-    <rect x="305" y="148" width="6" height="9" fill="#b13929" stroke="#153449"/>
-    <path d="M76 84Q48 128 90 148l-7 -16m7 16h-19" fill="none" stroke="#236baa" stroke-width="5"/>
-    <g transform="translate(370 52) rotate(127)">
-    <path d="M0 0H86m-12 -9l12 9 -12 9" fill="none" stroke="#236baa" stroke-width="5"/>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 12 400 204" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fold the foot, tape it to the marked field and let the arm rest lightly on the disc</title>
+  <path d="M14.0 40.0H64.4V73.6H42.0V136.6H14.0Z" fill="#C6B2E6" stroke="#5A3A94" stroke-width="2.5"/>
+  <path d="M42.0 40.0L42.0 47.9M42.0 52.9L42.0 60.7M42.0 65.7L42.0 73.6" fill="none" stroke="#5A3A94" stroke-width="2" stroke-linecap="butt"/>
+  <g data-symbol="actions/fold" transform="translate(62 178) scale(0.7 0.7)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M31 31L59 34.5L53.5 60L25.5 56Z" fill="#ADCFF6"/>
+<path d="M59 34.5L53.5 60L25.5 56L26.4 52L50.4 55.4L55 34Z" fill="#7FB2EA"/>
+<path d="M31 31L59 34.5L53.5 60L25.5 56Z" fill="none" stroke="#1F4E86"/>
+<path d="M31 31L6 21.5L4.5 46.5L25.5 56Z" fill="#FAF6D5"/>
+<path d="M31 31L25.5 56L21.2 54L26.4 29.3Z" fill="#E8D9A0"/>
+<path d="M31 31L6 21.5L4.5 46.5L25.5 56Z" fill="none" stroke="#8A5A12"/>
+<path fill="none" d="M11 13.5Q29 -2 45.5 14.5" stroke="#1F4E86" stroke-width="4.6"/>
+<path d="M52.5 23L38.5 18.5L50 7.5Z" fill="#1F4E86" stroke="#1F4E86"/>
+</g>
+</g>
+<!-- end actions/fold -->
+  </g>
+  <path d="M84 96L124 96M114.9 89.79L124 96L114.9 102.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M134.1 160.6L296.3 214.0L296.3 206.9L134.1 153.5Z" fill="#BC8647" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M296.3 214.0L389.9 121.6L389.9 114.5L296.3 206.9Z" fill="#A97439" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M134.1 153.5L296.3 206.9L389.9 114.5L227.7 61.1Z" fill="#FFFFFF" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M340.7 122.0L360.6 128.5L377.9 111.5L358.0 104.9Z" fill="#E9E1F6"/>
+  <path d="M231.0 164.6L219.5 175.9" fill="none" stroke="#BC3B25" stroke-width="4.75"/>
+  <path d="M202.2 143.1L186.9 145.5" fill="none" stroke="#153449" stroke-width="2.75"/>
+  <path d="M208.4 116.4L194.7 111.8" fill="none" stroke="#153449" stroke-width="2.75"/>
+  <path d="M246.0 99.9L241.9 91.2" fill="none" stroke="#153449" stroke-width="2.75"/>
+  <path d="M293.0 103.4L304.5 92.1" fill="none" stroke="#BC3B25" stroke-width="4.75"/>
+  <path d="M257.7 122.2V134.0A4.3 2.5 0 0 0 266.3 134.0V122.2Z" fill="#E4F1F6" stroke="#4A6273" stroke-width="1.75"/>
+  <ellipse cx="262.0" cy="122.2" rx="4.3" ry="2.5" fill="#C5DAE4" stroke="#4A6273" stroke-width="1.75"/>
+  <path d="M204.4 118.6V122.2A57.6 32.8 0 0 0 319.6 122.2V118.6Z" fill="#DDB763" stroke="#8A5A12" stroke-width="2.5"/>
+  <ellipse cx="262.0" cy="118.6" rx="57.6" ry="32.8" fill="#F9DE9B" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M248.3 132.2L240.4 140.0" fill="none" stroke="#BC3B25" stroke-width="4.25"/>
+  <path d="M234.3 146.0L247.4 141.3L234.9 137.2Z" fill="#BC3B25" stroke="#BC3B25" stroke-width="1"/>
+  <path d="M239.0 104.5V118.6A23.0 13.1 0 0 0 285.0 118.6V104.5Z" fill="#D45A48" stroke="#9C2F22" stroke-width="2.5"/>
+  <ellipse cx="262.0" cy="104.5" rx="23.0" ry="13.1" fill="#EE7A68" stroke="#9C2F22" stroke-width="2.5"/>
+  <ellipse cx="262.0" cy="104.5" rx="3.2" ry="1.8" fill="#7E241A" stroke="#9C2F22" stroke-width="1"/>
+  <path d="M243.3 118.6L253.9 122.8L253.9 131.7L246.7 137.6L236.0 133.3L243.3 127.4Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M268.1 123.2L279.3 119.5L279.3 128.3L285.6 134.6L274.4 138.3L268.1 132.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M285.8 112.3L284.7 105.0L284.7 113.8L297.3 113.2L298.4 120.5L285.8 121.2Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M259.8 82.0V104.5A2.2 1.2 0 0 0 264.2 104.5V82.0Z" fill="#EBC98B" stroke="#8A5A12" stroke-width="1.75"/>
+  <ellipse cx="262.0" cy="82.0" rx="2.2" ry="1.2" fill="#F6DFB4" stroke="#8A5A12" stroke-width="1.75"/>
+  <path d="M341.3 122.2L361.3 128.8L378.5 111.7L358.6 105.1Z" fill="#C6B2E6" stroke="#5A3A94" stroke-width="2.5"/>
+  <path d="M308.9 154.2L358.6 105.1L358.6 81.5L308.9 130.6Z" fill="#C6B2E6" stroke="#5A3A94" stroke-width="2.5"/>
+  <path d="M345.4 126.4L366.6 133.3L381.0 119.1L359.8 112.2Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <g data-symbol="actions/tape" transform="translate(352 34) scale(0.7 0.7)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g transform="translate(32 30) rotate(-18)">
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="#FFDA38"/>
+<path d="M-23.4 9.8H23.4L27 13H-27Z" fill="#E9A92A"/>
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="none" stroke="#8A5A12"/>
+<path fill="none" d="M-18 -7H12" stroke="#FFF4C9" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end actions/tape -->
   </g>
 </svg>

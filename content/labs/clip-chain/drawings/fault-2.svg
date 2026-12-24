@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" stroke-linecap="round" stroke-linejoin="round">
+  <title>The loop of the second clip is threaded through the first clip</title>
+  <g>
+    <rect x="0" y="0" width="240" height="160" rx="8" fill="#EDF5F9" stroke="#EDF5F9" stroke-width="0.1"/>
+    <g transform="translate(120 42) scale(2.3)">
+      <g>
+        <rect x="-52.1739" y="-16.5" width="104.348" height="67.8043" rx="0" fill="#E9C79A" stroke="#E9C79A" stroke-width="0.1"/>
+        <rect x="-52.1739" y="-23" width="104.348" height="6.5" rx="0" fill="#C98F58" stroke="#C98F58" stroke-width="0.1"/>
+        <path d="M-52.173913043478265 -16.5H52.173913043478265" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+      </g>
+      <g>
+        <rect x="-22.5" y="-16.5" width="45" height="16.5" rx="4" fill="#DE4B3B" stroke="#9C2F22" stroke-width="1.8"/>
+        <path d="M-20 -3.2H20" fill="none" stroke="#B5372B" stroke-width="2.4"/>
+      </g>
+      <g>
+        <path d="M-46 -16.2H-24.4V0.6H24.4V-16.2H46" fill="none" stroke="#8A5A12" stroke-width="4.4"/>
+        <path d="M-45 -16.2H-24.4V0.6H24.4V-16.2H45" fill="none" stroke="#F6DF8B" stroke-width="2.4"/>
+      </g>
+      <g transform="translate(0 21) rotate(14)">
+        <g transform="translate(0 0)">
+          <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#4A6273" stroke-width="2.7"/>
+          <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#EDF3F6" stroke-width="1.2"/>
+        </g>
+      </g>
+      <g transform="translate(0 0)">
+        <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#4A6273" stroke-width="2.7"/>
+        <path d="M4 21V4.2A4 4 0 0 0 -4 4.2V25.4A3.4 3.4 0 0 0 2.8 25.4V6.6A2.7 2.7 0 0 0 -2.6 6.6V21" fill="none" stroke="#EDF3F6" stroke-width="1.2"/>
+      </g>
+      <g transform="translate(0 21) rotate(14)">
+        <path d="M-4 15V4.2A4 4 0 0 1 0 0.2" fill="none" stroke="#4A6273" stroke-width="2.7"/>
+        <path d="M-4 15V4.2A4 4 0 0 1 0 0.2" fill="none" stroke="#EDF3F6" stroke-width="1.2"/>
+      </g>
+    </g>
+  </g>
+</svg>

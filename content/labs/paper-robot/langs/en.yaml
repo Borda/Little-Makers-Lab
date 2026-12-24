@@ -1,27 +1,30 @@
 title: Lost paper robot
-question: 🔮 Predict – Which command gets the robot to the star?
+question: 🔮 Predict – Where will the robot end up if you swap just one command?
 materials:
-  - item: 📄 1 sheet of paper
+  - item: 📄 1 sheet for the map
     detail: at least 17 × 17 cm
-  - item: 📄 7 paper cards
-    detail: 4 × 4 cm
+  - item: 📄 1 sheet for the cards
+    detail: at least 16 × 8 cm
+    alternative: coloured
 tools:
   - item: 📏 1 ruler
-  - item: 🖊️ 1 marker
-    alternative: pencil
+  - item: ✏️ 1 pencil
+    alternative: marker
+  - item: ✂️ Scissors
 steps:
-  - "🧑 Copy the map at a table. Draw a robot on a card. Name its job. Start it on the circle."
-  - Make six arrow cards. Set out row 1. Predict where the robot will stop before each run.
-  - Read from the left. Move the robot one square per arrow. Stop before the cross or edge.
-  - ✅ Record cross, edge or star. Try rows 2 and 3 from the circle. Change only the second arrow.
-rows: [Row, My guess, End]
-variants: ["1", "2", "3"]
-reason: The robot stops at the command that would send it onto the cross. So you know which card to swap and can leave the rest. Fixing commands is called debugging.
-help: Help copy the marks into the right squares. If the map shifts, realign it and restart. Cut the egg-carton cups for the roll robot.
+  - "Draw a map with nine squares. Add a circle, a cross and a star. 🧑 An adult checks the map."
+  - Cut out 8 cards with a robot, six arrows and a cross. Put the cross aside for later.
+  - "Lay out row 1 and put the robot on the circle. Write your guess: cross, edge or star?"
+  - Read from the left. Slide the robot a square per arrow. Stop before cross or edge. ✅ Note the end. Swap only card 2, guess and run rows 2 and 3 from the circle.
+rows: [Row and 2nd card, My guess, End]
+variants: [1 right, 2 left, 3 up]
+reason: The robot does one card at a time. A wrong command stops it before the rest. Just swap the first wrong card. That is debugging. Was your guess right? Fix building sets like this.
+help: Check the marks on the map against the picture. For the toilet-roll robot, cut two joined cups out of an egg carton.
+easier: A younger helper says a direction and slides the robot one square.
+next: Now search a maze. What if you meet a wall?
 challenges:
-  - "Call where the robot stops."
-  - "Count turns to the star."
-  - "Swap arrow 2. Guess the first change. Start both at the circle."
+  child: Rerun all rows. By how many squares do the longest and shortest differ?
+  teen: Put the cross card on row 3's path. Guess a new row to the star. Test it.
 how: 🛠️ Make a map and commands
 why: 💡 Understand debugging
 test: 🧪 Test the repair
@@ -29,21 +32,21 @@ improve: 🚀 Improve the program
 gap: One square measures
 craft_link: Robot
 craft_title: Toilet-roll robot
-craft_hint: Ask an adult to cut two joined cups from an egg carton. Turn them over and tape the roll on top. Draw a face. Tape 4 A4 sheets and draw the map with 12 cm squares. Lift the robot from the circle along the same cards, face towards you. Where does each end?
+craft_hint: "Take a toilet roll, egg carton, tape and 4 A4 sheets. An adult cuts out two joined cups. Turn them over, tape the roll on top and draw a face. Tape the sheets and draw a map with 12 cm squares. Lift the robot card by card, face towards you. Where does it end?"
 construction:
   - [
       "Nine squares",
-      "On a sheet at least 17 × 17 cm, draw a square with sides of 15 cm. Mark every 5 cm along each side. Join opposite marks. Do you have three rows of three squares?",
+      "Draw a square with 15 cm sides on the paper. Lay the ruler along one side and make a mark at 5 and 10 cm. Do the same on the other three sides. Join opposite marks. Do you have three rows of three squares?",
     ]
   - [
       "Start and goal",
-      "🧑 Check the symbols with an adult. Put the circle at bottom left, the cross in the middle and the star at top right. Draw a robot on one 4 × 4 cm card.",
+      "Lay the map in front of you and look at the picture. Draw a circle at the bottom left, a cross in the middle and a star at the top right. Leave the map lying this way. 🧑 An adult checks the marks.",
     ]
   - [
-      "Six commands",
-      "Place the robot on the circle. Does it fit between the lines? Draw one arrow on each of the six remaining cards. Three point right, two point up and one points left.",
+      "Eight cards",
+      "Draw a 16 × 8 cm rectangle on the other sheet. Divide it into eight 4 × 4 cm squares. Draw a robot, six arrows and a cross in them. Cut them apart along the lines. Put the cross aside, you will use it in 🚀.",
     ]
   - [
-      "The first row",
-      "To the right of the map, lay out an up arrow followed by three right arrows. Put the two spares below. Point to the second card in the top row. Only this card will change.",
+      "The first run",
+      "Beside the map, lay an up arrow and then three right arrows, starting from the left. Put the other two below. The up arrow points away from you. For it, slide the robot one square without turning it. You will swap the card in the blue frame.",
     ]

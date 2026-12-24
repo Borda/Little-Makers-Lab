@@ -1,29 +1,32 @@
 title: Adjustable doorstop
-question: 🔮 Predict – Can the figure pass when you move the stop closer to the hinge?
+question: 🔮 Predict – Which dot will let the robot through the door?
 materials:
-  - item: 📦 Card for door
-    detail: 12 × 7 cm and A4 floor
-  - item: 🟨 Tape
+  - item: 📄 Template
+    detail: A4
+  - item: 📦 Thin card
+    detail: 14 × 17 cm, from a cereal box
+  - item: 🟨 Tape and 🟩 glue
 tools:
   - item: ✂️ Scissors
-  - item: 📏 Ruler and pencil
-  - item: 🧱 Box and block
-    detail: 2 cm cube
-  - item: 🧸 Figure
-    detail: 5 cm wide
+  - item: 📏 Ruler and ✏️ pencil
+  - item: 📦 Small box
+    detail: at least 7 cm tall
+  - item: 🧱 2 blocks
+    detail: 2 × 2 × 2 cm
 steps:
-  - 🧑 Tape the box to the floor and the door to its corner. Trace the closed door.
-  - Draw a parallel line 4 cm in front of the door. Mark 5, 8 and 11 cm from the perpendicular at the hinge.
-  - Tape the cube at the 5 cm mark as shown. Open the door until it touches the cube. Then choose the order of the other marks.
-  - ✅ Record the distance at right angles from the free end to the closed line. Try the figure and the other marks.
-rows: [Mark, My guess (cm), Gap (cm)]
+  - Cut the template in two. Tape the floor to the table. Make the robot and a 12 × 7 cm door.
+  - 🟨 Tape the box to the green space and a block, the post, to the red one. Tape the door to the box.
+  - Guess if the robot fits. Hold the block’s corner on the 5 cm dot. Open the door until they touch.
+  - ✅ Measure the gap from the post to the door’s end and try the robot. Close the door. Try 8 and 11 cm.
+rows: [Dot, "Will it fit? My guess", Gap (cm)]
 variants: [5 cm, 8 cm, 11 cm]
-reason: A cube closer to the hinge with the same offset from the line lets the door swing farther.
-help: Help with cutting and taping. Stop the test if the hinge comes loose.
+reason: The straight door runs from hinge to block. A block near the hinge lets it turn further, so its end gets further from the post. Did you guess it? How far is a doorstop at home from the hinge?
+help: Your child can build this alone. Steady the box if it wobbles during taping. Keep blocks and glue away from toddlers.
 challenges:
-  - Send your figure through where it fits freely.
-  - How many cm apart are two gaps?
-  - Guess a mark for a 6 cm gap. Close the door, move the block and measure.
+  child: Tape on a backpack 6 cm wide. Where does the robot still fit?
+  teen: Guess the spot on the line for a 6 cm gap. Move the block and measure.
+easier: A younger helper walks the robot to the door and calls “fits” or “stuck”.
+next: Distance from the hinge mattered for the door. What matters for a cap?
 how: 🛠️ Build the door
 why: 💡 Understand the stop
 test: 🧪 Measure the gap
@@ -31,18 +34,42 @@ improve: 🚀 Adjust the opening
 gap: Door width
 construction:
   - [
-      "Prepare the door",
-      "🧑 With an adult, cut a 12 × 7 cm cardboard door. Tape the box to the left side of the A4 cardboard floor. Leave room on the right for the door to swing.",
+      "Prepare the floor",
+      "✂️ Cut the template in two along the thick line. The top part is the floor. 🟨 Tape its corners to the table. Does it lie flat? 💡 No printer? Draw a 12 cm closed-door line and a second line 4 cm below it. On the second, mark dots 5, 8 and 11 cm from the hinge, the left end. The box goes left of the line, the post 2 mm past its right end. Draw a robot 5 cm wide.",
+    ]
+  - [
+      "Make the robot",
+      "✂️ Roughly cut the robot off the bottom part. 🟩 Glue it to thin card. ⏳ Wait 5 minutes. Cut the robot out along its outline. It measures 5 cm from hand to hand.",
+    ]
+  - [
+      "Cut out the door",
+      "📏 Draw a 12 × 7 cm rectangle on thin card. ✂️ Cut it out. Does it stand straight on its longer side?",
+    ]
+  - [
+      "Set up the wall",
+      "🟨 Stand the box on the green space with its corner exactly at the start of the broken line. Tape it to the floor. Tape one block onto the red space. This is the post.",
     ]
   - [
       "Tape the hinge",
-      "🧑 Hold the short edge by the right corner of the box, just clear of the floor. Together tape vertically across the joint. Check the door swings without scraping.",
+      "Stand the door on the broken line between the box and the post. Hold it with one hand. 🟨 With the other, tape over the joint with the box using an upright 6 cm strip. This is the hinge. Pull the door towards you. Does it open and close?",
     ]
   - [
-      "Draw the track",
-      "Trace the closed door. From the hinge draw a 4 cm perpendicular towards the opening side. From its end draw a line parallel to the closed door. Mark 5, 8 and 11 cm along it.",
+      "Open the door to the block",
+      "The second block is the stop. Put it on the blue 5 cm space with its corner on the red dot. Hold it from above with a finger. With your other hand, slowly open the door towards you. Has it touched the corner? Stop. At the 11 cm dot only its very edge will touch, so open it extra slowly.",
     ]
   - [
-      "Fit the stop",
-      "🧑 With an adult, tape the 2 cm cube beyond the line. Set its right corner nearest the door on the 5 cm mark. Swing the door gently to this corner. Stop if the hinge loosens.",
+      "Measure the gap and send the robot",
+      "📏 Put the ruler’s zero at the post’s corner by the broken line. Read the centimetres at the end of the door. Hold the robot by its head and lead it through the gap tummy first, not sideways. Did it pass without moving the door?",
     ]
+checks:
+  - [
+      "The block slid off the dot",
+      "Close the door. Put the block’s corner back on the dot and hold it more firmly. Move the door slowly.",
+    ]
+  - [
+      "There is a gap between the door and the box",
+      "Peel off the tape. Push the door right up to the box and tape the joint again.",
+    ]
+craft_link: Template
+craft_title: Floor and robot
+craft_hint: Cut the sheet in two along the thick line. Tape the top part to the table. Roughly cut the robot off the bottom part, glue it to thin card and cut it out. The dots show how far the block’s corner will be from the hinge.

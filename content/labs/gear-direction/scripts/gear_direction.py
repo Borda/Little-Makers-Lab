@@ -47,6 +47,29 @@ def tooth_outline(d: dict, phase: float = 0.0) -> list[tuple[float, float]]:
     ]
 
 
+def fish_outline(d: dict) -> list[tuple[float, float]]:
+    """Trace the fish at the top of an unturned gear, with its nose pointing clockwise."""
+    (length, height), rise = d["fish"], d["fish_radius"]
+    # The body is a pointed oval that takes the front three quarters. The forked tail takes the rest.
+    body, waist = 0.75 * length, 0.13 * height
+    top = []
+    for step in range(1, 13):
+        t = step / 12
+        top.append((length / 2 - body * t, height / 2 * sin(pi * t**0.8) + waist * t))
+    tail = [(-length / 2, 0.42 * height), (-0.4 * length, 0)]
+    upper = [(length / 2, 0), *top, *tail]
+    lower = [(x, -y) for x, y in reversed(upper[1:-1])]
+    return [(x, rise + y) for x, y in upper + lower]
+
+
+def _check_fish(d, outline) -> None:
+    """Keep the whole fish on the solid part of the gear and clear of the axle hole."""
+    reach = [hypot(x, y) for x, y in outline]
+    if not d["bore_radius"] + 0.3 < min(reach) < max(reach) < d["root_radius"]:
+        raise ValueError("The fish must stay between the hole and the tooth roots")
+    print(f"Fish fit: {min(reach):.2f}–{max(reach):.2f} cm from the axle, tooth roots at {d['root_radius']:g} cm")
+
+
 def _check_mesh(d):
     """Check root clearance, overlap and interference through one whole tooth period."""
     # The drawing generator uses the same profile outside Blender.
@@ -147,7 +170,7 @@ def _check_star_mesh(d) -> float:
     count, width = d["cap_teeth"], d["toothpick_diameter"]
     tip, inner = d["cap_tip_radius"], d["cap_tip_radius"] - d["tooth_length"]
     spread, shift = d["tip_tolerance"], d["spacing_tolerance"]
-    gap = d["centre_spacing"]
+    gap = d["cap_spacing"]
     cases = [(tip, gap), *product((tip - spread, tip + spread), (gap - shift, gap + shift))]
     worst = 0.0
     for reach, spacing in cases:
@@ -185,6 +208,22 @@ def _ring(name, outline, centre, outer_z, thickness, bore, finish):
     bpy.context.collection.objects.link(obj)
     obj.data.materials.append(finish)
     return obj
+
+
+def _printed_fish(outline, centre, turn, z, finish) -> None:
+    """Lay the fish on the paper face of one gear."""
+    import bpy
+
+    spin = [(x * cos(turn) - y * sin(turn), x * sin(turn) + y * cos(turn), 0) for x, y in outline]
+    middle = tuple(sum(axis) / len(spin) for axis in zip(*spin))
+    size = len(spin)
+    mesh = bpy.data.meshes.new("Printed fish")
+    mesh.from_pydata([*spin, middle], [], [(size, i, (i + 1) % size) for i in range(size)])
+    mesh.update()
+    obj = bpy.data.objects.new("Printed fish", mesh)
+    obj.location = (centre, 0, z)
+    bpy.context.collection.objects.link(obj)
+    obj.data.materials.append(finish)
 
 
 def _cap_gear(d, cap, place, finishes) -> dict:
@@ -236,7 +275,7 @@ def _check_cap_gear(d, cap, built) -> dict:
     )
     check_length("Toothpick tip reach", round(reach, 6), round(hypot(tip, width / 2), 6))
     hole, head = d["cap_hole"] / 2, d["bud_head"][0] / 2
-    tight = d["centre_spacing"] - d["spacing_tolerance"] - (tip + d["tip_tolerance"])
+    tight = d["cap_spacing"] - d["spacing_tolerance"] - (tip + d["tip_tolerance"])
     result = {
         "on_face": radius - inner,
         "hub": tight - radius - width / 2,
@@ -251,7 +290,7 @@ def _check_cap_gear(d, cap, built) -> dict:
         and d["bud_diameter"] / 2 < hole < head
         and result["hub"] >= 0.1
         and 0.8 <= result["embed"] <= d["base_height"]
-        and cap[0] <= d["cap_support"] < d["centre_spacing"] - d["spacing_tolerance"]
+        and cap[0] <= d["cap_support"] < d["cap_spacing"] - d["spacing_tolerance"]
         and isclose(result["plane"][0], result["face_top"], abs_tol=0.00001)
     ):
         raise ValueError(f"The {cap[0]:g} cm cap gear needs a longer glued tooth, a looser bore or more clearance")
@@ -277,7 +316,7 @@ def _cap_gears(d) -> None:
         "cotton": material("Cotton head", (0.98, 0.98, 0.97), (40, 40, 40), 0.02, 0.95),
     }
     before = set(bpy.data.objects)
-    gap, half = d["centre_spacing"], pi / d["cap_teeth"]
+    gap, half = d["cap_spacing"], pi / d["cap_teeth"]
     for row, cap in enumerate(d["caps"]):
         places = [((i - 1.5) * gap, 14 + 10 * row, i % 2 * half) for i in range(4)]
         built = [_cap_gear(d, cap, place, finishes) for place in places]
@@ -303,15 +342,19 @@ def _cap_gears(d) -> None:
 
 def assemble() -> None:
     """Place the gear train on identical bases and measure the axle and layer fit."""
+    from geometry import smooth_cylinder
     from studio import box, dimensions, light, material
 
     d = dimensions()
     _check_mesh(d)
     grain = (13, 15, 36)
     clay = material("Slate clay", (0.20, 0.16, 0.30), (8, 8, 8), 0.012)
-    kraft = material("Smooth brown card", (0.72, 0.48, 0.27), grain, 0.012)
+    kraft = material("Corrugated brown card", (0.72, 0.48, 0.27), grain, 0.012)
     straw = material("Paper straw", (0.96, 0.87, 0.66), grain, 0.007)
-    colours = [(0.015, 0.30, 0.72), (0.025, 0.45, 0.20), (0.88, 0.24, 0.035)]
+    fish = fish_outline(d)
+    _check_fish(d, fish)
+    papers = [(0.16, 0.44, 0.80), (0.16, 0.56, 0.26), (0.92, 0.36, 0.09)]
+    colours = [(0.008, 0.07, 0.30), (0.006, 0.13, 0.05), (0.45, 0.04, 0.008)]
     size, height, thickness = d["base_size"], d["base_height"], d["board"]
     gap, bore = d["centre_spacing"], d["bore_radius"]
     outset = height - d["axle_embed"]
@@ -328,8 +371,15 @@ def assemble() -> None:
         phase = (i % 2) * pi / d["teeth"]
         gear = _ring("Gear", tooth_outline(d, phase), x, height + 2 * thickness, thickness, bore, kraft)
         wheels.append(gear)
-        mark = material(f"Wheel {i + 1} marker", colours[i], grain, 0.006)
-        box("Colour mark", (x, -2.0, height + 2 * thickness + 0.01), (0.42, 0.82, 0.02), mark, 0.008)
+        # The paper pattern stays glued on the card, so the coloured face is a thin layer above it.
+        face = height + 2 * thickness + 0.015
+        paper = material(f"Gear {i + 1} paper", papers[i], grain, 0.004)
+        _ring("Glued paper pattern", tooth_outline(d, phase), x, face, 0.014, bore, paper)
+        _printed_fish(fish, x, phase, face + 0.012, material(f"Fish {i + 1} paper print", colours[i], grain, 0.002))
+        turned = (0.95, d["fish_radius"] + 0.12)
+        eye = (x + turned[0] * cos(phase) - turned[1] * sin(phase), turned[0] * sin(phase) + turned[1] * cos(phase))
+        white = material("Fish eye paper", (0.96, 0.96, 0.94), grain, 0.002)
+        smooth_cylinder("Fish eye", (*eye, face + 0.02), 0.13, 0.012, white, sides=24)
 
     for support, wheel, axle in zip(supports, wheels, axles):
         board_top = max(v.co.z for v in wheel.data.vertices)

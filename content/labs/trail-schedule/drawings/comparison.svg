@@ -1,37 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 84">
-<text x="54" y="16" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14" fill="#233842">9:00</text>
-<text x="194" y="16" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="14" fill="#233842">9:50</text>
-<text x="28" y="36" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="13" fill="#233842">5 min</text>
-<rect x="54" y="24" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="68" y="24" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="82" y="24" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="96" y="24" width="14" height="14" rx="0" fill="#ffba48" stroke="#233842"/>
-<rect x="110" y="24" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="124" y="24" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="138" y="24" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="152" y="24" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="166" y="24" width="14" height="14" rx="0" fill="#fffcf0" stroke="#233842"/>
-<rect x="180" y="24" width="14" height="14" rx="0" fill="#fffcf0" stroke="#233842"/>
-<text x="28" y="56" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="13" fill="#233842">10 min</text>
-<rect x="54" y="44" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="68" y="44" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="82" y="44" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="96" y="44" width="14" height="14" rx="0" fill="#ffba48" stroke="#233842"/>
-<rect x="110" y="44" width="14" height="14" rx="0" fill="#ffba48" stroke="#233842"/>
-<rect x="124" y="44" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="138" y="44" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="152" y="44" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="166" y="44" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="180" y="44" width="14" height="14" rx="0" fill="#fffcf0" stroke="#233842"/>
-<text x="28" y="76" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="13" fill="#233842">15 min</text>
-<rect x="54" y="64" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="68" y="64" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="82" y="64" width="14" height="14" rx="0" fill="#34978e" stroke="#233842"/>
-<rect x="96" y="64" width="14" height="14" rx="0" fill="#ffba48" stroke="#233842"/>
-<rect x="110" y="64" width="14" height="14" rx="0" fill="#ffba48" stroke="#233842"/>
-<rect x="124" y="64" width="14" height="14" rx="0" fill="#ffba48" stroke="#233842"/>
-<rect x="138" y="64" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="152" y="64" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="166" y="64" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
-<rect x="180" y="64" width="14" height="14" rx="0" fill="#6d9d4c" stroke="#233842"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 110" stroke-linecap="round" stroke-linejoin="round">
+  <title>A break pushes the second walk along</title>
+  <path d="M330 4H20V32H330q-7 -7 0 -14t0 -14Z" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+  <path d="M48 4v28M76 4v28M104 4v28M132 4v28M160 4v28M188 4v28M216 4v28M244 4v28M272 4v28M300 4v28" fill="none" stroke="#153449" stroke-width="2"/>
+  <rect x="20" y="4" width="84" height="28" rx="0" fill="#7DB4E6" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="104" y="4" width="112" height="28" rx="0" fill="#8CC070" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M330 52H20V80H330q-7 -7 0 -14t0 -14Z" fill="#FFFFFF" stroke="#153449" stroke-width="2.5"/>
+  <path d="M48 52v28M76 52v28M104 52v28M132 52v28M160 52v28M188 52v28M216 52v28M244 52v28M272 52v28M300 52v28" fill="none" stroke="#153449" stroke-width="2"/>
+  <rect x="20" y="52" width="84" height="28" rx="0" fill="#7DB4E6" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="104" y="52" width="28" height="28" rx="0" fill="#FFC94D" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="132" y="52" width="112" height="28" rx="0" fill="#8CC070" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M216 34V98M244 82V98" fill="none" stroke="#1C62A4" stroke-width="1.5"/>
+  <g data-role="dimension">
+    <path d="M216 96L244 96M216 90L216 102M244 90L244 102" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="294" y="107" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">5 min</text>
+  </g>
+  <path d="M120 42L156 42M148.6 36.92L156 42L148.6 47.08" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

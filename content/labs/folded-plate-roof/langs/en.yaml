@@ -1,54 +1,67 @@
 title: Folded-plate roof
-question: 🔮 Predict – How far will the same block bend the roof with and without end panels?
+question: 🔮 Predict – How many mm will the roof sink, open and with end panels?
 materials:
   - item: 📦 Thin card
-    detail: 20 × 16 cm
-  - item: 📦 Stiff card
-    detail: 2 × 12 × 5 cm
+    detail: 20 × 18 cm and 2× 16 × 5 cm
   - item: 🟨 Masking tape
+  - item: 🪙 10 equal coins
 tools:
-  - item: 📚 Two equally tall stacks of books
-    detail: at least 5 cm
-  - item: 🧱 Light box
-    detail: 7 × 4 cm base
-  - item: 📏 Ruler
-  - item: ✏️ Pencil
-  - item: ✂️ Scissors
+  - item: 📚 2 stacks of books
+    detail: 5 cm, side up to 16 cm
+  - item: 📦 Full tea box
+    detail: about 12 × 7 cm
+  - item: 📏 Ruler, ✏️ pencil and ✂️ scissors
 steps:
-  - 🧑 Fold the roof and prepare both end panels from the pictures.
-  - Guess how far the hall roof will drop. Measure the mark's height. Put the box on both ridges. Measure again.
-  - Remove the box. Tape on both panels. Check the gap underneath.
-  - Measure at the same spot with and without the box.
-rows: [Ends, No load (mm), Loaded (mm)]
-variants: [Open, Panels on, Repeat]
-reason: The end panels keep the folds the same shape at both ends. This helps stiffen the folded roof of a real hall too.
-help: Supervise cutting. Hold the ruler upright beside the edge. Take the load off if the card starts tearing.
+  - Cut out the roof and two end panels. ↪️ Fold the roof in half. Fold both free edges back to the fold.
+  - Set the books 15 cm apart. Rest the roof edges on them and tape them down.
+  - Make a guess. Put the box on both ridges and measure the height of its top. Add 🪙 one at a time, 10 at most. Sunk 10 mm? Stop. Note the drop and the number of coins.
+  - Take the box off and tape on both panels. ✅ Measure the drop with the same number of coins.
+rows: [Roof, My guess (mm), Drop (mm)]
+variants: [No panels, 2 panels, 1 panel]
+reason: The box pushes the ridges down and the roof’s wave loses its shape. An end panel holds the wave, so the roof sinks less. Was your guess right? Open both ends of the empty box and squeeze gently. Close them. What changes?
+help: Supervise cutting. Pick books that tape will not harm. If the card tears, take the load off.
 challenges:
-  - Show where the end panel props the roof.
-  - How many mm apart are the drops?
-  - Guess the drop with one panel. Put the same box back and measure.
+  child: Peel off one panel. Guess the drop and measure it with the same coins.
+  teen: Cut windows in both panels. How big before the roof sinks more?
+easier: A younger helper adds the coins and calls out when the box sinks.
+next: The roof holds a load. Can it keep rain out?
 how: 🛠️ Fold the roof
 why: 💡 Understand the end panels
-test: 🧪 Measure the height
+test: 🧪 Measure the drop
 improve: 🚀 Improve the roof
 gap: Hall width
 construction:
   - [
-      "Four folded strips",
-      "🧑 Cut a 20 × 16 cm sheet. Rule lines along its length, 4, 8 and 12 cm from one long edge. Fold along the ruler, up, down, up. Mark the ridge nearest you, 3 cm from its middle towards the open end.",
+      "Cut out the roof",
+      "Draw a 20 × 18 cm rectangle on thin card and cut it out. A cereal box or drawing card works well.",
     ]
   - [
-      "Two walls",
-      "Rest the two long roof edges on equally high stacks of books. Set their inside edges 12 cm apart. Let the roof overhang both ends by at least 1 cm. Make both ridges the same height. Tape the outer fold edges to the books. Start without the panels.",
+      "Cut out two end panels",
+      "Trace the panel from the template twice onto card and cut out both. Without a printer, draw a 16 × 5 cm rectangle and the wave on it from the picture. The notch in the middle ends 2 cm above the bottom edge.",
     ]
   - [
-      "Two end panels",
-      "Hold 12 cm wide stiff card at an open end. Trace the folds. Rule a bottom edge 1 cm below the lowest fold. 🧑 Cut out the panel and use it to make a second one. After the first test tape both panels to the roof edges at all four strips. Keep the panels off the table and free of the books.",
+      "Fold the roof in half",
+      "Lay the card with a longer side towards you. Fold the right half onto the left. Do the edges meet? Run a fingernail along the fold.",
     ]
   - [
-      "The same measurement",
-      "Place the same box at the centre of the roof across both ridges. The adult holds the ruler upright beside the books, in line with the mark and clear of the roof. Read the height of the mark above the table from the side. Repeat without and with the load in both settings.",
+      "Fold the edges back",
+      "Take the top free edge and fold it back to the first fold. Turn the roof over and do the same. Then open it. Does it have two ridges and a notch down the middle?",
     ]
-craft_title: Roof folds and ends
+  - [
+      "Tape the roof to the books",
+      "Stand the stacks of books 15 cm apart, with their shorter sides along the roof. Rest both long edges of the roof on them. Only a little of each edge lies on the book. The roof sticks out a bit at the front and back. Tape the edges down, half on the roof and half on the book.",
+    ]
+  - [
+      "Measure the drop",
+      "Put the full box in the middle on both ridges. Stand the ruler on the book beside it. Look from the front with your eyes level with the top edge. Note the height in mm. Add equal coins one at a time. Stop at the tenth, or when the box has sunk 10 mm. Measure again and note the number of coins too. The difference between the heights is the drop.",
+    ]
+  - [
+      "Tape on the end panels",
+      "Take the box off. Stick four short tapes on the front edge of the roof so half of each sticks out. Hold the panel from below, close to the edge, and press the tapes onto it. Tape the other panel to the back in the same way. Do both hang above the table? Measure as before.",
+    ]
+checks:
+  - ["The books slid apart", "Push them back to 15 cm. Add a heavy book to each stack and measure again."]
+  - ["The box tilts", "Move it to the middle so both ridges hold it equally. Put the coins in the middle too."]
+craft_title: Two end panels
 craft_link: Template
-craft_hint: Trace the rectangle twice end to end to make 20 cm. Join the dashed lines. Copy just one cross. Check both end panels against your folded roof before cutting.
+craft_hint: Cut out both panels and trace them onto thin card. The wave below shows how a panel fits the roof. Draw the 20 × 18 cm roof with a ruler.

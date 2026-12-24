@@ -1,28 +1,31 @@
 title: One-stroke drawing
-question: 🔮 Predict – Where can your one-stroke house start?
+question: 🔮 Predict – Where can you start to draw the whole house in one stroke?
 materials:
-  - item: 📄 6 paper cards
-    detail: at least 7 × 9 cm
-    alternative: scraps of paper
+  - item: 📄 1 sheet of squared paper
+    detail: A4
+    alternative: plain paper
+  - item: 🫘 10 dry beans
+    alternative: coins
 tools:
   - item: ✏️ 1 pencil
-  - item: 🖍️ 1 coloured pencil
+  - item: 🖍️ 1 crayon
   - item: 📏 1 ruler
 steps:
-  - 🧑 At a table, draw a 5 × 5 cm square. Add a roof 2 cm high and both diagonals.
-  - Copy the house onto each card. Number points 1–6 in pencil as shown.
-  - Pick a first starting point for your character. Record your guess. Try a new start with your finger on each card. You may turn at the crossing.
-  - ✅ Trace every segment once without lifting the pencil. Record the start and its segment count. If stuck, retry with your finger.
-rows: [Points, Guess, Worked]
-variants: ["1 and 2", "3 and 4", "5 and 6"]
-reason: Segments pair up as you pass through. The two bottom corners each have an extra segment, so they are the ends. Try this with streets.
-help: Help with the outline and any fresh copy needed on the back.
+  - Turn the paper sideways. On one half draw a 10 × 10 cm square. Put the roof tip 4 cm above the middle of its top side. Add the diagonals.
+  - Number the points. A segment is the line between neighbours.
+  - Record your guess of the beans left. Slide a finger from the start along one segment and lay a bean on it. Use only free segments. You may turn at point 6.
+  - ✅ Stuck? Record the beans left and clear the house. Try each start three times. The lowest number counts. None left? Beside it, draw a crayon house in one stroke.
+rows: [Start, Guess, Beans left]
+variants: ["1", "3", "5"]
+reason: Beans were always left from points 3 and 5. Passing through a point uses two segments, in and out. But three meet at points 1 and 2. One has no partner, so the route starts or ends there. Plan street routes like this.
+help: Let the child find the route alone. Then keep beans away from small children.
 challenges:
-  - Follow a route with your finger from your chosen start.
-  - Compare the segment counts at the roof tip and at the bottom.
-  - Leave out the bottom line on a copy. Guess and compare the numbers of successful starts.
-how: 🛠️ Draw the houses
-why: 💡 Understand the turns
+  child: Try starts 2, 4 and 6 too. By how many beans do the results differ?
+  teen: Lay a bean on the bottom line first. How many starts work now? Guess and check.
+easier: Leave out the diagonals. Then 6 beans are enough for the house.
+next: Lines join points. Wires join questions to answers.
+how: 🛠️ Draw the house
+why: 💡 Understand passing through
 test: 🧪 Compare starting points
 improve: 🚀 Improve your route
 gap: Side of the square

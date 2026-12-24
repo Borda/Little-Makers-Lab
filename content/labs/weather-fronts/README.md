@@ -1,21 +1,22 @@
 # 🌤️ Cold air wedge
 
-Lay an advancing parcel of warm air over a wedge of cold air. Use a paper arrow to trace three equal horizontal increments and measure how far the arrow rises. A separate paper cloud marks one place where clouds could form if sufficient moisture were present.
+Lay an advancing parcel of warm air over a wedge of cold air. Use a paper arrow to trace three equal horizontal increments and measure how far its tip rises on a gentle and on a steep wedge. A separate paper cloud marks one place where clouds could form if sufficient moisture were present.
 
 ## 📐 Design and checks
 
-- The two paper wedges fit on one landscape A5 card with their tips pointing left. At 4, 8 and 12 cm from each tip, `make model weather-fronts` measured heights of 1, 2 and 3 cm on the 16 × 4 cm warm-front wedge and 2, 4 and 6 cm on the 16 × 8 cm cold-front wedge. The same loose arrow fits at all six positions. The last drawing shows the two readings in turn at 12 cm.
-- The [National Weather Service warm-front cross-section](https://www.weather.gov/lmk/basic-fronts) shows warmer air rising over colder air. This tabletop model exaggerates the slope and fixes the cold wedge so the child can measure the warm parcel's path. In the atmosphere the cold air retreats as the warm front advances. Cloud depends on the moisture and cooling of the lifting air.
-- Estimated materials cost CZK 10–35 using scrap card and paper. Adult help with cutting and the ruler is appropriate on a flat table. The construction and the family observation are pending.
+- The two paper wedges are cut from one A5 sheet and fit on one landscape A5 card with their tips pointing left. The marks are drawn before cutting, and the tape stays clear of them. At 4, 8 and 12 cm from each tip, `make model weather-fronts` measured heights of 1, 2 and 3 cm on the gentle 16 × 4 cm wedge and 2, 4 and 6 cm on the steep 16 × 8 cm wedge. The same loose arrow fits at all six positions. The pictures show the arrow on its way to a mark, so they give no reading away. A cloud height of 25 mm lies 10 cm from the tip of the gentle wedge and 5 cm from the tip of the steep one.
+- The [National Weather Service warm-front cross-section](https://www.weather.gov/lmk/basic-fronts) shows warmer air rising over colder air. This tabletop model fixes the cold wedge so the child can measure the warm parcel's path. The slope of a real front compared with the paper wedges: unable to verify. In the atmosphere the cold air retreats as the warm front advances. Cloud depends on the moisture and cooling of the lifting air.
+- Estimated materials cost CZK 10–35 using scrap card and paper. The child cuts straight lines in paper alone while an adult stays close.
 
 ## 🔬 Checked science
 
-- Warm air flows up and over cooler air at a warm front.[^1] The tabletop wedge exaggerates the slope and holds the cold air still, whereas in the atmosphere the cool air must retreat before the warm air advances.
+- Warm air flows up and over cooler air at a warm front.[^1] The tabletop wedge holds the cold air still, whereas in the atmosphere the cool air must retreat before the warm air advances.
 - Cold air is denser (heavier) than warm air, so it stays low.[^2]
 - Rising air cools and its water vapour condenses into cloud.[^3] Cloud forms only with enough lift and moisture, which is why the paper cloud marks a place where cloud could form.[^4]
 
 ## 📝 Changelog
 
+- **v4.0** — Add a simpler start and a link to *Mapping air pressure*. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *Cold air wedge* and revise the trial instructions.
 - **v2.0** — Add a steeper 16 × 8 cm wedge challenge with measured heights and new construction steps.
 - **v1.1** — Shorten the English text to fit the printable layout.

@@ -1,15 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 112">
-  <g stroke="#325a66" stroke-width="2.4">
-    <path d="M8 40h95l-10 37H21zM130 40h95l-10 37h-72z" fill="#d0e7e5"/>
-    <path d="M254 56h98l-8 21h-82z" fill="#d0e7e5"/>
-    <path d="M15 61h81M22 60h6v13m12-13v13m12-13v13m12-13v13m12-13v13m12-13v13"/>
-    <path d="M137 61h81m-77-6v15m7-15v15m7-15v15m7-15v15m7-15v15m7-15v15m7-15v15m7-15v15m7-15v15m7-15v15m7-15v15m7-15v15"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 96" stroke-linecap="round" stroke-linejoin="round">
+  <title>A pebble is wider than a 1 cm opening and a bean is wider than a 4 mm opening</title>
+  <rect x="6" y="4" width="152" height="54" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.1"/>
+  <g transform="translate(131 31) rotate(90) scale(4.7)">
+    <path d="M-4 0C-4-4 4-4 4 0C4 3 1 3 0 1.6C-1 3-4 3-4 0Z" fill="#D9604C" stroke="#9C2F22" stroke-width="0.510638"/>
   </g>
-  <path d="M32 51l7-18 17-5 14 11 3 13-14 9-18-1z" fill="#78878c" stroke="#30414b" stroke-width="2"/>
-  <path d="M169 48q7-15 19-10 10 5 1 14-11 12-20 1z" fill="#a7523f" stroke="#713e2e" stroke-width="2"/>
-  <path d="M288 60q11-10 17-5-3 8-14 12zm24 3q8-13 15-9-1 7-10 13z" fill="#fff5ce" stroke="#95704e" stroke-width="2"/>
-  <path d="M104 21h25l-8-7m8 7-8 7m105-7h25l-8-7m8 7-8 7" fill="none" stroke="#317181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="55" y="105" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle" fill="#17344a">A</text>
-  <text x="178" y="105" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle" fill="#17344a">B</text>
-  <text x="302" y="105" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" text-anchor="middle" fill="#17344a">C</text>
+  <rect x="6" y="4" width="5" height="54" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="55" y="4" width="5" height="54" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="104" y="4" width="5" height="54" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="153" y="4" width="5" height="54" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="6" y="4" width="152" height="5" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="6" y="53" width="152" height="5" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <g transform="translate(36 31) scale(5.4)">
+    <path d="M-6 1L-3-4L3-5L6-1L4 4L-3 5Z" fill="#9AABB4" stroke="#4A6273" stroke-width="0.432099"/>
+    <path d="M1 4.6L5.6-.4L4 3.8Z" fill="#71868C" stroke="#71868C" stroke-width="0.6"/>
+  </g>
+  <g data-role="dimension">
+    <path d="M60 70L104 70M60 64L60 76M104 64L104 76" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="145" y="84" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1 cm</text>
+  </g>
+  <rect x="206" y="4" width="146.5" height="64" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.1"/>
+  <ellipse cx="321.0" cy="36" rx="5" ry="7" transform="rotate(20 321.0 36)" fill="#FFF8D8" stroke="#8A5A12" stroke-width="1.4"/>
+  <rect x="206" y="4" width="3" height="64.8" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="226.6" y="4" width="3" height="64.8" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="247.2" y="4" width="3" height="64.8" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="267.8" y="4" width="3" height="64.8" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="288.4" y="4" width="3" height="64.8" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="309" y="4" width="3" height="64.8" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="329.6" y="4" width="3" height="64.8" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="350.2" y="4" width="3" height="64.8" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="206" y="4" width="147.2" height="3" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="206" y="24.6" width="147.2" height="3" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="206" y="45.2" width="147.2" height="3" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <rect x="206" y="65.8" width="147.2" height="3" rx="0" fill="#B9C8CF" stroke="#4A6273" stroke-width="0.8"/>
+  <g transform="translate(238 36) rotate(90) scale(4.7)">
+    <path d="M-4 0C-4-4 4-4 4 0C4 3 1 3 0 1.6C-1 3-4 3-4 0Z" fill="#D9604C" stroke="#9C2F22" stroke-width="0.510638"/>
+  </g>
+  <g data-role="dimension">
+    <path d="M271 80L288.6 80M271 74L271 86M288.6 74L288.6 86" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="342" y="92" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 mm</text>
+  </g>
 </svg>

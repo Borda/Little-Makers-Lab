@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three chairs one metre apart</title>
+  <rect x="0" y="0" width="400" height="240" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(125 175.301) rotate(-30)">
+    <rect x="-30" y="-30" width="60" height="60" rx="6" fill="#F2B84B" stroke="#8A5A12" stroke-width="1.7"/>
+    <rect x="-37" y="-30" width="8" height="60" rx="3" fill="#8A5A12" stroke="#8A5A12" stroke-width="1.7"/>
+  </g>
+  <rect x="100.088" y="164.501" width="29.04" height="33.6" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+  <text data-role="part" x="114.608" y="190.661" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">A</text>
+  <g transform="translate(275 175.301) rotate(-150)">
+    <rect x="-30" y="-30" width="60" height="60" rx="6" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+    <rect x="-37" y="-30" width="8" height="60" rx="3" fill="#1F4E86" stroke="#1F4E86" stroke-width="1.7"/>
+  </g>
+  <rect x="270.872" y="164.501" width="29.04" height="33.6" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+  <text data-role="part" x="285.392" y="190.661" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">B</text>
+  <g transform="translate(200 45.3975) rotate(90)">
+    <rect x="-30" y="-30" width="60" height="60" rx="6" fill="#F0907F" stroke="#9C2F22" stroke-width="1.7"/>
+    <rect x="-37" y="-30" width="8" height="60" rx="3" fill="#9C2F22" stroke="#9C2F22" stroke-width="1.7"/>
+  </g>
+  <rect x="183.632" y="21.6375" width="29.04" height="27.552" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.7"/>
+  <path d="M219.8 23.3175v25.2" fill="none" stroke="#8A5A12" stroke-width="4.5"/>
+  <path d="M125 209.301V226" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <path d="M275 209.301V226" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M125 220L275 220M125 214L125 226M275 214L275 226" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="200" y="209" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">1 m</text>
+  </g>
+  <path d="M171.4 28.9L153.2 18.4M96.4 158.8L78.2 148.3" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M158.4 21.4L83.43 151.3M163.6 24.4L153.2 18.4M88.63 154.3L78.23 148.3" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="90.9308" y="82.3494" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">1 m</text>
+  </g>
+  <path d="M228.6 28.9L246.8 18.4M303.6 158.8L321.8 148.3" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <g data-role="dimension">
+    <path d="M241.6 21.4L316.6 151.3M246.8 18.4L236.4 24.4M321.8 148.3L311.4 154.3" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="309.069" y="82.3494" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">1 m</text>
+  </g>
+</svg>

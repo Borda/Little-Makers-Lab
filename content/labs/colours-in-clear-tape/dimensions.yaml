@@ -6,8 +6,10 @@ patch_pitch: 3
 tape_width: 1.8
 tape_height: 3
 tape_thickness: 0.006
-screen_width: 17
-screen_height: 11
+screen_width: 24
+screen_height: 15
 lens_width: 5
 lens_height: 3.8
-view_gap: 4
+# Distances from the eye while the child looks through one lens.
+eye_to_lens: 3
+eye_to_film: 25

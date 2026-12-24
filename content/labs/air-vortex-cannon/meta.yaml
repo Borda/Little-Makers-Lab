@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: air-vortex-cannon
 views:
-  preview: { position: [36, -75, 43], target: [-6, 0, 7], scale: 54, size: [1440, 880] }
-  lab: { position: [36, -75, 43], target: [-6, 0, 7], scale: 58, size: [1440, 590] }
+  preview: { position: [36, -75, 43], target: [0, 5, 7], scale: 70, size: [1440, 880] }
+  lab: { position: [36, -75, 43], target: [0, 5, 7], scale: 70, size: [1440, 740] }
 minutes: 20
 age: 7–12
+next: air-stream-ball
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 10 cm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

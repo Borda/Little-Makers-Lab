@@ -1,43 +1,64 @@
 title: Swirling air behind an obstacle
-question: 🔮 Predict – How will a can affect the thread behind it?
+question: 🔮 Predict – A thread hides behind a can. What will wind from a fan do?
 materials:
-  - item: 🧵 2 fine 3 cm threads and 🟨 tape
+  - item: 🧶 2 fine 4 cm threads, 🟨 tape
   - item: 🟤 2 lumps of modelling clay
+    detail: walnut-sized
+  - item: 📦 Cardboard 15 × 15 cm
+    detail: as a fan
 tools:
-  - item: ✏️ 2 blunt pencils and a 📏 ruler
-  - item: 🥤 330 ml can, 📦 15 × 15 cm card
+  - item: ✏️ 3 pencils
+    detail: 2 about 12 cm long, 1 for notes
+  - item: 📏 20 cm ruler and ✂️ scissors
+  - item: 🥫 Sealed 330 ml can
 steps:
-  - Stand the pencils in clay, eraser down. Tape both threads to the same side, 8 cm up.
-  - 🧑 Avoid draughts. Line up the threads with the can’s centre, 5 cm from each side. Check they swing freely.
-  - Hold the fan upright 20 cm from the first thread. Watch only during the 5 cm forward stroke.
-  - ✅ Guess each row. Fan three times. Between strokes, reset the fan. ⏳ Let the thread settle. Log still, one way or a turn. In row 3, remove only the can.
-rows: [Thread, My guess, Movement]
-variants: [1 In front of can, 2 Behind can, 3 Rear without can]
-reason: Air flows round the can and may turn behind it. The thread shows which way it blows. Wind turns round a pole too.
-help: Prepare the thread, card and an intact, unopened can. Stop if anything tips.
+  - Push two pencils point down into clay. Tape threads to the side facing you, 8 cm up.
+  - Stand the can between them. Threads A and B hang in line with its centre, 5 cm away.
+  - Tape marks 20 cm and 10 cm before A. Draw a guess. Fan five times from first to second. Watch only A.
+  - Draw which way it leaned. ⏳ Once still, try B. Then remove only the can and retry B. ✅ When did B differ?
+rows: [Thread, My guess, Its direction]
+variants: [A in front of can, B behind can, B without can]
+reason: Wind flows round the can and curls back behind it. So B may point to the can. With no can, wind pushes B away from the fan. Did you guess it? In wind, watch leaves by a house corner.
+help: Cut out the fan. Shut windows. Use an intact, sealed can. Stop if things tip.
 challenges:
-  - Call “switch” if the thread changes direction.
-  - How many switches in three strokes?
-  - Guess rear-thread switches at 9 cm. Keep everything else fixed and give the same three strokes.
+  child: Try B behind the can three more times. How often does it lean towards the can?
+  teen: Move thread B to 9 cm from the can. Guess the arrow and check it three times.
+easier: A younger helper fans while you watch the thread. Then swap.
+next: You can’t see air, but leaves show how water moves.
 how: 🛠️ Set up threads and fan
-why: 💡 Understand swirling air
-test: 🧪 Pick a thread to watch
+why: 💡 Understand the wind
+test: 🧪 Draw how the thread moves
 improve: 🚀 Improve the experiment
 gap: Fan to first thread
 construction:
   - [
-      "Stand the pencils up",
-      "🧑 An adult prepares the threads, card and an undamaged unopened can. Press two lumps of clay onto the table. Push a pencil into each one, eraser first.",
+      "Stand two pencils up",
+      "Make two lumps of clay as big as a walnut. Press them onto the table. Push a pencil into each one, point down and blunt end up. Do both stand straight?",
     ]
   - [
-      "Hang the threads",
-      "Stand the ruler with zero at the table. At 8 cm, tape just the top end of a 3 cm thread to the side of the pencil. Use the same side of the other pencil. Both threads should hang freely.",
+      "Prepare the threads",
+      "Cut two threads, 4 cm each. Lay a piece of tape sticky side up. Stick 1 cm of the thread to it. The other 3 cm stick out. Prepare the second thread in the same way.",
+    ]
+  - [
+      "Tape the threads to the pencils",
+      "Stand the ruler by the pencil with zero on the table. Hold it with one hand. With the other, stick the tape to the side of the pencil facing you. The lower edge of the tape is 8 cm above the table. Do the same with the second pencil. Blow. Do both threads swing freely?",
     ]
   - [
       "Line everything up",
-      "🧑 With an adult, find a spot away from draughts. Stand the can between the threads. Seen from above, both threads should line up with the centre, each 5 cm from the side. The threads can swing along the row clear of the pencils.",
+      "The pencils stand side by side, A on the left and B on the right. Stand the can between them. Look from above. Both threads line up with the centre of the can, each 5 cm from its side.",
     ]
   - [
-      "Set up the fan",
-      "Hold the 15 × 15 cm card upright just above the table. Aim its centre at the first thread from 20 cm away. Trace a 5 cm stroke with your finger. Stop if the pencils tip over.",
+      "Stick down two marks",
+      "Stick a strip of tape on the table 20 cm to the left of thread A. This is the first mark. Stick the second at 10 cm. Hold the fan upright over the first mark, just above the table. Does its centre point at thread A?",
     ]
+  - [
+      "Make some wind",
+      "Draw a guess. Fan quickly to the second mark and slowly back, five times in a row. Watch thread A from the side. Which way did it lean most? Draw that arrow. Still? Draw a dot. Back and forth? Draw two arrows. If it never moves, fan faster. Is a pencil tipping? Stop.",
+    ]
+  - [
+      "Watch thread B",
+      "⏳ Wait until the threads hang still. Fan just as fast and watch thread B. Then remove the can but not the pencils. Try thread B once more. 💡 Pick another obstacle, such as a small box or a mug. What does the thread do now?",
+    ]
+checks:
+  - ["The thread is wound round the pencil", "Unwind it and pull it straight. The tape holds it only at the top."]
+  - ["The pencil leans", "Add more clay. Press the lump out wider on the table."]

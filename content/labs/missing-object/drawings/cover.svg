@@ -1,27 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 401">
-  <title>Seven household objects on a wooden tray</title>
-  <rect data-map="hide" width="760" height="401" fill="#699ab2"/>
-  <path d="M92 342 632 355 706 303 152 283Z" fill="#47758b"/>
-  <path d="M78 306 90 340 634 351 699 306 689 277Z" fill="#8d4b29" stroke="#643b24" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M78 306 152 62 685 65 699 306 634 335Z" fill="#d28850" stroke="#643b24" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M104 299 166 81 667 84 676 296 631 316Z" fill="#eab988" stroke="#9e6138" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M128 272Q360 281 592 279M143 216Q345 222 654 231M158 149Q447 158 655 155" fill="none" stroke="#d9a171" stroke-width="2"/>
-  <path d="M166 233 279 232 270 279 152 278Z" fill="#ca890f"/>
-  <path d="M168 216 280 215 274 265 156 264Z" fill="#ffce49" stroke="#b57f12" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m175 237 11-2m24 13 9-2m33-13 12-1m-68-8 9 1m32 32 10-1m-77-4 9 1" stroke="#cf9016" stroke-width="3" stroke-linecap="round"/>
-  <path d="M335 231 403 231 406 282 332 281Z" fill="#2575af"/>
-  <path d="m335 231 0-47 67 0 1 47z" fill="#499add" stroke="#175783" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m335 230 68 1 3 51-74-1zm68 1 15-24 0 56-12 19z" fill="#216da9" stroke="#175783" stroke-width="3" stroke-linejoin="round"/>
-  <ellipse cx="551" cy="248" rx="57" ry="43" fill="#4a8159" stroke="#245f40" stroke-width="3"/>
-  <ellipse cx="551" cy="241" rx="57" ry="43" fill="#74a875" stroke="#245f40" stroke-width="3"/>
-  <ellipse cx="551" cy="241" rx="43" ry="32" fill="none" stroke="#98be88" stroke-width="3"/>
-  <path d="M194 109 428 109 446 116 425 122 191 122Z" fill="#cc5340" stroke="#a43a2d" stroke-width="2" stroke-linejoin="round"/>
-  <path d="m427 110 19 6-20 6zm-233-1-3 13-9 0 3-13z" fill="#edd3a4"/>
-  <path d="m440 114 6 2-6 2z" fill="#26303b"/>
-  <path d="M187 168Q182 161 188 157l82 3q22-18 49-9 22 17-11 27-21 7-41-6z" fill="#b9c9cd" stroke="#587078" stroke-width="3"/>
-  <path d="M282 164q22-13 37-3" fill="none" stroke="#edf4f3" stroke-width="3"/>
-  <path d="m448 137 70 0 6 31-74 0z" fill="#f8858f" stroke="#b84c60" stroke-width="3"/>
-  <path d="m450 168 74 0-1 6-72 0z" fill="#c45369"/>
-  <path d="m533 159 0-48 53 0 23 22 0 26z" fill="#fffdf0" stroke="#b6a48b" stroke-width="3" stroke-linejoin="round"/>
-  <path d="m586 111 0 22 23 0" fill="#ede4cd" stroke="#b6a48b" stroke-width="3" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
+  <title>Seven different things on a wooden tray</title>
+  <rect data-map="hide" width="720" height="300" fill="#C4DAE6"/>
+  <rect data-map="hide" x="160" y="28" width="416" height="260" rx="22" fill="#9DBCCD"/>
+  <rect x="153.6" y="19" width="412.8" height="258" rx="20.64" fill="#D28850" stroke="#8F4A26" stroke-width="5"/>
+  <rect x="164.92" y="30.32" width="390.16" height="235.36" rx="12.9" fill="#EDC498" stroke="#8F4A26" stroke-width="3"/>
+  <g data-symbol="supplies/foam" transform="translate(233.58 209.92) scale(1.75071 1.75071)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M7.5 23.2L23 12.2Q25 10.8 27.5 11.2L56.5 19.3Q59.5 20.3 59.5 23V39Q59.5 41 57.8 42.3L42 53.2Q39.8 54.6 37 53.8L7.5 45Q4.8 44 4.8 41.5V27Q4.8 24.8 7.5 23.2Z" fill="#FAC151"/>
+<path d="M5.6 24.6L23 12.2Q25 10.8 27.5 11.2L56.5 19.3Q58.4 20 59 21.2L39.5 34.5Z" fill="#FFDD8A"/>
+<path d="M39.5 34.5L59 21.2Q59.5 22 59.5 23V39Q59.5 41 57.8 42.3L42 53.2Q40.8 54 39.5 54Z" fill="#DE9F2F"/>
+<ellipse cx="24" cy="16" rx="2" ry="1.2" fill="#DE9F2F"/>
+<ellipse cx="32" cy="16.5" rx="1.3" ry="0.8" fill="#DE9F2F"/>
+<ellipse cx="17" cy="22" rx="1.5" ry="0.9" fill="#DE9F2F"/>
+<ellipse cx="27" cy="22" rx="2.6" ry="1.6" fill="#DE9F2F"/>
+<ellipse cx="38" cy="20.5" rx="2.2" ry="1.3" fill="#DE9F2F"/>
+<ellipse cx="47" cy="20" rx="1.5" ry="0.9" fill="#DE9F2F"/>
+<ellipse cx="37" cy="27.5" rx="2" ry="1.2" fill="#DE9F2F"/>
+<ellipse cx="46" cy="25" rx="1.6" ry="1" fill="#DE9F2F"/>
+<ellipse cx="10.5" cy="31.5" rx="1.9" ry="2.2" fill="#C98A22"/>
+<ellipse cx="17" cy="33" rx="1.2" ry="1.4" fill="#C98A22"/>
+<ellipse cx="23.5" cy="35.5" rx="2.3" ry="2.6" fill="#C98A22"/>
+<ellipse cx="32" cy="37.5" rx="1.4" ry="1.6" fill="#C98A22"/>
+<ellipse cx="11" cy="39" rx="1.2" ry="1.4" fill="#C98A22"/>
+<ellipse cx="17.5" cy="41" rx="2" ry="2.3" fill="#C98A22"/>
+<ellipse cx="26.5" cy="43.5" rx="1.3" ry="1.5" fill="#C98A22"/>
+<ellipse cx="33.5" cy="45.5" rx="2.4" ry="2.8" fill="#C98A22"/>
+<ellipse cx="24" cy="47" rx="1" ry="1.1" fill="#C98A22"/>
+<ellipse cx="44.5" cy="37" rx="1.4" ry="2" fill="#A86F16"/>
+<ellipse cx="50.5" cy="37" rx="1.7" ry="2.4" fill="#A86F16"/>
+<ellipse cx="55.5" cy="28.5" rx="1.2" ry="1.7" fill="#A86F16"/>
+<ellipse cx="45" cy="46" rx="1.7" ry="2.4" fill="#A86F16"/>
+<ellipse cx="55" cy="38.5" rx="1.1" ry="1.5" fill="#A86F16"/>
+<path d="M5.8 24.8L39.5 34.5L58.8 21.3M39.5 34.5V53.8" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M7.5 23.2L23 12.2Q25 10.8 27.5 11.2L56.5 19.3Q59.5 20.3 59.5 23V39Q59.5 41 57.8 42.3L42 53.2Q39.8 54.6 37 53.8L7.5 45Q4.8 44 4.8 41.5V27Q4.8 24.8 7.5 23.2Z" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end supplies/foam -->
+  </g>
+  <g transform="translate(360 209.92) scale(1.1868)">
+    <path d="M0 -27L25 -14V14L0 27L-25 14V-14Z" fill="#4A97DC" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M0 -27L25 -14L0 0L-25 -14Z" fill="#8CC4F0" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M0 0L25 -14V14L0 27Z" fill="#2F74B8" stroke="#1F4E86" stroke-width="2.4"/>
+  </g>
+  <g data-symbol="supplies/plastic-lid" transform="translate(476.1 209.92) scale(1.56643 1.56643)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M36 44L54 37Q59.5 42.5 56.5 46.5Q52 52 44.5 52.5Q39 52.5 36 44Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.7"/>
+<path d="M3 26V32C3 50.5 57 50.5 57 32V26Z" fill="#45B8AC"/>
+<path d="M39 39V45.1C49 43.5 57 39 57 32V27Q53 36 39 39Z" fill="#2E968B"/>
+<path d="M3 26V32C3 50.5 57 50.5 57 32V26" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="30" cy="26" rx="27" ry="14" fill="#8FDACF" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="30" cy="26.5" rx="20" ry="9.5" fill="#B5EBE3" stroke="#0B5A55" stroke-width="1.2"/>
+<path d="M16 25Q19 21 26 20" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/plastic-lid -->
+  </g>
+  <g data-symbol="scene/pencil-red" transform="translate(332.91 58.99) rotate(225) scale(2.15 2.15)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#F57D66" stroke="#9C2F22"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#F57D66"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#D95B46"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFC2B5"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#9C2F22"/>
+</g>
+</g>
+<!-- end scene/pencil-red -->
+  </g>
+  <g data-symbol="supplies/eraser" transform="translate(428.37 80.92) rotate(30) scale(0.946 0.946)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 38L38 14Q41 12 44 14L58 24Q61 26 58 29L25 52Q22 54 19 52L5 43Q2 41 4 38Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M4.4 41Q12 47 21 49.5L57 26Q59 27.5 57.5 28.5L24.5 51.3Q22 53 19.5 51.3L5.5 42.3Z" fill="#D95B46"/>
+<path d="M23 24.6L38 14Q41 12 44 14L58 24Q61 26 58 29L41 41Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M41 40L57 28.6Q58.9 26.8 57 25.2L39.5 37.5Z" fill="#3F8FD0"/>
+<path d="M31 23L39.5 17" fill="none" stroke="#CDE9FB" stroke-width="2"/>
+<path d="M11 37L17 32.6" fill="none" stroke="#FF9C8C" stroke-width="2"/>
+</g>
+</g>
+<!-- end supplies/eraser -->
+  </g>
+  <g data-symbol="supplies/spoon" transform="translate(264.54 122.2) rotate(45) scale(1.935 1.935)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M58.2 5.8C63.1 10.8 59.9 20.3 54.3 26C47.9 32.4 40.1 32.4 36 31.7C27.9 39.2 20 48.3 13.3 57.2C10.2 61.1 7.3 61 5.1 58.9C3 56.7 2.9 53.8 6.8 50.7C15.7 44 24.8 36.1 32.3 28C31.6 23.9 31.6 16.1 38 9.7C43.7 4.1 53.2 0.9 58.2 5.8Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M34.9 31.4C27.3 38.6 19.3 47.6 12.6 56.5C10.1 59.6 7.7 60 6.1 58.4C8.2 58.4 9.8 56.5 11.6 54.1C17.9 46.1 26.2 37.5 33.8 30.2Z" fill="#9FB3BF"/>
+<path d="M55.8 8.2C59.3 11.8 56.5 19.7 52.2 23.9C47.3 28.9 40.5 29.2 37.7 26.3C34.8 23.5 35.1 16.7 40.1 11.8C44.3 7.5 52.2 4.7 55.8 8.2Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.2"/>
+<path d="M42.6 14.3C45.4 11.5 49.3 9.7 51.8 10.1" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/spoon -->
+  </g>
+  <g transform="translate(507.06 87.37) scale(1.11635)">
+    <path d="M-26 -26H10L26 -10V26H-26Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M10 -26V-10H26Z" fill="#C9D6DF" stroke="#4A6273" stroke-width="2.4"/>
+  </g>
 </svg>

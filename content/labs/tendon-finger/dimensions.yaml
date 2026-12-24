@@ -1,21 +1,18 @@
 # Centimetres. Guide radius and cord diameter represent the material on hand.
 card_length: 4
 card_width: 3
-card_thickness: 0.13
+card_thickness: 0.06
 joint_gap: 0.5
 straw_length: 2
 straw_radius: 0.33
 straw_wall: 0.045
 string_length: 25
 string_radius: 0.06
-# Optional pasta finger on the printable page. Pasta tubes stay whole. An adult cuts each hollow
-# cotton-bud stick into two bones. Tube and bore sizes are design assumptions, not measurements.
-# Tubes list length, outer diameter and wall. Children set both gap widths along a ruler.
+# Optional pasta finger on the printable page. Tube sizes are design assumptions, not measurements.
+# The tube lists length, outer diameter and wall. Children set both gap widths along a ruler.
 bone_count: 4
 bone_gaps: [0.5, 1]
 pasta_tube: [4.5, 1.4, 0.15]
-bud_stick: [2.5, 0.26, 0.06]
 bone_string: 40
-thread_radius: 0.03
 gap_tape: 3
 anchor_tape: 1.5

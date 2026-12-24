@@ -1,8 +1,17 @@
-# Centimetres. Cord cut length includes the end secured by the knot and the pinched end.
+# Centimetres. The cord length includes the tail of the knot and the end between the fingers.
 width: 38
-hanger_rise: 16
-clearance: 4
-tie_offset: 2
+hanger_rise: 11
+hook_length: 9
+wire_radius: 0.22
 cord_cut: 60
-knot_and_grip: 8
-hook_radius: 2.3
+knot_tail: 4
+pinched_end: 4
+tie_offset: 1.6
+# Half of the distance between the hands with the ears closed and with the hands held away.
+hands_closed: 8
+hands_away: 18
+# Chair used as the striker, and the ears of a standing child of about seven.
+seat_height: 45
+chair_back: 85
+ear_height: 105
+swing_gap: 10

@@ -1,8 +1,8 @@
 """Build the solar calculator and measure how much of its cell a shade covers.
 
-Purpose: Give the lab opening a recognisable calculator with a separate display, solar cell and sliding mask.
+Purpose: Give the lab opening a recognisable calculator with a separate display, solar cell and strip of card.
 Scope: Use representative centimetre dimensions for a typical solar-only calculator. Check masking at fixed part
-    positions. The saved pose shows the middle trial. The scene does not calculate electrical output or display contrast.
+    positions. The saved pose shows the start, with the strip on the table. The scene does not calculate electrical output or display contrast.
 Usage: Run make model solar-electricity or make render solar-electricity from the repository root.
 Outputs: Populate the shared Blender studio scene and print the covered fraction checked for each row.
 Failure: Raise an error when the mask misses its target, collides with the display area or has an invalid trial position.
@@ -75,7 +75,7 @@ def assemble() -> None:
             (left + covered * panel_w - shade_w / 2, panel_y, contact + shade_t / 2),
             (shade_w, shade_length, shade_t),
             cardboard,
-            0.027,
+            0.01,
         )
         (start, end), (near, far), (base, _) = _bounds(shade)
         overlap = max(0, min(end, right) - max(start, left))
@@ -84,8 +84,17 @@ def assemble() -> None:
         if not near < panel_near < panel_far < far < lcd_near or not isclose(base, contact, abs_tol=0.00001):
             raise ValueError("The mask must span the panel, clear the screen and reach the cell surface")
         print(f"Mask {covered:.0%}: covers {overlap:.2f} cm of {panel_w:.2f} cm, clears LCD by {lcd_near - far:.2f} cm")
-        shade.hide_render = covered != 0.5
-        shade.hide_set(shade.hide_render)
+        shade.hide_render = True
+        shade.hide_set(True)
+
+    # Before the first trial the strip lies flat on the table, level with the cell.
+    box(
+        "Strip on the table",
+        (-width / 2 - d["mask_gap"] - shade_w / 2, panel_y, shade_t / 2),
+        d["mask"],
+        cardboard,
+        0.01,
+    )
 
     table = material("Pale blue stone", (0.40, 0.66, 0.75), (5, 5, 11), 0.009)
     box("Table", (0, 0, -1), (100, 100, 2), table, 0.1)

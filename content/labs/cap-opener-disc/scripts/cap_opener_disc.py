@@ -13,7 +13,8 @@ Failure: Reject a ring narrower than the minimum, tabs taller than the cap, shor
 Used by: The studio for the bottle cap opener card and the chapter preview.
 """
 
-from math import cos, pi, sin
+from itertools import combinations
+from math import cos, hypot, pi, sin
 
 import bpy
 from geometry import check_length, flat_disc, mesh_bounds, mesh_object, smooth_cylinder
@@ -130,16 +131,25 @@ def _spare(d, x, y, diameter, card, ink):
         raise ValueError("Keep the spare discs on the mat")
 
 
+def _check_sheet(d):
+    """Check that the discs on the printed sheet stay apart and inside the paper."""
+    width, height = d["sheet"]
+    margin = d["sheet_margin"]
+    discs = [(x, y, size / 2) for (x, y), size in zip(d["sheet_centres"], d["discs"], strict=True)]
+    left, top = d["sheet_origin"]
+    for x, y, r in discs:
+        if min(left + x - r, top + y - r, width - left - x - r, height - top - y - r) < margin:
+            raise ValueError("Keep every disc inside the printed sheet")
+    gaps = [hypot(x - u, y - v) - r - q for (x, y, r), (u, v, q) in combinations(discs, 2)]
+    if min(gaps) < margin:
+        raise ValueError("Leave room to cut between the discs")
+    print(f"Sheet {width:g} x {height:g} cm holds the discs at least {min(gaps):.2f} cm apart")
+
+
 def assemble() -> None:
     """Check every disc on the cap and the card sheet, then keep the 12 cm disc for the opening view."""
     d = dimensions()
-    width, height = d["sheet"]
-    needed = sum(d["discs"]) + (len(d["discs"]) + 1) * d["sheet_margin"]
-    if needed > width or max(d["discs"]) + 2 * d["sheet_margin"] > height:
-        raise ValueError("The card sheet must hold all three discs side by side")
-    print(
-        f"Card sheet {width:g} x {height:g} cm holds the discs in {needed:g} x {max(d['discs']) + 2 * d['sheet_margin']:g} cm"
-    )
+    _check_sheet(d)
     ring_top, cap_bottom = _bottle(d)
     card = material("Brown corrugated card", (0.66, 0.47, 0.28), (3, 30, 3), 0.006)
     tape = material("Yellow tape", (1.0, 0.72, 0.08), (12, 12, 12), 0.004, 0.35)

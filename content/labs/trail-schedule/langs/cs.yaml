@@ -1,25 +1,45 @@
 title: Čas na výlet
-question: 🔮 Odhadni – Jak dlouhou pauzu si můžeš dát, když máš dorazit do 9.50?
+question: 🔮 Odhadni – Vyrážíš v 9.00 na autobus v 9.50. Jak dlouhá pauza se vejde?
 materials:
-  - item: 📄 1 list čtverečkovaného papíru
+  - item: 📄 2 čtverečkované papíry
+    detail: A4
 tools:
-  - item: ✏️ Tužka a 3 pastelky
+  - item: ✏️ Tužka, modrá, zelená a žlutá pastelka
   - item: 📏 Pravítko
+    detail: aspoň 20 cm
+  - item: ✂️ Nůžky
 steps:
-  - 📏 Nakresli 3 řady po 10 políčkách. Čára vlevo je 9.00 a jedno pole je 5 min.
-  - V každé řadě vybarvi 3 pole pro chůzi. Pak vybarvi pauzu na zvolenou svačinu nebo hru, postupně 1, 2 a 3 pole.
-  - Za pauzou vybarvi 4 pole pro druhý úsek. Časy chůze neměň.
-  - ✅ Spočítej volná pole do 9.50. Zapiš rezervu v minutách. Kde zbývá aspoň 5 min?
+  - 📏 Nakresli časovou osu 20 × 2 cm a v ní 10 polí po 2 cm. Vlevo napiš 9.00, vpravo 9.50.
+  - ✂️ Vybarvi a vystřihni modrou chůzi 6 cm, zelenou chůzi 8 cm a 3 žluté pauzy po 2 cm. Šířka je 2 cm.
+  - "Zapiš tři tipy: kolik minut zbude? Polož modrý díl k 9.00, těsně za něj 1 pauzu a zelený díl."
+  - ✅ Spočítej prázdná pole do 9.50 po 5 min a zapiš rezervu. Odsuň zelený díl, přidej pauzu a opakuj.
 rows: [Pauza, Můj tip, Rezerva (min)]
 variants: [5 min, 10 min, 15 min]
-reason: Chůze i pauza zabírají čas. Nevybarvená pole jsou rezerva na zdržení.
-help: U stolu ukažte první pětiminutové pole. Trasa i časy jsou vymyšlené.
+reason: Chůze trvá stejně, ale pauza odsune zelený díl. Proto dorazíš později s menší rezervou. Vyšel ti tip? Ráno ti čas ubere třeba hledání ponožky.
+help: Ukažte první pole, 9.00 až 9.05. Časy jsou vymyšlené, skutečný výlet plánujte spolu.
 challenges:
-  - Vyber pauzu na svačinu či hru.
-  - Přečti čas příchodu ve všech řadách.
-  - Tipni rezervu při startu o 5 min později. Chůzi ani pauzy neměň. Spočítej minuty.
-how: 🛠️ Nakresli časovou osu
+  child: Přečti čas příchodu na konci zeleného dílu s 1 pauzou a pak se 3. O kolik minut se liší?
+  teen: Sundej pauzy a posuň modrý díl o 1 pole na 9.05. Tipni, kolik pauz se vejde, aby zbylo aspoň 5 min. Ověř to.
+easier: Mladší kamarád vymyslí, co budete o pauze dělat, a přisune žlutý díl.
+next: Na autobus už dojdeš. Stihneš ale přestoupit na další?
+how: 🛠️ Vyrob časovou osu
 why: 💡 Pochop rezervu
 test: 🧪 Spočítej čas
 improve: 🚀 Uprav plán
-gap: Jedno políčko
+gap: Jedno pole
+construction:
+  - [
+      "Nakresli časovou osu",
+      "Otoč papír na šířku. Podle pravítka nakresli obdélník 20 × 2 cm. Dva centimetry jsou 4 čtverečky po 5 mm. Po každých 2 cm nakresli příčnou čáru. Spočítej pole, má jich být 10. Nad levý konec napiš 9.00, nad pravý 9.50.",
+    ]
+  - [
+      "Připrav chůzi a pauzy",
+      "Na druhý papír nakresli díl 6 × 2 cm, díl 8 × 2 cm a 3 pauzy 2 × 2 cm. Kratší chůzi vybarvi modře, delší zeleně a pauzy žlutě. Vystřihni všech 5 dílů po čarách a odlož nůžky.",
+    ]
+  - [
+      "Slož výlet",
+      "Začátek modrého dílu patří na čáru 9.00. Přisuň k jeho konci pauzu a hned za ni zelený díl. Teď výlet přečti zleva: jdeš, odpočíváš a zase jdeš. Tam, kde končí zelený díl, dorazíš na zastávku.",
+    ]
+checks:
+  - ["Mezi díly je mezera", "Mezera ukrajuje čas navíc. Sraz díly těsně k sobě. Modrý díl nech začínat v 9.00."]
+  - ["Zelený díl končí uprostřed pole", "Některý díl má jinou délku. Všechny přeměř a ten špatný vystřihni znovu."]

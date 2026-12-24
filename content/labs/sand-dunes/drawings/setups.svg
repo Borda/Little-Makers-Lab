@@ -1,12 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 103">
-  <rect x="4" y="6" width="170" height="89" rx="10" fill="#dceae6" stroke="#5d8898" stroke-width="2"/>
-  <rect x="186" y="6" width="170" height="89" rx="10" fill="#dceae6" stroke="#5d8898" stroke-width="2"/>
-  <path d="M35 32v44m185-44v44" fill="none" stroke="#89623e" stroke-width="9" stroke-linecap="round"/>
-  <path d="M59 66h27l-8-7m8 7-8 7m165-7h27l-8-7m8 7-8 7" fill="none" stroke="#317181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M141 50h25v27h-25zm182 0h25v27h-25z" fill="none" stroke="#2b6975" stroke-width="2.5"/>
-  <path d="M308 50h13v27h-13z" fill="#b7794c" stroke="#514738" stroke-width="2"/>
-  <path d="M100 48v29m182-29v29" fill="none" stroke="#ef9b27" stroke-width="6" stroke-linecap="square" stroke-dasharray="3 7"/>
-  <path d="M101 42h40m-40-4v8m40-8v8m141-4h41m-41-4v8m41-8v8" fill="none" stroke="#2b6975" stroke-width="2"/>
-  <text x="123" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28" text-anchor="middle" fill="#17344a">10 cm</text>
-  <text x="305" y="32" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28" text-anchor="middle" fill="#17344a">10 cm</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>Air passes over the square; behind the block it is weaker</title>
+  <rect x="0" y="0" width="196" height="112" rx="10" fill="#EFF6F9"/>
+  <rect x="8" y="92" width="180" height="8" rx="2" fill="#2F9299" stroke="#0B5A55" stroke-width="1.4"/>
+  <path d="M124 90.5H168" fill="none" stroke="#153449" stroke-width="4"/>
+  <rect x="34" y="88" width="7" height="4" rx="1" fill="#F39A1F" stroke="#9C2F22" stroke-width="1"/>
+  <path d="M22 46L174 46M164.9 39.79L174 46L164.9 52.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M50 74L174 74M164.9 67.79L174 74L164.9 80.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="204" y="0" width="196" height="112" rx="10" fill="#EFF6F9"/>
+  <rect x="212" y="92" width="180" height="8" rx="2" fill="#2F9299" stroke="#0B5A55" stroke-width="1.4"/>
+  <path d="M328 90.5H372" fill="none" stroke="#153449" stroke-width="4"/>
+  <rect x="238" y="88" width="7" height="4" rx="1" fill="#F39A1F" stroke="#9C2F22" stroke-width="1"/>
+  <rect x="300" y="72" width="27" height="20" rx="1" fill="#D9A066" stroke="#8F4A26" stroke-width="1.6"/>
+  <path d="M226 58C270 58 286 42 316 42S354 46 376 46" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M367 38L377 46L367 54" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M338 78H356M351 73.500L356 78L351 82.500" fill="none" stroke="#066E69" stroke-width="1.8"/>
 </svg>

@@ -1,11 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-<!-- Tie the clip to the loose end outside the mouth, with the thread still through the base. -->
-<path d="M194 67L342 87V133L194 153Z" fill="#fff1df"/>
-<path d="M194 57L350 79V106H342V87L194 66ZM194 154L342 133V114H350V141L194 163Z" fill="#f58a49" stroke="#183950" stroke-width="3"/>
-<path d="M383 110H194Q145 109 118 109" fill="none" stroke="#5c4080" stroke-width="6"/>
-<path d="M90 90V155Q90 168 104 168Q117 168 117 154V72Q117 54 100 54Q82 54 82 73V150" fill="none" stroke="#183950" stroke-width="8"/>
-<path d="M90 90V155Q90 168 104 168Q117 168 117 154V72Q117 54 100 54Q82 54 82 73V150" fill="none" stroke="#cfdee4" stroke-width="4"/>
-<path d="M118 109C100 99 100 112 117 116C130 120 131 107 116 111C103 115 106 124 120 123Q135 126 143 151" fill="none" stroke="#5c4080" stroke-width="5"/>
-<path d="M64 83L102 104M102 104l-12 1m12 -1l-6 -11" fill="none" stroke="#1863b2" stroke-width="4"/>
-<text x="321" y="51" font-family="Noto Sans" font-size="26" font-weight="bold" fill="#183950" text-anchor="middle">2×</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" stroke-linecap="round" stroke-linejoin="round">
+  <title>Wrap the end round the long side of the clip and tie two knots</title>
+  <rect x="2" y="2" width="194" height="246" rx="10" fill="#EFF6F9"/>
+  <path d="M194 112H92" fill="none" stroke="#5A3A94" stroke-width="7"/>
+  <path d="M194 112H92" fill="none" stroke="#7A55B5" stroke-width="5.2"/>
+  <g transform="translate(100 128)">
+    <path d="M-17.1 64.6V-57.0Q-17.1 -76.0 1.9 -76.0Q20.9 -76.0 20.9 -57.0V72.2Q20.9 95.0 -5.7 95.0Q-34.2 95.0 -34.2 72.2V-68.4Q-34.2 -95.0 1.9 -95.0Q38.0 -95.0 38.0 -68.4V49.4" fill="none" stroke="#4A6273" stroke-width="15.2"/>
+    <path d="M-17.1 64.6V-57.0Q-17.1 -76.0 1.9 -76.0Q20.9 -76.0 20.9 -57.0V72.2Q20.9 95.0 -5.7 95.0Q-34.2 95.0 -34.2 72.2V-68.4Q-34.2 -95.0 1.9 -95.0Q38.0 -95.0 38.0 -68.4V49.4" fill="none" stroke="#C5D3DB" stroke-width="8.36"/>
+  </g>
+  <path d="M99 112H92" fill="none" stroke="#5A3A94" stroke-width="7"/>
+  <path d="M99 112Q84 112 84 128Q84 146 102 146H168" fill="none" stroke="#5A3A94" stroke-width="7"/>
+  <path d="M99 112Q84 112 84 128Q84 146 102 146H168" fill="none" stroke="#7A55B5" stroke-width="5.2"/>
+  <path d="M146 200L186 200M176.9 193.8L186 200L176.9 206.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="204" y="2" width="194" height="246" rx="10" fill="#EFF6F9"/>
+  <path d="M396 128H326" fill="none" stroke="#5A3A94" stroke-width="7"/>
+  <path d="M396 128H326" fill="none" stroke="#7A55B5" stroke-width="5.2"/>
+  <g transform="translate(294 128)">
+    <path d="M-17.1 64.6V-57.0Q-17.1 -76.0 1.9 -76.0Q20.9 -76.0 20.9 -57.0V72.2Q20.9 95.0 -5.7 95.0Q-34.2 95.0 -34.2 72.2V-68.4Q-34.2 -95.0 1.9 -95.0Q38.0 -95.0 38.0 -68.4V49.4" fill="none" stroke="#4A6273" stroke-width="15.2"/>
+    <path d="M-17.1 64.6V-57.0Q-17.1 -76.0 1.9 -76.0Q20.9 -76.0 20.9 -57.0V72.2Q20.9 95.0 -5.7 95.0Q-34.2 95.0 -34.2 72.2V-68.4Q-34.2 -95.0 1.9 -95.0Q38.0 -95.0 38.0 -68.4V49.4" fill="none" stroke="#C5D3DB" stroke-width="8.36"/>
+  </g>
+  <path d="M326 128Q340 140 346 166" fill="none" stroke="#5A3A94" stroke-width="6"/>
+  <path d="M326 128Q340 140 346 166" fill="none" stroke="#7A55B5" stroke-width="4.2"/>
+  <path d="M313 117Q327 126 319 140" fill="none" stroke="#5A3A94" stroke-width="12"/>
+  <path d="M313 117Q327 126 319 140" fill="none" stroke="#7A55B5" stroke-width="9"/>
+  <path d="M326 117Q340 126 332 140" fill="none" stroke="#5A3A94" stroke-width="12"/>
+  <path d="M326 117Q340 126 332 140" fill="none" stroke="#7A55B5" stroke-width="9"/>
+  <path d="M314 120H302Q293 120 293 128Q293 136 302 136H314" fill="none" stroke="#5A3A94" stroke-width="6"/>
+  <path d="M314 120H302Q293 120 293 128Q293 136 302 136H314" fill="none" stroke="#7A55B5" stroke-width="4.2"/>
+  <text data-role="count" x="364" y="94" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">2×</text>
 </svg>

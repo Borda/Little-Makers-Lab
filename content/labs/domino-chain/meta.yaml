@@ -1,10 +1,11 @@
-version: v2.0
+version: v3.0
 model: domino-chain
 views:
-  preview: { position: [36, -99, 52], target: [0, 0, 2.2], lens: 106, size: [1440, 850] }
-  lab: { position: [39, -98, 52], target: [0, 0, 2.2], lens: 111, size: [1440, 650] }
+  preview: { position: [27, -99, 56], target: [0, 0, 1.6], lens: 116, size: [1440, 850] }
+  lab: { position: [27, -98, 56], target: [0, 0, 1.6], lens: 126, size: [1440, 600] }
 minutes: 20
-age: 6–12
+age: 7–12
+next: chain-over-rim
 difficulty: easy
 verification: geometry
 layout: card

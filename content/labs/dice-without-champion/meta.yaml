@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: dice-without-champion
 views:
   preview: { position: [8, -20, 18], target: [0, 0, 1], scale: 18, size: [1440, 880] }
-  lab: { position: [7, -22, 18], target: [0, 0, 1], scale: 18, size: [1440, 760] }
-minutes: 35
-age: 8–12
+  lab: { position: [7.5, -22, 17.5], target: [0, 0, 1.6], scale: 18, size: [1440, 520] }
+minutes: 40
+age: 7–12
+next: galton-board
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: A · B · C
 comparison: drawings/compare.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

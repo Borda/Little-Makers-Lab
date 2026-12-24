@@ -1,10 +1,11 @@
-version: v3.0
+version: v4.0
 model: light-code
 views:
-  preview: { position: [8, -54, 42], target: [0, 0, 3], scale: 45, size: [1440, 655] }
-  lab: { position: [6, -58, 46], target: [0, 0, 2.5], scale: 45, size: [1440, 655] }
+  preview: { position: [24, -52, 41], target: [-1.9, 0.3, 1], scale: 50, size: [1440, 655] }
+  lab: { position: [24, -52, 41], target: [-1.9, 0.3, 1], scale: 50, size: [1440, 655] }
 minutes: 20
 age: 7–12
+next: whistle-signal
 difficulty: medium
 verification: geometry
 layout: card

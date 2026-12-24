@@ -1,13 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
-  <title>Fold both feet flat and set up a height guide</title>
-  <path d="M119 182V22h247v160l20 15H137Z" fill="#eee2be" stroke="#153449" stroke-width="3"/>
-  <path d="M120 47h244m-244 95h244" stroke="#857b62" stroke-width="3"/>
-  <text x="330" y="40" font-size="25" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" fill="#153449">7 cm</text>
-  <text x="330" y="135" font-size="25" font-family="Noto Sans, sans-serif" font-weight="bold" text-anchor="middle" fill="#153449">2 cm</text>
-  <path d="M18 183h354" fill="none" stroke="#8ba4a3" stroke-width="3"/>
-  <path d="M40 182H62L175.0 68L288 182H310" fill="none" stroke="#153449" stroke-width="9" stroke-linejoin="round"/>
-  <path d="M40 182H62L175.0 68L288 182H310" fill="none" stroke="#a9c46b" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M298 178h4" stroke="#153449" stroke-width="5" stroke-linecap="round"/>
-  <path d="M61 131L61 169m-7 -10 7 10 7 -10" fill="none" stroke="#1c62a4" stroke-width="4"/>
-  <path d="M284 131L284 169m-7 -10 7 10 7 -10" fill="none" stroke="#1c62a4" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Height guide with its fold and lines</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="96" y="48" width="286" height="156" rx="0" fill="#F6E9C8" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M96.0 152.0L103.9 152.0M109.9 152.0L117.8 152.0M123.8 152.0L131.7 152.0M137.7 152.0L145.6 152.0M151.6 152.0L159.5 152.0M165.5 152.0L173.4 152.0M179.4 152.0L187.3 152.0M193.3 152.0L201.2 152.0M207.2 152.0L215.1 152.0M221.1 152.0L229.0 152.0M235.0 152.0L243.0 152.0M249.0 152.0L256.9 152.0M262.9 152.0L270.8 152.0M276.8 152.0L284.7 152.0M290.7 152.0L298.6 152.0M304.6 152.0L312.5 152.0M318.5 152.0L326.4 152.0M332.4 152.0L340.3 152.0M346.3 152.0L354.2 152.0M360.2 152.0L368.1 152.0M374.1 152.0L382.0 152.0" fill="none" stroke="#8F4A26" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M96 61H382M96 126H382" fill="none" stroke="#4A6273" stroke-width="3"/>
+  <text data-role="reading" x="317" y="85" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">7</text>
+  <text data-role="reading" x="268" y="121" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">2</text>
+  <g data-role="dimension">
+    <path d="M96 36L382 36M96 30L96 42M382 30L382 42" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="239" y="27" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">22 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M80 48L80 204M86 48L74 48M86 204L74 204" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="40" y="135" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">12 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M126 61L126 152M132 61L120 61M132 152L120 152" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="166" y="107" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">7 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M302 126L302 152M308 126L296 126M308 152L296 152" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="342" y="148" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">2 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M196 152L196 204M202 152L190 152M202 204L190 204" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="238" y="188" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+  </g>
 </svg>

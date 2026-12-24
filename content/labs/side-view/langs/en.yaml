@@ -1,25 +1,27 @@
 title: Three views of a staircase
-question: 🔮 Predict – How many cubes will match on each attempt?
+question: 🔮 Predict – How many cubes will your friend get right from a drawing?
 materials:
-  - item: 📄 3 sheets of squared paper
+  - item: 📄 2 sheets of A4 paper for the grids
+  - item: 📄 3 slips of squared paper for the drawings
 tools:
   - item: 🧱 16 identical cubes
-    alternative: matching cube boxes
+    alternative: cube-shaped boxes
   - item: ✏️ Pencil
-  - item: 📚 Book to hide the original
+  - item: 📚 Book taller than 3 cubes
 steps:
-  - Draw two 3 × 2 grids and copy the arrows. Build the pictured stairs behind a book.
-  - Draw the top, front and right views straight on. Draw each visible cube as a square.
-  - Predict matches. Hand a friend or adult view 1, then 1–2, then 1–3. Each time they copy with 8 cubes.
-  - ✅ Align the arrows. Record how many cubes match by position. Reveal the original at the end.
-rows: [Views, My guess, Match (cubes)]
+  - On each A4 sheet trace a cube six times, 3 squares in 2 rows. Add arrows 2 and 3. Friend, look away! Build stairs from 8 cubes on one grid.
+  - Use a new slip for each drawing. Draw the stairs from above (1), from arrow 2 and from arrow 3.
+  - Hide the stairs behind the book. Write your guess and pass over drawing 1. They copy with 8 cubes.
+  - ✅ Quietly count and note the matching cubes. Add drawing 2, then 3. Remove the book last.
+rows: [Drawings, My guess, Match (cubes)]
 variants: ["1", 1 and 2, 1 to 3]
-reason: From above you see where the stacks stand, not how tall they are. The front and right show the heights, so each view rules out more wrong builds.
+reason: From above you see where the stacks stand, not their heights. So with drawing 1 your friend only guessed those. Drawings 2 and 3 show them, so they rule out wrong builds. A mug is just a circle from above too.
 help: Offer large, light cubes. Stop if the stack wobbles.
 challenges:
-  - Pick a clue and show one cube in it.
-  - Which view helped you the most?
-  - Move one cube. Guess which views change. Redraw and count.
+  child: How many cubes apart are the matches with one drawing and with three?
+  teen: Put drawing 3 away. How many different builds of 8 cubes fit drawings 1 and 2? Guess, then build them.
+easier: Build stairs from just 4 cubes and pass your friend all three drawings at once.
+next: Each side has its own outline. What about mountains?
 how: 🛠️ Build and draw
 why: 💡 Understand the views
 test: 🧪 Compare the builds
@@ -27,15 +29,35 @@ improve: 🚀 Improve your drawing
 gap: Number of cubes
 construction:
   - [
-      "Draw the grids",
-      "Draw two 3 × 2 grids. The arrow at the bottom points to the front, the arrow on the right points to the right view. Both grids have the same arrows.",
+      "Trace the grids",
+      "Put a cube on the sheet and trace round it. Move it right beside the square and trace again until you have 3 squares in 2 rows. Add arrows 2 and 3 as in the picture. Draw the same grid on the second sheet.",
     ]
   - [
       "Build the stairs",
-      "Build the stairs from 8 cubes on the first grid behind the book. The tallest stack stands at the front on the right.",
+      "Send your friend away for a moment. The number in a square tells you how many cubes to stack there. Are there 8 in all? If a stack wobbles, stop and straighten it.",
     ]
   - [
-      "Draw the views",
-      "Draw straight from above (1), the front (2) and the right (3). Draw each visible cube as a square.",
+      "Draw the view from above",
+      "Look at the stairs straight from above. Draw one square on the slip for each stack. Add the number 1, and arrow 2 at the bottom.",
     ]
-  - ["Compare the copy", "The copy stands on the second grid. Align the arrows and count the cubes in matching places."]
+  - [
+      "Draw the views from the arrows",
+      "Bring your eyes down to table height at arrow 2 and close one eye. Draw each cube you see as a square. Do the same on a new slip from arrow 3. Number the slips 2 and 3.",
+    ]
+  - [
+      "Pass the first drawing",
+      "Stand the book beside the stairs and hide these instructions too. Your friend sits next to you, behind the book. The arrows on both sheets point the same way. Pass over drawing 1 and 8 cubes. Give nothing away.",
+    ]
+  - [
+      "Count the match",
+      "Compare square by square. A cube matches when it stands on the same square and at the same height in the stairs and in the copy. Here 7 cubes match and the yellow one does not. Then add the next drawing. Your friend corrects the copy.",
+    ]
+checks:
+  - [
+      "The arrows point different ways",
+      "Turn your friend's sheet until both arrows 2 point the same way. Then count again.",
+    ]
+  - [
+      "Your drawing shows the tops of the cubes",
+      "Your eyes are too high. Crouch down to the table top and draw only squares.",
+    ]

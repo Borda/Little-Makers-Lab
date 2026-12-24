@@ -1,30 +1,54 @@
 title: Hledání čísla pí
-question: 🔮 Odhadni – Kolikrát se průměr vejde do obvodu? U velkého víčka víckrát?
+question: 🔮 Odhadni – Kolikrát se šířka víčka vejde kolem okraje, když je malé a když velké?
 materials:
-  - item: ⬜ 3 různě velká kulatá víčka
-    detail: z plastu, 5–9 cm, rovný hladký bok aspoň 6 mm
+  - item: 🧢 3 různě velká kulatá víčka
+    detail: z plastu, široká 5–9 cm, s rovným bokem vysokým asi 1 cm
   - item: 📄 1 list papíru A4
     alternative: starý výtisk
 tools:
   - item: 📏 Pravítko
-    detail: 30 cm
+    detail: 30 cm
   - item: ✏️ Tužka
   - item: ✂️ Nůžky se zaoblenými hroty
 steps:
-  - 🧑 S dospělým ustřihni z delší strany listu tři proužky široké 6 mm.
-  - 📏 Vyber víčko. Přes střed změř největší šířku. Zapiš průměr.
-  - Oviň proužek těsně kolem víčka. Po jedné otočce udělej čárku u začátku proužku.
-  - Proužek narovnej. Změř a zapiš obvod po čárku. Vyděl ho průměrem. Výsledek napiš na proužek. Porovnej tak všechna víčka.
-rows: [Víčko, Průměr (cm), Obvod (cm)]
+  - 📏 Podél delší strany papíru narýsuj tři proužky široké 1 cm. ✂️ Vystřihni je.
+  - Oviň proužek jednou těsně kolem víčka a přidrž ho prstem. Kde dojde ke svému začátku, udělej ✏️ čárku. Tam ho ustřihni.
+  - Přilož proužek přes nejširší místo víčka. Začátek drž na okraji. Přes protější okraj proužek ohni.
+  - Skládej ho dál na stejně dlouhé díly. Zapiš počet celých dílů. Vyzkoušej i další víčka.
+construction:
+  - [
+      "Oviň a označ",
+      "Polož víčko na stůl. Oviň mu proužek kolem boku. Přitáhni ho, aby nikde neodstával, a přidrž ho prstem. ✏️ Udělej čárku tam, kde proužek dojde ke svému začátku. Proužek sundej, narovnej a na čárce ✂️ ustřihni. Teď je dlouhý přesně jako okraj víčka.",
+    ]
+  - [
+      "Najdi nejširší místo",
+      "Polož začátek proužku na okraj víčka a drž ho prstem. Druhým koncem pomalu otáčej sem a tam. Zastav, když proužek vede přes střed. Tam je víčko pod proužkem nejširší.",
+    ]
+  - [
+      "Ohni proužek přes okraj",
+      "Začátek pořád drž. Druhou rukou ohni proužek dolů přes protější okraj. Sundej ho a ohyb přejeď prstem. První díl je teď dlouhý jako šířka víčka.",
+    ]
+  - [
+      "Poskládej a spočítej",
+      "Přelož zbytek proužku přes první díl. Kde první díl končí, udělej další ohyb. Skládej tam a zpět, dokud se vejde celý díl. Kolik celých dílů máš? Krátký kousek na konci nepočítej, ale nech ho být.",
+    ]
+checks:
+  - ["Proužek kolem víčka odstává", "Oviň ho znovu a přitáhni. Potom udělej novou čárku."]
+  - [
+      "Proužek neleží přes střed",
+      "Drž začátek na okraji. Otáčej druhým koncem, dokud není víčko pod proužkem nejširší.",
+    ]
+rows: [Víčko, Můj tip, Celé díly]
 variants: [Malé, Střední, Velké]
-reason: Každé víčko je jen větší nebo menší kopie jiného, proto je obvod pokaždé asi 3,14× delší než průměr. Tomu číslu říkáme pí (π).
-help: Doma u stolu dohlédněte na stříhání a pomozte s dělením na setiny. Vyřaďte prasklá víčka.
+reason: Vyšel ti tip? Na každém proužku jsou tři díly a kousek. Dvakrát širší kruh má i dvakrát delší okraj, proto se počet dílů nezmění. Okraj je vždy asi 3,14× delší než šířka. Tomu číslu říkáme pí (π). Platí i pro kolo bicyklu.
+help: Doma u stolu dohlédněte na stříhání. Vyřaďte prasklá víčka.
+easier: Vezmi jen největší víčko. Kamarád podrží začátek proužku.
+next: Kruhy mají stejné číslo. Najdeš kruh i v plastelíně?
 challenges:
-  - Ukaž nejdelší otisk obvodu.
-  - O kolik se liší největší a nejmenší obvod?
-  - Totéž víčko omotej volně. Tipni a přepočítej poměr.
+  child: Změř na proužcích krátké kousky. O kolik milimetrů se liší u malého a velkého víčka?
+  teen: Změř narovnaný proužek i šířku víčka v milimetrech a vyděl je. Co změní volné ovinutí? Tipni a ověř.
 how: 🛠️ Postav si papírový metr
 why: 💡 Pochop číslo pí
 test: 🧪 Vyzkoušej tři víčka
 improve: 🚀 Vylepši měření
-gap: Příklady průměrů
+gap: Příklady šířek

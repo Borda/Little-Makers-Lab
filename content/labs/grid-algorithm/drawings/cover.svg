@@ -1,26 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 380 184" width="380" height="184">
-  <defs>
-    <g id="card">
-      <rect x="-19" y="-17" width="40" height="40" rx="1" fill="#115961"/>
-      <rect x="-20" y="-20" width="40" height="40" rx="1" fill="#FFD350" stroke="#153449" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" stroke-linecap="round" stroke-linejoin="round">
+  <title>A map with nine squares, a block at the start and four arrow cards</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="270" rx="14" fill="#23828A" stroke="#153449" stroke-width="3"/>
+  <rect x="42" y="8" width="255" height="255" rx="1" fill="#FFFCF2" stroke="#4A6273" stroke-width="1.2"/>
+  <path d="M57 23H282V248H57ZM132 23V248M57 98H282M207 23V248M57 173H282" fill="none" stroke="#153449" stroke-width="1.95"/>
+  <path d="M223.5 39.5L265.5 81.5M265.5 39.5L223.5 81.5" fill="none" stroke="#153449" stroke-width="5.07"/>
+  <path d="M60.75 184.25l7.5 -7.5h60l-7.5 7.5Z" fill="#A2DCFA" stroke="#1F4E86" stroke-width="1.95"/>
+  <path d="M120.75 184.25l7.5 -7.5v60l-7.5 7.5Z" fill="#2666B0" stroke="#1F4E86" stroke-width="1.95"/>
+  <rect x="60.75" y="184.25" width="60" height="60" rx="1" fill="#4BA4EA" stroke="#1F4E86" stroke-width="1.95"/>
+  <g>
+    <rect x="336" y="105" width="60" height="60" rx="1" fill="#FFD350" stroke="#8A5A12" stroke-width="2"/>
+    <g transform="translate(366 135) scale(1.5)">
+      <path d="M-15 -3H2V-12L15 0 2 12V3H-15Z" fill="#153449" stroke="#153449" stroke-width="1.2"/>
     </g>
-    <path id="arrow" d="M-15 -3H2V-12L15 0 2 12V3H-15Z" fill="#153449" stroke="#153449" stroke-linejoin="round" stroke-width="1.5"/>
-  </defs>
-  <rect data-map="hide" width="380" height="184" rx="9" fill="#23828A"/>
-  <rect x="14" y="10" width="170" height="170" rx="1" fill="#115961"/>
-  <rect x="12" y="7" width="170" height="170" rx="1" fill="#FFFCF2" stroke="#153449" stroke-width="1.5"/>
-  <path d="M22 17H172V167H22ZM72 17V167M122 17V167M22 67H172M22 117H172" stroke="#153449" stroke-width="2" fill="none"/>
-  <path d="M133 28L161 56M161 28L133 56" stroke="#153449" stroke-width="5" stroke-linecap="round"/>
-  <g stroke="#153449" stroke-width="2.4" stroke-linejoin="round">
-    <path d="M27 122L34 111H74L67 122Z" fill="#A2DCFA"/>
-    <path d="M67 122L74 111V151L67 162Z" fill="#2666B0"/>
-    <rect x="27" y="122" width="40" height="40" rx="2" fill="#4BA4EA"/>
-    <path d="M32 137V127H45" stroke="#C9EBFF" fill="none" stroke-linecap="round"/>
   </g>
-  <g transform="translate(208 92)">
-    <use xlink:href="#card"/><use xlink:href="#arrow"/>
-    <use xlink:href="#card" x="46"/><use xlink:href="#arrow" x="46"/>
-    <use xlink:href="#card" x="92"/><use xlink:href="#arrow" transform="translate(92 0) rotate(-90)"/>
-    <use xlink:href="#card" x="138"/><use xlink:href="#arrow" transform="translate(138 0) rotate(-90)"/>
+  <g>
+    <rect x="424" y="105" width="60" height="60" rx="1" fill="#FFD350" stroke="#8A5A12" stroke-width="2"/>
+    <g transform="translate(454 135) scale(1.5)">
+      <path d="M-15 -3H2V-12L15 0 2 12V3H-15Z" fill="#153449" stroke="#153449" stroke-width="1.2"/>
+    </g>
+  </g>
+  <g>
+    <rect x="512" y="105" width="60" height="60" rx="1" fill="#FFD350" stroke="#8A5A12" stroke-width="2"/>
+    <g transform="translate(542 135) rotate(-90) scale(1.5)">
+      <path d="M-15 -3H2V-12L15 0 2 12V3H-15Z" fill="#153449" stroke="#153449" stroke-width="1.2"/>
+    </g>
+  </g>
+  <g>
+    <rect x="600" y="105" width="60" height="60" rx="1" fill="#FFD350" stroke="#8A5A12" stroke-width="2"/>
+    <g transform="translate(630 135) rotate(-90) scale(1.5)">
+      <path d="M-15 -3H2V-12L15 0 2 12V3H-15Z" fill="#153449" stroke="#153449" stroke-width="1.2"/>
+    </g>
   </g>
 </svg>

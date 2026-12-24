@@ -45,27 +45,31 @@ def assemble() -> None:
     length, width, thickness = d["strip_length"], d["strip_width"], d["strip_thickness"]
     book_length, book_width, book_height = d["book_length"], d["book_width"], d["book_height"]
     overlap = d["end_overlap"]
-    road = material("Slate cardstock", (0.18, 0.23, 0.26), (24, 24, 24), 0.008)
+    road = material("Brown cardstock", (0.60, 0.36, 0.16), (24, 24, 24), 0.008)
     cloth = material("Teal book covers", (0.035, 0.34, 0.33), (17, 17, 17), 0.018)
-    cream = material("Book pages and painted dashes", (0.87, 0.82, 0.64), (12, 12, 22), 0.006)
+    blue = material("Blue book covers", (0.07, 0.27, 0.58), (17, 17, 17), 0.018)
+    cream = material("Book pages", (0.87, 0.82, 0.64), (12, 12, 22), 0.006)
+    pencil = material("Pencil line", (0.05, 0.06, 0.08), (12, 12, 22), 0.002)
+    tape = material("Yellow paper tape", (0.95, 0.45, 0.04), (12, 12, 22), 0.004)
     gaps = d["gaps"]
     for gap in gaps:
         strips, grips, details = [], [], []
         for side in (-1, 1):
             seam = side * gap / 2
+            cover = cloth if side < 0 else blue
             book_center = seam + side * (length - overlap + book_length / 2)
             strips.append(
                 box("Card road", (seam + side * length / 2, 0, thickness / 2), (length, width, thickness), road, 0)
             )
             grips.append(
-                box("Bottom cover", (book_center, 0, thickness + 0.08), (book_length, book_width, 0.16), cloth, 0.025)
+                box("Bottom cover", (book_center, 0, thickness + 0.08), (book_length, book_width, 0.16), cover, 0.025)
             )
             details.append(
                 box(
                     "Top cover",
                     (book_center, 0, thickness + book_height - 0.08),
                     (book_length, book_width, 0.16),
-                    cloth,
+                    cover,
                     0.025,
                 )
             )
@@ -78,20 +82,29 @@ def assemble() -> None:
                     0.04,
                 )
             )
-            for offset in (1, 3.5, 6, 8.5):
+            for offset in (1.2, 3.8, 6.4, 9):
                 details.append(
-                    box("Centre dash", (seam + side * offset, 0, thickness + 0.003), (0.9, 0.10, 0.006), cream, 0)
+                    box("Centre dash", (seam + side * offset, 0, thickness + 0.003), (1.4, 0.10, 0.006), pencil, 0)
                 )
         _check_fit(gap, strips, grips, overlap)
         if gap != max(gaps):
             for part in strips + grips + details:
                 bpy.data.objects.remove(part, do_unlink=True)
 
-    ruler = material("Maple ruler", (0.67, 0.38, 0.13), (2, 19, 20), 0.015)
-    box("Ruler", (8, -6.3, 0.11), (20, 1.8, 0.22), ruler, 0.07)
-    for mark in range(-1, 18):
-        box("Ruler mark", (mark, -5.72, 0.222), (0.032, 0.46 if mark % 5 == 0 else 0.30, 0.004), road, 0)
-    surface = material("Pale clay table", (0.72, 0.56, 0.41), (4, 4, 4), 0.01)
+    # The ruler lies against the front of the books, and its zero meets the edge of the left book.
+    ruler = material("Maple ruler", (0.92, 0.62, 0.16), (2, 19, 20), 0.015)
+    zero = -max(gaps) / 2 - (length - overlap)
+    ruler_length, ruler_width = d["ruler_length"], d["ruler_width"]
+    front = -book_width / 2 - 0.2
+    middle = zero - d["ruler_zero"] + ruler_length / 2
+    box("Ruler", (middle, front - ruler_width / 2, 0.11), (ruler_length, ruler_width, 0.22), ruler, 0.07)
+    for mark in range(21):
+        size = 1.3 if mark % 5 == 0 else 0.8
+        box("Ruler mark", (zero + mark, front - 0.05 - size / 2, 0.222), (0.05, size, 0.004), pencil, 0)
+    for spot in (6, 18.3):
+        box("Tape over ruler", (zero + spot, front - ruler_width / 2, 0.24), (1.8, ruler_width + 0.02, 0.03), tape, 0)
+        box("Tape on table", (zero + spot, front - ruler_width - 0.45, 0.02), (1.8, 0.9, 0.03), tape, 0)
+    surface = material("Blue-grey table", (0.36, 0.50, 0.56), (4, 4, 4), 0.01)
     box("Table", (0, 0, -1), (160, 140, 2), surface, 0.2)
-    light((-20, -14, 33), (0, 0, 0), 14500, 25)
-    light((17, 10, 29), (0, 0, 0), 6200, 21)
+    light((-20, -14, 33), (0, 0, 0), 9500, 25)
+    light((17, 10, 29), (0, 0, 0), 4200, 21)

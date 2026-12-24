@@ -1,26 +1,31 @@
 title: Backpack lever
-question: 🔮 Predict – When do you need more blocks to tip the model backpack?
+question: 🔮 Predict – How many blocks lift the pack as its load moves away from its back?
 materials:
-  - item: 📦 2 identical light shallow boxes
-    detail: about 12 cm long
-  - item: 🟨 Tape
+  - item: 📄 1 sheet of paper
+    detail: for 2 strips, 12 × 3 cm
+  - item: 🟨 Paper tape
+  - item: 🖊️ Round marker pen
+    detail: 15 mm (or a glue stick)
 tools:
-  - item: 📏 30 cm ruler, round pencil
-  - item: 🧱 Identical lightweight blocks
-    detail: about 2 cm, 6 blocks
+  - item: 📏 Straight 30 cm ruler
+    detail: at least 3 cm wide
+  - item: ✏️ Pencil, 🌈 blue pencil, ✂️ scissors
+  - item: 🧱 6 identical blocks
+    detail: wood, 2 cm (or coins)
 steps:
-  - 🧑 Build the lever using the next page. Balance it empty.
-  - Pick what the block stands for. Guess the count. Put it 3 cm from the pencil in the right box. On the left, stack blocks 3 cm from the pencil.
-  - ✅ Count blocks when the pack first lifts. Write it down. Remove the stack. Move the same right block to 6 cm, then 9 cm.
-  - Empty the left box before each trial. Keep the stack in the same spot.
+  - Build the lever on the next pages. Balance it empty.
+  - What does the pack carry? The load is 1 block. Write a guess in the table for each line.
+  - Put the middle of the load on the 3 cm line. The pack end drops to the table. On the white strip, stack blocks one by one, centred on the 4 cm line.
+  - ✅ Did the pack end lift? Stop. Write down the number of blocks in the stack. Remove it and move the load to 6 cm. Stack again. Then try 9 cm.
 rows: [Distance, My guess, Block count]
 variants: [3 cm, 6 cm, 9 cm]
-reason: The same load farther from the pencil turns the ruler harder. A door turns more easily when you push farther from the hinge.
-help: Help with taping at a table. Stop if the light blocks slide.
+reason: Did your guess match? The same load farther out turns the ruler harder, so only a taller stack lifts it. A door moves more easily too if you push far from the hinges.
+help: Help to balance the lever. Stop the test if blocks slide. Keep coins and blocks away from young children.
+easier: Try only 9 cm. How many blocks lift the pack?
+next: A backpack can tip you over. Which sole will not slip?
 challenges:
-  - Show when your pack first lifts.
-  - Did the counts match in round two?
-  - Guess how many blocks moving the stack further saves. Keep the right block still. Start with the left box empty.
+  child: Clear all blocks. Put a load of 2 stacked blocks on the 3 cm line. By how much does the stack differ from the 6 cm one?
+  teen: Remove the stack, leave the load at 9 cm. Add a 7 cm line on the white strip. How many blocks are enough there? Guess and test.
 how: 🛠️ Build a model pack
 why: 💡 Understand the turn
 test: 🧪 Compare the counts
@@ -28,18 +33,32 @@ improve: 🚀 Improve the lever
 gap: Distance from the back
 construction:
   - [
-      "Secure the pencil",
-      "🧑 Lay a round pencil on the table with an adult. Tape each end to the table. Leave the middle clear. Check that the pencil cannot roll.",
+      "Cut out two strips",
+      "Draw two 12 × 3 cm rectangles on paper. Cut them out. Hold the paper with your other hand, away from the scissors. Do you have two equal strips?",
     ]
   - [
-      "Find the middle",
-      "Lay the 30 cm ruler across the pencil at a right angle. Line up the 15 cm mark with the pencil. Leave the ruler free to rock.",
+      "Mark the distances",
+      "Draw a blue backpack on one strip. A short edge is its back. From the back, draw pencil lines at 3, 6 and 9 cm. Leave the other strip white. From its short edge, draw one line at 4 cm.",
     ]
   - [
-      "Add the boxes",
-      "Set two matching 12 cm boxes on the ruler. Their short walls should meet above the pencil. Tape the outer ends to the ruler.",
+      "Tape the strips to the ruler",
+      "Find 15 cm on the ruler. The back of the pack meets the edge of the white strip that is nearer to its line there. Tape down the outer ends of the strips with equal pieces of tape.",
+    ]
+  - [
+      "Tape the marker to the table",
+      "Close the marker and lay it on a flat table. Tape both ends down to the table. Leave at least 6 cm free between the tapes, without the cap. Try to roll the marker. Does it hold?",
+    ]
+  - [
+      "Lay the ruler on the marker",
+      "Lay the ruler across the free part of the marker. The place where the strips meet belongs exactly above the marker. Do not tape the ruler, it must rock.",
     ]
   - [
       "Balance the empty lever",
-      "Let go of the level, empty lever a few times. Does the same side always drop? Match the boxes and tape or add a little tape to the lighter side. Check again. Then mark 3, 6 and 9 cm from the pencil on the right and 3 cm on the left.",
+      "Hold the ruler level and let go. Do this 5×. Does the same end drop every time? Stick a small piece of tape on the raised end and try again. You are done when the ruler stays almost level or drops now one way, now the other.",
+    ]
+checks:
+  - ["The stack topples", "Stop. Line the blocks up exactly and add them slowly. Do they still slide? Use coins."]
+  - [
+      "The strips do not meet above the marker",
+      "Take off the blocks. Move the ruler until the strips meet exactly above the marker. Try the same distance again.",
     ]

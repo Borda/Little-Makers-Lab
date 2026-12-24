@@ -1,20 +1,21 @@
 """Check both paths of a cardboard leg pinned to a disc and rocker.
 
-Purpose: Fit the four-bar linkage through a full crank turn at both rocker lengths.
+Purpose: Fit the four-bar linkage through a full crank turn in every hole of the strip.
 Scope: Dimensions are centimetres. Rigid card and ideal pins define the checks.
-The drill marks and card layers represent the assembly, without simulating
+The holes and card layers represent the assembly, without simulating
 friction, flex or a real pencil's response against the paper.
 Usage: Run make model walking-linkage or make render walking-linkage at the repository root.
-Outputs: Add the start position with the shorter strip, the graph-paper board,
-the loose spare strip and studio lighting to the scene.
-Failure: Raise ValueError if either linkage cannot close below the fixed pivots,
-parts clash or the marking hole is obstructed.
+Outputs: Add the start position in hole 7 with number 1 at the arrow, the squared
+paper on its base and studio lighting to the scene.
+Failure: Raise ValueError if a linkage cannot close below the fixed pivots,
+parts clash, the toe hole is obstructed or the leg hides a number.
 Used by: The shared Blender studio for this lab's fit check and opening image.
 """
 
-from math import atan2, cos, radians, sin, sqrt
+from math import atan2, cos, degrees, pi, radians, sin, sqrt
 
-from geometry import flat_disc, mesh_object, plan_stroke
+import bpy
+from geometry import flat_disc, mesh_object, plan_stroke, smooth_cylinder
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
@@ -37,92 +38,169 @@ def _position(a: Vector, d: Vector, lengths: tuple, phase: float) -> tuple[Vecto
 
 
 def _point_gap(point: Vector, start: Vector, stop: Vector) -> float:
-    """Measure a point's distance to the finite rocker centre line."""
+    """Measure a point's distance to a finite centre line."""
     direction = (stop - start).normalized()
     distance = min(max((point - start).dot(direction), 0), (stop - start).length)
     return (point - start - distance * direction).length
 
 
+def _leg_gap(point: Vector, corners: tuple) -> float:
+    """Measure a point's distance to the triangle of the three leg holes, which is zero inside it."""
+    sides = [(corners[i], corners[(i + 1) % 3]) for i in range(3)]
+    turns = [(b - a).x * (point - a).y - (b - a).y * (point - a).x for a, b in sides]
+    if min(turns) >= 0 or max(turns) <= 0:
+        return 0
+    return min(_point_gap(point, a, b) for a, b in sides)
+
+
+def _check_hole(data: dict, rocker: float) -> None:
+    """Turn the crank once with the leg in one hole of the strip and report where the toe goes."""
+    a, d = (Vector(data[k]) for k in ("crank_origin", "rocker_origin"))
+    width, length, _ = data["base"]
+    links = (data["crank_radius"], data["coupler_length"], rocker, data["foot_offset"])
+    disc, half_width, toe = data["disc_radius"], data["rocker_width"] / 2, data["toe_radius"]
+    angle = radians(data["pointer_angle"])
+    # The number at the arrow fills the rim, so sample its inner edge and the outer rim.
+    window = [a + r * Vector((cos(angle), sin(angle))) for r in (disc - 0.8, disc)]
+    marks, tilts, clearance, view = [], [], float("inf"), float("inf")
+    for step in range(361):
+        b, c, foot, _ = _position(a, d, links, radians(step))
+        u = (c - d).normalized()
+        tail = d + (data["rocker_reach"] - half_width) * u
+        gap = _point_gap(a, d, tail) - disc - half_width
+        toe_gap = min((foot - a).length - disc, _point_gap(foot, d, tail) - half_width) - toe
+        if gap <= 0 or toe_gap <= 0 or not 1 < foot.x < width - 1 or not 1 < foot.y < length - 1:
+            raise ValueError(f"Hole {rocker:g} or the toe hole is blocked at {step} degrees")
+        clearance = min(clearance, toe_gap)
+        if step % 45 == 0 and step < 360:
+            view = min(view, *(_leg_gap(point, (b, c, foot)) - data["leg_radius"] for point in window))
+            marks.append(foot)
+            tilts.append(degrees(atan2(b.y - c.y, c.x - b.x)))
+    if view <= 0:
+        raise ValueError(f"The leg hides a number at the arrow with hole {rocker:g}")
+    xs = [mark.x for mark in marks]
+    print(
+        f"Hole {rocker:g}: full turn, free edge around the toe hole {clearance:.2f} cm, nearest dot {min(xs):.2f} cm "
+        f"from the paper edge, path width {max(xs) - min(xs):.2f} cm, mean tilt {sum(tilts) / 8:.1f} degrees, "
+        f"number clear of the leg by {view:.2f} cm"
+    )
+
+
+def _leg_outline(b: Vector, c: Vector, foot: Vector, radius: float) -> list[Vector]:
+    """Round the three corners of the leg about its holes."""
+    outline = []
+    corners = (b, c, foot)
+    for i, corner in enumerate(corners):
+        before, after = corner - corners[i - 1], corners[(i + 1) % 3] - corner
+        # The corners run clockwise in plan, so the outside lies to the left of each side.
+        start, stop = (atan2(side.x, -side.y) for side in (before, after))
+        sweep = (start - stop) % (2 * pi)
+        outline += [
+            corner + radius * Vector((cos(start - sweep * k / 12), sin(start - sweep * k / 12))) for k in range(13)
+        ]
+    return outline
+
+
+def _add_board(data: dict, paper, ink, arrow) -> None:
+    """Lay the squared paper on corrugated card on a table and draw the arrow."""
+    width, length, depth = data["base"]
+    a = Vector(data["crank_origin"])
+    table = material("Pale table", (0.55, 0.66, 0.73), (11, 11, 11), 0.01)
+    board = material("Kraft corrugated card", (0.50, 0.29, 0.13), (11, 12, 12), 0.018)
+    box("Tabletop", (10, 7, -depth - 0.6), (86, 66, 1.2), table, 0)
+    box("Corrugated base", (width / 2, length / 2, -depth / 2), data["base"], board, 0.022)
+    box("Squared paper", (width / 2, length / 2, 0.008), (width - 0.02, length - 0.02, 0.01), paper, 0)
+    for x in range(1, int(width)):
+        plan_stroke("Grid", (x, 0.1), (x, length - 0.1), 0.02, ink, 0.022)
+    for y in range(1, int(length)):
+        plan_stroke("Grid", (0.1, y), (width - 0.1, y), 0.02, ink, 0.022)
+    turn = radians(data["pointer_angle"])
+    out, side = Vector((cos(turn), sin(turn))), Vector((-sin(turn), cos(turn)))
+    tip = a + (data["disc_radius"] + 0.15) * out
+    plan_stroke("Arrow shaft", tip, tip + 1.4 * out, 0.03, arrow, 0.13)
+    for sign in (-1, 1):
+        plan_stroke("Arrow head", tip, tip + 0.5 * out + sign * 0.4 * side, 0.03, arrow, 0.13)
+
+
+def _add_numbers(centre: Vector, data: dict, z: float, ink) -> None:
+    """Print the eight numbers on the disc so that number 1 stands upright at the arrow."""
+    for i in range(8):
+        turn = radians(data["pointer_angle"] - 45 * i)
+        place = centre + (data["disc_radius"] - 0.6) * Vector((cos(turn), sin(turn)))
+        bpy.ops.object.text_add(location=(*place, z), rotation=(0, 0, radians(-45 * i)))
+        label = bpy.context.object
+        label.name = f"Number {i + 1}"
+        label.data.body = str(i + 1)
+        label.data.size = 1.0
+        label.data.offset = 0.02
+        label.data.align_x, label.data.align_y = "CENTER", "CENTER"
+        label.data.materials.append(ink)
+
+
+def _add_pin(name: str, point: Vector, z: float, data: dict, brass, along: Vector | None = None) -> None:
+    """Show a pin from above, as a head or as two opened legs."""
+    if along is None:
+        smooth_cylinder(name, (*point, z + 0.05), data["pin_head"], 0.1, brass, sides=48)
+        return
+    for sign in (-1, 1):
+        plan_stroke(name, point, point + sign * 1.3 * along, z + 0.03, brass, 0.36).scale.z = 4
+    smooth_cylinder(name, (*point, z + 0.05), 0.27, 0.09, brass, sides=32)
+
+
 def assemble() -> None:
-    """Check all phases and stage the shorter variant at its first mark."""
+    """Check every hole of the strip through a full turn, then stage hole 7 at number 1."""
     data = dimensions()
     a, d = (Vector(data[k]) for k in ("crank_origin", "rocker_origin"))
-    width, length, base_depth = data["base"]
-    crank, disc, coupler, offset = (
-        data[key] for key in ("crank_radius", "disc_radius", "coupler_length", "foot_offset")
-    )
-    short, long = data["rocker_lengths"]
-    half_width = data["rocker_width"] / 2
-    card, washer, pin = (data[key] for key in ("card", "washer", "joint_radius"))
-    if not pin < crank < disc - pin or washer <= 0 or half_width <= pin:
-        raise ValueError("The crank and rocker need room for their pins and spacers")
+    crank, disc, half_width = data["crank_radius"], data["disc_radius"], data["rocker_width"] / 2
+    card, (side, gap), pin = data["card"], data["spacer"], data["joint_radius"]
+    if crank - side / sqrt(2) <= data["pin_head"] or not pin < crank < disc - pin:
+        raise ValueError("The head of pin A needs room beside the square on pin B")
+    if data["rocker_reach"] - half_width < max(data["rocker_holes"]) or half_width <= pin:
+        raise ValueError("The strip needs card around every hole")
+    for rocker in data["rocker_holes"]:
+        _check_hole(data, rocker)
 
-    for rocker in (short, long):
-        feet = []
-        clearance = float("inf")
-        for angle in range(361):
-            b, c, foot, _ = _position(a, d, (crank, coupler, rocker, offset), radians(angle))
-            u = (c - d).normalized()
-            ends = (d - u, c + u)
-            gap = _point_gap(a, *ends) - disc - half_width
-            toe_gap = min((foot - a).length - disc, _point_gap(foot, *ends) - half_width)
-            if gap <= 0 or toe_gap <= pin or not 1 < foot.x < width - 1 or not 1 < foot.y < length - 1:
-                raise ValueError(f"{rocker:g} cm rocker or marking hole blocked at {angle} degrees")
-            clearance = min(clearance, toe_gap)
-            feet.append(foot.x)
-        measured = feet[::45]
-        print(
-            f"Rocker {rocker:g} cm: full turn, toe clearance {clearance:.2f} cm, leftmost mark {min(measured):.2f} cm, step width {max(measured) - min(measured):.2f} cm"
-        )
-
-    board = material("Kraft backing", (0.50, 0.29, 0.13), (11, 12, 12), 0.018)
-    grid = material("Squared paper", (0.92, 0.91, 0.83), (8, 8, 8), 0.006)
-    line = material("Blue grid", (0.21, 0.48, 0.58), (8, 8, 8), 0)
-    blue = material("Blue crank disc", (0.03, 0.30, 0.59), (10, 10, 10), 0.01)
-    orange = material("Orange rocker", (0.88, 0.32, 0.06), (10, 10, 10), 0.012)
-    green = material("Green leg", (0.12, 0.59, 0.34), (11, 11, 11), 0.012)
-    brass = material("Brass split pins", (0.74, 0.52, 0.18), (8, 8, 8), 0.005, 0.28)
+    paper = material("Squared paper", (0.92, 0.91, 0.83), (8, 8, 8), 0.006)
+    ink = material("Blue ink lines", (0.45, 0.64, 0.72), (8, 8, 8), 0)
+    red = material("Red pencil", (0.72, 0.10, 0.06), (8, 8, 8), 0)
+    blue = material("Blue card", (0.13, 0.40, 0.68), (10, 10, 10), 0.01)
+    orange = material("Orange card", (0.88, 0.36, 0.08), (10, 10, 10), 0.012)
+    green = material("Green card", (0.16, 0.58, 0.36), (11, 11, 11), 0.012)
+    spots = material("Dark green paint", (0.07, 0.36, 0.21), (11, 11, 11), 0)
+    kraft = material("Kraft corrugated card", (0.50, 0.29, 0.13), (11, 12, 12), 0.018)
+    brass = material("Brass", (0.74, 0.52, 0.18), (8, 8, 8), 0.005, 0.28)
     black = material("Dark ink", (0.018, 0.025, 0.032), (8, 8, 8), 0)
-    table = material("Pale work surface", (0.55, 0.66, 0.73), (11, 11, 11), 0.01)
-    box("Tabletop", (12, 8, -base_depth - 0.6), (86, 66, 1.2), table, 0)
-    box("Cardboard backing", (width / 2, length / 2, -base_depth / 2), data["base"], board, 0.022)
-    box("Squared paper", (width / 2, length / 2, 0.008), (width - 0.10, length - 0.10, 0.01), grid, 0)
-    for x in range(1, int(width)):
-        plan_stroke("Grid", (x, 0.2), (x, length - 0.2), 0.02, line, 0.022)
-    for y in range(1, int(length)):
-        plan_stroke("Grid", (0.2, y), (width - 0.2, y), 0.02, line, 0.022)
+    _add_board(data, paper, ink, red)
 
-    b, c, foot, v = _position(a, d, (crank, coupler, short, offset), 0)
+    b, c, foot, v = _position(a, d, (crank, data["coupler_length"], data["rocker_holes"][0], data["foot_offset"]), 0)
     u = (c - b).normalized()
-    flat_disc("Crank disc", (*a, washer + card / 2), disc, card, blue)
-    for angle in range(0, 360, 45):
-        phase = radians(angle)
-        radial = Vector((cos(phase), sin(phase)))
-        plan_stroke("Base tick", a + radial * (disc + 0.08), a + radial * (disc + 0.42), 0.022, black, 0.055)
-    # The leg hides the rim in line with AB. Use opposite marks perpendicular to AB.
-    for sign in (-1, 1):
-        start = (a.x, a.y + sign * (disc - 0.64))
-        end = (a.x, a.y + sign * (disc - 0.08))
-        plan_stroke("Crank index", start, end, washer + card + 0.01, grid, 0.095)
+    low, high = gap + card, 2 * (gap + card)
+    flat_disc("Crank disc", (*a, gap + card / 2), disc, card, blue)
+    _add_numbers(a, data, low + 0.005, black)
+    along = (c - d).normalized()
+    reach = data["rocker_reach"]
+    middle = d + (reach - half_width) / 2 * along
+    strip = box("Strip", (*middle, gap + card / 2), (reach + half_width, 2 * half_width, card), orange, 0.025)
+    strip.rotation_euler.z = atan2(along.y, along.x)
+    for hole in data["rocker_holes"][1:]:
+        flat_disc("Free hole", (*(d + hole * along), low + 0.005), pin, 0.012, black)
 
-    axis = c - d
-    strip = box("Short strip", (*((c + d) / 2), washer + card / 2), (short + 2, 2 * half_width, card), orange, 0.025)
-    strip.rotation_euler.z = atan2(axis.y, axis.x)
-    box("Long strip", (width / 2, 1, card / 2 + 0.02), (long + 2, 2 * half_width, card), orange, 0.025)
-    for x in (width / 2 - long / 2, width / 2 + long / 2):
-        flat_disc("Spare pin mark", (x, 1, card + 0.025), pin, 0.012, black)
-
-    outline = [b - u - v, c + u - v, c + u + v, foot + u + v, foot - u + v, b - u + v]
-    leg_height = 2 * washer + card
-    vertices = [(*point, z) for z in (leg_height, leg_height + card) for point in outline]
-    faces = [tuple(reversed(range(6))), tuple(range(6, 12))]
-    faces.extend((i, (i + 1) % 6, (i + 1) % 6 + 6, i + 6) for i in range(6))
+    outline = _leg_outline(b, c, foot, data["leg_radius"])
+    count = len(outline)
+    vertices = [(*point, z) for z in (high - card, high) for point in outline]
+    faces = [tuple(range(count)), tuple(reversed(range(count, 2 * count)))]
+    faces += [(i, i + count, (i + 1) % count + count, (i + 1) % count) for i in range(count)]
     mesh_object("Leg", vertices, faces, green)
-    for point in (a, d, b, c):
-        z = 0 if point in (a, d) else washer + card
-        flat_disc("Card spacer", (*point, z + washer / 2), pin * 1.65, washer, board)
-        flat_disc("Pin head", (*point, z + washer + card + 0.035), pin, 0.07, brass)
-    flat_disc("Toe hole mark", (*foot, leg_height + card + 0.008), pin * 0.8, 0.012, black)
+    for x, y, size in ((3.2, 0.4, 0.32), (4.6, -0.3, 0.22), (6, 0.8, 0.36), (7.4, 0, 0.26), (4.4, 1.6, 0.24)):
+        flat_disc("Painted spot", (*(b + x * u + y * v), high + 0.004), size, 0.008, spots)
+    flat_disc("Toe hole", (*foot, high + 0.005), data["toe_radius"], 0.012, black)
+    for name, point, z in (("A", a, 0), ("D", d, 0), ("B", b, low), ("C", c, low)):
+        square = box(f"Square {name}", (*point, z + gap / 2), (side, side, gap), kraft, 0.01)
+        square.rotation_euler.z = 0 if name in "AD" else atan2(u.y, u.x)
+    _add_pin("Pin A", a, low, data, brass)
+    _add_pin("Pin D", d, low, data, brass)
+    _add_pin("Pin B", b, high, data, brass, u)
+    _add_pin("Pin C", c, high, data, brass, u)
 
     for position, power in [((0, -11, 25), 4400), ((30, 20, 29), 4200)]:
-        light(position, (12, 8, 0), power, 18)
+        light(position, (10, 7, 0), power, 18)

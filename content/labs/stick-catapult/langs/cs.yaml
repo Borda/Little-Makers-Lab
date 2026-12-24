@@ -1,40 +1,63 @@
 title: Katapult z dřívek
 question: 🔮 Odhadni – Jak daleko doletí měkká bambule, když posuneš oporu dřívka?
 materials:
-  - item: 🟫 Karton 32 × 14 cm, další na podložky a oblouky
-  - item: 🪵 6 širokých dřívek 12 cm, 2 gumičky, páska
-  - item: 🧶 Měkká bambule Ø asi 1,5 cm
+  - item: 🍢 6 širokých dřívek
+    detail: 15 cm
+  - item: ➰ 3 gumičky a 🧢 víčko od lahve
+  - item: 🧿 1 měkká bambule z vlny
+    detail: Ø 2 cm
 tools:
-  - item: 🗃️ Průhledný zipový sáček 50 × 35 cm a tác
-  - item: 📏 Pravítko, tužka, nůžky
-  - item: 📝 Telefon s kamerou
+  - item: 🥽 Ochranné brýle pro každého
+  - item: 📏 Metr a 🖊️ fix
+  - item: 🟨 Páska
 steps:
-  - 🧑 Sestav páku. Nulu dej pod bambuli. Tipni dolet na A a B.
-  - 🧑 Dospělý vždy vloží bambuli a zavře zip. Přes fólii stlačí levý konec k dorazu. Toč z boku.
-  - "Změř od nuly k prvnímu dopadu. Dotyk fólie za letu vynech. Bez odlepení piš „bez letu“."
-  - ✅ Stejná bambule, tři stisky na A i B. Z videa porovnej časy stisku k dorazu. Odlišné stisky zopakujte.
-rows: [Pokus, A (cm), B (cm)]
+  - Na dřívku označ 4 cm jako A a 8 cm jako B. Pod něj dej druhé. Dvojici svaž gumičkou na kraji u A.
+  - Čtyři dřívka sepni do svazku. Zasuň ho napříč mezi dvojici, až k čáře A. U volného konce přilep víčko.
+  - Svázaný konec přilep na podlahu k nule. Před ním nech 3 m volné. Nasaďte si brýle. 🧑 Dospělý zkontroluje dřívka i dráhu.
+  - Nikdy nemiř na lidi ani zvířata. Tipni si, vlož bambuli, hlavu dej stranou. Stlač konec a pusť. ✅ Změř dopad. Po třech hodech posuň svazek k B.
+rows: [Hod, A (cm), B (cm)]
 variants: ["1", "2", "3"]
-reason: Při stejném otočení urazí bod dál od opory delší dráhu. Za stejný čas se tedy pohne rychleji, jako špička ručičky na hodinách.
-help: Jen měkká bambule. Sáček na tácu otevře jen dospělý, až se páka zastaví. Fólie musí být celá. Při posunu či poškození skončete.
+reason: Dřívko se narovná a vymrští bambuli. Na A stojí šikměji, proto ji hodí víc dopředu. Na B letí skoro jen nahoru. Vyšel ti tip? Nakláněj hadici. Kam stříká?
+help: Zkontrolujte dřívka i dráhu 3 m. Všichni mají brýle. Jen 1 měkká bambule, nikdy na lidi a zvířata. Prasklé dřívko, někdo v dráze? Stop!
 challenges:
-  - "Ukaž snímek vzletu."
-  - "Porovnej krajní dolety u A."
-  - "Tipni, jestli už u dorazu letí. Srovnej tři záznamy A."
-how: 🛠️ Sestav páku
-why: 💡 Pochop pohyb
+  child: Vyznač páskou na podlaze čtverec. Kolikrát z pěti hodů se do něj trefíš?
+  teen: Uber ze svazku dvě dřívka. Tipni nový dolet z A a ověř ho třemi hody.
+easier: Mladší kamarád v brýlích položí pásku tam, kam podle něj bambule doletí.
+next: Ohnuté dřívko hází. Ohnuté pravítko umí hrát!
+how: 🛠️ Sestav katapult
+why: 💡 Pochop hod
 test: 🧪 Změř dolet
 improve: 🚀 Zkus víc
-gap: Poloha opory
+gap: Poloha svazku
 construction:
-  - - Podložka a stupnice
-    - Na podložce 32 × 14 cm narýsuj uprostřed čáru zleva doprava. Na ní vyznač od levé hrany A na 6 cm, B na 8 cm a nulu stupnice na 13 cm. Od nuly kresli rysky po 1 cm doprava.
-  - - Páka a doraz
-    - Z pěti dřívek a dvou gumiček udělej pevný svazek. Polož ho napříč na A. Páskou ho přichyť k podložce. Šesté dřívko polož napříč přes svazek od dílku 2 cm levé hrany. Přidrž ho volným očkem z pásky. Slep střed pásky k sobě. Volné konce přilep ke svazku po stranách páky.
-  - - Nastav start
-    - Z kartonu udělej dvě podložky. První nalep pod konec u nuly. Dřívko je v klidu vodorovně. Druhý doraz nalep pod levý konec tak, aby tam byla mezera 6 mm. Na konec u nuly nalep mělké očko pro bambuli.
-  - - Zakryj celý pokus
-    - Na dva konce podložky přilep kartonové oblouky vysoké 8 cm. Vlož sestavu do sáčku na tácu. 🧑 Jen dospělý otevře sáček, až se páka zastaví. Po třech pokusech na A přelepí svazek i s očkem pásky na B. Dřívko nechá ve stejné výchozí poloze. Před každým stiskem vrátí bambuli do očka a zavře zip.
-craft_title: Kam dopadne bambule?
-craft_link: Terč
-craft_hint: Vyber jedno pásmo pro tři pokusy na A i tři na B. Jen dospělý otevře sáček, až se páka zastaví. Před každým stiskem zavře zip. Dolet z videa najdi na stupnici vlevo. Zapiš cm a za zásah +, jinak −. Čáru počítej do vyššího pásma. Kde máš víc plusů?
+  - [
+      "Označ dřívko",
+      "Prohlédni všech šest dřívek. Prasklé vyřaď. Na jednom odměř od kraje 4 cm a nakresli čáru A. Od stejného kraje odměř 8 cm a nakresli čáru B.",
+    ]
+  - [
+      "Svaž dvojici",
+      "Pod označené dřívko dej druhé, kraj na kraj. Mezi čárou A a bližším krajem kolem nich pevně omotej gumičku. Druhé konce nech volné.",
+    ]
+  - [
+      "Sepni svazek",
+      "Srovnej zbylá čtyři dřívka na sebe. Blízko každého konce kolem nich omotej jednu gumičku. Drží svazek pevně?",
+    ]
+  - [
+      "Zasuň svazek",
+      "Rozevři volné konce dvojice. Svazek vsuň napříč mezi ně a posouvej ho ke gumičce. Zastav, když je jeho přední hrana pod čárou A. Horní dřívko teď stojí šikmo.",
+    ]
+  - [
+      "Přilep víčko",
+      "Stoč kousek pásky lepem ven a přilep jím víčko dutinou nahoru. Mezi víčkem a volným koncem nech 2 cm pro prst. Drží víčko?",
+    ]
+  - [
+      "Připrav dráhu",
+      "Na hladkou podlahu nalep čáru 0. Odměř od ní 3 m a metr nech ležet. Svázaný konec přilep k nule. Přilep i oba konce svazku. Nikdy nemiř na lidi ani zvířata. Nasaďte si brýle. 🧑 Dospělý zkontroluje dřívka i dráhu.",
+    ]
+  - [
+      "Hoď bambuli",
+      "Klekni si vedle katapultu a hlavu drž stranou. Je dráha prázdná? Vlož jednu bambuli. Stlač konec až dolů a prst rychle stáhni. Změř první dopad. Praskne dřívko, nebo někdo vejde? Přestaň. Po třech hodech odlep svazek a přilep ho u B.",
+    ]
+checks:
+  - [Bambule spadne hned u katapultu, Stlač dřívko až dolů. Prst z něj rychle stáhni.]
+  - [Svazek leží šikmo, Srovnej jeho hranu s čárou. Oba konce znovu přilep k podlaze.]

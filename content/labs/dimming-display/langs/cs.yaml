@@ -1,26 +1,52 @@
 title: Tmavnutí displeje
-question: 🔮 Odhadni – Jak se změní číslice, když před nimi otočíš brýle?
+question: 🔮 Odhadni – U které značky bude tajné číslo přes brýle nejhůř vidět?
 materials:
-  - item: 📄 Karton 20 × 15 cm
+  - item: 📄 1 list papíru A4
 tools:
-  - item: 🔳 LCD kalkulačka
-  - item: 🔳 Vypůjčené polarizační brýle
-  - item: ✏️ Tužka
+  - item: 🔢 Kalkulačka s LCD displejem
+  - item: 🕶️ Půjčené polarizační sluneční brýle
+  - item: 📏 Pravítko a ✏️ tužka
 steps:
-  - Vyber tajnou číslici. Nakresli na karton tři čáry podle obrázku. Polož na něj zapnutou kalkulačku.
-  - Slož stranice. Dívej se shora středem skla na číslice.
-  - Otoč brýle podle čar kolem středu skla. Hlavou ani kalkulačkou nehýbej.
-  - ✅ Zapiš pořadí podle jasu. Shodu označ =. Bez brýlí nech jas prázdný.
-rows: [Otočení, Můj tip, Jas]
-variants: [0°, 45°, 90°]
-reason: Světlo z displeje kmitá jedním směrem. Sklo napříč část světla zadrží, podobně jako při odlesku. Šedý příklad je nejsvětlejší při 0°.
-help: Zkuste spolu brýle a LCD předem. Seďte u stolu v rozptýleném světle.
+  - Přelož papír napůl na šířku i na výšku a otevři ho. Podle obrázku napiš značky A, B a C.
+  - Naťukej tajné číslo ze tří číslic. Polož kalkulačku tak, ať číslo leží na křížení přehybů. Zapiš tip.
+  - Jedno sklo drž 2 cm nad číslem, druhým miř na A. Dívej se shora. Pak miř na B a na C. Do slunce se brýlemi nikdy nedívej.
+  - ✅ Očísluj značky podle jasu. 1 je nejtmavší, 3 nejsvětlejší. Stejný jas dostane stejné číslo.
+rows: [Značka, Můj tip, Jas]
+variants: [A, B, C]
+reason: Světlo z displeje kmitá jedním směrem. Sklo propustí jen kmitání ve svém směru. Napříč ho zadrží, a proto displej ztmavne. Vyšel ti tip? Zkus takhle ztlumit odlesk na stole.
+help: Předem ověřte, že otočené brýle displej ztmaví. Hlídejte, ať se dítě nedívá do slunce.
 challenges:
-  - Skryj tajnou číslici otočkou brýlí.
-  - Kde přečteš víc číslic?
-  - Tipni minimum po otočení LCD o 90°. Pohled nech. Najdi úhel.
+  child: Otoč brýle pomalu kolem dokola. Kolikrát displej ztmavne?
+  teen: Otoč kalkulačku o čtvrt otáčky. Tipni novou nejtmavší značku a ověř ji.
+easier: Nasaď si brýle a otáčej kalkulačkou na stole. Kdy číslo zmizí?
+next: Displej umíš ztmavit. Co s ním provede čirá páska?
 how: 🛠️ Připrav tři směry
 why: 💡 Pochop ztmavnutí
 test: 🧪 Porovnej jas
 gap: Otočení po
 improve: 🚀 Vylepši pokus
+construction:
+  - [
+      "Přelož papír do strany",
+      "Polož papír naležato. Pravý kraj přelož na levý a srovnej rohy. Přejeď přehyb prstem. Pak papír zase otevři.",
+    ]
+  - ["Přelož papír nahoru", "Dolní kraj přelož na horní a přejeď přehyb. Papír otevři a uhlaď. Vidíš uprostřed kříž?"]
+  - [
+      "Napiš tři značky",
+      "Na horním kraji odměř od přehybu 6 cm doprava. Udělej čárku a napiš B. Pak odměř 6 cm doleva a napiš C. Na pravý konec druhého přehybu napiš A.",
+    ]
+  - [
+      "Polož číslo na kříž",
+      "Zapni kalkulačku a naťukej tři číslice. Posuň ji tak, ať číslo leží na křížení. Přehyby ti ukazují směr. Teď zapiš tip.",
+    ]
+  - [
+      "Podrž brýle nad číslem",
+      "Stranice brýlí otevři a otoč je nahoru k sobě. Drž rám u pravého skla. Levé sklo měj 2 cm nad číslem, asi na dva prsty. Dívej se shora. Přečteš číslo?",
+    ]
+  - [
+      "Otoč brýle k další značce",
+      "Zapamatuj si jas u A. Pravým sklem pomalu zamiř na B. Levé sklo zůstává nad číslem. Hlavou nehýbej. Porovnej jas a stejně pokračuj k C. Brýlemi se nikdy nedívej do slunce.",
+    ]
+checks:
+  - ["Displej neztmavne u žádné značky", "Brýle asi nejsou polarizační. Vyzkoušej jiné brýle nebo jiný displej."]
+  - ["Sklo uteklo z čísla", "Vrať sklo nad číslo. Opři si loket o stůl a otáčej brýle pomalu."]

@@ -1,6 +1,6 @@
 # 🪥 Vibration walker
 
-The card saddle carries an intact AA-powered vibrating toothbrush. A wider passive brush supports the saddle. The child reverses the passive brush on its bristles while the device and saddle keep their heading. This avoids building an electrical circuit for the motion comparison.
+The card saddle carries an intact AA-powered vibrating toothbrush. A wider passive brush supports the saddle. The child tapes the parts together, colours one end of the passive brush and lets the walker go for five seconds. For the second run the child turns only the passive brush, so the coloured end moves from the front to the back while the device and saddle keep their heading. The line across the middle of the card meets a piece of tape on the tray, which marks the start and the end of each run. This avoids building an electrical circuit for the motion comparison. An adult checks the closed device before the build. The child switches it, because it is an ordinary toothbrush, and stops it near the rim.
 
 ## 📐 Geometry
 
@@ -12,6 +12,7 @@ The model checks a 9 × 5 cm support, 10 × 5 cm saddle, 18° tuft slope and 30 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Race on different surfaces*. Set the suggested age to 7–12 instead of 9–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Vibration walker* and revise the trial heading.
 - **v1.0** — Introduce *Vibration walker* as a Czech and English activity card with illustrations, a checked 3D model.
 

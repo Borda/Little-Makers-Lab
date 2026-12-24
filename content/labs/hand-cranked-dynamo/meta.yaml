@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: hand-cranked-dynamo
 views:
-  preview: { position: [-29, -47, 28], target: [0, 0, 5], scale: 50, size: [1440, 900] }
-  lab: { position: [-34, -52, 27], target: [0, 0, 5], scale: 49, size: [1440, 790] }
+  preview: { position: [-29, -47, 28], target: [-2, 0, 7.5], scale: 57, size: [1440, 900] }
+  lab: { position: [-34, -52, 27], target: [-2, 0, 7.5], scale: 56, size: [1440, 790] }
 minutes: 20
-age: 9–12
+age: 7–12
+next: reversing-motor
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 30 cm
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

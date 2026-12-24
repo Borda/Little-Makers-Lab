@@ -7,6 +7,10 @@ coin_tilt: 63
 # Length, width and height of the illustrative household samples.
 soap: [5.2, 4.0, 1.65]
 wax: [5.1, 3.8, 1.2]
-chalk: [4.1, 3.1, 1.55]
-centres: [-6, 0, 6]
+# A square school stick, broken to this length.
+chalk: [6.0, 1.2, 1.2]
+centres: [-6.55, -0.4, 6.15]
+# The samples sit towards the back, so the resting coin fits in front of them.
+sample_row: 1.5
+coin_rest: [0, -2.3]
 board: [20, 8, 0.85]

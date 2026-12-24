@@ -1,13 +1,14 @@
-version: v2.0
+version: v3.0
 model: cabbage-veins
 views:
   preview: { position: [-4, -38, 17], target: [0, 0, 9.1], scale: 35, size: [1440, 880] }
-  lab: { position: [0, -38, 15], target: [0, 0, 9.2], scale: 41, size: [1440, 760] }
+  lab: { position: [0, -38, 15], target: [0, 0, 8.5], scale: 49, size: [1440, 600] }
 minutes: 20
-age: 5–12
+age: 4–12
+next: twig-buds
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: A / B
+caption: 2 cm
 comparison: drawings/trace.svg

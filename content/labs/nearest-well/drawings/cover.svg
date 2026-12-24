@@ -1,24 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="690" height="379" viewBox="0 0 690 379">
-  <title>Three wells and three houses on a square grid</title>
-  <rect x="14" y="13" width="662" height="360" rx="8" fill="#c0a885" data-map="hide"/>
-  <rect x="14" y="7" width="662" height="360" rx="8" fill="#fff3d8" stroke="#674b31" stroke-width="3"/>
-  <path d="M45 37H645V337H45ZM95 37V337M145 37V337M195 37V337M245 37V337M295 37V337M345 37V337M395 37V337M445 37V337M495 37V337M545 37V337M595 37V337M45 87H645M45 137H645M45 187H645M45 237H645M45 287H645" fill="none" stroke="#9caeb2" stroke-width="2"/>
-  <circle cx="95" cy="287" r="15" fill="#6ec2ed" stroke="#155078" stroke-width="4"/>
-  <circle cx="595" cy="287" r="15" fill="#ffc28b" stroke="#924525" stroke-width="4"/>
-  <circle cx="345" cy="87" r="15" fill="#cfaae5" stroke="#633981" stroke-width="4"/>
-  <path d="M180 248V234H176L195 218L214 234H210V248ZM480 248V234H476L495 218L514 234H510V248ZM330 198V184H326L345 168L364 184H360V198Z" fill="#fff3d8" stroke="#283840" stroke-width="4" stroke-linejoin="round"/>
-  <g fill="#283840">
-    <circle cx="95" cy="287" r="4"/>
-    <circle cx="595" cy="287" r="4"/>
-    <circle cx="345" cy="87" r="4"/>
-    <circle cx="195" cy="237" r="4"/>
-    <circle cx="495" cy="237" r="4"/>
-    <circle cx="345" cy="187" r="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 379" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three wells and three houses on squared paper</title>
+  <rect x="14" y="13" width="662" height="360" rx="8" fill="#C0A885" data-map="hide"/>
+  <rect x="14" y="7" width="662" height="360" rx="8" fill="#FFFAEF" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M45.0 37.0V337.0M70.0 37.0V337.0M95.0 37.0V337.0M120.0 37.0V337.0M145.0 37.0V337.0M170.0 37.0V337.0M195.0 37.0V337.0M220.0 37.0V337.0M245.0 37.0V337.0M270.0 37.0V337.0M295.0 37.0V337.0M320.0 37.0V337.0M345.0 37.0V337.0M370.0 37.0V337.0M395.0 37.0V337.0M420.0 37.0V337.0M445.0 37.0V337.0M470.0 37.0V337.0M495.0 37.0V337.0M520.0 37.0V337.0M545.0 37.0V337.0M570.0 37.0V337.0M595.0 37.0V337.0M620.0 37.0V337.0M645.0 37.0V337.0M45.0 37.0H645.0M45.0 62.0H645.0M45.0 87.0H645.0M45.0 112.0H645.0M45.0 137.0H645.0M45.0 162.0H645.0M45.0 187.0H645.0M45.0 212.0H645.0M45.0 237.0H645.0M45.0 262.0H645.0M45.0 287.0H645.0M45.0 312.0H645.0M45.0 337.0H645.0" fill="none" stroke="#C9DAE4" stroke-width="1.4"/>
+  <path d="M45.0 37.0V337.0M95.0 37.0V337.0M145.0 37.0V337.0M195.0 37.0V337.0M245.0 37.0V337.0M295.0 37.0V337.0M345.0 37.0V337.0M395.0 37.0V337.0M445.0 37.0V337.0M495.0 37.0V337.0M545.0 37.0V337.0M595.0 37.0V337.0M645.0 37.0V337.0M45.0 37.0H645.0M45.0 87.0H645.0M45.0 137.0H645.0M45.0 187.0H645.0M45.0 237.0H645.0M45.0 287.0H645.0M45.0 337.0H645.0" fill="none" stroke="#6F8793" stroke-width="2.4"/>
+  <circle cx="145" cy="237" r="15" fill="#6EC2ED" stroke="#1F4E86" stroke-width="3.4"/>
+  <circle cx="145" cy="237" r="4.05" fill="#153449"/>
+  <circle cx="495" cy="287" r="15" fill="#FFB26B" stroke="#9C2F22" stroke-width="3.4"/>
+  <circle cx="495" cy="287" r="4.05" fill="#153449"/>
+  <circle cx="345" cy="87" r="15" fill="#CFAAE5" stroke="#5B2F80" stroke-width="3.4"/>
+  <circle cx="345" cy="87" r="4.05" fill="#153449"/>
+  <path d="M230.0 198.0L230.0 184.0L226.0 184.0L245.0 168.0L264.0 184.0L260.0 184.0L260.0 198.0Z" fill="#FFFAEF" stroke="#153449" stroke-width="3.4"/>
+  <circle cx="245" cy="187" r="4" fill="#153449"/>
+  <path d="M380.0 198.0L380.0 184.0L376.0 184.0L395.0 168.0L414.0 184.0L410.0 184.0L410.0 198.0Z" fill="#FFFAEF" stroke="#153449" stroke-width="3.4"/>
+  <circle cx="395" cy="187" r="4" fill="#153449"/>
+  <path d="M580.0 98.0L580.0 84.0L576.0 84.0L595.0 68.0L614.0 84.0L610.0 84.0L610.0 98.0Z" fill="#FFFAEF" stroke="#153449" stroke-width="3.4"/>
+  <circle cx="595" cy="87" r="4" fill="#153449"/>
+  <g transform="translate(179 231) scale(1.36)">
+  <text data-role="part" x="0" y="0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
   </g>
-  <text x="127" y="280" text-anchor="middle" fill="#155078" font-size="32" font-weight="bold" font-family="Noto Sans, sans-serif">A</text>
-  <text x="626" y="280" text-anchor="middle" fill="#924525" font-size="32" font-weight="bold" font-family="Noto Sans, sans-serif">B</text>
-  <text x="377" y="80" text-anchor="middle" fill="#633981" font-size="32" font-weight="bold" font-family="Noto Sans, sans-serif">C</text>
-  <text x="229" y="229" text-anchor="middle" fill="#283840" font-size="32" font-weight="bold" font-family="Noto Sans, sans-serif">1</text>
-  <text x="529" y="229" text-anchor="middle" fill="#283840" font-size="32" font-weight="bold" font-family="Noto Sans, sans-serif">2</text>
-  <text x="379" y="179" text-anchor="middle" fill="#283840" font-size="32" font-weight="bold" font-family="Noto Sans, sans-serif">3</text>
+  <g transform="translate(529 281) scale(1.36)">
+  <text data-role="part" x="0" y="0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
+  </g>
+  <g transform="translate(379 81) scale(1.36)">
+  <text data-role="part" x="0" y="0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">C</text>
+  </g>
+  <g transform="translate(279 181) scale(1.36)">
+  <text data-role="part" x="0" y="0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">1</text>
+  </g>
+  <g transform="translate(429 181) scale(1.36)">
+  <text data-role="part" x="0" y="0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2</text>
+  </g>
+  <g transform="translate(629 81) scale(1.36)">
+  <text data-role="part" x="0" y="0" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3</text>
+  </g>
 </svg>

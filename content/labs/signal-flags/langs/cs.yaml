@@ -1,26 +1,52 @@
 title: Řeč dvou vlajek
-question: 🔮 Odhadni – Kolik tvarů pošleš jednou vlajkou a kolik dvěma?
+question: 🔮 Odhadni – Vlajka míří vpřed, nebo ven. Kolik tvarů pošlou dvě vlajky?
 materials:
-  - item: 📄 2 papírky 5 × 5 cm a list
-  - item: 🟨 Páska
+  - item: 📄 3 listy papíru A4
+    detail: vlajky, klíč, pro kamaráda
+  - item: ✏️ 2 neořezané tužky
+    detail: od 12 cm (nebo brčka)
+  - item: 🟨 Papírová páska
 tools:
-  - item: ✏️ 2 stejně dlouhé tužky a 🖍️ pastelky
-  - item: ✂️ Nůžky a 📏 pravítko
+  - item: 🌈 Pastelky
+    detail: oranžová, modrá, červená
+  - item: 📏 1 pravítko
+  - item: ✂️ Jedny nůžky s kulatými hroty
 steps:
-  - 🧑 Dospělý vystřihne dva čtverce. Vybarvi je podle klíče a přilep každý k přednímu konci tužky.
-  - U stolu dej vlajky vedle sebe jako v klíči. Každá míří vpřed (od tebe) nebo ven (do strany). Kamarád sedí vedle tebe.
-  - Zvol pozdrav. Tvary pošli tajně po řadě levou vlajkou, pak oběma. Tvar bez kódu přeskoč.
-  - ✅ Kamarád má klíč a kreslí tipy. Po každé sadě porovnejte shody. Místa neměňte.
-rows: [Tvar, 1 vlajka, 2 vlajky]
-variants: [Kruh, Trojúhelník, Čtverec]
-reason: Ke každé poloze levé vlajky přidáš obě polohy pravé, takže dvě vlajky dají 2 × 2 = 4 dvojice. Jedna vlajka dá jen 2 polohy.
-help: Podle potřeby pomozte s nůžkami. Hrajte u volného stolu. Přestaňte, pokud u vlajek není místo pro ruce.
+  - Na list nakresli dva čtverce 5 × 5 cm a vystřihni je.
+  - Vybarvi oranžovou a modrou vlajku. Každou přilep hranou ke konci tužky.
+  - Zapiš tipy do tabulky. Vlajka míří vpřed (od tebe), nebo ven (od druhé vlajky). Spočítej polohy každé zvlášť, pak i dvojice. Kresli je do klíče, každou s jiným tvarem.
+  - ✅ Kamarád vedle tebe se odvrátí. Nastav dvojici a řekni „Hotovo“. Podle klíče nakreslí tvar. Kolik tvarů pozná?
+rows: [Vlajky, Můj tip, Počet tvarů]
+variants: [Jen oranžová, Jen modrá, Obě vlajky]
+reason: Ke každé poloze oranžové vlajky patří dvě polohy modré, proto je dvojic 2 × 2 = 4. Vyšel ti tip? Překresli tvary do okének. Stejně ze 2 polévek a 2 hlavních jídel složíš 4 obědy.
+help: Buďte poblízku, když dítě stříhá. Nemá po ruce kamaráda? Čtěte vlajky vy.
 challenges:
-  - Pošli první tvar jako pozdrav.
-  - Který tvar potřebuje obě vlajky?
-  - Tipni shody pro dva tvary. Změň jen jednu vlajku.
+  child: Kamarád si sedne naproti. Pošli tvary znovu. O kolik se liší počet poznaných tvarů?
+  teen: Přidej oběma vlajkám třetí polohu, šikmo mezi vpřed a ven. Tipni počet dvojic a pak je dokresli do klíče.
+easier: Posílej jen oranžovou vlajkou. Vpřed je slunce, ven je měsíc.
+next: Kolik oblečků složíš z triček a kalhot?
+construction:
+  - [
+      "Vystřihni čtverce",
+      "Na horním okraji listu odměř od rohu 5 a 10 cm, na levém okraji 5 cm. Podle pravítka nakresli dva čtverce vedle sebe. Jednou rukou drž papír, druhou stříhej po čarách.",
+    ]
+  - [
+      "Přilep vlajky",
+      "Na oranžový čtverec přidej červený pruh, na modrém nech bílé kolečko. Polož hranu čtverce na konec tužky a přelep ji páskou po celé délce. Druhý konec tužky je držadlo.",
+    ]
+  - [
+      "Nakresli klíč",
+      "Polož na stůl oranžovou vlajku vlevo, modrou vpravo. Do klíče je nakresli jako barevné čárky: vpřed svisle, ven vodorovně. Přidej tvar. Pak otoč jen jednu vlajku a vymysli další. Skonči, až nenajdeš novou dvojici.",
+    ]
+  - [
+      "Pošli tajný tvar",
+      "Kamarád vedle tebe má klíč a třetí list. Odvrátí se. Ty nastavíš dvojici a řekneš „Hotovo“. Kamarád se podívá na vlajky a nakreslí tvar. Pořadí tvarů je tajné. Nakonec na ten list napište, kolik jich poznal.",
+    ]
+checks:
+  - ["Papír se na tužce kýve", "Přelep páskou celou hranu."]
+  - ["Vlajky leží přes sebe", "Otoč oranžovou ven, od modré."]
 how: 🛠️ Připrav si dvojici vlajek
-test: 🧪 Pošli tři tajné tvary
+test: 🧪 Najdi všechny dvojice
 why: 💡 Pochop polohy vlajek
 improve: 🚀 Vylepši kód
-gap: Poloh na vlajku
+gap: Strana vlajky

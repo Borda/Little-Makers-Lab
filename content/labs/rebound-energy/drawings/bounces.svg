@@ -1,13 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 171">
-  <rect x="4" y="5" width="622" height="161" rx="15" fill="#f3f5f4"/>
-  <path d="M38 131h552" stroke="#846244" stroke-width="4"/>
-  <path d="M58 31q9 64 41 100Q171-33 247 131q64-114 129 0 50-74 100 0" fill="none" stroke="#386991" stroke-width="4" stroke-dasharray="6 4"/>
-  <circle cx="173" cy="49" r="13" fill="#eb7040" stroke="#9c3e2d" stroke-width="3"/>
-  <circle cx="312" cy="74" r="13" fill="#eb7040" stroke="#9c3e2d" stroke-width="3"/>
-  <circle cx="426" cy="94" r="13" fill="#eb7040" stroke="#9c3e2d" stroke-width="3"/>
-  <text x="173" y="31" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#173955">1</text>
-  <text x="312" y="56" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#173955">2</text>
-  <text x="426" y="76" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29" fill="#173955">3</text>
-  <path d="M505 95h68" stroke="#235b77" stroke-width="5" stroke-linecap="round"/>
-  <path d="m570 85 17 10-17 10z" fill="#235b77"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 166" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three bounces, each landing squashes the ball</title>
+  <rect x="3" y="3" width="624" height="160" rx="10" fill="#EFF6F9"/>
+  <path d="M30 142H600" fill="none" stroke="#AD805E" stroke-width="4"/>
+  <path d="M100.0 34.0L104.3 34.8M107.1 36.2L111.4 39.6M114.3 42.8L118.6 48.9M121.4 53.8L125.7 62.6M128.6 69.3L132.9 80.6M135.7 89.1L140.0 103.1M142.9 113.3L147.1 130.0" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <g data-symbol="supplies/ball" transform="translate(100 23.8) scale(0.392308 0.392308)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="26" fill="#E6F2F9" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M54.7 21A25.3 25.3 0 0 1 17 52.4Q32 54.5 43 45Q54 35.5 54.7 21Z" fill="#B9D3E2"/>
+<path d="M15.5 28.5Q17.5 19.5 26 15.8" fill="none" stroke="#FFFFFF" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end supplies/ball -->
+  </g>
+  <path d="M150.0 142.0L159.3 125.4M165.6 115.7L174.9 103.1M181.1 96.0L190.4 87.3M196.7 82.8L206.0 78.1M212.2 76.2L221.6 75.4M227.8 76.2L237.1 79.4M243.3 82.8L252.7 89.9M258.9 96.0L268.2 107.0M274.4 115.7L283.8 130.7" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <g data-symbol="supplies/ball" transform="translate(220 65.2) scale(0.392308 0.392308)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="26" fill="#E6F2F9" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M54.7 21A25.3 25.3 0 0 1 17 52.4Q32 54.5 43 45Q54 35.5 54.7 21Z" fill="#B9D3E2"/>
+<path d="M15.5 28.5Q17.5 19.5 26 15.8" fill="none" stroke="#FFFFFF" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end supplies/ball -->
+  </g>
+  <text data-role="part" x="220" y="48.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">1</text>
+  <path d="M290.0 142.0L297.5 131.7M302.4 125.6L309.9 117.8M314.9 113.4L322.4 108.0M327.3 105.2L334.8 102.3M339.8 101.1L347.2 100.6M352.2 101.1L359.7 103.1M364.7 105.2L372.1 109.6M377.1 113.4L384.6 120.2M389.6 125.6L397.0 135.0" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <g data-symbol="supplies/ball" transform="translate(346 90.4) scale(0.392308 0.392308)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="26" fill="#E6F2F9" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M54.7 21A25.3 25.3 0 0 1 17 52.4Q32 54.5 43 45Q54 35.5 54.7 21Z" fill="#B9D3E2"/>
+<path d="M15.5 28.5Q17.5 19.5 26 15.8" fill="none" stroke="#FFFFFF" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end supplies/ball -->
+  </g>
+  <text data-role="part" x="346" y="73.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">2</text>
+  <path d="M402.0 142.0L407.9 135.7M411.8 132.0L417.6 127.3M421.6 124.6L427.4 121.3M431.3 119.6L437.2 117.8M441.1 117.1L447.0 116.8M450.9 117.1L456.8 118.3M460.7 119.6L466.5 122.3M470.4 124.6L476.3 128.8M480.2 132.0L486.1 137.7" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <g data-symbol="supplies/ball" transform="translate(446 106.6) scale(0.392308 0.392308)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="26" fill="#E6F2F9" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M54.7 21A25.3 25.3 0 0 1 17 52.4Q32 54.5 43 45Q54 35.5 54.7 21Z" fill="#B9D3E2"/>
+<path d="M15.5 28.5Q17.5 19.5 26 15.8" fill="none" stroke="#FFFFFF" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end supplies/ball -->
+  </g>
+  <text data-role="part" x="446" y="89.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">3</text>
+  <path d="M490.0 142.0L497.2 137.4M502.0 135.1L509.2 132.6M514.0 131.6L521.2 131.2M526.0 131.6L533.2 133.3M538.0 135.1L545.2 138.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <ellipse cx="150" cy="133" rx="14" ry="7.5" fill="#E6F2F9" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M167 136l11 -2M164 127l9 -7M133 136l-11 -2M136 127l-9 -7" fill="none" stroke="#BC3B25" stroke-width="3.5"/>
+  <g data-symbol="supplies/ball" transform="translate(565 130.8) scale(0.392308 0.392308)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="32" cy="32" r="26" fill="#E6F2F9" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M54.7 21A25.3 25.3 0 0 1 17 52.4Q32 54.5 43 45Q54 35.5 54.7 21Z" fill="#B9D3E2"/>
+<path d="M15.5 28.5Q17.5 19.5 26 15.8" fill="none" stroke="#FFFFFF" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end supplies/ball -->
+  </g>
 </svg>

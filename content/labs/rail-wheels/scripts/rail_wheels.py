@@ -91,12 +91,28 @@ def _radius_at_centre(d: dict) -> float:
     return d["rim_radius"] + (d["base_radius"] - d["rim_radius"]) * d["rail_gauge"] / (2 * d["cup_height"])
 
 
+def _strip(d, paper, ink, tape):
+    """Lay the folded paper strip with its guide lines between the rails and tape down both ends."""
+    length, width = d["strip_length"], d["strip_width"]
+    if width >= d["rail_gauge"] - 2 * d["rail_width"] - 1 or width / 2 <= d["challenge_offset"]:
+        raise ValueError("The strip must fit between the taped rails and hold the challenge start")
+    box("Folded strip", (0, 0, 0.02), (length, width, 0.04), paper, 0.01)
+    for y in d["start_offsets"]:
+        box("Guide line", (0, y, 0.041), (length, 0.06 if y else 0.13, 0.006), ink, 0)
+    box("Start line", (d["start_x"], 0, 0.041), (0.06, width, 0.006), ink, 0)
+    for end in (-1, 1):
+        box("Strip tape", (end * (length / 2 - 0.25), 0, 0.045), (1.2, 10.8, 0.02), tape, 0.005)
+    print(f"Strip {width:g} x {length:g} cm. Start line {d['rail_length'] / 2 + d['start_x']:g} cm from the rail end")
+
+
 def assemble() -> None:
     """Place the assembled setup on a shallow ramp and light the contact shadows."""
     d = dimensions()
     blue = material("Blue paper cup", (0.03, 0.30, 0.55), (12, 12, 12), 0.01)
     jade = material("Jade paper cup", (0.035, 0.58, 0.44), (12, 12, 12), 0.01)
-    wheat = material("Bamboo rulers", (0.66, 0.41, 0.18), (0.55, 22, 18), 0.02)
+    plastic = material("Purple plastic rulers", (0.42, 0.30, 0.78), (12, 12, 12), 0.004)
+    ink = material("Pencil line", (0.03, 0.05, 0.08), (12, 12, 12), 0.0)
+    paper = material("White paper strip", (0.90, 0.91, 0.90), (12, 12, 12), 0.004)
     cardboard = material("Board", (0.48, 0.30, 0.16), (4, 20, 28), 0.018)
     tape = material("Yellow masking tape", (0.96, 0.61, 0.025), (18, 18, 18), 0.004)
     fabric = material("Warm orange cotton", (0.67, 0.14, 0.04), (19, 18, 32), 0.055)
@@ -109,7 +125,7 @@ def assemble() -> None:
             "Straightedge rail",
             (0, side * (d["rail_gauge"] - d["rail_width"]) / 2, d["rail_height"] / 2),
             (d["rail_length"], d["rail_width"], d["rail_height"]),
-            wheat,
+            plastic,
             0,
         )
         for side in (-1, 1)
@@ -121,19 +137,17 @@ def assemble() -> None:
                 "Graduation",
                 (i - 14, rail.location.y - d["rail_width"] / 2 - 0.002, d["rail_height"] - length / 2),
                 (0.03, 0.003, length),
-                cardboard,
+                ink,
                 0,
             )
-        for x in (-12, 7):
-            inside = 1 if rail.location.y < 0 else -1
-            box("Tape foot", (x, rail.location.y + inside * 0.62, 0.022), (1.1, 1.65, 0.042), tape, 0.018)
-            box(
-                "Tape upstand",
-                (x, rail.location.y + inside * (d["rail_width"] / 2 + 0.02), 0.35),
-                (1.1, 0.04, 0.7),
-                tape,
-                0.012,
-            )
+        # Tape each foot inside and outside so the rail cannot lean either way.
+        for x in d["tape_feet"]:
+            for face in (-1, 1):
+                foot = rail.location.y + face * (d["rail_width"] + d["tape_foot"]) / 2
+                box("Tape foot", (x, foot, 0.022), (1.8, d["tape_foot"], 0.042), tape, 0.018)
+                upstand = rail.location.y + face * (d["rail_width"] / 2 + 0.02)
+                box("Tape upstand", (x, upstand, 0.45), (1.8, 0.04, 0.9), tape, 0.012)
+    _strip(d, paper, ink, tape)
     origin = (d["start_x"], 0, _radius_at_centre(d) + d["rail_height"])
     radii = (d["rim_radius"], d["base_radius"])
     cups = [
@@ -149,7 +163,6 @@ def assemble() -> None:
         [(-0.4, rim - 0.05), (0, rim + 0.015), (0.4, rim - 0.05), (0.4, rim - 0.07), (0, rim), (-0.4, rim - 0.07)],
         tape,
     )
-    box("Release mark", (d["start_x"], 0, 0.015), (0.18, 9, 0.03), tape, 0.01)
     for layer in range(3):
         box(
             "Folded tea towel",

@@ -2,14 +2,20 @@
 wand_bore: 4
 wand_rim: 0.26
 wand_depth: 0.24
-wand_center: [-3, 0, 8.2]
+# The end of the handle stops this far above the tray, inside the clay.
+handle_foot: 0.6
 handle_length: 7
 handle_width: 0.68
+clay: { radius: 2.4, height: 2.6 }
+clay_place: [4.2, -2.6]
+dish_place: [-6.2, -2.6]
 dish_bore: 8
 dish_wall: 0.28
 dish_floor: 0.22
-dish_height: 1.24
-solution_depth: 0.36
+# Height of the rim above the inside floor.
+dish_rim: 1.24
+solution_depth: 1
 tray: [25, 16]
-card: [22, 12]
-times_s: [0, 5, 10]
+# A5 card folded once and stood like an open book. Spread is the width between its two front edges.
+card: { size: [21, 14.8], spread: 18 }
+times_s: [5, 10, 15]

@@ -1,30 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="104" viewBox="0 0 360 104">
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M56 59L278 32M56 59L211 16M56 59L144 32" stroke="#E4A428" stroke-width="2.8" fill="none"/>
-    <path d="M143 41L211 94L279 41M211 94V12" stroke="#7793A7" stroke-width="2" stroke-dasharray="5 6" fill="none"/>
-    <circle cx="33" cy="61" r="20" fill="#087D83" stroke="#17334E" stroke-width="2.5"/>
-    <g transform="translate(30 61) rotate(-12)">
-      <rect x="-7" y="-8" width="19" height="16" rx="4" fill="#172C42"/>
-      <path d="M9 -8L32 -17V17L9 8Z" fill="#29ADB1" stroke="#17334E" stroke-width="2.5"/>
-      <path d="M32 -16V16" stroke="#F0A31B" stroke-width="6"/>
-    </g>
-    <g fill="#176CB1" stroke="#176CB1" stroke-width="2">
-      <path d="M161 29Q174 20 189 19M233 19Q249 20 261 29" fill="none" stroke-width="3"/>
-      <path d="M189 19L180 15L181 25ZM261 29L255 20L251 29Z"/>
-    </g>
-    <g fill="#FFFFFF" stroke="#203A55" stroke-width="2.8">
-      <circle cx="145" cy="43" r="14"/>
-      <circle cx="211" cy="16" r="14"/>
-      <circle cx="277" cy="43" r="14"/>
-      <path d="M189 89Q211 65 233 89Q211 113 189 89Z"/>
-    </g>
-    <circle cx="211" cy="89" r="9" fill="#13868E"/>
-    <circle cx="211" cy="89" r="5" fill="#162D4A"/>
-    <circle cx="214" cy="86" r="2" fill="#FFFFFF"/>
-    <g fill="#17334E">
-      <text text-anchor="middle" x="118" y="26" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">1</text>
-      <text text-anchor="middle" x="230" y="56" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">2</text>
-      <text text-anchor="middle" x="304" y="26" font-family="Noto Sans, sans-serif" font-size="24" font-weight="bold">3</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 104" stroke-linecap="round" stroke-linejoin="round">
+  <title>Seen from above, the lit half of the ball faces the lamp at all three places</title>
+  <path d="M72 47L133 36M72 47L180 17M72 47L227 36" fill="none" stroke="#E4A428" stroke-width="2.5"/>
+  <path d="M180.0 83.0L176.3 79.3M172.8 75.8L169.1 72.1M165.6 68.6L161.9 64.9M158.3 61.3L154.7 57.7M151.1 54.1L147.4 50.4M143.9 46.9L140.2 43.2M136.7 39.7L133.0 36.0M180.0 83.0L180.0 77.9M180.0 72.9L180.0 67.7M180.0 62.7L180.0 57.6M180.0 52.6L180.0 47.4M180.0 42.4L180.0 37.3M180.0 32.3L180.0 27.1M180.0 22.1L180.0 17.0" fill="none" stroke="#4A6273" stroke-width="2" stroke-linecap="butt"/>
+  <g data-role="dimension">
+    <path d="M180 83L226.7 36.31M175.8 78.76L184.2 87.24M222.4 32.07L230.9 40.55" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="262" y="86" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">35 cm</text>
   </g>
+  <circle cx="133.35" cy="36.3124" r="12" fill="#657E97" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M131.3 24.5A12 12 0 0 0 135.4 48.1Z" fill="#FFE9A8"/>
+  <circle cx="133.35" cy="36.3124" r="12" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <circle cx="180" cy="17" r="12" fill="#657E97" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M176.8 5.4A12 12 0 0 0 183.2 28.6Z" fill="#FFE9A8"/>
+  <circle cx="180" cy="17" r="12" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <circle cx="226.65" cy="36.3124" r="12" fill="#657E97" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M225.8 24.3A12 12 0 0 0 227.5 48.3Z" fill="#FFE9A8"/>
+  <circle cx="226.65" cy="36.3124" r="12" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <g data-symbol="supplies/desk-lamp" transform="translate(56 41) scale(-0.8 0.8)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M37 12L56 28L44 51" fill="none" stroke="#4A6273" stroke-width="6.4"/>
+<path d="M37 12L56 28L44 51" fill="none" stroke="#C5D3DB" stroke-width="3"/>
+<circle cx="56" cy="28" r="4.2" fill="#D2E6F3" stroke="#4A6273"/>
+<path d="M25 60Q25 50 36 50H49Q60 50 60 60Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M26.2 59.1Q26.3 57.6 27 56H57.9Q58.9 57.5 59 59.1Z" fill="#DE9F2F"/>
+<path d="M13.2 25.2A7 7 0 1 0 23.9 34.2Z" fill="#FFF4C9" stroke="#8A5A12"/>
+<path d="M29.5 8.8L32.1 5.8Q33.4 4.2 34.9 5.5L39.5 9.4Q41 10.7 39.8 12.2L37.2 15.3Z" fill="#2E968B" stroke="#0B5A55"/>
+<path d="M7.1 20Q22.5 1.6 34 11.3Q45.5 20.9 30.1 39.3Q29.4 40.1 28.7 39.4L7.2 21.4Q6.4 20.8 7.1 20Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M36.2 14.8Q42.5 23 29.3 38.8L25 35.2Q35.5 24.3 36.2 14.8Z" fill="#2E968B"/>
+<path d="M14.4 18.3Q20.6 11.7 26.6 12.3" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+<path d="M7.8 27.8L5.7 28.7M11.2 38.5L7.3 43.1M23.6 42.4L21.6 47.9" fill="none" stroke="#DE9F2F" stroke-width="2.8"/>
+</g>
+<!-- end supplies/desk-lamp -->
+  </g>
+  <g data-symbol="sections/observe" transform="translate(180 81.35) scale(0.55 0.55)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
+</g>
+</g>
+<!-- end sections/observe -->
+  </g>
+  <text data-role="part" x="129.35" y="20.3124" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">1</text>
+  <text data-role="part" x="204" y="23" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">2</text>
+  <text data-role="part" x="252.65" y="44.3124" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">3</text>
 </svg>

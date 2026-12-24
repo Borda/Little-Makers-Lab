@@ -1,4 +1,4 @@
-version: v2.0
+version: v3.0
 model: grabber
 generator: grabber-drawings
 views:
@@ -6,23 +6,29 @@ views:
   lab: { position: [-7, -21, 28], target: [-15, 0, 3], scale: 58, size: [1440, 760] }
 minutes: 75
 age: 10–12
+next: scissor-lift
 difficulty: challenging
 verification: geometry
 layout: guide
-image: drawings/generated/cover.svg
+image: drawings/cover.svg
 illustrations:
-  - drawings/generated/slot.svg
-  - drawings/generated/jaws.svg
-  - drawings/generated/links.svg
-  - drawings/generated/guide.svg
-  - drawings/generated/pull.svg
-  - drawings/generated/stops.svg
-  - drawings/generated/near.svg
-  - drawings/generated/far.svg
+  - drawings/parts.svg
+  - drawings/holes.svg
+  - drawings/base.svg
+  - drawings/jaws.svg
+  - drawings/slider.svg
+  - drawings/thread.svg
+  - drawings/links.svg
+  - drawings/bridges.svg
+  - drawings/stops.svg
+  - drawings/near.svg
+  - drawings/far.svg
 troubleshooting:
-  - { image: drawings/generated/skew.svg, step: 4 }
-  - { image: drawings/generated/squash.svg, step: 6 }
-trial_values: [50–51, 56]
+  - { image: drawings/legs.svg, step: 5 }
+  - { image: drawings/skew.svg, step: 8 }
+  - { image: drawings/band.svg, step: 9 }
+  - { image: drawings/squash.svg, step: 9 }
+trial_values: [🔮, 🧪]
 sheet:
   image: drawings/generated/template.svg
-  outlines_mm: [[50, 50, 1], [116, 75, 1], [132, 14, 2]]
+  outlines_mm: [[50, 50, 1], [126, 73, 1], [140, 20, 2], [70, 20, 1], [64.6, 14, 2], [8, 52, 2]]

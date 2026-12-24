@@ -1,27 +1,34 @@
 title: Propustnost půd
-question: 🔮 Odhadni – Projde voda dřív pískem, nebo jílem?
+question: 🔮 Odhadni – Zaprší na písek i na jíl. Za jak dlouho jimi voda prokápne?
 materials:
-  - item: 🟤 Čistý vlhký písek na hraní a jíl
-  - item: 🧵 3 stejné kousky tenké látky
-  - item: 💧 150 ml vody a trochu na látku
+  - item: 🏖️ Vlhký písek na hraní a jíl
+    detail: "hrnek a půl hrnku"
+  - item: 🧵 Tenká bavlněná látka
+    detail: "3 kousky 8 × 8 cm"
+  - item: ⭐ 3 samolepky A, B, C
+  - item: 💧 Voda
+    detail: "300 ml"
 tools:
-  - item: 🥛 3 čiré kelímky a 3 čiré nádobky
-    detail: "kelímek Ø 5 a 8, nádobka Ø 6 cm"
+  - item: 🥛 3 čiré kelímky
+    detail: "dno 5, okraj 8, výška 7 cm"
+  - item: 🥛 3 čiré nádobky
+    detail: "Ø 6, výška 6 cm"
   - item: 📏 Pravítko, odměrka a stopky
-  - item: 🍽️ Tác, nůžky a bodec pro dospělého
+  - item: 🍽️ Tác, lžička, nůžky, ✏️ tužka, 🧑 šídlo
 steps:
-  - 🧑 Popros dospělého o otvory 3 mm do den a zářezy do nádobek. Kelímky usaď.
-  - Překryj otvory vlhkou látkou. Do B dej 3 cm písku, do C 3 cm jílu bez mezer. Tipni vítěze.
-  - 🧑 Tipni si. Dospělý nalije 50 ml do A. Sleduj otvor z boku. Měř od začátku lití k první kapce pod dnem.
-  - Zapiš sekundy nebo po 120 s „bez kapky“. Zopakuj s 50 ml vody pro B a pak pro C.
+  - "🧑 Popros dospělého o otvory a zářezy. Na dno každého kelímku uhlaď vlhké kolečko látky."
+  - "V A nech jen látku. Do B dej 3 cm písku. Do C natlač 3 cm jílu. Kelímky usaď do nádobek."
+  - "Tipni si čas pro A. Jednou rukou začni lít 50 ml vody. Druhou hned spusť stopky."
+  - "Sleduj otvor. Při první kapce stopky zastav a zapiš čas. Když do 120 s nekápne, zapiš „bez kapky“. Zopakuj s B a C."
 rows: [Náplň, Můj tip (s), Čas (s)]
 variants: [A · Jen látka, B · Písek, C · Jíl]
-reason: Voda protéká mezerami mezi zrny. Písek má mezery větší než jíl, proto jimi projde dřív. Co ukázal kelímek A?
-help: Začistěte otvory a zářezy. U stolu pomáhejte s vodou. Při rozlití přestaňte a utřete vodu. Umyjte si ruce.
+reason: V A brzdila vodu jen látka. Písek má mezi zrnky větší mezery než jíl, a tak jím voda projde snáz. Po jílu proto za deště steče víc vody. Vyšel ti tip?
+help: Předem udělejte otvory, zářezy a začistěte je. Zůstaňte u vody, rozlitou utřete. Písek a jíl nedávejte do odpadu. Umyjte si ruce.
+easier: Mladší pomocník hlídá otvor a při první kapce zavolá „kapka“.
+next: Zrnka teď protřepej ve vodě a sleduj, jak si sednou.
 challenges:
-  - Volej „start“ a „kapka“.
-  - O kolik sekund se lišil písek od A?
-  - Tipni rozdíl B a C. Při stejné dávce porovnej časy do kapky.
+  child: "O kolik sekund se liší časy A a B?"
+  teen: "Vyměň písek v B za nový, 4 cm vysoký. Tipni si nový čas a změř ho."
 how: 🛠️ Připrav kelímky
 why: 💡 Pochop průsak
 test: 🧪 Změř první kapku
@@ -29,18 +36,36 @@ improve: 🚀 Vylepši porovnání
 gap: Na každý pokus
 construction:
   - [
-      "Připrav otvory",
-      "🧑 Dospělý udělá do středu dna každého kelímku otvor o průměru 3 mm a do horního okraje každé nádobky zářez 5 × 5 mm. Po začistění zkontroluj všechny tři dvojice.",
+      "Nech si připravit otvory",
+      "🧑 Dospělý udělá doprostřed dna každého kelímku otvor o průměru 3 mm. Do horního okraje každé nádobky vystřihne zářez 5 × 5 mm. Začistí hrany. Zkontroluj, že jsou všechny tři páry stejné.",
     ]
   - [
-      "Usaď kelímky",
-      "Na tác postav vedle sebe tři nádobky zářezem k sobě. Do každé spusť jeden kelímek užším koncem dolů. Pod každým dnem musí být vidět místo pro kapky.",
+      "Vystřihni kolečka",
+      "Postav kelímek na látku. Jednou rukou ho drž a druhou obkresli dno. Vystřihni kolečko těsně uvnitř čáry. Udělej tři stejná.",
     ]
   - [
       "Zakryj otvory",
-      "🧑 S dospělým navlhči tři stejné kousky látky. Polož do každého kelímku jeden a prstem ho uhlaď po dně. Zvedni kelímek a zespodu zkontroluj otvor. Je zakrytý? Vrať kelímek do nádobky.",
+      "Navlhči kolečka a vyždímej je. Do každého kelímku polož jedno a prstem ho uhlaď po dně. Podívej se zespodu. V otvoru musí být vidět látka. Nahoru na kelímky nalep A, B a C.",
     ]
   - [
-      "Srovnej výšky",
-      "Vlevo v A nech jen látku. Doprostřed do B dej písek a vpravo do C jíl až ke stěnám. Od látky odměř v obou 3 cm. Uhlaď povrch a nech zářezy volné.",
+      "Nasyp písek do B",
+      "V A nech jen látku. Do B nasyp lžičkou písek. Povrch urovnej, ale písek nepěchuj. Postav pravítko vedle kelímku. Písek má sahat do výšky 3 cm.",
+    ]
+  - [
+      "Natlač jíl do C",
+      "Dávej do C malé kousky jílu. Prstem je přitlač k sobě i ke stěnám, ať nezůstane žádná mezera. Urovnej povrch ve výšce 3 cm.",
+    ]
+  - [
+      "Usaď kelímky",
+      "Postav nádobky na tác tak, ať zářezy míří na tebe. Do každé spusť jeden kelímek. Zkontroluj, že je pod dnem místo pro kapky. Zářezem uniká vzduch, proto ho nech volný.",
+    ]
+  - [
+      "Změř první kapku",
+      "Nalij do odměrky 50 ml vody. Začni ji pomalu lít doprostřed kelímku a hned spusť stopky. Dívej se z boku na otvor. Při první kapce stopky zastav. Po 120 s bez kapky měření ukonči.",
+    ]
+checks:
+  - ["Voda teče podél jílu", "Vylij vodu z kelímku i nádobky. Přitlač jíl ke stěnám. Měř znovu s 50 ml čisté vody."]
+  - [
+      "Z kelímku A nic nekape",
+      "Zvedni kelímek a zkontroluj otvor i zářez. Ucpaný otvor uvolní 🧑 dospělý. Potom měř znovu.",
     ]

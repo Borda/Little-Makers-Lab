@@ -1,23 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400">
-  <rect x="4" y="12" width="752" height="376" rx="28" fill="#e1e9ed" data-map="hide"/>
-  <rect x="49" y="41" width="542" height="330" rx="3" fill="#829aab"/>
-  <rect x="43" y="35" width="542" height="330" rx="3" fill="#fff3d4" stroke="#dcbe8d" stroke-width="3"/>
-  <path d="M206 180h216" fill="none" stroke="#3b637d" stroke-width="5" stroke-dasharray="9 7"/>
-  <path d="M206 180v54h54v-36h54v54h108v-72" fill="none" stroke="#518060" stroke-width="6" stroke-linejoin="round"/>
-  <path d="M206 180v-36h72v-36h90v36h54v36" fill="none" stroke="#98512d" stroke-width="10" stroke-linejoin="round"/>
-  <path d="M206 180v-36h72v-36h90v36h54v36" fill="none" stroke="#e78340" stroke-width="7" stroke-linejoin="round"/>
-  <path d="m210 145 63 0m10-36h80m9 37h45" fill="none" stroke="#ffba72" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="206" cy="180" r="8" fill="#26465c" stroke="#fff4d8" stroke-width="3"/>
-  <circle cx="422" cy="180" r="8" fill="#26465c" stroke="#fff4d8" stroke-width="3"/>
-  <path d="M206 77v-14m216 14V63m-216 8h46m125 0h45" stroke="#3b637d" stroke-width="3" fill="none"/>
-  <path d="m206 71 12-6v12zm216 0-12-6v12z" fill="#3b637d"/>
-  <text x="314" y="82" text-anchor="middle" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38" fill="#26465c">12 cm</text>
-  <rect x="45" y="291" width="540" height="46" rx="5" fill="#ba793e" stroke="#80512d" stroke-width="3"/>
-  <path d="M51 317q88-9 135 3t135-3 129 1 124-2" stroke="#d99d57" stroke-width="4" fill="none"/>
-  <path d="M46 293v23m18-23v12m18-12v12m18-12v12m18-12v12m18-12v23m18-23v12m18-12v12m18-12v12m18-12v12m18-12v23m18-23v12m18-12v12m18-12v12m18-12v12m18-12v23m18-23v12m18-12v12m18-12v12m18-12v12m18-12v23m18-23v12m18-12v12m18-12v12m18-12v12m18-12v23m18-23v12m18-12v12m18-12v12m18-12v12m17-12v23" stroke="#64462b" stroke-width="2"/>
-  <ellipse cx="653" cy="215" rx="40" ry="17" fill="#9d6835" stroke="#6b4c30" stroke-width="3"/>
-  <path d="M622 158h62v54a31 12 0 0 1-62 0Z" fill="#e78340" stroke="#984c2f" stroke-width="3"/>
-  <path d="M624 175q30 16 58 2m-58 6q30 16 58 2m-58 6q30 16 58 2m-58 6q30 16 58 2m-58 6q30 16 58 2" fill="none" stroke="#a75433" stroke-width="2"/>
-  <ellipse cx="653" cy="156" rx="40" ry="16" fill="#c38f4f" stroke="#80512d" stroke-width="3"/>
-  <ellipse cx="653" cy="156" rx="9" ry="4" fill="#604229"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two winding trails on a sheet with string laid on the large bend</title>
+  <rect x="4" y="4" width="752" height="302" rx="28" fill="#E1E9ED" data-map="hide"/>
+  <rect x="172.1" y="8" width="415.8" height="294" rx="2" fill="#FFF6DF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M296 155H464" fill="none" stroke="#4A6273" stroke-width="3.5"/>
+  <path d="M296 155A84 84 0 0 1 464 155" fill="none" stroke="#4A6273" stroke-width="3.5"/>
+  <path d="M296 155A28 28 0 0 0 352 155A28 28 0 0 1 408 155A28 28 0 0 0 464 155" fill="none" stroke="#4A6273" stroke-width="3.5"/>
+  <circle cx="296" cy="155" r="4.24" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <circle cx="464" cy="155" r="4.24" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <path d="M296 155A84 84 0 0 1 464 155A28 28 0 0 0 492 183H534A28 28 0 0 0 562 155V128.82" fill="none" stroke="#9C2F22" stroke-width="7.5"/>
+  <path d="M296 155A84 84 0 0 1 464 155A28 28 0 0 0 492 183H534A28 28 0 0 0 562 155V128.82" fill="none" stroke="#E78340" stroke-width="5"/>
+  <circle cx="296" cy="155" r="6" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <circle cx="464" cy="155" r="6" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <g data-role="dimension">
+    <path d="M296 199L464 199M296 193L296 205M464 193L464 205" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="380" y="239" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="40">12 cm</text>
+  </g>
+  <rect x="170" y="253" width="431.2" height="30.8" rx="2" fill="#E0B074" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="171" y="278.256" width="429.2" height="4.544" rx="0" fill="#C9935A" stroke="#C9935A" stroke-width="0"/>
+  <path d="M175.6 253V268.4M189.6 253V262.1M203.6 253V262.1M217.6 253V262.1M231.6 253V262.1M245.6 253V268.4M259.6 253V262.1M273.6 253V262.1M287.6 253V262.1M301.6 253V262.1M315.6 253V268.4M329.6 253V262.1M343.6 253V262.1M357.6 253V262.1M371.6 253V262.1M385.6 253V268.4M399.6 253V262.1M413.6 253V262.1M427.6 253V262.1M441.6 253V262.1M455.6 253V268.4M469.6 253V262.1M483.6 253V262.1M497.6 253V262.1M511.6 253V262.1M525.6 253V268.4M539.6 253V262.1M553.6 253V262.1M567.6 253V262.1M581.6 253V262.1M595.6 253V268.4" fill="none" stroke="#153449" stroke-width="1.26"/>
 </svg>

@@ -1,12 +1,13 @@
 # Centimetres unless otherwise marked.
-flange_radius: 5
-flange_thickness: 0.3
+flange_radius: 5.5
+flange_thickness: 0.05
 hub_radius: 2.25
-hub_width: 4
+hub_width: 10
 tube_wall: 0.1
 cord_radius: 0.06
-cord_length: 45
+cord_length: 60
 wraps: 2
 pull_angles:
   - 0
+  - 45
   - 80

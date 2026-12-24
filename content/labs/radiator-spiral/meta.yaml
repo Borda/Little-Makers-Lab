@@ -1,13 +1,17 @@
-version: v2.0
+version: v3.0
 model: radiator-spiral
 views:
-  preview: { position: [8, -54, 27], target: [0, 0, 7.5], scale: 45, size: [1440, 880] }
-  lab: { position: [6, -54, 25], target: [0, 0, 7.7], scale: 49, size: [1440, 660] }
-minutes: 20
+  preview: { position: [8, -54, 27], target: [0, 0, 9.8], scale: 48, size: [1440, 880] }
+  lab: { position: [6, -54, 25], target: [0, 0, 10], scale: 58, size: [1440, 660] }
+minutes: 30
 age: 7–12
+next: paper-helicopter
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 1 min
 comparison: drawings/trials.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -1,20 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
-  <path d="M 62 149 l 100 -36 66 44 -101 41 Z" fill="#d9eefa" stroke="#5d4a39" stroke-width="4"/>
-  <path d="M 62 149 l 65 49 v 104 l -65 -49 Z" fill="#dbc2a2" stroke="#5d4a39" stroke-width="4"/>
-  <path d="M 127 198 l 101 -41 v 106 l -101 39 Z" fill="#d9eefa" stroke="#5d4a39" stroke-width="4"/>
-  <text x="146" y="163" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700">A2</text>
-  <text x="178" y="238" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="28" font-weight="700">A4</text>
-  <text x="93" y="227" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700">A9</text>
-  <path d="M 272 149 l 100 -36 66 44 -101 41 Z" fill="#ffe1a3" stroke="#5d4a39" stroke-width="4"/>
-  <path d="M 272 149 l 65 49 v 104 l -65 -49 Z" fill="#dbc2a2" stroke="#5d4a39" stroke-width="4"/>
-  <path d="M 337 198 l 101 -41 v 106 l -101 39 Z" fill="#ffe1a3" stroke="#5d4a39" stroke-width="4"/>
-  <text x="356" y="163" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700">B1</text>
-  <text x="388" y="238" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="28" font-weight="700">B6</text>
-  <text x="303" y="227" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700">B8</text>
-  <path d="M 482 149 l 100 -36 66 44 -101 41 Z" fill="#e0f0d7" stroke="#5d4a39" stroke-width="4"/>
-  <path d="M 482 149 l 65 49 v 104 l -65 -49 Z" fill="#dbc2a2" stroke="#5d4a39" stroke-width="4"/>
-  <path d="M 547 198 l 101 -41 v 106 l -101 39 Z" fill="#e0f0d7" stroke="#5d4a39" stroke-width="4"/>
-  <text x="566" y="163" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700">C3</text>
-  <text x="598" y="238" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="28" font-weight="700">C5</text>
-  <text x="513" y="227" text-anchor="middle" fill="#24334c" font-family="Noto Sans, sans-serif" font-size="26" font-weight="700">C7</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 228" stroke-linecap="round" stroke-linejoin="round">
+  <title>Three dice with letters and numbers</title>
+  <rect x="0" y="0" width="720" height="228" rx="10" fill="#EFF6F9"/>
+  <rect x="0" y="120" width="720" height="108" rx="0" fill="#B9CDD5" stroke="#153449" stroke-width="3"/>
+  <path d="M40.0 214.0L170.0 214.0L170.0 84.0L40.0 84.0Z" fill="#E3B98A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M40.0 84.0L170.0 84.0L258.4 24.2L128.4 24.2Z" fill="#EFCFA6" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M170.0 214.0L170.0 84.0L258.4 24.2L258.4 154.2Z" fill="#C99A68" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M76.4 74.0L163.1 74.0L222.0 34.2L135.3 34.2Z" fill="#BFE0F7" stroke="#1F4E86" stroke-width="1.6"/>
+  <g transform="translate(149.2 54.1)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">A2</text>
+  </g>
+  <path d="M61.7 192.3L148.3 192.3L148.3 105.7L61.7 105.7Z" fill="#BFE0F7" stroke="#1F4E86" stroke-width="1.6"/>
+  <g transform="translate(105 149)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">A4</text>
+  </g>
+  <path d="M184.7 182.4L184.7 95.7L243.7 55.8L243.7 142.5Z" fill="#BFE0F7" stroke="#1F4E86" stroke-width="1.6"/>
+  <g transform="translate(214.2 119.1)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">A9</text>
+  </g>
+  <path d="M268.0 214.0L398.0 214.0L398.0 84.0L268.0 84.0Z" fill="#E3B98A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M268.0 84.0L398.0 84.0L486.4 24.2L356.4 24.2Z" fill="#EFCFA6" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M398.0 214.0L398.0 84.0L486.4 24.2L486.4 154.2Z" fill="#C99A68" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M304.4 74.0L391.1 74.0L450.0 34.2L363.3 34.2Z" fill="#FFD978" stroke="#8A5A12" stroke-width="1.6"/>
+  <g transform="translate(377.2 54.1)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">B1</text>
+  </g>
+  <path d="M289.7 192.3L376.3 192.3L376.3 105.7L289.7 105.7Z" fill="#FFD978" stroke="#8A5A12" stroke-width="1.6"/>
+  <g transform="translate(333 149)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">B6</text>
+  </g>
+  <path d="M412.7 182.4L412.7 95.7L471.7 55.8L471.7 142.5Z" fill="#FFD978" stroke="#8A5A12" stroke-width="1.6"/>
+  <g transform="translate(442.2 119.1)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">B8</text>
+  </g>
+  <path d="M496.0 214.0L626.0 214.0L626.0 84.0L496.0 84.0Z" fill="#E3B98A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M496.0 84.0L626.0 84.0L714.4 24.2L584.4 24.2Z" fill="#EFCFA6" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M626.0 214.0L626.0 84.0L714.4 24.2L714.4 154.2Z" fill="#C99A68" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M532.4 74.0L619.1 74.0L678.0 34.2L591.3 34.2Z" fill="#C5E6B2" stroke="#1F6B45" stroke-width="1.6"/>
+  <g transform="translate(605.2 54.1)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">C3</text>
+  </g>
+  <path d="M517.7 192.3L604.3 192.3L604.3 105.7L517.7 105.7Z" fill="#C5E6B2" stroke="#1F6B45" stroke-width="1.6"/>
+  <g transform="translate(561 149)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">C5</text>
+  </g>
+  <path d="M640.7 182.4L640.7 95.7L699.7 55.8L699.7 142.5Z" fill="#C5E6B2" stroke="#1F6B45" stroke-width="1.6"/>
+  <g transform="translate(670.2 119.1)">
+    <text data-role="part" x="0" y="13.68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">C7</text>
+  </g>
 </svg>

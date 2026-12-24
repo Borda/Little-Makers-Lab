@@ -1,17 +1,35 @@
-# Lengths in centimetres, angles in degrees, water volumes in millilitres.
-base: [14, 11, 9]
-boom: 16
-boom_pin: 7
-boom_fixed: [-1, 2.5]
-boom_angles: [-25, -11, 3]
-bucket: [5, 5, 1.5]
-bucket_fixed: 7.5
-bucket_crank: 2.5
-bucket_open: 25
-bucket_curl: -20
-pin_minimum: 7
+# Lengths in centimetres, water volumes in millilitres. The tray is height 0 and the box front points right.
+box: [14, 11, 10]
+hinge: [1, 9] # from the front edge, above the tray
+cylinder_pin: [2, 2.5] # from the front edge, above the tray
+boom: [18, 2]
+boom_holes: [1, 6.5, 8.5, 17] # hinge, cylinder A, cylinder B, bucket
+lever: [5, 1.4]
+lever_holes: [1.2, 3.7] # above the bucket floor
+bucket: [5, 5]
+bucket_walls: [2, 0.6] # back, mouth
+card: 0.3
+tab: [3.6, 1.4]
+tab_hole: 0.7
+tab_axis: 2 # from the hole to the middle of the syringe
+nozzle_to_pin: 1.5
 bore: 1.5
-control_water: 7
+barrel_radius: 0.84
+finger_wing: 1.3
+nozzle_to_wing: 7.3
+shaft_exposed: 1 # plunger stem outside the barrel when it is empty
+control_ml: [7, 5, 3]
+cylinder_ml: [3, 5, 7]
 ball_diameter: 2
-strip: [6, 12, 2, 0.5]
-reader: [6.2, 1.3]
+tube: 35
+tray: [40, 28]
+strip: [6, 12]
+strip_rows: [3, 2] # first row from the top, distance between rows
+punch_inset: 1.2 # from the side of the strip to the middle of a hole
+punch_hole: 0.6
+reader: [8, 5]
+rail: 0.9
+cover: 1.8
+punches: # rows 1 to 4, a letter means a hole
+  I: [B, AB, A, ""]
+  II: [B, A, AB, ""]

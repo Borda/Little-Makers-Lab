@@ -1,14 +1,14 @@
 # 🪢 Knot strength
 
-Make one overhand knot and two slipped knots from equal lengths of one cord. Pass the end through the first loop and a fold of the end through each of the other loops. Pull both free ends equally gently and stop when the knot tightens or opens. The third cord checks whether the result repeats. The experiment records release under a gentle hand pull. It gives no breaking load or rating for practical use. The [overhand](https://www.animatedknots.com/overhand-knot) and [slipped](https://www.animatedknots.com/slip-knot) knot references describe how the working end goes through the loop and how the fold releases.
+Make one overhand knot and two slipped knots from equal lengths of one cord. Wrap tape around one end of each cord so that the tying end has a name. Pass the whole taped end through the first loop and a fold of the end through each of the other loops. Pull both free ends equally gently and stop when the knot tightens or opens. The third cord checks whether the result repeats. The experiment records release under a gentle hand pull. It gives no breaking load or rating for practical use. The [overhand](https://www.animatedknots.com/overhand-knot) and [slipped](https://www.animatedknots.com/slip-knot) knot references describe how the working end goes through the loop and how the fold releases.
 
 ## 🏠 Supplies and safety
 
-Use three 25 cm pieces of matching non-elastic cord, preferably scraps. Estimated consumables cost is under CZK 10. Borrow a ruler. Work at a clear indoor table. The adult cuts the pieces, supervises the gentle pulls and keeps cord away from necks. Stop if cord frays or leaves the table. Store offcuts away from younger children.
+Use three 25 cm pieces of matching non-elastic cord, preferably scraps, and three 1 × 3 cm strips of sticky tape. Estimated consumables cost is under CZK 10. Borrow a ruler, scissors and a pencil. Work at a clear indoor table. The adult cuts the cord and tape, supervises the gentle pulls and keeps cord away from necks. Stop if cord frays or leaves the table. Store offcuts away from younger children.
 
 ## 📐 Checks
 
-The studio model checks three 25.00 cm centre lines, each taking 2.89 cm across its row, with centres 4.2 cm apart. Physical, child and print trials are pending.
+The studio model checks three 25.00 cm centre lines, each taking 2.89 cm across its row, with centres 4.2 cm apart and 1 cm of tape on the tying end. Physical, child and print trials are pending.
 
 ## 🔬 Checked science
 
@@ -19,6 +19,7 @@ The studio model checks three 25.00 cm centre lines, each taking 2.89 cm across 
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *The Loop That Holds*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Knot strength* and revise the trial instructions.
 - Source neck-cord safety and the shoelace comparison.
 - **v1.1** — Add adult scissors to the supplies, reword the steps and reason, and add checked-science sources.

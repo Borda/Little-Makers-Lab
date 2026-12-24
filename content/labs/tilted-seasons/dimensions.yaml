@@ -1,9 +1,14 @@
 # Centimetres. Measure from the torch lens to the centre of the ball.
 distance: 30
 ball_diameter: 8
+# A roll 15 cm long and 1 cm thick closes into this ring.
 ring_opening: 3.6
-ring_wall: 0.55
-ring_height: 2
+ring_wall: 1
+ring_height: 1
+card_length: 15
+card_width: 10
+card_thickness: 0.04
+tape_width: 2
 torch_length: 10.5
 torch_radius: 1.4
 # Exaggerated degrees from vertical; N keeps pointing in the same direction.

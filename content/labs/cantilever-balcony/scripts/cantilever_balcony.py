@@ -2,7 +2,7 @@
 
 Purpose: Check the card grip, shared book edge, figure placement and reach for each test setting.
 Scope: Dimensions are in centimetres. The card sits flat in the gap between the book covers.
-    The saved scene shows the centre setting at the moment the figure is placed on the balcony.
+    The saved scene shows the first setting at the moment the figure is placed on the balcony.
     The model only checks fit and lever arms. Card stiffness, book grip and vertical drop remain empirical.
 Usage: Run make model cantilever-balcony or make render cantilever-balcony at the project root.
 Outputs: Save a Blender scene with the stacked books, deck and figure and report grip and exposed lengths.
@@ -54,7 +54,7 @@ def _oval(name, centre, scale, finish):
 
 
 def assemble() -> None:
-    """Check all three grip and figure positions before restoring the centre trial."""
+    """Check all three grip and figure positions before restoring the first trial."""
     d = dimensions()
     length, width, card = d["deck_length"], d["deck_width"], d["card_thickness"]
     book_length, book_width, book_height = d["book_length"], d["book_width"], d["book_thickness"]
@@ -74,6 +74,13 @@ def assemble() -> None:
     top_cover, _ = _book(book_height + card, d, blue, pages)
     deck = box("Cardboard balcony", (0, 0, book_height + card / 2), (length, width, card), kraft, 0.009)
 
+    # Pencil lines measured from the balcony end tell the child how far to slide the card.
+    pencil = material("Pencil line", (0.05, 0.05, 0.06), (11, 11, 11), 0.003)
+    marks = [
+        box("Pencil mark", (length / 2 - over, 0, book_height + card), (0.12, width - 0.1, 0.004), pencil, 0)
+        for over in d["overhangs"]
+    ]
+
     figure_floor = book_height + card
     foot_length = d["figure_foot_length"]
     boots = [
@@ -90,8 +97,11 @@ def assemble() -> None:
         figure.append(_oval("Pupil", (0.445, y, figure_floor + 1.64), (0.025, 0.039, 0.052), ink))
 
     # Check the free end of the card against the common edge and the same figure in every placement.
-    for overhang in (d["overhangs"][0], d["overhangs"][2], d["overhangs"][1]):
-        deck.location.x = overhang - length / 2
+    for overhang in reversed(d["overhangs"]):
+        slide = overhang - length / 2 - deck.location.x
+        deck.location.x += slide
+        for mark in marks:
+            mark.location.x += slide
         shift = overhang - foot_length / 2 - boots[0].location.x
         for part in figure:
             part.location.x += shift

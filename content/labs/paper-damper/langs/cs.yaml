@@ -1,46 +1,71 @@
 title: Papírový tlumič nárazů
-question: 🔮 Odhadni – Po kterém pádu zůstane karton nejníž, až se kostka zastaví?
+question: 🔮 Odhadni – O kolik klesne karton, když na něj pustíš kostku?
 materials:
-  - item: 📄 3 proužky z listu A4
-    detail: po 6 × 16 cm
+  - item: 📄 List papíru A4
+    detail: na 4 pruhy 6 × 16 cm
   - item: 📦 Karton 7 × 6 cm
   - item: 🟨 Papírová páska
+    detail: 6 kousků po 8 cm
 tools:
   - item: 🧱 Lehká dřevěná kostka
     detail: hrana asi 3 cm
   - item: 📏 Pravítko
+  - item: ✂️ Nůžky
+  - item: ✏️ Tužka
 steps:
-  - 🧑 Slož 3 harmoniky po 2 cm. Každá má 3 vrcholky a 2 ploché patky.
-  - Pokaždé přilep patky nové harmoniky 6 cm od sebe. Usaď karton. Změř jeho výšku od stolu. Vyber záhyb, který budeš sledovat při nárazu.
-  - Tipni konečné výšky. Kostku polož na karton nebo ji pusť z 3 či 6 cm od kartonu ke spodku kostky.
-  - ✅ Až se kostka zastaví, zapiš výšku kartonu od stolu v mm. Sundej kostku, karton i pásku. Při pádu mimo zastav.
-rows: [Pád (cm), Tip (mm), Konečná výška (mm)]
-variants: ["0", "3", "6"]
-reason: Při nárazu může kostka zmáčknout záhyby, než se zastaví. Podobně se může zmáčknout papírová výplň v balíku.
-help: Nastříhejte díly. Zkoušejte uprostřed stolu a držte prsty mimo dráhu kostky.
+  - Vystřihni pruhy a slož z nich 3 harmoniky. Každá má 3 vrcholky a 2 patky.
+  - Přilep patky jedné harmoniky 6 cm od sebe. Polož na ni karton a změř jeho výšku.
+  - Tipni výšku po dopadu. Poprvé kostku jen polož. Podruhé ji pusť 5 cm nad stolem, potřetí 8 cm.
+  - ✅ Kostku nech ležet a zapiš výšku kartonu v mm. Jak vypadají záhyby? Pak vše sundej a přilep novou harmoniku. Když kostka karton mine, přestaň a srovnej ho.
+rows: [Kostka, Tip (mm), Výška kartonu (mm)]
+variants: ["položená", "z 5 cm", "z 8 cm"]
+reason: Kostka ohýbá záhyby, a tak se zastavuje déle. Proto narazí mírněji než do tvrdého stolu. Vyšel ti tip? Stejně chrání zmačkaný papír věci v balíku.
+help: Vystřihněte karton. Ověřte, že je kostka lehká. Prsty držte mimo její dráhu, zkoušejte uprostřed stolu.
+easier: Mladší pomocník odpočítá tři, dva, jedna a ukáže, kam kostka dopadla.
+next: Kostku zastavil papír. Čím zastavíš medvídka?
 challenges:
-  - Po zastavení kostky ukaž, jestli je tvůj záhyb ještě špičatý.
-  - O kolik mm je karton níž po pádu z 6 cm než při položení?
-  - Tipni výšku kartonu s novou silnější harmonikou. Pusť kostku stejně.
+  child: O kolik mm se liší výška kartonu pod položenou kostkou a po pádu z 8 cm?
+  teen: Z dalšího papíru slož dvě harmoniky a vlož je do sebe. Tipni výšku a pusť kostku z 8 cm.
 how: 🛠️ Slož harmoniku
 why: 💡 Prohlédni si záhyby
-test: 🧪 Změř konečnou výšku
+test: 🧪 Změř výšku po dopadu
 improve: 🚀 Vylepši tlumič
 gap: Šířka jednoho dílu
 construction:
   - [
-      "Rozděl pruh na osm dílů",
-      "🧑 Dospělý nastříhá tři pruhy 6 × 16 cm a karton 7 × 6 cm. Podél delší hrany každého pruhu odměřuj po 2 cm. Vyjde ti osm stejných dílů.",
+      "Vystřihni pruhy",
+      "Polož list A4 naležato. Podle pravítka na něj nakresli čtyři pruhy široké 6 cm a dlouhé 16 cm. Vystřihni je. Tři použiješ, čtvrtý nech jako náhradní.",
+    ]
+  - [
+      "Přelož pruh třikrát napůl",
+      "Přelož pruh tak, aby se kratší hrany potkaly. Stejným směrem ho přelož napůl ještě dvakrát. Každý ohyb přejeď prstem. Rozlož pruh. Vidíš osm dílů širokých 2 cm.",
     ]
   - [
       "Slož tři vrcholky",
-      "První díl nech na stole. Druhý zvedni, třetí sklop zpět ke stolu. Střídej směr přehybů, až uvidíš z boku tři špičky a dvě ploché patky mířící ven.",
+      "Oba krajní díly nech ležet na stole. Říkej jim patky. Ohyby mezi nimi veď střídavě nahoru a dolů. Z boku uvidíš tři špičky. Stejně slož i další dva pruhy.",
     ]
   - [
       "Přilep obě patky",
-      "Na stole rozsuň vnitřní hrany patek na 6 cm. Přes každou patku polož pásku tak, aby na obou koncích držela na stole. Šikmé díly nech volné.",
+      "Posuň patky tak, aby mezi nimi bylo 6 cm. Přes každou přilep pásku, která na obou koncích drží na stole. Šikmé díly nech volné.",
     ]
   - [
-      "Usaď karton",
-      "Polož karton volně přes všechny tři vrcholky. Stranu dlouhou 7 cm veď od patky k patce. Srovnej přesahy a změř výšku od stolu k horní straně kartonu.",
+      "Polož karton",
+      "Polož karton na všechny tři vrcholky. Jeho delší strana 7 cm vede od patky k patce. Karton nelep. Srovnej ho doprostřed.",
+    ]
+  - [
+      "Změř výšku",
+      "Postav pravítko nulou na stůl těsně vedle kartonu. Skloň se, ať máš oči ve výšce kartonu. Přečti, kolik mm je od stolu k jeho horní straně.",
+    ]
+  - [
+      "Pusť kostku",
+      "Jednou rukou drž pravítko. Druhou zvedni kostku nad střed kartonu. Její spodek je 5 cm nad stolem, příště 8 cm. Prsty drž mimo dráhu kostky a pusť ji. Neházej. Po změření sundej kostku, karton i zmáčknutou harmoniku s páskou.",
+    ]
+checks:
+  - [
+      "Karton leží šikmo",
+      "Jeden vrcholek je nízký. Sundej karton, přejeď ohyby prstem a srovnej vrcholky do stejné výšky.",
+    ]
+  - [
+      "Kostka spadla mimo",
+      "Tento pád nezapisuj. Srovnej karton. Zmáčknutou harmoniku vyměň za náhradní a drž kostku nad středem.",
     ]

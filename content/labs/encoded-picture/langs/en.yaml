@@ -1,28 +1,55 @@
 title: Picture code by rows
-question: 🔮 Predict – Which picture takes the fewest numbers?
+question: 🔮 Predict – You send pictures as numbers. Which one needs the fewest?
 materials:
-  - item: 📄 3 sheets of paper
-    detail: at least 14 × 20 cm
+  - item: 📄 Template
     alternative: squared paper
+  - item: 📄 1 paper for numbers
+    detail: at least 10 × 10 cm
 tools:
-  - item: 📏 1 ruler
+  - item: ✂️ Children’s scissors
   - item: 🖊️ 1 black marker
-    alternative: dark pencil
+    alternative: black crayon
 steps:
-  - "🧑 Draw three 6 × 3 grids on each of two sheets. Copy patterns onto the first. Pick a message."
-  - On sheet three, record how many squares each stretch of one colour covers. Read each row from the left, starting with white, even at 0.
-  - Give a friend only the code and blank grids. Ask them to colour the rows from the top using the numbers. Playing alone? Cover the patterns and colour the grids yourself.
-  - ✅ Compare the squares. Record whether each picture matches and how many numbers you wrote for it.
-rows: [Picture, Numbers, Match]
-variants: ["1", "2", "3"]
-reason: One number stands for a stretch of one colour. Frequent changes of colour take more numbers.
-help: Help draw the grids. If a row total is not 6, check the counts before colouring.
+  - "Cut out both cards and the key. In the table, guess the order: 1 has the fewest numbers, 3 the most."
+  - "Write A on the paper. In the first row, count from the left: white squares, then black, then white again. Write the numbers in a line. Does the row start with black? Write 0 first."
+  - Write all rows of A, B, C. Hide the pictures. A friend (or you) colours the blank card from the numbers.
+  - ✅ Compare the squares on both cards. Count and note the A, B and C numbers. Was your guess right?
+rows: [Picture, My guess, How many numbers]
+variants: ["A", "B", "C"]
+reason: One number stands for a whole stretch of one colour, short or long. Every change of colour starts a new stretch, so it adds a number. In a shop you say “three rolls”, not “roll, roll, roll”.
+help: Print the template. Without a printer, copy both cards from the template onto squared paper. Make one square 2 × 2 paper squares.
+construction:
+  - [
+      "Write a row as numbers",
+      "Go along the row from the left. Here are 3 white, 2 black and 1 white square, so write 3 2 1. Add the numbers. Do they make 6?",
+    ]
+  - [
+      "Does the row start with black?",
+      "The first number always belongs to white. Here there is no white square at the start, so write 0. Only then count the black ones. The whole code is 0 2 1 3.",
+    ]
+  - [
+      "Colour a row from the numbers",
+      "Put the key beside the blank card. Start at the top left. The first number says how many squares stay white. The second says how many you colour black. The colours keep taking turns. After 6 squares go to the next row and start with white again.",
+    ]
+checks:
+  - [
+      "A square has no number",
+      "The numbers in a row must add up to 6. Count the row again from the left and write the missing number.",
+    ]
+  - [
+      "The colours are swapped",
+      "The row starts with black, but the code has no 0. Write it before the first number. Draw the row again on the back of the card.",
+    ]
+craft_title: Cards and key
+craft_link: Template
+craft_hint: Cut out the two cards and the yellow key. The blue line measures 50 mm. Without a printer – a card is 83 × 140 mm with three grids. A grid has 3 rows of 6 squares, each 11 × 11 mm. The patterns go on one card.
 challenges:
-  - "Point out its longest run."
-  - "Which code uses more numbers than squares?"
-  - "Predict if one changed square shortens the row. Check."
+  child: How many numbers apart are the shortest and the longest code?
+  teen: Colour one white square in a picture. More numbers, fewer or the same? Guess, then rewrite the row.
+easier: Code only the first row of picture B. A friend colours it.
+next: Squares send a picture. Now enlarge one with them.
 how: 🛠️ Make a code
 why: 💡 Read the code
-test: 🧪 Rebuild the pictures
+test: 🧪 Count the numbers
 improve: 🚀 Improve the code
-gap: One square measures
+gap: One card square is

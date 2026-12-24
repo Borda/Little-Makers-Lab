@@ -1,26 +1,29 @@
 title: Earthquake shake table
-question: 🔮 Predict – Which tower tip will sway more?
+question: 🔮 Predict – Which tip will sway more?
 materials:
   - item: 📦 Stiff card 30 × 20 cm
   - item: 📦 Thin card 6 × 21 cm
     alternative: cereal box
   - item: 🟨 Masking tape
 tools:
-  - item: 📏 Ruler and pencil
+  - item: 📏 Ruler and ✏️ pencil
   - item: ✂️ Scissors
+  - item: 🪙 Coin, 🧻 3 toilet rolls
+    detail: only for improving
 steps:
-  - 🧑 Mark two strips, 3 × 12 cm and 3 × 21 cm. Ask an adult to cut them out.
-  - ↪️ Fold 3 cm at a right angle for each foot. Tape them to the board side by side, facing the same way.
-  - Tape the marks as shown. Pick a tower to watch. Slide the board 4 cm back and forth five times.
-  - ✅ Which tip sways more relative to its foot? Record it and repeat twice in the same way.
-rows: [Trial, My guess, "Which more?"]
-variants: [First, Second, Third]
-reason: The feet follow the board. Each tip tends to stay put, so it lags and the card bends.
-help: Cut the strips, or the toilet-roll tower parts. Help slide the board. Stop if a foot comes loose.
+  - ✂️ Cut two strips 3 cm wide from thin card. Fold up 3 cm of each for a foot.
+  - Tape both feet to the board. Both point to the same long edge.
+  - Mark a 4 cm path on the floor. Guess which tip sways more. Slide the board slowly, 5× back and forth.
+  - Which tip swings farther from the spot above its foot? ✅ Note it. Let both settle, then speed up.
+rows: [Pace, My guess, "Which more?"]
+variants: [Slow, Brisk, Fast]
+reason: The foot rides with the board. The tip tends to stay put, so it lags and the card bends. Longer card bends more easily. Was your guess right? Try a ruler sticking a little or a lot off a table.
+help: Cut the stiff board in advance. Cut the rolls for roll towers. Keep the coin from small children.
 challenges:
-  - Call out when your tower sways.
-  - Count swings after stopping.
-  - Guess the count with slower slides. Repeat.
+  child: Tape a coin to the shorter tower’s tip. Which sways more now?
+  teen: Add a 13 cm tower from a 3 × 16 cm strip. Guess its sway and check.
+easier: Build only the taller tower. At which pace does it sway most?
+next: Shaking swayed the towers. What will the ground do?
 how: 🛠️ Build two towers
 test: 🧪 Compare the sway
 why: 💡 Understand the motion
@@ -28,22 +31,37 @@ improve: 🚀 Improve the test
 gap: Tower heights
 craft_link: Towers
 craft_title: Toilet-roll towers
-craft_hint: Skip card steps 1–2. An adult cuts a band and 9 squares from a box. Mind sharp edges. Draw lines with the band; the adult cuts the rolls. Tape only the base rings. Repeat card step 3 faster each time. Tick the first tower to lose a storey. Rebuild as in Fig. 4.
+craft_hint: Cut out the band and square. Trace the square 9× onto a cereal box and cut. Use the band to draw lines 3 cm apart on 3 toilet rolls; an adult cuts them. Tape only the bottom rings to the board. Speed up until a tower loses a storey. Tick it and rebuild.
 
 construction:
   - [
-      "Mark two strips",
-      "🧑 Draw 3 × 12 cm and 3 × 21 cm strips on thin card. Draw a line 3 cm from one end of both strips. Ask an adult to cut the strips out.",
+      "Draw two strips",
+      "Take thin card, 6 × 21 cm. Draw a line along it to make two strips, each 3 cm wide. On one strip, measure 12 cm and draw a line. Then draw a line on both strips 3 cm from the same end.",
     ]
   - [
-      "Fold both feet",
-      "Hold a ruler along each line and fold the short end to a right angle. Set both feet down. The blades above them should be 9 cm and 18 cm tall.",
+      "Cut out the strips",
+      "✂️ Cut out the long and the short strip. Put the spare piece aside. Do not cut the 3 cm lines. You will fold along them.",
     ]
   - [
-      "Tape feet to the board",
-      "Set the feet on the 30 × 20 cm board about 12 cm apart, centre to centre, with the folds side by side. Point both feet the same way and tape both sides of each.",
+      "Fold the feet",
+      "Lay the ruler along the 3 cm line and hold it down. Lift the short end to a right angle. Fold the other strip in the same way. Stand both on their feet. Are the towers 9 and 18 cm tall?",
     ]
   - [
-      "Mark the board's path",
-      "On a smooth floor, tape a pointer to the side edge of the board. Put two marks on the floor beside it, 4 cm apart in a line at right angles to the towers’ broad faces.",
+      "Tape the feet to the board",
+      "Put the feet in the middle of the board along its longer side, 12 cm apart, centre to centre. Point both to the same long edge. Tape over both sides of each foot so that the tape grips the board too. Do the towers stand straight?",
     ]
+  - [
+      "Mark a 4 cm path",
+      "Lay the board on a smooth floor. Stick a narrow strip of tape in the middle of the shorter edge by the shorter tower. That is the pointer. Beside it, stick two narrow marks on the floor, 4 cm apart, with the pointer between them.",
+    ]
+  - [
+      "Shake the board",
+      "Sit by the marks and hold both longer edges. Slide the pointer from mark to mark, 5× back and forth. Slow: say “twenty-one” for each slide. Brisk: just “two”. Fast: as fast as you can, but only up to the marks. Stop if a foot comes loose.",
+    ]
+  - [
+      "Compare both tips",
+      "While you shake, watch how far each tip swings from the spot above its foot. Write taller, shorter or the same. Wait until the towers stop. Not clear? Repeat the same pace.",
+    ]
+checks:
+  - [The tower leans, "Square up the fold. Tape both towers on the other side of the fold too."]
+  - [A foot peels off, "Stop the board. Press the foot down and put new tape on both sides."]

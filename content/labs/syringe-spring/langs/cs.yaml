@@ -1,5 +1,5 @@
 title: Vzduchová pružina ve stříkačce
-question: 🔮 Odhadni – Kam odskočí píst se vzduchem a kam s vodou?
+question: 🔮 Odhadni – O kolik mm odskočí píst se vzduchem a o kolik s vodou?
 materials:
   - item: ➰ 1 malá gumička
     detail: Ø 3–4 cm
@@ -10,39 +10,58 @@ tools:
   - item: 🧴 Stříkačka bez jehly
     detail: 20 ml
   - item: 📏 Pravítko 30 cm
-  - item: 🥣 Miska a 🧵 utěrka
+  - item: 🥣 Miska, 🧵 utěrka a ✏️ tužka
 steps:
-  - Vytáhni píst, až je těsnění na čárce 20. 🟨 2 cm blíž ke špičce nalep pásku. ➰ Gumičku 3× obtoč kolem pístu u okraje válce.
-  - Nad 🥣 miskou ucpi špičku prstem. Tlač lehce, až těsnění dojede k pásce nebo nejde dál. Pusť jen píst, špičku drž dál ucpanou.
-  - 📏 Změř mezeru mezi gumičkou a válcem. To je odskok. Vrať gumičku, odkryj špičku, vytáhni píst na 20 a zopakuj.
-  - 🧑 Dospělý nasaje 20 ml 💧 vody bez bublin. Zopakuj a změř odskok.
-rows: [Uvnitř, Můj tip, Odskok (cm)]
+  - Vytáhni píst na 20. ➰ Gumičku 3× obtoč kolem pístu těsně u válce. 🟨 Pásku nalep 2 cm od ní.
+  - Válec drž v pěsti, palcem ucpi špičku. Lehce tlač na píst, až gumička dojede k pásce. Nejde to dál? Netlač víc. Pusť jen píst.
+  - 📏 Změř mezeru mezi válcem a gumičkou. To je odskok. Odkryj špičku, vrať píst na 20 a gumičku k válci. Zkus to znovu.
+  - Sundej pásku. 🧑 S dospělým nasaj 20 ml 💧 vody bez bublin. Zopakuj pokus nízko nad 🥣 miskou.
+rows: [Uvnitř, Můj tip (mm), Odskok (mm)]
 variants: [Vzduch, Vzduch znovu, Voda]
-reason: Píst stlačí vzduch do menšího místa. Stlačený vzduch tlačí zpátky, a tak píst odskočí. Voda se skoro nestlačí. Vyšel ti tip? Tak pruží i míč.
-help: Jen bez jehly. Nemiřte na obličej ani na lidi. Vodu nasajte vy, tlačte lehce, mokro utřete. Gumička mimo batolata.
+reason: Píst stlačí vzduch do menšího místa. Vzduch tlačí zpátky, a tak píst odskočí. Voda se skoro nestlačí. Vyšel ti tip? Zmáčkni nafouknutý míč. Co cítíš?
+help: Jen stříkačka bez jehly. Nemiřte na obličej ani na lidi. S vodou pomozte, tlačte lehce, mokro utřete. Gumička nepatří batolatům.
 challenges:
-  - Ohlas „zpátky“, jakmile odskočí.
-  - O kolik cm se liší odskoky?
-  - Tipni údaj pro směs.
+  child: Nalep pásku jen 1 cm od gumičky. O kolik mm se odskok změní?
+  teen: S dospělým nasaj 10 ml vody a 10 ml vzduchu. Kam gumička dojede při lehkém tlaku?
+easier: Ucpi špičku, stiskni píst a pusť. Bez gumičky a měření.
+next: Vzduch vrátil píst. Udrží i kartičku pod sklenicí s vodou?
 how: 🛠️ Připrav stříkačku
 why: 💡 Pochop pružení vzduchu
-test: 🧪 Tipni cíl gumičky
+test: 🧪 Změř tři odskoky
 improve: 🚀 Vylepši pokus
-gap: Zatlač píst o
+gap: Od gumičky k pásce
 construction:
   - [
       "Nastav start",
-      "Polož stříkačku na utěrku. Vytáhni píst, až je přední okraj černého těsnění přesně na čárce 20. Je píst venku a válec prázdný?",
-    ]
-  - [
-      "Nalep cíl",
-      "📏 Přilož pravítko k válci. Od těsnění odměř 2 cm směrem ke špičce. 🟨 Tam obtoč pásku kolem válce. Je mezi páskou a těsněním mezera 2 cm?",
+      "Polož stříkačku na 🧵 utěrku. Vytáhni píst. Okraj černého těsnění blíž ke špičce má být přesně na čárce 20. Je ve válci jen vzduch?",
     ]
   - [
       "Navleč gumičku",
-      "➰ Přetáhni gumičku přes konec pístu a ještě 2× ji obtoč kolem pístu. Posuň ji po pístu až k okraji válce. Drží gumička na pístu a jde ještě posunout?",
+      "➰ Přetáhni gumičku přes konec pístu. Ještě 2× ji obtoč, ať je kolem pístu 3×. Posuň ji až k válci. Drží a jde ještě posunout? Když zajíždí do válce, vezmi tlustší.",
+    ]
+  - [
+      "Nalep cíl",
+      "📏 Od gumičky odměř 2 cm směrem ke konci pístu. 🟨 Tam obtoč pásku kolem pístu. Vidíš mezi gumičkou a páskou mezeru 2 cm?",
+    ]
+  - [
+      "Stiskni a pusť",
+      "Vezmi válec do pěsti a palcem pevně ucpi špičku. Druhou rukou pomalu tlač na konec pístu. Válec posune gumičku až k pásce. Jde to ztuha? Netlač víc. Druhou ruku rychle dej pryč. Palec nech na špičce. Kam píst odskočil?",
+    ]
+  - [
+      "Změř odskok",
+      "Polož stříkačku. 📏 Nulu pravítka dej k okraji válce. Přečti, kolik mm je ke gumičce. Není tam mezera? Zapiš 0. Pak odkryj špičku, vytáhni píst na 20 a posuň gumičku k válci. Je páska zase 2 cm od gumičky?",
     ]
   - [
       "Nasaj vodu",
-      "🧑 Dospělý ponoří špičku do misky a nasaje vodu kousek za čárku 20. Otočí špičku nahoru a ťukne. Vytlačí bublinu do misky, až je těsnění na 20. Je ve válci jen voda? Tipni odskok při 10 ml vody a 10 ml vzduchu. 🧑 Dospělý naplní. Tlač stejně lehce od 20 ke stejné pásce.",
+      "Sundej pásku a zatlač píst nadoraz. 🧑 S dospělým ponoř špičku do 🥣 misky a vytáhni píst kousek za čárku 20. Otoč špičku nahoru, mimo obličej. Poklepej a vytlač bublinu, až je těsnění na 20. Posuň gumičku k válci. Zbyla ve válci jen voda?",
+    ]
+  - [
+      "Zkus to s vodou",
+      "Drž stříkačku stejně jako předtím, nízko nad miskou. Nemiř na lidi. Ucpi špičku a tlač stejně lehce jako se vzduchem. Nejde to dál? Netlač víc a píst pusť. Změř odskok. Nakonec vodu vylij a stříkačku osuš.",
+    ]
+checks:
+  - ["Vzduch syčí kolem palce", "Vzduch utíká ven. Vytáhni píst na 20. Osuš špičku i palec a zakryj celou dírku."]
+  - [
+      "Ve vodě je bublina",
+      "Bublina se dá stlačit a změní výsledek. Otoč špičku nahoru, poklepej a bublinu vytlač. Pak doplň vodu na 20.",
     ]

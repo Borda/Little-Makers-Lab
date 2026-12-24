@@ -2,8 +2,12 @@ tray_length: 24
 tray_width: 16
 tray_depth: 5
 sand_depth: 4
-plate_widths: [2, 4, 6]
-plate_thickness: 0.22
-pot_radius: 2.6
-pot_height: 13.3
-lid_height: 0.72
+leg_side: 2
+square_widths: [3, 6]
+square_thickness: 0.3
+strip_length: 8
+strip_width: 1
+pot_radius: 3.5
+pot_height: 7
+pot_wall: 0.1
+lid_height: 0.7

@@ -6,23 +6,26 @@ materials:
   - item: 📄 1 bílá čtvrtka A4
     detail: na plátno
 tools:
-  - item: 🔦 1 LED baterka na AA
+  - item: 🔦 1 LED baterka
     detail: se širokým kuželem
-  - item: 📏 Pravítko 20 cm a ✏️ tužka
-  - item: 🪵 1 špičatá špejle a 🔪 prkénko
+  - item: 📚 Knihy
+    detail: na hromádku do 14 cm
+  - item: 📏 Pravítko 20 cm a ✏️ tužka
+  - item: 🪵 1 špičatá špejle a 🟫 prkénko
 steps:
-  - 🧑 Dospělý udělá v cloně špejlí dírku 2 mm, 10 cm nad středem delší hrany.
-  - ↪️ Čtvrtky dej na šířku. Vlevo i vpravo ohni 4 cm kolmo vzhůru. Postav je na stůl rovnoběžně, plátno 15 cm za clonu.
-  - 🧑 Zatemni pokoj. Dospělý drží baterku vodorovně 15 cm před clonou a svítí na dírku. Měř od stolu ke středu sklíčka.
-  - Hledej, kam skvrna přistane. Zakresli tipy. Měňte jen výšku. Z boku sleduj plátno a zakresli polohu skvrny.
-rows: [Výška sklíčka, Můj tip, Skvrna]
-variants: [5 cm, 10 cm, 15 cm]
-reason: Světlo se šíří přímo. Z výšky míří k dírce šikmo dolů a za ní pokračuje až na plátno. Vyšel ti tip?
-help: Použijte prkénko. Jen LED, nikdy slunce. Nesviťte do očí. Při oslnění zhasněte.
+  - ✏️ Na černé čtvrtce udělej tečku 10 cm nad středem delší hrany. 🧑 Dospělý v ní špejlí udělá dírku 2 mm.
+  - ↪️ Na obou čtvrtkách ohni kratší kraje 4 cm vzhůru. Postav je ohyby od baterky, plátno 15 cm za clonu.
+  - Polož baterku na knihy, 15 cm před dírku. Střed sklíčka má být 10 cm nad stolem.
+  - Zatemni pokoj a rozsviť. Dívej se jen na plátno, nikdy do světla. Označ střed skvrny. Nakresli tip pro 15 cm a přidej knihy. Měň jen výšku.
+rows: [Výška sklíčka, Můj tip (cm), Skvrna (cm)]
+variants: [10 cm, 15 cm, 5 cm]
+reason: Světlo letí rovně. Od vysoké baterky projde dírkou šikmo dolů, a proto skvrna klesne. Vyšel ti tip? Zvedej baterku i vedle hrnku. Co udělá jeho stín?
+help: Dírku dělejte na prkénku, špejli pak ukliďte. Jen LED, nikdy slunce. Nesviťte do očí. Při oslnění zhasněte.
 challenges:
-  - Ukaž lovci světla cíl. Trefila se tam skvrna?
-  - O kolik cm se posunula skvrna mezi dvěma značkami?
-  - Tipni místo při 12 cm. Dospělý drží baterku stejně daleko a vodorovně. Zakresli a porovnej se značkami.
+  child: Změř, o kolik cm se skvrna posunula mezi 10 a 15 cm.
+  teen: Vyber výšku mezi 5 a 15 cm. Označ tip. O kolik cm je vedle?
+easier: Drž baterku v ruce, pomalu s ní hýbej a ukazuj na skvrnu.
+next: Tahle skvrna je bledá. Zaostříš obraz lupou?
 how: 🛠️ Postav kameru
 why: 💡 Pochop cestu světla
 test: 🧪 Vyzkoušej tři výšky
@@ -30,18 +33,36 @@ improve: 🚀 Vylepši svůj odhad
 gap: Od clony na každou stranu
 construction:
   - [
-      "Dírka v cloně",
-      "Polož černou čtvrtku na šířku na prkénko. Od středu spodní hrany odměř 10 cm nahoru. 🧑 Dospělý tu špejlí udělá dírku o průměru 2 mm.",
+      "Tečka na cloně",
+      "Polož černou čtvrtku na šířku. Na spodní hraně odměř od rohu 15 cm, tam je střed. Odtud odměř 10 cm nahoru a udělej tečku. Nevidíš ji? Nakloň čtvrtku ke světlu.",
     ]
   - [
-      "Čtyři ohyby",
-      "Na každé čtvrtce odměř od obou kratších stran 4 cm. Veď čáry rovnoběžně s kraji. Podél pravítka zvedni všechny čtyři pruhy do pravého úhlu.",
+      "Dírka v tečce",
+      "Polož čtvrtku na prkénko. 🧑 Dospělý propíchne tečku špejlí a otáčí s ní, až je dírka široká 2 mm. Potom špejli uklidí. Polož clonu na bílou čtvrtku. Vidíš v dírce bílou?",
     ]
   - [
-      "Plátno za clonou",
-      "Postav obě čtvrtky na dlouhou hranu, ohyby směrem od baterky. Bílou dej 15 cm za černou. Změř mezeru mezi rovnými plochami vlevo i vpravo.",
+      "Čáry pro ohyby",
+      "Na obou čtvrtkách odměř 4 cm od levého i pravého kraje, nahoře a dole. Přilož pravítko ke značkám a spoj je čarou.",
     ]
   - [
-      "Kam patří baterka",
-      "Od clony odměř 15 cm k baterce. 🧑 Dospělý tu podrží baterku vodorovně, sklíčkem k dírce. Přilož pravítko svisle vedle sklíčka, nulou na stůl. Nesviťte do očí.",
+      "Kraje vzhůru",
+      "Přidrž pravítko těsně u čáry. Zvedni kraj podél pravítka, až stojí kolmo. Stejně ohni druhý kraj. Potom ohni i bílou čtvrtku.",
+    ]
+  - [
+      "Clona a plátno",
+      "Postav obě čtvrtky na dlouhou hranu. Ohnuté kraje míří pryč od baterky. Bílé plátno dej 15 cm za černou clonu. Změř mezeru vlevo i vpravo. Je stejná?",
+    ]
+  - [
+      "Baterka na knihách",
+      "Polož baterku na knihy sklíčkem k dírce. Sklíčko nech přečnívat. Od clony k němu odměř 15 cm. Přidej nebo uber knihy, až je střed sklíčka asi 10 cm nad stolem. Rukou hlídej, ať se baterka nekutálí.",
+    ]
+  - [
+      "Označ skvrnu",
+      "Sedni si z boku k plátnu. Zatemni pokoj a rozsviť baterku. Jednou rukou ji drž, druhou označ střed skvrny. Zhasni. Změř značku od stolu nahoru a zapiš ji do tabulky. Před další výškou nakresli křížek tam, kam skvrnu čekáš, a změř ho stejně.",
+    ]
+checks:
+  - ["Čtvrtka padá", "Zhasni baterku. Ohni oba kraje víc, až stojí kolmo. Znovu změř mezeru 15 cm."]
+  - [
+      "Skvrna není vidět",
+      "Zatemni víc. Svítí baterka vedle dírky? Nakloň ji k dírce, střed sklíčka nech stejně vysoko.",
     ]

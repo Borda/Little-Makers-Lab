@@ -88,7 +88,7 @@ def _check_fit(d, tube, water, right):
 
 
 def assemble() -> None:
-    """Check all four rim placements and retain the second trial in the saved scene."""
+    """Check all four rim placements and retain the starting position in the saved scene."""
     d = dimensions()
     r = d["spacing"] / 2
     outer, bore = d["outer_radius"], d["inner_radius"]
@@ -102,6 +102,13 @@ def assemble() -> None:
 
     cardboard = material("Kraft", (0.62, 0.36, 0.16), (18, 8, 3), 0.025)
     box("Carton", (0, depth / 2 + outer, h / 2), (w, depth, h), cardboard, 0.09)
+    pencil = material("Pencil line", (0.05, 0.06, 0.08), (4, 4, 4), 0)
+    for x, heights in ((-r, (d["initial_level"], start)), (r, (d["initial_level"], start, middle, high))):
+        box("Upright line", (x, outer, h / 2), (0.08, 0.04, h - 0.4), pencil, 0)
+        for z in heights:
+            if z >= h or abs(x) + d["mark"] >= w / 2:
+                raise ValueError("Each mark needs to fit on the box")
+            box("Height mark", (x, outer, z), (2 * d["mark"], 0.04, 0.08), pencil, 0)
     plastic = material("Molded teal plastic", (0.016, 0.37, 0.35), (4, 4, 4), 0, 0.23)
     spill_tray = molded_basin(tray, span, 0.4, 0.25, 1.1, 1.8, plastic)
     spill_tray.location = (0, depth / 2, -0.4)
@@ -109,9 +116,9 @@ def assemble() -> None:
     tube = material("Clear vinyl", (0.66, 0.92, 0.99), (1, 1, 1), 0, 0.14)
     clear_wall(tube)
     blue = material("Water", (0.002, 0.075, 0.51), (1, 1, 1), 0, 0.16)
-    liquid(blue, (0.45, 0.79, 0.98), ripple=0)
+    liquid(blue, (0.06, 0.32, 0.9), ripple=0)
     tape = material("Yellow tape", (1, 0.68, 0.013), (16, 16, 16), 0.005)
-    for right in (start, high, d["challenge"], middle):
+    for right in (high, d["challenge"], middle, start):
         # Raising one end shares the remaining length between the two straight runs.
         lift = (right - start) / 2
         tangent = start + lift - (d["length"] - pi * r) / 2
@@ -124,11 +131,11 @@ def assemble() -> None:
         shell.offset = -1
         water = _sweep("Water", [(-r, level, pi), *bend, (r, level, 0)], bore, blue)
         _check_fit(d, wall, water, right)
-        if right != middle:
+        if right != start:
             for obj in (wall, water):
                 bpy.data.objects.remove(obj, do_unlink=True)
 
-    for x, rim in [(-r, start), (r, middle)]:
+    for x, rim in [(-r, start), (r, start)]:
         # The band follows the front half of the tube and flares onto the cardboard.
         strip = [(-3, outer), (-1.6, outer)]
         strip.extend((outer * sin(a), -outer * cos(a)) for a in (i * pi / 24 for i in range(-12, 13)))

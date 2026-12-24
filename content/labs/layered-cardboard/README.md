@@ -1,26 +1,29 @@
 # 📦 Layered cardboard
 
-Compare bending effort for three squares made of two layers cut from the same uncreased corrugated panel. A and C align the flutes in the two different test directions. B turns only the top layer by 90°. The two aligned trials detect the effect of turning both layers. The flutes are the hollow tunnels visible at cut edges.
+Compare the effort of creasing three pairs of layers over a table edge. All six pieces come from the same uncreased corrugated panel and measure 16 × 6 cm. The channels are the hollow tunnels visible at cut edges. Pair A has both layers with channels lengthways, pair C has both crossways and pair B has a lengthways layer below and a crossways layer above.
 
-Use the same thin full-face glue coat, pressure and drying conditions. The same child holds half of each square against the indoor table, lifts at the middle of the free edge and aims for 1 cm of lift each time. The effort is qualitative. Stop as soon as the board creases or a layer begins to come apart and record this in the table. An adult can make all three bends for a child who cannot hold the panels steadily.
+Use the same full-face glue coat, drying time and overhang of 8 cm. The same child holds the half on the table under a heavy book and pushes the free end down until a crease appears. The effort is a rating from 1 to 3 and each middle is creased once. The younger challenge lets the creased end go and compares how far it hangs below the table top, because the table edge fixes the place of the crease. The unbent ends of C serve the 4 cm challenge. An earlier version lifted 8 × 8 cm squares by only 1 cm. A slight bend like that need not follow the same order as a crease, and it needed an adult to hold the ruler.
+
+The 34 × 18 cm panel gives three pieces along the channels and three across them. The layout works for channels along either side of the panel.
 
 ## 📐 Geometry
 
-The model measures aligned 8 × 8 cm faces and a total thickness of 0.564 cm in each pair. The flute sheets touch their liners at crests and troughs. The checked directions relative to the line from held edge to lifted edge are 0°/0°, 0°/90° and 90°/90°. Thicknesses illustrate a thin single-wall board. Strength, effort and child accessibility still need a physical trial.
+The model measures aligned 16 × 6 cm faces and a total thickness of 0.564 cm in each pair, with the line halfway at 8 cm. The flute sheets touch their liners at crests and troughs. The channel directions of the lower and upper layer relative to the short side are 90°/90°, 90°/0° and 0°/0°. Thicknesses illustrate a thin single-wall board. Effort, drying time and child accessibility still need a physical trial.
 
 ## 🧰 Sources and supplies
 
-- Board bends differently with flute orientation. The household comparison keeps dimensions and layer count fixed and observes a small hand-applied bend. [Four-point bending study abstract on Crossref](https://api.crossref.org/works/10.1002/pts.2471)
 - An adult cuts clean, dry cardboard with scissors. Use labelled school glue suitable for cardboard.
 - Reuse an uncreased section of a single-wall packaging box. Estimated consumables are CZK 30–40 when buying a whole glue stick, with a lower shared cost. Scissors, a ruler and pencil are household tools.
 
 ## 🔬 Checked science
 
-- How easily corrugated board bends depends on the direction of the board.[^1] The source tests C-flute board bent at several angles to the machine direction. Its abstract does not say which direction is the flute direction, so it supports only that the angle matters.
-- Along the flutes the board folds between them; across them every flute must bend: unable to verify. No source read states this mapping, so it stays on the card as the family's reading of the test and not as a checked fact.
+- Corrugated cardboard bends easily along its channels and resists bending across them.[^1]
+- In A the crease has to squash the channels, in C it runs between them: follows from the direction of the channels in the pairs. The source gives the direction, not the crushing of the walls. The rank of the mixed pair B is left to the test.
+- A bamboo mat rolls up between its sticks: an everyday observation with the same geometry, no source read.
 
 ## 📝 Changelog
 
+- **v3.0** — Add a simpler start and a link to *Box-section jib*. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Layered cardboard* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.
 - **v1.1** — Replace inaccessible sources for *Layered cardboard* and update the supporting notes.
@@ -28,4 +31,4 @@ The model measures aligned 8 × 8 cm faces and a total thickness of 0.564 cm in 
 - **v1.0** — Reuse shared 3D helpers for world-space bounding-box measurements.
 - **v1.0** — Introduce *Layered cardboard* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
-[^1]: Experimental and numerical performance of corrugated fibreboard at different orientations under four-point bending test, Packaging Technology and Science, Wiley (abstract read from the Crossref record because the publisher page blocks scripts). <https://api.crossref.org/works/10.1002/pts.2471>. "the 90° sample had the highest bending stiffness with the lowest maximum bending force while the 0° sample had the opposite." Fetched 2026-12-15.
+[^1]: Lab 02 Introduction to cardboard prototyping, EP1000 course worksheet. <https://rdorville.github.io/EP1000/worksheets/Lab02_Introduction_to_cardboard_prototyping.pdf>. "it bends easily in one direction but is extremely resistant to bending in the other." Fetched 2026-12-24.

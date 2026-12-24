@@ -1,10 +1,11 @@
 """Build a tabletop hydraulic gripper and check its three positions.
 
-Purpose: Give the lab opening a dimensioned view of two connected oral dispensers, a fixed box and a paper ball.
+Purpose: Give the lab opening a dimensioned view of two connected oral dispensers, a paper thumb, a
+    paper hand on a fixed box and a ball.
 Scope: Read centimetres and millilitres from out/geometry.json. Check the routes and available plunger travel from
     the open grip through contact and back. The model describes rigid geometry and ideal liquid displacement.
 Usage: Run make model hydraulic-hand or make render hydraulic-hand from the project root.
-Outputs: Populate the shared Blender scene with the gripper at first contact and log the fit and travel.
+Outputs: Populate the shared Blender scene with the open gripper and log the fit and travel.
 Failure: Raise ValueError before export on a short hose, mismatched parts, blocked travel or an unreachable ball.
 Used by: The shared Blender studio for model checks and illustrated editions.
 """
@@ -95,6 +96,67 @@ def _hose(name, path, radius, finish, *, wall=0):
         thickness.offset = -1
 
 
+def _card(name, outline, offset, finish):
+    """Give a flat paper outline its thickness along the offset."""
+    n = len(outline)
+    vertices = [*outline, *(tuple(a + b for a, b in zip(point, offset)) for point in outline)]
+    faces = [tuple(range(n)), tuple(range(2 * n - 1, n - 1, -1))]
+    faces.extend((i, i + n, (i + 1) % n + n, (i + 1) % n) for i in range(n))
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], faces)
+    mesh.update()
+    mesh.materials.append(finish)
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    return obj
+
+
+def _hand(d, edge, y, finish, joint):
+    """Lay the paper hand on the lid and fold its four fingers down the side of the box."""
+    _, depth, top = d["box"]
+    sheet, hang = d["card_thickness"], d["finger_hang"]
+    knuckle = d["finger_slit"] - hang
+    wrist = d["hand_length"] - hang
+    if d["hand_length"] - hang > d["box"][0] or hang >= top:
+        raise ValueError("The paper hand must lie on the box with its fingers above the tray")
+    half, cuff = depth / 2, d["wrist_width"] / 2
+    palm = [(knuckle, -half), (wrist - 2.5, -half), (wrist, -cuff), (wrist, cuff), (wrist - 2.5, half), (knuckle, half)]
+    _card("Paper palm", [(edge + x, y + v, top) for x, v in palm], (0, 0, sheet), finish)
+    finger, slit, tip = depth / 4, 0.06, 0.5
+    fronts = []
+    for i in range(4):
+        low, high = y - half + i * finger + slit, y - half + (i + 1) * finger - slit
+        lid = [(edge - sheet, low), (edge + knuckle, low), (edge + knuckle, high), (edge - sheet, high)]
+        _card("Paper finger on the lid", [(x, v, top) for x, v in lid], (0, 0, sheet), finish)
+        end = top - hang
+        side = [(low, top), (low, end + tip)]
+        side.extend((low + tip * (1 - cos(a * pi / 12)), end + tip * (1 - sin(a * pi / 12))) for a in range(1, 7))
+        side.extend((high - tip * (1 - sin(a * pi / 12)), end + tip * (1 - cos(a * pi / 12))) for a in range(7))
+        side.append((high, top))
+        fronts.append(_card("Paper finger on the side", [(edge, v, z) for v, z in side], (-sheet, 0, 0), finish))
+        middle = (low + high) / 2
+        for x in (0.75, knuckle):
+            box("Drawn joint", (edge + x, middle, top + sheet), (0.1, finger * 0.62, 0.02), joint, 0.005)
+        box("Drawn joint", (edge - sheet, middle, top - 1.1), (0.02, finger * 0.62, 0.1), joint, 0.005)
+    return fronts
+
+
+def _thumb(d, pad, y, finish, joint):
+    """Fold the paper thumb over the edge of plunger B so its tail lies above the shaft."""
+    width, face, tail = d["thumb"]
+    sheet = d["card_thickness"]
+    top = d["axis_height"] + d["pad_radius"]
+    if top - face <= 0 or top < d["axis_height"] + d["bore"] / 2 + d["barrel_wall"]:
+        raise ValueError("The thumb must clear the tray and the barrel")
+    low, high = y - width / 2, y + width / 2
+    front = [(pad, low, top - face), (pad, high, top - face), (pad, high, top), (pad, low, top)]
+    _card("Paper thumb on the plunger", front, (sheet, 0, 0), finish)
+    flat = [(pad + sheet, low, top), (pad + sheet, high, top), (pad - tail, high, top), (pad - tail, low, top)]
+    _card("Paper thumb tail", flat, (0, 0, sheet), finish)
+    for x in (0.7, 2):
+        box("Drawn joint", (pad - x, y, top + sheet), (0.1, width * 0.62, 0.02), joint, 0.005)
+
+
 def _bounds(obj):
     """Find the world bounds of the checked assembly part."""
     bpy.context.view_layer.update()
@@ -104,7 +166,7 @@ def _bounds(obj):
 
 
 def assemble() -> None:
-    """Check hose overlap and three grip poses, then render the contact pose."""
+    """Check hose overlap and three grip poses, then render the open pose."""
     d = dimensions()
     tray_w, tray_d = d["tray"]
     z = d["axis_height"]
@@ -142,6 +204,8 @@ def assemble() -> None:
     tape = material("Yellow masking tape", (0.96, 0.73, 0.24), (12, 12, 12), 0.004)
     paper = material("Crumpled ivory paper", (0.92, 0.86, 0.64), (14, 14, 14), 0.048)
     tray_finish = material("Slate blue plastic", (0.13, 0.26, 0.35), (4, 4, 4), 0, 0.23)
+    robot = material("Mint paper", (0.27, 0.62, 0.50), (14, 14, 14), 0.006)
+    joint = material("Dark ink", (0.03, 0.2, 0.18), (1, 1, 1), 0)
     spill_tray = molded_basin(tray_w, tray_d, 0.36, 0.22, 0.75, 1.8, tray_finish)
     spill_tray.location.z = -0.36
 
@@ -149,13 +213,22 @@ def assemble() -> None:
     if not all(isclose(2 * radius, d["bore"], abs_tol=0.00001) for _, radius in barrels):
         raise ValueError("Both plunger seals must fit the matching bores")
     open_pad = zero + d["plunger_length"]
-    box_x = open_pad + d["start_gap"]
-    width, depth, height = d["box"]
-    jaw = box("Fixed jaw", (box_x + width / 2, half_space, height / 2), d["box"], fixed, 0.05)
-    box("Box lid", (box_x + width / 2, half_space, height - 0.12), (width, depth, 0.23), fixed, 0.04)
-    box("Box tape on the tray", (box_x + width - 0.3, half_space, 0.025), (2, depth, 0.045), tape, 0.015)
+    sheet = d["card_thickness"]
+    thumb_front = open_pad + sheet
+    fingers = thumb_front + d["start_gap"]
+    box_x = fingers + sheet
+    width, depth, box_height = d["box"]
+    jaw = box("Fixed jaw", (box_x + width / 2, half_space, box_height / 2), d["box"], fixed, 0.05)
+    box("Box lid", (box_x + width / 2, half_space, box_height - 0.12), (width, depth, 0.23), fixed, 0.04)
+    box("Box tape on the tray", (box_x + width - 0.3, half_space, 0.025), (2, depth + 1.2, 0.045), tape, 0.015)
+    fronts = _hand(d, box_x, half_space, robot, joint)
+    touch = min(_bounds(front)[0][0] for front in fronts)
+    if _bounds(jaw)[0][0] <= touch or not isclose(touch, fingers, abs_tol=0.002):
+        raise ValueError("The ball must meet the paper fingers")
     ball_r = d["ball_diameter"] / 2
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=3, radius=ball_r, location=(box_x - ball_r, half_space, ball_r))
+    bpy.ops.mesh.primitive_ico_sphere_add(
+        subdivisions=3, radius=ball_r, location=(fingers - ball_r, half_space, ball_r)
+    )
     ball = bpy.context.object
     ball.name = "Crumpled paper ball"
     for v in ball.data.vertices:
@@ -164,15 +237,16 @@ def assemble() -> None:
     bpy.context.view_layer.update()
     ball.dimensions = (2 * ball_r,) * 3
     bpy.context.view_layer.update()
-    ball.location.x += _bounds(jaw)[0][0] - _bounds(ball)[0][1]
+    ball.location.x += touch - _bounds(ball)[0][1]
     ball.location.z -= _bounds(ball)[2][0]
     ball.data.materials.append(paper)
     (xmin, xmax), _, (bottom, top) = _bounds(ball)
-    contact = xmin - open_pad
+    contact = xmin - thumb_front
     area = pi * barrels[1][1] ** 2
     if not (
         0 < contact < d["plunger_length"]
         and box_x + width < tray_w / 2
+        and top < box_height
         and half_space + depth / 2 < tray_d / 2
         and bottom < z < top
         and isclose(xmax - xmin, d["ball_diameter"], abs_tol=0.01)
@@ -182,41 +256,51 @@ def assemble() -> None:
             "The paper ball and box must fit in the tray and line up with the pad."
         )
 
-    for label, stroke in (("At rest", 0), ("Press A", contact), ("Press B", 0)):
+    for label, stroke in (
+        ("At rest", 0),
+        ("Press A", contact),
+        ("Pull A", 0),
+        ("Smaller ball", d["start_gap"] - d["challenge_ball"]),
+    ):
         transfer = stroke * area
         left = zero + (d["input_ml"] - transfer) / area
         right = zero + stroke
         if not (zero <= left < end - 0.25 and zero <= right < end - 0.25):
             raise ValueError("Both seals must stay inside their barrels")
-        gap = box_x - (right + d["plunger_length"])
-        print(f"{label}: gap {gap:.2f} cm; moving pad travel {stroke:.2f} cm; transferred water {transfer:.2f} ml.")
+        gap = fingers - (right + d["plunger_length"] + sheet)
+        print(
+            f"{label}: gap {gap:.2f} cm; moving pad travel {stroke:.2f} cm; A reads {d['input_ml'] - transfer:.2f} ml."
+        )
 
     for name, y, volume, finish in (
-        ("A", -half_space, d["input_ml"] - contact * area, orange),
-        ("B", half_space, contact * area, dark),
+        ("A", -half_space, d["input_ml"], orange),
+        ("B", half_space, 0, dark),
     ):
         seal = zero + volume / area
-        _cylinder("Visible water", (zero + seal) / 2, y, z, seal - zero, d["bore"] / 2 - 0.015, water)
+        if volume:
+            _cylinder("Visible water", (zero + seal) / 2, y, z, seal - zero, d["bore"] / 2 - 0.015, water)
         _cylinder("Rubber seal", seal + 0.10, y, z, 0.20, d["bore"] / 2 - 0.01, dark)
         pad_x = seal + d["plunger_length"]
         shaft = pad_x - 0.20 - seal
         box("Plunger ribs", (seal + shaft / 2, y, z), (shaft, 0.38, 0.38), finish, 0.07)
         pad = _cylinder("Plunger pad " + name, pad_x - 0.10, y, z, 0.2, d["pad_radius"], finish)
-        if name == "B" and not isclose(_bounds(pad)[0][1], xmin, abs_tol=0.003):
-            raise ValueError("The rendered pad should reach the paper ball")
+        if name == "B":
+            if not isclose(_bounds(pad)[0][1], open_pad, abs_tol=0.003):
+                raise ValueError("The thumb must sit flat on the plunger at the start")
+            _thumb(d, open_pad, y, robot, joint)
         # Follow the barrel from the tray, over the plastic and back to the tray.
-        x = lip + 2.4
         radius = d["bore"] / 2 + d["barrel_wall"] + 0.02
         profile = [(y - 1.35, 0.025), (y - radius, z)]
         profile.extend((y + radius * sin(i * pi / 32), z + radius * cos(i * pi / 32)) for i in range(-15, 16))
         profile.extend([(y + radius, z), (y + 1.35, 0.025)])
-        vertices = [(x + dx, py, pz) for py, pz in profile for dx in (-0.35, 0.35)]
-        faces = [(i, i + 1, i + 3, i + 2) for i in range(0, len(vertices) - 2, 2)]
-        mesh = bpy.data.meshes.new("Tape wrap")
-        mesh.from_pydata(vertices, [], faces)
-        mesh.update()
-        mesh.materials.append(tape)
-        bpy.context.collection.objects.link(bpy.data.objects.new("Tape wrap", mesh))
+        for x in (lip + 1, lip + 4.9):
+            vertices = [(x + dx, py, pz) for py, pz in profile for dx in (-0.35, 0.35)]
+            faces = [(i, i + 1, i + 3, i + 2) for i in range(0, len(vertices) - 2, 2)]
+            mesh = bpy.data.meshes.new("Tape wrap")
+            mesh.from_pydata(vertices, [], faces)
+            mesh.update()
+            mesh.materials.append(tape)
+            bpy.context.collection.objects.link(bpy.data.objects.new("Tape wrap", mesh))
         bpy.ops.object.text_add(location=(0.2, y - 1.9, 0.015))
         letter = bpy.context.object
         letter.data.body = name
