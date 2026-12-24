@@ -6,15 +6,19 @@ Use this guide when you revise or write more than a few labs, alone or with agen
 
 A script costs seconds of computer time. An agent that does the same work costs thousands of tokens and sometimes makes a new mistake. Give people and agents only what needs judgement.
 
-| Work                                                       | Who does it                                                |
-| ---------------------------------------------------------- | ---------------------------------------------------------- |
-| Label font, dashed strokes, supply pictures                | `.venv/bin/python tools/repair.py <lab> …`                 |
-| Faults in labels, hands, fonts, ages, trail, supplies      | `.venv/bin/python tools/artwork.py check <lab> …`          |
-| Shared symbols after a symbol changed                      | `.venv/bin/python tools/artwork.py sync <lab> …`           |
-| Geometry, clearances, page count, both languages           | `make model <lab>` and `make lab <lab>`                    |
-| Small, packed sheets of pages or drawings to look at       | `.venv/bin/python tools/look.py <lab> pages` or `drawings` |
-| Age a child can keep, clear steps, cause, play, true hands | A person or an agent with eyes on the page                 |
-| A new claim about nature                                   | A person or an agent who fetches and reads the source      |
+| Work                                                       | Who does it                                                 |
+| ---------------------------------------------------------- | ----------------------------------------------------------- |
+| Label font, dashed strokes, supply pictures                | `.venv/bin/python tools/repair.py <lab> …`                  |
+| Faults in labels, hands, fonts, ages, trail, supplies      | `.venv/bin/python tools/artwork.py check <lab> …`           |
+| Shared symbols after a symbol changed                      | `.venv/bin/python tools/artwork.py sync <lab> …`            |
+| Geometry, clearances, page count, both languages           | `make model <lab>` and `make lab <lab>`                     |
+| Small, packed sheets of pages or drawings to look at       | `.venv/bin/python tools/look.py <lab> pages` or `drawings`  |
+| Step pictures composed from shared symbols                 | a short script with `tools/drawing.py`                      |
+| One hand exchanged in a finished drawing                   | `.venv/bin/python tools/swap_hand.py <lab>/<drawing>`       |
+| Pages that do not fit on the hosted build                  | `make ubuntu` or `make ubuntu LABS="<lab> …"`, needs Docker |
+| Shared hands made again or a new pose                      | [tools/hands](../tools/hands/README.md)                     |
+| Age a child can keep, clear steps, cause, play, true hands | A person or an agent with eyes on the page                  |
+| A new claim about nature                                   | A person or an agent who fetches and reads the source       |
 
 Follow these rules when you add automation.
 
@@ -57,9 +61,20 @@ Every call reads the whole conversation again. The first 75,000 tokens are rules
 4. **Work.** One fresh agent owns one lab folder. It edits no shared file and reports what it needs in a fixed structure.
 5. **Review.** A fresh agent takes five finished labs. It looks at the pictures before it reads the texts, repairs what it confirms and names patterns seen in two or more labs.
 6. **Integrate.** One lead applies the reported shared texts by script, adds symbols, builds the chapters, runs the tests and records what stays open. Workers hand over changed outline and play texts as data, not as prose.
-7. **Learn.** Put each confirmed pattern into the brief, the owning guide and, where it can be measured, a check. Recheck the labs that were finished before.
+7. **Learn.** Put each confirmed pattern into the owning guide, the brief and, where it can be measured, a check. Recheck the labs that were finished before.
 
-The local helpers of the current rollout are in `.private/rollout/`. `BRIEF2.md` is the brief, `startpack.py` makes the packs, `mkwave.py` writes the wave, `shared.py` applies outline and play texts and `done.txt` lists the finished labs. When a rule in a guide changes, change the brief in the same step.
+Keep the brief, the start packs, the queue and the helper scripts of a wave in `.private/`. They serve that wave only. Build the brief from the guides, so it can be written again at any time. When a rule in a guide changes, change the brief in the same step.
+
+## 🚦 Hand a large change to CI
+
+In December 2026 every check passed on a Mac, yet 59 of 2,292 typesettings failed on Ubuntu, most of them English illustrated pages. These rules come from that repair.
+
+- Typeset all languages and editions on Ubuntu before the push with `make ubuntu`. It takes minutes, because it reuses finished renders and names the labs that have none. A failed CI run takes hours.
+- When many labs run over by a hair, repair the shared fitting in `tools/typeset.py` with a test. Do not shorten labs one by one.
+- Change `tools/studio.py` and the shared scene modules only for a good reason. They belong to the fingerprint of every render, so one edit makes CI draw all labs again.
+- Read the log before you raise a limit. Separate slow work, a slow package mirror and a fault in the source, because each needs a different repair.
+- Measure one slow step alone before and after you speed it up. State the real saving, also when it is small.
+- Keep the results of finished work when a job fails, so the next run continues from them.
 
 ## 🎯 Keep the quality
 
@@ -100,4 +115,4 @@ panels: [blocks, search]
 - Use it for rigid parts such as boxes, bars and sheets. Draw thread, water, bent paper and faces by hand.
 - Words stay in `langs/`. A description holds no sentence, so every language shares it.
 
-Before a new session writes many drawings by hand, check whether the description covers them.
+Try it with `.venv/bin/python tools/storyboard.py tools/storyboards/ruler-seesaw.yaml`. The pictures go to `.temp/storyboard/` and change no lab.

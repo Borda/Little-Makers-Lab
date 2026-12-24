@@ -1,0 +1,34 @@
+# One description, many outputs. Lengths in cm: x right, y away from the reader, z up.
+# $name reads content/labs/<lab>/dimensions.yaml, so a length has one home.
+lab: ruler-seesaw
+parts:
+  pencil: { shape: bar, size: [0.81, $pencil_length, $pencil_height], color: red }
+  tape-near: { shape: box, size: [$tape_length, $tape_width, 0.1], color: tape, wraps: pencil }
+  tape-far: { shape: box, size: [$tape_length, $tape_width, 0.1], color: tape, wraps: pencil }
+  ruler: { shape: box, size: [31, $width, $thickness], color: wood, rests: pencil, ticks: 1 }
+  line: { shape: box, size: [$tape_width, 3, 0.05], color: tape, rests: ruler, mark: x }
+  twin-low: { shape: box, size: [$block, $block, $block], color: blue, rests: ruler, tag: true }
+  twin-high: { shape: box, size: [$block, $block, $block], color: blue, rests: twin-low }
+  single: { shape: box, size: [$block, $block, $block], color: blue, rests: ruler, tag: true }
+steps:
+  - id: tape
+    add: { pencil: [0, 0], tape-far: [0, 7], tape-near: [0, -7] }
+    act: { verb: press, part: tape-near, arm: left }
+  - id: balance
+    add: { ruler: [-2.5, 0] }
+    tilt: { ruler: 2.6 }
+  - id: slide
+    move: { ruler: [0, 0] }
+    tilt: { ruler: 0 }
+    act: { verb: pinch, part: ruler, side: right }
+  - id: line
+    add: { line: [0, -0.5] }
+  - id: blocks
+    add: { twin-low: [-3, 0], twin-high: [0, 0], single: [3, 0] }
+    tilt: { ruler: 2.6 }
+    measure: [[line, twin-low], [line, single]]
+  - id: search
+    move: { single: [6, 0] }
+    tilt: { ruler: 0 }
+    act: { verb: shift, part: single }
+panels: [tape, slide, blocks, search]

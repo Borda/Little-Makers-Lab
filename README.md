@@ -232,11 +232,11 @@ The [Build book workflow](.github/workflows/build-book.yaml) runs pytest on pull
 | Illustrated | Chapter in `content/chapters/` | One archive with all translations | `make chapter vehicles LANG_CODE=cs` |
 | Illustrated | Language in `editions.txt`     | Original and compact books        | `make illustrated LANG_CODE=en`      |
 
-The workflow caches uv downloads and pre-commit environments. Illustrated jobs restore the latest available PNGs and manifests for their chapter, then verify each requested image before reuse. A chapter that fails or reaches its two-hour rendering limit still saves its finished images, so rerun the failed jobs to continue from them. These caches exclude Blender scenes and published PDFs.
+The workflow caches uv downloads and pre-commit environments. Illustrated jobs restore the latest available PNGs and manifests for their chapter, then verify each requested image before reuse. A chapter that fails or reaches its two-hour rendering limit still saves its finished images, so rerun the failed jobs to continue from them. A cancelled job saves nothing, so let a run finish before you push again. These caches exclude Blender scenes and published PDFs.
 
 Each chapter job reads the languages from `make list FORMAT=json`. It renders once in Czech and typesets later editions with `REUSE_RENDERS=1`. A missing or stale image stops that pass. The artifact `chapter-<slug>-illustrated` contains `<language>/chapter-<slug>.pdf` for every enabled language. A full run saves each chapter body with lossless pictures before applying JPEG compression and adding standalone page numbers and contents to the chapter download. One assembly job per language combines the bodies with shared artwork, adds navigation and verifies the illustrated book without TeX or Blender. The same job creates the compact copy and uploads separate `book-<language>-illustrated` and `book-<language>-compact` artifacts.
 
-Each build checks page size, artwork, lab bookmarks and links from the chapter map and contents. Up to ten illustrated chapters render at once. Each vector job checks all the chapter exports while assembling the book and uploads only the book.
+Each build checks page size, artwork, lab bookmarks and links from the chapter map and contents. Up to 18 illustrated chapters render at once. Each vector job checks all the chapter exports while assembling the book and uploads only the book.
 
 For a focused run, open **Actions → Build book → Run workflow**. Enter a language code such as `en` for one vector book or a chapter slug such as `vehicles` for one illustrated chapter in all enabled languages without building the vector books. Leave both fields empty to build everything. Use `make list` to see valid chapter names.
 
@@ -381,7 +381,7 @@ Put the Blender model and any generator for drawings calculated from measurement
 
 Keep `build/`, lab `out/`, `drawings/generated/`, Blender scenes, TeX intermediates, PDFs, photos and raster previews local. Preserve original pilot editions in each lab’s `samples/` for comparison. A clean checkout can build without these files.
 
-Use `.private/` for drafts and coordination, `.references/` for uploads and downloads, `.temp/` for scratch work and `.reports/` for verification reports. Maintain local-only patterns in [.gitignore](.gitignore).
+Everything needed to continue the project is in Git, starting with the [aims and settled decisions](docs/decisions.md). Use `.private/` for drafts and coordination, `.references/` for uploads and downloads, `.temp/` for scratch work and `.reports/` for verification reports. Maintain local-only patterns in [.gitignore](.gitignore).
 
 ### Lab history
 

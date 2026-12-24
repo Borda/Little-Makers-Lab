@@ -163,10 +163,59 @@ Follow [the writing guide](writing.md) for voice, explanations and curiosity. Ad
   - Write each adult sentence as an instruction that makes sense without the README. Name the part in every stop rule.
   - Read the title and the question together. Rename the lab before reserving its slug if the title answers the question.
   - Look at every supply picture on the built page. The check reports a missing picture, never a wrong one.
+- Walk through the text again with the [questions that reviews keep raising](#questions-that-reviews-keep-raising). [Short cards for ages 4–6](#short-cards-for-ages-46) and [knots and circuits](#knots-and-circuits) need extra care.
 - Fill a sheet to cut out. Make the parts as large as the page allows while the model stays stable, solid and easy to handle. Keep the calibration square and remeasure the model after a change.
 - Set `next` in `meta.yaml` to one related lab and write `next` in each language as one short reason to go on. Link by a shared cause, tool or question. The lab must still work for a child who never opens the next one.
 
 Use the shared emoji in translations. For a fixed symbol in TeX, write `\labicon{phases/predict}` to use [the prediction drawing](../content/guide/phases/predict.svg). Each symbol has one SVG under `content/guide/<group>/` and one matching entry in [the emoji map](../tools/typeset.py). Link the SVG directly in Markdown. The builder prepares the vector PDF for XeLaTeX.
+
+### Questions that reviews keep raising
+
+Reviewers of 573 labs found these gaps again and again. Go through them before the proof.
+
+**Before the test**
+
+- How is each tool loaded or held before its first use? Do the tape, the guess and the tools lie ready before anything is held up, wet, melting or timed?
+- Does every noun in a step have a supply, an earlier sentence or an adult sentence that makes, cuts, letters or lays it out? Who cuts each length?
+- Does every counted piece have a step that uses it? Are enough parts left for each challenge and for the comparison?
+- Does a part that is taken off have a named place to lie, the same in text and picture?
+
+**During the test**
+
+- Does every row of the table have its setting and a sentence that fills it? What is emptied, dried or put back before the next row?
+- Which two places does the ruler touch, and can the difference really show there?
+- When only one orientation, spacing or order works, does the text say so too? Name a side by something the child sees, because left and right can mean the hands.
+- Does the picture leave the result open? Give example values that differ from it and equal marks in all rows.
+
+**After the test**
+
+- Work out both results of every challenge and of the `easier` start. The child must be able to produce both, and they must differ enough to see.
+- Does the challenge name what to reset, every part that moves and the number of runs?
+- Do the printed minutes cover the build, the longest runs and the waits?
+
+**Across the lab**
+
+- Does every fold, flap or lip leave holes, windows and paths free? Let the model raise an error when it does not.
+- Is each mark, letter and colour on a part the same in the opening, the render and every later picture?
+- Do Czech and English agree field by field, supplies and table rows included?
+- Is each limit from `dimensions.yaml` and the README also on the page? Does each quoted source cover every number and name in its sentence?
+
+### Short cards for ages 4–6
+
+A trial of five new labs had twice as many words as a young child can follow. Keep these limits.
+
+- Use one idea, one change and two settings. Add a third only when it needs no new explanation.
+- Write four steps with at most two sentences of ten words each, and at most 55 Czech words in all. Keep the question within 14 words and the explanation within 35.
+- When a test needs more words, drop a setting, a repeat or a rule. Never drop the safety.
+- Let the child answer in one way: point, stand a toy by the guess or draw one mark. Ask for no reading, units or written table.
+- Prefer large movements, big things and results a child can see, hear or feel at once. Start from a toy, an animal, a race or a riddle.
+- Plan at most about 20 minutes. Use nothing that fits wholly into a mouth, no cord near a neck, no bag over a head, no glass and no hot water.
+
+### Knots and circuits
+
+- **Knots** suit ages 7–12 unless a younger child can honestly tie them. Use two cords of different colours, about 5 mm thick. Draw one large picture for each crossing from the same side, and interrupt the lower cord where the upper one passes. Show the finished knot loose and then tight. Rebuild it from the pictures alone and compare it with a source, because one wrong crossing gives a knot that slips.
+- Pull a knot by hand only, near the ground or on a table. Never tie one around a neck, body or limb, and never climb or hang on it.
+- **Circuits** agree in both editions: battery in or out, loop open or closed, bulb lit or dark. A child may join insulated clips only with a bulb in series and one 1.5 V cell. An adult wires the bulb and inserts the battery.
 
 ## 📐 Set the facts and build the model
 
@@ -194,6 +243,7 @@ Run the [demonstration](#design-for-an-audience) from the printed page. Can the 
 4. [Add the lab to its chapter](../README.md#assemble-a-chapter) after the standalone proofs pass. Record the edition, proof path, checks and unresolved limits once. Reuse valid lab and pilot proofs. Report pending print and family trials explicitly.
 5. When a chapter is ready, run `make chapter <chapter>` and the same command with `VECTOR=1`. Verify its age totals, map, readings, links and contents. Inspect affected pages at print size. Compare affected lab bodies with their standalone proofs. Chapter headers, page numbers and navigation depend on the export.
 6. At final assembly or for book-wide changes, use `make cs` and `make cs VECTOR=1`. Check the book map, chapter boundaries, contents, internal links and physical numbering. Confirm that lab bodies agree with the standalone and chapter exports, allowing for contextual navigation. Run `make lint` on a settled checkout. Use `make en` when producing an English edition.
+7. Before a push that changes many labs or a shared template, typeset every changed lab in both languages and both editions. Czech proofs alone miss English lines that run over. Fonts and TeX differ on the Ubuntu runner, so run `make ubuntu LABS="<lab> …"` too.
 
 For a failure, isolate the smallest responsible page, lab or section. Fix the source, verify the local output and repeat the affected integration check. Use `PAGES=2-3` for selected lab pages. Keep logs and page images local and report only results and actionable exceptions. Avoid sending entire PDFs or repeated successful logs for review.
 

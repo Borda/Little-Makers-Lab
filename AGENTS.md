@@ -1,6 +1,6 @@
 # Resuming the project
 
-Read `.private/MASTER.md` for context when available. Treat historical proposals and unverified assumptions as background. Update the handoff after significant project changes.
+Read [the aims and settled decisions](docs/decisions.md) first. Git holds everything needed to continue. `.private/MASTER.md` adds private history when available. Treat historical proposals and unverified assumptions as background.
 
 - Communicate with the family in Czech unless they request another language. Preserve the family credit **Borovec et al.**
 - Use English for project documentation, code, file names and directory names.
@@ -9,7 +9,7 @@ Read `.private/MASTER.md` for context when available. Treat historical proposals
 - Keep `OUTLINE.md` as the English translation of `content/langs/outline.cs.md`. Preserve the numbered chapter symbols. Show actual distinct guide counts from each chapter manifest in both summary tables. Keep selection targets in the introductory prose.
 - List experiments in the same order in both outlines. Give each experiment one bullet with its **bold name** followed by one sentence describing what the child will try or observe.
 - Keep at least 20 distinct ideas per chapter, with no upper limit while each idea stays distinct. Select at least 20 guides per chapter, with at least 22 for Outdoor survival skills. Check neighbouring chapters before adding an idea. Growing the number of labs is welcome; avoid oversampling. Replace a lab only when another lab already shows the same phenomenon in the same way. Keep or add a close relative when it takes an opposite or creative approach to the phenomenon, or uses very different materials or tools, so a child who lacks one set of supplies can still try the idea. A change of size or a minor material swap alone belongs in 🚀 Improve. The aims behind every choice: teach children nature science, keep them busy and teach playfully, and collect inspiration. Keep the outline totals, README and private appendix in sync. After the standalone proofs pass and the lab joins its chapter, place a plain ✓ before its bold name in both outlines, as in `- ✓ **Ruler seesaw** – …`. Keep pending ideas unmarked. This denotes implementation only.
-- Keep coordination and working documents in `.private/`, and uploads and downloaded references in `.references/`. Keep both directories out of version control. Maintain ignore rules in `.gitignore` only.
+- Keep coordination and working documents in `.private/`, and uploads and downloaded references in `.references/`. Keep both directories out of version control. Write each lasting rule, decision or open check into the versioned guide that owns the subject, as [what belongs in Git](docs/decisions.md#-what-belongs-in-git) describes. Never make a versioned file depend on a private one. Maintain ignore rules in `.gitignore` only.
 
 > Do not commit without an explicit user instruction.
 

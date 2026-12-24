@@ -11,7 +11,7 @@ ifneq ($(wildcard /Library/TeX/texbin/xelatex),)
 export PATH := $(PATH):/Library/TeX/texbin
 endif
 
-.PHONY: install lint test docs docs-serve cs en book list illustrated translation $(SELECT_TARGETS)
+.PHONY: install lint test ubuntu docs docs-serve cs en book list illustrated translation $(SELECT_TARGETS)
 install:
 ifeq ($(OS),Windows_NT)
 	@echo Skipping installation on Windows.
@@ -21,6 +21,10 @@ endif
 
 test:
 	@"$(PYTHON)" -m pytest -q
+
+# Typeset labs as the hosted build does, e.g. make ubuntu LABS="paper-bridge cable-car". Needs Docker.
+ubuntu:
+	@sh tools/ubuntu/check.sh $(LABS)
 
 lint:
 	@"$(PYTHON)" -m pre_commit run --all-files --show-diff-on-failure
@@ -51,7 +55,7 @@ ifneq ($(words $(MAKECMDGOALS)),2)
 $(error Choose one name after $(firstword $(MAKECMDGOALS)). See make list)
 endif
 export SELECTOR := $(word 2,$(MAKECMDGOALS))
-ifneq ($(filter install lint test docs docs-serve cs en book list illustrated translation $(SELECT_TARGETS),$(SELECTOR)),)
+ifneq ($(filter install lint test ubuntu docs docs-serve cs en book list illustrated translation $(SELECT_TARGETS),$(SELECTOR)),)
 $(error Reserved name. See make list)
 endif
 .PHONY: $(SELECTOR)

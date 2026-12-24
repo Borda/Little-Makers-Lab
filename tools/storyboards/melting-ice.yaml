@@ -1,0 +1,16 @@
+lab: melting-ice
+parts:
+  tray: { shape: box, size: [14, 12, 0.8], color: metal }
+  board: { shape: box, size: [14, 12, 1.6], color: wood }
+  ice-tray: { shape: box, size: [3, 3, 3], color: ice, rests: tray }
+  ice-board: { shape: box, size: [3, 3, 3], color: ice, rests: board }
+steps:
+  - id: touch
+    add: { tray: [-9, 0], board: [9, 0] }
+    act: { verb: touch, part: tray, also: board }
+  - id: place
+    add: { ice-tray: [0, 0], ice-board: [0, 0] }
+    act: { verb: place, part: ice-tray, also: ice-board, who: adult }
+  - id: watch
+    note: [sections/observe, actions/wait]
+panels: [touch, place, watch]
