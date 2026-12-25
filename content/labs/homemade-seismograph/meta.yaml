@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: homemade-seismograph
 views:
-  preview: { position: [8, -51, 22], target: [0, 0, 9], scale: 42, size: [1440, 880] }
-  lab: { position: [6, -55, 19], target: [0, 0, 9], scale: 46, size: [1440, 750] }
-minutes: 45
+  preview: { position: [8, -51, 22], target: [0, 0, 9], scale: 50, size: [1440, 880] }
+  lab: { position: [6, -55, 19], target: [0, 0, 9], scale: 54, size: [1440, 750] }
+minutes: 40–80
 age: 7–12
 next: fault-road
 difficulty: medium

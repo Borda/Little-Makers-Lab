@@ -1,21 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 95" stroke-linecap="round" stroke-linejoin="round">
-  <title>Covered counts 0 and visible counts 1, so six is 0110</title>
-  <rect x="23" y="4" width="189.6" height="63.2" rx="2" fill="#FFE3AD"/>
-  <path d="M212.60000000000002 4V67.2H23V64.83H210.23000000000002V4Z" fill="#EFC98A"/>
-  <path d="M70.4 4V67.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M117.80000000000001 4V67.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M165.20000000000002 4V67.2" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <rect x="23" y="4" width="189.6" height="63.2" rx="2" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
-  <rect x="26.95" y="11.9" width="39.5" height="47.4" rx="1" fill="#D86745"/>
-  <path d="M66.45 11.9V59.300000000000004H26.95V56.93000000000001H64.08V11.9Z" fill="#BD5233"/>
-  <rect x="26.95" y="11.9" width="39.5" height="47.4" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
-  <text data-role="part" x="94.1" y="47.845" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33.97">4</text>
-  <text data-role="part" x="141.5" y="47.845" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="33.97">2</text>
-  <rect x="169.15" y="11.9" width="39.5" height="47.4" rx="1" fill="#D86745"/>
-  <path d="M208.65 11.9V59.300000000000004H169.15V56.93000000000001H206.28V11.9Z" fill="#BD5233"/>
-  <rect x="169.15" y="11.9" width="39.5" height="47.4" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
-  <text data-role="part" x="46.7" y="88" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">0</text>
-  <text data-role="part" x="94.1" y="88" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">1</text>
-  <text data-role="part" x="141.5" y="88" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">1</text>
-  <text data-role="part" x="188.9" y="88" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">0</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 272 114" stroke-linecap="round" stroke-linejoin="round">
+  <title>Closed flaps count 0 and open ones 1, so six is 0110</title>
+  <rect x="63" y="47" width="146.4" height="48.8" rx="2" fill="#FFE3AD"/>
+  <path d="M209.4 47V95.8H63V93.665H207.265V47Z" fill="#EFC98A"/>
+  <path d="M99.6 47V95.8" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M136.2 47V95.8" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M172.8 47V95.8" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="63" y="47" width="146.4" height="48.8" rx="2" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="66.05" y="47" width="30.5" height="42.7" rx="1" fill="#D86745"/>
+  <path d="M96.55 47V89.7H66.05V87.87H94.72V47Z" fill="#BD5233"/>
+  <rect x="66.05" y="47" width="30.5" height="42.7" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="102.65" y="4.3" width="30.5" height="42.7" rx="1" fill="#D86745"/>
+  <path d="M133.15 4.3V47H102.65V45.17H131.32V4.3Z" fill="#BD5233"/>
+  <rect x="102.65" y="4.3" width="30.5" height="42.7" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="102.65" y="40.9" width="30.5" height="12.2" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.5"/>
+  <rect x="139.25" y="4.3" width="30.5" height="42.7" rx="1" fill="#D86745"/>
+  <path d="M169.75 4.3V47H139.25V45.17H167.92V4.3Z" fill="#BD5233"/>
+  <rect x="139.25" y="4.3" width="30.5" height="42.7" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="139.25" y="40.9" width="30.5" height="12.2" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.5"/>
+  <rect x="175.85" y="47" width="30.5" height="42.7" rx="1" fill="#D86745"/>
+  <path d="M206.35 47V89.7H175.85V87.87H204.52V47Z" fill="#BD5233"/>
+  <rect x="175.85" y="47" width="30.5" height="42.7" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="117.9" y="80.8428" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26.23">4</text>
+  <text data-role="part" x="154.5" y="80.8428" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26.23">2</text>
+  <text data-role="part" x="81.3" y="111" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">0</text>
+  <text data-role="part" x="117.9" y="111" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">1</text>
+  <text data-role="part" x="154.5" y="111" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">1</text>
+  <text data-role="part" x="191.1" y="111" text-anchor="middle" fill="#066E69" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="17">0</text>
 </svg>

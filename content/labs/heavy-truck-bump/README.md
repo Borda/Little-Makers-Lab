@@ -33,6 +33,7 @@ Run `make model heavy-truck-bump` from the repository root. The model checks a 4
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Truck bump* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [College Physics 2e, 7.3 Gravitational Potential Energy, OpenStax](https://openstax.org/books/college-physics-2e/pages/7-3-gravitational-potential-energy): "the speed of a falling body depends only on its initial speed and height, and not on its mass or the path taken". Fetched 2026-12-24.

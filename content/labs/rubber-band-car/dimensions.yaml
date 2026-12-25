@@ -5,10 +5,19 @@ notch_width: 3
 notch_depth: 4
 inset: 2
 axle_length: 10
+# The driven rear axle carries the wide wheels.
+rear_axle_length: 15
 axle_diameter: 0.3
 straw_outer: 0.6
 straw_inner: 0.5
 wheel_diameter: 5
+# Rear wheel: two single discs with a ribbed strip glued round them. The strip has one paper face peeled off.
+# Disc and strip together match the front wheels, so the deck stays level.
+drum_disc_diameter: 4.5
+drum_width: 3
+tread_thickness: 0.25
+# Cut length of the strip. The child trims the end to meet the start.
+tread_length: 16
 # One layer of light card on the inner face of a loose wheel.
 wheel_patch_diameter: 2
 wheel_patch_thickness: 0.06

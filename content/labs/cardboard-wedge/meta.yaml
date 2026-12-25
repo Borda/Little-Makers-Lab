@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: cardboard-wedge
 views:
-  preview: { position: [-25, -53, 24], target: [0, -0.5, 0.5], lens: 70, size: [1440, 880] }
-  lab: { position: [-25, -53, 24], target: [0, -0.5, 0.5], lens: 70, size: [1440, 640] }
-minutes: 20
+  preview: { position: [-22, -56, 16], target: [0, -0.5, 0.5], lens: 70, size: [1440, 880] }
+  lab: { position: [-22, -56, 16], target: [0, -0.5, 0.5], lens: 70, size: [1440, 640] }
+minutes: 30–50
 age: 7–12
 next: loading-ramp
 difficulty: easy

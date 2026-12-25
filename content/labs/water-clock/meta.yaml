@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: water-clock
 views:
-  preview: { position: [8, -82, 30], target: [0, 0, 11], scale: 52, size: [1440, 880] }
-  lab: { position: [8, -82, 30], target: [0, 0, 11], scale: 66, size: [1440, 663] }
-minutes: 20
+  preview: { position: [16, -82, 36], target: [0, 0, 18.5], scale: 72, size: [1440, 880] }
+  lab: { position: [16, -82, 36], target: [0, 0, 18.5], scale: 92, size: [1440, 663] }
+minutes: 25–55
 age: 7–12
 next: sluice-gate
 difficulty: medium

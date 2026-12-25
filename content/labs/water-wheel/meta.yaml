@@ -1,16 +1,16 @@
-version: v4.0
+version: v5.0
 model: water-wheel
 views:
-  preview: { position: [-22, -46, 33], target: [0.8, 0, 4.2], scale: 38, size: [1440, 880] }
-  lab: { position: [-22, -46, 33], target: [2, -1, 4.2], scale: 44, size: [1440, 740] }
-minutes: 45
+  preview: { position: [-18, -38, 42], target: [0, 0, 5.2], scale: 32, size: [1440, 880] }
+  lab: { position: [-18, -38, 42], target: [1.5, 0, 4.6], scale: 41, size: [1440, 740] }
+minutes: 40–75
 age: 7–12
 next: paper-pinwheel
 difficulty: advanced
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 3 × 4 cm
+caption: 38 × 40 mm
 comparison: drawings/aim.svg
 craft: drawings/craft.svg
 troubleshooting:

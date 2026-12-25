@@ -3,7 +3,7 @@ question: 🔮 Odhadni – Slunce zašlo. Co vychladne dřív, voda, nebo písek
 materials:
   - item: 🏖️ 100 g suchého písku
   - item: 💧 1 litr vlažné vody
-    detail: 38 °C, ve džbánku
+    detail: 38 °C, ve džbánku, na výměnu i na výzvu vždy další litr
   - item: 🧦 Pár stejných ponožek
     detail: na výzvu
 tools:
@@ -42,7 +42,7 @@ construction:
     ]
   - [
       "Vyrovnej teploty",
-      "⏳ Každé 2 min promíchej písek suchou lžičkou. Drž špičku sondy uprostřed písku, až se číslo přestane měnit. Otři sondu, změř stejně vodu a obě víčka vrať. Skonči, až se údaje liší nejvýš o 1 °C. Nejde to ani po 15 min? Dospělý vymění vodu v misce.",
+      "⏳ Každé 2 min promíchej písek suchou lžičkou. Drž špičku sondy uprostřed písku, až se číslo přestane měnit. Otři sondu, změř stejně vodu a obě víčka vrať. Skonči, až se údaje liší nejvýš o 1 °C. Nejde to ani po 15 min? Dospělý vymění vodu v misce za čerstvou o 38 °C.",
     ]
   - [
       "Měř chladnutí",

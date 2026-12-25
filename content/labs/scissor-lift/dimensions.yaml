@@ -1,18 +1,20 @@
-# Centimetres. Measure the spacing between the centres of the two bottom straws.
+# Centimetres. Measure the spacing between the centres of the two bottom skewers.
 strip_length: 16.5
 strip_width: 2.5
-board: 0.22
+board: 0.3
 hole_distance: 14
-rail_length: 10
-rail_radius: 0.3
-rail_wall: 0.04
-pivot_hole_radius: 0.35
-inner_strip_offset: 3
-outer_strip_offset: 3.5
-deck_length: 18
-deck_depth: 8
-deck_overhang: 4
-track_length: 16
-track_depth: 4.5
+skewer_length: 10
+skewer_radius: 0.15
+skewer_hole_radius: 0.18
+sleeve_radius: 0.3
+sleeve_wall: 0.04
+inner_sleeve: 5.5
+outer_sleeve: 6.5
+# The base and the deck share one outline. Two ears fold one way and two rails the other way.
+panel_length: 15
+panel_width: 13
+flap: 2.5
+ear_length: 3
+clay_radius: 0.6
 spacings: [13, 11, 9]
 challenge_spacing: 7

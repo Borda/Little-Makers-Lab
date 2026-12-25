@@ -1,8 +1,10 @@
 title: Train on a bend
 question: 🔮 Predict – Which loop joins the train before its corners bump?
 materials:
-  - item: 📦 2 equal boxes, 1 smaller
+  - item: 📦 2 equal boxes
     detail: about 8 × 6 cm
+  - item: 📦 1 small box
+    detail: at most 4 × 5 cm
   - item: 🧶 Thin string
     detail: 30 cm
   - item: 📄 A4 sheet, 2 coloured scraps and 🟨 tape
@@ -16,11 +18,11 @@ steps:
   - Tape the chimney and cab to the engine. Leave 2 cm behind the cab. Dot both cars where they join.
   - Fold the sheet lengthways and across. Trace the creases left and up from the middle. Tape the engine 2 cm from it.
   - Cut strings of 6, 8 and 14 cm. Fold each and tape its ends. Loops of 2, 3 and 6 cm stick out.
-  - Guess and tape a loop to the engine’s dot. Stand the carriage 7 cm from the middle. Pull the loop taut with a pencil. Slide the carriage closer. Tip at the dot, or corners bumping? Stop. Write yes or no.
+  - Guess and tape a loop to the engine’s dot. Stand the carriage 7 cm from the middle. Pull the loop taut with a pencil. Slide the carriage along the line. Tip at the dot, or corners bumping? Stop. Write yes or no.
 rows: [Loop, My guess, "Did it reach?"]
 variants: [2 cm, 3 cm, 6 cm]
-reason: Did you guess right? On a bend the inner corners meet first, so a short loop cannot reach. A longer one gives them room. Spot this gap on a tram.
-help: Keep string and tape away from toddlers. On the last page, cut the roll.
+reason: Did you guess right? On a bend the inner corners meet before the middles of the cars, so a short loop cannot reach. A longer one gives them room. Spot this gap on a tram.
+help: Keep string and tape away from toddlers. On the last page, cut the roll for the child.
 challenges:
   child: Join the cars with a loop that reached. Measure the corner gap.
   teen: Find the shortest loop that works. Then find it for toilet-roll carriages.
@@ -33,7 +35,7 @@ improve: 🚀 Improve the train
 gap: Engine to middle of the sheet
 craft_link: Carriages
 craft_title: Toilet-roll carriages
-craft_hint: Wrap the strip round the roll and trace its edge. An adult cuts the roll. Tape the bases to card, cut them out and tape under the cars. Dot both rims on top. Tape one car 1 cm from the middle, slide the other to touch. Measure dot to dot. A bit longer loop works.
+craft_hint: Wrap the strip round the roll and trace its edge. An adult cuts the roll. Tape the bases to card, cut them out and tape under the cars. Dot both top rims. Tape one car 1 cm from the middle, slide the other to touch. Measure dot to dot. A slightly longer loop works.
 construction:
   - [
       "Make the chimney and roof",
@@ -41,7 +43,7 @@ construction:
     ]
   - [
       "Build the cars",
-      "Tape the chimney to the front of a big box. Tape the cab behind it. Leave 2 cm free behind the cab. Make a dot in the middle of the big box’s rear edge. On the other box make a dot in the middle of the front edge. Draw wheels and windows. Who is sitting in the cab?",
+      "Tape the chimney to the front of a big box. Tape the cab behind it with its longer side across. Leave 2 cm free behind the cab. Make a dot in the middle of the big box’s rear edge. On the other box make a dot in the middle of the front edge. Draw wheels and windows. Who is sitting in the cab?",
     ]
   - [
       "Fold the bend",
@@ -61,7 +63,7 @@ construction:
     ]
   - [
       "Arrive at the station",
-      "Put the pencil tip through the loop and pull it towards the carriage. Slide the carriage along the line with your other hand. Did the tip meet the dot? Write yes. Did the corners bump first? Write no. Then put the carriage back at the start and change the loop.",
+      "Put the pencil tip through the loop and pull the loop taut towards the carriage. Slide the carriage along the line with your other hand. Did the tip meet the dot? Write yes. Did the corners bump first? Write no. Then put the carriage back at the start and change the loop.",
     ]
 checks:
   - [

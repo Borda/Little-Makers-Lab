@@ -6,7 +6,7 @@ Ages 4–12, about 20 minutes. An adult cuts and stretches the fabric, the child
 
 Use a kitchen table with a towel under the bowl, which slows a marble that leaves the fabric. Provide a bowl about 25 cm across and at least 11 cm deep, an old pair of tights that gives a piece of at least 35 × 35 cm (or lycra), a big rubber band, a 3 cm strip of tape, one orange about 8 cm across, one marble about 16 mm across, scissors for the adult and a pencil.
 
-1. An adult cuts the legs off the tights, cuts the top part open into one layer and cuts 3 cm of tape. The child lays the bowl on the fabric to see that it shows all round.
+1. An adult cuts the legs off the tights, cuts one layer of the top part from top to bottom, opens it flat and cuts 3 cm of tape. The child lays the bowl on the fabric to see that it shows all round.
 2. The adult stretches the fabric over the bowl and pulls the band to 2 cm below the rim.
 3. The child puts the orange in the middle, presses it gently and lets go. An orange that bounces hangs clear of the bottom.
 4. The child sticks the tape on the fabric from the rim towards the orange and tallies three guesses in the table.
@@ -49,6 +49,7 @@ The fabric is a design profile: it falls steeply near the orange and flattens to
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 2 and building steps 1 and 3. Correct the English wording of the question and the explanation. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Binary star dance*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Gravity well* and revise the trial instructions.
 - **v1.0** — Introduce *Gravity well* with Czech and English instructions, printable illustrations and a 3D assembly model.

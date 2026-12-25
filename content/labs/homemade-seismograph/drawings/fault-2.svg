@@ -1,11 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" stroke-linecap="round" stroke-linejoin="round">
-  <title>The string is slack and the pen leans on creased paper</title>
+  <title>The loop is slack and the pen leans on creased paper</title>
   <rect x="0" y="0" width="400" height="150" rx="10" fill="#EFF6F9"/>
-  <rect x="110" y="8" width="190" height="10" rx="0" fill="#C98F55" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M80.0 142.0L112.0 116.0L196.0 116.0L210.0 106.0L222.0 118.0L236.0 108.0L246.0 116.0L330.0 116.0L296.0 142.0Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="3"/>
+  <path d="M80 142L112 116L196 116L210 106L222 118L236 108L246 116L330 116L296 142Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="3"/>
   <path d="M210 106L200 132M222 118L212 140M236 108L228 134" fill="none" stroke="#4A6273" stroke-width="2"/>
-  <path d="M205 18C205 34 236 30 240 42C243 50 238 50 235 52" fill="none" stroke="#8A5A12" stroke-width="5"/>
-  <path d="M205 18C205 34 236 30 240 42C243 50 238 50 235 52" fill="none" stroke="#FFF3D6" stroke-width="2.5"/>
+  <path d="M203 18C203 36 228 30 230 56M207 18C210 32 246 30 240 60" fill="none" stroke="#8A5A12" stroke-width="5"/>
+  <path d="M203 18C203 36 228 30 230 56M207 18C210 32 246 30 240 60" fill="none" stroke="#FFF3D6" stroke-width="2.5"/>
+  <rect x="110" y="10" width="190" height="9" rx="0" fill="#C98F55" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="198" y="3" width="14" height="7" rx="1" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="198" y="19" width="14" height="7" rx="1" fill="#D3A066" stroke="#8F4A26" stroke-width="2"/>
   <g transform="translate(207 126) rotate(21)">
     <rect x="-6" y="-78" width="12" height="66" rx="0" fill="#F28C3C" stroke="#9C2F22" stroke-width="2.5"/>
     <rect x="-6" y="-78" width="12" height="16" rx="0" fill="#F7C948" stroke="#8A5A12" stroke-width="2"/>

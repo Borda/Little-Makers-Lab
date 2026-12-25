@@ -1,13 +1,16 @@
 title: Falling ruler
-question: 🔮 Predict – How many cm will the paper ruler fall before you catch it?
+question: 🔮 Predict – How many cm will the card ruler fall before you catch it?
 materials:
-  - item: 📄 2 sheets of A4 paper (second to extend it)
+  - item: 📦 Cereal box
+    detail: side at least 30 cm
+  - item: 🟩 Glue stick, 🟨 sticky tape
 tools:
-  - item: 📏 Ruler, ✏️ pencil
-  - item: 🟨 Sticky tape, table to rest your arm on
+  - item: 📏 Ruler, ✏️ pencil, ✂️ scissors
+  - item: 🌈 Green, yellow and orange pencils
+  - item: 📚 Heavy book, table to rest your arm on
 steps:
-  - ↪️ Fold the sheet in half three times, long edge to long edge. Run a fingernail along the folds.
-  - Lay a ruler along the strip. Draw a line every 1 cm from 0 to 28.
+  - ✂️ Cut a 30 × 6 cm strip from the box. Fold it lengthways, print inside, and glue. ⏳ Put it under a book for 5 minutes.
+  - Draw a line every 1 cm from 0 to 28. Colour green to 11, yellow to 20, orange to 28.
   - Your helper holds the strip above 28, zero down. Open your fingers, zero at your thumb’s top edge.
   - Write your guess. Your helper lets go silently. Catch the strip and read the cm at your thumb’s top edge. ✅ Write down the drop. Do it three times.
 rows: [Trial, Guess (cm), Drop (cm)]
@@ -19,30 +22,42 @@ next: One hand caught. What if each gets its own job?
 challenges:
   child: How many cm apart are your shortest and longest drops?
   teen: Change only the signal. Your helper says ‘now’ on release. Guess how many cm the drop changes, then try three.
-how: 🛠️ Fold a paper ruler
+how: 🛠️ Make a card ruler
 why: 💡 Understand the delay
 test: 🧪 Compare three drops
 improve: 🚀 Try another change
 gap: Scale range
 construction:
   - [
+      "Cut the strip",
+      "Lay one side of the box print down. Draw a 30 × 6 cm rectangle on it and cut it out. Measure 3 cm from the long edge and draw a line there along a ruler, from end to end. Press the pencil hard so that the card folds well.",
+    ]
+  - [
+      "Fold and glue",
+      "Fold the strip along the line, print inside. Open it again. Spread glue on one half inside, but not on the fold. Fold the other half over it and rub it with your palm. ⏳ Put the strip under a book for 5 minutes. Do the edges stay together?",
+    ]
+  - [
       "Draw the scale",
-      "Line up the ruler’s zero with the short edge of the strip. Hold the ruler with one hand and draw lines every 1 cm with the other. Write the numbers 0, 5, 10, 15, 20, 25 and 28.",
+      "Line up the ruler’s zero with the short edge of the strip. Hold the ruler with one hand and draw lines every 1 cm with the other. Write 5, 10, 15, 20, 25 and 28 to the left of their lines and zero to the right. Draw lines 11, 20 and 28 across the full width.",
+    ]
+  - [
+      "Colour three zones",
+      "Colour green from 0 to 11, yellow from 11 to 20 and orange from 20 to 28. Press only lightly so that the lines still show. Leave the end past number 28 without colour, that is where the ruler is held.",
     ]
   - [
       "Get your hand ready",
-      "Choose a hand and catch all three drops with it. Rest your forearm on a table with your hand past the edge. Your thumb is in front of the strip, your fingers behind it. Leave a gap between them as wide as the strip.",
+      "Choose a hand and catch all three drops with it. Rest your forearm on a table with your hand past the edge. Your thumb is in front of the strip, your fingers behind it. Leave a gap between them as wide as the strip. Your helper holds the strip above 28, zero at the top edge of your thumb, and lets go without warning.",
     ]
   - [
-      "Read the drop",
-      "After the catch, do not lift your hand. Find the number at the top edge of your thumb. In the picture it is 7 cm. Then bring zero back to your thumb and try the next drop.",
+      "Read the drop and the time",
+      "After the catch, do not lift your hand. Find the number at the top edge of your thumb. In the picture it is 7 cm. The colours tell you the time. The strip falls to the end of green in 15 hundredths of a second, to the end of yellow in 20 and to the end of orange in 24. Then bring zero back to your thumb and try the next drop.",
     ]
 checks:
   - [
       "The strip slips through",
-      "Write a dash. Does it keep slipping through? Fold the second sheet. Tape its short edge onto line 28 and keep drawing lines, 29, 30 up to 56. Your helper now holds the strip above number 56.",
+      "Write a dash. Does it keep slipping through? Make a second strip. Spread glue on the end of the first above line 28 and lay the short edge of the second on it, exactly at the line. Wrap tape round the join. Keep drawing lines, 29, 30 up to 56. Your helper now holds the strip above number 56. It falls to 44 cm in 30 hundredths of a second.",
     ]
   - [
-      "The strip springs open",
-      "Lay the folded strip on a table. Run a fingernail along every fold once more. A piece of tape across the top end above number 28 helps too.",
+      "The halves come apart",
+      "Spread glue on the loose place again. Press the halves together and put the strip under a book for 5 minutes. A piece of tape across the top end above number 28 helps too.",
     ]

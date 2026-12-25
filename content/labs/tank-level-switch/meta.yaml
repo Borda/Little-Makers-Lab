@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: tank-level-switch
 views:
-  preview: { position: [0, -10, 34], target: [0, 0, 0], lens: 46, size: [1440, 880] }
-  lab: { position: [0, -9, 38], target: [0, 0, 0], lens: 46, size: [1440, 680] }
-minutes: 30
+  preview: { position: [-2, -31, 31], target: [1.2, -0.9, 0], lens: 46, size: [1440, 880] }
+  lab: { position: [-2, -31, 31], target: [1.2, -0.9, 0], lens: 44, size: [1440, 624] }
+minutes: 40–80
 age: 7–12
 next: tilt-counter
 difficulty: medium

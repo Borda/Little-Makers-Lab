@@ -3,7 +3,12 @@ length: 25
 outer_radius: 2.2
 wall: 0.1
 foil_sheet_length: 60
-foil_cap_square: 9
+# Card caps: a square with its corners snipped to an octagon and eight slits from its corners up to the traced circle.
+cap_square: 9
+cap_tabs: 8
+cap_card: 0.05
+# Two turns of tape side by side cover the tabs. Two more strips cross the cap under them.
+cap_tape: { width: 1.5, thickness: 0.02, covered: 2.8 }
 # The rope is wound on a marker about 2 cm thick, so the coil is narrower than the tube and lies on its wall.
 marker_diameter: 2.0
 coil_radius: 1.25

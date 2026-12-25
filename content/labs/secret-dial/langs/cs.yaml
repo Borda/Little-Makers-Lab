@@ -1,26 +1,30 @@
 title: Tajný číselník
 question: 🔮 Odhadni – Za X už v abecedě zbývá jen Y a Z. Kam dojdeš o 3 písmena dál?
 materials:
-  - item: 📄 2 listy tvrdého papíru A4
-    alternative: krabice od cereálií
+  - item: 📦 Krabice od cereálií
+    alternative: tvrdý papír
+  - item: 📄 1 list barevného papíru
+  - item: 🔩 1 rozevírací nýtek
+  - item: 🟤 Kousek plastelíny
 tools:
   - item: 🥣 2 misky
     detail: široké asi 18 a 12 cm
   - item: ✂️ Nůžky se zaoblenou špičkou
-  - item: ✏️ Tužka s gumou
+  - item: ✏️ Tužka s gumou, 📏 pravítko
+  - item: 🟩 Lepicí tyčinka a páska
 steps:
-  - Obkresli každou misku na jiný papír. Menší obkresli i doprostřed velkého kruhu. Nebo použij šablonu. 🧑 Kotouče vystřihni s dospělým.
-  - Polož malý kotouč na velký. Přes jeho okraj nakresli 26 čárek. K nim napiš na oba kotouče A–Z.
-  - Srovnej obě A. 🔄 Otáčej malým kotoučem proti směru hodinových ručiček, až bude jeho D u velkého A.
-  - ✅ Zapiš tipy pro W, X a Z. Najdi je na velkém kotouči a opiš sousedy z malého.
+  - Obkresli misky na krabici, menší i na papír. Přidej jazýček. 🧑 S dospělým stříhej. Nebo vezmi šablonu.
+  - Papír slož na čtvrtiny a rozložený nalep na malý kotouč. 🧑 Dospělý spojí středy nýtkem.
+  - Přes okraj malého kotouče nakresli 26 čárek. K nim napiš na oba kotouče A–Z.
+  - Srovnej obě A. 🔄 Jazýčkem otáčej proti směru hodin, až bude malé D u velkého A. ✅ Tipni W, X a Z. Najdi je na velkém kotouči a opiš sousedy z malého.
 rows: [Velký kotouč, Můj tip, Malý kotouč]
 variants: [W, X, Z]
-reason: Na kruhu leží hned za Z zase A, proto krok přes konec abecedy vede na její začátek. Vyšel ti tip? Písmena drží na kotouči, a tak je otočení posune všechna stejně. I na hodinách je po 12 zase 1.
-help: Buďte u stříhání. Zkontrolujte, že je na kruhu 26 čárek.
+reason: Na kruhu leží hned za Z zase A, a tak krok přes konec vede na začátek. Vyšel ti tip? Otočení posune všechna písmena stejně. I na hodinách je po 12 zase 1.
+help: Buďte u stříhání. Středy propíchněte tužkou do plastelíny. Nýtek přelepte, patří dál od batolat.
 challenges:
   child: Zašifruj své jméno bez háčků a čárek. Kolik písmen v něm přešlo přes Z?
   teen: Změň posun na 13, tedy N u velkého A. Co vznikne, když slovo zašifruješ dvakrát? Tipni a ověř.
-easier: Vystřihni šablonu s hotovými písmeny a zašifruj jen první písmeno svého jména.
+easier: Kotouče ze šablony jen polož na sebe. Zašifruj první písmeno svého jména.
 next: Skrýt písmeno už umíš. Vypátráš i korálek, který zmizel?
 how: 🛠️ Slož číselník
 why: 💡 Pochop návrat na začátek
@@ -28,7 +32,7 @@ test: 🧪 Vyzkoušej tři písmena
 improve: 🚀 Vylepši šifru
 gap: Počet písmen
 craft_title: Kotouče k vystřižení
-craft_hint: Vytiskni na tvrdý papír. S dospělým vystřihni kotouče 1 a 2 po silném obrysu. Malý polož do tenkého kruhu na velkém. Srovnej obě A.
+craft_hint: Vytiskni a nalep na krabici od cereálií. S dospělým vystřihni kotouče 1 a 2 po silném obrysu. Malý polož do tenkého kruhu na velkém. Pokračuj kroky 4 a 5 návodu. Jazýček ohni podle čárkované čáry. Pak srovnej obě A.
 craft_link: Šablona
 extension_title: Zpráva pro kamaráda
 extension_question: 🔮 Odhadni – Přečte kamarád vzkaz, ve kterém je každé písmeno posunuté o tři místa? Jak na to půjde?
@@ -43,32 +47,39 @@ extension_prompt: Zapiš svůj tip a potom i to, co kamarád přečetl.
 construction:
   - [
       "Obkresli misky",
-      "Na každý papír polož jednu misku dnem vzhůru. Jednou rukou ji drž a druhou objeď tužkou její okraj. Velký kruh měří napříč asi 18 cm, malý asi 12 cm.",
-    ]
-  - [
-      "Obkresli střed",
-      "Polož menší misku doprostřed velkého kruhu. Posouvej ji, až je mezera kolem dokola stejná, asi 3 cm. Obkresli ji. Tenhle kruh nestříhej.",
+      "Vezmi krabici širší než 18 cm, rozlep ji a polož šedou stranou nahoru. Misky polož dnem vzhůru, každou na jinou stěnu a mimo ohyby. Jednou rukou misku drž a druhou ji obkresli. Menší misku obkresli ještě na papír.",
     ]
   - [
       "Vystřihni kotouče",
-      "🧑 Stříhej, když je dospělý u tebe. Jeď po obrysu a papír pomalu otáčej. Z jednoho listu vystřihni velký kotouč, z druhého malý.",
+      "K malému kruhu na krabici přikresli jazýček 1 cm široký a 2 cm dlouhý. 🧑 Stříhej, když je dospělý u tebe. Vystřihni velký kotouč, malý kotouč i s jazýčkem a kruh z papíru.",
     ]
   - [
-      "Rozděl kruh",
-      "Polož malý kotouč do nakresleného kruhu a přidrž ho. Nahoře a dole udělej čárku přes jeho okraj, ať je na obou kotoučích. Vpravo a vlevo, přesně v půlce, udělej tečku.",
+      "Najdi střed",
+      "Papírový kruh přelož napůl a pak ještě jednou. Rozlož ho. Přehyby se kříží uprostřed. Šedou stranu malého kotouče natři lepidlem, jen jazýček vynech. Nalep papír tak, aby jeden přehyb mířil do půlky jazýčku.",
     ]
   - [
-      "Přidej čárky",
-      "Mezi čárku a tečku nakresli 6 čárek se stejnými mezerami. Jen u tečky nech půl mezery. Udělej to ve všech čtyřech dílech. Pak čárky spočítej. Je jich 26? Když ne, oprav díl, kde jich není 6.",
+      "Propíchni střed",
+      "Velký kotouč polož šedou stranou nahoru. Na něj dej malý, ať je mezera kolem všude asi 3 cm. Oba přidrž na kraji. 🧑 Dospělý vsune pod střed plastelínu a tužkou propíchne křížek skrz oba kotouče.",
+    ]
+  - [
+      "Spoj kotouče",
+      "Odlep plastelínu. Prostrč nýtek shora oběma dírkami a kotouče obrať. 🧑 Dospělý rozevře nožky a přelepí je páskou. Obrať kotouče zpátky. Ohni jazýček nahoru a zatáhni za něj. Točí se malý kotouč lehce?",
+    ]
+  - [
+      "Nakresli čárky",
+      "Natoč jazýček doleva a kotouče přidrž. U přehybu nahoře a dole nakresli čárku přes okraj, ať je na obou kotoučích. Vpravo udělej tečku. Do každé čtvrtiny přidej 6 čárek se stejnými mezerami, nejdřív slabě. Jen u tečky a jazýčku nech půl mezery. Je čárek 26?",
     ]
   - [
       "Napiš písmena",
-      "Zvedni malý kotouč. Na velký napiš k horní čárce A a po směru hodinových ručiček pokračuj do Z. Papír otáčej, ať je spodek písmen vždy ke středu. Stejně popiš malý kotouč. 💡 Česká abeceda má i Č nebo CH. Šifra je vynechá.",
+      "Na velký kotouč napiš k horní čárce A a po směru hodinových ručiček pokračuj do Z. Číselník otáčej, ať je spodek písmen vždy ke středu. Stejně popiš malý kotouč. 💡 Česká abeceda má i Č nebo CH. Šifra je vynechá.",
     ]
   - [
       "Posuň o tři",
-      "Vrať malý kotouč do kruhu a srovnej obě A. Velký přidrž. Malým otáčej prsty proti směru hodinových ručiček, až je jeho D u velkého A. Kotouče nespojuj.",
+      "Srovnej obě A. Velký kotouč přidrž. Malý otáčej za jazýček proti směru hodinových ručiček, až je jeho D u velkého A. Stojí i ostatní čárky proti sobě?",
     ]
 checks:
   - ["Jedna čárka je bez písmena", "Najdi, které písmeno v řadě chybí. Od něj dál písmena vygumuj a napiš je znovu."]
-  - ["Malý kotouč ujel", "Posuň ho zpátky do nakresleného kruhu. Znovu srovnej D s velkým A a přidrž střed prstem."]
+  - [
+      "Kotouče se prohýbají a drhnou",
+      "🧑 Popros dospělého, ať nožky nýtku trochu povolí a znovu přelepí. Pak zkus jazýček.",
+    ]

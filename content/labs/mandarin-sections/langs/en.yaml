@@ -41,7 +41,10 @@ construction:
     ]
 checks:
   - ["The sac has burst", "Pull out another. Hold it only by the tip and pull more slowly."]
-  - ["The whole sac left a mark", "Record it. The sac was wet outside or has a hole. Dry the next one better."]
+  - [
+      "There is already a mark all round the sac",
+      "Record it. The sac was wet outside or has a hole. Dry the next one better.",
+    ]
 how: 🛠️ Open a segment
 why: 💡 Find where the juice is
 test: 🧪 Compare the marks

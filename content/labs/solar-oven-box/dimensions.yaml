@@ -4,6 +4,14 @@ wall: 0.3
 # The shoebox lid: length, width and rim depth. It stands upright behind the back wall, foil facing forwards.
 lid: [32.6, 19.6, 3]
 lid_overlap: 4
+# One long tape strip covers the joint, half on the foil and half on the inside of the back wall.
+hinge_tape: [31, 1]
+# Cardboard prop behind the lid: wall tab, foot on the table, sloping part and lid tab; then width and thickness.
+prop: [3, 8, 18, 3]
+prop_width: 6
+prop_thickness: 0.3
+# Smallest gap between the sloping part and the lower rim of the lid.
+prop_gap_min: 0.5
 foil: 0.02
 # One A4 black sheet lines the floor; its extra width folds up the front wall.
 paper: [29.7, 21]

@@ -27,6 +27,7 @@ Run `make model bristly-magnet-bottle` from the repository root. The model check
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Bristly magnet bottle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [OpenStax, College Physics 2e, 22.2](https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets): "When a magnet is brought near a previously unmagnetized ferromagnetic material, it causes local magnetization of the material with unlike poles closest". Fetched 2026-12-24.

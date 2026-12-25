@@ -3,22 +3,23 @@ question: 🔮 Odhadni – Jak daleko doletí měkká bambule, když posuneš op
 materials:
   - item: 🍢 6 širokých dřívek
     detail: 15 cm
-  - item: ➰ 3 gumičky a 🧢 víčko od lahve
-  - item: 🧿 1 měkká bambule z vlny
+  - item: ➰ 4 gumičky
+    detail: z toho 1 malá, 5 cm
+  - item: 🧢 Víčko od lahve a 🧿 1 měkká bambule z vlny
     detail: Ø 2 cm
 tools:
   - item: 🥽 Ochranné brýle pro každého
-  - item: 📏 Metr a 🖊️ fix
-  - item: 🟨 Páska
+  - item: 📏 Metr, 🖊️ fix, ✏️ tužka, 🟨 páska
+  - item: 🪛 Šídlo a prkénko pro dospělého
 steps:
   - Na dřívku označ 4 cm jako A a 8 cm jako B. Pod něj dej druhé. Dvojici svaž gumičkou na kraji u A.
-  - Čtyři dřívka sepni do svazku. Zasuň ho napříč mezi dvojici, až k čáře A. U volného konce přilep víčko.
+  - Čtyři dřívka sepni do svazku. Zasuň ho napříč mezi dvojici, až k čáře A. 🧑 Dospělý propíchne víčko. Navleč ho gumičkou na volný konec.
   - Svázaný konec přilep na podlahu k nule. Před ním nech 3 m volné. Nasaďte si brýle. 🧑 Dospělý zkontroluje dřívka i dráhu.
   - Nikdy nemiř na lidi ani zvířata. Tipni si, vlož bambuli, hlavu dej stranou. Stlač konec a pusť. ✅ Změř dopad. Po třech hodech posuň svazek k B.
 rows: [Hod, A (cm), B (cm)]
 variants: ["1", "2", "3"]
 reason: Dřívko se narovná a vymrští bambuli. Na A stojí šikměji, proto ji hodí víc dopředu. Na B letí skoro jen nahoru. Vyšel ti tip? Nakláněj hadici. Kam stříká?
-help: Zkontrolujte dřívka i dráhu 3 m. Všichni mají brýle. Jen 1 měkká bambule, nikdy na lidi a zvířata. Prasklé dřívko, někdo v dráze? Stop!
+help: Propíchněte víčko. Zkontrolujte dřívka i dráhu 3 m. Všichni mají brýle. Jen 1 měkká bambule, nikdy na lidi a zvířata. Prasklé dřívko, někdo v dráze? Stop!
 challenges:
   child: Vyznač páskou na podlaze čtverec. Kolikrát z pěti hodů se do něj trefíš?
   teen: Uber ze svazku dvě dřívka. Tipni nový dolet z A a ověř ho třemi hody.
@@ -47,8 +48,12 @@ construction:
       "Rozevři volné konce dvojice. Svazek vsuň napříč mezi ně a posouvej ho ke gumičce. Zastav, když je jeho přední hrana pod čárou A. Horní dřívko teď stojí šikmo.",
     ]
   - [
-      "Přilep víčko",
-      "Stoč kousek pásky lepem ven a přilep jím víčko dutinou nahoru. Mezi víčkem a volným koncem nech 2 cm pro prst. Drží víčko?",
+      "Připrav víčko",
+      "Víčko polož zavřenou stranou nahoru. Dej přes jeho střed volný konec dřívka a obkresli oba boky. Těsně vně každé čáry udělej tečku, druhou o 1 cm dál podél dřívka. 🧑 Dospělý obě tečky na prkénku propíchne šídlem a dírky rozšíří, až jimi projde špička tužky.",
+    ]
+  - [
+      "Navleč víčko",
+      "Otoč víčko dutinou nahoru a vlož do něj malou gumičku. Tužkou protlač každý její konec jednou dírkou. Dole visí dvě očka. Jedno ti přidrží dospělý. Obě navleč na volný konec horního dřívka. Nech 2 cm pro prst a u víčka nakresli čáru. Zatáhni za víčko. Drží? Když ne, vezmi menší gumičku.",
     ]
   - [
       "Připrav dráhu",
@@ -56,7 +61,7 @@ construction:
     ]
   - [
       "Hoď bambuli",
-      "Klekni si vedle katapultu a hlavu drž stranou. Je dráha prázdná? Vlož jednu bambuli. Stlač konec až dolů a prst rychle stáhni. Změř první dopad. Praskne dřívko, nebo někdo vejde? Přestaň. Po třech hodech odlep svazek a přilep ho u B.",
+      "Klekni si vedle katapultu a hlavu drž stranou. Je dráha prázdná a víčko u čáry? Vlož jednu bambuli. Stlač konec až dolů a prst rychle stáhni. Změř první dopad. Praskne dřívko, nebo někdo vejde? Přestaň. Po třech hodech odlep svazek a přilep ho u B.",
     ]
 checks:
   - [Bambule spadne hned u katapultu, Stlač dřívko až dolů. Prst z něj rychle stáhni.]

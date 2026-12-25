@@ -1,30 +1,31 @@
 title: Cardboard loom
 question: 🔮 Predict – Orange yarn skips one dip. How many blue strands in a row will it cross?
 materials:
-  - item: 📦 1 piece of card
-    detail: 16 × 10 cm
-    alternative: from a box
+  - item: 📦 Card
+    detail: 16 × 10 cm, 2 bars 16 × 1 cm
+  - item: 📦 Thin card from a cereal box
+    detail: 16 × 1.2 cm
   - item: 🧶 Yarn
-    detail: 7 blue, each 10 cm; 3 orange, each 16 cm
-  - item: 🟨 2 strips of tape
-    detail: 15 cm each
+    detail: blue 120 cm, orange 3× 20 cm
+  - item: 🟨 2 pieces of tape
+    detail: 3 cm each
 tools:
-  - item: ✂️ 1 pair of scissors for the adult
+  - item: ✂️ Scissors and 🟩 glue
   - item: 📏 1 ruler
   - item: ✏️ 1 pencil
 steps:
-  - 🧑 Measure the parts. An adult cuts them.
-  - 🟨 Make 7 marks every 2 cm along the top and bottom. Lay blue strands on them. Tape the ends.
+  - 🧑 An adult cuts the card and bars, with 7 notches 2 cm apart at the top and bottom. You cut the rest.
+  - 🟩 Glue on the bars. Wind blue yarn over them from notch to notch.
   - Write three guesses. Weave from the left. Start row 1 over, then under, in turn. Start row 2 under. Weave row 3 like row 1, but go over blue strand 4.
   - ✅ In each row find the longest stretch of orange on top. Count the blue strands under it. Was your guess right? Which row suits your flag?
 rows: [Row, My guess, Strands]
 variants: ["1", "2", "3"]
 reason: In row 1 orange dips under the 4th blue strand, so the stretch is broken. In row 3 it stays on top, so two short stretches join. On jeans, skipped threads draw slanted lines.
-help: Cut the parts at the marks. Then put the scissors away.
+help: Cut out the card and 2 bars. Snip 14 notches. The child can do the rest.
 challenges:
   child: By how many blue strands do the longest stretches in rows 1 and 3 differ?
   teen: Pull out row 3. Weave it again and skip two dips. Which will you choose? Guess the longest stretch, then count it.
-easier: Weave only the first two rows. Point to the blue strands that hide orange.
+easier: Weave two rows with just your fingers. Point to the blue strands that hide orange.
 next: Finished? Now pull cloth slantwise. What will the straight threads do?
 how: 🛠️ Build your loom and weave
 why: 💡 Understand the pattern
@@ -33,39 +34,43 @@ improve: 🚀 Improve your pattern
 gap: Space between blue strands
 construction:
   - [
-      "Measure the parts",
-      "Mark the lengths in the picture: 7 blue and 3 orange strands, 2 strips of tape and the card. 🧑 An adult cuts them all. Sort the yarn by colour.",
+      "Prepare the parts",
+      "Measure the parts in the picture. 🧑 An adult cuts the big card and 2 bars from a box. You cut the yarn, the tape and a shuttle from thin card. Snip a 1 cm slit into the straight end of the shuttle.",
     ]
   - [
       "Make the marks",
       "Lay the card with a long edge near you. Line the ruler up with the left edge. Make a mark every 2 cm, the last at 14 cm. Do the same along the bottom edge. Can you count 7 marks at the top and bottom?",
     ]
   - [
-      "Tape the top ends",
-      "Put the end of one blue strand on each top mark. Lay tape across them along the edge. Run your finger over it from left to right. Are all 7 strands held?",
+      "Snip the notches",
+      "🧑 An adult snips 5 mm deep into each mark with scissors. Push a bit of yarn into one notch. Does it stay there by itself? Pull it out again.",
     ]
   - [
-      "Tape the bottom ends",
-      "Straighten each blue strand down to its bottom mark. Do not pull it tight. Tape the ends with the second strip. Lift one strand in the middle. Orange yarn must fit under it.",
+      "Glue on the bars",
+      "Draw a line 1 cm from the top edge and one 1 cm from the bottom edge. Spread glue on a bar and lay it along the line, on the side away from the edge. Press and count to 20. Glue on the other one. Are all the notches still free?",
+    ]
+  - [
+      "Wind the blue yarn",
+      "Turn the card over like the page of a book, bars down. Tape one end of the yarn at the top right. Pull the other end through notch 1 and turn the card back. Lead the yarn over the bars to the bottom, behind to the next notch and up again. Tape the end behind. Can you see 7 strands in front?",
     ]
   - [
       "Weave row 1",
-      "Start on the left. Lay an orange strand over the 1st blue one. Lift the 2nd blue strand and pull orange under it. Keep going over and under to the right edge.",
+      "Push the end of an orange strand into the slit of the shuttle. Steer the point from the left over the 1st blue strand and under the 2nd. Keep going over and under. Pull the shuttle out on the right and take the strand off. Let the ends hang.",
     ]
   - [
       "Weave row 2",
-      "Take another orange strand. Now start the opposite way: pull it under the 1st blue strand and go over the 2nd. Take turns again to the right edge.",
+      "Load the shuttle with another orange strand. Now start the opposite way: go under the 1st blue strand and over the 2nd. Go over and under to the right edge.",
     ]
   - [
       "Weave row 3",
-      "Start over, as in row 1. At the 4th blue strand skip the dip and go over it. Go over the 5th too, then under the 6th and over the 7th.",
+      "Go over first, as in row 1. At the 4th blue strand skip the dip and go over it. Go over the 5th too, then under the 6th and over the 7th. Keep your loom. Pull the rows out and weave a new pattern.",
     ]
 checks:
   - [
-      "A strand slipped out",
-      "Put the end back on its mark and press the tape down. Still slipping? An adult snips a 5 mm slit at the mark. Tuck the end in and tape over it.",
+      "The yarn jumped out of a notch",
+      "Push it back to the bottom of the notch. Does it jump out again? Stick a bit of tape over the notch from behind.",
     ]
   - ["Two rows look the same", "Pull out the lower orange strand. Start again, this time under the 1st blue strand."]
-craft_title: Loom, shuttle and patterns
+craft_title: Loom, bar, shuttle and patterns
 craft_link: Template
-craft_hint: An adult cuts out the parts. Trace the big rectangle and its marks onto the card. Trace the shuttle onto a tea box. Catch orange yarn in its slit and steer the point from the left along pattern 1, 2 or 3. An adult cuts the red slits only if strands slip.
+craft_hint: Cut the parts out of the sheet. Trace the big rectangle and the bar onto card from a box, the bar twice. Make a mark on the card at each red line. Trace the shuttle onto thin card. The blue lines show where the bars go. Lay patterns 1, 2 and 3 beside your loom.

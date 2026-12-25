@@ -34,6 +34,7 @@ Allow 20 minutes for ages 7–12. The child does every step alone. Estimated ext
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 3 and 4.
 - **v3.0** — Add a simpler start and a link to *Current and a compass*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Compass pole map* and revise the trial instructions.
 - **v1.2** — Retitle the lab, reword the steps and reason, and add checked-science sources on magnetic poles.

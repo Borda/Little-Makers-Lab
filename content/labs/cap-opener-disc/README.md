@@ -7,7 +7,7 @@ Ages 7–12, about 25 minutes. An adult cuts the card; the child does the rest. 
 Work at a kitchen table. Provide an empty, dry 0.5 l PET bottle with its screw cap, an A4 sheet of stiff corrugated card, the printed [template](drawings/craft.svg), glue, three 13 cm strips of tape, a ruler, scissors for the adult and a marker. EU bottle caps are now tethered to the neck, so the adult snips the strap first.
 
 1. The child measures the 5 × 5 cm square on the template, glues the whole sheet to the card with the discs facing up and waits 5 minutes.
-2. The adult cuts out the 12, 8 and 4 cm discs and 8 slits in each, from the middle to the broken 3 cm circle. The child sets the cap on the circle. If the cap is wider, the adult lengthens the slits to its edge.
+2. The adult cuts out the 12, 8 and 4 cm discs and 8 slits in each, from the middle to the broken 3 cm circle, then snips the strap between the cap and the neck. The child sets the cap on the circle. If the cap is wider, the adult lengthens the slits to its edge.
 3. The child folds the 8 tabs of each disc up towards the print.
 4. The child closes the bare cap gently with two fingers, then draws one marker line from the middle of the cap over its edge and down onto the neck. This line fixes the tightness for every trial.
 5. The child pushes the 4 cm disc over the cap until the tips of the tabs reach the top of the cap, then wraps the tabs with tape. A tiny turn shows whether the disc holds the cap; the marks must meet again before the test.
@@ -49,6 +49,7 @@ The checks establish static fit. Thread friction, the closing torque at the line
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the adult help, step 3 and building step 2. Correct the English wording of the explanation, the challenges and step 4. Redraw the opening picture and building picture 6.
 - **v3.0** — Add a simpler start and a link to *Ruler seesaw*. Set the suggested age to 7–12 instead of 5–10. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Show the cap fit, adult cuts, folded tabs and reset marks.
 - **v2.0** — Add family play and discovery tasks to *Bottle cap opener* and revise the trial heading.

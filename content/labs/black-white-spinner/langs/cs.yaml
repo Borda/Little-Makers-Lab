@@ -4,22 +4,21 @@ materials:
   - item: 📄 Šablona kotouče a 📄 list papíru
   - item: 📦 Tenký karton
     detail: 16 × 16 cm, z krabice
-  - item: 🟤 Kulička plastelíny
-    detail: Ø 2 cm
+  - item: 📦 Vlnitá lepenka 6 × 6 cm a 🟤 plastelína
 tools:
   - item: ✏️ Krátká ořezaná tužka
-    detail: 6 až 8 cm
+    detail: 6 až 7 cm
   - item: ✂️ Dětské nůžky a 🟩 lepidlo
-  - item: 📏 Pravítko
+  - item: 📏 Pravítko a 🧻 rulička od papíru
 steps:
-  - Nalep kotouč ze šablony na karton. ⏳ Počkej 5 minut. Vystřihni ho po kruhu.
-  - 🧑 Dospělý propíchne střed tužkou do plastelíny. Protlač ji, až špička kouká 2 cm. Zespodu přidej plastelínu.
+  - Nalep kotouč ze šablony na karton. ⏳ Počkej 5 minut. Vystřihni ho. Zespodu nalep čtverec z lepenky.
+  - 🧑 Dospělý propíchne střed tužkou nad ruličkou. Protlač ji, až špička kouká 2 cm. Zespodu přidej plastelínu.
   - Vyber si pruh obloučků a zapiš tip. U okna roztoč káču na papíře po směru hodin. Sleduj pruh shora.
   - Po zastavení ji roztoč stejně silně opačně. ✅ Zapiš barvu, nebo „žádná“. Vadí ti blikání? Přestaň.
 rows: [Káča, Můj tip, Barva pruhu]
 variants: [Stojí, Po směru hodin, Proti směru]
 reason: Na káče se rychle střídá bílá a černá. Buňky v oku na to reagují různě rychle, proto asi vidíš barvu, která na papíru není. Vědci si ještě nejsou jistí. Vyšel ti tip? Zkus ji i pod lampou.
-help: Otvor propíchněte vy, prsty mějte mimo střed. Káča bliká. Při epilepsii pokus vynechte, při nepohodlí skončete.
+help: Otvor propíchněte vy, ruličku držte dole. Káča bliká. Při epilepsii pokus vynechte, při nepohodlí skončete.
 challenges:
   child: Sleduj postupně všechny čtyři pruhy. Který změní barvu, když otočíš směr?
   teen: Navlékni na káču papírový kotouč s vlastním černobílým vzorem. Tipni jeho barvy.
@@ -33,31 +32,35 @@ gap: Průměr kotouče
 construction:
   - [
       "Nalep kotouč na karton",
-      "Vystřihni kotouč ze šablony nahrubo, s kouskem papíru navíc. Potři zadní stranu papíru lepidlem. Polož ho na karton 16 × 16 cm obloučky nahoru a uhlaď ho. Leží bez bublin?",
+      "Vystřihni kotouč ze šablony nahrubo, s kouskem papíru navíc. Vystřihni i hnědý čtverec. Potři zadní stranu kotouče lepidlem. Polož ho na karton 16 × 16 cm obloučky nahoru a uhlaď ho. Leží bez bublin?",
     ]
   - [
       "Vystřihni kruh",
       "⏳ Počkej 5 minut, až lepidlo zaschne. Stříhej pomalu po kruhu a otáčej kartonem, ne nůžkami. Je kotouč kulatý, bez rohů?",
     ]
   - [
+      "Zpevni střed čtvercem",
+      "Obkresli papírový čtverec na vlnitou lepenku a vystřihni ho. Otoč kotouč obloučky dolů. Potři lepenkový čtverec lepidlem a přilep ho doprostřed. 📏 Je od každé jeho strany ke kraji 5 cm? ⏳ Počkej 5 minut.",
+    ]
+  - [
       "🧑 Dospělý propíchne střed",
-      "Polož střed kotouče na kuličku plastelíny, obloučky nahoru. 🧑 Dospělý drží kraj a zapíchne tužku rovně dolů do křížku. Plastelína zachytí špičku.",
+      "Postav ruličku na stůl. Polož na ni kotouč čtvercem dolů, křížkem nad otvor. 🧑 Dospělý drží ruličku dole a tlačí tužku rovně do křížku, až špička projde lepenkou.",
     ]
   - [
       "Protlač tužku dolů",
-      "Jednou rukou drž kraj kotouče. Druhou tlač tužku dolů a trochu s ní kruť. 📏 Přestaň, až od špičky ke kotouči naměříš 2 cm. Drží kotouč těsně?",
+      "Jednou rukou drž ruličku dole. Druhou tlač tužku dolů a trochu s ní kruť. Zvedni káču a změř ji. 📏 Přestaň, až špička kouká 2 cm pod čtverec. Tužka už zůstane uvnitř. Drží těsně?",
     ]
   - [
-      "Zajisti ho plastelínou",
-      "Otoč káču špičkou nahoru. Z půlky kuličky uválej hádka. Omotej ho kolem tužky těsně u kartonu a přimáčkni ho. Druhou rukou drž tužku. Je kotouč na tužce rovně?",
+      "Zajisti ji plastelínou",
+      "Otoč káču špičkou nahoru. Z kuličky Ø 1 cm uválej hádka. Omotej ho kolem tužky těsně u čtverce a přimáčkni ho. Druhou rukou drž tužku. Je kotouč na tužce rovně?",
     ]
   - [
       "Zaobli špičku a roztoč káču",
-      "Čmárej káčou kolečka na papír, až bude špička kulatá. Pak chyť tužku nahoře mezi palec a ukazovák. Zakruť prsty a pusť. Točí se káča sama?",
+      "Otoč káču špičkou dolů. Čmárej s ní kolečka na papír, až bude špička kulatá. Pak chyť tužku nahoře mezi palec a ukazovák. Zakruť prsty a pusť. Točí se káča sama?",
     ]
 checks:
-  - ["Káča hned spadne", "Posuň kotouč níž, 2 cm od špičky. Vezmi kratší tužku a zakruť rychleji."]
-  - ["Kotouč je nakřivo", "Povol plastelínu. Srovnej kotouč a znovu ji přimáčkni kolem dokola."]
+  - ["Káča hned spadne", "Posuň kotouč níž, čtverec 2 cm od špičky. Vezmi kratší tužku a zakruť rychleji."]
+  - ["Kotouč je nakřivo", "Povol plastelínu. Zatlač na vyšší kraj, až bude kotouč rovně. Znovu ji přimáčkni."]
 craft_title: Kotouč pro káču
 craft_link: Šablona
-craft_hint: Vystřihni kotouč nejdřív nahrubo a nalep ho na karton. Hnědé kolečko ukazuje, jak velkou kuličku plastelíny potřebuješ.
+craft_hint: Vystřihni kotouč nejdřív nahrubo a nalep ho na karton. Hnědý čtverec vystřihni přesně a obkresli ho na lepenku. Kolečko ukazuje, jak velkou kuličku plastelíny potřebuješ.

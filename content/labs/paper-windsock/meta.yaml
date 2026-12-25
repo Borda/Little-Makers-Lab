@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: paper-windsock
 views:
-  preview: { position: [30, -90, 82], target: [-8, 0, 60.5], scale: 46, size: [1440, 880] }
-  lab: { position: [30, -90, 80], target: [-8, 0, 60.5], scale: 50, size: [1440, 760] }
-minutes: 30
+  preview: { position: [50, -78, 38], target: [-10, -7, 16.5], scale: 58, size: [1440, 880] }
+  lab: { position: [50, -78, 38], target: [-10, -7, 16.5], scale: 72, size: [1440, 760] }
+minutes: 25–60
 age: 7–12
 next: cup-anemometer
 difficulty: easy

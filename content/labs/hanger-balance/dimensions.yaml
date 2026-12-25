@@ -6,6 +6,11 @@ drop: 13
 cup_rim: 7
 cup_base: 5.3
 cup_height: 7.5
-bridle: 26
+# Cut length of one string, the marked end behind each knot, the hole below the rim, its width and the knot.
+string: 32
+string_end: 4
+hole_drop: 1
+hole: 0.3
+knot: 0.6
 pencil_length: 9
 test_tilt_degrees: 12

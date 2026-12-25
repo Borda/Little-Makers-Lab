@@ -25,6 +25,7 @@ Estimated additional cost is CZK 0 with thin paper scraps and borrowed scissors,
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the troubleshooting and building step 3. Correct the English wording of step 2.
 - **v4.0** — Add a simpler start and a link to *Tile pattern*. Set the suggested age to 7–12 instead of 6–12. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.1** — Clarify the adult mirror role and compare symmetry counts after unfolding.
 - **v3.0** — Add family play and discovery tasks to *Snowflake geometry* and revise the trial instructions.

@@ -1,12 +1,26 @@
-# Centimetres. Card centres, the length of each piece of string and the side of a paper arrow.
-card: [5, 5, 0.045]
-string_length: 8
-arrow_side: 2
+# Centimetres. The lid stands on its rim. Positions are the pins, measured from the middle of the lid.
+lid: [28, 20, 3]
+lid_board: 0.2
+card: [6, 6, 0.04]
+# Each card has a slit 1 cm from the edge that faces the middle of the lid.
+slit: 1.2
+slit_inset: 1
 positions:
-  grass: [-10.5, 0]
-  grasshopper: [0, 5.5]
-  mouse: [0, -5.5]
-  owl: [10.5, 0]
+  grass: [-7, 0]
+  grasshopper: [0, 4]
+  mouse: [0, -4]
+  owl: [7, 0]
+# A post is a slice of drinking straw held under the head of a split pin.
+post_radius: 0.3
+straw_length: 0.8
+head_radius: 0.45
+pin_length: 2.5
+# Each loop is one string, folded in half and tied in one knot. The arrow is a paper triangle.
+string_length: 26
+string_radius: 0.08
+knot_from_fold: 10
+arrow_side: 2
+arrow_gap: 1.5
 links:
   - [grass, grasshopper]
   - [grass, mouse]

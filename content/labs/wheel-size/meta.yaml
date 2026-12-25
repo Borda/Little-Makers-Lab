@@ -1,12 +1,12 @@
-version: v3.0
+version: v4.0
 model: wheel-size
 views:
-  preview: { position: [18, -62, 33], target: [-1, 0, 1.6], scale: 38, size: [1440, 880] }
-  lab: { position: [11, -68, 32], target: [-1, 0, 2.2], scale: 36, size: [1440, 620] }
-minutes: 20
+  preview: { position: [18, -62, 33], target: [-3, 0, 5.2], scale: 43, size: [1440, 880] }
+  lab: { position: [11, -68, 32], target: [-3, 0, 5.4], scale: 43, size: [1440, 760] }
+minutes: 25–45
 age: 7–12
 next: rail-wheels
-difficulty: easy
+difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg

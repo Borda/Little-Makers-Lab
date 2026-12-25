@@ -16,6 +16,7 @@ Use a zip already attached to a bag or jacket. Estimated consumables cost is CZK
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Cardboard loom*. Set the suggested age to 4–12 instead of 5–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Zip under a magnifying glass* and revise the trial instructions.
 - **v1.1** — Pause at the slider mouth and compare the same three points again after resetting the zip.

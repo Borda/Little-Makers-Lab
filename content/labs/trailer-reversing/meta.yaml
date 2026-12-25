@@ -1,9 +1,9 @@
-version: v5.0
+version: v6.0
 model: trailer-reversing
 views:
   preview: { position: [18, -30, 26], target: [-1, 0, 1], scale: 25, size: [1440, 800] }
   lab: { position: [18, -30, 29], target: [-1, 0, 1], scale: 24, size: [1440, 680] }
-minutes: 45
+minutes: 50–100
 age: 7–12
 next: bending-train
 difficulty: medium

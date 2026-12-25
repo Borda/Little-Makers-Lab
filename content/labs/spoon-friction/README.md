@@ -1,6 +1,6 @@
 # 🥄 String round a cooking spoon
 
-Compare the effort of holding a hanging paper cup when the same string makes no wrap, one wrap or two snug wraps around the same round handle of a plastic or metal cooking spoon. A challenge adds three wraps. Keep the sock in the cup, the cup 1 cm above the table, the pull upwards and the wraps side by side. Lift the cup by hand, tighten the string and then let go of the cup. Never raise the cup by pulling the wrapped string: friction then works against the child, the pull grows with every wrap and the spoon can lift off the books. Hold each trial while counting to five and score the effort by feel. The [Laundry pulley](../laundry-pulley/README.md) changes the direction of a pull rather than using fixed-surface friction to hold a load.
+Compare the effort of holding a hanging paper cup when the same string makes no wrap, one wrap or two snug wraps around the same round handle of a plastic or metal cooking spoon. A challenge adds three wraps. Keep the sock in the cup, the cup 1 cm above the table, the pull upwards and the wraps side by side. Lift the cup by hand, tighten the string and then let go of the cup. Never raise the cup by pulling the wrapped string: friction then works against the child, the pull grows with every wrap and the spoon can lift off the books. Hold each trial while counting to five and score the effort by feel. The pull with no wrap is always 3 on a scale of 1 to 5, so the later trials have something to compare with and room on both sides. The [Laundry pulley](../laundry-pulley/README.md) changes the direction of a pull rather than using fixed-surface friction to hold a load.
 
 ## 📚 Sources and trial design
 
@@ -20,6 +20,7 @@ Compare the effort of holding a hanging paper cup when the same string makes no 
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify step 3. Correct the English wording of the supplies, step 2 and building steps 3, 5 and 7.
 - **v4.0** — Add a simpler start and a link to *Bottle cap clutch*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies and explanation.
 - **v3.0** — Add family play and discovery tasks to *String and spoon* and revise the trial heading.
 - **v2.0** — Add a no-wrap comparison and a three-wrap challenge, and add checked-science sources.

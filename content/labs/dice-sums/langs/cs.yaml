@@ -1,30 +1,52 @@
 title: Součty dvou kostek
 question: 🔮 Odhadni – Který součet padne nejvíckrát?
 materials:
-  - item: 📄 1 list papíru A4
-    alternative: použitý papír
+  - item: 📦 Pevný karton
+    detail: 39 × 35 cm
+  - item: 🧢 12 víček
+    detail: průměr 28 mm, 1 v jiné barvě
+  - item: 🟨 Kousek pásky a 📄 papír
 tools:
   - item: 🧱 2 hrací kostky
     detail: 6 stěn, ideálně dvě barvy
   - item: 🍽️ 1 tác s okrajem
     alternative: víko od krabice
-  - item: ✏️ Tužka
+  - item: ✂️ Nůžky, ✏️ tužka a 🖊️ fix
 steps:
-  - Napiš pod sebe čísla 2 až 12. Zakroužkuj součet, který podle tebe vyhraje. To je tvůj závodník.
-  - Hoď oběma kostkami na tác. Leží některá mimo nebo šikmo? Hoď oběma znovu.
-  - Sečti tečky na horních stranách. U tohoto součtu udělej jednu čárku. Házej dál stejnými kostkami.
-  - ✅ Po 12. čárce se zastav. Zapiš součet, který vede, a kolik má čárek. Při shodě zapiš všechny. Pokračuj do 24 a do 36 čárek.
-rows: [Čárek celkem, Vede součet, Má čárek]
+  - 🧑 Dospělý vystřihne desku. Nakresli na ni závodní dráhu. Na start postav závodníky 2 až 12 a hvězdu.
+  - Který součet podle tebe vyhraje? Nalep na toho závodníka pásku.
+  - Hoď oběma kostkami na tác. Leží některá šikmo? Hoď oběma znovu. Sečti tečky nahoře. Závodník s tímto číslem i hvězda jdou o čáru dál.
+  - ✅ Hvězda počítá hody. Na čáře 12 se zastav. Zapiš, kdo vede a na které je čáře. Při shodě zapiš všechny. Vrať jen hvězdu na start. Hraj do 24 a do 36 hodů.
+rows: [Hodů celkem, Vede součet, Je na čáře]
 variants: ["12", "24", "36"]
 reason: Vedl tvůj závodník? Každá dvojice na obrázku padá stejně často. Sedmičku dá víc dvojic než dvanáctku, proto padá častěji. V krátké sérii ale může vyhrát i jiný součet. Stejně to funguje v deskovkách, kde sčítáš dvě kostky.
-help: Pomozte s prvními součty. Držte malé kostky mimo dosah malých dětí.
+help: Vystřihněte desku a dva proužky. Pomozte s prvními součty. Kostky a víčka držte mimo dosah malých dětí.
 challenges:
   child: Najdi všechny dvojice pro součet 5. Počítej 1 + 4 a 4 + 1 zvlášť. O kolik se jejich počet liší od dvojic pro 7?
-  teen: Místo sčítání odečti menší číslo od většího. Který rozdíl povede? Tipni si a hoď 36krát.
+  teen: Místo sčítání odečti menší číslo od většího. Který rozdíl povede? Tipni si, hoď 36krát a čárkuj na papír.
 easier: Házej jen jednou kostkou a dělej čárky k číslům 1 až 6.
 next: Dvojice už spočítat umíš. Která kostka porazí kterou?
-how: 🛠️ Připrav si zápis
+how: 🛠️ Postav závod
 why: 💡 Pochop součty
 test: 🧪 Házej a sčítej
 improve: 🚀 Porovnej další dvojice
 gap: Dvě kostky, jeden součet
+construction:
+  - [
+      "Připrav díly",
+      "🧑 Dospělý rozřízne karton podle červených čar. Vznikne deska 39 × 30 cm a dva proužky. Ty zatím napiš fixem na víčka čísla 2 až 12. Na víčko v jiné barvě nakresli hvězdu.",
+    ]
+  - [
+      "Obkresli proužky",
+      "Užší proužek přilož k hornímu okraji desky a obtáhni jeho spodní hranu. Posuň ho k čáře a pokračuj, až máš 13 čar. Širší proužek posouvej zleva doprava a nakresli 12 drah. Skonči vždy u spodní čáry. Ta je start.",
+    ]
+  - [
+      "Očísluj dráhu",
+      "Pod dráhy napiš čísla 2 až 12, pod poslední hvězdu. Vlevo očísluj čáry nad startem 1 až 12. Každé víčko postav na jeho dráhu tak, aby střed ležel na startu.",
+    ]
+checks:
+  - [
+      "Závodník stojí mezi čárami",
+      "Posuň střed víčka na bližší čáru. Pro kontrolu sečti čísla čar všech závodníků. Má vyjít počet hodů.",
+    ]
+  - ["Kostka se opírá o okraj", "Takový hod neplatí, ani když kostka vypadne. Nikdo nejede. Hoď znovu oběma."]

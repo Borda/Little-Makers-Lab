@@ -5,30 +5,47 @@ materials:
     detail: (nebo slané těsto)
   - item: 📄 Pečicí papír
     detail: 21 × 30 cm
-  - item: 🧶 3 provázky 6 cm, 🟨 lepicí páska
+  - item: 📦 Karton 12 × 8 cm, 🟨 široká páska
 tools:
   - item: 🟩 Lepicí tyčinka 25 mm
-    detail: tenký váleček
+    detail: i tenký váleček
   - item: 🧻 Rulička 45 mm, 🧦 ponožka
     detail: tlustý váleček
   - item: ✏️ Tužka, 📏 pravítko, ✂️ nůžky dospělého
 steps:
-  - Uválej dva hady dlouhé skoro jako papír. Dlaněmi je na papíře zplácni na cesty.
+  - Vyrob dva válečky podle další strany. Uválej dva hady dlouhé skoro jako papír. Dlaněmi je zplácni na cesty.
   - Tipni počet stop obou válečků. Nakresli tolik teček do tabulky.
   - Polož tenký váleček nožkou dolů na začátek cesty. Přitlač a kutálej ho ruka za rukou na konec.
-  - Druhou cestou stejně kutálej tlustý váleček. ✅ Stopy spočítej a nakresli do řádku nožka dole.
+  - Druhou cestou stejně kutálej tlustý váleček. ✅ Celé stopy spočítej a nakresli do řádku nožka dole.
 rows: [Počet stop, Tenký, Tlustý]
 variants: [můj tip, nožka dole, nožka nahoře]
 reason: Nožka udělá stopu jednou za otočku. Tlustý váleček je dokola delší, proto se otočí méněkrát. Vyšel ti tip? Tak značí cestu i kolo s kamínkem.
-help: Předem přilepte páskou na oba válečky stejnou nožku ze silného provázku. Tvar, třeba V, vybere dítě. Ruličku vycpěte ponožkou. Nic do pusy, pak umýt ruce.
+help: Vystřihněte nožky přes dvě vrstvy kartonu a oviňte je páskou. Dítě je nakreslí, slepí a při ovíjení drží. Nic do pusy, pak umýt ruce.
 easier: Kutálej jen tenký váleček a u každé nové stopy zavolej „dup!“.
 next: Kam dojede kolo, když se otočí jen jednou?
 challenges:
   young: Uhlaď cesty a začni s nožkou nahoře. Nakresli tečky do řádku nožka nahoře. Co se změnilo?
   child: Změř mm mezi stejnými místy sousedních stop. O kolik se válečky liší?
-  teen: Přilep na tlustý váleček naproti druhou nožku. Tipni počet stop a zkus to na hladké cestě.
+  teen: Přilep na tlustý váleček naproti ještě jednu nožku. Tipni počet stop a zkus to na hladké cestě.
 how: 🛠️ Připrav dvě cesty
 why: 💡 Pochop jednu otočku
 test: 🧪 Spočítej stopy
 improve: 🚀 Vylepši stopy
 gap: Délka cesty
+construction:
+  - [
+      "Nakresli a vystřihni nožky",
+      "Karton z krabičky od vloček přelož napůl, potiskem dovnitř. Vznikne pruh 12 × 4 cm. Nakresli na něj nožku dlouhou 3 cm se třemi prsty. 🧑 Dospělý ji vystřihne přes obě vrstvy. Podle ní obkresli druhou nožku. Dospělý vystřihne i tu.",
+    ]
+  - [
+      "Slep dvě vrstvy",
+      "Každá nožka má dva stejné díly. Celou nepotištěnou stranu jednoho natři lepicí tyčinkou. Přilož druhý díl nepotištěnou stranou dolů, prst na prst. Stejně slep i druhou nožku. Lepicí tyčinku pevně zavři.",
+    ]
+  - [
+      "Ohni nožku na tyčinku",
+      "Přetáhni jednu nožku přes hranu stolu, ať se prohne. Dokud je lepidlo vlhké, ohni ji kolem prostředku lepicí tyčinky. Prsty nožky míří kolem dokola, ne ke konci. Přidrž ji prstem, dokud ji nechytí páska. 🧑 Dospělý celou nožku jednou ovine. Přitlač pásku i mezi prsty nožky.",
+    ]
+  - [
+      "Dokonči tlustý váleček",
+      "Nacpi do ruličky ponožku, aby se rulička nesmáčkla. Druhou nožku na ni ohni a přilep stejně jako tu první. ✅ Přejeď prstem po obou nožkách. Leží všechny prsty pod páskou a nic neodstává? Válečky jsou hotové.",
+    ]

@@ -3,10 +3,10 @@ question: 🔮 Odhadni – Kolikrát ze 3 poznáš prstem, kde kamarád zatáhl?
 materials:
   - item: 📦 Otevřená krabice
     detail: asi 24 × 24 × 4 cm
-  - item: 🧶 2 provázky po 35 cm
+  - item: 🧶 2 provázky po 45 cm
     detail: nejlépe dvě barvy
-  - item: 🟨 Páska
-    detail: 4 kousky po 4 cm
+  - item: 🧶 Provázek 1,4 m
+    detail: na spirálu
   - item: 📄 Papír
 tools:
   - item: 📏 Pravítko
@@ -16,11 +16,11 @@ steps:
   - Napni přes krabici dva provázky do kříže a svaž je. Sedni si ke straně bez čísla.
   - Drž krabici a polož prst zlehka na uzel. Kamarád zatáhne za rameno 1, pak 2 a 3. Vnímej, co cítíš.
   - Kamarád tajně napíše tři čísla 1–3, třeba i stejná. Zavři oči. Kamarád najde rameno s prvním číslem. V půli ho zatáhne o šířku prstu do strany a pustí.
-  - ✅ Otevři oči a zapiš tip. Zkuste i další dvě čísla. Pak je porovnejte s tipy. Příště vyber pořadí ty.
+  - ✅ Otevři oči a zapiš tip. Zkuste i další dvě čísla. Pak je porovnejte s tipy. Příště vyber pořadí ty. Nakonec upleť spirálu.
 rows: [Pokus, Můj tip, Rameno]
 variants: [První, Druhý, Třetí]
 reason: Zatažení rozechvěje provázek. Chvění běží po napnutém provázku k uzlu, a tak se pohne i tvůj prst. Vyšel ti tip? Dvě ramena můžou uzlem pohnout podobně. I pavouk cítí nohama chvění sítě, když se do ní něco chytí.
-help: Provázky patří jen na stůl, dál od krku a malých dětí. Pak je ukliďte.
+help: Tuhou krabici nastřihněte vy. Provázky a hotovou síť mějte jen na stole, dál od krku a malých dětí. Pak ukliďte nůžky.
 challenges:
   child: Zkus další 3 zatažení. O kolik se liší počet správných tipů?
   teen: Tipni, co změní tah těsně u okraje. Zkuste 6 tahů tam a 6 v půli. O kolik se liší počet správných tipů?
@@ -33,21 +33,21 @@ improve: 🚀 Vylepši zkoušku
 gap: Zkoušená ramena
 construction:
   - [
-      "Ustřihni a označ provázky",
-      "Odměř 30 cm a ještě 5 cm a ustřihni. Druhý provázek ustřihni stejně. Každý přelož konci k sobě a v ohybu označ tužkou střed. Nastříhej 4 pásky po 4 cm.",
+      "Ustřihni provázky a zářezy",
+      "Odměř 30 cm a ještě 15 cm a ustřihni. Druhý provázek ustřihni stejně. Doprostřed každé stěny nastřihni shora zářez 1 cm hluboký. Druhý nastřihni 1 cm vedle něj. Mezi zářezy vznikne zoubek.",
     ]
   - [
       "Napni první provázek",
-      "Na dno napiš čísla podle obrázku. Strana u tebe je bez čísla. Přilep konec provázku přes okraj až na vnější stěnu. Druhý táhni přes protější okraj, až je značka uprostřed. Přilep ho.",
+      "Na dno napiš čísla podle obrázku. Strana u tebe je bez čísla. Zasuň provázek do prostředního zářezu u čísla 1, ať venku zbude 10 cm. Tenhle konec obtoč dvakrát kolem zoubku a zaklesni ho do druhého zářezu. Druhý konec napni k číslu 3 a obtoč stejně.",
     ]
   - [
-      "Uvaž druhý provázek",
-      "Podsuň jeho značku pod značku prvního. Konce nad ním překřiž a jeden provlékni pod druhým, jako když začínáš vázat tkaničku. Utáhni. Z uzlu teď vedou čtyři ramena.",
+      "Přivaž druhý provázek",
+      "Uprostřed krabice ho v půli podsuň pod první. Konce nad ním překřiž a jeden provlékni pod druhým, jako když začínáš vázat tkaničku. Utáhni. Jeden konec napni k číslu 2, druhý k sobě. Oba obtoč kolem zoubků. Brnkni na každé rameno. Je napnuté a nedotýká se dna?",
     ]
   - [
-      "Dokonči kříž",
-      "Přilep jeden konec u čísla 2. Přidrž krabici, druhý konec napni k sobě přes stranu bez čísla a přilep. Brnkni na každé rameno. Je napnuté a nedotýká se dna?",
+      "Nakonec upleť spirálu",
+      "Až po všech pokusech namotej provázek 1,4 m na tužku. Konec přivaž k rameni 1 kousek od uzlu. Jdi dokola. Tužku vždy podstrč pod rameno, obtoč ho jednou a pokračuj k dalšímu. Mezi koly nech asi 3 cm. Konec přivaž. Chceš hádat znovu? Nejdřív spirálu odmotej.",
     ]
 checks:
-  - ["Provázek visí", "Odlep jeden konec, napni ho a přitiskni pásku na vnější stěnu."]
+  - ["Provázek visí", "Odmotej jeden konec, napni ho a znovu ho dvakrát obtoč kolem zoubku."]
   - ["Prst tlačí uzel na dno", "Zvedni prst. Uzlu se jen zlehka dotýkej, ať se může hýbat."]

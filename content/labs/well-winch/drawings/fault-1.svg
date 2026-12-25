@@ -1,20 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 144" stroke-linecap="round" stroke-linejoin="round">
   <title>The tape has come off, so the string is slack and the cup stays down</title>
-  <rect x="24" y="6" width="10" height="90" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
-  <rect x="186" y="6" width="10" height="90" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
-  <g transform="translate(8 30)">
-    <path d="M19.5 -6.5H195.6V6.5H19.5Z" fill="#FAC151" stroke="#153449" stroke-width="1.82"/>
-    <path d="M0 0L19.5 -6.5V6.5Z" fill="#FFF1D8" stroke="#153449" stroke-width="1.82"/>
-    <path d="M0 0L7.8 -2.6V2.6Z" fill="#153449" stroke="#153449" stroke-width="1.82"/>
-    <path d="M195.6 -6.5H206.0V6.5H195.6Z" fill="#F57D66" stroke="#153449" stroke-width="1.82"/>
-  </g>
-  <rect x="203" y="2" width="5" height="58" rx="1" fill="#CDEBE3" stroke="#153449" stroke-width="2"/>
-  <rect x="208" y="6" width="24" height="5" rx="1" fill="#2AA198" stroke="#153449" stroke-width="2"/>
+  <path d="M38.9 25.8H202.1V34.2H38.9Z" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+  <path d="M38.9 28.3H202.1M38.9 31.7H202.1" fill="none" stroke="#C98A1E" stroke-width="1"/>
+  <path d="M21.9 30.0L38.9 25.8V34.2Z" fill="#FFF1D8" stroke="#153449" stroke-width="2"/>
+  <path d="M21.9 30.0L27.8 28.5V31.5Z" fill="#153449" stroke="#153449" stroke-width="1.4"/>
+  <rect x="48.4" y="6" width="6.36" height="86" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <rect x="169.24" y="6" width="6.36" height="86" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <rect x="35.68" y="21.732" width="10.6" height="16.536" rx="1" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <rect x="38.33" y="21.732" width="5.3" height="16.536" rx="0" fill="#FAC151" stroke="#153449" stroke-width="1.2"/>
+  <rect x="177.72" y="21.732" width="10.6" height="16.536" rx="1" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <rect x="180.37" y="21.732" width="5.3" height="16.536" rx="0" fill="#FAC151" stroke="#153449" stroke-width="1.2"/>
+  <rect x="182.49" y="56.5" width="5.3" height="76.32" rx="1" fill="#F3D2A0" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="194.892" y="56.5" width="5.3" height="76.32" rx="1" fill="#F3D2A0" stroke="#8F4A26" stroke-width="1.6"/>
+  <circle cx="191.182" cy="84.06" r="3.498" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="188.32" y="2.44" width="2.65" height="55.12" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="1.6"/>
+  <rect x="190.97" y="2.44" width="2.65" height="55.12" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="1.6"/>
+  <path d="M194.9 2.4V57.6" fill="none" stroke="#5DB7A6" stroke-width="2.2"/>
   <g transform="translate(82 47) rotate(28)">
-    <rect x="-13" y="-6" width="26" height="12" rx="1" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+  <rect x="-13" y="-6" width="26" height="12" rx="1" fill="#FAC151" stroke="#153449" stroke-width="2"/>
   </g>
-  <path d="M88 50Q118 52 100 66Q84 80 112 78" fill="none" stroke="#BC3B25" stroke-width="4"/>
-  <g data-symbol="supplies/cup" transform="translate(112 112.409) scale(0.92 0.92)">
+  <path d="M88 50Q118 52 100 66Q84 80 112 82" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <g data-symbol="supplies/cup" transform="translate(112 115.5) scale(0.9 0.9)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M10 12L16.5 52Q17 54 19 54.8Q32 59.5 45 54.8Q47 54 47.5 52L54 12Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
@@ -26,8 +32,9 @@
 </g>
 <!-- end supplies/cup -->
   </g>
-  <path d="M94.0 104.8V94.0L112.0 79.6L130.0 94.0V104.8" fill="none" stroke="#BC3B25" stroke-width="4"/>
-  <rect x="89.05" y="97.15" width="9.9" height="5.4" rx="1" fill="#FAC151" stroke="#153449" stroke-width="2"/>
-  <rect x="125.05" y="97.15" width="9.9" height="5.4" rx="1" fill="#FAC151" stroke="#153449" stroke-width="2"/>
-  <path d="M8 137H226" fill="none" stroke="#8FA3AE" stroke-width="5"/>
+  <path d="M94.8 104.1V96.2L112.0 84.3L129.2 96.2V104.1" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <rect x="90" y="97.94" width="9.68" height="5.28" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.6"/>
+  <rect x="124.32" y="97.94" width="9.68" height="5.28" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="112" cy="84.3" r="3.8" fill="#BC3B25" stroke="#153449" stroke-width="1"/>
+  <path d="M8 139H232" fill="none" stroke="#8FA3AE" stroke-width="5"/>
 </svg>

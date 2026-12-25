@@ -1,9 +1,10 @@
-"""Build the stack of squares whose traced outlines become a contour map.
+"""Build the stack of rounded layers whose traced outlines become a contour map.
 
 Purpose: Give the contour map card a scale model of four equal-thickness cardboard levels faced with graph paper.
 Scope: Read centimetres from out/geometry.json and model the same offset between each pair of successive cardboard
-    levels. The hill stands on its map sheet beside a drawn sun. The traced lines stay out of the opening because
-    they would answer the question. The optional egg-carton hills are
+    levels. The corners are rounded and the middle of every side stays straight, so that each step can be measured. The
+    hill is glued to a board beside its map and a drawn sun. The opening shows only the outermost traced line,
+    because the other lines would answer the question. The optional egg-carton hills are
     modelled as square pulp cups: one upside down and one with slit corners and spread walls. A pencil lying on one
     and three cardboard layers marks each contour.
 Usage: Run make model contour-map or make lab contour-map from the repository root.
@@ -11,18 +12,18 @@ Outputs: Add the stepped hill and its map sheet to the shared scene and report t
     Report the contour gaps of both egg-carton hills for the smallest and largest cup, on the hills and as traced
     from above. The egg-carton hills are hidden from the render.
 Failure: Raise ValueError if a level fails to touch its support, if a contour step differs from the prescribed spacing
-    or if the cardboard extends beyond its supporting level. Raise ValueError if an egg-carton contour misses its wall,
+    if the cardboard extends beyond its supporting level or if the map and the finished hill do not fit side by side on
+    one board. Raise ValueError if an egg-carton contour misses its wall,
     the gentle gaps are not clearly wider, the pencil cannot reach a contour, or the hills miss the paper or sheet.
 Used by: The shared studio entry point during geometry verification and illustrated openings.
 """
 
 from itertools import pairwise
-from math import cos, hypot, isclose, sin, sqrt, tau
+from math import atan2, cos, dist, hypot, isclose, pi, sin, sqrt, tau
 from typing import NamedTuple
 
 import bpy
 from geometry import mesh_bounds, mesh_object
-from mathutils import Vector
 from studio import box, dimensions, light, material
 
 #: Smallest height between the highest contour and the hilltop, so that the pencil ring lies on a wall.
@@ -37,6 +38,12 @@ MIN_REACH_MARGIN = 0.5
 MIN_PAPER_MARGIN = 2.0
 #: Smallest clearance in centimetres between the tallest hilltop and the clear sheet resting on books above it.
 MIN_SHEET_CLEARANCE = 1.0
+#: Smallest distance in centimetres between two neighbouring outlines, also where their corners are rounded.
+MIN_LINE_GAP = 0.9
+#: Smallest distance in centimetres between the map, the finished hill and the edge of the paper.
+MIN_HALF_MARGIN = 0.4
+#: Straight pieces in each rounded corner.
+ARC_PIECES = 16
 #: Corners of a unit square in counter-clockwise order seen from above, starting at the front left.
 _CORNERS = ((-1, -1), (1, -1), (1, 1), (-1, 1))
 
@@ -238,16 +245,70 @@ def _egg_landscape(data: dict) -> None:
         )
 
 
-def _ruling(name: str, centre: tuple, size: tuple, top: float, spacing: float, ink: bpy.types.Material) -> None:
-    """Rule a horizontal sheet with thin lines at a fixed spacing measured from its front left corner."""
+def _half_chord(half: float, radius: float, offset: float) -> float:
+    """Return the half-length of a line drawn across a rounded square at an offset from its centre.
+
+    Examples:
+        >>> _half_chord(7, 5, 1), _half_chord(7, 5, 7)
+        (7, 2.0)
+    """
+    into_corner = abs(offset) - (half - radius)
+    return half if into_corner <= 0 else half - radius + sqrt(max(radius**2 - into_corner**2, 0))
+
+
+def _outline(centre: tuple, width: float, radius: float) -> list[tuple[float, float]]:
+    """Return the points of a square with rounded corners in counter-clockwise order.
+
+    Examples:
+        >>> len(_outline((0, 0), 14, 5))
+        68
+    """
+    points = []
+    for quarter, (sx, sy) in enumerate(((1, 1), (-1, 1), (-1, -1), (1, -1))):
+        x, y = (c + s * (width / 2 - radius) for c, s in zip(centre, (sx, sy), strict=True))
+        for step in range(ARC_PIECES + 1):
+            angle = (quarter + step / ARC_PIECES) * pi / 2
+            points.append((x + radius * cos(angle), y + radius * sin(angle)))
+    return points
+
+
+def _layer(name: str, points: list[tuple], base: float, top: float, surface: bpy.types.Material) -> bpy.types.Object:
+    """Raise an outline into one flat layer."""
+    count = len(points)
+    vertices = [(x, y, z) for z in (base, top) for x, y in points]
+    sides = [(i, (i + 1) % count, (i + 1) % count + count, i + count) for i in range(count)]
+    faces = [tuple(reversed(range(count))), tuple(range(count, 2 * count)), *sides]
+    return mesh_object(name, vertices, faces, surface)
+
+
+def _pencil_line(name: str, points: list[tuple], z: float, width: float, ink: bpy.types.Material) -> None:
+    """Draw a closed line on a flat sheet."""
+    for (ax, ay), (bx, by) in pairwise([*points, points[0]]):
+        length = dist((ax, ay), (bx, by))
+        if length > 1e-6:
+            part = box(name, ((ax + bx) / 2, (ay + by) / 2, z), (length + width / 2, width, 0.004), ink, 0)
+            part.rotation_euler.z = atan2(by - ay, bx - ax)
+
+
+def _ruling(
+    name: str, centre: tuple, size: tuple, top: float, spacing: float, ink: bpy.types.Material, radius: float = 0
+) -> None:
+    """Rule a horizontal sheet with thin lines at a fixed spacing measured from its front left corner.
+
+    A radius shortens the lines at the rounded corners of a square layer.
+    """
     (x, y), (width, depth) = centre, size
     for index in range(1, round(width / spacing + 0.49)):
-        box(name, (x - width / 2 + index * spacing, y, top), (0.022, depth, 0.002), ink, 0)
+        offset = index * spacing - width / 2
+        reach = 2 * _half_chord(depth / 2, radius, offset) if radius else depth
+        box(name, (x + offset, y, top), (0.022, reach, 0.002), ink, 0)
     for index in range(1, round(depth / spacing + 0.49)):
-        box(name, (x, y - depth / 2 + index * spacing, top), (width, 0.022, 0.002), ink, 0)
+        offset = index * spacing - depth / 2
+        reach = 2 * _half_chord(width / 2, radius, offset) if radius else width
+        box(name, (x, y + offset, top), (reach, 0.022, 0.002), ink, 0)
 
 
-def _sun(centre: list, radius: float, ink: bpy.types.Material) -> None:
+def _sun(centre: list, radius: float, ink: bpy.types.Material, z: float) -> None:
     """Draw the sun that names one side of the hill as a pencilled ring with eight rays."""
     x, y = centre
     segments = 32
@@ -255,7 +316,7 @@ def _sun(centre: list, radius: float, ink: bpy.types.Material) -> None:
         angle = tau * index / segments
         part = box(
             "Drawn sun",
-            (x + radius * cos(angle), y + radius * sin(angle), 0.035),
+            (x + radius * cos(angle), y + radius * sin(angle), z),
             (0.18, tau * radius / segments + 0.03, 0.004),
             ink,
             0,
@@ -266,7 +327,7 @@ def _sun(centre: list, radius: float, ink: bpy.types.Material) -> None:
         reach = 1.75 * radius
         ray = box(
             "Drawn sun",
-            (x + reach * cos(angle), y + reach * sin(angle), 0.035),
+            (x + reach * cos(angle), y + reach * sin(angle), z),
             (0.6 * radius, 0.18, 0.004),
             ink,
             0,
@@ -275,29 +336,62 @@ def _sun(centre: list, radius: float, ink: bpy.types.Material) -> None:
 
 
 def _check_sheet(data: dict) -> None:
-    """Check that square 1 and the sun both lie on the map sheet and that all four squares fit on one sheet to cut."""
+    """Check that the map, the finished hill and the sun fit on one sheet and that all four squares can be cut from
+    one."""
     x, y = data["sheet_center"]
     width, depth = data["map_sheet"]
     half = data["levels"][0] / 2
-    if x - width / 2 > -half or y - depth / 2 > -half:
-        raise ValueError("The bottom square must lie on the map sheet")
+    shift = data["hill_shift"]
+    margins = {
+        "map to near edge": -half - (y - depth / 2),
+        "map to finished hill": shift - 2 * half,
+        "finished hill to far edge": y + depth / 2 - shift - half,
+        "map to left edge": -half - (x - width / 2),
+    }
+    if min(margins.values()) < MIN_HALF_MARGIN - 1e-9:
+        raise ValueError(f"The map and the finished hill must fit side by side on one sheet: {margins}")
+    print("; ".join(f"{name} {gap:.2f} cm" for name, gap in margins.items()))
     reach = data["sun_center"][0] + 2.05 * data["sun_radius"]
     if reach > x + width / 2 or data["sun_center"][0] - 2.05 * data["sun_radius"] < half:
-        raise ValueError("The sun must fit between the bottom square and the edge of the sheet")
+        raise ValueError("The sun must fit between the bottom layer and the edge of the sheet")
     first, second, third, fourth = data["levels"]
-    margins = 3 * data["grid"]
-    if first + second + margins > depth or max(first + fourth, second + third) + margins > width:
+    gaps = 3 * data["grid"]
+    if first + second + gaps > depth or max(first + fourth, second + third) + gaps > width:
         raise ValueError("The four squares must fit on one sheet with cutting gaps")
     print(f"Four squares fit on one {width} x {depth} cm sheet with {data['grid']} cm gaps")
 
 
+def _check_outlines(data: dict) -> None:
+    """Check that neighbouring outlines stay apart all the way round and keep a straight middle on every side."""
+    shapes = [
+        _outline((index * data["offset"], 0), width, radius)
+        for index, (width, radius) in enumerate(zip(data["levels"], data["corners"], strict=True))
+    ]
+    for name, (outer, inner) in zip("ABC", pairwise(shapes), strict=True):
+        # Many points along the straight sides, so that the smallest distance is not missed between two corners.
+        dense = [
+            (ax + (bx - ax) * step / 8, ay + (by - ay) * step / 8)
+            for (ax, ay), (bx, by) in pairwise([*outer, outer[0]])
+            for step in range(8)
+        ]
+        smallest = min(dist(a, b) for a in dense for b in inner)
+        if smallest < MIN_LINE_GAP:
+            raise ValueError(f"Lines of pair {name} come within {smallest:.2f} cm")
+        print(f"Pair {name}: smallest distance between the two lines {smallest:.2f} cm")
+    straight = [width - 2 * radius for width, radius in zip(data["levels"], data["corners"], strict=True)]
+    if min(straight) < 2 * data["grid"]:
+        raise ValueError("Every side needs a straight middle of at least two small squares")
+    print("Straight middle of each side: " + ", ".join(f"{length:.0f}" for length in straight) + " cm")
+
+
 def assemble() -> None:
-    """Check level spacing and stand the stack on its map sheet beside the drawn sun."""
+    """Check level spacing and glue the stack to a board beside its map and the drawn sun."""
     data = dimensions()
     thickness = data["thickness"]
     offset = data["offset"]
     spacing = data["grid"]
     sheet = data["map_sheet"]
+    shift = data["hill_shift"]
     paper = material("Ivory graph paper", (0.91, 0.86, 0.72), (64, 64, 64), 0.008)
     line = material("Orange pencil line", (0.6, 0.17, 0.01), (50, 50, 50), 0.003)
     pencil = material("Dark pencil line", (0.05, 0.06, 0.09), (50, 50, 50), 0.003)
@@ -305,24 +399,21 @@ def assemble() -> None:
     table = material("Petrol desk", (0.034, 0.19, 0.24), (8, 8, 8), 0.008)
     cardboard = material("Brown cardboard", (0.4, 0.19, 0.07), (30, 30, 1.8), 0.022)
     box("Table", (0, 0, -1), (100, 100, 2), table, 0)
-    box("Map sheet", (*data["sheet_center"], -0.005), (*sheet, 0.03), paper, 0)
-    _ruling("Grid ruling", data["sheet_center"], sheet, 0.011, spacing, grid)
-    _sun(data["sun_center"], data["sun_radius"], line)
-    base = 0.01
+    # The second board carries the map sheet; the glued paper is thinner than the drawing tolerance.
+    box("Board", (*data["sheet_center"], thickness / 2), (*sheet, thickness), cardboard, 0.014)
+    box("Map sheet", (*data["sheet_center"], thickness), (sheet[0] - 0.03, sheet[1] - 0.03, 0.012), paper, 0)
+    _ruling("Grid ruling", data["sheet_center"], sheet, thickness + 0.007, spacing, grid)
+    _sun(data["sun_center"], data["sun_radius"], line, thickness + 0.009)
+    # Only the outermost line is shown: the others would answer the question.
+    first = _outline((0, 0), data["levels"][0], data["corners"][0])
+    _pencil_line("Traced line 1", first, thickness + 0.009, 0.13, pencil)
+    base = thickness
     previous = None
-    for index, width in enumerate(data["levels"]):
-        centre = index * offset
-        level = box(
-            f"Level {index + 1}",
-            (centre, 0, base + (index + 0.5) * thickness),
-            (width, width, thickness),
-            cardboard,
-            0.014,
-        )
-        bounds = tuple(zip(*(level.matrix_world @ Vector(vertex) for vertex in level.bound_box), strict=True))
-        left, right = min(bounds[0]), max(bounds[0])
-        front, back = min(bounds[1]), max(bounds[1])
-        bottom, top = min(bounds[2]), max(bounds[2])
+    for index, (width, radius) in enumerate(zip(data["levels"], data["corners"], strict=True)):
+        centre = (index * offset, shift)
+        bottom = base + index * thickness
+        level = _layer(f"Level {index + 1}", _outline(centre, width, radius), bottom, bottom + thickness, cardboard)
+        (left, right), (front, back), (bottom, top) = mesh_bounds(level)
         if previous is not None:
             old_left, old_right, old_front, old_back, old_top = previous
             gaps = (left - old_left, old_right - right, front - old_front, old_back - back)
@@ -336,13 +427,12 @@ def assemble() -> None:
             print(f"Pair {'ABC'[index - 1]}: left {gaps[0]:.1f} cm, right {gaps[1]:.1f} cm, rise {top - bottom:.1f} cm")
         previous = left, right, front, back, top
         # The glued paper is thinner than the drawing tolerance, so it only faces the cardboard.
-        box(f"Glued paper {index + 1}", (centre, 0, top), (width - 0.03, width - 0.03, 0.012), paper, 0)
-        for side in (-1, 1):
-            shift = side * (width / 2 - 0.08)
-            box("Drawn square", (centre + shift, 0, top + 0.009), (0.13, width - 0.03, 0.004), pencil, 0)
-            box("Drawn square", (centre, shift, top + 0.009), (width - 0.03, 0.13, 0.004), pencil, 0)
-        _ruling("Square ruling", (centre, 0), (width - 0.03, width - 0.03), top + 0.007, spacing, grid)
+        face = _outline(centre, width - 0.03, radius)
+        _layer(f"Glued paper {index + 1}", face, top - 0.006, top + 0.006, paper)
+        _pencil_line("Drawn outline", _outline(centre, width - 0.16, radius), top + 0.009, 0.1, pencil)
+        _ruling("Layer ruling", centre, (width - 0.03, width - 0.03), top + 0.007, spacing, grid, radius)
     _check_sheet(data)
+    _check_outlines(data)
     _egg_landscape(data)
     light((-20, -14, 32), (0, 0, 0), 14000, 25)
     light((17, 15, 24), (0, 0, 0), 5500, 18)

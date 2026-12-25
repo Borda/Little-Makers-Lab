@@ -1,101 +1,139 @@
-"""Model the three independent routes between paper tabs and cardboard fingers.
+"""Model the three independent string routes between card tabs and the fingers of a flat hand.
 
-Purpose: Give the studio a scale opening view and verify that each cord fits its own guide.
-Scope: Model the dry tabletop assembly, three 3 cm paper-straw guides, loose folded paper tabs and cardboard digits.
-    Represent the tape seam as a hinge axis. Ignore flex, friction and the child's variable hand dimensions.
+Purpose: Give the studio a scale opening view and verify that each string fits its own straw and reaches its tab.
+Scope: Model the hand glued to a board, three 3 cm paper-straw guides and three folded tabs that slide on the board.
+    Represent the crease as a hinge axis. Ignore crease stiffness, flex and friction.
 Usage: From the repository root, run make model finger-pull-hand or make render finger-pull-hand.
-Outputs: Populate the Blender scene in the straight starting pose and print lane clearance, cord clearance and
-    travel for each digit. No physical performance measurements are generated.
-Failure: Raise ValueError before export if the cords cannot move independently or a guide cannot accommodate its cord.
+Outputs: Populate the Blender scene in the flat starting pose and print clearances and string travel for each finger.
+    No physical performance measurements are generated.
+Failure: Raise ValueError before export if two lanes collide, a straw is too narrow or a tab leaves the board.
 Used by: The shared Blender studio for standalone, chapter and book lab openings and preview art.
 """
 
+import sys
 from math import cos, radians, sin
 from operator import sub
+from pathlib import Path
 
 import bpy
-from geometry import cardboard_ring, check_length, mesh_extent, smooth_cylinder
+from geometry import cardboard_ring, check_length, mesh_extent, mesh_object, plan_stroke, smooth_cylinder
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
+# Blender runs this file by path, so its folder is not searched for modules.
+sys.path.insert(0, str(Path(__file__).parent))
+from hand_outline import fixed, moving
+
+
+def sheet(name: str, outline: list, low: float, thickness: float, surface) -> bpy.types.Object:
+    """Extrude a flat outline into a piece of card."""
+    count = len(outline)
+    corners = [(x, y, z) for z in (low, low + thickness) for x, y in outline]
+    walls = [(i, (i + 1) % count, count + (i + 1) % count, count + i) for i in range(count)]
+    return mesh_object(name, corners, [tuple(reversed(range(count))), tuple(range(count, 2 * count)), *walls], surface)
+
+
+def fold_tab(name: str, front: float, y: float, z: float, d: dict, surface) -> None:
+    """Fold one strip into two feet and a double upright, with the front edge towards the wrist."""
+    width, fold, thick = d["tab_width"], d["tab_fold"], 0.05
+    box(f"{name} front foot", (front - fold / 2, y, z + thick / 2), (fold, width, thick), surface, 0.01)
+    box(f"{name} upright", (front - fold, y, z + fold / 2), (2 * thick, width, fold), surface, 0.01)
+    box(f"{name} back foot", (front - 1.5 * fold, y, z + thick / 2), (fold, width, thick), surface, 0.01)
+
+
+def write(mark: str, x: float, y: float, z: float, size: float, ink) -> None:
+    """Letter a part so that it reads with the fingers pointing right."""
+    bpy.ops.object.text_add(location=(x, y, z))
+    label = bpy.context.object
+    label.data.body = mark
+    label.data.size = size
+    label.data.align_x, label.data.align_y = "CENTER", "CENTER"
+    label.data.materials.append(ink)
+
 
 def assemble() -> None:
-    """Build the tabletop model and measure guide clearance and cord take-up."""
+    """Build the tabletop model and measure clearances and string travel."""
     d = dimensions()
-    length, width, thickness = d["base"]
-    gap = d["joint_gap"]
-    pitch = d["lane_pitch"]
-    digit_width = d["digit_width"]
-    radius = d["guide_radius"]
-    cord_radius = d["cord_radius"]
-    centre_z = thickness + radius
-    tab_width = d["tab_width"]
-    guide_front = -gap / 2 - 1
+    length, width, height = d["board"]
+    top = height + d["sheet"]
+    pitch, radius, cord_radius, fold = d["lane_pitch"], d["guide_radius"], d["cord_radius"], d["tab_fold"]
+    front_edge = max(d["finger_lengths"]) + d["board_margin"]
+    back_edge = front_edge - length
+    guide_front = -d["guide_setback"]
     guide_back = guide_front - d["guide_length"]
+    wrist = -d["palm_length"] - d["wrist_length"]
+    centre_z = top + radius
     angle = radians(d["bend_degrees"])
-    lane_clearance = pitch - max(digit_width, 2 * radius, tab_width)
+    lane_clearance = pitch - max(2 * radius, d["tab_width"])
     bore_clearance = radius - d["guide_wall"] - cord_radius
-    if min(lane_clearance, bore_clearance, (width - 2 * pitch - digit_width) / 2) <= 0:
-        raise ValueError("The lanes, base edges or guide bores leave too little clearance")
+    a, b, c = (moving(d, i) for i in range(3))
+    finger_gap = min(a[0][1] - b[-1][1], b[0][1] - c[-1][1])
+    if min(lane_clearance, bore_clearance, finger_gap) <= 0:
+        raise ValueError("The lanes, finger cuts or straw bores leave too little clearance")
+    print(f"Lane clearance {lane_clearance:.2f} cm; radial string clearance {bore_clearance:.2f} cm")
+    print(f"Gap between the fingers at the crease {finger_gap:.2f} cm")
 
-    card = material("Box card", (0.60, 0.36, 0.17), (140, 180, 90), 0.06)
-    green = material("Paper straw", (0.18, 0.58, 0.46), (100, 100, 100), 0.03)
+    board_card = material("Box cardboard", (0.55, 0.33, 0.16), (140, 180, 90), 0.06)
+    paper = material("Printed paper on card", (0.99, 0.95, 0.86), (120, 120, 120), 0.02)
+    green = material("Paper straw", (0.10, 0.50, 0.38), (100, 100, 100), 0.03)
     tape = material("Paper tape", (0.97, 0.68, 0.19), (100, 120, 100), 0.03)
-    blue = material("Cord and paper tabs", (0.10, 0.29, 0.67), (110, 110, 140), 0.03)
+    blue = material("String and card tabs", (0.10, 0.29, 0.67), (110, 110, 140), 0.03)
     ink = material("Finger marks", (0.08, 0.06, 0.04), (100, 100, 100), 0.01)
+    white = material("Tab marks", (0.95, 0.95, 0.95), (100, 100, 100), 0.01)
     tabletop = material("Pale tabletop", (0.80, 0.86, 0.89), (4, 17, 4), 0.02)
-    box("Table", (-7, 0, -0.5), (70, 50, 1), tabletop, 0.04)
-    base_x = -(length + gap) / 2
-    palm = box("Cardboard palm", (base_x, 0, thickness / 2), (length, width, thickness), card, 0.02)
-    check_length("Palm width", -sub(*mesh_extent(palm, 1)), width)
-    for side in (-1, 1):
-        box("Tape to table", (base_x - 1.35, side * width / 2, thickness), (2.6, 1.7, 0.018), tape, 0)
+    box("Table", (-6, 0, -0.5), (80, 60, 1), tabletop, 0.04)
+    board = box("Board", ((front_edge + back_edge) / 2, 0.5, height / 2), (length, width, height), board_card, 0.04)
+    check_length("Board length", -sub(*mesh_extent(board, 0)), length)
 
-    print(f"Lane clearance {lane_clearance:.2f} cm; radial cord clearance {bore_clearance:.2f} cm")
-    for mark, y, digit_length in zip("ABC", (pitch, 0, -pitch), d["digit_lengths"], strict=True):
-        digit = box(
-            f"Finger {mark}",
-            ((gap + digit_length) / 2, y, thickness / 2),
-            (digit_length, digit_width, thickness),
-            card,
-            0.02,
-        )
-        check_length(f"Finger {mark}", -sub(*mesh_extent(digit, 0)), digit_length)
-        box("Tape hinge", (0, y, 0.012), (2.2, 1.6, 0.02), tape, 0)
-        guide = cardboard_ring(f"Guide {mark}", (0, 0, 0), radius, d["guide_wall"], d["guide_length"], green)
+    palm = sheet("Hand", fixed(d), height, d["sheet"], paper)
+    low, high = mesh_extent(palm, 1)
+    print(f"Hand {max(d['finger_lengths']) - wrist:.1f} cm long and {high - low:.1f} cm wide")
+    if low < 0.5 - width / 2 or high > 0.5 + width / 2:
+        raise ValueError("The hand is wider than the board")
+
+    for index, mark in enumerate("ABC"):
+        y, digit_length = (1 - index) * pitch, d["finger_lengths"][index]
+        outline = moving(d, index)
+        finger = sheet(f"Finger {mark}", outline, height, d["sheet"], paper)
+        check_length(f"Finger {mark}", -sub(*mesh_extent(finger, 0)), digit_length)
+        plan_stroke("Crease", (0, outline[0][1] + 0.1), (0, outline[-1][1] - 0.1), top + 0.004, blue, 0.05)
+        guide = cardboard_ring(f"Straw {mark}", (0, 0, 0), radius, d["guide_wall"], d["guide_length"], green)
         guide.rotation_euler.y = radians(90)
         guide.location = (guide_back, y, centre_z)
-        check_length(f"Guide {mark}", -sub(*mesh_extent(guide, 0)), d["guide_length"])
-        box("Guide tape", ((guide_back + guide_front) / 2, y, centre_z + radius), (0.9, 1.9, 0.023), tape, 0)
+        check_length(f"Straw {mark}", -sub(*mesh_extent(guide, 0)), d["guide_length"])
+        middle = (guide_back + guide_front) / 2
+        box("Straw tape", (middle, y, centre_z + radius), (1.0, 0.5, 0.023), tape, 0)
+        for side in (-1, 1):
+            flap = box("Straw tape", (middle, y + side * 0.42, top + 0.33), (1.0, 0.72, 0.023), tape, 0)
+            flap.rotation_euler.x = -side * radians(62)
+            box("Straw tape", (middle, y + side * 0.78, top + 0.012), (1.0, 0.5, 0.023), tape, 0)
 
-        anchor = Vector((gap / 2 + digit_length - d["tip_free"], y, thickness + cord_radius))
+        anchor = Vector((digit_length - d["tip_free"], y, top + cord_radius))
         front = Vector((guide_front, y, centre_z))
-        curled = Vector(
-            (anchor.x * cos(angle) - anchor.z * sin(angle), y, anchor.x * sin(angle) + anchor.z * cos(angle))
-        )
+        rise = anchor.z - top
+        curled = Vector((anchor.x * cos(angle) - rise * sin(angle), y, top + anchor.x * sin(angle) + rise * cos(angle)))
         span = (anchor - front).length
         travel = span - (curled - front).length
-        free = d["cord_length"] - span - d["guide_length"]
-        if not 0 < travel < free or free < length:
-            raise ValueError(f"Finger {mark} needs positive travel and a tab beyond the palm")
-        tab_tip = Vector((guide_back - free, y, cord_radius))
+        tab_front = guide_back - (d["cord_length"] - d["cord_on_tab"] - span - d["guide_length"])
+        room = tab_front - 2 * fold - back_edge
+        if not 0 < travel < room or tab_front > wrist:
+            raise ValueError(f"Finger {mark} needs positive travel and a tab that slides on the board behind the wrist")
+        tab_end = Vector((tab_front, y, height + 0.05 + cord_radius))
         rear = Vector((guide_back, y, centre_z))
-        # The free end remains at the edge of the flat tab, on the guide side of its upright face.
-        for start, end in ((tab_tip, rear), (rear, front), (front, anchor)):
-            cord = smooth_cylinder("Cord", (start + end) / 2, cord_radius, (end - start).length, blue, sides=16)
+        lying = Vector((tab_front - d["cord_on_tab"], y, tab_end.z))
+        for start, end in ((lying, tab_end), (tab_end, rear), (rear, front), (front, anchor)):
+            cord = smooth_cylinder("String", (start + end) / 2, cord_radius, (end - start).length, blue, sides=16)
             cord.rotation_euler = (end - start).to_track_quat("Z", "Y").to_euler()
-        foot, wall = d["tab_foot"], d["tab_wall"]
-        box("Tab foot", (tab_tip.x - foot / 2, y, 0.035), (foot, tab_width, 0.07), blue, 0.01)
-        box("Tab upright", (tab_tip.x - foot, y, wall / 2), (0.06, tab_width, wall), blue, 0.01)
-        box("Tip tape", (anchor.x, y, thickness + 2 * cord_radius), (0.6, 0.65, 0.024), tape, 0)
+        fold_tab(f"Tab {mark}", tab_front, y, height, d, blue)
+        box("Tab tape", (tab_front - 0.6, y, height + 0.14), (0.8, 1.3, 0.024), tape, 0)
+        write(mark, tab_front - 1.55 * fold, y, height + 0.06, 1.3, white)
+        plan_stroke("Start line", (tab_front, y - 1), (tab_front, y + 1), height + 0.006, ink, 0.07)
+        box("Tip tape", (anchor.x, y, top + 2 * cord_radius), (0.8, 1.2, 0.024), tape, 0)
+        write(mark, digit_length - 1.15, y, top + 0.012, 1.7, ink)
+        print(
+            f"{mark}: finger {digit_length:.1f} cm, string travel at {d['bend_degrees']} degrees {travel:.2f} cm, "
+            f"tab {wrist - tab_front:.2f} cm behind the wrist with {room:.2f} cm to the edge of the board"
+        )
 
-        # The ink mark keeps each fixed input mapped to its moving digit in the rendered view.
-        bpy.ops.object.text_add(location=(gap / 2 + digit_length - 1.9, y - 0.65, thickness + 0.016))
-        label = bpy.context.object
-        label.data.body = mark
-        label.data.size = 1.9
-        label.data.materials.append(ink)
-        print(f"{mark}: digit {digit_length:.1f} cm, cord take-up at {d['bend_degrees']} degrees {travel:.2f} cm")
-
-    light((-5, -12, 21), (-5, 0, 0), 1800, 18)
-    light((-14, 8, 18), (-5, 0, 0), 900, 16)
+    light((-8, -14, 22), (-6, 0, 0), 2500, 18)
+    light((-16, 10, 18), (-6, 0, 0), 1300, 16)

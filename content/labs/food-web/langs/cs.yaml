@@ -1,31 +1,54 @@
 title: Potravní síť z provázků
 question: 🔮 Odhadni – Ze sítě zmizí myš. Kolik cest zbude od trávy k sově?
 materials:
-  - item: 📄 2 listy papíru A4
-    detail: kartičky, šipky, cesty
-  - item: 🧶 Provázek
-    detail: asi 50 cm
-  - item: 🟨 Lepicí páska
+  - item: 📦 Víko od krabice
+    detail: aspoň 28 × 20 cm
+  - item: 📄 Čtvrtka A4
+    detail: a papír na zápis
+  - item: 🔩 4 rozevírací nýtky
+    detail: dlouhé 25 mm
+  - item: 🥤 Brčko, 🧶 provázek 1,5 m, 🟨 páska
 tools:
-  - item: ✏️ Tužka
+  - item: ✏️ Tužka a 🌈 pastelky
   - item: 📏 Pravítko
   - item: ✂️ Dětské nůžky
+  - item: 🪵 Špejle
 steps:
-  - Vystřihni 4 kartičky 5 × 5 cm. Nakresli trávu, saranče, myš a sovu. Dej sově jméno.
-  - Nastříhej 5 provázků po 8 cm. Na jeden konec každého přilep 🟨 šipku, papírový trojúhelník 2 cm.
-  - Slož síť podle horního obrázku. Šipka míří k tomu, kdo jí. Napiš tip. Veď prstem po šipkách od trávy k sově a každou cestu nakresli.
-  - ✅ Znovu tipuj. Odeber myš a její 3 provázky. Spočítej cesty. Myš i provázky vrať. Znovu tipuj a zkus to bez trávy a jejích 2 provázků.
+  - Postav desku se 4 sloupky a zapni na ně kartičky. Dej sově jméno.
+  - Navlékni 5 smyček podle horního obrázku. Šipka míří k tomu, kdo jí.
+  - Napiš tip. Veď prstem po šipkách od trávy k sově a každou cestu nakresli.
+  - ✅ Znovu tipuj. Sundej 3 smyčky myši a pak myš. Spočítej cesty. Myš i smyčky vrať. Znovu tipuj a zkus to bez trávy a jejích 2 smyček.
 rows: [Síť, Můj tip, Cesty]
 variants: [Celá, Bez myši, Bez trávy]
 reason: Vyšel ti tip? Bez myši vede cesta přes saranče. Sova má víc druhů potravy, proto jí jeden zbyl. Tráva ale živí myš i saranče, proto bez ní zmizí všechny cesty. I ty máš víc druhů jídla. Když dojde chleba, dáš si jablko.
-help: Po stříhání ukliďte nůžky. Když se provázky zamotají, přerušte pokus a uvolněte je. Šipka patří k jedlíkovi.
+help: Propíchněte špejlí 4 body ve víku a špejli ukliďte. Nýtky, brčko a provázky mimo dosah dětí do 3 let. Šipka patří k jedlíkovi.
 challenges:
   child: O kolik šipek se liší nejdelší a nejkratší cesta k sově?
-  teen: Slož celou síť. Odeber vždy jen jeden provázek a pak ho vrať. Tipni, který ubere nejvíc cest, a ověř to.
-easier: Slož jen trávu, myš a sovu. Projdi prstem po šipkách k sově.
+  teen: Slož celou síť. Odeber vždy jen jednu smyčku a pak ji vrať. Tipni, která ubere nejvíc cest, a ověř to.
+easier: Zapni jen trávu, myš a sovu. Navlékni 2 smyčky a projdi prstem k sově.
 next: Kdo koho jí, už víš. Co hledá včela na květu?
 how: 🛠️ Sestav síť
 why: 💡 Pochop šipky
 test: 🧪 Porovnej cesty
 improve: 🚀 Změň síť
-gap: Počet provázků
+gap: Počet smyček
+construction:
+  - [
+      "Označ a propíchni víko",
+      "Postav víko na okraje, delší stranou k sobě. Najdi středy stran a spoj protější čárkovanou čárou. Od kříže odměř 7 cm doleva i doprava a 4 cm nahoru i dolů. Udělej 4 tečky. 🧑 Dospělý je shora propíchne špejlí. Pod víkem nikdo nemá ruku.",
+    ]
+  - [
+      "Postav sloupky",
+      "Ustřihni 4 kousky brčka po 8 mm. Brčko je užší než hlavička nýtku. Na každý nýtek jeden navlékni a prostrč nýtek dírkou. Přidrž hlavičku, nadzvedni víko a zespodu rozevři nožičky do stran. Stojí všechny sloupky pevně?",
+    ]
+  - [
+      "Zapni kartičky",
+      "Vystřihni ze čtvrtky 4 kartičky 6 × 6 cm a lehce je ohni v půlce. 1 cm od kraje nastřihni ohyb 6 mm hluboko. Polož je ke sloupkům dírkou ke středu víka. Nakresli trávu vlevo, saranče nahoře, myš dole a sovu vpravo. Zapni je přes hlavičky jako na knoflík.",
+    ]
+  - [
+      "Svaž smyčky se šipkami",
+      "Ustřihni 5 provázků po 26 cm a přelož je napůl. 10 cm od ohybu udělej z obou konců najednou jeden uzel. Vystřihni 5 trojúhelníků se stranou 2 cm. Přilep je 🟨 špičkou k ohybu, 15 mm od něj. Smyčku navlékni uzlem k potravě a šipkou k jedlíkovi. Trávu jí myš i saranče. Saranče jí myš i sova. Myš jí sova.",
+    ]
+checks:
+  - ["Smyčka nejde přes hlavičku", "Rozvaž uzel a udělej ho o 1 cm blíž ke koncům."]
+  - ["Sloupek se viklá", "Přidrž hlavičku a zespodu rozevři nožičky víc do stran."]

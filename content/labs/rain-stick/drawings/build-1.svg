@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut one large piece of foil and two small squares</title>
+  <title>Cut one large piece of foil and two card squares</title>
   <rect x="3" y="3" width="394" height="234" rx="10" fill="#EFF6F9"/>
   <rect x="104" y="48" width="210" height="105" rx="1" fill="#D2E6F3"/>
   <path d="M314 84.8V153H198.5Z" fill="#BFD6E4"/>
@@ -13,14 +13,10 @@
     <path d="M92 48L92 153M98 48L86 48M98 153L86 153" fill="none" stroke="#1C62A4" stroke-width="3"/>
     <text data-role="measure" x="46" y="110" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">30 cm</text>
   </g>
-  <rect x="150" y="188" width="31.5" height="31.5" rx="1" fill="#D2E6F3"/>
-  <path d="M181.5 199V219.5H164.2Z" fill="#BFD6E4"/>
-  <path d="M155.7 188L160.1 205.3L153.8 219.5M160.1 205.3L168.9 197.4L172.1 188M168.9 197.4L181.5 206.9" fill="none" stroke="#A9C4D6" stroke-width="1.4"/>
-  <rect x="150" y="188" width="31.5" height="31.5" rx="1" fill="none" stroke="#4A6273" stroke-width="2"/>
-  <rect x="104" y="188" width="31.5" height="31.5" rx="1" fill="#D2E6F3"/>
-  <path d="M135.5 199V219.5H118.2Z" fill="#BFD6E4"/>
-  <path d="M109.7 188L114.1 205.3L107.8 219.5M114.1 205.3L122.9 197.4L126 188M122.9 197.4L135.5 206.9" fill="none" stroke="#A9C4D6" stroke-width="1.4"/>
-  <rect x="104" y="188" width="31.5" height="31.5" rx="1" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <rect x="150" y="188" width="31.5" height="31.5" rx="1" fill="#E9C08A"/>
+  <rect x="150" y="188" width="31.5" height="31.5" rx="1" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="104" y="188" width="31.5" height="31.5" rx="1" fill="#E9C08A"/>
+  <rect x="104" y="188" width="31.5" height="31.5" rx="1" fill="none" stroke="#8F4A26" stroke-width="2"/>
   <g data-role="dimension">
     <path d="M104 176H135.5M104 170V182M135.5 170V182M92 188V219.5M86 188H98M86 219.5H98" fill="none" stroke="#1C62A4" stroke-width="3"/>
     <text data-role="measure" x="256" y="213" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">9 × 9 cm</text>

@@ -1,16 +1,16 @@
-version: v4.0
+version: v5.0
 model: elbow-joint
 views:
-  preview: { position: [1, -28, 21], target: [-0.5, 1.8, 0], scale: 24, size: [1440, 880] }
-  lab: { position: [-0.5, -31, 19], target: [-0.5, 2.0, 0], scale: 23, size: [1440, 620] }
-minutes: 25
+  preview: { position: [0, -26, 30], target: [0, 2.4, 0.3], scale: 40, size: [1440, 880] }
+  lab: { position: [0, -26, 30], target: [0, 2.4, 0.3], scale: 52, size: [1440, 620] }
+minutes: 30–55
 age: 7–12
 next: muscle-pair-arm
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 12 × 4 cm
+caption: 20 × 24 cm
 comparison: drawings/bends.svg
 craft: drawings/craft.svg
 troubleshooting:

@@ -23,11 +23,13 @@ stop: [1, 1.6]
 bump: [3.2, 1.6, 1]
 # Clear floor between the front wheel and the block in the pictures.
 bump_ahead: 0.6
-# Retained parts from rubber-band-car, with two board layers per wheel.
+# Retained parts from rubber-band-car. A front wheel has two board layers, a rear wheel is a wide drum.
 reuse:
   deck: [16, 8, 0.3]
   inset: 2
   axle_length: 10
+  rear_axle_length: 15
+  rear_wheel_width: 3
   axle_diameter: 0.3
   straw_inner: 0.5
   wheel_diameter: 5

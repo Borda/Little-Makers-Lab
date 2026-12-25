@@ -1,14 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut the body out of thin card</title>
+  <title>Cut the beetle and the plate out of thin card</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <rect x="86" y="56" width="270" height="140" rx="2" fill="#DDBB90" stroke="#8F4A26" stroke-width="2.5"/>
-  <rect x="86" y="56" width="200" height="120" rx="0" fill="#8FBE6B"/>
-  <path d="M86 116H238M238 56V176" fill="none" stroke="#153449" stroke-width="3"/>
-  <circle cx="266" cy="86" r="6" fill="#153449"/>
-  <circle cx="266" cy="146" r="6" fill="#153449"/>
-  <path d="M86 176H356M286 176V56" fill="none" stroke="#1F6B45" stroke-width="2.5"/>
-  <path d="M86 176V56H286" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
-  <g data-symbol="hands/cut" transform="translate(246 176) scale(-0.85 0.85)">
+  <rect x="98" y="34" width="178" height="146" rx="2" fill="#DDBB90" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="108" y="40" width="156" height="72" rx="0" fill="none" stroke="#8F4A26" stroke-width="1.5"/>
+  <path d="M132 40V112M168 40V112" fill="none" stroke="#8F4A26" stroke-width="1.5"/>
+  <path d="M111.6 72.4L115.2 76.0L111.6 79.6L108.0 83.2L109.8 86.8Q111.6 90.4 114.6 92.2Q117.6 94.0 121.2 94.3Q124.8 94.6 128.4 92.8L132.0 91.0L132.6 95.5L133.2 100.0L135.6 103.6Q138.0 107.2 142.2 109.0Q146.4 110.8 151.2 111.1Q156.0 111.4 160.2 110.2Q164.4 109.0 166.2 106.0L168.0 103.0L169.8 106.0Q171.6 109.0 176.4 110.5Q181.2 112.0 201.6 112.0Q222.0 112.0 230.4 111.4Q238.8 110.8 244.2 109.3Q249.6 107.8 253.8 104.8Q258.0 101.8 260.1 97.3Q262.2 92.8 263.1 84.4Q264.0 76.0 263.1 67.6Q262.2 59.2 260.1 54.7Q258.0 50.2 253.8 47.2Q249.6 44.2 244.2 42.7Q238.8 41.2 230.4 40.6Q222.0 40.0 201.6 40.0Q181.2 40.0 176.4 41.5Q171.6 43.0 169.8 46.0L168.0 49.0L166.2 46.0Q164.4 43.0 160.2 41.8Q156.0 40.6 151.2 40.9Q146.4 41.2 142.2 43.0Q138.0 44.8 135.6 48.4L133.2 52.0L132.6 56.5L132.0 61.0L128.4 59.2Q124.8 57.4 121.2 57.7Q117.6 58.0 114.6 59.8Q111.6 61.6 109.8 65.2L108.0 68.8L111.6 72.4Z" fill="#8FBE6B" stroke="#1F6B45" stroke-width="3"/>
+  <path d="M132.6 91.6L132.6 60.4M168.0 102.4L168.0 49.6M168.0 76.0L262.8 76.0" fill="none" stroke="#153449" stroke-width="2.4"/>
+  <ellipse cx="121.8" cy="86.2" rx="3.2" ry="3.2" fill="#153449"/>
+  <ellipse cx="121.8" cy="65.8" rx="3.2" ry="3.2" fill="#153449"/>
+  <rect x="108" y="124" width="120" height="48" rx="0" fill="none" stroke="#1F6B45" stroke-width="3"/>
+  <g data-role="dimension">
+    <path d="M108 27H264M108 21V33M132 21V33M168 21V33M264 21V33" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+    <text data-role="measure" x="262" y="19" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">13 cm</text>
+  </g>
+  <text data-role="reading" x="132" y="19" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">2</text>
+  <text data-role="reading" x="168" y="19" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5</text>
+  <g data-role="dimension">
+    <path d="M88 40L88 112M94 40L82 40M94 112L82 112" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="46" y="85" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M88 124L88 172M94 124L82 124M94 172L82 172" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="46" y="158" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M108 187L228 187M108 181L108 193M228 181L228 193" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="168" y="213" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">10 cm</text>
+  </g>
+  <g data-symbol="hands/cut" transform="translate(206 112) scale(-0.85 0.85)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -43,13 +62,5 @@
 </g>
 </g>
 <!-- end hands/cut -->
-  </g>
-  <g data-role="dimension">
-    <path d="M86 42L286 42M86 36L86 48M286 36L286 48" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="186" y="32" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M72 56L72 176M78 56L66 56M78 176L66 176" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="35" y="126" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
   </g>
 </svg>

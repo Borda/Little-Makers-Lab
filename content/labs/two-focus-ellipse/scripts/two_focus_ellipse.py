@@ -1,17 +1,17 @@
-"""Check three ellipse traces and show one finished oval with its two markers and loop.
+"""Check the ellipse traces and show one finished oval on its board with two pegs and the loop.
 
 Purpose: Model how changing the gap between the same two foci changes the oval drawn by a pencil.
-Scope: Dimensions are in centimetres. The marker barrels and pencil shaft have equal round cross sections at cord
-    height. The looping string runs along the outside perimeter of those three cross sections.
+Scope: Dimensions are in centimetres. The skewer pegs are thinner than the pencil shaft. The looping string runs along
+    the outside perimeter of those three round cross sections. Trace points are solved from its fixed length.
 Usage: Run make model two-focus-ellipse or make render two-focus-ellipse from the repository root.
-Outputs: Log each assembled loop length and its trace widths and stage the A4 sheet, standing markers, resting pencil and relaxed cord.
-    The opening shows the widest gap only, so it does not give away how the oval changes.
-Failure: Raise an error if the measured loop changes length, a pencil position leaves its trace, or an oval leaves the sheet.
+Outputs: Log each loop length and its trace widths and stage the taped board, A4 sheet, two pegs, resting pencil and
+    relaxed cord. The opening shows the widest gap only, so it does not give away how the oval changes.
+Failure: Raise an error if the loop length cannot be met, a peg is too short, or an oval leaves the sheet.
 Used by: The local Blender workflow for the standalone two-focus ellipse card and its cover.
 """
 
 from itertools import pairwise
-from math import atan2, cos, isclose, sin, sqrt, tau
+from math import cos, dist, isclose, sin, tau
 
 import bpy
 from mathutils import Vector
@@ -34,19 +34,54 @@ def _path(name, points, radius, finish):
     curve.materials.append(finish)
 
 
-def _taut_loop(centres, contact_radius):
-    """Follow outside tangents and round contacts between three equal-radius shafts."""
-    normals = []
-    for left, right in pairwise([*centres, centres[0]]):
-        delta = right - left
-        normals.append(atan2(-delta.x, delta.y))
+def _taut_loop(shafts):
+    """Follow the string round the outside of three round shafts given as x, y and contact radius."""
+    cloud = sorted((x + r * cos(i * tau / 120), y + r * sin(i * tau / 120)) for x, y, r in shafts for i in range(120))
+    outline = []
+    for points in (cloud, cloud[::-1]):
+        chain = []
+        for p in points:
+            while len(chain) > 1:
+                (ax, ay), (bx, by) = chain[-2:]
+                if (bx - ax) * (p[1] - ay) - (by - ay) * (p[0] - ax) > 0:
+                    break
+                chain.pop()
+            chain.append(p)
+        outline += chain[:-1]
+    return outline
+
+
+def _loop_length(shafts):
+    """Measure the string round the three shafts."""
+    outline = _taut_loop(shafts)
+    return sum(dist(a, b) for a, b in pairwise([*outline, outline[0]]))
+
+
+def _trace(gap, d):
+    """Solve where the pencil stands in every direction while the loop keeps its length."""
+    peg = d["peg_radius"] + d["cord_radius"]
+    pencil = d["pencil_radius"] + d["cord_radius"]
+    pegs = [(-gap / 2, 0, peg), (gap / 2, 0, peg)]
     points = []
-    for i, centre in enumerate(centres):
-        start = normals[i - 1]
-        sweep = (normals[i] - start) % tau
-        for step in range(33):
-            angle = start + sweep * step / 32
-            points.append(centre + contact_radius * Vector((cos(angle), sin(angle), 0)))
+    for i in range(160):
+        x, y = cos(i * tau / 160), sin(i * tau / 160)
+        low, high = 0.0, d["loop_length"]
+        for _ in range(26):
+            reach = (low + high) / 2
+            if _loop_length([*pegs, (reach * x, reach * y, pencil)]) < d["loop_length"]:
+                low = reach
+            else:
+                high = reach
+        points.append(Vector((low * x, low * y, 0)))
+    measured = _loop_length([*pegs, (*points[124][:2], pencil)])
+    if not isclose(measured, d["loop_length"], abs_tol=0.004):
+        raise ValueError(f"Expected {d['loop_length']:g} cm loop at {gap:g} cm gap; measured {measured:.3f} cm")
+    if points[40].length <= d["pencil_radius"] + d["peg_radius"]:
+        raise ValueError(f"{gap:g} cm focus gap leaves no space for the drawing pencil")
+    widths = [2 * max(abs(p[axis]) for p in points) for axis in (0, 1)]
+    if widths[0] + 0.07 >= d["paper"][0] or widths[1] + 0.07 >= d["paper"][1]:
+        raise ValueError(f"Trace at {gap:g} cm focus gap leaves the A4 sheet")
+    print(f"{gap:g} cm focus gap: taut loop {measured:.3f} cm, widths {widths[0]:.2f} × {widths[1]:.2f} cm")
     return points
 
 
@@ -80,18 +115,40 @@ def _shaft(name, start, end, radius, finish, *, start_radius=None, sides=32):
     obj.data.materials.append(finish)
 
 
-def _draw_tools(d, foci, finishes, paper_top):
-    """Stand two capped markers on their points and rest the pencil on the sheet."""
-    teal, cap, ochre, cedar, lead = finishes
-    radius = d["shaft_radius"]
-    height = d["marker_height"]
-    for centre in foci:
-        foot = Vector((centre.x, centre.y, paper_top))
-        neck = foot + Vector((0, 0, height - 1.65))
-        _shaft("Flat-bottomed marker", foot, neck, radius, teal)
-        _shaft("Marker cap", neck, foot + Vector((0, 0, height)), radius + 0.045, cap)
-    tip = Vector((-3.5, -7.4, paper_top + radius))
-    along = Vector((cos(0.1), sin(0.1), 0))
+def _add_board(d, top):
+    """Stack two corrugated layers with taped edges under the sheet."""
+    width, depth, thick = d["board"]
+    if width < d["paper"][0] or depth < d["paper"][1]:
+        raise ValueError("The sheet must lie fully on the board")
+    card = material("Corrugated cardboard", (0.62, 0.42, 0.22), (20, 24, 8), 0.02)
+    tape = material("Masking tape", (0.88, 0.73, 0.35), (24, 22, 12), 0.008)
+    layer = thick / 2
+    for i in range(2):
+        box(f"Cardboard layer {i + 1}", (0, 0, layer * (i + 0.5)), (width, depth, layer - 0.02), card, 0.02)
+    # Tape folds over every edge and covers one centimetre of both faces.
+    for side in (-1, 1):
+        box("Edge tape", (side * (width / 2 - 0.47), 0, thick / 2), (1, depth + 0.06, thick + 0.012), tape, 0.02)
+        box("Edge tape", (0, side * (depth / 2 - 0.47), thick / 2), (width + 0.06, 1, thick + 0.012), tape, 0.02)
+    sheet = material("Cream drawing paper", (0.9, 0.87, 0.74), (31, 31, 30), 0.003)
+    box("Drawing paper", (0, 0, top - d["paper"][2] / 2), d["paper"], sheet, 0)
+
+
+def _add_tools(d, gap, top):
+    """Stand two pegs in the outer holes and rest the pencil on the sheet."""
+    wood = material("Skewer wood", (0.72, 0.52, 0.30), (12, 10, 3), 0.012)
+    ochre = material("Pencil lacquer", (0.94, 0.44, 0.014), (12, 12, 7), 0.005)
+    cedar = material("Cedar", (0.69, 0.42, 0.24), (31, 22, 12), 0.01)
+    lead = material("Graphite pencil", (0.043, 0.049, 0.062), (14, 14, 12), 0.002)
+    free = d["peg_length"] - top
+    if free < 2:
+        raise ValueError(f"Only {free:.1f} cm of the peg stands above the paper, too little to pull it out")
+    print(f"Peg {d['peg_length']:g} cm: {d['board'][2]:g} cm in the board, {free:.1f} cm above the paper")
+    for side in (-1, 1):
+        x = side * gap / 2
+        _shaft("Skewer peg", Vector((x, 0, 0.01)), Vector((x, 0, d["peg_length"])), d["peg_radius"], wood)
+    radius = d["pencil_radius"]
+    tip = Vector((-3.5, -8.2, top + radius))
+    along = Vector((cos(0.06), sin(0.06), 0))
     _shaft("Graphite point", tip, tip + 0.25 * along, radius * 0.23, lead, start_radius=0.005)
     _shaft("Cedar taper", tip + 0.25 * along, tip + 1.3 * along, radius, cedar, start_radius=radius * 0.23)
     _shaft("Drawing pencil", tip + 1.3 * along, tip + d["pencil_height"] * along, radius, ochre)
@@ -100,50 +157,28 @@ def _draw_tools(d, foci, finishes, paper_top):
 def assemble() -> None:
     """Check all focus gaps and render the widest-gap oval."""
     d = dimensions()
-    paper = d["paper"]
-    top = paper[2]
-    backdrop = material("Dark moss tabletop", (0.073, 0.20, 0.17), (8, 8, 12), 0.014)
-    sheet = material("Cream drawing paper", (0.9, 0.87, 0.74), (31, 31, 30), 0.003)
+    # The sheet rests on the tape, a hair above the bare board.
+    top = d["board"][2] + 0.006 + d["paper"][2]
+    _add_board(d, top)
+    box(
+        "Table",
+        (0, 0, -0.5),
+        (115, 100, 1),
+        material("Dark moss tabletop", (0.073, 0.20, 0.17), (8, 8, 12), 0.014),
+        0.1,
+    )
+    ink = material("Dark blue trace", (0.047, 0.078, 0.16), (11, 12, 15), 0.002)
     string = material("Scarlet cotton", (0.73, 0.071, 0.035), (40, 35, 18), 0.007)
-    teal = material("Marker barrel", (0.03, 0.39, 0.31), (22, 18, 8), 0.007)
-    cap = material("Marker cap", (0.037, 0.20, 0.24), (18, 16, 8), 0.008)
-    ochre = material("Pencil lacquer", (0.94, 0.44, 0.014), (12, 12, 7), 0.005)
-    cedar = material("Cedar", (0.69, 0.42, 0.24), (31, 22, 12), 0.01)
-    graphite = material("Graphite pencil", (0.043, 0.049, 0.062), (14, 14, 12), 0.002)
-    trace = material("Dark blue trace", (0.047, 0.078, 0.16), (11, 12, 15), 0.002)
-    box("Drawing paper", (0, 0, top / 2), paper, sheet, 0)
-    box("Guide line", (0, 0, top + 0.002), (20, 0.06, 0.006), trace, 0)
-    box("Table", (0, 0, -0.5), (115, 100, 1), backdrop, 0.1)
-    contact = d["shaft_radius"] + d["cord_radius"]
-    skeleton = d["loop_length"] - tau * contact
-    for gap in d["gaps"]:
-        semi_major = (skeleton - gap) / 2
-        if semi_major - gap / 2 <= 2 * d["shaft_radius"]:
-            raise ValueError(f"{gap:g} cm focus gap leaves no space for the drawing pencil")
-        semi_minor = sqrt(semi_major**2 - (gap / 2) ** 2)
-        points = [Vector((semi_major * cos(i * tau / 160), semi_minor * sin(i * tau / 160), top)) for i in range(160)]
-        x_extent = max(abs(p.x) for p in points) + 0.033
-        y_extent = max(abs(p.y) for p in points) + 0.033
-        if x_extent >= paper[0] / 2 or y_extent >= paper[1] / 2:
-            raise ValueError(f"Trace at {gap:g} cm focus gap leaves the A4 sheet")
-        tip = points[124]
-        h = top + d["cord_height"]
-        left, right = Vector((-gap / 2, 0, h)), Vector((gap / 2, 0, h))
-        loop = _taut_loop([left, Vector((tip.x, tip.y, h)), right], contact)
-        measured = sum((b - a).length for a, b in pairwise([*loop, loop[0]]))
-        if not isclose(measured, d["loop_length"], abs_tol=0.004):
-            raise ValueError(f"Expected {d['loop_length']:g} cm loop at {gap:g} cm gap; measured {measured:.3f} cm")
-        print(
-            f"{gap:g} cm focus gap: taut loop {measured:.3f} cm, widths {2 * semi_major:.2f} × {2 * semi_minor:.2f} cm"
-        )
-        if gap == d["gaps"][0]:
-            _path("Traced oval", points, 0.05, trace)
-            for spacing in d["gaps"][1:]:
-                for side in (-1, 1):
-                    spot = Vector((side * spacing / 2, 0, top))
-                    _shaft("Marked point", spot, spot + Vector((0, 0, 0.012)), 0.12, trace)
-            relaxed = _relaxed_loop(d["loop_length"], gap / 2 + 0.65, top + d["cord_radius"])
-            _path("Scarlet loop", relaxed, d["cord_radius"] * 1.5, string)
-            _draw_tools(d, (left, right), (teal, cap, ochre, cedar, graphite), top)
+    box("Guide line", (0, 0, top + 0.002), (20, 0.06, 0.006), ink, 0)
+    traces = {gap: _trace(gap, d) for gap in (*d["gaps"], d["challenge_gap"])}
+    widest = d["gaps"][0]
+    _path("Traced oval", [p + Vector((0, 0, top)) for p in traces[widest]], 0.05, ink)
+    for spacing in d["gaps"][1:]:
+        for side in (-1, 1):
+            spot = Vector((side * spacing / 2, 0, top))
+            _shaft("Pierced point", spot, spot + Vector((0, 0, 0.012)), 0.14, ink)
+    relaxed = _relaxed_loop(d["loop_length"], widest / 2 + 0.5, top + d["cord_radius"])
+    _path("Scarlet loop", relaxed, d["cord_radius"] * 1.5, string)
+    _add_tools(d, widest, top)
     light((-20, -14, 33), (0, 0, 0), 17500, 25)
     light((17, 14, 22), (0, 0, 0), 8600, 20)

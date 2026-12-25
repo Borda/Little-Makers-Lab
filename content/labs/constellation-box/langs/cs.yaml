@@ -2,20 +2,22 @@ title: Souhvězdí z krabice
 question: 🔮 Odhadni – Co udělá rozestup hvězd, když krabici odsuneš od stěny?
 materials:
   - item: 📦 1 tenkostěnná krabice s víkem
-    detail: délka asi 20 cm, čelo aspoň 7 × 7 cm
+    detail: délka asi 20 cm, čelo aspoň 12 × 12 cm
   - item: 🟨 Matná průsvitná páska
-    detail: 4 proužky po 4 cm
+    detail: 6 proužků po 4 cm
+  - item: 🧻 1 rulička od toaletního papíru
 tools:
   - item: 🔦 Malá lehká baterka s 1 LED
+    detail: vypínač aspoň 5 cm od sklíčka
   - item: 📏 Pravítko 30 cm, ✏️ tužka a ✂️ nůžky
   - item: 🪵 Špejle a 🟫 prkénko
     detail: vejde se do krabice
 steps:
-  - ✏️ Vyznač hvězdy a přidej vlastní. 🧑 Dospělý propíchne dírky. Zadní přelep a přilep na ni vypnutou baterku.
+  - ✏️ Vyznač hvězdy a přidej vlastní. 🧑 Dospělý propíchne dírky. Zadní přelep, přilep na ni objímku z ruličky a zasuň vypnutou baterku.
   - 📏 Postav čelo 10 cm od světlé stěny. Kolik mm bude mezi hvězdami ve stejné výšce? Zapiš tip.
-  - 🧪 Zatemni pokoj. 🧑 Dospělý rozsvítí baterku. Změř mezeru od středu ke středu. Zapiš ji.
+  - 🧪 Přitmi pokoj, ale ať vidíš na pravítko. 🧑 Dospělý rozsvítí baterku. Změř mezeru od středu ke středu. Zapiš ji.
   - Zapiš tip pro 20 cm. Odsuň krabici rovně a změř stejnou dvojici. Opakuj pro 30 cm.
-help: Dírky propichujte proti prkénku. Sviťte jen na stěnu, nikdy do očí. Když se baterka uvolní či oslňuje, zhasněte.
+help: Dírky propichujte proti prkénku. Sviťte jen na stěnu, nikdy do očí. Když se baterka uvolní či oslňuje, zhasněte. Zhasněte i před vytažením.
 rows: [Odstup, Tip (mm), Měření (mm)]
 variants: [10 cm, 20 cm, 30 cm]
 reason: Hvězdy se rozestoupily. Paprsky ze zadní dírky se za čelem dál rozbíhají, proto dál od krabice dopadnou dál od sebe. Vyšel ti tip? Stejně roste obraz, když promítačku odsuneš od plátna.
@@ -40,15 +42,20 @@ construction:
     ]
   - [
       "Přelep zadní dírku",
-      "Nastříhej čtyři proužky pásky po 4 cm. Jeden nalep zvenku přes zadní dírku. Uhlaď ho prstem, aby neměl záhyby.",
+      "Nastříhej šest proužků pásky po 4 cm. Jeden nalep zvenku přes zadní dírku. Uhlaď ho prstem, aby neměl záhyby.",
     ]
   - [
-      "Přilep baterku",
-      "Zavři víko. Baterku nech vypnutou. Střed sklíčka přitiskni na přelepenou dírku. Jednou rukou baterku drž, druhou přilep tři proužky: nahoru a na oba boky. Půlka proužku patří na baterku, půlka na krabici. Pusť ji. Drží rovně? Vrať se k odhadu na první straně.",
+      "Stoč objímku",
+      "Rozstřihni ruličku podél a rozviň ji. Ustřihni z ní pruh široký 6 cm. Oviň ho kolem přední části baterky. Spoj přelep proužkem pásky. Klouže baterka v objímce lehce tam a zpátky? Pak ji vytáhni.",
+    ]
+  - [
+      "Přilep objímku",
+      "Zavři víko. Jeden konec objímky čtyřikrát nastřihni do hloubky 2 cm. Čtyři chlopně ohni ven. Přilož objímku chlopněmi na krabici, přelepenou dírkou doprostřed. Každou chlopeň přilep proužkem pásky. Podívej se dovnitř. Vidíš dírku uprostřed?",
+    ]
+  - [
+      "Zasuň baterku",
+      "Nech baterku vypnutou. Zasuň ji sklíčkem napřed, až se opře o krabici. Vypínač zůstane venku. Pusť ji. Drží? Než baterku vytáhneš, pokaždé ji zhasni, ať nikomu nesvítí do očí. Vrať se k odhadu na první straně.",
     ]
 checks:
-  - [
-      Hvězdy na stěně skoro nevidíš,
-      "Zatáhni závěsy a zhasni světla. Vypni baterku a zkontroluj, že střed sklíčka leží na přelepené dírce.",
-    ]
+  - [Hvězdy na stěně skoro nevidíš, "Zatáhni závěsy a zhasni světla. Vypni baterku a zasuň ji až k přelepené dírce."]
   - [Krabice stojí ke stěně šikmo, "Změř pravítkem odstup obou předních rohů od stěny. Natoč krabici, aby byl stejný."]

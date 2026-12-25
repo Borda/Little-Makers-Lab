@@ -2,11 +2,12 @@ title: Plazení housenky
 question: 🔮 Odhadni – Housenka se třikrát ohne a narovná. Kam doleze, když jí držíš jen hlavu, a kam, když konce střídáš?
 materials:
   - item: 📄 Čtvrtka na housenku
-    detail: 28 × 4 cm
+    detail: 28 × 7 cm
   - item: 📄 Čtvrtka na měrku
     detail: 22 × 12 cm
   - item: 🟨 Lepicí páska
     detail: 4 kousky
+  - item: 🟩 Lepicí tyčinka
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko
@@ -22,11 +23,11 @@ variants: [Jen hlavu, Střídáš konce, Rozdíl]
 reason:
   Prst drží jeden konec na místě, a tak se hýbe jen ten druhý. Ohyb přitáhne zadeček, narovnání po výměně vysune hlavu.
   Bez výměny odjede zadeček zase zpět. Vyšel ti tip? Tak leze i housenka píďalky po větvi.
-help: Uvolněte 50 cm hladkého stolu. Pomozte s prvním ohybem. Natrženou čtvrtku vyměňte.
+help: Uvolněte 50 cm hladkého stolu. Pomozte s prvním ohybem. Natržený ohyb přelepte páskou.
 challenges:
   child: Narýsuj čáru 5 cm. Zvedej hřbet jen k ní. O kolik se změní posun?
   teen: Tipni, jak střídat konce, aby housenka couvala. Udělej tři kroky a změř je.
-easier: Mladší pomocník vybere cíl a zavolá, až k němu hlava doleze.
+easier: Vynech vlnky a výztuhy. Mladší pomocník vybere cíl a zavolá, až k němu hlava doleze.
 next: Housenku drží prst. Co drží chodce, když se celý třese?
 how: 🛠️ Slož housenku
 test: 🧪 Porovnej posun
@@ -35,8 +36,12 @@ improve: 🚀 Vylepši pohyb
 gap: Délka pruhu
 construction:
   - [
-      "Vystřihni housenku",
-      "Vystřihni ze čtvrtky pruh 28 × 4 cm. Narýsuj čáry 3 cm od obou konců a jednu uprostřed, 14 cm od kraje. Na jeden konec nakresli oči. To je hlava. Druhý konec je zadeček.",
+      "Vystřihni a vyztuž",
+      "Vystřihni ze čtvrtky pruh 28 × 4 cm a dvě výztuhy 10 × 3 cm. Na pruh narýsuj čáry 3 cm od obou konců a jednu uprostřed, 14 cm od kraje. Natři výztuhy lepidlem a přilep je mezi čáry. Na čáru lepidlo nesmí. Přitlač je a napočítej do dvaceti.",
+    ]
+  - [
+      "Vystřihni vlnky",
+      "Po obou stranách každé výztuhy vystřihni tři mělké vlnky. Do výztuhy nestříhej. Jeden konec je hlava. Dvakrát ji nastřihni 2 cm hluboko, půl centimetru od krajů. To budou tykadla. Růžky mezi nimi zaobli. Druhý konec je zadeček a zůstane rovný. Otoč pruh, spoj vlnky čarami a na hlavu nakresli oči.",
     ]
   - [
       "Narýsuj měrku",
@@ -44,7 +49,7 @@ construction:
     ]
   - [
       "Přehni housenku",
-      "Přehni pruh uprostřed, oči nech venku. Ohyb je hřbet a míří nahoru. Potom ohni oba konce na čarách ven, aby ležely na stole. Každý ohyb přejeď prstem.",
+      "Přehni pruh uprostřed, oči nech venku a výztuhy uvnitř. Ohyb je hřbet a míří nahoru. Potom ohni oba konce na čarách ven, aby ležely na stole. Každý ohyb přejeď prstem. Nakonec ohni tykadla nahoru.",
     ]
   - [
       "Postav dráhu",
@@ -52,7 +57,7 @@ construction:
     ]
   - [
       "Zvedni hřbet",
-      "Dívej se zepředu z výšky stolu. Přitlač hlavu prsty ke stolu. Druhou rukou zvedni hřbet od čáry 2 k čáře 7. Volný konec netlač ani netahej.",
+      "Dívej se zepředu z výšky stolu. Prsty přitlač hlavu ke stolu, hned před tykadly. Druhou rukou zvedni hřbet od čáry 2 k čáře 7. Volný konec netlač ani netahej.",
     ]
   - [
       "Vyměň konec",
@@ -60,8 +65,8 @@ construction:
     ]
   - [
       "Sniž hřbet",
-      "Drž zadeček a pomalu sniž hřbet k čáře 2. To je jeden krok. Před dalším krokem přesuň prsty zpátky na hlavu. Po třetím kroku přitlač zadeček a hřbet pusť. Volnou rukou přilož nulu pravítka k hraně pásky a změř, kde začíná zadeček.",
+      "Drž zadeček a pomalu sniž hřbet k čáře 2. Hlava leze dopředu a prsty jdou s ní. To je jeden krok. Před dalším krokem přesuň prsty zpátky na hlavu. Po třetím kroku přitlač zadeček a hřbet pusť. Volnou rukou přilož nulu pravítka k hraně pásky a změř, kde začíná zadeček.",
     ]
 checks:
-  - ["Tělo se prohýbá", "Vyrovnej obě půlky rukou. Hřbet snižuj pomaleji."]
+  - ["Tělo se prohýbá", "Přilep výztuhy, které se odlepily. Obě půlky vyrovnej rukou."]
   - ["Konec trčí nahoru", "Ohni ho na čáře víc ven, až bude celý ležet na stole."]

@@ -1,19 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>The tent has tipped onto its side</title>
+  <title>The tent is tipping over</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <path d="M11.7 208.1L257.6 208.1L257.6 214.6L11.7 214.6Z" fill="#B08557" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M257.6 208.1L368.4 122.0L368.4 128.5L257.6 214.6Z" fill="#A3743F" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M11.7 208.1L257.6 208.1L368.4 122.0L122.4 122.0Z" fill="#E5BD86" stroke="#8F4A26" stroke-width="2.5"/>
-  <circle cx="91.6" cy="165" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
-  <circle cx="145.72" cy="199.44" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
-  <circle cx="288.4" cy="165" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
-  <text data-role="part" x="68.23" y="179.35" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">B</text>
-  <text data-role="part" x="158.676" y="204.032" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">C</text>
-  <text data-role="part" x="302.176" y="169.592" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">D</text>
-  <path d="M149.0 165.0L231.0 165.0L221.0 130.6L193.3 130.6Z" fill="#F39B58" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M149.0 165.0L208.0 86.3L213.2 104.0L193.3 130.6Z" fill="#FFD9A0" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M208.0 86.3L252.3 51.8L275.3 130.6L231.0 165.0Z" fill="#FFC26F" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M149.0 165.0L208.0 86.3L231.0 165.0Z" fill="none" stroke="#8F4A26" stroke-width="3"/>
-  <path d="M231.0 165.0c-10 14 -50 4 -86 24" fill="none" stroke="#0B5A55" stroke-width="3.5"/>
-  <path d="M231.0 165.0c14 -9 34 -8 46 2c-14 9 -34 7 -46 -2" fill="none" stroke="#C0392B" stroke-width="3"/>
+  <path d="M-2.3 208.1L243.6 208.1L243.6 214.6L-2.3 214.6Z" fill="#B08557" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M243.6 208.1L354.4 122.0L354.4 128.5L243.6 214.6Z" fill="#A3743F" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M-2.3 208.1L243.6 208.1L354.4 122.0L108.4 122.0Z" fill="#E5BD86" stroke="#8F4A26" stroke-width="2.5"/>
+  <circle cx="77.6" cy="165" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <text data-role="part" x="63.6" y="171.56" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">B</text>
+  <circle cx="131.72" cy="199.44" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <text data-role="part" x="146.48" y="205.18" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">C</text>
+  <circle cx="274.4" cy="165" r="3.5" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <text data-role="part" x="288.4" y="172.38" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">D</text>
+  <path d="M102.2 165.0L249.8 165.0L294.1 130.6L146.5 130.6Z" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <path d="M124.6 86.8L249.8 165.0L294.1 130.6L168.9 52.3Z" fill="#FFD9A0" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M145.5 99.8L222.0 70.3L266.3 35.8L189.8 65.4Z" fill="#A8562A" stroke="#8F4A26" stroke-width="2.5"/>
+  <circle cx="218.018" cy="70.346" r="1.8" fill="#FFFFFF" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M228.9 152.0L222.0 70.3L266.3 35.8L273.2 117.5Z" fill="#F39B58" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M222.0 70.3L229.4 64.5L230.7 80.9L223.4 86.6Z" fill="#FFE08A" stroke="#8A5A12" stroke-width="1.8"/>
+  <circle cx="226.363" cy="75.5604" r="1.8" fill="#FFFFFF" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M145.5 99.8L222.0 70.3L228.9 152.0" fill="none" stroke="#8F4A26" stroke-width="3"/>
+  <path d="M226.4 75.6C260.0 74.3 284.8 65.6 309.5 57.0 280.0 57.8 255.2 66.5 226.4 75.6" fill="none" stroke="#C0392B" stroke-width="3"/>
+  <path d="M226.4 75.6L226.1 66.7" fill="none" stroke="#0B5A55" stroke-width="3.5"/>
+  <circle cx="226.101" cy="66.6946" r="4.025" fill="#0B5A55" stroke="#0B5A55" stroke-width="1"/>
 </svg>

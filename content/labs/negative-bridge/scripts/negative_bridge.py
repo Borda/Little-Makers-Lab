@@ -1,120 +1,195 @@
-"""Check the movable pointer on a paper thermometer scaled across zero.
+"""Check the sliding arrow of a standing thermometer at every mark across zero.
 
-Purpose: Model how a paper marker lines up with a degree tick without covering the scale.
-Scope: Read the sheet, pointer and tick spacing in centimetres from out/geometry.json.
-    Signs and degree labels lie flat on the paper. The pointer travels along the marks
-    from +5 to −5. The scene shows +3 as the starting reading for all three comparisons.
+Purpose: Model a cereal box bottom that stands on its narrow side, with a paper scale and a captive arrow.
+Scope: Read the box, scale, column and arrow in centimetres from out/geometry.json. The arrow is a strip folded
+    round the glued card column, so it slides from +5 to -5 and cannot fall off. The scene shows the shared
+    start at +3 degrees.
 Usage: Run make model negative-bridge or make render negative-bridge from the project root.
-Outputs: Add the scale, pointer, tabletop and lighting to the studio. Log the measured
-    tick spacing and the narrowest clearance with the pointer at any allowed setting.
-Failure: Raise ValueError when marks sit outside the sheet or the pointer obscures a tick.
+Outputs: Add the thermometer, tabletop and lighting to the studio. Log the tick spacing, the free travel of the
+    arrow, its largest droop and the angle at which the box would tip over.
+Failure: Raise ValueError when a part leaves the paper, the arrow meets a glued end or hides a mark, or its play
+    is large enough to point at the wrong degree.
 Used by: The shared Blender studio for the local model and realistic opening illustration.
 """
 
-from math import atan2, hypot, isclose
+from math import atan, degrees, pi
 
 import bpy
-from geometry import mesh_bounds
+from geometry import check_length, mesh_bounds, mesh_object
 from studio import box, dimensions, light, material
 
 
-def _label(text, x, y, z, size, ink):
-    """Place a glyph centred on the tick so positive and negative readings line up."""
+def _label(text: str, x: float, y: float, z: float, size: float, ink) -> bpy.types.Object:
+    """Place an upright glyph centred on the tick so positive and negative readings line up."""
     bpy.ops.object.text_add()
     obj = bpy.context.object
     obj.name = f"Label {text}"
     obj.data.body = text
     obj.data.size = size
+    obj.data.offset = 0.012
     obj.data.materials.append(ink)
     bpy.ops.object.convert(target="MESH")
     bpy.ops.object.origin_set(type="ORIGIN_GEOMETRY", center="BOUNDS")
+    obj.rotation_euler.x = pi / 2
     obj.location = (x, y, z)
     return obj
 
 
+def _sheet(name: str, rows: list, finish) -> bpy.types.Object:
+    """Join sections of x, back, front and half height into one thin upright sheet."""
+    vertices = [
+        (x, y, z)
+        for x, back, front, half in rows
+        for y, z in ((back, -half), (front, -half), (front, half), (back, half))
+    ]
+    faces = [
+        (4 * i + a, 4 * i + b, 4 * i + 4 + b, 4 * i + 4 + a)
+        for i in range(len(rows) - 1)
+        for a, b in ((0, 1), (1, 2), (2, 3), (3, 0))
+    ]
+    end = 4 * len(rows)
+    return mesh_object(name, vertices, [*faces, (3, 2, 1, 0), (end - 4, end - 3, end - 2, end - 1)], finish)
+
+
+def _stand(d: dict) -> None:
+    """Stand the cut-off bottom of the box on its narrow side, with its open side on the left."""
+    printed = material("Teal printed cereal carton", (0.045, 0.33, 0.33), (27, 27, 27), 0.004)
+    width, height, depth, t = d["cut_height"], d["box_width"], d["box_depth"], d["card_thickness"]
+    parts = [
+        box("Front of the box", (0, t / 2, height / 2), (width, t, height), printed, 0.02),
+        box("Back of the box", (0, depth - t / 2, height / 2), (width, t, height), printed, 0.02),
+        box("Lower side", (0, depth / 2, t / 2), (width, depth, t), printed, 0.02),
+        box("Upper side", (0, depth / 2, height - t / 2), (width, depth, t), printed, 0.02),
+        box("Box bottom", (width / 2 - t / 2, depth / 2, height / 2), (t, depth, height), printed, 0.02),
+    ]
+    limits = [mesh_bounds(part) for part in parts]
+    for axis, expected in enumerate((width, depth, height)):
+        low, high = (pick(limit[axis][i] for limit in limits) for i, pick in enumerate((min, max)))
+        check_length("Standing box", high - low, expected)
+    print(f"Box tips past {degrees(atan(depth / height)):.0f} degrees")
+
+
+def _arrow(d: dict, right: float, stem: tuple, finish) -> list:
+    """Fold a strip round the column and glue only its pointed ends together on the left."""
+    t, half, reach = d["paper_thickness"], d["arrow_height"] / 2, d["arrow_strip"] / 2
+    fold = right + d["arrow_play"]
+    tip, shoulder = fold - reach, fold - reach + d["arrow_point"]
+    left = right - d["column_width"] - d["arrow_play"]
+    back, front = -t, stem[0] - t
+    rear = [(tip, back - t, back, 0.02), (shoulder, back - t, back, half), (fold, back - t, back, half)]
+    face = [
+        (tip, back - 2 * t, back - t, 0.02),
+        (shoulder, back - 2 * t, back - t, half),
+        (left - 0.15, back - 2 * t, back - t, half),
+        (left, front, stem[0], half),
+        (fold, front, stem[0], half),
+    ]
+    crease = [(fold, front, back, half), (fold + t, front, back, half)]
+    names = ("Arrow back layer", "Arrow front layer", "Arrow fold")
+    return [_sheet(name, rows, finish) for name, rows in zip(names, (rear, face, crease), strict=True)]
+
+
 def assemble() -> None:
-    """Check all eleven pointer positions and show the shared +3 °C start."""
+    """Check all eleven arrow positions and show the shared +3 °C start."""
     d = dimensions()
-    width, height, thickness = d["width"], d["height"], d["thickness"]
-    interval = d["interval"]
-    pw, ph, pt = d["pointer_width"], d["pointer_height"], d["pointer_thickness"]
-    if min(width, height, thickness, interval, pw, ph, pt) <= 0:
-        raise ValueError("Use positive sheet, interval and pointer dimensions")
-    stock = material("Warm white paper", (0.95, 0.85, 0.66), (27, 27, 27), 0.007)
-    gold = material("Golden pointer", (0.97, 0.56, 0.03), (21, 21, 21), 0.006)
-    ink = material("Pencil lines", (0.021, 0.038, 0.059), (30, 30, 30), 0.002)
-    cool = material("Blue pencil", (0.044, 0.30, 0.60), (30, 30, 30), 0.002)
-    warm = material("Brick pencil", (0.64, 0.13, 0.055), (30, 30, 30), 0.002)
-    sheet = box("A5 paper", (0, 0, thickness / 2), (width, height, thickness), stock, 0)
-    (left, right), (low, high), (bottom, top) = mesh_bounds(sheet)
-    for actual, expected in ((bottom, 0), (top, thickness), (right - left, width), (high - low, height)):
-        if not isclose(actual, expected, abs_tol=1e-5):
-            raise ValueError("The A5 sheet must match the stated dimensions and rest on the table")
+    if min(d.values()) <= 0:
+        raise ValueError("Use positive dimensions")
+    white = material("Warm white paper", (0.93, 0.88, 0.76), (27, 27, 27), 0.004)
+    grey = material("Grey cardboard", (0.46, 0.36, 0.25), (27, 27, 27), 0.004)
+    gold = material("Golden paper", (0.97, 0.50, 0.03), (21, 21, 21), 0.004)
+    ink = material("Pencil lines", (0.021, 0.038, 0.059), (30, 30, 30), 0.001)
+    cool = material("Blue pencil", (0.03, 0.16, 0.55), (30, 30, 30), 0.001)
+    warm = material("Red pencil", (0.62, 0.06, 0.035), (30, 30, 30), 0.001)
+    _stand(d)
 
-    x = -0.25
-    tick_length = 0.7
-    box("Thermometer stem", (x, 0, top + 0.001), (0.14, 10 * interval, 0.001), ink, 0)
-    bpy.ops.mesh.primitive_circle_add(
-        vertices=48, radius=0.46, fill_type="NGON", location=(x, -5 * interval - 0.46, top + 0.002)
+    t, step = d["paper_thickness"], d["interval"]
+    pw, ph = d["paper_width"], d["paper_height"]
+    low = (d["box_width"] - ph) / 2
+    if low < 0 or pw > d["cut_height"]:
+        raise ValueError("The scale must fit on the front of the box")
+    box("Scale paper", (0, -t / 2, low + ph / 2), (pw, t, ph), white, 0)
+    start = -pw / 2 + d["scale_margin"]
+    zero = low + ph - d["scale_margin"] - 5 * step
+    box("Scale line", (start, -t - 0.001, zero), (0.09, 0.002, 10 * step), ink, 0)
+    _label("°C", start + 0.2, -t - 0.002, zero + 6.6 * step, 1.15, ink)
+
+    # The arrow's back layer passes behind the column, and glue closes the same gap at both ends.
+    right = pw / 2 - d["column_margin"]
+    middle, radius = right - d["column_width"] / 2, d["bulb_diameter"] / 2
+    base = low + (ph - d["column_length"]) / 2
+    crown = base + d["column_length"]
+    stem = (-2 * t - d["card_thickness"], -2 * t)
+    depth, centre = d["card_thickness"], sum(stem) / 2
+    column = box(
+        "Cardboard column",
+        (middle, centre, (base + radius + crown) / 2),
+        (d["column_width"], depth, crown - base - radius),
+        grey,
+        0,
     )
-    bulb = bpy.context.object
-    bulb.name = "Thermometer bulb"
-    bulb.data.materials.append(cool)
-    _label("°C", 2.7, 5 * interval, top + 0.002, 1.24, ink)
+    bulbs = []
+    for name, thick, y, finish in (("Bulb", depth, centre, grey), ("Blue bulb face", 0.002, stem[0] - 0.001, cool)):
+        bpy.ops.mesh.primitive_cylinder_add(
+            vertices=96, radius=radius, depth=thick, location=(middle, y, base + radius), rotation=(pi / 2, 0, 0)
+        )
+        bulbs.append(bpy.context.object)
+        bulbs[-1].name = name
+        bulbs[-1].data.materials.append(finish)
+    box(
+        "Glue at the top",
+        (middle, -1.5 * t, crown - d["glue_length"] / 2),
+        (d["column_width"], t, d["glue_length"]),
+        grey,
+        0,
+    )
+    box("Glue under the bulb", (middle, -1.5 * t, base + radius), (2 * radius * 0.7, t, 2 * radius * 0.7), grey, 0)
+    check_length("Column", mesh_bounds(column)[2][1] - mesh_bounds(bulbs[0])[2][0], d["column_length"])
+    if mesh_bounds(bulbs[0])[0][1] >= pw / 2:
+        raise ValueError("The bulb must stay on the paper")
 
-    pointer_left = x + tick_length + 0.16
-    pointer = box("Movable paper pointer", (pointer_left + pw / 2, 0, top + pt / 2), (pw, ph, pt), gold, 0)
-    previous = None
-    sheet_margins = []
-    tick_margins = []
+    arrow = _arrow(d, right, stem, gold)
+    free = base + 2 * radius, crown - d["glue_length"]
+    droop = d["arrow_strip"] / 2 * 2 * d["arrow_play"] / d["arrow_height"]
+    if droop >= step / 2:
+        raise ValueError("A loose arrow must still point at the right mark")
+    previous, room, gaps = None, [], []
     for value in range(-5, 6):
-        y = value * interval
-        # The zero mark is thicker, but ends at the same place as all other marks.
+        z = zero + value * step
         tick = box(
             f"Tick {value:+}",
-            (x + tick_length / 2, y, top + 0.001),
-            (tick_length, 0.13 if value == 0 else 0.065, 0.001),
+            (start + d["tick_length"] / 2, -t - 0.001, z),
+            (d["tick_length"], 0.002, 0.13 if value == 0 else 0.07),
             ink,
             0,
         )
-        color = warm if value > 0 else cool if value < 0 else ink
-        label = f"{value:+}" if value else "0"
-        numeral = _label(label, x - 1.9, y, top + 0.002, 0.92, color)
-        (_, tick_right), (tick_low, tick_high), _ = mesh_bounds(tick)
-        (a, b), (c, e), _ = mesh_bounds(numeral)
-        if min(a - left, x - b, c - low, high - e) <= 0 or e - c >= interval:
-            raise ValueError(f"{label} must fit in the allotted space to the left of the scale")
-        mark_y = (tick_low + tick_high) / 2
-        if previous is not None and not isclose(mark_y - previous, interval, abs_tol=1e-5):
-            raise ValueError(f"Tick {label} must follow the previous mark by one degree")
-        previous = mark_y
-        pointer.location.y = mark_y
-        (p0, p1), (q0, q1), (z, _) = mesh_bounds(pointer)
-        edge = min(p0 - left, right - p1, q0 - low, high - q1)
-        if min(edge, p0 - tick_right) <= 0 or not isclose(z, top, abs_tol=1e-5):
-            raise ValueError(f"The pointer must stay beside tick {label} and flat on the sheet")
-        sheet_margins.append(edge)
-        tick_margins.append(p0 - tick_right)
-
-    # Draw a left-facing arrow on the same loose slip at the starting mark.
-    pointer.location.y = 3 * interval
-    tip = pointer_left + pw * 0.13
-    end = pointer_left + pw * 0.83
-    y = pointer.location.y
-    z = top + pt + 0.001
-    box("Arrow shaft", ((tip + end) / 2, y, z), (end - tip, 0.11, 0.001), ink, 0)
-    for lift in (-ph * 0.32, ph * 0.32):
-        wing = pw * 0.21
-        arrow = box("Arrow wing", (tip + wing / 2, y + lift / 2, z), (hypot(wing, lift), 0.11, 0.001), ink, 0)
-        arrow.rotation_euler.z = atan2(lift, wing)
-        (a, b), (c, e), _ = mesh_bounds(arrow)
-        if min(a - pointer_left, pointer_left + pw - b, c - (y - ph / 2), (y + ph / 2) - e) <= 0:
-            raise ValueError("The arrow must fit on the paper pointer")
-
+        colour = warm if value > 0 else cool if value < 0 else ink
+        # The built-in font has no true minus, and its hyphen is drawn wider here as a child would write it.
+        numeral = _label(f"{value:+}" if value else "0", start - 1.25, -t - 0.002, z, 0.95, colour)
+        (_, tick_end), _, (tick_low, tick_high) = mesh_bounds(tick)
+        (a, b), _, (c, e) = mesh_bounds(numeral)
+        if a <= -pw / 2 or b >= start or e - c >= step:
+            raise ValueError(f"{value:+} must fit beside its tick")
+        mark = (tick_low + tick_high) / 2
+        if previous is not None:
+            check_length("Tick spacing", mark - previous, step)
+        previous = mark
+        for part in arrow:
+            part.location.z = mark
+        bpy.context.view_layer.update()
+        spans = [mesh_bounds(part) for part in arrow]
+        lowest, highest = min(s[2][0] for s in spans), max(s[2][1] for s in spans)
+        room.append(min(lowest - free[0], free[1] - highest))
+        gaps.append(min(s[0][0] for s in spans) - tick_end)
+        if room[-1] <= 0 or not 0 <= gaps[-1] < 0.3:
+            raise ValueError(f"The arrow must slide freely and reach tick {value:+} without hiding it")
+    for part in arrow:
+        part.location.z = zero + 3 * step
     print(
-        f"11 ticks: {interval:.2f} cm pitch; pointer: {min(tick_margins):.2f} cm from tick, {min(sheet_margins):.2f} cm from edge"
+        f"11 ticks: {step:.2f} cm pitch; arrow: {min(room):.2f} cm from a glued end, "
+        f"{min(gaps):.2f} cm from the tick, droop at most {droop:.2f} cm"
     )
-    desk = material("Blue-grey desk", (0.035, 0.16, 0.22), (0.13, 8, 8), 0.011)
+
+    desk = material("Blue-grey desk", (0.42, 0.55, 0.60), (0.13, 8, 8), 0.011)
     box("Desk", (0, 0, -1), (100, 100, 2), desk, 0.1)
-    light((-20, 15, 30), (0, 0, 0), 11600, 20)
-    light((24, -23, 36), (0, 0, 0), 9400, 24)
+    light((-24, -30, 34), (0, 0, 9), 11600, 20)
+    light((28, -34, 22), (0, 0, 9), 7000, 24)

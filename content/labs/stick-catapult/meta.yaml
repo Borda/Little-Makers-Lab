@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: stick-catapult
 views:
   preview: { position: [16, -34, 26], target: [-3, 0, 0.5], scale: 34, size: [1440, 880] }
   lab: { position: [16, -34, 26], target: [-3, 0, 0.5], scale: 36, size: [1440, 700] }
-minutes: 35
+minutes: 30–55
 age: 7–12
 next: vibrating-ruler
 difficulty: medium

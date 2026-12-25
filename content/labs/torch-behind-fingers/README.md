@@ -22,6 +22,7 @@ Run `make model torch-behind-fingers` from the repository root. The model checks
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Torch behind fingers* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Colours of light, Science Learning Hub, University of Waikato. <https://www.sciencelearn.org.nz/resources/47-colours-of-light>. "White light is actually made of all of the colours of the rainbow because it contains all wavelengths" Fetched 2026-12-24.

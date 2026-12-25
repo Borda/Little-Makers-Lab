@@ -5,7 +5,7 @@ materials:
     detail: each 3 cm
   - item: 📄 Paper, 🧵 cloth, 🔳 bubble wrap
     detail: 15 × 15 cm
-  - item: 🟨 3 strips of tape
+  - item: 🟨 5 strips of tape
     detail: 6 cm each
 tools:
   - item: 🟫 Wooden board
@@ -18,14 +18,14 @@ steps:
   - 🟫 Put the board on the floor by the 🪑 table edge. Keep feet away. Hold a package by its stalk, its bottom level with the table top. Let go.
   - Unwrap the egg. 📏 Measure the flat spot in mm. Try the next package.
 rows: [Package, My guess, Flat spot (mm)]
-variants: [Paper, Cloth, Bubbles]
+variants: [Paper, Cloth, Bubble wrap]
 reason: The landing flattened the egg. A soft package squashes, the egg takes longer to stop, so the board pushes it less. Were you right? A car airbag protects people the same way.
-help: Clay and film are not for children under three. Keep feet off the board.
+help: Clay and bubble wrap are not for children under three. Keep feet off the board.
 easier: A younger helper rolls the eggs and finds the flat spot after each drop.
 next: Soft packing slowed the egg. Now fold a paper cushion.
 challenges:
-  child: Drop the paper package from knee height. By how many mm do the spots differ?
-  teen: Wrap an egg in fan-folded paper. Guess the flat spot, then measure it.
+  child: Roll the egg again. Wrap it in paper with new tape. Drop it from knee height. By how many mm do the spots differ?
+  teen: Roll the egg again. Fan-fold the paper and wrap the egg with new tape. Guess the flat spot, then measure it.
 how: 🛠️ Wrap the egg
 why: 💡 Understand protection
 test: 🧪 Test three packages
@@ -63,5 +63,5 @@ checks:
     ]
   - [
       "The package missed the board",
-      "Roll the egg into a ball again. Move the board right under the package and drop it once more.",
+      "Roll the egg into a ball again and wrap it the same way. Move the board right under the package and drop it once more.",
     ]

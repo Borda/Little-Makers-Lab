@@ -1,6 +1,6 @@
 """Assemble the reversing car and its single-axle cardboard trailer.
 
-Purpose: Check the cap wheel and straw fit, the raised cardstock pivot and three release offsets for the trailer.
+Purpose: Check the cap wheels, the straw in its chassis notches, the raised pivot and three release offsets.
 Scope: Read centimetres from out/geometry.json and place a rigid toy car, coupled trailer and squared test lane.
     The model checks both offset signs and the straight start as fixed poses. It estimates the dot after the reverse
     for wheels that roll without slipping. It does not simulate friction.
@@ -10,7 +10,7 @@ Failure: Raise ValueError if the axle cannot turn, the layers bind at the pivot,
 Used by: tools/studio.py during local model checks and illustrated opening builds.
 """
 
-from math import asin, atan, cos, degrees, exp, isclose, pi, sin, tan, tau
+from math import asin, atan, cos, degrees, exp, hypot, isclose, pi, sin, tan, tau
 
 import bpy
 from mathutils import Matrix, Vector
@@ -56,6 +56,75 @@ def _pivot_hole(plate, radius):
     bpy.data.objects.remove(cutter, do_unlink=True)
 
 
+def _deck(d: dict, z: float, finish: bpy.types.Material) -> bpy.types.Object:
+    """Cut the top of the chassis with its narrow drawbar from thin card."""
+    length, width, thickness = d["tongue"]
+    front, back, half = -d["pivot_inset"], length - d["pivot_inset"], width / 2
+    shoulder, nose = d["skirt"][0], d["drawbar_width"] / 2
+    outline = [(front, -nose), (shoulder, -half), (back, -half), (back, half), (shoulder, half), (front, nose)]
+    count = len(outline)
+    points = [(x, y, level) for level in (-thickness / 2, thickness / 2) for x, y in outline]
+    faces = [tuple(reversed(range(count))), tuple(range(count, 2 * count))]
+    faces += [(i, (i + 1) % count, (i + 1) % count + count, i + count) for i in range(count)]
+    mesh = bpy.data.meshes.new("Thin card chassis top")
+    mesh.from_pydata(points, [], faces)
+    mesh.update()
+    obj = bpy.data.objects.new("Thin card chassis top", mesh)
+    bpy.context.collection.objects.link(obj)
+    obj.location = (0, 0, z)
+    mesh.materials.append(finish)
+    return obj
+
+
+def _skirts(d: dict, top: float, finish: bpy.types.Material) -> None:
+    """Fold both sides of the chassis down and leave a notch for the straw in each."""
+    start, depth = d["skirt"]
+    end = d["tongue"][0] - d["pivot_inset"]
+    card, notch = d["thin_card"], d["notch"]
+    for side in (-1, 1):
+        y = side * (d["tongue"][1] - card) / 2
+        for x0, x1 in ((start, d["axle_x"] - notch / 2), (d["axle_x"] + notch / 2, end)):
+            box("Folded chassis side", ((x0 + x1) / 2, y, top - depth / 2), (x1 - x0, card, depth), finish, 0.01)
+
+
+def _bed_print(d: dict, floor: float, lamp: bpy.types.Material, ink: bpy.types.Material) -> None:
+    """Show the planks and tail lights printed on the outside of the cargo bed."""
+    length, width, height = d["cargo_bed"]
+    front = d["cargo_bed_front"]
+    rear = front + length
+    for level in (height / 3, 2 * height / 3):
+        for side in (-1, 1):
+            box("Printed plank", (front + length / 2, side * width / 2, floor + level), (length, 0.01, 0.03), ink, 0)
+    for side in (-1, 1):
+        box("Printed tail light", (rear, side * 1.05, floor + height / 2), (0.012, 0.5, 0.4), lamp, 0)
+
+
+def _check_chassis(d: dict, base: float, plate_top: float) -> None:
+    """Reject a chassis that drops the straw, touches the table or hits the car while it turns."""
+    shoulder, depth = d["skirt"]
+    straw_radius = d["straw"][2]
+    tongue_bottom = base + d["cap"][0] + straw_radius
+    half = d["tongue"][1] / 2
+    overhang = d["straw"][0] / 2 - half
+    if not 2 * straw_radius < d["notch"] < 2 * straw_radius + 0.15 or not 2 * straw_radius < depth:
+        raise ValueError("The straw must sit fully inside both notches with little play")
+    if tongue_bottom - depth < base + 0.5 or overhang <= 0.2 or d["cap_face"] - half <= overhang:
+        raise ValueError("The folded sides must clear the table and the straw must keep the caps away from them")
+    swept = hypot(shoulder, half)
+    car_corner = hypot(-5.8 + d["car"][0] / 2 + 0.07, d["car"][1] / 2)
+    plate_corner = hypot(d["pivot_inset"], d["platform"][1] / 2)
+    if swept <= max(car_corner, plate_corner) or plate_top >= tongue_bottom:
+        raise ValueError("The folded sides must pass the car and part B at every angle")
+    hub, hub_depth = d["hub"]
+    inside = d["cap"][0] - 0.16
+    reach = d["skewer"][0] / 2 - d["cap_face"] - 0.11
+    if hub / 2**0.5 >= inside or not hub_depth < reach < d["cap"][1] - 0.11:
+        raise ValueError("The hub must fit inside the cap and the skewer must pass through it")
+    print(
+        f"Straw in two notches {2 * half:g} cm apart, {overhang:.2f} cm outside each. Sides {tongue_bottom - depth - base:.2f} cm above the table and {swept - car_corner:.2f} cm from the car in a full turn. Skewer {reach - hub_depth:.2f} cm past each hub."
+    )
+
+
 def assemble() -> None:
     """Check the hitch, cargo bed and guide ruler and show the toy at the left start."""
     d = dimensions()
@@ -67,14 +136,16 @@ def assemble() -> None:
     toy_radius, toy_width = d["car_wheel"]
     bed_length, bed_width, bed_height = d["cargo_bed"]
     bed_front = d["cargo_bed_front"]
-    card = d["cargo_card_thickness"]
+    card = d["thin_card"]
     teal = material("Turquoise toy paint", (0.015, 0.37, 0.40), (17, 17, 17), 0.003, 0.32)
     cream = material("Cream toy trim", (0.96, 0.87, 0.64), (17, 17, 17), 0.004, 0.35)
     glass = material("Dark toy windows", (0.028, 0.16, 0.23), (12, 12, 12), 0.003)
     rubber = material("Dark rubber", (0.038, 0.045, 0.055), (24, 24, 24), 0.005)
     cap_finish = material("Red bottle caps", (0.75, 0.068, 0.028), (20, 20, 20), 0.004)
     kraft = material("Corrugated kraft", (0.77, 0.46, 0.24), (8, 29, 22), 0.024)
-    carton = material("Coral cardstock", (0.80, 0.18, 0.085), (17, 17, 17), 0.008)
+    carton = material("Yellow printed card", (0.93, 0.52, 0.10), (17, 17, 17), 0.006)
+    printed = material("Cream printed card", (0.93, 0.80, 0.56), (17, 17, 17), 0.006)
+    plank_ink = material("Brown printed line", (0.30, 0.13, 0.03), (17, 17, 17), 0.002)
     blue = material("Blue straw", (0.04, 0.43, 0.73), (10, 10, 10), 0.004)
     wood = material("Bamboo skewer", (0.64, 0.44, 0.24), (28, 4, 14), 0.018)
     tape = material("Pale tape", (0.93, 0.78, 0.44), (25, 25, 25), 0.006)
@@ -165,17 +236,17 @@ def assemble() -> None:
     box("Tape on rear deck", (-2.15, 0, plate_top + 0.012), (1, 3.15, 0.026), tape, 0.01)
     pin = d["pin_radius"]
     tongue_top = tongue_bottom + tongue_thickness
+    shaft_top = tongue_top - plate_top + 0.28
     _tube(
         "Pin head and shaft",
         (0, 0, plate_top - 0.27),
-        [(0, 0), (pin, 0), (pin, 0.59), (0.31, 0.59), (0.31, 0.66), (0, 0.66)],
+        [(0, 0), (pin, 0), (pin, shaft_top), (0.31, shaft_top), (0.31, shaft_top + 0.07), (0, shaft_top + 0.07)],
         brass,
     )
 
     before = set(bpy.context.scene.objects)
-    tongue = box(
-        "Cardboard drawbar", (tongue_length / 2 - inset, 0, tongue_top - tongue_thickness / 2), d["tongue"], kraft, 0.04
-    )
+    tongue = _deck(d, tongue_top - tongue_thickness / 2, printed)
+    _skirts(d, tongue_top - tongue_thickness / 2, printed)
     _pivot_hole(tongue, pin_bore)
     bed_x = bed_front + bed_length / 2
     box("Paper cargo deck", (bed_x, 0, tongue_top + card / 2), (bed_length, bed_width, card), carton, 0.008)
@@ -195,6 +266,7 @@ def assemble() -> None:
             carton,
             0.008,
         )
+    _bed_print(d, tongue_top + card, cap_finish, plank_ink)
     _tube(
         "Red dot on the rear edge",
         (d["dot_x"], 0, tongue_top),
@@ -240,14 +312,18 @@ def assemble() -> None:
         cap = _tube("Bottle cap wheel", axle, profile, cap_finish, around_y=True)
         if not isclose(min(v.co.z + cap.location.z for v in cap.data.vertices), base, abs_tol=0.0001):
             raise ValueError("Both cap rims must meet the tabletop")
-    box("Tape over straw", (d["axle_x"], 0, axle_z + straw_radius - 0.15), (0.75, 3.2, 0.14), tape, 0.035)
+        hub, hub_depth = d["hub"]
+        hub_y = cap_inner + side * (0.11 + hub_depth / 2)
+        box("Card hub glued in the cap", (d["axle_x"], hub_y, axle_z), (hub, hub_depth, hub), kraft, 0.01)
+    box("Tape under the straw", (d["axle_x"], 0, axle_z - straw_radius - 0.02), (1.8, 2.8, 0.03), tape, 0.01)
 
     bpy.context.view_layer.update()
+    _check_chassis(d, base, plate_top)
     gap = d["cap_face"] - sleeve.dimensions.y / 2
     hidden = d["cap_face"] + cap_depth - shaft.dimensions.y / 2
     if not shaft_radius < straw_bore < straw_radius or gap <= 0 or not 0 < hidden < cap_depth - 0.11 or pin >= pin_bore:
         raise ValueError("Provide clearance in the sleeve and around the pin and hide the skewer ends inside the caps")
-    if inset <= pin_bore or tongue_width / 2 <= pin_bore or not plate_top < tongue_bottom:
+    if inset <= pin_bore or d["drawbar_width"] / 2 <= pin_bore + 0.4 or not plate_top < tongue_bottom:
         raise ValueError("The pin needs material around the pivot and space between the card layers")
     if (
         not 0.31 < bed_front < bed_front + bed_length < d["dot_x"] - 0.2 < tongue_length - inset - 0.3

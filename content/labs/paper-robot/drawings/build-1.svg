@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Mark every 5 cm along each side of a 15 cm square, then join the marks</title>
+  <title>Mark every 6 cm along each side of an 18 cm square, join the marks and add circle, cross and star</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
   <rect x="5" y="45" width="153" height="153" rx="2" fill="#FFF4D9" stroke="#4A6273" stroke-width="1.6"/>
   <rect x="14" y="54" width="135" height="135" rx="0" fill="none" stroke="#153449" stroke-width="1.6"/>
@@ -72,10 +72,13 @@
   <path d="M251 144H386" fill="none" stroke="#153449" stroke-width="1.6"/>
   <g data-role="dimension">
     <path d="M251 36L386 36M251 30L251 42M386 30L386 42" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="318.5" y="27" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
+    <text data-role="measure" x="318.5" y="27" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">18 cm</text>
   </g>
   <g data-role="dimension">
     <path d="M233 54L233 99M239 54L227 54M239 99L227 99" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="194" y="85.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+    <text data-role="measure" x="194" y="85.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
   </g>
+  <circle cx="273.5" cy="166.5" r="20.34" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M306.8 109.8L330.2 133.2M330.2 109.8L306.8 133.2" fill="none" stroke="#9C2F22" stroke-width="3.78"/>
+  <path d="M363.50 61.70L367.26 71.82L378.05 72.27L369.59 78.98L372.49 89.38L363.50 83.40L354.51 89.38L357.41 78.98L348.95 72.27L359.74 71.82Z" fill="#153449" stroke="#153449" stroke-width="0.8"/>
 </svg>

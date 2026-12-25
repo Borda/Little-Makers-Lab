@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: bead-abacus
 views:
-  preview: { position: [0, -38, 48], target: [0, 0, 0], scale: 42, size: [1440, 880] }
-  lab: { position: [0, -40, 46], target: [0, 0, 0], scale: 40, size: [1440, 760] }
-minutes: 30
+  preview: { position: [-7, -33, 46], target: [0, 0, 1], scale: 54, size: [1440, 880] }
+  lab: { position: [-7, -33, 45], target: [0, 0, 1], scale: 62, size: [1440, 760] }
+minutes: 30–60
 age: 7–12
 next: estimating-quantities
 difficulty: medium

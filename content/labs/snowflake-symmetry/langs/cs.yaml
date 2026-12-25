@@ -37,11 +37,14 @@ construction:
     ]
   - [
       "Postav zrcátko a otáčej",
-      "Rozlož vločku na stůl. Postav zrcátko hranou na přehyb přes střed. Dívej se zepředu do zrcátka. Vypadá vločka celá? Otáčej zrcátkem kolem středu a zastav, kdykoli odraz znovu sedí. Malý posun nevadí.",
+      "Rozlož vločku na stůl. Vločka z půlkruhu má jen jeden přehyb. Změř ho pravítkem a v polovině udělej tečku, to je střed. Postav zrcátko hranou na přehyb přes střed. Dívej se zepředu do zrcátka. Vypadá vločka celá? Otáčej zrcátkem kolem středu a zastav, kdykoli odraz znovu sedí. Malý posun nevadí.",
     ]
 checks:
   - [
       "Jedna vrstva kouká ven",
       "Přehyby ještě nemačkej. Papír povol, posuň rohy a srovnej okraje. Potom teprve přitlač.",
     ]
-  - ["Vločka v zrcátku je moc dlouhá", "Zrcátko stojí mimo střed. Posuň jeho hranu na místo, kde se přehyby kříží."]
+  - [
+      "Vločka v zrcátku je moc dlouhá",
+      "Zrcátko stojí mimo střed. Posuň jeho hranu na místo, kde se přehyby kříží, u vločky z půlkruhu na tečku.",
+    ]

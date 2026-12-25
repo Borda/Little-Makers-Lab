@@ -1,8 +1,15 @@
+# Centimetres. Two slits in the middle of each wall leave a tooth. Each string end winds round one tooth.
 frame_side: 24
 wall_height: 4
 wall_thickness: 0.4
-cord_length: 35
+slit_depth: 1
+tooth_width: 1
+turns: 2
+cord_length: 45
 cord_radius: 0.1
 knot_radius: 0.34
-tape_length: 4
-tape_on_rim: 1
+# The spiral is added after the test. It starts near the knot and moves out on every arm.
+spiral_length: 140
+spiral_start: 2.5
+spiral_step: 0.7
+spiral_crossings: 12

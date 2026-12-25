@@ -1,16 +1,18 @@
-"""Build the folded paper cabin and check the same run at three slopes.
+"""Build the card cabin with its folded hanger and check the same run at three slopes.
 
-Purpose: Let editors match the model to the paper net, roof attachment and tabletop test.
+Purpose: Let editors match the model to the card net, the hanger strip and the tabletop test.
 Scope: Dimensions in centimetres come from out/geometry.json. The line between the adult
-    grips is straight. The model checks fit, symmetry and geometric clearance for the box
-    and the quick flat cabin. It does not simulate friction, hand motion, sag or acceleration.
+    grips is straight. The model checks the wrap of the hanger, symmetry, the balance on the
+    straw and geometric clearance for the cabin and the quick flat cabin. It does not simulate
+    friction, hand motion, sag, glue strength or acceleration.
 Usage: Run make model cable-car or make render cable-car from the repository root.
-Outputs: Add the boxed cabin, middle run, table and lighting to the shared studio scene.
+Outputs: Add the cabin on its hanger, middle run, table and lighting to the shared studio scene.
 Failure: Raise ValueError if dimensions cannot reproduce the fits required by the instructions.
 Used by: tools/studio.py during model preparation and illustrated publication builds.
 """
 
-from math import asin, cos, hypot, isclose, sin, tau
+from itertools import pairwise
+from math import acos, asin, cos, hypot, isclose, sin, sqrt, tan, tau
 
 import bpy
 from mathutils import Vector
@@ -43,142 +45,194 @@ def _straw(d):
     return straw
 
 
-def _cabin(d, straw, tape):
-    """Fold six paper faces around the roof centreline and add the visible markings."""
-    width, depth, height = (d[f"cabin_{side}"] for side in ("width", "depth", "height"))
-    thickness = d["paper_thickness"]
-    roof = -d["straw_diameter"] / 2
-    middle = roof - height / 2
-    paper = material("Terracotta pencil on paper", (0.90, 0.13, 0.065), (21, 21, 21), 0.009)
-    white = material("White paper windows", (0.94, 0.94, 0.94), (11, 11, 11), 0.008)
-    ink = material("Indigo pencil", (0.022, 0.036, 0.073), (13, 13, 13), 0.007)
-    portrait_colours = [
+def _solid(name, outline, shift, surface, parent):
+    """Give a flat outline the thickness of its card or tape by shifting a copy of it."""
+    n = len(outline)
+    points = [Vector(p) for p in outline]
+    vertices = points + [p + Vector(shift) for p in points]
+    faces = [tuple(range(n)), tuple(range(2 * n - 1, n - 1, -1))]
+    faces += [(i, i + n, (i + 1) % n + n, (i + 1) % n) for i in range(n)]
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], faces)
+    mesh.update()
+    part = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(part)
+    part.data.materials.append(surface)
+    part.parent = parent
+    return part
+
+
+def _wrap_drop(d):
+    """Find how far below the centre of the straw the two arms of the hanger meet."""
+    radius = (d["straw_diameter"] + d["card_thickness"]) / 2
+    low, high = radius, d["hanger_wrap"]
+    for _ in range(60):
+        drop = (low + high) / 2
+        length = radius * (tau - 2 * acos(radius / drop)) + 2 * sqrt(drop**2 - radius**2)
+        low, high = (drop, high) if length < d["hanger_wrap"] else (low, drop)
+    return radius, drop
+
+
+def _hanger(d, straw):
+    """Wrap one strip over the straw, join its arms and spread its feet on the roof.
+
+    Returns:
+        The parts, the height of the roof and the area and middle height of the strip.
+    """
+    radius, drop = _wrap_drop(d)
+    card = d["card_thickness"]
+    roof = -drop - d["hanger_arm"]
+    blue = material("Printed blue cereal card", (0.035, 0.25, 0.50), (18, 18, 18), 0.004, 0.45)
+    meet = tau / 2 - acos(radius / drop)
+    curve = [(radius * sin(meet * i / 24), radius * cos(meet * i / 24)) for i in range(-24, 25)]
+    # The strip narrows evenly from its feet to the start of the wrap.
+    wide, narrow = d["hanger_width"] / 2, d["hanger_top"] / 2
+    rows = [(-d["hanger_foot"], roof, wide), (-card / 2, roof, wide), (-card / 2, -drop, narrow)]
+    profile = [*rows, *((y, z, narrow) for y, z in curve), *((-y, z, w) for y, z, w in reversed(rows))]
+    mesh = bpy.data.meshes.new("Hanger")
+    mesh.from_pydata(
+        [(side * w, y, z) for y, z, w in profile for side in (-1, 1)],
+        [],
+        [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(len(profile) - 1)],
+    )
+    mesh.update()
+    strip = bpy.data.objects.new("Hanger of cereal card", mesh)
+    bpy.context.collection.objects.link(strip)
+    strip.data.materials.append(blue)
+    strip.parent = straw
+    thick = strip.modifiers.new("Card", "SOLIDIFY")
+    thick.thickness = card
+    thick.offset = 0
+    area = moment = 0.0
+    for (y0, z0, w0), (y1, z1, w1) in pairwise(profile):
+        piece = hypot(y1 - y0, z1 - z0) * (w0 + w1)
+        area += piece
+        moment += piece * (z0 + z1) / 2
+    if 2 * d["hanger_foot"] > d["cabin_depth"] or d["hanger_width"] > d["roof_width"]:
+        raise ValueError("Both feet of the hanger must rest on the roof")
+    return roof - card / 2, area, moment
+
+
+def _passengers(d, straw, roof):
+    """Glue a printed side with three pencil portraits on both long walls."""
+    red = material("Red printed paper", (0.80, 0.075, 0.04), (21, 21, 21), 0.006)
+    cream = material("Yellow printed paper", (0.95, 0.52, 0.05), (21, 21, 21), 0.006)
+    white = material("White paper windows", (0.94, 0.94, 0.94), (11, 11, 11), 0.006)
+    ink = material("Indigo pencil", (0.022, 0.036, 0.073), (13, 13, 13), 0.004)
+    flare = (d["floor_width"] - d["roof_width"]) / 2 / d["cabin_height"]
+    half = lambda depth: d["roof_width"] / 2 + flare * depth - 0.25
+    colours = [
         ((0.75, 0.42, 0.19), (0.08, 0.33, 0.22)),
         ((0.37, 0.17, 0.085), (0.24, 0.11, 0.44)),
         ((0.91, 0.61, 0.40), (0.08, 0.39, 0.56)),
     ]
-    panel_specs = [
-        ("Roof", (0, 0, roof - thickness / 2), (width, depth, thickness)),
-        ("Floor", (0, 0, roof - height + thickness / 2), (width, depth, thickness)),
+    pencils = [
+        [material(f"Portrait {i} {j}", rgb, (12, 12, 12), 0.003) for j, rgb in enumerate(c)]
+        for i, c in enumerate(colours)
     ]
     for side in (-1, 1):
-        panel_specs.extend(
-            [
-                ("Window wall", (0, side * (depth - thickness) / 2, middle), (width, thickness, height)),
-                ("End wall", (side * (width - thickness) / 2, 0, middle), (thickness, depth, height)),
-            ]
-        )
-    panels = []
-    for name, centre, size in panel_specs:
-        panel = box(name, centre, size, paper, 0)
-        panel.parent = straw
-        panels.append(panel)
+        y = side * d["cabin_depth"] / 2
 
-    # Paper faces have the same areal density. Window portraits are pencil marks on those faces.
-    moment = Vector((0, 0, 0))
-    total_area = 0
-    for _, centre, size in panel_specs:
-        area = size[0] * size[1] * size[2] / thickness
-        total_area += area
-        moment += Vector(centre) * area
-    centre = moment / total_area
-    if abs(centre.x) > 1e-5 or abs(centre.y) > 1e-5 or centre.z >= roof:
-        raise ValueError("The paper cabin must balance directly below the centred straw")
+        def band(name, top, bottom, surface, lift, y=y, side=side):
+            corners = [(-half(top), top), (half(top), top), (half(bottom), bottom), (-half(bottom), bottom)]
+            _solid(name, [(x, y + side * lift, roof - z) for x, z in corners], (0, side * 0.01, 0), surface, straw)
 
-    zoom = width / 6
-    for i, (skin, shirt) in enumerate(portrait_colours):
-        colours = [
-            material(f"Portrait {i} {name}", rgb, (12, 12, 12), 0.003)
-            for name, rgb in (("face", skin), ("shirt", shirt))
-        ]
-        x = (i - 1) * width * 0.30
-        for direction in (-1, 1):
-            y = direction * depth / 2
-            pane = box("White window", (x, y, middle + 0.25 * zoom), (1.42 * zoom, 0.02, 1.65 * zoom), white, 0.045)
+        band("Printed side", 0.2, 3.8, red, 0.001)
+        band("Printed stripe", 3.05, 3.35, cream, 0.006)
+        for i, (skin, shirt) in enumerate(pencils):
+            x = (i - 1) * 1.9
+            pane = box("White window", (x, y + side * 0.012, roof - 1.65), (1.6, 0.012, 2.1), white, 0.005)
             pane.parent = straw
-            for name, dx, z, w, h, color in (
-                ("Shoulders", 0, -0.12, 0.83, 0.43, colours[1]),
-                ("Face", 0, 0.32, 0.55, 0.66, colours[0]),
-                ("Hair", 0, 0.57, 0.56, 0.17, ink),
-                ("Left eye", -0.11, 0.37, 0.06, 0.075, ink),
-                ("Right eye", 0.11, 0.37, 0.06, 0.075, ink),
-                ("Smile", 0, 0.20, 0.15, 0.05, ink),
+            for name, dx, z, w, h, colour in (
+                ("Shoulders", 0, -2.42, 1.0, 0.5, shirt),
+                ("Face", 0, -1.82, 0.7, 0.8, skin),
+                ("Hair", 0, -1.48, 0.72, 0.24, ink),
+                ("Left eye", -0.14, -1.80, 0.08, 0.10, ink),
+                ("Right eye", 0.14, -1.80, 0.08, 0.10, ink),
+                ("Smile", 0, -2.02, 0.2, 0.06, ink),
             ):
-                centre = (x + dx * zoom, y + direction * 0.018, middle + z * zoom)
-                mark = box(name, centre, (w * zoom, 0.011, h * zoom), color, min(w, h) * 0.15)
+                mark = box(name, (x + dx, y + side * 0.021, roof + z), (w, 0.008, h), colour, 0)
                 mark.parent = straw
 
-    # Show each paper join as a narrow strip wrapped across both touching faces.
-    seam_tape = material("Clear tape on paper", (0.95, 0.30, 0.135), (13, 13, 13), 0.005, 0.42)
-    for x_sign in (-1, 1):
-        for y_sign in (-1, 1):
-            x_edge, y_edge = x_sign * width / 2, y_sign * depth / 2
-            front = box(
-                "Corner tape on window wall",
-                (x_edge - x_sign * 0.10, y_edge, middle),
-                (0.20, 0.012, height - 0.10),
-                seam_tape,
-                0,
-            )
-            end = box(
-                "Corner tape on end wall",
-                (x_edge, y_edge - y_sign * 0.10, middle),
-                (0.012, 0.20, height - 0.10),
-                seam_tape,
-                0,
-            )
-            front.parent = end.parent = straw
-        floor_side = box(
-            "Floor tape on end", (x_sign * width / 2, 0, roof - height + 0.08), (0.012, depth, 0.16), seam_tape, 0
-        )
-        floor_side.parent = straw
-    front_floor = box("Floor tape on front", (0, -depth / 2, roof - height + 0.08), (width, 0.012, 0.16), seam_tape, 0)
-    front_floor.parent = straw
 
-    # Two strips wrap the straw and bridge onto the roof on both sides.
-    radius = -roof
-    wrap = radius + 0.006
-    for x in (-width * 0.30, width * 0.30):
-        profile = (
-            [(-depth * 0.35, roof + 0.006), (-wrap, roof + 0.006)]
-            + [(wrap * sin(tau * i / 64), wrap * cos(tau * i / 64)) for i in range(-16, 17)]
-            + [(wrap, roof + 0.006), (depth * 0.35, roof + 0.006)]
-        )
-        mesh = bpy.data.meshes.new("Tape")
-        mesh.from_pydata(
-            [(x + dx, y, z) for y, z in profile for dx in (-0.42, 0.42)],
-            [],
-            [(i, i + 1, i + 3, i + 2) for i in range(0, 2 * len(profile) - 2, 2)],
-        )
-        mesh.update()
-        strip = bpy.data.objects.new("Tape across straw", mesh)
-        bpy.context.collection.objects.link(strip)
-        strip.data.materials.append(tape)
-        strip.parent = straw
+def _cabin(d, straw, tape):
+    """Fold the net below the hanger, close its joints and weigh all card areas."""
+    roof, area, moment = _hanger(d, straw)
+    card = d["card_thickness"]
+    top, bottom = d["roof_width"] / 2, d["floor_width"] / 2
+    deep, floor = d["cabin_depth"] / 2, roof - d["cabin_height"]
+    grey = material("Grey cereal card", (0.42, 0.36, 0.29), (17, 17, 17), 0.010)
+    front = [(-top, -deep, roof), (top, -deep, roof), (bottom, -deep, floor), (-bottom, -deep, floor)]
+    back = [(x, -y, z) for x, y, z in front]
+    right = [(top, -deep, roof), (top, deep, roof), (bottom, deep, floor), (bottom, -deep, floor)]
+    left = [(-x, y, z) for x, y, z in right]
+    slab = lambda half, z: [(-half, -deep, z), (half, -deep, z), (half, deep, z), (-half, deep, z)]
+    walls = [
+        ("Front wall", front, (0, card, 0)),
+        ("Back wall", back, (0, -card, 0)),
+        ("Right end", right, (-card, 0, 0)),
+        ("Left end", left, (card, 0, 0)),
+        ("Roof", slab(top, roof), (0, 0, -card)),
+        ("Floor", slab(bottom, floor), (0, 0, card)),
+    ]
+    panels = [_solid(name, outline, shift, grey, straw) for name, outline, shift in walls]
+    slope = hypot(bottom - top, d["cabin_height"])
+    share = (top + 2 * bottom) / (top + bottom) / 3
+    height = d["cabin_height"]
+    for size, z in (
+        (4 * top * deep, roof),
+        (4 * bottom * deep, floor),
+        (2 * (top + bottom) * height, roof - share * height),
+        (4 * deep * slope, roof - height / 2),
+    ):
+        area += size
+        moment += size * z
+    # Every part is symmetric about the straw, so only the depth of the balance point can differ.
+    balance = -moment / area
+    steepest = asin((max(d["starts"]) - d["finish"]) / (d["string_length"] - 2 * d["grip"]))
+    reach = balance * tan(steepest)
+    if reach >= d["straw_length"] / 2:
+        raise ValueError("On the steepest line the weight must pull between the two ends of the straw")
+    print(
+        f"Roof {-roof:.2f} cm and floor {-floor:.2f} cm below the straw centre, sloping edge {slope:.2f} cm, "
+        f"balance point {balance:.2f} cm deep, {reach:.2f} cm from the middle on the steepest line"
+    )
+    _passengers(d, straw, roof)
+
+    # Tape covers the four upright corners, and the free edges of the floor.
+    for x, y in ((sx, sy) for sx in (-1, 1) for sy in (-1, 1)):
+        wall = [(x * (top - 0.02), roof - 0.06), (x * (bottom - 0.02), floor + 0.05)]
+        strip = [
+            (wall[0][0], wall[0][1]),
+            wall[1],
+            (wall[1][0] - x * 0.22, wall[1][1]),
+            (wall[0][0] - x * 0.22, wall[0][1]),
+        ]
+        _solid("Corner tape", [(a, y * (deep + 0.002), z) for a, z in strip], (0, y * 0.008, 0), tape, straw)
+        ends = [
+            (a, z, y * (deep - inset))
+            for (a, z), inset in zip((*wall, *reversed(wall)), (0, 0, 0.35, 0.35), strict=True)
+        ]
+        _solid("Corner tape", [(a + x * 0.025, b, z) for a, z, b in ends], (x * 0.008, 0, 0), tape, straw)
     return panels
 
 
 def _check_fit(d, line, markers, cord, straw, panels):
-    """Measure the bore, both end stops and the table gap for the box and flat paper."""
+    """Measure the bore, both end stops and the table gap for the cabin and the flat paper."""
     span = d["string_length"] - 2 * d["grip"]
     low, middle, high = d["starts"]
     if not d["finish"] < low < middle < high < d["finish"] + span:
         raise ValueError("Each start must be higher than the finish and reachable on the same line")
     straw_length = d["straw_length"]
-    if not 0 < d["cabin_width"] < straw_length < span:
-        raise ValueError("The centred box must sit inside the straw ends and fit between the hands")
-    overhang = (straw_length - d["cabin_width"]) / 2
-    if not isclose(overhang, 1.0, abs_tol=1e-5):
-        raise ValueError("The straw must extend 1 cm beyond each end of the roof")
+    if not 0 < d["floor_width"] < straw_length < span:
+        raise ValueError("The cabin must sit inside the straw ends and fit between the hands")
+    overhang = (straw_length - d["floor_width"]) / 2
     bpy.context.view_layer.update()
     string_radius = max(v.co.x for v in cord.data.vertices)
     bore = min(hypot(v.co.y, v.co.z) for v in straw.data.vertices)
     gap = 2 * (bore - string_radius)
     if gap <= 0 or not isclose(straw.location.z + bore, string_radius, abs_tol=1e-5):
         raise ValueError("The string must touch the top of the bore without binding")
-    roof = panels[0]
-    if not isclose(roof.location.z + roof.dimensions.z / 2, -straw.dimensions.z / 2, abs_tol=1e-5):
-        raise ValueError("The centre of the roof must touch the underside of the straw")
 
     for start in (low, high, middle):
         line.location.z = (start + d["finish"]) / 2
@@ -191,15 +245,15 @@ def _check_fit(d, line, markers, cord, straw, panels):
             end = straw.matrix_world @ Vector((side * max(v.co.x for v in straw.data.vertices), 0, -straw.location.z))
             if (end - grip).length > 1e-4 or not isclose(grip.z, height, abs_tol=1e-4):
                 raise ValueError("The end of the sleeve must reach the station at its specified height")
-        box_gap = min((panel.matrix_world @ v.co).z for panel in panels for v in panel.data.vertices)
+        cabin_gap = min((panel.matrix_world @ v.co).z for panel in panels for v in panel.data.vertices)
         # The quick route hangs the long paper edge along the back of the straw as before.
         flat_corner = Vector((straw_length / 2, d["straw_diameter"] / 2, -d["flat_height"]))
         flat_gap = (straw.matrix_world @ flat_corner).z
-        if min(box_gap, flat_gap) <= 0:
+        if min(cabin_gap, flat_gap) <= 0:
             raise ValueError("A cabin touches the table")
         print(
             f"Start {start} cm: travel {2 * straw.location.x:g} cm, bore gap {gap:.2f} cm, "
-            f"box gap {box_gap:.2f} cm, flat gap {flat_gap:.2f} cm, box overhang {overhang:g} cm"
+            f"cabin gap {cabin_gap:.2f} cm, flat gap {flat_gap:.2f} cm, straw beyond the floor {overhang:g} cm"
         )
     straw.location.x = 0
 

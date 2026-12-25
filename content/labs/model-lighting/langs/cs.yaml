@@ -1,12 +1,12 @@
 title: Osvětlení domečku
 question: 🔮 Odhadni – Co udělá světlo v pokoji, když zhasneš v kuchyni?
 materials:
-  - item: 📄 1 papír A5
-    alternative: půlka papíru A4
-  - item: 📄 1 barevný papír
-    detail: aspoň 10 × 4 cm
+  - item: 📄 1 papír A5, 📦 silný karton 23 × 17 cm
+    detail: a tenký karton 10 × 4 cm
+  - item: 🔩 2 rozevírací nýty, 🟩 lepidlo, 🟨 páska
 tools:
   - item: ✏️ Tužka, 📏 pravítko, ✂️ nůžky
+  - item: 🌈 Pastelky, 🪛 šídlo pro dospělého
     detail: a doma 2 světla s vypínači na zdi
 steps:
   - Postav domeček podle stavby krok za krokem. Čáry čtverců navazují na cesty. To je A.
@@ -16,34 +16,44 @@ steps:
 rows: [Vypínače, Můj tip, Kde se svítí]
 variants: [A · Obě cesty celé, B · Kuchyň otočená, C · Pokoj otočený]
 reason: V B prst uvízl v kuchyni, ale přes pokoj dojel. Každé světlo má svou větev. Vypínač přeruší jen tu, takže druhou teče proud dál. Prst jede jednou větví, proud všemi celými naráz. Vyšel ti tip i doma?
-help: Dítě mačká jen vypínač na zdi. Na zásuvky, žárovky a dráty nesahá. Domeček nepřipojujte k elektřině.
+help: Nýty nepatří malým dětem. Dítě mačká jen vypínač na zdi. Na zásuvky, žárovky a dráty nesahá. Domeček nepřipojujte k elektřině.
 challenges:
   child: Kolik celých cest od + k − má A a kolik B? O kolik se liší?
-  teen: Vystřihni třetí čtverec s čárou. Kam ho dáš, aby jeden vypínač zhasl celý dům? Tipni a ověř prstem.
-easier: Nakresli jen jedno patro. Kdy prst dojede od + až k −?
+  teen: Vystřihni třetí čtverec s čárou. Kam ho položíš, aby jeden vypínač zhasl celý dům? Tipni a ověř prstem.
+easier: Nech domeček jen z papíru. Čtverce polož volně a otáčej je prstem.
 next: Každé světlo tu mělo svou cestu. Co se stane, když světýlko otočíš?
-how: 🛠️ Postav domeček na papíře
+how: 🛠️ Postav domeček z kartonu
 why: 💡 Pochop dvě větve
 test: 🧪 Vyzkoušej vypínače
 improve: 🚀 Vylepši domeček
 gap: Strana vypínače
 construction:
   - [
-      "Nakresli dvě patra",
-      "Polož papír na šířku. Nakresli dvě patra nad sebou, každé 14 cm široké a 4 cm vysoké. Pod nimi nech 4 cm místa. Přidej střechu, nahoru kuchyň a dolů pokoj.",
+      "Narýsuj domeček",
+      "Polož papír A5, tedy půlku A4, na šířku. Odspodu narýsuj po 4 cm tři čáry přes celý papír. Dole je sklep, nad ním pokoj a kuchyň. Nahoře odstřihni oba rohy, ať vznikne střecha. Patra vybarvi.",
     ]
   - [
       "Vyrob vypínače",
-      "Na barevný papír narýsuj vedle sebe dva čtverce 3 × 3 cm. Středem obou veď jednu rovnou čáru od kraje ke kraji. Čtverce vystřihni. Zbytek papíru si nech.",
+      "Na tenký karton narýsuj vedle sebe dva čtverce 3 × 3 cm. Středem obou veď jednu rovnou čáru. V půlce každého čtverce na ní udělej tečku. Čtverce vystřihni. Zbytek si nech.",
     ]
   - [
-      "Rozmísti světla",
-      "V obou patrech nakresli vlevo světlo, kolečko s křížkem. Pod dům nakresli baterii, + vlevo a − vpravo. Doprostřed každého patra polož čtverec s čárou naležato.",
+      "Zpevni domeček",
+      "Do kuchyně i pokoje dej tečku 10 cm od levého kraje a 2 cm nad čáru. Celý papír přilep na silný karton. ⏳ Až lepidlo zaschne, 🧑 dospělý ho podle papíru vystřihne a šídlem propíchne 2 tečky v domě a 2 na čtvercích.",
+    ]
+  - [
+      "Připni čtverce",
+      "Polož čtverec tečkou na tečku v domečku. Shora prostrč nýt oběma dírkami. Hlavičku přidrž a domeček obrať. Rozevři nožky a přelep je páskou. Připni i druhý čtverec. Jdou oba otáčet?",
+    ]
+  - [
+      "Nakresli světla a baterii",
+      "Polož domeček lícem nahoru. Čtverce natoč čárou naležato. Vlevo do kuchyně i pokoje nakresli světlo, kolečko s křížkem. Do sklepa nakresli baterii, + vlevo a − vpravo.",
     ]
   - [
       "Nakresli cesty",
-      "Čtverec přidrž. Od jeho čáry veď cestu vlevo přes světlo a pak dolů k +. Druhou veď vpravo a dolů k −. Udělej to v obou patrech.",
+      "Čtverec přidrž. Od jeho čáry veď cestu vlevo přes světlo a pak dolů k +. Druhou veď vpravo a dolů k −. Udělej to v kuchyni i v pokoji. Po pokusu domeček opři o zeď.",
     ]
 checks:
-  - ["Čára nenavazuje na cestu", "Posuň čtverec prstem, až se jeho čára na obou stranách dotkne cesty."]
+  - ["Čára nenavazuje na cestu", "Natoč čtverec, až se jeho čára na obou stranách dotkne cesty."]
   - ["Otočené jsou oba čtverce", "Vrať čáry obou čtverců naležato. Pak otoč jen jeden."]
+  - ["Čtverec jde otáčet ztuha", "Odlep pásku a nožky nýtu trochu povol. Pak je znovu přelep."]
+  - ["Nýt vypadává", "Obrať domeček, rozevři nožky naplocho a přelep je páskou."]

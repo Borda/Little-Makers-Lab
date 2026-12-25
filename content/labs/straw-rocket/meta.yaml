@@ -1,10 +1,10 @@
-version: v1.0
+version: v2.0
 model: straw-rocket
 views:
-  preview: { position: [1.4, -30, 24], target: [1.4, 1.7, 0.3], scale: 26.5, size: [1440, 560] }
-  lab: { position: [1.4, -30, 24], target: [1.4, 1.7, 0.3], scale: 26.5, size: [1440, 560] }
-minutes: 15
-age: 4–12
+  preview: { position: [1.5, -26, 34], target: [1.5, 3, 0.3], scale: 25, size: [1440, 680] }
+  lab: { position: [1.5, -26, 34], target: [1.5, 3, 0.3], scale: 25, size: [1440, 680] }
+minutes: 25–45
+age: 7–12
 next: balloon-rocket
 difficulty: easy
 verification: geometry

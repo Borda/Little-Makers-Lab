@@ -51,6 +51,8 @@ This is a geometry check. The size of the flat spot, whether the cotton changes 
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the supplies. Correct the English wording of the challenges, the household build and steps 3 and 4.
+
 - **v4.0** — Add a simpler start and a link to *Camouflage in nature*. Set the suggested age to 7–12 instead of 8–12. Set the time to 60 minutes instead of 40. Redraw the illustrations in the shared style. Rearrange the picture guide into 8 steps. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v3.0** — Add family play and discovery tasks to *Bird’s nest* and revise the trial instructions.

@@ -267,7 +267,7 @@ def test_car_keeps_both_print_routes(tmp_path: Path) -> None:
     with pymupdf.open(path) as guide, pymupdf.open(path.with_stem("rubber-band-car-template")) as sheets:
         assert len(sheets) == 2
         assert guide[0].search_for(f"01 / {len(guide):02}")
-        assert any(link.get("page") == len(guide) - 1 for link in guide[5].get_links())
+        assert any(link.get("page") == len(guide) - 1 for link in guide[6].get_links())
         for offset, label in enumerate(["Šablona", "Auto"]):
             target = len(guide) - 2 + offset
             (rect,) = guide[0].search_for(label, clip=(196, 801, 289, 827))

@@ -21,6 +21,7 @@ The clap in the challenge for ages 4–6 leaves the foot unchanged. This follows
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Sock or shoe first?* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Sequential Execution, CS 310, University of Wisconsin–Madison](https://pages.cs.wisc.edu/~cs310-1/modules/Programming/Sequential%20and%20Iterative%20Execution/Sequential%20Execution/TopicDiscussion.xhtml): "Sequential execution means that each command in a program script executes in the order in which it is listed in the program." Fetched 2026-12-24.

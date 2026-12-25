@@ -4,7 +4,7 @@ Purpose: Model the dry support, turning cup, guide card and syrup annulus for th
 Scope: Dimensions are in centimetres. The rendered dots are static starting markers and the syrup is a geometric fill.
     The model does not establish fluid trajectories or whether the dyes will trace reversibly.
 Usage: Run make model colours-in-syrup or make lab colours-in-syrup at the repository root.
-Outputs: Add the cups, card, ballast, spacer, strip and syrup to the studio and report the clearances and syrup level.
+Outputs: Add the cups, card, tapes, ballast, spacer, strip and syrup to the studio and report the clearances and syrup level.
 Failure: Raise ValueError if the fit prevents rotation, flotation outweighs the ballast or the pipette tip cannot pass.
 Used by: The illustrated standalone lab, chapter and book through tools/studio.py.
 """
@@ -58,6 +58,19 @@ def curved_patch(name: str, radius: float, start: float, end: float, low: float,
     points = [radians(start + (end - start) * i / n) for i in range(n + 1)]
     vertices = [(radius * cos(a), radius * sin(a), z) for z in (low, high) for a in points]
     mesh_object(name, vertices, [(i, i + 1, n + 2 + i, n + 1 + i) for i in range(n)], finish)
+
+
+def folded_tape(name: str, radius: float, angle: float, fold: float, end: float, finish) -> None:
+    """Stick a tape 1.3 cm wide to the wider cup from one height to a fold and lay its other half flat outwards."""
+    n, half, reach = 12, 9, 1.8
+    out = (reach * cos(radians(angle)), reach * sin(radians(angle)))
+    points = [radians(angle - half + 2 * half * i / n) for i in range(n + 1)]
+    wall = [(radius * cos(a), radius * sin(a)) for a in points]
+    vertices = [(x, y, z) for z in (end, fold) for x, y in wall]
+    vertices += [(x + out[0], y + out[1], fold) for x, y in wall]
+    row = n + 1
+    faces = [(k + i, k + i + 1, k + row + i + 1, k + row + i) for k in (0, row) for i in range(n)]
+    mesh_object(name, vertices, faces, finish)
 
 
 def assemble() -> None:
@@ -140,7 +153,11 @@ def assemble() -> None:
     for x in (-1, 1):
         box("Tray rim", (12.8 * x, 0, 0.2), (0.4, 20, 1.2), tray, 0.05)
         box("Tray rim", (0, 9.8 * x, 0.2), (26, 0.4, 1.2), tray, 0.05)
-        curved_patch("Card tape", skin, 90 - 90 * x - 8, 90 - 90 * x + 8, outer_h - 1.2, outer_h - 0.01, tape)
+    # Both pairs sit at the sides, slightly towards the viewer, clear of the window and the paper strip.
+    for angle in (-170, -26):
+        folded_tape("Card tape", skin, angle, outer_h - 0.01, outer_h - 2.6, tape)
+    for angle in (-180, -20):
+        folded_tape("Tray tape", skin, angle, 0.02, 1.2, tape)
     check_length("Measured side gap", mesh_extent(left, 0)[1] - wall - mesh_extent(right, 0)[1], gap)
     check_length("Spacer height", mesh_extent(right, 2)[0] - mesh_extent(under, 2)[0], spacer)
     print(f"Syrup gap {gap:.2f} cm; minimum with card play {gap - play:.2f} cm.")

@@ -1,9 +1,9 @@
-version: v5.0
+version: v6.0
 model: box-periscope
 views:
-  preview: { position: [-62, -84, 46], target: [12, 0, 11.5], scale: 56, size: [1440, 880] }
-  lab: { position: [-62, -84, 44], target: [12, 0, 12], scale: 58, size: [1440, 720] }
-minutes: 35
+  preview: { position: [-80, -72, 40], target: [11, 0, 12], scale: 56, size: [1440, 880] }
+  lab: { position: [-80, -72, 38], target: [11, 0, 11.5], scale: 58, size: [1440, 720] }
+minutes: 35–60
 age: 7–12
 next: mirror-kaleidoscope
 difficulty: medium

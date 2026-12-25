@@ -1,17 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 138" stroke-linecap="round" stroke-linejoin="round">
   <title>The string has piled up in crossing turns</title>
-  <rect x="24" y="6" width="10" height="90" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
-  <rect x="186" y="6" width="10" height="90" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
-  <g transform="translate(8 30)">
-    <path d="M19.5 -6.5H195.6V6.5H19.5Z" fill="#FAC151" stroke="#153449" stroke-width="1.82"/>
-    <path d="M0 0L19.5 -6.5V6.5Z" fill="#FFF1D8" stroke="#153449" stroke-width="1.82"/>
-    <path d="M0 0L7.8 -2.6V2.6Z" fill="#153449" stroke="#153449" stroke-width="1.82"/>
-    <path d="M195.6 -6.5H206.0V6.5H195.6Z" fill="#F57D66" stroke="#153449" stroke-width="1.82"/>
-  </g>
-  <rect x="203" y="2" width="5" height="58" rx="1" fill="#CDEBE3" stroke="#153449" stroke-width="2"/>
-  <rect x="208" y="6" width="24" height="5" rx="1" fill="#2AA198" stroke="#153449" stroke-width="2"/>
-  <path d="M98 23L116 38M116 23L98 38M103 22L110 39M93 25L121 34M92 34L122 26M109 21V74" fill="none" stroke="#BC3B25" stroke-width="4"/>
-  <g data-symbol="supplies/cup" transform="translate(109 106.409) scale(0.92 0.92)">
+  <path d="M38.9 25.8H202.1V34.2H38.9Z" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+  <path d="M38.9 28.3H202.1M38.9 31.7H202.1" fill="none" stroke="#C98A1E" stroke-width="1"/>
+  <path d="M21.9 30.0L38.9 25.8V34.2Z" fill="#FFF1D8" stroke="#153449" stroke-width="2"/>
+  <path d="M21.9 30.0L27.8 28.5V31.5Z" fill="#153449" stroke="#153449" stroke-width="1.4"/>
+  <rect x="48.4" y="6" width="6.36" height="86" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <rect x="169.24" y="6" width="6.36" height="86" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <rect x="35.68" y="21.732" width="10.6" height="16.536" rx="1" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <rect x="38.33" y="21.732" width="5.3" height="16.536" rx="0" fill="#FAC151" stroke="#153449" stroke-width="1.2"/>
+  <rect x="177.72" y="21.732" width="10.6" height="16.536" rx="1" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <rect x="180.37" y="21.732" width="5.3" height="16.536" rx="0" fill="#FAC151" stroke="#153449" stroke-width="1.2"/>
+  <rect x="182.49" y="56.5" width="5.3" height="76.32" rx="1" fill="#F3D2A0" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="194.892" y="56.5" width="5.3" height="76.32" rx="1" fill="#F3D2A0" stroke="#8F4A26" stroke-width="1.6"/>
+  <circle cx="191.182" cy="84.06" r="3.498" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="188.32" y="2.44" width="2.65" height="55.12" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="1.6"/>
+  <rect x="190.97" y="2.44" width="2.65" height="55.12" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="1.6"/>
+  <path d="M194.9 2.4V57.6" fill="none" stroke="#5DB7A6" stroke-width="2.2"/>
+  <path d="M101 21L119 39M119 21L101 39M106 20L113 41M96 24L124 35M95 35L125 25M112 21V76" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <g data-symbol="supplies/cup" transform="translate(112 108) scale(0.9 0.9)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M10 12L16.5 52Q17 54 19 54.8Q32 59.5 45 54.8Q47 54 47.5 52L54 12Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
@@ -23,7 +29,8 @@
 </g>
 <!-- end supplies/cup -->
   </g>
-  <path d="M91.0 98.8V88.0L109.0 73.6L127.0 88.0V98.8" fill="none" stroke="#BC3B25" stroke-width="4"/>
-  <rect x="86.05" y="91.15" width="9.9" height="5.4" rx="1" fill="#FAC151" stroke="#153449" stroke-width="2"/>
-  <rect x="122.05" y="91.15" width="9.9" height="5.4" rx="1" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+  <path d="M94.8 96.6V88.7L112.0 76.8L129.2 88.7V96.6" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <rect x="90" y="90.44" width="9.68" height="5.28" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.6"/>
+  <rect x="124.32" y="90.44" width="9.68" height="5.28" rx="1" fill="#FAC151" stroke="#153449" stroke-width="1.6"/>
+  <circle cx="112" cy="76.8" r="3.8" fill="#BC3B25" stroke="#153449" stroke-width="1"/>
 </svg>

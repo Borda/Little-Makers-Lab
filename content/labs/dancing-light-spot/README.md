@@ -24,6 +24,7 @@ Run `make model dancing-light-spot` from the repository root. The model reflects
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the test pictures and the walkthrough.
 - **v1.0** — Introduce *Dancing light spot* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [OpenStax, College Physics 2e, 25.2 The Law of Reflection](https://openstax.org/books/college-physics-2e/pages/25-2-the-law-of-reflection): "A mirror illuminated by many parallel rays reflects them in only one direction, since its surface is very smooth." Fetched 2026-12-24.

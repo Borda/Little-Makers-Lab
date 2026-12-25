@@ -1,11 +1,18 @@
-# Centimetres. Four upright designs lie flat on the work surface.
-card_width: 5
-card_length: 8
-card_thickness: 0.045
-card_gap: 1
-light_diameter: 1.65
-light_spacing: 2.25
-arrow_width: 1.6
-arrow_length: 2
+# Centimetres. A white column with four faces stands inside a coloured cover on a low box.
+column_face: 5
+column_height: 17
+number_row: 4
+light_row: 3
+light_diameter: 2.4
+cover_face: 5.5
+cover_height: 13
+glue_strip: 1
+flap: 1.5
+window_width: 3.5
+window_depth: 9
+card_thickness: 0.04
 button_size: 4
-number_size: 1.8
+box: [18, 11, 3]
+# Left and front edges of the box, measured from the front left corner of the cover.
+box_corner: [-3.5, -3]
+button_corner: [9, 0.75]

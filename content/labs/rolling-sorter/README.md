@@ -22,6 +22,7 @@ Run `make model rolling-sorter` from the repository root. The model checks that 
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *The sorting hill* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^5]: [OpenStax, University Physics Volume 1, 6.2 Friction](https://openstax.org/books/university-physics-volume-1/pages/6-2-friction): "The component of the weight down the slope is equal to". Fetched 2026-12-24.

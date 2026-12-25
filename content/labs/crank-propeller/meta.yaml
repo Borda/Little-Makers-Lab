@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: crank-propeller
 views:
-  preview: { position: [-39, -59, 34], target: [5, 0, 9.5], scale: 46, size: [1440, 880] }
-  lab: { position: [-40, -59, 30], target: [5, 0, 9.5], scale: 50, size: [1440, 700] }
-minutes: 45
+  preview: { position: [-38, -62, 30], target: [4.5, 2, 10.3], scale: 47, size: [1440, 880] }
+  lab: { position: [-38, -62, 28], target: [4.5, 2, 10.6], scale: 56, size: [1440, 700] }
+minutes: 40–75
 age: 7–12
 next: folded-fan
 difficulty: medium

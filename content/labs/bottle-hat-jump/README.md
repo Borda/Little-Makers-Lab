@@ -23,6 +23,7 @@ Run `make model bottle-hat-jump` from the repository root. The model rolls the q
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *A hat for a bottle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [NASA, Rockets Educator Guide, Pop! Rocket Launcher](https://www.nasa.gov/wp-content/uploads/2012/07/rockets-educator-guide-20.pdf): "This will force most of the air inside the bottle through the tubes and launch the rocket." Fetched 2026-12-24.

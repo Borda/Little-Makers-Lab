@@ -3,28 +3,46 @@ question: 🔮 Predict – How many moves will it take to move a tower of three 
 materials:
   - item: 📄 1 sheet of A4 paper
   - item: 📦 Cardboard from a box
-    detail: about 20 × 10 cm
+    detail: about 30 × 22 cm
+  - item: 🟨 Tape
 tools:
-  - item: 🌈 3 different coloured pencils
-  - item: ✏️ Pencil and 📏 ruler
-  - item: ✂️ For an adult, scissors and compasses
-    alternative: round things
+  - item: 🌈 3 coloured pencils, ✏️ pencil, 📏 ruler
+  - item: ✂️ Scissors and 🟩 glue stick
+  - item: 🪛 Awl and 📐 compasses
+    detail: for an adult
 steps:
-  - "🧑 An adult cuts out 3 discs. Colour each differently. Trace the largest 3× side by side on paper. Mark the circles A, B and C."
-  - "Write three guesses in the table. Put the smallest disc on A, next time the two smaller, then all three. Larger ones always go underneath."
+  - "🧑 An adult cuts out 3 discs with a hole. You cut out a 28 × 12 cm board. Roll three paper pegs and glue them to the board."
+  - "Write three guesses in the table. Put the smallest disc on peg A, next time the two smaller, then all three. Larger ones always go underneath."
   - "Move the tower to B. In one move, carry one top disc, perhaps to C. Never larger on smaller."
-  - "✅ Tally each move under the circles. Whole tower on B? Put the total in the table, cross out the tally."
+  - "✅ Tally each move on the half sheet. Whole tower on B? Put the total in the table, cross out the tally."
 rows: [Discs, My guess, Moves]
 variants: [1, 2, 3]
 reason: You can carry the bottom disc only when nothing lies on it. So the smaller tower moves twice – away and back on. Was your guess right? You free the bottom book in a pile the same way.
-help: In advance, draw and cut out cardboard discs 4, 6 and 8 cm across. If the child gets stuck, point to spot C.
+help: In advance, cut cardboard discs 4, 6 and 8 cm across. Make a 2 cm hole in each centre with an awl and scissors. If the child gets stuck, point to peg C.
 challenges:
   child: Put all three discs back on A and try again. By how many moves do your two tries differ?
   teen: Put the two smaller discs back on A. Go between A and B only through C. Guess, then count the moves.
-easier: Build a tower from largest to smallest. Then move just two discs.
+easier: Try it without pegs. Draw three circles on paper and move just two discs.
 next: The top disc went first. Who goes first in a queue?
-how: 🛠️ Make three spots
+how: 🛠️ Build a board with pegs
 why: 💡 Free the bottom disc
 test: 🧪 Count the moves
 improve: 🚀 Improve your plan
 gap: Move
+construction:
+  - [
+      Roll three pegs,
+      "Cut the A4 sheet into two equal halves. Keep one for the tally. Cut the other crosswise into three strips 7 cm wide. On each strip, draw a line 2 cm from one longer edge. Turn the strip over and draw it again by the same edge. Lay the pencil on a shorter edge. Spread glue on the wider part beside the line, but not on the first 3 cm by the pencil. Keep the narrower part completely dry. Roll the strip up tightly and pull the pencil out.",
+    ]
+  - [
+      Snip the feet,
+      "Hold the peg by its glued end. Snip the other end four times up to the line, each time from a different side. This makes four feet. Fold them out at the line so they form a cross. Does the peg stand straight?",
+    ]
+  - [
+      Glue the pegs to the board,
+      "Measure 5 cm from the left edge, then another 9 cm and 9 cm. Mark small crosses there, all 5 cm from the back edge. Spread glue under the feet. Stand the peg over a cross, which you can see down the hole. Hold the peg and press the feet down. Tape over them at the front and at the back.",
+    ]
+  - [
+      Try the discs,
+      "⏳ Let the glue dry for 5 minutes. Meanwhile, colour each disc differently and write A, B and C in front of the pegs. Then put the largest, middle and smallest disc on A. Do they all slide down and up easily? Take them off again.",
+    ]

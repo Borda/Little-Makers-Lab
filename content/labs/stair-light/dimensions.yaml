@@ -1,10 +1,13 @@
-# Centimetres. A paper circuit with unattached switch strips.
+# Centimetres. A circuit on card with two switch strips on split pins.
 board_width: 20
 board_height: 11
 paper_thickness: 0.045
+card_thickness: 0.05
 common_inset: 2
 branch_run: 4
 branch_rise: 3
 pointer_length: 6
 pointer_width: 1
 point_inset: 0.5
+pin_head: 0.84
+pin_leg: 1.3

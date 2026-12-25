@@ -24,6 +24,7 @@ Run `make model vanishing-water-pictures` from the repository root. The model tr
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Water pictures* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Food and Agriculture Organization of the United Nations, Introduction to evapotranspiration](https://www.fao.org/4/x0490e/x0490e04.htm): "Water evaporates from a variety of surfaces, such as lakes, rivers, pavements, soils and wet vegetation." Fetched 2026-12-24.

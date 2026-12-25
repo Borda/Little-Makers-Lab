@@ -42,6 +42,7 @@ The optional sheet has ten cut-out flowers for a clean, dry carton for ten eggs.
 
 ## 📝 Changelog
 
+- **v4.1** — Correct the English wording of steps 3 and 4. Redraw the household build pictures.
 - **v4.0** — Add a simpler start and a link to *Peas in a pod*. Set the suggested age to 7–12 instead of 6–12. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Flower pollen transfer* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Egg-carton flowers*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help, adapt the challenges to the new build.

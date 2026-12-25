@@ -179,8 +179,9 @@ def on_page_context(context, *, page, config, nav):
             "supply": [{"@type": "HowToSupply", "name": item["item"]} for item in copy["materials"]],
             "tool": [{"@type": "HowToTool", "name": item["item"]} for item in copy["tools"]],
         }
-        if str(meta["minutes"]).isdigit():
-            resource["totalTime"] = f"PT{meta['minutes']}M"
+        # A range such as 40–70 announces its longer end.
+        longest = str(meta["minutes"]).replace("–", "-").split("-")[-1]
+        resource["totalTime"] = f"PT{longest}M"
     elif route.startswith("chapters/"):
         card = edition["by_slug"][key]
         title, description, share, labs = card["title"], card["question"], card["share"], card["labs"]

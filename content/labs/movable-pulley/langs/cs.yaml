@@ -3,29 +3,27 @@ question: 🔮 Odhadni – Kolik provázku vytáhneš při zdvihu o 5 cm?
 materials:
   - item: 📦 Otevřená krabička
     detail: asi 8 × 8 × 6 cm
-  - item: 🧶 Hladký provázek
-    detail: 50 cm
-  - item: 🟨 Páska a 📦 vysoká krabice
+  - item: 📦 Krabice od bot s víkem
+    detail: asi 30 cm
+  - item: 🧶 Provázek 60 cm, 🟨 páska, 📎 sponka
 tools:
   - item: 🪡 Prázdná cívka
     detail: volně na tužce
-  - item: ✏️ Kulatá tupá tužka
-    detail: aspoň 10 cm
-  - item: 📏 Pravítko 30 cm, 🪛 šídlo
-    detail: pro dospělého
+  - item: ✏️ Kulatá tupá tužka, 🍼 plná lahev 0,5 l
+  - item: 📏 Pravítko 30 cm, ✂️ nůžky, 🪛 šídlo
 steps:
-  - 🧑 Dospělý propíchne dírky 1 cm pod okraji naproti sobě. Prostrč tužku dírkami i cívkou uvnitř. Přilep pravítko svisle k vysoké krabici.
+  - 🧑 Dospělý propíchne dírky 1 cm pod okraji naproti sobě. Prostrč tužku dírkami i cívkou uvnitř. Z krabice od bot postav jeřáb.
   - A · Uvaž provázek na cívku a napni ho. Praporek dej na 10 cm. Tipni si. Zvedni dno na 5 cm. Kam dojel?
-  - B · Polož krabičku a rozvaž uzel. Veď provázek pod cívkou. 🧑 Dospělý drží jeden konec bez hnutí.
+  - B · Polož krabičku a rozvaž uzel. Veď provázek pod cívkou. Sponku na konci zavěs do zářezu ramene.
   - Napni druhý konec, praporek dej na 10 cm. Tipni si. Táhni, až je dno na 5 cm. ✅ Zapiš, o kolik popojel. Zopakuj B.
 rows: [Zapojení, Tip (cm), Tah (cm)]
 variants: [A · Uzel, B · Cívka, B · Znovu]
-reason: V B visí krabička na dvou pramenech. Oba se zkrátí o 5 cm, a tak vytáhneš asi 10 cm. Každý nese půl váhy. Vyšel ti tip? Kladky má i jeřáb.
-help: Dírky propíchněte šídlem a rozšiřte tužkou. Provázek držte dál od krku a malých dětí.
+reason: V B visí krabička na dvou pramenech. Oba se zkrátí o 5 cm, a tak vytáhneš asi 10 cm. Půl váhy nese rameno, půl ty. Vyšel ti tip? Kladky má i velký jeřáb.
+help: Dírky propíchněte šídlem a rozšiřte tužkou. Provázek držte dál od krku, sponku i provázek dál od malých dětí.
 challenges:
   child: Zvol menší zdvih. O kolik víc vytáhneš v B než v A?
   teen: Zvedej v B o 2, 3 a 4 cm. Najdi pravidlo a tipni tah pro 6 cm.
-easier: Vynech uzel. Zvedni krabičku v B a ukaž, kam praporek dojel.
+easier: Vynech uzel a rameno. Jeden konec v B drží dospělý. Kam dojel praporek?
 next: Tady provázek vytáhla ruka. Ve studni ho navine klika.
 how: 🛠️ Postav a zavěs
 why: 💡 Pochop dráhu provázku
@@ -42,24 +40,28 @@ construction:
       "Vlož cívku do krabičky a drž ji mezi dírkami. Prostrč tužku první dírkou, cívkou a druhou dírkou. Tužka na obou stranách kousek vyčnívá. Roztoč cívku prstem. Točí se volně?",
     ]
   - [
-      "Postav měřítko",
-      "Postav pravítko na stůl nulou dolů. Přilep ho k vysoké krabici. K dílku 5 cm přilep proužek pásky. To je patro, kam krabička vyjede. Malou krabičku postav těsně vedle.",
+      "Ustřihni rameno jeřábu",
+      "Polož víko okraji nahoru. Veď čáru 4 cm od dlouhého okraje a odstřihni pruh i s tímto okrajem. Na obou koncích pruhu odstřihni krátký okraj. Polož pruh dlouhým okrajem dál od sebe. Doprostřed levého konce nastřihni zářez 1 cm. Na okraj nakresli vzpěry.",
+    ]
+  - [
+      "Postav jeřáb",
+      "Postav krabici od bot na kratší stěnu, otvorem od sebe. Dovnitř postav zavřenou lahev. Nahoru k bližší hraně přilep rameno, jeho okrajem dál od sebe. Vlevo přečnívá 5 cm. Nakresli okno. K levé hraně přilep pravítko, nulou na stole. K dílku 5 cm přilep proužek pásky. To je patro, kam krabička vyjede.",
     ]
   - [
       "A · Uvaž provázek",
-      "Podvlékni konec provázku pod cívkou, mezi jejími okraji. Nahoře ho zavaž na dva uzly. Zatáhni za dlouhý konec. Drží uzel uprostřed cívky?",
+      "Podvlékni konec provázku pod cívkou, mezi jejími okraji. Nahoře ho dvěma uzly přivaž k dlouhému konci. Kolem cívky je teď očko. Zatáhni za dlouhý konec. Drží uzel uprostřed cívky?",
     ]
   - [
       "A · Zvedni krabičku",
-      "Napni provázek, krabička ještě stojí. Vedle dílku 10 cm přilep na provázek praporek z pásky. Tipni si. Táhni svisle vzhůru a zastav, až je dno u patra. Přečti, kde je praporek, a odečti 10.",
+      "Postav krabičku pod konec ramene. Napni provázek, krabička ještě stojí. Vedle dílku 10 cm přilep na provázek praporek z pásky. Tipni si. Táhni svisle vzhůru a zastav, až je dno u patra. Přečti, kde je praporek, a odečti 10.",
     ]
   - [
-      "B · Převlékni provázek",
-      "Polož krabičku. Sundej praporek a rozvaž uzel. Podvlékni provázek pod cívkou, mezi jejími okraji. Oba konce teď vedou nahoru. Zatáhni střídavě za jeden a za druhý. Klouže provázek pod cívkou?",
+      "B · Zavěs provázek",
+      "Polož krabičku. Sundej praporek a rozvaž uzel. Nejde to? Popros dospělého. Podvlékni provázek pod cívkou, mezi jejími okraji. Na konec blíž k pravítku uvaž sponku. Provázek pod ní zasuň do zářezu ramene, sponka zůstane ležet nahoře. Zatáhni lehce za druhý konec. Drží sponka?",
     ]
   - [
       "B · Zvedni krabičku",
-      "🧑 Dospělý drží jeden konec asi 16 cm nad stolem a nehýbe jím. Napni druhý konec a vedle dílku 10 cm na něj přilep nový praporek. Tipni si. Táhni jako v A, až je dno u patra. Když se krabička nakloní, polož ji.",
+      "Posuň krabičku tak, aby provázek od ramene visel svisle. Napni druhý konec a vedle dílku 10 cm na něj přilep nový praporek. Tipni si. Táhni jako v A, až je dno u patra. Přečti praporek a odečti 10. Když se krabička nakloní, polož ji. Zopakuj B.",
     ]
 checks:
   - ["Krabička visí šikmo", "Polož ji. Posuň provázek doprostřed cívky, stejně daleko od obou okrajů."]

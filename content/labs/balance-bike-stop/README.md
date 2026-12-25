@@ -6,11 +6,11 @@ Ages 4–12 with an adult present throughout, about 30 minutes outdoors. How far
 
 Choose a closed, flat area away from traffic, such as a traffic-free yard or an empty court with a mown lawn beside it. Check the rules of the place and the weather first. Stop when the ground is wet or icy, on any slope, or when other people, dogs or vehicles come near. An adult stays with the child the whole time. The child wears a helmet and sturdy closed shoes on every ride.
 
-Supplies: bright pavement chalk, the child's own balance bike or bicycle, a helmet, sturdy closed shoes, four empty plastic bottles (or four shoes) and a 5 m tape measure.
+Supplies: bright pavement chalk, the child's own balance bike or bicycle, a helmet, sturdy closed shoes, four empty plastic bottles (or four shoes), a 5 m tape measure and a pencil for the table.
 
 1. Put on closed shoes and the helmet and fasten the strap. An adult measures 5 m with the tape on the tarmac and again on the grass while the child holds the start. Keep at least 5 m free past the end of each lane and about 2 m free on each side.
 2. The child draws a chalk start line and a chalk brake line on the tarmac at the two ends of the tape. Chalk does not show on grass, so stand two bottles at the start and two at the brake line there. Put the tape away before any ride and the chalk in a pocket.
-3. Predict in steps where the front wheel will stop on each surface. Put the front wheel on the start line. Push off three times with the feet, lift the feet and roll to the brake line. On a balance bike, put both feet down at the line and stop. The shoes are the brake. On a bicycle with brakes, brake gently with the rear brake only and never pull the front brake hard.
+3. Predict in heel-to-toe steps where the front wheel will stop on each ride and write the three guesses in the table. Put the front wheel on the start line. Push off three times with the feet, lift the feet and roll to the brake line. On a balance bike, put both feet down at the line and stop. The shoes are the brake. On a bicycle with brakes, brake gently with the rear brake only and never pull the front brake hard.
 4. A balance bike has no stand, so mark the stop before leaving it. Hold the handlebar with one hand and lay the chalk beside the point where the front tyre touches the ground. Lay the bike aside.
 5. Put a heel on the brake line and walk heel to toe to the chalk, counting the steps. End with the step that reaches the chalk. For the 7–9 challenge, measure from the line to the chalk in centimetres. Let the same person count every ride.
 6. Ride on tarmac, then on grass, then on tarmac again. The repeat shows how much two rides of the same setting differ.
@@ -55,6 +55,7 @@ The checks establish static fit of the site, the bike and the measuring tape. Sp
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies, steps 2 and 4 and building steps 3 and 7. Redraw the troubleshooting pictures, the walkthrough and building pictures 3, 6 and 7.
 - **v3.0** — Add a simpler start and a link to *Wheel size test*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Balance bike stopping distance* and revise the trial heading.
 - Source rolling resistance in sand and rough grass.

@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: hanoi-towers
 views:
-  preview: { position: [-5, -27, 24], target: [0, 0, 0.3], scale: 38, size: [1440, 880] }
-  lab: { position: [0, -21, 28], target: [0, 0, 0.3], scale: 40, size: [1440, 650] }
-minutes: 20
+  preview: { position: [-9, -30, 20], target: [0, 0.4, 1.4], scale: 35, size: [1440, 880] }
+  lab: { position: [-9, -30, 20], target: [0, 0.4, 1.7], scale: 33, size: [1440, 700] }
+minutes: 30–50
 age: 7–12
 next: mail-queue
 difficulty: medium

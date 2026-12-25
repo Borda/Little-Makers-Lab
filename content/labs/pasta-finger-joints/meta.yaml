@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: pasta-finger-joints
 views:
-  preview: { position: [0, -7, 21], target: [0, 0.45, 0.4], scale: 12.5, size: [1440, 880] }
-  lab: { position: [0, -7, 21], target: [0, 0.45, 0.4], scale: 12.5, size: [1440, 600] }
-minutes: 25
+  preview: { position: [2.5, -9, 27], target: [2.5, 1.1, 0], scale: 20, size: [1440, 880] }
+  lab: { position: [2.5, -9, 27], target: [2.5, 1.1, 0], scale: 22.5, size: [1440, 600] }
+minutes: 25–50
 age: 7–12
 next: finger-pull-hand
 difficulty: medium

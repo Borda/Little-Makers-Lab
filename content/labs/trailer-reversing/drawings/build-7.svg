@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 216" stroke-linecap="round" stroke-linejoin="round">
   <title>Set the pin on the start line, the dot on the long line and tape a ruler beside the car</title>
   <g transform="translate(172 98)">
-    <rect x="-113.4" y="-81.0" width="324.0" height="162.0" rx="0.0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.309"/>
-    <path d="M-113.4 -81.0V81.0M-97.2 -81.0V81.0M-81.0 -81.0V81.0M-64.8 -81.0V81.0M-48.6 -81.0V81.0M-32.4 -81.0V81.0M-16.2 -81.0V81.0M0.0 -81.0V81.0M16.2 -81.0V81.0M32.4 -81.0V81.0M48.6 -81.0V81.0M64.8 -81.0V81.0M81.0 -81.0V81.0M97.2 -81.0V81.0M113.4 -81.0V81.0M129.6 -81.0V81.0M145.8 -81.0V81.0M162.0 -81.0V81.0M178.2 -81.0V81.0M194.4 -81.0V81.0M210.6 -81.0V81.0M-113.4 -64.8H210.6M-113.4 -48.6H210.6M-113.4 -32.4H210.6M-113.4 -16.2H210.6M-113.4 16.2H210.6M-113.4 32.4H210.6M-113.4 48.6H210.6M-113.4 64.8H210.6" fill="none" stroke="#A9C4D6" stroke-width="0.935"/>
-    <path d="M-113.4 0H210.6" fill="none" stroke="#1F4E86" stroke-width="2.618"/>
+    <rect x="-64.8" y="-81" width="275.4" height="162" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.309"/>
+    <path d="M-48.6 -81.0V81.0M-32.4 -81.0V81.0M-16.2 -81.0V81.0M0.0 -81.0V81.0M16.2 -81.0V81.0M32.4 -81.0V81.0M48.6 -81.0V81.0M64.8 -81.0V81.0M81.0 -81.0V81.0M97.2 -81.0V81.0M113.4 -81.0V81.0M129.6 -81.0V81.0M145.8 -81.0V81.0M162.0 -81.0V81.0M178.2 -81.0V81.0M194.4 -81.0V81.0M-64.8 -64.8H210.6M-64.8 -48.6H210.6M-64.8 -32.4H210.6M-64.8 -16.2H210.6M-64.8 16.2H210.6M-64.8 32.4H210.6M-64.8 48.6H210.6M-64.8 64.8H210.6" fill="none" stroke="#A9C4D6" stroke-width="0.9163"/>
+    <path d="M-64.8 0H210.6" fill="none" stroke="#1F4E86" stroke-width="2.618"/>
     <path d="M0.0 -32.4V32.4" fill="none" stroke="#153449" stroke-width="2.244"/>
     <circle cx="0.0" cy="0.0" r="4.9" fill="#FAC151" stroke="#8A5A12" stroke-width="0.935"/>
     <path d="M81.0 -32.4V32.4" fill="none" stroke="#153449" stroke-width="2.244"/>
@@ -44,7 +44,7 @@
       <path d="M97.2 45.0L97.2 51.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
       <path d="M105.3 45.0L105.3 51.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
       <path d="M113.4 45.0L113.4 51.0" fill="none" stroke="#9C2F22" stroke-width="1.02"/>
-      <rect x="-9.7" y="-24.3" width="129.6" height="48.6" rx="0.0" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
+      <path d="M-9.7 -14.6L32.4 -24.3L119.9 -24.3L119.9 24.3L32.4 24.3L-9.7 14.6Z" fill="#FFF3DC" stroke="#8F4A26" stroke-width="1.7"/>
       <rect x="42.1" y="-24.3" width="64.8" height="48.6" rx="0.0" fill="#FFD27A" stroke="#8A5A12" stroke-width="1.7"/>
       <rect x="45.7" y="-20.7" width="57.7" height="41.5" rx="0.0" fill="#F2B65C" stroke="#8A5A12" stroke-width="1.19"/>
       <circle cx="116.6" cy="0.0" r="3.2" fill="#C5362C" stroke="#FFFFFF" stroke-width="0.85"/>
@@ -52,7 +52,7 @@
     <circle cx="0.0" cy="0.0" r="5.3" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
     <rect x="196.0" y="-80.2" width="29.2" height="11.3" rx="0.0" fill="#FFE27A" stroke="#8A5A12" stroke-width="1.7"/>
     <rect x="196.0" y="68.8" width="29.2" height="11.3" rx="0.0" fill="#FFE27A" stroke="#8A5A12" stroke-width="1.7"/>
-    <rect x="-128.0" y="68.8" width="29.2" height="11.3" rx="0.0" fill="#FFE27A" stroke="#8A5A12" stroke-width="1.7"/>
+    <rect x="-79.0" y="68.8" width="29.2" height="11.3" rx="0.0" fill="#FFE27A" stroke="#8A5A12" stroke-width="1.7"/>
   </g>
   <g data-role="dimension">
     <path d="M172 192L253 192M172 186L172 198M253 186L253 198" fill="none" stroke="#1C62A4" stroke-width="3"/>

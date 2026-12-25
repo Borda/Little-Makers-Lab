@@ -1,29 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
   <title>The light passes above the ball</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <rect x="0" y="160" width="400" height="60" rx="0" fill="#B9CDD5"/>
-  <path d="M270 74L0 56V108L270 90Z" fill="#FFE9A0" stroke="#FFE9A0" stroke-width="0.1"/>
-  <path d="M11.94 198.54L33.06 173.46H132.06L110.94 198.54Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <path d="M95.1 186L116.2 186M108 180.4L116.2 186L108 191.6" fill="none" stroke="#153449" stroke-width="4"/>
-  <path d="M53.52 179.4V185.01A18.48 4.95 0 0 0 90.48 185.01V179.4A18.48 4.95 0 0 0 53.52 179.4Z" fill="#D98A5B" stroke="#8F4A26" stroke-width="2"/>
-  <ellipse cx="72" cy="179.4" rx="11.88" ry="2.7225" fill="#B5673F" stroke="#8F4A26" stroke-width="1.5"/>
-  <circle cx="72" cy="155.838" r="26.4" fill="#D5EEF2"/>
-  <path d="M96.816 164.814A26.4 26.4 0 0 1 58.8 178.7A33 33 0 0 0 96.816 164.814Z" fill="#A9D3DB" stroke="#A9D3DB" stroke-width="0.1"/>
-  <circle cx="72" cy="155.838" r="26.4" fill="none" stroke="#4A6273" stroke-width="2.5"/>
-  <rect x="79.041" y="124.797" width="24" height="24" rx="2" fill="#FFE08A" stroke="#8A5A12" stroke-width="2"/>
-  <text data-role="part" x="91.041" y="145.437" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">N</text>
-  <rect x="40.959" y="162.879" width="24" height="24" rx="2" fill="#FFE08A" stroke="#8A5A12" stroke-width="2"/>
-  <text data-role="part" x="52.959" y="183.519" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">S</text>
-  <path d="M53.52 179.4V185.01A18.48 4.95 0 0 0 90.48 185.01V179.4A18.48 4.95 0 0 1 83.88 180.885A11.88 2.7225 0 0 1 60.12 180.885A18.48 4.95 0 0 1 53.52 179.4Z" fill="#D98A5B" stroke="#8F4A26" stroke-width="2"/>
-  <rect x="296" y="168.55" width="85.8" height="21.45" rx="2" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
-  <rect x="299" y="171.55" width="82.8" height="15.45" rx="0" fill="#FFF5DF"/>
-  <rect x="296" y="147.1" width="85.8" height="21.45" rx="2" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
-  <rect x="299" y="150.1" width="82.8" height="15.45" rx="0" fill="#FFF5DF"/>
-  <rect x="296" y="125.65" width="85.8" height="21.45" rx="2" fill="#F0705F" stroke="#9C2F22" stroke-width="2"/>
-  <rect x="299" y="128.65" width="82.8" height="15.45" rx="0" fill="#FFF5DF"/>
-  <rect x="296" y="104.2" width="85.8" height="21.45" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-  <rect x="299" y="107.2" width="82.8" height="15.45" rx="0" fill="#FFF5DF"/>
-  <g data-symbol="supplies/torch" transform="translate(302.794 82) rotate(-45) scale(-1.2375 1.2375)">
+  <rect x="0" y="164" width="400" height="56" rx="0" fill="#B9CDD5"/>
+  <path d="M268.0 63.3L0.0 40.3L0.0 96.3L268.0 81.3Z" fill="#FFE9A0"/>
+  <path d="M46.7 207.2L29.9 192.8L29.9 156.8L46.7 171.2Z" fill="#C48F54" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M46.7 171.2L130.7 171.2L113.9 156.8L29.9 156.8Z" fill="#F0D2A6" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M46.7 207.2L130.7 207.2L130.7 171.2L46.7 171.2Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M68.3 189.2L109.1 189.2" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <path d="M98.9 179.6L109.1 189.2L98.9 198.8" fill="none" stroke="#153449" stroke-width="2.52"/>
+  <path d="M78.0 165.6L82.6 162.4" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M74.2 162.4L86.4 165.6" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M38.3 188.0L34.1 192.2" fill="none" stroke="#8F4A26" stroke-width="3.6"/>
+  <path d="M38.3 188.0L34.1 192.2" fill="none" stroke="#E9BE85" stroke-width="1"/>
+  <path d="M40.2 183.6L36.4 180.4L32.2 193.6L35.9 196.8Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
+  <circle cx="62.3" cy="164" r="2.7" fill="#153449"/>
+  <path d="M62.3 164.0L75.0 151.3" fill="none" stroke="#8F4A26" stroke-width="3.6"/>
+  <path d="M62.3 164.0L75.0 151.3" fill="none" stroke="#E9BE85" stroke-width="1"/>
+  <circle cx="92" cy="134.3" r="24" fill="#D5EEF2"/>
+  <path d="M114.6 142.5A24 24 0 0 1 80.0 155.1A30 30 0 0 0 114.6 142.5Z" fill="#A9D3DB"/>
+  <circle cx="92" cy="134.3" r="24" fill="none" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M75.0 117.3Q81.9 144.4 109.0 151.3" fill="none" stroke="#1C62A4" stroke-width="1.8"/>
+  <rect x="64.7" y="137.6" width="24" height="24" rx="2" fill="#FFE08A" stroke="#8A5A12" stroke-width="2"/>
+  <text data-role="part" x="76.7" y="158.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24.9">S</text>
+  <rect x="95.3" y="107" width="24" height="24" rx="2" fill="#FFE08A" stroke="#8A5A12" stroke-width="2"/>
+  <text data-role="part" x="107.3" y="127.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24.9">N</text>
+  <path d="M108.6 117.7L118.7 107.6" fill="none" stroke="#8F4A26" stroke-width="3.6"/>
+  <path d="M108.6 117.7L118.7 107.6" fill="none" stroke="#E9BE85" stroke-width="1"/>
+  <rect x="292" y="180.9" width="86" height="19.1" rx="2" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="295" y="183.9" width="83" height="13.1" rx="0" fill="#FFF5DF"/>
+  <rect x="292" y="161.8" width="86" height="19.1" rx="2" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="295" y="164.8" width="83" height="13.1" rx="0" fill="#FFF5DF"/>
+  <rect x="292" y="142.7" width="86" height="19.1" rx="2" fill="#F0705F" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="295" y="145.7" width="83" height="13.1" rx="0" fill="#FFF5DF"/>
+  <rect x="292" y="123.5" width="86" height="19.1" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="295" y="126.5" width="83" height="13.1" rx="0" fill="#FFF5DF"/>
+  <rect x="292" y="104.4" width="86" height="19.1" rx="2" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="295" y="107.4" width="83" height="13.1" rx="0" fill="#FFF5DF"/>
+  <rect x="292" y="85.3" width="86" height="19.1" rx="2" fill="#45B8AC" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="295" y="88.3" width="83" height="13.1" rx="0" fill="#FFF5DF"/>
+  <g data-symbol="supplies/torch" transform="translate(300.5 72.3) rotate(-45) scale(-1.15 1.15)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <g transform="rotate(-45 32 32)">
 <path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>

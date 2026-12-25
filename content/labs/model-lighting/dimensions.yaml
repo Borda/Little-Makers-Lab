@@ -1,18 +1,18 @@
-# Centimetres from the middle of an A5 sheet. Each switch joins one branch of the drawn circuit.
+# Centimetres from the middle of an A5 sheet. The whole sheet is the front of the house.
 board_width: 21
 board_depth: 14.8
-board_thickness: 0.06
-house_width: 14
+sheet_thickness: 0.03
+board_thickness: 0.3
 floor_height: 4
-house_bottom: -3.6
-roof_height: 2
+roof_cut: 4
 tile_size: 3
-tile_thickness: 0.09
-switch_x: 1.5
-branch_rows: [-1.6, 2.4]
+tile_thickness: 0.05
+switch_x: -0.5
+pin_head: 0.9
+pin_leg: 1.1
+pin_leg_thickness: 0.05
 rail_x: 9
-battery_y: -5.6
 battery_width: 4
 battery_height: 1.2
-lamp_x: -3.5
-lamp_radius: 0.8
+lamp_x: -5
+lamp_radius: 0.9

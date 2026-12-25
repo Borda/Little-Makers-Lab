@@ -1,80 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 252" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut out the disc, the rod, the wiper and four spacers</title>
-  <circle cx="66" cy="82" r="45" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-  <circle cx="66" cy="82" r="3.4" fill="#153449"/>
-  <circle cx="88.5" cy="82" r="3.4" fill="#153449"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 296" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cut out the disc, the rod, the wiper, the handle and four spacers</title>
+  <circle cx="58" cy="82" r="42" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="58" cy="82" r="3.2" fill="#153449"/>
+  <circle cx="79" cy="82" r="3.2" fill="#153449"/>
+  <path d="M58 30V76M79 30V76" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
   <g data-role="dimension">
-    <path d="M66 27L88.5 27M66 21L66 33M88.5 21L88.5 33" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="78" y="17" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">15 mm</text>
-  </g>
-  <path d="M66 30V76M88.5 30V76" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
-  <g data-role="dimension">
-    <path d="M21 138L111 138M21 132L21 144M111 132L111 144" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="66" y="163" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">Ø 6 cm</text>
-  </g>
-  <rect x="168" y="40" width="165" height="30" rx="0" fill="#F47C66" stroke="#9C2F22" stroke-width="2"/>
-  <circle cx="183" cy="55" r="3.4" fill="#153449"/>
-  <circle cx="318" cy="55" r="3.4" fill="#153449"/>
-  <g data-role="dimension">
-    <path d="M168 28L333 28M168 22L168 34M333 22L333 34" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="250" y="21" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">11 cm</text>
+    <path d="M58 27L79 27M58 21L58 33M79 21L79 33" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="68" y="17" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">15 mm</text>
   </g>
   <g data-role="dimension">
-    <path d="M343 40L343 70M349 40L337 40M349 70L337 70" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="351" y="63" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">2 cm</text>
+    <path d="M16 134L100 134M16 128L16 140M100 128L100 140" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="58" y="160" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">Ø 6 cm</text>
+  </g>
+  <rect x="150" y="40" width="176.4" height="28" rx="0" fill="#F47C66" stroke="#9C2F22" stroke-width="2"/>
+  <circle cx="186.4" cy="54" r="3.2" fill="#153449"/>
+  <circle cx="312.4" cy="54" r="3.2" fill="#153449"/>
+  <g data-role="dimension">
+    <path d="M150 28L326.4 28M150 22L150 34M326.4 22L326.4 34" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="238" y="20" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">126 mm</text>
   </g>
   <g data-role="dimension">
-    <path d="M168 80L183 80M168 74L168 86M183 74L183 86" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="176" y="105" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">1 cm</text>
+    <path d="M336.4 40L336.4 68M342.4 40L330.4 40M342.4 68L330.4 68" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="344.4" y="62" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">2 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M318 80L333 80M318 74L318 86M333 74L333 86" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="325" y="105" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">1 cm</text>
-  </g>
-  <rect x="180" y="152" width="135" height="30" rx="0" fill="#8CC4F0" stroke="#1F4E86" stroke-width="2"/>
-  <circle cx="195" cy="167" r="3.4" fill="#153449"/>
-  <circle cx="247.5" cy="167" r="3.4" fill="#153449"/>
-  <circle cx="277.5" cy="167" r="3.4" fill="#153449"/>
-  <path d="M195 161V146M247.5 161V146M195 173V192M277.5 173V192" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
-  <g data-role="dimension">
-    <path d="M180 140L195 140M180 134L180 146M195 134L195 146" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="174" y="148" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">1 cm</text>
+    <path d="M150 78L186.4 78M150 72L150 84M186.4 72L186.4 84" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="170" y="103" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">26 mm</text>
   </g>
   <g data-role="dimension">
-    <path d="M195 140L247.5 140M195 134L195 146M247.5 134L247.5 146" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="254" y="148" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">35 mm</text>
+    <path d="M312.4 78L326.4 78M312.4 72L312.4 84M326.4 72L326.4 84" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="319.4" y="103" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">1 cm</text>
+  </g>
+  <rect x="170" y="136" width="126" height="28" rx="0" fill="#8CC4F0" stroke="#1F4E86" stroke-width="2"/>
+  <rect x="171" y="159" width="124" height="4.6" rx="0" fill="#153449"/>
+  <circle cx="184" cy="150" r="3.2" fill="#153449"/>
+  <circle cx="233" cy="150" r="3.2" fill="#153449"/>
+  <circle cx="261" cy="150" r="3.2" fill="#153449"/>
+  <path d="M184 144V130M233.0 144V130M184 156V176M261.0 156V176" fill="none" stroke="#1C62A4" stroke-width="1.2"/>
+  <g data-role="dimension">
+    <path d="M170 124L184 124M170 118L170 130M184 118L184 130" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="163" y="132" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">1 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M195 196L277.5 196M195 190L195 202M277.5 190L277.5 202" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="286" y="204" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">55 mm</text>
+    <path d="M184 124L233 124M184 118L184 130M233 118L233 130" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="240" y="130" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">35 mm</text>
   </g>
   <g data-role="dimension">
-    <path d="M180 224L315 224M180 218L180 230M315 218L315 230" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="324" y="232" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">9 cm</text>
+    <path d="M184 180L261 180M184 174L184 186M261 174L261 186" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="269" y="188" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">55 mm</text>
   </g>
   <g data-role="dimension">
-    <path d="M325 152L325 182M331 152L319 152M331 182L319 182" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="333" y="175" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">2 cm</text>
+    <path d="M170 204L296 204M170 198L170 210M296 198L296 210" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="304" y="212" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">9 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M306 136L306 164M312 136L300 136M312 164L300 164" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="314" y="158" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">2 cm</text>
+  </g>
+  <rect x="140" y="226" width="98" height="28" rx="0" fill="#9BE095" stroke="#1F6B45" stroke-width="2"/>
+  <path d="M154.00 226.00L154.00 230.38M154.00 233.88L154.00 238.25M154.00 241.75L154.00 246.12M154.00 249.62L154.00 254.00M189.00 226.00L189.00 230.38M189.00 233.88L189.00 238.25M189.00 241.75L189.00 246.12M189.00 249.62L189.00 254.00M224.00 226.00L224.00 230.38M224.00 233.88L224.00 238.25M224.00 241.75L224.00 246.12M224.00 249.62L224.00 254.00" fill="none" stroke="#1F6B45" stroke-width="2" stroke-linecap="butt"/>
+  <g data-role="dimension">
+    <path d="M140 264L154 264M140 258L140 270M154 258L154 270" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="133" y="273" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">1 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M154 264L189 264M154 258L154 270M189 258L189 270" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="158.2" y="290" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">25 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M189 264L224 264M189 258L189 270M224 258L224 270" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="238" y="290" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">25 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M224 264L238 264M224 258L224 270M238 258L238 270" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="247" y="270" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">1 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M248 226L248 254M254 226L242 226M254 254L242 254" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="256" y="247" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">2 cm</text>
   </g>
   <g>
-    <rect x="15" y="184" width="22.5" height="22.5" rx="0" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
-    <circle cx="26.2" cy="195.2" r="2.6" fill="#153449"/>
+    <rect x="14" y="178" width="21" height="21" rx="0" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="24.5" cy="188.5" r="2.4" fill="#153449"/>
   </g>
   <g>
-    <rect x="43" y="184" width="22.5" height="22.5" rx="0" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
-    <circle cx="54.2" cy="195.2" r="2.6" fill="#153449"/>
+    <rect x="42" y="178" width="21" height="21" rx="0" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="52.5" cy="188.5" r="2.4" fill="#153449"/>
   </g>
   <g>
-    <rect x="71" y="184" width="22.5" height="22.5" rx="0" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
-    <circle cx="82.2" cy="195.2" r="2.6" fill="#153449"/>
+    <rect x="14" y="206" width="21" height="21" rx="0" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="24.5" cy="216.5" r="2.4" fill="#153449"/>
   </g>
   <g>
-    <rect x="99" y="184" width="22.5" height="22.5" rx="0" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
-    <circle cx="110.2" cy="195.2" r="2.6" fill="#153449"/>
+    <rect x="42" y="206" width="21" height="21" rx="0" fill="#CF9F5F" stroke="#8F4A26" stroke-width="2"/>
+    <circle cx="52.5" cy="216.5" r="2.4" fill="#153449"/>
   </g>
+  <text data-role="count" x="90" y="210" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">4×</text>
   <g data-role="dimension">
-    <path d="M15 217L37.5 217M15 211L15 223M37.5 211L37.5 223" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="52" y="242" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">15 mm</text>
+    <path d="M14 238L35 238M14 232L14 244M35 232L35 244" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="40" y="262" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">15 mm</text>
   </g>
-  <text data-role="count" x="118" y="242" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">4×</text>
 </svg>

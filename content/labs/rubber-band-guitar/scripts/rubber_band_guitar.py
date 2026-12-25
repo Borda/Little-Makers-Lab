@@ -1,16 +1,19 @@
-"""Build the open box guitar and check the three playing spans.
+"""Build the box guitar on its guitar-shaped card and check the three playing spans.
 
 Purpose: Give the lab a dimensioned tabletop scene of the three plucked loops of equal width.
     Also measure the optional tin-can guitar with a twin of band B and a toilet-roll neck.
 Scope: Read the box and band dimensions in centimetres from out/geometry.json. Model the bands at rest on a rigid
     box, with one continuous rectangular cross-section loop for each relaxed length.
+    The card body, neck and head lie under the box, so the check proves that no band wraps round them.
     The can guitar is checked for the widest and narrowest can allowed by the printed strip and hidden from renders.
 Usage: Run make model rubber-band-guitar or make render rubber-band-guitar from the repository root.
 Outputs: Populate the Blender scene for the shared studio and report the measured playing spans and clearances.
     Report the stretch, clear span and neck clearance of each modelled can beside the box values.
 Failure: Raise if any loop misses the box, overlaps a neighbouring loop or lacks a clear playing span.
+    Raise if a band wraps round the guitar card, the box or tape misses the body or the neck strip misses its root.
     Raise if a can falls outside the strip window, its band is slack or misses the rim, or the neck meets the band.
-Used by: The rubber-band-guitar model and render workflow. The scene does not calculate tension, pitch or audibility.
+Used by: The rubber-band-guitar model and render workflow. The scene does not calculate tension, pitch,
+    audibility or the strength of the glued neck.
 """
 
 from collections.abc import Callable
@@ -30,6 +33,10 @@ MIN_STRIP_SPARE = 1.0
 MAX_STRETCH = 0.35
 #: Smallest difference in stretch between neighbouring loops, so the notes differ clearly.
 MIN_STRETCH_STEP = 0.05
+#: Shortest overlap of the neck strip on the body, so the strip braces the root of the neck.
+MIN_ROOT_OVERLAP = 2.5
+#: Smallest margin of card beside the box, so the tape has a surface to hold.
+MIN_TAPE_CARD = 1.5
 #: Segments round each modelled tube.
 SIDES = 64
 
@@ -328,6 +335,124 @@ def _check_stretch(d: dict) -> None:
         print(f"Band {label}: {flat:g} cm flat, stretched by {stretch:.0%}")
 
 
+def _body_side(d: dict) -> list[tuple[float, float]]:
+    """Trace one long side of the guitar body from the neck root to the far end.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Returns:
+        Points with a rounded corner at each end and a shallow waist between them.
+
+    Examples:
+        >>> _body_side(dimensions())[0]  # doctest: +SKIP
+        (-9.5, 5.5)
+    """
+    g = d["guitar"]
+    end = d["length"] / 2 + g["end_margin"]
+    root, half, r = end - g["body_length"], g["card"][1] / 2, g["corner"]
+    reach, depth, mid = g["waist"][0] / 2, g["waist"][1], (end + root) / 2
+    turns = [pi / 2 * i / 8 for i in range(9)]
+    points = [(root + r - r * cos(a), half - r + r * sin(a)) for a in turns]
+    for i in range(21):
+        x = mid - reach + 2 * reach * i / 20
+        points.append((x, half - depth * (1 + cos(pi * (x - mid) / reach)) / 2))
+    return points + [(end - r + r * sin(a), half - r + r * cos(a)) for a in turns]
+
+
+def _slab(name: str, outline: list[tuple[float, float]], bottom: float, top: float, surface) -> bpy.types.Object:
+    """Raise a flat outline to a sheet of card between two heights.
+
+    Args:
+        name: Blender object name.
+        outline: Closed outline in plan, without a repeated last point.
+        bottom: Height of the lower face.
+        top: Height of the upper face.
+        surface: Material for the part.
+
+    Returns:
+        The mesh object.
+
+    Examples:
+        >>> _slab("Head", [(0, 0), (5, 0), (5, 8), (0, 8)], 0, 0.3, card)  # doctest: +SKIP
+    """
+    count = len(outline)
+    vertices = [(x, y, z) for z in (bottom, top) for x, y in outline]
+    walls = [(i, (i + 1) % count, count + (i + 1) % count, count + i) for i in range(count)]
+    return mesh_object(name, vertices, [tuple(reversed(range(count))), tuple(range(count, 2 * count)), *walls], surface)
+
+
+def _guitar_card(d: dict, bands: list, card: bpy.types.Material, tape: bpy.types.Material) -> None:
+    """Lay the guitar-shaped card under the finished box and check that it carries no band.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        bands: The three fitted loops.
+        card: Material of the corrugated card.
+        tape: Material of the tape.
+
+    Raises:
+        ValueError: If a band reaches the card, the parts do not come from one sheet or a joint misses its support.
+
+    Examples:
+        >>> _guitar_card(dimensions(), bands, card, tape)  # doctest: +SKIP
+    """
+    g = d["guitar"]
+    (long, wide), thick, neck = g["card"], g["thickness"], g["neck_width"] / 2
+    end = d["length"] / 2 + g["end_margin"]
+    root, tip, top = end - g["body_length"], end - long, -d["band_thickness"]
+    side = _body_side(d)
+    outline = [(root, -neck), (tip, -neck), (tip, neck), (root, neck), *side]
+    outline += [(x, -y) for x, y in reversed(side)]
+    plate = _slab("Guitar card", outline, top - thick, top, card)
+    start = root + g["strip_on_body"]
+    stop = start - g["strip"][0]
+    strip = _slab("Neck strip", [(stop, -neck), (start, -neck), (start, neck), (stop, neck)], top, top + thick, card)
+    along, across = g["head"]
+    head = _slab(
+        "Guitar head",
+        [(stop - along, -across / 2), (stop, -across / 2), (stop, across / 2), (stop - along, across / 2)],
+        top,
+        top + thick,
+        card,
+    )
+    if not (isclose(g["strip"][0], long - g["body_length"]) and isclose(g["strip"][1], wide / 2 - neck)):
+        raise ValueError("The neck strip must be one whole offcut")
+    if along > g["strip"][1] or across > g["strip"][0]:
+        raise ValueError("The head must fit the other offcut")
+    _, _, (_, card_top) = mesh_bounds(plate)
+    for band in bands:
+        (band_start, _), _, (band_low, _) = evaluated_box_bounds(band)
+        if band_low < card_top - 1e-5:
+            raise ValueError(f"{band.name} wraps round the guitar card")
+        if mesh_bounds(strip)[0][1] >= band_start:
+            raise ValueError(f"{band.name} touches the neck strip")
+    if g["strip_on_body"] < MIN_ROOT_OVERLAP:
+        raise ValueError("The neck strip must brace the root of the neck")
+    head_glued = stop - tip
+    if head_glued < MIN_ROOT_OVERLAP:
+        raise ValueError("The head needs more glued card under it")
+    tape_wide, up, out = g["tape"]
+    y0 = d["width"] / 2
+    for centre in g["tape_centres"]:
+        margin = min(y for x, y in side if abs(x - centre) <= tape_wide / 2 + 0.5) - y0
+        if margin < max(MIN_TAPE_CARD, out):
+            raise ValueError("The tape needs card beside the box")
+        for sign in (-1, 1):
+            box("Wall tape", (centre, sign * (y0 + 0.01), (top + up) / 2), (tape_wide, 0.02, up - top), tape, 0.005)
+            box("Card tape", (centre, sign * (y0 + out / 2), top + 0.01), (tape_wide, out, 0.02), tape, 0.005)
+    waist = min(y for _, y in side) - y0
+    if waist <= 0:
+        raise ValueError("The box must stay on the body at the waist")
+    print(
+        f"Guitar card fits: {end - (stop - along):.1f} cm long, box margin {waist:.1f} cm at the waist, "
+        f"strip on body {g['strip_on_body']:.1f} cm, strip to band {-d['length'] / 2 - d['band_thickness'] - start:.2f} cm, "
+        f"head glued along {head_glued:.1f} cm, neck {2 * thick:.1f} cm thick, bands rest {top - card_top:.2f} cm above it"
+    )
+    if mesh_bounds(head)[0][1] > mesh_bounds(strip)[0][0] + 1e-5:
+        raise ValueError("The head must not overlap the neck strip")
+
+
 def _wall_letter(label: str, x: float, y: float, z: float, ink: bpy.types.Material) -> None:
     """Write one pencil letter on the outer face of the right end wall."""
     curve = bpy.data.curves.new(f"Letter {label}", type="FONT")
@@ -372,10 +497,12 @@ def assemble() -> None:
     opening = (evaluated_box_bounds(sides[0])[1][1], evaluated_box_bounds(sides[1])[1][0])
     last_edge = opening[0]
     ink = material("Pencil letters", (0.02, 0.05, 0.09), (5, 5, 5), 0, finish="paper")
+    bands = []
     colours = [(0.025, 0.25, 0.69), (0.019, 0.44, 0.26), (0.94, 0.22, 0.065)]
     for label, centre, band_width, colour in zip("ABC", d["band_centres"], d["band_widths"], colours, strict=True):
         rubber = material(f"Matte rubber {label}", colour, (5, 5, 5), 0.004)
         band = _loop(f"Band {label}", centre, band_width, thickness, -length / 2, length / 2, 0, height, rubber)
+        bands.append(band)
         near, far = _verify(band, band_width, ends, evaluated_box_bounds(floor), opening, thickness)
         if near <= last_edge:
             raise ValueError("The playing bands must have space between them")
@@ -383,10 +510,12 @@ def assemble() -> None:
         # The letter stands beside its band, on the side nearer the front wall.
         _wall_letter(label, length / 2 + 0.01, centre - 1.1, 0.7, ink)
 
+    kraft = material("Corrugated guitar card", (0.72, 0.43, 0.2), (18, 19, 37), 0.012)
+    _guitar_card(d, bands, kraft, material("Yellow wall tape", (1.0, 0.85, 0.22), (5, 5, 5), 0.001, 0.5))
     _can_guitars(d, 2 * (length + height))
 
     surface = material("Blue tabletop", (0.19, 0.32, 0.45), (9, 9, 9), 0.013, 0.83)
-    box("Table", (0, 0, -1 - thickness), (140, 110, 2), surface, 0.2)
+    box("Table", (0, 0, -1 - thickness - d["guitar"]["thickness"]), (140, 110, 2), surface, 0.2)
     target = Vector((0, 0, 1.2))
     light((-20, -12, 24), target, 6200, 21)
     light((10, 12, 16), target, 3600, 17)

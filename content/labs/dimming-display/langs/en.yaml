@@ -16,7 +16,7 @@ variants: [A, B, C]
 reason: Light from the display swings one way. The lens lets through only swings along its own direction. Turned across, it stops them, so the display goes dark. Was your guess right? Dim glare on a table too.
 help: Check first that turning the glasses darkens the display. Make sure the child never looks at the sun.
 challenges:
-  child: Turn the glasses slowly right round. How often does the display dim?
+  child: Turn the glasses slowly right round. How many times does the display dim?
   teen: Give the calculator a quarter turn. Guess and test the darkest mark.
 easier: Wear the glasses and turn the calculator. When does the number vanish?
 next: You can darken a display. What will clear tape do to it?
@@ -40,7 +40,7 @@ construction:
     ]
   - [
       "Put the number on the cross",
-      "Switch on the calculator and type three digits. Slide it until the number lies where the creases cross. The creases show you the way. Now write your guess.",
+      "Switch on the calculator and type three digits. Slide it until the number lies where the creases cross. The creases show you the direction. Now write your guess.",
     ]
   - [
       "Hold the glasses over the number",

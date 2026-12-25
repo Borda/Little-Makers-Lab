@@ -23,6 +23,7 @@ Run `make model bottle-push-back` from the repository root. The model checks the
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify the supplies. Redraw the test pictures, the opening picture and the walkthrough.
 - **v1.0** — Introduce *Stubborn bottle* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [OpenStax, University Physics Volume 1, 14.4](https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy): "the upward force on the bottom of an object in a fluid is greater than the downward force on top of the object." Fetched 2026-12-24.

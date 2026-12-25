@@ -10,7 +10,7 @@ tools:
     alternative: small coin
 steps:
   - Cut out two squares. Rule a 5 × 5 grid on the larger one, with 3 cm squares. Colour A1.
-  - Draw the rose on the smaller one. Lay it 5 cm right of the grid, N away from you. Leave it there.
+  - Draw the rose with its letters on the smaller one. Lay it 5 cm right of the grid, N away from you. Leave it there.
   - "Put A1 top left and the counter on C3. Route: 2 squares east, 1 north, 1 west. Write three guesses in the table, such as A5. Go by the rose."
   - ✅ Note the landing. Put the counter back on C3. Turn only the grid a quarter turn clockwise and go again. Repeat once more.
 rows: [Where A1 is, My guess, Landing]
@@ -42,7 +42,7 @@ construction:
     ]
   - [
       "Draw the compass rose",
-      "From the middle of the smaller square draw four arrows, each 3 cm long: red pointing up, the others blue. Write N for north by the red one. Going clockwise, write E (east), S (south) and W (west) by the blue ones.",
+      "From the middle of the smaller square draw four arrows, each 3 cm long: red pointing up, the others blue. Write N for north by the red one. Going clockwise, write E (east), S (south) and W (west) by the blue ones. The picture leaves the letters out, but you need them for the route.",
     ]
 checks:
   - [

@@ -5,15 +5,22 @@ materials:
     detail: bez víka
   - item: ➰ 3 stejně široké gumičky
     detail: 11, 12, 13 cm
+  - item: 📦 Vlnitá lepenka
+    detail: 32 × 15 cm
+  - item: 🥫 Plechovka, 🧻 rulička, ➰ gumička 12 cm
+    detail: jen na kytaru z plechovky
 tools:
   - item: 🥽 Ochranné brýle pro oba
     alternative: půjčené
   - item: ✏️ 1 tužka a 📏 pravítko
+  - item: ✂️ Nůžky, 🟩 lepidlo a 🟨 páska
+  - item: 📄 Šablona
+    detail: jen na kytaru z plechovky
 steps:
   - Seřaď gumičky od nejkratší A po nejdelší C. Na užší stěnu krabičky napiš A, B, C. Křížkem označ svůj tip.
   - 🧑 Oba si nasaďte brýle. Dospělý natáhne každou gumičku podél krabičky k jejímu písmenu.
-  - Brýle si nech. Zlehka brnkni doprostřed A. Počkej, až tón dozní. Pak zkus B a C. Zahraj 3 kola.
-  - 📝 Křížkem označ nejhlubší tón. Zní dva stejně? Označ oba.
+  - Vystřihni a slep kytaru z lepenky. Krabičku přilep páskou na její tělo.
+  - V brýlích zlehka brnkni doprostřed A, pak B a C. Zahraj 3 kola. 📝 Křížkem označ nejhlubší tón. Zní dva stejně? Označ oba.
 rows: [Gumička, Můj tip, Nejhlubší tón]
 variants: [A, B, C]
 reason: Krátkou gumičku krabička napne nejvíc. Proto kmitá rychle a zní vysoko. Dlouhá je volnější, kmitá pomaleji a zní hlouběji. Vyšel ti tip? Najdi na kytaře kolíky, které napínají struny.
@@ -21,7 +28,7 @@ help: Gumičky jen mírně napněte. Hlavy držte stranou. Klouže gumička nebo
 challenges:
   child: 🥽 Slož znělku z pěti tónů. Pozná kamarád zády k tobě ten nejhlubší?
   teen: 🥽 Vsuň tužku napříč pod gumičky. Tipni, co s tónem udělá její posun.
-easier: Porovnej jen nejkratší a nejdelší gumičku.
+easier: Hraj jen na krabičku. Porovnej nejkratší a nejdelší gumičku.
 next: Pomalé kmity zněly hluboko. Co udělá s tónem voda?
 how: 🛠️ Postav kytaru
 why: 💡 Pochop výšku tónu
@@ -53,9 +60,17 @@ construction:
       "🧑 Dospělý stejně natáhne gumičku B a potom C. Mezi gumičkami nechte mezery 2–3 cm. Zkontroluj, že má každá své písmeno a žádná není překroucená.",
     ]
   - [
-      "Zahraj první tón",
-      "Postav krabičku na stůl a brýle si nech. Prstem kousek odtáhni střed gumičky A a pusť ho. Poslouchej, až tón zmizí. Klouže gumička nebo se krabička ohýbá? Přestaň hrát.",
+      "Vystřihni kytaru",
+      "Krabičku odlož stranou. Na lepenku nakresli krk široký 5 cm a dlouhý 15 cm. Vlnky uvnitř vedou podél krku. Vystřihni kytaru po červených čarách. Oblouky v pase a kulaté rohy kresli od ruky. Oba odstřižené pruhy si nech. Máš větší krabičku? Zvětši i tělo.",
+    ]
+  - [
+      "Slep krk a hlavu",
+      "Jeden pruh přilep na krk tak, aby 3 cm ležely na těle. Z druhého ustřihni 8 cm. Tenhle kus přilep napříč na konec krku, těsně k pruhu. To je hlava kytary. ⏳ Oba díly tiskni 1 minutu.",
+    ]
+  - [
+      "Přilep krabičku",
+      "Nasaď si brýle. Polož krabičku na tělo kousek od pruhu. Písmena jsou na straně bez krku. Přilep každou delší stěnu dvěma kousky pásky. Gumičky nech volné. Prstem kousek odtáhni střed gumičky A a pusť ho. Poslouchej, až tón zmizí.",
     ]
 checks:
-  - ["Gumička visí a jen pleskne", "Je moc dlouhá. 🧑 Dospělý ji vymění za kratší."]
+  - ["Gumička visí a jen pleskne", "Je moc dlouhá. Odlep krabičku. 🧑 Dospělý vymění gumičku za kratší."]
   - ["Krabička se prohýbá", "Přestaň hrát. 🧑 Dospělý gumičky sundá. Vezměte pevnější krabičku."]

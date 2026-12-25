@@ -24,6 +24,7 @@ Run `make model tossed-cup-landing` from the repository root. The model rested o
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Tumbling Cup* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [OpenStax, University Physics Volume 1, section 12.1](https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium): "As long as the center of gravity of the box remains over the base of support, gravitational torque rotates the box back toward its original position". Fetched 2026-12-24.

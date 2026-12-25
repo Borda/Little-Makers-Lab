@@ -1,30 +1,48 @@
 title: Papírový semafor
 question: 🔮 Odhadni – Kam se semafor přepne, když jeho tlačítko podržíš 3 sekundy?
 materials:
-  - item: 📄 1 list A4
-    alternative: tenký karton
+  - item: 📄 1 bílá a 1 barevná čtvrtka A4
+  - item: 📦 Nízká krabička
+    detail: víko aspoň 11 × 18 cm
+  - item: 🟨 Páska
+tools:
   - item: 🖊️ 4 fixy
     detail: červený, žlutý, zelený, modrý
-tools:
-  - item: 📏 Pravítko
-  - item: ✏️ Tužka
-  - item: ✂️ Nůžky
+  - item: 📏 Pravítko, ✏️ tužka a 🪙 mince 10 Kč
+  - item: ✂️ Nůžky a 🟩 lepicí tyčinka
 steps:
-  - Narýsuj 4 karty 5 × 8 cm, čtverec a šipku užší než karta. Vše vystřihni.
-  - Do rohu karet napiš modře 1–4. Na každou nakresli tři kolečka a vybarvi je podle obrázku nahoře. Na čtverec nakresli tlačítko.
-  - Dej karty 1–4 do řady a šipku pod kartu 1. Stiskni tlačítko, šipka zatím stojí. Zvedni prst a posuň šipku o jednu kartu. Po kartě 4 jdi na kartu 1.
-  - "✅ Zapiš 3 tipy. Před každým řádkem dej šipku na 1. Stiskni krátce, zapiš kartu. Pak drž a pomalu počítej do tří. Nakonec stiskni dvakrát."
-rows: [Tlačítko, Můj tip, Karta]
+  - Nakresli světla na bílý sloupek a tlačítko na čtverec. Slož sloupek i barevný kryt. Kryt přilep na krabičku.
+  - Nastav vpřed číslo 1. Stiskni tlačítko, sloupek zatím stojí. Zvedni prst. Teď sloupek vytáhni, otoč na další číslo a zasuň. Po 4 přijde 1.
+  - Napiš do tabulky tři tipy. Před každým řádkem vrať sloupek na 1.
+  - "✅ Stiskni krátce a zapiš číslo vpředu. Pak tlačítko drž a pomalu počítej do tří. Nakonec stiskni dvakrát krátce."
+rows: [Tlačítko, Můj tip, Číslo]
 variants: [Krátce, Podrž 3 s, Dvakrát krátce]
-reason: Šipku posune až zvednutí prstu. Dlouhý stisk má jedno zvednutí, proto platí jako krátký. Šipka si pamatuje místo, kde pokračovat. Vyšel ti tip? Na puštění čeká i kliknutí myší na webu.
-help: Podle potřeby pomozte s nůžkami. Použijte model jen doma u stolu.
+reason: Sloupkem otočíš, až když zvedneš prst. Dlouhý stisk má jedno zvednutí, proto platí jako krátký. Číslo vpředu si pamatuje, kde pokračovat. Vyšel ti tip? Na puštění čeká i kliknutí myší na webu.
+help: Podle potřeby pomozte s měřením a stříháním krytu. Použijte model jen doma u stolu.
 challenges:
-  child: Kolik stisků je z karty 1 na 2 a kolik z karty 2 na 1? O kolik se počty liší?
-  teen: Vrať šipku na 1. Nové pravidlo – posuň ji po každé sekundě držení. Tipni kartu po 3 s a ověř.
-easier: Tiskni jen krátce. U každé karty řekni nahlas, která světla svítí.
+  child: Kolik stisků je z čísla 1 na 2 a kolik z 2 na 1? O kolik se počty liší?
+  teen: Vrať sloupek na 1. Nové pravidlo – po puštění otoč jednou za každou sekundu držení. Tipni číslo po 3 s a ověř.
+easier: Postav jen sloupek a otáčej ho na stole. U každého čísla řekni, která světla svítí.
 next: Zvládnou dva vypínače ovládat jedno světlo?
 how: 🛠️ Postav semafor
 test: 🧪 Zkus tlačítko
-why: 💡 Pochop pravidlo šipky
+why: 💡 Pochop pravidlo tlačítka
 improve: 🚀 Vylepši pravidlo
-gap: Jedna karta
+gap: Výška sloupku
+construction:
+  - [
+      Nakresli světla,
+      "Bílou čtvrtku polož na výšku. Shora odměř 17 cm a čtvrtku tam přestřihni. Z většího dílu bude sloupek. Svislé čáry veď 5, 10, 15 a 20 cm od levého okraje. Vodorovné čáry veď 4, 7, 10 a 13 cm od horního okraje. Nahoru napiš modře 1–4. Pod každé číslo obkresli třikrát minci. Kolečka vybarvi podle obrázku, ostatní nech bílá. Z menšího dílu vystřihni čtverec 4 × 4 cm a nakresli na něj žluté tlačítko.",
+    ]
+  - [
+      Vystřihni kryt,
+      "Barevnou čtvrtku polož na šířku. Kresli na stranu, která pak zůstane uvnitř. Vystřihni z ní obdélník 230 × 145 mm. Svislé čáry veď 55, 110, 165 a 220 mm od levého okraje. Vodorovnou čáru veď 15 mm od dolního okraje. Do druhého pole nakresli shora okénko 35 × 90 mm, 10 mm od obou čar. Dole ho zakulať a vystřihni. Pod vodorovnou čárou nastřihni tři svislé čáry. Vzniknou čtyři patky. Úzký růžek vpravo dole odstřihni.",
+    ]
+  - [
+      Slož sloupek a kryt,
+      "Ke každé svislé čáře přilož pravítko a ohni čtvrtku podél něj. Sloupek má světla venku, kryt má čáry uvnitř. Úzký proužek sloupku natři zvenku lepem, jen po ohyb. Zasuň ho dovnitř za stěnu 1. Polož sloupek stěnou 1 na stůl a proužek ⏳ 1 minutu tiskni zevnitř pravítkem. Stejně slep kryt. Jde sloupek do krytu lehce dovnitř i ven? Zase ho vytáhni.",
+    ]
+  - [
+      Postav semafor,
+      "Krabičku zavři a víko zajisti páskou. Čtyři patky krytu ohni ven. Zespodu je natři lepem, jen po ohyb. Postav kryt na víko vlevo, okénkem k sobě. Každou patku přelep páskou. Vpravo přilep tlačítko. Shora zasuň sloupek číslem 1 k sobě. Stojí sloupek až na víku? V okénku svítí jen červená.",
+    ]

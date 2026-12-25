@@ -24,6 +24,7 @@ The studio stages a 17.80 cm steel spoon with a fitted handle. The centre-to-rim
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Rucksack reflector*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Spoon mirror* and revise the trial instructions.
 - **v1.1** — Reword the steps and reason for the mirror images and add checked-science sources.

@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: sluice-gate
 views:
   preview: { position: [20, -40, 35], target: [0, 0, 2.5], scale: 39, size: [1440, 880] }
   lab: { position: [20, -40, 35], target: [0, 0, 2.5], scale: 46, size: [1440, 740] }
-minutes: 25
+minutes: 25–50
 age: 7–12
 next: float-regulator
 difficulty: medium

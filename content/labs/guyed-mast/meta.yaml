@@ -1,16 +1,16 @@
-version: v3.0
+version: v4.0
 model: guyed-mast
 views:
-  preview: { position: [15, -33, 25], target: [0, 0, 5], scale: 37, size: [1440, 900] }
-  lab: { position: [12, -32, 21], target: [0, 0, 3.9], scale: 41, size: [1440, 690] }
-minutes: 25
+  preview: { position: [15, -33, 27], target: [0, 0, 6], scale: 39, size: [1440, 900] }
+  lab: { position: [12, -32, 23], target: [0, 0, 4.9], scale: 47, size: [1440, 690] }
+minutes: 30–60
 age: 7–12
 next: tent-bracing
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 12 cm
+caption: 14 cm
 comparison: drawings/anchors.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }

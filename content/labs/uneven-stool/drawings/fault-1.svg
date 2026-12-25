@@ -1,17 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" stroke-linecap="round" stroke-linejoin="round">
-  <title>One cube is taped on crooked with a gap below the seat</title>
-  <path d="M8 136H272" fill="none" stroke="#B9CDD5" stroke-width="5"/>
-  <g transform="translate(140 134)">
-    <g transform="rotate(5 84 -2)">
-      <rect x="-105" y="-52" width="210" height="7" rx="0" fill="#C98F57" stroke="#8F4A26" stroke-width="2.2"/>
-      <rect x="42" y="-44" width="42" height="42" rx="0" fill="#E8705A" stroke="#9C2F22" stroke-width="2.2"/>
-      <rect x="56" y="-44" width="14" height="30" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
-    </g>
-    <g transform="translate(-60 -28) rotate(-14)">
-      <rect x="-21" y="-21" width="42" height="42" rx="0" fill="#E8705A" stroke="#9C2F22" stroke-width="2.2"/>
-      <rect x="-7" y="-21" width="14" height="30" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.6"/>
-    </g>
-  </g>
-  <circle cx="92" cy="81" r="19" fill="none" stroke="#FFFFFF" stroke-width="8"/>
-  <circle cx="92" cy="81" r="19" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <title>One leg sits too high in its slit and its foot hangs above the flat table</title>
+  <rect x="0" y="0" width="280" height="160" rx="10" fill="#EFF6F9"/>
+  <ellipse cx="124.8" cy="131.0" rx="13" ry="4.5" fill="#9DB6C0"/>
+  <path d="M156.4 91.4L149.7 92.8L139.7 43.4L156.4 39.9Z" fill="#FFB3A6" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M156.4 91.4L159.8 94.2L165.0 46.7L156.4 39.9Z" fill="#FFB3A6" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M89.4 105.3L96.1 103.9L106.2 50.3L89.4 53.8Z" fill="#FFB3A6" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M89.4 105.3L92.8 108.0L98.0 60.6L89.4 53.8Z" fill="#D9604B" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M190.6 118.7L187.2 116.0L182.0 60.3L190.6 67.2Z" fill="#FFB3A6" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M190.6 118.7L183.9 120.1L173.8 70.6L190.6 67.2Z" fill="#F88A76" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M123.6 126.1L120.2 123.4L115.0 67.8L123.6 74.6Z" fill="#D9604B" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M123.6 126.1L130.3 124.7L140.3 71.1L123.6 74.6Z" fill="#F88A76" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M119.5 86.2L76.8 52.1L76.8 49.5L119.5 83.6Z" fill="#DDAE76" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M119.5 86.2L203.2 68.8L203.2 66.3L119.5 83.6Z" fill="#C98F57" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M119.5 83.6L203.2 66.3L160.5 32.2L76.8 49.5Z" fill="#F0CB9A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M91.1 50.9L104.5 48.1L109.6 52.2L96.2 55.0Z" fill="#F88A76" stroke="#9C2F22" stroke-width="1.4"/>
+  <path d="M85.8 50.5L106.8 46.1L115.1 52.8L94.2 57.1Z" fill="#FFD55A" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M157.3 38.0L164.1 43.5L154.1 45.5L147.2 40.1Z" fill="#F88A76" stroke="#9C2F22" stroke-width="1.4"/>
+  <path d="M158.3 35.9L169.0 44.4L152.6 47.8L142.0 39.3Z" fill="#FFD55A" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M122.7 77.8L115.9 72.3L125.9 70.3L132.8 75.7Z" fill="#F88A76" stroke="#9C2F22" stroke-width="1.4"/>
+  <path d="M121.7 79.9L111.0 71.4L127.4 68.0L138.0 76.5Z" fill="#FFD55A" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M188.9 64.9L175.5 67.7L170.4 63.6L183.8 60.8Z" fill="#F88A76" stroke="#9C2F22" stroke-width="1.4"/>
+  <path d="M194.2 65.3L173.2 69.7L164.9 63.0L185.8 58.7Z" fill="#FFD55A" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M156.2 71.7L141.2 74.8" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <ellipse cx="148.5" cy="64.7" rx="2.5" ry="1.0" fill="#153449"/>
+  <ellipse cx="131.5" cy="51.1" rx="2.5" ry="1.0" fill="#153449"/>
+  <circle cx="124.801" cy="127.027" r="15" fill="none" stroke="#FFFFFF" stroke-width="7.5"/>
+  <circle cx="124.801" cy="127.027" r="15" fill="none" stroke="#1C62A4" stroke-width="3.5"/>
 </svg>

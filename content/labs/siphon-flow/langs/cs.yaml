@@ -13,10 +13,10 @@ tools:
   - item: 🍽️ Hluboký plastový tác a utěrka
   - item: 📏 Pravítko a 🖊️ fix
 steps:
-  - Nakresli na dózu čáry 1, 2 a 3 cm ode dna. Postav ji na podložku, prázdnou vedle. Nalij do horní vodu po čáru 3 cm.
+  - Nakresli na dózu čáry 1, 2 a 3 cm ode dna. Postav ji na podložku, prázdnou vedle. Nalij do horní vodu po čáru 3 cm. Zapiš tip pro 1 cm.
   - Ponoř celou hadičku a vyžeň bubliny. Pod vodou ucpi jeden konec prstem. Nikdy nenasávej ústy!
   - 🧑 Dospělý přidrží horní dózu. Přenes ucpaný konec nad dolní dózu. Druhý konec nech pod vodou.
-  - Zapiš tip. Drž horní konec u čáry 1 cm a sundej prst. ⏳ Až proud ustane, změř zbytek. Dolij po čáru 3 cm, znovu naplň hadičku a zkus další výšku.
+  - Drž horní konec u čáry 1 cm a sundej prst. ⏳ Až proud ustane, změř zbytek. Dolij po čáru 3 cm, zapiš další tip, znovu naplň hadičku a zkus další výšku.
 rows: [Horní konec, Můj tip, Zbylo]
 variants: [1 cm, 2 cm, Moje výška]
 reason: Horní hladina je výš než dolní konec, a tak voda teče plnou hadičkou dolů. Až horní konec nasaje vzduch, proud ustane. Vyšel ti tip? Tak funguje i leckterý záchod. Udělá ten váš „glo“?
@@ -38,7 +38,7 @@ construction:
     ]
   - [
       "Postav dvě patra",
-      "Na rovný stůl dej tác a na něj podložku vysokou 10 cm. Postav na ni dózu s čarami. Nalij do ní vodu po čáru 3 cm. Prázdnou dózu dej těsně vedle na tác. Nekýve se horní dóza?",
+      "Na rovný stůl dej tác a na něj podložku vysokou 10 cm. Postav na ni dózu s čarami. Nalij do ní vodu po čáru 3 cm. Prázdnou dózu dej těsně vedle na tác. Nekýve se horní dóza? Zapiš do tabulky tip pro 1 cm.",
     ]
   - [
       "Vyžeň bubliny",
@@ -58,7 +58,7 @@ construction:
     ]
   - [
       "Změř zbytek a vrať vodu",
-      "Vyndej hadičku. Postav pravítko do horní dózy nulou na dno, přečti výšku hladiny a zapiš ji. Pak oběma rukama vezmi dolní dózu a přelij vodu nahoru. Dolij po čáru 3 cm. Před dalším pokusem znovu naplň hadičku.",
+      "Vyndej hadičku. Postav pravítko do horní dózy nulou na dno, přečti výšku hladiny a zapiš ji. Pak oběma rukama vezmi dolní dózu a přelij vodu nahoru. Dolij po čáru 3 cm. Zapiš další tip a teprve pak znovu naplň hadičku.",
     ]
 checks:
   - ["Voda vůbec neteče", "V hadičce je vzduch. Ponoř ji celou, vyžeň bubliny a znovu ucpi jeden konec."]

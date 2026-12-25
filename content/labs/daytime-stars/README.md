@@ -23,6 +23,7 @@ Run `make model daytime-stars` from the repository root. The model checks that t
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the explanation and the adult help. Redraw the walkthrough.
 - **v1.0** — Introduce *Stars above a house* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Why do stars only come out at night?, Cool Cosmos, IPAC, California Institute of Technology. <https://coolcosmos.ipac.caltech.edu/ask/212-Why-do-stars-only-come-out-at-night->. "During the day our star, the Sun, makes our sky so bright that we cannot see the much dimmer stars." Fetched 2026-12-24.

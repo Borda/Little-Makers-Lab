@@ -1,15 +1,19 @@
 """Stage a paper maze and verify each proposed repair against its printed map.
 
-Purpose: Model a robot token, a fixed map and interchangeable paper command cards.
-    Also measure the optional toilet-roll robot on egg-carton feet and its larger map.
+Purpose: Model a standing robot, a fixed map and interchangeable paper command cards.
+    The robot is half a toilet roll taped to a square card foot, with one card as its face.
+    Also measure the optional big robot on egg-carton feet and its larger map.
 Scope: Resolve each command as a one-square translation on a grid measured from
     the finished mesh. The blocked square is represented by a drawn cross.
-    The roll robot is checked for the narrowest and widest roll and cups and hidden from the opening render.
+    The standing robot is checked on the narrowest and widest roll and shown with a middle one.
+    The big robot is checked for the narrowest and widest roll and cups and hidden from the opening render.
 Usage: Run make model paper-robot or make render paper-robot from the project root.
 Outputs: Add the table scene used by the lab and chapter art and report the first
     stopped command, last legal cell and tightest measured clearance on each run.
-    Report the roll robot height, footprint, cup support and its end square on the larger map.
+    Report how far the half roll stays inside its foot.
+    Report the big robot height, footprint, cup support and its end square on the larger map.
 Failure: Raise ValueError if any route, fit or contact differs from the lab design.
+    Raise ValueError if the half roll sticks out over its foot or the face does not fit on it.
     Raise ValueError if a foot floats, the roll misses a cup floor or the robot touches a line on the larger map.
 Used by: The shared Blender studio for geometry verification and lab opening images.
 """
@@ -148,7 +152,7 @@ def _check_routes(robot, paper, lines, cards, cell):
     token = evaluated_box_bounds(robot)
     sheet = evaluated_box_bounds(paper)
     if not isclose(token[2][0], sheet[2][1], abs_tol=1e-5):
-        raise ValueError("The token must rest on the paper")
+        raise ValueError("The robot foot must rest on the paper")
     card_boxes = [evaluated_box_bounds(card) for card in cards]
     for index, card_bounds in enumerate(card_boxes):
         if card_bounds[0][0] <= sheet[0][1] or not isclose(card_bounds[2][0], 0, abs_tol=1e-5):
@@ -195,6 +199,118 @@ def _tube(name: str, centre: tuple, radius: float, wall: float, height: float, s
         start, end = loop * SIDES, (loop + 1) % len(loops) * SIDES
         faces.extend((start + i, start + (i + 1) % SIDES, end + (i + 1) % SIDES, end + i) for i in range(SIDES))
     return mesh_object(name, vertices, faces, surface)
+
+
+def _patch(name: str, axis: tuple, radius: float, middle: tuple, size: tuple, surface) -> bpy.types.Object:
+    """Bend a small rectangle round the front of an upright tube.
+
+    Args:
+        name: Blender object name.
+        axis: Position of the tube axis, x then y.
+        radius: Distance of the patch from the axis.
+        middle: Arc length from the front line and height of the middle of the patch.
+        size: Width along the arc and height.
+        surface: Material for the patch.
+
+    Returns:
+        The curved patch.
+
+    Examples:
+        >>> face = _patch("Robot face", (0, 0), 2.26, (0, 2.6), (4, 4), mint)  # doctest: +SKIP
+    """
+    steps = 16
+    angles = [(middle[0] + size[0] * (i / steps - 0.5)) / radius for i in range(steps + 1)]
+    vertices = [
+        (axis[0] + radius * sin(t), axis[1] - radius * cos(t), middle[1] + side * size[1] / 2)
+        for side in (-1, 1)
+        for t in angles
+    ]
+    faces = [(i, i + 1, steps + 2 + i, steps + 1 + i) for i in range(steps)]
+    return mesh_object(name, vertices, faces, surface)
+
+
+def _standing_robot(d: dict, start: tuple, diameter: float, finishes: tuple) -> list:
+    """Tape half a toilet roll to its foot and bend the face card round its front.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        start: Centre of the start square, x, y and the paper top.
+        diameter: Outer diameter of the roll.
+        finishes: Materials for the roll, the face, the ink, the light marks and the tape.
+
+    Returns:
+        The foot, the half roll, the face card and every further part.
+
+    Examples:
+        >>> parts = _standing_robot(d, (-15, -6, 0.035), 4.5, (roll, mint, ink, white, tape))  # doctest: +SKIP
+    """
+    roll, mint, ink, white, tape = finishes
+    x, y, base = start
+    foot, radius = d["foot"], diameter / 2
+    floor = base + d["foot_thickness"]
+    parts = [
+        box("Robot foot", (x, y, base + d["foot_thickness"] / 2), (foot, foot, d["foot_thickness"]), roll, 0),
+        _tube("Robot body", (x, y, floor), radius, d["roll_wall"], d["roll_length"] / 2, roll),
+        _patch("Robot face", (x, y), radius + 0.02, (0, floor + 2.6), (d["card"], d["card"]), mint),
+        _patch("Robot head", (x, y), radius + 0.025, (0, floor + 2.25), (2.4, 1.8), ink),
+        _patch("Robot aerial", (x, y), radius + 0.025, (0, floor + 3.5), (0.22, 0.7), ink),
+        _patch("Robot mouth", (x, y), radius + 0.03, (0, floor + 1.8), (0.9, 0.18), white),
+    ]
+    for side in (-1, 1):
+        parts.append(_patch("Robot eye", (x, y), radius + 0.03, (side * 0.55, floor + 2.55), (0.34, 0.4), white))
+        parts.append(_patch("Face tape", (x, y), radius + 0.035, (side * 2, floor + 2.6), (0.8, 4), tape))
+    for quarter in range(4):
+        turn = quarter * pi / 2
+        parts.append(
+            _patch("Foot tape", (x, y), radius + 0.01, (turn * (radius + 0.01), floor + 0.75), (1.5, 1.5), tape)
+        )
+        reach = foot / 2 - radius
+        if reach > 0:
+            middle = radius + reach / 2
+            size = (reach, 1.5) if quarter % 2 else (1.5, reach)
+            parts.append(
+                box(
+                    "Foot tape", (x + middle * sin(turn), y - middle * cos(turn), floor + 0.005), (*size, 0.01), tape, 0
+                )
+            )
+    return parts
+
+
+def _standing_robots(d: dict, start: tuple, finishes: tuple) -> bpy.types.Object:
+    """Check the robot with the narrowest and widest roll, then leave a middle one in the scene.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        start: Centre of the start square, x, y and the paper top.
+        finishes: Materials for the roll, the face, the ink, the light marks and the tape.
+
+    Returns:
+        The foot of the robot that stays visible.
+
+    Raises:
+        ValueError: If the half roll floats, sticks out over the foot or is too small for the face.
+
+    Examples:
+        >>> foot = _standing_robots(d, (-15, -6, 0.035), (roll, mint, ink, white, tape))  # doctest: +SKIP
+    """
+    middle = sum(d["roll_diameters"]) / 2
+    for diameter in (*d["roll_diameters"], middle):
+        parts = _standing_robot(d, start, diameter, finishes)
+        foot, body, face = (mesh_bounds(part) for part in parts[:3])
+        spare = min(min(b[0] - f[0], f[1] - b[1]) for b, f in zip(body[:2], foot[:2]))
+        if not isclose(body[2][0], foot[2][1], abs_tol=1e-5) or spare < -1e-5:
+            raise ValueError("The half roll must stand inside the edges of its foot")
+        if face[2][0] < body[2][0] or face[2][1] > body[2][1] or d["card"] > pi * diameter / 2:
+            raise ValueError("The face card must fit on the front of the half roll")
+        print(
+            f"Standing robot, {diameter} cm roll: height {body[2][1] - start[2]:.2f} cm on a {d['foot']} cm foot, "
+            f"{abs(spare):.2f} cm of foot beside the roll"
+        )
+        if diameter != middle:
+            for part in parts:
+                part.hide_render = True
+                part.hide_set(True)
+    return parts[0]
 
 
 def _cup(name: str, centre: tuple, rim: float, depth: float, taper: float, surface) -> bpy.types.Object:
@@ -376,6 +492,7 @@ def assemble() -> None:
     ink = material("Midnight ink", (0.014, 0.024, 0.041), (8, 8, 8), 0.002)
     red = material("Russet ink", (0.56, 0.055, 0.029), (8, 8, 8), 0.002)
     roll = material("Grey toilet-roll card", (0.58, 0.50, 0.40), (18, 18, 18), 0.012)
+    tape = material("Paper tape", (0.93, 0.78, 0.36), (30, 30, 30), 0.004)
     pulp = material("Grey egg-carton pulp", (0.55, 0.53, 0.48), (20, 20, 20), 0.015)
     box("Table", (0, 0, -1), (160, 160, 2), table, 0.1)
     centre = -2 * (card + gap)
@@ -392,16 +509,10 @@ def assemble() -> None:
         ink,
     )
     robot_x, robot_y = centre - cell, -cell
-    start_ring = [(cos(i * pi / 16) * 2.26, sin(i * pi / 16) * 2.26) for i in range(32)]
+    start_ring = [(cos(i * pi / 16) * cell * 0.45, sin(i * pi / 16) * cell * 0.45) for i in range(32)]
     _mark("Start circle", (robot_x, robot_y, thick + 0.003), start_ring, ink)
     _mark("Start centre", (robot_x, robot_y, thick + 0.004), [(x * 0.92, y * 0.92) for x, y in start_ring], white)
-    robot = box("Paper robot", (robot_x, robot_y, thick * 1.5), (card, card, thick), mint, thick / 4)
-    z = 2 * thick + 0.003
-    box("Robot head", (robot_x, robot_y, z), (2.4, 1.8, 0.002), ink, 0)
-    box("Robot aerial", (robot_x, robot_y + 1.15, z), (0.22, 0.7, 0.002), ink, 0)
-    box("Robot mouth", (robot_x, robot_y - 0.49, z + 0.003), (0.9, 0.16, 0.002), white, 0)
-    for side in (-1, 1):
-        box("Robot eye", (robot_x + side * 0.55, robot_y + 0.35, z + 0.003), (0.29, 0.32, 0.002), white, 0)
+    robot = _standing_robots(d, (robot_x, robot_y, thick), (roll, mint, ink, white, tape))
 
     cards = []
     outline = [(-0.37, -0.07), (0.05, -0.07), (0.05, -0.27), (0.37, 0), (0.05, 0.27), (0.05, 0.07), (-0.37, 0.07)]
@@ -414,7 +525,7 @@ def assemble() -> None:
         ]
         _mark("Command arrow", (x, y, thick + 0.003), arrow, ink)
     _check_routes(robot, paper, lines, cards, cell)
-    # The optional roll robot walks its own larger map with the same cards, so it stays out of the opening render.
+    # The optional big robot walks its own larger map with the same cards, so it stays out of the opening render.
     _roll_robots(d, (white, ink, roll, pulp))
     light((-20, 15, 35), (0, 0, 0), 18000, 21)
     light((24, -20, 30), (0, 0, 0), 9000, 28)

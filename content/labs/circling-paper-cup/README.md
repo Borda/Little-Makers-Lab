@@ -23,6 +23,7 @@ The explanation picture unrolls one turn into straight lines at the scale of the
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the supplies and the explanation. Redraw the walkthrough.
 - **v1.0** — Introduce *Road to teddy* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [NURail Center and University of Illinois RailTEC, Guidebook for Railway-themed K-12 STEM Outreach, page 23](https://railtec.illinois.edu/wp/wp-content/uploads/NURail-Guidebook-Rail-K-12-STEM-Outreach-ALL-2020-12-23_condensed.pdf): "Roll the cylindrical or equal‐sized wheelset forward. It should travel in a straight line." Fetched 2026-12-24.

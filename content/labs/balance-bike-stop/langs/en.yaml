@@ -6,14 +6,14 @@ materials:
 tools:
   - item: 🚲 Balance bike or bicycle
     detail: your own
-  - item: 🪖 Helmet and 👟 sturdy closed shoes
+  - item: 🪖 Helmet, 👟 sturdy closed shoes, ✏️ pencil
   - item: 📏 5 m tape, 🍼 4 empty bottles
     alternative: 4 shoes
 steps:
   - 🧑 With an adult, find a flat, dry place with no cars or people. Put on your helmet and fasten it.
-  - 🧑 An adult measures 📏 5 m on tarmac and grass. Mark tarmac with 2 🖍️ lines, grass with 🍼 bottles. Put the tape away.
+  - 🧑 An adult measures 📏 5 m on tarmac and grass. Mark tarmac with 2 🤍 lines, grass with 🍼 bottles. Put the tape away. Write three guesses in heel-to-toe steps in the table.
   - Put the front wheel on the start. Push off 3× and lift your feet. At line two brake with your feet, on a bicycle gently with the rear brake.
-  - Lay the chalk by the front wheel. Count heel-to-toe steps to it from the line. Then ride on grass, then tarmac again.
+  - Lay the chalk by the front wheel. Count heel-to-toe steps to it from the line and write them down. Then ride on grass, then tarmac again.
 rows: [Ride, My guess, Stop (steps)]
 variants: [Tarmac, Grass, Tarmac again]
 reason: Shoes (on a bicycle, the brake) rub and take your speed. On grass, soft ground slows the wheels too. Good guess? Push a pushchair in sand.
@@ -40,7 +40,7 @@ construction:
     ]
   - [
       "Mark start and brake line",
-      "On the tarmac draw a 🖍️ line at both ends of the tape. Chalk does not show on grass. Stand 🍼 bottles there, two at the start and two at the brake line. Can you ride between them? Put the tape away before you ride and the chalk in your pocket.",
+      "On the tarmac draw a 🤍 chalk line at both ends of the tape. Chalk does not show on grass. Stand 🍼 bottles there, two at the start and two at the brake line. Can you ride between them? Put the tape away before you ride and the chalk in your pocket. How many heel-to-toe steps past the brake line will you stop? Write a guess for each ride in the table.",
     ]
   - [
       "Set off",
@@ -56,7 +56,7 @@ construction:
     ]
   - [
       "Count the steps",
-      "Put your heel on the brake line. Put the other heel right in front of your toes. Walk to the chalk like this and count. End with the step that reaches the chalk. Write the number down. Then ride on the grass, and after that on the tarmac again.",
+      "Put your heel on the brake line. Put the other heel right in front of your toes. Walk to the chalk like this and count. End with the step that reaches the chalk. Write the number in the table beside your guess. Then ride on the grass, and after that on the tarmac again.",
     ]
 checks:
   - ["You stop before the line", "Move the start closer, to 3 m for example. Do the same on tarmac and grass."]

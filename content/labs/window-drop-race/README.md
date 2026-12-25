@@ -31,6 +31,7 @@ Run `make model window-drop-race` from the repository root. The model checks a 4
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify steps 3 and 4. Correct the English wording of the question. Redraw the walkthrough.
 - **v1.0** — Introduce *Raindrop race* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [MIT News, Making droplets drop faster](https://news.mit.edu/2012/droplets-nanopatterns-0223): "Typically, on a condensing surface, droplets gradually grow larger while adhering to the material through surface tension." Fetched 2026-12-24.

@@ -6,10 +6,15 @@ flat_roof: [4.2, 3.9]
 wheel_diameter: 2.8
 wheel_width: 0.7
 axle_spacing: 8
-clay: [2.3, 1.2]
+# Corrugated platform with a hole for the mast, and the cut piece of a toilet roll tube.
+platform: [8, 5, 0.4]
+platform_hole: 0.8
+turret: [4.5, 3.5]
+slit: 1
 mast_height: 13
 mast_radius: 0.3
-sail: [12, 0.05, 10]
+# One 12 × 20 cm sheet folded in half round the mast.
+sail: [12, 0.08, 10]
 sail_turns: [0, 45, 90]
 fan: [20, 20]
 fan_gap: 20

@@ -1,52 +1,61 @@
 title: Kladka na prádlo
-question: 🔮 Odhadni – Za který konec zatáhneš, aby ponožka přijela k tobě?
+question: 🔮 Odhadni – Za kterou stranu provázku zatáhneš, aby ponožka přijela k tobě?
 materials:
+  - item: 📦 Krabice od bot
+    detail: výška do 11 cm
+  - item: 🪡 2 cívky od nití
+    detail: výška do 4 cm
   - item: 🧶 Hladký provázek
-    detail: 50 cm
-  - item: 🧦 1 malá lehká ponožka
-  - item: 🧷 1 kolíček na prádlo
-    detail: 6 cm
+    detail: 90 cm
+  - item: 🧦 1 malá ponožka a 🧷 1 kolíček
 tools:
-  - item: 🥛 1 pevný hladký kelímek
-    detail: dno 7 cm
-  - item: 📏 Pravítko
-    alternative: metr
-  - item: ✏️ Tužka a 📄 papírek na vzkaz
+  - item: ✏️ 3 tužky, z toho 2 nové
+    detail: 17 cm
+  - item: 📏 Pravítko a ✂️ nůžky
+  - item: 🟨 Lepicí páska a 📄 papírek
+  - item: 🪛 Šídlo pro dospělého
 steps:
-  - Postav kelímek na stůl. Veď provázek těsně zezadu kolem dna. Oba konce polož stejně daleko k sobě.
-  - Polož ponožku vpravo od provázku. V půlce pravé části sevři kolíčkem lem i provázek.
-  - Tipni směr. Jednou rukou přitlač kelímek shora. Druhou přitáhni levý konec o 3 cm. ✅ Vždy zapiš šipku nebo 0.
-  - Srovnej konce a zkus pravý. Zase je srovnej a jemně táhni oba jednou rukou. Když provázek vázne, pusť ho.
-rows: [Konec, Můj tip, Pohyb ponožky]
-variants: [Levý, Pravý, Oba naráz]
-reason: Vyšel ti tip? Kelímek obrací provázek. Jeden konec jede k tobě, a druhý proto od tebe. Oba naráz nemohou. Šňůru na prádlo obrací kolečko. Zkus i nohu stolu.
-help: Buďte u stolu. Provázek držte dál od krku a batolat. Při zadrhnutí ho pusťte. Po hře ho ukliďte.
+  - 🧑 Dospělý udělá dírky ve dvou rozích dna krabice. Prostrč jimi tužky a přilep je.
+  - Otoč krabici. Na tužky nasaď cívky a kolem nich uvaž smyčku. Vpravo připni ponožku.
+  - Tipni směr. Jednou rukou drž krabici. Druhou přitáhni levou stranu provázku o 3 cm. ✅ Vždy zapiš šipku nebo 0.
+  - Vrať ponožku a zkus pravou stranu. Zase ji vrať a jemně táhni za obě. Když provázek vázne, pusť ho.
+rows: [Strana, Můj tip, Pohyb ponožky]
+variants: [Levá, Pravá, Obě naráz]
+reason: Vyšel ti tip? Cívka na druhém konci obrací provázek. Jedna strana jede k tobě, a druhá proto od tebe. Obě naráz nemohou. Šňůru na prádlo obrací kolečko.
+help: Udělejte dírky, přidržte uzel a buďte u stolu. Provázek držte dál od krku a batolat. Při zadrhnutí ho pusťte. Po hře ho ukliďte.
 challenges:
   child: Změř, o kolik cm popojel kolíček. Porovnej to s tahem ruky.
-  teen: Připni ponožku vlevo. Který konec ji přitáhne teď? Tipni a ověř.
+  teen: Otoč krabici druhým koncem k sobě. Která strana přitáhne ponožku teď? Tipni a ověř.
 easier: Nakresli vzkaz, schovej ho do ponožky a ukaž, kam jede.
 next: Provázek jezdil tam a zpět. Teď ho veď za roh.
-how: 🛠️ Postav model kladky
+how: 🛠️ Postav šňůru na prádlo
 why: 💡 Pochop změnu směru
-test: 🧪 Vyzkoušej oba konce
+test: 🧪 Vyzkoušej obě strany
 improve: 🚀 Vylepši pokus
-gap: Šířka dna
+gap: Délka tahu
 construction:
   - [
-      "Obtoč dno zezadu",
-      "Postav kelímek na hladký stůl dál od sebe. Prostředek provázku polož za něj. Jeden konec veď k sobě zleva, druhý zprava. Nekřiž je. Zatáhni za oba, až provázek těsně obejme dno. Leží konce stejně daleko od tebe?",
+      "Postav sloupky",
+      "Polož krabici na delší bok, otvorem k sobě. 🧑 Dospělý udělá šídlem dírku ve dnu vlevo dole a vpravo dole, těsně v rohu. Rozšíří je na šířku tužky. Prostrč každou dírkou zevnitř novou tužku, tupým koncem napřed. Druhý konec zarovnej s okrajem krabice. Přilep tužku v rohu dvěma pásky. Drží oba sloupky?",
     ]
   - [
-      "Připni ponožku",
-      "Ponožku polož vpravo, špičkou k sobě. Lem přisuň k půlce pravé části provázku. Kolíček polož mezi obě části a stiskni ho. Čelistmi sevři provázek i lem, jako v kroužku. Levé části ani kelímku se nedotýká.",
+      "Nasaď cívky",
+      "Otoč krabici dnem nahoru a kratší stranou k sobě, sloupky vpravo. Pravítko polož nulou k bližšímu okraji. U 6, 9 a 15 cm nakresli čáru. Na každý sloupek nasaď cívku. Nad ní obtoč tužku pětkrát páskou a nech pod páskou škvírku. Točí se obě cívky volně?",
     ]
   - [
-      "Zatáhni podle pravítka",
-      "Nulu na pravítku přilož ke konci provázku. Jednou rukou tlač kelímek shora ke stolu. Druhou táhni konec k sobě, až dojede k číslu 3. Zastav. Druhý konec nech volný. Podívej se na ponožku. Zapisuj jen pohyb k sobě a od sebe, ne do strany. Provázek nikdy nedávej kolem krku ani prstů.",
+      "Uvaž smyčku",
+      "Sedni si k levému boku krabice. Obtoč provázek kolem obou cívek. Uprostřed bližší strany zkřiž konce a uvaž první uzel, jako u tkaničky. Napni provázek. 🧑 Dospělý uzel přidrží prstem, ty uvaž druhý. Konce ustřihni na 2 cm. Popotáhni provázek. Točí se obě cívky?",
+    ]
+  - [
+      "Připni ponožku a zatáhni",
+      "Vrať se ke kratší straně, sloupky máš vpravo. Nad čárou 15 sevři kolíčkem pravou stranu provázku i lem ponožky, jako v kroužku. Jednou rukou drž krabici. Druhou chyť levou stranu provázku nad čárou 9 a táhni ji k sobě až nad čáru 6. Zastav. Podívej se na ponožku. Pak ji vrať nad čáru 15. Provázek nikdy nedávej kolem krku ani prstů.",
     ]
 checks:
-  - [Za kelímkem je mezera, "Zatáhni za oba konce, až provázek těsně obejme dno. Srovnej je a zkus to znovu."]
   - [
-      Kolíček narazil do kelímku,
-      "Přestaň táhnout. Srovnej konce a připni ponožku dál od kelímku, do půlky pravé části.",
+      Ponožka leží na stole,
+      "Smyčka je volná. Rozvaž ji, napni provázek kolem cívek a uvaž ho znovu. Pořád leží? Vezmi kratší ponožku.",
+    ]
+  - [
+      Uzel narazil do cívky,
+      "Přestaň táhnout. Sundej kolíček a posuň smyčku, až bude uzel u čáry 15. Připni ponožku znovu.",
     ]

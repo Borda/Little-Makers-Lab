@@ -67,8 +67,16 @@ def _check(d):
         raise ValueError("The wheel and the two wings need separate layers")
     if not 2 * stick < d["slot_width"] or d["peg_gap"] + d["stick_length"] <= high + wing_t:
         raise ValueError("The peg must pass loosely through both forks")
-    if d["stick_length"] <= d["base"][2] + high + wing_t + 0.5:
-        raise ValueError("The wing sticks need a free end for the plasticine")
+    size, count = d["washer"]
+    spare = d["stick_length"] - d["base"][2] - high - wing_t - d["washer_gap"] - count * layer
+    if spare < 0.3:
+        raise ValueError("The wing sticks need a free end above the washer")
+    # Worst case: the left washer is turned by 45 degrees while the corner of the right fork passes it.
+    passing = 2 * pivot - hypot(d["fork_end"], d["fork_width"] / 2) - size / 2**0.5
+    # The left wing may lift by the washer gap and must still pass under the right one.
+    if passing <= 0.2 or high - low - wing_t < d["washer_gap"] + 0.05:
+        raise ValueError("The left washer and wing need room under the right fork")
+    print(f"Washers {count * layer:.1f} cm high, stick end {spare:.2f} cm above, right fork {passing:.2f} cm away")
     print(
         f"Wheel to column {pivot - column - radius:.2f} cm, wheel pin to lower wing {low - wheel_top:.2f} cm, "
         f"between wings {high - low - wing_t:.2f} cm"
@@ -109,7 +117,6 @@ def assemble() -> None:
     second = material("Blue card", (0.12, 0.38, 0.75), (17, 15, 15), 0.01)
     skewer = material("Wooden skewer", (0.72, 0.50, 0.26), (14, 14, 3), 0.004)
     red = material("Red pencil on wood", (0.72, 0.05, 0.03), (9, 9, 9), 0.003)
-    clay = material("Purple plasticine", (0.33, 0.16, 0.55), (8, 8, 8), 0.01)
     dark = material("Black marker line", (0.05, 0.06, 0.07), (9, 9, 9), 0.005)
     brass = material("Brass split pin", (0.55, 0.30, 0.075), (14, 14, 14), 0.002, 0.24)
     paper = material("Paper for marks", (0.88, 0.89, 0.79), (12, 12, 12), 0.004)
@@ -153,12 +160,10 @@ def assemble() -> None:
             box("Column layer", (x, 0, base + (i + 0.5) * d["card_layer"]), (2, 2, 0.285), column, 0.02)
         _wing(side, x, base + height, atan2(-py, pivot - side * px), d, finish)
         smooth_cylinder("Wing stick", (x, 0, long / 2), stick, long, skewer, sides=32)
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=20, radius=0.42, location=(x, 0, long - 0.25))
-        ball = bpy.context.object
-        ball.name = "Plasticine ball"
-        ball.data.materials.append(clay)
-        for face in ball.data.polygons:
-            face.use_smooth = True
+        size, count = d["washer"]
+        seat = base + height + d["wing_thickness"] + d["washer_gap"]
+        for i in range(count):
+            box("Washer layer", (x, 0, seat + (i + 0.5) * d["card_layer"]), (size, size, 0.285), column, 0.02)
 
     turn = view_angle - pi / 2
     plan_stroke("Start mark on tail", (0, -4.6), (0, -3.6), base + 0.03, dark, 0.16)

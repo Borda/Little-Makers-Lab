@@ -1,18 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>The marble has stopped at a loose piece of tape</title>
+  <title>A cap rocks because the pin legs hang straight down</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <path d="M10 14q24-8 48 0t48 0t48 0t48 0t48 0t48 0t48 0t44 0V206q-22 8-44 0t-48 0t-48 0t-48 0t-48 0t-48 0t-48 0t-48 0Z" fill="#EFCA8F" stroke="#8F4A26" stroke-width="2"/>
-  <circle cx="133" cy="52" r="41" fill="#44B3AE" stroke="#0B5A55" stroke-width="3"/>
-  <circle cx="133" cy="52" r="31" fill="#2B8C87" stroke="#0B5A55" stroke-width="2"/>
-  <circle cx="267" cy="52" r="41" fill="#44B3AE" stroke="#0B5A55" stroke-width="3"/>
-  <circle cx="267" cy="52" r="31" fill="#2B8C87" stroke="#0B5A55" stroke-width="2"/>
-  <circle cx="66" cy="150" r="41" fill="#44B3AE" stroke="#0B5A55" stroke-width="3"/>
-  <circle cx="66" cy="150" r="31" fill="#2B8C87" stroke="#0B5A55" stroke-width="2"/>
-  <circle cx="200" cy="150" r="41" fill="#44B3AE" stroke="#0B5A55" stroke-width="3"/>
-  <circle cx="200" cy="150" r="31" fill="#2B8C87" stroke="#0B5A55" stroke-width="2"/>
-  <circle cx="334" cy="150" r="41" fill="#44B3AE" stroke="#0B5A55" stroke-width="3"/>
-  <circle cx="334" cy="150" r="31" fill="#2B8C87" stroke="#0B5A55" stroke-width="2"/>
-  <path d="M176 118L172 92Q200 78 228 92L224 118Q200 104 176 118Z" fill="#FFE38A" stroke="#8A5A12" stroke-width="2.5"/>
-  <path d="M173 95Q200 82 227 95" fill="none" stroke="#C98F1E" stroke-width="3"/>
-  <circle cx="200" cy="64" r="21" fill="#F58A3C" stroke="#9C2F22" stroke-width="1.6"/>
+  <path d="M50 134L54 135.2L50 136.5L46 137.8L50 139L54 140.2L50 141.5L46 142.8L50 144L350 144L354 142.8L350 141.5L346 140.2L350 139L354 137.8L350 136.5L346 135.2L350 134Z" fill="#EFCA8F"/>
+  <path d="M50 134H350M50 144H350" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M53 132H347" fill="none" stroke="#4A6273" stroke-width="3.4"/>
+  <path d="M50 134L54 135.2L50 136.5L46 137.8L50 139L54 140.2L50 141.5L46 142.8L50 144" fill="none" stroke="#8F4A26" stroke-width="1.4"/>
+  <path d="M350 134L354 135.2L350 136.5L346 137.8L350 139L354 140.2L350 141.5L346 142.8L350 144" fill="none" stroke="#8F4A26" stroke-width="1.4"/>
+  <rect x="179.5" y="130" width="13" height="15.4" rx="0" fill="#EFF6F9"/>
+  <g transform="translate(186 131) rotate(-13)">
+    <rect x="-5.1" y="-6" width="5.1" height="68" rx="0" fill="#F2C14E" stroke="#8A5A12" stroke-width="1.3"/>
+    <rect x="0" y="-6" width="5.1" height="61.2" rx="0" fill="#F2C14E" stroke="#8A5A12" stroke-width="1.3"/>
+    <path d="M-17 -6Q0 -29.8 17 -6Z" fill="#F2C14E" stroke="#8A5A12" stroke-width="1.8"/>
+    <path d="M-47.6 -44.2L-47.6 0L47.6 0L47.6 -44.2L40.8 -44.2L40.8 -6.8L-40.8 -6.8L-40.8 -44.2Z" fill="#3FA79B" stroke="#0B5A55" stroke-width="2.2"/>
+    <path d="M-17 -6.8Q0 -30.6 17 -6.8Z" fill="#F2C14E" stroke="#8A5A12" stroke-width="1.8"/>
+  </g>
+  <circle cx="264" cy="104" r="24" fill="#F58A3C" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M130 68q-16 14 -14 34M109 92l7 11l10 -8" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M128 69l0 0" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

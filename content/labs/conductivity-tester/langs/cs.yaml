@@ -7,21 +7,21 @@ materials:
     detail: 1,5 V, vkládá ji jen dospělý
 tools:
   - item: 🥄 Kovová a plastová lžička
-  - item: ✏️ Tužka a pravítko
+  - item: ✏️ Tužka a plastové pravítko
   - item: 🔆 Půjčená sada
     detail: jištěný držák AA, žárovka 1,5 V v objímce, 3 izolované svorkové vodiče
 steps:
   - "Tipni u A, B i C světlo, nebo tmu. Zapiš tipy do tabulky."
-  - "Držák AA je prázdný. Polož ke svorkám kovovou lžičku (A). Ukaž na držadle dvě místa 5 cm od sebe."
-  - "🧑 Dospělý tam připne svorky, krátce vloží AA a zase ji vyndá. Jen sleduj žárovku a zapiš výsledek."
-  - "✅ Opakuj kroky 2 a 3 s plastem (B). Pak zkuste svorky 5 cm od sebe bez lžičky (C). Porovnej zápis s tipy."
+  - "Polož na stůl kovovou lžičku (A) a podél držadla pravítko. 🧑 Dospělý vloží baterii."
+  - "Drž svorky za plastový obal. Kovem se dotkni držadla u 0 a u 5 cm. Svítí? Polož svorky od sebe a zapiš výsledek."
+  - "✅ Zopakuj krok 3 s plastem (B). Pak drž svorky 5 cm od sebe bez lžičky (C). Porovnej zápis s tipy. 🧑 Po pokusech i 🚀 dospělý vyndá baterii."
 rows: [V mezeře, Můj tip, Výsledek]
 variants: [A · Kov, B · Plast, C · Nic]
 reason: Kov propustí proud z jedné svorky do druhé, a tak se žárovka rozsvítí. Plast i prázdná mezera mu cestu přeruší, a tak je tma. Vyšel ti tip? Kabel má proto uvnitř kov a na povrchu plast.
-help: Sadu zapojte předem podle stavby, na suchu, bez zásuvky. Póly spojte jen přes žárovku. AA krátce, před změnou ven. Při vadě či zahřátí stop.
+help: Sadu zapojte předem podle stavby, buďte u pokusu. AA vkládáte jen vy, před změnou vodičů a po pokusech ven. Póly jen přes žárovku. Na suchu, bez zásuvky. Při vadě či teple stop.
 challenges:
-  child: "Ukaž na kovu místa 2 cm a pak 8 cm od sebe. Porovnej světlo."
-  teen: "Dej na kov pod jednu svorku proužek papíru. Tipni a ověř."
+  child: "Dotkni se kovu svorkami 2 cm a pak 8 cm od sebe. Porovnej světlo."
+  teen: "Utrhni proužek papíru a dej ho na kov pod jednu svorku. Tipni a ověř."
 easier: Mladší pomocník u každého pokusu ohlásí, jestli je světlo, nebo tma.
 next: Už víš, co proud pustí. Pošli ho teď přes dvě žárovky!
 how: 🛠️ Připrav zkoušečku
@@ -39,12 +39,12 @@ construction:
       "🧑 Dospělý připojí druhý vodič k volnému kontaktu objímky a třetí k −. Volné svorky položí 5 cm od sebe. Veď prst od + přes žárovku až k mezeře. Nemáš sadu? Nakresli tuto cestu na papír a do mezery dokresli lžičku.",
     ]
   - [
-      "Vlož do mezery lžičku",
-      "Pravítkem najdi na suchém kovovém držadle dvě místa 5 cm od sebe. Musí tam být holý kov. Polož držadlo pod svorky a místa ukaž. 🧑 Dospělý na ně bez AA připne svorky. Zkontroluj očima, že drží na kovu a nedotýkají se.",
+      "Dotkni se lžičky",
+      "Lžičku i ruce měj suché. Přilož k držadlu pravítko a do každé ruky vezmi jednu svorku, jen za plastový obal. Dotkni se holého kovu u 0 a u 5 cm. Svorky drž od sebe. Kovem se dotýkej jen lžičky, nikdy držáku baterie ani objímky žárovky. Něco hřeje nebo je rozbité? Pusť svorky a zavolej dospělého.",
     ]
 checks:
   - [
-      "S kovem je tma a svorka leží vedle",
-      "🧑 Dospělý vyndá AA a připne svorku na holý kov. Je stále tma? Zkontroluje žárovku a baterii.",
+      "S kovem je tma, svorka je vedle",
+      "Přitiskni obě svorky na holý kov držadla. Je stále tma? 🧑 Dospělý vyndá baterii, zkontroluje ji i žárovku.",
     ]
-  - ["Svítí i bez lžičky", "Svorky se dotýkají. 🧑 Dospělý vyndá AA a položí je 5 cm od sebe. Zopakuj pokus C."]
+  - ["Svítí i bez lžičky", "Svorky se dotýkají. Drž je 5 cm od sebe. Zopakuj pokus C."]

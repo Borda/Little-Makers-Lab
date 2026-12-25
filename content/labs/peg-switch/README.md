@@ -30,6 +30,7 @@ The [Blender assembly](scripts/peg_switch.py) uses the [representative sizes](di
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify step 2. Correct the English wording of the adult help.
 - **v4.0** — Add a simpler start and a link to *Conductivity tester*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Clothes peg switch* and revise the trial instructions.
 - **v2.0** — Add an unclip-lead test as a new Improve idea and checked-science sources.

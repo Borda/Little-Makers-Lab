@@ -11,16 +11,16 @@ tools:
   - item: 📏 Tape measure, 🕒 stopwatch, ✏️ pencil
 steps:
   - "📏 Tape two lines, start and finish, 1 m apart on a dry, level floor. Leave 1 m clear past the finish."
-  - Set the fresh-battery car 30 cm before the start. Write a guess. Take the stopwatch and switch on.
+  - Set the fresh-battery car 30 cm before the start. Write a guess. Hold the stopwatch in one hand and switch the car on with the other.
   - Start timing as the nose (front) crosses the start. Stop as it crosses the finish. Switch off and write whole seconds. Reset and repeat from step 2.
-  - 🧑 An adult puts in all the weaker batteries. ✅ Guess, then time run three. What changed?
+  - 🧑 An adult puts in all the weaker batteries. ✅ Write a guess, then time run three. What changed?
 rows: [Run, Guess (s), Time (s)]
 variants: [1 · fresh, 2 · fresh, 3 · weaker]
 reason: A weaker battery pushes current into the motor less strongly. The motor and wheels turn more slowly, so the car takes longer to finish. Were you right? Car lights left on dim this way too.
 help: Ready-made car up to 3 V, no mains. Swap batteries together, never mix. Leave wires alone. Stop for damage or heat.
 challenges:
   child: How many seconds apart are the two runs with fresh batteries? What might cause that?
-  teen: Keep the weaker batteries in. Double the track. Guess, time it and compare with run 3.
+  teen: Keep the weaker batteries in. Double the track or halve it. Guess, time it and compare with run 3.
 easier: A younger helper sits at the finish and waves when the nose crosses the line.
 next: The motor turned wheels. Now dress them in a track.
 how: 🛠️ Set up the race
@@ -51,7 +51,7 @@ construction:
     ]
   - [
       "Stop the stopwatch",
-      "Walk beside the car and keep watching the nose. Does it touch the second tape? Tap the button. Catch the car from above, away from the wheels, and switch it off. Write the time.",
+      "Walk beside the car and keep watching the nose. Does it touch the second tape? Tap the button. Catch the car from above, away from the wheels, and switch it off. Write the time. Did the first run take less than 6 seconds? Make the track longer with the tip below.",
     ]
 checks:
   - [
@@ -60,5 +60,5 @@ checks:
     ]
   - [
       "The car finishes in a moment",
-      "Does a run take less than 3 seconds? Tape the finish 2 m from the start. Time all the runs again.",
+      "Does a run take less than 6 seconds? The difference could get lost. Move the finish 1 m at a time until it takes longer. Leave 1 m clear past it. Time all the runs again.",
     ]

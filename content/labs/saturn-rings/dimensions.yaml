@@ -1,10 +1,17 @@
-# Centimetres. Cut the annulus from thin card. Run the tests with the ring held by its edges at arm’s length.
+# Centimetres. Cut the annulus from thin card. Run the tests with the planet in its box at arm’s length.
 ball_diameter: 6
 card: [15, 15, 0.06]
 ring_inner: 6.2
 ring_outer: 14
 tape_length: 3
-rest_angle: 12
+rest_angle: 14
 view_angles: [90, 45, 0]
-# Two piles of books hold the ring at half the ball while the child tapes it.
-book_piles: 3
+# The skewer lies under the ring along one diameter. Clay covers both ends.
+skewer: { diameter: 0.3, length: 30, clay: 1.7 }
+# Width, depth and height of the box that opens towards the child, and its card thickness.
+box: [18, 12, 19]
+wall: 0.2
+# Each side wall has a level slit from its near edge.
+slit: { height: 10, length: 3 }
+# Aluminium foil wrapped once round the crushed newspaper, around the ball and along the skewer.
+foil: [30, 15]

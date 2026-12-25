@@ -6,8 +6,15 @@ straw_diameter: 0.6
 flap: 1
 taper: 1.5
 insertion: 8
-windows: [3.2, 5.2, 7.2]
+windows: [4.8, 6, 7.2]
 window_diameter: 0.6
-open_offset: 4
+fin_paper: [12, 4]
+fin_edge: 1.6
+fin_root: 0.9
+nose_paper: [6, 3]
+nose_tip: 0.9
+nose_cut: 1.8
+paper_grams: 0.008
+open_offset: 7
 fist: 7
 lips: 2

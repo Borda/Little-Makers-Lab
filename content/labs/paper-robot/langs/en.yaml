@@ -2,26 +2,27 @@ title: Lost paper robot
 question: 🔮 Predict – Where will the robot end up if you swap just one command?
 materials:
   - item: 📄 1 sheet for the map
-    detail: at least 17 × 17 cm
+    detail: at least 20 × 20 cm
   - item: 📄 1 sheet for the cards
     detail: at least 16 × 8 cm
-    alternative: coloured
+  - item: 🧻 1 toilet roll tube
+  - item: 📦 1 piece of thin card
+    detail: at least 5 × 5 cm
 tools:
-  - item: 📏 1 ruler
-  - item: ✏️ 1 pencil
-    alternative: marker
+  - item: 📏 Ruler and pencil
   - item: ✂️ Scissors
+  - item: 🟨 Paper tape
 steps:
   - "Draw a map with nine squares. Add a circle, a cross and a star. 🧑 An adult checks the map."
-  - Cut out 8 cards with a robot, six arrows and a cross. Put the cross aside for later.
+  - Make 8 cards and build the robot (next page). Put the cross aside for later.
   - "Lay out row 1 and put the robot on the circle. Write your guess: cross, edge or star?"
   - Read from the left. Slide the robot a square per arrow. Stop before cross or edge. ✅ Note the end. Swap only card 2, guess and run rows 2 and 3 from the circle.
 rows: [Row and 2nd card, My guess, End]
 variants: [1 right, 2 left, 3 up]
-reason: The robot does one card at a time. A wrong command stops it before the rest. Just swap the first wrong card. That is debugging. Was your guess right? Fix building sets like this.
-help: Check the marks on the map against the picture. For the toilet-roll robot, cut two joined cups out of an egg carton.
+reason: The robot does one card at a time. A wrong command stops it before the rest. Just swap the first wrong card. That is debugging. Was your guess right? Check building sets like this.
+help: Check the marks on the map against the picture. For the big robot, cut two joined cups out of an egg carton.
 easier: A younger helper says a direction and slides the robot one square.
-next: Now search a maze. What if you meet a wall?
+next: Now find your way in a maze. What if you meet a wall?
 challenges:
   child: Rerun all rows. By how many squares do the longest and shortest differ?
   teen: Put the cross card on row 3's path. Guess a new row to the star. Test it.
@@ -31,22 +32,22 @@ test: 🧪 Test the repair
 improve: 🚀 Improve the program
 gap: One square measures
 craft_link: Robot
-craft_title: Toilet-roll robot
-craft_hint: "Take a toilet roll, egg carton, tape and 4 A4 sheets. An adult cuts out two joined cups. Turn them over, tape the roll on top and draw a face. Tape the sheets and draw a map with 12 cm squares. Lift the robot card by card, face towards you. Where does it end?"
+craft_title: Big robot on feet
+craft_hint: "Take a whole roll, egg carton, tape and 4 A4 sheets. An adult cuts out two joined cups. Turn them over, tape the roll on top, draw a face. Tape the sheets together, draw a map with 12 cm squares. Lift the robot card by card, facing you. Where does it end?"
 construction:
   - [
-      "Nine squares",
-      "Draw a square with 15 cm sides on the paper. Lay the ruler along one side and make a mark at 5 and 10 cm. Do the same on the other three sides. Join opposite marks. Do you have three rows of three squares?",
-    ]
-  - [
-      "Start and goal",
-      "Lay the map in front of you and look at the picture. Draw a circle at the bottom left, a cross in the middle and a star at the top right. Leave the map lying this way. 🧑 An adult checks the marks.",
+      "The map",
+      "Draw a square with 18 cm sides on the paper. On each side make a mark at 6 and 12 cm. Join opposite marks. Lay the map in front of you. Draw a circle at the bottom left, a cross in the middle and a star at the top right. 🧑 An adult checks the marks.",
     ]
   - [
       "Eight cards",
-      "Draw a 16 × 8 cm rectangle on the other sheet. Divide it into eight 4 × 4 cm squares. Draw a robot, six arrows and a cross in them. Cut them apart along the lines. Put the cross aside, you will use it in 🚀.",
+      "Draw a 16 × 8 cm rectangle on the other sheet. Divide it into eight 4 × 4 cm squares. Draw a robot face, six arrows and a cross in them. Cut them apart along the lines. Put the cross aside, you will use it in 🚀.",
+    ]
+  - [
+      "Build the robot",
+      "Cut a 5 × 5 cm foot from the card. Press the roll flat and cut it across the middle. Make one half round again and stand it on the foot. Cut six pieces of tape, 4 cm each. Run four from the roll over the edges and under the foot. Tape the face to the front with the other two. Does the robot hold together when you lift it by the roll?",
     ]
   - [
       "The first run",
-      "Beside the map, lay an up arrow and then three right arrows, starting from the left. Put the other two below. The up arrow points away from you. For it, slide the robot one square without turning it. You will swap the card in the blue frame.",
+      "Beside the map, lay an up arrow and then three right arrows, starting from the left. Put the other two below. Stand the robot on the circle, face towards you. The up arrow points away from you. For it, slide the robot one square. Push low down at the foot and do not turn it. You will swap the card in the blue frame.",
     ]

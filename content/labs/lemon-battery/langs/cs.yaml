@@ -63,7 +63,7 @@ construction:
 checks:
   - [
       "Vodič spojuje měď s mědí",
-      "Přesuň jednu jeho svorku na hřebík téhož citronu. Každý vodič mezi citrony vede od mědi k hřebíku.",
+      "Svorku na citronu s vyšším číslem přesuň na jeho hřebík. Vodič vede vždy od mědi k hřebíku dalšího citronu.",
     ]
   - [
       "Svorky na LED se dotýkají",

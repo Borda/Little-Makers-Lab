@@ -1,16 +1,25 @@
-# Centimetres.
-base: [22, 23, 0.8]
-tray: [20, 9, 3.2]
-wall: 0.35
-stands: [6, 5, 7.5]
-stand_offset: 7.5
+# Centimetres. A clean 1 l brick milk carton lies on its narrow side with the cap end as the house.
+carton: [17, 9.5, 6.5]
+wall: 0.05
+# Window in the top: distance from the cap end, length, width. The short side nearest the house stays as a hinge.
+window: [6, 10, 5.5]
+# The window flap folds into the roof: length of each slope, length of the tab, depth of the notch on each side.
+roof: [4.4, 1.2, 0.4]
+# Slit for the tab: distance from the cap end, length.
+slit: [1.2, 4.9]
 cork: [2.4, 4]
-paddle: [3, 4, 0.065]
-slot_depth: 0.4
-axle: [0.3, 23]
-bearing: [0.5, 0.06, 3]
-collar: [0.8, 0.6, 0.2]
-roof: [7.2, 6, 0.065]
+paddle: [3.8, 4, 0.065]
+slot_depth: 0.7
+# V notch at both ends of a blade: distance from the slot edge, width, depth.
+notch: [0.4, 0.8, 0.4]
+band: 0.15
+axle: [0.3, 12]
+# The axle turns in two holes below the top edges.
+axle_drop: 0.8
+hole: 0.5
+# Loose pieces of straw between the cork and the walls: bore, wall, length.
+spacer: [0.5, 0.05, 1]
+tray: [22, 12, 1.4]
 pour_offset: 2
 pour_height: 5
 pour_volume_ml: 100

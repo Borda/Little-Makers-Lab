@@ -1,25 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 278" stroke-linecap="round" stroke-linejoin="round">
-  <title>Paper tank with a water strip, a token and two marked strips</title>
-  <rect x="0" y="0" width="720" height="278" rx="10" fill="#DBECE8" data-map="hide"/>
-  <rect x="102" y="7" width="336" height="264" rx="0" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M174 31V247H366V31" fill="none" stroke="#153449" stroke-width="3"/>
-  <path d="M164.4 247H174M164.4 223H174M164.4 199H174M164.4 175H174M164.4 151H174M164.4 127H174M164.4 103H174M164.4 79H174M164.4 55H174M164.4 31H174" fill="none" stroke="#153449" stroke-width="2"/>
-  <text data-role="reading" x="138" y="259.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">0</text>
-  <text data-role="reading" x="138" y="211.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">2</text>
-  <text data-role="reading" x="138" y="163.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">4</text>
-  <text data-role="reading" x="138" y="115.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">6</text>
-  <text data-role="reading" x="138" y="67.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">8</text>
-  <rect x="186" y="55" width="168" height="24" rx="0" fill="#7BC8E2" stroke="#1F4E86" stroke-width="2"/>
-  <path d="M188 74.2h164" fill="none" stroke="#57AFCF" stroke-width="4.8" stroke-linecap="butt"/>
-  <rect x="366" y="31" width="48" height="216" rx="0" fill="#F9E2A0" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M366 127h48" fill="none" stroke="#9C2F22" stroke-width="3.84"/>
-  <path d="M381 79a9 15 0 1 0 18 0a9 15 0 1 0 -18 0z" fill="none" stroke="#153449" stroke-width="3.84"/>
-  <path d="M390 172V202" fill="none" stroke="#153449" stroke-width="3.84"/>
-  <rect x="462" y="79" width="48" height="48" rx="0" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M477.36 103a8.64 14.4 0 1 0 17.28 0a8.64 14.4 0 1 0 -17.28 0z" fill="none" stroke="#153449" stroke-width="3.84"/>
-  <rect x="570" y="31" width="48" height="216" rx="0" fill="#F9E2A0" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M570 175h48" fill="none" stroke="#9C2F22" stroke-width="3.84"/>
-  <path d="M570 79h48" fill="none" stroke="#9C2F22" stroke-width="3.84"/>
-  <path d="M585 55a9 15 0 1 0 18 0a9 15 0 1 0 -18 0z" fill="none" stroke="#153449" stroke-width="3.84"/>
-  <path d="M594 196V226" fill="none" stroke="#153449" stroke-width="3.84"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 312" stroke-linecap="round" stroke-linejoin="round">
+  <title>Card tank with blue water, a mark strip and a red lever, a second strip beside it</title>
+  <rect x="0" y="0" width="720" height="312" rx="10" fill="#DBECE8" data-map="hide"/>
+  <g transform="translate(200 12)">
+    <rect x="0" y="0" width="213.84" height="216" rx="0" fill="#EADFC4" stroke="#8F4A26" stroke-width="2.4"/>
+    <rect x="2.88" y="43.2" width="144" height="230.4" rx="0" fill="#7BC8E2" stroke="#1F4E86" stroke-width="2.4"/>
+    <path d="M0.0 0.0L43.2 0.0L43.2 158.4L129.6 158.4L129.6 0.0L213.8 0.0L213.8 216.0L0.0 216.0Z" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M43.2 0.0V158.4H129.6V0.0" fill="none" stroke="#153449" stroke-width="2.4"/>
+    <path d="M34.6 158.4H43.2M34.6 144.0H43.2M34.6 129.6H43.2M34.6 115.2H43.2M34.6 100.8H43.2M34.6 86.4H43.2M34.6 72.0H43.2M34.6 57.6H43.2M34.6 43.2H43.2M34.6 28.8H43.2" fill="none" stroke="#153449" stroke-width="1.92"/>
+    <rect x="0.72" y="0" width="201.6" height="28.8" rx="0" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2.4"/>
+    <text data-role="reading" x="20.88" y="171" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">0</text>
+    <text data-role="reading" x="20.88" y="142.2" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">2</text>
+    <text data-role="reading" x="20.88" y="113.4" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">4</text>
+    <text data-role="reading" x="20.88" y="84.6" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">6</text>
+    <text data-role="reading" x="20.88" y="55.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">8</text>
+    <rect x="129.6" y="0" width="28.8" height="187.2" rx="0" fill="#F9E2A0" stroke="#8A5A12" stroke-width="2.4"/>
+    <path d="M129.6 86.4h28.8" fill="none" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M144.0 110.5V128.5" fill="none" stroke="#153449" stroke-width="2.448"/>
+    <path d="M138.6 57.6a5.4 9.0 0 1 0 10.8 0a5.4 9.0 0 1 0 -10.8 0z" fill="none" stroke="#153449" stroke-width="2.448"/>
+    <rect x="108" y="172.8" width="72" height="28.8" rx="0" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2.4"/>
+    <path d="M182.4 42.5a4.8 7.9 0 1 0 9.5 0a4.8 7.9 0 1 0 -9.5 0z" fill="none" stroke="#153449" stroke-width="2.448"/>
+    <path d="M187.2 151.9V167.8" fill="none" stroke="#153449" stroke-width="2.448"/>
+    <path d="M172.8 115.2L201.6 115.2L201.6 72.0L187.2 57.6L172.8 72.0Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2.4"/>
+    <circle cx="187.2" cy="100.8" r="6.048" fill="#FAC151" stroke="#8A5A12" stroke-width="1.68"/>
+  </g>
+  <rect x="490" y="31.2" width="28.8" height="216" rx="0" fill="#F9E2A0" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M490.00 60.00L496.65 60.00M501.08 60.00L507.72 60.00M512.15 60.00L518.80 60.00" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M490.0 175.2h28.8" fill="none" stroke="#9C2F22" stroke-width="2.5"/>
+  <path d="M490.0 117.6h28.8" fill="none" stroke="#9C2F22" stroke-width="2.5"/>
+  <path d="M504.4 184.9V202.9" fill="none" stroke="#153449" stroke-width="2.448"/>
+  <path d="M499.0 97.4a5.4 9.0 0 1 0 10.8 0a5.4 9.0 0 1 0 -10.8 0z" fill="none" stroke="#153449" stroke-width="2.448"/>
 </svg>

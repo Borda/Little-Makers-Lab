@@ -1,26 +1,52 @@
-# Lengths in centimetres. Angles measured from the palm plane in degrees.
-palm: 7
-width: 7.5
-card: 0.05
-segment: 3
-finger: 1.5
-pitch: 2
-thumb: 3
+# Lengths in centimetres. Angles in degrees. The x axis runs along the ribs of the hand, the y axis up the fingers.
+card: 0.3
+# Four fingers share one fold line at y = 0. Station, first and second segment.
+fingers: [[-3.15, 2.9, 2.9], [-1.05, 3.2, 3.2], [1.05, 3, 3], [3.15, 2.5, 2.5]]
+finger: 1.6
+fingertip: 1.4
+# The thumb folds along an oblique line like the crease around the ball of a real thumb.
+thumb_fold: 35
+thumb_axis: 210
+thumb_segment: 2.7
+thumb_widths: [2.7, 2]
+# Ends of the fold on both sides of the point nearest to the centre of the ball.
+crease: [0.4, 3.1]
+# Centre of the ball below the palm and its distance from the fold of the thumb.
+reach: 3.5
+centre: [0, -3.5]
+arm: 3.8
+arm_length: 9
+# A straight strip glued behind the arm and the palm, flush with the edge on the side of the little finger.
+brace: [2.6, 15]
+# Distance of the strip from the end of the arm.
+brace_end: 1
+# Two tapes go round the arm, measured from the thumb notch. A third one holds the upper end of the strip.
+wraps: [1.5, 6.5]
+wrap_tape: 1.5
+end_tape: [2.3, 0.8]
+# The arm points straight down the page, so the fingers lean by this angle.
+lean: 18
 guide: 1
+# Straw centres before the first fold and past the second one, along the digit.
+guide_offset: 1.5
+guide_tip: 1
 diameter: 0.5
 bore: 0.4
 hole: 0.3
-exit: 2.5
+exit: 2.6
+thumb_exit: 3
 cord: 0.1
-length: 18
+length: 20
+tab: 8
+tab_size: [3, 1.5]
 elastic: 6
+# Relaxed bands end this far beyond the second fold.
+anchor: 1.5
+band_tape: 0.6
+band_tape_width: 1
+# Middle of the mark that shows the direction of the ribs.
+ribs_mark: [0.6, -4]
 ball: 6
-ball_height: 3.37
+ball_height: 3.45
 bend: [81, 111]
-grip_length: 11
-grip_width: 1
-grip_overlap: 4
-grip_thickness: 0.2
-# Each strip across the stick lies between two string holes.
-grip_tape: [3, 0.5]
-grip_rows: [0.5, 2, 3.5]
+rest: [10, 16]

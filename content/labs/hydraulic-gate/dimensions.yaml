@@ -1,4 +1,4 @@
-# Centimetres, except syringe volumes in millilitres. Check the real dispenser tips before fitting a tube.
+# Centimetres, except syringe volumes in millilitres. Heights start at the top of the base. Check the real dispenser tips before fitting a tube.
 bore: 1.5
 barrel_wall: 0.1
 tip_od: 0.42
@@ -12,18 +12,32 @@ barrel_zero: 1.25
 barrel_top: 7.55
 shaft_length: 6.6
 pad: [0.92, 0.2]
-# Box width, depth and height. The hinge line meets its right front corner.
+# Wings: span, width and thickness. Axis of both barrels from the face of the box.
+wings: [3, 1.6, 0.19]
+standoff: 0.95
+# Corrugated base: length, width, thickness and its left near corner from the axle and the middle of the box.
+base: [30, 21, 0.3]
+base_corner: [-17, -16]
+# Box width, depth and height. The axle runs through its near and far wall, this far from its right edge and above the base.
 support: [18, 8, 16]
-tray: [32, 19]
-# Length, width and thickness of the barrier, then the part to the left of the hinge.
-barrier: [14, 2.5, 0.3]
+axle: [2, 3.5]
+skewer: [0.3, 13]
+straw: [0.6, 3]
+tray: [32, 23]
+# Folded barrier: length, width, height, card thickness, then the part to the left of the axle.
+barrier: [16, 2.5, 1, 0.04]
 short_arm: 5
 contact: 4
-post: [2.5, 2.5, 3]
-# Left edge of post D, lane edges and centre of A, measured from the hinge.
-far_post: 8
+# Folded rest D: side, height and foot. Its left edge from the axle.
+rest: [2.5, 3, 1]
+rest_left: 8
+# Two blocks of doubled board above the wings of B: width, height and thickness, then the gap for the barrel.
+block: [2, 4, 0.6]
+block_gap: 2
+# Lane edges and centre of A, measured from the axle.
 lane: [4.5, 7.5]
 a_centre: 14
+coin: [2.3, 0.19]
 load_height: [4, 5]
 primed_ml: 7
 start_ml: 6

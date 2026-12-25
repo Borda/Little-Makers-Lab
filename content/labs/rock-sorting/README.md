@@ -1,6 +1,6 @@
 # 🪨 Pebble sorting key
 
-Sort the same six clean, dry pebbles twice under constant light, always with the same side up. Look for bands first, then visible grains. A pebble with both belongs by A. When more than two pebbles share a letter, lay the rest beside its card. Predict how many pebbles the magnifier will move to another group, mark each change as the pebble goes to the bottom row and compare the counts. Include some stones with barely visible grains, otherwise no group may change. The three groups describe visible texture. Mineral or rock identification takes additional clues, as illustrated in the [USGS stone identification key](https://pubs.usgs.gov/gip/acidrain/type.html).
+Draw and cut six 7 × 11 cm cards from one upright A4 card sheet, in two rows of three. Sort the same six clean, dry pebbles twice under constant light, always with the same side up. Look for bands first, then visible grains. A pebble with both belongs by A. When more than two pebbles share a letter, lay the rest beside its card. Predict how many pebbles the magnifier will move to another group, mark each change as the pebble goes to the bottom row and compare the counts. Include some stones with barely visible grains, otherwise no group may change. The three groups describe visible texture. Mineral or rock identification takes additional clues, as illustrated in the [USGS stone identification key](https://pubs.usgs.gov/gip/acidrain/type.html).
 
 Work indoors with known specimens from a home collection. Choose rounded stones, leave sharp pieces aside and keep samples away from toddlers. Keep the magnifier out of the sun. This follows the [CPSC guidance on small objects](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys). Estimated consumables are CZK 0–10 for reused cardstock and CZK 0 for existing specimens. Borrow a magnifier and lamp if possible.
 
@@ -17,6 +17,7 @@ The studio fitted six specimens of 3.6–4.3 cm length on 7 × 11 cm cards, with
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies and step 1. Correct the English wording of steps 2 and 3.
 - **v3.0** — Add a simpler start and a link to *Hardness test*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Pebble sorting key* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the hand-lens and rock-naming reasons.

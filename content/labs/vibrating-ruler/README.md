@@ -6,9 +6,9 @@ Which edge setting gives the highest note? This 15-minute card for ages 7–12 c
 
 Use one intact, stiff plastic ruler at a sturdy table in a quiet room. Avoid the very bendy, soft kind, as the LIGO guide below advises. Borrow one pair of properly fitting safety goggles per person. Estimated additional cost is CZK 0 with a household ruler, table, pencil and borrowed goggles. No purchase or actual expenditure has been recorded.
 
-1. Pick an animal for each note and guess the order from low to high. Put the zero end over the edge and align the 10 cm mark with the edge. An adult presses with a flat hand right beside the edge for every trial. The child does everything else. Keep faces clear and stop if the ruler slips or cracks.
+1. Guess the order of the notes from low to high and write it in the table. Put the zero end over the edge and align the 10 cm mark with the edge. An adult presses with a flat hand right beside the edge for every trial. The child does everything else. Keep faces clear and stop if the ruler slips or cracks.
 2. With goggles on, press the same tip down about 2 mm with a finger, roughly the thickness of the ruler, and release it. Repeat at 8 and 6 cm. Keep the same grip and small movement. If the note is unclear, record a question mark and try again in quiet surroundings. Do not bend the ruler further.
-3. Compare the pitch order with the guess. Ages 7–9 fit the 7 cm mark among their notes. Ages 10–12 stay at 8 cm and compare a 1 mm with a 2 mm press. The curves in the [comparison](drawings/notes.svg) show more or fewer cycles in the same time. They illustrate relative rates only. Without goggles, hum low and high notes together and defer the ruler test.
+3. Compare the pitch order with the guess and say which animal each note brings to mind. Ages 7–9 fit the 7 cm mark among their notes. Ages 10–12 stay at 8 cm and compare a 1 mm with a 2 mm press. The curves in the [comparison](drawings/notes.svg) show more or fewer cycles in the same time. They illustrate relative rates only. Without goggles, hum low and high notes together and defer the ruler test.
 
 The card shows the four main actions. The [construction pages](langs/cs.yaml) split them into seven stages and show two faults: a hand held too far from the edge, which lets the ruler rattle, and a mark that slipped. The next lab is the [rubber band guitar](../rubber-band-guitar/README.md).
 
@@ -41,6 +41,7 @@ All four settings passed the static mesh checks. Both opening views show the 8 c
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 1 and 4. Correct the English wording of the challenges and the link to the next lab.
 - **v3.0** — Add a simpler start and a link to *Rubber band guitar*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Ruler on the table edge* and revise the trial instructions.
 - **v1.1** — Cite the Yale explanation of pitch and frequency.

@@ -1,26 +1,28 @@
 # 🖐️ Finger with a string tendon
 
-Which joint starts to bend when the string reaches one or both hinges? The same three-piece finger lets a child change where the string ends. The separate mechanical hand activity asks how a thumb helps with grasping.
+Which joint starts to bend when the string reaches one or both hinges? The same giant finger lets a child change where the string ends. It is a single finger with two joints. *Finger-pull hand* moves three fingers of a hand one at a time, and the mechanical hand asks how a thumb helps with grasping.
 
 ## 🧪 Family trial
 
-Work at a dry, clear indoor table. The child draws a 12 × 3 cm strip on thin card, such as a cereal box, and cuts it into three 4 × 3 cm cards. The child also cuts 25 cm of string. The adult cuts two 2 cm lengths from a straw. The child lays the cards along a ruler with 5 mm gaps, tapes over both gaps, turns the finger tape side down and letters the cards A, B and C. One straw goes along the middle of A and one along the middle of B.
+Work at a dry, clear indoor table. The build is one giant finger with a round handle, made from doubled cereal-box card. The child cuts a 19 × 14 cm rectangle, folds it lengthwise with the print inside, glues it to 19 × 7 cm and presses it under a book for 5 minutes. On it the child draws a finger 12 cm long and 3 cm wide with a 7 × 7 cm handle behind it, cuts it out, rounds the corners and cuts the finger across every 4 cm. That gives three pieces. Piece A carries the handle and 4 cm of finger, B is the middle and C the tip. The child lines them up along a ruler with 5 mm gaps, tapes over both gaps, turns the finger tape side down, letters the pieces and draws a fingerprint on C. On the lower half of the handle the child draws three curled fingers and a thumb across them, so the model looks like the palm side of a pointing hand. The middle of the handle stays free for the string. The adult cuts two 2 cm lengths from a straw. One goes along the middle of the finger part of A and one along the middle of B. The child cuts 30 cm of string.
 
 - **A.** Pass the string through the straw on A and tape its tip to A just beyond the straw. The string crosses no joint, so this is the control.
 - **B.** Pass the string through both straws and tape its tip to B just beyond the second straw. The string crosses joint 1.
-- **C.** Keep the string in both straws and tape its tip to C near the far edge. The string crosses both joints.
+- **C.** Keep the string in both straws and tape its tip to C beside the arcs of the fingerprint. The string crosses both joints.
 
-Use the same finger and string throughout. Write a guess before each pull. Put the finger flat, hold A against the table beside the straw, pinch the free end and pull slowly in line with the finger, close to the table. Record joint 1, joint 2, both if they appear to move together, or neither when the string is taut and nothing bends. Let go if the string jams or the tape starts peeling. Straighten the finger between pulls and use new tape for each new string end. Never wind the string around a finger or hand.
+Use the same finger and string throughout. Write a guess before each pull. Put the finger flat, hold the handle against the table beside the string, pinch the free end and pull slowly in line with the finger, close to the table. Record joint 1, joint 2, both if they appear to move together, or neither when the string is taut and nothing bends. Let go if the string jams or the tape starts peeling. Straighten the finger between pulls and use new tape for each new string end. Never wind the string around a finger or hand.
 
-Two boxes show faults that stop the test: cards that touch have no room to bend, and a loose string end pulls nothing.
+The simpler start leaves out the handle and the glue. Three single cards, 4 × 3 cm, give the same joints and the same test.
 
-Estimated consumables cost is CZK 0–50 using a packaging offcut, one straw, 25 cm of thin string and several pieces of tape. Use household scissors, a ruler and a pencil. No purchases were recorded.
+Two boxes show faults that stop the test: pieces that touch have no room to bend, and a loose string end pulls nothing.
+
+Estimated consumables cost is CZK 0–50 using a packaging offcut, one straw, 30 cm of thin string, glue and several pieces of tape. Use household scissors, a ruler, a pencil and a book. No purchases were recorded.
 
 ## 📐 Geometry evidence
 
-The [model](scripts/tendon_finger.py) reads centimetres from [dimensions.yaml](dimensions.yaml). Blender measured all three 4 × 3 cm cards and both 2 cm straws in each trial pose. The straight joint openings were 0.500 cm. At the illustrative bent C pose, the two inner clearances were 0.472 cm and 0.456 cm. The 0.12 cm string fits the 0.57 cm straw bore with 0.225 cm radial clearance. The modelled string crossed zero, one and two joints and left 22.36 cm, 18.03 cm and 13.85 cm free, respectively, out of 25 cm. The opening shows the straight finger with the string end on C and the string slack, so it does not show a result.
+The [model](scripts/tendon_finger.py) reads centimetres from [dimensions.yaml](dimensions.yaml). Its outline comes from [finger_outline.py](scripts/finger_outline.py), which also gives the drawings their shape and the hand on the handle. The model stops if that drawing comes closer than 0.24 cm to the middle line, where the string lies. Blender measured all three pieces, both card layers and both 2 cm straws in each trial pose. The finished finger is 20 cm long with its gaps and 7 cm wide at the handle. The straight joint openings were 0.500 cm. At the illustrative bent C pose, the two inner clearances were 0.451 cm and 0.427 cm. They are smaller than before because the doubled card is 0.12 cm thick. The 0.12 cm string fits the 0.57 cm straw bore with 0.225 cm radial clearance. The modelled string crossed zero, one and two joints and left 19.35 cm, 15.04 cm and 12.05 cm beyond the handle, respectively, out of 30 cm. The opening shows the straight finger with the string end on C and the string slack, so it does not show a result.
 
-The posed geometry establishes fit. A hands-on trial is needed to evaluate which joint moves first, tape stiffness, rubbing, and how easily a child can repeat the observations. The model uses one string and two tape hinges to illustrate the pull. A real finger has two flexor tendons that run inside tunnels.
+The posed geometry establishes fit. The earlier single-card finger and this doubled one with a handle are both untried. A hands-on trial is needed to evaluate which joint moves first, tape stiffness, rubbing, whether the card tears when the string end is peeled off, and how easily a child can repeat the observations. The model uses one string and two tape hinges to illustrate the pull. A real finger has two flexor tendons that run inside tunnels.
 
 ## 🍝 Pasta finger
 
@@ -63,6 +65,7 @@ The model assumes rigatoni 4.5 cm long and 1.4 cm across with a 0.15 cm wall. Th
 
 ## 📝 Changelog
 
+- **v5.0** — Rebuild *Finger with a string tendon* as one giant pointing finger of doubled card with a round handle and rounded tip. Draw a fingerprint on the tip and a curled hand on the handle. Keep the hinges, straws and three string ends. Lengthen the string to 30 cm, extend the picture guide to 8 steps and move the single-card version to the simpler start. Update the model, drawings and time. Set the time to 35–70 minutes.
 - **v4.0** — Add a simpler start and a link to *Pasta finger joints*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Finger with a string tendon* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Pasta finger*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.

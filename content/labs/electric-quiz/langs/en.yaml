@@ -20,18 +20,18 @@ tools:
     detail: fused AA holder, 1.5 V bulb in a socket, 6 insulated leads
 steps:
   - "Tape the template to the lid. Draw riddles by 1–3. Draw answer 1 by B, 2 by C and 3 by A."
-  - "🧑 An adult makes holes. Push in the pins. Join 1 to B, 2 to C, 3 to A on the back. Then hide the back."
-  - "🧑 An adult joins the probes and adds the battery. Check the bulb lights."
-  - "A friend guesses for 1. Note it. 🧑 An adult holds a probe on 1, tries the other on A, B, C. Note where it lights. ✅ Try 2 and 3."
+  - "🧑 An adult makes holes. Push in the pins. On the back join 1 to B, 2 to C, 3 to A. Turn the lid to hide it."
+  - "🧑 An adult fits the battery. Hold the probes by the plastic and touch their tips together. The bulb lights."
+  - "A friend guesses for 1. Note it. Touch 1 with one probe, try the other on A, B, C. Note where it lights. ✅ Try 2 and 3. 🧑 After play and 🚀, battery out."
 rows: [Riddle, Guess, Lights at]
 variants: ["1", "2", "3"]
 reason: A lead joins the pair, so current flows through the bulb and back. Elsewhere a gap keeps it dark. A torch switch works the same way. Was your guess right?
-help: Pierce the lid, hold the probes. Keep dry, no mains. Bulb in circuit. AA briefly, out before changes. Stop if hot or damaged.
-easier: With no kit, a younger player draws joins on the back and finds them by finger.
+help: Pierce the lid, wire the probes, stay close. Only you fit the AA, out before changes and after play. Poles only through the bulb. Dry, no mains. Stop at fault or heat.
+easier: With no kit, a younger player draws joins on the back and traces them with a finger.
 next: Find out everything a bulb needs in order to light.
 challenges:
   child: "Use the second theme. By how many right guesses do two players differ?"
-  teen: "🧑 An adult takes out the AA. Swap the leads at A and B. Predict and test."
+  teen: "🧑 AA out. Swap the back leads at A and B. 🧑 AA in. Predict and test."
 how: 🛠️ Set up the quiz
 why: 💡 Find the hidden joins
 test: 🧪 Try three riddles
@@ -52,14 +52,14 @@ construction:
     ]
   - [
       "Prepare two probes",
-      "🧑 An adult joins the empty holder to the bulb with a lead. They clip one lead each to the free contact of the bulb and of the holder. Point to the free ends. These are the probes.",
+      "🧑 An adult joins the empty holder to the bulb with a lead. They clip one lead each to the free contact of the bulb and of the holder. The free ends are the probes. Leave them lying apart. In the game hold them with dry hands, only by the plastic sleeves. Touch metal only to pins or to the other probe, never to the holder. Is something warm or broken? Let go of the probes and call an adult.",
     ]
 checks:
   - [
       "The probes are joined, the bulb is dark",
       "🧑 An adult takes out the battery, tightens the bulb and checks the clips and the + and − marks.",
     ]
-  - ["Clips touch on the back", "A wrong answer lights too. 🧑 An adult takes out the AA. Put the clip back on C."]
+  - ["Clips touch on the back", "A wrong answer lights too. 🧑 An adult takes out the battery. Put the clip back on C."]
 craft_title: Template and second theme
 craft_link: Template
 craft_hint: Cut out the large template and two coloured strips along the red lines. Tape the template to the lid. Keep the strips for a second theme. Draw new riddles on them, again 1 with B, 2 with C and 3 with A, and lay them on the fields of the same colour.

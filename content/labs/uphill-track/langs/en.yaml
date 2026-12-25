@@ -3,21 +3,23 @@ question: 🔮 Predict – How high will the ball climb on the far side?
 materials:
   - item: 📄 Flexible card, 42 × 14 cm
     detail: from an A3 sheet
-  - item: 🟨 Paper tape
+  - item: 📦 Box cardboard
+    detail: 2× 40 × 12, 2× 10 × 8 cm
+  - item: 🟨 Paper tape and 🟩 glue stick
 tools:
   - item: ⚽ Smooth lightweight ball
     detail: 5 cm diameter
-  - item: 📚 2 stacks of books, each 8 cm high
   - item: 📏 Ruler, ✏️ pencil and ✂️ scissors
+  - item: 📄 Printed template
 steps:
-  - ✏️ On the long edges, draw 2 cm lines every 3 cm. 🧑 Have them snipped. Fold the tabs up.
-  - 🟨 Tape the track to the stacks. Slide them closer until the middle rests on the floor.
-  - 📏 Measure bed height from the floor. Mark 1 to 7 cm on the tabs, both sides.
+  - ✏️ On the card's long edges, draw 2 cm lines every 3 cm, and also 2 cm from the ends. Snip them. Fold the tabs up.
+  - 📄 Trace two sides from the template, with marks 1 to 7. 🧑 Have them and two ends cut out.
+  - 🟩 Glue the tabs to the sides along the arc. Tape the ends under the ends of the track.
   - ✅ Write your guess. Let the ball go from mark 3, no push. From the side, see where it first turns back. Note the top mark (or 0). Then try 5 and 7.
 rows: [Start (cm), Guess (cm), Climb (cm)]
 variants: ["3", "5", "7"]
 reason: Downhill, height turns into speed. Uphill, speed turns back into height. But friction turns some motion into heat, so the ball climbs lower. Was your guess close? That is why an unpushed swing stops.
-help: Snip the card. Clear the floor, secure the stacks. Ball leaves the track? Stop and straighten it.
+help: Cut out the sides and ends. Clear the floor. Ball leaves the track? Stop and straighten it.
 challenges:
   child: Test 5 cm three times. How many cm apart are the climbs?
   teen: Start at 6 cm. Guess the climb and check it twice.
@@ -27,38 +29,45 @@ how: 🛠️ Build a curved track
 why: 💡 Understand the climb
 test: 🧪 Try three release heights
 improve: 🚀 Improve the track
-gap: Stack height
+gap: Track end height
 construction:
   - [
       "Mark the short cuts",
-      "On the 42 × 14 cm card, draw a line 2 cm in from each long edge. Then every 3 cm draw a short line from the edge to that long line.",
+      "On the 42 × 14 cm card, draw a line 2 cm in from each long edge. Then every 3 cm draw a short line from the edge to that long line. Add more short lines 2 cm from both ends.",
     ]
   - [
-      "Have the lines snipped",
-      "🧑 Ask an adult to snip only the short lines. Each cut ends at the long line. This makes a row of tabs.",
+      "Snip and fold the tabs",
+      "Snip only the short lines. Each cut ends at the long line. This makes a row of tabs. Fold them up along the long line. Fold the second row too. A smooth bed 10 cm wide stays between the rows.",
     ]
   - [
-      "Fold the tabs up",
-      "Fold each tab up along the long line. Fold the second row too. A smooth bed 10 cm wide stays between the rows. Your track is ready.",
+      "Trace the sides",
+      "Cut out the template with scissors. It is half a side. Carry all the marks over the edge onto its back too. Trace it onto cardboard. Turn it over the dashed line and trace the other half. Copy all the marks to the edge of the arc. Write the numbers 1 to 7 beside them. Draw the second side in the same way, it needs no marks.",
     ]
   - [
-      "Tape the ends to the stacks",
-      "On a clear floor, stand two stacks 8 cm high, 38 cm apart. Lay the track on them with the tabs up. On each stack lie 2 cm of the track. Tape both ends down.",
+      "Have the sides cut out",
+      "On cardboard, also draw two ends, 10 × 8 cm. 🧑 Ask an adult to cut out both sides and both ends with scissors.",
     ]
   - [
-      "Shape the valley",
-      "Gently press the middle of the track down. Slide the stacks together until the middle rests on the floor. The stacks will be about 33 cm apart. The tabs overlap a little at the top. That is fine.",
+      "Glue the track to the sides",
+      "Lay a side down with its numbers underneath. Spread glue on the outside of one row of tabs. Start at the lowest point of the arc and lay them on the side, level with its edge. Press each tab and count to five. Bend the ends of the track level at the outer cuts. Then glue on the second side in the same way.",
     ]
   - [
-      "Mark the heights",
-      "Stand the ruler with zero on the floor, close to the track. Find where the bed is 1 cm high and draw a line on the tab there. Write the number. Go on every 1 cm up to 7 cm. Mark the other side in the same way. The ball is at a mark when the line points at its middle.",
+      "Tape in the ends",
+      "Stand the track on the floor. Slide an end between the sides, under the end of the track. It stands on its longer edge and the track rests on it. Tape it to both sides and to the track. Do the same at the other end. Does the track stand on its own?",
+    ]
+  - [
+      "Learn to read the height",
+      "The number says how high above the floor the bed is under the ball. Hold the ball on the track at mark 3 and look from the side. Does the line point at its middle? Then it is in the right place. Now you can start the test.",
     ]
 checks:
   - [
-      "The middle hangs above the floor",
-      "Slide the stacks closer until the middle rests on the floor. Then measure the marks again.",
+      "Tabs stick up above the edge",
+      "Peel them off and move them down, level with the arc. Otherwise the numbers show the wrong height.",
     ]
   - [
-      "The ball runs into the edge",
-      "Stop the test. Line the stacks up straight, facing each other, and straighten the tabs.",
+      "The ball runs into a side",
+      "Stop the test. Peel off the ends, line the sides up exactly and tape the ends back on.",
     ]
+craft_title: Half a side
+craft_link: Template
+craft_hint: Cut out the half and trace it onto cardboard. Turn it over the dashed line and trace it again. This makes a whole side. You need two.

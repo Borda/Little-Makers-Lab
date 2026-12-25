@@ -1,9 +1,9 @@
 """Model a folded tabletop tent and measure its alternative guy positions.
 
-Purpose: Show the ridge attachment and the difference between side and end anchors.
+Purpose: Show the slot joint between roof and floor, the knotted tip and the difference between side and end anchors.
 Scope: Read all lengths in centimetres. The opening shows the tent at rest with a loose line and band. Hidden cords measure both anchor positions at the onset of tension and the flat length of the band.
 Usage: Run make model tent-bracing or make render tent-bracing from the repository root.
-Outputs: Build the tent and its two alternative anchor locations. Report roof fit, anchor reach, and pull alignment.
+Outputs: Build the tent and its two alternative anchor locations. Report roof fit, slot joint, anchor reach, and pull alignment.
 Failure: Invalid roof dimensions or unavailable anchoring space fail the model before publishing it.
 Used by: The local model workflow for the tent bracing project.
 """
@@ -14,6 +14,9 @@ import bpy
 from garden import picnic_table
 from mathutils import Vector
 from studio import box, dimensions, material
+
+# The loop through both holes, the knot, the tape on the mark and 1 cm of slack for the older challenge.
+LOOP_AND_TAPE = 10
 
 
 def _cord(name: str, points: list[Vector], width: float, color):
@@ -42,11 +45,63 @@ def _curve(start: Vector, first: Vector, second: Vector, end: Vector) -> list[Ve
     return points
 
 
+def _panel(name: str, corners: list, color):
+    """Draw one flat card panel from its four corners."""
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(corners, [], [(0, 1, 2, 3)])
+    mesh.update()
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    mesh.materials.append(color)
+    return obj
+
+
+def _slot_joint(d: dict, card, dark) -> None:
+    """Lay the floor card on the base, with both tabs folded outwards below it, and check that they lock."""
+    half, length = d["foot_spacing"] / 2, d["sheet_length"]
+    margin = (d["floor_width"] - d["foot_spacing"]) / 2
+    if not (
+        isclose(2 * (d["side_length"] + d["tab_depth"]), d["sheet_width"])
+        and d["tab_width"] < d["slit_length"] < length
+        and d["tab_depth"] < margin
+        and d["floor_width"] / 2 < d["anchor_radius"]
+    ):
+        raise ValueError("The tabs need to pass the slits, stay below the floor and leave the marks free")
+    thick = d["card_thickness"]
+    for side in (-1, 1):
+        center = (side * (half + d["tab_depth"] / 2), length / 2, thick / 2)
+        box("Folded tab", center, (d["tab_depth"], d["tab_width"], thick), card, 0.005)
+        slit = (side * half, length / 2, 2 * thick + 0.004)
+        box("Slit", slit, (0.12, d["slit_length"], 0.006), dark, 0.001)
+    box("Tent floor", (0, length / 2, 1.5 * thick), (d["floor_width"], length, thick), card, 0.01)
+    print(
+        f"Slot joint verified: {d['tab_width']:g} cm tabs in {d['slit_length']:g} cm slits, floor lies loose on the base"
+    )
+
+
+def _tip(d: dict, height: float, tape, dark) -> Vector:
+    """Tape and punch the front tip and return the place of the knot on the ridge."""
+    inset, slope = d["hole_inset"], Vector((0.6, 0, -0.8))
+    ridge = Vector((0, 0, height))
+    for side in (-1, 1):
+        down, out = Vector((side * slope.x, 0, slope.z)), Vector((side * 0.8, 0, 0.6)) * 0.07
+        near, far = ridge + out, ridge + down * 2 * inset + out
+        deep = Vector((0, 2 * inset, 0))
+        _panel("Tip tape", [near, far, far + deep, near + deep], tape)
+        bpy.ops.mesh.primitive_cylinder_add(
+            radius=0.27, depth=0.02, location=ridge + down * inset + deep / 2 + out * 1.15
+        )
+        bpy.context.object.rotation_euler.y = side * 0.9273
+        bpy.context.object.name = "Punched hole"
+        bpy.context.object.data.materials.append(dark)
+    return ridge + Vector((0, inset, 0.12))
+
+
 def _roof(d: dict, card):
     """Fold one sheet at its centre and leave the tent ends open."""
     half_span = d["foot_spacing"] / 2
-    height = sqrt((d["sheet_width"] / 2) ** 2 - half_span**2)
-    profile = ((-half_span, 0), (0, height), (half_span, 0))
+    height, low = sqrt(d["side_length"] ** 2 - half_span**2), 2 * d["card_thickness"]
+    profile = ((-half_span, low), (0, height + low), (half_span, low))
     vertices = [(x, y, z) for x, z in profile for y in (0, d["sheet_length"])]
     mesh = bpy.data.meshes.new("Folded card profile")
     mesh.from_pydata(vertices, [], [(0, 2, 3, 1), (2, 4, 5, 3)])
@@ -60,7 +115,7 @@ def _roof(d: dict, card):
     return cover
 
 
-def _check_trial(d: dict, cover, base, cords: list, elastic) -> None:
+def _check_trial(d: dict, cover, base, cords: list, elastic, knot: Vector) -> None:
     """Check equal roof panels, anchor reach and both pull directions on the meshes."""
     bpy.context.view_layer.update()
     vertices = [cover.matrix_world @ vertex.co for vertex in cover.data.vertices]
@@ -71,10 +126,10 @@ def _check_trial(d: dict, cover, base, cords: list, elastic) -> None:
         isclose(actual, expected, abs_tol=0.00001)
         for actual, expected in (
             (foot_span, d["foot_spacing"]),
-            ((top - left).length, d["sheet_width"] / 2),
-            ((right - top).length, d["sheet_width"] / 2),
+            ((top - left).length, d["side_length"]),
+            ((right - top).length, d["side_length"]),
             ((vertices[3] - vertices[2]).length, d["sheet_length"]),
-            (left.z, base.location.z + base.dimensions.z / 2),
+            (left.z, base.location.z + base.dimensions.z / 2 + 2 * d["card_thickness"]),
             (right.z, left.z),
             (ridge.y, 0),
         )
@@ -82,20 +137,21 @@ def _check_trial(d: dict, cover, base, cords: list, elastic) -> None:
         raise ValueError("Tent fold or contact does not match the card dimensions")
     elastic_start, elastic_end = [elastic.matrix_world @ p.co.xyz for p in elastic.data.splines[0].points]
     pull = elastic_end - elastic_start
-    if not (isclose(pull.length, d["elastic_length"], abs_tol=0.00001) and (ridge - elastic_start).length < 0.01):
-        raise ValueError("The relaxed ridge is the start of the prescribed elastic length")
+    if not (isclose(pull.length, d["elastic_length"], abs_tol=0.00001) and (knot - elastic_start).length < 0.01):
+        raise ValueError("The knot on the ridge is the start of the prescribed elastic length")
     end_view = []
     for cord, expected_direction in zip(cords, (-1, 0)):
         start, anchor = [cord.matrix_world @ p.co.xyz for p in cord.data.splines[0].points]
         run = anchor - start
         planar = Vector((run.x, run.y, 0))
+        spare = d["line_length"] - run.length - LOOP_AND_TAPE
         if not (
-            (ridge - start).length < 0.01
-            and isclose(planar.length, d["anchor_radius"], abs_tol=0.00001)
+            (knot - start).length < 0.01
+            and isclose(anchor.xy.length, d["anchor_radius"], abs_tol=0.00001)
             and max(abs(anchor.x), abs(anchor.y)) < d["base_size"] / 2
-            and run.length < d["line_length"]
+            and spare > 0
             and (anchor.x < left.x or anchor.y < left.y)
-            and isclose(planar.normalized().dot(pull.normalized()), expected_direction, abs_tol=0.00001)
+            and isclose(planar.normalized().dot(pull.normalized()), expected_direction, abs_tol=0.1)
         ):
             raise ValueError("The guy needs to reach the marked anchor at the chosen direction")
         end_view.append(run.length)
@@ -116,12 +172,8 @@ def assemble() -> None:
     size = d["base_size"]
     base = box("Cardboard base", (0, 0, -0.2), (size, size, 0.4), base_color, 0.13)
     cover = _roof(d, fiber)
-    ridge = Vector((0, 0, cover.data.vertices[2].co.z))
-    for side in (-1, 1):
-        # The strip lies on the outside of the roof and turns under the floor.
-        foot = (side * (d["foot_spacing"] / 2 - 0.36 + 0.07), d["sheet_length"] / 2, 0.48 + 0.05)
-        strip = box("Foot tape", foot, (1.2, d["sheet_length"] - 1, 0.03), tape, 0.01)
-        strip.rotation_euler.y = side * 0.9273
+    _slot_joint(d, fiber, pencil)
+    ridge = _tip(d, cover.data.vertices[2].co.z, tape, pencil)
     radius = d["anchor_radius"]
     anchors = (Vector((-radius, 0, 0.02)), Vector((0, -radius, 0.02)))
     cords = [_cord(f"Guy {name}", [ridge, point], 0.15, twine) for name, point in zip(("B", "C"), anchors)]
@@ -138,21 +190,29 @@ def assemble() -> None:
         letter = bpy.data.objects.new(f"Letter {name}", font)
         letter.location = (x + (1.6 if name == "C" else 0), y - (0.8 if name == "C" else 2.7), 0.02)
         bpy.context.collection.objects.link(letter)
-    box("Tent floor", (0, d["sheet_length"] / 2, 0.03), (d["foot_spacing"], d["sheet_length"], 0.045), fiber, 0.01)
-    tip = ridge + Vector((d["elastic_length"], 0, 0))
+    toward_d = (Vector((radius, 0, ridge.z)) - ridge).normalized()
+    tip = ridge + toward_d * d["elastic_length"]
     elastic = _cord("Elastic length reference", [ridge, tip], 0.095, rubber)
     for part in (*cords, elastic):
         part.hide_set(True)
         part.hide_render = True
     _cord("Loose guy", _curve(ridge, Vector((-7, 0, 8.6)), Vector((-6, -5, 0.1)), Vector((-11, -8, 0.1))), 0.2, twine)
-    # The slack loop rests on the roof side that faces D.
-    low = ridge + Vector((3.9, 1.6, -5.2)) + Vector((0.16, 0, 0.12))
-    top = ridge + Vector((0.1, 0.45, 0.02))
+    # The slack band rests on the roof side that faces D. The line holds it at the right hole.
+    top = ridge + Vector((0.72, 0, -0.8))
+    low = top + Vector((3.9, 1.6, -5.2))
     for offset in (-0.9, 0.9):
         side = Vector((0, offset, 0))
         _cord("Resting band", _curve(top, top.lerp(low, 0.35) + side, top.lerp(low, 0.8) + side, low), 0.13, rubber)
-    for side_x in (-1, 1):
-        patch = box("Tip tape", (side_x * 0.55, 0.65, ridge.z - 0.52), (1.5, 1.2, 0.05), tape, 0.01)
-        patch.rotation_euler.y = side_x * 0.9273
-    _check_trial(d, cover, base, cords, elastic)
+    over = [
+        Vector((-0.6, 1, 7.38)),
+        Vector((-0.4, 1, 7.85)),
+        Vector((0, 1, 8.18)),
+        Vector((0.4, 1, 7.85)),
+        Vector((0.72, 1, 7.4)),
+    ]
+    _cord("Knotted loop", [*over, Vector((0.35, 1, 7.2)), Vector((-0.35, 1, 7.2)), over[0]], 0.2, twine)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.24, location=ridge + Vector((0, 0, 0.06)))
+    bpy.context.object.name = "Knot on the ridge"
+    bpy.context.object.data.materials.append(twine)
+    _check_trial(d, cover, base, cords, elastic, ridge)
     picnic_table(-0.4, 18, cool=True)

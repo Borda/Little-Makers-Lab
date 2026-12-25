@@ -11,13 +11,13 @@ tools:
     detail: fused AA holder, 2 matching bulbs in sockets, 3 insulated leads
 steps:
   - Make two paper bulbs and draw the path. Lay them in the gaps so that the lines meet.
-  - A has both. In B take out the one at −, in C the one at +. First write in the table how many you guess.
+  - A has both. In B take out the one at −, in C the one at +. First guess how many light each time and write it in the table.
   - Run a finger from + to − and stop at a gap. Note where it ended. Before C, put back the bulb from B.
-  - 🧑 With a kit, an adult shows you A in a dim room. If both light, even faintly, try B and C. Note the counts.
-rows: [Test, Guess · lights, Finger · lights]
+  - 🧑 With a kit, an adult shows you A in a dim room. If both light, even faintly, try B and C. Add light counts by your guesses.
+rows: [Test, Guess · lights, Finger · ended at]
 variants: [A · both, B · none at −, C · none at +]
 reason: In B and C your finger got stuck at the gap. Current flows only along a closed path. A gap stops it everywhere at once, so the other bulb goes dark too. Was your guess right? Old fairy lights go dark this way with one bad bulb.
-help: Wire and run the kit yourself on a dry table, no mains. Never link the poles. Fit the AA briefly. Remove it before changes, let bulbs cool. Stop on damage or heat. Keep from toddlers.
+help: Wire and run the kit yourself on a dry table, no mains. Never link the poles directly. Fit the AA briefly. Remove it before changes, let bulbs cool. Stop on damage or heat. Keep from toddlers.
 challenges:
   child: Measure your finger’s path from + to the gap in B and C. By how many cm do they differ?
   teen: On the back draw 3 gaps of 4 cm, lines of 2 cm. Add a third bulb. What will the middle gap do?

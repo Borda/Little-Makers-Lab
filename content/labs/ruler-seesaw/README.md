@@ -7,7 +7,7 @@ Where can one block balance two? A child changes the distance of a stack from a 
 1. Stick a 3 cm strip of tape along the bottom edge of two of the three cubes and draw a line at 1.5 cm. The line shows the cube's centre against the scale. Work near the middle of a level indoor table. Tape an unsharpened hexagonal pencil flat at both ends with 5 cm strips, clear of the ruler.
 2. Slide the empty ruler across the pencil until both ends clear the table. Stick the last 3 cm strip on it above the pencil and draw a line over the pencil's axis. The line can differ from the 15 cm mark. Count every distance from it.
 3. Use three matching wooden cubes from one set, each with a 3 cm edge. Keep the same two stacked on the left, the marked one below. Measure from the line to their common centre. Try 3, 4 and 5 cm in turn.
-4. Predict the distance of the third cube, then start it 3 cm to the right. Move it in steps of half a centimetre and release the ruler gently. Move it farther out if the left end drops, closer if the right end drops. Several neighbouring places can keep both ends clear of the table for three seconds. Record the middle one and compare it with the prediction.
+4. Predict the distance of the other marked cube, then start it 3 cm to the right. Move it in steps of half a centimetre and release the ruler gently. Move it farther out if the left end drops, closer if the right end drops. Several neighbouring places can keep both ends clear of the table for three seconds. Record the middle one and compare it with the prediction.
 5. Stop if anything slips. Remove the blocks and put the line back above the pencil before retrying. Never strike or push down on an end. If the ruler bends, try lighter matching cubes. Record a failed trial if balance remains elusive.
 
 The child does every step. An adult only watches that nobody presses on the ruler and that small siblings stay away. The construction pages split the build into six stages and show two likely faults, a line that has left the pencil and a fallen upper cube.
@@ -43,6 +43,7 @@ The table gives ideal model positions. A pencil has a flat contact surface, so s
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 3.
 - **v3.0** — Add a simpler start and a link to *Coat hanger scales*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Ruler seesaw* and revise the trial instructions.
 - **v1.1** — Cite OpenStax on torque and balance.

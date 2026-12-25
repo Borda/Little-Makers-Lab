@@ -1,10 +1,40 @@
-body_length: 10
+# Centimetres and grams per square centimetre. The head points along +x and the plate is centred on the origin.
+body_length: 13
 body_width: 6
 body_thickness: 0.05
+head: 2
+chest: 5
+tail: -5.5
+# Half of the beetle outline as [x, half width], from the notch between the jaws to the tail.
+outline:
+  - [6.9, 0]
+  - [7.5, 0.6]
+  - [7.2, 1.2]
+  - [6.7, 1.5]
+  - [6.1, 1.55]
+  - [5.5, 1.25]
+  - [5.4, 2.0]
+  - [5.0, 2.6]
+  - [4.3, 2.9]
+  - [3.5, 2.95]
+  - [2.8, 2.75]
+  - [2.5, 2.25]
+  - [2.2, 2.75]
+  - [1.4, 3]
+  - [-2, 3]
+  - [-3.4, 2.9]
+  - [-4.3, 2.65]
+  - [-5, 2.15]
+  - [-5.35, 1.4]
+  - [-5.5, 0]
+plate_length: 10
+plate_width: 4
 leg_width: 1
-leg_length: 6
+leg_length: 7
 leg_thickness: 0.025
 leg_offset: 4
 tab: 1
-reach: 1
+reach: 2
 drop: 3
+cereal_card: 0.04
+drawing_card: 0.02

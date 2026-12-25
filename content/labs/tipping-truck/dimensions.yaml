@@ -1,9 +1,22 @@
-# Centimetres except tray angles, which are in degrees from level.
+# Centimetres except bed angles, which are in degrees from level.
 base: [20, 8, 4]
-tray: [15, 8, 1.6]
+# The bed is narrower than the chassis, so it turns freely between the ears.
+tray: [15, 7.5, 1.6]
 cab: [4, 7, 4.5]
-wheel_diameter: 3.5
-card: 0.15
+card: 0.1
+# Each ear wraps one rear corner. Its blue line lies on the top edge of the chassis.
+ear_wing: 2.5
+ear_tab: 2.5
+ear_below: 2.6
+ear_above: 1.1
+# Centre of the hole from the fold and above the blue line.
+hole: [0.7, 0.5]
+# Length, outer diameter and bore of the straw taped along the open edge under the bed.
+straw: [7, 0.6, 0.5]
+skewer: [10, 0.3]
+# Diameter and depth of the bottle caps. Their centres are measured from the rear end of the chassis.
+cap: [3, 1.2]
+cap_places: [4.6, 17]
 load: [5, 2.5, 1]
 start_line: 5
 coin: [2.4, 0.2]

@@ -15,11 +15,11 @@ tools:
 steps:
   - "Draw a 15 × 15 cm square. Mark 5 and 10 cm on each side and join opposite marks. Draw a cross at top right, the treasure."
   - "Draw 4 cards, 4 × 4 cm, on coloured paper. Draw two right arrows and two up arrows. Cut them apart."
-  - "Guess and write the turns per row. Put the block at bottom left. Copy row A. Never turn a card."
+  - "Find rows A, B and C at the lower right of the page. Read the text above them only after the test. Guess and write the turns per row. Put the block at bottom left. Copy row A. Never turn a card."
   - "Read from the left. Move one square per arrow. A new direction is a turn. ✅ Note the finish and turns. Reset the block, try B and C."
 rows: [Row, My guess, Finish and turns]
 variants: [A, B, C]
-reason: "The block turns when the next arrow differs from the last. So the order changes the turns. Same arrows, so the same finish. Was your guess right? A floor robot follows order too."
+reason: "The block turns when the next arrow differs from the last. So the order changes the turns. Same arrows, so the same finish. Were you right? A floor robot obeys commands in order."
 help: Put scissors away after cutting. In a pair, sit side by side to see the arrows alike.
 easier: A younger helper moves the block. You show them one arrow at a time.
 next: Now find the command that confuses a robot.

@@ -6,7 +6,7 @@ Release soft ball A just below the upper tape of a cardboard ramp into an identi
 
 ## 🏠 Supplies and site
 
-Choose a smooth, level indoor floor with a clear lane and a soft boundary well beyond the expected rollout. The child tapes the ramp. An adult clears the area with the child and checks that the ramp holds. Stop when a ball leaves the cleared area. Estimated expendables cost CZK 5–20 for scrap cardboard and removable tape. Borrow a pair of identical soft balls if unavailable. Reuse the book, measure, pencil and felt pen.
+Choose a smooth, level indoor floor with about 3 m of clear lane from the lower edge of the ramp and a soft boundary at its end. The 3 m is a planning estimate and the real rollout needs a trial. The child tapes the ramp. An adult clears the area with the child and checks that the ramp holds. Stop when a ball leaves the cleared area. Estimated expendables cost CZK 5–20 for scrap cardboard and removable tape. Borrow a pair of identical soft balls if unavailable. Reuse the book, measure, pencil and felt pen.
 
 ## 📐 Model
 
@@ -21,6 +21,7 @@ The [scene](scripts/ball_transfer.py) checks the floor contact at both balls and
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies, the adult help and building step 1. Correct the English wording of the question.
 - **v3.0** — Add a simpler start and a link to *Energy in a bounce*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Passing motion between balls* and revise the trial instructions.
 - **v1.2** — Add checked-science sources behind each claim, including energy loss in real collisions.

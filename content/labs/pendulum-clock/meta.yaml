@@ -1,16 +1,16 @@
-version: v3.0
+version: v4.0
 model: pendulum-clock
 views:
-  preview: { position: [-37, -96, 12], target: [0, 0, -7.3], scale: 54, size: [1440, 880] }
-  lab: { position: [-37, -96, 12], target: [0, 0, -7.3], scale: 67, size: [1440, 700] }
-minutes: 20
+  preview: { position: [-37, -96, 24], target: [1, 0, -5.5], scale: 64, size: [1440, 880] }
+  lab: { position: [-37, -96, 24], target: [1, 0, -5.3], scale: 77, size: [1440, 700] }
+minutes: 15–45
 age: 7–12
 next: coupled-pendulums
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 5 cm
+caption: 8 cm
 comparison: drawings/lengths.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }

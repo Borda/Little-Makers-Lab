@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: web-threads
 views:
   preview: { position: [-4, -26, 44], target: [0, 0, 2.5], scale: 44, size: [1440, 880] }
-  lab: { position: [-2, -26, 44], target: [0, 0, 2.5], scale: 50, size: [1440, 760] }
-minutes: 25
+  lab: { position: [-2, -26, 44], target: [0, 0, 2.5], scale: 47, size: [1440, 760] }
+minutes: 30–60
 age: 7–12
 next: spring-wave
 difficulty: medium

@@ -89,9 +89,9 @@
   </g>
   <g data-role="dimension">
     <path d="M262 152L262 175M268 152L256 152M268 175L256 175" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="342" y="174" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
+    <text data-role="measure" x="326" y="146" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
   </g>
-  <g data-symbol="actions/wait" transform="translate(366 74) scale(0.95 0.95)">
+  <g data-symbol="actions/wait" transform="translate(356 62) scale(0.95 0.95)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <path d="M14 10V15Q14 26 28.8 30.8Q30 32 28.8 33.2Q14 38 14 49V54H50V49Q50 38 35.2 33.2Q34 32 35.2 30.8Q50 26 50 15V10Z" fill="#E6F3FA" stroke="#4A6273"/>
 <path d="M17.2 20.5Q32 23 46.8 20.5Q43.5 26.5 32 30.6Q20.5 26.5 17.2 20.5Z" fill="#FAC151"/>
@@ -107,5 +107,36 @@
 <path d="M10 57.2H54.4Q54.2 59.1 52.5 59.1H11.5Q10.2 59.1 10 57.2Z" fill="#D95B46"/>
 </g>
 <!-- end actions/wait -->
+  </g>
+  <g data-symbol="supplies/plate" transform="translate(342 190) scale(1.3 1.3)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 29C3.5 35 11 42.5 21 46.5Q32 49.5 43 46.5C53 42.5 60.5 35 61 29Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M58.5 35C55 39.5 49 43.2 42.7 45.6Q37 47.2 31 47.2C42 45.5 50 42 55 36Z" fill="#9FB3BF"/>
+<ellipse cx="32" cy="28" rx="29" ry="15.5" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M60 29A28 14.6 0 0 1 20 41.2A31 13 0 0 0 60 29Z" fill="#D3E0E7"/>
+<ellipse cx="32" cy="28.5" rx="20.5" ry="9.6" fill="#D3E0E7" stroke="#4A6273" stroke-width="1.2"/>
+<ellipse cx="31.4" cy="29.4" rx="18.8" ry="7.8" fill="#FFFFFF"/>
+<path d="M9.5 24.5Q13 19.5 20 17.2" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+</g>
+</g>
+<!-- end supplies/plate -->
+  </g>
+  <g transform="translate(336 190)">
+    <path d="M-20 1Q0 19 20 1L32 -13Q12 5 -8 -13Z" fill="#BFE6EF" stroke="#4A6273" stroke-width="2"/>
+    <path d="M-20 1Q0 19 20 1L20 3.500Q0 22 -20 3.500Z" fill="#93CFDD" stroke="#4A6273" stroke-width="1.6"/>
+  </g>
+  <g data-symbol="supplies/bottle" transform="translate(381 152) scale(0.6 0.6)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27 10V15Q27 18 23 21Q18.5 24.5 18.5 30V56Q18.5 61 23.5 61H40.5Q45.5 61 45.5 56V30Q45.5 24.5 41 21Q37 18 37 15V10Z" fill="#D2E6F3" stroke="#4A6273"/>
+<path d="M34.5 13H36.1V15Q36.1 18.5 40.5 21.8Q44.6 25 44.6 30V56Q44.6 60.1 40.5 60.1H23.5Q20.8 60.1 19.8 58H35.5Q40 58 40 53.5V30Q40 25.5 37 22.5Q34.5 19.5 34.5 13Z" fill="#A9C4D6"/>
+<path d="M18.5 32H45.5V47H18.5Z" fill="#5FB4EE" stroke="#1F4E86"/>
+<path d="M40 32.9H44.6V46.1H40Z" fill="#3F8FD0"/>
+<path d="M23 29Q23.2 26 26 24" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<path d="M23 51V54.5" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<rect x="24.5" y="3" width="15" height="8.5" rx="2" fill="#F57D66" stroke="#9C2F22"/>
+<path d="M35.5 3.9H37.5Q38.6 3.9 38.6 5V9.5Q38.6 10.6 37.5 10.6H35.5Z" fill="#D95B46"/>
+</g>
+<!-- end supplies/bottle -->
   </g>
 </svg>

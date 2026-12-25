@@ -34,6 +34,7 @@ Estimated additional cost is CZK 0 with scrap paper, a shared pencil and a table
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Temperature at two heights*. Redraw the illustrations in the shared style. Revise the question, steps, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Dew in the garden* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and clarify the table placement and the dew reason.

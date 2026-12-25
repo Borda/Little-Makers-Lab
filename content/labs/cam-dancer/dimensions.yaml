@@ -3,7 +3,10 @@ frame: [14, 12, 15]
 wall: 0.24
 axle_height: 7
 axle_length: 17
+# The hexagonal pencil measures 0.8 cm across its corners and 0.7 cm across its flat sides.
 axle_diameter: 0.8
+axle_flats: 0.7
+axle_end: 0.5
 axle_hole: 1
 round_diameter: 7
 eccentricity: 1
@@ -14,6 +17,8 @@ straw_bore: 0.55
 follower_length: 12
 follower_diameter: 0.35
 shoe: 4
-shoe_thickness: 0.16
+shoe_thickness: 0.35
+square: 2.5
+side_gap: 0.2
 crank: 6
-crank_width: 2
+crank_width: 2.5

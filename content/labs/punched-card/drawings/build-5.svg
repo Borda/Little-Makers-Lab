@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Glue the back on the rails, then fold both lower edges outwards</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="16" y="66" width="100.8" height="117.6" rx="0" fill="#7CC2BB" stroke="#0B5A55" stroke-width="1.8"/>
+  <rect x="37" y="74.4" width="8.4" height="8.4" rx="0" fill="#EFF6F9" stroke="#0B5A55" stroke-width="1.5"/>
+  <rect x="62.2" y="74.4" width="8.4" height="8.4" rx="0" fill="#EFF6F9" stroke="#0B5A55" stroke-width="1.5"/>
+  <rect x="87.4" y="74.4" width="8.4" height="8.4" rx="0" fill="#EFF6F9" stroke="#0B5A55" stroke-width="1.5"/>
+  <rect x="16" y="66" width="11.76" height="100.8" rx="0" fill="#D9B07A" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="105.04" y="66" width="11.76" height="100.8" rx="0" fill="#D9B07A" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M21 66L16 71M27.76 69.24L16 81M27.76 79.24L16 91M27.76 89.24L16 101M27.76 99.24L16 111M27.76 109.2L16 121M27.76 119.2L16 131M27.76 129.2L16 141M27.76 139.2L16 151M27.76 149.2L16 161M27.76 159.2L20.2 166.8" fill="none" stroke="#3DB574" stroke-width="3"/>
+  <path d="M110 66L105 71M116.8 69.24L105 81M116.8 79.24L105 91M116.8 89.24L105 101M116.8 99.24L105 111M116.8 109.2L105 121M116.8 119.2L105 131M116.8 129.2L105 141M116.8 139.2L105 151M116.8 149.2L105 161M116.8 159.2L109.2 166.8" fill="none" stroke="#3DB574" stroke-width="3"/>
+  <g data-symbol="actions/glue" transform="translate(66 32) scale(0.62 0.62)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
+<path fill="none" d="M11 24L24 11M11 39L39 11M12 53L53 12M25 53L53 25M40 53L53 40" stroke="#3DB574" stroke-width="3.4"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="#FFFFFF"/>
+<path d="M44.4 31.5Q46.5 36 45.3 39A13.5 13.5 0 0 1 22.5 46.5Q33 48.5 39 42.5Q43.2 38 44.4 31.5Z" fill="#CDE6D6"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="none" stroke="#1F6B45"/>
+<path fill="none" d="M23.5 35Q24 31.5 26.4 27.8" stroke="#A9E5C3" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end actions/glue -->
+  </g>
+  <path d="M152 66L168.8 66L168.8 91.2L236 91.2L236 66L252.8 66L252.8 183.6L152 183.6Z" fill="#3E9F96" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M152.00 166.80L157.76 166.80M162.56 166.80L168.32 166.80M173.12 166.80L178.88 166.80M183.68 166.80L189.44 166.80M194.24 166.80L200.00 166.80M204.80 166.80L210.56 166.80M215.36 166.80L221.12 166.80M225.92 166.80L231.68 166.80M236.48 166.80L242.24 166.80M247.04 166.80L252.80 166.80" fill="none" stroke="#0B5A55" stroke-width="1.8" stroke-linecap="butt"/>
+  <path d="M196 54C180 26 126 26 106 50M107 36L106 50L120 47" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="272" y="12" width="120" height="196" rx="6" fill="#FFFFFF"/>
+  <rect x="323" y="28" width="18" height="128" rx="0" fill="#D9B07A" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M319 28V158H290M345 28V158H374" fill="none" stroke="#0B5A55" stroke-width="7.5"/>
+  <path d="M319 28V158H290M345 28V158H374" fill="none" stroke="#3E9F96" stroke-width="4.4"/>
+  <path d="M319.00 164.00L319.00 168.78M319.00 172.61L319.00 177.39M319.00 181.22L319.00 186.00M345.00 164.00L345.00 168.78M345.00 172.61L345.00 177.39M345.00 181.22L345.00 186.00" fill="none" stroke="#4A6273" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M312 188Q296 188 291 170M285 178L291 170L298 176" fill="none" stroke="#066E69" stroke-width="3.4"/>
+  <path d="M352 188Q368 188 373 170M366 176L373 170L379 178" fill="none" stroke="#066E69" stroke-width="3.4"/>
+</svg>

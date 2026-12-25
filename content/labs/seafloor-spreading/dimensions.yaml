@@ -1,11 +1,15 @@
-card_length: 29.7
-card_width: 21
-card_thickness: 0.06
-rise: 4
-notch_depth: 0.4
-notch_width: 5
+box_size: [30, 18, 11]
+board: 0.2
+lid_rim: 3
+lid_play: 0.2
+smallest_lid: [25, 16]
+floor_paper: [29.7, 18.8]
+slit: [5, 0.8]
 strip_width: 4
-strip_length: 15
+strip_length: 17
+tab_length: 2
 band_length: 2
 band_counts: [1, 2, 3]
-bend_radius: 0.23
+challenge_band_length: 3
+bend_radius: 0.2
+picture_size: [20, 6]

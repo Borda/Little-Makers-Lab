@@ -5,7 +5,7 @@ materials:
     detail: na 4 pruhy 6 × 16 cm
   - item: 📦 Karton 7 × 6 cm
   - item: 🟨 Papírová páska
-    detail: 6 kousků po 8 cm
+    detail: 6 kousků po 8 cm, 4 navíc
 tools:
   - item: 🧱 Lehká dřevěná kostka
     detail: hrana asi 3 cm
@@ -14,9 +14,9 @@ tools:
   - item: ✏️ Tužka
 steps:
   - Vystřihni pruhy a slož z nich 3 harmoniky. Každá má 3 vrcholky a 2 patky.
-  - Přilep patky jedné harmoniky 6 cm od sebe. Polož na ni karton a změř jeho výšku.
+  - Přilep patky jedné harmoniky 6 cm od sebe. Polož na ni karton, změř jeho výšku a napiš ji nad tabulku.
   - Tipni výšku po dopadu. Poprvé kostku jen polož. Podruhé ji pusť 5 cm nad stolem, potřetí 8 cm.
-  - ✅ Kostku nech ležet a zapiš výšku kartonu v mm. Jak vypadají záhyby? Pak vše sundej a přilep novou harmoniku. Když kostka karton mine, přestaň a srovnej ho.
+  - ✅ Kostku nech ležet a zapiš výšku kartonu v mm. O kolik klesl? Jak vypadají záhyby? Pak vše sundej a přilep novou harmoniku. Když kostka karton mine, přestaň a srovnej ho.
 rows: [Kostka, Tip (mm), Výška kartonu (mm)]
 variants: ["položená", "z 5 cm", "z 8 cm"]
 reason: Kostka ohýbá záhyby, a tak se zastavuje déle. Proto narazí mírněji než do tvrdého stolu. Vyšel ti tip? Stejně chrání zmačkaný papír věci v balíku.
@@ -54,7 +54,7 @@ construction:
     ]
   - [
       "Změř výšku",
-      "Postav pravítko nulou na stůl těsně vedle kartonu. Skloň se, ať máš oči ve výšce kartonu. Přečti, kolik mm je od stolu k jeho horní straně.",
+      "Postav pravítko nulou na stůl těsně vedle kartonu. Skloň se, ať máš oči ve výšce kartonu. Přečti, kolik mm je od stolu k jeho horní straně. Tuto první výšku napiš nad tabulku.",
     ]
   - [
       "Pusť kostku",
@@ -67,5 +67,5 @@ checks:
     ]
   - [
       "Kostka spadla mimo",
-      "Tento pád nezapisuj. Srovnej karton. Zmáčknutou harmoniku vyměň za náhradní a drž kostku nad středem.",
+      "Tento pád nezapisuj. Srovnej karton. Zmáčknutou harmoniku vyměň za náhradní, přilep ji novou páskou a drž kostku nad středem.",
     ]

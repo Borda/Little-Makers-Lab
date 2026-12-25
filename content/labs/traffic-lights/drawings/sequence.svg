@@ -1,28 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 140" stroke-linecap="round" stroke-linejoin="round">
-  <title>The arrow goes from card to card and back to the first</title>
-  <rect x="8" y="34" width="62" height="99.2" rx="4.34" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
-  <circle cx="39" cy="55.7" r="10.23" fill="#DE303D" stroke="#9C2F22" stroke-width="2"/>
-  <circle cx="39" cy="83.6" r="10.23" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <circle cx="39" cy="111.5" r="10.23" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <text data-role="part" x="18.5" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">1</text>
-  <path d="M80 84L152 84M142.9 77.79L152 84L142.9 90.21" fill="none" stroke="#066E69" stroke-width="3.5"/>
-  <rect x="162" y="34" width="62" height="99.2" rx="4.34" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
-  <circle cx="193" cy="55.7" r="10.23" fill="#DE303D" stroke="#9C2F22" stroke-width="2"/>
-  <circle cx="193" cy="83.6" r="10.23" fill="#FFCA31" stroke="#8A5A12" stroke-width="2"/>
-  <circle cx="193" cy="111.5" r="10.23" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <text data-role="part" x="172.5" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">2</text>
-  <path d="M234 84L306 84M296.9 77.79L306 84L296.9 90.21" fill="none" stroke="#066E69" stroke-width="3.5"/>
-  <rect x="316" y="34" width="62" height="99.2" rx="4.34" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
-  <circle cx="347" cy="55.7" r="10.23" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <circle cx="347" cy="83.6" r="10.23" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <circle cx="347" cy="111.5" r="10.23" fill="#37AE74" stroke="#1F6B45" stroke-width="2"/>
-  <text data-role="part" x="326.5" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">3</text>
-  <path d="M388 84L460 84M450.9 77.79L460 84L450.9 90.21" fill="none" stroke="#066E69" stroke-width="3.5"/>
-  <rect x="470" y="34" width="62" height="99.2" rx="4.34" fill="#FFF5DF" stroke="#8F4A26" stroke-width="2"/>
-  <circle cx="501" cy="55.7" r="10.23" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <circle cx="501" cy="83.6" r="10.23" fill="#FFCA31" stroke="#8A5A12" stroke-width="2"/>
-  <circle cx="501" cy="111.5" r="10.23" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <text data-role="part" x="480.5" y="61" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">4</text>
-  <path d="M501 26V10H39" fill="none" stroke="#066E69" stroke-width="3.5"/>
-  <path d="M39 10L39 30M45.21 20.92L39 30L32.79 20.92" fill="none" stroke="#066E69" stroke-width="3.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 134" stroke-linecap="round" stroke-linejoin="round">
+  <title>Letting go moves the number on by one, and 1 follows 4</title>
+  <rect x="9.4" y="34" width="28" height="95.2" rx="0" fill="#FFFDF6" stroke="#8F4A26" stroke-width="1.8"/>
+  <circle cx="23.4" cy="64.8" r="6.72" fill="#DE303D" stroke="#9C2F22" stroke-width="1.8"/>
+  <circle cx="23.4" cy="81.6" r="6.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <circle cx="23.4" cy="98.4" r="6.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M8.0 56.4L13.6 56.4L13.6 101.2L14.0 103.4L15.3 105.2L17.2 106.4L19.2 106.8L27.6 106.8L29.8 106.4L31.6 105.1L32.8 103.2L33.2 101.2L33.2 56.4L38.8 56.4L38.8 129.2L8.0 129.2Z" fill="#8FA6B5" stroke="#2F4452" stroke-width="1.8"/>
+  <text data-role="part" x="23.4" y="54.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">1</text>
+  <path d="M51.8 84L124.8 84M115.7 77.79L124.8 84L115.7 90.21" fill="none" stroke="#066E69" stroke-width="3.5"/>
+  <rect x="139.4" y="34" width="28" height="95.2" rx="0" fill="#FFFDF6" stroke="#8F4A26" stroke-width="1.8"/>
+  <circle cx="153.4" cy="64.8" r="6.72" fill="#DE303D" stroke="#9C2F22" stroke-width="1.8"/>
+  <circle cx="153.4" cy="81.6" r="6.72" fill="#FFCA31" stroke="#8A5A12" stroke-width="1.8"/>
+  <circle cx="153.4" cy="98.4" r="6.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M138.0 56.4L143.6 56.4L143.6 101.2L144.0 103.4L145.3 105.2L147.2 106.4L149.2 106.8L157.6 106.8L159.8 106.4L161.6 105.1L162.8 103.2L163.2 101.2L163.2 56.4L168.8 56.4L168.8 129.2L138.0 129.2Z" fill="#8FA6B5" stroke="#2F4452" stroke-width="1.8"/>
+  <text data-role="part" x="153.4" y="54.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">2</text>
+  <path d="M181.8 84L254.8 84M245.7 77.79L254.8 84L245.7 90.21" fill="none" stroke="#066E69" stroke-width="3.5"/>
+  <rect x="269.4" y="34" width="28" height="95.2" rx="0" fill="#FFFDF6" stroke="#8F4A26" stroke-width="1.8"/>
+  <circle cx="283.4" cy="64.8" r="6.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <circle cx="283.4" cy="81.6" r="6.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <circle cx="283.4" cy="98.4" r="6.72" fill="#37AE74" stroke="#1F6B45" stroke-width="1.8"/>
+  <path d="M268.0 56.4L273.6 56.4L273.6 101.2L274.0 103.4L275.3 105.2L277.2 106.4L279.2 106.8L287.6 106.8L289.8 106.4L291.6 105.1L292.8 103.2L293.2 101.2L293.2 56.4L298.8 56.4L298.8 129.2L268.0 129.2Z" fill="#8FA6B5" stroke="#2F4452" stroke-width="1.8"/>
+  <text data-role="part" x="283.4" y="54.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">3</text>
+  <path d="M311.8 84L384.8 84M375.7 77.79L384.8 84L375.7 90.21" fill="none" stroke="#066E69" stroke-width="3.5"/>
+  <rect x="399.4" y="34" width="28" height="95.2" rx="0" fill="#FFFDF6" stroke="#8F4A26" stroke-width="1.8"/>
+  <circle cx="413.4" cy="64.8" r="6.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <circle cx="413.4" cy="81.6" r="6.72" fill="#FFCA31" stroke="#8A5A12" stroke-width="1.8"/>
+  <circle cx="413.4" cy="98.4" r="6.72" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M398.0 56.4L403.6 56.4L403.6 101.2L404.0 103.4L405.3 105.2L407.2 106.4L409.2 106.8L417.6 106.8L419.8 106.4L421.6 105.1L422.8 103.2L423.2 101.2L423.2 56.4L428.8 56.4L428.8 129.2L398.0 129.2Z" fill="#8FA6B5" stroke="#2F4452" stroke-width="1.8"/>
+  <text data-role="part" x="413.4" y="54.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">4</text>
+  <path d="M413.4 27V9H23.4" fill="none" stroke="#066E69" stroke-width="3.5"/>
+  <path d="M23.4 9L23.4 29M29.05 20.75L23.4 29L17.75 20.75" fill="none" stroke="#066E69" stroke-width="3.5"/>
 </svg>

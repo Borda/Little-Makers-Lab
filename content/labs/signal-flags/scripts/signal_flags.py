@@ -1,8 +1,8 @@
 """Build two tabletop pencil flags and measure their four permitted pose pairs.
 
-Purpose: Check attachment and clearance where each flag can point forward or out from its own pivot.
-Scope: Dimensions come from the lab's YAML. The tape strips and flag patterns show how the physical
-    materials are arranged and keep the two flags visually distinct in the illustrated triangle pose.
+Purpose: Check the wrapped flag, its tape stops and the clearance where each flag can point forward or out.
+Scope: Dimensions come from the lab's YAML. A paper strip goes round each pencil and closes on itself.
+    Tape wound above and below keeps it in place. The patterns keep the two flags distinct.
 Usage: Run make model signal-flags from the repository root before making the standalone card.
 Outputs: Save a Blender scene of two paper flags and report bounds over every permitted combination.
 Failure: Raise ValueError for flags that do not have enough exposed handle or collide in any pose.
@@ -10,7 +10,7 @@ Used by: The shared workshop studio in tools/studio.py for standalone and public
 """
 
 from itertools import product
-from math import pi
+from math import cos, pi
 
 import bpy
 from garden import picnic_table
@@ -36,12 +36,48 @@ def _pencil(pivot, width, length, wood):
     return pencil
 
 
+def _sleeve(name, pivot, centre, size, colour):
+    """Wrap a hexagonal layer round the pencil.
+
+    Size holds its radius and its length along the pencil.
+    """
+    radius, along = size
+    bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=radius, depth=along, location=(pivot, centre, radius))
+    sleeve = bpy.context.object
+    sleeve.name = name
+    sleeve.rotation_euler.x = pi / 2
+    sleeve.data.materials.append(colour)
+    return sleeve
+
+
+def _check_wrap(assembly, side, reach):
+    """Require a snug sleeve, paper leaving the pencil and tape that touches the paper at both ends."""
+    pencil, sleeve, flag, upper, lower, _ = assembly
+
+    def span(part, axis):
+        values = [(part.matrix_world @ v.co)[axis] for v in part.data.vertices]
+        return min(values), max(values)
+
+    if not 0 < span(sleeve, 0)[1] - span(pencil, 0)[1] < 0.1 or span(flag, 0)[0] > span(sleeve, 0)[1]:
+        raise ValueError("The paper must go closely round the pencil and run on into the flag")
+    if abs(span(flag, 0)[1] - span(pencil, 0)[1] - reach) > 0.05 or abs(reach - side) > 0.3:
+        raise ValueError("The closed strip must leave a flag about as wide as it is high")
+    if abs(span(upper, 1)[0] - span(flag, 1)[1]) > 0.01 or abs(span(lower, 1)[1] - span(flag, 1)[0]) > 0.01:
+        raise ValueError("Each tape ring must touch the edge of the paper")
+    if span(upper, 1)[1] > span(pencil, 1)[1]:
+        raise ValueError("The upper tape must stay on the pencil")
+
+
 def assemble() -> None:
     """Check all four pairs, then show the orange flag out and the blue flag forward."""
     d = dimensions()
     side, length, width = d["flag_side"], d["pencil_length"], d["pencil_width"]
+    gap, tape_width = d["top_gap"], d["tape_width"]
     left, right = d["pole_centres"]
-    if length - side < side or right <= left or side <= width:
+    # Half the strip goes round half the hexagonal pencil, whose side equals its radius.
+    reach = d["strip_length"] / 2 - 1.5 * width
+    handle = length - gap - side - tape_width
+    if handle < side or right <= left or reach <= width:
         raise ValueError("Leave a full handle on each pencil and separate the pivots")
     orange = material("Orange craft paper", (0.90, 0.39, 0.08), (17, 18, 19), 0.015)
     blue = material("Dark blue craft paper", (0.045, 0.28, 0.52), (19, 16, 20), 0.010)
@@ -53,29 +89,31 @@ def assemble() -> None:
     assemblies = []
     for pivot, colour in zip((left, right), (orange, blue)):
         pencil = _pencil(pivot, width, length, wood)
-        flag_y = length - 5 - side / 2
-        flag_x = pivot + side / 2 - width / 4
-        flag = box("Paper flag", (flag_x, flag_y, width + 0.01), (side, side, 0.04), colour, 0.025)
-        tab = box("Tape across the pencil", (pivot + 0.13, flag_y, width + 0.05), (1.45, side - 1, 0.05), tape, 0.017)
+        flag_y = length - 5 - gap - side / 2
+        edge = pivot + (width / 2 + 0.04) * cos(pi / 6) - 0.01
+        flag_x = edge + reach / 2
+        sleeve = _sleeve("Paper round the pencil", pivot, flag_y, (width / 2 + 0.04, side), colour)
+        flag = box("Closed paper flag", (flag_x, flag_y, width / 2 + 0.04), (reach, side, 0.06), colour, 0.025)
+        rings = [
+            _sleeve("Tape ring", pivot, flag_y + way * (side + tape_width) / 2, (width / 2 + 0.07, tape_width), tape)
+            for way in (1, -1)
+        ]
         if pivot == left:
             mark = box(
-                "Crayon stripe", (flag_x + 0.15, flag_y - 0.12, width + 0.032), (side - 0.8, 0.9, 0.012), ink, 0.006
+                "Crayon stripe", (flag_x + 0.1, flag_y, width / 2 + 0.075), (reach - 0.8, 0.9, 0.012), ink, 0.006
             )
         else:
             bpy.ops.mesh.primitive_cylinder_add(
-                vertices=48, radius=0.93, depth=0.014, location=(flag_x + 0.2, flag_y, width + 0.035)
+                vertices=48, radius=0.93, depth=0.014, location=(flag_x, flag_y, width / 2 + 0.077)
             )
             mark = bpy.context.object
             mark.name = "White dot"
             mark.data.materials.append(white)
-        assemblies.append((pencil, flag, tab, mark))
+        assemblies.append((pencil, sleeve, flag, *rings, mark))
 
     bpy.context.view_layer.update()
-    for pencil, flag, tab, _ in assemblies:
-        pole_edge = max((pencil.matrix_world @ v.co).x for v in pencil.data.vertices)
-        flag_edge = min((flag.matrix_world @ v.co).x for v in flag.data.vertices)
-        if not tab.location.x - 0.72 < flag_edge < pole_edge < tab.location.x + 0.72:
-            raise ValueError("The tape must straddle the pencil edge and catch the paper")
+    for assembly in assemblies:
+        _check_wrap(assembly, side, reach)
     # Compare horizontal envelopes in all four arrangements before posing the camera scene.
     turns = [
         Matrix.Translation(Vector((pivot, -5, 0)))
@@ -95,5 +133,6 @@ def assemble() -> None:
 
     picnic_table(0, 10)
     print(
-        f"Two flags {side:g} × {side:g} cm; {length - side:g} cm free handle; minimum {min(clearances):.2f} cm across four pose pairs"
+        f"Two flags {reach:.2f} × {side:g} cm beside the pencil; {handle:.1f} cm bare handle; "
+        f"minimum {min(clearances):.2f} cm across four pose pairs"
     )

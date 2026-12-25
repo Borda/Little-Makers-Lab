@@ -30,6 +30,7 @@ The estimated extra cost is CZK 0 with scrap paper, a borrowed ruler, scissors, 
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 3. Correct the English wording of the explanation.
 - **v3.0** — Add a simpler start and a link to *Lost paper robot*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Algorithm on a square grid* and revise the trial instructions.
 - **v1.1** — Clarify the starting square, arrow order and how to count turns along each route.

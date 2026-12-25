@@ -1,28 +1,29 @@
 title: Kuličkové počítadlo
 question: 🔮 Odhadni – Kolik korálků posuneš, když k 99 přidáš 1?
 materials:
-  - item: 📦 Karton 18 × 24 cm
-  - item: 🧶 Šňůrka 110 cm
+  - item: 📦 Víko krabice od bot
+    detail: asi 30 × 18 × 3 cm
+  - item: 🧶 Šňůrka 140 cm
     detail: tloušťka nejvýš 2 mm
   - item: 🧊 30 korálků
     detail: délka do 8 mm, dírka od 3 mm
     alternative: kousky brčka
-  - item: 🟨 Lepicí páska
+  - item: 🟨 Barevná lepicí páska
+    detail: nejlépe textilní
 tools:
   - item: 📏 Pravítko
   - item: ✏️ Tužka
     alternative: fix
   - item: ✂️ Nůžky
-  - item: 🍽️ Tác s okrajem
 steps:
-  - Karton postav na výšku. Narýsuj čáru ve 12 cm a nahoře i dole značky 3, 9 a 15 cm zleva.
-  - Nahoře přilep zezadu tři šňůrky. Navlékni na každou 10 korálků, napni ji a přilep dole. Napiš 100, 10, 1.
+  - Napříč vnitřkem víka nalep pásku jako čáru. Kratší stěny přelep zvenku a do obou nastřihni zářezy 3, 9 a 15 cm od kraje.
+  - Do zářezů zasuň tři šňůrky a zespodu je přilep. Na každé měj 10 korálků. Napiš 100, 10, 1.
   - Stáhni korálky pod čáru. Startovní číslo vysuň nad čáru. Tipni, kolik korálků posuneš, když přidáš 1.
   - Zvedni 1 korálek jednotek. Je jich nahoře deset? Stáhni je a zvedni 1 vlevo. Je-li třeba, opakuj. ✅ Zapiš, kolik se jich posunulo.
 rows: [Start, Můj tip, Posunuto korálků]
 variants: ["8", "49", "99"]
 reason: Na šňůrce je jen deset korálků. Plnou desítku proto vyměníš za jeden vlevo, který platí za deset. Při 99 + 1 měníš dvakrát a posuneš 23 korálků. Tak vyměníš i deset desetikorun za stokorunu. Vyšel ti tip?
-help: Předem nařežte karton a případné kousky brčka. Dohlížejte na korálky. Uložte je mimo dosah malých dětí.
+help: Případná brčka předem nařežte. Dohlížejte na korálky. Počítadlo uložte mimo dosah malých dětí.
 easier: Mladší zákazník řekne číslo od 1 do 9 a spočítá korálky nad čarou.
 next: Kolik desítek víček se schová v kelímku?
 challenges:
@@ -35,24 +36,28 @@ improve: 🚀 Zkus další výměny
 gap: Rozestup šňůrek
 construction:
   - [
-      "Vyznač sloupce",
-      "Karton postav na výšku. Na horní i dolní hraně udělej značky 3, 9 a 15 cm zleva. Přetáhni je přes hranu, ať je vidíš i zezadu. Ve výšce 12 cm přidrž pravítko a narýsuj čáru napříč.",
+      "Nalep čáru a zpevni stěny",
+      "Polož víko otvorem nahoru, kratší stěnou k sobě. Na obou dlouhých stěnách udělej tužkou značku 15 cm od bližší kratší stěny. Mezi značky nalep na dno pruh pásky. To je čára. Obě kratší stěny přelep páskou zvenku až po okraj.",
     ]
   - [
-      "Přilep horní konce",
-      "Ustřihni tři šňůrky po 34 cm. Otoč karton čarou dolů. Ke každé horní značce polož 4 cm šňůrky a přelep je páskou. Zbytek šňůrky přehni přes horní hranu dopředu.",
+      "Nastřihni zářezy",
+      "Na okraji kratší stěny si označ 3, 9 a 15 cm. U každé značky stěnu přidrž a nastřihni ji 1 cm hluboko. Totéž udělej na protější stěně. Měř zase od stejné dlouhé stěny, ať zářezy leží proti sobě.",
+    ]
+  - [
+      "Přilep první konce",
+      "Ustřihni tři šňůrky po 45 cm. Do zářezů jedné stěny je zatlač až na konec zářezu. Ven nech viset 6 cm. Přidrž je a otoč víko dnem nahoru. Konce přehni na dno a každý přelep páskou.",
     ]
   - [
       "Navlékni korálky",
-      "Otoč karton čarou nahoru a dej ho na tác. Drž volný konec šňůrky a navlékni na ni 10 korálků. Totéž udělej na dalších dvou. Barvy si vyber. Korálky nedávej do pusy a spadlé hned seber.",
+      "Otoč víko zpátky. Přilepené konce patří na vzdálenou stranu. Nad víkem navlékni na každou šňůrku 10 korálků. Barvy si vyber. Spadlé korálky zůstanou ve víku. Nedávej je do pusy.",
     ]
   - [
-      "Napni a přilep dole",
-      "Posuň korálky od spodní hrany. Volné konce šňůrek přidrž u kartonu, ať korálky nesjedou, a otoč ho. Jednou rukou ho drž. Druhou přehni konec šňůrky přes spodní značku, napni ho a přelep. Udělej to třikrát.",
+      "Napni a přilep druhé konce",
+      "Každou šňůrku napni a zatlač do zářezu na bližší stěně. Zářez ji podrží a korálky nesjedou. Otoč víko dnem nahoru. Konec šňůrky zatáhni přes hranu na dno a přelep ho páskou. Udělej to třikrát.",
     ]
   - [
       "Nastav číslo 9",
-      "Otoč karton čarou nahoru. Vpravo vedle šňůrek napiš nahoru 100, 10, 1. Stáhni všechny korálky dolů. Pak na šňůrce 1 vysuň 9 korálků nad čáru. Platí jen korálky nad čarou.",
+      "Otoč víko zpátky. Na dno hned nad čáru napiš 100, 10, 1, vždy vpravo od šňůrky. Stáhni všechny korálky pod čáru. Pak na šňůrce 1 vysuň 9 korálků nad čáru. Drží na místě? Platí jen korálky nad čarou.",
     ]
   - [
       "Přidej jedničku",
@@ -64,4 +69,4 @@ construction:
     ]
 checks:
   - ["Konec šňůrky se třepí a korálek nejde navléknout", "Ustřihni konec šikmo. Obal ho kouskem pásky do špičky."]
-  - ["Šňůrka je volná a korálky ujíždějí", "Vzadu odlep dolní konec. Napni šňůrku a znovu ji přilep."]
+  - ["Šňůrka je volná a korálky ujíždějí", "Zespodu odlep jeden konec. Napni šňůrku a znovu ji přilep."]

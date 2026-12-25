@@ -1,19 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut out two squares with one line across</title>
+  <title>Draw two squares with one line and two dots, then cut them out</title>
   <rect x="0" y="0" width="400" height="200" rx="10" fill="#EFF6F9"/>
-  <rect x="90" y="46" width="260" height="104" rx="2" fill="#FFCB62" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M168 46V124M90 124H246M246 46V124" fill="none" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M90 85.0H246" fill="none" stroke="#19394F" stroke-width="5"/>
+  <rect x="88" y="44" width="262" height="112" rx="3" fill="#C9CDD1" stroke="#4A6273" stroke-width="2"/>
+  <rect x="100" y="52" width="84" height="84" rx="0" fill="#FFCB62" stroke="#8A5A12" stroke-width="2.5"/>
+  <rect x="184" y="52" width="84" height="84" rx="0" fill="#FFCB62" stroke="#8A5A12" stroke-width="2.5"/>
+  <path d="M100 94.0H268" fill="none" stroke="#19394F" stroke-width="5"/>
+  <circle cx="142" cy="94" r="6" fill="#19394F"/>
+  <circle cx="226" cy="94" r="6" fill="#19394F"/>
   <g data-role="dimension">
-    <path d="M90 37L168 37M90 31L90 43M168 31L168 43" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="129" y="28" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">3 cm</text>
+    <path d="M100 34L184 34M100 28L100 40M184 28L184 40" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="230" y="43" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">3 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M78 46L78 124M84 46L72 46M84 124L72 124" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="38" y="95" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">3 cm</text>
+    <path d="M76 52L76 136M82 52L70 52M82 136L70 136" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="38" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">3 cm</text>
   </g>
-  <path d="M246 150V108.4" fill="none" stroke="#EDF5F9" stroke-width="4"/>
-  <g data-symbol="hands/cut" transform="translate(246 108.4) rotate(-90)">
+  <path d="M268 148V122" fill="none" stroke="#EFF6F9" stroke-width="4"/>
+  <g data-symbol="hands/cut" transform="translate(268 120) rotate(-90)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>

@@ -34,6 +34,7 @@ Use a table indoors. Sit beside the child and supervise cutting with round-tippe
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough and building picture 3.
 - **v3.0** — Add a simpler start and a link to *Missing bead puzzle*. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Paper doll outfits* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.

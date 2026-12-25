@@ -31,6 +31,7 @@ The [assembly](scripts/series_bulbs.py) fits a 5.00 × 1.44 cm representative AA
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the table and step 4. Correct the English wording of the adult help and step 2.
 - **v3.0** — Add a simpler start and a link to *Doll’s house lighting*. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Two bulbs in series* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Two bulbs in series* and update the supporting notes.

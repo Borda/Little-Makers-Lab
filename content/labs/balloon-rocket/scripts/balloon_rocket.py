@@ -39,7 +39,7 @@ def _chair(d, rail_x, side, wood):
 def _line(d):
     """Stretch the string between both top rails and return the rail positions."""
     span = d["string"] - 2 * d["knot"]
-    if span <= d["start"] + d["measure_length"]:
+    if span <= d["start"] + d["measure_length"] + 7:
         raise ValueError("Leave room for the start and the tape measure between the chairs")
     wood = material("Beech chair", (0.62, 0.4, 0.22), (0.3, 10, 6), 0.01)
     a, b = -span / 2, span / 2
@@ -159,14 +159,27 @@ def _balloon(d, width, centre, axis, tape, chairs):
 
 
 def _measure(d, a):
-    """Lay the tape measure on the floor with zero under the start flag."""
+    """Lay the tape measure on the floor with its free zero end under the start flag and its case at the far end."""
     zero = a + d["start"]
     tape = material("Measuring tape", (0.98, 0.78, 0.1), (20, 20, 20), 0.003, 0.4)
     ink = material("Scale ink", (0.02, 0.02, 0.02), (10, 10, 10), 0.001)
     box("Tape measure", (zero + d["measure_length"] / 2, 0, 0.05), (d["measure_length"], 1.9, 0.1), tape, 0.02)
     for cm in range(0, int(d["measure_length"]) + 1, 10):
         box("Tick", (zero + cm, -0.45 if cm % 50 else 0, 0.11), (0.25, 1.0 if cm % 50 else 1.9, 0.02), ink, 0)
-    box("Tape case", (zero - 3.5, 0, 3), (7, 7, 6), material("Grey case", (0.2, 0.22, 0.25), (9, 9, 9), 0.005), 1)
+    box(
+        "End hook",
+        (zero - 0.1, 0, 0.6),
+        (0.2, 1.9, 1.2),
+        material("Steel hook", (0.6, 0.62, 0.65), (9, 9, 9), 0.003),
+        0,
+    )
+    box(
+        "Tape case",
+        (zero + d["measure_length"] + 3.5, 0, 3),
+        (7, 7, 6),
+        material("Grey case", (0.2, 0.22, 0.25), (9, 9, 9), 0.005),
+        1,
+    )
 
 
 def assemble() -> None:

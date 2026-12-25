@@ -32,6 +32,7 @@ Estimated extra cost is CZK 0 when reusing a clean opaque paper bag, a 12 × 18 
 
 ## 📝 Changelog
 
+- **v4.1** — Redraw the walkthrough.
 - **v4.0** — Add a simpler start and a link to *Tossing a coin*. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *The colour draw* and revise the trial instructions.
 - Drop the cutting and craft supervision sources, with the claims they backed under checked science.

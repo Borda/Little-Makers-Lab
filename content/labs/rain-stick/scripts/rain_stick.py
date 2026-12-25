@@ -4,8 +4,8 @@ Purpose: Let the illustrator inspect the foil, rice, end caps and tube at the sc
 Scope: Read centimetres from out/geometry.json. The loose rice dose is represented by a small sample of grains
     and a bulk-volume clearance check. The model checks tilt positions without simulating motion or sound.
 Usage: Run make model rain-stick or make render rain-stick from the repository root.
-Outputs: Add the tube, foil coil, grain sample, end caps, tape and table lights. Report axial and radial clearances.
-Failure: Raise ValueError if the foil or grains cannot fit, a cap is too small or the three trials cannot be staged.
+Outputs: Add the tube, foil coil, grain sample, card caps with folded tabs, tape and table lights. Report axial and radial clearances.
+Failure: Raise ValueError if the foil or grains cannot fit, a cap or its tabs are too small, the tape leaves a tab open or the three trials cannot be staged.
 Used by: tools/studio.py for standalone and publication opening views of the rainstick.
 """
 
@@ -16,6 +16,9 @@ import bmesh
 import bpy
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
+
+#: Shortest tab that the tape can hold along the tube.
+MIN_TAB = 2.0
 
 
 def _sleeve(name, start, end, inner, outer, height, finish):
@@ -83,6 +86,49 @@ def _grain_sample(d, height, finish):
     return sample
 
 
+def _tab_lengths(d: dict) -> tuple[float, float]:
+    """Return the shortest and longest reach of the folded tabs along the tube.
+
+    The square loses its corners and becomes an octagon. A tab is shortest in the middle of its side and longest
+    at the slits, which start in the corners of the octagon.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Returns:
+        The tab length at the middle of a side and at a slit.
+
+    Examples:
+        >>> [round(value, 2) for value in _tab_lengths({"cap_square": 9, "cap_tabs": 8, "outer_radius": 2.2})]
+        [2.3, 2.67]
+    """
+    half = d["cap_square"] / 2
+    return half - d["outer_radius"], half / cos(pi / d["cap_tabs"]) - d["outer_radius"]
+
+
+def _check_caps(d: dict) -> None:
+    """Check that the tabs are long enough and that the tape closes every slit.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Raises:
+        ValueError: If a tab is too short, a slit stays open below the tape or two turns of tape cannot cover it.
+
+    Examples:
+        >>> _check_caps(dimensions())  # doctest: +SKIP
+    """
+    short, long = _tab_lengths(d)
+    tape = d["cap_tape"]
+    if short < MIN_TAB:
+        raise ValueError("The cap needs longer tabs")
+    if not long <= tape["covered"] <= 2 * tape["width"]:
+        raise ValueError("Two turns of tape must cover every slit")
+    print(
+        f"Card cap: {d['cap_tabs']} tabs, {short:.2f} to {long:.2f} cm along the tube, tape covers {tape['covered']:.2f} cm"
+    )
+
+
 def _measure(d, tube, caps, foil, foil_length, sample, height):
     """Measure cap contact and space for the coil and rice in the rigid assembly."""
     length, outer = d["length"], d["outer_radius"]
@@ -101,13 +147,14 @@ def _measure(d, tube, caps, foil, foil_length, sample, height):
         contact = min(abs(vertex.x) for vertex in vertices)
         cap_radius = max(Vector((vertex.y, vertex.z - height)).length for vertex in vertices)
         if not isclose(contact, tube_end, abs_tol=0.00001) or cap_radius < outer:
-            raise ValueError("Both foil caps must meet and cover the cardboard ends")
+            raise ValueError("Both card caps must meet and cover the cardboard ends")
     if max(coil_reach, sample_reach) > tube_inner or max(coil_end, sample_end) > tube_end + 0.00001:
         raise ValueError("The foil coil and sample grains must stay inside the sealed tube")
     if not isclose(2 * (d["coil_radius"] - d["coil_wire_radius"]), d["marker_diameter"], abs_tol=0.01):
         raise ValueError("The coil must keep the width of the marker it was wound on")
-    if foil_length > d["foil_sheet_length"] or d["foil_cap_square"] < 2 * outer:
-        raise ValueError("A foil piece is too small for its assembly")
+    if foil_length > d["foil_sheet_length"]:
+        raise ValueError("The foil is too short for its coil")
+    _check_caps(d)
     capacity = pi * (tube_inner**2 * length - d["coil_wire_radius"] ** 2 * foil_length)
     if capacity <= d["rice_ml"]:
         raise ValueError("The loose rice must fit with room to travel")
@@ -126,13 +173,14 @@ def _measure(d, tube, caps, foil, foil_length, sample, height):
 
 
 def assemble() -> None:
-    """Stage the sealed model on a matte tabletop and illuminate both foil ends."""
+    """Stage the sealed model on a matte tabletop and illuminate both card ends."""
     d = dimensions()
     half, radius = d["length"] / 2, d["outer_radius"]
-    height = radius + 0.08
+    height = radius + 0.15
     kraft = material("Spiral-wound kraft board", (0.50, 0.29, 0.12), (7, 11, 8), 0.035)
     tape = material("Yellow paper tape", (0.93, 0.60, 0.05), (22, 22, 22), 0.006)
     grain = material("Dry white rice", (0.92, 0.81, 0.59), (15, 15, 15), 0.01)
+    card = material("Grey side of cereal-box card", (0.30, 0.20, 0.13), (14, 14, 14), 0.01)
     ink = material("Teal marker ink", (0.005, 0.10, 0.09), (10, 10, 10), 0.001)
     metal = material("Scrunched aluminium foil", (0.71, 0.74, 0.80), (4.1, 4.1, 4.1), 0.075, 0.32)
     metal.node_tree.nodes.get("Principled BSDF").inputs["Metallic"].default_value = 0.85
@@ -141,17 +189,24 @@ def assemble() -> None:
     for side in (-1, 1):
         bpy.ops.mesh.primitive_cylinder_add(
             vertices=80,
-            radius=radius + 0.035,
-            depth=0.043,
+            radius=radius + d["cap_card"],
+            depth=d["cap_card"],
             rotation=(0, pi / 2, 0),
-            location=(side * (half + 0.0215), 0, height),
+            location=(side * (half + d["cap_card"] / 2), 0, height),
         )
         cap = bpy.context.object
-        cap.name = "Foil end cap"
-        cap.data.materials.append(metal)
+        cap.name = "Card end cap"
+        cap.data.materials.append(card)
         caps.append(cap)
-        start, end = sorted((side * (half + 0.045), side * (half - 1.4)))
-        _sleeve("Sealing tape", start, end, radius, radius + 0.08, height, tape)
+        # Neighbouring tabs overlap, so the folded card is two layers thick.
+        folded, wrap = radius + 2 * d["cap_card"], d["cap_tape"]
+        start, end = sorted((side * (half + d["cap_card"]), side * (half - _tab_lengths(d)[0])))
+        _sleeve("Folded tabs", start, end, radius, folded, height, card)
+        start, end = sorted((side * (half + d["cap_card"]), side * (half - wrap["covered"])))
+        _sleeve("Sealing tape", start, end, folded, folded + 2 * wrap["thickness"], height, tape)
+        for across, up in ((wrap["width"], 2 * radius), (2 * radius, wrap["width"])):
+            face = side * (half + d["cap_card"] + wrap["thickness"] / 2)
+            box("Tape cross", (face, 0, height), (wrap["thickness"], across, up), tape, 0.004)
     bpy.ops.mesh.primitive_cylinder_add(
         vertices=48,
         radius=0.75,

@@ -3,19 +3,19 @@ question: 🔮 Odhadni – O kolik mm zvedne 1 ml vody plošinu?
 materials:
   - item: 🧴 2 stejné ústní stříkačky po 10 ml
   - item: 🌀 Čirá měkká hadička 24 cm, uvnitř 4 mm
-  - item: 📦 Tenký karton
-    detail: 22 × 6 cm a 4 × 4 cm
-  - item: 🟨 Páska a 💧 studená voda
+  - item: 📦 Tenký karton 26 × 18 cm
+    detail: od cereálií
+  - item: 🟨 Široká plastová páska, 💧 studená voda
 tools:
-  - item: 🗃️ Pevná krabička 16 × 8 × 16 cm
-  - item: 🍽️ Plastový tác a 🥣 miska
-  - item: 📏 Pravítko, ✂️ nůžky a ✏️ tužka
+  - item: 🗃️ Pevná krabička s víkem 16 × 8 × 16 cm
+  - item: 🍽️ Tác, 🥣 miska, utěrka, 🍚 500 g rýže v sáčku
+  - item: 📏 Pravítko, ✂️ nůžky, ✏️ tužka, 🟩 lepidlo
   - item: 🧴 20 ml stříkačka
     detail: jen na výzvu
 steps:
-  - Naplň A a hadičku vodou z misky. V A nech 7 ml. Připoj prázdnou B. 🧑 Dospělý zkontroluje oba spoje.
-  - 🟨 Přilep A a B ke krabičce špičkami dolů. Vpravo přilep věž z kartonu. Na píst B dej plošinu.
-  - Lehce stlač A na 6 ml. Nakresli na věž čáru u plošiny. To je přízemí. Tipni si tři patra.
+  - Slož z kartonu kabinu a věž. Do krabičky dej rýži. 🟩 Přilep k ní věž.
+  - Naplň A a hadičku vodou. V A nech 7 ml. Připoj prázdnou B. 🧑 Dospělý zkontroluje spoje. Osuš a přilep A i B.
+  - Nasaď kabinu na B. Stlač A na 6 ml. Nakresli na věž čáru u podlahy kabiny. To je přízemí. Tipni si tři patra.
   - Stlač A na 5, 4 a 3 ml. Pokaždé nakresli čáru. Změř výšky od přízemí. Jak blízko je tvůj tip?
 rows: [Patro, Tip (mm), Výška (mm)]
 variants: ["1 (A na 5 ml)", "2 (A na 4 ml)", "3 (A na 3 ml)"]
@@ -23,9 +23,9 @@ reason: Vodu skoro nestlačíš, a tak teče z A do B a zvedne píst. B je všud
 help: U vody buďte s dětmi. Jen studená voda a stříkačky bez jehel. Tlačte lehce. Při odporu či úniku vody přestaňte.
 challenges:
   child: Nakresli cíl 10 mm nad přízemím. Na kolik ml stlačíš A?
-  teen: Tipni patra se širší B na 20 ml. Zkus krok 7.
-easier: Mladší pomocník vybere patro a volá „stop!“, když k němu plošina dojede.
-next: Voda zvedla plošinu. Teď zavře ruku a chytí kuličku.
+  teen: Tipni patra se širší B na 20 ml. Zkus krok 8.
+easier: Mladší pomocník vybere patro a volá „stop!“, když k němu kabina dojede.
+next: Voda zvedla kabinu. Teď zavře ruku a chytí kuličku.
 how: 🛠️ Sestav zvedák
 why: 💡 Pochop zdvih
 test: 🧪 Změř patra
@@ -33,8 +33,16 @@ improve: 🚀 Vylepši zvedák
 gap: Rozestup středů válců
 construction:
   - [
+      "Slož kabinu",
+      "Vystřihni pruh 24 × 4 cm. Uprostřed prvního dílu do něj od horního kraje vystřihni zářez. Ohni pruh na čtyřech čárách, vždy stejným směrem. Natři jen zelený proužek. Poslední díl na něj shora přitiskni. To je podlaha, tedy plošina. Na kousek 2,5 × 6 cm nakresli cestujícího, spodní 1 cm ohni od sebe a postav ho dovnitř.",
+    ]
+  - [
+      "Připrav krabičku a věž",
+      "Spodek krabičky polep páskou proti vodě. Dovnitř dej rýži v sáčku a zavři. Vystřihni věž 26 × 11 cm se špičkou a nastřihni červenou čáru. Otoč ji nepotištěnou stranou k sobě a oba kraje i zelený díl ohni od sebe. Zavěs věž zářezem na horní hranu krabičky vpravo, 2 cm od bližší hrany. Jen zelený díl natři a přilep na pravý bok. Okraje přelep páskou.",
+    ]
+  - [
       "Naplň A",
-      "Pracuj nad tácem. Zasuň píst A nadoraz. Ponoř špičku do misky se studenou vodou a vytáhni píst k 10 ml. Otoč A špičkou nahoru. Poklepej na ni a vytlač bublinu. Zbyla v A jen voda?",
+      "Označ stříkačky páskou A a B. Pracuj nad tácem. Zasuň píst A nadoraz. Ponoř špičku do misky se studenou vodou a vytáhni píst k 10 ml. Otoč A špičkou nahoru. Poklepej na ni a vytlač bublinu. Zbyla v A jen voda?",
     ]
   - [
       "Naplň hadičku",
@@ -46,20 +54,19 @@ construction:
     ]
   - [
       "Přilep A a B",
-      "Polož krabičku na záda na tác. Na horní hraně vyznač dvě místa 12 cm od sebe. A patří vlevo, B vpravo. Opři křidélka o horní hranu. Každý válec přelep nahoře i dole. Písty nech volné.",
+      "Osuš stříkačky, hadičku i tác. Postav krabičku na tác a překlop ji od sebe, věž je vpravo. Na horní hraně vyznač 2 a 14 cm zleva pro A a B. Opři křidélka o horní hranu. Každý válec přelep páskou nahoře i dole. Písty nech volné.",
     ]
   - [
-      "Postav věž a plošinu",
-      "Postav krabičku. Ustřihni karton 22 × 6 cm a podélně ho ohni v půlce. Jednu půlku přilep k pravému boku krabičky, kousek za přední hranou. Střed kartonu 4 × 4 cm přilep na píst B. Plošina se věže nesmí dotýkat.",
-    ]
-  - [
-      "Nakresli přízemí",
-      "Jednou rukou drž krabičku. Druhou lehce stlač A na 6 ml. Jde to ztuha? Přestaň. Nakresli na věž čáru ve výšce horní hrany plošiny. Oči měj stejně vysoko. Teď si tipni patra a pokračuj krokem 4 na první straně. 💡 Chceš zpátky do přízemí? Lehce stlač B, až A ukáže 6 ml.",
+      "Nasaď kabinu",
+      "Postav krabičku. Nasuň zářez kabiny na píst B. Kolečko pístu patří mezi obě podlahy. Kabina se věže nesmí dotýkat. Lehce stlač A na 6 ml. Jde to ztuha? Přestaň. Ve výšce spodní hrany kabiny nakresli na věž čáru. Oči měj stejně vysoko. Tipni si patra a pokračuj krokem 4 na první straně. Zpátky dolů? Vyndej cestujícího a zatlač prstem na podlahu kabiny, až A ukáže 6 ml.",
     ]
   - [
       "Výzva se širší B",
-      "🧑 S dospělým nad tácem odlep A i malou B a odpoj je. Udělej kroky 1 až 4 znovu. Místo malé B vezmi stříkačku 20 ml. Její špička je stejně vysoko jako u A, křidélka trčí výš. Přilep plošinu. Přízemí i patra nakresli čárkovaně. Hadička nedrží? Výzvu ukonči.",
+      "🧑 S dospělým nad tácem sundej kabinu, odlep a odpoj A i malou B. Zopakuj kroky 3 až 6. Místo malé B vezmi stříkačku 20 ml. Špičky dej stejně vysoko. Nasaď kabinu. Přízemí i patra nakresli čárkovaně. Hadička nedrží? Výzvu ukonči.",
     ]
 checks:
-  - ["V hadičce je bublina", "Bublina se stlačí a může zdvih zkrátit. Sundej B nad miskou a zopakuj kroky 2 a 3."]
+  - [
+      "V hadičce je bublina",
+      "Bublina se stlačí a může zdvih zkrátit. Odlep B, sundej ji nad miskou a zopakuj kroky 4 až 6.",
+    ]
   - ["Ze spoje kape voda", "Přestaň tlačit. Osuš tác a nasuň hadičku hlouběji. Kape dál? Vezmi užší hadičku."]

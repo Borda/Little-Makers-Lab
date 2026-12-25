@@ -6,7 +6,7 @@ Ages 7–12, about 75 minutes of which an hour is waiting, then two short readin
 
 Use a kitchen table or windowsill indoors, away from a radiator and direct sun. Provide about 80 g of dry white beans in a cup, 250 ml of cold water in a jug, a 5 cm strip of tape, a clear straight-sided jar about 6–7 cm wide and 12 cm tall, a ruler, a clock and a pencil. The last challenge also needs two paper towels.
 
-1. Pour dry beans into the jar until the top beans reach 3 cm. Hold the ruler against the glass with zero on the table. Level the layer by tapping the glass with a finger.
+1. Start in the morning, so that the reading after three hours falls on the same day. Pour dry beans into the jar until the top beans reach 3 cm. Hold the ruler against the glass with zero on the table. Level the layer by tapping the glass with a finger.
 2. Stick the tape on the outside of the glass with its top edge at the top beans.
 3. Write three guesses. An adult slowly pours cold water 4 cm above the beans. If the beans shift, move the tape to the top beans at once and leave it there. Write down the time.
 4. After an hour put the ruler against the glass with zero on the top edge of the tape. Read where the top bean is in millimetres.
@@ -48,6 +48,7 @@ The checks establish static fit. Water uptake, the rise at each time, the effect
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 1. Correct the English wording of the adult help, the challenges, steps 3 and 4 and building step 3.
 - **v3.0** — Add a simpler start and a link to *Gel round seeds*. Set the suggested age to 7–12 instead of 5–12. Set the time to 75 minutes instead of 60. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Compare bean swelling at timed checks and sketch a prediction for the first root.
 - **v1.1** — Update the sources for raw bean safety and swelling during soaking.

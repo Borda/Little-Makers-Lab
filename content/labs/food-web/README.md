@@ -1,16 +1,20 @@
 # 🦉 Food web made of string
 
-Build a four-card example of feeding relationships, then predict which paths from grass to owl remain after removing a card. Unlike the bird beaks trial, the strings show who can obtain energy from whom.
+Button four cards on a box lid, join them with arrow loops, then predict which paths from grass to owl remain after removing a card. Unlike the bird beaks trial, the strings show who can obtain energy from whom.
 
 ## 🧪 Family trial
 
-The activity suits ages 7 to 12. The child cuts, tapes, lays and traces everything alone. Use two sheets of paper, about 50 cm of string, tape, a pencil, a ruler and safety scissors. Allow about 40 minutes at an indoor table. Keep strings on the table and stop to untangle them. Estimated consumables cost is under CZK 10 using household scraps. Prices and stock are unverified.
+The activity suits ages 7 to 12. An adult pierces four marks in the lid with a skewer. The child marks, cuts, ties, tapes, hooks and traces everything else. Use a box lid of at least 28 × 20 cm, a sheet of A4 card, a sheet of paper for notes, four split pins 25 mm long, a drinking straw narrower than the pin heads, 1.5 m of string, tape, pencils, a ruler and safety scissors. Allow 35 to 65 minutes at an indoor table. Estimated consumables cost is under CZK 50 with a reused lid. Prices and stock are unverified.
 
-Cut four cards and draw the animals and grass on them. Cut five strings of 8 cm and tape a paper triangle with 2 cm sides to one end of each. The strings are only laid on the cards, never taped down, so a card and its strings lift away and return in seconds. About 1 cm of string rests on each card, so the strings set the gaps between the cards. Have the child predict and record distinct paths from grass to owl in three configurations. For each removal, also remove the strings that touch that card. Return the mouse and its three strings before removing the grass.
+A slice of straw 8 mm long sits on each pin between its head and the lid, so the pin legs hold it firmly and the loops have a neck to rest on. Each card has a slit 1 cm from the edge that faces the middle of the lid. It buttons over the pin head and comes off again. The pictures lie outside the strings, so no string crosses a drawing. Each loop is one string of 26 cm, folded in half and tied with one knot 10 cm from the fold. All five pairs of joined pins are about 8 cm apart, so any loop fits any pair. The knot goes to the food and the arrow to the eater.
+
+Have the child predict and record distinct paths from grass to owl in three configurations. A card comes off only after its loops, so each removal also takes away the strings that touch that card. Return the mouse and its three loops before removing the grass. The web can be kept, shown and rebuilt with other animals.
 
 ## 📐 Geometry
 
-The [model](scripts/food_web.py) builds the card-and-string setup from its [centimetre dimensions](dimensions.yaml). It checks that each string rests on both cards and that all five gaps suit an 8 cm string. The strings measured 7.62 to 7.82 cm along their paths. The cards measured 5 × 5 cm each. The graph gives three routes in the full web, one without the mouse and zero without the grass. Removing one string leaves one route when it is grass to grasshopper or mouse to owl, and two routes for each of the other three. These counts describe the model. Time to complete, physical assembly and child interpretation are pending.
+The [model](scripts/food_web.py) builds the web from its [centimetre dimensions](dimensions.yaml). The joined pins are 8.00 to 8.06 cm apart. A loop tied 10 cm from its fold keeps 0.74 cm of slack and widens enough to pass over a pin head 9 mm across. Three loops of 1.6 mm string fit under the head. The cards stay 1 cm inside the edge of a 28 × 20 cm lid and never overlap. About 1.5 cm of each pin remains below the lid to open. The graph gives three routes in the full web, one without the mouse and zero without the grass. Removing one string leaves one route when it is grass to grasshopper or mouse to owl, and two routes for each of the other three. These counts describe the model.
+
+No earlier prototype was recorded. The strength of the lid, the hold of the tape, the knots tied by a seven-year-old, the time to complete and the child's interpretation need a physical trial.
 
 ## 📚 Sources
 
@@ -24,6 +28,7 @@ The [model](scripts/food_web.py) builds the card-and-string setup from its [cent
 
 ## 📝 Changelog
 
+- **v5.0** — Turn *Food web made of string* into a board on a box lid. Button the cards on posts of straw and split pins and hook on five arrow loops. Add a page of building pictures and two remedies. Set the time to 40–70 minutes.
 - **v4.0** — Add a simpler start and a link to *Flower pollen transfer*. Set the suggested age to 7–12 instead of 6–12. Set the time to 40 minutes instead of 25. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *String food web* and revise the trial instructions.
 - **v2.0** — Add a worm or fungus challenge showing how the decomposer circle closes, and checked-science sources.

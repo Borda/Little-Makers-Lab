@@ -12,7 +12,7 @@ Work outdoors on dry, flat paving. Stop in rain, frost or wind. Provide an empty
 4. Cut 20 cm of tape and fold the top 2 cm over, sticky side to sticky side, as a tab. Stick the tape upright over all three holes and press down its edges.
 5. Stand the stool on dry paving. Put the bottle at its front edge with the tape facing out. Lay the tape measure on the ground with zero at the stool. Unscrew the cap, hold the funnel and pour in water with the cup up to the mark. Check that nothing leaks and write down the guesses.
 6. Stand at the side, out of the jets. Hold the bottle by the neck without squeezing it and pull the tape off downwards in one movement. Count to 30. The level falls about 3 cm in that time (estimate), so the jets pull back and leave the far ends of their wet trails free.
-7. Put a cap at the far end of each trail. Move straight across from the cap to the tape measure and read the distance.
+7. Put a cap at the far end of each trail. Seen from in front of the bottle, the right-hand trail comes from the top hole and the left-hand one from the bottom hole. Move straight across from the cap to the tape measure and read the distance.
 
 To repeat, dry the bottle, stick on a new piece of tape, refill to the mark and use a dry patch of paving. Wet tape will not stick again.
 
@@ -57,6 +57,7 @@ The checks establish static fit and the ideal landing order. Hole edges, a skewe
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify building step 7. Correct the English wording of the supplies, the challenges and steps 2, 3 and 4.
 - **v3.0** — Add a simpler start and a link to *Water clock*. Set the suggested age to 7–12 instead of 5–12. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Bottle with three holes* and revise the trial heading.
 - Source ideal jet speed, fall time, dam shape and loose-cap safety.

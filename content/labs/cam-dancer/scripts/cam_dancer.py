@@ -3,14 +3,15 @@
 Purpose: Check the card's frame, sliding follower and fit of each rotating profile.
 Scope: Import dimensions in centimetres and sweep the cam outlines underneath a flat follower.
     This checks rigid geometry and identifies the rise pattern. It does not simulate friction,
-    tape strength, bending of the card, rebound or the speed of the dancer.
+    grip of the card on the pencil, bending of the card, rebound or the speed of the dancer.
 Usage: Run make model cam-dancer or make lab cam-dancer from the repository root.
 Outputs: Add the box, follower and one fitted cam to the scene used by the shared studio.
-Failure: Raise ValueError if a moving part intersects the box or loses cam contact.
+Failure: Raise ValueError if a moving part intersects the box, a glued square reaches a cam edge
+    or the follower loses cam contact.
 Used by: The shared Blender studio for model checks and the lab and chapter openings.
 """
 
-from math import cos, isclose, pi, sin
+from math import cos, hypot, isclose, pi, sin, sqrt
 
 import bpy
 from mathutils import Vector
@@ -76,6 +77,13 @@ def _bounds(obj, axis):
     return min(positions), max(positions)
 
 
+def _square(name, d, location, finish, across=True):
+    """Add one small glued square, standing across the axle or lying flat."""
+    side, thickness = d["square"], d["cam_thickness"]
+    size = (thickness, side, side) if across else (side, side, thickness)
+    return box(name, location, size, finish, 0.03)
+
+
 def _check_fit(d, cam, shoe, straw, follower, expected):
     """Sweep real mesh outlines in five-degree increments under the flat follower."""
     _, depth, _ = d["frame"]
@@ -83,13 +91,17 @@ def _check_fit(d, cam, shoe, straw, follower, expected):
     roof_clearance = float("inf")
     heights = []
     shoe_limits = _bounds(shoe, 1)
+    foot = d["shoe_thickness"] + 2 * d["cam_thickness"]
+    edge = min(hypot(*point.co.yz) for point in cam.data.vertices if hypot(*point.co.yz) > d["axle_diameter"])
+    if edge <= d["square"] / sqrt(2):
+        raise ValueError(f"The glued square reaches the edge of {cam.name}")
     for i in range(72):
         cam.rotation_euler.x = 2 * pi * i / 72
         bpy.context.view_layer.update()
         points = [cam.matrix_world @ vertex.co for vertex in cam.data.vertices]
         contact = max(points, key=lambda point: point.z)
         heights.append(contact.z - z)
-        gap = _bounds(straw, 2)[0] - contact.z - d["shoe_thickness"]
+        gap = _bounds(straw, 2)[0] - contact.z - foot
         roof_clearance = min(roof_clearance, gap)
         if gap <= 0 or contact.z + d["follower_length"] <= _bounds(straw, 2)[1]:
             raise ValueError(f"{cam.name} traps the follower at the straw")
@@ -163,6 +175,7 @@ def assemble() -> None:
     yellow = material("Ochre pencil lacquer", (0.92, 0.45, 0.045), (21, 21, 3), 0.009)
     blue = material("Blue cam", (0.016, 0.25, 0.51), (16, 16, 16), 0.015)
     green = material("Teal guide", (0.04, 0.45, 0.41), (16, 16, 16), 0.008)
+    purple = material("Purple squares", (0.46, 0.30, 0.68), (16, 16, 16), 0.012)
     wood = material("Bamboo follower", (0.86, 0.58, 0.24), (15, 15, 2), 0.012)
     for x in (-width / 2 + wall / 2, width / 2 - wall / 2):
         side = box("Box side", (x, 0, roof / 2), (wall, depth, roof - 2 * wall), tan, 0.05)
@@ -171,14 +184,31 @@ def assemble() -> None:
     box("Floor", (0, 0, wall / 2), (width, depth, wall), tan, 0.05)
     lid = box("Lid", (0, 0, roof - wall / 2), (width, depth, wall), tan, 0.05)
     _drill(lid, _cylinder("Straw opening", (0, y, roof), 0.36, 1))
+    card = d["cam_thickness"]
+    for layer in (0.5, 1.5):
+        pad = _square("Guide square", d, (0, y, roof + layer * card), purple, across=False)
+        _drill(pad, _cylinder("Guide opening", (0, y, roof + layer * card), 0.36, 1))
     straw_level = roof + 0.65
     straw = _cylinder("Short straw", (0, y, straw_level), 0.36, d["straw_length"], finish=green)
     _drill(straw, _cylinder("Straw bore", (0, y, straw_level), d["straw_bore"] / 2, d["straw_length"] + 1))
 
-    shaft = _cylinder("Pencil shaft", (0, y, z), d["axle_diameter"] / 2, d["axle_length"], (0, pi / 2, 0), yellow)
     span = d["crank"]
-    # The hole sits half a strip width from the lower end, and the strip runs close to the box.
-    x = width / 2 + 0.7
+    # The hole sits half a strip width from the lower end, and the glued square of the crank faces the box.
+    x = width / 2 + d["side_gap"] + 1.5 * card
+    right = x + card / 2 + d["axle_end"]
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=6,
+        radius=d["axle_flats"] / sqrt(3),
+        depth=d["axle_length"],
+        location=(right - d["axle_length"] / 2, y, z),
+        rotation=(0, pi / 2, 0),
+    )
+    shaft = bpy.context.object
+    shaft.name = "Hexagonal pencil"
+    shaft.data.materials.append(yellow)
+    hub = _square("Crank square", d, (x - card, y, z), purple)
+    end = _square("End square", d, (-width / 2 - d["side_gap"] - card / 2, y, z), purple)
+    _square("Cam square", d, (card, y, z), purple)
     crank = box(
         "Card crank",
         (x, y, z + span / 2 - d["crank_width"] / 2),
@@ -197,12 +227,22 @@ def assemble() -> None:
         tan,
         0.062,
     )
+    for layer in (0.5, 1.5):
+        _square("Foot square", d, (0, y, shoe_top + layer * card), purple, across=False)
     follower = _cylinder("Blunt skewer", (0, y, shoe_top + stick / 2), d["follower_diameter"] / 2, stick, finish=wood)
     _dancer(shoe_top + stick, y - d["follower_diameter"] / 2)
 
     bpy.context.view_layer.update()
-    if _bounds(shaft, 0)[1] <= width / 2 or _bounds(crank, 0)[0] <= width / 2:
-        raise ValueError("Shaft and crank must extend outside the box")
+    left, tip = _bounds(shaft, 0)
+    if tip <= _bounds(crank, 0)[1] or _bounds(hub, 0)[0] <= width / 2:
+        raise ValueError("The crank must sit on the pencil outside the box")
+    if left >= _bounds(end, 0)[0] or _bounds(end, 0)[1] >= -width / 2:
+        raise ValueError("The end square must sit on the pencil outside the box")
+    # A hexagonal pencil rests on a corner, then on a flat side, so its centre moves a little in the round hole.
+    wobble = d["axle_flats"] / sqrt(3) - d["axle_flats"] / 2
+    if wobble > 0.1 * (d["oval_axes"][0] - d["oval_axes"][1]) / 2:
+        raise ValueError("The corners of the pencil shake the dancer too much")
+    print(f"Pencil: {-width / 2 - left:.2f} cm past the left side, at most {wobble:.2f} cm wobble")
     if span - d["crank_width"] / 2 >= z:
         raise ValueError("The crank must clear the table")
     if d["axle_hole"] <= d["axle_diameter"]:

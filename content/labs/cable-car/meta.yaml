@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: cable-car
 views:
-  preview: { position: [18, -67, 25], target: [0, 0, 11], lens: 88, size: [1440, 880] }
-  lab: { position: [27, -62, 33], target: [0, 0, 9.5], lens: 100, size: [1440, 710] }
-minutes: 30
+  preview: { position: [18, -67, 27], target: [0, 0, 10.5], lens: 80, size: [1440, 880] }
+  lab: { position: [27, -62, 33], target: [0, 0, 11], lens: 72, size: [1440, 710] }
+minutes: 50–95
 age: 7–12
 next: laundry-pulley
 difficulty: medium
@@ -11,5 +11,8 @@ layout: card
 image: drawings/cover.svg
 caption: 30 cm
 comparison: drawings/slopes.svg
-verification: [geometry, prototype]
+verification: geometry
 craft: drawings/craft.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

@@ -3,64 +3,69 @@ question: 🔮 Odhadni – Na kterou tečku dáš kostku, aby robot prošel dve�
 materials:
   - item: 📄 Šablona
     detail: A4
-  - item: 📦 Tenký karton
-    detail: 14 × 17 cm, třeba od cereálií
+  - item: 📦 Prázdná krabice od cereálií
+    detail: přední stěna aspoň 17 × 17 cm
   - item: 🟨 Páska a 🟩 lepidlo
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko a ✏️ tužka
-  - item: 📦 Malá krabička
-    detail: vysoká aspoň 7 cm
-  - item: 🧱 2 kostky
+  - item: 🧱 Kostka
     detail: 2 × 2 × 2 cm
 steps:
-  - Rozstřihni šablonu. Podlahu přilep na stůl. Vyrob robota a dveře 12 × 7 cm.
-  - 🟨 Přilep krabičku na zelené pole a sloupek z kostky na červené. Dveře přilep páskou ke krabičce.
+  - ✂️ Vystřihni do krabice dveře 12 × 7 cm. Levý kraj nestříhej, jen ho ohni. To je pant.
+  - Vyrob robota. 🟨 Přilep podlahu na stůl a dům na ni.
   - Tipni si, jestli robot projde. Dej roh kostky na tečku 5 cm a drž ji. Otevři dveře, až se jí dotknou.
   - ✅ Změř průchod od sloupku ke konci dveří a zkus robota. Zavři dveře. Zkus 8 a 11 cm.
 rows: [Tečka, "Projde? Můj tip", Průchod (cm)]
 variants: [5 cm, 8 cm, 11 cm]
-reason: Rovné dveře vedou od pantu k rohu kostky. Kostka blízko pantu je nechá natočit víc, a tak jejich konec dojde dál od sloupku. Vyšel ti tip? Najdi zarážku u dveří doma. Jak daleko je od pantu?
-help: Dítě zvládne stavbu samo. Když se krabička viklá, přidržte ji při lepení. Kostky a lepidlo držte dál od batolat.
+reason: Rovné dveře vedou od pantu k rohu kostky. Kostka blízko pantu je nechá natočit víc, a tak jejich konec dojde dál od sloupku. Vyšel ti tip? Najdi zarážku u dveří doma. Prsty nedávej do mezery.
+help: Dítě zvládne stavbu samo. Pomozte, když se nůžky zaseknou v rohu. Kostku a lepidlo držte dál od batolat.
 challenges:
   child: Přilep robotovi batoh široký 6 cm. Kudy ještě projde?
   teen: Tipni místo na čáře pro průchod 6 cm. Přesuň kostku a změř ho.
 easier: Mladší pomocník vede robota ke dveřím a volá „projde“, nebo „neprojde“.
 next: U dveří záleželo na vzdálenosti od pantu. Na čem záleží u víčka?
-how: 🛠️ Sestav dveře
+how: 🛠️ Sestav dům s dveřmi
 why: 💡 Pochop zarážku
 test: 🧪 Změř průchod
 improve: 🚀 Vylepši průchod
 gap: Šířka dveří
 construction:
   - [
-      "Připrav podlahu",
-      "✂️ Rozstřihni šablonu podle silné čáry. Horní díl je podlaha. 🟨 Přilep její rohy na stůl. Leží hladce? 💡 Bez tiskárny: nakresli čáru zavření 12 cm a 4 cm pod ní druhou. Na druhé označ tečky 5, 8 a 11 cm od pantu, tedy od levého konce. Krabička přijde vlevo od čáry, sloupek 2 mm za její pravý konec. Robota nakresli široký 5 cm.",
+      "Odstřihni chlopně",
+      "Otevři jeden konec prázdné krabice. ✂️ Odstřihni všechny čtyři chlopně podle ohybu. Jednu velkou si nech na robota. Polož krabici na záda, otevřeným koncem k sobě.",
     ]
   - [
-      "Vyrob robota",
-      "✂️ Z dolního dílu nahrubo odstřihni robota. 🟩 Nalep ho na tenký karton. ⏳ Počkej 5 minut. Vystřihni robota podle obrysu. Od ruky k ruce měří 5 cm.",
-    ]
-  - ["Vystřihni dveře", "📏 Narýsuj na tenký karton obdélník 12 × 7 cm. ✂️ Vystřihni ho. Stojí na delší straně rovně?"]
-  - [
-      "Postav zeď",
-      "🟨 Postav krabičku na zelené pole, rohem přesně k začátku přerušované čáry. Přilep ji k podlaze. Na červené pole přilep jednu kostku. To je sloupek.",
+      "Narýsuj dveře",
+      "📏 Na otevřeném kraji odměř zleva 3 cm a dalších 12 cm. Z obou značek narýsuj čáru dlouhou 7 cm od kraje. Nahoře je spoj. Levou čáru přejeď tužkou ještě třikrát a silně, ať se dobře ohne.",
     ]
   - [
-      "Přilep pant",
-      "Postav dveře na přerušovanou čáru mezi krabičku a sloupek. Jednou rukou je drž. 🟨 Druhou přelep spoj s krabičkou svislým proužkem 6 cm. Vznikl pant. Zatáhni dveře k sobě. Jdou otevřít i zavřít?",
+      "Vystřihni dveře",
+      "✂️ Stříhej od kraje po pravé čáře až do rohu. Tam dveře nadzvedni, otoč nůžky a stříhej po horní čáře doleva. U levé čáry zastav. Drží dveře na krabici levým krajem?",
+    ]
+  - [
+      "Ohni pant",
+      "↪️ Přelož dveře doleva až na přední stěnu. Přejeď ohyb třikrát prstem. To je pant. Pusť dveře. Zůstanou samy pootevřené? 💡 Bez tiskárny: na papír narýsuj přerušovanou čáru 12 cm. To jsou zavřené dveře. 4 cm pod ní narýsuj druhou. Na ní označ tečky 5, 8 a 11 cm od levého konce, tedy od pantu. Robota i okno nakresli široké 5 cm.",
+    ]
+  - [
+      "Vyrob robota a okno",
+      "✂️ Rozstřihni šablonu podle silné čáry. 🟩 Nahrubo odstřiženého robota nalep na chlopeň. ⏳ Počkej 5 minut a vystřihni ho. Vystřihni i čtverec a na prázdnou stranu nakresli okno.",
+    ]
+  - [
+      "Postav dům",
+      "🟨 Přilep podlahu na stůl. Postav na ni dům otevřeným koncem dolů. Pant patří k levému konci přerušované čáry. Přilep oba boky k podlaze a okno nad dveře. Zeď vpravo od dveří je sloupek.",
     ]
   - [
       "Otevři dveře ke kostce",
-      "Druhá kostka je zarážka. Polož ji na modré pole 5 cm, rohem na červenou tečku. Prstem ji drž shora. Druhou rukou pomalu otvírej dveře k sobě. Dotkly se rohu? Zastav. U tečky 11 cm se dotknou jen svým krajem, proto otvírej zvlášť pomalu.",
+      "Kostka je zarážka. Polož ji na modré pole 5 cm, rohem na červenou tečku. Prstem ji drž shora. Druhou rukou pomalu otvírej dveře k sobě. Dotkly se rohu? Zastav. U tečky 11 cm se dotknou jen svým krajem, proto otvírej zvlášť pomalu.",
     ]
   - [
       "Změř průchod a pošli robota",
-      "📏 Nulu pravítka přilož k rohu sloupku u přerušované čáry. Přečti centimetry u konce dveří. Drž robota za hlavu a veď ho mezerou břichem napřed, ne bokem. Prošel, aniž by dveře posunul?",
+      "Kostku pořád drž. 📏 Nulu pravítka přilož k rohu sloupku u přerušované čáry. Přečti centimetry u konce dveří. Drž robota za hlavu a veď ho mezerou břichem napřed, ne bokem. Stačí, když mine konec dveří. Prošel, aniž by dveře posunul?",
     ]
 checks:
   - ["Kostka ujela z tečky", "Zavři dveře. Vrať roh kostky na tečku a drž ji pevněji. Dveřmi hýbej pomalu."]
-  - ["Mezi dveřmi a krabičkou je mezera", "Odlep pásku. Přisuň dveře těsně ke krabičce a přelep spoj znovu."]
+  - ["Dveře se vracejí od kostky", "Přelož je znovu až na přední stěnu a přejeď ohyb prstem. Pak pokus opakuj."]
 craft_link: Šablona
-craft_title: Podlaha a robot
-craft_hint: Rozstřihni list podle silné čáry. Horní díl přilep na stůl. Robota z dolního dílu nahrubo odstřihni, nalep na tenký karton a vystřihni. Tečky ukazují, jak daleko od pantu bude roh kostky.
+craft_title: Podlaha, robot a okno
+craft_hint: Rozstřihni list podle silné čáry. Horní díl přilep na stůl. Dům postav na hnědou čáru. Robota nahrubo odstřihni, nalep na chlopeň a vystřihni. Ze čtverce bude okno. Tečky ukazují, jak daleko od pantu je roh kostky.

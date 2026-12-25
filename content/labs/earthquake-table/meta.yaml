@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: earthquake-table
 views:
-  preview: { position: [-40, -33, 33], target: [0, 0, 5.5], scale: 49, size: [1440, 880] }
-  lab: { position: [-40, -33, 33], target: [0, 0, 5.5], scale: 56, size: [1440, 760] }
-minutes: 25
+  preview: { position: [-40, -33, 33], target: [0, -1.5, 5], scale: 55, size: [1440, 880] }
+  lab: { position: [-40, -33, 33], target: [0, -1.5, 5], scale: 61, size: [1440, 760] }
+minutes: 35–65
 age: 7–12
 next: sand-foundation
 difficulty: medium

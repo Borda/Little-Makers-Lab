@@ -21,6 +21,7 @@ Run `make model teddy-picnic-shares` from the repository root. The model checks 
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify the explanation. Redraw the walkthrough.
 - **v1.0** — Introduce *Teddy bear picnic* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [1.5 Divide Whole Numbers, Prealgebra 2e, OpenStax](https://openstax.org/books/prealgebra-2e/pages/1-5-divide-whole-numbers): "We call the 4 cookies that are left over the remainder". Fetched 2026-12-24.

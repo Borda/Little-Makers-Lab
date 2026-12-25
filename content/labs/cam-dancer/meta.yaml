@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: cam-dancer
 views:
   preview: { position: [32, -60, 34], target: [0, 0, 13.4], scale: 49, size: [1440, 930] }
   lab: { position: [30, -64, 31], target: [0, 0, 13.4], scale: 72, size: [1440, 625] }
-minutes: 60
+minutes: 65–110
 age: 10–12
 next: moving-nut
 difficulty: medium

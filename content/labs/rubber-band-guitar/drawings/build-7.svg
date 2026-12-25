@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Glue one side strip along the neck and a piece of the other across its end</title>
+  <path d="M225.0 87.0L102.0 87.0L102.0 46.0L225.0 46.0L225.0 21.4L225.3 18.2L226.2 15.1L227.8 12.3L229.8 9.8L232.3 7.8L235.1 6.2L238.2 5.3L241.4 5.0L266.0 5.0L268.9 5.3L271.7 6.2L274.6 7.5L277.5 9.2L280.4 11.1L283.2 13.1L286.1 14.8L289.0 16.1L291.8 17.0L294.7 17.3L297.6 17.0L300.4 16.1L303.3 14.8L306.2 13.1L309.0 11.1L311.9 9.2L314.8 7.5L317.7 6.2L320.5 5.3L323.4 5.0L348.0 5.0L351.2 5.3L354.3 6.2L357.1 7.8L359.6 9.8L361.6 12.3L363.2 15.1L364.1 18.2L364.4 21.4L364.4 111.6L364.1 114.8L363.2 117.9L361.6 120.7L359.6 123.2L357.1 125.2L354.3 126.8L351.2 127.7L348.0 128.0L323.4 128.0L320.5 127.7L317.7 126.8L314.8 125.5L311.9 123.8L309.0 121.8L306.2 119.9L303.3 118.2L300.4 116.9L297.6 116.0L294.7 115.7L291.8 116.0L289.0 116.9L286.1 118.2L283.2 119.9L280.4 121.8L277.5 123.8L274.6 125.5L271.7 126.8L268.9 127.7L266.0 128.0L241.4 128.0L238.2 127.7L235.1 126.8L232.3 125.2L229.8 123.2L227.8 120.7L226.2 117.9L225.3 114.8L225.0 111.6Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M110.5 49.0L105.0 54.5M121.5 49.0L105.0 65.5M132.5 49.0L105.0 76.5M143.5 49.0L108.5 84.0M154.5 49.0L119.5 84.0M165.5 49.0L130.5 84.0M176.5 49.0L141.5 84.0M187.5 49.0L152.5 84.0M198.5 49.0L163.5 84.0M209.5 49.0L174.5 84.0M220.5 49.0L185.5 84.0M231.5 49.0L196.5 84.0M242.5 49.0L207.5 84.0M246.6 55.9L218.5 84.0M246.6 66.9L229.5 84.0M246.6 77.9L240.5 84.0" fill="none" stroke="#2E9E5B" stroke-width="3"/>
+  <rect x="126.6" y="144" width="123" height="41" rx="0" fill="#F0C48C" stroke="#8F4A26" stroke-width="2.4"/>
+  <rect x="85.6" y="144" width="38" height="65.6" rx="0" fill="#F0C48C" stroke="#8F4A26" stroke-width="2.4"/>
+  <g data-role="dimension">
+    <path d="M127.6 198L249.6 198M127.6 192L127.6 204M249.6 192L249.6 204" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="259.6" y="209" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M74.6 144L74.6 209.6M80.6 144L68.6 144M80.6 209.6L68.6 209.6" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="67.6" y="187" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">8 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M225 34L249.6 34M225 28L225 40M249.6 28L249.6 40" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="258.6" y="44" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+  </g>
+  <path d="M188.1 138L188.1 95M181.9 104.1L188.1 95L194.3 104.1" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M106.1 138L106.1 95M99.89 104.1L106.1 95L112.3 104.1" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-symbol="actions/glue" transform="translate(370 152) scale(0.8 0.8)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
+<path fill="none" d="M11 24L24 11M11 39L39 11M12 53L53 12M25 53L53 25M40 53L53 40" stroke="#3DB574" stroke-width="3.4"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="#FFFFFF"/>
+<path d="M44.4 31.5Q46.5 36 45.3 39A13.5 13.5 0 0 1 22.5 46.5Q33 48.5 39 42.5Q43.2 38 44.4 31.5Z" fill="#CDE6D6"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="none" stroke="#1F6B45"/>
+<path fill="none" d="M23.5 35Q24 31.5 26.4 27.8" stroke="#A9E5C3" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end actions/glue -->
+  </g>
+</svg>

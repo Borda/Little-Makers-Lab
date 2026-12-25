@@ -32,6 +32,7 @@ Run `make model fuzzy-sock-walk` from the repository root. The model checks that
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the adult help. Redraw the walkthrough.
 - **v1.0** — Introduce *Fuzzy sock walk* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [NHS, Lyme disease](https://www.nhs.uk/conditions/lyme-disease/): "Regularly check for ticks on your clothes and skin, and on children and pets after being outdoors." Fetched 2026-12-24.

@@ -1,14 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
-  <title>Floor plate, wheel faces, cab, flags and four track halves</title>
-  <rect x="1" y="1" width="110" height="70" rx="0" fill="#8ED6B0" stroke="#1F6B45" stroke-width="0.45"/>
-  <rect x="13" y="1" width="6" height="70" rx="0" fill="#FFFFFF" stroke="#1F6B45" stroke-width="0.36"/>
-  <path d="M16.00 1.00v70.00" fill="none" stroke="#1F6B45" stroke-width="0.27"/>
-  <rect x="93" y="1" width="6" height="70" rx="0" fill="#FFFFFF" stroke="#1F6B45" stroke-width="0.36"/>
-  <path d="M96.00 1.00v70.00" fill="none" stroke="#1F6B45" stroke-width="0.27"/>
+  <title>Two hull sides, grille, cab, wheel faces, flag and four track halves</title>
   <g data-role="dimension">
     <path d="M119 1H169V51H119Z" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
     <text data-role="measure" x="144" y="28" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 × 5 cm</text>
   </g>
+  <rect x="1" y="1" width="116" height="28" rx="0" fill="#5FC08F" stroke="#1F6B45" stroke-width="0.45"/>
+  <rect x="112" y="1" width="5" height="28" rx="0" fill="#FFD24A" stroke="#8A5A12" stroke-width="0.36"/>
+  <path d="M69 7v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <path d="M63 7v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <path d="M57 7v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <path d="M51 7v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <path d="M45 7v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <circle cx="97" cy="20" r="3" fill="#FFFFFF" stroke="#153449" stroke-width="0.3"/>
+  <path d="M94.6 20h4.8M97 17.6v4.8" fill="none" stroke="#153449" stroke-width="0.45"/>
+  <circle cx="17" cy="20" r="3" fill="#FFFFFF" stroke="#153449" stroke-width="0.3"/>
+  <path d="M14.6 20h4.8M17 17.6v4.8" fill="none" stroke="#153449" stroke-width="0.45"/>
+  <rect x="1" y="31" width="116" height="28" rx="0" fill="#5FC08F" stroke="#1F6B45" stroke-width="0.45"/>
+  <rect x="1" y="31" width="5" height="28" rx="0" fill="#FFD24A" stroke="#8A5A12" stroke-width="0.36"/>
+  <path d="M49 37v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <path d="M55 37v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <path d="M61 37v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <path d="M67 37v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <path d="M73 37v12" fill="none" stroke="#2F8E62" stroke-width="1.1"/>
+  <circle cx="21" cy="50" r="3" fill="#FFFFFF" stroke="#153449" stroke-width="0.3"/>
+  <path d="M18.6 50h4.8M21 47.6v4.8" fill="none" stroke="#153449" stroke-width="0.45"/>
+  <circle cx="101" cy="50" r="3" fill="#FFFFFF" stroke="#153449" stroke-width="0.3"/>
+  <path d="M98.6 50h4.8M101 47.6v4.8" fill="none" stroke="#153449" stroke-width="0.45"/>
+  <rect x="119" y="53.5" width="50" height="28" rx="0" fill="#2F8E62" stroke="#1F6B45" stroke-width="0.45"/>
+  <path d="M133 58.5v18" fill="none" stroke="#153449" stroke-width="1.1"/>
+  <path d="M138.5 58.5v18" fill="none" stroke="#153449" stroke-width="1.1"/>
+  <path d="M144 58.5v18" fill="none" stroke="#153449" stroke-width="1.1"/>
+  <path d="M149.5 58.5v18" fill="none" stroke="#153449" stroke-width="1.1"/>
+  <path d="M155 58.5v18" fill="none" stroke="#153449" stroke-width="1.1"/>
+  <rect x="122" y="63.5" width="8" height="8" rx="0" fill="#FFD24A" stroke="#8A5A12" stroke-width="0.36"/>
+  <rect x="158" y="63.5" width="8" height="8" rx="0" fill="#FFD24A" stroke="#8A5A12" stroke-width="0.36"/>
+  <path d="M24 66h14l6 4l-6 4h-14Z" fill="#EF5742" stroke="#9C2F22" stroke-width="0.45"/>
+  <path d="M32 66v8" fill="none" stroke="#9C2F22" stroke-width="0.36"/>
   <path d="M21.0 82.0L21.0 102.0L5.0 99.0L5.0 85.0Z" fill="#FFFFFF" stroke="#1F6B45" stroke-width="0.45"/>
   <path d="M71.0 82.0L87.0 85.0L87.0 99.0L71.0 102.0Z" fill="#FFFFFF" stroke="#1F6B45" stroke-width="0.45"/>
   <path d="M21.0 142.0L5.0 145.0L5.0 159.0L21.0 162.0Z" fill="#FFFFFF" stroke="#1F6B45" stroke-width="0.45"/>
@@ -53,8 +80,7 @@
   <circle cx="151" cy="130.2" r="3.06" fill="#3F8FD0" stroke="#1F4E86" stroke-width="0.36"/>
   <circle cx="160.353" cy="135.6" r="3.06" fill="#3F8FD0" stroke="#1F4E86" stroke-width="0.36"/>
   <path d="M148.1 141.0H153.9M151.0 138.1V143.9" fill="none" stroke="#153449" stroke-width="0.45"/>
-  <path d="M134.0 60.0L148.0 60.0L154.0 64.0L148.0 68.0L134.0 68.0Z" fill="#EF5742" stroke="#9C2F22" stroke-width="0.45"/>
-  <path d="M142.00 60.00v8.00" fill="none" stroke="#9C2F22" stroke-width="0.36"/>
+  <rect x="4" y="167.5" width="162" height="47" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="0.36"/>
   <rect x="7.5" y="170" width="155" height="8" rx="0" fill="#FFD24A" stroke="#8A5A12" stroke-width="0.45"/>
   <rect x="7.5" y="170" width="12" height="8" rx="0" fill="#FFFFFF" stroke="#8A5A12" stroke-width="0.36"/>
   <path d="M30.50 171.60l3.00 2.40l-3.00 2.40M41.50 171.60l3.00 2.40l-3.00 2.40M52.50 171.60l3.00 2.40l-3.00 2.40M63.50 171.60l3.00 2.40l-3.00 2.40M74.50 171.60l3.00 2.40l-3.00 2.40M107.50 171.60l3.00 2.40l-3.00 2.40M118.50 171.60l3.00 2.40l-3.00 2.40M129.50 171.60l3.00 2.40l-3.00 2.40M140.50 171.60l3.00 2.40l-3.00 2.40M151.50 171.60l3.00 2.40l-3.00 2.40" fill="none" stroke="#E0A528" stroke-width="0.585"/>

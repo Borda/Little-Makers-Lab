@@ -1,22 +1,25 @@
 # ☀️ Solar oven box
 
-Ages 7–12 with an adult, about 90 minutes including two runs of up to 30 minutes. How many minutes does a square of chocolate take to soften inside a shoebox oven, and how many on the same black paper next to it in the sun? The child builds the oven from a shoebox, kitchen foil, black paper and cling film. They carry the oven and an open control square into the sun at the same moment and look at both squares every 5 minutes. A second run without the film shows how much the film alone adds.
+Ages 7–12 with an adult, about 70–130 minutes including two runs of up to 30 minutes. How many minutes does a square of chocolate take to soften inside a shoebox oven, and how many on the same black paper next to it in the sun? The child builds the oven from a shoebox, kitchen foil, black paper and cling film. They carry the oven and an open control square into the sun at the same moment and look at both squares every 5 minutes. A second run without the film shows how much the film alone adds.
 
 The closest lab is [Tmavá a světlá plocha](../dark-surface/README.md) in the same chapter, which compares the colour of the surface under a thermometer. Here the colour stays the same, because both squares lie on black paper. The variable is the trap: the foil lid sends in extra light, the film keeps the warm air in and the cardboard holds the warmth. [Měknutí čokolády](../softening-chocolate/README.md) also softens chocolate, but it heats it with a warm water bath, not with sunlight.
 
 ## 🧪 Family trial
 
-Choose a garden table, terrace or balcony with direct sun and no wind, ideally between late spring and early autumn around midday. Provide a shoebox with its lid (about 32 × 19 × 11 cm), 40 cm of kitchen foil and 40 cm of cling film from 30 cm rolls, two black A4 sheets, tape and three squares of milk chocolate from one bar at room temperature. You also need a clock and a pencil.
+Choose a garden table, terrace or balcony with direct sun and no wind, ideally between late spring and early autumn around midday. Provide a shoebox with its lid (about 32 × 19 × 11 cm), 40 cm of kitchen foil and 40 cm of cling film from 30 cm rolls, two black A4 sheets, a 32 × 6 cm strip of parcel cardboard, tape and three squares of milk chocolate from one bar at room temperature. You also need a clock, a pencil, a ruler and scissors.
 
 1. In the shade, lay the foil shiny side down, put the lid on it flat side down, fold the foil edges over the rim into the lid and tape them, one side after another. The flat side of the lid is now a smooth mirror.
-2. Hold the lid, foil forwards, against the outside of the back wall so that its lower 4 cm overlap the wall. Tape it on with two long strips, one at each corner, running from the rim of the lid along the end wall, so that it stands straight up.
-3. Fold up 3 cm along a long side of one black sheet and lay it on the floor of the box with the folded edge at the front wall. Put one chocolate square in the middle, nearer the lid, and choose an edge to watch.
-4. Stretch the cling film over the opening. Tape it to the front and end walls and tape its back edge onto the foil.
-5. Fold the second black sheet in half and put the second square in its middle. An adult chooses a sunny place out of the wind. Carry the oven and the folded sheet into the sun together and set them side by side, with the lid on the side away from the sun. Note the time.
-6. Every 5 minutes, look at both squares from the side, without lifting the film. Record the minute when the edges of each square first look rounded and glossy. Stop after 30 minutes, or earlier if clouds cover the sun or the wind rises.
-7. Let the oven cool in the shade. The adult peels off the film. Put in the third square and repeat in the same place without the film.
+2. Hold the lid, foil forwards, against the outside of the back wall so that its lower 4 cm overlap the wall. Fix it in the middle with a short piece of tape. Then run one long strip along the whole joint, half on the foil and half on the inside of the wall.
+3. Cut the cardboard strip, as long as the box and 6 cm wide. Fold it into parts of 3, 8, 18 and 3 cm, the first two folds to one side and the last one to the other. Tape the 3 cm end next to the 8 cm part low on the outside of the back wall, so that the 8 cm part lies on the table. Set the lid upright and tape the other end, pointing up, to its back, where a hand reaches it freely.
+4. Fold up 3 cm along a long side of one black sheet and lay it on the floor of the box with the folded edge at the front wall. Put one chocolate square in the middle, nearer the lid, and choose an edge to watch.
+5. Stretch the cling film over the opening. Tape it to the front and end walls and tape its back edge onto the foil.
+6. Fold the second black sheet in half and put the second square in its middle. An adult chooses a sunny place out of the wind. Carry the oven and the folded sheet into the sun together and set them side by side, with the lid on the side away from the sun. Note the time.
+7. Every 5 minutes, look at both squares from the side, without lifting the film. Record the minute when the edges of each square first look rounded and glossy. Stop after 30 minutes, or earlier if clouds cover the sun or the wind rises.
+8. Let the oven cool in the shade. The adult peels off the film. Put in the third square and repeat in the same place without the film.
 
 Keep the same bar, square size, black paper, place and start for each comparison. The oven and the control share the same sun because they start together. The run without the film comes later, so the sun may have moved, and a single run only suggests a difference. Repeat on another day before drawing conclusions.
+
+**Hinge and prop.** The long strip holds the lid along the whole wall instead of at two corners. The lower 4 cm of the lid press against the wall when the wind pushes from the front. The folded strip closes a triangle between the wall, the table and the back of the lid, so it resists a push from either side and widens the base by 8 cm. It sits behind the lid, clear of the film and the light. The child fixes the upright angle last, with the piece of tape on the lid. The adhesive on a hot day, the folds in the cardboard and the hold in a gust need a physical trial.
 
 **Why it warms.** Sunlight passes through the clear film, and the upright foil lid reflects extra light into the box. The black paper absorbs most of that light and warms up, and it warms the air and the chocolate on it. Outside, the wind carries the warmed air away from the control square. Inside, the film keeps the warm air in, and the cardboard walls slow the loss of heat through the sides. A closed car parked in the sun warms in the same way. The card states this cause chain and leaves the minutes for the child to measure.
 
@@ -24,7 +27,7 @@ Keep the same bar, square size, black paper, place and start for each comparison
 
 **Safety.** Never look at the Sun or at its reflection in the foil. The child checks the squares from the side, below the lid. An adult chooses and watches the site, keeps the oven on a steady table and stops the test in wind or when clouds come. The dark inside and the film can get hot, so touch the outside of the box first and let the oven cool in the shade before the film comes off. Check for allergies before using chocolate. Eat a square only if it stayed clean on its paper, and never one that touched the table or the ground. The adult help, heat warning and windless day follow the source above. The rule about looking at the Sun and its reflection is the lab's own precaution.
 
-**Sources.** The build adapts the [pizza box solar oven from Scientific American](https://www.scientificamerican.com/article/sunny-science-build-a-pizza-box-solar-oven/): a foil-lined flap reflects sunlight into the box, black paper absorbs it, and plastic wrap lets light in and holds the heat. The same page advises adult help, caution because the oven can get quite hot, and a warm day without wind. Its s'more softened in about 30 to 35 minutes on a sunny 85 to 90 °F afternoon, which is why the card allows up to 30 minutes per run. This lab uses a shoebox with its lid as the flap, so no cutting is needed. Foil covers only the lid, which keeps the build short. The page also lines the inside with foil, which a family can add as an improvement. Instead of a s'more, the lab compares a square in the oven with an identical open control.
+**Sources.** The build adapts the [pizza box solar oven from Scientific American](https://www.scientificamerican.com/article/sunny-science-build-a-pizza-box-solar-oven/): a foil-lined flap reflects sunlight into the box, black paper absorbs it, and plastic wrap lets light in and holds the heat. The same page advises adult help, caution because the oven can get quite hot, and a warm day without wind. Its s'more softened in about 30 to 35 minutes on a sunny 85 to 90 °F afternoon, which is why the card allows up to 30 minutes per run. This lab uses a shoebox with its lid as the flap, so the only cutting is one straight cardboard strip. Foil covers only the lid, which keeps the build short. The page also lines the inside with foil, which a family can add as an improvement. Instead of a s'more, the lab compares a square in the oven with an identical open control.
 
 **Estimated budget.** Allow about CZK 60–90: CZK 30 for a bar of chocolate and a share of rolls of foil, cling film and tape. Reuse the shoebox and borrow the clock. These are planning estimates, with no purchases or price survey.
 
@@ -32,7 +35,8 @@ Keep the same bar, square size, black paper, place and start for each comparison
 
 The [model](scripts/solar_oven_box.py) reads [centimetres](dimensions.yaml). Running `make model solar-oven-box` measured these values:
 
-- The lid rises 15.6 cm above the rim and overlaps the outside of the back wall by 4 cm.
+- The lid rises 15.6 cm above the rim and overlaps the outside of the back wall by 4 cm. The hinge tape covers the lowest 1 cm of that foil, which the light check does not subtract.
+- The prop's top fold meets the back of the lid 16.28 cm above the table. Its sloping part leans 25.3° from upright and passes 0.95 cm from the lower rim of the lid. Its foot reaches 8 cm behind the box.
 - The A4 sheet fits the floor, and its extra 2.6 cm folds up the front wall. The child folds 3 cm before laying the sheet, a length that is easy to measure, which leaves about 4 mm of floor uncovered.
 - The top of the chocolate square lies 9.97 cm below the film.
 - The cling film overlaps the opening by 4 cm at each end, and by 5.5 cm at the front and on the foil at the back.
@@ -84,6 +88,7 @@ Open limits: the bottle diameters and a straight side of at least 15 cm are assu
 
 ## 📝 Changelog
 
+- **v4.1** — Hold the foil lid with one long tape strip and a folded cardboard prop. Add the cardboard strip, ruler and scissors to the supplies. Set the time to 70–130 minutes and the picture guide to 8 steps.
 - **v4.0** — Add a simpler start and a link to *Softening chocolate*. Set the time to 90 minutes instead of 75. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *Solar oven box* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Bottle trough*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help, adapt the challenges to the new build.

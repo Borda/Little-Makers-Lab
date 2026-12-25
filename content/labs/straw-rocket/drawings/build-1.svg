@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Roll two tubes loosely round a pencil and tape them</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="48" y="82" width="138" height="69" rx="0" fill="#F59A3C" stroke="#9C2F22" stroke-width="2.4"/>
+  <rect x="38" y="144" width="158" height="9" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M196 144L212 148.500L196 153Z" fill="#FFF1D8" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M206 146.800L212 148.500L206 150.200Z" fill="#153449"/>
+  <path d="M48 151H186.0V146Q117.0 137 48 146Z" fill="#DB7A22" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M117 136L117 98M110.8 107.1L117 98L123.2 107.1" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M48 66L186 66M48 60L48 72M186 60L186 72" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="123" y="54" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">12 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M32 82L32 151M38 82L26 82M38 151L26 151" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="60" y="186" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">6 cm</text>
+  </g>
+  <path d="M234.0 90.6H384.0V101.4H234.0A1.8 5.4 0 0 1 234.0 90.6Z" fill="#F59A3C" stroke="#9C2F22" stroke-width="2.4"/>
+  <rect x="235.25" y="98.4188" width="147.5" height="2.15" rx="0" fill="#DB7A22"/>
+  <ellipse cx="384.0" cy="96" rx="1.8" ry="5.4" fill="#9C4A1C" stroke="#9C2F22" stroke-width="2.4"/>
+  <rect x="245.25" y="89.625" width="15" height="12.75" rx="1" fill="#DCE9EF" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="357.75" y="89.625" width="15" height="12.75" rx="1" fill="#DCE9EF" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M234.0 128.6H384.0V139.4H234.0A1.8 5.4 0 0 1 234.0 128.6Z" fill="#F59A3C" stroke="#9C2F22" stroke-width="2.4"/>
+  <rect x="235.25" y="136.419" width="147.5" height="2.15" rx="0" fill="#DB7A22"/>
+  <ellipse cx="384.0" cy="134" rx="1.8" ry="5.4" fill="#9C4A1C" stroke="#9C2F22" stroke-width="2.4"/>
+  <rect x="245.25" y="127.625" width="15" height="12.75" rx="1" fill="#DCE9EF" stroke="#4A6273" stroke-width="1.6"/>
+  <rect x="357.75" y="127.625" width="15" height="12.75" rx="1" fill="#DCE9EF" stroke="#4A6273" stroke-width="1.6"/>
+  <text data-role="count" x="309" y="184" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">2 ×</text>
+</svg>

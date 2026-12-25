@@ -4,13 +4,15 @@ materials:
   - item: 🍝 2 stejné suché těstovinové trubičky
     detail: rovné konce, asi 4 cm, průměr 12–15 mm
   - item: 📦 4 destičky 2 × 1 cm, silné 4 mm
-  - item: 📄 1 list A4, 🟨 lepicí páska
+  - item: 📦 Krabice od cereálií
+    detail: díl 16 × 9 cm
+  - item: 🟨 Lepicí páska
 tools:
-  - item: 📏 Pravítko, ✏️ tužka, 🖊️ fix
-  - item: ✂️ Nůžky na pásku a karton
+  - item: 📏 Pravítko, ✏️ tužka s gumou, 🖊️ fix
+  - item: 🌈 Světlá pastelka, ✂️ nůžky
 steps:
-  - Označ trubičky A a B. Polož je na list s mezerou 1 cm. Slep je na boku směrem k tobě.
-  - Přilep A k listu. U konce B udělej tečku startu. Křížkem tipni, kam konec dojede.
+  - ✂️ Vystřihni karton 16 × 9 cm a nakresli na něj velký prst. Označ trubičky A a B. Polož je do prstu s mezerou 1 cm. Slep je na boku směrem k tobě.
+  - Přilep A ke kartonu. U konce B udělej tečku startu. Křížkem tipni, kam konec dojede.
   - Drž A a zlehka tlač B od sebe s napnutou páskou. Při prvním dotyku přestaň a udělej u konce B tečku. Změř od startu křížek i tečku a zapiš je do tabulky.
   - 🧑 Dospělý nastříhá 4 destičky. Vrať B na start. Slep destičky po dvou na 2 dorazy a připevni je naproti pásce. ✅ Dvakrát znovu tipni, ohni a měř.
 rows: [Provedení, Tip (mm), Cesta (mm)]
@@ -29,16 +31,20 @@ improve: 🚀 Vylepši pokus
 gap: Mezera na startu
 construction:
   - [
+      Nakresli velký prst,
+      "Z krabice od cereálií vystřihni karton 16 × 9 cm. Polož ho potiskem dolů, delší stranou k sobě. Od levého okraje veď fixem dvě čáry dlouhé 10 cm. Jedna je 2 cm a druhá 5 cm nad spodním okrajem. Vpravo je spoj obloukem. To je špička prstu z boku. K dolní čáře u špičky přikresli nehet. Prst vybarvi.",
+    ]
+  - [
       Spoj dvě trubičky,
-      "Polož dvě trubičky na list do jedné přímky. Fixem označ levou A a pravou B. Mezi konci odměř 1 cm. Ustřihni 3 cm pásky. Přilep ji přes mezeru na bok obou trubiček směrem k tobě. Druhý bok nech volný.",
+      "Fixem označ jednu trubičku A, druhou B. Polož je do prstu, půl centimetru nad dolní čáru. A začíná 1 cm od levého okraje, B je vpravo. Mezi konci odměř 1 cm. Ustřihni 3 cm pásky. Přilep ji přes mezeru na bok obou trubiček směrem k tobě. Druhý bok nech volný. Na okraje prstu u mezery nakresli rýhy.",
     ]
   - [
       Vyznač start a tip,
-      "Páskou napříč přilep A k listu blízko jejího vnějšího konce. B nech volnou. Tužkou udělej tečku těsně u středu volného konce B. To je start. Křížkem tipni, kam konec B dojede.",
+      "Páskou napříč přilep A ke kartonu blízko jejího vnějšího konce. B nech volnou. Tužkou udělej tečku těsně u středu volného konce B. To je start. Křížkem tipni, kam konec B dojede. Kresli lehce, ať to jde vygumovat.",
     ]
   - [
       Ohni kloub,
-      "Jedním prstem drž A. Druhým zlehka tlač na bok B u volného konce, směrem od sebe. Páska musí zůstat napnutá. Při prvním dotyku přestaň. U středu konce B udělej tečku a připiš k ní číslo pokusu.",
+      "Jedním prstem drž A. Druhým zlehka tlač na bok B u volného konce, směrem od sebe. Páska musí zůstat napnutá. Přestaň, jakmile B narazí na A nebo na doraz. U středu konce B udělej tečku a připiš k ní číslo pokusu.",
     ]
   - [
       Změř cestu,
@@ -46,11 +52,11 @@ construction:
     ]
   - [
       Vyrob dva dorazy,
-      "🧑 Dospělý ti dá 4 destičky 2 × 1 cm z krabice, silné 4 mm. Polož dvě na sebe a omotej je páskou. Stejně slep druhé dvě. Každý doraz je teď silný asi 8 mm.",
+      "🧑 Dospělý ti dá 4 destičky 2 × 1 cm z krabice od balíku, silné 4 mm. Polož dvě na sebe a omotej je páskou. Stejně slep druhé dvě. Každý doraz je teď silný asi 8 mm.",
     ]
   - [
       Připevni dorazy,
-      "Postav doraz k boku A naproti pásce tak, aby byly shora vidět obě vrstvy. Srovnej ho s koncem A u mezery. Přelep doraz i trubičku kouskem pásky. Druhý doraz přilep stejně k B. Nakresli nový křížek, ohni B a změř cestu. Pak to s dorazy zopakuj.",
+      "Postav doraz k boku A naproti pásce tak, aby byly shora vidět obě vrstvy. Srovnej ho s koncem A u mezery. Přelep doraz i trubičku kouskem pásky. Druhý doraz přilep stejně k B, ale ne ke kartonu. Nakresli nový křížek, ohni B a změř cestu. Pak to s dorazy zopakuj.",
     ]
 checks:
   - [

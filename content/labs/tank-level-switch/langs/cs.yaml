@@ -4,21 +4,23 @@ materials:
   - item: 📄 2 listy čtvrtky A4
     detail: světlý a modrý
     alternative: pevný papír
+  - item: 🔩 1 rozevírací nýtek
+  - item: 🟨 Papírová páska
+    detail: 5 cm
 tools:
-  - item: 📏 Pravítko
-  - item: ✂️ Nůžky
-  - item: 🖊️ Fix
-    alternative: tužka
+  - item: 📏 Pravítko, ✂️ nůžky
+  - item: 🖊️ Fix, ✏️ ostrá tužka
+  - item: 🟩 Lepicí tyčinka, 🟤 plastelína
 steps:
   - Postav nádrž podle obrázků. Do sloupce Můj tip napiš počet zapnutí pro jednu a pro dvě značky.
-  - Přilož proužek s jednou značkou ke stěně bez čísel. Horní hranu hladiny dej k 8. Žeton otoč na 0.
-  - Posouvej hladinu podle modré řady zleva doprava. Pokaždé nastav žeton podle pole vedle její horní hrany. Při otočení z 0 na I zapiš čárku pod Zapnutí.
-  - Vrať hladinu k 8 a žeton na 0. Vyměň proužek za druhý. Přehraj stejnou řadu. V prázdném poli žeton neotáčej. ✅ Spočítej čárky a zapiš rozdíl.
+  - Zavěs proužek s jednou značkou vedle nádrže. Horní hranu vody dej k 8. Páčku otoč na 0.
+  - Posouvej vodu podle modré řady zleva doprava. Pokaždé nastav páčku podle pole vedle horní hrany vody. Při otočení z 0 na I zapiš čárku pod Zapnutí.
+  - Vrať vodu k 8 a páčku na 0. Vyměň proužek za druhý. Přehraj stejnou řadu. V prázdném poli páčku neotáčej. ✅ Spočítej čárky a zapiš rozdíl.
 rows: [Proužek, Můj tip, Zapnutí]
 variants: [1 značka, 2 značky, Rozdíl]
-reason: Vyšel ti tip? U jedné značky stačí malý výkyv a čerpadlo znovu zapne. Mezi dvěma žeton drží poslední stav, takže malé výkyvy nic nezapnou. Stejně může termostat řídit topení.
-help: Ukažte, jak přiložit nulu pravítka k okraji. Nůžky vyberte s kulatou špičkou. Hladinu i žeton posouvá dítě.
-easier: Mladší pomocník hlásí „čerpadlo běží“, když žeton ukáže I.
+reason: Vyšel ti tip? U jedné značky stačí malý výkyv a čerpadlo znovu zapne. Mezi dvěma páčka drží poslední stav, takže malé výkyvy nic nezapnou. Stejně může termostat řídit topení.
+help: Tužkou propíchněte dírku nad plastelínou. Nůžky vyberte s kulatou špičkou. Nýtek a plastelínu držte dál od batolat.
+easier: Mladší pomocník hlásí „čerpadlo běží“, když páčka ukáže I.
 next: Umí si papír zapamatovat i počet náklonů?
 challenges:
   child: Začni znovu od 8 a 0. Tipni rozdíl pro dvě řady za sebou. Přehraj je s každým proužkem.
@@ -29,20 +31,24 @@ test: 🧪 Porovnej zapnutí
 improve: 🚀 Změň zkoušku
 gap: Rozestup dílků
 construction:
-  - - Nakresli nádrž
-    - Ze světlé čtvrtky vystřihni podložku 14 × 11 cm. Nakresli dno nádrže 1 cm nad spodním okrajem. Začni 3 cm od levého okraje a dno udělej 8 cm dlouhé. Z obou konců dna veď nahoru stěnu vysokou 9 cm.
-  - - Nakresli stupnici
-    - Přilož pravítko k levé stěně nulou na dno. Udělej čárku na každém centimetru od 0 do 9. Vedle stěny napiš jen čísla 0, 2, 4, 6 a 8.
-  - - Připrav dva proužky
-    - Ze světlé čtvrtky vystřihni dva proužky 2 × 9 cm. Na první nakresli jednu značku 5 cm od spodního konce. Na druhý nakresli dvě značky, 3 cm a 7 cm od spodního konce.
-  - - Napiš pole
-    - Na obou proužcích napiš do spodního pole I a do horního pole 0. Pole mezi dvěma značkami nech prázdné.
-  - - Připrav hladinu a žeton
-    - Z modré čtvrtky vystřihni hladinu 7 × 1 cm. Ze světlé vystřihni žeton 2 × 2 cm. Na jednu stranu napiš 0 (čerpadlo stojí), na druhou I (čerpadlo běží).
+  - - Nastříhej a přelož kartu
+    - Světlou čtvrtku polož delší stranou k sobě. Shora odměř 15 cm a odstřihni celý široký díl. Ze zbytku nastříhej tři pásky široké 2 cm. Dva zkrať na 15 cm, to jsou proužky. Třetí rozstřihni na kusy 14 cm, 5 cm a 4 cm. Široký díl přelož napůl, levou půlku na pravou. Ohyb přejeď prstem a nech ho vlevo.
+  - - Nakresli nádrž a stupnici
+    - Kresli jen na horní vrstvu. Dno nádrže je 4 cm nad spodním okrajem. Začni 3 cm od ohybu a dno udělej 6 cm dlouhé. Z obou konců dna veď stěnu až k hornímu okraji. K levé stěně přilož pravítko nulou na dno. Udělej čárku na každém centimetru od 0 do 9. Vlevo napiš čísla 0, 2, 4, 6 a 8. Udělej tečku pro páčku 13 cm od ohybu a 8 cm nad spodním okrajem.
+  - - Vystřihni otvor
+    - Kartu rozevři kresbou nahoru. Stříhej jen půlku s kresbou. Od horního okraje střihni po obou stěnách až ke dnu. Volný kus ohni k sobě a odstřihni ho podle dna. Zbyl kolem otvoru celý okraj vlevo, vpravo i dole?
+  - - Vlož vodu a spoj stěny
+    - Z modré čtvrtky vystřihni vodu 10 × 16 cm a vložku širokou 45 mm a dlouhou 15 cm. Kartu rozevři kresbou dolů. Vložku přilep ke kraji půlky bez otvoru, co nejdál od ohybu. Vršek vložky natři lepidlem. Kartu zavři a ⏳ minutu tiskni. Kusem 14 cm spoj obě stěny nahoře. Lepidlo dej jen tam, kde leží na kartě, ne nad otvor. Zdola zasuň vodu, užší stranou napřed. Jezdí volně nahoru a dolů?
+  - - Zavěs proužek
+    - Oběma proužkům ohni horní 2 cm dozadu jako háček. Jeden zavěs za horní okraj, těsně vpravo od otvoru. Přes jeho dolní konec polož kus 5 cm. Přilep jen 1 cm na každém kraji kusu. Jde proužek vytáhnout?
+  - - Připevni páčku čerpadla
+    - Kus 4 cm je páčka. Jeden konec zastřihni do špičky a páčku vybarvi. Vodu vytáhni. Páčku polož na tečku špičkou nahoru, rovný konec 1 cm pod tečku. 🧑 Dospělý dá pod kartu plastelínu a tužkou propíchne páčku i kartu v tečce. Prostrč nýtek shora. Vzadu rozevři nožky a přelep je. Nad špičku napiš 0. Páčku otoč doprava dolů a pod špičku napiš I.
+  - - Nakresli značky a pole
+    - Zasuň vodu zpátky a dej její horní hranu k 5. Přilož k hraně pravítko a nakresli podle něj značku na proužek. Vyměň proužek za druhý. Stejně na něj nakresli značku u 3 a pak u 7. Oběma napiš do spodního pole I a do horního 0. Pole mezi dvěma značkami nech prázdné.
   - - Nauč se řídit čerpadlo
-    - Najdi pole vedle horní hrany hladiny. U pole 0 otoč žeton na 0. U pole I ho otoč na I. U prázdného pole nech žeton tak, jak leží. Vyzkoušej si všechna tři pole.
+    - Najdi pole vedle horní hrany vody. U pole 0 otoč páčku na 0, čerpadlo stojí. U pole I ji otoč na I, čerpadlo běží. U prázdného pole nech páčku, jak je. Vyzkoušej si všechna tři pole.
 checks:
-  - - Číslo ukazuje spodní hrana
-    - Posuň hladinu dolů. K číslu patří její horní hrana.
-  - - Značka neleží uprostřed mezi 4 a 6
-    - Posuň proužek dolů, až jeho spodní konec leží na dně nádrže.
+  - - Značka neleží mezi 4 a 6
+    - Zatlač proužek dolů, až jeho ohyb sedí na horním okraji.
+  - - Páčka sama uhne od 0 nebo I
+    - Otoč kartu. Nožky nýtku přitiskni naplocho a znovu je přelep.

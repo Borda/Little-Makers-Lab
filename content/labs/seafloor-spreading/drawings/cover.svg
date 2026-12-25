@@ -1,22 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
-  <title>A paper ridge with two striped strips</title>
-  <rect x="0" y="0" width="720" height="300" rx="12" fill="#B9CDD5"/>
-  <path d="M80.8 266.8L309.6 218.8L538.4 266.8Z" fill="#C3D6DE" stroke="#1F4E86" stroke-width="3"/>
-  <path d="M309.6 218.8L80.8 266.8L181.6 65.2L410.4 17.2Z" fill="#77BAD0" stroke="#1F4E86" stroke-width="3"/>
-  <path d="M309.6 218.8L538.4 266.8L639.2 65.2L410.4 17.2Z" fill="#58A7C7" stroke="#1F4E86" stroke-width="3"/>
-  <path d="M341.8 143.3L354.2 143.3L378.2 95.3L365.8 95.3Z" fill="#153449" stroke="#153449" stroke-width="1"/>
-  <path d="M313.4 145.0L282.6 151.4L301.8 113.0L332.6 106.6Z" fill="#C6ABE6" stroke="#4A6273" stroke-width="2.2"/>
-  <text data-role="part" x="307.611" y="142.67" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">1</text>
-  <path d="M344.2 138.5L313.4 145.0L332.6 106.6L363.4 100.1Z" fill="#F08F70" stroke="#4A6273" stroke-width="2.2"/>
-  <text data-role="part" x="338.428" y="136.205" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">2</text>
-  <path d="M344.2 138.5L344.2 138.5L363.4 100.1L363.4 100.1Z" fill="#FAC151" stroke="#4A6273" stroke-width="2.2"/>
-  <path d="M387.4 145.0L418.2 151.4L437.4 113.0L406.6 106.6Z" fill="#C6ABE6" stroke="#4A6273" stroke-width="2.2"/>
-  <text data-role="part" x="412.389" y="142.67" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">1</text>
-  <path d="M356.6 138.5L387.4 145.0L406.6 106.6L375.8 100.1Z" fill="#F08F70" stroke="#4A6273" stroke-width="2.2"/>
-  <text data-role="part" x="381.572" y="136.205" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="38">2</text>
-  <path d="M356.6 138.5L356.6 138.5L375.8 100.1L375.8 100.1Z" fill="#FAC151" stroke="#4A6273" stroke-width="2.2"/>
-  <path d="M187.2 89.8L151.2 94.0L161.7 72.9L197.8 68.7Z" fill="#F6DE9B" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M604.8 89.8L640.8 94.0L651.4 72.9L615.3 68.7Z" fill="#F6DE9B" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M104.7 254.9L68.6 259.1L79.2 238.0L115.2 233.8Z" fill="#F6DE9B" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M522.2 254.9L558.3 259.1L568.8 238.0L532.8 233.8Z" fill="#F6DE9B" stroke="#8A5A12" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" stroke-linecap="round" stroke-linejoin="round">
+  <title>A shoebox with a blue lid, two numbered strips in its slit and a drawing of hot rock</title>
+  <rect x="0" y="0" width="720" height="320" rx="14" fill="#DDE8EC" data-map="hide"/>
+  <path d="M120 308L596 308L668 214L192 214Z" fill="#C3D0D4" data-map="hide"/>
+  <path d="M527.0 289.6L596.0 166.3L596.0 15.7L527.0 138.9Z" fill="#C48A54" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M116.0 289.6L527.0 289.6L527.0 138.9L116.0 138.9Z" fill="#DDAE76" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M184.5 266.4L458.5 266.4L458.5 184.2L184.5 184.2Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M253.0 266.4L266.1 258.1L277.4 249.9L286.9 241.7L294.6 233.5L300.7 225.3L305.4 217.0L308.6 208.8L310.6 200.6L311.7 192.4L311.9 184.2L331.1 184.2L331.3 192.4L332.3 200.6L334.3 208.8L337.6 217.0L342.2 225.3L348.4 233.5L356.1 241.7L365.5 249.9L376.8 258.1L390.0 266.4Z" fill="#F4874B" stroke="#A8431A" stroke-width="1.6"/>
+  <path d="M530.9 182.8L603.0 54.0L603.0 10.2L530.9 139.0Z" fill="#C48A54" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M109.0 182.8L530.9 182.8L530.9 139.0L109.0 139.0Z" fill="#DDAE76" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M109.0 139.0L530.9 139.0L603.0 10.2L181.1 10.2Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M117.9 137.6L523.5 137.6L594.1 11.5L188.5 11.5Z" fill="#77BAD0" stroke="#1F4E86" stroke-width="1.6"/>
+  <path d="M340.9 91.7L351.9 91.7L371.1 57.4L360.1 57.4Z" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <path d="M315.4 88.3L342.8 88.3L358.2 60.9L330.8 60.9Z" fill="#C6ABE6" stroke="#4A6273" stroke-width="1.8"/>
+  <text data-role="part" x="336.82" y="87.52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">1</text>
+  <path d="M315.4 88.3L330.8 60.9L322.6 34.8L307.2 62.2Z" fill="#F4F1E6" stroke="#4A6273" stroke-width="2"/>
+  <path d="M353.8 88.3L381.2 88.3L396.6 60.9L369.2 60.9Z" fill="#C6ABE6" stroke="#4A6273" stroke-width="1.8"/>
+  <text data-role="part" x="375.18" y="87.52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">1</text>
+  <path d="M381.2 88.3L396.6 60.9L404.8 34.8L389.4 62.2Z" fill="#F4F1E6" stroke="#4A6273" stroke-width="2"/>
 </svg>

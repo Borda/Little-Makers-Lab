@@ -5,7 +5,7 @@ materials:
     detail: for 4 strips 6 × 16 cm
   - item: 📦 Card 7 × 6 cm
   - item: 🟨 Masking tape
-    detail: 6 pieces, 8 cm each
+    detail: 6 pieces, 8 cm each, 4 extra
 tools:
   - item: 🧱 Light wooden block
     detail: about 3 cm on a side
@@ -14,9 +14,9 @@ tools:
   - item: ✏️ Pencil
 steps:
   - Cut out the strips and fold 3 concertinas. Each has 3 peaks and 2 feet.
-  - Tape one down with its feet 6 cm apart. Lay the card on it and measure its height.
+  - Tape one down with its feet 6 cm apart. Lay the card on it, measure its height and note it above the results table.
   - Guess the height after landing. First set the block down. Next drop it 5 cm above the table, then 8 cm.
-  - ✅ Leave the block there and note the card’s height in mm. How do the folds look? Then clear it all away and tape down a new concertina. If the block misses, stop and straighten the card.
+  - ✅ Leave the block there and note the card’s height in mm. How far did it sink? How do the folds look? Clear it all away and tape down a new concertina. If the block misses, stop and straighten the card.
 rows: [Block, Guess (mm), Card height (mm)]
 variants: ["set down", "from 5 cm", "from 8 cm"]
 reason: The block bends the folds, so it takes longer to stop. It lands more gently than on a hard table. Was your guess close? Crumpled paper protects parcels the same way.
@@ -54,7 +54,7 @@ construction:
     ]
   - [
       "Measure the height",
-      "Stand the ruler with its zero on the table, right beside the card. Bend down until your eyes are level with the card. Read how many mm it is from the table to the top of the card.",
+      "Stand the ruler with its zero on the table, right beside the card. Bend down until your eyes are level with the card. Read how many mm it is from the table to the top of the card. Write this first height above the results table.",
     ]
   - [
       "Let the block go",
@@ -67,5 +67,5 @@ checks:
     ]
   - [
       "The block fell off",
-      "Do not write this drop down. Straighten the card. Swap a squashed concertina for the spare and hold the block above the middle.",
+      "Do not write this drop down. Straighten the card. Swap a squashed concertina for the spare, stick it down with new tape and hold the block above the middle.",
     ]

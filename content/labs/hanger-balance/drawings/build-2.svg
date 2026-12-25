@@ -1,11 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut two strings, fold each in half and colour the middle</title>
+  <title>Cut two strings, mark 4 cm from each end, lay mark on mark and colour the bend</title>
   <g data-role="dimension">
     <path d="M40 46L326 46M40 40L40 52M326 40L326 52" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="183" y="32" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">26 cm</text>
+    <text data-role="measure" x="183" y="32" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">32 cm</text>
   </g>
   <path d="M40 72H326" fill="none" stroke="#066E69" stroke-width="5"/>
-  <g data-symbol="hands/cut" transform="translate(326 72) rotate(0) scale(-0.807 0.807)">
+  <path d="M75.8 65V79M290.2 65V79" fill="none" stroke="#BC3B25" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M40 92L75.75 92M40 86L40 98M75.75 86L75.75 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="62" y="121" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">4 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M290.2 92L326 92M290.2 86L290.2 98M326 86L326 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="300" y="121" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">4 cm</text>
+  </g>
+  <g data-symbol="hands/cut" transform="translate(326 72) scale(-0.807 0.807)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -41,10 +50,11 @@
 </g>
 <!-- end hands/cut -->
   </g>
-  <path d="M183 88L183 118M189.2 108.9L183 118L176.8 108.9" fill="none" stroke="#066E69" stroke-width="5"/>
-  <path d="M290 150H120Q98 150 98 163T120 176H290" fill="none" stroke="#066E69" stroke-width="5"/>
-  <path d="M99 156Q97 163 99 170" fill="none" stroke="#BC3B25" stroke-width="9"/>
-  <g data-symbol="supplies/coloured-pencils" transform="translate(58 163) rotate(90) scale(0.9 0.9)">
+  <path d="M183 90L183 122M189.2 112.9L183 122L176.8 112.9" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M290 158H120Q98 158 98 171T120 184H290" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M99 164Q97 171 99 178" fill="none" stroke="#BC3B25" stroke-width="9"/>
+  <path d="M254.2 151V165M254.2 177V191" fill="none" stroke="#BC3B25" stroke-width="5"/>
+  <g data-symbol="supplies/coloured-pencils" transform="translate(58 171) rotate(90) scale(0.9 0.9)">
 <g transform="translate(-32 -6)">
 <g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <path d="M7 27.5L14 10L21 27.5V30.5H7Z" fill="#FFF1D8" stroke="#8A5A12"/>
@@ -69,5 +79,5 @@
 </g>
 <!-- end supplies/coloured-pencils -->
   </g>
-  <text data-role="count" x="350" y="176" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">2×</text>
+  <text data-role="count" x="350" y="184" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="30">2×</text>
 </svg>

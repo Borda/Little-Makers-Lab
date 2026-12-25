@@ -1,4 +1,4 @@
-# Centimetres. A 1.5 l PET bottle wound with clear tubing rests in a bowl on a tray, top end over a catch box with a card triangle behind it; a cup measures the catch.
+# Centimetres. A 1.5 l PET bottle wound with clear tubing rests its base in a bowl and its neck in the notch of a milk carton tower. A crank grips the cap, a second carton catches the water and a cup measures it.
 bottle_radius: 4.5
 foot: 0.7
 wall_start: 2
@@ -15,9 +15,12 @@ first_dot: 3
 pitch: 4
 turns: 4
 tail: 1
-tape_length: 18
+# Four strips run along the windings. Two closed rings cover their ends and leave both tube mouths free.
+tape_length: 14
+start_tape: 5
+ring_length: 34
+ring_centres: [5, 17]
 tape_width: 1.9
-tilt: 35
 turns_per_test: 20
 
 # The bowl stands on the tray floor; the bottle base touches the bowl floor 4 cm from its far edge.
@@ -31,11 +34,25 @@ cup_radius_top: 3.6
 cup_radius_bottom: 2.8
 cup_height: 9
 cup_gap: 0.5
-catch: [16, 12]
-catch_height: 6
-# The card triangle taped upright to the far side of the box shows the tilt.
-guide: [14, 9.8]
 drip_sweep: 60
 tray: [44, 28]
 tray_rim: 2
 clearance: 1
+
+# One carton lies on its narrow long side and is cut down to a trough between the bowl and the tower.
+carton: [9.5, 6.5, 19.5]
+carton_wall: 0.12
+trough_height: 6
+tower_gap: 0.2
+# The other carton stands as the tower. The notch height sets the tilt, the sides slope to the low wall.
+notch_height: 17.5
+notch_width: 3
+low_wall: 10
+ballast_depth: 8
+
+# Two flat sticks grip the cap from both sides, a peg joins their far ends and serves as the handle.
+stick: [11, 1, 0.2]
+peg: [7.2, 1, 1.2]
+crank_radius: 7.5
+short_end: 2.8
+crank_angle: 35

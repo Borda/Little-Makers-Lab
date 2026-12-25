@@ -1,17 +1,18 @@
-version: v3.0
+version: v4.0
 model: moving-nut
 views:
-  preview: { position: [-2.6, -13, 9], target: [0.5, -0.6, 0.9], scale: 12, size: [1440, 625] }
-  lab: { position: [-2.6, -13, 9], target: [0.5, -0.6, 0.9], scale: 12, size: [1440, 625] }
-minutes: 20
+  preview: { position: [5.2, -13, 8.2], target: [1.45, -0.1, 0.75], scale: 12, size: [1440, 700] }
+  lab: { position: [5.2, -13, 8.2], target: [1.45, -0.1, 0.75], scale: 12, size: [1440, 700] }
+minutes: 30–60
 age: 7–12
 next: cardboard-wedge
-difficulty: easy
+difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
 caption: 10 mm
 comparison: drawings/travel.svg
+craft: drawings/craft.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }
   - { image: drawings/fault-2.svg }

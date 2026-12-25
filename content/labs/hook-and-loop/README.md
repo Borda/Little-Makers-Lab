@@ -29,6 +29,7 @@ The colours distinguish textures. The backing thickness and fibre profiles are i
 
 ## 📝 Changelog
 
+- **v4.1** — Correct the English wording of the table, the challenges and steps 2, 3 and 4. Redraw the walkthrough.
 - **v4.0** — Add a simpler start and a link to *Zip under a magnifying glass*. Redraw the illustrations in the shared style. Revise the steps, supplies and explanation.
 - **v3.0** — Add family play and discovery tasks to *Hooks and loops* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.

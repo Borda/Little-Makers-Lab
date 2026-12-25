@@ -6,14 +6,14 @@ materials:
 tools:
   - item: 🚲 Odrážedlo nebo kolo
     detail: tvoje vlastní
-  - item: 🪖 Přilba a 👟 pevné zavřené boty
+  - item: 🪖 Přilba, 👟 pevné zavřené boty, ✏️ tužka
   - item: 📏 Metr 5 m a 🍼 4 prázdné lahve
     alternative: 4 boty
 steps:
   - 🧑 S dospělým najdi rovné suché místo bez aut a lidí. Nasaď si přilbu a zapni ji.
-  - 🧑 Dospělý odměří 📏 5 m na asfaltu i trávě. Asfalt označ 🖍️ dvěma čarami, trávu 🍼 lahvemi. Metr ukliď.
+  - 🧑 Dospělý odměří 📏 5 m na asfaltu i trávě. Asfalt označ 🤍 dvěma čarami, trávu 🍼 lahvemi. Metr ukliď. Do tabulky zapiš tři tipy v krocích pata–špička.
   - Přední kolo dej na start. Odraz se 3× a zvedni nohy. Na druhé čáře brzdi nohama, na kole jemně zadní brzdou.
-  - K přednímu kolu polož křídu. Od čáry k ní jdi pata–špička a počítej kroky. Pak jeď na trávě a znovu na asfaltu.
+  - K přednímu kolu polož křídu. Od čáry k ní jdi pata–špička, kroky spočítej a zapiš. Pak jeď na trávě a znovu na asfaltu.
 rows: [Jízda, Můj tip, Dojezd (kroky)]
 variants: [Asfalt, Tráva, Asfalt znovu]
 reason: Boty (na kole brzda) se třou a berou ti rychlost. Na trávě kola brzdí i měkká zem. Vyšel ti tip? Zkus tlačit kočárek pískem.
@@ -40,7 +40,7 @@ construction:
     ]
   - [
       "Označ start a čáru brzdy",
-      "Na asfaltu nakresli 🖍️ čáru u obou konců metru. Na trávě křída není vidět. Tam postav 🍼 lahve, dvě ke startu a dvě k čáře brzdy. Projedeš mezi nimi? Metr před jízdou ukliď a křídu si dej do kapsy.",
+      "Na asfaltu nakresli 🤍 křídou čáru u obou konců metru. Na trávě křída není vidět. Tam postav 🍼 lahve, dvě ke startu a dvě k čáře brzdy. Projedeš mezi nimi? Metr před jízdou ukliď a křídu si dej do kapsy. Kolik kroků pata–špička za čárou brzdy zastavíš? Zapiš tip pro každou jízdu do tabulky.",
     ]
   - [
       "Rozjeď se",
@@ -56,7 +56,7 @@ construction:
     ]
   - [
       "Spočítej kroky",
-      "Postav patu na čáru brzdy. Druhou patu dej těsně před špičku. Takhle jdi ke křídě a počítej. Skonči krokem, který ke křídě dosáhne. Počet zapiš. Pak jeď na trávě a potom znovu na asfaltu.",
+      "Postav patu na čáru brzdy. Druhou patu dej těsně před špičku. Takhle jdi ke křídě a počítej. Skonči krokem, který ke křídě dosáhne. Počet zapiš do tabulky vedle tipu. Pak jeď na trávě a potom znovu na asfaltu.",
     ]
 checks:
   - ["Zastavíš už před čárou", "Posuň start blíž, třeba na 3 m. Na asfaltu i na trávě stejně."]

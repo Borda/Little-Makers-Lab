@@ -46,6 +46,7 @@ The checks establish static fit. How long the discs take to rise under a househo
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 3. Correct the English wording of the supplies.
 - **v3.0** — Add a simpler start and a link to *Window into the canopy*. Set the suggested age to 10–12 instead of 9–12. Set the time to 75 minutes instead of 60. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Leaf discs in the light* and revise the trial instructions.
 - **v1.0** — Replace inaccessible sources for *Leaf discs in the light* and update the supporting notes.

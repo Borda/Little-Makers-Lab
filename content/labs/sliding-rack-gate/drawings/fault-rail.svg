@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 104" stroke-linecap="round" stroke-linejoin="round">
   <title>The slanted rail squeezes the slider</title>
+  <g transform="translate(0 104) scale(1 -1)">
   <path d="M5 98.08L315 98.08L315 21.2L5 21.2Z" fill="#D3A468" stroke="#8F4A26" stroke-width="2.4"/>
   <path d="M5 58.15L315 58.15L315 21.2L5 21.2Z" fill="#F0D5A6" stroke="#8F4A26" stroke-width="2.4"/>
   <path d="M5 73.28L315 64.6L315 86.92L5 95.6Z" fill="#F0D5A6" stroke="#8F4A26" stroke-width="2.4"/>
   <path d="M67 70.18L197.2 70.18L197.2 58.4L67 58.4Z" fill="#E4B878" stroke="#8F4A26" stroke-width="2.4"/>
   <path d="M205.9 50.36L231.9 76.36M231.9 50.36L205.9 76.36" fill="none" stroke="#BC3B25" stroke-width="6"/>
   <path d="M110.4 64.29L147.6 64.29M138.5 58.08L147.6 64.29L138.5 70.5" fill="none" stroke="#BC3B25" stroke-width="5"/>
+  </g>
 </svg>

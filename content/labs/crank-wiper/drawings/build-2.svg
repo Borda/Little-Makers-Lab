@@ -1,19 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226" stroke-linecap="round" stroke-linejoin="round">
-  <title>Glue the angle scale with its cross on B and its edge on the line</title>
-  <path d="M200.0 207.0L398.0 207.0L398.0 63.0L200.0 63.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
-  <path d="M200.0 171.0H398.0" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M250.4 171.0H257.6M254.0 167.4V174.6" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M344.00 171.00L266.13 137.94A84.6 84.6 0 0 1 382.70 95.77L382.70 171.00Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
-  <path d="M285.54 137.25A67.5 67.5 0 0 1 367.09 107.57" fill="none" stroke="#153449" stroke-width="1.5"/>
-  <path d="M365.55 111.80L367.09 107.57M354.94 108.96L355.72 104.53M344.00 108.00L344.00 103.50M333.06 108.96L332.28 104.53M322.45 111.80L320.91 107.57M312.50 116.44L310.25 112.54M303.50 122.74L300.61 119.29M295.74 130.50L292.29 127.61M289.44 139.50L285.54 137.25" fill="none" stroke="#153449" stroke-width="1.5"/>
-  <path d="M340.4 171.0H347.6M344.0 167.4V174.6" fill="none" stroke="#153449" stroke-width="2"/>
-  <text data-role="part" x="254" y="160" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
-  <text data-role="part" x="370" y="199" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
-  <path d="M92.00 150.00L17.59 118.41A80.84 80.84 0 0 1 128.98 78.11L128.98 150.00Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.6"/>
-  <path d="M36.14 117.75A64.5 64.5 0 0 1 114.06 89.39" fill="none" stroke="#153449" stroke-width="1.5"/>
-  <path d="M112.59 93.43L114.06 89.39M102.45 90.71L103.20 86.48M92.00 89.80L92.00 85.50M81.55 90.71L80.80 86.48M71.41 93.43L69.94 89.39M61.90 97.87L59.75 94.14M53.30 103.88L50.54 100.59M45.88 111.30L42.59 108.54M39.87 119.90L36.14 117.75" fill="none" stroke="#153449" stroke-width="1.5"/>
-  <path d="M88.6 150.0H95.4M92.0 146.6V153.4" fill="none" stroke="#153449" stroke-width="2"/>
-  <g data-symbol="actions/glue" transform="translate(38 40) scale(0.8 0.8)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 204" stroke-linecap="round" stroke-linejoin="round">
+  <title>Glue the windscreen with its lower edge on the line</title>
+  <path d="M6.0 150.0L134.0 150.0L121.2 74.8L18.8 74.8Z" fill="#E3F0F8" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M50.0 120.0A60.0 60.0 0 0 1 117.5 92.0M117.0 94.0L117.5 92.0M111.7 94.9L112.4 90.9M107.1 92.2L107.2 90.2M102.0 94.0L102.0 90.0M96.9 92.2L96.8 90.2M92.3 94.9L91.6 90.9M87.0 94.0L86.5 92.0M82.8 97.4L81.5 93.6M77.5 97.4L76.6 95.6M74.0 101.5L72.0 98.0M68.7 102.5L67.6 100.9M66.0 107.1L63.4 104.0M61.0 109.0L59.6 107.6M59.1 114.0L56.0 111.4M54.5 116.7L52.9 115.6M53.5 122.0L50.0 120.0" fill="none" stroke="#153449" stroke-width="1.2"/>
+  <path d="M18.8 150.0H25.2M22.0 146.8V153.2" fill="none" stroke="#153449" stroke-width="1.4"/>
+  <path d="M98.8 150.0H105.2M102.0 146.8V153.2" fill="none" stroke="#153449" stroke-width="1.4"/>
+  <text data-role="part" x="22" y="140" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <text data-role="part" x="102" y="140" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
+  <g data-symbol="actions/glue" transform="translate(34 34) scale(0.8 0.8)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <g>
 <path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
@@ -26,9 +19,24 @@
 </g>
 <!-- end actions/glue -->
   </g>
-  <path d="M146 110L186 110M176.9 103.8L186 110L176.9 116.2" fill="none" stroke="#066E69" stroke-width="5"/>
-  <g>
-    <circle cx="344" cy="171" r="11" fill="none" stroke="#FFFFFF" stroke-width="7"/>
-    <circle cx="344" cy="171" r="11" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M360.5 24.0L378.5 114.0L392.0 114.0L392.0 195.0L360.5 195.0L360.5 181.5L225.5 181.5L225.5 195.0L194.0 195.0L194.0 114.0L207.5 114.0L225.5 24.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="1.8"/>
+  <circle cx="219.2" cy="156.3" r="11.25" fill="#FFE27A" stroke="#153449" stroke-width="1.8"/>
+  <rect x="194" y="181.5" width="31.5" height="13.5" rx="0" fill="#4A6273" stroke="#153449" stroke-width="1.8"/>
+  <circle cx="366.8" cy="156.3" r="11.25" fill="#FFE27A" stroke="#153449" stroke-width="1.8"/>
+  <rect x="360.5" y="181.5" width="31.5" height="13.5" rx="0" fill="#4A6273" stroke="#153449" stroke-width="1.8"/>
+  <path d="M252.5 149.1L333.5 149.1" fill="none" stroke="#153449" stroke-width="1.8"/>
+  <path d="M252.5 155.4L333.5 155.4" fill="none" stroke="#153449" stroke-width="1.8"/>
+  <path d="M252.5 161.7L333.5 161.7" fill="none" stroke="#153449" stroke-width="1.8"/>
+  <path d="M194.0 114.0L392.0 114.0" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M221.0 114.0L365.0 114.0L350.6 29.4L235.4 29.4Z" fill="#E3F0F8" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M270.5 80.2A67.5 67.5 0 0 1 346.5 48.8M345.9 51.0L346.5 48.8M339.9 52.0L340.7 47.5M334.7 49.0L334.9 46.8M329.0 51.0L329.0 46.5M323.3 49.0L323.1 46.8M318.1 52.0L317.3 47.5M312.1 51.0L311.5 48.8M307.5 54.8L305.9 50.6M301.4 54.9L300.5 52.8M297.5 59.4L295.2 55.5M291.6 60.6L290.3 58.7M288.5 65.7L285.6 62.3M282.9 67.9L281.3 66.3M280.7 73.5L277.3 70.6M275.6 76.6L273.7 75.3M274.4 82.5L270.5 80.2" fill="none" stroke="#153449" stroke-width="1.35"/>
+  <path d="M235.4 114.0H242.6M239.0 110.4V117.6" fill="none" stroke="#153449" stroke-width="1.44"/>
+  <path d="M325.4 114.0H332.6M329.0 110.4V117.6" fill="none" stroke="#153449" stroke-width="1.44"/>
+  <text data-role="part" x="239" y="105" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <text data-role="part" x="329" y="105" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
+  <path d="M146 112L184 112M174.9 105.8L184 112L174.9 118.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M194 125L221 125M194 119L194 131M221 119L221 131" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="228" y="138" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">3 cm</text>
   </g>
 </svg>

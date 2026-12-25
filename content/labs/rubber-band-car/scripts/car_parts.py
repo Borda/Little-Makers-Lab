@@ -1,8 +1,8 @@
 """Draw the car parts that depend on the workshop measurements.
 
 Purpose: Keep the tracing sheet and assembly views aligned with the geometry.
-Scope: Use centimetres from the prepared geometry and draw in millimetres. The sheet arranges eight wheel discs
-    beside a fixed calibration square. Separate hand-edited SVG files supply the illustrations that do not vary
+Scope: Use centimetres from the prepared geometry and draw in millimetres. The sheet arranges four front and
+    four smaller rear discs beside a fixed calibration square. Separate hand-edited SVG files supply the illustrations that do not vary
     with the geometry.
 Usage: The shared builder runs scripts/car_parts.py in an isolated lab copy.
 Outputs: Write the tracing sheet and assembly views in drawings/generated/ and a local print texture in out/.
@@ -12,7 +12,7 @@ Used by: The shared builder for the shared illustrated guide and full-size cutti
 
 import json
 from itertools import pairwise
-from math import atan2, degrees, dist, hypot
+from math import atan2, cos, degrees, dist, hypot, pi, sin
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -86,19 +86,19 @@ def _template(cm: dict) -> None:
         body += _span(min(edge, middle), 5, max(edge, middle), 5)
         body += label(inset + 13 if middle == inset else length - inset - 13, 7, f"{labels['inset']} cm", 5)
 
-    radius = mm["wheel_diameter"] / 2
-
-    def disc(x: float, y: float) -> str:
+    def disc(x: float, y: float, name: str, size: str) -> str:
         """Show the outside cut, axle centre and part label on a wheel layer."""
+        radius = mm[size] / 2
         wheel = f'<circle cx="{x}" cy="{y}" r="{radius}" stroke="{RED}" fill="none"/>'
         wheel += _cross(x, y)
         wheel += f'<circle cx="{x}" cy="{y}" r="{mm["axle_diameter"] / 2}" stroke="{RED}" fill="none"/>'
-        wheel += label(x, y - 7, "B", 6) + label(x, y + 14, f"Ø {labels['wheel_diameter']} cm", 5)
+        wheel += label(x, y - 7, name, 6) + label(x, y + 14, f"Ø {labels[size]} cm", 5)
         return wheel
 
     # The A4 arrangement is sized for this car. Recheck clearances when resizing the parts.
     sheet = f'<g transform="translate(25,27)">{body}</g>'
-    sheet += "".join(disc(47 + i % 3 * 58, 139 + i // 3 * 56) for i in range(8))
+    parts = [("B", "wheel_diameter")] * 4 + [("C", "drum_disc_diameter")] * 4
+    sheet += "".join(disc(47 + i % 3 * 58, 139 + i // 3 * 56, *part) for i, part in enumerate(parts))
     sheet += f'<rect x="138" y="226" width="50" height="50" fill="none" stroke="{INK}"/>'
     sheet += label(163, 252, "5 × 5 cm", 5)
     _save("template", 210, 297, sheet)
@@ -139,6 +139,43 @@ def _band_end(x, y, number):
     )
 
 
+def _drum_plan(x, inner, outer, radius):
+    """Show a wide rear wheel from above, with its ribs running along the axle."""
+    top, height = min(inner, outer), abs(outer - inner)
+    ribs = "".join(f"M{x + radius * sin(k * pi / 12):.2f} {top + 1.2}V{top + height - 1.2:g}" for k in range(-5, 6))
+    return (
+        f'<rect x="{x - radius}" y="{top}" width="{2 * radius}" height="{height}" rx=".8" fill="{KRAFT}"/>'
+        f'<path d="{ribs}" stroke="{EDGE}" stroke-width=".8"/>'
+    )
+
+
+def _drum_oblique(x, outer, inner, radius, disc, axle):
+    """Show a wide rear wheel standing under the deck, its ribs behind the near disc."""
+
+    def rim(turn, y):
+        """Project a point on the rim to the page."""
+        along, up = x + radius * cos(turn), radius * sin(turn)
+        return 0.9 * along - 0.5 * y, 0.3 * along + 0.35 * y + up
+
+    near, far = max(outer, inner), min(outer, inner)
+    count = 24
+    strips = []
+    for k in range(count):
+        a, c = 2 * pi * k / count, 2 * pi * (k + 1) / count
+        corners = [rim(a, near), rim(c, near), rim(c, far), rim(a, far)]
+        middle = (a + c) / 2
+        # The far rim shows up and to the right of the near one. Draw the strips on that side last.
+        facing = 0.5 * 0.9 * cos(middle) - 0.35 * (0.3 * cos(middle) + sin(middle))
+        points = "L".join(f"{u:.2f} {v:.2f}" for u, v in corners)
+        strips.append((facing, f'<path d="M{points}Z" fill="{KRAFT}" stroke="{EDGE}" stroke-width=".7"/>'))
+    face = f"translate({0.9 * x - 0.5 * near} {0.3 * x + 0.35 * near}) matrix(.9 .3 0 1 0 0)"
+    return (
+        "".join(strip for _, strip in sorted(strips))
+        + f'<g transform="{face}"><circle r="{radius}" fill="{EDGE}"/><circle r="{disc}" fill="{KRAFT}"/>'
+        + f'<circle r="{axle}" fill="{WOOD}"/></g>'
+    )
+
+
 def _views(dimensions: dict) -> None:
     """Build successive plan views, then frame the two attachment details."""
     d = {key: value * 10 for key, value in dimensions.items()}
@@ -147,9 +184,10 @@ def _views(dimensions: dict) -> None:
     rear, front = d["inset"], length - d["inset"]
     anchor, hole = d["anchor_x"], d["anchor_diameter"] / 2
     axle, diameter = d["axle_length"], d["axle_diameter"]
+    rear_axle, drum = d["rear_axle_length"], d["drum_width"]
     radius, board = d["wheel_diameter"] / 2, d["board"]
 
-    def save(name, drawing, frame=(-10, -58, length + 20, 116), stroke=1.15):
+    def save(name, drawing, frame=(-10, -80, length + 20, 160), stroke=1.15):
         """Set a common outline and a tight page boundary for each SVG."""
         x, y, w, h = frame
         svg = (
@@ -175,9 +213,13 @@ def _views(dimensions: dict) -> None:
     axles = ""
     wheels = ""
     for x in (rear, front):
-        axles += _rod(x, -axle / 2, axle, diameter, WOOD)
+        span = rear_axle if x == rear else axle
+        axles += _rod(x, -span / 2, span, diameter, WOOD)
         for sign in (-1, 1):
             sleeves += _tape(x, sign * (side + notch) / 2, 30, 10)
+            if x == rear:
+                wheels += _drum_plan(x, sign * (rear_axle / 2 - drum), sign * rear_axle / 2, radius)
+                continue
             y = sign * (axle / 2 - board)
             wheels += (
                 f'<rect x="{x - radius}" y="{y - board}" width="{2 * radius}" '
@@ -188,25 +230,27 @@ def _views(dimensions: dict) -> None:
     inset += f'<path d="M0 -43 V-39 M0 -42 H{rear} M{rear} -43 V-39" stroke="{BLUE}"/>'
     save("straw", body + sleeves + inset, (-10, -60, length + 20, 112))
     arrows = ""
-    for x in (rear, front):
-        arrows += f'<path d="M{x + 10} -54 v12 m-4 -5 l4 5 4 -5" stroke="{TEAL}" stroke-width="2.4"/>'
-    overhang = label(rear + 35, side + 12, f"{(axle / 2 - side) / 10:g} cm".replace(".", ","), 11)
-    overhang += f'<path d="M{rear + 4} {side} h12 m-6 0 V{axle / 2} m-6 0 h12" stroke="{BLUE}"/>'
+    overhang = ""
+    for x, end, middle in ((rear, rear_axle / 2, 62), (front, axle / 2, 66)):
+        arrows += f'<path d="M{x + 10} {-end - 4} v12 m-4 -5 l4 5 4 -5" stroke="{TEAL}" stroke-width="2.4"/>'
+        away = 1 if x == rear else -1
+        overhang += label(x + away * 32, middle, f"{(end - side) / 10:g} cm".replace(".", ","), 11)
+        overhang += f'<path d="M{x + away * 4} {side} h{away * 12} m{-away * 6} 0 V{end} m{-away * 6} 0 h{away * 12}" stroke="{BLUE}"/>'
     save("axle", body + axles + sleeves + arrows + overhang)
     chassis = face + axles + sleeves + wheels
 
     def upright_wheels(y, direction):
         """Draw the exposed edges first so the near wheel face hides the axle."""
-        result = ""
-        for x in (rear, front):
-            for layer in (2, 1, 0):
-                offset = y + direction * layer * board
-                centre = f"translate({0.9 * x - 0.5 * offset} {0.3 * x + 0.35 * offset})"
-                result += (
-                    f'<g transform="{centre} matrix(.9 .3 0 1 0 0)">'
-                    f'<circle r="{radius}" fill="{EDGE if layer else KRAFT}"/>'
-                    f'<circle r="{diameter / 2}" fill="{WOOD}"/></g>'
-                )
+        outer = -direction * rear_axle / 2
+        result = _drum_oblique(rear, outer, outer + direction * drum, radius, d["drum_disc_diameter"] / 2, diameter / 2)
+        for layer in (2, 1, 0):
+            offset = y + direction * layer * board
+            centre = f"translate({0.9 * front - 0.5 * offset} {0.3 * front + 0.35 * offset})"
+            result += (
+                f'<g transform="{centre} matrix(.9 .3 0 1 0 0)">'
+                f'<circle r="{radius}" fill="{EDGE if layer else KRAFT}"/>'
+                f'<circle r="{diameter / 2}" fill="{WOOD}"/></g>'
+            )
         return result
 
     # Project the same plan onto the deck and stand the paired discs vertically.
@@ -225,7 +269,7 @@ def _views(dimensions: dict) -> None:
       <path d="M0 -4 v8 M0 0 H{wheelbase} m0 -4 v8" stroke="{BLUE}" stroke-width="1.7"/>
       {label(wheelbase / 2, 14, f"{(front - rear) / 10:g} cm".replace(".", ","), 13)}
     </g>"""
-    save("roll", rolling, (-39, -45, 219, 154))
+    save("roll", rolling, (-46, -58, 226, 167))
 
     def detail_view(name, overview, closeup, x, previous=""):
         """Locate the joint on the same chassis and trace the elastic across the underside."""
@@ -239,20 +283,19 @@ def _views(dimensions: dict) -> None:
               <path d="{wave} L27 -22 V-28 H-27 V-22Z" fill="white" stroke="none"/>
               <path d="{wave}" stroke-width=".34"/>
             </g>"""
-        y = 13 if previous else 0
-        top_anchor = x - 58 + anchor * 0.18
+        y = 12.6 if previous else 0
+        top_anchor = x - 58 + anchor * 0.16
         if previous:
             panel += f"""
-            <g transform="translate({x - 58} -13) scale(.18)" stroke-width="2.5">{previous}</g>
-            <path d="M{x - 46} -3 q-7 3 -2 6 l-3 -1 m3 1 l1 -3" stroke="{TEAL}" stroke-width="1.2"/>"""
+            <g transform="translate({x - 58} -12.6) scale(.16)" stroke-width="2.5">{previous}</g>"""
             panel += _band_end(top_anchor + 3.5, -17.5, 1)
-        panel += f'<g transform="translate({x - 58} {y}) scale(.18)" stroke-width="2.5">{overview}</g>'
-        focus = x - 58 + x * 0.18
+        panel += f'<g transform="translate({x - 58} {y}) scale(.16)" stroke-width="2.5">{overview}</g>'
+        focus = x - 58 + x * 0.16
         upper = f"H{x - 27} L{x - 25} -10 L0 {-notch}" if previous else f"L{x - 22} -15"
         lower = f"L0 {notch}" if previous else f"L{x - 22} 18"
         # Leave the selected joint in full colour through a circular opening in the white veil.
         panel += f"""
-        <path d="M{x - 61} {y - 10} h36 v20 h-36 Z
+        <path d="M{x - 61} {y - 12.6} h36 v25.2 h-36 Z
                  M{focus - 5} {y} a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0Z"
               fill="white" fill-opacity=".55" fill-rule="evenodd" stroke="none"/>
         <circle cx="{focus}" cy="{y}" r="5" stroke="white" stroke-width="2.1"/>
@@ -260,6 +303,8 @@ def _views(dimensions: dict) -> None:
               stroke="{BLUE}" stroke-width=".58"/>
         <circle cx="{focus}" cy="{y}" r="5" stroke="{BLUE}" stroke-width="1.1"/>"""
         if previous:
+            # Turn the car over between the two views.
+            panel += f'<path d="M{x - 41} -3 q-7 3 -2 6 l-3 -1 m3 1 l1 -3" stroke="{TEAL}" stroke-width="1.2"/>'
             # Repeat the span as a full-colour trace, leaving the locator's single rear ring readable.
             panel += _band(f"M{focus + 5.2} {y}H{top_anchor}", 1.3, 0.72)
             panel += f'<circle cx="{top_anchor}" cy="{y}" r="1.5" fill="white" stroke="#A63A16" stroke-width=".8"/>'
@@ -320,8 +365,11 @@ def main() -> None:
     """Check that the measured parts fit before using them in diagrams or the model."""
     d = json.loads(Path("out/geometry.json").read_text(encoding="utf-8"))
     gap = (d["axle_length"] - d["width"]) / 2 - 2 * d["board"]
-    if not gap > 0.15:
+    rear_gap = (d["rear_axle_length"] - d["width"]) / 2 - d["drum_width"]
+    if not min(gap, rear_gap) > 0.15:
         raise ValueError("Wheel clearance on each side must exceed 0.15 cm.")
+    if abs(d["drum_disc_diameter"] + 2 * d["tread_thickness"] - d["wheel_diameter"]) > 0.001:
+        raise ValueError("The rear disc and its strip must match the front wheel.")
     if not d["axle_diameter"] < d["straw_inner"] < d["straw_outer"]:
         raise ValueError("The straw bore must be wider than the axle and narrower than the straw.")
     if not d["inset"] < d["notch_depth"]:
@@ -330,7 +378,7 @@ def main() -> None:
         raise ValueError("The anchor must sit more than 1 cm behind the front axle.")
     if not d["wheel_diameter"] < d["length"] - 2 * d["inset"]:
         raise ValueError("Wheel diameter must be smaller than the distance between axles.")
-    print("Side clearance", round(gap, 3), "cm")
+    print("Side clearance", round(gap, 3), "cm at the front,", round(rear_gap, 3), "cm at the rear")
 
     Path("drawings/generated").mkdir(parents=True, exist_ok=True)
     _body_art(d.pop("body_profile"), d["body_width"], d["body_foot"])

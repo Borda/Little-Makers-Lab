@@ -5,28 +5,31 @@ materials:
     detail: vytištěná na 1 list A4
   - item: 📦 Pevná krabička
     detail: 12 × 7 × 3 cm
+  - item: 📦 Vlnitá lepenka
+    detail: 22 × 3 cm
   - item: 🧢 4 stejná víčka
     detail: Ø 4 cm, šířka 11 mm
-  - item: 🥤 2 brčka, 🪵 2 špejle a 🟨 páska
+  - item: 🥤 2 brčka, 🪵 2 špejle, 🟨 široká páska
+    detail: 5 cm
 tools:
   - item: ✂️ Nůžky a 🟩 lepidlo
   - item: 📏 Pravítko
     detail: 30 cm
   - item: ✏️ Tužka
-  - item: 🪛 Šídlo
+  - item: 🪛 Šídlo a prkénko
     detail: jen pro dospělého
 steps:
-  - Vystřihni díly šablony. 🧑 Dospělý propíchne víčka a zkrátí špejle. Přilep brčka pod krabičku a nasaď kola.
+  - Vystřihni šablonu, vyztuž víčka. 🧑 Dospělý vše propíchne a zkrátí špejle. Dej do krabičky osy a kola.
   - Slep dva pásy a oviň je kolem kol. Na pás u pravítka přilep vlaječku. Točí se kola volně?
   - Natoč vlaječku doprostřed nahoru a zapiš tip. Posuň traktor o 3 cm. O kolik se posunula vlaječka?
   - ✅ Vrať traktor na start a vlaječku natoč dolů. Změř to znovu. Klouže pás? Zastav a oprav ho.
 rows: [Vlaječka, Můj tip, Posun (cm)]
 variants: [Nahoře, Dole, Co tě překvapilo]
 reason: Dole se pás drží země, a tak vlaječka stojí. Nahoře se pás veze s traktorem a ještě obíhá dopředu, proto ujede víc. Vyšel ti tip? Sleduj pás bagru.
-help: Víčka propíchněte na podložce. Odstřihněte hroty špejlí. Víčka držte dál od malých dětí.
+help: Propíchněte víčka i krabičku na prkénku. Odstřihněte hroty špejlí. Víčka držte dál od malých dětí.
 challenges:
   teen: Vyber jiný posun do 3 cm. Tipni, kam dojede horní vlaječka. Pak to změř.
-easier: Mladší pomocník posouvá traktor a hlásí, u kterého čísla je vlaječka.
+easier: Vynech kabinu, masku a výfuk. Mladší pomocník hlásí, u kterého čísla je vlaječka.
 next: Kola se točila v pásu. Teď zjisti, jestli se kolo točí rovně.
 how: 🛠️ Postav traktor
 why: 💡 Pochop pás
@@ -36,31 +39,35 @@ gap: Posun traktoru
 construction:
   - [
       "Vystřihni díly",
-      "Vytiskni šablonu na 100 %. Změř modrý čtverec. Má strany 5 cm? Vystřihni zelený podvozek, kabinu, 4 kola, 4 žluté proužky a červenou vlaječku. Čárkované čáry nestříhej.",
+      "Vytiskni šablonu na 100 %. Změř modrý čtverec. Má strany 5 cm? Vystřihni 2 zelené boky, masku se světly, kabinu, 4 kola a vlaječku. Žluté proužky vystřihni zatím vcelku, podle šedého rámečku. Čárkované čáry nestříhej.",
     ]
   - [
-      "Připrav kola",
-      "Na plochý vršek každého víčka přilep papírové kolo. 🧑 Dospělý na podložce propíchne víčka v křížku. Pak zkrátí dvě špejle na 11 cm a odstřihne hroty. Projde špejle těsně každou dírkou?",
+      "Vyztuž kola",
+      "Z lepenky vystřihni pruh 22 cm dlouhý a 26 mm široký. Rozstříhej ho na 8 čtverců a slep je po dvou. Každou dvojici vtlač do dutého víčka, ať se rohy opřou o stěnu. Nevejde se? Zastřihni rohy. Na plochý vršek přilep papírové kolo.",
     ]
   - [
-      "Přilep brčka",
-      "Přilep zelený podvozek na dno krabičky. Ustřihni dva kusy brčka dlouhé 75 mm. Polož je na bílé pruhy a přilep páskou. Každý kus na obou stranách kousek přečnívá.",
+      "Nech propíchnout dírky",
+      "Zavřenou krabičku polož naplocho. Přilep na ni boky, křížky dolů a žlutým koncem dopředu. 🧑 Dospělý na prkénku propíchne šídlem křížky na bocích i na kolech, skrz víčko i lepenku. Nahoře udělá dírku 3 cm od předku. Dvě špejle zkrátí na 11 cm a odstřihne hroty.",
+    ]
+  - [
+      "Prostrč osy",
+      "Ustřihni dva kusy brčka dlouhé 82 mm. Dírky v krabičce rozšiř špičkou tužky, jen aby brčko prošlo těsně. Prostrč špejli oběma boky. Po špejli nasuň brčko skrz krabičku. Kouká na obou stranách stejně?",
     ]
   - [
       "Nasaď kola",
-      "Prostrč brčky špejle. Na každý konec natlač víčko obrázkem ven, dutou stranou ke krabičce. Konce špejlí oblep páskou. Foukni do kola. 💡 Drhne? Odtáhni víčko kousek od brčka.",
+      "Na konce špejlí natlač víčka obrázkem ven. Špejli přitom drž hned u víčka. Mezi lepenkou a brčkem nech malou mezeru. Konce špejlí obtoč úzkým proužkem pásky. Foukni do kola. 💡 Drhne? Odtáhni víčko kousek od brčka.",
     ]
   - [
       "Slož kabinu",
-      "Ohni kabinu podle čárkovaných čar potiskem ven. Bílé chlopně přilep zevnitř. Postav krabičku na kola. Kabinu přilep nahoru k jednomu konci. Tam má traktor záď.",
+      "Ohni kabinu podle čárkovaných čar potiskem ven. Bílé chlopně přilep zevnitř. Kabinu přilep páskou nahoru k zadnímu konci. Masku přilep lepidlem dopředu. Horní dírku rozšiř tužkou. Ustřihni 6 cm brčka a zastrč ho do ní až na dno. Máš výfuk!",
     ]
   - [
-      "Slep dlouhé pásy",
-      "Polož dva proužky za sebe. Konec jednoho polož přesně přes bílé políčko druhého. Přelep spoj páskou a její konce zahni dolů. Slep i druhý pás. Jsou oba rovné?",
+      "Vyrob pásy",
+      "Na rub žlutého dílu nalep širokou pásku. Rozstříhej ho na 4 proužky. Polož dva za sebe potiskem nahoru. Konec jednoho dej přesně přes bílé políčko druhého. Přelep spoj páskou a její konce zahni dolů. Slep i druhý pás.",
     ]
   - [
       "Oviň kola",
-      "Polož pás potiskem dolů a postav na něj obě kola jednoho boku. Konce zvedni a slep je nahoře přes bílé políčko. Pás má být napnutý uprostřed víček. Totéž udělej na druhém boku.",
+      "Polož pás potiskem dolů a postav na něj obě kola jednoho boku. Konce zvedni a slep je páskou nahoře na jednom kole, přes bílé políčko. Pás má být napnutý uprostřed víček. Totéž udělej na druhém boku.",
     ]
   - [
       "Přilep vlaječku",
@@ -83,4 +90,4 @@ checks:
   - ["Pás se netočí", "Uvolni kola, která drhnou. Je pás volný? Slep ho o kousek kratší."]
 craft_title: Díly traktoru
 craft_link: Šablona
-craft_hint: Plné čáry stříhej, čárkované ohni. Bílá políčka na žlutých proužcích patří pod spoj. Červené políčko čeká na vlaječku.
+craft_hint: Plné čáry stříhej, čárkované ohni. Žluté proužky nejdřív podlep páskou. Jejich bílá políčka patří pod spoj, červené čeká na vlaječku.

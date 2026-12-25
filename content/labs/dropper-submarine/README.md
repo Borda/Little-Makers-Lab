@@ -22,6 +22,7 @@ The model measured the diver at 1.65 cm across by 4.80 cm long, with 0.27 cm rad
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 4 and building step 7.
 - **v3.0** — Add a simpler start and a link to *Leaf discs in the light*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Dropper submarine* and revise the trial heading.
 - **v1.1** — Refresh the sources and supporting notes for *Dropper submarine*.

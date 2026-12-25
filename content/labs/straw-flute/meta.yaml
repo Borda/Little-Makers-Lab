@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: straw-flute
 views:
   preview: { position: [-11, -21, 21], target: [0, 0, 0], scale: 20, size: [1440, 880] }
-  lab: { position: [-11, -21, 23], target: [0, 0, 0], scale: 25, size: [1440, 576] }
-minutes: 20
+  lab: { position: [-11, -21, 23], target: [0, 0, 0], scale: 22, size: [1440, 576] }
+minutes: 25–50
 age: 7–12
 next: bottle-whistle
 difficulty: medium

@@ -1,11 +1,12 @@
-"""Build a pair of paper cups and the narrow rails under them.
+"""Build a pair of paper cups and the folded card rails under them.
 
 Purpose: Give the lab a measured model of the cup roller, fixed rail gauge, starting line and soft stop.
 Scope: Read centimetres from out/geometry.json. The two hollow cups meet at their wide rims. Their tapered
     surfaces represent the rolling geometry without modelling paper deformation, sliding or rolling dynamics.
 Usage: Run make model rail-wheels or make render rail-wheels from the repository root.
-Outputs: Add the cups, rails, ramp, start mark, book and towel to the shared studio scene and report fit.
-Failure: Raise ValueError if the cups cannot engage both rails within their tapered sides or the bounds of the run fail.
+Outputs: Add the cups, folded rails and leg, board, guide lines and towel to the shared studio scene and report fit.
+Failure: Raise ValueError if the cups cannot engage both rails within their tapered sides, the folded strips do not
+    match the rail height and the rise, or the bounds of the run fail.
 Used by: tools/studio.py during local model generation and illustrated publication builds.
 """
 
@@ -56,7 +57,7 @@ def _ring_mesh(name, origin, side, profile, finish):
 def _check_fit(d, cups, rails, origin):
     """Measure the shell profile and the rolling radii available at each release."""
     bpy.context.view_layer.update()
-    edges = [abs(rail.location.y) + rail.dimensions.y / 2 for rail in rails]
+    edges = [abs(rail.location.y) for rail in rails]
     gauge = sum(edges)
     if not isclose(gauge, d["rail_gauge"], abs_tol=0.0001):
         raise ValueError(f"Rail gauge measured {gauge:g} cm")
@@ -83,26 +84,51 @@ def _check_fit(d, cups, rails, origin):
         raise ValueError("Centred taper must meet both rail edges at their top")
     if not -d["rail_length"] / 2 < d["start_x"] < d["towel_x"] - d["towel_length"] / 2 < d["rail_length"] / 2:
         raise ValueError("The release and soft stop must bound a run on both rails")
+    drop = d["rim_radius"] - _radius_at(d, d["rail_gauge"] / 2 + d["challenge_offset"])
+    if d["rail_height"] - drop < 0.5:
+        raise ValueError("The wide rims must clear the board")
+    print(f"Wide rims pass at least {d['rail_height'] - drop:.2f} cm above the board")
     print(f"Joined rims checked. Parallel rails {gauge:g} cm apart over {d['rail_length']:g} cm")
+
+
+def _radius_at(d: dict, section: float) -> float:
+    """Find the radius of the joined cups at a distance from the seam."""
+    return d["rim_radius"] + (d["base_radius"] - d["rim_radius"]) * abs(section) / d["cup_height"]
 
 
 def _radius_at_centre(d: dict) -> float:
     """Find the rolling radius of the cup section over either rail when centred."""
-    return d["rim_radius"] + (d["base_radius"] - d["rim_radius"]) * d["rail_gauge"] / (2 * d["cup_height"])
+    return _radius_at(d, d["rail_gauge"] / 2)
 
 
-def _strip(d, paper, ink, tape):
-    """Lay the folded paper strip with its guide lines between the rails and tape down both ends."""
-    length, width = d["strip_length"], d["strip_width"]
-    if width >= d["rail_gauge"] - 2 * d["rail_width"] - 1 or width / 2 <= d["challenge_offset"]:
-        raise ValueError("The strip must fit between the taped rails and hold the challenge start")
-    box("Folded strip", (0, 0, 0.02), (length, width, 0.04), paper, 0.01)
-    for y in d["start_offsets"]:
-        box("Guide line", (0, y, 0.041), (length, 0.06 if y else 0.13, 0.006), ink, 0)
-    box("Start line", (d["start_x"], 0, 0.041), (0.06, width, 0.006), ink, 0)
-    for end in (-1, 1):
-        box("Strip tape", (end * (length / 2 - 0.25), 0, 0.045), (1.2, 10.8, 0.02), tape, 0.005)
-    print(f"Strip {width:g} x {length:g} cm. Start line {d['rail_length'] / 2 + d['start_x']:g} cm from the rail end")
+def _lines(d, ink):
+    """Draw the guide lines, the lines for the feet and the start line on the board."""
+    length, width = d["board_length"], d["board_width"]
+    for y in (*d["start_offsets"], -d["foot_line"], d["foot_line"]):
+        box("Guide line", (0, y, 0.004), (length, 0.13 if y == 0 else 0.06, 0.008), ink, 0)
+    box("Start line", (d["start_x"], 0, 0.004), (0.06, 2 * d["foot_line"], 0.008), ink, 0)
+    if d["foot_line"] >= width / 2:
+        raise ValueError("The feet must stay on the board")
+    print(f"Start line {length / 2 + d['start_x']:g} cm from the end of the board")
+
+
+def _profile(name, middle, along, length, up, d, finish):
+    """Fold one strip into a double upright between two feet.
+
+    Return the upright.
+    """
+    panel = d["rail_strip"] / 4
+    if not isclose(panel, d["rail_height"], abs_tol=0.0001) or not isclose(panel, d["rise"], abs_tol=0.0001):
+        raise ValueError("Folding the strip into quarters must give the rail height and the rise")
+    x, y, z = middle
+    thick = d["rail_width"]
+    size = (length, thick, panel) if along == "x" else (thick, length, panel)
+    upright = box(name, (x, y, z + up * panel / 2), size, finish, 0)
+    for side in (-1, 1):
+        shift = side * (panel + thick) / 2
+        place = (x, y + shift, z + up * 0.025) if along == "x" else (x + shift, y, z + up * 0.025)
+        box(f"{name} foot", place, (length, panel, 0.05) if along == "x" else (panel, length, 0.05), finish, 0)
+    return upright
 
 
 def assemble() -> None:
@@ -110,10 +136,9 @@ def assemble() -> None:
     d = dimensions()
     blue = material("Blue paper cup", (0.03, 0.30, 0.55), (12, 12, 12), 0.01)
     jade = material("Jade paper cup", (0.035, 0.58, 0.44), (12, 12, 12), 0.01)
-    plastic = material("Purple plastic rulers", (0.42, 0.30, 0.78), (12, 12, 12), 0.004)
+    plastic = material("Purple printed card", (0.42, 0.30, 0.78), (9, 9, 24), 0.004)
     ink = material("Pencil line", (0.03, 0.05, 0.08), (12, 12, 12), 0.0)
-    paper = material("White paper strip", (0.90, 0.91, 0.90), (12, 12, 12), 0.004)
-    cardboard = material("Board", (0.48, 0.30, 0.16), (4, 20, 28), 0.018)
+    cardboard = material("Corrugated cardboard", (0.62, 0.42, 0.23), (4, 20, 28), 0.014)
     tape = material("Yellow masking tape", (0.96, 0.61, 0.025), (18, 18, 18), 0.004)
     fabric = material("Warm orange cotton", (0.67, 0.14, 0.04), (19, 18, 32), 0.055)
     background = material("Pale blue stone", (0.68, 0.77, 0.81), (7, 9, 8), 0.012)
@@ -121,33 +146,14 @@ def assemble() -> None:
     board = d["board_length"]
     box("Ramp board", (0, 0, -d["board_depth"] / 2), (board, d["board_width"], d["board_depth"]), cardboard, 0.08)
     rails = [
-        box(
-            "Straightedge rail",
-            (0, side * (d["rail_gauge"] - d["rail_width"]) / 2, d["rail_height"] / 2),
-            (d["rail_length"], d["rail_width"], d["rail_height"]),
-            plastic,
-            0,
-        )
+        _profile("Folded rail", (0, side * d["rail_gauge"] / 2, 0), "x", d["rail_length"], 1, d, plastic)
         for side in (-1, 1)
     ]
-    for rail in rails:
-        for i in range(29):
-            length = 0.5 if i % 5 == 4 else 0.24
-            box(
-                "Graduation",
-                (i - 14, rail.location.y - d["rail_width"] / 2 - 0.002, d["rail_height"] - length / 2),
-                (0.03, 0.003, length),
-                ink,
-                0,
-            )
-        # Tape each foot inside and outside so the rail cannot lean either way.
-        for x in d["tape_feet"]:
-            for face in (-1, 1):
-                foot = rail.location.y + face * (d["rail_width"] + d["tape_foot"]) / 2
-                box("Tape foot", (x, foot, 0.022), (1.8, d["tape_foot"], 0.042), tape, 0.018)
-                upstand = rail.location.y + face * (d["rail_width"] / 2 + 0.02)
-                box("Tape upstand", (x, upstand, 0.45), (1.8, 0.04, 0.9), tape, 0.012)
-    _strip(d, paper, ink, tape)
+    if not isclose(d["foot_line"], (d["rail_gauge"] + d["rail_strip"] / 2) / 2, abs_tol=0.0001):
+        raise ValueError("The outer edges of the feet must meet their lines")
+    leg_x = d["leg_inset"] - board / 2
+    _profile("Folded leg", (leg_x, 0, -d["board_depth"]), "y", d["leg_length"], -1, d, plastic)
+    _lines(d, ink)
     origin = (d["start_x"], 0, _radius_at_centre(d) + d["rail_height"])
     radii = (d["rim_radius"], d["base_radius"])
     cups = [
@@ -172,13 +178,12 @@ def assemble() -> None:
             0.20,
         )
     # Tilt the entire assembly together to preserve the measured contact and gauge.
-    angle = asin(d["rise"] / board)
+    angle = asin(d["rise"] / (board - d["leg_inset"]))
     transform = Matrix.Translation(Vector((0, 0, (board / 2) * sin(angle) + d["board_depth"] * cos(angle))))
     transform = transform @ Matrix.Rotation(angle, 4, "Y")
     bpy.context.view_layer.update()
     for obj in set(bpy.context.scene.objects) - before:
         obj.matrix_world = transform @ obj.matrix_world
-    box("Thin book", (-board / 2 + 2.0, 0, (d["rise"] - 0.22) / 2), (6.2, 22, d["rise"] - 0.22), blue, 0.075)
     box("Table", (0, 0, -0.75), (160, 140, 1.5), background, 0.15)
     for pos, power, size in [((-21, -19, 35), 10000, 25), ((11, 24, 30), 6500, 23)]:
         light(pos, (0, 0, 4), power, size)

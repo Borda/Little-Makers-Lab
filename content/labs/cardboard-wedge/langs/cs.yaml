@@ -2,25 +2,26 @@ title: Klín pod knihou
 question: 🔮 Odhadni – O kolik se kniha zvedne, když klín zasuneš dvakrát hlouběji?
 materials:
   - item: 📦 Tenký karton 18 × 14 cm
+    detail: a dva čtverce 6 × 6 cm
     alternative: krabice od cereálií
-  - item: 🟨 Páska 14 cm
+  - item: 🟨 Páska 14 cm a 🟩 lepidlo
 tools:
   - item: 📚 Malá lehká kniha
     detail: užší než 14 cm
-  - item: ✂️ Nůžky pro dospělého
+  - item: ✂️ Nůžky
   - item: 📏 Pravítko s mm a ✏️ tužka
 steps:
-  - 🧑 Dospělý vystřihne karton. Narýsuj čáry 8 a 10 cm od kratšího kraje. ↪️ Ohni je. Volné hrany slep do špičky.
+  - 🧑 Dospělý vystřihne karton. Narýsuj čáry 8 a 10 cm od kratšího kraje. ↪️ Ohni je. 🟩 Dovnitř nalep dvě žebra. Volné hrany slep do špičky.
   - Na šikmou stranu narýsuj čáry 2, 4 a 6 cm od špičky. Zapiš své tipy v mm.
   - Jednou rukou přidrž vzdálený okraj knihy. Druhou zasuň klín k první čáře. Prsty nedávej do mezery.
   - ✅ Změř mezeru mezi stolem a knihou v mm. Zapiš ji. Zkus i další čáry.
 rows: [Zasunutí, Tip (mm), Výška (mm)]
 variants: [2 cm, 4 cm, 6 cm]
-reason: Klín je od špičky k patě stále vyšší. Čím je hlouběji, tím vyšší část nese okraj knihy, a tak ho zvedne výš. Vyšel ti tip? Klín je i dveřní zarážka. Najdeš ji?
-help: Karton stříhejte vy. Na rovném stole držte prsty mimo mezeru. Při skluzu knihy či zborcení klínu zastavte.
+reason: Klín je od špičky k patě stále vyšší. Čím je hlouběji, tím vyšší část nese okraj knihy, a tak ho zvedne výš. Vyšel ti tip? I dveřní zarážka je klín. Zkus s dospělým, jestli ten tvůj podrží otevřené dveře.
+help: Velký karton stříhejte vy. Prsty patří mimo mezeru. Při skluzu knihy či zborcení klínu zastavte. Pod dveře klín zasuňte vy. Dítě ať dveře drží za kliku, dál od pantů.
 challenges:
   child: Zvedni okraj knihy přesně o 8 mm. Jak hluboko je klín teď?
-  teen: Z výšek u 4 a 6 cm odhadni výšku u 5 cm. Přidej čáru a ověř to.
+  teen: Z výšek u 4 a 6 cm odhadni výšku u 5 cm. Přidej čáru a ověř to.
 easier: Mladší pomocník tlačí klín. U každé čáry zavoláš „stop!“
 next: Klín zajel pod knihu. Teď po svahu vyjede autíčko.
 how: 🛠️ Slož a zasuň klín
@@ -35,11 +36,19 @@ construction:
     ]
   - [
       "Ohni oba díly",
-      "Přilož pravítko k první čáře. Ohni podél něj velký díl nahoru. Stejně ohni druhý. Potkají se nahoře oba kraje?",
+      "Přilož pravítko k první čáře. Ohni podél něj velký díl nahoru. Stejně ohni druhý. Potkají se nahoře oba kraje? Zase je rozevři a polož karton naplocho.",
+    ]
+  - [
+      "Slož dvě žebra",
+      "✂️ Ze zbytku krabice vystřihni dva čtverce 6 × 6 cm. ↪️ Každý přelož napůl a otoč ohybem nahoru. 📏 Od ohybu odměř dolů vlevo 18 mm a vpravo 3 mm. Spoj značky čárou a přejeď ji několikrát tužkou podle pravítka. Podle ní ohni přední vrstvu k sobě a zadní od sebe. To jsou nožičky. Stojí žebro samo?",
+    ]
+  - [
+      "Nalep žebra",
+      "🟩 Potři nožičky zespodu lepidlem. Postav žebra na pravý velký díl, vyšším koncem k úzkému pruhu. Mezi žebrem a čárou nech 5 mm. Jedno žebro stojí 4 cm od dolního kraje, druhé 4 cm od horního. ⏳ Počkej 5 minut.",
     ]
   - [
       "Slep špičku",
-      "Polož klín na jeden velký díl. Srovnej volné hrany přesně na sebe. Přelep je páskou po celé šířce. Úzký pruh vzadu je pata klínu.",
+      "Postav úzký pruh a levý díl přelož přes žebra. Nahoru lepidlo nedávej. Srovnej volné hrany přesně na sebe. 🟨 Přelep je páskou po celé šířce. Úzký pruh vzadu je pata klínu. Zatlač na klín shora. Drží tvar?",
     ]
   - [
       "Označ hloubku",
@@ -55,4 +64,7 @@ construction:
     ]
 checks:
   - ["Kniha ujíždí před klínem", "Přitlač její vzdálený okraj víc ke stolu. Klín tlač pomalu a rovně."]
-  - ["Klín se pod knihou prohýbá", "Přestaň tlačit. Narovnej klín, vezmi lehčí knihu a změř znovu všechny tři čáry."]
+  - [
+      "Klín se pod knihou prohýbá",
+      "Přestaň tlačit. Otevři špičku, narovnej žebra a slep ji. Změř znovu všechny tři čáry.",
+    ]

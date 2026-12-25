@@ -4,12 +4,26 @@ strip_overlap: 3
 track_length: 56.4
 track_width: 8
 first_mark_from_edge: 3
-lane_offset: 1.75
+# The rover drives in the upper half, so its middle wheel stands right above the number.
+lane_offset: 1.9
+mark_length: 4.5
 paper_thickness: 0.035
 mark_spacing: 5
 last_mark: 10
-lid_width: 4
-lid_height: 0.9
+# The shell is one card rectangle with a fold line 2 cm from every edge.
+shell_sheet: [10, 8]
+shell_wall: 2
+card_thickness: 0.05
+wheels_per_side: 3
+wheel_diameter: 1.76
+wheel_gap: [0.7, 0.7]
+mast_strip: [12, 2]
+mast_foot: 1
+mast_head: 1.5
+mast_neck: 1
+mast_from_front: 1.1
+cap_width: 3
+cap_height: 1.5
 rock_width: 3
 rock_side_offset: 5.8
 target_mark: 8

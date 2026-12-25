@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut eight discs, glue them in pairs and press them under a book</title>
+  <title>Cut four discs of each size, glue the large ones in pairs and press them under a book</title>
   <g>
-    <circle cx="50" cy="78" r="34" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
-    <path d="M46 78H54M50 74V82" fill="none" stroke="#153449" stroke-width="1.4"/>
+    <circle cx="36" cy="72" r="30" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
+    <path d="M32 72H40M36 68V76" fill="none" stroke="#153449" stroke-width="1.4"/>
   </g>
-  <g data-symbol="hands/cut" transform="translate(50 113) rotate(-90) scale(0.75 0.75)">
+  <g data-symbol="hands/cut" transform="translate(36 103) rotate(-90) scale(0.75 0.75)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -40,8 +40,14 @@
 </g>
 <!-- end hands/cut -->
   </g>
-  <text data-role="count" x="50" y="28" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">8×</text>
-  <path d="M94 96L114 96M105.7 90.35L114 96L105.7 101.6" fill="none" stroke="#066E69" stroke-width="4"/>
+  <text data-role="count" x="36" y="30" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">4×</text>
+  <text data-role="part" x="36" y="62" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">B</text>
+  <circle cx="98" cy="72" r="27" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M94 72H102M98 68V76" fill="none" stroke="#153449" stroke-width="1.4"/>
+  <text data-role="count" x="98" y="30" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">4×</text>
+  <text data-role="part" x="98" y="63" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">C</text>
+  <path d="M124 108L144 108M135.7 102.35L144 108L135.7 113.6" fill="none" stroke="#066E69" stroke-width="4"/>
+  <g transform="translate(20 0)">
   <g>
     <circle cx="160" cy="52" r="30" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
     <path d="M156 52H164M160 48V56" fill="none" stroke="#153449" stroke-width="1.4"/>
@@ -71,8 +77,9 @@
 <!-- end actions/glue -->
   </g>
   <path d="M160 88L160 110M165.6 101.7L160 110L154.4 101.7" fill="none" stroke="#066E69" stroke-width="4"/>
-  <path d="M208 96L228 96M219.7 90.35L228 96L219.7 101.6" fill="none" stroke="#066E69" stroke-width="4"/>
-  <text data-role="count" x="276" y="28" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">4×</text>
+  </g>
+  <path d="M218 96L238 96M229.7 90.35L238 96L229.7 101.6" fill="none" stroke="#066E69" stroke-width="4"/>
+  <text data-role="count" x="276" y="28" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">2×</text>
   <rect x="248" y="149" width="56" height="8" rx="1.5" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
   <rect x="248" y="157" width="56" height="8" rx="1.5" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
   <g data-symbol="supplies/books" transform="translate(276 116.5) scale(1.15 1.15)">

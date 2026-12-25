@@ -3,14 +3,30 @@ chassis:
   - 12
   - 7
   - 3
+# Printed sides glued to the box. Their front edges meet the front of the box and their lower edges its bottom.
+side_panel:
+  - 11.6
+  - 2.8
+grille:
+  - 5
+  - 2.8
 cab:
   - 4
   - 5
   - 2
+cab_centre: -3.5
 wheelbase: 8
 track: 9
+# Middle of the axle holes above the bottom of the box.
+axle_above_base: 0.9
 wheel_radius: 2
 wheel_width: 1.1
+cap_wall: 0.12
+cap_face: 0.18
+# Two corrugated squares glued together and pressed into each hollow cap. Their corners touch the wall.
+hub_square: 2.6
+hub_layers: 2
+card_thickness: 0.3
 tape_width: 0.8
 paper_thickness: 0.03
 half_strip: 15.5
@@ -22,6 +38,9 @@ ruler_edge: 6.2
 axle_length: 11
 tip_cover: 0.2
 axle_radius: 0.15
-sleeve_length: 7.5
+# The straw runs through both sides of the box and keeps the wheels off it.
+sleeve_length: 8.2
 sleeve_radius: 0.28
+exhaust_length: 6
+exhaust_from_front: 3
 sample_travel: 3

@@ -1,29 +1,30 @@
 title: Stolička na hrbolu
-craft_link: Ruličky
-craft_title: Stolička z ruliček
-craft_hint: Dospělý vystřihne sedák a 4 čtverce z pevného kartonu. Slep je po dvou na hrbol a podložku. Přilep 4 ruličky od toaletního papíru z jednoho balení. Kývá se na rovném stole? Vyměň ruličku. Zkoušej jako s kostkami. Pak vrať 4 nohy a podlož i levou přední.
+craft_link: Šablona
+craft_title: Díly stoličky
+craft_hint: Díly vystřihni nahrubo a nalep na karton. Sedák a dva čtverečky patří na pevný, nohy na tenký. Červené čáry prořízne dospělý. Čárkované čáry jsou ohyby a kolem nich lepidlo nepatří. Čtverec 5 × 5 cm je jen na kontrolu tisku.
 question: 🔮 Odhadni – Kýve se na hrbolu víc stolička se 3, nebo 4 nohami?
 materials:
   - item: 📦 Pevný karton
-    detail: 10 × 10 cm a dva 4 × 4 cm
-  - item: 🟨 Papírová páska
+    detail: 15 × 11 cm
+  - item: 📦 Tenký karton
+    detail: 17 × 9 cm
+  - item: 📄 Šablona, lepidlo, 🟨 papírová páska
 tools:
-  - item: 🧱 4 stejné lehké kostky
-    detail: hrana 2 cm
-  - item: 📏 Pravítko, tužka a ✂️ nůžky
+  - item: ✂️ Nůžky, ✏️ tužka
+  - item: 🔪 Prkénko a nůž pro dospělého
 steps:
-  - Narýsuj na karton čtverec 10 × 10 cm a dva 4 × 4 cm. 🧑 Dospělý je vystřihne. Z malých slep hrbol.
-  - 🟨 Přilep čtyři nohy 1 cm od krajů sedáku. Otoč ho. Na střední čáru udělej dvě tečky, 35 mm od předního a zadního kraje.
+  - Nalep díly ze šablony na karton. 🧑 Dospělý vyřízne sedák, škvíry a dva čtverečky. Vystřihni čtyři nohy.
+  - Zastrč nohy zespodu do škvír v rozích. Na rovném stole sedák přitlač, až stojí všechny. Přilep je shora. Ze čtverečků slep hrbol.
   - Zapiš tři tipy. Na rovném stole tiskni lehce tečky, každou třikrát. Kýve se sedák? Dej hrbol pod levou zadní nohu a tiskni znovu.
-  - Místo dvou předních nohou přilep jednu doprostřed. Hrbol nech na místě a tiskni. Povolí noha? Přestaň a přilep ji.
+  - Místo dvou předních nohou zastrč jednu doprostřed a přilep ji. Dej hrbol na stejné místo a tiskni. Povolí noha? Přestaň a přilep ji.
 rows: [Stůl a nohy, Můj tip, "Kýve se?"]
 variants: ["Rovina, 4 nohy", "Hrbol, 4 nohy", "Hrbol, 3 nohy"]
 reason: Vyšel ti tip? Tři nohy se nakloní, až dosednou všechny. Se čtyřmi jedna visí ve vzduchu, a tak se sedák překlápí z nohy na nohu. Najdi doma stůl, který se kývá. Která noha visí?
-help: Vystřihněte pevný karton. Na model se nesedá ani nestoupá.
+help: Pevný karton řežte jen vy, na prkénku. Je to malý model na stůl. Nikdo na něj nesedá ani nestoupá.
 challenges:
   child: Vrať čtyři nohy. Vyber hrbolu jiný roh. Která noha vyskočí?
-  teen: Vrať čtyři nohy. Tipni, kolik zbytků kartonu pod visící nohou zastaví kývání.
-easier: Mladší pomocník hlásí „hop“, když některá noha vyskočí.
+  teen: Vrať 4 nohy. Kolik zbytků kartonu pod visící nohou zastaví kývání?
+easier: Místo nohou přilep pod rohy 4 stejné kostky a zkoušej stejně.
 next: Kolik kostek unese noha z papíru?
 how: 🛠️ Postav stoličku
 why: 💡 Pochop oporu
@@ -32,20 +33,24 @@ improve: 🚀 Vylepši stoličku
 gap: Strana sedáku
 construction:
   - [
-      "Připrav čtverce",
-      "Podle pravítka narýsuj na karton sedák 10 × 10 cm a dva čtverečky 4 × 4 cm. 🧑 Dospělý je vystřihne. Leží sedák na stole rovně?",
+      "Nalep díly na karton",
+      "Vystřihni ze šablony sedák, dva čtverečky a pás se čtyřmi nohami. Zatím stačí nahrubo. Sedák a čtverečky nalep na pevný karton. Nohy nalep na tenký karton, třeba z krabice od cereálií. Úzký proužek kolem čárkovaných čar nech bez lepidla, ať se dobře ohne.",
     ]
   - [
-      "Přilep čtyři nohy",
-      "Polož sedák na stůl. Do každého rohu postav kostku 1 cm od obou krajů. Přilep ji páskou zepředu a zezadu. Konec pásky ohni na sedák. Horní stěnu kostky nech bez pásky.",
+      "Vyřež a vystřihni díly",
+      "🧑 Dospělý vyřízne nožem sedák a dva čtverečky. Prořízne i pět červených škvír. Ty vystřihni čtyři nohy přesně podle čar. Každá má nahoře jazýček. Jsou všechny stejně dlouhé?",
     ]
   - [
-      "Nakresli dvě tečky",
-      "Otoč stoličku na nohy. Na předním i zadním kraji udělej značku 5 cm od rohu. Spoj je čárou. Na čáře odměř 35 mm od každého kraje a udělej tečky.",
+      "Zastrč čtyři nohy",
+      "Ohni každou nohu podle dlouhé čárkované čáry do pravého úhlu, barvou ven. Zastrč jazýček zespodu do škvíry v rohu, až se noha opře o sedák. Ohyb nohy míří k rohu sedáku. Pátá škvíra zůstane prázdná.",
+    ]
+  - [
+      "Srovnej je a přilep",
+      "Postav stoličku na rovný stůl. Přitlač dlaní doprostřed sedáku, až stojí všechny nohy. Potom ohni jazýčky ke středu sedáku a přilep je shora páskou. Stojí stolička pořád rovně?",
     ]
   - [
       "Zkus rovný stůl",
-      "Čára vede od tebe dozadu. Jedním prstem lehce stiskni přední tečku, pak zadní. Každou třikrát. Dívej se na nohy. Zůstaly všechny na stole? Zapiš to.",
+      "Nejdřív zapiš tři tipy. Prázdná škvíra je u tebe. Jedním prstem lehce stiskni přední tečku, pak zadní. Každou třikrát. Dívej se na nohy. Zůstaly všechny na stole? Zapiš to.",
     ]
   - [
       "Podlož jednu nohu",
@@ -53,12 +58,12 @@ construction:
     ]
   - [
       "Ze čtyř nohou udělej tři",
-      "Otoč stoličku nohama nahoru. Odlep obě přední nohy. Jednu přilep doprostřed předního kraje, 1 cm od něj. Zadní nohy nech na místě.",
+      "Dej hrbol stranou. Odlep obě přední nohy a vytáhni je. Jednu zastrč do prázdné škvíry uprostřed, barvou k sobě a druhou půlkou dozadu. Na rovném stole sedák přitlač a jazýček přilep. Zadní nohy nech na místě.",
     ]
   - [
       "Zkus tři nohy",
-      "Otoč stoličku na nohy, jedna noha je u tebe. Hrbol dej zase pod levou zadní. Tiskni stejné tečky. Uvolní se noha? Přestaň tlačit a přilep ji znovu.",
+      "Jedna noha je u tebe. Hrbol dej zase pod levou zadní. Tiskni stejné tečky a zapiš, co se stalo. Uvolní se noha? Přestaň tlačit a přilep ji znovu.",
     ]
 checks:
-  - ["Kývá se už na rovném stole", "Přitiskni kostky celou plochou k sedáku. Pak je znovu přilep."]
+  - ["Kývá se už na rovném stole", "Jedna noha sedí moc vysoko. Odlep její pásku, přitlač sedák a znovu ji přilep."]
   - ["Na hrbolu se nic neděje", "Zasuň hrbol pod celou nohu. Tiskni střídavě obě tečky."]

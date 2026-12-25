@@ -1,56 +1,42 @@
 # 💪 Elbow joint
 
-What path does a wrist follow as the forearm turns? The [triangle frame](../triangle-brace/README.md) tests how a brace limits movement at several corners. Here a single fixed pivot lets the child trace the path of one point and check its distance from the pivot.
+What path does a wrist follow as the forearm turns? The [triangle frame](../triangle-brace/README.md) tests how a brace limits movement at several corners. Here a single fixed pivot lets the child trace the path of one point and check its distance from the pivot. The [muscle pair arm](../muscle-pair-arm/README.md) then moves a similar elbow with two strings.
+
+A card arm lies on a stiff board. The upper arm with its striped sleeve is glued to the board and points to the bottom left corner. The forearm with an open hand turns around a split pin above it. A sharp pencil fits through a hole in the wrist and draws on a paper card taped to the top edge of the board. The card does not touch the pin, so the child can change it for each new try and keep the arm.
 
 ## 🧪 Family trial
 
-Work indoors at a clear table. The child cuts a clean 12 × 8 cm card into two 12 × 4 cm strips, labels the upper arm A and the forearm B, and marks one dot on A and two on B. Each dot lies 2 cm from the short edge and 2 cm from either side. Folding an A4 sheet in half both ways gives its middle without a long ruler.
+Work indoors at a clear table. The printed sheet carries both pieces in one frame of 11.5 × 17 cm. The child cuts out the frame, glues it whole on thin card and cuts out both outlines. Without a printer, two strips of 12 × 4 cm with dots 2 cm from their ends give the same 8 cm between pin and wrist. They are also the simpler start.
 
-1. An adult uses a pencil over a lump of modelling clay to make the three card holes and one separate hole in the paper. Keep fingers clear. The wrist hole at the end of B must admit the pencil tip.
-2. The child stacks the sheet, A and B and pushes the blunt 15 mm split pin down through them. The adult spreads its legs under the paper, covers both with 4 cm of tape and checks that B turns without tearing. Stop if the fastening loosens or a sharp edge appears. Keep the pin and model away from toddlers.
-3. Set B straight in line with A. The child draws a guess of the wrist's path on the sheet, holds A and the sheet with one hand and sweeps B upwards with the pencil in the wrist hole.
-4. Set B straight, slanting and up. For each pose write a guess, then measure from the centre of the pin head to the centre of the wrist hole in centimetres. Compare the differences in millimetres with the width of the marks.
-5. For the challenge for ages 10–12 build the [toilet-roll arm](#-toilet-roll-arm) and guess where the wrist stops.
+1. An adult cuts the 20 × 24 cm board from a stiff box with strong scissors and pierces the three rings with a sharp pencil over a lump of modelling clay. Keep fingers clear.
+2. The child marks a dot 10 cm from the left edge and 14 cm from the top edge of the board, glues the back of the upper arm and lays its hole over the dot. The adult pierces the board through that hole.
+3. The child pushes the 15 mm split pin through the forearm, the upper arm and the board, turns the board over, spreads the legs flat and covers them with 4 cm of tape. Stop if the fastening loosens or a sharp edge appears. Keep the pin and clay away from toddlers.
+4. The child folds an A4 sheet twice, cuts it into four cards and tapes one sideways under the forearm, in the middle of the top edge.
+5. With the elbow straight the child draws a guess of the path. Then the pencil in the wrist hole leads the forearm from the top right to the top left.
+6. For a straight, half bent and strongly bent elbow the child writes a guess and measures from the centre of the pin head to the centre of the wrist hole. Compare the differences in millimetres with the width of the marks.
 
-The first challenge compares the shortest and longest length. The pictures beside the explanation show the three poses only, so they do not give away the line. A pin that jams the paper and a sheet that turns with B each have a fault box.
+The first challenge compares the shortest and longest length. The second moves the pencil to a new hole 6 cm from the pin and asks for a new guess. No picture shows the drawn line. A card that slides and a sleeve that lifts each have a fault box.
 
-Allow about 25 minutes for ages 7–12 with an adult, without the toilet-roll arm. Estimate under CZK 50 for the sheet, one fastener and tape with reclaimed card. Assume a shared pencil, ruler, round-tipped scissors and reusable clay. Prices, timing and suitability await a family trial.
+Allow about 30–55 minutes for ages 7–12. The adult cuts one board and pierces four holes, an estimated 6 to 8 minutes. Estimate under CZK 50 for the paper, one fastener, glue and tape with reclaimed card. Assume a shared pencil, coloured pencils, ruler, scissors and reusable clay. Prices, timing and suitability await a family trial.
 
 ## 📐 Geometry
 
-The [Blender model](scripts/elbow_joint.py) uses the [dimensions in centimetres](dimensions.yaml). The 12 cm strip leaves 12 − 2 − 2 = 8 cm between hole centres. Rotating that rigid strip about a fixed pin puts the wrist on a circle of radius 8 cm. Measured wrist centres relative to the pin were (8, 0), (5.657, 5.657) and (0, 8) cm. All three radii measured 8.000 cm and both strips stayed within the sheet. The saved pose is diagonal.
+The [Blender model](scripts/elbow_joint.py) uses the [dimensions in centimetres](dimensions.yaml). One [outline script](scripts/elbow_outline.py) gives the model, the drawings and the printed sheet the same shapes. The wrist hole lies 8 cm from the pin. With the elbow straight, half bent and bent through a right angle, the measured wrist centres relative to the pin were (5.657, 5.657), (0, 8) and (−5.657, 5.657) cm. All three distances measured 8.000 cm.
 
-The model checked the aligned holes through a 0.152 cm stack. The ideal circular shank has 0.06 cm radial clearance, with tape reaching 0.652 cm past each flattened leg. These are illustrative hardware dimensions. Real pins, holes and pencil angles vary. The model captures bending in one plane and omits muscles and forearm rotation around its own length. It cannot verify friction, the drawn line or handling by children.
+| Check                                                     | Result |
+| --------------------------------------------------------- | ------ |
+| Drawing card above the glued upper arm (cm)               | 1.50   |
+| Pencil path inside the edges of the card, wrist hole (cm) | 1.77   |
+| Pencil path inside the edges of the card, 6 cm hole (cm)  | 0.74   |
+| Radial clearance at the pin, assumed hole and pin (cm)    | 0.06   |
+| Length of each pin leg that opens under the board (cm)    | 0.98   |
+| Tape past the end of each leg (cm)                        | 1.02   |
 
-## 🧻 Toilet-roll arm
-
-An optional printable page, *Ruka z ruliček* (*Toilet-roll arm*), turns the finished card elbow into a rounded arm. The pin, the holes, the sheet and the trace stay as they are, so the card route remains complete and the reach stays 8 cm. The pin joint is made only on the card and the construction pages. The page holds full-size 6 cm and 4 cm gauges, the 5 × 5 cm calibration square and five pictures.
-
-1. Use a 10 cm toilet roll, 4–5 cm across. An adult flattens it and cuts along both folds into two halves.
-2. The child lays each half dome up on its gauge and marks the end. The adult cuts it to 6 cm and 4 cm.
-3. Prepare four 14 cm strips of 15 mm wide tape. The 6 cm half sits flush with the free end of A. Press two strips over it and onto the sheet to hold A still.
-4. The top view shows the 4 cm half on B with a 2 cm gap from each end of the half to the centre of the pin or wrist hole. Wrap the other two strips of tape over the half and under B as shown in the end view.
-5. Press the tape flat onto the sheet. The red cross shows an example of a guess and is not the true stopping point. Set B straight, put the pencil through the wrist hole, follow the old line on the same sheet and keep turning until B stops.
-
-The challenge for ages 10–12 points to the page. The page says that the adult cuts the roll. Taping the shells to the strips makes both strips stiffer, and the reset is to lift B back to the right.
-
-The [model](scripts/elbow_joint.py) presses each half onto the 4 cm strip as a circular arch with its cut edges on the strip edges. It checks the narrowest and widest roll and hides the parts from the opening render. It turns B a degree at a time and finds where any part of B first reaches the upper-arm shell or its tape.
-
-| Check                                                     | Roll 4 cm across | Roll 5 cm across |
-| --------------------------------------------------------- | ---------------- | ---------------- |
-| Arch top above the sheet (cm)                             | 2.07             | 2.81             |
-| Arch bulge past each strip edge (cm)                      | 0.00             | 0.10             |
-| Tape flat on the sheet each side of A (cm)                | 3.79             | 3.00             |
-| Tape overlap under B (cm)                                 | 3.54             | 1.77             |
-| Gap from the corner of B behind the pin to the shell (cm) | 1.17             | 1.17             |
-| Gap from the pencil to the forearm shell (cm)             | 1.62             | 1.62             |
-| B meets the upper arm (degrees from the right)            | 127              | 125              |
-
-Both sizes leave the three test positions and the whole trace from the right to straight up free. The shells cover neither the pin head nor the wrist hole. A 10 cm roll gives both halves. The roll diameter and length are design assumptions, not measurements of local rolls. A roll narrower than 4 cm leaves its halves short of the strip edges. The model treats each half as an ideal arch, each tape band as a thin layer and contact as overlap in the paper plane. Hot glue is left out, so the arm can be taken apart again. Where a forearm band crosses A near the pin, B rides one layer of tape higher. The dome on B keeps a ruler off the strip, so measure the three positions with the card arm before the shells go on. The model makes no claim about how far a real elbow bends. Rolls are reused, and about 56 cm of extra tape stays within the estimate above. Print, physical, picture-sequence and child trials of the page are pending.
+The hand reaches 14.5 cm from the pin, so the fingers pass slightly over the edge of the board. The cone of a sharp pencil passes the wrist hole with room to spare. These are ideal dimensions. Real pins, holes and pencil angles vary. The model bends to both sides in one plane and leaves out muscles and the turn of the forearm around its own length. Nobody has built this version yet. The grip of the glue, the wear of the holes, the friction at the pin, the clarity of the drawn line and handling by children are pending a family trial.
 
 ## 📚 Sources
 
-- [BBC Bitesize, How do your muscles work?](https://bam.files.bbci.co.uk/bam/live/content/zytv7v4/pdf) is the earlier design source for a card arm joined at a split pin; unable to verify, the page could not be fetched on 2026-12-24. This version replaces the elastic muscle with a fixed paper background and a wrist hole for tracing.
+- [BBC Bitesize, How do your muscles work?](https://bam.files.bbci.co.uk/bam/live/content/zytv7v4/pdf) is the earlier design source for a card arm joined at a split pin; unable to verify, the page could not be fetched on 2026-12-24. This version replaces the elastic muscle with a glued upper arm, a drawing card and a wrist hole for tracing.
 - [US Consumer Product Safety Commission, Toys](https://www.cpsc.gov/id/Safety-Education/Toys) advises keeping small parts away from children under three.[^3]
 
 ## 🔬 Checked science
@@ -60,6 +46,7 @@ Both sizes leave the three test positions and the whole trace from the right to 
 
 ## 📝 Changelog
 
+- **v5.0** — Replace the two loose strips with an arm on a box-card board: a glued upper arm with a sleeve, a forearm with an open hand and a drawing card that can be changed. Add a printed template. Replace the toilet-roll arm with a challenge that moves the pencil hole. Update the model, drawings, faults and time. Set the time to 30–55 minutes.
 - **v4.0** — Add a simpler start and a link to *Muscle pair arm*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *Elbow joint* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll arm*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.

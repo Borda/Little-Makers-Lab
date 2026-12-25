@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: arm-reach-map
 views:
   preview: { position: [-2, -20, 50], target: [0, 0, 0], scale: 35, size: [1440, 880] }
-  lab: { position: [0, -21, 54], target: [0, 0, 0], scale: 53, size: [1440, 660] }
-minutes: 40
+  lab: { position: [0, -21, 54], target: [0, 0, 0], scale: 49, size: [1440, 660] }
+minutes: 25–60
 age: 7–12
 next: circle-centre
 difficulty: medium

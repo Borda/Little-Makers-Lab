@@ -24,6 +24,7 @@ The [model](scripts/mandarin_sections.py) uses the [illustrative dimensions](dim
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the troubleshooting. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Cucumber juice*. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the steps, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Clarify how to compare juice sacs on dry spots and record drops.
 - **v2.0** — Add family play and discovery tasks to *Inside a mandarin* and revise the trial instructions.

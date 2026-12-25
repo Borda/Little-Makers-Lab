@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: folded-fan
 views:
   preview: { position: [1, -28, 63], target: [0, 0, 0.4], scale: 50, size: [1440, 880] }
   lab: { position: [1, -25, 65], target: [0, 0, 0.4], scale: 46, size: [1440, 760] }
-minutes: 25
+minutes: 35–85
 age: 7–12
 next: house-ventilation
 difficulty: medium

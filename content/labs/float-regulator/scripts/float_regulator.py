@@ -1,7 +1,7 @@
 """Build and measure a rocking channel with two bowls and a bottle float.
 
 Purpose: Give the card an editable view of the shallow tray, support, bowls,
-    folded carton channel and float as the water level changes.
+    folded carton channel, saddle, notched cradle and float as the water level changes.
 Scope: Read centimetres from the lab geometry file. Static poses assume that
     the bottle follows the water level. They establish fit and reachable
     slopes. Real flotation, friction in the straw and diversion need testing.
@@ -11,9 +11,10 @@ Failure: Raise ValueError before export on interference or loss of catch span.
 Used by: The shared studio for the model check and illustrated opening.
 """
 
-from math import asin, cos, degrees, pi, sin
+from math import asin, atan, cos, degrees, pi, sin
 
 import bpy
+from geometry import check_length, mesh_bounds, mesh_object
 from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
@@ -39,6 +40,79 @@ def _cylinder(name, location, radius, length, finish):
     return part
 
 
+def _rest_height(d: dict) -> float:
+    """Return the height of the skewer axis above the box when it settles in a V notch.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Returns:
+        Height of the skewer axis above the top of the box.
+
+    Raises:
+        ValueError: If the skewer does not sink below the rim of the notch.
+
+    Examples:
+        >>> d = {"cradle_side": 2, "notch_depth": 1.2, "notch_width": 0.6, "skewer_radius": 0.13}
+        >>> round(_rest_height(d), 2)
+        1.34
+    """
+    half_angle = atan(d["notch_width"] / 2 / d["notch_depth"])
+    height = d["cradle_side"] - d["notch_depth"] + d["skewer_radius"] / sin(half_angle)
+    if height + d["skewer_radius"] >= d["cradle_side"]:
+        raise ValueError("The whole skewer must sink below the rim of the notch")
+    return height
+
+
+def _cradle(d: dict, finish: bpy.types.Material) -> None:
+    """Fold the notched carton strip on top of the box and check that the channel rocks between its ends.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        finish: Material of the milk carton.
+
+    Raises:
+        ValueError: If the cradle overhangs the box, pinches the channel or lets the skewer slip out endways.
+
+    Examples:
+        >>> _cradle(d, carton)  # doctest: +SKIP
+    """
+    width, base, side, stock = d["cradle_width"], d["cradle_base"], d["cradle_side"], d["thickness"]
+    channel, top = d["blank_width"] - 2 * d["fold"], d["box_height"]
+    gap = base / 2 - stock - channel / 2
+    beyond = (d["skewer_length"] - base) / 2
+    if width > d["box_width"] or base > d["box_depth"] or gap < 0.3 or beyond < gap + 0.3:
+        raise ValueError("The cradle must fit the box, clear the channel and keep both skewer ends in the notches")
+    box("Cradle base", (0, 0, top + stock / 2), (width, base, stock), finish, 0.01)
+    half, notch = width / 2, d["notch_width"] / 2
+    outline = (
+        (-half, 0),
+        (half, 0),
+        (half, side),
+        (notch, side),
+        (0, side - d["notch_depth"]),
+        (-notch, side),
+        (-half, side),
+    )
+    count = len(outline)
+    for end in (-1, 1):
+        rows = sorted((end * base / 2, end * (base / 2 - stock)))
+        vertices = [(x, y, top + z) for y in rows for x, z in outline]
+        sides = [(i, (i + 1) % count, (i + 1) % count + count, i + count) for i in range(count)]
+        part = mesh_object(
+            "Notched cradle end",
+            vertices,
+            [tuple(range(count)), tuple(range(2 * count - 1, count - 1, -1)), *sides],
+            finish,
+        )
+        (x0, x1), _, (z0, z1) = mesh_bounds(part)
+        check_length("Cradle width", x1 - x0, width)
+        check_length("Raised cradle end", z1 - z0, side)
+    print(
+        f"Cradle: {gap:.2f} cm beside the channel, skewer reaches {beyond:.2f} cm past each end, axis {top + _rest_height(d):.2f} cm high"
+    )
+
+
 def assemble() -> None:
     """Verify low, high and restored levels, then display the level position at the balance depth."""
     d = dimensions()
@@ -48,7 +122,7 @@ def assemble() -> None:
     cap_height, level = d["cap_height"], d["level_depth"]
     box_height, box_width, box_depth = d["box_height"], d["box_width"], d["box_depth"]
     skewer = d["skewer_radius"]
-    axis = box_height + straw
+    axis = box_height + _rest_height(d)
     channel = blank - 2 * fold
     if not 0 < offset < length / 2 or not 0 < cap_height < height or channel <= d["straw_length"]:
         raise ValueError("The folded channel must cover the straw and hold the bottle beneath its left end")
@@ -74,8 +148,7 @@ def assemble() -> None:
     gap = 2 * distance - span - 2 * wall
     if gap < box_width:
         raise ValueError("The support must fit between both tubs")
-    if (box_depth - channel) / 2 < 1 or d["skewer_length"] > box_depth:
-        raise ValueError("The box must leave room to tape both skewer ends beside the channel")
+    _cradle(d, carton)
     box("Support box", (0, 0, box_height / 2), (box_width, box_depth, box_height), kraft, 0.12)
     for name, bar, reach, finish in (
         ("Straw bearing", straw, d["straw_length"], red),
@@ -83,8 +156,10 @@ def assemble() -> None:
     ):
         part = _cylinder(name, (0, 0, axis), bar, reach, finish)
         part.rotation_euler.x = pi / 2
+    saddle = _cylinder("Carton saddle over straw", (0, 0, axis), straw + 0.9 * stock, d["saddle_width"] - 0.1, carton)
+    saddle.rotation_euler.x = pi / 2
     for side in (-1, 1):
-        box("Tape over skewer end", (0, side * (box_depth / 2 - 0.65), axis + skewer), (3, 0.9, 0.05), amber, 0.01)
+        box("Tape on cradle base", (side * 2, 0, box_height + stock + 0.03), (0.9, 4.8, 0.04), amber, 0.01)
 
     # These are rigid positions above the skewer axis at the balance depth.
     parts = [
@@ -100,6 +175,12 @@ def assemble() -> None:
         _cylinder("Bottle cap taped to floor", (-offset, 0, -cap_height / 2), radius * 0.53, cap_height, red),
     ]
     bottle = parts[2]
+    wing = (d["saddle_length"] - (pi + 2) * straw) / 2
+    if offset - radius < straw + wing:
+        raise ValueError("The saddle must end before the bottle")
+    for side in (-1, 1):
+        spot = (side * (straw + wing / 2), 0, -stock / 2)
+        parts.append(box("Saddle wing", spot, (wing, d["saddle_width"], stock), carton, 0.01))
     parts.append(_cylinder("Bottle label", (-offset, 0, -height * 0.56), radius * 1.01, 2, blue))
     for side in (-1, 1):
         y = side * (channel - stock) / 2
@@ -129,12 +210,13 @@ def assemble() -> None:
             abs(outlet.x - catcher) >= span / 2 or axis + outlet.z <= floor + depth for outlet, catcher in outlets
         ):
             raise ValueError("Both outlets must clear the rim and end above their own bowl")
-        roof_gap = straw * cos(angle) + axis - box_height - box_width / 2 * abs(sin(angle))
+        under_wing = (straw - stock) * cos(angle) - box_width / 2 * abs(sin(angle))
+        roof_gap = axis + min(under_wing, -straw - stock) - box_height - stock
         if roof_gap <= 0:
-            raise ValueError("The rocking channel must clear the top of the box")
+            raise ValueError("The rocking channel must clear the cradle on the box")
         lower = "level" if angle == 0 else "right end lower" if angle > 0 else "left end lower"
         print(
-            f"{trial:g} cm water: {degrees(angle):+.2f}°; {lower}; {roof_gap:.2f} cm above the box; "
+            f"{trial:g} cm water: {degrees(angle):+.2f}°; {lower}; {roof_gap:.2f} cm above the cradle base; "
             f"{clearance:.2f} cm floor, {wall_gap:.2f} cm side clearance, {depth - trial:.2f} cm freeboard"
         )
     box("Left bowl water", (-distance, 0, floor + trial / 2), (span - 0.04, span - 0.04, trial), water, 0.03)

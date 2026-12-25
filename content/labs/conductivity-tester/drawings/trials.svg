@@ -3,14 +3,14 @@
   <g>
     <g transform="translate(0 0)">
       <rect x="3" y="3" width="154" height="106" rx="10" fill="#EFF6F9"/>
-      <g transform="translate(-10 6) scale(0.6)">
+      <g transform="translate(-10 3) scale(0.6)">
         <g>
-          <path d="M51 57C24 60 22 84 58 82C92 80 115 62 115 88" fill="none" stroke="#153449" stroke-width="6.4"/>
-          <path d="M51 57C24 60 22 84 58 82C92 80 115 62 115 88" fill="none" stroke="#3E6075" stroke-width="3.6"/>
+          <path d="M51 57C24 60 20 86 56 84C88 82 115 59 115 83" fill="none" stroke="#153449" stroke-width="6.4"/>
+          <path d="M51 57C24 60 20 86 56 84C88 82 115 59 115 83" fill="none" stroke="#3E6075" stroke-width="3.6"/>
         </g>
         <g>
-          <path d="M241 52C274 54 274 84 238 83C200 82 172 66 172 88" fill="none" stroke="#153449" stroke-width="6.4"/>
-          <path d="M241 52C274 54 274 84 238 83C200 82 172 66 172 88" fill="none" stroke="#3E6075" stroke-width="3.6"/>
+          <path d="M241 52C276 54 276 86 238 84C204 82 172 59 172 83" fill="none" stroke="#153449" stroke-width="6.4"/>
+          <path d="M241 52C276 54 276 86 238 84C204 82 172 59 172 83" fill="none" stroke="#3E6075" stroke-width="3.6"/>
         </g>
         <g>
           <path d="M169 52C146 52 124 66 90 57" fill="none" stroke="#9C2F22" stroke-width="6.4"/>
@@ -34,22 +34,36 @@
           <rect x="174" y="35" width="62" height="34" rx="3" fill="#DCE7EC" stroke="#153449" stroke-width="1.3"/>
           <rect x="170" y="45" width="5" height="14" rx="1" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.2"/>
           <path d="M236 43L230 46L236 49L230 52L236 55L230 58L236 61" fill="none" stroke="#4A6273" stroke-width="1.8"/>
-          <path d="M181 52H193M187 46V58M213 52H223" fill="none" stroke="#153449" stroke-width="3"/>
+          <g data-symbol="supplies/battery" transform="translate(205 52) rotate(-90)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 11V6.5Q25 4 27.5 4H36.5Q39 4 39 6.5V11Z" fill="#D2E6F3" stroke="#4A6273"/>
+<path d="M34.5 5H36.5Q38 5 38 6.5V10H34.5Z" fill="#A9C4D6"/>
+<path d="M15.5 26H48.5V54Q48.5 60 42.5 60H21.5Q15.5 60 15.5 54Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M42 27H47.6V54Q47.6 59.1 42.5 59.1H21.5Q18.5 59.1 17.2 57H37Q42 57 42 52Z" fill="#2E968B"/>
+<path d="M15.5 26V16Q15.5 10 21.5 10H42.5Q48.5 10 48.5 16V26Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M42 10.9H42.5Q47.6 10.9 47.6 16V25.1H42Z" fill="#DE9F2F"/>
+<path d="M20.5 21V17.5Q20.5 15 23 15" fill="none" stroke="#FFF4C9" stroke-width="2.6"/>
+<path d="M20.5 31V43" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+<path d="M27.5 18H36.5M32 13.5V22.5" fill="none" stroke="#8A5A12" stroke-width="2.8"/>
+<path d="M27.5 50H36.5" fill="none" stroke="#0B5A55" stroke-width="2.8"/>
+</g>
+<!-- end supplies/battery -->
+          </g>
         </g>
-        <g transform="translate(207 125)">
+        <g transform="translate(207 136)">
           <path d="M-4 -7Q0 -7 0 -3L0 3Q0 7 -4 7L-104 5C-114 6 -120 19 -138 19C-152 19 -160 10 -160 0C-160 -10 -152 -19 -138 -19C-120 -19 -114 -6 -104 -5Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7"/>
           <path d="M-1.6 3Q-1.6 5.6 -4 5.6L-104 3.8L-104 1.6L-1.6 2.4Z" fill="#9FB3BF" stroke="none" stroke-width="0"/>
           <path d="M-122 0C-122 8 -130 13 -138 13C-148 13 -154 7 -154 0C-154 -7 -148 -13 -138 -13C-130 -13 -122 -8 -122 0Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.2"/>
           <path d="M-149 -3Q-147 -8 -141 -9" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
         </g>
-        <g transform="translate(115 124)">
-          <path d="M-5 -14L-4.5 3L-1 6L-0.6 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
-          <path d="M5 -14L4.5 3L1 6L0.6 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
+        <g transform="translate(115 120)">
+          <path d="M-6 -14L-7 3L-2.6 6L-1.2 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
+          <path d="M6 -14L7 3L2.6 6L1.2 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
           <path d="M-4.5 -40H4.5L7.5 -28L6.5 -12H-6.5L-7.5 -28Z" fill="#3E6075" stroke="#153449" stroke-width="1.7"/>
         </g>
-        <g transform="translate(172 124)">
-          <path d="M-5 -14L-4.5 3L-1 6L-0.6 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
-          <path d="M5 -14L4.5 3L1 6L0.6 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
+        <g transform="translate(172 120)">
+          <path d="M-6 -14L-7 3L-2.6 6L-1.2 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
+          <path d="M6 -14L7 3L2.6 6L1.2 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
           <path d="M-4.5 -40H4.5L7.5 -28L6.5 -12H-6.5L-7.5 -28Z" fill="#3E6075" stroke="#153449" stroke-width="1.7"/>
         </g>
       </g>
@@ -59,14 +73,14 @@
   <g>
     <g transform="translate(160 0)">
       <rect x="3" y="3" width="154" height="106" rx="10" fill="#EFF6F9"/>
-      <g transform="translate(-10 6) scale(0.6)">
+      <g transform="translate(-10 3) scale(0.6)">
         <g>
-          <path d="M51 57C24 60 22 84 58 82C92 80 115 62 115 88" fill="none" stroke="#153449" stroke-width="6.4"/>
-          <path d="M51 57C24 60 22 84 58 82C92 80 115 62 115 88" fill="none" stroke="#3E6075" stroke-width="3.6"/>
+          <path d="M51 57C24 60 20 86 56 84C88 82 115 59 115 83" fill="none" stroke="#153449" stroke-width="6.4"/>
+          <path d="M51 57C24 60 20 86 56 84C88 82 115 59 115 83" fill="none" stroke="#3E6075" stroke-width="3.6"/>
         </g>
         <g>
-          <path d="M241 52C274 54 274 84 238 83C200 82 172 66 172 88" fill="none" stroke="#153449" stroke-width="6.4"/>
-          <path d="M241 52C274 54 274 84 238 83C200 82 172 66 172 88" fill="none" stroke="#3E6075" stroke-width="3.6"/>
+          <path d="M241 52C276 54 276 86 238 84C204 82 172 59 172 83" fill="none" stroke="#153449" stroke-width="6.4"/>
+          <path d="M241 52C276 54 276 86 238 84C204 82 172 59 172 83" fill="none" stroke="#3E6075" stroke-width="3.6"/>
         </g>
         <g>
           <path d="M169 52C146 52 124 66 90 57" fill="none" stroke="#9C2F22" stroke-width="6.4"/>
@@ -90,22 +104,36 @@
           <rect x="174" y="35" width="62" height="34" rx="3" fill="#DCE7EC" stroke="#153449" stroke-width="1.3"/>
           <rect x="170" y="45" width="5" height="14" rx="1" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.2"/>
           <path d="M236 43L230 46L236 49L230 52L236 55L230 58L236 61" fill="none" stroke="#4A6273" stroke-width="1.8"/>
-          <path d="M181 52H193M187 46V58M213 52H223" fill="none" stroke="#153449" stroke-width="3"/>
+          <g data-symbol="supplies/battery" transform="translate(205 52) rotate(-90)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 11V6.5Q25 4 27.5 4H36.5Q39 4 39 6.5V11Z" fill="#D2E6F3" stroke="#4A6273"/>
+<path d="M34.5 5H36.5Q38 5 38 6.5V10H34.5Z" fill="#A9C4D6"/>
+<path d="M15.5 26H48.5V54Q48.5 60 42.5 60H21.5Q15.5 60 15.5 54Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M42 27H47.6V54Q47.6 59.1 42.5 59.1H21.5Q18.5 59.1 17.2 57H37Q42 57 42 52Z" fill="#2E968B"/>
+<path d="M15.5 26V16Q15.5 10 21.5 10H42.5Q48.5 10 48.5 16V26Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M42 10.9H42.5Q47.6 10.9 47.6 16V25.1H42Z" fill="#DE9F2F"/>
+<path d="M20.5 21V17.5Q20.5 15 23 15" fill="none" stroke="#FFF4C9" stroke-width="2.6"/>
+<path d="M20.5 31V43" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+<path d="M27.5 18H36.5M32 13.5V22.5" fill="none" stroke="#8A5A12" stroke-width="2.8"/>
+<path d="M27.5 50H36.5" fill="none" stroke="#0B5A55" stroke-width="2.8"/>
+</g>
+<!-- end supplies/battery -->
+          </g>
         </g>
-        <g transform="translate(207 125)">
+        <g transform="translate(207 136)">
           <path d="M-4 -7Q0 -7 0 -3L0 3Q0 7 -4 7L-104 5C-114 6 -120 19 -138 19C-152 19 -160 10 -160 0C-160 -10 -152 -19 -138 -19C-120 -19 -114 -6 -104 -5Z" fill="#8FD19E" stroke="#1F6B45" stroke-width="1.7"/>
           <path d="M-1.6 3Q-1.6 5.6 -4 5.6L-104 3.8L-104 1.6L-1.6 2.4Z" fill="#5DB376" stroke="none" stroke-width="0"/>
           <path d="M-122 0C-122 8 -130 13 -138 13C-148 13 -154 7 -154 0C-154 -7 -148 -13 -138 -13C-130 -13 -122 -8 -122 0Z" fill="#6CC084" stroke="#1F6B45" stroke-width="1.2"/>
           <path d="M-149 -3Q-147 -8 -141 -9" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
         </g>
-        <g transform="translate(115 124)">
-          <path d="M-5 -14L-4.5 3L-1 6L-0.6 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
-          <path d="M5 -14L4.5 3L1 6L0.6 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
+        <g transform="translate(115 120)">
+          <path d="M-6 -14L-7 3L-2.6 6L-1.2 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
+          <path d="M6 -14L7 3L2.6 6L1.2 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
           <path d="M-4.5 -40H4.5L7.5 -28L6.5 -12H-6.5L-7.5 -28Z" fill="#3E6075" stroke="#153449" stroke-width="1.7"/>
         </g>
-        <g transform="translate(172 124)">
-          <path d="M-5 -14L-4.5 3L-1 6L-0.6 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
-          <path d="M5 -14L4.5 3L1 6L0.6 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
+        <g transform="translate(172 120)">
+          <path d="M-6 -14L-7 3L-2.6 6L-1.2 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
+          <path d="M6 -14L7 3L2.6 6L1.2 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
           <path d="M-4.5 -40H4.5L7.5 -28L6.5 -12H-6.5L-7.5 -28Z" fill="#3E6075" stroke="#153449" stroke-width="1.7"/>
         </g>
       </g>
@@ -115,14 +143,14 @@
   <g>
     <g transform="translate(320 0)">
       <rect x="3" y="3" width="154" height="106" rx="10" fill="#EFF6F9"/>
-      <g transform="translate(-10 6) scale(0.6)">
+      <g transform="translate(-10 3) scale(0.6)">
         <g>
-          <path d="M51 57C24 60 22 84 58 82C92 80 115 62 115 88" fill="none" stroke="#153449" stroke-width="6.4"/>
-          <path d="M51 57C24 60 22 84 58 82C92 80 115 62 115 88" fill="none" stroke="#3E6075" stroke-width="3.6"/>
+          <path d="M51 57C24 60 20 86 56 84C88 82 115 59 115 83" fill="none" stroke="#153449" stroke-width="6.4"/>
+          <path d="M51 57C24 60 20 86 56 84C88 82 115 59 115 83" fill="none" stroke="#3E6075" stroke-width="3.6"/>
         </g>
         <g>
-          <path d="M241 52C274 54 274 84 238 83C200 82 172 66 172 88" fill="none" stroke="#153449" stroke-width="6.4"/>
-          <path d="M241 52C274 54 274 84 238 83C200 82 172 66 172 88" fill="none" stroke="#3E6075" stroke-width="3.6"/>
+          <path d="M241 52C276 54 276 86 238 84C204 82 172 59 172 83" fill="none" stroke="#153449" stroke-width="6.4"/>
+          <path d="M241 52C276 54 276 86 238 84C204 82 172 59 172 83" fill="none" stroke="#3E6075" stroke-width="3.6"/>
         </g>
         <g>
           <path d="M169 52C146 52 124 66 90 57" fill="none" stroke="#9C2F22" stroke-width="6.4"/>
@@ -146,14 +174,28 @@
           <rect x="174" y="35" width="62" height="34" rx="3" fill="#DCE7EC" stroke="#153449" stroke-width="1.3"/>
           <rect x="170" y="45" width="5" height="14" rx="1" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.2"/>
           <path d="M236 43L230 46L236 49L230 52L236 55L230 58L236 61" fill="none" stroke="#4A6273" stroke-width="1.8"/>
-          <path d="M181 52H193M187 46V58M213 52H223" fill="none" stroke="#153449" stroke-width="3"/>
+          <g data-symbol="supplies/battery" transform="translate(205 52) rotate(-90)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 11V6.5Q25 4 27.5 4H36.5Q39 4 39 6.5V11Z" fill="#D2E6F3" stroke="#4A6273"/>
+<path d="M34.5 5H36.5Q38 5 38 6.5V10H34.5Z" fill="#A9C4D6"/>
+<path d="M15.5 26H48.5V54Q48.5 60 42.5 60H21.5Q15.5 60 15.5 54Z" fill="#45B8AC" stroke="#0B5A55"/>
+<path d="M42 27H47.6V54Q47.6 59.1 42.5 59.1H21.5Q18.5 59.1 17.2 57H37Q42 57 42 52Z" fill="#2E968B"/>
+<path d="M15.5 26V16Q15.5 10 21.5 10H42.5Q48.5 10 48.5 16V26Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M42 10.9H42.5Q47.6 10.9 47.6 16V25.1H42Z" fill="#DE9F2F"/>
+<path d="M20.5 21V17.5Q20.5 15 23 15" fill="none" stroke="#FFF4C9" stroke-width="2.6"/>
+<path d="M20.5 31V43" fill="none" stroke="#B5EBE3" stroke-width="2.6"/>
+<path d="M27.5 18H36.5M32 13.5V22.5" fill="none" stroke="#8A5A12" stroke-width="2.8"/>
+<path d="M27.5 50H36.5" fill="none" stroke="#0B5A55" stroke-width="2.8"/>
+</g>
+<!-- end supplies/battery -->
+          </g>
         </g>
-        <g transform="translate(115 124)">
+        <g transform="translate(115 120)">
           <path d="M-6 -14L-7 3L-2.6 6L-1.2 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
           <path d="M6 -14L7 3L2.6 6L1.2 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
           <path d="M-4.5 -40H4.5L7.5 -28L6.5 -12H-6.5L-7.5 -28Z" fill="#3E6075" stroke="#153449" stroke-width="1.7"/>
         </g>
-        <g transform="translate(172 124)">
+        <g transform="translate(172 120)">
           <path d="M-6 -14L-7 3L-2.6 6L-1.2 -14Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.4"/>
           <path d="M6 -14L7 3L2.6 6L1.2 -14Z" fill="#A9C4D6" stroke="#4A6273" stroke-width="1.4"/>
           <path d="M-4.5 -40H4.5L7.5 -28L6.5 -12H-6.5L-7.5 -28Z" fill="#3E6075" stroke="#153449" stroke-width="1.7"/>

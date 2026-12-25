@@ -1,22 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 176" stroke-linecap="round" stroke-linejoin="round">
-  <title>Turn the sheet over like a page, so the taped side faces down and the tape ends point left</title>
-  <path d="M47.0 75.2V62.0C49.6 41.5 117.0 41.5 119.6 62.0V75.2" fill="none" stroke="#153449" stroke-width="2.6"/>
-  <path d="M14 62h138.6v97.67999999999999h-138.6Z" fill="#F47750"/>
-  <path d="M14 154.68h138.6v5h-138.6Z" fill="#D95B46"/>
-  <path d="M14 62h138.6v97.67999999999999h-138.6Z" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
-  <rect x="14" y="62" width="145.2" height="13.2" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.8"/>
-  <rect x="14" y="146.48" width="145.2" height="13.2" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.8"/>
-  <path d="M47.0 62V75.2" fill="none" stroke="#153449" stroke-width="2.6"/>
-  <rect x="42" y="65" width="10" height="7.2" rx="2" fill="#FFE88A"/>
-  <path d="M47.0 64V73.2" fill="none" stroke="#8A5A12" stroke-width="1.8"/>
-  <path d="M119.6 62V75.2" fill="none" stroke="#153449" stroke-width="2.6"/>
-  <rect x="114.6" y="65" width="10" height="7.2" rx="2" fill="#FFE88A"/>
-  <path d="M119.6 64V73.2" fill="none" stroke="#8A5A12" stroke-width="1.8"/>
-  <path d="M279.0 75.2V62.0C281.6 41.5 349.0 41.5 351.6 62.0V75.2" fill="none" stroke="#153449" stroke-width="2.6"/>
-  <path d="M246 62h138.6v97.67999999999999h-138.6Z" fill="#F47750"/>
-  <path d="M246 154.68h138.6v5h-138.6Z" fill="#D95B46"/>
-  <path d="M246 62h138.6v97.67999999999999h-138.6Z" fill="none" stroke="#9C2F22" stroke-width="2.2"/>
-  <rect x="239.4" y="62" width="6.6" height="13.2" rx="0" fill="#FFF0A8" stroke="#8A5A12" stroke-width="1.8"/>
-  <rect x="239.4" y="146.48" width="6.6" height="13.2" rx="0" fill="#FFF0A8" stroke="#8A5A12" stroke-width="1.8"/>
-  <path d="M146 36Q200 -4 262 34M247 34L263 35L257 20" fill="none" stroke="#066E69" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 196" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lay the string ends 2 cm onto the upper edge, 5 cm from each corner, and tape over them</title>
+  <path d="M154.0 34.0C158.0 3.0 260.0 3.0 264.0 34.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M104.0 34.0L314.0 34.0L274.0 182.0L144.0 182.0Z" fill="#F47750" stroke="#9C2F22" stroke-width="2.2"/>
+  <rect x="138.6" y="162" width="150" height="20" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="121.3" y="98" width="190" height="20" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.8"/>
+  <rect x="104" y="34" width="220" height="20" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M154.0 34.0V54.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="149" y="37" width="10" height="14" rx="2" fill="#FFE88A"/>
+  <path d="M154.0 36.0V52.0" fill="none" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M264.0 34.0V54.0" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <rect x="259" y="37" width="10" height="14" rx="2" fill="#FFE88A"/>
+  <path d="M264.0 36.0V52.0" fill="none" stroke="#8A5A12" stroke-width="1.8"/>
+  <g data-role="dimension">
+    <path d="M104 68L154 68M104 62L104 74M154 62L154 74" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="152" y="96" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M264 68L314 68M264 62L264 74M314 62L314 74" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="268" y="96" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M90 34L90 54M96 34L84 34M96 54L84 54" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="80" y="54" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
+  </g>
 </svg>

@@ -1,24 +1,24 @@
 """Model a dry tabletop well with a pencil axle and a small suspended cup.
 
-Purpose: Check the frame holes, crank sweep and travel for all three start depths.
+Purpose: Check the frame holes, the sweep of the clothes peg on the crank wheel and travel for all three start depths.
     Also check the optional thick axle made from a corrugated strip rolled onto the same pencil.
 Scope: Read centimetres from the well geometry and assemble the card walls, captured axle, printed scale,
-    crank, tape stop, line and cup. Treat the first layer of string as adjacent turns and let the cup hang vertically.
+    crank wheel, peg, rolled collars, roof, line and cup. Treat the first layer of string as adjacent turns and let the cup hang vertically.
     The line leaves the front of the thick axle as it does on the pencil.
     Geometry does not establish available torque, attachment strength, cord friction or run counts.
 Usage: Run make model well-winch or make lab well-winch from the repository root.
 Outputs: Add the rigid parts, winding line, tabletop and lighting to the studio.
-    Report the thick axle's gaps to the box, the cup clearances and the turns for every start depth.
+    Report the peg clearances, the thick axle's gaps to the box, the cup clearances and the turns for every start depth.
 Failure: Raise ValueError if any of the three positions interferes with the frame or consumes the line.
     Raise ValueError if the thick axle rubs the box, the cup touches it or a wall, or the printed parts misfit.
 Used by: The shared Blender studio for model checks and the lab and chapter opening views.
 """
 
-from math import ceil, cos, inf, isclose, pi, sin, sqrt
+from math import atan2, ceil, cos, inf, isclose, pi, sin, sqrt, tan
 
 import bpy
 from geometry import mesh_bounds
-from mathutils import Vector
+from mathutils import Matrix, Vector
 from studio import box, dimensions, light, material
 
 #: Line kept for the knot at the cup and the tape on the axle, as in the pencil check.
@@ -73,6 +73,128 @@ def _tube(name, center, radius, length, finish):
     return obj
 
 
+def _prism(name, center, flats, sides, length, finish):
+    """Make a regular prism along the axle with a flat side on top."""
+    bpy.ops.mesh.primitive_cylinder_add(vertices=sides, radius=flats / 2 / cos(pi / sides), depth=length)
+    obj = bpy.context.object
+    obj.name = name
+    # Turn half a corner so a flat side faces up, then lay the prism along the axle.
+    turn = pi / sides if sides % 4 == 0 else 0
+    obj.data.transform(Matrix.Rotation(pi / 2, 4, "Y") @ Matrix.Rotation(turn, 4, "Z"))
+    obj.location = center
+    obj.data.materials.append(finish)
+    return obj
+
+
+def _sheet(name, points, finish):
+    """Fill one flat polygon, such as a printed quarter of the wheel."""
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(points, [], [range(len(points))])
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    mesh.materials.append(finish)
+
+
+def _corner_radius(d):
+    """Measure the hexagonal pencil from its centre to a corner."""
+    return d["axle_flats"] / sqrt(3)
+
+
+def _lift(d):
+    """Measure the string wound up by one turn: the outline of the pencil at the centre of the string."""
+    return 6 * _corner_radius(d) + pi * d["line_diameter"]
+
+
+def _wheel_x(d):
+    """Return the inner and outer face of the crank wheel along the axle."""
+    inner = d["frame_width"] / 2 + d["axle_play"] + d["collar_width"]
+    return inner, inner + d["wheel_layers"] * d["card"]
+
+
+def _collar_diameter(d):
+    """Estimate a strip rolled onto the pencil from the area of its edge."""
+    return _rolled_diameter(d, d["card"], d["collar_strip"])
+
+
+def _wheel(d, y, stock):
+    """Glue two octagons together and print the quarters on the outside."""
+    z, (inner, outer), a = d["axle_height"], _wheel_x(d), d["wheel_flats"] / 2
+    layers = []
+    for i in range(d["wheel_layers"]):
+        x = inner + (i + 0.5) * d["card"]
+        layers.append(_prism("Card wheel layer", (x, y, z), d["wheel_flats"], 8, d["card"] - 0.02, stock))
+    colours = [material("Yellow paper", (0.95, 0.70, 0.30), (15, 15, 15), 0.002)]
+    colours.append(material("Mint paper", (0.55, 0.80, 0.72), (15, 15, 15), 0.002))
+    t = a * tan(pi / 8)
+    quarter = [(0, 0), (0, a), (t, a), (a, t), (a, 0)]
+    for i in range(4):
+        c, s = round(cos(i * pi / 2)), round(sin(i * pi / 2))
+        points = [(outer + 0.012, y + u * c - v * s, z + u * s + v * c) for u, v in quarter]
+        _sheet("Printed quarter", points, colours[i % 2])
+    return layers
+
+
+def _peg(d, y):
+    """Clip a wooden peg on the top of the wheel, where every start of the test has it."""
+    wood = material("Beech peg", (0.80, 0.60, 0.38), (2, 10, 10), 0.01)
+    metal = material("Peg spring metal", (0.55, 0.57, 0.60), (12, 12, 12), 0.002)
+    inner, outer = _wheel_x(d)
+    middle, edge = (inner + outer) / 2, d["axle_height"] + d["wheel_flats"] / 2
+    limb = (d["peg_thickness"] - (outer - inner)) / 2
+    height = edge - d["peg_grip"] + d["peg_length"] / 2
+    parts = []
+    for side in (-1, 1):
+        x = middle + side * (outer - inner + limb) / 2
+        parts.append(box("Peg limb", (x, y, height), (limb, d["peg_width"], d["peg_length"]), wood, 0.1))
+    spring = edge + 0.6
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=32, radius=0.3, depth=d["peg_width"] + 0.3, location=(middle, y, spring), rotation=(pi / 2, 0, 0)
+    )
+    bpy.context.object.data.materials.append(metal)
+    return parts
+
+
+def _roof(d, finish, tape):
+    """Rest one folded sheet on the top edges of the box and tape its corners to the side walls."""
+    slope, run = d["roof_length"] / 2, d["frame_depth"] / 2
+    rest = slope - d["roof_overhang"]
+    if rest <= run:
+        raise ValueError("The roof must rise from both edges of the box")
+    angle = atan2(sqrt(rest**2 - run**2), run)
+    ridge = d["frame_height"] + rest * sin(angle)
+    for side in (-1, 1):
+        centre = (0, side * slope / 2 * cos(angle), ridge - slope / 2 * sin(angle) + d["card"] / 2)
+        half = box("Roof half", centre, (d["frame_width"], slope, d["card"]), finish, 0.05)
+        half.rotation_euler = (-side * angle, 0, 0)
+        for wall in (-1, 1):
+            x = wall * (d["frame_width"] / 2 + 0.03)
+            box("Roof tape", (x, side * (run - 0.8), d["frame_height"] - 0.6), (0.04, 1.4, 2.6), tape, 0.01)
+    eave = d["frame_height"] - d["roof_overhang"] * sin(angle)
+    if eave <= d["axle_height"] + d["axle_flats"]:
+        raise ValueError("The eaves must leave the pencil in view")
+    print(f"Roof: ridge {ridge:.2f} cm, front edge {eave:.2f} cm above the table")
+
+
+def _check_crank(d, peg):
+    """Turn the peg all the way round beside the wall, the roof and the table and check the axle ends."""
+    wall = d["frame_width"] / 2
+    clear = min(mesh_bounds(part)[0][0] for part in peg) - wall
+    sweep = d["wheel_flats"] / 2 / cos(pi / 8) + d["peg_length"] - d["peg_grip"]
+    table = d["axle_height"] - sweep
+    if clear < 0.3 or table < 3:
+        raise ValueError("The peg must pass the wall, the roof and the table with room for fingers")
+    grip = _collar_diameter(d) - d["hole"]
+    if grip < 0.3:
+        raise ValueError("The rolled collars must be too thick for the holes")
+    body = _wheel_x(d)[1] + d["pencil_end"] - d["axle_length"] + d["pencil_cone"]
+    # The sharpened end may start under the outer part of the left collar, never inside the wall.
+    held = -wall - d["axle_play"] - body
+    if held < d["collar_width"] / 2 - 1e-6:
+        raise ValueError("The left collar must grip the full thickness of the pencil")
+    print(f"Peg: {clear:.2f} cm from the wall, {table:.2f} cm above the table, sweep radius {sweep:.2f} cm")
+    print(f"Collars: {_collar_diameter(d):.2f} cm across in a {d['hole']:g} cm hole, left one grips {held:.2f} cm")
+
+
 def _cord(name, points, radius, finish):
     """Follow the barrel, the hanging line or the bucket handle with visible cotton cord."""
     curve = bpy.data.curves.new(name, "CURVE")
@@ -124,13 +246,13 @@ def _check_fit(d, sides, axle, crank, bucket, barrel_y):
     left, right = extent(axle, 0)
     if left >= limits[0][0] or right <= limits[1][1] or extent(crank, 0)[0] <= limits[1][1]:
         raise ValueError("Both walls must support the axle without stopping crank rotation")
-    low, high = extent(axle, 2)
+    low = extent(axle, 2)[0]
     for side in sides:
         # The first ring of each panel stores the hole vertices.
         hole_radius = min(
             sqrt((v.co.y - barrel_y) ** 2 + (v.co.z - d["axle_height"]) ** 2) for v in side.data.vertices[:64]
         )
-        if (high - low) / 2 >= hole_radius:
+        if _corner_radius(d) >= hole_radius:
             raise ValueError("Axle needs clearance in its holes")
     cy, top = extent(bucket, 1), extent(bucket, 2)
     if max(abs(i) for i in cy) >= d["frame_depth"] / 2 - d["card"]:
@@ -138,11 +260,10 @@ def _check_fit(d, sides, axle, crank, bucket, barrel_y):
     height = top[1] - top[0]
     if not isclose(height, d["cup_height"], abs_tol=0.001):
         raise ValueError("Cup height differs from the measured plan")
-    lift_radius = (d["axle_diameter"] + d["line_diameter"]) / 2
     for depth in d["depths"]:
         lowest = d["rim_height"] - depth - height - d["card"]
         space = low - d["rim_height"] - d["bail_height"]
-        turns = depth / (2 * pi * lift_radius)
+        turns = depth / _lift(d)
         available_line = d["line_length"] - depth - space - 4
         if lowest <= 0 or space <= 0 or available_line <= 0 or ceil(turns) * d["line_diameter"] > d["frame_width"] / 4:
             raise ValueError(f"Depth {depth:g} cm exceeds bucket or line travel")
@@ -261,26 +382,23 @@ def _drum_turns(d: dict, diameter: float, length: float) -> list[float]:
 
 
 def _check_printed_parts(d: dict) -> None:
-    """Fit the handle foot on the crank disc, the disc beside the box and the scale inside it.
+    """Fit the crank wheel beside the box and the scale inside it.
 
     Args:
         d: Lab dimensions in centimetres.
 
     Raises:
-        ValueError: If a printed part overhangs its support or the scale does not fit the back wall.
+        ValueError: If the wheel is deeper than the box or the scale does not fit the back wall.
     """
-    reach = sqrt((d["handle_offset"] + d["tab_foot"] / 2) ** 2 + (d["tab_width"] / 2) ** 2)
-    if reach > d["wheel_diameter"] / 2:
-        raise ValueError("The foot of the handle must stay on the crank disc")
-    if d["wheel_diameter"] > d["frame_depth"]:
-        raise ValueError("The crank disc must stay within the side of the box")
+    if d["wheel_flats"] > d["frame_depth"]:
+        raise ValueError("The crank wheel must stay within the side of the box")
     if d["rim_height"] + 0.8 > d["frame_height"] - 2 * d["card"] or d["scale_width"] > d["frame_width"] / 2:
         raise ValueError("The scale must stand inside the box beside the cup")
 
 
-def _rolled_diameter(d: dict, thickness: float) -> float:
-    """Estimate the diameter of the strip rolled onto the pencil from its edge area."""
-    return sqrt(d["axle_diameter"] ** 2 + 4 * d["strip_length"] * thickness / pi)
+def _rolled_diameter(d: dict, thickness: float, length: float) -> float:
+    """Estimate the diameter of a strip rolled onto the pencil from its edge area."""
+    return sqrt(4 * (sqrt(3) / 2 * d["axle_flats"] ** 2 + length * thickness) / pi)
 
 
 def _drum_variants(d: dict, finish: bpy.types.Material) -> None:
@@ -293,10 +411,10 @@ def _drum_variants(d: dict, finish: bpy.types.Material) -> None:
     Raises:
         ValueError: If the thick axle or the cup fails its fit check.
     """
-    pencil = [depth / (pi * (d["axle_diameter"] + d["line_diameter"])) for depth in d["depths"]]
+    pencil = [depth / _lift(d) for depth in d["depths"]]
     print(f"Pencil turns from {d['depths']} cm: " + ", ".join(f"{turn:.2f}" for turn in pencil))
     for thickness in d["strip_thickness"]:
-        size = (_rolled_diameter(d, thickness), d["strip_width"])
+        size = (_rolled_diameter(d, thickness, d["strip_length"]), d["strip_width"])
         parts = _drum(d, 0, size, finish)
         bpy.context.view_layer.update()
         side, top, back, front = _drum_gaps(d, parts)
@@ -325,7 +443,7 @@ def assemble() -> None:
     blue = material("Blue line", (0.015, 0.19, 0.63), (15, 15, 15), 0.002)
     white = material("White paper", (0.86, 0.86, 0.82), (15, 15, 15), 0.002)
     wide, wall = d["scale_width"], depth / 2 - card
-    scale_x = -w / 2 + card + 0.4 + wide / 2
+    scale_x = -w / 2 + card + 0.1 + wide / 2
     paper_height = d["rim_height"] - card + 0.8
     box("Depth scale", (scale_x, wall - 0.02, card + paper_height / 2), (wide, 0.03, paper_height), white, 0.004)
     box("Well rim mark", (scale_x, wall - 0.05, d["rim_height"]), (wide, 0.03, 0.23), blue, 0.008)
@@ -333,29 +451,33 @@ def assemble() -> None:
         box("Start mark", (scale_x, wall - 0.05, d["rim_height"] - start), (wide * 0.8, 0.03, 0.12), blue, 0.008)
 
     yellow = material("Yellow pencil", (0.88, 0.46, 0.04), (12, 12, 3), 0.01)
-    # The crank end sticks out further, because it carries the disc and its tape.
-    wheel_x = w / 2 + d["wheel_gap"] + d["wheel_card"] / 2
-    end = wheel_x + d["wheel_card"] / 2 + d["pencil_end"]
-    axle = _tube("Round pencil", (end - d["axle_length"] / 2, y, z), d["axle_diameter"] / 2, d["axle_length"], yellow)
+    # The crank end sticks out further, because it carries the wheel and its tape.
+    face = _wheel_x(d)[1]
+    end = face + d["pencil_end"]
+    cone = d["pencil_cone"]
+    body = d["axle_length"] - cone
+    axle = _prism("Hexagonal pencil", (end - body / 2, y, z), d["axle_flats"], 6, body, yellow)
+    wood = material("Pale pencil wood", (0.80, 0.58, 0.36), (12, 12, 12), 0.004)
+    bpy.ops.mesh.primitive_cone_add(
+        radius1=d["axle_flats"] / 2, radius2=0.05, depth=cone, location=(end - body - cone / 2, y, z)
+    )
+    point = bpy.context.object
+    point.rotation_euler = (0, -pi / 2, 0)
+    point.data.materials.append(wood)
     tape = material("Yellow tape", (0.95, 0.62, 0.10), (12, 12, 12), 0.004)
-    stop_x = -w / 2 - d["wheel_gap"] - 0.4
-    if end - d["axle_length"] >= stop_x - 0.4:
-        raise ValueError("The pencil needs room for the tape stop outside the left wall")
-    _tube("Tape stop", (stop_x, y, z), d["hole"] / 2 + 0.2, 0.8, tape)
-    paper = material("Cream paper", (0.90, 0.80, 0.55), (15, 15, 15), 0.002)
-    crank = _tube("Card circle", (wheel_x, y, z), d["wheel_diameter"] / 2, d["wheel_card"], paper)
-    offset, foot, face = d["handle_offset"], d["tab_foot"], wheel_x + d["wheel_card"] / 2
-    handle = material("Teal handle", (0.025, 0.34, 0.31), (13, 13, 14), 0.018)
-    box("Crank tab foot", (face + 0.05, y, z + offset), (0.1, d["tab_width"], foot), handle, 0.02)
-    arm = d["tab_arm"]
-    box("Crank tab", (face + arm / 2, y, z + offset - foot / 2), (arm, d["tab_width"], 0.1), handle, 0.02)
+    for side in (-1, 1):
+        x = side * (w / 2 + d["axle_play"] + d["collar_width"] / 2)
+        _tube("Rolled collar", (x, y, z), _collar_diameter(d) / 2, d["collar_width"], stock)
+        _tube("Collar tape", (x, y, z), _collar_diameter(d) / 2 + 0.02, 0.6, tape)
+    wheel = _wheel(d, y, stock)
+    peg = _peg(d, y)
+    _roof(d, stock, tape)
     for turn in (0.25, 0.75):
-        strip = box("Crank tape", (face + 0.03, y, z), (0.04, 0.6, 3.2), tape, 0.01)
-        if strip is not None:
-            strip.rotation_euler = (turn * pi, 0, 0)
+        strip = box("Crank tape", (face + 0.04, y, z), (0.04, 0.6, 3.2), tape, 0.01)
+        strip.rotation_euler = (turn * pi, 0, 0)
 
     cord_radius = d["line_diameter"] / 2
-    barrel = d["axle_diameter"] / 2 + cord_radius
+    barrel = _corner_radius(d) + cord_radius
     string = material("Red cotton", (0.50, 0.04, 0.02), (20, 20, 15), 0.035)
     top = d["rim_height"] - d["depths"][2]
     line_y = y - barrel
@@ -367,7 +489,8 @@ def assemble() -> None:
     helix = [((i - 64) / 640, y - barrel * cos(2 * pi * i / 64), z - barrel * sin(2 * pi * i / 64)) for i in range(65)]
     _cord("Lifting line", [*helix, (0, line_y, top + bail)], cord_radius, string)
     bpy.context.view_layer.update()
-    _check_fit(d, sides, axle, crank, bucket, y)
+    _check_fit(d, sides, axle, wheel[0], bucket, y)
+    _check_crank(d, peg)
     _check_printed_parts(d)
     _drum_variants(d, stock)
     table = material("Cool grey table", (0.52, 0.68, 0.73), (11, 11, 11), 0.011)

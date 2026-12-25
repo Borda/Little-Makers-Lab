@@ -11,7 +11,7 @@ Washington State University’s overnight experiment also pairs a soaked cone wi
 ## 🧺 Site and supplies
 
 - Use two clean, fallen cones from a garden with permission or use cones already at home. If the cones are still damp, let them air dry until both are open. Pick intact cones without sharp projections, and wash hands after handling them.
-- Use matching plastic bowls on a stable indoor table. A small heavy saucer that fits inside the bowl holds a floating cone fully below the surface. Fill the bowl to 1 cm below the rim, which leaves room for the cone and the saucer. An adult cuts the two pieces of wool in advance. Adult help with water is strongly recommended. Stop and dry the table if water spills. [Family safety guide](../../guide/langs/en.md)
+- Use matching plastic bowls on a stable indoor table. Bowls about 5 cm deep suit cones 4–6 cm long that lie on their sides. A wide open cone needs deeper bowls, so that the water covers it. A small heavy saucer that fits inside the bowl holds a floating cone fully below the surface. Fill the bowl to 1 cm below the rim, which leaves room for the cone and the saucer. An adult cuts the two pieces of wool in advance. Adult help with water is strongly recommended. Stop and dry the table if water spills. [Family safety guide](../../guide/langs/en.md)
 - Estimated supplies cost CZK 0 with found cones and tap water. Reuse two bowls, a saucer and a timer. No purchases recorded.
 
 ## 📐 Geometry
@@ -26,6 +26,7 @@ The model shows both cones open at 0 minutes, one afloat before the saucer goes 
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies and step 1. Correct the English wording of the question and step 4.
 - **v3.0** — Add a simpler start and a link to *Paper curl*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Wet and dry pine cones* and revise the trial instructions.
 - **v1.1** — Distinguish the short observation from Washington State University’s overnight pinecone test.

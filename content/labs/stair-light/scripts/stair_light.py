@@ -1,8 +1,10 @@
-"""Construct the paper stair-light model and verify its two switch choices.
+"""Construct the stair-light model on card and verify its two pinned switches.
 
-Purpose: Give the publication an editable tabletop model with two loose switch strips and a circuit printed over a staircase.
+Purpose: Give the publication an editable tabletop model with two switch strips on split pins and a circuit
+    printed over a staircase.
 Scope: Dimensions are in centimetres. The card parts model an ideal two-way circuit. They do not model real wiring or
-    lamp behaviour. Each strip can bridge its shared contact and exactly one of two alternate contact marks.
+    lamp behaviour. Each strip turns on its shared contact and bridges it with exactly one of two alternate
+    contact marks.
 Usage: Run make model stair-light or make render stair-light from the repository root.
 Outputs: Populate the Blender scene, report pointer fit and check all four circuit states and all one-switch changes.
 Failure: Raise ValueError when a strip misses the intended contact, touches the unselected contact, or the circuit
@@ -56,8 +58,46 @@ def _check_switches(
     print(f"Checked both {dot_spacing:g} cm pointer paths per switch and all four states: {paths}")
 
 
+def _pin_strips(
+    d: dict,
+    commons: tuple[tuple[float, float], ...],
+    contacts: tuple[tuple[tuple[float, float], ...], ...],
+    colours: tuple[bpy.types.Material, ...],
+) -> None:
+    """Pin each strip by its outer dot and leave it between both lines, so the opening shows no result."""
+    yellow, kraft, ink, brass = colours
+    length, strip_width, inset = d["pointer_length"], d["pointer_width"], d["point_inset"]
+    paper, card, radius = d["paper_thickness"], d["card_thickness"], d["pin_head"] / 2
+    reach = length - 2 * inset
+    if radius >= strip_width / 2 or d["pin_leg"] >= d["common_inset"]:
+        raise ValueError("The pin must stay within the strip and within the board")
+    for (x, y), choices in zip(commons, contacts, strict=True):
+        side = 1 if x < 0 else -1
+        tip = (x + side * reach, y)
+        nearest = min(hypot(tip[0] - cx, tip[1] - cy) for cx, cy in choices)
+        if nearest <= strip_width / 2 + inset:
+            raise ValueError("The parked strip must leave both lines free")
+        middle = x + side * reach / 2
+        box("Card of the switch strip", (middle, y, paper + card / 2), (length, strip_width, card), kraft, 0)
+        box("Paper switch strip", (middle, y, 1.5 * paper + card), (length, strip_width, paper), yellow, 0)
+        top = 2 * paper + card
+        plan_stroke("Switch line", (x, y), tip, top + 0.006, ink)
+        box("Switch end dot", (*tip, top + 0.006), (0.25, 0.25, 0.012), ink, 0.004)
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=32, ring_count=16, radius=radius, location=(x, y, top))
+        head = bpy.context.object
+        head.name = "Split pin head"
+        head.scale.z = 0.4
+        head.data.materials.append(brass)
+        for face in head.data.polygons:
+            face.use_smooth = True
+        box("Split pin legs", (x, y, -card - 0.02), (2 * d["pin_leg"], 0.3, 0.03), brass, 0)
+    print(
+        f"Parked strips end {nearest:.2f} cm from the nearest line; pin head {2 * radius:.2f} cm on a {strip_width} cm strip"
+    )
+
+
 def assemble() -> None:
-    """Draw the printed contacts and paths and set both movable strips beside the board."""
+    """Draw the printed contacts and paths and pin both strips halfway between the lines."""
     d = dimensions()
     width, height, thick = d["board_width"], d["board_height"], d["paper_thickness"]
     pivot_y = height / 2 - 4
@@ -78,7 +118,11 @@ def assemble() -> None:
     blue = material("Blue line", (0.015, 0.25, 0.52), (11, 12, 14), 0.003)
     rust = material("Brown line", (0.55, 0.11, 0.052), (11, 12, 14), 0.003)
     table = material("Blue tabletop", (0.21, 0.45, 0.49), (13, 14, 16), 0.01)
-    box("Table", (0, 0, -1), (120, 120, 2), table, 0.05)
+    box("Table", (0, 0, -1 - d["card_thickness"] - 0.06), (120, 120, 2), table, 0.05)
+    card = d["card_thickness"]
+    kraft = material("Cardboard backing", (0.50, 0.31, 0.16), (36, 36, 10), 0.004)
+    brass = material("Brass split pin", (0.80, 0.55, 0.17), (160, 160, 100), 0.004)
+    box("Card backing", (0, 0, -card / 2), (width, height, card), kraft, 0)
     box("Circuit board", (0, 0, thick / 2), (width, height, thick), paper, 0)
     stairs = material("Pale staircase", (0.88, 0.74, 0.47), (14, 17, 18), 0.006)
     foot, tread = pivot_y - rise - 0.6, 1.6
@@ -107,12 +151,6 @@ def assemble() -> None:
         plan_stroke("Lamp symbol", start, end, z, ink)
     for sign in (-1, 1):
         plan_stroke("Lamp cross", (1.55, y - sign * 0.45), (2.45, y + sign * 0.45), z, ink)
-    x = width / 2 + 0.8 + length / 2
-    for y in (height / 2 - 3.5, height / 2 - 7):
-        box("Parked paper switch", (x, y, thick / 2), (length, strip_width, thick), yellow, 0)
-        a, b = x - length / 2 + inset, x + length / 2 - inset
-        plan_stroke("Switch line", (a, y), (b, y), z, ink)
-        for point in (a, b):
-            box("Switch end dot", (point, y, z), (0.25, 0.25, 0.012), ink, 0.004)
+    _pin_strips(d, commons, contacts, (yellow, kraft, ink, brass))
     light((-12, -9, 20), (0, 0, 0), 2400, 14)
     light((10, 10, 14), (0, 0, 0), 900, 12)

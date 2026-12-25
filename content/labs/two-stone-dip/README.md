@@ -21,6 +21,7 @@ Run `make model two-stone-dip` from the repository root. The model checks two st
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Two stones in water* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Tephra Popcorn, USGS](https://pubs.usgs.gov/gip/19/downloads/Chapter_2/Activities/Tephra_popcorn.pdf): "most pumice floats" and "pumice floats because the air-filled holes are isolated from one another." Fetched 2026-12-24.

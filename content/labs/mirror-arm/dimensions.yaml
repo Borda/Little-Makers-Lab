@@ -10,13 +10,24 @@ base_pin: [1, 6.5]
 boom: 18
 boom_pin: 6.5
 elbow_pin: 9.5
-end_link: 7
+end_link: 8
+# Gap between the two fingers at the end of the forearm, width and depth.
+finger_gap: [0.8, 1.8]
 crank: 2.5
 # Width of every strip and the distance from an end hole to the edge.
 strip: 2
 margin: 1
 card: 0.4
 spacer: 0.5
+# Thin card folded round each barrel: length, width of the bottom and height of both walls.
+saddle: [7.3, 2, 1.4]
+# From the front edge of the saddle to its hole, then the width of the notch for the wings.
+saddle_front: 1.5
+notch: 0.4
+saddle_card: 0.08
+pin_head: 0.15
+# Barrel wings: thickness, depth towards the arm and full span.
+wings: [0.18, 1.7, 3.2]
 fan_radius: 5.5
 fan_range: [-30, 45]
 # Hole to hole with the plunger pushed fully in.

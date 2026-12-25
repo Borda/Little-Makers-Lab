@@ -4,13 +4,17 @@ Which tube plays the highest note? The [vibrating ruler](../vibrating-ruler/READ
 
 ## 🧪 Family trial
 
-The child marks three identical clean straight straws at 7, 12 and 17 cm, an adult cuts them square, and the child does the rest. Each straw is closed at one end with 3 cm of tape folded over the opening and another 3 cm wrapped round the sides. Blowing into the open end shows whether the seal leaks. To join the row without a third hand, one strip of tape lies sticky side up 2 cm from a ruler, the straws are pressed onto it with their open ends at the ruler and a gap one straw wide, and a second strip closes over them. The strips stick together in the gaps.
+The child marks three identical clean straight straws at 7, 12 and 17 cm and adds marks at 14 and 16 cm on the middle one. An adult cuts them square, and the child does the rest. Each straw is closed at one end with 3 cm of tape folded over the opening and another 3 cm wrapped round the sides. Blowing into the open end shows whether the seal leaks.
 
-The child sits down, rests a rim on the lower lip and blows gently across the opening. If a straw only hisses, change the tilt and aim at the far rim. Write the guess first, then compare the straws in pairs and rank the notes from 1 (lowest) to 3 (highest). Set aside the loudness of a note when judging its pitch. Each player keeps their own instrument. Stop for dizziness or if the sound bothers anyone. A 17 cm straw cut at 7 cm leaves the 10 cm offcut for the oldest challenge. The estimates are 20 minutes for ages 7–12 and under CZK 15 in supplies. No purchases recorded.
+The body is a 14 × 7 cm piece of cereal box folded in half with the print inside. One slanting cut through both layers gives the outline of panpipes, and one round corner keeps the edge soft near the chin. The straws lie on the open card with their rims at a ruler 2 cm away. The two 2 cm pieces of straw fill the gaps, so the row packs tight and the spacing needs no guessing. One strip of tape holds the row, and the front half folds over it. The child glues only the free edge, card to card, and tape closes it at once, so there is no wait for drying. No card, glue or tape comes within 2 cm of the rims.
+
+The child sits down, rests a rim on the lower lip and blows gently across the opening. If a straw only hisses, change the tilt and aim at the far rim. Write the guess first, then compare the straws in pairs and rank the notes from 1 (lowest) to 3 (highest). Set aside the loudness of a note when judging its pitch. Each player keeps their own instrument. Stop for dizziness or if the sound bothers anyone. A 17 cm straw cut at 7 cm leaves the 10 cm offcut for the oldest challenge. The simpler start leaves out the card and joins the straws with tape alone. The estimates are 25–50 minutes for ages 7–12 and under CZK 20 in supplies. No purchases recorded.
 
 ## 📐 Geometry
 
-The [model](scripts/straw_flute.py) uses [centimetres](dimensions.yaml). The 7, 12 and 17 cm tubes share a 0.70 cm bore and a common line of open rims. The cap meets each closed end and a tape sleeve covers its last 1.1 cm, one tape strip touches all three tubes from below and one from above, both 2 cm from the rims, and the gap between neighbouring tubes is 0.80 cm, the width of one straw. The model keeps the strips flat and does not press them together in the gaps. A physical trial must check the seal, blowing angle, audible notes and ease of use. Print and child trials are pending.
+The [model](scripts/straw_flute.py) uses [centimetres](dimensions.yaml). The 7, 12 and 17 cm tubes share a 0.70 cm bore and a common line of open rims. The cap meets each closed end and a tape sleeve covers its last 1.1 cm. The gap between neighbouring tubes is 0.80 cm, exactly one straw, and a 2 cm piece of the same straw fills it.
+
+The card body starts 2 cm below the rims. It covers 6.0 cm of the longest straw, 4.9 cm of the middle one and 3.7 cm of the shortest one, and every closed end stays in view. The front half travels further than the back because it bends over the row, so its free edge ends 0.54 cm before the back edge. The two halves meet on a seam 0.81 cm wide. The model bends the card along its shortest path. The body has only been checked in the model. A physical trial must check that the straws do not slip, that the seam holds, the seal, blowing angle, chin contact, audible notes and ease of use. Print and child trials are pending.
 
 ## 📚 Sources and precautions
 
@@ -27,6 +31,7 @@ The [model](scripts/straw_flute.py) uses [centimetres](dimensions.yaml). The 7, 
 
 ## 📝 Changelog
 
+- **v5.0** — Rebuild *Straw panpipes* with a folded card body. Short pieces of straw set the gaps, tape holds the row and a glued and taped edge closes the body, all at least 2 cm below the rims. Add a simpler start with tape alone. Redraw the opening picture and the picture guide in 8 steps and set the time to 25–50 minutes.
 - **v4.0** — Add a simpler start and a link to *Bottle whistle*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Straw panpipes* and revise the trial instructions.
 - **v2.0** — Replace the Improve idea with a bottle-neck comparison and add checked-science sources.

@@ -4,7 +4,7 @@ Which way should roof tiles overlap to keep the paper underneath dry? This card 
 
 ## 💧 Family trial
 
-Use a rimmed tray on a stable indoor table. Prepare two smooth, unbroken 12 × 8 cm foil strips and six dry 6 × 6 cm paper towel squares. Ask an adult to steady the tray. The child presses both tiles with one finger at the near end of the joint, 6 cm from the water path. Follow the [family water guidance](../../guide/langs/en.md) and [HSE advice on spills](https://www.hse.gov.uk/cleaning/topics/slips.htm). Stop and dry spills immediately.
+Use a rimmed tray on a stable indoor table. Measure and cut two smooth, unbroken 12 × 8 cm foil strips and six dry 6 × 6 cm paper towel squares. Ask an adult to steady the tray. The child presses both tiles with one finger at the near end of the joint, 6 cm from the water path. Follow the [family water guidance](../../guide/langs/en.md) and [HSE advice on spills](https://www.hse.gov.uk/cleaning/topics/slips.htm). Stop and dry spills immediately.
 
 1. Prop up the same short end of the tray with a 6 cm block. Set the 12 cm edges across the slope. Centre the joint over one paper square. Predict which arrangement will keep it dry.
 2. In each of three rounds, try the uphill tile over the downhill one (A) and underneath it (B). Keep a 2 cm overlap, the same slope and the same dropper. A slowly tipped teaspoon is an alternative if it delivers separate drops. Use one tool throughout.
@@ -23,7 +23,7 @@ The saved scene shows A at 2 cm. Foil thickness and shading aid visibility. The 
 
 ## 🧰 Planning estimates
 
-Allow 25 minutes, about CZK 5–15 for foil, paper and water, and no new tools if a tray, block or box, ruler and dropper or spoon are available to share. These are estimates for household reuse. No purchases or timed trials have been recorded.
+Allow 25 minutes, about CZK 5–15 for foil, paper and water, and no new tools if a tray, block or box, ruler, scissors and dropper or spoon are available to share. These are estimates for household reuse. No purchases or timed trials have been recorded.
 
 ## 🔬 Checked science
 
@@ -32,6 +32,7 @@ Allow 25 minutes, about CZK 5–15 for foil, paper and water, and no new tools i
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies, step 1 and building steps 2 and 3. Correct the English wording of the adult help and step 4.
 - **v3.0** — Add a simpler start and a link to *Tent roof*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Tiled roof* and revise the trial instructions.
 - **v1.1** — Document overlapping roof layers using the New York residential code draft.

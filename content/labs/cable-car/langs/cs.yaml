@@ -5,20 +5,20 @@ materials:
     detail: 40 cm
   - item: 🥤 Rovné brčko
     detail: 10 cm
-  - item: 📄 Bílý kancelářský papír
-    detail: list A4
-  - item: 🟨 Lepicí páska
+  - item: 📦 Tenký karton od cereálií
+    detail: 18 × 24 cm
+  - item: 📄 Šablona, 🟨 lepicí páska
 tools:
   - item: 📏 Pravítko
     detail: 30 cm
     alternative: metr
   - item: ✂️ Nůžky
-  - item: 🌈 Pastelky
-    alternative: tužka
+  - item: 🌈 Pastelky, ✏️ tužka
+  - item: 🟩 Lepicí tyčinka
 steps:
-  - Nakresli cestující do oken šablony. Slož a slep kabinku.
-  - Přilep brčko doprostřed střechy. Provleč provázek. Vyznač stanice 5 cm od konců.
-  - Pojmenuj stanice. 🧑 Dospělý drží značky nad stolem. Cíl je 8 cm vysoko, start 10 cm.
+  - Nakresli cestující do oken šablony. Postav kabinku se závěsem a brčkem.
+  - Provleč brčkem provázek. Označ páskou stanice 5 cm od konců.
+  - Pojmenuj stanice. 🧑 Dospělý drží značky nad stolem. Ty měř pravítkem. Cíl je 8 cm vysoko, start 10 cm.
   - Pro každou výšku si tipni. Posuň brčko ke startovní značce. Kabinku pusť bez postrčení. Zapiš, kam dojela. Vrať ji na start. S dospělým změň jen výšku startu na 18 cm a 26 cm.
 rows: [Start, Můj tip, Kam dojela]
 variants: [10 cm, 18 cm, 26 cm]
@@ -27,7 +27,7 @@ help: Uvnitř držte provázek napnutý, dál od krku a batolat. Při zamotání
 challenges:
   child: Tipni počet dojezdů z 18 cm. Pusť kabinku třikrát.
   teen: Tipni nejnižší start nad cílem. Zkoušej po 1 cm.
-easier: Hotovou kabinku pošli po provázku z ruky do ruky.
+easier: Přilep brčko na papír 10 × 5 cm. Pošli ho po provázku z ruky do ruky.
 next: I prádlo jezdí po šňůře. Teď ji ale potáhneš ty.
 how: 🛠️ Postav lanovku
 why: 💡 Pochop jízdu
@@ -36,21 +36,32 @@ improve: 🚀 Vylepši lanovku
 gap: Mezi značkami
 construction:
   - [
-      "Vystřihni síť a nakresli cestující",
-      "Vystřihni šablonu po obrysu. Nakresli cestující do bílých oken na obou dlouhých stěnách. Hlavy míří ke střeše, tedy ke středu šablony. Dokonči je před první jízdou, ať máš pro všechny jízdy stejnou kabinku.",
+      "Nakresli cestující a přenes čáry",
+      "Do oken jednoho červeného boku nakresli cestující, nohama ke žlutému pruhu. Druhý bok můžeš dokreslit po pokusu. Oba vystřihni. Zbylé dva díly vystřihni nahrubo i s okrajem. Z krabice odstřihni rovný kus kartonu a polož ho šedou stranou nahoru. Oba papíry na něj přilep páskou. Všechny přerušované i modré čáry přejeď podle pravítka tužkou a hodně přitlač. V kartonu zůstanou rýhy.",
     ]
   - [
-      "Slož kabinku",
-      "Polož síť obrázky dolů. Ohnutím čtyř stěn vzhůru obklop střechu. Každý ze čtyř svislých rohů slep zvenčí. Přiklop dno a přelep jeho tři volné hrany. Otoč kabinku střechou nahoru.",
+      "Vystřihni a ohni karton",
+      "Stříhej po plných čarách papír i karton najednou. Papír sundej. Kabinku polož rýhami nahoru. Podél každé přerušované rýhy ohni karton dolů a zase ho narovnej. Stejně ohni oba konce úzkého závěsu, to jsou jeho patky.",
     ]
   - [
-      "Připevni brčko",
-      "Ustřihni 10 cm rovného brčka. Polož ho na čáru uprostřed střechy tak, aby na obou koncích přečnívalo o 1 cm. Přelep ho napříč dvěma pásky. Oba otvory nech volné. 💡 Rychlá verze. Přilep brčko podél delší hrany papíru 10 × 5 cm. Při všech jízdách použij stejnou kabinku.",
+      "Slož závěs",
+      "Ustřihni 10 cm brčka. Závěs polož rýhami nahoru. Brčko dej na prostřední rýhu, ať na obou stranách kouká stejně. Přilep ho dvěma pásky. Lepidlem natři plochy mezi brčkem a patkami. U brčka nech 1 cm bez lepidla. Závěs přelož přes brčko a obě plochy stiskni k sobě. Patky rozevři od sebe.",
+    ]
+  - [
+      "Přilep boky a závěs",
+      "Kabinku polož rýhami nahoru. Prostřední díl s rýhou je střecha. Rub červených boků natři lepidlem. Přilep je na dvě stěny stejného tvaru, užší stranou ke střeše. Pak natři střechu, kraje u ohybů vynech. Postav na ni závěs patkami dolů. Brčko míří podél středové rýhy. Obě patky tiskni a napočítej do třiceti.",
+    ]
+  - [
+      "Zavři kabinku",
+      "Ohni dolů obě stěny bez červeného papíru i jejich úzké chlopně. Chlopně natři zvenku lepidlem. Ohni dolů červené stěny a přitiskni je na chlopně. Každý ze čtyř rohů přelep páskou. Otoč kabinku dnem nahoru. Zavři dno a jeho úzký okraj zastrč dovnitř. Přelep tři volné hrany. Otoč kabinku zpátky, brčkem nahoru.",
     ]
   - [
       "Připrav obě stanice",
-      "Protáhni brčkem 40 cm provázku. Přehni kousek pásky přes provázek 5 cm od každého konce. 🧑 Dospělý drží značky napnuté nad stolem. Ručně posuň kabinku od značky ke značce. Ověř, že visí rovně a nikde nedrhne. Když se rozlepí, jízdu zastav.",
+      "Protáhni brčkem 40 cm provázku. Pravítkem odměř 5 cm od každého konce a přehni tam přes provázek kousek pásky. 🧑 Dospělý drží značky napnuté nad stolem. Ručně posuň kabinku od značky ke značce. Ověř, že visí rovně a nikde nedrhne. Když se rozlepí, jízdu zastav.",
     ]
+checks:
+  - ["Závěs se odlepil od střechy", "Přitiskni patku zpátky a přelep ji páskou."]
+  - ["Zploštělý konec brčka drhne", "Stiskni ho prsty z boků, ať je zase kulatý."]
 craft_link: Šablona
-craft_title: Síť kabinky
-craft_hint: Vystřihni síť po plné čáře. Přerušované čáry jsou ohyby. Tenká čára uprostřed střechy ukazuje, kam položíš brčko. Okna nech bílá a nakresli do nich cestující.
+craft_title: Kabinka, závěs a dva boky
+craft_hint: Nakresli cestující do oken červených boků. Boky zůstanou z papíru. Kabinku a závěs se značkou kartonu přenes na karton. Plné čáry stříhej, přerušované ohýbej. Modré čáry ukazují střed.

@@ -1,6 +1,6 @@
 # 🚜 Replaying excavator
 
-Load one paper ball into a two-joint cardboard excavator and let a punched strip set its moves. Each of the four rows holds one command for control A and one for control B. Write down the row at which the ball falls out, replay the same strip and then run a strip with one hole moved to another row. A child working alone can do every run, because both controls are taped to the tray. A younger helper can move the strip. Unlike [Punched card](../punched-card/), the strip stores a sequence of moves. Unlike [Two-joint excavator](../two-joint-excavator/), which has the same arm, the child follows a stored order instead of choosing the moment. The next lab, [Program drum](../program-drum/), stores its steps as bumps.
+Load one paper ball into a two-joint cardboard excavator and let a punched strip set its moves. Each of the four rows holds one command for control A and one for control B. Write down the row at which the ball falls out, replay the same strip and then run a strip with one hole moved to another row. A child working alone can do every run, because both controls are taped to the tray. A younger helper can move the strip. Unlike [Punched card](../punched-card/), the strip stores a sequence of moves. Unlike [Two-joint excavator](../two-joint-excavator/), whose arm has the same lengths and angles but other joints, the child follows a stored order instead of choosing the moment. The next lab, [Program drum](../program-drum/), stores its steps as bumps.
 
 ## 🧰 Build and trial
 
@@ -37,6 +37,7 @@ The template prints the parts at the size the linkage needs. Larger parts would 
 
 ## 📝 Changelog
 
+- **v4.1** — Correct the English wording of the supplies.
 - **v4.0** — Add a simpler start and a link to *Program drum*. Set the time to 120 minutes instead of 85. Redraw the illustrations in the shared style. Rearrange the picture guide into 14 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Excavator, reader and strip* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Replaying excavator* and revise the trial instructions.

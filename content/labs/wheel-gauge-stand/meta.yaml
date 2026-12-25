@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: wheel-gauge-stand
 views:
-  preview: { position: [36, -44, 40], target: [0, 0, 6.6], scale: 31, size: [1440, 880] }
-  lab: { position: [38, -48, 38], target: [0, 0, 6.5], scale: 45, size: [1440, 700] }
-minutes: 45
+  preview: { position: [36, -44, 40], target: [0, 0, 5.4], scale: 34, size: [1440, 880] }
+  lab: { position: [38, -48, 38], target: [0, 0, 5.4], scale: 52, size: [1440, 700] }
+minutes: 50–95
 age: 7–12
 next: cam-dancer
 difficulty: medium

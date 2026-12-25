@@ -20,6 +20,7 @@ Physical testing is needed to choose a teddy that gives a readable drop, confirm
 
 ## 📝 Changelog
 
+- **v4.1** — Redraw the walkthrough and building picture 10.
 - **v4.0** — Add a simpler start and a link to *Lifting bridge*. Set the time to 60 minutes instead of 45. Redraw the illustrations in the shared style. Rearrange the picture guide into 11 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Seat, rails and ribs* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Teddy's chair* and revise the trial instructions.

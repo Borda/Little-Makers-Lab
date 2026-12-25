@@ -1,29 +1,61 @@
 title: Below zero
-question: 🔮 Predict – It is +3 °C and cools by 5 °C. What will the scale show?
+question: 🔮 Predict – It is +3 °C and cools by 5 °C. What will the thermometer show?
 materials:
+  - item: 📦 1 cereal box
+    detail: at least 18 cm wide
   - item: 📄 1 sheet of A5 paper
-    alternative: folded A4 sheet
+    alternative: half an A4 sheet
   - item: 📄 1 scrap of coloured paper
-    detail: at least 3 × 3 cm
+    detail: at least 8 × 2 cm
 tools:
   - item: 📏 Ruler, ✏️ pencil and ✂️ child scissors
   - item: 🌈 Red and blue coloured pencils
+  - item: 🟩 Glue stick, 🧢 bottle cap
+    detail: 3 cm wide
 steps:
-  - Lay the sheet sideways. Draw an upright 10 cm line. Make ticks 1 cm apart from its top end to its bottom end. Are there 11?
-  - Write 0 at the middle tick. Go up in red, +1 to +5, and down in blue, −1 to −5.
-  - ✂️ Cut out a 2 × 1 cm slip. Draw an arrow on it and set it at +3 °C.
-  - Write your guess. Slide the arrow one gap down per degree. ✅ Write the result with any minus, compare it with your guess and return to +3 °C.
+  - 🧑 With an adult, cut off the bottom of the box. Stand it on a narrow side.
+  - Draw a line on the paper with ticks 1 cm apart. Write 0, +1 to +5 up and −1 to −5 down. Glue it on.
+  - Cut out a column with a bulb. Slip the arrow round it. Glue only the bulb and the top end.
+  - Write your guess. Slide the arrow one gap down per degree. ✅ Write the result with any minus, compare and return to +3 °C.
 rows: [Drop (°C), Guess (°C), Result (°C)]
 variants: ["2", "5", "mine, 1 to 8"]
-reason: Did your guess fit? Every gap is one degree, below zero too, so the arrow does not stop at zero. Minus means below zero, as in frost on the thermometer outside.
-help: Watch the cutting. Did the arrow slip by accident? Start again at +3 °C.
+reason: Did your guess fit? Every gap is one degree, below zero too, so the arrow does not stop at zero. Minus means below zero, as on a thermometer in frost.
+help: Stay close while the box is cut and steady it at the folds. Did the arrow slip by accident? Start again at +3 °C.
 challenges:
   child: Go from +3 °C to −3 °C. How many more gaps is that than from +3 °C to zero?
   teen: Start at −2 °C. Drop by 3 °C. Go back to −2 °C and rise by 3 °C. Guess how far apart the two ends are.
-easier: Start at +5 °C. Go down one gap at a time and read the numbers aloud.
+easier: Leave out the box. Slide a loose arrow along the paper scale and read it aloud.
 next: Water freezes below zero. What does salt do to ice?
-how: 🛠️ Draw the scale
+how: 🛠️ Build the thermometer
 why: 💡 Understand minus
 test: 🧪 Try three drops
-improve: 🚀 Improve the scale
+improve: 🚀 Improve the thermometer
 gap: Space between ticks
+construction:
+  - [
+      "Cut off the bottom of the box",
+      "Measure 10 cm up from the bottom on all four sides and draw a line all the way round. Open the top. 🧑 Cut while an adult is beside you. First cut from the top down to the line, then along it all the way round. Lay the part with the base on a narrow side, base on the right, opening on the left. Does it stand firmly? Keep the rest of the box.",
+    ]
+  - [
+      "Draw the scale",
+      "Cut a 10 × 18 cm piece from the A5 sheet and turn it upright. Find the spot 3 cm from the left edge and 3 cm from the top edge. Draw a 10 cm line down from there. From its top end, make ticks to the right, 1 cm apart. Are there 11?",
+    ]
+  - [
+      "Write the numbers and glue the paper",
+      "Write 0 to the left of the middle tick. Go up in red, +1 to +5, and down in blue, −1 to −5. Write °C above the line. Spread glue on the large front side of the box. Stick the paper on it and smooth it down.",
+    ]
+  - [
+      "Cut out the column",
+      "Lay the rest of the box grey side up. Away from the folds, trace the bottle cap to make the bulb. From it, draw a column 2 cm wide. With the bulb it is 17 cm long. Cut it out in one piece and colour the bulb blue.",
+    ]
+  - [
+      "Slip on the arrow",
+      "Cut out an 8 × 2 cm strip and fold it in half to 4 cm. Snip the open ends to a point. Lay the column with its bulb towards you, colour up. Slip the strip on from the right, with the fold on the right. Spread glue inside the point only and press it shut. Does the arrow slide along the column?",
+    ]
+  - [
+      "Glue on the column",
+      "Turn the column face down. Spread glue only on the bulb and the top 1 cm. Turn it back and stick it 2 cm from the right edge of the paper, the bulb just above the bottom edge. Hold both ends and count to 30. Set the arrow at +3 °C. Does it slip? Press its fold tighter.",
+    ]
+checks:
+  - ["The arrow hangs at a slant", "Straighten it. Press the fold close to the column and try sliding it again."]
+  - ["The column has come off at the top", "Spread glue on the top 1 cm again. Press it down and count to 30."]

@@ -96,7 +96,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Balíky v dodávce** – Poskládej do krabičky balíčky různých tvarů tak, abys je na zastávkách mohl vyndat ve správném pořadí bez přesouvání ostatních.
 - ✓ **Vláček do zatáčky** – Spoj krabičky krátkými a pak delšími očky z provázku a zjisti, kdy se v zatáčce přestanou srážet rohy vagonků.
 - ✓ **Sklápěčka z krabičky** – Zvedej přední okraj korby z krabičky a označ, kdy z ní začne klouzat náklad.
-- ✓ **Kola na kolejích** – Spoj dva papírové kelímky širokými okraji k sobě a sleduj, jestli se po vychýlení na kolejích z pravítek vrátí doprostřed.
+- ✓ **Kola na kolejích** – Spoj dva papírové kelímky širokými okraji k sobě a sleduj, jestli se po vychýlení na kolejích složených z kartonu vrátí doprostřed.
 - ✓ **Pásový traktor** – Navlékni přes kola traktoru pásy z papíru a sleduj, jak se vlaječka na pásu pohybuje nahoře a dole.
 - ✓ **Výkyvná náprava** – Podlož jedno kolo kostkou a spočítej, kolik kol zůstane na zemi s volnou a se zajištěnou výkyvnou nápravou.
 - ✓ **Pás pro medvídka** – Zastav vozík o polštář a porovnej, kam se medvídek posune s páskem z látky a bez něj.
@@ -133,7 +133,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Násoska přes okraj** – Naplň hadičku pod vodou, přenes jeden konec ucpaný prstem nad dolní dózu a sleduj, kdy po uvolnění prstu přestane voda téct.
 - ✓ **Přepadová odměrka** – Ponoř do misky plné po okraj kámen a změř, kolik vody přeteklo na tác.
 - ✓ **Sponka na hladině** – Polož kancelářskou sponku na hladinu pomocí kousku kapesníčku a sleduj, co se stane, až papír klesne ke dnu.
-- ✓ **Archimédův šroub** – Drž lahev s ovinutou hadičkou šikmo v misce s vodou a porovnej, kolik vody vyteče horním koncem při točení na jednu a na druhou stranu.
+- ✓ **Archimédův šroub** – Toč klikou lahev s ovinutou hadičkou, opřenou šikmo v misce s vodou, a porovnej, kolik vody vyteče horním koncem při točení na jednu a na druhou stranu.
 - ✓ **Vodní vír** – Rozmíchej vodu v průhledné misce lžící a z boku sleduj, jak se mění prohlubeň uprostřed, když voda zpomaluje.
 - ✓ **Cesta vody po niti** – Napni nit mezi dvěma kelímky a porovnej, kolik vody po ní steče z horního do dolního, když je suchá a když je mokrá.
 - ✓ **Vlnolam v plastové nádobě** – Postav ve vodě hráz z kostek s úzkou mezerou a sleduj, jak se za ní rozbíhají vlnky od pravítka.
@@ -395,7 +395,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Měření výšky pomocí stínu** – Porovnej stín stromu se stínem metrové tyče a odhadni výšku stromu.
 - ✓ **Plán pokojíčku** – Na plánku, kde jeden čtvereček znamená deset centimetrů, vyzkoušej, kam se vejde papírová postel.
 - ✓ **Pravý úhel z provázku** – Svaž provázek do smyčky s dvanácti stejnými díly, napni ji do trojúhelníku se stranami 3, 4 a 5 dílů a přilož k rohu papíru.
-- ✓ **Elipsa z provázku** – Natáhni smyčku tužkou kolem dvou svislých fixů a sleduj, jak se ovál změní, když fixy přiblížíš.
+- ✓ **Elipsa z provázku** – Natáhni smyčku tužkou kolem dvou kolíků v desce a sleduj, jak se ovál změní, když kolíky přiblížíš.
 - ✓ **Plocha dlaně** – Obkresli dlaň na centimetrovou síť a zkus z neúplných čtverečků na okraji poskládat celé.
 - ✓ **Řezy plastelínou** – Rozděl váleček z plastelíny nití nejdřív rovně a pak šikmo a porovnej tvary řezů.
 - ✓ **Cesta mravence po krabici** – Rozlož krabičku a zkus na ní najít nejkratší cestu po povrchu mezi dvěma protilehlými vrcholy.
@@ -413,7 +413,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Kopule z trojúhelníků** – Spoj kolem jednoho bodu pět a pak šest rovnostranných kartonových trojúhelníků a změř výšku vzniklého tvaru.
 - ✓ **Cesta k plyšákovi** – Strč do ležícího kelímku a pak do ruličky směrem k plyšákovi a sleduj, kudy se který kutálí.
 - ✓ **Květina z kelímků** – Postav těsný věnec stejných kelímků kolem jednoho kelímku a zjisti, co se změní, když dáš doprostřed velkou misku.
-- ✓ **Válec s razítkem** – Kutálej po cestě z modelíny tenký a tlustý váleček s jednou nožkou z provázku a spočítej, kolik stop každý nechá.
+- ✓ **Válec s razítkem** – Kutálej po cestě z modelíny tenký a tlustý váleček s jednou kartonovou nožkou a spočítej, kolik stop každý nechá.
 
 ### 12 • 🎲 Čísla a pravděpodobnost
 
@@ -421,7 +421,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 
 - ✓ **Hod mincí** – Hoď mincí dvacetkrát a porovnej, kolikrát padl líc a kolikrát rub.
 - ✓ **Stejně sladká šťáva** – Smíchej 1 lžíci sirupu se 4 lžícemi vody a 2 lžíce s 8 lžícemi a porovnej barvu a chuť s mícháním 2 : 4.
-- ✓ **Součty dvou kostek** – Po každém hodu sečti tečky na obou kostkách a čárkami označ, který součet padá nejčastěji.
+- ✓ **Součty dvou kostek** – Po každém hodu sečti tečky na obou kostkách, posuň víčko s tímto součtem a sleduj, které povede.
 - ✓ **Barevná losovačka** – Losuj z pytlíku barevné kartičky, každou vrať a zjisti, která barva vede po deseti tazích.
 - ✓ **Kolo štěstí** – Roztoč ručičku dvacetkrát a porovnej počet zásahů do širokého a úzkého políčka.
 - ✓ **Galtonova deska** – Pouštěj kuličku ze stejného místa mezi víčka a počítej, do které přihrádky doputuje nejčastěji.
@@ -434,9 +434,9 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Síto na prvočísla** – V tabulce do sta postupně škrtej násobky čísel 2, 3, 5 a 7 kromě nich samotných a najdi zbývající čísla větší než jedna.
 - ✓ **Šatník pro panáčka** – Vystřihni tři trička a dvoje kalhoty a najdi všechny různé oblečky pro papírového panáčka.
 - ✓ **Záhada chybějícího korálku** – Do každé řady i sloupce dej sudý počet korálků a podle liché řady a sloupce odhal, odkud kamarád jeden odebral.
-- ✓ **Teploměr pod nulou** – Nakresli teploměr, začni tři stupně nad nulou a posuň značku o pět stupňů dolů.
+- ✓ **Teploměr pod nulou** – Postav kartonový teploměr, začni tři stupně nad nulou a posuň šipku o pět stupňů dolů.
 - ✓ **Kolik dílků vznikne překládáním** – Přelož papírový proužek několikrát napůl a před rozložením odhadni, na kolik dílů ho přehyby rozdělí.
-- ✓ **Tajný číselník** – Vyrob ze dvou papírových kotoučů šifrovací kolo a zjisti, kam tě posun o tři písmena zavede na konci abecedy.
+- ✓ **Tajný číselník** – Vyrob ze dvou kartonových kotoučů šifrovací kolo a zjisti, kam tě posun o tři písmena zavede na konci abecedy.
 - ✓ **Dělení provázků** – Najdi nejdelší stejně dlouhé kousky, na které můžeš beze zbytku rozdělit provázky dlouhé 18 a 24 cm.
 - ✓ **Kdo je uprostřed** – Seřaď délky pěti skoků a porovnej, jak se změní prostřední hodnota a průměr, když k nejdelšímu přičteš metr.
 - ✓ **Dvoje tikající hodiny** – Na proužcích vyznač tikání po čtyřech, pěti a šesti sekundách a zjisti, které dvě hodiny tiknou znovu společně dřív.
@@ -515,7 +515,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 **K čemu se to hodí?** Jak najdeš v kapse mezi mincemi klíč? Konečky prstů ucítíš jeho zoubky, takže ho poznáš i potmě.
 
 - ✓ **Prst s provázkovou šlachou** – Zatáhni za provázek v kartonovém prstu a všimni si, který kloub se ohne první.
-- ✓ **Kloub lokte** – Spoj dva proužky kartonu jako loket a sleduj, jakou dráhu při ohýbání opíše zápěstí.
+- ✓ **Kloub lokte** – Postav kartonovou ruku s loktem a sleduj, jakou dráhu při ohýbání opíše zápěstí.
 - ✓ **Mechanická dlaň** – Provázky v brčkách zavři prsty kartonové ruky, nech je gumičkami narovnat a porovnej úchop papírové koule s palcem a bez něj.
 - ✓ **Model páteře** – Navlékni na šňůrku kartonové obratle a vyzkoušej, jak se páteř ohýbá s pěnovými vložkami a bez nich.
 - ✓ **Papírové plíce s měchem** – Stlač měch napůl a pak úplně a porovnej, jak moc se papírové plíce nafouknou.
@@ -540,7 +540,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Záhyby ve střevě** – Obejdi vnitřek papírové trubky hladkým a skládaným proužkem a po rozložení porovnej jejich délky.
 - ✓ **Vznášející se paže** – Porovnej, jak vysoko se dospělému zvedne uvolněná ruka po pouhém dotyku se zárubní a po mírném zatlačení.
 - ✓ **Kyvadlo a tmavé sklo** – Sleduj kyvadlo kývající se ze strany na stranu a porovnej jeho dráhu s tmavým sklem před jedním okem a bez něj.
-- ✓ **Ruka ovládaná prsty** – Posouvej prstem papírové packy, tahej tak za provázky a sleduj, které prsty kartonové ruky vstanou.
+- ✓ **Ruka ovládaná prsty** – Posouvej prstem kartonové packy, tahej tak za provázky a sleduj, které prsty kartonové ruky vstanou.
 - ✓ **Dvojice svalů** – Zatáhni za jeden provázek, ohni kartonový loket, druhým ho narovnej a zjisti, kolik napnutých provázků ho udrží v klidu.
 - ✓ **Makarony v kloubech** – Porovnej, jak daleko se ohne prst ze dvou těstovinových trubiček s kartonovými dorazy a bez nich.
 - ✓ **Čáp na jedné noze** – Postav se u zdi jako čáp na jednu nohu, nejdřív s otevřenýma a pak se zavřenýma očima, a porovnej, kdy se víc kýveš.
@@ -553,11 +553,11 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 
 - ✓ **Den a noc s baterkou** – Označ na míči svoje město a otáčej míčem před baterkou, až město přejde ze světla do tmy.
 - ✓ **Fáze Měsíce** – Posouvej bílý míček po oblouku před sebou ve světle lampy a nakresli, jak se mění tvar světlé části.
-- ✓ **Model zatmění** – Posouvej malý míček mezi baterkou a glóbem a sleduj, kudy po Zemi putuje jeho stín.
+- ✓ **Model zatmění** – Posouvej Měsíc z modelíny mezi baterkou a míčem a sleduj, kudy po Zemi putuje jeho stín.
 - ✓ **Roční období na Zemi** – Posouvej nakloněný míč kolem baterky, nech jeho osu mířit stále stejně a porovnej osvětlení obou pólů.
 - ✓ **Sluneční hodiny** – Obkresli na papír stín stojící tužky a za půl hodiny změř, o kolik se jeho špička posunula.
 - ✓ **Souhvězdí z krabice** – Posviť baterkou skrz dírky v krabici a zkus na stěně poznat své souhvězdí.
-- ✓ **Hvězdy v různých vzdálenostech** – Zavěs papírové kuličky na nitích pod karton podepřený čtyřmi ruličkami a porovnej obrazec hvězd ze tří míst.
+- ✓ **Hvězdy v různých vzdálenostech** – Zavěs papírové hvězdy na nitích do divadla z krabice a porovnej jejich obrazec ze tří míst.
 - ✓ **Krátery v písku** – Pusť stejný gumový míček do mírně vlhkého písku ze tří výšek a změř šířku kráterů.
 - ✓ **Měřítko planet** – Nakresli Zemi a Jupiter ve stejném měřítku a zjisti, kolik Zemí se vejde vedle sebe přes průměr Jupiteru.
 - ✓ **Paralaxa s tužkou** – Postav tužku před pravítko, střídavě zakrývej levé a pravé oko a sleduj, kam se guma zdánlivě posune.
@@ -565,14 +565,14 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Zpětný pohyb Marsu** – Posouvej Zemi po vnitřní dráze rychleji než Mars po vnější a sleduj, před kterými hvězdami se Mars při předjíždění zdánlivě vrací.
 - ✓ **Iontový ohon komety** – Přibliž kometu k papírovému Slunci a zase ji vzdaluj, drž stužku stále směrem od Slunce a zjisti, kdy ohon letí napřed.
 - ✓ **Tanec dvojhvězdy** – Spoj dvě různě těžké hvězdy z plastelíny brčkem, vyvaž je na prstu a při pomalém otáčení sleduj, která opisuje větší kruh.
-- ✓ **Země pod družicí** – Veď papírovou družici od pólu dolů, mezi přelety pootoč Zemí z míčku a zjisti, nad kterým místem poletí příště.
+- ✓ **Země pod družicí** – Veď papírovou družici po oblouku od pólu dolů, mezi přelety pootoč Zemí na špejli a zjisti, nad kterým místem poletí příště.
 - ✓ **Gravitační jamka** – Napni látku ze starých punčocháčů přes mísu, doprostřed polož pomeranč a roztoč po látce kuličku různě rychle a sleduj, kdy krouží a kdy spadne doprostřed.
-- ✓ **Mapa noční oblohy** – Otáčej papírovou mapou hvězd pod hranou kartonu a zjisti, které trojice hvězd za ni zapadnou.
+- ✓ **Mapa noční oblohy** – Otáčej mapou hvězd na nýtku za kartonovým obzorem a zjisti, které trojice hvězd za něj zapadnou.
 - ✓ **Vozítko na Marsu** – Posílej kamarádovi pokyny k řízení vozítka s desetivteřinovým zpožděním a zjisti, kdy musíš dát povel k zastavení u kamene.
 - ✓ **Pátrání po cizí planetě** – Seřaď záznamy jasnosti hvězdy podle času a zjisti, zda se poklesy jasu opakují v pravidelných odstupech.
-- ✓ **Saturnovy prstence** – Navlékni na míček papírový prstenec a nakláněj ho, dokud z něj neuvidíš jen tenkou čárku.
+- ✓ **Saturnovy prstence** – Přilep prstenec k planetě na špejli a otáčej jí v krabici, dokud z prstence neuvidíš jen tenkou čárku.
 - ✓ **Přistání na Měsíci** – Posouvej průhlednou šablonu přistávacího modulu po mapě Měsíce a najdi místo, kde se všechny nohy vyhnou kráterům.
-- ✓ **Skládací panely družice** – Poskládej dva dlouhé papírové panely ke stěnám krabičky a ověř, že se po rozložení nezachytí o anténu.
+- ✓ **Skládací panely družice** – Poskládej dva dlouhé kartonové panely ke stěnám krabičky a ověř, že se po rozložení nezachytí o anténu.
 - ✓ **Práce ve skafandru** – Přesuň v kuchyňské chňapce pět víček do krabičky a porovnej svůj čas s pokusem holou rukou.
 - ✓ **Jas hvězdy** – Posviť baterkou na papír ze tří vzdáleností a porovnej velikost i jas světelné skvrny.
 - ✓ **Barvy hvězd** – Seřaď zavřené kartičky hvězd podle barvy od nejchladnější po nejteplejší a tip ověř podle teplot ukrytých uvnitř.
@@ -589,7 +589,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Obvod se žárovkou** – Projdi tužkou tři nakreslené obvody a odhadni, ve kterém se žárovka rozsvítí, až ho dospělý zapojí.
 - ✓ **Elektromagnet z hřebíku** – Navin izolovaný drát na železný hřebík, připoj ho krátce k baterii a spočítej, kolik sponek zvedne s 10 a s 20 závity.
 - ✓ **Kolíčkový vypínač** – Připevni na čelisti kolíčku dva kontakty a vyzkoušej, kdy se žárovka rozsvítí.
-- ✓ **Zkoušečka vodivosti** – Polož ke svorkám zkoušečky postupně kovovou a plastovou lžičku a sleduj žárovku.
+- ✓ **Zkoušečka vodivosti** – Dotkni se svorkami zkoušečky kovové a pak plastové lžičky a sleduj žárovku.
 - ✓ **Elektrický kvíz** – Propoj zezadu otázky se správnými odpověďmi a nech kamaráda najít dvojice, které rozsvítí žárovku.
 - ✓ **Osvětlení domečku** – Zapoj v domečku dva vypínače a vyzkoušej, jestli můžeš zhasnout v kuchyni a nechat svítit v pokoji.
 - ✓ **Dvě žárovky na jedné cestě** – Na obrázku obvodu nebo s vypůjčenou stavebnicí ověř, zda po odpojení jedné ze dvou žárovek za sebou zůstane pro proud uzavřená cesta.
@@ -618,9 +618,9 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 **K čemu se to hodí?** K automatickým dveřím obchodu můžeš přijít s plnýma rukama. Jakmile čidlo zachytí tvůj pohyb, dá motoru pokyn, aby dveře otevřel.
 
 - ✓ **Algoritmus na čtvercové síti** – Poskládej ze šipek cestu k pokladu a nech kamaráda podle nich posouvat figurku po políčkách.
-- ✓ **Programový váleček** – Přesouvej kousky brčka na otáčivém válečku a porovnej, v jakém pořadí zvedají robotovy ruce A a B z brček.
+- ✓ **Programový váleček** – Přesouvej kousky brčka na otáčivém válečku a porovnej, v jakém pořadí zvedají robotovy kartonové ruce A a B.
 - ✓ **Papírový robot zabloudil** – Posouvej robota podle připravených povelů a oprav jedinou kartičku, kvůli které narazí do překážky.
-- ✓ **Děrná čtecí karta** – Posouvej děrnou kartu pod řadou okének a zapiš, kterými okénky při každém kroku prosvítá světlo.
+- ✓ **Děrná čtecí karta** – Posouvej děrnou kartu za řadou okének a zapiš, kterými okénky při každém kroku prosvítá světlo.
 - ✓ **Kuličková výhybka** – Přestav výhybku na rozcestí dráhy a zkus poslat kuličku pokaždé do jiného kelímku.
 - ✓ **Třídění podle průměru** – Vyrob víko se třemi otvory a sleduj, kterým nejmenším propadnou různě velké papírové koule.
 - ✓ **Dávkovač jedné kostky** – Posouvej zarážku pod zásobníkem, dokud při každém stisknutí nevypadne právě jedna kostka.
@@ -637,7 +637,7 @@ Připrav si pomůcky doma a vyraz třeba na zahradu, do lesa nebo k řece. Před
 - ✓ **Plovákový regulátor** – Propoj plovák s pákou, která odkloní přítok do druhé misky, a ověř, co se stane, když část vody odebereš.
 - ✓ **Počítadlo průchodů** – Nech každé projíždějící autíčko posunout ozubené kolečko o jeden zub a porovnej výsledek s počtem aut.
 - ✓ **Bludiště s návratem** – Při procházení bludiště si čárkou označ každou prošlou cestu a ze slepé uličky se vrať k poslední nevyzkoušené odbočce.
-- ✓ **Papírový semafor** – Naprogramuj střídání světel pomocí barevných kartiček nebo na vypůjčeném micro:bitu a vyzkoušej reakci na stisk tlačítka.
+- ✓ **Papírový semafor** – Naprogramuj střídání světel na papírovém sloupku nebo na vypůjčeném micro:bitu a vyzkoušej reakci na stisk tlačítka.
 - ✓ **Počítadlo náklonů** – Čti karty s rovnou a šikmou deskou, prstem si pamatuj minulou polohu a zjisti, kolik bodů přidá jeden dlouhý náklon.
 - ✓ **Opakující bagr** – Posouvej děrovaný pásek čtečkou a sleduj, u kterého řádku bagr upustí kuličku.
 - ✓ **Bagr na dvě páky** – Řiď model bagru jen dvěma pákami a zjisti, které pohyby nezvládneš.

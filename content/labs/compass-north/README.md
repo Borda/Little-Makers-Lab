@@ -4,27 +4,31 @@ Where will the N end of a hanging bar magnet settle when it is let go from three
 
 ## 🧪 Family trial
 
-Work on an indoor wooden table away from steel furniture, electronics, other magnets and draughts. Use a cardboard box about 20 cm tall without metal staples, or a stack of books. Choose a wooden or plastic ruler and put the steel scissors far away.
+Work on an indoor wooden table away from steel furniture, electronics, other magnets and draughts. Use a cardboard box about 24 × 20 × 18 cm without a lid or metal staples. Choose a wooden or plastic ruler and put the steel scissors far away. Nothing of iron or steel belongs in the compass, so the thread hangs from a flat wooden craft stick.
 
-1. Fold an A4 sheet in half to A5, lay it upright and draw arrows 1, 2 and 3, each 6 cm long, up, right and left from a dot in the middle.
-2. Cut 19 cm of thread. Lay 2 cm along the magnet from its middle towards S and wrap paper tape around it. Tape the other 2 cm to the end of the ruler. Between the tapes 15 cm stays free.
-3. Turn the ruler tape side down and let it stick out 10 cm from the box. Hold the magnet on the palm until a heavy book lies on the ruler, because the magnet can tip an unloaded ruler. An adult checks the stand.
-4. Tape the sheet with its dot under the thread and arrow 3 towards the box. The magnet hangs about 4 cm above it. Let the thread unwind.
-5. Draw a guess, turn the N end above the chosen arrow and let go gently. When the magnet stops, make a numbered dot in front of N and draw the direction in the table. If it still swings after another minute, mark the middle between the two furthest places of N. Repeat from the other two arrows and compare the dots.
+1. Fold an A4 sheet in half to A5, lay it wide and draw arrows 1, 2 and 3, each 6 cm long, up, right and left from a dot in the middle.
+2. Cut 30 cm of thread. Lay 2 cm along the magnet from its middle towards S and wrap paper tape around it.
+3. Stand the box on its side with the open side towards the child, 24 cm wide, 20 cm high and 18 cm deep. The child marks the middle of the top. An adult pushes a pencil through the mark.
+4. Push the thread up through the hole from inside and tape its end to the middle of the stick. Turn the stick to wind the thread until the magnet hangs 4 cm above the bottom of the box. Lay the stick across the hole and tape down both ends.
+5. Tape the sheet with its dot under the thread and arrow 1 pointing away from the child. Turn the magnet once round to check that it clears the walls. Let the thread unwind.
+6. Draw a guess, turn the N end above the chosen arrow and let go gently. When the magnet stops, make a numbered dot in front of N and draw the direction in the table. If it still swings after another minute, mark the middle between the two furthest places of N. Repeat from the other two arrows and compare the dots.
+7. Finish the dial. Draw a long arrow midway between the dots and write north beside it, south opposite and, looking along the arrow, east on the right and west on the left. Written words avoid a mix-up with the S on the magnet, because the Czech word for north also starts with S.
 
-If the dots lie far apart, look for a twisted thread or steel nearby and repeat without moving the sheet. The challenge for ages 10–12 turns the sheet by half a turn, which still clears the box; a quarter turn does not. Without a bar magnet, lay a borrowed level compass on the dot, turn its case to each arrow and draw where the needle points.
+The box is the compass, so it is worth keeping. Set it on another table, let the magnet settle and turn the box until the N end points to the drawn north. The four directions then fit the room. Keep the compass away from steel and store the magnet out of reach of younger children.
 
-The idea of hanging a bar magnet as a compass follows an ERIC classroom experiment.[^6] The three starts and the book-weighted stand are design choices.
+If the dots lie far apart, look for a twisted thread or steel nearby and repeat without moving the box. The challenge for ages 10–12 turns the whole box by half a turn, so the magnet keeps its direction in the room while the dial turns under it. Without a bar magnet, lay a borrowed level compass on the dot, turn its case to each arrow and draw where the needle points.
+
+The idea of hanging a bar magnet as a compass follows an ERIC classroom experiment.[^6] The three starts, the open box and the winding stick are design choices.
 
 ## 🧑 Safety and supplies
 
-An adult checks the stand and that the magnet is weak and fully enclosed. Use a marked classroom bar magnet about 8 cm long with an intact case, on loan if possible. Stop if tape lifts, the box shifts or the case cracks. Keep magnets out of mouths and away from younger children. Seek immediate medical care if one is swallowed.[^5]
+An adult pierces the box, checks the hanging magnet and makes sure that it is weak and fully enclosed. Use a marked classroom bar magnet about 8 cm long with an intact case, on loan if possible. Stop if tape lifts or the case cracks. Keep magnets out of mouths and away from younger children. Seek immediate medical care if one is swallowed.[^5]
 
-Allow 25 minutes for ages 7–12. The estimated extra cost is CZK 0 with a loaned magnet and a used box, book, thread, tape and paper at home. No purchases or prices were checked.
+Allow 20–50 minutes for ages 7–12. The estimated extra cost is CZK 0 with a loaned magnet and a used box, craft stick, thread, tape and paper at home. No purchases or prices were checked.
 
 ## 📐 Geometry
 
-`make model compass-north` checked the 8.00 cm closed bar at starts 0°, 90° and 180°. It measured the 15.00 cm thread, at least 5.28 cm clearance to the box through a full turn and 3.78 cm between the case and the sheet at all three starts. The model tests fit. Magnetic settling, build stability and a child's trial remain open.
+`make model compass-north` checked the 8.00 cm closed bar at starts 90°, 0° and 180°, which are arrows 1, 2 and 3. It hangs 4.00 cm above the bottom of the box on 14.40 cm of thread, with 9.60 cm wound on the stick in four turns and 4.00 cm to spare. Through a full turn the bar stays at least 4.48 cm from every wall. The stick bridges the hole. The model tests fit. Magnetic settling, build stability and a child's trial remain open.
 
 ## 🔬 Checked science
 
@@ -37,6 +41,7 @@ Allow 25 minutes for ages 7–12. The estimated extra cost is CZK 0 with a loane
 
 ## 📝 Changelog
 
+- **v4.0** — Rebuild *Magnetic north* as an open box with the magnet hanging from a wound craft stick above a taped sheet. Add a dial with the four directions to finish and keep. Turn the whole box in the challenge for ages 10–12. Redraw the opening, the walkthrough and the build and print the time as 25–50 minutes.
 - **v3.0** — Add a simpler start and a link to *Compass pole map*. Set the suggested age to 7–12 instead of 8–12. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Magnetic north* and revise the trial instructions.
 - **v1.1** — Add checked-science sources, tape the paper down and explain the forest compass.

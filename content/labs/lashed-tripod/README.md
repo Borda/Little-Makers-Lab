@@ -21,6 +21,7 @@ Weave a cord round three sticks, open them into a tripod and hang a sock of pota
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the challenges and step 3. Redraw building picture 8.
 - **v1.0** — Introduce *A Lashed Tripod* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Lashing Manual, Girl Scouts of California’s Central Coast, method for tripod lashing. <https://www.girlscoutsccc.org/content/dam/girlscoutsccc-redesign/documents/pageForms/K2017LashingManual20160926.pdf>. "4-6 turns over and under the poles not too tightly; in a figure of eight pattern." Fetched 2026-12-24. A craft source for the design, not for the science.

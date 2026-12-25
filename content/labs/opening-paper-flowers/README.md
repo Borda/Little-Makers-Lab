@@ -25,6 +25,7 @@ Run `make model opening-paper-flowers` from the repository root. The model check
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Flowers on the water* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Floating Flowers, NUSTEM, Northumbria University. <https://nustem.uk/activity/floating-flowers/>. "Be gentle, if you crease the fold too tightly the petals will struggle to open." Fetched 2026-12-24.

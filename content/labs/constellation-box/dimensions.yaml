@@ -14,3 +14,10 @@ screen_width: 25
 screen_height: 20
 torch_length: 9
 torch_diameter: 2.4
+torch_head_diameter: 2.6
+# Distance of the switch from the lens.
+torch_switch: 5.8
+# The sleeve is a toilet roll, cut open and wound round the torch. One end is snipped into four tabs.
+sleeve_strip: 6
+sleeve_tab: 2
+sleeve_play: 0.1

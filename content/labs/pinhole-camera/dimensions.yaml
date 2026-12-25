@@ -1,19 +1,43 @@
-# Centimetres, measured up from the table and along it from the dark card.
-sheet_width: 29.7
-sheet_height: 21
-fold: 4
+# Centimetres, measured up from the table and back from the black front end of the camera.
+# Example shoebox. The child marks the middle of the end with two diagonals, so another box works too.
+box_length: 32
+box_width: 20
+box_height: 11.2
+wall: 0.2
+hole_in_box: 5.6
 hole_height: 10
 hole_diameter: 0.2
-gap: 15
+# Two books under the camera lift the hole to 10 cm.
+base_books: [2.4, 2]
+base_book_size: [26, 17]
+# Slits from the rim to the floor in both long walls hold the screen.
+screen_distance: 15
+slit: 0.1
+lid_length: 15
+lid_rim: 2.5
+lid_play: 0.1
+# U-shaped frame from cereal box card with paper taped over the window.
+frame_width: 24
+frame_height: 12
+frame_side: 5
+frame_bar: 1
+frame_thickness: 0.05
+paper_width: 16
+paper_height: 12
+torch_distance: 30
 heights: [5, 10, 15]
 # Example of a height the child chooses for the last challenge.
 extra_height: 12
+# Comfortable places for the eye behind the camera, above the table.
+eye_distance: 50
+eye_heights: [26, 45]
 # Example torch with a wide head and a slimmer handle that lies on the books.
 torch_radius: 3
 handle_radius: 1.4
 torch_length: 9
 head_length: 4
+# The rest of the lid holds the taped torch. Its floor lies on the books.
+tray_length: 17
 # Thickness of each book from the table up. Two, four and six books give the three heights.
-books: [1.8, 1.8, 2.5, 2.5, 2.5, 2.5]
-book_size: [12, 13]
-ruler_length: 20
+books: [1.6, 1.8, 2.5, 2.5, 2.5, 2.5]
+book_size: [16, 21]

@@ -2,7 +2,7 @@
 
 In a quiet room, three children sit on chairs whose seat centres are 1 m apart. Two hum with a closed mouth, and the reader listens from the third chair. The reader raises a hand to start, makes one pencil mark for each swell and lowers the hand after 5 s. A silent stopwatch on the lap keeps the time without masking the sound.
 
-The first detailed step trains the ear: A deliberately gets louder three times, so the listener knows what to count before the test. Voice A alone and two matched voices come next. For the last row B starts higher and slides down towards A until the swells are slow enough to count. A dash records drifting notes or swells that are too fast. Return to A alone to reset, and invite a friend to guess the next count. The listener chooses how close B comes to A, which changes the count.
+The first detailed step trains the ear: A deliberately gets louder three times, so the listener knows what to count and writes a guess for all three rows before the test. Voice A alone and two matched voices come next. For the last row B starts higher and slides down towards A until the swells are slow enough to count. A dash records drifting notes or swells that are too fast. Return to A alone to reset, and invite a friend to guess the next count. The listener chooses how close B comes to A, which changes the count.
 
 Tear one sheet of A4 in half for the two cards and use a second sheet for the marks. Borrow the chairs, tape measure and stopwatch. The paper and pencil keep the estimated consumable cost under CZK 10.
 
@@ -24,6 +24,7 @@ The studio measured 100 cm between each pair of seat centres. The 14.8 × 21 cm 
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 1 and 3 and building steps 2 and 4.
 - **v3.0** — Add a simpler start and a link to *Two ticking clocks*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Pulsing voices* and revise the trial instructions.
 - **v1.0** — Introduce *Pulsing voices* as a Czech and English activity card with illustrations, a checked 3D model.

@@ -1,28 +1,32 @@
 title: Západka z kartonu
 question: 🔮 Odhadni – Kolik zubů projde kolem proužku, když točíš tam? A kolik zpátky?
 materials:
+  - item: 📦 Krabice od bot s víkem
+    detail: asi 30 × 18 × 12 cm
   - item: 📦 Silný karton
-    detail: 21 × 18 cm a 4 × 4 cm
+    detail: 8 × 12 cm a 2× 4 × 4 cm
   - item: 📦 Tenký karton A4 a 📄 šablona
-  - item: 🔩 Rozevírací nýtek
-    detail: nožky 2 cm
+  - item: ✏️ Šestihranná tužka a 🧶 provázek
+    detail: 50 cm
 tools:
   - item: ✂️ Nůžky a 📏 pravítko
   - item: 🟩 Lepicí tyčinka a 🟨 páska
-  - item: 🌈 Pastelka a 🪛 šídlo pro dospělého
+  - item: 🔪 Nůž a 🪛 šídlo pro dospělého
+  - item: 🌈 Pastelka a 🪙 3 mince
+    detail: 10 Kč
 steps:
-  - Nalep šablonu na tenký karton. Vystřihni kolo i proužek. Vybarvi jeden zub.
-  - 🧑 Dospělý propíchne podložku, čtvereček i kolo. Polož je na sebe a prostrč nýtek. Vespod rozevři nožky a přelep je.
-  - Ohni patku a postav proužek. Volný konec opři o rovnou hranu vybarveného zubu. Přilep jen patku.
-  - Přilep podložku ke stolu. Tipni si. Toč prstem nejvýš jednu otáčku směrem A, pak B. Stojí kolo? Netlač. ✅ Zapiš, kolik zubů prošlo. Pak proužek odtáhni a zkus to znovu.
+  - Nalep šablonu na tenký karton. Vystřihni díly, vybarvi zub. Na rub kola nalep čtvereček.
+  - 🧑 Dospělý propíchne krabici, kolo i most. Prostrč tužku kolem a krabicí. Uvnitř k ní přilep provázek.
+  - Opři ohnutý proužek zdola o rovnou hranu zubu. Přilep patku. Tipni si. Toč nejvýš otáčku směrem A, pak B. Stojí? Netlač. ✅ Zapiš zuby. Odtáhni proužek, zkus to znovu.
+  - Přilep most. Vespod k němu přilep provázek s mincemi. Zvedni most do půlky a kolo pusť. Co udělá? A když proužek odtáhneš?
 rows: [Proužek, Zuby směrem A, Zuby směrem B]
 variants: [Můj tip, U zubu, Odtažený]
 reason: Šikmá hrana odtlačí proužek, a tak zub projde. Rovná hrana tlačí na jeho konec. Proužek se neohne, a tak kolo stojí. Vyšel ti tip? Přestaň šlapat na bicyklu. Co cvaká?
-help: Předem vyřízněte podložku. Šídlem propíchněte tři díly a hned ho ukliďte. Nýtek nedávejte malým dětem.
+help: Předem nožem vyřízněte most a čtverečky. Nůž i šídlo hned ukliďte. Mince nedávejte malým dětem.
 challenges:
-  child: Kolik cvaknutí uslyšíš za tři otáčky? Tipni a spočítej je.
-  teen: Ohni patku opačně. Přilep proužek zleva od zubu. Kolik jich projde?
-easier: Mladší pomocník zavře oči a hlásí každé cvaknutí.
+  child: Kolik celých otáček zvedne most až ke hradu? Tipni a spočítej je.
+  teen: Ohni patku opačně. Přilep proužek nad zub. Kolik jich projde?
+easier: Vynech most. Mladší pomocník zavře oči a hlásí každé cvaknutí.
 next: Co uslyšíš, když bude proužek cvakat hodně rychle?
 how: 🛠️ Sestav západku
 why: 💡 Pochop zuby
@@ -30,37 +34,41 @@ test: "🧪 Počítej zuby"
 improve: 🚀 Vylepši západku
 gap: Průměr kola
 craft_link: Šablona
-craft_title: Kolo a proužek
-craft_hint: Nalep celý list na tenký karton. Kolo i proužek vystřihni po plné čáře. Přerušovaná čára je ohyb. Kroužek uprostřed kola propíchne dospělý.
+craft_title: Kolo, proužek a cimbuří
+craft_hint: Nalep celý list na tenký karton. Kolo, proužek a tři díly cimbuří vystřihni po plné čáře. Přerušovaná čára je ohyb. Kroužek uprostřed kola propíchne dospělý.
 construction:
   - [
-      "Vystřihni kolo a proužek",
-      "Potři zadní stranu šablony lepidlem. Nalep ji na tenký karton a uhlaď. ⏳ Počkej 5 minut. Vystřihni kolo i proužek po plné čáře. Do koutů mezi zuby stříhej z obou stran. Vybarvi jeden zub.",
+      "Vystřihni a slep díly",
+      "Potři zadní stranu šablony lepidlem. Nalep ji na tenký karton a uhlaď. ⏳ Počkej 5 minut. Vystřihni kolo, proužek a tři díly cimbuří. Do koutů mezi zuby stříhej z obou stran. Vybarvi jeden zub. Doprostřed nepotištěné strany kola nalep čtvereček ze silného kartonu.",
     ]
   - [
-      "Připrav tři otvory",
-      "Vystřihni ze silného kartonu čtvereček 4 × 4 cm. Na podložce 21 × 18 cm udělej tečku 10 cm zleva a 8 cm shora. 🧑 Dospělý podloží díly zbytkem kartonu a propíchne tečku, střed čtverečku i střed kola.",
+      "Označ dírky",
+      "Postav zavřenou krabici na krátkou stěnu, dnem doprava a víkem doleva. Na dně i na víku udělej tečku 19 cm od stolu a 8 cm od bližší hrany. Třetí udělej stejně vysoko uprostřed úzké stěny blíž k tobě. 🧑 Dospělý podloží díly kartonem a šídlem propíchne tečky, střed kola, druhý čtvereček a most 1 cm od kratšího kraje.",
     ]
   - [
-      "Naskládej díly na nýtek",
-      "Polož na podložku čtvereček a na něj kolo potiskem nahoru. Srovnej otvory nad sebe. Prostrč nýtek shora všemi třemi díly. Přidrž hlavičku prstem.",
+      "Nasaď kolo na tužku",
+      "Dírky na dně a na víku rozšiř ořezanou tužkou, až se v nich volně točí. Sundej víko. Opři kolo čtverečkem o pravou dírku. Drž ho za okraj a protlač jím tužku hrotem do krabice. Nech 2 cm venku. Uvnitř k jejímu středu přilep páskou konec provázku. Druhý konec vytáhni dírkou v úzké stěně.",
     ]
   - [
-      "Rozevři nožky",
-      "Otoč všechno spodkem nahoru. Rozevři nožky od sebe a přelep jejich konce páskou. Otoč podložku zpátky. Roztoč kolo prstem. Točí se lehce?",
-    ]
-  - [
-      "Postav proužek",
-      "Polož proužek potiskem nahoru, patkou k sobě. Přidrž patku na stole. Dlouhou část ohni nahoru podle přerušované čáry. Stojí proužek na hraně?",
+      "Zavři krabici",
+      "Nasaď víko, hrot projde jeho dírkou. Jednou rukou drž kolo. Druhou natlač na hrot čtvereček. Mezi oběma čtverečky a krabicí nech malou mezeru. Roztoč kolo prstem. Točí se lehce? Přilep krabici po stranách ke stolu.",
     ]
   - [
       "Opři proužek o zub",
-      "Natoč kolo tak, aby vybarvený zub mířil k tobě. Volný konec proužku opři doprostřed rovné hrany. Přilep patku k podložce. Cvrnkni do volného konce. Vrátí se zpátky?",
+      "Polož proužek potiskem nahoru, patkou od sebe. Drž patku a dlouhou část ohni nahoru. Dívej se na kolo a natoč vybarvený zub doleva. Volný konec proužku opři zdola doprostřed rovné hrany. Patku pod kolem přilep ke krabici páskou. Cvrnkni do proužku. Vrátí se zpátky?",
     ]
   - [
       "Toč a počítej zuby",
-      "Přilep podložku ke stolu. Toč kolem prstem mezi středem a zuby. Směr A je jako hodinové ručičky, B je opačně. Skonči po jedné otáčce, nebo když se kolo zastaví. Netlač. Potom prstem odtáhni proužek od zubů a zkus oba směry znovu.",
+      "Toč kolem prstem mezi středem a zuby. Směr A je jako hodinové ručičky, B je opačně. Skonči po jedné otáčce, nebo když se kolo zastaví. Netlač. Potom druhou rukou odtáhni proužek doleva a zkus oba směry znovu.",
+    ]
+  - [
+      "Postav bránu",
+      "Obkresli most dole na úzkou stěnu s dírkou a bránu vybarvi. Polož most před ni, dírkou od krabice. Přes spáru nalep pásku, půlku na most a půlku na krabici. Potři díly cimbuří dole lepidlem a nalep je k hornímu kraji.",
+    ]
+  - [
+      "Zvedni most",
+      "Nech most ležet. Prostrč provázek jeho dírkou shora dolů a napni ho. Pak most nadzvedni a vespod k němu přilep provázek i tři mince. Zbytek odstřihni. Toč směrem A, až je most v půlce. Pusť kolo. Co udělá most? Pak odtáhni proužek a dívej se znovu.",
     ]
 checks:
-  - [Zuby proužek míjejí, "Odlep patku. Posuň proužek ke kolu, až se opře doprostřed rovné hrany. Patku znovu přilep."]
-  - [Kolo jde ztuha, "Nýtek je moc utažený. Odlep pásku a nožky trochu povol. Pak je znovu přelep."]
+  - [Zuby proužek míjejí, "Odlep patku. Posuň proužek doprava, až se opře doprostřed rovné hrany. Patku znovu přilep."]
+  - [Kolo stojí a most klesá, "Tužka v kole klouže. Přilep ji ke kolu dvěma kousky pásky."]

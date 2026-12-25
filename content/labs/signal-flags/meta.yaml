@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: signal-flags
 views:
-  preview: { position: [0, -41, 49], target: [-3.5, 1, 0], scale: 31, size: [1440, 544] }
-  lab: { position: [-1, -43, 52], target: [-3.5, 1, 0], scale: 31, size: [1440, 544] }
-minutes: 25
+  preview: { position: [0.5, -41, 49], target: [-4.7, 2.3, 0], scale: 36, size: [1440, 544] }
+  lab: { position: [-2, -43, 52], target: [-4.7, 2.3, 0], scale: 36, size: [1440, 544] }
+minutes: 25–55
 age: 7–12
 next: paper-wardrobe
 difficulty: medium

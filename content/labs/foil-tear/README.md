@@ -8,7 +8,7 @@ The studio verified three 12 × 3 cm outlines. The two triangular notches have t
 
 ## 🧰 Supplies and setting
 
-Reusing a clean packet and household tools brings estimated consumables cost to CZK 0. An adult washes and dries the packet and cuts it open flat beforehand. A flat area of at least 12 × 9 cm holds all three strips. Have an adult cut the strips at an indoor table, keep the film away from faces and clear scraps immediately. [CPSC guidance on plastic film](https://www.cpsc.gov/s3fs-public/5220.pdf) describes the hazard of loose film around children. Family use and print trials are pending.
+Reusing a clean packet and household tools brings estimated consumables cost to CZK 0. An adult washes and dries the packet and cuts it open flat beforehand. A flat area of at least 12 × 12 cm holds all three strips and one spare strip for the challenge for ages 10–12. Have an adult cut the strips at an indoor table, keep the film away from faces and clear scraps immediately. [CPSC guidance on plastic film](https://www.cpsc.gov/s3fs-public/5220.pdf) describes the hazard of loose film around children. Family use and print trials are pending.
 
 ## 🔬 Checked science
 
@@ -18,6 +18,7 @@ Reusing a clean packet and household tools brings estimated consumables cost to 
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies.
 - **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Reinforced paper*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Starting a tear* and revise the trial instructions.

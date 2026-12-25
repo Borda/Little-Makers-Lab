@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: saturn-rings
 views:
-  preview: { position: [-10, -26, 19], target: [0, 0, 3], scale: 19, size: [1440, 880] }
-  lab: { position: [1, -28, 17], target: [0, 0, 3], scale: 22.5, size: [1440, 600] }
-minutes: 35
+  preview: { position: [16, -60, 25], target: [0.3, 0, 10], scale: 37, size: [1440, 880] }
+  lab: { position: [16, -60, 25], target: [0.3, 0, 10], scale: 49, size: [1440, 700] }
+minutes: 25–50
 age: 7–12
 next: side-view
 difficulty: easy

@@ -1,36 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 249" stroke-linecap="round" stroke-linejoin="round">
-  <title>Paper thermometer with the arrow set to three degrees above zero</title>
-  <rect data-map="hide" x="0" y="0" width="420" height="249" rx="12" fill="#C6E1EA"/>
-  <rect x="36.75" y="2.4" width="346.5" height="244.2" rx="2" fill="#FFFDF6" stroke="#4A6273" stroke-width="1.5"/>
-  <path d="M205.875 42V207" fill="none" stroke="#394A54" stroke-width="2.38"/>
-  <path d="M205.875 207h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="214.2" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">−5</text>
-  <path d="M205.875 190.5h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="197.7" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">−4</text>
-  <path d="M205.875 174h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="181.2" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">−3</text>
-  <path d="M205.875 157.5h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="164.7" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">−2</text>
-  <path d="M205.875 141h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="148.2" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">−1</text>
-  <path d="M205.875 124.5h11.55" fill="none" stroke="#394A54" stroke-width="2.72"/>
-  <text data-role="reading" x="183.875" y="131.7" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">0</text>
-  <path d="M205.875 108h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="115.2" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">+1</text>
-  <path d="M205.875 91.5h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="98.7" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">+2</text>
-  <path d="M205.875 75h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="82.2" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">+3</text>
-  <path d="M205.875 58.5h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="65.7" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">+4</text>
-  <path d="M205.875 42h11.55" fill="none" stroke="#394A54" stroke-width="1.7"/>
-  <text data-role="reading" x="183.875" y="49.2" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">+5</text>
-  <circle cx="205.875" cy="214.59" r="7.59" fill="#1C62A4" stroke="#1F4E86" stroke-width="1.19"/>
-  <text data-role="reading" x="255.375" y="49.5" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">°C</text>
-  <rect x="220.065" y="66.75" width="33" height="16.5" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
-  <path d="M241.515 75H224.355M228.315 71.04L224.355 75L228.315 78.96" fill="none" stroke="#153449" stroke-width="1.82"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 243" stroke-linecap="round" stroke-linejoin="round">
+  <title>Standing thermometer made from a cereal box with its arrow at three degrees above zero</title>
+  <rect data-map="hide" x="0" y="0" width="420" height="243" rx="12" fill="#C6E1EA"/>
+  <path d="M156 15L195.8 2.13L312.8 2.13L273 15Z" fill="#A9DDD3" stroke="#0B5A55" stroke-width="2"/>
+  <path d="M273 15L312.8 2.13L312.8 224.4L273 237.3Z" fill="#4F9E93" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="156" y="15" width="117" height="222.3" rx="0" fill="#7CC5B8" stroke="#0B5A55" stroke-width="2"/>
+  <rect x="156" y="20.85" width="117" height="210.6" rx="0" fill="#FFFDF6" stroke="#4A6273" stroke-width="1.2"/>
+  <path d="M191.1 55.95V172.9M191.1 172.9h10.53M191.1 161.2h10.53M191.1 149.5h10.53M191.1 137.8h10.53M191.1 126.1h10.53M191.1 102.7h10.53M191.1 91.05h10.53M191.1 79.35h10.53M191.1 67.65h10.53M191.1 55.95h10.53" fill="none" stroke="#153449" stroke-width="1.521"/>
+  <path d="M191.1 114.4h10.53" fill="none" stroke="#153449" stroke-width="2.5857"/>
+  <text data-role="reading" x="174.454" y="63.258" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20.3">+5</text>
+  <text data-role="reading" x="174.454" y="86.658" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20.3">+3</text>
+  <text data-role="reading" x="174.454" y="121.758" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20.3">0</text>
+  <text data-role="reading" x="174.454" y="156.858" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20.3">−3</text>
+  <text data-role="reading" x="174.454" y="180.258" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20.3">−5</text>
+  <path d="M226.2 26.7H249.6V195A17.55 17.55 0 1 1 226.2 195Z" fill="#D9C3A0" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="237.9" cy="208.05" r="17.55" fill="#1C62A4" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M250.2 67.65L217.4 67.65L203.4 79.35L217.4 91.05L250.2 91.05Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <text data-role="reading" x="198.12" y="44.835" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">°C</text>
   <g data-role="dimension">
-    <path d="M242.2 157.5L242.2 174M248.2 157.5L236.2 157.5M248.2 174L236.2 174" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="278.175" y="172.75" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">1 cm</text>
+    <path d="M136 137.8L136 149.5M142 137.8L130 137.8M142 149.5L130 149.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="94" y="149.55" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="21">1 cm</text>
   </g>
 </svg>

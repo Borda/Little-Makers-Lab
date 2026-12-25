@@ -14,10 +14,21 @@
       <rect x="0" y="0" width="85.5" height="19" rx="0" fill="#5B9BD0" stroke="#1F4E86" stroke-width="2"/>
       <circle cx="9.5" cy="9.5" r="3.2" fill="#153449" stroke="none" stroke-width="0"/>
       <circle cx="76" cy="9.5" r="3.2" fill="#153449" stroke="none" stroke-width="0"/>
-      <path d="M0 32.3H66.5L76.0 41.800000000000004L66.5 51.300000000000004H0Z" fill="#EE8468" stroke="#9C2F22" stroke-width="2"/>
-      <circle cx="9.5" cy="41.8" r="3.2" fill="#153449" stroke="none" stroke-width="0"/>
-      <rect x="0" y="64.6" width="19" height="19" rx="0" fill="#FBEBCB" stroke="#8F4A26" stroke-width="2"/>
-      <circle cx="9.5" cy="74.1" r="3.2" fill="#153449" stroke="none" stroke-width="0"/>
+      <g transform="translate(9.5 52) rotate(90)">
+        <path d="M9.5 9.5L9.5 -47.5L0 -66.5L-14.25 -58.9L-22.8 -46.55L-22.8 -35.15L-9.5 -29.45L-9.5 9.5Z" fill="#EE8468" stroke="#9C2F22" stroke-width="2"/>
+        <path d="M-9.5 -29.45H9.5" fill="none" stroke="#9C2F22" stroke-width="1.4"/>
+      </g>
+      <circle cx="9.5" cy="52" r="3.2" fill="#153449" stroke="none" stroke-width="0"/>
+      <g transform="translate(30.4 100)">
+        <path d="M-25.65 28.5L31.35 28.5L36.1 23.75L36.1 -28.5L14.25 -28.5L10.45 -10.45L-15.2 -10.45L-15.2 15.2L-30.4 15.2L-30.4 23.75Z" fill="#E8BE84" stroke="#8F4A26" stroke-width="2.4"/>
+        <rect x="-27.55" y="16.62" width="60.8" height="10.45" rx="5.225" fill="#4A6273" stroke="#153449" stroke-width="2.2"/>
+        <circle cx="-19.95" cy="21.85" r="3.14" fill="#E8BE84"/>
+        <circle cx="-4.75" cy="21.85" r="3.14" fill="#E8BE84"/>
+        <circle cx="10.45" cy="21.85" r="3.14" fill="#E8BE84"/>
+        <circle cx="25.65" cy="21.85" r="3.14" fill="#E8BE84"/>
+        <path d="M16.62 -13.3L19 -24.7L31.35 -24.7L31.35 -13.3Z" fill="none" stroke="#153449" stroke-width="2.2"/>
+      </g>
+      <circle cx="30.4" cy="100" r="3.2" fill="#153449" stroke="none" stroke-width="0"/>
     </g>
   </g>
   <g data-symbol="actions/adult" transform="translate(36 28) scale(0.75 0.75)">

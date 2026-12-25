@@ -4,42 +4,58 @@ Can an opposing thumb change how often four folding fingers lift a paper ball? T
 
 ## 🧪 Family trial
 
-Use a clear indoor table. The child works alone during the test: one hand holds the wooden stick, the other pulls the string ends. Hold the hand straw side down just above the centre of one soft 6 cm paper ball. In A line up the ends of the four finger strings, pull them to first light resistance and leave the thumb straight. In B pull all five ends together. All strings are 18 cm long and pass through equal paths, so lining up the ends gives every finger the same pull. Raise both hands 2 cm. Count a success if the ball stays clear of the table for a count of two. Write a guess first, then alternate A and B until each has three tries, restoring the shape and place of the same sheet before each one. Pull force, ball deformation and practice remain possible sources of variation.
+Use a clear indoor table. The child works alone during the test: one hand holds the forearm of the model, the other pulls the tabs. Hold the model straw side down just above the centre of one soft 6 cm paper ball. In A pull only the tab that joins the four finger strings, to first light resistance, and leave the thumb straight. In B pull both tabs together. Raise both hands 2 cm. Count a success if the ball stays clear of the table for a count of two. Write a guess first, then alternate A and B until each has three tries, restoring the shape and place of the same sheet before each one. Pull force, ball deformation and practice remain possible sources of variation.
 
-Allow 90 minutes for ages 10–12. The adult cuts the bands beforehand and pierces the holes. Estimate CZK 20–60 for the amounts used with a reused cereal box, paper, string, straw, tape, bands and a clean ice lolly stick. Borrow household scissors, a ruler, pencil, glue stick, awl and cutting board. These are planning estimates. No purchase prices or lift counts from the family have been recorded.
+The fingers differ in length, so the free ends of equal strings no longer line up. The child joins the four strings with tape while the fingers lie flat and every string is just tight. From then on one tab moves all four strings by the same length, in A and in B alike. The tab also gives the pulling hand something flat to hold, so no string has to pass round a finger.
 
-A family without a printer finds every size in the tip on the first construction page.
+Allow 75–125 minutes for ages 10–12. The glue needs 10 minutes under a book, and the child cuts the straws and strings meanwhile. The adult cuts the bands beforehand and pierces the five holes, two of them through the brace as well. The time is an estimate, not a timed build. Estimate CZK 20–60 for the amounts used with a reused parcel box, paper, string, straw, tape and bands. Borrow household scissors, a ruler, pencil, glue stick, book, awl and cutting board. These are planning estimates. No purchase prices or lift counts from the family have been recorded.
+
+A family without a printer traces an adult hand and takes the sizes from the tip on the first construction page. Adult fingers are longer than the modelled ones and would reach the table before they close, so the tip shortens them to 6 cm. A traced outline has not been modelled. The `easier` line keeps a simple version: the hand alone, without the brace and strings, folded by hand.
+
+## 🏗️ Construction
+
+- **Outline.** Four fingers of different length share one straight fold line, so a child sets the ruler once. The palm narrows into a forearm that serves as the handle.
+- **Ribs.** In the hand the ribs run across the fingers, parallel to the finger folds, so a pressed line follows a rib. The thumb folds cross the ribs at 35° and need a firmer press.
+- **Brace.** One straight strip, 2.6 × 15 cm, stiffens the back of the forearm and palm. It needs four straight cuts and no tracing. Its ribs run along the forearm and cross those of the hand. It lies flush with the straight edge of the forearm opposite the thumb, 1 cm from the end, stays behind the outline and stops short of the finger folds. Glue holds its face. Two tapes round the forearm and one across the top end hold its edges.
+- **Thumb.** A thumb hinged across its own length at the side of the palm would push sideways, at right angles to the fingers. Its fold therefore slants like the crease around the ball of a real thumb, so the thumb turns towards the fingers as it rises.
+
+These are design reasons. Folding force, stiffness and wear have not been measured.
 
 ## 🔁 Family variants
 
-The family reported tracing an adult hand on corrugated board, pulling with elastic and adding a handle. The handle is now part of the build. It lies on the back, so the pull presses the card against the stick, and it lets the child test the hand without an adult. The traced hand is the idea under 🚀 Improve. Check that its folded thumb reaches the ball from the side opposite the fingers before adding straws. The printed pages use thin card, which a child can cut alone. The family pulled the fingers with elastic instead of string, chosen to imitate springy tendons, and the hand worked. The materials therefore offer thin elastic as an alternative. Elastic stretches before the finger bends, so use one kind for all five fingers and for the whole series. Comparing folds along and across the flutes of corrugated board stays an idea for a family that wants to go on. It is not on the printed pages.
+The family reported tracing an adult hand on corrugated board, pulling with elastic and adding a handle, and the hand worked. That build is the reason for the present outline, material and forearm. It does not prove the printed sizes, the slanted thumb fold, the brace or the tabs. The `prototype` stamp belonged to the earlier build and has been withdrawn until a family builds this one.
+
+The family pulled the fingers with elastic instead of string, chosen to imitate springy tendons. The materials therefore offer thin elastic as an alternative. Elastic stretches before the finger bends, so use one kind for all five fingers and for the whole series. A test finger with ribs along its length is the idea under 🚀 Improve.
 
 ## 📐 Geometry
 
-Run `make model mechanical-hand`. The [measurements](dimensions.yaml) drive the [scene](scripts/mechanical_hand.py), the opening and the [print pattern](scripts/hand_parts.py). The drawings of the steps are fixed files in `drawings/` at the same proportions. Four 1.5 cm fingers sit on a 2 cm pitch opposite a 3 cm thumb. Each has two 3 cm segments and three 1 cm straw guides. A 0.1 cm string fits a 0.4 cm bore and a 0.3 cm exit. In the flat pose the anchor centres of the bands are 6 cm apart on the back of each digit.
+Run `make model mechanical-hand`. The [measurements](dimensions.yaml) drive the [print pattern and the opening](scripts/hand_parts.py). That script also hands the outlines to the [scene](scripts/mechanical_hand.py), so the sheet and the model share every line. The drawings of the steps are fixed files in `drawings/` at the same proportions.
 
-The evaluated card and straw meshes were checked against a nominal 6 cm sphere centred 3.37 cm from the palm plane. The table is tangent to the far side of the sphere. The flexed segment directions are 81° and 111° from the palm plane. Adjacent fingers stayed 0.500 cm apart in all three poses.
+The outline measures 139.6 × 234.5 mm on the sheet. The fingers are 1.6 cm wide at the fold on a 2.1 cm pitch and 5–6.4 cm long. The thumb has two segments of 2.7 cm measured across its folds. Each digit carries three 1 cm straw guides. A 0.1 cm string fits a 0.4 cm bore and a 0.3 cm hole. The forearm is 3.8 cm wide, 9 cm long and 0.6 cm thick where the brace backs it. The holes lie 2.6 cm from the finger fold and 3 cm from the thumb fold.
 
-| Pose                       | Opposing card gap (cm) | Minimum ball clearance (cm) | Minimum table clearance (cm) |
-| -------------------------- | ---------------------: | --------------------------: | ---------------------------: |
-| Open                       |                  7.000 |                       0.238 |                        5.870 |
-| A · Fingers bent           |                  6.399 |                       0.209 |                        0.593 |
-| B · Fingers and thumb bent |                  5.797 |                       0.060 |                        0.593 |
+The card and straw meshes were checked against a nominal 6 cm sphere centred 3.45 cm from the palm plane, 3.5 cm from both fold lines. The table is tangent to the far side of the sphere. The bent segments stand at 81° and 111° from the palm plane.
 
-These are approach poses before squeezing. The thumb hinges opposite the fingers, simplifying a human thumb's range of motion. The clearances exclude tape, strings, elastic and paper wrinkles. The opening scene shows the loose ball beside the open model. Only geometry has been checked. Check the printed 5 × 5 cm square at 100%, then test fold stiffness, string friction, elastic return, grip and child use in person.
+| Pose                       | Smallest gap between digits (cm) | Minimum ball clearance (cm) | Minimum table clearance (cm) |
+| -------------------------- | -------------------------------: | --------------------------: | ---------------------------: |
+| A · Fingers bent           |                            0.500 |                       0.218 |                        0.194 |
+| B · Fingers and thumb bent |                            0.500 |                       0.025 |                        0.194 |
 
-The 11 × 1 × 0.2 cm stick overlaps the back by 4 cm. It clears the nearest string hole by 0.350 cm, its tape strips clear the holes by 0.100 cm and the band ends by 0.500 cm. Measurements do not establish the strength of the taped handle, elastic wear or the fit of a traced outline.
+In B the flat pad of the thumb faces the centre of the ball, 0.381 cm away, and lies 145.1° round the ball from the middle and ring fingers. A straight line between opposed pads would give 180°. To hold the ball at 145.1° with two pads, the friction coefficient has to reach about 0.31. The model rejects a thumb that meets the ball with its edge or comes from less than 140°.
+
+On the flat hand the straws clear the folds by 0.383 cm, the knot tape clears the straw by 0.050 cm and the band tape clears folds and holes by 0.150 cm. Each hole passes through the brace or beside it, at least 0.254 cm from its edge, and no band tape lies over that edge. At least 2.188 cm of string remains beyond a tab 8 cm above the palm.
+
+These are approach poses before squeezing, with ideal hinges on the printed face. Real corrugated card crushes at the fold. The clearances exclude tape, strings, elastic and paper wrinkles. Only geometry has been checked. Check the printed 5 × 5 cm square at 100%, then test cutting between the fingers, fold stiffness, string friction through the brace, elastic return, grip and child use in person.
 
 ## 📚 Sources and precautions
 
 - [InformedHealth, How do hands work?](https://www.ncbi.nlm.nih.gov/books/NBK279362/) describes opposing the thumb, muscle action and the paths of flexor and extensor tendons. A relaxed strip on the back assists reopening in this model. Human fingers use muscles and tendons for extension.
-- [South Dakota State University Extension’s Robo Hand, p. 4](https://extension.sdstate.edu/sites/default/files/2021-09/S-0016-10.pdf) uses strings threaded through straw segments to move paper fingers. This design folds a single piece of card, uses separate short guides and routes each string through the palm to enable the thumb comparison.
-- [American Association for Pediatric Ophthalmology and Strabismus](https://aapos.org/glossary/eye-injury-and-safety) lists rubber bands among everyday eye hazards. The adult alone pierces the card on a thick board and cuts relaxed bands. Keep faces away and stop for fraying, tearing or loose tape. Put the hand down and ease off tension slowly.
+- [South Dakota State University Extension’s Robo Hand, p. 4](https://extension.sdstate.edu/sites/default/files/2021-09/S-0016-10.pdf) uses strings threaded through straw segments to move paper fingers. This design folds the digits of one outline, uses separate short guides and routes each string through the palm to enable the thumb comparison.
+- [American Association for Pediatric Ophthalmology and Strabismus](https://aapos.org/glossary/eye-injury-and-safety) lists rubber bands among everyday eye hazards. The adult alone pierces the cardboard on a thick board and cuts relaxed bands. Keep faces away and stop for fraying, tearing or loose tape. Put the hand down and ease off tension slowly.
 - [Health Canada, Safety tips for specific toy types](https://www.canada.ca/en/health-canada/services/toy-safety/safety-advice-specific-toy-types.html) covers small parts and cords. Keep scraps, strings and the model away from toddlers. Use loose ends without loops around fingers.
 
 ## 🔬 Checked science
 
-- Opposition is the thumb movement that touches the thumb tip to a fingertip, so the thumb can work against the fingers.[^1] The source defines the movement; that it helps hold a ball against the fingers is the standard reading of that movement and is not stated in these words. The model hinges the thumb opposite the fingers, a simplification.
+- Opposition is the thumb movement that touches the thumb tip to a fingertip, so the thumb can work against the fingers.[^1] The source defines the movement; that it helps hold a ball against the fingers is the standard reading of that movement and is not stated in these words. The model turns the thumb towards the fingers on one slanted fold, a simplification.
 - Flexor tendons connect forearm muscles to the finger bones and bend the fingers, as strings do in the model.[^2] Other tendons straighten the fingers, which the elastic bands imitate on the back of the hand.[^3] Rubber bands only imitate the return; a real hand straightens with muscles.
 - The manual illustrates tongs as a third-class lever.[^4] With the fingers between the joint and the tips, the tips travel farther because they are farther from the pivot. Gripping a potato from two sides is the card’s example.
 - Rubber bands can cause eye injuries, so the model is kept away from faces.[^5]
@@ -47,6 +63,7 @@ The 11 × 1 × 0.2 cm stick overlaps the back by 4 cm. It clears the nearest str
 
 ## 📝 Changelog
 
+- **v4.0** — Replace the thin card and lolly stick with a hand outline in corrugated card, a glued and taped brace behind the palm and forearm, a slanted thumb fold and two pull tabs. Set the time to 75–125 minutes. Withdraw the prototype stamp until the new build is tried.
 - **v3.0** — Add a simpler start and a link to *Reaching grabber*. Set the time to 90 minutes instead of 60–90. Redraw the illustrations in the shared style. Revise the steps, supplies and adult guidance. Update the model dimensions. Record a family build and offer thin elastic in place of the string.
 - **v2.0** — Add a grip, a traced adult hand and matched tests of corrugation direction and elastic pulls.
 - **v1.1** — Replace inaccessible sources for *Mechanical hand* and update the supporting notes.

@@ -3,20 +3,26 @@ question: 🔮 Odhadni – Dole rozsvítíš. Co pak udělá vypínač nahoře?
 materials:
   - item: 📄 Vytištěná šablona
     alternative: 1 čistý list A4
+  - item: 📦 Tenký karton
+    detail: 24 × 18 cm (od cereálií)
+  - item: 🔩 2 rozevírací nýtky
+    detail: 15–20 mm
+  - item: 🟩 Lepidlo a 🟨 lepicí páska
 tools:
-  - item: ✂️ Nůžky
-  - item: ✏️ Tužka
+  - item: ✂️ Nůžky a ✏️ tužka
   - item: 📏 Pravítko
     alternative: jen bez šablony
+  - item: 🪛 Šídlo pro dospělého
+    detail: a tlustý karton jako podložka
 steps:
-  - Vystřihni ze šablony obvod a dvě páčky. Otoč obvod žárovkou dolů. Levá páčka je vypínač dole, pravá nahoře.
-  - Vyber řádek. Krajní konce páček dej na černé tečky, vnitřní na A nebo B. Napiš tip „svítí“, nebo „tma“.
+  - Nalep šablonu na karton a vystřihni obvod a dvě páčky. Připni je nýtky na černé tečky. Levá páčka je vypínač dole, pravá nahoře.
+  - Vyber řádek. Vnitřní konce páček otoč na A nebo B. Napiš tip „svítí“, nebo „tma“.
   - Veď prst od + přes žárovku až k −. U mezery zastav. Napiš cestu „celá“, nebo „mezera“.
-  - Zkus všechny řádky. ✅ Jeden slož znovu. Přidrž krajní konec pravé páčky, vnitřní posuň. Vrať pravou a posuň jen levou. Co se s cestou stane?
+  - Zkus všechny řádky. ✅ Jeden nastav znovu. Otoč jen pravou páčku na druhou čáru. Pak ji vrať a otoč jen levou. Co se s cestou stane?
 rows: [Levá–pravá, Můj tip, Cesta]
 variants: [A, B, A–B]
 reason: Prst dojel k −, jen když obě páčky ležely na stejné čáře. Páčka se dotýká vždy jen jedné čáry. Její posun proto celou cestu přeruší a přerušenou spojí. Mezerou proud neprojde. Tak na schodišti nahoře zhasneš, co dole svítí. Vyšel ti tip?
-help: Model je jen z papíru. Nepřipojujte baterii ani vodiče. Bez šablony pomozte mladším s měřením.
+help: Model je jen z papíru. Nepřipojujte baterii ani vodiče. Propíchněte šídlem čtyři dírky. Nýtky patří dál od malých dětí. Bez šablony pomozte mladším s měřením.
 challenges:
   child: Kolik dvojic dá světlo a kolik tmu? Porovnej oba počty.
   teen: Polož zbytek papíru přes kus čáry B. Tady je teď přerušená. Tipni a vyzkoušej všechny dvojice znovu.
@@ -28,17 +34,19 @@ why: 💡 Pochop cesty k žárovce
 improve: 🚀 Vylepši schodiště
 gap: Délka páčky
 construction:
-  - - Bez šablony vyznač tečky
-    - Se šablonou tyto tři obrázky přeskoč. Jinak narýsuj a vystřihni obdélník 20 × 11 cm. Udělej dvě černé tečky 2 cm od bočních okrajů a 4 cm od horního. Od každé naměř 4 cm dovnitř. Odtud udělej jednu tečku 3 cm výš a druhou 3 cm níž.
-  - - Spoj tečky
-    - Horní dvojici spoj čarou a napiš k ní A. Dolní dvojici spoj a napiš B. Z černých teček veď čáry dolů a spoj je 2 cm od spodního okraje. Vlevo do nich nakresli baterii, vpravo žárovku. Delší čárka baterie je +.
-  - - Vystřihni páčky
-    - Na zbytek papíru narýsuj dva proužky 6 × 1 cm. Na každém udělej dvě tečky 5 mm od konců, uprostřed šířky. Spoj je čárou. Měří 5 cm. Oba proužky vystřihni.
+  - - Bez šablony narýsuj obvod
+    - Se šablonou tento obrázek přeskoč. Jinak narýsuj obdélník 20 × 11 cm a šest teček podle obrázku. Spoj je čarami, připiš A a B a nakresli baterii a žárovku. Delší čárka baterie je +. Vedle narýsuj dvě páčky 6 × 1 cm. Jejich čára měří 5 cm a končí 5 mm od krajů.
+  - - Nalep a vystřihni
+    - Odstřihni prázdné okraje listu. Zbytek natři zezadu lepidlem, nalep na tenký karton a uhlaď. Vystřihni obdélník s obvodem a obě žluté páčky.
+  - - Propíchni čtyři dírky
+    - 🧑 Dospělý podloží díly tlustým kartonem. Šídlem propíchne obě černé tečky na obvodu a na každé páčce jednu krajní tečku.
+  - - Připni páčky
+    - Polož páčku dírkou na černou tečku, čárou nahoru. Shora prostrč nýtek. Obvod obrať, nožky rozevři naplocho a přelep páskou. Stejně připni druhou. Obrať obvod zpátky. ✅ Každá páčka se otočí k A i k B a drží tam.
 checks:
-  - - Páčka leží vedle černé tečky
-    - Posuň krajní konec zpátky na černou tečku. Přidrž ho prstem, než pohneš druhým koncem.
+  - - Páčka sama sjede z čáry
+    - Obrať obvod. Nožky nýtku přitiskni naplocho a znovu je přelep.
   - - Páčka na čáru nedosáhne
-    - Změř čáru na páčce. Když nemá 5 cm, vystřihni novou páčku. Šablonu tiskni na 100 %.
+    - Změř čáru na páčce. Když nemá 5 cm, vystřihni novou páčku. Šablonu tiskni na 100 %.
 craft_title: Schodiště se dvěma páčkami
 craft_link: Šablona
-craft_hint: Vystřihni obvod a obě žluté páčky po červených čarách. Otoč obvod tak, aby žárovka byla dole a schody stoupaly doprava. Čtverec je jen na kontrolu velikosti.
+craft_hint: Odstřihni prázdné okraje a nalep list na tenký karton. Vystřihni obvod a obě žluté páčky po červených čarách. Do čtyř teček s bílým křížkem přijdou dírky. Otoč obvod tak, aby žárovka byla dole a schody stoupaly doprava. Čtverec je jen na kontrolu velikosti.

@@ -20,6 +20,7 @@ The [model](scripts/garden_birds.py) checks the 28 × 14 cm desk-scale window, i
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Model bird beaks*. Set the suggested age to 4–12 instead of 5–12. Redraw the illustrations in the shared style. Revise the question, steps, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Garden bird count* and revise the trial instructions.
 - **v1.1** — Explain how the timed bird count adapts Project FeederWatch’s counting rules.

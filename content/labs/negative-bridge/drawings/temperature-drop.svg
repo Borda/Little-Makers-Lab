@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 126" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 116" stroke-linecap="round" stroke-linejoin="round">
   <title>The arrow goes down three equal gaps and passes zero</title>
-  <path d="M130 8V119" fill="none" stroke="#394A54" stroke-width="3.36"/>
-  <path d="M130 110h21.7" fill="none" stroke="#394A54" stroke-width="2.4"/>
-  <text data-role="reading" x="105.2" y="118.64" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">−2</text>
-  <path d="M130 79h21.7" fill="none" stroke="#394A54" stroke-width="2.4"/>
-  <text data-role="reading" x="105.2" y="87.64" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">−1</text>
-  <path d="M130 48h21.7" fill="none" stroke="#394A54" stroke-width="3.84"/>
-  <text data-role="reading" x="105.2" y="56.64" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">0</text>
-  <path d="M130 17h21.7" fill="none" stroke="#394A54" stroke-width="2.4"/>
-  <text data-role="reading" x="105.2" y="25.64" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">+1</text>
-  <rect x="156.66" y="1.5" width="62" height="31" rx="1" fill="#FFFFFF" stroke="#8A5A12" stroke-width="1.7"/>
-  <path d="M196.96 17H164.72M172.16 9.56L164.72 17L172.16 24.44" fill="none" stroke="#153449" stroke-width="2.21"/>
-  <rect x="156.66" y="94.5" width="62" height="31" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
-  <path d="M196.96 110H164.72M172.16 102.56L164.72 110L172.16 117.44" fill="none" stroke="#153449" stroke-width="2.21"/>
-  <path d="M269.7 22L269.7 43M275.9 33.92L269.7 43L263.5 33.92" fill="none" stroke="#066E69" stroke-width="4"/>
-  <path d="M269.7 53L269.7 74M275.9 64.92L269.7 74L263.5 64.92" fill="none" stroke="#066E69" stroke-width="4"/>
-  <path d="M269.7 84L269.7 105M275.9 95.92L269.7 105L263.5 95.92" fill="none" stroke="#066E69" stroke-width="4"/>
+  <rect x="212" y="1" width="48" height="114" rx="0" fill="#D9C3A0"/>
+  <path d="M212 1V115M260 1V115" fill="none" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M140 11V105M140 25h19.8M140 69h19.8M140 91h19.8" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M140 47h19.8" fill="none" stroke="#153449" stroke-width="4.42"/>
+  <text data-role="reading" x="120.32" y="33.64" text-anchor="middle" fill="#A83A24" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">+1</text>
+  <text data-role="reading" x="120.32" y="55.64" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">0</text>
+  <text data-role="reading" x="120.32" y="77.64" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">−1</text>
+  <text data-role="reading" x="120.32" y="99.64" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">−2</text>
+  <path d="M262 3L200.4 3L174 25L200.4 47L262 47Z" fill="#FFFFFF" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M262 69L200.4 69L174 91L200.4 113L262 113Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
+  <path d="M300 27L300 43M305.1 35.57L300 43L294.9 35.57" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M300 49L300 65M305.1 57.57L300 65L294.9 57.57" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M300 71L300 87M305.1 79.57L300 87L294.9 79.57" fill="none" stroke="#066E69" stroke-width="4"/>
 </svg>

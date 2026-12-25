@@ -1,9 +1,10 @@
 """Build the three cardboard gears and verify the nominal tooth mesh.
 
 Purpose: Model the assembled workshop parts from the same cut profile used in the tracing sheet.
-Scope: Dimensions are centimetres. The independent movable bases hold paper axles upright. The model
-    checks clearances and discrete positions of one repeating tooth pair. It does not model deformed
-    teeth, hole wear, cardboard stiffness, friction or hand-cut tolerances. The optional bottle-cap gears
+Scope: Dimensions are centimetres. The gears lie flat against the bottom of a shoebox that stands on its long
+    side. A split pin holds each gear and spreads its legs inside the box. The model checks clearances and
+    discrete positions of one repeating tooth pair, also with the play of the pins in their holes. It does not
+    model deformed teeth, hole wear, cardboard stiffness, friction or hand-cut tolerances. The optional bottle-cap gears
     are checked in plan as round toothpick teeth on matching caps, across the stated cap sizes and
     placement tolerances. They are hidden from the render. Glue, tape, tooth bending and tip wedging
     are not modelled.
@@ -70,13 +71,12 @@ def _check_fish(d, outline) -> None:
     print(f"Fish fit: {min(reach):.2f}–{max(reach):.2f} cm from the axle, tooth roots at {d['root_radius']:g} cm")
 
 
-def _check_mesh(d):
-    """Check root clearance, overlap and interference through one whole tooth period."""
+def _check_mesh(d: dict, gap: float) -> tuple[float, float]:
+    """Check root clearance, overlap and interference through one whole tooth period at one axle distance."""
     # The drawing generator uses the same profile outside Blender.
     from mathutils.geometry import intersect_line_line_2d
 
-    pitch, gap = d["pitch_radius"], d["centre_spacing"]
-    tip, root = d["tip_radius"], d["root_radius"]
+    pitch, tip, root = d["pitch_radius"], d["tip_radius"], d["root_radius"]
     base = pitch * cos(radians(d["pressure_degrees"]))
     if not 2 * base < gap < 2 * tip:
         raise ValueError("Gear spacing falls outside the engagement interval")
@@ -91,16 +91,47 @@ def _check_mesh(d):
     # Only the sectors inside the other wheel's outer radius can intersect.
     for step in range(61):
         phase = 2 * pi * step / (60 * d["teeth"])
-        profiles = [tooth_outline(d, phase), tooth_outline(d, pi / d["teeth"] - phase)]
-        left, right = profiles
+        left, right = tooth_outline(d, phase), tooth_outline(d, pi / d["teeth"] - phase)
         right = [(x + gap, y) for x, y in right]
         left_edges = [(a, b) for a, b in zip(left, left[1:] + left[:1]) if max(a[0], b[0]) >= gap - tip]
         right_edges = [(a, b) for a, b in zip(right, right[1:] + right[:1]) if min(a[0], b[0]) <= tip]
         if any(intersect_line_line_2d(a, b, c, e) for a, b in left_edges for c, e in right_edges):
             raise ValueError(f"Nominal gear outlines interfere at phase {phase:g} rad")
+    return root_gap, overlap
+
+
+def _check_play(d: dict) -> None:
+    """Repeat the mesh check with both gears pushed together and pulled apart by the play of their pins."""
+    play = 2 * (d["bore_radius"] - d["pin_radius"])
+    for shift in (0, -play, play):
+        gap = d["centre_spacing"] + shift
+        root_gap, overlap = _check_mesh(d, gap)
+        print(
+            f"Mesh fit: {d['teeth']} teeth each, {gap:g} cm centres, {root_gap:.2f} cm radial tip clearance, "
+            f"{overlap:.2f} nominal flank contact ratio, 61 poses clear per tooth period"
+        )
+
+
+def _check_mount(d: dict) -> None:
+    """Fit the pins, the row of three gears and the extra fourth gear on the smallest box in the list of supplies."""
+    grip = d["board"] + d["box_wall"]
+    leg = d["pin_length"] - grip
+    if not d["pin_radius"] < d["bore_radius"] < d["pin_head"] / 2 or leg < 1:
+        raise ValueError("The pin must turn in the hole, keep its head outside and spread legs of at least 1 cm")
+    gap, tip, axis = d["centre_spacing"], d["tip_radius"], d["axle_height"]
+    wide, tall = d["smallest_front"]
+    side, below, above = wide / 2 - gap - tip, axis - tip, tall - axis - tip
+    if min(side, below, above) < 0.5:
+        raise ValueError("The three gears must stay inside the front of the box and clear of the table")
+    if tall - axis - gap < 0.8 or hypot(gap, gap) <= 2 * tip:
+        raise ValueError("The fourth gear needs card around its hole and must clear the green gear")
     print(
-        f"Mesh fit: {d['teeth']} teeth each, {gap:g} cm centres, {root_gap:g} cm radial tip clearance, "
-        f"{overlap:.2f} nominal flank contact ratio, 61 poses clear per tooth period"
+        f"Pin fit: {2 * d['bore_radius']:g} cm holes, {2 * d['pin_radius']:g} cm pins through {grip:g} cm of card, "
+        f"legs {leg:g} cm long inside the box"
+    )
+    print(
+        f"Box fit at {wide:g} × {tall:g} cm: gears {side:.2f} cm from the sides, {below:.2f} cm above the table and "
+        f"{above:.2f} cm below the top edge, fourth hole {tall - axis - gap:g} cm below the top edge"
     )
 
 
@@ -340,68 +371,97 @@ def _cap_gears(d) -> None:
     )
 
 
-def assemble() -> None:
-    """Place the gear train on identical bases and measure the axle and layer fit."""
+def _shoebox(d: dict, kraft, paper) -> None:
+    """Stand the open box on its long side, with its bottom facing the child and the strip glued to it."""
+    from studio import box
+
+    wide, deep, tall = d["box"]
+    wall = d["box_wall"]
+    middle = tall / 2 - d["axle_height"]
+    # These parts lie flat like the gears: x along the row, y up the front and z out of the box.
+    box("Box front", (0, middle, -wall / 2), (wide, tall, wall), kraft, 0.05)
+    for side in (-1, 1):
+        box("Box end", (side * (wide - wall) / 2, middle, -deep / 2), (wall, tall, deep), kraft, 0.05)
+        box("Box long side", (0, middle + side * (tall - wall) / 2, -deep / 2), (wide, wall, deep), kraft, 0.05)
+    long, high = d["strip"]
+    box("Paper strip with three dots", (0, 0, 0.01), (long, high, 0.02), paper, 0)
+
+
+def _split_pin(d: dict, x: float, metal) -> None:
+    """Push one pin through a gear and the box and spread its legs flat inside."""
+    from geometry import beveled_cylinder, smooth_cylinder
+    from studio import box
+
+    front, wall = d["board"] + 0.03, d["box_wall"]
+    shaft = front + wall + 0.05
+    smooth_cylinder("Pin shaft", (x, 0, front - shaft / 2), d["pin_radius"], shaft, metal, sides=32)
+    beveled_cylinder("Pin head", (x, 0, front + 0.06), d["pin_head"] / 2, 0.12, metal)
+    leg = d["pin_length"] - d["board"] - wall
+    for side in (-1, 1):
+        box("Pin leg", (x + side * leg / 2, 0, -wall - 0.04), (leg, 2 * d["pin_radius"], 0.05), metal, 0)
+
+
+def _paper_gear(d: dict, i: int, finishes: dict):
+    """Lay one card gear with its paper, fish and eye on the front of the box."""
     from geometry import smooth_cylinder
+
+    x, phase, bore = (i - 1) * d["centre_spacing"], (i % 2) * pi / d["teeth"], d["bore_radius"]
+    board = d["board"]
+    gear = _ring("Gear", tooth_outline(d, phase), x, board, board, bore, finishes["kraft"])
+    # The paper pattern stays glued on the card, so the coloured face is a thin layer above it.
+    face = board + 0.015
+    _ring("Glued paper pattern", tooth_outline(d, phase), x, face, 0.014, bore, finishes["papers"][i])
+    _printed_fish(fish_outline(d), x, phase, face + 0.012, finishes["fish"][i])
+    turned = (0.95, d["fish_radius"] + 0.12)
+    eye = (x + turned[0] * cos(phase) - turned[1] * sin(phase), turned[0] * sin(phase) + turned[1] * cos(phase))
+    smooth_cylinder("Fish eye", (*eye, face + 0.02), 0.13, 0.012, finishes["white"], sides=24)
+    return gear
+
+
+def assemble() -> None:
+    """Pin the gear train to the standing box and measure the fit."""
+    import bpy
+    from mathutils import Matrix
     from studio import box, dimensions, light, material
 
     d = dimensions()
-    _check_mesh(d)
+    _check_play(d)
+    _check_mount(d)
+    _check_fish(d, fish_outline(d))
     grain = (13, 15, 36)
-    clay = material("Slate clay", (0.20, 0.16, 0.30), (8, 8, 8), 0.012)
-    kraft = material("Corrugated brown card", (0.72, 0.48, 0.27), grain, 0.012)
-    straw = material("Paper straw", (0.96, 0.87, 0.66), grain, 0.007)
-    fish = fish_outline(d)
-    _check_fish(d, fish)
     papers = [(0.16, 0.44, 0.80), (0.16, 0.56, 0.26), (0.92, 0.36, 0.09)]
     colours = [(0.008, 0.07, 0.30), (0.006, 0.13, 0.05), (0.45, 0.04, 0.008)]
-    size, height, thickness = d["base_size"], d["base_height"], d["board"]
-    gap, bore = d["centre_spacing"], d["bore_radius"]
-    outset = height - d["axle_embed"]
-    end = outset + d["axle_length"]
-    supports, wheels, axles = [], [], []
-    for i, x in enumerate((-gap, 0, gap)):
-        box("Clay stand", (x, 0, height / 2), (size, size, height), clay, 0.23)
-        r = d["axle_radius"]
-        tube = [(r * cos(a * pi / 24), r * sin(a * pi / 24)) for a in range(48)]
-        axles.append(_ring("Blunt paper straw axle", tube, x, end, d["axle_length"], r - 0.045, straw))
-        radius = d["support_radius"]
-        disk = [(radius * cos(a * pi / 16), radius * sin(a * pi / 16)) for a in range(32)]
-        supports.append(_ring("Support disk", disk, x, height + thickness, thickness, bore, kraft))
-        phase = (i % 2) * pi / d["teeth"]
-        gear = _ring("Gear", tooth_outline(d, phase), x, height + 2 * thickness, thickness, bore, kraft)
-        wheels.append(gear)
-        # The paper pattern stays glued on the card, so the coloured face is a thin layer above it.
-        face = height + 2 * thickness + 0.015
-        paper = material(f"Gear {i + 1} paper", papers[i], grain, 0.004)
-        _ring("Glued paper pattern", tooth_outline(d, phase), x, face, 0.014, bore, paper)
-        _printed_fish(fish, x, phase, face + 0.012, material(f"Fish {i + 1} paper print", colours[i], grain, 0.002))
-        turned = (0.95, d["fish_radius"] + 0.12)
-        eye = (x + turned[0] * cos(phase) - turned[1] * sin(phase), turned[0] * sin(phase) + turned[1] * cos(phase))
-        white = material("Fish eye paper", (0.96, 0.96, 0.94), grain, 0.002)
-        smooth_cylinder("Fish eye", (*eye, face + 0.02), 0.13, 0.012, white, sides=24)
+    white = material("White paper", (0.96, 0.96, 0.94), grain, 0.002)
+    finishes = {
+        "kraft": material("Corrugated brown card", (0.72, 0.48, 0.27), grain, 0.012),
+        "papers": [material(f"Gear {i + 1} paper", tint, grain, 0.004) for i, tint in enumerate(papers)],
+        "fish": [material(f"Fish {i + 1} paper print", tint, grain, 0.002) for i, tint in enumerate(colours)],
+        "white": white,
+    }
+    before = set(bpy.data.objects)
+    _shoebox(d, material("Shoebox card", (0.80, 0.60, 0.38), grain, 0.006), white)
+    wheels = [_paper_gear(d, i, finishes) for i in range(3)]
+    metal = material("Brass split pin", (0.78, 0.55, 0.18), (30, 30, 30), 0.002, 0.3)
+    for wheel in wheels:
+        _split_pin(d, wheel.location.x, metal)
 
-    for support, wheel, axle in zip(supports, wheels, axles):
-        board_top = max(v.co.z for v in wheel.data.vertices)
-        axle_radius = max(v.co.xy.length for v in axle.data.vertices)
-        hole_radius = min(v.co.xy.length for v in wheel.data.vertices)
-        support_top = max(v.co.z for v in support.data.vertices)
-        if not (
-            support.location.x == wheel.location.x == axle.location.x
-            and isclose(hole_radius - axle_radius, bore - d["axle_radius"], abs_tol=0.00001)
-            and hole_radius > axle_radius
-            and isclose(min(v.co.z for v in wheel.data.vertices), support_top, abs_tol=0.00001)
-            and min(v.co.z for v in axle.data.vertices) + axle.location.z < height < board_top < end
-        ):
-            raise ValueError("The board must sit level and turn freely on its mounted paper axle")
+    gap, bore = d["centre_spacing"], d["bore_radius"]
+    for wheel in wheels:
+        heights = [v.co.z for v in wheel.data.vertices]
+        hole = min(v.co.xy.length for v in wheel.data.vertices)
+        if not (isclose(min(heights), 0, abs_tol=0.00001) and isclose(hole, bore, abs_tol=0.00001)):
+            raise ValueError("Every gear must lie flat against the box and turn freely on its pin")
     if not all(isclose(b.location.x - a.location.x, gap, abs_tol=0.00001) for a, b in pairwise(wheels)):
         raise ValueError("The same adjacent centre spacing is required in both arrangements")
-    print(
-        f"Mount fit: {2 * bore:g} cm holes, {2 * d['axle_radius']:g} cm axles, {end - board_top:g} cm above the wheel"
-    )
+
+    # Stand the finished toy up, so the gears face the child.
+    bpy.context.view_layer.update()
+    stand = Matrix.Translation((0, 0, d["axle_height"])) @ Matrix.Rotation(pi / 2, 4, "X")
+    for part in set(bpy.data.objects) - before:
+        part.matrix_world = stand @ part.matrix_world
 
     _cap_gears(d)
     table = material("Deep blue work table", (0.10, 0.21, 0.26), (8, 8, 8), 0.008)
     box("Table", (0, 0, -1), (180, 160, 2), table, 0.2)
-    light((-15, -12, 24), (0, 0, 1.5), 11000, 16)
-    light((17, 7, 17), (0, 0, 1.5), 4900, 12)
+    light((-18, -30, 30), (0, 0, 8), 11000, 16)
+    light((20, -24, 14), (0, 0, 8), 4900, 12)

@@ -29,6 +29,7 @@ Checked the standalone illustrated and vector A4 pages in `build/labs/cs/muddy-w
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies.
 - **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Beam in milky water*. Set the time to 40 minutes instead of 30. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Cloudy water* and revise the construction steps.

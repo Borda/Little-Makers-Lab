@@ -1,20 +1,39 @@
-# Centimetres. Card spans are relative to the straw midpoint.
-straw_length: 20
-straw_diameter: 0.6
-pencil_height: 14
-pencil_diameter: 0.72
-eraser_height: 0.9
-pin_length: 1.5
-pin_diameter: 0.075
-head_clearance: 0.10
-nose_span: [-10, -7]
-nose_height: 3
-tail_span: [5, 10]
+# Centimetres. Lengths along the arrow count from the tip of its point.
+arrow_length: 20
+point_length: 4
+point_height: 4
+shaft_height: 2
+tail_start: 14
+tail_shoulder: 15.5
 tail_height: 6
-card_thickness: 0.035
-stand_height: 2
-stand_diameter: 8
-pivot_offset: 3
-straw_wall: 0.05
-pivot_hole: 0.12
+notch_depth: 1.5
+card_thickness: 0.05
+# A coin between the two layers of the point moves the balance point forward.
+coin_diameter: 2
+coin_thickness: 0.16
+coin_from_tip: 3
+cap_from_tip: 8
+tape_width: 1.5
+# Pen cap that carries the arrow. Its closed end rests on the blunt end of the skewer.
+pen_cap_length: 4.5
+pen_cap_depth: 4.2
+pen_cap_diameter: 1.1
+pen_cap_bore: 0.9
+# Stand: a 0.5 l bottle full of small stones, skewer through a hole in its lid.
+skewer_length: 30
+skewer_diameter: 0.3
+bottle_height: 22
+bottle_radius: 3.25
+bottle_foot_radius: 2.6
+lid_radius: 1.5
+lid_height: 1.5
+lid_hole: 0.35
+# Waving card and its distance from the side of the bottle.
+fan_side: 15
 fan_distance: 25
+fan_stop: 12.5
+# Grams, estimated from paper and card weights. Card in grams per square centimetre of one layer.
+card_density: 0.04
+mass_coin: 3.6
+mass_pen_cap: 2
+mass_stand: 750

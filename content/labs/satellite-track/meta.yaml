@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: satellite-track
 views:
-  preview: { position: [7, -28, 14], target: [2, -1, 4], scale: 21, size: [1440, 880] }
-  lab: { position: [7, -28, 14], target: [2, -1, 4], scale: 26, size: [1440, 720] }
-minutes: 35
+  preview: { position: [48, -35, 27], target: [0, 0, 10.1], scale: 45, size: [1440, 880] }
+  lab: { position: [48, -35, 27], target: [0, 0, 10.1], scale: 53, size: [1440, 720] }
+minutes: 25–60
 age: 7–12
 next: day-and-night
 difficulty: medium

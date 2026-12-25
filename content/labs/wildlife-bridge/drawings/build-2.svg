@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Road strip and bridge on the second sheet</title>
+  <title>Road, bridge strip and deer piece on the card</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
   <g transform="translate(200 110)">
     <rect x="-141.075" y="-99.75" width="282.15" height="199.5" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
-    <path d="M-141.075 -61.75H141.075M-95 -61.75v57h47.5v-57" fill="none" stroke="#4A6273" stroke-width="2"/>
-    <g data-symbol="hands/cut" transform="translate(69.075 -61.75) scale(-1 1)">
+    <path d="M-141.075 -61.75H141.075" fill="none" stroke="#4A6273" stroke-width="2"/>
+    <rect x="-130" y="-22" width="142.5" height="47.5" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <rect x="86" y="-22" width="38" height="47.5" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+    <path d="M91.7 16.0L92.7 4.6L89.8 -0.2L90.0 -4.4L87.4 -7.8L91.7 -7.8L104.0 -7.0L107.8 -11.1L109.0 -13.9L105.0 -15.3L102.6 -19.6L104.5 -21.1L106.4 -17.7L109.0 -16.5L108.8 -22.0L111.2 -22.0L111.5 -15.8L114.0 -14.9L119.2 -12.0L118.3 -9.8L113.7 -9.7L112.4 -4.4L110.2 1.8L110.7 16.0L106.9 16.0L106.1 3.7L96.5 2.7L95.5 16.0Z" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+    <g data-symbol="hands/cut" transform="translate(69 -61.75) scale(-1 1)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -41,16 +44,20 @@
 <!-- end hands/cut -->
     </g>
     <g data-role="dimension">
-      <path d="M-114 -99.75L-114 -61.75M-108 -99.75L-120 -99.75M-108 -61.75L-120 -61.75" fill="none" stroke="#1C62A4" stroke-width="3"/>
-      <text data-role="measure" x="-104.5" y="-70.75" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">4 cm</text>
+      <path d="M-139 -99.75L-139 -61.75M-133 -99.75L-145 -99.75M-133 -61.75L-145 -61.75" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <text data-role="measure" x="-131" y="-71" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">4 cm</text>
     </g>
     <g data-role="dimension">
-      <path d="M-95 1.9L-47.5 1.9M-95 -4.1L-95 7.9M-47.5 -4.1L-47.5 7.9" fill="none" stroke="#1C62A4" stroke-width="3"/>
-      <text data-role="measure" x="-71.25" y="31.35" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">5 cm</text>
+      <path d="M-130 34L12.5 34M-130 28L-130 40M12.5 28L12.5 40" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <text data-role="measure" x="-58" y="62" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">15 cm</text>
     </g>
     <g data-role="dimension">
-      <path d="M-39.9 -61.75L-39.9 -4.75M-33.9 -61.75L-45.9 -61.75M-33.9 -4.75L-45.9 -4.75" fill="none" stroke="#1C62A4" stroke-width="3"/>
-      <text data-role="measure" x="-30.4" y="-23.25" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">6 cm</text>
+      <path d="M21 -22L21 25.5M27 -22L15 -22M27 25.5L15 25.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <text data-role="measure" x="28" y="11" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 cm</text>
+    </g>
+    <g data-role="dimension">
+      <path d="M86 34L124 34M86 28L86 40M124 28L124 40" fill="none" stroke="#1C62A4" stroke-width="3"/>
+      <text data-role="measure" x="105" y="62" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">4 cm</text>
     </g>
   </g>
 </svg>

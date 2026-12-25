@@ -22,6 +22,7 @@ Run `make model two-breath-breeze` from the repository root. The model rests a t
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Fish and hippo breath* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Blow Hot; Blow Cold, The Engines of Our Ingenuity 1796, University of Houston. <https://engines.egr.uh.edu/episode/1796>. "Our lips are now a nozzle through which air leaves at substantial speed." Fetched 2026-12-24.

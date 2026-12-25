@@ -44,6 +44,7 @@ The mesh assumes straight edges, a knot at the straw tip and a stationary thread
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the explanation.
 - **v3.0** — Add a simpler start and a link to *Staggered brickwork*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Builder’s plumb line* and revise the trial instructions.
 - Source toy-ball and cord precautions.

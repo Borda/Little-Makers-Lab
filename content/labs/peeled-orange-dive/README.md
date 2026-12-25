@@ -36,6 +36,7 @@ Run `make model peeled-orange-dive` from the repository root. The model checks a
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify step 4. Correct the English wording of the table and the challenges. Redraw the opening picture and the walkthrough.
 - **v1.0** — Introduce *Orange in water* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [SERC, Carleton College, Floating Foods and Underwater Eruptions](https://serc.carleton.edu/sp/mnstep/activities/35189.html): "The orange will float because there are numerous air pockets inside the peel causing the orange to float." Fetched 2026-12-24.

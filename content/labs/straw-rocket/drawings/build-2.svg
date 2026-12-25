@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Flatten, fold and tape the end of one tube</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <path d="M24 77.2H84C104 77.2 104 71.0 122 71.0H147V105.0H122C104 105.0 104 98.8 84 98.8H24q5 -5.4 0 -10.8q-5 -5.4 0 -10.8Z" fill="#F59A3C"/>
+  <path d="M24 77.2H84C104 77.2 104 71.0 122 71.0H147V105.0H122C104 105.0 104 98.8 84 98.8H24" fill="none" stroke="#9C2F22" stroke-width="2.6"/>
+  <path d="M24 98.8q5 -5.4 0 -10.8q-5 -5.4 0 -10.8" fill="none" stroke="#9C2F22" stroke-width="1.4"/>
+  <path d="M122.00 71.00L122.00 76.31M122.00 80.56L122.00 85.88M122.00 90.12L122.00 95.44M122.00 99.69L122.00 105.00" fill="none" stroke="#9C2F22" stroke-width="2.6" stroke-linecap="butt"/>
+  <path d="M142 64C136 40 110 40 104 60" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M95 52L103 62L113 54" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M122 118L147 118M122 112L122 124M147 112L147 124" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="136" y="146" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">1 cm</text>
+  </g>
+  <path d="M172 88L204 88M194.9 81.79L204 88L194.9 94.21" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M226 77.2H286C306 77.2 306 71.0 324 71.0V105.0C306 105.0 306 98.8 286 98.8H226q5 -5.4 0 -10.8q-5 -5.4 0 -10.8Z" fill="#F59A3C" stroke="#9C2F22" stroke-width="2.4"/>
+  <rect x="299" y="71" width="25" height="34" rx="1" fill="#DB7A22" stroke="#9C2F22" stroke-width="2.4"/>
+  <rect x="284" y="69" width="30" height="38" rx="1" fill="#DCE9EF" stroke="#4A6273" stroke-width="2"/>
+  <g data-symbol="actions/tape" transform="translate(366 40) scale(0.75 0.75)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g transform="translate(32 30) rotate(-18)">
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="#FFDA38"/>
+<path d="M-23.4 9.8H23.4L27 13H-27Z" fill="#E9A92A"/>
+<path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="none" stroke="#8A5A12"/>
+<path fill="none" d="M-18 -7H12" stroke="#FFF4C9" stroke-width="3.4"/>
+</g>
+</g>
+<!-- end actions/tape -->
+  </g>
+  <path d="M22.0 180.0H141.0C151.5 180.0 151.5 176.5 162.0 176.5H176.0V195.5H162.0C151.5 195.5 151.5 192.0 141.0 192.0H22.0A2.0 6.0 0 0 1 22.0 180.0Z" fill="#F59A3C" stroke="#9C2F22" stroke-width="2.2"/>
+  <rect x="23.4" y="188.709" width="117.6" height="2.408" rx="0" fill="#DB7A22"/>
+  <rect x="162" y="176.48" width="14" height="19.04" rx="1" fill="#DB7A22" stroke="#9C2F22" stroke-width="2.2"/>
+  <rect x="153.6" y="176.48" width="16.8" height="19.04" rx="1" fill="#DCE9EF" stroke="#4A6273" stroke-width="1.76"/>
+  <path d="M212.0 180.0H380.0V192.0H212.0A2.0 6.0 0 0 1 212.0 180.0Z" fill="#F59A3C" stroke="#9C2F22" stroke-width="2.2"/>
+  <rect x="213.4" y="188.709" width="165.2" height="2.408" rx="0" fill="#DB7A22"/>
+  <ellipse cx="380.0" cy="186" rx="2.0" ry="6.0" fill="#9C4A1C" stroke="#9C2F22" stroke-width="2.2"/>
+</svg>

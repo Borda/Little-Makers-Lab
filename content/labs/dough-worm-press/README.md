@@ -32,6 +32,7 @@ Run `make model dough-worm-press` from the repository root. The model checks the
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Dough worm press* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [U.S. Food and Drug Administration, flour is a raw food](https://www.fda.gov/consumers/consumer-updates/flour-raw-food-and-other-safety-facts): "Also, don’t let children use raw dough for crafts or “play clay.”" Fetched 2026-12-24.

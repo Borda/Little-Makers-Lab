@@ -1,22 +1,26 @@
-# Centimetres. Join the short sides of an A5 sheet edge to edge.
-circumference: 21
+# Centimetres. An A5 sheet loses a slanted strip on each short side and is joined edge to edge.
+top_width: 21
+bottom_width: 13
 height: 14.8
 string: 16
-# Each string end is taped this far from a short side of the flat sheet.
+# Each string end is taped this far from an upper corner of the flat sheet.
 string_inset: 5
 tape_width: 2
-# One centimetre reaches past the sheet and closes the seam.
-tape_length: 22
+# From top to bottom. About one centimetre reaches past the sheet and closes the seam.
+tape_lengths: [22, 19, 15]
 fan_size: 15
 # From the pencil to the card before a stroke.
 starting_gaps: [20, 30]
-# The pencil lies half on the table. The loop hangs near its free end.
+# A full 1.5 l bottle carries the pencil on its lid.
+bottle: [8.8, 32]
+lid: [3.1, 1.7]
+water_level: 27
 pencil_length: 17.5
-pencil_out: 8.75
-loop_from_table: 7
+# Measured from the middle of the lid to the free end and to the loop.
+pencil_out: 13
+loop_from_lid: 11.5
 
 # Illustration only.
-table_height: 70
 pencil_radius: 0.35
 paper_thickness: 0.01
 fan_thickness: 0.15

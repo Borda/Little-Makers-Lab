@@ -4,7 +4,7 @@ Does mixing the same amount of each give a temperature halfway between the two s
 
 ## 🧪 Family trial
 
-Work on a tray at a level indoor table. Keep each water in its own bottle, marked 1 or 2 like its jug, so neither gets swapped and both keep their temperature longer. Measure both waters in the jugs before each mix. Stir five times and take a steady reading in the centre with the same thermometer. All three cups stay on the tray, so nothing needs rinsing between trials and the child can compare them side by side.
+Work on a tray at a level indoor table. Keep each water in its own bottle, marked 1 or 2 like its jug, so neither gets swapped and both keep their temperature longer. Measure both waters in the jugs before each mix and write the readings below the table. Stir five times and take a steady reading in the centre with the same thermometer. All three cups stay on the tray, so nothing needs rinsing between trials and the child can compare them side by side.
 
 [OpenStax explains heat transfer during mixing](https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry). Approximate equal masses of water with equal volumes. If the cup and surroundings exchange little heat with the water, the equal-parts result is close to the average and the mixture with more lukewarm water should be warmer. The cup, probe and surroundings can change the reading. The amounts and temperature limit are design choices for a family trial.
 
@@ -28,6 +28,7 @@ The model represents fit. Water temperatures, probe response, physical execution
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 2, 3 and 4. Correct the English wording of the supplies.
 - **v3.0** — Add a simpler start and a link to *Heat stores*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Lukewarm and cold mix* and revise the trial instructions.
 - **v1.2** — Rename the title, add checked-science sources and explain the heat transfer reason.

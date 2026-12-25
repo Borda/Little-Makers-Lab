@@ -23,6 +23,8 @@ The studio stages three 6 cm marks, each with 3 cm under the 9 × 4 cm overlay. 
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the explanation and the challenges. Redraw the walkthrough.
+
 - **v3.0** — Add a simpler start and a link to *Mixing coloured light*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Add family play and discovery tasks to *Colour filters* and revise the trial instructions.

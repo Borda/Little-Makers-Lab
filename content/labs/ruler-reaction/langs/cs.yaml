@@ -1,13 +1,16 @@
 title: Padající pravítko
-question: 🔮 Odhadni – Kolik cm propadne papírové pravítko, než ho chytíš?
+question: 🔮 Odhadni – Kolik cm propadne kartonové pravítko, než ho chytíš?
 materials:
-  - item: 📄 2 listy papíru A4 (druhý na prodloužení)
+  - item: 📦 Krabice od cereálií
+    detail: strana aspoň 30 cm
+  - item: 🟩 Tyčinkové lepidlo, 🟨 lepicí páska
 tools:
-  - item: 📏 Pravítko, ✏️ tužka
-  - item: 🟨 Lepicí páska, stůl na opření ruky
+  - item: 📏 Pravítko, ✏️ tužka, ✂️ nůžky
+  - item: 🌈 Zelená, žlutá a oranžová pastelka
+  - item: 📚 Těžká kniha, stůl na opření ruky
 steps:
-  - ↪️ Přelož list třikrát na polovinu, vždy delší okraj k delšímu. Ohyby přejeď nehtem.
-  - Přilož k proužku pravítko. Od 0 do 28 udělej čárku po 1 cm.
+  - ✂️ Vystřihni z krabice proužek 30 × 6 cm. Přelož ho podélně potiskem dovnitř a slep. ⏳ Dej ho na 5 minut pod knihu.
+  - Od 0 do 28 udělej čárku po 1 cm. Vybarvi zelenou do 11, žlutou do 20, oranžovou do 28.
   - Pomocník drží proužek nad číslem 28, nulou dolů. Otevři prsty a nulu měj u horního okraje palce.
   - Zapiš tip. Pomocník proužek mlčky pustí. Chyť ho a přečti cm u horního okraje palce. ✅ Zapiš pád. Opakuj třikrát.
 rows: [Pokus, Tip (cm), Pád (cm)]
@@ -19,30 +22,42 @@ next: Jedna ruka chytala. Co když dostane každá jinou práci?
 challenges:
   child: O kolik cm se liší tvůj nejkratší a nejdelší pád?
   teen: Změň jen signál. Pomocník při puštění řekne „teď“. Tipni, o kolik cm se pád změní, a zkus tři pády.
-how: 🛠️ Slož papírové pravítko
+how: 🛠️ Vyrob kartonové pravítko
 why: 💡 Pochop zpoždění
 test: 🧪 Porovnej tři pády
 improve: 🚀 Zkus další změnu
 gap: Rozsah stupnice
 construction:
   - [
+      "Vystřihni proužek",
+      "Polož stranu krabice potiskem dolů. Nakresli na ni obdélník 30 × 6 cm a vystřihni ho. Změř 3 cm od delšího okraje a veď tam podle pravítka čáru od konce ke konci. Tužku přitom silně přitlač, ať se karton dobře ohne.",
+    ]
+  - [
+      "Přelož a slep",
+      "Přelož proužek podle čáry, potiskem dovnitř. Zase ho rozevři. Natři lepidlem jednu půlku uvnitř, jen ne ohyb. Přelož přes ni druhou půlku a přejeď ji dlaní. ⏳ Dej proužek na 5 minut pod knihu. Drží okraje u sebe?",
+    ]
+  - [
       "Nakresli stupnici",
-      "Srovnej nulu pravítka s krátkým okrajem proužku. Jednou rukou pravítko drž, druhou kresli čárky po 1 cm. Napiš čísla 0, 5, 10, 15, 20, 25 a 28.",
+      "Srovnej nulu pravítka s krátkým okrajem proužku. Jednou rukou pravítko drž, druhou kresli čárky po 1 cm. Vlevo od čárek napiš čísla 5, 10, 15, 20, 25 a 28, nulu vpravo. Čáry 11, 20 a 28 veď přes celou šířku.",
+    ]
+  - [
+      "Vybarvi tři pole",
+      "Zelenou vybarvi od 0 do 11, žlutou od 11 do 20 a oranžovou od 20 do 28. Tlač jen lehce, ať jsou vidět čárky. Konec za číslem 28 nech bez barvy, tam se pravítko drží.",
     ]
   - [
       "Připrav ruku",
-      "Vyber si ruku a chytej jí všechny tři pády. Opři předloktí o stůl, ruka je za okrajem. Palec je před proužkem, prsty za ním. Nech mezi nimi mezeru širokou jako proužek.",
+      "Vyber si ruku a chytej jí všechny tři pády. Opři předloktí o stůl, ruka je za okrajem. Palec je před proužkem, prsty za ním. Nech mezi nimi mezeru širokou jako proužek. Pomocník drží proužek nad číslem 28, nulu u horního okraje tvého palce. Pustí ho bez varování.",
     ]
   - [
-      "Přečti pád",
-      "Po chycení ruku nezvedej. Najdi číslo u horního okraje palce. Na obrázku je to 7 cm. Pak vrať nulu k palci a zkus další pád.",
+      "Přečti pád a čas",
+      "Po chycení ruku nezvedej. Najdi číslo u horního okraje palce. Na obrázku je to 7 cm. Barvy ti řeknou čas. Na konec zelené doletí proužek za 15 setin vteřiny, na konec žluté za 20 a na konec oranžové za 24. Pak vrať nulu k palci a zkus další pád.",
     ]
 checks:
   - [
       "Proužek proletí",
-      "Zapiš pomlčku. Prolétá pořád? Slož druhý list. Jeho krátký okraj přilep na čárku 28 a kresli čárky dál, 29, 30 až 56. Pomocník teď drží proužek nad číslem 56.",
+      "Zapiš pomlčku. Prolétá pořád? Vyrob druhý proužek. Natři konec prvního nad čárou 28 a polož na něj krátký okraj druhého, přesně k čáře. Spoj oviň páskou. Kresli čárky dál, 29, 30 až 56. Pomocník teď drží proužek nad číslem 56. Na 44 cm doletí za 30 setin vteřiny.",
     ]
   - [
-      "Proužek se rozevírá",
-      "Složený proužek polož na stůl. Přejeď každý ohyb nehtem ještě jednou. Pomůže i kousek pásky přes horní konec nad číslem 28.",
+      "Půlky se rozlepují",
+      "Natři rozlepené místo znovu. Stiskni půlky k sobě a dej proužek na 5 minut pod knihu. Pomůže i kousek pásky přes horní konec nad číslem 28.",
     ]

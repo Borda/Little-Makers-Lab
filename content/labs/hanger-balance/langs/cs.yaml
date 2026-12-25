@@ -3,21 +3,21 @@ question: 🔮 Odhadni – Kolik pastelek vyváží gumu?
 materials:
   - item: 🥛 2 stejné průhledné kelímky
     detail: Ø 7 × 7,5 cm
-  - item: 🧶 2 provázky po 26 cm a 🟨 páska
+  - item: 🧶 2 provázky (32 cm), 🟨 páska, 📄 papír A5
   - item: 👕 Souměrné ramínko se zářezy
 tools:
   - item: 🧺 Stabilní sušák, 📏 pravítko, ✂️ nůžky
   - item: 🌈 12 stejných pastelek (9 cm)
-  - item: 🩹 Guma, 🪙 2 mince, 📄 papír A5
+  - item: 🩹 Guma, 🪙 2 mince, 🪛 šídlo, 🟫 prkénko
 steps:
   - Změř, že jsou oba zářezy stejně daleko od háčku. 🧑 Dospělý zajistí sušák. Zavěs na něj ramínko.
-  - Konce provázku přilep naproti sobě pod okraj kelímku. Prostředek zahákni do zářezu a přelep. Zavěs i druhý kelímek. Visí jeden výš? Přilep na něj pásku.
-  - Dej gumu vlevo. Zapiš tip. Vpravo přidávej pastelky po jedné. Vždy počkej, až se váhy zastaví.
+  - 🧑 Dospělý propíchne pod okrajem kelímku dvě dírky naproti sobě. Uvaž do nich provázek jako ucho. Jeho střed zahákni do zářezu a přelep. Zavěs i druhý kelímek. Visí jeden výš? Přilep na něj pásku.
+  - Visí prázdné váhy rovně? Dej gumu vlevo. Zapiš tip. Vpravo přidávej pastelky po jedné. Vždy počkej, až se váhy zastaví.
   - ✅ Skonči, když visí rovně nebo se překlopí. Zapiš počet. Vyprázdni kelímky. Stejně zvaž mince a zmačkaný papír.
 rows: [Zboží, Tip (ks), Cena (ks)]
 variants: [Guma, 2 mince, Koule z papíru]
 reason: Zářezy jsou stejně daleko od háčku, takže těžší kelímek otočí ramínkem silněji a klesne. Velikost nerozhoduje. Vyšel ti tip? Zkus to na houpačce.
-help: Zajistěte sušák. Když se hýbe, přerušte pokus. Provázky ukliďte.
+help: Propíchněte dírky. Zajistěte sušák. Když se hýbe, přerušte pokus. Provázky ukliďte.
 challenges:
   child: Vyber vlastní zboží. Je dražší než guma?
   teen: Sečti ceny gumy a mincí. Zvaž je spolu. Vyjde stejný počet?
@@ -35,11 +35,15 @@ construction:
     ]
   - [
       "Připrav provázky",
-      "Ustřihni 26 cm provázku. Přelož ho napůl, konce k sobě. Ohyb obarvi pastelkou. To je střed ucha. Stejně připrav druhý provázek.",
+      "Ustřihni 32 cm provázku. Pastelkou na něm udělej značku 4 cm od každého konce. Přelož ho, ať leží značka na značce, a ohyb obarvi. To je střed ucha. Stejně připrav druhý provázek.",
     ]
   - [
-      "Přilep ucha",
-      "Přilep oba konce provázku zvenku těsně pod okraj kelímku. Při pohledu shora leží pásky přesně proti sobě. Zvedni kelímek za barevný střed. Visí rovně? Vyrob i druhý.",
+      "Připrav dírky",
+      "Na každý kelímek nalep zvenku pod okraj dva kousky pásky, při pohledu shora přesně proti sobě. Na každý udělej tečku 1 cm od okraje. 🧑 Dospělý položí každý kelímek bokem na prkénko a šídlem propíchne obě tečky, vždy tu, která je právě nahoře.",
+    ]
+  - [
+      "Uvaž ucha",
+      "Provleč konec provázku dírkou zevnitř ven. Značku přidrž u dírky a uvaž na ní dvojitý uzel. Druhý konec uvaž naproti. Zatáhni za ucho. Proklouzl uzel? Uvaž přes něj další. Zvedni kelímek za barevný střed. Visí rovně? Uvaž i druhé ucho.",
     ]
   - [
       "Zavěs ramínko",

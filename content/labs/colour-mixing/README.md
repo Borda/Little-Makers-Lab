@@ -4,7 +4,7 @@ How does yellow tempera change with each drop of blue? The opening, the picture 
 
 ## 🧪 Family trial
 
-The child cuts out the card, rules the squares, drips, stirs and paints. The adult checks the age label, helps with the drops where needed and thins only paint that is too thick to drip. The child first chooses what the colour is for and looks for the shade that suits it at the end. Use one blue dropper throughout, with a separate one for yellow. A bottle with a narrow dispensing tip can replace either dropper. Start with 20 drops of yellow and paint the first square. Stir in one blue drop at a time, painting the next square once the streaks disappear. Keep the same brush, paper and thin coats. Compare all three dry patches side by side under the same light.
+The child cuts out the card, rules the squares, drips, stirs and paints. The adult checks the age label, pours each paint into its own cup, helps with the drops where needed and thins only paint that is too thick to drip. The child first chooses what the colour is for and looks for the shade that suits it at the end. Use one blue dropper throughout, with a separate one for yellow. A bottle with a narrow dispensing tip can replace either dropper and its cup. Start with 20 drops of yellow and paint the first square. Stir in one blue drop at a time, painting the next square once the streaks disappear. Keep the same brush, paper and thin coats. Compare all three dry patches side by side under the same light.
 
 The labels count cumulative blue drops. Each sample takes some paint out of the puddle and drop sizes vary, so these counts do not give exact mixing ratios. Record the paints, whether they dispense cleanly, how many distinct shades the child sees and how long drying takes. Allow about 20 minutes for setup and painting and 10 minutes for drying. Wait longer while the paint still shines wet. The extra drops of the oldest challenge go in straight after square 2, before the rest of the paint dries. The construction pages show how to fill the dropper, wipe the brush and tell when the paint is mixed. Two checks cover streaks and paint over the lines. Physical and child trials are pending.
 
@@ -14,7 +14,7 @@ The [model](scripts/colour_mixing.py) passed `make model colour-mixing`. Three 3
 
 ## 🧰 Supplies and care
 
-Allow an estimated CZK 5–20 for the paint and card consumed, assuming existing school paints, scrap white card and a clean lid reserved for art. Borrow a brush, children’s scissors, ruler, pencil and plastic droppers if needed. Bottles with dropper tips replace the droppers. No purchases or prices were verified.
+Allow an estimated CZK 5–20 for the paint and card consumed, assuming existing school paints, scrap white card and a clean lid reserved for art. Borrow a brush, children’s scissors, ruler, pencil, two cups and plastic droppers if needed. Bottles with dropper tips replace the droppers and cups. No purchases or prices were verified.
 
 Check the age label, supervise the child and keep hands clean. Choose washable, water-based liquid tempera for children. Keep art tools out of mouths and away from food. Stop and clean spills before continuing.
 
@@ -28,6 +28,8 @@ The [Science Learning Hub](https://www.sciencelearn.org.nz/resources/47-colours-
 - Each new colour of paint mixed in absorbs more and reflects less, so each blue drop changes the shade.[^2] The passage was read again on 2026-12-23. It also suggests looking around through coloured cellophane, which the card turns into a look through a coloured sweet wrapper.[^3] Simplified: drop counts are not exact mixing ratios, and the page does not name a green result for yellow plus blue.
 
 ## 📝 Changelog
+
+- **v3.1** — Clarify the supplies, the adult help and building step 3.
 
 - **v3.0** — Add a simpler start and a link to *Equally sweet juice*. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 

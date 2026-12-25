@@ -26,6 +26,7 @@ The A5 sheet measures 21 × 14.85 cm with a fold in the middle. Each silhouette 
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Water paths in Chinese cabbage*. Set the suggested age to 4–12 instead of 6–12. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Leaf prints* and revise the trial instructions.
 - **v1.1** — Specify three A4 sheets in the materials, clarify the printing steps, and add checked-science sources.

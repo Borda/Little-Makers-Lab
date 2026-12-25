@@ -1,13 +1,17 @@
 # Centimetres. Measure from the torch lens to the centre of the ball.
 distance: 30
 ball_diameter: 8
-# A roll 15 cm long and 1 cm thick closes into this ring.
-ring_opening: 3.6
-ring_wall: 1
-ring_height: 1
-card_length: 15
-card_width: 10
-card_thickness: 0.04
+box_length: 14
+box_width: 8
+box_height: 6
+# Both holes lie this far from the upper left edge of the box, one on top and one in the side. That gives half a right angle.
+hole_offset: 4
+# Along the skewer from the upper hole to the centre of the ball.
+hole_to_ball: 7
+skewer_length: 20
+skewer_radius: 0.15
+# The lower end of the skewer beyond the side of the box.
+skewer_out: 1
 tape_width: 2
 torch_length: 10.5
 torch_radius: 1.4

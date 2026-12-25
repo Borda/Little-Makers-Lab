@@ -1,13 +1,15 @@
 # Centimetres. Track marks locate the cube corner that meets the door.
+# The door is a flap in the front of a cereal box. Its uncut left edge is the hinge.
 leaf_width: 12
 leaf_height: 7
 leaf_thickness: 0.05
 offset: 4
 marks: [5, 8, 11]
 stop_size: 2
-# The red post stands 2 mm beyond the closed door, so the door does not rub on it.
-post_edge: 12.2
-box_size: [5, 4, 7.4]
+# Example box: width, depth and height. The open end stands on the floor.
+house_size: [19, 6.5, 20]
+hinge_inset: 3
+window_size: 5
 # The printed floor above the cutting line of the template page.
 floor_size: [21, 18]
 floor_corner: [-4.3, 8]

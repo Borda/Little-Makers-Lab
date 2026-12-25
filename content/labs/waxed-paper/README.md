@@ -32,6 +32,7 @@ The 15-minute duration and ages 4–12 are estimates: about 5 minutes to colour 
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the challenges and step 2. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Material detective*. Set the suggested age to 4–12 instead of 5–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Waxed paper* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.

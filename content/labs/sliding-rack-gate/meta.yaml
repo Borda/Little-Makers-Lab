@@ -1,10 +1,10 @@
-version: v3.0
+version: v4.0
 model: rack-gate
 generator: rack-drawings
 views:
-  preview: { position: [1, -24, 32], target: [0, 0, 0], scale: 53, size: [1440, 800] }
-  lab: { position: [2, -21, 29], target: [0, 0, 0], scale: 53, size: [1440, 760] }
-minutes: 90
+  preview: { position: [-9, -45, 38], target: [1, 1, 7], scale: 57, size: [1440, 940] }
+  lab: { position: [-9, -45, 38], target: [1, 1, 7], scale: 57, size: [1440, 940] }
+minutes: 85–160
 age: 10–12
 next: rung-climber
 difficulty: challenging
@@ -15,17 +15,17 @@ illustrations:
   - drawings/glue.svg
   - drawings/teeth.svg
   - drawings/strips.svg
-  - drawings/pad.svg
-  - drawings/rail.svg
+  - drawings/track.svg
   - drawings/gate.svg
   - drawings/gauge.svg
-  - drawings/holes.svg
-  - drawings/mount.svg
+  - drawings/axle.svg
+  - drawings/leaf.svg
+  - drawings/gatehouse.svg
   - drawings/turn-small.svg
   - drawings/turn-large.svg
 troubleshooting:
   - { image: drawings/fault-gap.svg, step: 2 }
-  - { image: drawings/fault-rail.svg, step: 5 }
+  - { image: drawings/fault-rail.svg, step: 4 }
 trial_values: [12, 16]
 sheet:
   image: drawings/generated/template.svg

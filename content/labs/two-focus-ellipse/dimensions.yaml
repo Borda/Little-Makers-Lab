@@ -1,9 +1,11 @@
-# Centimetres. Round pegs and the upright drawing shaft share a radius at cord height.
+# Centimetres. Two skewer pegs stand in the board. The drawing pencil is thicker than a peg.
 paper: [29.7, 21, 0.015]
+board: [30.3, 21.6, 0.8]
 gaps: [8, 6, 2]
+challenge_gap: 4
 loop_length: 22
-shaft_radius: 0.36
+peg_radius: 0.15
+peg_length: 4
+pencil_radius: 0.36
 cord_radius: 0.042
-cord_height: 0.62
-marker_height: 9.0
 pencil_height: 8.5

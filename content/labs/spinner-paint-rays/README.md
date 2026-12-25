@@ -2,7 +2,7 @@
 
 ## 🔍 Trial design
 
-Four small paper plates are taped into one stack on the floor of a salad spinner before the child starts. Every plate has a pencil ring in the middle, drawn round a toilet roll core. The child drips four drops on the ring, closes the lid, turns slowly for a count of ten, waits until the basket stops and lifts the top plate off. The next plate is then ready for the fast run, so the adult has no taping to do in the middle of the test. Only the speed changes. The first two plates serve the main test, the third the youngest challenge at the speed of an animal the child chooses and the fourth the oldest one.
+Four small paper plates are taped into one stack on the floor of a salad spinner before the child starts. Every plate has a pencil ring in the middle, drawn round a toilet roll core. The child drips four drops on the ring, closes the lid, turns slowly for a count of ten, waits until the basket stops and lifts the top plate off. The next plate is then ready for the fast run, which also lasts a count of ten, so the adult has no taping to do in the middle of the test. Only the speed changes. The first two plates serve the main test, the third the youngest challenge at the speed of an animal the child chooses and the fourth the oldest one.
 
 The drops sit on a ring because a drop in the exact middle has no side to go to. The child draws each guess and result as a line, short or long. The ring also gives the older child a start line for measuring. Loops of tape belong between the rims, away from the drops. The basket needs a flat floor and a crank. A spinner with a pull cord is not used here.
 
@@ -21,6 +21,7 @@ Run `make model spinner-paint-rays` from the repository root. The model checks a
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify the challenges and step 4. Correct the English wording of the explanation and the link to the next lab. Redraw the walkthrough.
 - **v1.0** — Introduce *Paint merry-go-round* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [OpenStax, College Physics 2e, section 6.4](https://openstax.org/books/college-physics-2e/pages/6-4-fictitious-forces-and-non-inertial-frames-the-coriolis-force): "you must hang on to make yourself go in a circle because otherwise you would go in a straight line, right off the merry-go-round." Fetched 2026-12-24.

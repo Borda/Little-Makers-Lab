@@ -1,11 +1,13 @@
 """Build the open gravity junction and check the bottle, straw, cup and tray geometry.
 
-Purpose: Give the lab illustration a dimensioned view of water splitting into two bent straws at a shared outlet.
-Scope: Read centimetres and millilitres from out/geometry.json. Check the clay seal, both pinched poses and catch volumes.
+Purpose: Give the lab illustration a dimensioned view of a funnel in a folded shelf that feeds two bent straws.
+Scope: Read centimetres and millilitres from out/geometry.json. Check the seat of the funnel, the
+    clay seal, both pinched poses and catch volumes, and the push that would tip the stand.
     Water levels show the arrangement during a pour. They do not predict the drained volume or the effect of pinching.
 Usage: Run make model branching-pipe or make render branching-pipe from the project root.
-Outputs: Add the stand, open reservoir, clay plug, straw paths and matching cups to the studio and log clearances.
-Failure: Raise ValueError before export on impassable straw paths, a blocked clay plug or insufficient cup capacity.
+Outputs: Add the stand with its shelf, open reservoir, clay plug, straw paths and matching cups to the studio and log clearances.
+Failure: Raise ValueError before export on impassable straw paths, a loose funnel, a blocked clay
+    plug, insufficient cup capacity or a stand that tips easily.
 Used by: The shared Blender studio for model checks and illustrated editions.
 """
 
@@ -95,17 +97,67 @@ def _volume(profile):
     return sum(pi * (z1 - z0) * (r0 * r0 + r0 * r1 + r1 * r1) / 3 for (r0, z0), (r1, z1) in pairwise(profile))
 
 
+def _seat(d):
+    """Find how far above the clay plug the funnel rests in the hole of the shelf."""
+    radius = d["shelf"]["hole_radius"] - d["bottle_wall"]
+    neck = max(r for r, z in d["bottle_inner"] if z < 1)
+    if not neck + 0.8 < radius < d["bottle_inner"][-1][0] - 0.5:
+        raise ValueError("The hole must let the neck and straws through and hold the shoulder of the bottle")
+    for (r0, z0), (r1, z1) in pairwise(d["bottle_inner"]):
+        if r0 < radius <= r1:
+            return z0 + (z1 - z0) * (radius - r0) / (r1 - r0)
+    raise ValueError("The bottle needs a sloping shoulder at the hole")
+
+
+def _shelf(d, front, top, middle, finish):
+    """Fold one piece of card into a double shelf with a hole and lay its end on the box."""
+    shelf = d["shelf"]
+    width, thick, reach = d["stand"][0], shelf["board"], shelf["reach"]
+    for name, start, end, high in (
+        ("Shelf on the box", front - reach, front + shelf["glued"], top),
+        ("Folded lower half", front - reach, front, top - thick),
+    ):
+        card = box(name, (0, (start + end) / 2, high - thick / 2), (width, end - start, thick), finish, 0.02)
+        punch = _cylinder("Shelf opening", 0, middle, high, shelf["hole_radius"], 4 * thick)
+        opening = card.modifiers.new("Funnel opening", "BOOLEAN")
+        opening.object = punch
+        bpy.context.view_layer.objects.active = card
+        bpy.ops.object.modifier_apply(modifier=opening.name)
+        bpy.data.objects.remove(punch, do_unlink=True)
+    hit, _, _, _ = card.ray_cast(card.matrix_world.inverted() @ Vector((0, middle, top + 1)), Vector((0, 0, -1)))
+    if hit:
+        raise ValueError("The opening needs to pass both halves of the shelf")
+
+
+def _check_stand(d, middle, front):
+    """Print the push on the edge of the shelf that would tip the loaded stand forward."""
+    weight, shelf, depth = d["weight"], d["shelf"], d["stand"][1]
+    load = (weight["funnel"] + d["dose_ml"]) * (front - middle)
+    margins = []
+    for name, held in (("empty", weight["box"]), ("with the book", weight["box"] + weight["book"])):
+        margins.append((held * depth / 2 - load) / shelf["reach"])
+        print(f"Box {name}: the full funnel leaves {margins[-1]:.0f} g of push at the edge of the shelf.")
+    if margins[-1] < 200:
+        raise ValueError("The stand needs a heavier book")
+
+
 def assemble() -> None:
     """Check that the two branches can drain into separate cups at the same height."""
     d = dimensions()
     tray_w, tray_d = d["tray"]
     stand_w, stand_d, stand_h = d["stand"]
-    top = d["inlet_height"]
+    table = -0.44
+    shelf_top = table + stand_h + d["shelf"]["board"]
+    seat = _seat(d)
+    top = shelf_top - seat
     stand_front = 1.2
     wall = d["bottle_wall"]
     inner_profile = [(r, top + z) for r, z in d["bottle_inner"]]
     widest = max(radius for radius, _ in inner_profile)
-    y = stand_front - widest - wall
+    y = stand_front - d["shelf"]["reach"] / 2
+    hole = d["shelf"]["hole_radius"]
+    if d["shelf"]["reach"] / 2 - hole < 2 or y + widest + wall > stand_front:
+        raise ValueError("Leave 2 cm of card round the hole and keep the funnel clear of the box")
     plug_radius = inner_profile[0][0]
     plug_depth = d["plug_thickness"]
     spacing = d["inlet_spacing"]
@@ -127,8 +179,8 @@ def assemble() -> None:
         raise ValueError("Both holes must be inside the reservoir and leave the straw bores open")
     capacity = _volume(inner_profile)
     cup_capacity = _volume([(cup_base - cup_wall, cup_floor), (cup_rim - cup_wall, cup_h)])
-    if min(capacity, cup_capacity) < dose or stand_front + stand_d >= tray_d / 2:
-        raise ValueError("Allow the full dose in the source or either cup, and keep the stand in the tray")
+    if min(capacity, cup_capacity) < dose:
+        raise ValueError("Allow the full dose in the source or either cup")
 
     slate = material("Slate molded plastic", (0.117, 0.31, 0.35), (5, 5, 5), 0, 0.23)
     kraft = material("Corrugated kraft", (0.54, 0.30, 0.13), (11, 18, 8), 0.022)
@@ -141,13 +193,16 @@ def assemble() -> None:
     clay = material("Purple modelling clay", (0.27, 0.15, 0.58), (4, 4, 4), 0.007)
     label = material("Deep teal ink", (0.025, 0.079, 0.089), (1, 1, 1), 0)
     spill_tray = molded_basin(tray_w, tray_d, 0.44, 0.22, 0.8, 1.8, slate)
-    spill_tray.location.z = -0.44
+    tray_y = stand_front - 0.1 - tray_d / 2 - 0.44
+    spill_tray.location = (0, tray_y, table)
 
-    box("Cardboard stand", (0, stand_front + stand_d / 2, stand_h / 2), d["stand"], kraft, 0.13)
-    box("Folded box lid", (0, stand_front + stand_d / 2, stand_h - 0.2), (stand_w, stand_d, 0.38), kraft, 0.07)
-    tape_z = top + 5.2
-    if tape_z + 0.7 >= stand_h:
-        raise ValueError("The tape must anchor to the side of the box")
+    box("Cardboard stand", (0, stand_front + stand_d / 2, table + stand_h / 2), d["stand"], kraft, 0.13)
+    pale = material("Pale kraft", (0.76, 0.53, 0.29), (11, 18, 8), 0.018)
+    _shelf(d, stand_front, shelf_top, y, pale)
+    for x in (-hole - 2.7, hole + 2.7):
+        box("Splash tape", (x, stand_front - 5, shelf_top + 0.01), (5, 9.9, 0.02), gold, 0)
+    box("Holding tape", (0, stand_front + 8, shelf_top + 0.01), (stand_w, 2, 0.02), gold, 0)
+    _check_stand(d, y, stand_front)
     neck = [(plug_radius, top - plug_depth), *inner_profile]
     cut = neck[-1][1] - neck[0][1]
     if not isclose(cut, d["cut_length"], abs_tol=0.001):
@@ -159,18 +214,6 @@ def assemble() -> None:
     wrap = [(tape_r, rim - 0.35), (tape_r + 0.04, rim - 0.35), (tape_r + 0.04, rim + 0.045)]
     wrap.extend([(widest - 0.03, rim + 0.045), (widest - 0.03, rim - 0.17), (widest, rim - 0.17)])
     _profile("Tape over cut edge", 0, y, [*wrap, wrap[0]], gold, close=False)
-    # The fixing strip runs round the near side of the bottle, along the box face and onto both box sides.
-    side_x, face_y = stand_w / 2 + 0.02, stand_front - 0.02
-    tape_points = [(-side_x, face_y + 3), (-side_x, face_y), (-5, face_y)]
-    tape_points.extend((tape_r * cos(i * tau / 48), y + tape_r * sin(i * tau / 48)) for i in range(24, 49))
-    tape_points.extend(((5, face_y), (side_x, face_y), (side_x, face_y + 3)))
-    vertices = [(x, sy, tape_z + dz) for x, sy in tape_points for dz in (-0.7, 0.7)]
-    faces = [(i, i + 1, i + 3, i + 2) for i in range(0, len(vertices) - 2, 2)]
-    tape_mesh = bpy.data.meshes.new("Bottle fixing strip")
-    tape_mesh.from_pydata(vertices, [], faces)
-    tape_mesh.update()
-    tape_mesh.materials.append(gold)
-    bpy.context.collection.objects.link(bpy.data.objects.new("Bottle fixing strip", tape_mesh))
     # Show a partial charge during the pour. Water shapes illustrate placement without solving flow.
     fill_height = 4.1
     lower, upper = inner_profile[3:5]
@@ -191,10 +234,10 @@ def assemble() -> None:
     if not (
         2 * cup_rim < 2 * outlet_x
         and outlet_x + cup_rim < tray_w / 2
-        and abs(y) + cup_rim < tray_d / 2
-        and outlet_z - cup_h > straw_r
+        and abs(y - tray_y) + cup_rim < tray_d / 2
+        and d["gap"][0] <= outlet_z - cup_h <= d["gap"][1]
     ):
-        raise ValueError("Each branch must end freely over its own cup inside the tray")
+        raise ValueError("Each branch must end 1 to 2 cm over its own cup inside the tray")
 
     for side, letter in ((-1, "A"), (1, "B")):
         x = side * spacing / 2
@@ -277,6 +320,7 @@ def assemble() -> None:
         hit, _, _, _ = plug.ray_cast(origin, Vector((0, 0, -1)))
         if hit != expected_hit:
             raise ValueError("The plug must retain two open bores separated by clay")
+    print(f"Funnel rests {seat:.2f} cm above the plug, {rim - shelf_top:.2f} cm of it stands above the shelf.")
     print(f"Bottle top {cut:.2f} cm from the neck opening, pinch mark {d['pinch_mark']} cm from each outlet.")
     print(
         f"Straw centres {spacing:.2f} cm apart; cup rim clearance {outlet_z - cup_h:.2f} cm. "

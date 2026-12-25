@@ -17,7 +17,7 @@
 ## 🔬 memory
 
 - principle: A traffic-light controller keeps the current state of the lights in memory,[^26] and transition rules set the next state from the current state and the inputs.[^27] Simplified: a real controller also uses timers and requests from people; the paper wheel shows only the stored place and the step to the next one.
-- case traffic-lights: On a traffic light red means stop, green means go if the way is clear, and amber means stop at the stop line.[^16][^17] The arrow that shows which light is on is the card's own paper model.
+- case traffic-lights: On a traffic light red means stop, green means go if the way is clear, and amber means stop at the stop line.[^16][^17] The number in front that shows which light is on is the card's own paper model.
 - case pen: A retractable ballpoint pen is a thing whose state changes over time and that needs memory to hold that state.[^28] Simplified: the pen holds its state in a mechanism, not in a computer.
 - case maze-search: A search that marks each vertex as visited does not visit it again.[^5] Simplified: the source is about graph search in a computer program, and a maze is the card's picture of a graph.
 

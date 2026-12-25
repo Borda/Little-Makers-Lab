@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
-  <title>Two alphabet discs to cut out</title>
+  <title>Two alphabet discs with centre marks and a turning tab</title>
   <g id="disc-1">
     <circle cx="68.5" cy="68.5" r="67.5" fill="#fff3d4" stroke="#19384d" stroke-width="0.65"/>
     <circle cx="68.5" cy="68.5" r="45" fill="none" stroke="#667b88" stroke-width="0.35"/>
+    <path d="M65.5 68.5H71.5M68.5 65.5V71.5" fill="none" stroke="#19384d" stroke-width="0.4"/>
     <path d="M68.5 23.5L68.5 21.0M79.3 24.8L79.9 22.4M89.4 28.7L90.6 26.4M98.3 34.8L100.0 32.9M105.5 42.9L107.6 41.5M110.6 52.5L112.9 51.7M113.2 63.1L115.7 62.8M113.2 73.9L115.7 74.2M110.6 84.5L112.9 85.3M105.5 94.1L107.6 95.5M98.3 102.2L100.0 104.1M89.4 108.3L90.6 110.6M79.3 112.2L79.9 114.6M68.5 113.5L68.5 116.0M57.7 112.2L57.1 114.6M47.6 108.3L46.4 110.6M38.7 102.2L37.0 104.1M31.5 94.1L29.4 95.5M26.4 84.5L24.1 85.3M23.8 73.9L21.3 74.2M23.8 63.1L21.3 62.8M26.4 52.5L24.1 51.7M31.5 42.9L29.4 41.5M38.7 34.8L37.0 32.9M47.6 28.7L46.4 26.4M57.7 24.8L57.1 22.4" fill="none" stroke="#153449" stroke-width="0.4"/>
     <g transform="translate(68.5 12)">
       <text x="0" y="1.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.2">A</text>
@@ -86,7 +87,9 @@
     <text data-role="part" x="68.5" y="58.2" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65">1</text>
   </g>
   <g id="disc-2">
-    <circle cx="124" cy="169" r="45" fill="#e5f3f8" stroke="#19384d" stroke-width="0.65"/>
+    <path d="M79.18 165A45 45 0 1 1 79.18 173H59V165Z" fill="#e5f3f8" stroke="#19384d" stroke-width="0.65"/>
+    <path d="M79.18 165.00L79.18 166.30M79.18 167.23L79.18 168.53M79.18 169.47L79.18 170.77M79.18 171.70L79.18 173.00" fill="none" stroke="#19384d" stroke-width="0.4" stroke-linecap="butt"/>
+    <path d="M121 169H127M124 166V172" fill="none" stroke="#19384d" stroke-width="0.4"/>
     <path d="M124.0 126.5L124.0 124.0M134.2 127.7L134.8 125.3M143.8 131.4L144.9 129.2M152.2 137.2L153.8 135.3M159.0 144.9L161.0 143.4M163.7 153.9L166.1 153.0M166.2 163.9L168.7 163.6M166.2 174.1L168.7 174.4M163.7 184.1L166.1 185.0M159.0 193.1L161.0 194.6M152.2 200.8L153.8 202.7M143.8 206.6L144.9 208.8M134.2 210.3L134.8 212.7M124.0 211.5L124.0 214.0M113.8 210.3L113.2 212.7M104.2 206.6L103.1 208.8M95.8 200.8L94.2 202.7M89.0 193.1L87.0 194.6M84.3 184.1L81.9 185.0M81.8 174.1L79.3 174.4M81.8 163.9L79.3 163.6M84.3 153.9L81.9 153.0M89.0 144.9L87.0 143.4M95.8 137.2L94.2 135.3M104.2 131.4L103.1 129.2M113.8 127.7L113.2 125.3" fill="none" stroke="#153449" stroke-width="0.4"/>
     <g transform="translate(124 133.5)">
       <text x="0" y="1.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.2">A</text>

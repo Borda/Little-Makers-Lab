@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: reel-drive
 views:
-  preview: { position: [-4, -22, 16], target: [0, 0, 2.45], lens: 63, size: [1440, 880] }
-  lab: { position: [1, -22, 16], target: [0, 0, 2.55], lens: 55, size: [1440, 830] }
-minutes: 40
+  preview: { position: [-11, -33, 23], target: [0, 0, 3.7], lens: 60, size: [1440, 880] }
+  lab: { position: [-11, -33, 23], target: [0, 0, 3.7], lens: 59, size: [1440, 810] }
+minutes: 35–65
 age: 10–12
 next: spool-on-string
 difficulty: medium

@@ -1,65 +1,67 @@
 title: Adjustable doorstop
-question: 🔮 Predict – Which dot will let the robot through the door?
+question: 🔮 Predict – Which dot will you put the block on so the robot fits through the door?
 materials:
   - item: 📄 Template
     detail: A4
-  - item: 📦 Thin card
-    detail: 14 × 17 cm, from a cereal box
+  - item: 📦 Empty cereal box
+    detail: front at least 17 × 17 cm
   - item: 🟨 Tape and 🟩 glue
 tools:
   - item: ✂️ Scissors
   - item: 📏 Ruler and ✏️ pencil
-  - item: 📦 Small box
-    detail: at least 7 cm tall
-  - item: 🧱 2 blocks
+  - item: 🧱 Block
     detail: 2 × 2 × 2 cm
 steps:
-  - Cut the template in two. Tape the floor to the table. Make the robot and a 12 × 7 cm door.
-  - 🟨 Tape the box to the green space and a block, the post, to the red one. Tape the door to the box.
+  - ✂️ Cut a 12 × 7 cm door in the box. Leave the left edge uncut and only fold it. This is the hinge.
+  - Make the robot. 🟨 Tape the floor to the table and the house to the floor.
   - Guess if the robot fits. Hold the block’s corner on the 5 cm dot. Open the door until they touch.
   - ✅ Measure the gap from the post to the door’s end and try the robot. Close the door. Try 8 and 11 cm.
 rows: [Dot, "Will it fit? My guess", Gap (cm)]
 variants: [5 cm, 8 cm, 11 cm]
-reason: The straight door runs from hinge to block. A block near the hinge lets it turn further, so its end gets further from the post. Did you guess it? How far is a doorstop at home from the hinge?
-help: Your child can build this alone. Steady the box if it wobbles during taping. Keep blocks and glue away from toddlers.
+reason: The straight door runs from the hinge to the block’s corner. A block near the hinge lets it turn further, so its end gets further from the post. Did you guess it? Find a doorstop at home. Keep fingers out of the gap.
+help: Your child can build this alone. Help if the scissors stick at the corner. Keep the block and glue away from toddlers.
 challenges:
   child: Tape on a backpack 6 cm wide. Where does the robot still fit?
   teen: Guess the spot on the line for a 6 cm gap. Move the block and measure.
 easier: A younger helper walks the robot to the door and calls “fits” or “stuck”.
 next: Distance from the hinge mattered for the door. What matters for a cap?
-how: 🛠️ Build the door
+how: 🛠️ Build a house with a door
 why: 💡 Understand the stop
 test: 🧪 Measure the gap
 improve: 🚀 Adjust the opening
 gap: Door width
 construction:
   - [
-      "Prepare the floor",
-      "✂️ Cut the template in two along the thick line. The top part is the floor. 🟨 Tape its corners to the table. Does it lie flat? 💡 No printer? Draw a 12 cm closed-door line and a second line 4 cm below it. On the second, mark dots 5, 8 and 11 cm from the hinge, the left end. The box goes left of the line, the post 2 mm past its right end. Draw a robot 5 cm wide.",
+      "Cut off the flaps",
+      "Open one end of the empty box. ✂️ Cut off all four flaps along their folds. Keep one large flap for the robot. Lay the box on its back with the open end towards you.",
     ]
   - [
-      "Make the robot",
-      "✂️ Roughly cut the robot off the bottom part. 🟩 Glue it to thin card. ⏳ Wait 5 minutes. Cut the robot out along its outline. It measures 5 cm from hand to hand.",
+      "Draw the door",
+      "📏 On the open edge, measure 3 cm from the left and another 12 cm. From both marks draw a line 7 cm long, away from the edge. Join them at the top. Go over the left line three more times, pressing hard, so it folds well.",
     ]
   - [
       "Cut out the door",
-      "📏 Draw a 12 × 7 cm rectangle on thin card. ✂️ Cut it out. Does it stand straight on its longer side?",
+      "✂️ Cut from the edge along the right line up to the corner. Lift the door there, turn the scissors and cut along the top line to the left. Stop at the left line. Does the left edge still hold the door on the box?",
     ]
   - [
-      "Set up the wall",
-      "🟨 Stand the box on the green space with its corner exactly at the start of the broken line. Tape it to the floor. Tape one block onto the red space. This is the post.",
+      "Fold the hinge",
+      "↪️ Fold the door over to the left, right onto the front wall. Rub the fold three times with a finger. This is the hinge. Let the door go. Does it stay partly open by itself? 💡 No printer? On paper, draw a 12 cm broken line. That is the closed door. Draw a second line 4 cm below it. On that one, mark dots 5, 8 and 11 cm from the left end, which is the hinge. Draw a robot and a window, both 5 cm wide.",
     ]
   - [
-      "Tape the hinge",
-      "Stand the door on the broken line between the box and the post. Hold it with one hand. 🟨 With the other, tape over the joint with the box using an upright 6 cm strip. This is the hinge. Pull the door towards you. Does it open and close?",
+      "Make the robot and a window",
+      "✂️ Cut the template in two along the thick line. 🟩 Cut the robot out roughly and glue it to the flap. ⏳ Wait 5 minutes, then cut it out exactly. Cut out the square too and draw a window on its blank side.",
+    ]
+  - [
+      "Set up the house",
+      "🟨 Tape the floor to the table. Stand the house on it with the open end down. The hinge goes at the left end of the broken line. Tape both sides to the floor and the window above the door. The wall right of the door is the post.",
     ]
   - [
       "Open the door to the block",
-      "The second block is the stop. Put it on the blue 5 cm space with its corner on the red dot. Hold it from above with a finger. With your other hand, slowly open the door towards you. Has it touched the corner? Stop. At the 11 cm dot only its very edge will touch, so open it extra slowly.",
+      "The block is the stop. Put it on the blue 5 cm space with its corner on the red dot. Hold it from above with a finger. With your other hand, slowly open the door towards you. Has it touched the corner? Stop. At the 11 cm dot only its very edge will touch, so open it extra slowly.",
     ]
   - [
       "Measure the gap and send the robot",
-      "📏 Put the ruler’s zero at the post’s corner by the broken line. Read the centimetres at the end of the door. Hold the robot by its head and lead it through the gap tummy first, not sideways. Did it pass without moving the door?",
+      "Keep holding the block. 📏 Put the ruler’s zero at the post’s corner by the broken line. Read the centimetres at the end of the door. Hold the robot by its head and lead it past the end of the door, tummy first, not sideways. Did it pass without moving the door?",
     ]
 checks:
   - [
@@ -67,9 +69,9 @@ checks:
       "Close the door. Put the block’s corner back on the dot and hold it more firmly. Move the door slowly.",
     ]
   - [
-      "There is a gap between the door and the box",
-      "Peel off the tape. Push the door right up to the box and tape the joint again.",
+      "The door springs back from the block",
+      "Fold it right onto the front wall again and rub the fold with a finger. Then repeat the trial.",
     ]
 craft_link: Template
-craft_title: Floor and robot
-craft_hint: Cut the sheet in two along the thick line. Tape the top part to the table. Roughly cut the robot off the bottom part, glue it to thin card and cut it out. The dots show how far the block’s corner will be from the hinge.
+craft_title: Floor, robot and window
+craft_hint: Cut the sheet in two along the thick line. Tape the top part to the table. Stand the house on the brown line. Cut the robot out roughly, glue it to a flap and cut it out. The square becomes the window. The dots show how far the block’s corner is from the hinge.

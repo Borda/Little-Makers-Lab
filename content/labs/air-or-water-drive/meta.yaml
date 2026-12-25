@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: air-or-water-drive
 views:
   preview: { position: [18, -55, 33], target: [2, -2, 12], scale: 41, size: [1440, 880] }
   lab: { position: [18, -55, 31], target: [2, -2, 12.2], scale: 50, size: [1440, 760] }
-minutes: 45
+minutes: 55–95
 age: 10–12
 next: hydraulic-gate
 difficulty: medium

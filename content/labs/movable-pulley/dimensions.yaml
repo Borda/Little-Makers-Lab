@@ -1,4 +1,4 @@
-# Centimetres. Nominal dimensions for the reused box, spool and pencil.
+# Centimetres and grams. Nominal dimensions for the reused boxes, spool, pencil and bottle.
 box_size: 8
 box_height: 6
 board: 0.18
@@ -11,7 +11,24 @@ spool_hub: 1.1
 spool_bore: 0.43
 spool_width: 3
 flange: 0.24
-string: 50
+string: 60
 string_diameter: 0.14
 rise: 5
+highest_rise: 6
 grip_height: 13.5
+shown_rise: 4
+# Shoebox on its short wall: depth, width, height.
+tower: [11, 18, 30]
+tower_mass: 150
+bottle_diameter: 6.5
+bottle_height: 22
+bottle_mass: 520
+# Heaviest load that fits: a load box filled to the rim with stones or sand.
+load_mass: 600
+# One long rim of the shoebox lid.
+arm_length: 30
+arm_width: 4
+arm_rim: 2.5
+overhang: 5
+slit: 1
+slit_width: 0.3

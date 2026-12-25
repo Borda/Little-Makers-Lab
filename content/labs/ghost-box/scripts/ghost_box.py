@@ -1,22 +1,22 @@
 """Build the ghost box and locate the virtual image from the child's viewing positions.
 
-Purpose: Check that the clear plastic hangs at its angle, reflects the white figure into the visible volume of the box
-    and lets the child see it over the screen, while the screen hides the figure itself.
-Scope: Read centimetres from out/geometry.json and model the box, dark card, clear plastic, tapes, screen and torch.
-    Ideal planar reflection locates the image. Clarity, brightness and the grip of the tape need a family trial.
+Purpose: Check that two slotted side panels hold the clear plastic at its angle inside the box, that the plastic
+    reflects the white figure into the box and that the child sees it over the screen, which hides the figure itself.
+Scope: Read centimetres from out/geometry.json and model the box, dark card, panels, clear plastic, screen and torch.
+    Ideal planar reflection locates the image. Clarity, brightness and the grip of the slits need a family trial.
 Usage: Run make model ghost-box or make render ghost-box at the repository root.
-Outputs: Add the table scene and report the reflected image, the free tape length and the smallest clear margin.
+Outputs: Add the table scene and report the fit of the plastic, the reflected image and the smallest clear margin.
 Failure: Raise ValueError if the image leaves the box, a viewing ray is blocked or the torch beam meets the plastic.
 Used by: tools/studio.py in an isolated copy of this lab.
 """
 
-from math import cos, hypot, pi, radians, sin
+from math import cos, isclose, pi, radians, sin, sqrt
 
 import bpy
 from mathutils import Vector
 from studio import box, dimensions, light, material
 
-RIM = 0.24
+RIM = 0.12
 OUTLINE = [
     (-0.5, 0.0),
     (-0.47, -0.2),
@@ -90,11 +90,58 @@ def _torch(place: tuple, heading: float, body: bpy.types.Material, dark: bpy.typ
     box("Torch plastic switch", tuple(switch), (1.3, 0.7, 0.3), lens, 0.1).rotation_euler.z = heading
 
 
-def _strip(name: str, start: Vector, end: Vector, width: float, paint: bpy.types.Material) -> None:
-    """Stretch a flat piece of tape between two points of the same depth."""
-    middle, span = (start + end) / 2, end - start
-    piece = box(name, tuple(middle), (span.length, width, 0.03), paint, 0)
-    piece.rotation_euler = span.to_track_quat("X", "Z").to_euler()
+def _panel(d: dict, side: int, card: bpy.types.Material, tape: bpy.types.Material) -> None:
+    """Stand a square panel with a slit along its diagonal and fold its two flaps away from the middle."""
+    size, thick, half = d["panel_size"], d["panel_thickness"], d["slit_width"] / sqrt(2)
+    corner, stop = d["corner_x"], d["slit_stop"] / sqrt(2)
+    outline = [
+        (corner, 0),
+        (corner - size, 0),
+        (corner - size, size - half),
+        (corner - stop, stop - half),
+        (corner - stop, stop + half),
+        (corner - size + half, size),
+        (corner, size),
+    ]
+    inner = side * d["panel_gap"] / 2
+    count = len(outline)
+    verts = [(x, y, z + 0.1) for y in (inner, inner + side * thick) for x, z in outline]
+    faces = [tuple(range(count)), tuple(range(2 * count - 1, count - 1, -1))]
+    faces += [(i, (i + 1) % count, count + (i + 1) % count, count + i) for i in range(count)]
+    mesh = bpy.data.meshes.new("Side panel cardboard")
+    mesh.from_pydata(verts, [], faces)
+    mesh.update()
+    panel = bpy.data.objects.new("Side panel cardboard", mesh)
+    bpy.context.collection.objects.link(panel)
+    mesh.materials.append(card)
+    flap, y = d["panel_flap"], inner + side * d["panel_flap"] / 2
+    box("Floor flap", (corner - size / 2, y, 0.1 + thick / 2), (size, flap, thick), card, 0)
+    box("Back flap", (corner - thick / 2, y, 0.1 + size / 2), (thick, flap, size), card, 0)
+    end = inner + side * flap
+    box("Tape on floor flap", (corner - size / 2, end, 0.1 + thick), (size - 2, 1.9, 0.04), tape, 0)
+    box("Tape on back flap", (corner - thick - 0.02, end, size / 2 + 1), (0.04, 1.9, size - 3), tape, 0)
+
+
+def _check_panels(d: dict) -> None:
+    """Prove that the panels fit the box and that the slits carry the plastic at 45 degrees."""
+    size, spare = d["panel_size"], d["box_front"] + d["box_depth"] - d["corner_x"]
+    if not 0 < spare < 0.3 or d["corner_x"] - size < d["box_front"]:
+        raise ValueError("The panels must reach the back wall and stay inside the box")
+    out = (d["lid_size"] - d["panel_gap"]) / 2 - d["panel_thickness"]
+    if out < 0.2 or d["slit_width"] <= RIM:
+        raise ValueError("The plastic must slide through both slits and stick out of them")
+    if d["panel_gap"] / 2 + d["panel_flap"] > d["box_width"] / 2:
+        raise ValueError("The flaps must fit between the side walls")
+    held = size * sqrt(2) - d["slit_stop"]
+    if held <= d["lid_size"] / 2:
+        raise ValueError("The slits must carry the plastic beyond its middle")
+    if not isclose(d["lid_tilt"], 45):
+        raise ValueError("The diagonal of a square panel sets 45 degrees")
+    top = (d["slit_stop"] + d["lid_size"]) / sqrt(2)
+    if top > d["box_height"] - 1:
+        raise ValueError("The plastic must pass below the top of the box")
+    print(f"Slits hold {held:.2f} of {d['lid_size']} cm, plastic sticks out {out:.2f} cm beside each panel")
+    print(f"Plastic reaches {top - d['corner_x'] + d['box_front']:.2f} cm out of the box and {top:.2f} cm high")
 
 
 def _check_views(d: dict, points: list[Vector], center: Vector, normal: Vector, tangent: Vector) -> None:
@@ -112,7 +159,8 @@ def _check_views(d: dict, points: list[Vector], center: Vector, normal: Vector, 
             seen.append(eye.lerp(image, (screen - eye.x) / (image.x - eye.x)).z - height)
             ray = image - eye
             hit = eye + (center - eye).dot(normal) / ray.dot(normal) * ray - center
-            margins.append(d["lid_size"] / 2 - RIM - max(abs(hit.dot(tangent)), abs(hit.y)))
+            margins.append(d["lid_size"] / 2 - RIM - abs(hit.dot(tangent)))
+            margins.append(d["panel_gap"] / 2 - abs(hit.y))
     if min(hidden) <= 0 or min(seen) <= 0:
         raise ValueError("The screen must hide the paper ghost and clear the reflected view")
     if min(margins) <= 0:
@@ -132,8 +180,12 @@ def _check_beam(d: dict, points: list[Vector], center: Vector, normal: Vector) -
             spot = lamp.lerp(point, step / 50)
             if abs(spot.y) <= d["lid_size"] / 2:
                 gaps.append((center - spot).dot(normal))
-            if spot.x <= d["screen_x"]:
-                raise ValueError("The screen stands in the way of the light")
+        lip = lamp.lerp(point, (d["screen_x"] - lamp.x) / (point.x - lamp.x))
+        side = lamp.lerp(point, (-d["panel_gap"] / 2 - lamp.y) / (point.y - lamp.y))
+        if lip.z <= d["screen_height"]:
+            raise ValueError("The screen stands in the way of the light")
+        if side.x >= d["corner_x"] - d["panel_size"]:
+            raise ValueError("A side panel stands in the way of the light")
     if min(gaps) <= 0:
         raise ValueError("The beam must reach the paper ghost below the plastic")
     print(f"Torch beam clears the plastic by {min(gaps):.2f} cm")
@@ -159,49 +211,44 @@ def assemble() -> None:
     for side in (-1, 1):
         box("Shoebox side", (middle, side * (width + board) / 2, height / 2), (depth, board, height), kraft, 0.03)
     box("Shoebox back", (front + depth + board / 2, 0, height / 2), (board, width + 2 * board, height), kraft, 0.03)
-    wall, spare = min(height, d["card_width"]), max(0, d["card_width"] - height)
-    box("Card on the back wall", (front + depth - 0.06, 0, wall / 2), (0.08, d["card_length"], wall), dark, 0)
-    box("Card fold on the floor", (front + depth - spare / 2, 0, 0.05), (spare, d["card_length"], 0.08), dark, 0)
-    cut = d["screen_height"] + d["screen_foot"]
-    mat_width = d["card_width"] - cut
-    box("Card under the ghost", (front - mat_width / 2, 0, 0.045), (mat_width, d["card_length"], 0.07), dark, 0)
+    back, half = front + depth, d["card_width"] / 2
+    box("Card on the back wall", (back - 0.05, 0, half / 2), (0.06, d["card_length"], half), dark, 0)
+    box("Card on the floor", (back - half / 2, 0, 0.05), (half, d["card_length"], 0.07), dark, 0)
+    rest = d["card_width"] - d["screen_height"] - d["screen_foot"]
+    if half + rest < height:
+        raise ValueError("The rest of the second card must darken the wall up to the top")
+    box("Card above it", (back - 0.02, 0, height - rest / 2), (0.03, d["card_length"], rest), dark, 0)
     screen, foot = d["screen_x"], d["screen_foot"]
+    if not isclose(screen, front, abs_tol=0.1):
+        raise ValueError("The screen must stand in the opening of the box")
     box(
         "Card screen", (screen, 0, d["screen_height"] / 2 + 0.08), (0.08, d["card_length"], d["screen_height"]), dark, 0
     )
-    box("Card screen foot", (screen - foot / 2, 0, 0.13), (foot, d["card_length"], 0.08), dark, 0)
+    box("Card screen foot", (screen + foot / 2, 0, 0.13), (foot, d["card_length"], 0.08), dark, 0)
     ghost = _figure(d, white, dark)
     _torch((-8.5, -25), radians(20), teal, dark, lens)
 
     tangent, normal = Vector((-cos(angle), 0, sin(angle))), Vector((sin(angle), 0, cos(angle)))
-    hinge = Vector((front + d["hinge_inset"], 0, 0))
-    center = hinge + tangent * size / 2
+    corner = Vector((d["corner_x"], 0, 0.1))
+    center = corner + tangent * (d["slit_stop"] + size / 2)
     across = Vector((0, 1, 0))
-    sheet = box("Clear plastic", tuple(center), (size, size, 0.055), _clear(), 0)
+    sheet = box("Clear plastic", tuple(center), (size, size, 0.08), _clear(), 0)
     sheet.rotation_euler.y = angle
     for side in (-1, 1):
         for place, shape in (
             (center + side * (size - RIM) / 2 * across, (size, RIM, RIM)),
             (center + side * (size - RIM) / 2 * tangent, (RIM, size - 2 * RIM, RIM)),
         ):
-            box("Clear plastic rim", tuple(place), shape, rim, 0.05).rotation_euler.y = angle
-    top = hinge + tangent * size
-    edge = Vector((front, 0, height + board))
-    free = hypot(edge.x - top.x, edge.z - top.z)
-    if abs(free - d["hanger_free"]) > 0.5:
-        raise ValueError(f"The hanging tapes need {free:.2f} cm between the plastic and the box")
-    lift = normal * 0.16
-    for y in (-7.5, 7.5):
-        shift = across * y
-        _strip("Hanging tape", top + shift + lift, edge + shift + Vector((0, 0, 0.03)), 1.9, tape)
-        _strip("Hanging tape end", top + shift + lift, top - tangent * 4 + shift + lift, 1.9, tape)
-        _strip("Hanging tape end", edge + shift + Vector((0, 0, 0.03)), edge + shift + Vector((4, 0, 0.03)), 1.9, tape)
-    _strip("Hinge tape", hinge + lift + tangent * 1.2, hinge + Vector((0.2, 0, 0.05)), 14, tape)
+            box("Clear plastic edge", tuple(place), shape, rim, 0.03).rotation_euler.y = angle
+        _panel(d, side, kraft, tape)
+    _check_panels(d)
     bpy.context.view_layer.update()
     points = [ghost.matrix_world @ vertex.co for vertex in ghost.data.vertices]
-    print(f"Hanging tapes {free:.2f} cm between the plastic and the box")
-    _check_views(d, points, center, normal, tangent)
-    _check_beam(d, points, center, normal)
+    moved = [point + Vector((d["challenge_shift"], 0, 0)) for point in points]
+    for label, place in (("Start", points), ("Figure 2 cm further in", moved)):
+        print(label)
+        _check_views(d, place, center, normal, tangent)
+        _check_beam(d, place, center, normal)
 
     box("Table", (0, 0, -1.0), (230, 230, 1.6), table, 0.12)
     light((-40, -40, 50), (3, 0, 5), 5200, 30)

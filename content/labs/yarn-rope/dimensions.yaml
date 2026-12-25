@@ -6,3 +6,7 @@ tape_length: 5
 tape_depth: 2.5
 tape_thickness: 0.04
 turns: [0, 5, 10]
+# The rope folded in half after the last trial, wound round itself and tied beside the tape.
+tag_windings: 2.5
+tie_length: 30
+tie_wraps: 2

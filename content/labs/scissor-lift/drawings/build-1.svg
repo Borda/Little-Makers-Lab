@@ -1,40 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut four strips, a deck and five straws</title>
-  <rect x="12" y="12" width="181.5" height="27.5" rx="13.75" fill="#3FA292" stroke="#153449" stroke-width="2.5"/>
-  <path d="M20.2 25.8h11.0M25.8 20.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M97.2 25.8h11.0M102.8 20.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M174.2 25.8h11.0M179.8 20.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <rect x="12" y="44" width="181.5" height="27.5" rx="13.75" fill="#3FA292" stroke="#153449" stroke-width="2.5"/>
-  <path d="M20.2 57.8h11.0M25.8 52.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M97.2 57.8h11.0M102.8 52.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M174.2 57.8h11.0M179.8 52.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <rect x="12" y="76" width="181.5" height="27.5" rx="13.75" fill="#E39A3B" stroke="#153449" stroke-width="2.5"/>
-  <path d="M20.2 89.8h11.0M25.8 84.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M97.2 89.8h11.0M102.8 84.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M174.2 89.8h11.0M179.8 84.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <rect x="12" y="108" width="181.5" height="27.5" rx="13.75" fill="#E39A3B" stroke="#153449" stroke-width="2.5"/>
-  <path d="M20.2 121.8h11.0M25.8 116.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M97.2 121.8h11.0M102.8 116.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <path d="M174.2 121.8h11.0M179.8 116.2v11.0" fill="none" stroke="#153449" stroke-width="2"/>
-  <rect x="12" y="166" width="198" height="88" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="2.5"/>
-  <g data-role="dimension">
-    <path d="M12 266L210 266M12 260L12 272M210 260L210 272" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="111" y="292" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">18 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M222 166L222 254M228 166L216 166M228 254L216 254" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="232" y="219" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">8 cm</text>
-  </g>
-  <rect x="270" y="16" width="110" height="6.6" rx="3" fill="#7CC0E6" stroke="#153449" stroke-width="2"/>
-  <rect x="270" y="34" width="110" height="6.6" rx="3" fill="#7CC0E6" stroke="#153449" stroke-width="2"/>
-  <rect x="270" y="52" width="110" height="6.6" rx="3" fill="#7CC0E6" stroke="#153449" stroke-width="2"/>
-  <rect x="270" y="70" width="110" height="6.6" rx="3" fill="#7CC0E6" stroke="#153449" stroke-width="2"/>
-  <rect x="270" y="88" width="110" height="6.6" rx="3" fill="#7CC0E6" stroke="#153449" stroke-width="2"/>
-  <g data-role="dimension">
-    <path d="M270 110L380 110M270 104L270 116M380 104L380 116" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="325" y="136" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">10 cm</text>
-  </g>
-  <g data-symbol="hands/cut" transform="translate(178 135.5) rotate(180) scale(0.72 0.72)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" stroke-linecap="round" stroke-linejoin="round">
+  <title>Glue the four strips to cardboard, cut them out and cut the straws</title>
+  <rect x="8" y="8" width="155.1" height="23.5" rx="11.75" fill="#3FA292" stroke="#153449" stroke-width="2.4"/>
+  <path d="M14.75 19.75h10M19.75 14.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M80.55 19.75h10M85.55 14.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M146.3 19.75h10M151.3 14.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <rect x="8" y="36" width="155.1" height="23.5" rx="11.75" fill="#3FA292" stroke="#153449" stroke-width="2.4"/>
+  <path d="M14.75 47.75h10M19.75 42.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M80.55 47.75h10M85.55 42.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M146.3 47.75h10M151.3 42.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <rect x="8" y="64" width="155.1" height="23.5" rx="11.75" fill="#E39A3B" stroke="#153449" stroke-width="2.4"/>
+  <path d="M14.75 75.75h10M19.75 70.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M80.55 75.75h10M85.55 70.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M146.3 75.75h10M151.3 70.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <rect x="8" y="92" width="155.1" height="23.5" rx="11.75" fill="#E39A3B" stroke="#153449" stroke-width="2.4"/>
+  <path d="M14.75 103.8h10M19.75 98.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M80.55 103.8h10M85.55 98.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M146.3 103.8h10M151.3 98.75v10" fill="none" stroke="#153449" stroke-width="2"/>
+  <g data-symbol="hands/cut" transform="translate(163 99) rotate(180) scale(0.62 0.62)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -70,4 +52,36 @@
 </g>
 <!-- end hands/cut -->
   </g>
+  <g data-symbol="actions/glue" transform="translate(192 30) scale(0.6 0.6)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
+<path fill="none" d="M11 24L24 11M11 39L39 11M12 53L53 12M25 53L53 25M40 53L53 40" stroke="#3DB574" stroke-width="3.4"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="#FFFFFF"/>
+<path d="M44.4 31.5Q46.5 36 45.3 39A13.5 13.5 0 0 1 22.5 46.5Q33 48.5 39 42.5Q43.2 38 44.4 31.5Z" fill="#CDE6D6"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="none" stroke="#1F6B45"/>
+<path fill="none" d="M23.5 35Q24 31.5 26.4 27.8" stroke="#A9E5C3" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end actions/glue -->
+  </g>
+  <rect x="8" y="150" width="143.82" height="23.97" rx="0" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <path d="M36.76 150v23.97" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M18.07 162h8.629M22.38 157.7v8.629" fill="none" stroke="#153449" stroke-width="1.6"/>
+  <path d="M41.56 150v5.27M51.15 150v5.27M60.73 150v5.27M70.32 150v5.27M79.91 150v5.27M89.5 150v11.5M99.09 150v5.27M108.7 150v11.5M118.3 150v5.27M127.9 150v11.5M137.4 150v5.27M147 150v11.5" fill="none" stroke="#1C62A4" stroke-width="1.8"/>
+  <rect x="262" y="14" width="77" height="8" rx="3" fill="#7DBFEA" stroke="#153449" stroke-width="2"/>
+  <rect x="262" y="30" width="77" height="8" rx="3" fill="#7DBFEA" stroke="#153449" stroke-width="2"/>
+  <rect x="262" y="46" width="77" height="8" rx="3" fill="#7DBFEA" stroke="#153449" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M262 62L339 62M262 56L262 68M339 56L339 68" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="300" y="88" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">55 mm</text>
+  </g>
+  <text data-role="count" x="362" y="40" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">3×</text>
+  <rect x="262" y="112" width="91" height="8" rx="3" fill="#7DBFEA" stroke="#153449" stroke-width="2"/>
+  <rect x="262" y="128" width="91" height="8" rx="3" fill="#7DBFEA" stroke="#153449" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M262 144L353 144M262 138L262 150M353 138L353 150" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="307" y="170" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">65 mm</text>
+  </g>
+  <text data-role="count" x="376" y="132" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">2×</text>
 </svg>

@@ -1,6 +1,6 @@
 """Draw the full-size cutting sheet from the model's tooth profile and fish.
 
-Purpose: Give the child three matching gears and three washers to glue on cardboard and cut out.
+Purpose: Give the child three matching gears to glue on cardboard and a paper strip that spaces their pins.
 Scope: Read nominal centimetres from the isolated lab's out/geometry.json and draw in millimetres. Take every
     tooth and fish from the model. The pictures of the steps are editable SVG files in drawings/ and use the
     same outlines and colours.
@@ -21,7 +21,8 @@ CUT = "#BC3B25"
 # Each gear has its own paper, fish and fish outline colour.
 COLOURS = (("#CDE9FB", "#3F8FD0", "#1F4E86"), ("#FFD9B0", "#F0803C", "#9C2F22"), ("#BFE8CF", "#2C935C", "#1F6B45"))
 CENTRES = ((57, 80), (153, 80), (57, 176))
-WASHERS = ((121, 145), (153, 145), (185, 145))
+# The middle dot of the strip.
+STRIP = (105, 246)
 
 
 def _points(outline: list[tuple[float, float]]) -> str:
@@ -48,10 +49,18 @@ def _gear(d: dict, place: tuple[float, float], colours: tuple[str, str, str]) ->
 
 
 def _sheet(d: dict) -> str:
-    """Place the gears, the washers and the calibration square with cutting gaps between them."""
+    """Place the gears, the spacing strip and the calibration square with cutting gaps between them."""
     art = "".join(_gear(d, place, colours) for place, colours in zip(CENTRES, COLOURS, strict=True))
-    for x, y in WASHERS:
-        art += f'<g transform="translate({x} {y})"><circle r="{10 * d["support_radius"]:g}"/>{_centre(d)}</g>'
+    long, high = (10 * size for size in d["strip"])
+    x, y = STRIP
+    dots = "".join(
+        f'<circle cx="{x + 10 * step * d["centre_spacing"]:g}" cy="{y}" r="1.5" fill="{INK}" stroke="none"/>'
+        for step in (-1, 0, 1)
+    )
+    art += (
+        f'<rect x="{x - long / 2:g}" y="{y - high / 2:g}" width="{long:g}" height="{high:g}"/>'
+        f'<path d="M{x - long / 2 + 1:g} {y}H{x + long / 2 - 1:g}" stroke="{INK}"/>{dots}'
+    )
     return art + (
         f'<rect x="128" y="172" width="50" height="50" stroke="{INK}"/>'
         f'<text x="153" y="199" text-anchor="middle" fill="{BLUE}" stroke="none" '

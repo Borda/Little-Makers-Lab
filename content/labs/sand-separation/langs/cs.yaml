@@ -3,7 +3,7 @@ question: 🔮 Odhadni – Co proklouzne filtrem?
 materials:
   - item: 🏖️ 1 lžička čistého písku
   - item: 🧂 2 lžičky soli a 💧 90 ml vody
-  - item: 🧾 3 kávové filtry a 📄 proužek papíru
+  - item: 🧾 4 kávové filtry, 1 je náhradní, a 📄 proužek papíru
 tools:
   - item: 🥛 6 čirých plastových kelímků
     detail: od 200 ml
@@ -60,5 +60,11 @@ construction:
       "Na proužek papíru napiš A, B, C a zakroužkuj, kde ráno čekáš stopu. Lžičkou kápni z předního A jednu kapku nad A. Lžičku opláchni a oklepej. Stejně kápni B a C. ⏳ Talíř nech do rána v klidu. Mokrá kapka? Počkej do večera. Neochutnávej!",
     ]
 checks:
-  - [Písek je i pod filtrem, "Papír se protrhl, nebo voda přetekla. Vlož nový filtr a přelij vodu znovu a pomaleji."]
-  - [Voda stojí a nekape, "Nadzvedni trychtýř o kousek a zase ho polož. Pořád nic? Vyměň filtr."]
+  - [
+      Písek je i pod filtrem,
+      "Papír se protrhl, nebo voda přetekla. Vodu s pískem vrať do zadního kelímku. Přední vypláchni a oklepej. Vlož nový filtr a přelij vodu znovu a pomaleji.",
+    ]
+  - [
+      Voda stojí a nekape,
+      "Nadzvedni trychtýř o kousek a zase ho polož. Pořád nic? Vodu z filtru vrať do zadního kelímku a vyměň filtr.",
+    ]

@@ -349,7 +349,7 @@
   <path d="M93.76 209 L96.76 209" fill="none" stroke="#1C62A4" stroke-width="0.5" stroke-linecap="round"/>
   <text data-role="measure" x="97.46" y="203.62" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="start" fill="#1C62A4">9 cm</text>
   </g>
-  <!-- Step 6: on each dome add matching blocks one at a time, waiting 3 s after each, up to five. Write the count. -->
+  <!-- Step 6: on each dome add matching blocks one at a time, waiting 3 s after each, up to five. Measure the height before and after. Write the difference in mm. -->
   <rect x="114" y="167" width="55.5" height="47" rx="3" fill="#F0F6F7" stroke="#A3B8C0" stroke-width="0.45"/>
   <g data-symbol="step/6" transform="translate(120.9 173.9) scale(0.226 0.226)">
 <circle r="19" fill="#153449"/><text y="10" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6</text>
@@ -399,6 +399,14 @@
   <path d="M134.18 190.34 L135.18 189.34 L135.18 185.98 L134.18 186.98Z" fill="#2E968B" stroke="#0B5A55" stroke-width="0.4" stroke-linejoin="round"/>
   <path d="M137.32 185.68 L137.32 190.42" fill="none" stroke="#066E69" stroke-width="0.8" stroke-linecap="round"/>
   <path d="M137.32 192.18 L136.11 189.98 L138.53 189.98Z" fill="#066E69"/>
+  <g data-symbol="scene/ruler" transform="translate(118 211.5) rotate(-90) scale(0.075 0.075)">
+<g transform="translate(-4 -0)" stroke-linecap="round" stroke-linejoin="round">
+<rect x="1" y="0" width="206" height="28" rx="1.5" fill="#5FB4EE" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M1.9 23H206.1V26.2Q206.1 27.1 205.2 27.1H2.8Q1.9 27.1 1.9 26.2Z" fill="#3F8FD0"/>
+<path d="M4 0V9M8 0V5M12 0V5M16 0V5M20 0V5M24 0V9M28 0V5M32 0V5M36 0V5M40 0V5M44 0V9M48 0V5M52 0V5M56 0V5M60 0V5M64 0V9M68 0V5M72 0V5M76 0V5M80 0V5M84 0V9M88 0V5M92 0V5M96 0V5M100 0V5M104 0V9M108 0V5M112 0V5M116 0V5M120 0V5M124 0V9M128 0V5M132 0V5M136 0V5M140 0V5M144 0V9M148 0V5M152 0V5M156 0V5M160 0V5M164 0V9M168 0V5M172 0V5M176 0V5M180 0V5M184 0V9M188 0V5M192 0V5M196 0V5M200 0V5M204 0V9" fill="none" stroke="#1F4E86" stroke-width="1.1"/>
+</g>
+<!-- end scene/ruler -->
+</g>
   <text data-role="count" x="128.32" y="191.9" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="end" fill="#153449">1–5×</text>
   <text data-role="measure" x="128.32" y="197.9" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.65" text-anchor="end" fill="#1C62A4">3 s</text>
   <path d="M140.5 187 L156.5 187 L153.8 183.5 L150.7 180 L146.3 180 L143.2 183.5Z" fill="#e9c79d" stroke="#8F4A26" stroke-width="0.45" stroke-linejoin="round"/>

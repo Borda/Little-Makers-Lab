@@ -1,10 +1,11 @@
 """Build the rotating cardboard crane and verify the three landing positions.
 
-Purpose: Model a rotating arm with a folded cab, a freely hanging foam cube and a movable landing tray.
+Purpose: Model a rotating channel arm with a glued cab, a pencil winch, a hanging foam cube and a movable landing tray.
     Also measure the optional tower stacked from a card base, a toilet roll, a card top and a bottle-cap hub.
-Scope: Read centimetres from the studio geometry. Check the holes, compare the square openings with the circular
+Scope: Read centimetres from the studio geometry. Check the folds, the winch, the string length and the holes.
+    Compare the square openings with the circular
     suspension path and check room for a slow vertical descent at the middle mark. Assume the load hangs straight,
-    the arm is rigid and the adult holds the tower still. The scene does not simulate inertia or material strength.
+    the arm is rigid and the tower stands still. The scene does not simulate inertia, friction or material strength.
     The roll tower is checked for the narrowest and widest roll and hidden from the opening render.
 Usage: Run make model rotating-crane or make lab rotating-crane from the repository root.
 Outputs: Add the crane at rest beside the landing line, the tabletop and lighting to the lab and chapter illustration scene.
@@ -27,12 +28,19 @@ MIN_PLATE_RIM = 0.5
 MIN_LEG_ROOM = 0.3
 #: Smallest gap between the raised cube and the landing box rim on the shorter roll tower.
 MIN_RIM_GAP = 0.25
-#: String held above the arm and kept for tape at the cube, matching the card route's allowance.
-LINE_SPARE = 4
+#: String under the tape on the pencil and on the cube.
+LINE_TAPED = 2
+#: Smallest bare pencil on each side of the cab that a child's fingers can turn.
+MIN_HANDLE = 4
+#: Smallest strip of the arm wall above the pencil hole and smallest gap under the wound pencil.
+MIN_WINCH_EDGE = 0.4
+MIN_WINCH_GAP = 0.2
+#: Radius of the split-pin head.
+PIN_HEAD = 0.36
 #: Assumed vertical slack of a split pin closed by hand, used only to report how far the arm can tip.
 PIN_SLACK = 0.1
 #: Angle from the landing line at which the crane waits before the test.
-START = -40 * pi / 180
+START = -56 * pi / 180
 
 
 def _panel(name, left, right, half, z, thickness, hole_x, radius, finish):
@@ -68,9 +76,52 @@ def _panel(name, left, right, half, z, thickness, hole_x, radius, finish):
     obj.data.materials.append(finish)
 
 
+def _hoist_reach(d: dict) -> float:
+    """Return the distance from the pin to the hanging string, which leans on the pin side of its hole."""
+    return d["reach"] - d["line_hole_radius"] + d["line_radius"]
+
+
+def _line_needed(d: dict, descent: float) -> float:
+    """Add up the string from the pencil to the lowered cube, with one turn left on the pencil."""
+    winch_x = d["cab_start"] + d["cab_length"] / 2
+    turn = pi * (d["pencil_diameter"] + 2 * d["line_radius"])
+    slope = hypot(_hoist_reach(d) - winch_x, d["winch_height"])
+    return LINE_TAPED + turn + slope + d["hanging_line"] + descent
+
+
+def _check_winch(d: dict) -> None:
+    """Check the two folded strips, the lap of the cab on the arm and the room round the pencil.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Raises:
+        ValueError: If the folds do not add up, the cab does not lap the arm walls or the pencil has no room.
+
+    Examples:
+        >>> _check_winch(dimensions())  # doctest: +SKIP
+    """
+    check_length("Arm strip", d["arm_width"] + 2 * d["arm_wall"], d["arm_sheet"])
+    check_length("Cab strip", d["arm_width"] + 2 * d["cab_side"], d["cab_sheet"])
+    radius = d["pencil_diameter"] / 2
+    edge = d["arm_wall"] - d["winch_height"] - radius
+    gap = d["winch_height"] - radius - 2 * d["line_radius"] - d["arm_board"]
+    handle = (d["pencil_length"] - d["arm_width"] - 2 * d["cab_board"]) / 2
+    if edge < MIN_WINCH_EDGE or gap < MIN_WINCH_GAP or handle < MIN_HANDLE:
+        raise ValueError("Keep card above the pencil, room for the string under it and an end to turn")
+    if d["cab_side"] <= d["arm_wall"]:
+        raise ValueError("The cab must rise above the arm walls")
+    print(
+        f"Winch: card above the pencil {edge:.2f} cm, gap under the wound string {gap:.2f} cm, "
+        f"handle {handle:.2f} cm per side, cab laps the arm wall by {d['arm_wall']:g} cm."
+    )
+
+
 def _check_fit(d):
     """Distinguish the reachable opening from the nearer and farther positions."""
+    _check_winch(d)
     reach = d["reach"]
+    hoist = _hoist_reach(d)
     tower = d["tower"]
     arm_start = -d["pivot_from_end"]
     arm_end = arm_start + d["arm_length"]
@@ -81,51 +132,55 @@ def _check_fit(d):
         raise ValueError("Both holes need a little play and enough cardboard around the edges")
     if min(arm_end - reach, arm_half_width) <= d["line_hole_radius"]:
         raise ValueError("The cord hole must sit inside the arm")
-    cab_start = d["cab_start"]
-    cab_end = cab_start + d["cab_length"]
-    # Leave room to work the split pin and grip the string with the cab fitted.
-    pin_gap = cab_start - 0.36
-    cord_gap = reach - cab_end - d["line_hole_radius"]
-    tape_room = arm_half_width - d["cab_width"] / 2
-    if pin_gap < 1 or cord_gap < 2 or tape_room < 0.8:
-        raise ValueError("Keep the cab off the pin and cord and leave both feet room for tape")
+    # Leave room to work the split pin and thread the string with the cab fitted.
+    pin_gap = d["cab_start"] - PIN_HEAD
+    cord_gap = reach - d["cab_start"] - d["cab_length"] - d["line_hole_radius"]
+    if pin_gap < 1 or cord_gap < 2:
+        raise ValueError("Keep the cab off the pin and the cord hole")
     half = d["box_inside"] / 2
     cube_radius = d["cube"] / sqrt(2)
     # A slightly wider box is easier to find, but the cube must still miss it at the outer marks.
     wide = d["box_inside_max"] / 2
     near, _, far = d["targets"]
-    if near + wide >= d["reach"] or far - wide <= d["reach"] or near - wide - d["board"] <= tower / 2:
+    if near + wide >= hoist or far - wide <= hoist or near - wide - d["board"] <= tower / 2:
         raise ValueError("The widest box must still miss the cube at the outer marks and clear the tower")
     print(
-        f"Widest box {d['box_inside_max']:g} cm: the cube overlaps its opening by at most "
-        f"{near + wide - reach + d['cube'] / 2:.2f} cm at the outer marks and it clears the tower by "
+        f"Widest box {d['box_inside_max']:g} cm: the cube overlaps its opening by "
+        f"{near + wide - hoist + d['cube'] / 2:.2f} cm at the near mark and "
+        f"{hoist + d['cube'] / 2 - far + wide:.2f} cm at the far mark. The box clears the tower by "
         f"{near - wide - d['board'] - tower / 2:.2f} cm."
     )
-    if half <= cube_radius:
+    lean = reach - hoist
+    if half - lean <= cube_radius:
         raise ValueError("The cube must fit into the centred opening even after turning")
-    tower_clearance = reach - cube_radius - tower / sqrt(2)
+    tower_clearance = hoist - cube_radius - tower / sqrt(2)
     bottom = tower - d["hanging_line"] - d["cube"]
     rim_clearance = bottom - d["box_height"]
     descent = bottom - d["board"] - d["marker_height"]
-    if min(tower_clearance, rim_clearance) <= 0 or d["line_length"] <= d["hanging_line"] + descent + d["board"] + 4:
+    needed = _line_needed(d, descent)
+    if min(tower_clearance, rim_clearance) <= 0 or d["line_length"] < needed:
         raise ValueError("Give the cube room to sweep and enough string to land")
     middle = d["targets"][1]
     if not near - half - d["board"] > tower / 2:
         raise ValueError("The landing box hits the tower")
-    inner_gap = reach - hypot(near + half, half)
-    outer_gap = far - half - reach
+    inner_gap = hoist - hypot(near + half, half)
+    outer_gap = far - half - hoist
     if not (inner_gap > 0 and outer_gap > 0 and middle == reach):
         raise ValueError("Place one opening over the reach and the other two clear of the circle")
     print(
-        f"Reach {reach:g} cm; gaps from the suspension circle: near opening {inner_gap:.2f} cm, "
-        f"far opening {outer_gap:.2f} cm. Centre cube fit: aligned {half - d['cube'] / 2:.2f} cm, "
-        f"diagonal {half - cube_radius:.2f} cm per side."
+        f"Reach {reach:g} cm, string leans {lean:.2f} cm towards the pin; gaps from the suspension circle: near opening {inner_gap:.2f} cm, "
+        f"far opening {outer_gap:.2f} cm. Centre cube fit on the tighter side: aligned "
+        f"{half - lean - d['cube'] / 2:.2f} cm, diagonal {half - lean - cube_radius:.2f} cm."
     )
     print(
         f"Clearances: sweep to tower {tower_clearance:.2f} cm, raised load above rim {rim_clearance:.2f} cm. "
         f"Descent to box floor {descent:.2f} cm. Radial play: pin {pin_play:.2f} cm, cord {line_play:.2f} cm."
     )
-    print(f"Cab clearances: pin {pin_gap:.2f} cm, cord {cord_gap:.2f} cm, tape {tape_room:.2f} cm per side.")
+    turn = pi * (d["pencil_diameter"] + 2 * d["line_radius"])
+    print(
+        f"Cab clearances: pin {pin_gap:.2f} cm, cord hole {cord_gap:.2f} cm. String: {needed:.2f} of "
+        f"{d['line_length']:g} cm needed; {descent / turn:.1f} turns lower the cube to the box floor."
+    )
 
 
 def _check_roll_footprint(d: dict) -> None:
@@ -172,8 +227,8 @@ def _check_cap_hub(d: dict) -> float:
         0.05
     """
     play = d["pivot_hole_radius"] - d["pivot_radius"]
-    margin = d["box_inside"] / 2 - d["cube"] / sqrt(2)
-    if d["board"] + d["cap_wall"] > 2 * d["board"]:
+    margin = d["box_inside"] / 2 - d["cube"] / sqrt(2) - d["reach"] + _hoist_reach(d)
+    if d["arm_board"] + d["cap_wall"] > d["arm_board"] + d["board"]:
         raise ValueError("The split pin must pass no more than the arm and the box lid did")
     if d["cap_height"] - d["cap_wall"] < MIN_LEG_ROOM:
         raise ValueError("Leave room inside the cap to open the split-pin legs")
@@ -243,7 +298,7 @@ def _check_roll_tower(d: dict, parts: dict) -> tuple[float, float, float]:
     bottom = deck - d["hanging_line"] - d["cube"]
     rim_gap = bottom - d["box_height"]
     descent = bottom - d["board"] - d["marker_height"]
-    if rim_gap < MIN_RIM_GAP or d["line_length"] <= d["hanging_line"] + descent + d["board"] + LINE_SPARE:
+    if rim_gap < MIN_RIM_GAP or d["line_length"] < _line_needed(d, descent):
         raise ValueError("Raise the cube above the rim and keep enough string to land on the roll tower")
     return deck, rim_gap, descent
 
@@ -263,7 +318,7 @@ def _check_roll_crane(d: dict, finishes: tuple) -> None:
     """
     _check_roll_footprint(d)
     play = _check_cap_hub(d)
-    cube_reach = d["reach"] - d["cube"] / sqrt(2)
+    cube_reach = _hoist_reach(d) - d["cube"] / sqrt(2)
     plate_corner = d["top_plate"] / sqrt(2)
     base_corner = d["base"] / sqrt(2)
     if cube_reach <= max(plate_corner, base_corner):
@@ -275,7 +330,7 @@ def _check_roll_crane(d: dict, finishes: tuple) -> None:
             f"descent {descent:.2f} cm, top plate rim {(d['top_plate'] - diameter) / 2:.2f} cm."
         )
     widest, narrowest = max(d["roll_diameters"]), min(d["roll_diameters"])
-    margin = d["box_inside"] / 2 - d["cube"] / sqrt(2)
+    margin = d["box_inside"] / 2 - d["cube"] / sqrt(2) - d["reach"] + _hoist_reach(d)
     print(
         f"Roll tower sweep: cube to plate corner {cube_reach - plate_corner:.2f} cm, to base corner "
         f"{cube_reach - base_corner:.2f} cm. Pin play {play:.2f} cm; cap leg room {d['cap_height'] - d['cap_wall']:.2f} cm."
@@ -293,11 +348,97 @@ def _check_roll_crane(d: dict, finishes: tuple) -> None:
     )
 
 
+def _braces(d: dict, deck: float, ink: bpy.types.Material) -> None:
+    """Draw the zigzag braces on the outside of both arm walls, clear of the cab."""
+    low, high = 0.35, d["arm_wall"] - 0.35
+    end = d["arm_length"] - d["pivot_from_end"]
+    for start, stop, count in ((0.3 - d["pivot_from_end"], d["cab_start"] - 0.3, 4), (6.3, end - 0.3, 8)):
+        step = (stop - start) / count
+        for i in range(count):
+            z0, z1 = (low, high) if i % 2 == 0 else (high, low)
+            for side in (-1, 1):
+                centre = (start + step * (i + 0.5), side * d["arm_width"] / 2, deck + (z0 + z1) / 2)
+                stroke = box("Brace ink", centre, (hypot(step, z1 - z0), 0.012, 0.16), ink, 0)
+                stroke.rotation_euler.y = -atan2(z1 - z0, step)
+
+
+def _arm(d: dict, deck: float, finish: bpy.types.Material, ink: bpy.types.Material) -> None:
+    """Fold the arm strip into a channel that opens upwards."""
+    board, half, wall, reach = d["arm_board"], d["arm_width"] / 2, d["arm_wall"], d["reach"]
+    left = -d["pivot_from_end"]
+    right = left + d["arm_length"]
+    join = reach / 2
+    base_z = deck + board / 2
+    _panel("Pivot half of arm", left, join, half, base_z, board, 0, d["pivot_hole_radius"], finish)
+    _panel("Line half of arm", join, right, half, base_z, board, reach, d["line_hole_radius"], finish)
+    for side in (-1, 1):
+        centre = ((left + right) / 2, side * (half - board / 2), deck + wall / 2)
+        part = box("Arm wall", centre, (d["arm_length"], board, wall), finish, 0.018)
+        check_length("Arm wall height", mesh_bounds(part)[2][1] - deck, wall)
+    _braces(d, deck, ink)
+
+
+def _cab(d: dict, deck: float, finish: bpy.types.Material, ink: bpy.types.Material) -> None:
+    """Stand the folded cab outside the arm walls."""
+    length, height, board = d["cab_length"], d["cab_side"], d["cab_board"]
+    x = d["cab_start"] + length / 2
+    outer = d["arm_width"] / 2 + board
+    box("Folded cab roof", (x, 0, deck + height + board / 2), (length, 2 * outer, board), finish, 0.023)
+    for side in (-1, 1):
+        box("Cab side", (x, side * (outer - board / 2), deck + height / 2), (length, board, height), finish, 0.019)
+        box("Window ink", (x, side * outer, deck + 3.5), (2.6, 0.012, 1.8), ink, 0.005)
+
+
+def _winch(d: dict, deck: float, wood: bpy.types.Material, lead: bpy.types.Material, tape: bpy.types.Material) -> tuple:
+    """Push the pencil through the cab and return the centre of its axis."""
+    x, z = d["cab_start"] + d["cab_length"] / 2, deck + d["winch_height"]
+    parts = [smooth_cylinder("Winch pencil", (x, 0, z), d["pencil_diameter"] / 2, d["pencil_length"], wood, sides=6)]
+    for face in parts[0].data.polygons:
+        face.use_smooth = False
+    parts.append(smooth_cylinder("Pencil lead", (x, 0, z), 0.1, d["pencil_length"] + 0.02, lead, sides=24))
+    outer = d["arm_width"] / 2 + d["cab_board"]
+    for side in (-1, 1):
+        collar = (x, side * (outer + 0.55), z)
+        parts.append(smooth_cylinder("Tape collar", collar, d["pencil_diameter"] / 2 + 0.06, 1, tape, sides=32))
+    for part in parts:
+        part.rotation_euler.x = pi / 2
+    return x, z
+
+
+def _hoist_line(d: dict, start: tuple, deck: float, load_top: float, finish: bpy.types.Material) -> None:
+    """Run the taut string from the pencil to its hole and down to the cube."""
+    radius = d["line_radius"]
+    around = d["pencil_diameter"] / 2 + radius
+    coil = smooth_cylinder("Wound string", (start[0], 0, start[1]), around + radius, 0.7, finish, sides=32)
+    coil.rotation_euler.x = pi / 2
+    curve = bpy.data.curves.new("Lift line", "CURVE")
+    curve.dimensions = "3D"
+    curve.bevel_depth = radius
+    curve.bevel_resolution = 4
+    curve.use_fill_caps = True
+    hoist = _hoist_reach(d)
+    rim = deck + d["arm_board"] + radius
+    path = [
+        (start[0], 0, start[1] + around),
+        (hoist - 0.25, 0, rim + 0.04),
+        (hoist - 0.07, 0, rim - 0.02),
+        (hoist, 0, rim - 0.12),
+        (hoist, 0, load_top),
+    ]
+    spline = curve.splines.new("POLY")
+    spline.points.add(len(path) - 1)
+    for point, position in zip(spline.points, path):
+        point.co = (*position, 1)
+    line = bpy.data.objects.new("Suspension cord", curve)
+    bpy.context.collection.objects.link(line)
+    line.data.materials.append(finish)
+
+
 def assemble() -> None:
-    """Turn the arm aside and rest the cube on the table, so the picture does not give away the landing mark."""
+    """Turn the arm aside and hang the cube over the table, so the picture does not give away the landing mark."""
     d = dimensions()
     _check_fit(d)
-    tower, board, reach = d["tower"], d["board"], d["reach"]
+    tower, board = d["tower"], d["board"]
     kraft = material("Reused kraft packaging", (0.62, 0.39, 0.22), (15, 15, 27), 0.017)
     uncoated = material("Cardboard landing box", (0.64, 0.40, 0.20), (12, 14, 30), 0.020)
     arm_finish = material("Amber arm", (0.92, 0.48, 0.046), (12, 15, 32), 0.015)
@@ -312,63 +453,33 @@ def assemble() -> None:
         box("Tower end", (0, side * offset, wall_height / 2), (tower - 2 * board, board, wall_height), kraft, 0.04)
     _panel("Drilled lid", -tower / 2, tower / 2, tower / 2, tower - board / 2, board, 0, d["pivot_hole_radius"], kraft)
     fixed = set(bpy.context.scene.objects)
-    left = -d["pivot_from_end"]
-    right = left + d["arm_length"]
-    arm_z = tower + board / 2
-    join = reach / 2
-    _panel("Pivot half of arm", left, join, d["arm_width"] / 2, arm_z, board, 0, d["pivot_hole_radius"], arm_finish)
-    _panel("Line half of arm", join, right, d["arm_width"] / 2, arm_z, board, reach, d["line_hole_radius"], arm_finish)
-    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=0.36, depth=0.12, location=(0, 0, tower + board + 0.06))
+    window = material("Blue marker windows", (0.06, 0.21, 0.28), (12, 14, 14), 0.003)
+    _arm(d, tower, arm_finish, material("Dark marker braces", (0.03, 0.06, 0.12), (12, 14, 14), 0.003))
+    deck = tower + d["arm_board"]
+    bpy.ops.mesh.primitive_cylinder_add(vertices=48, radius=PIN_HEAD, depth=0.12, location=(0, 0, deck + 0.06))
     bpy.context.object.name = "Split pin head"
     bpy.context.object.data.materials.append(brass)
     bpy.ops.mesh.primitive_cylinder_add(
-        vertices=32, radius=d["pivot_radius"], depth=2 * board + 0.2, location=(0, 0, tower - 0.1)
+        vertices=32, radius=d["pivot_radius"], depth=2 * board, location=(0, 0, deck - board)
     )
     bpy.context.object.name = "Pivot shaft"
     bpy.context.object.data.materials.append(brass)
-    deck = tower + board
-    length, width, height, thickness = (d[key] for key in ("cab_length", "cab_width", "cab_height", "cab_board"))
-    cab_x = d["cab_start"] + length / 2
-    cab_card = material("Light kraft card", (0.76, 0.54, 0.31), (15, 16, 24), 0.01)
-    window = material("Blue marker windows", (0.06, 0.21, 0.28), (12, 14, 14), 0.003)
-    box("Folded cab roof", (cab_x, 0, deck + height - thickness / 2), (length, width, thickness), cab_card, 0.023)
-    for side in (-1, 1):
-        wall_y = side * (width - thickness) / 2
-        wall_height = height - thickness
-        box("Cab side", (cab_x, wall_y, deck + wall_height / 2), (length, thickness, wall_height), cab_card, 0.019)
-        box("Window ink", (cab_x + 0.27, side * width / 2, deck + height * 0.64), (1.65, 0.012, 1.05), window, 0.005)
-        box("Tape at cab foot", (cab_x, side * width / 2, deck + 0.014), (length - 0.3, 0.65, 0.028), tape, 0.006)
+    _cab(d, tower, material("Light kraft card", (0.76, 0.54, 0.31), (15, 16, 24), 0.01), window)
+    wood = material("Painted pencil", (0.03, 0.24, 0.42), (14, 14, 14), 0.002, 0.35, finish="plastic")
+    lead = material("Pencil lead", (0.02, 0.02, 0.025), (20, 20, 20), 0.001, finish="plastic")
+    axis = _winch(d, tower, wood, lead, tape)
 
-    top = d["cube"]
-    box("Foam load", (reach, 0, top - d["cube"] / 2), (d["cube"],) * 3, foam, 0.15)
-    box("Line attachment tape", (reach, 0, top + 0.02), (1.25, 1.65, 0.04), tape, 0.018)
-
-    curve = bpy.data.curves.new("Lift line and grip", "CURVE")
-    curve.dimensions = "3D"
-    curve.bevel_depth = d["line_radius"]
-    curve.bevel_resolution = 4
-    curve.use_fill_caps = True
-    spline = curve.splines.new("BEZIER")
-    # The slack lies on the arm towards the cab and ends in the tape that keeps it from slipping through.
-    lie = deck + d["line_radius"]
-    path = [
-        (reach, 0, top),
-        (reach, 0, tower),
-        (reach - 0.3, 0.1, lie + 0.25),
-        (reach - 1.6, 0.9, lie),
-        (reach - 4.2, -0.8, lie),
-        (reach - 6.6, 0.7, lie),
-        (reach - 8, 0.2, lie),
-    ]
-    spline.bezier_points.add(len(path) - 1)
-    for point, position in zip(spline.bezier_points, path):
-        point.co = position
-        point.handle_left_type = "AUTO"
-        point.handle_right_type = "AUTO"
-    line = bpy.data.objects.new("Suspension cord", curve)
-    bpy.context.collection.objects.link(line)
-    line.data.materials.append(line_finish)
-    box("Tape flag", (reach - 8, 0.2, lie), (0.9, 1.2, 0.1), tape, 0.02)
+    hoist = _hoist_reach(d)
+    bottom = tower - d["hanging_line"] - d["cube"]
+    top = bottom + d["cube"]
+    box("Foam load", (hoist, 0, top - d["cube"] / 2), (d["cube"],) * 3, foam, 0.15)
+    smooth_cylinder(
+        "Coin", (hoist, 0, top + d["coin_thickness"] / 2), d["coin_diameter"] / 2, d["coin_thickness"], brass, sides=48
+    )
+    cover = top + d["coin_thickness"] + 0.02
+    box("Line attachment tape", (hoist, 0, cover), (2.8, 0.9, 0.04), tape, 0.018)
+    box("Line attachment tape", (hoist, 0, cover + 0.02), (0.9, 2.8, 0.04), tape, 0.018)
+    _hoist_line(d, axis, tower, cover, line_finish)
     turn = Matrix.Rotation(START, 4, "Z")
     bpy.context.view_layer.update()
     for part in set(bpy.context.scene.objects) - fixed:

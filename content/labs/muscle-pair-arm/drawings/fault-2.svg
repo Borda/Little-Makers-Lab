@@ -1,21 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" stroke-linecap="round" stroke-linejoin="round">
-  <title>The arm turns together with the forearm</title>
-  <rect x="0" y="0" width="360" height="190" rx="10" fill="#E6D3B8"/>
-  <rect x="8" y="6" width="344" height="178" rx="2" fill="#FFFFFF"/>
-  <g transform="translate(176 95)">
-    <circle cx="126" cy="-36" r="3.84" fill="#153449"/>
-    <circle cx="126" cy="0" r="3.84" fill="#153449"/>
-    <circle cx="126" cy="36" r="3.84" fill="#153449"/>
-    <g transform="translate(0 0) rotate(-14)">
-      <rect x="-120" y="-24" width="144" height="48" rx="2" fill="#D9A873" stroke="#8F4A26" stroke-width="2.5"/>
-    </g>
-    <g transform="translate(0 0) rotate(-14)">
-      <rect x="-24" y="-24" width="144" height="48" rx="2" fill="#8CCBA3" stroke="#1F6B45" stroke-width="2.5"/>
-      <path d="M79.2 0H116.4M105.6 -9L116.4 0L105.6 9" fill="none" stroke="#153449" stroke-width="2.6"/>
-    </g>
-    <circle cx="0" cy="0" r="6.6" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    <g transform="translate(-116 46) rotate(28)">
-      <rect x="-8.5" y="-31" width="17" height="62" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    </g>
+  <title>The board rocks on the bent legs of the pin</title>
+  <rect x="0" y="0" width="360" height="190" rx="10" fill="#EFF6F9"/>
+  <rect x="14" y="150" width="332" height="9" rx="2" fill="#B9CDD5"/>
+  <g transform="translate(180 130.5) rotate(7)">
+    <rect x="-150" y="-10" width="300" height="10" rx="1" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+    <rect x="-118" y="-17" width="132" height="6" rx="1" fill="#8CCBA3" stroke="#1F6B45" stroke-width="2"/>
+    <rect x="-14" y="-24" width="120" height="6" rx="1" fill="#FFF9EC" stroke="#8F4A26" stroke-width="2"/>
+    <rect x="-8" y="-30" width="16" height="6" rx="2" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M-2 0L-13 17M2 0L13 17" fill="none" stroke="#8A5A12" stroke-width="5"/>
+    <path d="M-2 0L-13 17M2 0L13 17" fill="none" stroke="#FAC151" stroke-width="2"/>
   </g>
+  <path d="M30 74L30 48M23.79 57.08L30 48L36.21 57.08" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M330 112L330 134M336.2 124.9L330 134L323.8 124.9" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

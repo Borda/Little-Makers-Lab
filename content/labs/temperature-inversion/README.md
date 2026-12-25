@@ -6,7 +6,7 @@ Turn a small table of made-up temperatures into three balloon flights. At each h
 
 - The opening shows the table of flights on a 16 × 9 cm card with a 12.4 × 7.25 cm grid. Four heights from 0 to 300 m are evenly spaced in 100 m steps. The model calculates and checks the displayed flights. A has no inversion, B rises 4 °C across 0–200 m, and C rises 2 °C across 100–300 m. Two warming sections in a row count as one.
 - The child's graph uses 5 mm squares. One square across is 1 °C and one height is every second square. The start line is 4 cm long and stands 3 cm from the left edge. The longest bar is 14 squares, or 7 cm. Three graphs with gaps of 4 squares take 16 cm of the 29.7 cm sheet and leave room for the invented flight.
-- The drawn example uses 11, 9, 12 and 10 °C from the ground up, which matches none of the three flights.
+- The drawn example uses 11, 9, 12 and 10 °C from the ground up, which matches none of the three flights. Both instruction pages say so.
 - Estimated materials cost CZK 0–10 for paper. No outdoor measurement is required. Printed usability and the family trial are pending.
 
 ## 🔬 Checked science
@@ -18,6 +18,7 @@ Turn a small table of made-up temperatures into three balloon flights. At each h
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 2 and building step 3.
 - **v3.0** — Add a simpler start and a link to *Cold air wedge*. Set the suggested age to 7–12 instead of 8–12. Set the time to 25 minutes instead of 15. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Temperature inversion* and revise the trial instructions.
 - **v1.1** — Set out both graph scales and record the height interval and temperature rise for each profile.

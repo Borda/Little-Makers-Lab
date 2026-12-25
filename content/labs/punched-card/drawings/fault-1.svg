@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 104" stroke-linecap="round" stroke-linejoin="round">
-  <title>Seen from the end: the card bulges because the folds are too tight</title>
+  <title>Seen from above: the card is too wide for the slot and bulges</title>
   <rect x="0" y="0" width="240" height="104" rx="10" fill="#EFF6F9"/>
-  <path d="M44 48Q120 112 196 48" fill="none" stroke="#8F4A26" stroke-width="8"/>
-  <path d="M44 48Q120 112 196 48" fill="none" stroke="#E8B480" stroke-width="5"/>
-  <path d="M58 60H38V30H202V60H182" fill="none" stroke="#0B5A55" stroke-width="11"/>
-  <path d="M58 60H38V30H202V60H182" fill="none" stroke="#3E9F96" stroke-width="7.5"/>
+  <rect x="28" y="34" width="26" height="40" rx="0" fill="#D9B07A" stroke="#8F4A26" stroke-width="1.8"/>
+  <rect x="186" y="34" width="26" height="40" rx="0" fill="#D9B07A" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M55 42Q120 98 185 42" fill="none" stroke="#8F4A26" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M56 42.5Q120 97.5 184 42.5" fill="none" stroke="#E8B480" stroke-width="4.6" stroke-linecap="butt"/>
+  <rect x="28" y="25" width="184" height="9" rx="0" fill="#3E9F96" stroke="#0B5A55" stroke-width="1.8"/>
+  <rect x="28" y="74" width="184" height="9" rx="0" fill="#3E9F96" stroke="#0B5A55" stroke-width="1.8"/>
 </svg>

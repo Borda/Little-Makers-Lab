@@ -1,23 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut a strip and draw a line across it</title>
-  <rect x="88" y="50" width="218.4" height="150" rx="0" fill="#FFF4C9" stroke="#8A5A12" stroke-width="2.4"/>
-  <rect x="88" y="50" width="187.2" height="62.4" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
-  <rect x="89.2" y="103.4" width="184.8" height="8" rx="0" fill="#DE9F2F"/>
-  <path d="M119.2 50V112.4" fill="none" stroke="#153449" stroke-width="2.4"/>
-  <path d="M88 112.4H275.2V50" fill="none" stroke="#BC3B25" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cut a wing 22 by 6 cm from card and draw a line 7 cm from one end</title>
+  <path d="M94.0 46.0L355.4 46.0L355.4 213.2L94.0 213.2Z" fill="#FFF3C9" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M94.0 46.0L287.6 46.0L287.6 98.8L94.0 98.8Z" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <path d="M287.6 46.0L287.6 98.8L94.0 98.8" fill="none" stroke="#BC3B25" stroke-width="3"/>
+  <path d="M155.6 46.0L155.6 98.8" fill="none" stroke="#153449" stroke-width="2.6"/>
   <g data-role="dimension">
-    <path d="M88 37L275.2 37M88 31L88 43M275.2 31L275.2 43" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="181.6" y="29" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">18 cm</text>
+    <path d="M94 33L287.6 33M94 27L94 39M287.6 27L287.6 39" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="190.8" y="25" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">22 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M74 50L74 112.4M80 50L68 50M80 112.4L68 112.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="66" y="91" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
+    <path d="M81 46L81 98.8M87 46L75 46M87 98.8L75 98.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="74" y="82.4" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">6 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M88 126.4L119.2 126.4M88 120.4L88 132.4M119.2 120.4L119.2 132.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="131.2" y="136.4" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+    <path d="M94 112.8L155.6 112.8M94 106.8L94 118.8M155.6 106.8L155.6 118.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="124.8" y="142.8" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="28">7 cm</text>
   </g>
-  <g data-symbol="hands/cut" transform="translate(233.6 112.4) rotate(0) scale(-1 1)">
+  <g data-symbol="hands/cut" transform="translate(221.6 98.8) scale(-0.95 0.95)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>

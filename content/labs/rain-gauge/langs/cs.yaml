@@ -5,23 +5,25 @@ materials:
     detail: Ø asi 8 cm
   - item: 🟨 Papírová páska
     detail: šířka asi 2 cm
+  - item: 🟨 Průhledná balicí páska
+    detail: šířka 5 cm
   - item: 💧 Voda
     detail: asi 300 ml
+  - item: 🪵 Tyčka 30 cm a 🧶 provázek
+    detail: 2 × 50 cm
 tools:
   - item: 🫗 Odměrka na 25 a 50 ml
     detail: (nebo 10 lžiček po 5 ml)
   - item: 📏 Pravítko, 🖊️ fix, ✂️ nůžky
-  - item: 🪨 Kameny
-    detail: několik větších, na pokus v dešti
 steps:
-  - 🧑 Dospělý uřízne lahev ve výšce 11 cm a řez přelepí. Ty nalep na bok svisle 8 cm pásky.
+  - 🧑 Dospělý uřízne lahev ve výšce 13 cm a oba řezy přelepí. Ty nalep na bok svisle 8 cm papírové pásky.
   - Nalij vodu, až zmizí hrbolky na dně. Klidnou hladinu označ na pásce čárkou a nulou.
   - Zapiš do tabulky tři tipy v mm. Přilij první dávku 50 ml a z boku označ klidnou hladinu. Stejně přilij druhou a třetí.
   - 📏 Od nuly nahoru změř tři mezery mezi sousedními čárkami. Zapiš je v mm. ✅ Vyšly ti tipy?
 rows: [Dávka, Tip (mm), Mezera (mm)]
 variants: [První, Druhá, Třetí]
 reason: Mezery jsou skoro stejné. Lahev je tu všude stejně široká, a tak stejná dávka utvoří stejně vysokou vrstvu. V úzkém hrdle by vystoupala výš. I déšť měříme výškou vody v mm.
-help: Uřízněte lahev a celý řez přelepte páskou i dovnitř. Rozlitou vodu hned utřete.
+help: Uřízněte lahev. Oba řezy celé přelepte i zevnitř. Rozlitou vodu hned utřete.
 easier: Přilij jednu dávku a ukaž na pásce, kam voda vystoupala.
 next: Déšť už změříš. Kolik vody se ale schovává ve sněhu?
 challenges:
@@ -31,19 +33,19 @@ how: 🛠️ Připrav srážkoměr
 why: 💡 Pochop rysky
 test: 🧪 Porovnej mezery
 improve: 🚀 Vylepši stupnici
-gap: Jedna dávka vody
+gap: Díl se stupnicí
 construction:
   - [
       "Nech uříznout lahev",
-      "Najdi, kde má lahev rovné a hladké boky. 🧑 Dospělý ji tam uřízne ve výšce 11 cm. Spodní část bude srážkoměr.",
+      "Najdi, kde má lahev rovné a hladké boky. 🧑 Dospělý ji tam uřízne ve výšce 13 cm. Spodní díl bude mít stupnici, horní bude trychtýř. Víčko odlož.",
     ]
   - [
-      "Nech zakrýt řez",
-      "🧑 Dospělý nalepí pásku kolem okraje tak, aby půlka přečnívala. Pak ji přehne dovnitř. Řez musí zmizet celý.",
+      "Nech zakrýt řezy",
+      "🧑 Dospělý nalepí průhlednou pásku kolem okraje tak, aby půlka přečnívala. Pak ji přehne dovnitř. Stejně zakryje řez horního dílu. Oba řezy musí zmizet celé.",
     ]
   - [
       "Nalep stupnici",
-      "Ustřihni 8 cm pásky. Nalep ji svisle na suchý bok, asi 1 cm nad stolem. Lahev drž a pásku uhlaď prstem shora dolů.",
+      "Ustřihni 8 cm papírové pásky. Nalep ji svisle na suchý bok, asi 1 cm nad stolem. Lahev drž a pásku uhlaď prstem shora dolů.",
     ]
   - [
       "Schovej hrbolky",
@@ -51,11 +53,15 @@ construction:
     ]
   - [
       "Vyznač nulu",
-      "⏳ Počkej, až se voda přestane houpat. Dřepni si, ať máš oči ve výšce hladiny. Přesně tam udělej na pásce čárku. Nad ni napiš nulu.",
+      "⏳ Počkej, až se voda přestane houpat. Dřepni si, ať máš oči ve výšce hladiny. Přesně tam udělej na pásce čárku. Nad ni napiš nulu. Zapiš tipy a třikrát přilij 50 ml. Po každé dávce udělej další čárku.",
+    ]
+  - [
+      "Schovej stupnici před deštěm",
+      "Po pokusu odlij vodu k nule. Ke každé čárce připiš, kolik mm je od nuly. Bok utři a celou stupnici přelep průhlednou páskou. Horní díl obrať hrdlem dolů a zasuň ho, dokud se nezastaví. Spoj oba díly dvěma kousky průhledné pásky.",
     ]
   - [
       "Změř opravdový déšť",
-      "Po pokusu odlij vodu k nule. 🧑 S dospělým postav srážkoměr na rovnou zem, daleko od stromů a střech. Zapři ho kameny z obou stran. Hned po dešti změř mm od nuly k hladině. Když slyšíš hrom, zůstaň doma.",
+      "🧑 S dospělým zatlač tyčku do půlky do rovné země, daleko od stromů a střech. Postav k ní srážkoměr a nad stupnicí ho dvakrát přivaž. Hladina má být u nuly. Hned po dešti si dřepni a změř mm od nuly k hladině. Když slyšíš hrom, zůstaň doma.",
     ]
 checks:
   - ["Hrbolky čouhají z vody", "Přilij vodu, až zmizí i nejvyšší hrbolek. Teprve potom označ nulu."]

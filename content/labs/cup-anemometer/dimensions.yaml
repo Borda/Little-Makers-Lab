@@ -1,18 +1,30 @@
 # Centimetres. Four cup axes follow the same tangent around the centre.
 arm_length: 20
-arm_width: 2
+arm_width: 3
 arm_thickness: 0.3
 cup_radius: 2.5
 cup_foot_radius: 1.8
 cup_depth: 5
 cup_wall: 0.07
 cup_offset: 8
-pencil_height: 14
-pencil_diameter: 0.72
-eraser_height: 0.9
-pin_length: 1.5
-pin_diameter: 0.075
-pin_bore: 0.12
-head_slack: 0.1
-stand_size: [10, 8, 2.2]
-rim_from_arm_centre: 0.9
+rim_from_arm_centre: 1.4
+tape_width: 1.5
+# Pen cap that carries the cross. Its closed end rests on the blunt end of the skewer.
+pen_cap_length: 4.5
+pen_cap_depth: 4.2
+pen_cap_diameter: 1.1
+pen_cap_bore: 0.9
+# Stand: a 0.5 l bottle full of small stones, skewer through a hole in its lid.
+skewer_length: 30
+skewer_diameter: 0.3
+bottle_height: 22
+bottle_radius: 3.25
+bottle_foot_radius: 2.6
+lid_radius: 1.5
+lid_height: 1.5
+lid_hole: 0.35
+# Grams, estimated from paper and card weights.
+mass_arm: 3
+mass_cup: 2.5
+mass_pen_cap: 2
+mass_stand: 750

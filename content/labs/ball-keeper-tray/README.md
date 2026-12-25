@@ -23,6 +23,7 @@ Run `make model ball-keeper-tray` from the repository root. The model checks an 
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *The ball keeper* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [UTHealth Houston, Neuroscience Online, Section 3, Chapter 1](https://nba.uth.tmc.edu/neuroscience/m/s3/chapter01.html): "By comparing desired activity with actual activity, sensory feedback allows for corrections in movements as they take place". Fetched 2026-12-24.

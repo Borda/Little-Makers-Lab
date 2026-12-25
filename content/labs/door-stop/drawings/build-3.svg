@@ -1,17 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 218" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut a door 12 cm by 7 cm from thin card</title>
-  <rect x="100" y="24" width="240" height="140" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="3"/>
-  <path d="M340 24v140H100l5 -5H335V24Z" fill="#C98B55"/>
-  <rect x="100" y="24" width="240" height="140" rx="0" fill="none" stroke="#8F4A26" stroke-width="3"/>
-  <g data-role="dimension">
-    <path d="M100 180L340 180M100 174L100 186M340 174L340 186" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="220" y="211" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">12 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M86 24L86 164M92 24L80 24M92 164L80 164" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="42" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">7 cm</text>
-  </g>
-  <g data-symbol="hands/cut" transform="translate(338 74) rotate(90) scale(0.8 0.8)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 248" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cut the right and the upper line and leave the left line whole</title>
+  <path d="M66.0 190.0L313.0 190.0L313.0 34.0L305.3 32.2L297.6 31.5L289.8 32.2L282.1 34.0L274.4 35.8L266.7 36.5L259.0 35.8L251.2 34.0L243.5 32.2L235.8 31.5L228.1 32.2L220.4 34.0L212.7 35.8L204.9 36.5L197.2 35.8L189.5 34.0L181.8 32.2L174.1 31.5L166.3 32.2L158.6 34.0L150.9 35.8L143.2 36.5L135.5 35.8L127.8 34.0L120.0 32.2L112.3 31.5L104.6 32.2L96.9 34.0L89.2 35.8L81.4 36.5L73.7 35.8L66.0 34.0Z" fill="#E9C08A"/>
+  <path d="M66.0 34.0L66.0 190.0L313.0 190.0L313.0 34.0" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M66.0 34.0L73.7 35.8L81.4 36.5L89.2 35.8L96.9 34.0L104.6 32.2L112.3 31.5L120.0 32.2L127.8 34.0L135.5 35.8L143.2 36.5L150.9 35.8L158.6 34.0L166.3 32.2L174.1 31.5L181.8 32.2L189.5 34.0L197.2 35.8L204.9 36.5L212.7 35.8L220.4 34.0L228.1 32.2L235.8 31.5L243.5 32.2L251.2 34.0L259.0 35.8L266.7 36.5L274.4 35.8L282.1 34.0L289.8 32.2L297.6 31.5L305.3 32.2L313.0 34.0" fill="none" stroke="#4A6273" stroke-width="1.4"/>
+  <path d="M66.0 193.2L313.0 193.2" fill="none" stroke="#6B4630" stroke-width="4"/>
+  <path d="M105.00 190.00L105.00 180.25M105.00 173.75L105.00 164.00M105.00 157.50L105.00 147.75M105.00 141.25L105.00 131.50M105.00 125.00L105.00 115.25M105.00 108.75L105.00 99.00" fill="none" stroke="#153449" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M261.0 190.0L261.0 99.0L105.0 99.0" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <g data-symbol="hands/cut" transform="translate(261 161.4) rotate(-90) scale(0.8 0.8)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -47,4 +42,6 @@
 </g>
 <!-- end hands/cut -->
   </g>
+  <path d="M248 170.5L248 117.2M241.8 126.3L248 117.2L254.2 126.3" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <path d="M235 112L144 112M153.1 118.2L144 112L153.1 105.8" fill="none" stroke="#BC3B25" stroke-width="4"/>
 </svg>

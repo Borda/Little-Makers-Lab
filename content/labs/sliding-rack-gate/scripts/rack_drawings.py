@@ -1,6 +1,6 @@
 """Draw the full-size template of the rack gate from the checked tooth geometry.
 
-Purpose: Keep the printed gate, both wheels and gauge G identical to the measured model.
+Purpose: Keep the printed rack, both wheels and gauge G identical to the measured model.
 Scope: Source dimensions are in centimetres and converted to millimetres for SVG output. The other drawings are edited by hand.
 Usage: Run make lab sliding-rack-gate.
 Outputs: Write the A4 sheet in drawings/generated.
@@ -58,24 +58,24 @@ def wheel(d: Dimensions, teeth: int, fill: str) -> str:
 def gauge(d: Dimensions) -> str:
     """Draw gauge G.
 
-    Its lower edge meets the rail and its right edge marks the start of the gate.
+    Its upper edge meets the rail and its right edge marks the start of the rack.
     """
     half = 10 * d["pitch"]
-    top, bottom = -10 * d["gauge_top"], -10 * d["rack_back"]
+    top, bottom = 10 * d["rack_back"], 10 * d["gauge_top"]
     dots = "".join(
-        f'<circle cy="{-10 * teeth * d["pitch"] / (2 * pi):.3f}" r="1" fill="{INK}" stroke="none"/>\n'
+        f'<circle cy="{10 * teeth * d["pitch"] / (2 * pi):.3f}" r="1" fill="{INK}" stroke="none"/>\n'
         for teeth in d["wheels"]
     )
-    return rect(-half, top, 2 * half, bottom - top, CREAM, CUT) + dots + label(0, 8, "G")
+    return rect(-half, top, 2 * half, bottom - top, CREAM, CUT) + dots + label(0, -8, "G")
 
 
 def draw(d: Dimensions) -> None:
-    """Lay out the gate, both wheels, gauge G and the calibration square on one A4 sheet."""
+    """Lay out the rack, both wheels, gauge G and the calibration square on one A4 sheet."""
     groups = [
         ("translate(190 11) rotate(90)", polygon(rack(d), GOLD)),
         ("translate(49 67)", wheel(d, 12, BLUE)),
         ("translate(50 145)", wheel(d, 16, GREEN)),
-        ("translate(122 96)", gauge(d)),
+        ("translate(122 92)", gauge(d)),
         ("translate(25 205)", rect(0, 0, 50, 50, "none", INK) + label(25, 28, "5 × 5 cm")),
     ]
     body = "".join(f'<g transform="{place}">\n{part}</g>\n' for place, part in groups)

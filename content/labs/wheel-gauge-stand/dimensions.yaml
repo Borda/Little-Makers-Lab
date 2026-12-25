@@ -6,7 +6,8 @@ wheel_thickness: 0.1
 hole_radius: 0.15
 axle_radius: 0.15
 axle_length: 18
-clay_radius: 0.8
+# Side and thickness of a square glued from two pieces of corrugated cardboard.
+collar: [2.5, 0.6]
 notch_height: 10
 notch_half_width: 1.5
 box: [5, 6, 12]
@@ -14,4 +15,7 @@ box_wall: 0.1
 box_gap: 12
 gauge: [3, 8]
 gauge_foot: 3
-gauge_gap: 0.6
+gauge_side: 1.2
+# One pencil width from the middle line under the wheel.
+gauge_gap: 0.7
+base: [25, 15, 0.3]

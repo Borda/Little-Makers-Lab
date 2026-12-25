@@ -1,22 +1,30 @@
 # Centimetres. The figure lies around the origin. The open face of the box points toward negative X, where the child sits.
-box_front: 3.5
+box_front: -4.4
 box_depth: 11
 box_width: 30
 box_height: 18
+# Two square side panels meet the floor and the back wall in this corner. Their diagonal slits set the tilt.
+corner_x: 6.5
+panel_size: 10.5
+panel_flap: 2.5
+panel_thickness: 0.15
+panel_gap: 17
+slit_stop: 2
+slit_width: 0.3
 lid_size: 18
 lid_tilt: 45
-hinge_inset: 2
-hanger_free: 12
 figure_length: 5
 figure_width: 4
+# One dark sheet is folded in half for the floor and the back wall. The screen strip comes from the other sheet.
 card_length: 29.7
 card_width: 21
-screen_x: -8.5
-screen_height: 5
+screen_x: -4.35
+screen_height: 3.5
 screen_foot: 2
-viewer_x: -30
+challenge_shift: 2
+viewer_x: -34.4
 viewer_low: 9
 viewer_high: 13
-torch_x: -3
-torch_y: -15
-torch_z: 7
+torch_x: -7.4
+torch_y: -11
+torch_z: 10

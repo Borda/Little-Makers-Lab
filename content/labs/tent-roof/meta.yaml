@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: tent-roof
 views:
   preview: { position: [-64, -24, 45], target: [0, -2, 4], lens: 50, size: [1440, 880] }
   lab: { position: [-64, -24, 45], target: [0, -2, 4], lens: 45, size: [1440, 760] }
-minutes: 30
+minutes: 35–70
 age: 7–12
 next: tarp-slope
 difficulty: medium

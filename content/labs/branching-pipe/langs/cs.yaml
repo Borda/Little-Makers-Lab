@@ -5,17 +5,19 @@ materials:
     detail: 0,5 l
   - item: 🥤 2 stejná ohebná brčka
     detail: aspoň 15 cm
-  - item: 🟨 Páska, 🟤 plastelína, 💧 voda
+  - item: 📦 Vlnitá lepenka
+    detail: 16 × 28 cm
+  - item: 🟨 Páska, 🟩 lepidlo, 🟤 plastelína, 💧 voda
 tools:
   - item: 🗃️ Pevná krabice
-    detail: asi 26 × 16 cm
-  - item: 📚 Těžší kniha, 🍽️ plastový tác, ✂️ nůžky
+    detail: asi 23 × 16 × 12 cm
+  - item: 📚 1–2 těžší knihy, 🍽️ plastový tác, ✂️ nůžky
   - item: 🥛 2 čiré plastové kelímky
     detail: 150 ml
   - item: 🫗 Odměrka, 📏 pravítko, 🖊️ lihový fix
 steps:
   - Označ na lahvi 8 cm od hrdla. 🧑 Dospělý vršek odřízne a řez oblepí. Utěsni v hrdle dvě 15cm brčka plastelínou.
-  - 🟨 Přilep nálevku hrdlem dolů ke krabici s knihou. Pod brčka postav kelímky A a B.
+  - Vyrob polici s otvorem a připevni ji na krabici s knihami. Zavěs do ní nálevku. Pod brčka postav kelímky A a B.
   - Nech brčka volná a nalij 100 ml. Až voda dokape, změř v obou kelímcích hloubku v mm. ✅ Je podobná?
   - Vylij kelímky a tipni si. Stiskni A u značky asi napůl a nalij 100 ml. Po dokapání změř. Pak stiskni B.
 rows: [Brčka, A (mm), B (mm)]
@@ -43,15 +45,19 @@ construction:
     ]
   - [
       "Utěsni hrdlo",
-      "Drž brčka ohyby od sebe. 🟤 Obal konce u ohybů plastelínou, i mezi brčky. Otvory nech volné. Zatlač zátku zdola do hrdla a okraj uhlaď. Podívej se shora. Vidíš oba otvory?",
+      "Drž brčka ohyby od sebe. 🟤 Obal konce u ohybů plastelínou, i mezi brčky. Otvory nech volné, v rovině s vrškem plastelíny. Zatlač zátku zdola do hrdla a okraj uhlaď. Podívej se shora. Vidíš oba otvory?",
     ]
   - [
-      "Postav krabici a kelímky",
-      "📚 Dej do krabice knihu, ať se nepřevrhne. Krabici zavři a postav na tác. Na kelímky nalep písmena A a B. Postav je těsně před krabici, středy 16 cm od sebe.",
+      "Připrav polici",
+      "Nakresli na lepenku čáry 10 a 20 cm od kraje. Doprostřed obou stejných polí postav kelímek a obtáhni dno. 🧑 Dospělý oba kruhy vyřízne. Přehni lepenku podle první čáry.",
     ]
   - [
-      "Přilep nálevku",
-      "🟨 Nalep dlouhý pruh pásky zepředu na nálevku. Konce mají dosáhnout až na boky krabice. Zvedni nálevku, ať brčka visí 1–2 cm nad kelímky, stejně vysoko. Přitlač oba konce pásky.",
+      "Slep a připevni polici",
+      "📚 Dej do krabice knihy a zavři ji. 🟩 Natři první pole lepidlem, přehni ho a přitlač. Kryjí se otvory? Otoč polici přehnutou částí dolů. 🟨 Zbylé pole přilep na krabici. Oblep i lepenku kolem otvoru, ať nenasákne.",
+    ]
+  - [
+      "Zavěs nálevku",
+      "Postav tác těsně před krabici. Na kelímky nalep písmena A a B a dej je na tác, středy 16 cm od sebe. Drž brčka u sebe a prostrč je shora otvorem. Nálevka si sedne. Rozevři brčka. Visí 1–2 cm nad kelímky, stejně vysoko?",
     ]
   - [
       "Nalij a změř",
@@ -59,8 +65,8 @@ construction:
     ]
   - [
       "Stiskni brčko",
-      "Vylij kelímky a vrať je pod brčka. Ukaž, kde bude víc vody. Jednou rukou stiskni A u značky asi napůl. Druhou rukou nalij 100 ml. Tiskni pořád stejně, dokud voda teče. ✅ Teče oběma? Změř hloubky. Potom to zkus s B.",
+      "Vylij kelímky a vrať je pod brčka. Ukaž, kde bude víc vody. Jednou rukou stiskni A u značky asi napůl. Druhou rukou nalij 100 ml. Tiskni pořád stejně, dokud voda teče. ✅ Teče oběma? Změř hloubky. Potom A zase zakulať a zkus to s B.",
     ]
 checks:
-  - ["Voda kape z hrdla", "Vylij vodu a hrdlo osuš. Přitlač plastelínu kolem brček i mezi ně."]
+  - ["Voda kape z hrdla", "Vyndej nálevku, vylij vodu a hrdlo osuš. Přitlač plastelínu kolem brček i mezi ně."]
   - ["Teče jen jedno brčko", "Netiskneš ho moc? Povol prsty. Jinak vytáhni zátku a uvolni ucpaný otvor."]

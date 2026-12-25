@@ -1,21 +1,22 @@
-"""Build the Archimedes screw: a bottle wound with clear tubing, resting tilted in a bowl over a catch box.
+"""Build the Archimedes screw: a bottle wound with clear tubing, cranked in a carton tower over a trough.
 
-Purpose: Check the tube length, the windings on the straight bottle wall, the water pockets at the set tilt,
-    the inlet dipping and rising each turn, the bottle clearing the bowl rim and the outlet over the box
-    through its swing, and the guide triangle showing the same tilt.
+Purpose: Find the tilt set by the notch, then check the windings on the straight wall, the water pockets,
+    the inlet dipping and rising each turn, the outlet over the trough, the neck in the notch and the swing
+    of the crank past the tower.
 Scope: Work in centimetres from the prepared geometry. The tube centreline follows a right-handed helix on the
-    bottle wall. The bowl is a frustum, the catch a box and the bottle a solid of revolution. The view freezes the start
-    with an empty tube and box. The pocket volume is a static upper bound; it does not simulate flow, the water
-    each turn actually scoops, tube kinks or tape hold.
+    bottle wall. The bowl is a frustum, the cartons are thin plates and the bottle is a solid of revolution. The view
+    freezes the start with an empty tube and trough. The pocket volume is a static upper bound; it does not
+    simulate flow, the water each turn scoops, tube kinks, tape hold or the grip of the crank.
 Usage: Run make model archimedes-screw or make render archimedes-screw from the project root.
-Outputs: Print measurements and leave the tilted screw in the bowl beside the empty box in the shared studio.
+Outputs: Print measurements and leave the tilted screw in its stand in the shared studio.
 Failure: Reject a tube too short, windings off the straight wall, a tilt with no water pockets, a dry inlet,
-    a bottle touching the bowl rim, an outlet missing the box, a guide triangle at another slope or a tray too small.
+    a bottle touching the bowl rim, an outlet missing the trough, a neck that leaves the notch, a crank that
+    hits the tower, tape over a tube mouth or a tray too small.
 Used by: The studio for the Archimedes screw card and the chapter preview.
 """
 
 from itertools import pairwise
-from math import asin, atan, cos, degrees, pi, radians, sin, sqrt, tan
+from math import asin, atan, cos, degrees, hypot, pi, radians, sin, sqrt, tan
 
 import bpy
 from geometry import mesh_bounds, mesh_object
@@ -107,55 +108,166 @@ def _tray_bowl_water(d, floor):
     liquid(water)
     depth = d["water_depth"]
     level = fr + (tr - fr) * depth / (h - wall)
-    _lathe(
+    surface = _lathe(
         "Water",
-        [(wall, 0), (wall, fr - 0.02), (wall + depth, level - 0.02), (wall + depth, 0)],
+        [(wall - 0.05, 0), (wall - 0.05, fr + 0.1), (wall + depth, level + 0.1), (wall + depth, 0)],
         _upright(centre_x, 0, floor),
         water,
     )
+    for face in surface.data.polygons:
+        face.use_smooth = abs(face.normal.z) < 0.9
     return centre_x, floor + wall
 
 
-def _catch(d, floor, rim_x):
-    """Stand the empty clear catch box on the tray beside the bowl and return its centre x."""
-    length, width, height, wall = d["catch"][0], d["catch"][1], d["catch_height"], 0.25
-    centre_x = rim_x + d["cup_gap"] + length / 2
-    plastic = material("Clear box", (0.9, 0.95, 1.0), (4, 4, 4), 0.001, 0.05)
-    clear_wall(plastic)
-    box("Catch floor", (centre_x, 0, floor + wall / 2), (length, width, wall), plastic, 0.1)
-    for x, y, sx, sy in (
-        (centre_x, (width - wall) / 2, length, wall),
-        (centre_x, -(width - wall) / 2, length, wall),
-        (centre_x - (length - wall) / 2, 0, wall, width),
-        (centre_x + (length - wall) / 2, 0, wall, width),
-    ):
-        box("Catch wall", (x, y, floor + height / 2), (sx, sy, height), plastic, 0.1)
-    return centre_x
+def _plate(name, corners, offset, finish):
+    """Extrude a flat outline by an offset into a thin plate."""
+    count = len(corners)
+    vertices = [tuple(Vector(c)) for c in corners] + [tuple(Vector(c) + Vector(offset)) for c in corners]
+    faces = [tuple(range(count)), tuple(range(2 * count - 1, count - 1, -1))]
+    faces += [(i, i + count, (i + 1) % count + count, (i + 1) % count) for i in range(count)]
+    return mesh_object(name, vertices, faces, finish)
 
 
-def _guide(d, floor, catch_x, tilt):
-    """Stand the card triangle behind the box and check that its slope matches the tilt and clears the bottle."""
-    length, height = d["guide"]
-    slope = atan(height / length)
-    if abs(degrees(slope - tilt)) > 1:
-        raise ValueError(f"The triangle slopes {degrees(slope):.1f} deg instead of the working tilt")
-    if length > d["catch"][0]:
-        raise ValueError("The triangle must fit on the long side of the box")
-    x, y, thick = catch_x - length / 2, d["catch"][1] / 2, 0.1
-    if y < d["bottle_radius"] + 2 * d["tube_radius"] + 0.5:
-        raise ValueError("The triangle must stand clear of the turning bottle")
-    corners = [(x, floor), (x + length, floor), (x + length, floor + height)]
-    vertices = [(cx, side, cz) for side in (y, y + thick) for cx, cz in corners]
-    faces = [(0, 1, 2), (5, 4, 3), (0, 3, 4, 1), (1, 4, 5, 2), (2, 5, 3, 0)]
-    mesh_object("Guide triangle", vertices, faces, material("Cream card", (0.98, 0.88, 0.62), (10, 10, 10), 0.003, 0.7))
-    print(f"Guide triangle {length:g} x {height:g} cm slopes {degrees(slope):.1f} deg")
+def _bar(name, centre, along, across, size, finish):
+    """Place a straight bar by its centre, two directions and its length, width and thickness."""
+    long, wide = along.normalized() * size[0] / 2, across.normalized() * size[1] / 2
+    thick = along.cross(across).normalized() * size[2]
+    start = centre - thick / 2
+    return _plate(name, [start + i * long + j * wide for i, j in ((-1, -1), (1, -1), (1, 1), (-1, 1))], thick, finish)
+
+
+def _finishes():
+    """Return the printed carton outside, its blue band and the water in the tower."""
+    card = material("Cream printed carton", (0.94, 0.87, 0.67), (9, 9, 9), 0.003, 0.32)
+    band = material("Blue carton print", (0.05, 0.32, 0.7), (9, 9, 9), 0.002, 0.4)
+    return card, band
+
+
+def _trough(d, floor, rim_x):
+    """Lay the cut carton beside the bowl and return its centre and far edge."""
+    long, deep, height, wall = d["carton"][2], d["carton"][1], d["trough_height"], d["carton_wall"]
+    left = rim_x + d["cup_gap"]
+    middle = left + deep / 2
+    card, band = _finishes()
+    box("Trough floor", (middle, 0, floor + wall / 2), (deep, long, wall), card, 0)
+    for x in (left + wall / 2, left + deep - wall / 2):
+        box("Trough wall", (x, 0, floor + height / 2), (wall, long, height), card, 0)
+    for y in (-(long - wall) / 2, (long - wall) / 2):
+        box("Trough wall", (middle, y, floor + height / 2), (deep, wall, height), card, 0)
+        box("Trough band", (middle, y * 1.002, floor + 2), (deep + 0.02, wall + 0.02, 1.6), band, 0)
+    return middle, left + deep
+
+
+def _tower(d, floor, near):
+    """Stand the notched carton behind the trough with its water ballast."""
+    wide, deep, high = d["carton"]
+    wall, half, low = d["carton_wall"], wide / 2, floor + d["low_wall"]
+    top, radius = floor + high, d["notch_width"] / 2
+    centre = floor + d["notch_height"] + radius
+    if centre > top + radius - 1.5:
+        raise ValueError("The notch must hold at least 1.5 cm of the neck")
+    card, band = _finishes()
+    arc = [
+        (near, radius * cos(a), centre + radius * sin(a))
+        for a in (-pi * i / 16 for i in range(17))
+        if centre + radius * sin(a) < top
+    ]
+    notch = [(near, arc[0][1], top), *arc, (near, arc[-1][1], top)]
+    outline = [(near, -half, floor), (near, half, floor), (near, half, top), *notch, (near, -half, top)]
+    _plate("Tower notch wall", outline, (wall, 0, 0), card)
+    far = near + deep
+    for y, step in ((-half, wall), (half, -wall)):
+        side = [(near, y, floor), (far, y, floor), (far, y, low), (near, y, top)]
+        _plate("Tower side", side, (0, step, 0), card)
+        skin = -0.02 if step > 0 else 0.02
+        strip = [(near, y, floor + 2), (far, y, floor + 2), (far, y, floor + 4.5), (near, y, floor + 4.5)]
+        _plate("Tower band", strip, (0, skin, 0), band)
+    box("Tower low wall", (far - wall / 2, 0, floor + d["low_wall"] / 2), (wall, wide, d["low_wall"]), card, 0)
+    box("Tower floor", (near + deep / 2, 0, floor + wall / 2), (deep, wide, wall), card, 0)
+    water = material("Tower water", (0.1, 0.36, 0.42), (1, 1, 2), 0.001, 0.1)
+    liquid(water)
+    depth = d["ballast_depth"]
+    inside = (deep - 2 * wall - 0.02, wide - 2 * wall - 0.02, depth)
+    box("Ballast", (near + deep / 2, 0, floor + wall + depth / 2), inside, water, 0)
+    mass = inside[0] * inside[1] * depth
+    print(f"Ballast {mass:.0f} g, sideways push at the notch to tip {mass * 9.81e-3 * half / d['notch_height']:.2f} N")
+    return far
+
+
+def _tilt(d, contact, near, floor):
+    """Find the tilt at which the neck rests on the bottom of the notch."""
+    low, high = radians(20), radians(50)
+    for _ in range(60):
+        angle = (low + high) / 2
+        frame = Frame(contact, d["foot"], d["bottle_radius"], angle)
+        s = (near - frame.base.x - d["neck_radius"] * sin(angle)) / cos(angle)
+        if frame.at(s, pi, d["neck_radius"]).z < floor + d["notch_height"]:
+            low = angle
+        else:
+            high = angle
+    if not d["shoulder_end"] < s < d["bottle_length"] - d["cap_length"] - d["carton_wall"]:
+        raise ValueError(f"The notch must meet the narrow neck, not {s:.2f} cm along the bottle")
+    print(
+        f"Notch {d['notch_height']:g} cm high meets the neck {s:.2f} cm from the base and sets {degrees(angle):.1f} deg"
+    )
+    return angle
+
+
+def _crank(d, frame, near, floor):
+    """Clamp two sticks on the cap, join them with a peg and check the full swing past the tower."""
+    wood = material("Flat craft sticks", (0.86, 0.68, 0.44), (14, 1, 13), 0.006)
+    beech = material("Beech clothes peg", (0.74, 0.48, 0.25), (14, 1, 13), 0.006)
+    rubber = material("Red rubber band", (0.72, 0.1, 0.07), (9, 9, 9), 0.004)
+    length, width, thick = d["stick"]
+    s = d["bottle_length"] - d["cap_length"] / 2
+    if width > d["cap_length"]:
+        raise ValueError("The sticks must fit on the side of the cap")
+    phi = radians(d["crank_angle"])
+    out = cos(phi) * frame.n + sin(phi) * frame.w
+    side = frame.u.cross(out)
+    lean = asin((d["cap_radius"] + thick / 2) / d["crank_radius"])
+    reach = length - d["short_end"]
+    if not d["crank_radius"] < reach:
+        raise ValueError("The peg must bite inside the ends of the sticks")
+    hub = frame.at(s, 0, 0)
+    tip = hub + d["crank_radius"] * out
+    for sign in (1, -1):
+        along = cos(lean) * out - sign * sin(lean) * side
+        middle = tip + along * (length / 2 - d["short_end"] - d["crank_radius"] * cos(lean))
+        _bar("Crank stick", middle + sign * side * 0.02, along, frame.u, (length, width, thick), wood)
+    for t in (-d["cap_radius"] - 0.6, d["cap_radius"] + 0.6):
+        gap = 2 * (d["crank_radius"] - t) * tan(lean) + 2 * thick
+        for k in (-0.22, 0, 0.22):
+            for edge in (-1, 1):
+                offset = frame.u * (edge * (width / 2 + 0.06) + k * 0.1) + out * (t + k)
+                _bar("Rubber band", hub + offset, side, out, (gap, 0.18, 0.12), rubber)
+                wrap = side * edge * gap / 2 + out * (t + k)
+                _bar("Rubber band", hub + wrap, frame.u, out, (width + 0.2, 0.18, 0.12), rubber)
+    peg_long, peg_wide, peg_thick = d["peg"]
+    handle = tip + frame.u * (peg_long / 2 - width / 2 - 0.2)
+    for sign in (1, -1):
+        leg = handle + sign * side * (peg_thick / 4 + 0.08)
+        _bar("Peg leg", leg, frame.u, out, (peg_long, peg_wide, peg_thick / 2), beech)
+    wide, deep, high = d["carton"]
+    gaps = []
+    for i in range(72):
+        a = 2 * pi * i / 72
+        for r in (0.5 * k for k in range(int(2 * reach) + 1)):
+            p = frame.at(s - width / 2 - 0.2, a, r)
+            if abs(p.y) < wide / 2 + 0.5 and near <= p.x <= near + deep + 1:
+                slope = (high - d["low_wall"]) / deep
+                edge = floor + high - slope * min(p.x - near, deep)
+                gaps.append((p.z - edge) / hypot(1, slope))
+    if min(gaps) < d["clearance"]:
+        raise ValueError(f"The crank passes only {min(gaps):.2f} cm from the tower")
+    print(f"Crank radius {d['crank_radius']:g} cm passes at least {min(gaps):.2f} cm from the tower")
 
 
 def _bottle(d, frame):
     """Revolve the bottle and its cap about the tilted axis."""
     r, nr = d["bottle_radius"], d["neck_radius"]
     neck_end = d["bottle_length"] - d["cap_length"]
-    shoulder = [(d["wall_end"] + k, r - (r - nr) * (1 - cos(pi * k / 5)) / 2) for k in range(1, 6)]
+    shoulder = [(d["wall_end"] + k / 4, r - (r - nr) * (1 - cos(pi * k / 20)) / 2) for k in range(1, 21)]
     foot = d["foot"]
     profile = [(0, 0), (0, r - foot), (foot, r), (d["wall_end"], r), *shoulder, (neck_end, nr), (neck_end, 0)]
     pet = material("Clear PET", (0.92, 0.97, 1.0), (3, 3, 3), 0.001, 0.05)
@@ -205,17 +317,28 @@ def _tube(d, frame):
 
 
 def _tape(d, frame, ends):
-    """Lay four long strips along the windings and one short strip over each tube end."""
+    """Lay four strips along the windings, one over each tube end and two closed rings over the strip ends."""
     yellow = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
     over = d["bottle_radius"] + 2 * d["tube_radius"] + 0.03
-    middle = (d["first_dot"] + d["first_dot"] + d["turns"] * d["pitch"]) / 2
+    middle = d["first_dot"] + d["turns"] * d["pitch"] / 2
     strips = [(middle, pi / 4 + k * pi / 2, d["tape_length"]) for k in range(4)]
-    strips += [(ends[2] + 1, ends[0] + 0.25, 5), (ends[3] - 1, ends[1] - 0.25, 5)]
+    strips += [(ends[2] + 1, ends[0] + 0.25, d["start_tape"]), (ends[3] - 1, ends[1] - 0.25, d["start_tape"])]
     for s, phi, length in strips:
         strip = box("Tape strip", tuple(frame.at(s, phi, over)), (length, d["tape_width"], 0.04), yellow, 0)
         strip.rotation_euler = (phi, -frame_tilt(frame), 0)
-    if middle - d["tape_length"] / 2 < d["wall_start"] or middle + d["tape_length"] / 2 > d["wall_end"]:
-        raise ValueError("Keep the long tape strips on the straight bottle wall")
+    half = d["tape_width"] / 2
+    for s in d["ring_centres"]:
+        if s - half < ends[2] + d["clearance"] and s + half > ends[2]:
+            raise ValueError("A tape ring must leave the lower tube mouth free")
+        if s + half > ends[3] - d["clearance"] and s - half < ends[3]:
+            raise ValueError("A tape ring must leave the upper tube mouth free")
+        profile = [(s - half, over + 0.03), (s + half, over + 0.03)]
+        _lathe("Tape ring", profile, frame.at, yellow)
+    reach = middle - d["tape_length"] / 2, middle + d["tape_length"] / 2
+    if abs(reach[0] - (d["ring_centres"][0] - half)) > 0.1 or abs(reach[1] - (d["ring_centres"][1] + half)) > 0.1:
+        raise ValueError("The rings must cover the ends of the long strips")
+    if d["ring_length"] < 2 * pi * over + 0.5:
+        raise ValueError("Each tape ring must close on itself")
 
 
 def frame_tilt(frame):
@@ -223,7 +346,7 @@ def frame_tilt(frame):
     return asin(frame.u.z)
 
 
-def _checks(d, frame, tilt, bowl_x, inner_floor, cup_x, tray_floor, inlet, outlet_s):
+def _checks(d, frame, tilt, bowl_x, inner_floor, trough_x, tray_floor, inlet, outlet_s):
     """Check the inlet, rim, outlet swing and measuring cup and print the measurements."""
     radius, tr = d["bottle_radius"] + d["tube_radius"], d["tube_radius"]
     water = inner_floor + d["water_depth"]
@@ -245,15 +368,15 @@ def _checks(d, frame, tilt, bowl_x, inner_floor, cup_x, tray_floor, inlet, outle
     )
     if top_back.x < wall_x:
         raise ValueError("The bottle base must fit inside the bowl")
-    rim = tray_floor + d["catch_height"]
+    rim = tray_floor + d["trough_height"]
     sweep = radians(d["drip_sweep"])
     end_s = outlet_s
     samples = [frame.at(end_s, pi + sweep * (i / 10 - 1), radius) for i in range(21)]
-    margin_x = min(d["catch"][0] / 2 - abs(p.x - cup_x) for p in samples)
-    margin_y = min(d["catch"][1] / 2 - abs(p.y) for p in samples)
+    margin_x = min(d["carton"][1] / 2 - abs(p.x - trough_x) for p in samples)
+    margin_y = min(d["carton"][2] / 2 - abs(p.y) for p in samples)
     drip = min(p.z for p in samples) - tr - rim
     if min(margin_x, margin_y, drip) < d["clearance"]:
-        raise ValueError("The upper tube end must stay over the catch box while it swings past the bottom")
+        raise ValueError("The upper tube end must stay over the trough while it swings past the bottom")
     length, volume = _pocket(d, tilt)
     limit = degrees(atan(2 * pi * radius / d["pitch"]))
     if not volume or tan(tilt) * d["pitch"] / (2 * pi * radius) >= 1:
@@ -262,12 +385,12 @@ def _checks(d, frame, tilt, bowl_x, inner_floor, cup_x, tray_floor, inlet, outle
     full = volume * (d["turns_per_test"] - d["turns"]) / area
     if full >= d["cup_height"] - 1:
         raise ValueError("The measuring cup must hold the most water the test could lift")
-    print(f"Tilt {degrees(tilt):g} deg, pockets vanish above {limit:.1f} deg")
+    print(f"Tilt {degrees(tilt):.1f} deg, pockets vanish above {limit:.1f} deg")
     print(f"Inlet centre {water - inlet.z:.2f} cm under the water, {top_inlet - water:.2f} cm above it at the top")
     print(f"Wound bottle {under - rim_z:.2f} cm above the bowl rim")
     print(
-        f"Outlet over +/-{d['drip_sweep']:g} deg of its swing: {drip:.2f} cm above the box rim, "
-        f"{margin_x:.2f} cm and {margin_y:.2f} cm inside its length and width"
+        f"Outlet over +/-{d['drip_sweep']:g} deg of its swing: {drip:.2f} cm above the trough rim, "
+        f"{margin_x:.2f} cm and {margin_y:.2f} cm inside its width and length"
     )
     print(f"Lift from water surface to the lowest outlet point {min(p.z for p in samples) - water:.2f} cm")
     print(
@@ -276,20 +399,19 @@ def _checks(d, frame, tilt, bowl_x, inner_floor, cup_x, tray_floor, inlet, outle
 
 
 def assemble() -> None:
-    """Check the screw at its working tilt in the bowl, then keep the start scene for the opening."""
+    """Check the cranked screw in its stand, then keep the start scene for the opening."""
     d = dimensions()
-    tilt = radians(d["tilt"])
     tray_floor = 0.3
-    blue = material("Blue plastic tray", (0.13, 0.38, 0.62), (10, 10, 10), 0.002, 0.4)
+    blue = material("Dark teal plastic tray", (0.028, 0.26, 0.25), (7, 7, 7), 0.002, 0.26)
     bowl_x, inner_floor = _tray_bowl_water(d, tray_floor)
     rim_x = bowl_x + d["bowl_top_radius"] + d["bowl_wall"]
-    cup_x = _catch(d, tray_floor, rim_x)
-    _guide(d, tray_floor, cup_x, tilt)
+    trough_x, trough_edge = _trough(d, tray_floor, rim_x)
+    near = trough_edge + d["tower_gap"]
+    right = _tower(d, tray_floor, near)
     left = bowl_x - d["bowl_top_radius"] - d["bowl_wall"]
-    right = cup_x + d["catch"][0] / 2
     tx, ty = d["tray"]
-    if right - left > tx - 2 or max(2 * (d["bowl_top_radius"] + d["bowl_wall"]), d["catch"][1]) > ty - 2:
-        raise ValueError("The tray must hold the bowl and the catch box")
+    if right - left > tx - 2 or max(2 * (d["bowl_top_radius"] + d["bowl_wall"]), d["carton"][2]) > ty - 2:
+        raise ValueError("The tray must hold the bowl, the trough and the tower")
     centre = (left + right) / 2
     box("Tray floor", (centre, 0, tray_floor / 2), (tx, ty, tray_floor), blue, 0.1)
     for x, y, sx, sy in (
@@ -300,12 +422,15 @@ def assemble() -> None:
     ):
         box("Tray rim", (x, y, d["tray_rim"] / 2), (sx, sy, d["tray_rim"]), blue, 0.1)
     contact = Vector((bowl_x - d["bowl_floor_radius"] + d["base_from_back"], 0, inner_floor))
+    tilt = _tilt(d, contact, near, tray_floor)
     frame = Frame(contact, d["foot"], d["bottle_radius"], tilt)
     body = _bottle(d, frame)
     _close("Bottle base on the bowl floor", mesh_bounds(body)[2][0], inner_floor)
     inlet, _, ends = _tube(d, frame)
     _tape(d, frame, ends)
-    _checks(d, frame, tilt, bowl_x, inner_floor, cup_x, tray_floor, inlet, ends[3])
-    kitchen_table(64, 44, material("Pale linen mat", (0.86, 0.83, 0.74), (18, 18, 18), 0.004))
+    _crank(d, frame, near, tray_floor)
+    _checks(d, frame, tilt, bowl_x, inner_floor, trough_x, tray_floor, inlet, ends[3])
+    print(f"Tray items {right - left:.2f} cm long")
+    kitchen_table(68, 46, material("Pale linen mat", (0.86, 0.83, 0.74), (18, 18, 18), 0.004))
     light((-40, -70, 90), (0, 0, 8), 9000, 50)
     light((50, 30, 80), (0, 0, 6), 5000, 50)

@@ -5,9 +5,9 @@ Does a buried fan of yarn change how much sand washes down a slope? Compare two 
 ## 🥄 Family trial
 
 1. On a level indoor table, turn a short side of both trays towards you. Measure 10 cm from the back rim along each long wall and fold a short strip of tape over the rim there. Mix the clean, damp play sand first so both portions start equally moist. Measure 200 ml per tray without packing. Shape two equal slopes running from 4 cm at the back wall to zero at the tape. Leave the front halves clear. Rinse the cup.
-2. On the right, fan five 7 cm strands of woolly yarn downhill from a tight group just below the crest, as in the opening view. Press each strand just below the sand with a finger. Smooth both slopes with the same light pressure. Put a cross in the table by the slope expected to lose more sand.
+2. On the right, fan five 7 cm strands of woolly yarn downhill from a tight group just below the crest, as in the opening view. Press each strand just below the sand with a finger. Smooth both slopes with the same light pressure. Put a cross in the table by the heading of the slope expected to lose more sand.
 3. With an adult at the table, rest the spout on the middle of the back rim. This fixes the same height and spot for every pour. Pour 50 ml of water during a slow count of five, then do the same on the other slope. Start the timer and wait 1 minute. Scoop out only the sand in front of the tape. Let excess water drain off the spoon. Record level teaspoons for each tray, including zero and estimated fractions.
-4. Leave the slopes and the water in place and repeat the paired pours twice. The rows follow successive changes to the same slopes. Compare column totals with the prediction. For the challenge, start again with two fresh slopes, one with ten strands and one without yarn.
+4. Leave the slopes and the water in place and repeat the paired pours twice. The rows follow successive changes to the same slopes. Write the column totals below the table and compare them with the prediction. For the challenge, start again with two fresh slopes, one with ten strands and one without yarn.
 
 A teaspoon is a rough volume measure. Packing, retained water and a slightly different pour can change the counts. Yarn may catch grains, absorb water or divert flow. A tie or more sand on the yarn side is worth recording. No family results are available yet.
 
@@ -31,6 +31,7 @@ Invite a friend to predict which collection area will catch more sand. Reset for
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 2 and 4 and building steps 4 and 6.
 - **v3.0** — Add a simpler start and a link to *Retaining wall*. Set the time to 40 minutes instead of 35. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Model root network* and revise the trial instructions.
 - **v1.1** — Match the sand slopes and water pours and collect settled sand after equal waiting times.

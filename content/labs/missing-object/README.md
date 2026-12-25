@@ -20,6 +20,7 @@ The model checks 3, 5 and 7 objects on a 32 × 20 cm tray. Each set sits on the 
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Match by touch*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Missing object on a tray* and revise the trial instructions.
 - **v1.2** — Count correct answers with tally marks and a partner's count of ten.

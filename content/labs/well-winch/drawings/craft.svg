@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
-  <title>Depth scale, crank disc, handle and calibration square at full size, with a thick axle to try</title>
+  <title>Depth scale, eight-sided crank wheel, two strips and calibration square at full size, with a thick axle to try</title>
   <rect x="2" y="2" width="35" height="178" rx="0" fill="#FFFFFF" stroke="#153449" stroke-width="0.6"/>
   <path d="M2 10H37" fill="none" stroke="#1C62A4" stroke-width="1.8"/>
   <path d="M19.5 3.4L22 7.4H17Z" fill="#1C62A4"/>
@@ -19,17 +19,17 @@
   <path d="M5 130H37" fill="none" stroke="#1C62A4" stroke-width="0.9"/>
   <text data-role="reading" x="12" y="128.2" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="9">12</text>
   <path d="M2 180H37" fill="none" stroke="#153449" stroke-width="1.4"/>
-  <path d="M107 49L107.00 4.00A45 45 0 0 1 152.00 49.00Z" fill="#FFE3A3" stroke="#153449" stroke-width="0.3"/>
-  <path d="M107 49L152.00 49.00A45 45 0 0 1 107.00 94.00Z" fill="#CDEBE3" stroke="#153449" stroke-width="0.3"/>
-  <path d="M107 49L107.00 94.00A45 45 0 0 1 62.00 49.00Z" fill="#FFE3A3" stroke="#153449" stroke-width="0.3"/>
-  <path d="M107 49L62.00 49.00A45 45 0 0 1 107.00 4.00Z" fill="#CDEBE3" stroke="#153449" stroke-width="0.3"/>
-  <circle cx="107" cy="49" r="45" fill="none" stroke="#153449" stroke-width="0.6"/>
-  <path d="M92.00 7.50H122.00V22.50H92.00Z" fill="#BFE5DE" stroke="#153449" stroke-width="0.4"/>
+  <path d="M107.0 49.0L107.0 4.0L125.6 4.0L152.0 30.4L152.0 49.0Z" fill="#FFE3A3" stroke="#153449" stroke-width="0.3"/>
+  <path d="M107.0 49.0L152.0 49.0L152.0 67.6L125.6 94.0L107.0 94.0Z" fill="#CDEBE3" stroke="#153449" stroke-width="0.3"/>
+  <path d="M107.0 49.0L107.0 94.0L88.4 94.0L62.0 67.6L62.0 49.0Z" fill="#FFE3A3" stroke="#153449" stroke-width="0.3"/>
+  <path d="M107.0 49.0L62.0 49.0L62.0 30.4L88.4 4.0L107.0 4.0Z" fill="#CDEBE3" stroke="#153449" stroke-width="0.3"/>
+  <path d="M125.6 4.0L152.0 30.4L152.0 67.6L125.6 94.0L88.4 94.0L62.0 67.6L62.0 30.4L88.4 4.0Z" fill="none" stroke="#153449" stroke-width="0.6"/>
   <circle cx="107" cy="49" r="4" fill="#FFFFFF" stroke="#153449" stroke-width="0.4"/>
   <path d="M105 49h4M107 47v4" fill="none" stroke="#153449" stroke-width="0.4"/>
-  <rect x="45" y="100" width="30" height="45" rx="0" fill="#55C5B5" stroke="#153449" stroke-width="0.6"/>
-  <rect x="45" y="100" width="30" height="15" rx="0" fill="#2AA198" stroke="#153449" stroke-width="0.24"/>
-  <path d="M45.0 115.0L48.0 115.0M50.4 115.0L53.4 115.0M55.8 115.0L58.8 115.0M61.2 115.0L64.2 115.0M66.6 115.0L69.6 115.0M72.0 115.0L75.0 115.0" fill="none" stroke="#153449" stroke-width="0.48" stroke-linecap="butt"/>
+  <rect x="44" y="105" width="60" height="10" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="0.6"/>
+  <path d="M47 105.8V114.2M50 105.8V114.2M53 105.8V114.2M56 105.8V114.2M59 105.8V114.2M62 105.8V114.2M65 105.8V114.2M68 105.8V114.2M71 105.8V114.2M74 105.8V114.2M77 105.8V114.2M80 105.8V114.2M83 105.8V114.2M86 105.8V114.2M89 105.8V114.2M92 105.8V114.2M95 105.8V114.2M98 105.8V114.2M101 105.8V114.2" fill="none" stroke="#A87443" stroke-width="0.45"/>
+  <rect x="44" y="125" width="60" height="10" rx="0" fill="#E9C08A" stroke="#153449" stroke-width="0.6"/>
+  <path d="M47 125.8V134.2M50 125.8V134.2M53 125.8V134.2M56 125.8V134.2M59 125.8V134.2M62 125.8V134.2M65 125.8V134.2M68 125.8V134.2M71 125.8V134.2M74 125.8V134.2M77 125.8V134.2M80 125.8V134.2M83 125.8V134.2M86 125.8V134.2M89 125.8V134.2M92 125.8V134.2M95 125.8V134.2M98 125.8V134.2M101 125.8V134.2" fill="none" stroke="#A87443" stroke-width="0.45"/>
   <g data-role="dimension">
     <path d="M110 100H160V150H110Z" fill="none" stroke="#153449" stroke-width="0.65"/>
     <text data-role="measure" x="135" y="127" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.2">5 × 5 cm</text>
@@ -56,7 +56,7 @@
     <path d="M4.5 -1.5H53.6V1.5H4.5Z" fill="#FAC151" stroke="#153449" stroke-width="0.45"/>
     <path d="M0 0L4.5 -1.5V1.5Z" fill="#FFF1D8" stroke="#153449" stroke-width="0.45"/>
     <path d="M0 0L1.8 -0.6V0.6Z" fill="#153449" stroke="#153449" stroke-width="0.45"/>
-    <path d="M53.6 -1.5H56.0V1.5H53.6Z" fill="#F57D66" stroke="#153449" stroke-width="0.45"/>
+    <path d="M53.6 -1.5H56.0V1.5H53.6Z" fill="#FAC151" stroke="#153449" stroke-width="0.45"/>
   </g>
   <rect x="121" y="185.7" width="22" height="12.6" rx="1.2" fill="#E9C08A" stroke="#153449" stroke-width="0.5"/>
   <path d="M122 187.8H142M122 190.2H142M122 192.6H142M122 195H142" fill="none" stroke="#A87443" stroke-width="0.45"/>

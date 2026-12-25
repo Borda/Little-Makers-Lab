@@ -2,9 +2,9 @@
 
 Compare how far one book can slide toward the other before the card road between them rises. Each book holds one strip, taped 2 cm under its edge. The ruler stays taped to an indoor table, and the left book starts every trial at 0. Its strip then ends at 10, so the right strip starts at 12, 11 or 10 for a gap of 2, 1 or 0 cm. The child reads the travel at the edge of the left book and stops at the first rise, or at 3 cm.
 
-A joint that arches and a strip that rides over the other both count as a rise. Keep the same strips, books and slow push. Swap a bent strip for one of the two spares, and stop if the tape comes loose. The pencil centre line shows whether the strips point at each other.
+A joint that arches and a strip that rides over the other both count as a rise. Keep the same strips, books and slow push. Swap a bent strip for one of the two spares. Keep the rest of the box, because each rise can bend both strips. When the spares run out, cut more with an adult and draw the centre line. Stop if the tape comes loose. The pencil centre line shows whether the strips point at each other.
 
-A child aged 7 or older cuts thin cereal-box card with an adult nearby and does the rest alone. The materials are reused card and about 30 cm of paper tape, estimated at CZK 0–10. Borrow scissors, a ruler, a pencil and two small books with hard covers.
+A child aged 7 or older cuts thin cereal-box card with an adult nearby and does the rest alone. The materials are reused card and about 60 cm of paper tape, enough to tape on replacement strips, estimated at CZK 0–10. Borrow scissors, a ruler, a pencil and two small books with hard covers.
 
 ## 📐 Model
 
@@ -21,6 +21,7 @@ The [Indiana DOT pavement inspection guide](https://www.in.gov/indot/div/aviatio
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies, step 1 and building step 3. Allow about 60 cm of box for the strips and the spares.
 - **v3.0** — Add a simpler start and a link to *A one-sheet bridge*. Set the suggested age to 7–12 instead of 6–12. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Expansion joint* and revise the trial instructions.
 - **v1.2** — Align the ruler and displacement direction with the moving strip.

@@ -24,6 +24,8 @@ The [model](scripts/cabbage_veins.py) uses the [illustrative dimensions](dimensi
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
+
 - **v3.0** — Add a simpler start and a link to *Buds on a twig*. Set the suggested age to 4–12 instead of 5–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 
 - **v2.0** — Show leaf preparation and track the first coloured veins over time.

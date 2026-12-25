@@ -7,3 +7,8 @@ tape_length: 3
 # One card piece. Each stop is a stack of two pieces.
 bumper: [2, 1, 0.4]
 layers: 2
+# Base from a cereal box: length, width, thickness.
+card: [16, 9, 0.05]
+# Finger drawn on the base: its lower and upper line from the lower edge, the length of both lines,
+# the place of A from the left edge and the distance of the tubes from the lower line.
+finger: { edges: [2, 5], straight: 10, start: 1, seat: 0.5 }

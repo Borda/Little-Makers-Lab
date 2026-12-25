@@ -5,6 +5,14 @@ width: 14
 card_thickness: 0.035
 insertions: [2, 4, 6]
 
+# Two squares, folded in half, stand as ribs on the lower panel. Heights count from the fold at the top.
+rib_side: 6
+rib_tall: 1.8
+rib_low: 0.3
+# From the fold at the heel to the tall end, and from the long edge to the rib.
+rib_setback: 0.5
+rib_edge: 4
+
 # Illustrative pocket paperback and ruler.
 book_length: 14.8
 book_width: 10.5

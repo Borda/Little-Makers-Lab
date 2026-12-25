@@ -24,6 +24,7 @@ Run `make model six-cup-flower` from the repository root. The model checks the w
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the simpler start. Redraw the walkthrough.
 - **v1.0** — Introduce *Cup flower* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Seven Circles I, Illustrative Mathematics. <https://tasks.illustrativemathematics.org/content-standards/HSG/SRT/C/tasks/707>. "There are 360 degrees in a circle so the circle can be divided into 6 angles each measuring 60 degrees." Fetched 2026-12-24.

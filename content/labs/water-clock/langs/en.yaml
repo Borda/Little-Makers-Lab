@@ -1,28 +1,29 @@
 title: Water clock
 question: 🔮 Predict – In which of the three minutes will the water level drop most?
 materials:
-  - item: 🗃️ Clear plastic tub
-    detail: straight, Ø 11 × 14 cm
-  - item: 🟨 Sticky tape, 💧 cold water
+  - item: 🍼 Straight 1.5 l bottle with cap
+    detail: about 32 cm
+  - item: 📦 Sturdy box without a lid
+    detail: from 25 × 25 × 20 cm
+  - item: 🟨 Sticky tape, 💧 cold water, 🧽 cloth
 tools:
-  - item: 🥣 2 l plastic bowl, 🥛 cup, 🧽 cloth
-  - item: ✂️ Scissors, 📦 sturdy box
-    detail: 10 cm high
-  - item: 🛠️ Drill with a 2 mm bit
+  - item: 🥣 2 l plastic bowl, 🥛 mug, 🕒 stopwatch
+    detail: bowl Ø 20 × 8 cm, mug Ø 8 cm
+  - item: ✂️ Scissors, 📏 ruler, 🖊️ permanent marker
+  - item: 🔪 Craft knife, 🛠️ drill, 2 mm bit
     detail: for an adult
-  - item: 🕒 Stopwatch, 📏 ruler, 🖊️ marker
 steps:
-  - 🧑 An adult drills a hole 1 cm above the base. Tape it shut. Stand the tub at the edge of the box, hole over the bowl.
-  - Stick an upright strip of tape on the tub. Draw a line 11 cm up. Pour in water to about 1 cm above it.
-  - Peel the tape off the hole. When the water drops to the line, start the stopwatch. ⏳ After 1, 2 and 3 min, mark the level with a new line.
+  - 🧑 An adult cuts off the bottle's base, drills the cap and cuts a circle in the box. Tape the cap hole. Slide the bottle in cap down, bowl below.
+  - Stick an upright strip of tape on the bottle. Draw a line 14 cm above the box. Fill to about 1 cm above it.
+  - Peel the tape off the hole. When the water drops to the line, start the stopwatch. ⏳ After 1, 2 and 3 min, mark the level with a new line.
   - 📏 Measure the gaps between neighbouring lines in mm. Compare them with your guess.
 rows: [Minute, Guess (mm), Drop (mm)]
 variants: [0–1, 1–2, 2–3]
 reason: A taller column of water pushes harder at the hole, so water flows faster. So the level drops most at first. Was your guess right? Watch a leaky cup too.
-help: Stay at the table. Drill and smooth the hole. Wipe up spilt water at once.
+help: Do the cutting and drilling. Tape the cut edge. Stay at the table. Wipe up spills at once.
 challenges:
   child: How many millimetres do the first and last gaps differ by?
-  teen: Tape the hole and refill. Time 2 min by the lines alone.
+  teen: Dry the cap, tape the hole and refill. Time 2 min by the lines alone.
 easier: A younger helper watches the stopwatch and calls “now!” after each minute.
 next: This water ran by itself. Control it with a gate!
 how: 🛠️ Set up the clock
@@ -32,33 +33,40 @@ improve: 🚀 Improve the clock
 gap: Hole diameter
 construction:
   - [
-      "Mark the hole",
-      "Stand the tub on the table. Hold the ruler against it with zero at the bottom. Mark a dot 1 cm above the table. 🧑 An adult drills a 2 mm hole at the dot and smooths it.",
+      "Prepare the bottle",
+      "Draw a line on the bottle 7 cm above the table. 🧑 An adult cuts the bottle along the line and covers the sharp edge with tape. They drill a 2 mm hole in the middle of the cap and smooth it. Screw the cap on tightly.",
+    ]
+  - [
+      "Prepare the box",
+      "Lay the box on its side with the open side towards you. Stand the mug on top in the middle and draw round it. 🧑 An adult cuts out the circle with the craft knife.",
     ]
   - [
       "Tape the hole shut",
-      "Cut 8 cm of tape. Fold 1 cm over onto itself at one end. Now you have a tab. Dry the tub and stick the middle of the tape over the hole. Leave the tab loose and press the rest down firmly.",
+      "Cut 8 cm of tape. Fold 1 cm over onto itself at one end. Now you have a tab. Dry the cap and stick the middle of the tape over the hole. Leave the tab loose and press the rest down firmly.",
     ]
   - [
-      "Stand the tub by the bowl",
-      "Push the bowl up to the box until they touch. Stand the tub at the edge of the box next to the bowl. Turn the taped hole to face over the bowl. The tab points towards you.",
+      "Hang the bottle",
+      "Slide the bottle cap down into the circle until it stops. The tab points left. Tape it to the box with a piece of tape on the left and right. Slide the bowl under the cap. Is the bottle upright?",
     ]
   - [
       "Draw the start line",
-      "Cut a strip of tape almost as long as the tub is tall. Stick it upright on the side facing you. Stand the ruler beside it with zero at the bottom. Draw a line on the tape 11 cm up.",
+      "Cut 15 cm of tape. Stick it upright on the bottle, facing you, up to the rim. Stand the ruler beside it, zero on the box. Draw a line on the tape 14 cm up.",
     ]
   - [
       "Pour in the water",
-      "Pour in water with the cup. Stop about 1 cm above the line. Is it dry under the tub? Write three guesses in the table for how many mm the level will drop.",
+      "Pour in water with the mug. Stop about 1 cm above the line. Is it dry under the cap? Write three guesses in the table for how many mm the level will drop.",
     ]
   - [
       "Let the water out",
-      "Hold the tub with one hand. With the other, pull the tab until the tape comes off. Is the water running into the bowl?",
+      "Hold the bottle with one hand. With the other, pull the tab until the tape comes off. Is the water running into the bowl?",
     ]
   - [
       "Time the minutes",
-      "Keep your eyes level with the water. When it drops to the line, start the stopwatch. After 1, 2 and 3 minutes, draw a new line at the water level. Leave the stopwatch running. After the third line, stand the tub in the bowl and measure the gaps.",
+      "Look level with the water. When it drops to the line, start the stopwatch and let it run. After 1, 2 and 3 minutes, draw a new line at the water level. After the third line, let the rest run out and measure the gaps.",
     ]
 checks:
-  - ["Water misses the bowl", "Cover the hole with a finger. Push the bowl right up to the box and wipe up."]
-  - ["It drips under the tape", "Pour the water into the bowl. Dry the tub and cover the hole with new tape."]
+  - ["The bottle leans", "Straighten it in the circle and push it down. Then tape it again on the left and right."]
+  - [
+      "It drips under the tape",
+      "Let the water run into the bowl. Tighten the cap, dry it and cover the hole with new tape.",
+    ]

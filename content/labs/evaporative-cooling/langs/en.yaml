@@ -17,16 +17,16 @@ tools:
   - item: 🧵 Tea towel, 🕒 timer, ✏️ pencil, ✂️ scissors, 📏 ruler
 steps:
   - 🧑 With an adult, tape the thermometers to the blocks in the shade, probes out.
-  - ⏳ Same reading? Wet and wring one strip. Wrap both probes, add the bands and guess the result.
-  - ⏳ Wave the card 10 cm from the probes for 2 min. Write down both readings.
-  - Dry the probes, wait for a match. Rewet and wring the damp strip. Swap, repeat. ✅ Guess right?
+  - ⏳ Same reading? Wet and wring one strip.
+  - Wrap both probes, add the bands and guess the result.
+  - ⏳ Wave the card 10 cm from the probes for 2 min. Write down both readings. Dry the probes, wait for a match. Rewet and wring the damp strip. Swap, repeat. ✅ Guess right?
 rows: [Trial, Dry (°C), Damp (°C)]
 variants: ["1.", "2. swapped", "3. no waving"]
 reason: Water from the damp strip evaporates and takes heat from the probe, so it reads lower. Wind alone cannot cool the dry probe below air temperature. Guess right? Sweat cools you too.
 help: Cut the strips and card. Choose blunt probes and help tape them. Keep the table dry, wipe spills at once.
 challenges:
   child: How many °C apart are the readings? And once swapped?
-  teen: Change only the wind. Guess the gap after 2 min of still air. Use row 3.
+  teen: Change only the wind. Guess the gap after 2 min of still air. Measure it for row 3.
 easier: Wrap one finger in a damp strip and another in a dry one. Blow. What do you feel?
 next: Here heat left with water. Can a scarf keep it in?
 how: 🛠️ Wrap the probes
@@ -49,11 +49,11 @@ construction:
     ]
   - [
       "Wrap both probes",
-      "Hold the end of the strip against the tip of the probe. Wind the strip round and round until it runs out. Loop an elastic band twice around the top. Wrap the other probe the same way. The wraps do not touch the table.",
+      "Hold the end of the strip against the tip of the probe. Wind the strip round and round until it runs out. Loop an elastic band twice over the strip. Wrap the other probe the same way. The wraps do not touch the table.",
     ]
   - [
       "Wave at both probes",
-      "Hold the card by both short ends. Keep it upright like a wall, 10 cm from the probes. ⏳ Wave it towards the probes and back for 2 min. Do not touch the probes. Read both displays at once.",
+      "Hold the card by both short ends. Keep it upright like a wall, 10 cm from the probes. ⏳ Wave it towards the probes and back for 2 min. Do not touch the probes. Read both displays straight away.",
     ]
   - [
       "Swap the strips",

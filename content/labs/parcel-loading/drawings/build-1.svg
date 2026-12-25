@@ -1,20 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut one short end of the box away, down to the base</title>
-  <path d="M112.0 170.0L350.0 170.0L314.7 109.2L76.7 109.2Z" fill="#F2D6AC" stroke="#8F4A26" stroke-width="2.2"/>
-  <path d="M76.7 109.2L314.7 109.2L314.7 82.4L76.7 82.4Z" fill="#D2A06A" stroke="#8F4A26" stroke-width="2.2"/>
-  <path d="M350.0 170.0L314.7 109.2L314.7 82.4L350.0 143.1Z" fill="#D9AB72" stroke="#8F4A26" stroke-width="2.2"/>
-  <path d="M112.0 170.0L350.0 170.0L350.0 143.1L112.0 143.1Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
-  <path d="M112.0 170.0L76.7 109.2L76.7 82.4L112.0 143.1Z" fill="#F7DDB8" stroke="#8F4A26" stroke-width="1.32"/>
-  <path d="M112.0 143.1L112.0 153.6M112.0 159.6L112.0 170.0M112.0 170.0L107.4 162.0M104.3 156.8L99.7 148.8M96.7 143.6L92.0 135.6M89.0 130.4L84.4 122.4M81.3 117.2L76.7 109.2M76.7 109.2L76.7 98.8M76.7 92.8L76.7 82.4" fill="none" stroke="#BC3B25" stroke-width="3.96" stroke-linecap="butt"/>
-  <g data-role="dimension">
-    <path d="M112 186L350 186M112 180L112 192M350 180L350 192" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="231" y="214" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">17 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M94 171L58.72 110.2M88.81 174L99.19 168M53.53 113.3L63.91 107.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="68.36" y="152.62" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">7 cm</text>
-  </g>
-  <g data-symbol="hands/cut" transform="translate(80.72 77.36) rotate(60) scale(0.9 0.9)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cut the left short end of the box away: two corners and one line along the base</title>
+  <path d="M118.0 190.0L305.0 190.0L277.3 142.3L90.3 142.3Z" fill="#F2D6AC" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M90.3 142.3L277.3 142.3L277.3 115.9L90.3 115.9Z" fill="#D2A06A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M305.0 190.0L277.3 142.3L277.3 115.9L305.0 163.6Z" fill="#D9AB72" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M118.0 190.0L90.3 142.3L90.3 115.9L118.0 163.6Z" fill="#F7DDB8" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M118.0 190.0L305.0 190.0L305.0 163.6L118.0 163.6Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M118.00 163.60L118.00 172.68M118.00 177.73L118.00 186.81M117.07 188.40L112.51 180.55M109.98 176.18L105.42 168.33M102.88 163.97L98.32 156.12M95.79 151.75L91.23 143.90M90.30 139.11L90.30 130.03M90.30 124.98L90.30 115.90" fill="none" stroke="#BC3B25" stroke-width="4" stroke-linecap="butt"/>
+  <g data-symbol="hands/cut" transform="translate(90.28 122.02) rotate(90) scale(0.72 0.72)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -50,7 +42,7 @@
 </g>
 <!-- end hands/cut -->
   </g>
-  <g data-symbol="actions/adult" transform="translate(170 42)">
+  <g data-symbol="actions/adult" transform="translate(205 45)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
@@ -75,5 +67,17 @@
 </g>
 </g>
 <!-- end actions/adult -->
+  </g>
+  <g data-role="dimension">
+    <path d="M118 206L305 206M118 200L118 212M305 200L305 212" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="212" y="234" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">17 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M101 190L73.28 142.3M95.81 193L106.2 187M68.09 145.3L78.47 139.2" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="79" y="180" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">7 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M319 190L319 163.6M313 190L325 190M313 163.6L325 163.6" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="329" y="186" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">3 cm</text>
   </g>
 </svg>

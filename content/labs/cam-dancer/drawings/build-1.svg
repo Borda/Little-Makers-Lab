@@ -1,18 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Glue the printed parts onto cardboard and cut them out</title>
-  <rect x="14" y="6" width="166.6" height="207.76" rx="3" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
-  <rect x="16.94" y="7" width="154.84" height="70.56" rx="0" fill="#FFFFFF"/>
-  <rect x="16.94" y="78.52" width="84.28" height="127.4" rx="0" fill="#FFFFFF"/>
-  <ellipse cx="54.18" cy="42.26" rx="34.3" ry="34.3" fill="#7DBBDD" stroke="#153449" stroke-width="2"/>
-  <circle cx="54.18" cy="42.26" r="4.116" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
-  <ellipse cx="139.44" cy="42.26" rx="34.3" ry="34.3" fill="#7DBBDD" stroke="#153449" stroke-width="2"/>
-  <circle cx="129.64" cy="42.26" r="4.116" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
-  <ellipse cx="58.1" cy="107.92" rx="39.2" ry="24.5" fill="#7DBBDD" stroke="#153449" stroke-width="2"/>
-  <circle cx="58.1" cy="107.92" r="4.116" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
-  <rect x="21.84" y="146.14" width="39.2" height="39.2" rx="0" fill="#FAC151" stroke="#153449" stroke-width="2"/>
-  <rect x="72.8" y="143.2" width="19.6" height="58.8" rx="0" fill="#52B9AB" stroke="#153449" stroke-width="2"/>
-  <circle cx="82.6" cy="192.2" r="4.116" fill="#FFFFFF" stroke="#153449" stroke-width="1.6"/>
-  <g data-symbol="actions/glue" transform="translate(142 168) scale(0.85 0.85)">
+  <title>Glue the printed parts onto card and cut them out</title>
+  <rect x="10" y="8" width="161.92" height="204.24" rx="3" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+  <ellipse cx="44.96" cy="42.5" rx="32.2" ry="32.2" fill="#7DBBDD" stroke="#153449" stroke-width="2"/>
+  <rect x="33.46" y="31" width="23" height="23" rx="0" fill="#E6DBF6" stroke="#153449" stroke-width="1"/>
+  <ellipse cx="110.28" cy="42.5" rx="32.2" ry="32.2" fill="#7DBBDD" stroke="#153449" stroke-width="2"/>
+  <rect x="89.58" y="31" width="23" height="23" rx="0" fill="#E6DBF6" stroke="#153449" stroke-width="1"/>
+  <ellipse cx="49.56" cy="98.62" rx="36.8" ry="23" fill="#7DBBDD" stroke="#153449" stroke-width="2"/>
+  <rect x="38.06" y="87.12" width="23" height="23" rx="0" fill="#E6DBF6" stroke="#153449" stroke-width="1"/>
+  <rect x="144.688" y="12.6" width="23" height="55.2" rx="0" fill="#52B9AB" stroke="#153449" stroke-width="2"/>
+  <rect x="144.688" y="44.8" width="23" height="23" rx="0" fill="#E6DBF6" stroke="#153449" stroke-width="1"/>
+  <rect x="12.76" y="170.104" width="36.8" height="36.8" rx="0" fill="#FAC151" stroke="#153449" stroke-width="2"/>
+  <rect x="19.66" y="177.004" width="23" height="23" rx="0" fill="#E6DBF6" stroke="#153449" stroke-width="1"/>
+  <rect x="12.76" y="122.632" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <rect x="36.404" y="122.632" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <rect x="60.048" y="122.632" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <rect x="83.692" y="122.632" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <rect x="12.76" y="146.276" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <rect x="36.404" y="146.276" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <rect x="60.048" y="146.276" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <rect x="83.692" y="146.276" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <rect x="53.24" y="173.6" width="23" height="23" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2"/>
+  <g data-symbol="actions/glue" transform="translate(141 184) scale(0.8 0.8)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <g>
 <path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
@@ -25,7 +33,7 @@
 </g>
 <!-- end actions/glue -->
   </g>
-  <g data-symbol="hands/cut" transform="translate(168 38) rotate(0) scale(-0.8 0.8)">
+  <g data-symbol="hands/cut" transform="translate(141 48) scale(-0.8 0.8)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -61,18 +69,19 @@
 </g>
 <!-- end hands/cut -->
   </g>
-  <path d="M196 110L226 110M216.9 103.8L226 110L216.9 116.2" fill="none" stroke="#066E69" stroke-width="5"/>
-  <ellipse cx="272" cy="62" rx="38.5" ry="38.5" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
-  <circle cx="272" cy="62" r="4.62" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
-  <text data-role="part" x="290.7" y="71.36" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">A</text>
-  <ellipse cx="356" cy="62" rx="38.5" ry="38.5" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
-  <circle cx="345" cy="62" r="4.62" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
-  <text data-role="part" x="374.7" y="71.36" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">B</text>
-  <ellipse cx="284" cy="150" rx="44" ry="27.5" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
-  <circle cx="284" cy="150" r="4.62" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
-  <text data-role="part" x="302.7" y="159.36" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">C</text>
-  <path d="M369.7 149.9C369.6 148.9 372.4 147.6 373.1 146.5C373.8 145.3 374.4 143.1 374.4 141.8C374.4 140.5 373.8 138.3 373.1 137.1C372.4 136.0 370.8 134.4 369.7 133.7C368.5 133.0 366.3 132.4 365.0 132.4C363.7 132.4 361.5 133.0 360.3 133.7C359.2 134.4 357.6 136.0 356.9 137.1C356.2 138.3 355.6 140.5 355.6 141.8C355.6 143.1 356.2 145.3 356.9 146.5C357.6 147.6 360.4 148.9 360.3 149.9C360.2 151.0 357.6 154.0 356.0 153.8C354.4 153.6 351.1 150.8 349.4 148.4C347.7 146.0 345.7 138.6 344.0 137.0C342.3 135.4 337.9 134.8 337.4 137.0C336.9 139.2 338.3 148.6 340.4 152.6C342.5 156.6 350.3 162.0 352.4 165.2C354.5 168.4 355.9 172.0 355.4 174.8C354.9 177.6 351.5 182.7 348.8 185.0C346.1 187.3 338.7 189.1 336.8 191.0C334.9 192.9 334.8 196.9 335.6 198.2C336.4 199.5 339.0 200.8 342.2 200.0C345.4 199.2 354.5 194.3 357.8 192.8C361.1 191.3 363.2 189.6 365.0 189.8C366.8 190.0 369.7 191.9 370.4 194.0C371.1 196.1 368.3 203.1 369.8 204.8C371.3 206.5 379.6 208.6 381.2 206.0C382.8 203.4 382.1 191.3 381.2 186.8C380.3 182.3 375.1 177.9 374.6 174.8C374.1 171.7 375.5 168.4 377.6 165.2C379.7 162.0 387.5 156.6 389.6 152.6C391.7 148.6 393.1 139.2 392.6 137.0C392.1 134.8 387.7 135.4 386.0 137.0C384.3 138.6 382.3 146.0 380.6 148.4C378.9 150.8 375.6 153.6 374.0 153.8C372.4 154.0 369.8 151.0 369.7 149.9Z" fill="#F07F6B" stroke="#153449" stroke-width="2.5"/>
-  <circle cx="361.64" cy="140.6" r="1.55" fill="#153449"/>
-  <circle cx="368.36" cy="140.6" r="1.55" fill="#153449"/>
-  <path d="M361.2 144.8Q365.0 147.8 368.8 144.8" fill="none" stroke="#153449" stroke-width="1.75"/>
+  <path d="M194 112L218 112M208.9 105.8L218 112L208.9 118.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <ellipse cx="262" cy="46" rx="33.6" ry="33.6" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
+  <ellipse cx="335.6" cy="46" rx="33.6" ry="33.6" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
+  <ellipse cx="266" cy="116" rx="38.4" ry="24" fill="#7DBBDD" stroke="#153449" stroke-width="2.5"/>
+  <text data-role="part" x="262" y="54" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">A</text>
+  <text data-role="part" x="336" y="54" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">B</text>
+  <text data-role="part" x="266" y="124" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">C</text>
+  <rect x="226" y="158" width="38" height="38" rx="0" fill="#FAC151" stroke="#153449" stroke-width="2.5"/>
+  <rect x="374" y="14" width="23" height="56" rx="0" fill="#52B9AB" stroke="#153449" stroke-width="2.5"/>
+  <rect x="274" y="158" width="24" height="24" rx="0" fill="#CDB8EA" stroke="#153449" stroke-width="2.5"/>
+  <text data-role="count" x="286" y="208" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">9×</text>
+  <path d="M358.9 137.6C358.7 136.5 361.7 135.2 362.4 134.0C363.1 132.8 363.8 130.5 363.8 129.1C363.8 127.7 363.1 125.5 362.4 124.3C361.7 123.0 360.1 121.4 358.9 120.7C357.7 120.0 355.4 119.4 354.0 119.4C352.6 119.4 350.3 120.0 349.1 120.7C347.9 121.4 346.3 123.0 345.6 124.3C344.9 125.5 344.2 127.7 344.2 129.1C344.2 130.5 344.9 132.8 345.6 134.0C346.3 135.2 349.3 136.5 349.1 137.6C349.0 138.7 346.2 141.8 344.6 141.6C343.0 141.4 339.5 138.5 337.8 136.0C336.0 133.5 333.9 125.8 332.1 124.1C330.3 122.4 325.8 121.8 325.2 124.1C324.7 126.4 326.1 136.2 328.4 140.4C330.6 144.6 338.6 150.2 340.9 153.5C343.1 156.8 344.5 160.6 344.0 163.5C343.5 166.4 339.9 171.7 337.1 174.1C334.4 176.5 326.6 178.4 324.6 180.4C322.7 182.3 322.6 186.5 323.4 187.9C324.2 189.2 326.9 190.6 330.2 189.8C333.6 188.9 343.1 183.8 346.5 182.2C349.9 180.7 352.1 178.9 354.0 179.1C355.9 179.3 358.9 181.3 359.6 183.5C360.3 185.7 357.4 193.0 359.0 194.8C360.6 196.5 369.2 198.7 370.9 196.0C372.6 193.3 371.9 180.6 370.9 176.0C369.9 171.4 364.5 166.7 364.0 163.5C363.5 160.3 364.9 156.8 367.1 153.5C369.4 150.2 377.4 144.6 379.6 140.4C381.9 136.2 383.3 126.4 382.8 124.1C382.2 121.8 377.7 122.4 375.9 124.1C374.1 125.8 372.0 133.5 370.2 136.0C368.5 138.5 365.0 141.4 363.4 141.6C361.8 141.8 359.0 138.7 358.9 137.6Z" fill="#F07F6B" stroke="#153449" stroke-width="2.5"/>
+  <circle cx="350.5" cy="127.875" r="1.55" fill="#153449"/>
+  <circle cx="357.5" cy="127.875" r="1.55" fill="#153449"/>
+  <path d="M350.0 132.2Q354.0 135.4 358.0 132.2" fill="none" stroke="#153449" stroke-width="1.75"/>
 </svg>

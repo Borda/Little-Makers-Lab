@@ -6,7 +6,7 @@ Compare 100 g of water with 100 g of clean dry sand. Use matching narrow lidded 
 
 `make model heat-storage` checked 100.00 g nominal in each cup. At the illustrated bulk densities, water is 5.31 cm deep and sand 3.32 cm. The modelled probe tips are submerged by 2.65 and 1.66 cm respectively without touching the base. Both cups fit in the 3 cm bath with 3.82 cm clearance at each end and 4.51 cm on each side, in a bowl modelled as 20 × 15 cm. Each cup displaces 65.6 mL at this depth. The lid geometry was checked on both rims. Use a tip-reading probe that can measure within the shallower sample.
 
-Sand packing, moisture, temperature gradients and differences in heat loss can affect the cooling curves. The result is a comparison of the two cups under these conditions. It does not measure specific heat by itself. If the samples still differ by more than 1 °C after 15 minutes, an adult renews the bath with water of 38 °C. The socks in the oldest challenge are an extra trial with one change, and the card makes no claim about its result. Confirm warming time, probe response and observable cooling with the family's equipment. No simulation, print, physical or child trial is recorded.
+Sand packing, moisture, temperature gradients and differences in heat loss can affect the cooling curves. The result is a comparison of the two cups under these conditions. It does not measure specific heat by itself. If the samples still differ by more than 1 °C after 15 minutes, an adult renews the bath with water of 38 °C. One bath and the water sample take about 0.9 litres in a round 20 cm bowl, so the supplies name another fresh litre for a renewed bath and one for the repeat in the oldest challenge. The socks in the oldest challenge are an extra trial with one change, and the card makes no claim about its result. Confirm warming time, probe response and observable cooling with the family's equipment. No simulation, print, physical or child trial is recorded.
 
 ## 📚 Sources and supplies
 
@@ -23,6 +23,7 @@ Sand packing, moisture, temperature gradients and differences in heat loss can a
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies and building step 3.
 - **v3.0** — Add a simpler start and a link to *Dark and light paper*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Heat stores* and revise the construction steps.
 - **v1.3** — Tare each cup and lift each lid in turn to measure with one probe.

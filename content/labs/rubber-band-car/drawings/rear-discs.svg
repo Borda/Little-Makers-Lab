@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" stroke-linecap="round" stroke-linejoin="round">
+  <title>Two small discs stand apart on each end of the rear axle</title>
+  <g transform="translate(12 100) scale(.72)" stroke-width="2.4">
+    <path d="M20 -75V75M140 -50V50" fill="none" stroke="#FFC971" stroke-width="4"/>
+    <path d="M0 -40H160V40H0V15H40V-15H0Z" fill="#E9BE85" stroke="#8F4A26"/>
+    <circle cx="120" r="3" fill="#FFFFFF" stroke="#8F4A26"/>
+    <path d="M20 -40V-15M20 15V40M140 -40V40" fill="none" stroke="#0B5A55" stroke-width="7" stroke-linecap="butt"/>
+    <path d="M5 -27H35M5 27H35M125 -27H155M125 27H155" fill="none" stroke="#FFE052" stroke-width="10" stroke-linecap="butt"/>
+    <path d="M115 -50H165V-44H115ZM115 44H165V50H115ZM-2.5 -48H42.5V-45H-2.5ZM-2.5 -75H42.5V-72H-2.5ZM-2.5 45H42.5V48H-2.5ZM-2.5 72H42.5V75H-2.5Z" fill="#E9BE85" stroke="#8F4A26"/>
+  </g>
+  <path d="M0 34H138V166H0ZM7.4 143.2a19 19 0 1 0 38 0a19 19 0 1 0 -38 0Z" fill="#FFFFFF" fill-opacity=".55" fill-rule="evenodd"/>
+  <circle cx="26.4" cy="143.2" r="19" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+  <path d="M40.4 130.2L166 26M40.4 156.2L166 152" fill="none" stroke="#1C62A4" stroke-width="1.6"/>
+  <circle cx="26.4" cy="143.2" r="19" fill="none" stroke="#1C62A4" stroke-width="4"/>
+  <path d="M172 16H268Q273 25 268 34T268 52H172Q167 43 172 34T172 16Z" fill="#E9BE85" stroke="none"/>
+  <path d="M172 16H268M172 52H268" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M268 16Q273 25 268 34T268 52M172 52Q167 43 172 34T172 16" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+  <rect x="213" y="52" width="7.8" height="91" fill="#FFC971" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M209 14V52H224.8V14Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="1.8"/>
+  <rect x="188" y="24" width="58" height="17" fill="#FFE052" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M174 65.0H266Q271 66.95 266 68.9T266 72.8H174Q169 70.85 174 68.9T174 65.0Z" fill="#E9BE85" stroke="none"/>
+  <path d="M174 65.0H266M174 72.8H266" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M266 65.0Q271 66.95 266 68.9T266 72.8M174 72.8Q169 70.85 174 68.9T174 65.0" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+  <path d="M174 135.2H266Q271 137.15 266 139.1T266 143.0H174Q169 141.05 174 139.1T174 135.2Z" fill="#E9BE85" stroke="none"/>
+  <path d="M174 135.2H266M174 143.0H266" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M266 135.2Q271 137.15 266 139.1T266 143.0M174 143.0Q169 141.05 174 139.1T174 135.2" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+  <path d="M213 65.0V72.8H220.8V65.0M213 135.2V143.0H220.8V135.2" fill="#FFC971" stroke="#8A5A12" stroke-width="1.2"/>
+  <g data-role="dimension">
+    <path d="M186 52V65.0M180 52H192M180 65.0H192M186 65.0V82" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <text data-role="measure" x="190" y="100" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">5 mm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M288 65.0V143.0M280 65.0H296M280 143.0H296" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <text data-role="measure" x="298" y="172" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">3 cm</text>
+  </g>
+  <text data-role="count" x="60" y="188" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">2×</text>
+</svg>

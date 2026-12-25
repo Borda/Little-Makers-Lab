@@ -1,11 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="166mm" height="128mm" viewBox="0 -14 166 128" fill="none" stroke="#8F4A26" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
-  <!-- The left locator uses the same wheel-down plan and left-hand notch as steps 11 and 12. -->
+  <!-- The left locator uses the same wheel-down plan and left-hand notch as steps 14 and 15. -->
   <!-- Two equal books carry the wheels and leave a gap for the hand below. -->
   <path d="M0 27H72V45H0ZM0 62H72V80H0Z" fill="#5FB4EE" stroke="#1F4E86" stroke-width=".9"/>
   <g transform="translate(6 53.5) scale(.3417)" stroke-width="2.5">
-    <path d="M20 -50V50M140 -50V50" stroke="#FFC971" stroke-width="4"/>
+    <path d="M20 -75V75M140 -50V50" stroke="#FFC971" stroke-width="4"/>
     <path d="M0 -40H160V40H0V15H40V-15H0Z" fill="#EBC38D"/>
-    <path d="M-5 -50h50v6H-5ZM115 -50h50v6h-50ZM-5 44h50v6H-5ZM115 44h50v6h-50Z" fill="#EBC38D"/>
+    <path d="M115 -50h50v6h-50ZM115 44h50v6h-50Z" fill="#EBC38D"/>
+    <rect x="-5" y="-75" width="50" height="30" rx="1" fill="#EBC38D" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M-4.1 -73.5V-46.5M-1.7 -73.5V-46.5M2.3 -73.5V-46.5M7.5 -73.5V-46.5M13.5 -73.5V-46.5M20.0 -73.5V-46.5M26.5 -73.5V-46.5M32.5 -73.5V-46.5M37.7 -73.5V-46.5M41.7 -73.5V-46.5M44.1 -73.5V-46.5" fill="none" stroke="#B97842" stroke-width="1.4"/>
+    <rect x="-5" y="45" width="50" height="30" rx="1" fill="#EBC38D" stroke="#8F4A26" stroke-width="2.5"/>
+    <path d="M-4.1 46.5V73.5M-1.7 46.5V73.5M2.3 46.5V73.5M7.5 46.5V73.5M13.5 46.5V73.5M20.0 46.5V73.5M26.5 46.5V73.5M32.5 46.5V73.5M37.7 46.5V73.5M41.7 46.5V73.5M44.1 46.5V73.5" fill="none" stroke="#B97842" stroke-width="1.4"/>
     <circle cx="120" cy="0" r="4.3" fill="white"/>
     <path d="M118 1q-2 -5 2 -5t2 5" stroke="#A63A16" stroke-width="3.1"/>
     <path d="M118 1q-2 -5 2 -5t2 5" stroke="#FF7937" stroke-width="1.8"/>

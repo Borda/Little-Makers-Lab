@@ -24,7 +24,7 @@ The model showed four contacts on the level floor and on the 1 cm block with the
 
 ## ♻️ Converting the rubber band car
 
-Use the [original car](../rubber-band-car/README.md) with its 16 × 8 cm deck, 10 cm shafts and double-layer 5 cm wheels. Let the band unwind under control, then remove it and the anchor peg. Leave the two rear bearings in place. Lift the whole front wheelset by peeling off its tape. Centre the 6 × 2 cm strip with its pin on the 8 cm straw. Reuse the original front line 2 cm from the nose, with the same pivot as above. The 2 × 1 cm pad covers the old anchor hole. Check for free rotation and re-centre the shafts before each comparison.
+Use the [original car](../rubber-band-car/README.md) with its 16 × 8 cm deck, 10 cm front shaft, 15 cm rear shaft and 5 cm wheels. The two wide rear wheels stay where they are, and the front ones are double-layer discs. Let the band unwind under control, then remove it and the anchor peg. Leave the two rear bearings in place. Lift the whole front wheelset by peeling off its tape. Centre the 6 × 2 cm strip with its pin on the 8 cm straw. Reuse the original front line 2 cm from the nose, with the same pivot as above. The 2 × 1 cm pad covers the old anchor hole. Check for free rotation and re-centre the shafts before each comparison.
 
 The model checks the conversion separately from the rendered car. With the original bearings 12 cm apart along the deck, the new front stack raises the nose. The deck pitches up 4.53° on the flat. Both rear wheels stay seated and the free axle keeps all four contacts on 0.5 cm and 1 cm steps. At 1 cm the deck pitches up 6.97°, the axle rolls 6.15° and the strip clears the deck by 0.38 cm. The centred wheels have 4 mm of space beside their straws and over 3 mm between the tilted front wheels and the deck. Locking the pivot gives 9.29° of pitch and a 1 cm gap under the opposite front wheel. These static poses assume straight parts and centred shafts. Sideways play, tape thickness and wheel rubbing need a physical check.
 
@@ -36,6 +36,7 @@ The model checks the conversion separately from the rendered car. With the origi
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the supplies, the link to the next lab, step 4 and building step 9. Redraw the test pictures.
 - **v3.0** — Add a simpler start and a link to *Steering with the front axle*. Set the time to 60 minutes instead of 45. Redraw the illustrations in the shared style. Rearrange the picture guide into 11 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Pivoting axle* and revise the trial heading.
 - **v1.2** — Add checked-science sources, reword the axle steps and raise difficulty to advanced.

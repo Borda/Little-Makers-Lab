@@ -1,12 +1,15 @@
 """Build the box, bent guide and lift gate for the cord experiment.
 
-Purpose: Check the tube and cord diameters, bend fit, length allowance, lid scale and three lifting positions.
+Purpose: Check the tube and cord diameters, bend fit, length allowance, lid scale, the room of the gate on its
+    stand and three lifting positions.
 Scope: Use nominal dimensions in centimetres and an inextensible taut cord. The bend is smooth
-    and the gate has a fixed tape-hinge axis. Friction, cord stretch and hinge stiffness are unmeasured.
+    and the gate turns on a fixed split pin in a folded card stand. Friction, cord stretch and the play of the pin
+    are unmeasured.
 Usage: Run make model corner-cable from the repository root.
 Outputs: Add the box, the lowered gate and the routed cord to the Blender opening scene and print
     the fitted geometry and the idealised tip heights. The gate stays down so the picture keeps the result open.
-Failure: Raise ValueError if the tube crosses the box, the scale leaves the lid or a pull exceeds the free travel.
+Failure: Raise ValueError if the tube crosses the box, the scale leaves the lid, a pull exceeds the free travel,
+    the cord touches the stand or the short end of the gate meets the table or the wall.
 Used by: tools/studio.py during model checks and illustrated lab builds.
 """
 
@@ -72,11 +75,88 @@ def swing(outlet: tuple[float, float], hinge: tuple[float, float], lever: float,
     return angle
 
 
+def plate(name: str, outline: list[tuple[float, float]], y: float, depth: float, finish: bpy.types.Material) -> None:
+    """Cut one upright card part from its outline in the X-Z plane."""
+    n = len(outline)
+    vertices = [(x, y + side * depth / 2, z) for side in (-1, 1) for x, z in outline]
+    faces = [tuple(range(n)), tuple(reversed(range(n, 2 * n)))]
+    faces += [(i, i + n, (i + 1) % n + n, (i + 1) % n) for i in range(n)]
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], faces)
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    mesh.materials.append(finish)
+
+
+def turned(points: list[tuple[float, float]], pin: tuple[float, float], angle: float) -> list[tuple[float, float]]:
+    """Turn points of the gate round the pin."""
+    return [(pin[0] + x * cos(angle) - z * sin(angle), pin[1] + x * sin(angle) + z * cos(angle)) for x, z in points]
+
+
+def gate_outline(d: dict) -> list[tuple[float, float]]:
+    """Return the corners of the gate from its pin.
+
+    The lower corner behind the pin is cut off.
+    """
+    arm, tail, high = d["gate_arm"], d["gate_tail"], d["gate_height"]
+    low = -d["pin_height"]
+    cut = d["tail_cut"]
+    return [(cut - tail, low), (arm, low), (arm, low + high), (-tail, low + high), (-tail, low + cut)]
+
+
+def check_lift(d: dict, outlet: tuple[float, float], pin: tuple[float, float], wall: float) -> None:
+    """Lift the gate for every trial and check its short end and the cord beside the stand."""
+    outline = gate_outline(d)
+    trials = [(pull, d["cord_hole"]) for pull in (0, *d["pulls"])] + [(2, d["near_hole"])]
+    for pull, lever in trials:
+        angle = swing(outlet, pin, lever, pull) if pull else 0
+        corners = turned(outline, pin, angle)
+        tie = turned([(lever, 0)], pin, angle)[0]
+        corner = (wall + d["stand_leg"], d["stand_height"])
+        along = (corner[0] - outlet[0]) / (tie[0] - outlet[0])
+        over = outlet[1] + along * (tie[1] - outlet[1]) - corner[1] if 0 < along < 1 else 9
+        floor, side = min(z for _, z in corners), min(x for x, _ in corners) - wall
+        if floor < -1e-6 or side < 0.15 or over < 0.3:
+            raise ValueError(f"Too little room: table {floor:.2f}, wall {side:.2f}, stand {over:.2f} cm")
+        print(
+            f"Cord {lever:g} cm from the pin, pull {pull:g} cm: lower corner of the tip {corners[1][1]:.2f} cm up, "
+            f"short end {side:.2f} cm from the wall, cord {over:.2f} cm above the stand"
+        )
+
+
+def show_gate(d: dict, pin: tuple[float, float], wall: float) -> None:
+    """Fold the stand, tape it to the box and pin the lowered gate in front of it."""
+    white = material("Gate card", (0.93, 0.92, 0.88), (18, 19, 20), 0.004)
+    red = material("Red stripe", (0.76, 0.16, 0.09), (22, 23, 24), 0.005)
+    grey = material("Grey stand card", (0.40, 0.52, 0.62), (18, 19, 20), 0.004)
+    tape = material("Tape", (0.88, 0.75, 0.54), (12, 19, 13), 0.004)
+    brass = material("Brass split pin", (0.85, 0.60, 0.18), (12, 12, 12), 0.002)
+    leg, high, card = d["stand_leg"], d["stand_height"], d["card"]
+    box("Stand leg", (wall + leg / 2, 0, high / 2), (leg, 2 * card, high), grey, 0)
+    for side in (-1, 1):
+        box("Stand flange", (wall + card / 2, side * leg / 2, high / 2), (card, leg, high), grey, 0)
+        box("Stand tape", (wall + card + 0.02, side * leg, high / 2), (0.04, 1.5, high - 0.4), tape, 0.01)
+    y = -d["gate_layers"] * card / 2 - card - 0.05
+    thick = d["gate_layers"] * card
+    plate("Lowered gate", turned(gate_outline(d), pin, 0), y, thick, white)
+    low, top = -d["pin_height"], d["gate_height"] - d["pin_height"]
+    for i in range(4):
+        x = 0.9 + 1.8 * i
+        stripe = [(x, low), (x + 0.9, low), (x + 0.9, top), (x, top)]
+        plate("Stripe", turned(stripe, pin, 0), y - thick / 2 - 0.01, 0.02, red)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.42, location=(pin[0], y - thick / 2, pin[1]), scale=(1, 0.35, 1))
+    bpy.context.object.name = "Split pin"
+    bpy.context.object.data.materials.append(brass)
+    string = material("Red cord", (0.62, 0.09, 0.05), (28, 29, 20), 0.005)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.27, location=(pin[0] + d["cord_hole"], y - thick / 2 - 0.12, pin[1]))
+    bpy.context.object.name = "Knot"
+    bpy.context.object.data.materials.append(string)
+
+
 def assemble() -> None:
     """Solve for the gate positions and show the start of the test."""
     d = dimensions()
     length, width, height = d["box"]
-    gate_length, _, gate_depth = d["gate"]
     outer, inner = d["straw_outer_diameter"] / 2, d["straw_inner_diameter"] / 2
     radius = d["bend_radius"]
     exit_x, exit_z = length / 2 + d["side_offset"], d["exit_height"]
@@ -90,32 +170,24 @@ def assemble() -> None:
         + [(exit_x, exit_z)]
     )
     cord_radius = d["cord_diameter"] / 2
-    hinge_x, hinge_z = length / 2, gate_depth / 2
-    lever = gate_length - 0.35
-    slack_free = dist(route[-1], (hinge_x + lever, hinge_z))
+    pin = (length / 2 + d["pin_out"], d["pin_height"])
+    slack_free = dist(route[-1], (pin[0] + d["cord_hole"], pin[1]))
     routing = sum(dist(a, b) for a, b in pairwise(route))
     if (
         cord_radius >= inner
         or exit_x - outer <= length / 2
         or not 0 < exit_z < bend_z < top_z
         or min(dist((x, z), (min(x, length / 2), min(z, height))) for x, z in route) <= outer
-        or routing + slack_free + 3 >= d["cord_length"]
+        or routing + slack_free + d["knot"] + 4 >= d["cord_length"]
     ):
         raise ValueError("Check guide clearance, cord allowance and the open path around the box edge")
 
     if inlet[0] - max(d["pulls"]) <= -length / 2:
         raise ValueError("The scale should fit on the lid in front of the straw")
 
-    hinge = (hinge_x, hinge_z)
-    for pull in d["pulls"]:
-        tip = hinge_z + gate_length * sin(swing(route[-1], hinge, lever, pull))
-        print(f"Pull {pull:g} cm: gate tip {tip:.2f} cm above the table")
-    near = hinge_z + gate_length * sin(swing(route[-1], hinge, d["near_tie"], 2))
-    print(f"Tied {d['near_tie']:g} cm from the hinge, pull 2 cm: gate tip {near:.2f} cm above the table")
+    check_lift(d, route[-1], pin, length / 2)
 
     kraft = material("Box card", (0.50, 0.29, 0.13), (18, 22, 23), 0.008)
-    white = material("Gate card", (0.93, 0.92, 0.88), (18, 19, 20), 0.004)
-    red = material("Red stripe", (0.76, 0.16, 0.09), (22, 23, 24), 0.005)
     straw = material("Straw blue", (0.36, 0.66, 0.86), (12, 12, 12), 0.003)
     red_cord = material("Red cord", (0.62, 0.09, 0.05), (28, 29, 20), 0.005)
     tape = material("Tape", (0.88, 0.75, 0.54), (12, 19, 13), 0.004)
@@ -142,21 +214,14 @@ def assemble() -> None:
     for x in (-5.2, 5.3):
         box(f"Foot tape on the wall {x}", (x, -width / 2 - 0.02, 0.7), (2.6, 0.04, 1.4), tape, 0.01)
         box(f"Foot tape on the table {x}", (x, -width / 2 - 0.75, 0.02), (2.6, 1.5, 0.04), tape, 0.01)
-    box("Hinge tape on the wall", (hinge_x + 0.02, 0, 0.55), (0.04, 2.6, 1.1), tape, 0.01)
-    box("Hinge tape on the gate", (hinge_x + 0.55, 0, gate_depth + 0.02), (1.1, 2.6, 0.04), tape, 0.01)
     tube(route, inner, outer, straw)
 
-    gate_width = d["gate"][1]
-    box("Lowered gate", (hinge_x + gate_length / 2, 0, hinge_z), d["gate"], white, 0.02)
-    for stripe in range(4):
-        x = hinge_x + 1.6 + stripe * 1.7
-        box(f"Stripe {stripe + 1}", (x, 0, gate_depth + 0.006), (0.85, gate_width, 0.012), red, 0)
-    box("Cord tape", (hinge_x + lever, 0, gate_depth + 0.12), (0.7, 1.6, 0.2), tape, 0.06)
+    show_gate(d, pin, length / 2)
     for mark in d["pulls"]:
         box(f"Pencil mark {mark:g}", (inlet[0] - mark, 0, height + 0.006), (0.07, 2.4, 0.012), graphite, 0)
     box("Flag", (inlet[0] - 0.36, 0, top_z + 0.5), (0.7, 0.05, 1.2), flag, 0.01)
-    tie = (hinge_x + lever, gate_depth + 0.1)
-    spare = d["cord_length"] - routing - slack_free
+    tie = (pin[0] + d["cord_hole"], pin[1])
+    spare = d["cord_length"] - routing - slack_free - d["knot"]
     edge = -length / 2 - 0.2
     drop = spare - (inlet[0] - edge)
     hanging = [(edge - 0.25 * sin(i * pi / 12), top_z - 0.25 + 0.25 * cos(i * pi / 12)) for i in range(7)]
@@ -166,5 +231,5 @@ def assemble() -> None:
     light((-7, -15, 23), (0, 0, 3), 5500, 13)
     light((14, 11, 21), (0, 0, 3), 4300, 14)
     print(
-        f"Cord clearance {(inner - cord_radius):.2f} cm radially, guide path {routing:.2f} cm, cord {d['cord_length']:g} cm"
+        f"Cord clearance {(inner - cord_radius):.2f} cm radially, guide path {routing:.2f} cm, cord {d['cord_length']:g} cm, {spare:.2f} cm in front of the straw"
     )

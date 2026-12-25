@@ -1,51 +1,54 @@
 title: Magnetic maze
 question: 🔮 Predict – How narrow a bend can you steer a clip around?
 materials:
-  - item: 📦 Smooth thin card
-    detail: larger than 26 × 24 cm
-  - item: 📎 1 steel paper clip
+  - item: 📦 Shoebox with a lid
+    detail: at least 28 × 17 × 10 cm
+  - item: 📄 A4 sheet of paper and 🟨 clear tape
+  - item: 🧻 Toilet roll tube, 📎 1 steel clip
     detail: 3 cm
 tools:
   - item: 🧲 Weak magnet in a case
     detail: 4 cm across
-  - item: 📚 2 equally thick books
-    detail: about 5 cm
   - item: 📏 Ruler, ✏️ pencil and ✂️ scissors
 steps:
-  - "Draw a 26 × 24 cm rectangle on card and cut it out."
-  - "Draw three paths on it. Choose the first one to drive. Guess yes or no for each width."
-  - "🧑 An adult checks the case. Rest the top and bottom card edges on the books, not the paths."
-  - "Lay the clip lengthwise on the start. Press the magnet up under it. Steer slowly to the finish. No solid line touched? Write yes, otherwise no. Then try the others."
+  - "🧑 An adult checks the magnet case. Does a clip in the lid follow the magnet below? Then build."
+  - "Draw the maze, build the table and make the handle."
+  - "Choose your first path. Guess yes or no for each width."
+  - "Lay the clip lengthwise on the start. Reach through the window and press the magnet up under it. Hold the table. Steer slowly to the finish. No solid line touched? Write yes, else no. Try the others."
 rows: [Width, My guess, Finished]
 variants: [2 cm, 3 cm, 4 cm]
-reason: The magnet pulls the steel clip even through card. Friction slows it, so it lags in the bend and swings to the line. Was your guess right? Magnets attract steel fridge doors too.
-help: Supervise. Cracked case, loose part? Stop. No small or strong magnets. Nothing in mouths. If swallowed, see a doctor at once.
-easier: A younger referee calls out when the clip touches a line.
-next: The magnet pulled through one card. Can it do more?
+reason: The magnet pulls the steel clip even through card. Friction slows it, so it lags in the bend and swings to the line. Good guess? A magnet pulls steel fridge doors too.
+help: Supervise. Cracked case, loose part? Stop. No small or strong magnets. Not for mouths. Magnet swallowed? See a doctor now.
+easier: No table? Lay the paper on thin card on two books. Hold the magnet.
+next: It pulled through a lid. Can it manage more layers?
 challenges:
-  child: "Drive the narrowest and widest paths three times each. How far apart are the clean runs?"
-  teen: "Drive one path three times with a pause before the bend, three without. Guess the difference in touches."
-how: 🛠️ Draw paths and steer the clip
+  child: "Drive the narrowest and widest paths 3 times each. Compare clean runs."
+  teen: "Drive one path 3 times with a pause before the bend, 3 without. Guess: fewer touches?"
+how: 🛠️ Build the table and steer the clip
 why: 💡 Understand the pull
 test: 🧪 Compare the runs
 improve: 🚀 Improve the maze
-gap: Card
+gap: Paper
 construction:
   - [
-      "Mark three starts",
-      "Lay the cut card with a long edge towards you. Along the bottom edge measure 4, 12 and 20 cm from the left corner. From each place measure 8 cm up and make a dot. These are the starts.",
-    ]
-  - [
       "Draw the middle lines",
-      "From each dot draw a dashed line along the ruler, 6 cm up and then 3 cm to the right. Draw a small square at its end. This is the finish.",
+      "Cut a 26 × 15 cm rectangle from the paper and lay a long edge towards you. Along the bottom edge measure 4 cm from the left corner, then 8 cm twice. From each place measure 4 cm up and make a dot, the start. From it draw a dashed line 6 cm up and 3 cm to the right. End with a small square, the finish.",
     ]
   - [
       "Draw the edges of the paths",
       "Draw the edges as solid lines on both sides of the dashed one. They are 1 cm from it on the first path, 15 mm on the second and 2 cm on the third. Start 15 mm below the dot and stop 15 mm beyond the square. Leave both ends of the path open.",
     ]
+  - [
+      "Build the game table",
+      "🧑 An adult uses scissors to cut a window in a long wall of the box, 3 cm from the corners and 8 cm deep. Tape the paper into the lid by its corners. Lay the lid on the box with its rims up and the starts by the window. Tape it to the box from outside with six strips.",
+    ]
+  - [
+      "Make the handle",
+      "Shorten the tube to 7 cm. Snip one end 4 times, 15 mm deep, and fold the tabs in. Stand it with the tabs up and put the magnet in the middle. Tape it down with two crossed strips. Press their ends onto the tube. Does the magnet stay on when you turn the handle over? After play, put it and the clip out of small children’s reach.",
+    ]
 checks:
   - [
       "The clip stayed behind",
-      "Press the whole face of the magnet up against the card. Put the clip back on the start and go more slowly.",
+      "Press the whole face of the magnet against the lid and go more slowly. No pull even before you built? Use a box with a thinner lid.",
     ]
   - ["The clip lies across the start", "Turn it along the dashed line. Then it fits between the solid lines."]

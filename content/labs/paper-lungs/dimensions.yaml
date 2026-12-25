@@ -5,5 +5,11 @@ paper_bag: [12, 16]
 straw_length: 10
 straw_diameter: 0.6
 insertion: 2
+# Thin card strip for each collar: width along the straw, then length before folding in half.
+collar: [2, 10]
+card_thickness: 0.04
+# The pressed card meets beside the straw at this distance from its centre.
+collar_pinch: 0.6
+tape_width: 2
 bellows_heights: [4, 2, 0]
 paper_heights: [0.8, 2.8, 4.8]

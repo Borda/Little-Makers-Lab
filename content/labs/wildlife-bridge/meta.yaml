@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: wildlife-bridge
 views:
-  preview: { position: [0, -18, 45], target: [4, 0, 0], scale: 46, size: [1440, 880] }
-  lab: { position: [2, -20, 45], target: [4, 0, 0], scale: 48, size: [1440, 760] }
-minutes: 25
+  preview: { position: [6, -40, 34], target: [5, 0, 0.5], scale: 41, size: [1440, 880] }
+  lab: { position: [6, -40, 34], target: [5, 0, 0.5], scale: 41, size: [1440, 760] }
+minutes: 25–50
 age: 7–12
 next: food-web
 difficulty: easy
@@ -12,3 +12,6 @@ layout: card
 image: drawings/cover.svg
 caption: 5 cm
 comparison: drawings/trails.svg
+troubleshooting:
+  - { image: drawings/fault-1.svg }
+  - { image: drawings/fault-2.svg }

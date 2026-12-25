@@ -1,13 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
-  <title>Wheel with eight teeth and strip with a folding foot at full size</title>
+  <title>Wheel with eight teeth, strip with a folding foot and three battlements at full size</title>
   <path d="M85.000 144.000L85.000 126.500L134.497 123.497L122.123 111.123L155.000 74.000L137.500 74.000L134.497 24.503L122.123 36.877L85.000 4.000L85.000 21.500L35.503 24.503L47.877 36.877L15.000 74.000L32.500 74.000L35.503 123.497L47.877 111.123Z" fill="#CFE6F4" stroke="#153449" stroke-width="0.7"/>
   <circle cx="85" cy="74" r="1.6" fill="#FFFFFF" stroke="#153449" stroke-width="0.6"/>
   <path d="M80 74H90M85 69V79" fill="none" stroke="#153449" stroke-width="0.4"/>
-  <path d="M8 162H93V197H63V177H8Z" fill="#F8C3B5" stroke="#153449" stroke-width="0.7"/>
-  <path d="M63.0 177.0L66.3 177.0M68.3 177.0L71.7 177.0M73.7 177.0L77.0 177.0M79.0 177.0L82.3 177.0M84.3 177.0L87.7 177.0M89.7 177.0L93.0 177.0" fill="none" stroke="#153449" stroke-width="0.7" stroke-linecap="butt"/>
+  <path d="M8 168H68V148H98V183H8Z" fill="#F8C3B5" stroke="#153449" stroke-width="0.7"/>
+  <path d="M68.0 168L71.3 168M73.3 168L76.6 168M78.6 168L81.9 168M83.9 168L87.2 168M89.2 168L92.5 168M94.5 168L98 168" fill="none" stroke="#153449" stroke-width="0.7" stroke-linecap="butt"/>
+  <rect x="8" y="185.7" width="30" height="28" rx="0" fill="#CFE6F4" stroke="#153449" stroke-width="0.7"/>
+  <rect x="38" y="185.7" width="30" height="28" rx="0" fill="#CFE6F4" stroke="#153449" stroke-width="0.7"/>
+  <rect x="68" y="185.7" width="30" height="28" rx="0" fill="#CFE6F4" stroke="#153449" stroke-width="0.7"/>
   <g data-role="dimension">
-    <path d="M15 150H155M15 148V152M155 148V152" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="40" y="157" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.4">14 cm</text>
+    <path d="M8 162L68 162M8 160V164M68 160V164" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="38" y="159" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5.4">6 cm</text>
   </g>
   <g data-role="dimension">
     <path d="M112 160H162V210H112Z" fill="none" stroke="#153449" stroke-width="0.65"/>

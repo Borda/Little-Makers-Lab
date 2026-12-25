@@ -7,7 +7,17 @@ left: 24
 right: [24, 26, 28]
 challenge: 25
 initial_level: 15
-# Pencil marks on the box start at its lower edge and reach 2 cm to each side of the upright line.
+# Marks reach 2 cm to each side of the upright line. Heights start at the lower edge of the box.
 mark: 2
 box: [26, 12, 30]
 tray: [40, 20]
+# Two strips of 3 mm corrugated card. The narrow one is glued to the box, the wide one on top of it.
+board: 0.3
+rail: { width: 5, foot: 2, bottom: 12, top: 30 }
+# Thin card, 6 cm high and 8 cm wide, folded round both edges of the wide strip.
+slider: { height: 6, width: 8, thickness: 0.03, play: 0.1 }
+# The peg stands in a hole just below the slider, to the right of the tube. One hole for every centimetre.
+peg: { length: 6, radius: 0.15, offset: 1.7 }
+stops: [24, 25, 26, 27, 28]
+# Weights in grams: the empty box is an estimate, the closed 0.5 l bottle lies on its floor.
+weight: { box: 130, bottle: 520 }

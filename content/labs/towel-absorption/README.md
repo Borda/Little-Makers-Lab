@@ -21,6 +21,7 @@ The [local model](scripts/towel_absorption.py) measured a 5.00 cm cup opening an
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the explanation and the challenges. Correct the English wording of the link to the next lab.
 - **v3.0** — Add a simpler start and a link to *Felt-tip pen chromatography*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Towel absorbency* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Towel absorbency* and update the supporting notes.

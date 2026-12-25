@@ -1,31 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 168" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut-bottle rain gauge with a zero mark beside one dose of water</title>
-  <rect data-map="hide" width="360" height="168" rx="14" fill="#DDD6C9"/>
-  <path data-map="hide" d="M0 104H360V154Q360 168 346 168H14Q0 168 0 154Z" fill="#E9E2D4"/>
-  <ellipse cx="140" cy="149" rx="58" ry="10" fill="#C3B9A9"/>
-  <path d="M85 22V137Q88 156 132 156T179 137V22Z" fill="#E3F0F6" stroke="#4A6273" stroke-width="2.4"/>
-  <path d="M86 127V137Q89 155 132 155T178 137V127Z" fill="#3E8FD0" stroke="none" stroke-width="0"/>
-  <ellipse cx="132" cy="127" rx="46" ry="9.5" fill="#A5D6F5" stroke="#1F4E86" stroke-width="1.6"/>
-  <path d="M96 147Q106 131 116 149M148 149Q158 131 168 147" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
-  <ellipse cx="132" cy="22" rx="47" ry="10" fill="#E9A92B" stroke="#8A5A12" stroke-width="2.2"/>
-  <ellipse cx="132" cy="23" rx="42.5" ry="7.6" fill="#EDF4F7" stroke="#8A5A12" stroke-width="1.3"/>
-  <path d="M84.5 22Q87 32 132 32T179.5 22V33Q177 43 132 43T84.5 33Z" fill="#FFD93B" stroke="#8A5A12" stroke-width="2"/>
-  <rect x="121" y="47" width="22" height="94" rx="1" fill="#FFE27A" stroke="#8A5A12" stroke-width="1.6"/>
-  <path d="M123 136.5H141" fill="none" stroke="#153449" stroke-width="3"/>
-  <path d="M96 50V108M102 50V70" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
-  <ellipse cx="262" cy="148" rx="38" ry="7" fill="#C3B9A9"/>
-  <g data-symbol="supplies/measuring-jug" transform="translate(258 121)">
-<g transform="translate(-32 -32)">
-<g stroke-linecap="round" stroke-linejoin="round">
-<path d="M47 19H53Q60 19 60 27V36Q60 45 47 45" fill="none" stroke="#4A6273" stroke-width="6"/>
-<path d="M47 19H53Q60 19 60 27V36Q60 45 47 45" fill="none" stroke="#D2E6F3" stroke-width="2.6"/>
-<path d="M5 6Q10 9 11 14L14 55Q14.5 59 18 59H43Q46.5 59 47 55L50 6Z" fill="#EFF6F9" stroke="#4A6273" stroke-width="1.7"/>
-<path d="M12.6 32H47.6L46.1 55Q45.8 58.1 43 58.1H18Q15.2 58.1 14.9 55Z" fill="#5FB4EE"/>
-<path d="M41 32H47.6L46.1 55Q45.8 58.1 43 58.1H37Q42 46 41 32Z" fill="#3F8FD0"/>
-<path d="M12.4 32H47.8" fill="none" stroke="#1F4E86" stroke-width="1.7"/>
-<path d="M22 16H30M22 24H27M22 32H30M22 40H27M22 48H30" fill="none" stroke="#153449" stroke-width="1.7"/>
-</g>
-</g>
-<!-- end supplies/measuring-jug -->
-  </g>
+  <title>Rain gauge from a bottle, with a funnel, a covered scale and a stick</title>
+  <rect data-map="hide" width="360" height="168" rx="14" fill="#D9ECF4"/>
+  <path data-map="hide" d="M0 118H360V154Q360 168 346 168H14Q0 168 0 154Z" fill="#A9D88F"/>
+  <rect x="204.4" y="35.5" width="7.9" height="117.5" rx="2" fill="#D9A766" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M210.1 39.5V151.0" fill="none" stroke="#B07A45" stroke-width="1.6"/>
+  <path d="M198.1 155.0Q208.3 146.0 218.6 155.0Z" fill="#A9825A" stroke="#8F4A26" stroke-width="1.6"/>
+  <path d="M140.4 51.3H203.6V144.5Q203.6 151.6 197.3 154.0H146.7Q140.4 151.6 140.4 144.5Z" fill="#E3F0F6" stroke="#4A6273" stroke-width="1.79545"/>
+  <path d="M140.4 138.2H203.6V144.5Q203.6 151.6 197.3 154.0H146.7Q140.4 151.6 140.4 144.5Z" fill="#5FB3EC" stroke="#1F4E86" stroke-width="1.5"/>
+  <path d="M149.2 153.4C152.0 138.6 160.4 138.6 163.2 153.4Z" fill="#BFD6E2" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M165.0 153.4C167.8 138.6 176.2 138.6 179.0 153.4Z" fill="#BFD6E2" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M180.8 153.4C183.6 138.6 192.0 138.6 194.8 153.4Z" fill="#BFD6E2" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M140.4 10.5H203.6V50.0C203.6 70.5 183.1 73.7 183.1 89.5V109.2H160.9V89.5C160.9 73.7 140.4 70.5 140.4 50.0Z" fill="#C9E0EC" stroke="#4A6273" stroke-width="1.58"/>
+  <path d="M160.9 104.5H183.1" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M160.9 98.9H183.1" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+  <rect x="139.2" y="10.2" width="65.6" height="12.9" rx="1.5" fill="#F8FCFE" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M151.7 20.5L159.5 12.8" fill="none" stroke="#8FB6C9" stroke-width="1.5"/>
+  <path d="M181.3 20.5L189.0 12.8" fill="none" stroke="#8FB6C9" stroke-width="1.5"/>
+  <path d="M140.4 51.3H203.6V144.5Q203.6 151.6 197.3 154.0H146.7Q140.4 151.6 140.4 144.5Z" fill="none" stroke="#4A6273" stroke-width="1.79545"/>
+  <rect x="139.2" y="51.1" width="65.6" height="19.2" rx="1.5" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M150.9 65.4L160.3 55.9" fill="none" stroke="#8FB6C9" stroke-width="1.5"/>
+  <path d="M180.4 65.4L189.9 55.9" fill="none" stroke="#8FB6C9" stroke-width="1.5"/>
+  <rect x="164.5" y="82.9" width="15" height="63.2" rx="1" fill="#FFE27A" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M165.7 138.2H178.3" fill="none" stroke="#153449" stroke-width="2.15455"/>
+  <rect x="152.2" y="77.4" width="39.5" height="72.7" rx="1" fill="none" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M150.5 94.0L160.0 84.5" fill="none" stroke="#8FB6C9" stroke-width="1.5"/>
+  <path d="M178.1 94.0L187.6 84.5" fill="none" stroke="#8FB6C9" stroke-width="1.5"/>
+  <rect x="150.7" y="38.7" width="9.5" height="23.7" rx="1" fill="#F8FCFE" stroke="#4A6273" stroke-width="1.5"/>
+  <rect x="183.8" y="38.7" width="9.5" height="23.7" rx="1" fill="#F8FCFE" stroke="#4A6273" stroke-width="1.5"/>
+  <path d="M138.4 37.2Q172.0 42.7 213.9 38.7" fill="none" stroke="#9C2F22" stroke-width="2.528"/>
+  <path d="M213.9 38.7l5 6M213.9 38.7l7 -2" fill="none" stroke="#9C2F22" stroke-width="2.212"/>
+  <path d="M138.4 71.9Q172.0 77.4 213.9 73.4" fill="none" stroke="#9C2F22" stroke-width="2.528"/>
+  <path d="M213.9 73.4l5 6M213.9 73.4l7 -2" fill="none" stroke="#9C2F22" stroke-width="2.212"/>
+  <ellipse cx="172" cy="10.5" rx="32.4" ry="5" fill="#EDF6FA" stroke="#4A6273" stroke-width="1.8"/>
+  <path data-map="hide" d="M36 146l-2 -9M36 146l1 -11M36 146l4 -8M78 160l-2 -9M78 160l1 -11M78 160l4 -8M120 158l-2 -9M120 158l1 -11M120 158l4 -8M236 160l-2 -9M236 160l1 -11M236 160l4 -8M282 146l-2 -9M282 146l1 -11M282 146l4 -8M326 158l-2 -9M326 158l1 -11M326 158l4 -8" fill="none" stroke="#5E9E4A" stroke-width="2"/>
 </svg>

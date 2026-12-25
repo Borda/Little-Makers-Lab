@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: rain-stick
 views:
   preview: { position: [-9, -38, 22], target: [0, 0, 2.2], scale: 31, size: [1440, 880] }
   lab: { position: [-8, -39, 19], target: [0, 0, 2.25], scale: 31, size: [1440, 540] }
-minutes: 25
+minutes: 25–55
 age: 7–12
 next: movie-footsteps
 difficulty: easy

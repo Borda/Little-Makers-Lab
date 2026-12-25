@@ -1,19 +1,22 @@
 # 🛰️ Earth beneath a satellite
 
-Lead a small paper satellite from the north pole of a ball down to a fixed table arrow. Hold the ball still during each pass. Between passes, turn the ball a quarter-turn so that its front moves to the right for a child sitting behind the arrow, which is anticlockwise from above. Predict which place will stand at the arrow, then check it. The child makes and tests everything indoors at a table. An adult only provides round-tipped scissors and helps to reseat a slipping ball.
+Slide a small paper satellite along a card arch from the north pole of a paper globe down to a fixed arrow. Keep the globe still during each pass. Between passes, turn it a quarter-turn so that its front moves to the right for a child sitting by the arrow, which is anticlockwise from above. Predict which place will stand at the arrow, then check it. The child makes and tests everything indoors at a table. An adult shortens the skewer, helps to pierce the box and provides round-tipped scissors.
 
 ## 🧭 Design and materials
 
 - For an ideal polar orbit the orbital plane stays approximately fixed as Earth rotates underneath it. Successive orbits then cover different strips of the surface. The ball model exaggerates the shift and turns in steps, which the card says. It cannot predict pass times, orbital height or the width of an observed strip.
 - The strip has four equal boxes with a name in the middle of each, so a quarter-turn brings the next name to the arrow. Real distances between the four regions are not equal.
 - The first pass over Indonesia is the shared start. The table holds only the three turns that need a guess.
-- A 2 cm ring from a cardboard tube carries any ball or mandarin 6–8 cm across and is taped down, so nobody has to hold it. The lower pole is inside the ring, so the pass ends at the arrow.
-- An A4 sheet gives a 29.7 cm strip. The largest ball needs about 25 cm, which leaves a piece for the arrow. The satellite is cut from the rest of the sheet.
-- Estimated additional cost CZK 2–15 with a reused ball, a used tube, paper and tape. No purchases recorded.
+- **Globe.** Newspaper is crushed round the middle of a skewer, so nobody pushes a point through a finished ball. One paper napkin, pierced in its middle by the blunt end, is pulled down over the ball. That leaves the top smooth and puts every crease below the equator. A blue napkin looks best, any colour works. The gathered napkin is taped to the skewer and forms a stalk that rests on the box.
+- **Bearings.** The skewer passes through the bottom of an upturned box and through the top of the arch. The child turns the globe itself, so the test works even if the ball slips on the skewer.
+- **Tips.** Clay covers the sharp tip in every step except while it pierces card or enters the box. The finished model has clay on both ends, one inside the box and one above the pole.
+- **Orbit.** One strip of cereal box card 28 × 1.5 cm bends over the pole and stands on two taped feet. It replaces the free hand of the earlier version, so every pass follows the same path. It is a single layer, because two glued layers do not bend, and the skewer holds its top. The loop goes on the half with the arrow, because the skewer blocks the way over the pole. The arrow is drawn on the strip and cannot drift away from the path.
+- An A4 sheet gives a 29.7 cm strip. A 7 cm globe needs about 22 cm and the leftover makes the loop that carries the satellite.
+- Estimated additional cost CZK 5–20 for a skewer, a napkin, tape, paper and reused card, newspaper and box. No purchases recorded.
 
 ## 📐 Geometry
 
-The model checked a 7 cm ball on a ring with an inner radius of 2.1 cm and a height of 2 cm, and a 21.99 cm equator. The 2 cm strip clears the ring. With the arrow fixed, the crossings at 0°, 90°, 180° and 270° are Indonesia, Gabon, Ecuador and the Pacific. The satellite is 6 × 2 cm and divides into three squares. Its distance of about 2 cm from the ball during a pass is a design value that the model does not test. Physical build, print and child trials are pending.
+The model checked a 7 cm globe 1.5 cm above a box 15 × 15 × 8 cm. The equator strip needs 22.15 cm and leaves 7.55 cm. The arch has a radius of 4.77 cm and keeps 1.19 cm from the equator strip. The covered tip ends 0.65 cm above the table inside the box. With the arrow fixed, the crossings at 0°, 90°, 180° and 270° are Indonesia, Gabon, Ecuador and the Pacific. The satellite is 6 × 2 cm and divides into three squares. Reproduce with `make model satellite-track`. The model draws the arch as a half circle on straight legs. A real strip bends more freely. Physical build, print and child trials are pending. They should check how round the ball gets, whether the loop slides over the bend and whether the arch keeps clear of the globe.
 
 ## 🔬 Checked science
 
@@ -28,6 +31,7 @@ The model checked a 7 cm ball on a ring with an inner radius of 2.1 cm and a hei
 
 ## 📝 Changelog
 
+- **v4.0** — Turn a paper Earth on a skewer in an upturned box. Slide the satellite along a card arch that carries the arrow. Cover both skewer tips with clay. Extend the picture guide to 8 steps and replace both troubleshooting entries. Set the time to 25–60 minutes.
 - **v3.0** — Add a simpler start and a link to *Day and night*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Earth beneath a satellite* and revise the trial instructions.
 - **v1.2** — Mark the equator in quarters and align the starting location with a fixed pointing arrow.

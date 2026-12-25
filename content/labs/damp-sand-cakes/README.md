@@ -2,7 +2,7 @@
 
 ## 🔍 Trial design
 
-The child fills one cup three times from the same 400 ml of sand and turns it over in a baking tin. Only the water changes. The first cake is dry, the second has 4 tablespoons of water, about 60 ml, and the third has the whole 300 ml. The cup is pressed, tapped and lifted in the same way each time. The child marks one guess with a dot and draws what is left after every lift, so no reading or measuring is needed.
+The child fills one cup three times from the same 400 ml of sand and turns it over in a baking tin. Only the water changes. The first cake is dry, the second has 4 tablespoons of water, about 60 ml, and the third has the whole 300 ml. The cup is pressed, tapped and lifted in the same way each time. The damp cake goes back into the heap before the last water. The child marks one guess with a dot and draws what is left after every lift, so no reading or measuring is needed.
 
 The amounts are far apart on purpose. If about 40% of the sand is space between the grains, that space holds about 160 ml. The spoons fill less than half of it, so a miscounted spoon should not matter. The whole jug brings almost twice as much, so water stands around the grains. The child scoops sand and water together, because soaked sand that has drained may still stand. The space between the grains is a design estimate.
 
@@ -25,6 +25,7 @@ Run `make model damp-sand-cakes` from the repository root. The model checks that
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify step 4. Correct the English wording of the explanation, the challenges and step 3. Redraw the walkthrough.
 - **v1.0** — Introduce *Sand cake test* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Washington State University, How does sand stick together?](https://askdruniverse.wsu.edu/2018/07/25/sandcastles/): "The sand particles aren’t sticking to each other, but are being held together by water." Fetched 2026-12-24.

@@ -3,10 +3,10 @@
   <g transform="translate(5 46) scale(.38)" stroke-width="2.3">
     <path d="M0 -40H160V40H0V15H40V-15H0Z" fill="#EBC38D"/>
     <circle cx="120" cy="0" r="3" fill="white"/>
-    <path d="M20 -50V50M140 -50V50" stroke="#FFC971" stroke-width="3"/>
+    <path d="M20 -75V75M140 -50V50" stroke="#FFC971" stroke-width="3"/>
     <path d="M20 -40V-15M20 15V40M140 -40V40" stroke="#0B5A55" stroke-width="7" stroke-linecap="butt"/>
     <path d="M5 -27H35M5 27H35M125 -27H155M125 27H155" stroke="#FFE052" stroke-width="10" stroke-linecap="butt"/>
-    <path d="M-5 -50H45V-44H-5ZM115 -50H165V-44H115ZM-5 44H45V50H-5ZM115 44H165V50H115Z" fill="#EBC38D"/>
+    <path d="M115 -50H165V-44H115ZM115 44H165V50H115Z" fill="#EBC38D"/>
   </g>
   <!-- Keep full contrast only inside the locator. A white rim separates it from outlines. -->
   <path d="M0 10H73V86H0Z M48.2 62a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z"
@@ -31,7 +31,7 @@
     <path d="M91 48L94 54L97 48M91 68L94 62L97 68" fill="#1C62A4"/>
         <text data-role="measure" x="94" y="91" text-anchor="middle" fill="#1C62A4" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10">4 mm</text>
   </g>
-  <text data-role="count" x="34" y="86" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10">4×</text>
+  <text data-role="count" x="34" y="86" text-anchor="middle" fill="#153449" stroke="none" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="10">2×</text>
   <circle cx="23" cy="22" r="14" fill="#EBC492"/>
   <circle cx="23" cy="22" r="2.5" fill="#FFC971"/>
   <path d="M23 13V25" stroke="#153449" stroke-width="1.8"/>

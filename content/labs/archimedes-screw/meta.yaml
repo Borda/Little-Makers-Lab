@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: archimedes-screw
 views:
-  preview: { position: [-34, -78, 52], target: [2, 0, 7], lens: 50, size: [1440, 880] }
-  lab: { position: [-32, -80, 46], target: [2, 0, 7], lens: 54, size: [1440, 760] }
-minutes: 40
+  preview: { position: [-28, -84, 54], target: [-2, 0, 11], lens: 50, size: [1440, 880] }
+  lab: { position: [-26, -80, 50], target: [-2, 0, 12.5], lens: 48, size: [1440, 800] }
+minutes: 45–80
 age: 7–12
 next: water-wheel
 difficulty: advanced

@@ -24,6 +24,7 @@ Run `make model paper-storm-jar` from the repository root. The model checks two 
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Papers in a storm* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [The Jar Experiment, City of Raleigh](https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR27/RaleighWaterJarExperiment.pdf): "Which of these materials breaks apart in the water?" and the answer "Toilet paper". Fetched 2026-12-24.

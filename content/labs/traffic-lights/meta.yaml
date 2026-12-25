@@ -1,14 +1,14 @@
-version: v3.0
+version: v4.0
 model: traffic-lights
 views:
-  preview: { position: [-10, -27, 38], target: [0, -1.35, 0], scale: 32, size: [1440, 880] }
-  lab: { position: [0, -26, 43], target: [0, -1.4, 0], scale: 30, size: [1440, 700] }
-minutes: 30
+  preview: { position: [15, -36, 18], target: [4.2, 1, 5.8], scale: 42, size: [1440, 880] }
+  lab: { position: [15, -36, 18], target: [4.2, 1, 6.6], scale: 53, size: [1440, 700] }
+minutes: 40–70
 age: 7–12
 next: stair-light
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 5 × 8 cm
+caption: 17 cm
 comparison: drawings/sequence.svg

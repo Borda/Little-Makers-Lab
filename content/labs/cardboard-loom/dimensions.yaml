@@ -1,7 +1,13 @@
-# Centimetres. Separate cut strands leave both ends of each orange row visible.
+# Centimetres. The bars hold the blue yarn above the card, so the shuttle slides under it.
 card: [16, 10, 0.3]
-warp_length: 10
-weft_length: 16
+bar: [16, 1, 0.3]
+bar_inset: 1
+slit: 0.5
+slit_width: 0.12
 spacing: 2
 diameter: 0.3
-tape: [15, 1.5]
+warp_length: 120
+weft_length: 20
+shuttle: [16, 1.2, 0.05]
+shuttle_slit: 1
+tape: [3, 1.5]

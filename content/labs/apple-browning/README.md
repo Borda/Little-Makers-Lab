@@ -32,6 +32,7 @@ The [model](scripts/apple_browning.py) shows the instant before spreading the th
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Milk curds*. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Apple browning* and revise the trial instructions.
 - **v1.1** — Cite IFST for the comparison of treated and untreated fruit.

@@ -1,7 +1,7 @@
 """Build and measure a cardboard projector with four openings.
 
 Purpose: Check how the pattern from one small source clears its cardboard mask and scales on a parallel wall.
-Scope: Make the cardboard shell, punched ends, matte rear diffuser, torch and tabletop scene in Blender centimetres.
+Scope: Make the cardboard shell, punched ends, matte rear diffuser, torch in its sleeve and tabletop scene in Blender centimetres.
 Usage: Run make model constellation-box or make lab constellation-box from the project root.
 Outputs: Supply a checked scene for the saved model and the illustrated opening, with measured gaps in the Blender log.
 Failure: Raise an error when the openings fail to align or the geometric spot envelopes overlap or leave the wall.
@@ -90,15 +90,90 @@ def _projection(d, source, holes, reach):
     return projected
 
 
+def _torch(d, lens, height):
+    """Lay a slim torch along the optical axis with its glass at lens."""
+    handle = material("Yellow torch handle", (0.86, 0.47, 0.06), (10, 10, 10), 0.012)
+    teal = material("Teal torch head", (0.024, 0.27, 0.25), (10, 10, 10), 0.012)
+    red = material("Red torch button", (0.62, 0.06, 0.04), (10, 10, 10), 0.012)
+    length, slim = d["torch_length"], d["torch_diameter"]
+    body = _cylinder("Torch body", (lens - length / 2, 0, height), slim, length, handle)
+    head = _cylinder("Torch head", (lens - 1.6, 0, height), d["torch_head_diameter"], 3.1, teal)
+    button = box("Power button", (lens - d["torch_switch"], 0, height + slim / 2), (1.4, 0.8, 0.32), red, 0.12)
+    return body, head, button
+
+
+def _sleeve(d, face, height, tape):
+    """Wind the opened roll round the torch and fold its four tabs flat against the box."""
+    grey = material("Grey cardboard tube", (0.52, 0.46, 0.38), (9, 9, 9), 0.015)
+    card = 0.08
+    inner = d["torch_head_diameter"] / 2 + d["sleeve_play"]
+    length = d["sleeve_strip"] - d["sleeve_tab"]
+    bpy.ops.mesh.primitive_cylinder_add(
+        vertices=96,
+        radius=inner + card,
+        depth=length,
+        end_fill_type="NOTHING",
+        location=(face - length / 2, 0, height),
+        rotation=(0, pi / 2, 0),
+    )
+    sleeve = bpy.context.object
+    sleeve.name = "Cardboard sleeve"
+    sleeve.data.materials.append(grey)
+    solid = sleeve.modifiers.new("Card", "SOLIDIFY")
+    solid.thickness = card
+    solid.offset = -1
+    tabs = []
+    reach = inner + card + d["sleeve_tab"] / 2 - 0.1
+    for across, up in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+        size = (card, d["sleeve_tab"] if across else 2.0, d["sleeve_tab"] if up else 2.0)
+        place = (face - card / 2, across * reach, height + up * reach)
+        tabs.append(box("Sleeve tab", place, size, grey, 0))
+        strip = (0.04, 1.4 if across else 4, 1.4 if up else 4)
+        out = reach + 0.75
+        box("Tape over tab", (face - card - 0.03, across * out, height + up * out), strip, tape, 0)
+    return sleeve, tabs
+
+
+def _span(obj, axis):
+    """Return the limits of a part along a world axis."""
+    places = [(obj.matrix_world @ vertex.co)[axis] for vertex in obj.data.vertices]
+    return min(places), max(places)
+
+
+def _check_sleeve(d, back, diffuser, torch, sleeve, tabs):
+    """Check the contact of the lens, the free switch and the free way out for the torch."""
+    bpy.context.view_layer.update()
+    body, head, button = torch
+    lens = _span(body, 0)[1]
+    if not isclose(lens, _span(diffuser, 0)[0], abs_tol=0.0001):
+        raise ValueError("The torch lens must sit against the diffuser")
+    if not isclose(_span(sleeve, 0)[1], lens, abs_tol=0.0001):
+        raise ValueError("The sleeve must start at the box, where the lens ends")
+    if _span(button, 0)[1] >= _span(sleeve, 0)[0]:
+        raise ValueError("The sleeve must leave the switch free")
+    # The lens has to cover the rear hole even when the torch lies on the bottom of the sleeve.
+    play = d["sleeve_play"]
+    if not 0.05 <= play <= 0.2 or play + d["source_diameter"] / 2 >= d["torch_diameter"] / 2:
+        raise ValueError("The torch must slide in the sleeve and still cover the rear hole")
+    if max(_span(part, 2)[1] - _span(part, 2)[0] for part in (body, head)) > d["torch_head_diameter"] + 0.0001:
+        raise ValueError("No part of the torch may be wider than its head")
+    behind = d["torch_length"] - (d["sleeve_strip"] - d["sleeve_tab"])
+    if behind < 3:
+        raise ValueError("A child needs at least 3 cm of the torch to pull it out")
+    # The lid rim reaches 1.4 cm down and must close over the finished sleeve.
+    if max(_span(tab, 2)[1] for tab in tabs) >= d["box_height"] - 1.4 or min(_span(tab, 2)[0] for tab in tabs) <= 0:
+        raise ValueError("The tabs must fit between the table and the lid rim")
+    if max(abs(limit) for tab in tabs for limit in _span(tab, 1)) >= _span(back, 1)[1]:
+        raise ValueError("The tabs must fit on the end of the box")
+    print(f"Sleeve holds {d['sleeve_strip'] - d['sleeve_tab']:g} cm of the torch, {behind:g} cm stay free for the hand")
+
+
 def assemble() -> None:
     """Assemble the box and torch and show the middle trial on the studio wall."""
     d = dimensions()
     length, width, height, thickness = (d[key] for key in ("box_length", "box_width", "box_height", "wall_thickness"))
     cardboard = material("Brown paperboard", (0.50, 0.29, 0.14), (3, 8, 8), 0.018)
     edge = material("Lid edge", (0.62, 0.39, 0.19), (3, 8, 8), 0.015)
-    torch = material("Yellow torch handle", (0.86, 0.47, 0.06), (10, 10, 10), 0.012)
-    head = material("Teal torch head", (0.024, 0.27, 0.25), (10, 10, 10), 0.012)
-    button = material("Red torch button", (0.62, 0.06, 0.04), (10, 10, 10), 0.012)
     tape = material("Matte adhesive tape", (0.70, 0.53, 0.31), (10, 10, 10), 0.003)
     wall = material("Warm paper wall", (0.57, 0.55, 0.50), (6, 6, 6), 0.006)
     table = material("Blue tabletop", (0.05, 0.12, 0.21), (3, 3, 3), 0.018)
@@ -146,33 +221,13 @@ def assemble() -> None:
         if clipped:
             raise ValueError(f"Front rim intercepts the centre ray at ({y:g}, {z:g}) cm")
 
-    # The torch glass touches the tape; its body hangs outside the closed case.
+    # The torch glass touches the tape. The sleeve holds the torch and lets it slide out.
     tape_thickness = 0.04
-    diffuser = box(
-        "Diffuser tape", (source_face - tape_thickness / 2, 0, centre_z), (tape_thickness, 3.2, 3.2), tape, 0
-    )
-    torch_length = d["torch_length"]
-    torch_start = source_face - tape_thickness - torch_length
-    body = _cylinder(
-        "Torch body", (torch_start + torch_length / 2, 0, centre_z), d["torch_diameter"], torch_length, torch
-    )
-    _cylinder("Torch head", (source_face - 1.64, 0, centre_z), d["torch_diameter"] + 0.2, 3.1, head)
-    box("Power button", (torch_start + 3.2, 0, centre_z + d["torch_diameter"] / 2), (1.4, 0.8, 0.32), button, 0.12)
-    # Three bent strips hold the head: each has one half on the torch and one half on the box.
-    box("Upper strip on torch", (source_face - 1, 0, centre_z + 1.34), (2, 1.6, 0.08), tape, 0.025)
-    box("Upper strip on box", (source_face - 0.08, 0, centre_z + 2.25), (0.08, 1.6, 1.9), tape, 0.025)
-    for side in (-1, 1):
-        box("Side strip on torch", (source_face - 1, side * 1.34, centre_z), (2, 0.08, 1.6), tape, 0.025)
-        box("Side strip on box", (source_face - 0.08, side * 2.25, centre_z), (0.08, 1.9, 1.6), tape, 0.025)
-    if not isclose(
-        max((body.matrix_world @ v.co).x for v in body.data.vertices),
-        min((diffuser.matrix_world @ v.co).x for v in diffuser.data.vertices),
-        abs_tol=0.0001,
-    ):
-        raise ValueError("The torch lens must sit against the diffuser")
-    print(
-        "Punched rims: 5 mm rear, four 3 mm front, three of them on 3 cm centres; central rays and diffuser contact verified"
-    )
+    diffuser = box("Diffuser tape", (source_face - tape_thickness / 2, 0, centre_z), (tape_thickness, 4, 1.9), tape, 0)
+    torch = _torch(d, source_face - tape_thickness, centre_z)
+    sleeve, tabs = _sleeve(d, source_face - tape_thickness, centre_z, tape)
+    _check_sleeve(d, back, diffuser, torch, sleeve, tabs)
+    print("Punched rims: 5 mm rear, four 3 mm front, three of them on 3 cm centres; central rays verified")
 
     projections = {reach: _projection(d, source, holes, reach) for reach in d["wall_distances"]}
     reach = d["cover_distance"]

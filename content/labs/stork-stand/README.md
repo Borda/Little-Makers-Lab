@@ -26,6 +26,7 @@ Run `make model stork-stand` from the repository root. The model poses a child 1
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the challenges and step 1. Redraw the walkthrough.
 - **v1.0** — Introduce *Stand like a stork* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Balance Disorders, National Institute on Deafness and Other Communication Disorders. <https://www.nidcd.nih.gov/health/balance-disorders>. "signals to your brain from several organs and structures in your body, specifically your eyes, ears, and the muscles and touch sensors in your legs" Fetched 2026-12-24.

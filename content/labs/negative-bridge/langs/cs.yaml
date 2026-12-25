@@ -1,29 +1,61 @@
 title: Teploměr pod nulou
 question: 🔮 Odhadni – Je +3 °C a ochladí se o 5 °C. Co ukáže teploměr?
 materials:
+  - item: 📦 1 krabice od cereálií
+    detail: široká aspoň 18 cm
   - item: 📄 1 list papíru A5
-    alternative: přeložený list A4
+    alternative: půlka listu A4
   - item: 📄 1 zbytek barevného papíru
-    detail: aspoň 3 × 3 cm
+    detail: aspoň 8 × 2 cm
 tools:
   - item: 📏 Pravítko, ✏️ tužka a ✂️ dětské nůžky
   - item: 🌈 Červená a modrá pastelka
+  - item: 🟩 Lepicí tyčinka, 🧢 víčko od lahve
+    detail: 3 cm
 steps:
-  - Polož papír na šířku. Nakresli svislou čáru 10 cm. Od horního konce po dolní udělej po 1 cm rysky. Je jich 11?
-  - K prostřední rysce napiš 0. Nahoru piš červeně +1 až +5, dolů modře −1 až −5.
-  - ✂️ Vystřihni papírek 2 × 1 cm. Nakresli na něj šipku a polož ji k +3 °C.
+  - 🧑 S dospělým odstřihni spodek krabice. Postav ho na úzkou stěnu.
+  - Na papír nakresli čáru s ryskami po 1 cm. Napiš 0, nahoru +1 až +5 a dolů −1 až −5. Nalep papír.
+  - Vystřihni sloupek s kuličkou. Navlékni na něj šipku. Přilep jen kuličku a horní konec.
   - Zapiš tip. Za každý stupeň poklesu posuň šipku o mezeru dolů. ✅ Zapiš výsledek i s minusem, porovnej ho s tipem a vrať šipku na +3 °C.
 rows: [Pokles (°C), Tip (°C), Výsledek (°C)]
 variants: ["2", "5", "můj, 1 až 8"]
-reason: Vyšel ti tip? Každá mezera je jeden stupeň, i pod nulou, proto se šipka u nuly nezastaví. Minus znamená pod nulou, jako v mrazu na teploměru za oknem.
-help: Dohlédněte na stříhání. Posunula se šipka omylem? Začněte znovu u +3 °C.
+reason: Vyšel ti tip? Každá mezera je jeden stupeň, i pod nulou, proto se šipka u nuly nezastaví. Minus znamená pod nulou, i na teploměru v mrazu.
+help: Buďte u stříhání krabice a přidržte ji u ohybů. Posunula se šipka omylem? Začněte znovu u +3 °C.
 challenges:
   child: Dojdi z +3 °C na −3 °C. O kolik mezer je to víc než z +3 °C na nulu?
   teen: Začni na −2 °C. Klesni o 3 °C. Vrať se na −2 °C a stoupni o 3 °C. Tipni, jak daleko jsou oba konce od sebe.
-easier: Začni na +5 °C. Klesej po jedné mezeře a nahlas čti čísla.
+easier: Krabici vynech. Posouvej volnou šipku po stupnici na papíru a čti čísla nahlas.
 next: Pod nulou voda mrzne. Co udělá s ledem špetka soli?
-how: 🛠️ Sestav teploměr
+how: 🛠️ Postav teploměr
 why: 💡 Pochop minus
 test: 🧪 Zkus tři poklesy
 improve: 🚀 Vylepši teploměr
 gap: Mezera mezi ryskami
+construction:
+  - [
+      "Odstřihni spodek krabice",
+      "Na všech čtyřech stěnách naměř 10 cm ode dna a nakresli čáru dokola. Otevři vršek. 🧑 Stříhej, když je dospělý u tebe. Nejdřív stříhej shora dolů k čáře, pak po ní dokola. Spodek i se dnem polož na úzkou stěnu, dno vpravo, otvor vlevo. Stojí pevně? Zbytek krabice si nech.",
+    ]
+  - [
+      "Nakresli stupnici",
+      "Z listu A5 vystřihni papír 10 × 18 cm a otoč ho na výšku. Najdi místo 3 cm od levého a 3 cm od horního okraje. Veď odtud dolů čáru 10 cm. Od jejího horního konce dělej po 1 cm rysky doprava. Je jich 11?",
+    ]
+  - [
+      "Napiš čísla a nalep papír",
+      "K prostřední rysce napiš vlevo 0. Nahoru piš červeně +1 až +5, dolů modře −1 až −5. Nad čáru napiš °C. Velkou přední stěnu krabice natři lepidlem. Nalep na ni papír a uhlaď ho.",
+    ]
+  - [
+      "Vystřihni sloupek",
+      "Zbytek krabice polož šedou stranou nahoru. Mimo ohyby obkresli víčko, to bude kulička. Od ní nakresli sloupek široký 2 cm. I s kuličkou měří 17 cm. Vystřihni ho v jednom kuse a kuličku vybarvi modře.",
+    ]
+  - [
+      "Navlékni šipku",
+      "Vystřihni proužek 8 × 2 cm a přelož ho napůl na 4 cm. Volné konce sestřihni do špičky. Sloupek polož kuličkou k sobě, barvou nahoru. Navlékni proužek zprava, ať je přehyb vpravo. Lepidlem natři zevnitř jen špičku a stiskni ji. Jezdí šipka po sloupku?",
+    ]
+  - [
+      "Přilep sloupek",
+      "Sloupek otoč rubem nahoru. Lepidlem natři jen kuličku a horní 1 cm. Otoč ho zpátky a přilep 2 cm od pravého okraje papíru, kuličku těsně nad dolní okraj. Přidrž oba konce a počítej do 30. Nastav šipku na +3 °C. Sjíždí? Stiskni její přehyb pevněji.",
+    ]
+checks:
+  - ["Šipka visí šikmo", "Narovnej ji. Přehyb přitiskni těsně ke sloupku a zkus ji znovu posunout."]
+  - ["Sloupek se nahoře odlepil", "Natři znovu jen horní 1 cm. Přitiskni ho a počítej do 30."]

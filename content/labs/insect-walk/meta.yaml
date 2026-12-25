@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: insect-walk
 views:
-  preview: { position: [-10, -34, 11], target: [0, 0, 1.8], scale: 16, size: [1440, 880] }
-  lab: { position: [-10, -34, 11], target: [0, 0, 1.8], scale: 16, size: [1440, 760] }
-minutes: 35
+  preview: { position: [-10, -34, 14], target: [0.8, 0, 1.8], scale: 17, size: [1440, 880] }
+  lab: { position: [-10, -34, 14], target: [0.8, 0, 1.8], scale: 17, size: [1440, 760] }
+minutes: 35–65
 age: 7–12
 next: animal-tracks
 difficulty: medium

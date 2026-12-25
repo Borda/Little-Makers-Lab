@@ -23,6 +23,7 @@ Run `make model shaken-stones` from the repository root. The model checks a ston
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify steps 1 and 2. Redraw the walkthrough.
 - **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *The hidden stone* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

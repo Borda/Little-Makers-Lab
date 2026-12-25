@@ -1,10 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut two paper strips</title>
+  <title>Mark the middle of the crease and cut a shallow notch through both layers</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <rect x="30" y="20" width="255.42" height="180.6" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.5"/>
-  <path d="M107.4 54.4L113.7 54.4M118.7 54.4L125.0 54.4M130.0 54.4L136.4 54.4M141.4 54.4L147.7 54.4M152.7 54.4L159.0 54.4M159.0 54.4L159.0 62.5M159.0 67.5L159.0 75.7M159.0 80.7L159.0 88.8M159.0 88.8L151.8 88.8M146.8 88.8L139.6 88.8M134.6 88.8L127.5 88.8M122.5 88.8L115.3 88.8M110.3 88.8L103.1 88.8M98.1 88.8L90.9 88.8M85.9 88.8L78.7 88.8M73.7 88.8L66.5 88.8M61.5 88.8L54.4 88.8M49.4 88.8L42.2 88.8M37.2 88.8L30.0 88.8M159.0 20.0L159.0 28.1M159.0 33.1L159.0 41.3M159.0 46.3L159.0 54.4" fill="none" stroke="#4A6273" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M30 54.4H107.39999999999999" fill="none" stroke="#153449" stroke-width="3"/>
-  <g data-symbol="hands/cut" transform="translate(107.4 54.4)">
+  <rect x="44" y="24" width="115.24" height="161.68" rx="0" fill="#58A7C7" stroke="#1F4E86" stroke-width="1.8"/>
+  <rect x="40" y="28" width="115.24" height="161.68" rx="0" fill="#77BAD0" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M40 28V189.68" fill="none" stroke="#1F4E86" stroke-width="4"/>
+  <path d="M40 108.84h12" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M40 87.34h4V130.34h-4" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <circle cx="42" cy="108.84" r="30" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+  <circle cx="42" cy="108.84" r="30" fill="none" stroke="#1C62A4" stroke-width="3"/>
+  <path d="M52 80.84L182 12M52 136.84L182 208" fill="none" stroke="#1C62A4" stroke-width="1.8"/>
+  <path d="M54 181.68C132 158.84 132 58.84 58 38M74 36L58 38L66 53" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <rect x="182" y="12" width="210" height="196" rx="8" fill="#FFFFFF" stroke="#1C62A4" stroke-width="2.4"/>
+  <path d="M282 20V200H376Q382 178 374 156T378 110T374 64T378 20Z" fill="#77BAD0"/>
+  <path d="M282 20V56M282 156V200" fill="none" stroke="#1F4E86" stroke-width="5"/>
+  <path d="M376 200Q382 178 374 156T378 110T374 64T378 20" fill="none" stroke="#1F4E86" stroke-width="1.2"/>
+  <path d="M282.00 56.00L289.51 56.00M291.00 59.87L291.00 67.38M291.00 72.75L291.00 80.25M291.00 85.62L291.00 93.13M291.00 98.49L291.00 106.00M291.00 110.00L291.00 117.00M291.00 122.00L291.00 129.00M291.00 134.00L291.00 141.00M291.00 146.00L291.00 153.00M289.00 156.00L282.00 156.00" fill="none" stroke="#153449" stroke-width="2.6" stroke-linecap="butt"/>
+  <path d="M282 106h22" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <g data-role="dimension">
+    <path d="M312 56L312 156M318 56L306 56M318 156L306 156" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="319" y="114" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M282 38L291 38M282 32L282 44M291 32L291 44" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="300" y="46" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="23">4 mm</text>
+  </g>
+  <g data-symbol="hands/cut" transform="translate(284 154) rotate(-12) scale(0.6 0.6)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -39,13 +59,5 @@
 </g>
 </g>
 <!-- end hands/cut -->
-  </g>
-  <g data-role="dimension">
-    <path d="M30 100.8L159 100.8M30 94.84L30 106.8M159 94.84L159 106.8" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="94.5" y="132.84" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">15 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M173 20L173 54.4M179 20L167 20M179 54.4L167 54.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="183" y="47" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
   </g>
 </svg>

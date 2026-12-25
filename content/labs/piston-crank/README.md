@@ -69,6 +69,7 @@ This is a geometry check with assumed household sizes: rolls 4–5 cm across wit
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the supplies.
 - **v4.0** — Add a simpler start and a link to *Forwards and backwards*. Set the suggested age to 10–12 instead of 9–12. Set the time to 60–75 minutes instead of 45–60. Redraw the illustrations in the shared style. Revise the steps, supplies and adult guidance.
 - **v3.0** — Add family play and discovery tasks to *Piston and crank* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Piston in a toilet roll*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.

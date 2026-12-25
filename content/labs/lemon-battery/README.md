@@ -54,6 +54,7 @@ The checks establish static fit only. Voltage, current, LED brightness and how l
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the troubleshooting. Correct the English wording of the adult help, step 3 and building step 7. Redraw the troubleshooting pictures.
 - **v4.0** — Add a simpler start and a link to *Solar power station*. Set the suggested age to 10–12 instead of 8–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Metal spacing and insertion depth* sheet and expand the illustrated build to 12 steps.
 - **v2.0** — Add family play and discovery tasks to *Lemon battery* and revise the trial instructions.

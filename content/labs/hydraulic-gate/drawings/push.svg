@@ -1,37 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 138" stroke-linecap="round" stroke-linejoin="round">
-  <title>Pressed water moves B, B lowers the short end and the long end rises</title>
-  <g transform="translate(70 0)">
-    <path d="M169.0 99.0L176.2 99.0M181.2 99.0L188.5 99.0M193.5 99.0L200.7 99.0M205.7 99.0L212.9 99.0M217.9 99.0L225.2 99.0M230.2 99.0L237.4 99.0M242.4 99.0L249.6 99.0M254.6 99.0L261.8 99.0M266.8 99.0L274.1 99.0M279.1 99.0L286.3 99.0M291.3 99.0L298.5 99.0M303.5 99.0L310.8 99.0M315.8 99.0L323.0 99.0" fill="none" stroke="#4A6273" stroke-width="2.4" stroke-linecap="butt"/>
-    <rect x="224" y="99" width="27.5" height="33" rx="0" fill="#E8BE84"/>
-    <rect x="244.9" y="99" width="6.6" height="33" rx="0" fill="#D3A263"/>
-    <rect x="224" y="99" width="27.5" height="33" rx="0" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
-    <g transform="translate(224 99) rotate(-20.1472)">
-      <rect x="-55" y="-5" width="154" height="5" rx="0" fill="#E9BE85"/>
-      <rect x="2.75" y="-5" width="13.75" height="5" rx="0" fill="#E84A3F"/>
-      <rect x="30.25" y="-5" width="13.75" height="5" rx="0" fill="#E84A3F"/>
-      <rect x="57.75" y="-5" width="13.75" height="5" rx="0" fill="#E84A3F"/>
-      <rect x="85.25" y="-5" width="13.75" height="5" rx="0" fill="#E84A3F"/>
-      <rect x="-55" y="-5" width="154" height="5" rx="0" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
-      <rect x="72.6" y="-8" width="26.4" height="3" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="1.54"/>
-    </g>
-    <path d="M8 133H392" fill="none" stroke="#B9CDD5" stroke-width="3"/>
-    <rect x="176.4" y="50" width="7.2" height="55.13" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="2"/>
-    <rect x="170" y="102.13" width="20" height="4.5" rx="1" fill="#DCE5EA" stroke="#4A6273" stroke-width="2"/>
-    <rect x="170" y="18" width="20" height="32" rx="0" fill="#5FB4EE"/>
-    <rect x="170" y="50" width="20" height="6" rx="0" fill="#153449"/>
-    <path d="M170.0 64V18H177.0V8M183.0 8V18H190.0V64" fill="none" stroke="#4A6273" stroke-width="2.2"/>
-    <rect x="56.4" y="30" width="7.2" height="40" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="2"/>
-    <rect x="50" y="26" width="20" height="4.5" rx="1" fill="#DCE5EA" stroke="#4A6273" stroke-width="2"/>
-    <rect x="50" y="74" width="20" height="30" rx="0" fill="#5FB4EE"/>
-    <rect x="50" y="68" width="20" height="6" rx="0" fill="#153449"/>
-    <path d="M50 48V104H57V112M63 112V104H70V48" fill="none" stroke="#4A6273" stroke-width="2.2"/>
-    <path d="M60 108Q60 122 80 122Q118 122 118 66Q118 8 160.0 8Q180.0 6 180.0 14" fill="none" stroke="#4A6273" stroke-width="9.592" stroke-linecap="butt"/>
-    <path d="M60 108Q60 122 80 122Q118 122 118 66Q118 8 160.0 8Q180.0 6 180.0 14" fill="none" stroke="#F4F8FA" stroke-width="6.6" stroke-linecap="butt"/>
-    <path d="M60 108Q60 122 80 122Q118 122 118 66Q118 8 160.0 8Q180.0 6 180.0 14" fill="none" stroke="#5FB4EE" stroke-width="4.62" stroke-linecap="butt"/>
-    <path d="M36 34L36 66M42.21 56.92L36 66L29.79 56.92" fill="none" stroke="#066E69" stroke-width="5"/>
-    <path d="M158 58L158 90M164.2 80.92L158 90L151.8 80.92" fill="none" stroke="#066E69" stroke-width="5"/>
-    <path d="M329.6 88L329.6 44M323.4 53.08L329.6 44L335.8 53.08" fill="none" stroke="#066E69" stroke-width="5"/>
-    <text x="86" y="60" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">A</text>
-    <text x="206" y="44" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">B</text>
+  <title>A pushes water into B, the short end goes down and the long end up</title>
+  <path d="M156.6 131.9L342.6 131.9L342.6 130.0L156.6 130.0Z" fill="#D3A263" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M162.8 130.0L274.4 130.0L274.4 30.8L162.8 30.8Z" fill="#A9DACB" stroke="#0B5A55" stroke-width="1.8"/>
+  <path d="M175.2 73.9L175.2 95.8L175.4 98.2L176.0 100.6L176.9 102.8L178.2 104.9L179.7 106.7L181.6 108.3L183.7 109.6L185.9 110.5L188.3 111.1L190.7 111.3L193.1 111.1L195.5 110.5L197.7 109.6L199.8 108.3L201.7 106.7L203.2 104.9L204.5 102.8L205.4 100.6L206.0 98.2L206.2 95.8L206.2 48.5L206.4 46.1L207.0 43.7L207.9 41.4L209.2 39.4L210.7 37.5L212.6 35.9L214.7 34.7L216.9 33.7L219.3 33.2L221.7 33.0L224.1 33.2L226.5 33.7L228.7 34.7L230.8 35.9L232.7 37.5L234.2 39.4L235.5 41.4L236.4 43.7L237.0 46.1L237.2 48.5L237.2 55.5" fill="none" stroke="#4A6273" stroke-width="6.72" stroke-linecap="butt"/>
+  <path d="M175.2 73.9L175.2 95.8L175.4 98.2L176.0 100.6L176.9 102.8L178.2 104.9L179.7 106.7L181.6 108.3L183.7 109.6L185.9 110.5L188.3 111.1L190.7 111.3L193.1 111.1L195.5 110.5L197.7 109.6L199.8 108.3L201.7 106.7L203.2 104.9L204.5 102.8L205.4 100.6L206.0 98.2L206.2 95.8L206.2 48.5L206.4 46.1L207.0 43.7L207.9 41.4L209.2 39.4L210.7 37.5L212.6 35.9L214.7 34.7L216.9 33.7L219.3 33.2L221.7 33.0L224.1 33.2L226.5 33.7L228.7 34.7L230.8 35.9L232.7 37.5L234.2 39.4L235.5 41.4L236.4 43.7L237.0 46.1L237.2 48.5L237.2 55.5" fill="none" stroke="#F4F8FA" stroke-width="3.72" stroke-linecap="butt"/>
+  <path d="M175.2 73.9L175.2 95.8L175.4 98.2L176.0 100.6L176.9 102.8L178.2 104.9L179.7 106.7L181.6 108.3L183.7 109.6L185.9 110.5L188.3 111.1L190.7 111.3L193.1 111.1L195.5 110.5L197.7 109.6L199.8 108.3L201.7 106.7L203.2 104.9L204.5 102.8L205.4 100.6L206.0 98.2L206.2 95.8L206.2 48.5L206.4 46.1L207.0 43.7L207.9 41.4L209.2 39.4L210.7 37.5L212.6 35.9L214.7 34.7L216.9 33.7L219.3 33.2L221.7 33.0L224.1 33.2L226.5 33.7L228.7 34.7L230.8 35.9L232.7 37.5L234.2 39.4L235.5 41.4L236.4 43.7L237.0 46.1L237.2 48.5L237.2 55.5" fill="none" stroke="#5FB4EE" stroke-width="2.48" stroke-linecap="butt"/>
+  <path d="M218.6 98.6L231.0 98.6L231.0 73.8L218.6 73.8Z" fill="#E8BE84" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M243.4 98.6L255.8 98.6L255.8 73.8L243.4 73.8Z" fill="#E8BE84" stroke="#8F4A26" stroke-width="1.44"/>
+  <path d="M305.4 129.7H333.3" fill="none" stroke="#4A6273" stroke-width="2.34"/>
+  <path d="M311.6 130.0L327.1 130.0L327.1 111.4L311.6 111.4Z" fill="#FFFDF6" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M268.20 111.40L273.44 111.40M277.64 111.40L282.88 111.40M287.07 111.40L292.32 111.40M296.51 111.40L301.75 111.40M305.95 111.40L311.19 111.40M315.38 111.40L320.63 111.40M324.82 111.40L330.06 111.40M334.26 111.40L339.50 111.40" fill="none" stroke="#4A6273" stroke-width="1.8" stroke-linecap="butt"/>
+  <path d="M234.1 122.2L326.9 87.0L324.7 81.2L231.9 116.4Z" fill="#FFFDF6" stroke="#4A6273" stroke-width="1.8"/>
+  <path d="M271.8 107.9L280.5 104.6L278.3 98.8L269.6 102.1Z" fill="#E84A3F"/>
+  <path d="M289.2 101.3L297.9 98.0L295.7 92.2L287.0 95.5Z" fill="#E84A3F"/>
+  <path d="M306.6 94.7L315.3 91.4L313.1 85.6L304.4 88.9Z" fill="#E84A3F"/>
+  <path d="M321.1 89.2L326.9 87.0L324.7 81.2L318.9 83.4Z" fill="#E84A3F"/>
+  <path d="M234.1 122.2L326.9 87.0L324.7 81.2L231.9 116.4Z" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+  <circle cx="262" cy="108.3" r="2.604" fill="#FFD45E" stroke="#8A5A12" stroke-width="1.44"/>
+  <circle cx="262" cy="108.3" r="0.868" fill="#D9A95C" stroke="#8F4A26" stroke-width="0.9"/>
+  <g transform="translate(175.2 77.61) rotate(180)">
+    <rect x="-1.736" y="21.7839" width="3.472" height="40.92" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M-5.3 46.8L-5.3 5.9L-1.3 5.9L-1.3 0.0L1.3 0.0L1.3 5.9L5.3 5.9L5.3 46.8Z" fill="#F4F8FA"/>
+    <rect x="-5.27" y="6.2" width="10.54" height="15.5839" rx="0" fill="#5FB4EE"/>
+    <rect x="2.604" y="6.2" width="2.666" height="15.5839" rx="0" fill="#3F8FD0"/>
+    <rect x="-1.736" y="21.7839" width="3.472" height="25.0261" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.26"/>
+    <rect x="-5.27" y="21.7839" width="10.54" height="1.736" rx="0" fill="#153449"/>
+    <path d="M-5.3 46.8L-5.3 5.9L-1.3 5.9L-1.3 0.0L1.3 0.0L1.3 5.9L5.3 5.9L5.3 46.8" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <rect x="-4.96" y="46.81" width="9.92" height="1.426" rx="1" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.8"/>
+    <rect x="-5.704" y="62.7039" width="11.408" height="1.24" rx="1" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.8"/>
   </g>
+  <g transform="translate(237.2 51.7815)">
+    <rect x="-1.736" y="18.2754" width="3.472" height="40.92" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.8"/>
+    <path d="M-5.3 46.8L-5.3 5.9L-1.3 5.9L-1.3 0.0L1.3 0.0L1.3 5.9L5.3 5.9L5.3 46.8Z" fill="#F4F8FA"/>
+    <rect x="-5.27" y="6.2" width="10.54" height="12.0754" rx="0" fill="#5FB4EE"/>
+    <rect x="2.604" y="6.2" width="2.666" height="12.0754" rx="0" fill="#3F8FD0"/>
+    <rect x="-1.736" y="18.2754" width="3.472" height="28.5346" rx="0" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.26"/>
+    <rect x="-5.27" y="18.2754" width="10.54" height="1.736" rx="0" fill="#153449"/>
+    <path d="M-5.3 46.8L-5.3 5.9L-1.3 5.9L-1.3 0.0L1.3 0.0L1.3 5.9L5.3 5.9L5.3 46.8" fill="none" stroke="#4A6273" stroke-width="1.8"/>
+    <rect x="-9.3" y="46.81" width="18.6" height="1.426" rx="1" fill="#F4F8FA" stroke="#4A6273" stroke-width="1.8"/>
+    <rect x="-5.704" y="59.1954" width="11.408" height="1.24" rx="1" fill="#DCE5EA" stroke="#4A6273" stroke-width="1.8"/>
+  </g>
+  <rect x="164.66" y="64.776" width="21.08" height="5.208" rx="1" fill="#FFD45E" stroke="#8A5A12" stroke-width="1.28"/>
+  <rect x="226.66" y="61.5775" width="21.08" height="5.208" rx="1" fill="#FFD45E" stroke="#8A5A12" stroke-width="1.28"/>
+  <path d="M149.2 15.7L149.2 47.7M155.4 38.62L149.2 47.7L143 38.62" fill="none" stroke="#066E69" stroke-width="5"/>
+  <text x="147.2" y="81.7" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">A</text>
+  <path d="M264.2 80.4L264.2 99.62M270.4 90.54L264.2 99.62L258 90.54" fill="none" stroke="#066E69" stroke-width="4.5"/>
+  <text x="264.48" y="68" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="34">B</text>
+  <path d="M340.1 104L340.1 62M333.9 71.08L340.1 62L346.3 71.08" fill="none" stroke="#066E69" stroke-width="5"/>
 </svg>

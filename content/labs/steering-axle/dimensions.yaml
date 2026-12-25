@@ -1,9 +1,22 @@
 # Centimetres. Offset at each long edge determines the second steering line.
 length: 14
 width: 4
-thickness: 0.3
+# Cereal-box card with the printed sheet glued on.
+thickness: 0.05
 inset: 2
 offset: 0.5
+# One net folds into the whole body. Heights start at the fold of the rails.
+rail: 2
+rail_front: 1.2
+nose_start: 2.5
+nose_top: 4.57
+nose_tape: 0.95
+back: 3.4
+back_top: 2.4
+# A strip folded in half makes each beam. The front one turns on a split pin of the given length.
+beam: 2
+beam_layers: 2
+pin: 1.5
 sleeve: 8
 outside: 0.6
 bore: 0.5

@@ -6,7 +6,7 @@ A child rests a ball on a cardboard tube, guesses the shape of the bright part a
 
 Before the child starts, an adult puts the switched-off lamp about 60 cm to the child’s left, aims it across the table and away from faces, and keeps the cord clear. A shaded, warm white lamp of low intensity is a design choice. For an LED lamp, follow the Swiss Federal Office of Public Health’s advice to keep the LED chip out of direct view.[^4]
 
-The child traces the tube six times on A4 paper, so every guess and result has a circle of the same size, about 4 cm across. The guesses come before the lamp is lit. The forearm laid from the table edge gives the distance of place 1, about 35 cm. A chin on a fist keeps the eyes near the height of the ball centre and in one spot. Place 1 is nearer the lamp, place 2 straight ahead and place 3 further from the lamp. The hand slides the tube, not the ball. The child shades the dark part, then writes less than half, half or more in the table.
+The child traces the tube six times on A4 paper, so every guess and result has a circle of the same size, about 4 cm across. The guesses come before the lamp is lit. The forearm laid from the table edge gives the distance of place 1, about 35 cm. Places 2 and 3 are the same forearm length from the chin. A chin on a fist keeps the eyes near the height of the ball centre and in one spot. Place 1 is nearer the lamp, place 2 straight ahead and place 3 further from the lamp. The hand slides the tube, not the ball. The child shades the dark part, then writes less than half, half or more in the table.
 
 If the dark side looks bright too, close the curtains, move white things away or try a more opaque ball, then repeat all three places. A ball a little smaller or larger works while it sits firmly on the tube.
 
@@ -28,6 +28,7 @@ The nearby lamp gives diverging rays and lights a little less than half of the b
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 4. Correct the English wording of the challenges and step 2. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Moon’s near side*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Phases of the Moon* and revise the trial instructions.
 - **v1.1** — Update the LED lighting reference to Swiss public health guidance.

@@ -1,24 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 222" stroke-linecap="round" stroke-linejoin="round">
-  <title>Roll the paper round a pencil, tape it and pull the pencil out</title>
-  <rect x="62" y="66" width="120" height="90" rx="0" fill="#F4F8FA" stroke="#4A6273" stroke-width="2.6"/>
-  <rect x="176.5" y="20" width="11" height="160" rx="0" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.2"/>
-  <path d="M176.5 180H187.5L182 196Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="2.2"/>
-  <path d="M180.5 191.5L182 196L183.5 191.5Z" fill="#153449" stroke="#153449" stroke-width="1.5"/>
-  <rect x="174.5" y="66" width="15" height="90" rx="5" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.6"/>
-  <path d="M204 88Q176 50 138 88M148.6 85.0L138.0 88.0L139.1 77.1" fill="none" stroke="#066E69" stroke-width="4.5"/>
-  <g data-role="dimension">
-    <path d="M62 172L173 172M62 166L62 178M173 166L173 178" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="116" y="201" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">8 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M48 66L48 156M54 66L42 66M54 156L42 156" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="36" y="52" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">6 cm</text>
-  </g>
-  <path d="M226 111L262 111M252.9 104.8L262 111L252.9 117.2" fill="none" stroke="#066E69" stroke-width="5"/>
-  <rect x="312.5" y="6" width="11" height="160" rx="0" fill="#5FB4EE" stroke="#1F4E86" stroke-width="2.2"/>
-  <path d="M312.5 166H323.5L318 182Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="2.2"/>
-  <path d="M316.5 177.5L318 182L319.5 177.5Z" fill="#153449" stroke="#153449" stroke-width="1.5"/>
-  <rect x="310" y="100" width="16" height="90" rx="5" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.6"/>
-  <rect x="306" y="136" width="24" height="18" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M352 82L352 34M345.8 43.08L352 34L358.2 43.08" fill="none" stroke="#066E69" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lift each dark flap to a slope of 45 degrees</title>
+  <path d="M214.5 151.3L216.8 146.2L217.2 145.0L217.4 143.8L217.5 142.6L217.4 141.4L217.0 140.2L216.6 139.1L215.9 138.0L215.1 136.9L214.1 135.9L213.0 135.1L211.8 134.3L210.4 133.6L209.0 133.0L207.5 132.6L152.3 119.3L129.2 102.4L149.4 56.3L142.5 54.6L140.9 54.3L139.3 54.1L137.7 54.1L136.0 54.2L134.4 54.4L132.9 54.8L131.4 55.2L130.0 55.9L128.7 56.6L127.5 57.4L126.5 58.3L125.5 59.3L124.8 60.4L124.2 61.5L106.3 102.5L83.5 119.7L21.5 104.7L19.2 109.8L18.8 111.0L18.6 112.2L18.5 113.4L18.6 114.6L19.0 115.8L19.4 116.9L20.1 118.0L20.9 119.1L21.9 120.1L23.0 120.9L24.2 121.7L25.6 122.4L27.0 123.0L28.5 123.4L83.7 136.7L106.8 153.6L86.6 199.7L93.5 201.4L95.1 201.7L96.7 201.9L98.3 201.9L100.0 201.8L101.6 201.6L103.1 201.2L104.6 200.8L106.0 200.1L107.3 199.4L108.5 198.6L109.5 197.7L110.5 196.7L111.2 195.6L111.8 194.5L129.7 153.5L152.5 136.3Z" fill="#B5EBE3" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M129.2 102.4L149.4 56.3L164.0 49.5L166.1 48.6L168.1 48.0L169.9 47.7L171.6 47.6L173.0 47.9L174.2 48.4L175.2 49.1L175.9 50.2L176.3 51.5L176.5 53.0L176.4 54.7L176.0 56.7L175.4 58.7L174.5 61.0L163.3 86.6Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M83.5 119.7L21.5 104.7L26.2 83.5L27.1 80.4L28.3 77.4L29.9 74.6L31.7 71.9L33.8 69.5L36.2 67.4L38.8 65.5L41.6 64.0L44.5 62.8L47.5 61.9L50.7 61.4L53.8 61.2L57.0 61.4L60.1 62.0L94.6 70.3Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M152.5 136.3L214.5 151.3L209.8 151.9L208.9 151.9L207.7 151.9L206.1 151.8L204.3 151.6L202.2 151.3L199.8 150.9L197.2 150.5L194.4 150.0L191.5 149.4L188.5 148.8L185.3 148.2L182.2 147.5L179.0 146.7L175.9 146.0L141.4 137.7Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M106.8 153.6L86.6 199.7L65.9 194.7L62.9 193.9L60.0 192.7L57.3 191.4L54.9 189.8L52.6 188.1L50.7 186.1L49.1 184.0L47.8 181.8L46.8 179.5L46.2 177.1L45.9 174.7L46.0 172.3L46.5 169.9L47.3 167.6L58.5 142.0Z" fill="#45B8AC" stroke="#0B5A55" stroke-width="2.4"/>
+  <path d="M111.0 128.0L125.0 128.0M114.5 121.9L121.5 134.1M121.5 121.9L114.5 134.1" fill="none" stroke="#BC3B25" stroke-width="2"/>
+  <path d="M41.1 173.3Q23.1 147.3 72.6 141.0" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M59.6 138.0L72.6 141.0L66.6 152.0" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M240 183H396" fill="none" stroke="#B9CDD5" stroke-width="5"/>
+  <path d="M304 178H392V90Z" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.4"/>
+  <text data-role="measure" x="364" y="162" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">45°</text>
+  <path d="M248 176H302L368 110" fill="none" stroke="#0B5A55" stroke-width="11"/>
+  <path d="M248 176H302" fill="none" stroke="#B5EBE3" stroke-width="6.5"/>
+  <path d="M302 176L368 110" fill="none" stroke="#45B8AC" stroke-width="6.5"/>
 </svg>

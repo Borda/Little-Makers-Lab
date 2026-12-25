@@ -5,24 +5,27 @@ materials:
     detail: 24 × 8 cm
     alternative: pevný papír
   - item: 📄 1 neprůsvitný papír
-    detail: 10 × 12 cm
+    detail: 10 × 14 cm
+    alternative: čtvrtka
+  - item: 🟨 Papírová páska
+    detail: 4 kousky po 5 cm
 tools:
   - item: 📏 Pravítko a tužka
   - item: ✂️ Dětské nůžky
 steps:
-  - Vyrob kartu a papírky podle další strany. Zleva napiš 8, 4, 2, 1. Číslice musí být menší než papírek.
+  - Vyrob kartu podle další strany. Doprostřed polí napiš zleva 8, 4, 2, 1. Klapka musí každé číslo zakrýt.
   - Přečti cíl v tabulce. Která čísla necháš odkrytá? Zapiš tip, pro cíl 6 třeba 4 + 2.
-  - Ostatní čísla celá zakryj papírky. Sečti odkrytá čísla a zapiš součet.
-  - ✅ Vyšel ti cíl? Když ne, přesuň papírky a sečti znovu. Pak je všechny sundej. Poslední cíl od 0 do 15 si vymysli.
+  - Ostatní čísla zakryj klapkami. Sečti odkrytá čísla a zapiš součet.
+  - ✅ Vyšel ti cíl? Když ne, změň klapky a sečti znovu. Pak je všechny otevři. Poslední cíl od 0 do 15 si vymysli.
 rows: [Cíl, Můj tip, Součet]
 variants: ["10", "7", "Můj cíl"]
 reason: Odkryté pole číslo přičte, zakryté ne. Proto 4 a 2 dají 6. Pomohl ti tip? Odkryté piš 1, zakryté 0. Šestka je 0110. I v ceně 205 Kč nula říká „žádná desítka“.
-help: Předem ustřihněte kartu 24 × 8 cm a papír 10 × 12 cm.
+help: Předem ustřihněte kartu 24 × 8 cm a papír 10 × 14 cm.
 easier: Zakryj 8 a 4. Z čísel 2 a 1 skládej cíle 1, 2 a 3.
 next: Čísla už píšeš jedničkami a nulami. Přečteš je i z dírek?
 challenges:
   child: Odkryj jen 8. Pak odkryj jen 4, 2 a 1. O kolik se oba součty liší?
-  teen: Kolik různých součtů karta ukáže? Zapiš tip. Pak měň vždy jen jeden papírek a piš si nové součty.
+  teen: Kolik různých součtů karta ukáže? Zapiš tip. Pak otoč vždy jen jednu klapku a piš si nové součty.
 how: 🛠️ Vyrob počítací kartu
 why: 💡 Pochop součet
 test: 🧪 Zkus tři součty
@@ -38,10 +41,10 @@ construction:
       "Přilož pravítko k horní a dolní značce. Jednou rukou ho drž. Druhou rukou nakresli čáru shora dolů. Spoj tak všechny tři dvojice značek. Vidíš čtyři stejná pole?",
     ]
   - [
-      "Přelož papír",
-      "Přelož papír tak, aby se kratší strany dotkly. Vznikne obdélník 10 × 6 cm. Přejeď ohyb prstem a papír rozevři. Teď k sobě přilož delší strany a zase přejeď ohyb.",
+      "Vyrob klapky",
+      "Přelož papír tak, aby se kratší strany dotkly, a přejeď ohyb prstem. Papír rozevři. Teď k sobě přilož delší strany a zase přejeď ohyb. Papír rozevři a rozstřihni podle obou ohybů. Máš čtyři klapky 5 × 7 cm? Polož jednu na číslo na pravítku. Když prosvítá, vezmi tmavší papír.",
     ]
   - [
-      "Rozstřihni papír",
-      "Papír rozevři. Rozstřihni ho podle obou ohybů. Máš čtyři papírky 5 × 6 cm? Na kartu je pokládej kratší stranou dolů. Když číslo prosvítá, vezmi tmavší papír.",
+      "Přilep klapky",
+      "Kartu polož čárami nahoru. Nad každé pole polož klapku. Její kratší strana se dotýká horní hrany karty. Nastříhej čtyři kousky pásky po 5 cm. Každý spoj jedním přelep, půl na kartě a půl na klapce. Klapky sklop dolů na kartu a přejeď ohyby prstem. Jde každá klapka otevřít zvlášť?",
     ]

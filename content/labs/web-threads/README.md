@@ -6,9 +6,11 @@ Compare three equally long arms of crossed string. The child sits at the side wi
 
 [Remote monitoring of vibrational information in spider webs](https://pmc.ncbi.nlm.nih.gov/articles/PMC5978847/) describes two orb weavers detecting vibration through their webs. Paper box and cotton string show a pathway for vibrations. Accuracy for a human fingertip and the performance of this construction require a trial. Moving the knot from multiple directions can feel similar.
 
-Use a shallow unused box, two 35 cm strings, four 4 cm pieces of tape, paper, pencil, ruler and scissors. Two colours of string make the knot easier to follow. The first string is taped before the second is tied around it with the first half of a shoelace knot, so a child can build the web without a helper holding it. Estimated incremental materials cost is CZK 0–30 from household supplies; purchases and tool prices were not checked. Work at a dry table with a partner and keep the short cords taped to the box during testing. Stop if the box shifts or a taped end peels off. The test uses no real webs or spiders.
+Use a shallow unused box, two 45 cm strings, a 1.4 m string for the spiral, paper, pencil, ruler and scissors. Two colours of string make the knot easier to follow. Two slits in the middle of each wall leave a tooth 1 cm wide. Each string end runs out through the middle slit, winds twice round the tooth and is wedged in, so a sagging string can be pulled tight again without tape. The first string is fixed before the second is tied around it with the first half of a shoelace knot, so a child can build the web without a helper holding it. An adult cuts the slits when the box is stiff. Estimated incremental materials cost is CZK 0–30 from household supplies; purchases and tool prices were not checked. Work at a dry table with a partner. Stop if the box shifts or a string end comes loose. The test uses no real webs or spiders.
 
-The Blender model measures four symmetric 11.8 cm reaches, giving 23.6 cm of taut span for each 35 cm string. Both strings meet at the central knot. Each piece of tape covers 1 cm on the rim and 3 cm down the outside wall, which is 4 cm high. The remaining string holds the knot and hangs beside the wall. Prototype, print and child trials are pending.
+The spiral turns the cross into a web worth keeping. It comes only after all the guesses and challenges, because it joins the arms and could change what a finger feels. Unwind it before any new trial. Allow 25 to 50 minutes for the build, the test, the spiral and tidying.
+
+The Blender model measures four equal arms of 11.5 cm from the knot to the inner faces of the walls. The strings run 2.6 cm above the bottom. After two turns at least 2.97 cm of string remains at each end. The spiral crosses the arms 12 times, 2.8 cm apart on each arm, and uses 130 of its 140 cm with a turn round every arm and 16 cm for tying and holding. The model does not show how firmly the turns grip the tooth or whether thin walls bend under the pull. Prototype, print and child trials are pending.
 
 ## 🔬 Checked science
 
@@ -18,6 +20,7 @@ The Blender model measures four symmetric 11.8 cm reaches, giving 23.6 cm of tau
 
 ## 📝 Changelog
 
+- **v5.0** — Anchor the strings of *Spider's web* in slits in the box rim instead of tape and add a woven spiral after the test. Redraw all illustrations. Set the time to 30–60 minutes.
 - **v4.0** — Add a simpler start and a link to *Sound wave in a spring*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Spider’s web* and revise the trial instructions.
 - **v2.0** — Add an unnumbered back-arm challenge to test a tug by touch.

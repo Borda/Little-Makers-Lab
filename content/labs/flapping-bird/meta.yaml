@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: flapping-bird
 views:
   preview: { position: [4, -34, 58], target: [0, -0.4, 0], scale: 31, size: [1440, 940] }
   lab: { position: [4, -34, 58], target: [0, -0.4, 0], scale: 36, size: [1440, 720] }
-minutes: 60
+minutes: 60–100
 age: 10–12
 next: crank-wiper
 difficulty: medium

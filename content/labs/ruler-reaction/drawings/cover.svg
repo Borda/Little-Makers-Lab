@@ -1,17 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 144" stroke-linecap="round" stroke-linejoin="round">
-  <title>Folded paper ruler with a scale from 0 to 28 centimetres</title>
+  <title>Card ruler with a scale from 0 to 28 centimetres and three coloured zones</title>
   <rect data-map="hide" x="0" y="0" width="360" height="144" rx="0" fill="#32677A"/>
-  <g transform="translate(18 95) rotate(-8)">
-    <path d="M3 18H329.7V-10" fill="none" stroke="#25495D" stroke-width="6"/>
-    <rect x="0" y="-14.3" width="326.7" height="28.6" rx="0" fill="#FFF1CD" stroke="#8A5A12" stroke-width="1.6"/>
-    <path d="M0.8 12.7H325.9" fill="none" stroke="#EBCB84" stroke-width="1.6" stroke-linecap="butt"/>
-    <path d="M1.6 13.3v-10.868M55 13.3v-10.868M110 13.3v-10.868M165 13.3v-10.868M220 13.3v-10.868M275 13.3v-10.868M308 13.3v-10.868M11 13.3v-6.864M22 13.3v-6.864M33 13.3v-6.864M44 13.3v-6.864M66 13.3v-6.864M77 13.3v-6.864M88 13.3v-6.864M99 13.3v-6.864M121 13.3v-6.864M132 13.3v-6.864M143 13.3v-6.864M154 13.3v-6.864M176 13.3v-6.864M187 13.3v-6.864M198 13.3v-6.864M209 13.3v-6.864M231 13.3v-6.864M242 13.3v-6.864M253 13.3v-6.864M264 13.3v-6.864M286 13.3v-6.864M297 13.3v-6.864" fill="none" stroke="#153449" stroke-width="1" stroke-linecap="butt"/>
-    <text data-role="reading" x="7.56" y="0.858" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">0</text>
-    <text data-role="reading" x="55" y="0.858" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">5</text>
-    <text data-role="reading" x="110" y="0.858" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">10</text>
-    <text data-role="reading" x="165" y="0.858" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">15</text>
-    <text data-role="reading" x="220" y="0.858" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">20</text>
-    <text data-role="reading" x="275" y="0.858" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">25</text>
-    <text data-role="reading" x="308" y="0.858" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">28</text>
+  <g transform="translate(20 95) rotate(-8)">
+    <path d="M3 21.05H325V-10" fill="none" stroke="#25495D" stroke-width="6"/>
+    <rect x="0" y="-16.05" width="321" height="32.1" rx="0" fill="#E9C08A"/>
+    <rect x="0" y="-16.05" width="117.7" height="32.1" rx="0" fill="#BFE5B0"/>
+    <rect x="117.7" y="-16.05" width="96.3" height="32.1" rx="0" fill="#FFE48A"/>
+    <rect x="214" y="-16.05" width="85.6" height="32.1" rx="0" fill="#F9B78C"/>
+    <path d="M10.7 16.05v-7.704M21.4 16.05v-7.704M32.1 16.05v-7.704M42.8 16.05v-7.704M64.2 16.05v-7.704M74.9 16.05v-7.704M85.6 16.05v-7.704M96.3 16.05v-7.704M128.4 16.05v-7.704M139.1 16.05v-7.704M149.8 16.05v-7.704M171.2 16.05v-7.704M181.9 16.05v-7.704M192.6 16.05v-7.704M203.3 16.05v-7.704M224.7 16.05v-7.704M235.4 16.05v-7.704M246.1 16.05v-7.704M256.8 16.05v-7.704M278.2 16.05v-7.704M288.9 16.05v-7.704" fill="none" stroke="#153449" stroke-width="1.391" stroke-linecap="butt"/>
+    <path d="M0.9 16.05v-13.482M53.5 16.05v-13.482M107 16.05v-13.482M160.5 16.05v-13.482M267.5 16.05v-13.482" fill="none" stroke="#153449" stroke-width="1.391" stroke-linecap="butt"/>
+    <path d="M117.7 16.05v-32.1M214 16.05v-32.1M299.6 16.05v-32.1" fill="none" stroke="#153449" stroke-width="1.391" stroke-linecap="butt"/>
+    <text data-role="reading" x="4" y="0.642" text-anchor="start" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">0</text>
+    <text data-role="reading" x="51" y="0.642" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">5</text>
+    <text data-role="reading" x="104.5" y="0.642" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">10</text>
+    <text data-role="reading" x="158" y="0.642" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">15</text>
+    <text data-role="reading" x="211.5" y="0.642" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">20</text>
+    <text data-role="reading" x="265" y="0.642" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">25</text>
+    <text data-role="reading" x="297.1" y="0.642" text-anchor="end" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="18">28</text>
+    <rect x="0" y="-16.05" width="321" height="32.1" rx="0" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
   </g>
 </svg>

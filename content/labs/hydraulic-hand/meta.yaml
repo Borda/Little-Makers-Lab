@@ -1,16 +1,16 @@
-version: v4.0
+version: v5.0
 model: hydraulic-hand
 views:
-  preview: { position: [-11, -34, 46], target: [0.3, 0.2, 0.6], scale: 43, size: [1440, 880] }
-  lab: { position: [-11, -34, 46], target: [0.3, 0.2, 0.6], scale: 43, size: [1440, 720] }
-minutes: 40
+  preview: { position: [16, -34, 34], target: [-1.7, -0.6, 0.6], scale: 37, size: [1440, 880] }
+  lab: { position: [16, -34, 34], target: [-1.7, -0.6, 0.6], scale: 37, size: [1440, 800] }
+minutes: 65–125
 age: 7–12
 next: air-or-water-drive
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 3 cm
+caption: 4 cm
 comparison: drawings/grip.svg
 craft: drawings/craft.svg
 troubleshooting:

@@ -2,4 +2,15 @@
 outer_diameter: 18
 inner_diameter: 12
 card_thickness: 0.045
+paper_thickness: 0.01
 shift: 3
+# The tab grows from the small disc halfway between two lines and folds up.
+tab_width: 1
+tab_length: 2
+pin_radius: 0.12
+hole_radius: 0.15
+head_radius: 0.4
+pin_length: 1.5
+tape_length: 4
+# Allowed distance of the pierced hole from the true middle of the small disc.
+centre_error: 0.3

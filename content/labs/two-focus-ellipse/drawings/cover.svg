@@ -1,17 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" stroke-linecap="round" stroke-linejoin="round">
-  <title>Loop, two markers and one traced oval</title>
+  <title>A taped board with two pegs, a loop of string and one traced oval</title>
   <rect data-map="hide" x="2" y="2" width="796" height="376" rx="25" fill="#ABCAC0"/>
-  <g transform="translate(-40 -118) scale(2.2)">
-    <path d="M66 88H334L350 214H50Z" fill="#FBF8EB" stroke="#8F4A26" stroke-width="1"/>
-    <path d="M100 150H300" fill="none" stroke="#153449" stroke-width="1.2"/>
-    <path d="M142.600 150A57.400 24.700 0 0 1 257.400 150A57.400 24.700 0 0 1 142.600 150Z" fill="none" stroke="#153449" stroke-width="1.8"/>
-    <path d="M154 150A46 13 0 0 1 246 150A46 13 0 0 1 154 150Z" fill="none" stroke="#9C2F22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M154 150A46 13 0 0 1 246 150A46 13 0 0 1 154 150Z" fill="none" stroke="#E0603A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M155.5 90V149Q160 153 164.5 149V90Z" fill="#3FB3AC" stroke="#0B5A55" stroke-width="1.8"/>
-    <path d="M154.8 78V92H165.2V78Q160 74 154.8 78Z" fill="#26738C" stroke="#0B5A55" stroke-width="1.8"/>
-    <path d="M235.5 90V149Q240 153 244.5 149V90Z" fill="#3FB3AC" stroke="#0B5A55" stroke-width="1.8"/>
-    <path d="M234.8 78V92H245.2V78Q240 74 234.8 78Z" fill="#26738C" stroke="#0B5A55" stroke-width="1.8"/>
-    <g data-symbol="supplies/pencil" transform="translate(262 196) rotate(20) scale(1.1 1.1)">
+  <path d="M66.8 296.7L733.2 296.7L733.2 316.7L66.8 316.7Z" fill="#FFD938" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M117.1 77.2L682.9 77.2L733.2 296.7L66.8 296.7Z" fill="#FFD938" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M135.3 87.6L664.7 87.6L706.3 282.6L93.7 282.6Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M127.1 82.4L672.9 82.4L718.6 289.6L81.4 289.6Z" fill="#FFF6E0" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M200.0 178.0L600.0 178.0" fill="none" stroke="#153449" stroke-width="2"/>
+  <circle cx="320" cy="178" r="2.6" fill="#153449"/>
+  <circle cx="340" cy="178" r="2.6" fill="#153449"/>
+  <circle cx="380" cy="178" r="2.6" fill="#153449"/>
+  <circle cx="420" cy="178" r="2.6" fill="#153449"/>
+  <circle cx="460" cy="178" r="2.6" fill="#153449"/>
+  <circle cx="480" cy="178" r="2.6" fill="#153449"/>
+  <path d="M521.4 178.0L521.2 183.0L519.6 187.9L516.7 192.8L512.5 197.6L507.0 202.2L500.3 206.5L492.4 210.6L483.4 214.3L473.5 217.6L462.6 220.4L451.0 222.9L438.8 224.8L426.2 226.1L413.2 227.0L400.0 227.3L386.8 227.0L373.8 226.1L361.2 224.8L349.0 222.9L337.4 220.4L326.5 217.6L316.6 214.3L307.6 210.6L299.7 206.5L293.0 202.2L287.5 197.6L283.3 192.8L280.4 187.9L278.8 183.0L278.6 178.0L279.7 173.1L282.1 168.2L285.8 163.5L290.7 159.0L296.7 154.7L303.8 150.7L311.9 147.0L320.9 143.6L330.6 140.6L341.1 138.1L352.2 136.0L363.7 134.3L375.6 133.1L387.7 132.4L400.0 132.1L412.3 132.4L424.4 133.1L436.3 134.3L447.8 136.0L458.9 138.1L469.4 140.6L479.1 143.6L488.1 147.0L496.2 150.7L503.3 154.7L509.3 159.0L514.2 163.5L517.9 168.2L520.3 173.1L521.4 178.0" fill="none" stroke="#153449" stroke-width="4"/>
+  <path d="M308.0 174.0A92.0 30 0 0 1 492.0 174.0" fill="none" stroke="#9C2F22" stroke-width="9"/>
+  <path d="M308.0 174.0A92.0 30 0 0 1 492.0 174.0" fill="none" stroke="#E0603A" stroke-width="5.4"/>
+  <g>
+    <path d="M313.5 112.0V178.0Q320.0 181.5 326.5 178.0V112.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+    <ellipse cx="320.0" cy="112.0" rx="6.5" ry="2.2" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.8"/>
+  </g>
+  <g>
+    <path d="M473.5 112.0V178.0Q480.0 181.5 486.5 178.0V112.0Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+    <ellipse cx="480.0" cy="112.0" rx="6.5" ry="2.2" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.8"/>
+  </g>
+  <path d="M308.0 174.0A92.0 30 0 0 0 492.0 174.0" fill="none" stroke="#9C2F22" stroke-width="9"/>
+  <path d="M308.0 174.0A92.0 30 0 0 0 492.0 174.0" fill="none" stroke="#E0603A" stroke-width="5.4"/>
+  <g data-symbol="supplies/pencil" transform="translate(330 276) rotate(43) scale(1.7 1.7)">
 <g transform="translate(-6 -58)">
 <g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
@@ -30,6 +44,5 @@
 </g>
 </g>
 <!-- end supplies/pencil -->
-    </g>
   </g>
 </svg>

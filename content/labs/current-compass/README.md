@@ -55,6 +55,7 @@ No physical trial yet. To be checked:
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the challenges. Correct the English wording of the adult help and the link to the next lab.
 - **v3.0** — Add a simpler start and a link to *Nail electromagnet*. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Current and a compass* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Current and a compass* and update the supporting notes.

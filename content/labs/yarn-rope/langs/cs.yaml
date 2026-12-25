@@ -2,7 +2,8 @@ title: Stočený provázek
 question: 🔮 Odhadni – O kolik milimetrů se příze při stáčení zkrátí?
 materials:
   - item: 🧶 3 kusy silné příze po 22 cm
-  - item: 🟨 Papírová páska široká 2 cm, 2 kousky po 5 cm
+  - item: 🧶 1 kus příze 30 cm na uzel
+  - item: 🟨 Papírová páska široká 2 cm, 2 kousky po 5 cm
 tools:
   - item: 📏 Pravítko 30 cm
   - item: ✏️ Tužka
@@ -11,11 +12,11 @@ steps:
   - Levé konce tří pramenů přilep ke stolu.
   - Pravé konce slep do ouška 20 cm od levé pásky. Nahoře ouško označ tečkou.
   - 📏 Nulu pravítka dej k levé pásce a zapiš tipy. Lehce táhni a otoč ouškem 5× jedním směrem. Otáčka končí tečkou nahoře.
-  - ✅ Přitiskni ouško ke stolu. Spočítej milimetry od ouška ke 20. Přidej 5 otáček a měř znovu. Při smyčce přestaň.
+  - ✅ Přitiskni ouško ke stolu. Spočítej milimetry od ouška ke 20. Přidej 5 otáček a měř znovu. Při smyčce přestaň. Nakonec svaž přívěsek.
 rows: [Otáčky, Tip (mm), Zkrácení (mm)]
 variants: ["0", "5", "10"]
 reason: Pramen se ovíjí kolem středu jako točité schody. Po schodech je to dál než rovně nahoru. Pramen se ale skoro neprotáhne, a tak přitáhne konce k sobě. Jak blízko byl tvůj tip? Stejně se zkrátí i prameny, ze kterých se stáčí silné lano.
-help: Nastříhejte přízi. Nechte ji na stole, mimo dosah krku.
+help: Nastříhejte přízi. Nechte ji na stole, mimo dosah krku. Pomozte s uzlem.
 easier: Otoč ouškem jen 2× a sleduj, jak se barvy ovinou.
 next: Provázek máš. Teď hledej uzel, který ho pevně udrží.
 challenges:
@@ -29,7 +30,7 @@ gap: Délka před stočením
 construction:
   - [
       "Srovnej tři prameny",
-      "🧑 Dospělý nastříhá tři kusy příze po 22 cm. Polož je vedle sebe na stůl, dál od krku. Srovnej levé konce do jedné řady. Končí stejně daleko i vpravo?",
+      "🧑 Dospělý nastříhá tři kusy příze po 22 cm a jeden dlouhý 30 cm. Ten odlož na konec. Tři stejné polož vedle sebe na stůl, dál od krku. Srovnej levé konce do jedné řady. Končí stejně daleko i vpravo?",
     ]
   - [
       "Přilep levé konce",
@@ -37,11 +38,7 @@ construction:
     ]
   - [
       "Slep ouško",
-      "Druhou pásku polož lepem nahoru. Pravé konce dej 1 cm přes její okraj, doprostřed spodní poloviny. Horní polovinu přehni dolů a stiskni. Od levé pásky k oušku má být 20 cm.",
-    ]
-  - [
-      "Nakresli tečku",
-      "Na horní stranu ouška udělej tužkou velkou tečku. Spodní stranu nech prázdnou. Podle tečky poznáš celou otáčku.",
+      "Druhou pásku polož lepem nahoru. Pravé konce dej 1 cm přes její okraj, doprostřed spodní poloviny. Horní polovinu přehni dolů a stiskni. Od levé pásky k oušku má být 20 cm. Na horní stranu ouška udělej tužkou velkou tečku, spodní nech prázdnou. Podle tečky poznáš celou otáčku.",
     ]
   - [
       "Přilož pravítko",
@@ -53,8 +50,19 @@ construction:
     ]
   - [
       "Spočítej milimetry",
-      "Přitiskni ouško prstem ke stolu. Od hrany ouška u příze počítej malé dílky až ke 20. Jeden dílek je 1 mm. Na obrázku je to 14 mm. Zapiš svůj výsledek. Pak přidej 5 otáček a měř znovu.",
+      "Přitiskni ouško prstem ke stolu. Od hrany ouška u příze počítej malé dílky až ke 20. Jeden dílek je 1 mm. Na obrázku je to 14 mm. Druhou rukou zapiš svůj výsledek. Ouško nepouštěj. Pak přidej 5 otáček a měř znovu.",
+    ]
+  - [
+      "Přelož provázek",
+      "Až dokončíš všechny pokusy, stoč provázek zase na 10 otáček. Když dělal smyčku, stačí méně. Drž ho napnutý. Doprostřed polož napříč tužku a drž ji. Ouško přenes přes ni na levou pásku a oba konce tam přitiskni. Druhou rukou vytáhni tužku z přehybu. Co půlky udělají?",
+    ]
+  - [
+      "Svaž přívěsek",
+      "Půlky se mají ovinout kolem sebe. Když nechtějí, stoč je rukou. Levou pásku odlep od stolu a zabal do ní oba konce. Hned vedle pásky obtoč provázek dvakrát 30 cm přízí a utáhni dvojitý uzel. Volnými konci přivaž přívěsek k tašce, nikdy na krk.",
     ]
 checks:
-  - ["Vyskočila smyčka", "Vrať jednu otáčku a provázek jemně napni. Zapiš zkrácení a dál už netoč."]
+  - [
+      "Vyskočila smyčka",
+      "Vrať jednu otáčku a provázek jemně napni. Dál už netoč. Do tabulky zapiš zkrácení a kolik otáček zbylo.",
+    ]
   - ["Jeden pramen visí", "Odlep ouško. Napni všechny prameny stejně a slep je znovu 20 cm od levé pásky."]

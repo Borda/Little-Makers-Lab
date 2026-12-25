@@ -5,5 +5,8 @@ pleat_widths: [1.5, 3]
 open_span: 15
 grip_length: 3
 paper_thickness: 0.015
+# Card sticks on both outer pleats. The fold sits at the upper end of the tape.
+stick: { width: 1.5, length: 19, handle: 6, slit: 1, thickness: 0.05 }
+thread_length: 30
 start_gap: 15
 stroke: 10

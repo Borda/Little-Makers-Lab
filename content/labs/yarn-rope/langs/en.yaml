@@ -2,6 +2,7 @@ title: Three-strand yarn rope
 question: 🔮 Predict – How many millimetres shorter will the yarn get as you twist it?
 materials:
   - item: 🧶 3 lengths of thick yarn, 22 cm each
+  - item: 🧶 1 length of yarn, 30 cm, for the knot
   - item: 🟨 Masking tape 2 cm wide, 2 pieces of 5 cm
 tools:
   - item: 📏 30 cm ruler
@@ -11,11 +12,11 @@ steps:
   - Tape the left ends of three strands to the table.
   - Tape the right ends into a tab 20 cm from the left tape. Mark the top of the tab with a dot.
   - 📏 Put zero at the left tape and write your guesses. Pull gently and turn the tab 5× one way. A turn ends with the dot on top.
-  - ✅ Press the tab to the table. Count the millimetres from the tab to 20. Add 5 turns and measure again. Stop if a loop forms.
+  - ✅ Press the tab to the table. Count the millimetres from the tab to 20. Add 5 turns and measure again. Stop if a loop forms. At the end, tie the tag.
 rows: [Turns, Guess (mm), Shorter by (mm)]
 variants: ["0", "5", "10"]
 reason: A strand winds round the centre like a spiral staircase. The stairs are a longer way than straight up. But the strand hardly stretches, so it pulls the ends closer. How close was your guess? The strands twisted into a strong rope get shorter in the same way.
-help: Cut the yarn. Keep it on the table and away from necks.
+help: Cut the yarn. Keep it on the table and away from necks. Help with the knot.
 easier: Turn the tab just 2× and watch the colours wind round each other.
 next: You have a rope. Now look for a knot that holds it firmly.
 challenges:
@@ -29,7 +30,7 @@ gap: Length before twisting
 construction:
   - [
       "Line up three strands",
-      "🧑 An adult cuts three 22 cm lengths of yarn. Lay them side by side on the table, away from your neck. Line up the left ends. Do the right ends stop level too?",
+      "🧑 An adult cuts three 22 cm lengths of yarn and one of 30 cm. Put that one aside for the end. Lay the three equal ones side by side on the table, away from your neck. Line up the left ends. Do the right ends stop level too?",
     ]
   - [
       "Tape the left ends",
@@ -37,11 +38,7 @@ construction:
     ]
   - [
       "Make a tab",
-      "Lay the other tape sticky side up. Put the right ends 1 cm over its edge, in the middle of the lower half. Fold the top half down and press. The left tape and the tab should be 20 cm apart.",
-    ]
-  - [
-      "Draw a dot",
-      "Draw a big pencil dot on the upper side of the tab. Leave the underside empty. The dot shows you when a full turn is done.",
+      "Lay the other tape sticky side up. Put the right ends 1 cm over its edge, in the middle of the lower half. Fold the top half down and press. The left tape and the tab should be 20 cm apart. Draw a big pencil dot on the upper side of the tab and leave the underside empty. The dot shows you when a full turn is done.",
     ]
   - [
       "Set the ruler",
@@ -53,10 +50,21 @@ construction:
     ]
   - [
       "Count the millimetres",
-      "Press the tab to the table with a finger. Count the small spaces from the tab edge by the yarn to 20. One space is 1 mm. The picture shows 14 mm. Write down your own result. Then add 5 turns and measure again.",
+      "Press the tab to the table with a finger. Count the small spaces from the tab edge by the yarn to 20. One space is 1 mm. The picture shows 14 mm. Write down your own result with your other hand. Do not let go of the tab. Then add 5 turns and measure again.",
+    ]
+  - [
+      "Fold the rope",
+      "When all your tests are done, twist the rope to 10 turns again. If it formed a loop, fewer will do. Keep it taut. Lay a pencil across the middle and hold it. Carry the tab over it to the left tape and press both ends down there. With your other hand, pull the pencil out of the fold. What do the halves do?",
+    ]
+  - [
+      "Tie the tag",
+      "The halves should wind round each other. If they will not, twist them by hand. Peel the left tape off the table and wrap it round both ends. Right beside the tape, wind the 30 cm yarn twice round the rope and pull a double knot tight. Use the free ends to tie the tag to a bag, never round a neck.",
     ]
 checks:
-  - ["A loop pops up", "Undo one turn and pull the rope gently taut. Write down the change and stop turning."]
+  - [
+      "A loop pops up",
+      "Undo one turn and pull the rope gently taut. Stop turning. In the table, write the change and how many turns are left.",
+    ]
   - [
       "One strand hangs loose",
       "Peel the tab open. Pull all strands equally taut and tape them again 20 cm from the left tape.",

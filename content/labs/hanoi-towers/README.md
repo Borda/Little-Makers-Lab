@@ -1,14 +1,16 @@
 # 🗼 Towers of Hanoi
 
-Compare one, two and three discs on a flat indoor table. Each trial starts at A, ends at B and may use C. Move only the top disc and keep larger discs underneath smaller ones. The puzzle usually has posts.[^1] The three circles and solid discs here keep the same rules and are easier to make. The child records the actual move count, which may be higher than the shortest route.
+Compare one, two and three discs on a pegged board on a flat indoor table. Each trial starts on peg A, ends on peg B and may use peg C. Move only the top disc and keep larger discs underneath smaller ones. The board has three posts like the usual puzzle.[^1] The child records the actual move count, which may be higher than the shortest route.
 
-An adult draws and cuts the 4, 6 and 8 cm discs from a parcel box about 3 mm thick. The child colours them, traces the largest three times on an A4 sheet, letters the circles and does the whole test alone. The free part of the sheet below the circles holds the tally marks. Allow an estimated CZK 0–10 in consumables. Without compasses, trace three round things of clearly different sizes. The largest may be up to 9 cm wide, so that it fits three times across the 29.7 cm sheet.
+In advance, an adult cuts the 4, 6 and 8 cm discs from a parcel box about 3 mm thick, pierces the discs with an awl and cuts a 2 cm hole in each with scissors. The child cuts the straight-edged 28 × 12 cm board from the same box, cuts one A4 sheet in half, rolls three pegs from one half, snips and glues their feet, letters the board, colours the discs and does the whole test alone. The other half holds the tally marks. Allow an estimated CZK 0–15 in consumables.
 
-The age is 7–12 because the child keeps two rules in mind, tallies three trials and compares the counts. A younger child can sort the tower and move two discs.
+The pegs are the working joint. Each is a paper strip rolled about five and a half times round a pencil and glued, with four feet splayed in a cross, glued to the board and held down by two strips of tape. The glue stops at the fold line, so that the feet still bend. Feet under the board would be firmer, but need three more holes cut by an adult.
+
+The age is 7–12 because the child rolls and fixes the pegs, keeps two rules in mind, tallies three trials and compares the counts. The simple start leaves the pegs out: the same discs move between three circles drawn on paper, which suits a younger child.
 
 ## 📐 Geometry
 
-The model checks 4, 6 and 8 cm discs, 0.3 cm thick, on three circles drawn on a 29.7 × 21 cm sheet. The margin beside the outer circles is 1.79 cm, the gap between circles is 0.88 cm and the tower of three is 0.90 cm high. The model also finds the shortest legal routes by trying every possible move. Cut quality, print, prototype and child trials are pending.
+The model checks 4, 6 and 8 cm discs, 0.3 cm thick, with 2 cm holes, on three pegs on a 28 × 12 × 0.3 cm board. A rolled peg is 0.87 cm across and stands 5 cm high. A disc has 0.57 cm of play all round its peg, and the peg rises 4.04 cm above the tower of three, which is 0.90 cm high. With the discs pushed as far off centre as they go, 0.43 cm of board remains beside and behind the largest disc and 0.87 cm between the two larger discs on neighbouring pegs. The ring around the hole of the smallest disc is 1 cm wide. The model also finds the shortest legal routes by trying every possible move. Cut quality, the firmness of the glued feet, print, prototype and child trials are pending.
 
 ## 🔬 Checked science
 
@@ -19,6 +21,7 @@ The model checks 4, 6 and 8 cm discs, 0.3 cm thick, on three circles drawn on a 
 
 ## 📝 Changelog
 
+- **v4.0** — Rebuild *Towers of Hanoi* as a cardboard board with three rolled paper pegs and holed discs. Add a picture guide and new drawings. The simpler start now uses three drawn circles without pegs. Set the time to 30–50 minutes.
 - **v3.0** — Add a simpler start and a link to *Post office queue*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Add a crane operator role and tally moves around the largest disc.
 - **v2.0** — Add family play and discovery tasks to *Towers of Hanoi* and revise the trial instructions.

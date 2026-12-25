@@ -8,7 +8,7 @@ After leaf fall, an adult checks park access and the forecast, identifies the ho
 
 Draw the twig tip-up and number the first three side buds from the tip back. Skip the bud at the very tip: the source below places a bud above a leaf scar only for side buds. Find the pale scar below each bud and write a guess before looking closely. Then count the dots in good daylight and record an unclear count as a question mark. The three counts describe one twig. They cannot establish variation between trees.
 
-The card gives no expected count, because it varies and a worn scar can be hard to read. The opening shows scars without dots, and the picture beside the explanation hides part of the scar behind the leaf stalk, so neither gives the count away. That picture is a simplified diagram. It draws three bundles as blue lines and does not trace each one to its dot.
+The card gives no expected count, because it varies and a worn scar can be hard to read. The opening shows scars without dots, so it does not give the count away. The picture beside the explanation is a simplified diagram. It draws three bundles as blue lines and one dot for each, so its count is an example and not the expected answer.
 
 Allow 20 minutes for ages 7–12 with an adult. Estimated extra cost is CZK 0 with scrap paper and a pencil. A borrowed magnifier is optional and close observation in good daylight works without one. No purchases, field trial, physical print proof or child trial are recorded.
 
@@ -33,6 +33,7 @@ The [Blender model](scripts/twig_buds.py) uses [illustrative dimensions](dimensi
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the supplies. Redraw the test pictures.
 - **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Leaves on a stem*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Buds on a twig* and revise the trial instructions.

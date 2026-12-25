@@ -39,6 +39,8 @@ The hand places are estimates for a child. A shorter arm gives a smaller angle. 
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
+
 - **v3.0** — Add a simpler start and a link to *Cardboard periscope*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Add family play and discovery tasks to *Rucksack reflector* and revise the trial instructions.

@@ -1,13 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 98" stroke-linecap="round" stroke-linejoin="round">
   <title>A string hangs down slack</title>
   <rect x="0" y="0" width="400" height="98" rx="10" fill="#EFF6F9"/>
-  <path d="M46 58V86H354V58" fill="none" stroke="#8F4A26" stroke-width="13"/>
-  <path d="M46 58V86H354V58" fill="none" stroke="#C98E5B" stroke-width="8"/>
-  <path d="M46 52C100 56 140 73 200 73S300 56 354 52" fill="none" stroke="#1F4E86" stroke-width="8"/>
-  <path d="M46 52C100 56 140 73 200 73S300 56 354 52" fill="none" stroke="#2F6DB5" stroke-width="5"/>
-  <g transform="translate(200 72)">
-    <circle cx="0" cy="0" r="6.5" fill="#D9573F" stroke="#9C2F22" stroke-width="2.5"/>
-  </g>
-  <rect x="38" y="46" width="16" height="28" rx="1.5" fill="#F3C966" stroke="#8A5A12" stroke-width="2"/>
-  <rect x="346" y="46" width="16" height="28" rx="1.5" fill="#F3C966" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M46 42V86H354V42" fill="none" stroke="#8F4A26" stroke-width="13"/>
+  <path d="M46 42V86H354V42" fill="none" stroke="#C98E5B" stroke-width="8"/>
+  <rect x="43" y="37" width="6" height="14" rx="0" fill="#5E2F17"/>
+  <rect x="351" y="37" width="6" height="14" rx="0" fill="#5E2F17"/>
+  <path d="M38 48C100 52 140 70 200 70S300 52 362 48" fill="none" stroke="#1F4E86" stroke-width="8"/>
+  <path d="M38 48C100 52 140 70 200 70S300 52 362 48" fill="none" stroke="#2F6DB5" stroke-width="4.8"/>
+  <path d="M38 47V56" fill="none" stroke="#1F4E86" stroke-width="7"/>
+  <path d="M38 47V56" fill="none" stroke="#2F6DB5" stroke-width="4.2"/>
+  <path d="M38 50L31 72" fill="none" stroke="#1F4E86" stroke-width="5"/>
+  <path d="M38 50L31 72" fill="none" stroke="#2F6DB5" stroke-width="3"/>
+  <path d="M362 47V56" fill="none" stroke="#1F4E86" stroke-width="7"/>
+  <path d="M362 47V56" fill="none" stroke="#2F6DB5" stroke-width="4.2"/>
+  <path d="M362 50L369 72" fill="none" stroke="#1F4E86" stroke-width="5"/>
+  <path d="M362 50L369 72" fill="none" stroke="#2F6DB5" stroke-width="3"/>
+  <circle cx="200" cy="69" r="6.5" fill="#D9573F" stroke="#9C2F22" stroke-width="2.5"/>
 </svg>

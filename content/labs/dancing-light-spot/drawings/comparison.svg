@@ -1,8 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 104" stroke-linecap="round" stroke-linejoin="round">
-  <title>The same light travels to smooth foil and to crumpled foil with many small faces</title>
-  <rect x="0" y="0" width="520" height="104" rx="10" fill="#EFF6F9" stroke="none" stroke-width="0"/>
+  <title>The same light meets both foils: smooth foil sends it one way, each small face of crumpled foil another way</title>
+  <rect x="0" y="0" width="520" height="104" rx="10" fill="#EFF6F9"/>
   <path d="M260 8V96" fill="none" stroke="#4A6273" stroke-width="1.2"/>
-  <g data-symbol="supplies/torch" transform="translate(38 52) rotate(45) scale(0.8 0.8)">
+  <path d="M20.0 84.0 L240.0 84.0L240.0 98L20.0 98Z" fill="#E0A66C" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M20.0 84.0 L240.0 84.0" fill="none" stroke="#4A6273" stroke-width="5"/>
+  <path d="M20.0 84.0 L240.0 84.0" fill="none" stroke="#D2E6F3" stroke-width="2.4"/>
+  <path d="M34.5 47.5L67 80M65.53 72.14L67 80L59.14 78.53" fill="none" stroke="#DE9F2F" stroke-width="3"/>
+  <path d="M68 81L109 39.99M101.1 41.46L109 39.99L107.5 47.85" fill="none" stroke="#B4441A" stroke-width="3"/>
+  <path d="M45.5 36.5L89 80M87.53 72.14L89 80L81.14 78.53" fill="none" stroke="#DE9F2F" stroke-width="3"/>
+  <path d="M90 81L131 39.99M123.1 41.46L131 39.99L129.5 47.85" fill="none" stroke="#B4441A" stroke-width="3"/>
+  <path d="M56.5 25.5L111 80M109.5 72.14L111 80L103.1 78.53" fill="none" stroke="#DE9F2F" stroke-width="3"/>
+  <path d="M112 81L153 39.99M145.1 41.46L153 39.99L151.5 47.85" fill="none" stroke="#B4441A" stroke-width="3"/>
+  <g data-symbol="supplies/torch" transform="translate(28 24) rotate(90) scale(0.8 0.8)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <g transform="rotate(-45 32 32)">
 <path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
@@ -17,13 +26,16 @@
 </g>
 <!-- end supplies/torch -->
   </g>
-  <path d="M196.0 10.0L196.0 20.5L196.0 31.0L196.0 41.5L196.0 52.0L196.0 62.5L196.0 73.0L196.0 83.5L196.0 94.0L216.0 94.0L216.0 10.0Z" fill="#E0A66C" stroke="#8F4A26" stroke-width="1.2"/>
-  <path d="M196 10.0L196 20.5L196 31.0L196 41.5L196 52.0L196 62.5L196 73.0L196 83.5L196 94.0" fill="none" stroke="#4A6273" stroke-width="5"/>
-  <path d="M196 10.0L196 20.5L196 31.0L196 41.5L196 52.0L196 62.5L196 73.0L196 83.5L196 94.0" fill="none" stroke="#D2E6F3" stroke-width="2.4"/>
-  <path d="M72 31L180 31M174.2 27.05L180 31L174.2 34.95" fill="none" stroke="#C98A12" stroke-width="3"/>
-  <path d="M72 52L180 52M174.2 48.05L180 52L174.2 55.95" fill="none" stroke="#C98A12" stroke-width="3"/>
-  <path d="M72 73L180 73M174.2 69.05L180 73L174.2 76.95" fill="none" stroke="#C98A12" stroke-width="3"/>
-  <g data-symbol="supplies/torch" transform="translate(298 52) rotate(45) scale(0.8 0.8)">
+  <path d="M280.0 86.0 L298.0 80.0 L310.0 88.0 L319.0 86.4 L337.0 77.6 L341.0 80.8 L359.0 79.2 L363.0 80.1 L381.0 83.9 L400.0 88.0 L418.0 82.0 L436.0 89.0 L456.0 81.0 L474.0 88.0 L500.0 83.0L500.0 98L280.0 98Z" fill="#E0A66C" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M280.0 86.0 L298.0 80.0 L310.0 88.0 L319.0 86.4 L337.0 77.6 L341.0 80.8 L359.0 79.2 L363.0 80.1 L381.0 83.9 L400.0 88.0 L418.0 82.0 L436.0 89.0 L456.0 81.0 L474.0 88.0 L500.0 83.0" fill="none" stroke="#4A6273" stroke-width="5"/>
+  <path d="M280.0 86.0 L298.0 80.0 L310.0 88.0 L319.0 86.4 L337.0 77.6 L341.0 80.8 L359.0 79.2 L363.0 80.1 L381.0 83.9 L400.0 88.0 L418.0 82.0 L436.0 89.0 L456.0 81.0 L474.0 88.0 L500.0 83.0" fill="none" stroke="#D2E6F3" stroke-width="2.4"/>
+  <path d="M295.5 46.5L327 78M325.5 70.14L327 78L319.1 76.53" fill="none" stroke="#DE9F2F" stroke-width="3"/>
+  <path d="M328 79L320.9 21.43M317.3 28.54L320.9 21.43L326.2 27.44" fill="none" stroke="#B4441A" stroke-width="3"/>
+  <path d="M307.5 34.5L349 76M347.5 68.14L349 76L341.1 74.53" fill="none" stroke="#DE9F2F" stroke-width="3"/>
+  <path d="M350 77L383.3 29.49M375.8 32.31L383.3 29.49L383.2 37.49" fill="none" stroke="#B4441A" stroke-width="3"/>
+  <path d="M317.5 24.5L371 78M369.5 70.14L371 78L363.1 76.53" fill="none" stroke="#DE9F2F" stroke-width="3"/>
+  <path d="M372 79L426.1 58.21M418.4 56.36L426.1 58.21L421.6 64.8" fill="none" stroke="#B4441A" stroke-width="3"/>
+  <g data-symbol="supplies/torch" transform="translate(288 24) rotate(90) scale(0.8 0.8)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <g transform="rotate(-45 32 32)">
 <path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
@@ -38,10 +50,4 @@
 </g>
 <!-- end supplies/torch -->
   </g>
-  <path d="M464.0 10.0L449.0 20.5L465.0 31.0L452.0 41.5L466.0 52.0L448.0 62.5L463.0 73.0L450.0 83.5L465.0 94.0L476.0 94.0L476.0 10.0Z" fill="#E0A66C" stroke="#8F4A26" stroke-width="1.2"/>
-  <path d="M464 10.0L449 20.5L465 31.0L452 41.5L466 52.0L448 62.5L463 73.0L450 83.5L465 94.0" fill="none" stroke="#4A6273" stroke-width="5"/>
-  <path d="M464 10.0L449 20.5L465 31.0L452 41.5L466 52.0L448 62.5L463 73.0L450 83.5L465 94.0" fill="none" stroke="#D2E6F3" stroke-width="2.4"/>
-  <path d="M332 31L440 31M434.2 27.05L440 31L434.2 34.95" fill="none" stroke="#C98A12" stroke-width="3"/>
-  <path d="M332 52L440 52M434.2 48.05L440 52L434.2 55.95" fill="none" stroke="#C98A12" stroke-width="3"/>
-  <path d="M332 73L440 73M434.2 69.05L440 73L434.2 76.95" fill="none" stroke="#C98A12" stroke-width="3"/>
 </svg>

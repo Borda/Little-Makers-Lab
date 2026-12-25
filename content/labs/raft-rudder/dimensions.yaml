@@ -1,16 +1,24 @@
 # Centimetres. Draft is an illustrative setting for checking clearances.
 foam_blank: [17, 8, 3]
 hull: [14, 8, 3]
-bow_cut: 3
+# Length of the pointed part, measured back from the tip of the bow.
+bow_length: 4.5
 cabin: [4, 3, 3]
+# Diameter and length of the skewer that pins the cabin, and how deep it goes into the hull.
+pin: [0.3, 7]
+pin_in_hull: 2
+# The chimney is a piece of the same straw, twisted into the roof.
+chimney: 3
+chimney_in_roof: 0.5
 # Base diameter and height of the upturned cup under the dry boat.
 stand: [5, 9]
-blade: [3, 0.06, 2]
-blade_gap: 0.3
-shaft: [0.3, 7]
-shaft_from_stern: 2
-shaft_above_deck: 1.7
-flag: [2, 1]
+# The blade and the flag are two equal pieces of a plastic lid.
+plate: [3, 0.06, 2]
+blade_gap: 0.5
+straw: [0.6, 8]
+slit: 2
+straw_from_stern: 2
+tape: [4, 1]
 basin: [60, 30, 8]
 water_depth: 4
 draft: 0.25

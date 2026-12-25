@@ -1,37 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 60" stroke-linecap="round" stroke-linejoin="round">
   <title>Flap settings 1 and 2</title>
   <rect x="0" y="0" width="126" height="60" rx="10" fill="#EFF6F9"/>
-  <rect x="25.5" y="37.5" width="37.5" height="19.5" rx="0" fill="#47AB9A" stroke="#0B5A55" stroke-width="1.5"/>
-  <rect x="63" y="37.5" width="37.5" height="19.5" rx="0" fill="#8197D4" stroke="#1F4E86" stroke-width="1.5"/>
-  <path d="M13.0 37.5L113.0 37.5L113.0 6.5L13.0 6.5Z" fill="#EDC493" stroke="#8F4A26" stroke-width="1.5"/>
-  <path d="M33.0 37.5L23.0 37.5L23.0 6.5L33.0 6.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
-  <path d="M33 37.5L33 6.5" fill="none" stroke="#8A5A12" stroke-width="3"/>
-  <path d="M93.0 37.5L103.0 37.5L103.0 6.5L93.0 6.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
-  <path d="M93 37.5L93 6.5" fill="none" stroke="#8A5A12" stroke-width="3"/>
-  <path d="M63.0 37.5L73.0 37.5L73.0 26.6L63.0 26.6Z" fill="#B5A0D1" stroke="#4E3A75" stroke-width="1.5"/>
-  <path d="M63 37.5L63 26.65" fill="none" stroke="#4E3A75" stroke-width="3"/>
-  <path d="M63 26.65L34.5 18.3" fill="none" stroke="#9C2F22" stroke-width="5"/>
-  <path d="M63 26.65L34.5 18.3" fill="none" stroke="#E96B4E" stroke-width="2.5"/>
-  <circle cx="63" cy="26.65" r="2.6" fill="#FFF0C4" stroke="#A57839" stroke-width="1.2"/>
-  <path d="M58.5 11.15L67.5 11.15" fill="none" stroke="#153449" stroke-width="2"/>
-  <text data-role="part" x="44.3" y="53" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">A</text>
-  <text data-role="part" x="81.7" y="53" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">B</text>
-  <text data-role="part" x="13" y="53" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">1</text>
+  <path d="M25.0 57.0L115.0 57.0L115.0 3.1L25.0 3.1Z" fill="#EDC493" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M40.0 57.0L30.0 57.0L30.0 8.0L40.0 8.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M40.0 57.0L40.0 8.0" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M100.0 57.0L110.0 57.0L110.0 8.0L100.0 8.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M100.0 57.0L100.0 8.0" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M70.0 57.0L70.0 41.1" fill="none" stroke="#5A3A94" stroke-width="3.5"/>
+  <path d="M70.0 39.8L41.2 26.7" fill="none" stroke="#9C2F22" stroke-width="5"/>
+  <path d="M70.0 39.8L41.2 26.7" fill="none" stroke="#E96B4E" stroke-width="2.5"/>
+  <circle cx="70" cy="39.85" r="2.8" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M65.0 15.3L75.0 15.3" fill="none" stroke="#153449" stroke-width="2"/>
+  <text data-role="part" x="55" y="54.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">A</text>
+  <text data-role="part" x="85" y="54.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">B</text>
+  <text data-role="part" x="13" y="36" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">1</text>
   <rect x="134" y="0" width="126" height="60" rx="10" fill="#EFF6F9"/>
-  <rect x="159.5" y="37.5" width="37.5" height="19.5" rx="0" fill="#47AB9A" stroke="#0B5A55" stroke-width="1.5"/>
-  <rect x="197" y="37.5" width="37.5" height="19.5" rx="0" fill="#8197D4" stroke="#1F4E86" stroke-width="1.5"/>
-  <path d="M147.0 37.5L247.0 37.5L247.0 6.5L147.0 6.5Z" fill="#EDC493" stroke="#8F4A26" stroke-width="1.5"/>
-  <path d="M167.0 37.5L157.0 37.5L157.0 6.5L167.0 6.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
-  <path d="M167 37.5L167 6.5" fill="none" stroke="#8A5A12" stroke-width="3"/>
-  <path d="M227.0 37.5L237.0 37.5L237.0 6.5L227.0 6.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
-  <path d="M227 37.5L227 6.5" fill="none" stroke="#8A5A12" stroke-width="3"/>
-  <path d="M197.0 37.5L207.0 37.5L207.0 26.6L197.0 26.6Z" fill="#B5A0D1" stroke="#4E3A75" stroke-width="1.5"/>
-  <path d="M197 37.5L197 26.65" fill="none" stroke="#4E3A75" stroke-width="3"/>
-  <path d="M197 26.65L225.5 18.3" fill="none" stroke="#9C2F22" stroke-width="5"/>
-  <path d="M197 26.65L225.5 18.3" fill="none" stroke="#E96B4E" stroke-width="2.5"/>
-  <circle cx="197" cy="26.65" r="2.6" fill="#FFF0C4" stroke="#A57839" stroke-width="1.2"/>
-  <path d="M192.5 11.15L201.5 11.15" fill="none" stroke="#153449" stroke-width="2"/>
-  <text data-role="part" x="178.3" y="53" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">A</text>
-  <text data-role="part" x="215.7" y="53" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">B</text>
-  <text data-role="part" x="147" y="53" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">2</text>
+  <path d="M159.0 57.0L249.0 57.0L249.0 3.1L159.0 3.1Z" fill="#EDC493" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M174.0 57.0L164.0 57.0L164.0 8.0L174.0 8.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M174.0 57.0L174.0 8.0" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M234.0 57.0L244.0 57.0L244.0 8.0L234.0 8.0Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M234.0 57.0L234.0 8.0" fill="none" stroke="#8A5A12" stroke-width="3"/>
+  <path d="M204.0 57.0L204.0 41.1" fill="none" stroke="#5A3A94" stroke-width="3.5"/>
+  <path d="M204.0 39.8L232.8 26.7" fill="none" stroke="#9C2F22" stroke-width="5"/>
+  <path d="M204.0 39.8L232.8 26.7" fill="none" stroke="#E96B4E" stroke-width="2.5"/>
+  <circle cx="204" cy="39.85" r="2.8" fill="#FAC151" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M199.0 15.3L209.0 15.3" fill="none" stroke="#153449" stroke-width="2"/>
+  <text data-role="part" x="189" y="54.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">A</text>
+  <text data-role="part" x="219" y="54.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="15">B</text>
+  <text data-role="part" x="147" y="36" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="16">2</text>
 </svg>

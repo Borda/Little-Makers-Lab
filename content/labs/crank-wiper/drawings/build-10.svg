@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" stroke-linecap="round" stroke-linejoin="round">
   <title>Read the angle where the right edge crosses the scale</title>
-  <rect x="8" y="8" width="384" height="214" rx="0" fill="#FFFFFF"/>
+  <rect x="8" y="8" width="384" height="214" rx="0" fill="#E3F0F8"/>
   <path d="M105.3 140.2A285.0 285.0 0 0 1 325.8 68.6" fill="none" stroke="#153449" stroke-width="2.2"/>
   <path d="M320.0 77.5L320.8 68.1M296.0 86.0L296.0 67.0M272.0 77.5L271.2 68.1M249.8 90.0L246.5 71.3M224.7 85.9L222.2 76.7M205.0 102.0L198.5 84.2M179.6 102.3L175.6 93.7M163.0 121.6L153.5 105.2M138.0 126.3L132.5 118.5M125.0 148.2L112.8 133.7" fill="none" stroke="#153449" stroke-width="2.4"/>
   <text data-role="reading" x="296" y="33.2" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">90°</text>
@@ -12,7 +12,7 @@
   <path d="M230.6 179.5Q217.7 194.6 198.6 200.0T166.6 220.6" fill="none" stroke="#1F4E86" stroke-width="1.4"/>
   <path d="M166.6 220.6L99.9 116.6L163.9 75.6L230.6 179.5" fill="none" stroke="#1F4E86" stroke-width="3"/>
   <circle cx="183.2" cy="176" r="9" fill="#153449"/>
-  <path d="M166.0 78.8L227.5 174.7" fill="none" stroke="#BC3B25" stroke-width="5"/>
+  <path d="M166.0 78.8L227.5 174.7" fill="none" stroke="#153449" stroke-width="9" stroke-linecap="butt"/>
   <g>
     <circle cx="175.6" cy="93.7" r="13" fill="none" stroke="#FFFFFF" stroke-width="7"/>
     <circle cx="175.6" cy="93.7" r="13" fill="none" stroke="#1C62A4" stroke-width="3"/>

@@ -4,7 +4,7 @@ Find the mark at which a secret number is hardest to read as one lens turns over
 
 The child folds an A4 sheet both ways, marks three directions and lays the calculator with its number on the crossing. One lens stays about 2 cm above the number and the outer lens points at A, B or C, so the glasses work like the hand of a clock. The arms point up towards the child and never cover the number. The direction of the light differs between displays, so the darkest mark cannot be known in advance. Three directions 60° apart cover the half turn evenly. One of them is always within 30° of the darkest position. Work at a table in steady diffuse light with the same eye position throughout.
 
-Turning the lens is the whole test, so the pictures before the explanation never show which mark is darkest. The drawing beside the explanation shows only the two extreme cases. If turning makes no difference, the glasses are probably not polarising or the display is not an LCD. An adult checks the pair first. Nobody looks at the sun through the glasses.
+Turning the lens is the whole test, so the pictures before the explanation never show which mark is darkest. The drawing beside the explanation shows only the two extreme cases. A lens held level, as when worn, passes the upright swing. The same lens turned a quarter passes the level swing. If turning makes no difference, the glasses are probably not polarising or the display is not an LCD. An adult checks the pair first. Nobody looks at the sun through the glasses.
 
 A reused calculator, borrowed glasses and one sheet of paper are estimated at CZK 0. No purchase is required.
 
@@ -15,9 +15,11 @@ The studio stages a 29.7 × 21 cm sheet, a 6 × 10 cm calculator, a nominal 3.2 
 ## 🔬 Checked science
 
 - Polarised display light has a filter direction. Rotating a second filter changes how much of that light passes, and the same principle lets polarised lenses cut reflected glare.[^1][^2][^3]
+- Polarising sunglasses have a vertical axis when worn, so they block more of the reflected light.[^4]
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the challenges and building step 4. Redraw the test pictures.
 - **v3.0** — Add a simpler start and a link to *Colours in clear tape*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Dimming display* and revise the trial instructions.
 - **v1.0** — Introduce *Dimming display* as a Czech and English activity card with illustrations, a checked 3D model.
@@ -27,3 +29,5 @@ The studio stages a 29.7 × 21 cm sheet, a 6 × 10 cm calculator, a nominal 3.2 
 [^2]: 27.8 Polarization, OpenStax College Physics 2e. <https://openstax.org/books/college-physics-2e/pages/27-8-polarization>. "As the second is rotated, only part of the light is passed." Fetched 2026-12-20.
 
 [^3]: 27.8 Polarization, OpenStax College Physics 2e. <https://openstax.org/books/college-physics-2e/pages/27-8-polarization>. "By now you can probably guess that Polaroid sunglasses cut the glare in reflected light because that light is polarized." Fetched 2026-12-20.
+
+[^4]: 27.8 Polarization, OpenStax College Physics 2e. <https://openstax.org/books/college-physics-2e/pages/27-8-polarization>. "Sunglasses with vertical axes would then block more reflected light than unpolarized light from other sources." Fetched 2026-12-25.

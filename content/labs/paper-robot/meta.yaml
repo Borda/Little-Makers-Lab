@@ -1,15 +1,15 @@
-version: v5.0
+version: v6.0
 model: paper-robot
 views:
-  preview: { position: [0, -14, 53], target: [0, 0, 0], scale: 41, size: [1440, 880] }
-  lab: { position: [0, -13, 53], target: [0, 0, 0], scale: 43, size: [1440, 620] }
-minutes: 30
+  preview: { position: [0, -41, 37], target: [0, 0, 0.5], scale: 41, size: [1440, 880] }
+  lab: { position: [0, -41, 37], target: [0, 0, 0.5], scale: 42, size: [1440, 620] }
+minutes: 25–50
 age: 7–12
 next: maze-search
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 5 × 5 cm
+caption: 6 × 6 cm
 comparison: drawings/commands.svg
 craft: drawings/craft.svg

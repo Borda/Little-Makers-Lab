@@ -2,9 +2,9 @@
 
 ## 🧪 Trial design
 
-Make a 4 × 4 thread grid across a 12 cm opening in recycled cardboard. The opening is a narrow view through leaves and branches. The child counts squares with any sky in them, including tiny gaps, from two stationary positions and repeats from the same positions. Use the same viewer, adult-checked distance, level orientation and facing direction each time. There is no percent canopy cover conversion, because a small gap can count as much as a large one. The closest existing idea is the light comparison in *Sunlit leaf discs*. Here the child estimates the distribution of canopy gaps, with no plant sampling or manipulation.
+Make a 4 × 4 thread grid across a 12 cm opening in recycled cardboard. The opening is a narrow view through leaves and branches. The child counts squares with any sky in them, including tiny gaps, from two stationary positions under two trees and repeats from the same positions. Keep the other eye closed. Use the same viewer, adult-checked distance, level orientation and facing direction each time. There is no percent canopy cover conversion, because a small gap can count as much as a large one. The closest existing idea is the light comparison in *Sunlit leaf discs*. Here the child estimates the distribution of canopy gaps, with no plant sampling or manipulation.
 
-Use a designated path after the adult checks access, footing, overhead branches and weather. Look only with the sun obscured on an overcast day. Stop if sunshine breaks through, wind moves the frame or the path becomes unsafe. The adult cuts the opening, checks the viewing distance from the side and helps the child choose locations. Indoors, the two printed canopy examples give a repeatable comparison. Two similarly framed upward foliage photos also work. Mark each location with a sheet of paper that has an arrow drawn on it, then take everything home. An adult writes down the counts, because the child holds the frame with both hands. Reused cardboard, thread and tape are estimated at CZK 5–30.
+Use a designated path after the adult checks access, footing, overhead branches and weather. Look only with the sun obscured on an overcast day. Stop if sunshine breaks through, wind moves the frame or the path becomes unsafe. The adult cuts the opening, checks the viewing distance from the side and helps the child choose locations. Indoors, the two printed canopy examples give a repeatable comparison, and the child ticks the squares with sky. Two similarly framed upward foliage photos also work. Mark each location with a sheet of paper that has an arrow drawn on it, then take everything home. An adult writes down the counts, because the child holds the frame with both hands. Reused cardboard, thread and tape are estimated at CZK 5–30.
 
 ## 🔬 Checked science
 
@@ -18,6 +18,7 @@ The model checks that six 15 cm threads cross a 12 × 12 cm aperture in 3 cm inc
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the adult help, steps 2, 3 and 4 and building step 4. Correct the English wording of the explanation. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Meadow in a frame*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Window into the canopy* and revise the trial instructions.
 - **v1.0** — Introduce *Window into the canopy* as a Czech and English activity card with illustrations, a checked 3D model.

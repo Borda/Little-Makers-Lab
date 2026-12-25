@@ -22,6 +22,7 @@ Run `make model scented-leaf-rub` from the repository root. The model checks tha
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Wake the leaf scent* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Japan Aerospace Exploration Agency, Asian Herb in Space](https://iss.jaxa.jp/en/kuoa/ssaf/ahis_supplement_2.html): "Mint and lavender are also members of Labiatae. Labiatae has glandular hairs, an organ that makes scents on the surface of plant." Fetched 2026-12-24.

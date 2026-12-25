@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: closing-door
 views:
-  preview: { position: [24, -45, 37], target: [0.8, 0, 7.5], scale: 45, size: [1440, 880] }
-  lab: { position: [19, -46, 34], target: [1, 0, 7.5], scale: 51, size: [1440, 735] }
-minutes: 40
+  preview: { position: [14, -40, 50], target: [0.6, 3.2, 8], scale: 53, size: [1440, 880] }
+  lab: { position: [14, -40, 50], target: [0.6, 3.2, 8], scale: 63, size: [1440, 735] }
+minutes: 40–70
 age: 7–12
 next: domino-chain
 difficulty: advanced

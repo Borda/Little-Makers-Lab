@@ -1,14 +1,14 @@
-version: v5.0
+version: v6.0
 model: rubber-band-car
 generator: car-parts
 views:
-  preview: { position: [24, -25, 19], target: [8, 0, 0.8], scale: 23, size: [1500, 930] }
-  lab: { position: [24, -27, 14], target: [8, 0, 0.8], scale: 22, size: [1500, 1100] }
-minutes: 60–90
+  preview: { position: [24, -25, 19], target: [7.6, 0, 0.8], scale: 26, size: [1500, 930] }
+  lab: { position: [24, -27, 14], target: [7.6, 0, 0.8], scale: 25, size: [1500, 1100] }
+minutes: 90–150
 age: 10–12
 next: paddle-boat
 difficulty: master
-verification: [geometry, prototype]
+verification: geometry
 layout: guide
 image: drawings/cover.svg
 illustrations:
@@ -20,6 +20,9 @@ illustrations:
   - drawings/generated/axle.svg
   - drawings/pierce-wheels.svg
   - drawings/wheel-spacing.svg
+  - drawings/rear-discs.svg
+  - drawings/peel-strip.svg
+  - drawings/wrap-tread.svg
   - drawings/generated/roll.svg
   - drawings/elastic-loop.svg
   - drawings/generated/pin.svg
@@ -36,15 +39,16 @@ illustrations:
   - drawings/generated/drive.svg
   - drawings/wheel-turns.svg
 troubleshooting:
-  - { image: drawings/loose-wheel.svg, step: 19 }
-  - { image: drawings/slipping-band.svg, step: 12 }
-  - { image: drawings/roll-back.svg, step: 23 }
-  - { image: drawings/short-run.svg, step: 9 }
+  - { image: drawings/loose-wheel.svg, step: 22 }
+  - { image: drawings/slipping-band.svg, step: 15 }
+  - { image: drawings/roll-back.svg, step: 26 }
+  - { image: drawings/short-run.svg, step: 12 }
 trial_values: [1, 2]
 sheet:
   image: drawings/generated/template.svg
-  # The body, eight wheel layers and one calibration square.
+  # The body, four front layers and one calibration square, then four rear discs.
   outlines_mm:
     - [160, 80, 1]
-    - [50, 50, 9]
+    - [50, 50, 5]
+    - [45, 45, 4]
 craft: drawings/generated/body.svg

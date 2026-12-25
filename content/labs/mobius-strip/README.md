@@ -22,6 +22,7 @@ Work on a dry indoor table. Paper and eight 3 cm pieces of paper tape cost an es
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 2, 3 and 4. Correct the English wording of the adult help and the challenges.
 - **v3.0** — Add a simpler start and a link to *Paper flexagon*. Redraw the illustrations in the shared style. Revise the steps, supplies and explanation.
 - **v2.0** — Add family play and discovery tasks to *Möbius strip* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.

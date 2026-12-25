@@ -26,6 +26,7 @@ length, width, board = d["length"], d["width"], d["board"]
 notch_width, notch_depth = d["notch_width"], d["notch_depth"]
 straw_inner, straw_outer = d["straw_inner"], d["straw_outer"]
 axle_diameter, axle_length = d["axle_diameter"], d["axle_length"]
+rear_axle_length, drum_width = d["rear_axle_length"], d["drum_width"]
 anchor_x, anchor_diameter = d["anchor_x"], d["anchor_diameter"]
 wheel_diameter, pin_length, inset = d["wheel_diameter"], d["pin_length"], d["inset"]
 kraft = material("Kraft", (0.61, 0.33, 0.13), (27, 27, 27), 0.019, 0.79)
@@ -81,7 +82,10 @@ def path(n, pts, r, m):
 wheel_radius = wheel_diameter / 2
 straw_radius = straw_outer / 2
 axle_radius = axle_diameter / 2
+drum_disc_radius = d["drum_disc_diameter"] / 2
 disc_seam = 0.003  # Keep the two layers visible in the render.
+TREAD_LINER = 0.05  # Paper face left on the strip, in centimetres.
+TREAD_RIBS = 24  # Flutes of 3 mm board round the wheel.
 
 
 def boardpiece():
@@ -115,17 +119,49 @@ def sleeve(x, y, tube_length):
         ob.modifiers.new("Thickness", "SOLIDIFY").thickness = 0.012
 
 
+def _tread(x: float, y: float) -> None:
+    """Wrap a strip with its ribs outwards round the two discs of a rear wheel centred at y."""
+    steps = TREAD_RIBS * 12
+    verts, faces = [], []
+    for k in range(steps):
+        turn = 2 * pi * k / steps
+        wave = 0.5 + 0.5 * math.cos(turn * TREAD_RIBS)
+        crest = drum_disc_radius + TREAD_LINER + (wheel_radius - drum_disc_radius - TREAD_LINER) * wave
+        for r in (drum_disc_radius, crest):
+            for edge in (-drum_width / 2, drum_width / 2):
+                verts.append((x + r * math.cos(turn), y + edge, r * math.sin(turn)))
+        a, c = 4 * k, 4 * ((k + 1) % steps)
+        faces += [
+            (a, a + 1, c + 1, c),
+            (a + 2, c + 2, c + 3, a + 3),
+            (a, c, c + 2, a + 2),
+            (a + 1, a + 3, c + 3, c + 1),
+        ]
+    mesh = b.data.meshes.new("Tread")
+    mesh.from_pydata(verts, [], faces)
+    o = b.data.objects.new("Tread", mesh)
+    b.context.collection.objects.link(o)
+    finish(o, "Tread", skin)
+
+
 def wheel(x, side, explode):
+    """Add a double front wheel or a wide rear wheel at one end of an axle."""
+    rear = x == inset
+    half = (rear_axle_length if rear else axle_length) / 2
+    radius = drum_disc_radius if rear else wheel_radius
+    if rear and not explode:
+        _tread(x, side * (half - drum_width / 2))
     for j in range(2):
-        y = side * (axle_length / 2 - (1.5 - j) * board + explode * (1.1 + j * 0.72))
-        o = cyl("Wheel disc", (x, y, 0), wheel_radius, board - disc_seam, kraft, bev=0)
+        depth = (0 if j else drum_width - board) if rear else (1 - j) * board
+        y = side * (half - board / 2 - depth + explode * (1.1 + j * 0.72))
+        o = cyl("Drum disc" if rear else "Wheel disc", (x, y, 0), radius, board - disc_seam, kraft, bev=0)
         minus(o, cyl("bore", (x, y, 0), axle_radius, 2 * board, kraft, bev=0))
         mod = o.modifiers.new("Card edges", "BEVEL")
         mod.width = 0.012
         mod.segments = 2
         for s in [-1, 1]:
             b.ops.mesh.primitive_torus_add(
-                major_radius=wheel_radius - 0.018,
+                major_radius=radius - 0.018,
                 minor_radius=0.017,
                 major_segments=96,
                 minor_segments=6,
@@ -232,35 +268,50 @@ def _check_fit() -> None:
 
     rear, front = min(xs) + inset, max(xs) - inset
     half = axle_length / 2
-    cylinders("Axle", [(x, -half, half) for x in (rear, front)], axle_radius)
+    rear_half = rear_axle_length / 2
+    cylinders("Axle", [(rear, -rear_half, rear_half), (front, -half, half)], axle_radius)
     sleeves = [(rear, min(ys), -notch_width / 2), (rear, notch_width / 2, max(ys)), (front, min(ys), max(ys))]
     cylinders("Tube", sleeves, straw_radius, straw_inner / 2)
     cylinders("Stop pin", [(anchor_x, -pin_length / 2, pin_length / 2)], axle_radius, z=max(zs) + axle_radius)
-    discs = []
-    for x in (rear, front):
-        for edge in (-half, half - 2 * board):
-            for start in (edge, edge + board):
-                discs.append((x, start + disc_seam / 2, start + board - disc_seam / 2))
-    cylinders("Wheel disc", discs, wheel_radius, axle_radius)
-    _check_wheel_patch(rear, half, max(ys), cylinders)
-    print(f"Car fit verified: {front - rear:g} cm wheelbase, {len(discs)} wheel discs, {len(sleeves)} sleeves")
+
+    def discs(x, starts):
+        """Return the visible span of each disc from the side where its layer begins."""
+        return [(x, start + disc_seam / 2, start + board - disc_seam / 2) for start in starts]
+
+    double = discs(front, (-half, -half + board, half - 2 * board, half - board))
+    cylinders("Wheel disc", double, wheel_radius, axle_radius)
+    inner = rear_half - drum_width
+    drum = discs(rear, (-rear_half, -inner - board, inner, rear_half - board))
+    cylinders("Drum disc", drum, drum_disc_radius, axle_radius)
+    cylinders("Tread", [(rear, -rear_half, -inner), (rear, inner, rear_half)], wheel_radius, drum_disc_radius)
+    if not math.isclose(drum_disc_radius + d["tread_thickness"], wheel_radius, abs_tol=0.0001):
+        raise ValueError("The rear disc and its strip must match the front wheel, or the deck tilts")
+    spare = d["tread_length"] - 2 * pi * drum_disc_radius
+    if spare < 1:
+        raise ValueError(f"Leave at least 1 cm of strip to trim, not {spare:g} cm")
+    for label, x, face in (("rear", rear, inner), ("front", front, half - 2 * board)):
+        print(f"{label.capitalize()} wheels: {face - max(ys):g} cm to the straw")
+        _check_wheel_patch(x, face, max(ys), cylinders)
+    print(f"Strip: {2 * pi * drum_disc_radius:.2f} cm round the discs, {spare:.2f} cm to trim")
+    print(
+        f"Car fit verified: {front - rear:g} cm wheelbase, {len(double) + len(drum)} wheel discs, {len(sleeves)} sleeves"
+    )
 
 
-def _check_wheel_patch(rear: float, half: float, sleeve_end: float, check_cylinders) -> None:
-    """Measure a temporary reinforcement on the inner face of one rear wheel."""
+def _check_wheel_patch(x: float, inner_face: float, sleeve_end: float, check_cylinders) -> None:
+    """Measure a temporary reinforcement on the inner face of one wheel."""
     radius = d["wheel_patch_diameter"] / 2
     thickness = d["wheel_patch_thickness"]
-    inner_face = half - 2 * board
     clearance = inner_face - thickness - sleeve_end
     if not axle_radius < radius < wheel_radius or thickness <= 0 or clearance <= 0.15:
         raise ValueError(f"Wheel patch has invalid dimensions or insufficient clearance ({clearance:g} cm)")
 
     # Keep the outer face and wheel track unchanged. Remove the variant before rendering the new car.
     centre = inner_face - thickness / 2
-    patch = cyl("Wheel patch", (rear, centre, 0), radius, thickness, kraft, bev=0)
-    minus(patch, cyl("Patch bore", (rear, centre, 0), axle_radius, 2 * thickness, kraft, bev=0))
+    patch = cyl("Wheel patch", (x, centre, 0), radius, thickness, kraft, bev=0)
+    minus(patch, cyl("Patch bore", (x, centre, 0), axle_radius, 2 * thickness, kraft, bev=0))
     b.context.view_layer.update()
-    check_cylinders("Wheel patch", [(rear, inner_face - thickness, inner_face)], radius, axle_radius)
+    check_cylinders("Wheel patch", [(x, inner_face - thickness, inner_face)], radius, axle_radius)
     b.data.objects.remove(patch, do_unlink=True)
     print(f"Wheel patch: {2 * radius:g} cm across, {thickness:g} cm thick, {clearance:g} cm to the straw")
 
@@ -551,7 +602,7 @@ def assemble(stage=5, inv=1):
             sleeve(inset, s * (width + notch_width) / 4, (width - notch_width) / 2)
     if stage >= 2:
         for x in [inset, length - inset]:
-            cyl("Axle", (x, 0, 0), axle_radius, axle_length, wood)
+            cyl("Axle", (x, 0, 0), axle_radius, rear_axle_length if x == inset else axle_length, wood)
     if stage >= 3:
         for x in [inset, length - inset]:
             for s in [-1, 1]:

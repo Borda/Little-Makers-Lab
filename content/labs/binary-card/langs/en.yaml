@@ -4,25 +4,28 @@ materials:
   - item: 📦 1 cardboard card
     detail: 24 × 8 cm
     alternative: stiff paper
-  - item: 📄 1 opaque sheet of paper
-    detail: 10 × 12 cm
+  - item: 📄 1 sheet of opaque paper
+    detail: 10 × 14 cm
+    alternative: card
+  - item: 🟨 Paper tape
+    detail: 4 pieces of 5 cm
 tools:
   - item: 📏 Ruler and pencil
   - item: ✂️ Children's scissors
 steps:
-  - Make the card and covers (next page). Write 8, 4, 2, 1 from the left. Digits must be smaller than a cover.
+  - Make the card (next page). Write 8, 4, 2, 1 from the left, mid-space. Each flap must hide its number.
   - Read a target in the table. Which numbers will stay uncovered? Write a guess, say 4 + 2 for 6.
-  - Cover the other numbers completely. Add the uncovered numbers and write the sum.
-  - ✅ Did you hit the target? If not, move the covers and add again. Then take all off. Make up the last target from 0 to 15.
+  - Cover the other numbers with their flaps. Add the uncovered numbers and write the sum.
+  - ✅ Did you hit the target? If not, change the flaps and add again. Then open them all. Make up the last target from 0 to 15.
 rows: [Target, My guess, Sum]
 variants: ["10", "7", "My target"]
 reason: An uncovered space adds its number, a covered one doesn't. So 4 and 2 make 6. Did your guess help? Write uncovered as 1, covered as 0. Six is 0110. In a price of 205, zero also says “no tens”.
-help: Cut the 24 × 8 cm card and the 10 × 12 cm sheet beforehand.
+help: Cut the 24 × 8 cm card and the 10 × 14 cm sheet beforehand.
 easier: Cover 8 and 4. Use 2 and 1 to make targets 1, 2 and 3.
-next: Can you read ones and zeros from holes in a card?
+next: You write ones and zeros. Can you read them from holes?
 challenges:
   child: Uncover only 8. Then only 4, 2 and 1. How far apart are the sums?
-  teen: How many different sums can the card show? Write a guess. Move one cover at a time and list new sums.
+  teen: How many different sums can the card show? Write a guess. Turn one flap at a time and list new sums.
 how: 🛠️ Make a counting card
 why: 💡 Understand the sum
 test: 🧪 Try three sums
@@ -38,10 +41,10 @@ construction:
       "Line up the ruler with a top and a bottom mark. Hold it with one hand. Draw a line from top to bottom with the other. Join all three pairs of marks this way. Can you see four equal spaces?",
     ]
   - [
-      "Fold the paper",
-      "Fold the paper so the shorter sides touch. You get a 10 × 6 cm rectangle. Run a finger along the fold and open the paper. Now bring the longer sides together and run along that fold too.",
+      "Make the flaps",
+      "Fold the paper so the shorter sides touch and run a finger along the fold. Open the paper. Now bring the longer sides together and run along that fold too. Open the paper and cut along both folds. Do you have four 5 × 7 cm flaps? Lay one on a number on the ruler. If it shows through, use darker paper.",
     ]
   - [
-      "Cut the paper",
-      "Open the paper. Cut it along both folds. Do you have four 5 × 6 cm covers? Lay them on the card with a short side at the bottom. If a number shows through, use darker paper.",
+      "Tape on the flaps",
+      "Place the card with the lines facing up. Lay a flap above each space. Its short side touches the top edge of the card. Cut four pieces of tape, 5 cm each. Stick one over each join, half on the card and half on the flap. Fold the flaps down onto the card and run a finger along the folds. Can you open each flap separately?",
     ]

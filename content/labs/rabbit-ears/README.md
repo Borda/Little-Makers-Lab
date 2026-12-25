@@ -23,6 +23,7 @@ Run `make model rabbit-ears` from the repository root. The model checks a cup of
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Rabbit ears* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 14.1 Sensory Perception, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception>. "The C-shaped curves of the auricle direct sound waves toward the auditory canal." Fetched 2026-12-24.

@@ -15,7 +15,7 @@ steps:
   - ✅ Turn the plan until two lines point at their landmarks again. Does the third point at the target? Write + or –. Do the other rows.
 rows: [Turn, My guess, Result]
 variants: [Quarter turn, Half turn, Eyes closed]
-reason: The lines on the paper all turn together. When two point at their landmarks again, the plan lies like the real place, so the third points to the target. Was your guess right? Try a zoo map.
+reason: The lines on the paper all turn together. When two point at their landmarks again, the plan lies like the real place, so the third points to the target. Was your guess right? You line up a zoo map like this too.
 help: Check local rules and weather. Choose a site away from traffic and water. Move inside if the weather worsens.
 challenges:
   child: Turn the plan a little. How many fists at arm’s length lie between the third line and the target? And once lined up?
@@ -46,7 +46,7 @@ construction:
     ]
 checks:
   - [
-      One line fits and the other points past,
-      "Put the dot back in the middle of the table. No help? Rule the lines again on the other side.",
+      One line fits and the other misses,
+      "Put the dot back in the middle of the table. Still not right? Rule the lines again on the other side.",
     ]
   - [The lines do not start at the dot, "Rule them again on the other side. The ruler edge must cross the dot."]

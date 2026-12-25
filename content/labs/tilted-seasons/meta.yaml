@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: tilted-seasons
 views:
-  preview: { position: [30, -58, 50], target: [18, 0, 3.8], scale: 56, size: [1440, 880] }
-  lab: { position: [30, -58, 50], target: [18, 0, 3], scale: 53, size: [1440, 660] }
-minutes: 25
+  preview: { position: [44, -62, 40], target: [18.5, 0, 6.6], scale: 58, size: [1440, 880] }
+  lab: { position: [44, -62, 40], target: [18.5, 0, 5.8], scale: 60, size: [1440, 600] }
+minutes: 25–55
 age: 7–12
 next: star-brightness
 difficulty: medium

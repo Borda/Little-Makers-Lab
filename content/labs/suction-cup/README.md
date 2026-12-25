@@ -22,6 +22,7 @@ The model shows the same 3.6 cm cup on a tray in the attached and edge-lifted co
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 2 and building steps 1 and 3. Correct the English wording of the challenges. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Dry tissue under water*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Suction cup with a tab* and revise the trial heading.
 - **v1.1** — Add checked-science sources and move the adult-hold note to the tray step.

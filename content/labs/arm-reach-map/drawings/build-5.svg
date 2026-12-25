@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Pin the long link to the map above the spacer</title>
+  <title>Glue the digger to the map and pin the long link through both</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
   <g>
     <rect x="10" y="56" width="145.53" height="102.9" rx="0" fill="#FBEBCB" stroke="#8F4A26" stroke-width="2.4"/>
@@ -9,11 +9,21 @@
     <circle cx="83.5" cy="144.2" r="3" fill="#153449" stroke="none" stroke-width="0"/>
   </g>
   <g>
+    <g transform="translate(83.5 144.2)">
+      <path d="M-13.23 14.7L16.17 14.7L18.62 12.25L18.62 -14.7L7.35 -14.7L5.39 -5.39L-7.84 -5.39L-7.84 7.84L-15.68 7.84L-15.68 12.25Z" fill="#E8BE84" stroke="#8F4A26" stroke-width="1.47"/>
+      <rect x="-14.21" y="8.575" width="31.36" height="5.39" rx="2.695" fill="#4A6273" stroke="#153449" stroke-width="1.23"/>
+      <circle cx="-10.29" cy="11.27" r="1.62" fill="#E8BE84"/>
+      <circle cx="-2.45" cy="11.27" r="1.62" fill="#E8BE84"/>
+      <circle cx="5.39" cy="11.27" r="1.62" fill="#E8BE84"/>
+      <circle cx="13.23" cy="11.27" r="1.62" fill="#E8BE84"/>
+      <path d="M8.575 -6.86L9.8 -12.74L16.17 -12.74L16.17 -6.86Z" fill="none" stroke="#153449" stroke-width="1.225"/>
+    </g>
     <g transform="translate(83.5 144.2) rotate(-62)">
       <rect x="-4.9" y="-39.2" width="9.8" height="44.1" rx="0" fill="#5B9BD0" stroke="#1F4E86" stroke-width="2"/>
     </g>
     <g transform="translate(53.2149 128.097) rotate(-62)">
-      <path d="M-4.9 4.9V-29.4L0 -34.3L4.9 -29.4V4.9Z" fill="#EE8468" stroke="#9C2F22" stroke-width="2"/>
+      <path d="M4.9 4.9L4.9 -24.5L0 -34.3L-7.35 -30.38L-11.76 -24.01L-11.76 -18.13L-4.9 -15.19L-4.9 4.9Z" fill="#EE8468" stroke="#9C2F22" stroke-width="2"/>
+      <path d="M-4.9 -15.19H4.9" fill="none" stroke="#9C2F22" stroke-width="1.4"/>
     </g>
   </g>
   <circle cx="53.2149" cy="128.097" r="3" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
@@ -29,10 +39,9 @@
       <path d="M268 142q-3.5 2.5 0 5.0q3.5 2.5 0 5.0" fill="none" stroke="#153449" stroke-width="1.6"/>
     </g>
     <g>
-      <rect x="200" y="152" width="40" height="13" rx="0" fill="#FBEBCB" stroke="none" stroke-width="0"/>
-      <path d="M200 152H240M200 165H240" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
-      <path d="M200 152V165" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
-      <path d="M240 152V165" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
+      <rect x="172" y="152" width="96" height="13" rx="0" fill="#E8BE84" stroke="none" stroke-width="0"/>
+      <path d="M172 152H268M172 165H268" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
+      <path d="M172 152q-3.5 3.25 0 6.5q3.5 3.25 0 6.5M268 152q-3.5 3.25 0 6.5q3.5 3.25 0 6.5" fill="none" stroke="#153449" stroke-width="1.6"/>
     </g>
     <g>
       <rect x="172" y="165" width="96" height="13" rx="0" fill="#EED9AE" stroke="none" stroke-width="0"/>
@@ -40,6 +49,20 @@
       <path d="M172 165q-3.5 3.2 0 6.5q3.5 3.2 0 6.5" fill="none" stroke="#153449" stroke-width="1.6"/>
       <path d="M268 165q-3.5 3.2 0 6.5q3.5 3.2 0 6.5" fill="none" stroke="#153449" stroke-width="1.6"/>
     </g>
+  </g>
+  <path d="M177.00 165.00L183.00 165.00M187.00 165.00L193.00 165.00M197.00 165.00L203.00 165.00M207.00 165.00L213.00 165.00M217.00 165.00L223.00 165.00M227.00 165.00L233.00 165.00M237.00 165.00L243.00 165.00M247.00 165.00L253.00 165.00M257.00 165.00L263.00 165.00" fill="none" stroke="#2E9E5B" stroke-width="4" stroke-linecap="butt"/>
+  <g data-symbol="actions/glue" transform="translate(220 200) scale(0.55 0.55)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
+<path fill="none" d="M11 24L24 11M11 39L39 11M12 53L53 12M25 53L53 25M40 53L53 40" stroke="#3DB574" stroke-width="3.4"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="#FFFFFF"/>
+<path d="M44.4 31.5Q46.5 36 45.3 39A13.5 13.5 0 0 1 22.5 46.5Q33 48.5 39 42.5Q43.2 38 44.4 31.5Z" fill="#CDE6D6"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="none" stroke="#1F6B45"/>
+<path fill="none" d="M23.5 35Q24 31.5 26.4 27.8" stroke="#A9E5C3" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end actions/glue -->
   </g>
   <g>
     <path d="M218 98V138M222 98V134" fill="none" stroke="#8A5A12" stroke-width="5"/><path d="M218 98V138M222 98V134" fill="none" stroke="#FAC151" stroke-width="2"/>
@@ -75,10 +98,9 @@
       <path d="M386 142q-3.5 3.2 0 6.5q3.5 3.2 0 6.5" fill="none" stroke="#153449" stroke-width="1.6"/>
     </g>
     <g>
-      <rect x="318" y="155" width="40" height="13" rx="0" fill="#FBEBCB" stroke="none" stroke-width="0"/>
-      <path d="M318 155H358M318 168H358" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
-      <path d="M318 155V168" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
-      <path d="M358 155V168" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
+      <rect x="290" y="155" width="96" height="13" rx="0" fill="#E8BE84" stroke="none" stroke-width="0"/>
+      <path d="M290 155H386M290 168H386" fill="none" stroke="#8F4A26" stroke-width="2.2"/>
+      <path d="M290 155q-3.5 3.25 0 6.5q3.5 3.25 0 6.5M386 155q-3.5 3.25 0 6.5q3.5 3.25 0 6.5" fill="none" stroke="#153449" stroke-width="1.6"/>
     </g>
     <g>
       <rect x="316" y="168" width="70" height="10" rx="0" fill="#5B9BD0" stroke="none" stroke-width="0"/>
@@ -87,6 +109,7 @@
       <path d="M386 168q-3.5 2.5 0 5.0q3.5 2.5 0 5.0" fill="none" stroke="#153449" stroke-width="1.6"/>
     </g>
   </g>
+  <path d="M295.00 155.00L301.00 155.00M305.00 155.00L311.00 155.00M315.00 155.00L321.00 155.00M325.00 155.00L331.00 155.00M335.00 155.00L341.00 155.00M345.00 155.00L351.00 155.00M355.00 155.00L361.00 155.00M365.00 155.00L371.00 155.00M375.00 155.00L381.00 155.00" fill="none" stroke="#2E9E5B" stroke-width="4" stroke-linecap="butt"/>
   <g>
     <path d="M338 178V141M316 140H360" fill="none" stroke="#8A5A12" stroke-width="6"/>
     <path d="M338 178V141M316 140H360" fill="none" stroke="#FAC151" stroke-width="3"/>

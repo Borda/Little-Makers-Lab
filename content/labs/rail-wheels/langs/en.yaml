@@ -3,25 +3,27 @@ question: 🔮 Predict – Where will the cup train end up if you let it go near
 materials:
   - item: 🥛 2 matching paper cups
     detail: 8 cm tall
-  - item: 📄 Sheet of A4 paper
+  - item: 📦 Corrugated cardboard
+    detail: 32 × 20 cm
+  - item: 📦 Thin cardboard
+    detail: 2 × A4, such as a cereal box
   - item: 🟨 Tape
 tools:
-  - item: 📏 2 matching 30 cm rulers and ✏️ pencil
-  - item: 🟫 Board
-    detail: at least 34 × 24 cm
-  - item: 📚 Book about 2 cm and 🧵 tea towel
+  - item: ✂️ Scissors and 🟩 glue
+  - item: 📏 30 cm ruler and ✏️ pencil
+  - item: 🧵 Tea towel
 steps:
-  - Fold the paper into a strip, draw the ✏️ lines and tape it to the middle of the board.
-  - 🧑 An adult holds the rulers on edge, outer edges 8 cm apart. You tape them inside and outside.
-  - Tape the wide rims of the cups together. Raise the board on the book and lay the towel over the low end.
-  - Hold the seam over the middle line. Guess and just let go. At the towel, read the line under the seam from above. Then start 1 cm left and right. Rail moving? Stop and tape it.
+  - Draw the ✏️ lines on the board. Cut three strips 8 cm wide from thin cardboard.
+  - Fold the strips into two rails and a leg. Glue the rails on, ridges 8 cm apart, and the leg under the start.
+  - Tape the wide rims of the cups together. Lay the towel over the low end of the rails.
+  - Hold the seam over the middle line. Guess and just let go. At the towel, read the line under the seam from above. Then start 1 cm left and right. Rail moving? Stop and glue it.
 rows: [Seam start, My guess, Where it ended]
 variants: [Middle, 1 cm left, 1 cm right]
 reason: Was your guess right? Cups are wider near the seam. On the left, the left cup rolls on a wider part and goes further per turn. So the train turns to the middle. Which way does one cup turn on a table?
-help: Hold the rulers upright for taping. Check that they do not wobble.
+help: Help with the long cuts. Check that the rails do not wobble.
 challenges:
   child: Start on the left three times. Does it reach the same line each time?
-  teen: Tape the cups base to base. Guess, then start on the left.
+  teen: Tape 2 more cups base to base. Guess, then start on the left.
 easier: A younger helper catches the train at the towel and points to the line under the seam.
 next: It turned! How often does each wheel spin in a bend?
 how: 🛠️ Build the track
@@ -31,33 +33,33 @@ improve: 🚀 Change the run
 gap: Rail spacing
 construction:
   - [
-      "Fold the strip",
-      "Fold the paper in half lengthways. Fold it in half once more. Fold it a third time and open that fold again. Do you have a narrow strip with a crease in the middle?",
+      "Cut the cardboard",
+      "With a ruler, draw a board 32 × 20 cm on corrugated cardboard, waves along the longer side. On thin cardboard measure 8 cm at both ends and join the marks. Draw three strips like this. Leave two as long as A4, shorten the third to 20 cm. Cut everything out with scissors.",
     ]
   - [
       "Draw the lines",
-      "Trace the crease with a thick line. Draw a thin line 1 cm from it on each side. Draw the start line across the strip, 6 cm from one end.",
+      "Mark the middle of both shorter sides of the board, 10 cm from the corner. From it measure 1 cm and 6 cm to each side. Join the marks with lines along the board and make the middle one thick. Draw the start line across, 7 cm from one end.",
     ]
   - [
-      "Tape the strip to the board",
-      "Lay the strip in the middle of the board, start end away from you. Stick a longer piece of tape across each end. On the tape, measure 4 cm from the thick line to each side and make marks. Do you have four?",
+      "Fold three profiles",
+      "Fold a strip in half lengthways, printed side out. Bend both loose edges outwards up to the ridge, then open them out to the sides. They will be the feet. Spread glue inside, from the ridge to the feet. Press it together and count to 30. Fold the other two strips in the same way.",
     ]
   - [
-      "Stand up the rails",
-      "🧑 An adult holds both rulers on edge. Their outer sides stand on the marks. You tape each ruler near both ends, inside and outside. Do the rails stand straight?",
+      "Glue the rails",
+      "Spread glue under the feet of the long profiles. Lay the outer edge of each foot exactly on an outer line. About 1 cm is left at each end. Press the feet down and count to 30. Are the ridges 8 cm apart all the way?",
+    ]
+  - [
+      "Glue the leg",
+      "Turn the board over, rails down. Glue the short profile across it by its feet, about 2 cm from the edge at the start. ⏳ Wait until the glue is dry. Then turn the track back. Is the start higher than the other end?",
     ]
   - [
       "Tape the train",
       "Take cups that are narrower at the base. Put their wide rims together. Stick tape across the seam. Turn the cups and lead the tape all the way round. Smooth it down. What is your train called?",
     ]
   - [
-      "Tilt the track",
-      "Put the book under the start end of the board. Lay the folded towel over the low end of the rails. It will stop the train.",
-    ]
-  - [
       "Let the train go",
-      "Sit by the towel. Set the train above the start line, straight across. The seam is over the thick line. Let go with both hands at once. Look from above at the towel. Which line is the seam over? Next time set the seam over the left thin line, then over the right one.",
+      "Lay the folded towel over the low end of the rails. It will stop the train. Sit by it. Set the train straight across, just behind the start line, so that the line lies between you and the train. The seam is over the thick line. Let go with both hands at once. Look from above at the towel. Which line is the seam over? Next time set the seam over the left thin line, then over the right one.",
     ]
 checks:
-  - ["A rail leans over", "Stop the runs. Straighten it and tape it again inside and outside."]
+  - ["A rail leans over", "Stop the runs. Straighten it and glue both feet down again."]
   - ["The train runs askew and falls off", "Set it straight across. Let go with both hands at once."]

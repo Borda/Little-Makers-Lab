@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>An adult cuts the squares and pierces the centres</title>
+  <title>An adult cuts the vertebrae and pierces the centres</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <rect x="74" y="70" width="112" height="112" rx="0" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M74 126H186M130 70V182M74 70L186 182M186 70L74 182M74 126L130 182M130 70L186 126M130 70L74 126M186 126L130 182" fill="none" stroke="#153449" stroke-width="1.5"/>
-  <path d="M74 126H128" fill="none" stroke="#FFFFFF" stroke-width="4"/>
-  <g data-symbol="hands/cut" transform="translate(134 126) scale(0.95 0.95)">
+  <rect x="64" y="34" width="132" height="172" rx="2" fill="#E9BE85" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M74 64H186V176H74ZM74 120H186M130 64V176M95 64V43H109V64M95 176V197H109V176M151 64V43H165V64M151 176V197H165V176" fill="none" stroke="#153449" stroke-width="2"/>
+  <path d="M74 64L186 176M186 64L74 176M74 120L130 176M130 64L186 120M130 64L74 120M186 120L130 176" fill="none" stroke="#153449" stroke-width="1.5"/>
+  <path d="M64 120H128" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+  <g data-symbol="hands/cut" transform="translate(134 120) scale(0.95 0.95)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -40,7 +41,7 @@
 </g>
 <!-- end hands/cut -->
   </g>
-  <g data-symbol="actions/adult" transform="translate(176 36) scale(0.8 0.8)">
+  <g data-symbol="actions/adult" transform="translate(34 188) scale(0.8 0.8)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
@@ -68,7 +69,7 @@
   </g>
   <path d="M210 20V200" fill="none" stroke="#C3CDD4" stroke-width="2"/>
   <ellipse cx="300" cy="172" rx="78" ry="26" fill="#BC7A5E" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M248.0 176.0L326.0 184.0L354.0 158.0L278.0 151.0Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M248 176L326 184L354 158L278 151L266.8 160.4L237.8 157.4L230.3 163.6L259.3 166.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="2"/>
   <path d="M248 176L354 158M326 184L278 151" fill="none" stroke="#153449" stroke-width="1.5"/>
   <g data-symbol="hands/grip" transform="translate(301 112) scale(1.35 1.35)">
 <g transform="translate(-34 -55)">
@@ -149,6 +150,6 @@
 </g>
 <!-- end actions/adult -->
   </g>
-  <text data-role="count" x="40" y="52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6×</text>
+  <text data-role="count" x="34" y="60" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6×</text>
   <text data-role="count" x="378" y="60" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6×</text>
 </svg>

@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: sky-map
 views:
-  preview: { position: [0, -18, 58], target: [0, -2.4, 0], scale: 57, size: [1440, 693] }
-  lab: { position: [0, -18, 58], target: [0, -2.4, 0], scale: 57, size: [1440, 693] }
-minutes: 20
+  preview: { position: [0, -27, 41], target: [0, -0.6, 0], scale: 37, size: [1440, 760] }
+  lab: { position: [0, -27, 41], target: [0, -0.6, 0], scale: 37, size: [1440, 760] }
+minutes: 30–55
 age: 7–12
 next: constellation-depth
 difficulty: easy

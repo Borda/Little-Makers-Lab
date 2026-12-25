@@ -2,12 +2,25 @@
 lengths: [7, 12, 17]
 outer_radius: 0.4
 inner_radius: 0.35
-# The gap between neighbours equals one straw.
+# The gap between neighbours equals one straw, and a short piece of straw fills it inside the body.
 spacing: 1.6
+spacer: 2
 cap_thickness: 0.04
 # One piece folds over the closed end and another of the same length wraps the sides.
 seal_tape: 3
-# One strip under the straws and one over them, both 2 cm from the open ends.
+# One strip holds the row to the open card, and one closes the free edge.
 band_width: 1.8
-band_start: 2
-band_overhang: 0.5
+band_start: 2.3
+band_thickness: 0.02
+# Thin card, 14 × 7, folds in half into a body. The slanting cut leaves edge_height at the free edge.
+card: [14, 7]
+card_thickness: 0.05
+edge_height: 2
+corner_radius: 1
+# The body starts this far below the rims, so no card, glue or tape comes near the lips.
+mouth_clear: 2
+# From the fold to the side of the longest straw.
+fold_margin: 1
+# From the axis of the shortest straw to the place where both layers meet.
+seam_reach: 1.05
+seam_min: 0.75

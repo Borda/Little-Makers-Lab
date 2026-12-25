@@ -7,13 +7,28 @@ head_width: 1.7
 head_depth: 0.64
 nut_width: 1.7
 nut_depth: 0.80
-axis_height: 1.6
-# Gap from the free thread end to the outer face of the nut at the start.
-start: 0.15
+# The shank rests on the bottom of both narrow slots, 1.2 cm above the tray.
+axis_height: 1.7
 shortest_thread: 4.0
 turns: [2, 5, 10]
-paper: [14.0, 7.0]
-clay: [1.9, 2.8, 1.6]
-clay_gap: 0.20
-finger: 1.0
-pencil_radius: 0.35
+# The station of the younger challenge lies closer than this.
+station: 2.0
+card: 0.05
+# Tray along and across the bolt. The nut stays inside it.
+tray: [3.5, 3.4]
+end_height: 2.4
+side_height: 1.2
+tab: 0.8
+# Width and depth of the slot in both tray ends and in the wall that holds the head.
+shank_slot: [1.1, 1.2]
+head_slot: [1.8, 1.8]
+# From the tray to the wall that holds the head.
+lock_gap: 0.4
+plate: [5.0, 7.0]
+# Length and height of both flaps that tie the head wall to the tray.
+flap: [1.8, 1.0]
+# Printed millimetre scale and the distance of its zero from its left end.
+strip: [3.8, 1.0]
+strip_zero: 0.4
+# Gap from the left wall of the tray to the nut at the start.
+start: 0.3

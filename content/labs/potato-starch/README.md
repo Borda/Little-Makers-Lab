@@ -25,6 +25,7 @@ Rinse one grated potato in a sieve that rests on its bowl, then watch the freshl
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the challenges and building step 7. Correct the English wording of the supplies and step 3.
 - **v4.0** — Add a simpler start and a link to *Starch suspension*. Redraw the illustrations in the shared style. Add a picture guide of 7 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Starch from a potato* and revise the trial instructions.
 - **v2.0** — Replace inaccessible sources for *Starch from a potato* and update the supporting notes.

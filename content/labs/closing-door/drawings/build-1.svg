@@ -1,39 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cut out the plan or draw it from its lengths</title>
+  <title>Measures of the plan and the door</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <rect x="100" y="52" width="252" height="112" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <path d="M114.0 63.2L114.0 152.8" fill="none" stroke="#4A6273" stroke-width="2.5"/>
-  <path d="M324.0 63.2L324.0 152.8" fill="none" stroke="#4A6273" stroke-width="1.2"/>
-  <rect x="240" y="80" width="70" height="56" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="72" y="44" width="165" height="99" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M83 63.8V123.2" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M215 63.8V123.2" fill="none" stroke="#4A6273" stroke-width="1.2"/>
+  <rect x="160" y="66" width="44" height="55" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
   <g data-role="dimension">
-    <path d="M100 36L352 36M100 30L100 42M352 30L352 42" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="226" y="28" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">18 cm</text>
+    <path d="M72 34L237 34M72 28L72 40M237 28L237 40" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="154.5" y="25" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">15 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M84 52L84 164M90 52L78 52M90 164L78 164" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="44" y="116" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">8 cm</text>
+    <path d="M62 44L62 143M68 44L56 44M68 143L56 143" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="30" y="101.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">9 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M100 180L240 180M100 174L100 186M240 174L240 186" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="166" y="208" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">10 cm</text>
+    <path d="M72 131L83 131M72 125L72 137M83 125L83 137" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="90" y="139" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">1 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M240 180L310 180M240 174L240 186M310 174L310 186" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="272" y="208" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">5 cm</text>
+    <path d="M215 55L237 55M215 49L215 61M237 49L237 61" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="208" y="63" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">2 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M230 80L230 136M236 80L224 80M236 136L224 136" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="192" y="104" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">4 cm</text>
+    <path d="M151 66L151 121M157 66L145 66M157 121L145 121" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="142" y="97.5" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">5 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M100 150L114 150M100 144L100 156M114 144L114 156" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="122" y="158" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">1 cm</text>
+    <path d="M72 160L160 160M72 154L72 166M160 154L160 166" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="116" y="187" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">8 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M324 68L352 68M324 62L324 74M352 62L352 74" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="316" y="76" text-anchor="end" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">2 cm</text>
+    <path d="M160 160L204 160M160 154L160 166M204 154L204 166" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="185" y="187" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">4 cm</text>
   </g>
-  <g data-symbol="hands/cut" transform="translate(352 122) rotate(-90) scale(0.7 0.7)">
+  <rect x="324" y="44" width="66" height="88" rx="0" fill="#EC934E" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M390 88h-10" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M314 44L314 132M320 44L308 44M320 132L308 132" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="282" y="96" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">8 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M324 34L390 34M324 28L324 40M390 28L390 40" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="357" y="25" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">6 cm</text>
+  </g>
+  <g data-symbol="hands/cut" transform="translate(326 136) rotate(-90) scale(0.6 0.6)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>

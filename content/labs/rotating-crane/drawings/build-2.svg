@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>An adult pierces each mark with a pencil on a lump of clay</title>
-  <path d="M12.0 148.5L365.2 192.6L396.6 129.5L43.4 85.5Z" fill="#D3E0E6"/>
-  <g data-symbol="supplies/clay" transform="translate(292.594 167.777) scale(1.05 1.05)">
+  <title>Join the corners of the lid. An adult pierces the three marks on a lump of clay</title>
+  <rect x="10" y="62" width="112" height="112" rx="0" fill="#F0D2A4" stroke="#8F4A26" stroke-width="2.28"/>
+  <path d="M10 62l112 112M122 62l-112 112" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+  <circle cx="66" cy="118" r="5" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <g data-symbol="supplies/clay" transform="translate(319.841 187.581) scale(1.15 1.15)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M4 42C3 32 9 27 16 26C18 16 27 12 35 14.5C43 17 45 23 47 28C54 30 58 36 56 43C54 50 45 51 30 51C14 51 5 50 4 42Z" fill="#CF8A58"/>
@@ -17,12 +19,13 @@
 </g>
 <!-- end supplies/clay -->
   </g>
-  <path d="M59.3 134.3L336.8 168.9L336.8 163.3L59.3 128.7Z" fill="#E09A34" stroke="#8A5A12" stroke-width="1.8"/>
-  <path d="M336.8 168.9L349.3 143.7L349.3 138.1L336.8 163.3Z" fill="#C57F22" stroke="#8A5A12" stroke-width="1.8"/>
-  <path d="M59.3 128.7L336.8 163.3L349.3 138.1L71.8 103.5Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
-  <ellipse cx="292.6" cy="144.4" rx="4.7" ry="2.3" fill="#153449" stroke="#153449" stroke-width="1"/>
-  <ellipse cx="116.0" cy="122.4" rx="3.9" ry="1.9" fill="#153449" stroke="#153449" stroke-width="1"/>
-  <g data-symbol="supplies/pencil" transform="translate(292.594 144.386) rotate(-45) scale(1.25 1.25)">
+  <path d="M135.5 161.5L349.0 197.1L368.3 145.2L154.9 109.6Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.9"/>
+  <path d="M140.3 148.5L148.1 149.8M154.0 150.8L161.8 152.1M167.7 153.1L175.5 154.4M181.4 155.4L189.2 156.7M195.2 157.6L202.9 158.9M208.9 159.9L216.7 161.2M222.6 162.2L230.4 163.5M236.3 164.5L244.1 165.8M250.0 166.8L257.8 168.1M263.7 169.1L271.5 170.4M277.4 171.4L285.2 172.7M291.2 173.7L298.9 175.0M304.9 175.9L312.7 177.2M318.6 178.2L326.4 179.5M332.3 180.5L340.1 181.8M346.0 182.8L353.8 184.1" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M150.0 122.5L157.8 123.8M163.7 124.8L171.5 126.1M177.4 127.1L185.2 128.4M191.1 129.4L198.9 130.7M204.9 131.7L212.7 133.0M218.6 134.0L226.4 135.3M232.3 136.3L240.1 137.6M246.0 138.6L253.8 139.9M259.7 140.8L267.5 142.1M273.4 143.1L281.2 144.4M287.1 145.4L294.9 146.7M300.8 147.7L308.6 149.0M314.6 150.0L322.4 151.3M328.3 152.3L336.1 153.6M342.0 154.6L349.8 155.9M355.7 156.9L363.5 158.2" fill="none" stroke="#1C62A4" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M140.2 159.9L160.5 154.3L174.5 165.6L194.8 160.0L208.8 171.3L229.1 165.7L243.1 177.0L263.4 171.4L277.4 182.7L297.7 177.2L311.7 188.5L331.9 182.9L345.9 194.2" fill="none" stroke="#153449" stroke-width="1.8"/>
+  <path d="M154.8 120.9L175.0 115.3L189.0 126.6L209.3 121.1L223.3 132.4L243.6 126.8L257.6 138.1L277.9 132.5L291.9 143.8L312.2 138.2L326.2 149.5L346.5 143.9L360.5 155.2" fill="none" stroke="#153449" stroke-width="1.8"/>
+  <ellipse cx="184.0" cy="142.0" rx="3.5" ry="2.3" fill="#153449" stroke="#153449" stroke-width="1"/>
+  <g data-symbol="supplies/pencil" transform="translate(319.841 164.663) rotate(-45) scale(1.2 1.2)">
 <g transform="translate(-6 -58)">
 <g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
@@ -42,8 +45,8 @@
 </g>
 <!-- end supplies/pencil -->
   </g>
-  <path d="M326.6 72.39L326.6 110.4M332.8 101.3L326.6 110.4L320.4 101.3" fill="none" stroke="#066E69" stroke-width="5"/>
-  <g data-symbol="actions/adult" transform="translate(366 40) scale(0.95 0.95)">
+  <path d="M351.8 94.66L351.8 130.7M358.1 121.6L351.8 130.7L345.6 121.6" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-symbol="actions/adult" transform="translate(366 36) scale(0.9 0.9)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
@@ -69,5 +72,5 @@
 </g>
 <!-- end actions/adult -->
   </g>
-  <text data-role="count" x="150" y="58" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">3×</text>
+  <text data-role="count" x="196" y="60" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="32">3×</text>
 </svg>

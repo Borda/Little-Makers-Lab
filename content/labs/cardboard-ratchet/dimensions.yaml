@@ -1,20 +1,39 @@
-# Centimetres. The wheel and the strip repeat the full-size sheet in drawings/craft.svg.
-base: [21, 18, 0.3]
-wheel_centre: [-0.5, 1]
+# Centimetres and grams. The wheel, the strip and the battlements repeat the full-size sheet in drawings/craft.svg.
+# A closed shoe box stands on a short wall: front width, depth, height. Its base faces right and its lid left.
+box: [12, 18, 30]
+wall: 0.15
+lid_rim: 3.5
+axle_height: 19
+axle_from_front: 8
+# A hexagonal pencil, measured across two flat sides.
+pencil_flats: 0.7
+pencil_length: 17.5
+pencil_knob: 2
+side_hole: 0.9
 wheel_diameter: 14
 root_diameter: 10.5
 teeth: 8
 # Paper sheet glued on cereal-box card.
 wheel_thickness: 0.06
-# Square of the base card under the wheel. It lifts the wheel off the base.
-spacer: [4, 4, 0.3]
+# One thick square is glued behind the wheel. The other stops the pencil outside the lid.
+square: [4, 4, 0.3]
+axle_play: 0.3
 # The strip stands on its long edge: length, height, thickness.
-strip: [8.5, 1.5, 0.06]
-strip_free: 5.5
-# Foot folded towards the child and taped down: length, width.
+strip: [9, 1.5, 0.06]
+strip_free: 6
+# Foot folded towards the wheel and taped to the box: length, width.
 tab: [3, 2]
 contact_radius: 6.1
-brad_diameter: 0.25
-hole_diameter: 0.32
-pin_head_diameter: 1
-pin_leg_length: 2
+# Bridge of thick cardboard: width, length, thickness. Its string hole lies this far from the tip.
+bridge: [8, 12, 0.3]
+bridge_hole: 1
+string_length: 50
+string_diameter: 0.1
+# Three Czech 10-crown coins in a row under the tip.
+coins: 3
+coin: [2.45, 0.255]
+coin_mass: 7.6
+coin_from_tip: 2.5
+# Three battlements: width, height, and the part above the edge of the box.
+merlon: [3, 2.8]
+merlon_above: 1.4

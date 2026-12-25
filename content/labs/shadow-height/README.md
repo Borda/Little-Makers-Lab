@@ -27,6 +27,7 @@ Choose level ground with a straight, pointed tree up to about 10 m whose full sh
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify step 4. Correct the English wording of steps 2 and 3.
 - **v4.0** — Add a simpler start and a link to *A bedroom plan*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Measuring height with a shadow* and revise the trial instructions.
 - **v2.1** — Measure from the base in end-to-knot lengths and transfer each endpoint to the next start.

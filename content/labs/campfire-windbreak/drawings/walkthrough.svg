@@ -100,8 +100,9 @@
   </g>
   <g transform="translate(318 60) scale(0.95)">
     <rect x="0" y="0" width="66" height="60" rx="3" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-    <path d="M0 15H66M0 30H66M0 45H66M22 0V60M44 0V60" fill="none" stroke="#4A6273" stroke-width="1.2"/>
-    <g transform="translate(33 28)">
+    <path d="M0 15H66M0 30H66M0 45H66M14 0V60M40 0V60" fill="none" stroke="#4A6273" stroke-width="1.2"/>
+    <path d="M27 15V60M53 15V60" fill="none" stroke="#4A6273" stroke-width="0.6"/>
+    <g transform="translate(20.5 28)">
       <path d="M0 -10.24C1.536 -6.656 2.56 -4.096 2.56 -2.048C2.56 0.6144 -2.56 0.6144 -2.56 -2.048C-2.56 -4.096 -1.536 -6.656 0 -10.24Z" fill="#FF9F1C" stroke="#9C2F22" stroke-width="1.8"/>
       <path d="M0 -5.12C1.28 -2.56 1.024 -0.512 0 -0.512C-1.024 -0.512 -1.28 -2.56 0 -5.12Z" fill="#FFD23F" stroke="#FFD23F" stroke-width="0.5"/>
     </g>

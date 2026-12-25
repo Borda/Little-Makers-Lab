@@ -1,16 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Tape the straw and thread the skewer</title>
+  <title>Hold the straw under a taped carton saddle and thread the skewer</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
   <rect x="30" y="40" width="336" height="70" rx="1" fill="#F8EDCF" stroke="#8F4A26" stroke-width="2.5"/>
-  <path d="M198.0 40V110.0" fill="none" stroke="#153449" stroke-width="2.5"/>
-  <path d="M79.0 75.0h14m-7 -7v14" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M198 40V110" fill="none" stroke="#153449" stroke-width="2.5"/>
+  <path d="M79 75h14m-7 -7v14" fill="none" stroke="#153449" stroke-width="3"/>
   <path d="M198 84V196" fill="none" stroke="#8F4A26" stroke-width="6"/>
   <path d="M198 84V196" fill="none" stroke="#D9A05B" stroke-width="3"/>
-  <rect x="193" y="47" width="10" height="56" rx="2" fill="#EE7F70" stroke="#9C2F22" stroke-width="2"/>
-  <rect x="172" y="63.8" width="52" height="22.4" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="193" y="44" width="10" height="62" rx="2" fill="#EE7F70" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="156" y="47" width="84" height="56" rx="1" fill="#E3CF9E" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M190 47V103M206 47V103" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="147" y="45" width="18" height="60" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="231" y="45" width="18" height="60" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
   <g data-role="dimension">
-    <path d="M242 47L242 103M248 47L236 47M248 103L236 103" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="252" y="85" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
+    <path d="M156 30L240 30M156 24L156 36M240 24L240 36" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="288" y="32" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M264 47L264 103M270 47L258 47M270 103L258 103" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="274" y="85" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4 cm</text>
   </g>
   <g data-symbol="hands/pinch" transform="translate(198 176)">
 <g transform="translate(-56 -90)">

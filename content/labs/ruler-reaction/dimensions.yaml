@@ -1,5 +1,15 @@
-# Centimetres. Fold the A4 width in half three times.
-sheet: [29.7, 21, 0.01]
-folds: 3
+# Centimetres. Fold a 30 × 6 cm card strip in half along its length and glue the halves.
+strip: [30, 3]
+card: 0.05
+layers: 2
 last_tick: 28
 tick_pitch: 1
+# Free fall reaches these marks after 0.15, 0.20 and 0.24 seconds.
+zones: [11, 20, 28]
+zone_times: [0.15, 0.20, 0.24]
+# Extension: a second strip glued over the 2 cm above line 28.
+extension_last_tick: 56
+extension_zones: [44]
+extension_times: [0.30]
+# Light cereal box card in grams per square centimetre and layer.
+card_mass: 0.03

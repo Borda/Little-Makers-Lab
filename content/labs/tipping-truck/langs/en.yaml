@@ -4,27 +4,31 @@ materials:
   - item: 📦 Box for the chassis
     detail: about 20 × 8 × 4 cm
   - item: 📦 Shallow box for the bed
-    detail: about 15 × 8 cm
-  - item: 📄 Template on stiffer paper
-  - item: 🟨 Tape, 📦 thin card
+    detail: about 15 × 7.5 cm
+  - item: 📄 Template, 📦 thin card
+    detail: 18 × 22 cm
+  - item: 🪵 Skewer Ø 3 mm, 🥤 straw Ø 6 mm
+  - item: 🧢 4 caps, 🟨 tape, also double-sided
 tools:
   - item: 🩹 Flat eraser
   - item: 🪙 Coins and a flat load you choose
   - item: ✂️ Scissors and glue
-  - item: 📏 Ruler and 🖊️ marker
+  - item: 📏 Ruler, ✏️ pencil and 🖊️ marker
+  - item: 🪛 Awl, cutters and board
+    detail: for the adult
 steps:
-  - 🧑 An adult cuts off the bed’s back wall. Cut out the template. Fold the cab. Fix cab and wheels to the chassis.
-  - Tape the bed to the chassis’ back edge. Draw a line 5 cm from the open end. Note your guesses.
+  - 🧑 An adult cuts off the bed’s back wall. Draw a line 5 cm from the end. Fold the template parts.
+  - Fix ears, cab and caps to the chassis, the straw under the bed’s end. Push the skewer through both. Note your guesses.
   - Lay the eraser at the line. Hold the cab. Slowly lift the bed’s front with your other hand. It moved? Stop!
   - Hold the bed still. Stand the gauge beside it. ✅ Note the height of the bottom edge. Try the other loads.
 rows: [Load, My guess (cm), Height (cm)]
 variants: [Eraser, Coin, My load]
 reason: The steeper the bed, the more weight pulls the load along. Friction holds it while it can. Good guess? What slows you on a slide?
-help: Cut a short wall off the bed, down to the floor. Tape sharp corners. Keep coins from small children.
+help: Cut a wall off the bed, pierce the ears and snip 10 cm of skewer. Keep coins and caps from small children.
 challenges:
   child: Put rolled tape between 2 coins. Slip higher, lower or the same?
-  teen: Tape paper into the bed. Guess, then measure the eraser’s slip.
-easier: A younger helper loads at the line and calls “it’s off!” at the first move.
+  teen: Tape paper into the bed. Guess, then measure the eraser’s slip height.
+easier: Skip the cab and wheels and hold the chassis. A younger helper calls “it’s off!”
 next: The load slid off the bed. When will a whole van tip?
 how: 🛠️ Make the tipper
 why: 💡 Understand tipping
@@ -33,24 +37,28 @@ improve: 🚀 Improve the test
 gap: Length of the bed base
 construction:
   - [
-      "Open the bed",
-      "🧑 An adult cuts one short wall off the shallow box without a lid, right down to the floor. Run a finger along the floor to the open end. There must be no step left.",
+      "Open the bed and draw the start",
+      "🧑 An adult cuts one short wall off the shallow box without a lid, right down to the floor. The box must be narrower than the chassis. Run a finger along the floor to the open end. There must be no step left. Measure 5 cm along the floor from that end at both side walls. Join the marks with a line along the ruler. Every load will start behind it.",
+    ]
+  - [
+      "Cut out the parts",
+      "Glue the whole template to thin card. Cut out the cab, two red ears and the height gauge along the solid lines. Leave the windows in. 🧑 On a board, an adult pierces the dots in the ears with an awl so that the skewer just fits through. They snip 10 cm of skewer without its point with the cutters.",
     ]
   - [
       "Fold the cab",
-      "Cut out the cab along the solid line. Fold it along all the dashes, windows outwards. Put glue on the green tabs and stick them inside the side walls. The bottom stays open. You can draw a driver in the windows.",
+      "Lay the ruler along each dashed line and run a pencil over it. Fold the cab, windows outwards. Put glue on the green tabs and stick them inside the side walls. The bottom stays open. You can draw a driver in the windows.",
     ]
   - [
-      "Fit out the chassis",
-      "Glue the wheels and the height gauge to thin card and cut them out. The chassis is a closed box. Stand the cab at its front edge, lamps outwards. Tape it down along the bottom on both sides. Glue two wheels to each side. They must not stick out below the chassis.",
+      "Fix the ears and the cab",
+      "The chassis is a closed box. Fold both ears, print outwards. Put glue inside them, only below the blue line. Wrap them round the two left corners of the chassis. The blue line lies on the top edge and the hole is above it. Hold them and count to thirty. Stand the cab at the right edge, lamps outwards. Tape it down on both sides and behind.",
     ]
   - [
-      "Tape the hinge",
-      "Line up the open end of the bed with the back edge of the chassis. The tape starts inside, on the bed floor. Fold it down over the edge and press it. Lift the front end. Does the bed hold at the back across its full width?",
+      "Add the wheels",
+      "Take four equal caps. Stick a square of double-sided tape on each flat side and peel off the backing. Stick two caps to each side, hollow side outwards. One goes next to the ear, the other under the cab. They stand on the table and do not turn, so the lorry stays put while you measure.",
     ]
   - [
-      "Draw the start",
-      "Measure 5 cm along the floor from the open end. Make a mark at both side walls. Join them with a line along the ruler. Every load will start behind it.",
+      "Hang the bed on the skewer",
+      "Cut 7 cm of straw. Turn the bed over and tape the straw right along the open edge. Turn the bed back and put the straw between the ears. Push the skewer through one ear, the straw and the other ear. Hold it close to the ear and twist. Wrap tape round both ends so they stay in. Lift the bed. Does it turn freely?",
     ]
   - [
       "Lift the bed",
@@ -61,8 +69,8 @@ construction:
       "Did the load move? Stop your hand and keep holding the bed. Let go of the cab and stand the gauge, zero on the table, at the front corner of the bed. How many cm is it at the bottom edge of the floor? 💡 Is the bed high and the load still holds? Bring up the gauge. Stop at 16 cm and note “holds”.",
     ]
 checks:
-  - ["The bed slid off the chassis", "Stop lifting. Line up the edges and put new tape across the full width."]
+  - ["The skewer slipped out of the ear", "Push it through the straw and the ear again. Wrap more tape round its end."]
   - ["The load leans on the side wall", "Put it back in the middle, straight at the line. Lift again, more slowly."]
 craft_title: Tipper parts and height gauge
 craft_link: Template
-craft_hint: Cut along solid lines and fold along dashes. Glue the wheels and the height gauge to thin card. The numbers on the gauge are centimetres. Leave the square alone, it only checks the print size.
+craft_hint: Glue the template to thin card. Cut along solid lines and fold along dashes. Do not cut the blue line on the ears, it goes on the top edge of the chassis. The numbers on the gauge are centimetres. The square only checks the print size.

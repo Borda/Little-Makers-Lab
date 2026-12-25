@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: hydraulic-gate
 views:
-  preview: { position: [30, -56, 36], target: [-3.6, -3, 7.6], scale: 44, size: [1440, 880] }
-  lab: { position: [30, -56, 32], target: [-3.6, -3, 7.6], scale: 58, size: [1440, 660] }
-minutes: 45
+  preview: { position: [30, -56, 36], target: [-2.4, -4, 6.6], scale: 46, size: [1440, 880] }
+  lab: { position: [30, -56, 32], target: [-2.4, -4, 7.3], scale: 70, size: [1440, 660] }
+minutes: 60–95
 age: 10–12
 next: hydraulic-dump-truck
 difficulty: medium

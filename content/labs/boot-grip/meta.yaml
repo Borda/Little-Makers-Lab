@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: boot-grip
 views:
-  preview: { position: [50, -46, 50], target: [0, 0, 0], scale: 58, size: [1440, 690] }
-  lab: { position: [50, -46, 50], target: [0, 0, 0], scale: 55, size: [1440, 690] }
-minutes: 25
+  preview: { position: [58, 28, 40], target: [-4, 4, 7.6], scale: 58, size: [1440, 880] }
+  lab: { position: [58, 28, 40], target: [-4, 4, 7.9], scale: 67, size: [1440, 700] }
+minutes: 45–85
 age: 7–12
 next: woven-notebooks
 difficulty: medium
@@ -12,6 +12,7 @@ layout: card
 image: drawings/cover.svg
 caption: 20 cm
 comparison: drawings/soles.svg
+craft: drawings/craft.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }
   - { image: drawings/fault-2.svg }

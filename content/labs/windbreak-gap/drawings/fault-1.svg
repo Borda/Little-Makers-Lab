@@ -1,10 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>A leaning fence</title>
+  <title>A leaning fence that has come out of one slot</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <path d="M20 200H380" fill="none" stroke="#8F4A26" stroke-width="3"/>
-  <g transform="translate(84 198) rotate(-13)">
-    <rect x="0" y="-112" width="252" height="112" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.4"/>
+  <path d="M180.2 133.9L268.1 133.9L268.1 111.9L246.2 89.9L225.8 89.9L225.8 111.9L222.5 111.9L222.5 89.9L202.2 89.9L180.2 111.9Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M175.2 133.9Q175.2 112.4 187.9 112.4Q200.5 112.4 200.5 133.9Q187.9 142.8 175.2 133.9Z" fill="#F0916B" stroke="#9C2F22" stroke-width="1.8"/>
+  <path d="M101.0 186.7L144.9 186.7L144.9 142.7L123.0 142.7L101.0 164.7Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M96.0 186.7Q96.0 165.2 108.7 165.2Q121.3 165.2 121.3 186.7Q108.7 195.6 96.0 186.7Z" fill="#F0916B" stroke="#9C2F22" stroke-width="1.8"/>
+  <g transform="rotate(-11 144.9 186.7)">
+    <path d="M140.0 176.8L144.4 173.9L144.4 151.9L145.5 151.1L145.5 173.1L223.6 121.1L223.6 99.1L224.7 98.3L224.7 120.3L229.1 117.4L229.1 29.4L140.0 88.8Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M149.9 143.8L149.9 84.4" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+    <path d="M159.8 137.2L159.8 77.8" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+    <path d="M169.7 130.6L169.7 71.2" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+    <path d="M179.6 124.0L179.6 64.6" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+    <path d="M189.5 117.4L189.5 58.0" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+    <path d="M199.4 110.8L199.4 51.4" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+    <path d="M209.3 104.2L209.3 44.8" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
+    <path d="M219.2 97.6L219.2 38.2" fill="none" stroke="#8F4A26" stroke-width="1.1"/>
   </g>
-  <path d="M72.2 200.0Q72.2 182.2 96.0 182.2Q119.8 182.2 119.8 200.0Q96.0 211.9 72.2 200.0Z" fill="#F0916B" stroke="#9C2F22" stroke-width="2"/>
-  <path d="M303.3 200.0Q303.3 187.5 320.0 187.5Q336.7 187.5 336.7 200.0Q320.0 208.3 303.3 200.0Z" fill="#F0916B" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M144.9 186.7L188.9 186.7L188.9 164.7L166.9 142.7L144.9 142.7Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.8"/>
 </svg>

@@ -26,6 +26,7 @@ The model measures 324.8 mL of bowl capacity, 1.65 cm of illustrative fill depth
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies, the challenges and steps 2, 3 and 4. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Slowly sinking block*. Set the suggested age to 4–12 instead of 6–12. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Starch suspension* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.

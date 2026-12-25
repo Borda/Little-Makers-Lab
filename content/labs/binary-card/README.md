@@ -1,26 +1,26 @@
 # 🔢 Binary counting card
 
-Which numbers can stay visible to make ten? In [binary search](../binary-search/README.md), visible values tell you where to look for one hidden number. On this card each visible value contributes to the sum. Allow 20 minutes for ages 7–12, both estimates.
+Which numbers can stay visible to make ten? In [binary search](../binary-search/README.md), visible values tell you where to look for one hidden number. On this card with four hinged flaps each visible value contributes to the sum. Allow 15–40 minutes for ages 7–12, both estimates.
 
 ## 🧪 Family trial
 
-Use one 24 × 8 cm card and one opaque 10 × 12 cm sheet at a dry indoor table. An adult cuts both to size in advance. The child marks 6, 12 and 18 cm on both long sides, joins the marks and writes 8, 4, 2 and 1 from left to right in the four 6 cm fields. Folding the sheet in half both ways and cutting along the folds with children's scissors gives four 5 × 6 cm covers. If a cover slips, move it back over the whole number. If a number shows through, make new covers from darker or thicker paper. Estimated additional cost is CZK 0 with household paper and a borrowed ruler, pencil and scissors.
+Use one 24 × 8 cm card and one opaque 10 × 14 cm sheet at a dry indoor table. An adult cuts both to size in advance. The child marks 6, 12 and 18 cm on both long sides, and joins the marks into four 6 cm fields. Folding the sheet in half both ways and cutting along the folds with children's scissors gives four 5 × 7 cm flaps. The child lays each flap above its field with a short side against the top edge of the card and covers the join with a 5 cm piece of paper tape, half on the card and half on the flap. The tape lies on the side with the lines, so nothing is turned over. The flap then folds down over the field and stays with it. The values 8, 4, 2 and 1 go in the middle of the fields, from left to right, below the tape. The 1 cm strip of card below a closed flap leaves room for a fingertip to lift it. If a flap sits askew, peel off the tape and lay the flap against the edge again. If a number shows through, use darker paper or thin card. Estimated additional cost is CZK 0 with household paper and tape and a borrowed ruler, pencil and scissors.
 
-Use the same card and covers for all three targets. The child makes up the last one, from 0 to 15. Write a guess for the fields to leave visible before moving any covers. Add the values left showing. If the total misses the target, change the covers and check again. Remove every cover before the next target. The solutions of the given targets are
+Use the same card and flaps for all three targets. The child makes up the last one, from 0 to 15. Write a guess for the fields to leave visible before closing any flaps. Add the values left showing. If the total misses the target, change the flaps and check again. Open every flap before the next target. The solutions of the given targets are
 
 - **10** shows 8 and 2.
 - **7** shows 4, 2 and 1.
 - **0**, a possible own target, shows an empty row.
 
-Each visible field contributes its value. Record 1 for visible and 0 for covered, in reading order. For example, 9 is 1001. The four fields have 16 cover arrangements, each with a distinct sum from 0 to 15. The illustration works through 6 so it leaves the given targets for the child.
+Each visible field contributes its value. Record 1 for visible and 0 for covered, in reading order. For example, 9 is 1001. The four fields have 16 flap arrangements, each with a distinct sum from 0 to 15. The illustration works through 6 so it leaves the given targets for the child.
 
 ## 📐 Geometry
 
-The [model](scripts/binary_card.py) verifies the 24 × 8 cm board and the fit of each 5 × 6 cm cover inside its 6 cm field. The minimum edge clearance is 0.50 cm and the smallest overhang beyond any digit is 1.58 cm. It also checks the two loose covers rest clear of the board. The scene uses ideal flat paper. Opacity, print and child use need a physical trial.
+The [model](scripts/binary_card.py) verifies the 24 × 8 cm board and the fit of each 5 × 7 cm flap inside its 6 cm field. A closed flap starts at the top edge, leaves 0.50 cm to each line and 1.00 cm of card below it, and reaches at least 1.58 cm past any digit. Every digit stays at least 1.60 cm below the tape. The model also turns each flap by 180° about the top edge and checks that it lies flat on the table, clear of the card and of its neighbours. The scene uses ideal flat paper. The life of the tape hinge, opacity, print and child use need a physical trial.
 
 ## 📚 Sources
 
-- [CS Unplugged, How binary digits work](https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/) demonstrates doubling place values on separate two-state cards. Here a single marked card takes loose covers, keeping each position fixed during the test.
+- [CS Unplugged, How binary digits work](https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/) demonstrates doubling place values on separate two-state cards. Here a single marked card carries hinged flaps, keeping each position fixed during the test.
 - Use age-appropriate craft materials under close supervision.
 
 ## 🔬 Checked science
@@ -31,6 +31,7 @@ The [model](scripts/binary_card.py) verifies the 24 × 8 cm board and the fit of
 
 ## 📝 Changelog
 
+- **v4.0** — Tape the four covers to the top edge of the card as hinged flaps, 5 × 7 cm instead of 5 × 6 cm. Add paper tape to the supplies and set the time to 15–40 minutes. Redraw the opening, the explanation and the building pictures.
 - **v3.0** — Add a simpler start and a link to *Punched card*. Set the suggested age to 7–12 instead of 6–12. Set the time to 20 minutes instead of 15. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Binary counting card* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.

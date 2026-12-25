@@ -1,12 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>The folded strip springs open</title>
+  <title>The two halves of the ruler come apart</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <path d="M36 112L62 60H372L346 112Z" fill="#FFF8E4" stroke="#8A5A12" stroke-width="2.5"/>
-  <path d="M36 112L48 84H358L346 112Z" fill="#EBCB84" stroke="#8A5A12" stroke-width="2.5"/>
-  <g transform="translate(30 128)">
-    <rect x="0" y="-14.3" width="326.7" height="28.6" rx="0" fill="#FFF1CD" stroke="#8A5A12" stroke-width="2.5"/>
-    <path d="M1.25 11.8H325.45" fill="none" stroke="#EBCB84" stroke-width="2.5" stroke-linecap="butt"/>
-    <path d="M2.5 13.3v-12.012M55 13.3v-12.012M110 13.3v-12.012M165 13.3v-12.012M220 13.3v-12.012M275 13.3v-12.012M308 13.3v-12.012M11 13.3v-6.864M22 13.3v-6.864M33 13.3v-6.864M44 13.3v-6.864M66 13.3v-6.864M77 13.3v-6.864M88 13.3v-6.864M99 13.3v-6.864M121 13.3v-6.864M132 13.3v-6.864M143 13.3v-6.864M154 13.3v-6.864M176 13.3v-6.864M187 13.3v-6.864M198 13.3v-6.864M209 13.3v-6.864M231 13.3v-6.864M242 13.3v-6.864M253 13.3v-6.864M264 13.3v-6.864M286 13.3v-6.864M297 13.3v-6.864" fill="none" stroke="#153449" stroke-width="1.375" stroke-linecap="butt"/>
+  <path d="M36 150L52 70H380L363 150Z" fill="#F6C7BC" stroke="#8F4A26" stroke-width="2.5"/>
+  <circle cx="78" cy="88" r="8" fill="#EF9C8C"/>
+  <circle cx="114" cy="88" r="8" fill="#EF9C8C"/>
+  <circle cx="150" cy="88" r="8" fill="#EF9C8C"/>
+  <circle cx="186" cy="88" r="8" fill="#EF9C8C"/>
+  <circle cx="222" cy="88" r="8" fill="#EF9C8C"/>
+  <circle cx="258" cy="88" r="8" fill="#EF9C8C"/>
+  <circle cx="294" cy="88" r="8" fill="#EF9C8C"/>
+  <circle cx="330" cy="88" r="8" fill="#EF9C8C"/>
+  <path d="M60 141L73 80M96 141L109 80M132 141L145 80M168 141L181 80M204 141L217 80M240 141L253 80M276 141L289 80M312 141L325 80M344 141L357 80" fill="none" stroke="#3E9B4F" stroke-width="2.4"/>
+  <g transform="translate(36 134)">
+    <rect x="0" y="-16.35" width="327" height="32.7" rx="0" fill="#E9C08A"/>
+    <rect x="0" y="-16.35" width="119.9" height="32.7" rx="0" fill="#BFE5B0"/>
+    <rect x="119.9" y="-16.35" width="98.1" height="32.7" rx="0" fill="#FFE48A"/>
+    <rect x="218" y="-16.35" width="87.2" height="32.7" rx="0" fill="#F9B78C"/>
+    <path d="M10.9 16.35v-7.848M21.8 16.35v-7.848M32.7 16.35v-7.848M43.6 16.35v-7.848M65.4 16.35v-7.848M76.3 16.35v-7.848M87.2 16.35v-7.848M98.1 16.35v-7.848M130.8 16.35v-7.848M141.7 16.35v-7.848M152.6 16.35v-7.848M174.4 16.35v-7.848M185.3 16.35v-7.848M196.2 16.35v-7.848M207.1 16.35v-7.848M228.9 16.35v-7.848M239.8 16.35v-7.848M250.7 16.35v-7.848M261.6 16.35v-7.848M283.4 16.35v-7.848M294.3 16.35v-7.848" fill="none" stroke="#153449" stroke-width="1.417" stroke-linecap="butt"/>
+    <path d="M1.25 16.35v-13.734M54.5 16.35v-13.734M109 16.35v-13.734M163.5 16.35v-13.734M272.5 16.35v-13.734" fill="none" stroke="#153449" stroke-width="1.417" stroke-linecap="butt"/>
+    <path d="M119.9 16.35v-32.7M218 16.35v-32.7M305.2 16.35v-32.7" fill="none" stroke="#153449" stroke-width="1.417" stroke-linecap="butt"/>
+    <rect x="0" y="-16.35" width="327" height="32.7" rx="0" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
   </g>
-  <path d="M30 143L52 176H378L357 143Z" fill="#EBCB84" stroke="#8A5A12" stroke-width="2.5"/>
 </svg>

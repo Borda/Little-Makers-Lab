@@ -21,6 +21,7 @@ The roof and the post strip fill the width of the template, so the parts keep th
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify building step 8. Redraw building picture 8.
 - **v4.0** — Add a simpler start and a link to *Earthquake shake table*. Redraw the illustrations in the shared style. Rearrange the picture guide into 10 steps. Add troubleshooting. Revise the question, steps, supplies and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Tower and posts* sheet and expand the illustrated build to 8 steps.
 - **v2.0** — Add family play and discovery tasks to *Truss tower* and revise the trial instructions.

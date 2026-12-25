@@ -21,6 +21,7 @@ The model measures a 3 cm width for all three strips. All three meshes measure 1
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 2 and 4. Correct the English wording of the adult help and step 3.
 - **v3.0** — Add a simpler start and a link to *Handmade paper*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Paper curl* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.

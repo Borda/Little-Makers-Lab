@@ -1,97 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 215" width="170mm" height="215mm" stroke-linecap="round" stroke-linejoin="round">
-  <title>Paddle, smaller paddle, strip for the skewers and band length at full size</title>
-  <rect x="2" y="5" width="60" height="40" rx="0" fill="#FCD9BE"/>
-  <rect x="2" y="5" width="60" height="80" rx="0" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <path d="M2 45.0h60" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-  <g data-symbol="supplies/cardboard" transform="translate(32 25) scale(0.3 0.3)">
+  <title>Pointed bow, paddle, card for the stern and band length at full size</title>
+  <rect x="2" y="5" width="40" height="190" rx="0" fill="#FFFFFF" stroke="#153449" stroke-width="0.5"/>
+  <path d="M2.00 30.00L5.16 30.00M7.26 30.00L10.42 30.00M12.53 30.00L15.68 30.00M17.79 30.00L20.95 30.00M23.05 30.00L26.21 30.00M28.32 30.00L31.47 30.00M33.58 30.00L36.74 30.00M38.84 30.00L42.00 30.00" fill="none" stroke="#1C62A4" stroke-width="0.6" stroke-linecap="butt"/>
+  <path d="M2.00 100.00L5.16 100.00M7.26 100.00L10.42 100.00M12.53 100.00L15.68 100.00M17.79 100.00L20.95 100.00M23.05 100.00L26.21 100.00M28.32 100.00L31.47 100.00M33.58 100.00L36.74 100.00M38.84 100.00L42.00 100.00" fill="none" stroke="#1C62A4" stroke-width="0.6" stroke-linecap="butt"/>
+  <path d="M2.00 170.00L5.16 170.00M7.26 170.00L10.42 170.00M12.53 170.00L15.68 170.00M17.79 170.00L20.95 170.00M23.05 170.00L26.21 170.00M28.32 170.00L31.47 170.00M33.58 170.00L36.74 170.00M38.84 170.00L42.00 170.00" fill="none" stroke="#1C62A4" stroke-width="0.6" stroke-linecap="butt"/>
+  <circle cx="22" cy="65" r="10.5" fill="#FFFFFF" stroke="#153449" stroke-width="0.6"/>
+  <circle cx="22" cy="67.5" r="5" fill="#153449"/>
+  <circle cx="22" cy="135" r="10.5" fill="#FFFFFF" stroke="#153449" stroke-width="0.6"/>
+  <circle cx="22" cy="132.5" r="5" fill="#153449"/>
+  <g data-role="dimension">
+    <path d="M47 5L47 195M45.5 5h3.0M45.5 195h3.0" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
+    <text data-role="measure" x="55.5" y="176" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">19 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M2 200L42 200M2 198.5v3.0M42 198.5v3.0" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
+    <text data-role="measure" x="22" y="207" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">4 cm</text>
+  </g>
+  <rect x="60" y="5" width="50" height="160" rx="0" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <path d="M60.00 85.00L63.12 85.00M65.21 85.00L68.33 85.00M70.42 85.00L73.54 85.00M75.62 85.00L78.75 85.00M80.83 85.00L83.96 85.00M86.04 85.00L89.17 85.00M91.25 85.00L94.38 85.00M96.46 85.00L99.58 85.00M101.67 85.00L104.79 85.00M106.88 85.00L110.00 85.00" fill="none" stroke="#1C62A4" stroke-width="0.6" stroke-linecap="butt"/>
+  <g data-role="dimension">
+    <path d="M115 5L115 165M113.5 5h3.0M113.5 165h3.0" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
+    <text data-role="measure" x="124.5" y="128" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">16 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M60 170L110 170M60 168.5v3.0M110 168.5v3.0" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
+    <text data-role="measure" x="85" y="177" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 cm</text>
+  </g>
+  <rect x="124" y="5" width="40" height="95" rx="0" fill="#FFF1C9" stroke="#153449" stroke-width="0.5"/>
+  <path d="M124 5v95" fill="none" stroke="#153449" stroke-width="1.4"/>
+  <path d="M141.5 7.5l5 5M146.5 7.5l-5 5" fill="none" stroke="#153449" stroke-width="0.7"/>
+  <path d="M141.5 92.5l5 5M146.5 92.5l-5 5" fill="none" stroke="#153449" stroke-width="0.7"/>
+  <g data-symbol="supplies/milk-carton" transform="translate(140 34) scale(0.3 0.3)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
-<path d="M43 37L60 13V24L43 49Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M4 37L21 13H60L43 37Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M4 37H43V49H4Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M5 43Q7.3 33.5 9.6 43T14.2 43T18.8 43T23.4 43T28 43T32.6 43T37.2 43T42 43" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M16.5 24.5L22 17H31" fill="none" stroke="#F7DDB5" stroke-width="2.2"/>
+<path d="M14 24H40V61H14Z" fill="#F4F8FA" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M40 24L51 19V55L40 61Z" fill="#BFD3E6" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M14 24L20 10H43L40 24Z" fill="#5B8FD6" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M40 24L43 10L51 19Z" fill="#3A6DB5" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M20 4H43V10H20Z" fill="#DCEBFB" stroke="#1F4E86" stroke-width="1.7"/>
+<path d="M14 46Q20 41 27 46Q34 51 40 46V61H14Z" fill="#5B8FD6" stroke="#1F4E86" stroke-width="1.2"/>
+<path d="M40 46Q46 40 51 41V55L40 61Z" fill="#3A6DB5" stroke="#1F4E86" stroke-width="1.2"/>
+<path d="M27 28Q33 35 27 38Q21 35 27 28Z" fill="#FFFFFF" stroke="#1F4E86" stroke-width="1.2"/>
 </g>
 </g>
-<!-- end supplies/cardboard -->
+<!-- end supplies/milk-carton -->
   </g>
   <g data-role="dimension">
-    <path d="M67 5L67 85M65.5 5h3M65.5 85h3" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
-    <text data-role="measure" x="76" y="47" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">8 cm</text>
+    <path d="M156 5L156 100M154.5 5h3.0M154.5 100h3.0" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
+    <text data-role="measure" x="145" y="60" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">9,5 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M2 90L62 90M2 88.5v3M62 88.5v3" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
-    <text data-role="measure" x="32" y="97" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">6 cm</text>
+    <path d="M124 105L164 105M124 103.5v3.0M164 103.5v3.0" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
+    <text data-role="measure" x="144" y="112" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">4 cm</text>
   </g>
-  <rect x="88" y="5" width="60" height="30" rx="0" fill="#FCD9BE"/>
-  <rect x="88" y="5" width="60" height="60" rx="0" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <path d="M88 35.0h60" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-  <g data-symbol="supplies/cardboard" transform="translate(118 20) scale(0.3 0.3)">
-<g transform="translate(-32 -32)">
-<g stroke-linecap="round" stroke-linejoin="round">
-<path d="M43 37L60 13V24L43 49Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M4 37L21 13H60L43 37Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M4 37H43V49H4Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M5 43Q7.3 33.5 9.6 43T14.2 43T18.8 43T23.4 43T28 43T32.6 43T37.2 43T42 43" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M16.5 24.5L22 17H31" fill="none" stroke="#F7DDB5" stroke-width="2.2"/>
-</g>
-</g>
-<!-- end supplies/cardboard -->
-  </g>
+  <path d="M60 183H112A4 4 0 0 1 112 191H60A4 4 0 0 1 60 183Z" fill="none" stroke="#9C2F22" stroke-width="2.4"/>
+  <path d="M60 183H112A4 4 0 0 1 112 191H60A4 4 0 0 1 60 183Z" fill="none" stroke="#E84A3F" stroke-width="1.4"/>
   <g data-role="dimension">
-    <path d="M153 5L153 65M151.5 5h3M151.5 65h3" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
-    <text data-role="measure" x="162" y="37" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">6 cm</text>
+    <path d="M56 198L116 198M56 196.5v3.0M116 196.5v3.0" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
+    <text data-role="measure" x="86" y="205" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">6 cm</text>
   </g>
+  <rect x="119" y="145" width="50" height="50" rx="0" fill="none" stroke="#153449" stroke-width="0.5"/>
   <g data-role="dimension">
-    <path d="M88 70L148 70M88 68.5v3M148 68.5v3" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
-    <text data-role="measure" x="118" y="77" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">6 cm</text>
-  </g>
-  <rect x="5" y="112" width="140" height="20" rx="0" fill="#FFF7E0" stroke="#153449" stroke-width="0.5"/>
-  <path d="M75 112v20" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <g data-symbol="supplies/skewer" transform="translate(40 122) scale(0.26 0.26)">
-<g transform="translate(-32 -32)">
-<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-<path d="M3.2 44.8L35.7 12.3L49 3L39.7 16.3L7.2 48.8Z" fill="#E9BE85" stroke="#8F4A26"/>
-<path d="M7.1 45.9L38.2 14.8L45.7 6.7L39.1 15.6L8 46.7Z" fill="#D3A066"/>
-<path d="M8.9 42L35 15.8" fill="none" stroke="#F7DDB5" stroke-width="1.2"/>
-<ellipse cx="5.2" cy="46.8" rx="1.8" ry="2.8" transform="rotate(-45 5.2 46.8)" fill="#F7DDB5" stroke="#8F4A26"/>
-<path d="M13.2 54.8L45.7 22.3L59 13L49.7 26.3L17.2 58.8Z" fill="#E9BE85" stroke="#8F4A26"/>
-<path d="M17.1 55.9L48.2 24.8L55.7 16.7L49.1 25.6L18 56.7Z" fill="#D3A066"/>
-<path d="M18.9 52L45 25.8" fill="none" stroke="#F7DDB5" stroke-width="1.2"/>
-<ellipse cx="15.2" cy="56.8" rx="1.8" ry="2.8" transform="rotate(-45 15.2 56.8)" fill="#F7DDB5" stroke="#8F4A26"/>
-</g>
-</g>
-<!-- end supplies/skewer -->
-  </g>
-  <g data-symbol="supplies/cardboard" transform="translate(110 122) scale(0.26 0.26)">
-<g transform="translate(-32 -32)">
-<g stroke-linecap="round" stroke-linejoin="round">
-<path d="M43 37L60 13V24L43 49Z" fill="#D3A066" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M4 37L21 13H60L43 37Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M4 37H43V49H4Z" fill="#F7DDB5" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M5 43Q7.3 33.5 9.6 43T14.2 43T18.8 43T23.4 43T28 43T32.6 43T37.2 43T42 43" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
-<path d="M16.5 24.5L22 17H31" fill="none" stroke="#F7DDB5" stroke-width="2.2"/>
-</g>
-</g>
-<!-- end supplies/cardboard -->
-  </g>
-  <g data-role="dimension">
-    <path d="M5 138L75 138M5 136.5v3M75 136.5v3" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
-    <text data-role="measure" x="40" y="145" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">7 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M151 112L151 132M149.5 112h3M149.5 132h3" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
-    <text data-role="measure" x="160" y="124" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">2 cm</text>
-  </g>
-  <path d="M9 168H61A4 4 0 0 1 61 176H9A4 4 0 0 1 9 168Z" fill="none" stroke="#9C2F22" stroke-width="2.4"/>
-  <path d="M9 168H61A4 4 0 0 1 61 176H9A4 4 0 0 1 9 168Z" fill="none" stroke="#E84A3F" stroke-width="1.4"/>
-  <g data-role="dimension">
-    <path d="M5 183L65 183M5 181.5v3M65 181.5v3" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
-    <text data-role="measure" x="35" y="190" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">6 cm</text>
-  </g>
-  <rect x="115" y="156" width="50" height="50" rx="0" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <g data-role="dimension">
-    <path d="M115 198L165 198M115 196.5v3M165 196.5v3" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
-    <text data-role="measure" x="140" y="194" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 cm</text>
+    <path d="M119 187L169 187M119 185.5v3.0M169 185.5v3.0" fill="none" stroke="#1C62A4" stroke-width="0.4"/>
+    <text data-role="measure" x="144" y="183" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="5">5 cm</text>
   </g>
 </svg>

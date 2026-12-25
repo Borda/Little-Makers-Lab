@@ -2,17 +2,19 @@
 
 Spin a printed black-and-white disc clockwise and anticlockwise by a window and write down the colour seen in one chosen band of arcs. The question, the opening and the small pictures never show a colour. The next lab, [colour mixing](../colour-mixing/), makes colours with real paints.
 
-Print the template at actual size and measure the 5 cm square. Cut roughly around the 14 cm disc, glue it to thin card such as a cereal box, wait 5 minutes and cut along the circle. An adult pokes a short sharpened pencil through the centre into a ball of modelling clay, holding the disc by its edge. The child pushes the pencil on until 2 cm shows below the disc, wraps half of the clay around the pencil under the disc and presses it to the card. Scribbling on paper rounds the point before the first spin. The sheet of paper also protects the table.
+Print the template at actual size and measure the 5 cm square. Cut roughly around the 14 cm disc, glue it to thin card such as a cereal box, wait 5 minutes and cut along the circle. Trace the 4 cm paper square onto corrugated card, cut it out and glue it to the middle of the card side, 5 cm from each of its sides to the rim. Wait 5 minutes. Stand a toilet roll core on the table and lay the disc on it with the square down. The corners of the square rest on the core. An adult pushes a short sharpened pencil through the centre into the empty core. The child pushes the pencil on until 2 cm shows below the square, wraps a small clay snake around the pencil under the square and presses it on. Scribbling on paper rounds the point before the first spin. The sheet of paper also protects the table.
+
+The corrugated square is there so that the top survives repeated play. Thin card alone holds the pencil only at the edge of one hole, which can widen when the top lands. The square adds 3 mm of grip and spreads the push of the pencil over 4 × 4 cm of glued card. The clay stops the disc from sliding towards the point. A plastic bottle cap was considered as the hub. Paper glue is not expected to hold well on smooth plastic and the hole would need a sharp tool, so corrugated card is the standard part. The grip and the lifetime of this joint still need a physical trial.
 
 Hold the pencil near its upper end, twist and let go. Watch one band from above. Let the top stop, then spin it the other way about as hard. “None” is a valid result, because people see the colours differently. Stop at any discomfort. Leave the activity out for anyone with epilepsy, because the pattern flickers. Rest the top on its rim and its point between spins.
 
-Estimated cost with scrap card and a pencil stub is CZK 5–40. The printed pattern is an original layout of thin arcs based on the public-domain Benham effect. The Exploratorium diagram and method text were not copied.
+Estimated cost with scrap card, a used toilet roll core and a pencil stub is CZK 5–40. The printed pattern is an original layout of thin arcs based on the public-domain Benham effect. The Exploratorium diagram and method text were not copied.
 
 ## 📐 Geometry
 
-The studio stages the 14 cm disc on a nominal 7 mm pencil, 7 cm long with a 2 cm sharpened cone. The disc sits 2 cm above the point, where the pencil reaches its full width, so the lower face of the rim is 1.97 cm above the paper and 5 cm of pencil stay free for the fingers. The render shows the top at rest, leaning 15.7 degrees on its point and rim. The arc groups clear each other, the clay ring and the hole.
+The studio stages the 14 cm disc on a nominal 7 mm pencil, 6.5 cm long with a 2 cm sharpened cone. The corrugated square measures 4 × 4 × 0.3 cm. Its lower face sits 2 cm above the point, where the pencil reaches its full width. The lower face of the rim is 2.3 cm above the paper and 4.17 cm of pencil stay free for the fingers. The render shows the top at rest, leaning 18.2 degrees on its point and rim. The arc groups clear each other and the hole. The corners of the square reach 2.83 cm from the centre, so they rest on a core with a radius of 2.25 cm. A clay ball of 1 cm is enough for the ring.
 
-The disc is wide and low on purpose. A rough rigid-body estimate with assumed masses (disc 6.6 g, pencil 2.6 g, clay 1.5 g) keeps it upright down to about 4 turns per second. The former 8 cm disc on a rubber foot needed roughly 12. This is a calculation, not a trial. A family must test how long a real top spins and whether the colours appear.
+The disc is wide and low on purpose. A rough rigid-body estimate with assumed masses (disc 6.6 g, square 0.8 g, pencil 2.1 to 2.6 g, clay up to 1.5 g) keeps it upright down to about 4.0 turns per second with a 6 cm pencil and 4.5 with a 7 cm one. An 8 cm pencil would need about 5, so the card asks for 6 to 7 cm. A second corrugated layer would add about 0.4 turns per second, so one layer is used. This is a calculation, not a trial. A family must test how long a real top spins and whether the colours appear.
 
 ## 🔬 Checked science
 
@@ -25,6 +27,7 @@ The disc is wide and low on purpose. A rough rigid-body estimate with assumed ma
 
 ## 📝 Changelog
 
+- **v4.1** — Strengthen the top with a corrugated square under the disc and pierce it over a toilet roll core. Shorten the pencil to 6–7 cm and set the time to 30–50 minutes. Add the square to the template and redraw the build in 7 steps.
 - **v4.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v4.0** — Add a simpler start and a link to *Paint colour chart*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add a four-step build before the printable spinner patterns.

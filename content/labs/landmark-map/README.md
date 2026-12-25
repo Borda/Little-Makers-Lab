@@ -26,6 +26,7 @@ The miniature [model](scripts/landmark_map.py) stands for the place and its plan
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the explanation and the troubleshooting. Redraw the walkthrough and building picture 3.
 - **v3.0** — Add a simpler start and a link to *Route by cardinal directions*. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Map by landmarks* and revise the trial instructions.
 - Source the landmark alignment procedure.

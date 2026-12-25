@@ -4,16 +4,16 @@ materials:
   - item: 📄 3 sheets of A4 paper
     detail: flags, key, friend
   - item: ✏️ 2 unsharpened pencils
-    detail: 12 cm+ (or straws)
-  - item: 🟨 Paper tape
+    detail: 15 cm+ (or straws)
+  - item: 🟩 Glue stick, 🟨 paper tape
 tools:
   - item: 🌈 Crayons
     detail: orange, blue, red
-  - item: 📏 1 ruler
+  - item: 📏 1 ruler and ✏️ a pencil to write with
   - item: ✂️ One pair of round-tipped scissors
 steps:
-  - Draw and cut out two 5 × 5 cm paper squares.
-  - Colour an orange and a blue flag. Tape each by its edge to the end of a pencil.
+  - Draw and cut out two 12 × 5 cm paper rectangles.
+  - Colour one orange, one blue. Fold each round a pencil and glue it shut. Wind tape above and below the flag.
   - Write guesses in the table. A flag points forward (away from you) or outward (away from the other flag). Count the positions of each alone, then the pairs. Draw each in the key with a new shape.
   - ✅ Your friend beside you looks away. Set a pair and say “Ready”. They draw its shape from the key. How many are right?
 rows: [Flags, My guess, Number of shapes]
@@ -27,23 +27,23 @@ easier: Send with the orange flag only. Forward is the sun, outward is the moon.
 next: How many outfits can shirts and trousers make?
 construction:
   - [
-      "Cut out the squares",
-      "From a corner of the sheet measure 5 and 10 cm along the top edge and 5 cm down the left edge. Draw two squares side by side with the ruler. Hold the paper with one hand and cut along the lines with the other.",
+      "Cut out the rectangles",
+      "From a corner of the sheet measure 12 cm along the top edge and 5 and 10 cm down the left edge. Draw two rectangles, one below the other, with the ruler. Hold the paper with one hand and cut along the lines with the other.",
     ]
   - [
-      "Tape on the flags",
-      "Add a red stripe to the orange square and leave a white dot on the blue one. Lay the edge of the square on the end of a pencil and tape it along its whole length. The other end of the pencil is the handle.",
+      "Glue on the flags",
+      "Colour one side of each rectangle. Add a red stripe to each half of the orange one and leave white dots on the blue one. Fold them colour side out and open them. Glue the whole white side, with the rest of the sheet underneath. Lay the pencil in the fold with 2 cm sticking out at the top. Press the halves together close to the pencil. Wind tape round it right above and below the flag.",
     ]
   - [
       "Draw the key",
-      "Lay the orange flag on the table on the left, the blue one on the right. Draw them in the key as coloured lines: forward upright, outward level. Add a shape. Then turn just one flag and make up another. Stop when you find no new pair.",
+      "Lay the orange flag on the table on the left, the blue one on the right. Draw them in the key as coloured lines: forward up and down, outward side to side. Add a shape. Then turn just one flag and make up another. Stop when you find no new pair.",
     ]
   - [
       "Send a secret shape",
       "Your friend beside you has the key and the third sheet, then looks away. You set a pair and say “Ready”. Your friend looks at the flags and draws the shape. The order of shapes is secret. At the end write on that sheet how many your friend got.",
     ]
 checks:
-  - ["The paper swings on the pencil", "Tape down the whole edge."]
+  - ["The flag slides down the pencil", "Slide it back and wind tape below it too."]
   - ["The flags lie across each other", "Turn orange outward, away from blue."]
 how: 🛠️ Make a pair of flags
 test: 🧪 Find every pair

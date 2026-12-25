@@ -4,7 +4,7 @@ Can you recognise a cloud above a roof after five minutes? This indoor observati
 
 ## 🧪 Family trial
 
-Use a small, isolated cloud low above the roof with room to move across the clear sheet. Choose a roof peak and a spot on the floor where the child can reach the sheet comfortably. Check that the marker writes on a corner of the plastic. Trace with one eye, because two eyes see the roof in two places on the sheet. Start the stopwatch at the first outline, then mark the guess with a dot. At two and five minutes stand in the same spot, use the same eye and move the head until the roof mark covers the real peak. Record whether each outline is left of, above or right of the peak and sketch its shape. Mark a cross if the cloud leaves the sheet or becomes hard to identify. Do not silently substitute a different cloud. A cloud lower in the view usually leaves more time before it reaches the edge of the sheet. This is a planning note without a family trial.
+Use a small, isolated cloud low above the roof with room to move across the clear sheet. Choose the tip of a roof, chimney or tree and a spot on the floor where the child can reach the sheet comfortably. Check that the marker writes on a corner of the plastic. Trace with one eye, because two eyes see the tip in two places on the sheet. Start the stopwatch at the first outline, then mark the guess with a dot. At two and five minutes stand in the same spot, use the same eye and move the head until the mark covers the same real tip. Record whether each outline is left of, above or right of the tip and sketch its shape. Mark a cross if the cloud leaves the sheet or becomes hard to identify. Do not silently substitute a different cloud. A cloud lower in the view usually leaves more time before it reaches the edge of the sheet. This is a planning note without a family trial.
 
 The first challenge measures the gap between the dot and outline 5 in finger widths on the sheet. The second one repeats the two-minute run with a cloud higher in the view and marks its outlines A. Without cloud distance these sketches cannot give a speed in kilometres per hour.
 
@@ -27,6 +27,7 @@ The [Blender model](scripts/cloud_tracing.py) uses [centimetres](dimensions.yaml
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 2 and 4.
 - **v3.0** — Add a simpler start and a link to *Tracking rain*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Cloud tracker* and revise the trial instructions.
 - **v1.1** — Add checked-science sources, clarify the cloud explanation and place the sheet at eye level.

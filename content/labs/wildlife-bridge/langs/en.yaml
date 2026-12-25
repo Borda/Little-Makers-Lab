@@ -3,26 +3,25 @@ question: 🔮 Predict – Where will one bridge reconnect the most trails?
 materials:
   - item: 📄 1 green sheet of A4
     alternative: white
-  - item: 📄 1 white sheet of A4
+  - item: 📄 1 white sheet of A4 card
 tools:
-  - item: ✏️ Pencil
-  - item: 🌈 Yellow coloured pencil
-    alternative: light colour
-  - item: 📏 Ruler
-  - item: ✂️ Scissors
+  - item: ✏️ Pencil, 📏 ruler
+  - item: 🌈 Yellow and brown pencils
+    alternative: other colours
+  - item: ✂️ Scissors, 🟩 glue stick
 steps:
   - Turn the green sheet sideways. Copy all eight trails.
-  - Cut a road from the white sheet, as long as the sheet and 4 cm wide. Cut a 5 × 6 cm bridge and colour it.
+  - Cut a road from the card, as long as the sheet and 4 cm wide. Fold a bridge and make a deer as shown on the next page.
   - Fold the road in half. Open it across the middle of the trails. Write B on the fold, A 9 cm left, C 9 cm right. Note guesses.
-  - ✅ Lay the bridge across the road on A, then B and C. Record how many trails it touches at top and bottom.
+  - ✅ Set the bridge across the road on A, then B and C. Walk the deer along the trails it touches at top and bottom. Record their number.
 rows: [Site, My guess, Trails]
 variants: [A, B, C]
 reason: The road cuts the trails. The bridge joins only those it touches at top and bottom, so its place matters. Was your guess right? A real green bridge helps only animals that reach it.
 help: Your child can do it all alone. Stay nearby during the cutting.
 challenges:
   child: How many trails apart are the best two sites?
-  teen: Halve the bridge lengthwise. Guess how many trails both halves join. Test it.
-easier: Draw only three trails. Where can your finger cross the bridge?
+  teen: Cut two flat 2.5 × 6 cm bridges. Guess how many trails they join together and find places for them.
+easier: Draw only three trails and cut a flat 5 × 6 cm bridge. Where can your finger cross it?
 next: The bridge joined trails. What joins animals to food?
 how: 🛠️ Prepare the map
 why: 💡 Understand the crossing
@@ -35,8 +34,16 @@ construction:
       "Draw with a pencil from top to bottom across the whole sheet. Put two trails on the left, three in the middle and three on the right. The middle three fit within 3 cm. The first trail on the left bends the most.",
     ]
   - [
-      "Cut out the road and bridge",
-      "Measure 4 cm from the long edge at both ends. Join the marks with a ruled line. Draw a 5 × 6 cm bridge below the line. Cut out both pieces and colour the bridge yellow.",
+      "Cut out three parts",
+      "Turn the card sideways. Measure 4 cm from the top edge at both ends. Join the marks with a ruled line. The road is at the top. Below it draw a 15 × 5 cm strip for the bridge and a 4 × 5 cm piece for the deer. Cut out all three parts.",
+    ]
+  - [
+      "Fold and glue the bridge",
+      "On both long edges of the strip measure 6, 3, 2 and 3 cm from the left. Join the marks with four lines. A 1 cm tab is left. Colour the strip yellow. Fold it along all the lines with the yellow side out. Put glue only on the yellow side of the tab. Stick it inside, on the end of the longest part. Press and count to twenty.",
+    ]
+  - [
+      "Make the deer",
+      "Draw a deer 4 cm high on the small piece. Stand its legs on a tab 1 cm high and 2 cm wide. Colour it and cut it out with the tab. Snip the middle of the tab up to the legs. Bend one half towards you and the other half away. ✅ Does the deer stand on the bridge?",
     ]
   - [
       "Mark three sites",
@@ -44,5 +51,11 @@ construction:
     ]
   - [
       "Place the bridge on A",
-      "The letter disappears under the middle of the bridge. The bridge sticks out 1 cm at the top and the bottom. Where does a trail go under the road? Lift the paper and follow it with your finger. Counts may differ from map to map.",
+      "The letter disappears under the middle of the bridge. The bridge sticks out 1 cm at the top and the bottom. Remember which trails the bridge touches. Where do they go under the road? Put the bridge aside, lift the road and follow them with your finger. Put everything back and walk the deer along the joined trails. Counts may differ from map to map.",
+    ]
+checks:
+  - ["The bridge came open", "Put glue on the tab again. Press it from inside and count to twenty."]
+  - [
+      "The deer falls over",
+      "Bend one half of the tab towards you and the other away. Both should lie flat on the bridge.",
     ]

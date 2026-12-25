@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: cup-anemometer
 views:
-  preview: { position: [20, -45, 28], target: [0, 0, 9.6], scale: 43, size: [1440, 880] }
-  lab: { position: [20, -45, 26], target: [0, 0, 9.6], scale: 55, size: [1440, 680] }
-minutes: 40
+  preview: { position: [16, -62, 36], target: [0, 0, 16.2], scale: 62, size: [1440, 880] }
+  lab: { position: [16, -62, 36], target: [0, 0, 16.2], scale: 67, size: [1440, 800] }
+minutes: 40–75
 age: 7–12
 next: wind-vane
 difficulty: medium
@@ -16,4 +16,3 @@ craft: drawings/craft.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }
   - { image: drawings/fault-2.svg }
-  - { image: drawings/fault-3.svg }

@@ -1,19 +1,24 @@
 # 🔩 Travelling nut
 
-A marked nut advances along the same stationary bolt. Predict and read the travel at 2, 5 and 10 full turns, always counted and measured from the start line. The child does the whole activity alone. An adult only tries the parts beforehand and keeps them away from small children. The repeated positions distinguish linear advance along a thread from the alternating stroke in [Piston and crank](../piston-crank/README.md).
+A marked nut advances along a bolt that lies still in a small card stand. Predict and read the travel at 2, 5 and 10 full turns, always counted and measured from zero on the scale. The child does the whole activity alone. An adult only tries the bolt and nut beforehand, stays close while the child cuts and keeps the small parts away from small children. The repeated positions distinguish linear advance along a thread from the alternating stroke in [Piston and crank](../piston-crank/README.md).
 
 ## 📚 Sources and trial design
 
 - On a single-start screw, one revolution advances by one thread pitch. We hold the bolt still and turn the nut to make that relationship visible. [Screw Threads](https://engineeringstatics.org/Chapter_09-screw-friction.html)
-- Use a blunt, burr-free bolt with a matching nut. The child presses the bolt head into clay that sits on the paper, so the bolt and the lines cannot shift against each other. A finger that fits under the thread shows that the nut has room to turn.
-- The pencil stands against the outer face of the nut for each line. It stays half its width away from the face every time, so the distance between two lines equals the travel. Stopping with the dot on top gives whole turns.
+- Use a blunt, burr-free bolt with a matching nut. The shank rests in two narrow slots of the blue tray, so it stays level. The head stands in a wider slot of the orange wall behind the tray. Two flat sides of the head touch the slot, so the bolt cannot turn with the nut and the child needs no hand for it. The nut turns freely between the tray walls and stays in view above the scale.
+- The millimetre scale is glued to the front wall with zero under the left side of the nut. The nut stands just behind its top edge, so the child reads the travel directly while looking straight from the front. Stopping with the dot on top gives whole turns. Turning the nut back to zero restores the start.
+- The tray is glued to the plate and both wings of the head wall wrap round it, which braces the wall against leaning outwards.
 - The head points right and the nut starts on the left, so the ruler reads from left to right. Pulling the top of the nut towards the reader drives a right-hand thread towards the head.
 - Keep the small parts away from younger siblings. Stop if the parts bind or the bolt moves. [CPSC small-part and choking guidance](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs)
-- Reuse the hardware, marker, pencil and ruler. The clay and paper cost an estimated CZK 0–10 from household supplies. If the matching fastener is unavailable, borrow one. Prices and household availability have not been checked.
+- Reuse the hardware, marker, pencil, ruler and scissors. A piece of cereal box, paper and glue cost an estimated CZK 0–10 from household supplies. If the matching fastener is unavailable, borrow one. Prices and household availability have not been checked.
 
 ## 📐 Geometry and proof
 
-`make model moving-nut` measured 5 cm of thread and 0, 3, 7.5 and 15 mm of axial travel at 0, 2, 5 and 10 turns. All readings also fit on the shortest listed thread of 4 cm. The thread clears the paper by 11 mm, more than the 10 mm allowed for a finger, and the corners of the turning nut clear it by 6.2 mm. The model establishes travel clearance and placement. A child reads 7.5 mm as 7 or 8 mm. Physical handling, thread fit of borrowed hardware, reading repeatability and child/print trials remain open.
+`make model moving-nut` measured 5 cm of thread and 0, 3, 7.5 and 15 mm of axial travel at 0, 2, 5 and 10 turns. A station at 20 mm still leaves 4 mm to the right wall. All readings also fit on the shortest listed thread of 4 cm, and that bolt still reaches through both narrow slots. A longer bolt sticks out on the left. The corners of the turning nut clear the tray floor by 7.2 mm and the scale wall by 7.2 mm. In its 18 mm slot the 17 mm head can rock by 6.5° at most, which moves the nut by 0.03 mm. Zero of the scale lies under the left side of the nut at the start.
+
+The tray measures 35 × 34 mm with ends 24 mm and sides 12 mm high. Its two slots are 11 mm wide and 12 mm deep. The plate measures 50 × 70 mm. Its head wall is 34 mm wide and 24 mm high with a slot 18 mm wide and 18 mm deep, and it stands 4 mm from the tray. Each wing is 18 mm long and 10 mm high. Without a printer, draw the three parts from the pattern sheet and these measurements and copy the scale from a ruler.
+
+The model establishes fit, travel and placement. It says nothing about the strength of the card or the glue. A child reads 7.5 mm as 7 or 8 mm. Physical handling, thread fit of borrowed hardware, reading repeatability and child/print trials remain open.
 
 ## 🔬 Checked science
 
@@ -24,6 +29,7 @@ A marked nut advances along the same stationary bolt. Predict and read the trave
 
 ## 📝 Changelog
 
+- **v4.0** — Lay the bolt in a folded card stand whose slot holds the head, and read the travel on a glued millimetre scale. Add the printable *Tray, plate and scale* sheet and the fault of a turning bolt. Set the difficulty to medium and the time to 30–60 minutes.
 - **v3.0** — Add a simpler start and a link to *Wedge under a book*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Travelling nut* and revise the trial heading.
 - **v1.1** — Replace inaccessible sources for *Travelling nut* and update the supporting notes.

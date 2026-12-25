@@ -33,7 +33,7 @@ construction:
     ]
   - [
       "Vymodeluj kopce",
-      "Uhněť z 🟤 modelíny 3 špičaté kopce, klidně každý z jiné barvy. Mají být vysoké 4, 6 a 8 cm a dole široké 4 až 5 cm. Nahoře uštípni ostrou špičku. Postav 📏 pravítko vedle kopce a změř ho. Stojí každý kopec sám?",
+      "Uhněť z 🟤 modelíny 3 špičaté kopce, klidně každý z jiné barvy. Mají být vysoké 4, 6 a 8 cm. Nejvyšší je dole široký 5 cm, ostatní 4 cm. Nahoře uštípni ostrou špičku. Postav 📏 pravítko vedle kopce a změř ho. Stojí každý kopec sám?",
     ]
   - [
       "Postav je na tečky",
@@ -41,7 +41,7 @@ construction:
     ]
   - [
       "Najdi místo pro oči",
-      "Polož karton 20 cm od kraje stolu. Strana 1 míří k tobě. Klekni si před její střed a dej nos ke hraně stolu. Oči tak máš asi 5 cm nad deskou stolu. Zavři jedno oko. Vidíš kopce zepředu, ne shora?",
+      "Polož karton 20 cm od kraje stolu. Strana 1 míří k tobě. Klekni si a dej nos ke hraně stolu. Oči tak máš asi 5 cm nad deskou stolu. Zavři jedno oko a otevřené dej přesně před střed strany. Vidíš kopce zepředu, ne shora?",
     ]
   - [
       "Nakresli obrys",
@@ -49,11 +49,11 @@ construction:
     ]
   - [
       "Otoč karton",
-      "Otoč karton, až k tobě míří strana 2. Kopce se na tečkách nehýbou. Je to stejné, jako když hory obejdeš. Klekni si zase před střed, spočítej vrcholy a nakresli nový lístek. Totéž udělej se stranou 3.",
+      "Otoč karton, až k tobě míří strana 2. Kopce se na tečkách nehýbou. Je to stejné, jako když hory obejdeš. Otevřené oko dej zase přesně před střed, spočítej vrcholy a nakresli nový lístek. Totéž udělej se stranou 3.",
     ]
   - [
       "Zahraj si s kamarádem",
-      "Zamíchej 3 lístky a polož je číslem dolů. Kamarád otáčí karton, dívá se s nosem u hrany stolu a ke každému obrysu řekne stranu. Pak lístek otočí. Sedí číslo? Hraješ bez kamaráda? Hádej lístky druhý den.",
+      "Zamíchej 3 lístky a polož je číslem dolů. Kamarád otáčí karton, dívá se jedním okem jako ty a ke každému obrysu řekne stranu. Pak lístek otočí. Sedí číslo? Hraješ bez kamaráda? Hádej lístky druhý den.",
     ]
 checks:
   - [Kopec se naklání, "Narovnej špičku nad tečku. Dole přidej modelínu, aby byl kopec širší."]

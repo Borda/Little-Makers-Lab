@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: rubber-band-guitar
 views:
-  preview: { position: [20, -28, 27], target: [0, 0, 1.15], scale: 17, size: [1440, 880] }
-  lab: { position: [20, -28, 24], target: [0, 0, 1.15], scale: 19, size: [1440, 760] }
-minutes: 20
+  preview: { position: [7, -39, 29], target: [-9.5, 0, 0.8], scale: 35, size: [1440, 880] }
+  lab: { position: [7, -39, 27], target: [-9.5, 0, 0.8], scale: 37, size: [1440, 760] }
+minutes: 25–55
 age: 7–12
 next: water-xylophone
 difficulty: easy

@@ -31,6 +31,7 @@ The [model](scripts/movie_footsteps.py) uses [centimetres](dimensions.yaml). Run
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies. Correct the English wording of the explanation. Redraw building picture 1.
 - **v3.0** — Add a simpler start and a link to *Claps on screen*. Redraw the illustrations in the shared style. Add a picture guide of 7 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Film footsteps* and revise the trial instructions.
 - **v1.2** — Specify cornflour and paper bags for the sound fillings and add checked-science sources.

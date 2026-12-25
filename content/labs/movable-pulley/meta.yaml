@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: movable-pulley
 views:
-  preview: { position: [14, -48, 37], target: [0, 0, 6.6], scale: 28, size: [1440, 960] }
-  lab: { position: [14, -49, 39], target: [0, 0, 6.5], scale: 35, size: [1440, 748] }
-minutes: 25
+  preview: { position: [62, -20, 52], target: [0, 9, 16.6], scale: 58, size: [1440, 960] }
+  lab: { position: [62, -20, 50], target: [0, 9, 17], scale: 76, size: [1440, 748] }
+minutes: 30–55
 age: 7–12
 next: well-winch
 difficulty: medium

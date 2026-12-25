@@ -1,24 +1,26 @@
 # 🎲 Galton board with marbles
 
-Release one marble from the same mark above four staggered rows of caps. Predict the leading bin, tally each run and look at the ranking again after 10, 20 and 30 runs. Keep the slope and the board fixed. This differs from the [marble diverter](../marble-diverter/README.md), where the child selects a route by moving a gate, and from [dice sums](../dice-sums/README.md), where pairs of dice produce the counts.
+Turn a box lid into a small marble game. Release one marble from the same mark above four staggered rows of pinned caps. Predict the leading bin, tally each run and look at the ranking again after 10, 20 and 30 runs. Keep the slope and the board fixed. This differs from the [marble diverter](../marble-diverter/README.md), where the child selects a route by moving a gate, and from [dice sums](../dice-sums/README.md), where pairs of dice produce the counts.
 
 ## 💡 Science and preparation
 
 - [Science Playground’s Galton board](https://science-playground.com/exhibits/ma-galton-board) and a [Cornell probability lecture](https://courses.cit.cornell.edu/info2950_2018sp/lec7.pdf) illustrate how different left/right paths reach the same bin. For four ideal rows with equally likely, independent turns, the path counts are 1, 4, 6, 4 and 1. A small sample may have a different leader. Sideways tilt, unequal caps or skipped rows can also change the counts. The card’s route sketches show the one path to an edge bin and the six paths to the middle, with the rows drawn closer together than on the board.
-- The full activity suits ages 7–12. The adult cuts only the 23 × 30 cm board from stiff cardboard. The child cuts thin card, tapes on the parts, runs the test and counts. Allow about 45 minutes for the build and 15 for 30 runs.
-- Work indoors on a stable table with the board and its book inside a rimmed tray of at least 25 × 35 cm. Keep the marble away from young children. Stop and pick it up if it escapes. If it stops on the board, do not count the run. See the [CPSC guidance on small balls and marbles](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
-- Materials estimate: CZK 10–30 for tape and one ordinary glass marble, using reused cardboard and caps. The tray, book, scissors and ruler are household tools. No purchases recorded.
+- The full activity suits ages 7–12. The adult pierces ten caps together with the lid floor, about 10 minutes with a slow start. The child cuts, folds, glues, pins, tapes, runs the test and counts. A quick 12-year-old needs about 45 minutes and a slow 7-year-old about 95, with 30 runs and clearing up included. These are desk estimates.
+- Work indoors on a stable table. The lid walls keep the marble in. Keep the marble away from young children. If it jumps out, pick it up at once. If it stops on the board, do not count the run. See the [CPSC guidance on small balls and marbles](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
+- Materials estimate: CZK 30–70 for ten split pins, tape and one ordinary glass marble, using a reused lid, card and caps. The book, awl, scissors, ruler and clay are household tools. No purchases recorded.
 
 ## 🛠️ Build choices
 
-- The [printed sheet](drawings/craft.svg) holds a full-size template of the start mark and ten cap circles, a small template for the standing board and the 5 × 5 cm calibration square. The large template replaces the hardest measuring. Its size is fixed by the 45 mm spacing. Without a printer, the second building picture gives every length.
-- Five strips of thin card, 30 × 4 cm, give two 30 cm side walls, one 23 cm lower wall and four 8 cm dividers. Each strip is folded lengthwise, so 2 cm stands and 2 cm lies on the board under tape. The top edge stays open for the hand.
-- The caps stand on their flat side on a loop of tape, with the opening up. Loose tape that sticks out can stop the marble.
-- Troubleshooting covers a marble stopped by tape and a crooked book, which tilts the board sideways and sends nearly all runs to one edge.
+- The box lid is the board and the outer wall in one piece, so no wall has to be cut or joined. It must measure at least 21 × 30 cm inside. A longer or wider lid also works, because the template is placed from the lower wall and centred between the side walls.
+- The [printed sheet](drawings/craft.svg) holds a full-size template with the start mark, ten cap circles and four divider marks, a small template for the standing board and the 5 × 5 cm calibration square. One 8 cm divider square, laid against the lower wall, sets the place of the template. Without a printer, the third building picture gives every length.
+- The adult pushes the awl through a cap standing on its circle and through the lid below into clay. One push makes both holes, so they line up even when the hole misses the middle of the cap. The child pins that cap before the next one is pierced.
+- A 20 mm split pin holds each cap. The legs lie flat below the lid under one strip of tape for each row. A worn cap can be replaced.
+- Each divider is an 8 cm square of thin card, folded in half and then back to the ridge. This makes a double wall 2 cm high with a 2 cm foot on each side. The unprinted face ends up inside the wall and below the feet, so glue touches bare card only. All folds are made before gluing.
+- Troubleshooting covers a cap that rocks on open pin legs and a crooked book, which tilts the game sideways and sends nearly all runs to one edge.
 
 ## 📐 Verification
 
-`make model galton-board` measured a 1.70 cm minimum gap between caps for a 1 to 1.5 cm marble, 1.10 cm between the last caps and the dividers and bins at least 4.45 cm wide. A 1.5 cm marble cannot cross between bins through the 1.10 cm gap. A 1 cm marble could squeeze through it sideways. The 4 cm book sets an 8.8° nominal incline. Trial frequencies, repeatability, the strength of the tape and child use need a physical build.
+`make model galton-board` checks the smallest lid, 21 × 30 cm inside. The gap between caps is 1.70 cm, and still 1.42 cm if two neighbours each shift by 1.4 mm on a loose pin, so a marble of 1 to 1.4 cm passes. There are 2.35 cm beside the outer caps, bins at least 3.65 cm wide and 1.10 cm between the last caps and the dividers. A 1.4 cm marble cannot cross between bins there. A 1 cm marble could squeeze through sideways. The start mark lies 3.0 cm below the top wall. The 4 cm book sets an 8.8° nominal incline. Trial frequencies, repeatability, the hold of the glue and pins, the 0.5 mm step at the edge of a glued foot and child use need a physical build.
 
 ## 🥚 Standing toothpick board
 
@@ -57,6 +59,7 @@ Open limits: cup spacing, shape and depth vary between cartons. With 4.5 cm cups
 
 ## 📝 Changelog
 
+- **v5.0** — Rebuild *Galton marble board* in a box lid. Pin the caps through the lid, fold double dividers with two glued feet and place the template with a divider square. Drop the tray, set the marble to 10–14 mm and the time to 45–95 minutes. Redraw the guide, the template and the troubleshooting and update the model.
 - **v4.0** — Add a simpler start and a link to *Marble track switch*. Set the suggested age to 7–12 instead of 8–12. Set the time to 60 minutes instead of 45. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Galton marble board* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Standing toothpick board*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.

@@ -1,26 +1,37 @@
-# Centimetres. A clean 1 l drink carton lies on its broad side with its top wall cut away.
+# Centimetres. A clean 1 l drink carton lies on its broad side with its lid cut away.
 hull: [19.5, 9.5, 6.5]
 wall: 0.05
-# The paddle is cut from the removed top wall: width along the band, height across the axle.
-paddle: [6, 8]
-paddle_thickness: 0.05
+# The cut rises along both sides from this height at the stern to the full height at the bow.
+stern_height: 4
+# The paddle is a strip of the cut-off lid folded double: width along the band, height across the axle.
+paddle: [5, 8]
+paddle_thickness: 0.1
+# Tape wrapped round the paddle over both sides of the band: strip width.
+belt: 1.6
 # Bamboo skewers after the adult cuts off the points.
 skewer: [24, 0.3]
 skewer_overhang: 7
+# Holes in the stern: height above the bottom and distance from the side.
 skewer_height: 2
-min_taped: 10
+hole_from_side: 0.5
+min_hole_above_water: 1
+# The stern hole and the taped front end carry each skewer. Keep these two supports far apart.
+min_support_span: 12
 band_from_stern: 6
 band_flat: 6
 band_thickness: 0.15
 tape_stop: 0.9
-# The smaller paddle for the ten to twelve challenge: width, height.
-small_paddle: [6, 6]
-# Screw cap on the bow: diameter, depth.
-cap: [3, 1.4]
-# Eye on both sides near the bow: distance from the bow, height, diameter.
-eye: [2.15, 4.5, 2.1]
-# Grams for the finished boat. A planning estimate used only to place the waterline.
+# The pointed bow is one strip of the lid: height, length of each slanted side, length of each taped tab.
+prow: [4, 7, 2.5]
+# Height of its top edge above the bottom, level with the rising side where the tabs end.
+prow_top: 6.1
+# Screw cap on the flat end, hidden behind the pointed bow: diameter, depth, height of its centre.
+cap: [3, 1.4, 3.4]
+# Eye on both sides of the pointed bow: height, diameter.
+eye: [4.2, 2.1]
+# Grams for the finished boat and for ten mixed coins. Planning estimates used only to place the waterline.
 mass: 35
+cargo: 60
 basin: [70, 40, 12]
 water_depth: 6
 min_clearance: 1

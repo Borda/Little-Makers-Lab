@@ -1,16 +1,16 @@
-"""Assemble a toy car with one paper sail that turns about its straw mast.
+"""Assemble a toy car with a folded card sail that locks into a slotted turret on the roof.
 
-Purpose: Check the mast seat, sail clearance and projected width of three positions on a single chassis.
-Scope: Read centimetres from out/geometry.json and model the visible toy, clay, straw and decorated paper. The
-    cardboard fan is hand-held behind the marked line and is omitted from the close vehicle view.
+Purpose: Check the mast step, the slits and the projected width of three sail positions on a single chassis.
+Scope: Read centimetres from out/geometry.json and model the visible toy, platform, turret, straw and folded sail.
+    The cardboard fan is hand-held behind the marked line and is omitted from the close vehicle view.
 Usage: Run make model sail-car or make lab sail-car from the repository root.
 Outputs: Add the car, its diagonal sail and a contrasting floor to the Blender opening scene. Report clearances
     and projected widths for all three variants.
-Failure: Raise ValueError when the clay, mast or sail cannot fit at the marked height or rotation.
+Failure: Raise ValueError when the platform, turret, mast or sail cannot fit at the marked height or rotation.
 Used by: tools/studio.py during local geometry checks and illustrated opening builds.
 """
 
-from math import cos, isclose, pi, radians, sin
+from math import cos, pi, radians, sin
 
 import bpy
 from playroom import floorboards
@@ -92,49 +92,139 @@ def _car(d: dict) -> float:
     return roof
 
 
-def assemble() -> None:
-    """Check the sail on its vertical axis before parking it diagonally."""
-    d = dimensions()
-    mast_height, mast_radius = d["mast_height"], d["mast_radius"]
-    sail_width, gauge, sail_height = d["sail"]
-    seat_width, seat_height = d["clay"]
-    roof = _car(d)
+def _strip(name: str, rows: list, color) -> bpy.types.Object:
+    """Lay one piece of tape over rows of points that run across its width."""
+    wide = len(rows[0])
+    vertices = [point for row in rows for point in row]
+    faces = [
+        (i * wide + j, i * wide + j + 1, (i + 1) * wide + j + 1, (i + 1) * wide + j)
+        for i in range(len(rows) - 1)
+        for j in range(wide - 1)
+    ]
+    return _solid(name, vertices, faces, color)
+
+
+def _turret(d: dict, roof: float) -> float:
+    """Build the platform and the slotted tube and return the height of the slit bottoms."""
+    length, width, gauge = d["platform"]
+    diameter, height = d["turret"]
+    radius, base = diameter / 2, roof + gauge
+    card = material("Kraft cardboard platform", (0.62, 0.41, 0.22), (10, 10, 10), 0.006)
+    kraft = material("Kraft cardboard tube", (0.5, 0.34, 0.2), (14, 14, 14), 0.004)
+    tape = material("Yellow paper tape", (0.93, 0.68, 0.16), (24, 24, 24), 0.003)
+    box("Platform", (0, 0, roof + gauge / 2), d["platform"], card, 0.03)
+
+    # Six cuts from the rim: four a quarter turn apart and one pair halfway between them.
+    count, wall = 144, 0.08
+    cuts = {round(angle / 360 * count) for angle in (0, 90, 180, 270, 45, 225)}
+    for i in range(count):
+        top = base + height - (d["slit"] if i in cuts else 0)
+        a, b = (2 * pi * (i + k) / count for k in (-0.5, 0.5))
+        ring = [(r * cos(t), r * sin(t)) for r, t in ((radius, a), (radius, b), (radius - wall, b), (radius - wall, a))]
+        corners = [(x, y, z) for z in (base, top) for x, y in ring]
+        sides = [(k, (k + 1) % 4, (k + 1) % 4 + 4, k + 4) for k in range(4)]
+        _solid("Tube wall", corners, [(3, 2, 1, 0), (4, 5, 6, 7), *sides], kraft)
+
+    # Four short tapes join tube and platform, two long ones join platform and car.
+    spread = [k * 0.045 for k in range(-6, 7)]
+    for turn, reach in ((0, 0.75), (pi, 0.75), (pi / 2, width / 2 - radius), (-pi / 2, width / 2 - radius)):
+        rows = [
+            [((radius + out) * cos(turn + s), (radius + out) * sin(turn + s), z) for s in spread]
+            for out, z in ((0.02, base + 1.8), (0.02, base + 0.02), (reach, base + 0.02))
+        ]
+        _strip("Tube tape", rows, tape)
+    deck = d["ground_clearance"] + d["body"][2]
+    for side in (-1, 1):
+        path = [
+            (length / 2 - 0.95, base + 0.03),
+            (length / 2 + 0.02, base + 0.03),
+            (4.9, deck + 0.02),
+            (5.65, deck + 0.02),
+        ]
+        _strip("Platform tape", [[(side * x, y, z) for y in (-1, 1)] for x, z in path], tape)
+    return base + height - d["slit"]
+
+
+def _sail(d: dict, bottom: float) -> tuple:
+    """Build the folded sheet round the straw and the emblem on its front."""
+    width, gauge, height = d["sail"]
     paper = material("White paper sail", (0.93, 0.93, 0.9), (18, 18, 18), 0.002)
     pencil = material("Blue drawn emblem", (0.09, 0.36, 0.75), (18, 18, 18), 0.002)
-    straw = material("Cream paper straw", (0.98, 0.9, 0.66), (12, 12, 12), 0.002)
-    clay = material("Green clay", (0.05, 0.42, 0.18), (22, 22, 22), 0.008)
-    if seat_width >= min(d["flat_roof"]) or 2 * mast_radius >= seat_width:
-        raise ValueError("Seat the mast securely on the flat cabin roof")
 
-    # Half of the squashed ball sits above the roof and hides its own flat base.
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(0, 0, roof), segments=48, ring_count=24)
-    seat = bpy.context.object
-    seat.name = "Clay seat"
-    seat.scale = (seat_width / 2, seat_width / 2, seat_height)
-    seat.data.materials.append(clay)
-    bpy.ops.object.shade_smooth()
+    def face(y: float) -> float:
+        """Return how far the sheet stands out over the straw at this distance from the middle."""
+        return gauge / 2 + (d["mast_radius"] + 0.02) * 2.718 ** (-((y / 0.42) ** 4))
+
+    columns = [-width / 2 + width * i / 240 for i in range(241)]
+    corners = [(s * face(y), y, z) for y in columns for s, z in ((-1, 0), (1, 0), (1, height), (-1, height))]
+    faces = [
+        (4 * i + k, 4 * i + (k + 1) % 4, 4 * i + 4 + (k + 1) % 4, 4 * i + 4 + k) for i in range(240) for k in range(4)
+    ]
+    sheet = _solid("Sail", corners, [(0, 1, 2, 3), (963, 962, 961, 960), *faces], paper)
+
+    # Narrow upright strips let the emblem follow the bulge over the straw.
+    star = [((3.2 if i % 2 == 0 else 1.45), i * pi / 5) for i in range(10)]
+    outline = [(r * sin(a), height / 2 + r * cos(a)) for r, a in star]
+    points: list[tuple] = []
+    quads: list[tuple] = []
+    pitch = 0.02
+    for i in range(int(6.4 / pitch)):
+        y = -3.2 + (i + 0.5) * pitch
+        hits = sorted(
+            p[1] + (y - p[0]) * (q[1] - p[1]) / (q[0] - p[0])
+            for p, q in zip(outline, outline[1:] + outline[:1])
+            if min(p[0], q[0]) <= y < max(p[0], q[0])
+        )
+        for low, high in zip(hits[::2], hits[1::2]):
+            first = len(points)
+            for edge, z in ((-1, low), (1, low), (1, high), (-1, high)):
+                at = y + edge * pitch / 2
+                points.append((-face(at) - 0.01, at, z))
+            quads.append((first, first + 1, first + 2, first + 3))
+    emblem = _solid("Drawn star", points, quads, pencil)
+    for part in (sheet, emblem):
+        part.location.z = bottom
+    return sheet, emblem
+
+
+def assemble() -> None:
+    """Check the sail in every pair of slits before parking it diagonally."""
+    d = dimensions()
+    mast_height, mast_radius = d["mast_height"], d["mast_radius"]
+    sail_width, _, sail_height = d["sail"]
+    roof = _car(d)
+    straw = material("Cream paper straw", (0.98, 0.9, 0.66), (12, 12, 12), 0.002)
+    length, width, gauge = d["platform"]
+    diameter, height = d["turret"]
+    if width > d["body"][1] or length > d["body"][0] or diameter > width or min(d["flat_roof"]) >= width:
+        raise ValueError("Keep the platform inside the body and the turret on the platform")
+    if not mast_radius < d["platform_hole"] / 2 < 2 * mast_radius:
+        raise ValueError("Pass the mast through the platform without a loose hole")
+    seat = _turret(d, roof)
     _disc("Paper straw", (0, 0, roof + mast_height / 2), mast_radius, mast_height, straw)
 
-    middle = roof + mast_height - sail_height / 2
-    sail = box("Sail", (0, 0, middle), (gauge, sail_width, sail_height), paper, 0)
-    points = [((3.2 if i % 2 == 0 else 1.45), i * pi / 5) for i in range(10)]
-    star = _solid(
-        "Drawn star", [(-gauge / 2 - 0.01, r * sin(a), r * cos(a)) for r, a in points], [tuple(range(10))], pencil
-    )
-    bpy.context.view_layer.update()
-    # At every turn, the sail stays on the same mast and clears the clay seat.
-    for angle in (*d["sail_turns"], 45):
+    # The mast stands on the roof, the sail hangs in the slits just above their ends.
+    bottom = roof + mast_height - sail_height
+    gap, grip = bottom - seat, seat + d["slit"] - bottom
+    if not 0 <= gap <= 0.2 or grip < 0.7:
+        raise ValueError("Stand the mast on the roof with the sail well inside both slits")
+    print(f"Mast through {gauge:.2f} cm of card, sail {gap:.2f} cm above the slit ends and {grip:.2f} cm inside them")
+    parts = _sail(d, bottom)
+    sail, last = parts[0], float("inf")
+    for angle in d["sail_turns"]:
         turn = radians(angle)
-        for part in (sail, star):
+        for part in parts:
             part.rotation_euler.z = turn
-            part.location = (-(mast_radius + gauge / 2) * cos(turn), -(mast_radius + gauge / 2) * sin(turn), middle)
         bpy.context.view_layer.update()
         vertices = [sail.matrix_world @ vertex.co for vertex in sail.data.vertices]
-        width = max(v.y for v in vertices) - min(v.y for v in vertices)
-        clearance = min(v.z for v in vertices) - (roof + seat_height)
-        if clearance <= 0 or not isclose(width, sail_width * cos(turn) + gauge * sin(turn), abs_tol=0.0001):
-            raise ValueError("The sail needs to turn without touching the clay")
-        print(f"Turn {angle} degrees: frontal width {width:.2f} cm, clearance {clearance:.2f} cm")
+        across = max(v.y for v in vertices) - min(v.y for v in vertices)
+        if not sail_width * cos(turn) <= across < last:
+            raise ValueError("Each marked turn needs to narrow the sail seen from the fan")
+        last = across
+        print(f"Turn {angle} degrees: frontal width {across:.2f} cm")
+    for part in parts:
+        part.rotation_euler.z = radians(45)
+    print(f"Turret in the air: {diameter:.2f} x {height:.2f} cm at every turn")
 
     floorboards(cool=True)
     light((-20, -23, 35), (0, 0, 3), 6500, 18)

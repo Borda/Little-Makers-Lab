@@ -1,6 +1,7 @@
 # Centimetres. Original simplified mainland outlines in one equirectangular view.
 # Straight edges at least a few millimetres long, so a child can cut them.
-paper_thickness: 0.025
+# Cereal box card with the template glued on top.
+piece_thickness: 0.06
 near_gap: 1.0
 coast_clearance: 0.2
 open_extra_gap: 2.2

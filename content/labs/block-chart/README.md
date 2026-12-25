@@ -24,6 +24,8 @@ The graph and comparison follow standard 2.MD.D.10 in the [Maryland grade-two ma
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
+
 - **v3.0** — Add a simpler start and a link to *Garden bird count*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Add family play and discovery tasks to *Block graph* and revise the trial instructions.

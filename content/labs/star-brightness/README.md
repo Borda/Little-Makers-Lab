@@ -5,7 +5,7 @@
 Ask which height makes the brightest spot. Work indoors at a table with dim, steady lighting. Use the same matte white sheet and a low, steady, diffuse beam throughout. A clean one-litre milk carton is the measuring station, so the child needs no helper to hold a ruler.
 
 1. Lay the carton down and draw lines 5, 10 and 15 cm from its base with a permanent marker. Pencil does not write on the coated card. Add the numbers.
-2. Put a dot in the middle of the sheet and write the guess in a corner. Stand the carton against a longer edge with the numbers facing the child.
+2. Put a dot in the middle of the sheet and write the guess in a corner. Stand the carton against the right edge with the numbers facing the child. The sheet may lie either way.
 3. Hold the torch in one hand, with its lens above the dot and level with a line. Look from the height of that line. Shine straight down and mark both edges of the spot with the other hand. Use the same judgement about where the light ends every time.
 4. Switch off, measure between the two fresh marks and write the width in the table. Repeat at the other lines. The marks of a wider spot lie outside the earlier ones.
 5. Shine from all three heights again in quick succession and rank the brightness next to the dot, allowing ties. Compare the ranking with the guess.
@@ -16,7 +16,7 @@ Allow about 15 minutes: 3 for the carton, 2 for each height and 5 for the rankin
 
 ## 📐 Geometry
 
-The [model](scripts/star_brightness.py) uses the [dimensions](dimensions.yaml) to stand a 7 × 7 cm carton against the longer edge of a flat 21 × 29.7 cm sheet. Its near side is 10.5 cm from the dot. The studio shows the station before the test, with the torch resting on the table and switched off. The torch is 10 cm long with a head 6.4 cm wide. A 48° beam that leaves the whole lens gives a clearance check for each height.
+The [model](scripts/star_brightness.py) uses the [dimensions](dimensions.yaml) to stand a 7 × 7 cm carton against the longer edge of a flat 21 × 29.7 cm sheet. Its near side is 10.5 cm from the dot. This is the tighter case. Against a shorter edge the carton stands 14.85 cm from the dot, and the nearest paper edge is still 10.5 cm away. The studio shows the station before the test, with the torch resting on the table and switched off. The torch is 10 cm long with a head 6.4 cm wide. A 48° beam that leaves the whole lens gives a clearance check for each height.
 
 | Lens height (cm) | Illustrative patch width (cm) | Minimum clearance to carton or paper edge (cm) |
 | ---------------: | ----------------------------: | ---------------------------------------------: |
@@ -42,6 +42,7 @@ Keep the torch pointed at the paper, never into eyes. An adult checks the batter
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 2.
 - **v3.0** — Add a simpler start and a link to *Planet hunt*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Star brightness* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Star brightness* and update the supporting notes.

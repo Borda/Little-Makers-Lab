@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: ghost-box
 views:
-  preview: { position: [-66, -90, 57], target: [-1.5, -4, 9], scale: 64, size: [1440, 880] }
-  lab: { position: [-66, -90, 57], target: [-1.5, -4, 9.6], scale: 74, size: [1440, 760] }
-minutes: 30
+  preview: { position: [-72, -56, 72], target: [1, -2, 8], scale: 64, size: [1440, 880] }
+  lab: { position: [-72, -56, 72], target: [1, -2, 8], scale: 74, size: [1440, 760] }
+minutes: 30–65
 age: 7–12
 next: coin-refraction
 difficulty: medium

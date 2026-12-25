@@ -30,6 +30,7 @@ The colours in the drawings and the rainbow shader are illustrations. The two fa
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 3 and building step 6.
 - **v3.0** — Add a simpler start and a link to *Stripes on a soap film*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Spectrum on a CD* and revise the trial instructions.
 - Source the bank-card diffraction analogy.

@@ -1,35 +1,33 @@
 title: Vzorek na podrážce
 question: 🔮 Odhadni – V jaké výšce rampy sjede hladká podrážka a v jaké ta s proužky?
 materials:
-  - item: 📦 Pevný karton
-    detail: 30 × 18 cm a 2 kusy 7 × 4 cm
-  - item: 📦 Vlnitý karton
-    detail: 30 × 18 cm, s odkrytými žebry
-  - item: 🍝 Suchá špageta
-    detail: 3 kousky po 4 cm
-  - item: 🟨 Lepicí páska
+  - item: 📦 Víko krabice 31 × 19 cm, roh 22 × 9 cm
+  - item: 📦 Pevný a vlnitý karton
+    detail: 30 × 18 cm
+  - item: 📦 Tenký karton
+    detail: 20 × 16 cm
+  - item: 🍝 Špageta, 🟨 páska, lepidlo
 tools:
   - item: 🧱 Lehká kostka
-    detail: dlouhá nejvýš 5 cm
-  - item: 📏 Pravítko
-    detail: 30 cm
-  - item: ✂️ Nůžky a tužka
+    detail: nejvýš 5 × 4 × 3 cm
+  - item: 📏 Pravítko, ✂️ nůžky, tužka
   - item: 🧵 Utěrka
+  - item: 🔪 Prkénko a nůž pro dospělého
 steps:
-  - 🧑 Dospělý nastříhá karton. Přilep žebra napříč rampou a rampu dole k podlaze. Před ni dej utěrku.
-  - Na jednu podrážku přilep 3 kousky špagety jako proužky, na druhou jen 3 pásky.
-  - Řekni svůj tip v cm pro obě. Na hladkou podrážku přilep kostku a polož ji ke startu.
-  - 🧑 Dospělý drží pravítko. Zvedej rampu, nejvýš do 20 cm. Při skluzu zastav. ✅ Zapiš výšku, jinak „nad 20 cm“. Střídej podrážky 3 kola.
+  - 🧑 Dospělý nařeže karton. Slep rampu a přilep ji do víka. Vedle postav stupnici ze šablony.
+  - Vystřihni podrážky a botu. Přilep proužky ze špagety. Jednu podrážku otoč hladkou stranou dolů.
+  - Řekni svůj tip v cm pro obě. Přilep botu na hladkou podrážku a polož ji ke startu.
+  - Zvedej rampu pomalu, nejvýš do 20 cm. Při skluzu zastav. ✅ Zapiš výšku, jinak „nad 20 cm“. Střídej podrážky 3 kola.
 rows: [Kolo, Hladká (cm), S proužky (cm)]
 variants: ["1", "2", "3"]
 reason: Proužky se opřou o žebra a ta je brzdí. Hladká podrážka leží jen na vrcholcích. Kolíky kopaček se podobně opírají o trávník. Vyšel ti tip?
-help: Předem nastříhejte karton a odkryjte žebra. Zkoušejte na suché podlaze. Na rampu nestoupejte. Když ujede, zastavte.
+help: Nožem řežte jen vy, na prkénku. Zkoušejte na suché podlaze. Na rampu nestoupejte. Když víko ujede, zastavte.
 challenges:
   child: O kolik cm se liší nejnižší a nejvyšší skluz hladké podrážky?
-  teen: Otoč podrážku tak, aby proužky mířily z kopce. Tipni výšku a změř ji.
+  teen: Otoč botu bokem, proužky míří z kopce. Tipni výšku a změř ji do 15 cm.
 easier: Nech rampu ležet. Posouvej po ní prstem obě podrážky a porovnej, co cítíš.
 next: Podrážka se opřela o žebra. Udrží se i listy dvou sešitů?
-how: 🛠️ Připrav podrážky
+how: 🛠️ Postav rampu a botu
 why: 💡 Pochop vzorek
 test: 🧪 Porovnej podrážky
 improve: 🚀 Změň vzorek
@@ -37,32 +35,39 @@ gap: Nejvyšší zdvih rampy
 construction:
   - [
       "Připrav díly",
-      "🧑 Dospělý nastříhá rampu a vlnitý karton 30 × 18 cm a dvě podrážky 7 × 4 cm. Z vlnitého kartonu sloupne horní papír. Když drží, navlhčí ho a nechá karton uschnout. Přejeď prstem po žebrech.",
+      "🧑 Dospělý nařeže nožem pevný a vlnitý karton 30 × 18 cm a roh krabice vysoký 22 cm, obě stěny 9 cm. Nařízne i dva rohy víka u jedné krátké stěny. Tu stěnu ohni ven až na podlahu. Sloupni z vlnitého kartonu horní papír. Když drží, navlhči ho mokrými prsty a nech karton uschnout.",
     ]
   - [
-      "Přilep žebra na rampu",
-      "Polož vlnitý karton na rampu žebry nahoru. Žebra vedou od jednoho dlouhého okraje ke druhému. Přilep ho na krajích. Jeden krátký okraj rampy přilep celý k suché podlaze. To je dolní okraj. Před něj polož utěrku.",
+      "Slep rampu",
+      "Natři pevný karton lepidlem. Přitiskni na něj vlnitý karton žebry nahoru. Žebra vedou od jednoho dlouhého okraje ke druhému. Polož rampu do víka. Jeden krátký okraj opři o krátkou stěnu, která stojí. Přilep ho k ní páskou po celé šířce.",
+    ]
+  - [
+      "Postav stupnici",
+      "Vystřihni stupnici ze šablony. Nalep ji zvenku na jednu stěnu rohu, dolní okraje k sobě. Čísla jsou u hrany rohu. Roh postav za víko k otevřenému konci. Čísla vidíš přes rampu, druhá stěna míří dozadu. Přilep ho dvěma páskami k víku. Stojí rovně?",
+    ]
+  - [
+      "Vystřihni podrážky a botu",
+      "Přelož tenký karton napůl. Vystřihni ze šablony podrážku a bok boty a jednou je na karton obkresli. Stříhej obě vrstvy najednou. Máš dvě stejné podrážky a dva boky.",
     ]
   - [
       "Označ žlábky",
-      "Polož podrážku na žebra tak, aby její kratší strana ležela podél nich, a přidrž ji. Tužkou označ na okraji tři žlábky. Mezi nimi vždy jeden vynech. Od značek nakresli čáry napříč podrážkou. Stejně označ i druhou.",
-    ]
-  - [
-      "Nalámej špagetu",
-      "Ulom tři rovné kousky po 4 cm. Každý je tak dlouhý, jak je podrážka široká. Na jednu podrážku je polož na čáry. Druhou nech bez špagety.",
+      "Polož podrážku na žebra špičkou k otevřenému konci a přidrž ji. Tužkou označ na okraji tři žlábky kolem středu. Mezi nimi vždy jeden vynech. Od značek nakresli čáry napříč podrážkou. Stejně označ i druhou.",
     ]
   - [
       "Přilep proužky",
-      "Ustřihni šest pásek po 6 cm. Tři přitiskni přes kousky špagety a tři na čáry druhé podrážky. Konce ohni dozadu. Obě podrážky teď mají stejnou pásku. Liší se jen proužky.",
+      "Nalámej šest rovných kousků špagety po 3 cm. Na každou podrážku polož tři na čáry. Každý kousek omotej i s podrážkou páskou dlouhou 10 cm. Pak jednu podrážku otoč hladkou stranou dolů. Obě váží stejně, liší se jen strana dole.",
     ]
   - [
-      "Najdi start",
-      "Polož podrážku proužky dolů asi 3 cm od horního okraje rampy. Posouvej ji, až proužky zapadnou do žlábků. Nad ní nakresli startovní čáru. Kostku lep doprostřed podrážky smyčkou pásky. U čáry startují obě podrážky, vždy páskami dolů.",
+      "Slož botu a najdi start",
+      "Přilep kostku smyčkami pásky mezi boky boty, k patě a dolním okrajům. Shora je spoj páskou. Polož podrážku proužky dolů, špičkou 3 cm od okraje rampy. Posuň ji, až proužky zapadnou do žlábků. Před špičkou nakresli startovní čáru. Botu lep na podrážku smyčkou pásky.",
     ]
   - [
       "Zvedni rampu",
-      "Na pravítku označ páskou 20 cm. 🧑 Dospělý ho postaví nulou na podlahu k hornímu okraji. Zvedej rampu zespodu, pomalu a bez trhání. Jakmile se kostka pohne, zastav. Přečti výšku spodní hrany rampy. U značky 20 cm zvedat přestaň. Pak rampu polož a kostku přelep na druhou podrážku.",
+      "Na dolní konec rampy polož složenou utěrku. Klekni si naproti stupnici. Zvedej otevřený konec zespodu, pomalu a bez trhání. Jakmile se bota pohne, zastav. Dívej se ve výšce okraje a přečti čáru u jeho spodní hrany. U červené čáry zvedat přestaň. Rampu polož a botu přelep na druhou podrážku.",
     ]
 checks:
   - ["Podrážka se kýve", "Proužky leží na žebrech. Posuň podrážku, až zapadnou do žlábků, a oprav startovní čáru."]
-  - ["Rampa ujíždí", "Hned přestaň zvedat. Polož rampu a dolní okraj znovu přilep k podlaze. Kolo zopakuj."]
+  - ["Rampa se odlepila", "Hned přestaň zvedat. Polož rampu a dolní okraj znovu přilep ke stěně víka. Kolo zopakuj."]
+craft_title: Stupnice, bota a podrážka
+craft_link: Šablona
+craft_hint: Vystřihni tři díly podle krajních čar. Stupnici nalep na roh krabice. Bok boty a podrážku obkresli na přeložený tenký karton. Čtverec 5 × 5 cm je jen na kontrolu tisku.

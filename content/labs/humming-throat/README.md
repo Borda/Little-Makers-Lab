@@ -27,6 +27,7 @@ Run `make model humming-throat` from the repository root. The model checks that 
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Humming throat* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

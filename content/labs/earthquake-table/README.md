@@ -4,33 +4,33 @@ Which tip sways farther relative to its foot when two different heights share on
 
 ## 🧪 Family trial
 
-An adult cuts the 30 × 20 cm board in advance. The child does the rest. Mark two strips, 3 × 21 cm and 3 × 12 cm, on one uncreased 6 × 21 cm piece of thin carton with a shared fold line 3 cm from one end. Cut them out, fold each foot to a right angle along a ruler and tape both sides of each foot to the board, about 12 cm apart along its longer side, with both feet pointing to the same long edge, so both cards bend in the direction of travel. If a tower leans, square up the fold and add tape on the other side of the fold to both towers, so the comparison stays fair.
+An adult cuts the 30 × 20 cm board in advance and makes two single knife cuts in it, each 3.5 cm long, on the line half-way between the longer edges, 12 cm apart centre to centre. Make each slit one cut without removing a sliver, so the card grips the strip. The child does the rest. Mark two strips, 3 × 21 cm and 3 × 12 cm, on one uncreased 6 × 21 cm piece of thin carton with a shared fold line 3 cm from one end. Cut them out and draw a storey every 3 cm from the fold line, a door in the first and windows in the others. The shorter tower has three storeys, the taller six. Fold each foot to a right angle along a ruler. Push each strip up through its slit from below until the foot rests against the board, with both feet pointing to the same long edge, so both cards bend in the direction of travel. Stand the board on its long edge and tape over the whole of each foot. If a tower leans, square up the fold, press the foot to the board and tape it again.
 
-Work on a smooth, level indoor floor. A narrow strip of tape in the middle of the shorter edge, nearer the shorter tower, is the pointer. Put two narrow marks on the floor beside it, 4 cm apart along the direction of travel. Sit by the marks, hold both longer edges and slide the board so that the pointer goes from mark to mark, five times back and forth. Watch how far each tip swings from the spot above its foot. Record taller, shorter or the same, wait until both stop and change only the pace.
+Work on a smooth, level indoor floor. Sit by the shorter edge near the shorter tower. Lay one heavy book flat against the longer edge on the left and another flat on the right, 4 cm from the board. The books set the same travel for every slide and every pace. Hold the shorter edge with both hands, so no finger is between board and book, and slide the board from book to book, five times back and forth. Watch how far each tip swings from the spot above its foot. Record taller, shorter or the same, wait until both stop and change only the pace.
 
-| Pace  | Cue for each slide                        |
-| ----- | ----------------------------------------- |
-| Slow  | Say “twenty-one”                          |
-| Brisk | Say “two”                                 |
-| Fast  | As fast as possible, only up to the marks |
+| Pace  | Cue for each slide                      |
+| ----- | --------------------------------------- |
+| Slow  | Say “twenty-one”                        |
+| Brisk | Say “two”                               |
+| Fast  | As fast as possible, the books stay put |
 
-The slow pace may show almost no sway in either tower. That is a result too. Repeat a pace when the answer is unclear. Stop if the board snags or a foot comes loose. In the challenges a coin taped to the shorter tip changes its mass and a 13 cm tower needs a 3 × 16 cm strip. Neither result is claimed. Keep the coin away from small children.
+The slow pace may show almost no sway in either tower. That is a result too. Repeat a pace when the answer is unclear. Stop if the board snags. If a book moves, lay another on top and measure the gap again. The books lie flat and the towers are light card, so nothing heavy can tip. In the challenges a coin taped to the shorter tip changes its mass and a 13 cm tower from a 3 × 16 cm strip takes the slit of the shorter one. The 6 × 21 cm piece leaves only 3 × 9 cm, so the supplies list a cereal box for improving. It also gives the nine floors of the roll towers. Neither result is claimed. Keep the coin away from small children.
 
-Ages 7–12 and 25 minutes are estimates. A child aged 7 can cut and fold cereal carton with ordinary scissors, so the only adult jobs are the stiff board and the toilet rolls. Allow under CZK 50 for tape and reclaimed cardboard. Assume borrowed scissors, ruler, pencil and coin. No purchases or prices have been verified.
+Ages 7–12 and 35–65 minutes for the card towers, the adult’s cutting included, are estimates. The toilet-roll towers take extra time. A child aged 7 can cut and fold cereal carton with ordinary scissors, so the only adult jobs are the stiff board with its slits and the toilet rolls. Cut on a cutting board and put the knife away before the child starts. Allow under CZK 50 for tape and reclaimed cardboard. Assume borrowed scissors, ruler, pencil and coin. No purchases or prices have been verified.
 
 ## 📐 Geometry
 
-The [model](scripts/earthquake_table.py) checks 9 and 18 cm heights above a 30 × 20 cm board, three-centimetre feet, a 12 cm centre spacing and a 4 cm travel between tape marks. Both feet fit on the board and both marks stay beyond its travel path. The folded card and tape are idealised at the joint. The tips can respond differently at different rates, so the model makes no prediction about the winner of any particular test. Floor friction, tape adhesion, tip motion, print and child trials remain unverified.
+The [model](scripts/earthquake_table.py) checks 9 and 18 cm towers measured from their feet, a 30 × 20 cm board, three-centimetre feet under it, a 12 cm centre spacing and a 4 cm travel between two books. Above the board stand 8.55 and 17.55 cm. The slits are 5 mm longer than the strips are wide. Both feet and their tape stay under the board and the books are 2 cm thick against 4 mm of board. The folded card and tape are idealised at the joint. The tips can respond differently at different rates, so the model makes no prediction about the winner of any particular test. Floor friction, the grip of the slits, tape adhesion, the books as stops, tip motion, print and child trials remain unverified.
 
 ## 🧻 Toilet-roll towers
 
-The optional *Věže z ruliček* (*Toilet-roll towers*) page replaces card steps 1–2. Reuse the board and the marks from card step 3. Record lost storeys in picture 5 instead of recording sway in the card table. The child cuts the 16 × 3 cm marking band and the 6 × 6 cm square from the sheet, then traces the square nine times onto a cereal box and cuts out the floors. An adult cuts the rolls. The 5 × 5 cm square checks print scale. The band keeps its 3 cm width because it sets the ring height, and the floors keep 6 cm so that the two towers stay 6 cm apart.
+The optional *Věže z ruliček* (*Toilet-roll towers*) page replaces card steps 1–2. Peel off the tape, pull the card towers out and reuse the board and the books from card step 3. The rings cover the slits. Record lost storeys in picture 5 instead of recording sway in the card table. The child cuts the 16 × 3 cm marking band and the 6 × 6 cm square from the sheet, then traces the square nine times onto a cereal box and cuts out the floors. An adult cuts the rolls. The 5 × 5 cm square checks print scale. The band keeps its 3 cm width because it sets the ring height, and the floors keep 6 cm so that the two towers stay 6 cm apart.
 
 - Picture 1 shows one of three matching 10 cm rolls, 4–5 cm across. Wrap the band round the bottom and draw along its upper edge. Move it up twice.
 - Picture 2 shows the adult cutting along the lines to make nine rings.
 - Picture 3 shows the bottom rings 12 cm apart, centre to centre. Tape each ring to the board at the front and at the back.
 - Picture 4 shows the reset. Lay a loose square on each ring, then alternate rings and squares for three and six storeys, ending with a square. Tape only the bottom rings.
-- Picture 5 shows the pointer, two floor marks and five 4 cm trips back and forth. Repeat at a faster pace until a tower loses a storey. Tick its column, restore both stacks and restart at the slow pace. Use one row per trial. The speed needed to dislodge a storey is untested.
+- Picture 5 shows the two books and five 4 cm trips back and forth. Repeat at a faster pace until a tower loses a storey. Tick its column, restore both stacks and restart at the slow pace. Use one row per trial. The speed needed to dislodge a storey is untested. The bump against a book may drop a loose storey even at a slow pace.
 
 The [model](scripts/earthquake_table.py) builds the ring towers on the same board, measures them for the narrowest and widest roll and hides them from the opening render.
 
@@ -58,6 +58,7 @@ The 10 cm roll length and the 4–5 cm diameter are design assumptions, not meas
 
 ## 📝 Changelog
 
+- **v5.0** — Rebuild *Earthquake shake table*. Push the towers up through slits and tape their feet under the board, draw storeys on them and slide the board between two books. Set the time to 35–65 minutes.
 - **v4.0** — Add a simpler start and a link to *Foundation on sand*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *Earthquake shake table* and revise the trial instructions.
 - **v2.0** — Cite UC San Diego’s shake table as the full-scale example.

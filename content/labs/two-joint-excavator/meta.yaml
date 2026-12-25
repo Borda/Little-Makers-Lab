@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: two-joint-excavator
 views:
-  preview: { position: [20, -48, 32], target: [4, 0, 4], scale: 46, size: [1440, 900] }
-  lab: { position: [19, -48, 30], target: [4, 0, 3.8], scale: 48, size: [1440, 740] }
-minutes: 90
+  preview: { position: [20, -48, 32], target: [4, 0, 6], scale: 50, size: [1440, 900] }
+  lab: { position: [19, -48, 30], target: [4, 0, 6.1], scale: 52, size: [1440, 740] }
+minutes: 90–140
 age: 10–12
 next: two-lever-digger
 difficulty: advanced

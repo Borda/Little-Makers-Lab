@@ -1,9 +1,15 @@
-# Centimetres. The roof is a folded 20 by 12 cm sheet taped to a 12 by 12 cm floor.
-sheet_width: 20
+# Centimetres. A folded 24 by 12 cm roof locks two tabs through slits in an 18 by 12 cm floor.
+sheet_width: 24
 sheet_length: 12
+side_length: 10
+tab_depth: 2
+tab_width: 8
 foot_spacing: 12
+floor_width: 18
+slit_length: 9
+hole_inset: 1
 base_size: 30
 anchor_radius: 12
-line_length: 25
+line_length: 30
 elastic_length: 8
 card_thickness: 0.045

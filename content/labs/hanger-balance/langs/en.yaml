@@ -3,21 +3,21 @@ question: 🔮 Predict – How many pencils balance the eraser?
 materials:
   - item: 🥛 2 matching clear cups
     detail: Ø 7 × 7.5 cm
-  - item: 🧶 2 strings, 26 cm each, and 🟨 tape
+  - item: 🧶 2 strings (32 cm), 🟨 tape, 📄 A5 paper
   - item: 👕 Symmetric hanger with notches
 tools:
   - item: 🧺 Stable drying rack, 📏 ruler, ✂️ scissors
   - item: 🌈 12 matching coloured pencils (9 cm)
-  - item: 🩹 Eraser, 🪙 2 coins, 📄 A5 paper
+  - item: 🩹 Eraser, 🪙 2 coins, 🪛 awl, 🟫 board
 steps:
   - Check that both notches are equally far from the hook. 🧑 An adult secures the rack. Hang the hanger on it.
-  - Tape the string ends on opposite sides below a cup rim. Hook the middle into a notch and tape it. Hang the second cup too. Is one higher? Stick tape on it.
-  - Put the eraser on the left. Record your guess. Add pencils one at a time on the right. Wait each time until they stop.
+  - 🧑 An adult pierces two opposite holes below a cup rim. Tie in a string as a handle. Hook its middle into a notch and tape it. Hang the second cup too. Is one higher? Stick tape on it.
+  - Are the empty scales level? Put the eraser on the left. Record your guess. Add pencils one at a time on the right. Wait each time until they stop.
   - ✅ Stop when level or tipped over. Record the count. Empty the cups. Weigh the coins and paper ball.
 rows: [Item, Guess (pencils), Price (pencils)]
 variants: [Eraser, 2 coins, Paper ball]
 reason: The notches are equally far from the hook, so the heavier cup turns the hanger harder and sinks. Size does not decide. Did you guess right? Try it on a seesaw.
-help: Secure the rack. If it moves, stop the test. Put the strings away.
+help: Pierce the holes. Secure the rack. If it moves, stop. Put the strings away.
 challenges:
   child: Choose your own item. Does it cost more than the eraser?
   teen: Add the eraser and coin prices. Weigh both. Same count?
@@ -35,11 +35,15 @@ construction:
     ]
   - [
       "Prepare the strings",
-      "Cut 26 cm of string. Fold it in half, ends together. Colour the bend with a pencil. This is the middle of the handle. Prepare the second string the same way.",
+      "Cut 32 cm of string. Use a coloured pencil to mark it 4 cm from each end. Fold it so that mark lies on mark, and colour the bend. This is the middle of the handle. Prepare the second string the same way.",
     ]
   - [
-      "Tape on the handles",
-      "Tape both string ends to the outside of a cup, just below the rim. Seen from above, the tapes sit exactly opposite each other. Lift the cup by the coloured middle. Does it hang straight? Make the second one too.",
+      "Prepare the holes",
+      "Stick two bits of tape on the outside of each cup below the rim, exactly opposite each other seen from above. Make a dot on each, 1 cm from the rim. 🧑 An adult lays each cup on its side on the board and pierces both dots with the awl, always the one on top.",
+    ]
+  - [
+      "Tie on the handles",
+      "Pass one string end through a hole from inside to outside. Hold the mark at the hole and tie a double knot on it. Tie the other end opposite. Pull on the handle. Did a knot slip through? Tie another over it. Lift the cup by the coloured middle. Does it hang straight? Tie on the second handle too.",
     ]
   - [
       "Hang the hanger",

@@ -1,9 +1,9 @@
-"""Model the hanger, taped cup bridles and household reference masses.
+"""Model the hanger, cups on knotted string handles and household reference masses.
 
-Purpose: Check the equal suspension arms and clearance for level and tilted poses.
+Purpose: Check the equal suspension arms, the string handles and the clearance for level and tilted poses.
 Scope: Build a symmetric hanger and two identical cups from geometry in centimetres. The mass
     arrangement leaves the eraser side down and gives no answer to the question on the card. The scene does not calculate their mass, needle
-    sensitivity, hinge friction or tape strength, so it cannot predict the child's pencil count.
+    sensitivity, hinge friction, knot or tape strength, so it cannot predict the child's pencil count.
 Usage: Run make model hanger-balance or make lab hanger-balance from the repository root.
 Outputs: Add the hook, beam, bridles, cups, reference objects, support and lighting to the studio.
 Failure: Raise ValueError when suspension geometry is unequal or allowed poses lose clearance.
@@ -84,6 +84,22 @@ def _check_fit(d, cups, hanger, points):
         )
 
 
+def _handle(d, bend):
+    """Check the holes, knots and string of one cup and return the hole radius and the drop from notch to hole."""
+    rim, slope = d["cup_rim"] / 2, (d["cup_rim"] - d["cup_base"]) / 2 / d["cup_height"]
+    if d["knot"] < 1.5 * d["hole"]:
+        raise ValueError("The knot must be at least one and a half times as wide as the hole")
+    hole = rim - slope * d["hole_drop"]
+    free = d["string"] / 2 - d["string_end"]
+    # About 0.6 cm of each half bends over the arm.
+    drop = sqrt((free - 0.6) ** 2 - (hole - bend) ** 2)
+    gap = rim - 0.09 - (hole - (hole - bend) * d["hole_drop"] / drop)
+    if gap < 0.1:
+        raise ValueError("The string must pass inside the rim without bending over it")
+    print(f"Handle: {2 * free:g} cm between knots, {drop:.1f} cm from notch to holes, {gap:.2f} cm clear of the rim")
+    return hole, drop
+
+
 def _tip(d, frame, sides):
     """Turn the hanger about the rail and carry each upright cup with its notch."""
     turn = Matrix.Rotation(-radians(d["test_tilt_degrees"]), 4, "Y")
@@ -131,26 +147,32 @@ def assemble() -> None:
     tape = material("Masking tape", (1.0, 0.8, 0.28), (12, 12, 12), 0.005)
     cord = material("Green twine", (0.045, 0.29, 0.17), (13, 13, 13), 0.038)
     rim = d["cup_rim"] / 2
-    end = rim - 0.09
-    # Tape pins 1.5 cm at each end. About 0.6 cm bends over the arm, one half in front and one behind.
     bend = 0.55
-    rise = sqrt((d["bridle"] / 2 - 1.5 - 0.6) ** 2 - (end - bend) ** 2)
-    base = notch - rise - d["cup_height"] + 0.45
+    end, rise = _handle(d, bend)
+    base = notch - rise - d["cup_height"] + d["hole_drop"]
     cups, sides = [], []
     for x in (-arm, arm):
         before = set(bpy.data.objects)
         cups.append(_cup("Paper cup", d, x, base, clear))
         ring = [(x + rim * cos(pi * i / 24), rim * sin(pi * i / 24), base + d["cup_height"]) for i in range(49)]
         _rod("Cup rim", ring, 0.11, edge)
-        end_z = base + d["cup_height"] - 0.45
+        end_z = base + d["cup_height"] - d["hole_drop"]
         # The handle straddles the arm, then turns the free cup a little toward the reader.
         fx, fy = -end * sin(radians(35)), -end * cos(radians(35))
         over = [(x, -bend, notch + 0.1), (x, 0, notch + 0.52), (x, bend, notch + 0.1)]
         _rod("Cup handle", [(x + fx, fy, end_z), *over, (x - fx, -fy, end_z)], 0.12, cord)
         for sign in (-1, 1):
-            spot = (x - sign * fx * 1.03, -sign * fy * 1.03, end_z - 0.6)
+            spot = (x - sign * fx * 1.03, -sign * fy * 1.03, end_z)
             tab = box("Tape tab", spot, (1.4, 0.12, 1.5), tape, 0.03)
             tab.rotation_euler.z = atan2(fy, fx) + pi / 2
+            out = [
+                (x - sign * fx * k, -sign * fy * k, end_z - low)
+                for k, low in ((1, 0), (1.14, 0), (1.3, 0.7), (1.26, 1.9))
+            ]
+            _rod("String end", out, 0.12, cord)
+            bpy.ops.mesh.primitive_uv_sphere_add(radius=d["knot"] / 2, location=out[1])
+            bpy.context.object.name = "Double knot"
+            bpy.context.object.data.materials.append(cord)
         box("Notch tape", (x, 0, notch + 0.58), (1.1, 1.3, 0.12), tape, 0.05)
         sides.append(set(bpy.data.objects) - before)
     eraser = material("Coral eraser", (0.81, 0.11, 0.15), (9, 9, 9), 0.008)

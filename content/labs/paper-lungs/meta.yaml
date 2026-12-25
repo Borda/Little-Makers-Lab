@@ -1,9 +1,9 @@
-version: v3.0
+version: v3.1
 model: paper-lungs
 views:
   preview: { position: [7, -52, 31], target: [-1, 0, 1], scale: 45, size: [1440, 720] }
   lab: { position: [4, -53, 29], target: [-1, 0, 1], scale: 46, size: [1440, 650] }
-minutes: 30
+minutes: 25–45
 age: 7–12
 next: bottle-diaphragm
 difficulty: medium

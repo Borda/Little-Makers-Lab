@@ -1,24 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
-  <title>Counting card with the 8 and 1 fields covered</title>
+  <title>Counting card with flaps closed over 8 and 1</title>
   <rect data-map="hide" x="1" y="1" width="718" height="298" rx="14" fill="#D8EAF2" stroke="#1F4E86" stroke-width="1"/>
-  <rect x="144" y="14" width="432" height="144" rx="2" fill="#FFE3AD"/>
-  <path d="M576 14V158H144V152.6H570.6V14Z" fill="#EFC98A"/>
-  <path d="M252 14V158" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M360 14V158" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M468 14V158" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <rect x="144" y="14" width="432" height="144" rx="2" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
-  <rect x="153" y="32" width="90" height="108" rx="1" fill="#D86745"/>
-  <path d="M243.0 32V140H153.0V134.6H237.6V32Z" fill="#BD5233"/>
-  <rect x="153" y="32" width="90" height="108" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
-  <text data-role="part" x="306" y="113.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="77.4">4</text>
-  <text data-role="part" x="414" y="113.9" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="77.4">2</text>
-  <rect x="477" y="32" width="90" height="108" rx="1" fill="#D86745"/>
-  <path d="M567.0 32V140H477.0V134.6H561.6V32Z" fill="#BD5233"/>
-  <rect x="477" y="32" width="90" height="108" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
-  <rect x="261" y="176" width="90" height="108" rx="1" fill="#D86745"/>
-  <path d="M351 176V284H261V278.6H345.6V176Z" fill="#BD5233"/>
-  <rect x="261" y="176" width="90" height="108" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
-  <rect x="369" y="176" width="90" height="108" rx="1" fill="#D86745"/>
-  <path d="M459 176V284H369V278.6H453.6V176Z" fill="#BD5233"/>
-  <rect x="369" y="176" width="90" height="108" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="156" y="152" width="408" height="136" rx="2" fill="#FFE3AD"/>
+  <path d="M564 152V288H156V282.05H558.05V152Z" fill="#EFC98A"/>
+  <path d="M258 152V288" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M360 152V288" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M462 152V288" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="156" y="152" width="408" height="136" rx="2" fill="none" stroke="#8F4A26" stroke-width="2.5"/>
+  <rect x="164.5" y="152" width="85" height="119" rx="1" fill="#D86745"/>
+  <path d="M249.5 152V271H164.5V265.9H244.4V152Z" fill="#BD5233"/>
+  <rect x="164.5" y="152" width="85" height="119" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="266.5" y="33" width="85" height="119" rx="1" fill="#D86745"/>
+  <path d="M351.5 33V152H266.5V146.9H346.4V33Z" fill="#BD5233"/>
+  <rect x="266.5" y="33" width="85" height="119" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="266.5" y="135" width="85" height="34" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.5"/>
+  <rect x="368.5" y="33" width="85" height="119" rx="1" fill="#D86745"/>
+  <path d="M453.5 33V152H368.5V146.9H448.4V33Z" fill="#BD5233"/>
+  <rect x="368.5" y="33" width="85" height="119" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <rect x="368.5" y="135" width="85" height="34" rx="0" fill="#FFDA38" stroke="#8A5A12" stroke-width="1.5"/>
+  <rect x="470.5" y="152" width="85" height="119" rx="1" fill="#D86745"/>
+  <path d="M555.5 152V271H470.5V265.9H550.4V152Z" fill="#BD5233"/>
+  <rect x="470.5" y="152" width="85" height="119" rx="1" fill="none" stroke="#9C2F22" stroke-width="2"/>
+  <text data-role="part" x="309" y="246.316" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="73.1">4</text>
+  <text data-role="part" x="411" y="246.316" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="73.1">2</text>
 </svg>

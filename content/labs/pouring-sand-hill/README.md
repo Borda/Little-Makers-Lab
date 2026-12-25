@@ -25,6 +25,7 @@ Run `make model pouring-sand-hill` from the repository root. The model derives b
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the table and the adult help. Redraw the walkthrough.
 - **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Mug mountain* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

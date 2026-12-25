@@ -25,6 +25,7 @@ Run `make model jumping-toy-lever` from the repository root. The board leans 11.
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify steps 3 and 4. Correct the English wording of the supplies. Redraw the walkthrough.
 - **v1.0** — Introduce *Soft toy springboard* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Science Learning Hub, What levers does your body use?](https://www.sciencelearn.org.nz/resources/1924-what-levers-does-your-body-use): "A lever is a rigid rod (usually a length of bone) that turns about a pivot (usually a joint)." Fetched 2026-12-24.

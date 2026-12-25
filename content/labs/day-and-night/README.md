@@ -38,6 +38,7 @@ The [Swiss Federal Office of Public Health](https://www.bag.admin.ch/en/light-li
 
 ## 📝 Changelog
 
+- **v4.1** — Correct the English wording of the supplies, the explanation, the adult help, the link to the next lab, the headings and step 4. Redraw the walkthrough.
 - **v4.0** — Add a simpler start and a link to *Pencil sundial*. Redraw the illustrations in the shared style. Revise the question, steps, supplies and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Day and night* and revise the trial instructions.
 - **v2.0** — Add a satellite pole-to-pole challenge and add checked-science sources.

@@ -2,6 +2,11 @@ base: [30, 20, 0.2]
 body: [6, 6, 4]
 wing: [9, 3, 0.04]
 folds: 3
+# The first 2 cm of each panel strip lie glued between the lid and the roof.
+root: 2
+roof: [6, 6, 0.04]
+# One strip 18 cm long is doubled into the aerial and its last 2 cm make the foot.
+aerial_strip: 18
 aerial: [1.5, 8, 0.08]
 foot: 2
 socket_x: 9

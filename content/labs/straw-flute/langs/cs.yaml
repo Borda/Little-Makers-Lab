@@ -3,25 +3,27 @@ question: 🔮 Odhadni – Které brčko zazpívá nejvyšší tón a které nej
 materials:
   - item: 🥤 3 čistá rovná brčka
     detail: stejně široká, od 17 cm
-  - item: 🟨 Lepicí páska
+  - item: 📦 Tenký karton
+    detail: 14 × 7 cm, třeba od cereálií
+  - item: 🟨 Lepicí páska a 🟩 lepidlo
 tools:
   - item: 📏 1 pravítko
     detail: aspoň 20 cm
   - item: ✏️ 1 tužka
-  - item: ✂️ Jedny nůžky pro dospělého
+  - item: ✂️ Jedny nůžky
 steps:
   - Vyznač na brčkách 7, 12 a 17 cm. 🧑 Dospělý je na značkách rovně ustřihne.
-  - Zalep každému brčku jeden konec. Otevřené konce srovnej podle pravítka a brčka slep. Tipni pořadí. Nejhlubší tón je 1, nejvyšší 3.
+  - Zalep každému brčku jeden konec. Přelož karton a vystřihni tělo. Brčka do něj přilep a zavři ho. Tipni pořadí. Nejhlubší tón je 1, nejvyšší 3.
   - Sedni si. Opři okraj brčka o spodní ret. Foukej jemně přes otvor, ne dovnitř. Točí se ti hlava? Odpočiň si.
   - Zahraj vlastní pozdrav. ✅ Pak porovnej brčka po dvou a zapiš pořadí tónů.
 rows: [Brčko, Můj tip, Pořadí tónu]
 variants: [7 cm, 12 cm, 17 cm]
 reason: Dech přes okraj rozechvěje vzduch v brčku. V krátkém se chvěje rychleji než v dlouhém, proto zní výš. Vyšel ti tip? Napouštěj vodu do vysoké sklenice. Vzduchu ubývá. Co slyšíš?
-help: Stříhejte vy a ukliďte odřezky. Každý má svou flétnu a hraje vsedě. Při závrati nebo když zvuk vadí, přestaňte.
+help: Brčka stříhejte vy a ukliďte odřezky. Každý má svou flétnu a hraje vsedě. Při závrati nebo když zvuk vadí, přestaňte.
 challenges:
   child: Pětkrát zahraj tajně vybrané brčko. Kolikrát ho kamarád poslepu uhodne?
   teen: Odměř 10 cm odřezku. 🧑 Dospělý stříhá. Zalep ho. Mezi které tóny patří?
-easier: Mladší dítě diriguje. Ukáže na brčko a ty ho zahraješ.
+easier: Vynech karton a brčka slep jen páskou. Mladší dítě ukazuje, ty hraješ.
 next: Vzduch zazpíval v brčku. Jak zazpívá v lahvi?
 how: 🛠️ Sestav flétnu
 why: 💡 Pochop výšku tónu
@@ -30,28 +32,36 @@ improve: 🚀 Vylepši flétnu
 gap: Délky brček
 construction:
   - [
-      "Vyznač tři délky",
-      "Přilož konec brčka k nule na pravítku. Tužkou udělej značku na 7 cm. Na druhém brčku ji udělej na 12 cm a na třetím na 17 cm.",
+      "Vyznač délky",
+      "Přilož konec brčka k nule na pravítku. Tužkou udělej značku na 7 cm. Na druhém brčku udělej značky na 12, 14 a 16 cm. Na třetím ji udělej na 17 cm.",
     ]
   - [
       "Zkrať brčka",
-      "🧑 Dospělý ustřihne brčka rovně na značkách a uklidí odřezky. Nejdelší odřezek si nech na pokus navíc. Kraje brček mají být kulaté, ne zmáčknuté.",
+      "🧑 Dospělý ustřihne brčka rovně na všech značkách a uklidí odřezky. Nech si dva kousky dlouhé 2 cm a nejdelší odřezek na pokus navíc. Kraje brček mají být kulaté a hladké, ne zmáčknuté.",
     ]
   - [
       "Zalep jeden konec",
       "Utrhni 3 cm pásky. Její střed přitiskni na otvor a konce přilep podél brčka. Boky obtoč dalšími 3 cm pásky. Foukni do otevřeného konce. Uniká dole vzduch? Přitiskni pásku. Stejně zalep i další dvě brčka.",
     ]
   - [
-      "Srovnej otevřené konce",
-      "Utrhni dva proužky pásky dlouhé jako tvůj ukazováček. Jeden polož 2 cm od pravítka lepem nahoru. Přilep na něj brčka od nejkratšího po nejdelší. Otevřené konce se dotýkají pravítka. Mezi brčky nech mezeru na jedno brčko.",
+      "Vystřihni tělo",
+      "Narýsuj na karton obdélník 14 × 7 cm a vystřihni ho. Přelož ho napůl potiskem dovnitř a otoč ohybem k sobě. Nahoře udělej značku 2 cm od levého rohu. Spoj ji čárou s pravým koncem ohybu. Stříhej po čáře přes obě vrstvy. Levý horní roh zaobli.",
     ]
   - [
-      "Slep flétnu",
-      "Druhý proužek polož lepem dolů přesně nad první. V mezerách přitiskni oba proužky k sobě. Zvedni flétnu. Drží všechna brčka a jsou nahoře otevřená?",
+      "Polož brčka",
+      "Rozlož karton potiskem nahoru. Pravítko polož 2 cm nalevo od něj. Nejdelší brčko dej 1 cm nad ohyb. Nad něj polož krátký kousek, střední brčko, druhý kousek a nejkratší brčko. Otevřené konce brček se dotýkají pravítka. Kousky začínají u okraje kartonu. Sraž řadu těsně k sobě.",
+    ]
+  - [
+      "Přilep řadu",
+      "Utrhni 6 cm pásky. Přilep ji přes všechna brčka a oba kousky. Konce pásky přitiskni na karton. Zatáhni jemně za každé brčko. Drží?",
+    ]
+  - [
+      "Zavři tělo",
+      "Natři lepidlem jen okraj kartonu nad nejkratším brčkem. Na brčka lepidlo nepatří. Přehni dolní polovinu přes brčka a okraje stiskni. Vrchní okraj skončí kousek před spodním. Utrhni 3 cm pásky. Půlku přilep zepředu na horní okraj, druhou půlku ohni přes hranu dozadu. Jsou otevřené konce čisté?",
     ]
   - [
       "Zahraj",
-      "Sedni si a drž flétnu svisle za nejdelší brčko. Okraj jednoho brčka opři o spodní ret. Udělej ze rtů malou štěrbinu a foukej jemně k protějšímu okraji. Zkoušej trochu naklánět brčko, až se ozve tón. Pak posuň ret k dalšímu.",
+      "Sedni si a drž flétnu svisle za nejdelší brčko pod kartonem. Okraj jednoho brčka opři o spodní ret. Udělej ze rtů malou štěrbinu a foukej jemně k protějšímu okraji. Zkoušej trochu naklánět brčko, až se ozve tón. Pak posuň ret k dalšímu.",
     ]
 checks:
   - ["Dole uniká vzduch", "Přitiskni pásku kolem dokola, nebo přidej další kousek."]

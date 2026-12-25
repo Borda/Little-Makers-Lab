@@ -1,23 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
-  <title>A pasta joint in its starting position with two loose stops</title>
-  <rect x="2" y="2" width="716" height="296" rx="6" fill="#FFFFFF" stroke="#4A6273" stroke-width="3"/>
-  <rect x="90" y="142" width="240" height="84" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
-  <rect x="91.5" y="208" width="237" height="16.5" rx="0" fill="#E3AE3C"/>
-  <path d="M93 205H327M93 184H327M93 163H327" fill="none" stroke="#C99630" stroke-width="1.4"/>
-  <rect x="105" y="94" width="72" height="186" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="2"/>
-  <text data-role="part" x="228" y="199.882" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44.1176">A</text>
-  <g transform="translate(360 226)">
-    <rect x="30" y="-84" width="240" height="84" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
-    <rect x="31.5" y="-18" width="237" height="16.5" rx="0" fill="#E3AE3C"/>
-    <path d="M33 -21H267M33 -42H267M33 -63H267" fill="none" stroke="#C99630" stroke-width="1.4"/>
-    <text data-role="part" x="162" y="-26.1176" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44.1176">B</text>
+  <title>Two pasta tubes joined like bones on a drawn finger, with a stop on each tube</title>
+  <rect data-map="hide" x="0" y="0" width="720" height="300" rx="0" fill="#2B5A78"/>
+  <rect x="107" y="7.6" width="505.6" height="284.4" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="2.5"/>
+  <path d="M107.0 228.8L423.0 228.8L428.0 228.5L432.9 227.8L437.6 226.5L442.3 224.7L446.7 222.4L450.9 219.7L454.7 216.6L458.2 213.1L461.3 209.3L464.0 205.1L466.3 200.7L468.1 196.0L469.4 191.3L470.1 186.4L470.4 181.4L470.1 176.4L469.4 171.5L468.1 166.8L466.3 162.1L464.0 157.7L461.3 153.5L458.2 149.7L454.7 146.2L450.9 143.1L446.7 140.4L442.3 138.1L437.6 136.3L432.9 135.0L428.0 134.3L423.0 134.0L107.0 134.0Z" fill="#F9CFC3" stroke="#153449" stroke-width="0"/>
+  <path d="M107.0 228.8L423.0 228.8L428.0 228.5L432.9 227.8L437.6 226.5L442.3 224.7L446.7 222.4L450.9 219.7L454.7 216.6L458.2 213.1L461.3 209.3L464.0 205.1L466.3 200.7L468.1 196.0L469.4 191.3L470.1 186.4L470.4 181.4L470.1 176.4L469.4 171.5L468.1 166.8L466.3 162.1L464.0 157.7L461.3 153.5L458.2 149.7L454.7 146.2L450.9 143.1L446.7 140.4L442.3 138.1L437.6 136.3L432.9 135.0L428.0 134.3L423.0 134.0L107.0 134.0" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M400.9 228.8L423.0 228.8L428.0 228.5L432.9 227.8L437.6 226.5L442.3 224.7L446.7 222.4L450.9 219.7L454.7 216.6L458.2 213.1L461.3 209.3Q434.1 209.2 400.9 228.8Z" fill="#FFFFFF" stroke="#153449" stroke-width="2.2"/>
+  <path d="M266.6 228.8L266.6 221.2M269.4 134.0L273.0 142.3M280.8 228.8L280.8 218.1M280.8 134.0L280.8 145.8M295.0 228.8L295.0 221.2M292.2 134.0L288.6 142.3" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <g transform="translate(138.6 213.0)">
+    <rect x="0" y="-44.24" width="126.4" height="44.24" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
+    <rect x="1.5" y="-9.5116" width="123.4" height="7.9632" rx="0" fill="#E3AE3C"/>
+    <path d="M3 -11.1H123.4M3 -22.1H123.4M3 -33.2H123.4" fill="none" stroke="#C99630" stroke-width="1.3"/>
+    <text data-role="part" x="64.464" y="-9.52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">A</text>
   </g>
-  <path d="M270 232L360 232L450 232" fill="none" stroke="#1F4E86" stroke-width="19.2"/>
-  <path d="M270 232L360 232L450 232" fill="none" stroke="#9CC7F0" stroke-width="15.2"/>
-  <rect x="210" y="40" width="120" height="48" rx="1.5" fill="#C98A5B" stroke="#8F4A26" stroke-width="2.5"/>
-  <rect x="211.5" y="79" width="117" height="8" rx="0" fill="#B07146"/>
-  <path d="M210 64h120" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <rect x="390" y="40" width="120" height="48" rx="1.5" fill="#C98A5B" stroke="#8F4A26" stroke-width="2.5"/>
-  <rect x="391.5" y="79" width="117" height="8" rx="0" fill="#B07146"/>
-  <path d="M390 64h120" fill="none" stroke="#8F4A26" stroke-width="2"/>
+  <g transform="translate(201.8 168.8)">
+    <rect x="0" y="-25.28" width="63.2" height="25.28" rx="1.5" fill="#C98A5B" stroke="#8F4A26" stroke-width="2.2"/>
+    <rect x="1.5" y="-5.056" width="60.2" height="3.5392" rx="0" fill="#B07146"/>
+    <path d="M0 -12.64h63.2" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+    <rect x="22.752" y="-28.28" width="17.38" height="50.56" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="1.8"/>
+  </g>
+  <rect x="146.5" y="145.06" width="34.76" height="88.48" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="2"/>
+  <g transform="translate(280.8 213.0) rotate(0)">
+    <g transform="translate(15.8 0)">
+      <rect x="0" y="-44.24" width="126.4" height="44.24" rx="2" fill="#F5C95A" stroke="#8A5A12" stroke-width="2.5"/>
+      <rect x="1.5" y="-9.5116" width="123.4" height="7.9632" rx="0" fill="#E3AE3C"/>
+      <path d="M3 -11.1H123.4M3 -22.1H123.4M3 -33.2H123.4" fill="none" stroke="#C99630" stroke-width="1.3"/>
+      <text data-role="part" x="73.312" y="-9.52" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">B</text>
+    </g>
+    <g transform="translate(15.8 -44.2)">
+      <rect x="0" y="-25.28" width="63.2" height="25.28" rx="1.5" fill="#C98A5B" stroke="#8F4A26" stroke-width="2.2"/>
+      <rect x="1.5" y="-5.056" width="60.2" height="3.5392" rx="0" fill="#B07146"/>
+      <path d="M0 -12.64h63.2" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+      <rect x="22.752" y="-28.28" width="17.38" height="50.56" rx="2" fill="#9CC7F0" stroke="#1F4E86" stroke-width="1.8"/>
+    </g>
+  </g>
+  <path d="M233.4 216.2L280.8 216.2L328.2 216.2" fill="none" stroke="#1F4E86" stroke-width="10.112"/>
+  <path d="M233.4 216.2L280.8 216.2L328.2 216.2" fill="none" stroke="#9CC7F0" stroke-width="6.112"/>
 </svg>

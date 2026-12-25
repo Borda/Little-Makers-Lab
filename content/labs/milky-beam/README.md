@@ -21,6 +21,7 @@ Look from the side while you add milk to the same container of water. Test indoo
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 2 and 3. Correct the English wording of the supplies. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Looking through fog*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Beam in milky water* and revise the trial instructions.
 - **v1.2** — Add checked-science sources explaining why milk scatters light.

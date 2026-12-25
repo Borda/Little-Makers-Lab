@@ -1,30 +1,55 @@
 title: Adding the scores of two dice
 question: 🔮 Predict – Which total comes up most?
 materials:
-  - item: 📄 1 sheet of A4 paper
-    alternative: scrap paper
+  - item: 📦 Stiff cardboard
+    detail: 39 × 35 cm
+  - item: 🧢 12 bottle caps
+    detail: 28 mm, 1 in another colour
+  - item: 🟨 A bit of tape and 📄 paper
 tools:
   - item: 🧱 2 dice
     detail: six sides each, ideally two colours
   - item: 🍽️ 1 rimmed tray
     alternative: box lid
-  - item: ✏️ Pencil
+  - item: ✂️ Scissors, ✏️ pencil and 🖊️ marker
 steps:
-  - Write the numbers 2 to 12 in a column. Circle the total you think will win. It is your racer.
-  - Roll both dice into the tray. Did one land outside or tilted? Roll both again.
-  - Add the dots on the top faces. Make one mark next to that total. Keep rolling the same dice.
-  - ✅ Stop after the 12th mark. Write the leading total and its marks. In a tie, write them all. Go on to 24 and 36.
-rows: [Total marks, Leading total, Its tally]
+  - 🧑 An adult cuts out the board. Draw the track. Stand racers 2 to 12 and the star on the start.
+  - Which total do you think will win? Mark that racer with tape.
+  - Roll both dice into the tray. Is one tilted? Roll both again. Add the dots on top. That racer and the star move up one line.
+  - ✅ The star counts rolls. Stop at line 12. Write who leads and on which line. In a tie, write all. Move only the star back. Play on to 24 and 36.
+rows: [Rolls so far, Leading total, Its line]
 variants: ["12", "24", "36"]
 reason: Did your racer lead? Every pair in the picture comes up equally often. More pairs make 7 than make 12, so 7 comes up more often. In a short set another total can still win. The same happens in board games with two dice.
-help: Help with the first few sums. Keep small dice out of reach of small children.
+help: Cut the board and strips. Help with the first sums. Keep dice and caps away from small children.
 challenges:
   child: Find all the pairs that make 5. Count 1 + 4 and 4 + 1 separately. How far is that from the pairs for 7?
-  teen: Instead of adding, take the smaller number from the larger. Which difference will lead? Guess, then roll 36 times.
+  teen: Instead of adding, take the smaller number from the larger. Which difference will lead? Guess, then tally 36 rolls on paper.
 easier: Roll just one die and make marks for the numbers 1 to 6.
 next: You can count pairs now. Which die beats which?
-how: 🛠️ Set up your tally
+how: 🛠️ Build the race
 why: 💡 Understand the totals
 test: 🧪 Roll and add
 improve: 🚀 Compare more pairs
 gap: Two dice, one total
+construction:
+  - [
+      "Get the parts ready",
+      "🧑 An adult cuts the cardboard along the red lines. This makes a board, 39 × 30 cm, and two strips. Meanwhile, write the numbers 2 to 12 on the caps with the marker. Draw a star on the cap in another colour.",
+    ]
+  - [
+      "Trace the strips",
+      "Lay the narrower strip along the top edge of the board and trace its lower side. Move it down to the line and go on until you have 13 lines. Move the wider strip from left to right and draw 12 lanes. Always stop at the lowest line. That is the start.",
+    ]
+  - [
+      "Number the track",
+      "Write the numbers 2 to 12 below the lanes and a star below the last one. On the left, number the lines above the start 1 to 12. Stand each cap on its lane with its middle on the start.",
+    ]
+checks:
+  - [
+      "A racer stands between two lines",
+      "Move the middle of the cap to the nearer line. To check, add up the line numbers of all the racers. They should make the number of rolls.",
+    ]
+  - [
+      "A die leans on the rim",
+      "This roll does not count, and neither does one with a die outside. Nobody moves. Roll both again.",
+    ]

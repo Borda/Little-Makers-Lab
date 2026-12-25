@@ -1,24 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226" stroke-linecap="round" stroke-linejoin="round">
-  <title>Glue the sheet on cardboard and cut out the bed and the scale</title>
-  <rect x="12" y="14" width="138" height="92" rx="0" fill="#E8BE84" stroke="#8F4A26" stroke-width="2.6"/>
-  <path d="M13.5 104.5H148.5V18" fill="none" stroke="#D3A263" stroke-width="3"/>
-  <path d="M12.0 37.0L20.4 37.0M26.4 37.0L34.8 37.0M40.8 37.0L49.2 37.0M55.2 37.0L63.6 37.0M69.6 37.0L78.0 37.0M84.0 37.0L92.4 37.0M98.4 37.0L106.8 37.0M112.8 37.0L121.2 37.0M127.2 37.0L135.6 37.0M141.6 37.0L150.0 37.0" fill="none" stroke="#153449" stroke-width="2" stroke-linecap="butt"/>
-  <g data-role="dimension">
-    <path d="M52 14L52 37M58 14L46 14M58 37L46 37" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="62" y="34" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">25 mm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M12 118L150 118M12 112L12 124M150 112L150 124" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="81" y="146" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">15 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M162 14L162 106M168 14L156 14M168 106L156 106" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="170" y="70" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="24">10 cm</text>
-  </g>
-  <rect x="279" y="120.4" width="99.36" height="96.6" rx="0" fill="#E8BE84" stroke="#8F4A26" stroke-width="2.2"/>
-  <rect x="276" y="117.4" width="99.36" height="96.6" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.4"/>
-  <path d="M276.0 191.0H368.0M368.0 191.0L354.2 191.0M367.6 183.0L358.5 183.8M366.6 175.0L353.0 177.4M364.9 167.2L356.0 169.6M362.5 159.5L349.5 164.3M359.4 152.1L351.0 156.0M355.7 145.0L343.7 151.9M351.4 138.2L343.8 143.5M346.5 131.9L335.9 140.7M341.1 125.9L334.5 132.5" fill="none" stroke="#153449" stroke-width="1"/>
-  <g data-symbol="actions/glue" transform="translate(236 168) scale(0.9 0.9)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 216" stroke-linecap="round" stroke-linejoin="round">
+  <title>Glue the template to thin card and cut out the scale, the double holder, the windows and the lamps</title>
+  <rect x="8" y="8" width="147.84" height="186.48" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="12" y="12" width="142.8" height="180.6" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.4"/>
+  <rect x="14" y="15" width="88.9056" height="86.436" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M96.3 80.9L84.0 80.9M96.0 73.7L88.6 74.3M95.1 66.6L82.9 68.7M93.5 59.6L86.4 61.5M91.4 52.7L79.8 56.9M88.6 46.1L81.9 49.2M85.3 39.7L74.6 45.9M81.4 33.6L75.4 37.9M77.1 27.9L67.6 35.9M72.2 22.6L67.0 27.9" fill="none" stroke="#153449" stroke-width="1.4"/>
+  <path d="M14 80.9H102.9" fill="none" stroke="#1C62A4" stroke-width="2.6"/>
+  <rect x="14" y="15" width="88.9056" height="86.436" rx="0" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <rect x="20" y="108" width="126" height="25.2" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="74.6" y="108" width="16.8" height="25.2" rx="0" fill="#BFE8C4"/>
+  <path d="M27.60 108.00L27.60 113.82M27.60 117.69L27.60 123.51M27.60 127.38L27.60 133.20M43.50 108.00L43.50 113.82M43.50 117.69L43.50 123.51M43.50 127.38L43.50 133.20M58.60 108.00L58.60 113.82M58.60 117.69L58.60 123.51M58.60 127.38L58.60 133.20M74.60 108.00L74.60 113.82M74.60 117.69L74.60 123.51M74.60 127.38L74.60 133.20M91.40 108.00L91.40 113.82M91.40 117.69L91.40 123.51M91.40 127.38L91.40 133.20M107.40 108.00L107.40 113.82M107.40 117.69L107.40 123.51M107.40 127.38L107.40 133.20M122.50 108.00L122.50 113.82M122.50 117.69L122.50 123.51M122.50 127.38L122.50 133.20M138.40 108.00L138.40 113.82M138.40 117.69L138.40 123.51M138.40 127.38L138.40 133.20" fill="none" stroke="#153449" stroke-width="1.8" stroke-linecap="butt"/>
+  <rect x="20" y="108" width="126" height="25.2" rx="0" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <rect x="13.6" y="140" width="141.12" height="33.6" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="17.8" y="144.2" width="22.68" height="25.2" rx="2" fill="#BFE3F1" stroke="#4A6273" stroke-width="1.4"/>
+  <rect x="49.72" y="144.2" width="68.88" height="25.2" rx="2" fill="#BFE3F1" stroke="#4A6273" stroke-width="1.4"/>
+  <rect x="127.84" y="144.2" width="22.68" height="25.2" rx="2" fill="#BFE3F1" stroke="#4A6273" stroke-width="1.4"/>
+  <path d="M44.70 140.00L44.70 145.60M44.70 149.33L44.70 154.93M44.70 158.67L44.70 164.27M44.70 168.00L44.70 173.60M123.60 140.00L123.60 145.60M123.60 149.33L123.60 154.93M123.60 158.67L123.60 164.27M123.60 168.00L123.60 173.60" fill="none" stroke="#153449" stroke-width="1.8" stroke-linecap="butt"/>
+  <rect x="43.92" y="177" width="78.96" height="12.6" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="66.6" y="179.52" width="33.6" height="7.56" rx="1" fill="#153449"/>
+  <circle cx="52.32" cy="183.3" r="4.2" fill="#FFD45E" stroke="#8A5A12" stroke-width="1.2"/>
+  <circle cx="114.48" cy="183.3" r="4.2" fill="#FFD45E" stroke="#8A5A12" stroke-width="1.2"/>
+  <g data-symbol="actions/glue" transform="translate(186 32) scale(0.8 0.8)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <g>
 <path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
@@ -31,7 +32,7 @@
 </g>
 <!-- end actions/glue -->
   </g>
-  <g data-symbol="actions/cut" transform="translate(176 188) scale(0.95 0.95)">
+  <g data-symbol="actions/cut" transform="translate(300 40) scale(0.85 0.85)">
 <g transform="translate(-76 -32)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g>
 <path d="M-9 -4H38.5Q38.8 -1.8 35.500 -.6Q26 3.200 14 4.500H-9Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7" transform="translate(41 32) rotate(24)"/>
@@ -54,5 +55,17 @@
 <circle cx="41" cy="32" r="3.2" fill="#FAC151" stroke="#8A5A12" stroke-width="1.7"/>
 </g>
 <!-- end actions/cut -->
+  </g>
+  <rect x="196" y="122" width="195" height="39" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <rect x="280.5" y="122" width="26" height="39" rx="0" fill="#BFE8C4"/>
+  <path d="M207.70 122.00L207.70 128.50M207.70 132.83L207.70 139.33M207.70 143.67L207.70 150.17M207.70 154.50L207.70 161.00M232.40 122.00L232.40 128.50M232.40 132.83L232.40 139.33M232.40 143.67L232.40 150.17M232.40 154.50L232.40 161.00M255.80 122.00L255.80 128.50M255.80 132.83L255.80 139.33M255.80 143.67L255.80 150.17M255.80 154.50L255.80 161.00M280.50 122.00L280.50 128.50M280.50 132.83L280.50 139.33M280.50 143.67L280.50 150.17M280.50 154.50L280.50 161.00M306.50 122.00L306.50 128.50M306.50 132.83L306.50 139.33M306.50 143.67L306.50 150.17M306.50 154.50L306.50 161.00M331.20 122.00L331.20 128.50M331.20 132.83L331.20 139.33M331.20 143.67L331.20 150.17M331.20 154.50L331.20 161.00M354.60 122.00L354.60 128.50M354.60 132.83L354.60 139.33M354.60 143.67L354.60 150.17M354.60 154.50L354.60 161.00M379.30 122.00L379.30 128.50M379.30 132.83L379.30 139.33M379.30 143.67L379.30 150.17M379.30 154.50L379.30 161.00" fill="none" stroke="#153449" stroke-width="1.8" stroke-linecap="butt"/>
+  <rect x="196" y="122" width="195" height="39" rx="0" fill="none" stroke="#4A6273" stroke-width="2"/>
+  <g data-role="dimension">
+    <path d="M196 178L391 178M196 172L196 184M391 172L391 184" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="294" y="206" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">15 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M184 122L184 161M190 122L178 122M190 161L178 161" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="178" y="110" text-anchor="start" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">3 cm</text>
   </g>
 </svg>

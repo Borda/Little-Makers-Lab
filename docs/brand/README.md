@@ -351,7 +351,7 @@ For example, a front view of a van can show a wheel lifting off a board. Its sol
 
 ![A blue ring isolates the pin on the faded car. Two lines lead to the enlarged pin passing through the elastic loop.](../../content/labs/rubber-band-car/drawings/elastic-loop.svg)
 
-In step 10 of the car guide, the rear notch and wheels orient the reader. The ring marks the pin beside the front wheels. The enlargement shows the pin passing through the loop, and the wavy lines show where the cardboard and band continue. Use this same treatment for [measured clearances](../../content/labs/rubber-band-car/drawings/wheel-spacing.svg) and [generated views](../../content/labs/rubber-band-car/scripts/car_parts.py) such as steps 11 and 12.
+In step 13 of the car guide, the rear notch and wheels orient the reader. The ring marks the pin beside the front wheels. The enlargement shows the pin passing through the loop, and the wavy lines show where the cardboard and band continue. Use this same treatment for [measured clearances](../../content/labs/rubber-band-car/drawings/wheel-spacing.svg) and [generated views](../../content/labs/rubber-band-car/scripts/car_parts.py) such as steps 14 and 15.
 
 ## 🖨️ Proof before reusing a layout
 

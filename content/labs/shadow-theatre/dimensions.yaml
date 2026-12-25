@@ -1,14 +1,22 @@
-# Centimetres. Measure from the flat centre of the standing screen.
+# Centimetres. The cereal box stands on its long narrow side. Measure distances from the paper inside its front.
+box_length: 30
+box_height: 20
+box_depth: 7
+box_card: 0.05
+# Smaller and larger fronts that the same paper still covers.
+box_range: [[28, 19], [31, 21]]
 sheet_width: 29.7
 sheet_height: 21
-# A child's palm sets the fold, so 5 to 8 also have to fit the shadow.
-fold: 6
-fold_range: [5, 8]
 toy_distance: 8
 toy_height: 10
 ruler_length: 30
+# The ruler's width sets the frame of the window and the two paper strips.
 ruler_width: 3
 ruler_thickness: 0.2
+gable_shoulder: 9
 lens_distance: 30
 torch_length: 12
 torch_radius: 1.8
+# The folded sheet of the simpler start.
+fold: 6
+fold_range: [5, 8]

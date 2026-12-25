@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: punched-card
 views:
-  preview: { position: [-2, -16, 44], target: [0, 0, 0], scale: 30, size: [1440, 880] }
-  lab: { position: [1, -12, 42], target: [0, 0, 0], scale: 32, size: [1440, 740] }
-minutes: 30
+  preview: { position: [-15, -46, 21], target: [0, 0, 8.6], scale: 36, size: [1440, 880] }
+  lab: { position: [-15, -46, 21], target: [0, 0, 8.6], scale: 42, size: [1440, 740] }
+minutes: 30–65
 age: 7–12
 next: encoded-picture
 difficulty: medium

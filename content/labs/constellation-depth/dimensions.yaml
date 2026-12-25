@@ -1,17 +1,23 @@
-# Centimetres. A card stands on four cardboard tubes taped to its underside, and five paper stars hang from it.
-# hang_near and hang_far are the free thread from the underside to the top of a ball.
-card_width: 38
-card_depth: 22
-card_thickness: 0.4
-tube_radius: 2.2
-tube_height: 10
-tube_x: 16.8
-tube_y: [4, 16]
+# Centimetres. A parcel box lies on its side with its opening towards the child. Five paper stars hang through its roof.
+# star_low and star_high reach from the floor of the box to the underside of a star.
+box_width: 40
+box_depth: 20
+box_height: 30
+box_wall: 0.4
+flap: 15
+flap_turn: 45
+# Other boxes that must give the same views: narrowest and widest, shallowest and deepest, lowest and highest.
+box_widths: [34, 50]
+box_depths: [18, 30]
+box_heights: [20, 35]
 rows: [4, 10, 16]
-hang_near: 6
-hang_far: 2
+star_low: 6
+star_high: 12
 star_radius: 1.25
+thread_length: 40
 thread_radius: 0.09
+thread_in_ball: 3
+hole_radius: 0.15
 tape_square: 2
 eye_distance: 30
 eye_height: 10

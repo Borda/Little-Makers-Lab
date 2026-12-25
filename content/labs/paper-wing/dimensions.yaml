@@ -1,13 +1,26 @@
-# Centimetres. The books lie at the table edge and the wing sticks out past it.
-wing_length: 18
+# Centimetres. The carton lies along the table edge and the wing sticks out past it.
+wing_length: 22
 wing_chord: 6
-grip_depth: 3
+free_length: 15
 wing_droop: 2
 paper_thickness: 0.025
+body_length: 20
+body_height: 9
+body_depth: 6
+slit_height: 4
+slit_from_nose: 7
+cap_diameter: 3.4
+cap_length: 1.6
+fin_width: 6
+fin_height: 6
+fin_foot: 1
+window_length: 10
+window_height: 2
+ballast_depth: 1.7
 book_length: 21
 book_width: 15
 book_thickness: 2
-prop_overlap: 3
+prop_overlap: 8
 mark_distance: 20
 fan_length: 20
 fan_width: 15

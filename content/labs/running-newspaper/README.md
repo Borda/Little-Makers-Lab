@@ -21,6 +21,7 @@ Run `make model running-newspaper` from the repository root. The model checks th
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Running newspaper* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [NASA Glenn Research Center, What is drag?](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-drag/): "There must be motion between the object and the fluid. If there is no motion, there is no drag." Fetched 2026-12-24.

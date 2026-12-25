@@ -6,7 +6,13 @@ card: 0.05
 # Each arm strip is 2 + 9 + 2 cm. Both tabs fold down.
 arm_length: 9
 tab: 2
-strip_width: 5
+arm_width: 2.8
+# The light half doubles the arm and leaves 2 mm free at each fold.
+stiffener: 8.6
+shelf_width: 5
+# A patch is wider than the tab below it and ends 1 mm under the fold.
+patch: [5, 1.8]
+patch_gap: 0.1
 box_folds: [5, 11]
 shelf_folds: [2, 8]
 # The shelf strip is 8 + 4 + 5 + 3 cm. The flap ends in the corner under the deck.
@@ -19,5 +25,5 @@ book: [13, 17, 3]
 # The books stay behind a line on the table.
 book_line: 7
 stacks: [0, 1, 2]
-# The oldest group moves the upper tab on the box down by this much.
+# A tab glued this much too low makes the shelf lean, as the first fault shows.
 lowered: 2

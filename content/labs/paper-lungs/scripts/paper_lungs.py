@@ -1,18 +1,20 @@
 """Build the paper-lung pouch and the hand-operated bag bellows.
 
-Purpose: Check the air conduit and show the two bag shapes on the same worktop.
+Purpose: Check the air conduit with its two card collars and show the two bag shapes on the same worktop.
 Scope: Read centimetres from the prepared out/geometry.json. The three pairs of bag heights are display geometry.
     The meshes do not predict the pressure, airflow, seam leakage or paper stiffness.
 Usage: Run make model paper-lungs or make render paper-lungs at the repository root.
 Outputs: Populate the shared Blender scene with the starting arrangement, a full bellows and flat lungs. Report the fit of each connection
     and the silhouette at each stroke before saving the preview.
-Failure: Raise ValueError when bag sizes, the conduit or the contact with the worktop are inconsistent.
+Failure: Raise ValueError when bag sizes, the conduit, the collars or the contact with the worktop are
+    inconsistent.
 Used by: The lab builder and its illustrated opening workflow.
 """
 
-from math import cos, isclose, pi, sin
+from math import asin, cos, isclose, pi, sin, sqrt
 
 import bpy
+from geometry import mesh_object
 from studio import box, dimensions, light, material
 
 
@@ -92,6 +94,107 @@ def _lung_marks(edge, width, depth, height):
     curve.materials.append(ink)
 
 
+def _ridge(y: float, radius: float, pinch: float) -> float:
+    """Return how far the pressed card stands off the middle plane at a distance from the straw.
+
+    The card follows the straw up to the tangent and then runs straight down to the pinch line.
+
+    Args:
+        y: Distance from the straw axis, across the straw.
+        radius: Outer radius of the straw.
+        pinch: Distance where the two halves of the card meet.
+
+    Returns:
+        Height above the middle plane in centimetres.
+
+    Examples:
+        >>> _ridge(0, 0.3, 0.6)
+        0.3
+        >>> _ridge(2, 0.3, 0.6)
+        0.0
+    """
+    y, touch = abs(y), radius**2 / pinch
+    if y <= touch:
+        return sqrt(radius**2 - y**2)
+    return max(0.0, (pinch - y) * radius / sqrt(pinch**2 - radius**2))
+
+
+def _collar(name: str, start: float, d: dict, finish: bpy.types.Material) -> None:
+    """Fold one card strip round the straw and check its wings, keeping the straw in the middle of each half.
+
+    Args:
+        name: Blender object name.
+        start: Lower edge of the collar along the straw.
+        d: Lab dimensions in centimetres.
+        finish: Material for the thin card.
+
+    Raises:
+        ValueError: If a wing is too narrow to hold glue and tape.
+
+    Examples:
+        >>> _collar("Bellows collar", -3, d, card)  # doctest: +SKIP
+    """
+    width, strip = d["collar"]
+    radius, pinch, t = d["straw_diameter"] / 2, d["collar_pinch"], d["card_thickness"]
+    # Going over the straw uses up a little of each half.
+    over = 2 * (sqrt(pinch**2 - radius**2) + radius * asin(radius / pinch)) - 2 * pinch
+    half = (strip / 2 - over) / 2
+    if half - pinch < 1.5:
+        raise ValueError("Each wing of the collar needs at least 1.5 cm for glue and tape")
+    count = 80
+    rows = [-half + 2 * half * i / count for i in range(count + 1)]
+    outline = [(y, radius + t + _ridge(y, radius, pinch)) for y in rows]
+    outline += [(y, max(0.0, radius - t - _ridge(y, radius, pinch))) for y in reversed(rows)]
+    total = len(outline)
+    vertices = [(x, y, z) for x in (start, start + width) for y, z in outline]
+    faces = [(i, (i + 1) % total, total + (i + 1) % total, total + i) for i in range(total)]
+    faces += [(i, i + 1, total - 2 - i, total - 1 - i) for i in range(count)]
+    faces += [(total + i, 2 * total - 1 - i, 2 * total - 2 - i, total + i + 1) for i in range(count)]
+    mesh_object(name, vertices, faces, finish)
+    print(f"{name}: {2 * half:.2f} cm across, wings {half - pinch:.2f} cm flat on each side of the straw")
+
+
+def _mouth_tape(name: str, side: int, size: tuple, height: float, d: dict, reach: float, finish: tuple) -> None:
+    """Lay one tape strip half on the collar and half on the bag, following whichever stands higher.
+
+    Args:
+        name: Blender object name.
+        side: Minus one for the bellows, one for the paper lungs.
+        size: Bag depth across the straw and length along it.
+        height: Highest point of the bag in this view.
+        d: Lab dimensions in centimetres.
+        reach: Half length of the tape across the straw.
+        finish: Tape material.
+
+    Examples:
+        >>> _mouth_tape("Tape", 1, (12, 16), 0.8, d, 6, tape)  # doctest: +SKIP
+    """
+    depth, length = size
+    radius, pinch, t = d["straw_diameter"] / 2, d["collar_pinch"], d["card_thickness"]
+    wing = d["collar"][1] / 4
+    edge = side * (d["straw_length"] / 2 - d["insertion"])
+    columns, rows = 20, 120
+    vertices = []
+    for col in range(columns + 1):
+        along = d["tape_width"] * (col / columns - 0.5)
+        u = max(0.0, along / length)
+        for row in range(rows + 1):
+            y = -reach + 2 * reach * row / rows
+            # Beyond the wings the strip slopes down to the bag lying on the table.
+            card = max(0.03, (radius + t) * min(1.0, max(0.0, wing + 1 - abs(y)))) + _ridge(y, radius, pinch)
+            dome = sin(pi * u) * sin(pi * min(1.0, max(0.0, y / depth + 0.5)))
+            lip = 2 * radius * max(0, 1 - u * 5) * max(0, 1 - abs(y / depth) * 8)
+            bag = lip + (height - 0.03) * dome + 0.03 if along >= 0 else 0.0
+            vertices.append((edge + side * along, y, max(card, bag) + 0.05))
+    stride = rows + 1
+    faces = [
+        (i, i + 1, i + stride + 1, i + stride)
+        for col in range(columns)
+        for i in range(col * stride, col * stride + rows)
+    ]
+    mesh_object(name, vertices, faces, finish)
+
+
 def assemble() -> None:
     """Check all three stroke shapes and leave the starting arrangement on the worktop."""
     d = dimensions()
@@ -100,6 +203,9 @@ def assemble() -> None:
     gap = length - 2 * insertion
     if not 0.06 < radius < insertion / 2 < gap / 2:
         raise ValueError("Each end of the tube needs room for a sleeve of tape")
+    bare = gap - 2 * d["collar"][0]
+    if bare < 1:
+        raise ValueError("Leave at least 1 cm of bare straw between the collars")
 
     cream = material("Cream thin paper", (0.90, 0.82, 0.66), (18, 24, 19), 0.015)
     green = material("Mint zip bag", (0.10, 0.50, 0.42), (10, 11, 18), 0.003, 0.31)
@@ -146,12 +252,13 @@ def assemble() -> None:
         print(f"Stroke {press}: meshes {bellows_height:g} cm / {paper_height:g} cm, {insertion:g} cm straw overlap")
     paper_depth, paper_width = d["paper_bag"]
     _lung_marks(gap / 2, paper_width, paper_depth, d["paper_heights"][0])
-    for side in (-1, 1):
-        center = side * (gap / 2 + insertion / 4)
-        box("Tape at bag neck", (center, 0, radius), (insertion, 2.4, 2 * radius + 0.12), tape, 0.11)
-    mouth = gap / 2 + insertion / 4
-    for height in (0.03, 0.22):
-        box("Tape across the paper mouth", (mouth, 0, height), (insertion, paper_depth + 0.2, 0.05), tape, 0.01)
+    card = material("Thin brown card", (0.55, 0.33, 0.15), (16, 16, 16), 0.008)
+    _collar("Bellows collar", -gap / 2, d, card)
+    _collar("Paper collar", gap / 2 - d["collar"][0], d, card)
+    print(f"Collars start {insertion:g} cm from each end and leave {bare:g} cm of bare straw between them")
+    wing = d["collar"][1] / 4
+    _mouth_tape("Tape on the bellows", -1, d["bellows"], d["bellows_heights"][0], d, wing + 0.8, tape)
+    _mouth_tape("Tape across the paper mouth", 1, d["paper_bag"], d["paper_heights"][0], d, paper_depth / 2, tape)
     for offset in (0.40, 0.68):
         box(
             "Zip track",

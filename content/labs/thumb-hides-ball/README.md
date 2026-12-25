@@ -22,6 +22,7 @@ Run `make model thumb-hides-ball` from the repository root. The model compares t
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Thumb hides ball* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: How Is the Sun Completely Blocked in an Eclipse?, NASA Space Place. <https://spaceplace.nasa.gov/total-solar-eclipse/en/>. "When objects are closer to us, they appear to be bigger than objects that are far away." Fetched 2026-12-24.

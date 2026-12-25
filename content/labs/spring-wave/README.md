@@ -6,7 +6,7 @@ Ages 7–12 with an adult at the far end, about 20 minutes on a smooth floor. Wh
 
 - The [University of Colorado Boulder wave lesson](https://atoc.colorado.edu/~fasullo/1060/resources/waves.html) explains compression as motion along the spring. [Idaho State University's demonstration](https://www.isu.edu/physics/outreach/physics-class-demos/oscillation-and-wave-demonstrations/wave-pulse-on-a-slinky/) uses a bench or floor. The single-coil marker adapts the [University of Washington wave demonstrations](https://phys-office.phys.washington.edu/lectdemo/catalog.aspx), which use paper to make coil motion easier to see.
 - Use an undamaged plastic toy spring, with an adult holding the other end. The child and the adult swap places for the run from the right. Clear the smooth indoor floor and stop if a grip slips or the toy needs force to reach the marks. Keep fingertips outside the coils and release the tension slowly at the end. See the [ASNT Foundation's activity setup and precautions](https://foundation.asnt.org/resources/education/ndt-classroom-experiments/slinky-experiment) for tabletop spring handling.
-- The bunch crosses the spring in a moment, so the child lets go twice from each side and watches one thing at a time. Friction on the floor weakens the bunch. The troubleshooting panel moves the test off a carpet or one end mark 20 cm further away. Both remedies are design choices that await a physical trial.
+- The bunch crosses the spring in a moment, so the child lets go twice from each side and watches one thing at a time. Friction on the floor weakens the bunch. The troubleshooting panel moves the test off a carpet or one end mark 20 cm further away, then puts the third mark back under the taped coil, because the middle of the spring has moved too. Both remedies are design choices that await a physical trial.
 - Borrow the toy and reuse a little paper tape. Estimated materials CZK 0–10 and tools CZK 0 if borrowed or owned. The three pictures beside the explanation are an equipment-free fallback. They are an explanatory sketch without timing measurements.
 
 ## 📐 Proof
@@ -27,6 +27,7 @@ Ages 7–12 with an adult at the far end, about 20 minutes on a smooth floor. Wh
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the troubleshooting. Correct the English wording of the adult help, the challenges and step 3.
 - **v3.0** — Add a simpler start and a link to *Waves on a rope*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Sound wave in a spring* and revise the trial instructions.
 - **v1.2** — Update the source for compression along the spring.

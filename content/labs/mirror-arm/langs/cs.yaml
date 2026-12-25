@@ -2,14 +2,16 @@ title: Zrcadlové rameno
 question: 🔮 Odhadni – Stlačíš paži A o 15° dolů. Co udělá paže B?
 materials:
   - item: 📦 Krabice od bot 30 × 18 × 11 cm
-  - item: 📦 Tuhý karton A4, 🟨 páska
+  - item: 📦 Tuhý a tenký karton A4, 🟨 páska
   - item: 🔩 12 spojek s nožkami přes 2 cm, 🥤 brčko
-  - item: 📄 Šablona (volitelná), 💧 studená voda
+  - item: 📄 Šablona nebo papír A4
+  - item: 💧 Studená voda
 tools:
   - item: 🧴 4 stejné stříkačky 10 ml bez jehly
   - item: 🌀 Těsné hadičky 40 a 60 cm, 📏 úhloměr
   - item: 🍽️ Velký tác, 🥣 miska, 📚 těžká kniha
   - item: 📏 Pravítko, ✂️ nůžky, ✏️ tužka, 🪛 šídlo
+  - item: 🖊️ Tlustý fix na obličej
 steps:
   - Postav ramena podle návodu. Obě stříkačky A nastav na 5 ml. Na stupnice nakresli start.
   - Tipni si pohyb B. Drž krabici a stlač paži A o 15°. Kam a o kolik se hnula paže B?
@@ -31,11 +33,11 @@ gap: Vede rameno
 construction:
   - [
       "Vystřihni díly",
-      "Z kartonu vystřihni 2 paže 200 × 20 mm, 2 předloktí do L vysoká 45 mm, 4 proužky a 4 ouška. Všechny jsou široké 20 mm. Křížky dej podle obrázku doprostřed šířky. Na oušku nakresli ohyb 15 mm od kraje a křížek 10 mm za ním. Máš šablonu? Jen díly obkresli a přenes křížky.",
+      "Z tuhého kartonu vystřihni 2 paže 200 × 20 mm a 2 předloktí do L, 90 × 45 mm, obě ramena L široká 20 mm. Na konci každého předloktí vystřihni mezi prsty mezeru 8 × 18 mm. Z tenkého kartonu vystřihni 4 sedla 73 × 48 mm a 4 ouška 40 × 20 mm. Podle obrázku nakresli ohyby a křížky. Na předloktí jsou 10 mm od krajů, na oušku 10 mm od ohybu. Máš šablonu? Díly obkresli a křížky propíchni tužkou.",
     ]
   - [
       "Označ krabici",
-      "Postav krabici na delší bok, dnem k sobě. Nahoře vlevo i vpravo nakresli dva křížky podle obrázku. Napiš A a B. 🧑 Dospělý propíchne šídlem křížky na krabici i na dílech. Projde každou dírkou spojka?",
+      "Postav krabici na delší bok, dnem k sobě. Nahoře vlevo i vpravo nakresli dva křížky podle obrázku. Fixem napiš A a B a mezi ně nakresli obličej robota. 🧑 Dospělý propíchne šídlem křížky na krabici i na dílech. Projde každou dírkou spojka?",
     ]
   - [
       "Spoj paži s krabicí",
@@ -43,35 +45,42 @@ construction:
     ]
   - [
       "Přidej předloktí",
-      "Zepředu nasaď stupnici, paži a vzadu předloktí. Krátká část L míří nahoru, dlouhá ven z krabice. Nožky rozevři volně a přelep. Ocásek stupnice přilep podél paže. Na A je všechno zrcadlově. Kývnou se oba lokty volně?",
+      "Zepředu nasaď stupnici, paži a vzadu předloktí. Krátká část L míří nahoru, prsty ven od krabice. Nožky rozevři volně a přelep. Ocásek stupnice přilep podél paže. Na A je všechno zrcadlově. Kývnou se oba lokty volně?",
     ]
   - [
-      "Nachystej stříkačky",
-      "Zasuň píst nadoraz. Ohni ouško a kratší část přilep na konec pístu. Proužkem prostrč zespodu spojku a polož ho na válec, hlavičkou k válci. Posuň ho, až jsou dírky 70 mm od sebe. Přelep oba konce dokola. Na spojku navlékni 5 mm brčka. Udělej to čtyřikrát.",
+      "Označ zářezy",
+      "Ohni ouško a kratší část přilep na konec pístu. Zasuň píst nadoraz. Sedlo nech ještě rovné, dírkou vlevo. Polož na něj válec špičkou doleva. Píst natoč, ať ouško leží v rovině se sedlem. Posuň válec, až je dírka v oušku 85 mm od levého kraje sedla. Na obou stranách sedla označ tužkou šířku křidélka.",
+    ]
+  - [
+      "Zamkni křidélka",
+      "U značek vystřihni z obou krajů zářez 4 mm široký, až k ohybu. Ohni obě stěny nahoru a zevnitř prostrč dírkou spojku. Vlož válec a zasuň křidélka do zářezů. Změř zespodu: je mezi dírkami 70 mm? Sedlo i s válcem přelep dokola u špičky a uprostřed. Zvenku navlékni na spojku 5 mm brčka. Kroky 5 a 6 udělej čtyřikrát.",
     ]
   - [
       "Naplň A",
-      "V každé dvojici patří A k levé paži a B k pravé. Pracuj nad tácem. Ponoř špičku do vody a vytáhni píst k 10 ml. Otoč špičku nahoru a vytlač bublinu. Nasaď kratší hadičku. Její konec drž nad miskou a tlač, až teče voda bez bublin. Ponoř ho. Vytáhni píst k 10 ml a stlač ho na 6 ml.",
+      "V každé dvojici patří A k levé paži a B k pravé. Pracuj nad tácem. Ponoř do vody jen špičku, sedlo nech suché. Vytáhni píst k 10 ml. Otoč špičku nahoru a vytlač bublinu. Nasaď kratší hadičku. Její konec drž nad miskou a tlač, až teče voda bez bublin. Ponoř ho. Vytáhni píst k 10 ml a stlač ho na 6 ml.",
     ]
   - [
       "Připoj B",
-      "Zasuň píst B nadoraz. Pod vodou nasuň hadičku na jeho špičku. Pak stlač A na 5 ml. Ukazuje B 1 ml? Osuš obě stříkačky. Stejně naplň druhou dvojici s delší hadičkou. 🧑 Dospělý zkontroluje všechny čtyři spoje. Kape voda, nebo jde píst ztuha? Přestaň tlačit.",
+      "Zasuň píst B nadoraz. Namoč zase jen špičku a pod vodou na ni nasuň hadičku. Pak stlač A na 5 ml. Ukazuje B 1 ml? Osuš obě stříkačky. Stejně naplň druhou dvojici s delší hadičkou. 🧑 Dospělý zkontroluje všechny čtyři spoje. Kape voda, nebo jde píst ztuha? Přestaň tlačit.",
     ]
   - [
       "Připni dolní dvojici",
-      "Krabici postav na tác a dovnitř polož knihu. Vezmi dvojici s kratší hadičkou a začni u B. Spojku z válce prostrč dolní dírkou v krabici. Ouško přilož zepředu na paži, na dírku blíž ke krabici. Spojku tam prostrč zezadu. Nožky rozevři volně a přelep. Totéž udělej u A.",
+      "Krabici postav na tác a dovnitř polož knihu. Vezmi dvojici s kratší hadičkou a začni u B. Spojku ze sedla prostrč dolní dírkou v krabici. Ouško přilož zepředu na paži, na dírku blíž ke krabici. Spojku tam prostrč zezadu. Nožky rozevři volně a přelep. Totéž udělej u A.",
     ]
   - [
       "Připni horní dvojici",
-      "Delší hadička patří za paže. Spojku z válce prostrč zezadu druhou dírkou v paži. Ouško přilož zezadu na krátkou část předloktí a spoj ho zepředu. Obě hadičky polož do volného oblouku na tác. Křidélka stříkaček natoč podél ramene. Hýbou se klouby volně?",
+      "Delší hadička patří za paže. Spojku ze sedla prostrč zezadu druhou dírkou v paži. Nožky rozevři volně a přelep. Ouško přilož zezadu na krátkou část předloktí a spoj ho zepředu. Obě hadičky polož do volného oblouku na tác. Hýbou se klouby volně?",
     ]
   - [
       "Nakresli start",
       "Nastav obě A na 5 ml. Najdi místo, kde horní hrana dílu protíná oblouk stupnice. Nakresli tam čáru a zapiš číslo. Udělej to na všech čtyřech. Po pohybu odečti nové číslo u stejné hrany. Od většího čísla odečti menší. Teď pokračuj krokem 2 na první straně.",
     ]
 checks:
-  - ["V hadičce je bublina", "Bublina se stlačí a B se skoro nehne. Odepni dvojici a nad miskou zopakuj kroky 6 a 7."]
-  - ["Proužek klouže po válci", "Osuš válec. Zasuň píst, vrať dírky na 70 mm a oba konce proužku znovu pevně přelep."]
+  - ["V hadičce je bublina", "Bublina se stlačí a B se skoro nehne. Odepni dvojici a nad miskou zopakuj kroky 7 a 8."]
+  - [
+      "Křidélka vyklouzla ze zářezu",
+      "Osuš válec. Zasuň křidélka zpátky do obou zářezů a sedlo znovu pevně přelep dokola.",
+    ]
 craft_title: Dvě ramena a stupnice
 craft_link: Šablona
-craft_hint: Paži, předloktí, proužek a ouško obkresli na karton tolikrát, kolik ukazuje číslo. Křížky propíchne dospělý. Papírové stupnice jen vystřihni. Malý dílek je 1°.
+craft_hint: Díly obkresli tolikrát, kolik ukazuje číslo. Paže a předloktí jsou z tuhého kartonu, sedla a ouška z tenkého. Křížky propíchne dospělý. Papírové stupnice jen vystřihni. Malý dílek je 1°.

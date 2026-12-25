@@ -3,16 +3,19 @@ question: 🔮 Odhadni – Kam se stočí příď, když kormidlo natočíš dol
 materials:
   - item: 🧽 Tuhá nenasákavá pěna
     detail: 17 × 8 × 3 cm
-  - item: 🧢 Pružné plastové víčko a 📄 šablona
+  - item: 🧢 Pružné ploché víčko a 📄 šablona
+  - item: 🥤 Plastové brčko
+    detail: Ø 6 mm
   - item: 🪵 Špejle Ø 3 mm, 🟨 voděodolná páska
 tools:
   - item: 🥣 Lavor
     detail: 60 × 30 cm nebo vana
   - item: 🔪 Nůž (dospělý), ✂️ nůžky, 🛀 ručník
-  - item: 📏 Pravítko, 🖊️ voděodolný fix, 🥛 kelímek
+  - item: 📏 Pravítko, 🖊️ voděodolný fix
+  - item: ✏️ Ořezaná tužka, 🥛 kelímek
 steps:
-  - Obkresli šablonu na pěnu a víčko. ✂️ List vystřihni. 🧑 Dospělý vyřízne pěnu a propíchne otvor.
-  - Přilep list ke špejli a zasuň ji zdola do otvoru. Přilep kabinu a nahoru vlaječku. Míří stejně jako list.
+  - Obkresli šablonu na pěnu a víčko. ✂️ Vystřihni list a vlaječku. 🧑 Dospělý vyřízne pěnu a udělá otvor.
+  - Připíchni kabinu špejlí. Zasuň list do brčka, brčko zdola do trupu a nahoru vlaječku. Míří stejně jako list.
   - "🧑 S dospělým napusť 4 cm vody. Otoč vlaječku na každou čárku. ✅ Otáčí se i list a plave loď rovně?"
   - Tipni si. Postrč střed zádi a hned pusť. Než loď dopluje ke stěně, zakresli, kam míří příď. 🔄 Změň jen úhel kormidla.
 rows: [Kormidlo, Můj tip, Kam míří příď]
@@ -28,39 +31,42 @@ how: 🛠️ Postav a vypusť loď
 why: 💡 Pochop zatáčení
 test: "🧪 Najdi směr k přístavu"
 improve: 🚀 Vylepši řízení
-gap: List kormidla z víčka
+gap: List a vlaječka z víčka
 construction:
   - [
       "Obkresli díly",
-      "Vystřihni papírové díly ze šablony. Trup a kabinu obkresli na pěnu, list na víčko. Křížek propíchni fixem až na pěnu a veď od něj tři čárky k okraji. List vystřihni a zakulať mu rohy. Špičatý konec trupu je příď, rovný je záď.",
+      "Vystřihni papírové díly ze šablony. Trup a kabinu obkresli fixem na pěnu, list a vlaječku na víčko. Křížek propíchni fixem až na pěnu. U okraje označ konce tří čar, sundej papír a čáry narýsuj podle pravítka. List a vlaječku vystřihni. Hrot trupu je příď, rovná strana je záď.",
     ]
   - [
       "Připrav trup",
-      "🧑 Dospělý vyřízne trup i kabinu. Ostrou špejlí propíchne křížek rovně dolů a vytáhne ji. Zkrátí ji na 7 cm a oba konce začistí. Až dospělý odloží nůž, vysbírej drobky pěny a vyhoď je.",
+      "🧑 Dospělý vyřízne nožem trup i kabinu. Křížek propíchne špejlí rovně dolů. Otvor z obou stran rozšíří jen hrotem tužky, až jím brčko projde ztuha. Špejli nožem uřízne na 7 cm i s hrotem. Až dospělý odloží nůž, vysbírej drobky pěny a vyhoď je.",
     ]
   - [
-      "Přilep list ke špejli",
-      "Polož špejli na stůl. Kratší stranu listu přilož k jejímu konci. Omotej pásku kolem špejle a přitlač ji na list z obou stran. Zvedni špejli a zkus listem zakývat. Drží?",
+      "Připíchni kabinu",
+      "Nakresli kabině okna. Na špejli udělej čárku 5 cm od hrotu. Trup polož na stůl čárkami nahoru a kabinu postav doprostřed paluby, delší stranou podél lodi. Špejli zapíchni hrotem dolů středem střechy až po čárku. Ustřihni 3 cm brčka na komín. Navleč ho na špejli a otáčením ho kousek zamáčkni do střechy.",
     ]
   - [
-      "Zasuň kormidlo",
-      "Jednou rukou drž trup čárkami nahoru. Druhou zasuň špejli zdola do otvoru. Mezi trupem a listem nech mezeru 3 mm, tedy na tloušťku špejle. Otoč listem. Nesmí drhnout o trup. Protáčí se sám? Obtoč špejli v otvoru jednou páskou.",
+      "Nastřihni brčko",
+      "Ustřihni ještě 8 cm brčka. Udělej čárku 2 cm od každého konce. Polož brčko na stůl a oba konce prsty zplošti. Brčko už nenatáčej a každý konec rozstřihni uprostřed až k čárce. Pak konce zase zakulať. Na každém jsou dva zářezy proti sobě.",
     ]
   - [
-      "Přilep kabinu",
-      "Nakresli kabině okna. Smotej kousek pásky lepem ven a dej ho doprostřed paluby. Kabinu na něj přitlač. Na bok lodi napiš její jméno.",
+      "Zasuň list",
+      "Zasuň list zdola do obou zářezů až na konec. Kulaté rohy trčí ven, rovná strana končí na okraji brčka. Ustřihni pásku 4 × 1 cm. Veď ji kolem brčka a každý konec přitlač na jednu stranu listu. Zkus listem zakývat. Drží?",
     ]
   - [
-      "Přidej vlaječku",
-      "Natoč list rovně dozadu. Ustřihni 5 cm pásky širokou asi 1 cm. Přehni ji kolem horního konce špejle a slep k sobě. Vlaječka míří přesně jako list. 💡 Ukáže ti, kam je list natočený pod vodou. Vlevo a vpravo urči při pohledu od zádi k přídi.",
+      "Nasaď kormidlo a vlaječku",
+      "Drž trup čárkami nahoru. Chyť brčko u pásky a zasuň ho zdola do otvoru. Mezi trupem a listem nech 5 mm. Protáčí se list sám? Vytáhni brčko, v místě otvoru ho jednou obtoč páskou a zasuň ho zpátky. Nahoru do zářezů zasuň vlaječku, kulaté rohy na stejnou stranu jako list. Přilep ji také páskou 4 × 1 cm. 💡 Vlaječka ukáže, kam míří list pod vodou. Vlevo a vpravo urči při pohledu od zádi k přídi.",
     ]
   - [
       "Vyzkoušej loď ve vodě",
-      "🧑 S dospělým napusť 4 cm vody. Otoč vlaječku na čárku, kterou zkoušíš. List se nesmí dotýkat dna. Záď dej 5 cm od kratší stěny, příď míří doprostřed lavoru. Počkej, až se voda uklidní, a pak teprve postrč záď. Po hře loď osuš a vystav ji na obráceném kelímku.",
+      "🧑 S dospělým napusť 4 cm vody. Otoč vlaječku na čárku, kterou zkoušíš. List se nesmí dotýkat dna. Záď dej 5 cm od kratší stěny, příď míří doprostřed lavoru. Počkej, až se voda uklidní, a pak teprve postrč střed zádi pod vlaječkou. Po hře loď osuš a vystav ji na obráceném kelímku.",
     ]
 checks:
-  - ["Vlaječka se otočí, list ne", "Vytáhni špejli a osuš ji i list. Pásku omotej znovu a pevně přitlač."]
-  - ["Příď se potápí", "Odlep kabinu a posuň ji kousek k zádi, až loď plave rovně."]
-craft_title: Trup, kabina a list kormidla
+  - [
+      "Kormidlo se samo protáčí",
+      "Sundej vlaječku a vytáhni brčko dolů. V místě otvoru ho obtoč páskou a slož kormidlo znovu.",
+    ]
+  - ["List vyjíždí ze zářezu", "Osuš list i brčko. Zasuň list až na konec zářezu a přilep novou pásku."]
+craft_title: Trup, kabina, list a vlaječka
 craft_link: Šablona
-craft_hint: Vystřihni tři díly. Díly se žlutou pěnou obkresli na pěnu, díl s víčkem na víčko. Přerušovaný obdélník ukazuje místo pro kabinu.
+craft_hint: Vystřihni čtyři díly. Díly se žlutou pěnou obkresli na pěnu. Díly s víčkem obkresli na víčko, jeden je list a druhý vlaječka. Přerušovaný obdélník ukazuje místo pro kabinu.

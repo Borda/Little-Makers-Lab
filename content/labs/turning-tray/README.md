@@ -20,6 +20,7 @@ Compare how much a tray resists the same quarter turn when it slides on a box li
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the supplies. Correct the English wording of the explanation and the challenges.
 - **v4.0** — Add a simpler start and a link to *Cushion of air*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v3.0** — Add the printable *Disc for six marbles* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Marble turntable* and revise the trial heading.

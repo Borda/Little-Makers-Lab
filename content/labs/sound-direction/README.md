@@ -22,6 +22,7 @@ The wooden scene figures set the example ear height at 96 cm. The model checks t
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the question and step 3. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Depth perception*. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Locating sounds by ear* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and clarify the setup and the left-right sound reason.

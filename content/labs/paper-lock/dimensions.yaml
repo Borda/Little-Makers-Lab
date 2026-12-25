@@ -1,12 +1,18 @@
 # Centimetres. Flat parts match the print sheet.
-mat: [14, 13]
-mat_window: 2.4
-bolt: [11, 4]
-bolt_window: 1.8
+box: [24, 17, 10]
+lid_rim: 2.5
+wall: 0.15
+mat: [12, 12]
+mat_window: 2.8
+# Each bolt is measured from the centre of its window to the two folds.
+bolt_width: 4
+bolt_sides: [4.8, 7.3]
+bolt_handle: 1.2
+bolt_window: 2.2
 bolt_travel: 2.5
-key_shaft: [1.2, 2.5]
-key_grip: [2.8, 2.5]
-key_insertion: 2.5
+strap: [6.8, 1.2]
+strap_foot: 1.2
+strap_offset: 4.2
+key: [1.6, 5.5]
+key_shaft: 0.8
 thickness: 0.035
-book: [7, 14, 3.4]
-gap: 4

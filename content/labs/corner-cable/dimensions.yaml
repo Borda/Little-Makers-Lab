@@ -1,6 +1,20 @@
 # Centimetres.
 box: [18, 10, 9]
-gate: [8, 2, 0.15]
+# The gate stands on its edge. Lengths run from the split pin.
+gate_arm: 8
+gate_tail: 1
+gate_height: 2
+tail_cut: 1
+gate_layers: 2
+card: 0.06
+cord_hole: 7.5
+near_hole: 4
+# The stand is a strip folded into a double leg with two flanges on the wall.
+stand_leg: 3
+stand_height: 4
+pin_out: 1.5
+pin_height: 1.2
+knot: 3
 straw_inner_diameter: 0.42
 straw_outer_diameter: 0.62
 straw_inlet_x: -5
@@ -8,6 +22,5 @@ bend_radius: 0.85
 side_offset: 0.85
 exit_height: 6.1
 cord_diameter: 0.16
-cord_length: 35
+cord_length: 40
 pulls: [1, 2, 3]
-near_tie: 4

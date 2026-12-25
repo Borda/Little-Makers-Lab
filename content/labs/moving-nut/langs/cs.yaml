@@ -1,57 +1,72 @@
 title: Putující matice
 question: 🔮 Odhadni – Jak daleko dojede matice, když ji otočíš desetkrát?
 materials:
-  - item: 🟤 Kousek plastelíny
-  - item: 📄 Kousek papíru
+  - item: 📄 Šablona a 🟩 lepidlo
+  - item: 📦 Tenký karton
+    detail: třeba od cereálií, 18 × 11 cm
 tools:
   - item: ⚙️ Šroub M10 s maticí
-    detail: závit aspoň 4 cm
-  - item: 📏 Pravítko s mm a ✏️ tužka
-  - item: 🖊️ Smývatelný fix
+    detail: závit aspoň 4 cm, hlava 17 mm
+  - item: ✂️ Nůžky a 📏 pravítko
+  - item: 🖊️ Smývatelný fix a ✏️ tužka
 steps:
-  - Přitiskni plastelínu na papír. Zatlač do ní hlavu šroubu. Vejde se ti pod závit prst?
-  - Našroubuj matici na volný konec. Nahoru dej 🖊️ tečku.
-  - Opři ✏️ tužku svisle o levý bok matice. Udělej na papír čárku. To je start. Zapiš si tipy.
-  - "🔄 Vršek matice toč k sobě. Tečka je zas nahoře? To je jedna otáčka. ✅ Po 2, 5 a 10 otáčkách udělej čárku. Změř ji od startu."
+  - Nalep díly ze šablony na karton. ✂️ Vystřihni je, ohni po čárkách a slep stojan.
+  - Našroubuj matici na volný konec šroubu. Na plošku dej 🖊️ tečku. Polož šroub do zářezů.
+  - Natoč tečku nahoru. Přilep stupnici nulou pod levý bok matice. ✏️ Zapiš si tipy.
+  - "🔄 Vršek matice toč k sobě. Tečka je zas nahoře? To je jedna otáčka. ✅ Po 2, 5 a 10 otáčkách přečti milimetry pod levým bokem."
 rows: [Otáčky, Můj tip (mm), Od startu (mm)]
 variants: ["2", "5", "10"]
 reason: Závit je svah stočený kolem šroubu. Při otáčení tlačí matici dál, a tak ji každá otáčka posune o stejný kousek. Vyšel ti tip? Zkus víčko lahve.
-help: Předem zkuste, zda jde matice lehce otáčet a nepíchá. Drobné díly držte dál od malých dětí.
+help: Při stříhání zůstaňte poblízku. Předem zkuste, zda jde matice lehce otáčet a nepíchá. Drobné díly držte dál od malých dětí.
 challenges:
-  child: Blíž než 2 cm od startu nakresli stanici. Kolik otáček k ní vede?
+  child: Vyber si na stupnici stanici blíž než 20 mm. Kolik otáček k ní vede?
   teen: Z 10 otáček spočítej dráhu jedné. Předpověz dráhu po 7 a ověř ji.
-easier: Neměř. Ukaž prstem, kam matice dojede, a zkus to.
+easier: Stojan vynech. Drž šroub za hlavu, ukaž, kam matice dojede, a zkus to.
 next: Závit je stočený svah. Co zvedne rovný klín?
-how: 🛠️ Připrav šroub
+how: 🛠️ Postav stojan
 why: 💡 Pochop závit
 test: "🧪 Doveď matici na stanici"
 improve: 🚀 Vylepši pokus
 gap: Tloušťka šroubu
 construction:
   - [
-      "Postav šroub",
-      "Přitiskni kus plastelíny velký jako vlašský ořech na papír. Vezmi šroub za hlavu a zatlač ji shora do plastelíny. Závit míří doleva a leží vodorovně. Zkus pod něj strčit prst. Vejde se?",
+      "Vystřihni díly",
+      "Ze šablony odstřihni kus se třemi díly. Nalep ho na tenký karton a nech zaschnout. Stříhej po všech plných čarách, i zářezy. Čárky nestříhej, to jsou ohyby. Malou stupnici si schovej na později.",
+    ]
+  - [
+      "Slep modrou vaničku",
+      "Přejeď čárky tužkou podle pravítka. Vaničku polož barvou dolů. Zvedni čtyři stěny a čtyři ouška ohni dovnitř. Potři ouška lepidlem na zelené straně, ne přes ohyb. Přitiskni je zevnitř na stěny se zářezy a chvíli drž.",
+    ]
+  - [
+      "Přilep ji na podložku",
+      "Oranžový díl polož barvou nahoru. Zvedni jeho stěnu se zářezem. Zelené pole potři lepidlem a přitiskni na něj vaničku. Pak potři obě zelená křídla a ohni je kolem vaničky. Stojí oranžová stěna rovně?",
     ]
   - [
       "Našroubuj matici",
-      "Přilož matici rovně k volnému konci šroubu. Vršek matice toč k sobě. Přestaň, až bude celá na závitu. Drhne nebo píchá? Dej ji 🧑 dospělému.",
+      "Drž šroub za hlavu, závit míří doleva. Přilož matici rovně k volnému konci. Její vršek toč k sobě, dokud nebude celá na závitu. Drhne nebo píchá? Dej ji 🧑 dospělému. Na jednu plošku udělej 🖊️ fixem velkou tečku.",
     ]
   - [
-      "Udělej tečku",
-      "Přidrž hlavu šroubu. Natoč matici ploškou nahoru. Na plošku udělej 🖊️ fixem velkou tečku. Vidíš ji shora?",
+      "Polož šroub do zářezů",
+      "Natoč hlavu dvěma ploškami svisle. Spusť šroub shora do zářezů. Hlava patří do oranžové stěny a matice mezi modré stěny. Naráží matice do stěny? Kousek ji otoč. Zkus otočit hlavou. Drží ji zářez?",
     ]
   - [
-      "Označ start",
-      "Opři ✏️ tužku svisle o levý bok matice, z té strany, kde sedíš. Hrot stojí na papíře. Udělej krátkou čárku. To je start. Tužku drž při každé čárce stejně.",
+      "Nastav nulu",
+      "Otáčej maticí, až bude tečka nahoře a matice asi 3 mm od levé stěny. Stupnici potři zezadu lepidlem. Přilož ji k hornímu okraji přední stěny. Dívej se zepředu a posuň nulu přesně pod levý bok matice. Přitiskni. To je start.",
     ]
   - [
       "Toč a počítej",
-      "Drž hlavu šroubu. Vršek matice toč k sobě. Tečka zmizí a zase se vrátí nahoru. To je jedna otáčka. Počítej nahlas. Po 2 otáčkách zastav s tečkou nahoře.",
+      "Přidrž podložku prstem. Vršek matice toč k sobě. Tečka zmizí a zase se vrátí nahoru. To je jedna otáčka. Počítej nahlas. Po 2 otáčkách zastav s tečkou nahoře. Šroub přitom stojí.",
     ]
   - [
-      "Změř cestu",
-      "Udělej další čárku stejně jako na startu. Nulu pravítka dej ke startu. Přečti milimetry u nové čárky a zapiš je. Pak toč dál a počítej 3, 4, 5. Nezačínej znovu od jedné.",
+      "Přečti cestu",
+      "Dívej se zepředu rovně na levý bok matice. Která čárka je pod ním? Zapiš milimetry. Matice na obrázku je jen příklad. Pak toč dál a počítej 3, 4, 5. Nezačínej znovu od jedné. Na konci vrať matici na nulu.",
     ]
 checks:
   - [Matice se zasekla nakřivo, "Netoč silou. Vyšroubuj ji zpátky. Přilož ji ke konci šroubu rovně a začni znovu."]
-  - [Šroub klesl k papíru, "Zvedni ho a přitiskni pod hlavu víc plastelíny. Pak udělej nový start."]
+  - [
+      Šroub se točí s maticí,
+      "Zvedni hlavu. Natoč dvě její plošky svisle a zatlač ji hluboko do zářezu. Točí se dál? Vlož vedle ní složený papír.",
+    ]
+craft_title: Vanička, podložka a stupnice
+craft_link: Šablona
+craft_hint: Odstřihni kus listu se třemi díly a nalep ho na tenký karton. Stříhej po plných čarách a ohýbej po čárkách. Zelené šrafy patří pod lepidlo. Zelené pole na podložce ukazuje, kam přijde vanička.

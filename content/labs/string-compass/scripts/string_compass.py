@@ -1,17 +1,17 @@
 """Build the string compass and measure the three circles it can trace.
 
-Purpose: Check the compass geometry and show the taped string beside the largest circle it draws.
-Scope: Dimensions are in centimetres. Model a straight length of taut cord between the stationary
-    eraser and the upright drawing pencil. The paths represent ideal traces with a stationary pivot.
-    After the checks both pencils lie on the sheet, because nobody holds them in the opening view.
+Purpose: Check the compass geometry and show the pegged board, the looped string and the largest circle it draws.
+Scope: Dimensions are in centimetres. Model a straight length of taut cord between the axis of the fixed
+    peg and the upright drawing pencil. The paths represent ideal traces with a loop that turns freely.
+    After the checks the pencil lies on the sheet, because nobody holds it in the opening view.
 Usage: Run make model string-compass or make render string-compass from the repository root.
-Outputs: Add a sheet, the 8 cm trace, the resting pencils, the longest cord setting and lights to the
-    studio scene. The shared studio script saves and frames this assembly.
-Failure: Raise an error if the cord, pencil or circle does not fit the intended placement.
+Outputs: Add the two-layer board, a sheet, the peg, the 8 cm trace, the resting pencil, the longest cord setting
+    and lights to the studio scene. The shared studio script saves and frames this assembly.
+Failure: Raise an error if the peg, loop, cord, pencil or circle does not fit the intended placement.
 Used by: The local Blender workflow for the standalone string compass guide and its cover.
 """
 
-from math import isclose, sqrt
+from math import atan, atan2, isclose, pi, sqrt
 
 import bpy
 from mathutils import Vector
@@ -33,7 +33,7 @@ def _segment(name, start, end, lower, upper, finish, sides=32):
     return obj
 
 
-def _check_fit(cord, trace, pivot, attachment, length, radius, paper, line_width):
+def _check_fit(cord, trace, pivot, attachment, length, radius, paper, line_width, top):
     """Measure the finished cord ends and circle bounds against the paper."""
     vertices = [(v.co, cord.matrix_world @ v.co) for v in cord.data.vertices]
     start, end = (
@@ -51,25 +51,64 @@ def _check_fit(cord, trace, pivot, attachment, length, radius, paper, line_width
         max(ys) - min(ys) - 2 * line_width, diameter, abs_tol=0.0001
     ):
         raise ValueError("The trace must stay at the drawing tip's distance from the pivot")
-    if max(map(abs, xs)) >= paper[0] / 2 or max(map(abs, ys)) >= paper[1] / 2 or min(zs) > paper[2]:
+    if max(map(abs, xs)) >= paper[0] / 2 or max(map(abs, ys)) >= paper[1] / 2 or min(zs) > top:
         raise ValueError("The trace must touch the sheet and fit inside its edges")
     print(f"Cord {measured:.2f} cm, tip radius {radius:.2f} cm, trace diameter {diameter:.2f} cm")
 
 
+def _check_peg(d):
+    """Check that the loop turns on the peg and clears its tape and the first mark."""
+    play = d["loop_radius"] - d["cord_radius"] - d["peg_radius"]
+    if play < 0.1:
+        raise ValueError(f"The loop leaves only {play:g} cm around the peg")
+    if d["peg_height"] < d["attachment_height"] + 0.3:
+        raise ValueError("The loop could slip over the top of the peg")
+    # The loop hangs off the peg, so its far side and the tape lie towards the pencil.
+    offset = play
+    tape_end = offset + d["loop_radius"] + d["loop_tape"][0]
+    if tape_end + 0.5 > d["lengths"][0]:
+        raise ValueError(f"The loop tape ends at {tape_end:g} cm, too close to the first mark")
+    print(
+        f"Loop play {play:.2f} cm, loop tape ends {tape_end:.2f} cm from the peg, first mark at {d['lengths'][0]:g} cm"
+    )
+    print(f"Peg {d['board'][2] + d['peg_height']:.1f} cm long, {d['board'][2]:g} cm of it inside the board")
+    return offset, tape_end
+
+
+def _add_board(d, top):
+    """Stack two corrugated layers with taped edges, the sheet and the peg through their middle."""
+    width, depth, thick = d["board"]
+    card = material("Corrugated cardboard", (0.62, 0.42, 0.22), (20, 24, 8), 0.02)
+    tape = material("Masking tape", (0.88, 0.73, 0.35), (24, 22, 12), 0.008)
+    layer = thick / 2
+    for i in range(2):
+        box(f"Cardboard layer {i + 1}", (0, 0, layer * (i + 0.5)), (width, depth, layer - 0.02), card, 0.02)
+    # Tape folds over every edge and covers one centimetre of both faces.
+    for side in (-1, 1):
+        box("Edge tape", (side * (width / 2 - 0.47), 0, thick / 2), (1, depth + 0.06, thick + 0.012), tape, 0.02)
+        box("Edge tape", (0, side * (depth / 2 - 0.47), thick / 2), (width + 0.06, 1, thick + 0.012), tape, 0.02)
+    sheet = d["paper"]
+    finish = material("Ivory paper", (0.89, 0.85, 0.72), (24, 21, 21), 0.004)
+    box("A4 paper", (0, 0, top - sheet[2] / 2), sheet, finish, 0)
+    wood = material("Skewer wood", (0.72, 0.52, 0.30), (12, 10, 3), 0.012)
+    _segment("Peg", (0, 0, 0.01), (0, 0, top + d["peg_height"]), d["peg_radius"], d["peg_radius"], wood)
+
+
 def assemble() -> None:
-    """Check all settings and leave the resting pencils and the longest circle in view."""
+    """Check all settings and leave the resting pencil and the longest circle in view."""
     d = dimensions()
     paper = d["paper"]
-    top = paper[2]
-    box("A4 paper", (0, 0, top / 2), paper, material("Ivory paper", (0.89, 0.85, 0.72), (24, 21, 21), 0.004), 0)
+    if d["board"][0] < paper[0] or d["board"][1] < paper[1]:
+        raise ValueError("The sheet must lie fully on the board")
+    # The sheet rests on the tape, a hair above the bare board.
+    top = d["board"][2] + 0.006 + paper[2]
+    offset, tape_end = _check_peg(d)
+    _add_board(d, top)
     box("Table", (0, 0, -0.75), (120, 110, 1.5), material("Blue tabletop", (0.075, 0.19, 0.32), (3, 5, 6), 0.009), 0.1)
     cotton = material("Brown cotton", (0.33, 0.115, 0.045), (35, 29, 22), 0.017)
     graphite = material("Graphite", (0.065, 0.061, 0.073), (24, 25, 16), 0.002)
     jade = material("Jade pencil", (0.009, 0.38, 0.30), (11, 12, 3), 0.009)
-    ochre = material("Ochre pencil", (0.95, 0.40, 0.028), (11, 12, 3), 0.008)
     wood = material("Sharpened cedar", (0.69, 0.43, 0.24), (12, 10, 3), 0.017)
-    rubber = material("Brick eraser", (0.65, 0.16, 0.12), (14, 14, 10), 0.01)
-    foil = material("Ferrule", (0.45, 0.49, 0.52), (9, 9, 26), 0.006, 0.35)
     tape = material("Masking tape", (0.88, 0.73, 0.35), (24, 22, 12), 0.008)
 
     cord_radius = d["cord_radius"]
@@ -99,7 +138,7 @@ def assemble() -> None:
         trace.name = f"Graphite trace, {length:g} cm cord"
         trace.data.materials.append(graphite)
         bpy.context.view_layer.update()
-        _check_fit(cord, trace, pivot, attachment, length, radius, paper, d["trace_radius"])
+        _check_fit(cord, trace, pivot, attachment, length, radius, paper, d["trace_radius"], top)
         # The smaller circles would give away the answer, so the opening keeps the largest one alone.
         bpy.data.objects.remove(cord, do_unlink=True)
         if length != d["lengths"][-1]:
@@ -133,25 +172,35 @@ def assemble() -> None:
         tape,
     )
     attachment = direction * d["lengths"][-1] + Vector((0, 0, axis_height))
-    _segment("Taut cord", pivot, attachment, cord_radius, cord_radius, cotton)
-    # The short free tail lies past the taped mark and does not change the working length.
-    tail = d["cord_length"] - d["lengths"][-1]
+    ring = d["loop_radius"]
+    low = top + cord_radius
+    bpy.ops.mesh.primitive_torus_add(
+        major_radius=ring,
+        minor_radius=cord_radius,
+        major_segments=64,
+        minor_segments=10,
+        location=direction * offset + Vector((0, 0, low)),
+    )
+    loop = bpy.context.object
+    loop.name = "Cord loop"
+    loop.data.materials.append(cotton)
+    start = direction * (offset + ring) + Vector((0, 0, low))
+    _segment("Taut cord", start, attachment, cord_radius, cord_radius, cotton)
+    flag = box("Loop tape", (0, 0, 0), (d["loop_tape"][0], d["loop_tape"][1], 2.4 * cord_radius), tape, 0.02)
+    middle = (offset + ring + tape_end) / 2
+    slope = (attachment.z - low) / (d["lengths"][-1] - offset - ring)
+    flag.location = direction * middle + Vector((0, 0, low + slope * (middle - offset - ring)))
+    flag.rotation_euler = (0, -atan(slope), atan2(direction.y, direction.x))
+    # The end folded back under the tape and the loop itself use up part of the string.
+    used = d["lengths"][-1] + 2 * pi * ring + d["loop_tape"][0]
+    tail = d["cord_length"] - used
+    if tail < 1:
+        raise ValueError(f"Only {tail:.1f} cm of string is left past the last mark")
+    print(f"String: {used:.1f} cm used up to the last mark, {tail:.1f} cm left over")
     leave = attachment + direction * 2 * contact_radius
     tail_end = leave + (direction - across * 0.6).normalized() * (tail - 2 * contact_radius)
-    tail_end.z = top + cord_radius
+    tail_end.z = low
     _segment("Cord tail", leave, tail_end, cord_radius, cord_radius, cotton)
-
-    # The second pencil rests with its eraser beside the centre dot.
-    _segment("Centre dot", (0, 0, top), (0, 0, top + 0.012), 0.16, 0.16, graphite)
-    away = Vector((-0.62, 0.78, 0)).normalized()
-    start = away * 0.9 + Vector((0, 0, axis_height))
-    eraser_end = start + away * d["eraser_height"]
-    ferrule_end = eraser_end + away * 0.55
-    body_end = start + away * d["pivot_pencil_height"]
-    _segment("Eraser", start, eraser_end, pencil_radius * 0.94, pencil_radius, rubber)
-    _segment("Eraser ferrule", eraser_end, ferrule_end, pencil_radius, pencil_radius, foil)
-    _segment("Pivot pencil", ferrule_end, body_end, pencil_radius, pencil_radius, ochre, 6)
-    _segment("Pivot pencil cedar", body_end, body_end + away * 0.75, pencil_radius, 0.12, wood)
 
     for position, power, size in [((-20, -14, 35), 17500, 25), ((21, 17, 26), 8400, 23)]:
         light(position, (0, 0, 0), power, size)

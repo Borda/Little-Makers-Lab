@@ -23,6 +23,7 @@ Run `make model frozen-toy-rescue` from the repository root. The model checks a 
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the challenges. Redraw the walkthrough.
 - **v1.0** — Introduce *Frozen toy rescue* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: Ice Rescue, NUSTEM, Northumbria University. <https://nustem.uk/activity/ice-rescue/>. "This heat is transferred from the water, air or object surrounding or touching the ice". Fetched 2026-12-24.

@@ -1,22 +1,34 @@
 # Centimetres. Measure from the tower pivot to the centre of the landing box.
 tower: 12
 board: 0.26
+# The arm is one thin-card strip folded into a channel: two walls and the base between them.
 arm_length: 22
+arm_sheet: 8
 arm_width: 4
+arm_wall: 2
+arm_board: 0.06
 pivot_from_end: 4
 pivot_radius: 0.10
 pivot_hole_radius: 0.15
 reach: 14
+# The cab strip is as wide as the cab is long. Its sides are glued outside the arm walls.
 cab_start: 2
-cab_length: 3
-cab_width: 2
-cab_height: 3
+cab_length: 4
+cab_sheet: 14
+cab_side: 5
 cab_board: 0.06
+# A pencil through both cab sides winds the string. Its height is measured from the lower edge of the cab.
+winch_height: 1
+pencil_diameter: 0.73
+pencil_length: 17
 line_hole_radius: 0.25
 line_radius: 0.07
-line_length: 20
+line_length: 30
 hanging_line: 5
 cube: 3
+# A coin under the tape on the cube keeps the string taut.
+coin_diameter: 2
+coin_thickness: 0.18
 box_inside: 5
 box_inside_max: 6
 box_height: 3
@@ -28,7 +40,7 @@ roll_length: 10
 roll_diameters: [4, 5]
 top_plate: 7
 roll_tape: [2, 1.5, 1]
-# Bottle-cap hub glued open side down on the top plate. The split pin passes the arm and the cap's top face only.
+# Bottle-cap hub taped open side down on the top plate. The split pin passes the arm and the cap's top face only.
 cap_diameter: 3
 cap_height: 1.2
 cap_wall: 0.12

@@ -35,6 +35,7 @@ The gaps are measured between the middles of the tracks on a steady circle. The 
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify step 3. Correct the English wording of the adult help and the challenges. Redraw the walkthrough.
 - **v1.0** — Introduce *Wet wheel tracks* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Official MTO Bus Handbook, Driving techniques, Ontario Ministry of Transportation](https://www.ontario.ca/document/official-ministry-transportation-mto-bus-handbook/driving-techniques): "The rear wheels of the vehicle do not pivot and so will not follow the same path as the front wheels." Fetched 2026-12-24.

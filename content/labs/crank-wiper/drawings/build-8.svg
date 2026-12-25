@@ -1,39 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 202" stroke-linecap="round" stroke-linejoin="round">
-  <title>Turn the base over, spread the legs and tape them</title>
-  <path d="M181.6 194.4L14.4 194.4L14.4 72.8L181.6 72.8Z" fill="#DDB07A" stroke="#8F4A26" stroke-width="2.4"/>
-  <g>
-    <path d="M147.4 164.0L124.6 164.0" fill="none" stroke="#8A5A12" stroke-width="5.192"/>
-    <path d="M147.4 164.0L124.6 164.0" fill="none" stroke="#FAC151" stroke-width="1.792"/>
-    <circle cx="136" cy="164" r="1.824" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
-  </g>
-  <g>
-    <path d="M71.4 164.0L48.6 164.0" fill="none" stroke="#8A5A12" stroke-width="5.192"/>
-    <path d="M71.4 164.0L48.6 164.0" fill="none" stroke="#FAC151" stroke-width="1.792"/>
-    <circle cx="60" cy="164" r="1.824" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
-  </g>
-  <text data-role="part" x="136" y="148" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
-  <text data-role="part" x="60" y="148" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
-  <path d="M393.6 194.4L226.4 194.4L226.4 72.8L393.6 72.8Z" fill="#DDB07A" stroke="#8F4A26" stroke-width="2.4"/>
-  <g>
-    <path d="M359.4 164.0L336.6 164.0" fill="none" stroke="#8A5A12" stroke-width="5.192"/>
-    <path d="M359.4 164.0L336.6 164.0" fill="none" stroke="#FAC151" stroke-width="1.792"/>
-    <circle cx="348" cy="164" r="1.824" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
-  </g>
-  <path d="M363.2 157.9L332.8 157.9L332.8 170.1L363.2 170.1Z" fill="#FFE27A" stroke="#8A5A12" stroke-width="2"/>
-  <g>
-    <path d="M283.4 164.0L260.6 164.0" fill="none" stroke="#8A5A12" stroke-width="5.192"/>
-    <path d="M283.4 164.0L260.6 164.0" fill="none" stroke="#FAC151" stroke-width="1.792"/>
-    <circle cx="272" cy="164" r="1.824" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
-  </g>
-  <path d="M287.2 157.9L256.8 157.9L256.8 170.1L287.2 170.1Z" fill="#FFE27A" stroke="#8A5A12" stroke-width="2"/>
-  <text data-role="part" x="348" y="148" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
-  <text data-role="part" x="272" y="148" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
-  <path d="M140 179L154 179M147.4 174.5L154 179L147.4 183.5" fill="none" stroke="#066E69" stroke-width="4"/>
-  <path d="M132 179L118 179M124.6 183.5L118 179L124.6 174.5" fill="none" stroke="#066E69" stroke-width="4"/>
-  <path d="M64 179L78 179M71.4 174.5L78 179L71.4 183.5" fill="none" stroke="#066E69" stroke-width="4"/>
-  <path d="M56 179L42 179M48.6 183.5L42 179L48.6 174.5" fill="none" stroke="#066E69" stroke-width="4"/>
-  <path d="M188 134L216 134M206.9 127.8L216 134L206.9 140.2" fill="none" stroke="#066E69" stroke-width="5"/>
-  <g data-symbol="actions/turn" transform="translate(98 36) scale(0.8 0.8)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 208" stroke-linecap="round" stroke-linejoin="round">
+  <title>Turn the car over, spread the legs and tape them</title>
+  <path d="M31.3 52.0L15.7 130.0L4.0 130.0L4.0 200.2L31.3 200.2L31.3 188.5L148.3 188.5L148.3 200.2L175.6 200.2L175.6 130.0L163.9 130.0L148.3 52.0Z" fill="#DDB07A" stroke="#8F4A26" stroke-width="1.56"/>
+  <path d="M124.9 130.0L148.3 130.0" fill="none" stroke="#8A5A12" stroke-width="4.836"/>
+  <path d="M124.9 130.0L148.3 130.0" fill="none" stroke="#FAC151" stroke-width="2.34"/>
+  <circle cx="136.6" cy="130" r="1.872" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M46.9 130.0L70.3 130.0" fill="none" stroke="#8A5A12" stroke-width="4.836"/>
+  <path d="M46.9 130.0L70.3 130.0" fill="none" stroke="#FAC151" stroke-width="2.34"/>
+  <circle cx="58.6" cy="130" r="1.872" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
+  <text data-role="part" x="136.6" y="115" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <text data-role="part" x="58.6" y="115" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
+  <path d="M251.3 52.0L235.7 130.0L224.0 130.0L224.0 200.2L251.3 200.2L251.3 188.5L368.3 188.5L368.3 200.2L395.6 200.2L395.6 130.0L383.9 130.0L368.3 52.0Z" fill="#DDB07A" stroke="#8F4A26" stroke-width="1.56"/>
+  <path d="M344.9 130.0L368.3 130.0" fill="none" stroke="#8A5A12" stroke-width="4.836"/>
+  <path d="M344.9 130.0L368.3 130.0" fill="none" stroke="#FAC151" stroke-width="2.34"/>
+  <circle cx="356.6" cy="130" r="1.872" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M343.0 124.2L370.2 124.2L370.2 135.8L343.0 135.8Z" fill="#FFE27A" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M266.9 130.0L290.3 130.0" fill="none" stroke="#8A5A12" stroke-width="4.836"/>
+  <path d="M266.9 130.0L290.3 130.0" fill="none" stroke="#FAC151" stroke-width="2.34"/>
+  <circle cx="278.6" cy="130" r="1.872" fill="#DE9F2F" stroke="#8A5A12" stroke-width="1.4"/>
+  <path d="M265.0 124.2L292.2 124.2L292.2 135.8L265.0 135.8Z" fill="#FFE27A" stroke="#8A5A12" stroke-width="2"/>
+  <text data-role="part" x="356.6" y="115" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <text data-role="part" x="278.6" y="115" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
+  <path d="M141.6 146L157.6 146M150.2 140.9L157.6 146L150.2 151.1" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M131.6 146L115.6 146M123 151.1L115.6 146L123 140.9" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M63.6 146L79.6 146M72.17 140.9L79.6 146L72.17 151.1" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M53.6 146L37.6 146M45.03 151.1L37.6 146L45.03 140.9" fill="none" stroke="#066E69" stroke-width="4"/>
+  <path d="M184 150L214 150M204.9 143.8L214 150L204.9 156.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-symbol="actions/turn" transform="translate(90 26) scale(0.75 0.75)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <g>
 <path d="M54.8 43.6A26 26 0 1 1 47 12.5L50.4 8.2L53.5 32.2L36.2 26.3L39.9 21.6A14.5 14.5 0 1 0 44.2 38.9Z" fill="#68C9E6" stroke="#1F4E86"/>
@@ -43,7 +35,7 @@
 </g>
 <!-- end actions/turn -->
   </g>
-  <g data-symbol="actions/tape" transform="translate(310 36) scale(0.8 0.8)">
+  <g data-symbol="actions/tape" transform="translate(310 26) scale(0.75 0.75)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <g transform="translate(32 30) rotate(-18)">
 <path d="M-27 13L-23.4 9.8L-27 6.5L-23.4 3.2L-27 0L-23.4 -3.2L-27 -6.5L-23.4 -9.8L-27 -13L27 -13L23.4 -9.8L27 -6.5L23.4 -3.2L27 0L23.4 3.2L27 6.5L23.4 9.8L27 13Z" fill="#FFDA38"/>

@@ -16,12 +16,12 @@ tools:
 steps:
   - 🍋 Roll each lemon under your palm. Lay them in a row on the tray. 🧑 An adult pushes a nail and a copper wire into each, 3 cm deep and 3 cm apart.
   - Clip a lead from the copper wire of lemon 1 to the nail of lemon 2. Join 2–3 and 3–4 too.
-  - Clip the red lead to the longer LED leg. Join the shorter one to nail 1 with the black lead.
+  - Clip the red lead to the longer LED leg. Join the shorter one to the nail of lemon 1 with the black lead.
   - In each row guess “light” or “dark”. Clip the free red clip to the copper of lemon 2. Turn off the light. ⏳ After 1 min look at the LED. Turn on the light and record the glow. Repeat with lemon 3, then 4. Wash your hands.
 rows: [In a row, My guess, LED glow]
 variants: [2 lemons, 3 lemons, 4 lemons]
 reason: The sour juice dissolves zinc from the nail. Its electrons push along the lead to the copper. Each lemon adds its push. The LED lights only when there is enough push. Was your guess right? Torch cells add up the same way.
-help: Cut wires, push in and pull out metals. No sockets or batteries. Keep metal, clips from mouths and small children. LED only from the side, not close.
+help: You cut the wires, push in and pull out the metals. No sockets or batteries. Keep metals and clips away from mouths and small children. View the LED only from the side, not close up.
 easier: A younger helper switches off the light, counts one minute and reports what they see.
 next: Lemons gave you current. Now try getting it from light.
 challenges:
@@ -58,12 +58,12 @@ construction:
     ]
   - [
       "Measure from two lemons",
-      "Clip the free red clip to the copper wire of lemon 2. The current now passes through two lemons. Switch off the light and look at the LED from the side, not close up. Switch the light on and record the glow: none, faint or clear. Then move only this clip to lemon 3, then to lemon 4. Leave the other leads alone.",
+      "Clip the free red clip to the copper wire of lemon 2. The current now passes through two lemons. Switch off the light and look at the LED from the side, not close up. Switch the light on and record the glow: none, faint or bright. Then move only this clip to lemon 3, then to lemon 4. Leave the other leads alone.",
     ]
 checks:
   - [
       "A lead joins copper to copper",
-      "Move one of its clips to the nail of the same lemon. Every lead between lemons runs from copper to nail.",
+      "Move the clip on the lemon with the higher number to the nail of that lemon. A lead always runs from copper to the nail of the next lemon.",
     ]
   - [
       "The clips on the LED touch",

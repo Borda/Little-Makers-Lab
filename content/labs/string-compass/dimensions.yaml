@@ -1,12 +1,15 @@
-# Centimetres. The cord rises from the trapped end to meet the conical pencil tip.
+# Centimetres. The cord rises from the loop on the peg to meet the conical pencil tip.
 paper: [29.7, 21, 0.015]
+board: [30.3, 21.6, 0.8]
+peg_radius: 0.15
+peg_height: 1
 lengths: [4, 6, 8]
-cord_length: 10
+cord_length: 15
 cord_radius: 0.052
+loop_radius: 0.35
+loop_tape: [2, 0.8]
 attachment_height: 0.45
 pencil_radius: 0.37
 tip_height: 1.12
 drawing_pencil_height: 8.5
-pivot_pencil_height: 6.0
-eraser_height: 0.63
 trace_radius: 0.034

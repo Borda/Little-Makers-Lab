@@ -89,7 +89,7 @@ def test_lab_pages_exclude_contents_and_keep_templates():
 def test_lab_data_preserves_ranges_and_guide_instructions():
     """Keep title and detail for multistep guides, including adult help."""
     car = lab_data("rubber-band-car", "en")
-    assert (car["age_min"], car["age_max"], car["minutes_max"]) == (10, 12, 90)
+    assert (car["age_min"], car["age_max"], car["minutes_max"]) == (10, 12, 150)
     assert "Trace chassis A" in car["steps"][0] and "Are its sides 5 cm?" in car["steps"][0]
     assert any("adult" in step.lower() for step in car["steps"])
     assert car["url"] == "en/labs/rubber-band-car/"

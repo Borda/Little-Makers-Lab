@@ -31,6 +31,7 @@ Run `make model box-on-rollers` from the repository root. The model rests a 32 �
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify step 1. Redraw the opening picture and the walkthrough.
 - **v1.0** — Introduce *Box on rollers* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Jönköping University, Bearings](https://mechanics.ju.se/MachineElements/bearings.html): "A crate pushed over a floor needs a large force, the same crate on a few balls a small one". Fetched 2026-12-24.

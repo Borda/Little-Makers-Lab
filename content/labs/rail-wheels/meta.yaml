@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: rail-wheels
 views:
   preview: { position: [40, -31, 39], target: [0, 0, 3], scale: 55, size: [1440, 800] }
-  lab: { position: [40, -31, 39], target: [0, 0, 3], scale: 66, size: [1440, 680] }
-minutes: 30
+  lab: { position: [40, -31, 39], target: [0, 0, 3], scale: 62, size: [1440, 680] }
+minutes: 40–80
 age: 7–12
 next: cornering-wheels
 difficulty: medium

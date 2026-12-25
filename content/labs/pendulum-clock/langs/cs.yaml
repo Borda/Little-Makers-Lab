@@ -1,66 +1,70 @@
 title: Měření času kyvadlem
 question: 🔮 Odhadni – Jak se změní čas deseti zhoupnutí, když zkrátíš provázek?
 materials:
-  - item: 🧶 Provázek 40 cm, 🟨 3 pásky po 6 cm
-  - item: 🟤 Kulička plastelíny
-    detail: průměr 3 cm
+  - item: 🧶 Provázek 50 cm, 🟨 1 páska 5 cm
+  - item: ⚙️ 1 kovová matice M16
+    detail: široká asi 2,5 cm
 tools:
+  - item: 📏 2 pravítka 30 cm, 🧷 kolíček, ✂️ nůžky
   - item: 🪑 Stůl, 📚 2 knihy, 🕒 stopky, 🖊️ fix
-  - item: 🟫 Prkénko, 📏 pravítko 30 cm, ✂️ nůžky
 steps:
-  - Vysuň prkénko 5 cm přes hranu stolu. Zatiž ho 2 knihami. 🧑 Dospělý zkusí, že drží.
-  - Obal uzlík na provázku plastelínou. Od středu kuličky označ 10, 20 a 30 cm. Značku 30 cm přilep k hraně.
-  - Zapiš tip. Posuň kuličku podél stolu o 3 cm. Pusť ji a hned spusť stopky. Při desátém návratu je zastav.
-  - ✅ Zapiš čas. Přelep provázek na značku 20 cm, pak 10 cm. Kuličku posuň vždy o 3 cm.
+  - Přivaž matici na provázek. Od jejího středu na něm označ fixem 10, 20 a 30 cm.
+  - Vysuň 2 pravítka 8 cm přes hranu stolu a zatiž je knihami. 🧑 Dospělý zkusí, že drží. Sevři mezi ně provázek.
+  - Dej značku 30 cm pod pravítka. Připni konec. Zapiš tip. Posuň matici o její šířku. Pusť ji a spusť stopky. Při desátém návratu je zastav.
+  - ✅ Zapiš čas. Zkrať provázek na 20 cm, pak na 10 cm. Matici posuň vždy o její šířku.
 rows: [Délka, Tip (s), Čas (s)]
-variants: [30 cm, 20 cm, 10 cm]
-reason: Který čas byl nejkratší? Kuličku posouváš vždy stejně daleko. Kratší provázek se přitom víc nakloní, takže Země táhne kuličku zpět silněji a ta se vrátí dřív. Proto se krátká houpačka houpe rychleji než dlouhá. Vyšel ti tip?
-help: Zkontrolujte prkénko a knihy. Když něco klouže, zastavte. Provázek nepatří kolem krku. Díly držte dál od batolat.
-easier: Mladší pomocník počítá nahlas návraty kuličky od jedné do deseti.
+variants: [30 cm, 20 cm, 10 cm]
+reason: Který čas byl nejkratší? Matici posouváš vždy stejně daleko. Kratší provázek se přitom víc nakloní, takže Země táhne matici zpět silněji a ta se vrátí dřív. Proto se krátká houpačka houpe rychleji než dlouhá. Vyšel ti tip?
+help: Zkontrolujte pravítka a knihy. Když něco klouže, zastavte. Provázek nepatří kolem krku. Díly držte dál od batolat.
+easier: Mladší pomocník počítá nahlas návraty matice od jedné do deseti.
 next: Co udělají dvě kyvadla, když visí na jedné šňůře?
 challenges:
-  child: O kolik sekund se liší časy pro 10 a 30 cm?
-  teen: Nech provázek na 10 cm. Kuličku posuň jen o 1 cm. Tipni čas deseti návratů a změř ho.
+  child: O kolik sekund se liší časy pro 10 a 30 cm?
+  teen: Nech provázek na 10 cm. Matici posuň jen o půl její šířky. Tipni čas deseti návratů a změř ho.
 how: 🛠️ Postav kyvadlo
 why: 💡 Pochop rytmus
 test: 🧪 Vyzkoušej tři délky
 improve: 🚀 Vylepši měření
-gap: Přesah prkénka
+gap: Přesah pravítek
 construction:
   - [
-      "Vysuň prkénko",
-      "Polož prkénko na stůl. Vysuň jeho kratší stranu přes hranu stolu. Pravítkem změř, že přečnívá 5 cm. Pod koncem prkénka nech volné místo.",
-    ]
-  - [
-      "Zatiž prkénko",
-      "Polož na prkénko dvě stejně velké knihy, každou k jedné straně. Obě leží nad stolem, ne nad volným koncem. Mezi nimi nech mezeru 2 cm. 🧑 Dospělý zkusí, že prkénko drží.",
-    ]
-  - [
-      "Schovej uzlík",
-      "Odstřihni 40 cm provázku. Na jednom konci utáhni uzlík. Polož ho na plastelínu, zabal ho do ní a vytvaruj kuličku širokou 3 cm. Lehce zatáhni za provázek. Drží?",
+      "Přivaž matici",
+      "Odstřihni 50 cm provázku. Prostrč konec dírou v matici a zavaž ho těsně nad ní na dva uzly. Zatáhni za provázek. Drží?",
     ]
   - [
       "Udělej tři značky",
-      "Polož kuličku na stůl a provázek narovnej podél pravítka. Nulu dej ke středu kuličky. Fixem označ na provázku 10, 20 a 30 cm.",
+      "Polož matici na stůl a narovnej provázek podél pravítka. Nulu dej ke středu matice. Fixem označ na provázku 10, 20 a 30 cm.",
     ]
   - [
-      "Přilep provázek",
-      "Polož značku 30 cm přesně na horní hranu prkénka. Volný konec veď mezi knihy. Přes provázek přilep pásku těsně u hrany a přitiskni ji. Kulička visí volně před stolem.",
+      "Polož pravítka a knihy",
+      "Polož dvě stejně silná pravítka vedle sebe. Nuly míří ven ze stolu. U hrany stolu čteš na obou 8 cm. Nech mezi nimi úzkou mezeru. Přes pravítka polož dvě těžké knihy. Leží celé nad stolem. 🧑 Dospělý zkusí, že pravítka drží.",
     ]
   - [
-      "Pusť kuličku",
-      "Připrav si stopky na stůl. Chyť provázek těsně nad kuličkou a nech ho napnutý. Posuň kuličku podél stolu o 3 cm, tedy o její šířku. Pusť ji bez strčení, řekni „nula“ a hned spusť stopky.",
+      "Sevři provázek",
+      "Spusť provázek do mezery 2 cm od konců pravítek. Matice visí dole. 🧑 Dospělý nadzvedne knihy. Přisuň pravítka k sobě, až ho lehce sevřou. Knihy zase polož. Volný konec provázku odlož stranou. Napříč přes pravítka přilep pásku.",
+    ]
+  - [
+      "Nastav 30 cm",
+      "Podívej se na konce pravítek zepředu. Táhni za provázek, až je značka 30 cm těsně pod pravítky. Volný konec polož přes pravé pravítko. Kolíčkem ho připni k jeho okraji.",
+    ]
+  - [
+      "Pusť matici",
+      "Připrav si stopky na stůl. Chyť provázek těsně nad maticí a nech ho napnutý. Posuň matici podél stolu o její šířku. Pusť ji bez strčení, řekni „nula“ a hned spusť stopky.",
     ]
   - [
       "Počítej návraty",
-      "Dej ruku stranou. Když se kulička vrátí tam, kde ji ruka pustila, řekni „jedna“. Při „deset“ stopky zastav. Pro novou délku odlep starou pásku a použij nový proužek.",
+      "Dej ruku stranou. Když se matice vrátí tam, kde ji ruka pustila, řekni „jedna“. Při „deset“ stopky zastav. Zapiš čas do tabulky.",
+    ]
+  - [
+      "Zkrať provázek",
+      "Odepni kolíček. Táhni provázek nahoru, až je značka 20 cm těsně pod pravítky. Znovu ho připni. Změř deset návratů. Potom totéž udělej se značkou 10 cm.",
     ]
 checks:
   - [
-      "Kulička krouží",
+      "Matice krouží",
       "Zastav ji a nech ji viset v klidu. Posuň ji přesně podél hrany stolu. Jen otevři prsty a nestrkej. Měř znovu od nuly.",
     ]
   - [
-      "Kulička spadla z uzlíku",
-      "Zavaž přes uzlík ještě jeden uzel. Plastelínu kolem něj pevně stiskni. Znovu změř značky od středu kuličky.",
+      "Značka sjela pod pravítka",
+      "Odepni kolíček. Vytáhni značku zpět těsně pod pravítka. Připni kolíček tak, aby držel provázek i pravítko. Měř znovu.",
     ]

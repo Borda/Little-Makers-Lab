@@ -3,10 +3,8 @@ question: 🔮 Odhadni – Kolik mincí v sáčku zavře dvířka s nákladem?
 materials:
   - item: 📦 Krabice s víkem
     detail: asi 25 × 15 × 15 cm
-  - item: 📄 Šablona na A4 a tenký karton 8 × 6 cm
-  - item: 🥤 2 rovná brčka
-    detail: 20 cm
-  - item: 🧶 Provázek 23 cm a páska
+  - item: 📄 Šablona a 2 čtvrtky A4
+  - item: 🧶 Provázek 22 cm a páska
 tools:
   - item: ✂️ Nůžky a lepidlo
   - item: 📏 Pravítko a tužka
@@ -16,19 +14,19 @@ tools:
     alternative: podložky
 steps:
   - "Vystřihni šablonu. Plán nalep na víko. 🧑 Dospělý vyřízne otvor."
-  - Přilep brčka na plán. Kloužou mezi nimi dvířka?
-  - Přilep fix. Veď provázek od dvířek přes fix k sáčku.
+  - Přilep na plán kolejnice a zarážky. Kloužou v nich dvířka?
+  - Přilep fix. Veď provázek od dvířek přes fix k sáčku. Nakonec přidej střechu.
   - "Zapiš do tabulky tři tipy. Začni s prázdnými dvířky. Drž je prstem u čáry. ✅ Vlož minci do sáčku a zvedni prst. Otvor nezmizel? Vrať dvířka k čáře a přidej minci. Zapiš počet v sáčku, vysyp ho a zkus další náklad."
 rows: [Na dvířkách, Můj tip, V sáčku]
 variants: [0, 2, 4]
-reason: Sáček táhne za provázek. Dvířka se rozjedou, až tah přemůže tření. Náklad je tlačí k plánu, a tak tření zesílí. Proto i plnou bednu odsuneš hůř než prázdnou. Vyšel ti tip?
+reason: Sáček táhne za provázek. Dvířka se rozjedou, až tah přemůže tření. Náklad je tlačí dolů, a tak tření zesílí. Proto i plnou bednu odsuneš hůř než prázdnou. Vyšel ti tip?
 help: Vyřízněte otvor. Mince a provázek držte dál od batolat. Klouže-li krabice, zastavte.
 challenges:
   child: "Dvířka se 2 mincemi zavři třikrát, sáček vždy vysyp. O kolik se počty liší?"
-  teen: "Přilep na dvířka 6 mincí. Tipni podle tabulky počet v sáčku a ověř ho."
-easier: Mladší pomocník vkládá mince do sáčku a hlásí „zavřeno“.
+  teen: "Přilep 6 mincí, třetí pár navrch. Tipni podle tabulky počet a ověř ho."
+easier: Vynech střechu. Mladší pomocník vkládá mince a hlásí „zavřeno“.
 next: Sáček zavřel dvířka. Teď spusť řetěz jednou kostkou.
-how: 🛠️ Sestav dvířka
+how: 🛠️ Postav domek
 why: 💡 Sleduj tah provázku
 test: 🧪 Spočítej mince
 improve: 🚀 Přidej náklad
@@ -36,31 +34,39 @@ gap: Mince na dvířkách
 construction:
   - [
       "Vystřihni plán a díly",
-      "Ze šablony vystřihni plán 18 × 8 cm a papír na sáček 8 × 5 cm. Dvířka 8 × 6 cm nalep na tenký karton a vystřihni. Bez tiskárny díly narýsuj podle obrázku. Čára startu je 1 cm od jednoho konce plánu, čára zarážek 2 cm od druhého.",
+      "Ze šablony vystřihni plán 15 × 9 cm a papír na sáček 5 × 8 cm. Dvířka 6 × 8 cm nalep na čtvrtku a vystřihni. Bez tiskárny díly narýsuj podle obrázku. Čára startu je 1 cm od levého konce plánu, čára zarážek 2 cm od pravého.",
     ]
   - [
       "Připrav víko",
-      "Celý plán nalep doprostřed šířky víka. Konec s čárou startu srovnej s kratší hranou víka. 🧑 Dospělý vyřízne skrz plán i víko otvor 5 × 4 cm. Vrať víko na krabici.",
+      "Plán přilož k delší hraně víka. Čára startu je vlevo. Vpravo nech přesně 5 cm a plán přilep. 🧑 Dospělý propíchne nůžkami roh otvoru a vyřízne ho skrz plán i víko. Vyříznutý kousek schovej na zarážky. Vrať víko na krabici.",
     ]
   - [
-      "Přilep brčka a zarážky",
-      "Z každého brčka odstřihni 2 cm. Dlouhé kusy polož na plán podél dlouhých okrajů a přilep je z vnější strany. Krátké kusy přilep za čáru zarážek. Uprostřed mezi nimi nech mezeru na provázek. 💡 Drhnou dvířka? Srovnej brčka, ať jsou všude stejně daleko od sebe.",
+      "Přilep kolejnice",
+      "Ze zbytku čtvrtky vystřihni 2 pruhy 15 × 3 cm. Každý podélně přehni napůl a zase pootevři. Lepidlo dej jen na spodní půlku. Ohyb patří na okraj plánu, otevřená strana míří ke dvířkům. ⏳ Nech 5 minut schnout. 💡 Drhnou dvířka? Nadzvedni horní půlku prstem.",
+    ]
+  - [
+      "Přilep zarážky",
+      "Z vyříznutého kousku ustřihni 2 zarážky 1 × 2 cm. Přilep je za čáru zarážek, každou těsně k jedné kolejnici. Uprostřed zůstane mezera na provázek. Zasuň dvířka zleva pod obě kolejnice, ryskou k otvoru.",
     ]
   - [
       "Slož sáček",
-      "Papír 8 × 5 cm přelož napůl. Ohyb je dole, nahoře zůstane otvor. Oba boky přelep páskou. Sáček je vysoký 4 cm. Ustřihni 23 cm provázku.",
+      "Papír 5 × 8 cm přelož napůl. Ohyb je dole, nahoře zůstane otvor. Oba boky přelep páskou. Sáček je vysoký 4 cm. Ustřihni 22 cm provázku.",
     ]
   - [
       "Spoj dvířka se sáčkem",
-      "Konce fixu přilep ke kratší hraně víka, naproti čáře startu. Zadní hranu dvířek polož na čáru. Přilep 2 cm provázku na dvířka, doprostřed hrany u otvoru. Veď ho mezi zarážkami a přes fix. Poslední 2 cm přilep na sáček ze strany u krabice.",
+      "Fix polož podél pravé hrany víka až k přednímu rohu a jeho konce přilep. Dvířka posuň doleva, až bude jejich levá hrana na čáře startu. Na konci provázku udělej uzel. Těsně před uzlem ho přilep 2 cm páskou k rysce. Veď ho mezi zarážkami a přes fix. Poslední 2 cm přilep na sáček ze strany u krabice.",
     ]
   - [
       "Vyzkoušej cestu",
-      "Prázdný sáček nech viset. Rukou posuň dvířka k zarážkám. Zmizel celý otvor? Visí sáček nad stolem? Vrať dvířka k čáře. 💡 Při pokusu polož mince na dvířka po dvou vedle sebe a přelep je páskou.",
+      "Prázdný sáček nech viset. Prstem posuň dvířka k zarážkám. Zmizel celý otvor? Visí sáček nad stolem? Vrať dvířka k čáře. 💡 Při pokusu polož mince doprostřed dvířek po dvou vedle sebe a přelep je páskou.",
+    ]
+  - [
+      "Přidej střechu a okna",
+      "Druhou čtvrtku A4 podélně přelož napůl a slep. U ohybu odměř z obou stran 5 cm a odstřihni rohy šikmo dolů. Střechu polož naplocho, ohybem od sebe. Spodní 2 cm přilep na víko u vzdálené hrany. Zbytek čouhá za krabici. Pod střechu nakresli okna. Teď je z krabice domek.",
     ]
 checks:
   - ["Dvířka se zkřížila", "Provázek táhne za kraj. Přilep ho přesně doprostřed hrany dvířek."]
   - ["Sáček už leží na stole", "Provázek je moc dlouhý. Odlep sáček a přilep ho na provázek výš."]
 craft_title: Plán, dvířka a sáček
 craft_link: Šablona
-craft_hint: Vystřihni bílý plán, žlutá dvířka a modrý sáček po obrysu. Ryska na dvířkách patří provázku. Zelená místa patří brčkům a zarážkám. Otvor v plánu nestříhej, vyřízne ho dospělý i s víkem.
+craft_hint: Vystřihni bílý plán, žlutá dvířka a modrý sáček po obrysu. Ryska na dvířkách patří provázku, kroužek je klika. Zelená místa patří kolejnicím a zarážkám. Otvor v plánu nestříhej, vyřízne ho dospělý i s víkem.

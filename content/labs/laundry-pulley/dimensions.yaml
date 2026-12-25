@@ -1,12 +1,22 @@
-# Centimetres. The open line passes behind the cup.
-string: 50
+# Centimetres. A shoebox stands open side down with a pencil post in each corner of its right long wall.
+box: [18, 30, 11]
+card: 0.25
+pencil_length: 17.5
+pencil_diameter: 0.75
+spool_height: 4
+spool_flange: 3
+spool_core: 2.2
+tape_stop: 1
+string: 90
 diameter: 0.3
-cup_base: 7
-cup_height: 8
 peg_length: 6
 peg_width: 1
+# Lines on the box from its near edge. The hand moves between the first two. The sock starts at the last.
+stop_line: 6
+hand_line: 9
+sock_line: 15
 pull: 3
-# A small ankle sock laid flat, pointing towards the child.
-sock_length: 13
-cuff_width: 5
-foot_length: 10
+# A small child's sock hanging by its cuff, with the toe towards the child.
+sock_length: 11
+cuff_width: 4.6
+foot_length: 8

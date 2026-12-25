@@ -1,36 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" stroke-linecap="round" stroke-linejoin="round">
   <title>The same shift tilts a shorter string more</title>
-  <path d="M130.0 14.0L130.0 19.4M130.0 23.4L130.0 28.8M130.0 32.8L130.0 38.1M130.0 42.1L130.0 47.5M130.0 51.5L130.0 56.9M130.0 60.9L130.0 66.2M130.0 70.2L130.0 75.6M130.0 79.6L130.0 85.0M130.0 89.0L130.0 94.4M130.0 98.4L130.0 103.8M130.0 107.8L130.0 113.1M130.0 117.1L130.0 122.5" fill="none" stroke="#4A6273" stroke-width="1.5" stroke-linecap="butt"/>
-  <path d="M130.0 12.0L119.5 116.5" fill="none" stroke="#1F4E86" stroke-width="3"/>
-  <g>
-    <circle cx="119.5" cy="116.474" r="5.25" fill="#EF593A" stroke="#9C2F22" stroke-width="1.8"/>
-    <path d="M123.3 117.5Q122.4 120.3 119.5 120.4" fill="none" stroke="#CC4128" stroke-width="1.6"/>
+  <path d="M130.00 14.00L130.00 19.14M130.00 23.26L130.00 28.40M130.00 32.52L130.00 37.66M130.00 41.78L130.00 46.92M130.00 51.04L130.00 56.18M130.00 60.30L130.00 65.44M130.00 69.56L130.00 74.70M130.00 78.82L130.00 83.96M130.00 88.08L130.00 93.22M130.00 97.34L130.00 102.48M130.00 106.60L130.00 111.74M130.00 115.86L130.00 121.00" fill="none" stroke="#4A6273" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M130.0 13.0L121.4 116.0" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+  <g transform="translate(121.36 120.654) rotate(4.58857)">
+    <path d="M0.0 -5.0L4.3 -2.5L4.3 2.5L0.0 5.0L-4.3 2.5L-4.3 -2.5ZM-2.5 0A2.5 2.5 0 1 0 2.5 0A2.5 2.5 0 1 0 -2.5 0Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.2" fill-rule="evenodd"/>
+    <path d="M3.4 -1.3V2.0L0.4 3.9" fill="none" stroke="#9FB3BF" stroke-width="0.792"/>
+    <path d="M0 -6.2V-2.2" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+    <circle cx="0" cy="-5.7" r="0.9" fill="#1F4E86"/>
   </g>
-  <rect x="96" y="4" width="68" height="8" rx="2" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="118.6" y="5" width="11" height="7" rx="1" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="130.4" y="5" width="11" height="7" rx="1" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
   <g data-role="dimension">
-    <path d="M104 12L104 117M110 12L98 12M110 117L98 117" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="54" y="73.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">30 cm</text>
+    <path d="M104 13L104 120.7M110 13L98 13M110 120.7L98 120.7" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="52" y="76.8269" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">30 cm</text>
   </g>
-  <path d="M285.0 14.0L285.0 18.6M285.0 22.6L285.0 27.2M285.0 31.2L285.0 35.7M285.0 39.7L285.0 44.3M285.0 48.3L285.0 52.9M285.0 56.9L285.0 61.5M285.0 65.5L285.0 70.0M285.0 74.0L285.0 78.6M285.0 82.6L285.0 87.2" fill="none" stroke="#4A6273" stroke-width="1.5" stroke-linecap="butt"/>
-  <path d="M285.0 12.0L274.5 81.2" fill="none" stroke="#1F4E86" stroke-width="3"/>
-  <g>
-    <circle cx="274.5" cy="81.208" r="5.25" fill="#EF593A" stroke="#9C2F22" stroke-width="1.8"/>
-    <path d="M278.3 82.3Q277.4 85.0 274.5 85.1" fill="none" stroke="#CC4128" stroke-width="1.6"/>
+  <path d="M285.00 14.00L285.00 19.22M285.00 23.40L285.00 28.62M285.00 32.79L285.00 38.01M285.00 42.19L285.00 47.41M285.00 51.59L285.00 56.81M285.00 60.99L285.00 66.21M285.00 70.38L285.00 75.60M285.00 79.78L285.00 85.00" fill="none" stroke="#4A6273" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M285.0 13.0L276.4 79.8" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+  <g transform="translate(276.36 84.4797) rotate(6.8921)">
+    <path d="M0.0 -5.0L4.3 -2.5L4.3 2.5L0.0 5.0L-4.3 2.5L-4.3 -2.5ZM-2.5 0A2.5 2.5 0 1 0 2.5 0A2.5 2.5 0 1 0 -2.5 0Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.2" fill-rule="evenodd"/>
+    <path d="M3.4 -1.3V2.0L0.4 3.9" fill="none" stroke="#9FB3BF" stroke-width="0.792"/>
+    <path d="M0 -6.2V-2.2" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+    <circle cx="0" cy="-5.7" r="0.9" fill="#1F4E86"/>
   </g>
-  <rect x="251" y="4" width="68" height="8" rx="2" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="273.6" y="5" width="11" height="7" rx="1" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="285.4" y="5" width="11" height="7" rx="1" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
   <g data-role="dimension">
-    <path d="M259 12L259 82M265 12L253 12M265 82L253 82" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="209" y="56" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">20 cm</text>
+    <path d="M259 13L259 84.5M265 13L253 13M265 84.5L253 84.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="207" y="58.7399" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">20 cm</text>
   </g>
-  <path d="M440.0 14.0L440.0 18.3M440.0 22.3L440.0 26.6M440.0 30.6L440.0 34.8M440.0 38.8L440.0 43.1M440.0 47.1L440.0 51.4" fill="none" stroke="#4A6273" stroke-width="1.5" stroke-linecap="butt"/>
-  <path d="M440.0 12.0L429.5 45.4" fill="none" stroke="#1F4E86" stroke-width="3"/>
-  <g>
-    <circle cx="429.5" cy="45.3879" r="5.25" fill="#EF593A" stroke="#9C2F22" stroke-width="1.8"/>
-    <path d="M433.3 46.4Q432.4 49.2 429.5 49.3" fill="none" stroke="#CC4128" stroke-width="1.6"/>
+  <path d="M440.00 14.00L440.00 19.47M440.00 23.84L440.00 29.31M440.00 33.69L440.00 39.16M440.00 43.53L440.00 49.00" fill="none" stroke="#4A6273" stroke-width="1.5" stroke-linecap="butt"/>
+  <path d="M440.0 13.0L431.4 43.3" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+  <g transform="translate(431.36 47.9478) rotate(13.8865)">
+    <path d="M0.0 -5.0L4.3 -2.5L4.3 2.5L0.0 5.0L-4.3 2.5L-4.3 -2.5ZM-2.5 0A2.5 2.5 0 1 0 2.5 0A2.5 2.5 0 1 0 -2.5 0Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.2" fill-rule="evenodd"/>
+    <path d="M3.4 -1.3V2.0L0.4 3.9" fill="none" stroke="#9FB3BF" stroke-width="0.792"/>
+    <path d="M0 -6.2V-2.2" fill="none" stroke="#1F4E86" stroke-width="1.8"/>
+    <circle cx="0" cy="-5.7" r="0.9" fill="#1F4E86"/>
   </g>
-  <rect x="406" y="4" width="68" height="8" rx="2" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="428.6" y="5" width="11" height="7" rx="1" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
+  <rect x="440.4" y="5" width="11" height="7" rx="1" fill="#E8AE69" stroke="#8F4A26" stroke-width="1.6"/>
   <g data-role="dimension">
-    <path d="M414 12L414 47M420 12L408 12M420 47L408 47" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="364" y="38.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
+    <path d="M414 13L414 47.9M420 13L408 13M420 47.9L408 47.9" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="362" y="40.4739" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
   </g>
 </svg>

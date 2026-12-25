@@ -1,19 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
   <title>Draw the first pair and its shape in the key</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <path d="M57.5 188.0L66.5 188.0L66.5 44.0L57.5 44.0Z" fill="#E3AE6C" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M63.6 186.2L66.5 186.2L66.5 45.8L63.6 45.8Z" fill="#C98B4B" stroke="none" stroke-width="0"/>
-  <path d="M57.5 188.0L66.5 188.0L66.5 44.0L57.5 44.0Z" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M59.8 104.0L119.8 104.0L119.8 44.0L59.8 44.0Z" fill="#F59A3C" stroke="#9C2F22" stroke-width="2"/>
-  <path d="M70.5 80.0L114.9 80.0L114.9 68.0L70.5 68.0Z" fill="#C8452F" stroke="none" stroke-width="0"/>
-  <path d="M54.8 98.0L72.2 98.0L72.2 50.0L54.8 50.0Z" fill="#FFF0B8" stroke="#8A5A12" stroke-width="1.2"/>
-  <path d="M143.9 188.0L152.9 188.0L152.9 44.0L143.9 44.0Z" fill="#E3AE6C" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M150.0 186.2L152.9 186.2L152.9 45.8L150.0 45.8Z" fill="#C98B4B" stroke="none" stroke-width="0"/>
-  <path d="M143.9 188.0L152.9 188.0L152.9 44.0L143.9 44.0Z" fill="none" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M146.2 104.0L206.2 104.0L206.2 44.0L146.2 44.0Z" fill="#3B82BF" stroke="#1F4E86" stroke-width="2"/>
-  <path d="M193.6 74.0L193.3 71.7L192.8 69.5L191.8 67.4L190.5 65.5L188.8 63.9L187.0 62.6L184.9 61.6L182.6 61.0L180.4 60.8L178.1 61.0L175.8 61.6L173.8 62.6L171.9 63.9L170.2 65.5L168.9 67.4L167.9 69.5L167.4 71.7L167.2 74.0L167.4 76.3L167.9 78.5L168.9 80.6L170.2 82.5L171.9 84.1L173.8 85.4L175.8 86.4L178.1 87.0L180.4 87.2L182.6 87.0L184.9 86.4L186.9 85.4L188.8 84.1L190.5 82.5L191.8 80.6L192.8 78.5L193.3 76.3Z" fill="#FFFFFF" stroke="none" stroke-width="0"/>
-  <path d="M141.2 98.0L158.6 98.0L158.6 50.0L141.2 50.0Z" fill="#FFF0B8" stroke="#8A5A12" stroke-width="1.2"/>
-  <path d="M238 192V34H372V192q-11.2 9 -22.3 0q-11.2 -9 -22.3 0q-11.2 9 -22.3 0q-11.2 -9 -22.3 0q-11.2 9 -22.3 0q-11.2 -9 -22.3 0Z" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+  <path d="M49.5 203.0L58.5 203.0L58.5 23.0L49.5 23.0Z" fill="#E3AE6C" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M55.6 201.2L58.5 201.2L58.5 24.8L55.6 24.8Z" fill="#C98B4B"/>
+  <path d="M48.5 107.0L117.3 107.0L117.3 47.0L48.5 47.0Z" fill="#F59A3C" stroke="#9C2F22" stroke-width="2"/>
+  <path d="M58.5 105.8L58.5 48.2" fill="none" stroke="#9C2F22" stroke-width="1.2"/>
+  <path d="M64.5 83.0L112.5 83.0L112.5 71.0L64.5 71.0Z" fill="#C8452F"/>
+  <path d="M47.8 47.0L60.2 47.0L60.2 25.4L47.8 25.4Z" fill="#FFF0B8" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M47.8 128.6L60.2 128.6L60.2 107.0L47.8 107.0Z" fill="#FFF0B8" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M135.9 203.0L144.9 203.0L144.9 23.0L135.9 23.0Z" fill="#E3AE6C" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M142.0 201.2L144.9 201.2L144.9 24.8L142.0 24.8Z" fill="#C98B4B"/>
+  <path d="M134.9 107.0L203.7 107.0L203.7 47.0L134.9 47.0Z" fill="#3B82BF" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M144.9 105.8L144.9 48.2" fill="none" stroke="#1F4E86" stroke-width="1.2"/>
+  <path d="M187.5 77.0L187.3 74.7L186.7 72.5L185.7 70.4L184.4 68.5L182.8 66.9L180.9 65.6L178.8 64.6L176.6 64.0L174.3 63.8L172.0 64.0L169.8 64.6L167.7 65.6L165.8 66.9L164.2 68.5L162.9 70.4L161.9 72.5L161.3 74.7L161.1 77.0L161.3 79.3L161.9 81.5L162.9 83.6L164.2 85.5L165.8 87.1L167.7 88.4L169.8 89.4L172.0 90.0L174.3 90.2L176.6 90.0L178.8 89.4L180.9 88.4L182.8 87.1L184.4 85.5L185.7 83.6L186.7 81.5L187.3 79.3Z" fill="#FFFFFF"/>
+  <path d="M134.2 47.0L146.6 47.0L146.6 25.4L134.2 25.4Z" fill="#FFF0B8" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M134.2 128.6L146.6 128.6L146.6 107.0L134.2 107.0Z" fill="#FFF0B8" stroke="#8A5A12" stroke-width="1.2"/>
+  <path d="M238 192V34H372V192q-11.2 9 -22.3 0q-11.2 -9 -22.3 0q-11.2 9 -22.3 0q-11.2 -9 -22.3 0q-11.2 9 -22.3 0q-11.2 -9 -22.3 0Z" fill="#FFFFFF"/>
   <path d="M238 192V34H372V192" fill="none" stroke="#4A6273" stroke-width="2"/>
   <path d="M372 192q-11.2 9 -22.3 0q-11.2 -9 -22.3 0q-11.2 9 -22.3 0q-11.2 -9 -22.3 0q-11.2 9 -22.3 0q-11.2 -9 -22.3 0" fill="none" stroke="#4A6273" stroke-width="1.2"/>
   <path d="M260.78 104.2v-43.2" fill="none" stroke="#F59A3C" stroke-width="8.1"/>

@@ -4,10 +4,10 @@ Which way does the chin go as the mouth opens a little, and what happens in fron
 
 ## 🧪 Family trial
 
-Use a pencil and a sheet of A5 paper or a similar scrap. Sit indoors at a table. Draw one side of a head with one dot in front of the ear and one on the resting chin. In the card table, guess with an arrow for a direction or a dot for no movement.
+Use a pencil and a sheet of A5 paper or a similar scrap. Sit indoors at a table. Draw one side of a head with one dot in front of the ear and one on the resting chin. In the card table, guess with an arrow for a direction, a ring for turning on the spot or a dot for no movement.
 
 1. Sit with the teeth apart. Rest the fingertips of one hand lightly in front of one ear. Touch the chin with the forefinger of the other hand and let it ride along.
-2. Open the mouth about a finger’s width, twice. Follow the chin first and the place by the ear second. Draw both results as arrows from the dots and in the table.
+2. Open the mouth about a finger’s width, twice. Follow the chin first and the place by the ear second. Draw both results at the dots and in the table with the same signs.
 3. Put the fingers back. Slide the chin a little forward and return. Record what happened by the ear, or a question mark if the sensation is unclear.
 
 Use small, unforced movements and stop at any discomfort. The child can then watch an adult’s chin from the side instead. An adult otherwise only checks the direction from the side. These are qualitative observations. The skin can move over the joint. The explanation picture enlarges the end of the jaw and exaggerates both motions. It also leaves out the small slide during opening.
@@ -32,6 +32,8 @@ The resting, slightly open and forward outlines all fit the sheet. The model pre
 - Moving the chin forward is mostly a sliding (translation) of the jaw joint.[^3] Same study and group as above.
 
 ## 📝 Changelog
+
+- **v3.1** — Clarify step 1 and building steps 3 and 4. Correct the English wording of the challenges.
 
 - **v3.0** — Add a simpler start and a link to *Food in the oesophagus*. Redraw the illustrations in the shared style. Revise the question, steps, adult guidance and explanation. Update the model dimensions.
 

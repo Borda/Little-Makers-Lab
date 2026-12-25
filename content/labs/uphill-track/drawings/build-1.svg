@@ -2,7 +2,7 @@
   <title>Mark the short cuts on both long edges</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
   <rect x="98" y="52" width="277.2" height="92.4" rx="0" fill="#FAC151" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M98 65.2H375.2M98 131.2H375.2" fill="none" stroke="#153449" stroke-width="1.7"/>
+  <path d="M98 65.2H375.2M98 131.2H375.2M111.2 52V65.2M362 52V65.2M111.2 131.2V144.4M362 131.2V144.4" fill="none" stroke="#153449" stroke-width="1.7"/>
   <path d="M117.8 52.0V65.2M137.6 52.0V65.2M157.4 52.0V65.2M177.2 52.0V65.2M197.0 52.0V65.2M216.8 52.0V65.2M236.6 52.0V65.2M256.4 52.0V65.2M276.2 52.0V65.2M296.0 52.0V65.2M315.79999999999995 52.0V65.2M335.6 52.0V65.2M355.4 52.0V65.2M117.8 131.2V144.39999999999998M137.6 131.2V144.39999999999998M157.4 131.2V144.39999999999998M177.2 131.2V144.39999999999998M197.0 131.2V144.39999999999998M216.8 131.2V144.39999999999998M236.6 131.2V144.39999999999998" fill="none" stroke="#153449" stroke-width="1.7"/>
   <g data-role="dimension">
     <path d="M98 40L375.2 40M98 34L98 46M375.2 34L375.2 46" fill="none" stroke="#1C62A4" stroke-width="3"/>
@@ -17,8 +17,8 @@
     <text data-role="measure" x="128" y="192.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M385.2 131.2L385.2 144.4M391.2 131.2L379.2 131.2M391.2 144.4L379.2 144.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="352" y="178.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
+    <path d="M385.2 131.2L385.2 144.4M391.2 131.2L379.2 131.2M391.2 144.4L379.2 144.4M362 156.4L375.2 156.4M362 150.4L362 162.4M375.2 150.4L375.2 162.4" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="358" y="192.4" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2 cm</text>
   </g>
 
   <g data-symbol="hands/write" transform="translate(236.6 144.4) rotate(3) scale(0.945 0.945)">

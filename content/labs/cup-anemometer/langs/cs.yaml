@@ -4,24 +4,26 @@ materials:
   - item: 🥛 4 papírové kelímky
     detail: stejné, Ø i výška 5 cm
   - item: 📦 Karton
-    detail: 2 pásky 20 × 2 cm, 2–3 mm silné
-  - item: 🟨 Průhledná lepicí páska
-  - item: 📌 Špendlík 15 mm, 🟤 plastelína 200 g
+    detail: 2 pásky 20 × 3 cm, 2–3 mm silné
+  - item: 🍼 Láhev 0,5 l s víčkem, 🪨 kamínky do 1 cm
+  - item: 🪵 Špejle 30 cm, 🖊️ čepička od fixu
+    detail: bez dírky
+  - item: 🟨 Průhledná páska, 🟩 lepidlo
 tools:
-  - item: ✏️ Tupá tužka s gumou
-    detail: asi 14 cm
+  - item: 🪛 Šídlo pro dospělého, ✏️ tužka
   - item: ✂️ Nůžky, 🖊️ červený fix
-  - item: 🕒 Stopky, 💺 židle (stolička)
+  - item: 🕒 Stopky, 💺 židle (stůl)
   - item: 📏 Pravítko, 📦 karton A4 jako vějíř
+  - item: 🥛 Kelímek na kamínky
 steps:
-  - Slep z pásků kříž. Vybarvi jeden kelímek, závodníka. Přilep kelímky naležato, otvory za sebou.
-  - Dej tužku do plastelíny. 🧑 Dospělý připíchne kříž.
+  - Slep z pásků kříž a doprostřed nasaď čepičku. Vybarvi jeden kelímek, závodníka. Přilep kelímky naležato, otvory za sebou.
+  - Postav špejli do láhve s kamínky. 🧑 Díry udělá dospělý. Nasaď kříž.
   - Zapiš tři tipy. Postav anemometr na židli za zeď nebo keř. Přidrž závodníka prstem před sebou. Spusť stopky, pusť ho a 1 min počítej jeho návraty.
   - ✅ Zapiš otáčky. Změř stejně volné místo a znovu závětří. Když hřmí, jdi hned dovnitř.
 rows: [Místo, Tip, Otáčky]
 variants: [V závětří, Na větru, Závětří znovu]
 reason: Vítr tlačí do otvoru kelímku víc než do dna, proto se kříž točí. Silnější vítr ho obvykle točí rychleji. Vyšel ti tip? Tak se točí i anemometr na stožáru.
-help: Vystřihněte pásky. Hrot skryjte v gumě, volný špendlík vyjměte. Venku vyberte povolené místo. V dešti, bouřce i vichru jděte domů, měřte klid, ovívání, klid.
+help: Vystřihněte pásky. Šídlem udělejte díru v kříži a ve víčku. Venku vyberte povolené místo. V dešti, bouřce i vichru jděte domů, měřte klid, ovívání, klid.
 easier: Mladší pomocník tleskne pokaždé, když se červený kelímek vrátí.
 next: Víš, jak moc fouká. Postav korouhev a zjisti, odkud!
 challenges:
@@ -35,32 +37,35 @@ gap: Doba měření
 construction:
   - [
       "Vyznač tečky",
-      "Vezmi dva pásky kartonu 20 × 2 cm, které vystřihl dospělý. Na každý udělej fixem tři tečky. Prostřední je 10 cm od konce, krajní jsou 2 cm od konců. Pomůže ti šablona.",
+      "Vezmi dva pásky kartonu 20 × 3 cm, které vystřihl dospělý. Na každý udělej fixem tři tečky. Prostřední je 10 cm od konce, krajní jsou 2 cm od konců. Pomůže ti šablona.",
     ]
   - [
       "Slep kříž",
-      "Polož pásky prostředními tečkami na sebe. Natoč je do rovného kříže. Přes střed přitlač kousek průhledné pásky. Tečku pod ní pořád vidíš.",
+      "Natři lepidlem na jednom pásku jen prostřední čtverec 3 × 3 cm. Druhý pásek polož napříč přesně na čtverec, tečkami nahoru. Přitlač ho a pomalu napočítej do třiceti. Drží kříž rovně?",
+    ]
+  - [
+      "Nasaď čepičku",
+      "🧑 Dospělý propíchne prostřední tečku šídlem a tužkou díru rozšíří tak, aby čepička šla ztuha. Drž kříž u středu. Protlač čepičku zespodu zavřeným koncem napřed, až její spodek lícuje s kartonem. Nahoře ji přilep ke každému rameni kouskem pásky.",
     ]
   - [
       "Přilep závodníka",
-      "Vybarvi jeden kelímek červeně. Polož ho na bok na krajní tečku a okraj srovnej s hranou ramene. Ustřihni lepicí pásku dlouhou jako tužka a veď ji přes kelímek. Jeden konec přitlač na rameno, druhý zahni přes konec ramene dospod.",
+      "Polož kříž čepičkou nahoru. Vybarvi jeden kelímek červeně. Polož ho na bok na krajní tečku, otvorem doleva. Okraj srovnej s levou hranou ramene. Veď přes něj pásku dlouhou jako tužka. Jeden konec přitlač na rameno, druhý zahni přes konec ramene dospod.",
     ]
   - [
       "Přidej tři kelímky",
-      "Otoč kříž tak, aby prázdné rameno mířilo od tebe. Přilep další kelímek stejně jako závodníka. Otvor míří na obrázku zase doleva. Opakuj to, dokud má každé rameno svůj kelímek.",
+      "Otoč kříž tak, aby prázdné rameno mířilo od tebe. Přilep další kelímek stejně jako závodníka. Otvor míří na obrázku zase doleva. Opakuj to, dokud má každé rameno svůj kelímek. Jdou všechny otvory dokola za sebou?",
     ]
   - [
-      "Postav tužku",
-      "Vymodeluj podstavu širokou asi 10 cm a vysokou 2 cm. Zatlač tužku do středu až na dno, gumou nahoru. Přimáčkni kolem ní plastelínu. Stojí rovně?",
+      "Postav stojan",
+      "🧑 Dospělý udělá šídlem díru doprostřed víčka. Postav špejli do láhve špičkou dolů. Drž ji uprostřed a nasyp kolem ní kamínky až po hrdlo. Navlékni víčko na špejli a zašroubuj ho. Nad víčkem kouká asi 8 cm špejle.",
     ]
   - [
       "Nasaď kříž",
-      "🧑 Dospělý propíchne prostřední tečku a kroužením špendlíku dírku trochu rozšíří. Zapíchne hrot do gumy a pod hlavičkou nechá mezeru 1 mm. Postrč kelímek. Točí se kříž volně? Když se špendlík uvolní, kříž zastav a zavolej dospělého.",
+      "Navlékni čepičku na špejli, až se špejle uvnitř opře o zavřený konec. Postrč kelímek. Točí se kříž volně? Můžeš ho kdykoli zvednout a sundat. Při hře ho na špejli nech, ať se o ni nikdo nepíchne.",
     ]
 checks:
-  - ["Kříž se hned zastaví", "Hlavička tlačí na karton. 🧑 Dospělý povytáhne špendlík o 1 mm."]
-  - ["Jeden kelímek míří jinam", "Odlep ho, obrať a přilep tak, aby šly otvory dokola za sebou."]
+  - ["Kříž visí nakřivo", "Na rameno, které je výš, přilep páskou kousek kartonu. Přidávej, až se kříž srovná."]
   - ["Závodník splývá v kruh", "Počítej jen 10 sekund. Znovu změř všechna tři místa stejně dlouho."]
 craft_title: Střed kříže a poloha kelímků
 craft_link: Ramena
-craft_hint: Obkresli oba pásky na karton. Dospělý je vystřihne. Přenes tečky. Překryj středové čtverce do kříže. Otoč vždy prázdné rameno nahoru. Polož kelímek bokem na krajní tečku. Otvor míří doleva a jeho okraj lícuje s hranou ramene.
+craft_hint: Obkresli oba pásky na karton. Dospělý je vystřihne. Přenes tečky. Slep prostřední čtverce do kříže. Otoč vždy prázdné rameno nahoru. Polož kelímek bokem na krajní tečku. Otvor míří doleva a jeho okraj lícuje s hranou ramene.

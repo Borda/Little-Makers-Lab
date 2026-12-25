@@ -1,4 +1,4 @@
-# Centimetres. Rail spacing is measured at the two upper outer edges.
+# Centimetres. Rail spacing is measured between the two folded ridges.
 cup_height: 8
 rim_radius: 3.9
 base_radius: 2.6
@@ -6,18 +6,20 @@ cup_wall: 0.06
 start_offsets: [0, -1, 1]
 challenge_offset: 2
 rail_gauge: 8
-rail_length: 30
-rail_height: 2.6
-rail_width: 0.24
-board_length: 34
-board_width: 24
-board_depth: 0.45
+rail_length: 29.7
+# An 8 cm strip of thin card folded into four panels: foot, two layers of the upright, foot.
+rail_strip: 8
+rail_height: 2
+rail_width: 0.1
+board_length: 32
+board_width: 20
+board_depth: 0.4
+# A shorter piece of the same profile stands under the start end.
 rise: 2
+leg_length: 20
+leg_inset: 2
 start_x: -9
 towel_x: 13
 towel_length: 6
-# An A4 sheet folded lengthways into quarters. The start line is 6 cm from the upper end.
-strip_length: 29.7
-strip_width: 5.25
-tape_feet: [-11, 8]
-tape_foot: 1.2
+# The outer edge of each foot lies on a line this far from the middle.
+foot_line: 6

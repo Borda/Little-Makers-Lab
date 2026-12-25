@@ -6,7 +6,7 @@ The range starts at 7 because the child has to lift a glass lid by its knob, hol
 
 ## 🧪 Family trial
 
-Work at a kitchen table. Provide a clear bowl about 20 cm across inside, a dry glass pot lid about 24 cm across that overhangs the bowl, six ice cubes in a closed freezer bag, a tray, a ruler, three paper towels, a pencil and a kitchen timer or phone.
+Work at a kitchen table. Provide a clear bowl about 20 cm across inside, a dry glass pot lid about 24 cm across that overhangs the bowl, six ice cubes in a closed freezer bag, a tray, a jug for the water, a ruler, three paper towels, a pencil and a kitchen timer or phone.
 
 1. The child seals the ice in the bag and stands the bowl on the tray. An adult pours lukewarm tap water 3 cm deep. Use tap water only, never water from a kettle. The child writes a guess, 1 to 3, in every row of the table.
 2. The child covers the bowl with the dry lid. After 3 minutes the child lifts the lid by the knob, holds it level above the bowl, looks from below and writes the number of the matching picture: 1 a fine mist, 2 separate drops, 3 large joined drops.
@@ -27,7 +27,7 @@ The room-temperature lid is cooler than the lukewarm water, so drops are likely 
 
 **Safety.** Following the [family safety guidance](../../guide/langs/en.md), we strongly recommend adult help with water even at a table. The adult stays at the table and pours only lukewarm tap water, never water from a kettle, so nothing can scald. Wipe up spills straight away so nobody slips. The adult helps to hold a heavy lid. Stop if the bowl or the lid cracks, or water runs onto the floor. A plastic bowl avoids broken glass. Keep the ice in the closed bag.
 
-**Estimated budget.** About CZK 0–10 for the freezer bag and ice. The bowl, lid, tray, towel and timer are borrowed from the kitchen. This is a planning estimate with no purchases or price survey; it falls below the usual CZK 50–200 because everything is reused.
+**Estimated budget.** About CZK 0–10 for the freezer bag and ice. The bowl, lid, tray, jug, towel and timer are borrowed from the kitchen. This is a planning estimate with no purchases or price survey; it falls below the usual CZK 50–200 because everything is reused.
 
 ## 📐 Geometry
 
@@ -63,6 +63,7 @@ The bowl is modelled as a cone frustum and the lid underside as a spherical cap 
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies. Correct the English wording of step 3.
 - **v3.0** — Add a simpler start and a link to *Cloud in a bottle*. Set the suggested age to 7–12 instead of 4–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Show adult help and compare droplet patterns before and after the ice trial.
 - **v1.0** — Introduce *Cloud on a cold lid* with Czech and English instructions, printable illustrations and a 3D assembly model.

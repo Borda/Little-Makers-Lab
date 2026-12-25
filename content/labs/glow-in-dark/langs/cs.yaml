@@ -15,7 +15,7 @@ tools:
   - item: ✂️ Nůžky a ✏️ tužka
 steps:
   - Nalep samolepku na dno. Půlku zakryj kartonem a jeho vnější kraj přilep. Máš klapku.
-  - Zavři víko ⏳ 10 min. Nakresli tipy. 🧑 Dospělý zatemní pokoj. Vsedě sundej víko a zvedni klapku. Jsou obě půlky tmavé?
+  - Zavři víko ⏳ 10 min. Nakresli tipy. Pak nastav minutku na 60 s. 🧑 Dospělý zatemní pokoj. Vsedě sundej víko a zvedni klapku. Jsou obě půlky tmavé?
   - Přitiskni klapku. Sviť shora z 15 cm ⏳ 60 s, ne do očí. Když baterka oslní nebo hřeje, zhasni.
   - Zhasni a zvedni klapku. Počítej nahlas a dívej se hned, u 10 a u 30. ✅ Rozsviť a nakresli, co svítilo.
 rows: [Po zhasnutí, Můj tip, Výsledek]
@@ -51,16 +51,19 @@ construction:
     ]
   - [
       "Zkontroluj tmu",
-      "Posaď se ke krabici a vezmi si baterku i minutku. 🧑 Dospělý zatemní pokoj. Sundej víko a zvedni klapku. Jsou obě půlky stejně tmavé? Teprve pak pokračuj.",
+      "Až minutka zazvoní, nastav ji na 60 s, ale ještě ji nespouštěj. Posaď se s ní a s baterkou ke krabici. 🧑 Dospělý zatemní pokoj. Sundej víko a zvedni klapku. Jsou obě půlky stejně tmavé? Teprve pak pokračuj.",
     ]
   - [
       "Posviť na samolepku",
-      "Polož klapku. Nastav a spusť minutku na 60 s. Jednou rukou klapku přitiskni, druhou sviť rovně dolů z 15 cm, než minutka zazvoní. Nikdy se nedívej do baterky. Když oslní nebo hřeje, hned zhasni.",
+      "Polož klapku a spusť minutku na 60 s. Jednou rukou klapku přitiskni, druhou sviť rovně dolů z 15 cm, než minutka zazvoní. Nikdy se nedívej do baterky. Když oslní nebo hřeje, hned zhasni.",
     ]
   - [
       "Zvedni klapku a porovnej",
       "Zhasni baterku a hned zvedni klapku. Co vidíš? Počítej pomalu nahlas. Všimni si půlek u čísla 10 a u čísla 30. Pak rozsviť a nakresli výsledky vedle tipů.",
     ]
 checks:
-  - ["Obě půlky svítí už před pokusem", "Zavři víko na dalších 10 min. Když svítí dál, nech krabici zavřenou přes noc."]
+  - [
+      "Obě půlky svítí už před pokusem",
+      "Zavři víko na dalších 10 min a zopakuj krok 5. Když svítí dál, nech krabici zavřenou přes noc.",
+    ]
   - ["Klapka se zvedá", "Světlo leze pod karton. Přitiskni klapku na dno a sviť rovně shora."]

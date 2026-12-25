@@ -23,6 +23,7 @@ The three pairs measure 8 × 8 cm. The letter in the top left corner pairs the s
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify building step 3. Correct the English wording of the table and the adult help.
 - **v3.0** — Add a simpler start and a link to *Box handle*. Redraw the illustrations in the shared style. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Reinforced paper* and revise the trial instructions.
 - Drop shop and craft supervision links and keep the practical notes.

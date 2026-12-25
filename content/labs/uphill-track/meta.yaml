@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: uphill-track
 views:
-  preview: { position: [-25, -94, 37], target: [0, 0, 4], scale: 68, size: [1440, 820] }
-  lab: { position: [0, -89, 39], target: [0, 0, 4], scale: 67, size: [1440, 648] }
-minutes: 40
+  preview: { position: [-25, -94, 37], target: [0, 0, 4.6], scale: 47, size: [1440, 820] }
+  lab: { position: [0, -89, 39], target: [0, 0, 4.4], scale: 46, size: [1440, 648] }
+minutes: 30–60
 age: 7–12
 next: ball-transfer
 difficulty: easy
@@ -12,6 +12,7 @@ layout: card
 image: drawings/cover.svg
 caption: 8 cm
 comparison: drawings/marks.svg
+craft: drawings/craft.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }
   - { image: drawings/fault-2.svg }

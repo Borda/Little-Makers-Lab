@@ -8,7 +8,7 @@ The child does every step with an adult at the table. Work on a tray indoors and
 
 - Six cups stand in two rows marked A, B and C. The back row holds the samples and the front row receives the filtered water, so clear liquids are never mixed up.
 - Measure 30 ml with a jug or as six level 5 ml teaspoons. Stir the salt until no grains remain before adding the sand. Undissolved salt would stay in the filter.
-- Stand the lined funnel in the front cup, hold the cup with one hand and pour with the other. Use a fresh filter and a rinsed funnel each time. Stir C again just before pouring so that the sand leaves the cup.
+- Stand the lined funnel in the front cup, hold the cup with one hand and pour with the other. Use a fresh filter and a rinsed funnel each time. The fourth filter is a spare for a torn or blocked one. Stir C again just before pouring so that the sand leaves the cup.
 - Put one drop of each filtered sample on the plate above its letter. Rinse the spoon and shake it off between samples. Look again next morning and wait until evening if a drop is still wet.
 - Allow about 25 minutes, then leave the plate alone overnight. Compare every trace with the plain water in A.
 - Do not taste. Stop if water spills and wipe the table and floor at once. Put the sand and filters in the bin.
@@ -36,6 +36,8 @@ The [scene](scripts/sand_separation.py) shows the setup before the first pour, w
 - The card gives no reason for a filter that stops dripping. Lifting the funnel is a practical tip for the trial.
 
 ## 📝 Changelog
+
+- **v3.1** — Clarify the supplies and the troubleshooting. Correct the English wording of the question, the explanation and steps 3 and 4.
 
 - **v3.0** — Add a simpler start and a link to *Starch from a potato*. Redraw the illustrations in the shared style. Add a picture guide of 7 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 

@@ -23,6 +23,7 @@ Compare a fresh soap film on three matching room-temperature bottles. Keep one o
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify building step 1. Correct the English wording of step 3. Redraw the walkthrough and building picture 1.
 - **v3.0** — Add a simpler start and a link to *Coloured water flow*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Bubble on a bottle* and revise the trial instructions.
 - **v1.2** — Cite UCAR for the bottle demonstration and update the safety references.

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="500" viewBox="0 0 740 500">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="740" height="500" viewBox="-30 -46 790 534">
   <defs>
-    <!-- Side planes use x and height in millimetres. Each wheel has two 3 mm discs. -->
+    <!-- Side planes use x and height in millimetres. A front wheel has two 3 mm discs. The rear wheels are 30 mm wide. -->
     <g id="disc" stroke="#573c2b" stroke-width="1" stroke-linejoin="round">
       <circle r="25" fill="#ae7041"/>
       <circle r="23.8" fill="none" stroke="#db9f5e" stroke-width=".65"/>
@@ -34,16 +34,41 @@
 
   <!-- Far wheels, skewers and straw bearings sit beneath the deck. -->
   <g fill="none" stroke-linecap="round">
-    <path d="M111 316 288 98m164 304 177 -218" stroke="#573c2b" stroke-width="11"/>
-    <path d="M111 316 288 98m164 304 177 -218" stroke="#e8b675" stroke-width="7"/>
+    <path d="M66.9 370.4 332.3 43.4m164 304 177 -218" stroke="#573c2b" stroke-width="11"/>
+    <path d="M66.9 370.4 332.3 43.4m164 304 177 -218" stroke="#e8b675" stroke-width="7"/>
     <path d="M131 291l48 -59m52 -64 41 -51m197 264 133 -164" stroke="#155457" stroke-width="21"/>
     <path d="M131 291l48 -59m52 -64 41 -51m197 264 133 -164" stroke="#4aa5a0" stroke-width="15"/>
     <path d="M201 205l87 23m-85 -26 83 22" stroke="#b74036" stroke-width="4"/>
   </g>
-  <g transform="matrix(2.84 .72 0 -3.28 288.1 97.88)">
-    <use xlink:href="#disc" x="-3.74" y="-4.81"/>
-    <use xlink:href="#disc" x="-1.87" y="-2.40"/>
-    <use xlink:href="#wheel-face"/>
+  <g fill="#dfad76" stroke="#925e3c" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M243.7 170.8L260.9 183.4L314.0 118.0L296.8 105.4Z"/>
+    <path d="M229.0 154.1L243.7 170.8L296.8 105.4L282.1 88.7Z"/>
+    <path d="M260.9 183.4L279.2 190.8L332.3 125.4L314.0 118.0Z"/>
+    <path d="M217.8 134.2L229.0 154.1L282.1 88.7L270.9 68.8Z"/>
+    <path d="M279.2 190.8L297.6 192.7L350.7 127.3L332.3 125.4Z"/>
+    <path d="M210.7 112.7L217.8 134.2L270.9 68.8L263.8 47.3Z"/>
+    <path d="M297.6 192.7L314.8 188.8L367.9 123.4L350.7 127.3Z"/>
+    <path d="M208.2 90.8L210.7 112.7L263.8 47.3L261.4 25.4Z"/>
+    <path d="M314.8 188.8L329.5 179.5L382.6 114.1L367.9 123.4Z"/>
+    <path d="M210.7 70.2L208.2 90.8L261.4 25.4L263.8 4.8Z"/>
+    <path d="M329.5 179.5L340.7 165.4L393.8 100.0L382.6 114.1Z"/>
+    <path d="M217.8 52.2L210.7 70.2L263.8 4.8L270.9 -13.2Z"/>
+    <path d="M340.7 165.4L347.8 147.4L400.9 82.0L393.8 100.0Z"/>
+    <path d="M229.0 38.1L217.8 52.2L270.9 -13.2L282.1 -27.3Z"/>
+    <path d="M347.8 147.4L350.2 126.8L403.4 61.4L400.9 82.0Z"/>
+    <path d="M243.8 28.8L229.0 38.1L282.1 -27.3L296.9 -36.6Z"/>
+    <path d="M350.2 126.8L347.8 105.0L400.9 39.6L403.4 61.4Z"/>
+    <path d="M260.9 25.0L243.8 28.8L296.9 -36.6L314.0 -40.4Z"/>
+    <path d="M347.8 105.0L340.7 83.4L393.8 18.0L400.9 39.6Z"/>
+    <path d="M279.2 26.8L260.9 25.0L314.0 -40.4L332.4 -38.6Z"/>
+    <path d="M340.7 83.4L329.5 63.6L382.6 -1.8L393.8 18.0Z"/>
+    <path d="M297.6 34.3L279.2 26.8L332.4 -38.6L350.7 -31.1Z"/>
+    <path d="M329.5 63.6L314.8 46.8L367.9 -18.6L382.6 -1.8Z"/>
+    <path d="M314.8 46.8L297.6 34.3L350.7 -31.1L367.9 -18.6Z"/>
+  </g>
+  <g transform="matrix(2.84 .72 0 -3.28 279.25 108.82)">
+    <circle r="25" fill="#ae7041" stroke="#573c2b" stroke-width="1"/>
+    <use xlink:href="#wheel-face" transform="scale(.9)"/>
   </g>
   <g transform="matrix(2.84 .72 0 -3.28 628.9 184.28)">
     <use xlink:href="#disc" x="-3.74" y="-4.81"/>
@@ -110,10 +135,35 @@
     <use xlink:href="#light" x="51" y="8.7"/>
     <path d="M18 9Q30 1 42 9L40 6Q30 -.4 20 6Z" fill="#153449"/>
   </g>
-  <g transform="matrix(2.84 .72 0 -3.28 111.1 315.92)">
-    <use xlink:href="#disc" x="3.74" y="4.81"/>
-    <use xlink:href="#disc" x="1.87" y="2.40"/>
-    <use xlink:href="#wheel-face"/>
+  <g fill="#dfad76" stroke="#925e3c" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M31.3 432.4L48.5 445.0L101.6 379.6L84.4 367.0Z"/>
+    <path d="M16.6 415.7L31.3 432.4L84.4 367.0L69.7 350.3Z"/>
+    <path d="M48.5 445.0L66.8 452.4L119.9 387.0L101.6 379.6Z"/>
+    <path d="M5.4 395.8L16.6 415.7L69.7 350.3L58.5 330.4Z"/>
+    <path d="M66.8 452.4L85.2 454.3L138.3 388.9L119.9 387.0Z"/>
+    <path d="M-1.7 374.3L5.4 395.8L58.5 330.4L51.4 308.9Z"/>
+    <path d="M85.2 454.3L102.3 450.4L155.4 385.0L138.3 388.9Z"/>
+    <path d="M-4.2 352.4L-1.7 374.3L51.4 308.9L48.9 287.0Z"/>
+    <path d="M102.3 450.4L117.1 441.1L170.2 375.7L155.4 385.0Z"/>
+    <path d="M-1.7 331.8L-4.2 352.4L48.9 287.0L51.4 266.4Z"/>
+    <path d="M117.1 441.1L128.3 427.0L181.4 361.6L170.2 375.7Z"/>
+    <path d="M5.4 313.8L-1.7 331.8L51.4 266.4L58.5 248.4Z"/>
+    <path d="M128.3 427.0L135.4 409.0L188.5 343.6L181.4 361.6Z"/>
+    <path d="M16.6 299.7L5.4 313.8L58.5 248.4L69.7 234.3Z"/>
+    <path d="M135.4 409.0L137.8 388.4L190.9 323.0L188.5 343.6Z"/>
+    <path d="M31.4 290.4L16.6 299.7L69.7 234.3L84.5 225.0Z"/>
+    <path d="M137.8 388.4L135.4 366.6L188.5 301.2L190.9 323.0Z"/>
+    <path d="M48.5 286.6L31.4 290.4L84.5 225.0L101.6 221.2Z"/>
+    <path d="M135.4 366.6L128.3 345.0L181.4 279.6L188.5 301.2Z"/>
+    <path d="M66.8 288.4L48.5 286.6L101.6 221.2L119.9 223.0Z"/>
+    <path d="M128.3 345.0L117.1 325.2L170.2 259.8L181.4 279.6Z"/>
+    <path d="M85.2 295.9L66.8 288.4L119.9 223.0L138.3 230.5Z"/>
+    <path d="M117.1 325.2L102.3 308.4L155.4 243.0L170.2 259.8Z"/>
+    <path d="M102.3 308.4L85.2 295.9L138.3 230.5L155.4 243.0Z"/>
+  </g>
+  <g transform="matrix(2.84 .72 0 -3.28 66.85 370.42)">
+    <circle r="25" fill="#ae7041" stroke="#573c2b" stroke-width="1"/>
+    <use xlink:href="#wheel-face" transform="scale(.9)"/>
   </g>
   <g transform="matrix(2.84 .72 0 -3.28 451.9 402.32)">
     <use xlink:href="#disc" x="3.74" y="4.81"/>

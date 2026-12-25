@@ -1,24 +1,25 @@
 title: Punched card
 question: 🔮 Predict – What will happen to a secret hole code if you turn the card over?
 materials:
-  - item: 📄 Opaque cardstock
-    detail: for a 9 × 15 cm card and an 11 × 3 cm reader
-    alternative: cereal box
-  - item: 📄 Paper for the code
+  - item: 📦 Cereal box
+    detail: for a 9 × 15 cm card and two 12 × 14 cm parts
+    alternative: opaque cardstock
+  - item: 📦 Corrugated cardboard
+    detail: for a 14 × 8 cm base and two 14 mm × 12 cm rails
 tools:
-  - item: 📏 Ruler and pencil
-  - item: ✂️ Scissors
+  - item: 📏 Ruler, pencil and 📄 paper for the code
+  - item: ✂️ Scissors, 🟩 glue stick
   - item: 🔪 Knife and mat for an adult
 steps:
-  - 📏 Cut out the card and reader. Draw 3 × 3 cm cells.
-  - Shade squares in the cells for holes. 🧑 An adult cuts them. Fold the reader’s ends behind the card.
-  - Hold the card, lines facing you, against a bright wall, never the sun. Read the rows from the top. On paper, from the left, write 1 for light, 0 for solid card.
+  - 📏 Cut out the parts. Draw 3 × 3 cm cells on the card and the front.
+  - Shade squares in the cells for holes. 🧑 An adult cuts them. Glue the reader.
+  - Stand it in front of a bright wall, never the sun. Look level through it. Slide the card right down, lines to you, for row 1. Pull it up cell by cell. On paper, from the left, write 1 for light, 0 for solid card.
   - ✅ Write your guess for the turned card in the table. Pull it out, turn it like a book page, slide it in and read rows 1, 2 and 3.
 rows: [Card turned over, My guess, I see]
 variants: [Row 1, Row 2, Row 3]
 reason: A hole lets light through, so you write 1. Solid card stops it, so you write 0. Turning swaps left and right, so you read each row backwards. Did you guess it? Turn your palm over, your thumb swaps too. Old counting machines read holes.
-help: Cut the 1 × 1 cm squares on a mat. Put the knife away at once. Never point the card at the sun.
-easier: A younger helper calls out “bright” or “not bright” for each window.
+help: Cut the 1 × 1 cm squares on a mat. Put the knife away at once. Never point the reader at the sun.
+easier: Try it without glue. Lay just the front on the card and call out “bright” or “not bright”.
 next: You can read holes. Now draw a picture from numbers!
 challenges:
   child: "Compare paper and table. How many digits changed in each row?"
@@ -30,21 +31,29 @@ improve: 🚀 Improve the code
 gap: One cell
 construction:
   - [
+      "Cut out the parts",
+      "Draw the parts first. From the box cut a 9 × 15 cm card and the front and back of the reader, both 12 cm wide and 14 cm tall. From corrugated cardboard cut a 14 × 8 cm base and two 14 mm × 12 cm rails.",
+    ]
+  - [
       "Draw the cells",
-      "Draw and cut out a 9 × 15 cm card and an 11 × 3 cm reader. Leave 3 cm at the card’s top and bottom and 1 cm at both ends of the reader. Between them draw 3 × 3 cm cells, nine on the card, three on the reader.",
+      "Leave 3 cm at the card’s top and bottom. Between them draw nine 3 × 3 cm cells. On the front draw three at the top, 15 mm from the edges. Below them draw a sun with 1 and a moon with 0. Cut an 8 × 3 cm notch in the middle of the back’s top edge. On both parts draw a fold line 2 cm from the bottom edge.",
     ]
   - [
       "Choose your code",
-      "A 1 × 1 cm square goes in the middle of a cell. Shade three on the reader. On the card shade one or two in each row, in row 3 at exactly one edge. 🧑 An adult cuts out the squares and puts the knife away.",
+      "A 1 × 1 cm square goes in the middle of a cell. Shade three on the front. On the card shade one or two in each row, in row 3 at exactly one edge. 🧑 An adult cuts out the squares and puts the knife away.",
     ]
   - [
-      "Fold the reader",
-      "Lay the card with its lines up. Lay the reader across the middle row, also lines up. Match the lines. Fold both ends of the reader behind the card, clear of the holes. Leave a 1 mm gap at the edges so the card can slide.",
+      "Glue the rails",
+      "Lay the front with its lines down. Spread glue on the rails. Stick them along the left and right edges, level at the top. The bottom 2 cm stay free. Lay the card between the rails. It needs a 1 mm gap on each side, or move the rail at once. Take the card out.",
     ]
   - [
-      "Try the slide",
-      "Hold the reader’s fold and the card’s edge. Slide the card down to row 1, at the top. Stop when a window shows a whole hole. Do the same at every row, also when turned over.",
+      "Glue the back",
+      "Spread glue on the upper side of both rails. Stick the back on them, its line facing up and its notch at the windows. ⏳ Press it for a minute. Fold the bottom edges of both parts outwards along the lines, one to each side.",
+    ]
+  - [
+      "Stand the reader up",
+      "Spread glue under the folded edges and stick them in the middle of the base. ⏳ Hold for a minute. Slide the card in until it rests on the base. The windows show row 1. Pull it up one cell for row 2. Then row 3. Always stop when you see a whole hole.",
     ]
 checks:
-  - ["The card catches and bends", "Fold the reader 1 mm wider."]
-  - ["A window shows only part of a hole", "Slide the card until the hole is whole."]
+  - ["The card catches and bends", "Cut a 1 mm strip off the card’s side."]
+  - ["A window shows only part of a hole", "Slide the card until you see the whole hole."]

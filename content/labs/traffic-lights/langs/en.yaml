@@ -1,30 +1,48 @@
 title: Paper traffic lights
 question: 🔮 Predict – Where do the lights go when you hold their button for 3 s?
 materials:
-  - item: 📄 1 A4 sheet
-    alternative: thin card
+  - item: 📄 1 white and 1 coloured A4 card
+  - item: 📦 Low box
+    detail: lid at least 11 × 18 cm
+  - item: 🟨 Tape
+tools:
   - item: 🖊️ 4 markers
     detail: red, yellow, green, blue
-tools:
-  - item: 📏 Ruler
-  - item: ✏️ Pencil
-  - item: ✂️ Scissors
+  - item: 📏 Ruler, ✏️ pencil and 🪙 coin 2.4 cm wide
+  - item: ✂️ Scissors and 🟩 glue stick
 steps:
-  - Draw 4 cards 5 × 8 cm, a square and an arrow narrower than a card. Cut them out.
-  - Write 1–4 in blue in the card corners. Draw three circles on each and colour them as at the top. Draw a button on the square.
-  - Put cards 1–4 in a row and the arrow under card 1. Press the button; the arrow stays. Lift your finger and move the arrow one card on. After 4, go to 1.
-  - "✅ Write 3 guesses. Put the arrow on 1 before each row. Press briefly, write the card. Next hold and slowly count to 3. Last, press twice."
-rows: [Button, My guess, Card]
+  - Draw the lights and button. Fold the white column and coloured cover. Glue the cover to the box.
+  - Put number 1 in front. Press the button; the column stays. Lift your finger. Now pull the column out, turn to the next number and slide it in. After 4 comes 1.
+  - Write three guesses. Go back to 1 before each row.
+  - "✅ Press briefly and write the number. Next hold and slowly count to three. Last, press briefly twice."
+rows: [Button, My guess, Number]
 variants: [Short, Hold 3 s, Short twice]
-reason: The arrow moves when you lift your finger. A long press has one lift, so it counts as a short one. The arrow remembers the place. Was your guess right? A web click waits for release too.
-help: Help with scissors as needed. Use the model only at home at a table.
+reason: You turn the column only when you lift your finger. A long press has one lift, so it counts as a short one. The front number remembers the place. Was your guess right? A web click waits too.
+help: Help measure and cut the cover as needed. Use the model only at home at a table.
 challenges:
-  child: How many presses from card 1 to 2 and from 2 to 1? How far apart are the counts?
-  teen: Put the arrow back on 1. New rule – move it after each second you hold. Guess the card after 3 s and test.
-easier: Use short presses only. At each card, say aloud which lights are on.
+  child: How many presses from number 1 to 2 and from 2 to 1? How far apart are the counts?
+  teen: Put the column back on 1. New rule – after release, turn once per second held. Guess the number after 3 s and test.
+easier: Build only the column and turn it on the table. At each number, name the lit lights.
 next: Can two switches control one light?
 how: 🛠️ Build the lights
 test: 🧪 Try the button
-why: 💡 Understand the arrow rule
+why: 💡 Understand the button rule
 improve: 🚀 Improve the rule
-gap: One card
+gap: Column height
+construction:
+  - [
+      Draw the lights,
+      "Lay the white card upright. Measure 17 cm from the top and cut the card there. The larger piece becomes the column. Draw upright lines 5, 10, 15 and 20 cm from the left edge. Draw level lines 4, 7, 10 and 13 cm from the top edge. Write 1–4 in blue at the top. Trace the coin three times under each number. Colour the circles as in the picture and leave the others white. Cut a 4 × 4 cm square from the smaller piece and draw a yellow button on it.",
+    ]
+  - [
+      Cut out the cover,
+      "Lay the coloured card sideways. Draw on the side that will be hidden inside. Cut a 230 × 145 mm rectangle from it. Draw upright lines 55, 110, 165 and 220 mm from the left edge. Draw a level line 15 mm from the bottom edge. In the second field, draw a 35 × 90 mm window from the top, 10 mm from both lines. Round it at the bottom and cut it out. Below the level line, snip along three upright lines. This makes four flaps. Cut off the narrow corner at the bottom right.",
+    ]
+  - [
+      Fold the column and cover,
+      "Put the ruler along each upright line and bend the card against it. The column has its lights outside, the cover has its lines inside. Glue the outside of the column’s narrow strip, only up to the fold. Tuck it inside behind wall 1. Lay wall 1 on the table and press the strip from inside with the ruler for ⏳ 1 minute. Glue the cover the same way. Does the column slide easily in and out of the cover? Take it out again.",
+    ]
+  - [
+      Set up the traffic lights,
+      "Close the box and tape the lid shut. Bend the four flaps of the cover outwards. Glue them underneath, only up to the fold. Stand the cover on the left of the lid with its window facing you. Put tape over each flap. Glue the button on the right. Slide the column in from above with number 1 facing you. Does the column stand on the lid? Only red is lit in the window.",
+    ]

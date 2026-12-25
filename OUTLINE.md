@@ -10,7 +10,7 @@ The book includes **573 projects across 20 chapters**. We select at least 20 gui
 | --- | ---------------------------- | ------------------------------------------ | ----- | -------------- |
 | 01  | ⚙️ Simple machines           | Crane, block and tackle, cam mechanism     | 33    | 33             |
 | 02  | 🚗 Vehicles and transport    | Rubber band car, bus, cable car            | 31    | 31             |
-| 03  | 💧 Water and hydraulics      | Submarine, dam, hydraulic arm              | 32    | 32             |
+| 03  | 💧 Water and hydraulics      | Submarine, dam, hydraulic hand             | 32    | 32             |
 | 04  | 🌬️ Air and flight            | Glider, parachute, hovercraft              | 27    | 27             |
 | 05  | 🏗️ Structures                | Bridges, dome, earthquake simulator        | 30    | 30             |
 | 06  | 🔦 Light and colour          | Periscope, kaleidoscope, camera            | 29    | 29             |
@@ -96,7 +96,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Parcels in a delivery van** – Pack parcels of different shapes in a box so you can unload them in stop order without moving the others.
 - ✓ **Train on a bend** – Join small boxes with short loops of string and then longer ones to see when the corners of the carriages stop bumping on a bend.
 - ✓ **Tipper lorry** – Lift the front of a tipper body made from a small box and mark the point where the load starts to slide out.
-- ✓ **Wheels on rails** – Tape two paper cups together rim to rim and see if they roll back to the middle when you start them off-centre on two ruler rails.
+- ✓ **Wheels on rails** – Tape two paper cups together rim to rim and see if they roll back to the middle when you start them off-centre on two folded card rails.
 - ✓ **Crawler tractor** – Fit paper tracks round the tractor wheels and watch how a flag on a track moves at the top and at the bottom.
 - ✓ **Pivoting axle** – Prop one wheel on a block and count how many wheels stay on the ground with the axle free to rock and then fixed.
 - ✓ **A seat belt for Teddy** – Roll a trolley into a cushion and compare how far your teddy moves with and without a strip of cloth as a seat belt.
@@ -129,11 +129,11 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Canal lock** – Fill the lock until the boat reaches the level of the upper canal.
 - ✓ **Bottle with three holes** – Pull the tape off the bottle on the stool and measure how far the jets reach across the paving from three holes at different heights, each a centimetre further right than the one below.
 - ✓ **Hydraulic lift** – Push the plunger of a water-filled syringe and measure how far the platform rises at the other end of the tube.
-- ✓ **Hydraulic arm** – Find out which plunger to push to make the gripper close round a paper ball.
+- ✓ **Hydraulic hand** – Find out which plunger to push to make the gripper close round a paper ball.
 - ✓ **Siphon over the rim** – Fill a tube under water, cover one end with a finger and move it over a lower tub to see when the flow stops after you lift your finger.
 - ✓ **Overflow measure** – Lower a stone into a bowl filled to the brim and measure how much water spills into the tray.
 - ✓ **Paper clip on water** – Use a scrap of tissue to lay a paper clip on water and watch what happens when the tissue sinks.
-- ✓ **Archimedes’ screw** – Hold the bottle with the tube wound round it at an angle in a bowl of water and compare how much water comes out of the tube's upper end when you turn the bottle each way.
+- ✓ **Archimedes’ screw** – Crank a bottle with a tube wound round it, tilted in a bowl of water, and compare how much water comes out of the tube's upper end when you turn it each way.
 - ✓ **Water vortex** – Stir water in a clear bowl with a spoon and watch the dip in the middle from the side as the water slows down.
 - ✓ **Water down a thread** – Stretch a string between two cups and compare how much water runs along it from the upper to the lower one when it is dry and when it is wet.
 - ✓ **Breakwater in a plastic basin** – Build a wall of blocks with a narrow gap in shallow water and watch how ripples made with a ruler spread beyond it.
@@ -395,7 +395,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Measuring height with a shadow** – Compare a tree’s shadow with the shadow of a metre stick and estimate the tree’s height.
 - ✓ **A bedroom plan** – Try fitting a paper bed on a bedroom plan where each square stands for ten centimetres.
 - ✓ **String right angle** – Stretch a loop of twelve equal lengths into a triangle with sides of three, four and five lengths and check it against a paper corner.
-- ✓ **Two-focus ellipse** – Trace an oval with a pencil pulling a loop of string taut around two upright markers, then move the markers closer and try again.
+- ✓ **Two-focus ellipse** – Trace an oval with a pencil pulling a loop of string taut around two pegs in a board, then move the pegs closer and try again.
 - ✓ **Area of a handprint** – Trace your hand on centimetre grid paper and pair up partial squares along the edge to estimate its area.
 - ✓ **Clay cross-sections** – Slice a clay cylinder with thread straight across and then at an angle and compare the outlines.
 - ✓ **Ant on a box** – Unfold a box and look for the shortest route across its surface between opposite corners.
@@ -413,7 +413,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Triangle dome** – Join five and then six equilateral card triangles round one point and measure the height of the shape you get.
 - ✓ **Road to teddy** – Push a cup lying on its side and then a cardboard tube towards teddy and watch which way each one rolls.
 - ✓ **Cup flower** – Stand a tight ring of matching cups around one cup and find out what changes when you put a big bowl in the middle.
-- ✓ **Rolling print tube** – Roll a thin and a thick roller with one string foot along clay paths and count how many prints each one leaves.
+- ✓ **Rolling print tube** – Roll a thin and a thick roller with one card foot along clay paths and count how many prints each one leaves.
 
 ### 12 • 🎲 Numbers and probability
 
@@ -421,7 +421,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 
 - ✓ **Tossing a coin** – Toss a coin twenty times and compare your totals for heads and tails.
 - ✓ **Equally sweet juice** – Mix 1 spoon of syrup with 4 spoons of water and 2 spoons with 8, and compare the colour and taste with a 2 : 4 mix.
-- ✓ **Adding the scores of two dice** – Add the spots on both dice after each roll and keep a tally to find the most common total.
+- ✓ **Adding the scores of two dice** – Add the spots on both dice after each roll, move the cap with that total and watch which one leads.
 - ✓ **The colour draw** – Draw coloured cards from a bag, putting each one back, and see which colour leads after ten draws.
 - ✓ **Wheel of fortune** – Spin the pointer twenty times and compare how often it lands on a wide section and a narrow one.
 - ✓ **Galton marble board** – Release a marble from the same spot above the bottle caps and count which slot it lands in most often.
@@ -434,9 +434,9 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Prime number sieve** – On a hundred square, cross out multiples of 2, 3, 5 and 7 except the numbers themselves and find the surviving numbers above one.
 - ✓ **Paper doll outfits** – Cut out three shirts and two pairs of trousers and find every different outfit your paper doll can wear.
 - ✓ **Missing bead puzzle** – Start with an even number of beads in every row and column, then find the spot where a friend removes one while you look away.
-- ✓ **Below zero** – Draw a thermometer, start three degrees above zero and move the marker down five degrees.
+- ✓ **Below zero** – Build a card thermometer, start three degrees above zero and move the arrow down five degrees.
 - ✓ **Doubling with folds** – Fold a paper strip in half several times and predict how many sections the folds will make before you open it.
-- ✓ **Cipher wheel** – Make a cipher wheel from two paper discs and see where a three-letter shift takes you near the end of the alphabet.
+- ✓ **Cipher wheel** – Make a cipher wheel from two card discs and see where a three-letter shift takes you near the end of the alphabet.
 - ✓ **Dividing strings** – Find the longest equal pieces you can cut from strings measuring 18 and 24 cm without leaving any scraps.
 - ✓ **Median vs mean** – Sort five jump distances and see how the middle value and the mean change when you add a metre to the longest jump.
 - ✓ **Two ticking clocks** – Mark ticks at four, five and six second intervals on strips and find out which pair of clocks next ticks together sooner.
@@ -500,7 +500,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Inside a mandarin** – Separate a mandarin into segments and explore what holds the juice inside each segment.
 - ✓ **Meadow in a frame** – Lay a string frame on a lawn and then under a tree and compare how many different kinds of plants you find inside.
 - ✓ **Bird’s nest** – Weave a nest from paper strips and find out how high the rim needs to be to keep a clay egg inside when you tilt it.
-- ✓ **Insect gait** – Stand a beetle on six bendy paper legs and find two sets of three it can balance on in turn.
+- ✓ **Insect walk** – Stand a beetle on six bendy paper legs and find two sets of three it can balance on in turn.
 - ✓ **Spider’s web** – Stretch strings across a frame, rest a finger on their central knot and try to tell which string a friend tugged.
 - ✓ **Crawling caterpillar** – Bend and straighten a paper caterpillar and work out when to hold its head and when to hold its tail to make it crawl forwards.
 - ✓ **Animal tracks** – Press the ends of pens into modelling clay to make walking and jumping tracks and ask a friend how the animal moved.
@@ -515,7 +515,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 **Why does it matter?** How do you find a key among the coins in your pocket? Your fingertips can feel its teeth, so you can pick it out even in the dark.
 
 - ✓ **Finger with a string tendon** – Pull the string inside a cardboard finger and notice which joint bends first.
-- ✓ **Elbow joint** – Join two strips of card to make an elbow and trace the path of the wrist as you bend it.
+- ✓ **Elbow joint** – Build a card arm with an elbow and trace the path of the wrist as you bend it.
 - ✓ **Mechanical hand** – Pull strings through straw guides to close the cardboard fingers, let elastic bands reopen them and compare gripping a paper ball with and without the thumb.
 - ✓ **Model spine** – Thread cardboard vertebrae onto a cord and test how the spine bends with and without foam spacers.
 - ✓ **Paper lungs with bellows** – Squeeze the bellows halfway and then all the way and compare how much the paper lungs expand.
@@ -540,7 +540,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Folds inside the intestine** – Line a paper tube with a smooth strip and folded strips, open them out and compare their lengths.
 - ✓ **Floating arms** – Compare how high an adult’s relaxed hand rises after touching a door frame and after pressing gently against it.
 - ✓ **Pendulum through a dark lens** – Watch a pendulum swing from side to side and compare its path with and without a dark lens over one eye.
-- ✓ **Finger-pull hand** – Slide paper tabs with your fingertip to pull the strings and watch which fingers of the cardboard hand rise.
+- ✓ **Finger-pull hand** – Slide card tabs with your fingertip to pull the strings and watch which fingers of the cardboard hand rise.
 - ✓ **Muscle pair arm** – Pull one string to bend a cardboard elbow and a second to straighten it and find how many taut strings hold it still.
 - ✓ **Pasta finger joints** – Compare how far a finger made of two pasta tubes bends with and without card stops.
 - ✓ **Stand like a stork** – Stand on one leg beside a wall like a stork, first with open and then with closed eyes, and compare when you sway more.
@@ -553,11 +553,11 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 
 - ✓ **Day and night** – Mark your town on a ball and turn it in a torch beam until the town moves from light into darkness.
 - ✓ **Phases of the Moon** – Slide a white ball along an arc in front of you in the light of a lamp and draw how the shape of the lit part changes.
-- ✓ **Eclipse model** – Move a small ball between a torch and a globe and follow its shadow across the Earth.
+- ✓ **Eclipse model** – Slide a clay Moon between a torch and a ball and follow its shadow across the Earth.
 - ✓ **Seasons on Earth** – Slide a tilted ball around a torch, keep its axis pointing the same way and compare the light at each pole.
 - ✓ **Pencil sundial** – Trace the shadow of an upright pencil on paper and measure how far its tip moves in half an hour.
 - ✓ **Constellations in a box** – Shine a torch through holes in a box and see if you can recognise your constellation on the wall.
-- ✓ **Stars at different distances** – Hang paper balls on threads from a piece of cardboard supported by four tubes and compare the star pattern from three places.
+- ✓ **Stars at different distances** – Hang paper stars on threads in a box theatre and compare their pattern from three places.
 - ✓ **Craters in sand** – Drop the same rubber ball into slightly damp sand from three heights and measure the crater widths.
 - ✓ **Planets to scale** – Draw Earth and Jupiter to the same scale and see how many Earths fit side by side across Jupiter.
 - ✓ **Parallax with a pencil** – Stand a pencil in front of a ruler, cover each eye in turn and watch where the rubber appears to move.
@@ -565,14 +565,14 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Retrograde motion of Mars** – Move Earth faster on the inner track than Mars on the outer one and watch which stars Mars seems to move backwards past as Earth overtakes it.
 - ✓ **Comet’s ion tail** – Move a comet towards a paper Sun and away again, keeping its ribbon pointed away from the Sun to see when the tail leads the way.
 - ✓ **Binary star dance** – Join two clay stars of different weights with a straw, balance it on your finger and turn it slowly to see which star traces a bigger circle.
-- ✓ **Earth beneath a satellite** – Move a paper satellite down from the pole and turn your ball Earth between passes to see which place it will fly over next.
+- ✓ **Earth beneath a satellite** – Slide a paper satellite down an arch from the pole and turn your Earth on its skewer between passes to see which place it will fly over next.
 - ✓ **Gravity well** – Stretch fabric from old tights over a bowl, put an orange in the middle and roll a marble round it at different speeds to see when it circles and when it falls to the middle.
-- ✓ **Night sky wheel** – Turn a paper star map under the edge of a card and find out which groups of stars set behind it.
+- ✓ **Night sky wheel** – Turn a star map on a split pin behind a card horizon and find out which groups of stars set behind it.
 - ✓ **Mars rover** – Send driving instructions to a friend who waits ten seconds before acting on them and work out when to tell the rover to stop by a rock.
 - ✓ **Planet hunt** – Put records of a star’s brightness in time order and see whether the dips in brightness repeat at regular intervals.
-- ✓ **Saturn’s rings** – Fit a paper ring round a ball and tilt it until all you can see of the ring is a thin line.
+- ✓ **Saturn’s rings** – Tape a ring to a planet on a skewer and turn it in its box until all you can see of the ring is a thin line.
 - ✓ **Moon landing** – Slide a transparent lander template across a map of the Moon and find a spot where all the legs miss the craters.
-- ✓ **Folding satellite panels** – Fold two long paper panels against the sides of a box and check that they open without catching on the aerial.
+- ✓ **Folding satellite panels** – Fold two long card panels against the sides of a box and check that they open without catching on the aerial.
 - ✓ **Working in a spacesuit** – Wear an oven mitt to move five lids into a box and compare your time with a bare-hand run.
 - ✓ **Star brightness** – Shine a torch on paper at three distances and compare the size and brightness of the patch of light.
 - ✓ **Star colours** – Put closed star cards in order by colour from coolest to hottest and check your guess against the temperatures hidden inside.
@@ -589,7 +589,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **A bulb circuit** – Trace three circuits with a pencil and predict when the bulb will light if an adult connects the parts.
 - ✓ **Nail electromagnet** – Wind insulated wire round an iron nail, connect it briefly to a battery and count how many paper clips it lifts with 10 and with 20 turns.
 - ✓ **Clothes peg switch** – Fit a contact to each jaw of a clothes peg and test when the bulb lights up.
-- ✓ **Conductivity tester** – Lay a metal spoon and then a plastic spoon by the tester's clips and watch the bulb.
+- ✓ **Conductivity tester** – Touch a metal spoon and then a plastic spoon with the tester's clips and watch the bulb.
 - ✓ **Electric quiz** – Wire each question to its answer behind the board and let a friend find the pairs that light the bulb.
 - ✓ **Doll’s house lighting** – Fit two switches in the doll’s house and see if you can turn off the kitchen light while the bedroom stays lit.
 - ✓ **Two bulbs in series** – Trace a circuit diagram or use a borrowed kit to see if the path stays closed when you disconnect one of two bulbs in series.
@@ -618,9 +618,9 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 **Why does it matter?** You can walk up to the automatic doors of a shop with your hands full. As soon as a sensor detects your movement, it signals a motor to open the doors.
 
 - ✓ **Algorithm on a square grid** – Arrange arrows to show the way to the treasure and ask a friend to follow them with a counter.
-- ✓ **Program drum** – Move the straw pieces on a turning drum and compare the order in which they lift the robot's straw arms A and B.
+- ✓ **Program drum** – Move the straw pieces on a turning drum and compare the order in which they lift the robot's card arms A and B.
 - ✓ **Lost paper robot** – Move the robot according to its program and fix the one command card that makes it bump into an obstacle.
-- ✓ **Punched card** – Slide a punched card under a row of windows and record which ones let light through at each step.
+- ✓ **Punched card** – Slide a punched card behind a row of windows and record which ones let light through at each step.
 - ✓ **Marble track switch** – Flip the switch at a fork in the track and try to send the marble into a different cup each time.
 - ✓ **Sorting by diameter** – Make a lid with three holes and watch which is the smallest that each paper ball falls through.
 - ✓ **Single-block dispenser** – Adjust the stop under the hopper until each press releases just one block.
@@ -637,7 +637,7 @@ Build at home and try your idea in a garden, in the woods or by a river. First r
 - ✓ **Float controller** – Link a float to a lever that diverts the inflow into another bowl and test what happens when you scoop out some water.
 - ✓ **Traffic counter** – Let each passing toy car advance a toothed wheel by one tooth and compare its reading with your count of the cars.
 - ✓ **Backtracking maze** – Tick each path as you explore a maze and return to the last untried turn whenever you reach a dead end.
-- ✓ **Paper traffic lights** – Program the light sequence with coloured cards or a borrowed micro:bit and test what happens at each button press.
+- ✓ **Paper traffic lights** – Program the light sequence on a paper column or a borrowed micro:bit and test what happens at each button press.
 - ✓ **Paper tilt counter** – Read cards with flat and tilted boards, keep the last position with your finger and find out how many points one long tilt adds.
 - ✓ **Replaying excavator** – Slide a punched strip through a reader and see at which row the excavator drops its ball.
 - ✓ **Two-lever digger** – Steer a model digger with only two levers and find which moves you cannot make.

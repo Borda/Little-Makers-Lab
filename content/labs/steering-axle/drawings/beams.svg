@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pin the front beam from inside, open the legs, glue the beam over them and glue the rear beam to its line</title>
+  <rect x="0" y="0" width="200" height="320" rx="10" fill="#EFF6F9"/>
+  <rect x="212" y="0" width="268" height="154" rx="10" fill="#EFF6F9"/>
+  <rect x="212" y="166" width="268" height="154" rx="10" fill="#EFF6F9"/>
+  <path d="M87.7 129.3L90.3 123.8L87.5 118.4L85.1 112.9L88.0 107.5L90.3 102.1L87.2 96.6L85.1 91.2L88.3 85.7L184.5 102.9L184.5 129.3Z" fill="#D9CBB2" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M50.7 162.7L147.5 162.7L184.5 129.3L87.7 129.3Z" fill="#C9B79A" stroke="#8F4A26" stroke-width="2.2"/>
+  <circle cx="122" cy="146" r="5" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <path d="M50.7 162.7L53.4 157.3L50.6 151.8L48.1 146.4L51.0 140.9L53.3 135.5L50.3 130.1L48.1 124.6L51.3 119.2L147.5 136.3L147.5 162.7Z" fill="#F4F7FB" stroke="#BC3B25" stroke-width="2.4"/>
+  <path d="M103.5 162.7L103.5 147.3" fill="none" stroke="#153449" stroke-width="1.98"/>
+  <path d="M114.5 162.7L114.5 147.3" fill="none" stroke="#5A3A94" stroke-width="1.98"/>
+  <g data-symbol="supplies/split-pin" transform="translate(125 50) scale(0.9 0.9)">
+<g transform="translate(-32 -32)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27.9 18.8L31.9 17.7L36 28.3L54.6 47.4L55.7 52.9L50.4 51.5L32.7 34.1Z" fill="#DE9F2F" stroke="#8A5A12"/>
+<path d="M23.8 20L29.2 18.5L32.9 31.1L29.2 57.6L25.3 62.6L22.8 57.5L26.7 31.9Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M27.8 24.7L29.6 31.1L26.5 54.9" fill="none" stroke="#FFF4C9"/>
+<path d="M9 21.3Q11 28.1 29 22.9Q47.1 17.7 45.2 11Q40.5 1.5 24.2 6.2Q8 10.9 9 21.3Z" fill="#FAC151" stroke="#8A5A12"/>
+<path d="M10.5 22.3Q19.1 22.3 28.1 19.8Q39.9 16.4 41.7 8.5Q43.7 9.9 44.3 11.2Q45.6 17.2 28.8 22Q13.9 26.3 10.5 22.3Z" fill="#DE9F2F"/>
+<path d="M14 16.5Q16.2 12.4 21.6 10.5" fill="none" stroke="#FFF4C9" stroke-width="2.2"/>
+</g>
+</g>
+<!-- end supplies/split-pin -->
+  </g>
+  <path d="M88 62L88 104M94.21 94.92L88 104L81.79 94.92" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M19.0 291.4L107.0 291.4L181.0 224.6L93.0 224.6Z" fill="#F4F7FB" stroke="#BC3B25" stroke-width="2.4"/>
+  <path d="M85.0 291.4L159.0 224.6" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M63.00 291.40L68.45 286.48M71.57 283.67L77.02 278.74M80.14 275.93L85.59 271.01M88.71 268.20L94.16 263.27M97.27 260.46L102.73 255.54M105.84 252.73L111.29 247.80M114.41 244.99L119.86 240.07M122.98 237.26L128.43 232.33M131.55 229.52L137.00 224.60" fill="none" stroke="#153449" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M128.6 258.0L129.2 257.1L128.8 256.4L127.7 255.8L125.9 255.5L123.6 255.5L121.1 255.8L118.7 256.4L116.7 257.2L115.4 258.0L114.8 258.9L115.2 259.6L116.3 260.2L118.2 260.5L120.5 260.5L123.0 260.2L125.4 259.6L127.3 258.8Z" fill="#FFFFFF" stroke="#153449" stroke-width="2"/>
+  <path d="M122 246L122 196M115.8 205.1L122 196L128.2 205.1" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-symbol="supplies/awl" transform="translate(34 36) scale(0.9 0.9)">
+<g transform="translate(-32 -32)">
+<g transform="rotate(45 32 32)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 32H34L32.6 60L32 62L31.4 60Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M32.6 33H33.4L32.4 58Z" fill="#9FB3BF"/>
+<path d="M27.5 27H36.5V33H27.5Z" fill="#C5D3DB" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M33 28H35.6V32.1H33Z" fill="#9FB3BF"/>
+<path d="M27 27Q21 20 22 11Q23 2 32 2Q41 2 42 11Q43 20 37 27Z" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M35 26.1H36.6Q42 19.5 41.1 11Q40.4 5 36 3.6Q39 14 35 26.1Z" fill="#D95B46"/>
+<path d="M26.5 14Q26 8 29.5 6" fill="none" stroke="#FF9C8C" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end supplies/awl -->
+  </g>
+  <g data-symbol="actions/adult" transform="translate(80 34) scale(0.7 0.7)">
+<g transform="translate(-32 -32)">
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
+<path d="M50.5 45.5C55.8 48.4 58.5 53 58.5 60.5H46C50 56.5 51.5 51.5 50.5 45.5Z" fill="#DE6C28"/>
+<path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M17 60V54.5M47 60V54.5" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<path d="M25.5 35V41.5Q32 51 38.5 41.5V35Z" fill="#E6AB82"/>
+<path d="M24 41.5H25.5Q32 51 38.5 41.5H40" fill="none" stroke="#9C2F22" stroke-width="1.7"/>
+<ellipse cx="13.6" cy="25.5" rx="4.4" ry="5" fill="#F2C09A" stroke="#8F4A26" stroke-width="1.7"/>
+<ellipse cx="50.4" cy="25.5" rx="4.4" ry="5" fill="#E6AB82" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M13.0 22.9Q10.6 23.7 11.4 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M51.0 22.9Q53.4 23.7 52.6 27.1" fill="none" stroke="#8F4A26" stroke-width="1.2"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="#F2C09A"/>
+<path d="M48.5 23V25C48.5 35.5 41 42 32 42Q28.5 42 25.3 40.6C37 40 45.5 33.5 48.5 23Z" fill="#E6AB82"/>
+<path d="M15.5 20V25C15.5 35.5 23 42 32 42S48.5 35.5 48.5 25V20C48.5 12 42 7 32 7S15.5 12 15.5 20Z" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="#A05A38"/>
+<path d="M49.7 15C49.8 18 49.5 21 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C38.5 15.5 44.5 17 49.7 15Z" fill="#7F4227"/>
+<path d="M15.3 23.5C11.5 11 20 3.4 32 3.4S52.5 11 48.7 23.5C41.5 21.5 36.5 17.5 33.5 11.5C29 17.5 23 21.5 15.3 23.5Z" fill="none" stroke="#5E2E18" stroke-width="1.7"/>
+<path d="M19.5 13Q22 9 26.5 7.8" fill="none" stroke="#C98A62" stroke-width="1.7"/>
+<path d="M25 25.4V27.6M39 25.4V27.6" fill="none" stroke="#153449" stroke-width="3"/>
+<path d="M27 33.5Q32 38 37 33.5" fill="none" stroke="#8F4A26" stroke-width="1.7"/>
+</g>
+</g>
+<!-- end actions/adult -->
+  </g>
+  <rect x="233.5" y="53" width="217" height="62" rx="0" fill="#F4F7FB" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M264.5 53.0v62.0" fill="none" stroke="#153449" stroke-width="2"/>
+  <rect x="373" y="22" width="62" height="124" rx="0" fill="#C9B79A" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M404.00 22.00L404.00 28.78M404.00 32.66L404.00 39.44M404.00 43.31L404.00 50.09M404.00 53.97L404.00 60.75M404.00 64.62L404.00 71.41M404.00 75.28L404.00 82.06M404.00 85.94L404.00 92.72M404.00 96.59L404.00 103.38M404.00 107.25L404.00 114.03M404.00 117.91L404.00 124.69M404.00 128.56L404.00 135.34M404.00 139.22L404.00 146.00" fill="none" stroke="#153449" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M419.5 60.8V107.2" fill="none" stroke="#8A5A12" stroke-width="7"/>
+  <path d="M419.5 60.8V107.2" fill="none" stroke="#FAC151" stroke-width="4"/>
+  <path d="M376.1 27.7L400.9 35.6M376.1 40.8L400.9 48.7M376.1 53.9L400.9 61.7M376.1 67.0L400.9 74.8M376.1 80.1L400.9 87.9M376.1 93.2L400.9 101.0M376.1 106.3L400.9 114.1M376.1 119.3L400.9 127.2M376.1 132.4L400.9 140.3" fill="none" stroke="#3C8C4A" stroke-width="2.6"/>
+  <path d="M388.5 18.0Q404.0 2.0 424.1 17.0M423.3 6.0L424.1 17.0L413.6 13.7" fill="none" stroke="#066E69" stroke-width="5"/>
+  <rect x="289.2" y="218.2" width="173.6" height="49.6" rx="0" fill="#F4F7FB" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M314.0 218.2v49.6" fill="none" stroke="#153449" stroke-width="2"/>
+  <rect x="425.6" y="193.4" width="24.8" height="99.2" rx="0" fill="#F4F7FB" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M438.0 193.4v99.2" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M302.8 221.3L325.2 227.0M302.8 230.7L325.2 236.4M302.8 240.2L325.2 245.8M302.8 249.6L325.2 255.3M302.8 259.0L325.2 264.7" fill="none" stroke="#3C8C4A" stroke-width="2.6"/>
+  <rect x="226" y="193.4" width="24.8" height="99.2" rx="0" fill="#F4F7FB" stroke="#8F4A26" stroke-width="2.2"/>
+  <path d="M238.4 193.4v99.2" fill="none" stroke="#153449" stroke-width="2.2"/>
+  <path d="M256 243L284 243M274.9 236.8L284 243L274.9 249.2" fill="none" stroke="#066E69" stroke-width="5"/>
+</svg>

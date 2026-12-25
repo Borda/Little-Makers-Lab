@@ -6,7 +6,7 @@ Where on the skin do the first bubbles pop up? The child compares a crease, a bu
 
 Use matching clear plastic cups on a steady indoor table away from direct sun. Take both waters at the same temperature. An adult opens the sparkling water and stays close. The child pours still water on the left and sparkling water on the right, 4 cm above the inner floor of each cup, and closes the bottle.
 
-Drop a larger raisin in on the left and start the stopwatch. Watch from the side with a magnifier or the naked eye, the same way every time. Look at the raisin itself and ignore bubbles that pass by or cling to the cup. Write “crease”, “bump” or “everywhere” for the first bubbles seen. Write 0 if none appear within 30 s. Lift the raisin out with a spoon and test a new one on the right. Three pairs share one filling, so nobody has to rinse cups between trials. The sparkling water slowly loses gas, so work through the pairs without a long break. Leave the last raisin on the right for 2 minutes.
+Drop a larger raisin in on the left and start the stopwatch. Watch from the side with a magnifier or the naked eye, the same way every time. Look at the raisin itself and ignore bubbles that pass by or cling to the cup. Write “crease”, “bump” or “everywhere” for the first bubbles seen. Write 0 if none appear within 30 s. Lift the raisin out with a spoon and test a new one on the right. Lift that one out too before the next pair, so that only one raisin is in the cup. Three pairs share one filling, so nobody has to rinse cups between trials. The sparkling water slowly loses gas, so work through the pairs without a long break. Leave the last raisin on the right for 2 minutes.
 
 Ages 7–9 count how often a larger and a small raisin float up in 2 minutes. Ages 10–12 tear a raisin and compare the skin with the tear. Both challenges can use the water already in the cup or a fresh filling. A younger helper keeps time and does not handle the raisins, because they are a choking hazard.
 
@@ -37,6 +37,8 @@ The [Blender scene](scripts/raisin_bubbles.py) uses the [dimensions in centimetr
 - Dried fruit such as raisins is a choking hazard for young children.[^5]
 
 ## 📝 Changelog
+
+- **v3.1** — Clarify step 4.
 
 - **v3.0** — Add a simpler start and a link to *Dropper submarine*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 

@@ -9,7 +9,29 @@ targets:
   A: [0, 6]
   B: [8, 6]
   C: [0, 14]
-spacer: [2, 2, 0.2]
+# The digger is seen from its side, measured from P, with the arm to the left.
+body_outline:
+  [
+    [-2.7, -3],
+    [3.3, -3],
+    [3.8, -2.5],
+    [3.8, 3],
+    [1.5, 3],
+    [1.1, 1.1],
+    [-1.6, 1.1],
+    [-1.6, -1.6],
+    [-3.2, -1.6],
+    [-3.2, -2.5],
+  ]
+body_thickness: 0.2
+window: [[1.75, 1.4], [2, 2.6], [3.3, 2.6], [3.3, 1.4]]
+track: [[-2.9, -2.85], [3.5, -1.75]]
+wheels: [-2.1, -0.5, 1.1, 2.7]
+wheel: 0.33
+# The bucket piece is measured from the elbow hole: across, then along to the tip.
+bucket_outline: [[1, -1], [1, 5], [0, 7], [-1.5, 6.2], [-2.4, 4.9], [-2.4, 3.7], [-1, 3.1], [-1, -1]]
 target_radius: 0.5
 elbow_tape: [6, 1.5, 0.03]
 pin_legs: 0.08
+# An assumed length of each open leg from the middle of the hole.
+pin_leg_length: 1.5

@@ -17,6 +17,20 @@ from mathutils import Vector
 from studio import box, dimensions, light, material
 
 
+def _pinked(vertices, i, j, end):
+    """Add the zigzag edge of a shop paper bag from rim corner j back to i and return its vertices."""
+    start, stop = Vector(vertices[j + 6]), Vector(vertices[i + 6])
+    foot = Vector(vertices[j if end else i])
+    teeth = round((stop - start).length / 1.3)
+    first = len(vertices)
+    for k in range(1, 2 * teeth):
+        point = start.lerp(stop, k / (2 * teeth))
+        if k % 2:
+            point += 0.55 * (point - foot).normalized() if i not in (0, 3) else Vector((0, 0, 0.55))
+        vertices.append(tuple(point))
+    return range(first, len(vertices))
+
+
 def _bag(d):
     """Fold both ends inward, leaving a flat base and a clear rectangular passage."""
     x, y = d["bag_width"] / 2, d["bag_depth"] / 2
@@ -30,13 +44,14 @@ def _bag(d):
     faces = [(5, 4, 3, 2, 1, 0)]
     for i in range(6):
         j = (i + 1) % 6
+        rim = _pinked(vertices, i, j, 1 if i in (2, 5) else 0)
         # The diagonals at the base of each gusset run from a lower corner to the pleat.
         if i in (1, 4):
-            faces.extend([(i, j, j + 6), (i, j + 6, i + 6)])
+            faces.extend([(i, j, j + 6), (i, j + 6, *rim, i + 6)])
         elif i in (2, 5):
-            faces.extend([(i, j, i + 6), (j, j + 6, i + 6)])
+            faces.extend([(i, j, i + 6), (j, j + 6, *rim, i + 6)])
         else:
-            faces.append((i, j, j + 6, i + 6))
+            faces.append((i, j, j + 6, *rim, i + 6))
     mesh = bpy.data.meshes.new("Folded kraft paper")
     mesh.from_pydata(vertices, [], faces)
     mesh.update()
@@ -54,7 +69,8 @@ def _bag(d):
 def _check_fit(d, bag, pairs):
     """Check all six cut pieces and the stack of three that returns to the bag after every draw."""
     graph = bpy.context.evaluated_depsgraph_get()
-    rim = [v.co for v in bag.data.vertices if v.co.z > 0]
+    # The six corners of the rim. The pinked teeth only rise above them.
+    rim = [v.co for v in bag.data.vertices[6:12]]
     width = 2 * min(abs(v.x) for v in rim)
     depth = max(v.y for v in rim) - min(v.y for v in rim)
     height = min(v.z for v in rim)

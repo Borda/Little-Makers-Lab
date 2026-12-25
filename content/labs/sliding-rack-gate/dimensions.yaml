@@ -11,15 +11,26 @@ wheel_root: -0.55
 rack_back: -4.0
 spine_width: 2
 guide_slack: 0.04
-rail_width: 3
+rail_width: 4
 start_tooth_gap: 19
 board: 0.2
 base_thickness: 0.6
-base_size: [50, 14]
-base_centre_y: 0.04
+base_size: [50, 22]
+base_centre_y: -3.96
 pad_depth: 9
 gauge_top: 4.4
 shaft_radius: 0.15
 bore_radius: 0.16
 shaft_length: 3
 profile_tolerance: 0.025
+# The upright gate leaf folded from one A4 sheet of thin card.
+sheet: [29.7, 21]
+sheet_thickness: 0.03
+leaf_length: 24
+leaf_height: 9
+leaf_foot: 1.5
+# The gatehouse is a cereal box lying on its long narrow side.
+house: [30, 6, 19]
+house_wall: 0.06
+door: [9, 8]
+door_gap: 3

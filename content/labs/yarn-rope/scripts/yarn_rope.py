@@ -3,12 +3,15 @@
 Purpose: Give the lab opening a recognisable three-colour rope and check that all turn settings fit the same strands.
 Scope: Read centimetres from out/geometry.json and model the working length between the inner tape edges. Colour
     distinguishes the three paths. The helix represents an idealised even twist of yarn held straight on the table.
+    The finished tag folds the same rope in half. Its two windings show the shape only. How far a real rope winds
+    round itself depends on the yarn.
 Usage: Run make model yarn-rope or make render yarn-rope from the repository root.
-Outputs: Add the middle trial, tape tabs, tabletop, and lighting to the shared Blender scene.
+Outputs: Add the middle trial, the finished tag, tape tabs, tabletop, and lighting to the shared Blender scene.
 Failure: Invalid dimensions or disagreement between tab positions and sampled strand centres raises an error.
 Used by: The local Blender workflow for the yarn rope lab.
 """
 
+from itertools import pairwise
 from math import cos, isclose, pi, sin, sqrt
 
 import bpy
@@ -47,6 +50,88 @@ def _strands(length, radius, turns, materials, name):
         obj = bpy.data.objects.new(f"{name} strand {index + 1}", curve)
         bpy.context.collection.objects.link(obj)
     return span, ends, height
+
+
+def _yarn(name, points, radius, yarn):
+    """Lay one yarn along the points."""
+    curve = bpy.data.curves.new(name, "CURVE")
+    curve.dimensions = "3D"
+    curve.bevel_depth = radius
+    curve.bevel_resolution = 4
+    curve.materials.append(yarn)
+    spline = curve.splines.new("POLY")
+    spline.points.add(len(points) - 1)
+    for spot, point in zip(spline.points, points, strict=True):
+        spot.co = (*point, 1)
+    bpy.context.collection.objects.link(bpy.data.objects.new(name, curve))
+
+
+def _length(points):
+    """Measure a line through the points."""
+    return sum((b - a).length for a, b in pairwise(points))
+
+
+def _folded_line(rope, windings, offset):
+    """Return the centre line of a rope folded in half whose halves wind round each other, and the wound length."""
+    eye = [
+        Vector((1.3 * sin(pi * u / 40), offset * cos(pi * u / 40) + 0.35 * sin(pi * u / 20), 0)) for u in range(1, 40)
+    ]
+    half = (rope - _length([Vector((0, offset, 0)), *eye, Vector((0, -offset, 0))])) / 2
+    span = sqrt(half**2 - (2 * pi * windings * offset) ** 2)
+    winding = []
+    for step in range(121):
+        angle = 2 * pi * windings * (step / 120 - 1)
+        winding.append(Vector((span * (step / 120 - 1), offset * cos(angle), offset * sin(angle))))
+    back = [Vector((point.x, -point.y, -point.z)) for point in reversed(winding)]
+    line = [*winding, *eye, *back]
+    if not isclose(_length(line), rope, abs_tol=0.02):
+        raise ValueError("The tag must use the whole length of the twisted rope")
+    return line, span
+
+
+def _tag(d, rope, turns, yarns, tape, place) -> None:
+    """Add the rope folded in half, its tape cap and the tie with two free ends."""
+    radius = d["strand_radius"]
+    helix = 2 * radius / sqrt(3)
+    bundle = helix + radius
+    line, span = _folded_line(rope, d["tag_windings"], bundle)
+    base = place + Vector((0, 0, 2 * bundle))
+    # Carry one sideways direction along the line, so the three strands turn evenly round it.
+    side, walked = Vector((0, 0, 1)), 0.0
+    paths: tuple[list, list, list] = ([], [], [])
+    for index, point in enumerate(line):
+        ahead = (line[min(index + 1, len(line) - 1)] - line[max(index - 1, 0)]).normalized()
+        side = (side - ahead * side.dot(ahead)).normalized()
+        across = ahead.cross(side)
+        walked += (point - line[index - 1]).length if index else 0
+        for number, path in enumerate(paths):
+            angle = 2 * pi * (number / 3 - turns * walked / rope)
+            path.append(base + point + (side * cos(angle) + across * sin(angle)) * helix)
+    for number, path in enumerate(paths):
+        _yarn(f"Tag strand {number + 1}", path, radius, yarns[number])
+    end = base.x - span
+    width = d["tape_width"]
+    box("Tape round both ends", (end - width / 2 + 0.3, base.y, base.z), (width, 1.7, 1.5), tape, 0.25)
+    ring = 2 * bundle + radius
+    wraps = [
+        Vector((end + 0.6 + a / 48 * 2 * radius, base.y + ring * cos(pi * a / 24), base.z + ring * sin(pi * a / 24)))
+        for a in range(48 * d["tie_wraps"] + 1)
+    ]
+    _yarn("Tie", wraps, radius, yarns[0])
+    free = (d["tie_length"] - _length(wraps)) / 2
+    if free < 8:
+        raise ValueError("The tie needs two ends of at least 8 cm for a double knot and the bag")
+    for sign in (-1, 1):
+        x, y = end + 1.05, base.y + sign * 0.1
+        points = [Vector((x, y + sign * ring * sin(a * pi / 16), base.z + ring * cos(a * pi / 16))) for a in range(9)]
+        points += [
+            Vector((x - 0.55 * a, points[8].y + sign * (0.25 + 0.5 * sin(a / 2.5)), max(radius, base.z - 0.35 * a)))
+            for a in range(1, 11)
+        ]
+        _yarn("Free end of the tie", points, radius, yarns[0])
+    if min(point.z for path in paths for point in path) - radius < -1e-6:
+        raise ValueError("The tag must lie on the table")
+    print(f"Tag verified: {rope:.2f} cm of rope folded, {span + 1.3:.1f} cm long without tape, tie ends {free:.1f} cm")
 
 
 def assemble() -> None:
@@ -94,6 +179,7 @@ def assemble() -> None:
                     bpy.data.objects.remove(obj, do_unlink=True)
     if not isclose(spans[0], length) or not spans[0] > spans[1] > spans[2]:
         raise ValueError("The three turn counts must shorten the axial span in sequence")
+    _tag(d, spans[-1], d["turns"][-1], materials, tape, Vector((3.5, -8.6, 0)))
     surface = material("Blue slate", (0.09, 0.14, 0.22), (6, 6, 8), 0.008)
     box("Table", (0, 0, -1), (80, 65, 2), surface, 0.1)
     target = Vector((0, 0, 0))

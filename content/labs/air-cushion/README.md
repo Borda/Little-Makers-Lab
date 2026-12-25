@@ -28,6 +28,8 @@ The model measured a 12.00 cm CD, a 1.50 cm central hole and a 15.00 cm balloon.
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies. Correct the English wording of the explanation and steps 1 and 4.
+
 - **v3.0** — Add a simpler start and a link to *Balloon rocket*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 
 - **v2.0** — Add family play and discovery tasks to *Cushion of air* and revise the construction steps.

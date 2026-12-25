@@ -12,8 +12,15 @@ nib_radius: 0.28
 weight_radius: 1.5
 strip: [7, 20, 0.025]
 strip_center_y: 0.5
-guide_length: 8
-guide_width: 1
-guide_gap: 7.4
+# One thin card piece, 9.5 cm wide and 10 cm long, with both long edges folded up by 1 cm.
+tray: [9.5, 10, 0.05]
+tray_rim: 1
+# The string: both ends lie 3 cm on the pen, the rest forms the loop.
+string: 20
+string_on_pen: 3
+peg: [1, 7.2, 0.5]
+peg_grip: 1.35
+# A book lies flat on each side of the board. The left one touches it.
+book: [13, 20, 3]
 pull: 10
 shake_amplitudes: [0, 1, 2]

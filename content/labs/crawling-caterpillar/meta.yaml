@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: crawling-caterpillar
 views:
-  preview: { position: [1, -35, 29], target: [0, 0, 2], scale: 50, size: [1440, 800] }
-  lab: { position: [0, -40, 26], target: [0, 0, 2], scale: 40, size: [1440, 600] }
-minutes: 30
+  preview: { position: [16, -33, 27], target: [0, 0, 2], scale: 50, size: [1440, 800] }
+  lab: { position: [18, -37, 24], target: [0, 0, 3.2], scale: 40, size: [1440, 600] }
+minutes: 30–60
 age: 7–12
 next: vibration-walker
 difficulty: medium

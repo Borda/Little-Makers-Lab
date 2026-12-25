@@ -2,27 +2,31 @@ title: Parcels in a delivery van
 question: 🔮 Predict – You deliver 1, 2, 3. How many get out if you load them that way too?
 materials:
   - item: 📦 Narrow box with no lid
-    detail: about 17 × 7 cm
-  - item: 📦 3 different small boxes
+    detail: about 17 × 7 × 3 cm
+  - item: 📦 Small box for the cab
+    detail: about 4 × 7 × 6 cm
+  - item: 📦 3 different boxes for parcels
     detail: 4–6 cm wide, up to 5 cm long
     alternative: blocks
-  - item: 🟨 Tape for the edges
+  - item: 🧢 4 matching bottle caps
+  - item: 🟨 Tape and double-sided tape
 tools:
-  - item: ✂️ Scissors for an adult
-  - item: 🖊️ Marker
+  - item: ✂️ Scissors
+  - item: 📏 Ruler
+  - item: 🖊️ Blue and black markers
 steps:
-  - 🧑 An adult cuts out a short end and tapes the edges. This is the door. Draw wheels and a window.
-  - Write 1, 2 and 3 on the parcels. Check that only one fits through at a time. Do they fit in a row?
-  - Load the parcels as the table says. Slide the first to the back. Write how many you think will get out.
+  - 🧑 An adult cuts the left short wall out of the box. This is the door. Tape over its edges.
+  - Stick on the cab at the right, 4 caps at the sides. Draw windows. Number the parcels 1, 2, 3.
+  - Do parcels fit only one at a time? Load by the table, the first right up to the cab. Write your guess.
   - Slide out 1, 2, 3 in turn. Never lift or force them. Another in the way? Stop! ✅ Write how many are out. Unload the rest.
 rows: [I load, My guess, Delivered]
 variants: ["1, then 2, then 3", "2, then 3, then 1", "3, then 2, then 1"]
 reason: The parcel by the door blocks the rest, so it must go out first. Load it last. Was your guess right? Yoghurts line up in a fridge too. Which can you take without moving any?
-help: Cut out the end, tape the sharp edges and put away the scissors. If a parcel jams, do not force it.
+help: Cut out the short wall. Put away the scissors after the build. Keep caps away from small children.
 challenges:
   child: The new route is 2, 3, 1. Load the parcels so that all three get out.
   teen: For route 1, 2, 3, try all six ways to load. Which count never comes up?
-easier: A younger helper calls the stop number and takes the parcels.
+easier: Leave out the cab and wheels. A younger helper calls the stop numbers.
 next: Parcels left one by one. A tipper drops them all at once.
 how: 🛠️ Load your van
 why: 💡 Understand the order
@@ -31,20 +35,24 @@ improve: 🚀 Improve your deliveries
 gap: Door width
 construction:
   - [
-      "Open the van",
-      "🧑 An adult cuts one short wall out of the box, down to the base. The base and both long walls stay whole. The gap is the door of the van.",
+      "Open the door",
+      "Put the box down with a long wall towards you. 🧑 An adult cuts out the left short wall. They cut down both corners, then along the base. The base and the other walls stay whole. The gap is the door of the van.",
     ]
   - [
-      "Cover the edges",
-      "🧑 An adult folds tape over all three cut edges and puts the scissors away. Look at the door. No sharp corner may stick out and no tape may peel off.",
+      "Tape over the edges",
+      "Cut three strips of tape. Fold one over the edge of the base. Fold the other two over the ends of the long walls, from outside to inside. Run a finger along them. Does the tape hold everywhere?",
     ]
   - [
-      "Draw wheels and a window",
-      "Put the van down with its door on the left. Draw two wheels on the long side. The driver's window goes at the end without a door. Which way will the van drive?",
+      "Stick on the cab",
+      "Cut two strips of double-sided tape. Stick them to the outside of the right wall and peel off the backing. Support the wall from inside with one hand. With the other, slide the cab along the table and press it on. Put ordinary tape over the joint on both sides. Pull the cab. Does it hold?",
     ]
   - [
-      "Label the parcels",
-      "Choose three different boxes, 4–6 cm wide and at most 5 cm long. Write a different number from 1 to 3 on top of each one. Using blocks? Write on a bit of tape. The numbers are the stops.",
+      "Add wheels and windows",
+      "Stick a square of double-sided tape to the flat side of each cap and peel off the backing. On each side, stick one cap near the door and one on the cab, hollow side out. The caps stand on the table and do not turn. Does the base of the van still lie on the table? Draw blue windows and black lights.",
+    ]
+  - [
+      "Measure and number the parcels",
+      "Use the ruler to choose three different boxes. They are 4–6 cm wide and at most 5 cm long. Write a different number from 1 to 3 on top of each one. Using blocks? Write on a bit of tape. The numbers are the stops.",
     ]
   - [
       "Try a single row",
@@ -52,11 +60,11 @@ construction:
     ]
   - [
       "Load by the table",
-      "Hold the van with one hand. With the other, slide the first parcel right to the back. Slide the other two in after it. The picture shows an order that is not in the table. Write your guess of how many you will deliver.",
+      "Hold the cab with one hand. With the other, slide the first parcel right up to the cab. Slide the other two in after it. The picture shows an order that is not in the table. Write your guess of how many you will deliver.",
     ]
   - [
       "Deliver the parcels",
-      "Find parcel 1. Put your fingers on it and slide it out through the door. Then do the same with 2 and 3. Do not lift a parcel. Is another in front of it? Stop and count the parcels outside. Unload the rest.",
+      "Hold the cab and find parcel 1. Put your fingers on it and slide it out through the door. Then do the same with 2 and 3. Do not lift a parcel. Is another between it and the door? Stop and count the parcels outside. Unload the rest.",
     ]
 checks:
   - ["Two parcels stand side by side", "Swap them for wider ones. Two side by side must not fit through the door."]

@@ -1,16 +1,16 @@
-version: v3.0
+version: v4.0
 model: rain-gauge
 views:
-  preview: { position: [11, -50, 20], target: [3.6, 0, 5.3], scale: 28, size: [1440, 880] }
-  lab: { position: [11, -50, 20], target: [3.6, 0, 5.3], scale: 32, size: [1440, 680] }
-minutes: 20
+  preview: { position: [9, -60, 24], target: [0.6, 0, 9.2], scale: 41, size: [1440, 880] }
+  lab: { position: [9, -60, 24], target: [0.6, 0, 9.2], scale: 49, size: [1440, 680] }
+minutes: 25–50
 age: 7–12
 next: snow-water
 difficulty: easy
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 50 ml
+caption: 13 cm
 comparison: drawings/widths.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }

@@ -1,16 +1,16 @@
-version: v3.0
+version: v4.0
 model: tent-bracing
 views:
   preview: { position: [32, -40, 47], target: [0, 0, 1], scale: 51, size: [1440, 880] }
   lab: { position: [12, -48, 23], target: [0, 0, 2], scale: 55, size: [1440, 566] }
-minutes: 30
+minutes: 30–65
 age: 7–12
 next: campfire-windbreak
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 12 cm
+caption: 18 cm
 comparison: drawings/anchors.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }

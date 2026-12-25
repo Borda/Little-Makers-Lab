@@ -1,49 +1,52 @@
 title: Magnetický sever
 question: 🔮 Odhadni – Kam se natočí konec N, když magnet na niti pustíš?
 materials:
-  - item: 🧶 Tenká nit
-    detail: 19 cm
-  - item: 🟨 Papírová páska
+  - item: 🧶 Tenká nit 30 cm, 🟨 papírová páska
   - item: 📄 1 list papíru
     detail: A4 přeložená napůl
+  - item: 🍢 Ploché dřívko
+    detail: od nanuku
 tools:
   - item: 🧲 1 slabý tyčový magnet
     detail: 8 cm v krytu, N a S
-  - item: 📦 Krabice vysoká 20 cm a 📚 kniha
-  - item: 📏 Dřevěné pravítko
-    detail: 30 cm (plastové)
-  - item: ✏️ Tužka a ✂️ nůžky
+  - item: 📦 Krabice bez víka a kovu
+    detail: asi 24 × 20 × 18 cm
+  - item: 📏 Nekovové pravítko, ✏️ tužka, ✂️ nůžky
 steps:
-  - Polož papír na výšku. Ze středu nakresli šipky 1, 2 a 3 podle obrázku. Každá měří 6 cm.
-  - Ustřihni 19 cm nitě. Přilep 2 cm na střed magnetu a 2 cm na konec pravítka.
-  - Zatiž pravítko na krabici knihou. 🧑 Dospělý ověří stojan. Přilep papír středem pod nit.
-  - Vyber šipku a nakresli tip do tabulky. Natoč nad ni N a pusť bez strčení. ⏳ Až se magnet zastaví, udělej před N tečku s číslem šipky. Její směr dej do tabulky. ✅ Zkus zbylé šipky. Porovnej tečky.
+  - Polož papír na šířku. Ze středu nakresli šipky 1, 2 a 3 podle obrázku. Každá měří 6 cm.
+  - Přilep nit na střed magnetu. 🧑 Dospělý propíchne střechu krabice. Zavěs magnet na dřívko. Přilep papír středem pod nit.
+  - Vyber šipku a nakresli tip do tabulky. Natoč nad ni N a pusť bez strčení. ⏳ Až se magnet zastaví, udělej před N tečku s číslem šipky. Do sloupce Konec N nakresli, kam N míří. ✅ Zkus zbylé šipky. Porovnej tečky.
+  - Doprostřed mezi tečky nakresli dlouhou šipku a připiš sever. Naproti patří jih. Ve směru šipky je vpravo východ a vlevo západ.
 rows: [Start, Můj tip, Konec N]
 variants: ["1", "2", "3"]
 reason: Jak blízko sebe jsou tečky? Země je jako obří magnet. Její pole natočí volný magnet, až N míří k magnetickému severu. Stejně natočí i střelku kompasu. Vyšel ti tip?
 help: Doma dál od oceli a jiných magnetů. Jen slabý magnet v krytu. Praskl kryt či povolila páska? Stop. Ne do pusy. Po spolknutí ihned lékař.
 challenges:
   child: Kolik prstů se vejde mezi dvě nejvzdálenější tečky?
-  teen: Otoč papír o půl otáčky a zase přilep. Tipni a ověř, kam ukáže N.
+  teen: Otoč celou krabici o půl otáčky. Tipni a ověř, kam ukáže N.
 easier: Mladší pomocník hlásí, kdy se magnet zastavil.
 next: Zmapuj, kam střelka uhne u magnetu.
-how: 🛠️ Zavěs magnet
+how: 🛠️ Postav kompas
 why: 💡 Pochop magnetický sever
 test: 🧪 Zkus tři směry
 improve: 🚀 Vylepši zkoušku
-gap: Volná nit
+gap: Magnet nad dnem
 construction:
   - [
-      "Přilep oba konce niti",
-      "Ustřihni 19 cm nitě a nůžky odlož daleko. Najdi střed magnetu. Polož od něj 2 cm nitě směrem k S a omotej je páskou. Druhé 2 cm přilep na konec pravítka. Mezi páskami zůstane 15 cm volné nitě.",
+      "Přilep nit k magnetu",
+      "Ustřihni 30 cm nitě a nůžky odlož daleko. Najdi střed magnetu. Polož od něj 2 cm nitě směrem k S a omotej je páskou. Zbytek nitě zůstane volný.",
     ]
   - [
-      "Postav stojan",
-      "Otoč pravítko páskou dolů a polož ho na krabici bez kovových sponek (nebo na stoh knih). Konec s nití nech vyčnívat 10 cm. Magnet drž na dlani, dokud pravítko nezatížíš knihou. 🧑 Dospělý ověří, že stojan drží. Pomalu spusť dlaň.",
+      "Udělej díru ve střeše",
+      "Postav krabici na bok, otevřenou stranou k sobě. Nahoře udělej tužkou značku doprostřed. 🧑 Dospělý v ní propíchne tužkou díru. Vyzkoušej, že jí projde nit.",
+    ]
+  - [
+      "Zavěs magnet",
+      "Prostrč volný konec niti zevnitř dírou nahoru. Přilep ho doprostřed dřívka. Otáčej dřívkem a navíjej nit, až magnet visí 4 cm nad dnem. Změř to pravítkem. Polož dřívko přes díru a přilep oba jeho konce.",
     ]
   - [
       "Podlož šipky",
-      "Posuň střed šipek přímo pod nit. Šipka 3 míří ke krabici. Přilep papír ke stolu. Magnet má viset asi 4 cm nad ním a při otáčení minout krabici. Počkej, až se nit rozmotá a magnet zastaví.",
+      "Posuň střed šipek přímo pod nit. Šipka 1 míří od tebe. Přilep rohy papíru. Pomalu otoč magnet dokola. Nesmí narazit do stěn. Pusť ho a počkej, až se nit rozmotá a magnet zastaví.",
     ]
 checks:
   - ["Magnet visí nakřivo", "Odlep pásku z magnetu. Posuň ji i s nití kousek ke konci, který klesá. Znovu ji omotej."]

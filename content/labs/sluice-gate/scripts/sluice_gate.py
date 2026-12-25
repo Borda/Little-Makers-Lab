@@ -1,16 +1,17 @@
 """Build the tabletop dam and check all three sluice openings.
 
-Purpose: Give the illustrator the complete upstream tub, sliding plate and downstream tray at their assembled scale.
+Purpose: Give the illustrator the complete upstream tub, sliding plate, its two pegs and the downstream tray at their assembled scale.
 Scope: Read centimetres from out/geometry.json and show the middle opening and a leaf at the start of its observation.
 Usage: Run make model sluice-gate or make render sluice-gate from the project root.
 Outputs: Add the dam and paper-thin leaf geometry to the studio and print the opening areas and tray reserve.
 Failure: Raise ValueError if the plate fails to block the outlet at the closed setting, a lift produces the wrong open
-    area, the floating marker cannot fit in the downstream reach or the tray cannot contain the available water.
+    area, the pegs miss the gate or reach the water, the floating marker cannot fit in the downstream reach or the tray cannot contain the available water.
 Used by: The shared Blender studio for geometric checks and the illustrated edition.
 """
 
 import bpy
 from basin import molded_basin, shallow_fill
+from geometry import smooth_cylinder
 from liquids import clear_wall, liquid
 from mathutils import Vector
 from studio import box, dimensions, light, material
@@ -73,8 +74,46 @@ def _leaf(x, height, size, green, rib):
     vein.rotation_euler.y = 0.025
 
 
+def _pegs(d, wall_x, rim, water):
+    """Clip a peg over the wall and each long edge of the gate, clear of the water and of the fingers."""
+    wide, long = d["peg"]
+    grip, offset = d["peg_grip"], d["peg_offset"]
+    clamp = (d["tub_wall"] + d["gate"][2]) / 2
+    free = 2 * offset - wide
+    hold = d["gate"][0] / 2 - offset + wide / 2
+    dry = rim - grip - water
+    if free < 3 or hold < 0.5 or dry < 0.5:
+        raise ValueError("The pegs must hold the gate, leave room for the fingers and stay above the water")
+    if offset + wide / 2 > d["tub"][1] / 2 - d["tub_wall"]:
+        raise ValueError("The pegs must fit on the short wall")
+    wood = material("Peg wood", (0.80, 0.55, 0.30), (3, 12, 3), 0.012)
+    steel = material("Peg spring", (0.56, 0.60, 0.63), (4, 4, 4), 0.003, 0.25)
+    side = [(clamp, 0), (0.55, 0.1), (0.62, 1.5), (0.75, 2.6), (1.25, 0.94 * long), (1.1, long), (0.72, long)]
+    side += [(clamp + 0.04, 2.7), (clamp, 1.6)]
+    count = len(side)
+    faces = [tuple(range(count)), tuple(range(2 * count - 1, count - 1, -1))]
+    faces += [(i, i + count, (i + 1) % count + count, (i + 1) % count) for i in range(count)]
+    for middle in (-offset, offset):
+        for sign in (-1, 1):
+            mesh = bpy.data.meshes.new("Peg leg")
+            mesh.from_pydata(
+                [(wall_x + sign * a, middle + y, rim - grip + b) for y in (-wide / 2, wide / 2) for a, b in side],
+                [],
+                faces,
+            )
+            mesh.materials.append(wood)
+            leg = bpy.data.objects.new("Peg leg", mesh)
+            bpy.context.collection.objects.link(leg)
+            bevel = leg.modifiers.new("Rounded edges", "BEVEL")
+            bevel.width = 0.05
+            bevel.segments = 3
+        spring = smooth_cylinder("Peg spring", (wall_x, middle, rim - grip + 2.3), 0.38, wide + 0.2, steel, sides=48)
+        spring.rotation_euler.x = 1.5708
+    print(f"Pegs: {hold:.2f} cm on the gate, {free:.2f} cm for the fingers, {dry:.2f} cm above the water.")
+
+
 def assemble() -> None:
-    """Check all settings and display the leaf downstream of the raised gate."""
+    """Check all settings and display the leaf downstream of the raised gate held by its two pegs."""
     d = dimensions()
     tray_l, tray_w, tray_h = d["tray"]
     tub_l, tub_w, tub_h = d["tub"]
@@ -130,6 +169,8 @@ def assemble() -> None:
     for gap in gaps:
         height = wall + tub_h + gaps[1] - gap
         box("Lift mark", (gate_x + gate_t / 2, 0, height), (0.012, 0.8, 0.035), ink, 0.004)
+
+    _pegs(d, tub_face - (shell + gate_t) / 2, wall + tub_h, wall + base + upper)
 
     reservoir = shallow_fill(tub_length - gate_t, tub_width, floor_z, upper, 0.6, water)
     reservoir.location.x = tub_x - gate_t / 2

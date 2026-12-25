@@ -1,7 +1,7 @@
 """Build the traffic counter and check the ratchet stroke, the push on the wedge and the lane clearances.
 
 Purpose: Check that one pass of a car turns the toothed wheel by one tooth, that the car pushes the lever the right
-    way from first touch to full push, and that every part clears its neighbours.
+    way from first touch to full push, that both runs fit on the road and that every part clears its neighbours.
 Scope: Work in centimetres in plan view on the card base. Treat the lever as a rigid arm turning about its split pin:
     the rest pose and the pushed pose are the two ends of one swing. The pushing tongue meets one radial face and
     bends aside on the next slope on the way back. Bending of the card, the pull of the rubber band and the friction
@@ -36,6 +36,13 @@ def _plate(name, outline, bottom, depth, surface):
     return mesh_object(name, vertices, faces, surface)
 
 
+def _washer(name, place, d):
+    """Lay a card washer on the base below a turning part."""
+    radius = d["washer_diameter"] / 2
+    rim = [(place[0] + radius * cos(k * pi / 24), place[1] + radius * sin(k * pi / 24)) for k in range(48)]
+    _plate(name, rim, d["base"][2], d["card_depth"], material("Pale card", (0.86, 0.8, 0.68), (22, 22, 24), 0.004))
+
+
 def _wheel(d, orientation):
     """Cut eight radial faces into a disc with a bore.
 
@@ -44,13 +51,15 @@ def _wheel(d, orientation):
     cx, cy = d["wheel_centre"]
     outer, inner = d["wheel_diameter"] / 2, d["root_diameter"] / 2
     hole, thickness, depth = d["hole_diameter"] / 2, d["wheel_thickness"], d["base"][2]
+    low = depth + d["card_depth"]
+    _washer("Wheel washer", (cx, cy), d)
     rim, bore = [], []
     for tooth in range(d["teeth"]):
         angle = orientation + tooth * 2 * pi / d["teeth"]
         rim.extend((cx + r * cos(angle), cy + r * sin(angle)) for r in (inner, outer))
         bore.extend((cx + hole * cos(angle + offset), cy + hole * sin(angle + offset)) for offset in (-0.004, 0.004))
     count = len(rim)
-    vertices = [(x, y, z) for z in (depth, depth + thickness) for x, y in rim + bore]
+    vertices = [(x, y, z) for z in (low, low + thickness) for x, y in rim + bore]
     faces = []
     for i in range(count):
         j = (i + 1) % count
@@ -70,18 +79,19 @@ def _wheel(d, orientation):
     radius = inner * 0.72
     # A tooth moves anticlockwise past the fixed left tick, so numbers increase clockwise.
     zero = pi + orientation + pi / d["teeth"]
-    plan_stroke(
-        "Count tick",
-        (cx + (outer + 0.2) * cos(zero), cy + (outer + 0.2) * sin(zero)),
-        (cx + (outer + 1) * cos(zero), cy + (outer + 1) * sin(zero)),
-        depth + 0.004,
-        ink,
+    length, width = d["pointer"]
+    near, far = outer + 0.2, outer + 0.2 + length
+    corners = [(near, 0), (far, width / 2), (far, -width / 2)]
+    _plate(
+        "Pointer",
+        [(cx + a * cos(zero) - b * sin(zero), cy + a * sin(zero) + b * cos(zero)) for a, b in corners],
+        depth,
+        d["card_depth"],
+        material("Red pointer", (0.77, 0.2, 0.1), (20, 20, 26), 0.004),
     )
     for number in range(d["teeth"]):
         angle = zero - number * 2 * pi / d["teeth"]
-        bpy.ops.object.text_add(
-            location=(cx + radius * cos(angle), cy + radius * sin(angle), depth + thickness + 0.002)
-        )
+        bpy.ops.object.text_add(location=(cx + radius * cos(angle), cy + radius * sin(angle), low + thickness + 0.002))
         digit = bpy.context.object
         digit.parent = wheel
         digit.data.body = str(number)
@@ -89,7 +99,7 @@ def _wheel(d, orientation):
         digit.data.align_y = "CENTER"
         digit.data.size = 0.95
         digit.data.materials.append(ink)
-    _pin("Wheel pin", (cx, cy), depth + thickness, d)
+    _pin("Wheel pin", (cx, cy), low + thickness, d)
     return wheel
 
 
@@ -198,7 +208,7 @@ def _direction(angle, tilt):
 def _band(d, notch):
     """Hang the rubber band between the notch in the lever and the two slits in the back edge."""
     rubber = material("Red rubber band", (0.75, 0.08, 0.05), (12, 12, 12), 0.001)
-    top, z = d["base"][1] / 2 - d["slit_depth"], d["base"][2] + 0.13
+    top, z = d["base"][1] / 2 - d["slit_depth"], d["base"][2] + 0.25
     for side in (-0.5, 0.5):
         slit = d["pivot"][0] + d["notch"] - d["lever_hole"] + side
         plan_stroke("Rubber band", (notch[0] + side * 0.2, notch[1]), (slit, top), z, rubber, 0.2)
@@ -210,26 +220,26 @@ def _band(d, notch):
 
 
 def _lane(d, near):
-    """Lay the ruler against the far side of the car and park a short car before the wedge."""
+    """Colour the road, glue the kerb against the far side of the car and park a short car before the wedge."""
     base_z = d["base"][2]
     far = near - d["car_width"]
-    ruler = material("Pale wooden ruler", (0.96, 0.9, 0.69), (16, 16, 18), 0.003)
-    tape = material("Yellow tape", (1.0, 0.8, 0.2), (12, 12, 12), 0.006)
+    length, width, height = d["strip"]
+    left = d["base_left"]
+    kraft = material("Kerb card", (0.62, 0.41, 0.23), (22, 23, 24), 0.005)
     ink = material("Pencil marks", (0.015, 0.025, 0.035), (22, 22, 24), 0.001)
-    middle = far - d["ruler_width"] / 2
-    box("Ruler guide", (0, middle, base_z + 0.1), (30, d["ruler_width"], 0.2), ruler, 0.03)
-    for mark in range(31):
-        x, long = mark - 15 + 0.001, 0.7 if mark % 5 == 0 else 0.4
-        if abs(x) < 14.9:
-            plan_stroke("Ruler mark", (x, far - 0.03), (x, far - long), base_z + 0.205, ink, 0.05)
-    for x in (-10, 10):
-        box("Ruler tape", (x, middle, base_z + 0.215), (1.2, d["ruler_width"] + 0.7, 0.02), tape, 0)
-    plan_stroke("Lane line", (-10.5, near), (10.5, near), base_z + 0.004, ink, 0.06)
+    grey = material("Grey crayon road", (0.2, 0.23, 0.27), (14, 14, 18), 0.003)
+    pale = material("Bare card dashes", (0.86, 0.72, 0.5), (22, 23, 24), 0.003)
+    middle = left + length / 2
+    box("Kerb", (middle, far - width / 2, base_z + height / 2), (length, width, height), kraft, 0.02)
+    box("Road", (middle, (near + far) / 2, base_z + 0.002), (length, d["car_width"], 0.004), grey, 0)
+    for dash in range(int(length // 3)):
+        box("Road dash", (left + 1.5 + 3 * dash, (near + far) / 2, base_z + 0.006), (1.5, 0.3, 0.004), pale, 0)
+    plan_stroke("Lane line", (left + 0.05, near), (left + length - 0.05, near), base_z + 0.008, ink, 0.06)
     paint = material("Red toy car", (0.85, 0.12, 0.08), (30, 30, 30), 0.001, 0.3)
     glass = material("Pale glass", (0.7, 0.85, 0.92), (10, 10, 10), 0.001, 0.2)
     black = material("Black tyre", (0.03, 0.03, 0.03), (4, 4, 4), 0.001, 0.8)
     length, wheel = d["cars"][0], d["car_wheel_radius"]
-    x0, cy = d["base"][0] / 2 - length - 0.2, (near + far) / 2
+    x0, cy = d["car_start"], (near + far) / 2
     body = d["car_height"] - 0.5
     centre = x0 + length / 2
     box("Car body", (centre, cy, base_z + wheel * 0.8 + body / 2), (length, d["car_width"] - 0.1, body), paint, 0.3)
@@ -247,8 +257,9 @@ def _lane(d, near):
 
 
 def _place_lever(d, outline, axis, swing):
-    """Set the lever, its wedge, its pin and the pushing tongue in the rest pose."""
-    base_z, depth, pivot = d["base"][2], d["card_depth"], d["pivot"]
+    """Set the two glued layers of the lever, its washer, wedge, pin and pushing tongue in the rest pose."""
+    base_z, depth, pivot = d["base"][2] + d["card_depth"], d["lever_layers"] * d["card_depth"], d["pivot"]
+    _washer("Lever washer", pivot, d)
     violet = material("Violet card", (0.55, 0.42, 0.85), (22, 22, 24), 0.004)
     red = material("Red sprung card", (0.77, 0.2, 0.1), (20, 20, 26), 0.004)
     tape = material("Yellow tape", (1.0, 0.8, 0.2), (12, 12, 12), 0.006)
@@ -284,21 +295,38 @@ def _place_hold(d, orientation):
     return _tongue("Holding tongue", tip, _direction(angle, radians(d["hold_angle"])), d["base"][2], d, red, tape)
 
 
+def _base(d):
+    """Lay the base on two feet that lift the legs of the split pins off the table."""
+    kraft = material("Kraft card", (0.5, 0.31, 0.16), (22, 23, 24), 0.005)
+    (_, width, depth), middle = d["base"], d["base_left"] + d["base"][0] / 2
+    box("Base", (middle, 0, depth / 2), d["base"], kraft, 0.03)
+    for side in (-1, 1):
+        y = side * (width / 2 - d["foot_inset"] - d["strip"][1] / 2)
+        box("Foot", (middle, y, -d["strip"][2] / 2), d["strip"], kraft, 0.02)
+
+
+def _run(d, apex, slope_top, swing):
+    """Return how much road is left before the long car at its start and beyond it when it has passed the wedge."""
+    longest, right = max(d["cars"]), d["base_left"] + d["base"][0]
+    start = _turn(slope_top, d["pivot"], swing)[0] + 0.1
+    end = min(_turn(apex, d["pivot"], pose)[0] for pose in (swing, -swing)) - 0.1
+    return right - start - longest, end - longest - d["base_left"]
+
+
 def assemble() -> None:
     """Check one pass of a car turns the wheel by one tooth, then leave the counter at rest with a car beside it."""
     d = dimensions()
     cx, cy = d["wheel_centre"]
     outer, pivot = d["wheel_diameter"] / 2, d["pivot"]
     board_length, board_width, board_depth = d["base"]
+    board_left = d["base_left"]
     axis, line, reach, swing, orientation = _geometry(d)
     push_low, push_high = _check_stroke(d, line, reach, swing)
     outline, apex, slope_top = _lever_outline(d)
     near = _turn(apex, pivot, -swing)[1]
     push = near - _turn(apex, pivot, swing)[1]
     arm = _push_arm(d, apex, slope_top, swing, near)
-    box(
-        "Base", (0, 0, board_depth / 2), d["base"], material("Kraft card", (0.5, 0.31, 0.16), (22, 23, 24), 0.005), 0.03
-    )
+    _base(d)
     (x0, x1), (y0, y1), _ = mesh_bounds(_wheel(d, orientation))
     if not 0.9 * d["wheel_diameter"] <= min(x1 - x0, y1 - y0) <= max(x1 - x0, y1 - y0) <= d["wheel_diameter"] + 0.01:
         raise ValueError("The wheel does not match its diameter")
@@ -324,7 +352,14 @@ def assemble() -> None:
     # A push swings the pad and the wedge towards the stop.
     pushed_pad = min(_turn(p, pivot, -swing)[0] for p in outline[1:3])
     stop_gap = pushed_pad - max(x for x, _ in stop)
+    before, beyond = _run(d, apex, slope_top, swing)
+    # The pushing tongue stands on the lever, above the washer. Its lower edge must stay well below the wheel's top.
+    grip = d["wheel_thickness"] - d["lever_layers"] * d["card_depth"]
+    foot_gap = board_width / 2 - d["foot_inset"] - d["strip"][1] - (cy + d["washer_diameter"] / 2)
     problems = {
+        "long car runs off the base": min(before, beyond) < 0,
+        "pushing tongue passes over the wheel": grip < 0.15,
+        "foot under the wheel pin": foot_gap < 0,
         "bore": bore_clearance <= 0,
         f"push arm {arm:.2f} cm, the wedge would lock": arm < 1,
         f"wedge push {push:.3f} cm outside {push_low:.3f} to {push_high:.3f}": not push_low <= push <= push_high,
@@ -335,9 +370,10 @@ def assemble() -> None:
         "car starts on the wedge": car_nose < _turn(slope_top, pivot, swing)[0],
         "band": not 1.1 * d["band_diameter"] * pi / 2 <= stretched <= 1.6 * d["band_diameter"] * pi / 2,
         "parts on the card": any(
-            abs(x) > board_length / 2 or abs(y) > board_width / 2 for x, y in [*rest, *hold, *stop]
+            not board_left <= x <= board_left + board_length or abs(y) > board_width / 2
+            for x, y in [*rest, *hold, *stop]
         ),
-        "ruler": far - d["ruler_width"] < -board_width / 2,
+        "kerb": far - d["strip"][1] < -board_width / 2,
     }
     failed = [name for name, bad in problems.items() if bad]
     if failed:
@@ -347,8 +383,16 @@ def assemble() -> None:
         f"{push_high:.2f}); the push turns the lever with an arm of at least {arm:.2f} cm at friction "
         f"{d['friction']:g}; lane from {near:.2f} to {far:.2f} cm; lever to wheel {clear_wheel - outer:.2f} cm; stop to "
         f"car {min(y for _, y in stop) - near:.2f} cm, stop to pushed wedge {stop_gap:.2f} cm; wheel to car {cy - outer - near:.2f} cm; band stretched to "
-        f"{stretched:.2f} cm; bore clearance {bore_clearance:.3f} cm"
+        f"{stretched:.2f} cm; bore clearance {bore_clearance:.3f} cm; tongue on the wheel over {grip:.2f} cm; road left "
+        f"for the long car {before:.2f} cm before and {beyond:.2f} cm after; washer to foot {foot_gap:.2f} cm"
     )
-    box("Worktop", (0, 0, -0.5), (90, 90, 1), material("Pale worktop", (0.62, 0.71, 0.65), (10, 10, 10), 0.007), 0)
+    table = -d["strip"][2]
+    box(
+        "Worktop",
+        (4, 0, table - 0.5),
+        (110, 110, 1),
+        material("Pale worktop", (0.62, 0.71, 0.65), (10, 10, 10), 0.007),
+        0,
+    )
     light((-12, -20, 30), (0, 0, 0), 9000, 16)
     light((14, 10, 20), (0, 0, 0), 5000, 14)

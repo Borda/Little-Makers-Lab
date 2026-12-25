@@ -145,7 +145,9 @@ def _check_conversion(d):
     face = shaft_end - 2 * board
     track = (shaft_end + face) / 2
     gap = face - d["axle_sleeve_length"] / 2
-    if gap <= 0 or face <= width / 2 or not 0 < car["axle_diameter"] < car["straw_inner"]:
+    rear_end = car["rear_axle_length"] / 2
+    rear_face = rear_end - car["rear_wheel_width"]
+    if min(gap, rear_face - width / 2) <= 0 or face <= width / 2 or not 0 < car["axle_diameter"] < car["straw_inner"]:
         raise ValueError("The original shafts and double cardboard wheels must turn freely")
 
     # Use the deck underside as zero. The rear straws still touch it directly.
@@ -156,10 +158,10 @@ def _check_conversion(d):
     wheels = [
         [
             Vector((axle_x + radius * cos(a), side * y, axle_z + radius * sin(a)))
-            for y in (face, shaft_end)
+            for y in faces
             for a in (tau * i / 96 for i in range(96))
         ]
-        for axle_x, axle_z in ((-x, -outer), (x, front_z))
+        for axle_x, axle_z, faces in ((-x, -outer, (rear_face, rear_end)), (x, front_z, (face, shaft_end)))
         for side in (-1, 1)
     ]
     block_length, block_width, height = d["bump"]

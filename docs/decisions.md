@@ -24,6 +24,7 @@ Do not reopen these without a new request from the family.
 - No lab asks for a wooden spoon, because many homes have none. Use a plastic or metal one.
 - Basic knots belong to the outdoor chapter as labs of their own. They follow one trail, from coiling a rope to lashing a tripod.
 - Ordinary household things come first. Specialist equipment stays optional or borrowed.
+- In a battery test the child does the main action. The child may hold or join insulated leads when a bulb is in the circuit and the source is one 1.5 V cell in a fused holder. An adult wires the kit and puts the battery in and takes it out.
 
 ### Drawings
 
@@ -52,18 +53,18 @@ Do not reopen these without a new request from the family.
 
 ## 🔭 Still open
 
-A computer model proves geometry only. No lab records a trial with a child. The family has built three labs, and the stamps in `meta.yaml` say which.
+A computer model proves geometry only. No lab records a trial with a child. The family has built three labs. A stamp in `meta.yaml` counts only for the build it was tried on, so a lab whose construction changed later loses it until somebody builds the new version.
 
 Try these labs first, because their result depends on real materials or on a design that changed.
 
-| Lab                                                                                                                                               | What to find out                                                                    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [Rubber band car](../content/labs/rubber-band-car/)                                                                                               | Does the joint of wheel and skewer last? It was fragile in a car three times larger |
-| [Hitch on a stick](../content/labs/hitch-on-stick/)                                                                                               | Do settings B and C differ with a real cord?                                        |
-| [Vented funnel](../content/labs/vented-funnel/)                                                                                                   | Does the test work with a bottle neck of 3 cm?                                      |
-| [Current and compass](../content/labs/current-compass/)                                                                                           | Can the child join the clips alone while the adult wires the bulb and the battery?  |
-| [Rock and current](../content/labs/rock-current/)                                                                                                 | Can the child see the water turn back?                                              |
-| [Glued joints](../content/labs/glued-joints/), [box handle](../content/labs/box-handle/), [walk-through card](../content/labs/walk-through-card/) | Does the changed test show a clear difference?                                      |
+| Lab                                                                                                                                               | What to find out                                                                                     |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| [Rubber band car](../content/labs/rubber-band-car/)                                                                                               | Do the new wide rear wheels hold on the skewer? Flat wheels were fragile in a car three times larger |
+| [Hitch on a stick](../content/labs/hitch-on-stick/)                                                                                               | Do settings B and C differ with a real cord?                                                         |
+| [Vented funnel](../content/labs/vented-funnel/)                                                                                                   | Does the test work with a bottle neck of 3 cm?                                                       |
+| [Current and compass](../content/labs/current-compass/)                                                                                           | Can the child join the clips alone while the adult wires the bulb and the battery?                   |
+| [Rock and current](../content/labs/rock-current/)                                                                                                 | Can the child see the water turn back?                                                               |
+| [Glued joints](../content/labs/glued-joints/), [box handle](../content/labs/box-handle/), [walk-through card](../content/labs/walk-through-card/) | Does the changed test show a clear difference?                                                       |
 
 Two proposals wait for a decision.
 

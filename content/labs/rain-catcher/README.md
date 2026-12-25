@@ -16,6 +16,7 @@ Run `make model rain-catcher` from the repository root. The model checks opening
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the explanation. Redraw the walkthrough and building picture 2.
 - **v3.0** — Add a simpler start and a link to *Cloudy water*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Catching rain* and revise the trial instructions.
 - **v1.1** — Shorten the card wording and add a checked rain-gauge source with adult roles.

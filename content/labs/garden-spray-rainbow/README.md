@@ -30,6 +30,7 @@ Run `make model garden-spray-rainbow` from the repository root. The model places
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Garden rainbow* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 25.5 Dispersion: The Rainbow and Prisms, College Physics, OpenStax. <https://openstax.org/books/college-physics/pages/25-5-dispersion-the-rainbow-and-prisms>. "Light enters a drop of water and is reflected from the back of the drop" Fetched 2026-12-24.

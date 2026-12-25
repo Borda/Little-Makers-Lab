@@ -1,6 +1,12 @@
 # Centimetres. The cord extends beyond each end for the clothes pegs and for opening a gap.
 card_width: 4
 card_thickness: 0.3
+# The knob stands in the middle of the top edge, so it never touches the table or a pressed edge.
+knob_width: 1
+knob_height: 1.5
+# Squares marked side by side and in two rows, with the knobs along the two outer edges.
+marked_grid: [3, 2]
+sheet: [14, 13]
 foam_width: 2
 foam_thickness: 0.8
 hole_radius: 0.22

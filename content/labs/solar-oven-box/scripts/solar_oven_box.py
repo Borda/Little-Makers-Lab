@@ -1,7 +1,8 @@
 """Build the shoebox solar oven and the control sheet beside it on a garden table.
 
 Purpose: Check the lid overlap, the floor lining, the film overlap, the reflected light from the upright lid,
-    direct sun on the chocolate inside and a gap between the box and the control square.
+    direct sun on the chocolate inside, the folded prop behind the lid and a gap between the box and the
+    control square.
 Scope: Work in centimetres from the prepared geometry. The sun shines from the front over the open box. The lid
     stands upright behind the back wall with its foil facing forwards. Light is treated as straight rays from a
     sun at the listed elevations. The view freezes the start of a run. It does not simulate temperature,
@@ -9,7 +10,7 @@ Scope: Work in centimetres from the prepared geometry. The sun shines from the f
 Usage: Run make model solar-oven-box or make render solar-oven-box from the project root.
 Outputs: Print measurements and leave the oven, the control and a garden table in the shared Blender studio.
 Failure: Reject a short lid overlap, paper that does not fit, film too small, reflected light missing the box,
-    a shaded chocolate square or a control too close to the box.
+    a shaded chocolate square, a prop that misses the lid or touches its rim, or a control too close to the box.
     Reject an optional bottle trough that leaves the floor, touches the middle square, the end wall or the film,
     or catches too little extra sunlight on its square.
 Used by: The studio for the solar oven card and the chapter preview.
@@ -58,7 +59,7 @@ def _shoebox(d, card):
 
 
 def _lid(d, card, foil, tape):
-    """Stand the lid behind the back wall, foil forwards, and tape its lower edge to both end walls."""
+    """Stand the lid behind the back wall, foil forwards, and tape it along the whole joint."""
     length, width, rim = d["lid"]
     depth, height, w = d["box"][1], d["box"][2], d["wall"]
     overlap = d["lid_overlap"]
@@ -73,15 +74,69 @@ def _lid(d, card, foil, tape):
         box("Lid rim", (0, face + w + rim / 2, z), (length, rim, w), card, 0.05)
     for x in (-(length - w) / 2, (length - w) / 2):
         box("Lid rim", (x, face + w + rim / 2, (bottom + top) / 2), (w, rim, width), card, 0.05)
-    # One strip at each corner runs from the rim of the lid along the end wall of the box.
-    for side in (-1, 1):
-        box("Corner tape", (side * (length / 2 + 0.02), back - 1, height - 2), (0.04, 8, 2.4), tape, 0)
+    # One long strip runs along the joint: up the foil, over the rim and down the inside of the back wall.
+    strip, half = d["hinge_tape"]
+    if strip > d["box"][0] - 2 * w:
+        raise ValueError("The long strip must fit between the end walls")
+    box("Hinge tape on the foil", (0, back - 0.02, height + half / 2), (strip, 0.02, half), tape, 0)
+    box("Hinge tape over the rim", (0, back - w / 2, height + 0.02), (strip, w, 0.02), tape, 0)
+    box("Hinge tape on the wall", (0, back - w - 0.01, height - half / 2), (strip, 0.02, half), tape, 0)
     (_, _), (y0, _), (z0, z1) = mesh_bounds(sheet)
     _close("Foil against the back wall", y0, back)
     _close("Lid overlap", height - z0, overlap)
     _close("Lid face height", z1 - z0, width)
     mesh_bounds(panel)
     return top - height
+
+
+def _prop(d: dict, card: bpy.types.Material, tape: bpy.types.Material) -> tuple[float, float, float]:
+    """Fold the strip into a closed triangle between the back wall, the table and the back of the lid.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        card: Material for the cardboard strip.
+        tape: Material for the two pieces of tape.
+
+    Returns:
+        The height of the top fold, the lean of the sloping part from upright in degrees and the gap to the lid rim.
+
+    Raises:
+        ValueError: If the strip is not as long as the box, misses the lid or comes too close to its lower rim.
+
+    Examples:
+        >>> _prop(d, card, tape)  # doctest: +SKIP
+        (16.28, 25.3, 0.95)
+    """
+    wall_tab, foot, slope, lid_tab = d["prop"]
+    t, width = d["prop_thickness"], d["prop_width"]
+    check_length("Prop strip", wall_tab + foot + slope + lid_tab, d["box"][0])
+    wall = d["box"][1] / 2
+    panel = d["foil"] + d["wall"]
+    bottom = d["box"][2] - d["lid_overlap"]
+    run = foot - panel
+    top = sqrt(slope**2 - run**2)
+    if not bottom + d["wall"] < top < bottom + d["lid"][1] - d["wall"] - lid_tab:
+        raise ValueError("The top of the prop must land on the back of the lid, between its rims")
+    lean = atan2(run, top)
+    # The outer face of the sloping part passes the outer edge of the lower rim; the cardboard lies on its inner side.
+    rim = panel + d["lid"][2]
+    gap = (foot - rim) * cos(lean) - bottom * sin(lean) - t
+    if gap < d["prop_gap_min"]:
+        raise ValueError(f"The prop passes only {gap:.2f} cm from the lower rim of the lid")
+    box("Prop wall tab", (0, wall + t / 2, wall_tab / 2), (width, t, wall_tab), card, 0)
+    box("Prop foot", (0, wall + foot / 2, t / 2), (width, foot, t), card, 0)
+    box("Prop lid tab", (0, wall + panel + t / 2, top + lid_tab / 2), (width, t, lid_tab), card, 0)
+    leg = box("Prop slope", (0, 0, 0), (width, t, slope), card, 0)
+    middle = (wall + (panel + foot) / 2 - cos(lean) * t / 2, top / 2 - sin(lean) * t / 2)
+    leg.location = (0, *middle)
+    leg.rotation_euler = (lean, 0, 0)
+    bpy.context.view_layer.update()
+    (_, _), (_, far), (low, _) = mesh_bounds(leg)
+    _close("Prop reach behind the box", far, wall + foot, 0.05)
+    _close("Prop on the table", low, 0, 0.2)
+    for y, z in ((wall + t + 0.01, wall_tab / 2), (wall + panel + t + 0.01, top + lid_tab / 2)):
+        box("Prop tape", (0, y, z), (width + 3, 0.02, 2), tape, 0)
+    return top, lean * 180 / pi, gap
 
 
 def _lining(d, half_x, half_y, black):
@@ -422,6 +477,7 @@ def assemble() -> None:
     tape = material("Yellow tape", (1.0, 0.67, 0.03), (12, 12, 12), 0.006)
     half_x, half_y = _shoebox(d, card)
     rise = _lid(d, card, foil, tape)
+    fold_height, lean, rim_gap = _prop(d, card, tape)
     floor, fold = _lining(d, half_x, half_y, black)
     chocolate = _chocolate("Chocolate", d, 0, d["chocolate_y"], floor, brown)
     clearance = d["box"][2] - chocolate[2][1]
@@ -438,6 +494,10 @@ def assemble() -> None:
     picnic_table(0, d["table_rear"])
     scene_elevation = _sun(d)
     print(f"Lid rises {rise:g} cm above the rim, overlapping the back wall by {d['lid_overlap']:g} cm")
+    print(
+        f"Prop: top fold {fold_height:.2f} cm above the table, sloping part leans {lean:.1f}° from upright, "
+        f"{rim_gap:.2f} cm clear of the lid rim, foot {d['prop'][1]:g} cm behind the box"
+    )
     print(f"Black paper folds {fold:.1f} cm up the front wall; chocolate top {clearance:.2f} cm below the film")
     print(f"Film overlap: ends {side:g} cm, front {front:g} cm, back {back:g} cm")
     for elevation, share, shadow in zip(d["sun_elevations"], shares, shadows):

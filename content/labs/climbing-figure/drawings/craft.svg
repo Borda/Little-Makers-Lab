@@ -1,14 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
-  <title>Climbing figure at full size with places for two straws</title>
+  <title>Climbing figure at full size with two patches, two handles and places for the straws</title>
   <path d="M76.2 2.5L80.5 2.7L84.8 3.2L89.0 4.3L92.7 6.1L96.0 8.7L98.9 12.1L101.3 15.9L103.2 19.6L104.4 23.3L105.0 27.2L105.1 31.1L104.7 34.9L103.5 38.7L101.6 42.5L99.7 46.1L98.7 49.3L98.4 52.2L98.6 54.8L99.6 56.9L101.7 58.3L105.4 58.5L110.4 57.9L115.9 57.0L121.2 56.5L126.3 56.3L131.6 56.1L136.5 56.4L140.7 57.4L144.1 59.5L146.9 62.4L149.1 65.7L150.4 69.1L151.0 72.7L150.7 76.6L149.7 80.4L148.2 83.5L145.8 85.6L142.6 86.9L139.2 88.2L136.2 89.8L133.7 91.8L131.4 93.9L129.4 96.4L128.0 99.7L127.0 103.8L126.5 108.5L126.4 113.8L126.5 119.5L126.9 125.8L127.7 132.8L128.6 139.8L129.4 146.5L130.3 152.9L131.3 159.2L131.9 165.0L131.7 169.9L130.5 173.9L128.7 177.2L126.1 179.8L122.7 181.6L118.0 182.7L112.2 183.1L106.4 182.7L101.7 181.6L98.4 179.7L95.8 177.1L93.8 173.8L92.0 169.9L90.4 164.9L89.4 158.9L88.3 153.0L86.7 148.3L84.4 144.9L81.8 142.4L78.9 140.8L76.2 140.2L73.5 140.8L70.6 142.4L68.0 144.9L65.7 148.3L64.1 153.0L63.0 158.9L62.0 164.9L60.5 169.9L58.6 173.8L56.6 177.1L54.0 179.7L50.7 181.6L46.0 182.7L40.2 183.1L34.4 182.7L29.7 181.6L26.3 179.8L23.7 177.2L21.9 173.9L20.7 169.9L20.5 165.0L21.1 159.2L22.1 152.9L23.0 146.5L23.8 139.8L24.7 132.8L25.5 125.8L26.0 119.5L26.0 113.8L25.9 108.5L25.4 103.8L24.5 99.7L23.0 96.4L21.0 93.9L18.7 91.8L16.2 89.8L13.2 88.2L9.8 86.9L6.6 85.6L4.2 83.5L2.7 80.4L1.7 76.6L1.4 72.7L2.0 69.1L3.3 65.7L5.5 62.4L8.3 59.5L11.7 57.4L15.9 56.4L20.8 56.1L26.1 56.3L31.2 56.5L36.5 57.0L42.0 57.9L47.0 58.5L50.7 58.3L52.8 56.9L53.8 54.8L54.0 52.2L53.7 49.3L52.7 46.1L50.8 42.5L48.9 38.7L47.7 34.9L47.3 31.1L47.4 27.2L48.0 23.3L49.2 19.6L51.1 15.9L53.5 12.1L56.4 8.7L59.7 6.1L63.4 4.3L67.6 3.2L71.9 2.7Z" fill="#FBE3CC" stroke="#153449" stroke-width="0.7"/>
-  <g transform="translate(46.2 84.5) rotate(30)">
-    <rect x="-3.1" y="-25" width="6.2" height="50" rx="0" fill="#CBE7F5" stroke="#1F4E86" stroke-width="0.5"/>
-    <rect x="-8" y="-5" width="16" height="10" rx="0" fill="#FFF0A8" stroke="#8A5A12" stroke-width="0.5"/>
+  <g transform="translate(76.2 92.5)">
+    <g transform="translate(-30 -8) rotate(30)">
+      <rect x="-25" y="-10" width="50" height="20" rx="0" fill="#D3EFDE" stroke="#1F6B45" stroke-width="0.42"/>
+      <rect x="-3.1" y="-25" width="6.2" height="50" rx="0" fill="#CBE7F5" stroke="#1F4E86" stroke-width="0.6"/>
+      <rect x="-8" y="-5" width="16" height="10" rx="0" fill="#FFF0A8" stroke="#8A5A12" stroke-width="0.48"/>
+    </g>
+    <g transform="translate(30 -8) rotate(-30)">
+      <rect x="-25" y="-10" width="50" height="20" rx="0" fill="#D3EFDE" stroke="#1F6B45" stroke-width="0.42"/>
+      <rect x="-3.1" y="-25" width="6.2" height="50" rx="0" fill="#CBE7F5" stroke="#1F4E86" stroke-width="0.6"/>
+      <rect x="-8" y="-5" width="16" height="10" rx="0" fill="#FFF0A8" stroke="#8A5A12" stroke-width="0.48"/>
+    </g>
   </g>
-  <g transform="translate(106.2 84.5) rotate(-30)">
-    <rect x="-3.1" y="-25" width="6.2" height="50" rx="0" fill="#CBE7F5" stroke="#1F4E86" stroke-width="0.5"/>
-    <rect x="-8" y="-5" width="16" height="10" rx="0" fill="#FFF0A8" stroke="#8A5A12" stroke-width="0.5"/>
-  </g>
+  <rect x="1" y="1.5" width="20" height="50" rx="0" fill="#BFE6CE" stroke="#153449" stroke-width="0.7"/>
+  <rect x="22.5" y="1.5" width="20" height="50" rx="0" fill="#BFE6CE" stroke="#153449" stroke-width="0.7"/>
+  <rect x="10" y="184.5" width="50" height="30" rx="3" fill="#BFE6CE" stroke="#153449" stroke-width="0.7"/>
+  <circle cx="22" cy="199.5" r="2.8" fill="#FFFFFF" stroke="#153449" stroke-width="0.5"/>
+  <rect x="94" y="184.5" width="50" height="30" rx="3" fill="#BFE6CE" stroke="#153449" stroke-width="0.7"/>
+  <circle cx="106" cy="199.5" r="2.8" fill="#FFFFFF" stroke="#153449" stroke-width="0.5"/>
   <g data-role="dimension">
     <path d="M118 1.5H168V51.5H118Z" fill="none" stroke="#153449" stroke-width="0.65"/>
     <text data-role="measure" x="143" y="28" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">5 × 5 cm</text>

@@ -1,30 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Paper strip with its fold lines</title>
+  <title>Strip with its fold lines, two stiffeners glued between them</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <rect x="26" y="66" width="336" height="48" rx="0" fill="#A9CF6B" stroke="#1F6B45" stroke-width="2.5"/>
-  <path d="M62.0 66.0L62.0 73.5M62.0 79.5L62.0 87.0M62.0 93.0L62.0 100.5M62.0 106.5L62.0 114.0" fill="none" stroke="#1F6B45" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M194.0 66.0L194.0 73.5M194.0 79.5L194.0 87.0M194.0 93.0L194.0 100.5M194.0 106.5L194.0 114.0" fill="none" stroke="#1F6B45" stroke-width="3" stroke-linecap="butt"/>
-  <path d="M326.0 66.0L326.0 73.5M326.0 79.5L326.0 87.0M326.0 93.0L326.0 100.5M326.0 106.5L326.0 114.0" fill="none" stroke="#1F6B45" stroke-width="3" stroke-linecap="butt"/>
-  <circle cx="353" cy="79" r="4" fill="#153449" stroke="none" stroke-width="0"/>
-  <circle cx="353" cy="101" r="4" fill="#153449" stroke="none" stroke-width="0"/>
+  <path d="M14 56h294v42h-294Z" fill="#A9CF6B" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M45.50 59.00L45.50 67.13M45.50 72.94L45.50 81.06M45.50 86.87L45.50 95.00" fill="none" stroke="#1F6B45" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M161.00 59.00L161.00 67.13M161.00 72.94L161.00 81.06M161.00 86.87L161.00 95.00" fill="none" stroke="#1F6B45" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M276.50 59.00L276.50 67.13M276.50 72.94L276.50 81.06M276.50 86.87L276.50 95.00" fill="none" stroke="#1F6B45" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M50.75 61.25h105v31.5h-105Z" fill="#D3E8AE" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M170.2 89.25l10 -24M184.2 89.25l10 -24M198.2 89.25l10 -24M212.2 89.25l10 -24M226.2 89.25l10 -24M240.2 89.25l10 -24M254.2 89.25l10 -24" fill="none" stroke="#1F6B45" stroke-width="3"/>
   <g data-role="dimension">
-    <path d="M26 48L362 48M26 42L26 54M362 42L362 54" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="194" y="34" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">28 cm</text>
+    <path d="M14 42L308 42M14 36L14 48M308 36L308 48" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="161" y="30" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">28 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M26 130L62 130M26 124L26 136M62 124L62 136" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="48" y="164" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+    <path d="M320 56L320 98M326 56L314 56M326 98L314 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="360" y="87" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">4 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M326 130L362 130M326 124L326 136M362 124L362 136" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="338" y="164" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">3 cm</text>
+    <path d="M14 114L45.5 114M14 108L14 120M45.5 108L45.5 120" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="45" y="145" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">3 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M26 184L194 184M26 178L26 190M194 178L194 190" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="110" y="212" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">14 cm</text>
+    <path d="M14 166L161 166M14 160L14 172M161 160L161 172" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="88" y="198" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">14 cm</text>
+  </g>
+  <path d="M166.2 132h105v31.5h-105Z" fill="#D3E8AE" stroke="#1F6B45" stroke-width="2.5"/>
+  <path d="M218.8 126L218.8 96M212.5 105.1L218.8 96L225 105.1" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M166.2 176L271.2 176M166.2 170L166.2 182M271.2 170L271.2 182" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="218.75" y="206" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">10 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M258 66L258 114M264 66L252 66M264 114L252 114" fill="none" stroke="#1C62A4" stroke-width="3"/>
-    <text data-role="measure" x="292" y="100" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">4 cm</text>
+    <path d="M283.2 132L283.2 163.5M289.2 132L277.2 132M289.2 163.5L277.2 163.5" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="328" y="158" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="27">3 cm</text>
+  </g>
+  <g data-symbol="actions/glue" transform="translate(366 118) scale(0.42 0.42)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g>
+<path d="M15 6H49A9 9 0 0 1 58 15V49A9 9 0 0 1 49 58H15A9 9 0 0 1 6 49V15A9 9 0 0 1 15 6Z" fill="#9BE095" stroke="#1F6B45"/>
+<path fill="none" d="M11 24L24 11M11 39L39 11M12 53L53 12M25 53L53 25M40 53L53 40" stroke="#3DB574" stroke-width="3.4"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="#FFFFFF"/>
+<path d="M44.4 31.5Q46.5 36 45.3 39A13.5 13.5 0 0 1 22.5 46.5Q33 48.5 39 42.5Q43.2 38 44.4 31.5Z" fill="#CDE6D6"/>
+<path d="M32 11.5C27 20 18.5 28 18.5 37A13.5 13.5 0 0 0 45.5 37C45.5 28 37 20 32 11.5Z" fill="none" stroke="#1F6B45"/>
+<path fill="none" d="M23.5 35Q24 31.5 26.4 27.8" stroke="#A9E5C3" stroke-width="2.4"/>
+</g>
+</g>
+<!-- end actions/glue -->
   </g>
 </svg>

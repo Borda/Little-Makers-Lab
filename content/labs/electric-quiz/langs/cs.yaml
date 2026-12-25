@@ -21,17 +21,17 @@ tools:
 steps:
   - "Přilep šablonu na víko. K 1, 2 a 3 nakresli hádanky. Odpověď na 1 nakresli k B, na 2 k C a na 3 k A."
   - "🧑 Dospělý propíchne křížky. Zasuň spojky. Na rubu spoj 1 s B, 2 s C, 3 s A. Otoč víko. Rub neukazuj."
-  - "🧑 Dospělý sepne sondy a vloží baterii. Ověř, že žárovka svítí."
-  - "Kamarád ukáže tip k 1. Zapiš ho. 🧑 Dospělý drží sondu na 1, druhou zkusí A, B i C. Zapiš, kde svítí. ✅ Zkuste i 2 a 3."
+  - "🧑 Dospělý vloží baterii. Drž sondy za plastový obal a dotkni se jednou druhé. Žárovka se rozsvítí."
+  - "Kamarád ukáže tip k 1. Zapiš ho. Jednou sondou se dotkni 1, druhou zkus A, B i C. Zapiš, kde svítí. ✅ Zkus i 2 a 3. 🧑 Po hře i 🚀 dospělý vyndá AA."
 rows: [Hádanka, Tip, Svítí u]
 variants: ["1", "2", "3"]
 reason: Vodič na rubu spojil dvojici, proto proud projde žárovkou a zpět do baterie. Jinde je mezera a tma. Stejně funguje vypínač baterky. Vyšel ti tip?
-help: Propíchněte víko, držte sondy. Na suchu, bez zásuvky. Žárovka v obvodu. AA jen krátce, před změnou ven. Při vadě či teple stop.
+help: Propíchněte víko, zapojte sadu, buďte u hry. AA vkládáte jen vy, před změnou na rubu a po hře ven. Póly jen přes žárovku. Na suchu, bez zásuvky. Při vadě či teple stop.
 easier: Mladší hráč bez sady nakreslí spoje na rub a hledá je prstem.
 next: Zjisti, co všechno žárovka potřebuje, aby svítila.
 challenges:
   child: "Použij druhé téma. O kolik správných tipů se liší dva hráči?"
-  teen: "🧑 Dospělý vyndá baterii. Prohoď vodiče u A a B. Tipni a ověř."
+  teen: "🧑 Dospělý vyndá AA. Prohoď na rubu vodiče u A a B. 🧑 Vrátí ji. Tipni a ověř."
 how: 🛠️ Připrav kvíz
 why: 💡 Odhal tajné spoje
 test: 🧪 Vyzkoušej tři hádanky
@@ -52,11 +52,11 @@ construction:
     ]
   - [
       "Připrav dvě sondy",
-      "🧑 Dospělý spojí vodičem prázdný držák se žárovkou. Na volný kontakt žárovky i držáku připne po jednom vodiči. Ukaž jejich volné konce. To jsou sondy.",
+      "🧑 Dospělý spojí vodičem prázdný držák se žárovkou. Na volný kontakt žárovky i držáku připne po jednom vodiči. Jejich volné konce jsou sondy. Nech je ležet od sebe. Při hře je drž suchou rukou jen za plastový obal. Kovem se dotýkej jen spojek nebo druhé sondy, nikdy držáku. Něco hřeje nebo je rozbité? Pusť sondy a zavolej dospělého.",
     ]
 checks:
   - ["Sondy jsou spojené, žárovka nesvítí", "🧑 Dospělý vyndá baterii, dotáhne žárovku a ověří svorky i značky + a −."]
-  - ["Svorky na rubu se dotýkají", "Svítí i špatná odpověď. 🧑 Dospělý vyndá AA. Vrať svorku na C."]
+  - ["Svorky na rubu se dotýkají", "Svítí i špatná odpověď. 🧑 Dospělý vyndá baterii. Vrať svorku na C."]
 craft_title: Šablona a druhé téma
 craft_link: Šablona
 craft_hint: Vystřihni velkou šablonu a dva barevné proužky po červených čarách. Šablonu přilep na víko. Proužky si nech na druhé téma. Nakresli na ně nové hádanky, zase 1 k B, 2 k C a 3 k A, a polož je na stejně barevná pole.

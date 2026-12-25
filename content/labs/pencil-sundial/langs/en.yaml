@@ -1,53 +1,69 @@
 title: Pencil sundial
 question: 🔮 Predict – How far will the tip of the shadow move in half an hour?
 materials:
+  - item: 📦 1 shoebox with a lid
+    detail: about 33 × 22 cm
   - item: 📄 1 sheet of A4 paper
-  - item: ✏️ 1 short pencil
-    detail: about 8 cm
-  - item: 🟤 1 ball of modelling clay
-    detail: about 3 cm
-  - item: 🟨 2 strips of tape
-    detail: about 4 cm
+  - item: ✏️ 1 sharp pencil
+    detail: about 11 cm
+  - item: 🟤 Modelling clay, 🟨 6 tape strips
+    detail: 4 cm
 tools:
+  - item: ✂️ 1 pair of scissors
   - item: 🖊️ 1 fine marker
   - item: 📏 1 ruler marked in millimetres
   - item: 🕒 1 alarm clock
     alternative: kitchen timer
 steps:
-  - 🧑 With an adult, find a table with 40 minutes of sun. Never look at the Sun! Press the clay near a shorter edge of the paper. Push in the pencil, point down.
-  - Turn the paper so the whole shadow fits. 🟨 Tape the shorter edges to the table.
-  - Trace the shadow, mark its tip with dot 0 and start the clock. Where will it be in 30 minutes? Draw a cross and write your guesses.
+  - ✂️ Cut a 20 × 6 cm strip from the box. Use it to cover the clay inside the lid and 🟨 tape it down.
+  - Turn the lid over and 🟨 tape on the paper. Above the clay, push the pencil through, point down.
+  - 🧑 With an adult, find a table with 40 minutes of sun. Never look at the Sun! Turn the lid to suit the shadow and 🟨 tape it down. Trace the shadow, mark its tip with dot 0 and start the clock. Draw a cross for 30 minutes and write 3 guesses.
   - ⏳ Mark the tip after 10, 20 and 30 minutes. 📏 Measure the shift from dot 0 and write it down.
 construction:
   - [
-      "Turn the paper",
-      "Stand the pencil straight. Turn the paper until the shadow lies along the longer side. Leave space around its tip. Stand where your own shadow misses the paper.",
+      "Hide the clay in the lid",
+      "Draw the strip on the box and cut it out. Roll a clay ball 4 cm wide. Lay the lid with its inside facing up. Measure 6 cm from the shorter rim and press the ball down halfway across the lid.",
+    ]
+  - [
+      "Cover it with the strip",
+      "Lay the strip across the ball. Push until it is level with the rims. Tape each end over the rim and onto the side of the lid. Does the clay stay in when you turn the lid over?",
+    ]
+  - [
+      "Stand the pencil",
+      "Leave the lid turned over. Lay the paper in the middle and tape its shorter edges. The clay is where the sides of the lid have tape. Above it, make a dot 5 cm from the shorter edge, halfway across the paper. Twist and push the pencil into it until the point meets the strip. Is it too stiff? An adult makes the hole. Look at the pencil from two sides. Does it stand straight?",
+    ]
+  - [
+      "Turn the lid",
+      "Turn the whole lid until the shadow lies along the longer side of the paper. Leave space around its tip. Stand where your own shadow misses the paper. Then tape the shorter sides of the lid to the table. Outdoors, try it only on a dry, still day.",
     ]
   - [
       "Trace the start",
-      "Put dot 0 in the middle of the shadow’s end. Set the clock for 10 minutes. For the 30 minute guess, measure from dot 0 to the cross. Keep the paper and pencil still from now on.",
+      "Trace the shadow and put dot 0 in the middle of its end. Set the clock for 10 minutes. Where will the tip be after 30 minutes? Draw a cross there and measure it from dot 0. For 10 and 20 minutes, guess the millimetres without a cross. Keep the lid and pencil still from now on.",
     ]
   - [
       "Measure the shift from zero",
-      "Is the clock ringing? Dot the middle of the shadow’s end, write 10 and set the clock again. Put the ruler’s zero at dot 0 and its edge at the new dot. The smallest part is 1 mm. Measure 20 and 30 minutes the same way, always from dot 0.",
+      "Is the clock ringing? Dot the middle of the shadow’s end, write 10 and set the clock again. Put the ruler’s zero at dot 0 and its edge at the new dot. The smallest part is 1 mm. Measure 20 and 30 minutes the same way, always from dot 0. Want a clock for tomorrow? Write the starting time beside the zero and leave the tape on the table. Put the lid back there tomorrow. When the shadow reaches zero, it is that time again.",
     ]
 rows: [Elapsed, Guess (mm), Shift (mm)]
 variants: [10 min, 20 min, 30 min]
 reason: Earth turns and carries the pencil with it. So sunlight reaches it from a new direction and the shadow’s tip left zero. How close was your cross? A tree’s shadow travels the same way.
 help: Keep the window closed. Stop if the sun dazzles or the shadow fades.
 checks:
-  - ["The pencil has tilted", "Straighten it in the clay. Start again on the clean side of the paper."]
+  - [
+      "The pencil has tilted",
+      "Straighten it and press the strip from below. Start again on the clean side of the paper.",
+    ]
   - [
       "The shadow ends off the paper",
-      "Turn the longer side of the paper along the shadow. Not enough? Try at another time of day.",
+      "Turn the longer side of the lid along the shadow. Not enough? Try closer to midday.",
     ]
 challenges:
   child: By how many mm did the last dot miss your cross? Measure it.
   teen: Start on the clean side at another time of day. Guess and measure the shift.
-easier: Make just two dots, at the start and after 30 minutes.
+easier: Stand the pencil in clay on paper. Mark the start and the tip after 30 minutes.
 next: How does the slant of light make summer and winter?
 how: 🛠️ Build a pencil sundial
 why: 💡 Understand the shadow
 test: 🧪 Test your sundial
 improve: 🚀 Improve your sundial
-gap: Pencil length about
+gap: Pencil above the paper about

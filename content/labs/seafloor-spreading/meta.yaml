@@ -1,16 +1,16 @@
-version: v3.0
+version: v4.0
 model: seafloor-spreading
 views:
-  preview: { position: [8, -39, 67], target: [0, 0, 1.4], scale: 42, size: [1440, 880] }
-  lab: { position: [7, -47, 68], target: [0, 0, 1.4], scale: 44, size: [1440, 760] }
-minutes: 30
+  preview: { position: [12, -46, 34], target: [0, 0, 5.4], scale: 42, size: [1440, 880] }
+  lab: { position: [12, -46, 34], target: [0, 0, 5.4], scale: 55, size: [1440, 640] }
+minutes: 35–65
 age: 7–12
 next: drifting-continents
 difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg
-caption: 4 cm
+caption: 5 cm
 comparison: drawings/bands.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }

@@ -1,7 +1,11 @@
 # Centimetres except the dose in millilitres. Two outlets leave the same open bottle neck.
-tray: [29, 21]
-stand: [16, 8, 26]
-inlet_height: 20
+tray: [29, 20]
+# The box stands on the table behind the tray, which is 0.44 cm thick below the cups.
+stand: [16, 12, 23]
+# One 16 x 28 cm piece of 3 mm card: 8 cm lies on the box, 10 cm reaches out, 10 cm folds back below it.
+shelf: { reach: 10, glued: 8, board: 0.3, hole_radius: 2.6 }
+gap: [1, 2] # from the straw ends to the cup rims
+weight: { box: 130, book: 600, funnel: 40 } # grams, estimates
 plug_thickness: 0.55
 inlet_spacing: 1
 # Pairs of radius and height above the top of the clay plug.

@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: branching-pipe
 views:
-  preview: { position: [11, -78, 35], target: [0, 1, 13.5], scale: 58, size: [1440, 880] }
-  lab: { position: [9, -80, 31], target: [0, 1, 12.35], scale: 70, size: [1440, 680] }
-minutes: 30
+  preview: { position: [26, -74, 42], target: [0, -3, 11.6], scale: 62, size: [1440, 880] }
+  lab: { position: [24, -76, 40], target: [0, -3, 11.2], scale: 76, size: [1440, 680] }
+minutes: 40–70
 age: 7–12
 next: wet-string
 difficulty: medium

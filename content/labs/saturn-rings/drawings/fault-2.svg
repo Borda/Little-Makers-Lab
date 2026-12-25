@@ -1,20 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>The ring is stuck above the middle of the ball</title>
+  <title>The ring stops above the skewer</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <path d="M102.0 110.661A98.0 29.4 0 0 1 298.0 110.661H243.4A43.4 13.0 0 0 0 156.6 110.661Z" fill="#A88FC1" stroke="none" stroke-width="0"/>
-  <path d="M151.8 110.661A48.2 14.4 0 0 1 248.2 110.661" fill="none" stroke="#EFE2C4" stroke-width="2.352"/>
-  <path d="M138.0 110.661A62.0 18.6 0 0 1 262.0 110.661" fill="none" stroke="#795893" stroke-width="3.612"/>
-  <path d="M123.3 110.661A76.7 23.0 0 0 1 276.7 110.661" fill="none" stroke="#EFE2C4" stroke-width="5.04"/>
-  <path d="M110.5 110.661A89.5 26.8 0 0 1 289.5 110.661" fill="none" stroke="#795893" stroke-width="3.192"/>
-  <path d="M102.0 110.661A98.0 29.4 0 0 1 298.0 110.661" fill="none" stroke="#58466E" stroke-width="2.5"/>
-  <path d="M156.6 110.661A43.4 13.0 0 0 1 243.4 110.661" fill="none" stroke="#58466E" stroke-width="2.5"/>
-  <circle cx="200" cy="135" r="50.4" fill="#E19A4C" stroke="#8A5A12" stroke-width="2.5"/>
-  <path d="M243.3 145.1A45.4 45.4 0 0 1 184.9 176.8A58.0 58.0 0 0 0 243.3 145.1Z" fill="#C67F35" stroke="none" stroke-width="0"/>
-  <path d="M102.0 110.661A98.0 29.4 0 0 0 298.0 110.661H243.4A43.4 13.0 0 0 1 156.6 110.661Z" fill="#C6AFD8" stroke="none" stroke-width="0"/>
-  <path d="M151.8 110.661A48.2 14.4 0 0 0 248.2 110.661" fill="none" stroke="#EFE2C4" stroke-width="2.352"/>
-  <path d="M138.0 110.661A62.0 18.6 0 0 0 262.0 110.661" fill="none" stroke="#795893" stroke-width="3.612"/>
-  <path d="M123.3 110.661A76.7 23.0 0 0 0 276.7 110.661" fill="none" stroke="#EFE2C4" stroke-width="5.04"/>
-  <path d="M110.5 110.661A89.5 26.8 0 0 0 289.5 110.661" fill="none" stroke="#795893" stroke-width="3.192"/>
-  <path d="M102.0 110.661A98.0 29.4 0 0 0 298.0 110.661" fill="none" stroke="#58466E" stroke-width="2.5"/>
-  <path d="M156.6 110.661A43.4 13.0 0 0 0 243.4 110.661" fill="none" stroke="#58466E" stroke-width="2.5"/>
+  <rect x="46" y="132.24" width="308" height="3.52" rx="1" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.4"/>
+  <circle cx="46" cy="134" r="9.35" fill="#F57D66" stroke="#9C2F22" stroke-width="2.2"/>
+  <circle cx="354" cy="134" r="9.35" fill="#F57D66" stroke="#9C2F22" stroke-width="2.2"/>
+  <path d="M123.0 104.0A77.0 23.1 0 0 1 277.0 104.0H234.1A34.1 10.2 0 0 0 165.9 104.0Z" fill="#A88FC1"/>
+  <path d="M162.2 104.0A37.8 11.4 0 0 1 237.8 104.0" fill="none" stroke="#EFE2C4" stroke-width="1.8942" stroke-linecap="butt"/>
+  <path d="M151.3 104.0A48.7 14.6 0 0 1 248.7 104.0" fill="none" stroke="#795893" stroke-width="2.90895" stroke-linecap="butt"/>
+  <path d="M139.7 104.0A60.3 18.1 0 0 1 260.3 104.0" fill="none" stroke="#EFE2C4" stroke-width="4.059" stroke-linecap="butt"/>
+  <path d="M129.7 104.0A70.3 21.1 0 0 1 270.3 104.0" fill="none" stroke="#795893" stroke-width="2.5707" stroke-linecap="butt"/>
+  <path d="M123.0 104.0A77.0 23.1 0 0 1 277.0 104.0" fill="none" stroke="#58466E" stroke-width="2.5"/>
+  <path d="M165.9 104.0A34.1 10.2 0 0 1 234.1 104.0" fill="none" stroke="#58466E" stroke-width="2.5"/>
+  <circle cx="200" cy="134" r="36.96" fill="#D3E0E7" stroke="#4A6273" stroke-width="2.5"/>
+  <path d="M231.8 143.2A33.3 33.3 0 0 1 188.9 165.0A42.5 42.5 0 0 0 231.8 143.2Z" fill="#A9BCC6"/>
+  <path d="M174.9 130.3A25.9 25.9 0 0 1 196.3 108.9" fill="none" stroke="#FFFFFF" stroke-width="4.4352"/>
+  <path d="M207.4 106.3L214.8 122.9M187.1 145.1L198.2 156.2" fill="none" stroke="#A9BCC6" stroke-width="1.6"/>
+  <path d="M123.0 104.0A77.0 23.1 0 0 0 277.0 104.0H234.1A34.1 10.2 0 0 1 165.9 104.0Z" fill="#C6AFD8"/>
+  <path d="M162.2 104.0A37.8 11.4 0 0 0 237.8 104.0" fill="none" stroke="#EFE2C4" stroke-width="1.8942" stroke-linecap="butt"/>
+  <path d="M151.3 104.0A48.7 14.6 0 0 0 248.7 104.0" fill="none" stroke="#795893" stroke-width="2.90895" stroke-linecap="butt"/>
+  <path d="M139.7 104.0A60.3 18.1 0 0 0 260.3 104.0" fill="none" stroke="#EFE2C4" stroke-width="4.059" stroke-linecap="butt"/>
+  <path d="M129.7 104.0A70.3 21.1 0 0 0 270.3 104.0" fill="none" stroke="#795893" stroke-width="2.5707" stroke-linecap="butt"/>
+  <path d="M123.0 104.0A77.0 23.1 0 0 0 277.0 104.0" fill="none" stroke="#58466E" stroke-width="2.5"/>
+  <path d="M165.9 104.0A34.1 10.2 0 0 0 234.1 104.0" fill="none" stroke="#58466E" stroke-width="2.5"/>
 </svg>

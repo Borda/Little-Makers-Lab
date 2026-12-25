@@ -1,88 +1,83 @@
 title: Galtonova deska
 question: 🔮 Odhadni – Kam kulička mezi víčky dojede nejčastěji?
 materials:
-  - item: 📦 Pevný karton
-    detail: 23 × 30 cm
+  - item: 📦 Víko krabice
+    detail: uvnitř aspoň 21 × 30 × 3 cm
   - item: 📦 Tenký karton
-    detail: 20 × 30 cm
-  - item: 🧢 10 stejných víček
-    detail: průměr 28 mm
-  - item: 🟨 Lepicí páska a 2 listy A4
+    detail: 16 × 16 cm
+  - item: 🧢 10 víček 28 mm a 🔩 10 rozevíracích spojek 20 mm
+  - item: 🟨 Páska, lepidlo a 2 listy A4
 tools:
   - item: 📏 Pravítko, nůžky a tužka
   - item: ⚽ 1 kulička
-    detail: průměr 10–15 mm
-  - item: 🍽️ Tác s okrajem
-    detail: aspoň 25 × 35 cm
+    detail: průměr 10–14 mm
   - item: 📚 Kniha
     detail: silná 4 cm
+  - item: 🪛 Šídlo a hrouda modelíny
 steps:
-  - 🧑 Dospělý vystřihne desku. Přilep na ni šablonu a na kolečka 10 víček.
-  - Z tenkého kartonu ohni a přilep 3 stěny a 4 přepážky. Na tácu podlož desku knihou.
+  - Nalep šablonu do víka krabice. 🧑 Dospělý propíchne 10 víček i dno. Upevni je spojkami.
+  - Z tenkého kartonu slož 4 přepážky a přilep je. Horní konec podlož knihou.
   - Napiš tip, která přihrádka vyhraje. Drž kuličku na značce. Pusť ji bez strčení.
-  - ✅ Udělej čárku pod číslo přihrádky. Vrať kuličku na značku. Po 10, 20 a 30 jízdách vyplň tabulku. Když kulička uteče z tácu, přestaň a hned ji seber.
+  - ✅ Udělej čárku pod číslo přihrádky. Vrať kuličku na značku. Po 10, 20 a 30 jízdách vyplň tabulku. Když kulička vyskočí, hned ji seber.
 rows: [Počet jízd, Vede přihrádka, Její čárky]
 variants: ["10", "20", "30"]
 reason: Každé víčko pošle kuličku vlevo, nebo vpravo. Na kraj vede jediná cesta, doprostřed šest. Proto tam po mnoha jízdách bývá nejvíc čárek. Vyšel ti tip? I na dvou kostkách padá 7 častěji než 12. Vede k ní víc dvojic.
-help: Vystřihněte desku. Hlídejte kuličku, malé dítě by ji mohlo spolknout.
+help: Propíchněte víčka šídlem. Hlídejte kuličku, malé dítě by ji mohlo spolknout.
 challenges:
   child: O kolik čárek se po 30 jízdách liší nejplnější a nejprázdnější přihrádka?
   teen: Posuň start o 1 cm k číslu 5. Tipni, kam se posunou čárky. Pusť 30 jízd.
 easier: Mladší pomocník hlásí číslo přihrádky a kreslí čárky.
 next: Tady rozhodla víčka. Teď budeš kuličku řídit ty.
-how: 🛠️ Postav desku
+how: 🛠️ Postav hru
 test: 🧪 Počítej jízdy
 why: 💡 Pochop cesty
 improve: 🚀 Vyzkoušej další cesty
 gap: Mezi středy víček
 craft_link: Šablony
 craft_title: Šablony pro víčka a párátka
-craft_hint: Vystřihni velkou šablonu s kolečky na víčka. Malá s tečkami je pro stojící desku s párátky. Modrý trojúhelník patří doprostřed horního okraje desky.
+craft_hint: Vystřihni velkou šablonu s kolečky na víčka. Čárky dole ukazují, kam přijdou přepážky. Malá s tečkami je pro stojící desku s párátky. Její modrý trojúhelník patří doprostřed horního okraje desky.
 construction:
   - [
-      "Nastříhej proužky",
-      "Vezmi třeba krabici od cereálií. Rozděl tenký karton na 5 proužků 30 × 4 cm. Dva nech celé a jeden zkrať na 23 cm. Ze zbylých dvou nastříhej 4 kusy dlouhé 8 cm. Šedé zbytky odlož.",
+      "Nastříhej díly",
+      "Vezmi třeba krabici od cereálií. Vystřihni čtverec 16 × 16 cm a rozstříhej ho na 4 čtverce 8 × 8 cm. Vystřihni i velkou šablonu.",
     ]
   - [
-      "Přilep šablonu",
-      "Vystřihni velkou šablonu. Přilož ji k hornímu okraji desky, doprostřed šířky, a přilep. Bez tiskárny si značku startu a středy víček narýsuj podle obrázku. Každou řadu začni měřit od středu desky.",
+      "Slož přepážky",
+      "Polož čtverec potiskem dolů a přelož ho napůl. Oba volné okraje ohni ven až k hřbetu. Rozevři je. Vzniknou dvě patky. Prostřední stěnu uvnitř slep. Slož tak všechny 4.",
     ]
   - [
-      "Přilep víčka",
-      "Stoč kousek pásky do smyčky, lepem ven. Přilep ji na ploché dno víčka. Otoč víčko otvorem nahoru a přitiskni na kolečko. Tak přilep všech 10 víček.",
+      "Nalep šablonu",
+      "Narýsuj na dno víka čáru 8 cm od spodní stěny. Těsně nad ni nalep šablonu. Vlevo i vpravo nech stejnou mezeru. Bez tiskárny si středy víček a start narýsuj podle obrázku.",
     ]
   - [
-      "Ohni proužky",
-      "Přelož každý proužek podélně napůl, hranu na hranu. Přejeď ohyb prstem. Pak proužek rozevři do pravého úhlu. Jedna polovina stojí, druhá leží.",
+      "Propíchni víčka",
+      "Postav víčko na kolečko, otvorem nahoru. Pod dno krabice dej modelínu. 🧑 Dospělý propíchne šídlem střed víčka i dno pod ním. Hned pokračuj krokem 5. Pak vezměte další víčko.",
     ]
   - [
-      "Přilep tři stěny",
-      "Dva dlouhé proužky postav podél boků desky. Proužek 23 cm postav k dolnímu okraji. Ležící polovina míří dovnitř. Přilep ji páskou. Horní okraj nech volný.",
+      "Upevni víčka",
+      "Prostrč spojku víčkem i dnem. Nadzvedni víko krabice, zespodu rozevři nožičky a přitlač je naplocho. Víčko se nesmí kývat. Až drží všech 10, přelep nožičky v každé řadě páskou.",
     ]
   - [
       "Přilep přepážky",
-      "Pod střed každého víčka v poslední řadě postav jeden proužek 8 cm. Dole se dotýká stěny. Ležící polovinu přilep páskou. Kulička musí každou přihrádkou volně projet.",
+      "Natři patky zespodu lepidlem. Přepážku postav k čárce na šabloně. Druhý konec se dotýká spodní stěny. Přitiskni patky a počítej do deseti. Tak přilep všechny 4.",
     ]
   - [
-      "Nakloň desku",
-      "Polož desku na tác. Nadzvedni horní okraj a rovně pod něj zasuň knihu. Do přihrádek napiš čísla 1 až 5, stejná čísla napiš i na papír. Zkontroluj, že víčka i stěny drží.",
+      "Nakloň hru",
+      "Zasuň knihu silnou 4 cm rovně pod horní konec. Spodní konec leží na stole. Do přihrádek napiš čísla 1 až 5, stejná čísla napiš i na papír. Kulička musí každou přihrádkou volně projet.",
     ]
 checks:
-  - [
-      "Kulička se zastaví u víčka",
-      "Zastrč nebo přitiskni pásku, která kouká ven. Tuhle jízdu nepočítej a pusť kuličku znovu.",
-    ]
+  - ["Víčko se kýve", "Otoč víko dnem nahoru. Přitlač nožičky spojky naplocho a přelep je. Zaseknutou jízdu nepočítej."]
   - [
       "Skoro všechny čárky jsou u kraje",
-      "Srovnej knihu s horním okrajem desky. Vezmi čistý papír a začni počítat od začátku.",
+      "Srovnej knihu s horním okrajem víka. Vezmi čistý papír a začni počítat od začátku.",
     ]
 extension_title: Stojící deska s párátky
 extension_question: 🔮 Odhadni – Zaplní se kalíšky podobně jako přihrádky mezi víčky?
 extension_supplies: "Asi 60 min navíc · pevný karton 23 × 30 cm a ještě kus na dva trojúhelníky, tenký karton 20 × 30 cm, 10 párátek dlouhých 65 mm, řada 5 kalíšků z obalu na vejce, 30 kulatých korálků 1 cm, páska, tác a malá šablona."
 extension_skill: Zjistíš, jestli jiné překážky rozdělí korálky podobně jako víčka kuličku. Párátka a korálky drž dál od malých dětí.
-extension_step1: 🧑 Dospělý přiloží malou šablonu k hornímu okraji desky a každou tečkou prostrčí párátko, až vzadu kouká 1 cm. Obě špičky ustřihne. Zadní konce přelep páskou (1).
+extension_step1: 🧑 Dospělý přiloží malou šablonu k hornímu okraji desky, každou tečku propíchne šídlem a prostrčí párátko, až vzadu kouká 1 cm. Obě špičky ustřihne. Zadní konce přelep páskou (1).
 extension_step2: 🧑 Dospělý vystřihne dva trojúhelníky 15 × 26 cm a řadu 5 kalíšků. Přilep je zezadu k bokům desky tak, aby stála šikmo (2). Kalíšky přilep otvorem nahoru 25 cm od horního okraje.
-extension_step3: K bokům přilep ohnuté proužky 25 × 4 cm. Ohni i čtyři proužky 15 × 4 cm. Každý veď od spodního párátka mezi dva kalíšky (3). Postav desku na tác.
+extension_step3: K bokům přilep ohnuté proužky 25 × 4 cm. Podélně ohni i čtyři proužky 15 × 4 cm. Každý veď od spodního párátka mezi dva kalíšky (3). Postav desku na tác.
 extension_test: ✅ Pouštěj ze značky 30 korálků po jednom (4). Pak spočítej korálky v každém kalíšku a porovnej je s čárkami z první desky. Nakonec spočítej, že máš zase všech 30.
 extension_reason: I párátko pošle korálek vlevo, nebo vpravo. Cest doprostřed je proto zase víc než cest na kraj. Korálky zůstanou v kalíšcích, a tak výsledek vidíš bez čárek.
 extension_prompt: Nakresli, jak vysoko se zaplnily kalíšky 1 až 5.

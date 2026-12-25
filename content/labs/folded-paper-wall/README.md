@@ -22,6 +22,7 @@ Run `make model folded-paper-wall` from the repository root. The model opens two
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Paper wall* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [College Physics 9.3, Stability, OpenStax](https://openstax.org/books/college-physics/pages/9-3-stability): "For increased stability while standing, the feet should be spread apart, giving a larger base of support." Fetched 2026-12-24.

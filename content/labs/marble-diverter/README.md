@@ -1,27 +1,27 @@
 # 🤖 Marble track switch
 
-Can a single movable flap send the same marble to either cup? This 40-minute card for ages 7–12 tests how a physical switch selects one of two routes and whether the same setting gives the same result again. Age and duration are estimates.
+Can a single movable flap send the same marble to either station? This 35–60-minute card for ages 7–12 tests how a physical switch selects one of two routes and whether the same setting gives the same result again. The track is built into a box lid, so its rim catches the marble and the whole toy can be put away and used again. Age and duration are estimates.
 
 ## 🧪 Family trial
 
-1. The adult cuts the 20 cm square board of thick cardboard in advance. The child glues the pattern onto thin card, cuts two rails, the divider and the flap, and folds the rails and the divider to a right angle.
-2. Tape the rails 12 cm apart with their feet facing out and the 7 cm divider in the middle of the lower edge. Tape across the upright joint makes a hinge for the 8 cm flap. Its bottom edge stays free. Turn the flap to each rail before the first run.
-3. Mark the start halfway between the rails, 3 cm below the upper edge. Rest the track on a sturdy box and a 4 cm thick book, with its lower edge 2 cm in front of the box, and tape both sides to the box. Put matching cups A and B together below the two exits, about 1 cm under the board.
+1. The child glues the pattern onto thin card, cuts two rails, the divider and the flap, and folds them along the dashes. The adult pierces the two rings on the flap and later one dot in the lid, three holes in all.
+2. Tape the rails 12 cm apart into a lid that measures at least 22 × 17 cm inside, with their feet facing out. Fold the flap in half, glue only the inside of its wall and lay its two pierced ends over each other. Pin it to the lid 7 cm from the lower rim, turn the lid over, open the legs flat and tape over them. Tape the 6.5 cm divider to the lower rim with its notch above the pierced ends of the flap.
+3. Mark the start halfway between the rails, 3 cm below their upper ends. Write A and B in the two stations. Slide 3 cm of a 4 cm thick book under the upper end.
 4. Write three guesses, then run the flap in position 1 with its tip on the rail by A, position 2 with its tip on the rail by B, and position 1 again, as in the [plan views](drawings/positions.svg). Use the same marble, start and slope. Let go without pushing. Take the marble out before moving the flap.
 
-The expected sequence is B, A, B. The return run checks repeatability. The settings are named by the cup beside the rail, because left and right swap when the child stands behind the start.
+The expected sequence is B, A, B. The return run checks repeatability. The settings are named by the station beside the rail, because left and right swap when the child stands behind the start.
 
 In the harder challenge the flap points straight at the start. The marble can then pass on either side, so the count over ten runs is open.
 
 ## 📐 Geometry
 
-The [Blender assembly](scripts/marble_diverter.py) uses the [dimensions in centimetres](dimensions.yaml). In both states the free end came within 0.020 cm of its rail and left 5.96 cm on the open side. The 1.5 cm marble had 4.44 cm of lateral centre positions available at each exit. The two cup mouths covered the exits with the rims 1 cm below the deck, and the cups stood clear of the box. The flap pointing at the start clears the waiting marble. Every cut part fits one A4 sheet without a join. In the saved scene the marble waits on the table.
+The [Blender assembly](scripts/marble_diverter.py) uses the [dimensions in centimetres](dimensions.yaml). In both states the tip came within 0.017 cm of its rail. The pin lies on the middle line and the flap has a foot on each side, so both settings are mirror images. The two pierced ends reach 1.41 cm from the pin and the foot of the divider starts at 1.70 cm. The gap between the flap and the divider is 1.10 cm, less than the 1.5 cm marble. Each station is 5.97 cm wide. In a 26 cm long lid the slope is 9.9° and the open legs of the pin stay 1.14 cm above the table. The flap pointing at the start clears the waiting marble. Every cut part fits one A4 sheet without a join. In the saved scene the marble waits on the table.
 
-Rolling, bounce, tape stiffness and landing in the cups need a physical trial.
+Rolling, bounce from the lower rim, the friction of the pin and the strength of the folds need a physical trial.
 
 ## 🧰 Supplies and safety
 
-Estimated materials cost is CZK 0 with salvaged card, two clean dessert tubs, borrowed household items and a marble the family already has. Expected consumable cost is under CZK 15 for tape and glue. A stack of books can replace the box, and it can be made the right height for the cups. Keep the marble away from young children because small round objects can cause choking.[^2]
+Estimated materials cost is CZK 0 with a salvaged lid and card, borrowed household items and a marble the family already has. Expected consumable cost is under CZK 20 for one split pin, tape and glue. Keep the marble and the split pin away from young children because small round objects can cause choking.[^2]
 
 ## 🔬 Checked science
 
@@ -30,6 +30,7 @@ Estimated materials cost is CZK 0 with salvaged card, two clean dessert tubs, bo
 
 ## 📝 Changelog
 
+- **v5.0** — Build the track into a box lid and turn the flap on a split pin instead of a tape hinge. Two stations inside the rim replace the cups and the tall box. Give the time as 35–65 minutes. Redraw the pictures and the *Switch parts* sheet.
 - **v4.0** — Add a simpler start and a link to *Sorting by diameter*. Set the time to 40 minutes instead of 30. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Diverter parts* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Marble track switch* and revise the trial instructions.

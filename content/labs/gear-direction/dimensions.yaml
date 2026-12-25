@@ -5,15 +5,20 @@ tip_radius: 4.65
 root_radius: 3.15
 pressure_degrees: 25
 pitch_tooth_width: 0.96
-centre_spacing: 8
 board: 0.3
-axle_radius: 0.3
-bore_radius: 0.375
-axle_length: 3
-base_size: 3
-base_height: 1.5
-axle_embed: 1
-support_radius: 1.5
+centre_spacing: 8
+# The gears turn on split pins. The hole in the box stays tight, so only the gear moves on its pin.
+bore_radius: 0.225
+pin_radius: 0.175
+pin_length: 2
+pin_head: 0.9
+# An open shoebox stands on its long side. Width, depth and height as it stands, then the smallest usable front.
+box: [30, 10, 18]
+box_wall: 0.2
+smallest_front: [29, 17]
+axle_height: 8
+# The printed paper strip carries three dots, one centre spacing apart.
+strip: [17.6, 1.6]
 # The printed fish swims clockwise around the axle. Its length, height and distance from the axle.
 fish: [3, 1.5]
 fish_radius: 2
@@ -29,6 +34,9 @@ tip_tolerance: 0.2
 spacing_tolerance: 0.3
 cap_hole: 0.35
 cap_support: 4
+# Each cap gear stands on a flattened ball of clay.
+base_size: 3
+base_height: 1.5
 bud_length: 3.75
 bud_diameter: 0.25
 bud_head: [0.5, 1]

@@ -1,18 +1,24 @@
 # 🌍 Seasons on a tilted axis
 
-Slide a ball around a cool LED torch while an arrow on the paper under it keeps the north pole tipped towards the same wall. Predict and record which pole mark is fully in the light at each place. The three distances from the lens to the ball are equal. Do the trial indoors in dim light. An adult props the torch on books and stays near. The child switches it on, aims only at the ball and turns it.
+Slide a small globe around a cool LED torch. Its box holds the north pole tipped the same way, and an arrow on the box keeps pointing at the same wall. Predict and record which pole mark is fully in the light at each place. The three distances from the lens to the ball are equal. Do the trial indoors in dim light. An adult props the torch on books and stays near. The child switches it on, aims only at the ball and turns it.
 
 ## 🔧 Design
 
+- The globe is a ball on a skewer. The skewer runs through two holes in a small box. Both holes lie 4 cm from the same edge, one on top and one in the side, so the skewer slants by half a right angle. The box slides and never turns, so the slant and its direction stay the same at A, B and C.
+- Use a whole polystyrene craft ball, 8 cm wide. Another pale matte ball that a skewer can pierce, such as crumpled newspaper wrapped in paper tape, also works. A tea box about 14 × 8 × 6 cm is a good base. It has to be at least 5.5 cm high, so that the side hole stays above the table.
+- An adult pierces the box and the ball, cuts the skewer to 20 cm and cuts off its point. Throw crumbs of polystyrene away and keep them from small children.
 - The model compares the poles with an exaggerated tilt of 45° to make it easy to repeat. It does not measure sunlight intensity, day length or temperature.
-- The torch is much closer to the ball than the Sun is to Earth. At B the beam points across the tilt, so the edge of the light runs close to both marks and the centres of both marks lie just on the dark side. The edge of a mark can still catch light. The card therefore counts only a mark that is fully lit.
-- The stiff paper carries the ring and the ball, so the ball keeps its seat while the paper slides. The arrow shows where N belongs.
+- The torch is much closer to the ball than the Sun is to Earth. At B the beam points across the tilt, so the edge of the light runs close to both marks and the centres of both marks lie just on the dark side. The edge of a mark can still catch light. The card therefore counts only a mark that is fully lit. The skewer casts a thin shadow across a lit mark, which does not count.
+- For the challenge for ages 10–12 the same skewer goes straight down through the cross and the bottom of the box to the table. The ball then stands about 3 cm higher, so the torch needs another book. The challenge compares only how much of the N mark is lit.
 - Use a weak, cool LED torch with a broad beam and a closed battery cover. Keep the beam away from eyes and switch off if anyone is dazzled.
-- Estimated material use CZK 5–20 for tape, clay and paper. Borrow a small ball, torch, books, ruler and marker. No purchases or physical trials recorded.
+- Allow 25–55 minutes, a desk estimate for a quick 12-year-old and a slow 7-year-old: poles 3 and 7, box 4 and 10, holes 3 and 5, globe 2 and 6, places 4 and 9, heights 2 and 5, three places 5 and 10, tidying 2 and 4.
+- Estimated material use CZK 30–60 for the ball, tape and a skewer. Borrow a torch, books, ruler, marker and scissors. No purchases or physical trials recorded.
 
 ## 📐 Geometry
 
-The Blender check measured an 8.00 cm sphere seated 0.43 cm into a clay ring 5.6 cm wide and 1 cm high on stiff paper. A roll 15 cm long and 1 cm thick closes into this ring. The lens centre is 30 cm from the sphere centre at the same height. A and C put the complete N and S marks, respectively, in direct light. At B, the mean projection along each mark's surface normal is −4.00 cm, corresponding to the shadow side of the ideal point source. Physical visibility, print proof and child trials remain pending.
+The Blender check built a box of 14 × 8 × 6 cm with an 8.00 cm sphere on a 20 cm skewer. The two holes alone gave an axis 45.0° from vertical. Moving the box so that the ball stands over A, B and C, each 30 cm from the cross, left the axis in the same direction, up and to the right, at all three places. The ball centre is 10.95 cm above the table and 5.05 cm inside the end of the box, and the ball clears the box by 0.95 cm. The skewer stands 2.34 cm out of N and its lower end stays 1.29 cm above the table. Upright in the cross, the ball centre is 13.66 cm high.
+
+The lens centre is 30 cm from the sphere centre at the same height. A and C put the complete N and S marks, respectively, in direct light, and the box shades neither. At B, the mean projection along each mark's surface normal is −4.00 cm, corresponding to the shadow side of the ideal point source. Physical visibility, the grip of the holes and child trials remain pending.
 
 ## 🔬 Checked science
 
@@ -26,6 +32,7 @@ The Blender check measured an 8.00 cm sphere seated 0.43 cm into a clay ring 5.6
 
 ## 📝 Changelog
 
+- **v4.0** — Turn *Seasons on Earth* into a small globe on a slanted skewer in a tea box. Two holes set the slant and an arrow on the box shows its direction. Replace the clay ring and the paper. Set the time to 25–55 minutes. Redraw the guide in 7 steps.
 - **v3.0** — Add a simpler start and a link to *Star brightness*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Seasons on Earth* and revise the trial instructions.
 - **v1.1** — Add checked-science sources and reword the torch steps with a clearer adult role.

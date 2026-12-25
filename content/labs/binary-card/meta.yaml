@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: binary-card
 views:
-  preview: { position: [1, -35, 40], target: [0, -3.4, 0], lens: 57, size: [1440, 760] }
-  lab: { position: [0, -34, 41], target: [0, -3.4, 0], lens: 58, size: [1440, 660] }
-minutes: 20
+  preview: { position: [1, -28.1, 40], target: [0, 3.5, 0], lens: 57, size: [1440, 760] }
+  lab: { position: [0, -27.1, 41], target: [0, 3.5, 0], lens: 58, size: [1440, 660] }
+minutes: 15–40
 age: 7–12
 next: punched-card
 difficulty: medium

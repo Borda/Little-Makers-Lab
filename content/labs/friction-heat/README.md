@@ -23,6 +23,7 @@ The [scene](scripts/friction_heat.py) checks the illustrated [palm sizes and pos
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the question, the challenges and step 2. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Woven stick chain*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Heat from friction* and revise the trial instructions.
 - **v1.1** — Add checked-science sources, sharpen the reason, and add a start-with-the-back improve step.

@@ -4,13 +4,26 @@ grip: 5
 finish: 8
 starts: [10, 18, 26]
 straw_length: 10
-cabin_width: 8
-cabin_depth: 4
+
+# Cabin folded from one piece of cereal box card. The side walls widen from the roof to the floor.
+roof_width: 6
+floor_width: 8
+cabin_depth: 3.6
 cabin_height: 4
+glue_tab: 0.8
+
+# Hanger folded from one strip. Two feet, two arms and the part that wraps the straw follow one another.
+hanger_foot: 1.2
+hanger_arm: 1.8
+hanger_wrap: 2.6
+hanger_width: 5
+hanger_top: 3.6
+
+# Quick flat cabin of the simpler start.
 flat_height: 5
 
-# Illustrative thicknesses and diameters for the paper and straw fit.
+# Illustrative thicknesses and diameters for the card and straw fit.
 string_diameter: 0.2
 straw_bore: 0.5
 straw_diameter: 0.6
-paper_thickness: 0.02
+card_thickness: 0.05

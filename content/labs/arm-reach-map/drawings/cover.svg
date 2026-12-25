@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cardboard arm on a map with three targets</title>
+  <title>Cardboard digger on a map with three targets</title>
   <rect data-map="hide" x="0" y="0" width="720" height="300" rx="12" fill="#E9D3AF" stroke="none" stroke-width="0"/>
   <g>
     <rect x="167" y="14" width="386.1" height="273" rx="0" fill="#FBEBCB" stroke="#8F4A26" stroke-width="2.4"/>
@@ -20,15 +20,25 @@
     </g>
   </g>
   <g>
-    <g transform="translate(362 248) rotate(-90)">
+    <g transform="translate(362 248)">
+      <path d="M-35.1 39L42.9 39L49.4 32.5L49.4 -39L19.5 -39L14.3 -14.3L-20.8 -14.3L-20.8 20.8L-41.6 20.8L-41.6 32.5Z" fill="#E8BE84" stroke="#8F4A26" stroke-width="2.4"/>
+      <rect x="-37.7" y="22.75" width="83.2" height="14.3" rx="7.15" fill="#4A6273" stroke="#153449" stroke-width="2.2"/>
+      <circle cx="-27.3" cy="29.9" r="4.29" fill="#E8BE84"/>
+      <circle cx="-6.5" cy="29.9" r="4.29" fill="#E8BE84"/>
+      <circle cx="14.3" cy="29.9" r="4.29" fill="#E8BE84"/>
+      <circle cx="35.1" cy="29.9" r="4.29" fill="#E8BE84"/>
+      <path d="M22.75 -18.2L26 -33.8L42.9 -33.8L42.9 -18.2Z" fill="none" stroke="#153449" stroke-width="2.2"/>
+    </g>
+    <g transform="translate(362 248) rotate(-72)">
       <rect x="-13" y="-104" width="26" height="117" rx="0" fill="#5B9BD0" stroke="#1F4E86" stroke-width="2"/>
     </g>
-    <g transform="translate(271 248) rotate(-90)">
-      <path d="M-13 13V-78L0 -91L13 -78V13Z" fill="#EE8468" stroke="#9C2F22" stroke-width="2"/>
+    <g transform="translate(275.454 219.879) rotate(-72)">
+      <path d="M13 13L13 -65L0 -91L-19.5 -80.6L-31.2 -63.7L-31.2 -48.1L-13 -40.3L-13 13Z" fill="#EE8468" stroke="#9C2F22" stroke-width="2"/>
+      <path d="M-13 -40.3H13" fill="none" stroke="#9C2F22" stroke-width="1.4"/>
     </g>
     <circle cx="362" cy="248" r="5.46" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
-    <circle cx="271" cy="248" r="5.46" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
-    <g transform="translate(271 248) rotate(-90)">
+    <circle cx="275.454" cy="219.879" r="5.46" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+    <g transform="translate(275.454 219.879) rotate(-72)">
       <rect x="-9.75" y="-39" width="19.5" height="78" rx="0" fill="#FFE08A" stroke="#8A5A12" stroke-width="1.8"/>
     </g>
   </g>

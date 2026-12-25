@@ -1,11 +1,13 @@
 # Centimetres. Heights start at the table. The rim height is the blue line of the scale that stands on the box floor.
-frame_width: 14
+frame_width: 12
 frame_depth: 10
 frame_height: 26
 card: 0.25
 axle_height: 22
-axle_diameter: 0.8
+# A hexagonal pencil, measured across two flat sides, with its sharpened end beyond the left wall.
+axle_flats: 0.7
 axle_length: 17
+pencil_cone: 1.6
 hole: 1
 rim_height: 17.25
 depths: [4, 8, 12]
@@ -14,15 +16,23 @@ cup_height: 4
 bail_height: 1.5
 line_diameter: 0.1
 line_length: 30
-# Printed parts. The disc and the handle are glued on thin card and the scale stays paper.
-wheel_diameter: 9
-wheel_card: 0.1
-wheel_gap: 0.4
+# Crank wheel: two layers of box card cut as an octagon. The size is measured across two flat sides.
+wheel_flats: 9
+wheel_layers: 2
 pencil_end: 1
-handle_offset: 3.4
-tab_foot: 1.5
-tab_arm: 3
-tab_width: 3
+# Two strips of box card rolled on the pencil outside the walls hold the axle and keep the peg off the wall.
+collar_width: 1
+collar_strip: 6
+axle_play: 0.2
+# Assumed wooden clothes peg. Reused pegs differ, so the check leaves room.
+peg_length: 7.2
+peg_grip: 2
+peg_width: 1
+peg_thickness: 1.6
+# Roof: one folded sheet as wide as the box. A line 2 cm from each short edge rests on the edge of the box.
+roof_length: 18
+roof_overhang: 2
+# Printed scale.
 scale_width: 3.5
 # Optional thick axle: a corrugated strip rolled onto the same pencil, for thin and thick card.
 strip_length: 30

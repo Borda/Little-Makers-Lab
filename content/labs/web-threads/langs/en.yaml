@@ -3,10 +3,10 @@ question: 🔮 Predict – How many times in 3 can a finger tell where a friend 
 materials:
   - item: 📦 Open box
     detail: about 24 × 24 × 4 cm
-  - item: 🧶 2 strings, 35 cm
+  - item: 🧶 2 strings, 45 cm
     detail: ideally two colours
-  - item: 🟨 Tape
-    detail: 4 pieces, 4 cm each
+  - item: 🧶 1.4 m of string
+    detail: for the spiral
   - item: 📄 Paper
 tools:
   - item: 📏 Ruler
@@ -16,11 +16,11 @@ steps:
   - Stretch two strings across the box in a cross and tie them. Sit at the side with no number.
   - Hold the box. Rest a finger lightly on the knot. A friend tugs arms 1, 2, 3. What do you feel?
   - A friend secretly lists 3 numbers 1–3, even repeats. Shut your eyes. The friend pulls the first listed arm at its middle a finger’s width sideways and lets go.
-  - ✅ Open your eyes and write your guess. Try the other two. Then compare. Next time, you choose.
+  - ✅ Open your eyes and write your guess. Try the other two. Then compare. Next time, you choose. Last, weave the spiral.
 rows: [Trial, My guess, Arm]
 variants: [First, Second, Third]
 reason: The tug shakes the string. The shaking runs along the taut string to the knot, so your finger moves too. Was your guess right? Two arms may move the knot alike. A spider’s legs also feel the web shake when something is caught.
-help: Keep strings on the table, away from necks and small children. Tidy up after.
+help: Cut a stiff box yourself. Keep strings and web on the table, away from necks and small children. Put scissors away.
 challenges:
   child: Try 3 more tugs. How far apart are the counts of correct guesses?
   teen: Guess what a tug close to the rim changes. Try 6 there and 6 halfway. How far apart are the counts?
@@ -33,21 +33,21 @@ improve: 🚀 Improve the test
 gap: Test arms
 construction:
   - [
-      "Cut and mark the strings",
-      "Measure 30 cm and 5 cm more, then cut. Cut the second string to match. Fold each with its ends together and mark the middle at the bend in pencil. Cut 4 pieces of tape, 4 cm each.",
+      "Cut the strings and slits",
+      "Measure 30 cm and 15 cm more, then cut. Cut the second string to match. In the middle of each wall, cut a slit 1 cm deep from the top. Cut another 1 cm beside it. A tooth stands between the slits.",
     ]
   - [
       "Stretch the first string",
-      "Write the numbers on the bottom as shown. The side next to you has no number. Tape one end over the rim onto the outside wall. Pull the other over the opposite rim until the mark is in the middle. Tape it.",
+      "Write the numbers on the bottom as shown. The side next to you has no number. Slip the string into the middle slit by number 1, with 10 cm left outside. Wind this end twice round the tooth and wedge it into the other slit. Pull the other end taut to number 3 and wind it the same way.",
     ]
   - [
       "Tie on the second string",
-      "Slip its mark under the mark of the first. Cross the ends above it and pass one under the other, as when you start to tie a shoelace. Pull tight. Four arms now lead from the knot.",
+      "In the middle of the box, slip its halfway point under the first. Cross the ends above it and pass one under the other, as when you start a shoelace. Pull tight. Pull one end to number 2, the other towards you. Wind both round the teeth. Twang each arm. Is it taut and clear of the bottom?",
     ]
   - [
-      "Finish the cross",
-      "Tape one end down by number 2. Hold the box, pull the other end towards you over the side with no number and tape it. Twang each arm. Is it taut and clear of the bottom?",
+      "Weave the spiral last",
+      "Only after all the trials, wind the 1.4 m string onto a pencil. Tie its end to arm 1, near the knot. Go round and round. Pass the pencil under each arm, wind once round it and go on. Leave about 3 cm between rounds. Tie the end. Guess again? Unwind the spiral first.",
     ]
 checks:
-  - ["A string sags", "Peel off one end, pull it tight and press the tape onto the outside wall."]
+  - ["A string sags", "Unwind one end, pull it tight and wind it twice round the tooth again."]
   - ["Your finger pushes the knot to the bottom", "Lift your finger. Touch the knot only lightly, so it can move."]

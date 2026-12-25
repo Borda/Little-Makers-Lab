@@ -23,6 +23,7 @@ Run `make model three-water-bowls` from the repository root. The model checks th
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Three bowls of water* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [The Franklin Institute, hot and cold bowls](https://fi.edu/node/3214): "One of the main ways your brain interprets temperature sensations is by comparing changes in temperature". Fetched 2026-12-24.

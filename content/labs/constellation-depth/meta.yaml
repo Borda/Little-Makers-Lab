@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: constellation-depth
 views:
-  preview: { position: [-10, -150, 24], target: [0, -6, 4], lens: 70, size: [1440, 880] }
-  lab: { position: [-10, -150, 24], target: [0, -6, 3], lens: 73, size: [1440, 630] }
-minutes: 40
+  preview: { position: [-45, -150, 60], target: [0, -10, 18.5], lens: 50, size: [1440, 880] }
+  lab: { position: [-45, -150, 60], target: [0, -10, 18.5], lens: 40, size: [1440, 630] }
+minutes: 35–75
 age: 7–12
 next: pencil-parallax
 difficulty: medium

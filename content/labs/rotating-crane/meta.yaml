@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: rotating-crane
 views:
-  preview: { position: [18, -48, 34], target: [6, -2, 5], scale: 37, size: [1440, 900] }
-  lab: { position: [16, -48, 31], target: [6, -2, 5.2], scale: 43, size: [1440, 740] }
-minutes: 35
+  preview: { position: [18, -48, 25], target: [4.5, -2, 7.2], scale: 36, size: [1440, 900] }
+  lab: { position: [16, -48, 23], target: [4.5, -2, 7.4], scale: 44, size: [1440, 740] }
+minutes: 35–70
 age: 7–12
 next: elbow-joint
 difficulty: medium

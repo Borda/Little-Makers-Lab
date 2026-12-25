@@ -4,27 +4,31 @@ materials:
   - item: 📦 Krabička na podvozek
     detail: asi 20 × 8 × 4 cm
   - item: 📦 Nízká krabička na korbu
-    detail: asi 15 × 8 cm
-  - item: 📄 Šablona na tvrdším papíru
-  - item: 🟨 Páska, 📦 tenký karton
+    detail: asi 15 × 7,5 cm
+  - item: 📄 Šablona, 📦 tenký karton
+    detail: 18 × 22 cm
+  - item: 🪵 Špejle Ø 3 mm, 🥤 brčko Ø 6 mm
+  - item: 🧢 4 víčka, 🟨 páska i oboustranná
 tools:
   - item: 🩹 Plochá guma na gumování
   - item: 🪙 Mince a plochý náklad podle tebe
   - item: ✂️ Nůžky a lepidlo
-  - item: 📏 Pravítko a 🖊️ fix
+  - item: 📏 Pravítko, ✏️ tužka a 🖊️ fix
+  - item: 🪛 Šídlo, kleště a prkénko
+    detail: pro dospělého
 steps:
-  - 🧑 Dospělý odstřihne zadní stěnu korby. Vystřihni díly ze šablony. Slož kabinu a přilep ji i kola na podvozek.
-  - Přilep korbu páskou k zadní hraně podvozku. Přes dno nakresli čáru 5 cm od otevřeného konce. Zapiš své tipy.
+  - 🧑 Dospělý odstřihne zadní stěnu korby. Na dno nakresli čáru 5 cm od konce. Slož díly ze šablony.
+  - Přilep na podvozek uši, kabinu a víčka, pod konec korby brčko. Prostrč ušima a brčkem špejli. Zapiš tipy.
   - Polož gumu k čáře. Jednou rukou drž kabinu, druhou pomalu zvedej předek korby. Náklad se hnul? Stop!
   - Drž korbu. Volnou rukou k ní postav výškoměr. ✅ Zapiš výšku spodní hrany. Zkus další náklady.
 rows: [Náklad, Můj tip (cm), Výška (cm)]
 variants: [Guma, Mince, Můj náklad]
 reason: Čím strmější je korba, tím víc táhne tíha náklad po dně. Tření ho drží, dokud stačí. Vyšel ti tip? Co brzdí na skluzavce tebe?
-help: Odstřihněte krátkou stěnu korby až ke dnu. Ostré rohy přelepte. Mince držte dál od malých dětí.
+help: Odstřihněte stěnu korby, propíchněte uši a uštípněte 10 cm špejle. Mince a víčka držte dál od malých dětí.
 challenges:
   child: Dej mezi dvě mince stočenou pásku. Rozjedou se výš, níž, nebo stejně?
   teen: Přilep do korby papír. Tipni a změř, v jaké výšce se teď hne guma.
-easier: Mladší pomocník nakládá k čáře. Při prvním pohybu volá „jede!“
+easier: Vynech kabinu a kola a drž podvozek. Mladší pomocník volá „jede!“
 next: Náklad vyjel z korby. Kdy se překlopí celá dodávka?
 how: 🛠️ Postav sklápěčku
 why: 💡 Pochop sklápění
@@ -33,24 +37,28 @@ improve: 🚀 Vylepši pokus
 gap: Délka dna korby
 construction:
   - [
-      "Otevři korbu",
-      "🧑 Dospělý odstřihne nízké krabičce bez víka jednu krátkou stěnu až ke dnu. Přejeď prstem po dně k otevřenému konci. Nesmí tam zbýt schůdek.",
+      "Otevři korbu a nakresli start",
+      "🧑 Dospělý odstřihne nízké krabičce bez víka jednu krátkou stěnu až ke dnu. Musí být užší než podvozek. Přejeď prstem po dně k otevřenému konci. Nesmí tam zbýt schůdek. Od toho konce odměř na dně 5 cm u obou boků. Značky spoj čarou podle pravítka. Za ní budou začínat všechny náklady.",
+    ]
+  - [
+      "Vystřihni díly",
+      "Nalep celou šablonu na tenký karton. Po plných čarách vystřihni kabinu, dvě červené uši a výškoměr. Okna nevystřihuj. 🧑 Dospělý na prkénku propíchne šídlem tečky v uších, aby jimi špejle těsně prošla. Kleštěmi uštípne 10 cm špejle bez hrotu.",
     ]
   - [
       "Slož kabinu",
-      "Vystřihni kabinu po plné čáře. Ohni ji po všech čárkách, okna ven. Zelené chlopně natři lepidlem a přilep je zevnitř na boky. Spodek zůstane otevřený. Do oken můžeš nakreslit řidiče.",
+      "Přilož pravítko ke každé čárkované čáře a přejeď po ní tužkou. Ohni kabinu, okna ven. Zelené chlopně natři lepidlem a přilep je zevnitř na boky. Spodek zůstane otevřený. Do oken můžeš nakreslit řidiče.",
     ]
   - [
-      "Osaď podvozek",
-      "Kola a výškoměr nalep na tenký karton a vystřihni. Podvozek je zavřená krabička. Postav kabinu k jeho přední hraně, světla ven. Přilep ji dole páskou z obou stran. Na každý bok přilep dvě kola. Nesmějí koukat pod podvozek.",
+      "Přilep uši a kabinu",
+      "Podvozek je zavřená krabička. Ohni obě uši, potisk ven. Natři je zevnitř lepidlem jen pod modrou čarou. Obejmi jimi oba levé rohy podvozku. Modrá čára leží na horní hraně a dírka je nad ní. Drž je a napočítej do třiceti. Kabinu postav k pravé hraně, světla ven. Přilep ji páskou z obou boků a zezadu.",
     ]
   - [
-      "Přilep pant",
-      "Srovnej otevřený konec korby se zadní hranou podvozku. Páska začíná uvnitř na dně korby. Ohni ji přes hranu dolů a přitlač. Zvedni přední konec. Drží korba vzadu po celé šířce?",
+      "Přidej kola",
+      "Vezmi čtyři stejná víčka. Na plochou stranu každého nalep čtvereček oboustranné pásky a sloupni papírek. Na každý bok přilep dvě víčka dutou stranou ven. Jedno patří vedle ucha, druhé pod kabinu. Stojí na stole a netočí se, aby auto při měření neujelo.",
     ]
   - [
-      "Nakresli start",
-      "Odměř na dně 5 cm od otevřeného konce. Udělej značku u obou boků. Spoj je čarou podle pravítka. Za ní budou začínat všechny náklady.",
+      "Nasaď korbu na špejli",
+      "Ustřihni 7 cm brčka. Obrať korbu dnem nahoru a přilep brčko těsně podél otevřené hrany. Obrať korbu zpátky a vlož brčko mezi uši. Prostrč špejli jedním uchem, brčkem a druhým uchem. Drž ji blízko ucha a kruť s ní. Oba konce omotej páskou, ať nevyjedou. Zvedni korbu. Otáčí se volně?",
     ]
   - [
       "Zvedej korbu",
@@ -61,8 +69,8 @@ construction:
       "Náklad se hnul? Zastav ruku a dál korbu drž. Pusť kabinu a postav výškoměr nulou na stůl k přednímu rohu korby. Kolik cm je u spodní hrany dna? 💡 Korba je vysoko a náklad pořád drží? Přilož výškoměr. Na 16 cm přestaň a zapiš „drží“.",
     ]
 checks:
-  - ["Korba sjela z podvozku", "Přestaň zvedat. Srovnej hrany a dej novou pásku přes celou šířku."]
+  - ["Špejle vyjela z ucha", "Prostrč ji znovu brčkem i uchem. Na její konec namotej víc pásky."]
   - ["Náklad se opřel o bok", "Vrať ho doprostřed, rovně k čáře. Zvedej znovu a pomaleji."]
 craft_title: Díly sklápěčky a výškoměr
 craft_link: Šablona
-craft_hint: Stříhej po plných čarách, ohýbej po čárkách. Kola a výškoměr nalep na tenký karton. Čísla na výškoměru jsou centimetry. Čtverec nech být, slouží jen ke kontrole tisku.
+craft_hint: Nalep šablonu na tenký karton. Stříhej po plných čarách, ohýbej po čárkách. Modrou čáru na uších nestříhej, patří na horní hranu podvozku. Čísla na výškoměru jsou centimetry. Čtverec slouží jen ke kontrole tisku.

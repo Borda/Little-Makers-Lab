@@ -20,6 +20,7 @@ Run `make model bark-rubbing` from the repository root. The model checks that bo
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the challenges. Redraw the walkthrough.
 - **v1.0** — Introduce *Tree coat rubbing* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [University of Tennessee Extension, SP630 Bark Splitting on Trees](https://trace.tennessee.edu/utk_agexfores/76/): "The outer layers of bark are dead tissue and cannot grow, so the outer bark must split in order for the tree to grow in diameter." Fetched 2026-12-24.

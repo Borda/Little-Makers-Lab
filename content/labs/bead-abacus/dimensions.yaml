@@ -1,13 +1,20 @@
 # Centimetres. Nominal beads use the maximum length accepted in the card.
-board_width: 18
-board_depth: 24
-board_thickness: 0.3
-cord_length: 34
+lid_length: 30
+lid_width: 18
+lid_height: 3
+lid_thickness: 0.15
+slit_depth: 1
+slit_first: 3
+cord_length: 45
+cord_supply: 140
+cord_tail: 4
 cord_diameter: 0.2
 cord_pitch: 6
+line_from_near: 15
+tape_width: 1.9
 bead_length: 0.8
 bead_diameter: 1
 bead_hole: 0.3
 beads_per_cord: 10
 bead_spacing: 0.88
-stack_end: 10
+stack_end: 13.7

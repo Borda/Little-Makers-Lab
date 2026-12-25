@@ -1,9 +1,15 @@
-# Centimetres. Replaceable household support and classroom magnet.
-carton_size: [18, 14, 20]
-book_size: [17, 15, 2.2]
-ruler_size: [30, 2.8, 0.3]
-overhang: 10
-thread_length: 15
+# Centimetres. A cardboard box on its side, open towards the child: width, depth and height outside.
+carton_size: [24, 18, 20]
+carton_wall: 0.4
+hole_diameter: 0.7
+# A flat craft stick lies across the hole and carries the wound thread.
+stick_size: [11.4, 1, 0.2]
+thread_length: 30
+thread_on_magnet: 2
+# Space between the magnet and the bottom of the box.
+magnet_gap: 4
 magnet_size: [8, 2, 1.2]
-paper_size: [14.8, 21, 0.025]
-starts: [0, 90, 180]
+# Half an A4 sheet lies wide on the bottom of the box.
+paper_size: [21, 14.8, 0.025]
+arrow_length: 6
+starts: [90, 0, 180]

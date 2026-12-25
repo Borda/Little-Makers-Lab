@@ -23,6 +23,7 @@ Run `make model newspaper-tear-direction` from the repository root. The model ch
 
 ## 📝 Changelog
 
+- **v1.2** — Redraw the walkthrough.
 - **v1.1** — Explain the swerving tear in the words of the new source and replace a source that the link check cannot open.
 - **v1.0** — Introduce *Newspaper tearing* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

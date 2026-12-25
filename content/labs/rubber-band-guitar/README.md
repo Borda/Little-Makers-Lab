@@ -1,6 +1,6 @@
 # 🎸 Rubber band guitar
 
-Which band plays the lowest note? This 20-minute card for ages 7–12 compares three plucked loops of equal width and different relaxed lengths over the same box. The box stretches the shortest loop most, so tension is the thing that changes. The [vibrating ruler](../vibrating-ruler/) compares the free lengths of a single rigid strip. The next lab is the [water xylophone](../water-xylophone/).
+Which band plays the lowest note? This 25–40-minute card for ages 7–12 compares three plucked loops of equal width and different relaxed lengths over the same box. The box stretches the shortest loop most, so tension is the thing that changes. The box then sits on a guitar cut from corrugated card, with a braced neck and a head, so the child keeps an instrument to play. The [vibrating ruler](../vibrating-ruler/) compares the free lengths of a single rigid strip. The next lab is the [water xylophone](../water-xylophone/).
 
 ## 🧪 Family trial
 
@@ -10,9 +10,11 @@ The child predicts the lowest note, then plucks each band gently in the middle f
 
 An earlier edition compared bands of equal length and different widths. Equally long bands of one material are stretched equally by the same box. Tension and mass per length then both grow with the width, so on an ideal string the notes tie and the test says nothing. Different relaxed lengths give the bands different stretch. With an ideal-rubber estimate the pitches of A, B and C stand at about 1.7 : 1.4 : 1. This is calculated, not measured, and real bands may differ. The family trial must confirm that the order is audible.
 
+The child cuts the guitar from one 32 × 15 cm card and tapes the finished box to it. The two side strips left from the neck become its brace and its head, so there is no waste to measure. The bands go round the box alone and the card lies below them. No band pulls on the neck and all three keep the same path, so the comparison is the same with or without the card. The box alone is the simpler start. To change a band, peel the tape off the card first. This build has not been tried with a child.
+
 In the oldest group's challenge a pencil lies across the two long walls under all three bands and works as a movable bridge. Glasses stay on.
 
-Estimated cost for the used portion of an office-band assortment is CZK 5–20 with a reused box. The pencil and borrowed glasses are reusable household equipment. Availability of three bands of equal width and different lengths and actual costs remain to be checked at the family trial.
+Estimated cost for the used portion of an office-band assortment is CZK 5–20 with a reused box and a reused parcel carton for the card. The pencil and borrowed glasses are reusable household equipment. Availability of three bands of equal width and different lengths and actual costs remain to be checked at the family trial.
 
 ## 📐 Geometry
 
@@ -25,6 +27,20 @@ The [model](scripts/rubber_band_guitar.py) uses the [same box dimensions](dimens
 | Band C | 13                       | 11                                       | 0.40                | 11.56           | 2.18                     |
 
 All three bands passed the mesh fit, stretch and separation checks with `make model rubber-band-guitar`.
+
+A neck joined to the end wall would stand in the way of the middle band, which runs down that wall. The guitar card therefore lies under the whole box and its bands, and tape holds the two long walls that no band crosses.
+
+| Guitar card                                | Measured (cm) |
+| ------------------------------------------ | ------------- |
+| Whole length with the head                 | 34.0          |
+| Body length × width                        | 17 × 15       |
+| Neck width / thickness of two glued layers | 5 / 0.6       |
+| Brace glued onto the body                  | 3.0           |
+| Head glued onto the end of the neck        | 3.0           |
+| Gap from the brace to the nearest band     | 0.41          |
+| Card beside the box at the waist           | 1.0           |
+
+The model raises an error when a band reaches below the top of the card or touches the brace. It does not calculate how far the neck bends or how long the tape and glue hold.
 
 ## 🥫 Tin-can guitar
 
@@ -50,7 +66,7 @@ The [model](scripts/rubber_band_guitar.py) builds the can guitar at both ends of
 
 The rim tape is modelled as 0.15 mm thick and reaching 9 mm down each side, the can wall as 0.2 mm and the roll as 10 cm long with a 1 mm wall. The model checks that the band rests on the taped rim on both sides and passes under the base, that the loop is longer than its relaxed length on both cans and that the box falls inside the strip window.
 
-The comparison is between two whole instruments. Besides the body, the can's clear span is shorter than the box's and the stretch can be lower, so a change in pitch or loudness may come from either. The sheet asks what the child hears and names no winner. On the round rim, a band off the middle crosses a shorter chord and is pulled sideways. The model shows a static fit only, so slipping is left to the family trial and the existing stop rule applies. The can sizes are design values, not measurements of local cans, and a can outside the window either leaves the band slack or stretches it more than on the box. The neck is at right angles to the band, unlike a real guitar. A pair of bands of the same kind can still differ slightly. The materials list covers the box route only. The sheet's text and this section name the extra parts: a clean smooth-opened can, a toilet roll, tape, scissors and a fourth band like B. They are reused or already at home, so the extra cost stays within the estimate above. Print, physical, picture-sequence and child trials of the sheet are pending.
+The comparison is between two whole instruments. Besides the body, the can's clear span is shorter than the box's and the stretch can be lower, so a change in pitch or loudness may come from either. The sheet asks what the child hears and names no winner. On the round rim, a band off the middle crosses a shorter chord and is pulled sideways. The model shows a static fit only, so slipping is left to the family trial and the existing stop rule applies. The can sizes are design values, not measurements of local cans, and a can outside the window either leaves the band slack or stretches it more than on the box. The neck is at right angles to the band, unlike a real guitar. A pair of bands of the same kind can still differ slightly. The supplies on the card list the extra parts and mark them as needed only for the tin-can guitar: a clean smooth-opened can, a toilet roll, a second 12 cm band like B, the printed sheet, scissors and tape. They are reused or already at home, so the extra cost stays within the estimate above. Print, physical, picture-sequence and child trials of the sheet are pending.
 
 ## 📚 Sources
 
@@ -68,6 +84,7 @@ The comparison is between two whole instruments. Besides the body, the can's cle
 
 ## 📝 Changelog
 
+- **v5.0** — Tape the finished box to a guitar cut from corrugated card, with a braced neck and a head. Add two building steps, print the time as a range and make the bare box the simpler start. Set the time to 25–55 minutes.
 - **v4.0** — Add a simpler start and a link to *Water xylophone*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Rubber band guitar* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Tin-can guitar*, with numbered pictures, adult marks and a print-size check, and update the supply list, update the adult help, adapt the challenges to the new build.

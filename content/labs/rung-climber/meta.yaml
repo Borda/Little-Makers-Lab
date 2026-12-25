@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: rung-climber
 views:
-  preview: { position: [22, -55, 39], target: [0, 0, 6], scale: 57, size: [1160, 680] }
-  lab: { position: [22, -55, 39], target: [3, 0, 6], scale: 62, size: [1160, 580] }
-minutes: 90
+  preview: { position: [-10, -47, 54], target: [3, 0, 5], scale: 63, size: [1160, 680] }
+  lab: { position: [-10, -47, 54], target: [3, 0, 5], scale: 67, size: [1160, 580] }
+minutes: 80–135
 age: 10–12
 next: closing-door
 difficulty: advanced

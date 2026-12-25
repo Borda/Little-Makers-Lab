@@ -8,9 +8,9 @@ tools:
   - item: 🕒 Stopky bez zvuku, 📱 telefon
     detail: jen pro dva
 steps:
-  - V tichu dej tři 💺 židle do trojúhelníku, 1 m od sebe. Na dvě patří lístky A a B a dva kamarádi. Na třetí ty.
+  - V tichu dej tři 💺 židle do trojúhelníku, 1 m od sebe. Na dvě patří lístky A a B a dva kamarádi. Na třetí ty. Do tabulky napiš tip pro všechny tři řádky.
   - Zvedni ruku. Hlas A tiše brouká jeden tón. Za každé zesílení piš čárku. Po 5 s ruku spusť. Nic? Zapiš 0.
-  - Hlas A drží tón, hlas B ho napodobí. Počítej 5 s.
+  - Hlas A drží tón, hlas B ho napodobí. Počítej 5 s. Zapiš počet.
   - Hlas B začne výš a klouže dolů k A. Až zesílení stihneš počítat, zvedni ruku. Oba drží tón 5 s. ✅ Zapiš počet. Kolísal tón? Zkus to znovu.
 rows: [Hlasy, Můj tip, Zesílení za 5 s]
 variants: [A, A + B stejně, A + B výš]
@@ -32,7 +32,7 @@ construction:
     ]
   - [
       "Nauč ucho počítat",
-      "Broukající si sednou a vezmou si lístky. Hlas A tiše brouká se zavřenou pusou a schválně třikrát na chvilku zesílí. Tlustší čára na obrázku je hlasitější zvuk. Za každé zesílení udělej ✏️ čárku. Máš tři?",
+      "Broukající si sednou a vezmou si lístky. Hlas A tiše brouká se zavřenou pusou a schválně třikrát na chvilku zesílí. Tlustší čára na obrázku je hlasitější zvuk. Za každé zesílení udělej ✏️ čárku. Máš tři? Teď napiš do tabulky tip pro všechny tři řádky. Kolik zesílení uslyšíš za 5 s?",
     ]
   - [
       "Poslouchej hlas A",
@@ -40,7 +40,7 @@ construction:
     ]
   - [
       "Přidej hlas B",
-      "Hlas A začne sám. Hlas B si tón chvilku poslouchá a pak brouká co nejpodobněji, stejně silně jako A. Oba tóny jsou na obrázku stejně vysoko. Zvedni ruku a počítej zesílení 5 s. Pak si oba odpočinou. Škrábe někoho v krku? Přestaňte.",
+      "Hlas A začne sám. Hlas B si tón chvilku poslouchá a pak brouká co nejpodobněji, stejně silně jako A. Oba tóny jsou na obrázku stejně vysoko. Zvedni ruku a počítej zesílení 5 s. Zapiš počet. Pak si oba odpočinou. Škrábe někoho v krku? Přestaňte.",
     ]
   - [
       "Sjeď tónem k A",

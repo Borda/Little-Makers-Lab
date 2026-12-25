@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: mirror-arm
 views:
-  preview: { position: [0, -95, 34], target: [0, 0, 10], scale: 82, size: [1160, 680] }
-  lab: { position: [0, -95, 26], target: [0, 0, 9.5], scale: 79, size: [1440, 600] }
-minutes: 90
+  preview: { position: [0, -95, 34], target: [0, 0, 10], scale: 84, size: [1160, 680] }
+  lab: { position: [0, -95, 26], target: [0, 0, 9.5], scale: 81, size: [1440, 600] }
+minutes: 90–150
 age: 10–12
 next: two-joint-excavator
 difficulty: advanced

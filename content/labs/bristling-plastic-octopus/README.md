@@ -30,6 +30,7 @@ The dots in the explanation picture are a simplified model of the charge.
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the challenges. Redraw the walkthrough.
 - **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Plastic bag octopus* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

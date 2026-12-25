@@ -1,6 +1,6 @@
 # 💧 Siphon over the rim
 
-Prime a clear hose under water, put its outlet over the lower vessel and watch where the water stops. The child marks 1, 2 and 3 cm on the outside of the upper tub, fills and plugs the hose, guesses where the water will stop and compares the upper hose end held at 1 cm, at 2 cm and at a height of their own. The starting depth and the lower end stay the same. This differs from connected vessels and the overflow cup because an initially full hose carries water over a higher rim and air can break the water column at the inlet.
+Prime a clear hose under water, put its outlet over the lower vessel and watch where the water stops. The child marks 1, 2 and 3 cm on the outside of the upper tub, guesses where the water will stop while both hands are free, fills and plugs the hose and compares the upper hose end held at 1 cm, at 2 cm and at a height of their own. The starting depth and the lower end stay the same. This differs from connected vessels and the overflow cup because an initially full hose carries water over a higher rim and air can break the water column at the inlet.
 
 The [University of Kentucky teaching notes](https://www.pa.uky.edu/sciworks/reveal.htm) describe submerging a hose to fill it, temporarily sealing one end and checking the difference in water levels. With a free outlet below the source surface, water can continue moving while the tube is full and its inlet is submerged. The residual depth will be near the inlet height and can differ with the angle of the open end and when air enters.
 
@@ -21,6 +21,7 @@ The model uses matching molded plastic tubs with a nominal capacity of 1.056 L b
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify steps 1 and 4 and building steps 2 and 7. Correct the English wording of the question, the supplies, the explanation and the adult help.
 - **v3.0** — Add a simpler start and a link to *Archimedes’ screw*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Siphon over the rim* and revise the trial heading.
 - **v1.1** — Cite the University of Kentucky on filling a siphon by submersion.

@@ -8,9 +8,18 @@ bowl_center: 9.6
 bowl_depth: 4.2
 wall: 0.16
 floor: 0.24
-box_height: 9
+# The 9 × 8 × 5 cm box stands 8 cm high. The notched cradle on top brings the skewer to its working height.
+box_height: 8
 box_width: 5
-box_depth: 8
+box_depth: 9
+cradle_width: 4
+cradle_base: 6
+cradle_side: 2
+notch_depth: 1.2
+notch_width: 0.6
+# A carton saddle holds the straw against the channel floor. Its length runs along the channel.
+saddle_length: 6
+saddle_width: 4
 straw_length: 4
 straw_radius: 0.3
 skewer_length: 8

@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: hydraulic-dump-truck
 views:
-  preview: { position: [-14, -76, 34], target: [-1, -2, 8.6], scale: 52, size: [1440, 880] }
-  lab: { position: [-14, -76, 30], target: [-1, -2.5, 8.6], scale: 62, size: [1440, 660] }
-minutes: 45
+  preview: { position: [30, -72, 36], target: [0, -3, 8.6], scale: 51, size: [1440, 880] }
+  lab: { position: [30, -72, 32], target: [0, -3.5, 8.6], scale: 63, size: [1440, 660] }
+minutes: 45–70
 age: 10–12
 next: mirror-arm
 difficulty: advanced

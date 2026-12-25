@@ -4,9 +4,9 @@ How far from level are your index fingertips when you raise them to one height w
 
 ## 🧪 Family trial
 
-Seat the child at a clear indoor table. Stand a 15 cm ruler upright in a walnut-sized lump of modelling clay, with the scale facing the helper. Put one stable book about two fingers away from it. Both index fingers point down at a slope and the arms rise away from the ruler. With eyes closed, the child rests one fingertip on the edge of the book and holds the other in the air on the far side of the ruler at the same height. Neither fingertip touches the ruler or the other hand. Keep the fingertips in the plane of the ruler. The helper, who can be a friend, reads the lowest point of each tip at eye level in millimetres. The child subtracts the smaller reading from the larger and writes the difference in the table.
+Seat the child at a clear indoor table. Stand a 15 cm ruler upright in a walnut-sized lump of modelling clay, with the scale facing the helper. Put one stable book about two fingers away from it. Each book is at most 3 cm thick, so a stack of three stays within 9 cm and both fingertips remain beside the 15 cm scale. Before the first measurement the child stars the row where they expect the biggest difference. Both index fingers point down at a slope and the arms rise away from the ruler. With eyes closed, the child rests one fingertip on the edge of the book and holds the other in the air on the far side of the ruler at the same height. Neither fingertip touches the ruler or the other hand. Keep the fingertips in the plane of the ruler. The helper, who can be a friend, reads the lowest point of each tip at eye level in millimetres. The child subtracts the smaller reading from the larger and writes the difference in the table.
 
-Lower both hands between attempts. Repeat with eyes open at the same stack height. The child stars the row where they expect the biggest difference, then measures two and three stacked books the same way. Compare within each pair because book height also changes. The oldest challenge moves the book to the other side of the ruler, so the other hand rests. Closed eyes always come first in the main activity, so practice or remembering the motion can influence the comparison. The child sits upright and never leans over the standing ruler. Stop if the arms ache.
+Lower both hands between attempts. Repeat with eyes open at the same stack height. Then measure two and three stacked books the same way. Compare within each pair because book height also changes. The oldest challenge moves the book to the other side of the ruler, so the other hand rests. Closed eyes always come first in the main activity, so practice or remembering the motion can influence the comparison. The child sits upright and never leans over the standing ruler. Stop if the arms ache.
 
 The opening shows two level fingertips. This is the task, not a result.
 
@@ -30,6 +30,7 @@ Signals from areas including the muscles and skin provide information about the 
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies and steps 1 and 4. Correct the English wording of the challenges.
 - **v3.0** — Add a simpler start and a link to *Floating arms*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Mirror Hands* and revise the trial instructions.
 - **v1.1** — Replace the proprioception references with checked sources and add science notes.

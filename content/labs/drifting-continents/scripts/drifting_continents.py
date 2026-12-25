@@ -1,9 +1,9 @@
 """Check three arrangements of paper cutouts of two continents.
 
-Purpose: Illustrate the mainland outlines and check the coast-to-coast gaps.
+Purpose: Illustrate the card-backed mainland outlines and check the coast-to-coast gaps.
 Scope: Measure a simplified flat model in centimetres from out/geometry.json.
 Usage: Run make model drifting-continents from the repository root.
-Outputs: Add the paper cutouts and the marked coastline points to the Blender scene.
+Outputs: Add the backed cutouts and the marked coastline points to the Blender scene.
 Failure: Raise if a fit overlaps or the expected count of nearby marks changes.
 Used by: The drifting-continents lab and print opening.
 """
@@ -14,8 +14,11 @@ import bpy
 from studio import box, dimensions, light, material
 
 
-def _piece(name: str, coast: list, thickness: float, colour: bpy.types.Material) -> bpy.types.Object:
-    """Give the traced coast a flat surface and a visible paper edge."""
+def _piece(name: str, coast: list, thickness: float, colours: tuple) -> bpy.types.Object:
+    """Give the traced coast a coloured paper face and the edge and back of its card.
+
+    Colours hold the paper and the card.
+    """
     count = len(coast)
     vertices = [(x, y, z) for z in (0, thickness) for x, y in coast]
     faces = [tuple(range(count)), tuple(range(2 * count - 1, count - 1, -1))]
@@ -25,10 +28,13 @@ def _piece(name: str, coast: list, thickness: float, colour: bpy.types.Material)
     mesh = bpy.data.meshes.new(name)
     mesh.from_pydata(vertices, [], faces)
     mesh.update()
-    paper = bpy.data.objects.new(name, mesh)
-    bpy.context.collection.objects.link(paper)
-    mesh.materials.append(colour)
-    return paper
+    for colour in colours:
+        mesh.materials.append(colour)
+    for number, face in enumerate(mesh.polygons):
+        face.material_index = int(number != 1)
+    piece = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(piece)
+    return piece
 
 
 def _coast(piece: bpy.types.Object) -> list[tuple[float, float]]:
@@ -109,14 +115,15 @@ def _ink_marks(coast: list, indices: list, side: int, thickness: float, ink: bpy
 
 
 def assemble() -> None:
-    """Check all three positions and show the two separated paper cutouts."""
+    """Check all three positions and show the two separated cutouts."""
     d = dimensions()
-    thickness = d["paper_thickness"]
+    thickness = d["piece_thickness"]
     gold = material("Apricot paper", (0.80, 0.22, 0.035), (22, 23, 5), 0.009)
     green = material("Lime paper", (0.22, 0.48, 0.09), (22, 23, 5), 0.009)
     ink = material("Graphite marks", (0.016, 0.021, 0.019), (14, 14, 8), 0.001)
-    america = _piece("South America", d["america"]["coast"], thickness, gold)
-    africa = _piece("Africa", d["africa"]["coast"], thickness, green)
+    card = material("Cereal box card", (0.42, 0.27, 0.14), (22, 23, 5), 0.009)
+    america = _piece("South America", d["america"]["coast"], thickness, (gold, card))
+    africa = _piece("Africa", d["africa"]["coast"], thickness, (green, card))
     _check_trials(america, africa, d)
     america.rotation_euler.z = 0
     america.location = (-d["opening_spread"], 0, 0)

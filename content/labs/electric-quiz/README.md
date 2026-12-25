@@ -1,12 +1,14 @@
 # ❓ Electric quiz
 
-Build a matching game on a box lid with hidden links rather than a fixed quiz topic. The pictures use shapes on the question side and their numbers of corners, in mixed order, on the answer side. Question 1 always belongs to answer B, 2 to C and 3 to A. The template also holds two strips for a second theme, so the wiring can stay when the riddles change. A friend guesses, the child records the guess and the letter at which the bulb lights.
+Build a matching game on a box lid with hidden links rather than a fixed quiz topic. The pictures use shapes on the question side and their numbers of corners, in mixed order, on the answer side. Question 1 always belongs to answer B, 2 to C and 3 to A. The template also holds two strips for a second theme, so the wiring can stay when the riddles change. A friend guesses, then the child touches the riddle and each answer with two insulated probes and records the guess and the letter at which the bulb lights.
 
 ## 🧪 Family trial
 
 Use a dry indoor table. The rim of the lid hides the leads and keeps their clips off the table. The child cuts and tapes the template, draws the riddles, pushes in the pins, spreads their legs, marks the back and clips on the three links while no battery is in the circuit.
 
-An adult pierces the six holes and builds the tester: one lead joins the empty holder to the lamp and one lead hangs from each free contact as a probe. The kit needs six insulated leads in all, three behind the lid and three in the tester. Keep the 1.5 V incandescent bulb in the circuit at all times. Follow the kit manual and use its rated fused one-AA holder. The adult inserts one intact 1.5 V AA, first with the probes clipped together as a check of the tester, then holds the probes for each guess. The adult removes the cell before anyone moves a clip, never links the poles directly and never uses mains. Stop at heating or damage.
+An adult pierces the six holes and builds the tester: one lead joins the empty holder to the lamp and one lead hangs from each free contact as a probe. The kit needs six insulated leads in all, three behind the lid and three in the tester. Keep the 1.5 V incandescent bulb in the circuit at all times. Follow the kit manual and use its rated fused one-AA holder. Only the adult inserts and removes the one intact 1.5 V AA. It goes in when the lid lies face up and the probes lie apart, stays in for the round of three riddles and comes out after it. The adult stays by the game.
+
+The child runs the test. With dry hands the child holds the probes only by their plastic sleeves, first touches one to the other to see that the bulb lights, then touches the riddle with one probe and each answer with the other. The probes touch only split pins or each other, never the holder, so the bulb stays in every path between the poles. Any change on the back waits until the adult has taken the cell out. Never link the poles directly and never use mains. If something warms up or looks damaged, the child lets go and calls the adult, who removes the cell.
 
 Use bare metal split pins with legs of 1–2 cm. Paint or lacquer can keep the contacts apart. Legs spread sideways stay clear of the pins in the next row. Without a kit, draw the three links on the back in pencil and trace them with a finger to check each guess.
 
@@ -32,6 +34,7 @@ The [assembly](scripts/electric_quiz.py) models the [lid dimensions](dimensions.
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the adult help, the challenges, the troubleshooting, steps 3 and 4 and building step 4. Correct the English wording of the simpler start and step 2. Redraw the troubleshooting pictures, the walkthrough and building picture 2. Let the child hold the probes by their plastic sleeves while an adult fits and removes the battery.
 - **v4.0** — Add a simpler start and a link to *A bulb circuit*. Set the suggested age to 7–12 instead of 8–12. Set the time to 40 minutes instead of 30. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Two themes for one quiz* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Electric quiz* and revise the trial instructions.

@@ -5,12 +5,15 @@ Build three cords for hundreds, tens and ones. Predict and count how many beads 
 ## 💡 Science and preparation
 
 - [Illustrative Mathematics' regrouping task](https://tasks.illustrativemathematics.org/content-standards/NBT/2/A/1/tasks/97) uses equivalent groupings to bridge into written addition. The [comparison task](https://tasks.illustrativemathematics.org/content-standards/tasks/1237) uses 99 and 100 to illustrate the two exchanges. The abacus makes each exchange visible. Sliding ten beads down on one cord and one bead up on the next preserves the represented quantity.
-- Work on a flat table with a rimmed tray for threading. An adult cuts the backing and any straw beads in advance and supervises the loose pieces. The child cuts the cord, threads and tapes. Taping the top ends first keeps the beads from sliding off while threading. The child holds the loose ends against the card when turning it over. Retape a cord that loosens. Count the beads back into storage away from young children. See the [CPSC guidance on small parts](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
-- Materials estimate: CZK 15–50 for tape, cord and beads with reused cardboard. Reused paper drinking straw pieces and cotton cord can replace craft beads. The tray, ruler, pencil and scissors are household tools. No purchases recorded.
+- The lid of a shoebox is the frame. Its floor and four walls keep the outline stiff, and it doubles as the threading tray. Tape outside the short walls strengthens the bottom of each slit. A 1 cm slit locates the cord and holds it while the child turns the lid, and the tape under the floor carries the pull along its length, after the cord has bent round the wall.
+- A lid 28–33 cm long, 17–20 cm wide and 3–4 cm high takes the same marks. The length plus twice the height may reach 39 cm, otherwise the cord ends are too short to tape. Measure the slits on both walls from the same long wall so the cords run parallel. The line stays 15 cm from the near wall. Transparent tape makes a poor line, so use a coloured one.
+- Work on a flat table. The child tapes, marks, cuts the slits and cords, threads and counts. An adult cuts any straw beads in advance and supervises the loose pieces. Retape a cord that loosens. Keep the finished abacus and spare beads away from young children. See the [CPSC guidance on small parts](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
+- Time estimate: 6 minutes for the tape, 6 for the slits, 12 for the cords and their ends, 8 for the beads and 8 for the counts, 40 in total.
+- Materials estimate: CZK 50–120 for coloured cloth tape, cord and beads with a reused lid. Reused paper drinking straw pieces and cotton cord can replace craft beads. The ruler, pencil and scissors are household tools. No purchases recorded.
 
 ## 📐 Verification
 
-`make model bead-abacus` measured a clearance of 0.10 cm between the bore and the cord. A ten-bead stack in either half leaves 1.68 cm to the midline and 1.60 cm to the edge. The model shows 99 with one free bead on each of the tens and ones cords. Tape retention, physical handling, print and child trials are pending.
+`make model bead-abacus` measured a ten-bead stack of 8.72 cm. It leaves 0.75 cm to the wall and 4.43 cm to the line. A finger has 1.45 cm below a bead and at least 2.35 cm beside it, and the bore is 0.10 cm wider than the cord. The two ends under the floor measure 4 and 7 cm, so three 45 cm cords fit in 140 cm. Fingers have room below and beside every bead. The pushed-up stack stays clear of the line even when a child looks from a low angle, so the raised cords do not confuse the reading. The model shows 99 with one free bead on each of the tens and ones cords. Tape retention, the stiffness of a thin lid under three tight cords, whether beads stay where they are pushed, print and child trials are pending.
 
 ## 🔬 Checked science
 
@@ -21,6 +24,7 @@ Build three cords for hundreds, tens and ones. Predict and count how many beads 
 
 ## 📝 Changelog
 
+- **v4.0** — Rebuild the abacus in a shoebox lid with cords held in slits, a tape line and strengthened walls. Extend the picture guide to 8 steps and the time to 30–60 minutes. Redraw the illustrations and update the model.
 - **v3.0** — Add a simpler start and a link to *Caps in a cup*. Set the suggested age to 7–12 instead of 6–12. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Bead abacus* and revise the trial instructions.
 - **v1.2** — Rewrite the cord-building steps and safety wording, and add checked-science sources.

@@ -1,12 +1,16 @@
 # Centimetres. Sharpened pencil stub with a rounded point and a 1:1 paper design on thin card.
+# A corrugated pad under the disc grips the full pencil width. Its lower face sits point_gap above the point.
 disc_radius: 7
 disc_thickness: 0.06
-disc_height: 2
+point_gap: 2
+pad: { side: 4, thickness: 0.3 }
+tube_radius: 2.25
 shaft_radius: 0.35
-shaft_length: 7
+shaft_length: 6.5
 cone_length: 2
 tip_radius: 0.04
-clay_ring: { radius: 0.62, thickness: 0.28 }
+clay_ball: 1
+clay_ring: { radius: 0.55, thickness: 0.21 }
 arc_width: 0.12
 arc_radii: [[1.4, 1.75, 2.1], [2.8, 3.15, 3.5], [4.2, 4.55, 4.9], [5.6, 5.95, 6.3]]
 arc_angles: [[4, 41], [49, 86], [94, 131], [139, 176]]

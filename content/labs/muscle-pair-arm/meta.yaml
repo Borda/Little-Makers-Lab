@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: muscle-pair-arm
 views:
-  preview: { position: [0, -14, 40], target: [0, 0, 0], scale: 36, size: [1440, 880] }
-  lab: { position: [0, -10, 40], target: [0, 0, 0], scale: 54, size: [1440, 600] }
-minutes: 35
+  preview: { position: [-3, -22, 32], target: [-1.6, -0.3, 0.3], scale: 30, size: [1440, 880] }
+  lab: { position: [-3, -22, 32], target: [-1.6, -0.2, 0.3], scale: 42, size: [1440, 600] }
+minutes: 30–55
 age: 7–12
 next: tendon-finger
 difficulty: medium

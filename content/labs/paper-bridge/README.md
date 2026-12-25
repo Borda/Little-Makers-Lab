@@ -35,6 +35,7 @@ The extension borrows the idea of measuring how far a structure deflects under a
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the supplies, the table, the challenges and steps 3 and 4. Redraw the troubleshooting pictures, the test pictures, the walkthrough and building picture 2.
 - **v3.0** — Add a simpler start and a link to *Paper columns*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *A one-sheet bridge* and revise the trial instructions.
 - **v1.2** — Keep the span open for all three folds and show unloading, reset and the separate support comparison.

@@ -24,15 +24,25 @@
           <circle cx="90" cy="108" r="3" fill="#153449" stroke="none" stroke-width="0"/>
         </g>
         <g>
-          <g transform="translate(90 108) rotate(40)">
+          <g transform="translate(90 108)">
+            <path d="M-16.2 18L19.8 18L22.8 15L22.8 -18L9 -18L6.6 -6.6L-9.6 -6.6L-9.6 9.6L-19.2 9.6L-19.2 15Z" fill="#E8BE84" stroke="#8F4A26" stroke-width="1.8"/>
+            <rect x="-17.4" y="10.5" width="38.4" height="6.6" rx="3.3" fill="#4A6273" stroke="#153449" stroke-width="1.5"/>
+            <circle cx="-12.6" cy="13.8" r="1.98" fill="#E8BE84"/>
+            <circle cx="-3" cy="13.8" r="1.98" fill="#E8BE84"/>
+            <circle cx="6.6" cy="13.8" r="1.98" fill="#E8BE84"/>
+            <circle cx="16.2" cy="13.8" r="1.98" fill="#E8BE84"/>
+            <path d="M10.5 -8.4L12 -15.6L19.8 -15.6L19.8 -8.4Z" fill="none" stroke="#153449" stroke-width="1.5"/>
+          </g>
+          <g transform="translate(90 108) rotate(-40)">
             <rect x="-6" y="-48" width="12" height="54" rx="0" fill="#5B9BD0" stroke="#1F4E86" stroke-width="2"/>
           </g>
-          <g transform="translate(116.997 75.8261) rotate(40)">
-            <path d="M-6 6V-36L0 -42L6 -36V6Z" fill="#EE8468" stroke="#9C2F22" stroke-width="2"/>
+          <g transform="translate(63.003 75.8261) rotate(-40)">
+            <path d="M6 6L6 -30L0 -42L-9 -37.2L-14.4 -29.4L-14.4 -22.2L-6 -18.6L-6 6Z" fill="#EE8468" stroke="#9C2F22" stroke-width="2"/>
+            <path d="M-6 -18.6H6" fill="none" stroke="#9C2F22" stroke-width="1.4"/>
           </g>
           <circle cx="90" cy="108" r="3" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
-          <circle cx="116.997" cy="75.8261" r="3" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
-          <g transform="translate(116.997 75.8261) rotate(40)">
+          <circle cx="63.003" cy="75.8261" r="3" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+          <g transform="translate(63.003 75.8261) rotate(-40)">
             <rect x="-4.5" y="-18" width="9" height="36" rx="0" fill="#FFE08A" stroke="#8A5A12" stroke-width="1.8"/>
           </g>
         </g>

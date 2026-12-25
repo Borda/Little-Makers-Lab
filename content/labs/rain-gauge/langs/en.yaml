@@ -5,23 +5,25 @@ materials:
     detail: Ø about 8 cm
   - item: 🟨 Paper tape
     detail: about 2 cm wide
+  - item: 🟨 Clear packing tape
+    detail: 5 cm wide
   - item: 💧 Water
     detail: about 300 ml
+  - item: 🪵 30 cm stick and 🧶 string
+    detail: 2 × 50 cm
 tools:
   - item: 🫗 Measuring jug, 25 and 50 ml
     detail: (or 10 × 5 ml spoon)
   - item: 📏 Ruler, 🖊️ marker, ✂️ scissors
-  - item: 🪨 Stones
-    detail: several larger, for the rain test
 steps:
-  - 🧑 An adult cuts the bottle 11 cm up and tapes the cut. You stick 8 cm of tape upright on the side.
+  - 🧑 An adult cuts the bottle 13 cm up and tapes both cuts. You stick 8 cm of paper tape upright on the side.
   - Pour in water until the bumps at the bottom vanish. Mark the still level on the tape with a line and a zero.
   - Write three guesses in mm in the table. Pour in the first 50 ml dose and mark the still level from the side. Repeat with the second and third.
   - 📏 Measure the gaps between lines in mm, from zero up. Write them down. ✅ Were you right?
 rows: [Dose, Guess (mm), Gap (mm)]
 variants: [First, Second, Third]
 reason: The gaps are almost equal. The bottle is equally wide here, so equal doses make equally high layers. In the narrow neck they would be higher. Rain is measured in mm of water too.
-help: Cut the bottle and tape the whole cut, inside too. Wipe up spills at once.
+help: Cut the bottle and tape both cuts fully, inside too. Wipe up spills at once.
 easier: Pour in one dose and show on the tape where the water rose to.
 next: You can measure rain. How much water hides in snow?
 challenges:
@@ -31,19 +33,19 @@ how: 🛠️ Prepare the gauge
 why: 💡 Understand the marks
 test: 🧪 Compare the gaps
 improve: 🚀 Refine the scale
-gap: One dose of water
+gap: Part with the scale
 construction:
   - [
       "Have the bottle cut",
-      "Find where the bottle has straight, smooth sides. 🧑 An adult cuts it there at a height of 11 cm. The lower part will be the rain gauge.",
+      "Find where the bottle has straight, smooth sides. 🧑 An adult cuts it there at a height of 13 cm. The lower part will hold the scale, the upper part will be a funnel. Put the cap aside.",
     ]
   - [
-      "Have the cut covered",
-      "🧑 An adult sticks tape around the rim so that half of it stands above. Then they fold it inside. The whole cut must disappear.",
+      "Have the cuts covered",
+      "🧑 An adult sticks clear tape around the rim so that half of it stands above. Then they fold it inside. They cover the cut of the upper part the same way. Both cuts must disappear completely.",
     ]
   - [
       "Stick on the scale",
-      "Cut 8 cm of tape. Stick it upright on the dry side, about 1 cm above the table. Hold the bottle and smooth the tape down with a finger.",
+      "Cut 8 cm of paper tape. Stick it upright on the dry side, about 1 cm above the table. Hold the bottle and smooth the tape down with a finger.",
     ]
   - [
       "Hide the bumps",
@@ -51,11 +53,15 @@ construction:
     ]
   - [
       "Mark zero",
-      "⏳ Wait until the water stops rocking. Squat down so that your eyes are level with the water. Draw a line on the tape exactly there. Write a zero above it.",
+      "⏳ Wait until the water stops rocking. Squat down so that your eyes are level with the water. Draw a line on the tape exactly there. Write a zero above it. Write your guesses and pour in 50 ml three times. After each dose draw another line.",
+    ]
+  - [
+      "Hide the scale from the rain",
+      "After the test, pour water off down to zero. Beside each line, write how many mm it is from zero. Wipe the side and cover the whole scale with clear tape. Turn the upper part neck down and push it in until it stops. Join both parts with two pieces of clear tape.",
     ]
   - [
       "Measure real rain",
-      "After the test, pour water off down to zero. 🧑 With an adult, stand the gauge on level ground, far from trees and roofs. Prop it with stones on both sides. Straight after the rain, measure the mm from zero to the water level. If you hear thunder, stay indoors.",
+      "🧑 With an adult, push half of the stick into level ground, far from trees and roofs. Stand the gauge beside it and tie it twice above the scale. The water should be at zero. Straight after the rain, squat down and measure the mm from zero to the water level. If you hear thunder, stay indoors.",
     ]
 checks:
   - ["The bumps stick out of the water", "Add water until even the highest bump disappears. Only then mark zero."]

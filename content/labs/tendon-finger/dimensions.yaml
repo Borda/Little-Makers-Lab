@@ -1,13 +1,22 @@
 # Centimetres. Guide radius and cord diameter represent the material on hand.
+# Each finger piece. A also carries a handle, given as length along the finger and full width.
 card_length: 4
 card_width: 3
+handle: [7, 7]
+handle_corner: 2
+tip_corner: 1.5
+# One sheet is folded along its length and glued, so every piece has two layers.
+sheet: [19, 14]
 card_thickness: 0.06
+layers: 2
 joint_gap: 0.5
 straw_length: 2
 straw_radius: 0.33
 straw_wall: 0.045
-string_length: 25
+string_length: 30
 string_radius: 0.06
+# Distance of the taped string end from the far edge of A, B and C.
+string_end: [0.42, 0.42, 1.6]
 # Optional pasta finger on the printable page. Tube sizes are design assumptions, not measurements.
 # The tube lists length, outer diameter and wall. Children set both gap widths along a ruler.
 bone_count: 4

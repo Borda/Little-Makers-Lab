@@ -3,29 +3,27 @@ question: 🔮 Predict – How far will you pull the string to raise the box 5 c
 materials:
   - item: 📦 Open cardboard box
     detail: about 8 × 8 × 6 cm
-  - item: 🧶 Smooth string
-    detail: 50 cm
-  - item: 🟨 Tape and 📦 tall box
+  - item: 📦 Shoebox with a lid
+    detail: about 30 cm
+  - item: 🧶 String 60 cm, 🟨 tape, 📎 paper clip
 tools:
   - item: 🪡 Empty spool
     detail: spins freely on pencil
-  - item: ✏️ Blunt round pencil
-    detail: at least 10 cm
-  - item: 📏 30 cm ruler, 🪛 awl
-    detail: for the adult
+  - item: ✏️ Blunt round pencil, 🍼 full 0.5 l bottle
+  - item: 📏 30 cm ruler, ✂️ scissors, 🪛 awl
 steps:
-  - 🧑 An adult makes holes 1 cm below opposite rims. Push the pencil through them and the spool inside. Tape the ruler upright to the tall box.
-  - A · Tie the string to the spool, pull it taut. Tape a flag at 10 cm. Guess. Lift the base to 5 cm. See the flag?
-  - B · Set the box down, undo the knot. Pass string under the spool. 🧑 An adult holds one end still.
+  - 🧑 An adult makes holes 1 cm below opposite rims. Push the pencil through them and the spool inside. Build the crane from the shoebox.
+  - A · Tie the string to the spool, pull it taut. Tape a flag at 10 cm. Guess. Lift the base to 5 cm. Where is it now?
+  - B · Set the box down, undo the knot. Pass string under the spool. Hang the clip in the slit of the arm.
   - Pull the other end taut. Tape a flag at 10 cm. Guess. Pull until the base is at 5 cm. ✅ Note how far it moved. Try B again.
 rows: [Setup, Guess (cm), Pull (cm)]
 variants: [A · Knot, B · Spool, B · Repeat]
-reason: In B the box hangs on two strands. Both get 5 cm shorter, so you pull about 10 cm. Each carries half the weight. Good guess? Cranes do it!
-help: Pierce the holes with an awl and widen them with a pencil. Keep string away from necks and small children.
+reason: In B the box hangs on two strands. Both get 5 cm shorter, so you pull about 10 cm. The arm carries half the weight, you the rest. Good guess? Big cranes have pulleys too.
+help: Pierce the holes with an awl and widen them with a pencil. Keep string away from necks. Keep string and clip away from small children.
 challenges:
   child: Choose a smaller lift. How much more do you pull in B than in A?
   teen: Lift by 2, 3 and 4 cm in B. Find the rule and guess the pull for 6 cm.
-easier: Skip the knot. Lift the box in B and show where the flag stopped.
+easier: Skip the knot and the arm. An adult holds one end in B. Where did the flag stop?
 next: Here a hand pulled the string. A well uses a crank.
 how: 🛠️ Build and hang
 why: 💡 Follow the string
@@ -42,24 +40,28 @@ construction:
       "Put the spool into the box and hold it between the holes. Push the pencil through the first hole, the spool and the second hole. The pencil sticks out a little on both sides. Spin the spool with a finger. Does it turn freely?",
     ]
   - [
-      "Set up the scale",
-      "Stand the ruler on the table with its zero down. Tape it to the tall box. Tape a strip at the 5 cm mark. That is the floor the box will travel to. Stand the small box close beside it.",
+      "Cut the crane arm",
+      "Lay the lid down with its rims up. Draw a line 4 cm from a long rim and cut off the strip together with this rim. Cut off the short rim at both ends of the strip. Lay the strip with its long rim farther from you. Cut a 1 cm slit into the middle of the left end. Draw braces on the rim.",
+    ]
+  - [
+      "Set up the crane",
+      "Stand the shoebox on a shorter wall with its opening away from you. Stand the closed bottle inside. Tape the arm on top along the nearer edge, with its rim farther from you. It sticks out 5 cm on the left. Draw a window. Tape the ruler to the left edge with its zero on the table. Tape a strip at the 5 cm mark. That is the floor the box will travel to.",
     ]
   - [
       "A · Tie the string",
-      "Thread one end of the string under the spool, between its rims. Tie it on top with two knots. Pull the long end. Does the knot hold in the middle of the spool?",
+      "Thread one end of the string under the spool, between its rims. On top, tie it to the long end with two knots. Now there is a loop round the spool. Pull the long end. Does the knot hold in the middle of the spool?",
     ]
   - [
       "A · Lift the box",
-      "Pull the string taut while the box still stands. Tape a flag onto the string beside the 10 cm mark. Guess. Pull straight up and stop when the base is level with the floor strip. Read where the flag is and take away 10.",
+      "Stand the box under the end of the arm. Pull the string taut while the box still stands. Tape a flag onto the string beside the 10 cm mark. Guess. Pull straight up and stop when the base is level with the floor strip. Read where the flag is and take away 10.",
     ]
   - [
-      "B · Reroute the string",
-      "Set the box down. Take off the flag and undo the knot. Thread the string under the spool, between its rims. Both ends now lead up. Pull one, then the other. Does the string slide under the spool?",
+      "B · Hang the string",
+      "Set the box down. Take off the flag and undo the knot. Is it stuck? Ask an adult. Thread the string under the spool, between its rims. Tie the paper clip to the end nearer the ruler. Slide the string below it into the slit of the arm so that the clip lies on top. Pull the other end gently. Does the clip hold?",
     ]
   - [
       "B · Lift the box",
-      "🧑 An adult holds one end about 16 cm above the table and keeps it still. Pull the other end taut and tape a new flag onto it beside the 10 cm mark. Guess. Pull as in A until the base is level with the floor strip. If the box tilts, set it down.",
+      "Move the box so that the string from the arm hangs straight down. Pull the other end taut and tape a new flag onto it beside the 10 cm mark. Guess. Pull as in A until the base is level with the floor strip. Read the flag and take away 10. If the box tilts, set it down. Repeat B.",
     ]
 checks:
   - ["The box hangs crooked", "Set it down. Slide the string to the middle of the spool, equally far from both rims."]

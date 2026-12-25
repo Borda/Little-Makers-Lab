@@ -10,7 +10,7 @@ The [Exploratorium bubble tray activity](https://instructional-resources.physics
 
 Use a wide household tray, cotton string and two straight drinking straws. The estimated amount of consumed or incorporated household materials costs CZK 5–30. Tray, ruler and scissors are reusable. Half a litre of solution stands about 1 cm deep in the tray. Matching solution and framing matters more than exact absolute length estimates.
 
-The open loop spans 20 × 16 cm with a measured 72 cm cord path. It lies in a 25 × 20 cm tray opening with 2.1 cm clear at each end and 1.9 cm at each side. The remaining 2 cm of the cut string is allowed for the knot. The round bubbles in the opening picture are decoration. The scene does not verify how long the film lasts or which backward pace works best.
+The open loop spans 20 × 16 cm with a measured 72 cm cord path. It lies in a 25 × 20 cm tray opening with 2.1 cm clear at each end and 1.9 cm at each side. The string is cut to 90 cm, so 9 cm at each end is left for tying the double knot. The child crosses the string 9 cm from both ends, which keeps the loop at 72 cm, and trims the ends to 2 cm after the second knot. The round bubbles in the opening picture are decoration. The scene does not verify how long the film lasts or which backward pace works best.
 
 ## 🔬 Checked science
 
@@ -21,6 +21,7 @@ The open loop spans 20 × 16 cm with a measured 72 cm cord path. It lies in a 25
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies and building steps 1, 3 and 4. Redraw building pictures 1 and 3.
 - **v3.0** — Add a simpler start and a link to *Chickpea foam*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Bubbles on a string* and revise the construction steps.
 - **v1.1** — Refresh the sources and supporting notes for *Bubbles on a string*.

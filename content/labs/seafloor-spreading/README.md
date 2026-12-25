@@ -1,18 +1,22 @@
 # 🌊 Spreading sea floor
 
-Make a paper ridge and pull a strip down both sides. Bring out one band per side each time and measure from the slit to the nearer edge of the first band. The paper bands track order of appearance. The [USGS paper model](https://pubs.usgs.gov/publication/ofr95573) links spreading at a mid-ocean ridge to new crust forming as molten rock cools. This version uses a single folded support and stops at three equal pulls. In nature, spreading can be asymmetric. The [NOAA seafloor-age dataset](https://sos.noaa.gov/catalog/datasets/age-of-the-seafloor-contour-lines/) shows the age patterns and variations.
+Turn a shoebox into a piece of ocean floor and pull two numbered strips out of a slit in its lid, one to each side. Bring out one band per side each time and measure from the slit to the nearer edge of the first band. The paper bands track order of appearance. The [USGS paper model](https://pubs.usgs.gov/publication/ofr95573) links spreading at a mid-ocean ridge to new crust forming as molten rock cools. This version uses a flat lid without a raised ridge and stops at three equal pulls. In nature, spreading can be asymmetric. The [NOAA seafloor-age dataset](https://sos.noaa.gov/catalog/datasets/age-of-the-seafloor-contour-lines/) shows the age patterns and variations.
 
-Make the ridge on a flat indoor table. The child folds the card, cuts the two strips from office paper and colours the bands. An adult cuts the notch through both layers of the fold with scissors. The child then pushes the blank end of each strip down into the slit from above and pulls it from below until only band 1 stays out. Keep scissors at the work area. Stop when the paper catches.
+The child traces the lid on blue paper, folds it and cuts a notch in the fold with scissors. The opened paper is the pattern for the slit. An adult puts a book and a cutting board under the lid and cuts the card inside the paper window with a knife. That is the only adult job. The child then cuts and colours the strips, feeds each blank end into the slit and pulls the tabs. Stop when the paper catches.
+
+The finished box stays together after the trial. The strips hang inside it and the lid lifts off for a reset. The picture of rising hot rock on the front wall comes last, so the bare box can be tested without it.
 
 ## 📐 Geometry and limits
 
-Fold an A4 sheet into a 4 cm high tent. Cut a 5 cm opening along the fold, removing 0.4 cm of card on either side. Each 15 × 4 cm strip represents a moving side of the ocean floor. Number bands 1 through 3 from one tip, with each band 2 cm long. Bands 1 lie outside on opposite slopes at the start. The unsupported ends remain accessible from either open side of the tent.
+The model uses a box of 30 × 18 × 11 cm with a lid rim 3 cm high. The smallest box named in the supplies is 25 × 16 × 10 cm. The slit is 5 cm long and 8 mm wide. Each strip is 17 × 4 cm with a 2 cm tab, three 2 cm bands and a blank end. The picture on the front wall is 20 × 6 cm.
 
-`make model seafloor-spreading` measured 0, 2 and 4 cm to the near edge of band 1 on each side, with 0.5 cm lateral clearance on each side of the slit.
+`make model seafloor-spreading` measured 0, 2 and 4 cm from the edge of the slit to the near edge of band 1 on each side. A strip has 0.5 cm of play beside it in the slit and 0.4 cm lies between the two strips. At start A 13 cm of each strip hangs inside, so its end curls on the floor of the box. At C 9 cm stay inside and the tab stands 7 cm from the middle.
 
-The challenge for ages 10–12 uses three 3 cm bands on the blank ends. They fill the 9 cm left beside the first 6 cm. With three bands out, 9.4 cm of the 14.85 cm slope is used and 6 cm of the strip stays inside, so the expected gap is 6 cm. This is a calculation, not a model run.
+The challenge for ages 10–12 uses three 3 cm bands on the blank ends. They fill the 9 cm left beside the tab and the first 6 cm. The model measured a 6 cm gap with 8 cm still inside. The tips reach 9.4 cm from the middle, which fits half of the smallest lid.
 
-Estimated consumables cost is CZK 5–20 using household card stock, paper and tape. Reuse an existing ruler, coloured pencils and scissors. Physical feeding and friction, printing and child trials are pending.
+The desk estimate is 35–65 minutes. The slit and the blue lid take about 14, the strips 11, feeding them in 3, the three settings 8, the picture 6 and laying out the supplies 3. The adult needs about 3 of them. Nobody has timed the build.
+
+Estimated consumables cost is CZK 5–20 using a reused shoebox, two sheets of paper and glue. Reuse the ruler, coloured pencils, scissors, knife and cutting board. The earlier folded card tent and the new box are both untried. Physical feeding, friction at the cut edge, wear of the tabs, printing and child trials are pending.
 
 ## 🔬 Checked science
 
@@ -22,6 +26,7 @@ Estimated consumables cost is CZK 5–20 using household card stock, paper and t
 
 ## 📝 Changelog
 
+- **v4.0** — Turn *Spreading sea floor* into a shoebox with a blue lid that keeps the strips inside. Cut the slit from a paper template, add tabs to the strips and finish with a picture of the rising hot rock. Show only the start in the opening picture, so that it no longer gives the answer away. Extend the picture guide to 8 steps and set the time to 35–65 minutes.
 - **v3.0** — Add a simpler start and a link to *Drifting continents*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Spreading sea floor* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.

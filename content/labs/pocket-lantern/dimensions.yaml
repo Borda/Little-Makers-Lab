@@ -1,14 +1,30 @@
+# Centimetres. The shade is baking paper held between the halves of two folded card strips.
 box_width: 30
 box_depth: 15
 box_height: 20
 wall: 0.30
 flashlight_height: 8
 flashlight_radius: 1.65
+torch_y: -1.15
+shade_y: -1.15
 arch_height: 13.85
 arch_half_span: 10
 arch_flat_half: 2
 arch_foot: 2
-paper_width: 40
+leg_length: 16
+strip_length: 40
+strip_width: 5
+frame_width: 2.5
+glue_width: 1
+paper_grip: 1.5
+paper_width: 10
 paper_depth: 12
 paper_thickness: 0.025
+card_thickness: 0.03
+cross_strip: [24, 5]
+handle_strip: [16, 2]
+handle_foot: 2
+handle_half: 3
+handle_rise: 4.4
+card_sheet: [42, 29.7]
 minimum_gap: 5

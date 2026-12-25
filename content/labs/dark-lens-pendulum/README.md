@@ -15,6 +15,7 @@ A physical trial needs to check that a ball made from half an A4 sheet still swi
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 4 and building step 6.
 - **v3.0** — Add a simpler start and a link to *Blind spot*. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Pendulum through a dark lens* and revise the trial instructions.
 - **v1.0** — Introduce *Pendulum through a dark lens* as a Czech and English activity card with illustrations, a checked 3D model.

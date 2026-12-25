@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: steering-axle
 views:
-  preview: { position: [18, -38, 40], target: [2, 1, 2], scale: 28, size: [1440, 880] }
-  lab: { position: [9, -34, 43], target: [2, 1, 2], scale: 25.5, size: [1440, 1050] }
-minutes: 45–60
+  preview: { position: [25.6, -27, 25], target: [4.2, 1, 2.6], scale: 29, size: [1440, 880] }
+  lab: { position: [25.6, -27, 25], target: [4.2, 1, 2.6], scale: 28, size: [1440, 1050] }
+minutes: 60–110
 age: 7–12
 next: trailer-reversing
 difficulty: advanced
@@ -11,22 +11,23 @@ verification: geometry
 layout: guide
 image: drawings/cover.svg
 illustrations:
-  - drawings/make-board.svg
-  - drawings/straws.svg
+  - drawings/cut-parts.svg
+  - drawings/fold-rails.svg
+  - drawings/beams.svg
   - drawings/cap-centre.svg
-  - drawings/tape-straws.svg
   - drawings/wheels.svg
-  - drawings/flip.svg
+  - drawings/close-body.svg
   - drawings/run-a.svg
   - drawings/turn-b.svg
 troubleshooting:
   - { image: drawings/rub.svg, step: 5 }
-  - { image: drawings/drift.svg, step: 4 }
-  - { image: drawings/wobble.svg, step: 3 }
+  - { image: drawings/drift.svg, step: 7 }
+  - { image: drawings/wobble.svg, step: 4 }
   - { image: drawings/short.svg, step: 7 }
 trial_values: [A, B]
 sheet:
   image: drawings/cutting-sheet.svg
   outlines_mm:
-    - [140, 40, 1]
+    - [80, 231.7, 1]
+    - [80, 40, 2]
     - [50, 50, 1]

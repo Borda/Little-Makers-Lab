@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: yarn-rope
 views:
-  preview: { position: [4, -26, 48], target: [0, 0, 0], scale: 31, size: [1440, 880] }
-  lab: { position: [0, -21, 54], target: [0, 0, 0], scale: 28, size: [1440, 760] }
-minutes: 20
+  preview: { position: [4, -26, 48], target: [0, -3, 0], scale: 31, size: [1440, 880] }
+  lab: { position: [0, -21, 54], target: [0, -3.2, 0], scale: 28, size: [1440, 760] }
+minutes: 20–50
 age: 7–12
 next: knot-strength
 difficulty: easy

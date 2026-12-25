@@ -4,16 +4,16 @@ materials:
   - item: 📄 3 listy papíru A4
     detail: vlajky, klíč, pro kamaráda
   - item: ✏️ 2 neořezané tužky
-    detail: od 12 cm (nebo brčka)
-  - item: 🟨 Papírová páska
+    detail: od 15 cm (nebo brčka)
+  - item: 🟩 Tyčinka lepidla, 🟨 papírová páska
 tools:
   - item: 🌈 Pastelky
     detail: oranžová, modrá, červená
-  - item: 📏 1 pravítko
+  - item: 📏 1 pravítko a ✏️ tužka na psaní
   - item: ✂️ Jedny nůžky s kulatými hroty
 steps:
-  - Na list nakresli dva čtverce 5 × 5 cm a vystřihni je.
-  - Vybarvi oranžovou a modrou vlajku. Každou přilep hranou ke konci tužky.
+  - Nakresli a vystřihni dva obdélníky 12 × 5 cm.
+  - Vybarvi je oranžově a modře. Každý přelož kolem tužky a slep. Nad vlajku i pod ni omotej pásku.
   - Zapiš tipy do tabulky. Vlajka míří vpřed (od tebe), nebo ven (od druhé vlajky). Spočítej polohy každé zvlášť, pak i dvojice. Kresli je do klíče, každou s jiným tvarem.
   - ✅ Kamarád vedle tebe se odvrátí. Nastav dvojici a řekni „Hotovo“. Podle klíče nakreslí tvar. Kolik tvarů pozná?
 rows: [Vlajky, Můj tip, Počet tvarů]
@@ -27,12 +27,12 @@ easier: Posílej jen oranžovou vlajkou. Vpřed je slunce, ven je měsíc.
 next: Kolik oblečků složíš z triček a kalhot?
 construction:
   - [
-      "Vystřihni čtverce",
-      "Na horním okraji listu odměř od rohu 5 a 10 cm, na levém okraji 5 cm. Podle pravítka nakresli dva čtverce vedle sebe. Jednou rukou drž papír, druhou stříhej po čarách.",
+      "Vystřihni obdélníky",
+      "Na horním okraji listu odměř od rohu 12 cm, na levém okraji 5 a 10 cm. Podle pravítka nakresli dva obdélníky pod sebou. Jednou rukou drž papír, druhou stříhej po čarách.",
     ]
   - [
       "Přilep vlajky",
-      "Na oranžový čtverec přidej červený pruh, na modrém nech bílé kolečko. Polož hranu čtverce na konec tužky a přelep ji páskou po celé délce. Druhý konec tužky je držadlo.",
+      "Obdélníky vybarvi z jedné strany. Na každou půlku oranžového přidej červený pruh, na modrém nech bílá kolečka. Přelož je barvou ven a rozevři. Bílou stranu celou natři lepidlem, podlož ji zbytkem listu. Do ohybu polož tužku, nahoře ať čouhá 2 cm. Půlky stiskni k sobě těsně u tužky. Omotej ji páskou hned nad vlajkou i pod ní.",
     ]
   - [
       "Nakresli klíč",
@@ -43,7 +43,7 @@ construction:
       "Kamarád vedle tebe má klíč a třetí list. Odvrátí se. Ty nastavíš dvojici a řekneš „Hotovo“. Kamarád se podívá na vlajky a nakreslí tvar. Pořadí tvarů je tajné. Nakonec na ten list napište, kolik jich poznal.",
     ]
 checks:
-  - ["Papír se na tužce kýve", "Přelep páskou celou hranu."]
+  - ["Vlajka sjíždí po tužce", "Posuň ji zpět a omotej pásku i pod ní."]
   - ["Vlajky leží přes sebe", "Otoč oranžovou ven, od modré."]
 how: 🛠️ Připrav si dvojici vlajek
 test: 🧪 Najdi všechny dvojice

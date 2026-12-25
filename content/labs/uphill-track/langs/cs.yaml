@@ -3,21 +3,23 @@ question: 🔮 Odhadni – Jak vysoko vyjede míček na protější straně?
 materials:
   - item: 📄 Ohebná čtvrtka 42 × 14 cm
     detail: z listu A3
-  - item: 🟨 Papírová lepicí páska
+  - item: 📦 Karton z krabice
+    detail: 2× 40 × 12 a 2× 10 × 8 cm
+  - item: 🟨 Papírová páska a 🟩 lepicí tyčinka
 tools:
   - item: ⚽ Hladký lehký míček
     detail: průměr 5 cm
-  - item: 📚 2 stohy knih, každý vysoký 8 cm
   - item: 📏 Pravítko, ✏️ tužka a ✂️ nůžky
+  - item: 📄 Vytištěná šablona
 steps:
-  - ✏️ Na dlouhé okraje nakresli po 3 cm čárky dlouhé 2 cm. 🧑 Nech je nastříhat. Zoubky ohni nahoru.
-  - 🟨 Přilep konce dráhy na stohy. Sesuň je, až střed lehne na podlahu.
-  - 📏 Měř výšku dna od podlahy. Na zoubcích obou stran vyznač 1 až 7 cm.
+  - ✏️ Na dlouhé okraje čtvrtky nakresli čárky dlouhé 2 cm, po 3 cm a ještě 2 cm od konců. Nastříhej je. Zoubky ohni nahoru.
+  - 📄 Podle šablony nakresli na karton dvě bočnice a čárky 1 až 7. 🧑 Nech je vystřihnout i se dvěma čely.
+  - 🟩 Přilep zoubky podél oblouku k bočnicím. Čela přilep páskou pod konce dráhy.
   - ✅ Zapiš tip. Pusť míček od značky 3 a nestrkej. Zboku sleduj, kde se poprvé otočí. Zapiš nejvyšší značku, kam dojel (nebo 0). Pak zkus 5 a 7.
 rows: [Start (cm), Tip (cm), Výjezd (cm)]
 variants: ["3", "5", "7"]
 reason: Z kopce míček zrychlí, výška se mění na rychlost. Do kopce se rychlost mění zpět na výšku. Tření ale kousek pohybu změní na teplo, a tak vyjede níž. Vyšel ti tip? Proto se zastaví i houpačka, když ji nikdo nestrká.
-help: Nastříhejte čtvrtku. Uvolněte podlahu a zajistěte stohy. Když míček vyjede ven, zastavte a srovnejte dráhu.
+help: Vystřihněte bočnice a čela. Uvolněte podlahu. Když míček vyjede ven, zastavte a srovnejte dráhu.
 challenges:
   child: Pusť míček třikrát z 5 cm. O kolik cm se výjezdy liší?
   teen: Změň start na 6 cm. Tipni výjezd a dvakrát ho ověř.
@@ -27,32 +29,39 @@ how: 🛠️ Postav prohnutou dráhu
 why: 💡 Pochop jízdu do kopce
 test: 🧪 Vyzkoušej tři starty
 improve: 🚀 Vylepši dráhu
-gap: Výška stohů
+gap: Výška konce dráhy
 construction:
   - [
       "Vyznač krátké střihy",
-      "Na čtvrtce 42 × 14 cm narýsuj podél obou dlouhých okrajů čáru 2 cm od kraje. Pak po každých 3 cm veď krátkou čárku od kraje k té dlouhé čáře.",
+      "Na čtvrtce 42 × 14 cm narýsuj podél obou dlouhých okrajů čáru 2 cm od kraje. Pak po každých 3 cm veď krátkou čárku od kraje k té dlouhé čáře. Další čárky přidej 2 cm od obou konců.",
     ]
   - [
-      "Nech čárky nastříhat",
-      "🧑 Popros dospělého, ať nastříhá jen krátké čárky. Každý střih končí u dlouhé čáry. Vznikne řada zoubků.",
+      "Nastříhej a ohni zoubky",
+      "Nastříhej jen krátké čárky. Každý střih končí u dlouhé čáry. Vznikne řada zoubků. Ohni je podle dlouhé čáry nahoru. Ohni i druhou řadu. Mezi řadami zůstane hladké dno široké 10 cm.",
     ]
   - [
-      "Ohni zoubky nahoru",
-      "Ohni každý zoubek podle dlouhé čáry nahoru. Ohni i druhou řadu. Mezi řadami zůstane hladké dno široké 10 cm. Dráha je hotová.",
+      "Obkresli bočnice",
+      "Nůžkami vystřihni šablonu. Je to půlka bočnice. Všechny čárky protáhni přes hranu i na její rub. Obkresli ji na karton. Převrať ji přes přerušovanou čáru a obkresli druhou půlku. K okraji oblouku přenes všechny čárky. Připiš k nim čísla 1 až 7. Stejně nakresli druhou bočnici, ta čárky nepotřebuje.",
     ]
   - [
-      "Přilep konce na stohy",
-      "Na volné podlaze postav dva stohy vysoké 8 cm, 38 cm od sebe. Polož na ně dráhu zoubky nahoru. Na každém stohu leží 2 cm dráhy. Oba konce přilep.",
+      "Nech bočnice vystřihnout",
+      "Narýsuj na karton ještě dvě čela 10 × 8 cm. 🧑 Popros dospělého, ať nůžkami vystřihne obě bočnice i obě čela.",
     ]
   - [
-      "Vytvaruj údolí",
-      "Zlehka zatlač střed dráhy dolů. Sesuň stohy k sobě, až se střed opře o podlahu. Mezi stohy bude asi 33 cm. Zoubky se nahoře trochu překryjí. To je v pořádku.",
+      "Přilep dráhu k bočnicím",
+      "Polož bočnici čísly dolů. Zvenku potři lepidlem jednu řadu zoubků. Začni v nejnižším místě oblouku a přikládej je na bočnici, ať lícují s jejím okrajem. Každý přitlač a napočítej do pěti. Konce dráhy ohni u krajních střihů do roviny. Pak stejně přilep druhou bočnici.",
     ]
   - [
-      "Vyznač výšky",
-      "Postav pravítko nulou na podlahu těsně k dráze. Najdi místo, kde je dno 1 cm vysoko, a na zoubku tam udělej čárku. Připiš číslo. Pokračuj po 1 cm až do 7 cm. Stejně označ i druhou stranu. Míček stojí u značky, když je čárka proti jeho středu.",
+      "Přilep čela",
+      "Postav dráhu na podlahu. Vsuň čelo mezi bočnice pod konec dráhy. Stojí na delší straně a dráha se o něj opírá. Přilep ho páskou k oběma bočnicím i k dráze. Totéž udělej na druhém konci. Stojí dráha sama?",
+    ]
+  - [
+      "Nauč se číst výšku",
+      "Číslo říká, jak vysoko nad podlahou je dno pod míčkem. Drž míček na dráze u značky 3 a podívej se zboku. Čárka míří na jeho střed? Tak stojí správně. Teď můžeš pokus začít.",
     ]
 checks:
-  - ["Střed visí nad podlahou", "Přisuň stohy blíž k sobě, až se střed opře o podlahu. Pak znovu změř značky."]
-  - ["Míček naráží do kraje", "Zastav pokus. Srovnej stohy rovně proti sobě a narovnej zoubky."]
+  - ["Zoubky koukají nad okraj", "Odlep je a posuň níž, ať lícují s obloukem. Jinak čísla neukážou správnou výšku."]
+  - ["Míček naráží do bočnice", "Zastav pokus. Odlep čela, srovnej bočnice přesně proti sobě a čela znovu přilep."]
+craft_title: Půlka bočnice
+craft_link: Šablona
+craft_hint: Vystřihni půlku a obkresli ji na karton. Převrať ji přes přerušovanou čáru a obkresli podruhé. Tak vznikne celá bočnice. Potřebuješ dvě.

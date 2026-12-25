@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: marble-diverter
 views:
-  preview: { position: [44, -83, 61], target: [0, 0, 6], lens: 63, size: [1440, 880] }
-  lab: { position: [45, -83, 57], target: [0, 0, 6], lens: 56, size: [1440, 690] }
-minutes: 40
+  preview: { position: [36, -72, 74], target: [3, 1, 0], lens: 68, size: [1440, 880] }
+  lab: { position: [36, -72, 74], target: [3, 1, 0], lens: 66, size: [1440, 690] }
+minutes: 35–65
 age: 7–12
 next: diameter-sorter
 difficulty: medium

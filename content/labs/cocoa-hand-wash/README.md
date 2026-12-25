@@ -23,6 +23,7 @@ Run `make model cocoa-hand-wash` from the repository root. The model checks two 
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the supplies, the explanation and step 3. Redraw the walkthrough.
 - **v1.0** — Introduce *Cocoa hand wash* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: 21.1 Cleaning with Soap, Chemistry for Changing Times, LibreTexts. <https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Chemistry_for_Changing_Times_(Hill_and_McCreary)/21%3A_Household_Chemicals/21.01%3A_Cleaning_with_Soap>. "Water alone is not able to penetrate grease or oil because they are of opposite polarity." Fetched 2026-12-24.

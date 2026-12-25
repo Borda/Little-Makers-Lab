@@ -25,6 +25,7 @@ The [geometry check](scripts/salt_ice.py) measured two 3 cm cubes with 1.95 cm m
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies. Correct the English wording of the challenges and step 4. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Click hand warmer*. Redraw the illustrations in the shared style. Revise the question, steps, supplies and explanation.
 - **v2.0** — Add family play and discovery tasks to *Melting ice with salt* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Melting ice with salt* and update the supporting notes.

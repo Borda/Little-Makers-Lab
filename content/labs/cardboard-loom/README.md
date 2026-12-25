@@ -1,31 +1,31 @@
 # 🧶 Cardboard loom
 
-What changes when the weft misses one dip? In this 30-minute estimate for ages 7–12, count the longest run of blue strands crossed on top by a single orange strand. A change to one crossing can join separate visible stretches. The hook-and-loop card in this chapter explores a different mechanism, the grip of paired surfaces.
+What changes when the weft misses one dip? In this 35–70-minute estimate for ages 7–12, build a small loom to keep, then count the longest run of blue strands crossed on top by a single orange strand. A change to one crossing can join separate visible stretches. The hook-and-loop card in this chapter explores a different mechanism, the grip of paired surfaces.
 
 ## 🧪 Family trial
 
-Use an indoor table. An adult cuts the cardboard, yarn and tape. Keep the short strands loose while handling them and put away offcuts. Stop if the tape lifts. Secure it before continuing.
+Use an indoor table. An adult cuts the box cardboard, the two bars and the 14 notches. The child cuts the yarn, tape and thin-card shuttle, marks the card, glues the bars, winds the yarn and weaves. Keep the yarn loose while handling it and put away offcuts. Wind it round the card only, never round a finger or hand.
 
-1. Position the seven blue warp strands 2 cm apart, starting 2 cm from the left edge. Tape the top ends together on the card. Straighten the strands gently and tape the bottom ends. Leave enough give to lift each strand with a fingertip.
-2. Read the row instructions and predict each maximum before weaving. Keep the same face up, the same blue spacing and three equal orange wefts. Work each row from the left and leave the rows separate.
+1. Snip the notches while the card is a single flat layer, then glue the bars 1 cm from the long edges so that every notch stays free. The first yarn end is taped behind notch 1. The yarn runs over both bars in front and passes behind the card only from one notch to the next. Pull it straight without bending the card.
+2. Read the row instructions and predict each maximum before weaving. Keep the same face up, the same blue spacing and three equal orange wefts. Work each row from the left and leave the rows separate. The shuttle carries one strand along the whole row, so its path can be checked before it is pulled through.
 3. Compare the top and bottom rows. They start the same way and differ only at the fourth strand, where the bottom row skips one dip. The middle row shows the ordinary reversal between adjacent rows. Count consecutive crossings where orange is on top, excluding the loose ends. For the oldest group, weave the bottom row again and skip two dips. Skipping the second and fourth gives a run of five, the second and sixth a run of three, so the choice changes the result.
 
-If a strand slips, have an adult snip 5 mm into the edge at its mark, tuck the end in and tape as before. The template offers the loom outline for tracing, the slits, a 16 cm shuttle of thin card that reaches past all seven strands and the three paths. The model checks the taped front runs. Slit grip and shuttle clearance need a physical trial.
+To reset, pull out the orange strands. The blue yarn stays on the loom for the next pattern. If it jumps out of a notch, push it back to the bottom and stick tape over the notch from behind. The template offers the card outline with the notches and bar lines, one bar to trace twice, the shuttle and the three paths.
 
-The family trial is pending. Check whether a child can lift the taped warp, tell which yarn is on top and count a stretch without counting the gaps. Record any help needed. No strength or durability claim follows from the count.
+The family trial is pending. Check whether the notches grip the yarn in use, whether the yarn holds the bars down before the glue is dry, whether the shuttle slides under the blue strands without help, and whether a child can tell which yarn is on top. Record any help needed and the real time. No strength or durability claim follows from the count.
 
 ## 📐 Model
 
-The [model](scripts/cardboard_loom.py) uses the [cut lengths](dimensions.yaml) and allows for yarn bending at the crossings. The card measures 16 × 10 cm. Seven 10 cm blue strands and three 16 cm orange strands are shown with an illustrative diameter of 0.3 cm. Two 15 cm tape strips follow the blue strands at the ends.
+The [model](scripts/cardboard_loom.py) uses the [cut lengths](dimensions.yaml) and allows for yarn bending at the crossings. The card measures 16 × 10 × 0.3 cm and each bar 16 × 1 × 0.3 cm. One blue yarn of 120 cm and three orange strands of 20 cm are shown with an illustrative diameter of 0.3 cm. The orange ends hang over both sides.
 
-`make model cardboard-loom` checked 2 cm between warp centres, contact at all 21 crossings and tape coverage at 14 ends. The orange strand passes above blue positions 1, 3, 5 and 7 in the top row, 2, 4 and 6 in the middle, and 1, 3, 4, 5 and 7 at the bottom. The corresponding longest runs are 1, 1 and 3 strands. The opening scene then shows two woven rows and lays the third strand in front of the card, so the picture does not give away the count. The static scene leaves yarn stretch, grip and handling untested.
+`make model cardboard-loom` checked 2 cm between the blue strands and contact at all 21 crossings. The blue yarn needs 94.4 cm through 14 notches with two taped ends of 4 cm, so about 25 cm are spare. The bars leave 0.3 cm under the blue yarn for a 0.05 cm shuttle, keep clear of the notches and leave room for three rows. The orange strand passes above blue positions 1, 3, 5 and 7 in the top row, 2, 4 and 6 in the middle, and 1, 3, 4, 5 and 7 at the bottom. The corresponding longest runs are 1, 1 and 3 strands. The opening scene shows two woven rows and the third strand on the shuttle in front of the card, so the picture does not give away the count. The static scene leaves yarn stretch, grip, glue and handling untested.
 
 ## 🧰 Supplies and sources
 
-Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover yarn and household tape. Borrow scissors, a ruler and a pencil. No purchase or local price check is recorded.
+Allow an estimated CZK 0–20 in consumed materials with a reused box, a cereal box, leftover yarn and household glue and tape. Borrow scissors, a ruler and a pencil. No purchase or local price check is recorded.
 
-- The [Utah Museum of Fine Arts rug activity](https://umfa.utah.edu/third-saturday-online/rug-weaving/) explains the alternating warp and weft. This version uses three individual lengths and taped ends to isolate a single change without a needle or notches.
-- An adult makes all cuts because stiff cardboard can be hard for a child to cut.
+- The [Utah Museum of Fine Arts rug activity](https://umfa.utah.edu/third-saturday-online/rug-weaving/) explains the alternating warp and weft. This version uses three individual lengths to isolate a single change.
+- An adult cuts the box cardboard and the notches because stiff cardboard can be hard for a child to cut.
 
 ## 🔬 Checked science
 
@@ -36,6 +36,8 @@ Allow an estimated CZK 0–20 in consumed materials with a reused box, leftover 
 - Leaving out one dip joins two visible stretches. This follows from the drawn path and the model checks it. The count of the longest run is our own measure.
 
 ## 📝 Changelog
+
+- **v5.0** — Rebuild *Cardboard loom* as a loom to keep: one blue yarn wound through 14 notches and over two raised bars, and a thin-card shuttle that carries each orange strand. Replace the loose-notch remedy, add a build step, and redraw the template and pictures. Set the time to 35–70 minutes.
 
 - **v4.0** — Add a simpler start and a link to *Fabric on the bias*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 

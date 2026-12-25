@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: paper-wing
 views:
-  preview: { position: [-14, -62, 38], target: [-1, 4, 0], scale: 64, size: [1440, 880] }
-  lab: { position: [-14, -62, 38], target: [-1, 4, 0], scale: 64, size: [1440, 760] }
-minutes: 20
+  preview: { position: [-26, -60, 30], target: [1, 4, 3], scale: 60, size: [1440, 880] }
+  lab: { position: [-26, -60, 30], target: [1, 4, 3], scale: 60, size: [1440, 760] }
+minutes: 25–50
 age: 7–12
 next: ring-plane
 difficulty: easy

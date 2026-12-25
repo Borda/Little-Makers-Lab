@@ -13,7 +13,7 @@ Use a stable indoor table, a plate or board and three clean, plump fresh pods fr
 
 An empty stalk shows where a loose pea hung, so the child can still draw its dot. When the pod pops along the other seam, the stalks lie in the middle beside the hinge. The counts still work. Replace any pod that will not open easily by hand. Put the pods away at the end and wash hands.
 
-Allow about 20 minutes for ages 4–12: about 5 minutes for choosing and guessing and 5 minutes for each pod. Dots replace written numbers, so a child of four can fill in the table. Estimated extra consumable and tool cost is CZK 0 with three pods from a family meal and a borrowed plate and pencil. A magnifier is optional. Local purchase prices, the family dissection and child trial are pending. The numbers on the two halves differ from pod to pod, so the card never promises an equal split.
+Allow about 20 minutes for ages 4–12: about 5 minutes for choosing and guessing and 5 minutes for each pod. Dots replace written numbers, so a child of four can fill in the table. The guess for the first pod goes in before opening, as empty circles in the first row, and the dots join it later. Estimated extra consumable and tool cost is CZK 0 with three pods from a family meal and a borrowed plate and pencil. A magnifier is optional. Local purchase prices, the family dissection and child trial are pending. The numbers on the two halves differ from pod to pod, so the card never promises an equal split.
 
 ## 🌱 Evidence
 
@@ -39,6 +39,7 @@ The opening shows the pods closed, so that it does not give away the answer. The
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 1. Correct the English wording of step 2. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Inside a mandarin*. Set the suggested age to 4–12 instead of 6–12. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Peas in a pod* and revise the trial instructions.
 - **v1.1** — Add a clean-pod adult step and checked seed-anatomy sources.

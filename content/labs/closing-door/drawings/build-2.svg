@@ -1,14 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>An adult cuts the opening in the lid</title>
+  <title>Glue the plan to the lid and let an adult cut the doorway</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <rect x="28" y="17" width="310" height="186" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
-  <rect x="28" y="195.56" width="310" height="7.44" rx="0" fill="#D3A36C"/>
-  <rect x="28" y="60.4" width="223.2" height="99.2" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <path d="M40.4 70.3L40.4 149.7" fill="none" stroke="#4A6273" stroke-width="2.5"/>
-  <path d="M226.4 70.3L226.4 149.7" fill="none" stroke="#4A6273" stroke-width="1.2"/>
-  <rect x="152" y="85.2" width="62" height="49.6" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-  <path d="M214.0 85.2L214.0 134.8L179.3 134.8" fill="none" stroke="#5A4333" stroke-width="5"/>
-  <g data-symbol="hands/cut" transform="translate(179.28 134.8) scale(-1.05 1.05)">
+  <rect x="24" y="48" width="250" height="150" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <rect x="74" y="108" width="150" height="90" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M84 126V180" fill="none" stroke="#4A6273" stroke-width="2.2"/>
+  <path d="M204 126V180" fill="none" stroke="#4A6273" stroke-width="1.2"/>
+  <rect x="154" y="128" width="40" height="50" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
+  <path d="M194 128V178H169" fill="none" stroke="#5A4333" stroke-width="5"/>
+  <g data-role="dimension">
+    <path d="M24 92L74 92M24 86L24 98M74 86L74 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="51" y="82" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">5 cm</text>
+  </g>
+  <g data-role="dimension">
+    <path d="M224 92L274 92M224 86L224 98M274 86L274 98" fill="none" stroke="#1C62A4" stroke-width="3"/>
+    <text data-role="measure" x="248" y="82" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">5 cm</text>
+  </g>
+  <g data-symbol="hands/cut" transform="translate(174 178) scale(-0.85 0.85)">
 <g transform="translate(-138 -44)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g transform="translate(62 12)">
 <g>
@@ -44,7 +51,9 @@
 </g>
 <!-- end hands/cut -->
   </g>
-  <g data-symbol="actions/adult" transform="translate(366 42) scale(0.9 0.9)">
+  <rect x="330" y="128" width="40" height="50" rx="0" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
+  <path d="M306 153L324 153M314.9 146.8L324 153L314.9 159.2" fill="none" stroke="#066E69" stroke-width="5"/>
+  <g data-symbol="actions/adult" transform="translate(350 42) scale(0.95 0.95)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>

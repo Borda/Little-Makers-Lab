@@ -24,6 +24,7 @@ The adult pours about 3 litres of water into the tub beforehand, stays beside th
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Funnel with an air vent*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Dry tissue under water* and revise the trial heading.
 - **v1.1** — Replace inaccessible sources for *Dry tissue under water* and update the supporting notes.

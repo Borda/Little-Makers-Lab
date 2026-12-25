@@ -1,28 +1,41 @@
 # Centimetres. Measure pitch separately along and across the slope.
-board_width: 23
-board_length: 30
-board_thickness: 0.25
-rim_height: 2
-# Walls and dividers are 4 cm strips of thin card folded in half: 2 cm stands and 2 cm lies.
-rim_thickness: 0.05
-divider_thickness: 0.05
-foot_width: 2
+# The game sits in a box lid. The first size is drawn, the second is the smallest that works, both measured inside.
+lid_inside: [22, 31]
+lid_inside_min: [21, 30]
+lid_wall: 3
+lid_card: 0.15
+# Each divider is an 8 cm square of thin card folded into a double fin with a foot on both sides.
+fin_square: 8
+fin_height: 2
+fin_foot: 2
+fin_card: 0.05
 pitch: 4.5
 cap_diameter: 2.8
 cap_height: 1.3
 cap_wall: 0.2
+# A pinned cap can shift this far from its circle.
+cap_play: 0.14
+pin_length: 2
+pin_head: 0.9
 rows: 4
-first_row: 6
 start_lead: 3
-# Right half of the paper template, measured from the centre line and down from the top edge.
-template_outline: [[1.43, 0], [1.43, 5.28], [8.25, 18.9], [8.25, 21.05]]
-bin_start: 22
-# Common marbles measure 1 to 1.5 cm. The larger one sets the openings.
-ball_diameter: 1.5
+# The square against the lower wall sets where the template ends. The last row stands this far above that edge.
+last_row: 2.5
+# Right half of the paper template, measured from the centre line and up from its lower edge.
+template_outline: [[8.25, 0], [8.25, 3.1], [1.43, 16.72], [1.43, 20.5]]
+# The larger marble sets the openings.
+ball_diameter: 1.4
 ball_smallest: 1
 book_height: 4
-# Optional standing board. The face is another board_width × board_length card leaning on two fins.
+# Optional standing board. The face is a board_width × board_length card leaning on two fins.
+# Its side walls are 4 cm strips of thin card folded in half: 2 cm stands and 2 cm lies.
 # Distances on the face are measured down from its top edge.
+board_width: 23
+board_length: 30
+board_thickness: 0.25
+rim_height: 2
+rim_thickness: 0.05
+divider_thickness: 0.05
 fin_legs: [15, 26]
 toothpick_length: 6.5
 toothpick_diameter: 0.2

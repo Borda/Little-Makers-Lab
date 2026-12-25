@@ -1,16 +1,30 @@
-# Centimetres. Each route has the same two straight sections.
-board_width: 26
-board_depth: 24
-board_thickness: 0.1
-support_height: 5
-support_depth: 5
+# Centimetres. Inner size of the lid and height of the box, an ordinary adult shoebox.
+lid_width: 30
+lid_depth: 18
+lid_wall: 2.5
+card_thickness: 0.1
+lid_play: 0.2
+box_height: 11
+# The smallest box the supplies allow.
+least_box: [28, 17, 10]
+window_margin: 3
+window_depth: 8
+sheet_width: 26
+sheet_depth: 15
+sheet_thickness: 0.01
+sheet_front: 1
+# Each route has the same two straight sections, measured from the lower left corner of the sheet.
 route_widths: [2, 3, 4]
-route_starts: [-9, -1, 7]
-start_y: -4
-turn_y: 2
+route_starts: [4, 12, 20]
+start_y: 4
+turn_y: 10
 run_x: 3
 clip_length: 3
 clip_width: 0.85
 wire_diameter: 0.08
 magnet_diameter: 4
 magnet_height: 1.4
+roll_diameter: 4.5
+roll_length: 7
+tab_length: 1.5
+finger_room: 1.5

@@ -18,6 +18,7 @@ The model placed three separate 3 × 1.45 × 1.45 cm chalk pieces inside the 15 
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies. Correct the English wording of the adult help and the challenges.
 - **v3.0** — Add a simpler start and a link to *A river in a baking tray*. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *How pebbles round* and revise the trial instructions.
 - **v1.1** — Reword the chalk steps and add checked-science sources on rounding and chalk safety.

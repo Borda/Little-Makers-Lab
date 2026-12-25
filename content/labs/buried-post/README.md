@@ -21,6 +21,7 @@ Run `make model buried-post` from the repository root. The model checks that the
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Post in the sand* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Texas Transportation Institute, Research Report 405-1](https://library.ctr.utexas.edu/hostedPDFs/tti/405-1.pdf), printed page 2: "the distribution of soil resistance along the pile was simulated by Broms". Fetched 2026-12-24.

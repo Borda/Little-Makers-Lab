@@ -1,17 +1,25 @@
 # Centimetres except water, in millilitres. The hinge is the lower rear edge of the bed.
-box: [20, 8, 12]
-bed: [15, 10, 0.3]
+box: [16, 8, 12]
+# Low box with one short wall folded down as the hinge: length, width, wall height and card thickness.
+bed: [15, 10, 2, 0.1]
 overhang: 2.5
-cab: [4, 8, 5]
-cab_gap: 0.5
-cap_radius: 1.5
-cap_places: [1.8, 17]
+# Rinsed one litre drink carton standing at the front end of the box.
+cab: [6.4, 9.4, 16.5]
+# Printed strip with one large and two side windows, then the strip with the lamps.
+windows: [9.4, 3.7, 4]
+lamps: [9.4, 1.5]
+cap: [1.9, 1.2]
+cap_places: [2.4, 19.2]
+# Tape under the box and the carton reaches this far up the sides.
+splash: 1
 tray: [40, 28]
-# Upright scale: radius of its rim, width, height above zero, taped flap and card thickness.
-scale: [10, 10.8, 8, 2.5, 0.3]
+# Upright scale: radius of its rim, width, height above zero, glued flap and card thickness.
+scale: [10, 10.8, 8, 2.5, 0.1]
 # Distance of B from the rear edge in the test and in the challenge.
 mount: 5
 challenge_mount: 9
+# Double holder: glued field in the middle, side, front, end flap, height and card thickness.
+holder: [2, 1.9, 1.8, 0.9, 3, 0.1]
 # Both 10 ml syringes, heights from the end of the tip.
 bore: 1.5
 barrel_wall: 0.1
@@ -19,6 +27,7 @@ tip_od: 0.42
 barrel_base: 0.95
 barrel_zero: 1.25
 barrel_top: 7.55
+wings: [2.5, 0.2]
 shaft: 6.6
 pad: [0.92, 0.2]
 tube_id: 0.4

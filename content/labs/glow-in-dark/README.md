@@ -19,6 +19,7 @@ The model uses a 24 × 16 × 8 cm box. It checks that a 5 × 6 cm flap covers on
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the troubleshooting, step 2 and building steps 5 and 6. Correct the English wording of the challenges.
 - **v3.0** — Add a simpler start and a link to *Colour filters*. Set the time to 25 minutes instead of 15. Redraw the illustrations in the shared style. Add a picture guide of 7 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Glow in the dark* and revise the trial instructions.
 - **v1.0** — Introduce *Glow in the dark* as a Czech and English activity card with illustrations, a checked 3D model.

@@ -21,6 +21,7 @@ Follow the first coloured trail from a melting cube. Compare cold tap, room-temp
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the adult help. Correct the English wording of the table. Redraw the walkthrough and building pictures 3 and 4.
 - **v3.0** — Add a simpler start and a link to *Lukewarm and cold mix*. Redraw the illustrations in the shared style. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Coloured water flow* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Currents in coloured water* and update the supporting notes.

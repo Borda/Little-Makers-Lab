@@ -1,6 +1,7 @@
 """Assemble the folded wedge beneath the edge of a pocket book.
 
-Purpose: Check the contact and lift at the three marked insertion distances and at the optional intermediate distance.
+Purpose: Check the two inner ribs, the contact and the lift at the three marked insertion distances and at the optional
+    intermediate distance.
 Scope: Read centimetres from the isolated lab's out/geometry.json and model the tabletop assembly. The outer card surfaces
     are ideal folds, and the static poses do not predict friction, buckling, or compression under the book.
 Usage: Run make model cardboard-wedge or make render cardboard-wedge from the repository root.
@@ -58,6 +59,40 @@ def _wedge(d, run, height):
         )
         mark.parent = wedge
     return wedge
+
+
+def _ribs(d, wedge, run, height):
+    """Stand two folded card ribs on the lower panel and check that they hold up the slope."""
+    panel, sheet, side = d["panel_length"], d["card_thickness"], d["rib_side"]
+    back = -(panel - d["rib_setback"])
+    front = back + side
+    tall, low = d["rib_tall"], d["rib_low"]
+    slope = height / run
+    for name, x, rib in (("tall", back, tall), ("low", front, low)):
+        # The slope card hangs below its outer face and the rib stands on the lower card.
+        room = -x * slope - sheet * sqrt(1 + slope**2) - sheet
+        if not 0 <= room - rib <= 0.06:
+            raise ValueError(f"The {name} rib end leaves {room - rib:.3f} cm below the slope")
+        print(f"Rib fit verified: {name} end {rib * 10:g} mm high, {(room - rib) * 10:.2f} mm below the slope")
+    # The heel leans towards the tip, so compare it at the top of the rib.
+    if front >= 0 or back <= -panel + tall * (panel - run) / height:
+        raise ValueError("The ribs must stay clear of the taped tip and the heel")
+    wide_low, wide_tall = side / 2 - low, side / 2 - tall
+    places = [side_of * (d["width"] / 2 - d["rib_edge"]) for side_of in (-1, 1)]
+    if max(places) + wide_low >= d["width"] / 2 or 2 * max(places) <= 2 * wide_low:
+        raise ValueError("The glued feet must lie on the card without overlapping")
+    if max(places) >= d["book_width"] / 2:
+        raise ValueError("Both ribs must stand under the book")
+    card = material("Pale rib carton", (0.80, 0.70, 0.52), (8, 8, 8), 0.013)
+    for y in places:
+        corners = [(back, y, sheet), (front, y, sheet), (front, y, sheet + low), (back, y, sheet + tall)]
+        ends = ((back, wide_tall), (front, wide_low))
+        feet = [(x, y + turn * wide, 2 * sheet) for turn in (-1, 1) for x, wide in ends]
+        rib = _panel_mesh("Folded rib", corners + feet, [(0, 1, 2, 3), (0, 1, 5, 4), (0, 1, 7, 6)], card)
+        fold = rib.modifiers.new("Two card layers", "SOLIDIFY")
+        fold.thickness = 2 * sheet
+        fold.offset = 0
+        rib.parent = wedge
 
 
 def _book(d):
@@ -145,6 +180,7 @@ def assemble() -> None:
     run = panel - end**2 / (2 * panel)
     height = sqrt(panel**2 - run**2)
     wedge = _wedge(d, run, height)
+    _ribs(d, wedge, run, height)
     lower = _book(d)
     _trials(d, wedge, lower, run, height)
     _ruler(d, wedge.location.x - d["insertions"][1] * run / panel)
@@ -153,3 +189,5 @@ def assemble() -> None:
     target = Vector((0, 0, 1))
     light((-24, -18, 30), target, 12500, 25)
     light((25, 16, 23), target, 6000, 27)
+    # Reach into the open side so that the ribs show.
+    light((-10, -34, 5), Vector((-9, -4, 1)), 1500, 10)

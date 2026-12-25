@@ -20,7 +20,7 @@ reason: Slabší baterie tlačí proud do motorku slaběji. Motorek i kola se to
 help: Hotové auto do 3 V, bez zásuvky. Baterie měňte naráz, nemíchejte je. Vodiče neměňte. Stop při vadě či zahřátí.
 challenges:
   child: O kolik sekund se liší dvě jízdy s novými bateriemi? Čím to může být?
-  teen: Nech v autě slabší baterie. Zdvojnásob dráhu. Tipni čas, změř ho a porovnej s jízdou 3.
+  teen: Nech v autě slabší baterie. Zdvojnásob nebo rozpůl dráhu. Tipni čas, změř ho a porovnej s jízdou 3.
 easier: Mladší pomocník sedí u cíle a mávne, když příď přejede čáru.
 next: Motorek točil koly. Teď kola obleč do pásu.
 how: 🛠️ Připrav závod
@@ -51,8 +51,11 @@ construction:
     ]
   - [
       "Zastav stopky",
-      "Jdi vedle auta a dál sleduj příď. Dotkne se druhé pásky? Ťukni na tlačítko. Chyť auto shora, dál od kol, a vypni ho. Zapiš čas.",
+      "Jdi vedle auta a dál sleduj příď. Dotkne se druhé pásky? Ťukni na tlačítko. Chyť auto shora, dál od kol, a vypni ho. Zapiš čas. Trvala první jízda méně než 6 sekund? Prodluž dráhu podle rady dole.",
     ]
 checks:
   - ["Auto zatáčí mimo dráhu", "Vypni ho a postav znovu, ať příď míří rovně k cíli. Zatáčí dál? Vyber jiné auto."]
-  - ["Auto je v cíli za chvilku", "Trvá jízda méně než 3 sekundy? Nalep cíl 2 m od startu. Změř znovu všechny jízdy."]
+  - [
+      "Auto je v cíli za chvilku",
+      "Trvá jízda méně než 6 sekund? Rozdíl se ztratí. Posouvej cíl po 1 m, až bude delší. Za cílem nech volný metr. Změř znovu všechny jízdy.",
+    ]

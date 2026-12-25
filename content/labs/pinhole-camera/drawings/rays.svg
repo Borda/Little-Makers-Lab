@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130" stroke-linecap="round" stroke-linejoin="round">
   <title>Seen from the side, light from a high torch crosses in the hole and lands low</title>
-  <path d="M260 2V60M260 70V128" fill="none" stroke="#153449" stroke-width="9" stroke-linecap="butt"/>
-  <rect x="410" y="2" width="9" height="126" rx="0" fill="#FFFDF6" stroke="#4A6273" stroke-width="2"/>
-  <path d="M112 115L408 15" fill="none" stroke="#1C62A4" stroke-width="4.5"/>
-  <path d="M333 40.34L345 36.28M332.5 32.76L345 36.28L337.2 46.67" fill="none" stroke="#1C62A4" stroke-width="4.5"/>
-  <g data-symbol="supplies/torch" transform="translate(92.46 115) rotate(45) scale(0.66 0.66)">
+  <path d="M300 22.4H474.0V107.6H300" fill="#C3E3F7" stroke="#1F4E86" stroke-width="4"/>
+  <path d="M300 22.4V60M300 70V107.6" fill="none" stroke="#153449" stroke-width="9" stroke-linecap="butt"/>
+  <rect x="414" y="17.88" width="7" height="88.16" rx="0" fill="#FFFDF6" stroke="#4A6273" stroke-width="2"/>
+  <path d="M78.0 103.0L414.0 46.0" fill="none" stroke="#1C62A4" stroke-width="4.2"/>
+  <path d="M174.9 86.56L188.9 84.19M178 79.17L188.9 84.19L180.2 92.53" fill="none" stroke="#1C62A4" stroke-width="4.2"/>
+  <g data-symbol="supplies/torch" transform="translate(58.92 103) rotate(45) scale(0.72 0.72)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <g transform="rotate(-45 32 32)">
 <path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
@@ -19,9 +20,10 @@
 </g>
 <!-- end supplies/torch -->
   </g>
-  <circle cx="408" cy="15" r="8" fill="#1C62A4" stroke="#FFFFFF" stroke-width="2"/>
-  <path d="M112.0 65.0L124.8 65.0M133.8 65.0L146.6 65.0M155.6 65.0L168.4 65.0M177.4 65.0L190.1 65.0M199.1 65.0L211.9 65.0M220.9 65.0L233.7 65.0M242.7 65.0L255.5 65.0M264.5 65.0L277.3 65.0M286.3 65.0L299.1 65.0M308.1 65.0L320.9 65.0M329.9 65.0L342.6 65.0M351.6 65.0L364.4 65.0M373.4 65.0L386.2 65.0M395.2 65.0L408.0 65.0" fill="none" stroke="#066E69" stroke-width="4.5" stroke-linecap="butt"/>
-  <g data-symbol="supplies/torch" transform="translate(92.46 65) rotate(45) scale(0.66 0.66)">
+  <circle cx="414" cy="46" r="7" fill="#1C62A4" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M78.00 65.00L90.73 65.00M99.55 65.00L112.29 65.00M121.10 65.00L133.84 65.00M142.65 65.00L155.39 65.00M164.20 65.00L176.94 65.00M185.76 65.00L198.49 65.00M207.31 65.00L220.04 65.00M228.86 65.00L241.59 65.00M250.41 65.00L263.14 65.00M271.96 65.00L284.69 65.00M293.51 65.00L306.24 65.00M315.06 65.00L327.80 65.00M336.61 65.00L349.35 65.00M358.16 65.00L370.90 65.00M379.71 65.00L392.45 65.00M401.27 65.00L414.00 65.00" fill="none" stroke="#066E69" stroke-width="4.2" stroke-linecap="butt"/>
+  <path d="M174.9 65L188.9 65M179 58.22L188.9 65L179 71.78" fill="none" stroke="#066E69" stroke-width="4.2"/>
+  <g data-symbol="supplies/torch" transform="translate(58.92 65) rotate(45) scale(0.72 0.72)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <g transform="rotate(-45 32 32)">
 <path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
@@ -36,10 +38,10 @@
 </g>
 <!-- end supplies/torch -->
   </g>
-  <circle cx="408" cy="65" r="8" fill="#066E69" stroke="#FFFFFF" stroke-width="2"/>
-  <path d="M112 15L408 115" fill="none" stroke="#C14D10" stroke-width="4.5"/>
-  <path d="M333 89.66L345 93.72M337.2 83.33L345 93.72L332.5 97.24" fill="none" stroke="#C14D10" stroke-width="4.5"/>
-  <g data-symbol="supplies/torch" transform="translate(92.46 15) rotate(45) scale(0.66 0.66)">
+  <circle cx="414" cy="65" r="7" fill="#066E69" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M78.0 27.0L414.0 84.0" fill="none" stroke="#C14D10" stroke-width="4.2"/>
+  <path d="M174.9 43.44L188.9 45.81M180.2 37.47L188.9 45.81L178 50.83" fill="none" stroke="#C14D10" stroke-width="4.2"/>
+  <g data-symbol="supplies/torch" transform="translate(58.92 27) rotate(45) scale(0.72 0.72)">
 <g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
 <g transform="rotate(-45 32 32)">
 <path d="M7 23H32V41H7Q2 41 2 36V28Q2 23 7 23Z" fill="#FAC151" stroke="#8A5A12"/>
@@ -54,5 +56,5 @@
 </g>
 <!-- end supplies/torch -->
   </g>
-  <circle cx="408" cy="115" r="8" fill="#C14D10" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="414" cy="84" r="7" fill="#C14D10" stroke="#FFFFFF" stroke-width="2"/>
 </svg>

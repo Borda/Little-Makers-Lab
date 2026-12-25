@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: model-lighting
 views:
-  preview: { position: [-0.8, -10, 32], target: [0, 0, 0], scale: 30, size: [1440, 890] }
+  preview: { position: [-0.8, -10, 32], target: [0, 0, 0], scale: 27, size: [1440, 890] }
   lab: { position: [-0.5, -9, 32], target: [0, 0, 0], scale: 32, size: [1440, 754] }
-minutes: 30
+minutes: 40–65
 age: 7–12
 next: one-way-lights
 difficulty: easy
@@ -15,3 +15,5 @@ comparison: drawings/switches.svg
 troubleshooting:
   - { image: drawings/fault-1.svg }
   - { image: drawings/fault-2.svg }
+  - { image: drawings/fault-3.svg }
+  - { image: drawings/fault-4.svg }

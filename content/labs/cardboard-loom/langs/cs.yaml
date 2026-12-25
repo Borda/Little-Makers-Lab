@@ -1,30 +1,31 @@
 title: Tkalcovský stav
 question: 🔮 Odhadni – Oranžová nit jednou nepodjede modrou. Přes kolik modrých vede v kuse?
 materials:
-  - item: 📦 1 karton
-    detail: 16 × 10 cm
-    alternative: z krabice
+  - item: 📦 Karton
+    detail: 16 × 10 cm, 2 lišty 16 × 1 cm
+  - item: 📦 Tenký karton od cereálií
+    detail: 16 × 1,2 cm
   - item: 🧶 Příze
-    detail: modrá 7× 10 cm, oranžová 3× 16 cm
-  - item: 🟨 2 proužky pásky
-    detail: po 15 cm
+    detail: modrá 120 cm, oranžová 3× 20 cm
+  - item: 🟨 2 kousky pásky
+    detail: po 3 cm
 tools:
-  - item: ✂️ Jedny nůžky pro dospělého
+  - item: ✂️ Nůžky a 🟩 lepidlo
   - item: 📏 1 pravítko
   - item: ✏️ 1 tužka
 steps:
-  - 🧑 Odměř díly. Dospělý je nastříhá.
-  - 🟨 Nahoře i dole udělej 7 značek po 2 cm. Polož na ně modré nitě. Přelep konce páskou.
+  - 🧑 Dospělý vystřihne karton a lišty. Po 2 cm udělá 7 zářezů nahoře i dole. Ty stříháš zbytek.
+  - 🟩 Přilep lišty. Natáhni přes ně modrou přízi od zářezu k zářezu.
   - Zapiš tři tipy. Proplétej zleva. V 1. řadě začni vrchem a střídej vrch a spodek. Druhou začni spodem. Třetí veď jako první, jen 4. modrou přejdi vrchem.
   - ✅ Najdi v každé řadě nejdelší úsek oranžové nahoře. Spočítej pod ním modré nitě. Sedí tip? Kterou řadu dáš na vlajku?
 rows: [Řada, Můj tip, Počet nití]
 variants: ["1", "2", "3"]
 reason: V 1. řadě oranžová podjede 4. modrou nit, a tak se úsek přeruší. Ve 3. řadě zůstane nahoře, proto se dva krátké úseky spojí. Na džínách kreslí přeskočené nitě šikmé čáry.
-help: Nastříhejte díly podle značek. Nůžky potom ukliďte.
+help: Vystřihněte karton a 2 lišty. Nastřihněte 14 zářezů. Zbytek zvládne dítě.
 challenges:
   child: O kolik modrých nití se liší nejdelší úsek v 1. a ve 3. řadě?
   teen: Vytáhni 3. řadu. Utkej ji znovu a vynech dva spodní průchody. Které vybereš? Tipni nejdelší úsek a spočítej ho.
-easier: Utkej jen první dvě řady. Ukaž modré nitě, pod které se oranžová schovala.
+easier: Utkej dvě řady jen prsty. Ukaž modré nitě, pod které se oranžová schovala.
 next: Utkáno? Teď zatáhni za látku šikmo a sleduj, co udělají rovné nitě.
 how: 🛠️ Postav stav a proplétej
 why: 💡 Pochop vzor
@@ -33,39 +34,40 @@ improve: 🚀 Vylepši vzor
 gap: Rozestup modrých nití
 construction:
   - [
-      "Odměř díly",
-      "Vyznač délky podle obrázku: 7 modrých a 3 oranžové nitě, 2 pásky a karton. 🧑 Dospělý vše nastříhá. Srovnej nitě podle barvy.",
+      "Připrav díly",
+      "Odměř díly podle obrázku. 🧑 Dospělý vystřihne z krabice velký karton a 2 lišty. Ty nastříhej přízi, pásku a člunek z tenkého kartonu. Do rovného konce člunku střihni zářez 1 cm.",
     ]
   - [
       "Udělej značky",
       "Polož karton delší stranou k sobě. Přilož pravítko od levého kraje. Udělej značku po každých 2 cm, poslední na 14 cm. Totéž udělej na spodním okraji. Napočítáš nahoře i dole 7 značek?",
     ]
   - [
-      "Přilep horní konce",
-      "Polož na každou horní značku konec jedné modré nitě. Polož přes ně pásku podél okraje. Přejeď po ní prstem zleva doprava. Drží všech 7 nití?",
+      "Nastřihni zářezy",
+      "🧑 Dospělý střihne nůžkami 5 mm hluboko do každé značky. Zatlač do jednoho zářezu kousek příze. Drží sama? Zase ji vytáhni.",
     ]
   - [
-      "Přilep dolní konce",
-      "Narovnej každou modrou nit k její dolní značce. Nenapínej ji silou. Přilep konce druhou páskou. Zvedni jednu nit uprostřed. Oranžová se pod ni musí vejít.",
+      "Přilep lišty",
+      "Nakresli čáru 1 cm od horního i od dolního okraje. Natři lištu lepidlem a polož ji k čáře, dál od okraje. Tiskni ji a napočítej do 20. Přilep i druhou. Zůstaly všechny zářezy volné?",
+    ]
+  - [
+      "Natáhni modrou přízi",
+      "Otoč karton jako list v knize, lištami dolů. Konec příze přilep nahoře vpravo. Druhý konec protáhni zářezem 1 a otoč karton zpátky. Veď přízi přes lišty dolů, vzadu k dalšímu zářezu a zase nahoru. Konec přilep vzadu. Vidíš vpředu 7 nití?",
     ]
   - [
       "Utkej 1. řadu",
-      "Začni vlevo. Oranžovou nit polož přes 1. modrou. Druhou modrou nadzvedni a protáhni oranžovou pod ní. Dál střídej vrch a spodek až k pravému kraji.",
+      "Zasuň konec oranžové nitě do zářezu člunku. Veď špičku zleva přes 1. modrou nit a pod 2. Dál střídej vrch a spodek. Vytáhni člunek vpravo a nit z něj sundej. Konce nech viset.",
     ]
   - [
       "Utkej 2. řadu",
-      "Vezmi další oranžovou nit. Teď začni opačně: protáhni ji pod 1. modrou a přejdi přes 2. modrou. Zase střídej až k pravému kraji.",
+      "Dej do člunku další oranžovou nit. Teď začni opačně: podjeď 1. modrou a přejdi přes 2. modrou. Zase střídej až k pravému kraji.",
     ]
   - [
       "Utkej 3. řadu",
-      "Začni vrchem jako v 1. řadě. U 4. modré nitě spodní průchod vynech a přejdi ji vrchem. Přes 5. jdi také vrchem, pod 6. spodem a přes 7. vrchem.",
+      "Začni vrchem jako v 1. řadě. U 4. modré nitě spodní průchod vynech a přejdi ji vrchem. Přes 5. jdi také vrchem, pod 6. spodem a přes 7. vrchem. Stav si nech. Řady vytáhneš a utkáš nový vzor.",
     ]
 checks:
-  - [
-      "Nit vyklouzla",
-      "Vrať konec na značku a přitiskni pásku. Klouže dál? Dospělý střihne na značce zářez 5 mm. Zasuň do něj konec a přelep ho.",
-    ]
+  - ["Příze vyskočila ze zářezu", "Zatlač ji zpátky až na dno zářezu. Vyskočí znovu? Přelep zářez vzadu kouskem pásky."]
   - ["Dvě řady jsou stejné", "Vytáhni spodní oranžovou nit. Začni znovu, tentokrát pod 1. modrou nití."]
-craft_title: Stav, člunek a vzory
+craft_title: Stav, lišta, člunek a vzory
 craft_link: Šablona
-craft_hint: Dospělý díly vystřihne. Obkresli velký obdélník i se značkami na karton. Člunek obkresli na krabičku od čaje. Zachyť oranžovou nit ve štěrbině a veď špičku zleva podle vzoru 1, 2 nebo 3. Červené zářezy střihne dospělý, jen když nitě kloužou.
+craft_hint: Vystřihni díly ze šablony. Velký obdélník a lištu obkresli na karton z krabice, lištu dvakrát. Ke každé červené čárce udělej na karton značku. Člunek obkresli na tenký karton. Modré čáry ukazují, kam přijdou lišty. Vzory 1, 2 a 3 si polož vedle stavu.

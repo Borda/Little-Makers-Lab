@@ -1,24 +1,25 @@
 title: Děrná čtecí karta
 question: 🔮 Odhadni – Co se stane s tajným kódem z děr, když kartu otočíš naruby?
 materials:
-  - item: 📄 Neprůsvitná čtvrtka
-    detail: na kartu 9 × 15 cm a čtečku 11 × 3 cm
-    alternative: krabice od cereálií
-  - item: 📄 Papír na kód
+  - item: 📦 Krabice od cereálií
+    detail: na kartu 9 × 15 cm a dva díly 12 × 14 cm
+    alternative: neprůsvitná čtvrtka
+  - item: 📦 Vlnitá lepenka
+    detail: na podstavec 14 × 8 cm a dvě lišty 14 mm × 12 cm
 tools:
-  - item: 📏 Pravítko a tužka
-  - item: ✂️ Nůžky
+  - item: 📏 Pravítko, tužka a 📄 papír na kód
+  - item: ✂️ Nůžky, 🟩 lepicí tyčinka
   - item: 🔪 Nůž a podložka pro dospělého
 steps:
-  - 📏 Vystřihni kartu i čtečku. Narýsuj políčka 3 × 3 cm.
-  - V políčkách vybarvi čtverečky na díry. 🧑 Dospělý je vyřízne. Ohni konce čtečky za kartu.
-  - Drž kartu čarami směrem k tobě proti světlé stěně, nikdy proti slunci. Čti řady shora. Zleva piš na papír 1 za světlo, 0 za plnou kartu.
+  - 📏 Vystřihni díly. Na kartu a přední díl narýsuj políčka 3 × 3 cm.
+  - V políčkách vybarvi čtverečky na díry. 🧑 Dospělý je vyřízne. Slep čtečku.
+  - Postav ji před světlou stěnu, nikdy proti slunci. Dívej se okénky rovně. Zasuň kartu čarami k tobě až dolů, je to řada 1. Povytahuj ji po políčku. Zleva piš na papír 1 za světlo, 0 za plnou kartu.
   - ✅ Do tabulky napiš tip pro kartu naruby. Vytáhni ji, otoč jako list v knize, zasuň a přečti řady 1, 2 a 3.
 rows: [Karta naruby, Můj tip, Vidím]
 variants: [Řada 1, Řada 2, Řada 3]
 reason: Otvorem projde světlo, proto píšeš 1. Plná karta světlo zastaví, proto píšeš 0. Otočením přejde levý kraj doprava, a tak čteš řadu pozpátku. Vyšel ti tip? Otoč dlaň, palec také změní stranu. Díry v kartách četly i staré počítací stroje.
-help: Vyřízněte čtverečky 1 × 1 cm na podložce. Hned ukliďte nůž. Kartou nemiřte na slunce.
-easier: Mladší pomocník hlásí u každého okénka „svítí“, nebo „nesvítí“.
+help: Vyřízněte čtverečky 1 × 1 cm na podložce. Hned ukliďte nůž. Čtečkou nemiřte na slunce.
+easier: Zkus to bez lepení. Přilož na kartu jen přední díl a hlas „svítí“, nebo „nesvítí“.
 next: Díry už číst umíš. Teď z čísel vykresli celý obrázek!
 challenges:
   child: "Porovnej kód na papíru s tabulkou. Kolik číslic se změnilo v každé řadě?"
@@ -30,21 +31,29 @@ improve: 🚀 Vylepši kód
 gap: Jedno políčko
 construction:
   - [
+      "Vystřihni díly",
+      "Díly si nejdřív narýsuj. Z krabice vystřihni kartu 9 × 15 cm a přední a zadní díl čtečky, oba široké 12 cm a vysoké 14 cm. Z vlnité lepenky vystřihni podstavec 14 × 8 cm a dvě lišty 14 mm × 12 cm.",
+    ]
+  - [
       "Narýsuj políčka",
-      "Narýsuj a vystřihni kartu 9 × 15 cm a čtečku 11 × 3 cm. Na kartě nech nahoře i dole 3 cm, na čtečce 1 cm na obou koncích. Mezi nimi narýsuj políčka 3 × 3 cm, na kartě devět a na čtečce tři.",
+      "Na kartě nech nahoře i dole 3 cm. Mezi nimi narýsuj devět políček 3 × 3 cm. Na předním dílu narýsuj nahoře tři, 15 mm od krajů. Pod ně nakresli slunce s 1 a měsíc s 0. Ze zadního dílu vystřihni nahoře uprostřed výřez 8 × 3 cm. Na oba díly narýsuj čáru ohybu 2 cm od dolního kraje.",
     ]
   - [
       "Vyber si kód",
-      "Doprostřed políčka patří čtvereček 1 × 1 cm. Na čtečce vybarvi tři. Na kartě vybarvi v každé řadě jeden nebo dva, v řadě 3 právě na jednom kraji. 🧑 Dospělý čtverečky vyřízne a uklidí nůž.",
+      "Doprostřed políčka patří čtvereček 1 × 1 cm. Na předním dílu vybarvi tři. Na kartě vybarvi v každé řadě jeden nebo dva, v řadě 3 právě na jednom kraji. 🧑 Dospělý čtverečky vyřízne a uklidí nůž.",
     ]
   - [
-      "Ohni čtečku",
-      "Polož kartu čarami nahoru. Přes prostřední řadu polož čtečku, také čarami nahoru. Srovnej čáry. Oba konce čtečky ohni za kartu, nesmí zakrýt díry. U krajů nech 1 mm vůli, aby karta klouzala.",
+      "Přilep lišty",
+      "Polož přední díl čarami dolů. Natři lišty lepidlem. Přilep je k levému a pravému kraji, nahoře zarovnané. Dolní 2 cm zůstanou volné. Mezi lišty polož kartu. Na každé straně má mít 1 mm vůli, jinak lištu hned posuň. Kartu vyndej.",
     ]
   - [
-      "Zkus posun",
-      "Drž ohyb čtečky a kraj karty. Posuň kartu dolů k řadě 1, ta je nahoře. Zastav, když vidíš v okénku celou díru. Stejně zastavuj u všech řad, i naruby.",
+      "Přilep zadní díl",
+      "Natři lepidlem horní stranu obou lišt. Přilep na ně zadní díl čárou nahoru a výřezem k okénkům. ⏳ Přitiskni ho na minutu. Dolní kraje obou dílů ohni podle čar ven, každý na jinou stranu.",
+    ]
+  - [
+      "Postav čtečku",
+      "Natři ohnuté kraje zespodu lepidlem a přilep je doprostřed podstavce. ⏳ Drž minutu. Zasuň kartu, až se opře o podstavec. V okénkách je řada 1. Povytáhni ji o políčko, je tam řada 2. Pak řada 3. Zastav vždy, když vidíš celou díru.",
     ]
 checks:
-  - ["Karta drhne a prohýbá se", "Ohni konce čtečky o 1 mm dál od karty."]
+  - ["Karta drhne a prohýbá se", "Odstřihni z boku karty proužek 1 mm."]
   - ["V okénku vidíš jen kus díry", "Posuň kartu, až uvidíš celou díru."]

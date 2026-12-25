@@ -33,6 +33,7 @@ The [model](scripts/floating_seeds.py) uses the [illustrative dimensions](dimens
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Sprouting bean jar*. Set the suggested age to 4–12 instead of 6–12. Set the time to 20 minutes instead of 25. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Floating seeds* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Floating seeds* and update the supporting notes.

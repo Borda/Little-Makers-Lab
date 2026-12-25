@@ -3,7 +3,7 @@ question: 🔮 Predict – The Sun has set. Which cools first, water or sand?
 materials:
   - item: 🏖️ 100 g dry sand
   - item: 💧 1 litre lukewarm water
-    detail: 38 °C, in a jug
+    detail: 38 °C, in a jug, another litre each for a change and the challenge
   - item: 🧦 Pair of matching socks
     detail: for the challenge
 tools:
@@ -42,7 +42,7 @@ construction:
     ]
   - [
       "Match the temperatures",
-      "⏳ Every 2 min, stir the sand with a dry teaspoon. Hold the probe tip in the middle of the sand until the number stops changing. Wipe the probe, measure the water the same way and put both lids back. Finish when the readings are within 1 °C. Still not there after 15 min? An adult changes the water in the bowl.",
+      "⏳ Every 2 min, stir the sand with a dry teaspoon. Hold the probe tip in the middle of the sand until the number stops changing. Wipe the probe, measure the water the same way and put both lids back. Finish when the readings are within 1 °C. Still not there after 15 min? An adult changes the water in the bowl for fresh 38 °C water.",
     ]
   - [
       "Measure the cooling",

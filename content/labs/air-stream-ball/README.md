@@ -15,6 +15,7 @@ The Blender model checks the ball over the box at three positions: upright, 14.0
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the challenges. Redraw the walkthrough and building picture 5.
 - **v3.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v3.0** — Add a simpler start and a link to *Swirling air behind an obstacle*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Ball in an air stream* and revise the construction steps.

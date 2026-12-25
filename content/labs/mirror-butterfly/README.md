@@ -39,6 +39,7 @@ Reuse a postcard, pencils and a full tea box, and borrow a flat shatterproof sch
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Spoon mirror*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Mirror symmetry* and revise the trial instructions.
 - Source the broken-glass precaution.

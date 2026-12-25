@@ -1,50 +1,63 @@
 title: Sluneční hodiny
 question: 🔮 Odhadni – Jak daleko se za půl hodiny posune špička stínu?
 materials:
+  - item: 📦 1 krabice od bot s víkem
+    detail: asi 33 × 22 cm
   - item: 📄 1 list papíru A4
-  - item: ✏️ 1 krátká tužka
-    detail: asi 8 cm
-  - item: 🟤 1 kulička plastelíny
-    detail: asi 3 cm
-  - item: 🟨 2 proužky pásky
-    detail: asi 4 cm
+  - item: ✏️ 1 ořezaná tužka
+    detail: asi 11 cm
+  - item: 🟤 Plastelína a 🟨 6 proužků pásky
+    detail: 4 cm
 tools:
+  - item: ✂️ 1 nůžky
   - item: 🖊️ 1 tenký fix
   - item: 📏 1 pravítko s milimetry
   - item: 🕒 1 budík
     alternative: minutka
 steps:
-  - 🧑 S dospělým najdi stůl, kam bude 40 minut svítit slunce. Nikdy se do něj nedívej! Přimáčkni plastelínu u kratšího okraje papíru. Zapíchni do ní tužku špičkou dolů.
-  - Otoč papír, ať se na něj vejde celý stín. 🟨 Přilep kratší okraje ke stolu.
-  - Obkresli stín, špičku označ tečkou 0 a spusť budík. Kam dojde za 30 minut? Nakresli křížek a zapiš tipy.
+  - ✂️ Vystřihni z krabice pruh 20 × 6 cm. Uvnitř víka jím přikryj plastelínu a 🟨 přilep ho.
+  - Obrať víko a 🟨 přilep papír. Nad plastelínou ho propíchni tužkou, špičkou dolů.
+  - 🧑 S dospělým najdi stůl, kam bude 40 minut svítit slunce. Nikdy se do něj nedívej! Natoč víko podle stínu a 🟨 přilep ho. Obkresli stín, špičku označ tečkou 0 a spusť budík. Kam dojde za 30 minut? Udělej křížek a zapiš 3 tipy.
   - ⏳ Po 10, 20 a 30 minutách označ špičku stínu. 📏 Změř posun od tečky 0 a zapiš ho.
 construction:
   - [
-      "Natoč papír",
-      "Postav tužku rovně. Otáčej papírem, dokud stín neleží podél delší strany. Kolem jeho špičky nech místo. Stůj tak, aby na papír nepadal tvůj stín.",
+      "Schovej plastelínu do víka",
+      "Na krabici si narýsuj pruh a vystřihni ho. Uválej kuličku širokou 4 cm. Víko polož vnitřkem nahoru. Naměř 6 cm od kratšího okraje a doprostřed šířky víka ji přimáčkni.",
+    ]
+  - [
+      "Přikryj ji pruhem",
+      "Polož pruh napříč přes kuličku. Tlač na něj, dokud neleží v rovině s okraji víka. Každý konec přilep páskou, která vede přes okraj až na bok víka. Drží plastelína, když víko obrátíš?",
+    ]
+  - [
+      "Postav tužku",
+      "Víko nech obrácené. Papír polož doprostřed a přilep jeho kratší okraje. Plastelína je tam, kde má víko na bocích pásku. Nad ní udělej na papír tečku 5 cm od kratšího okraje, uprostřed šířky. Tužkou do ní vrtej a tlač, až špička narazí na pruh. Jde to ztuha? Dírku udělá dospělý. Prohlédni si tužku ze dvou stran. Stojí rovně?",
+    ]
+  - [
+      "Natoč víko",
+      "Otáčej celým víkem, dokud stín neleží podél delší strany papíru. Kolem jeho špičky nech místo. Stůj tak, aby na papír nepadal tvůj stín. Pak přilep kratší boky víka ke stolu. Venku to zkoušej jen za sucha a bezvětří.",
     ]
   - [
       "Obkresli začátek",
-      "Udělej tečku 0 doprostřed konce stínu. Nastav budík na 10 minut. Tip pro 30 minut změř od tečky 0 ke křížku. Papírem ani tužkou už nehýbej.",
+      "Obkresli stín a doprostřed jeho konce udělej tečku 0. Nastav budík na 10 minut. Kam dojde špička za 30 minut? Nakresli tam křížek a změř ho od tečky 0. Pro 10 a 20 minut tipni milimetry bez křížku. Víkem ani tužkou už nehýbej.",
     ]
   - [
       "Změř posun od nuly",
-      "Budík zvoní? Označ střed konce stínu, připiš 10 a nastav budík znovu. Přilož nulu pravítka k tečce 0 a hranu k nové tečce. Nejmenší dílek je 1 mm. Stejně změř 20 a 30 minut, vždy od tečky 0.",
+      "Budík zvoní? Označ střed konce stínu, připiš 10 a nastav budík znovu. Přilož nulu pravítka k tečce 0 a hranu k nové tečce. Nejmenší dílek je 1 mm. Stejně změř 20 a 30 minut, vždy od tečky 0. Chceš hodiny na zítra? Připiš k nule, v kolik byl začátek, a pásky nech na stole. Zítra k nim víko vrať. Až stín dojde k nule, je zase tolik hodin.",
     ]
 rows: [Od startu, Tip (mm), Posun (mm)]
 variants: [10 min, 20 min, 30 min]
 reason: Země se otáčí a unáší tužku s sebou. Světlo ze Slunce na ni proto dopadá z jiného směru a špička stínu odešla od nuly. Jak blízko byl křížek? Stejně putuje stín stromu.
 help: Nechte okno zavřené. Když slunce oslňuje nebo stín zmizí, skončete.
 checks:
-  - ["Tužka se naklonila", "Narovnej ji v plastelíně. Začni znovu na čisté straně papíru."]
-  - ["Stín končí mimo papír", "Natoč papír delší stranou podél stínu. Nestačí to? Zkus to v jinou denní dobu."]
+  - ["Tužka se naklonila", "Narovnej ji a zespodu přitlač pruh. Začni znovu na čisté straně papíru."]
+  - ["Stín končí mimo papír", "Natoč víko delší stranou podél stínu. Nestačí to? Zkus to blíž k poledni."]
 challenges:
   child: O kolik mm minula poslední tečka tvůj křížek? Změř to.
   teen: Začni na čisté straně v jinou denní dobu. Tipni posun a změř ho.
-easier: Udělej jen dvě tečky, na začátku a po 30 minutách.
+easier: Postav tužku do plastelíny na papíře. Označ začátek a stín po 30 minutách.
 next: Jak sklon světla dělá léto a zimu?
 how: 🛠️ Postav hodiny z tužky
 why: 💡 Pochop pohyb stínu
 test: 🧪 Vyzkoušej hodiny
 improve: 🚀 Vylepši hodiny
-gap: Délka tužky asi
+gap: Tužka nad papírem asi

@@ -12,7 +12,7 @@ The child does the whole build. Short pieces of tape hold the corners in place o
 
 The A4 sheet, clear tape, cotton string, coloured pencils and modelling clay are household supplies. Estimated consumed materials cost CZK 5–25.
 
-The assembled model curls both 14.85 cm front edges back to the mark 6 cm from the nose. It leaves 4 mm holes centred 6 mm from the fold and 8, 9 and 10 cm from the nose. The 12 cm tape covers all three holes and the 1.8 cm corner tape leaves hole A open. The doubled string passes each hole and the measured line is 150 cm. The illustrative curl does not predict flight or the most stable hole. No kite has been flown for this guide. The strength of the taped holes, the 20-step distance and the difference between the holes need a flight trial.
+The assembled model curls both 14.85 cm front edges back to the mark 6 cm from the nose. It leaves 4 mm holes centred 6 mm from the fold and 8, 9 and 10 cm from the nose. The 12 cm tape is about 2 cm wide, so its half reaches past the far edge of all three holes, 8 mm from the fold, and the 1.8 cm corner tape leaves hole A open. The doubled string passes each hole and the measured line is 150 cm. The illustrative curl does not predict flight or the most stable hole. No kite has been flown for this guide. The strength of the taped holes, the 20-step distance and the difference between the holes need a flight trial.
 
 ## 🔬 Checked science
 
@@ -22,6 +22,7 @@ The assembled model curls both 14.85 cm front edges back to the mark 6 cm from t
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies. Correct the English wording of step 4.
 - **v3.0** — Add a simpler start and a link to *Flapping bird*. Set the time to 35 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Short-string kite* and revise the trial heading.
 - **v1.2** — Distinguish the hole diameter from the distance to the fold.

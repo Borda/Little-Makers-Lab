@@ -1,15 +1,15 @@
 title: Stan s kotvicím lankem
 question: 🔮 Odhadni – Kam přilepíš lanko, aby stan při tahu z boku zůstal na místě?
 materials:
-  - item: 📦 Tenký karton 20 × 12 cm a 12 × 12 cm
+  - item: 📦 Tenký karton 24 × 12 cm a 18 × 12 cm
   - item: 📦 Podklad z kartonu 30 × 30 cm a 🟨 páska
-  - item: 🧶 Lanko 25 cm a ➰ gumička 8 cm
+  - item: 🧶 Lanko 30 cm a ➰ gumička 8 cm
 tools:
   - item: 📏 Pravítko a ✏️ tužka
-  - item: ✂️ Nůžky
+  - item: ✂️ Nůžky a děrovačka
 steps:
-  - Vystřihni střechu a podlahu. Přehni střechu napůl a její kratší hrany přilep k podlaze.
-  - Na přední špičku střechy přilep lanko a gumičku.
+  - Vystřihni střechu s jazýčky a podlahu se škvírami. Přelep špičku střechy, přehni ji a proděrav.
+  - Prostrč jazýčky škvírami, ohni ven a zespodu přelep. Ke špičce uvaž lanko s gumičkou.
   - Od středu podkladu vyznač 12 cm k B, C a D. Postav špičku nad střed a obkresli podlahu.
   - Zapiš všechny tipy. A – lanko nech volné. Natáhni gumičku nad D, drž a roh u B označ tečkou. Vrať stan na obrys. Zkus totéž s lankem na B, pak na C. ✅ Změř mm od rohu obrysu k tečkám.
 rows: [Lanko, Můj tip (mm), Posun (mm)]
@@ -28,20 +28,28 @@ improve: 🚀 Vylepši kotvení
 gap: Šířka podlahy
 construction:
   - [
-      "Vystřihni dva díly",
-      "Narýsuj střechu 20 × 12 cm a podlahu 12 × 12 cm a vystřihni je. Střechu přehni napůl, ať má každá strana 10 cm. Uhlaď přehyb a zase ho rozevři.",
+      "Vystřihni střechu",
+      "Narýsuj obdélník 24 × 12 cm. V každém rohu vyznač čtverec 2 × 2 cm. Vystřihni střechu a čtverce odstřihni. Na obou koncích zůstane jazýček široký 8 cm. Narýsuj čáru, kde začíná, a jednu čáru uprostřed střechy.",
     ]
   - [
-      "Přilep podlahu",
-      "Postav kratší hranu střechy na hranu podlahy. Přelep je zvenku páskou a zbytek pásky ohni pod podlahu. Druhou stranu přilep stejně.",
+      "Zpevni špičku",
+      "Na jeden kraj prostřední čáry nalep napříč 4 cm pásky. Přehni střechu napůl, páskou ven. Děrovačkou prostřihni obě vrstvy najednou, 1 cm od přehybu a 1 cm od kraje. Druhý otvor děrovačky nech mimo karton. ✅ V každé straně je jedna dírka.",
     ]
   - [
-      "Připevni lanko a gumičku",
-      "Ustřihni 25 cm lanka. Jeho konec polož na přední špičku a přelep. Pásku provlékni i gumičkou, která volně ležící měří 8 cm. Lanko vede na jednu stranu, gumička na druhou.",
+      "Rozstřihni podlahu",
+      "Vystřihni podlahu 18 × 12 cm. Od obou kratších hran odměř 3 cm a narýsuj čáry. Přehni podlahu tak, aby delší hrany ležely na sobě. Od přehybu střihni 45 mm po každé čáře. Rozevři ji a uhlaď. ✅ Máš dvě škvíry.",
+    ]
+  - [
+      "Zasuň jazýčky",
+      "Prostrč oba jazýčky shora škvírami, až se střecha opře o podlahu. Polož stan na bok. Zespodu ohni každý jazýček ven a celý ho přelep páskou. Stan zase postav. ✅ Zvedni ho za přehyb, podlaha jde s ním.",
+    ]
+  - [
+      "Uvaž lanko a gumičku",
+      "Ustřihni 30 cm lanka. Jeho konec provlékni levou dírkou dovnitř a pravou ven. Navlékni na něj gumičku, která volně ležící měří 8 cm. Vrať ho nahoru k přehybu a tam ho dvěma uzly svaž s dlouhým koncem. Ten vede doleva, gumička visí vpravo.",
     ]
   - [
       "Vyznač B, C a D",
-      "Podklad přilep ke stolu. Střed označ 15 cm od všech okrajů. Odměř od něj 12 cm k B na straně lanka, k D na straně gumičky a k C směrem k tobě. Značky popiš. Postav přední špičku nad střed. Podlahu obkresli.",
+      "Podklad přilep ke stolu. Střed označ 15 cm od všech okrajů. Odměř od něj 12 cm k B na straně lanka, k D na straně gumičky a k C směrem k tobě. Značky popiš. Postav přední špičku, tu s lankem, nad střed. Podlahu obkresli.",
     ]
   - [
       "Natáhni a označ",
@@ -49,11 +57,11 @@ construction:
     ]
   - [
       "Zkus B a C, pak měř",
-      "Vrať stan na obrys. Pro B a pak pro C polož lanko na značku tak, aby nebylo prověšené, a přelep ho. Před C odlep lanko z B. Špička zůstane nad středem. Po třetím tahu stan odsuň. Nulu pravítka přilož k rohu obrysu blíž k B a odečti mm ke každé tečce.",
+      "Vrať stan na obrys. Pro B a pak pro C polož lanko na značku tak, aby nebylo prověšené, a přelep ho. Pokaždé natáhni gumičku a udělej tečku jako v kroku 7. Před C odlep lanko z B. Špička zůstane nad středem. Po třetím tahu stan odsuň. Nulu pravítka přilož k rohu obrysu blíž k B a odečti mm ke každé tečce.",
     ]
 checks:
   - [
-      "Střecha se odlepila",
-      "Přitiskni hranu střechy k hraně podlahy. Přelep je delší páskou a ohni ji pod podlahu. Tah zopakuj.",
+      "Jazýček vyjel ze škvíry",
+      "Prostrč jazýček zpátky škvírou. Zespodu ho ohni ven a přelep delší páskou. Tah zopakuj.",
     ]
-  - ["Stan se převrátil", "Postav stan na obrys. Gumičku drž ve výšce špičky, ne výš, a táhni pomaleji."]
+  - ["Stan se převrací", "Postav stan na obrys. Gumičku drž ve výšce špičky, ne výš, a táhni pomaleji."]

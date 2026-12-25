@@ -3,21 +3,22 @@ question: 🔮 Odhadni – Při kterém sklonu bude déšť šumět nejdéle?
 materials:
   - item: 🧻 1 rulička od utěrek
     detail: asi 25 cm
-  - item: 🩶 3 kusy alobalu
-    detail: 60 × 30 cm, 2× 9 × 9 cm
-  - item: 🟨 Lepicí páska
-  - item: 🍚 1 lžíce suché rýže
+  - item: 🩶 1 kus alobalu
+    detail: 60 × 30 cm
+  - item: 📦 Karton od cereálií
+    detail: 2× 9 × 9 cm
+  - item: 🟨 Páska a 🍚 1 lžíce suché rýže
 tools:
   - item: 🖊️ 1 silný fix
     detail: asi 2 cm
   - item: 🥄 1 polévková lžíce
   - item: ✂️ Jedny nůžky
-  - item: 📏 1 pravítko
+  - item: ✏️ 1 tužka a 📏 pravítko
     detail: 30 cm
 steps:
-  - Ohni čtverec alobalu přes konec ruličky. 🧑 S dospělým ho oblep dokola. Vedle pásky nakresli tečku.
+  - Vystřihni dvě víčka s cípy. Jedno ohni přes konec ruličky. 🧑 S dospělým ho přilep. Vedle pásky nakresli tečku.
   - Velký alobal zmačkej v dlouhého hada. Omotej ho 6× kolem fixu. Stáhni, roztáhni a zasuň do ruličky.
-  - Vyber si déšť – půl lžíce rýže na mrholení, celou na liják. Zalep druhý konec. 🧑 Dospělý zkusí, že nic nevypadne.
+  - Vyber si déšť – půl lžíce rýže na mrholení, celou na liják. Zavři druhý konec. 🧑 Dospělý zkusí, že nic nevypadne.
   - Tipni si pořadí, 1 je nejdelší déšť. Sesyp rýži k tečce. Polož hůl, zvedni tečku a počítej od šustnutí do ticha. ✅ Zapiš pořadí.
 rows: [Sklon, Můj tip, Slyším]
 variants: [Šikmo 45°, Strmě 60°, Svisle 90°]
@@ -35,12 +36,16 @@ improve: 🚀 Vylepši déšť
 gap: Délka ruličky
 construction:
   - [
-      "Nastříhej alobal",
-      "Odměř a odstřihni kus alobalu 60 × 30 cm. Pak vystřihni dva čtverce 9 × 9 cm. Tenký alobal se snadno protrhne, tak ho zatím nemačkej.",
+      "Nastříhej díly",
+      "Odměř a odstřihni kus alobalu 60 × 30 cm. Tenký alobal se snadno protrhne, tak ho zatím nemačkej. Z kartonu od cereálií vystřihni dva čtverce 9 × 9 cm.",
+    ]
+  - [
+      "Vyrob dvě víčka",
+      "Postav ruličku doprostřed čtverce a obkresli ji. Odstřihni čtverci rohy, ať má osm stran. Pak ho z každého z osmi rohů nastřihni až ke kruhu. Do kruhu nestříhej. Stejně vyrob druhé víčko.",
     ]
   - [
       "Zavři první konec",
-      "Postav ruličku na stůl. Polož na ni čtverec a ohni okraje dolů. 🧑 S dospělým je oblep páskou kolem dokola. Hned pod pásku nakresli velkou tečku.",
+      "Postav ruličku na stůl. Polož na ni víčko a ohni všech 8 cípů dolů. 🧑 S dospělým přelep víčko dvěma proužky pásky křížem. Potom oblep cípy dvakrát kolem dokola. Hned pod pásku nakresli velkou tečku.",
     ]
   - [
       "Vyrob hada",
@@ -48,7 +53,7 @@ construction:
     ]
   - [
       "Omotej fix",
-      "Drž začátek hada na fixu palcem. Omotej ho kolem fixu 6×, závit vedle závitu. Pak fix vytáhni. Zbyla ti v ruce spirála?",
+      "Drž začátek hada na fixu palcem. Omotej ho kolem fixu 6×, závit vedle závitu. Konec, který zbude, přimáčkni k poslednímu závitu. Pak fix vytáhni. Zbyla ti v ruce spirála?",
     ]
   - [
       "Roztáhni a zasuň",
@@ -56,7 +61,7 @@ construction:
     ]
   - [
       "Nasyp rýži a zavři",
-      "Postav hůl tečkou dolů. Nasyp půl lžíce rýže, nebo celou. Zalep konec jako první. 🧑 Dospělý hůl nad stolem otočí. Vypadne zrnko? Skonči a ukliď ho.",
+      "Postav hůl tečkou dolů. Nasyp půl lžíce rýže, nebo celou. Druhé víčko přilep stejně jako první. 🧑 Dospělý hůl nad stolem otočí a 10× zatřese. Vypadne zrnko? Skonči a ukliď ho.",
     ]
   - [
       "Připrav a zvedni",
@@ -65,9 +70,9 @@ construction:
 checks:
   - [
       "Z víčka padá rýže",
-      "Přestaň a ukliď zrnka. 🧑 Dospělý přelepí celé víčko páskou křížem. Hůl znovu otočte nad stolem.",
+      "Přestaň a ukliď zrnka. 🧑 Dospělý přitiskne cípy a znovu je oblepí dokola. Hůl zase otočte nad stolem.",
     ]
   - [
       "Šustí jen u jednoho konce",
-      "Postav hůl tečkou dolů a odlep horní víčko. Vytáhni závity až k okraji. 🧑 S dospělým zavři novým čtvercem.",
+      "Postav hůl tečkou dolů a odlep horní víčko. Vytáhni závity až k okraji. 🧑 S dospělým víčko znovu přilep.",
     ]

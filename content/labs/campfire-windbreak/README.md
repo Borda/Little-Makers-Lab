@@ -4,11 +4,11 @@ Ages 7–12 with an adult beside the flame, about 30 minutes. What does a tealig
 
 ## 🧪 Family trial
 
-Choose concrete or stone paving on a terrace or in a yard on a dry day with no wind, away from grass, bushes, hedges and wooden walls. A tiled floor in a room without draughts also works; air the room afterwards. Do not run this test in a forest or on dry grass, and follow local fire rules and any current fire ban. Provide two tin dishes 10 cm across, two tealights, eight dry stones at least 7 cm tall, chalk, a pencil, a tape measure, a metal pan lid 12–14 cm across, matches kept by the adult and a hair dryer with a cold setting. The lid must fit inside the ring of stones, whose opening is nearly 16 cm.
+Choose concrete or stone paving on a terrace or in a yard on a dry day with no wind, away from grass, bushes, hedges and wooden walls. A tiled floor in a room without draughts also works; air the room afterwards. Do not run this test in a forest or on dry grass, and follow local fire rules and any current fire ban. Provide two tin dishes 10 cm across, two tealights, eight dry stones at least 7 cm tall and about 8 cm wide, with two spare ones for gaps, chalk, a pencil, a tape measure, a metal pan lid 12–14 cm across, matches kept by the adult and a hair dryer with a cold setting. The lid must fit inside the ring of stones, whose opening is nearly 16 cm.
 
 1. Stand the dishes on level paving with the wicks 40 cm apart and a tealight in each. Hold the zero of the tape measure at one wick, pull the tape out sideways, not towards the other dish, and draw chalk lines at 20, 40 and 60 cm. Do the same at the other dish, in the same direction. Put the tape away.
-2. Before any flame is lit, the child stands eight stones close together round one dish, 3 cm from it, and presses each to see that it holds. Standing beside the lines, the child checks that the wick shows over the stones without leaning over the ring. If it is hidden, choose a lower stone, but at least 7 cm tall.
-3. In each box of the table the child draws a guess on the left: an upright flame, a leaning flame or smoke. The result goes on the right.
+2. Before any flame is lit, the child stands eight stones close together round one dish, 3 cm from it, fills any gap left with another stone, and presses each to see that it holds. Standing beside the lines, the child checks that the wick shows over the stones without leaning over the ring. If it is hidden, choose a lower stone, but at least 7 cm tall.
+3. In each box of the table the child draws a guess in the left half: an upright flame, a leaning flame or smoke. The result goes in the right half.
 4. The child lays the switched-off dryer on its side at the 60 cm line of the bare dish, nozzle towards the wick. The adult plugs it in, using an outdoor-rated extension lead outdoors, and runs the lead over dry ground away from any water.
 5. The adult ties back long hair, lights the tealight and puts the matches away from the dryer. If the flame leans before the dryer is on, there is a draught: find a calmer spot or stop.
 6. From behind the dryer the child switches on the lowest cold setting, counts to ten, switches it off and draws what the flame did. The adult snuffs the flame. Only then does the child move the dryer to 40 cm and later to 20 cm. The adult lights the tealight again before each run.
@@ -46,6 +46,7 @@ The flame height of 2.5 cm and its width are estimates for the illustration and 
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies, steps 2 and 3 and building step 3. Correct the English wording of the link to the next lab, the challenges and step 4. Redraw the walkthrough. Ask for 10 stones instead of 8, two of them spare.
 - **v3.0** — Add a simpler start and a link to *Wet sock warmth*. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Sheltered campfire* and revise the trial instructions.
 - **v1.1** — Give the adult the cooled stone setup and check the child's view of the unlit wick before repeating.

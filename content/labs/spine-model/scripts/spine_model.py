@@ -3,12 +3,13 @@
 Purpose: Give the illustrator a centimetre-scale view of the experimental model and verify that the cord fits.
     Also measure the optional spine of closed toilet-roll drums that uses the same foam inserts.
 Scope: Read the prepared dimensions in out/geometry.json. Make pierced cardboard and foam pieces in the
-    three trial configurations, with the holes at the same height above the desk. Use a static straight stack
-    for each fit check. No forces or deformations are simulated. The drum spine is checked for the narrowest
+    three trial configurations, each vertebra with a knob on its top edge and the holes at the same height
+    above the desk. Use a static straight stack for each fit check. No forces or deformations are simulated. The drum spine is checked for the narrowest
     and widest roll and hidden from the opening render. Its tilt limit assumes foam that does not squash.
 Usage: Run make model spine-model or make render spine-model at the repository root.
 Outputs: Fill the shared studio with the five-insert starting stack, cord, clothes pegs and desk. Print fit for all three variants.
-    Print the rolls needed, the drum stack lengths, the band overlap, the foam margin and the cord reserve.
+    Print the marked cardboard area, the rolls needed, the drum stack lengths, the band overlap,
+    the foam margin and the cord reserve.
 Failure: Raise ValueError for invalid sizes or a mesh that does not match the assembled dimensions.
     Raise ValueError if a roll gives too few rings, a foam insert overhangs a lid or a cord is too short for the pegs.
 Used by: The shared studio for the illustrated standalone lab and chapter openings.
@@ -70,6 +71,58 @@ def _measure_piece(part, start, width, thickness, centre, radius):
     clearance = min(Vector((face.center.y, face.center.z - centre)).length for face in inside)
     check_length("Minimum bore clearance from axis", clearance, radius * cos(pi / 32))
     return end
+
+
+def _knob(d: dict, start: float, finish: bpy.types.Material) -> bpy.types.Object:
+    """Raise the knob on the top edge of one square vertebra and measure where it stands.
+
+    Args:
+        d: Lab dimensions in centimetres.
+        start: Position of the card face along the cord.
+        finish: Material of the cardboard.
+
+    Returns:
+        The knob mesh, flush with both faces of the card.
+
+    Raises:
+        ValueError: If the knob misses its size or its place on the card.
+
+    Examples:
+        >>> part = _knob(d, 0, tan)  # doctest: +SKIP
+    """
+    half, foot, tip = d["knob_width"] / 2, d["card_width"], d["card_width"] + d["knob_height"]
+    corners = ((-half, foot), (half, foot), (half, tip), (-half, tip))
+    vertices = [(x, y, z) for x in (start, start + d["card_thickness"]) for y, z in corners]
+    faces = [(3, 2, 1, 0), (4, 5, 6, 7), *((i, (i + 1) % 4, (i + 1) % 4 + 4, i + 4) for i in range(4))]
+    part = mesh_object("Vertebra knob", vertices, faces, finish)
+    (x0, x1), (y0, y1), (z0, z1) = mesh_bounds(part)
+    check_length("Knob thickness", x1 - x0, d["card_thickness"])
+    check_length("Knob on the top edge", z0, d["card_width"])
+    check_length("Knob height", z1 - z0, d["knob_height"])
+    check_length("Knob in the middle", y0 + y1, 0)
+    return part
+
+
+def _check_marking(d: dict) -> None:
+    """Check that the marked vertebrae fit the cardboard and that the knob leaves both pressed edges alone.
+
+    Args:
+        d: Lab dimensions in centimetres.
+
+    Raises:
+        ValueError: If the marking overruns the cardboard or the knob reaches near an edge that meets in the bend.
+
+    Examples:
+        >>> _check_marking(d)  # doctest: +SKIP
+    """
+    columns, rows = d["marked_grid"]
+    wide, high = columns * d["card_width"], rows * (d["card_width"] + d["knob_height"])
+    if columns * rows != d["cards"] or wide > d["sheet"][0] - 1 or high > d["sheet"][1] - 1:
+        raise ValueError("Mark every vertebra on the listed cardboard with a margin around the knobs")
+    shoulder = (d["card_width"] - d["knob_width"]) / 2
+    if shoulder < 1:
+        raise ValueError("Keep the knob away from the edges that meet in the bend")
+    print(f"Marking: {wide:.1f} × {high:.1f} cm with knobs, {shoulder:.2f} cm from each knob to the upright edges")
 
 
 def _cord(length, stack, height, radius):
@@ -306,11 +359,13 @@ def assemble() -> None:
     tan = material("Cut kraft cardboard", (0.54, 0.30, 0.12), (31, 31, 24), 0.016)
     foam = material("Coral sponge", (0.82, 0.11, 0.055), (14, 14, 14), 0.06)
     height = card_width / 2
+    _check_marking(d)
     for inserts in variants:
         parts = []
         length = d["cards"] * card_thickness + len(inserts) * foam_thickness
         start = -length / 2
         for index in range(1, d["cards"] + 1):
+            parts.append(_knob(d, start, tan))
             layers = [("Cardboard vertebra", card_thickness, card_width, tan)]
             if index in inserts:
                 layers.append(("Foam insert", foam_thickness, foam_width, foam))

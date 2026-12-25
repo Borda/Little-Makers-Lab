@@ -4,7 +4,7 @@ The child watches coloured syrup dots stretch when they turn a cup and sees how 
 
 ## 🧪 Family trial
 
-Use clear straight-sided kitchen vessels of approximately 8 cm inside and 7 cm outside diameter. The wide one is 6 cm tall and the narrow one 8 cm, so its top stands above the card and can be turned. A child of 10 or older can do the whole activity. Fold a 12 cm square of thin card along its diagonal, so the round hole needs no blade. The hole should clear the narrow cup by about 2 mm in diameter. The card rests on the wide rim, keeps the narrow cup in the middle and carries the start and quarter marks. Its small window lets a dropper reach the gap, so the card stays in place when the dots go in.
+Use clear straight-sided kitchen vessels of approximately 8 cm inside and 7 cm outside diameter. The wide one is 6 cm tall and the narrow one 8 cm, so its top stands above the card and can be turned. A child of 10 or older can do the whole activity. Fold a 12 cm square of thin card along its diagonal, so the round hole needs no blade. The hole should clear the narrow cup by about 2 mm in diameter. The card rests on the wide rim, taped to it from below on both sides, keeps the narrow cup in the middle and carries the start and quarter marks. Its small window lets a dropper reach the gap, so the card stays in place when the dots go in.
 
 Tape the wide cup to a rimmed tray and stick a low cap in the middle of its base. Pour the syrup first, up to a line 15 mm above the tray, and then lower the narrow cup with 6 cm of cold water onto the cap. The narrow cup pushes the syrup up the gap, which avoids pouring thick syrup into a 5 mm space. Stop if the narrow cup lifts, rubs or tips, or if the wide cup shifts. Water in the narrow cup bends the view of anything behind it, so the squares sit on a paper strip at the front of the wide cup.
 
@@ -23,6 +23,7 @@ The [model](scripts/colours_in_syrup.py) checks a 5 mm nominal radial gap. The m
 
 ## 📝 Changelog
 
+- **v3.1** — Correct the English wording of the supplies and building steps 1 and 3. Redraw the opening picture, the troubleshooting pictures, the walkthrough and building pictures 6, 8, 9, 10 and 11.
 - **v3.0** — Add a simpler start and a link to *Hydraulic lift*. Set the time to 50 minutes instead of 35. Redraw the illustrations in the shared style. Rearrange the picture guide into 11 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Colours in syrup* and revise the trial heading.
 - **v1.0** — Introduce *Colours in syrup* as a Czech and English activity card with illustrations, a checked 3D model.

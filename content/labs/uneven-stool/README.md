@@ -4,49 +4,33 @@ Does a small stool rock more on a bump with three legs or four? [Sand foundation
 
 ## 🧪 Family trial
 
-Use a flat, dry indoor table. The child draws a 10 × 10 cm seat and two 4 × 4 cm squares on stiff card, and an adult cuts them out. The two small squares taped together make the bump. Four equal 2 cm cubes are the legs. Place the outer face of each cube 1 cm from both seat edges and tape its front and back to the seat, so the feet stay smooth.
+Use a flat, dry indoor table. The [template](drawings/craft.svg) gives a 10 × 10 cm seat with five slits, two 3 × 3 cm squares and four equal legs. The child glues the seat and squares on stiff card and the legs on thin card, such as a cereal box. Glue stays off the dashed lines, because two glued layers fold badly. An adult cuts the seat, the slits and the squares with a knife on a cutting board. The child cuts the legs with scissors.
 
-Draw a line down the middle of the seat from front to back and make two dots on it, 35 mm from the front and back edges. The dots lie on opposite sides of both diagonals. The four-legged stool therefore rocks with the bump under any leg, even when the child turns the stool. Both dots also stay over the footprint of the three legs. An earlier version placed the dots on one diagonal, where a bump under another corner showed no rocking.
+Each leg folds along its middle to a right angle with the coloured side out. Its tab goes up through a corner slit until the leg rests against the seat. Pressing the seat on the flat table evens out the legs before the tabs are folded over and taped. The two squares taped together make the bump.
 
-Write a guess for each layout. Press each dot lightly three times with four legs on the flat table, then with the bump under the back left leg. Replace the two front legs with one in the middle and repeat with the bump in the same place. Watch for a foot that lifts. Stop if a leg comes loose and tape it on again. Keep the model on the table. Nobody sits or stands on it.
+The three-legged stool uses the same seat and the same legs. The child takes out both front legs and pushes one of them into the fifth slit, in the middle of the front edge. The back legs, the bump and the dots stay the same, so only the number and place of the front legs change.
 
-The first challenge lets the child choose the corner for the bump. In the second, stacked scraps under the hanging leg stop the rocking when they match the height of the bump. The [construction pages](langs/cs.yaml) show seven stages and two likely faults, a cube taped on crooked and a bump that is not under the leg.
+The two dots lie on the middle line, 2 cm in front of and behind the centre, on opposite sides of both diagonals. The four-legged stool therefore rocks with the bump under any leg. Both dots also stay over the footprint of the three legs.
 
-Age 7–12 and 20 minutes are estimates. Cutting stiff card is the only adult job. Allow under CZK 50 for tape and reclaimed board. The blocks and tools are assumed to be available or borrowed. No purchases or prices were verified.
+Write a guess for each layout. Press each dot lightly three times with four legs on the flat table, then with the bump under the back left leg, then on three legs with the bump in the same place. Watch for a foot that lifts. Stop if a leg comes loose and tape it on again. Keep the model on the table. Nobody sits or stands on it.
+
+The first challenge lets the child choose the corner for the bump. In the second, stacked scraps under the hanging leg stop the rocking when they match the height of the bump. The easier start uses four equal cubes instead of the folded legs. The [construction pages](langs/cs.yaml) show eight stages and two likely faults, a leg that sits too high in its slit and a bump that is not under the leg.
+
+Age 7–12 and 30–65 minutes are estimates. The time covers gluing, cutting, all three trials and tidying up. Cutting stiff card is the only adult job. Allow under CZK 50 for glue, tape and reclaimed board. No purchases or prices were verified.
 
 ## 📐 Geometry
 
 The [Blender model](scripts/uneven_stool.py) reads [centimetres](dimensions.yaml). Results from `make model uneven-stool`:
 
-- The 10 cm seat has four equal 2 cm cubes with centres 6 cm apart.
-- The bump is 0.60 cm high. The two diagonal midpoints of the feet then differ in height by 0.30 cm, so four feet cannot all rest at once. The model checks a hidden pose with two feet on the table, one on the bump and the last 0.60 cm above the table.
-- The three-legged footprint is 18 cm² and holds both dots. Each dot is 35 mm from its edge and 1.06 cm from either diagonal.
-- The 4 cm bump leaves 1 cm around the cube and 3 cm to the nearest foot on the table.
+- The seat has 2.2 cm of card between its two nearest slits and 1 cm from each slit to the seat edge.
+- Each 1.6 cm tab passes a 1.8 cm slit and leaves 1.2 cm to fold over the 0.3 cm seat.
+- The bump is 0.6 cm high. It leaves 1.1 cm around a foot and 5.3 cm to the next foot.
+- With four legs and the bump under any one of them, a corner of the seat travels 0.83 cm between the two dots and a foot hangs up to 0.6 cm above the table.
+- With three legs and the bump under any one of them, the seat does not move and no foot hangs.
+- Both layouts stand still on the flat table.
 - The opening picture shows the level stool with the loose bump beside it, so it does not give the answer away.
 
-The card treats foot centres as ideal contacts for the explanation. Card stiffness, tape adhesion and the visibility of the rocking need a physical build and a child trial. Both Czech standalone editions need family print proof.
-
-## 🧻 Toilet-roll stool
-
-The optional [toilet-roll stool sheet](drawings/craft.svg) repeats the same three trials on a taller stool that looks like real furniture. Four empty, uncut toilet-roll tubes from one pack are the legs, so the legs start equal. The card is complete without it.
-
-- Picture 1 checks the legs. The four rolls, about 10 cm tall, stand side by side and a ruler laid across touches all four tops. If the stool rocks on the flat table, swap a roll.
-- An adult cuts a 14 × 14 cm seat from stiff card and four 6 × 6 cm squares from the full-size outline. Two squares taped together make the bump and two make the packing. The roll stool needs this wider bump because a hollow tube could drop over the 4 × 4 cm bump of the card.
-- Picture 2 shows the underside of the seat. Leave 1 cm between the outside of each tube and each neighbouring seat edge. Tape each tube at the front and back.
-- Picture 3 turns the stool feet down. The dots are on the middle line, 55 mm from the front and back edges.
-- The footprints in pictures 4 to 6 show the legs from above. Picture 4 puts the bump under the back left tube. Picture 5 replaces both front tubes with one in the middle. Picture 6 restores four legs and slides the packing under the front left tube.
-
-The same model run checks the roll stool on the table and hides it from renders.
-
-| Roll across (cm) | Roll centres from seat centre (cm) | Gap between rolls (cm) | Card rim round a roll on its square (cm) | Smallest gap from a square to a foot on the table (cm) | Gap between bump and packing (cm) | Seat tilt on the bump (°) |
-| ---------------- | ---------------------------------- | ---------------------- | ---------------------------------------- | ------------------------------------------------------ | --------------------------------- | ------------------------- |
-| 4                | 4                                  | 4                      | 1                                        | 3.00                                                   | 2                                 | 4.3                       |
-| 5                | 3.5                                | 2                      | 0.5                                      | 1.50                                                   | 1                                 | 4.9                       |
-
-- The measured gap between each roll and the nearest seat edges is 1 cm, every roll foot rests on the table and the seat top stands 10.3 cm above it for 10 cm rolls.
-- With the bump under the back left roll, the front left foot stays 0.6 cm off the plane through the other three. A packing square as thick as the bump brings all four feet back into one plane. Three rolls always define a plane, and both dots stay inside their footprint.
-
-This is a geometry check. The roll length and diameter range are design assumptions, not measured local rolls, and only rolls from one pack are assumed equal. Tape strength on a 10 cm leg, seat sag and how visibly the taller stool rocks still need a physical build and a child trial. The reused rolls, card and existing tape keep the material within the card's estimate of under CZK 50. No prices have been checked.
+The model treats the seat and legs as stiff. Bending of the card, the hold of the tape, sliding feet and the visibility of the rocking need a physical build and a child trial. Both Czech standalone editions need family print proof.
 
 ## 📚 Sources
 
@@ -61,6 +45,7 @@ This is a geometry check. The roll length and diameter range are design assumpti
 
 ## 📝 Changelog
 
+- **v5.0** — Turn *Stool on a bump* into a printed seat with five slits and four folded legs that push in. Use the same legs for the stool with three legs. Replace the optional toilet-roll stool with a full-size template and extend the picture guide to 8 steps. Set the time to 30–65 minutes.
 - **v4.0** — Add a simpler start and a link to *Paper columns*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Stool on a bump* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll stool*, with numbered pictures, adult marks and a print-size check, and adapt the challenges to the new build.

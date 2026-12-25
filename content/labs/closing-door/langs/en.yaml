@@ -3,10 +3,8 @@ question: 🔮 Predict – How many coins in a pouch will close a loaded door?
 materials:
   - item: 📦 Box with lid
     detail: about 25 × 15 × 15 cm
-  - item: 📄 Pattern on A4 and 8 × 6 cm of thin card
-  - item: 🥤 2 straight straws
-    detail: 20 cm
-  - item: 🧶 23 cm of cord and tape
+  - item: 📄 Template and 2 sheets of A4 card
+  - item: 🧶 22 cm of cord and tape
 tools:
   - item: ✂️ Scissors and glue
   - item: 📏 Ruler and pencil
@@ -15,20 +13,20 @@ tools:
   - item: 🪙 12 identical coins
     alternative: washers
 steps:
-  - "Cut out the pattern. Glue the plan to the lid. 🧑 An adult cuts the opening."
-  - Tape the straws to the plan. Does the door slide?
-  - Tape down the marker. Run the cord from the door over it to the pouch.
+  - "Cut out the template. Glue the plan to the lid. 🧑 An adult cuts the opening."
+  - Glue the rails and stops to the plan. Does the door slide in them?
+  - Tape down the marker. Run the cord from the door over it to the pouch. Add the roof last.
   - "Write three guesses in the table. Start with an empty door. Hold it at the line. ✅ Put a coin in the pouch and lift your finger. Opening still there? Move the door back and add a coin. Write the number in the pouch, empty it and try the next load."
 rows: [On the door, My guess, In the pouch]
 variants: [0, 2, 4]
-reason: The pouch pulls the cord. The door sets off once the pull beats friction. A load presses the door onto the plan, so friction grows. A full crate is harder to push too. Was your guess right?
+reason: The pouch pulls the cord. The door sets off once the pull beats friction. A load presses the door down, so friction grows. A full crate is harder to push too. Was your guess right?
 help: Cut the opening. Keep coins and cord away from toddlers. Stop if the box slips.
 challenges:
-  child: "Close the door with 2 coins three times, emptying the pouch. How far apart are the counts?"
-  teen: "Tape 6 coins to the door. Guess the pouch count from the table. Test it."
-easier: A younger helper adds coins to the pouch and calls “closed”.
+  child: "With 2 coins on the door, close it three times, emptying the pouch. How much do counts differ?"
+  teen: "Tape 6 coins to the door, the third pair on top. Guess the pouch count from the table. Test it."
+easier: Leave out the roof. A younger helper adds the coins and calls “closed”.
 next: A pouch shut the door. Now one domino starts a chain.
-how: 🛠️ Build the door
+how: 🛠️ Build the house
 why: 💡 Follow the pull of the cord
 test: 🧪 Count the coins
 improve: 🚀 Add a load
@@ -36,31 +34,39 @@ gap: Coins on the door
 construction:
   - [
       "Cut out the plan and parts",
-      "From the pattern cut the 18 × 8 cm plan and the 8 × 5 cm paper for the pouch. Glue the 8 × 6 cm door to thin card and cut it out. Without a printer, draw the parts from the picture. The start line is 1 cm from one end of the plan, the stop line 2 cm from the other.",
+      "From the template cut the 15 × 9 cm plan and the 5 × 8 cm paper for the pouch. Glue the 6 × 8 cm door to card and cut it out. Without a printer, draw the parts from the picture. The start line is 1 cm from the left end of the plan, the stop line 2 cm from the right.",
     ]
   - [
       "Prepare the lid",
-      "Glue the whole plan halfway across the width of the lid. Line up the end with the start line with a short edge of the lid. 🧑 An adult cuts the 5 × 4 cm opening through both plan and lid. Put the lid back on the box.",
+      "Lay the plan against a long edge of the lid. The start line is on the left. Leave exactly 5 cm on the right and glue the plan down. 🧑 An adult pierces a corner of the opening with the scissors and cuts it out through both plan and lid. Keep the piece for the stops. Put the lid back on the box.",
     ]
   - [
-      "Tape the straws and stops",
-      "Cut 2 cm off each straw. Lay the long pieces on the plan along its long edges and tape them on the outer side. Tape the short pieces just beyond the stop line. Leave a gap in the middle between them for the cord. 💡 Does the door rub? Straighten the straws so that they are equally far apart all along.",
+      "Glue the rails",
+      "From the rest of the card cut 2 strips of 15 × 3 cm. Fold each in half lengthwise and open it a little. Put glue on the lower half only. The fold goes on the edge of the plan and the open side faces the door. ⏳ Let it dry for 5 minutes. 💡 Does the door rub? Lift the upper half with a finger.",
+    ]
+  - [
+      "Glue the stops",
+      "From the piece that was cut out, snip 2 stops of 1 × 2 cm. Glue them just beyond the stop line, each close to one rail. A gap stays in the middle for the cord. Slide the door in from the left under both rails, with its mark towards the opening.",
     ]
   - [
       "Fold the pouch",
-      "Fold the 8 × 5 cm paper in half. The fold is at the bottom and the top stays open. Tape both sides. The pouch is 4 cm tall. Cut 23 cm of cord.",
+      "Fold the 5 × 8 cm paper in half. The fold is at the bottom and the top stays open. Tape both sides. The pouch is 4 cm tall. Cut 22 cm of cord.",
     ]
   - [
       "Join the door and the pouch",
-      "Tape the marker ends to the short edge of the lid opposite the start line. Put the back edge of the door on the line. Tape 2 cm of the cord to the door, halfway along the edge by the opening. Run it between the stops and over the marker. Tape the last 2 cm to the pouch, on the side facing the box.",
+      "Lay the marker along the right edge of the lid, up to the front corner. Tape its ends. Slide the door left until its left edge is on the start line. Knot the end of the cord. Just before the knot, tape it to the mark with 2 cm of tape. Run it between the stops and over the marker. Tape the last 2 cm to the pouch, facing the box.",
     ]
   - [
       "Try the slide",
-      "Let the empty pouch hang. Slide the door to the stops by hand. Is the whole opening hidden? Does the pouch hang above the table? Move the door back to the line. 💡 For the test, lay coins on the door in pairs side by side and tape over them.",
+      "Let the empty pouch hang. Slide the door to the stops with a finger. Is the whole opening hidden? Does the pouch hang above the table? Move the door back to the line. 💡 For the test, lay coins in the middle of the door in pairs side by side and tape over them.",
+    ]
+  - [
+      "Add the roof and windows",
+      "Fold the second A4 card in half lengthwise and glue it shut. At the fold, measure 5 cm from both ends and cut the corners off, sloping down. Lay the roof flat, with the fold away from you. Glue its lowest 2 cm to the lid along the far edge. The rest sticks out behind the box. Draw windows below the roof. Now the box is a house.",
     ]
 checks:
   - ["The door has twisted", "The cord is pulling at the side. Tape it exactly halfway along the edge of the door."]
   - ["The pouch is already on the table", "The cord is too long. Peel off the pouch and tape it higher up the cord."]
 craft_title: Plan, door and pouch
-craft_link: Pattern
-craft_hint: Cut out the white plan, the yellow door and the blue pouch along the outline. The mark on the door is for the cord. The green places are for the straws and stops. Do not cut the opening in the plan. An adult cuts it together with the lid.
+craft_link: Template
+craft_hint: Cut out the white plan, the yellow door and the blue pouch along the outline. The mark on the door is for the cord and the circle is the handle. The green places are for the rails and stops. Do not cut the opening in the plan. An adult cuts it together with the lid.

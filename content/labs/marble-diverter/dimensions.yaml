@@ -1,24 +1,33 @@
-# Centimetres. Measure ramp pieces in their own inclined plane.
-board: 20
-board_thickness: 0.3
+# Centimetres. Measure the track in the plane of the lid, from the inner face of its lower rim.
+lid_length: 26
+lid_width: 18
+lid_rim: 2.5
+lid_thickness: 0.15
+# Smallest inner width and length that the supplies ask for.
+lid_minimum: [17, 22]
+
+rail_length: 20
 lane_width: 12
 rail_height: 2
-card_thickness: 0.12
-divider_length: 7
-flap_length: 8
-marble_diameter: 1.5
-start_from_high_edge: 3
+card_thickness: 0.05
+divider_length: 6.5
+# Length and height cut away at the upper end, so the ears of the flap can swing below the wall.
+divider_cutout: [1.2, 0.4]
 
-# Representative household supports and tubs.
-box_front_y: -7.6
-box_depth: 20
-box_width: 24
+pivot_from_rim: 7
+flap_length: 8
+flap_foot: 1
+flap_tail: 1
+flap_wall_start: 0.6
+flap_corner: [1, 1.2]
+pin_head: 0.9
+pin_leg: 1.8
+
+marble_diameter: 1.5
+start_from_rail_end: 3
+
+# Representative household support.
 book_height: 4
-book_front_y: 6.5
-cup_height: 7.5
-cup_width: 7.5
-cup_depth: 7.5
-cup_centre_y: -11.5
-cup_wall: 0.05
-exit_height_above_cups: 1
-marble_rest: [10, -10.5]
+book_overlap: 3
+book_size: [23, 16]
+marble_rest: [12.5, -8]

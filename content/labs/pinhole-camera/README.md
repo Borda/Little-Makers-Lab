@@ -4,38 +4,44 @@ Can a spot on a screen move down as a torch moves up? In [Shadow theatre](../sha
 
 ## 🧪 Family trial
 
-Use a table in a room that can be darkened. Prepare the cards in good light. Start with an opaque black A4 sheet and a matte white one. The child marks a dot 15 cm from the corner and 10 cm above the long edge. An adult makes a single 2 mm opening there with a skewer on a wooden board and puts the skewer away. This is the only adult job. The child folds 4 cm at each short side and stands both sheets on their long edges with the folds pointing away from the torch.
+Use a table in a room that can be darkened. Build the camera in good light from a shoebox of about 32 × 20 × 11 cm. The box stays whole and keeps its floor and all four walls. The child covers one short wall with black card and joins its corners with two lines. They cross in the middle, so another box size works too. With the box standing on its other end, an adult pushes a skewer through the crossing into the empty box and turns it until the hole is 2 mm wide. This is the only planned adult job. If a long wall is glued double, an adult finishes that cut.
 
-1. Lay the torch on a stack of books with its glass sticking out over the edge. Leave 15 cm from the glass to the mask and another 15 cm from the mask to the screen. Measure between the main faces, clear of the folded edges.
-2. Add or remove books until the middle of the glass is about 10 cm above the table. Keep one hand on the torch so it does not roll. Sit to the side, darken the room and look only at the white screen. Mark the middle of the spot with the other hand. Switch off, measure the mark up from the table and record it.
-3. Switch off. Draw a cross where you expect the next spot. Repeat at 15 cm and 5 cm. Keep the distances, the torch and the room lighting the same.
-4. If the beam misses the hole, tilt the torch towards it and keep the middle of the glass at the same height. The straight path from the glass through the hole stays the same. If a card falls, switch off, fold the sides further and measure the gap again.
-5. To measure travel, compare the marks with the room lights on. For the last challenge the child chooses a height between 5 and 15 cm and measures how far the guess was from the spot. A younger child moves the torch by hand and points to the spot.
+The child cuts one slit from the rim to the floor in each long wall, 15 cm behind the black end. The lid is cut across at 15 cm. The short piece shades the front chamber and ends just before the slits. The other piece becomes an open tray for the torch. The screen is baking paper taped over a U-shaped frame of cereal box card. The frame drops into both slits, stands on the floor of the box and lifts out again for measuring.
 
-The first height puts the torch level with the hole, so the first spot gives a reference without revealing the direction of travel. The spot is an image of the glowing torch face and can be about as wide as the head, so the child marks its middle.
+1. Put books under the camera until the hole is 10 cm above the table. Tape the torch into the tray with its glass over the cut edge. Lay the tray on more books with the glass 30 cm in front of the hole and its middle 10 cm above the table.
+2. Darken the room and switch on. Sit behind the camera and look down over its back wall at the paper. Mark the middle of the spot with a pen and write the torch height beside the mark. Look only at the paper.
+3. Switch off. Draw a cross where you expect the next spot. Repeat at 15 cm and 5 cm. Keep the distances, the torch and the room lighting the same and change only the books under the tray.
+4. If the beam misses the hole, tilt the torch towards it and keep the middle of the glass at the same height. The straight path from the glass through the hole stays the same. If the screen leans, tape both ends of the frame to the box.
+5. With the room lights on, lift out the screen. Measure every mark and cross up from the bottom edge of the frame. For the last challenge the child chooses a height between 5 and 15 cm and measures how far the guess was from the spot. For a simpler start one person slowly lifts the torch by hand and the other points to the spot.
 
-Allow about 20 minutes. Estimated additional cost is CZK 0 with leftover card and a skewer, plus an existing or borrowed torch, books, wooden board, ruler and pencil. No purchases, print tests, physical builds or child trials have been recorded.
+The first height puts the torch level with the hole, so the first spot gives a reference without revealing the direction of travel. The spot is an image of the glowing torch face and is about half as wide as the head, so the child marks its middle.
+
+Allow 30–60 minutes. A quick twelve-year-old needs about 32 minutes: 19 for the build, 4 for setting up, 7 for the test with measuring and 2 for putting away. A slow seven-year-old needs about 58 minutes: 35, 7, 13 and 3. Both are desk estimates. Estimated additional cost is CZK 0 with a shoebox, a cereal box, leftover card and baking paper, plus an existing or borrowed torch, books, scissors, ruler, pencil and pen. No purchases, print tests, physical builds or child trials have been recorded.
 
 ## 📐 Geometry
 
-The [Blender model](scripts/pinhole_camera.py) checks the [dimensions](dimensions.yaml) and keeps the 10 cm trial in the scene. Each folded face measured 21.70 cm across, with 4 cm on each side for a total of 29.70 cm. The circular cut measured 2 mm across at 10 cm above the table. Both horizontal gaps measured 15 cm. At each lens height the centre line cleared the opening and hit the white surface. The illustrative full beam angle of 48° covered the opening at all four heights.
+The [Blender model](scripts/pinhole_camera.py) checks the [dimensions](dimensions.yaml) and keeps the 10 cm trial in the scene. The circular cut passes the black card and the box wall and measured 2 mm across at 10 cm above the table. The frame stuck out 1.70 cm beside each lid rim and rose 1.00 cm above the rim of the box. The lid ended 0.28 cm in front of it. At each lens height the centre line cleared the opening and hit the paper. The illustrative full beam angle of 48° covered the opening at all four heights.
 
-The example torch has a 6 cm head and a 2.8 cm handle. Two, four and six example books bring the middle of the glass to 5, 10 and 15 cm. The handle rested at 8.60 cm on a stack of four books measuring 8.60 cm. Real books and torches differ, so the child sets each height with the ruler.
+The distance from the torch to the hole is twice the distance from the hole to the screen. The spot therefore moves half as far as the torch, and all three spots fit inside a box 11.2 cm high. With equal distances the outer spots would land outside the box.
 
-| Lens centre above table (cm) | Ideal centre on screen above table (cm) | Lowest torch edge above table (cm) |
-| ---------------------------: | --------------------------------------: | ---------------------------------: |
-|                            5 |                                      15 |                               2.00 |
-|                           10 |                                      10 |                               7.00 |
-|                           15 |                                       5 |                              12.00 |
-|                           12 |                                       8 |                               9.00 |
+The example torch has a 6 cm head and a 2.8 cm handle. Two, four and six example books under the tray bring the middle of the glass to 5, 10 and 15 cm. Two books of 4.40 cm lift the camera. Real books, boxes and torches differ, so the child sets each height with the ruler.
 
-These are geometry checks. The 12 cm row is one example for the free choice. With equal gaps, the centre line continues the same vertical distance beyond the hole as it travelled to reach it. The [side view](drawings/rays.svg) overlays three separate trials to scale. The render leaves out the hand that steadies the torch. Beam shape, glare, room light and the steadiness of the cards and torch need a physical trial.
+| Lens centre above table (cm) | Ideal centre on screen above table (cm) | Ideal centre above bottom edge of frame (cm) | Lowest torch edge above table (cm) |
+| ---------------------------: | --------------------------------------: | -------------------------------------------: | ---------------------------------: |
+|                            5 |                                   12.50 |                                         7.90 |                               2.00 |
+|                           10 |                                   10.00 |                                         5.40 |                               7.00 |
+|                           15 |                                    7.50 |                                         2.90 |                              12.00 |
+|                           12 |                                    9.00 |                                         4.40 |                               9.00 |
+
+These are geometry checks. The 12 cm row is one example for the free choice. The whole spot, 3.30 cm wide, stayed in the window at every height with at least 0.25 cm to spare. An eye 50 cm behind the black end saw the middle of every spot from 26 to 45 cm above the table without a wall or the lid in the way. A box lower than 11 cm would hide the lower rim of the lowest spot, while its middle stays visible down to 10 cm.
+
+The [side view](drawings/rays.svg) overlays three separate trials to scale. The painted spot in the render stands for the light and its brightness was not calculated. Cutting a real shoebox wall, the stiffness of the cut box, the fit of the frame in its slits, beam shape, room light and the brightness of the spot on baking paper need a physical trial.
 
 ## 💡 Science and precautions
 
 [University of Colorado Boulder’s pinhole demonstration](https://physicslabs.colorado.edu/demos/optics/geometrical-optics/pinhole/introducing-a-pinhole/) shows inverted images of vertically spaced LEDs. This adaptation moves one LED torch between heights. [University of Iowa’s demonstration](https://instructional-resources.physics.uiowa.edu/6a6121-pinhole-camera-pinhole-images) explains the importance of contrast in a dark room.
 
-Use only the LED torch indoors, never sunlight. Keep the light away from faces. Never look through the hole. Switch off if dazzled or if a card falls. Check that the battery cover is secure. Only the adult uses the pointed skewer.
+Use only the LED torch indoors, never sunlight. Keep the light away from faces. Never look through the hole at the torch. The child checks the new hole by daylight from inside the box, before the torch is used. Switch off if dazzled. Check that the battery cover is secure. Only the adult uses the pointed skewer.
 
 ## 🔬 Checked science
 
@@ -47,6 +53,7 @@ Use only the LED torch indoors, never sunlight. Keep the light away from faces. 
 
 ## 📝 Changelog
 
+- **v4.0** — Rebuild *Indoor pinhole camera* as a shoebox camera with a black end, a baking paper screen in two slits and a short lid. Tape the torch into the rest of the lid and set it 30 cm from the hole. Extend the picture guide to 8 steps and set the time to 30–60 minutes.
 - **v3.0** — Add a simpler start and a link to *Box focus camera*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Indoor pinhole camera* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.

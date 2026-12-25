@@ -24,6 +24,8 @@ The [model](scripts/animal_camouflage.py) uses six empty 8.4 × 4.8 cm illustrat
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough.
+
 - **v3.0** — Add a simpler start and a link to *Insect gait*. Set the suggested age to 4–12 instead of 6–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Add family play and discovery tasks to *Camouflage in nature* and revise the trial instructions.

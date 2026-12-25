@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: cardboard-loom
 views:
-  preview: { position: [6, -20, 34], target: [0, -0.7, 0.4], scale: 22, size: [1440, 880] }
-  lab: { position: [0, -22, 32], target: [0, -0.7, 0.4], scale: 22, size: [1440, 708] }
-minutes: 30
+  preview: { position: [6, -22, 32], target: [0.3, -1.6, 0.4], scale: 24, size: [1440, 880] }
+  lab: { position: [1.6, -21, 32], target: [0.3, -1.6, 0.4], scale: 27.5, size: [1440, 708] }
+minutes: 35–70
 age: 7–12
 next: diagonal-fabric
 difficulty: medium

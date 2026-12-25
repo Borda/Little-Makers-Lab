@@ -1,48 +1,54 @@
 title: Magnetické bludiště
 question: 🔮 Odhadni – Jak úzkou zatáčkou projedeš se sponkou?
 materials:
-  - item: 📦 Hladký tenký karton
-    detail: větší než 26 × 24 cm
-  - item: 📎 1 ocelová sponka
+  - item: 📦 Krabice od bot s víkem
+    detail: aspoň 28 × 17 × 10 cm
+  - item: 📄 List papíru A4 a 🟨 průhledná páska
+  - item: 🧻 Toaletní rulička, 📎 1 ocelová sponka
     detail: 3 cm
 tools:
   - item: 🧲 Slabý magnet v krytu
     detail: průměr 4 cm
-  - item: 📚 2 stejně tlusté knihy
-    detail: asi 5 cm
   - item: 📏 Pravítko, ✏️ tužka a ✂️ nůžky
 steps:
-  - "Narýsuj na karton obdélník 26 × 24 cm a vystřihni ho."
-  - "Narýsuj na něj tři cesty. Vyber, kterou pojedeš první. Ke každé šířce zapiš tip ano, nebo ne."
-  - "🧑 Dospělý zkontroluje kryt magnetu. Polož na knihy horní a dolní okraj kartonu, cesty ne."
-  - "Polož sponku podélně na start. Přitiskni pod ni zespodu magnet a pomalu ji veď do cíle. Dojela bez dotyku plné čáry? Zapiš ano, jinak ne. Zkus stejně další cesty."
+  - "🧑 Dospělý zkontroluje kryt magnetu. Jede sponka ve víku s magnetem pod ním? Pak stavěj."
+  - "Narýsuj bludiště, postav stůl a vyrob držátko."
+  - "Vyber, kterou cestou pojedeš první. Ke každé šířce zapiš tip ano, nebo ne."
+  - "Polož sponku podélně na start. Sáhni oknem a přitiskni pod ni magnet. Druhou rukou drž stůl. Pomalu jeď do cíle. Dojela bez dotyku plné čáry? Zapiš ano, jinak ne. Zkus stejně další cesty."
 rows: [Šířka, Můj tip, Projetí]
 variants: [2 cm, 3 cm, 4 cm]
 reason: Magnet táhne ocelovou sponku i přes karton. Tření ji brzdí, a tak v zatáčce zaostane a stočí se k čáře. Vyšel ti tip? Ocel ve dvířkách lednice magnet také přitahuje.
 help: Dohlížejte. Prasklý kryt, volný díl? Stop. Žádné malé či silné magnety. Nic do úst. Po spolknutí magnetu hned k lékaři.
-easier: Mladší rozhodčí hlásí, kdy se sponka dotkne čáry.
-next: Magnet táhl přes jeden karton. Zvládne jich víc?
+easier: Místo stolu polož papír na tenký karton a dvě knihy. Magnet drž v ruce.
+next: Magnet táhl přes víko. Zvládne víc vrstev?
 challenges:
   child: "Jeď třikrát nejužší a třikrát nejširší cestou. O kolik jízd bez dotyku se liší?"
   teen: "Jeď jednou cestou třikrát s pauzou před zatáčkou a třikrát bez ní. Tipni rozdíl v dotycích."
-how: 🛠️ Nakresli cesty a veď sponku
+how: 🛠️ Postav stůl a veď sponku
 why: 💡 Pochop, co táhne sponku
 test: 🧪 Porovnej průjezdy
 improve: 🚀 Vylepši bludiště
-gap: Karton
+gap: Papír
 construction:
   - [
-      "Vyznač tři starty",
-      "Polož vystřižený karton delší stranou směrem k tobě. Na dolním okraji odměř od levého rohu 4, 12 a 20 cm. Z každého místa naměř 8 cm nahoru a udělej tečku. To jsou starty.",
-    ]
-  - [
       "Narýsuj prostřední čáry",
-      "Od každé tečky veď podle pravítka přerušovanou čáru 6 cm nahoru a pak 3 cm doprava. Na její konec nakresli čtvereček. To je cíl.",
+      "Vystřihni z papíru obdélník 26 × 15 cm a polož ho delší stranou k sobě. Na dolním okraji odměř od levého rohu 4 cm, pak 8 cm a znovu 8 cm. Z každého místa naměř 4 cm nahoru a udělej tečku, start. Odtud veď přerušovanou čáru 6 cm nahoru a 3 cm doprava. Na konec nakresli čtvereček, cíl.",
     ]
   - [
       "Narýsuj okraje cest",
       "Okraje rýsuj plnou čarou po obou stranách přerušované. U první cesty jsou od ní 1 cm, u druhé 15 mm, u třetí 2 cm. Začni 15 mm pod tečkou a skonči 15 mm za čtverečkem. Oba konce cesty nech otevřené.",
     ]
+  - [
+      "Postav herní stůl",
+      "🧑 Dospělý vystřihne nůžkami okno v delší stěně krabice, 3 cm od rohů a 8 cm hluboké. Papír přilep páskou za rohy do víka. Polož víko na krabici okraji nahoru tak, aby starty byly u okna. Zvenku ho přilep ke krabici šesti proužky pásky.",
+    ]
+  - [
+      "Vyrob držátko",
+      "Zkrať ruličku na 7 cm. Jeden konec 4krát nastřihni 15 mm hluboko a cípy ohni dovnitř. Postav ji cípy nahoru a doprostřed polož magnet. Přilep ho dvěma proužky pásky do kříže. Konce proužků přitiskni na ruličku. Drží magnet, když držátko otočíš? Po hře ho i se sponkou ukliď z dosahu malých dětí.",
+    ]
 checks:
-  - ["Sponka zůstala stát", "Přitiskni magnet celou plochou zespodu ke kartonu. Vrať sponku na start a jeď pomaleji."]
+  - [
+      "Sponka zůstala stát",
+      "Přitiskni magnet celou plochou k víku a jeď pomaleji. Nejela ani před stavbou? Vezmi krabici s tenčím víkem.",
+    ]
   - ["Sponka leží na startu napříč", "Otoč ji podél přerušované čáry. Pak se vejde mezi plné čáry."]

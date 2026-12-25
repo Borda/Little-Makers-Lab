@@ -1,8 +1,20 @@
-# Centimetres. A blank A5 sheet and one movable paper slip.
-width: 21
-height: 14.8
-thickness: 0.028
+# Centimetres. The bottom of a cereal box stands on its narrow side and carries the scale.
+box_width: 19
+box_depth: 6
+cut_height: 10
+card_thickness: 0.05
+paper_thickness: 0.012
+paper_width: 10
+paper_height: 18
 interval: 1
-pointer_width: 2
-pointer_height: 1
-pointer_thickness: 0.024
+scale_margin: 3
+tick_length: 0.9
+column_width: 2
+column_length: 17
+bulb_diameter: 3
+column_margin: 2
+glue_length: 1
+arrow_strip: 8
+arrow_height: 2
+arrow_point: 1.2
+arrow_play: 0.05

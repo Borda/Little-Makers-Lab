@@ -18,6 +18,7 @@ These are geometric values for no sliding and a cart that always points along th
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the supplies and the adult help. Correct the English wording of the explanation and the challenges. Ask for a larger piece of cardboard, 30 × 21 cm.
 - **v4.0** — Add a simpler start and a link to *Box chassis*. Set the suggested age to 7–12 instead of 9–12. Set the time to 40 minutes instead of 35. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Wheels and bend guide* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Wheels in a bend* and revise the trial heading.

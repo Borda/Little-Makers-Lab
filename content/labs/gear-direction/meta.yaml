@@ -1,10 +1,10 @@
-version: v4.0
+version: v5.0
 model: gear-direction
 generator: gear-drawings
 views:
-  preview: { position: [0, -15, 36], target: [0, 0, 1.4], scale: 29, size: [1440, 880] }
-  lab: { position: [0, -15, 36], target: [0, 0, 1.4], scale: 28.5, size: [1440, 760] }
-minutes: 60
+  preview: { position: [9, -40, 19], target: [0, 4, 8.6], scale: 40, size: [1440, 880] }
+  lab: { position: [9, -40, 19], target: [0, 4, 8.9], scale: 46, size: [1440, 760] }
+minutes: 45–80
 age: 10–12
 next: reel-drive
 difficulty: advanced
@@ -14,17 +14,17 @@ image: drawings/cover.svg
 illustrations:
   - drawings/glue.svg
   - drawings/cut.svg
+  - drawings/strip.svg
   - drawings/holes.svg
-  - drawings/plan.svg
-  - drawings/axles.svg
+  - drawings/pin.svg
   - drawings/mesh.svg
   - drawings/two.svg
   - drawings/three.svg
 troubleshooting:
-  - { image: drawings/gap.svg, step: 6 }
-  - { image: drawings/lean.svg, step: 5 }
+  - { image: drawings/gap.svg, step: 4 }
+  - { image: drawings/bent.svg, step: 2 }
 trial_values: [2, 3]
 sheet:
   image: drawings/generated/template.svg
-  outlines_mm: [[93, 93, 3], [30, 30, 3], [50, 50, 1]]
+  outlines_mm: [[93, 93, 3], [176, 16, 1], [50, 50, 1]]
 craft: drawings/craft.svg

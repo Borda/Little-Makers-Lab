@@ -6,10 +6,15 @@ flange_margin: 0.5
 cardboard_thickness: 0.5
 washer_diameter: 1.5
 axle_diameter: 0.3
-axle_length: 4
+# The axle stands on the table, passes the floor and the lid and rises above the closed box.
+axle_above: 2.5
 bore_diameter: 0.36
-axle_embed: 1.5
-clay: [11, 6, 2]
+# Closed box with its lid. The skewer pierces its own snug holes.
+shoebox: [16, 10, 6]
+box_wall: 0.15
+lid_height: 2.5
+lid_gap: 0.1
+box_hole_diameter: 0.3
 band_width: 0.3
 band_thickness: 0.05
 band_flat_length: 9

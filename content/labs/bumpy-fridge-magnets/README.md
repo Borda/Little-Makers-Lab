@@ -23,6 +23,7 @@ Run `make model bumpy-fridge-magnets` from the repository root. The model uses a
 
 ## 📝 Changelog
 
+- **v1.1** — Correct the English wording of the link to the next lab. Redraw the walkthrough.
 - **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Fridge magnet rides* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

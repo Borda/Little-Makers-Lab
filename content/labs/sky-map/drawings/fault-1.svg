@@ -1,26 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Tape across the top edge of the card holds the circle</title>
+  <title>Tape across the horizon holds the wheel</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <circle cx="200" cy="90" r="80" fill="#234673" stroke="#153449" stroke-width="2.5"/>
-  <path d="M122.0 90H278.0M200 12.0V168.0" fill="none" stroke="#7F9FC8" stroke-width="1.5"/>
-  <path d="M196.6 86.6L203.4 93.4M196.6 93.4L203.4 86.6" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
-  <path d="M184.0 90.0L189.6 82.8L191.2 98.0Z" fill="none" stroke="#FFE5A1" stroke-width="1.8"/>
-  <circle cx="184" cy="90" r="3.36" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <circle cx="189.6" cy="82.8" r="2.24" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <circle cx="191.2" cy="98" r="2.24" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <path d="M200.0 58.0L194.4 64.4L206.4 67.6Z" fill="none" stroke="#FFE5A1" stroke-width="1.8"/>
-  <circle cx="200" cy="58" r="3.36" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <circle cx="194.4" cy="64.4" r="2.24" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <circle cx="206.4" cy="67.6" r="2.24" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <path d="M256.0 90.0L246.4 82.0L236.0 96.4Z" fill="none" stroke="#FFE5A1" stroke-width="1.8"/>
-  <circle cx="256" cy="90" r="3.36" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <circle cx="246.4" cy="82" r="2.24" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <circle cx="236" cy="96.4" r="2.24" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
-  <text data-role="part" x="167.02" y="100.44" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
-  <text data-role="part" x="200" y="52.4" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
-  <text data-role="part" x="258.4" y="77.2" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">C</text>
-  <rect x="120" y="130" width="160" height="64" rx="1" fill="#DC9B60" stroke="#8F4A26" stroke-width="2.5"/>
-  <rect x="122" y="186" width="156" height="6" rx="0" fill="#C98548" stroke="#C98548" stroke-width="0"/>
-  <rect x="136" y="119.6" width="16" height="20.8" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-  <rect x="248" y="119.6" width="16" height="20.8" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="120" y="70" width="160" height="130" rx="0" fill="#F3B8A4" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="200" cy="100" r="91.5" fill="#E9C08A" stroke="#8A5A12" stroke-width="2"/>
+  <circle cx="200" cy="100" r="90" fill="#234673" stroke="#153449" stroke-width="2"/>
+  <path d="M112.0 100H288.0M200 12.0V188.0" fill="none" stroke="#7F9FC8" stroke-width="1.5"/>
+  <circle cx="200" cy="100" r="5" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
+  <path d="M180.0 100.0L187.0 91.0L189.0 110.0Z" fill="none" stroke="#FFE5A1" stroke-width="1.8"/>
+  <circle cx="180" cy="100" r="4.2" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <circle cx="187" cy="91" r="2.8" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <circle cx="189" cy="110" r="2.8" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <path d="M200.0 60.0L193.0 68.0L208.0 72.0Z" fill="none" stroke="#FFE5A1" stroke-width="1.8"/>
+  <circle cx="200" cy="60" r="4.2" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <circle cx="193" cy="68" r="2.8" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <circle cx="208" cy="72" r="2.8" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <path d="M270.0 100.0L258.0 90.0L245.0 108.0Z" fill="none" stroke="#FFE5A1" stroke-width="1.8"/>
+  <circle cx="270" cy="100" r="4.2" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <circle cx="258" cy="90" r="2.8" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <circle cx="245" cy="108" r="2.8" fill="#FFF2BF" stroke="#FFF2BF" stroke-width="0.5"/>
+  <text data-role="part" x="161.8" y="110.4" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">A</text>
+  <text data-role="part" x="200" y="53" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">B</text>
+  <text data-role="part" x="266" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">C</text>
+  <rect x="120" y="150" width="160" height="50" rx="0" fill="#E9C08A" stroke="#8A5A12" stroke-width="2.2"/>
+  <path d="M184.0 190.0L184.0 172.0L200.0 159.0L216.0 172.0L216.0 190.0ZM196.0 190.0L196.0 180.0L204.0 180.0L204.0 190.0" fill="none" stroke="#153449" stroke-width="1.3"/>
+  <path d="M154.0 190.0L154.0 179.0" fill="none" stroke="#153449" stroke-width="1.95"/>
+  <circle cx="154" cy="169.5" r="9.5" fill="none" stroke="#153449" stroke-width="1.3"/>
+  <path d="M246.0 190.0L246.0 179.0" fill="none" stroke="#153449" stroke-width="1.95"/>
+  <circle cx="246" cy="169.5" r="9.5" fill="none" stroke="#153449" stroke-width="1.3"/>
+  <rect x="135" y="130" width="22" height="44" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <rect x="243" y="130" width="22" height="44" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
 </svg>

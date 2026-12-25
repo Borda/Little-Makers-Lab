@@ -1,18 +1,24 @@
-# Centimetres from the upper front edge to the centre of the clay.
+# Centimetres from the pinch point, the lower edges of the two rulers, to the middle of the nut.
 lengths: [30, 20, 10]
-# The same sideways shift for every length, one ball width.
-offsets: [3, 3, 3]
-clay_diameter: 3
-string_length: 40
-knot_allowance: 3
+# The same sideways shift for every length, one nut width.
+offsets: [2.4, 2.4, 2.4]
+# An M16 nut across its flats, its thickness and its hole.
+nut_width: 2.4
+nut_thickness: 1.3
+nut_hole: 1.4
+string_length: 50
+knot_allowance: 8
 string_radius: 0.075
-board_depth: 30
-board_width: 23
-board_thickness: 1.6
-overhang: 5
+# Two flat rulers lie edge to edge. The string sits between them, 2 cm from their free ends.
+ruler_size: [3, 30, 0.3]
+overhang: 8
+string_from_end: 2
+# A clothes peg grips the outer edge of the right ruler and the string on it. Length, width, height of one arm.
+peg_size: [7.2, 1, 1.2]
+peg_grip: 1.6
+peg_from_string: 2
+tape_length: 5
 tape_width: 2
-tape_length: 6
-# Two books rest behind the table edge with a gap for the string.
-book_size: [10.5, 18, 2.5]
-book_gap: 2
-book_start: 7
+# Two books lie one on the other across both rulers, behind the table edge.
+book_size: [15, 20, 2.4]
+book_start: 4

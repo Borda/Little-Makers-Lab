@@ -5,7 +5,7 @@ materials:
     detail: každé 3 cm
   - item: 📄 Papír, 🧵 látka, 🔳 bublinky
     detail: 15 × 15 cm
-  - item: 🟨 3 proužky pásky
+  - item: 🟨 5 proužků pásky
     detail: po 6 cm
 tools:
   - item: 🟫 Dřevěné prkénko
@@ -24,8 +24,8 @@ help: Plastelína a fólie nepatří dětem do tří let. Nohy patří mimo prk�
 easier: Mladší pomocník uválí vajíčka a po pádu na nich hledá plošku.
 next: Měkký obal vajíčko zbrzdil. Teď slož papírový polštář.
 challenges:
-  child: Pusť papírový balíček i z výšky kolen. O kolik mm se plošky liší?
-  teen: Slož papír do harmoniky a zabal vajíčko. Tipni plošku a změř ji.
+  child: Uválej vajíčko znovu. Zabal ho do papíru a slep novou páskou. Pusť ho z výšky kolen. O kolik mm se plošky liší?
+  teen: Uválej vajíčko znovu. Slož papír do harmoniky a vajíčko zabal s novou páskou. Tipni plošku a změř ji.
 how: 🛠️ Zabal vajíčko
 why: 💡 Pochop, jak obal chrání
 test: 🧪 Vyzkoušej tři obaly
@@ -60,5 +60,5 @@ checks:
   - ["Balíček se otevřel", "Uválej vajíčko znovu do kuličky. Omotej pásku těsně nad ním a pevně přitiskni její konec."]
   - [
       "Balíček minul prkénko",
-      "Uválej vajíčko znovu do kuličky. Posuň prkénko přímo pod balíček a pusť ho ještě jednou.",
+      "Uválej vajíčko znovu do kuličky a stejně ho zabal. Posuň prkénko přímo pod balíček a pusť ho ještě jednou.",
     ]

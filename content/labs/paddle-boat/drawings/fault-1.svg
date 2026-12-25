@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 216" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" stroke-linecap="round" stroke-linejoin="round">
   <title>Seen from the stern, one skewer sits lower and the paddle leans</title>
-  <rect x="128.75" y="40" width="142.5" height="97.5" rx="2" fill="#C5D3DB" stroke="#4A6273" stroke-width="2.8"/>
-  <g transform="translate(200 107.5) rotate(13.7608)">
-    <rect x="-45" y="-60" width="90" height="60" rx="0" fill="#F98A3C" stroke="#9C2F22" stroke-width="2.8"/>
-    <rect x="-45" y="0" width="90" height="60" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.8"/>
+  <path d="M128 28L272 28L272 136L128 136Z" fill="#E3ECF1" stroke="#4A6273" stroke-width="2.8"/>
+  <rect x="128" y="76" width="144" height="60" rx="1" fill="#C5D3DB" stroke="#4A6273" stroke-width="2.8"/>
+  <g transform="translate(200 106) rotate(14)">
+    <rect x="-38" y="-60" width="76" height="60" rx="0" fill="#F98A3C" stroke="#9C2F22" stroke-width="2.8"/>
+    <rect x="-38" y="0" width="76" height="60" rx="0" fill="#FFFFFF" stroke="#4A6273" stroke-width="2.8"/>
+    <rect x="-39" y="45" width="78" height="15" rx="0" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
   </g>
-  <path d="M126.5 89.5L273.5 125.5" fill="none" stroke="#9C2F22" stroke-width="7"/>
-  <path d="M126.5 89.5L273.5 125.5" fill="none" stroke="#E84A3F" stroke-width="4"/>
-  <circle cx="126.5" cy="89.5" r="9" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
-  <circle cx="126.5" cy="89.5" r="3.6" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
-  <circle cx="273.5" cy="125.5" r="9" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
-  <circle cx="273.5" cy="125.5" r="3.6" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
-  <g transform="translate(200 107.5) rotate(13.7608)">
-    <rect x="-24" y="-12" width="48" height="24" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M138.0 90.5L262.0 121.5" fill="none" stroke="#9C2F22" stroke-width="8"/>
+  <path d="M138.0 90.5L262.0 121.5" fill="none" stroke="#E84A3F" stroke-width="4"/>
+  <g transform="translate(200 106) rotate(14)">
+    <rect x="-39" y="-12" width="78" height="24" rx="1" fill="#FAC151" stroke="#8A5A12" stroke-width="2.2"/>
   </g>
+  <circle cx="138" cy="90.5" r="9" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <circle cx="138" cy="90.5" r="3.6" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
+  <circle cx="262" cy="121.5" r="9" fill="#FAC151" stroke="#8A5A12" stroke-width="2.4"/>
+  <circle cx="262" cy="121.5" r="3.6" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.8"/>
 </svg>

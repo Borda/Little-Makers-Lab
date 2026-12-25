@@ -1,17 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Stack the base, square and wheel, then push the pin down through the holes</title>
-  <path d="M116.2 207.2L275.8 207.2L275.8 205.4L116.2 205.4Z" fill="#C98F55" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M116.2 205.4L275.8 205.4L275.8 126.9L116.2 126.9Z" fill="#E9C08A" stroke="#8F4A26" stroke-width="2"/>
-  <ellipse cx="192.2" cy="161.8" rx="2.7" ry="1.5" fill="#FFFFFF" stroke="#153449" stroke-width="1.7"/>
-  <path d="M177.0 132.5L207.4 132.5L207.4 130.6L177.0 130.6Z" fill="#C98F55" stroke="#8F4A26" stroke-width="1.7"/>
-  <path d="M177.0 130.6L207.4 130.6L207.4 113.2L177.0 113.2Z" fill="#F3D5A8" stroke="#8F4A26" stroke-width="1.7"/>
-  <ellipse cx="192.2" cy="121.9" rx="2.7" ry="1.5" fill="#FFFFFF" stroke="#153449" stroke-width="1.7"/>
-  <path d="M192.2 102.0L192.2 94.4L229.8 93.1L220.4 87.7L245.4 71.5L232.1 71.5L229.8 50.0L220.4 55.3L192.2 41.0L192.2 48.6L154.6 50.0L164.0 55.3L139.0 71.5L152.3 71.5L154.6 93.1L164.0 87.7Z" fill="#9CCBE6" stroke="#1F4E86" stroke-width="2"/>
-  <path d="M192.2 102.0L192.2 94.4L179.4 95.5Z" fill="#EE7C63" stroke="#9C2F22" stroke-width="1.7"/>
-  <ellipse cx="192.2" cy="71.5" rx="2.7" ry="1.5" fill="#FFFFFF" stroke="#153449" stroke-width="1.7"/>
-  <path d="M192.2 105.5L192.2 109.2M192.2 113.2L192.2 116.9M192.2 135.9L192.2 140.2M192.2 144.2L192.2 148.5M192.2 152.5L192.2 156.8" fill="none" stroke="#066E69" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M189.9 11.5V39.1M194.5 11.5V39.1" fill="none" stroke="#8A5A12" stroke-width="4.14"/>
-  <path d="M189.9 11.5V39.1M194.5 11.5V39.1" fill="none" stroke="#E6C063" stroke-width="1.84"/>
-  <path d="M181.8 11.5Q192.2 1.2 202.5 11.5Z" fill="#E6C063" stroke="#8A5A12" stroke-width="1.7"/>
-  <path d="M192.2 44.53L192.2 63.53M197.3 56.1L192.2 63.53L187.1 56.1" fill="none" stroke="#066E69" stroke-width="4"/>
+  <title>Push the pencil through the wheel and the right wall, tape the string on and lead it out in front</title>
+  <path d="M17.6 169.7L62.4 187.9L62.4 57.1L17.6 38.9Z" fill="#EBD3AC"/>
+  <path d="M17.6 169.7L30.7 175.0L30.7 44.2L17.6 38.9Z" fill="#E2C492"/>
+  <path d="M62.4 187.9L142.4 164.9L142.4 34.1L62.4 57.1Z" fill="#F5E4C6"/>
+  <path d="M17.6 38.9L62.4 57.1L142.4 34.1L97.6 15.9Z" fill="#FBF1DE" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M30.7 44.2L110.7 21.2" fill="none" stroke="#8F4A26" stroke-width="1.4"/>
+  <path d="M30.7 175.0L30.7 44.2" fill="none" stroke="#8F4A26" stroke-width="1.4"/>
+  <path d="M62.4 187.9L62.4 57.1" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M17.6 169.7L17.6 38.9" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M142.4 164.9L142.4 34.1" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M17.6 169.7q7.3 -1.8 11.2 4.6q3.9 6.4 11.2 4.6q7.3 -1.8 11.2 4.6q3.9 6.4 11.2 4.6" fill="none" stroke="#4A6273" stroke-width="1.6"/>
+  <path d="M62.4 187.9q5.5 -6.1 13.3 -3.8q7.9 2.3 13.3 -3.8q5.5 -6.1 13.3 -3.8q7.9 2.3 13.3 -3.8q5.5 -6.1 13.3 -3.8q7.9 2.3 13.3 -3.8" fill="none" stroke="#4A6273" stroke-width="1.6"/>
+  <circle cx="40.0125" cy="107.922" r="1.8" fill="#153449"/>
+  <circle cx="97.926" cy="106.839" r="3.4" fill="#153449"/>
+  <path d="M107.4 93.6L89.6 98.7L89.6 120.5L107.4 115.4Z" fill="#C98F55" stroke="#8F4A26" stroke-width="1.4"/>
+  <path d="M68.7 116.5L76.5 114.3L77.8 140.9L83.3 132.6L99.8 145.8L99.8 136.2L121.8 128.3L116.3 123.1L130.9 98.7L123.1 100.9L121.8 74.3L116.3 82.6L99.8 69.4L99.8 79.0L77.8 86.9L83.3 92.1Z" fill="#9CCBE6" stroke="#1F4E86" stroke-width="2"/>
+  <path d="M68.7 116.5L76.5 114.3L74.3 107.1Z" fill="#EE7C63" stroke="#9C2F22" stroke-width="1.7"/>
+  <circle cx="99.79" cy="107.598" r="3" fill="#153449"/>
+  <path d="M112.8 112.9L172.5 137.2" fill="none" stroke="#1F6B45" stroke-width="6.924" stroke-linecap="butt"/>
+  <path d="M112.8 112.9L172.5 137.2" fill="none" stroke="#6CC08B" stroke-width="4.524" stroke-linecap="butt"/>
+  <path d="M112.0 115.0L107.2 110.6L113.7 110.8Z" fill="#F6DDB4" stroke="#8F4A26" stroke-width="1.3"/>
+  <path d="M168.8 157.5L131.5 142.3M137.5 151.5L131.5 142.3L142.2 140" fill="none" stroke="#066E69" stroke-width="5"/>
+  <path d="M317.9 212.9L363.4 194.4L363.4 28.1L317.9 46.6Z" fill="#EBD3AC"/>
+  <path d="M317.9 212.9L236.6 189.6L236.6 23.3L317.9 46.6Z" fill="#DDBF8E"/>
+  <path d="M236.6 189.6L282.1 171.1L282.1 36.3L236.6 23.3L236.6 23.3Z" fill="#C9A574" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M317.9 212.9L317.9 212.9L317.9 181.3L282.1 171.1L236.6 189.6Z" fill="#B98F5C" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M317.9 46.6L363.4 28.1L282.1 4.7L236.6 23.3Z" fill="#FBF1DE" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M317.9 212.9L317.9 46.6" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M363.4 194.4L363.4 28.1" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M236.6 189.6L236.6 23.3" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M317.9 212.9L363.4 194.4" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <path d="M317.9 212.9L236.6 189.6" fill="none" stroke="#8F4A26" stroke-width="1.8"/>
+  <circle cx="340.677" cy="98.3343" r="1.8" fill="#153449"/>
+  <path d="M327.3 78.7L276.5 99.4" fill="none" stroke="#1F6B45" stroke-width="7.002" stroke-linecap="butt"/>
+  <path d="M327.3 78.7L276.5 99.4" fill="none" stroke="#6CC08B" stroke-width="4.602" stroke-linecap="butt"/>
+  <path d="M275.6 97.3L271.5 101.4L277.3 101.5Z" fill="#F6DDB4" stroke="#8F4A26" stroke-width="1.4"/>
+  <path d="M308.3 86.4L305.6 107.1" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M313.6 79.8L302.2 84.4L302.2 93.3L313.6 88.7Z" fill="#FAC151" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M340.7 98.3Q334.7 104.3 337.7 134.6T342.0 170.8" fill="none" stroke="#153449" stroke-width="2.6"/>
 </svg>

@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: climbing-figure
 views:
   preview: { position: [-6, -100, 36], target: [0, 0, 21], scale: 78, size: [1160, 640] }
   lab: { position: [-6, -100, 36], target: [0, 0, 20.6], scale: 86, size: [1160, 571] }
-minutes: 30
+minutes: 30–65
 age: 7–12
 next: cardboard-ratchet
 difficulty: medium

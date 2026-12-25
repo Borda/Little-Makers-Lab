@@ -3,7 +3,7 @@
 Purpose: Model how pressing one syringe of a pair moves the matching joint of the other arm.
 Scope: Rigid geometry and equal transferred volumes. Friction, leaks, bending card and tape need a bench trial.
 Usage: Run make model mirror-arm or make render mirror-arm.
-Outputs: Log the start angles, the predicted answer of arm B, the syringe settings and the clearances.
+Outputs: Log the start angles, the predicted answer of arm B, the syringe settings, the saddle fit and the clearances.
 Failure: Raise ValueError when a joint leaves its syringe scale or fan, or when parts would collide.
 Used by: The shared Blender studio.
 """
@@ -64,6 +64,30 @@ def _start(d):
         spans = [length(d, q) for q in (a, b)]
         print(f"  Hole spacing {min(spans) * 10:.0f}-{max(spans) * 10:.0f} mm.")
     return starts
+
+
+def _fit(d):
+    """Check that each saddle holds the wings of its syringe and leaves the plunger free."""
+    length, base, wall = d["saddle"]
+    thick, depth, span = d["wings"]
+    radius = d["bore"] / 2 + d["barrel_wall"]
+    axis = d["pin_head"] + radius
+    behind = length - d["saddle_front"] - d["flange"] - d["notch"] / 2
+    pad = d["collapsed_pins"] - d["pad_to_hole"] - 0.16 - (length - d["saddle_front"])
+    through = (span - base) / 2 - d["saddle_card"]
+    checks = {
+        "play of the wings in the notch": d["notch"] - thick,
+        "card behind the notch": behind,
+        "wing past each wall": through,
+        "wall above the middle of the wings": wall - axis,
+        "wings above the bottom": axis - depth / 2,
+        "barrel to each wall": base / 2 - radius,
+        "saddle to the pushed-in plunger": pad,
+    }
+    for label, gap in checks.items():
+        print(f"Saddle, {label}: {gap * 10:.1f} mm.")
+        if gap <= 0:
+            raise ValueError(f"The saddle does not fit: {label}")
 
 
 def _prism(name, outline, back, front, finish):
@@ -139,6 +163,27 @@ def _round(name, start, end, radius, finish):
         face.use_smooth = len(face.vertices) == 4
 
 
+def _saddle(d, place, side, look):
+    """Fold a card saddle round the barrel, let the wings through its notches and tape it.
+
+    place moves a part from the hole of the saddle to the scene.
+    """
+    length, base, wall = d["saddle"]
+    thin, front = d["saddle_card"], d["saddle_front"]
+    depth = thin + d["pin_head"] + d["bore"] + 2 * d["barrel_wall"]
+    cut = d["flange"] - d["notch"] / 2, d["flange"] + d["notch"] / 2
+    parts = [("Card saddle", (length / 2 - front, side * thin / 2, 0), (length, thin, base), "strip", 0.02)]
+    for a, b in ((-front, cut[0]), (cut[1], length - front)):
+        for z in (-1, 1):
+            spot = ((a + b) / 2, side * wall / 2, z * (base + thin) / 2)
+            parts.append(("Saddle wall", spot, (b - a, wall, thin), "strip", 0.02))
+    for t in (-front, 2.8):
+        parts.append(("Yellow tape", (t, side * depth / 2, 0), (1.2, depth + 0.08, base + 0.3), "tape", 0.25))
+    for name, spot, size, finish, bevel in parts:
+        part = box(name, spot, size, look[finish], bevel)
+        part.matrix_world = place @ part.matrix_world
+
+
 def _syringe(d, first, last, side, ml, look):
     """Lay one syringe beside the arm.
 
@@ -146,7 +191,7 @@ def _syringe(d, first, last, side, ml, look):
     """
     axis = (last - first).normalized()
     radius = d["bore"] / 2 + d["barrel_wall"]
-    centre = first + Vector((0, side * (d["card"] * 0.75 + radius), 0))
+    centre = first + Vector((0, side * (d["saddle_card"] + d["pin_head"] + radius), 0))
     level = d["zero"] + ml / (pi * (d["bore"] / 2) ** 2)
     pad = (last - first).length - d["pad_to_hole"]
 
@@ -160,15 +205,13 @@ def _syringe(d, first, last, side, ml, look):
     _round("White plastic plunger", at(level + 0.3), at(pad), 0.3, look["white"])
     _round("White plastic pad", at(pad - 0.16), at(pad), 0.95, look["white"])
     turn = Matrix.Translation(centre) @ Matrix.Rotation(-atan2(axis.z, axis.x), 4, "Y")
-    wings = box("Clear wings", (d["flange"], 0, 0), (0.18, 1.7, 3.2), look["clear"], 0.05)
+    wings = box("Clear wings", (d["flange"], 0, 0), d["wings"], look["clear"], 0.05)
     wings.matrix_world = turn @ wings.matrix_world
-    for t in (-1.6, 1.6):
-        _round("Yellow tape", at(t - 0.4), at(t + 0.4), radius + 0.03, look["tape"])
-    # The strip lies between the barrel and the arm. The plunger tab folds over the pad.
-    plane = side * d["card"] * 0.4
-    for base, long in ((first, 4.0), (last, 2.0)):
-        part = box("Card strip", (0, plane, 0), (long, d["card"] * 0.7, d["strip"]), look["strip"], 0.03)
-        part.matrix_world = Matrix.Translation(base - centre) @ turn @ part.matrix_world
+    # The bottom of the saddle lies between the barrel and the arm. The plunger tab folds over the pad.
+    _saddle(d, Matrix.Translation(first - centre) @ turn, side, look)
+    thin = d["saddle_card"]
+    tab = box("Card tab", (0, side * thin / 2, 0), (2.0, thin, d["strip"]), look["strip"], 0.02)
+    tab.matrix_world = Matrix.Translation(last - centre) @ turn @ tab.matrix_world
     foot = box("Folded card foot", (pad + 0.1, 0, 0), (0.2, 1.5, d["strip"]), look["strip"], 0.03)
     foot.matrix_world = turn @ foot.matrix_world
     return at(d["tip"]), axis
@@ -192,10 +235,26 @@ def _fan(d):
     return [(-1.5, -1), (0, -1), *arc, (0, 1), (-1.5, 1)]
 
 
+def _face(d, look):
+    """Draw the robot face and both letters on the bottom of the box."""
+    height = d["box"][2]
+    for x in (-2.6, 2.6):
+        for radius, finish, y in ((1.35, "ink", -0.02), (1.05, "eye", -0.03), (0.5, "ink", -0.04)):
+            _round("Drawn eye", Vector((x, 0.02, height - 4)), Vector((x, y, height - 4)), radius, look[finish])
+    smile = [Vector((2.5 * sin(q), -0.03, height - 5.6 - 1.6 * cos(q))) for q in (i * pi / 24 for i in range(-10, 11))]
+    _tube("Drawn mouth", smile, 0.14, look["ink"])
+    for x, name in ((-6.6, "A"), (6.6, "B")):
+        bpy.ops.object.text_add(location=(x, -0.03, height - 5.4), rotation=(pi / 2, 0, 0))
+        letter = bpy.context.object
+        letter.data.body, letter.data.size, letter.data.align_x = name, 3.6, "CENTER"
+        letter.data.materials.append(look["ink"])
+
+
 def assemble() -> None:
     """Pose both arms at the start and check the room around them."""
     d = dimensions()
     shoulder, elbow = _start(d)
+    _fit(d)
     width, depth, height = d["box"]
     inset_x, inset_z = d["hinge_inset"]
     card, strip = d["card"], d["strip"]
@@ -206,17 +265,20 @@ def assemble() -> None:
         "rubber": material("Dark rubber seal", (0.03, 0.034, 0.038), (2, 2, 2), 0.002),
         "white": material("White plastic plunger", (0.80, 0.84, 0.86), (1, 1, 1), 0, 0.3),
         "tape": material("Yellow masking tape", (0.98, 0.73, 0.24), (12, 12, 12), 0.002),
-        "strip": material("Brown card strip", (0.63, 0.37, 0.17), (10, 12, 12), 0.006),
+        "strip": material("Brown card saddle", (0.63, 0.37, 0.17), (10, 12, 12), 0.006),
+        "ink": material("Dark ink", (0.02, 0.03, 0.04), (1, 1, 1), 0),
+        "eye": material("White paint", (0.90, 0.90, 0.86), (12, 12, 12), 0.002),
     }
     clear_wall(look["clear"])
     liquid(look["water"], (0.48, 0.82, 0.98), ripple=0)
     board = material("Brown cardboard arm", (0.80, 0.56, 0.30), (12, 12, 12), 0.008)
-    teal = material("Dark teal cardboard box", (0.062, 0.27, 0.24), (5, 5, 5), 0.004)
+    teal = material("Pale green cardboard box", (0.30, 0.62, 0.52), (5, 5, 5), 0.004)
     paper = material("White paper fan", (0.90, 0.90, 0.86), (12, 12, 12), 0.002)
-    ink = material("Dark ink", (0.02, 0.03, 0.04), (1, 1, 1), 0)
+    ink = look["ink"]
     brass = material("Brass split pin", (0.80, 0.52, 0.16), (1, 1, 1), 0, 0.28)
 
     box("Shoebox", (0, depth / 2, height / 2), d["box"], teal, 0.12)
+    _face(d, look)
     tips = {}
     for name, sign, index in (("A", -1, 0), ("B", 1, 1)):
         ml = d["start_ml"][index]
@@ -240,7 +302,9 @@ def assemble() -> None:
         plate("Shoulder fan", turned(_fan(d), 0), -0.05, -0.02, paper)
         plate("Upper arm", turned(_strip(d["boom"], d["margin"], half), upper), front, -0.1, board)
         reach, up = d["end_link"], d["crank"] + d["margin"]
-        shape = [(-half, -half), (reach, -half), (reach, half), (half, half), (half, up), (-half, up)]
+        gap, deep = d["finger_gap"][0] / 2, reach - d["finger_gap"][1]
+        fingers = [(reach, -half), (reach, -gap), (deep, -gap), (deep, gap), (reach, gap), (reach, half)]
+        shape = [(-half, -half), *fingers, (half, half), (half, up), (-half, up)]
         plate("Forearm", turned(shape, upper + fore, joint), -0.08, -0.08 + card, board)
         plate("Elbow fan", turned(_fan(d), upper, joint), front - 0.05, front - 0.02, paper)
         for middle, tilt, y in (((0, 0), 0, -0.052), (joint, upper, front - 0.052)):
@@ -271,10 +335,6 @@ def assemble() -> None:
         if tail < inset_x + 1.5 or elbow_z < 1:
             raise ValueError("Leave room for the hose beside the box and for the elbow above the table")
         print(f"Arm {name}: elbow {elbow_z:.1f} cm above the tray, hose tip {tail - inset_x:.1f} cm beside the box.")
-        bpy.ops.object.text_add(location=(sign * 6, -0.06, 11.2), rotation=(pi / 2, 0, 0))
-        letter = bpy.context.object
-        letter.data.body, letter.data.size, letter.data.align_x = name, 4.2, "CENTER"
-        letter.data.materials.append(paper)
 
     reach = hypot(*(a - b for a, b in zip(tips["A"][0][0].xz, tips["B"][0][0].xz)))
     print(f"Lower hose spans {reach:.1f} cm.")

@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: sail-car
 views:
   preview: { position: [-30, -42, 26], target: [0, 0, 8.6], scale: 36, size: [1440, 880] }
   lab: { position: [-30, -42, 24], target: [0, 0, 8.0], scale: 42, size: [1440, 680] }
-minutes: 30
+minutes: 25–50
 age: 7–12
 next: paper-wing
 difficulty: easy

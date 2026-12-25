@@ -15,7 +15,7 @@ tools:
   - item: ✂️ Scissors and ✏️ pencil
 steps:
   - Stick the sticker to the box floor. Cover half with card and tape its outer edge. That is your flap.
-  - Close the lid for ⏳ 10 min. Draw guesses. 🧑 An adult darkens the room. Sit, take off the lid and lift the flap. Are both halves dark?
+  - Close the lid for ⏳ 10 min. Draw guesses. Then set the timer for 60 s. 🧑 An adult darkens the room. Sit, take off the lid and lift the flap. Are both halves dark?
   - Press the flap. Shine down from 15 cm for ⏳ 60 s, not into eyes. If it dazzles or feels hot, switch off.
   - Switch off and lift the flap. Count aloud. Look now, at 10 and at 30. ✅ Light on. Draw what glowed.
 rows: [After switching off, My guess, Result]
@@ -23,8 +23,8 @@ variants: [Now, After 10 s, After 30 s]
 reason: Torchlight gives energy to the open half. In the dark the sticker slowly gives it back, so it glows. No light got under the card. Was your guess right? Find a watch with glowing hands.
 help: The sticker must glow by itself with the light off. A reflector will not do. Clear the floor before darkening. No lasers.
 challenges:
-  child: Once it is dark, lay a key there instead of the flap. What mark will you see?
-  teen: Once it is dark, try a shorter time from 15 cm. Guess and test the glow after 10 s.
+  child: Once the sticker is dark, lay a key there instead of the flap. What mark will you see?
+  teen: Once the sticker is dark, try a shorter time from 15 cm. Guess and test the glow after 10 s.
 easier: An adult shines the torch. You lift the flap and show what you see.
 next: A sticker glows with the torch off. What does film do?
 how: 🛠️ Set up the flap
@@ -51,11 +51,11 @@ construction:
     ]
   - [
       "Check that it is dark",
-      "Sit down by the box with the torch and timer. 🧑 An adult darkens the room. Take off the lid and lift the flap. Are both halves equally dark? Only then go on.",
+      "When the timer rings, set it for 60 s but do not start it yet. Sit down by the box with it and the torch. 🧑 An adult darkens the room. Take off the lid and lift the flap. Are both halves equally dark? Only then go on.",
     ]
   - [
       "Shine on the sticker",
-      "Lay the flap down. Set the timer for 60 s and start it. Press the flap with one hand and shine straight down from 15 cm with the other until the timer rings. Never look into the torch. If it dazzles or feels hot, switch it off at once.",
+      "Lay the flap down and start the timer for 60 s. Press the flap with one hand and shine straight down from 15 cm with the other until the timer rings. Never look into the torch. If it dazzles or feels hot, switch it off at once.",
     ]
   - [
       "Lift the flap and compare",
@@ -64,6 +64,6 @@ construction:
 checks:
   - [
       "Both halves glow before the test",
-      "Close the lid for another 10 min. If they still glow, leave the box closed overnight.",
+      "Close the lid for another 10 min and repeat step 5. If they still glow, leave the box closed overnight.",
     ]
   - ["The flap lifts up", "Light creeps under the card. Press the flap to the floor and shine straight down."]

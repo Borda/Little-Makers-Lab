@@ -55,6 +55,7 @@ The sizes on the page stay as they are because the net must slide into a roll. T
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the supplies. Correct the English wording of steps 2 and 4.
 - **v4.0** — Add a simpler start and a link to *Snowflake geometry*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Mirrored film kaleidoscope* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll kaleidoscope*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.

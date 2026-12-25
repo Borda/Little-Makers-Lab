@@ -10,13 +10,13 @@ Measure each loop from the edge of its tape to the fold of the string. About 1 c
 
 ## 🧰 Site and budget
 
-Work on a steady indoor table. Taping the engine down frees both hands, so one child can run the test. Folded and taped loops replace small knots, so the card route needs no adult operation. Keep string and tape away from toddlers. Reuse two similarly sized kraft boxes for the train, a smaller carton for the cab and two scraps for a rolled chimney and a folded cab roof. Draw wheels and windows directly on the boxes. The chimney and roof identify the engine and its direction. Tape both ends of a loop that reached to keep the train together. Save the folded sheet and remaining loops to repeat the demo. Estimated paper, string and tape cost is CZK 5–20. Borrow scissors, a ruler, pencil and markers. No purchases recorded.
+Work on a steady indoor table. Taping the engine down frees both hands, so one child can run the test. Folded and taped loops replace small knots, so the card route needs no adult operation. Keep string and tape away from toddlers. Reuse two similarly sized kraft boxes for the train, a smaller carton of at most 4 × 5 cm for the cab and two scraps for a rolled chimney and a folded cab roof. Draw wheels and windows directly on the boxes. The chimney and roof identify the engine and its direction. Tape both ends of a loop that reached to keep the train together. Save the folded sheet and remaining loops to repeat the demo. Estimated paper, string and tape cost is CZK 5–20. Borrow scissors, a ruler, pencil and markers. No purchases recorded.
 
 ## 📐 Geometry
 
 The model checks two 8 × 6 cm footprints at 90° with one end fixed 2 cm from the crossing. The minimum span at contact is 3.61 cm. The 2 cm and 3 cm spans would require 3.00 cm and 0.76 cm of footprint overlap. The 6 cm loop leaves 2.66 cm of clearance in the direction the carriage slides. The 7 cm start lies 1.34 cm beyond the reach of the longest loop. With the 2 cm gap the 3 cm loop also falls short for boxes 5 to 7 cm wide, whose contact spans are 3.20 and 4.03 cm.
 
-The 2.4 × 4.4 × 2.7 cm cab and 1.85 cm high rolled paper chimney sit wholly inside the engine outline with 1.26 cm between them. The roof behind the cab leaves 2.00 cm for the 1.5 cm tape tab of a loop. The chimney has a nominal diameter of 1.24 cm. The 2.8 cm long card roof folds 0.45 cm down each cab side and leaves 0.76 cm to each edge of the engine. The taped engine fits on its half of the crease. The far end of the carriage reaches 0.15 cm past the sheet at the start and moves inwards. The opening shows this start with the three loops lying loose, so it does not reveal the result. The mesh checks the rigid footprints, roof fit, and a held loop. String elasticity and physical assembly remain open.
+The 2.4 × 4.4 × 2.7 cm cab and 1.85 cm high rolled paper chimney sit wholly inside the engine outline with 1.26 cm between them. The roof behind the cab leaves 2.00 cm for the 1.5 cm tape tab of a loop. The chimney has a nominal diameter of 1.24 cm. A cab box up to 4 cm long and 5 cm wide also fits: with 2 cm free behind it, 2 cm of the 8 cm roof remains for the chimney. The 2.8 cm long card roof folds 0.45 cm down each cab side and leaves 0.76 cm to each edge of the engine. The taped engine fits on its half of the crease. The far end of the carriage reaches 0.15 cm past the sheet at the start and moves inwards. The opening shows this start with the three loops lying loose, so it does not reveal the result. The mesh checks the rigid footprints, roof fit, and a held loop. String elasticity and physical assembly remain open.
 
 ## 🧻 Toilet-roll carriages
 
@@ -56,6 +56,7 @@ The Czech illustrated and vector exports each include four A4 pages at `build/la
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify the supplies and building step 2. Correct the English wording of the explanation, the adult help, the household build, step 4 and building step 7.
 - **v4.0** — Add a simpler start and a link to *Model spine*. Set the suggested age to 7–12 instead of 6–12. Set the time to 30 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Train on a bend* and revise the trial heading.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll carriages*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.

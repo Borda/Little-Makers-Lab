@@ -23,6 +23,7 @@ Run `make model sock-pair-draw` from the repository root. The model checks a bag
 
 ## 📝 Changelog
 
+- **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Socks in the dark* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [MIT OpenCourseWare 18.200, Pigeonhole Principle](https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/mit18_200_s24_lec01.pdf): "With three socks and only two colors, there must be two socks of the same color (but with 2 socks, you might not have a matching pair)." Fetched 2026-12-24.

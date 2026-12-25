@@ -1,43 +1,48 @@
 # 🕒 Timing a pendulum
 
-Ages 7–12. The child builds, releases, counts and times alone. An adult only tests that the weighted board holds. Allow an estimated 20 minutes indoors. The [plumb line](../plumb-line/README.md) shows the vertical once the clay stops moving. Here the child uses a repeating motion to measure time. How long do ten full swings take when the string gets shorter?
+Ages 7–12. The child builds, releases, counts and times alone. An adult only tests that the weighted rulers hold. Allow an estimated 15–45 minutes indoors. The [plumb line](../plumb-line/README.md) shows the vertical once the weight stops moving. Here the child uses a repeating motion to measure time. How long do ten full swings take when the string gets shorter?
 
 ## 🧪 Family trial
 
-Use a sturdy table with clear space below the edge. Two books of the same size weigh down a dry chopping board with 5 cm projecting. They lie above the table with a 2 cm gap for the string. Keep the cord away from necks and store the clay and string out of reach of babies and toddlers. See the [CPSC guidance on small parts and cords](https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_281.pdf#page=2).
+Use a sturdy table with clear space below the edge. Two flat rulers lie side by side under two heavy books and project 8 cm. Their zeros point outwards, so the child reads the overhang on the rulers. The rulers pinch the string between their edges. A clothes peg holds the free end on the right ruler, so the child changes the length by moving the peg. Keep the string away from necks and store the nut and string out of reach of babies and toddlers. See the [CPSC guidance on small parts and cords](https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_281.pdf#page=2).
 
-1. Tie an end knot in 40 cm of thin, light, non-stretch string. Press a 3 cm ball of soft modelling clay around the knot. Lay the string along a ruler and mark 10, 20 and 30 cm from the centre of the clay with a felt-tip pen, because pencil hardly shows on string. Put the 30 cm mark on the upper edge of the board and tape the string on top. Predict all three times in seconds.
-2. Hold the string just above the ball. Move the ball 3 cm, one ball width, from rest and parallel to the table edge. Release without pushing and start the watch with the other hand. Count zero at release and one on the first return to the side of release. Stop on the tenth return, even if the arc has narrowed.
-3. Record the time. Reattach the same string with fresh tape at the 20 cm and then the 10 cm mark. Move the ball 3 cm every time. Keep the ball, timer and counting rule unchanged. Compare the times with the guesses. For the extension, keep 10 cm and move the ball only 1 cm, then predict and measure ten returns.
-4. Stop if anything slips, touches a surface or starts circling. Check the knot, tape, board and clear space before repeating a run. If the motion fades before ten returns, leave the time blank. Do not push the ball to keep it moving.
+1. Thread 50 cm of thin, light, non-stretch string through an M16 nut and tie it close above the nut with two knots. Lay the string along a ruler and mark 10, 20 and 30 cm from the middle of the nut with a felt-tip pen, because pencil hardly shows on string.
+2. Lay both rulers over the table edge at their 8 cm marks and put the books across them. An adult tests that they hold. Lower the string into the gap 2 cm from the ends, push the rulers together and stick tape across both.
+3. Look from the front and pull the string until the 30 cm mark is just under the rulers. Lay the free end over the right ruler and clip it to the outer edge. The length runs from the pinch at the lower edges of the rulers to the middle of the nut. Predict all three times in seconds.
+4. Hold the string just above the nut. Move the nut its own width from rest and parallel to the table edge. Release without pushing and start the watch with the other hand. Count zero at release and one on the first return to the side of release. Stop on the tenth return, even if the arc has narrowed.
+5. Record the time. Unclip the peg, pull the string up to the 20 cm and then the 10 cm mark and clip it again. Keep the nut, sideways shift, timer and counting rule unchanged. Compare the times with the guesses. For the extension, keep 10 cm and move the nut only half its width, then predict and measure ten returns.
+6. Stop if anything slips, touches a surface or starts circling. Check the knots, tape, peg, books and clear space before repeating a run. If the motion fades before ten returns, leave the time blank. Do not push the nut to keep it moving.
 
-[OpenStax, The Simple Pendulum](https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum) explains the restoring component of gravity and the dependence of the period on length. The offset is the same 3 cm for every length, so a child can set it by the width of the ball. Timing ten returns follows the Bates College pendulum experiment.[^5] This version substitutes soft clay and a taped pivot for laboratory equipment.
+The nut on its marked string is worth keeping. Wind the string round the nut, clip it with the peg and set the same three lengths again on any table edge. Without an M16 nut, any metal nut 2–3 cm wide works, because the shift is always one width of the nut in use.
 
-**Budget estimate.** Allow CZK 0–30 for the string, tape and clay used. Reuse a table, board, two books, ruler, scissors and felt-tip pen. Borrow a stopwatch or read elapsed seconds on an ordinary clock, allowing for coarser timing. No purchases or price survey recorded.
+[OpenStax, The Simple Pendulum](https://openstax.org/books/college-physics-2e/pages/16-4-the-simple-pendulum) explains the restoring component of gravity and the dependence of the period on length. The offset is one nut width for every length, so a child can set it without a ruler. Timing ten returns follows the Bates College pendulum experiment.[^5] This version substitutes a nut and two rulers for laboratory equipment.
+
+**Budget estimate.** Allow CZK 0–40 for the nut, string and tape used. Reuse a table, two books, two rulers, a clothes peg, scissors and a felt-tip pen. Borrow a stopwatch or read elapsed seconds on an ordinary clock, allowing for coarser timing. No purchases or price survey recorded.
 
 ## 📐 Geometry
 
-The [Blender model](scripts/pendulum_clock.py) uses [centimetres](dimensions.yaml). The 23 × 30 cm board is 1.6 cm thick. Two 10.5 × 18 × 2.5 cm books start 7 cm behind the front edge of the board. The string runs over the top lip under a strip of tape. The model reserves 3 cm of string for the knot and shows the 20 cm trial at rest.
+The [Blender model](scripts/pendulum_clock.py) uses [centimetres](dimensions.yaml). Two 30 × 3 × 0.3 cm rulers lie edge to edge with one string width between them. Two 15 × 20 × 2.4 cm books start 4 cm behind the table edge. The string hangs 2 cm from the free ends of the rulers. The nut is 2.4 cm across its flats. The model reserves 8 cm of string for the knots and shows the 20 cm trial at rest.
 
-`make model pendulum-clock` checked support contact, 5 cm overhang, tape placement, string reach, knot centring and clearance at rest and at both ends of each arc. The measured clearance is from the back of the clay to the vertical plane of the table edge.
+`make model pendulum-clock` checked the rulers on the table, the 8 cm overhang, the gap for the string, the jaws of the peg on the ruler and string, the tape between the peg and the table edge, the free end of the string and the clearance at rest and at both ends of each arc. The leaning string misses the lower jaw of the peg. The measured clearance is from the back of the nut to the vertical plane of the table edge.
 
 | Pivot to centre (cm) | Horizontal offset each way (cm) | Table clearance (cm) |
 | -------------------: | ------------------------------: | -------------------: |
-|                   30 |                               3 |                 3.58 |
-|                   20 |                               3 |                 3.58 |
-|                   10 |                               3 |                 3.58 |
+|                   30 |                             2.4 |                 5.35 |
+|                   20 |                             2.4 |                 5.35 |
+|                   10 |                             2.4 |                 5.35 |
 
-The static checks assume a fixed pivot and a centred knot. Tape grip, clay retention, friction at the edge, the hold of the weighted board, the child's reaction time, visibility of the last turn and timing accuracy need a family trial. No motion simulation, physical build or child trial is recorded.
+The static checks assume a fixed pivot at the lower edges of the rulers. The grip of the peg, the sliding of the string through the closed gap, the hold of the weighted rulers, the child's reaction time, visibility of the last turn and timing accuracy need a family trial. No motion simulation, physical build or child trial is recorded.
 
 ## 🔬 Checked science
 
-- The time of one swing of a simple pendulum depends on its length and on gravity, not on the mass.[^1] For a shorter string the time is shorter: with the standard formula and g = 9.81 m/s², ten swings take about 11.0 s at 30 cm, 9.0 s at 20 cm and 6.3 s at 10 cm. These numbers are our own arithmetic. A clay ball on a taped string is not an ideal point mass on a weightless string, so real times come out a little longer.
-- For small starting angles the swing time hardly depends on how far the ball is pulled back.[^2] A 3 cm offset gives about 5.7° at 30 cm, 8.6° at 20 cm and 17.5° at 10 cm. The last is slightly above the roughly 15° the source names. By our own arithmetic it lengthens the 10 cm time by about 0.6 %, far less than the differences between the lengths.
-- The same sideways shift tilts a shorter string more, and gravity pulls a more tilted pendulum back harder, so the ball returns sooner.[^3] The source gives the restoring force as −mg sin θ, about −(mg/L)s for a shift s. The playground swing is our own example of a pendulum with a longer or shorter length.
+- The time of one swing of a simple pendulum depends on its length and on gravity, not on the mass.[^1] For a shorter string the time is shorter: with the standard formula and g = 9.81 m/s², ten swings take about 11.0 s at 30 cm, 9.0 s at 20 cm and 6.3 s at 10 cm. These numbers are our own arithmetic. A nut on a pinched string is not an ideal point mass on a weightless string, so real times come out a little longer.
+- For small starting angles the swing time hardly depends on how far the weight is pulled back.[^2] A 2.4 cm offset gives about 4.6° at 30 cm, 6.9° at 20 cm and 13.9° at 10 cm, all below the roughly 15° the source names. By our own arithmetic the last lengthens the 10 cm time by about 0.4 %, far less than the differences between the lengths.
+- The same sideways shift tilts a shorter string more, and gravity pulls a more tilted pendulum back harder, so the nut returns sooner.[^3] The source gives the restoring force as −mg sin θ, about −(mg/L)s for a shift s. The playground swing is our own example of a pendulum with a longer or shorter length.
 - Long strings and cords are a strangulation hazard for infants and very young children.[^4]
 
 ## 📝 Changelog
 
+- **v4.0** — Rebuild *Timing a pendulum* with two weighted rulers that pinch the string, a nut in place of the clay ball and a clothes peg that sets the length. Move the nut its own width at each release. Replace one fault, redraw the pictures and print the time as 15–45 minutes.
 - **v3.0** — Add a simpler start and a link to *Coupled pendulums*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Timing a pendulum* and revise the trial instructions.
 - **v1.1** — Cite the Bates College procedure for timing multiple swings.

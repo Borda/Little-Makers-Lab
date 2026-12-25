@@ -1,9 +1,9 @@
-version: v5.0
+version: v6.0
 model: hydraulic-lift
 views:
-  preview: { position: [14, -79, 33], target: [0.6, -2, 10.4], scale: 49, size: [1440, 880] }
-  lab: { position: [10, -79, 28], target: [0.6, -2, 10], scale: 60, size: [1440, 660] }
-minutes: 35
+  preview: { position: [-15, -79, 32], target: [0.6, -2, 12.3], scale: 53, size: [1440, 880] }
+  lab: { position: [-15, -79, 32], target: [0.6, -2, 12.3], scale: 69, size: [1440, 660] }
+minutes: 35–65
 age: 7–12
 next: hydraulic-hand
 difficulty: medium

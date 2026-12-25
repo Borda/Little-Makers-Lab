@@ -51,11 +51,11 @@
     </g>
     <text data-role="count" x="178.8" y="85" text-anchor="start" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">2×</text>
   </g>
-  <rect x="14" y="154" width="290" height="5" rx="1" fill="#FFC971" stroke="#8A5A12" stroke-width="1.5"/>
-  <path d="M130.0 149V164" fill="none" stroke="#153449" stroke-width="2.6"/>
-  <path d="M246.0 149V164" fill="none" stroke="#153449" stroke-width="2.6"/>
-  <path d="M280.8 149V164" fill="none" stroke="#153449" stroke-width="2.6"/>
-  <g data-symbol="supplies/cutters" transform="translate(130 132) rotate(180) scale(0.75 0.75)">
+  <rect x="14" y="154" width="298" height="5" rx="1" fill="#FFC971" stroke="#8A5A12" stroke-width="1.5"/>
+  <path d="M167 149V164" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M269 149V164" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <path d="M299.6 149V164" fill="none" stroke="#153449" stroke-width="2.6"/>
+  <g data-symbol="supplies/cutters" transform="translate(167 132) rotate(180) scale(0.75 0.75)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M30 26Q18 36 17 58" fill="none" stroke="#9C2F22" stroke-width="9.4"/>
@@ -73,7 +73,7 @@
 </g>
 <!-- end supplies/cutters -->
   </g>
-  <g data-symbol="actions/adult" transform="translate(178.72 129) scale(0.62 0.62)">
+  <g data-symbol="actions/adult" transform="translate(216 129) scale(0.62 0.62)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
 <path d="M5.5 60.5C5.5 48 13.5 43 24 41.5H40C50.5 43 58.5 48 58.5 60.5Z" fill="#F98A3C"/>
@@ -100,15 +100,15 @@
 <!-- end actions/adult -->
   </g>
   <g data-role="dimension">
-    <path d="M16 176L128 176M16 171L16 181M128 171L128 181" fill="none" stroke="#1C62A4" stroke-width="2"/>
-    <text data-role="measure" x="72" y="197" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">10 cm</text>
+    <path d="M16 176L165 176M16 171L16 181M165 171L165 181" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <text data-role="measure" x="90" y="197" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">15 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M132 176L244 176M132 171L132 181M244 171L244 181" fill="none" stroke="#1C62A4" stroke-width="2"/>
-    <text data-role="measure" x="188" y="197" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">10 cm</text>
+    <path d="M169 176L267 176M169 171L169 181M267 171L267 181" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <text data-role="measure" x="218" y="197" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">10 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M248 176L278.8 176M248 171L248 181M278.8 171L278.8 181" fill="none" stroke="#1C62A4" stroke-width="2"/>
-    <text data-role="measure" x="263.4" y="197" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">3 cm</text>
+    <path d="M271 176L297.6 176M271 171L271 181M297.6 171L297.6 181" fill="none" stroke="#1C62A4" stroke-width="2"/>
+    <text data-role="measure" x="288" y="197" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="20">3 cm</text>
   </g>
 </svg>

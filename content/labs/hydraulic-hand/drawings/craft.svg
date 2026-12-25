@@ -1,30 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linejoin="round" stroke-linecap="round">
-  <title>Paper hand, thumb, gap card and print check</title>
-  <g transform="translate(6 14)">
-    <path d="M5.00 0.00H90.00L115.00 8.00V52.00L90.00 60.00H5.00Q0.00 60.00 0.00 55.00V50.00Q0.00 45.00 5.00 45.00Q0.00 45.00 0.00 40.00V35.00Q0.00 30.00 5.00 30.00Q0.00 30.00 0.00 25.00V20.00Q0.00 15.00 5.00 15.00Q0.00 15.00 0.00 10.00V5.00Q0.00 0.00 5.00 0.00Z" fill="#C9EADF" stroke="#153449" stroke-width="0.6"/>
-    <path d="M5.00 15.00H55.00M5.00 30.00H55.00M5.00 45.00H55.00" fill="none" stroke="#153449" stroke-width="0.6"/>
-    <path d="M25.0 0.0L25.0 2.6M25.0 4.4L25.0 7.0M25.0 8.8L25.0 11.4M25.0 13.2L25.0 15.9M25.0 17.7L25.0 20.3M25.0 22.1L25.0 24.7M25.0 26.5L25.0 29.1M25.0 30.9L25.0 33.5M25.0 35.3L25.0 37.9M25.0 39.7L25.0 42.3M25.0 44.1L25.0 46.8M25.0 48.6L25.0 51.2M25.0 53.0L25.0 55.6M25.0 57.4L25.0 60.0" fill="none" stroke="#153449" stroke-width="0.55"/>
-    <path d="M13 3.5v8M35 3.5v8M59 3.5v8M13 18.5v8M35 18.5v8M59 18.5v8M13 33.5v8M35 33.5v8M59 33.5v8M13 48.5v8M35 48.5v8M59 48.5v8" fill="none" stroke="#0B5A55" stroke-width="0.9"/>
-  </g>
-  <g transform="translate(6 100)">
-    <path d="M0 0H50Q55 0 55 5V15Q55 20 50 20H0Z" fill="#C9EADF" stroke="#153449" stroke-width="0.6"/>
-    <path d="M20.0 0.0L20.0 2.6M20.0 4.4L20.0 6.9M20.0 8.7L20.0 11.3M20.0 13.1L20.0 15.6M20.0 17.4L20.0 20.0" fill="none" stroke="#153449" stroke-width="0.55"/>
-    <path d="M28 6v8M40 6v8" fill="none" stroke="#0B5A55" stroke-width="0.9"/>
-  </g>
-  <g transform="translate(132 14)">
-    <path d="M0 0H30V50H0Z" fill="#F9E7B8" stroke="#153449" stroke-width="0.6"/>
-    <circle cx="15" cy="34" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.6"/>
+  <title>Paper hand, thumb strip, rail, gap card and print check</title>
+  <path d="M28.00 2.50L28.00 62.50L69.85 66.02L64.40 76.71L69.72 81.67L63.36 94.14L56.22 92.74L50.77 103.43L56.09 108.39L49.73 120.86L42.59 119.46L38.24 127.98L28.00 119.50L28.00 212.50L2.00 212.50L2.00 2.50Z" fill="#C9EADF" stroke="#153449" stroke-width="0.6"/>
+  <path d="M2.00 20.50L4.75 20.50M6.65 20.50L9.40 20.50M11.30 20.50L14.05 20.50M15.95 20.50L18.70 20.50M20.60 20.50L23.35 20.50M25.25 20.50L28.00 20.50" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M2.00 62.50L4.75 62.50M6.65 62.50L9.40 62.50M11.30 62.50L14.05 62.50M15.95 62.50L18.70 62.50M20.60 62.50L23.35 62.50M25.25 62.50L28.00 62.50" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M2.00 119.50L4.75 119.50M6.65 119.50L9.40 119.50M11.30 119.50L14.05 119.50M15.95 119.50L18.70 119.50M20.60 119.50L23.35 119.50M25.25 119.50L28.00 119.50" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M2.00 132.50L4.75 132.50M6.65 132.50L9.40 132.50M11.30 132.50L14.05 132.50M15.95 132.50L18.70 132.50M20.60 132.50L23.35 132.50M25.25 132.50L28.00 132.50" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M2.00 202.50L4.75 202.50M6.65 202.50L9.40 202.50M11.30 202.50L14.05 202.50M15.95 202.50L18.70 202.50M20.60 202.50L23.35 202.50M25.25 202.50L28.00 202.50" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M28.00 62.50L28.00 65.18M28.00 67.03L28.00 69.70M28.00 71.55L28.00 74.23M28.00 76.08L28.00 78.76M28.00 80.61L28.00 83.28M28.00 85.14L28.00 87.81M28.00 89.66L28.00 92.34M28.00 94.19L28.00 96.86M28.00 98.72L28.00 101.39M28.00 103.24L28.00 105.92M28.00 107.77L28.00 110.45M28.00 112.30L28.00 114.97M28.00 116.82L28.00 119.50" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M64.40 76.71L63.05 79.35M62.12 81.17L60.78 83.81M59.84 85.64L58.50 88.28M57.57 90.10L56.22 92.74" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M50.77 103.43L49.42 106.07M48.49 107.89L47.15 110.53M46.21 112.36L44.87 115.00M43.94 116.82L42.59 119.46" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M6.00 62.00L6.99 62.00M7.98 62.00L8.97 62.00M9.96 62.00L10.95 62.00M11.94 62.00L12.93 62.00M13.92 62.00L14.91 62.00M15.89 62.00L16.88 62.00M17.87 62.00L18.86 62.00M19.85 62.00L20.84 62.00M21.83 62.00L22.82 62.00M23.81 62.00L24.80 62.00M25.79 62.00L26.00 62.00L26.00 61.22M26.00 60.23L26.00 59.24M26.00 58.25L26.00 57.26M26.00 56.27L26.00 55.28M26.00 54.29L26.00 53.31M26.00 52.32L26.00 51.33M26.00 50.34L26.00 49.35M26.00 48.36L26.00 47.37M26.00 46.38L26.00 45.39M26.00 44.40L26.00 43.41M26.00 42.42L26.00 41.43M26.00 40.44L26.00 39.45M26.00 38.46L26.00 37.47M26.00 36.48L26.00 35.49M25.51 35.00L24.52 35.00M23.53 35.00L22.54 35.00M21.55 35.00L20.56 35.00M19.57 35.00L18.58 35.00M17.59 35.00L16.60 35.00M15.61 35.00L14.62 35.00M13.63 35.00L12.64 35.00M11.65 35.00L10.66 35.00M9.67 35.00L8.68 35.00M7.69 35.00L6.71 35.00M6.00 35.28L6.00 36.27M6.00 37.26L6.00 38.25M6.00 39.24L6.00 40.23M6.00 41.22L6.00 42.21M6.00 43.20L6.00 44.19M6.00 45.18L6.00 46.17M6.00 47.16L6.00 48.15M6.00 49.14L6.00 50.13M6.00 51.12L6.00 52.11M6.00 53.09L6.00 54.08M6.00 55.07L6.00 56.06M6.00 57.05L6.00 58.04M6.00 59.03L6.00 60.02M6.00 61.01L6.00 62.00" fill="none" stroke="#0B5A55" stroke-width="0.5" stroke-linecap="butt"/>
+  <path d="M39.79 113.25L40.71 114.11L41.27 115.30L41.43 116.70L41.17 118.17L40.51 119.57L39.52 120.76L38.29 121.63L36.95 122.09L35.63 122.09L34.46 121.64L33.54 120.78L32.98 119.60L32.82 118.20L33.08 116.73L33.74 115.33L34.73 114.14L35.96 113.27L37.30 112.81L38.62 112.80Z" fill="#FFFFFF" stroke="#0B5A55" stroke-width="0.5"/>
+  <path d="M41.91 103.43L47.83 107.14" fill="none" stroke="#0B5A55" stroke-width="0.9"/>
+  <path d="M46.62 92.30L55.92 98.13" fill="none" stroke="#0B5A55" stroke-width="0.9"/>
+  <path d="M82 29L88 4H126L132 29V126.0Q132.0 131 127.0 131H124.5Q119.5 131 119.5 126V126.0Q119.5 137.0 114.5 137.0H112.0Q107.0 137.0 107.0 132.0V132.0Q107.0 139.0 102.0 139.0H99.5Q94.5 139.0 94.5 134.0V129.0Q94.5 134.0 89.5 134.0H87.0Q82.0 134.0 82.0 129.0Z" fill="#C9EADF" stroke="#153449" stroke-width="0.6"/>
+  <path d="M94.5 84V130.0M107.0 84V133.0M119.5 84V127.0" fill="none" stroke="#153449" stroke-width="0.6"/>
+  <path d="M82.00 111.00L84.55 111.00M86.31 111.00L88.86 111.00M90.63 111.00L93.18 111.00M94.94 111.00L97.49 111.00M99.25 111.00L101.80 111.00M103.57 111.00L106.12 111.00M107.88 111.00L110.43 111.00M112.20 111.00L114.75 111.00M116.51 111.00L119.06 111.00M120.82 111.00L123.37 111.00M125.14 111.00L127.69 111.00M129.45 111.00L132.00 111.00" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M85.0 84h6.5M85.0 103.5h6.5M85.0 122h6.5M97.5 84h6.5M97.5 103.5h6.5M97.5 122h6.5M110.0 84h6.5M110.0 103.5h6.5M110.0 122h6.5M122.5 84h6.5M122.5 103.5h6.5M122.5 122h6.5" fill="none" stroke="#0B5A55" stroke-width="0.9"/>
+  <path d="M142 4H162V59H142Z" fill="#C9EADF" stroke="#153449" stroke-width="0.6"/>
+  <path d="M142.00 11.00L144.57 11.00M146.36 11.00L148.93 11.00M150.71 11.00L153.29 11.00M155.07 11.00L157.64 11.00M159.43 11.00L162.00 11.00" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M142.00 18.00L144.57 18.00M146.36 18.00L148.93 18.00M150.71 18.00L153.29 18.00M155.07 18.00L157.64 18.00M159.43 18.00L162.00 18.00" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M142.00 45.00L144.57 45.00M146.36 45.00L148.93 45.00M150.71 45.00L153.29 45.00M155.07 45.00L157.64 45.00M159.43 45.00L162.00 45.00" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M142.00 52.00L144.57 52.00M146.36 52.00L148.93 52.00M150.71 52.00L153.29 52.00M155.07 52.00L157.64 52.00M159.43 52.00L162.00 52.00" fill="none" stroke="#153449" stroke-width="0.55" stroke-linecap="butt"/>
+  <path d="M137 68H162V108H137Z" fill="#F9E7B8" stroke="#153449" stroke-width="0.6"/>
+  <circle cx="149.5" cy="94" r="10" fill="#FFFFFF" stroke="#153449" stroke-width="0.6"/>
+  <g data-role="dimension">
+    <path d="M165 68V108M163.5 68H166.4M163.5 108H166.4" fill="none" stroke="#1C62A4" stroke-width="0.6"/>
+    <text data-role="measure" x="149.5" y="78" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.9">4 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M132 21L162 21M132.00 19.00L132.00 23.00M162.00 19.00L162.00 23.00" fill="none" stroke="#1C62A4" stroke-width="0.6"/>
-    <text data-role="measure" x="147" y="30" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.9">3 cm</text>
+    <path d="M139.5 113H159.5M139.5 111V115M159.5 111V115" fill="none" stroke="#1C62A4" stroke-width="0.6"/>
+    <text data-role="measure" x="149.5" y="121" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.9">2 cm</text>
   </g>
   <g data-role="dimension">
-    <path d="M137 70L157 70M137.00 68.00L137.00 72.00M157.00 68.00L157.00 72.00" fill="none" stroke="#1C62A4" stroke-width="0.6"/>
-    <text data-role="measure" x="147" y="78" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.9">2 cm</text>
-  </g>
-  <g data-role="dimension">
-    <path d="M112 152H162V202H112Z" fill="none" stroke="#153449" stroke-width="0.6"/>
-    <text data-role="measure" x="137" y="178.6" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.9">5 × 5 cm</text>
+    <path d="M118 160H168V210H118Z" fill="none" stroke="#153449" stroke-width="0.6"/>
+    <text data-role="measure" x="143" y="186.6" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.9">5 × 5 cm</text>
   </g>
 </svg>

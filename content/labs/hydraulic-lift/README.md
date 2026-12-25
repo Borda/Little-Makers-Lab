@@ -1,13 +1,13 @@
 # 💧 Hydraulic lift
 
-Predict and measure the rise of an unloaded cardboard platform after moving 1, 2 and 3 ml of water between two matching oral dosing syringes. The child draws the ground floor and three floors on a folded card tower beside the platform, then measures each floor up from the ground floor, so nothing has to be subtracted. Use the same ground floor, both barrels, tubing and platform. Connected vessels compare still open water levels. This closed circuit uses water to move a piston.
+Predict and measure the rise of a card lift cab after moving 1, 2 and 3 ml of water between two matching oral dosing syringes. The floor of the cab is the platform of the question. The child draws the ground floor and three floors on a folded card tower beside the cab, then measures each floor up from the ground floor, so nothing has to be subtracted. Use the same ground floor, both barrels, tubing, cab and card passenger. Connected vessels compare still open water levels. This closed circuit uses water to move a piston.
 
 ## 📚 Sources and setup
 
 - A raised piston receives the volume displaced by the other piston. Equal bore areas give equal travel in an ideal, liquid-filled circuit. Bubbles, sticking, compliant tubing and leaks can change the measured rise. [OpenStax, Pascal’s Principle and Hydraulics](https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics), [University of California, Santa Barbara, hydraulic lift demonstration](https://web.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/36.30.html)
-- A water-filled pair of syringes can drive a moving part. The platform here rides directly on one plunger. Over the tray, the child fills A from a bowl, purges the 24 cm hose, refills A with the hose end under water and presses it to 7 ml. Lay A on the tray with the hose end still in the bowl, so both hands are free. Seat B fully and connect it under water. An adult checks both joints. Lay the box on its back to tape the barrels, with the wings of both 10 ml barrels on its top edge. Press A to 6 ml before drawing the ground floor and hold the box with the other hand, because the push lands in front of its base. Keep the platform empty. For the optional wider B, start again with the same A, hose, cardboard and box. [TeachEngineering fluid forces activity](https://www.teachengineering.org/activities/rice-3008-fluid-forces-bridges-hydraulic-systems-activity)
+- A water-filled pair of syringes can drive a moving part. The cab here rides directly on one plunger. Over the tray, the child fills A from a bowl, purges the 24 cm hose, refills A with the hose end under water and presses it to 7 ml. Lay A on the tray with the hose end still in the bowl, so both hands are free. Seat B fully and connect it under water. An adult checks both joints. All card work comes first, while everything is dry. Dry the syringes, tube and tray before taping the barrels, because tape does not hold on wet plastic. Tip the box away from you so that its near wall faces up and rest the wings of both 10 ml barrels on its top edge. Press A to 6 ml before drawing the ground floor. The card passenger weighs well under a gram and stays inside for every reading. It comes out only while a finger presses the cab back down. For the optional wider B, start again with the same A, hose, cab, tower and box. [TeachEngineering fluid forces activity](https://www.teachengineering.org/activities/rice-3008-fluid-forces-bridges-hydraulic-systems-activity)
 - Use only clean, needle-free syringes and cold water on an indoor table, with adult assistance. Keep faces clear of the ends. Stop if a joint moves, a plunger sticks or water escapes. Dry any spill before restarting. [Czech State Health Institute home injury prevention](https://epoz.szu.cz/wp-content/uploads/2023/03/Prevence-%C3%BAraz%C5%AF-v-dom%C3%A1cnosti.pdf#page=17)
-- The family approved borrowing the two dedicated oral dosing syringes with fitting soft tubing. Check actual dispenser tip geometry and use a close fit. Example 4/6 mm aquarium tubing was listed at CZK 19 per metre. Reused thin cardboard, tape and water are estimated at under CZK 10 per run. No purchases recorded.
+- The family approved borrowing the two dedicated oral dosing syringes with fitting soft tubing. Check actual dispenser tip geometry and use a close fit. Example 4/6 mm aquarium tubing was listed at CZK 19 per metre. A reused cereal box, tape, glue and water are estimated at under CZK 10 per run. The 500 g of rice stays in its bag and goes back to the kitchen. No purchases recorded.
 
 ## 📐 Geometry
 
@@ -21,12 +21,20 @@ Before trying the optional syringe, have an adult check the following measuremen
 
 `make model hydraulic-lift` measures both assemblies. The matching 10 ml pair is visible in the opening. Switch the outlet collections in Blender to inspect the alternative. The two measured mesh radii give the piston areas. The volume swept by A equals the rise of B times its area (1 ml = 1 cm³). The hose is already full when moving A from 7 to 6 ml puts 1 ml in B. Draw a fresh ground floor at that point. Read A at 5, 4 and 3 ml for cumulative transfers of 1, 2 and 3 ml.
 
-| Outlet B | Bore (mm) | Platform start (cm) | Rise at 1 ml (mm) | Rise at 2 ml (mm) | Rise at 3 ml (mm) | Platform end (cm) | Hose clearance (cm) |
-| -------- | --------: | ------------------: | ----------------: | ----------------: | ----------------: | ----------------: | ------------------: |
-| 10 ml    |     15.00 |               17.38 |              5.66 |             11.32 |             16.98 |             19.07 |                0.37 |
-| 20 ml    |     19.05 |               18.61 |              3.51 |              7.02 |             10.53 |             19.66 |                0.38 |
+| Outlet B | Bore (mm) | Cab edge at start (cm) | Rise at 1 ml (mm) | Rise at 2 ml (mm) | Rise at 3 ml (mm) | Cab edge at end (cm) | Hose clearance (cm) |
+| -------- | --------: | ---------------------: | ----------------: | ----------------: | ----------------: | -------------------: | ------------------: |
+| 10 ml    |     15.00 |                  17.02 |              5.66 |             11.32 |             16.98 |                18.71 |                0.37 |
+| 20 ml    |     19.05 |                  18.25 |              3.51 |              7.02 |             10.53 |                19.30 |                0.38 |
 
-Both model hoses measure 24.00 cm with 0.60 cm insertion at each end. The wider barrel sits about 2 mm farther forward. The 22 cm card tower ends 2.3 cm above the platform in the highest pose. It stands about 0.5 cm behind the platform, and its folded flap is taped to the right side of the box. The wings of the 10 ml barrels rest on the 16 cm box edge. Check the real travel, seals, tape, tower and tray clearance before comparing readings. Air, tube expansion and friction can affect the result. Physical and child trials remain pending.
+Both model hoses measure 24.00 cm with 0.60 cm insertion at each end. The wider barrel sits about 2 mm farther forward. The reading edge is the lower edge of the cab.
+
+- **Cab.** A strip 24 × 4 cm folds into an open cab 4 cm wide, 4 cm deep and 6 cm high. Its first and last parts form a double floor. The round end of plunger B sits between them and the rod stands in a slot 15 × 25 mm, so nothing is taped to the wet plunger and the cab comes off for drying or for the wider syringe. The slot suits a round end 17–24 mm wide on a rod up to 14 mm wide. Above 20 mm the glued strip keeps the cab up to 2 mm off centre, towards the child. The model takes the end as 18.4 mm. Measure the real one.
+- **Clearance.** The tower stands 2 cm behind the front wall. Straight, the cab stands 0.85 cm in front of the tower. Turned by 45 degrees, its corner comes within 0.2 mm of the tower with the 10 ml pair and 2.2 mm with the wider B, so in real card a turned cab can touch it. Step 7 has the child check the gap.
+- **Tower.** One card 26 × 11 cm hangs by a cut on the top edge of the box, which sets its height. A flap 6 × 15 cm is glued and taped to the side of the box. The folded edges stiffen the upper part. Its lower edge stays 1 cm above the tray.
+- **Weight.** A push on A lands 0.85 cm in front of the base. With 500 g of rice in the box, the model tips at 23 N. An empty box of about 50 g would tip at about 2 N. A gentle push is assumed to be 10 N and has not been measured.
+- **Water.** Plastic tape covers the bottom of the box. Both tube joints hang over the tray, below the cab and in front of the tower flap.
+
+Check the real travel, seals, tape, cab, tower and tray clearance before comparing readings. Air, tube expansion and friction can affect the result. Nobody has built this version yet. Physical and child trials remain pending.
 
 ## 🔬 Checked science
 
@@ -36,6 +44,7 @@ Both model hoses measure 24.00 cm with 0.60 cm insertion at each end. The wider 
 
 ## 📝 Changelog
 
+- **v6.0** — Turn *Hydraulic lift* into a lift with a cab, a card passenger and a pointed tower. The plunger of B slides into a slot under the cab without tape. Hang the tower on the edge of the box, weigh the box down with 500 g of rice and cover its bottom with tape. Do all card work before the water. Redraw the pictures and set the time to 35–65 minutes.
 - **v5.0** — Add a simpler start and a link to *Hydraulic arm*. Set the suggested age to 7–12 instead of 8–12. Set the time to 35 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v4.0** — Show how to prime the lift, set the starting height and measure each rise.
 - **v3.0** — Add family play and discovery tasks to *Hydraulic lift* and revise the trial heading.

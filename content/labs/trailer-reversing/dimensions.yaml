@@ -1,5 +1,11 @@
 # Centimetres. Vertical pivot is at x = 0, and the trailer extends in positive x.
-tongue: [8, 3, 0.18]
+# Part A: length, width between the folds and thin card. The drawbar narrows to its front edge.
+tongue: [8, 3, 0.06]
+drawbar_width: 1.8
+thin_card: 0.06
+# Start of the folded sides behind the pin and their depth. A notch in each side holds the straw.
+skirt: [2, 1]
+notch: 0.6
 platform: [4, 3, 0.18]
 pivot_inset: 0.6
 pin_radius: 0.14
@@ -9,15 +15,16 @@ dot_x: 7.2
 skewer: [6, 0.15]
 straw: [4, 0.23, 0.29]
 cap: [1.50, 0.73]
+# Side and thickness of the shoebox card square glued inside each cap.
+hub: [1.4, 0.18]
 # Distance from the trailer centre line to the flat face of each cap.
 cap_face: 2.6
 car: [9, 3.8, 0.52]
 car_wheel: [0.73, 0.52]
 # Length, width and distance from the car end of the lane to the start line.
-lane: [20, 10, 7]
+lane: [17, 10, 4]
 ruler: [30, 3, 0.25]
 cargo_bed: [4, 3, 1]
 cargo_bed_front: 2.6
-cargo_card_thickness: 0.04
 start_offsets: [0, 1, -1]
 reverse_distance: 5

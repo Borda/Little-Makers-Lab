@@ -4,9 +4,14 @@ tower_width: 3
 tower_spacing: 12
 card_thickness: 0.045
 foot_length: 3
+storey: 3
+# One knife cut for each tower. The strip comes from below and its foot stays under the board.
+slit_length: 3.5
+tape_thickness: 0.016
+# Two books lie flat along the longer edges and set the travel.
 stroke: 4
-mark_width: 0.5
-# Optional toilet-roll towers on the same board, feet positions and stroke.
+book: [22, 15, 2]
+# Optional toilet-roll towers on the same board, tower positions and stroke.
 ring_height: 3
 roll_length: 10
 roll_diameters: [4, 5]

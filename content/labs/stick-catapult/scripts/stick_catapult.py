@@ -1,6 +1,6 @@
 """Check the bent-stick catapult with its stack of sticks on both marks.
 
-Purpose: Check the rest pose, the press and the clearances of the open catapult.
+Purpose: Check the rest pose, the press, the clearances and the band that holds the cap.
 Scope: Dimensions are centimetres. Straight sticks define the rest pose. A beam
 estimate for birch gives the press, the bending strain and the stored energy.
 It does not predict the direction, the speed or the length of a flight.
@@ -10,7 +10,7 @@ Failure: Raise ValueError if parts collide, the finger has no room or the stick 
 Used by: The shared Blender studio for this lab's fit check and illustrated opening.
 """
 
-from math import atan2, cos, degrees, sin
+from math import atan2, cos, degrees, hypot, sin
 
 import bpy
 from geometry import cardboard_ring, flat_disc, mesh_object
@@ -18,6 +18,7 @@ from studio import box, dimensions, light, material
 
 BIRCH_MODULUS = 1.2e6  # N/cm2, a usual textbook value for bending along the grain
 STRAIN_LIMIT = 0.006
+WALL = 0.12  # cm, the wall and the floor of a bottle cap
 
 
 def rest_tilt(d: dict, mark: float) -> float:
@@ -46,6 +47,26 @@ def check_mark(d: dict, mark: float) -> None:
         f"Stack at {mark:g} cm: tilt {degrees(tilt):.1f} degrees, tip gap {gap:.1f} cm, press about "
         f"{stiffness * drop:.1f} N, strain {100 * strain:.2f} %, stored energy about "
         f"{5 * stiffness * drop**2:.0f} mJ (no flight prediction)"
+    )
+
+
+def check_strap(d: dict) -> None:
+    """Check that the two holes clear the stick and the cap wall and that the small band is stretched but fits."""
+    across, along, hole = d["holes"]
+    flat, thick = d["strap"]
+    inner = d["cap"][0] / 2 - WALL
+    if across + hole / 2 - d["stick"][1] / 2 < 2 * thick - 1e-9:
+        raise ValueError("Both strands of the band must pass between the stick and the outer edge of the hole")
+    if hypot(across, along) + hole / 2 > inner:
+        raise ValueError("The holes must lie inside the wall of the cap")
+    around = 2 * (d["stick"][1] + d["stick"][2]) + 2 * (across - d["stick"][1] / 2)
+    path = 2 * 2 * hypot(across, along) + 4 * WALL + 2 * around
+    stretch = path / (2 * flat) - 1
+    if not 0.15 <= stretch <= 1:
+        raise ValueError("The small band must be stretched by 15 to 100 % in place")
+    print(
+        f"Cap band: two holes {2 * hypot(across, along):.1f} cm apart, supports {2 * along:g} cm apart under the cap, "
+        f"path {path:.1f} cm, a band {flat:g} cm flat is stretched by {100 * stretch:.0f} % (desk estimate of the hold)"
     )
 
 
@@ -91,13 +112,28 @@ def add_catapult(d: dict, mark: float) -> None:
 
     across, tall = d["cap"]
     centre = length - d["cap_gap"] - across / 2
-    ring = cardboard_ring("Bottle cap", (0, 0, 0), across / 2, 0.12, tall, blue)
+    band = d["strap"][1]
+    seat = thick + band  # The cap rests on one strand of each loop.
+    ring = cardboard_ring("Bottle cap", (0, 0, 0), across / 2, WALL, tall, blue)
     ring.rotation_euler.y = tilt
-    ring.location = spot(centre, thick)
-    lean(flat_disc("Bottle cap floor", spot(centre, thick + 0.06), across / 2 - 0.05, 0.1, blue))
+    ring.location = spot(centre, seat)
+    lean(flat_disc("Bottle cap floor", spot(centre, seat + 0.06), across / 2 - 0.05, 0.1, blue))
+    lean(box("Pen mark", spot(length - d["cap_gap"], thick + 0.006), (0.12, width - 0.1, 0.012), ink, 0))
+    out, off, _ = d["holes"]
+    strap = box("Cap band", spot(centre, seat + WALL + band / 2), (0.3, 2 * hypot(out, off), band), red, 0.05)
+    strap.rotation_euler = (0, tilt, atan2(off, out))
+    for side in (-1, 1):
+        along = centre + side * off
+        for above in (thick + band / 2, -band / 2):
+            lean(box("Cap band", spot(along, above), (0.3, width + 2 * band, band), red, 0.05))
+        for edge in (-1, 1):
+            x, _, z = spot(along, thick / 2)
+            lean(box("Cap band", (x, edge * (width + band) / 2, z), (0.3, band, thick + 2 * band), red, 0.05))
     wool = material("Soft pom-pom", (0.83, 0.13, 0.09), (39, 38, 40), 0.075)
     radius = d["pom"] / 2
-    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=5, radius=radius, location=spot(centre, thick + 0.12 + radius))
+    bpy.ops.mesh.primitive_ico_sphere_add(
+        subdivisions=5, radius=radius, location=spot(centre, seat + WALL + band + radius)
+    )
     bpy.context.object.name = "Pom-pom"
     bpy.context.object.data.materials.append(wool)
 
@@ -107,6 +143,7 @@ def assemble() -> None:
     d = dimensions()
     if d["cap"][0] - 0.24 <= d["pom"] or d["cap_gap"] < 1.5:
         raise ValueError("The pom-pom must lie loosely in the cap and a finger needs room at the tip")
+    check_strap(d)
     for mark in d["marks"]:
         check_mark(d, mark)
     add_catapult(d, d["marks"][0])

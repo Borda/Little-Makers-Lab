@@ -1,8 +1,17 @@
+# Centimetres. The ball is newspaper crushed round the skewer and covered with one napkin.
 ball_diameter: 7
+napkin: 33
+# Napkin gathered and taped below the ball. It rests on the box.
+collar: 1.5
+skewer: { diameter: 0.3, length: 20, above_ball: 5, clay: 1.7 }
+# Width, depth and height of the upturned box. The orbit runs along the depth, towards the child.
+box: [15, 15, 8]
+wall: 0.15
+# The orbit is one strip of cereal box card. Both ends are bent outwards as feet.
+orbit: { length: 28, width: 1.5, foot: 1.5, thickness: 0.06 }
 band_width: 2
 paper_thickness: 0.025
-ring: { opening_radius: 2.1, wall: 0.08, height: 2 }
-arrow_paper: [2, 4]
-satellite_gap: 2
 satellite: [6, 2]
+# The leftover of the equator strip makes the loop that slides along the orbit.
+loop: [2, 5]
 example_turns: [0, 90, 180, 270]

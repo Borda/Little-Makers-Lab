@@ -4,7 +4,7 @@ How many coins does it take to start the same toy car up a short, a middle and a
 
 ## 📏 Family trial
 
-Use an indoor table with an open edge. An adult cuts three strips of stiff packing cardboard 10 cm wide and 22, 32 and 42 cm long. Fold up the last 2 cm of each, so that 20, 30 and 40 cm remain between the foot and the fold. Line the books up with the table edge.
+Use an indoor table with an open edge. An adult cuts three strips of stiff packing cardboard 10 cm wide and 22, 32 and 42 cm long. Fold up the last 2 cm of each, so that 20, 30 and 40 cm remain between the foot and the fold. Line the books up with the table edge. Turn them so that they take up at most 15 cm between the ramp and the edge.
 
 1. Tape the fold of the shortest ramp onto the top book. The other end rests on the table. Steady the ramp at the books.
 2. Tape one end of a 75 cm string to the front of the car, clear of the wheels. An adult makes two holes under the rim of the cup and the child ties the other end through them. Lead the string up the middle of the ramp and over the books. The cup hangs beside the table with its rim below the table top.
@@ -29,7 +29,7 @@ Running `make model loading-ramp` checked the [Blender meshes](scripts/loading_r
 | 30        | 19.00                                         | 46.40                                                   |
 | 40        | 9.00                                          | 46.40                                                   |
 
-The model keeps 60 cm of free string and hides 4 cm under tape and knots. The family cuts 75 cm to have enough for both. It uses a table top 3 cm thick and a table 70 cm high. The saved pose shows the 40 cm ramp.
+The model keeps 60 cm of free string and hides 4 cm under tape and knots. The family cuts 75 cm to have enough for both. The modelled books are 13 cm deep from ramp to edge. By calculation, books 15 cm deep raise the cup by 2 cm, so on the 40 cm ramp its rim still hangs 7 cm below the table top. Books 22 cm deep would lift the rim level with the table top. The model uses a table top 3 cm thick and a table 70 cm high. The saved pose shows the 40 cm ramp.
 
 Rolling, string friction, coin counts and child usability still need a family trial.
 
@@ -42,6 +42,7 @@ Rolling, string friction, coin counts and child usability still need a family tr
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies and building step 2. Correct the English wording of the explanation, the challenges and steps 1 and 3.
 - **v3.0** — Add a simpler start and a link to *Cone rolling uphill*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Clarify when to read the band length and reset the box between slopes.
 - **v2.0** — Add family play and discovery tasks to *Loading ramp* and revise the trial heading.

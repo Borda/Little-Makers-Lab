@@ -1,38 +1,118 @@
-"""Build the tabletop theatre and check the outline of the bear against the paper screen.
+"""Build the cereal box theatre and check the outline of the bear against the paper in its window.
 
-Purpose: Check the fixed distances, folds, toy placement and room above and beside the bear's projected outline.
+Purpose: Check the cut box, paper overlap, fixed distances, toy placement and room around the bear's projected outline.
 Scope: Read centimetres from out/geometry.json. A single ideal source locates the edges of the projection.
     The table intercepts light at the feet. This geometry does not establish shadow contrast or recognition.
 Usage: Run make model shadow-theatre or make render shadow-theatre at the repository root.
-Outputs: Add the folded sheet, ruler, toy, torch and lights to the scene and print measurements for each pose.
-Failure: Raise ValueError before saving if a prop collides, misses the table or exceeds the viewing area.
+Outputs: Add the box, paper, curtains, ruler, toy, torch and lights to the scene and print measurements for each pose.
+Failure: Raise ValueError before saving if a prop collides, misses the table or leaves the window.
 Used by: tools/studio.py in a temporary copy of the lab.
 """
 
-from math import isclose, pi, radians
+from math import atan2, cos, degrees, isclose, pi, radians, sin
 
 import bpy
 from studio import box, dimensions, light, material
 
 
-def _screen(d):
-    """Fold a landscape sheet into a standing screen with two returns on the audience side."""
-    wing, height = d["fold"], d["sheet_height"]
-    half = d["sheet_width"] / 2 - wing
-    if not 0 < wing < d["sheet_width"] / 2:
-        raise ValueError("Both folds must leave room for the screen")
-    profile = [(wing, -half), (0, -half), (0, half), (wing, half)]
-    mesh = bpy.data.meshes.new("Folded A4")
+def _plate(name, outline, x, thick, surface):
+    """Extrude a flat outline in the y and z directions from x towards the audience."""
+    count = len(outline)
+    mesh = bpy.data.meshes.new(name)
     mesh.from_pydata(
-        [(x, y, z) for x, y in profile for z in (0, height)],
+        [(x + dx, y, z) for dx in (0, thick) for y, z in outline],
         [],
-        [(i, i + 1, i + 3, i + 2) for i in (0, 2, 4)],
+        [tuple(reversed(range(count))), tuple(range(count, 2 * count))]
+        + [(i, (i + 1) % count, count + (i + 1) % count, count + i) for i in range(count)],
     )
     mesh.update()
-    paper = bpy.data.objects.new("Screen", mesh)
-    bpy.context.collection.objects.link(paper)
-    paper.data.materials.append(material("White paper", (0.95, 0.94, 0.91), (16, 16, 16), 0.005))
+    part = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(part)
+    part.data.materials.append(surface)
+    return part
+
+
+def _glowing_paper():
+    """Let the torch shine through thin paper, so the audience sees the shadow from the front."""
+    paper = material("White paper", (0.95, 0.94, 0.91), (16, 16, 16), 0.004)
+    tree = paper.node_tree
+    shader = tree.nodes["Principled BSDF"]
+    output = next(node for node in tree.nodes if node.type == "OUTPUT_MATERIAL")
+    glow = tree.nodes.new("ShaderNodeBsdfTranslucent")
+    glow.inputs["Color"].default_value = (1, 0.95, 0.82, 1)
+    mix = tree.nodes.new("ShaderNodeMixShader")
+    mix.inputs[0].default_value = 0.72
+    tree.links.new(shader.outputs[0], mix.inputs[1])
+    tree.links.new(glow.outputs[0], mix.inputs[2])
+    tree.links.new(mix.outputs[0], output.inputs["Surface"])
     return paper
+
+
+def _window(d, length, height):
+    """Return the half width, sill and top of a window framed by the width of the ruler."""
+    return length / 2 - d["ruler_width"], d["ruler_width"], height - d["ruler_width"]
+
+
+def _theatre(d):
+    """Stand the box on its long side, raise the gable, drop the back wall and glue paper behind the window."""
+    length, height, depth, card = (d[key] for key in ("box_length", "box_height", "box_depth", "box_card"))
+    half, (side, sill, top) = length / 2, _window(d, length, height)
+    outside = material("Yellow printed cardboard", (0.8, 0.36, 0.03), (9, 9, 9), 0.002)
+    inside = material("Plain grey cardboard", (0.66, 0.55, 0.4), (9, 9, 9), 0.003)
+    velvet = material("Red crayon paper", (0.62, 0.03, 0.03), (14, 14, 14), 0.004)
+    for name, y, z, wide, high in (
+        ("Sill", 0, sill / 2, length, sill),
+        ("Lintel", 0, (top + height) / 2, length, height - top),
+        ("Left jamb", (half + side) / 2, (sill + top) / 2, half - side, top - sill),
+        ("Right jamb", -(half + side) / 2, (sill + top) / 2, half - side, top - sill),
+    ):
+        box(name, (card / 2, y, z), (card, wide, high), outside, 0)
+    for y in (-half, half):
+        box("End", (-depth / 2, y, height / 2), (depth, card, height), outside, 0)
+    box("Roof", (-depth / 2, 0, height - card / 2), (depth, length, card), outside, 0)
+    box("Floor", (-depth / 2, 0, card / 2), (depth, length, card), inside, 0)
+    box("Folded back", (-depth - height / 2, 0, card / 2), (height, length, card), inside, 0)
+    # The cut panel swings up about the top line. Its plain inner face now looks at the audience.
+    tall, shoulder = top + (top - sill), top + (top - sill) - d["gable_shoulder"]
+    gable = [(-side, top), (side, top), (side, shoulder), (0, tall), (-side, shoulder)]
+    _plate("Gable", gable, card, card, inside)
+    star = [
+        ((2.6 if i % 2 == 0 else 1.1) * sin(i * pi / 5), 23.4 + (2.6 if i % 2 == 0 else 1.1) * cos(i * pi / 5))
+        for i in range(10)
+    ]
+    _plate("Drawn star", star, 2 * card, 0.01, velvet)
+    wide, high = d["sheet_width"] - d["ruler_width"], d["sheet_height"] - d["ruler_width"]
+    middle = (sill + top) / 2
+    sheet = [(y * wide / 2, middle + z * high / 2) for y, z in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+    _plate("Screen", sheet, -0.01, 0.01, _glowing_paper())
+    for y in (-(half + side) / 2, (half + side) / 2):
+        box("Curtain", (card + 0.01, y, middle), (0.02, d["ruler_width"], d["sheet_width"] / 2), velvet, 0)
+        for fold in (-0.75, 0, 0.75):
+            crease = material("Dark red crayon paper", (0.3, 0.01, 0.01), (14, 14, 14), 0.004)
+            box("Curtain fold", (card + 0.025, y + fold, middle), (0.01, 0.12, d["sheet_width"] / 2), crease, 0)
+    return _steadiness(d, gable)
+
+
+def _steadiness(d, gable):
+    """Return the forward tip angles of the box and of the earlier folded sheet, without the toy on the floor."""
+    length, height, depth = d["box_length"], d["box_height"], d["box_depth"]
+    side, sill, top = _window(d, length, height)
+    area = sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(gable, gable[1:] + gable[:1], strict=True)) / 2
+    hole = 2 * side * (top - sill)
+    # Area, distance behind the front edge and height of each piece. The hinge carries half of the folded back.
+    pieces = [
+        (length * height, 0, height / 2),
+        (-hole, 0, (sill + top) / 2),
+        (area, 0, top + (top - sill) / 2),
+        (2 * depth * height, depth / 2, height / 2),
+        (length * depth, depth / 2, height),
+        (length * depth, depth / 2, 0),
+        (length * height / 2, depth, 0),
+    ]
+    back = sum(a * x for a, x, _ in pieces)
+    lift = sum(a * z for a, _, z in pieces)
+    fold = d["fold"]
+    return degrees(atan2(back, lift)), degrees(atan2(fold * fold / d["sheet_width"], d["sheet_height"] / 2))
 
 
 def _torch(d):
@@ -70,12 +150,13 @@ def _ruler(d):
     It carries the bear and marks both distances.
     """
     length, width, height = d["ruler_length"], d["ruler_width"], d["ruler_thickness"]
+    low = d["box_card"]
     wood = material("Wood ruler", (0.86, 0.62, 0.3), (2, 14, 14), 0.002)
     ink = material("Ruler ink", (0.06, 0.05, 0.04), (10, 10, 10), 0)
-    box("Ruler", (-length / 2, 0, height / 2), (length, width, height), wood, 0.05)
+    box("Ruler", (-length / 2, 0, low + height / 2), (length, width, height), wood, 0.05)
     for mark in range(1, int(length)):
         reach = 1.1 if mark % 5 == 0 else 0.6
-        box("Mark", (-mark, width / 2 - reach / 2, height), (0.08, reach, 0.02), ink, 0)
+        box("Mark", (-mark, width / 2 - reach / 2, low + height), (0.08, reach, 0.02), ink, 0)
 
 
 def _teddy(d):
@@ -84,7 +165,7 @@ def _teddy(d):
     cream = material("Oatmeal plush", (1, 0.69, 0.36), (34, 34, 34), 0.095)
     thread = material("Dark embroidery", (0.02, 0.008, 0.004), (11, 11, 11), 0.01)
     ribbon = material("Teal ribbon", (0.004, 0.32, 0.29), (14, 14, 14), 0.008)
-    bpy.ops.object.empty_add(location=(-d["toy_distance"], 0, d["ruler_thickness"]))
+    bpy.ops.object.empty_add(location=(-d["toy_distance"], 0, d["box_card"] + d["ruler_thickness"]))
     toy = bpy.context.object
     toy.name = "Turn here"
     toy.scale = (d["toy_height"] / 10,) * 3
@@ -120,46 +201,71 @@ def _vertices(obj):
     return [obj.matrix_world @ vertex.co for vertex in obj.data.vertices]
 
 
+def _check_paper(d):
+    """Return the smallest overlap of the paper behind the frame for every permitted box."""
+    wide, high = d["sheet_width"] - d["ruler_width"], d["sheet_height"] - d["ruler_width"]
+    overlaps = []
+    for length, height in [(d["box_length"], d["box_height"]), *d["box_range"]]:
+        side, sill, top = _window(d, length, height)
+        if wide > length - 2 * d["box_card"] or high > height - 2 * d["box_card"]:
+            raise ValueError(f"The trimmed paper does not fit inside a {length} by {height} cm front")
+        overlaps.append(min(wide / 2 - side, (high - (top - sill)) / 2))
+    if min(overlaps) < 0.8:
+        raise ValueError("Leave at least 8 mm of paper to glue on every side of the window")
+    return min(overlaps)
+
+
+def _check_pose(d, toy, source, front, angle):
+    """Seat the bear at one angle and keep its outline inside the smallest window."""
+    toy.rotation_euler.z = -radians(angle)
+    bpy.context.view_layer.update()
+    points = [p for part in toy.children for p in _vertices(part)]
+    if not (front < min(p.x for p in points) and max(p.x for p in points) < 0):
+        raise ValueError("Bear must clear the torch and paper")
+    seat = d["box_card"] + d["ruler_thickness"]
+    if not (
+        isclose(min(p.z for p in points), seat, abs_tol=1e-5)
+        and isclose(max(p.z for p in points), seat + d["toy_height"], abs_tol=1e-5)
+    ):
+        raise ValueError("Seat the 10 cm toy on the ruler")
+    # Project from the lens to the paper. The table cuts off rays below its surface.
+    outline = [source + (p - source) * (-source.x / (p.x - source.x)) for p in points]
+    reach, upper = max(abs(p.y) for p in outline), max(p.z for p in outline)
+    side, _, top = _window(d, d["box_length"], d["box_height"])
+    small_side, _, small_top = _window(d, *d["box_range"][0])
+    if reach >= min(small_side, d["sheet_width"] / 2 - max(d["fold_range"])) or upper >= small_top:
+        raise ValueError(f"Bear outline leaves the window at {angle} degrees")
+    print(
+        f"Pose {angle} degrees: upper edge {upper:.2f} cm, to the frame {top - upper:.2f} above, {side - reach:.2f} beside"
+    )
+    print(f"Smallest box: {small_top - upper:.2f} cm above, {small_side - reach:.2f} cm beside")
+
+
 def assemble() -> None:
     """Check every pose and leave the bear facing the paper, so the opening does not show the profile."""
     d = dimensions()
-    paper = _screen(d)
+    steady, before = _theatre(d)
     lens, lamp = _torch(d)
     _ruler(d)
     toy = _teddy(d)
     bpy.context.view_layer.update()
-    end, _, left, _, right, _, far, _ = _vertices(paper)
-    width = (right - left).length
-    total = width + (left - end).length + (far - right).length
     front = max(p.x for p in _vertices(lens))
-    if not (isclose(total, 29.7, abs_tol=1e-5) and isclose(paper.dimensions.z, 21, abs_tol=1e-5)):
-        raise ValueError("Screen must fold from a landscape A4 sheet")
-    if not (isclose(left.x - front, 30, abs_tol=1e-5) and isclose(left.x - toy.location.x, 8, abs_tol=1e-5)):
+    if not (isclose(-front, 30, abs_tol=1e-5) and isclose(-toy.location.x, 8, abs_tol=1e-5)):
         raise ValueError("Measure 30 cm to the lens and 8 cm to the toy centre")
-    print(f"Screen: {width:.2f} cm across, {total:.2f} cm unfolded, lens at {-front:.2f} cm")
-    narrowest = d["sheet_width"] / 2 - max(d["fold_range"])
+    side, sill, top = _window(d, d["box_length"], d["box_height"])
+    print(f"Window: {2 * side:.2f} by {top - sill:.2f} cm, sill {sill:.2f} cm, lens at {-front:.2f} cm")
+    print(f"Paper overlap behind the frame: at least {_check_paper(d):.2f} cm")
+    # Light for a corner of the window has to enter through the open back, below the roof and between the ends.
+    enter = (-front - d["box_depth"]) / -front
+    height = lamp.location.z + (top - lamp.location.z) * enter
+    if side * enter >= d["box_length"] / 2 or height >= d["box_height"]:
+        raise ValueError("The box shades its own window")
+    print(f"Tips forward beyond {steady:.1f} degrees, the folded sheet beyond {before:.1f} degrees")
+    if steady <= before:
+        raise ValueError("The box must stand more firmly than the folded sheet")
     for angle in (180, 90, 45, 0):
-        toy.rotation_euler.z = -radians(angle)
-        bpy.context.view_layer.update()
-        points = [p for part in toy.children for p in _vertices(part)]
-        if not (front < min(p.x for p in points) and max(p.x for p in points) < left.x):
-            raise ValueError("Bear must clear the torch and paper")
-        if not (
-            isclose(min(p.z for p in points), d["ruler_thickness"], abs_tol=1e-5)
-            and isclose(max(p.z for p in points), d["ruler_thickness"] + d["toy_height"], abs_tol=1e-5)
-        ):
-            raise ValueError("Seat the 10 cm toy on the ruler")
-        # Project from the lens to the paper. The table cuts off rays below its surface.
-        source = lamp.location
-        outline = [source + (p - source) * ((left.x - source.x) / (p.x - source.x)) for p in points]
-        reach = max(abs(p.y) for p in outline)
-        margin = width / 2 - reach
-        top = max(p.z for p in outline)
-        if reach >= narrowest or top >= paper.dimensions.z:
-            raise ValueError(f"Bear outline exceeds the screen at {angle} degrees")
-        print(f"Side clearance with the widest folds {narrowest - reach:.2f} cm")
-        print(f"Pose {angle} degrees: upper edge {top:.2f} cm, side clearance {margin:.2f} cm")
+        _check_pose(d, toy, lamp.location, front, angle)
     table = material("Blue tabletop", (0.055, 0.17, 0.28), (0.2, 8, 12), 0.017)
     box("Table", (0, 0, -1), (700, 700, 2), table, 0.15)
-    light((-29, -26, 30), (-13, 0, 4), 2500, 27)
-    light((2, 25, 30), (-10, 0, 6), 3000, 22)
+    light((60, -30, 45), (0, 0, 14), 9000, 24)
+    light((-20, -45, 40), (-16, 0, 4), 2600, 27)

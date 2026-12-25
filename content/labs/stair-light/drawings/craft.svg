@@ -10,8 +10,10 @@
     <path d="M20 40V90H54M60 90H112M128 90H180V40M54 85V95M60 82V98M115 85L125 95M125 85L115 95" fill="none" stroke="#153449" stroke-width="1"/>
     <path d="M44 83H49M65 83H70M67.5 80.5V85.5" fill="none" stroke="#153449" stroke-width="1"/>
     <circle cx="120" cy="90" r="8" fill="none" stroke="#153449" stroke-width="1"/>
-    <circle cx="20" cy="40" r="2" fill="#153449" stroke="#153449" stroke-width="0.1"/>
-    <circle cx="180" cy="40" r="2" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+    <circle cx="20" cy="40" r="2.6" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+<path d="M18.5 40H21.5M20 38.5V41.5" fill="none" stroke="#FFFFFF" stroke-width="0.6"/>
+    <circle cx="180" cy="40" r="2.6" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+<path d="M178.5 40H181.5M180 38.5V41.5" fill="none" stroke="#FFFFFF" stroke-width="0.6"/>
     <circle cx="60" cy="10" r="2" fill="#146DB0" stroke="#146DB0" stroke-width="0.1"/>
     <circle cx="60" cy="70" r="2" fill="#AD4E31" stroke="#AD4E31" stroke-width="0.1"/>
     <circle cx="140" cy="10" r="2" fill="#146DB0" stroke="#146DB0" stroke-width="0.1"/>
@@ -19,11 +21,13 @@
   </g>
   <rect x="128" y="12" width="10" height="60" rx="0" fill="#FFDE87" stroke="#B64734" stroke-width="0.5"/>
   <path d="M133 17V67" fill="none" stroke="#153449" stroke-width="1"/>
-  <circle cx="133" cy="17" r="2" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+  <circle cx="133" cy="17" r="2.6" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+<path d="M131.5 17H134.5M133 15.5V18.5" fill="none" stroke="#FFFFFF" stroke-width="0.6"/>
   <circle cx="133" cy="67" r="2" fill="#153449" stroke="#153449" stroke-width="0.1"/>
   <rect x="150" y="12" width="10" height="60" rx="0" fill="#FFDE87" stroke="#B64734" stroke-width="0.5"/>
   <path d="M155 17V67" fill="none" stroke="#153449" stroke-width="1"/>
-  <circle cx="155" cy="17" r="2" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+  <circle cx="155" cy="17" r="2.6" fill="#153449" stroke="#153449" stroke-width="0.1"/>
+<path d="M153.5 17H156.5M155 15.5V18.5" fill="none" stroke="#FFFFFF" stroke-width="0.6"/>
   <circle cx="155" cy="67" r="2" fill="#153449" stroke="#153449" stroke-width="0.1"/>
   <text data-role="count" x="144" y="84" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">2×</text>
   <g data-role="dimension">

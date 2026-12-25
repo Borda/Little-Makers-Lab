@@ -2,24 +2,25 @@ title: Papírový robot zabloudil
 question: 🔮 Odhadni – Kam robot dojede, když mu vyměníš jediný povel?
 materials:
   - item: 📄 1 papír na mapu
-    detail: aspoň 17 × 17 cm
+    detail: aspoň 20 × 20 cm
   - item: 📄 1 papír na kartičky
     detail: aspoň 16 × 8 cm
-    alternative: barevný
+  - item: 🧻 1 rulička od toaletního papíru
+  - item: 📦 1 tenký karton
+    detail: aspoň 5 × 5 cm
 tools:
-  - item: 📏 1 pravítko
-  - item: ✏️ 1 tužka
-    alternative: fix
+  - item: 📏 Pravítko a tužka
   - item: ✂️ Nůžky
+  - item: 🟨 Papírová páska
 steps:
   - "Narýsuj mapu s devíti políčky. Nakresli kolečko, křížek a hvězdu. 🧑 Dospělý mapu zkontroluje."
-  - Rozstříhej 8 kartiček s robotem, šesti šipkami a křížkem. Křížek odlož na později.
+  - Vyrob 8 kartiček a postav robota podle další strany. Křížek odlož na později.
   - "Slož řadu 1 a dej robota na kolečko. Zapiš tip: křížek, okraj, nebo hvězda?"
   - Čti šipky zleva. Za každou posuň robota o políčko. Před křížkem i okrajem zastav. ✅ Zapiš konec. Vyměň jen 2. kartu, tipni a zkus z kolečka řadu 2 i 3.
 rows: [Řada a 2. karta, Můj tip, Konec]
 variants: [1 doprava, 2 doleva, 3 nahoru]
 reason: Robot plní karty po jedné. Špatný povel ho zastaví, a tak na další karty nedojde. Stačí vyměnit první špatnou. Tomu se říká ladění. Vyšel ti tip? Tak hledej i chybu ve stavebnici.
-help: Zkontrolujte značky na mapě podle obrázku. Pro robota z ruličky vystřihněte z plata od vajec dva spojené důlky.
+help: Zkontrolujte značky na mapě podle obrázku. Pro velkého robota vystřihněte z plata od vajec dva spojené důlky.
 easier: Mladší pomocník řekne směr a posune robota o jedno políčko.
 next: Teď hledej cestu bludištěm. Co když narazíš na zeď?
 challenges:
@@ -31,22 +32,22 @@ test: 🧪 Vyzkoušej opravu
 improve: 🚀 Vylepši program
 gap: Jedno políčko měří
 craft_link: Robot
-craft_title: Robot z ruličky
-craft_hint: "Vezmi ruličku, plato od vajec, pásku a 4 papíry A4. Dospělý vystřihne dva spojené důlky. Otoč je, přilep na ně ruličku a nakresli obličej. Slep papíry a narýsuj mapu s políčky 12 cm. Robota přenášej podle karet, obličejem směrem k tobě. Kde skončí?"
+craft_title: Velký robot na nohách
+craft_hint: "Vezmi celou ruličku, plato od vajec, pásku a 4 papíry A4. Dospělý vystřihne dva spojené důlky. Otoč je, přilep na ně ruličku a nakresli obličej. Slep papíry k sobě a narýsuj mapu s políčky 12 cm. Robota přenášej podle karet, obličejem k sobě. Kde skončí?"
 construction:
   - [
-      "Devět políček",
-      "Na papír narýsuj čtverec o straně 15 cm. Polož pravítko k jedné straně a udělej značku na 5 a 10 cm. Totéž udělej na zbylých třech stranách. Spoj protější značky. Máš tři řady po třech políčkách?",
-    ]
-  - [
-      "Start a cíl",
-      "Polož mapu před sebe a podívej se na obrázek. Vlevo dole nakresli kolečko, doprostřed křížek a vpravo nahoře hvězdu. Tak mapu nech ležet. 🧑 Dospělý značky zkontroluje.",
+      "Mapa",
+      "Na papír narýsuj čtverec o straně 18 cm. Na každé straně udělej značku na 6 a 12 cm. Spoj protější značky. Polož mapu před sebe. Vlevo dole nakresli kolečko, doprostřed křížek a vpravo nahoře hvězdu. 🧑 Dospělý značky zkontroluje.",
     ]
   - [
       "Osm kartiček",
-      "Na druhý papír narýsuj obdélník 16 × 8 cm. Rozděl ho na osm čtverců 4 × 4 cm. Do nich nakresli robota, šest šipek a křížek. Rozstříhej je po čarách. Křížek odlož, použiješ ho v 🚀.",
+      "Na druhý papír narýsuj obdélník 16 × 8 cm. Rozděl ho na osm čtverců 4 × 4 cm. Do nich nakresli obličej robota, šest šipek a křížek. Rozstříhej je po čarách. Křížek odlož, použiješ ho v 🚀.",
+    ]
+  - [
+      "Postav robota",
+      "Z kartonu vystřihni podložku 5 × 5 cm. Ruličku zmáčkni naplocho a uprostřed ji napříč přestřihni. Jednu půlku zase zakulať a postav na podložku. Ustřihni šest kousků pásky po 4 cm. Čtyři veď z ruličky přes okraje až pod podložku. Dvěma přilep dopředu obličej. Drží robot, když ho zvedneš za ruličku?",
     ]
   - [
       "První jízda",
-      "Vedle mapy polož zleva šipku nahoru a tři doprava. Zbylé dvě dej pod ně. Šipka nahoru míří od tebe. Robota za ní posuň o políčko a neotáčej ho. Kartu v modrém rámečku budeš měnit.",
+      "Vedle mapy polož zleva šipku nahoru a tři doprava. Zbylé dvě dej pod ně. Robota postav na kolečko, obličejem k sobě. Šipka nahoru míří od tebe. Posuň za ní robota o políčko. Tlač dole u podložky a neotáčej ho. Kartu v modrém rámečku budeš měnit.",
     ]

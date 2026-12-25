@@ -12,3 +12,12 @@ cord_length: 50
 support_height: 40
 anchor_spacing: 4
 pencil: [18, 0.72]
+# Card strip before folding, then the holes measured from the end and from the lower edge.
+hanger: [12, 8]
+hanger_holes: [2, 4, 8, 10]
+hole_edge: 1.2
+hole_diameter: 0.55
+patch: [5, 2]
+handle: [5, 3]
+# Cord used by the double knots at both ends.
+knot_allowance: 8

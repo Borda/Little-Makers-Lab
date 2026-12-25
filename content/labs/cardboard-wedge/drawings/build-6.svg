@@ -1,16 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" stroke-linecap="round" stroke-linejoin="round">
-  <title>Stand the ruler on the table and read the gap below the book edge</title>
-  <path d="M8.0 185.0L392.0 185.0" fill="none" stroke="#8FA3AE" stroke-width="8"/>
-  <path d="M310.1 180.0L32.8 180.0L32.8 109.0Z" fill="#E9C08A" stroke="#153449" stroke-width="3"/>
-  <path d="M32.8 180.0q-5.9 -8.9 0 -17.8q5.9 -8.9 0 -17.8q-5.9 -8.9 0 -17.8q5.9 -8.9 0 -17.8" fill="none" stroke="#7D8E97" stroke-width="2.1"/>
-  <path d="M190.0 149.2L369.7 155.3L372.2 80.9L192.5 74.9Z" fill="#066E69"/>
-  <path d="M190.4 138.7L370.1 144.7L371.8 91.4L192.1 85.4Z" fill="#FFF4CC"/>
-  <path d="M369.7 155.3L190.0 149.2L192.5 74.9L372.2 80.9" fill="none" stroke="#153449" stroke-width="3"/>
-  <path d="M369.7 155.3q-6.2 -9.3 0 -18.6q6.2 -9.3 0 -18.6q-6.2 -9.3 0 -18.6q6.2 -9.3 0 -18.6" fill="none" stroke="#7D8E97" stroke-width="2.1"/>
-  <rect x="101" y="18.8" width="84" height="161.2" rx="2" fill="#8CC4F2" stroke="#153449" stroke-width="2.55"/>
-  <path d="M185 173.8h-11.8M185 167.6h-11.8M185 161.4h-11.8M185 155.2h-11.8M185 149.0h-19.3M185 142.8h-11.8M185 136.6h-11.8M185 130.4h-11.8M185 124.2h-11.8M185 118.0h-26.9M185 111.8h-11.8M185 105.6h-11.8M185 99.4h-11.8M185 93.2h-11.8M185 87.0h-19.3M185 80.8h-11.8M185 74.6h-11.8M185 68.4h-11.8M185 62.2h-11.8M185 56.0h-26.9M185 49.8h-11.8M185 43.6h-11.8M185 37.4h-11.8M185 31.2h-11.8M185 25.0h-19.3" fill="none" stroke="#153449" stroke-width="1.95"/>
-  <path d="M111.1 177.0L111.1 149.2" fill="none" stroke="#BC3B25" stroke-width="6.6"/>
-  <path d="M111.1 149.2L190.0 149.2" fill="none" stroke="#BC3B25" stroke-width="2.4"/>
-  <text data-role="reading" x="141.32" y="127" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">1</text>
-  <text data-role="reading" x="141.32" y="65" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 215" stroke-linecap="round" stroke-linejoin="round">
+  <title>Measure from the taped tip and draw three lines across the slope</title>
+  <path d="M140 188V50H372V188" fill="#E9C08A"/>
+  <rect x="140" y="50" width="34.8" height="136" rx="0" fill="#FAC151"/>
+  <path d="M140 186V50H372V186" fill="none" stroke="#153449" stroke-width="3"/>
+  <path d="M140 188q19.33 -8 38.67 0q19.33 8 38.67 0q19.33 -8 38.67 0q19.33 8 38.67 0q19.33 -8 38.67 0q19.33 8 38.67 0" fill="none" stroke="#7D8E97" stroke-width="2"/>
+  <path d="M198.0 98.0L198.0 180.0" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <path d="M256.0 98.0L256.0 180.0" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <path d="M314.0 98.0L314.0 150.0" fill="none" stroke="#BC3B25" stroke-width="4"/>
+  <rect x="140" y="50" width="238" height="46" rx="2" fill="#8CC4F2" stroke="#153449" stroke-width="2.5"/>
+  <path d="M154.5 54v7M169.0 54v12M183.5 54v7M198.0 54v12M212.5 54v7M227.0 54v12M241.5 54v7M256.0 54v12M270.5 54v7M285.0 54v12M299.5 54v7M314.0 54v12M328.5 54v7M343.0 54v12M357.5 54v7" fill="none" stroke="#153449" stroke-width="2"/>
+  <text data-role="reading" x="151" y="91" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">0</text>
+  <text data-role="reading" x="198" y="91" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">2</text>
+  <text data-role="reading" x="256" y="91" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">4</text>
+  <text data-role="reading" x="314" y="91" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">6</text>
+  <g data-symbol="supplies/pencil" transform="translate(314 154) scale(0.95 0.95)">
+<g transform="translate(-6 -58)">
+<g stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 58L10.7 42.3L15.4 37.6L26.4 48.6L21.7 53.3Z" fill="#FFF1D8" stroke="#8A5A12"/>
+<path d="M6 58L8 51.5Q11.2 52.8 12.5 56Z" fill="#4A6273" stroke="#153449"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#FAC151"/>
+<path d="M49.6 18.6L21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="#DE9F2F"/>
+<path d="M17.7 38.6L41.1 15.3" fill="none" stroke="#FFF4C9"/>
+<path d="M17 42.8L45.4 14.4M21.2 47L49.6 18.6" fill="none" stroke="#8A5A12" stroke-width="1.2"/>
+<path d="M42 11L13.6 39.4Q12.8 43.6 17 42.8Q15.9 48.1 21.2 47Q20.4 51.2 24.6 50.4L53 22Z" fill="none" stroke="#8A5A12"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="#F57D66"/>
+<path d="M53.6 14.7L59.3 8.9Q62 13 58.5 16.5L57 18Z" fill="#D95B46"/>
+<path d="M46 7L47.5 5.5Q52.1 0.9 57.6 6.4T58.5 16.5L57 18Z" fill="none" stroke="#9C2F22"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="#D2E6F3"/>
+<path d="M49.6 18.6L53.6 14.7L57 18L53 22Z" fill="#9FB3BF"/>
+<path d="M42 11L46 7L57 18L53 22Z" fill="none" stroke="#4A6273"/>
+</g>
+</g>
+<!-- end supplies/pencil -->
+  </g>
+  <g transform="translate(124 0) scale(-1 1)">
+    <path d="M110.0 190.0L52.4 190.0L54.2 175.7Z" fill="#6B4A33" stroke="#153449" stroke-width="2"/>
+<path d="M53.5 181.4L76.3 181.4L54.2 175.7Z" fill="#F7E3C6" stroke="#153449" stroke-width="1.2"/>
+    <path d="M52.4 190.0L54.2 175.7L11.9 145.5L10.1 159.8Z" fill="#C99A60" stroke="#153449" stroke-width="2"/>
+    <path d="M110.0 190.0L54.2 175.7L11.9 145.5L67.7 159.8Z" fill="#E9C08A" stroke="#153449" stroke-width="2"/>
+    <path d="M110.0 190.0L101.6 187.9L59.3 157.6L67.7 159.8Z" fill="#FAC151" stroke="#153449" stroke-width="1.2"/>
+    <path d="M96.0 186.4L53.7 156.2" fill="none" stroke="#BC3B25" stroke-width="1.8"/>
+    <path d="M82.1 182.9L39.8 152.6" fill="none" stroke="#BC3B25" stroke-width="1.8"/>
+    <path d="M68.2 179.3L25.8 149.0" fill="none" stroke="#BC3B25" stroke-width="1.8"/>
+  </g>
 </svg>

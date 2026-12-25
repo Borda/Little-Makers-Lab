@@ -75,8 +75,8 @@
 <!-- end hands/grip-fingers -->
     </g>
     <path d="M30.0 149.0L38.0 149.0M43.0 149.0L51.0 149.0M56.0 149.0L64.0 149.0M69.0 149.0L77.0 149.0M82.0 149.0L90.0 149.0M95.0 149.0L103.0 149.0M108.0 149.0L116.0 149.0M121.0 149.0L129.0 149.0M134.0 149.0L142.0 149.0M147.0 149.0L155.0 149.0M160.0 149.0L168.0 149.0M173.0 149.0L181.0 149.0M186.0 149.0L194.0 149.0M199.0 149.0L207.0 149.0M212.0 149.0L220.0 149.0M225.0 149.0L233.0 149.0M238.0 149.0L246.0 149.0M251.0 149.0L259.0 149.0M264.0 149.0L272.0 149.0M277.0 149.0L285.0 149.0" fill="none" stroke="#1C62A4" stroke-width="2.5" stroke-linecap="butt"/>
-    <path d="M110 62V145" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
-    <text data-role="measure" x="110" y="52" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">150 ml</text>
+    <path d="M66 62V145" fill="none" stroke="#1C62A4" stroke-width="2.5"/>
+    <text data-role="measure" x="85" y="52" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="35">150 ml</text>
     <g data-symbol="actions/adult" transform="translate(352 178) scale(0.95 0.95)">
 <g transform="translate(-32 -32)">
 <g stroke-linecap="round" stroke-linejoin="round">
@@ -103,5 +103,14 @@
 </g>
 <!-- end actions/adult -->
     </g>
+    <path d="M10 119a7 7 0 0 1 14 0V150a13 13 0 1 1 -14 0Z" fill="#FFFFFF" stroke="#245074" stroke-width="3"/>
+    <path d="M17 160V148" fill="none" stroke="#267CB2" stroke-width="6"/>
+    <circle cx="17" cy="160" r="7" fill="#267CB2"/>
+    <path d="M104 119a7 7 0 0 1 14 0V150a13 13 0 1 1 -14 0Z" fill="#FFFFFF" stroke="#245074" stroke-width="3"/>
+    <path d="M111 160V136" fill="none" stroke="#478471" stroke-width="6"/>
+    <circle cx="111" cy="160" r="7" fill="#478471"/>
+    <path d="M194 119a7 7 0 0 1 14 0V150a13 13 0 1 1 -14 0Z" fill="#FFFFFF" stroke="#245074" stroke-width="3"/>
+    <path d="M201 160V123" fill="none" stroke="#BD573A" stroke-width="6"/>
+    <circle cx="201" cy="160" r="7" fill="#BD573A"/>
   </g>
 </svg>

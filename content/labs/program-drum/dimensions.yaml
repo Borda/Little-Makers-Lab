@@ -2,10 +2,11 @@
 box: [15, 10, 10]
 wall: 0.3
 axle_height: 4.5
-skewer_length: 20
-skewer_diameter: 0.3
-axle_hole: 0.5
-skewer_left: 1.5
+# A new hexagonal pencil carries the drum. The box sides and the back wall have the same holes.
+pencil_flats: 0.7
+pencil_length: 17.5
+pencil_left: 1.2
+axle_hole: 0.9
 roll_diameter: 4.5
 roll_range: [4.2, 4.8]
 roll_length: 10
@@ -15,17 +16,23 @@ track_offset: 3
 first_row: 45
 bump_diameter: 0.7
 bump_length: 2
-straw_length: 20
-straw_diameter: 0.7
-straw_behind: 1
+# Each arm is a card strip folded into four lengthwise bands and glued into a triangular tube, flat side down.
+# Its first centimetre is cut along the edges and opens into three flaps for the hand.
+arm_strip: [21, 2.4]
+arm_flap: 1
+arm_side: 0.65
+arm_height: 0.61
+arm_behind: 1
 pivot_height: 7
 pivot_hole: 0.9
 plate: [15, 9]
 plate_bottom: 6
 notch: [1, 4]
 card: 0.05
+# The knob is corrugated card from the wall that was cut off the box.
 knob_side: 5
-knob_gap: 0.5
+knob_thickness: 0.3
+knob_gap: 0.3
 roof_gap: 0.2
 min_tip_rise: 2
 rest_share: 0.15

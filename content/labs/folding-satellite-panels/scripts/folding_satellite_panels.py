@@ -1,4 +1,4 @@
-"""Check the hinged, concertina-fold panel on a paper satellite.
+"""Check the hinged, concertina-fold panel on a card satellite.
 
 Purpose: Compare the deployment path for two locations of the same aerial.
 Scope: Use rigid segments and ideal folds in centimetres, with the right wing centred on socket A.
@@ -8,7 +8,6 @@ Failure: Raise ValueError if the hinge, obstacle or unfolded panel falls outside
 Used by: The lab builder and its illustrated opening workflow.
 """
 
-from itertools import pairwise
 from math import acos, atan2, degrees, sin
 
 from geometry import check_length, mesh_extent
@@ -50,9 +49,18 @@ def assemble() -> None:
     if socket_width <= aerial_width or clear_y + socket_width / 2 >= base_depth / 2:
         raise ValueError("Both channels must fit over the foot and sit entirely over the base")
 
+    # The short root fields of both panels and the lid between them are glued under one card roof.
+    root = d["root"]
+    roof_width, roof_depth, roof_card = d["roof"]
+    if 2 * root > body_width or wing_width > roof_depth or (roof_width, roof_depth) != (body_width, body_depth):
+        raise ValueError("The roof must match the lid and cover both short fields")
+    check_length("Doubled aerial strip", 2 * aerial_height + foot, d["aerial_strip"])
+    layer = aerial_card / 2
+
     kraft = material("Reused box", (0.50, 0.34, 0.20), (12, 12, 14), 0.005)
-    blue = material("Paper solar panel", (0.045, 0.17, 0.37), (15, 15, 15), 0.004)
-    grid = material("Pencil grid", (0.27, 0.44, 0.62), (15, 15, 15), 0.003)
+    panel_card = material("Thin panel card", (0.62, 0.72, 0.78), (15, 15, 15), 0.004)
+    cell_ink = material("Blue pencil cells", (0.03, 0.16, 0.46), (15, 15, 15), 0.003)
+    roof_paper = material("Card roof", (0.95, 0.90, 0.76), (15, 15, 15), 0.004)
     cream = material("Card base", (0.86, 0.76, 0.56), (16, 16, 16), 0.004)
     yellow = material("Tape", (0.85, 0.60, 0.11), (16, 16, 16), 0.004)
     pale = material("Card strap", (0.55, 0.74, 0.86), (16, 16, 16), 0.004)
@@ -66,34 +74,34 @@ def assemble() -> None:
     low_z = hinge_z - (segment**2 - d["flap"] ** 2) ** 0.5
     if low_z <= base_height:
         raise ValueError("The hanging panels must clear the card base")
-    inner = 0.06
-    rise = (segment**2 - (d["flap"] - inner) ** 2) ** 0.5
-    # The outer part hangs from the lid edge, the next two fold back between it and the box.
-    creases = [(0, hinge_z), (d["flap"], low_z), (inner, low_z + rise), (inner, low_z + rise - segment)]
+    # The outer part hangs from the lid edge, the next two lie parallel behind it with a small gap at each fold.
+    gap = paper + 0.005
+    lean = d["flap"] - 2 * gap
+    drop = (segment**2 - lean**2) ** 0.5
+    parts = []
+    for layer_behind in range(folds):
+        shift_x, shift_z = layer_behind * gap * drop / segment, layer_behind * gap * lean / segment
+        top_end = (2 * gap - shift_x, hinge_z - shift_z)
+        parts.append((top_end, (top_end[0] + lean, top_end[1] - drop)))
+    if parts[-1][0][0] < 0:
+        raise ValueError("The folded packet must hang outside the wall of the box")
     for side in (-1, 1):
-        for (x0, z0), (x1, z1) in pairwise(creases):
+        for (x0, z0), (x1, z1) in parts:
             centre = (side * (hinge_x + (x0 + x1) / 2), 0, (z0 + z1) / 2)
             turn = -atan2(z1 - z0, side * (x1 - x0))
-            panel = box("Fold panel", centre, (segment, wing_width, paper), blue, 0)
+            panel = box("Fold panel", centre, (segment, wing_width, paper), panel_card, 0)
             panel.rotation_euler[1] = turn
             low, high = mesh_extent(panel, 1)
             check_length("Measured panel width", high - low, wing_width)
-        (x0, z0), (x1, z1) = creases[:2]
+        (x0, z0), (x1, z1) = parts[0]
         turn = -atan2(z1 - z0, side * (x1 - x0))
         for cell in (-1, 0, 1):
-            lines = box(
-                "Panel grid",
-                (side * (hinge_x + (x0 + x1) / 2 + 0.06), cell * 0.72, (z0 + z1) / 2 + 0.02),
-                (segment - 0.20, 0.035, 0.012),
-                grid,
-                0,
-            )
-            lines.rotation_euler[1] = turn
-        box("Tape on the lid", (side * (hinge_x - 0.3), 0, hinge_z + 0.015), (0.6, wing_width, 0.03), yellow, 0.005)
-        tape = box(
-            "Tape on the panel", (side * (hinge_x + 0.13), 0, hinge_z - 0.28), (0.6, wing_width, 0.03), yellow, 0.005
-        )
-        tape.rotation_euler[1] = turn
+            place = (side * (hinge_x + (x0 + x1) / 2 + 0.028), cell * 0.92, (z0 + z1) / 2 + 0.009)
+            drawn = box("Solar cell", place, (segment - 0.4, 0.76, 0.012), cell_ink, 0)
+            drawn.rotation_euler[1] = turn
+        place = (side * (hinge_x + gap - root / 2), 0, hinge_z + paper / 2)
+        box("Root field", place, (root + 2 * gap, wing_width, paper), panel_card, 0)
+    box("Card roof", (0, 0, hinge_z + paper + roof_card / 2), d["roof"], roof_paper, 0.01)
     for mark in range(d["scale"] + 1):
         length = 0.6 if mark % 5 == 0 else 0.4
         box(
@@ -128,21 +136,18 @@ def assemble() -> None:
             )
     box(
         "Aerial foot",
-        (socket_x - foot / 2, blocked_y, base_height + aerial_card / 2),
-        (foot, aerial_width, aerial_card),
+        (socket_x - foot / 2, blocked_y, base_height + layer / 2),
+        (foot, aerial_width, layer),
         red,
         0,
     )
-    box(
-        "Upright aerial",
-        (socket_x, blocked_y, base_height + aerial_height / 2),
-        (aerial_card, aerial_width, aerial_height),
-        red,
-        0,
-    )
+    for side in (-1, 1):
+        place = (socket_x + side * layer / 2, blocked_y, base_height + aerial_height / 2)
+        box("Aerial layer", place, (layer, aerial_width, aerial_height), red, 0)
     print(f"Hinge sweep clearance {body_gap:.2f} cm, A first contact at {degrees(collision_angle):.1f}° fold angle")
     print(
         f"B side clearance {clear_gap:.2f} cm throughout deployment, fully open span {body_width + 2 * wing_length:g} cm"
     )
-    light((-16, -19, 31), (0, 0, 0), 1650, 18)
-    light((17, 15, 24), (0, 0, 0), 500, 14)
+    print(f"Each panel holds {root:g} x {wing_width:g} cm under the {roof_width:g} x {roof_depth:g} cm roof")
+    light((-16, -19, 31), (0, 0, 0), 2900, 18)
+    light((17, 15, 24), (0, 0, 0), 900, 14)

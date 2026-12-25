@@ -25,6 +25,7 @@ The [geometry](dimensions.yaml) and [Blender model](scripts/cucumber_juice.py) d
 
 ## 📝 Changelog
 
+- **v3.1** — Redraw the walkthrough and building picture 2.
 - **v3.0** — Add a simpler start and a link to *Apple browning*. Set the suggested age to 4–12 instead of 6–12. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Cucumber juice* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.

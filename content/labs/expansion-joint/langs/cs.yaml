@@ -4,7 +4,7 @@ materials:
   - item: 📦 Tenký karton
     detail: 4 pruhy 12 × 5 cm z krabice od cereálií
   - item: 🟨 Papírová páska
-    detail: asi 30 cm
+    detail: asi 60 cm
 tools:
   - item: 📏 Pravítko
     detail: aspoň 20 cm
@@ -12,7 +12,7 @@ tools:
   - item: 📚 2 malé knihy
     detail: v pevných deskách
 steps:
-  - 🧑 S dospělým vystřihni 4 rovné pruhy 12 × 5 cm. Nakresli jim středovou čáru. Dva schovej.
+  - 🧑 S dospělým vystřihni 4 rovné pruhy 12 × 5 cm. Nakresli jim středovou čáru. Dva schovej i se zbytkem krabice.
   - Otoč knihy spodkem nahoru. Ke každé přilep pruh. 2 cm leží na knize. Otoč je zpátky.
   - Přilep pravítko ke stolu. Levou knihu dej okrajem k nule. Pravý pruh začíná u 12. Mezera je 2 cm.
   - ✅ Zapiš tip. Pravou knihu drž, levou pomalu tlač nejvýš ke 3. Zvedla se silnice? Zastav a přečti číslo u okraje levé knihy. Nezvedla? Zapiš „nic“. Zkus mezery 1 a 0 cm.
@@ -41,7 +41,7 @@ construction:
     ]
   - [
       "Tlač a zastav včas",
-      "Jednou rukou drž pravou knihu. Druhou pomalu tlač levou knihu doprava. Zvedla se silnice? Hned zastav. Přečti na pravítku číslo u okraje levé knihy a zapiš ho. Zůstala rovná až ke 3? Zastav a zapiš „nic“. Pak vrať levou knihu k nule. Ohnutý pruh vyměň za náhradní.",
+      "Jednou rukou drž pravou knihu. Druhou pomalu tlač levou knihu doprava. Zvedla se silnice? Hned zastav. Přečti na pravítku číslo u okraje levé knihy a zapiš ho. Zůstala rovná až ke 3? Zastav a zapiš „nic“. Pak vrať levou knihu k nule. Ohnutý pruh vyměň za náhradní. Došly? S dospělým vystřihni ze zbytku krabice další a nakresli čáru.",
     ]
 checks:
   - ["Pruh vyjel na druhý", "Také se zvedl, protože neměl místo. Zastav a zapiš posun."]

@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: folding-satellite-panels
 views:
-  preview: { position: [18, -36, 34], target: [1, 0, 2], scale: 36, size: [1440, 640] }
-  lab: { position: [18, -36, 34], target: [1, 0, 2], scale: 36, size: [1440, 640] }
-minutes: 40
+  preview: { position: [27, -33, 24], target: [2, 0, 2.6], scale: 31, size: [1440, 640] }
+  lab: { position: [27, -33, 24], target: [2, 0, 2.6], scale: 31, size: [1440, 640] }
+minutes: 30–65
 age: 7–12
 next: satellite-track
 difficulty: medium

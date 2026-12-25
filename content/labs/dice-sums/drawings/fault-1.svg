@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
+  <title>A racer stands between two lines</title>
+  <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <rect x="50" y="10" width="300" height="200" rx="2" fill="#F6E2BC" stroke="#8F4A26" stroke-width="2.6"/>
+  <path d="M50 38H350M50 96H350" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+  <path d="M50 154H350" fill="none" stroke="#153449" stroke-width="4.5"/>
+  <path d="M110 10V154M200 10V154M290 10V154" fill="none" stroke="#4A6273" stroke-width="2.6"/>
+  <circle cx="110" cy="96" r="40" fill="#1F8F86" stroke="#0B5A55" stroke-width="2"/>
+  <text data-role="part" x="110" y="111.12" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">4</text>
+  <circle cx="200" cy="67" r="40" fill="#1F8F86" stroke="#0B5A55" stroke-width="2"/>
+  <text data-role="part" x="200" y="82.12" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">5</text>
+  <circle cx="290" cy="154" r="40" fill="#1F8F86" stroke="#0B5A55" stroke-width="2"/>
+  <text data-role="part" x="290" y="169.12" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="42">6</text>
+  <text data-role="reading" x="256" y="74" text-anchor="middle" fill="#BC3B25" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="44">?</text>
+</svg>

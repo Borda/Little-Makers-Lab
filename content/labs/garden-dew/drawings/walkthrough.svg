@@ -159,6 +159,23 @@
 </g>
 <!-- end actions/adult -->
     </g>
+    <g data-symbol="actions/wait" transform="translate(114 20) scale(0.45 0.45)">
+<g transform="translate(-32 -32)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 10V15Q14 26 28.8 30.8Q30 32 28.8 33.2Q14 38 14 49V54H50V49Q50 38 35.2 33.2Q34 32 35.2 30.8Q50 26 50 15V10Z" fill="#E6F3FA" stroke="#4A6273"/>
+<path d="M17.2 20.5Q32 23 46.8 20.5Q43.5 26.5 32 30.6Q20.5 26.5 17.2 20.5Z" fill="#FAC151"/>
+<path d="M46.8 20.5Q43.5 26.5 32 30.6Q40 26 41.5 21.5Z" fill="#DE9F2F"/>
+<path d="M16.5 52.5Q18.5 50 24 46.5Q30 42 32 42Q34 42 40 46.5Q45.5 50 47.5 52.5Z" fill="#FAC151"/>
+<path d="M33.5 42.3Q35.5 43 40 46.5Q45.5 50 47.5 52.5H40Q39 46.5 33.5 42.3Z" fill="#DE9F2F"/>
+<path d="M32 30V42" fill="none" stroke="#DE9F2F" stroke-width="2.2"/>
+<path d="M18.2 14.5V16" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+<path d="M18.5 45Q19.5 41.5 22.5 39.5" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+<path d="M11.5 4H52.5C54.2 4 55.5 5.3 55.5 7V9C55.5 10.7 54.2 12 52.5 12H11.5C9.8 12 8.5 10.7 8.5 9V7C8.5 5.3 9.8 4 11.5 4Z" fill="#F68D57" stroke="#9C2F22"/>
+<path d="M10 9.2H54.4Q54.2 11.1 52.5 11.1H11.5Q10.2 11.1 10 9.2Z" fill="#D95B46"/>
+<path d="M11.5 52H52.5C54.2 52 55.5 53.3 55.5 55V57C55.5 58.7 54.2 60 52.5 60H11.5C9.8 60 8.5 58.7 8.5 57V55C8.5 53.3 9.8 52 11.5 52Z" fill="#F68D57" stroke="#9C2F22"/>
+<path d="M10 57.2H54.4Q54.2 59.1 52.5 59.1H11.5Q10.2 59.1 10 57.2Z" fill="#D95B46"/>
+</g>
+<!-- end actions/wait -->
+    </g>
     <g data-symbol="step/2" transform="translate(20 20)">
 <circle r="19" fill="#153449"/><text y="10" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2</text>
 <!-- end step/2 -->
@@ -266,6 +283,7 @@
     </g>
     <path d="M172 46.3Q162.9 58 164.2 61.9A7.800000000000001 7.800000000000001 0 0 0 179.8 61.9Q181.1 58 172 46.3Z" fill="#BFE3F7" stroke="#1F4E86" stroke-width="1.8"/>
     <ellipse cx="172" cy="98" rx="8" ry="12" fill="none" stroke="#153449" stroke-width="3"/>
+    <text data-role="count" x="23" y="104" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="26">3×</text>
     <g data-symbol="step/4" transform="translate(20 20)">
 <circle r="19" fill="#153449"/><text y="10" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4</text>
 <!-- end step/4 -->

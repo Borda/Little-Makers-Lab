@@ -1,15 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170mm" height="215mm" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
-  <title>Full-size boom, bucket net, lever, four tabs, box gauge and calibration square</title>
+  <title>Full-size boom, bucket net, lever, four clamp strips, box plate and calibration square</title>
   <path d="M3.0 14.0L3.0 174.0A10.0 10.0 0 0 0 23.0 174.0L23.0 14.0A10.0 10.0 0 0 0 3.0 14.0Z" fill="#FFF1CC" stroke="#8A5A12" stroke-width="0.7"/>
+  <rect x="3.35" y="59" width="19.3" height="20" rx="0" fill="#FFDCD3"/>
+  <rect x="125" y="60" width="20" height="20" rx="0" fill="#FFDCD3" stroke="#9C2F22" stroke-width="0.7"/>
+  <rect x="147" y="60" width="20" height="20" rx="0" fill="#FFDCD3" stroke="#9C2F22" stroke-width="0.7"/>
   <path d="M10.8 14.0H15.2M13.0 11.8V16.2" fill="none" stroke="#153449" stroke-width="0.5"/>
   <path d="M10.8 69.0H15.2M13.0 66.8V71.2" fill="none" stroke="#153449" stroke-width="0.5"/>
   <path d="M10.8 89.0H15.2M13.0 86.8V91.2" fill="none" stroke="#153449" stroke-width="0.5"/>
   <path d="M10.8 174.0H15.2M13.0 171.8V176.2" fill="none" stroke="#153449" stroke-width="0.5"/>
   <g data-role="dimension">
-    <path d="M26 4L26 184M27.3 4L24.7 4M27.3 184L24.7 184" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="31.5" y="94" transform="rotate(-90 31.5 94)" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">180 mm</text>
+    <path d="M25.6 4L25.6 184M26.9 4L24.3 4M26.9 184L24.3 184" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="20" y="146" transform="rotate(-90 20 146)" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">180 mm</text>
   </g>
-  <g data-symbol="actions/cut" transform="translate(13 100) rotate(-90) scale(0.16 0.16)">
+  <g data-symbol="actions/cut" transform="translate(13 112) rotate(-90) scale(0.16 0.16)">
 <g transform="translate(-76 -32)" fill="none" stroke-linecap="round" stroke-linejoin="round">
 <g>
 <path d="M-9 -4H38.5Q38.8 -1.8 35.500 -.6Q26 3.200 14 4.500H-9Z" fill="#D2E6F3" stroke="#4A6273" stroke-width="1.7" transform="translate(41 32) rotate(24)"/>
@@ -41,32 +44,36 @@
     <path d="M62.5 46L111.5 46M62.5 44.7L62.5 47.3M111.5 44.7L111.5 47.3" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
     <text data-role="measure" x="87" y="44" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">50 mm</text>
   </g>
-  <rect x="148" y="6" width="14" height="50" rx="0" fill="#FFDCD3" stroke="#9C2F22" stroke-width="0.7"/>
+  <path d="M148 56V19A7 7 0 0 1 162 19V56Z" fill="#FFDCD3" stroke="#9C2F22" stroke-width="0.7"/>
   <path d="M152.8 44.0H157.2M155.0 41.8V46.2" fill="none" stroke="#153449" stroke-width="0.5"/>
   <path d="M152.8 19.0H157.2M155.0 16.8V21.2" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <path d="M40.0 92.0L40.0 114.0A7.0 7.0 0 0 0 54.0 114.0L54.0 92.0A7.0 7.0 0 0 0 40.0 92.0Z" fill="#F3DFC6" stroke="#8F4A26" stroke-width="0.7"/>
-  <path d="M44.8 114.0H49.2M47.0 111.8V116.2" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <path d="M59.0 92.0L59.0 114.0A7.0 7.0 0 0 0 73.0 114.0L73.0 92.0A7.0 7.0 0 0 0 59.0 92.0Z" fill="#F3DFC6" stroke="#8F4A26" stroke-width="0.7"/>
-  <path d="M63.8 114.0H68.2M66.0 111.8V116.2" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <path d="M78.0 92.0L78.0 114.0A7.0 7.0 0 0 0 92.0 114.0L92.0 92.0A7.0 7.0 0 0 0 78.0 92.0Z" fill="#F3DFC6" stroke="#8F4A26" stroke-width="0.7"/>
-  <path d="M82.8 114.0H87.2M85.0 111.8V116.2" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <path d="M97.0 92.0L97.0 114.0A7.0 7.0 0 0 0 111.0 114.0L111.0 92.0A7.0 7.0 0 0 0 97.0 92.0Z" fill="#F3DFC6" stroke="#8F4A26" stroke-width="0.7"/>
-  <path d="M101.8 114.0H106.2M104.0 111.8V116.2" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <rect x="126" y="92" width="32" height="100" rx="0" fill="#EFF6F9" stroke="#4A6273" stroke-width="0.7"/>
-  <path d="M145.8 102.0H150.2M148.0 99.8V104.2" fill="none" stroke="#153449" stroke-width="0.5"/>
-  <path d="M135.8 167.0H140.2M138.0 164.8V169.2" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <rect x="29" y="80" width="12" height="110" rx="0" fill="#F3DFC6" stroke="#8F4A26" stroke-width="0.7"/>
+  <rect x="29.4" y="168" width="11.2" height="5" rx="0" fill="#FAC151"/>
+  <path d="M32.8 184.0H37.2M35.0 181.8V186.2" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <rect x="43" y="80" width="12" height="110" rx="0" fill="#F3DFC6" stroke="#8F4A26" stroke-width="0.7"/>
+  <rect x="43.4" y="168" width="11.2" height="5" rx="0" fill="#FAC151"/>
+  <path d="M46.8 184.0H51.2M49.0 181.8V186.2" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <rect x="57" y="80" width="12" height="110" rx="0" fill="#F3DFC6" stroke="#8F4A26" stroke-width="0.7"/>
+  <rect x="57.4" y="168" width="11.2" height="5" rx="0" fill="#FAC151"/>
+  <path d="M60.8 184.0H65.2M63.0 181.8V186.2" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <rect x="29" y="196" width="110" height="12" rx="0" fill="#F3DFC6" stroke="#8F4A26" stroke-width="0.7"/>
+  <rect x="46" y="196.4" width="5" height="11.2" rx="0" fill="#FAC151"/>
+  <path d="M32.8 202.0H37.2M35.0 199.8V204.2" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <rect x="126" y="84" width="32" height="100" rx="0" fill="#FFDCD3" stroke="#9C2F22" stroke-width="0.7"/>
+  <path d="M145.8 94.0H150.2M148.0 91.8V96.2" fill="none" stroke="#153449" stroke-width="0.5"/>
+  <path d="M135.8 159.0H140.2M138.0 156.8V161.2" fill="none" stroke="#153449" stroke-width="0.5"/>
   <g data-role="dimension">
-    <path d="M153.5 102L153.5 191.5M154.8 102L152.2 102M154.8 191.5L152.2 191.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="151" y="142" transform="rotate(-90 151 142)" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">90 mm</text>
+    <path d="M153.5 94L153.5 183M154.8 94L152.2 94M154.8 183L152.2 183" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="151" y="134" transform="rotate(-90 151 134)" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">90 mm</text>
   </g>
   <g data-role="dimension">
-    <path d="M131 167L131 191.5M132.3 167L129.7 167M132.3 191.5L129.7 191.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="136.4" y="181" transform="rotate(-90 136.4 181)" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">25 mm</text>
+    <path d="M131 159L131 183M132.3 159L129.7 159M132.3 183L129.7 183" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="136.4" y="173" transform="rotate(-90 136.4 173)" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">25 mm</text>
   </g>
-  <path d="M158 178V192H143" fill="none" stroke="#066E69" stroke-width="2.4"/>
-  <rect x="44" y="136" width="50" height="50" rx="0" fill="none" stroke="#153449" stroke-width="0.6"/>
+  <path d="M158 170V184H143" fill="none" stroke="#066E69" stroke-width="2.4"/>
+  <rect x="72.5" y="104" width="50" height="50" rx="0" fill="none" stroke="#153449" stroke-width="0.6"/>
   <g data-role="dimension">
-    <path d="M44.5 180L93.5 180M44.5 178.7L44.5 181.3M93.5 178.7L93.5 181.3" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="69" y="177" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">50 mm</text>
+    <path d="M73 148L122 148M73 146.7L73 149.3M122 146.7L122 149.3" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="97.5" y="145" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="4.8">50 mm</text>
   </g>
 </svg>

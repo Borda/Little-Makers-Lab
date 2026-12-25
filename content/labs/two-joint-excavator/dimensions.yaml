@@ -4,17 +4,24 @@ hinge: [1, 9] # from the front edge, above the tray
 cylinder_pin: [2, 2.5] # from the front edge, above the tray
 boom: [18, 2]
 boom_holes: [1, 6.5, 8.5, 17] # hinge, cylinder A, cylinder B, bucket
-lever: [5, 1.4]
+lever: [4.4, 1.4] # its upper end is round
 lever_holes: [1.2, 3.7] # above the bucket floor
 bucket: [5, 5]
 bucket_walls: [2, 0.6] # back, mouth
 card: 0.3
-tab: [3.6, 1.4]
-tab_hole: 0.7
-tab_axis: 2 # from the hole to the middle of the syringe
+plate: [3.2, 10] # second layer of cardboard round both holes of the box
+cab: [6, 5, 5.5, 5] # side at the bottom, depth, height of a flap, side at the top
+# A strip of thin card goes round the syringe. The same pin closes it and joins it to the boom, lever or box.
+clamp: [11, 1.2]
+clamp_card: 0.05
+spacer: [2, 0.6] # two squares glued on the front of the boom under clamp A
+clamp_hole: 0.6 # from the end of the strip
+clamp_neck: 1.6 # from the hole to the syringe
+band: 0.5 # field for the rubber band between them
 nozzle_to_pin: 1.5
 bore: 1.5
 barrel_radius: 0.84
+stem_radius: 0.42
 finger_wing: 1.3
 nozzle_to_wing: 7.3
 shaft_exposed: 1 # plunger stem outside the barrel when it is empty

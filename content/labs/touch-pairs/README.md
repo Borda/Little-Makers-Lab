@@ -17,7 +17,7 @@ The estimate of 20 minutes includes preparation. Estimated extra cost is CZK 0 w
 
 ## 📐 Model
 
-The [model](scripts/touch_pairs.py) adapts the pleated paper bag from [Colour draw](../colour-draw/scripts/colour_draw.py). It shows all six squares before loading the bag. The [dimensions](dimensions.yaml) use illustrative fabric thicknesses and bag dimensions.
+The [model](scripts/touch_pairs.py) adapts the pleated paper bag from [Colour draw](../colour-draw/scripts/colour_draw.py) and gives it a pinked rim, so it reads as a paper bag and not as a box. It shows all six squares before loading the bag. The [dimensions](dimensions.yaml) use illustrative fabric thicknesses and bag dimensions.
 
 Running `make model touch-pairs` verified two 8 × 8 cm squares per 8 × 16 cm strip. The finished meshes rest on the table. Each diagonal measures 11.31 cm and clears the 13 × 13 cm opening. The stack of one jersey, one denim and one terry piece measures 0.08 + 0.14 + 0.42 = 0.64 cm inside a 14 cm tall bag. All nine searches use the same set. A physical trial still needs to check hand room, fabric handling, print legibility and the timing with a child.
 
@@ -30,6 +30,7 @@ Running `make model touch-pairs` verified two 8 × 8 cm squares per 8 × 16 cm s
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 3. Redraw the opening picture and the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Fingerprint patterns*. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Match by touch* and revise the trial instructions.
 - Drop cutting and craft supervision links and keep the practical notes.

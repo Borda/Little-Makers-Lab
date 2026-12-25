@@ -1,20 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
-  <title>Lower edge of the water at 8</title>
+  <title>Strip hangs too high, its mark is near 6</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
-  <rect x="50" y="11" width="252" height="198" rx="0" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M104 29V191H248V29" fill="none" stroke="#153449" stroke-width="2.5"/>
-  <path d="M96.8 191H104M96.8 173H104M96.8 155H104M96.8 137H104M96.8 119H104M96.8 101H104M96.8 83H104M96.8 65H104M96.8 47H104M96.8 29H104" fill="none" stroke="#153449" stroke-width="2"/>
-  <text data-role="reading" x="77" y="201.44" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">0</text>
-  <text data-role="reading" x="77" y="165.44" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">2</text>
-  <text data-role="reading" x="77" y="129.44" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">4</text>
-  <text data-role="reading" x="77" y="93.44" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">6</text>
-  <text data-role="reading" x="77" y="57.44" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="29">8</text>
-  <rect x="113" y="29" width="126" height="18" rx="0" fill="#7BC8E2" stroke="#1F4E86" stroke-width="2"/>
-  <path d="M115 43.4h122" fill="none" stroke="#57AFCF" stroke-width="3.6" stroke-linecap="butt"/>
-  <rect x="248" y="29" width="36" height="162" rx="0" fill="#F9E2A0" stroke="#8A5A12" stroke-width="2"/>
-  <path d="M248 101h36" fill="none" stroke="#9C2F22" stroke-width="2.88"/>
-  <path d="M259.25 65a6.75 11.25 0 1 0 13.5 0a6.75 11.25 0 1 0 -13.5 0z" fill="none" stroke="#153449" stroke-width="2.88"/>
-  <path d="M266 134.75V157.25" fill="none" stroke="#153449" stroke-width="2.88"/>
-  <rect x="330" y="60" width="36" height="36" rx="0" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2"/>
-  <path d="M341.52 78a6.48 10.8 0 1 0 12.96 0a6.48 10.8 0 1 0 -12.96 0z" fill="none" stroke="#153449" stroke-width="2.88"/>
+  <g transform="translate(76 30)">
+    <rect x="0" y="0" width="178.2" height="180" rx="0" fill="#EADFC4" stroke="#8F4A26" stroke-width="2"/>
+    <rect x="2.4" y="60" width="120" height="127.2" rx="0" fill="#7BC8E2" stroke="#1F4E86" stroke-width="2"/>
+    <path d="M0.4 187.2q12.0 -4 24.0 0t24.0 0t24.0 0t24.0 0t24.0 0" fill="none" stroke="#8F4A26" stroke-width="1.6"/>
+    <path d="M0.0 0.0L36.0 0.0L36.0 132.0L108.0 132.0L108.0 0.0L178.2 0.0L178.2 180.0L0.0 180.0Z" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M36 0V132H108V0" fill="none" stroke="#153449" stroke-width="2.2"/>
+    <path d="M28.8 132.0H36.0M28.8 120.0H36.0M28.8 108.0H36.0M28.8 96.0H36.0M28.8 84.0H36.0M28.8 72.0H36.0M28.8 60.0H36.0M28.8 48.0H36.0M28.8 36.0H36.0M28.8 24.0H36.0" fill="none" stroke="#153449" stroke-width="1.6"/>
+    <rect x="0.6" y="0" width="168" height="24" rx="0" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2"/>
+    <text data-role="reading" x="17.4" y="141" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">0</text>
+    <text data-role="reading" x="17.4" y="117" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">2</text>
+    <text data-role="reading" x="17.4" y="93" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">4</text>
+    <text data-role="reading" x="17.4" y="69" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">6</text>
+    <text data-role="reading" x="17.4" y="45" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">8</text>
+    <rect x="108" y="-16.8" width="24" height="156" rx="0" fill="#F9E2A0" stroke="#8A5A12" stroke-width="2"/>
+    <path d="M108.0 55.2h24.0" fill="none" stroke="#9C2F22" stroke-width="2.5"/>
+    <path d="M120.0 75.3V90.3" fill="none" stroke="#153449" stroke-width="2.2"/>
+    <path d="M115.5 31.2a4.5 7.5 0 1 0 9.0 0a4.5 7.5 0 1 0 -9.0 0z" fill="none" stroke="#153449" stroke-width="2.2"/>
+    <rect x="90" y="144" width="60" height="24" rx="0" fill="#FFF8E6" stroke="#8F4A26" stroke-width="2"/>
+    <path d="M152.0 35.4a4.0 6.6 0 1 0 7.9 0a4.0 6.6 0 1 0 -7.9 0z" fill="none" stroke="#153449" stroke-width="2.2"/>
+    <path d="M156.0 126.6V139.8" fill="none" stroke="#153449" stroke-width="2.2"/>
+    <path d="M144.0 96.0L168.0 96.0L168.0 60.0L156.0 48.0L144.0 60.0Z" fill="#F57D66" stroke="#9C2F22" stroke-width="2"/>
+    <circle cx="156" cy="84" r="5.04" fill="#FAC151" stroke="#8A5A12" stroke-width="1.4"/>
+  </g>
 </svg>

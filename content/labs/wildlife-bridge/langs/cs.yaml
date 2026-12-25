@@ -3,26 +3,25 @@ question: 🔮 Odhadni – Kde jediný most znovu spojí nejvíc stezek?
 materials:
   - item: 📄 1 zelený list A4
     alternative: bílý
-  - item: 📄 1 bílý list A4
+  - item: 📄 1 bílá čtvrtka A4
 tools:
-  - item: ✏️ Tužka
-  - item: 🌈 Žlutá pastelka
-    alternative: jiná světlá
-  - item: 📏 Pravítko
-  - item: ✂️ Nůžky
+  - item: ✏️ Tužka, 📏 pravítko
+  - item: 🌈 Žlutá a hnědá pastelka
+    alternative: jiné barvy
+  - item: ✂️ Nůžky, 🟩 lepicí tyčinka
 steps:
   - Polož zelený list naležato. Překresli na něj osm stezek z obrázku.
-  - Z bílého listu vystřihni dálnici, dlouhou jako list a širokou 4 cm. Vystřihni i most 5 × 6 cm a vybarvi ho.
+  - Ze čtvrtky vystřihni dálnici, dlouhou jako list a širokou 4 cm. Podle další strany slož most a vyrob jelena.
   - Přehni dálnici napůl a rozlož ji přes střed stezek. Na přehyb napiš B, 9 cm vlevo A, 9 cm vpravo C. Zapiš tipy.
-  - ✅ Polož most přes dálnici na A, pak na B a C. Zapiš, kolika stezek se dotýká nahoře i dole.
+  - ✅ Polož most přes dálnici na A, pak na B a C. Převeď jelena po stezkách, kterých se most dotýká nahoře i dole. Zapiš počet.
 rows: [Místo, Můj tip, Stezky]
 variants: [A, B, C]
 reason: Dálnice stezky přeruší. Most spojí jen ty, kterých se dotýká nahoře i dole, proto záleží na místě. Vyšel ti tip? I po zeleném mostě přes skutečnou dálnici přejde jen zvíře, které k němu dojde.
 help: Dítě zvládne vše samo. Buďte poblíž, když stříhá.
 challenges:
   child: O kolik stezek se liší nejlepší a druhé nejlepší místo?
-  teen: Rozstřihni most po délce na dva úzké. Tipni, kolik stezek spojí spolu, a najdi jim místa.
-easier: Nakresli jen tři stezky. Kudy projde tvůj prst po mostě?
+  teen: Vystřihni dva ploché mosty 2,5 × 6 cm. Tipni, kolik stezek spojí spolu, a najdi jim místa.
+easier: Nakresli jen tři stezky a vystřihni plochý most 5 × 6 cm. Kudy ho přejde tvůj prst?
 next: Most spojil stezky. Co spojí zvířata s jejich potravou?
 how: 🛠️ Připrav mapu
 why: 💡 Pochop spojení
@@ -35,8 +34,16 @@ construction:
       "Kresli tužkou odshora dolů přes celý list. Dvě stezky veď vlevo, tři uprostřed a tři vpravo. Tři prostřední se vejdou do 3 cm. První stezka vlevo uhýbá nejvíc.",
     ]
   - [
-      "Vystřihni dálnici a most",
-      "U obou konců dlouhého kraje odměř 4 cm. Spoj značky čarou podle pravítka. Pod čáru narýsuj most 5 × 6 cm. Vystřihni oba díly a most vybarvi žlutě.",
+      "Vystřihni tři díly",
+      "Čtvrtku polož naležato. U obou konců horního kraje odměř 4 cm. Spoj značky čarou podle pravítka. Nahoře vznikla dálnice. Pod ni narýsuj pruh 15 × 5 cm na most a kousek 4 × 5 cm na jelena. Vystřihni všechny tři díly.",
+    ]
+  - [
+      "Slož a slep most",
+      "Na obou dlouhých krajích pruhu odměř zleva 6, 3, 2 a 3 cm. Spoj značky čtyřmi čarami. Zbude proužek 1 cm. Pruh vybarvi žlutě. Přehni ho podle všech čar žlutou stranou ven. Lepidlo dej jen na žlutou stranu proužku. Přilep ho zevnitř na konec nejdelšího dílu. Přitlač a počítej do dvaceti.",
+    ]
+  - [
+      "Vyrob jelena",
+      "Na malý kousek nakresli jelena vysokého 4 cm. Nohy mu postav na proužek vysoký 1 cm a široký 2 cm. Vybarvi ho a vystřihni i s proužkem. Proužek uprostřed nastřihni až k nohám. Jednu půlku ohni k sobě, druhou od sebe. ✅ Stojí jelen na mostě?",
     ]
   - [
       "Označ tři místa",
@@ -44,5 +51,8 @@ construction:
     ]
   - [
       "Polož most na A",
-      "Písmeno zmizí pod středem mostu. Most přečnívá nahoře i dole o 1 cm. Kam vede stezka pod dálnicí? Zvedni papír a přejeď ji prstem. Na každé mapě mohou počty vyjít jinak.",
+      "Písmeno zmizí pod středem mostu. Most přečnívá nahoře i dole o 1 cm. Zapamatuj si, kterých stezek se most dotýká. Kam vedou pod dálnicí? Odlož most, zvedni dálnici a přejeď je prstem. Všechno vrať a převeď po spojených stezkách jelena. Na každé mapě mohou počty vyjít jinak.",
     ]
+checks:
+  - ["Most se otevřel", "Natři proužek znovu. Přitlač ho zevnitř a napočítej do dvaceti."]
+  - ["Jelen padá", "Ohni jednu půlku proužku k sobě a druhou od sebe. Obě ať leží na mostě celé."]

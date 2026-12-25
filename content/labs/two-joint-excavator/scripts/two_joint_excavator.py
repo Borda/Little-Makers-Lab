@@ -36,6 +36,9 @@ class _Linkage:
         self.area = pi * (d["bore"] / 2) ** 2
         self.start_a = self.length_a(self.boom_down)
         self.start_b = self.length_b(-self.boom_down)
+        neck = d["clamp_neck"] + d["clamp_card"]
+        self.barrel_axis = neck + d["barrel_radius"]
+        self.stem_axis = neck + d["stem_radius"]
 
     def boom_point(self, along, boom):
         return self.hinge + _turn(along, 0, boom)
@@ -76,21 +79,55 @@ def _segment_gap(point, start, end):
     return (point - start).dot(along), (point - start).dot(normal)
 
 
+def _check_clamps(link: _Linkage) -> None:
+    """Check the strip length, the room for the rubber band and the boom under barrel B."""
+    d = link.d
+    strip, _ = d["clamp"]
+    legs = 2 * (d["clamp_hole"] + d["clamp_neck"])
+    for name, radius in (("barrel", d["barrel_radius"]), ("stem", d["stem_radius"])):
+        needed = legs + 2 * pi * (radius + d["clamp_card"] / 2)
+        print(f"Clamp round the {name} takes {needed:.1f} cm of the {strip:g} cm strip.")
+        if needed > strip:
+            raise ValueError(f"The strip does not reach round the {name}.")
+    room = d["clamp_neck"] - d["boom"][1] / 2
+    start = Vector((link.reach - link.pin_b, 0, 0)) + _turn(0, link.high - link.low, -link.boom_down)
+    slope = atan2(start.z, start.x)
+    shoulder = d["nozzle_to_pin"] - 0.9
+    above = d["clamp_neck"] * cos(slope) - shoulder * sin(slope) - d["boom"][1] / 2
+    print(f"Rubber band has {room:.2f} cm above the boom. Barrel B clears the boom by {above:.2f} cm.")
+    if room < d["band"] or above < 0.1:
+        raise ValueError("The rubber band or barrel B rubs on the boom.")
+    side, thick = d["spacer"]
+    low = -(d["clamp_card"] + d["barrel_radius"])
+    top = -(d["card"] + thick + d["clamp_card"] + d["stem_radius"])
+    share = (d["nozzle_to_wing"] - d["nozzle_to_pin"]) / link.start_a
+    front = -d["card"] - (low + (top - low) * share + d["barrel_radius"])
+    beside = link.pin_b - link.pin_a - side / 2 - d["clamp"][1] / 2
+    print(f"Barrel A runs {front:.2f} cm in front of the boom. Its squares end {beside:.2f} cm from clamp B.")
+    if front < 0.05 or beside < 0.1:
+        raise ValueError("Barrel A or its squares hit the boom or clamp B.")
+    flap = d["box"][1] / 2
+    height, depth = d["cab"][2], d["cab"][1]
+    if height > flap or d["box"][1] - depth < depth:
+        raise ValueError("The box flaps are too small for the cab and its roof.")
+
+
 def _check(link: _Linkage) -> None:
     d = link.d
     depth, _ = d["bucket"]
     back, mouth = d["bucket_walls"]
     wing = d["nozzle_to_wing"] - d["nozzle_to_pin"]
     pad = wing + d["shaft_exposed"] + d["cylinder_ml"][0] / link.area
-    half_tab = d["tab"][1] / 2
+    half = d["clamp"][1] / 2
     for name, length in (("A", link.start_a), ("B", link.start_b)):
         print(
-            f"Cylinder {name} starts {length:.2f} cm between pins. Stem tab may sit {wing + half_tab:.2f}–{pad - half_tab:.2f} cm."
+            f"Cylinder {name} starts {length:.2f} cm between pins. Stem clamp may sit {wing + half:.2f}–{pad - half:.2f} cm."
         )
-        if not wing + half_tab < length < pad - half_tab:
-            raise ValueError(f"The stem tab of cylinder {name} misses the plunger stem.")
+        if not wing + half < length < pad - half:
+            raise ValueError(f"The stem clamp of cylinder {name} misses the plunger stem.")
     if not all(0 < amount < 10 for amount in (*d["control_ml"], *d["cylinder_ml"])):
         raise ValueError("A plunger leaves its barrel.")
+    _check_clamps(link)
     full = d["control_ml"][0]
     lowest = 9.0
     clearance = 9.0
@@ -109,7 +146,7 @@ def _check(link: _Linkage) -> None:
                 z = back + (mouth - back) * k / 10
                 along, normal = _segment_gap(link.bucket_point(x, z, boom, curl), start, end)
                 if -d["nozzle_to_pin"] < along < wing:
-                    clearance = min(clearance, d["tab_axis"] - d["barrel_radius"] - normal)
+                    clearance = min(clearance, d["clamp_neck"] - normal)
     print(
         f"Lowest rigid bucket point {lowest:.2f} cm, taken up by the card and pin play; closest wall to barrel B {clearance:.2f} cm."
     )
@@ -187,6 +224,51 @@ def _rod(name, start, end, radius, finish):
     return obj
 
 
+def _ribbon(name, points, along, width, thickness, finish):
+    """Bend a strip of card along a line of points and give it a width along the syringe."""
+    side = along * (width / 2)
+    vertices = [tuple(p + s) for p in points for s in (-side, side)]
+    faces = [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(len(points) - 1)]
+    mesh = bpy.data.meshes.new(name)
+    mesh.from_pydata(vertices, [], faces)
+    mesh.update()
+    obj = bpy.data.objects.new(name, mesh)
+    bpy.context.collection.objects.link(obj)
+    obj.data.materials.append(finish)
+    card = obj.modifiers.new("Card", "SOLIDIFY")
+    card.thickness = thickness
+    card.offset = 0
+
+
+def _clamp(d, pin, along, up, radius, legs, finishes):
+    """Fold one strip round a syringe.
+
+    legs holds the depth of the straight leg and of the leg that comes back to the pin.
+    """
+    card, elastic = finishes
+    straight, returning = legs
+    side = 1 if returning < straight else -1
+    centre = straight - side * (radius + d["clamp_card"] / 2)
+    axis = d["clamp_neck"] + d["clamp_card"] + radius
+    ring = radius + d["clamp_card"] / 2
+    low = -d["clamp_hole"]
+
+    def point(height, depth):
+        return pin + up * height + Vector((0, depth, 0))
+
+    points = [point(low, straight), point(axis, straight)]
+    points += [point(axis + ring * sin(radians(a)), centre + side * ring * cos(radians(a))) for a in range(10, 261, 10)]
+    near = centre + side * ring * cos(radians(260))
+    bend = 1 if abs(returning - straight) > 0.2 else 0.4
+    points += [point(d["clamp_neck"] - 0.1, near * (1 - bend) + returning * bend)]
+    points += [point(d["clamp_neck"] - 0.7, returning), point(low, returning)]
+    _ribbon("Kraft card clamp", points, along, d["clamp"][1], d["clamp_card"], card)
+    middle = (straight + returning) / 2
+    deep = abs(straight - returning) + 0.3
+    band = box("Coral rubber band", tuple(point(d["clamp_neck"] - 0.28, middle)), (1.36, deep, 0.34), elastic, 0.12)
+    band.rotation_euler.y = -atan2(along.z, along.x)
+
+
 def _syringe(d, nozzle, along, amount, finishes):
     """Draw one syringe from the end of its nozzle and return nothing."""
     clear, water, rubber, stem = finishes
@@ -242,22 +324,40 @@ def assemble() -> None:
     for y in (3 - tray_width / 2, 3 + tray_width / 2):
         box("Metal tray rim", (middle, y, 0.1), (tray_length, 0.4, 1.2), metal, 0.15)
     # The near side of the box lies at y = 0 and the near side of the picture is negative.
-    box("Kraft box", (front - length / 2, width / 2, height / 2), (length, width, height), kraft, 0.12)
-    track = _strip(Vector((front - length + 2.2, 0, 1.5)), Vector((front - 4.6, 0, 1.5)), 1.1, 0, 0)
-    _solid("Black ink track", track, -0.012, 0.01, dark, 0)
+    box("Kraft box", (front - length / 2, t + width / 2, height / 2), (length, width, height), kraft, 0.12)
+    plate_width, plate_height = d["plate"]
+    plate = [(front - plate_width, 0), (front, 0), (front, plate_height), (front - plate_width, plate_height)]
+    _solid("Coral card plate", plate, 0, t, red_card)
+    left = front - length
+    track = _strip(Vector((left + 1.9, 0, 1.5)), Vector((front - plate_width - 1.7, 0, 1.5)), 1.1, 0, 0)
+    _solid("Black ink track", track, t - 0.012, t + 0.01, dark, 0)
     for i in range(4):
-        x = front - length + 2.6 + i * 2.05
-        _rod("Blue ink wheel", Vector((x, -0.02, 1.5)), Vector((x, 0, 1.5)), 0.55, sky)
-    cab = [(-9.6, 5.2), (-5.4, 5.2), (-5.4, 7.2), (-6.4, 9.2), (-9.6, 9.2)]
-    _solid("Black ink cab", cab, -0.012, 0.01, dark, 0)
-    _solid("Blue ink window", [(-9.1, 6.9), (-5.9, 6.9), (-6.7, 8.8), (-9.1, 8.8)], -0.02, 0, sky, 0)
+        x = left + 2.1 + i * 2.2
+        _rod("Blue ink wheel", Vector((x, t - 0.02, 1.5)), Vector((x, t, 1.5)), 0.55, sky)
+    # The cab is cut from the near and the rear flap. Its roof is the piece left over from the rear flap.
+    base, cab_depth, cab_height, top = d["cab"]
+    ceiling = height + cab_height
+    side_wall = [(left, height), (left + base, height), (left + top, ceiling), (left, ceiling)]
+    _solid("Kraft cab side", side_wall, t, 2 * t, kraft)
+    pane = [(left + 1, height + 1.6), (left + base - 1.1, height + 1.6), (left + top - 0.7, ceiling - 0.8)]
+    _solid("Blue ink window", [*pane, (left + 1, ceiling - 0.8)], t - 0.02, t, sky, 0)
+    wall = (left + t / 2, t + cab_depth / 2, height + cab_height / 2)
+    box("Kraft cab wall", wall, (t, cab_depth, cab_height), kraft, 0.03)
+    roof = (cab_height, width - cab_depth)
+    box("Kraft cab roof", (left + roof[0] / 2, t + roof[1] / 2, ceiling + t / 2), (*roof, t), kraft, 0.03)
 
     boom, curl = link.boom_down, link.curl(0)
     joint = link.boom_point(link.reach, boom)
     half = d["boom"][1] / 2
     _solid("Golden card boom", _strip(link.hinge, joint, half, 0, 0), -t, 0, golden)
+    side, thick = d["spacer"]
+    spot = link.boom_point(link.pin_a, boom) - Vector((0, t + thick / 2, 0))
+    box("Coral card squares", tuple(spot), (side, thick, side), red_card, 0.02).rotation_euler.y = -boom
     rear = link.bucket_point(0, 0, boom, curl).x
-    _solid("Coral card lever", [(rear - 1.4, 0), (rear, 0), (rear, 5), (rear - 1.4, 5)], 0, t, red_card)
+    lever_half = d["lever"][1] / 2
+    lever = _strip(Vector((rear - lever_half, 0, 0)), Vector((rear - lever_half, 0, link.high)), lever_half, 0, 0)
+    lever = [*lever[:13], (rear - 2 * lever_half, 0), (rear, 0)]
+    _solid("Coral card lever", lever, 0, t, red_card)
     depth, bucket_width = d["bucket"]
     back, mouth = d["bucket_walls"]
     thin = 0.06
@@ -269,35 +369,32 @@ def assemble() -> None:
     box("Golden card back", (rear, centre_y, back / 2), (thin, bucket_width, back), golden, 0)
 
     controls = {"A": Vector((-9.5, -7.5, 0.95)), "B": Vector((7.0, -7.5, 0.95))}
+    card = d["clamp_card"]
+    elastic = material("Coral rubber", (0.80, 0.16, 0.10), (1, 1, 1), 0, 0.6)
+    # A keeps both legs of a clamp in front of the plate or the boom. B holds the boom and the lever between its legs.
     pairs = {
-        "A": (link.mount, link.boom_point(link.pin_a, boom), -t - d["barrel_radius"], -t),
-        "B": (
-            link.boom_point(link.pin_b, boom),
-            link.bucket_point(-d["lever"][1] / 2, link.high, boom, curl),
-            d["barrel_radius"] + t,
-            0,
-        ),
+        "A": (link.mount, link.boom_point(link.pin_a, boom), (0, -t - thick)),
+        "B": (link.boom_point(link.pin_b, boom), link.bucket_point(-lever_half, link.high, boom, curl), (-t, 0)),
     }
-    for mark, (start, end, depth_y, tab_y) in pairs.items():
+    for mark, (start, end, faces) in pairs.items():
         along = (end - start).normalized()
         up = Vector((-along.z, 0, along.x))
-        aside = Vector((0, depth_y, 0))
-        nozzle = start - along * d["nozzle_to_pin"] + up * d["tab_axis"] + aside
-        _syringe(d, nozzle, along, d["cylinder_ml"][0], (clear, inks[mark], rubber, stem))
-        for pin in (start, end):
-            reach = d["tab"][0] - 2 * d["tab_hole"]
-            outline = _strip(pin, pin + up * reach, d["tab_hole"], 0, 0)
-            _solid("Kraft tab", outline, tab_y, tab_y + t, kraft)
-            face = Vector((0, tab_y - 0.02 if mark == "A" else -t, 0))
-            _rod("Brass pin head", pin + face - Vector((0, 0.09, 0)), pin + face, 0.36, brass)
-            wrap = pin + up * d["tab_axis"] + aside
-            _rod(
-                "Tape band",
-                wrap - along * 0.45,
-                wrap + along * 0.45,
-                d["barrel_radius"] + 0.05 if pin is start else 0.62,
-                tape,
-            )
+        spots = []
+        for pin, radius, face in zip((start, end), (d["barrel_radius"], d["stem_radius"]), faces):
+            if mark == "A":
+                legs = (face - card / 2, face - card * 1.6)
+                depth_y = legs[0] - radius - card / 2
+            else:
+                legs = (face - card / 2, face + t + card / 2)
+                depth_y = legs[0] + radius + card / 2
+            axis = link.barrel_axis if pin is start else link.stem_axis
+            spots.append(pin + up * axis + Vector((0, depth_y, 0)))
+            _clamp(d, pin, along, up, radius, legs, (kraft, elastic))
+            head = min(legs) - card / 2
+            _rod("Brass pin head", pin + Vector((0, head - 0.09, 0)), pin + Vector((0, head, 0)), 0.36, brass)
+        line = (spots[1] - spots[0]).normalized()
+        nozzle = spots[0] - line * d["nozzle_to_pin"]
+        _syringe(d, nozzle, line, d["cylinder_ml"][0], (clear, inks[mark], rubber, stem))
         hand = controls[mark]
         _syringe(d, hand, Vector((1, 0, 0)), d["control_ml"][0], (clear, inks[mark], rubber, stem))
         flag = hand + Vector((d["nozzle_to_wing"] + 2.2, -0.2, 0.55))
@@ -355,5 +452,5 @@ def assemble() -> None:
             coral,
             0.05,
         )
-    light((-20, -26, 38), (0, 0, 4), 12000, 25)
+    light((-20, -26, 40), (0, 0, 6), 12000, 25)
     light((22, 12, 33), (0, 0, 5), 7500, 21)

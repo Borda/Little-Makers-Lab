@@ -1,11 +1,19 @@
-# Centimetres. Distances are measured from the pin axis.
-card: [12, 4, 0.05]
-pivot_inset: 2
+# Centimetres. Distances along the arm are measured from the pin axis.
+board: [26, 18, 0.4]
+board_right: 11.4
+marks_sheet: [12, 12.75, 0.01]
+card_thickness: 0.05
+elbow_radius: 2
+fingertip: 10
+torso_edge: 13
+torso_low: 6.7
+shoulder_high: 2.4
 attachment: 5
 anchor_x: 0
 anchor_y: 6
 cord: 18
 pin_radius: 0.15
+pin_leg: 1.5
 hole_radius: 0.18
 test_sideways: 3
 dot_x: 10.5

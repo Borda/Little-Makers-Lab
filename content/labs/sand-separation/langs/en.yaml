@@ -1,9 +1,9 @@
 title: Separating sand and salt
-question: 🔮 Predict – What will slip through?
+question: 🔮 Predict – What slips through a filter?
 materials:
   - item: 🏖️ 1 teaspoon of clean sand
   - item: 🧂 2 teaspoons of salt and 💧 90 ml of water
-  - item: 🧾 3 coffee filters and a 📄 strip of paper
+  - item: 🧾 4 coffee filters, 1 is spare, and a 📄 strip of paper
 tools:
   - item: 🥛 6 clear plastic cups
     detail: 200 ml or more
@@ -14,11 +14,11 @@ tools:
 steps:
   - 🥽 Put on goggles. Mark two rows of cups A, B, C. Pour 30 ml of water into each back cup. Stir 1 tsp salt into B and C, then 1 tsp sand into C.
   - Put a filter in the funnel and the funnel in front cup A. Hold the cup and slowly pour in back A.
-  - ⏳ After the last drip, record what is in the filter. Change it and pour B, then stirred C.
-  - Which will leave a trace? Put a drop from each front cup on the plate. ⏳ Record next day. No tasting!
+  - ⏳ After the last drip, record what is in the filter. Change the filter. Pour B and stirred C likewise.
+  - Guess where a trace stays. Put a drop from each front cup on the plate. ⏳ Record next day. No tasting!
 rows: [Sample, In filter, Next day]
 variants: [A – water, B – salt, C – salt and sand]
-reason: Sand grains are bigger than the filter holes, so they stay. Dissolved salt particles are smaller and flow through. The drop dries and the salt stays. Were you right? What does a tea strainer catch?
+reason: Sand grains are bigger than the filter holes, so they stay. Dissolved salt particles are smaller and flow through. The drop dries and salt stays. Guess right? What does a tea strainer catch?
 help: Stay at the table and check the goggles. If water spills, stop and wipe the floor too. No tasting. Bin the sand.
 challenges:
   child: Compare traces B and C. What is the same and what is different?
@@ -62,6 +62,9 @@ construction:
 checks:
   - [
       Sand is below the filter too,
-      "The paper tore or the water ran over. Fit a new filter and pour the water again, more slowly.",
+      "The paper tore or the water ran over. Return the sandy water to the back cup. Rinse the front cup and shake it out. Fit a new filter and pour the water again, more slowly.",
     ]
-  - [Water stands and does not drip, "Lift the funnel a little and put it back. Still nothing? Change the filter."]
+  - [
+      Water stands and does not drip,
+      "Lift the funnel a little and put it back. Still nothing? Return the water from the filter to the back cup and change the filter.",
+    ]

@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: secret-dial
 views:
-  preview: { position: [1, -6, 32], target: [0, 0, 0], scale: 36.5, size: [1440, 880] }
-  lab: { position: [1, -6, 32], target: [0, 0, 0], scale: 40, size: [1440, 760] }
-minutes: 35
+  preview: { position: [9, -20, 25], target: [0, -0.3, 0], scale: 31, size: [1440, 880] }
+  lab: { position: [9, -20, 25], target: [0, -0.3, 0], scale: 31, size: [1440, 760] }
+minutes: 35–60
 age: 7–12
 next: missing-bead
 difficulty: medium

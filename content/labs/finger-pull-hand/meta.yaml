@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: finger-pull-hand
 views:
-  preview: { position: [-5.5, -21, 33], target: [-5.5, 0, 0.6], scale: 32, size: [1440, 880] }
-  lab: { position: [-5.5, -21, 33], target: [-5.5, 0, 0.6], scale: 32, size: [1440, 600] }
-minutes: 35
+  preview: { position: [-14, -24, 30], target: [-5.8, 0.4, 0.4], scale: 34, size: [1440, 880] }
+  lab: { position: [-14, -26, 24], target: [-5.8, 0.4, 0.4], scale: 34, size: [1440, 600] }
+minutes: 40–70
 age: 7–12
 next: mechanical-hand
 difficulty: medium

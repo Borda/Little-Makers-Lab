@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: paper-lock
 views:
-  preview: { position: [5, -24, 35], target: [0, -1.9, 1.2], scale: 33, size: [1120, 715] }
-  lab: { position: [5, -24, 35], target: [0, -1.9, 1.2], scale: 33, size: [1280, 818] }
-minutes: 25–35
+  preview: { position: [9, -31, 37], target: [0.1, -1.9, 5.3], scale: 42, size: [1120, 715] }
+  lab: { position: [9, -31, 37], target: [0.1, -1.9, 5.3], scale: 42, size: [1280, 818] }
+minutes: 20–40
 age: 7–12
 next: ticket-rule
 difficulty: medium
@@ -12,23 +12,24 @@ layout: guide
 image: drawings/cover.svg
 illustrations:
   - drawings/parts.svg
-  - drawings/windows.svg
-  - drawings/books.svg
   - drawings/mat.svg
-  - drawings/bolts.svg
-  - drawings/slide.svg
+  - drawings/windows.svg
+  - drawings/handles.svg
+  - drawings/bolt-a.svg
+  - drawings/bolt-b.svg
   - drawings/positions.svg
   - drawings/key.svg
 troubleshooting:
-  - { image: drawings/sagging-base.svg, step: 4 }
+  - { image: drawings/stuck-bolt.svg, step: 5 }
   - { image: drawings/tilted-key.svg, step: 8 }
-trial_values: [1, 2]
+trial_values: [A1, A2]
 sheet:
   image: drawings/template.svg
   outlines_mm:
-    - [140, 130, 1]
-    - [110, 40, 2]
-    - [28, 50, 1]
-    - [24, 24, 1]
-    - [18, 18, 2]
+    - [120, 120, 1]
+    - [145, 40, 2]
+    - [12, 68, 4]
+    - [16, 55, 1]
+    - [28, 28, 1]
+    - [22, 22, 2]
     - [50, 50, 1]

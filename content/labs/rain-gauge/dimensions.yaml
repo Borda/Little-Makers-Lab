@@ -1,12 +1,23 @@
 # Centimetres except the explicitly named dose volume.
 diameter: 8
-height: 11
+height: 13
 wall: 0.045
 foot_height: 1.2
-rim_tape: 0.95
+rim_tape: 2.4
 strip_width: 1.9
 strip_length: 8
 strip_bottom: 1
+cover_width: 5
+cover: [0.5, 9.7]
 zero: 2
 dose_ml: 50
 doses: 3
+# The cut-off top, turned upside down: straight collar, shoulder, neck and the outer radius of the neck.
+collar: 5
+shoulder: 5
+neck: 2.5
+neck_radius: 1.4
+stick_length: 30
+stick_depth: 15
+stick_radius: 0.5
+cords: [10.2, 14.6]

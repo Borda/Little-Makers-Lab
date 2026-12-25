@@ -1,17 +1,19 @@
 """Build the folded swing-out shelf and check it on no, one and two books.
 
-Purpose: Model a shelf held upright by two equal arms with folded tabs while its foot stands on books.
+Purpose: Model a shelf held upright by two equal double arms while its foot stands on books. Every folded tab is
+    glued under a wider patch.
 Scope: Centimetres from out/geometry.json. Each fold is an ideal hinge on the wall face. The scene holds the
-    box, the books, the glued shelf, both arms and a small peg figure. Card stiffness, tape and the resistance
-    of the folds require a physical trial.
+    box, the books, the glued shelf, both arms, four patches and a small peg figure. Card stiffness, glue and the
+    resistance of the folds require a physical trial.
 Usage: Run make model sliding-shelf or make lab sliding-shelf from the repository root.
-Outputs: Fill the Blender scene with the shelf on two books and report heights, clearances and the tilt of the
-    changed build for the oldest group.
-Failure: A tilted deck, an arm that touches the books or a foot off its support stops the build.
+Outputs: Fill the Blender scene with the shelf on two books and report heights, clearances, the level of the deck
+    over the whole travel, the lean on a tipped box for the oldest group and the lean after a misplaced tab.
+Failure: A deck that tilts anywhere on its way, an arm that touches the books or a patch, or a foot off its support
+    stops the build.
 Used by: The shared Blender studio. The editable drawings use the same measurements.
 """
 
-from math import asin, atan2, cos, degrees, hypot, isclose, sin, sqrt
+from math import asin, atan2, cos, degrees, hypot, isclose, sin, sqrt, tan
 
 
 def pose(d: dict, base: float) -> tuple[float, float]:
@@ -22,20 +24,19 @@ def pose(d: dict, base: float) -> tuple[float, float]:
     return sqrt(d["arm_length"] ** 2 - rise**2), rise
 
 
-def tilt(d: dict, base: float) -> float:
-    """Return the lean of the shelf back in degrees after the upper box tab moves down.
+def tilt(d: dict, base: float, lower: tuple[float, float], upper: tuple[float, float]) -> float:
+    """Return the lean of the shelf back in degrees from the lengths of the four sides alone.
 
-    Positive tips forward.
+    The points are the folds on the box as distance from its face and height. Positive tips forward.
     """
     low, high = d["shelf_folds"]
-    lower, upper = d["box_folds"][0], d["box_folds"][1] - d["lowered"]
 
     def slack(lean):
         """Compare the upper arm with the gap it must bridge while the lower arm stays tight."""
         height = base + low * cos(lean)
-        reach = sqrt(d["arm_length"] ** 2 - (height - lower) ** 2)
+        reach = lower[0] + sqrt(d["arm_length"] ** 2 - (height - lower[1]) ** 2)
         x = reach + (high - low) * sin(lean)
-        return hypot(x, base + high * cos(lean) - upper) - d["arm_length"]
+        return hypot(x - upper[0], base + high * cos(lean) - upper[1]) - d["arm_length"]
 
     left, right = -0.6, 0.6
     for _ in range(60):
@@ -44,11 +45,33 @@ def tilt(d: dict, base: float) -> float:
     return degrees(left)
 
 
+def check_travel(d: dict) -> None:
+    """Follow the shelf from the table to the top book and compare it with a tipped box and a misplaced tab."""
+    low, high = d["box_folds"]
+    thick = d["book"][2]
+    top = d["stacks"][-1] * thick
+    leans = [tilt(d, top * i / 60, (0, low), (0, high)) for i in range(61)]
+    if max(map(abs, leans)) > 0.001:
+        raise ValueError("The shelf must stay level over its whole travel")
+    print(f"Whole travel: 0 to {top:g} cm in steps of {top / 60:g} cm, lean at most {max(map(abs, leans)):.4f}°")
+    tip = asin(thick / d["box_depth"])
+    folds = [(fold * sin(tip), fold * cos(tip)) for fold in (low, high)]
+    lean = tilt(d, thick, *folds)
+    reach = folds[0][0] + sqrt(d["arm_length"] ** 2 - (thick + d["shelf_folds"][0] * cos(tip) - folds[0][1]) ** 2)
+    foot = reach - d["shelf_folds"][0] * sin(tip)
+    if not isclose(lean, degrees(tip), abs_tol=0.001) or foot < d["book_line"]:
+        raise ValueError("On a tipped box the shelf must lean as much as the box and stay on its book")
+    drop = d["shelf_depth"] * sin(tip)
+    print(
+        f"Box tipped {degrees(tip):.1f}° by one book: shelf leans {lean:.1f}°, front edge {drop:.2f} cm lower than the back"
+    )
+
+
 def _shelf(d, base, reach, finish):
     """Fold one strip into a back, a deck, a brace and a flap."""
     from studio import box
 
-    card, width, back, depth = d["card"], d["strip_width"], d["shelf_back"], d["shelf_depth"]
+    card, width, back, depth = d["card"], d["shelf_width"], d["shelf_back"], d["shelf_depth"]
     top = base + back
     panel = box("Shelf back", (reach + card / 2, 0, base + back / 2), (card, width, back), finish, 0)
     deck = box("Deck", (reach + depth / 2, 0, top + card / 2), (depth, width, card), finish, 0)
@@ -61,21 +84,39 @@ def _shelf(d, base, reach, finish):
     return [panel, deck, brace, flap]
 
 
-def _arms(d, base, reach, rise, finishes, tape):
-    """Hang both strips between the wall and the shelf with every tab pointing down."""
+def _arms(d, base, reach, rise, finishes, patch):
+    """Hang both double strips between the wall and the shelf and cover every tab with a wider patch."""
     from studio import box
 
-    card, width, tab = d["card"], d["strip_width"], d["tab"]
+    card, width, tab = d["card"], d["arm_width"], d["tab"]
+    patch_width, patch_height = d["patch"]
     arms, extras = [], []
     for wall, shelf, finish in zip(d["box_folds"], d["shelf_folds"], finishes, strict=True):
-        arm = box("Arm", (reach / 2, 0, wall + rise / 2), (d["arm_length"], width, card), finish, 0)
-        arm.rotation_euler.y = -atan2(rise, reach)
-        arms.append(arm)
+        for layer, length in enumerate((d["arm_length"], d["stiffener"])):
+            arm = box("Arm", (reach / 2, 0, wall + rise / 2 - layer * card), (length, width, card), finish, 0)
+            arm.rotation_euler.y = -atan2(rise, reach)
+            arms.append(arm)
         for x, z, side in ((0, wall, 1), (reach, base + shelf, -1)):
             extras.append(box("Tab", (x + side * card / 2, 0, z - tab / 2), (card, width, tab), finish, 0))
-            strip = (0.02, width + 2, 1.2) if side > 0 else (0.02, width, 1.2)
-            extras.append(box("Tape", (x + side * (card + 0.015), 0, z - 1.3), strip, tape, 0))
+            spot = (x + side * 1.5 * card, 0, z - d["patch_gap"] - patch_height / 2)
+            extras.append(box("Patch", spot, (card, patch_width, patch_height), patch, 0))
     return arms, extras
+
+
+def _check_patches(d, base):
+    """Keep every patch wider than its tab, below its fold and clear of the moving strip."""
+    reach, rise = pose(d, base)
+    card, slope = d["card"], abs(rise) / reach
+    patch_width, patch_height = d["patch"]
+    if patch_width - d["arm_width"] < 2 or patch_width > d["shelf_width"]:
+        raise ValueError("A patch must grip the wall for 1 cm on both sides of its tab")
+    if d["patch_gap"] + patch_height > d["tab"] or patch_height > d["shelf_folds"][0]:
+        raise ValueError("A patch must stay on its tab")
+    room = d["patch_gap"] - 2 * card * slope - card * hypot(1, slope) / 2
+    bare = (d["arm_length"] - d["stiffener"]) / 2
+    if room <= 0 or bare < 2 * card + card * tan(atan2(abs(rise), reach)):
+        raise ValueError("The strip must fold without touching a patch")
+    return room
 
 
 def _books(d, count):
@@ -139,14 +180,17 @@ def _check_fit(d, base, reach, shelf, arms, books):
     if books and reach < d["book_line"] + 0.4:
         raise ValueError("The foot must stand on the books")
     slope = (base + d["shelf_folds"][0] - d["box_folds"][0]) / reach
-    room = min(d["box_folds"][0] + slope * x for x in (d["book_line"], reach)) - d["card"] - support
+    room = min(d["box_folds"][0] + slope * x for x in (d["book_line"], reach)) - 2 * d["card"] - support
     if room <= 0 or min(v.z for v in vertices(arms[0])) <= 0:
         raise ValueError("The lower arm must clear the books and the table")
     if max(abs(v.y) for arm in arms for v in vertices(arm)) > d["box_width"] / 2:
         raise ValueError("The arms must fit across the box face")
+    folds = d["box_folds"]
+    lean = tilt(d, base, (0, folds[0]), (0, folds[1] - d["lowered"]))
     print(
         f"Foot at {support:g} cm: reach {reach:.2f} cm, both edges {heights[1]:.2f} cm above the table, "
-        f"lower arm {room:.2f} cm above the books, upper box tab {d['lowered']} cm lower leans {tilt(d, base):+.1f}°"
+        f"lower arm {room:.2f} cm above the books, strip {10 * _check_patches(d, base):.2f} mm from a patch, "
+        f"tab {d['lowered']} cm too low leans {lean:+.1f}°"
     )
     return heights[1]
 
@@ -161,6 +205,7 @@ def assemble() -> None:
         raise ValueError("Both walls must hold the folds the same distance apart")
     if d["shelf_folds"][0] < d["tab"] or d["box_folds"][1] >= d["box_height"]:
         raise ValueError("Every tab must lie on its wall")
+    check_travel(d)
     grain = (15, 16, 31)
     kraft = material("Brown shipping carton", (0.60, 0.35, 0.17), grain, 0.018)
     seam = material("Dark carton seam", (0.22, 0.11, 0.058), grain, 0.010)
@@ -168,6 +213,7 @@ def assemble() -> None:
     green = material("Green cardstock", (0.12, 0.47, 0.28), grain, 0.006)
     orange = material("Orange cardstock", (0.92, 0.38, 0.09), grain, 0.006)
     tape = material("Yellow tape", (0.86, 0.62, 0.16), (28, 29, 10), 0.004)
+    patch = material("Golden cardstock", (0.90, 0.56, 0.07), grain, 0.006)
     depth, width, height = d["box_depth"], d["box_width"], d["box_height"]
     box("Closed sturdy box", (-depth / 2, 0, height / 2), (depth, width, height), kraft, 0.09)
     box("Carton seam", (-depth / 2, 0, height + 0.005), (depth - 0.25, 0.08, 0.01), seam, 0)
@@ -179,7 +225,7 @@ def assemble() -> None:
         reach, rise = pose(d, base)
         books = _books(d, count)
         shelf = _shelf(d, base, reach, blue)
-        arms, extras = _arms(d, base, reach, rise, (orange, green), tape)
+        arms, extras = _arms(d, base, reach, rise, (orange, green), patch)
         top = _check_fit(d, base, reach, shelf, arms, books)
         if count != d["stacks"][-1]:
             for part in (*books, *shelf, *arms, *extras):

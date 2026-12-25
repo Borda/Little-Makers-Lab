@@ -1,9 +1,16 @@
 # Centimetres except the marked syringe volumes.
 tray: [31, 20]
+# A sturdy box without its front wall. The two slots in its top and in the shelf open at the front edge.
 support: [18, 8, 16]
+board: 0.3
+# Width and depth of a slot. The width is traced from the real barrel.
+slot: [1.8, 4]
+# The shelf hangs on two glued flaps with its top at this height.
+shelf: { length: 21, depth: 7, flap: 2, height: 11 }
 barrel_bore: 1.5
 barrel_height: 6.4
-barrel_bottom: 9.9
+# The wings rest on the top of the box.
+barrel_bottom: 9.72
 barrel_wall: 0.1
 tip_radius: 0.21
 tip_length: 0.9
@@ -12,19 +19,23 @@ hose_outer_radius: 0.3
 hose_length: 24
 tip_insertion: 0.6
 barrel_spacing: 12
-b_from_right_edge: 1.5
+b_from_right_edge: 3
 shaft_length: 6.6
 pad_radius: 0.97
-# One strip of cardboard: the short part is taped to the box, the long part swings.
-arm: [17, 5, 0.3]
-arm_flap: 5
-arm_overhang: 2
-hinge_to_b: 5
+# A strip 25 cm long folded in half round the skewer: length from the skewer, width and doubled thickness.
+arm: [12.2, 5, 0.6]
+arm_strip: 25
+# A strip with both ends folded up holds the skewer.
+holder: { strip: 10, width: 4, ear: 2, hole: 1 }
+skewer: [0.15, 8]
+pivot_to_b: 5
 rice_bag: [5, 5, 2.5]
 rice_grams: 50
+# The box without its front wall, estimated.
+box_grams: 60
 # Folded card with lines every 5 mm. The zero line sits 8 cm above its lower edge.
-scale_card: [11, 15]
-scale_flap: 3
+scale_card: [10, 15]
+scale_flap: 2
 scale_zero: 8
 scale_top_mm: 60
 start_ml: [7, 0]

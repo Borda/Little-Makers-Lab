@@ -1,12 +1,23 @@
+# Centimetres.
 sheet: [29.7, 21, 0.012]
 track: 27
-# Keep the two illustrated sizes, with an extra pair representing bottle caps.
+# The two illustrated wheels and the smallest and largest wheel the supplies allow.
 diameters: [5, 8]
-cap_diameters: [3, 4]
-cap_depth: 1.1
-depth: 1.4
-tape_width: 1
-tape_thickness: 0.015
+limits: [4, 8]
+# One layer of corrugated card.
+wheel_thickness: 0.3
+# Thin card strip folded in half: width, full length and thickness of one layer.
+strip: [2, 28, 0.05]
+# Glue inside from the fold, and the hole measured from the free end of each leg.
+glue: 8
+hole: 1
+handle_tilt: 30
+# Split pin: head radius, leg length under the head and hole in the wheel.
+pin: [0.45, 2, 0.25]
+red_line: 0.35
 ruler: [30, 2.6, 0.35]
 track_y: 1
 parked: [7, -5]
+# The red line must show this far beyond the legs, and the legs must stay this far above the paper.
+min_visible: 0.4
+min_gap: 0.8

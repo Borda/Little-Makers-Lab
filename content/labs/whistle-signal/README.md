@@ -7,7 +7,7 @@ Ages 4–12, about 30 minutes. How many of three calls and how many of three whi
 Use a garden or park beside a solid wall at least 12 m long and taller than an adult, such as the side of a house or a shed row, away from roads. A hedge or a fence with gaps does not stop sound well enough. Bring a plastic whistle without a cord, three pebbles or sticks from the ground (put them back afterwards), a pencil and a book to write on. Plan about CZK 30 for a plastic whistle. Everything else is reused. This is an estimate with no purchase or price survey.
 
 1. The child and an adult choose the wall. The child walks from the corner, about 1 m from the wall, and puts down a pebble after each 15 steps. Counting to 15 three times suits a younger child better than counting to 45.
-2. In each table row the child puts a dot where more lines are expected, under voice or whistle, or in both boxes. The friend takes the sheet, the book and the pencil, sits 3 steps along the second wall and 1 m from it, facing away from the building. The adult stands outside the corner where both children are in view and calls out the row.
+2. In each box of the table the child puts one dot for each of the 3 sounds the friend is expected to hear. An empty box means none. The friend takes the sheet, the book and the pencil, sits 3 steps along the second wall and 1 m from it, facing away from the building. The adult stands outside the corner where both children are in view and calls out the row.
 3. At the first pebble the caller faces the corner, calls "Hello" three times and, after a pause, whistles three times. The friend draws a line for each sound heard.
 4. Repeat at the second and the third pebble, then count the lines round the corner.
 
@@ -40,6 +40,7 @@ The marks are drawn 40 cm wide so that they show in the opening view. Real pebbl
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 2. Correct the English wording of step 1. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Forest sound map*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Whistle round the corner* and revise the trial instructions.
 - **v1.1** — Show how the adult relays separate counts around the corner and when the listener resets.

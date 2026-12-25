@@ -3,28 +3,46 @@ question: 🔮 Odhadni – Na kolik tahů přestěhuješ věž ze tří kotoučk
 materials:
   - item: 📄 1 papír A4
   - item: 📦 Karton z krabice
-    detail: asi 20 × 10 cm
+    detail: asi 30 × 22 cm
+  - item: 🟨 Páska
 tools:
-  - item: 🌈 3 různé pastelky
-  - item: ✏️ Tužka a 📏 pravítko
-  - item: ✂️ Pro dospělého nůžky a kružítko
-    alternative: kulaté věci
+  - item: 🌈 3 pastelky, ✏️ tužka, 📏 pravítko
+  - item: ✂️ Nůžky a 🟩 lepicí tyčinka
+  - item: 🪛 Šídlo a 📐 kružítko
+    detail: pro dospělého
 steps:
-  - "🧑 Dospělý vystřihne 3 kotoučky. Vybarvi je různě. Největší 3× obkresli vedle sebe na papír. Kruhy označ A, B a C."
-  - "Napiš do tabulky tři tipy. Na A polož nejmenší kotouček, příště dva menší, pak všechny tři. Větší patří vždy dospod."
-  - "Přestěhuj věž na B. V tahu přenes jeden vrchní kotouček, třeba na C. Nikdy větší na menší."
-  - "✅ Za každý tah udělej čárku pod kruhy. Celá věž na B? Zapiš počet do tabulky a čárky škrtni."
+  - "🧑 Dospělý vystřihne 3 kotoučky s dírou. Ty vystřihni desku 28 × 12 cm. Sroluj tři papírové kolíky a přilep je na desku."
+  - "Napiš do tabulky tři tipy. Na kolík A navleč nejmenší kotouček, příště dva menší, pak všechny tři. Větší patří vždy dospod."
+  - "Přestěhuj věž na B. V tahu přendej jeden vrchní kotouček, třeba na C. Nikdy větší na menší."
+  - "✅ Za každý tah udělej čárku na půlku papíru. Celá věž na B? Zapiš počet do tabulky a čárky škrtni."
 rows: [Kotoučky, Můj tip, Tahy]
 variants: [1, 2, 3]
 reason: Spodní kotouček odneseš, až když na něm nic neleží. Proto menší věž stěhuješ dvakrát – pryč a zpátky na něj. Vyšel ti tip? Stejně uvolníš spodní knihu v hromadě.
-help: Předem narýsujte a vystřihněte z kartonu kotoučky o průměru 4, 6 a 8 cm. Když se dítě zasekne, ukažte na místo C.
+help: Předem vystřihněte z kartonu kotoučky o průměru 4, 6 a 8 cm. Do středu šídlem a nůžkami udělejte díru 2 cm. Když se dítě zasekne, ukažte na kolík C.
 challenges:
   child: Vrať tři kotoučky na A a zkus to znovu. O kolik tahů se oba pokusy liší?
   teen: Vrať na A dva menší kotoučky. Mezi A a B smíš jen přes C. Tipni a spočítej tahy.
-easier: Postav věž od největšího po nejmenší. Pak přestěhuj jen dva kotoučky.
+easier: Zkus to bez kolíků. Nakresli tři kruhy na papír a přestěhuj jen dva kotoučky.
 next: Vrchní šel vždy první. Kdo půjde první ve frontě?
-how: 🛠️ Připrav tři stanoviště
+how: 🛠️ Postav desku s kolíky
 why: 💡 Uvolni spodní kotouček
 test: 🧪 Spočítej tahy
 improve: 🚀 Vylepši postup
 gap: Přesun
+construction:
+  - [
+      Sroluj tři kolíky,
+      "Papír A4 přestřihni na dvě stejné půlky. Jednu si nech na čárky. Druhou rozstřihej napříč na tři proužky široké 7 cm. Na každém nakresli čáru 2 cm od jednoho delšího okraje. Proužek obrať a u stejného okraje ji nakresli znovu. Tužku polož na kratší okraj. Širší část vedle čáry natři lepidlem, jen první 3 cm u tužky ne. Užší část nech celou suchou. Proužek těsně sroluj a tužku vytáhni.",
+    ]
+  - [
+      Nastřihni nožičky,
+      "Drž kolík za slepený konec. Druhý konec čtyřikrát nastřihni až po čáru, pokaždé z jiné strany. Vzniknou čtyři nožičky. Na čáře je ohni ven, ať míří do kříže. Stojí kolík rovně?",
+    ]
+  - [
+      Přilep kolíky na desku,
+      "Od levého okraje odměř 5 cm, pak ještě 9 cm a 9 cm. Udělej tam křížky, všechny 5 cm od zadního okraje. Nožičky zespodu natři lepidlem. Kolík postav nad křížek, shora ho uvidíš dírou. Drž kolík a přitiskni nožičky. Přelep je páskou vpředu i vzadu.",
+    ]
+  - [
+      Vyzkoušej kotoučky,
+      "⏳ Nech lepidlo 5 minut schnout. Zatím vybarvi každý kotouček jinak a před kolíky napiš A, B a C. Potom navleč na A největší, prostřední a nejmenší kotouček. Jdou všechny lehce dolů i nahoru? Zase je sundej.",
+    ]

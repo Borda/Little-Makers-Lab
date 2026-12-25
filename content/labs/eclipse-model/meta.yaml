@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: eclipse-model
 views:
-  preview: { position: [-42, -120, 52], target: [-23, -2, 6], scale: 66, size: [1440, 880] }
-  lab: { position: [-42, -120, 48], target: [-23, -2, 6], scale: 64, size: [1440, 760] }
-minutes: 30
+  preview: { position: [2, -110, 62], target: [-23, -1, 8], scale: 72, size: [1440, 880] }
+  lab: { position: [2, -110, 58], target: [-22, -1, 8], scale: 70, size: [1440, 760] }
+minutes: 30–70
 age: 7–12
 next: moon-phases
 difficulty: medium

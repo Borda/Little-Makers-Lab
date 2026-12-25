@@ -1,18 +1,18 @@
 # 🦴 Spine model
 
-Six squares of reused corrugated cardboard represent vertebrae. Five smaller squares of soft sponge represent the intervertebral discs. A short cord held by two clothes pegs keeps the pieces in order and close together. Discs help the moving part of the spine flex. The cord models the connection between pieces in this tabletop model. The real spine also has muscles, ligaments, joints and a spinal cord.[^4]
+Six pieces of reused corrugated cardboard represent vertebrae. Each is a 4 × 4 cm square with a knob 1 cm wide and 1.5 cm high on its top edge, which stands for the spinous process, the bump you can feel in the middle of the back.[^6] Five smaller squares of soft sponge represent the intervertebral discs. A short cord held by two clothes pegs keeps the pieces in order and close together. Discs help the moving part of the spine flex. The cord models the connection between pieces in this tabletop model. The real spine also has muscles, ligaments, joints and a spinal cord.[^4]
 
 ## 🧪 Tabletop comparison
 
-Inside, on a clear table, use the same squares, cord and pegs in every trial. Compare bare cardboard, one centre insert and five inserts. Clip the pegs right beside the end cards each time. A loose peg lets the bare cards fan open at the far edges and spoils the comparison. Keep the squares on edge and press the end cards with both index fingers at the edge nearer to the child. Stop when the edges meet or the stack goes no further, then sketch the outline from above. The inserts change the starting length of the stack as well as the space between neighbouring pieces. The model demonstrates the combined effect of spaces along a chain and leaves force, range of motion and the exact way different discs deform for other experiments.
+Inside, on a clear table, use the same vertebrae, cord and pegs in every trial, always with the knobs up. Compare bare cardboard, one centre insert and five inserts. Clip the pegs right beside the end cards each time. A loose peg lets the bare cards fan open at the far edges and spoils the comparison. Stand the squares on their plain bottom edge and press the end cards with both index fingers at the edge nearer to the child. Stop when the edges meet or the stack goes no further, then sketch the outline from above. The knobs point up, so they meet neither the table nor the pressed edges and the faces that touch keep their 4 × 4 cm size. The row therefore bends to the side, like a person leaning sideways. The inserts change the starting length of the stack as well as the space between neighbouring pieces. The model demonstrates the combined effect of spaces along a chain and leaves force, range of motion and the exact way different discs deform for other experiments.
 
-Each foam piece has a 1 cm slit from the middle of one side to its centre. The child sets it astride the cord, slit down, and never has to rethread the cards. The child draws the squares with their diagonals on one 12 × 8 cm rectangle, so the adult cuts and pierces once. A child who cuts the foam alone still needs an adult nearby.
+Each foam piece has a 1 cm slit from the middle of one side to its centre. The child sets it astride the cord, slit down, and never has to rethread the cards. The child draws the squares with their diagonals on one 12 × 8 cm rectangle and adds three knobs along its top and three along its bottom edge, so the adult cuts and pierces once. The knobs add about 5 minutes of marking and cutting. A child who cuts the foam alone still needs an adult nearby.
 
 Reuse cardboard and clean foam. Estimated cost of portions used is CZK 0–50. Existing supplies cover a short cord, two clothes pegs and modelling clay. Reuse a pencil, ruler and round-tipped scissors. Estimate CZK 150 or less to replace the reusable tools. Place parts on modelling clay to make the holes with a pencil, supervise cutting and stop if a hole tears. Keep the cord and small foam pieces away from toddlers.[^5]
 
 ## 📐 Geometry
 
-The [model](scripts/spine_model.py) measures the punched meshes for all three straight starting stacks specified in [dimensions](dimensions.yaml). The checked stack lengths are 1.80 cm (bare), 2.60 cm (centre insert) and 5.80 cm (all five). Each bore leaves at least 0.119 cm of radial clearance around the cord. With one peg 5 cm from the cord end, 6.20 cm of the 18 cm cord stays free beyond five inserts and both pegs, enough to open a gap for an insert. The render shows all five inserts, a peg at each end and visible cord. The model leaves out the foam slit, which is closed in use. The mesh checks describe the initial assembly. Bending, foam compression and the child's test remain for physical verification.
+The [model](scripts/spine_model.py) measures the punched meshes for all three straight starting stacks specified in [dimensions](dimensions.yaml). The checked stack lengths are 1.80 cm (bare), 2.60 cm (centre insert) and 5.80 cm (all five). The marking takes 12 × 11 cm with the knobs and fits the listed 14 × 13 cm piece. Each knob stands 1.50 cm from both upright edges of its square. Each bore leaves at least 0.119 cm of radial clearance around the cord. With one peg 5 cm from the cord end, 6.20 cm of the 18 cm cord stays free beyond five inserts and both pegs, enough to open a gap for an insert. The render shows all five inserts, a peg at each end and visible cord. The model leaves out the foam slit, which is closed in use. The mesh checks describe the initial assembly. Bending, foam compression, the strength of the knobs across the corrugation and the child's test remain for physical verification.
 
 ## 🧻 Toilet-roll spine
 
@@ -46,10 +46,12 @@ The 10 cm roll length and the 4–5 cm diameter are design assumptions, not meas
 
 - Intervertebral discs are flexible and change shape to allow movements of the spine.[^1] Foam stands in for the disc; a real disc has a tough outer ring and a gel-like centre.
 - A disc changes shape as one vertebra rocks forward or back against its neighbour, so many small tilts add up to a big bend.[^2] The sentence supports the rocking of each vertebra; the idea that the small tilts add up along the spine is simple geometry and follows from it.
+- The bumps under the skin down the middle of the back are the spinous processes of the vertebrae.[^6] The knob copies their place, not their exact shape.
 - Back muscles attach to the vertebrae, so muscles also help move a real spine.[^3] The sentence only shows that muscles attach to vertebrae; the page does not say in these words that they bend the spine.
 
 ## 📝 Changelog
 
+- **v5.0** — Give each cardboard vertebra in *Model spine* a knob on its top edge, so the row looks like a spine. Mark the knobs along the outer edges of the same rectangle and use a 14 × 13 cm piece. Compare the bend with leaning sideways. Redraw the affected pictures. Set the time to 25–50 minutes.
 - **v4.0** — Add a simpler start and a link to *Jaw in motion*. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Model spine* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Toilet-roll spine*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.
@@ -57,6 +59,8 @@ The 10 cm roll length and the 4–5 cm diameter are design assumptions, not meas
 - **v1.1** — Add checked-science sources on discs and vertebral tilt, and reword the foam-insert steps.
 - **v1.0** — Reuse shared 3D helpers for length checks.
 - **v1.0** — Introduce *Model spine* with Czech and English instructions, printable illustrations and a 3D assembly model.
+
+[^6]: 7.3 The Vertebral Column, Anatomy and Physiology 2e, OpenStax. <https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column>. "The vertebral spines can easily be felt as a series of bumps just under the skin down the middle of the back." Fetched 2026-12-25.
 
 [^4]: Spinal fusion - series—Normal anatomy, MedlinePlus Medical Encyclopedia. <https://medlineplus.gov/ency/presentations/100121_1.htm>. "act as cushions between vertebrae, and absorb energy while the spinal column flexes, extends, and twists" Fetched 2026-12-24.
 

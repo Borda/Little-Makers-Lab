@@ -21,6 +21,7 @@ The rigid model finds the start angle of −28.6°, at which the back corner of 
 
 ## 📝 Changelog
 
+- **v4.1** — Clarify building steps 1, 2, 3 and 4. Correct the English wording of steps 1 and 2.
 - **v4.0** — Add a simpler start and a link to *Replaying excavator*. Set the suggested age to 7–12 instead of 10–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Levers, bucket and targets* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Two-lever digger* and revise the trial instructions.

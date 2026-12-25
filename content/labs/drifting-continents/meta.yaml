@@ -1,9 +1,9 @@
-version: v3.0
+version: v3.1
 model: drifting-continents
 views:
   preview: { position: [2.5, -20, 60], target: [0, 0, 0], scale: 33.5, size: [1440, 880] }
   lab: { position: [0, -17.5, 60], target: [0, 0, 0], scale: 32, size: [1440, 760] }
-minutes: 25
+minutes: 15–35
 age: 7–12
 next: rock-folds
 difficulty: medium

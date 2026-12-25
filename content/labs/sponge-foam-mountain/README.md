@@ -4,7 +4,7 @@ What does a sponge need besides water to build a mountain of foam? [Chickpea foa
 
 ## 🔍 Trial design
 
-The child draws a guess for each bowl, presses the sponge to the bottom and lets go ten times in plain water, then does the same in water with washing-up liquid. The plain bowl always comes first, because a soapy sponge would carry washing-up liquid into it. The number of presses, the sponge and the depth of the water stay the same. The child draws the foam at once and again after a song of about half a minute, which shows whether the bubbles last. The comparison needs no reading of a scale.
+The child draws a guess for each bowl, presses the sponge to the bottom and lets go ten times in plain water, then does the same in water with washing-up liquid. The plain bowl always comes first, because a soapy sponge would carry washing-up liquid into it. The number of presses, the sponge and the depth of the water stay the same. The child looks at the foam in each bowl right after its ten presses and draws it before moving on, because bubbles in plain water do not wait. Both bowls are drawn again after a song of about half a minute, which shows whether the bubbles last. The comparison needs no reading of a scale.
 
 The water is only 1 cm deep. The sponge is 4 cm high and stands out of the water, so it can draw in air each time the child lets go. The sponge is rinsed first and starts wet, so it does not soak up all the water. One teaspoon of about 5 ml of washing-up liquid in roughly 130 ml of water replaces the single drop of the first idea, to make the difference large.
 
@@ -26,6 +26,7 @@ Run `make model sponge-foam-mountain` from the repository root. The model checks
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify steps 2, 3 and 4. Redraw the walkthrough.
 - **v1.0** — Replace sources that the link check cannot open and check the supporting notes.
 - **v1.0** — Introduce *Sponge foam mountain* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

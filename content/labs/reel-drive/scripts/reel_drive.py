@@ -1,11 +1,11 @@
-"""Build a tabletop carousel from two reels joined by a flat elastic band.
+"""Build a shoebox carousel from two reels joined by a flat elastic band.
 
 Purpose: Give the lab a dimensioned view of the grooves, band and stationary axles.
 Scope: Read centimetres from the prepared lab geometry. Model the band as a static
     loop with two tangent runs and two arcs on the reel waists. Place a folded
     cardstock dancer on each upper flange.
 Usage: Run make model reel-drive from the root, or build the lab by name to render it.
-Outputs: Populate the shared Blender scene with the clay mount, reel parts, band,
+Outputs: Populate the shared Blender scene with the closed shoebox, reel parts, band,
     dancers and lights. Report measured support and rotation clearances.
 Failure: Raise an error on interference, failed contact or a missing radial clearance.
 Used by: The studio loader for the reel drive lab and chapter artwork.
@@ -150,10 +150,65 @@ def _dancer(d, index, axle, upper, paper, ink):
     _ink("Marker nose", card, [(-0.065, -0.11), (0.065, -0.11), (0, -0.19)], ink[2]).location.y = -0.001
 
 
-def _check_fit(d, clay, reels, band):
+def _plate(name, center, size, holes, finish):
+    """Cut the two round axle holes through a flat wall of the box."""
+    plate = box(name, center, size, finish, 0)
+    for x in holes:
+        bpy.ops.mesh.primitive_cylinder_add(
+            vertices=64, radius=dimensions()["box_hole_diameter"] / 2, depth=1, location=(x, 0, center[2])
+        )
+        cutter = bpy.context.object
+        bpy.context.view_layer.objects.active = plate
+        cut = plate.modifiers.new("Axle hole", "BOOLEAN")
+        cut.operation, cut.solver, cut.object = "DIFFERENCE", "EXACT", cutter
+        bpy.ops.object.modifier_apply(modifier=cut.name)
+        bpy.data.objects.remove(cutter)
+    return plate
+
+
+def _shoebox(d, centres, lid_finish, body_finish):
+    """Close a hollow box and return the floor and the lid that both hold the axles."""
+    width, depth, height = d["shoebox"]
+    wall, skirt = d["box_wall"], d["lid_height"]
+    inset = wall + d["lid_gap"]
+    body_width, body_depth, body_height = width - 2 * inset, depth - 2 * inset, height - wall
+    floor = _plate("Box floor", (0, 0, wall / 2), (body_width, body_depth, wall), centres, body_finish)
+    lid = _plate("Box lid", (0, 0, height - wall / 2), (width, depth, wall), centres, lid_finish)
+    sides = (
+        ("Box side", body_width, body_depth, wall, body_height, body_finish),
+        ("Lid side", width, depth, height - skirt, height - wall, lid_finish),
+    )
+    for name, across, along, low, high, finish in sides:
+        level, tall = (low + high) / 2, high - low
+        for sign in (-1, 1):
+            box(name, (0, sign * (along - wall) / 2, level), (across, wall, tall), finish, 0.02)
+            box(name, (sign * (across - wall) / 2, 0, level), (wall, along, tall), finish, 0.02)
+    return floor, lid
+
+
+def _check_bearings(d, axle, floor, lid):
+    """Confirm that one straight axle passes two separate holes and stands on the table."""
+    x = axle.location.x
+    pin = _vertices(axle)
+    pin_radius = max(dist((p.x, p.y), (x, 0)) for p in pin)
+    levels = []
+    for plate in (floor, lid):
+        points = _vertices(plate)
+        bore = min(dist((p.x, p.y), (x, 0)) for p in points)
+        if not isclose(bore, pin_radius, abs_tol=0.001):
+            raise ValueError(f"{plate.name} does not hold the axle")
+        levels.append((min(p.z for p in points), max(p.z for p in points)))
+    if not isclose(min(p.z for p in pin), 0, abs_tol=0.00001) or not isclose(levels[0][0], 0, abs_tol=0.00001):
+        raise ValueError("The axle or the box floor misses the table")
+    span = (levels[1][0] + levels[1][1] - levels[0][0] - levels[0][1]) / 2
+    pull = d["cardboard_thickness"] * 2 + d["waist_height"] / 2
+    print(f"Axle held at two points: {span:.2f} cm apart, band pulls {pull:.2f} cm above the lid")
+
+
+def _check_fit(d, floor, lid, reels, band):
     """Measure support contact, coaxial bores and the belt's running surface."""
     bpy.context.view_layer.update()
-    base = clay.dimensions.z
+    base = max(p.z for p in _vertices(lid))
     band_vertices = _vertices(band)
     band_bottom = min(p.z for p in band_vertices)
     band_top = max(p.z for p in band_vertices)
@@ -166,14 +221,11 @@ def _check_fit(d, clay, reels, band):
         axle_vertices = _vertices(axle)
         pin_radius = max(dist((p.x, p.y), (x, 0)) for p in axle_vertices)
         pin_bottom, pin_top = min(p.z for p in axle_vertices), max(p.z for p in axle_vertices)
-        if not isclose(base - pin_bottom, d["axle_embed"], abs_tol=0.00001):
-            raise ValueError("Axle embed does not match the clay support")
-        if (
-            abs(x) + pin_radius >= clay.dimensions.x / 2
-            or pin_bottom <= 0
-            or pin_top <= max(p.z for p in _vertices(upper))
-        ):
-            raise ValueError("An axle lies outside the clay or fails to support the full reel")
+        _check_bearings(d, axle, floor, lid)
+        if not isclose(pin_top - pin_bottom, d["shoebox"][2] + d["axle_above"], abs_tol=0.00001):
+            raise ValueError("The axle length does not follow the height of the box")
+        if pin_top <= max(p.z for p in _vertices(upper)):
+            raise ValueError("The axle fails to support the full reel")
 
         contact = base
         for part in (washer, lower, waist, upper):
@@ -196,35 +248,42 @@ def _check_fit(d, clay, reels, band):
             f"Reel fit verified: {2 * waist_radius:.2f} cm waist, {side_clearance:.2f} cm side clearance, {bore - pin_radius:.2f} cm axle clearance"
         )
     rim_gap = flange_extents[1][0] - flange_extents[0][1]
+    rims = [w / 2 + d["flange_margin"] for w in d["waist_diameters"]]
+    edge = min(
+        d["shoebox"][0] / 2 - max(abs(x) for pair in flange_extents for x in pair), d["shoebox"][1] / 2 - max(rims)
+    )
+    if edge <= 0:
+        raise ValueError("A reel overhangs the lid")
     if rim_gap <= 0 or not length > 2 * d["band_flat_length"]:
         raise ValueError("The flanges touch or the band would hang loose")
     print(
-        f"Drive fit verified: {rim_gap:.2f} cm flange gap, {length:.2f} cm fitted band length, {d['axle_embed']:.2f} cm embed"
+        f"Drive fit verified: {rim_gap:.2f} cm flange gap, {length:.2f} cm fitted band length, {edge:.2f} cm to the lid edge"
     )
 
 
 def assemble() -> None:
     """Seat two reel grooves at the same level and mount the dancers on top."""
     d = dimensions()
-    clay_finish = material("Dusty blue modelling clay", (0.055, 0.29, 0.42), (7, 7, 8), 0.006, 0.78)
+    lid_finish = material("Dusty blue cardboard", (0.055, 0.29, 0.42), (7, 7, 8), 0.004)
+    body_finish = material("Cream cardboard", (0.80, 0.66, 0.45), (7, 7, 8), 0.004)
     rim_finish = material("Warm recycled cardboard", (0.67, 0.38, 0.17), (9, 9, 10), 0.015)
     core_finish = material("Exposed kraft fibres", (0.4, 0.23, 0.11), (20, 20, 7), 0.018)
     pin_finish = material("Birch skewer", (0.71, 0.50, 0.29), (18, 18, 0.8), 0.006)
     rubber = material("Terracotta elastic", (0.68, 0.085, 0.035), (9, 9, 12), 0.004)
     marker = material("Black marker", (0.018, 0.024, 0.031), (8, 8, 8), 0.001)
-    width, depth, base = d["clay"]
-    clay = box("Clay mount", (0, 0, base / 2), (width, depth, base), clay_finish, 0.44)
+    base = d["shoebox"][2]
     t = d["cardboard_thickness"]
     bore = d["bore_diameter"] / 2
     centres = (-d["centres"] / 2, d["centres"] / 2)
+    floor, lid = _shoebox(d, centres, lid_finish, body_finish)
     waists = [diameter / 2 for diameter in d["waist_diameters"]]
     waist_base = base + 2 * t
     flange_base = waist_base + d["waist_height"]
+    axle_length = base + d["axle_above"]
     reels = []
     for x, radius in zip(centres, waists):
-        axle_mid = base - d["axle_embed"] + d["axle_length"] / 2
         bpy.ops.mesh.primitive_cylinder_add(
-            vertices=64, radius=d["axle_diameter"] / 2, depth=d["axle_length"], location=(x, 0, axle_mid)
+            vertices=64, radius=d["axle_diameter"] / 2, depth=axle_length, location=(x, 0, axle_length / 2)
         )
         axle = bpy.context.object
         axle.name = "Stationary skewer"
@@ -237,7 +296,11 @@ def assemble() -> None:
         box("Revolution mark", (x, -rim + 0.27, flange_base + t), (0.15, 0.46, 0.008), marker, 0.004)
         reels.append((axle, washer, lower, waist, upper))
     band = _band(d, centres, waists, waist_base + (d["waist_height"] - d["band_width"]) / 2, rubber)
-    _check_fit(d, clay, reels, band)
+    _check_fit(d, floor, lid, reels, band)
+    tape = material("Yellow tape", (0.88, 0.62, 0.05), (6, 6, 6), 0.002)
+    for sign in (-1, 1):
+        # The strip bridges the lid edge and lies against the lid skirt on each short side.
+        box("Lid tape", (sign * (d["shoebox"][0] / 2 + 0.01), 0, base - d["lid_height"]), (0.02, 1.9, 2.4), tape, 0)
     paper = [
         material("Mint cardstock", (0.32, 0.65, 0.51), (10, 10, 9), 0.002),
         material("Peach cardstock", (0.90, 0.59, 0.32), (10, 10, 9), 0.002),
@@ -251,7 +314,7 @@ def assemble() -> None:
         _dancer(d, index, axle, upper, paper[index], ink)
 
     table = material("Pale birch desk", (0.65, 0.49, 0.31), (1.1, 25, 12), 0.009, 0.76)
-    box("Rounded desk top", (0, 15, -0.55), (70, 38.8, 1.1), table, 0.20)
-    target = Vector((0, 0, 2))
-    light((-13, -10, 15), target, 2350, 12)
-    light((10, 12, 12), target, 1300, 15)
+    box("Rounded desk top", (0, 13, -0.55), (90, 50, 1.1), table, 0.20)
+    target = Vector((0, 0, base))
+    light((-15, -14, 24), target, 3900, 14)
+    light((12, 14, 20), target, 1900, 16)

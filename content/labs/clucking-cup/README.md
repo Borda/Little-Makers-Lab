@@ -24,6 +24,7 @@ The explanation picture draws the shaking of the string far larger than it is.
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify step 4. Redraw the walkthrough.
 - **v1.0** — Introduce *Clucking cup* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^1]: [Florida Museum of Natural History, Scream Cup](https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/16/2020/06/Scream-Cup-Instructions.pdf): "When you rub the wet string, the friction of the string is creating vibrations that travel all the way into the cup". Fetched 2026-12-24.

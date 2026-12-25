@@ -1,12 +1,27 @@
-# Centimetres. Each row has an outer guide star and two nearby inner stars.
-wheel_radius: 10
-paper_thickness: 0.04
+# Centimetres. The split pin sits at the origin. Each group has an outer guide star and two inner stars.
+wheel_radius: 9
+card_thickness: 0.045
+paper_thickness: 0.01
+# One piece of box card, 16 × 18 cm: 13 cm of back and a 5 cm flap folded up as the horizon.
+pocket_width: 16
+pocket_length: 18
+flap_height: 5
+# From the top edge of the pocket to the pin, then from the pin down to the horizon.
+pin_from_top: 3
 horizon_offset: 5
-card_width: 20
-card_depth: 8
-card_thickness: 0.16
-tape_width: 2
-tape_offset: 7
+# The flap rests on the turning wheel. The model keeps this gap for loose paper.
+flap_clearance: 0.02
+# Two strips wrap the lower side edges of the flap.
+tape_length: 3
+tape_overlap: 1.2
+pin_radius: 0.12
+hole_radius: 0.15
+head_radius: 0.4
+pin_length: 1.5
+leg_tape_length: 4
+# Allowed distance of a pierced hole from its cross, and the drawn size of the lettered star.
+centre_error: 0.3
+star_radius: 0.3
 sky_groups:
   - [[-2, 0], [-1.3, 0.9], [-1.1, -1]]
   - [[0, 4], [-0.7, 3.2], [0.8, 2.8]]

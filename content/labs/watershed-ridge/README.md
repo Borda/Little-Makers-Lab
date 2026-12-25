@@ -22,6 +22,7 @@ A drainage divide separates land that drains to different outlets. The foil repr
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 2. Redraw the walkthrough and building pictures 1 and 4.
 - **v3.0** — Add a simpler start and a link to *Rain behind a mountain*. Set the suggested age to 4–12 instead of 5–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *A ridge divides runoff* and revise the trial instructions.
 - **v1.1** — Rename the ridge to drainage divide and add checked-science sources.

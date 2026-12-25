@@ -1,7 +1,7 @@
-"""Build the two-joint cardboard finger and check the three string routes.
+"""Build the giant cardboard finger with a handle and two joints and check the three string routes.
 
 Purpose: Show how changing the string's taped endpoint changes which hinges it crosses.
-Scope: Read the lab's centimetre measurements from out/geometry.json and place the base, middle and tip at
+Scope: Read the lab's centimetre measurements from out/geometry.json and place the handle piece, middle and tip at
     prescribed static angles. The model describes parts and clearances. Motion and hinge timing need a physical trial.
 Usage: Run make model tendon-finger from the repository root or build the default lab to render the opening view.
 Outputs: Leave the straight tip-routed finger on the shared Blender tabletop after measuring all three arrangements.
@@ -10,13 +10,20 @@ Failure: Raise an error before publishing the scene when a guide, card, joint or
 Used by: The shared tabletop studio for the tendon-finger model and illustrated lab.
 """
 
+import sys
 from itertools import pairwise
 from math import atan, cos, degrees, isclose, pi, radians, sin
+from pathlib import Path
 
 import bpy
-from geometry import mesh_extent
+from geometry import mesh_extent, mesh_object
 from mathutils import Vector
 from studio import box, dimensions, light, material
+
+# Blender runs this file by path, so its folder is not searched for modules.
+sys.path.insert(0, str(Path(__file__).parent))
+
+from finger_outline import fist, lengths, outline, prints
 
 #: Letters printed on the bones of the optional pasta finger, from the held base to the tip.
 BONES = "ABCD"
@@ -58,6 +65,30 @@ def _tube(center, angle, length, radius, wall, surface):
     return guide
 
 
+def _plate(name, shape, start, angle, layers, surfaces):
+    """Stack the glued card layers of one piece from its back face and return them."""
+    thickness, count = layers
+    parts = []
+    for layer in range(count):
+        low, high = layer * thickness, (layer + 1) * thickness
+        size = len(shape)
+        vertices = [(x, y, z) for z in (low, high) for x, y in shape]
+        sides = [(i, (i + 1) % size, size + (i + 1) % size, size + i) for i in range(size)]
+        part = mesh_object(
+            f"{name} layer {layer + 1}",
+            vertices,
+            [tuple(reversed(range(size))), tuple(range(size, 2 * size)), *sides],
+            surfaces,
+        )
+        part.location = start
+        part.rotation_euler.y = -angle
+        bevel = part.modifiers.new("Soft edges", "BEVEL")
+        bevel.width = 0.012
+        bevel.segments = 2
+        parts.append(part)
+    return parts
+
+
 def _hinge(pivot, left, right, tape):
     """Wrap a single strip of tape from one underside to the next."""
     strip = bpy.data.meshes.new("Tape hinge")
@@ -96,11 +127,16 @@ def _check(label, measured, expected):
 def _trial(d, pose, anchor_index, surfaces):
     """Check a complete finger while moving the tape anchor across zero, one or two joints."""
     card, straw, tape = surfaces
-    length, width, thickness, gap = (d[key] for key in ("card_length", "card_width", "card_thickness", "joint_gap"))
+    length, width, gap = (d[key] for key in ("card_length", "card_width", "joint_gap"))
+    thickness = d["layers"] * d["card_thickness"]
+    pieces = lengths(d)
+    if d["sheet"] != [sum(pieces), d["layers"] * d["handle"][1]]:
+        raise ValueError("The folded sheet must give the whole finger before it is cut into pieces")
     straw_length, radius, wall = (d[key] for key in ("straw_length", "straw_radius", "straw_wall"))
     cord_radius = d["string_radius"]
     # The origin points track the back face where the tape hinges touch the cardboard.
-    start = Vector((-6.5, 0, 0.013))
+    start = Vector((-(sum(pieces) + 2 * gap) / 2, 0, 0.013))
+    handle = start.copy()
     route = []
     joints = []
     clearance = radius - wall - cord_radius
@@ -114,7 +150,7 @@ def _trial(d, pose, anchor_index, surfaces):
             previous_angle = angles[index - 1]
             previous = Vector((cos(previous_angle), 0, sin(previous_angle)))
             previous_up = Vector((-sin(previous_angle), 0, cos(previous_angle)))
-            pivot = start + (length + gap / 2) * previous
+            pivot = start + (pieces[index - 1] + gap / 2) * previous
             _hinge(pivot, previous, forward, tape)
             start = pivot + (gap / 2) * forward
             bisector = (previous + forward).normalized()
@@ -125,12 +161,15 @@ def _trial(d, pose, anchor_index, surfaces):
             if separation <= 0 or (previous_edge - pivot).dot(bisector) >= 0 or (next_edge - pivot).dot(bisector) <= 0:
                 raise ValueError("Cardboard collides at the hinge")
             joints.append(separation)
-        center = start + forward * (length / 2) + up * (thickness / 2)
-        segment = box(f"Cardboard {'ABC'[index]}", center, (length, width, thickness), card, 0.022)
-        segment.rotation_euler.y = -angle
-        for axis, expected in enumerate((length, width, thickness)):
-            corners = [vertex.co[axis] for vertex in segment.data.vertices]
-            _check("Cardboard size", max(corners) - min(corners), expected)
+        # The straw lies in the middle of the finger part, which is the far end of each piece.
+        center = start + forward * (pieces[index] - length / 2) + up * (thickness / 2)
+        plates = _plate(
+            f"Cardboard {'ABC'[index]}", outline(d, index), start, angle, (d["card_thickness"], d["layers"]), card
+        )
+        corners = [vertex.co for plate in plates for vertex in plate.data.vertices]
+        for axis, expected in enumerate((pieces[index], width if index else d["handle"][1], thickness)):
+            spread = [corner[axis] for corner in corners]
+            _check("Cardboard size", max(spread) - min(spread), expected)
         if index < 2:
             tube_center = center + up * (thickness / 2 + radius)
             guide = _tube(tube_center, angle, straw_length, radius, wall, straw)
@@ -151,7 +190,7 @@ def _trial(d, pose, anchor_index, surfaces):
             if index <= anchor_index:
                 route.extend(guide.location + side * (straw_length / 2) * forward for side in (-1, 1))
         if index == anchor_index:
-            end = start + (length - 0.42) * forward + up * (thickness + cord_radius)
+            end = start + (pieces[index] - d["string_end"][index]) * forward + up * (thickness + cord_radius)
             route.append(end)
             patch = box("String anchor tape", end + up * cord_radius, (0.64, 1.08, 0.025), tape, 0.008)
             patch.rotation_euler.y = -angle
@@ -163,11 +202,12 @@ def _trial(d, pose, anchor_index, surfaces):
         _check("Straight tip joint gap", joints[1], gap)
     path_length = sum((right - left).length for left, right in pairwise(route))
     free_length = d["string_length"] - path_length
-    if free_length < 5:
-        raise ValueError("Leave enough string to hold on the near side of the base")
+    beyond = free_length - (route[0] - handle).length
+    if beyond < MIN_FREE_STRING:
+        raise ValueError("Leave enough string to hold beyond the handle")
     print(
         f"Route {'ABC'[anchor_index]}: {anchor_index} joints crossed, {path_length:.2f} cm routed, "
-        f"{free_length:.2f} cm free, hinge clearances {joints[0]:.3f}/{joints[1]:.3f} cm, bore clearance {clearance:.3f} cm"
+        f"{free_length:.2f} cm free, {beyond:.2f} cm beyond the handle, hinge clearances {joints[0]:.3f}/{joints[1]:.3f} cm, bore clearance {clearance:.3f} cm"
     )
     return route, free_length
 
@@ -314,6 +354,30 @@ def _bone_fingers(d: dict, tape: bpy.types.Material, string: bpy.types.Material)
         )
 
 
+def _pencil(d, ink):
+    """Mark the straight finger with its letters, the fingerprint on the tip and the curled hand on the handle."""
+    surface = 0.013 + d["layers"] * d["card_thickness"]
+    left = -(sum(lengths(d)) + 2 * d["joint_gap"]) / 2
+    hand = fist()
+    if max(y for line in hand for _, y in line) > -4 * d["string_radius"]:
+        raise ValueError("The drawn hand must stay clear of the string along the middle of the handle")
+    for line in hand:
+        _cord([(left + x, y, surface) for x, y in line], 0.05, ink)
+    tip = left + sum(lengths(d)[:2]) + 2 * d["joint_gap"]
+    for line in prints(d):
+        _cord([(tip + x, y, surface) for x, y in line], 0.035, ink)
+    for index, letter in enumerate("ABC"):
+        start = left + sum(lengths(d)[: index + 1]) + index * d["joint_gap"] - d["card_length"]
+        bpy.ops.object.text_add(location=(start + 0.15, 0.4, surface + 0.002))
+        mark = bpy.context.object
+        mark.name = f"Pencil letter {letter}"
+        mark.data.body = letter
+        mark.data.size = 1.25
+        mark.data.extrude = 0.002
+        mark.data.offset = 0.02
+        mark.data.materials.append(ink)
+
+
 def assemble() -> None:
     """Verify all routes and display the tip-anchored finger ready for a pull."""
     d = dimensions()
@@ -334,15 +398,20 @@ def assemble() -> None:
         if not shown:
             for item in set(bpy.data.objects) - prior:
                 bpy.data.objects.remove(item, do_unlink=True)
-    # Lay the free end loosely across the foreground while keeping space to pinch the straight lead.
+    _pencil(d, material("Pencil line", (0.022, 0.045, 0.07), (20, 20, 20), 0.004))
+    # Lead the free end over the handle and lay it on the table beside it.
     r = d["string_radius"]
     base_entry = route[0]
+    left = -(sum(lengths(d)) + 2 * d["joint_gap"]) / 2
+    resting = 0.013 + d["layers"] * d["card_thickness"] + r
     tail = [
-        base_entry + Vector((-2.2, 0, r - base_entry.z)),
-        Vector((-9.4, -0.9, r)),
-        Vector((-9.1, -2.0, r)),
-        Vector((-7.6, -2.8, r)),
-        Vector((-5.7, -2.9, r)),
+        base_entry + Vector((-1.4, 0, resting - base_entry.z)),
+        Vector((left - 0.2, 0, resting)),
+        Vector((left - 1.6, -0.2, r)),
+        Vector((left - 2.8, -1.4, r)),
+        Vector((left - 2.8, -3.2, r)),
+        Vector((left - 1.8, -4.6, r)),
+        Vector((left - 0.2, -4.7, r)),
     ]
     # Cut each corner twice so the loose string lies in a soft curve.
     for _ in range(2):
@@ -350,12 +419,12 @@ def assemble() -> None:
         tail = [tail[0], *cuts, tail[-1]]
     used = sum((right - left).length for left, right in pairwise([base_entry, *tail]))
     if used > free_length:
-        raise ValueError("The fore-edge of the scene needs more cord than the trial supplies")
-    tail.append(tail[-1] + Vector((free_length - used, 0, 0)))
+        raise ValueError("The loop beside the handle needs more cord than the trial supplies")
+    tail.append(tail[-1] + Vector((1, 0, 0)) * (free_length - used))
     _cord([*reversed(tail), *route], r, string)
     _bone_fingers(d, tape, string)
     background = material("Blue tabletop", (0.073, 0.17, 0.235), (8, 8, 8), 0.008, 0.78)
     box("Table", (0, 0, -0.5), (110, 110, 1), background, 0.1)
-    target = (0, 0, 0.6)
+    target = (0, -0.5, 0.3)
     for position, power, size in [((-8, -8, 18), 1400, 13), ((10, 5, 14), 740, 11)]:
         light(position, target, power, size)

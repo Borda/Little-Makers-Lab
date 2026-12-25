@@ -1,42 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" stroke-linecap="round" stroke-linejoin="round">
-  <title>Cardboard elbow with two loose strings on a table</title>
-  <rect x="0" y="0" width="720" height="300" rx="8" fill="#E6D3B8"/>
-  <g transform="translate(360 150)">
-    <rect x="-193.05" y="-136.5" width="386.1" height="273" rx="2" fill="#FFFFFF" stroke="#4A6273" stroke-width="2"/>
-    <g transform="translate(-189.8 -132.6) rotate(-45)">
-      <rect x="-16.9" y="-8.45" width="33.8" height="16.9" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    </g>
-    <g transform="translate(-189.8 132.6) rotate(45)">
-      <rect x="-16.9" y="-8.45" width="33.8" height="16.9" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    </g>
-    <g transform="translate(189.8 -132.6) rotate(45)">
-      <rect x="-16.9" y="-8.45" width="33.8" height="16.9" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    </g>
-    <g transform="translate(189.8 132.6) rotate(-45)">
-      <rect x="-16.9" y="-8.45" width="33.8" height="16.9" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    </g>
-    <path d="M-7.15 -78H7.15M0 -85.15V-70.85" fill="none" stroke="#153449" stroke-width="2.4"/>
-    <text data-role="part" x="40.38" y="-76.7" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="58">A</text>
-    <path d="M-7.15 78H7.15M0 70.85V85.15" fill="none" stroke="#153449" stroke-width="2.4"/>
-    <text data-role="part" x="40.38" y="118.46" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="58">B</text>
-    <circle cx="136.5" cy="-39" r="4.16" fill="#153449"/>
-    <circle cx="136.5" cy="0" r="4.16" fill="#153449"/>
-    <circle cx="136.5" cy="39" r="4.16" fill="#153449"/>
-    <g transform="translate(0 0)">
-      <rect x="-130" y="-26" width="156" height="52" rx="2" fill="#D9A873" stroke="#8F4A26" stroke-width="2.5"/>
-    </g>
-    <g transform="translate(-104 0)">
-      <rect x="-9.1" y="-41.6" width="18.2" height="83.2" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    </g>
-    <g transform="translate(0 0)">
-      <rect x="-26" y="-26" width="156" height="52" rx="2" fill="#8CCBA3" stroke="#1F6B45" stroke-width="2.5"/>
-      <path d="M85.8 0H126.1M114.4 -9.75L126.1 0L114.4 9.75" fill="none" stroke="#153449" stroke-width="2.6"/>
-    </g>
-    <circle cx="0" cy="0" r="7.15" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    <path d="M65.0 0.0Q61.8 -56.2 0 -78.0Q-32.5 -98.8 -65.0 -84.5T-117.0 -93.6" fill="none" stroke="#1F4E86" stroke-width="4.5"/>
-    <path d="M65.0 0.0Q61.8 56.2 0 78.0Q-32.5 98.8 -65.0 84.5T-117.0 93.6" fill="none" stroke="#9C2F22" stroke-width="4.5"/>
-    <g transform="translate(65 0)">
-      <rect x="-7.8" y="-11.7" width="15.6" height="23.4" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
-    </g>
-  </g>
+  <title>Cardboard arm with a pointing hand and two loose strings on a board</title>
+  <rect x="152" y="6" width="416" height="288" rx="2" fill="#E9C08A" stroke="#8F4A26" stroke-width="3.4"/>
+  <rect x="376" y="48" width="192" height="204" rx="1" fill="#FFFFFF" stroke="#4A6273" stroke-width="1.8"/>
+  <circle cx="553.6" cy="102" r="3.84" fill="#153449"/>
+  <circle cx="553.6" cy="150" r="3.84" fill="#153449"/>
+  <circle cx="553.6" cy="198" r="3.84" fill="#153449"/>
+  <path d="M378.4 54H392.8M385.6 46.8V61.2" fill="none" stroke="#153449" stroke-width="2.72"/>
+  <path d="M378.4 246H392.8M385.6 238.8V253.2" fill="none" stroke="#153449" stroke-width="2.72"/>
+  <text data-role="part" x="459.2" y="79.8" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">A</text>
+  <text data-role="part" x="459.2" y="246.2" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="36">B</text>
+  <path d="M385.6 182L389.8 181.7L393.9 180.9L397.8 179.6L401.6 177.7L405.1 175.4L408.2 172.6L411 169.5L413.3 166L415.2 162.2L416.5 158.3L417.3 154.2L417.6 150L417.3 145.8L416.5 141.7L415.2 137.8L413.3 134L411 130.5L408.2 127.4L405.1 124.6L401.6 122.3L397.8 120.4L393.9 119.1L389.8 118.3L385.6 118L382 118.2L377.3 118.5L371.7 118.9L365.4 119.2L358.6 119.6L351.6 120L344.5 120.2L337.6 120.4L330.5 120.5L322.8 120.5L314.8 120.6L306.7 120.5L298.6 120.4L290.8 120.2L283.5 120L276.8 119.6L270.7 119.1L265.1 118.4L259.9 117.5L254.9 116.6L250.2 115.7L245.6 114.9L241.2 114.1L236.8 113.5L232.3 113.1L227.8 112.7L223.4 112.4L219.1 112.2L215.2 112L211.6 111.8L208.7 111.7L206.4 111.6L206.2 115.4L205.4 119.1L204.2 122.6L202.5 126L200.4 129.1L198 132L195.1 134.4L192 136.5L188.6 138.2L185.1 139.4L181.4 140.2L177.6 140.4L177.6 257.2L230.4 257.2L230.7 254.3L230.9 250.4L231.3 245.7L231.7 240.6L232.1 235.2L232.7 229.9L233.5 224.9L234.4 220.4L235.5 216.3L236.6 212.2L237.9 208.2L239.4 204.4L240.9 200.7L242.6 197.3L244.4 194.3L246.4 191.6L248.5 189.4L250.6 187.5L252.8 186L255.2 184.7L257.7 183.6L260.6 182.8L263.7 182L267.2 181.2L271.1 180.6L275.5 180.1L280.2 179.9L285.2 179.8L290.3 179.7L295.5 179.7L300.6 179.7L305.6 179.6L310.5 179.5L315.5 179.4L320.5 179.4L325.5 179.3L330.5 179.4L335.6 179.4L340.6 179.5L345.6 179.6L350.9 179.8L356.5 180.1L362.4 180.4L368.1 180.8L373.5 181.2L378.4 181.5L382.5 181.8Z" fill="#8CCBA3" stroke="#1F6B45" stroke-width="3.4"/>
+  <path d="M227.2 112.2L227.9 114.7L228.8 117.8L229.9 121.4L231.1 125.6L232.4 130.1L233.7 135L234.9 140L236 145.2L237.1 151L238.2 157.8L239.4 165L240.6 172.5L241.6 179.6L242.6 186.1L243.4 191.6L244 195.6M340.8 120.4L340.8 179.6" fill="none" stroke="#1F6B45" stroke-width="2.38"/>
+  <path d="M385.6 182L388.7 181.8L392.8 181.5L397.7 181.2L403.1 180.9L408.8 180.5L414.7 180L420.3 179.4L425.6 178.8L430.8 178L436.1 177.1L441.6 176L447 174.9L452.2 173.8L457.2 172.7L461.7 171.8L465.6 171.1L468.9 170.5L471.8 170L474.2 169.6L476.3 169.2L478.2 169L479.9 168.9L481.5 169L483.2 169.2L484.8 169.7L486.1 170.5L487.2 171.4L488.3 172.5L489.3 173.6L490.4 174.7L491.5 175.6L492.8 176.4L494.3 177L495.8 177.7L497.4 178.2L499.1 178.7L500.8 179.1L502.4 179.4L504.1 179.6L505.6 179.6L507.1 179.5L508.7 179.2L510.2 178.9L511.8 178.4L513.2 177.8L514.5 177.2L515.8 176.4L516.8 175.6L517.7 174.7L518.5 173.5L519.2 172.3L519.8 171L520.2 169.7L520.5 168.4L520.7 167.1L520.8 166L520.7 164.9L520.3 163.9L519.7 162.8L519 161.8L518.4 160.9L517.7 160L517.2 159.3L516.8 158.8L536.8 158.8L538.8 158.6L540.6 157.9L542.3 156.9L543.7 155.5L544.7 153.8L545.4 152L545.6 150L545.4 148L544.7 146.2L543.7 144.5L542.3 143.1L540.6 142.1L538.8 141.4L536.8 141.2L513.6 141.2L513.3 140.4L512.9 139.4L512.4 138.1L511.8 136.7L511.2 135.2L510.5 133.9L509.7 132.6L508.8 131.6L507.8 130.8L506.8 130L505.6 129.3L504.4 128.7L503.1 128.2L501.8 127.8L500.5 127.5L499.2 127.3L497.9 127.2L496.5 127.3L495 127.6L493.6 127.9L492.2 128.2L490.7 128.6L489.3 128.9L488 129.2L486.7 129.4L485.6 129.7L484.4 130L483.3 130.2L482.2 130.5L481 130.7L479.7 130.8L478.4 130.8L477.1 130.8L476.1 130.7L475 130.6L473.9 130.4L472.5 130.2L470.8 129.8L468.5 129.4L465.6 128.9L461.9 128.2L457.5 127.3L452.6 126.2L447.3 125.1L441.8 124L436.2 122.9L430.8 122L425.6 121.2L420.3 120.6L414.7 120L408.8 119.5L403.1 119.1L397.7 118.8L392.8 118.5L388.7 118.2L385.6 118L381.4 118.3L377.3 119.1L373.4 120.4L369.6 122.3L366.1 124.6L363 127.4L360.2 130.5L357.9 134L356 137.8L354.7 141.7L353.9 145.8L353.6 150L353.9 154.2L354.7 158.3L356 162.2L357.9 166L360.2 169.5L363 172.6L366.1 175.4L369.6 177.7L373.4 179.6L377.3 180.9L381.4 181.7Z" fill="#FFF9EC" stroke="#8F4A26" stroke-width="3.4"/>
+  <path d="M512.8 140.7L512.1 140.5L511.2 140.2L510.2 139.9L509 139.5L507.7 139.1L506.5 138.8L505.2 138.6L504 138.5L502.8 138.5L501.4 138.7L500 139L498.7 139.3L497.3 139.6L496.1 140L495.1 140.2L494.4 140.4M516.8 158.8L500.8 158.8M520.3 166L501.6 165.7M516 172.7L503.2 172.1" fill="none" stroke="#8F4A26" stroke-width="2.04"/>
+  <path d="M502.4 150H541.1M532.9 144.6L541.1 150L532.9 155.4" fill="none" stroke="#153449" stroke-width="2.72"/>
+  <circle cx="385.6" cy="150" r="7.36" fill="#FAC151" stroke="#8A5A12" stroke-width="2"/>
+  <path d="M465.6 150Q461.6 81.2 385.6 54Q345.6 28.4 305.6 46Q270.4 63.6 241.6 38" fill="none" stroke="#1F4E86" stroke-width="4"/>
+  <path d="M465.6 150Q461.6 218.8 385.6 246Q350.4 281.2 315.2 262Q289.6 247.6 264 266.8" fill="none" stroke="#9B2D22" stroke-width="4"/>
+  <rect x="458.4" y="137.2" width="14.4" height="25.6" rx="1.5" fill="#FAC151" stroke="#8A5A12" stroke-width="1.8"/>
 </svg>

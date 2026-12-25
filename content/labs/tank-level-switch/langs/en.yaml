@@ -4,21 +4,23 @@ materials:
   - item: 📄 2 sheets of A4 card
     detail: one pale and one blue
     alternative: stiff paper
+  - item: 🔩 1 split pin
+  - item: 🟨 Paper tape
+    detail: 5 cm
 tools:
-  - item: 📏 Ruler
-  - item: ✂️ Scissors
-  - item: 🖊️ Marker
-    alternative: pencil
+  - item: 📏 Ruler, ✂️ scissors
+  - item: 🖊️ Marker, ✏️ sharp pencil
+  - item: 🟩 Glue stick, 🟤 modelling clay
 steps:
   - Build the tank as shown. Under My guess, write the number of starts for one mark and for two.
-  - Put the one-mark strip by the wall without numbers. Set the water’s top edge to 8, token to 0.
-  - Slide the water along the blue row, left to right. Each time, match the token to the field by the water’s top edge. At each turn from 0 to I, tally under Starts.
-  - Return the water to 8 and the token to 0. Swap in the other strip. Replay the same row. In the empty field, leave the token. ✅ Count the tallies and write the difference.
+  - Hang the one-mark strip beside the tank. Set the water’s top edge to 8. Turn the lever to 0.
+  - Slide the water along the blue row, left to right. Each time, set the lever by the field at the water’s top edge. At each turn from 0 to I, tally under Starts.
+  - Return the water to 8 and the lever to 0. Swap in the other strip. Replay the same row. In the empty field, leave the lever. ✅ Count the tallies and write the difference.
 rows: [Strip, My guess, Starts]
 variants: [1 mark, 2 marks, Difference]
-reason: Was your guess right? At one mark, a small change starts the pump again. Between two, the token keeps its state, so small changes start nothing. A thermostat can run heating like this.
-help: Show how to put the ruler’s zero at an edge. Choose round-tipped scissors. The child moves water and token.
-easier: A younger helper calls “pump on” when the token shows I.
+reason: Was your guess right? At one mark, a small change starts the pump again. Between two, the lever keeps its state, so small changes start nothing. A thermostat can run heating like this.
+help: Pierce the hole with a pencil over clay. Choose round-tipped scissors. Keep the pin and clay away from toddlers.
+easier: A younger helper calls “pump on” when the lever shows I.
 next: Can paper also remember how often you tilt it?
 challenges:
   child: Start again from 8 and 0. Guess the difference for two rows in succession. Play them with each strip.
@@ -29,20 +31,24 @@ test: 🧪 Compare the starts
 improve: 🚀 Change the test
 gap: Distance between ticks
 construction:
-  - - Draw the tank
-    - Cut a 14 × 11 cm board from the pale card. Draw the tank floor 1 cm above the lower edge. Start 3 cm from the left edge and make the floor 8 cm long. Draw a wall 9 cm high up from each end of the floor.
-  - - Draw the scale
-    - Hold the ruler along the left wall with its zero on the floor. Draw a tick at every centimetre from 0 to 9. Beside the wall write only the numbers 0, 2, 4, 6 and 8.
-  - - Make two strips
-    - Cut two strips 2 × 9 cm from the pale card. On the first, draw one mark 5 cm from the lower end. On the second, draw two marks, 3 cm and 7 cm from the lower end.
-  - - Write the fields
-    - On both strips write I in the lowest field and 0 in the top field. Leave the field between the two marks empty.
-  - - Make the water and token
-    - Cut the water 7 × 1 cm from the blue card. Cut a token 2 × 2 cm from the pale card. Write 0 (pump off) on one side and I (pump on) on the other.
+  - - Cut and fold the card
+    - Lay the pale card with a long side towards you. Measure 15 cm from the top and cut off the whole wide part. Cut the rest into three strips 2 cm wide. Shorten two to 15 cm, these are the mark strips. Cut the third into pieces of 14 cm, 5 cm and 4 cm. Fold the wide part in half, the left half onto the right. Run a finger along the fold and leave it on the left.
+  - - Draw the tank and scale
+    - Draw on the top layer only. The tank floor is 4 cm above the lower edge. Start 3 cm from the fold and make the floor 6 cm long. From each end of the floor draw a wall up to the top edge. Hold the ruler along the left wall with its zero on the floor. Draw a tick at every centimetre from 0 to 9. On the left write the numbers 0, 2, 4, 6 and 8. Make a dot for the lever 13 cm from the fold and 8 cm above the lower edge.
+  - - Cut the opening
+    - Open the card with the drawing up. Cut only the half with the drawing. From the top edge, cut along both walls down to the floor. Bend the loose piece towards you and cut it off along the floor. Is there still a whole rim on the left, on the right and below?
+  - - Put in the water, join the walls
+    - From the blue card cut the water, 10 × 16 cm, and a spacer 45 mm wide and 15 cm long. Open the card with the drawing down. Glue the spacer along the edge of the half without the opening, farthest from the fold. Spread glue on top of the spacer. Close the card and press for ⏳ one minute. Join both walls at the top with the 14 cm piece. Put glue only where it lies on the card, not over the opening. Push the water in from below, narrow end first. Does it slide freely up and down?
+  - - Hang a strip
+    - Bend the top 2 cm of both mark strips back as a hook. Hang one over the top edge, just right of the opening. Lay the 5 cm piece across its lower end. Glue only 1 cm at each edge of the piece. Can you pull the mark strip out?
+  - - Attach the pump lever
+    - The 4 cm piece is the lever. Trim one end to a point and colour it. Pull the water out. Lay the lever on the dot with its point up and its straight end 1 cm below the dot. 🧑 An adult puts clay under the card and pierces lever and card at the dot with a pencil. Push the pin in from above. Open its legs at the back and tape over them. Write 0 above the point. Turn the lever down to the right and write I below the point.
+  - - Draw the marks and fields
+    - Push the water back in, its top edge at 5. Hold the ruler at the edge and draw a mark along it on the strip. Swap in the other strip. Draw marks on it the same way at 3 and then at 7. On both write I in the lowest field and 0 in the top one. Leave the field between the two marks empty.
   - - Learn to run the pump
-    - Find the field beside the top edge of the water. At field 0, turn the token to 0. At field I, turn it to I. At the empty field, leave the token as it lies. Try all three fields.
+    - Find the field beside the top edge of the water. At field 0, turn the lever to 0, pump off. At field I, turn it to I, pump on. At the empty field, leave the lever as it is. Try all three fields.
 checks:
-  - - The lower edge shows the number
-    - Slide the water down. Its top edge belongs at the number.
-  - - The mark is not midway between 4 and 6
-    - Slide the strip down until its lower end rests on the tank floor.
+  - - The mark is not between 4 and 6
+    - Push the strip down until its fold sits on the top edge.
+  - - The lever slips away from 0 or I
+    - Turn the card over. Press the pin’s legs flat and tape them again.

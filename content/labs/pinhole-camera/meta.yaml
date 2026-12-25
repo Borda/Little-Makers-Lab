@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: pinhole-camera
 views:
-  preview: { position: [-82, -112, 39], target: [-4, 0, 10.5], scale: 52, size: [1440, 880] }
-  lab: { position: [-72, -110, 30], target: [-4, 0, 10.5], scale: 55, size: [1440, 760] }
-minutes: 20
+  preview: { position: [74, -112, 86], target: [-7, 0, 6], scale: 86, size: [1440, 880] }
+  lab: { position: [74, -112, 86], target: [-7, 0, 6], scale: 86, size: [1440, 760] }
+minutes: 30–60
 age: 7–12
 next: focus-box-camera
 difficulty: medium

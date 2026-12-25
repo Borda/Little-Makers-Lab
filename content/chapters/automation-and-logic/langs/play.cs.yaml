@@ -8,7 +8,7 @@ binary-search:
   family: Nech někoho doma vybrat číslo z řady a pátrej po něm jako detektiv.
   discovery: Se stejným pravidlem zkus dvě sousední čísla. Mají stejný počet otočení? Ukaž první odkrytou kartu, kde se cesty rozejdou.
 marble-diverter:
-  family: Vyber cílový kelímek. Nastav jazýček a pusť kuličku. Zkus teď doručit zásilku do druhého kelímku.
+  family: Vyber cílové nádraží. Nastav jazýček a pusť kuličku. Zkus teď doručit zásilku na druhé nádraží.
   discovery: Polož vedle sebe záznamy 1, 2 a znovu 1. Které dva ukážou, jestli se při návratu jazýčku vrátila i cesta?
 paper-lock:
   family: Představ si, co zámek střeží. Nech druhého hráče hledat dvojici poloh, která pustí klíč.
@@ -45,7 +45,7 @@ closing-door:
   discovery: Porovnej počty mincí v sáčku pro dva náklady. Je rozdíl mezi nimi větší než rozdíl mezi opakováními?
 traffic-lights:
   family: Buď hlasem papírové křižovatky a oznamuj, která světla zrovna svítí.
-  discovery: Od karty 1 porovnej stejně dlouhý jeden stisk a dva kratší stisky. Jak se liší konečná karta, když šipka čeká na každé puštění?
+  discovery: Od čísla 1 porovnej jeden stisk a dva kratší stisky, které dohromady trvají stejně dlouho. Jak se liší konečné číslo, když sloupek čeká na každé puštění?
 traffic-counter:
   family: Než vyšleš auta, tipni konečné číslo. Po každém průjezdu sleduj, o kolik se počítadlo posunulo.
   discovery: Při stejném startu počítadla porovnej koncová čísla. Nakresli, kde se páka po projetí jednoho auta vrátí a kde ještě čeká.
@@ -60,7 +60,7 @@ float-regulator:
   discovery: Srovnej zápisy pro první a poslední výšku 1 cm. Ukážou stejnou misku po návratu hladiny?
 tank-level-switch:
   family: Vymysli, které zvíře bydlí u papírové nádrže, a oznam mu každé zapnutí čerpadla.
-  discovery: Srovnej oba proužky při prvním poklesu na 4 a návratu na 6. Který stav žetonu u každého odečteš?
+  discovery: Srovnej oba proužky při prvním poklesu na 4 a návratu na 6. Na čem u každého stojí páčka?
 grid-algorithm:
   family: Pojmenuj poklad a přenech parťákovi roli počtáře zatáček.
   discovery: Prohoď dvě sousední různé šipky a nech ostatní na místě. Který krok teď změní směr a kde bude kostka na konci?

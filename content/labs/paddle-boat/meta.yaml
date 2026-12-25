@@ -1,9 +1,9 @@
-version: v4.0
+version: v5.0
 model: paddle-boat
 views:
-  preview: { position: [-36, -52, 58], target: [-2.5, 0, 7], lens: 58, size: [1440, 880] }
-  lab: { position: [-36, -52, 56], target: [-2.5, 0, 7], lens: 58, size: [1440, 760] }
-minutes: 40
+  preview: { position: [-34, -68, 48], target: [-2.5, 0, 7], lens: 66, size: [1440, 880] }
+  lab: { position: [-34, -68, 46], target: [-2.5, 0, 7], lens: 68, size: [1440, 760] }
+minutes: 40–70
 age: 7–12
 next: raft-rudder
 difficulty: advanced

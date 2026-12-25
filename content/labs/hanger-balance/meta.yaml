@@ -1,9 +1,9 @@
-version: v3.0
+version: v4.0
 model: hanger-balance
 views:
   preview: { position: [18, -95, 55], target: [0, 0, 26], scale: 58, size: [1440, 1120] }
   lab: { position: [13, -95, 47], target: [0, 0, 26.5], scale: 76, size: [1440, 760] }
-minutes: 20
+minutes: 25–50
 age: 7–12
 next: hanging-hammer
 difficulty: easy

@@ -1,17 +1,19 @@
 title: Šplhající panáček
 question: 🔮 Odhadni – Jak zatáhneš, aby panáček vyšplhal k tužce?
 materials:
-  - item: 📦 Tenký karton 17 × 20 cm
+  - item: 📦 Tenký karton
+    detail: A4 a pruh 12 × 8 cm
   - item: 🧶 2 bavlněné šňůrky po 50 cm
   - item: 🥤 2 kousky brčka po 5 cm, 🟨 páska
 tools:
-  - item: ✂️ Nůžky, 📏 pravítko
+  - item: ✂️ Nůžky, 📏 pravítko, 🕳️ děrovačka
+    alternative: dospělý s šídlem
   - item: ✏️ Dlouhá tužka
     detail: 18 cm
   - item: 🟩 Lepidlo na papír, 🌈 pastelky
 steps:
-  - Nalep šablonu na karton. Vystřihni panáčka. Na značky přilep brčka, jen uprostřed.
-  - Každým brčkem prostrč zdola jednu šňůrku. Horní konce přivaž k tužce 4 cm od sebe.
+  - Nalep šablonu na karton. Vystřihni panáčka a zelené díly. Na značky přilep páskou brčka a přes ně záplaty.
+  - Přes tužku přehni a slep pruh kartonu s otvory. To je závěs. Každým brčkem prostrč zdola šňůrku. Nahoře ji přivaž k závěsu, dole k úchytu.
   - 🧑 Dospělý drží tužku 40 cm nad stolem. Stáhni panáčka hlavou 15 cm pod tužku. To je start.
   - Šňůrky drž dál od krku. Tipni si. Táhni 4× jemně dolů a trochu do stran. Naráz, pak střídavě a znovu naráz. Druhou šňůrku při střídání povol. Začni vždy na startu. Zapiš výš, níž, nebo stejně.
 rows: [4 tahy, Můj tip, Kam se posunul]
@@ -20,7 +22,7 @@ reason: Napnutá šňůrka tlačí na brčko a tření ho drží. Po povolené d
 help: Šňůrky držte dál od krku a batolat. Když povolí uzel, přestaňte. Pak je ukliďte.
 challenges:
   child: Kolik tahů potřebuje až k tužce? Tipni a spočítej je.
-  teen: Posuň uzly na 8 cm od sebe. Tipni počet tahů a porovnej.
+  teen: Převaž šňůrky do krajních otvorů, 8 cm od sebe. Tipni počet tahů a porovnej.
 easier: Mladší kamarád volá „levá, pravá“. Ty podle něj táhni.
 next: Umí i kartonové kolo jedním směrem jet a druhým stát?
 how: 🛠️ Sestav panáčka
@@ -30,20 +32,24 @@ improve: 🚀 Vylepši panáčka
 gap: Každá šňůrka
 construction:
   - [
-      "Vystřihni panáčka",
-      "Šablonu nalep celou na tenký karton. Panáčka vystřihni po obrysu. Strana se značkami jsou záda. Otoč ho a na druhou stranu nakresli obličej.",
+      "Vystřihni panáčka a zelené díly",
+      "Šablonu nalep celou na tenký karton. Vystřihni panáčka, 2 úzké záplaty a 2 oblé úchyty. Strana panáčka se značkami jsou záda. Otoč ho a na druhou stranu nakresli obličej.",
     ]
   - [
-      "Přilep brčka na záda",
-      "Ustřihni dva kousky brčka po 5 cm. Polož je na modré značky, nahoře blíž k sobě. Každé přelep páskou jen uprostřed. Podívej se skrz. Je brčko kulaté a volné?",
+      "Připevni brčka na záda",
+      "Ustřihni dva kousky brčka po 5 cm. Polož je na modré značky, nahoře blíž k sobě. Každé přelep páskou jen uprostřed. Podívej se skrz. Je brčko kulaté a volné? Oba konce záplaty natři lepidlem, střed nech suchý. Polož ji napříč přes pásku a konce přitlač na panáčka.",
+    ]
+  - [
+      "Vyrob závěs",
+      "Vystřihni z kartonu pruh 12 × 8 cm. Natři ho lepidlem, jen uprostřed nech 2 cm suché. Tam polož tužku, ať na obou stranách stejně vyčnívá. Pruh přes ni přehni a slep. Na spodním okraji udělej tečky 2, 4, 8 a 10 cm od kraje. Zasuň okraj do děrovačky tak, aby jeden otvor vyšel na tečku a druhý mimo karton. Tak proraz všechny tečky i kolečka na úchytech.",
     ]
   - [
       "Prostrč šňůrky",
       "Ustřihni dvě šňůrky po 50 cm. Jeden konec každé šňůrky tence omotej páskou, ať se netřepí. Tím koncem prostrč šňůrku zdola nahoru. Každé brčko má svou.",
     ]
   - [
-      "Přivaž šňůrky k tužce",
-      "Konec s páskou obtoč kolem tužky a zavaž na dva uzly. Druhou šňůrku přivaž 4 cm vedle. Šňůrky se nekříží. Zatáhni za ně. Drží oba uzly?",
+      "Přivaž závěs a úchyty",
+      "Konec s páskou prostrč vnitřním otvorem závěsu. Pod okrajem ho obtoč kolem šňůrky, protáhni vzniklým očkem a utáhni. Udělej to dvakrát, ať máš dva uzly. Druhou šňůrku přivaž k druhému vnitřnímu otvoru. Šňůrky se nekříží. Dole přivaž na každou stejně jeden úchyt. Zatáhni za ně. Drží všechny uzly?",
     ]
   - [
       "Nastav start",
@@ -51,11 +57,14 @@ construction:
     ]
   - [
       "Zkus dva druhy tahu",
-      "Do každé ruky vezmi jednu šňůrku. Na levém obrázku táhneš oběma rukama naráz. Na pravém táhneš jednou rukou a druhou povolíš. Pak ruce vyměň. Každé kolo má 4 tahy.",
+      "Do každé ruky vezmi jeden úchyt. Na levém obrázku táhneš oběma rukama naráz. Na pravém táhneš jednou rukou a druhou povolíš. Pak ruce vyměň. Každé kolo má 4 tahy.",
     ]
 checks:
   - [Panáček sjíždí dolů, "Táhni za šňůrky víc do stran. Tah drž, dokud nezatáhneš druhou rukou."]
-  - [Šňůrka v brčku nejede, "Páska brčko stiskla. Odlep ji, brčko vyrovnej a přelep ho volněji."]
+  - [
+      Šňůrka v brčku nejede,
+      "Záplata brčko stiskla. Odstřihni ji a brčko vyrovnej prsty. Z kartonu vystřihni novou 5 × 2 cm a přilep ji volněji.",
+    ]
 craft_link: Šablona
-craft_title: Záda panáčka
-craft_hint: Celý list nalep na tenký karton a pak vystřihni panáčka po obrysu. Na modré značky polož brčka, na žluté přijde páska. Obličej nakresli na druhou stranu.
+craft_title: Záda panáčka, záplaty a úchyty
+craft_hint: Celý list nalep na tenký karton a pak vystřihni panáčka a zelené díly. Na modré značky polož brčka, na žluté přijde páska a na světle zelené záplaty. Obličej nakresli na druhou stranu.

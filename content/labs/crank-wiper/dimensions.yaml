@@ -1,8 +1,19 @@
-base: [22, 16, 0.3]
+base: [22, 19, 0.3]
+base_line: 9
+cabin_top_inset: 3.5
+cabin_bottom_inset: 1.5
+wheel: [3.5, 1.5]
+windscreen: [16, 9.4]
+windscreen_slant: 1.6
+first_axle: 5
 axles: 10
 crank_radius: 3
 crank_throw: 1.5
 rod: 9
+rod_tail: 2.6
+handle_side: 2.5
+handle_span: 3
+handle_flap: 1
 wiper_holes: [3.5, 5.5]
 wiper_tip: 8
 strip_width: 2
@@ -13,4 +24,4 @@ pin_head: 0.08
 pin_head_radius: 0.4
 pin_leg_width: 0.4
 scale_radius: 7.5
-scale_angles: [70, 150]
+scale_angles: [75, 150]

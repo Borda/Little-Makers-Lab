@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226" stroke-linecap="round" stroke-linejoin="round">
   <title>Forearm behind, upper arm in the middle, fan in front, and both arms on the box</title>
-  <path d="M132.5 55.5L208.5 55.5L208.5 36.5L151.5 36.5L151.5 12.8L132.5 12.8Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.615"/>
+  <path d="M132.5 55.5L218.0 55.5L218.0 49.8L200.9 49.8L200.9 42.2L218.0 42.2L218.0 36.5L151.5 36.5L151.5 12.8L132.5 12.8Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.615"/>
   <circle cx="142" cy="46" r="2.85" fill="#FFFFFF" stroke="#8F4A26" stroke-width="1.292"/>
   <circle cx="142" cy="22.25" r="1.9" fill="#FFFFFF" stroke="#8F4A26" stroke-width="1.292"/>
   <path d="M142.0 46.0L140.0 52.2M138.5 57.0L136.5 63.1M135.0 67.9L133.0 74.1M131.5 78.9L129.5 85.0M128.0 89.8L126.0 96.0" fill="none" stroke="#153449" stroke-width="2" stroke-linecap="butt"/>
@@ -30,8 +30,8 @@
   </g>
   <path d="M128 196L139 162M130.3 168.7L139 162L142.1 172.5" fill="none" stroke="#066E69" stroke-width="5"/>
   <rect x="210" y="84" width="190" height="104" rx="10" fill="#EFF6F9"/>
-  <path d="M235.0 129.1L216.4 131.7L215.8 127.1L229.7 125.1L228.9 119.3L233.6 118.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.2"/>
-  <path d="M377.0 129.1L395.6 131.7L396.2 127.1L382.3 125.1L383.1 119.3L378.4 118.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M235.0 129.1L214.1 132.0L213.9 130.6L218.1 130.1L217.8 128.2L213.7 128.8L213.5 127.4L229.7 125.1L228.9 119.3L233.6 118.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.2"/>
+  <path d="M377.0 129.1L397.9 132.0L398.1 130.6L393.9 130.1L394.2 128.2L398.3 128.8L398.5 127.4L382.3 125.1L383.1 119.3L378.4 118.6Z" fill="#E9BE85" stroke="#8F4A26" stroke-width="1.2"/>
   <rect x="270.75" y="117.7" width="70.5" height="42.3" rx="2" fill="#A9DCCF" stroke="#0B5A55" stroke-width="1.2"/>
   <path d="M340.5 118.9V159.3H271.9V158.1H339.4V118.9Z" fill="#7FC4B3"/>
   <g>
@@ -66,6 +66,13 @@
     <circle cx="379.613" cy="127.112" r="15" fill="none" stroke="#FFFFFF" stroke-width="7"/>
     <circle cx="379.613" cy="127.112" r="15" fill="none" stroke="#1C62A4" stroke-width="4"/>
   </g>
-  <text x="290" y="150" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">A</text>
-  <text x="322" y="150" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="25">B</text>
+<g>
+  <circle cx="297.18" cy="134" r="4.62" fill="#FFFFFF" stroke="#153449" stroke-width="1.26"/>
+  <circle cx="314.82" cy="134" r="4.62" fill="#FFFFFF" stroke="#153449" stroke-width="1.26"/>
+  <circle cx="297.18" cy="134" r="1.68" fill="#153449"/>
+  <circle cx="314.82" cy="134" r="1.68" fill="#153449"/>
+  <path d="M297.6 144.5q8.4 6.3 16.8 0" fill="none" stroke="#153449" stroke-width="1.68"/>
+</g>
+  <text x="284" y="152" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">A</text>
+  <text x="328" y="152" text-anchor="middle" fill="#153449" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="22">B</text>
 </svg>

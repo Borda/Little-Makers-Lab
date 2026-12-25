@@ -27,6 +27,7 @@ Use a lightweight clean paper bag, a strip of thin card, a few pieces of tape an
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the adult help, step 3 and building steps 5 and 6.
 - **v3.0** — Add a simpler start and a link to *Air vortex cannon*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Paper bag in one breath* and revise the construction steps.
 - **v1.2** — Cite the NIOSH jet fan study for air entrainment and spreading.

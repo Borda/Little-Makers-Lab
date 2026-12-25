@@ -1,5 +1,9 @@
 # Centimetres. Each pole pivots around its inner end.
+# A 12 × 5 strip goes round the pencil and closes into a flag about 5 × 5.
 flag_side: 5
-pencil_length: 12
+strip_length: 12
+top_gap: 2
+tape_width: 1.8
+pencil_length: 15
 pencil_width: 0.75
 pole_centres: [-3.6, 3.6]

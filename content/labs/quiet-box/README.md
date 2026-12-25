@@ -9,7 +9,7 @@ Use one reused box with its lid, a 45 × 90 cm towel and a borrowed household cl
 - Stand the right wall of the box 30 cm from the table edge. The table edge then marks the place for the ear in all three runs. Keep the head off the table so that the child hears every run the same way.
 - Keep the clock centred and facing the same way. Listen with the lid off, then with the lid on, then with the towel and the lid. Compare the last two runs to isolate the towel. The lid must sit flat in both.
 - Fold the towel in half lengthwise three times. A towel 45 cm wide gives a strip about 6 cm high and one 50 cm wide gives a strip just over 6 cm high, so both stay below the rim. Stand the strip along the four walls with the clock on the bare floor and clear of the towel.
-- Count to ten in each run and record 0 inaudible, 1 faint or 2 clear. Pause if background noise masks the tick. An equal score is valid. Backing away and counting steps separates two runs that share a score.
+- Count to ten in each run and record 0 inaudible, 1 faint or 2 clear. Pause if background noise masks the tick. An equal score is valid. After two ones or two twos the card asks the child to repeat both runs one step further from the table, where a small difference is easier to hear. Two zeros would stay zeros there, so the child instead repeats both runs with the ear half a ruler, 15 cm, closer to the box. Counting steps while backing away, as in the age 7–9 challenge, compares them further.
 
 Children aged 4–6 can place the clock, fold the towel in halves, close the lid and show the score on their fingers while an adult reads the text aloud.
 
@@ -29,6 +29,7 @@ The result depends on the clock, the box, any air gaps and the listening positio
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify step 4. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Paper amplifier*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Sound-muffling box* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Sound-muffling box* and update the supporting notes.

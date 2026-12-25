@@ -1,21 +1,22 @@
 title: Hydraulická závora
 question: 🔮 Odhadni – Kolik ml vody zvedne závoru, aby pod ní projel vysoký náklad?
 materials:
-  - item: 📦 Karton
-    detail: vlnitý 14 × 3 cm a tenký 11 × 7 cm
+  - item: 📦 Vlnitá lepenka
+    detail: 30 × 21 cm a 8 × 4 cm
+  - item: 📄 Šablona na čtvrtku A4, 🪙 mince 5 Kč
   - item: 🌀 Čirá měkká hadička 28 cm, uvnitř 4 mm
-  - item: 🟨 Páska a 💧 studená voda
-  - item: 📄 Šablona nebo papír A4
+  - item: 🪵 Špejle Ø 3 mm, 🥤 brčko Ø 6 mm
+  - item: 🟨 Široká plastová páska, 💧 studená voda
 tools:
   - item: 🧴 2 stejné ústní stříkačky 10 ml bez jehel
-  - item: 🗃️ Krabička 18 × 8 × 16 cm
-  - item: 🍽️ Tác široký aspoň 32 cm a 🥣 miska
+  - item: 🗃️ Krabička 18 × 8 × 16 cm, 📌 připínáček
+  - item: 🍽️ Tác aspoň 32 × 23 cm, 🥣 miska, utěrka
   - item: 🚗 Autíčko široké do 3 cm, 🧱 malé kostky
-  - item: 📏 Pravítko, ✂️ nůžky, 🖊️ fix, 🪙 mince
+  - item: 📏 Pravítko, ✂️ nůžky, ✏️ tužka, 🟩 lepidlo
 steps:
-  - ✂️ Vystřihni závoru a dva sloupky. Závoru připevni na sloupek páskou, ať se kývá.
+  - ✂️ Slož závoru. Nasaď ji na špejli, která vede skrz krabičku. Závora se musí lehce kývat.
   - Naplň A a hadičku vodou. V A nech 7 ml. Připoj B. 🧑 Dospělý zkontroluje oba spoje.
-  - Stlač A na 6 ml. Přilep B tak, aby se píst právě dotýkal závory. V tabulce zakroužkuj tip.
+  - Stlač A na 6 ml. Upevni B tak, aby se píst právě dotýkal závory. V tabulce zakroužkuj tip.
   - Lehce stlač A na 5, pak 4 a 3 ml. Pokaždé změř výšku u kraje pruhu a zkus projet. Kdy projedeš bez dotyku?
 rows: [Voda z A, Výška (mm), "Projede?"]
 variants: ["1 ml (A na 5)", "2 ml (A na 4)", "3 ml (A na 3)"]
@@ -23,7 +24,7 @@ reason: Vodu skoro nestlačíš, a tak teče z A do B a vysune píst. Ten stlač
 help: U vody buďte s dětmi. Jen studená voda a stříkačky bez jehel. Oči dál od hadičky. Při odporu či úniku vody přestaňte.
 challenges:
   teen: Přidej nebo uber jednu kostku. Projede náklad ještě? Tipni si, kolik ml to chce, a ověř to znovu od 6 ml.
-easier: Mladší řidič jede autíčkem k závoře a volá „stop!“, když se náklad dotkne.
+easier: Postav závoru bez vody. Krátký konec stlač prstem a pusť autíčko.
 next: Píst zvedl závoru. Teď vyklopí korbu náklaďáku.
 how: 🛠️ Sestav závoru
 why: 💡 Pochop tlak vody
@@ -33,19 +34,27 @@ gap: Zavřená závora je ve výšce
 construction:
   - [
       "Vystřihni díly",
-      "Obkresli závoru ze šablony na vlnitý karton a dva sloupky C a D na tenký. Bez tiskárny je narýsuj podle obrázku. Vystřihni je. Na závoře označ křížek a čáru kloubu i zespodu. Pruhy vybarvi fixem i na hraně.",
+      "Šablonu vytiskni na čtvrtku. Vystřihni závoru, sloupek D a žlutou měrku. Nastřihni červené čáry. Z lepenky vystřihni desku a dva proužky. Bez tiskárny díly narýsuj. Závoru ohneš 8, 18, 43 a 53 mm od horního kraje, dírky má 5 cm od levého. Sloupek ohneš po 25 mm.",
     ]
   - [
-      "Slož sloupky",
-      "Každý pásek ohni na čtyřech čárách. Krátký konec přelep páskou, ať vznikne čtvercový sloupek. Postav oba vedle sebe. Jsou stejně vysoké?",
+      "Slož závoru",
+      "Tužkou propíchni obě dírky. Ohni čáry potiskem ven. Úzký okraj se zelenými čárkami potři lepidlem a přilep ho dovnitř, na spodek závory. Stiskni a počítej do 60. Dírkami prostrč 3 cm brčka. Do pruhovaného konce zasuň zmačkaný papír, pak minci, a zalep ho páskou.",
     ]
   - [
-      "Přilep kloub",
-      "Polož závoru pruhy dolů, krátký konec nech vlevo. Na čáru postav sloupek C levou hranou. Do rohu vlevo přilep pásku, půl na závoru a půl na sloupek. Otoč obojí sloupkem dolů. Kývá se závora?",
+      "Postav domek",
+      "Měrku přilož do pravého dolního rohu krabičky. U jejího levého horního rohu propíchni dírku připínáčkem. Totéž udělej na protější stěně, u stejného boku. Dírky rozšiř špejlí. Krabičku přilep na desku 1 cm od levého a vzdáleného kraje. Bližší spoj přelep páskou, půl na krabičku a půl na desku. Nakresli pruh pro autíčko.",
+    ]
+  - [
+      "Nasaď závoru",
+      "Špejli zkrať na 13 cm a ustřihni hrot. Prostrč ji brčkem v závoře a oběma stěnami krabičky. Křížek je vlevo nahoře. Na oba konce špejle omotej pásku. Slep sloupek D, patky ohni ven a přilep ho pod pruhovaný konec, 5 mm vpravo od pruhu pro autíčko. Kývá se závora a leží rovně?",
+    ]
+  - [
+      "Najdi místo pro B",
+      "B je stříkačka, která pohne závorou. Nech ji suchou a vytáhni píst na 1 ml. Opři ho o křížek. Křidélka natoč doleva a doprava a těsně nad nimi nakresli čáru. Proužky lepenky přehni napůl a slep. Přilep je po stranách válce, spodkem na čáru. B odlož. ⏳ Lepidlo nech schnout, než naplníš A.",
     ]
   - [
       "Naplň A",
-      "A je stříkačka, kterou budeš tlačit. B pohne závorou. Pracuj nad tácem. Zasuň píst A nadoraz. Ponoř špičku do misky se studenou vodou a vytáhni píst k 10 ml. Otoč A špičkou nahoru. Poklepej na ni a vytlač bublinu. Zbyla v A jen voda?",
+      "A je stříkačka, kterou budeš tlačit. Pracuj nad tácem. Zasuň píst A nadoraz. Ponoř špičku do misky se studenou vodou a vytáhni píst k 10 ml. Otoč A špičkou nahoru. Poklepej na ni a vytlač bublinu. Zbyla v A jen voda?",
     ]
   - [
       "Naplň hadičku",
@@ -56,31 +65,19 @@ construction:
       "Zasuň píst B nadoraz. Ponoř špičku B vedle konce hadičky. Pod vodou na ni nasuň hadičku 6 mm hluboko. 🧑 Dospělý zkontroluje oba spoje. Drží a nekapou?",
     ]
   - [
-      "Přilep A",
-      "Polož krabičku na záda. Přilož A 4 cm od levého kraje, špičkou dolů. Křidélka opři o horní hranu. Válec přelep nahoře i dole. B zatím nech volně ležet. Jde pístem A hýbat?",
-    ]
-  - [
-      "Postav závoru",
-      "Postav krabičku na tác. Před ni přilep podložku ze šablony. Bez tiskárny narýsuj čáry na papír podle obrázku. Sloupek C se závorou přilep k rohu krabičky. D zatím dej pod krátký konec. Leží závora rovně?",
-    ]
-  - [
-      "Přilep B",
-      "Drž B v ruce a lehce stlač A na 6 ml. Jde to ztuha? Přestaň. Píst B kousek vyjede. Otoč B pístem dolů a opři ho o křížek. Válec přilep ke krabičce nahoře i dole. Dotýká se píst křížku?",
-    ]
-  - [
-      "Uvolni závoru",
-      "Vytáhni D a postav ho pod dlouhý konec, vedle pruhu. Na dlouhý konec přilep minci. Její váha závoru zavírá. Leží závora na D?",
+      "Upevni A i B",
+      "Utři vše dosucha a desku polož na tác. A přilož 2 cm od levého kraje krabičky, špičkou dolů. Jedno křidélko opři o horní hranu. Válec přelep nahoře i dole. Lehce stlač A na 6 ml. Jde to ztuha? Přestaň. Píst B kousek vyjede. Opři ho o křížek a křidélka zasuň pod lepenku. Válec přelep dvakrát. Zbyla pod pístem mezera? Přilep na křížek složený papír.",
     ]
   - [
       "Nalož a měř",
-      "Přilep na autíčko kostky. S nákladem ať měří 4 až 5 cm. Narazí do zavřené závory? Dobře! Teď pokračuj krokem 4 na první straně. Pravítko postav na levý kraj pruhu a čti u spodku závory. Pak ho odlož a zkus projet. Dosedl krátký konec na tác? Dál netlač. Zpátky na start vytáhni A na 6 ml.",
+      "Přilep na autíčko kostky. S nákladem ať měří 4 až 5 cm. Narazí do zavřené závory? Dobře! Teď pokračuj krokem 4 na první straně. Pravítko postav na levý kraj pruhu a čti u spodku závory. Pak ho odlož a zkus projet. Dosedl krátký konec na desku? Dál netlač. Zpátky na start vytáhni A na 6 ml. Po hře vodu vylej.",
     ]
 checks:
-  - ["Závora se nezavře", "B sedí moc nízko. Stlač A na 6 ml. Odlep B a posuň ho kousek výš."]
+  - ["Závora se nezavře", "Píst B je moc venku. Zatáhni A, až závora dosedne na D. Odtud stlač vždy o 1 ml víc."]
   - [
       "V hadičce je bublina",
-      "Bublina se stlačí a může zdvih zkrátit. Odlep B a sundej ho nad miskou. Zopakuj kroky 5 a 6.",
+      "Bublina se stlačí a může zdvih zkrátit. Odlep B a sundej ho nad miskou. Zopakuj kroky 7 až 9.",
     ]
-craft_title: Závora a průjezd
+craft_title: Závora, sloupek a měrka
 craft_link: Šablona
-craft_hint: Nahoře je podložka s pruhem pro autíčko. Zelený okraj patří ke krabičce. Závoru obkresli na vlnitý karton, sloupky C a D na tenký. Čárkované čáry sloupků ohni.
+craft_hint: Tiskni na čtvrtku. Plné čáry stříhej, čárkované ohni potiskem ven. Červené čáry jen nastřihni. Na zelené čárky patří lepidlo. Dírky udělej pro brčko široké 6 mm.

@@ -3,27 +3,28 @@ question: 🔮 Predict – Which way will the windsock swing when you fan it fro
 materials:
   - item: 📄 1 A5 sheet of paper
     alternative: half an A4 sheet
-  - item: 🧶 16 cm of string
+  - item: 🧶 16 cm of string
   - item: 🟨 Sticky tape
-    detail: about 2 cm wide
+    detail: about 2 cm wide
 tools:
-  - item: 📦 Cardboard fan
-    detail: 15 × 15 cm
+  - item: 📦 Cardboard for a fan
+    detail: 15 × 15 cm
     alternative: stiff card
   - item: ✏️ Pencil with an eraser
-    detail: at least 16 cm
-  - item: ✂️ Scissors, 📏 30 cm ruler
+    detail: at least 17 cm
+  - item: 🍼 1.5 l bottle full of water, with cap
+  - item: ✂️ Scissors, 📏 30 cm ruler
 steps:
-  - 🟨 Tape the bottom edge with 1 cm sticking out right. Tape the string ends on top the same way.
-  - Turn the tape side down. Roll a tube and close it with the tape ends.
-  - 🟨 Tape the pencil to the table, eraser out. Hang the windsock. Mark 20 cm on both sides. Watch the tail (bottom rim) without fanning.
-  - Choose a side and guess. Wave the fan from the mark towards the tail. Stop halfway. Note the first move – left, right, none. ⏳ Once the tail is still, switch sides.
+  - ✂️ Slant the paper. 🟨 Tape the bottom and middle, 1 cm sticking out right. Tape the string on top the same way.
+  - Turn the tape side down. Roll it up and close it with the tape ends.
+  - 🟨 Tape the pencil to the bottle cap and the bottle to the table. Hang the windsock. Mark 20 cm each side. Watch the tail (bottom rim) without fanning.
+  - Choose a side and guess. Wave from the mark towards the tail. Stop halfway. Note the first move – left, right, none. ⏳ Once the tail is still, switch sides.
 rows: [Fan stroke, My guess, First move]
 variants: [None, From left, From right]
 reason: Was your guess right? The fan pushes air into the paper, so the tail moves away from it. Wind pushes flags the same way. Find one outside. Where is the wind from?
-help: Close the windows. The pencil sticks out, so take it down afterwards. Keep string away from toddlers.
+help: Close the windows. Help carry the full bottle. Keep string away from toddlers.
 challenges:
-  child: Fan the same way from 20 and 30 cm. When does the tail swing farther?
+  child: Fan the same way from 20 and 30 cm. When does the tail swing farther?
   teen: Put the fan close to the tail. Pull it away fast. Where does the tail go?
 easier: A younger helper holds a finger above the table and points out the tail’s first move.
 next: You can tell wind direction. Where is wind stronger?
@@ -35,35 +36,36 @@ gap: From pencil to fan
 construction:
   - [
       "Cut the card and string",
-      "Draw a 15 × 15 cm square on the cardboard and cut it out. This is your fan. Measure and cut 16 cm of string.",
+      "Draw a 15 × 15 cm square on the cardboard and cut it out. This is your fan. Measure and cut 16 cm of string.",
     ]
   - [
-      "Tape the bottom edge",
-      "Lay the paper with a long edge facing you. Cut 22 cm of tape. Stick it along the bottom edge. Start exactly at the left. On the right, 1 cm should stick out. This will be the tail.",
+      "Slant the paper",
+      "Lay the paper with a long edge facing you. On the bottom edge, mark 4 cm from each corner. Join each mark to the top corner with a straight line. Cut off both corners along the lines.",
+    ]
+  - [
+      "Tape two stripes",
+      "Cut 15 and 19 cm of tape. Stick the shorter one along the bottom edge and the longer one across the middle. Always start at the left edge. On the right, about 1 cm should stick out. The bottom will be the tail.",
     ]
   - [
       "Tape the string",
-      "Lay both string ends 2 cm over the top edge. Each lies 5 cm from a side of the paper. The loop stays above the paper. Cover the ends with another 22 cm of tape. Again, 1 cm sticks out on the right.",
+      "Lay both string ends 2 cm over the top edge, each 5 cm from a corner. The loop stays above the paper. Cover the ends with 22 cm of tape. Again, 1 cm sticks out on the right.",
     ]
   - [
       "Turn the paper over",
       "Gently peel the tape ends off the table. Turn the paper like a page in a book. The loop stays at the top. The tape ends now point left, sticky side towards you.",
     ]
   - [
-      "Roll the tube",
-      "Lift the left and right edges and bring them together. When they touch, press the free tape ends over the join at the top and bottom. The string is on the outside. Can you see through the tube?",
+      "Roll the windsock",
+      "Lift the left and right edges and bring them together. When they touch, press the three free tape ends over the join. The string is on the outside. Can you see through it?",
     ]
   - [
-      "Hang the windsock",
-      "Lay the pencil across the table edge. The half with the eraser sticks out and the point lies on the table. Hold it down with two pieces of tape. Slip the loop over the eraser and slide it just past the eraser. The windsock should not touch the table.",
+      "Put up the mast",
+      "Lay the pencil across the cap of the full bottle, eraser towards you, not to the side. The eraser is 13 cm from the middle of the cap. Tape the pencil to the cap with two pieces of tape. Tape the bottle to the table at the bottom. Slip the loop just past the eraser.",
     ]
   - [
       "Get ready to fan",
-      "Use tape to mark the table 20 cm from the pencil on the left and right. Hold the fan below a mark, level with the tail, broad side towards it. Wave once and stop halfway. Do not touch the windsock.",
+      "Use tape to mark the table 20 cm from the windsock on the left and right. Hold the fan above a mark, level with the tail, broad side towards it. Wave once and stop halfway. Do not touch the windsock.",
     ]
 checks:
-  - [
-      "The windsock hangs askew",
-      "Slide the string along over the pencil until both sides of the loop are the same length.",
-    ]
+  - ["The windsock hangs askew", "Slide the string over the pencil until both sides of the loop are the same length."]
   - ["The fan hit the windsock", "This try does not count. Wait until the tail is still. Wave again and stop sooner."]

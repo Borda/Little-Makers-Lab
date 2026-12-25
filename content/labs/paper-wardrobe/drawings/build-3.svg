@@ -1,6 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" stroke-linecap="round" stroke-linejoin="round">
   <title>The striped trousers slide onto the doll after the plain ones</title>
   <rect x="0" y="0" width="400" height="220" rx="10" fill="#EFF6F9"/>
+  <g transform="translate(132 82) scale(0.9)">
+    <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M4 4H22Q30 12 38 4H56V21H46V49H14V21H4Z" fill="#FF7859" stroke="#9C2F22" stroke-width="1.8"/>
+    <path d="M41 21H45V48H15V44H41Z" fill="#E55D40" stroke="#E55D40" stroke-width="0.3"/>
+    <path d="M20 37H40L30 19Z" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+  </g>
+  <g transform="translate(198 82) scale(0.9)">
+    <rect x="0" y="0" width="60" height="50" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
+    <path d="M4 4H22Q30 12 38 4H56V21H46V49H14V21H4Z" fill="#38CCAD" stroke="#0B5A55" stroke-width="1.8"/>
+    <path d="M41 21H45V48H15V44H41Z" fill="#26B395" stroke="#26B395" stroke-width="0.3"/>
+    <rect x="22" y="21" width="16" height="16" rx="0" fill="#153449" stroke="#153449" stroke-width="0.5"/>
+  </g>
   <g transform="translate(22 20) scale(1.2)">
     <rect x="0" y="0" width="60" height="150" rx="0" fill="#FFF9E8" stroke="#4A6273" stroke-width="2.4"/>
     <circle cx="30" cy="23" r="18" fill="#683626" stroke="#683626" stroke-width="1"/>

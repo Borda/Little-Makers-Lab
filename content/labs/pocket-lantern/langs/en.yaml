@@ -3,10 +3,10 @@ question: 🔮 Predict – How many crosses will you see with a paper shade? And
 materials:
   - item: 📦 Shoe box
     detail: about 30 × 20 × 15 cm
+  - item: 📄 Coloured A3 card
   - item: 📄 Baking paper
-    detail: 2 strips 40 × 12 cm
-  - item: 🟨 Masking tape
-    detail: 2 pieces, 5 cm each
+    detail: 2 strips 40 × 10 cm
+  - item: 🟩 Glue, 🟨 masking tape
 tools:
   - item: 🔦 LED torch
     detail: at most 8 cm tall
@@ -15,18 +15,18 @@ tools:
   - item: ✏️ Ordinary pencil
 steps:
   - Draw 3 crosses on the box ceiling and on each side wall, one dark, one lighter, one barely visible.
-  - Stand the torch lens up. Slide the folded shade over it and tape the feet. 🧑 An adult measures the gap, at least 5 cm.
+  - Stand the torch lens up. Slide the finished shade over it and draw round its feet. 🧑 An adult measures the gap, at least 5 cm.
   - Write guesses below the table. Darken the room, use the lowest setting and count crosses from the front. Never look into the lens.
   - ✅ Torch off, room light on, write the count. Slide the shade out, count again. Do 3 rounds, starting round 2 without it. Torch warm? Switch off, stop.
 rows: [Round, With shade, Without shade]
 variants: ["1", "2", "3"]
 reason: Paper lets some light through and scatters it in many directions, so more hits the side walls. Right guess? A pale tent lit inside glows too.
-help: The LED torch must stay cool. If not, switch it off. Keep the shade’s ends open. Nobody looks into the lens. No flame.
+help: The LED torch must stay cool. If not, switch it off. Keep the shade open at the front and back. Nobody looks into the lens. No flame.
 easier: Draw only the dark crosses and point to the one you see first.
 next: Your lantern glows. Now flash a secret torch letter!
 challenges:
   child: How many crosses apart are the two counts in each round?
-  teen: Add a second shade, an adult checks the gap. Guess, then count crosses.
+  teen: Lay the second paper on the shade, an adult checks the gap. Guess, then count crosses.
 how: 🛠️ Build a model tent
 why: 💡 Understand scattering
 test: 🧪 Compare the light
@@ -39,31 +39,31 @@ construction:
     ]
   - [
       "Stand the torch up",
-      "Stand the unlit torch in the middle of the opening, about 2 cm from its edge. The lens faces up. It must stand on its own and measure at most 8 cm. Draw around its base with a pencil.",
+      "Stand the unlit torch in the middle of the box, about 5 cm from the edge of the opening. The lens faces up. It must stand on its own and measure at most 8 cm. Draw around its base with a pencil.",
     ]
   - [
-      "Mark the folds",
-      "Cut 2 strips of baking paper 40 × 12 cm. Save one for Improve. On the other measure 2 cm and 18 cm from each short end. Make the marks on both long edges.",
+      "Cut the parts",
+      "From the card cut 2 strips 40 × 5 cm, 1 strip 24 × 5 cm and 2 strips 16 × 2 cm. From the baking paper cut 2 strips 40 × 10 cm. Fold the three strips that are 5 cm wide in half lengthwise.",
+    ]
+  - [
+      "Glue the paper into the frame",
+      "Mark both long strips 2 cm and 18 cm from each end. Open a strip. Spread 1 cm of glue beside the fold, but none at the marks. Lay the edge of the paper up to the glue, fold the other half of the strip over it and press. Do the same on the other side. Tape the paper to the frame at all 4 ends. ⏳ Wait 5 minutes.",
     ]
   - [
       "Fold the shade",
-      "Fold the paper down at the 18 cm marks. Run your finger from one mark to the mark opposite. Fold the 2 cm pieces outwards. These are the feet. A flat strip stays on top.",
-    ]
-  - [
-      "Tape the feet",
-      "Slide the shade through the box opening over the torch. Set the folds at the feet 20 cm apart. Tape each foot to the floor with one piece of tape. Draw around both feet.",
+      "Fold the frame down at the 18 cm marks. Run your finger from one mark to the mark opposite. Fold the 2 cm pieces outwards. These are the feet. Glue the 24 cm strip shut and lay it across under both front feet. Line up the ends and tape each foot to it. Fold the second paper the same way and save it for Improve.",
     ]
   - [
       "Measure the gap",
-      "🧑 An adult holds the ruler upright in front of the torch. Zero is at the top edge of the lens. The paper must be at least 5 cm above the lens. Then you start the test.",
+      "Slide the shade over the torch, with the cross strip nearest you. Draw around the feet. 🧑 An adult cuts a piece 5 cm long from the spare card and stands it on the lens. It must fit under the paper. Then you start the test. Slide the shade out towards you and return its feet to their outlines. Leave the torch standing.",
     ]
   - [
-      "Swap the shade",
-      "Switch off the torch, put the room light on and write the count. Peel the tape off the floor and slide the shade out towards you. Leave the torch standing. To return the shade, set its feet on their outlines and tape them. 🧑 An adult measures the gap again, then you switch on. For Improve, fold the second strip the same way and lay it on the shade.",
+      "Tape on the handles",
+      "After all the tests, bend the 16 cm strips into arches. Put one on each frame. Tape the last 2 cm at both ends to the sloping sides, just below the top fold. Your lantern is ready! Carry it by both handles, and the torch separately.",
     ]
 checks:
   - [
-      "The shade sags towards the lens",
-      "Switch off the torch. Fold the paper at the marks again. Tape the feet 20 cm apart. 🧑 An adult measures the gap again.",
+      "The shade sinks towards the lens",
+      "Switch off the torch. Tape both front feet to the ends of the cross strip. 🧑 An adult measures the gap again.",
     ]
   - ["You always see all 9 crosses", "Switch off the room lamp and draw the curtains. Then start again from round 1."]

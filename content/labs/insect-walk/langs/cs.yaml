@@ -1,21 +1,22 @@
 title: Hmyzí krok
 question: 🔮 Odhadni – Brouk má šest nohou. Které tři mu stačí, aby stál?
 materials:
-  - item: 📦 Tenký karton 10 × 6 cm
+  - item: 📦 Tenký karton 13 × 10 cm
     detail: krabička od cereálií
   - item: 📄 Modrá a oranžová čtvrtka
-    detail: každá 6 × 3 cm
+    detail: každá 7 × 3 cm
     alternative: bílá obarvená z obou stran
-  - item: 🟨 Lepicí páska
-    detail: 6 kousků po 2 cm
+  - item: 🟨 Průhledná páska
+    detail: 2 proužky po 4 cm a kousek na opravy
 tools:
   - item: ✂️ Nůžky
   - item: 📏 Pravítko
-  - item: ✏️ Tužka
-  - item: 🌈 Pastelky
+  - item: ✏️ Tužka a 🌈 pastelky
+  - item: 🟩 Lepicí tyčinka
+  - item: 📚 Dvě knihy
 steps:
-  - ✂️ Vystřihni tělo a šest nohou. Pojmenuj brouka.
-  - Otoč tělo očima dolů. Přilep a ohni nohy. Postav brouka.
+  - ✂️ Vystřihni brouka, destičku a šest nohou. Pojmenuj brouka.
+  - Přilep nohy pod brouka a přes ně destičku. Ohni nohy. Postav brouka.
   - Vyber řádek tabulky. Jeho tři nohy nech dole. Ostatní ohni v koleni nahoru. Tipni si, jestli brouk ustojí.
   - ✅ Drž tělo za oba konce, chodidla na stole. Pusť oba konce naráz a počítej do tří. Stojí? Zapiš ano, nebo ne. Vyzkoušej další řádek.
 rows: [Nohy dole, Můj tip, "Stojí?"]
@@ -25,7 +26,7 @@ help: Tenký karton zvládne dítě samo. Silnější mu nastříhejte předem.
 challenges:
   child: Změř výšku zad na šesti a pak na třech nohách. O kolik mm se liší?
   teen: U modré trojice vyměň jednu nohu za oranžovou. Tipni si a ověř, zda stojí.
-easier: Mladší pomocník vybarví brouka a ukáže, které nohy se dotýkají stolu.
+easier: Tělo nech jako obdélník 13 × 6 cm a nakresli na něj jen oči.
 next: Nohy dopadají ve vzoru. Přečti teď vzor zvířecích stop.
 how: 🛠️ Postav brouka
 why: 💡 Pochop oporu
@@ -34,24 +35,28 @@ improve: 🚀 Vylepši krok
 gap: Počet nohou
 construction:
   - [
-      "Vystřihni tělo",
-      "Na tenký karton narýsuj obdélník 10 × 6 cm. Vybarvi ho, jak chceš. K jednomu kratšímu kraji nakresli dvě oči. Tělo vystřihni.",
+      "Vystřihni brouka a destičku",
+      "Na tenký karton narýsuj obdélník 13 × 6 cm a destičku 10 × 4 cm. Obdélník rozděl čarami 2 a 5 cm od levého kraje. Podle obrázku do něj nakresli hlavu s kusadly, hruď a zadeček. Vystřihni brouka i destičku. Nakresli brouku oči a vybarvi ho.",
     ]
   - [
       "Narýsuj nohy",
-      "Z každé čtvrtky připrav obdélník 6 × 3 cm. Dvěma dlouhými čarami ho rozděl na tři proužky široké 1 cm. Od kratšího kraje odměř 1, 2 a 5 cm. Udělej tam čáry napříč.",
+      "Z každé čtvrtky připrav obdélník 7 × 3 cm. Dvěma dlouhými čarami ho rozděl na tři proužky široké 1 cm. Od kratšího kraje odměř 1, 3 a 6 cm. Udělej tam čáry napříč. Do prvních dílků nakresli křížky, sem přijde lepidlo. Přes prostřední čáru nalep průhlednou pásku. Tady bude koleno a páska ho zpevní.",
     ]
   - [
       "Rozstříhej nohy",
-      "Stříhej jen po dlouhých čarách. Máš tři modré a tři oranžové nohy. Čáry napříč jsou ohyby, ty nestříhej.",
+      "Stříhej jen po dlouhých čarách, i přes pásku. Přečnívající pásku odstřihni. Máš tři modré a tři oranžové nohy. Čáry napříč nestříhej.",
     ]
   - [
-      "Přilep nohy zespodu",
-      "Otoč tělo očima dolů. Na obou dlouhých krajích udělej značky 1, 5 a 9 cm od rohu. Na každou polož střed nohy. První čára leží na kraji těla, dlouhý kus míří ven. Barvy střídej, proti modré noze leží oranžová. Každou nohu přilep páskou.",
+      "Přilep nohy pod brouka",
+      "Otoč brouka očima dolů. Polož na něj destičku tak, aby nikde nepřečnívala, a obkresli ji. Sundej ji. Na dlouhých čarách udělej značky 1, 5 a 9 cm od rohu. Polož nohu páskou nahoru. Konec s křížkem natři zespodu lepidlem jen po první čáru. Přilep ji středem na značku, první čárou na obkreslenou čáru. Barvy střídej, proti modré leží oranžová. 💡 Hmyz má nohy na hrudi. Tvůj brouk je má i na zadečku, aby stál pevněji.",
+    ]
+  - [
+      "Přilep destičku",
+      "Natři lepidlem obkreslený obdélník i konce nohou v něm. Dál lepidlo nedávej. Polož destičku zpátky na její místo. Zatiž ji dvěma knihami. ⏳ Počkej 5 minut.",
     ]
   - [
       "Ohni koleno a chodidlo",
-      "Nech tělo ležet očima dolů. Druhá čára je koleno. Tam ohni nohu nahoru. U třetí čáry ohni konec ven, to je chodidlo. Opakuj to u všech šesti nohou.",
+      "Sundej knihy. Brouk pořád leží očima dolů. Druhá čára s páskou je koleno. Přidrž destičku a ohni tam nohu nahoru. U třetí čáry ohni konec ven, to je chodidlo. Opakuj to u všech šesti nohou.",
     ]
   - ["Postav brouka", "Otoč brouka očima nahoru a postav ho na stůl. Stolu se dotýká všech šest chodidel."]
   - [
@@ -60,4 +65,4 @@ construction:
     ]
 checks:
   - ["Jedno chodidlo visí", "Narovnej jeho ohyb. Ohni ho znovu přesně na třetí čáře."]
-  - ["Noha se podlamuje", "Narovnej ji a mezi kolenem a chodidlem ji přelep páskou. Natrženou nohu vyměň."]
+  - ["Noha se podlamuje", "Narovnej ji a mezi kolenem a chodidlem ji přelep páskou."]

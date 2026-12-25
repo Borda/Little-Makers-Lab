@@ -3,15 +3,15 @@ question: "🔮 Odhadni – Změníš hladinu pod plovákem. Kam pak steče lži
 materials:
   - item: 📦 Karton od mléka, 💧 voda, 🥤 brčko 4 cm
   - item: 📦 Krabička 9 × 8 × 5 cm, 🪵 špejle 8 cm
-  - item: 🍼 Plastová lahvička 8 × 4 cm s víčkem, 🟨 páska
+  - item: 🍼 Plastová lahvička 8 × 4 cm s víčkem, 🟨 plastová páska
 tools:
   - item: 🥣 2 misky s rovným dnem
     detail: 13 × 4 cm
   - item: 🍽️ Tác, 🥛 malá odměrka, 🥄 lžička
   - item: 📏 Pravítko, ✂️ nůžky, 🖊️ lihový fix
 steps:
-  - Ohni dlouhé okraje kartonu 2 cm nahoru a žlábek obrať. Doprostřed dna přilep brčko, 8 cm od něj víčko zavřené lahvičky.
-  - Provlékni brčkem špejli. Žlábek obrať. Konce špejle přilep na krabičku. Lahvička visí do misky.
+  - Ohni dlouhé okraje kartonu 2 cm nahoru a žlábek obrať. Doprostřed dna přilep brčko pod kartonovým sedlem, 8 cm od něj víčko zavřené lahvičky.
+  - Na krabičku přilep stojánek se zářezy. Provlékni brčkem špejli. Žlábek obrať a špejli polož do zářezů. Lahvička visí do misky.
   - 🧑 Dospělý zůstává u vody s tebou. Lij vodu do misky s lahvičkou, až je žlábek rovně.
   - Zapiš tipy, L (miska s lahvičkou), nebo D (druhá). Nastav 1 cm vody. Nalij lžičku doprostřed žlábku. ✅ Zapiš misku. Opakuj při 3 cm a zase 1 cm.
 rows: [Voda u lahvičky, Můj tip, Miska]
@@ -31,23 +31,27 @@ gap: Výška krabičky
 construction:
   - [
       "Ohni žlábek",
-      "Na připraveném kartonu 24 × 9 cm narýsuj fixem čáru 2 cm od každého dlouhého okraje. Přilož k čáře pravítko a okraj podél něj ohni nahoru. Přejeď ohyb prstem. Oba krátké konce zůstanou otevřené.",
+      "Na připraveném kartonu 24 × 9 cm narýsuj fixem čáru 2 cm od každého dlouhého okraje. Podle pravítka po ní přejeď držadlem lžičky, půjde lépe ohnout. Přilož k čáře pravítko a okraj podél něj ohni nahoru. Přejeď ohyb prstem. Oba krátké konce zůstanou otevřené.",
     ]
   - [
       "Označ střed a místo pro lahvičku",
       "Obrať žlábek dnem vzhůru. Odměř 12 cm od konce a nakresli čáru napříč dnem. Od čáry odměř 8 cm k jednomu konci. Uprostřed šířky tam nakresli křížek.",
     ]
   - [
-      "Přilep brčko",
-      "Ustřihni 4 cm brčka. Polož ho na čáru napříč žlábkem. Přelep jeho střed páskou, oba otvory nech volné. Provlékni brčkem špejli dlouhou 8 cm. Na obou stranách kouká stejně. Točí se lehce?",
+      "Přilep brčko pod sedlo",
+      "Ustřihni 4 cm brčka a ze zbytku kartonu dílek 6 × 4 cm. Brčko polož na čáru napříč žlábkem. Dílek přes něj ohni jako sedlo a po obou stranách brčka přimáčkni ke dnu. Oba okraje sedla přilep plastovou páskou, otvory brčka nech volné. Provlékni brčkem špejli dlouhou 8 cm. Na obou stranách kouká stejně. Točí se lehce?",
     ]
   - [
       "Přilep lahvičku",
-      "Zavři prázdnou suchou lahvičku. Postav ji víčkem dolů na křížek, 8 cm od brčka. Jednou rukou ji drž. Druhou přilep ze dvou stran pásku od žlábku přes víčko až na hrdlo. Lahvička stojí pevně?",
+      "Ustřihni dva kousky pásky. Zavři prázdnou suchou lahvičku. Postav ji víčkem dolů na křížek, 8 cm od brčka. Jednou rukou ji drž. Druhou přilep ze dvou stran pásku od žlábku přes víčko až na hrdlo. Lahvička stojí pevně?",
     ]
   - [
-      "Polož žlábek na krabičku",
-      "Na tác postav krabičku na výšku 9 cm. Z obou stran k ní přisuň misky. Obrať žlábek tak, aby lahvička visela do jedné misky. Špejli polož přes střed krabičky. Jednou rukou drž žlábek rovně, druhou přilep oba konce špejle. Pak žlábek pusť. Houpe se volně?",
+      "Přilep stojánek na krabičku",
+      "Ze zbytku kartonu vystřihni pásek 10 × 4 cm. Doprostřed obou krátkých okrajů vystřihni zářez V, 12 mm hluboký a 6 mm široký. Na každém konci ohni 2 cm nahoru. Krabičku postav tak, aby byla vysoká 8 cm a shora úzká. Stojánek na ni přilep podél, doprostřed.",
+    ]
+  - [
+      "Polož špejli do zářezů",
+      "Krabičku postav na tác, jeden zářez míří k tobě. Zleva i zprava k ní přisuň misky. Žlábek vezmi za oba konce a obrať, lahvička visí do jedné misky. Špejli polož do obou zářezů. Pusť. Houpe se žlábek volně mezi zvednutými konci stojánku? Na sušení ho zase zvedni.",
     ]
   - [
       "Najdi rovnováhu",
@@ -58,5 +62,5 @@ construction:
       "Postav pravítko nulou na dno misky a drž ho svisle. Hloubku čti u hladiny. Na 1 cm vodu nabírej odměrkou položenou na bok. Na 3 cm ji přilévej. Přestaň vždy nejméně 1 cm pod okrajem misky.",
     ]
 checks:
-  - ["Lahvička drhne o misku", "Posuň misku, aby lahvička visela volně. Zkontroluj, že se páska nechytila špejle."]
+  - ["Lahvička drhne o misku", "Posuň misku, aby lahvička visela volně. Zkontroluj, že žlábek nedrhne o stojánek."]
   - ["Při 2 cm je žlábek šikmo", "Je konec s lahvičkou níž? Podlož její misku zbytky kartonu. Je výš? Podlož krabičku."]

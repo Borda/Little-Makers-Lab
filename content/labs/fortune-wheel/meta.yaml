@@ -1,12 +1,12 @@
-version: v3.0
+version: v4.0
 model: fortune-wheel
 views:
-  preview: { position: [1, -14, 29], target: [0, 0, 1], scale: 24, size: [1440, 880] }
-  lab: { position: [1, -14, 29], target: [0, 0, 1], scale: 24.75, size: [1440, 760] }
-minutes: 30
+  preview: { position: [9, -25, 23], target: [3.5, -1, 1.5], scale: 28, size: [1440, 880] }
+  lab: { position: [9, -25, 23], target: [3.5, -1, 1.5], scale: 30, size: [1440, 760] }
+minutes: 30–55
 age: 7–12
 next: dice-sums
-difficulty: easy
+difficulty: medium
 verification: geometry
 layout: card
 image: drawings/cover.svg

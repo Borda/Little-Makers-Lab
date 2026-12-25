@@ -34,6 +34,7 @@ The static model idealises each bend and represents the knot by a wider junction
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies.
 - **v3.0** — Add a simpler start and a link to *Measuring height with a shadow*. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *String right angle* and revise the trial instructions.
 - **v1.2** — Cite the Rutgers explanation of the converse of the Pythagorean theorem.

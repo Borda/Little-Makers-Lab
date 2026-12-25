@@ -7,7 +7,7 @@ Which surface shows a puddle beside the ice first? The child touches both surfac
 1. Choose a level indoor table away from sunlight and heaters. Start with a dry metal tray and a dry wooden board of similar size that have been in the room for some time. The child touches both and says which feels colder.
 2. Keep six matching cubes in the freezer until needed. For each trial an adult places a fresh pair simultaneously, flat faces down, one in the centre of each surface. Start at contact.
 3. Watch for 120 seconds for water extending beyond a cube. A dark wet patch on the wood counts, because wood can soak the water up. Draw a drop for the surface that shows water first. Both can earn a drop when they tie. Leave the row empty when neither shows water. For the measured version, write each first sighting in seconds from the same start.
-4. An adult puts the ice in a bowl. The child dries both surfaces and waits 5 minutes so that they warm up again. Reset the stopwatch each time. Run three pairs in all. The 5 minutes are a design choice and have not been measured. Wait longer if the tray still feels colder than at the start. For the plate challenge, use fresh cubes of the same size.
+4. An adult puts the ice in a bowl. The child dries both surfaces and waits 5 minutes so that they warm up again. Reset the stopwatch each time. Run three pairs in all. The 5 minutes are a design choice and have not been measured. Wait longer if the tray still feels colder than at the start. For the plate challenge, use two more fresh cubes of the same size.
 
 [Yale’s Melting Blocks demonstration](https://yppsweb2.its.yale.edu/physics/demos/demomain.asp?id=4B40.10&record=Back&task=viewdemo) compares ice on aluminium and plastic at the same starting temperature. This card compares metal and wood. The [University of Oregon demonstration](https://pages.uoregon.edu/physdemo/Additional_Resources/Lund_Writeups/ConductionPlates.html) explains why room-temperature metal can deliver heat to ice more rapidly than an insulator. The arrows in the drawing show this difference qualitatively.
 
@@ -17,7 +17,7 @@ The 120-second window is a design choice for observing the first puddle. [Wood c
 
 Stay with the child throughout. The adult handles the ice and keeps it away from mouths because [small, hard objects pose a choking risk](https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/). The child touches only dry surfaces at room temperature. Use smooth edges. Stop and dry spills immediately. Follow the [family water guidance](../../guide/langs/en.md).
 
-Estimated extra cost is CZK 0–5 for ice made at home. Reuse or borrow a tray or baking sheet, a chopping board, a bowl, a dry cloth, a pencil and a stopwatch or clock with a second hand. No purchases or retail price checks are assumed.
+Estimated extra cost is CZK 0–5 for ice made at home. Reuse or borrow a tray or baking sheet, a chopping board, a plate, a bowl, a dry cloth, a pencil and a stopwatch or clock with a second hand. No purchases or retail price checks are assumed.
 
 ## 📐 Model
 
@@ -36,6 +36,7 @@ The static scene checks placement only. Heat flow, puddle visibility, timing, ph
 
 ## 📝 Changelog
 
+- **v3.1** — Clarify the supplies. Correct the English wording of the explanation and the adult help. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Thermometer in ice*. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Ice on metal and wood* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Ice on metal and wood* and update the supporting notes.

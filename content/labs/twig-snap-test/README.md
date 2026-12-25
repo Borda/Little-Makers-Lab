@@ -2,7 +2,7 @@
 
 ## 🔍 Trial design
 
-The child bends four dry fallen twigs, four fresh ones of the same length and thickness and one mystery twig of their own choice, and sorts them by sound. A stone marks the pile that snapped and a leaf the pile that stayed silent, so nobody has to read. The table takes one dot for each snap. The mystery twig is the child's free choice and has no expected result.
+The child bends four dry fallen twigs, four fresh ones of the same length and thickness and one mystery twig of their own choice, and sorts them by sound. A stone marks the pile that snapped and a leaf the pile that stayed silent, so nobody has to read. The table takes one dot for each snap. The mystery twig is the child's free choice, of the same size and any colour, and has no expected result. The pictures show it red only to tell it apart.
 
 All twigs are thinner than a pencil and about 30 cm long, as long as this sheet. Two small fists then leave about 16 cm to bend. The bow is the stop rule: a twig that is a rainbow without a snap counts as silent. The child bends slowly, low and with outstretched arms and closed eyes, because bits can fly. Closed eyes also turn the test into listening.
 
@@ -24,6 +24,7 @@ Run `make model twig-snap-test` from the repository root. The model checks twigs
 
 ## 📝 Changelog
 
+- **v1.1** — Clarify step 1. Correct the English wording of the supplies. Redraw the walkthrough.
 - **v1.0** — Introduce *Twig Snap Test* with Czech and English instructions, printable illustrations and a 3D assembly model.
 
 [^8]: [Hessenpark open-air museum, basket weaving](https://www.hessenpark.de/en/lexikon/handwerk/vorfuehrungen/korbflechterei/): "They were put into hot water for a couple of hours, three weeks in a tub with cold water". Fetched 2026-12-24.

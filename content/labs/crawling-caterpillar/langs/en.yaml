@@ -1,12 +1,13 @@
 title: Crawling caterpillar
-question: 🔮 Predict – How far will three bends take the caterpillar if you hold only its head? And if you switch ends?
+question: 🔮 Predict – Where will three bends take the caterpillar if you hold only its head? And if you switch ends?
 materials:
   - item: 📄 Thin card for the caterpillar
-    detail: 28 × 4 cm
+    detail: 28 × 7 cm
   - item: 📄 Thin card for the height guide
     detail: 22 × 12 cm
   - item: 🟨 Sticky tape
     detail: 4 pieces
+  - item: 🟩 Glue stick
 tools:
   - item: ✂️ Scissors
   - item: 📏 Ruler
@@ -21,12 +22,12 @@ rows: [What you hold, My guess (cm), Tail (cm)]
 variants: [Head only, Switch ends, Difference]
 reason: A finger holds one end still, so only the other moves. Bending pulls the tail in. After a switch, straightening
   pushes the head out. With no switch the tail slides back. Was your guess right? Looper caterpillars crawl this way on branches.
-help: Clear 50 cm of smooth table. Help with the first fold. Replace torn card.
+help: Clear 50 cm of smooth table. Help with the first fold. Mend a torn fold with tape.
 challenges:
   child: Draw a 5 cm line. Raise the back only to it. How much does travel change?
   teen: Guess how to switch ends to make it back up. Measure three steps.
-easier: A younger helper picks a goal and calls out when the head reaches it.
-next: A finger held it. What holds a shaking walker?
+easier: Leave out the waves and stiffeners. A younger helper picks a goal and calls out when the head reaches it.
+next: A finger held this one. What holds a shaking walker?
 how: 🛠️ Fold the caterpillar
 test: 🧪 Compare the travel
 why: 💡 Understand switching ends
@@ -34,8 +35,12 @@ improve: 🚀 Improve the movement
 gap: Strip length
 construction:
   - [
-      "Cut out the caterpillar",
-      "Cut a 28 × 4 cm strip of thin card. Draw lines 3 cm from both ends and one in the middle, 14 cm from the edge. Draw eyes on one end. That is the head. The other end is the tail.",
+      "Cut out and stiffen",
+      "Cut a 28 × 4 cm strip and two 10 × 3 cm stiffeners from thin card. On the strip, draw lines 3 cm from both ends and one in the middle, 14 cm from the edge. Spread glue on the stiffeners and stick them between the lines. Keep glue off the lines. Press them down and count to twenty.",
+    ]
+  - [
+      "Cut the waves",
+      "Along both sides of each stiffener, cut three shallow waves. Do not cut into the stiffener. One end is the head. Snip it twice, 2 cm deep and half a centimetre from its edges. These will be the antennae. Round the corners between them. The other end is the tail and stays straight. Turn the strip over, join the waves with lines and draw eyes on the head.",
     ]
   - [
       "Draw the height guide",
@@ -43,7 +48,7 @@ construction:
     ]
   - [
       "Fold the caterpillar",
-      "Fold the strip in the middle with the eyes on the outside. The fold is the back and points up. Then fold both ends out along their lines so they lie on the table. Run a finger along each fold.",
+      "Fold the strip in the middle with the eyes on the outside and the stiffeners inside. The fold is the back and points up. Then fold both ends out along their lines so they lie on the table. Run a finger along each fold. Finally, bend the antennae up.",
     ]
   - [
       "Set up the lane",
@@ -51,7 +56,7 @@ construction:
     ]
   - [
       "Raise the back",
-      "Look from the front at table height. Press the head to the table with your fingers. With the other hand, raise the back from line 2 to line 7. Do not push or pull the free end.",
+      "Look from the front at table height. With your fingers, press the head to the table just in front of the antennae. With the other hand, raise the back from line 2 to line 7. Do not push or pull the free end.",
     ]
   - [
       "Switch ends",
@@ -59,8 +64,8 @@ construction:
     ]
   - [
       "Lower the back",
-      "Hold the tail and slowly lower the back to line 2. That is one step. Before the next step, move your fingers back to the head. After the third step, press the tail and let go of the back. With your free hand, put the zero of the ruler at the edge of the tape and measure where the tail begins.",
+      "Hold the tail and slowly lower the back to line 2. The head creeps forward and your fingers go with it. That is one step. Before the next step, move your fingers back to the head. After the third step, press the tail and let go of the back. With your free hand, put the zero of the ruler at the edge of the tape and measure where the tail begins.",
     ]
 checks:
-  - ["The body sags", "Flatten both halves with your hand. Lower the back more slowly."]
+  - ["The body sags", "Glue down any stiffener that has come loose. Flatten both halves with your hand."]
   - ["An end sticks up", "Fold it further out along its line until all of it lies on the table."]

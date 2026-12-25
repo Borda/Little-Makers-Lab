@@ -1,26 +1,27 @@
 title: Střecha jako stan
 question: 🔮 Odhadni – Kam se dostane míček z důlku, když snížíš jeden roh střechy?
 materials:
-  - item: 🧵 Pružná látka z trička 22 × 22 cm
+  - item: 🧵 Pružná látka z trička 24 × 24 cm
   - item: 🧻 4 ruličky od toaletního papíru (10 cm)
-  - item: 📄 Papír A4 a 🟨 páska
+  - item: 📦 Karton 28 × 28 cm a tenký 8 × 8 cm
+  - item: 📄 Papír A5, ➰ 4 gumičky a 🟨 páska
 tools:
   - item: ⚽ Pěnový míček
     detail: průměr 5 cm
   - item: 📏 Pravítko a 🖊️ fix
-  - item: ✂️ Nůžky pro dospělého
+  - item: ✂️ Nůžky
 steps:
-  - Na papír narýsuj čtverec 18 × 18 cm. K jeho rohům přilep zvenku ruličky.
-  - 🧑 Dospělý přidrží látku. Přilep její rohy nahoru k ruličkám. Uprostřed nech mělký důlek. Zapiš tip.
+  - Na podklad narýsuj čtverec 18 × 18 cm. Zvenku k jeho rohům postav ruličky se zářezy na držáky.
+  - Do rohů látky zabal papírové kuličky a zavěs je do zářezů. Uprostřed nech mělký důlek. Zapiš tip.
   - Polož míček na tečku a pusť ho. ⏳ Pomalu počítej do 5. Změř, jak daleko je jeho střed od tečky.
-  - Sundej míček. Přilep jeden roh o 3 cm níž a měř znovu. Pak zkus 6 cm. ✅ Pokaždé zapiš, kam dojel.
+  - Sundej míček. Otoč ruličku a zavěs roh do zářezu 3. Měř znovu. Pak zkus zářez 6. ✅ Pokaždé zapiš, kam dojel.
 rows: [Snížení rohu, Můj tip, Od tečky (cm)]
 variants: [0 cm, 3 cm, 6 cm]
 reason: Nižší roh stáhne látku s sebou. Nejnižší místo se tak posune ze středu k němu a míček se kutálí tam. Vyšel ti tip? Po dešti najdi venku plachtu. Kde na ní stojí voda?
-help: Předem vystřihněte čtverec z trička. Vyberte rovný stůl. Při lepení přidržte látku. Když se rulička pohne, pokus zastavte.
+help: Předem vystřihněte podklad a čtverec z trička. Vyberte rovný stůl. Když se rulička nakloní, pokus zastavte.
 challenges:
-  child: Vrať roh nahoru a sniž o 3 cm jiný. Dojede míček stejně daleko?
-  teen: Sniž o 3 cm dva sousední rohy. Tipni směr a ověř ho. Míček chytej.
+  child: Prohoď dvě ruličky a sniž o 3 cm jiný roh. Dojede míček stejně daleko?
+  teen: Sousední ruličce přidej zářez 4 cm. Sniž oba rohy o 3 cm. Tipni směr a ověř ho. Míček chytej.
 easier: Zkus jen 0 a 6 cm. Mladší pomocník pouští míček.
 next: Míček našel cestu dolů. Při jakém sklonu steče z plachty voda?
 how: 🛠️ Napni střechu
@@ -31,38 +32,39 @@ gap: Rozteč úchytů
 construction:
   - [
       "Narýsuj čtverec",
-      "Polož papír naležato. Na dolním i horním okraji odměř 18 cm zleva. Na levém i pravém okraji odměř 18 cm zdola. Protější značky spoj čarou. Papír přilep na rovný stůl, dál od kraje.",
+      "Od každého okraje podkladu odměř na dvou místech 5 cm. Značky spoj čarou přes celý podklad. Uprostřed vznikne čtverec 18 × 18 cm. Podklad přilep na rovný stůl, dál od kraje.",
     ]
   - [
-      "Označ jednu ruličku a postav všechny",
-      "Na jedné ruličce udělej fixem čárky 3 cm a 6 cm pod horním okrajem, jednu pod druhou. Ke každému rohu čtverce postav zvenku jednu ruličku. Vyber si, který roh budeš snižovat. Tam dej ruličku s čárkami a otoč je ke středu. Každou dole přilep dvěma kousky pásky.",
+      "Vystřihni zářezy",
+      "Do tří ruliček vystřihni shora zářez široký 5 mm a hluboký 1 cm. Střihni dvakrát vedle sebe, proužek ohni ven a odstřihni. Čtvrtá rulička má tři zářezy hluboké 1, 4 a 7 cm, asi 4 cm od sebe. Napiš pod ně 0, 3 a 6.",
     ]
   - [
-      "Připrav látku",
-      "Přelož látku dvakrát napůl a rozlož ji. Kde se přehyby kříží, udělej tečku. Od každé špičky odměř 25 mm směrem k tečce a nakresli tam čáru napříč.",
+      "Postav ruličky",
+      "Zvenku ke každému rohu čtverce postav ruličku tak, aby se ho dotýkala, a obkresli ji. Vystřihni 4 držáky a jejich konce ohni nahoru. Přilep je do kruhů. Jeden jazýček je blíž ke středu čtverce, druhý dál. Trochu je roztáhni, ať ruličku drží. Nasaď ruličky, zářezem 1 cm ke středu. Tu s čísly dej k rohu, který budeš snižovat.",
     ]
   - [
-      "Přilep rohy",
-      "🧑 Dospělý přidrží látku. Ohni špičku na čáře dolů. Ohyb přilož k hornímu okraji ruličky a špičku přelep páskou. Konce pásky přitiskni kolem ruličky. Začni dvěma protějšími rohy, pak přilep zbylé dva.",
+      "Označ látku",
+      "Přelož látku dvakrát napůl a rozlož ji. Kde se přehyby kříží, udělej tečku. Od každé špičky odměř 4 cm směrem k tečce a nakresli tam čáru napříč.",
     ]
   - [
-      "Zkontroluj důlek",
-      "Dřepni si, ať máš oči ve výšce střechy. Prostředek látky má viset asi 2 cm pod okraji ruliček. Visí víc? Odlep jeden roh a látku trochu přitáhni. Visí míň? Trochu ji povol.",
+      "Zabal kuličky",
+      "Roztrhni papír na 4 díly a každý zmačkej do pevné kuličky. Polož kuličku mezi špičku a čáru a zabal ji do látky. Přesně na čáře omotej látku třikrát gumičkou. ✅ Zatáhni za kuličku, drží.",
+    ]
+  - [
+      "Zavěs střechu",
+      "Spusť kuličku do ruličky a látku zasuň do zářezu až na dno. Tak zavěs všechny rohy. Dřepni si. Prostředek látky má viset asi 3 cm pod okraji ruliček. Visí víc? Posuň dvě protější gumičky trochu k tečce. Visí míň? Posuň je ke špičkám.",
     ]
   - [
       "Změř míček",
-      "Polož míček na tečku a pusť ho. ⏳ Pomalu počítej do 5. Podrž pravítko nad látkou vedle míčku a nulu dej k tečce. Dívej se shora. Které číslo je u středu míčku? Zapiš ho. Zůstal na tečce? Zapiš 0.",
+      "Polož míček na tečku a pusť ho. ⏳ Pomalu počítej do 5. Podrž pravítko nad látkou vedle míčku a nulu dej k tečce. Dívej se shora. Které číslo je u středu míčku? Zapiš ho. Zakrývá míček tečku? Dej nulu ke středu míčku. Pravítko drž a druhou rukou míček sundej. Zapiš číslo u tečky.",
     ]
   - [
       "Sniž roh",
-      "Sundej míček. Odlep roh od ruličky s čárkami. Ohyb přilož k čárce 3 cm a špičku znovu přelep. Změř míček. Pak stejně posuň roh k čárce 6 cm. Ostatní rohy nech nahoře.",
+      "Sundej míček. Vyndej roh z ruličky s čísly. Otoč ji zářezem 3 ke středu. Kuličku spusť dovnitř a látku zasuň až na dno zářezu. Změř míček. Pak stejně zkus zářez 6. Ostatní rohy nech na místě.",
     ]
 checks:
   - [
       Míček při 6 cm zůstal na tečce,
-      "Důlek je moc hluboký. Vrať roh nahoru, látku trochu přitáhni a měř znovu od 0 cm.",
+      "Důlek je moc hluboký. Vrať roh nahoru, gumičky posuň trochu k tečce a měř znovu od 0 cm.",
     ]
-  - [
-      Rulička se naklání,
-      "Zastav a sundej míček. Postav ruličku zpátky k rohu čtverce a dole ji přilep dalším kouskem pásky.",
-    ]
+  - [Rulička se naklání, "Zastav a sundej míček. Zvedni ruličku, jazýčky držáku ohni víc od sebe a nasaď ji zpátky."]

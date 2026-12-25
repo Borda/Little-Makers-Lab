@@ -1,29 +1,29 @@
 title: Naviják studny
 craft_link: Šablona
-craft_title: Měřítko a klika
-craft_hint: Vystřihni měřítko po obrysu. Kotouč s klikou nejdřív nalep na tenký karton. Přerušovaná čára je ohyb. Na tlustou osu dole odlep šňůru, naviň na tužku pruh vlnitého kartonu, přelep ho a šňůru přilep na něj.
+craft_title: Měřítko a kolo
+craft_hint: Vystřihni měřítko po obrysu. Kolo a oba proužky nejdřív nalep na vlnitý karton. Na tlustou osu dole odlep šňůru, naviň na tužku pruh vlnitého kartonu, přelep ho a šňůru přilep na něj.
 question: 🔮 Odhadni – Kolik otáček vytáhne vědro z hloubky 12 cm?
 materials:
   - item: 📦 Krabice bez víka
-    detail: 26 × 14 × 10 cm
+    detail: 26 × 12 × 10 cm
   - item: 🧶 Provázky
     detail: 8 a 30 cm
   - item: 🥛 Papírový kelímek
     detail: vysoký 4 cm
-  - item: 📄 Šablona, 📦 tenký karton
-    detail: A5
+  - item: 📄 Šablona, 📦 vlnitý karton
+    detail: 30 × 30 cm
 tools:
-  - item: ✏️ Kulatá tužka
+  - item: ✏️ Šestihranná tužka
     detail: 17 cm
     alternative: pastelka
   - item: 📏 Pravítko a ✂️ nůžky
-  - item: 🟨 Páska a 🟩 lepidlo
+  - item: 🟨 Páska, 🟩 lepidlo a 🧷 kolíček
   - item: 🪛 Šídlo pro dospělého
 steps:
-  - Vystřihni díly ze šablony. 🧑 Dospělý udělá dírky do boků krabice a do kotouče.
-  - Prostrč tužku krabicí i kotoučem. Přelep kotouč k tužce. Dovnitř postav měřítko.
+  - Vystřihni a slep dvojité kolo. Na krabici přilep střechu. 🧑 Dospělý udělá dírky do jejích boků a do kola.
+  - Prostrč tužku kolem i krabicí. Zajisti ji stočenými proužky a páskou. Dovnitř postav měřítko.
   - Z kelímku udělej vědro. Přilep mu ucho a přivaž šňůru. Její konec přilep k tužce.
-  - Nastav okraj vědra 4 cm pod modrou čáru. Tipni otáčky. Prsty a vlasy drž dál od osy. Toč, až okraj dojede k čáře. Kolikrát se klika otočila? Zapiš. Zkus i 8 a 12 cm.
+  - Nastav okraj vědra 4 cm pod modrou čáru. Nahoru na kolo cvakni kolíček. Tipni otáčky. Toč, až okraj dojede k čáře. Kolikrát se kolo otočilo? Zapiš. Zkus i 8 a 12 cm.
 rows: [Hloubka, Můj tip, Otáčky]
 variants: [4 cm, 8 cm, 12 cm]
 reason: Každá otáčka obtočí šňůru jednou kolem tužky, a tak vytáhne vědro asi o stejný kus. Proto z větší hloubky točíš víckrát. Vyšel ti tip? Najdi doma něco, co se navíjí.
@@ -41,19 +41,19 @@ gap: Nejhlubší start
 construction:
   - [
       "Vystřihni díly",
-      "Nalep kotouč a kliku ze šablony na tenký karton. Vystřihni je i s kartonem. Měřítko vystřihni jen z papíru. 💡 Bez tiskárny obkresli misku širokou 9 cm. Klika má 3 × 4,5 cm, ohni ji 1,5 cm od kraje. Čáry na papíru jsou 17, 13, 9 a 5 cm ode dna.",
+      "Nalep kolo a dva proužky ze šablony na vlnitý karton a vystřihni je. Kolo obkresli a vystřihni ještě jednou. Střecha má 18 × 12 cm. Uprostřed ji ohni podél žlábků, 2 cm od krajů nakresli čáry. Měřítko nech z papíru. 💡 Bez tiskárny obkresli misku širokou 9 cm. Proužky mají 1 × 6 cm. Čáry na měřítku jsou 17, 13, 9 a 5 cm ode dna.",
+    ]
+  - [
+      "Slep kolo a přilep střechu",
+      "Slep obě kola na sebe, barvy ven. Nech je ⏳ 10 minut schnout pod knihou. Krabici zatím postav na výšku, otvorem k sobě. Nasaď střechu čárami dolů. Čáry leží na bližší a vzdálenější hraně krabice. Každý roh přelep páskou ke stěně. Drží střecha?",
     ]
   - [
       "Nech si udělat dírky",
-      "Postav krabici na výšku, otvorem k sobě. Na obou bocích označ uprostřed bod 22 cm nad stolem. 🧑 Dospělý v obou bodech udělá dírku širokou 1 cm. Do středu kotouče udělá menší, aby v ní tužka držela.",
+      "Tužka musí být aspoň o 5 cm delší, než je krabice široká. Na obou bocích označ uprostřed bod 22 cm nad stolem. 🧑 Dospělý v obou bodech udělá šídlem dírku a tužkou ji rozšíří na 1 cm. Střed kola propíchne skrz obě vrstvy. Tahle dírka je menší, aby v ní tužka držela.",
     ]
   - [
-      "Přilep kliku",
-      "Ohni kliku podle přerušované čáry. Kratší část polož na vyznačené místo na kotouči a přelep ji páskou. Delší část trčí ven jako polička.",
-    ]
-  - [
-      "Nasaď kotouč na tužku",
-      "Prostrč tužku oběma dírkami v krabici. Na tupý konec nasaď kotouč, klikou ven. Tužka z něj kouká 1 cm. Přelep ji ke kotouči čtyřmi pásky do hvězdy. Druhý konec tužky u krabice obtoč páskou, ať nevyjede. Točí se tužka s kotoučem?",
+      "Nasaď kolo a prostrč tužku",
+      "Drž kolo blízko středu. Z barevné strany do něj zatlač tužku špičkou napřed, až na té straně kouká jen 1 cm. Přelep ji ke kolu čtyřmi pásky do hvězdy. Hned za kolem naviň na tužku proužek a přelep ho. Prostrč tužku zprava oběma dírkami. Vlevo venku naviň a přelep druhý proužek, kousek od stěny. Točí se tužka s kolem volně?",
     ]
   - [
       "Udělej z kelímku vědro",
@@ -65,11 +65,11 @@ construction:
     ]
   - [
       "Nastav start a toč",
-      "Dívej se rovně na okraj vědra. Toč klikou po směru hodin, až dojede k čáře 4. Kliku drž. Nahoru na kotouč nalep praporek z pásky. Druhou rukou drž krabici. Dívej se na kotouč a toč dál, až okraj dojede k modré čáře. Prsty nech dál od šňůry. Praporek nahoře znamená celou otáčku. Zastavíš dřív? Připiš čtvrt, půl nebo tři čtvrtě.",
+      "Dívej se rovně na okraj vědra. Toč kolem po směru hodin při pohledu na jeho barvy, až okraj dojede k čáře 4. Kolo drž a nahoru na něj cvakni kolíček. To je klika. Druhou rukou drž krabici. Toč za kolíček dál, až okraj dojede k modré čáře. Prsty nech dál od šňůry. Kolíček zase nahoře znamená celou otáčku. Zastavíš dřív? Připiš čtvrt, půl nebo tři čtvrtě. Před dalším startem kolíček přecvakni.",
     ]
 checks:
-  - ["Klika se točí, vědro stojí", "Přilep šňůru znovu a obtoč pásku kolem celé tužky. Klouže kotouč? Přelep i ten."]
+  - ["Kolo se točí, vědro stojí", "Přilep šňůru znovu a obtoč pásku kolem celé tužky. Klouže kolo? Přelep i to."]
   - [
       "Šňůra se kříží",
-      "Odviň ji až na start a kliku drž. Srovnej ji doprostřed. Toč pomalu, ať leží závit vedle závitu.",
+      "Odviň ji až na start a kolo drž. Srovnej ji doprostřed. Toč pomalu, ať leží závit vedle závitu.",
     ]

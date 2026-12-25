@@ -1,24 +1,46 @@
-# 🖐️ Hydraulic arm
+# 🖐️ Hydraulic hand
 
-Use water to close a paper hand around a ball and open it again. The thumb sits on plunger B and the palm with four fingers is glued to a fixed box. The child predicts with an arrow where the other plunger goes for three moves: press A, pull A, push B in. Keep the barrels, tray, box and ball the same. The [hydraulic lift](../hydraulic-lift/) uses the same syringes to measure how far a platform rises. Here the child finds which moves close the hand and which open it, and that pushing B drives A out.
+Use water to swing the thumb of a paper hand against a ball and to open it again. The hand sits on a stuffed toothpaste box. Its thumb turns on a hinge at the side of the box and plunger B drives it. The child predicts with an arrow where the other plunger goes for three moves: press A, pull A, push B in. Keep the barrels, base, box and ball the same. The [hydraulic lift](../hydraulic-lift/) uses the same syringes to measure how far a platform rises. The [mechanical hand](../mechanical-hand/) bends four fingers with strings to ask what a thumb adds. Here one thumb moves, water carries the push, and the child finds which moves close the hand, which open it and that pushing B drives A out.
+
+## 🏗️ Construction
+
+- **Base.** One 18 × 13 cm piece of corrugated board carries hand, thumb and syringe B, so the finished toy lifts in one piece. Plastic tape covers its underside and left edge. Both joints of the tube lie beyond that edge, so a drip falls on the tray.
+- **Hand.** The closed carton is stuffed with paper, which backs the side wall that the ball presses on.
+- **Thumb.** One folded strip with a lid forms a closed box, 2.6 cm tall. A single fold of the same height, covered with plastic tape, is the hinge. The tall hinge replaces the split pin considered first: nothing has to be pierced, and the push stays at the height of the ball instead of tilting a flat lever.
+- **Rail.** The end of plunger B slides from above into a folded rail on the back wall. It pushes the wall forwards and its lips draw the wall back, so the thumb follows in both directions without adhesive on the plunger. B lifts out for emptying and drying.
+- **Mount.** The wings of B sit between two glued pieces of board. These carry the thrust. The two tapes only keep the barrel down.
+- **Syringe A** lies loose in the tray like a remote control. Hold its barrel, not the tube.
+
+These are design reasons. Nobody has measured strength or wear.
+
+Allow 65–125 minutes. An earlier desk estimate was shorter: parts 11, hand 7, thumb 8, rail and hinge 7, filling and joining 10, mounting B 5, trial 7. This is an estimate, not a timed build. The adult cuts two rectangles of board and checks two joints, about 6 minutes. A child of 7 does the remaining cutting in card, the folds and the glue. The single cut through board, 4 cm long, is the hardest one.
+
+A family without a printer draws the parts from the sizes in the steps. A different carton works when it is about 5 cm wide and at least 3 cm high. Move the whole syringe until the gap is 4 cm, so its length does not matter. The rail is 27 mm wide inside for a plunger end of up to 23 mm. Widen it for a larger one.
+
+The `easier` line keeps the simple version: the hand and its thumb, closed with a finger.
 
 ## 📚 Sources and setup
 
-- Water displaced by one plunger advances the other. The tabletop hand adapts the paired-syringe exercise by holding one barrel opposite a fixed box. [TeachEngineering fluid forces activity](https://www.teachengineering.org/activities/rice-3008-fluid-forces-bridges-hydraulic-systems-activity), [OpenStax on hydraulics](https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics)
-- The child primes the syringes over a dry indoor tray, as in the hydraulic lift, and an adult checks both joints. Use only clean needle-free oral dispensers, snug tubing and cold water. Fill A, purge the tube, refill to 10 ml with the tube end under water and stop at 6 ml. Seat plunger B fully and join it under water. Wipe everything dry before taping. Keep fingers out of the gap. Stop if a joint shifts, a plunger sticks or water escapes. [TeachEngineering syringe and tubing fit](https://www.teachengineering.org/activities/viewmaterials/wpi_hydraulic_arm_challenge), [Czech State Health Institute on home injury prevention](https://szu.gov.cz/publikace-szu/zdravotne-vychovne-materialy/publikace-tematicky/prevence-urazu/)
-- The family can borrow the same two 10 ml oral dispensers and suitable tubing as for the lift. The built-in supplies are reused cardboard, card, paper, tape, glue and tap water. Estimated cost is below CZK 10 using borrowed equipment. No supplies were purchased. An example compatible size to check against the actual tips was listed at CZK 19 per metre.
+- Water displaced by one plunger advances the other. The tabletop hand adapts the paired-syringe exercise by letting one plunger turn a hinged thumb. [TeachEngineering fluid forces activity](https://www.teachengineering.org/activities/rice-3008-fluid-forces-bridges-hydraulic-systems-activity), [OpenStax on hydraulics](https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics)
+- The child primes the syringes over a dry indoor tray, as in the hydraulic lift, and an adult checks both joints. Use only clean needle-free oral dispensers, snug tubing and cold water. Fill A, purge the tube, refill to 10 ml with the tube end under water and stop at 6 ml. Seat plunger B fully and join it under water. Wipe everything dry before gluing and taping. Keep fingers out of the gap and the hinge. After play empty the syringes over a sink and dry them apart from the hand. Stop if a joint shifts, a plunger sticks or water escapes. [TeachEngineering syringe and tubing fit](https://www.teachengineering.org/activities/viewmaterials/wpi_hydraulic_arm_challenge), [Czech State Health Institute on home injury prevention](https://szu.gov.cz/publikace-szu/zdravotne-vychovne-materialy/publikace-tematicky/prevence-urazu/)
+- The family can borrow the same two 10 ml oral dispensers and suitable tubing as for the lift. The built-in supplies are a reused parcel box and toothpaste carton, card, paper, plastic tape, glue and tap water. Estimated cost is below CZK 20 using borrowed equipment. No supplies were purchased. An example compatible size to check against the actual tips was listed at CZK 19 per metre.
 
 ## 📐 Geometry
 
-`make model hydraulic-hand` checks a 24.00 cm hose with 0.60 cm of overlap at each tip and 0.58 cm of clearance to the tray's left inside edge. The opening shows the hand at rest, so it does not give away the result.
+`make model hydraulic-hand` checks a 24.01 cm hose with 0.60 cm of overlap at each tip and 3.05 cm of clearance to the tray's left inside edge. The opening shows the hand at rest, so it does not give away the result.
 
-| Position            | Gap (cm) | Travel of B (cm) | Reading on A (ml) |
-| ------------------- | -------: | ---------------: | ----------------: |
-| At rest or A pulled |     3.00 |             0.00 |              6.00 |
-| Holding a 2 cm ball |     2.00 |             1.00 |              4.23 |
-| Holding a 1 cm ball |     1.00 |             2.00 |              2.47 |
+| Position            | Gap at the thumb tip (cm) | Turn of the thumb (°) | Travel of B (cm) | Reading on A (ml) |
+| ------------------- | ------------------------: | --------------------: | ---------------: | ----------------: |
+| At rest             |                      4.00 |                   0.0 |             0.00 |              6.00 |
+| Holding a 2 cm ball |                      2.27 |                  15.9 |             0.98 |              4.27 |
+| Holding a 1 cm ball |                      1.16 |                  25.3 |             1.27 |              3.76 |
+| Holding a 3 cm ball |                      3.29 |                   6.8 |             0.47 |              5.17 |
 
-The model uses a 15 mm bore, a 9 × 6 × 3.2 cm box and 0.4 mm card. The readings change with the real bore and with a ball that squashes. The hand (60 × 115 mm) matches the box lid and the thumb (20 × 55 mm) matches the plunger end, so the sheet cannot be enlarged. The thumb tail lies above the shaft and clears the barrel. Seal grip, friction, the taped thumb and operation by a child need a bench trial.
+After A is pulled back to 6 ml the lips of the rail open the tip to at least 3.93 cm. The ball lies 6 cm from the hinge, so the gap there is smaller than at the tip.
+
+The model uses a 15 mm bore, a 17 × 5 × 3.6 cm carton, 3 mm board and 0.4 mm card. Plunger B pushes 2.8 cm from the hinge. The rail leaves 0.13 cm beside the plunger end in the tightest position and 0.02 cm behind it, so a stiffer or thicker card has to flex a little. The readings change with the real bore, the place of the ball and a ball that squashes. The two balls of the older challenge differ by about 1.4 ml, several lines on a 10 ml scale. The sheet cannot be enlarged, because the rail matches the plunger end and the lever matches the travel.
+
+Only geometry has been checked. Seal grip, friction, the taped hinge, wear of the rail and operation by a child need a bench trial.
 
 ## 🔬 Checked science
 
@@ -29,6 +51,7 @@ The model uses a 15 mm bore, a 9 × 6 × 3.2 cm box and 0.4 mm card. The reading
 
 ## 📝 Changelog
 
+- **v5.0** — Give *Hydraulic arm* a thumb that turns on a hinge. Plunger B slides into a folded rail on the thumb and moves it both ways. Put the paper hand on a stuffed toothpaste box and a taped board base, hold the wings of B between two pieces of board and leave A loose as a remote control. Start from a 4 cm gap. Redraw the pictures and the template and set the time to 65–125 minutes.
 - **v4.0** — Add a simpler start and a link to *Air or water drive*. Set the suggested age to 7–12 instead of 8–12. Set the time to 40 minutes instead of 30. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Fingers and parcel* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Hydraulic arm* and revise the construction steps.

@@ -1,38 +1,48 @@
 <svg width="170mm" height="215mm" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 215" stroke-linecap="round" stroke-linejoin="round">
-  <title>One side, one mirror panel, one arrow card and a test square at full size</title>
-  <rect x="3" y="2.5" width="50" height="210" rx="0" fill="none" stroke="#153449" stroke-width="0.45"/>
-  <path d="M3 2.5L53 52.5M3 162.5L53 212.5" fill="none" stroke="#1C62A4" stroke-width="0.9"/>
-  <text data-role="count" x="28" y="118" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">2×</text>
-  <g data-role="dimension">
-    <path d="M57 2.5L57 212.5M55.5 2.5L58.5 2.5M55.5 212.5L58.5 212.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="64" y="107.5" transform="rotate(-90 64 107.5)" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">21 cm</text>
+  <title>Two paper strips for the head and the foot of the carton and a test square at full size</title>
+  <g transform="translate(73 2.5) rotate(90)">
+    <rect x="0" y="0" width="210" height="70" rx="0" fill="none" stroke="#153449" stroke-width="0.45"/>
+    <path d="M11.0 63.3L63.3 11.0L59.0 6.7L6.7 59.0Z" fill="none" stroke="#153449" stroke-width="0.45"/>
+    <path d="M199.0 63.3L146.7 11.0L151.0 6.7L203.3 59.0Z" fill="none" stroke="#153449" stroke-width="0.45"/>
+    <rect x="80" y="10" width="50" height="50" rx="0" fill="none" stroke="#153449" stroke-width="0.45"/>
+    <path d="M70.00 0.00L70.00 3.09M70.00 5.15L70.00 8.24M70.00 10.29L70.00 13.38M70.00 15.44L70.00 18.53M70.00 20.59L70.00 23.68M70.00 25.74L70.00 28.82M70.00 30.88L70.00 33.97M70.00 36.03L70.00 39.12M70.00 41.18L70.00 44.26M70.00 46.32L70.00 49.41M70.00 51.47L70.00 54.56M70.00 56.62L70.00 59.71M70.00 61.76L70.00 64.85M70.00 66.91L70.00 70.00" fill="none" stroke="#8F4A26" stroke-width="0.45" stroke-linecap="butt"/>
+    <path d="M140.00 0.00L140.00 3.09M140.00 5.15L140.00 8.24M140.00 10.29L140.00 13.38M140.00 15.44L140.00 18.53M140.00 20.59L140.00 23.68M140.00 25.74L140.00 28.82M140.00 30.88L140.00 33.97M140.00 36.03L140.00 39.12M140.00 41.18L140.00 44.26M140.00 46.32L140.00 49.41M140.00 51.47L140.00 54.56M140.00 56.62L140.00 59.71M140.00 61.76L140.00 64.85M140.00 66.91L140.00 70.00" fill="none" stroke="#8F4A26" stroke-width="0.45" stroke-linecap="butt"/>
+    <path d="M105 42L105 19M100.5 25.6L105 19L109.5 25.6" fill="none" stroke="#153449" stroke-width="3"/>
+    <g data-role="dimension">
+    <path d="M80 54L130 54M80 52.5L80 55.5M130 52.5L130 55.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="105" y="51.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">5 cm</text>
+    </g>
   </g>
-  <g data-role="dimension">
-    <path d="M3 80L53 80M3 78.5L3 81.5M53 78.5L53 81.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="28" y="77" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">5 cm</text>
-  </g>
-  <rect x="70" y="2.5" width="70" height="70" rx="0" fill="none" stroke="#153449" stroke-width="0.45"/>
-  <g data-role="dimension">
-    <path d="M70 62L140 62M70 60.5L70 63.5M140 60.5L140 63.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="105" y="59" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">7 cm</text>
-  </g>
-  <text data-role="count" x="105" y="46" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">2×</text>
-  <g data-symbol="supplies/mirror" transform="translate(105 24) scale(0.38 0.38)">
+  <g transform="translate(152 2.5) rotate(90)">
+    <rect x="0" y="0" width="210" height="70" rx="0" fill="none" stroke="#153449" stroke-width="0.45"/>
+    <path d="M59.0 63.3L6.7 11.0L11.0 6.7L63.3 59.0Z" fill="none" stroke="#153449" stroke-width="0.45"/>
+    <path d="M151.0 63.3L203.3 11.0L199.0 6.7L146.7 59.0Z" fill="none" stroke="#153449" stroke-width="0.45"/>
+    <rect x="80" y="10" width="50" height="50" rx="0" fill="none" stroke="#153449" stroke-width="0.45"/>
+    <path d="M70.00 0.00L70.00 3.09M70.00 5.15L70.00 8.24M70.00 10.29L70.00 13.38M70.00 15.44L70.00 18.53M70.00 20.59L70.00 23.68M70.00 25.74L70.00 28.82M70.00 30.88L70.00 33.97M70.00 36.03L70.00 39.12M70.00 41.18L70.00 44.26M70.00 46.32L70.00 49.41M70.00 51.47L70.00 54.56M70.00 56.62L70.00 59.71M70.00 61.76L70.00 64.85M70.00 66.91L70.00 70.00" fill="none" stroke="#8F4A26" stroke-width="0.45" stroke-linecap="butt"/>
+    <path d="M140.00 0.00L140.00 3.09M140.00 5.15L140.00 8.24M140.00 10.29L140.00 13.38M140.00 15.44L140.00 18.53M140.00 20.59L140.00 23.68M140.00 25.74L140.00 28.82M140.00 30.88L140.00 33.97M140.00 36.03L140.00 39.12M140.00 41.18L140.00 44.26M140.00 46.32L140.00 49.41M140.00 51.47L140.00 54.56M140.00 56.62L140.00 59.71M140.00 61.76L140.00 64.85M140.00 66.91L140.00 70.00" fill="none" stroke="#8F4A26" stroke-width="0.45" stroke-linecap="butt"/>
+    <g data-symbol="sections/observe" transform="translate(105 30) scale(0.4 0.4)">
 <g transform="translate(-32 -32)">
-<rect x="10" y="4" width="44" height="56" rx="7" fill="#F57D66" stroke="#9C2F22" stroke-width="1.7"/>
-<path d="M53.1 14V53A6 6 0 0 1 47 59.1H17Q14 59.1 12.4 57H45Q50.5 57 50.5 51V22Q50.5 17 53.1 14Z" fill="#D95B46"/>
-<path d="M13.5 15V12Q13.5 7.5 18 7.5H22" fill="none" stroke="#FF9C8C" stroke-width="2" stroke-linecap="round"/>
-<rect x="17" y="11" width="30" height="42" rx="3" fill="#BFE3F7" stroke="#4A6273" stroke-width="1.7"/>
-<path d="M18 31.5L37.5 12H44Q45.3 12 45.8 13L18 40.8Z" fill="#FFFFFF"/>
-<path d="M18 46L46 18V22L18 50Z" fill="#FFFFFF"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="#F4F8FA"/>
+<path d="M61 35Q33 71 3 35Q33 61 61 35Z" fill="#D3E0E7"/>
+<path d="M3 35Q31 -3 61 35Q33 71 3 35Z" fill="none" stroke="#4A6273" stroke-width="1.7"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="#45B8AC"/>
+<path d="M47 34.5A15 15 0 0 1 21.4 45.1Q39 48 47 34.5Z" fill="#2E968B"/>
+<path d="M17 34.5A15 15 0 0 1 47 34.5A15 15 0 0 1 17 34.5Z" fill="none" stroke="#0B5A55" stroke-width="1.7"/>
+<ellipse cx="32" cy="34.5" rx="7.4" ry="7.4" fill="#153449"/>
+<ellipse cx="28" cy="29.6" rx="3.3" ry="3.3" fill="#FFFFFF"/>
+<path d="M32 9V4M14.5 14.5L11 10M49.5 14.5L53 10" fill="none" stroke="#0B5A55" stroke-width="3"/>
 </g>
-<!-- end supplies/mirror -->
+</g>
+<!-- end sections/observe -->
+    </g>
+    <g data-role="dimension">
+    <path d="M80 54L130 54M80 52.5L80 55.5M130 52.5L130 55.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text data-role="measure" x="105" y="51.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">5 cm</text>
+    </g>
   </g>
-  <rect x="70" y="78" width="80" height="80" rx="0" fill="none" stroke="#153449" stroke-width="0.45"/>
-  <path d="M82 110H107V94L140 118L107 142V126H82Z" fill="#153449"/>
-  <rect x="70" y="162.5" width="50" height="50" rx="0" fill="none" stroke="#153449" stroke-width="0.45"/>
   <g data-role="dimension">
-    <path d="M70 196L120 196M70 194.5L70 197.5M120 194.5L120 197.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
-    <text data-role="measure" x="95" y="192.5" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">5 cm</text>
+    <path d="M156 2.5L156 72.5M154.5 2.5L157.5 2.5M154.5 72.5L157.5 72.5" fill="none" stroke="#1C62A4" stroke-width="0.5"/>
+    <text transform="rotate(-90 163 40)" data-role="measure" x="163" y="40" text-anchor="middle" fill="#1C62A4" font-family="Noto Sans, sans-serif" font-weight="bold" font-size="6">7 cm</text>
   </g>
 </svg>

@@ -30,9 +30,17 @@ second_20ml:
   tape_heights: [10.05, 15.2]
 support: [16, 8, 16]
 tray: [28, 19]
-platform: [4, 4, 0.15]
-# Height, width of the front flap, width of the taped flap and thickness of the folded card tower.
-tower: [22, 3, 3, 0.05]
+# A strip 4 cm wide folded into a cab. Its first and last panels make a double floor, the platform.
+# The slot (width, depth) opens at the far edge of the lower floor and the glue covers a strip at the near edge.
+cab: { floor: 4, height: 6, card: 0.05, slot: [1.5, 2.5], glue: 1 }
+# Width and height of the card passenger and the length of its folded foot.
+passenger: [2.5, 5, 1]
+# One card, 11 cm wide. Panels from the left: left wall, part behind the cab, strip for the floors, right wall.
+# The cut across the first two panels rests on the top edge of the box. The part below it is glued to the side.
+tower: { panels: [2, 4, 3, 2], height: 26, eaves: 23, cut: 15, setback: 2, card: 0.05 }
+# A bag of rice in the box against a gentle push on A, which lands in front of the base. The push is assumed.
+ballast_kg: 0.5
+push_n: 10
 # A after the hose is full, then A at the ground floor for either B.
 primed_ml: 7
 start_ml: 6
