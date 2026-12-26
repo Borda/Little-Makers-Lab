@@ -1,8 +1,8 @@
-version: v3.0
+version: v3.1
 model: rebound-energy
 views:
-  preview: { position: [-35, -240, 66], target: [0, 0, 50], scale: 190, size: [1440, 850] }
-  lab: { position: [-18, -240, 58], target: [0, 0, 50], scale: 215, size: [1440, 760] }
+  preview: { position: [-15, -240, 50], target: [3, 0, 34], scale: 131, size: [1440, 850] }
+  lab: { position: [-15, -240, 50], target: [3, 0, 34], scale: 148, size: [1440, 760] }
 minutes: 20
 age: 7–12
 next: flour-craters

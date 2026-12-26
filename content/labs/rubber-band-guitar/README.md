@@ -84,6 +84,7 @@ The comparison is between two whole instruments. Besides the body, the can's cle
 
 ## 📝 Changelog
 
+- **v5.1** — Bow the floor of the box down under the pull of the bands in the second fault picture.
 - **v5.0** — Tape the finished box to a guitar cut from corrugated card, with a braced neck and a head. Add two building steps, print the time as a range and make the bare box the simpler start. Set the time to 25–55 minutes.
 - **v4.0** — Add a simpler start and a link to *Water xylophone*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Rubber band guitar* and revise the trial instructions.

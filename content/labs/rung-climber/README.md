@@ -24,6 +24,7 @@ A catch tip hangs 0.40 cm below the card. That is lower than the middle of a 0.6
 
 ## 📝 Changelog
 
+- **v5.1** — Rest the lowered catch behind a rung in the comparison.
 - **v5.0** — Turn the two plain cards of *Rung climber* into a climber with legs, arms and a head. Read the number at the sole of the longer leg. Tape the holes of the wheel and the rod and stiffen the long arm. Trim the corrugated squares so that they clear the pins. Place the catches by their distance from the hole. Update the template, drawings and model. Set the time to 80–135 minutes.
 - **v4.0** — Add a simpler start and a link to *Self-closing door*. Set the time to 90 minutes instead of 75. Redraw the illustrations in the shared style. Rearrange the picture guide into 10 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Climber body and slider* sheet and expand the illustrated build to 12 steps.

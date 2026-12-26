@@ -18,6 +18,7 @@ The model shows two identical 100 ml portions with 4.56 cm fill depth. With the 
 
 ## 📝 Changelog
 
+- **v3.1** — Draw level water in the tilted jug.
 - **v3.0** — Add a simpler start and a link to *Solar oven box*. Set the time to 40 minutes instead of 35. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Solar water heater* and revise the trial instructions.
 - **v1.2** — Take baseline readings out of sunlight and start one timer for the sunny and shaded bottles.

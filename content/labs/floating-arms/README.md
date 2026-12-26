@@ -19,6 +19,7 @@ Allow about CZK 0–10 for paper and tape. Use painter's tape that comes off the
 
 ## 📝 Changelog
 
+- **v3.1** — Bring the build closer in the opening picture.
 - **v3.0** — Add a simpler start and a link to *Pulse and footsteps*. Set the time to 20 minutes instead of 15. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Floating arms* and revise the trial instructions.
 - **v1.0** — Introduce *Floating arms* as a Czech and English activity card with illustrations, a checked 3D model.

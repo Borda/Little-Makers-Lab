@@ -23,6 +23,7 @@ There is no printed sheet. The channel is a plain rectangle with two folds, one 
 
 ## 📝 Changelog
 
+- **v5.1** — Keep the bottle inside the bowl in the first fault picture.
 - **v5.0** — Hold the straw of *Float controller* under a taped carton saddle and rest the skewer in a notched carton cradle instead of taping it to the box. Lift the channel out for drying. Stand the box 8 cm high to keep the balance depth. Use plastic tape. Redraw the affected pictures and extend the picture guide to 8 steps. Set the time to 35–75 minutes.
 - **v4.0** — Add a simpler start and a link to *Tank level switch*. Set the time to 45 minutes instead of 35–45. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Two halves of the channel* sheet and expand the illustrated build to 12 steps.

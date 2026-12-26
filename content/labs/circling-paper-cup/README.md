@@ -23,6 +23,7 @@ The explanation picture unrolls one turn into straight lines at the scale of the
 
 ## 📝 Changelog
 
+- **v1.2** — Bring the build closer in the opening picture.
 - **v1.1** — Correct the English wording of the supplies and the explanation. Redraw the walkthrough.
 - **v1.0** — Introduce *Road to teddy* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

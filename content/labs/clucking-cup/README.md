@@ -24,6 +24,7 @@ The explanation picture draws the shaking of the string far larger than it is.
 
 ## 📝 Changelog
 
+- **v1.2** — Bring the build closer in the opening picture.
 - **v1.1** — Clarify step 4. Redraw the walkthrough.
 - **v1.0** — Introduce *Clucking cup* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

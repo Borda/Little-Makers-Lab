@@ -364,6 +364,17 @@ def repository_counts() -> tuple[int, int] | None:
     return int(stars), int(forks)
 
 
+def play_art(lab: dict) -> bytes:
+    """Return the map drawing of a lab, calculating it first where the lab has no fixed one."""
+    source = CONTENT / "labs" / lab["slug"]
+    if "generator" not in lab["meta"]:
+        return publication.map_art(source / lab["meta"]["image"])
+    with tempfile.TemporaryDirectory() as work:
+        folder = Path(work).resolve() / lab["slug"]
+        prepare(source, folder, lab["meta"])
+        return publication.map_art(folder / lab["meta"]["image"])
+
+
 def play_sheets(cards: list[dict], language: str, chapters: Path, output: Path, site_url: str) -> None:
     """Pair each online activity with its two prompts and the corresponding printable chapter sheet."""
     labels = read(CONTENT / "langs" / f"{language}.yaml")
@@ -376,15 +387,17 @@ def play_sheets(cards: list[dict], language: str, chapters: Path, output: Path, 
             prompts = play_prompts(source, [lab["slug"] for lab in card["labs"]])
             card["play_page"] = len(pdf) + 1
             toc.append([1, card["title"], card["play_page"]])
-            for place, lab in zip(publication.play_places(len(card["labs"])), card["labs"], strict=True):
+            places = publication.play_rows([prompts[lab["slug"]] for lab in card["labs"]])
+            for place, lab in zip(places, card["labs"], strict=True):
                 lab["play"] = prompts[lab["slug"]]
-                if place[1] == 0:
-                    page = publication.play_page(pdf, card, labels, project)
+                if place.row == 0:
+                    page = publication.play_page(pdf, card, labels, project, place)
                     publication.text(
                         page, (250, 804, 345, 820), str(len(pdf)), publication.SIZES["footer"], centre=True
                     )
                 lab["play_page"] = len(pdf)
-                bounds = publication.play_row(page, place, lab["title"], lab["meta"]["age"], lab["play"], labels)
+                art, age = play_art(lab), lab["meta"]["age"]
+                bounds = publication.play_row(page, place, lab["title"], age, lab["play"], labels, art)
                 uri = site_url.rstrip("/") + "/" + lab["url"]
                 page.insert_link({"kind": pymupdf.LINK_URI, "from": pymupdf.Rect(bounds), "uri": uri})
         pdf.set_toc(toc)

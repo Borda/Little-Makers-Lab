@@ -1,8 +1,8 @@
-version: v3.0
+version: v3.1
 model: chain-over-rim
 views:
-  preview: { position: [12, -112, 108], target: [-4, 0, 66], scale: 124, size: [1440, 1040] }
-  lab: { position: [12, -112, 108], target: [-2, 0, 66], scale: 158, size: [1440, 734] }
+  preview: { position: [16, -112, 104], target: [-12, 0, 64], scale: 112, size: [1440, 1040] }
+  lab: { position: [16, -112, 104], target: [-12, 0, 64], scale: 130, size: [1440, 900] }
 minutes: 30
 age: 7–12
 next: corner-cable

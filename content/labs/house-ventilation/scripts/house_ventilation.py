@@ -88,11 +88,22 @@ def assemble() -> None:
     if length >= win_h:
         raise ValueError("Fringes must end above the sill to swing freely")
     distance, fan_size = d["fan_distance"], d["fan_size"]
-    fan = box("Card fan", (door_center, front - distance, fan_size / 2), (fan_size, 0.12, fan_size), teal, 0.03)
+    # The fan rests flat on the table, because a thin card cannot stand on its edge without a hand.
+    table, card_thickness = -wall, 0.12
+    mark = box("Distance mark", (door_center, front - distance, table + 0.02), (fan_size, 1, 0.04), tape, 0.012)
+    fan = box(
+        "Card fan",
+        (door_center, front - distance - 0.7 - fan_size / 2, table + card_thickness / 2),
+        (fan_size, fan_size, card_thickness),
+        teal,
+        0.03,
+    )
     if fan.location.x + fan_size / 2 >= slot_a[0]:
         raise ValueError("The fan must end before window A")
-    if not isclose(front - fan.location.y, distance, abs_tol=0.00001):
-        raise ValueError("Fan is off the distance mark")
+    if not isclose(front - mark.location.y, distance, abs_tol=0.00001):
+        raise ValueError("The tape is off the distance mark")
+    if fan.location.y + fan_size / 2 >= mark.location.y - 0.5:
+        raise ValueError("The fan must rest behind the tape")
     print(f"Door {door:g} × {door:g} cm; windows {win_w:g} × {win_h:g} cm; fringes {length:g} cm; fan {distance:g} cm")
 
     stone = material("Pale blue worktop", (0.53, 0.68, 0.74), (13, 13, 13), 0.007)

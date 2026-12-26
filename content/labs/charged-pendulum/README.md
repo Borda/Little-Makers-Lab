@@ -28,6 +28,7 @@ An adult checks that the books and the ruler do not slip. Stop if the pile shift
 
 ## 📝 Changelog
 
+- **v3.1** — Let the comb touch the ball in the fourth walkthrough picture.
 - **v3.0** — Add a simpler start and a link to *Bending a water stream*. Set the suggested age to 7–12 instead of 8–12. Set the time to 25 minutes instead of 20. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Charged paper pendulum* and revise the trial instructions.
 - **v1.1** — Add checked static-charge sources and explain the ball's jump after contact.

@@ -60,6 +60,20 @@ A child should recognise the machine before reading its name, build it from fami
 | <img src="../content/labs/rotating-crane/drawings/cover.svg" width="145" alt="Crane model"><br>[Crane](../content/labs/rotating-crane/)             | A braced channel arm, a glued cab and a pencil winch   | Predict which targets the moving load can reach.               |
 | <img src="../content/labs/water-wheel/drawings/cover.svg" width="145" alt="Watermill model"><br>[Watermill](../content/labs/water-wheel/)           | A pitched waterproof roof and marked paddle            | Move the stream to the other side and watch the first turn.    |
 
+#### Make it last a second play
+
+Strengthen the working joint first, then the outline, and add extras last. The sturdy build is the lab itself, not a second route beside it. Where the bare mechanism can already be tested, let the child test it before the body goes on, and offer that stage as the `easier` start.
+
+- **Support every axle at two points.** One hole in a single card lets the axle tilt and tear out.
+- **Fold or layer the card that carries a load.** Use a folded channel, a tube or glued layers for posts and arms, and give the model a wide base.
+- **Do not hold a loaded mount or a pivot with tape, modelling clay or a drinking straw alone.** Glue a fixed joint and hold it with tape while it dries. Turn a pivot on a split pin or a skewer.
+- **Give a driven axle something to grip.** A six-sided pencil or a flat clamp holds a wheel or crank better than glue on a round skewer.
+- **Let a string bend a tape hinge or a single fold.** These light joints are the exception, because layered card folds badly.
+- **Never let glue cross a line that is folded later.** Say where the glue stops.
+- **Keep it bare** when a body would hide the joint, change the measurement or make the build too hard for the youngest age. Never decorate for its own sake.
+
+Before the proof ask two questions. Would a stranger name the object with the title covered? Would it survive a second play? The lab's own troubleshooting often admits a weak joint.
+
 ### Choosing supplies
 
 - Aim for at least eight in ten selected projects to use household supplies. Reuse clean drink bottles, lids, cardboard and scraps. A clean, dry toilet roll core can hold a model Moon or support a fabric roof. A clean egg carton makes cups and a tray, and a parcel's cardboard box or a large piece of polystyrene filling gives a body or a base. Keep polystyrene pieces whole: loose beads or crumbs are a swallowing and breathing risk for small children. Specify the fit, offer an equivalent rolled card tube and use fresh materials for mouthpieces or food contact. Specify which part and size will work. Have an adult cut bottles and finish the edges. A cap used as a float is material. A measuring jug shared between trials is a tool.
@@ -180,6 +194,9 @@ Reviewers of 573 labs found these gaps again and again. Go through them before t
 - Does every noun in a step have a supply, an earlier sentence or an adult sentence that makes, cuts, letters or lays it out? Who cuts each length?
 - Does every counted piece have a step that uses it? Are enough parts left for each challenge and for the comparison?
 - Does a part that is taken off have a named place to lie, the same in text and picture?
+- Does the text say how a mark gets from the template to the card, by tracing round it or by poking a pencil through?
+- Is it clear which side of each folded part faces out and which face is up? When a step ends upside down, does the next one turn the model back?
+- Is the tool named for every hole and cut, those of the adult included? Does the text say where to hold while a tight part is pushed on, and whether a part comes off again after a test fit?
 
 **During the test**
 

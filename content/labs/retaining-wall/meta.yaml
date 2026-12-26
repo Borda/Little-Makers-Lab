@@ -1,8 +1,8 @@
-version: v4.0
+version: v4.1
 model: retaining-wall
 views:
-  preview: { position: [39, -56, 49], target: [0.8, -3, 1.2], lens: 62, size: [1440, 880] }
-  lab: { position: [41, -62, 54], target: [0.8, -3, 1], lens: 65, size: [1440, 760] }
+  preview: { position: [39.5, -63, 48.5], target: [1.5, -0.5, 1.5], lens: 88, size: [1440, 880] }
+  lab: { position: [39.5, -63, 48.5], target: [1.5, -0.5, 1.5], lens: 76, size: [1440, 760] }
 minutes: 35
 age: 7–12
 next: sand-tunnel

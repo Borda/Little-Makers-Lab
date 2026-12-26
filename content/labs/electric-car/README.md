@@ -25,6 +25,7 @@ The [model](scripts/electric_car.py) checks that the nose meets the near edges o
 
 ## 📝 Changelog
 
+- **v4.2** — Bring the build closer in the opening picture.
 - **v4.1** — Clarify the challenges, the troubleshooting and building step 6. Correct the English wording of steps 2 and 4.
 - **v4.0** — Add a simpler start and a link to *Crawler tractor*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add family play and discovery tasks to *Electric car* and revise the trial instructions.

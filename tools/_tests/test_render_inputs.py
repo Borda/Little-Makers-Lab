@@ -22,6 +22,7 @@ import build
         pytest.param("geometry", "from geometry import mesh_bounds", True, id="shared-geometry-refreshes"),
         pytest.param("geometry", "from studio import box", False, id="unrelated-model-reuses-pictures"),
         pytest.param("craft", "from studio import box", True, id="body-print-changes"),
+        pytest.param("staging", "from studio import box", True, id="framing-refreshes-every-lab"),
         pytest.param("playroom", "from studio import box", False, id="unrelated-scene-reuses-pictures"),
     ],
 )
@@ -35,6 +36,7 @@ def test_shared_room_change(
     (source / "scripts").mkdir(parents=True)
     (tmp_path / "tools").mkdir()
     (tmp_path / "tools/studio.py").touch()
+    (tmp_path / "tools/staging.py").touch()
     (source / "dimensions.yaml").touch()
     (source / "meta.yaml").write_text("model: sample-toy\n", encoding="utf-8")
     (source / "scripts/sample_toy.py").write_text(imports + "\n", encoding="utf-8")
@@ -65,6 +67,7 @@ def test_render_cache(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(build, "blender_version", lambda: "Blender 5.0")
     (tmp_path / "tools").mkdir()
     (tmp_path / "tools/studio.py").touch()
+    (tmp_path / "tools/staging.py").touch()
     source = tmp_path / "labs/sample-toy"
     (source / "scripts").mkdir(parents=True)
     (source / "scripts/sample_toy.py").touch()
@@ -139,3 +142,47 @@ def test_second_language_never_starts_blender(tmp_path: Path, monkeypatch: pytes
         with pytest.raises(SystemExit, match="rubber-band-car"):
             build.render_views(build.LABS / "rubber-band-car", preview=True)
         blender.assert_not_called()
+
+
+@pytest.mark.parametrize(
+    ("item", "expected"),
+    [
+        pytest.param("✂️ Nůžky, 📏 pravítko, ✏️ tužka, 🛀 ručník", ["pencil", "ruler", "scissors", "towel"], id="list"),
+        pytest.param("⚖️ Kuchyňská váha", [], id="measuring-but-no-ruler"),
+        pytest.param("✂️ Nůžky pro dospělého a ✏️ tužka", ["pencil"], id="adult-tool-left-out"),
+    ],
+)
+def test_supply_props(tmp_path: Path, item: str, expected: list) -> None:
+    """Only tools that the child uses and the renderer can draw reach the picture."""
+    (tmp_path / "langs").mkdir()
+    (tmp_path / "langs/cs.yaml").write_text(f"materials: []\ntools:\n  - item: '{item}'\n", encoding="utf-8")
+    assert build.supply_props(tmp_path) == expected
+
+
+@pytest.mark.parametrize(
+    ("edited", "refresh"),
+    [
+        pytest.param("tools:\n  - item: '✏️ Tužka'\n    detail: měkká\n", False, id="wording-reuses-pictures"),
+        pytest.param("tools:\n  - item: '📏 Pravítko'\n", True, id="new-tool-refreshes"),
+    ],
+)
+def test_supply_change(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, edited: str, refresh: bool) -> None:
+    """A render shows the lab's tools, so a changed tool must redraw it while other wording must not."""
+    monkeypatch.setattr(build, "ROOT", tmp_path)
+    monkeypatch.setattr(build, "blender_version", lambda: "Blender 5.0")
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "tools/studio.py").touch()
+    (tmp_path / "tools/staging.py").touch()
+    (tmp_path / "tools/props.py").touch()
+    source = tmp_path / "sample-toy"
+    for folder in ("scripts", "langs"):
+        (source / folder).mkdir(parents=True)
+    (source / "dimensions.yaml").touch()
+    (source / "meta.yaml").write_text("model: sample-toy\n", encoding="utf-8")
+    (source / "langs/cs.yaml").write_text("tools:\n  - item: '✏️ Tužka'\n", encoding="utf-8")
+    before = build.render_fingerprint(source)
+    (source / "langs/cs.yaml").write_text(edited, encoding="utf-8")
+    assert (build.render_fingerprint(source) != before) is refresh
+    before = build.render_fingerprint(source)
+    (tmp_path / "tools/props.py").write_text("# reshaped tool", encoding="utf-8")
+    assert build.render_fingerprint(source) != before

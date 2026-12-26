@@ -104,8 +104,9 @@ jobs:
     name: ${{ matrix.chapter }} (illustrated)
     # The bubble material uses the newer Principled BSDF thin film input.
     runs-on: ubuntu-26.04
-    # A chapter without cached renders takes about two minutes per lab.
-    timeout-minutes: 150
+    # A chapter without cached renders takes 2 to 2.4 minutes per lab, at most about 75 minutes. Setup adds up to
+    # 25 minutes. Both limits leave at least half as much again.
+    timeout-minutes: 180
     strategy:
       fail-fast: false
       max-parallel: 18
@@ -147,7 +148,7 @@ jobs:
       - name: Typeset all enabled languages from one set of renders
         id: typeset
         # Stop before the job limit, so that finished renders are still saved.
-        timeout-minutes: 120
+        timeout-minutes: 150
         env:
           LANGUAGES: ${{ needs.checks.outputs.languages }}
           BOOK_PARTS: ${{ !inputs.chapter && 'build/book-parts' || '' }}

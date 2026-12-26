@@ -21,6 +21,7 @@ Run `make model running-newspaper` from the repository root. The model checks th
 
 ## 📝 Changelog
 
+- **v1.2** — Move the book closer to the wall and bring both closer in the opening picture.
 - **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Running newspaper* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

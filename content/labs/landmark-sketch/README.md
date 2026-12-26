@@ -19,6 +19,7 @@ The model checks that the three faceted meshes sit apart and fit on the base, an
 
 ## 📝 Changelog
 
+- **v3.2** — Put the nearer hill in front and draw outlines that the three hills give from each side.
 - **v3.1** — Clarify building steps 2, 4, 6 and 7. Correct the English wording of the adult help, the challenges and the headings. Redraw building picture 7.
 - **v3.0** — Add a simpler start and a link to *Map by landmarks*. Set the time to 35 minutes instead of 25. Redraw the illustrations in the shared style. Add a picture guide of 7 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Mountain outlines* and revise the trial instructions.

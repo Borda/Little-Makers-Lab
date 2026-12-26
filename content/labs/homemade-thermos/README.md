@@ -51,6 +51,7 @@ The strip length matches the 10 cm cut, which lies below the assumed 20 cm strai
 
 ## 📝 Changelog
 
+- **v4.1** — Draw level water in the tilted jug.
 - **v4.0** — Add a simpler start and a link to *Ice on metal and wood*. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v3.0** — Add family play and discovery tasks to *A homemade flask* and revise the trial instructions.
 - **v2.0** — Add an optional household-parts build, *Bottle-in-bottle flasks*, with numbered pictures, adult marks and a print-size check, and update the adult help, adapt the challenges to the new build.

@@ -22,6 +22,7 @@ The model uses a molded plastic reservoir with a cutout in its short wall and a 
 
 ## 📝 Changelog
 
+- **v4.1** — Draw level water in the tilted cup.
 - **v4.0** — Clip the gate to the wall of the tub with two clothes pegs, so both hands are free for pouring and measuring. Set the time to 25–50 minutes. Update the supplies, steps, troubleshooting, illustrations and model.
 - **v3.0** — Add a simpler start and a link to *Float controller*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Dam with a sluice gate* and revise the construction steps.

@@ -48,7 +48,11 @@ Each lesson has a `title`, a `principle` and three `cases`. State the cause in t
 
 ### One more round
 
-The chapter map opens the first play sheet. Place the sheets after the readings in manifest order. Use the same two-column layout for the separate printable download. Each A4 page repeats the chapter, adult help reminder, solo option and column headings. Use the warm heading for a family game and mint for an investigation. Set up to five activities on each sheet. Keep the age beside its linked title and leave an unruled prediction area beneath the family prompt. Use the same prompts in the online guide below the three age challenges.
+The chapter map opens the first play sheet. Place the sheets after the readings in manifest order and use the same layout for the separate printable download. Each A4 page repeats the chapter, adult help reminder, solo option and column headings. Set up to eight activities on each sheet. The build uses as few sheets as the texts allow and shares the activities as evenly as it can.
+
+Show the picture of the chapter map beside every activity, with the age at the right end of its linked title. Use the warm panel for a family game and mint for an investigation. Leave out boxes for writing, so that more activities fit. Use the same prompts in the online guide below the three age challenges.
+
+Keep one set of columns on a sheet, with the headings directly above them. The build chooses the widest pictures that leave room for the texts and gives a long text a taller row. A long text also leaves its sheet with fewer activities, so keep both prompts short. Never reduce the type size.
 
 Follow the title to the local activity in a chapter or book, and to its web guide in the separate download. Verify the last reading’s cross-chapter link, the map shortcut and every title after assembly. Preserve the book’s existing contents structure. Keep the play pages outside any individual guide’s page range.
 
@@ -85,6 +89,8 @@ The child leads the experiment. Give one observable action, then a way to check 
 ![Challenge](../../content/guide/sections/challenge.svg) ![Kit](../../content/guide/sections/kit.svg) ![Observe](../../content/guide/sections/observe.svg) ![Record](../../content/guide/sections/record.svg) ![Age groups](../../content/guide/sections/age-groups.svg) ![Clock](../../content/guide/sections/clock.svg)
 
 Put the child’s question and one view of the finished object on the left. Read the right column from the top.
+
+The opening picture prints as a photo on a white card, held by a strip of tape on each corner. Keep the key parts of the picture away from its corners, because the tape hides up to 3% of it. `tools/typeset.py` draws the frame for both editions. It adds the frame around the full picture where the page has room and shrinks the picture a little on a full page.
 
 1. Stack the age faces and range, the clock and duration, then the difficulty scale. Show age and time as icons with bold values and units only. Keep the small label below the difficulty rating. Fill the [five-segment scale](../../content/guide/difficulty.svg) from left to right. Each position keeps its own shade from light to dark purple. Leave unused segments white with a purple outline. The label and number of filled segments must work in greyscale.
 2. Place the peach **For adults** box directly below difficulty. Explain the specific help required. Repeat 🧑 at the relevant step.
@@ -173,7 +179,12 @@ Build a dimensioned 3D model for every lab. Check how parts meet before renderin
 
 For outdoor skills, show a clear garden path for a walking trial or a steady picnic table for a tabletop model. Match the surroundings to the model scale. Keep foliage behind the materials and check both camera angles for branches or heavy shadows hiding a measurement. Reuse the [garden scene](../../tools/garden.py).
 
-Make the action easy to spot at thumbnail size. Use a few scale cues such as floorboard seams or a basin rim. Keep unrelated props out of the way. A cool painted floor separates kraft cardboard from the background. A pale neutral surface suits the yellow bridge and dark teal books. Use the shared [room surfaces](../../tools/playroom.py) when they fit the model. Keep contact shadows visible.
+Make the action easy to spot at thumbnail size. Use a few scale cues such as floorboard seams or a basin rim. Keep unrelated props out of the way. The only extras are up to three of the lab's own tools, which `tools/props.py` takes from the Czech supply list: a pencil, ruler, scissors, tape, string or towel. Each must lie on bare table or floor, show whole in both views and stay clear of the build. The camera never steps back for a tool, so a lab without room shows none. The build is the subject of the picture, so keep it large and apart from its background.
+
+- **Fill the frame.** Place loose parts close together and choose a camera that foreshortens empty floor. Let a long carpet, lane or wall run out of the picture before the build shrinks. A distance that the child measures never changes for a picture. `tools/staging.py` moves the camera closer when the whole build lies in the frame, up to 1.4 times, and leaves a 4.5% border.
+- **Part the colours.** No visible part may nearly match the ground behind it, such as a blue book above a blue floor. When a part comes closer than 23 units of CIELAB colour distance, `tools/staging.py` gives a plain table or floor another colour from its palette, if that clearly helps. It leaves grass, trays, dark rooms and tables shown with their legs alone. Check there by eye, and choose another material for the part when its drawings allow it.
+
+A cool painted floor separates kraft cardboard from the background. A pale neutral surface suits the yellow bridge and dark teal books. Use the shared [room surfaces](../../tools/playroom.py) when they fit the model. Keep contact shadows visible.
 
 Reserve realistic renders for book, chapter and lab openings. Use SVGs throughout the vector edition. A static render cannot establish motion, load capacity or usability.
 
@@ -346,6 +357,17 @@ Use dashed lines and curved arrows for folds, green hatching for glue and a yell
 3. Compare the picture with the model at that step from that direction. Cover the words. Ask which parts are attached, loose, behind something or shown in a separate trial. If two positions look like two objects, split the frames. Check at A4 size in colour and greyscale.
 
 For example, a front view of a van can show a wheel lifting off a board. Its solid front panel hides a parcel on the floor. Show the load placement through the open side first, then use the front view to show the gap under the wheel.
+
+#### Check that it could work
+
+A drawing can be tidy and still show something that cannot exist. Follow every part of the mechanism before you check the style.
+
+1. **Turn about the real axis.** A wheel, lever, door or handlebar keeps its pivot in the same place in every position. Rotate the whole part about that point. Never tilt it about its own middle. The front wheel and the handlebar of a bicycle both turn about the end of the frame.
+2. **Keep joints joined and lengths equal.** An axle passes through the middle of its wheel, a string reaches both of its knots and a rod keeps its length when it moves. Parts touch without passing through each other, and nothing floats without support.
+3. **Drive in the right direction.** Outer gears turn against each other and an open belt turns both wheels the same way. A lever lifts on the far side of its pivot. An arrow shows the motion that the drawn position allows.
+4. **Obey the forces.** Water lies level and flows down, a loose string hangs, a load pulls straight down and a balanced beam rests at its centre of mass. Things sink, float, lean and fall to the side the explanation names.
+5. **Get light, circuits and sky right.** Rays are straight between surfaces and bend towards the normal in glass or water. A shadow points away from the light. A circuit is a closed loop between both poles. The lit side of the Moon faces the Sun.
+6. **Match the words.** The drawing shows the same number, order, side and result as the step and the 💡 reason.
 
 #### Reference for enlarged details
 

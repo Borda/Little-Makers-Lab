@@ -66,7 +66,7 @@ def assemble() -> None:
     yellow = material("Measuring stick", (0.92, 0.49, 0.055), (2, 2, 0.5), 0.01)
     ground = material("Sandy garden path", (0.54, 0.37, 0.21), (5, 5, 5), 0.045)
     tree_position = (-8, 8)
-    stick_position = (-30, -10)
+    stick_position = (-22, -8)
     ground_mesh = box("Level sandy ground", (0, 0, -0.5), (d["ground_width"], 104, 1), ground, 0)
     stick = box("Metre reference stick", (*stick_position, d["stick"] / 2), (0.7, 0.7, d["stick"]), yellow, 0)
     bpy.ops.mesh.primitive_cylinder_add(radius=1.1, depth=d["trunk"], location=(*tree_position, d["trunk"] / 2))

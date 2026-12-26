@@ -28,6 +28,7 @@ The model checks the common 30 × 15 cm ramp with a 3 cm rise and a 5.10 cm whee
 
 ## 📝 Changelog
 
+- **v3.1** — Bring the build closer in the opening picture.
 - **v3.0** — Add a simpler start and a link to *Rubber tyres*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Race on different surfaces* and revise the trial heading.
 - **v1.1** — Measure the front axle from the ramp edge and reset the same release point on carpet.

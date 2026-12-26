@@ -16,6 +16,7 @@ The model checks two 3.00 cm gaps between the box and the lines, that the box an
 
 ## 📝 Changelog
 
+- **v3.1** — Place both markers on the path at 2 and 7 cm and draw the light lines from them.
 - **v3.0** — Add a simpler start and a link to *Shadow theatre*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Markers past a bend* and revise the trial instructions.
 - **v1.2** — Add checked-science sources, a construction guide and clearer eye-height and gap steps.

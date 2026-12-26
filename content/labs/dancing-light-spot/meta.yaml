@@ -1,8 +1,8 @@
-version: v1.1
+version: v1.2
 model: dancing-light-spot
 views:
-  preview: { position: [0, -84, 66], target: [0, 12, 5.5], scale: 98, size: [1440, 720] }
-  lab: { position: [0, -84, 66], target: [0, 12, 5.5], scale: 98, size: [1440, 720] }
+  preview: { position: [-1.5, -79, 34.5], target: [-1.5, 9, 4.6], lens: 43, size: [1440, 720] }
+  lab: { position: [-1.5, -79, 34.5], target: [-1.5, 9, 4.6], lens: 43, size: [1440, 720] }
 minutes: 20
 age: 4–12
 next: box-periscope

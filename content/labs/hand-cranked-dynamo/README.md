@@ -26,6 +26,7 @@ The explanation picture is a simplified dynamo. A real torch usually hides gears
 
 ## 📝 Changelog
 
+- **v3.1** — Join the wire to the leg of the LED in the comparison. Bring the build closer in the opening picture.
 - **v3.0** — Add a simpler start and a link to *Reversing a motor*. Set the suggested age to 7–12 instead of 9–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Hand-cranked dynamo* and revise the trial instructions.
 - **v1.0** — Introduce *Hand-cranked dynamo* as a Czech and English activity card with illustrations, a checked 3D model.

@@ -24,6 +24,7 @@ Run `make model dancing-light-spot` from the repository root. The model reflects
 
 ## 📝 Changelog
 
+- **v1.2** — Move the two foil cards closer together and bring them closer in the opening picture.
 - **v1.1** — Redraw the test pictures and the walkthrough.
 - **v1.0** — Introduce *Dancing light spot* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

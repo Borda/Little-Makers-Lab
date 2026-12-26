@@ -35,6 +35,7 @@ The gaps are measured between the middles of the tracks on a steady circle. The 
 
 ## 📝 Changelog
 
+- **v1.2** — Turn the front wheel and handlebar about one pivot. Lay the parked bike on its side. Move the bottles closer to the puddle in the opening picture.
 - **v1.1** — Clarify step 3. Correct the English wording of the adult help and the challenges. Redraw the walkthrough.
 - **v1.0** — Introduce *Wet wheel tracks* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

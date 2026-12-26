@@ -1,11 +1,11 @@
-version: v3.0
+version: v3.1
 model: static-comb
 troubleshooting:
   - { image: drawings/fault-1.svg }
   - { image: drawings/fault-2.svg }
 views:
-  preview: { position: [1.5, -30, 22], target: [0.8, -0.6, 1.2], lens: 60, size: [1440, 880] }
-  lab: { position: [1.5, -30, 22], target: [0.8, -0.5, 1.2], lens: 63, size: [1440, 600] }
+  preview: { position: [1.5, -30, 17], target: [0, -1, 1.5], lens: 86, size: [1440, 880] }
+  lab: { position: [1.5, -30, 16], target: [0, -1, 1.6], lens: 66, size: [1440, 600] }
 minutes: 15
 age: 7–12
 next: charged-pendulum

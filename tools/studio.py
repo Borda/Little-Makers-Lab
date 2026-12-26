@@ -19,8 +19,10 @@ import runpy
 import sys
 from math import hypot, pi, sin
 from pathlib import Path
+from random import Random
 from typing import NamedTuple
 
+import bmesh
 import bpy
 from bpy_extras.object_utils import world_to_camera_view
 from mathutils import Vector
@@ -69,6 +71,7 @@ FINISHES = {
     "clay": Finish(0.62, 0.05, 0.06, 0.8, edge=0.06, depth=(0.08, 0.1)),
     "food": Finish(0.45, 0.1, 0.12, 0.7, coat=0.08, edge=0.05, depth=(0.15, 0.2)),
     "leaf": Finish(0.42, 0.12, 0.14, 0.3, coat=0.1, edge=0, pattern="leaf"),
+    "peel": Finish(0.36, 0.1, 0.12, 0.7, coat=0.12, edge=0.05, pattern="pits", depth=(0.15, 0.2)),
     "skin": Finish(0.5, 0.03, 0.04, 0.3, edge=0.05, depth=(0.15, 0.2)),
     "water": Finish(0.06, 0, 0, 0.2, edge=0),
     "ink": Finish(0.7, 0.05, 0, 0.3, edge=0),
@@ -140,6 +143,9 @@ def finish_name(name: str) -> str:
     """
     # In "Clear tape on paper" the tape comes first and decides.
     head = re.split(r"\b(?:on|for|under|behind|with|in)\b", name.lower())[0]
+    # Only citrus skin is pitted. An apple or a potato peel stays smooth.
+    if re.search(r"\b(?:lemon|lime|orange|mandarin) (?:peel|skin|rind)\b", head):
+        return "peel"
     words = [word for word in re.findall(r"[a-z]+", head) if word in WORD_FINISH]
     if {"paper", "straw"} <= set(words):
         return "paper"
@@ -267,7 +273,46 @@ def _pattern(nodes: _Nodes, kind: str, coords, grain: tuple) -> tuple:
         return fine, (nodes.noise(coords, 0.9, 5, 0.8), 0.5, 0.16)
     if kind == "leaf":
         return _veins(nodes, fine), None
+    if kind == "pits":
+        cells = nodes.tree.nodes.new("ShaderNodeTexVoronoi")
+        # World coordinates keep the pores one size on fruit that was stretched from a unit sphere.
+        nodes.set(cells.inputs["Vector"], nodes.tree.nodes.new("ShaderNodeNewGeometry").outputs["Position"])
+        cells.inputs["Scale"].default_value = 4.2
+        return fine, (nodes.ramp(cells.outputs["Distance"], 0.05, 0.45), 0.6, 0.07)
     return fine, (_plies(nodes), 0.8, 0.03) if kind == "twist" else None
+
+
+def _crease_depth(relief: float) -> float:
+    """Say how strongly foil creases, from none for polished parts to full at 0.6 mm of relief."""
+    return min(1.0, relief / 0.06) if relief >= 0.01 else 0.0
+
+
+def _creases(nodes: _Nodes, coords, normal, depth: float) -> bpy.types.NodeSocket:
+    """Fold foil into flat angular facets and return their surface direction.
+
+    Real foil reads through many small flat faces that each mirror something else. Smooth faces only mirror their
+    surroundings and look like clear plastic.
+    """
+    warp = nodes.add("TexNoise", coords)
+    warp.node.inputs["Scale"].default_value = 0.9
+    bent = nodes.add("VectorMath", warp.node.outputs["Color"], (0.7, 0.7, 0.7), coords, operation="MULTIPLY_ADD")
+    stretched = nodes.stretch(bent, (1, 0.6, 0.85))
+    geometry = nodes.tree.nodes.new("ShaderNodeNewGeometry")
+    normal = normal or geometry.outputs["Normal"]
+    # Upright foil mirrors the table and reads as see-through, so its reflections lean up into the room.
+    upright = nodes.math("SUBTRACT", 1, nodes.math("ABSOLUTE", nodes.split(geometry.outputs["True Normal"])[2]))
+    lift = nodes.add("CombineXYZ", 0, 0, nodes.math("MULTIPLY", upright, 0.75 * depth))
+    normal = nodes.add("VectorMath", normal, lift, operation="ADD")
+    for scale, tilt in ((1.7, 0.26), (4.6, 0.14)):
+        cells = nodes.tree.nodes.new("ShaderNodeTexVoronoi")
+        nodes.set(cells.inputs["Vector"], stretched)
+        cells.inputs["Scale"].default_value = scale
+        amount = tilt * depth
+        turn = nodes.add(
+            "VectorMath", cells.outputs["Color"], (amount,) * 3, (-amount / 2,) * 3, operation="MULTIPLY_ADD"
+        )
+        normal = nodes.add("VectorMath", normal, turn, operation="ADD")
+    return nodes.add("VectorMath", normal, operation="NORMALIZE")
 
 
 def _tinted(nodes: _Nodes, color: tuple, amounts: list) -> bpy.types.NodeSocket:
@@ -290,6 +335,10 @@ def _shade(nodes: _Nodes, look: Finish, color: tuple, grain: tuple, relief: floa
     broad = nodes.noise(nodes.tree.nodes.new("ShaderNodeNewGeometry").outputs["Position"], 0.22, 2)
     # A strongly directed grain is drawn on purpose, such as the page edges of a book.
     ruled = look.pattern == "" and max(grain) > 3 * min(grain)
+    depth = _crease_depth(relief) if look.pattern == "crumple" else 0.0
+    if depth and max(color[:3]) - min(color[:3]) < 0.15:
+        # Aluminium is neutral. A bluish grey reads as tinted plastic.
+        color = (0.86, 0.86, 0.86)
     mottle = max(look.mottle, 0.16) if ruled else look.mottle
     nodes.set(shader.inputs["Base Color"], _tinted(nodes, color, [(fine, mottle), (broad, look.drift)]))
     normal = nodes.add("Bevel", look.edge, samples=3) if look.edge else None
@@ -298,6 +347,8 @@ def _shade(nodes: _Nodes, look: Finish, color: tuple, grain: tuple, relief: floa
     if extra:
         height, strength, distance = extra
         normal = nodes.bump(height, strength, distance, normal)
+    if depth:
+        normal = _creases(nodes, coords, normal, depth)
     nodes.set(shader.inputs["Normal"], normal)
     settings = {
         "Metallic": look.metal,
@@ -351,6 +402,22 @@ def material(
     shader = surface.node_tree.nodes.get("Principled BSDF")
     shader.inputs["Roughness"].default_value = look.roughness if roughness is None else roughness
     return surface
+
+
+def recolour(surface: bpy.types.Material, color: tuple) -> None:
+    """Change the mean colour of a surface made by `material` and keep its grain and gloss.
+
+    Args:
+        surface: Material whose colour still comes from its finish.
+        color: New linear RGB colour.
+
+    Examples:
+        >>> recolour(tabletop, (0.3, 0.44, 0.52))  # doctest: +SKIP
+    """
+    links = surface.node_tree.nodes["Principled BSDF"].inputs["Base Color"].links
+    if links and links[0].from_node.type == "VECT_MATH":
+        links[0].from_node.inputs[0].default_value = color[:3]
+        surface["recipe"] = json.dumps([list(color[:3]), *json.loads(surface["recipe"])[1:]])
 
 
 def box(name: str, center: tuple, size: tuple, material: bpy.types.Material, radius: float) -> bpy.types.Object:
@@ -548,6 +615,77 @@ def _shape_leaves(obj: bpy.types.Object) -> None:
     obj.data = mesh
 
 
+def _fold_field(point: Vector, folds: list) -> Vector:
+    """Offset a point by a sum of straight folds, continuous in space so that shared edges never tear."""
+    total = Vector()
+    for across, place, along, height in folds:
+        total += along * height * (abs(sin((point.dot(across) - place) * 1.3)) - 0.64)
+    return total / hypot(*[1] * len(folds))
+
+
+def _fold_part(obj: bpy.types.Object, folds: list, middle: Vector, reach: float, step: float) -> None:
+    """Cut one foil part finely and bend it, only upwards and sideways towards the middle of all the foil.
+
+    Moving outwards or down would push a floating hull into the water around it.
+    """
+    mesh = bmesh.new()
+    mesh.from_mesh(obj.data)
+    world = obj.matrix_world.copy()
+    for _ in range(9):
+        long = [e for e in mesh.edges if (world @ e.verts[0].co - world @ e.verts[1].co).length > step]
+        if not long:
+            break
+        bmesh.ops.subdivide_edges(mesh, edges=long, cuts=1, use_grid_fill=True)
+    bmesh.ops.triangulate(mesh, faces=mesh.faces[:])
+    inverse = world.inverted().to_3x3()
+    for vertex in mesh.verts:
+        point = world @ vertex.co
+        push = _fold_field(point, folds) * reach
+        for axis in (0, 1):
+            push[axis] = abs(push[axis]) * (1 if middle[axis] > point[axis] else -1)
+        push.z = abs(push.z) * 0.5
+        vertex.co += inverse @ push
+    for face in mesh.faces:
+        face.smooth = False
+    mesh.to_mesh(obj.data)
+    mesh.free()
+
+
+def _crumple_foil(parts: list) -> None:
+    """Give creased foil bright neutral metal and folded geometry, after the lab has checked its fit."""
+    # A part that also carries card or wood stays as built, so that folding never bends or polishes those.
+    foils = [
+        obj
+        for obj in parts
+        if obj.type == "MESH"
+        and obj.data.materials
+        and all(m and m.get("finish") == "foil" for m in obj.data.materials)
+    ]
+    depths = {
+        m: _crease_depth(json.loads(m["recipe"])[2]) for obj in foils for m in obj.data.materials if "recipe" in m
+    }
+    depth = max(depths.values(), default=0.0)
+    if not depth:
+        return
+    for surface, own in depths.items():
+        shader = surface.node_tree.nodes.get("Principled BSDF")
+        if own and shader:
+            shader.inputs["Metallic"].default_value = 0.92
+            shader.inputs["Roughness"].default_value = 0.3
+    corners = [corner for obj in foils for corner in _spread(obj)]
+    low, high = Vector(map(min, zip(*corners))), Vector(map(max, zip(*corners)))
+    size = max(high - low)
+    rng = Random(5)
+
+    def unit() -> Vector:
+        return Vector((rng.gauss(0, 1), rng.gauss(0, 1), rng.gauss(0, 1))).normalized()
+
+    folds = [(unit(), rng.uniform(-4, 4), unit(), rng.uniform(0.35, 1.0)) for _ in range(26)]
+    # Edge strips carry no relief of their own but must bend with the sheet that they trim.
+    for obj in foils:
+        _fold_part(obj, folds, (low + high) / 2, depth * min(0.11, 0.015 * size), max(0.22, size / 120))
+
+
 def _shine_through(obj: bpy.types.Object) -> None:
     """Let hanging foliage glow when the light stands behind it.
 
@@ -607,7 +745,23 @@ def _light_room(scene, target: Vector) -> bool:
         lamp.data.color = (1, 0.93, 0.82) if lamp == key else (0.86, 0.94, 1)
     # A smaller window draws a readable shadow where the build touches the table.
     key.data.size = max(0.45 * key.data.size, 0.18 * (key.location - target).length)
+    _let_key_lead(scene, key, target)
     return True
+
+
+def _let_key_lead(scene, key: bpy.types.Object, target: Vector) -> None:
+    """Move light from the walls to the key lamp where the walls would drown its shadows.
+
+    A large build stands far from its lamps, so the even light of the room wins there and parts seem to float.
+    """
+    strength = scene.world.node_tree.nodes["Background"].inputs["Strength"]
+    direct = key.data.energy / (pi * (key.location - target).length_squared)
+    around = 0.7 * pi * strength.default_value
+    if direct >= 2.5 * around:
+        return
+    total = 1.25 * (direct + around)
+    key.data.energy *= total * 2.5 / 3.5 / direct
+    strength.default_value = strength.default_value * total / 3.5 / around
 
 
 def _surround_garden(scene) -> None:
@@ -746,6 +900,7 @@ def dress_scene(scene, views: dict) -> None:
     for obj in supports:
         obj["support"] = True
         _restyle_support(obj)
+    _crumple_foil(parts)
     _align_fibres(parts)
     _measure_strands(parts)
     for obj in filter(_has_flat_leaves, parts):
@@ -771,7 +926,9 @@ def focus(scene) -> None:
     camera = scene.camera
     bpy.context.view_layer.update()
     inverse = camera.matrix_world.inverted()
-    builds = [obj for obj in scene.objects if obj.type in {"MESH", "CURVE"} and "support" not in obj]
+    builds = [
+        obj for obj in scene.objects if obj.type in {"MESH", "CURVE"} and "support" not in obj and "prop" not in obj
+    ]
     depths = [-(inverse @ (obj.matrix_world @ Vector(corner))).z for obj in builds for corner in obj.bound_box]
     depths = [depth for depth in depths if depth > 0.5]
     camera.data.dof.use_dof = bool(depths)
@@ -846,7 +1003,16 @@ def main() -> None:
     views = json.loads(Path("out/views.json").read_text(encoding="utf-8"))
     model = runpy.run_path(sys.argv[sys.argv.index("--model") + 1])
     model["assemble"]()
+    # Both modules import this one, so they load only now.
+    staging = runpy.run_path(str(Path(__file__).with_name("staging.py")))
+    staging["part_ground"](scene, views)
     dress_scene(scene, views)
+    views = staging["tighten"](scene, views)
+    supplies = Path("out/supplies.json")
+    if supplies.is_file():
+        runpy.run_path(str(Path(__file__).with_name("props.py")))["lay_out"](
+            scene, views, json.loads(supplies.read_text(encoding="utf-8")), Path.cwd().name
+        )
     frame(scene, **views["preview"])
     focus(scene)
     scene.render.filepath = "//preview.png"

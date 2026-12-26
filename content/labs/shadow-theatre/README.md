@@ -45,6 +45,8 @@ Never look into the light or aim it at eyes. An adult checks that the battery co
 
 ## 📝 Changelog
 
+- **v4.1** — Add the snout to the side shadow of the bear.
+
 - **v4.0** — Turn a cereal box into the theatre. Glue the paper screen behind a window, raise the cut panel as a gable, fold the back down as a stage floor and add paper curtains. Keep the folded sheet as the simpler start. Redraw the picture guide in 8 steps and update the model, supplies and time. Set the time to 30–55 minutes. Set the ages to 7–12.
 
 - **v3.0** — Add a simpler start and a link to *Growing shadows*. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.

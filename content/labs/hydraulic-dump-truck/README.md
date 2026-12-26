@@ -48,6 +48,7 @@ The guide prints none of these angles. The first and second dose differ by only 
 
 ## 📝 Changelog
 
+- **v5.1** — Show one coin on the bed instead of a stack.
 - **v5.0** — Give *Hydraulic dump truck* a cab from a juice carton with printed windows, a bed with walls and a folded hinge. Rest syringe B in a folded double holder and move it to the second arm for the challenge. Tape the underside against water. Read the tilt at the lower edge of the bed. Redraw the pictures and the template and set the time to 45–70 minutes.
 - **v4.0** — Add a simpler start and a link to *Mirror arm*. Redraw the illustrations in the shared style. Rearrange the picture guide into 10 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Bed, ridge and angle scale* sheet and expand the illustrated build to 8 steps.

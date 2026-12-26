@@ -22,6 +22,7 @@ Run `make model thumb-hides-ball` from the repository root. The model compares t
 
 ## 📝 Changelog
 
+- **v1.2** — Bring the build closer in the opening picture.
 - **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Thumb hides ball* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

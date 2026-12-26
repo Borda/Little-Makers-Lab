@@ -40,6 +40,7 @@ The static model establishes fit only. Buoyancy, heat transfer, the smear test, 
 
 ## 📝 Changelog
 
+- **v3.1** — Draw level water in the tilted jug.
 - **v3.0** — Add a simpler start and a link to *Honey race*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Softening chocolate* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Softening chocolate* and update the supporting notes.

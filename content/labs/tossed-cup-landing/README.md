@@ -24,6 +24,7 @@ Run `make model tossed-cup-landing` from the repository root. The model rested o
 
 ## 📝 Changelog
 
+- **v1.2** — Move the teddy closer and bring the cups closer in the opening picture.
 - **v1.1** — Redraw the walkthrough.
 - **v1.0** — Introduce *Tumbling Cup* with Czech and English instructions, printable illustrations and a 3D assembly model.
 

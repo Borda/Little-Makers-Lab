@@ -1,8 +1,8 @@
-version: v4.1
+version: v4.2
 model: shadow-height
 views:
-  preview: { position: [9, -112, 80], target: [6, 0, 16], scale: 105, size: [1440, 880] }
-  lab: { position: [9, -112, 80], target: [6, 0, 16], scale: 115, size: [1440, 720] }
+  preview: { position: [3, -118, 68], target: [1, 0, 20], scale: 77, size: [1440, 880] }
+  lab: { position: [3, -118, 68], target: [1, 0, 20], scale: 94, size: [1440, 720] }
 minutes: 25
 age: 7–12
 next: room-plan

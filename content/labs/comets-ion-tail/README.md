@@ -17,6 +17,7 @@ The model checks that the comet and its ribbon fit on A4 at all three stops and 
 
 ## 📝 Changelog
 
+- **v3.1** — Show one coin instead of a stack.
 - **v3.0** — Add a simpler start and a link to *Two-focus ellipse*. Set the suggested age to 7–12 instead of 9–12. Redraw the illustrations in the shared style. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Comet’s ion tail* and revise the trial instructions.
 - **v1.0** — Introduce *Comet’s ion tail* as a Czech and English activity card with illustrations, a checked 3D model.

@@ -31,6 +31,7 @@ The [Blender assembly](scripts/cardboard_snowplough.py) uses the [dimensions in 
 
 ## 📝 Changelog
 
+- **v4.1** — Turn the arrow in the second fault picture the way the blade moved.
 - **v4.0** — Add a simpler start and a link to *Glacier front*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add a printable street and houses, mark the blade settings and repeat runs from a fixed start.
 - **v2.0** — Rename to Snow plough, add checked-science sources, and replace the badge challenge with a ball-tracing one.

@@ -13,7 +13,6 @@ Used by: The root Makefile. The same lab metadata drives every selection.
 
 import argparse
 import json
-import math
 import os
 import re
 import shutil
@@ -31,6 +30,17 @@ import yaml
 from typeset import SIZES, age_range, typeset
 
 ROOT = Path(__file__).resolve().parents[1]
+#: Word stems that decide the picture beside a supply item.
+SUPPLIES = ROOT / "content/guide/supplies.yaml"
+#: Pictures of the supply lists that `tools/props.py` can also model.
+PROP_PICTURES = {
+    "supplies/pencil": "pencil",
+    "supplies/string": "string",
+    "supplies/towel": "towel",
+    "actions/cut": "scissors",
+    "actions/measure": "ruler",
+    "actions/tape": "tape",
+}
 CONTENT = ROOT / "content"
 LABS = CONTENT / "labs"
 CHAPTERS = CONTENT / "chapters"
@@ -56,6 +66,44 @@ def artwork_tool(directory: Path, name: str) -> Path:
     if path.parent != directory or not path.is_file():
         raise SystemExit(f"Unknown script in {directory}: {name}")
     return path
+
+
+@cache
+def _supply_stems() -> tuple:
+    """Compile the word stems once, because every fingerprint reads them."""
+    return tuple((re.compile(rf"(?<!\w)(?:{words})", re.IGNORECASE), name) for name, words in read(SUPPLIES).items())
+
+
+def supply_props(source: Path) -> list[str]:
+    """Name the tools of a lab's Czech supply list that the renderer can lay beside the build.
+
+    Args:
+        source: Lab directory. A directory without `langs/cs.yaml` lists nothing.
+
+    Returns:
+        Sorted names known to `tools/props.py`.
+
+    Examples:
+        >>> supply_props(ROOT / "content/labs/no-such-lab")
+        []
+    """
+    path = source / "langs/cs.yaml"
+    if not path.is_file():
+        return []
+    stems = _supply_stems()
+    text = read(path)
+    found = set()
+    for entry in [*(text.get("materials") or []), *(text.get("tools") or [])]:
+        # One entry may list several things. Tools reserved for the adult stay out of the child's picture.
+        for words in re.split(r"[,+]| a |(?=[^\w\s()×.,/–-])", str(entry.get("item", ""))):
+            matches = [(hit.start(), name, hit.group()) for stem, name in stems if (hit := stem.search(words))]
+            if not matches or "dospěl" in words:
+                continue
+            _, name, word = min(matches, key=lambda match: match[0])
+            kind = PROP_PICTURES.get(name)
+            if kind and not (kind == "ruler" and not word.lower().startswith("pravít")):
+                found.add(kind)
+    return sorted(found)
 
 
 def prepare(source: Path, folder: Path, meta: dict) -> None:
@@ -115,6 +163,8 @@ def build_model(source: Path, render: bool, *, preview: bool = True) -> None:
         prepare(source, folder, meta)
         out = folder / "out"
         (out / "views.json").write_text(json.dumps(meta["views"]), encoding="utf-8")
+        if kinds := supply_props(source):
+            (out / "supplies.json").write_text(json.dumps(kinds), encoding="utf-8")
         options = ["--model", str(model)]
         if render:
             options.append("--render")
@@ -153,7 +203,7 @@ def render_fingerprint(source: Path) -> str:
     settings = {key: meta.get(key) for key in ("model", "views", "generator", "craft")}
     digest = sha256(json.dumps([blender_version(), settings], sort_keys=True).encode())
     scripts = sorted((source / "scripts").glob("*.py"))
-    inputs = [source / "dimensions.yaml", ROOT / "tools/studio.py", *scripts]
+    inputs = [source / "dimensions.yaml", ROOT / "tools/studio.py", ROOT / "tools/staging.py", *scripts]
     code = "\n".join(script.read_text(encoding="utf-8") for script in scripts)
     for module in ("playroom", "basin", "liquids", "garden", "geometry"):
         if f"from {module} import " in code:
@@ -164,6 +214,9 @@ def render_fingerprint(source: Path) -> str:
         digest.update(json.dumps(pymupdf.version).encode())
     if "drawings/cover.svg" in code:
         inputs.append(source / "drawings/cover.svg")
+    if kinds := supply_props(source):
+        digest.update(json.dumps(kinds).encode())
+        inputs.append(ROOT / "tools/props.py")
     for path in inputs:
         digest.update(path.name.encode())
         digest.update(sha256(path.read_bytes()).digest())
@@ -431,6 +484,12 @@ def ordered_chapters(chapters: dict[str, Path], name: str | None = None) -> list
     return selected
 
 
+def first_play_sheet(section: pymupdf.Document) -> int | None:
+    """Return the page number of the first play sheet, which the head of the chapter map links to."""
+    pages = [link["page"] + 1 for link in section[1].get_links() if link.get("page", -1) >= 0 and link["from"].y0 < 100]
+    return pages[0] if pages else None
+
+
 def part_bookmarks(section: pymupdf.Document, title: str, labs: list[str]) -> list[list]:
     """Reject standalone exports, wrong translations and reordered chapters before merging."""
     toc = section.get_toc()
@@ -439,8 +498,8 @@ def part_bookmarks(section: pymupdf.Document, title: str, labs: list[str]) -> li
         raise ValueError(f"{section.name}: unexpected chapter or lab bookmarks")
     # An older part can match every title while lacking the pages used to locate the last reading.
     openings = [page for level, _, page in toc if level == 2]
-    first = openings[0] - math.ceil(len(labs) / publication.PLAYS_PER_PAGE)
-    if first < 4 or not any(link.get("page") == first - 1 and link["from"].y0 < 100 for link in section[1].get_links()):
+    first = first_play_sheet(section)
+    if first is None or not 4 <= first < openings[0]:
         raise ValueError(f"{section.name}: rebuild the chapter with its play sheets")
     return toc
 
@@ -484,8 +543,10 @@ class _Book:
             self.destinations.setdefault(ref, destination)
         if "related_lab" in chapter:
             # Both live chapters and prebuilt parts place the play sheets after the last reading.
-            sheets = math.ceil(len(openings) / publication.PLAYS_PER_PAGE)
-            self.related.append((openings[0][1] - 2 - sheets, chapter["related_lab"]))
+            first = first_play_sheet(section)
+            if first is None:
+                raise ValueError(f"{toc[0][1]}: chapter map missing link to play sheets.")
+            self.related.append((offset + first - 2, chapter["related_lab"]))
         self.cards.append((chapter["number"], toc[0][1], offset + 1, drawing, chapter_ages))
         self.bookmarks.extend([level, title, page + offset] for level, title, page in toc)
         self.pdf.insert_pdf(section)
@@ -624,16 +685,20 @@ def _add_chapter(edition: _Edition, book: _Book, slug: str, chapter: dict) -> No
         cases = publication.introduction(section, chapter, copy, labels, project, CHAPTERS / slug / "drawings")
         prompts = play_prompts(CHAPTERS / slug / f"langs/play.{edition.language}.yaml", refs)
         play_start = len(section) + 1
-        for _ in range(math.ceil(len(refs) / publication.PLAYS_PER_PAGE)):
-            publication.play_page(section, {"number": chapter["number"], "title": copy["title"]}, labels, project)
+        places = publication.play_rows([prompts[ref] for ref in refs])
+        for place in places:
+            if place.row == 0:
+                card = {"number": chapter["number"], "title": copy["title"]}
+                publication.play_page(section, card, labels, project, place)
         toc, local_labs, last_pages = _insert_labs(edition, book, section, chapter, copy)
-        places = publication.play_places(len(refs))
         for place, (ref, (title, destination)) in zip(places, local_labs.items(), strict=True):
             # A live Page retains its old links during insert_pdf, losing the final sheet's rows.
-            sheet = play_start - 1 + place[0]
+            sheet = play_start - 1 + place.sheet
             ages = book.ages[ref]
             age = f"{ages.start}–{ages.stop - 1}"
-            bounds = publication.play_row(section[sheet], place, title, age, prompts[ref], labels)
+            source = edition.work / ref
+            art = publication.map_art(source / read(source / "meta.yaml")["image"])
+            bounds = publication.play_row(section[sheet], place, title, age, prompts[ref], labels, art)
             publication.jump(section[sheet], bounds, destination)
         cover_art(section[0], local_labs, edition.chapter_covers[slug], edition.illustrated, edition.work)
         tiles = _map_tiles(edition.work, section, local_labs, last_pages, cases)

@@ -1,8 +1,8 @@
-version: v1.1
+version: v1.2
 model: tossed-cup-landing
 views:
-  preview: { position: [-70, -110, 42], target: [-14, -2, 6], lens: 34, size: [1440, 610] }
-  lab: { position: [-70, -110, 42], target: [-14, -2, 6], lens: 34, size: [1440, 610] }
+  preview: { position: [-100, -64, 24], target: [-47, -20, 9], lens: 34, size: [1440, 610] }
+  lab: { position: [-100, -64, 24], target: [-47, -20, 9], lens: 34, size: [1440, 610] }
 minutes: 15
 age: 4–12
 next: fortune-wheel

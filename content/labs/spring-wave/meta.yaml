@@ -1,8 +1,8 @@
-version: v3.1
+version: v3.2
 model: spring-wave
 views:
   preview: { position: [-14, -62, 34], target: [0, 0, 5.5], scale: 44, size: [1440, 640] }
-  lab: { position: [-3, -70, 46], target: [0, 0, 3], scale: 87, size: [1440, 640] }
+  lab: { position: [-58, -60, 28], target: [2, -5, 1.2], scale: 67, size: [1440, 640] }
 minutes: 20
 age: 7–12
 next: rope-nodes

@@ -28,6 +28,7 @@ Use a normal visible-light household torch. The adult tapes the torch down and c
 
 ## 📝 Changelog
 
+- **v3.1** — Bring the build closer in the opening picture.
 - **v3.0** — Add a simpler start and a link to *Indoor pinhole camera*. Set the suggested age to 7–12 instead of 5–12. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add a shadow game and compare widths at marked distances.
 - Source the relationship between torch distance and shadow width.

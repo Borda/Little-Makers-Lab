@@ -160,7 +160,7 @@ def assemble() -> None:
         lift = index * d["nest_step"]
         _place(mesh, "Waiting cup", Matrix.Translation(Vector((-middle, front, lift))))
 
-    _teddy(8, 24, d["teddy_height"])
+    _teddy(-10, -14, d["teddy_height"])
     floorboards(-0.8)
     rug = material("Cream woven fabric", (0.90, 0.78, 0.58), (5, 5, 5), 0.03)
     box("Carpet", (0, 0, -0.4), (d["rug_length"], d["rug_depth"], 0.8), rug, 0.3)

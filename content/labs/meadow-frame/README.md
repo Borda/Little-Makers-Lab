@@ -23,6 +23,7 @@ The activity adapts [Science & Plants for Schools’ quadrat method](https://www
 
 ## 📝 Changelog
 
+- **v3.1** — Cast the shade of the tree away from the sun.
 - **v3.0** — Add a simpler start and a link to *Block graph*. Set the suggested age to 7–12 instead of 6–12. Set the time to 45 minutes instead of 30. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Meadow in a frame* and revise the trial instructions.
 - **v1.1** — Add a construction section for the string square and checked-science sources.

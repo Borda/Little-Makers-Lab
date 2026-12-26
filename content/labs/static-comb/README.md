@@ -35,6 +35,7 @@ The geometry check covers placement only. Charge, jumping, print usability and a
 
 ## 📝 Changelog
 
+- **v3.1** — Move the comb closer to the card and bring both closer in the opening picture.
 - **v3.0** — Add a simpler start and a link to *Charged paper pendulum*. Redraw the illustrations in the shared style. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Static electricity with a comb* and revise the trial instructions.
 - **v1.2** — Add checked-science sources and replace the electrostatics links with TeachEngineering and NZCER.

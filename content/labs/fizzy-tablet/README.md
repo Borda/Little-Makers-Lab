@@ -50,6 +50,7 @@ The checks establish static fit only: equal water, a half tablet that lies flat 
 
 ## 📝 Changelog
 
+- **v3.1** — Draw level water in the tilted jug.
 - **v3.0** — Add a simpler start and a link to *Dissolving sugar*. Redraw the illustrations in the shared style. Add a picture guide of 4 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Fizzy tablet race* and revise the trial instructions.
 - **v1.1** — Add a tablet symbol and document ingredients in a verified formulation.

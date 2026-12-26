@@ -24,6 +24,7 @@ Do not reopen these without a new request from the family.
 - No lab asks for a wooden spoon, because many homes have none. Use a plastic or metal one.
 - Basic knots belong to the outdoor chapter as labs of their own. They follow one trail, from coiling a rope to lashing a tripod.
 - Ordinary household things come first. Specialist equipment stays optional or borrowed.
+- A sturdier rebuild of an existing lab may take at most 15 minutes and two building steps more than the old one. When it needs more, simplify the build.
 - In a battery test the child does the main action. The child may hold or join insulated leads when a bulb is in the circuit and the source is one 1.5 V cell in a fused holder. An adult wires the kit and puts the battery in and takes it out.
 
 ### Drawings

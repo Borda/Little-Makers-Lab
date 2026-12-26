@@ -1,8 +1,8 @@
-version: v1.1
+version: v1.2
 model: circling-paper-cup
 views:
-  preview: { position: [-75, -50, 26], target: [13, -5, 9], lens: 45, size: [1440, 610] }
-  lab: { position: [-75, -50, 26], target: [13, -5, 9], lens: 45, size: [1440, 610] }
+  preview: { position: [-46, -28, 15], target: [7.7, -2.4, 7.2], lens: 37, size: [1440, 610] }
+  lab: { position: [-46, -28, 15], target: [7.7, -2.4, 7.2], lens: 37, size: [1440, 610] }
 minutes: 15
 age: 4–12
 next: rail-wheels

@@ -29,6 +29,8 @@ The [scene](scripts/dissolving_sugar.py) shows the dry portions before timing. T
 
 ## 📝 Changelog
 
+- **v3.1** — Draw level water in the tilted jug.
+
 - **v3.0** — Add a simpler start and a link to *Sweet colour wheel*. Redraw the illustrations in the shared style. Add a picture guide of 3 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 
 - **v2.0** — Compare timed pairs of whole and crushed sugar and reverse the order for the last pair.

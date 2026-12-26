@@ -46,6 +46,13 @@ def test_test_profile_installs_website_imports(tmp_path: Path, platform: str) ->
     assert preview(tmp_path, platform, "test")[-1].endswith("--group test --group docs")
 
 
+@pytest.mark.parametrize("profile", ["full", "illustrated"])
+def test_linux_blender_gets_numpy(tmp_path: Path, profile: str) -> None:
+    """Every illustrated chapter failed in CI because the Ubuntu Blender package leaves NumPy out."""
+    packages = next(line for line in preview(tmp_path, "Linux", profile) if "blender" in line).split()
+    assert "python3-numpy" in packages
+
+
 @pytest.mark.parametrize(
     ("platform", "commands"),
     [

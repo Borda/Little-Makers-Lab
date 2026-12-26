@@ -1,8 +1,8 @@
-version: v1.1
+version: v1.2
 model: wet-wheel-tracks
 views:
-  preview: { position: [-80, -491, 415], target: [-80, 81, 14], scale: 330, size: [1440, 640] }
-  lab: { position: [-80, -491, 415], target: [-80, 81, 14], scale: 330, size: [1440, 640] }
+  preview: { position: [-150, -540, 230], target: [-72, 62, 18], scale: 262, size: [1440, 640] }
+  lab: { position: [-150, -540, 230], target: [-72, 62, 18], scale: 262, size: [1440, 640] }
 minutes: 20
 age: 4–12
 next: trailer-reversing

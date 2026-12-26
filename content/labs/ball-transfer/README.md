@@ -21,6 +21,7 @@ The [scene](scripts/ball_transfer.py) checks the floor contact at both balls and
 
 ## 📝 Changelog
 
+- **v3.2** — Bring the build closer in the opening picture.
 - **v3.1** — Clarify the supplies, the adult help and building step 1. Correct the English wording of the question.
 - **v3.0** — Add a simpler start and a link to *Energy in a bounce*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Passing motion between balls* and revise the trial instructions.

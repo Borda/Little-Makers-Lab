@@ -44,6 +44,7 @@ Check the real travel, seals, tape, cab, tower and tray clearance before compari
 
 ## 📝 Changelog
 
+- **v6.1** — Keep the bubbles inside the hose in the first fault picture.
 - **v6.0** — Turn *Hydraulic lift* into a lift with a cab, a card passenger and a pointed tower. The plunger of B slides into a slot under the cab without tape. Hang the tower on the edge of the box, weigh the box down with 500 g of rice and cover its bottom with tape. Do all card work before the water. Redraw the pictures and set the time to 35–65 minutes.
 - **v5.0** — Add a simpler start and a link to *Hydraulic arm*. Set the suggested age to 7–12 instead of 8–12. Set the time to 35 minutes instead of 25. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v4.0** — Show how to prime the lift, set the starting height and measure each rise.

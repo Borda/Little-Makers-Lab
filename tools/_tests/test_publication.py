@@ -173,11 +173,57 @@ def test_readings_have_at_most_one_prompt_and_readable_labels(chapter: Path) -> 
 @pytest.mark.parametrize("count", range(1, 61))
 def test_play_sheets_share_the_labs_evenly(count: int) -> None:
     """A last sheet with a single game leaves most of the page empty."""
-    places = publication.play_places(count)
-    sizes = [sum(place[0] == sheet for place in places) for sheet in range(places[-1][0] + 1)]
-    assert len(places) == count
+    rows = publication.play_rows([{"family": "Guess the winner.", "discovery": "Who wins next time?"}] * count)
+    sizes = [sum(place.sheet == sheet for place in rows) for sheet in range(rows[-1].sheet + 1)]
+    assert len(rows) == count
     assert len(sizes) == math.ceil(count / publication.PLAYS_PER_PAGE)
-    assert max(sizes) <= publication.PLAYS_PER_PAGE
     assert max(sizes) - min(sizes) <= 1
-    if count >= 16:
-        assert min(sizes) >= publication.PLAYS_PER_PAGE - 1
+
+
+@pytest.mark.parametrize("language", ["cs", "en"])
+@pytest.mark.parametrize("chapter", READING_CHAPTERS, ids=lambda path: path.name)
+def test_play_sheets_fit_their_pages(chapter: Path, language: str) -> None:
+    """Lay out every game in both languages, because one long text stops the build of a whole book."""
+    refs = build.read(chapter / "chapter.yaml")["labs"]
+    prompts = build.play_prompts(chapter / f"langs/play.{language}.yaml", refs)
+    rows = publication.play_rows([prompts[ref] for ref in refs])
+    bold = pymupdf.Font("hebo")
+    for ref, place in zip(refs, rows, strict=True):
+        assert place.bottom <= publication.PAGE_END, ref
+        # The title and the age share one line above the panels.
+        title = build.read(build.LABS / ref / f"langs/{language}.yaml")["title"]
+        (left, _), (_, right) = place.panels
+        assert bold.text_length(title, fontsize=publication.SIZES["label"]) <= right - left - 76, title
+
+
+def test_play_sheet_gives_a_long_game_a_taller_row() -> None:
+    """Keep one set of columns on a sheet and take the height for a long text from the shorter games."""
+    short = {"family": "Guess the winner.", "discovery": "Who wins next time?"}
+    rows = publication.play_rows([short] * 5)
+    assert len({(place.picture, place.family) for place in rows}) == 1
+    assert len({round(place.bottom - place.top, 3) for place in rows}) == 1
+    long = {"family": "Guess which car wins the next race. " * 9, "discovery": short["discovery"]}
+    rows = publication.play_rows([short, long, short, short, short])
+    heights = [place.bottom - place.top for place in rows]
+    assert len({place.panels for place in rows}) == 1
+    assert max(heights) == heights[1] > heights[0]
+    assert rows[-1].bottom <= publication.PAGE_END
+
+
+def test_long_games_move_to_another_sheet() -> None:
+    """Fill each sheet as far as its own texts allow, so one long game does not empty the whole chapter."""
+    short = {"family": "Guess the winner.", "discovery": "Who wins next time?"}
+    long = {"family": "Point at the fastest car. " * 20, "discovery": short["discovery"]}
+    rows = publication.play_rows([long] * 4 + [short] * 8)
+    sizes = [sum(place.sheet == sheet for place in rows) for sheet in range(rows[-1].sheet + 1)]
+    assert sum(sizes) == 12
+    assert sizes[0] < sizes[-1] <= publication.PLAYS_PER_PAGE
+    assert all(place.bottom <= publication.PAGE_END for place in rows)
+
+
+def test_play_sheet_names_the_game_to_shorten() -> None:
+    """Stop before printing when one game is too long for a sheet."""
+    short = {"family": "Guess the winner.", "discovery": "Who wins next time?"}
+    long = {"family": "Point at the fastest car. " * 200, "discovery": short["discovery"]}
+    with pytest.raises(ValueError, match="Shorten the games.*Point at the fastest car"):
+        publication.play_rows([short, long, short])

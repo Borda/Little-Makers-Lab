@@ -39,6 +39,7 @@ The masses, friction and drag are assumed. The build with a pin in a pencil eras
 
 ## 📝 Changelog
 
+- **v5.1** — Turn the spin arrow the way the cups turn.
 - **v5.0** — Rebuild *Cup anemometer* on a bottle of stones: the glued cross now carries a pen cap that spins on a skewer, so no pin is needed. Widen the arms to 3 cm and tape each cup across the arm. Update the template, the steps and the drawings. Set the time to 40–75 minutes.
 - **v4.0** — Add a simpler start and a link to *Weather vane*. Set the suggested age to 7–12 instead of 8–12. Set the time to 40 minutes instead of 30. Redraw the illustrations in the shared style. Rearrange the picture guide into 6 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Centre the cross and line up the cups* sheet and revise the illustrated instructions.

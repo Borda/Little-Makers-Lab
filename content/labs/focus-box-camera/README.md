@@ -58,6 +58,7 @@ The checks establish static fit and the ideal thin-lens positions. Picture brigh
 
 ## 📝 Changelog
 
+- **v4.1** — Bring the build closer in the opening picture.
 - **v4.0** — Add a simpler start and a link to *Arrow behind a glass*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Show the screen, alignment and focusing sequence in eight steps.
 - **v2.0** — Add family play and discovery tasks to *Box focus camera* and revise the trial instructions.

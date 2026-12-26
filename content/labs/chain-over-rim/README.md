@@ -25,6 +25,7 @@ The model shows the setup and the clipped tail before release. It does not predi
 
 ## 📝 Changelog
 
+- **v3.1** — Bring the build closer in the opening picture.
 - **v3.0** — Add a simpler start and a link to *Cable round a corner*. Set the suggested age to 7–12 instead of 9–12. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Add a picture guide of 7 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Identify the repeated floor trial and record a zero peak explicitly.
 - **v2.0** — Add family play and discovery tasks to *Chain over the rim* and revise the trial heading.

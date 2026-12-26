@@ -183,6 +183,7 @@ def test_related_experiment_stays_on_last_reading() -> None:
         toc = [[1, "Water", 1], *[[2, ref, index + 6] for index, ref in enumerate(refs)]]
         for _ in range(11):
             section.new_page()
+        build.publication.jump(section[1], (379, 63, 551, 94), 4)
         book = build._Book(pdf)
         book.append_section(section, toc, chapter, Path("cover.svg"), [])
         assert book.related == [(3, "boat")]

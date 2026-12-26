@@ -83,9 +83,12 @@ def _fold_card(card, fold, width, height, depth, stock, graphite, levels):
 
 def _lay_comb(table, spine, teeth, spine_size, tooth_size):
     """Turn the comb flat, teeth towards the reader, and check that it rests on the table."""
+    # The comb also slides to the left in front of the card, so that the picture can close in on both.
+    spine.location.x -= 2.4
     spine.location.y, spine.location.z = -1.6, spine_size[1] / 2
     spine.rotation_euler.x = -pi / 2
     for tooth in teeth:
+        tooth.location.x -= 2.4
         tooth.location.y = -1.6 - spine_size[2] / 2 - tooth_size[2] / 2
         tooth.location.z = spine_size[1] / 2
         tooth.rotation_euler.x = -pi / 2

@@ -165,13 +165,15 @@ def assemble() -> None:
     # Model a 50 ml dose to the top of the scoop, measured inside the plastic wall.
     radius, cup_floor, cup_wall = 2.3, 0.18, 0.16
     inner_depth = d["dose_ml"] / (pi * radius**2)
-    box("Scoop handle", (5.8, -12.9, 0.22), (6.4, 1.25, 0.33), cup, 0.15)
+    # The scoop stands clear of the end of the tray, so that the picture can close in on the wall.
+    beside, front = length / 2 + rim_wall + 4, -4.5
+    box("Scoop handle", (beside, front + 4.9, 0.22), (1.25, 6.4, 0.33), cup, 0.15)
     for name, part_radius, depth, z, fill in [
         ("Scoop base", radius + cup_wall, cup_floor, cup_floor / 2, "NGON"),
         ("Scoop rim", radius + cup_wall, inner_depth, cup_floor + inner_depth / 2, "NOTHING"),
     ]:
         bpy.ops.mesh.primitive_cylinder_add(
-            vertices=64, radius=part_radius, depth=depth, location=(10.7, -12.9, z), end_fill_type=fill
+            vertices=64, radius=part_radius, depth=depth, location=(beside, front, z), end_fill_type=fill
         )
         obj = bpy.context.object
         obj.name = name
@@ -181,7 +183,10 @@ def assemble() -> None:
             shell.thickness = cup_wall
             shell.offset = -1
     bpy.ops.mesh.primitive_cylinder_add(
-        vertices=64, radius=radius - 0.02, depth=inner_depth - 0.05, location=(10.7, -12.9, cup_floor + inner_depth / 2)
+        vertices=64,
+        radius=radius - 0.02,
+        depth=inner_depth - 0.05,
+        location=(beside, front, cup_floor + inner_depth / 2),
     )
     bpy.context.object.name = "Level scoop of sand"
     bpy.context.object.data.materials.append(grain)

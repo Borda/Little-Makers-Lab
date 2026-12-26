@@ -1,8 +1,8 @@
-version: v3.0
+version: v3.1
 model: floating-arms
 views:
-  preview: { position: [20, -567, 274], target: [0, -97, 100], scale: 540, size: [1440, 760] }
-  lab: { position: [20, -567, 274], target: [0, -97, 103], scale: 662, size: [1440, 600] }
+  preview: { position: [14, -560, 156], target: [14, 0, 38], scale: 316, size: [1440, 760] }
+  lab: { position: [14, -560, 156], target: [14, 0, 38], scale: 400, size: [1440, 600] }
 minutes: 20
 age: 7–12
 next: pulse-footsteps

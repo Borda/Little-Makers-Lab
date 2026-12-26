@@ -196,5 +196,5 @@ def assemble() -> None:
     box("Table", (0, wall - 45, -1), (d["table_length"], 90, 2), top, 0.2)
     _teddy(d["teddy_x"], wall, d["teddy_height"])
     _torch(d)
-    _foil_card("Smooth card", (6, -13), 0.12, d, crumpled=False)
-    _foil_card("Crumpled card", (24, -13), -0.15, d, crumpled=True)
+    _foil_card("Smooth card", (3, -11), 0.12, d, crumpled=False)
+    _foil_card("Crumpled card", (16, -11), -0.15, d, crumpled=True)

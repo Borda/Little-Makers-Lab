@@ -101,7 +101,8 @@ else
             fi
             set -- "$@" python3 texlive-xetex lmodern fonts-noto-core
             case "$profile" in
-                full|illustrated) set -- "$@" blender ;;
+                # Ubuntu's Blender runs scripts on the system Python and does not require the NumPy they import.
+                full|illustrated) set -- "$@" blender python3-numpy ;;
             esac
             run "$@"
         fi

@@ -33,6 +33,7 @@ The water row is an ideal 3 ml transfer. The air row subtracts 0.4 ml, the amoun
 
 ## 📝 Changelog
 
+- **v5.1** — Rest the loaded arm on the edge of the box in the first walkthrough picture.
 - **v5.0** — Rebuild the drive as an open frame that children can keep. The syringes slide into slots without tape and the loaded arm turns on a skewer. Replace the printed arm with a shelf and a holder. Rearrange the picture guide into 11 steps. Set the time to 55–95 minutes.
 - **v4.0** — Add a simpler start and a link to *Hydraulic gate*. Set the time to 45 minutes instead of 35. Redraw the illustrations in the shared style. Rearrange the picture guide into 10 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Arm and angle scale* sheet and expand the illustrated build to 8 steps.

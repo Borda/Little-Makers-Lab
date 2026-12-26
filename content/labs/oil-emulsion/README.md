@@ -28,6 +28,7 @@ The model shows the three samples before whisking. `make model oil-emulsion` mea
 
 ## 📝 Changelog
 
+- **v3.1** — Draw level water in the tilted jug.
 - **v3.0** — Add a simpler start and a link to *Colour from paprika*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Oil and water emulsion* and revise the trial instructions.
 - **v1.1** — Refresh the sources and supporting notes for *Oil and water emulsion*.

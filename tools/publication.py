@@ -10,6 +10,7 @@ Used by: tools/build.py for both the illustrated and vector editions.
 
 import html
 import re
+from dataclasses import dataclass
 from functools import cache
 from itertools import product
 from pathlib import Path
@@ -21,9 +22,20 @@ ART = Path(__file__).resolve().parents[1] / "content/guide"
 INK = "#" + COLORS["ink"]
 TEAL = "#" + COLORS["teal"]
 LINE_HEIGHT = 1.16
-PLAYS_PER_PAGE = 5
-# Points available for the games below the heading of a play sheet.
-PLAY_AREA = 635
+#: Most games on a play sheet, so that every picture stays large enough to recognise.
+PLAYS_PER_PAGE = 8
+#: Top of the first game on a play sheet and the points available for all games below it.
+PLAY_TOP, PLAY_AREA = 121, 677
+#: Width left for the picture and both texts of a game, and the height of its title, padding and gap, in points.
+PLAY_WIDTH, PLAY_FRAME = 469, 34
+#: Picture widths tried on a play sheet, in points. The texts of the sheet share the rest of its width.
+PLAY_PICTURES = range(160, 79, -8)
+#: Narrowest texts of the family game and of the question, so that both headings fit on one line.
+PLAY_FAMILY, PLAY_QUESTION = 132, 160
+#: Space between two games, in points.
+PLAY_GAP = 7
+#: Tallest share of a game on a sheet with few games, in points.
+PLAY_TALLEST = 135
 OPENING_PAGES = 3
 #: Column widths tried for the everyday cases, in points.
 CASE_WIDTHS = range(138, 200, 12)
@@ -44,12 +56,17 @@ def _joined(copy: str) -> str:
     return re.sub(r"(?<=\d) (?=(?:[cmk]?m|ml|l|g|kg|s|h|°C|V|hPa|min|minut\w*|sekund\w*|seconds?)\b)", "\u00a0", joined)
 
 
-def text(page, bounds, copy, size, colour=INK, *, bold=True, centre=False):
-    """Set searchable localized text without silently clipping or shrinking it."""
-    css = (
+def _css(size: float, colour: str, bold: bool, align: str) -> str:
+    """Style one block of text, the same way for measuring and for printing."""
+    return (
         f"body{{font-family:sans-serif;font-size:{size}pt;line-height:{LINE_HEIGHT};margin:0;"
-        f"color:{colour};font-weight:{'bold' if bold else 'normal'};text-align:{'center' if centre else 'left'}}}"
+        f"color:{colour};font-weight:{'bold' if bold else 'normal'};text-align:{align}}}"
     )
+
+
+def text(page, bounds, copy, size, colour=INK, *, bold=True, centre=False, right=False):
+    """Set searchable localized text without silently clipping or shrinking it."""
+    css = _css(size, colour, bold, "center" if centre else "right" if right else "left")
     spare, _ = page.insert_htmlbox(bounds, html.escape(_joined(copy)), css=css, scale_low=1)
     if spare < 0:
         raise ValueError(f"Text does not fit at {size} pt on page {page.number + 1}: {copy}")
@@ -427,11 +444,20 @@ def _spare_height(rows: list[tuple], first: bool, end: float) -> float:
 
 
 @cache
+def _story(copy: str, size: float, bold: bool) -> pdf.Story:
+    """Prepare a text once, because trying another width is then much faster."""
+    return pdf.Story(html=html.escape(_joined(copy)), user_css=_css(size, INK, bold, "left"))
+
+
+@cache
 def _height(copy: str, width: float, size: float, *, bold: bool = False) -> float:
-    """Measure wrapped text on a scratch page, so that a panel can end just below it."""
-    with pdf.open() as scratch:
-        page = scratch.new_page(width=A4[0], height=A4[1])
-        return A4[1] - text(page, (0, 0, width, A4[1]), copy, size, bold=bold)
+    """Measure wrapped text without drawing it, so that a panel can end just below it."""
+    story = _story(copy, size, bold)
+    story.reset()
+    more, filled = story.place((0, 0, width, A4[1]))
+    if more:
+        raise ValueError(f"Text is taller than a page at {size} pt: {copy}")
+    return filled[3]
 
 
 def _case_heading(key: str, name: str, chapter: dict) -> str:
@@ -530,42 +556,159 @@ def _reading(
     return links
 
 
-def play_page(doc, card, labels, project):
+@dataclass(frozen=True)
+class PlayRow:
+    """Place one game on its sheet, in columns shared with the other games there.
+
+    Attributes:
+        sheet: Index of the sheet within the chapter.
+        row: Index of the game on that sheet.
+        picture: Width of the picture card in points.
+        family: Width of the text of the family game in points.
+        top: Upper edge of the title.
+        bottom: Lower edge of the panels.
+    """
+
+    sheet: int
+    row: int
+    picture: int
+    family: int
+    top: float
+    bottom: float
+
+    @property
+    def panels(self) -> tuple[tuple[float, float], tuple[float, float]]:
+        """Return the left and right edges of the family game and of the question."""
+        left = 44 + self.picture + 7
+        middle = left + self.family + 12
+        return (left, middle), (middle + 7, 551)
+
+
+def _panel(page, bounds, fill: str | None, edge: str | None = None) -> None:
+    """Draw a panel with the same corners at any size, white where it has no fill."""
+    left, top, right, bottom = bounds
+    page.draw_rect(
+        bounds,
+        color=rgb(edge) if edge else None,
+        fill=rgb(fill) if fill else (1, 1, 1),
+        width=0.7,
+        radius=6 / min(right - left, bottom - top),
+    )
+
+
+def play_page(doc, card, labels, project, first: PlayRow):
     """Start a chapter sheet with the rules needed when someone prints a single page."""
     page = doc.new_page(width=A4[0], height=A4[1])
-    text(page, (44, 26, 550, 55), labels["play_title"], SIZES["story"])
-    text(page, (44, 58, 550, 81), f"{card['number']:02}   /   {card['title']}", SIZES["label"], TEAL)
-    text(page, (44, 84, 551, 122), labels["play_hint"], SIZES["caption"], bold=False)
-    for x, key, colour in ((44, "play_family", "sun"), (303, "play_discovery", "mint")):
-        page.draw_rect((x, 126, x + 248, 154), color=None, fill=rgb(colour), radius=0.2)
-        text(page, (x, 131, x + 248, 153), labels[key], SIZES["prompt"], TEAL, centre=True)
+    text(page, (44, 24, 270, 53), labels["play_title"], SIZES["story"])
+    text(page, (270, 31, 551, 53), f"{card['number']:02}   /   {card['title']}", SIZES["label"], TEAL, right=True)
+    text(page, (44, 56, 551, 90), labels["play_hint"], SIZES["caption"], bold=False)
+    for (left, right), key, colour in zip(
+        first.panels, ("play_family", "play_discovery"), ("sun", "mint"), strict=True
+    ):
+        _panel(page, (left, 92, right, 115), colour)
+        text(page, (left, 96, right, 115), labels[key], SIZES["caption"], TEAL, centre=True)
     footer(page, project)
     return page
 
 
-def play_places(count: int) -> list[tuple[int, int, int]]:
-    """Share the labs evenly, so that no sheet ends with a single game.
+def _play_height(copy: str, width: float) -> float:
+    """Measure a text of a game, and call a text without end too high for every sheet."""
+    try:
+        return _height(copy, width, SIZES["caption"])
+    except ValueError:
+        return float("inf")
 
-    Return the sheet, the row and the number of rows on that sheet for every lab.
+
+def _play_needs(pairs: list[dict], picture: int, family: int) -> list[float]:
+    """Return the height of every game with its title and the gap below."""
+    question = PLAY_WIDTH - picture - family
+    return [
+        PLAY_FRAME + max(_play_height(pair["family"], family), _play_height(pair["discovery"], question))
+        for pair in pairs
+    ]
+
+
+def _play_columns(pairs: list[dict]) -> tuple[int, int, list[float]] | None:
+    """Choose the widest pictures that leave room for the texts of one sheet, or none when the texts are too long."""
+    for picture in PLAY_PICTURES:
+        families = range(PLAY_FAMILY, PLAY_WIDTH - picture - PLAY_QUESTION + 1, 8)
+        needs, family = min(
+            ((_play_needs(pairs, picture, width), width) for width in families), key=lambda choice: sum(choice[0])
+        )
+        if sum(needs) <= PLAY_AREA:
+            return picture, family, needs
+    return None
+
+
+def _shared_heights(needs: list[float], area: float) -> list[float]:
+    """Give the games equal heights and only a long text more than its share."""
+    rest = sorted(needs)
+    while len(rest) > 1 and rest[-1] > area / len(rest):
+        area -= rest.pop()
+    return [max(need, area / len(rest)) for need in needs]
+
+
+def _play_sheets(pairs: list[dict]) -> list[tuple[int, int]]:
+    """Share the games over the fewest sheets that hold their texts, as evenly as those texts allow."""
+    # Best way to print the games before each position, as its sheets, its unevenness and the game range of each sheet.
+    best: list = [(0, 0, [])]
+    for end in range(1, len(pairs) + 1):
+        ways = []
+        for start in range(max(0, end - PLAYS_PER_PAGE), end):
+            if best[start] and _play_columns(pairs[start:end]):
+                sheets, uneven, ranges = best[start]
+                ways.append((sheets + 1, uneven + (end - start) ** 2, [*ranges, (start, end)]))
+        best.append(min(ways, default=None))
+    if best[-1] is None:
+        longest = max(pairs, key=lambda pair: len(pair["family"]) + len(pair["discovery"]))
+        raise ValueError(f"Shorten the games, longest: {longest['family']} {longest['discovery']}")
+    return best[-1][2]
+
+
+def play_rows(pairs: list[dict]) -> list[PlayRow]:
+    """Lay out the games of a chapter on as few sheets as their texts allow, with one set of columns on each sheet.
+
+    Args:
+        pairs: Family game and question of every lab, in chapter order.
+
+    Returns:
+        One place for every game, in the same order.
+
+    Raises:
+        ValueError: If one game is too long for a sheet.
+
+    Examples:
+        >>> rows = play_rows([{"family": "Guess the winner.", "discovery": "Who wins next time?"}] * 10)
+        >>> [(place.sheet, place.row) for place in rows][4:7]
+        [(0, 4), (1, 0), (1, 1)]
     """
-    sheets = -(-count // PLAYS_PER_PAGE)
-    sizes = [count // sheets + (sheet < count % sheets) for sheet in range(sheets)]
-    return [(sheet, row, size) for sheet, size in enumerate(sizes) for row in range(size)]
+    rows = []
+    for sheet, (start, end) in enumerate(_play_sheets(pairs)):
+        columns = _play_columns(pairs[start:end])
+        assert columns is not None, "Every chosen sheet was measured before."
+        picture, family, needs = columns
+        # A short draft keeps its games together at the top.
+        area = min(PLAY_AREA, max(sum(needs), PLAY_TALLEST * (end - start)))
+        top = float(PLAY_TOP)
+        for row, height in enumerate(_shared_heights(needs, area)):
+            rows.append(PlayRow(sheet, row, picture, family, top, top + height - PLAY_GAP))
+            top += height
+    return rows
 
 
-def play_row(page, place, title, age, pair, labels):
-    """Leave a blank prediction area below the game and return the guide link bounds."""
-    _, row, rows = place
-    # Fewer games share the same height. A short draft keeps its rows together at the top.
-    top = 164 + row * min(PLAY_AREA / rows, PLAY_AREA / (PLAYS_PER_PAGE - 1))
-    bounds = (44, top, 551, top + 23)
-    text(page, (44, top, 474, top + 23), title, SIZES["label"], TEAL)
-    text(page, (474, top, 551, top + 23), f"{age} {labels['years']}", SIZES["caption"], TEAL, centre=True)
-    page.draw_line((44, top + 22), (551, top + 22), color=rgb("frame"), width=1)
-    spare = text(page, (44, top + 28, 292, top + 100), pair["family"], SIZES["caption"], bold=False)
-    text(page, (44, top + 103 - spare, 292, top + 122 - spare), labels["play_guess"], SIZES["navigation"], TEAL)
-    text(page, (303, top + 28, 551, top + 127), pair["discovery"], SIZES["caption"], bold=False)
-    return bounds
+def play_row(page, place: PlayRow, title, age, pair, labels, art: bytes):
+    """Show the lab beside its game and its question, and return the guide link bounds."""
+    top, bottom, head = place.top, place.bottom, place.top + 20
+    (left, middle), (question, right) = place.panels
+    _panel(page, (44, top, 44 + place.picture, bottom), "paper", "frame")
+    svg(page, (49, top + 5, 39 + place.picture, bottom - 5), art, trim=True)
+    text(page, (left, top, right - 76, head), title, SIZES["label"], TEAL)
+    text(page, (right - 76, top + 2, right, head), f"{age} {labels['years']}", SIZES["caption"], TEAL, right=True)
+    _panel(page, (left, head, middle, bottom), "sun")
+    _panel(page, (question, head, right, bottom), "mint")
+    text(page, (left + 6, head + 3, middle - 6, bottom), pair["family"], SIZES["caption"], bold=False)
+    text(page, (question + 6, head + 3, right - 6, bottom), pair["discovery"], SIZES["caption"], bold=False)
+    return (44, top, 551, head)
 
 
 def introduction(doc, chapter, copy, labels, project, drawings: Path):

@@ -28,6 +28,7 @@ The [model](scripts/bending_water_stream.py) checks the 12 cm target with its li
 
 ## 📝 Changelog
 
+- **v3.1** — Give the unrubbed comb equal numbers of both charges.
 - **v3.0** — Add a simpler start and a link to *Paper clip on water*. Set the suggested age to 7–12 instead of 9–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.1** — Clarify the adult water handoff and where to read the stream displacement.
 - **v2.0** — Add family play and discovery tasks to *Bending a water stream* and revise the trial instructions.

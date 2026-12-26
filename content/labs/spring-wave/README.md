@@ -27,6 +27,7 @@ Ages 7–12 with an adult at the far end, about 20 minutes on a smooth floor. Wh
 
 ## 📝 Changelog
 
+- **v3.2** — Bring the build closer in the opening picture.
 - **v3.1** — Clarify the troubleshooting. Correct the English wording of the adult help, the challenges and step 3.
 - **v3.0** — Add a simpler start and a link to *Waves on a rope*. Redraw the illustrations in the shared style. Add a picture guide of 6 steps and troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Sound wave in a spring* and revise the trial instructions.

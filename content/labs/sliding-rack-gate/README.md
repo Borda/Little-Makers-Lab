@@ -28,6 +28,7 @@ The closing prompt asks the child to look for a toothed strip on a sliding gate.
 
 ## 📝 Changelog
 
+- **v4.1** — Fit the pinion tooth into a gap of the rack in the everyday picture.
 - **v4.0** — Add an upright folded gate and a gatehouse made from a cereal box, so the wheel opens and shuts a doorway. Turn the layout round so that the child sits beside the wheels and reads the ruler across the gate. Widen the board and the rail. Join the pad with the rail and the axle with the small wheel. Set the time to 85–160 minutes. Update the model, template, illustrations and both languages.
 - **v3.0** — Add a simpler start and a link to *Rung climber*. Set the time to 90 minutes instead of 65. Redraw the illustrations in the shared style. Revise the steps, supplies and adult guidance. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Sliding rack gate* and revise the trial instructions.

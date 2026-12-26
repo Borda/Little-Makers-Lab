@@ -1,8 +1,8 @@
-version: v4.0
+version: v4.1
 model: focus-box-camera
 views:
-  preview: { position: [-48, -138, 46], target: [-36, 0, 6], lens: 30, size: [1440, 880] }
-  lab: { position: [-48, -138, 42], target: [-36, 0, 4], lens: 30, size: [1440, 700] }
+  preview: { position: [-34, -74, 26], target: [16, 0, 0.5], lens: 51, size: [1440, 880] }
+  lab: { position: [-22, -95, 30], target: [-18, 0, 1], lens: 25, size: [1440, 620] }
 minutes: 45
 age: 10–12
 next: arrow-behind-glass

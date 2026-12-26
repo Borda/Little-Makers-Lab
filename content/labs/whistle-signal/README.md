@@ -40,6 +40,7 @@ The marks are drawn 40 cm wide so that they show in the opening view. Real pebbl
 
 ## 📝 Changelog
 
+- **v3.2** — Bring the build closer in the opening picture.
 - **v3.1** — Clarify step 2. Correct the English wording of step 1. Redraw the walkthrough.
 - **v3.0** — Add a simpler start and a link to *Forest sound map*. Redraw the illustrations in the shared style. Rearrange the picture guide into 3 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Whistle round the corner* and revise the trial instructions.

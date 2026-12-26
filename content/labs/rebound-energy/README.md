@@ -21,6 +21,7 @@ The [scene](scripts/rebound_energy.py) checks the scale zero against the floor a
 
 ## 📝 Changelog
 
+- **v3.1** — Bring the build closer in the opening picture.
 - **v3.0** — Add a simpler start and a link to *Craters in sand*. Redraw the illustrations in the shared style. Revise the question, steps, supplies and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *Energy in a bounce* and revise the trial instructions.
 - **v1.2** — Replace inaccessible sources for *Energy in a bounce* and update the supporting notes.

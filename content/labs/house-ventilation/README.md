@@ -20,6 +20,7 @@ The assembled meshes give a 6 × 6 cm door 4 cm from the left corner, two 4 × 3
 
 ## 📝 Changelog
 
+- **v3.1** — Lay the card fan flat behind the tape mark in the opening picture, because it cannot stand on its edge.
 - **v3.0** — Add a simpler start and a link to *Paper windsock*. Set the suggested age to 7–12 instead of 6–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Add family play and discovery tasks to *House ventilation* and revise the construction steps.
 - **v1.3** — Show the roof off while fitting the window covers from inside.

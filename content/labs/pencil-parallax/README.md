@@ -21,6 +21,7 @@ The Blender check measured 0.70 cm pencil insertion and an aligned eraser top an
 
 ## 📝 Changelog
 
+- **v3.1** — Bring the build closer in the opening picture.
 - **v3.0** — Add a simpler start and a link to *Finding my position*. Redraw the illustrations in the shared style. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Parallax with a pencil* and revise the trial instructions.
 - **v1.1** — Replace inaccessible sources for *Parallax with a pencil* and update the supporting notes.

@@ -24,6 +24,7 @@ The model samples represent 18.8 ml for the flat stone, 30.2 ml for the long one
 
 ## 📝 Changelog
 
+- **v3.1** — Draw level water in the tilted tray.
 - **v3.0** — Add a simpler start and a link to *Float gauge*. Set the suggested age to 7–12 instead of 6–12. Set the time to 30 minutes instead of 20. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v2.0** — Pick the winning stone, compare volumes and repeat the trial with a dry tray and a full bowl. Keep the English challenges on the opening page.
 - **v1.3** — Shorten two English challenges to keep the activity on two pages.

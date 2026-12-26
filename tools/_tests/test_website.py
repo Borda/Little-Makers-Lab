@@ -3,6 +3,7 @@
 import re
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
+from xml.etree import ElementTree
 
 import book_downloads
 import discovery
@@ -259,16 +260,18 @@ def test_local_compact_download(tmp_path: Path, monkeypatch: pytest.MonkeyPatch)
             website.compact_book("en", full)
 
 
-def test_play_sheets_pair_prompts_by_slug_across_pages(tmp_path: Path) -> None:
+def test_play_sheets_pair_prompts_by_slug_across_pages(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     """Keep family and discovery prompts with the right lab when their source order differs."""
     labs: list[dict] = [
-        {"meta": {"age": "7–9"}, "slug": f"lab-{i}", "title": f"Test {i}", "url": f"cs/labs/lab-{i}/"} for i in range(6)
+        {"meta": {"age": "7–9"}, "slug": f"lab-{i}", "title": f"Test {i}", "url": f"cs/labs/lab-{i}/"} for i in range(9)
     ]
+    drawing = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9"><circle cx="4" cy="4" r="3"/></svg>'
+    monkeypatch.setattr(website, "play_art", lambda lab: drawing)
     chapter = {"number": 2, "slug": "craft", "title": "Dílna", "labs": labs}
     folder = tmp_path / "craft" / "langs"
     folder.mkdir(parents=True)
     (folder / "play.cs.yaml").write_text(
-        "".join(f"lab-{i}: {{family: Hra {i}, discovery: Pokus {i}}}\n" for i in reversed(range(6))), encoding="utf-8"
+        "".join(f"lab-{i}: {{family: Hra {i}, discovery: Pokus {i}}}\n" for i in reversed(range(9))), encoding="utf-8"
     )
     output = tmp_path / "play.pdf"
     website.play_sheets([chapter], "cs", tmp_path, output, "https://example.org/books/")
@@ -277,12 +280,23 @@ def test_play_sheets_pair_prompts_by_slug_across_pages(tmp_path: Path) -> None:
         assert pdf.get_toc()[0][1:] == ["Dílna", 1]
         assert pdf[0].search_for("7–9 let")
         assert pdf[0].search_for("Hra 0")
-        assert not pdf[0].search_for("Pokus 5")
-        assert pdf[1].search_for("Test 5") and pdf[1].search_for("Pokus 5")
-        assert "https://example.org/books/cs/labs/lab-5/" in {link["uri"] for link in pdf[1].get_links()}
+        assert not pdf[0].search_for("Pokus 8")
+        assert pdf[1].search_for("Test 8") and pdf[1].search_for("Pokus 8")
+        assert "https://example.org/books/cs/labs/lab-8/" in {link["uri"] for link in pdf[1].get_links()}
         assert not pdf[0].get_images()
     assert labs[0]["play"]["family"] == "Hra 0"
-    assert labs[5]["play_page"] == 2
+    assert labs[8]["play_page"] == 2
+
+
+@pytest.mark.parametrize(
+    ("slug", "calculated"),
+    [pytest.param("piston-crank", True, id="calculated"), pytest.param("steering-axle", False, id="fixed")],
+)
+def test_play_art_reads_the_drawing_of_a_published_lab(slug: str, calculated: bool) -> None:
+    """Prepare a picture for the download even where a script calculates the drawing."""
+    meta = website.read(website.CONTENT / "labs" / slug / "meta.yaml")
+    assert ("generator" in meta) is calculated
+    assert ElementTree.fromstring(website.play_art({"slug": slug, "meta": meta})).tag.endswith("svg")
 
 
 @pytest.mark.parametrize(

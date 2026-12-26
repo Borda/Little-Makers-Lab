@@ -31,6 +31,14 @@ COLORS = STYLE["colors"]
 SIZES = STYLE["sizes"]
 VERIFICATION_CHECKS = ("geometry", "digital", "prototype", "children")
 
+# The opening picture is a photo taped into the book. Lengths are points, close to the printed size.
+PHOTO_WIDTH = 280
+PHOTO_INSET = 2.5
+PHOTO_BORDER = 3.5
+PHOTO_TAPE = (30, 8)
+# Distance from the side edge of the card to the middle of a strip.
+PHOTO_TAPE_GRIP = 5
+
 # Stable input swatches keep SVGs usable in ordinary editors. Only these fill and
 # stroke attributes follow the print palette. Material colours and status dots stay intact.
 SVG_ROLES = {
@@ -307,9 +315,16 @@ PAGE_FITS = (
 
 def _fit_pages(folder: Path, layout: str, body: str, fields: dict[str, str], expected: int) -> None:
     """Shrink the opening a little when a longer translation or another font version needs one more line."""
-    for width, stretch, inset, supply, stage in PAGE_FITS:
+    # The larger photo comes first. A full page falls back to the compact one before anything else shrinks.
+    attempts = [(fields["roomypath"], PAGE_FITS[0]), *((fields["imagepath"], fit) for fit in PAGE_FITS)]
+    for photo, (width, stretch, inset, supply, stage) in attempts:
         fields.update(
-            opening_width=width, result_stretch=stretch, panel_inset=inset, supply_stretch=supply, stage_width=stage
+            imagepath=photo,
+            opening_width=width,
+            result_stretch=stretch,
+            panel_inset=inset,
+            supply_stretch=supply,
+            stage_width=stage,
         )
         _compile(folder, _fill_template(layout, body, fields))
         with pymupdf.open(folder / "out/lab.pdf") as pdf:
@@ -363,6 +378,54 @@ def _illustration(folder: Path, name: str, output: str) -> str:
     path = f"out/{output}.pdf"
     with pymupdf.open("svg", styled_svg(source.read_bytes())) as drawing:
         (folder / path).write_bytes(drawing.convert_to_pdf())
+    return path
+
+
+def _taped_photo(folder: Path, picture: str, roomy: bool = False) -> str:
+    """Mount the opening picture on a white card and tape its four corners to the page.
+
+    A render keeps its original pixels and a drawing stays vector, so both editions share one frame. The compact photo
+    is as high as the plain picture at full width, so its frame never pushes a full page over its end. The roomy photo
+    adds the frame around the picture instead, which prints the picture larger and the photo a few points higher.
+
+    Args:
+        folder: Working copy of the lab with its ``out`` directory.
+        picture: Rendered PNG or converted vector PDF, relative to the working copy.
+        roomy: Let the photo grow higher than the plain picture.
+
+    Returns:
+        Path of the composed PDF, relative to the working copy.
+    """
+    path = "out/opening-roomy.pdf" if roomy else "out/opening.pdf"
+    edge = PHOTO_INSET + PHOTO_BORDER
+    with pymupdf.open(folder / picture) as art, pymupdf.open() as pdf:
+        size = art[0].rect
+        ratio = size.height / size.width
+        height = (PHOTO_WIDTH - 2 * edge) * ratio + 2 * edge if roomy else PHOTO_WIDTH * ratio
+        page = pdf.new_page(width=PHOTO_WIDTH, height=height)
+        # Shrink the compact picture evenly until its card clears the shorter side of the page.
+        shrink = edge / min(page.rect.width, page.rect.height)
+        side, top = (edge, edge) if roomy else (page.rect.width * shrink, page.rect.height * shrink)
+        frame = page.rect + (side, top, -side, -top)
+        card = frame + (-PHOTO_BORDER, -PHOTO_BORDER, PHOTO_BORDER, PHOTO_BORDER)
+        # Stacked flat layers soften the shadow without a bitmap.
+        for spread in (1.5, 1, 0.5):
+            page.draw_rect(card + (0, 0, spread, spread), color=None, fill=rgb("ink"), fill_opacity=0.08)
+        page.draw_rect(card, color=rgb("frame"), fill=(1, 1, 1), width=0.5)
+        if art.is_pdf:
+            page.show_pdf_page(frame, art)
+        else:
+            page.insert_image(frame, filename=str(folder / picture))
+        length, breadth = PHOTO_TAPE
+        # The guide clips the photo at its page box, so each strip sits as far out as its square ends allow.
+        reach = (length + breadth) / math.sqrt(8)
+        across = max(reach, card.x0 + PHOTO_TAPE_GRIP)
+        inner = page.rect + (across, reach, -across, -reach)
+        for corner, angle in ((inner.tl, 45), (inner.tr, -45), (inner.br, 45), (inner.bl, -45)):
+            strip = pymupdf.Rect(corner, corner) + (-length / 2, -breadth / 2, length / 2, breadth / 2)
+            turn = (corner, pymupdf.Matrix(angle))
+            page.draw_rect(strip, color=None, fill=rgb("gold"), fill_opacity=0.82, morph=turn)
+        pdf.save(folder / path, garbage=4, deflate=True)
     return path
 
 
@@ -875,7 +938,9 @@ def typeset(folder: Path, meta: dict, text: dict, labels: dict, project: dict, i
         raise ValueError(f"Unknown layout: {layout}")
     (folder / "out").mkdir(exist_ok=True)
     fields = _common_fields(folder, meta, text, labels, project)
-    fields["imagepath"] = "out/lab.png" if illustrated else _illustration(folder, meta["image"], "cover")
+    picture = "out/lab.png" if illustrated else _illustration(folder, meta["image"], "cover")
+    fields["imagepath"] = _taped_photo(folder, picture)
+    fields["roomypath"] = _taped_photo(folder, picture, roomy=True)
     if "comparison" in meta:
         fields["comparison"] = _illustration(folder, meta["comparison"], "comparison")
     age_fields, ages = _age_fields(meta, labels | text, project)

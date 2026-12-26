@@ -1,8 +1,8 @@
-version: v3.0
+version: v3.1
 model: house-ventilation
 views:
-  preview: { position: [50, -88, 52], target: [-3, -3, 5], scale: 50, size: [1440, 880] }
-  lab: { position: [48, -92, 48], target: [-3, -3, 5], scale: 50, size: [1440, 760] }
+  preview: { position: [49, -91, 50], target: [-4, -6, 3], scale: 54, size: [1440, 880] }
+  lab: { position: [48, -95, 48], target: [-3, -6, 5], scale: 55, size: [1440, 760] }
 minutes: 25
 age: 7–12
 next: paper-windsock

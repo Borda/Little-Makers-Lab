@@ -21,6 +21,7 @@ The model uses matching molded plastic tubs with a nominal capacity of 1.056 L b
 
 ## 📝 Changelog
 
+- **v3.2** — Keep the bubbles under water in the second walkthrough picture.
 - **v3.1** — Clarify steps 1 and 4 and building steps 2 and 7. Correct the English wording of the question, the supplies, the explanation and the adult help.
 - **v3.0** — Add a simpler start and a link to *Archimedes’ screw*. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation.
 - **v2.0** — Add family play and discovery tasks to *Siphon over the rim* and revise the trial heading.

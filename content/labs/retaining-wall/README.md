@@ -25,6 +25,7 @@ The activity suits ages 7–12. The child traces the parts, marks the tray, tape
 
 ## 📝 Changelog
 
+- **v4.1** — Stand the scoop beside the tray and bring the wall closer in the opening picture.
 - **v4.0** — Add a simpler start and a link to *Tunnel under sand*. Set the suggested age to 7–12 instead of 8–12. Redraw the illustrations in the shared style. Rearrange the picture guide into 7 steps. Add troubleshooting. Revise the question, steps, supplies, adult guidance and explanation. Update the model dimensions.
 - **v3.0** — Add the printable *Wall, heels and braces* sheet and revise the illustrated instructions.
 - **v2.0** — Add family play and discovery tasks to *Retaining wall* and revise the trial instructions.
